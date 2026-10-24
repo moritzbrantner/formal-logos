@@ -229,3 +229,8 @@ import TruthCore.Results.Case.Catholicism.StageTwo.GodIsSimple.Solution
 import TruthCore.Results.Case.Catholicism.StageTwo.GodIsPerfect.Solution
 import TruthCore.Results.Case.Catholicism.StageTwo.GodIsSupremelyGood.Solution
 import TruthCore.Results.Case.Catholicism.StageTwo.ClassicalAttributes.Solution
+import TruthCore.Latin.Aquinas.SummaTheologiae.PrimaPars.InfinityEternity
+import TruthCore.Results.Case.Catholicism.StageTwo.GodIsImmutable.Solution
+import TruthCore.Results.Case.Catholicism.StageTwo.GodIsEternal.Solution
+import TruthCore.Results.Case.Catholicism.StageTwo.GodIsInfinite.Solution
+import TruthCore.Results.Case.Catholicism.StageTwo.ClassicalAttributesThroughGroupTwo.Solution
