@@ -234,3 +234,7 @@ import TruthCore.Results.Case.Catholicism.StageTwo.GodIsImmutable.Solution
 import TruthCore.Results.Case.Catholicism.StageTwo.GodIsEternal.Solution
 import TruthCore.Results.Case.Catholicism.StageTwo.GodIsInfinite.Solution
 import TruthCore.Results.Case.Catholicism.StageTwo.ClassicalAttributesThroughGroupTwo.Solution
+import TruthCore.Latin.Aquinas.SummaTheologiae.PrimaPars.IntellectWill
+import TruthCore.Results.Case.Catholicism.StageTwo.GodHasIntellect.Solution
+import TruthCore.Results.Case.Catholicism.StageTwo.GodHasWill.Solution
+import TruthCore.Results.Case.Catholicism.StageTwo.ClassicalAttributesAll.Solution
