@@ -223,3 +223,10 @@ import TruthCore.Refutations.Emotivism
 import TruthCore.Results.Comparison.MoralLanguage.NaiveEmotivismInvalidatesGeachMP.Solution
 import TruthCore.Results.Comparison.MoralLanguage.FregeGeachRefutesNaiveEmotivism.Solution
 import TruthCore.Results.Comparison.MoralLanguage.ExpressivismConsistentWithGeachValidity.Solution
+import TruthCore.Latin.Aquinas.SummaTheologiae.PrimaSecundae.Question94.Article4
+import TruthCore.Metaethics.Questions
+import TruthCore.Comparison.MoralError
+import TruthCore.Results.Comparison.MoralError.EmotivismExcludesMoralError.Solution
+import TruthCore.Results.Comparison.MoralError.EmotivismExcludesGenuineMoralContradiction.Solution
+import TruthCore.Results.Comparison.MoralError.AquinasGermansErred.Solution
+import TruthCore.Results.Comparison.MoralError.QuasiRealismAdmitsMoralError.Solution
