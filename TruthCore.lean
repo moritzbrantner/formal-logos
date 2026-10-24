@@ -217,3 +217,8 @@ import TruthCore.Results.Logic.QuantifierShiftInvalid.Solution
 import TruthCore.Latin.Aquinas.SummaTheologiae.PrimaPars.Question2.Article3TertiaVia
 import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaNecessaryBeing.Solution
 import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaNecessaryPerSe.Solution
+import TruthCore.Latin.Aquinas.SummaTheologiae.PrimaPars.Question3.Article8
+import TruthCore.Results.Aquinas.SummaTheologiae.MaximeEnsIsGodViaFullDescription.Solution
+import TruthCore.Results.Aquinas.SummaTheologiae.ReducedDescriptionSuffices.Solution
+import TruthCore.Results.Case.Catholicism.StageOneViaFullDescription.Solution
+import TruthCore.Results.Case.Catholicism.FromPrimaViaViaFullDescription.Solution
