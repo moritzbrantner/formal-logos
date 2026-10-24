@@ -230,3 +230,7 @@ import TruthCore.Results.Comparison.MoralError.EmotivismExcludesMoralError.Solut
 import TruthCore.Results.Comparison.MoralError.EmotivismExcludesGenuineMoralContradiction.Solution
 import TruthCore.Results.Comparison.MoralError.AquinasGermansErred.Solution
 import TruthCore.Results.Comparison.MoralError.QuasiRealismAdmitsMoralError.Solution
+import TruthCore.Metaethics.AnswerMap
+import TruthCore.Refutations.QuasiRealism
+import TruthCore.Results.Comparison.QuasiRealism.MimicCollapses.Solution
+import TruthCore.Results.Comparison.QuasiRealism.DeviatesOnRobustTruth.Solution
