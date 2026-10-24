@@ -217,3 +217,8 @@ import TruthCore.Results.Logic.QuantifierShiftInvalid.Solution
 import TruthCore.Latin.Aquinas.SummaTheologiae.PrimaPars.Question2.Article3TertiaVia
 import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaNecessaryBeing.Solution
 import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaNecessaryPerSe.Solution
+import TruthCore.Latin.Aquinas.SummaContraGentiles.BookI.Chapter13
+import TruthCore.Refutations.TertiaVia
+import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaSuccessionNeedsInfinitePast.Solution
+import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaFinitePastHorn.Solution
+import TruthCore.Results.Aquinas.SummaTheologiae.TertiaViaFinitePastExcludesSuccession.Solution
