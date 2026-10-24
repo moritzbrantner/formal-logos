@@ -222,3 +222,10 @@ import TruthCore.Results.Aquinas.SummaTheologiae.MaximeEnsIsGodViaFullDescriptio
 import TruthCore.Results.Aquinas.SummaTheologiae.ReducedDescriptionSuffices.Solution
 import TruthCore.Results.Case.Catholicism.StageOneViaFullDescription.Solution
 import TruthCore.Results.Case.Catholicism.FromPrimaViaViaFullDescription.Solution
+import TruthCore.Latin.Aquinas.SummaTheologiae.PrimaPars.Question3.Article7Cause
+import TruthCore.Case.Catholicism.StageTwo
+import TruthCore.Results.Case.Catholicism.StageTwo.GodIsOne.Solution
+import TruthCore.Results.Case.Catholicism.StageTwo.GodIsSimple.Solution
+import TruthCore.Results.Case.Catholicism.StageTwo.GodIsPerfect.Solution
+import TruthCore.Results.Case.Catholicism.StageTwo.GodIsSupremelyGood.Solution
+import TruthCore.Results.Case.Catholicism.StageTwo.ClassicalAttributes.Solution
