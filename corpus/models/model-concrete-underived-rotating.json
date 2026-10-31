@@ -1,0 +1,126 @@
+{
+  "id": "MODEL-CONCRETE-UNDERIVED-ROTATING",
+  "description": "Concrete-profile instantiation of the existing rotating omission control. Evaluations share one exact profile; no metaphysical possibility is asserted.",
+  "vocabulary": "CONCRETE-EXISTENTIAL-GROUNDING",
+  "lean_declaration": "TruthCore.Models.NecessaryConcreteUnderivedControls.rotating",
+  "bindings": {
+    "World": "Bool",
+    "Being": "Bool",
+    "Profile": "TruthCore.Models.NecessaryConcreteUnderivedControls.rotating",
+    "Ontic": "TruthCore.Models.NecessaryConcreteUnderivedControls.rotating.ontic",
+    "Concrete": "TruthCore.Models.NecessaryConcreteUnderivedControls.rotating.concrete",
+    "world": "false"
+  },
+  "carriers": [
+    {
+      "binding": "World",
+      "elements": [
+        "false",
+        "true"
+      ],
+      "theorem": "TruthCore.Models.FiniteSupport.enumerateBool"
+    },
+    {
+      "binding": "Being",
+      "elements": [
+        "false",
+        "true"
+      ],
+      "theorem": "TruthCore.Models.FiniteSupport.enumerateBool"
+    }
+  ],
+  "evaluations": [
+    {
+      "statement_id": "STMT-COGITO-INHABITED-CONCRETE-WORLD",
+      "value": "satisfies",
+      "arguments": [
+        "World",
+        "Being",
+        "Ontic",
+        "Concrete",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.rotatingPopulation"
+    },
+    {
+      "statement_id": "STMT-ACTUAL-GROUNDING-WF",
+      "value": "satisfies",
+      "arguments": [
+        "World",
+        "Being",
+        "Profile",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.rotatingActualWF"
+    },
+    {
+      "statement_id": "STMT-EVERY-CONTINGENT-GROUNDED-AT",
+      "value": "satisfies",
+      "arguments": [
+        "World",
+        "Being",
+        "Profile",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.rotatingDependence"
+    },
+    {
+      "statement_id": "STMT-ACTUAL-MODAL-REFLEXIVITY",
+      "value": "satisfies",
+      "arguments": [
+        "World",
+        "Being",
+        "Ontic",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.rotatingReflexive"
+    },
+    {
+      "statement_id": "STMT-NO-CONTINGENT-CONCRETE-SUPPORT",
+      "value": "satisfies",
+      "arguments": [
+        "World",
+        "Being",
+        "Profile",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.rotatingNoContingentSupport"
+    },
+    {
+      "statement_id": "STMT-NECESSARY-CONCRETE-AT",
+      "value": "satisfies",
+      "arguments": [
+        "World",
+        "Being",
+        "Profile",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.rotatingNecessary"
+    },
+    {
+      "statement_id": "STMT-CONCRETE-NECESSARY-UNION-WF",
+      "value": "violates",
+      "arguments": [
+        "World",
+        "Being",
+        "Profile",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.rotatingNotUnionWF"
+    },
+    {
+      "statement_id": "STMT-NECESSARY-CONCRETE-UNDERIVED-AT",
+      "value": "violates",
+      "arguments": [
+        "World",
+        "Being",
+        "Profile",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.rotatingNoUnderived"
+    }
+  ],
+  "modules": [
+    "TruthCore.Models.NecessaryConcreteUnderivedControls"
+  ]
+}

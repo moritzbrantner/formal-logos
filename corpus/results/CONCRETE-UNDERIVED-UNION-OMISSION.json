@@ -1,0 +1,10 @@
+{
+  "id": "CONCRETE-UNDERIVED-UNION-OMISSION",
+  "argument_id": "CONCRETE-UNDERIVED-UNION-OMISSION",
+  "challenge_module": "TruthCore.Results.Causality.NecessaryConcreteUnderivedControls.Challenge",
+  "solution_module": "TruthCore.Results.Causality.NecessaryConcreteUnderivedControls.Solution",
+  "theorem": "TruthCore.Results.Causality.NecessaryConcreteUnderivedControls.unionOmission",
+  "comparator_config": "results/CONCRETE-UNDERIVED-UNION-OMISSION/comparator.json",
+  "status": "solution-present",
+  "description": "The existing rotating-root structure, with all candidates concrete, jointly satisfies actual concrete population, actual-grounding well-foundedness, contingent concrete dependence, actual reflexivity and no contingent concrete support of necessary existence. It contains a necessary concrete individual but fails necessary-concrete modal-union well-foundedness and has no necessary concrete individual underived at every admitted world. This is one formal counterinterpretation to deleting union foundation from the composed route, not a rival to bare necessary existence or a metaphysical possibility claim."
+}

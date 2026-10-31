@@ -1,0 +1,9 @@
+{
+  "id": "INF-CONCRETE-UNDERIVED-CONTINGENT-SUPPORT-OMISSION",
+  "input_statement_ids": [],
+  "output_statement_id": "STMT-CONCRETE-UNDERIVED-CONTINGENT-SUPPORT-OMISSION",
+  "rule": "reuse-and-carrier-restriction-of-counterinterpretation",
+  "meaning": "The existing switching-support structure, with all candidates concrete, jointly satisfies actual concrete population, actual-grounding well-foundedness, contingent concrete dependence, actual reflexivity and necessary-concrete modal-union well-foundedness. A necessary concrete individual and an actual contingent concrete dependent exist; nevertheless no-contingent-concrete-support fails and there is no necessary concrete individual underived at every admitted world. This is one formal counterinterpretation to deleting the no-contingent-support premise, not a denial of bare necessary existence or a metaphysical possibility claim.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

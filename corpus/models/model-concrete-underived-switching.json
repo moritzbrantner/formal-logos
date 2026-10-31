@@ -1,0 +1,128 @@
+{
+  "id": "MODEL-CONCRETE-UNDERIVED-SWITCHING",
+  "description": "Concrete-profile instantiation of the existing switching omission control. Evaluations share one exact profile; no metaphysical possibility is asserted.",
+  "vocabulary": "CONCRETE-EXISTENTIAL-GROUNDING",
+  "lean_declaration": "TruthCore.Models.NecessaryConcreteUnderivedControls.switching",
+  "bindings": {
+    "World": "Bool",
+    "Being": "TruthCore.Models.NecessarilyUnderived.Role",
+    "Profile": "TruthCore.Models.NecessaryConcreteUnderivedControls.switching",
+    "Ontic": "TruthCore.Models.NecessaryConcreteUnderivedControls.switching.ontic",
+    "Concrete": "TruthCore.Models.NecessaryConcreteUnderivedControls.switching.concrete",
+    "world": "false"
+  },
+  "carriers": [
+    {
+      "binding": "World",
+      "elements": [
+        "false",
+        "true"
+      ],
+      "theorem": "TruthCore.Models.FiniteSupport.enumerateBool"
+    },
+    {
+      "binding": "Being",
+      "elements": [
+        "TruthCore.Models.NecessarilyUnderived.Role.a",
+        "TruthCore.Models.NecessarilyUnderived.Role.b",
+        "TruthCore.Models.NecessarilyUnderived.Role.c",
+        "TruthCore.Models.NecessarilyUnderived.Role.d"
+      ],
+      "theorem": "TruthCore.Models.NecessarilyUnderived.enumerateRole"
+    }
+  ],
+  "evaluations": [
+    {
+      "statement_id": "STMT-COGITO-INHABITED-CONCRETE-WORLD",
+      "value": "satisfies",
+      "arguments": [
+        "World",
+        "Being",
+        "Ontic",
+        "Concrete",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.switchingPopulation"
+    },
+    {
+      "statement_id": "STMT-ACTUAL-GROUNDING-WF",
+      "value": "satisfies",
+      "arguments": [
+        "World",
+        "Being",
+        "Profile",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.switchingActualWF"
+    },
+    {
+      "statement_id": "STMT-EVERY-CONTINGENT-GROUNDED-AT",
+      "value": "satisfies",
+      "arguments": [
+        "World",
+        "Being",
+        "Profile",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.switchingDependence"
+    },
+    {
+      "statement_id": "STMT-ACTUAL-MODAL-REFLEXIVITY",
+      "value": "satisfies",
+      "arguments": [
+        "World",
+        "Being",
+        "Ontic",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.switchingReflexive"
+    },
+    {
+      "statement_id": "STMT-CONCRETE-NECESSARY-UNION-WF",
+      "value": "satisfies",
+      "arguments": [
+        "World",
+        "Being",
+        "Profile",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.switchingUnionWF"
+    },
+    {
+      "statement_id": "STMT-NECESSARY-CONCRETE-AT",
+      "value": "satisfies",
+      "arguments": [
+        "World",
+        "Being",
+        "Profile",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.switchingNecessary"
+    },
+    {
+      "statement_id": "STMT-NO-CONTINGENT-CONCRETE-SUPPORT",
+      "value": "violates",
+      "arguments": [
+        "World",
+        "Being",
+        "Profile",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.switchingHasContingentSupport"
+    },
+    {
+      "statement_id": "STMT-NECESSARY-CONCRETE-UNDERIVED-AT",
+      "value": "violates",
+      "arguments": [
+        "World",
+        "Being",
+        "Profile",
+        "world"
+      ],
+      "theorem": "TruthCore.Models.NecessaryConcreteUnderivedControls.switchingNoUnderived"
+    }
+  ],
+  "modules": [
+    "TruthCore.Models.NecessaryConcreteUnderivedControls"
+  ]
+}

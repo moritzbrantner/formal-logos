@@ -1,0 +1,38 @@
+{
+  "id": "CONCRETE-UNDERIVED-CONTINGENT-SUPPORT-OMISSION",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "STMT-CONCRETE-UNDERIVED-CONTINGENT-SUPPORT-OMISSION",
+  "inference_ids": [
+    "INF-CONCRETE-UNDERIVED-CONTINGENT-SUPPORT-OMISSION"
+  ],
+  "meaning": "The existing switching-support structure, with all candidates concrete, jointly satisfies actual concrete population, actual-grounding well-foundedness, contingent concrete dependence, actual reflexivity and necessary-concrete modal-union well-foundedness. A necessary concrete individual and an actual contingent concrete dependent exist; nevertheless no-contingent-concrete-support fails and there is no necessary concrete individual underived at every admitted world. This is one formal counterinterpretation to deleting the no-contingent-support premise, not a denial of bare necessary existence or a metaphysical possibility claim.",
+  "definition_ids": [
+    "DEF-ACTUAL-GROUNDING-WF",
+    "DEF-NONNECESSARY-ROOT",
+    "DEF-BRUTE-ROOT-RELATIVE-GROUNDING",
+    "DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY",
+    "DEF-INHABITED-CONCRETE-WORLD",
+    "DEF-NECESSARY-INDIVIDUAL-QUANTIFIERS",
+    "DEF-NECESSARY-INDIVIDUAL-DOMAIN",
+    "DEF-MODAL-FIXTURE-FRAME",
+    "DEF-KANT-MODAL-NECESSITY",
+    "DEF-KANT-MODAL-CONTINGENCY",
+    "DEF-KANT-ONTOLOGICAL-MODEL",
+    "DEF-ACTUAL-MODAL-REFLEXIVITY",
+    "DEF-NO-CONTINGENT-GROUND-OF-NECESSARY",
+    "DEF-WELL-FOUNDED-UNION-NECESSARY-SUPPORT",
+    "DEF-NECESSARILY-UNDERIVED",
+    "DEF-CONCRETE-SUPPORT-RESTRICTION",
+    "DEF-NO-CONTINGENT-CONCRETE-SUPPORT",
+    "DEF-CONCRETE-NECESSARY-UNION-WF",
+    "DEF-NECESSARY-CONCRETE-UNDERIVED-AT"
+  ],
+  "disambiguation_ids": [
+    "DISAMB-ACTUAL-VS-WHOLE-CARRIER-WF",
+    "DISAMB-NONNECESSARY-VS-CONTINGENT-ROOT",
+    "DISAMB-NECESSARY-INDIVIDUAL-SCOPE",
+    "DISAMB-THINKER-LOCAL-VS-GLOBAL-GROUNDING",
+    "DISAMB-EXISTENCE-ESSE-SUPPORT",
+    "DISAMB-NECESSARY-EXISTENCE-VS-UNDERIVED"
+  ]
+}

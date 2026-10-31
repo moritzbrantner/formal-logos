@@ -1,0 +1,10 @@
+{
+  "id": "CONCRETE-UNDERIVED-CONTINGENT-SUPPORT-OMISSION",
+  "argument_id": "CONCRETE-UNDERIVED-CONTINGENT-SUPPORT-OMISSION",
+  "challenge_module": "TruthCore.Results.Causality.NecessaryConcreteUnderivedControls.Challenge",
+  "solution_module": "TruthCore.Results.Causality.NecessaryConcreteUnderivedControls.Solution",
+  "theorem": "TruthCore.Results.Causality.NecessaryConcreteUnderivedControls.contingentSupportOmission",
+  "comparator_config": "results/CONCRETE-UNDERIVED-CONTINGENT-SUPPORT-OMISSION/comparator.json",
+  "status": "solution-present",
+  "description": "The existing switching-support structure, with all candidates concrete, jointly satisfies actual concrete population, actual-grounding well-foundedness, contingent concrete dependence, actual reflexivity and necessary-concrete modal-union well-foundedness. A necessary concrete individual and an actual contingent concrete dependent exist; nevertheless no-contingent-concrete-support fails and there is no necessary concrete individual underived at every admitted world. This is one formal counterinterpretation to deleting the no-contingent-support premise, not a denial of bare necessary existence or a metaphysical possibility claim."
+}

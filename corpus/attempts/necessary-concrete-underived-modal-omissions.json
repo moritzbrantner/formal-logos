@@ -1,0 +1,20 @@
+{
+  "id": "ATTEMPT-NECESSARY-CONCRETE-UNDERIVED-MODAL-OMISSIONS",
+  "date": "2026-10-31",
+  "statement_ids": [
+    "STMT-NO-CONTINGENT-CONCRETE-SUPPORT",
+    "STMT-CONCRETE-NECESSARY-UNION-WF",
+    "STMT-NECESSARY-CONCRETE-UNDERIVED-AT",
+    "STMT-CONCRETE-UNDERIVED-UNION-OMISSION",
+    "STMT-CONCRETE-UNDERIVED-CONTINGENT-SUPPORT-OMISSION"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "Reused the original rotating/switching structures instead of inventing another support relation or ontology. All candidates are declared concrete in transparent Profile wrappers. Transported existing actual and union well-foundedness certificates through Subtype.val, and transported the rotating union failure via the section b \u21a6 \u27e8b, True.intro\u27e9. Reused old no-underivedness theorems. Inspected the old all-world contingent-dependence theorem but its simplification proof imports propext; proved the needed actual-world instance directly by cases instead. Each control retains every other nonlogical premise of the exact composed route and necessary concrete population; switching explicitly includes an actual contingent concrete dependent. Rejected treating these controls as rivals to necessary existence, treating actual-world foundation as modal-union foundation, and treating a necessary target as forcing a necessary supporter. Frozen advertised Challenge SHA256 7cc77e1d346b5965ce43e00e27b7c6686001840e2994cf349a83acbaebb000ac. CLI fallback; no shared preview/service running. See the existing integration note for scope and final verification. Added two exact finite-model registry records with eight projected evaluations each and reused Bool/Role enumeration certificates. Initial simplification of the explicit contingent witness introduced propext; rejected that proof term and replaced simplification with direct finite evaluation to retain a zero-axiom contract. No permitted-axiom weakening. Both the explicit witness simplification and the imported all-world dependence proof were checked for axiom provenance; the final control uses neither axiom-bearing proof. Final focused build passes; both independent Comparator/NanoDa checks pass with zero permitted axioms. Full finite-model registry verification passes (94 models,996 certificates,no axioms), including all sixteen new evaluations. Full build and result binding pass (716 bound,2 existing pins,0 mismatch); root routes byte-identical. Source manifest/generator/diff checks pass. Shared convention sourceRevision c104800c7aaeaea12d56f9093e71bdef6a2ce6fa.",
+  "blocker": "Both modal premises remain independent commitments in this composed profile. The controls show invalid premise deletion, not metaphysical viability. Population/dependence/actual-foundation/reflexivity minimality and a fully defended real-world grounding interpretation remain open.",
+  "evidence": [
+    "CONCRETE-UNDERIVED-UNION-OMISSION",
+    "CONCRETE-UNDERIVED-CONTINGENT-SUPPORT-OMISSION",
+    "NECESSARY-CONCRETE-UNDERIVED-COMPOSITION"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "STMT-CONCRETE-UNDERIVED-UNION-OMISSION",
+  "lean_declaration": "TruthCore.Models.NecessaryConcreteUnderivedControls.UnionOmission",
+  "paraphrase": "The existing rotating-root structure, with all candidates concrete, jointly satisfies actual concrete population, actual-grounding well-foundedness, contingent concrete dependence, actual reflexivity and no contingent concrete support of necessary existence. It contains a necessary concrete individual but fails necessary-concrete modal-union well-foundedness and has no necessary concrete individual underived at every admitted world. This is one formal counterinterpretation to deleting union foundation from the composed route, not a rival to bare necessary existence or a metaphysical possibility claim.",
+  "definition_ids": [
+    "DEF-ACTUAL-GROUNDING-WF",
+    "DEF-NONNECESSARY-ROOT",
+    "DEF-BRUTE-ROOT-RELATIVE-GROUNDING",
+    "DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY",
+    "DEF-INHABITED-CONCRETE-WORLD",
+    "DEF-NECESSARY-INDIVIDUAL-QUANTIFIERS",
+    "DEF-NECESSARY-INDIVIDUAL-DOMAIN",
+    "DEF-MODAL-FIXTURE-FRAME",
+    "DEF-KANT-MODAL-NECESSITY",
+    "DEF-KANT-MODAL-CONTINGENCY",
+    "DEF-KANT-ONTOLOGICAL-MODEL",
+    "DEF-ACTUAL-MODAL-REFLEXIVITY",
+    "DEF-NO-CONTINGENT-GROUND-OF-NECESSARY",
+    "DEF-WELL-FOUNDED-UNION-NECESSARY-SUPPORT",
+    "DEF-NECESSARILY-UNDERIVED",
+    "DEF-CONCRETE-SUPPORT-RESTRICTION",
+    "DEF-NO-CONTINGENT-CONCRETE-SUPPORT",
+    "DEF-CONCRETE-NECESSARY-UNION-WF",
+    "DEF-NECESSARY-CONCRETE-UNDERIVED-AT"
+  ],
+  "disambiguation_ids": [
+    "DISAMB-ACTUAL-VS-WHOLE-CARRIER-WF",
+    "DISAMB-NONNECESSARY-VS-CONTINGENT-ROOT",
+    "DISAMB-NECESSARY-INDIVIDUAL-SCOPE",
+    "DISAMB-THINKER-LOCAL-VS-GLOBAL-GROUNDING",
+    "DISAMB-EXISTENCE-ESSE-SUPPORT",
+    "DISAMB-NECESSARY-EXISTENCE-VS-UNDERIVED"
+  ]
+}

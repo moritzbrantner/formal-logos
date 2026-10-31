@@ -37,8 +37,8 @@ def NoContingentConcreteSupport (m : Profile W B) (w : W) : Prop :=
   NoContingentGroundOfNecessary (concreteOntic m) (concreteSupport m) w
 
 /-- The union over all admitted worlds of selected support edges between
-necessary concrete candidates is well-founded. Stronger than each world's
-acyclicity; it does not require edges to be invariant between worlds. -/
+necessary concrete candidates is well-founded. Acyclicity of each world's
+necessary-concrete relation does not imply this; edges need not be invariant. -/
 def ConcreteNecessaryUnionWF (m : Profile W B) (w : W) : Prop :=
   WellFoundedUnionNecessarySupport (concreteOntic m) (concreteSupport m) w
 

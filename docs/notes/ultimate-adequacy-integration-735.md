@@ -745,3 +745,40 @@ coverage for this exact composed profile remains separate work. For real-world a
 actual foundation, exclusion of contingent support for necessary existence,
 and cross-world union foundation independently. Neither actual-world
 well-foundedness nor no-self-production supplies the latter two conditions.
+
+
+#### Exact-profile independence of the two modal additions
+
+The separate controls `CONCRETE-UNDERIVED-UNION-OMISSION` and
+`CONCRETE-UNDERIVED-CONTINGENT-SUPPORT-OMISSION` now fill two of the preceding
+omission gaps. They reuse `TruthCore.Models.NecessarilyUnderived`'s rotating
+and switching structures, rather than substituting a new existential-support
+semantics. `allConcrete` retains their ontology/support and declares their
+candidate roster concrete. These are source-free formal interpretations.
+
+| Omitted condition | Conditions jointly retained | Failure certified |
+| --- | --- | --- |
+| Necessary-concrete modal union is well-founded | Actual concrete population, actual grounding WF, contingent concrete dependence, actual reflexivity, no contingent concrete supporter of a necessary target; necessary concrete population also holds | Rotating roots give no necessary concrete bearer without incoming concrete support at every admitted world. Modal union WF fails. |
+| No contingent concrete supporter of a necessary concrete target | Actual concrete population, actual grounding WF, contingent concrete dependence, actual reflexivity, necessary-concrete modal union WF; necessary concrete population and an actual contingent concrete dependent also hold | Switching contingent intermediaries support necessary targets. No necessary concrete bearer is permanently underived, even though the direct union among necessary concreta is well-founded. |
+
+The other logical premise, excluded middle, is unchanged; the controls themselves
+need no axioms. Neither control denies the bare necessary-being conclusion:
+both explicitly contain a necessary concretum. Consequently they locate debts
+in the strengthening to permanent concrete underivedness, not in the earlier
+necessary-existence theorem. They do not refute the added principles, certify
+metaphysical possibility, or establish a complete minimal premise set.
+
+The transport is explicit: actual and necessary-union WF restrict along
+`Subtype.val`; the rotating failure transports back along the all-concrete
+section `b ↦ ⟨b, trivial⟩`. No support edge, modal accessibility, or existence
+assignment is changed by that restriction. The new result types explicitly
+retain every other nonlogical premise in the composed theorem, so the generic
+omission controls are no longer merely suggestive analogies for this profile.
+There is no premise discharge and the root frontier remains unchanged.
+
+
+The exact profiles are also registered as `MODEL-CONCRETE-UNDERIVED-ROTATING`
+and `MODEL-CONCRETE-UNDERIVED-SWITCHING`. Projection theorems expose the joint
+certificates as eight exact evaluations per profile, with finite carrier
+enumerations reused from the original models. Registry evaluations do not
+establish the evaluated principles or close the frontier.
