@@ -82,3 +82,97 @@ true. Calibration/interpretation transport, scope projections and structural
 coverage are marked transcriptions. Actual applicability, source alignment and
 independent warrant remain OPEN; all prior Challenges and model fixtures are
 preserved.
+
+
+## Receiver-local continuation draft (2026-11-11; unpublished)
+
+**Status and scope.** Work was redirected by the coordinator before corpus
+registration or independent semantic challenge. This is a preserved research
+draft, not an integrated argument or reviewed provisional judgment. Baseline:
+origin/main `b9ed018a0edd65b2d89b39f37aadbaa824c8df0a`; owner/service preview
+`e02bd650c2f31160dd1f965b439b1c185cdb421c`. No source was newly materialized or
+read in this continuation. Source/interpretation findings above are reused,
+not recertified. The target remains STMT-SUBSISTENT-BEING-IS-INFINITE on the
+divine-attribute root route; no quantitative infinity conclusion is proposed.
+
+**Exact reuse.** The identity-scoped own-essence law and its exact old-target
+consumer already exist in
+`TruthCore.Results.Causality.EsseReceptionDefinitions.InfinityFromIdentityScope`.
+The current investigation does not claim that narrowing as new progress.
+Related/context/dossiers for the old target, both own-essence laws, the receiver
+potency law, limitation-only-through-reception, unlimited-esse-is-infinite and
+the global self-potency ban were inspected. The existing prior search and
+reception audit remain the source boundary; no failed source hunt was repeated.
+
+**Proposed conditional change.** Draft
+`TruthCore.Causality.ReceiverLocalInfinity.NoSelfPotencyAtIdentityReceivers f R`
+is exactly
+`∀ x r, esseOf x = essenceOf x → Received selected x r → ¬ R r r`.
+It restricts the existing receptive-potency exclusion to actual receivers of
+identity bearers, with no new sense, receiver existence, or infinity built in.
+The draft sole-premise `Strength.strength` restricts the old universal ban.
+The draft `Infinity.infinity` derives the EXACT old
+`SubsistentBeingIsInfiniteReading`, retaining limitation-only-through-reception,
+identity-scoped own essence, receiver-in-potency and unlimited-esse-is-infinite
+as its other four inputs. Given an identity bearer x and limitation, obtain r;
+own-essence and identity give r=esseOf x; receiver-in-potency gives R r r,
+contradicting the local ban. This is an adequate weakening, with no claim of
+absolute minimality, new applicability or improved independent warrant.
+
+**Exact structural controls.** The draft fixed Bool interpretation has identity
+bearer true unreceived, a distinct nonidentity bearer false whose esse is
+actually received at false, limited and not infinite, and R p a iff a=true.
+All five local-route premises hold, while global irreflexivity fails at true.
+Thus the candidate class and reception relation are both nonempty; reception
+of an identity bearer is absent, as the route itself requires. This is not a
+model of actual human souls or a metaphysical possibility claim. The old
+united-soul rival remains live as an interpretation issue for the broad
+own-essence law; the new local ban neither answers nor excludes that rival.
+
+The separate Unit interpretation has represented esse=essence, receipt in
+itself, receptive self-potency, limited esse and no Infinite bearer. The other
+four route inputs hold while the local ban and old target fail. Independently
+assigned Being/Respect potency is false in every respect (so existing PureAct
+holds) and Composite is false. This witnesses the **structural gap** when no
+bridge links receptive constitution to those predicates. It is not a model of
+fully interpreted subsistent being, actualized receptive constitution or the
+full Thomistic pure-act thesis. No strengthening that restores those intended
+commitments has been checked. In particular, neither the legacy not-both law
+nor a mere name for real composition can supply the missing interpretation.
+
+**Warrant and standing rival.** The positive rival account permits an actual
+receiver to retain its received act; this is the existing De ente-based
+actualized receptive-potency distinction, not unactualized potency. On the
+current encoding it can additionally assign self-reception to an identity
+candidate without legacy unactualized potency or Composite. Its unresolved
+price is compatibility with genuinely distinct receiver/act constitution:
+this is an OPEN semantic commitment, not a conflict with a demonstrated
+accepted floor item. The earlier source reasoning supports receptive roles
+for independently nonidentity intellectual substances; it does not establish
+the universal real-distinction bridge for an arbitrary identity candidate.
+The local theorem changes logical scope only. It supplies no independent
+reason to accept even its smaller exclusion domain. The broader premise
+warrant remains underdetermined on the evidence reused here.
+
+**Checks and next discriminating step.** Direct worker_env Lean elaboration
+passed for the new vocabulary, Infinity Solution and Controls Solution. The
+Strength Solution is an unverified draft. A first `decide` attempt on the
+finite certificate failed because no Decidable instance was synthesized;
+explicit constructor/case proofs replaced it and elaborated successfully. No Comparator, NanoDa, exact binding,
+corpus registration, generated imports/docs or final CI has run for these
+new files, so none is advertised as a mechanically verified corpus result.
+One service submission of the vocabulary received no diagnostics, bound to
+owner preview e02bd650 and content SHA256
+`b8ceb33d6296b3cce11063dcfd98176e704dd24940bb8ed823bcba398f99d025`;
+no repeated-edit performance comparison was completed. Preview is not final
+verification. Actual premise change: none; no corpus argument/result has been
+registered. No frontier closure or rival defeat is asserted.
+
+Reopening should first test a separately justified receiver-to-real-constitution
+bridge against the SAME pure-act/noncomposition witness, preserving the fact
+that actualized receiving need not entail unactualized potency. A merely
+conditional composition inclusion requires the real-distinction step to be
+justified as well. Then compare the added applicability obligation with the
+existing two open reception obligations before choosing a route. Completing
+registration/certification of the local draft is secondary to that warrant
+question and requires coordinator reassessment after the foundational pivot.
