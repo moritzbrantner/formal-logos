@@ -1,0 +1,6 @@
+{
+  "id": "5bcc3634-5295-4851-87e2-f8b2c8eb5a1e",
+  "label": "External mode audit one-mode assignments expose conjunction and bridge gaps",
+  "paraphrase": "Concrete propositional assignments: external movement and pulling true, other three modes false. Inclusive classification holds and legacy conjunctive classification fails; with no-intermediate false the old conjunction-to-contact bridge holds but the per-mode bridge fails. With no-intermediate true the classification and per-mode bridge jointly hold. These are logical-shape witnesses, not physical motion/contact models.",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.ExternalModesAudit.Controls"
+}

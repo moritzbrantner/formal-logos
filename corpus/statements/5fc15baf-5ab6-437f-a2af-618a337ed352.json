@@ -1,0 +1,6 @@
+{
+  "id": "5fc15baf-5ab6-437f-a2af-618a337ed352",
+  "label": "Each external locomotion mode separately entails no intermediate",
+  "paraphrase": "OPEN analyst decomposition: pulling entails no intermediate, pushing entails no intermediate, carrying entails no intermediate, and twirling entails no intermediate, all for the same selected case. Carrying/twirling reductions and physical contact remain unformalized. Stronger than the legacy conjunction-to-contact premise, and not attributed verbatim to Aristotle.",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.ExternalModesAudit.EachModeHasNoIntermediate"
+}

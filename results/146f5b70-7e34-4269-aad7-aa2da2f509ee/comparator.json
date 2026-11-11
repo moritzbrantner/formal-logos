@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Aristotle.Physics.ExternalModesAudit.Challenge",
+  "solution_module": "TruthCore.Results.Aristotle.Physics.ExternalModesAudit.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Aristotle.Physics.ExternalModesAudit.controls"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

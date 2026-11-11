@@ -1,0 +1,6 @@
+{
+  "id": "9e30c31b-31a5-4002-945d-ef31bd6049eb",
+  "label": "External locomotion has at least one of four modes, inclusive classification",
+  "paraphrase": "For the selected externally moved locomotion case, pulling or pushing or carrying or twirling holds. Inclusive alternatives; no exclusivity or existence of each kind asserted. Corrected logical-shape sibling of STMT-EXTERNAL-LOCOMOTION-HAS-FOUR-MODES. Opaque predicate parameters remain; no typed physical-motion formalization or certified root bridge.",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.ExternalModesAudit.SomeExternalMode"
+}

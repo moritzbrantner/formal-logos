@@ -1,0 +1,27 @@
+# Bounded source/encoding correction for issue #388; no new contact derivation.
+[batch]
+vocab = "TruthCore.Greek.Aristotle.Physics.ExternalModesAudit"
+results = "TruthCore.Results.Aristotle.Physics.ExternalModesAudit"
+
+[[statement]]
+id = "External locomotion has at least one of four modes, inclusive classification"
+lean = "SomeExternalMode"
+paraphrase = "For the selected externally moved locomotion case, pulling or pushing or carrying or twirling holds. Inclusive alternatives; no exclusivity or existence of each kind asserted. Corrected logical-shape sibling of STMT-EXTERNAL-LOCOMOTION-HAS-FOUR-MODES. Opaque predicate parameters remain; no typed physical-motion formalization or certified root bridge."
+
+[[statement]]
+id = "Each external locomotion mode separately entails no intermediate"
+lean = "EachModeHasNoIntermediate"
+paraphrase = "OPEN analyst decomposition: pulling entails no intermediate, pushing entails no intermediate, carrying entails no intermediate, and twirling entails no intermediate, all for the same selected case. Carrying/twirling reductions and physical contact remain unformalized. Stronger than the legacy conjunction-to-contact premise, and not attributed verbatim to Aristotle."
+
+[[statement]]
+id = "External mode audit one-mode assignments expose conjunction and bridge gaps"
+lean = "Controls"
+paraphrase = "Concrete propositional assignments: external movement and pulling true, other three modes false. Inclusive classification holds and legacy conjunctive classification fails; with no-intermediate false the old conjunction-to-contact bridge holds but the per-mode bridge fails. With no-intermediate true the classification and per-mode bridge jointly hold. These are logical-shape witnesses, not physical motion/contact models."
+
+[[argument]]
+id = "External mode audit one-mode counterexample and positive assignment"
+theorem = "controls"
+premises = []
+conclusion = "External mode audit one-mode assignments expose conjunction and bridge gaps"
+rule = "Explicit True/False valuation and elimination of false conjuncts"
+meaning = "Concrete propositional control only: one mode can hold without all four, and the old conjunction-to-contact bridge can hold with inclusive classification and contact false. The same mode assignment with contact true satisfies the per-mode bridge. No empirical counterexample to Aristotle, mode exclusivity, physical contact derivation, typed-motion applicability or root premise closure follows."

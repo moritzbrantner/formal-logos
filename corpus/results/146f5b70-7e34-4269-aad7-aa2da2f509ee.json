@@ -1,0 +1,11 @@
+{
+  "id": "146f5b70-7e34-4269-aad7-aa2da2f509ee",
+  "label": "External mode audit one-mode counterexample and positive assignment",
+  "argument_id": "c41bf22d-bf0c-4e4c-8185-d7d9c770fd03",
+  "challenge_module": "TruthCore.Results.Aristotle.Physics.ExternalModesAudit.Challenge",
+  "solution_module": "TruthCore.Results.Aristotle.Physics.ExternalModesAudit.Solution",
+  "theorem": "TruthCore.Results.Aristotle.Physics.ExternalModesAudit.controls",
+  "comparator_config": "results/146f5b70-7e34-4269-aad7-aa2da2f509ee/comparator.json",
+  "status": "solution-present",
+  "description": "Concrete propositional control only: one mode can hold without all four, and the old conjunction-to-contact bridge can hold with inclusive classification and contact false. The same mode assignment with contact true satisfies the per-mode bridge. No empirical counterexample to Aristotle, mode exclusivity, physical contact derivation, typed-motion applicability or root premise closure follows."
+}
