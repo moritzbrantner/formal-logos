@@ -13,7 +13,7 @@ def quasiRealistModel : Sig where
   Agent := Unit
   Sentence := Unit
   Moral := fun _ => True
-  TruthApt := fun _ => True
+  MinimallyTruthApt := fun _ => True
   RobustlyTruthApt := fun _ => False
   Holds := fun _ => False
   Accepts := fun _ _ => True

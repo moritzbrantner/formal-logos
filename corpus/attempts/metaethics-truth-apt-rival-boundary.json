@@ -1,6 +1,6 @@
 {
   "id": "61789a22-db32-5e2a-892b-d841a047b404",
-  "label": "Existing alternative endpoint used a raw universal quasi-realist reading as if incompatible with…",
+  "label": "Existing alternative endpoint used a raw universal quasi-realist reading as if incompatible with\u2026",
   "legacy_id": "ATTEMPT-METAETHICS-TRUTH-APT-RIVAL-BOUNDARY",
   "date": "2026-11-06",
   "statement_ids": [
@@ -10,7 +10,7 @@
   ],
   "kind": "derivation",
   "outcome": "succeeded",
-  "summary": "Existing alternative endpoint used a raw universal quasi-realist reading as if incompatible with robust universal aptness. Exact source types and prior countermodels show overlap with no moral contents and nonexhaustion with a moral content. Reused the existing checked answer-deviation result with the same raw source commitment and existing Geach witness to derive exact not-robust universal. Rerouted the existing alternative relation to that logical negation, preserving full raw rival as a premise and all source claims. Prior finite witnesses are now exported with bound properties; no complete-theory or new philosophical coverage claim. See docs/notes/metaethics-truth-apt-rival-boundary.md.",
+  "summary": "Existing alternative endpoint used a raw universal quasi-realist reading as if incompatible with robust universal aptness. Exact source types and prior countermodels show overlap with no moral contents and nonexhaustion with a moral content. Reused the existing checked answer-deviation result with the same raw source commitment and existing Geach witness to derive exact not-robust universal. Rerouted the existing alternative relation to that logical negation, preserving full raw rival as a premise and all source claims. Prior finite witnesses are now exported with bound properties; no complete-theory or new philosophical coverage claim. See docs/notes/metaethics-truth-apt-rival-boundary.md. Follow-up inventory on 2026-11-11 at main e02bd650 identified remaining #390 answer-map scope/asymmetry and unsupported sourced-cell issues; the coordinator redirected research before completion. Existing outcome/evidence refer only to the verified original batch. The linked note preserves exact remaining obligations and an explicitly unverified, unregistered local control draft; no revised table or philosophical conclusion was published.",
   "evidence": [
     "cd4754d1-b98b-5501-af80-5684b1c0014a",
     "6b47d826-33f2-579c-9e79-d53825ff59f6"

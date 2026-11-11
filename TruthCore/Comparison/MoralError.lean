@@ -59,13 +59,15 @@ open TruthCore.English.VanRoojen
 open TruthCore.Latin.Aquinas.SummaTheologiae
 open TruthCore.Metaethics
 
-/-- The shared signature of the moral-error questions. -/
+/-- The shared signature: minimal and robust aptitude are independent predicates.
+The field formerly called `TruthApt` is explicitly named `MinimallyTruthApt`;
+this is a field-name clarification, preserving the existing QR proposition. -/
 structure Sig where
   Agent : Type
   Sentence : Type
   Moral : Sentence → Prop
   /-- Has a truth value, in the thin sense the questions use. -/
-  TruthApt : Sentence → Prop
+  MinimallyTruthApt : Sentence → Prop
   /-- Has a robust (substantial) truth value. -/
   RobustlyTruthApt : Sentence → Prop
   Holds : Sentence → Prop
@@ -75,11 +77,11 @@ structure Sig where
 /-- Quasi-realism: moral sentences are minimally, not robustly, truth-apt
 (SEP §1.1). -/
 def QuasiRealist (s : Sig) : Prop :=
-  QuasiRealistMinimalTruthAptReading s.Moral s.TruthApt s.RobustlyTruthApt
+  QuasiRealistMinimalTruthAptReading s.Moral s.MinimallyTruthApt s.RobustlyTruthApt
 
 /-- Someone errs about some moral sentence. -/
 def MoralErrorOccurs (s : Sig) : Prop :=
-  SomeMoralError s.Accepts s.Moral s.TruthApt s.Holds
+  SomeMoralError s.Accepts s.Moral s.MinimallyTruthApt s.Holds
 
 /-- Quasi-realism admits moral error: its minimal truth and an actual moral
 error are jointly satisfiable. -/
