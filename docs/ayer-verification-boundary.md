@@ -121,3 +121,35 @@ resolves the source search above.
 
 - **Chapter VI and Ayer's "definition" reply.** Neither has an admissible
   witness.
+
+## Source-lead reconciliation, 2026-11-11 (assignment interrupted)
+
+The owner redirected the active work before a new primary passage could be
+materialized. No new Ayer attribution, answer-map cell, theory bundle or
+self-application theorem was added. O'Connor's media/export work remains
+explicitly deferred by the owner decision on #185 (2026-11-03).
+
+The initial source search checked these exact leads:
+
+- https://danielwharris.com/teaching/364online/weeks/13/Ayer.pdf
+  still returned HTTP 404 through the browsing fetch. Its indexed primary
+  text is a discovery lead, not a readable or pinned witness.
+- https://spot.colorado.edu/~heathwoo/phil3100,SP10/readings.html
+  is a faculty course reading list linking the chapter and specifying
+  pp. 102–113 as required reading. Its linked
+  https://www.colorado.edu/philosophy/heathwood/pdf/ayer.pdf returned
+  HTTP 404 through the browsing fetch. The reading list is navigation only.
+- https://www.humanas.unal.edu.co/crdle/Ingles/LINGUISTICA/005_Language_Truth_and_Logic.pdf
+  was readable through browsing but contains only six physical PDF pages:
+  title, copyright and contents, not the ethics chapter. Its contents locate
+  Chapter VI at printed pp. 136–157 in that Pelican pagination. Those contents
+  are not the chapter's argument or an admissible substitute for reading it.
+
+No library lending restriction was bypassed, no bibliography-only claim was
+created, and no extractor work was started. A future primary-text search can
+use these failed leads without repeating them, but the genuinely unavailable
+claim is limited to these URLs in this run; the search does not establish
+that no legitimately hosted ethics chapter exists. The next source step is
+to find and read a coherent Chapter VI witness, fixing its edition and printed
+pagination before attribution. The proposal/convention and weak-verification
+replies remain live as in the existing sections above.
