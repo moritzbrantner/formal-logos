@@ -2301,7 +2301,7 @@ is not merged; its PR owns the delivered-head CI disposition.
 
 ## Effect superiority, practical excellence and intrinsic source perfection (#1955; 2026-11-24)
 
-**Preliminary research checkpoint, not independently reviewed.** Continuation of
+This comparison continues
 [#1953](https://github.com/moritzbrantner/formal-logos/issues/1953) and #1737.
 Baseline: `61acfd5629cab58221fe148b034340c7af9278ff`. No new statement,
 source claim, definition, sense, Lean theorem, argument or result is registered.
@@ -2527,22 +2527,38 @@ weaken the permissive proposal; a defensible criterion of due versus
 freely communicable good and an independently warranted actual
 practical-content bridge would strengthen it.
 
-### 35. Review and publication boundary
+### 35. What can make the choice of a smaller gift good?
 
-This draft checkpoint adds only the present section to the canonical
-note. The seven recurring semantic-defect checks were addressed at
-author level: finite ranking controls only; matched scope; source
-orientation and prior pin distinguished; exact quantified comparison
-above; fixed-map stipulation disclosed; no existing sense or ID
-overloaded; open status retained. Independent semantic challenge,
-repository CLI reuse/novelty/semantics preflight, canonical validation
-and computed frontier-diff were not available in this chat connector
-workflow. No premise or result record changed; intended premise
-change: none. No formal frontier claim is made. Before ready/merge,
-reconcile against main and active #1953/#1737 work, run the
-canonical gates, obtain independent review, and persist any reviewed
-assessment in the appropriate existing attempt. Do not close #1955
-or the broader research on the strength of the preliminary test.
+Consider a printer who has undertaken to make a single accessible edition
+for a particular reader by Friday. On the last available press shift she can
+honor that undertaking, print several standard copies for other readers,
+or leave the press idle. Assume that the standard copies yield more total
+reading benefit, that the accessible edition meets an actual need, and
+that the other readers have no comparable claim on this shift. All three
+options include the forgone uses of the shift. A wholly competent
+execution is possible for either printing option.
+
+The reader's claim gives the printer a positive reason to choose the
+accessible edition. It also explains why choosing this end can exhibit
+fidelity even if it yields less total benefit. If the reader releases the
+claim beforehand, the benefit ranking and printing ability stay fixed
+while that particular reason falls away. Serving the reader's need can
+still be generous. To rank that generosity above using the shift for the
+other readers requires a judgment about their competing goods. Likewise,
+a rule that tracks valid claims can select the same edition. Attributing
+fidelity as a motive requires evidence that the printer acted on her
+understanding of what she owed. [Earlier waiver comparison](moral-governance-intellect-will.md)
+
+For a proposed creator, a prior promise to an existing reader cannot justify
+creating that very reader in the first place. The comparison shows what a
+reason concerning this recipient can contribute when its basis is available.
+A case for freely communicating a good still needs a reason applicable
+before the proposed gift, an account of permission across the complete
+alternatives including omission, and evidence that the same giver acted
+for that reason. A source that necessarily understands the end but produces
+through an independently operative disposition still fits the output.
+The invariant-good comparison above and the policy test in #1971 locate
+those remaining questions. [Policy and end requirement](will-versus-chance.md#end-requirement-policy-requirement-and-productive-fixity-2026-11-25)
 
 ## Research attempts citing this note
 
