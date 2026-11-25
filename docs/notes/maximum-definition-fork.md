@@ -1244,6 +1244,255 @@ actuality-to-being and their respective transfer premises. The assembly
 bridge. The carrier-wide naming converse `86d02b69` reaches even inactive
 carriers. [Attribute consumers and exact premises](root-route-modal-load.md#6-which-causal-reach-do-the-attributes-need-1937)
 
+### Can finite panels identify the same actual giver of esse?
+
+Fix one actual situation, one domain of bearers, the respect *esse*, and the same
+three predicates as `0881e859`. A candidate is an actual bearer *g* with no
+*y* above it in `MoreIn esse` (the comparison ranges over the full carrier).
+For an actual recipient *x*, *g* **covers** *x* if *x = g* or *g* actually gives
+*x* esse by the direct `CausesIn g x esse` relation. Equality exempts the giver
+from giving itself esse. An inactive carrier is outside the recipient tests.
+An actual maximum belongs to those tests even when it is also a candidate.
+A one-bearer domain can therefore satisfy the target without an outgoing edge.
+[Exact target and definitions](../../TruthCore/Latin/Aquinas/SummaTheologiae/PrimaPars/Question2/Article3QuartaVia.lean)
+
+**Apply #561 to panels.** For each finite set *S* of actual recipients, let
+*P(S)* be the actual maximal candidates covering every member. In
+`oneFinite_deRe` take the world type to be these panels, the individual type
+to be those candidates, presence to mean membership in *P(S)*, and the
+designated panel to be empty. Every panel is accessible in `component`.
+The union of two panels has exactly the intersection of their populations.
+This proves the required absence amalgamation even when that intersection
+is empty. The separate population premise says **every finite panel has a
+candidate**, including the empty panel, which requires an actual maximum.
+The conclusion gives one candidate present on every singleton, precisely
+the witness required by `MaximeEnsCausesBeingOfAllReading`. Conversely a
+witness of that reading covers every panel. This reuses the classical
+theorem with a new interpretation. No fact about populations of possible
+worlds supplies a fact about direct giving here.
+[Finite-hitting laws and proof](../../TruthCore/Results/Modal/FiniteHitting/Solution.lean)
+
+Two ways to obtain the witness have different evidential demands.
+
+- **One finite panel population.** Establish independently that every
+  candidate passing some pivot panel *T* belongs to a known finite list.
+  Only the candidates at *T* need that bound. A candidate passing *T ∪ S*
+  belongs to the list and covers *S*. Thus joint availability on finite
+  panels makes this a hitting list. With a list of *k* candidates at the
+  pivot, it suffices to establish joint availability on *T* enlarged by
+  any **at most k** recipients. If each listed candidate fails globally,
+  choose one missed actual recipient distinct from it per candidate. Their
+  union with *T* has empty population. Conversely an empty panel excludes
+  every global witness. In the zero-candidate case *T* already fails.
+- **Finite hitting.** More generally the hypothesis of `hitting_deRe`
+  asks for one fixed finite list from which **some member covers the whole
+  of each finite panel**. It implies population, and does not require that
+  any panel have finitely many eligible candidates. The same one-miss-per-member
+  test uses at most *k* recipients for a list of size *k*. A panel defeating
+  a proposed list refutes its hitting claim. Ruling out the target also
+  requires excluding unlisted witnesses. Without an independent reason for
+  this restriction, listing successes adds no warrant: a global witness
+  already gives a singleton hitting list. For a strict separation, give
+  every natural number actual maximal status under a flat comparison. Let
+  zero cover everyone and every positive *g* give directly to all *x < g*.
+  Every finite panel then has infinitely many candidates and `[0]` hits all.
+
+**Sharpness on the actual dictionary.** Take *k + 1* actual bearers for
+*k ≥ 1*, all maximal under an empty strict comparison. In cyclic order let
+each candidate cover everyone except its successor, using direct edges to
+the distinct bearers it covers. Every proper panel passes, since a missing
+recipient's predecessor covers the panel. The full panel fails. One pivot
+recipient has exactly *k* candidates, and all *k* additional recipients can
+be needed. With three bearers every pair passes and the triple fails.
+The full roster of *k + 1* names likewise needs *k + 1* recipients to defeat it.
+These are incidence controls for the target's exact quantifiers. They assume
+no degree ascent along a gift. An added exclusion of incoming causes at a
+maximum would rule out the positive edges into other maxima.
+
+**An independently exhaustive pivot.** In a bounded arithmetic example,
+ask which prime divides every entry of a ledger of positive integers. The
+pivot entry 30 fixes the entire list 2, 3, 5 by factorization, independently
+of which primes turn up in successful joint tests. Take the further entries
+42, 70 and 154. They retain 2, including in the full ledger. Replace 154 by
+105. Each triple still has a common prime (respectively 2, 3, 5 or 7), and
+the four together have none. The triple omitting the pivot even acquires
+the outsider 7. This is how a local exclusion can settle a question about
+a common identity despite unlimited possible primes. Divisibility has its
+own criterion of exhaustive decomposition. An inventory of givers observed
+at work lacks an analogous exclusion merely by being finite.
+
+For a bounded productive example, take a print workshop in which a specified
+two-color sheet is made by exactly two direct impressions, red from plate A
+and black from plate B. Grant an independently complete production record
+for **this sheet**: the initially blank sheet, both registered contacts and
+the sheet after each contact, with no interval open to another impression.
+The question is which plate actually deposited ink on every sheet in the
+batch. The pivot record exhausts A and B for that immediate role even if
+other plates worked elsewhere in the batch. A sheet printed only by B
+eliminates A; a third printed only by A eliminates B. The two sheets jointly
+with the pivot defeat both candidates. Two observed contacts in a record with
+unobserved intervals would leave the roster open. This stipulated example
+illustrates how evidence of a closed productive process can underwrite the
+bound. The ink marks identify an exercised role in producing an impression;
+the plates' own existence falls outside that question.
+
+**Which restriction has warrant at esse?** An actual underived bearer offers
+a more informative pivot than a catalogue of known effects. Suppose *m* is
+independently actual and maximal and no distinct candidate gives *m* esse.
+Then *P({m}) = {m}*. Joint availability only on pairs *{m,x}* suffices. An
+actual *x* distinct from *m* to which *m* does not give esse defeats this
+pair and the target. Two distinct maxima both excluding incoming gifts would
+themselves form a failing pair. With an independently actual and underived
+*m* alone, population of its singleton would force *m* to be maximal. That
+population still requires warrant. The existing exclusion `18561596` applies
+to each maximum under its premise. Its derivation `8bbe817d` invokes strict
+causal ascent, whose degree claim remains contested for gifts at esse.
+The singleton argument permits a local defense of underivedness without
+an ascent law. Once the pivot is fixed, however, claiming joint availability
+for every pair with *m* is equivalent to claiming *m* covers every actual
+bearer. It supplies no second reason for that coverage.
+[Maximum-exclusion proof and control](../../TruthCore/Results/Case/Catholicism/MaximalBeingCauseExclusion/Solution.lean)
+
+The positive metaphysical case is that a received act calls for a giver,
+and an act belonging to a bearer through itself supplies a principled
+stopping point. The existing selection argument identifies a single bearer
+among qualifying own-being givers under its individuation premises. To bound
+the list at an ordinary recipient, this argument would have to show why
+**every actual maximal direct giver of that recipient** qualifies. If the
+recipient is itself maximal, its equality option must also be counted.
+Being underived describes the absence of a giver to the bearer. Its maximality
+still requires that no bearer exceeds it on the selected esse comparison.
+With its coverage and adequacy premises the source-first degree argument
+bounds every actual bearer's represented degree by the source's. Passing to
+primitive maximality requires the calibration that any purported superior
+is actual and strictly higher on that same scale. A successful causal trace
+by itself cannot measure it. [Represented degree bound](../../corpus/arguments/fa840507-1db4-497d-a47a-260bbcd25dbc.json)
+Total giving by one principal excludes the need for a supplement, while
+another independently sufficient giver remains compatible with totality
+alone. Source selection and participation coverage can be taken directly on
+their recorded warrant. Repackaging them as a finite list gives no additional
+support. [One principal giver](#one-principal-giver-of-participated-existence)
+· [Individuation of own-being sources](de-ente-esse-source-1628.md#current-source-selection-judgment-identity-and-the-nature-being-multiplied-2026-11-17)
+
+**A rival can fail locally or escape every finite test.** A partition with
+exclusive suppliers can grant direct production within each domain and deny
+joint availability across them. Directly tracing the same eligible supplier
+to two allegedly exclusive recipients would defeat that particular split.
+At the opposite extreme, let all natural numbers be actual, with flat esse
+comparison, and stipulate that *g* directly gives to *x* exactly when *x < g*.
+This causal direction is asymmetric. Every finite panel passes (its greatest
+member suffices for a nonempty panel), but *g + 1* escapes *g*. Every pivot
+admits infinitely many larger candidates. Any proposed finite list misses
+a recipient above its greatest member. This model, checked below, shows the
+logical price of surviving **all** finite panels without a common giver:
+each panel must retain infinitely many eligible candidates, and every fixed
+finite list can be jointly defeated. The acyclic but unterminated series of
+incoming gifts in this example challenges any interpretation requiring an
+underived source. The model stipulates direct gifts and a flat degree scale.
+It supplies no observation of such a series, and it conflicts with strict
+esse ascent. A general plural account need incur none of this infinite
+structure if it rejects joint availability on a particular panel.
+
+**Provisional judgment and next test.** The inference to one giver is sound
+under the finite-pivot or finite-hitting conditions. The pivot test makes
+the stronger source-first judgment answerable to a specific exclusion. The
+two-domain cases above warrant common production or support in their local
+respects. They give no independent roster of maximal direct givers at esse,
+or direct existential gift to all the recipients of an arbitrary finite panel.
+At that scope the common-giver premise remains conditional on the substantive
+participation and selection commitments. Test one actual recipient of allegedly
+received esse: establish whether it is maximal itself, identify what warrants
+an immediate existential gift to it, and ask whether any distinct supplemental
+or independently sufficient maximal giver could qualify on that same account.
+An exhaustive answer fixes the pivot test; one missed actual recipient for
+each survivor yields a decisive finite failure. A trace of the candidate's
+direct productive contribution across the alleged partition favors common
+supply for that panel. An ancestral path alone still needs a same-relation
+composition premise to yield an immediate edge.
+
+The consumer `678ff65f` retains seven other inputs, including forward naming
+`1ec205ed`, to name this very witness. For any already named God, `d8529011`
+uses God-maximality, ascent and the identity split to identify it with this
+giver. Perfection `1c648123` and goodness `4c30239f` then require
+actuality-to-being and their respective transfer premises. Assembly
+`827fa9cd` retains the other six attribute arguments and nine-attribute
+sufficiency. Restricting panels to actual recipients supplies no carrier-wide
+converse for `86d02b69`. The application below is a local Lean check; no new
+corpus argument or source attribution is registered.
+[Exact same-bearer consumer premises](root-route-modal-load.md#6-which-causal-reach-do-the-attributes-need-1937)
+
+<details>
+<summary>Lean application to the existing #561 declarations and actual-recipient target</summary>
+
+```lean
+import TruthCore.Results.Modal.FiniteHitting.Solution
+import TruthCore.Latin.Aquinas.SummaTheologiae.PrimaPars.Question2.Article3QuartaVia
+
+open TruthCore.Modal.FiniteHitting
+open TruthCore.Results.Modal.FiniteHitting (oneFinite_deRe hitting_deRe)
+open TruthCore.Case.Catholicism.StageOne.NecessaryIndividual
+open TruthCore.Latin.Aquinas.SummaTheologiae
+
+namespace ActualPanel
+variable {B R : Type} (A : B → R → Prop) (M : R → B → B → Prop)
+    (C : B → B → R → Prop) (e : R)
+
+abbrev Actual := {x : B // A x e}
+abbrev Candidate := {g : B // IsMaximumIn A M e g}
+abbrev Panel := Finset (Actual A e)
+def passes (g : Candidate A M e) (s : Panel A e) : Prop :=
+  ∀ x ∈ s, x.val = g.val ∨ C g.val x.val e
+
+theorem unionLaw : AbsenceAmalgamation (component (Panel A e)) (passes A M C e) ∅ := by
+  classical
+  intro u v _ _
+  exact ⟨u ∪ v, trivial, fun g h =>
+    ⟨fun x hx => h x (Finset.mem_union_left _ hx),
+     fun x hx => h x (Finset.mem_union_right _ hx)⟩⟩
+
+theorem extract (h : DeRe (component (Panel A e)) (passes A M C e) ∅) :
+    MaximeEnsCausesBeingOfAllReading A M C e := by
+  obtain ⟨g, hg⟩ := h
+  refine ⟨g.val, g.property, ?_⟩
+  intro x hne hx
+  exact (hg {⟨x, hx⟩} trivial ⟨x, hx⟩ (Finset.mem_singleton_self _)).resolve_left hne
+
+example (h : Hitting (passes A M C e)) : MaximeEnsCausesBeingOfAllReading A M C e :=
+  extract A M C e (hitting_deRe _ ∅ h (unionLaw A M C e))
+
+example (h : ∀ s, ∃ g, passes A M C e g s) (f : OneFinite (passes A M C e)) :
+    MaximeEnsCausesBeingOfAllReading A M C e :=
+  extract A M C e (oneFinite_deRe _ ∅ (fun s _ => h s) (unionLaw A M C e) f)
+
+example (m : Candidate A M e) (excludes : ∀ g, g ≠ m.val → ¬ C g m.val e)
+    (pairs : ∀ x : Actual A e, ∃ g : Candidate A M e,
+      (m.val = g.val ∨ C g.val m.val e) ∧ (x.val = g.val ∨ C g.val x.val e)) :
+    MaximeEnsCausesBeingOfAllReading A M C e := by
+  refine ⟨m.val, m.property, ?_⟩
+  intro x hne hx
+  obtain ⟨g, hm, hg⟩ := pairs ⟨x, hx⟩
+  have he : g.val = m.val := by
+    by_contra h
+    exact (excludes g.val h) (hm.resolve_left (Ne.symm h))
+  simpa only [he] using hg.resolve_left (fun eq => hne (eq.trans he))
+
+-- Every number is actual and maximal on the flat comparison; a larger giver
+-- supplies each strictly smaller recipient, and equality covers itself.
+example : (∀ s : Finset ℕ, ∃ g : ℕ, ∀ x ∈ s, x = g ∨ x < g) ∧
+    ¬ MaximeEnsCausesBeingOfAllReading (fun (_ : ℕ) (_ : Unit) => True)
+        (fun _ _ _ => False) (fun g x _ => x < g) () := by
+  constructor
+  · intro s
+    exact ⟨s.sup id, fun x hx => (Finset.le_sup (f := id) hx : x ≤ s.sup id).eq_or_lt⟩
+  · rintro ⟨g, _, h⟩
+    have := h (g + 1) (by omega) trivial
+    dsimp at this
+    omega
+end ActualPanel
+```
+
+</details>
+
 ## Research attempts citing this note
 
 - [Batch certification of eight exploration maps deriving eight bare root-path premises from deeper…](../../corpus/attempts/round2-perfection-primacy.json)
