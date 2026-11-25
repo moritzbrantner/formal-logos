@@ -2368,7 +2368,7 @@ and 3, no strict A comparison is possible, even if there is strict E
 variation. Under 4 and 2, strict E variation forces a failure of 3 at
 some pair. Under 4 and 3, strict E variation forces a failure of 2.
 Neither of the reflection rules is a consequence of the definitions.
-If A is replaced by F, step 2 is an even more restrictive assumption.
+Replacing A by F tests whether a better product requires better execution relative to the adopted end. Each reflection rule needs its own warrant.
 If P is replaced by R, invariance needs fresh warrant.
 
 The following matched controls use three labeled comparison situations.
@@ -2559,6 +2559,70 @@ for that reason. A source that necessarily understands the end but produces
 through an independently operative disposition still fits the output.
 The invariant-good comparison above and the policy test in #1971 locate
 those remaining questions. [Policy and end requirement](will-versus-chance.md#end-requirement-policy-requirement-and-productive-fixity-2026-11-25)
+
+### 36. Which account of goodness requires choosing the greatest feasible good? (#1955)
+
+Grant one producer four feasible complete decisions. Hold fixed what
+counts as care due to each created beneficiary and the ranking of
+created benefit among the outcomes in which all receive that care.
+
+| Decision | Outcome | Satisfies every actual beneficiary’s due claim | Also maximizes created benefit among the eligible options |
+| --- | --- | --- | --- |
+| O | Create no beneficiary | Yes | No |
+| A | Create one and provide due care | Yes | No |
+| B | Create two and provide due care to both | Yes | Yes |
+| C | Create two and withhold due care from one | No | No |
+
+The stipulated ranking is O < A < B. C is ineligible before the
+maximization comparison. A rule requiring due care for every actual
+beneficiary permits O, A and B on that criterion. Adding the obligation
+to select a greatest eligible outcome selects B. Withholding care in C
+has an existing patient. Including the interests of possible beneficiaries
+or imposing impersonal beneficence could change the comparison, given
+an argument for that wider standard. The table answers no question about
+the actual distribution of suffering.
+
+Now vary the proposed ground of goodness while preserving those four
+decisions, the ranking, and the due-care judgments. Someone who takes
+evaluative truths as necessary and primitive can endorse either policy.
+A proponent of divine-nature goodness likewise needs a reason why
+expressing that nature requires maximizing created value, or a reason
+why a nonmaximal expression can be wise and generous. Learning a
+beneficiary’s needs without theology concerns access to the good.
+Holding that a decree cannot make deprivation good concerns independence
+from voluntary choice. Either thesis can be held while attributing the
+good’s being to divine nature. Ontic independence from that nature is a
+third, substantive thesis. A necessary normative truth could constrain
+what counts as permissible without removing the producer’s capacity
+to perform the act. [Normative standing and the origin of a claim](moral-governance-intellect-will.md)
+
+The immanent due-good account has a concrete advantage in explaining
+what counts as a defect in C through the good of that recipient. A
+natural-kind account can use the same explanation of flourishing and
+still owes a reason why another agent must secure it. A realist about
+necessary norms can supply that practical requirement as a basic
+truth. Its primitiveness alone gives no argument against it. An account
+in terms of ideal attitudes owes a well-defined, nonempty class of
+competent assessors and grounds for trusting their verdicts here.
+Distinguishing preexisting goodness from command-grounded obligation
+also allows a theist to deny that arbitrary commands set the value
+ranking. The participation proposal can relate the good of the patient
+to the source of its being, conditional on the transfer premises.
+Coextension with actuality alone does not establish identity or moral
+benevolence. The same tests of scope and explanatory adequacy apply to
+each primitive commitment. [Finite goods and their source](wielenberg-making-account.md) · [Owner’s matched comparison](https://github.com/moritzbrantner/formal-logos/issues/1955#issuecomment-7143785792)
+
+The strongest remaining objection asks whether an unsurpassably good
+chooser could actually select A when B dominates it as a complete
+decision. Both accounts exclude A if they also grant that a perfect
+chooser must avoid dominated decisions. Showing B yields more created
+benefit establishes only the first ranking in the table. The next
+test is what about the source’s own end could make communicating good to
+this recipient positively excellent while permitting omission or a
+different gift. An independently warranted obligation of impersonal
+beneficence applying to those very alternatives would count against
+the permission. Identifying an actual operative reason for this giver
+is the further application pursued in #1953.
 
 ## Research attempts citing this note
 
