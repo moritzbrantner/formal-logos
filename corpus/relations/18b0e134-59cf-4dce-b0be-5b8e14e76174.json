@@ -1,0 +1,12 @@
+{
+  "id": "18b0e134-59cf-4dce-b0be-5b8e14e76174",
+  "label": "The general passage premise strengthens its thought-onset version",
+  "subject_kind": "statement",
+  "subject_id": "8c406b05-97d3-4a12-8ac8-cdb0a57b86c1",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "c0d4fbbb-1842-47d4-947f-7dfd004c4737",
+  "verification_result_id": "72fd4ba4-6bb6-478a-ad8f-9a77df322c4d",
+  "strictness_result_id": "89d14255-3989-4c06-a346-c411fca5eaa0",
+  "note": "Same parameters; the weak version adds the antecedent that the respect is an occurrent-thought respect. Control.ThoughtOnlyMotion: thought and place both arise, only the thought onset is moved."
+}

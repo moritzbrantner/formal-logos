@@ -1,0 +1,10 @@
+{
+  "id": "dd7d25a5-add2-4489-bcc2-dabf864d6322",
+  "label": "Self-motion at thought onset is a rival to no self-motion in the same respect",
+  "subject_kind": "statement",
+  "subject_id": "17493683-fd0f-46ed-86d0-5d9fa2f1c927",
+  "predicate": "alternative_to",
+  "object_kind": "statement",
+  "object_id": "079b53bf-a222-5dfc-b8df-7419f9e98030",
+  "note": "Contradicts the instance at thought respects of no self-motion in the same respect. Mechanism: the thinker passes to thinking by itself (the knower contemplates when he wishes; the will moves itself), so the series of movers can stop at a finite thinker. Independent support (unread leads): De Anima II.5 417b24; Phaedrus 245c; Laws X; ST I-II q.9 a.3; SCG I.13. Relevance: on the first-personal support the witness of the floor content is a thought onset, so the prima via's downstream premises must hold exactly there. Aquinas's reply that the will moves itself only in another respect (willing the end moves it to will the means) is a next test, not a refutation here. Control.SelfMovingThinker satisfies every premise of the first-personal support together with this rival."
+}

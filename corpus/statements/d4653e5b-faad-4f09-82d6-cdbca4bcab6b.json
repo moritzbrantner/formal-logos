@@ -1,0 +1,13 @@
+{
+  "id": "d4653e5b-faad-4f09-82d6-cdbca4bcab6b",
+  "label": "Every respect the subject perceives a being as acquiring is bearer-real",
+  "paraphrase": "Open premise, analyst formulation, attribution deferred: the respects the selected subject perceives beings as acquiring (heat, a place) are bearer-real: their acquisition is a change in the perceived being itself. Local motion counts: the moving body itself changes.",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.PerceivedRespectsAreBearerReal",
+  "definition_ids": [
+    "6c9d2576-ecc3-4f7d-98db-98c18be858ca",
+    "2f736415-02b1-4428-9572-61cd481de934"
+  ],
+  "disambiguation_ids": [
+    "e7ea2b70-3221-4f7d-b21d-5873c545a041"
+  ]
+}

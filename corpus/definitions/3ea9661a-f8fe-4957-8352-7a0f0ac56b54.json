@@ -1,0 +1,9 @@
+{
+  "id": "3ea9661a-f8fe-4957-8352-7a0f0ac56b54",
+  "label": "Etiological consumer function present (Selected) and the etiological exclusion",
+  "term": "etiological consumer function present (Selected)",
+  "definition": "Selected e: the consumer-function profile e includes some function from a history of selection or learning. A parameter of EtiologicalExclusion, constrained only by it: whatever has intellect has such a function, and some altogether immaterial bearer has none. Whether an eternal, unchanging bearer lacks such a history is not fixed by the vocabulary: EtiologicalExclusion constrains neither eternity nor immutability, and 'eternity implies no selected function' is an OPEN bridge (docs/notes/chinese-room.md). The first conjunct, that intellect requires such a function, is open as well.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.EtiologicalExclusion",
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+}

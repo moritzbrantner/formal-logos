@@ -1,0 +1,12 @@
+{
+  "id": "63a8f643-0f2a-4cf2-9815-7af14b9ae192",
+  "label": "Thought onsets are being moved, from the general passage premise (inference)",
+  "input_statement_ids": [
+    "8c406b05-97d3-4a12-8ac8-cdb0a57b86c1"
+  ],
+  "output_statement_id": "c0d4fbbb-1842-47d4-947f-7dfd004c4737",
+  "rule": "Instantiation at thought respects",
+  "meaning": "The general passage premise gives its thought-onset version. Registered as a strength order; Control.ThoughtOnlyMotion makes it strict. An instance, not a new derivation.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "6c9d2576-ecc3-4f7d-98db-98c18be858ca",
+  "label": "EVIDENT_1, perceptual datum: the subject perceives some being as acquiring some respect",
+  "term": "evident to the senses (perceptual datum)",
+  "definition": "`PerceivesAcquisition b r`: the selected subject perceives b as acquiring r (as a ball is seen to come to a place, or wood felt to become hot). The datum is that some such perceiving occurs. Whether what is so perceived acquires r is the separate veridicality premise, which is the one the vat scenario targets. This is the reading of 'evident to the senses' (sensu constat) in the warrant of STMT-SOMETHING-IS-MOVED-IN-THIS-WORLD, not part of that statement's Lean type. The encoded datum is a perceived acquisition (a snapshot reading: earlier lacking, later having); on readings where change itself is perceived (motion as a common sensible perceived per se, or extensionalist accounts of the specious present) the datum is a perceived changing, and only the potency step remains unperceived. The named Lean declaration is the datum premise, which takes the primitive PerceivesAcquisition as a parameter.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.PerceivesSomeAcquisition",
+  "note": "Analyst formulation for the vat-robustness diagnostic (owner direction 2026-11-28, Lane 6), attribution deferred. See docs/notes/vat-robustness.md.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "PerceivesAcquisition b r says that the selected subject has a perceiving that presents b as acquiring r.",
+    "examples": [
+      "Seeing a ball roll to a place."
+    ],
+    "exclusions": [
+      "Being correct (veridicality is separate).",
+      "Thinking that b acquires r without perceiving it."
+    ],
+    "open_obligations": [
+      "Veridicality and bearer-reality of perceived respects are separate open premises."
+    ]
+  }
+}

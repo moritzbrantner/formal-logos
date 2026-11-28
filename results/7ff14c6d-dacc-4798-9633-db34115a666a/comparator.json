@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Alternatives.ChineseRoom.Challenge",
+  "solution_module": "TruthCore.Results.Alternatives.ChineseRoom.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Alternatives.ChineseRoom.gradeClosureFailsCausalPower"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

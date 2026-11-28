@@ -1,0 +1,35 @@
+{
+  "id": "8960b25b-d2f5-49e3-a6a3-292dfc6735c1",
+  "label": "Perceived passages are being moved, from the general passage premise",
+  "premise_statement_ids": [
+    "8c406b05-97d3-4a12-8ac8-cdb0a57b86c1"
+  ],
+  "conclusion_statement_id": "c1ec7d06-9d10-4fb1-9171-adde3bcf82af",
+  "inference_ids": [
+    "ea6db512-2016-4d12-b9ce-b88c7c923a06"
+  ],
+  "meaning": "The general passage premise gives its perceived-passage version. Registered as a strength order; Control.ComputationalVat makes it strict. An instance, not a new derivation.",
+  "definition_ids": [
+    "2f736415-02b1-4428-9572-61cd481de934",
+    "348efcc1-22eb-428b-b5c7-41a959667296",
+    "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011",
+    "6c9d2576-ecc3-4f7d-98db-98c18be858ca",
+    "965349d3-1c28-483a-9187-e8f88a467e4c",
+    "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
+  ],
+  "disambiguation_ids": [
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "b78ea957-23e7-48e1-a3a3-62582b171036",
+    "e7ea2b70-3221-4f7d-b21d-5873c545a041"
+  ],
+  "weakening": true,
+  "sense_bridges": [
+    {
+      "term": "PRESENT_CHANGE",
+      "from": "3f6a1115-7a9e-440d-80a3-53a6c29d205b",
+      "to": "169c36ba-1a91-4325-8cbe-6b7f6255c06d",
+      "statement_id": "8c406b05-97d3-4a12-8ac8-cdb0a57b86c1"
+    }
+  ]
+}

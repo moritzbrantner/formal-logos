@@ -1,0 +1,49 @@
+{
+  "id": "1729243a-952c-4369-a775-d15f6a59917e",
+  "label": "Computational-functionalist rival over its exclusion, with program functionalism as delta",
+  "subject_kind": "statement",
+  "subject_id": "c4daed8a-e519-469b-bf6d-2c4da76edb1d",
+  "predicate": "strength_comparison",
+  "object_kind": "statement",
+  "object_id": "7b0d138c-52f2-4d89-805b-b187a346322e",
+  "comparison_spec": "TruthCore.Alternatives.ChineseRoom.computationalRivalComparison",
+  "delta_statement_id": "33505359-306b-4208-b686-8c388a23d482",
+  "background_statement_ids": [],
+  "evidence_result_ids": {
+    "equivalence": "60247a91-8c3b-4783-b883-849a97a625c5",
+    "implication": "f2e15dbb-7f0c-4c4e-9165-59becf9173e5"
+  },
+  "statement_parameter_indices": {
+    "stronger": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "weaker": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "delta": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "note": "No background: on the same frame and predicates the full rival is exactly the computational exclusion plus computational functionalism. The delta is stated without the exclusion and is non-degenerate (controls conjunct 6 satisfies the exclusion and violates it). The room refutations bear only on this delta."
+}

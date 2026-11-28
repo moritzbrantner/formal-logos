@@ -1,0 +1,12 @@
+{
+  "id": "85e713ac-2d44-4b06-a15a-e0e81a9c6d81",
+  "label": "Systems reply's price, from computational functionalism and the internalized room",
+  "argument_id": "0c485cb9-24e7-4503-8c4a-3e2d2f67e7bb",
+  "challenge_module": "TruthCore.Results.Alternatives.ChineseRoom.Challenge",
+  "solution_module": "TruthCore.Results.Alternatives.ChineseRoom.Solution",
+  "theorem": "TruthCore.Results.Alternatives.ChineseRoom.systemsReplyPrice",
+  "comparator_config": "results/85e713ac-2d44-4b06-a15a-e0e81a9c6d81/comparator.json",
+  "status": "solution-present",
+  "description": "Near-transcription (instantiation): the proof applies computational functionalism once, at the realized system and the speaker, and repackages it with the verdict. Like the identification refutation, it is a one-step instance of an open rule; its conclusion keeps its role as the recorded alternative to inheritance.",
+  "transcription": "instantiation"
+}

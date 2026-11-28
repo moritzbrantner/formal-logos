@@ -1,0 +1,16 @@
+{
+  "id": "20ab4640-673f-49a4-9e4e-236f0f62c75e",
+  "label": "Every perceiving of an acquisition by the subject is veridical",
+  "paraphrase": "Open premise, analyst formulation, attribution deferred: whatever the selected subject perceives as acquiring a respect does acquire it within the present (PRESENT_CHANGE_1). This is the premise the brain-in-a-vat scenario targets: in the disembodied interpretation (Control.DisembodiedThinker) the subject perceives a body arriving that never arrives. The global form is stronger than one veridical perceiving, which would already contain the conclusion's witness.",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.VeridicalAcquisitionPerception",
+  "definition_ids": [
+    "6c9d2576-ecc3-4f7d-98db-98c18be858ca",
+    "348efcc1-22eb-428b-b5c7-41a959667296",
+    "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011",
+    "965349d3-1c28-483a-9187-e8f88a467e4c"
+  ],
+  "disambiguation_ids": [
+    "b78ea957-23e7-48e1-a3a3-62582b171036",
+    "e7ea2b70-3221-4f7d-b21d-5873c545a041"
+  ]
+}

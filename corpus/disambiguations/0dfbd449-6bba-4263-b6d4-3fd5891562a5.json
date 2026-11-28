@@ -1,0 +1,25 @@
+{
+  "id": "0dfbd449-6bba-4263-b6d4-3fd5891562a5",
+  "label": "Same formal structure: same program or same behaviour",
+  "term": "same formal (transition) structure",
+  "term_label": "SAME_FORMAL_STRUCTURE",
+  "resolution": "SAME_FORMAL_STRUCTURE_1 is same program: isomorphic transition structures. SAME_FORMAL_STRUCTURE_2 is same behaviour: the same accepted transcripts. The first implies the second (sameProgram_sameBehaviour) and not conversely (behaviour_not_program), so supervenience on behaviour is the stronger thesis (behaviourFixes_programFixes). The room stipulates SAME_FORMAL_STRUCTURE_1 between the man (or the system he runs) and the speaker; program functionalism, bearer identification and internalization use it; SAME_FORMAL_STRUCTURE_2 appears only in UNDERSTANDING_2 and the controls. The systems reply turns on a further distinction this disambiguation records: the program a bearer realizes as a whole (org) versus a program realized by a system it realizes (Internalization).",
+  "sense_definition_ids": [
+    "2d12e637-4a2b-44a9-8178-52272554eaf4",
+    "19deb631-a8e0-48e1-ac5e-c755c94762b7"
+  ],
+  "senses": [
+    {
+      "id": "6e46862b-33de-4827-96e8-e1be9953978b",
+      "label": "SAME_FORMAL_STRUCTURE_1",
+      "definition_id": "2d12e637-4a2b-44a9-8178-52272554eaf4",
+      "lean_declaration": "TruthCore.Alternatives.ChineseRoom.SameProgram"
+    },
+    {
+      "id": "40e8da42-c0b9-4b36-8115-d57792bd3ef1",
+      "label": "SAME_FORMAL_STRUCTURE_2",
+      "definition_id": "19deb631-a8e0-48e1-ac5e-c755c94762b7",
+      "lean_declaration": "TruthCore.Alternatives.ChineseRoom.SameBehaviour"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "d3d6c8be-0909-4b0b-a114-8453a8884cc3",
+  "label": "HAS_INTELLECT_1 not closed upward along grades, from the etiological exclusion",
+  "argument_id": "66e0fe6b-b9bf-4a74-bfea-feb1fb4eab05",
+  "challenge_module": "TruthCore.Results.Alternatives.ChineseRoom.Challenge",
+  "solution_module": "TruthCore.Results.Alternatives.ChineseRoom.Solution",
+  "theorem": "TruthCore.Results.Alternatives.ChineseRoom.gradeClosureFailsEtiological",
+  "comparator_config": "results/d3d6c8be-0909-4b0b-a114-8453a8884cc3/comparator.json",
+  "status": "solution-present",
+  "description": "Substantive contrapositive of the case grade argument (result 5ae23956): the etiological exclusion with 5854ef2b and 44000fce yields the negation of 0bdb0436. It is not a restatement of its conclusion: the premise bundle is strictly stronger than the negation of 0bdb0436. But controls conjunct 8 certifies that, with the frame's profiles free, the etiological exclusion is satisfiable exactly when some altogether immaterial bearer lacks intellect (the negation of STMT-IMMATERIAL-IS-INTELLECTUAL), by an intended witness (a selection history for every bearer except the altogether immaterial one). So the route relocates the dispute into the exclusion and adds no warrant beyond it. Conjunct 9 certifies the same relocation on the case side: with the grade order free, 0bdb0436 with 44000fce is satisfiable exactly when the source reading holds (given 5854ef2b). The classification of 5ae23956 is issue #2202."
+}

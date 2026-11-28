@@ -1,0 +1,10 @@
+{
+  "id": "685053c5-5598-4966-bc49-c715b6cdd320",
+  "label": "The room with bearer identification refutes the computational-functionalist rival",
+  "subject_kind": "argument",
+  "subject_id": "e0848889-dbec-483b-8810-592cf2dbd1fd",
+  "predicate": "refutes",
+  "object_kind": "statement",
+  "object_id": "c4daed8a-e519-469b-bf6d-2c4da76edb1d",
+  "note": "Conditional refutation through the rival's first conjunct only: it counts only when the speaker's understanding, the room verdict and bearer identification are established, and none is. Even if counted it would not defend STMT-IMMATERIAL-IS-INTELLECTUAL: 5b8f638c and the three exclusions remain unrefuted alternatives, and the computational exclusion, the rival's weak version, is untouched."
+}

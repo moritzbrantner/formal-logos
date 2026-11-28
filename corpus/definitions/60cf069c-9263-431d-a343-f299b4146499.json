@@ -1,0 +1,9 @@
+{
+  "id": "60cf069c-9263-431d-a343-f299b4146499",
+  "label": "UNDERSTANDING_1: the bearer itself grasps the content (intrinsic, original intentionality)",
+  "term": "understanding (intrinsic)",
+  "definition": "UnderstandsIntrinsically F x q: x itself actually understands q (original intentionality), the sense of DEF-UNDERSTANDS (0fa78db2) applied to a content of the symbols. Example: the native speaker understanding Chinese. Counterexample, if the room verdict holds: the man following the rulebook. Not behavioural competence (UNDERSTANDING_2) and not derived intentionality (UNDERSTANDING_3); not the power HAS_INTELLECT_1 (88bc0655), which this frame does not contain.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.UnderstandsIntrinsically",
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+}

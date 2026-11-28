@@ -1,0 +1,14 @@
+{
+  "id": "c5333f96-7189-4eae-8a5e-423ba98c757a",
+  "label": "HAS_INTELLECT_1 not closed upward along grades, from the etiological exclusion (inference)",
+  "input_statement_ids": [
+    "e270fe38-5013-4b09-8444-77e385e32747",
+    "5854ef2b-41dd-5617-99d2-f53a850c35fd",
+    "44000fce-47be-5597-b176-61e2f270199c"
+  ],
+  "output_statement_id": "bf35851e-f413-4a61-b2f4-dce6da0a8a72",
+  "rule": "Existential elimination, universal instantiation of the top-grade and grade-closure premises, and modus tollens",
+  "meaning": "The etiological exclusion, with the case's own premises that something has intellect and that the altogether immaterial is at the top grade, denies grade closure: the altogether immaterial bearer that lacks the exclusion's necessary condition is at least as immaterial as an intellectual exemplar and lacks intellect.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "ec66dff1-81d6-4fbd-beaa-de1845a871ec",
+  "label": "Formal transition structure (Program): a DFA on its own state type over a symbol alphabet",
+  "term": "formal transition structure (Program)",
+  "definition": "Program α: a state type with a deterministic automaton over the symbol alphabet α (Mathlib DFA: start state, transition function, accepting states). It is what a rulebook fixes: which state follows which on which symbol, and which transcripts count as correct. A question-answering program is represented by the recognizer of the transcripts it treats as correct exchanges (the standard encoding of a transducer as a recognizer of input/output pairs). Example: the memorized Chinese rulebook. It records nothing about the implementing stuff, its causal powers or its history.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.Program",
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+}
