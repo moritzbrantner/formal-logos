@@ -196,7 +196,10 @@ formulation, unread leads: *De Anima* II.5, 417b2-16, passing from habit to
 contemplating is not an alteration or is another kind; *Metaphysics* Θ.6,
 1048b18-35, thinking is an activity, not a motion): some present onset, from
 unexercised capacity, of a bearer-real occurrent-thought respect is no being
-moved. Restricted to thought respects; it says nothing about bodily change. -/
+moved. Restricted to thought respects; it says nothing about bodily change.
+As typed it rejects the knower example of DEF-MOTION-AS-REDUCTION as an
+instance of being moved; the weaker claim that only the regress premises'
+warrant fails to extend to thought onsets is a different rival, not typed. -/
 def SomeThoughtOnsetWithoutBeingMoved (Before : T → T → Prop) (Present : T → Prop)
     (HasAt CanBeAt : T → B → R → Prop) (BearerReal OccurrentThought : R → Prop)
     (MovedIn : B → R → Prop) : Prop :=

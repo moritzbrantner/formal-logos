@@ -259,10 +259,13 @@ and neither support is marked `restates_conclusion`.
     - Target: the thought-onset passage premise only.
     - Mechanism: passing from habit to contemplating is "either not an
       alteration or a different kind" (*De Anima* II.5 417b2-16), and thinking
-      is energeia, not kinesis (*Metaphysics* Θ.6 1048b18-35). The broad
-      MOTION_1 counts the knower's passage by stipulation (the example in DEF
-      a7904c82). The rival denies that the regress premises' warrant, argued
-      for kinesis, extends to it.
+      is energeia, not kinesis (*Metaphysics* Θ.6 1048b18-35). As typed, the
+      rival says that some thought onset is not a being moved at all, so it
+      rejects the knower example in DEF a7904c82 as an instance of MOTION_1.
+      A different claim grants that example and denies only that the regress
+      premises' warrant, argued for kinesis, extends to thought onsets. That
+      would be a separate rival against the regress premises; it is not typed
+      here.
     - Models: `Control.AtAtPassage`, `Control.ComputationalVat`.
 
   Both rivals discriminate between the supports; the eliminative at-at rival
@@ -308,6 +311,9 @@ judgment, not a ranking of the supports, and it changes no establishment.
 - Added bare premises: 045b1258, 0dd8dfd1, 150f4bc2, 20ab4640, 39791943,
   8c406b05, d4653e5b, e97f584f.
 - No premise is removed or moved, and no route changes.
+- c0d4fbbb and c1ec7d06 are closed as proved from 8c406b05 through their
+  registrations, so the frontier shows 8c406b05 as the open passage
+  obligation of each support.
 
 fbc516c1 stays established on its floor (observation basis met). Its displayed
 closure rule and status now read `proved` (formerly `self_evident` and
@@ -352,6 +358,10 @@ premises. Establishment is unchanged.
   re-review and is left to lane A.
 
 ## Appendix: dependency script and output
+
+The "needed" sets below are lower bounds. The recursion cuts each support
+cycle at the statement it re-enters and treats that statement as a leaf there,
+so a statement needed only through a cycle can be missed.
 
 Run from the repository root: `target/release/truth frontier --json > F.json;
 python3 deps.py . F.json`.
