@@ -52,7 +52,8 @@ whose sense label or `term_label` it is. An unknown tag is reported as
 untraced.
 
 A dotted abbreviation (`e.g.`, `i.e.`) is one token. A hyphenated compound is
-traced as a whole, or else part by part. Punctuation between two words ends a
+traced as a whole, or else part by part; a single-letter part other than `a`
+and `I` is a variable and is skipped (`D-directed`, `R-dep`). Punctuation between two words ends a
 multi-word lemma.
 
 ## Lemmas
