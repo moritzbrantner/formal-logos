@@ -344,9 +344,14 @@ collective constraint, not Rowe's event-level one, and is not encoded here.
    draws some good from it. A candidate ground is the classical claim that God is
    not a moral agent among agents (unread lead), with permission versus intention
    (#1456).
-2. *The rule with the bridges* (FOR_SAKE_2). This accepts Rowe's premise (2) and
-   denies gratuitous suffering: every permitted intense suffering has a dependent,
-   outweighing good drawn from it. The price is a universal, event-level claim
+2. *The justifying rule* (FOR_SAKE_2). This accepts Rowe's premise (2) and
+   denies gratuitous suffering: every permitted intense suffering has at least one
+   dependent, outweighing good drawn from it. The bridge bundle (every drawn good
+   at a permitted intense suffering is dependent and outweighing) is sufficient
+   for FOR_SAKE_2 (control 6) but strictly stronger: a further lesser, replaceable
+   good drawn from the same suffering falsifies both bridges while FOR_SAKE_2
+   still holds. A defender of FOR_SAKE_2 carries only the weaker commitment. The
+   price is a universal, event-level claim
    that the recorded readings do not state: the source gives neither outweighing
    nor dependence, and only per-subject or collective scope. For an omnipotent
    drawer, dependence restricts the drawn goods to goods that cannot be had
