@@ -8,5 +8,5 @@
   "object_id": "cd94816b-6d42-4982-a85c-82d2b58a6da7",
   "verification_result_id": "0615e86c-004b-4999-a3cf-f26682080a96",
   "strictness_result_id": "3ff80c89-cf16-451d-bdc0-e18b35c228fe",
-  "note": "OUTWEIGHS_1 for every drawn good implies OUTWEIGHS_2 for every drawn good; the converse fails (permission-rule controls 9)."
+  "note": "OUTWEIGHS_1 for every drawn good at permitted intense sufferings implies OUTWEIGHS_2 for every such drawn good; the converse fails (permission-rule controls 9)."
 }

@@ -15,8 +15,8 @@ missing_bridge = "Through Rowe's core STMT-ROWE-NO-THEISTIC-BEING, whose plan ta
 blocker = "The bearer bridge is unbuilt (issue #1735). The event-level rule is an analyst strengthening of the recorded ad 1 readings, which state neither dependence nor outweighing; no source research on either has been done here. Divine permission versus intention is owned by issue #1456."
 
 [[statement]]
-id = "Dependence bridge: every DRAWS_GOOD_1 good is a Rowe cost of preventing its event"
-label = "Dependence bridge: every DRAWS_GOOD_1 good is a Rowe cost of preventing its event"
+id = "7635b00e-301b-4cc2-a8d8-439e89455a4f"
+label = "Dependence bridge at permitted intense sufferings: each DRAWS_GOOD_1 good is a cost of prevention"
 lean = "DrawnGoodDependence"
 paraphrase = "Analyst formulation, attribution deferred. OPEN bridge, at permitted intense sufferings only: whenever a wholly good being g draws y's good in r out of an intense suffering e it permits, preventing e would lose that good outcome (Rowe's Cost). For an omnipotent drawer it holds only of goods that cannot be had without that very event."
 definitions = ["f95a6853-108a-45f1-942d-1cc58a859d07", "489e8d92-6e74-4ec0-899f-1090f1f02ea0", "40cc0fd2-55a0-4a74-a58d-e49154009aa2", "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db"]
@@ -27,8 +27,8 @@ missing_bridge = "Through Rowe's core STMT-ROWE-NO-THEISTIC-BEING, whose plan ta
 blocker = "The bearer bridge is unbuilt (issue #1735). The event-level rule is an analyst strengthening of the recorded ad 1 readings, which state neither dependence nor outweighing; no source research on either has been done here. Divine permission versus intention is owned by issue #1456."
 
 [[statement]]
-id = "Outweighing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_1 its event"
-label = "Outweighing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_1 its event"
+id = "5ec94acc-6a62-49ad-986e-8506916412da"
+label = "Outweighing bridge at permitted intense sufferings: each DRAWS_GOOD_1 good OUTWEIGHS_1 it"
 lean = "DrawnGoodOutweighs"
 paraphrase = "Analyst formulation, attribution deferred. OPEN bridge, at permitted intense sufferings only: every good a wholly good being draws out of an intense suffering it permits is strictly greater than that suffering's evil in Rowe's sense (GreaterGood). The recorded ad 1 readings do not say this; the interpretation of the per-subject claim adds that the good need not outweigh the evil."
 definitions = ["f95a6853-108a-45f1-942d-1cc58a859d07", "489e8d92-6e74-4ec0-899f-1090f1f02ea0", "ee9d4fbf-139a-41a5-9bce-3b545506b95e", "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db"]
@@ -39,8 +39,8 @@ missing_bridge = "Through Rowe's core STMT-ROWE-NO-THEISTIC-BEING, whose plan ta
 blocker = "The bearer bridge is unbuilt (issue #1735). The event-level rule is an analyst strengthening of the recorded ad 1 readings, which state neither dependence nor outweighing; no source research on either has been done here. Divine permission versus intention is owned by issue #1456."
 
 [[statement]]
-id = "Balancing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_2 its event"
-label = "Balancing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_2 its event"
+id = "cd94816b-6d42-4982-a85c-82d2b58a6da7"
+label = "Balancing bridge at permitted intense sufferings: each DRAWS_GOOD_1 good OUTWEIGHS_2 it"
 lean = "DrawnGoodOutweighsOrBalances"
 paraphrase = "Analyst formulation, attribution deferred. OPEN weaker bridge, at permitted intense sufferings only: every such drawn good is greater than the suffering's evil or balance-neutral in the supplied sense (Rowe p.336 n.3)."
 definitions = ["f95a6853-108a-45f1-942d-1cc58a859d07", "489e8d92-6e74-4ec0-899f-1090f1f02ea0", "9464f154-a2d0-4da9-b8fd-b98f3807bd56", "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db"]
@@ -78,35 +78,35 @@ blocker = "The bearer bridge is unbuilt (issue #1735). The event-level rule is a
 id = "Rowe's permission constraint, from FOR_SAKE_1 with dependence and outweighing"
 label = "Rowe's permission constraint, from FOR_SAKE_1 with dependence and outweighing"
 theorem = "classicalRuleYieldsPermissionConstraint"
-premises = ["FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1", "Dependence bridge: every DRAWS_GOOD_1 good is a Rowe cost of preventing its event", "Outweighing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_1 its event"]
+premises = ["FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1", "7635b00e-301b-4cc2-a8d8-439e89455a4f", "5ec94acc-6a62-49ad-986e-8506916412da"]
 conclusion = "STMT-ROWE-PERMISSION-CONSTRAINT"
 rule = "Instantiation of the rule, then the two bridges at the drawn good"
 meaning = "If a wholly good omniscient being permits an intense suffering, the rule supplies a drawn good; dependence makes its outcome a cost of prevention and outweighing makes it strictly greater, so a blocking cost exists. Control 10: with the frame free, the premises hold for some frame exactly when the greater-good-only constraint holds, but the witness reads the productive relation as 'is a greater-good cost', which is not production (DRAWS_GOOD_1's recorded meaning); under the intended-model test this is therefore not a restatement. Its support for the constraint is exactly as strong as the two bridges, which carry the contested load. Unlike the WHOLLY_GOOD_1 relocation (whose free comparison Better is anchored to nothing and whose witness is an intended model of an outcome comparison), the rule here is tied to a recorded ad 1 reading (control 7). The bridges are stated only at permitted intense sufferings; the justifying rule alone also suffices (control 6)."
 axioms = []
-sense_bridges = [{ term = "DRAWS_GOOD", from = "d00b72b5-be3f-47c0-8408-bb1bd3f6cedf", to = "102646aa-ccfe-4c9e-9096-4f112101e544", statement_id = "Dependence bridge: every DRAWS_GOOD_1 good is a Rowe cost of preventing its event" }]
+sense_bridges = [{ term = "DRAWS_GOOD", from = "d00b72b5-be3f-47c0-8408-bb1bd3f6cedf", to = "102646aa-ccfe-4c9e-9096-4f112101e544", statement_id = "7635b00e-301b-4cc2-a8d8-439e89455a4f" }]
 
 [[argument]]
 id = "Rowe's refined constraint, from FOR_SAKE_1 with dependence and balancing"
 label = "Rowe's refined constraint, from FOR_SAKE_1 with dependence and balancing"
 theorem = "classicalRuleYieldsRefinedConstraint"
-premises = ["FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1", "Dependence bridge: every DRAWS_GOOD_1 good is a Rowe cost of preventing its event", "Balancing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_2 its event"]
+premises = ["FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1", "7635b00e-301b-4cc2-a8d8-439e89455a4f", "cd94816b-6d42-4982-a85c-82d2b58a6da7"]
 conclusion = "STMT-ROWE-REFINED-PERMISSION-CONSTRAINT"
 rule = "Instantiation of the rule, then the two bridges at the drawn good"
 meaning = "As for the simplified constraint, with the weaker balancing bridge (OUTWEIGHS_2) and Rowe's refined constraint, which counts a balance-neutral good loss as a blocking cost. The same intended-model reason applies; the support is exactly as strong as the dependence and balancing bridges."
 axioms = []
-sense_bridges = [{ term = "DRAWS_GOOD", from = "d00b72b5-be3f-47c0-8408-bb1bd3f6cedf", to = "102646aa-ccfe-4c9e-9096-4f112101e544", statement_id = "Dependence bridge: every DRAWS_GOOD_1 good is a Rowe cost of preventing its event" }]
+sense_bridges = [{ term = "DRAWS_GOOD", from = "d00b72b5-be3f-47c0-8408-bb1bd3f6cedf", to = "102646aa-ccfe-4c9e-9096-4f112101e544", statement_id = "7635b00e-301b-4cc2-a8d8-439e89455a4f" }]
 
 [[argument]]
 id = "Balancing bridge, from the outweighing bridge"
 label = "Balancing bridge, from the outweighing bridge"
 theorem = "outweighsGivesOrBalances"
-premises = ["Outweighing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_1 its event"]
-conclusion = "Balancing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_2 its event"
+premises = ["5ec94acc-6a62-49ad-986e-8506916412da"]
+conclusion = "cd94816b-6d42-4982-a85c-82d2b58a6da7"
 rule = "Disjunction introduction under the universal quantifier"
 meaning = "OUTWEIGHS_1 implies OUTWEIGHS_2 for any balance relation. Strength registration; control 9 shows the converse fails."
 axioms = []
 weakening = true
-sense_bridges = [{ term = "OUTWEIGHS", from = "cb7e80ee-9427-4b8d-9b91-8dfb553f3e11", to = "cf31f0e9-d2b5-4b0a-809e-843b0acd6fd9", statement_id = "Balancing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_2 its event", role = "conclusion" }]
+sense_bridges = [{ term = "OUTWEIGHS", from = "cb7e80ee-9427-4b8d-9b91-8dfb553f3e11", to = "cf31f0e9-d2b5-4b0a-809e-843b0acd6fd9", statement_id = "cd94816b-6d42-4982-a85c-82d2b58a6da7", role = "conclusion" }]
 
 [[argument]]
 id = "FOR_SAKE_1 rule, from the FOR_SAKE_2 rule"
@@ -147,11 +147,11 @@ strictness_result_id = "Permission-rule controls"
 id = "Outweighing strengthens balancing for drawn goods"
 label = "Outweighing strengthens balancing for drawn goods"
 subject_kind = "statement"
-subject_id = "Outweighing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_1 its event"
+subject_id = "5ec94acc-6a62-49ad-986e-8506916412da"
 predicate = "strengthens"
 object_kind = "statement"
-object_id = "Balancing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_2 its event"
-note = "OUTWEIGHS_1 for every drawn good implies OUTWEIGHS_2 for every drawn good; the converse fails (permission-rule controls 9)."
+object_id = "cd94816b-6d42-4982-a85c-82d2b58a6da7"
+note = "OUTWEIGHS_1 for every drawn good at permitted intense sufferings implies OUTWEIGHS_2 for every such drawn good; the converse fails (permission-rule controls 9)."
 verification_result_id = "Balancing bridge, from the outweighing bridge"
 strictness_result_id = "Permission-rule controls"
 
