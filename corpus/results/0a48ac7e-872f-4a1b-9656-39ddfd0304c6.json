@@ -1,0 +1,11 @@
+{
+  "id": "0a48ac7e-872f-4a1b-9656-39ddfd0304c6",
+  "label": "Experience-machine joint models and controls checked",
+  "argument_id": "00e2d085-f158-4050-b981-13c094dc03fb",
+  "challenge_module": "TruthCore.Results.Ethics.ExperienceMachine.Challenge",
+  "solution_module": "TruthCore.Results.Ethics.ExperienceMachine.Solution",
+  "theorem": "TruthCore.Results.Ethics.ExperienceMachine.experienceMachineControls",
+  "comparator_config": "results/0a48ac7e-872f-4a1b-9656-39ddfd0304c6/comparator.json",
+  "status": "solution-present",
+  "description": "Joint models on one finite carrier, DESIRABLE_1 throughout: q.5's biconditional with the stay-out verdict (row 1), and experientialism with the case facts where the stay-out verdict fails (rows 2 and 3; there the failure replays comparison conjunct 5 with the bridge built into the dominance betterness). Rows 4 and 5 show that the stay-out verdict does not entail either half: disjunctive partial experientialism denies the backward half and joint-necessity hybridism the forward half, and both give the verdict. Row 7 shows that the verdict with the bridge does not pin the respect of difference to the case's perfection. Row 8 shows welfare experientialism jointly satisfiable with q.5, the case facts and the bridge. Row 2 shows hedonism proper compatible with the backward half where felt pleasure is counted as a had perfection. Omission controls for the refutation: row 2 (no verdict), row 6 (no bridge), row 2's real/drab pair (different profiles). Models witness satisfiability of these finite interpretations only and refute no position."
+}
