@@ -2386,11 +2386,15 @@ question here is only what any of them can transfer to the source.
 
 ### 4. Frontier effect
 
-`truth frontier-diff` reports one change: DNP_inv (`55892476`) moves from bare
-to proved, closed from the governed route's two new bare premises
-(`91243982`, `c83ceb77`). It is not established. The universal bridge
-`3d09eb36` is added as the strong sibling of `91243982`. This is conditional support
-with a relocated load, not new warrant. Nothing downstream changes status:
+`truth frontier-diff` (base `6a097c52f`) reports: support alternatives
+882 → 884; added bare: `3d09eb36` (universal bridge) and `c83ceb77` (IWGG);
+DNP_inv (`55892476`) moves from bare to proved through the governed route
+(`91243982`, `c83ceb77`); and `91243982` counts as closed by rule (a) through
+its strength registration from `3d09eb36`. So the frontier closes `91243982`
+from a sibling this batch records as false on its neutral reading (a governed
+sensitive appetite with a varying set-up); its real standing is its own
+direct-assumption option. DNP_inv is not established. This is conditional
+support with a relocated load, not new warrant. Nothing downstream changes status:
 `a9776d21` and `66aecdd7` were already closed.
 
 **Claim versus type.**
