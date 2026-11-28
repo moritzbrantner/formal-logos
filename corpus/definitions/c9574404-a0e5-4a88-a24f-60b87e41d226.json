@@ -5,5 +5,5 @@
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Explanation.ObjectiveProbability.FixesValue",
   "definition": "At every accessible world where the reason holds, the selected value equals its value at the designated world.",
-  "note": "Determination of a law or content, not necessitation of its outcomes. A reason admitted by an arena's explains relation need not meet it."
+  "note": "Determination of a law or content, not necessitation of its outcomes. When a fact tracks the selected value, FixesValue for a reason is exactly PSRStrength.Necessitating (SUFFICIENT_REASON_2, DEF 3055e6f1) restricted to that world, reason and tracking fact; the law-fork result proves this equivalence, so the name is a value-level reading of pairwise necessitation, not a new notion. A reason admitted by an arena's explains relation (SUFFICIENT_REASON_1) need not meet it."
 }

@@ -1,0 +1,9 @@
+{
+  "id": "1ed1f95f-9cbf-4d28-9415-aa4ec47d74e1",
+  "label": "PROBABILITY_ASSIGNMENT_6: a PMF read as a degree of belief at a context",
+  "term": "epistemic credence",
+  "basis": "stipulative",
+  "definition": "A PMF on outcomes wrapped as a degree of belief at a context (Credence). A distinct Lean type from a chance law.",
+  "note": "Analyst vocabulary for the law profile of #2151. No principle linking credence to chance (such as a principal principle) is assumed.",
+  "lean_declaration": "TruthCore.Explanation.ObjectiveProbability.Credence"
+}

@@ -14,8 +14,11 @@ measure over metaphysical worlds. Three diagnostics for the will step of
 #2145 (`66aecdd7`, `4be0f774`):
 
 1. **Determination.** What fixes a law uniquely without an agent?
-   A transitive symmetry group fixes exactly one invariant law; a group with
-   two orbits leaves the orbit masses free. A binary Markov kernel has a
+   A transitive symmetry of the outcome space fixes exactly one invariant
+   law, the uniform one; a group with two orbits leaves the orbit masses
+   free. A symmetry of a finer space plus a qualitative coarse-graining fixes
+   a non-uniform law by counting alone (the uniform law on four micro
+   outcomes, three of them coarse-grained to `true`, gives 3/4 and 1/4). A binary Markov kernel has a
    stationary law exactly when a real balance equation holds; positive
    switching makes it unique, zero switching leaves every law stationary.
    Uniqueness is not convergence: under the flip kernel the unique
@@ -26,13 +29,18 @@ measure over metaphysical worlds. Three diagnostics for the will step of
    whose obtaining tracks the value of a selected law is either constant
    across accessible worlds (then it is not contingent and the PSR makes no
    demand) or has an admitted reason. The same theorem applies to a personal
-   selector's adopted content: the demand is symmetric. An admitted reason
-   need not fix the law.
+   selector's adopted content: the demand is symmetric. Under tracking, a
+   reason fixes the law exactly when it necessitates the tracking fact
+   (pairwise `PSRStrength.Necessitating`, SUFFICIENT_REASON_2); an admitted
+   reason (SUFFICIENT_REASON_1) need not. A base value on which the law
+   supervenes fixes it, and moves the demand to the base fact. The law and
+   the credence of a context are distinct types (`ChanceLaw`, `Credence`).
 3. **Realization and sample.** The same PMF support matches the output table
    of #462's `varying` profile and of the same profile with its causal edges
    removed; only the first realizes its outputs causally. In a STIT cell,
    seeing to it that a law is adopted is compatible with seeing to neither
-   the particular sample nor its contrary.
+   the particular sample nor its contrary. The STIT model has no
+   rationality, knowledge or plan vocabulary.
 
 The emptied profile is a structural independence control, NOT a countermodel
 to an actual intrinsically productive disposition. Nothing here establishes
@@ -122,8 +130,15 @@ noncomputable def favoring (high : Bool) : PMF Bool :=
     · simpa [add_comm] using h
     · simpa using h)
 
-/-- Symmetry, stationarity and mixture: when a law is uniquely fixed by
-structure alone, and when it is not. -/
+/-- A qualitative coarse-graining of four micro outcomes: three of them count
+as the macro outcome `true`, one as `false`. No mass is attached to it. -/
+def coarseFour (i : Fin 4) : Bool := decide (i.val < 3)
+
+/-- Symmetry, stationarity, mixture and coarse-graining: when a law is uniquely
+fixed by structure alone, and when it is not. The symmetry clauses concern a
+symmetry acting on the outcome space of the law itself; the last clauses show
+that a symmetry on a finer space plus a qualitative coarse-graining fixes a
+non-uniform macro law with no calibrated mass, orbit mass or kernel. -/
 def LawDeterminationControls : Prop :=
   -- transitive symmetry fixes exactly one invariant law, the uniform one
   (∀ (E : Type) [Fintype E] [Nonempty E] (G : Set (Equiv.Perm E)),
@@ -163,7 +178,19 @@ def LawDeterminationControls : Prop :=
     π.bind (fun _ => ρ) = π'.bind (fun _ => ρ)) ∧
   -- the slice's worked mixture: components with mass 3/4 and 1/4 at `true`
   -- give lower mass 1/4 + t/2, where t is the upper law's mass at `true`
-  (∀ π : PMF Bool, ((π.bind favoring) true).toReal = 1 / 4 + (π true).toReal / 2)
+  (∀ π : PMF Bool, ((π.bind favoring) true).toReal = 1 / 4 + (π true).toReal / 2) ∧
+  -- finer structure plus coarse-graining: the uniform micro law pushed along any
+  -- map gives each macro outcome its fibre fraction (counting input only)
+  (∀ (E O : Type) [Fintype E] [Nonempty E] [DecidableEq O] (c : E → O) (o : O),
+    (uniformLaw E).map c o =
+      ((Finset.univ.filter fun x => c x = o).card : ℝ≥0∞) * (Fintype.card E : ℝ≥0∞)⁻¹) ∧
+  -- the worked case: all permutations of four micro outcomes act with one orbit,
+  -- so their unique invariant law is uniform (first clause), and its image under
+  -- the qualitative coarse-graining is the non-uniform 3/4, 1/4 law, which is not
+  -- invariant under the exchange symmetry of the macro outcome space
+  ActsTransitively (Set.univ : Set (Equiv.Perm (Fin 4))) ∧
+  (uniformLaw (Fin 4)).map coarseFour = favoring true ∧
+  ¬ Invariant (Set.univ : Set (Equiv.Perm Bool)) (favoring true)
 
 /-! ## 2. The law fork under the contingent-fact PSR -/
 
@@ -175,14 +202,29 @@ def TracksValue {W B F X : Type} (A : Arena W B F) (f : F) (sel : W → X) (a : 
 
 /-- The reason `r` fixes the selected value: wherever `r` holds at an
 accessible world, the value is the actual one. Determination of a law, not
-necessitation of its outcomes. -/
+necessitation of its outcomes. When a fact `f` tracks `sel`, this is exactly
+`PSRStrength.Necessitating` (SUFFICIENT_REASON_2) restricted to the triple
+`(a, r, f)`; `LawSelectionFork` proves the equivalence. The name gives the
+value-level reading; it is not a new notion. -/
 def FixesValue {W B F X : Type} (A : Arena W B F) (sel : W → X) (a : W) (r : F) : Prop :=
   ∀ v, Access A a v → A.holds v r → sel v = sel a
 
-/-- Physical law, epistemic credence and an observed finite record, kept apart. -/
+/-- An objective chance law on outcomes (PROBABILITY_ASSIGNMENT_5): a `PMF`
+read as the physical law of a context. A distinct type from `Credence`, so a
+law and a credence cannot be exchanged without an explicit conversion. -/
+structure ChanceLaw (O : Type) where
+  pmf : PMF O
+
+/-- An epistemic credence on outcomes (PROBABILITY_ASSIGNMENT_6): a `PMF` read
+as a degree of belief. A distinct type from `ChanceLaw`. -/
+structure Credence (O : Type) where
+  pmf : PMF O
+
+/-- Physical law, epistemic credence and an observed finite record, kept apart
+as three fields of three distinct types. -/
 structure LawProfile (W O : Type) where
-  law : W → PMF O
-  credence : W → PMF O
+  law : W → ChanceLaw O
+  credence : W → Credence O
   record : W → List O
 
 /-- Likelihood of an ordered finite record under independent identical trials.
@@ -193,8 +235,8 @@ noncomputable def iidLikelihood {O : Type} (μ : PMF O) : List O → ℝ≥0∞
 
 /-- Two contexts with the same credence and the same record; the law differs. -/
 noncomputable def matched (xs : List Bool) : LawProfile Bool Bool where
-  law := favoring
-  credence _ := favoring true
+  law w := ⟨favoring w⟩
+  credence _ := ⟨favoring true⟩
   record _ := xs
 
 /-- Facts of the matched arena: a base fact true everywhere, and the
@@ -212,7 +254,9 @@ def lawArena (reason : Bool) : Arena Bool Empty LawFact :=
     (fun r f => r = f)
 
 /-- The fork, applied symmetrically to an impersonal law and to a personal
-selector's adoption, and its two controls. -/
+selector's adoption; the relation of `FixesValue` to the necessitating sense of
+sufficient reason (`PSRStrength.Necessitating`, SUFFICIENT_REASON_2); the
+supervenience placement; and the matched controls. -/
 def LawSelectionFork : Prop :=
   -- the fork, for any selected value
   (∀ (W B F X : Type) (A : Arena W B F) (f : F) (sel : W → X) (a : W),
@@ -228,19 +272,37 @@ def LawSelectionFork : Prop :=
     TracksValue A law laws a → TracksValue A adopt adopted a → (∀ w, laws w = adopted w) →
     ContingentPSR A a → (∃ v, Access A a v ∧ laws v ≠ laws a) →
       Explained A a law ∧ Explained A a adopt) ∧
+  -- under tracking, a reason fixes the value exactly when it necessitates the
+  -- tracking fact at the pair (a, r, f): pairwise SUFFICIENT_REASON_2
+  (∀ (W B F X : Type) (A : Arena W B F) (f r : F) (sel : W → X) (a : W),
+    TracksValue A f sel a →
+      (FixesValue A sel a r ↔ ∀ v, Access A a v → A.holds v r → A.holds v f)) ∧
+  -- so in a necessitating arena every admitted reason for a tracking fact fixes the value
+  (∀ (W B F X : Type) (A : Arena W B F) (f r : F) (sel : W → X) (a : W),
+    TracksValue A f sel a → Necessitating A → A.explains a r f → FixesValue A sel a r) ∧
+  -- supervenience: if the value is a function of a base value that a fact r
+  -- tracks, then r fixes the value; if the base varies, r is itself contingent
+  (∀ (W B F X Y : Type) (A : Arena W B F) (r : F) (base : W → Y) (g : Y → X)
+    (sel : W → X) (a : W),
+    (∀ w, sel w = g (base w)) → TracksValue A r base a →
+      FixesValue A sel a r ∧
+      ((∃ v, Access A a v ∧ base v ≠ base a) → Contingent A a r)) ∧
   -- matched contexts: same record and credence, different law; neither
-  -- law makes any finite record impossible
+  -- law makes any finite record impossible; the law is not a function of the
+  -- record, so the model is not a finite-frequentist model
   (∀ xs : List Bool,
     let L := matched xs
     L.record true = L.record false ∧ L.credence true = L.credence false ∧
     L.law true ≠ L.law false ∧
-    iidLikelihood (L.law true) xs ≠ 0 ∧ iidLikelihood (L.law false) xs ≠ 0 ∧
+    (¬ ∃ g : List Bool → ChanceLaw Bool, ∀ w, L.law w = g (L.record w)) ∧
+    iidLikelihood (L.law true).pmf xs ≠ 0 ∧ iidLikelihood (L.law false).pmf xs ≠ 0 ∧
     (∀ r, TracksValue (lawArena r) .actualLaw L.law true) ∧
     Contingent (lawArena false) true .actualLaw ∧
     ¬ ContingentPSR (lawArena false) true ∧
     ContingentPSR (lawArena true) true ∧
     (lawArena true).explains true .base .actualLaw ∧
-    ¬ FixesValue (lawArena true) L.law true .base)
+    ¬ FixesValue (lawArena true) L.law true .base ∧
+    ¬ Necessitating (lawArena true))
 
 /-! ## 3. Realization and sample -/
 

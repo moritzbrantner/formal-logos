@@ -1,0 +1,9 @@
+{
+  "id": "8507f07d-6f40-4614-bb26-66e7f912f5de",
+  "label": "Probability law on a discrete outcome type (Mathlib PMF)",
+  "term": "probability law on outcomes",
+  "basis": "stipulative",
+  "definition": "A Mathlib PMF on an outcome type: a function to the extended nonnegative reals whose values sum to one. The determination controls state mathematical facts about such laws (invariance, stationarity, mixture, image under a map) without reading them as chances, credences or frequencies.",
+  "note": "Mathematical vocabulary only. Read as a physical chance law it is PROBABILITY_ASSIGNMENT_5 (ChanceLaw); read as a credence it is PROBABILITY_ASSIGNMENT_6 (Credence). Which reading applies to an actual source is a separate premise.",
+  "lean_declaration": "PMF"
+}

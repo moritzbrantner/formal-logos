@@ -18,9 +18,14 @@ This PR delivers the "Probability-law slice" of the #2145 issue comment of
 
 ## Fixed meanings
 
-- A **law** is a Mathlib `PMF` on physical outcomes. It is mathematical data,
-  not a causal power, and not a probability over metaphysical worlds. Zero mass
-  is not impossibility.
+- A **law** is a Mathlib `PMF` on physical outcomes (definition `8507f07d`).
+  It is mathematical data, not a causal power, and not a probability over
+  metaphysical worlds. Zero mass is not impossibility. In the law profile of
+  result 2, the chance law and the credence of a context are distinct types:
+  `ChanceLaw` (PROBABILITY_ASSIGNMENT_5) and `Credence`
+  (PROBABILITY_ASSIGNMENT_6), appended as senses of the existing
+  probability-assignment disambiguation `4d54ff26`. The finite record is a list
+  of outcomes, not a probability.
 - **Invariance** under a set `G` of permutations: `μ (g x) = μ x` for every
   `g ∈ G`. **Transitive**: `G` carries every outcome to every outcome.
 - **Stationary** for a kernel `K`: `μ.bind K = μ`.
@@ -28,7 +33,10 @@ This PR delivers the "Probability-law slice" of the #2145 issue comment of
   when a selected value (a law, or a selector's adopted content) at `w` equals
   its value at the actual world `a`. **Fixes value**: wherever a reason holds at
   an accessible world, the value is the actual one; determination of a law,
-  not necessitation of its outcomes.
+  not necessitation of its outcomes. Under tracking, `FixesValue` is exactly
+  `PSRStrength.Necessitating` (SUFFICIENT_REASON_2) restricted to one triple
+  (world, reason, tracking fact); result 2 proves the equivalence, so the new
+  name is a convenience for the value-level reading, not a new notion.
 - **Realized outputs** is #462's `RealizedOutputs`: outputs of performed acts
   are causal edges of the source.
 
@@ -37,8 +45,20 @@ This PR delivers the "Probability-law slice" of the #2145 issue comment of
 ### 1. Determination controls (`lawDeterminationControls`)
 
 - **Transitive symmetry fixes one law.** For finite nonempty `E` and a
-  transitive `G`, exactly one `PMF E` is `G`-invariant; every mass is
-  `(card E)⁻¹`. This generalizes #2144's binary exchange-symmetry control.
+  transitive `G` acting on the outcome space `E` itself, exactly one `PMF E`
+  is `G`-invariant; every mass is `(card E)⁻¹`. This generalizes #2144's
+  binary exchange-symmetry control.
+- **Finer structure plus coarse-graining.** For any finite nonempty `E` and
+  any map `c` from `E`, the image of the uniform law on `E` gives each outcome
+  its fibre fraction (number of elements of `E` sent to it over `card E`).
+  Worked case: all permutations of four micro outcomes act with one orbit, so
+  their unique invariant law is uniform; pushed along the qualitative
+  coarse-graining `coarseFour` (three micro outcomes count as `true`), it is
+  exactly the 3/4, 1/4 law `favoring true`, which is not invariant under the
+  exchange of the macro outcomes. No calibrated mass, orbit mass or kernel is
+  supplied: counting does the work. This is the form of the typicality or
+  statistical-mechanical account of chance (a uniform micro measure and a
+  macro partition). It was raised by the independent challenge of 2026-11-28.
 - **Two orbits leave the orbit mass free.** On `Bool × Bool` the group
   `{id, flip second coordinate}` is not transitive. For every positive `p, q`
   with `p + q = 1`, mass `p/2` on each point of the first orbit and `q/2` on the
@@ -65,13 +85,26 @@ This PR delivers the "Probability-law slice" of the #2145 issue comment of
   unless something constrains it.
 
 Placement: `tests` DNP_inv `55892476`. It probes the cost of the CHANCE_3
-rival to DNP_inv when the rival is made quantitative. One symmetry orbit fixes
-only the uniform law. Positive switching fixes a stationary law only relative
-to a kernel that is itself a quantitative law. Two orbits, zero switching and
-idle mixtures fix nothing. So a non-uniform law needs quantitative input,
-which the rival must supply. The result neither supports nor refutes DNP_inv.
+rival to DNP_inv when the rival is made quantitative.
+
+- A uniform CHANCE_3 law, such as an even law for one binary give/withhold, is
+  fixed by exchange symmetry on the outcome space and needs no quantitative
+  input. No cost is charged to it.
+- One symmetry orbit on the outcome space fixes only the uniform law.
+  Positive switching fixes a stationary law only relative to a kernel that is
+  itself a quantitative law. Two orbits, zero switching and idle mixtures fix
+  nothing.
+- So a non-uniform law needs either quantitative input or finer structure (a
+  symmetry on a finer space with a qualitative coarse-graining). The open
+  question for the rival is whether such input or structure is grounded in the
+  source. The result neither supports nor refutes DNP_inv.
 
 ### 2. The law fork (`lawSelectionFork`)
+
+Clauses 1 to 3 are definitional applications: they unfold `TracksValue`,
+`Contingent` and `ContingentPSR` (clause 1 adds excluded middle, and clause 3
+is clause 1 applied to two coextensive facts). They carry no support either
+way.
 
 - **Fork.** If a fact tracks a selected value and the contingent-fact PSR
   holds at `a`, then either the value is the same at every accessible world, or
@@ -84,13 +117,29 @@ which the rival must supply. The result neither supports nor refutes DNP_inv.
   varies at an accessible world, then both the law fact and the adoption fact
   need an admitted reason. Personal selection does not escape the demand that
   it places on an impersonal law.
+- **Fixing is pairwise necessitation.** If a fact tracks a value, a reason
+  fixes the value exactly when it necessitates the fact at that pair. So in a
+  `Necessitating` arena (SUFFICIENT_REASON_2) every admitted reason for a
+  tracking fact fixes the value. The admitted-reason/law-fixing gap below is
+  the existing separation of SUFFICIENT_REASON_1 (`Explained`) from
+  SUFFICIENT_REASON_2, which `PSRStrength` already controls with `ground true`.
+- **Supervenience.** If the value is a function of a base value that a fact
+  tracks, that fact fixes the value; if the base value varies across
+  accessible worlds, the base fact is itself contingent. This is the place of
+  a Humean best-system law: the mosaic fixes the law, and the contingent-fact
+  PSR's demand moves to the mosaic.
 - **Matched controls.** Two contexts with the same finite record and the same
-  credence carry different laws (3/4 versus 1/4), and neither law gives any
-  finite record zero independent-trial likelihood. In the matched arena the law
-  fact is contingent. Without an admitted reason the contingent-fact PSR fails;
-  with the everywhere-true base fact admitted as its reason the PSR holds, but
-  that reason does not fix the law. An admitted reason is weaker than a
-  law-fixing reason.
+  credence carry different chance laws (3/4 versus 1/4), and neither law gives
+  any finite record zero independent-trial likelihood. The law there is not a
+  function of the record: the model presupposes non-frequentist laws and is
+  not an intended model of finite frequentism, so it is no evidence against
+  it. Only the likelihood conjunct bears on frequentism (no finite record
+  refutes either law). In the matched arena the law fact is contingent.
+  Without an admitted reason the contingent-fact PSR fails; with the
+  everywhere-true base fact admitted as its reason the PSR holds, but that
+  reason does not fix the law and the arena is not `Necessitating`. The base
+  reason is a vocabulary control, not an intended model of explanation: it is
+  true everywhere and admitted at both contexts.
 
 Placement: `connection_plan` to `66aecdd7`. The missing bridge has two joint
 parts:
@@ -102,9 +151,25 @@ parts:
 - (b) at the actual root, the only admissible reason for such a contingent fact
   is an intentional exercise of a rational power.
 
-Part (a) alone yields only an admitted reason, and clause 4 shows that such a
-reason need not fix the law or be intentional. Blocker: no recorded premise
-supplies (b), and the symmetric fork cannot supply it.
+Which sense of sufficient reason (a) is read in matters. In the bare sense
+SUFFICIENT_REASON_1, (a) yields only an admitted reason, and the matched
+control shows that such a reason need not fix the law. Under a necessitating
+contingent-fact PSR (SUFFICIENT_REASON_2), (a) already yields a law-fixing
+reason, and only (b) remains. The arena has no intentional vocabulary, so the
+fork shows nothing about whether a reason is intentional.
+
+(a) and (b) give at most an intentional exercise of a rational power of the
+actual root. Reaching GOD_4 HAS_WILL_1 further needs:
+
+- (c) the existing open bridge `65e0179f`: whatever has a rational power
+  HAS_WILL_1;
+- (d) the identification of the root with GOD_4: the reach premise `75974d26`
+  as in argument `82d261f5`, or `0050b6ed` together with the uniqueness
+  premise `5f93d4f0`. Speaking of "the actual root" presupposes that
+  uniqueness.
+
+Blocker: no recorded premise supplies (b), and the symmetric fork cannot
+supply it; (c) and (d) are recorded open premises.
 
 ### 3. Realization and sample (`realizationSampleControls`)
 
@@ -119,13 +184,16 @@ supplies (b), and the symmetric fork cannot supply it.
   whose cells are fixed by the adoption coordinate, the agent sees to the
   adoption (deliberatively: it is not historically necessary). The actual
   sample is `true`, but the agent sees to neither the sample nor its contrary.
-  Rationally choosing a law is not necessarily choosing its sample.
+  Seeing to a law's adoption is thus compatible with seeing to neither its
+  sample nor the contrary. The model has no rationality, knowledge or plan
+  vocabulary, so it says nothing about what a rational or omniscient chooser
+  of a law sees to.
 - **General STIT lemma.** In every frame, if the agent's cell at a history
   contains a history where an effect fails, the agent does not see to the
-  effect. No hypothesis about seeing to a law is needed: the slice's form with a
-  Dstit hypothesis on the law follows from it, and the law hypothesis does no
-  work. The STIT vocabulary has no plan
-  or governing relation.
+  effect. It is the one-line unfolding of `Cstit`. No hypothesis about seeing
+  to a law is needed: the slice's form with a Dstit hypothesis on the law
+  follows from it, and the law hypothesis does no work. The STIT vocabulary
+  has no plan or governing relation.
 
 Placement: `tests` `2f9a99cc`, which concludes argument `9203e79c`: each
 rationally given actual effect is directed to an end. If a giver's choice
@@ -137,26 +205,62 @@ no claim that plans fix outcomes, so it is not the target.
 
 ## Comparison at matched scope
 
+Each row states the account's placement in result 2's fork and its price at
+the same scope: one law over the same outcomes, at the actual root.
+
 - **Necessary intrinsic law.** If the law is necessary and intrinsic to an
   actual productive power, a determinate law-level explanation is possible in
   principle, with contingent effects. Result 2's constant branch places no
-  contingent-fact PSR demand on it. Result 1 shows that one symmetry orbit fixes
-  only the uniform law. A non-uniform law needs quantitative input: a
-  calibrated mass, orbit masses, or a kernel whose own masses fix the
-  stationary law. Such input relocates the law question rather than answering
-  it. The open questions are whether such input is grounded in the source, and
-  whether the law is productively realized (result 3).
+  contingent-fact PSR demand on it. A uniform law is fixed by exchange
+  symmetry on the outcome space with no quantitative input. A non-uniform law
+  needs either quantitative input (a calibrated mass, orbit masses, or a
+  kernel whose own masses fix the stationary law, which relocates the law
+  question to that input) or finer structure (next row). The open questions
+  are whether such input or structure is grounded in the source, and whether
+  the law is productively realized (result 3).
+- **Typicality or statistical-mechanical chance.** A uniform law of a
+  symmetry on a finer space, with a qualitative macro partition, fixes a
+  non-uniform macro law by counting (result 1, coarse-graining clauses). If
+  the micro symmetry and the partition are necessary, the law takes the
+  constant branch of the fork. Its price is the grounding of the micro
+  symmetry and of the partition in the source; the masses it yields are
+  rational fractions of the micro count, so an irrational chance needs an
+  infinite micro space, which result 1 does not treat.
+- **Humean best-system law.** The law supervenes on the total mosaic, so a
+  fact tracking the mosaic fixes the law (result 2, supervenience clause). The
+  law-fixing question is answered; the contingent-fact PSR's demand moves to
+  the mosaic, which is contingent wherever it varies across accessible worlds.
+  Its price is that demand on the mosaic, which the Humean answers with no
+  reason (the mosaic is brute) or leaves to another account. The matched
+  control does not bear on it.
+- **Finite frequentism.** The law is the record's relative frequency. The
+  matched control assumes laws that are not functions of the record, so it is
+  not an intended model of this view and is no evidence against it. Only its
+  likelihood conjunct bears on frequentism: no finite record refutes either
+  law. A record that varies across accessible worlds puts the record fact on
+  the fork's second branch, exactly as for the Humean mosaic.
 - **Contingent brute law.** It conflicts with the contingent-fact PSR at the
   varying branch of result 2. That conflict is not a logical inconsistency
   apart from the PSR.
 - **Higher-order mixture.** It helps only if the upper law is itself warranted
   and operative. When the components are equal, the upper law is idle.
-- **Personal selection.** It can settle content for reasons, through genuine
-  intentional exercise, without necessitating an effect. Under result 2's
-  symmetry clause it faces the same demand for any contingent adoption. It must
-  exclude retrospective redescription and ties treated as selectors. The
-  existing `OptimalCreationChoice` tied optima constrain the eligible outputs,
-  not their relative weights (#2144's tied-optima control).
+- **Personal selection.** The account's claim is that a selector can settle
+  content for reasons, through genuine intentional exercise, without
+  necessitating an effect. Under result 2's symmetry clause it faces the same
+  demand for any contingent adoption. It must exclude retrospective
+  redescription and ties treated as selectors.
+
+**The matched specificity question.** The impersonal accounts are asked what
+fixes a non-uniform law's weights. The same question applies to personal
+selection: what reason favours adopting 3/4 rather than any nearby law? The
+current evidence is #2144's tied-optima control: the existing
+`OptimalCreationChoice` optimality reasons constrain the eligible outputs, not
+their relative weights. So on present evidence the personal account also
+needs a weight source, either a reason that discriminates between nearby
+weights or an admitted indifference among them. The symmetry clause of result
+2 covers only contingency, not this specificity question. Neither account is
+shown to answer it.
+
 - A chance explanation of an occurrence is not shown to be inadequate. This
   is a numerical counterpart of #1953's range/selection decomposition, not a
   demonstrated defeat of the impersonal account.

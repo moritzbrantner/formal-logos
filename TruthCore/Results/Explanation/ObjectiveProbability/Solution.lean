@@ -222,6 +222,40 @@ theorem favoring_mixture (π : PMF Bool) :
     ENNReal.toReal_mul, ENNReal.toReal_mul, h1, h0]
   linear_combination (1 / 4 : ℝ) * hπ
 
+theorem favoring_true : favoring true true = 3 / 4 := by
+  simp [favoring, binaryLaw_true]
+
+/-! ### Coarse-graining -/
+
+theorem uniform_map_apply {E O : Type} [Fintype E] [Nonempty E] [DecidableEq O]
+    (c : E → O) (o : O) :
+    (uniformLaw E).map c o =
+      ((Finset.univ.filter fun x => c x = o).card : ℝ≥0∞) * (Fintype.card E : ℝ≥0∞)⁻¹ := by
+  rw [PMF.map_apply, tsum_fintype, ← nsmul_eq_mul, ← Finset.sum_const, Finset.sum_filter]
+  refine Finset.sum_congr rfl fun b _ => ?_
+  by_cases h : c b = o
+  · simp [h, uniformLaw, PMF.ofFintype_apply]
+  · simp [h, Ne.symm h]
+
+theorem perm_transitive (E : Type) [DecidableEq E] :
+    ActsTransitively (Set.univ : Set (Equiv.Perm E)) :=
+  fun x y => ⟨Equiv.swap x y, trivial, Equiv.swap_apply_left x y⟩
+
+theorem coarseFour_law : (uniformLaw (Fin 4)).map coarseFour = favoring true := by
+  apply binary_unique_of_mass
+  rw [uniform_map_apply, favoring_true, show
+    (Finset.univ.filter fun x : Fin 4 => coarseFour x = true).card = 3 from rfl]
+  simp only [Fintype.card_fin, Nat.cast_ofNat]
+  rw [ENNReal.div_eq_inv_mul, mul_comm]
+
+theorem favoring_not_exchange_invariant :
+    ¬ Invariant (Set.univ : Set (Equiv.Perm Bool)) (favoring true) := by
+  intro h
+  have := h (Equiv.swap true false) trivial true
+  have hf : favoring true false = 1 / 4 := by simp only [favoring, binaryLaw_false, ↓reduceIte]
+  rw [Equiv.swap_apply_left, favoring_true, hf] at this
+  exact quarter_ne this
+
 theorem stit_cellmate_not_effect (M H A : Type) (F : BranchingFrame M H A) (m : M) (a : A)
     (h k : F.Through m) (effect : F.Through m → Prop)
     (hk : (F.choice m a).r h k) (hnot : ¬ effect k) : ¬ Cstit a h effect :=
@@ -234,7 +268,7 @@ theorem lawDeterminationControls : LawDeterminationControls := by
     fun p q h hp hq => ⟨orbitLaw_invariant p q h, orbitLaw_positive p q h hp hq⟩,
     fun p q p' q' h h' he => orbitLaw_injective p q p' q' h h' he,
     twoOrbitLaws, stationary_binary_iff, ?_, stationary_of_no_switching,
-    identity_nonunique, reset_stationary_iff, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
+    identity_nonunique, reset_stationary_iff, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
   · intro K hpos
     obtain ⟨μ, hμ⟩ := stationary_exists K hpos
     exact ⟨μ, hμ, fun ν hν => stationary_unique K hpos ν μ hν hμ⟩
@@ -277,6 +311,11 @@ theorem lawDeterminationControls : LawDeterminationControls := by
   · intro I E ρ π π'
     rw [PMF.bind_const, PMF.bind_const]
   · exact favoring_mixture
+  · intro E O _ _ _ c o
+    exact uniform_map_apply c o
+  · exact perm_transitive (Fin 4)
+  · exact coarseFour_law
+  · exact favoring_not_exchange_invariant
 
 /-! ### The law fork -/
 
@@ -307,8 +346,23 @@ theorem adopted_law_symmetric {W B F O : Type} (A : Arena W B F) (law adopt : F)
   rw [hEq, hEq]
   exact (hA v).mp h
 
-theorem favoring_true : favoring true true = 3 / 4 := by
-  simp [favoring, binaryLaw_true]
+theorem fixes_iff_pairwise_necessitating {W B F X : Type} (A : Arena W B F) (f r : F)
+    (sel : W → X) (a : W) (hT : TracksValue A f sel a) :
+    FixesValue A sel a r ↔ ∀ v, Access A a v → A.holds v r → A.holds v f :=
+  ⟨fun h v hv hr => (hT v).mpr (h v hv hr), fun h v hv hr => (hT v).mp (h v hv hr)⟩
+
+theorem necessitating_fixes {W B F X : Type} (A : Arena W B F) (f r : F) (sel : W → X) (a : W)
+    (hT : TracksValue A f sel a) (hN : Necessitating A) (hx : A.explains a r f) :
+    FixesValue A sel a r :=
+  (fixes_iff_pairwise_necessitating A f r sel a hT).mpr (hN a r f hx)
+
+theorem supervenience_fixes {W B F X Y : Type} (A : Arena W B F) (r : F) (base : W → Y)
+    (g : Y → X) (sel : W → X) (a : W) (hS : ∀ w, sel w = g (base w))
+    (hT : TracksValue A r base a) :
+    FixesValue A sel a r ∧ ((∃ v, Access A a v ∧ base v ≠ base a) → Contingent A a r) := by
+  refine ⟨fun v _ hr => by rw [hS, hS, (hT v).mp hr], ?_⟩
+  rintro ⟨v, hv, hne⟩
+  exact ⟨(hT a).mpr rfl, v, hv, fun h => hne ((hT v).mp h)⟩
 
 theorem favoring_false : favoring false true = 1 / 4 := by
   simp [favoring, binaryLaw_true]
@@ -339,7 +393,8 @@ theorem likelihood_nonzero (h : Bool) (xs : List Bool) : iidLikelihood (favoring
 theorem lawArena_tracks (r : Bool) (xs : List Bool) :
     TracksValue (lawArena r) .actualLaw (matched xs).law true := by
   intro w
-  change w = true ↔ favoring w = favoring true
+  change w = true ↔ (⟨favoring w⟩ : ChanceLaw Bool) = ⟨favoring true⟩
+  rw [ChanceLaw.mk.injEq]
   exact ⟨fun h => by rw [h], fun h => favoring_injective h⟩
 
 theorem lawArena_contingent (r : Bool) : Contingent (lawArena r) true .actualLaw :=
@@ -349,11 +404,20 @@ theorem lawSelectionFork : LawSelectionFork := by
   refine ⟨fun W B F X A f sel a hT hPSR => value_fork A f sel a hT hPSR,
     fun W B F X A f sel a hT hconst => constant_value_not_contingent A f sel a hT hconst,
     fun W B F O A law adopt laws adopted a hL hA hEq hPSR hvar =>
-      adopted_law_symmetric A law adopt laws adopted a hL hA hEq hPSR hvar, ?_⟩
+      adopted_law_symmetric A law adopt laws adopted a hL hA hEq hPSR hvar,
+    fun W B F X A f r sel a hT => fixes_iff_pairwise_necessitating A f r sel a hT,
+    fun W B F X A f r sel a hT hN hx => necessitating_fixes A f r sel a hT hN hx,
+    fun W B F X Y A r base g sel a hS hT => supervenience_fixes A r base g sel a hS hT, ?_⟩
   intro xs
   dsimp only
-  refine ⟨rfl, rfl, favoring_ne, likelihood_nonzero true xs, likelihood_nonzero false xs,
-    fun r => lawArena_tracks r xs, lawArena_contingent false, ?_, ?_, ⟨rfl, rfl, rfl⟩, ?_⟩
+  have hne : (matched xs).law true ≠ (matched xs).law false := fun h =>
+    favoring_ne (ChanceLaw.mk.inj h)
+  have hfix : ¬ FixesValue (lawArena true) (matched xs).law true .base := fun h =>
+    hne (h false trivial trivial).symm
+  refine ⟨rfl, rfl, hne, ?_, likelihood_nonzero true xs, likelihood_nonzero false xs,
+    fun r => lawArena_tracks r xs, lawArena_contingent false, ?_, ?_, ⟨rfl, rfl, rfl⟩, hfix, ?_⟩
+  · rintro ⟨g, hg⟩
+    exact hne ((hg true).trans (hg false).symm)
   · intro h
     obtain ⟨r, hr⟩ := h .actualLaw (lawArena_contingent false)
     exact Bool.noConfusion hr.1
@@ -363,8 +427,9 @@ theorem lawSelectionFork : LawSelectionFork := by
       obtain ⟨_, v, _, hv⟩ := hf
       exact absurd trivial hv
     | actualLaw => exact ⟨.base, rfl, rfl, rfl⟩
-  · intro h
-    exact favoring_ne (h false trivial trivial).symm
+  · intro hN
+    exact hfix (necessitating_fixes (lawArena true) .actualLaw .base (matched xs).law true
+      (lawArena_tracks true xs) hN ⟨rfl, rfl, rfl⟩)
 
 /-! ### Realization and sample -/
 
