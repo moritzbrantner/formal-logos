@@ -1,0 +1,17 @@
+{
+  "id": "1d122bea-ac12-4564-b6bb-942fe00a5251",
+  "label": "Epistemic authority transfer finite controls",
+  "paraphrase": "Eight explicit finite interpretations over the existing count/reassurance profiles: the goal-relative frame has the actual-force concession and an ordinary-role reason but fails the restricted transfer and has no preference-independent reason; the forceless frame has the restricted transfer (vacuously) without the concession or a preference-independent reason; the independent frame has the concession, the restricted transfer and a preference-independent reason; a mixed-force frame, where a non-attributed consideration has force only at the comfort preference, has the restricted transfer but not belief answerability; the goal-relative frame with the accuracy aim has goal-relative force and an ordinary-role reason but neither universal aim satisfaction, the unrestricted transfer nor a preference-independent reason; the goal-relative frame with an aim met by every preference has universal aim satisfaction but neither goal-relative force nor the unrestricted transfer; the remaining frame has the unrestricted transfer (vacuously) but no ordinary-role and no preference-independent reason; and the independent frame with the all-preferences aim has goal-relative force, universal aim satisfaction, the unrestricted transfer, an ordinary-role reason and a preference-independent reason.",
+  "lean_declaration": "TruthCore.Logic.EpistemicAuthorityTransfer.TransferControls",
+  "definition_ids": [
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
+    "603ba4fa-53ac-5de1-b0de-393209fa8faf",
+    "881687eb-aed5-47f8-a2fd-a1a7a8a11525",
+    "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88",
+    "00afca5b-f719-41b6-8ea5-a273d9ec9b6f"
+  ],
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ]
+}

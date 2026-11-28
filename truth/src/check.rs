@@ -3000,7 +3000,15 @@ fn validate(
                 "{path}: a disambiguation needs at least two distinct senses"
             ));
         }
-        for sense in &senses {
+        let retired: Vec<&str> = fields
+            .get("senses")
+            .and_then(Value::as_array)
+            .into_iter()
+            .flatten()
+            .filter(|sense| crate::senses::is_retired(sense))
+            .filter_map(|sense| sense.get("definition_id").and_then(Value::as_str))
+            .collect();
+        for sense in senses.iter().copied().chain(retired) {
             if !definition_ids.contains(sense) {
                 return Err(format!("{path}: unknown sense definition id {sense}"));
             }
@@ -4233,13 +4241,14 @@ fn validate_disambiguation_senses(path: &str, fields: &Obj, lean: &LeanText) -> 
                                 | "definition_id"
                                 | "lean_declaration"
                                 | "lean_parameters"
+                                | "retired"
                         )
                     })
             })
         })
     }) else {
         return Err(format!(
-            "{path}: senses must be a list of {{id, label, definition_id[, lean_declaration][, lean_parameters]}} objects"
+            "{path}: senses must be a list of {{id, label, definition_id[, lean_declaration][, lean_parameters][, retired]}} objects"
         ));
     };
     for sense in senses {
@@ -4260,9 +4269,30 @@ fn validate_disambiguation_senses(path: &str, fields: &Obj, lean: &LeanText) -> 
         if let Some(declaration) = sense.get("lean_declaration") {
             lean_tail_exists(path, Some(declaration), lean)?;
         }
+        // A retired entry (#1376) keeps its uuid, label and definition
+        // reserved; it states why it is no longer a sense of the term and
+        // carries no parameter tags, since it names no sense a binder could
+        // express.
+        if let Some(reason) = sense.get("retired") {
+            if !reason.as_str().is_some_and(|reason| !reason.trim().is_empty()) {
+                return Err(format!(
+                    "{path}: sense {} retired must be a non-empty reason",
+                    py_str(label)
+                ));
+            }
+            if sense.get("lean_parameters").is_some() {
+                return Err(format!(
+                    "{path}: retired sense {} cannot carry lean_parameters",
+                    py_str(label)
+                ));
+            }
+        }
     }
+    // `sense_definition_ids` lists the definitions of the active senses, in
+    // order; a retired entry stays in `senses` only.
     let listed: Vec<&Value> = senses
         .iter()
+        .filter(|s| !crate::senses::is_retired(s))
         .filter_map(|s| s.get("definition_id"))
         .collect();
     let expected: Vec<&Value> = fields

@@ -13,7 +13,7 @@ from typing import Any, Iterable
 
 
 def senses_by_definition(disambiguations: Iterable[dict[str, Any]]) -> dict[str, list[dict[str, str]]]:
-    """definition id -> [{id, label, term}] over every disambiguation's senses."""
+    """definition id -> [{id, label, term}] over every disambiguation's active senses."""
     index: dict[str, list[dict[str, str]]] = {}
     seen: set[str] = set()
     for disambiguation in disambiguations:
@@ -22,6 +22,8 @@ def senses_by_definition(disambiguations: Iterable[dict[str, Any]]) -> dict[str,
                 isinstance(sense.get(key), str) for key in ("id", "label", "definition_id")
             ):
                 continue  # The corpus validator reports malformed sense records.
+            if "retired" in sense:
+                continue  # A retired entry (#1376) is no longer a sense of the term.
             if sense["id"] in seen:
                 continue
             seen.add(sense["id"])

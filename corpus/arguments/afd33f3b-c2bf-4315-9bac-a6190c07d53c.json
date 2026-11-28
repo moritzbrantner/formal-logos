@@ -8,8 +8,17 @@
   ],
   "meaning": "Explicit Unit-subject finite frames reusing the existing count/reassurance profiles. They witness that thin F6, presentation and the ordinary-role definition are jointly satisfiable with the goal-relative account, an indifference alternative and the absence of any preference-independent reason, that each premise of the answerability argument can fail while the other holds, and (controls 5 and 6) that each premise of the goal-relative exclusion can fail while the other holds, control 6 with the all-preferences aim also witnessing nonvacuity of the constitutive-aim argument. Analyst interpretations, not actual normative facts or possibility claims.",
   "definition_ids": [
+    "00afca5b-f719-41b6-8ea5-a273d9ec9b6f",
     "881687eb-aed5-47f8-a2fd-a1a7a8a11525",
     "d13c0241-320a-5d56-8927-341e46063e05",
+    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
+    "603ba4fa-53ac-5de1-b0de-393209fa8faf",
+    "dcbd9590-2c87-5550-a69c-b4af6e272fa4",
     "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88"
+  ],
+  "sense_mixing_control": true,
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc",
+    "a6f612f9-4953-5637-9597-315c19cbb07c"
   ]
 }

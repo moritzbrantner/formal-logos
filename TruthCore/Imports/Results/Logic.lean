@@ -29,6 +29,7 @@ public import TruthCore.Results.Logic.EpistemicAccuracy.Refinement.Solution
 public import TruthCore.Results.Logic.EpistemicAccuracy.Solution
 public import TruthCore.Results.Logic.EpistemicAccuracy.Statewise.Solution
 public import TruthCore.Results.Logic.EpistemicAuthority.Solution
+public import TruthCore.Results.Logic.EpistemicAuthorityTransfer.Solution
 public import TruthCore.Results.Logic.EpistemicCredentialing.Solution
 public import TruthCore.Results.Logic.EpistemicNihilismRetorsion.Solution
 public import TruthCore.Results.Logic.EpistemicReasonBearer.Solution

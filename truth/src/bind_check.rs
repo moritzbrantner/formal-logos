@@ -361,13 +361,7 @@ pub fn tool_input_with(
     let sense_constants: BTreeSet<String> = corpus
         .records("disambiguations")
         .into_iter()
-        .flat_map(|record| {
-            record
-                .get("senses")
-                .and_then(Value::as_array)
-                .into_iter()
-                .flatten()
-        })
+        .flat_map(|record| crate::senses::active_senses(record))
         .filter_map(|sense| sense.get("lean_declaration"))
         .filter(|declaration| pyfmt::truthy(Some(declaration)))
         .map(text)
@@ -1292,12 +1286,7 @@ fn sense_index(corpus: &Corpus) -> SenseIndex {
     let mut term_constants: BTreeMap<String, BTreeMap<String, Option<String>>> = BTreeMap::new();
     let mut definition_senses: HashMap<String, BTreeSet<String>> = HashMap::new();
     for record in corpus.records("disambiguations") {
-        for sense in record
-            .get("senses")
-            .and_then(Value::as_array)
-            .into_iter()
-            .flatten()
-        {
+        for sense in crate::senses::active_senses(record) {
             let id = text(&sense["id"]);
             term_constants
                 .entry(text(field(record, "term_label")))
@@ -1537,12 +1526,7 @@ fn sense_aliases(root: &Path, corpus: &Corpus, described: &[Value]) -> Result<Ve
     let mut problems = Vec::new();
     for record in corpus.records("disambiguations") {
         let mut canonical: BTreeMap<String, String> = BTreeMap::new();
-        for sense in record
-            .get("senses")
-            .and_then(Value::as_array)
-            .into_iter()
-            .flatten()
-        {
+        for sense in crate::senses::active_senses(record) {
             let Some(constant) = sense.get("lean_declaration").and_then(Value::as_str) else {
                 continue;
             };

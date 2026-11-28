@@ -8,7 +8,7 @@ results = "TruthCore.Results.Logic.EpistemicAuthority"
 [[statement]]
 id = "Some ordinary-role belief reason has force at its subject's actual preference"
 lean = "ActualForceConcession"
-definitions = ["d13c0241-320a-5d56-8927-341e46063e05"]
+definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "58ca78b4-33a8-5c4f-a3ee-e206d193f52a"]
 paraphrase = "OPEN analyst premise, attribution deferred: some subject, consideration and content p are such that the consideration is an attributed ordinary-role reason for believing p and has pro tanto force for that subject at the subject's actual supplied preference. The goal-relative rival grants this whenever an accuracy-valuing subject has favoring evidence. No preference independence, overriding duty or factivity is asserted."
 
 [[statement]]
@@ -20,7 +20,7 @@ paraphrase = "OPEN analyst bridge, attribution deferred: for every subject, cons
 [[statement]]
 id = "Goal-relative epistemic force for a supplied accuracy aim"
 lean = "GoalRelativeForce"
-definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88"]
+definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88", "58ca78b4-33a8-5c4f-a3ee-e206d193f52a"]
 paraphrase = "OPEN analyst rival account, attribution deferred: for the supplied accuracy-aim predicate, a consideration has pro tanto force for an attitude at a supplied preference exactly when it plays the ordinary epistemic role and that preference satisfies the aim. Holds for every subject, consideration, attitude and supplied preference."
 
 [[statement]]
@@ -38,13 +38,13 @@ paraphrase = "OPEN analyst premise, attribution deferred: every supplied prefere
 [[statement]]
 id = "No ordinary-role epistemic reason keeps force across every supplied preference"
 lean = "NoPreferenceIndependentReason"
-definitions = ["d13c0241-320a-5d56-8927-341e46063e05"]
+definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "603ba4fa-53ac-5de1-b0de-393209fa8faf"]
 paraphrase = "In the frame, there is no subject, consideration and attitude such that the consideration is an attributed ordinary-role reason with pro tanto force at every supplied preference alternative. Negation of the preference-independent existential; it does not deny ordinary-role reasons or actual-preference force."
 
 [[statement]]
 id = "Epistemic authority finite omission controls"
 lean = "Controls"
-definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "881687eb-aed5-47f8-a2fd-a1a7a8a11525", "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88"]
+definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "881687eb-aed5-47f8-a2fd-a1a7a8a11525", "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88", "00afca5b-f719-41b6-8ea5-a273d9ec9b6f", "58ca78b4-33a8-5c4f-a3ee-e206d193f52a", "603ba4fa-53ac-5de1-b0de-393209fa8faf", "dcbd9590-2c87-5550-a69c-b4af6e272fa4"]
 paraphrase = "Six explicit finite interpretations: a goal-relative frame satisfying thin F6, consideration presentation, the ordinary-role definition, the actual-force concession, the goal-relative account and an indifference alternative but neither answerability nor a preference-independent reason; the same evidence with an actually indifferent subject whose ordinary reason lacks actual force; a forceless frame with answerability but no concession or conclusion; an independent frame satisfying concession, answerability and the conclusion; the independent frame with the accuracy aim, which has an indifference alternative and the conclusion without goal-relative force; and the independent frame with an aim met by every preference, which has goal-relative force, the constitutive aim and the conclusion without an indifference alternative."
 
 [[argument]]
@@ -53,6 +53,11 @@ theorem = "goalRelativeExcludesAuthority"
 premises = ["Goal-relative epistemic force for a supplied accuracy aim", "Some supplied preference alternative lacks the accuracy aim"]
 conclusion = "No ordinary-role epistemic reason keeps force across every supplied preference"
 rule = "Universal instantiation at the indifferent preference"
+# The ordinary-role premise and the preference-independent conclusion are
+# related by goal-relative force, which fixes the force clause that separates
+# the two senses; `goalRelativeIndependence` (specs/epistemic-authority-transfer.toml)
+# derives the explicit criterion from this premise alone (#1376).
+sense_bridges = [{term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_2", to = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_3", statement_id = "Goal-relative epistemic force for a supplied accuracy aim"}]
 meaning = "Conditional analyst argument, attribution deferred: if force at a preference requires the accuracy aim and some supplied preference lacks it, no reason has force at every supplied preference. Composed with the answerability argument in a separate checked theorem, the actual-force concession, answerability, the goal-relative account and an indifference alternative cannot all hold in one frame. Each premise fails in a finite control while the other holds."
 
 [[argument]]
@@ -61,12 +66,15 @@ theorem = "controls"
 premises = []
 conclusion = "Epistemic authority finite omission controls"
 rule = "Finite counterinterpretations"
+# Controls (1) and (2) witness ordinary-role reasons without a
+# preference-independent one: the passage between the two senses fails there.
+sense_mixing_control = true
 meaning = "Explicit Unit-subject finite frames reusing the existing count/reassurance profiles. They witness that thin F6, presentation and the ordinary-role definition are jointly satisfiable with the goal-relative account, an indifference alternative and the absence of any preference-independent reason, that each premise of the answerability argument can fail while the other holds, and (controls 5 and 6) that each premise of the goal-relative exclusion can fail while the other holds, control 6 with the all-preferences aim also witnessing nonvacuity of the constitutive-aim argument. Analyst interpretations, not actual normative facts or possibility claims."
 
 [[statement]]
 id = "Some ordinary-role belief reason belongs to a subject whose actual preference has the aim"
 lean = "AimedOrdinaryBelief"
-definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88"]
+definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88", "58ca78b4-33a8-5c4f-a3ee-e206d193f52a"]
 paraphrase = "OPEN analyst premise, attribution deferred: some subject, consideration and content p are such that the consideration is an attributed ordinary-role reason for believing p and the subject's actual supplied preference satisfies the supplied accuracy-aim predicate."
 
 [[statement]]

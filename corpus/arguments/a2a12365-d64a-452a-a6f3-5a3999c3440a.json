@@ -12,6 +12,19 @@
   "meaning": "Conditional analyst argument, attribution deferred: if force at a preference requires the accuracy aim and some supplied preference lacks it, no reason has force at every supplied preference. Composed with the answerability argument in a separate checked theorem, the actual-force concession, answerability, the goal-relative account and an indifference alternative cannot all hold in one frame. Each premise fails in a finite control while the other holds.",
   "definition_ids": [
     "d13c0241-320a-5d56-8927-341e46063e05",
+    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
+    "603ba4fa-53ac-5de1-b0de-393209fa8faf",
     "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88"
+  ],
+  "sense_bridges": [
+    {
+      "term": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
+      "from": "eac235f4-b126-4e9d-92ea-90718277ce71",
+      "to": "9da6e2cc-c5cf-44c2-aae9-dd3e92ab5b44",
+      "statement_id": "0c1a5185-eb02-4905-be59-2bb4d8f95ff7"
+    }
+  ],
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.Challenge",
+  "solution_module": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Logic.EpistemicAuthorityTransfer.transferControls"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

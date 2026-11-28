@@ -1,0 +1,19 @@
+{
+  "id": "f3694f47-6e1f-45cb-8b4b-ebd8989e2b84",
+  "label": "Goal-relative criterion: preference independence is ordinary role plus a universally met aim",
+  "paraphrase": "Criterion relating two senses for a supplied accuracy-aim predicate: for every subject, consideration and attitude, the consideration is a preference-independent reason for the attitude exactly when it is an attributed ordinary-role reason for it and every supplied preference alternative satisfies the aim. It holds whenever goal-relative force holds for that aim; it asserts no reason exists.",
+  "lean_declaration": "TruthCore.Logic.EpistemicAuthorityTransfer.GoalRelativeIndependenceCriterion",
+  "definition_ids": [
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
+    "603ba4fa-53ac-5de1-b0de-393209fa8faf"
+  ],
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "This goal-relative criterion serves only the registered routes to the preference-independent existential (2ca463c2-bd1f-5a13-a395-0e2c57a5ad8f), whose own connection plan names the missing normative-convergence bridge (#933) from preference-independent epistemic force to a ground of that authority and on to GOD_4.",
+    "blocker": "The preference-independent existential has no checked route to the root: no record connects preference-independent epistemic force to a ground or to the case's premise-assessment attitude, and #933 is open."
+  }
+}

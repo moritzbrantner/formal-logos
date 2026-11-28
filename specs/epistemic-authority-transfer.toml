@@ -1,0 +1,166 @@
+# Explicit sense passages for the two epistemic-authority routes (#1376).
+# The direct lemmas authorityFromAnswerability and constitutiveAimAuthority stay
+# unregistered; these arguments register the same routes with each passage from
+# the ordinary-role sense to the preference-independent sense named as a premise
+# whose own type relates the two senses. See docs/notes/epistemic-authority.md.
+[batch]
+definitions = ["d13c0241-320a-5d56-8927-341e46063e05"]
+disambiguations = ["339c6bf8-37f1-5d5e-9f26-3258957443cc"]
+vocab = "TruthCore.Logic.EpistemicAuthorityTransfer"
+results = "TruthCore.Results.Logic.EpistemicAuthorityTransfer"
+
+[[statement]]
+id = "Ordinary-role belief reasons with actual force keep force at every supplied preference"
+lean = "ActualForceTransfer"
+definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "58ca78b4-33a8-5c4f-a3ee-e206d193f52a", "603ba4fa-53ac-5de1-b0de-393209fa8faf"]
+disambiguations = ["339c6bf8-37f1-5d5e-9f26-3258957443cc"]
+paraphrase = "OPEN analyst bridge between senses, attribution deferred: for every subject, consideration and content p, if the consideration is an attributed ordinary-role reason for believing p and has pro tanto force for that subject at the subject's actual supplied preference, then it has that force at every supplied preference alternative, so it is a preference-independent reason in the sense of the disambiguation's third sense. Restricted to belief and to reasons that already have actual force; it asserts no reason and says nothing about reasons without actual force."
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "This restricted transfer serves only the registered routes to the preference-independent existential (2ca463c2-bd1f-5a13-a395-0e2c57a5ad8f), whose own connection plan names the missing normative-convergence bridge (#933) from preference-independent epistemic force to a ground of that authority and on to GOD_4."
+blocker = "The preference-independent existential has no checked route to the root: no record connects preference-independent epistemic force to a ground or to the case's premise-assessment attitude, and #933 is open."
+
+[[statement]]
+id = "Every ordinary-role reason keeps force at every supplied preference"
+lean = "OrdinaryTransfer"
+definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "58ca78b4-33a8-5c4f-a3ee-e206d193f52a", "603ba4fa-53ac-5de1-b0de-393209fa8faf"]
+disambiguations = ["339c6bf8-37f1-5d5e-9f26-3258957443cc"]
+paraphrase = "OPEN analyst bridge between senses, attribution deferred: for every subject, consideration and attitude, if the consideration is an attributed ordinary-role reason for that attitude, it has pro tanto force for that subject at every supplied preference alternative. Unrestricted in attitude and in actual force; it asserts no reason exists."
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "This unrestricted transfer serves only the registered routes to the preference-independent existential (2ca463c2-bd1f-5a13-a395-0e2c57a5ad8f), whose own connection plan names the missing normative-convergence bridge (#933) from preference-independent epistemic force to a ground of that authority and on to GOD_4."
+blocker = "The preference-independent existential has no checked route to the root: no record connects preference-independent epistemic force to a ground or to the case's premise-assessment attitude, and #933 is open."
+
+[[statement]]
+id = "Goal-relative criterion: preference independence is ordinary role plus a universally met aim"
+lean = "GoalRelativeIndependenceCriterion"
+definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "58ca78b4-33a8-5c4f-a3ee-e206d193f52a", "603ba4fa-53ac-5de1-b0de-393209fa8faf"]
+disambiguations = ["339c6bf8-37f1-5d5e-9f26-3258957443cc"]
+paraphrase = "Criterion relating two senses for a supplied accuracy-aim predicate: for every subject, consideration and attitude, the consideration is a preference-independent reason for the attitude exactly when it is an attributed ordinary-role reason for it and every supplied preference alternative satisfies the aim. It holds whenever goal-relative force holds for that aim; it asserts no reason exists."
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "This goal-relative criterion serves only the registered routes to the preference-independent existential (2ca463c2-bd1f-5a13-a395-0e2c57a5ad8f), whose own connection plan names the missing normative-convergence bridge (#933) from preference-independent epistemic force to a ground of that authority and on to GOD_4."
+blocker = "The preference-independent existential has no checked route to the root: no record connects preference-independent epistemic force to a ground or to the case's premise-assessment attitude, and #933 is open."
+
+[[statement]]
+id = "Epistemic authority transfer finite controls"
+lean = "TransferControls"
+definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "58ca78b4-33a8-5c4f-a3ee-e206d193f52a", "603ba4fa-53ac-5de1-b0de-393209fa8faf", "881687eb-aed5-47f8-a2fd-a1a7a8a11525", "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88", "00afca5b-f719-41b6-8ea5-a273d9ec9b6f"]
+disambiguations = ["339c6bf8-37f1-5d5e-9f26-3258957443cc"]
+paraphrase = "Eight explicit finite interpretations over the existing count/reassurance profiles: the goal-relative frame has the actual-force concession and an ordinary-role reason but fails the restricted transfer and has no preference-independent reason; the forceless frame has the restricted transfer (vacuously) without the concession or a preference-independent reason; the independent frame has the concession, the restricted transfer and a preference-independent reason; a mixed-force frame, where a non-attributed consideration has force only at the comfort preference, has the restricted transfer but not belief answerability; the goal-relative frame with the accuracy aim has goal-relative force and an ordinary-role reason but neither universal aim satisfaction, the unrestricted transfer nor a preference-independent reason; the goal-relative frame with an aim met by every preference has universal aim satisfaction but neither goal-relative force nor the unrestricted transfer; the remaining frame has the unrestricted transfer (vacuously) but no ordinary-role and no preference-independent reason; and the independent frame with the all-preferences aim has goal-relative force, universal aim satisfaction, the unrestricted transfer, an ordinary-role reason and a preference-independent reason."
+
+[[argument]]
+id = "Belief answerability yields the actual-force transfer"
+theorem = "answerabilityTransfer"
+premises = ["Belief answerability: force for believing does not vary across supplied preferences"]
+conclusion = "Ordinary-role belief reasons with actual force keep force at every supplied preference"
+rule = "Universal instantiation of answerability at the actual preference"
+meaning = "Conditional analyst argument, attribution deferred: if force for believing at one supplied preference carries over to every supplied preference, then an attributed ordinary-role reason for a belief with force at its subject's actual preference has force at every supplied preference. The conclusion is a conditional relation between the ordinary-role and preference-independent senses, and the argument declares it as that bridge. Answerability is the strong version: it also covers considerations that are not attributed reasons and force at preferences other than the actual one; a finite control has the transfer without answerability."
+sense_bridges = [{term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_2", to = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_3", statement_id = "Ordinary-role belief reasons with actual force keep force at every supplied preference", role = "conclusion"}]
+
+[[argument]]
+id = "Preference-independent reasons from the concession and the actual-force transfer"
+theorem = "authorityFromActualForceTransfer"
+premises = ["Some ordinary-role belief reason has force at its subject's actual preference", "Ordinary-role belief reasons with actual force keep force at every supplied preference"]
+conclusion = "2ca463c2-bd1f-5a13-a395-0e2c57a5ad8f"
+rule = "Transfer of the conceded reason through the actual-force bridge"
+meaning = "Conditional analyst argument, attribution deferred: if some attributed ordinary-role reason for a belief has force at its subject's actual preference, and every such reason with actual force keeps force at every supplied preference, then some preference-independent reason exists. The passage between the two senses is the transfer premise, not the conclusion. With the answerability argument this registers the route of the retained lemma authorityFromAnswerability, using the weaker transfer instead of answerability. The goal-relative rival grants the concession and denies the transfer; a finite control has the concession without the transfer or the conclusion."
+sense_bridges = [{term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_2", to = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_3", statement_id = "Ordinary-role belief reasons with actual force keep force at every supplied preference"}]
+
+[[argument]]
+id = "Goal-relative force fixes when an ordinary-role reason is preference independent"
+theorem = "goalRelativeIndependence"
+premises = ["Goal-relative epistemic force for a supplied accuracy aim"]
+conclusion = "Goal-relative criterion: preference independence is ordinary role plus a universally met aim"
+rule = "Rewriting the force clause by the goal-relative biconditional"
+meaning = "Conditional analyst argument, attribution deferred: if force at a supplied preference holds exactly when the ordinary role holds and that preference satisfies the aim, then a consideration is a preference-independent reason exactly when it is an attributed ordinary-role reason and every supplied preference satisfies the aim. The conclusion is a biconditional relation between the ordinary-role and preference-independent senses, and the argument declares it as that bridge. It also shows how the goal-relative premise relates the two senses in the goal-relative exclusion argument."
+sense_bridges = [{term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_2", to = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_3", statement_id = "Goal-relative criterion: preference independence is ordinary role plus a universally met aim", role = "conclusion"}]
+
+[[argument]]
+id = "Goal-relative force and universal aim satisfaction yield the unrestricted transfer"
+theorem = "constitutiveAimTransfer"
+premises = ["Goal-relative epistemic force for a supplied accuracy aim", "Every supplied preference alternative includes the accuracy aim"]
+conclusion = "Every ordinary-role reason keeps force at every supplied preference"
+rule = "Goal-relative independence criterion with every preference satisfying the aim"
+meaning = "Conditional analyst argument, attribution deferred: if force is goal relative for the supplied aim and every supplied preference satisfies that aim, every attributed ordinary-role reason keeps force at every supplied preference. The conclusion is a conditional relation between the ordinary-role and preference-independent senses, and the argument declares it as that bridge. The universal-aim premise is only universal satisfaction of the aim: its constitutive origin and its difference from desire are not encoded, and it excludes aim-lacking profiles from the comparison class rather than giving an indifferent subject a reason. Finite controls separate each premise."
+sense_bridges = [{term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_2", to = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_3", statement_id = "Every ordinary-role reason keeps force at every supplied preference", role = "conclusion"}]
+
+[[argument]]
+id = "Preference-independent reasons from an ordinary reason and the unrestricted transfer"
+theorem = "authorityFromOrdinaryTransfer"
+premises = ["bea77d88-037f-5ff1-9798-a99bbbc27206", "Every ordinary-role reason keeps force at every supplied preference"]
+conclusion = "2ca463c2-bd1f-5a13-a395-0e2c57a5ad8f"
+rule = "Transfer of an ordinary-role witness through the unrestricted bridge"
+meaning = "Conditional analyst argument, attribution deferred: if some attributed ordinary-role reason exists and every such reason keeps force at every supplied preference, some preference-independent reason exists. The passage between the two senses is the transfer premise, not the conclusion. With the existing thin-to-ordinary argument and the universal-aim transfer argument this registers the route of the retained lemma constitutiveAimAuthority; that route excludes aim-lacking profiles from the comparison class and supplies no reason for an indifferent subject. A finite control has the transfer without an ordinary-role reason or the conclusion."
+sense_bridges = [{term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_2", to = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_3", statement_id = "Every ordinary-role reason keeps force at every supplied preference"}]
+
+[[argument]]
+id = "Epistemic authority transfer finite controls"
+theorem = "transferControls"
+premises = []
+conclusion = "Epistemic authority transfer finite controls"
+rule = "Finite counterinterpretations"
+meaning = "Explicit Unit-subject finite frames reusing the count/reassurance profiles. They separate the two premises of each authority argument (the concession from the restricted transfer, the ordinary-role reason from the unrestricted transfer) and of the universal-aim transfer argument (goal-relative force from universal aim satisfaction), show that answerability is strictly stronger than the restricted transfer, and give nonvacuity witnesses for both routes. In the goal-relative frames ordinary-role reasons exist without a preference-independent one, so the passage between the two senses fails there. Analyst interpretations, not actual normative facts or possibility claims."
+sense_mixing_control = true
+
+[[relation]]
+id = "Belief answerability strengthens the actual-force transfer"
+label = "Belief answerability strengthens the actual-force transfer"
+subject_kind = "statement"
+subject_id = "1ef64186-1d82-4801-bf3d-2ab1a6ae7f50"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "Ordinary-role belief reasons with actual force keep force at every supplied preference"
+verification_result_id = "Belief answerability yields the actual-force transfer"
+strictness_result_id = "Epistemic authority transfer finite controls"
+note = "Answerability alone entails the restricted transfer (answerabilityTransfer). It is strictly stronger in the mixed-force finite frame, where a consideration that is not an attributed reason has force only at the comfort preference: the transfer holds and answerability fails."
+
+[[relation]]
+id = "Transfer controls test the actual-force transfer"
+label = "Transfer controls test the actual-force transfer"
+subject_kind = "result"
+subject_id = "Epistemic authority transfer finite controls"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Ordinary-role belief reasons with actual force keep force at every supplied preference"
+note = "Omission control for the concession route: the goal-relative frame has the actual-force concession but fails the transfer and has no preference-independent reason."
+
+[[relation]]
+id = "Transfer controls test the actual-force concession"
+label = "Transfer controls test the actual-force concession"
+subject_kind = "result"
+subject_id = "Epistemic authority transfer finite controls"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b391c809-50b9-488c-909d-6ba6658b989e"
+note = "Omission control for the concession route: the forceless frame has the transfer (vacuously) without the concession or a preference-independent reason."
+
+[[relation]]
+id = "Transfer controls test universal aim satisfaction"
+label = "Transfer controls test universal aim satisfaction"
+subject_kind = "result"
+subject_id = "Epistemic authority transfer finite controls"
+predicate = "tests"
+object_kind = "statement"
+object_id = "c00292fd-600b-4bf1-9259-de782550ee36"
+note = "Omission control for the universal-aim transfer: the goal-relative frame with the accuracy aim has goal-relative force but fails universal aim satisfaction and the unrestricted transfer."
+
+[[relation]]
+id = "Transfer controls test goal-relative force in the universal-aim transfer"
+label = "Transfer controls test goal-relative force in the universal-aim transfer"
+subject_kind = "result"
+subject_id = "Epistemic authority transfer finite controls"
+predicate = "tests"
+object_kind = "statement"
+object_id = "0c1a5185-eb02-4905-be59-2bb4d8f95ff7"
+note = "Omission control for the universal-aim transfer: the goal-relative frame with the all-preferences aim has universal aim satisfaction but neither goal-relative force nor the unrestricted transfer."
+
+[[relation]]
+id = "Transfer controls test the ordinary-role reason premise"
+label = "Transfer controls test the ordinary-role reason premise"
+subject_kind = "result"
+subject_id = "Epistemic authority transfer finite controls"
+predicate = "tests"
+object_kind = "statement"
+object_id = "bea77d88-037f-5ff1-9798-a99bbbc27206"
+note = "Omission control for the ordinary-transfer route: the remaining frame has the unrestricted transfer (vacuously) but no ordinary-role reason and no preference-independent reason."

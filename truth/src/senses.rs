@@ -43,6 +43,25 @@ fn string<'a>(record: &'a Record, field: &str) -> Option<&'a str> {
     record.get(field).and_then(Value::as_str)
 }
 
+/// Whether a disambiguation's sense entry is retired (#1376). A retired entry
+/// keeps its uuid, label and definition so that neither is ever reused or
+/// renumbered, but it is no longer a sense of the term: linking its
+/// definition is not a use of the term, and no `term_senses`, `sense_bridges`
+/// or parameter tag may name it. `truth check` requires a non-empty reason.
+pub(crate) fn is_retired(sense: &Value) -> bool {
+    sense.get("retired").is_some()
+}
+
+/// The senses of a disambiguation that are not retired, in order.
+pub(crate) fn active_senses(disambiguation: &Record) -> impl Iterator<Item = &Value> {
+    disambiguation
+        .get("senses")
+        .and_then(Value::as_array)
+        .into_iter()
+        .flatten()
+        .filter(|sense| !is_retired(sense))
+}
+
 fn list<'a>(record: &'a Record, field: &str) -> Vec<&'a str> {
     record
         .get(field)
@@ -65,8 +84,7 @@ impl<'a> SenseLabels<'a> {
         let mut seen = HashSet::new();
         for disambiguation in corpus.records("disambiguations") {
             let term = text(disambiguation, "term_label");
-            let senses = disambiguation.get("senses").and_then(Value::as_array);
-            for sense in senses.into_iter().flatten().filter_map(Value::as_object) {
+            for sense in active_senses(disambiguation).filter_map(Value::as_object) {
                 let id = text(sense, "id");
                 if !seen.insert(id) {
                     continue;
@@ -177,6 +195,10 @@ pub(crate) fn sense_index<'a>(
     disambiguations: impl IntoIterator<Item = &'a Entry>,
 ) -> Result<SenseIndex, String> {
     let mut index = SenseIndex::default();
+    // Every entry, retired ones included: a retired sense keeps its uuid,
+    // label and definition reserved, so they take part in the consistency
+    // and label checks, but only active senses enter the index (#1376).
+    let mut all: HashMap<String, (IndexedSense, bool)> = HashMap::new();
     let mut order: Vec<String> = Vec::new();
     let mut term_definition: HashMap<(String, String), String> = HashMap::new();
     for disambiguation in disambiguations {
@@ -190,13 +212,19 @@ pub(crate) fn sense_index<'a>(
                 definition_id: field("definition_id").to_owned(),
                 term: text(fields, "term_label").to_owned(),
             };
-            let known = index.by_id.get(&entry.id);
-            if let Some(known) = known
-                && *known != entry
+            let retired = is_retired(sense);
+            let known = all.get(&entry.id);
+            if let Some((known, known_retired)) = known
+                && (*known != entry || *known_retired != retired)
             {
                 return Err(format!(
-                    "{}: sense {} is already {} ({}) of {}",
-                    disambiguation.path, entry.id, known.label, known.definition_id, known.term
+                    "{}: sense {} is already {} ({}{}) of {}",
+                    disambiguation.path,
+                    entry.id,
+                    known.label,
+                    known.definition_id,
+                    if *known_retired { ", retired" } else { "" },
+                    known.term
                 ));
             }
             let key = (entry.term.clone(), entry.definition_id.clone());
@@ -210,19 +238,22 @@ pub(crate) fn sense_index<'a>(
                 ));
             }
             if known.is_none() {
-                index
-                    .by_definition
-                    .entry(entry.definition_id.clone())
-                    .or_default()
-                    .push(entry.id.clone());
+                if !retired {
+                    index
+                        .by_definition
+                        .entry(entry.definition_id.clone())
+                        .or_default()
+                        .push(entry.id.clone());
+                    index.by_id.insert(entry.id.clone(), entry.clone());
+                }
                 order.push(entry.id.clone());
-                index.by_id.insert(entry.id.clone(), entry);
+                all.insert(entry.id.clone(), (entry, retired));
             }
         }
     }
     let mut labels: HashMap<(&str, &str), &str> = HashMap::new();
     for id in &order {
-        let entry = &index.by_id[id];
+        let entry = &all[id].0;
         let first = labels
             .entry((entry.term.as_str(), entry.label.as_str()))
             .or_insert(entry.id.as_str());
@@ -295,12 +326,7 @@ pub(crate) fn senses_without_distinct_declaration<'a>(
 ) -> Vec<(&'a str, &'a Record)> {
     let mut missing = Vec::new();
     for disambiguation in disambiguations {
-        let senses: Vec<&Record> = disambiguation
-            .fields
-            .get("senses")
-            .and_then(Value::as_array)
-            .into_iter()
-            .flatten()
+        let senses: Vec<&Record> = active_senses(&disambiguation.fields)
             .filter_map(Value::as_object)
             .collect();
         let mut declared: HashMap<Option<&str>, usize> = HashMap::new();
@@ -398,7 +424,7 @@ pub struct Report {
     pub senses_without_lean_declaration: Vec<Undeclared>,
     /// Number of disambiguation records.
     pub disambiguations: usize,
-    /// Number of senses they list.
+    /// Number of active (not retired) senses they list.
     pub senses: usize,
 }
 
@@ -429,13 +455,7 @@ pub fn report(corpus: &Corpus) -> Result<Report, String> {
         .collect();
     let senses = disambiguations
         .iter()
-        .map(|record| {
-            record
-                .fields
-                .get("senses")
-                .and_then(Value::as_array)
-                .map_or(0, Vec::len)
-        })
+        .map(|record| active_senses(&record.fields).count())
         .sum();
     Ok(Report {
         mixing,
