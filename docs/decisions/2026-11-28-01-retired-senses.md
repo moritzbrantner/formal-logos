@@ -1,6 +1,6 @@
 ---
 date: 2026-11-28
-where: "worker proposal on #1376, 2026-11-28; pending owner review"
+where: "owner approval on #1376, 2026-11-28 (worker proposal; approved with governance)"
 ---
 **Retired Senses.** The owner's #1233 refinement program makes sense
 identities stable: a sense's uuid never changes and its `TERM_n` label is

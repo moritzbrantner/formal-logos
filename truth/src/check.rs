@@ -3014,6 +3014,21 @@ fn validate(
             }
         }
         validate_disambiguation_senses(path, fields, &lean)?;
+        // Every retirement's decision reference must exist, not only a new
+        // one (the ratchet lists new retirements; this keeps old ones honest).
+        for sense in fields.get("senses").and_then(Value::as_array).into_iter().flatten() {
+            let reference = sense
+                .get("retired")
+                .and_then(|retired| retired.get("reference"))
+                .and_then(Value::as_str)
+                .unwrap_or_default();
+            if reference.starts_with("docs/") && !root.join(reference).is_file() {
+                return Err(format!(
+                    "{path}: sense {}: retired.reference {reference} does not exist",
+                    py_str(sense.get("label"))
+                ));
+            }
+        }
         validate_sense_fork(
             path,
             fields,

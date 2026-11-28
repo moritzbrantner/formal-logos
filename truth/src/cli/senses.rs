@@ -158,13 +158,14 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                 .iter()
                 .map(|retired| {
                     format!(
-                        "newly retired sense: {} [{}] of {} ({}; {}): {}; would mix without it: {}\n",
+                        "newly retired sense: {} [{}] of {} ({}; {}): {}; linked by {} statement(s); would mix without it: {}\n",
                         retired.label,
                         retired.id,
                         retired.term,
                         retired.category,
                         retired.reference,
-                        retired.reason,
+                        retired.reason.trim_end_matches('.'),
+                        retired.linking_statements,
                         if retired.would_mix.is_empty() {
                             "none".to_owned()
                         } else {

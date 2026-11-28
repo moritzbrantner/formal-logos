@@ -256,3 +256,83 @@ fn the_report_shows_what_each_retirement_keeps_from_mixing() {
     // ARG-AD (A, linked to T_1, gives D, linked to T_3) would mix.
     assert_eq!(retired["would_mix"], json!(["43fd1d4c-2bf8-50b8-bfe2-91dfc00495f2"]));
 }
+
+#[test]
+fn every_retirement_names_an_existing_decision() {
+    let fixture = fixture("decision");
+    edit_sense(&fixture.0, |sense| {
+        sense["retired"]["reference"] = json!("docs/decisions/2099-01-01-01-missing.md");
+    });
+    fails_with(
+        &fixture.0,
+        "retired.reference docs/decisions/2099-01-01-01-missing.md does not exist",
+    );
+    fs::create_dir_all(fixture.0.join("docs/decisions")).unwrap();
+    fs::write(fixture.0.join("docs/decisions/2099-01-01-01-missing.md"), "entry\n").unwrap();
+    let output = check(&fixture.0);
+    assert!(output.status.success(), "{}", String::from_utf8_lossy(&output.stderr));
+}
+
+fn git(root: &Path, args: &[&str]) {
+    let status = Command::new("git")
+        .arg("-C")
+        .arg(root)
+        .args(["-c", "user.name=t", "-c", "user.email=t@example.invalid", "-c", "commit.gpgsign=false"])
+        .args(args)
+        .output()
+        .unwrap();
+    assert!(status.status.success(), "git {args:?}: {}", String::from_utf8_lossy(&status.stderr));
+}
+
+fn ratchet(root: &Path) -> Output {
+    Command::new(BINARY)
+        .arg("--root")
+        .arg(root)
+        .args(["senses", "ratchet", "--base", "HEAD^"])
+        .output()
+        .unwrap()
+}
+
+/// The base commit has T_3 without its retirement; the head retires it.
+fn retired_since_base(name: &str, reference: &str) -> Fixture {
+    let fixture = fixture(name);
+    git(&fixture.0, &["init", "-q"]);
+    let mut disambiguation = read(&fixture.0, DISAMBIGUATION);
+    let retired = disambiguation["senses"][2]["retired"].clone();
+    disambiguation["senses"][2].as_object_mut().unwrap().remove("retired");
+    write(&fixture.0, DISAMBIGUATION, &disambiguation);
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "base"]);
+    disambiguation["senses"][2]["retired"] = retired;
+    disambiguation["senses"][2]["retired"]["reference"] = json!(reference);
+    write(&fixture.0, DISAMBIGUATION, &disambiguation);
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "retire"]);
+    fixture
+}
+
+#[test]
+fn the_ratchet_lists_a_new_retirement() {
+    let fixture = retired_since_base("ratchet-ok", "#1376");
+    let output = ratchet(&fixture.0);
+    let stdout = String::from_utf8_lossy(&output.stdout);
+    assert!(output.status.success(), "{stdout}{}", String::from_utf8_lossy(&output.stderr));
+    assert!(
+        stdout.contains(&format!("newly retired sense: T_3 [{SENSE_3}] of T (not_a_meaning; #1376)")),
+        "{stdout}"
+    );
+    assert!(stdout.contains("linked by 1 statement(s); would mix without it: 43fd1d4c"), "{stdout}");
+    // An unchanged retirement is not new at the next revision.
+    git(&fixture.0, &["commit", "-q", "--allow-empty", "-m", "next"]);
+    let again = String::from_utf8_lossy(&ratchet(&fixture.0).stdout).into_owned();
+    assert!(!again.contains("newly retired sense"), "{again}");
+}
+
+#[test]
+fn the_ratchet_fails_a_new_retirement_without_a_decision() {
+    let fixture = retired_since_base("ratchet-missing", "docs/decisions/2099-01-01-01-missing.md");
+    let output = ratchet(&fixture.0);
+    let stderr = String::from_utf8_lossy(&output.stderr);
+    assert!(!output.status.success());
+    assert!(stderr.contains("does not exist"), "{stderr}");
+}

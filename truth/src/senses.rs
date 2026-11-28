@@ -514,6 +514,9 @@ pub struct Retired {
     /// Arguments that would use this sense and another sense of the term
     /// without a bridge if the sense were active (sorted, deduplicated).
     pub would_mix: Vec<String>,
+    /// Statements linking the retired sense's definition: the sense
+    /// attributions the retirement withdraws.
+    pub linking_statements: usize,
 }
 
 /// The current mixing and undeclared senses (Python `sense_index.mixing()`
@@ -551,6 +554,10 @@ pub fn report(corpus: &Corpus) -> Result<Report, String> {
         let entries = fields.get("senses").and_then(Value::as_array);
         for sense in entries.into_iter().flatten().filter(|sense| is_retired(sense)) {
             let id = sense.get("id").and_then(Value::as_str).unwrap_or_default();
+            let definition = sense
+                .get("definition_id")
+                .and_then(Value::as_str)
+                .unwrap_or_default();
             let activated = sense_index_activating(disambiguations.iter().copied(), Some(id))?;
             let would_mix: BTreeSet<String> =
                 mixing_in(corpus.entries("arguments"), &statements, &activated)
@@ -575,6 +582,10 @@ pub fn report(corpus: &Corpus) -> Result<Report, String> {
                 reference: field("reference"),
                 reason: field("reason"),
                 would_mix: would_mix.into_iter().collect(),
+                linking_statements: statements
+                    .values()
+                    .filter(|statement| list(statement, "definition_ids").contains(&definition))
+                    .count(),
             });
         }
     }
@@ -685,11 +696,12 @@ impl Report {
             "## Retired senses".to_owned(),
             String::new(),
             "A retired sense keeps its uuid and label but is no longer a sense of its term".to_owned(),
-            "(docs/corpus-model.md, \"Retired senses\"). \"Would mix\" lists the arguments that".to_owned(),
+            "(docs/corpus-model.md, \"Retired senses\"). \"Linking statements\" counts the statements whose".to_owned(),
+            "sense attribution the retirement withdraws; \"would mix\" lists the arguments that".to_owned(),
             "would use it with another sense of the term, unbridged, if it were active.".to_owned(),
             String::new(),
-            "| Sense | Category | Reference | Would mix |".to_owned(),
-            "| --- | --- | --- | --- |".to_owned(),
+            "| Sense | Category | Reference | Linking statements | Would mix |".to_owned(),
+            "| --- | --- | --- | --- | --- |".to_owned(),
         ];
         for retired in &self.retired {
             let mix = if retired.would_mix.is_empty() {
@@ -703,8 +715,13 @@ impl Report {
                     .join(", ")
             };
             lines.push(format!(
-                "| {} `{}` | {} | {} | {} |",
-                retired.label, retired.id, retired.category, retired.reference, mix
+                "| {} `{}` | {} | {} | {} | {} |",
+                retired.label,
+                retired.id,
+                retired.category,
+                retired.reference,
+                retired.linking_statements,
+                mix
             ));
         }
         lines
@@ -781,6 +798,7 @@ pub struct NewlyRetired {
     pub reference: String,
     pub reason: String,
     pub would_mix: Vec<String>,
+    pub linking_statements: usize,
     /// Why the reference does not hold (a malformed reference, or a
     /// decision entry absent at the head), or `None`.
     pub problem: Option<String>,
@@ -844,6 +862,7 @@ pub fn newly_retired(root: &Path, report: &Report, base: &str) -> Vec<NewlyRetir
                 reference: retired.reference.clone(),
                 reason: retired.reason.clone(),
                 would_mix: retired.would_mix.clone(),
+                linking_statements: retired.linking_statements,
                 problem,
             }
         })
