@@ -1,0 +1,9 @@
+{
+  "id": "7f1ca0fb-f771-494c-9033-047038ab24e5",
+  "label": "LUCK_2, unguided outcome: y gives x and the giving lacks AGENT_CONTROL_1",
+  "term": "luck, unguided-outcome sense (UnguidedOutcomeAt)",
+  "definition": "UnguidedOutcomeAt F A M w y x: y gives x being at w, and not GuidanceControlAt F A M w y x (AGENT_CONTROL_1).",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.UnguidedOutcomeAt",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. What 'mere luck' must mean if the luck objection is to conclude that an undetermined choice is no better than chance. The controls' theist model has LUCK_1 without LUCK_2, so the step from LUCK_1 to LUCK_2 is not an entailment in the frame."
+}

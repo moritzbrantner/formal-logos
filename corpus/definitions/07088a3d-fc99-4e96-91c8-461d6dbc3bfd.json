@@ -1,0 +1,9 @@
+{
+  "id": "07088a3d-fc99-4e96-91c8-461d6dbc3bfd",
+  "label": "Apprehension fixed by set-up: the same set-up at two worlds gives the same apprehended standards",
+  "term": "apprehension fixed by set-up (ApprehensionFixedBySetup)",
+  "definition": "ApprehensionFixedBySetup A M: for every y, worlds u and v and standard k, if y's set-up is the same at u and v (SetupSameIn), then y apprehends k as good at u exactly when it does at v.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.ApprehensionFixedBySetup",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. An open bridge used only inside the controls' laws: apprehension is an intrinsic state of the apprehender. Scope: antecedent apprehension of goods that could favour a giving, not knowledge of which giving occurs (such as knowledge of vision posterior to a decree, which can differ between worlds without a difference in the set-up). The driftingPlan model is its omission control."
+}

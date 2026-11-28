@@ -1,0 +1,9 @@
+{
+  "id": "79dec536-af00-435a-aa5d-b409aa28795d",
+  "label": "REASONS_EXPLANATION_2, non-contrastive: a two-way giver's giving is governed by a standard",
+  "term": "reasons explanation, non-contrastive sense (GovernedTwoWayAt)",
+  "definition": "GovernedTwoWayAt F A M w y: y exists at w and gives some x being at w by an owned power p (GivesBy), y exists with the same set-up at an accessible world v where it does not give x being, and the giving at w is governed (Governing, DEF 40b44511) by an apprehended standard k that requires x's being. It explains why the giving occurred (for that standard) and not why it occurred rather than the withholding.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.GovernedTwoWayAt",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. Example: on agent-causal accounts (O'Connor, Clarke; navigation, no claim), a choice made for a reason that the agent also had in a rollback where it chose otherwise. It does not mention Rational: reclassifying every power as non-rational keeps it and yields CHANCE_3 (controls, law 5)."
+}

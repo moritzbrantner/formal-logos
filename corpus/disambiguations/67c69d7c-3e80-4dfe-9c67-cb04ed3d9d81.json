@@ -1,0 +1,32 @@
+{
+ "id": "67c69d7c-3e80-4dfe-9c67-cb04ed3d9d81",
+ "label": "Reasons explanation of a choice: contrastive, non-contrastive (governed) and responsiveness",
+ "term": "reasons explanation (of an undetermined choice)",
+ "sense_definition_ids": [
+  "297ed8c4-75ea-40fa-99d2-5493909a47a2",
+  "79dec536-af00-435a-aa5d-b409aa28795d",
+  "bb9d426a-f86a-4391-8bf9-46602e5f42cd"
+ ],
+ "resolution": "REASONS_EXPLANATION_1 (ContrastiveReasonsAt) explains a particular contrast by a difference in apprehended standards between the giving and the withholding world. REASONS_EXPLANATION_2 (GovernedTwoWayAt) is non-contrastive: in a same-set-up two-way giving, the actual giving is governed by an apprehended standard requiring it; it explains the giving, not the contrast. REASONS_EXPLANATION_3 (ReasonsResponsiveAt) is a cross-world covariation pattern between apprehension and giving, which is evidence of guidance and not guidance itself. The libertarian answer to the rollback and luck objections uses sense 2; the evidence by which guidance is attributed to human agents is mostly of sense 3 (and sense 1 on occasions whose set-ups differ). With apprehension fixed by the set-up, senses 1 and 3 are impossible at a being with an invariant set-up whatever its power (free-will cases controls, laws 2 and 3), while sense 2 is satisfiable there (theist model) and does not mention Rational (law 5). No argument passes from one sense to another; only the premise-free controls relate them. The senses are not exclusive: the three-world human model has all three at one world. No coverage of all reasons explanation is claimed.",
+ "term_label": "REASONS_EXPLANATION",
+ "senses": [
+  {
+   "id": "fa0c3a2d-2fe3-4f52-9200-74c19bd091cd",
+   "label": "REASONS_EXPLANATION_1",
+   "definition_id": "297ed8c4-75ea-40fa-99d2-5493909a47a2",
+   "lean_declaration": "TruthCore.Causality.FreeWillCases.ContrastiveReasonsAt"
+  },
+  {
+   "id": "8171f8e1-8dc1-4c34-99b4-7ffdd813d944",
+   "label": "REASONS_EXPLANATION_2",
+   "definition_id": "79dec536-af00-435a-aa5d-b409aa28795d",
+   "lean_declaration": "TruthCore.Causality.FreeWillCases.GovernedTwoWayAt"
+  },
+  {
+   "id": "46fe8894-df3a-4877-a4fc-5cef25d59aa5",
+   "label": "REASONS_EXPLANATION_3",
+   "definition_id": "bb9d426a-f86a-4391-8bf9-46602e5f42cd",
+   "lean_declaration": "TruthCore.Causality.FreeWillCases.ReasonsResponsiveAt"
+  }
+ ]
+}

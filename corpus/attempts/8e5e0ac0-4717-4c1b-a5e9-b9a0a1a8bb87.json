@@ -1,0 +1,29 @@
+{
+ "id": "8e5e0ac0-4717-4c1b-a5e9-b9a0a1a8bb87",
+ "label": "Does a reasons explanation of an undetermined choice discriminate will from CHANCE_3 at the source?",
+ "date": "2026-11-28",
+ "statement_ids": [
+  "55892476-1e99-444b-a6bd-5430b0f115c4",
+  "6e4b519b-e766-4dbe-a046-aab8082cb484",
+  "a9776d21-ce91-48c2-9d7d-55c6897a777a",
+  "66aecdd7-ea4e-55c6-9377-10db08893854",
+  "5fa1930b-1a27-4bfa-af57-22e379ec2465"
+ ],
+ "kind": "derivation",
+ "outcome": "blocked",
+ "summary": "Third approach to independent warrant for DNP_inv, after the structural marks and flip law (#742, #1941) and the good-directed selection probe. Classic free-will cases are used as tests: rollback, luck, reasons explanation, Frankfurt and the consequence argument. Premise-free controls 7d848eb2 (theorem freeWillCasesControls; the laws use no axioms) on the will-versus-chance agency frame, with apprehension and governance reused from PracticalSpecification.Plan. Four disambiguations fix the senses: REASONS_EXPLANATION 67c69d7c (contrastive, non-contrastive governed two-way giving, responsiveness), AGENT_CONTROL bff2e009, LUCK b490af99 and NO_CHOICE_ABOUT a3af3d85. Findings: (1) if the set-up fixes apprehension, an invariant source has no contrastive and no responsiveness explanation, whatever its power; (2) leeway control is present luck, but the theist model has present luck with guidance control, so the luck objection's step to an unguided outcome is not an entailment; (3) non-contrastive governance survives reclassifying every power as non-rational, which yields CHANCE_3; it excludes CHANCE_3 only through a bridge to Rational, and then the free-parameter probe (law 8) shows that the would-be route's premises hold for some plan exactly when DNP_inv holds, so the route was not registered; or through apprehension requiring intellect, which is the existing intellect route via the chance core (will-versus-chance law 13); (4) in a three-world human model, governance on a rollback pair coexists with responsiveness and contrastive explanation on a pair whose set-ups differ, while an anti-tracking control lacks responsiveness; human evidence for guidance lives on varying set-ups, so transfer to an invariant source is an explicit bridge; (5) Frankfurt model: guidance control and WILL_3 without leeway or WILL_2, with ThroughWill's fixed-output control reused; (6) settledness is K-closed, the N operator obeys rule beta under determinate options and fails it in the McKay-Johnson coin model, so the compatibilist beta reply does not touch divine modal collapse, whose escape (denying strict efficacy) lands on the same-set-up variation node; one act with two termini leaves no choice about the effect in N unless options are individuated by their termini. Parity at the will step is confirmed by a third angle. Libertarian intuitions, compatibilist replies and debunking data are treated as unread prima facie data of equal status. Details: docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'.",
+ "blocker": "Three materially different approaches to DNP_inv end in parity or relocation (owner's three-angles rule): vertical work stops and the premise stays open with the invariant CHANCE_3 rival and its price. Reopen on a reason, specific to invariant sources, why governance must accompany a withheld giving, or on a defended bridge from human responsiveness evidence to invariant sources. Horizontal next tests: intellect at the common root (0c27f65a) and the NAR crux of the holder identification; an independent family warranting will directly (Fifth Way or governor routes); option individuation for a simple act if the collapse cluster resumes.",
+ "evidence": [
+  "7d848eb2-eb3d-49ef-a472-89263815a79b",
+  "ec6627bf-e955-4532-8ee5-9345fd54fa9f"
+ ],
+ "workers": [
+  {
+   "role": "author",
+   "provider": "anthropic",
+   "model": "claude-opus-5.5",
+   "effort": "high",
+   "date": "2026-11-28"
+  }
+ ]
+}

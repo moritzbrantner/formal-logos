@@ -1,0 +1,41 @@
+{
+  "id": "5fa1930b-1a27-4bfa-af57-22e379ec2465",
+  "label": "Free-will cases at an invariant source: rollback, governance flip, relocation, Frankfurt, rule beta",
+  "paraphrase": "Analyst formulations, attribution deferred. Premise-free laws and finite models (structural surrogates, never metaphysical possibility) on the will-versus-chance agency frame, with apprehension and governance taken from PracticalSpecification.Plan. Laws: (1) leeway control (AGENT_CONTROL_2) implies present luck (LUCK_1); (2) if the set-up fixes which standards a being apprehends, a being with an invariant set-up has no contrastive reasons explanation (REASONS_EXPLANATION_1), whatever its power; (3) under the same bridge every reasons-responsiveness witness (REASONS_EXPLANATION_3) needs two accessible worlds whose set-ups differ, so an invariant being has none; (4) under the same bridge, in a governed two-way giving (REASONS_EXPLANATION_2) the governing standard is apprehended at the withholding world too; (5) REASONS_EXPLANATION_2 survives reclassifying every power as non-rational, and the giver is then CHANCE_3; (6) if an owned power exercised in a governed giving is rational, REASONS_EXPLANATION_2 gives WILL_2, and with one power excludes CHANCE_3; (7) if apprehending needs intellect, then with one power, will following intellect and will as a rational power, REASONS_EXPLANATION_2 gives intellect and excludes CHANCE_3 (the will-versus-chance chance core, law 13); (8) for a nonempty standard type, some plan makes governed giving rational and governs every withheld giving at invariant beings exactly when DNP_inv holds; (9) settledness on every option (NO_CHOICE_ABOUT_2) is closed under K; (10) if every option has exactly one outcome world, the consequence argument's rule beta holds for NO_CHOICE_ABOUT_1. Models: on the two-world theist frame, a theist source (invariant set-up, REASONS_EXPLANATION_2, rational governance, WILL_2, AGENT_CONTROL_1 and _2, LUCK_1 without LUCK_2, neither REASONS_EXPLANATION_1 nor _3); governed chance (REASONS_EXPLANATION_2 with CHANCE_3, the rationality bridge failing); bare chance (AGENT_CONTROL_2, LUCK_1, LUCK_2, CHANCE_3, no REASONS_EXPLANATION_2); the bridge omitted (invariant set-up with REASONS_EXPLANATION_1 and _3). On three worlds, a human agent with the same set-up at a and b and a different one at z: REASONS_EXPLANATION_2 on the rollback pair and _1 and _3 on the pair whose set-ups differ (CHANCE_2-shaped variation), and an anti-tracking control with the same frame and set-up and no REASONS_EXPLANATION_3. Frankfurt: guidance control and WILL_3 without leeway control, present luck or WILL_2; and ThroughWill's fixed-output control giving rationally without WILL_2. The McKay-Johnson coin: rule beta fails for NO_CHOICE_ABOUT_1 and the toss option is not determinate. One act with two termini: a single option with outcome worlds on both sides of p leaves no choice about p in NO_CHOICE_ABOUT_1, while options individuated by their termini are determinate and one of them ensures not-p.",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.Model.Controls",
+  "definition_ids": [
+    "297ed8c4-75ea-40fa-99d2-5493909a47a2",
+    "79dec536-af00-435a-aa5d-b409aa28795d",
+    "bb9d426a-f86a-4391-8bf9-46602e5f42cd",
+    "eec8ff59-6444-4aa9-abd8-0376af1363bb",
+    "be1a60d3-81f5-4e70-8c7c-87bbd06dc3ff",
+    "8eea9224-1415-4ba3-9d54-d0fb3bdef571",
+    "7f1ca0fb-f771-494c-9033-047038ab24e5",
+    "c7b53552-bf67-443c-833e-da66d51dd4a4",
+    "b4b69876-51c4-42fb-8d44-b4e08a6fe7c6",
+    "07088a3d-fc99-4e96-91c8-461d6dbc3bfd",
+    "22a2fdf3-b672-4c17-a98b-ce63b97b1e4b",
+    "b8061228-9131-40f2-83bd-cb7d719bd0a0",
+    "69d8aef9-b0d4-461d-9a48-ef0bb4fbd56f",
+    "b4bb7bb4-4e2d-437d-825e-79a029340e77",
+    "582f44c3-7778-4806-b385-e1eff852ac5e",
+    "fdeb7757-10db-4fa7-91a4-6c15ee5100d2",
+    "0fe412ef-83c9-444c-9e92-da7246a0e6c5",
+    "a2840d96-8bdc-4e6a-a9a3-376a9505ec7c",
+    "de24ce2e-84e4-48d8-9cac-5f66ad532015",
+    "bace3032-dfa4-4193-9408-30f584e6fe6d",
+    "40b44511-f3a8-4bbe-8761-ccb340858f9f",
+    "a84afabf-d6e6-424d-a792-2fa874c466a5",
+    "62dfa893-b633-4513-9790-8f9a0a3087e0",
+    "7c64b499-6dba-5e03-bdf3-5acea95d8836"
+  ],
+  "disambiguation_ids": [
+    "67c69d7c-3e80-4dfe-9c67-cb04ed3d9d81",
+    "bff2e009-e899-473e-856e-09c235d26bf6",
+    "b490af99-ccdb-4abc-806c-e3c54a5b5ca4",
+    "a3af3d85-2e9a-405b-8baf-72c5a6d259d3",
+    "c18f084e-bb0a-4edd-84d6-fdd1bb2ede87",
+    "8b3d47bc-7fee-4936-99ad-6561aedc657a",
+    "e5417243-d6f3-4776-9694-40d85bb34ff4"
+  ]
+}

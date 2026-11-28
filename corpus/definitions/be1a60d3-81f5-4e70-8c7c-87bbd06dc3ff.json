@@ -1,0 +1,9 @@
+{
+  "id": "be1a60d3-81f5-4e70-8c7c-87bbd06dc3ff",
+  "label": "AGENT_CONTROL_2, leeway: an owned power gives x, and not at a same-set-up accessible world",
+  "term": "agent control, leeway (regulative) sense (LeewayControlAt)",
+  "definition": "LeewayControlAt F A w y x: there are an owned power p of y and a world v accessible from w such that y gives x being at w by p, y exists at v with the same set-up as at w (SetupSameIn), and y does not give x being at v.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.LeewayControlAt",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. The common two-way profile of WILL_2 and CHANCE_3 without the Rational classification. Example: an undetermined choice. Non-example: the agent of a Frankfurt case, whose output is fixed. It implies LUCK_1 (controls, law 1)."
+}

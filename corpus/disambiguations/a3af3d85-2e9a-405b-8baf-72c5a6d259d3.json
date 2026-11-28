@@ -1,0 +1,25 @@
+{
+ "id": "a3af3d85-2e9a-405b-8baf-72c5a6d259d3",
+ "label": "No choice about a proposition: the consequence argument's operator versus settledness",
+ "term": "no choice about (a proposition)",
+ "sense_definition_ids": [
+  "c7b53552-bf67-443c-833e-da66d51dd4a4",
+  "b4b69876-51c4-42fb-8d44-b4e08a6fe7c6"
+ ],
+ "resolution": "NO_CHOICE_ABOUT_1 (NoChoiceAbout) is the consequence argument's operator N read through options: p holds and no option ensures not-p. NO_CHOICE_ABOUT_2 (SettledWhateverChosen) is settledness: p holds at every outcome of every option. Sense 2 is K-closed everywhere (law 9). Sense 1 obeys rule beta when every option has exactly one outcome world (law 10) and fails it in the McKay-Johnson coin model. The modal-collapse transfers of the will-versus-chance batch (law 8 and law 14) and #555's rigid core have the universally quantified form of sense 2, so the compatibilist reply that denies beta for sense 1 does not apply to them. No argument passes from one sense to the other.",
+ "term_label": "NO_CHOICE_ABOUT",
+ "senses": [
+  {
+   "id": "56386777-31c9-42ed-ad9d-181f3b98255a",
+   "label": "NO_CHOICE_ABOUT_1",
+   "definition_id": "c7b53552-bf67-443c-833e-da66d51dd4a4",
+   "lean_declaration": "TruthCore.Causality.FreeWillCases.NoChoiceAbout"
+  },
+  {
+   "id": "5d4968cb-1c00-4241-8ea3-0023db7c532a",
+   "label": "NO_CHOICE_ABOUT_2",
+   "definition_id": "b4b69876-51c4-42fb-8d44-b4e08a6fe7c6",
+   "lean_declaration": "TruthCore.Causality.FreeWillCases.SettledWhateverChosen"
+  }
+ ]
+}
