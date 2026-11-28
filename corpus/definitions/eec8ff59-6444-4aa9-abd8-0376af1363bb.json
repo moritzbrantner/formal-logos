@@ -1,0 +1,9 @@
+{
+  "id": "eec8ff59-6444-4aa9-abd8-0376af1363bb",
+  "label": "AGENT_CONTROL_1, guidance: the actual giving is governed by an apprehended standard requiring it",
+  "term": "agent control, guidance (source) sense (GuidanceControlAt)",
+  "definition": "GuidanceControlAt F A M w y x: there are an owned power p of y and a standard k such that y gives x being at w by p (GivesBy), the giving is governed by k (Governing), and k requires x's being as an output.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.GuidanceControlAt",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. A property of the actual sequence only; it says nothing about alternatives. Example: the agent of a Frankfurt case (modelled by its structural core, a guided agent with fixed output). Non-example: a coin landing heads."
+}

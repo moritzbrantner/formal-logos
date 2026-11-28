@@ -1,0 +1,117 @@
+# Lane 5 (owner direction 2026-11-28): classic free-will cases as tests of
+# the will step of STMT-GOD-HAS-WILL. Does a reasons explanation of an
+# undetermined choice add a typed mark that CHANCE_3 lacks at a source with an
+# invariant set-up? Rollback and luck, the reasons flip and relocation,
+# the human versus invariant-source difference, Frankfurt (reusing ThroughWill)
+# and the consequence argument's rule beta versus K-closure. Premise-free
+# controls only; they test DNP_inv (55892476). Analyst formulations,
+# attribution deferred; no source read for this slice.
+# Note: docs/notes/will-versus-chance.md, "Free-will cases as tests of the will step".
+
+[batch]
+vocab = "TruthCore.Causality.FreeWillCases"
+results = "TruthCore.Results.Causality.FreeWillCases"
+
+# ---------------------------------------------------------------- statements
+
+[[statement]]
+id = "Free-will cases at an invariant source: rollback, governance flip, relocation, Frankfurt, rule beta"
+label = "Free-will cases at an invariant source: rollback, governance flip, relocation, Frankfurt, rule beta"
+lean = "Model.Controls"
+paraphrase = "Analyst formulations, attribution deferred. Premise-free laws and finite models (structural surrogates, never metaphysical possibility) on the will-versus-chance agency frame, with apprehension and governance taken from PracticalSpecification.Plan. Laws: (1) leeway control (AGENT_CONTROL_2) implies present luck (LUCK_1); (2) if the set-up fixes which standards a being apprehends, a being with an invariant set-up has no contrastive reasons explanation (REASONS_EXPLANATION_1), whatever its power; (3) under the same bridge every reasons-responsiveness witness (REASONS_EXPLANATION_3) needs two accessible worlds whose set-ups differ, so an invariant being has none; (4) under the same bridge, in a governed two-way giving (REASONS_EXPLANATION_2) the governing standard is apprehended at the withholding world too; (5) REASONS_EXPLANATION_2 survives reclassifying every power as non-rational, and the giver is then CHANCE_3; (6) if an owned power exercised in a governed giving is rational (near-definitional only for intellectual apprehension), REASONS_EXPLANATION_2 gives WILL_2, and with one power excludes CHANCE_3; (7) if apprehending needs intellect, then with one power, will following intellect and will as a rational power, REASONS_EXPLANATION_2 gives intellect and excludes CHANCE_3 (the will-versus-chance chance core, law 13); (8) for a nonempty standard type, some plan makes governed giving at invariant beings rational at w and governs every withheld giving at invariant beings exactly when DNP_inv holds; (9) settledness on every option (NO_CHOICE_ABOUT_2) is closed under K; (10) if every option has exactly one outcome world, the consequence argument's rule beta holds for NO_CHOICE_ABOUT_1; (11) if operative governance is fixed by the set-up and governance of an output is a giving of it, LUCK_1 entails LUCK_2 and no being has REASONS_EXPLANATION_2. Models: on the two-world theist frame, a theist source (invariant set-up, REASONS_EXPLANATION_2, rational governance, WILL_2, AGENT_CONTROL_1 and _2, LUCK_1 without LUCK_2, neither REASONS_EXPLANATION_1 nor _3; its governance is not fixed by the set-up while governance of an output is a giving of it, so it escapes law 11 exactly there); governed chance, read as an indeterministic sensitive appetite (LUCK_1, AGENT_CONTROL_1 and not LUCK_2, REASONS_EXPLANATION_2 with CHANCE_3, the rationality bridge failing); bare chance (AGENT_CONTROL_2, LUCK_1, LUCK_2, CHANCE_3, no REASONS_EXPLANATION_2); the bridge omitted (invariant set-up with REASONS_EXPLANATION_1 and _3). On three worlds, a human agent with the same set-up at a and b and a different one at z: REASONS_EXPLANATION_2 on the rollback pair and _1 and _3 on the pair whose set-ups differ (CHANCE_2-shaped variation), and an anti-tracking control with the same frame and set-up and no REASONS_EXPLANATION_3. Frankfurt, structural core (a guided agent with fixed output; the intervener d is idle and exists at neither world): guidance control and WILL_3 without leeway control, present luck or WILL_2; and ThroughWill's fixed-output control giving rationally without WILL_2. The McKay-Johnson coin: rule beta fails for NO_CHOICE_ABOUT_1 and the toss option is not determinate. One act with two termini: a single option with outcome worlds on both sides of p leaves no choice about p in NO_CHOICE_ABOUT_1, while options individuated by their termini are determinate and one of them ensures not-p. The governed route to DNP_inv: the theist model satisfies both premises and DNP_inv; governed chance keeps the governance premise and loses the rationality bridge and DNP_inv; bare chance keeps the bridge and loses the governance premise and DNP_inv; gratuitous rational giving satisfies DNP_inv and the restricted bridge without the governance premise; a governed sensitive appetite with a varying set-up satisfies the restricted bridge and not the universal one; governed chance also violates fixed governance."
+definitions = ["297ed8c4-75ea-40fa-99d2-5493909a47a2", "79dec536-af00-435a-aa5d-b409aa28795d", "bb9d426a-f86a-4391-8bf9-46602e5f42cd", "eec8ff59-6444-4aa9-abd8-0376af1363bb", "be1a60d3-81f5-4e70-8c7c-87bbd06dc3ff", "8eea9224-1415-4ba3-9d54-d0fb3bdef571", "7f1ca0fb-f771-494c-9033-047038ab24e5", "c7b53552-bf67-443c-833e-da66d51dd4a4", "b4b69876-51c4-42fb-8d44-b4e08a6fe7c6", "07088a3d-fc99-4e96-91c8-461d6dbc3bfd", "22a2fdf3-b672-4c17-a98b-ce63b97b1e4b", "b8061228-9131-40f2-83bd-cb7d719bd0a0", "69d8aef9-b0d4-461d-9a48-ef0bb4fbd56f", "b4bb7bb4-4e2d-437d-825e-79a029340e77", "582f44c3-7778-4806-b385-e1eff852ac5e", "fdeb7757-10db-4fa7-91a4-6c15ee5100d2", "0fe412ef-83c9-444c-9e92-da7246a0e6c5", "a2840d96-8bdc-4e6a-a9a3-376a9505ec7c", "de24ce2e-84e4-48d8-9cac-5f66ad532015", "bace3032-dfa4-4193-9408-30f584e6fe6d", "40b44511-f3a8-4bbe-8761-ccb340858f9f", "a84afabf-d6e6-424d-a792-2fa874c466a5", "62dfa893-b633-4513-9790-8f9a0a3087e0", "7c64b499-6dba-5e03-bdf3-5acea95d8836", "9a5cdca3-d706-4d66-882e-41e567e5b4a6", "78bc6d85-d2b0-4c1f-920b-008c1af6a7f0", "3c00f30f-3fc8-4235-a15b-1dbda4317c50", "58181880-770d-48c2-9c1e-599f96b5cb1c", "ccaf7887-7d2e-4271-815c-ac5cefb86c4a", "3a460af0-9f31-4002-90b5-9d4b6fc762e5", "1f27aa70-fe48-49bb-850e-7e9f21b2cd91", "fd65df2c-eca4-4c05-b5ec-3a7da97afbbf"]
+disambiguations = ["67c69d7c-3e80-4dfe-9c67-cb04ed3d9d81", "bff2e009-e899-473e-856e-09c235d26bf6", "b490af99-ccdb-4abc-806c-e3c54a5b5ca4", "a3af3d85-2e9a-405b-8baf-72c5a6d259d3", "c18f084e-bb0a-4edd-84d6-fdd1bb2ede87", "8b3d47bc-7fee-4936-99ad-6561aedc657a", "e5417243-d6f3-4776-9694-40d85bb34ff4"]
+
+[[statement]]
+id = "An owned power exercised in a governed giving is rational"
+label = "An owned power exercised in a governed giving is rational"
+lean = "GovernedGivingIsRational"
+paraphrase = "OPEN bridge (analyst formulation, unattributed; STRONG version of the restricted bridge the governed route uses): for every world w, beings y and x, standard k and power p, if p is an owned power of y, the giving of x by y at w is governed by k (an apprehended standard actually specifies and is met by that giving), and y gives x at w by p, then p is rational. Near-definitional under the rational-power definition only when the apprehension is intellectual; on a sensory reading it is substantive, and a non-rational sensitive appetite governed by a sensory apprehension of a good falsifies it (the governed-chance model's intended reading). On its near-definitional reading it presupposes intellect at the governed giver. Reading of the apprehension: neutral, as in the governing-plan definition; the governed sensitive appetite with a varying set-up in the controls falsifies it."
+definitions = ["9a5cdca3-d706-4d66-882e-41e567e5b4a6", "b8061228-9131-40f2-83bd-cb7d719bd0a0", "40b44511-f3a8-4bbe-8761-ccb340858f9f", "582f44c3-7778-4806-b385-e1eff852ac5e"]
+disambiguations = ["e5417243-d6f3-4776-9694-40d85bb34ff4"]
+
+[[statement]]
+id = "At w, a governed giving by a being with an invariant set-up exercises a rational power"
+label = "At w, a governed giving by a being with an invariant set-up exercises a rational power"
+lean = "InvariantGovernedGivingIsRational"
+paraphrase = "OPEN bridge (analyst formulation, unattributed; WEAK version, the weakest the governed route uses): for every being y with an invariant set-up at w, being x, standard k and owned power p of y, if k governs y's giving of x at w and y gives x at w by p, then p is rational. Reading of the apprehension in governance: neutral (intellectual or sensory), as in the governing-plan definition. On the intellectual reading it is near-definitional under the rational-power definition. On the neutral reading it is substantive: its denial at an invariant source is the governed-chance rival, an indeterministic sensitive appetite governed by a sensory apprehension of a good. The varying-set-up sensitive appetites that falsify the universal version are outside its scope."
+definitions = ["fd65df2c-eca4-4c05-b5ec-3a7da97afbbf", "b8061228-9131-40f2-83bd-cb7d719bd0a0", "40b44511-f3a8-4bbe-8761-ccb340858f9f", "582f44c3-7778-4806-b385-e1eff852ac5e", "b4bb7bb4-4e2d-437d-825e-79a029340e77"]
+disambiguations = ["e5417243-d6f3-4776-9694-40d85bb34ff4"]
+
+[[statement]]
+id = "Every withheld giving at a being with an invariant set-up is governed by a requiring standard"
+label = "Every withheld giving at a being with an invariant set-up is governed by a requiring standard"
+lean = "InvariantWithheldGivingGoverned"
+paraphrase = "OPEN (analyst formulation, unattributed): for every being y with an invariant set-up at w that exists at w, owned power p, being x and accessible world v where y exists, if y gives x being at w by p and does not give x being at v, then some apprehended standard requiring x's being governs y's giving of x at w. The libertarian thesis that an undetermined choice is governed by reasons, applied to an invariant source. Reading of the apprehension in governance: neutral, as in the governing-plan definition; on the intellectual reading it asserts intellectual apprehension at the source. It is the governed route's discriminating premise; no warrant for it independent of DNP_inv or of intellect at the source has been found, and human responsiveness evidence does not transfer to an invariant source (free-will cases controls, law 3)."
+definitions = ["78bc6d85-d2b0-4c1f-920b-008c1af6a7f0", "b4bb7bb4-4e2d-437d-825e-79a029340e77", "40b44511-f3a8-4bbe-8761-ccb340858f9f", "582f44c3-7778-4806-b385-e1eff852ac5e", "62dfa893-b633-4513-9790-8f9a0a3087e0"]
+disambiguations = ["e5417243-d6f3-4776-9694-40d85bb34ff4"]
+
+# ---------------------------------------------------------------- arguments
+
+[[argument]]
+id = "Free-will cases controls checked"
+label = "Free-will cases controls checked"
+theorem = "freeWillCasesControls"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+sense_mixing_control = true
+premises = []
+conclusion = "Free-will cases at an invariant source: rollback, governance flip, relocation, Frankfurt, rule beta"
+rule = "General laws and explicit finite models"
+meaning = "Premise-free: ten laws (leeway is present luck; rollback excludes contrastive reasons and responsiveness at an invariant source under apprehension fixed by the set-up; plural apprehension; the reasons flip; governance as rationality; apprehension as intellect through the chance core; relocation of DNP_inv; K for settledness; beta under determinate options) and finite models (theist, governed chance, bare chance, bridge omission, human three-world contrast with an anti-tracking control, Frankfurt with ThroughWill reuse, the McKay-Johnson coin, one act with two termini, the governed route's nonvacuity and omissions). Model-witnessed separations only; no premise is established and no reality claim is made."
+description = "Premise-free laws and models for the free-will cases lane. The laws themselves use no axioms; the finite models use the Mathlib three through simp. Sense-mixing control: they relate REASONS_EXPLANATION_1-3, AGENT_CONTROL_1-2, LUCK_1-2, NO_CHOICE_ABOUT_1-2, WILL_2 and WILL_3 and CHANCE_2 and CHANCE_3 without a bridge premise. Law 8 is the free-parameter probe of the governed route to DNP_inv: with the plan uninterpreted, the route's premises hold for some plan exactly when DNP_inv holds. The witness does not realise the recorded meaning of governance, so the route is registered as a substantive two-step composition and not marked restates_conclusion. Establishes no premise."
+
+[[argument]]
+id = "DNP_inv from governed withheld giving and governed giving's rationality"
+label = "DNP_inv from governed withheld giving and governed giving's rationality"
+theorem = "governedRouteGivesInvariantRationality"
+axioms = []
+premises = ["At w, a governed giving by a being with an invariant set-up exercises a rational power", "Every withheld giving at a being with an invariant set-up is governed by a requiring standard"]
+conclusion = "55892476-1e99-444b-a6bd-5430b0f115c4"
+rule = "The governance premise supplies a governing standard for the withheld giving; the bridge makes its exercised power rational"
+meaning = "Let y have an invariant set-up at w, give x at w by its power p and not give x at an accessible world where it exists. By the governance premise some apprehended standard requiring x governs that giving; by the restricted bridge (y has an invariant set-up at w) the owned power p exercised in it is rational. Constructive. A two-step composition through the substantive middle term Governing, not a near-transcription and not marked restates_conclusion: free-will cases law 8 shows that with the plan uninterpreted the premises hold for some plan exactly when DNP_inv holds, but its witness (every standard apprehended, governance read as rationality of every exercised power) does not realise the recorded meaning of governance. For a fixed plan the premises are strictly stronger than DNP_inv: gratuitous rational giving (governed by an apprehended standard that does not require the effect) satisfies DNP_inv and the restricted bridge without the governance premise (controls, governed route models). The apprehension in governance is read neutrally in both premises."
+description = "A conditional support option for DNP_inv that relocates its load onto the governance premise, the libertarian thesis applied to an invariant source. That premise is the reopening condition of the free-will cases stop: no warrant for it independent of DNP_inv or of intellect at the source was found. On the intellectual reading of apprehension the bridge is near-definitional and the governance premise asserts intellectual apprehension at the source, so the route then shares the intellect dependence of arguments A and B; on the neutral reading the restricted bridge is substantive and its denial is the governed-chance rival. Establishes no premise. Nonvacuity and omission models: free-will cases controls (governed route models)."
+
+[[argument]]
+id = "The restricted governed-giving bridge, from the universal one"
+label = "The restricted governed-giving bridge, from the universal one"
+theorem = "governedGivingIsRationalWeakens"
+axioms = []
+weakening = true
+premises = ["An owned power exercised in a governed giving is rational"]
+conclusion = "At w, a governed giving by a being with an invariant set-up exercises a rational power"
+rule = "Instantiate the universal bridge at w and drop the invariance antecedent"
+meaning = "The universal bridge holds at every world for every being; in particular at w for beings with an invariant set-up. Constructive."
+description = "Backs the strength order: the universal governed-giving bridge strengthens its restriction to beings with an invariant set-up at w. Strictness: controls, governed route models clause 5 (a governed sensitive appetite with a varying set-up). Establishes no premise."
+
+# ---------------------------------------------------------------- relations
+
+[[relation]]
+id = "Free-will cases controls test DNP_inv"
+label = "Free-will cases controls test DNP_inv"
+subject_kind = "argument"
+subject_id = "Free-will cases controls checked"
+predicate = "tests"
+object_kind = "statement"
+object_id = "55892476-1e99-444b-a6bd-5430b0f115c4"
+note = "Third approach to DNP_inv's warrant (after the structural marks and flip law, and the good-directed selection probe): a reasons explanation of an undetermined choice adds no mark that excludes CHANCE_3 at an invariant source except through a bridge to Rational (law 6, under which DNP_inv relocates, law 8) or to intellect (law 7, the existing intellect route). Given the open apprehension bridge ApprehensionFixedBySetup, contrastive and responsiveness explanations are unavailable there whatever the power (laws 2 and 3); without that bridge an invariant set-up can have both (InvariantSourceModels clause 4, driftingPlan), and the human evidence for guidance lives on varying set-ups (human model)."
+
+[[relation]]
+id = "Free-will cases controls test the governed route to DNP_inv"
+label = "Free-will cases controls test the governed route to DNP_inv"
+subject_kind = "argument"
+subject_id = "Free-will cases controls checked"
+predicate = "tests"
+object_kind = "argument"
+object_id = "DNP_inv from governed withheld giving and governed giving's rationality"
+note = "Nonvacuity (theist model) and omission models: governed chance keeps the governance premise and fails the rationality bridge and DNP_inv; bare chance keeps the bridge and fails the governance premise and DNP_inv. Law 8 shows the premises add no formal strength over DNP_inv when the plan is uninterpreted."
+
+[[relation]]
+id = "The universal governed-giving bridge strengthens its invariant restriction"
+subject_kind = "statement"
+subject_id = "An owned power exercised in a governed giving is rational"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "At w, a governed giving by a being with an invariant set-up exercises a rational power"
+verification_result_id = "The restricted governed-giving bridge, from the universal one"
+strictness_result_id = "Free-will cases controls checked"
+note = "Same frame, overlay and plan. The strong version constrains every governed giving at every world; the weak one only governed givings at w by beings with an invariant set-up at w. The controls' three-world model (a non-rational power governed by humanPlan, set-up varying) satisfies the weak version at a while the strong one fails."
