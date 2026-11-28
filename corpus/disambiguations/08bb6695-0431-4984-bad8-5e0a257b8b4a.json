@@ -1,0 +1,25 @@
+{
+  "id": "08bb6695-0431-4984-bad8-5e0a257b8b4a",
+  "label": "Outweighing: strictly greater versus greater or balance-neutral",
+  "term": "outweighing",
+  "term_label": "OUTWEIGHS",
+  "resolution": "OUTWEIGHS_1 is Rowe's strictly greater good; OUTWEIGHS_2 also admits a balance-neutral good (Rowe p.336 n.3). The simplified permission constraint uses OUTWEIGHS_1, the refined constraint OUTWEIGHS_2. OUTWEIGHS_1 implies OUTWEIGHS_2, not conversely.",
+  "sense_definition_ids": [
+    "ee9d4fbf-139a-41a5-9bce-3b545506b95e",
+    "9464f154-a2d0-4da9-b8fd-b98f3807bd56"
+  ],
+  "senses": [
+    {
+      "id": "cb7e80ee-9427-4b8d-9b91-8dfb553f3e11",
+      "label": "OUTWEIGHS_1",
+      "definition_id": "ee9d4fbf-139a-41a5-9bce-3b545506b95e",
+      "lean_declaration": "TruthCore.Ethics.PermissionRule.Outweighs"
+    },
+    {
+      "id": "cf31f0e9-d2b5-4b0a-809e-843b0acd6fd9",
+      "label": "OUTWEIGHS_2",
+      "definition_id": "9464f154-a2d0-4da9-b8fd-b98f3807bd56",
+      "lean_declaration": "TruthCore.Ethics.PermissionRule.OutweighsOrBalances"
+    }
+  ]
+}

@@ -112,7 +112,7 @@ disambiguations = ["DISAMB-PRIORITY-SIMPLE-OR-IN-TIME"]
 id = "STMT-ACTUAL-GROUNDING-IS-DEPENDENCE"
 lean = "ActualGroundingIsDependence"
 paraphrase = "OPEN analyst bridge: whenever an actual concretum a grounds an actual concretum b at w, b depends for its being on a. Converse direction of STMT-ACTUAL-DEPENDENCE-IS-GROUNDING."
-definitions = ["DEF-DEPENDS-FOR-BEING", "DEF-BRUTE-ROOT-RELATIVE-GROUNDING", "DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY"]
+definitions = ["DEF-DEPENDS-FOR-BEING"]
 disambiguations = ["DISAMB-CAUSAL-POWER-GROUNDING"]
 
 [[statement]]

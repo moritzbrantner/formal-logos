@@ -8,12 +8,16 @@
     "3e77cec9-1728-578b-958b-5876f572ce42",
     "06d6f1ae-bf4d-5b57-b722-44b068427820",
     "4121dd26-3ee8-53b4-a73f-5453e5308764",
-    "9ad17723-d80b-59ab-aac7-291843f55d93",
     "086f1ece-8e43-5363-97cd-2d165e7dc3ed",
     "fdcefe2f-887d-54af-b6f8-41a4d5cafd9f"
   ],
   "disambiguation_ids": [
     "51142f83-40ad-50a3-83be-a6062eee1256",
     "008747c9-744a-581c-adad-570e834abb4e"
-  ]
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "Through Rowe's core: with a gratuitous-suffering premise refined to exclude balance-neutral losses, this constraint yields no narrow theistic being (STMT-ROWE-NO-THEISTIC-BEING, whose plan names the bearer bridge to the case GOD_4). The constraint has a conditional derivation from the event-level classical permission rule with the dependence and balancing bridges, all open.",
+    "blocker": "The bearer bridge is unbuilt (issue #1735). No warrant is recorded for the dependence or balancing bridges as properties of the case GOD_4's drawing good from evil, and divine permission versus intention is owned by issue #1456."
+  }
 }

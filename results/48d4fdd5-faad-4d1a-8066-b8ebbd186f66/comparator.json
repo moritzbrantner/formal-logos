@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Ethics.PermissionRule.Challenge",
+  "solution_module": "TruthCore.Results.Ethics.PermissionRule.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Ethics.PermissionRule.classicalRuleYieldsPermissionConstraint"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}
