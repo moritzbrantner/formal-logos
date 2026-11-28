@@ -346,9 +346,11 @@ checked: the input gains a `restating` list, the exporter describes each lemma
 and each named side-condition discharger (whether its conclusion unifies with
 the hypothesis), and the result mismatches on a `restates-…` problem. The
 entry's `restates_conclusion` field reports the shape (`iff` or `converse`),
-axioms, held premises and side conditions. What this does and does not
-establish is listed in docs/corpus-model.md, "Results that restate their
-conclusion".
+axioms, held premises and side conditions. The shape check is syntactic: only
+the conclusion side's head is compared (any instance passes), conjuncts are
+judged by their heads, and a discharger may leave any hypotheses over, `False`
+included. What this does and does not establish is listed in
+docs/corpus-model.md, "Results that restate their conclusion".
 
 CI's corpus job and the worker contract run it; `corpus.py bind-check` was
 retired in #954 R2. The frozen goldens `truth/tests/golden/bind_check/` (recorded by the retired `scripts/truth_parity/bind_check.py`) compare both from

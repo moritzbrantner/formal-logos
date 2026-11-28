@@ -39,16 +39,18 @@ each sense constant present in the environment to the constant it is an alias
 of (a definition whose eta-reduced value is a bare constant, followed through).
 
 Restating lemmas (#2190). The input may list `restating`, objects
-`{"lemma": name, "dischargers": [[hypothesis, name], ...]}` taken from results that
-declare `restates_conclusion`. For each, one extra array element
-`{"restating_lemma": name, ...}` describes the lemma: its axioms
+`{"result": id, "lemma": name, "dischargers": [[hypothesis, name], ...]}` taken from
+results that declare `restates_conclusion`. For each, one extra array element
+`{"restating_result": id, "restating_lemma": name, ...}` describes the lemma: its axioms
 (`collectAxioms`), every binder (name, `prop`, head, `core_head`, and for a
 propositional binder its type), and the body after `forallTelescope` (no
 reduction). An `Iff` body lists both `sides`, any other body one `side`. A
 side gives its head, the constants it mentions (`getUsedConstants`,
 syntactic), the number of leading `∃` binders and how many of them occur in
-the matrix. For each named discharger of a propositional binder, the tool
-instantiates the discharger's trailing binders with metavariables and asks
+the matrix, and the matrix's `conjuncts` (split on `∧`, nothing unfolded) with
+their head constants. For each named discharger of a propositional binder, the tool
+instantiates the discharger's leading binders (all but those of the binder's
+own `∀` telescope) with metavariables and asks
 `isDefEq` whether its conclusion is the binder's type; it reports the
 discharger's axioms and the hypotheses left over. `truth bind-check` compares
 this with the corpus records; it decides nothing about what the lemma means.
@@ -293,8 +295,10 @@ partial def peelExists (e : Expr) : MetaM (Nat × Nat × Json) := do
         return (count + 1, occurring + used, matrix)
     | _ => return (0, 0, Json.null)
   else
+    let conjuncts ← (splitAnd e).mapM fun c => do
+      return Json.mkObj [("head", nameJson (headConst? c)), ("type", Json.str (toString (← ppExpr c)))]
     return (0, 0, Json.mkObj [("head", nameJson (headConst? e)),
-      ("used_constants", usedConstantsJson e)])
+      ("used_constants", usedConstantsJson e), ("conjuncts", Json.arr conjuncts)])
 
 /-- One side of a restating lemma's body. -/
 def describeSide (e : Expr) : MetaM Json := do
@@ -309,8 +313,8 @@ def describeSide (e : Expr) : MetaM Json := do
     ("type", Json.str (toString (← ppExpr e)))
   ]
 
-/-- Whether the declaration `d` concludes `target` once its trailing binders
-(as many as `d` has beyond `target`'s own) are metavariables. -/
+/-- Whether the declaration `d` concludes `target` once its leading binders
+(as many as `d` has beyond `target`'s own `∀` telescope) are metavariables. -/
 def describeDischarger (target : Expr) (d : Name) : MetaM Json := do
   let some info := (← getEnv).find? d
     | return Json.mkObj [("declaration", Json.str d.toString), ("error", Json.str "unknown constant")]
@@ -333,11 +337,12 @@ def describeDischarger (target : Expr) (d : Name) : MetaM Json := do
   return base.mergeObj (Json.mkObj [("matches", Json.bool unified),
     ("remaining_hypotheses", Json.arr remaining)])
 
-/-- Describe a restating lemma (see the module docstring). -/
-def describeRestating (lemma : Name) (dischargers : List (String × Name)) : MetaM Json := do
+/-- Describe a restating lemma for one result (see the module docstring). -/
+def describeRestating (result : String) (lemma : Name) (dischargers : List (String × Name)) :
+    MetaM Json := do
   let some info := (← getEnv).find? lemma
-    | return Json.mkObj [("restating_lemma", Json.str lemma.toString),
-        ("error", Json.str "unknown constant")]
+    | return Json.mkObj [("restating_result", Json.str result),
+        ("restating_lemma", Json.str lemma.toString), ("error", Json.str "unknown constant")]
   let kind := match info with
     | .thmInfo _ => "theorem"
     | .defnInfo _ => "definition"
@@ -372,21 +377,24 @@ def describeRestating (lemma : Name) (dischargers : List (String × Name)) : Met
       else do
         let side ← describeSide body
         pure (Json.mkObj [("body_head", nameJson (headConst? body)), ("side", side)])
-    return (Json.mkObj [("restating_lemma", Json.str lemma.toString),
+    return (Json.mkObj [("restating_result", Json.str result),
+      ("restating_lemma", Json.str lemma.toString),
       ("kind", Json.str kind), ("axioms", toJson (axioms.map Name.toString)),
       ("binders", Json.arr binders), ("dischargers", Json.mkObj discharged.toList)]).mergeObj shape
 
-/-- The `restating` input entries: lemma names with their dischargers. -/
-def restatingInput (input : Json) : Except String (Array (Name × List (String × Name))) := do
+/-- The `restating` input entries: result ids, lemma names and dischargers. -/
+def restatingInput (input : Json) :
+    Except String (Array (String × Name × List (String × Name))) := do
   let items := (input.getObjValAs? (Array Json) "restating").toOption.getD #[]
   items.mapM fun item => do
+    let result := (item.getObjValAs? String "result").toOption.getD ""
     let lemma ← item.getObjValAs? String "lemma"
     let pairs := (item.getObjValAs? (Array (Array String)) "dischargers").toOption.getD #[]
     let dischargers := pairs.toList.filterMap fun pair =>
       match pair.toList with
       | [hypothesis, d] => some (hypothesis, d.toName)
       | _ => none
-    return (lemma.toName, dischargers)
+    return (result, lemma.toName, dischargers)
 
 unsafe def main (args : List String) : IO UInt32 := do
   let [path] := args
@@ -408,8 +416,8 @@ unsafe def main (args : List String) : IO UInt32 := do
   let state : Core.State := { env }
   let (out, _) ← (MetaM.run' (theorems.mapM fun t =>
     describeTheorem prefixes contracts senses senseTheorems t.toName)).toIO ctx state
-  let (restated, _) ← (MetaM.run' (restating.mapM fun (lemma, dischargers) =>
-    describeRestating lemma dischargers)).toIO ctx state
+  let (restated, _) ← (MetaM.run' (restating.mapM fun (result, lemma, dischargers) =>
+    describeRestating result lemma dischargers)).toIO ctx state
   let mut out := out ++ restated
   if !senseNames.isEmpty then
     let aliases := senseNames.toList.filterMap fun n =>

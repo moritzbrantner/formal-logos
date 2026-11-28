@@ -110,7 +110,14 @@ export default async function ResultPage({ params }: ResultPageProps) {
       <BundleAuditSection audit={getBundleAudit(result.id)} />
 
       <aside className="mt-10 max-w-4xl border-l-2 border-[var(--accent)] bg-[var(--callout)] px-5 py-5 text-sm leading-6 text-[var(--muted)]">
-        {kind.kind === "transcription" ? (
+        {kind.kind === "restatement" ? (
+          <>
+            <strong className="font-semibold text-[var(--ink)]">Restates its conclusion.</strong> The Lean proof is verified, but
+            the lemma {result.restates_conclusion?.lemma ?? "named in the record"} shows that its premises, with free parameters
+            existentially closed, re-present the conclusion{result.restates_conclusion?.note ? `: ${result.restates_conclusion.note}` : "."}{" "}
+            It adds no warrant beyond the conclusion itself and closes it only if every premise is closed (rule (d), #2190).
+          </>
+        ) : kind.kind === "transcription" ? (
           <>
             <strong className="font-semibold text-[var(--ink)]">A transcription, not a proof.</strong>{" "}
             {kind.transcription?.declared

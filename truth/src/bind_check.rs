@@ -300,6 +300,7 @@ pub fn tool_input(corpus: &Corpus, contracts: &Contracts, requests: &[Request]) 
     let mut out = tool_input_with(corpus, contracts, requests, true);
     let restating = restating_input(requests);
     if !restating.is_empty() {
+        debug_assert!(out.ends_with('}'), "the exporter input is one JSON object");
         out.pop();
         out.push_str(&format!(
             ", \"restating\": {}}}",
@@ -317,8 +318,11 @@ fn restating_input(requests: &[Request]) -> Vec<Value> {
     ordered.sort_by_key(|request| text(field(&request.record, "id")));
     ordered
         .into_iter()
-        .filter_map(|request| request.record.get(RESTATES).and_then(Value::as_object))
-        .map(|marker| {
+        .filter_map(|request| {
+            let marker = request.record.get(RESTATES).and_then(Value::as_object)?;
+            Some((text(field(&request.record, "id")), marker))
+        })
+        .map(|(result, marker)| {
             let dischargers: Vec<Value> = marker
                 .get("side_conditions")
                 .and_then(Value::as_array)
@@ -329,7 +333,8 @@ fn restating_input(requests: &[Request]) -> Vec<Value> {
                     Some(json!([text(&condition["hypothesis"]), discharger]))
                 })
                 .collect();
-            json!({"lemma": text(field(marker, "lemma")), "dischargers": dischargers})
+            json!({"result": result, "lemma": text(field(marker, "lemma")),
+                   "dischargers": dischargers})
         })
         .collect()
 }
@@ -931,28 +936,42 @@ fn permitted_axioms(root: &Path, result: &Obj) -> Option<BTreeSet<String>> {
 /// the entry gets a `restates_conclusion` summary of what was checked.
 ///
 /// What is checked, against the exporter's description of the lemma:
-/// - the lemma exists in the environment of the result's Solution module (or
-///   a module it imports), is a theorem, and its axioms are permitted by the
-///   result's Comparator config;
+/// - the lemma exists in the exporter's environment (the Solution modules of
+///   every requested result and their imports, so in a multi-result run it
+///   may be declared beside another result), is a theorem, and its axioms are
+///   permitted by the result's Comparator config;
 /// - its body (after its binders) is either an `Iff` one side of which has the
 ///   conclusion's declaration as head constant (`iff`), or the lemma has a
 ///   propositional binder headed by the conclusion's declaration (`converse`);
 /// - the other side (`iff`) or the body (`converse`) opens with at least one
-///   `∃` binder that occurs in its matrix (the free parameters), and that
-///   matrix mentions every premise's declaration, except premises held fixed
-///   as propositional binders of the lemma and the listed
-///   `unrestated_premise_ids` (which it must not mention);
-/// - every other propositional binder is a listed side condition, and a
-///   listed `discharged_by` declaration exists, is axiom-clean under the same
-///   policy, and concludes that binder's type once its trailing binders are
-///   metavariables (`isDefEq`); its remaining hypotheses are reported.
+///   `∃` binder that occurs in its matrix (the free parameters);
+/// - the matrix, split on `∧` without unfolding, has only conjuncts headed by
+///   a restated premise's declaration, and every premise is restated (heads a
+///   conjunct), held fixed (heads a propositional binder of the lemma and no
+///   conjunct), or listed in `unrestated_premise_ids` (and then mentioned
+///   nowhere in the matrix);
+/// - every other propositional binder, including a premise-headed one whose
+///   premise the matrix also restates, is a listed side condition; a listed
+///   `discharged_by` declaration exists, is axiom-clean under the same
+///   policy, and concludes that binder's type once its leading binders (all
+///   but those of the hypothesis's own `∀` telescope) are metavariables
+///   (`isDefEq`); the hypotheses it leaves over are reported.
 ///
-/// What is not checked: that the existentially bound variables correspond to
-/// the result theorem's own free parameters, that the premise declarations
-/// are applied to the same arguments as in the result theorem, or that the
-/// matrix is exactly the premise conjunction. Mentioning a constant is a
-/// syntactic test; the record's `note` and review carry the rest. A wrong
-/// marker can only withdraw closure (rule (a)) from its conclusion, never add it.
+/// What is not checked:
+/// - only the head constant of the conclusion side is compared, so any
+///   instance of the conclusion passes (b8c1cfb7 and 3dc6c377 restate the
+///   accessible-contrast instance of 000e1f65, as their notes say);
+/// - a conjunct is judged by its head alone: its arguments need not be those
+///   of the result theorem, and the `∃` binders need not be the result
+///   theorem's own free parameters;
+/// - a discharger is accepted whatever hypotheses it leaves over, `False`
+///   included: "discharged" means only that its conclusion unifies.
+///
+/// The record's `note` and review carry the rest. A wrong marker cannot add
+/// closure, but it withdraws rule (a) closure and substantive standing, can
+/// lower the expanded-route cost diagnostic and thickness (its conclusion is
+/// no longer expanded through it), and, on a heuristic transcription, replaces
+/// the undeclared heuristic kind and so silences the orphans warning for it.
 fn add_restating_problems(
     root: &Path,
     corpus: &Corpus,
@@ -960,10 +979,7 @@ fn add_restating_problems(
     described: &[Value],
     entries: &mut [Value],
 ) {
-    let lemmas: HashMap<&str, &Value> = described
-        .iter()
-        .filter_map(|item| Some((item.get("restating_lemma")?.as_str()?, item)))
-        .collect();
+    let lemmas = restating_descriptions(described);
     let declaration = |statement_id: &str| -> Option<String> {
         statements
             .get(statement_id)
@@ -989,7 +1005,7 @@ fn add_restating_problems(
             marker,
             &argument,
             &declaration,
-            lemmas.get(text(field(marker, "lemma")).as_str()).copied(),
+            restating_description(&lemmas, &text(&entry["id"]), marker),
             permitted_axioms(root, &result.fields).as_ref(),
         );
         entry[RESTATES] = summary;
@@ -1000,6 +1016,29 @@ fn add_restating_problems(
             entry["status"] = json!("mismatch");
         }
     }
+}
+
+/// The exporter's restating-lemma descriptions by result id: two results
+/// citing one lemma may name different dischargers, and each is described
+/// with its own.
+fn restating_descriptions(described: &[Value]) -> HashMap<&str, &Value> {
+    described
+        .iter()
+        .filter_map(|item| Some((item.get("restating_result")?.as_str()?, item)))
+        .collect()
+}
+
+/// The description of `result`'s own marker: described for that result and
+/// for the lemma its marker names now.
+fn restating_description<'d>(
+    lemmas: &HashMap<&str, &'d Value>,
+    result: &str,
+    marker: &Obj,
+) -> Option<&'d Value> {
+    lemmas
+        .get(result)
+        .copied()
+        .filter(|item| item.get("restating_lemma") == marker.get("lemma"))
 }
 
 /// The problems and summary of one `restates_conclusion` marker against the
@@ -1097,7 +1136,21 @@ fn restating_problems(
     let mentioned: BTreeSet<String> = strings(restated["matrix"].get("used_constants"))
         .into_iter()
         .collect();
+    // The matrix split on `∧` (nothing unfolded): each conjunct's head must
+    // be a restated premise's declaration, and each restated premise must
+    // head a conjunct.
+    let conjuncts: Vec<&Value> = restated["matrix"]["conjuncts"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .collect();
+    let conjunct_heads: BTreeSet<String> = conjuncts
+        .iter()
+        .filter_map(|conjunct| conjunct["head"].as_str().map(str::to_owned))
+        .collect();
     let mut held = Vec::new();
+    let mut held_declarations = BTreeSet::new();
+    let mut restated_declarations = BTreeSet::new();
     for premise in &premises {
         let Some(premise_declaration) = declaration(premise) else {
             if !unrestated.contains(premise) {
@@ -1106,26 +1159,38 @@ fn restating_problems(
             }
             continue;
         };
-        let in_matrix = mentioned.contains(&premise_declaration);
+        let in_matrix = conjunct_heads.contains(&premise_declaration);
         if unrestated.contains(premise) {
-            if in_matrix {
+            if mentioned.contains(&premise_declaration) {
                 problems.push(json!({"kind": "restates-unrestated-premise-mentioned",
                     "statement_id": premise, "lean_declaration": premise_declaration}));
             }
-        } else if binder_heads.contains(&premise_declaration) && !in_matrix {
+        } else if in_matrix {
+            restated_declarations.insert(premise_declaration);
+        } else if binder_heads.contains(&premise_declaration) {
             held.push(json!(premise));
-        } else if !in_matrix {
+            held_declarations.insert(premise_declaration);
+        } else {
             problems.push(
                 json!({"kind": "restates-premise-missing", "statement_id": premise,
                                  "lean_declaration": premise_declaration}),
             );
         }
     }
+    for conjunct in &conjuncts {
+        if !conjunct["head"]
+            .as_str()
+            .is_some_and(|head| restated_declarations.contains(head))
+        {
+            problems.push(json!({"kind": "restates-matrix-conjunct", "head": conjunct["head"],
+                "type": conjunct["type"],
+                "detail": "a conjunct of the restated matrix is not headed by a restated premise's declaration"}));
+        }
+    }
     summary["held_premise_ids"] = json!(held);
-    let premise_declarations: BTreeSet<String> = premises
-        .iter()
-        .filter_map(|premise| declaration(premise))
-        .collect();
+    // Every propositional hypothesis other than the conclusion (converse) and
+    // a held premise is a side condition, including a premise-headed one
+    // whose premise the matrix also restates.
     let side_conditions: Vec<&Value> = prop_binders
         .iter()
         .copied()
@@ -1133,7 +1198,7 @@ fn restating_problems(
         .filter(|binder| {
             !binder["head"]
                 .as_str()
-                .is_some_and(|head| premise_declarations.contains(head))
+                .is_some_and(|head| held_declarations.contains(head))
         })
         .collect();
     let listed: Vec<&Value> = marker
@@ -1765,6 +1830,11 @@ mod tests {
     /// The exporter description of a restating lemma `(∃ s, P s ∧ Q s) ↔ C`
     /// with one propositional binder `h` headed by `held`.
     fn restating_lemma(held: &str, exists_used: u64, matrix: &[&str]) -> Value {
+        let conjuncts: Vec<Value> = matrix
+            .iter()
+            .filter(|name| **name != "And")
+            .map(|name| json!({"head": name, "type": name}))
+            .collect();
         json!({
             "restating_lemma": "Ns.iff", "kind": "theorem", "axioms": [],
             "binders": [
@@ -1776,7 +1846,8 @@ mod tests {
             "body_head": "Iff",
             "sides": [
                 {"head": "Exists", "exists_binders": 1, "exists_used": exists_used,
-                 "matrix": {"head": "And", "used_constants": matrix}, "type": "∃ s, …"},
+                 "matrix": {"head": "And", "used_constants": matrix, "conjuncts": conjuncts},
+                 "type": "∃ s, …"},
                 {"head": "Ns.C", "exists_binders": 0, "exists_used": 0,
                  "matrix": {"head": "Ns.C", "used_constants": ["Ns.C"]}, "type": "C"},
             ],
@@ -1876,7 +1947,13 @@ mod tests {
             Some(&lemma),
             Some(&permitted),
         );
-        assert_eq!(kinds(&problems), ["restates-unrestated-premise-mentioned"]);
+        assert_eq!(
+            kinds(&problems),
+            [
+                "restates-unrestated-premise-mentioned",
+                "restates-matrix-conjunct"
+            ]
+        );
         let (problems, _) =
             restating_problems(&marker(json!({})), argument, &declaration, None, None);
         assert_eq!(kinds(&problems), ["restates-lemma-not-described"]);
@@ -1891,6 +1968,46 @@ mod tests {
             Some(&permitted),
         );
         assert_eq!(kinds(&problems), ["restates-shape"]);
+        // Review probes (P2-3): an `∨` matrix, and a conjunct that is not a
+        // premise (`s = s ∧ P ∧ Q`), fail the conjunct check.
+        let mut lemma = restating_lemma("Ns.R", 1, &["Or", "Ns.P", "Ns.Q"]);
+        lemma["sides"][0]["matrix"]["conjuncts"] = json!([{"head": "Or", "type": "P ∨ C"}]);
+        let (problems, _) = restating_problems(
+            &marker(json!({})),
+            argument,
+            &declaration,
+            Some(&lemma),
+            Some(&permitted),
+        );
+        assert_eq!(
+            kinds(&problems),
+            [
+                "restates-premise-missing",
+                "restates-premise-missing",
+                "restates-matrix-conjunct"
+            ]
+        );
+        let lemma = restating_lemma("Ns.R", 1, &["And", "Eq", "Ns.P", "Ns.Q"]);
+        let (problems, _) = restating_problems(
+            &marker(json!({})),
+            argument,
+            &declaration,
+            Some(&lemma),
+            Some(&permitted),
+        );
+        assert_eq!(kinds(&problems), ["restates-matrix-conjunct"]);
+        // A premise-headed hypothesis whose premise the matrix also restates
+        // is a side condition, not a held premise.
+        let lemma = restating_lemma("Ns.P", 1, &["And", "Ns.P", "Ns.Q", "Ns.R"]);
+        let (problems, summary) = restating_problems(
+            &marker(json!({})),
+            argument,
+            &declaration,
+            Some(&lemma),
+            Some(&permitted),
+        );
+        assert_eq!(kinds(&problems), ["restates-unlisted-side-condition"]);
+        assert_eq!(summary["held_premise_ids"], json!([]));
         // The converse shape: the conclusion as a hypothesis, ∃ … as body.
         let lemma = json!({
             "restating_lemma": "Ns.conv", "kind": "theorem", "axioms": [],
@@ -1898,7 +2015,8 @@ mod tests {
                          "type": "C"}],
             "dischargers": {}, "body_head": "Exists",
             "side": {"head": "Exists", "exists_binders": 1, "exists_used": 1,
-                     "matrix": {"head": "And", "used_constants": ["Ns.P", "Ns.Q", "Ns.R"]},
+                     "matrix": {"head": "And", "used_constants": ["Ns.P", "Ns.Q", "Ns.R"],
+                                "conjuncts": [{"head": "Ns.P"}, {"head": "Ns.Q"}, {"head": "Ns.R"}]},
                      "type": "∃ s, …"},
         });
         let (problems, summary) = restating_problems(
@@ -1910,6 +2028,52 @@ mod tests {
         );
         assert_eq!(problems, Vec::<Value>::new());
         assert_eq!(summary["shape"], "converse");
+    }
+
+    /// Two results citing one lemma with different dischargers are each
+    /// checked against their own description (review P2-2).
+    #[test]
+    fn restating_descriptions_are_keyed_by_result() {
+        let described_for = |result: &str, matches: bool| {
+            let mut item = restating_lemma("Ns.H", 1, &["And", "Ns.P", "Ns.Q"]);
+            item["restating_result"] = json!(result);
+            item["dischargers"]["h"]["matches"] = json!(matches);
+            item
+        };
+        // A's discharger unifies, B's does not; B is described last.
+        let described = vec![described_for("A", true), described_for("B", false)];
+        let lemmas = restating_descriptions(&described);
+        let declaration = |id: &str| -> Option<String> {
+            match id {
+                "P" => Some("Ns.P".into()),
+                "Q" => Some("Ns.Q".into()),
+                "C" => Some("Ns.C".into()),
+                _ => None,
+            }
+        };
+        let argument = json!({"premise_statement_ids": ["P", "Q"], "conclusion_statement_id": "C"});
+        let argument = argument.as_object().unwrap();
+        let marker = |discharger: &str| {
+            json!({"lemma": "Ns.iff", "note": "n", "side_conditions": [
+                {"hypothesis": "h", "note": "n", "discharged_by": discharger}]})
+            .as_object()
+            .cloned()
+            .unwrap()
+        };
+        let permitted: BTreeSet<String> = ["propext".to_owned()].into();
+        let check = |result: &str, discharger: &str| {
+            let marker = marker(discharger);
+            let lemma = restating_description(&lemmas, result, &marker);
+            kinds(&restating_problems(&marker, argument, &declaration, lemma, Some(&permitted)).0)
+                .into_iter()
+                .map(str::to_owned)
+                .collect::<Vec<_>>()
+        };
+        assert_eq!(check("A", "Ns.good"), Vec::<String>::new());
+        assert_eq!(check("B", "Ns.bad"), ["restates-discharger"]);
+        // A description for another lemma (a stale saved output) is not used.
+        let other = json!({"lemma": "Ns.other", "note": "n"});
+        assert!(restating_description(&lemmas, "A", other.as_object().unwrap()).is_none());
     }
 
     #[test]
@@ -1938,8 +2102,8 @@ mod tests {
         assert_eq!(
             restating_input(&requests),
             vec![
-                json!({"lemma": "Ns.a", "dischargers": []}),
-                json!({"lemma": "Ns.b", "dischargers": [["h", "Ns.d"]]}),
+                json!({"result": "A", "lemma": "Ns.a", "dischargers": []}),
+                json!({"result": "B", "lemma": "Ns.b", "dischargers": [["h", "Ns.d"]]}),
             ]
         );
     }

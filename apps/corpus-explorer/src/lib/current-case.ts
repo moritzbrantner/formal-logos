@@ -56,9 +56,10 @@ export function currentCase({ corpus, report, dossiers, assessments, revision }:
     .map((argument) => {
       const results = corpus.results.filter((result) => result.argument_id === argument.id);
       const route = rootRoutes.get(argument.id);
-      let status: "verified" | "transcription" | "unverified" = "unverified";
+      let status: "verified" | "transcription" | "restatement" | "unverified" = "unverified";
       if (results.length) {
-        status = results.some((result) => resultKind(report, result.id).kind === "derivation") ? "verified" : "transcription";
+        const kinds = results.map((result) => resultKind(report, result.id).kind);
+        status = kinds.includes("derivation") ? "verified" : kinds.includes("restatement") ? "restatement" : "transcription";
       }
       return { ...argument, status, proofs: results.map(({ id, theorem }) => ({ id, theorem })),
         openLeaves: route?.open_premise_statement_ids ?? null };

@@ -96,7 +96,10 @@ export type TranscriptionFlag = {
   goal_consequent_premises: Array<{ hypothesis: string; statement_ids: string[] }>;
 };
 
-export type TranscriptionKind = "opaque_atoms" | "single_application" | "assembly" | "instantiation";
+/** `restates_conclusion` (#2190) is not a transcription: a verified result whose premises
+ * re-present its conclusion over free parameters. The frontier lists it with the
+ * transcriptions because it closes the same way, by rule (d) only. */
+export type TranscriptionKind = "opaque_atoms" | "single_application" | "assembly" | "instantiation" | "restates_conclusion";
 
 /** A transcription result (invariant 16): declared in its record, or found by the heuristics. */
 export type TranscriptionResult = { kind: TranscriptionKind; declared: boolean };
@@ -281,7 +284,8 @@ export function statementState(report: FrontierReport, statementId: string): Sta
  * heuristic warnings only.
  */
 export type ResultKind = {
-  kind: "derivation" | "transcription";
+  /** `restatement`: a verified result that declares `restates_conclusion` (#2190). */
+  kind: "derivation" | "transcription" | "restatement";
   flag?: TranscriptionFlag;
   transcription?: TranscriptionResult;
 };
@@ -289,7 +293,12 @@ export type ResultKind = {
 export function resultKind(report: FrontierReport, resultId: string): ResultKind {
   const flag = report.transcription_flags.find((entry) => entry.result_id === resultId);
   const transcription = report.transcription_results[resultId];
-  return { kind: transcription ? "transcription" : "derivation", flag, transcription };
+  const kind = !transcription
+    ? "derivation"
+    : transcription.kind === "restates_conclusion"
+      ? "restatement"
+      : "transcription";
+  return { kind, flag, transcription };
 }
 
 export const TRANSCRIPTION_KIND_DESCRIPTIONS: Record<TranscriptionKind, string> = {
@@ -297,6 +306,8 @@ export const TRANSCRIPTION_KIND_DESCRIPTIONS: Record<TranscriptionKind, string> 
   single_application: "The proof applies one premise whose consequent is the conclusion.",
   assembly: "The proof only pairs or destructures its hypotheses.",
   instantiation: "The proof only instantiates a general premise or lemma at the case.",
+  restates_conclusion:
+    "A verified lemma shows that the premises, with free parameters existentially closed, restate the conclusion.",
 };
 
 export const CLOSURE_LABELS: Record<ClosureReason, string> = {

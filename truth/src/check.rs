@@ -3896,7 +3896,14 @@ fn check_warnings(root: &Path, loaded: &Loaded, files: &[(Vec<String>, PathBuf)]
                             };
                             let argument_id = text(argument, "id");
                             if transcription_results.contains(rid) {
-                                reasons.push(format!("{rid} is a transcription"));
+                                let restates = result_by_id.get(rid).is_some_and(|r| {
+                                    crate::transcription::restating_lemma(r).is_some()
+                                });
+                                reasons.push(if restates {
+                                    format!("{rid} restates its conclusion")
+                                } else {
+                                    format!("{rid} is a transcription")
+                                });
                             } else if !refuting
                                 .get(denial_id)
                                 .is_some_and(|s| s.contains(argument_id))
