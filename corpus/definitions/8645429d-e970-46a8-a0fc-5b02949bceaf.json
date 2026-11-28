@@ -1,0 +1,9 @@
+{
+  "id": "8645429d-e970-46a8-a0fc-5b02949bceaf",
+  "label": "Experientialism about desirability: desirability in every respect factors through the profile",
+  "term": "experientialism about desirability (Lean `ExperientialismReading`)",
+  "definition": "Experientialism about desirability holds that a bearer's desirability (DESIRABLE_1) in each respect is fixed by its experiential profile: bearers with the same profile are desirable in exactly the same respects. Formally the map x ↦ DesirableIn x factors through `experience` (Mathlib `Function.FactorsThrough`); equivalently (experientialism_iff_factor) some valuation of profiles fixes desirability in every respect. Hedonism proper, on which only pleasantness counts, is one such valuation. It is distinct from welfare experientialism (the experience requirement, about BetterFor), which yields it only with the converse same-profile transfer.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.ExperienceMachine.ExperientialismReading",
+  "note": "Analyst formulation, attribution deferred. Unread lead for this placement: J. S. Mill, Utilitarianism ch. 4 (happiness the only thing desirable as an end). The welfare-level experience requirement (unread leads: L. W. Sumner, Welfare, Happiness and Ethics; R. Crisp, Reasons and the Good) is recorded as its own statement and supports this thesis only through the converse same-profile transfer (comparison conjunct 11). It is a thesis about which respects of desirability a profile fixes, not about how desirable any profile is. Applied to bearers without experience that share one empty profile it would make them desirable in the same respects; the rival is intended only for lives of experiencing subjects, a restriction the generic Lean definition does not enforce."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "7cb87f0f-b816-43bc-9f3d-5469b6a18d44",
+  "label": "Test by the experience-machine comparison of the pinned stay-out verdict",
+  "subject_kind": "argument",
+  "subject_id": "19b4aafd-0c0a-4e7b-a319-578abef6e5fa",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a35d1358-a3e1-4f65-99c0-c5767929486b",
+  "note": "Conjunct 12: given the case's perfection facts, the pinned verdict is exactly the forward half at the real life with the backward half at the machine life."
+}

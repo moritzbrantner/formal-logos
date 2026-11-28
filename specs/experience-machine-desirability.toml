@@ -1,0 +1,415 @@
+# Exhibit-map lane 2 (2026-11-28): the experience machine as a test of ST I
+# q.5 a.1's "each thing is desirable insofar as it is perfect"
+# (STMT-DESIRABLE-INSOFAR-AS-PERFECT, 060e7a1a). Experientialism about q.5
+# desirability is recorded as a positive rival, kept apart from welfare
+# experientialism (the experience requirement); the stay-out verdict refutes the
+# former only conditionally, and the refutation is a near-transcription (the
+# verdict is exactly a counterexample). The two halves of the q.5 biconditional
+# are registered as weak versions. Repaired after the independent challenge of
+# 42254068a. Analyst formulations, attribution deferred. See
+# docs/notes/experience-machine.md.
+
+[batch]
+vocab = "TruthCore.Ethics.ExperienceMachine"
+results = "TruthCore.Results.Ethics.ExperienceMachine"
+
+[[statement]]
+id = "202c82fb-ae91-415e-99cd-378b37615349"
+label = "Experientialism about DESIRABLE_1: desirability in each respect is fixed by the experiential profile"
+lean = "ExperientialismReading"
+definitions = ["8645429d-e970-46a8-a0fc-5b02949bceaf", "2ac9b4f7-1019-4795-ba51-ea05fa7ae54b", "e63157b3-b44d-42f0-8325-a22fdfa7e4ed"]
+disambiguations = ["b7c917bd-66f8-4c60-b1a6-395ead48f06d"]
+paraphrase = "Recorded rival, analyst formulation, attribution deferred: experientialism transferred to q.5 desirability. For lives of experiencing subjects, a bearer's desirability (the q.5 parameter DesirableIn, DESIRABLE_1) in each respect is fixed by its experiential profile, so two bearers with the same profile are desirable in exactly the same respects. Equivalently, some valuation of profiles fixes desirability in every respect. It is not the welfare-level experience requirement (a separate statement about betterness for a subject), which yields it only through the OPEN converse same-profile transfer. It says nothing about how desirable any profile is; the generic Lean definition does not restrict the bearers to experiencing subjects."
+
+[[statement]]
+id = "1cf40389-fd37-41fb-9b97-26bd82442c1e"
+label = "Experientialism about DESIRABLE_1 fails: same-profile bearers differ in desirability"
+lean = "ExperientialismFails"
+definitions = ["8645429d-e970-46a8-a0fc-5b02949bceaf", "2ac9b4f7-1019-4795-ba51-ea05fa7ae54b", "e63157b3-b44d-42f0-8325-a22fdfa7e4ed"]
+disambiguations = ["b7c917bd-66f8-4c60-b1a6-395ead48f06d"]
+paraphrase = "The negation of experientialism about desirability for the given profile map and desirability relation: it is not the case that bearers with the same experiential profile are desirable in exactly the same respects. It does not say which bearers or respects witness the failure, nor that the respect is a perfection in which they differ."
+
+[[statement]]
+id = "c94b13c5-e51e-47b1-a2a4-3dd8b9e9158e"
+label = "The real life and the machine life have the same experiential profile"
+lean = "SameExperience"
+definitions = ["2ac9b4f7-1019-4795-ba51-ea05fa7ae54b"]
+paraphrase = "OPEN case stipulation, analyst formulation after the experience-machine thought experiment (attribution deferred): the two lives compared, a real life and a life plugged into the machine, are indistinguishable from the inside: the profile map gives them the same value. It holds of two bearers in the domain the theses quantify over. It is the coherence of the case on a phenomenal individuation of profiles; on an individuation by intentional content it could fail."
+
+[[statement]]
+id = "2c6ab1a6-5314-4b52-9716-3f4330e35ec1"
+label = "Stay-out verdict: the real life is better for its subject than the machine life"
+lean = "StayOutVerdict"
+definitions = ["918ec28e-5b8a-4642-8e0c-d4b1098851e3"]
+paraphrase = "OPEN case verdict, analyst formulation (attribution deferred): the real life is better for the person living it than the machine life (BetterFor real machine). That the stay-out choice reports this prudential comparison, rather than an all-things-considered preference, is part of what the verdict asserts. It is treated as unread prima facie case data on the same footing as the two recorded objections to it (status-quo bias and the non-prudential-values reply); none of these has been read here."
+
+[[statement]]
+id = "0f73882f-e343-41db-b69c-944d3e6478ff"
+label = "Betterness between same-profile lives requires a respect DESIRABLE_1 in the better and not the other"
+lean = "SameProfileBetterRequiresRespectDifference"
+definitions = ["918ec28e-5b8a-4642-8e0c-d4b1098851e3", "2ac9b4f7-1019-4795-ba51-ea05fa7ae54b", "e63157b3-b44d-42f0-8325-a22fdfa7e4ed", "ba4702f1-551f-475a-985b-af811df6a1d9"]
+disambiguations = ["b7c917bd-66f8-4c60-b1a6-395ead48f06d"]
+paraphrase = "OPEN analyst transfer bridge from person-level welfare (DESIRABLE_3) to the q.5 desirability parameter (DESIRABLE_1), restricted to lives with the same experiential profile: whenever one such life is better for its subject than the other, there is a respect p in which the first is desirable and the second is not. It is the weakest form the refutation of experientialism uses. It excludes betterness by degree within a respect both same-profile lives share."
+
+[[statement]]
+id = "Welfare experientialism: no life is better for its subject than another with the same profile"
+lean = "WelfareExperientialismReading"
+definitions = ["918ec28e-5b8a-4642-8e0c-d4b1098851e3", "2ac9b4f7-1019-4795-ba51-ea05fa7ae54b"]
+paraphrase = "Analyst formulation of the experience requirement about welfare, attribution deferred: for all lives x and y with the same experiential profile, x is not better for its subject than y. Unread leads for its warrant: L. W. Sumner, Welfare, Happiness and Ethics; R. Crisp, Reasons and the Good. The stay-out verdict with same experience refutes it without any bridge (comparison conjunct 9). It is jointly satisfiable with q.5's biconditional, the case facts and the same-profile bridge (controls row 8), and it excludes q.5 with the case facts only through respect dominance (conjunct 10). It is not recorded as a rival to 060e7a1a."
+
+[[statement]]
+id = "Same-profile lives differing in a DESIRABLE_1 respect differ in betterness for their subjects"
+lean = "SameProfileDifferenceMakesBetter"
+definitions = ["918ec28e-5b8a-4642-8e0c-d4b1098851e3", "2ac9b4f7-1019-4795-ba51-ea05fa7ae54b", "e63157b3-b44d-42f0-8325-a22fdfa7e4ed", "ba4702f1-551f-475a-985b-af811df6a1d9"]
+disambiguations = ["b7c917bd-66f8-4c60-b1a6-395ead48f06d"]
+paraphrase = "OPEN analyst converse transfer, restricted to same-profile lives: if one of two lives with the same experiential profile is desirable (DESIRABLE_1) in some respect in which the other is not, then one of them is better for its subject than the other. With welfare experientialism it gives experientialism about desirability (comparison conjunct 11); it is the bridge by which the welfare-level warrant would transfer to the recorded rival. Like conjunct 8, conjunct 11 is a re-presentation: with betterness existentially closed (the empty relation), welfare experientialism plus this transfer is equivalent to the rival, so the welfare warrant transfers only for a fixed, actual prudential betterness relation, and this transfer can carry the rival's whole content. It excludes desirability differences that leave betterness for the subject unchanged (incommensurable or offsetting respects)."
+
+[[statement]]
+id = "Pinned stay-out verdict: the real life is DESIRABLE_1 in the case's respect, the machine life not"
+lean = "PinnedStayOutVerdict"
+definitions = ["e63157b3-b44d-42f0-8325-a22fdfa7e4ed", "bf9ced33-dbd9-5921-99ef-e1e92fa7e063"]
+disambiguations = ["b7c917bd-66f8-4c60-b1a6-395ead48f06d"]
+paraphrase = "OPEN per-respect verdict, analyst formulation: at the case's respect p (the real perfection the machine life lacks), the real life is desirable and the machine life is not. It is an extra input: the stay-out verdict with the transfer bridge gives only some unspecified respect of difference (controls row 7). Given the case's perfection facts it is exactly the forward half at the real life together with the backward half at the machine life, at p (comparison conjunct 12)."
+
+[[statement]]
+id = "Objection: the stay-out choice tracks non-prudential values, not betterness for the subject"
+definitions = ["918ec28e-5b8a-4642-8e0c-d4b1098851e3"]
+paraphrase = "Recorded objection to the stay-out verdict, the experientialist's strongest reply (analyst formulation; unread leads: Crisp, Sumner, Silverstein). Target: the verdict's step from the stay-out choice to betterness for the subject. Mechanism: the choice can be fixed by values that are not the chooser's welfare (real relationships owed to others, moral or authenticity values), so a preference for reality is compatible with the two lives being equally good for their subject. Independent justification: the general distinction between what a person prefers all things considered and what is good for that person, which welfare theories of every kind accept; whether the case's verdict data separate the two is unread. Effect if sustained: it undercuts the verdict as welfare data without supporting q.5's rival or refuting q.5."
+
+[[statement]]
+id = "Objection: the stay-out preference reflects status-quo bias, as the reversed machine suggests"
+definitions = ["918ec28e-5b8a-4642-8e0c-d4b1098851e3"]
+paraphrase = "Recorded objection to the stay-out verdict (analyst formulation; unread leads: F. De Brigard, 'If you like it, does it matter if it's real?', Philosophical Psychology 23 (2010); D. Weijers, 'Nozick's experience machine is dead, long live the experience machine!', Philosophical Psychology 27 (2014)). Target: the verdict premise. Mechanism: subjects told that they are already in a machine would reportedly prefer to stay, so the preference may track the default rather than the value of reality. Independent justification: the reported reversed-machine and framing data, which have not been read here and carry the same unread prima facie standing as the verdict itself. Effect if confirmed: it undercuts the verdict; it does not rebut q.5 and supplies no evidence for experientialism."
+
+[[statement]]
+id = "82e586d3-826d-4ee1-addf-52a9d4bbf31a"
+label = "Experientialism and q.5's desirability biconditional conflict where perfection outruns experience"
+lean = "ExperienceMachineComparison"
+definitions = ["8645429d-e970-46a8-a0fc-5b02949bceaf", "2ac9b4f7-1019-4795-ba51-ea05fa7ae54b", "918ec28e-5b8a-4642-8e0c-d4b1098851e3", "e63157b3-b44d-42f0-8325-a22fdfa7e4ed", "bf9ced33-dbd9-5921-99ef-e1e92fa7e063"]
+disambiguations = ["b4099355-0e3b-510a-9398-8ef97b4881b1", "b7c917bd-66f8-4c60-b1a6-395ead48f06d"]
+paraphrase = "Premise-free comparison over arbitrary types and relations, PERFECT_1 and DESIRABLE_1 throughout unless a conjunct states a further constraint. (1) Experientialism about desirability holds exactly when some valuation of profiles fixes desirability in every respect. (2) Exact price: a desirability relation satisfying both q.5's biconditional and experientialism exists exactly when perfection supervenes on the profile; the biconditional identifies desirability with perfection, so this is near-definitional. (3) With the case facts holding of two bearers in the domain (same profile; one perfect in a respect p in which the other is not, and in every respect the other is), the biconditional and experientialism are not jointly true. (4) The biconditional, those perfection facts and respect dominance give the stay-out verdict. (5) Experientialism, same experience and the same-profile bridge exclude the stay-out verdict. (6) The biconditional is the conjunction of its forward half and backward half. (7) With experientialism and the case facts, the forward half forces a violation of the backward half at the machine life, and the backward half a violation of the forward half at the real life; each half alone is jointly satisfiable with experientialism and the case on the DESIRABLE_1 reading. (8) Re-presentation probe: some same-profile pair with the stay-out verdict and the same-profile bridge exists exactly when experientialism fails. (9) Welfare experientialism is refuted by same experience and the stay-out verdict alone. (10) q.5's biconditional, the perfection facts, respect dominance and same experience exclude welfare experientialism. (11) Welfare experientialism with the converse same-profile transfer gives experientialism about desirability. (12) Given the perfection facts, the pinned per-respect verdict is exactly the forward half at the real life with the backward half at the machine life, at p. (13) Under the as-having presupposition (DESIRABLE_2) and q.5's perfect-in-act reading the backward half holds. (14) With either half in place of the biconditional, q.5's other two premises do not entail goodness as actuality."
+
+[[statement]]
+id = "ee618fc8-b411-41b0-b2a1-15c421c5b2c1"
+label = "Experience-machine joint models for the perfectionist, hedonist and mixed accounts"
+lean = "ExperienceMachineControls"
+definitions = ["8645429d-e970-46a8-a0fc-5b02949bceaf", "2ac9b4f7-1019-4795-ba51-ea05fa7ae54b", "918ec28e-5b8a-4642-8e0c-d4b1098851e3", "e63157b3-b44d-42f0-8325-a22fdfa7e4ed", "bf9ced33-dbd9-5921-99ef-e1e92fa7e063"]
+disambiguations = ["b4099355-0e3b-510a-9398-8ef97b4881b1", "b7c917bd-66f8-4c60-b1a6-395ead48f06d"]
+paraphrase = "Finite controls on three lives (real, machine, drab) and four goods (achievement, friendship, knowledge, pleasure); real and machine share the rich profile, the machine life actually has only felt pleasure, the drab life knowledge and friendship with a profile presenting only knowledge. PerfectIn is actual possession and DesirableIn a bare parameter (DESIRABLE_1). In rows 1-5 and 7 betterness is strict respect dominance (both transfer statements hold by construction; the verdict's failure in rows 2 and 3 replays comparison conjunct 5). (1) Possession: the q.5 biconditional, q.5's perfect-in-act reading (trivially, since PerfectIn is Has), the case facts, the transfer statements and the stay-out verdict hold; experientialism fails. (2) Hedonist desirability (pleasure only, as presented): experientialism, the case facts and the transfer statements hold and the stay-out verdict fails; the backward half holds and the forward half fails; the real life dominates the drab life, whose profile differs. (3) A profile valuation (formal interpretation, not a recorded position): experientialism and the forward half hold; the backward half, the biconditional and the stay-out verdict fail; it violates the as-having presupposition at the machine life. (4) Disjunctive partial experientialism (possession, or friendship when presented): the forward half and the stay-out verdict hold; the backward half and experientialism fail. (5) Joint-necessity hybrid (had and presented): the backward half and the stay-out verdict hold; the forward half (at the drab life's unpresented friendship) and experientialism fail. (6) With hedonist desirability and a betterness relating only real to machine, experientialism, same experience and the verdict hold and the same-profile bridge fails. (7) Same experience, the case facts, the verdict and the bridge hold while the only respect of difference between real and machine is pleasure: the pinned verdict and both halves fail. (8) The biconditional, the case facts, welfare experientialism (empty betterness) and the bridge hold; experientialism about desirability fails. Statements about this finite interpretation only."
+
+[[statement]]
+id = "7391aaac-7447-459f-b869-d3c7db4c1c36"
+label = "Whatever is PERFECT_1 in a respect is DESIRABLE_1 in that respect"
+lean = "PerfectMakesDesirableReading"
+definitions = ["661ad6ef-309b-5334-b770-bfbf173a6784", "e63157b3-b44d-42f0-8325-a22fdfa7e4ed", "bf9ced33-dbd9-5921-99ef-e1e92fa7e063"]
+disambiguations = ["b4099355-0e3b-510a-9398-8ef97b4881b1", "b7c917bd-66f8-4c60-b1a6-395ead48f06d"]
+paraphrase = "Forward half of 'each thing is desirable insofar as it is perfect', analyst weak version: for every bearer x and perfection p, if x is perfect in p (PERFECT_1) then x is desirable in p. Aquinas' stated reason in ST I q.5 a.1 co. (omnia appetunt suam perfectionem) bears on this half (see the Lean doc of DesirableInsofarAsPerfectReading); no new source claim is made."
+
+[statement.connection_plan]
+target_statement_id = "060e7a1a-6c3d-5c8f-b67b-2d0a78044642"
+missing_bridge = "The q.5 argument a5a50fe3 needs the biconditional (comparison conjunct 14: the forward half with the other two q.5 premises does not entail goodness as actuality). A route using the forward half alone would need either the backward half from another argument, or a q.5 conclusion weakened to 'whatever actually has a perfection is GOOD_1 in it' with its own downstream consumer."
+blocker = "No downstream consumer of the one-directional goodness conclusion exists. The experience-machine verdict does not discriminate this half: the joint-necessity hybrid denies it and gives the verdict (controls row 5)."
+
+[[statement]]
+id = "9c2cd0fb-503f-49d6-a693-865c24393058"
+label = "Whatever is DESIRABLE_1 in a respect is PERFECT_1 in that respect"
+lean = "DesirableOnlyIfPerfectReading"
+definitions = ["661ad6ef-309b-5334-b770-bfbf173a6784", "e63157b3-b44d-42f0-8325-a22fdfa7e4ed", "bf9ced33-dbd9-5921-99ef-e1e92fa7e063"]
+disambiguations = ["b4099355-0e3b-510a-9398-8ef97b4881b1", "b7c917bd-66f8-4c60-b1a6-395ead48f06d"]
+paraphrase = "Backward half of 'each thing is desirable insofar as it is perfect', analyst weak version: for every bearer x and perfection p, if x is desirable in p then x is perfect in p (PERFECT_1). In ST I q.5 a.1 co. this half rests on the reading of secundum quod as a biconditional, not on the stated reason; under the as-having reading of desirable (DESIRABLE_2) with q.5's perfect-in-act premise it follows (comparison conjunct 13)."
+
+[statement.connection_plan]
+target_statement_id = "060e7a1a-6c3d-5c8f-b67b-2d0a78044642"
+missing_bridge = "The q.5 argument a5a50fe3 needs the biconditional (comparison conjunct 14). An independent argument for this backward half, for example from the object of appetite in ST I q.80 a.1 or from the as-having sense DESIRABLE_2 with the perfect-in-act premise, would together with the forward half give the premise; none is built."
+blocker = "The experience-machine verdict does not discriminate this half: disjunctive partial experientialism denies it and gives the verdict (controls row 4). No argument for it is recorded, and DESIRABLE_2 is not established as q.5's sense."
+
+[[statement]]
+id = "81d52dff-84d2-43a9-8db5-9420138d3037"
+label = "Desirable insofar as PERFECT_1 is exactly its forward half plus its backward half"
+lean = "ForwardExactDifference"
+definitions = ["661ad6ef-309b-5334-b770-bfbf173a6784", "e63157b3-b44d-42f0-8325-a22fdfa7e4ed", "bf9ced33-dbd9-5921-99ef-e1e92fa7e063"]
+disambiguations = ["b4099355-0e3b-510a-9398-8ef97b4881b1", "b7c917bd-66f8-4c60-b1a6-395ead48f06d"]
+paraphrase = "For all types and relations DesirableIn (DESIRABLE_1) and PerfectIn (PERFECT_1), the per-perfection biconditional 'desirable in p exactly when perfect in p' is equivalent to the conjunction of its forward half (perfect implies desirable) and its backward half (desirable implies perfect). Equivalence certificate of the strength comparison of the biconditional with its forward half; a premise-free comparison of encodings, not an assertion of either half."
+
+[[statement]]
+id = "f5c23139-9785-4b93-b40e-e8724d086e27"
+label = "Desirable insofar as PERFECT_1 is exactly its backward half plus its forward half"
+lean = "BackwardExactDifference"
+definitions = ["661ad6ef-309b-5334-b770-bfbf173a6784", "e63157b3-b44d-42f0-8325-a22fdfa7e4ed", "bf9ced33-dbd9-5921-99ef-e1e92fa7e063"]
+disambiguations = ["b4099355-0e3b-510a-9398-8ef97b4881b1", "b7c917bd-66f8-4c60-b1a6-395ead48f06d"]
+paraphrase = "For all types and relations DesirableIn (DESIRABLE_1) and PerfectIn (PERFECT_1), the per-perfection biconditional is equivalent to the conjunction of its backward half (desirable implies perfect) and its forward half (perfect implies desirable). Equivalence certificate of the strength comparison of the biconditional with its backward half; a premise-free comparison of encodings, not an assertion of either half."
+
+[[argument]]
+id = "948b97b0-9ee3-44f1-a4d0-46c79f7f73ba"
+label = "Experientialism about DESIRABLE_1 fails, from the stay-out verdict on same-profile lives"
+theorem = "experientialismFailsFromStayOut"
+premises = ["c94b13c5-e51e-47b1-a2a4-3dd8b9e9158e", "2c6ab1a6-5314-4b52-9716-3f4330e35ec1", "0f73882f-e343-41db-b69c-944d3e6478ff"]
+conclusion = "1cf40389-fd37-41fb-9b97-26bd82442c1e"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+comparator_theorems = []
+sense_bridges = [{term = "DESIRABLE", from = "DESIRABLE_3", to = "DESIRABLE_1", statement_id = "0f73882f-e343-41db-b69c-944d3e6478ff", role = "premise"}]
+rule = "The same-profile bridge gives a respect of difference; experientialism at the shared profile excludes it"
+meaning = "If the real life and the machine life share an experiential profile, the real life is better for its subject, and betterness between same-profile lives requires a respect in which the better life is desirable and the other is not, then some respect separates two same-profile lives, so experientialism fails for the desirability relation that satisfies the bridge. The bridge is the explicit passage from welfare (DESIRABLE_3) to the q.5 parameter (DESIRABLE_1). Its argument refutes the recorded rival experientialism about desirability. All three premises are OPEN; the refutation counts for nothing in the frontier until they are established, and even then its content is only that experientialism fails (comparison conjunct 8): it would not discriminate the partial-experientialist and joint-necessity models that also give the verdict (controls rows 4 and 5)."
+description = "Near-transcription (instantiation): conjunct 8 of the experience-machine comparison certifies that the premise bundle, with the two lives and the betterness relation existentially closed, is equivalent to the conclusion. The stay-out verdict with the same-profile bridge is exactly a counterexample to experientialism, so the result adds no inferential content; its evidential weight lies entirely in the verdict, the bridge and the same-profile stipulation, all OPEN. Each premise is needed: controls row 2 omits the verdict, row 6 the bridge, and row 2's real/drab pair the same profile."
+transcription = "instantiation"
+
+[[argument]]
+id = "c5a4cf7c-9992-45c7-ad62-91f5aa500606"
+label = "Desirable insofar as PERFECT_1 gives its forward half"
+theorem = "perfectMakesDesirableOfInsofar"
+premises = ["060e7a1a-6c3d-5c8f-b67b-2d0a78044642"]
+conclusion = "7391aaac-7447-459f-b869-d3c7db4c1c36"
+axioms = []
+strong_version_needed = {"060e7a1a-6c3d-5c8f-b67b-2d0a78044642" = "The biconditional is the strong version of this strength registration, not a premise asserted for a route."}
+rule = "right-to-left direction of a biconditional"
+meaning = "Strength registration (not a route step): the per-perfection biconditional 'desirable in p exactly when perfect in p' gives its forward half 'perfect in p implies desirable in p'. Controls rows 3 and 4 satisfy the forward half and not the biconditional."
+description = "Transcription by instantiation (AGENTS.md invariant 16), registered as a strength order: the proof takes one direction of the premise's biconditional at each bearer and perfection, so it closes its conclusion only when the premise is closed."
+transcription = "instantiation"
+
+[[argument]]
+id = "811339bb-848e-48a9-81f9-7d8824bd3153"
+label = "Desirable insofar as PERFECT_1 gives its backward half"
+theorem = "desirableOnlyIfPerfectOfInsofar"
+premises = ["060e7a1a-6c3d-5c8f-b67b-2d0a78044642"]
+conclusion = "9c2cd0fb-503f-49d6-a693-865c24393058"
+axioms = []
+strong_version_needed = {"060e7a1a-6c3d-5c8f-b67b-2d0a78044642" = "The biconditional is the strong version of this strength registration, not a premise asserted for a route."}
+rule = "left-to-right direction of a biconditional"
+meaning = "Strength registration (not a route step): the per-perfection biconditional gives its backward half 'desirable in p implies perfect in p'. Controls rows 2 and 5 satisfy the backward half and not the biconditional."
+description = "Transcription by instantiation (AGENTS.md invariant 16), registered as a strength order: the proof takes one direction of the premise's biconditional at each bearer and perfection, so it closes its conclusion only when the premise is closed."
+transcription = "instantiation"
+
+[[argument]]
+id = "19b4aafd-0c0a-4e7b-a319-578abef6e5fa"
+label = "Experience-machine comparison of experientialism and q.5 desirability checked"
+theorem = "experienceMachineComparison"
+premises = []
+conclusion = "82e586d3-826d-4ee1-addf-52a9d4bbf31a"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Function.factorsThrough_iff, extensionality, case analysis and Unit countermodels"
+meaning = "Premise-free comparison, for experientialism stated of q.5's DesirableIn (DESIRABLE_1). The exact price of holding q.5's biconditional together with it is that perfection supervenes on experience; this is near-definitional, since the biconditional identifies desirability with perfection. If both theses are read as necessary, ranging over possible lives, the machine case's possibility makes them contraries; the Lean conjunct takes the case facts as holding of two bearers in the domain. Given the case, the biconditional with respect dominance predicts the stay-out verdict, and experientialism with the same-profile bridge forbids it. Together with the case, experientialism plus the forward half forces a violation of the backward half at the machine life, and experientialism plus the backward half forces a violation of the forward half at the real life; each half alone is jointly satisfiable with experientialism and the case (controls rows 2 and 3, DESIRABLE_1 only; under the as-having sense DESIRABLE_2 the backward half follows, conjunct 13). Welfare experientialism (the experience requirement) is refuted by the verdict without a bridge, meets q.5 only through respect dominance, and yields experientialism about desirability only through the converse same-profile transfer. The pinned per-respect verdict is exactly one instance of each half at the case. Conjunct 8 is the re-presentation probe for the refutation result; conjunct 14 certifies that the q.5 derivation a5a50fe3 needs both halves. Nothing here establishes any premise or the verdict."
+
+[[argument]]
+id = "00e2d085-f158-4050-b981-13c094dc03fb"
+label = "Experience-machine joint models and controls checked"
+theorem = "experienceMachineControls"
+premises = []
+conclusion = "ee618fc8-b411-41b0-b2a1-15c421c5b2c1"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Explicit finite interpretations, checked by decide"
+meaning = "Joint models on one finite carrier, DESIRABLE_1 throughout: q.5's biconditional with the stay-out verdict (row 1), and experientialism with the case facts where the stay-out verdict fails (rows 2 and 3; there the failure replays comparison conjunct 5 with the bridge built into the dominance betterness). Rows 4 and 5 show that the stay-out verdict does not entail either half: disjunctive partial experientialism denies the backward half and joint-necessity hybridism the forward half, and both give the verdict. Row 7 shows that the verdict with the bridge does not pin the respect of difference to the case's perfection. Row 8 shows welfare experientialism jointly satisfiable with q.5, the case facts and the bridge. Row 2 shows hedonism proper compatible with the backward half where felt pleasure is counted as a had perfection. Omission controls for the refutation: row 2 (no verdict), row 6 (no bridge), row 2's real/drab pair (different profiles). Models witness satisfiability of these finite interpretations only and refute no position."
+
+[[argument]]
+id = "3181065b-bc8b-4d5e-8cc2-c700d37c053d"
+label = "Exact difference of desirable insofar as PERFECT_1 over its forward half"
+theorem = "forwardExactDifference"
+premises = []
+conclusion = "81d52dff-84d2-43a9-8db5-9420138d3037"
+axioms = []
+rule = "split a pointwise biconditional into its two directions"
+meaning = "Premise-free equivalence certificate: on every carrier, the biconditional holds exactly when its forward half and its backward half both hold. The backward half is therefore the exact content the biconditional adds to its forward half. No half is asserted."
+
+[[argument]]
+id = "b6090496-676f-4365-8f8c-b2d8af153ba0"
+label = "Exact difference of desirable insofar as PERFECT_1 over its backward half"
+theorem = "backwardExactDifference"
+premises = []
+conclusion = "f5c23139-9785-4b93-b40e-e8724d086e27"
+axioms = []
+rule = "split a pointwise biconditional into its two directions"
+meaning = "Premise-free equivalence certificate: on every carrier, the biconditional holds exactly when its backward half and its forward half both hold. The forward half is therefore the exact content the biconditional adds to its backward half. No half is asserted."
+
+[[relation]]
+id = "b63bec45-58b2-4692-b857-221889550fd7"
+label = "Experientialism about DESIRABLE_1 is an alternative to desirable insofar as PERFECT_1"
+subject_kind = "statement"
+subject_id = "202c82fb-ae91-415e-99cd-378b37615349"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "060e7a1a-6c3d-5c8f-b67b-2d0a78044642"
+note = "Positive rival account of what fixes q.5 desirability (DESIRABLE_1) for lives of experiencing subjects: the experiential profile rather than perfection. Target: 060e7a1a's per-perfection biconditional as a whole; experientialism is compatible with each half alone (controls rows 2 and 3, DESIRABLE_1 only). Mechanism: comparison conjunct 3, given two lives in the domain with one profile differing in a perfection, the biconditional and experientialism are not jointly true; conjunct 2 gives the near-definitional price (perfection supervenes on experience). Warrant for this placement (unread lead): Mill, Utilitarianism ch. 4 (happiness the only thing desirable as an end). The welfare-level experience requirement (Sumner, Crisp) is a separate statement and supports this rival only through the OPEN converse same-profile transfer (conjunct 11); by itself it is jointly satisfiable with q.5 and the case (controls row 8)."
+
+[[relation]]
+id = "095eabe0-035f-4429-8a45-398cb581bad7"
+label = "Stay-out refutation of experientialism about DESIRABLE_1"
+subject_kind = "argument"
+subject_id = "948b97b0-9ee3-44f1-a4d0-46c79f7f73ba"
+predicate = "refutes"
+object_kind = "statement"
+object_id = "202c82fb-ae91-415e-99cd-378b37615349"
+note = "Conditional refutation: it counts only when same experience, the stay-out verdict and the same-profile bridge are established, and none is. The result is a near-transcription (comparison conjunct 8): the verdict is exactly a counterexample, so the refutation's weight is the verdict's, and its content is only that experientialism fails. Closure hazard: while this rival is 060e7a1a's only recorded alternative, a counted refutation would make 060e7a1a defended under rule (c), although the verdict entails neither half (controls rows 4 and 5). Before that could happen, the disjunctive partial-experientialist view (against the backward half) and the joint-necessity hybrid (against the forward half) should be recorded as rivals once their warrant is read. The two recorded objections to the verdict bear on its premise."
+
+[[relation]]
+id = "aba802ba-9edd-4375-b4aa-6f47b41976c7"
+label = "Desirable insofar as PERFECT_1 strengthens its forward half"
+subject_kind = "statement"
+subject_id = "060e7a1a-6c3d-5c8f-b67b-2d0a78044642"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "7391aaac-7447-459f-b869-d3c7db4c1c36"
+verification_result_id = "68d2ed4e-ca47-435f-81d5-77d569a7f347"
+strictness_result_id = "0a48ac7e-872f-4a1b-9656-39ddfd0304c6"
+note = "Same Being, Perfection, DesirableIn and PerfectIn. The controls (rows 3 and 4) satisfy the forward half and not the biconditional. The added content is the backward half (comparison conjunct 6)."
+
+[[relation]]
+id = "6c3a26b5-9663-4c8e-ba19-3609171b9d7b"
+label = "Desirable insofar as PERFECT_1 strengthens its backward half"
+subject_kind = "statement"
+subject_id = "060e7a1a-6c3d-5c8f-b67b-2d0a78044642"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "9c2cd0fb-503f-49d6-a693-865c24393058"
+verification_result_id = "4276866b-f9e3-4cc4-9ea5-f4b9411fcf15"
+strictness_result_id = "0a48ac7e-872f-4a1b-9656-39ddfd0304c6"
+note = "Same Being, Perfection, DesirableIn and PerfectIn. The controls (rows 2 and 5) satisfy the backward half and not the biconditional. The added content is the forward half (comparison conjunct 6)."
+
+[[relation]]
+id = "043e9261-4885-427d-b5b5-35be9b37ce62"
+label = "Test by the experience-machine comparison of desirable insofar as PERFECT_1"
+subject_kind = "argument"
+subject_id = "19b4aafd-0c0a-4e7b-a319-578abef6e5fa"
+predicate = "tests"
+object_kind = "statement"
+object_id = "060e7a1a-6c3d-5c8f-b67b-2d0a78044642"
+note = "Near-definitional price of combining the biconditional with experientialism, its prediction of the stay-out verdict under respect dominance, and its split into forward and backward halves."
+
+[[relation]]
+id = "063421e7-79df-411a-93de-2c716ddfd351"
+label = "Test by the experience-machine comparison of experientialism about DESIRABLE_1"
+subject_kind = "argument"
+subject_id = "19b4aafd-0c0a-4e7b-a319-578abef6e5fa"
+predicate = "tests"
+object_kind = "statement"
+object_id = "202c82fb-ae91-415e-99cd-378b37615349"
+note = "Positive form of experientialism about desirability, its contrariety with the biconditional under the case, its prohibition of the stay-out verdict under the same-profile bridge, and its derivation from welfare experientialism through the converse transfer."
+
+[[relation]]
+id = "Test by the experience-machine comparison of welfare experientialism"
+subject_kind = "argument"
+subject_id = "19b4aafd-0c0a-4e7b-a319-578abef6e5fa"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Welfare experientialism: no life is better for its subject than another with the same profile"
+note = "Conjuncts 9 to 11: refuted by same experience and the verdict alone, contrary to q.5 and the case only through respect dominance, and transferred to experientialism about desirability only through the converse same-profile transfer."
+
+[[relation]]
+id = "Test by the experience-machine comparison of the converse same-profile transfer"
+subject_kind = "argument"
+subject_id = "19b4aafd-0c0a-4e7b-a319-578abef6e5fa"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Same-profile lives differing in a DESIRABLE_1 respect differ in betterness for their subjects"
+note = "Conjunct 11: with welfare experientialism it gives experientialism about desirability."
+
+[[relation]]
+id = "Test by the experience-machine comparison of the pinned stay-out verdict"
+subject_kind = "argument"
+subject_id = "19b4aafd-0c0a-4e7b-a319-578abef6e5fa"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Pinned stay-out verdict: the real life is DESIRABLE_1 in the case's respect, the machine life not"
+note = "Conjunct 12: given the case's perfection facts, the pinned verdict is exactly the forward half at the real life with the backward half at the machine life."
+
+[[relation]]
+id = "Test by the experience-machine controls of the pinned stay-out verdict"
+subject_kind = "argument"
+subject_id = "00e2d085-f158-4050-b981-13c094dc03fb"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Pinned stay-out verdict: the real life is DESIRABLE_1 in the case's respect, the machine life not"
+note = "Row 7: the stay-out verdict with the bridge holds while the pinned verdict fails."
+
+[[relation]]
+id = "Test by the experience-machine comparison of the q.5 goodness-from-desirability argument"
+subject_kind = "argument"
+subject_id = "19b4aafd-0c0a-4e7b-a319-578abef6e5fa"
+predicate = "tests"
+object_kind = "argument"
+object_id = "a5a50fe3-80c4-51ca-8b9e-80886a66424e"
+note = "Conjunct 14: with either half of desirable insofar as PERFECT_1 in place of the biconditional, the argument's other two premises do not entail goodness as actuality; this is the reason recorded in a5a50fe3's strong_version_needed."
+
+[[relation]]
+id = "6b5ca5c1-e390-46d5-bd51-a56404ecbdc6"
+label = "Test by the experience-machine joint models of desirable insofar as PERFECT_1"
+subject_kind = "argument"
+subject_id = "00e2d085-f158-4050-b981-13c094dc03fb"
+predicate = "tests"
+object_kind = "statement"
+object_id = "060e7a1a-6c3d-5c8f-b67b-2d0a78044642"
+note = "Joint model of the biconditional with the case and the stay-out verdict (row 1); models of each half without the other that also give the verdict (rows 4 and 5)."
+
+[[relation]]
+id = "1c9864a7-9ce0-418b-bb4e-a578a72822d2"
+label = "Test by the experience-machine omission controls of the stay-out refutation"
+subject_kind = "argument"
+subject_id = "00e2d085-f158-4050-b981-13c094dc03fb"
+predicate = "tests"
+object_kind = "argument"
+object_id = "948b97b0-9ee3-44f1-a4d0-46c79f7f73ba"
+note = "Joint model of the three premises with experientialism failing (row 1); omission of the verdict (row 2), of the bridge (row 6) and of same experience (row 2, real and drab)."
+
+[[relation]]
+id = "Status-quo bias objection attacks the stay-out verdict"
+subject_kind = "statement"
+subject_id = "Objection: the stay-out preference reflects status-quo bias, as the reversed machine suggests"
+predicate = "attacks"
+object_kind = "statement"
+object_id = "2c6ab1a6-5314-4b52-9716-3f4330e35ec1"
+note = "Undercutting objection with unread empirical leads (De Brigard 2010, Weijers 2014); same unread prima facie standing as the verdict."
+
+[[relation]]
+id = "Non-prudential-values reply attacks the stay-out verdict"
+subject_kind = "statement"
+subject_id = "Objection: the stay-out choice tracks non-prudential values, not betterness for the subject"
+predicate = "attacks"
+object_kind = "statement"
+object_id = "2c6ab1a6-5314-4b52-9716-3f4330e35ec1"
+note = "The experientialist's strongest reply: it targets the verdict's step from choice to betterness for the subject; unread leads (Crisp, Sumner, Silverstein)."
+
+[[relation]]
+id = "b10f9589-97fe-4661-8fac-38fdec47b62c"
+label = "Desirable insofar as PERFECT_1 over its forward half, with the backward half as exact delta"
+subject_kind = "statement"
+subject_id = "060e7a1a-6c3d-5c8f-b67b-2d0a78044642"
+predicate = "strength_comparison"
+object_kind = "statement"
+object_id = "7391aaac-7447-459f-b869-d3c7db4c1c36"
+comparison_spec = "forwardComparison"
+delta_statement_id = "9c2cd0fb-503f-49d6-a693-865c24393058"
+evidence_result_ids = {implication = "68d2ed4e-ca47-435f-81d5-77d569a7f347", equivalence = "af8859a4-d87f-4a25-989b-823f48100573"}
+statement_parameter_indices = {stronger = [0, 1, 2, 3], weaker = [0, 1, 2, 3], delta = [0, 1, 2, 3]}
+note = "No background: on the same Being, Perfection, DesirableIn and PerfectIn the biconditional is exactly its forward half plus its backward half. Delta judgment (corpus-model restated-implication check): pointwise the backward half is the converse of the forward half, so the delta is the converse direction rather than new vocabulary. It is accepted as a genuine delta because it is the independent content of secundum quod read as a biconditional, it is non-degenerate (rows 3 and 4 satisfy the forward half and violate it), and it is stated without mention of the weaker version. The experience-machine verdict does not entail this delta (row 4)."
+
+[[relation]]
+id = "4274b94b-52f2-4019-835a-3fc1e7205092"
+label = "Desirable insofar as PERFECT_1 over its backward half, with the forward half as exact delta"
+subject_kind = "statement"
+subject_id = "060e7a1a-6c3d-5c8f-b67b-2d0a78044642"
+predicate = "strength_comparison"
+object_kind = "statement"
+object_id = "9c2cd0fb-503f-49d6-a693-865c24393058"
+comparison_spec = "backwardComparison"
+delta_statement_id = "7391aaac-7447-459f-b869-d3c7db4c1c36"
+evidence_result_ids = {implication = "4276866b-f9e3-4cc4-9ea5-f4b9411fcf15", equivalence = "aa54797d-5f45-4eb9-991a-9609456b7429"}
+statement_parameter_indices = {stronger = [0, 1, 2, 3], weaker = [0, 1, 2, 3], delta = [0, 1, 2, 3]}
+note = "No background: on the same Being, Perfection, DesirableIn and PerfectIn the biconditional is exactly its backward half plus its forward half. Delta judgment: symmetric to the forward comparison; the forward half is the converse of the backward half and is accepted as a genuine, non-degenerate delta (rows 2 and 5 satisfy the backward half and violate it). The experience-machine verdict does not entail this delta either (row 5)."
+
+[[relation]]
+id = "03780089-4a63-4fba-bc33-fa2159db0681"
+label = "Test by the forward exact difference of desirable insofar as PERFECT_1"
+subject_kind = "argument"
+subject_id = "3181065b-bc8b-4d5e-8cc2-c700d37c053d"
+predicate = "tests"
+object_kind = "statement"
+object_id = "060e7a1a-6c3d-5c8f-b67b-2d0a78044642"
+note = "Certifies the backward half as the exact content the biconditional adds to its forward half."
+
+[[relation]]
+id = "6f4c86b8-297c-4faf-8b83-193d3f00fad9"
+label = "Test by the backward exact difference of desirable insofar as PERFECT_1"
+subject_kind = "argument"
+subject_id = "b6090496-676f-4365-8f8c-b2d8af153ba0"
+predicate = "tests"
+object_kind = "statement"
+object_id = "060e7a1a-6c3d-5c8f-b67b-2d0a78044642"
+note = "Certifies the forward half as the exact content the biconditional adds to its backward half."

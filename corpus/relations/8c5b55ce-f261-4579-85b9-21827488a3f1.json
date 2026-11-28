@@ -1,0 +1,10 @@
+{
+  "id": "8c5b55ce-f261-4579-85b9-21827488a3f1",
+  "label": "Test by the experience-machine controls of the pinned stay-out verdict",
+  "subject_kind": "argument",
+  "subject_id": "00e2d085-f158-4050-b981-13c094dc03fb",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a35d1358-a3e1-4f65-99c0-c5767929486b",
+  "note": "Row 7: the stay-out verdict with the bridge holds while the pinned verdict fails."
+}
