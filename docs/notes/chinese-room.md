@@ -316,10 +316,14 @@ here establishes or weights any of them.
 - For (b) and (c), the necessity conjuncts are the accounts' own core
   commitments, with the accounts' warrant (unread). For (a), the necessity
   conjunct has the supports and the counter-argument listed in point 2.
-  - **Next test for (a) and (c).** A non-discursive understander cannot be
-    represented in this frame. A static DFA accepts every transcript or none,
-    so no static program discriminates transcripts. The test must leave the
-    DFA vocabulary, for example with an explicit non-discursive
+  - **Next test for (a) and (c).** The frame can represent a non-discursive
+    understander (`Frame.Understands` is independent of acceptance;
+    `bridgeHoldModel` gives `god` a static program with understanding, and
+    conjunct 12 adds intellect). What it lacks is a semantics of
+    non-discursiveness or a program-to-understanding bridge: a static DFA
+    accepts every transcript or none, so the program itself discriminates no
+    transcripts and carries none of the understanding. The test should supply
+    that missing semantics, for example an explicit non-discursive
     act-of-understanding predicate on the q.14 vocabulary. It would ask
     whether the case's immutability reading is consistent with HAS_INTELLECT_1
     at the first being.
