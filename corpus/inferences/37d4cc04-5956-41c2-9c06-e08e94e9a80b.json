@@ -10,7 +10,7 @@
   ],
   "output_statement_id": "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67",
   "rule": "Elimination of the perceived witness, veridicality at it, then the two transfer premises",
-  "meaning": "The typed form of the floor item's observation warrant: the subject perceives a being acquiring a respect (EVIDENT_1); the perceiving is veridical, so the being acquires it within the present (PRESENT_CHANGE_1); the respect is bearer-real, so the being was earlier able to have it, and the passage is a being moved (MOTION_1). Perception alone supplies at most the acquisition; that it is a reduction from potency to act needs the same two transfer premises as the first-personal support. The vat scenario falsifies only the veridicality premise (Control.DisembodiedThinker). Conditional consequence only.",
+  "meaning": "The typed form of the floor item's observation warrant: the subject perceives a being acquiring a respect (EVIDENT_1); the perceiving is veridical, so the being acquires it within the present (PRESENT_CHANGE_1); the respect is bearer-real, so the being was earlier able to have it, and the passage is a being moved (MOTION_1). The conclusion records only that something is moved. Perception alone supplies at most the acquisition; that it is a reduction from potency to act needs the same two transfer premises as the first-personal support. The vat scenario falsifies only the veridicality premise (Control.DisembodiedThinker). Conditional consequence only.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

@@ -47,8 +47,7 @@ Computed from `truth frontier --json` and the corpus records at base
 with every intermediate conclusion expanded through its verified
 non-transcription derivations (no intermediate conclusion assumed directly).
 Script: `~/.cache/agent-work/weekend/vat/deps.py` (worker scratch, not a
-repository tool). Every route listed has fbc516c1 or the cogito population
-premise only as described.
+repository tool).
 
 **Root routes (28, `truth frontier --routes`).**
 
@@ -72,9 +71,10 @@ premise only as described.
 structurally needs fbc516c1: every stage-1 conclusion has a verified chain
 avoiding it. Eight need 56f68b40. Five need e7cbb87f (661ce61d, 0a639ec4,
 fd1f7e75, beec1dc1, and the transcription acd6ada2, which also needs 658814de
-"there are natural bodies…", an external-world existential). The
-existential-premise survey listed every leaf on a stage-1 chain whose label
-asserts existence; only fbc516c1 has the observation basis.
+"there are natural bodies…", an external-world existential). A
+survey of the leaves on stage-1 chains whose labels begin with an existential
+phrase ("Some", "Something", "There", "At …") found the observation basis on
+fbc516c1 only (a label heuristic, not a semantic classification).
 
 So the dependence on external-world perception is concentrated: the prima via
 and efficient-regress root routes rest on fbc516c1 and its observation
@@ -158,8 +158,11 @@ supports get the same treatment, and their warrant lies in their data.
 - **Perception never delivered MOTION_1 by itself.** On the perceptual
   support, the senses give at most a present acquisition (the ball comes to a
   place). That it is a reduction from potency to act needs the same two
-  transfer premises. DISAMB-MOTION's resolution ("the observation premise
-  holds on either reading") implicitly uses them for observed physical change.
+  transfer premises. DISAMB-MOTION's resolution ("Aristotle's physical change is one kind of
+  such reduction, so the observation premise holds on either reading")
+  assumes that observed physical change is a reduction from potency to act,
+  which is what the transfer pair states for bearer-real present
+  acquisitions.
   This is an identified implicit bridge in the reading of fbc516c1, not an
   objection to its truth.
 - **Replacing the perceptual datum by the first-personal one** costs 39791943

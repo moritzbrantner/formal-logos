@@ -5,7 +5,7 @@ open TruthCore.Epistemology.VatRobustness
 open TruthCore.Latin.Aquinas.SummaTheologiae (SomethingIsMovedReading)
 
 /-- First-personal support: an arising occurrent thought, bearer-real, together
-with the two transfer premises, gives that something is moved (the thinker, in
+with the two transfer premises, gives that something is moved (in the proof, the thinker, in
 the respect of its thinking). -/
 theorem movedOfOwnThought {B R T : Type} (Before : T → T → Prop) (Present : T → Prop)
     (HasAt CanBeAt : T → B → R → Prop) (BearerReal OccurrentThought : R → Prop)
@@ -19,7 +19,7 @@ theorem movedOfOwnThought {B R T : Type} (Before : T → T → Prop) (Present : 
 
 /-- Perceptual support: a perceived acquisition, veridical and bearer-real,
 together with the same two transfer premises, gives that something is moved
-(the perceived being, in the perceived respect). -/
+(in the proof, the perceived being, in the perceived respect). -/
 theorem movedOfPerception {B R T : Type} (Before : T → T → Prop) (Present : T → Prop)
     (HasAt CanBeAt : T → B → R → Prop) (BearerReal : R → Prop)
     (PerceivesAcquisition : B → R → Prop) (MovedIn : B → R → Prop)
