@@ -1,0 +1,10 @@
+{
+  "id": "172c2b1a-a0f1-4077-9eed-fdc975475907",
+  "label": "Test by law determination controls of DNP_inv",
+  "subject_kind": "result",
+  "subject_id": "44d5916b-b017-4030-b8c2-0f125a13ac8b",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "55892476-1e99-444b-a6bd-5430b0f115c4",
+  "note": "Probes the cost of the CHANCE_3 rival to DNP_inv when the rival is made quantitative. A uniform CHANCE_3 law, such as an even law for one binary give/withhold, is fixed by exchange symmetry on the outcome space and needs no quantitative input: no cost is charged to it. A symmetry with one orbit on the outcome space fixes only the uniform law; positive switching fixes a stationary law only relative to a kernel that is itself a quantitative law; two orbits, zero switching or an idle mixture fix nothing. A non-uniform CHANCE_3 law therefore needs either quantitative input or finer structure: a symmetry on a finer space with a qualitative coarse-graining fixes it by counting (the typicality or statistical-mechanical account). The open question for the rival is whether such input or structure is grounded in the source, not that it must be calibrated. It neither supports nor refutes DNP_inv."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "bcf97ff7-7cd5-41fe-b5c9-d41cbc80401e",
+  "label": "Qualitative coarse-graining of four micro outcomes",
+  "term": "qualitative coarse-graining",
+  "basis": "stipulative",
+  "definition": "The map from four micro outcomes to the two macro outcomes that sends three micro outcomes to true and one to false. It carries no mass; pushed along it, the uniform micro law gives each macro outcome its fibre fraction.",
+  "note": "A worked instance of finer structure plus coarse-graining, the typicality or statistical-mechanical form of non-uniform chance (a uniform micro measure and a macro partition). Whether such a micro symmetry and partition are grounded in a source is open.",
+  "lean_declaration": "TruthCore.Explanation.ObjectiveProbability.coarseFour"
+}

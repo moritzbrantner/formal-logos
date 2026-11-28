@@ -1,0 +1,11 @@
+{
+  "id": "44d5916b-b017-4030-b8c2-0f125a13ac8b",
+  "label": "Law determination controls checked",
+  "argument_id": "884935a1-68d8-40ff-906f-e92780ef6390",
+  "challenge_module": "TruthCore.Results.Explanation.ObjectiveProbability.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ObjectiveProbability.Solution",
+  "theorem": "TruthCore.Results.Explanation.ObjectiveProbability.lawDeterminationControls",
+  "comparator_config": "results/44d5916b-b017-4030-b8c2-0f125a13ac8b/comparator.json",
+  "status": "solution-present",
+  "description": "What a structure fixes about a probability law. A symmetry with one orbit on the outcome space itself fixes a unique law, but only the uniform one; a uniform law therefore needs no quantitative input. A non-uniform law needs either quantitative input or finer structure: the uniform law of a symmetry on a finer space, pushed along a qualitative coarse-graining, gives each macro outcome its fibre fraction (four micro outcomes, three coarse-grained to true, give exactly 3/4 and 1/4) with no calibrated mass, orbit mass or kernel. Positive binary switching fixes a unique stationary law, but only relative to the kernel's own masses: the kernel is itself a quantitative law, so stationarity relocates the law question to the kernel rather than answering it. Two orbits, zero switching or an idle upper mixture leave the law open. Uniqueness is not convergence (the flip kernel's point-mass orbit never reaches its unique stationary law). Generalizes #2144's exchange-symmetry control. Mathematics only: no claim that a source has such a structure, or that a micro symmetry and partition are grounded in it, and no defeat of either the impersonal or the personal account. Not a transcription; establishes no premise."
+}
