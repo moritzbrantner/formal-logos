@@ -1,0 +1,11 @@
+{
+  "id": "32e59091-0767-4c44-8ac8-e7cc5a5ab1a6",
+  "label": "The grade order of immateriality has a grade below the top",
+  "paraphrase": "OPEN analyst premise on the intended structure of the grade order (DEF f68341ad): some bearer that is not ALTOGETHER_IMMATERIAL_2 is at least as immaterial as a bearer distinct from it, so the order has a comparability below the top grade. q.14 a.1 co. ranks sense above plants and intellect above sense by separation from matter, all below God's highest immateriality; reading those ranks as comparabilities between bearers is the analyst's. It is the weakest order law that excludes the top-only witness of the Chinese-room controls (conjunct 9).",
+  "lean_declaration": "TruthCore.Causality.ImmaterialityGradeOrder.GradeBelowTop",
+  "definition_ids": [
+    "f68341ad-1d8f-51e7-83ce-1ae169bd9bb2",
+    "dace8e73-8b5b-5378-8e62-17d534413168",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe"
+  ]
+}

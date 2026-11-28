@@ -1,0 +1,29 @@
+{
+ "id": "f3395f1c-a2db-4dfc-9e4a-4cf4c7caa4fc",
+ "label": "Is the grade order of immateriality a free middle term of result 5ae23956? (#2202)",
+ "date": "2026-11-28",
+ "statement_ids": [
+  "180f5ad2-a421-541a-85c9-9bca578b4a43",
+  "0bdb0436-34ad-5409-9bdf-20cd4bcc4fb8",
+  "44000fce-47be-5597-b176-61e2f270199c",
+  "32e59091-0767-4c44-8ac8-e7cc5a5ab1a6"
+ ],
+ "kind": "countermodel",
+ "outcome": "succeeded",
+ "summary": "Restatement test of docs/corpus-model.md applied to 5ae23956 (argument 2754fc54), whose bundle is equivalent to 180f5ad2 with the grade order existentially closed (Chinese-room controls conjunct 9). Decision: not marked; the order is a substantive middle term. Evidence: (1) the conjunct-9 witness is the syllogism witness (the middle term 'at least as immaterial as some intellectual being' becomes 'altogether immaterial or intellectual'); (2) it realises DEF f68341ad's angel-above-human example (angels are altogether immaterial under DEF dace8e73) but has no comparability below the top, whereas q.14 a.1 co. (pinned passage ffd6f30f, read) grounds the grade in the contraction of form by matter, not cognition, and ranks plants, sense and intellect below the top; (3) result 69bcc7b9: over every order with a grade below the top (OPEN premise 32e59091), 180f5ad2 with 5854ef2b does not entail 0bdb0436; (4) controls 29f4b4a6: over a fixed order the source reading entails grade closure for every intellect assignment exactly when the order is degenerate below the top; the witness violates 32e59091; with the order existentially closed, order laws plus a grade below the top do not break the equivalence (order ranked by intellect, excluded by the DEF's 'not cognitive capacity'), so the judgment rests on the recorded meaning; a four-rung total preorder satisfies the whole case bundle. Rejected approach: adding existential order laws to the probe as the discriminator (conjunct 3 refutes it); a matter-profile invariance law was considered and rejected because it would equate a human and a brute, against the intended ranks. The Chinese-room grade routes 26ba0e17, 7ff14c6d and d3d6c8be stay substantive contrapositives, so both sides are unmarked. 180f5ad2 stays proved by rule (a). Remaining: the proof uses 0bdb0436 only at the top grade; whether q.14 a.1's lower-grade pattern warrants the extrapolation to the altogether immaterial is the open dispute, shared with the exclusion routes.",
+ "evidence": [
+  "69bcc7b9-ec5b-4534-9ddd-eff6cd3bf97f",
+  "29f4b4a6-5022-4963-841d-e816e2fe8fe2",
+  "5ae23956-9656-513d-81e4-905140890427",
+  "5bfe3093-c298-57bd-9550-a0e2ffe5e961"
+ ],
+ "workers": [
+  {
+   "role": "author",
+   "provider": "anthropic",
+   "model": "claude-opus-5.5",
+   "effort": "high",
+   "date": "2026-11-28"
+  }
+ ]
+}

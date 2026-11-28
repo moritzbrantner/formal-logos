@@ -1,0 +1,92 @@
+# Issue #2202: is the grade order of immateriality a free middle term of the case
+# result 5ae23956 (immaterialIntellectualFromGrades)? Decision: no. The order is a
+# substantive middle term whose recorded meaning (DEF f68341ad, q.14 a.1) the
+# conjunct-9 witness of the Chinese-room controls does not realise, so 5ae23956
+# stays unmarked. Analyst formulations, attribution deferred. See
+# docs/notes/chinese-room.md ("Re-presentation probes on both sides").
+
+[batch]
+vocab = "TruthCore.Causality.ImmaterialityGradeOrder"
+results = "TruthCore.Results.Causality.ImmaterialityGradeOrder"
+
+[[statement]]
+id = "The grade order of immateriality has a grade below the top"
+label = "The grade order of immateriality has a grade below the top"
+lean = "GradeBelowTop"
+paraphrase = "OPEN analyst premise on the intended structure of the grade order (DEF f68341ad): some bearer that is not ALTOGETHER_IMMATERIAL_2 is at least as immaterial as a bearer distinct from it, so the order has a comparability below the top grade. q.14 a.1 co. ranks sense above plants and intellect above sense by separation from matter, all below God's highest immateriality; reading those ranks as comparabilities between bearers is the analyst's. It is the weakest order law that excludes the top-only witness of the Chinese-room controls (conjunct 9)."
+definitions = ["f68341ad-1d8f-51e7-83ce-1ae169bd9bb2", "dace8e73-8b5b-5378-8e62-17d534413168", "98ac7aa1-54cb-553c-826b-2a69257f6cbe"]
+
+[[statement]]
+id = "ab6ba01d-c2fe-49e7-a9a4-e61767da2ca1"
+label = "Over every grade order with a grade below the top, HAS_INTELLECT_1 closure exceeds the source reading"
+lean = "GradeBelowTopSeparatesClosure"
+paraphrase = "Analyst formulation, attribution deferred. For every grade order with a grade below the top (32e59091), some assignment of the intellect power (HAS_INTELLECT_1) makes something intellectual and every ALTOGETHER_IMMATERIAL_2 bearer intellectual (the source reading 180f5ad2) while intellect is not closed upward along the order (0bdb0436 fails). So over such an order 180f5ad2 with 5854ef2b does not entail 0bdb0436. A non-entailment claim about orders, not a claim that anything lacks intellect or that the actual order has a grade below the top."
+definitions = ["f68341ad-1d8f-51e7-83ce-1ae169bd9bb2", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "dace8e73-8b5b-5378-8e62-17d534413168", "98ac7aa1-54cb-553c-826b-2a69257f6cbe"]
+
+[[statement]]
+id = "Grade-order controls for the immaterial-intellect grade argument"
+label = "Grade-order controls for the immaterial-intellect grade argument"
+lean = "GradeOrderControls"
+paraphrase = "Analyst formulation, attribution deferred. Premise-free controls for #2202: (1) over a fixed grade order, the source reading 180f5ad2 entails grade closure 0bdb0436 for every intellect assignment with something intellectual exactly when the order is degenerate below the top (every comparability is reflexive or starts from an ALTOGETHER_IMMATERIAL_2 bearer); (2) the top-only witness of Chinese-room controls conjunct 9 has no grade below the top; (3) with the order existentially closed, order laws do not separate the bundle from the source reading: whenever some intellectual bearer is not altogether immaterial and has a distinct companion, a reflexive, transitive order with a grade below the top, ranked by intellect, satisfies 0bdb0436 and 44000fce exactly when 180f5ad2 holds; (4) nonvacuity: on a four-rung scale (a plant, an animal and a human as composites, God altogether immaterial, ordered by height) the order is a total preorder with a grade below the top, and 0bdb0436, 44000fce, 5854ef2b and 180f5ad2 all hold. None is a claim about the actual order or about who has intellect."
+definitions = ["f68341ad-1d8f-51e7-83ce-1ae169bd9bb2", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "dace8e73-8b5b-5378-8e62-17d534413168", "98ac7aa1-54cb-553c-826b-2a69257f6cbe"]
+
+[[argument]]
+id = "67370a6e-beb8-45f1-a576-c14cad0402bc"
+label = "HAS_INTELLECT_1 closure exceeds the source reading below the top grade"
+theorem = "gradeBelowTopSeparatesClosure"
+premises = []
+conclusion = "ab6ba01d-c2fe-49e7-a9a4-e61767da2ca1"
+rule = "Introduction of an intellect assignment from the comparability, and modus tollens"
+meaning = "If some bearer x that is not altogether immaterial is at least as immaterial as a distinct bearer y, assign intellect to y and to every altogether immaterial bearer only. Something then has intellect and the source reading holds, but grade closure would give x intellect, and x is neither y nor altogether immaterial. So over any order with a grade below the top, the source reading does not entail grade closure, and the premise bundle of 5ae23956 is strictly stronger than its conclusion."
+axioms = []
+description = "Converse countermodel for #2202, uniform over every grade order with a grade below the top. With the order held to its recorded meaning (DEF f68341ad; open premise 32e59091 records the grades below the top that q.14 a.1 ranks), grade closure 0bdb0436 says more than the source reading 180f5ad2, so 5ae23956 does not restate its conclusion. Controls conjunct 1 shows the converse holds exactly over orders degenerate below the top, the shape of the Chinese-room conjunct-9 witness."
+
+[[argument]]
+id = "Grade-order controls for the immaterial-intellect grade argument"
+label = "Grade-order controls for the immaterial-intellect grade argument"
+theorem = "gradeOrderControls"
+premises = []
+conclusion = "Grade-order controls for the immaterial-intellect grade argument"
+rule = "Explicit witness constructions and a finite interpretation"
+meaning = "Characterization of when the source reading entails grade closure over a fixed order, exclusion of the conjunct-9 witness by a grade below the top, persistence of the existential equivalence under order laws (by an order ranked by intellect), and a nonvacuity model; see the statement. None asserts how the actual order runs or who has intellect."
+axioms = []
+
+[[relation]]
+id = "The grade-below-top countermodel tests the grade argument for the immaterial being intellectual"
+label = "The grade-below-top countermodel tests the grade argument for the immaterial being intellectual"
+subject_kind = "argument"
+subject_id = "67370a6e-beb8-45f1-a576-c14cad0402bc"
+predicate = "tests"
+object_kind = "argument"
+object_id = "2754fc54-f185-5819-b775-08f1774492cf"
+note = "Restatement test of docs/corpus-model.md for 5ae23956 (#2202): over every order with a grade below the top, 180f5ad2 with 5854ef2b does not entail 0bdb0436, so with the order held to its recorded meaning the premise bundle is strictly stronger than the conclusion and the marker does not apply."
+
+[[relation]]
+id = "Grade-order controls test the grade argument for the immaterial being intellectual"
+label = "Grade-order controls test the grade argument for the immaterial being intellectual"
+subject_kind = "argument"
+subject_id = "Grade-order controls for the immaterial-intellect grade argument"
+predicate = "tests"
+object_kind = "argument"
+object_id = "2754fc54-f185-5819-b775-08f1774492cf"
+note = "Conjunct 1 locates the restatement exactly at orders degenerate below the top; conjunct 2 shows the Chinese-room conjunct-9 witness is such an order; conjunct 3 shows that order laws alone, with the order existentially closed, do not exclude a restatement witness (one ranked by intellect, which DEF f68341ad excludes from the grade's meaning); conjunct 4 shows the intended structure consistent with the whole case bundle."
+
+[[relation]]
+id = "The grade-below-top countermodel tests the grade-below-top premise"
+label = "The grade-below-top countermodel tests the grade-below-top premise"
+subject_kind = "argument"
+subject_id = "67370a6e-beb8-45f1-a576-c14cad0402bc"
+predicate = "tests"
+object_kind = "statement"
+object_id = "The grade order of immateriality has a grade below the top"
+note = "Shows what the premise adds: over any order satisfying it, the source reading no longer entails grade closure. Controls conjunct 2 shows the Chinese-room conjunct-9 witness violates it; conjunct 4 shows it consistent with the whole case bundle."
+
+[[relation]]
+id = "Q.14 a.1 supports a grade of immateriality below the top"
+label = "Q.14 a.1 supports a grade of immateriality below the top"
+subject_kind = "claim"
+subject_id = "5bfe3093-c298-57bd-9550-a0e2ffe5e961"
+predicate = "supports"
+object_kind = "statement"
+object_id = "The grade order of immateriality has a grade below the top"
+note = "Q.14 a.1 co. ranks plants (not cognitive because of their materiality), sense (receptive of species without matter) and intellect (more separated from matter) below God's highest immateriality, and grounds the ranking in the contraction of form by matter, not in cognition. The premise reads these ranks as one comparability between distinct bearers that are not altogether immaterial; the text ranks kinds and powers, not individual bearers, and that passage is the analyst's."

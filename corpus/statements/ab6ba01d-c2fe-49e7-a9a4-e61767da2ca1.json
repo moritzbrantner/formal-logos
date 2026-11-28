@@ -1,0 +1,12 @@
+{
+  "id": "ab6ba01d-c2fe-49e7-a9a4-e61767da2ca1",
+  "label": "Over this grade order, closure of HAS_INTELLECT_1 says more than the source reading",
+  "paraphrase": "Analyst formulation, attribution deferred. For every grade order with a grade below the top (32e59091), some assignment of the intellect power (HAS_INTELLECT_1) makes something intellectual and every ALTOGETHER_IMMATERIAL_2 bearer intellectual (the source reading 180f5ad2) while intellect is not closed upward along the order (0bdb0436 fails). So over such an order 180f5ad2 with 5854ef2b does not entail 0bdb0436. A non-entailment claim about orders, not a claim that anything lacks intellect or that the actual order has a grade below the top.",
+  "lean_declaration": "TruthCore.Causality.ImmaterialityGradeOrder.GradeBelowTopSeparatesClosure",
+  "definition_ids": [
+    "f68341ad-1d8f-51e7-83ce-1ae169bd9bb2",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4",
+    "dace8e73-8b5b-5378-8e62-17d534413168",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe"
+  ]
+}

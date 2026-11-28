@@ -1,0 +1,12 @@
+{
+  "id": "944ffd15-56c6-45fb-b702-25bc7d256819",
+  "label": "Grade-order controls for the immaterial-intellect grade argument",
+  "paraphrase": "Analyst formulation, attribution deferred. Premise-free controls for #2202: (1) over a fixed grade order, the source reading 180f5ad2 entails grade closure 0bdb0436 for every intellect assignment with something intellectual exactly when the order is degenerate below the top (every comparability is reflexive or starts from an ALTOGETHER_IMMATERIAL_2 bearer); (2) the top-only witness of Chinese-room controls conjunct 9 has no grade below the top; (3) with the order existentially closed, order laws do not separate the bundle from the source reading: whenever some intellectual bearer is not altogether immaterial and has a distinct companion, a reflexive, transitive order with a grade below the top, ranked by intellect, satisfies 0bdb0436 and 44000fce exactly when 180f5ad2 holds; (4) nonvacuity: on a four-rung scale (a plant, an animal and a human as composites, God altogether immaterial, ordered by height) the order is a total preorder with a grade below the top, and 0bdb0436, 44000fce, 5854ef2b and 180f5ad2 all hold. None is a claim about the actual order or about who has intellect.",
+  "lean_declaration": "TruthCore.Causality.ImmaterialityGradeOrder.GradeOrderControls",
+  "definition_ids": [
+    "f68341ad-1d8f-51e7-83ce-1ae169bd9bb2",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4",
+    "dace8e73-8b5b-5378-8e62-17d534413168",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe"
+  ]
+}

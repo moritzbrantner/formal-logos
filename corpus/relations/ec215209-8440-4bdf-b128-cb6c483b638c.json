@@ -1,0 +1,10 @@
+{
+  "id": "ec215209-8440-4bdf-b128-cb6c483b638c",
+  "label": "The grade-below-top countermodel tests the grade-below-top premise",
+  "subject_kind": "argument",
+  "subject_id": "67370a6e-beb8-45f1-a576-c14cad0402bc",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "32e59091-0767-4c44-8ac8-e7cc5a5ab1a6",
+  "note": "Shows what the premise adds: over any order satisfying it, the source reading no longer entails grade closure. Controls conjunct 2 shows the Chinese-room conjunct-9 witness violates it; conjunct 4 shows it consistent with the whole case bundle."
+}
