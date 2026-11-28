@@ -1,0 +1,16 @@
+{
+  "id": "8aa9080e-2b93-4a5a-8b9f-2c980158aed7",
+  "label": "Grade-order controls for the immaterial-intellect grade argument",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "944ffd15-56c6-45fb-b702-25bc7d256819",
+  "inference_ids": [
+    "4f77a00c-ee21-494c-b10c-c7c6da8c4bb3"
+  ],
+  "meaning": "Characterization of when the source reading entails grade closure over a fixed order, exclusion of the conjunct-9 witness by a grade below the top, persistence of the existential equivalence under order laws (by an order ranked by intellect), and a nonvacuity model; see the statement. None asserts how the actual order runs or who has intellect.",
+  "definition_ids": [
+    "dace8e73-8b5b-5378-8e62-17d534413168",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe",
+    "f68341ad-1d8f-51e7-83ce-1ae169bd9bb2",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4"
+  ]
+}

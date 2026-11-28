@@ -1,0 +1,16 @@
+{
+  "id": "67370a6e-beb8-45f1-a576-c14cad0402bc",
+  "label": "HAS_INTELLECT_1 closure exceeds the source reading below the top grade",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "ab6ba01d-c2fe-49e7-a9a4-e61767da2ca1",
+  "inference_ids": [
+    "9dce8289-f701-4114-837f-94ab303fa60e"
+  ],
+  "meaning": "If some bearer x that is not altogether immaterial is at least as immaterial as a distinct bearer y, assign intellect to y and to every altogether immaterial bearer only. Something then has intellect and the source reading holds, but grade closure would give x intellect, and x is neither y nor altogether immaterial. So over any order with a grade below the top, the source reading does not entail grade closure, and the premise bundle of 5ae23956 is strictly stronger than its conclusion.",
+  "definition_ids": [
+    "dace8e73-8b5b-5378-8e62-17d534413168",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe",
+    "f68341ad-1d8f-51e7-83ce-1ae169bd9bb2",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4"
+  ]
+}
