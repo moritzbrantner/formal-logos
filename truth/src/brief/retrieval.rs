@@ -1589,9 +1589,12 @@ mod tests {
     fn comment_and_docstring_lines_do_not_move_the_scope_stack() {
         // #1829: a docstring line beginning with `end ` closed the namespace,
         // so later declarations lost their qualified names. Nested block
-        // comments and module docs are prose too.
+        // comments and module docs are prose too; a `/-` after `--` or inside a
+        // string literal opens no block.
         let source = "/-!\nModule doc.\nend Demo\nnamespace Hidden\n-/\n\
             namespace TruthCore.Alternatives.Demo\n\
+            -- a line comment /- opens no block\n\
+            def marker : String := \"a string /- opens no block\"\n\
             /-- A rival raised at the\nend of the 1908 paper. -/\n\
             def First (p : Prop) : Prop := p\n\
             /- outer /- nested\nend TruthCore.Alternatives.Demo\n-/ still outer\nsection\n\
@@ -1602,9 +1605,10 @@ mod tests {
         assert_eq!(
             qualified_declarations(source),
             vec![
-                ("TruthCore.Alternatives.Demo.First".to_owned(), 8),
-                ("TruthCore.Alternatives.Demo.Second".to_owned(), 15),
-                ("Third".to_owned(), 17),
+                ("TruthCore.Alternatives.Demo.marker".to_owned(), 7),
+                ("TruthCore.Alternatives.Demo.First".to_owned(), 10),
+                ("TruthCore.Alternatives.Demo.Second".to_owned(), 17),
+                ("Third".to_owned(), 19),
             ]
         );
 
@@ -1618,7 +1622,7 @@ mod tests {
         let (_, line, block) = lean
             .qualified_block("TruthCore.Alternatives.Demo.Second")
             .expect("declaration after a doc line beginning with `end `");
-        assert_eq!(line, 16);
+        assert_eq!(line, 18);
         assert!(block.starts_with("def Second"));
         assert!(lean.qualified_block("Second").is_none());
         let _ = std::fs::remove_dir_all(&root);

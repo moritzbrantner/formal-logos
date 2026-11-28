@@ -184,6 +184,9 @@ struct Closure<'a> {
     /// weak/strong statement -> index of the strength entry that propagated
     established_via_strength: HashMap<&'a str, usize>,
     refuted_via_strength: HashMap<&'a str, usize>,
+    /// Registration results set aside as circular (Python `cyclic`): the
+    /// strong version's support reaches back to the weak version.
+    set_aside_registrations: HashSet<&'a str>,
 }
 
 /// The root-independent open-premise leaves behind `root_routes`.
@@ -1022,6 +1025,12 @@ impl<'a> Frontier<'a> {
         }
         // A proved conclusion is reported under rule (a), not (d).
         via_transcription.retain(|statement, _| !proved.contains(statement));
+        let set_aside_registrations = self
+            .registration_steps
+            .iter()
+            .map(|(id, _, _)| *id)
+            .filter(|id| !active.contains(id))
+            .collect();
         Closure {
             closed,
             refuted,
@@ -1030,6 +1039,7 @@ impl<'a> Frontier<'a> {
             via_transcription,
             established_via_strength,
             refuted_via_strength,
+            set_aside_registrations,
         }
     }
 
@@ -1832,7 +1842,12 @@ impl<'a> Frontier<'a> {
                 .collect::<Map<_, _>>(),
             "items": items,
         });
-        for (key, value) in self.statement_view(&floor_met, &defended, &open_ids) {
+        for (key, value) in self.statement_view(
+            &floor_met,
+            &defended,
+            &open_ids,
+            &closure.set_aside_registrations,
+        ) {
             report[key] = value;
         }
         if next_steps {
@@ -1847,14 +1862,21 @@ impl<'a> Frontier<'a> {
         floor_met: &HashSet<&str>,
         defended: &HashSet<&str>,
         open_premises: &HashSet<&str>,
+        set_aside_registrations: &HashSet<&str>,
     ) -> Vec<(&'static str, Value)> {
         // Every verified result, strength registrations included (#1822): a
         // registration is an ordinary verified derivation of its weak version
         // (owner decision 2026-11-12), so a weak version it concludes is
-        // `proved` (or `transcription`), never `source-only`. Display only:
-        // closure takes registrations through `registration_steps`.
+        // `proved` (or `transcription`), never `source-only`. A registration
+        // that closure set aside as circular is left out, so its weak version
+        // keeps the status closure implies. Display only.
         let mut verifying: HashMap<&str, Vec<&str>> = HashMap::new();
-        for result in &self.records.results {
+        for result in self
+            .records
+            .results
+            .iter()
+            .filter(|result| !set_aside_registrations.contains(text(result, "id")))
+        {
             if let Some(argument) = self.argument_by_id.get(text(result, "argument_id")) {
                 verifying
                     .entry(text(argument, "conclusion_statement_id"))
@@ -3979,6 +4001,11 @@ mod tests {
         assert_eq!(report["closed_statements"]["S1"], "proved");
         assert_eq!(report["closed_statements"]["S2"], "proved");
         assert!(report["closed_statements"].get("W").is_none());
+        // #1822 review: the set-aside registration is no verifying result for
+        // the display status either; W stays an open premise, while S2, closed
+        // through the active registration R1, shows as proved.
+        assert_eq!(report["statement_statuses"]["W"], "open");
+        assert_eq!(report["statement_statuses"]["S2"], "proved");
     }
 
     #[test]
@@ -4001,6 +4028,8 @@ mod tests {
         assert_eq!(report["closed_statements"]["S2"], "proved");
         assert!(report["closed_statements"].get("W1").is_none());
         assert!(report["closed_statements"].get("W2").is_none());
+        assert_eq!(report["statement_statuses"]["W1"], "open");
+        assert_eq!(report["statement_statuses"]["W2"], "open");
     }
 
     #[test]
