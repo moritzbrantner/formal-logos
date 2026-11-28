@@ -134,45 +134,70 @@ bearer at its own grade.
 The conjunct-9 witness is the general syllogism witness of
 `docs/corpus-model.md`: the middle term "at least as immaterial as some
 intellectual being" becomes "altogether immaterial or intellectual" (given that
-something has intellect). It
-realises DEF `f68341ad`'s example (an angel, altogether immaterial under DEF
-`dace8e73`, is above a human), but it has no comparability below the top. q.14
-a.1 co. (pinned passage `ffd6f30f`, read for this decision) grounds the grade in
-the contraction of form by matter ("coarctatio autem formae est per materiam"),
-not in cognition, and ranks plants, sense and intellect below God's highest
-immateriality. So the witness is not a model of the order's recorded meaning,
-and by the syllogism clause the result is not marked. Batch
+something has intellect). It realises DEF `f68341ad`'s example (an angel,
+altogether immaterial under DEF `dace8e73`, is above a human), but it has no
+comparability below the top. q.14 a.1 co. (pinned passage `ffd6f30f`, read for
+this decision) compares intellect with sense by separation from matter
+("magis separatus est a materia") and ranks plants, sense and intellect below
+God's highest immateriality. It makes immateriality the reason of cognition
+("immaterialitas ... est ratio quod sit cognoscitiva") and grounds it in the
+contraction of form by matter ("coarctatio autem formae est per materiam"). The
+text characterizes sense's rank by its reception of species without matter
+(DISAMB-Q14-RECEPTION-SENSES), so reading the lower ranks as a grade of
+separation from matter apart from cognitive modes is the analyst's. The top
+placement is fixed independently in any case (DEF `dace8e73`: neither composite
+nor component). So the witness is not a model of the order's recorded meaning,
+and by the syllogism clause the result is not marked. An independent semantic
+challenge accepted this classification. Batch
 `specs/immaterial-grade-order.toml` (module
-`TruthCore.Causality.ImmaterialityGradeOrder`) records this:
+`TruthCore.Causality.ImmaterialityGradeOrder`) records it:
 
 - OPEN premise `32e59091` (`GradeBelowTop`): some bearer that is not
-  altogether immaterial is at least as immaterial as a distinct bearer. It is
-  the weakest order law that excludes every order of the witness's shape
-  (degenerate below the top; controls `29f4b4a6`, conjuncts 1 and 2). Claim `5bfe3093` supports it, with the gap that the text ranks
-  kinds and powers, not bearers.
+  altogether immaterial is at least as immaterial as a distinct bearer. It is a
+  non-degeneracy condition on the order, not an order law, and the weakest
+  condition that excludes every order of the witness's shape (degenerate below
+  the top; controls `29f4b4a6`, conjuncts 1 and 2). Claim `5bfe3093` supports
+  it, with the gap that the text ranks kinds and powers, not bearers. DEF
+  `f68341ad` now separates the meaning (a non-degenerate order type) from this
+  open existence claim.
 - Result `69bcc7b9`: over every order with a grade below the top, some
   intellect assignment satisfies `180f5ad2` and `5854ef2b` while `0bdb0436`
   fails. Under the recorded meaning the bundle of `5ae23956` is strictly
   stronger than its conclusion.
 - Controls `29f4b4a6`, conjunct 1: over a fixed order, the source reading
-  entails grade closure for every intellect assignment exactly when the order
-  is degenerate below the top (every comparability reflexive or from an
-  altogether immaterial bearer). The restatement lives exactly at the
-  witness's shape.
+  entails grade closure for every intellect assignment with something
+  intellectual exactly when the order is degenerate below the top (every
+  comparability reflexive or from an altogether immaterial bearer). The
+  restatement lives exactly at the witness's shape.
 - Conjunct 3 limits what the order laws do. With the order existentially
-  closed, a reflexive, transitive order with a grade below the top still
-  satisfies the bundle exactly when the source reading holds, whenever some
-  intellectual bearer is not altogether immaterial: the order ranked by
-  intellect. DEF `f68341ad` excludes that order from the grade's meaning (the
-  grade is not cognitive capacity). So the classification rests on the
-  recorded meaning, not on the order laws alone. Conjunct 4 is a nonvacuity
-  model: a total preorder of four rungs (plant, animal, human, God) satisfies
-  the law and the whole case bundle.
+  closed, a reflexive, transitive order with a strict top grade (nothing below
+  the top is at least as immaterial as an altogether immaterial bearer) and a
+  grade below the top still satisfies the bundle exactly when the source
+  reading holds, whenever some intellectual bearer that is not altogether
+  immaterial has a distinct companion that is not either: the order ranked by
+  intellect below the top. DEF `f68341ad` excludes that order from the grade's
+  meaning (the grade is not cognitive capacity). This is the syllogism clause's
+  own premise (an existentially closed middle term can always be built from the
+  extremes), so the classification rests on the recorded meaning, not on order
+  laws. Conjunct 4 is a nonvacuity model: a total preorder of four rungs
+  (plant, animal, human, God) satisfies the condition and the whole case
+  bundle.
+- The grade routes `26ba0e17`, `7ff14c6d` and `d3d6c8be` depend on the same
+  judgment: under a top-only order, with the frame's profiles free
+  (conjunct 8), each bundle is equivalent to the negation of `0bdb0436` given
+  `44000fce` and `5854ef2b`. Their strictness also rests on `32e59091`'s
+  meaning, and their descriptions say so.
 
 What the decision does not settle: the proof of `5ae23956` uses grade closure
-only at the top grade. Its content below the top is idle in the proof. It is
-where the premise's warrant would come from: q.14 a.1 argues from the ranks
-below the top to God's highest cognition. Whether that extrapolation to the
+only at the top grade. Below the top, its instances in the case's own
+distribution (only humans and the altogether immaterial have intellect) are
+human-to-human or vacuous; in the four-rung model they are only reflexive. So
+they are not where the premise's warrant lies. q.14 a.1's warrant is the
+explanatory claim that immateriality is the reason a thing is cognitive,
+illustrated by the cognition-immateriality pattern (plants, sense, intellect).
+`0bdb0436` is the intellect-threshold form of that pattern. The passage then
+extrapolates to the top ("Unde, cum Deus sit in summo immaterialitatis, sequitur
+quod ipse sit in summo cognitionis"). Whether that extrapolation to the
 altogether immaterial is warranted is the open dispute about `0bdb0436`. The
 exclusion routes deny the same extrapolation from the other side: each
 generalizes a necessary condition from ordinary understanders. Neither side

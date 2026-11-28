@@ -66,35 +66,45 @@ theorem topOnlyOrderNotGradeBelowTop (ComposedOfMatterAndForm : B → Prop)
   · exact hx hxy
   · exact hne hxy
 
-/-- With the order existentially closed, order laws and a grade below the top do
-not separate the bundle from the source reading: the order ranked by intellect
-is a witness. -/
+/-- With the order existentially closed, order laws, a strict top grade and a
+grade below the top do not separate the bundle from the source reading: the
+order ranked by intellect is a witness. -/
 theorem orderLawsKeepRepresentation (HasIntellect ComposedOfMatterAndForm : B → Prop)
     (ComponentOf : B → B → Prop)
     (hPair : ∃ x y, HasIntellect x ∧
-      ¬ AltogetherImmaterial ComposedOfMatterAndForm ComponentOf x ∧ x ≠ y) :
+      ¬ AltogetherImmaterial ComposedOfMatterAndForm ComponentOf x ∧
+      ¬ AltogetherImmaterial ComposedOfMatterAndForm ComponentOf y ∧ x ≠ y) :
     (∃ AtLeastAsImmaterial : B → B → Prop,
         (∀ x, AtLeastAsImmaterial x x) ∧
         (∀ x y z, AtLeastAsImmaterial x y → AtLeastAsImmaterial y z → AtLeastAsImmaterial x z) ∧
+        TopStrict ComposedOfMatterAndForm ComponentOf AtLeastAsImmaterial ∧
         GradeBelowTop ComposedOfMatterAndForm ComponentOf AtLeastAsImmaterial ∧
         IntellectFollowsGradeOfImmateriality HasIntellect AtLeastAsImmaterial ∧
         AltogetherImmaterialIsMaximallyImmaterial ComposedOfMatterAndForm ComponentOf
           AtLeastAsImmaterial) ↔
       ImmaterialIsIntellectualReading ComposedOfMatterAndForm HasIntellect ComponentOf := by
-  obtain ⟨a, b, ha, haTop, hab⟩ := hPair
+  obtain ⟨a, b, ha, haTop, hbTop, hab⟩ := hPair
   constructor
-  · rintro ⟨AL, -, -, -, hFollows, hMax⟩
+  · rintro ⟨AL, -, -, -, -, hFollows, hMax⟩
     exact TruthCore.Results.Causality.Round4Revisited.immaterialIntellectualFromGrades
       ComposedOfMatterAndForm HasIntellect ComponentOf AL
       hFollows ⟨a, ha⟩ hMax
   · intro hRead
     refine ⟨IntellectRankOrder ComposedOfMatterAndForm HasIntellect ComponentOf,
-      fun x => Or.inr (Or.inl rfl), ?_, ⟨a, b, haTop, hab, Or.inr (Or.inr ha)⟩, ?_, ?_⟩
-    · rintro x y z (hx | rfl | hx) hyz
+      fun x => Or.inr (Or.inl rfl), ?_, ?_, ⟨a, b, haTop, hab, Or.inr (Or.inr ⟨ha, hbTop⟩)⟩,
+      ?_, ?_⟩
+    · rintro x y z (hx | rfl | ⟨hx, hy⟩) hyz
       · exact Or.inl hx
       · exact hyz
-      · exact Or.inr (Or.inr hx)
-    · rintro x y hy (hx | rfl | hx)
+      · rcases hyz with hyTop | rfl | ⟨-, hz⟩
+        · exact absurd hyTop hy
+        · exact Or.inr (Or.inr ⟨hx, hy⟩)
+        · exact Or.inr (Or.inr ⟨hx, hz⟩)
+    · rintro x y hy (hx | rfl | ⟨-, hny⟩)
+      · exact hx
+      · exact hy
+      · exact absurd hy hny
+    · rintro x y hy (hx | rfl | ⟨hx, -⟩)
       · exact hRead x hx.1 hx.2
       · exact hy
       · exact hx
