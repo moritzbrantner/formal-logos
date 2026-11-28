@@ -1,16 +1,14 @@
 {
   "id": "a1de3d6a-aed9-5b38-a4b1-4f41101c7d96",
-  "label": "Exact negation of the original two-clause OwnerCommitmentAt at the SAME selected world, CONCRETE_6…",
+  "label": "Exact negation of the original two-clause OwnerCommitmentAt at the SAME selected world, concrete…",
   "legacy_id": "STMT-SELECTED-CAUSAL-CONCRETENESS-COMMITMENT-FAILS",
   "paraphrase": "Exact negation of the original two-clause OwnerCommitmentAt at the SAME selected world, concrete and capacity/causation predicates. Neither other-world counterexamples nor mere explanatory relevance automatically imply this.",
   "lean_declaration": "TruthCore.Causality.CausalConcreteRivalBoundary.OwnerFails",
   "definition_ids": [
     "c789e1fb-e4fc-5d7c-b594-58b3761067ab",
-    "008cb21a-256c-5a90-822c-acd4591d699a",
     "d662ee50-cdd3-517b-bd8a-024dca5929d0"
   ],
   "disambiguation_ids": [
-    "623ddbf6-9683-5361-bae4-e348a00ec680",
     "32416dd1-c3ce-5180-bf06-1cabab088be7"
   ]
 }

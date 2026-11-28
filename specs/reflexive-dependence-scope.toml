@@ -54,18 +54,17 @@ definitions = ["DEF-DEPENDS-FOR-BEING", "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8"]
 disambiguations = ["23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
 
 [[statement]]
-id = "Every actual CONCRETE_6 individual grounds itself at the selected world"
+id = "Every actual concrete individual grounds itself at the selected world"
 lean = "EveryActualConcretumGroundsItself"
 paraphrase = "Every actual concrete individual (concrete and existing at w) grounds itself under the selected relation at w. Recorded as the conditional consequence of reflexive dependence for being with the unrestricted dependence-to-grounding bridge; it contradicts the irreflexivity of actual grounding whenever some actual concretum exists."
-definitions = ["a1b2e330-388f-4120-bc5c-969642317792", "008cb21a-256c-5a90-822c-acd4591d699a"]
-disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+definitions = ["a1b2e330-388f-4120-bc5c-969642317792"]
 
 [[statement]]
-id = "If an actual CONCRETE_6 individual depends for its being on a different one, that one grounds it"
+id = "If an actual concrete individual depends for its being on a different one, that one grounds it"
 lean = "ActualDistinctDependenceIsGrounding"
 paraphrase = "OPEN analyst bridge, the distinct-relata restriction of STMT-ACTUAL-DEPENDENCE-IS-GROUNDING: if an actual concretum x depends for its being on an actual concretum c distinct from x, then c grounds x under the selected relation at w. It is silent on D(x,x), so a reflexive reading of DependsForBeing does not turn it into self-grounding. One direction only."
-definitions = ["DEF-DEPENDS-FOR-BEING", "a1b2e330-388f-4120-bc5c-969642317792", "008cb21a-256c-5a90-822c-acd4591d699a"]
-disambiguations = ["23dd6f32-b456-4963-adb3-7befbf0dc4fb", "623ddbf6-9683-5361-bae4-e348a00ec680"]
+definitions = ["DEF-DEPENDS-FOR-BEING", "a1b2e330-388f-4120-bc5c-969642317792"]
+disambiguations = ["23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
 
 # ---------------------------------------------------------------- arguments
 
@@ -110,19 +109,28 @@ id = "Every actual CONCRETE_6 individual grounds itself, from reflexive dependen
 theorem = "reflexiveDependenceForcesSelfGrounding"
 strong_version_needed = { "2e248016-f8bf-5d8a-931e-7f9ebbb13e42" = "The proof applies the premise reflexively at (a, a) to show that reflexive dependence forces self-grounding. The weak version ActualDistinctDependenceIsGrounding (a8298fbd) covers only distinct c ≠ x and says nothing about self-dependence." }
 definitions = ["DEF-DEPENDS-FOR-BEING", "a1b2e330-388f-4120-bc5c-969642317792", "008cb21a-256c-5a90-822c-acd4591d699a"]
-comparator_theorems = ["actualGroundingAsymmetricViaDistinct"]
 premises = ["Everything depends for its being on itself", "STMT-ACTUAL-DEPENDENCE-IS-GROUNDING"]
-conclusion = "Every actual CONCRETE_6 individual grounds itself at the selected world"
+conclusion = "Every actual concrete individual grounds itself at the selected world"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Instantiate the unrestricted bridge at x = c with self-dependence"
 meaning = "On the reflexive reading, STMT-ACTUAL-DEPENDENCE-IS-GROUNDING, which has no distinctness condition, makes every actual concretum ground itself; with irreflexive actual grounding (or, through STMT-ACTUAL-GROUNDING-IS-SIMPLE-PRIORITY, with irreflexive simple priority) this is inconsistent as soon as one actual concretum exists (elementary; that last step is not separately certified). So the #1590 route DependsForBeing to grounds to PriorSimply needs either the strict reading of D or the distinct-relata restriction of its first bridge."
+
+[[argument]]
+id = "Grounding asymmetry from distinct nonmutual dependence and irreflexive grounding"
+theorem = "actualGroundingAsymmetricViaDistinct"
+premises = ["STMT-ACTUAL-GROUNDING-IS-DEPENDENCE", "STMT-DISTINCT-BEINGS-NOT-MUTUALLY-DEPENDENT", "No actual concretum grounds itself under the selected grounding at w"]
+conclusion = "STMT-ACTUAL-GROUNDING-ASYMMETRIC"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Split on whether the two actual concreta are identical: the self case contradicts irreflexive grounding; the distinct case maps both grounding edges to dependence for being and contradicts distinct nonmutuality"
+meaning = "Non-transcription conditional derivation on one profile m, one world w and one dependence relation D (sense DEPENDENCE_FOR_BEING_VERSUS_STRICT_GROUND_1). If actual concrete grounding at w is always matched by dependence for being of the grounded on the ground (STMT-ACTUAL-GROUNDING-IS-DEPENDENCE), distinct beings never depend for their being on each other (STMT-DISTINCT-BEINGS-NOT-MUTUALLY-DEPENDENT, neutral on the diagonal) and no actual concretum grounds itself at w (2047d14b), then actual concreta cannot ground each other at w. Unlike the via-dependence route it does not use STMT-DEPENDENCE-FOR-BEING-ASYMMETRIC, which presupposes the strict reading of D, so it is available also when D is read as a reflexive existence-requirement (#1593). The self case is carried by the separate irreflexivity premise about grounding, not by D. Re-presentation check (#2190): with D existentially closed the bundle is equivalent to the conclusion (witness: the converse of actual concrete grounding), but D is the substantive middle term DEF-DEPENDS-FOR-BEING (counterfactual dependence of an effect on its agent cause), which that witness does not realise, so the result is not marked restates_conclusion. Its warrant runs through the two OPEN dependence premises. All three premises remain open; nothing is established."
+description = "Conditional support option for STMT-ACTUAL-GROUNDING-ASYMMETRIC from the grounding-to-dependence bridge, distinct nonmutuality of dependence for being and irreflexive actual grounding (#1593, #1612, #1524). It was Comparator-checked earlier under the d86e618b configuration and is now registered on its own."
 
 [[argument]]
 id = "Distinct-relata dependence-to-grounding bridge, from the unrestricted bridge"
 theorem = "distinctDependenceGroundingFromUnrestricted"
 definitions = ["DEF-DEPENDS-FOR-BEING", "a1b2e330-388f-4120-bc5c-969642317792", "008cb21a-256c-5a90-822c-acd4591d699a"]
 premises = ["STMT-ACTUAL-DEPENDENCE-IS-GROUNDING"]
-conclusion = "If an actual CONCRETE_6 individual depends for its being on a different one, that one grounds it"
+conclusion = "If an actual concrete individual depends for its being on a different one, that one grounds it"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Drop the distinctness hypothesis"
 meaning = "Strength order: the unrestricted dependence-to-grounding bridge implies its distinct-relata restriction. The weak version is the one the #1590 grounding-priority route can use without committing D to irreflexivity."
@@ -144,7 +152,7 @@ subject_kind = "statement"
 subject_id = "STMT-ACTUAL-DEPENDENCE-IS-GROUNDING"
 predicate = "strengthens"
 object_kind = "statement"
-object_id = "If an actual CONCRETE_6 individual depends for its being on a different one, that one grounds it"
+object_id = "If an actual concrete individual depends for its being on a different one, that one grounds it"
 verification_result_id = "Distinct-relata dependence-to-grounding bridge, from the unrestricted bridge"
 note = "Same Profile, world and DependsForBeing; the weak version adds c ≠ x. Under reflexive DependsForBeing only the strong version yields self-grounding. Strictness is not separately certified."
 

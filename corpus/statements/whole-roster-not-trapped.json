@@ -1,6 +1,6 @@
 {
   "id": "5c898d24-d1f7-5087-b09e-3287a723e787",
-  "label": "The nonempty whole actual CONCRETE_AND_ABSTRACT_6 roster is not a borrowing trap",
+  "label": "The nonempty whole actual concrete roster is not a borrowing trap",
   "legacy_id": "STMT-WHOLE-ROSTER-NOT-TRAPPED",
   "lean_declaration": "TruthCore.Causality.WholeRosterFoundation.WholeRosterNotTrapped",
   "paraphrase": "If the entire actual concrete roster at w is nonempty, that entire roster is not a borrowing Trap under the recorded selected grounding graph, with intrinsic interpreted as graph sourcehood. Only Set.univ is tested: no condition on proper subsets, all-branch well-foundedness or finite chain lengths is imposed. This graph-source interpretation and its application to real existential explanation remain open, and are not automatically identified with the owner’s verbal explanatory commitment.",
@@ -10,12 +10,10 @@
     "f825624c-78af-5df8-ba76-c9ef691eb9af",
     "a8172538-204c-45f5-9ee0-9e9d7b437660",
     "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
-    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
-    "008cb21a-256c-5a90-822c-acd4591d699a"
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53"
   ],
   "disambiguation_ids": [
     "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
-    "9403807f-f7d4-5ce8-a8ba-ca53ed932959",
-    "623ddbf6-9683-5361-bae4-e348a00ec680"
+    "9403807f-f7d4-5ce8-a8ba-ca53ed932959"
   ]
 }

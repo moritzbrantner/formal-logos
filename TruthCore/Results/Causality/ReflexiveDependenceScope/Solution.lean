@@ -74,6 +74,30 @@ theorem actualGroundingAsymmetricViaDistinct {W B : Type} (m : Profile W B) (w :
     exact hIrrefl a ha hab
   · exact hDistinct b a (fun e => h e.symm) (hDep a b ha hb hab) (hDep b a hb ha hba)
 
+/-- Re-presentation probe for `actualGroundingAsymmetricViaDistinct` (#2190).
+With the dependence relation `D` existentially closed, the three premises hold
+exactly when actual grounding is asymmetric; the witness is the converse of
+actual concrete grounding. `D` is the substantive middle term
+`DEF-DEPENDS-FOR-BEING` (counterfactual dependence of an effect on its agent
+cause), which that witness does not realise, so the result is not marked as
+restating its conclusion. Not an advertised result. -/
+theorem viaDistinctRepresentationIff {W B : Type} (m : Profile W B) (w : W) :
+    (∃ D : B → B → Prop, ActualGroundingIsDependence m w D ∧
+      DistinctBeingsNotMutuallyDependent D ∧ ActualGroundingIrreflexive m w) ↔
+    ActualGroundingAsymmetric m w := by
+  constructor
+  · rintro ⟨D, hDep, hDist, hIrr⟩
+    exact actualGroundingAsymmetricViaDistinct m w D hDep hDist hIrr
+  · intro hAsym
+    refine ⟨fun x y => ActualConcrete m w x ∧ ActualConcrete m w y ∧ m.grounds w y x,
+      ?_, ?_, ?_⟩
+    · intro a b ha hb hab
+      exact ⟨hb, ha, hab⟩
+    · intro x y _ hxy hyx
+      exact hAsym y x hxy.2.1 hxy.1 hxy.2.2 hyx.2.2
+    · intro a ha h
+      exact hAsym a a ha ha h h
+
 /-- With reflexive dependence, the unrestricted dependence-to-grounding bridge
 makes every actual concretum ground itself. -/
 theorem reflexiveDependenceForcesSelfGrounding {W B : Type} (m : Profile W B) (w : W)

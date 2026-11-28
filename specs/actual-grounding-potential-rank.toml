@@ -7,7 +7,7 @@ definitions = ["DEF-ACTUAL-GROUNDING-FINITE-RANK", "DEF-ACTUAL-GROUNDING-WF", "D
 id = "Actual grounding potential lower bound"
 lean = "PotentialLowerBound"
 paraphrase = "OPEN analyst calibration: one fixed real L bounds S x below for ALL actual concreta at the selected world w. S is on candidate beings, not integer time."
-definitions = ["Potential lower bound on selected-world actual concreta", "DEF-ACTUAL-GROUNDING-WF", "DEF-CONCRETE-ESSE-IN-RE"]
+definitions = ["Potential lower bound on selected-world actual concreta", "DEF-ACTUAL-GROUNDING-WF"]
 
 [[statement]]
 id = "Actual grounding potential positive gap"
@@ -19,7 +19,7 @@ definitions = ["Uniform positive numerical gap"]
 id = "Actual grounding potential uniform edge gap"
 lean = "UniformGroundGap"
 paraphrase = "OPEN analyst correlation: for every actual concretum x at w and every actual concrete ground y of x at the SAME world, S y + epsilon <= S x. Both endpoint guards are retained. The same supplied S and epsilon occur on every edge. This does not define grounding or establish a physical calibration."
-definitions = ["Uniform potential increase toward actual grounding effects", "DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY", "DEF-ACTUAL-GROUNDING-WF", "DEF-CONCRETE-ESSE-IN-RE"]
+definitions = ["Uniform potential increase toward actual grounding effects", "DEF-ACTUAL-GROUNDING-WF", "a1b2e330-388f-4120-bc5c-969642317792"]
 
 [[statement]]
 id = "Actual grounding lacks a finite Nat rank"

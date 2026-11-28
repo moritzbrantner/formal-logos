@@ -5,10 +5,6 @@
   "lean_declaration": "TruthCore.Causality.ReflexiveDependenceScope.ActualGroundingIrreflexive",
   "definition_ids": [
     "a1b2e330-388f-4120-bc5c-969642317792",
-    "008cb21a-256c-5a90-822c-acd4591d699a",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109"
-  ],
-  "disambiguation_ids": [
-    "623ddbf6-9683-5361-bae4-e348a00ec680"
   ]
 }

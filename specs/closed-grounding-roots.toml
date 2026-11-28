@@ -14,32 +14,28 @@ results = "TruthCore.Results.Causality.ClosedGroundingRoots"
 # ---------------------------------------------------------------- statements
 
 [[statement]]
-id = "Every ground-closed collection of actual CONCRETE_6 with no actual root is empty"
+id = "Every ground-closed collection of actual concrete with no actual root is empty"
 lean = "ClosedGroundingCollectionsRooted"
 paraphrase = "Open premise, analyst formulation, unattributed: at the selected world w, no collection of actual concreta that contains every actual concrete ground of each of its members is both nonempty and without an actual root. In Lean: for every predicate S on candidates, if every member of S is an actual concretum at w, every actual concrete ground at w of a member of S is in S, and no member of S is an actual root (an actual concretum with no actual concrete ground at w), then nothing is in S. The weak version of STMT-ACTUAL-GROUNDING-WF: it allows endless descending chains and cycles of grounds as long as a root grounds into them, and no asymmetry or uniform path-length bound is imposed. Under explicit excluded middle, CCR is equivalent to finite concrete-root access for every actual concretum."
-definitions = ["Closed-collection rootedness of actual grounding", "008cb21a-256c-5a90-822c-acd4591d699a"]
-disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+definitions = ["Closed-collection rootedness of actual grounding"]
 
 [[statement]]
 id = "Actual esse is received per se with uniform loss and a common bound"
 lean = "AttenuatedEsseReception"
 paraphrase = "Open bridge, analyst formulation, unattributed: the actual concreta at w are countable and carry real quantities such that every actual concretum has a positive amount of esse at most a common bound M; its esse is at most its own esse plus the weighted esse of the things it receives from, with nonnegative summable weights whose total for each receiver is at most a fixed q < 1; it receives with positive weight only from its actual concrete grounds; and only an actual concretum with no actual concrete ground has positive own esse. The quantities carry no real-world calibration."
-definitions = ["Attenuated per se reception of esse", "008cb21a-256c-5a90-822c-acd4591d699a", "DEF-ESSE"]
-disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+definitions = ["Attenuated per se reception of esse", "DEF-ESSE"]
 
 [[statement]]
-id = "No supply-closed collection of actual CONCRETE_6 is wholly borrowed"
+id = "No supply-closed collection of actual concrete is wholly borrowed"
 lean = "NoWhollyBorrowedCollection"
 paraphrase = "Open premise, analyst formulation, unattributed: at the selected world w, every collection of actual concreta that contains every candidate existing at w that grounds a member at w (concrete or not), and each of whose members is grounded by some candidate existing at w, is empty. The collection form of the borrowed-reality principle over all modelled actual suppliers of the selected direct relation; suppliers outside that relation are not modelled."
-definitions = ["No wholly borrowed collection of actual concreta", "008cb21a-256c-5a90-822c-acd4591d699a"]
-disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+definitions = ["No wholly borrowed collection of actual concreta"]
 
 [[statement]]
-id = "Every actual supplier of an actual CONCRETE_6 thing is CONCRETE_6"
+id = "Every actual supplier of an actual concrete thing is concrete"
 lean = "ActualSuppliersOfConcretaConcrete"
 paraphrase = "Open bridge, analyst formulation, unattributed: at the selected world w, every candidate existing at w that stands in the selected relation at w to an actual concretum is concrete. Grounds or explanations outside the selected relation are not constrained."
-definitions = ["Actual suppliers of actual concreta are concrete", "008cb21a-256c-5a90-822c-acd4591d699a"]
-disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+definitions = ["Actual suppliers of actual concreta are concrete"]
 
 [[statement]]
 id = "Closed-collection controls: limit grounder, pure regress, rooted cycle, attenuation witness"
@@ -59,7 +55,7 @@ sense_bridges = [
   { term = "NONNECESSARY_VERSUS_CONTINGENT_ROOT", from = "cf6a8bb9-2a70-4e90-86bd-06f69106da2f", to = "9f9108e2-3cc3-45dd-be1d-d8fdaaced708", statement_id = "STMT-ACTUAL-GROUNDING-WF" },
 ]
 premises = ["STMT-ACTUAL-GROUNDING-WF"]
-conclusion = "Every ground-closed collection of actual CONCRETE_6 with no actual root is empty"
+conclusion = "Every ground-closed collection of actual concrete with no actual root is empty"
 axioms = []
 rule = "Well-founded induction on the actual concreta: a member of a rootless ground-closed collection would have all its grounds outside the collection by the induction hypothesis, hence be a root"
 meaning = "Well-founded actual grounding implies the closed-collection condition, with no excluded middle. Registered as a strength order; the limit-grounder control makes it strict."
@@ -73,7 +69,7 @@ sense_bridges = [
   { term = "NONNECESSARY_VERSUS_CONTINGENT_ROOT", from = "cf6a8bb9-2a70-4e90-86bd-06f69106da2f", to = "9f9108e2-3cc3-45dd-be1d-d8fdaaced708", statement_id = "STMT-EXCLUDED-MIDDLE" },
   { term = "NECESSARY", from = "8c881fa6-2b9f-44be-a32a-c8ef29c13643", to = "7af298fb-a2c4-4239-919b-7685f2e1f67a", statement_id = "STMT-NECESSARY-CONCRETE-AT", role = "conclusion" },
 ]
-premises = ["STMT-COGITO-INHABITED-CONCRETE-WORLD", "Every ground-closed collection of actual CONCRETE_6 with no actual root is empty", "STMT-EVERY-CONTINGENT-GROUNDED-AT", "STMT-EXCLUDED-MIDDLE"]
+premises = ["STMT-COGITO-INHABITED-CONCRETE-WORLD", "Every ground-closed collection of actual concrete with no actual root is empty", "STMT-EVERY-CONTINGENT-GROUNDED-AT", "STMT-EXCLUDED-MIDDLE"]
 conclusion = "STMT-NECESSARY-CONCRETE-AT"
 axioms = []
 rule = "If no actual root existed, all actual concreta would form a nonempty ground-closed collection without a root; an actual root is not contingent, since every actual contingent concretum is grounded, so with excluded middle it exists at every accessible world"
@@ -89,7 +85,7 @@ sense_bridges = [
   { term = "NECESSARY", from = "8c881fa6-2b9f-44be-a32a-c8ef29c13643", to = "7af298fb-a2c4-4239-919b-7685f2e1f67a", statement_id = "df42581f-5fff-4b5f-8b40-6e16d2b890f2" },
   { term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "2e064a7b-b29f-4f0b-8978-782674012d86", to = "57356a7a-ed0a-478f-abfc-2d47dd631135", statement_id = "df42581f-5fff-4b5f-8b40-6e16d2b890f2" },
 ]
-premises = ["STMT-COGITO-INHABITED-CONCRETE-WORLD", "Every ground-closed collection of actual CONCRETE_6 with no actual root is empty", "STMT-EVERY-CONTINGENT-GROUNDED-AT", "STMT-EXCLUDED-MIDDLE", "df42581f-5fff-4b5f-8b40-6e16d2b890f2"]
+premises = ["STMT-COGITO-INHABITED-CONCRETE-WORLD", "Every ground-closed collection of actual concrete with no actual root is empty", "STMT-EVERY-CONTINGENT-GROUNDED-AT", "STMT-EXCLUDED-MIDDLE", "df42581f-5fff-4b5f-8b40-6e16d2b890f2"]
 conclusion = "STMT-NECESSARY-CONCRETE-UNDERIVED-AT"
 axioms = []
 rule = "Composition: necessary actual root from the closed-collection condition, then coverage transfers its rootedness to every admitted world"
@@ -103,7 +99,7 @@ sense_bridges = [
   { term = "NECESSARY", from = "8c881fa6-2b9f-44be-a32a-c8ef29c13643", to = "7af298fb-a2c4-4239-919b-7685f2e1f67a", statement_id = "STMT-NECESSARY-CONCRETE-AT" },
   { term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "2e064a7b-b29f-4f0b-8978-782674012d86", to = "57356a7a-ed0a-478f-abfc-2d47dd631135", statement_id = "df42581f-5fff-4b5f-8b40-6e16d2b890f2" },
 ]
-premises = ["STMT-NECESSARY-CONCRETE-AT", "Every ground-closed collection of actual CONCRETE_6 with no actual root is empty", "STMT-NO-CONTINGENT-CONCRETE-SUPPORT", "df42581f-5fff-4b5f-8b40-6e16d2b890f2", "STMT-EXCLUDED-MIDDLE"]
+premises = ["STMT-NECESSARY-CONCRETE-AT", "Every ground-closed collection of actual concrete with no actual root is empty", "STMT-NO-CONTINGENT-CONCRETE-SUPPORT", "df42581f-5fff-4b5f-8b40-6e16d2b890f2", "STMT-EXCLUDED-MIDDLE"]
 conclusion = "STMT-NECESSARY-CONCRETE-UNDERIVED-AT"
 axioms = []
 rule = "Reductio with excluded middle: the actual necessary concreta form a nonempty collection, closed under actual grounds by J1; a root among them would be underived at every admitted world by coverage"
@@ -117,7 +113,7 @@ sense_bridges = [
   { term = "NECESSARY", from = "8c881fa6-2b9f-44be-a32a-c8ef29c13643", to = "7af298fb-a2c4-4239-919b-7685f2e1f67a", statement_id = "STMT-NECESSARY-CONCRETE-AT" },
   { term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "2e064a7b-b29f-4f0b-8978-782674012d86", to = "57356a7a-ed0a-478f-abfc-2d47dd631135", statement_id = "df42581f-5fff-4b5f-8b40-6e16d2b890f2" },
 ]
-premises = ["STMT-NECESSARY-CONCRETE-AT", "Every ground-closed collection of actual CONCRETE_6 with no actual root is empty", "84751fc2-0179-49ce-b96a-04d95781d8bc", "df42581f-5fff-4b5f-8b40-6e16d2b890f2", "STMT-EXCLUDED-MIDDLE"]
+premises = ["STMT-NECESSARY-CONCRETE-AT", "Every ground-closed collection of actual concrete with no actual root is empty", "84751fc2-0179-49ce-b96a-04d95781d8bc", "df42581f-5fff-4b5f-8b40-6e16d2b890f2", "STMT-EXCLUDED-MIDDLE"]
 conclusion = "STMT-NECESSARY-CONCRETE-UNDERIVED-AT"
 axioms = []
 rule = "As the J1 form; closure of the actual necessary concreta under actual grounds needs only the actual-world instance J1@w"
@@ -133,7 +129,7 @@ sense_bridges = [
   { term = "NECESSARY", from = "8c881fa6-2b9f-44be-a32a-c8ef29c13643", to = "7af298fb-a2c4-4239-919b-7685f2e1f67a", statement_id = "STMT-EVERY-CONTINGENT-GROUNDED-AT" },
   { term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "2e064a7b-b29f-4f0b-8978-782674012d86", to = "57356a7a-ed0a-478f-abfc-2d47dd631135", statement_id = "STMT-NO-CONTINGENT-CONCRETE-SUPPORT" },
 ]
-premises = ["STMT-COGITO-INHABITED-CONCRETE-WORLD", "Every ground-closed collection of actual CONCRETE_6 with no actual root is empty", "STMT-EVERY-CONTINGENT-GROUNDED-AT", "STMT-ACTUAL-MODAL-REFLEXIVITY", "STMT-NO-CONTINGENT-CONCRETE-SUPPORT", "STMT-CONCRETE-NECESSARY-UNION-WF", "STMT-EXCLUDED-MIDDLE"]
+premises = ["STMT-COGITO-INHABITED-CONCRETE-WORLD", "Every ground-closed collection of actual concrete with no actual root is empty", "STMT-EVERY-CONTINGENT-GROUNDED-AT", "STMT-ACTUAL-MODAL-REFLEXIVITY", "STMT-NO-CONTINGENT-CONCRETE-SUPPORT", "STMT-CONCRETE-NECESSARY-UNION-WF", "STMT-EXCLUDED-MIDDLE"]
 conclusion = "STMT-NECESSARY-CONCRETE-UNDERIVED-AT"
 axioms = []
 rule = "Composition: a necessary concretum from the closed-collection condition, then the existing modal union route (PositiveUnion.checks)"
@@ -143,7 +139,7 @@ meaning = "The checks route of the join with the closed-collection condition in 
 id = "Closed grounding collections rooted, from attenuated per se reception of esse"
 theorem = "closedRootedOfAttenuation"
 premises = ["Actual esse is received per se with uniform loss and a common bound"]
-conclusion = "Every ground-closed collection of actual CONCRETE_6 with no actual root is empty"
+conclusion = "Every ground-closed collection of actual concrete with no actual root is empty"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Composition with QuantitativeTransferPaths.finitePath: positive esse at a member gives a finite path of positive receptions to a thing with positive own esse; each reception is an actual grounding edge, so the path stays in the ground-closed collection and ends at an actual root"
 meaning = "A per se argument for the closed-collection condition that can fail: if being is received only along actual grounding, each reception passes on at most a fixed fraction q < 1, all amounts share a common bound, every actual concretum has positive being and only roots have being of their own, then every ground-closed collection is rooted. The network analogues binaryFixed and halfFixed show that the weighted-network theorem fails without uniform loss or without the bound; no Profile-level control is given. Uses Mathlib real analysis; conditional consequence only, with no calibration of the quantities."
@@ -151,8 +147,8 @@ meaning = "A per se argument for the closed-collection condition that can fail: 
 [[argument]]
 id = "Closed grounding collections rooted, from no wholly borrowed collection"
 theorem = "closedRootedOfBorrowed"
-premises = ["No supply-closed collection of actual CONCRETE_6 is wholly borrowed", "Every actual supplier of an actual CONCRETE_6 thing is CONCRETE_6"]
-conclusion = "Every ground-closed collection of actual CONCRETE_6 with no actual root is empty"
+premises = ["No supply-closed collection of actual concrete is wholly borrowed", "Every actual supplier of an actual concrete thing is concrete"]
+conclusion = "Every ground-closed collection of actual concrete with no actual root is empty"
 axioms = []
 rule = "A ground-closed rootless collection is, by the bridge, closed under every actual supplier, and each member has one; the borrowed-reality principle makes it empty"
 meaning = "Borrowed reality implies CCR under the sufficient supplier-concreteness bridge. Borrowed reality alone does not imply CCR, as abstractSupplier demonstrates. Blanket supplier concreteness is not necessary; the sibling batch supplies the localized root-access alternative. Constructive; conditional consequence only."
@@ -174,7 +170,7 @@ subject_kind = "statement"
 subject_id = "STMT-ACTUAL-GROUNDING-WF"
 predicate = "strengthens"
 object_kind = "statement"
-object_id = "Every ground-closed collection of actual CONCRETE_6 with no actual root is empty"
+object_id = "Every ground-closed collection of actual concrete with no actual root is empty"
 verification_result_id = "Closed grounding collections rooted, from WELL_FOUNDED_ACTUAL_GROUNDING_1"
 strictness_result_id = "Closed-collection controls, checked"
 note = "Same Profile, selected relation and world. The weak version constrains only ground-closed collections: an endless descending chain or a cycle directly grounded by a root is allowed. Strict: in Control.limitGrounder (a direct root grounder) the weak version holds and AGWF fails."
