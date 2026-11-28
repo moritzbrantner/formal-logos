@@ -1,0 +1,11 @@
+{
+  "id": "f1c65294-1771-4e71-b9a5-9380c08f70fd",
+  "label": "Aristotle, Physics VII.2, 244a4-244b1: Pulling and pushing leave nothing between (typed)",
+  "statement_id": "09fafafc-e90f-4dbc-9075-b7747ff0291a",
+  "source_id": "13799e73-292a-512c-a380-17b0dbf24740",
+  "locator": "VII.2, 244a4-244b1",
+  "interpretation": "244a4-6 says conditionally that if the pusher and the puller are together with the pushed and the pulled, nothing is between local mover and moved; 244a7-244b1 grounds the antecedent in the definitions of pushing and pulling: moving from oneself to another or from another to oneself is impossible without touching. Read as one case premise for each of the two kinds.",
+  "attribution": "The passage states that it is impossible to move something from oneself to another (pushing) or from another to oneself (pulling) without touching, so that nothing is between the local mover and the moved, which is the premise for pulling and pushing.",
+  "status": "formalized",
+  "interpretation_of": "50b1297f-1b03-55cd-b692-8d2793db56a9"
+}

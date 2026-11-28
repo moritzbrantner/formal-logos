@@ -1,0 +1,36 @@
+{
+  "id": "bb639d34-bb36-4ed3-88c7-e3ecfbd60215",
+  "label": "Greek audit #388 dispositions and three typed repairs (#1557)",
+  "statement_ids": [
+    "58bf0961-3933-58b6-96ad-b0a74b2c55a2",
+    "ff3640d5-04d3-44e4-9556-8d47a8ab1aa1",
+    "5876263a-79af-4a89-8850-f704a10c6ba1",
+    "dc557907-6c6e-5e41-9dda-92f6ffc3aa3a",
+    "b5943f43-4569-427d-8e80-d56e02203f7e",
+    "34bfabfb-ea8d-47e3-89e5-a749d80af598",
+    "62bb984f-1cea-5695-af72-d83c31d4210e",
+    "293d332a-ad31-5cc8-a25b-51452f12ef6e",
+    "21388041-a25f-562e-ba15-c6aa89a0f34c"
+  ],
+  "date": "2026-11-28",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Triage of every unresolved finding of the Greek audit #388 against main 8b9d86100, persisted with owners and evidence in docs/notes/greek-audit-388-dispositions.md. (1) Physics V.1, 225a34-225b3: the legacy opaque-atom transcription mixes change and motion and lacks 'every motion is a change'. New disambiguation KINESIS (KINESIS_1 Metabole, KINESIS_2 Kinesis, distinct Lean wrappers); typed argument with the sourced premise 'every KINESIS_2 motion is a KINESIS_1 change' (225a34, pinned witness read) as its sense bridge; omission control (without the bridge a motion from nonsubject to nonsubject satisfies the other premises) and re-presentation probe (premises equivalent to the conclusion when the change classifier is free; not an intended model, since generation and corruption are changes and not motions) are Comparator theorems of the result. Connection plan to STMT-EVERY-REDUCTION-TO-ACT-IS-PHYSICAL-MOTION. (2) Physics VII.2, 243a3-244b2: typed by cases over the VII.1 vocabulary, the four kinds of locomotion by another a disjunction with one case premise each; control separates the disjunctive and conjunctive readings and shows the carrying premise is needed. With the open bridge that nothing between is contact, VII.2's conclusion gives the VII.1 contact premise STMT-PRIMARY-LOCAL-MOVER-TOUCHES, a new conditional support option. Connection plans to STMT-NO-INFINITE-PER-SE-MOVER-SERIES. (3) Physics VII.5, 250a19-21: the possibility remodel over cases is specified (premises: sounding entails moving the air, case by case; some case in which some part does not move it; conclusion: not every part makes a sound in every case) but not added, because it serves no root route and an unplaced new result fails the placement gate; the legacy statements now state the gap. Also: an attacks relation records that 'nothing rests in the now' contradicts Zeno's arrow premise. No legacy Challenge edited; no premise established.",
+  "blocker": "Millet remodel: no root-route target; reopen when a root-route argument uses VII.5's power-threshold principle or the Zeno campaign (#338) types it. V.1: the connection needs a carrier map from change individuals to MotionModel (being, respect) pairs and an encoding of whether unqualified generation is a MOTION_1 reduction. VII.2: the connection needs a typed relation between a contact-joined chain of local moved movers and a per se ordered mover series, plus the open scope step. Remaining #388 rows are owned by #338, #1114/#1233 and #1214 as listed in the note.",
+  "evidence": [
+    "4c8eea18-eea4-461c-941d-0cc4db390028",
+    "0c921d1f-b8d7-4c38-bcea-1eb3d3611b2b",
+    "f7961238-b1ef-4bbe-84b7-ff162b307129",
+    "7935abd7-0863-4b3d-a303-bf23dd27749b",
+    "5805b6de-f00a-402e-afda-1175164e67c4"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5.5",
+      "effort": "high",
+      "date": "2026-11-28"
+    }
+  ]
+}

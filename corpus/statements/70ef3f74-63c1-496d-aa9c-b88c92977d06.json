@@ -1,0 +1,12 @@
+{
+  "id": "70ef3f74-63c1-496d-aa9c-b88c92977d06",
+  "label": "A primary local mover is in what it moves or moves it as another",
+  "paraphrase": "Aristotle, Physics VII.2, 243a11-12, typed: whatever primarily moves something in local motion (MovesPrimarily, MovesIn in a local respect) is in the moved, as the first mover is in a self-mover, or moves it as another.",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.LocomotionBySelfOrAnother",
+  "definition_ids": [
+    "315fb7d0-ddae-5a72-b089-e832cdf8fc66",
+    "b4c14a65-2a0c-5d35-a43d-bf3018f11401",
+    "5cef9ca7-1495-4a0e-8db8-eebcf62441ff",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ]
+}

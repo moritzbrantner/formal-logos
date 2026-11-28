@@ -1,0 +1,9 @@
+{
+  "id": "eb9df7ca-f89e-42eb-9df3-63f52161ba5f",
+  "label": "A mover that is in what it moves has nothing between it and the moved",
+  "paraphrase": "Aristotle, Physics VII.2, 243a13-15, typed: when the mover is in the moved, as in things that move themselves, nothing is between them.",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.InnerMoverHasNothingBetween",
+  "definition_ids": [
+    "53fefcc8-8e91-4ba3-baa2-aa211a85839a"
+  ]
+}

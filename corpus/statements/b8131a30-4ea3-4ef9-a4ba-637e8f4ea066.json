@@ -1,0 +1,9 @@
+{
+  "id": "b8131a30-4ea3-4ef9-a4ba-637e8f4ea066",
+  "label": "Twirling is a pulling or a pushing",
+  "paraphrase": "Weakest form of Aristotle, Physics VII.2, 244a2-4 (twirling is composed of pulling and pushing: the twirler pulls one part and pushes another): whatever twirls something pulls it or pushes it. Reading choice, not stated in the text: pulling or pushing a part of a thing counts as pulling or pushing the thing.",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.TwirlingIsPullingOrPushing",
+  "definition_ids": [
+    "5cef9ca7-1495-4a0e-8db8-eebcf62441ff"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "a92d6c1e-7c1d-4acb-bdaf-1993bc75e7fd",
+  "label": "Aristotle, Physics V.1, 225a20-225b1: Generation and corruption are not motions (typed)",
+  "statement_id": "af341661-2f02-477e-af97-a05bb297b5d8",
+  "source_id": "13799e73-292a-512c-a380-17b0dbf24740",
+  "locator": "V.1, 225a20-225b1",
+  "interpretation": "Typed reading of the not-motion half: the nonsubject-to-subject change (generation) is not a motion, since what is not cannot be moved (225a25-29), and the subject-to-nonsubject change (corruption) is not a motion either, since its contrary is generation, not motion or rest (225a32-34). That they are changes is not part of this statement.",
+  "attribution": "The passage states that generation is not a motion and that corruption is not a motion either (οὐδὲ δὴ ἡ φθορὰ κίνησις), which is the premise.",
+  "status": "formalized",
+  "disambiguation_ids": [
+    "159dd6f6-9ff6-4038-8783-1a39fde483de"
+  ],
+  "interpretation_of": "8f128230-ab0f-5190-9343-fa197e7b3633"
+}

@@ -1,0 +1,46 @@
+import TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact
+
+namespace TruthCore.Results.Aristotle.Physics.TypedLocalMoverContact
+
+open TruthCore.Greek.Aristotle.Physics.Typed (PrimaryLocalMoverTouchesReading)
+open TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact
+
+/-- *Physics* VII.2, 243a11-244b2, typed and by cases: a primary local mover is in the
+moved or moves it as another; as another it pulls, pushes, carries or twirls; each
+kind leaves nothing between (twirling through pulling or pushing). -/
+theorem noIntermediateBetweenPrimaryLocalMoverAndMoved {B R : Type}
+    (IsLocal : R → Prop) (MovesIn : B → B → R → Prop)
+    (MovesPrimarily MoverIn MovesAsAnother Pulls Pushes Carries Twirls NothingBetween :
+      B → B → Prop)
+    (hCases : LocomotionBySelfOrAnother IsLocal MovesIn MovesPrimarily MoverIn MovesAsAnother)
+    (hInner : InnerMoverHasNothingBetween MoverIn NothingBetween)
+    (hKinds : LocomotionByAnotherHasFourKinds MovesAsAnother Pulls Pushes Carries Twirls)
+    (hPullPush : PullingAndPushingLeaveNothingBetween Pulls Pushes NothingBetween)
+    (hTwirl : TwirlingIsPullingOrPushing Pulls Pushes Twirls)
+    (hCarry : CarryingLeavesNothingBetween Carries NothingBetween) :
+    NoIntermediateBetweenPrimaryLocalMoverAndMoved IsLocal MovesIn MovesPrimarily
+      NothingBetween := by
+  sorry
+
+/-- VII.1's contact premise from VII.2's conclusion and the open bridge that what has
+nothing between it and another touches it or is continuous with it. -/
+theorem primaryLocalMoverTouchesOfNoIntermediate {B R : Type}
+    (IsLocal : R → Prop) (MovesIn : B → B → R → Prop)
+    (MovesPrimarily NothingBetween Touches : B → B → Prop)
+    (hNoIntermediate : NoIntermediateBetweenPrimaryLocalMoverAndMoved IsLocal MovesIn
+      MovesPrimarily NothingBetween)
+    (hContact : NothingBetweenIsContact NothingBetween Touches) :
+    PrimaryLocalMoverTouchesReading IsLocal MovesIn MovesPrimarily Touches := by
+  sorry
+
+/-- The re-presentation probe holds for every carrier and relations. -/
+theorem reinterpretationProbe {B R : Type} (IsLocal : R → Prop) (MovesIn : B → B → R → Prop)
+    (MovesPrimarily NothingBetween : B → B → Prop) :
+    ReinterpretationProbe IsLocal MovesIn MovesPrimarily NothingBetween := by
+  sorry
+
+/-- The control certificate. -/
+theorem controlCertificate : Control.Certificate := by
+  sorry
+
+end TruthCore.Results.Aristotle.Physics.TypedLocalMoverContact

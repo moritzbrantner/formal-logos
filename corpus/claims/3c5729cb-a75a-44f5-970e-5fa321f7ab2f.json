@@ -1,0 +1,11 @@
+{
+  "id": "3c5729cb-a75a-44f5-970e-5fa321f7ab2f",
+  "label": "Aristotle, Physics VII.2, 244a4-244b2: Nothing is between local mover and moved (typed)",
+  "statement_id": "34bfabfb-ea8d-47e3-89e5-a749d80af598",
+  "source_id": "13799e73-292a-512c-a380-17b0dbf24740",
+  "locator": "VII.2, 244a4-244b2",
+  "interpretation": "Typed reading of the conclusion (τοῦ κατὰ τόπον κινουμένου καὶ κινοῦντος οὐδέν ἐστι μεταξύ), restricted to the primary mover as at 243a3-5.",
+  "attribution": "The passage states that nothing is between what is moved in place and its mover, which, read of the primary mover as at 243a3-5, is the premise.",
+  "status": "formalized",
+  "interpretation_of": "fc36b2ae-5bad-59ef-8769-90f02ad0fe4c"
+}

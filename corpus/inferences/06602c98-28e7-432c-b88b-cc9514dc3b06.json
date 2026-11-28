@@ -1,0 +1,13 @@
+{
+  "id": "06602c98-28e7-432c-b88b-cc9514dc3b06",
+  "label": "Primary local movers touch what they move, from VII.2's no-intermediate conclusion (inference)",
+  "input_statement_ids": [
+    "34bfabfb-ea8d-47e3-89e5-a749d80af598",
+    "27cea30b-425a-4762-a726-2ab53352b244"
+  ],
+  "output_statement_id": "62bb984f-1cea-5695-af72-d83c31d4210e",
+  "rule": "Composition of the VII.2 conclusion with the contact bridge",
+  "meaning": "VII.1 asserts the contact premise (242b24-26, 'as we see in all cases'); VII.2 argues for its analogue. From VII.2's typed conclusion (nothing between a primary local mover and the moved) and the open analyst bridge that what has nothing between it and another touches it or is continuous with it, the VII.1 contact premise STMT-PRIMARY-LOCAL-MOVER-TOUCHES follows. A conditional support option for that premise, which keeps its direct-assumption option; the bridge stays open. Conditional consequence only.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

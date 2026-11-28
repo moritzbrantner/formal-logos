@@ -1,0 +1,13 @@
+{
+  "id": "7935abd7-0863-4b3d-a303-bf23dd27749b",
+  "label": "Aristotle, Physics V.1, 225a34: Every motion in the strict sense is a change",
+  "statement_id": "5876263a-79af-4a89-8850-f704a10c6ba1",
+  "source_id": "13799e73-292a-512c-a380-17b0dbf24740",
+  "locator": "V.1, 225a34",
+  "interpretation": "The first premise of the elimination at 225a34-225b3 (ἐπεὶ δὲ πᾶσα κίνησις μεταβολή τις): every motion is some change. Read with κίνησις in the strict sense the conclusion restricts (KINESIS_2) and μεταβολή in the sense of the three kinds just listed (KINESIS_1). The legacy transcription of this argument omits the premise.",
+  "attribution": "The passage states that every motion is a change (πᾶσα κίνησις μεταβολή τις), which is the premise.",
+  "status": "formalized",
+  "disambiguation_ids": [
+    "159dd6f6-9ff6-4038-8783-1a39fde483de"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "5a45fe2d-9027-4d66-b6af-4648c9d10738",
+  "label": "Aristotle, Physics V.1, 225a7-12: Every change is of one of three kinds (typed)",
+  "statement_id": "31225f7f-474f-45cc-b4ae-3e97de2dba6b",
+  "source_id": "13799e73-292a-512c-a380-17b0dbf24740",
+  "locator": "V.1, 225a7-12",
+  "interpretation": "Typed reading of the three kinds: of the four termini combinations (225a3-7), nonsubject to nonsubject is no change (225a10-12), so every change is subject to subject, subject to nonsubject, or nonsubject to subject, with a subject the terminus indicated by an affirmation (225a6-7).",
+  "attribution": "The passage states that from what has been said there must be three changes, from subject to subject, from subject to nonsubject and from nonsubject to subject, which is the premise.",
+  "status": "formalized",
+  "disambiguation_ids": [
+    "159dd6f6-9ff6-4038-8783-1a39fde483de"
+  ],
+  "interpretation_of": "223708b3-58b3-5f2d-bdb6-a7b5e4fcfa31"
+}

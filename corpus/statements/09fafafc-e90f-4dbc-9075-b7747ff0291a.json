@@ -1,0 +1,10 @@
+{
+  "id": "09fafafc-e90f-4dbc-9075-b7747ff0291a",
+  "label": "Pulling and pushing each leave nothing between mover and moved",
+  "paraphrase": "Aristotle, Physics VII.2, 244a14-244b1, typed: whatever pulls something has nothing between it and what it pulls, and whatever pushes something has nothing between it and what it pushes, since moving from oneself to another or from another to oneself is impossible without touching.",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.PullingAndPushingLeaveNothingBetween",
+  "definition_ids": [
+    "5cef9ca7-1495-4a0e-8db8-eebcf62441ff",
+    "53fefcc8-8e91-4ba3-baa2-aa211a85839a"
+  ]
+}

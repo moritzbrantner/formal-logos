@@ -1,0 +1,9 @@
+{
+  "id": "b5943f43-4569-427d-8e80-d56e02203f7e",
+  "label": "Locomotion by another is a pulling, a pushing, a carrying or a twirling",
+  "paraphrase": "Aristotle, Physics VII.2, 243a15-18, typed: whatever moves something in place as another pulls, pushes, carries or twirls it: four kinds, so at least one of them, not all four at once. Typed sibling of STMT-EXTERNAL-LOCOMOTION-HAS-FOUR-MODES, whose Lean is the conjunction of four Prop atoms.",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.LocomotionByAnotherHasFourKinds",
+  "definition_ids": [
+    "5cef9ca7-1495-4a0e-8db8-eebcf62441ff"
+  ]
+}

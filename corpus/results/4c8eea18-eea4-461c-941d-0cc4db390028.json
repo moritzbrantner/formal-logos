@@ -1,0 +1,11 @@
+{
+  "id": "4c8eea18-eea4-461c-941d-0cc4db390028",
+  "label": "Every KINESIS_2 motion is from a subject to a subject, from the three kinds of change",
+  "argument_id": "53ee0bc3-0af8-4a99-b04b-4a18c7996a07",
+  "challenge_module": "TruthCore.Results.Aristotle.Physics.TypedChangeKinds.Challenge",
+  "solution_module": "TruthCore.Results.Aristotle.Physics.TypedChangeKinds.Solution",
+  "theorem": "TruthCore.Results.Aristotle.Physics.TypedChangeKinds.onlySubjectToSubjectIsMotion",
+  "comparator_config": "results/4c8eea18-eea4-461c-941d-0cc4db390028/comparator.json",
+  "status": "solution-present",
+  "description": "Physics V.1, 225a34-225b3, typed: a motion (KINESIS_2) is a change (KINESIS_1) by the sense bridge, so it is of one of the three kinds; the subject-to-nonsubject and nonsubject-to-subject kinds are not motions; so it is from a subject to a subject. Typed revision of the legacy transcription ARIST-PHYS-225A-225B-ONLY-SUBJECT-TO-SUBJECT-MOTION, which mixes the two senses and lacks the bridge. The Comparator config also checks the omission control (without the bridge, a 'motion' from nonsubject to nonsubject satisfies the other premises and falsifies the conclusion) and the re-presentation probe (with the change classifier free, the premises hold exactly when the conclusion does, by taking every change to be a motion; that is no intended model, since generation and corruption are changes and not motions, so the middle term is substantive and the result is not marked as restating its conclusion). Conditional consequence only; off the root, with a connection plan."
+}
