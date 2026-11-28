@@ -110,14 +110,25 @@ def OnlySubjectToSubjectIsMotion (kinesis FromSubject ToSubject : C → Prop) : 
 
 /-- Re-presentation probe (#2190), for given changes, motion classifier and termini:
 some choice of the change classifier makes the three premises hold exactly when the
-conclusion holds. The recovering choice is `metabole := kinesis`; whether that is an
-intended model is judged in the records (it is not: in V.1 generation and corruption
-are changes, 225a12-20, and are not motions). -/
+conclusion holds. One recovering choice is `metabole := kinesis`, which is no intended
+model (in V.1 generation and corruption are changes, 225a12-20). Another is V.1's own
+taxonomy, `metabole := kinesis ∨ subject-to-nonsubject ∨ nonsubject-to-subject`
+(`secondWitness` in the results module), which counts generation and corruption as
+changes and not motions. Within V.1's theory the change classifier is thus recoverable
+from the motion classifier and the termini, and the result is recorded as restating
+its conclusion (#2190). -/
 def ReinterpretationProbe (kinesis FromSubject ToSubject : C → Prop) : Prop :=
   (∃ metabole : C → Prop, EveryMotionIsAChange metabole kinesis ∧
       ChangesAreOfThreeKinds metabole FromSubject ToSubject ∧
       GenerationAndCorruptionAreNotMotions kinesis FromSubject ToSubject) ↔
     OnlySubjectToSubjectIsMotion kinesis FromSubject ToSubject
+
+/-- Vocabulary for the re-presentation analysis, not a reading: V.1's own taxonomy as a
+change classifier, `c` is a motion, or from subject to nonsubject, or from nonsubject
+to subject. -/
+def TaxonomyChange (kinesis FromSubject ToSubject : C → Prop) (c : C) : Prop :=
+  kinesis c ∨ SubjectToNonSubject FromSubject ToSubject c ∨
+    NonSubjectToSubject FromSubject ToSubject c
 
 namespace Control
 

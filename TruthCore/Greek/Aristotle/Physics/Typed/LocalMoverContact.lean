@@ -64,6 +64,13 @@ def PullingAndPushingLeaveNothingBetween (Pulls Pushes NothingBetween : B → B 
     Prop :=
   (∀ y x, Pulls y x → NothingBetween y x) ∧ (∀ y x, Pushes y x → NothingBetween y x)
 
+/-- Pulling and pushing are impossible without touching (*Physics* VII.2, 244a14-244b1:
+ἀδύνατον δὲ ἢ ἀφʼ αὑτοῦ πρὸς ἄλλο ἢ ἀπʼ ἄλλου πρὸς αὑτὸ κινεῖν μὴ ἁπτόμενον): whatever
+pulls or pushes something touches it. The source's own premise, from which it infers
+that nothing is between (`PullingAndPushingLeaveNothingBetween`). -/
+def PullingAndPushingRequireTouching (Pulls Pushes Touches : B → B → Prop) : Prop :=
+  (∀ y x, Pulls y x → Touches y x) ∧ (∀ y x, Pushes y x → Touches y x)
+
 /-- Twirling is a pulling or a pushing (weakest form of *Physics* VII.2, 244a2-4,
 where twirling is composed of pulling and pushing, the twirler pulling one part and
 pushing another). Reading choice: pulling or pushing a part of `x` counts as pulling
@@ -108,6 +115,23 @@ def ReinterpretationProbe (IsLocal : R → Prop) (MovesIn : B → B → R → Pr
       TwirlingIsPullingOrPushing Pulls Pushes Twirls ∧
       CarryingLeavesNothingBetween Carries NothingBetween) ↔
     NoIntermediateBetweenPrimaryLocalMoverAndMoved IsLocal MovesIn MovesPrimarily NothingBetween
+
+/-- Re-presentation probe (#2190) for the contact premise by cases: some choice of the
+seven case primitives makes the seven premises hold exactly when the VII.1 contact
+premise holds. The recovering choice puts every primary local mover "in" what it
+moves; whether that is an intended model is judged in the records. -/
+def ContactByCasesProbe (IsLocal : R → Prop) (MovesIn : B → B → R → Prop)
+    (MovesPrimarily Touches : B → B → Prop) : Prop :=
+  (∃ MoverIn MovesAsAnother Pulls Pushes Carries Twirls NothingBetween : B → B → Prop,
+      LocomotionBySelfOrAnother IsLocal MovesIn MovesPrimarily MoverIn MovesAsAnother ∧
+      InnerMoverHasNothingBetween MoverIn NothingBetween ∧
+      LocomotionByAnotherHasFourKinds MovesAsAnother Pulls Pushes Carries Twirls ∧
+      PullingAndPushingRequireTouching Pulls Pushes Touches ∧
+      TwirlingIsPullingOrPushing Pulls Pushes Twirls ∧
+      CarryingLeavesNothingBetween Carries NothingBetween ∧
+      NothingBetweenIsContact NothingBetween Touches) ↔
+    TruthCore.Greek.Aristotle.Physics.Typed.PrimaryLocalMoverTouchesReading IsLocal MovesIn
+      MovesPrimarily Touches
 
 namespace Control
 

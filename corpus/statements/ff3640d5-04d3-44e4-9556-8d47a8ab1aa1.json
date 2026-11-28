@@ -11,7 +11,7 @@
   ],
   "connection_plan": {
     "target_statement_id": "6737e56a-e491-52c4-bf8d-6efb851d9ca9",
-    "missing_bridge": "With Physics V.1, 225b5-9, and V.2 (every subject-to-subject motion is in quality, quantity or place, the respects DEF-PHYSICAL-RESPECT names), a carrier map from V.1 change individuals to MotionModel (being, respect) pairs that identifies KINESIS_2 motions with MOTION_2 physical motions; then test the scope bridge on generation: if an unqualified generation, a KINESIS_1 change that V.1 denies is a KINESIS_2 motion, is a MOTION_1 reduction from potency to act in a non-physical respect, the scope bridge fails on the broad reading.",
+    "missing_bridge": "With Physics V.1, 225b5-9, and V.2 (every subject-to-subject motion is in quality, quantity or place, the respects DEF-PHYSICAL-RESPECT names), a carrier map from V.1 change individuals to MotionModel (being, respect) pairs that maps KINESIS_2 motions into MOTION_2 physical motions (an inclusion, not an identity: a particular generation is in a quality respect without being a KINESIS_2 motion); then test the scope bridge on generation: if an unqualified generation, a KINESIS_1 change that V.1 denies is a KINESIS_2 motion, is a MOTION_1 reduction from potency to act in a non-physical respect, the scope bridge fails on the broad reading.",
     "blocker": "No carrier map between change individuals with termini and MotionModel's beings and respects is formalized, and whether unqualified generation is a MOTION_1 reduction (matter reduced to the act of a form) is not encoded."
   }
 }

@@ -4,6 +4,8 @@
   "theorem_names": [
     "TruthCore.Results.Aristotle.Physics.TypedChangeKinds.onlySubjectToSubjectIsMotion",
     "TruthCore.Results.Aristotle.Physics.TypedChangeKinds.reinterpretationProbe",
+    "TruthCore.Results.Aristotle.Physics.TypedChangeKinds.premisesIffConclusion",
+    "TruthCore.Results.Aristotle.Physics.TypedChangeKinds.secondWitness",
     "TruthCore.Results.Aristotle.Physics.TypedChangeKinds.controlCertificate"
   ],
   "permitted_axioms": [],

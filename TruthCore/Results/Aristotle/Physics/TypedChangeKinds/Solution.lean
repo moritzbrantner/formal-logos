@@ -44,6 +44,44 @@ theorem reinterpretationProbe {C : Type} (kinesis FromSubject ToSubject : C → 
       · exact hCorruption.2 hSS.2
       · exact hGeneration.1 hSS.1
 
+/-- The re-presentation lemma in explicit form (#2190): with the change classifier
+existentially closed, the three premises hold exactly when the conclusion holds. -/
+theorem premisesIffConclusion {C : Type} (kinesis FromSubject ToSubject : C → Prop) :
+    (∃ metabole : C → Prop, EveryMotionIsAChange metabole kinesis ∧
+        ChangesAreOfThreeKinds metabole FromSubject ToSubject ∧
+        GenerationAndCorruptionAreNotMotions kinesis FromSubject ToSubject) ↔
+      OnlySubjectToSubjectIsMotion kinesis FromSubject ToSubject :=
+  reinterpretationProbe kinesis FromSubject ToSubject
+
+/-- The second recovering witness (independent review of #1557): V.1's own taxonomy,
+change := motion, or corruption, or generation, satisfies the three premises whenever
+the conclusion holds, and counts generation and corruption as changes. -/
+theorem secondWitness {C : Type} (kinesis FromSubject ToSubject : C → Prop)
+    (hOnly : OnlySubjectToSubjectIsMotion kinesis FromSubject ToSubject) :
+    EveryMotionIsAChange (TaxonomyChange kinesis FromSubject ToSubject) kinesis ∧
+    ChangesAreOfThreeKinds (TaxonomyChange kinesis FromSubject ToSubject) FromSubject ToSubject ∧
+    GenerationAndCorruptionAreNotMotions kinesis FromSubject ToSubject ∧
+    (∀ c, (SubjectToNonSubject FromSubject ToSubject c ∨
+        NonSubjectToSubject FromSubject ToSubject c) →
+      Metabole (TaxonomyChange kinesis FromSubject ToSubject) c) := by
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · intro c hMotion
+    cases hMotion with
+    | intro h => exact Metabole.intro (Or.inl h)
+  · intro c hChange
+    cases hChange with
+    | intro h =>
+      rcases h with hMotion | hKind
+      · exact Or.inl (hOnly c (Kinesis.intro hMotion))
+      · exact Or.inr hKind
+  · intro c hKind hMotion
+    have hSS := hOnly c hMotion
+    rcases hKind with hCorruption | hGeneration
+    · exact hCorruption.2 hSS.2
+    · exact hGeneration.1 hSS.1
+  · intro c hKind
+    exact Metabole.intro (Or.inr hKind)
+
 /-- The omission control certificate. -/
 theorem controlCertificate : Control.Certificate := by
   refine ⟨?_, ?_, ?_, ?_⟩

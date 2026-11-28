@@ -11,7 +11,7 @@
   ],
   "connection_plan": {
     "target_statement_id": "226c38f6-7bf4-552a-9a85-733cfa41d0fa",
-    "missing_bridge": "With the open bridge that what has nothing between it and another touches it, this gives STMT-PRIMARY-LOCAL-MOVER-TOUCHES (the second argument of this batch), the contact premise of the typed VII.1 local regress; then a typed identification of each per se ordered series of movers in local motion (DEF-PER-SE-ORDERED-SERIES) with a contact-joined chain of VII.1 local moved movers, and the scope step from local motion to every reduction from potency to act.",
+    "missing_bridge": "The second argument of this batch derives the contact premise of the typed VII.1 local regress, STMT-PRIMARY-LOCAL-MOVER-TOUCHES, by the same cases (touching for pulling and pushing, the open contact bridge only for the inner-mover and carrying cases); then a typed identification of each per se ordered series of movers in local motion (DEF-PER-SE-ORDERED-SERIES) with a contact-joined chain of VII.1 local moved movers, and the scope step from local motion to every reduction from potency to act.",
     "blocker": "VII.1's reductio covers only local, bodily motion joined by contact; no typed relation between such a chain and a per se ordered mover series is formalized, and the scope step is the open STMT-EVERY-REDUCTION-TO-ACT-IS-PHYSICAL-MOTION."
   }
 }
