@@ -1,0 +1,34 @@
+{
+  "id": "9fd15f52-b249-4c86-873a-f9c8daac3047",
+  "label": "Classical permission rule on Rowe's signature: when drawn good is a blocking cost",
+  "date": "2026-11-28",
+  "statement_ids": [
+    "a1f3c56f-c682-4f26-9334-033288389a72",
+    "27aed536-cd5d-4857-86e5-f0b807f47f89",
+    "7635b00e-301b-4cc2-a8d8-439e89455a4f",
+    "5ec94acc-6a62-49ad-986e-8506916412da",
+    "0a95a3c3-5899-5350-9fef-6e88e79819e8",
+    "d099c83c-5e28-5625-b55f-bcba057589fb",
+    "42f642f4-189d-51da-91f0-7e19f0c0f87b"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Next test 2 of the trolley note. On Rowe's signature, with a typed sufferer link and a productive drawn-good relation whose goods are Rowe outcomes, the event-level classical rule (FOR_SAKE_1: some good drawn from every permitted intense suffering) gives Rowe's permission constraint when the drawn goods are dependent (prevention would lose them) and strictly outweighing, with both bridges stated only at permitted intense sufferings; with a balancing bridge it gives the refined constraint. Without either bridge it does not (controls 2, 3), and the constraint can hold through an equal-or-worse evil cost the rule does not touch (control 5). Probe (control 10, from the challenger's r1_bundle_iff): with the frame free the premises hold exactly when a greater-good-only constraint holds, but the witness reads production as 'is a greater-good cost', so under the intended-model test the derivation is not a restatement; its support is exactly as strong as the two bridges. The WHOLLY_GOOD_1 relocation stays a near-transcription because Better is anchored to nothing and its witness is an intended model. The two Rowe constraints now have status proved from open premises. FOR_SAKE_2 (justifying rule) is recorded with a strength order to FOR_SAKE_1 and alone gives Rowe's constraint. WHOLLY_GOOD_3 with the sufferer link gives neither the rule nor the constraint. Two positions are considered, not claimed exhaustive: the rule as the whole standard (denies a rescue requirement for divine permitting) and the rule with the bridges (carries universal event-level dependence and outweighing); Rowe's side must supply why the human rescue intuition applies to divine permitting. No burden is assessed. Revised after the independent semantic challenge (2 P1, 6 P2). Details in docs/notes/trolley-principles.md.",
+  "blocker": "Warrant for the dependence and outweighing bridges (evil-dependent goods) and for the event-level scope is not supplied; the source is not re-read. Whether the rescue requirement applies to divine permitting is open (#1456, #1735). The bearer bridge from the case GOD_4 to Rowe's WhollyGood is unbuilt.",
+  "evidence": [
+    "0615e86c-004b-4999-a3cf-f26682080a96",
+    "3ff80c89-cf16-451d-bdc0-e18b35c228fe",
+    "48d4fdd5-faad-4d1a-8066-b8ebbd186f66",
+    "509f44a2-2610-40d5-97dd-027319a26f32",
+    "e4654dca-f0b0-4705-8ade-091ad2181797"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5.5",
+      "effort": "high",
+      "date": "2026-11-28"
+    }
+  ]
+}

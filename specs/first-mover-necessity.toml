@@ -55,7 +55,7 @@ disambiguations = ["DISAMB-POTENCY", "DISAMB-POTENCY-IN-SUBJECT-VS-IN-ANOTHER", 
 id = "No actual concretum grounds itself under the selected grounding at w"
 lean = "TruthCore.Causality.ReflexiveDependenceScope.ActualGroundingIrreflexive"
 paraphrase = "OPEN analyst premise: under the selected grounding relation of the profile at w, no candidate that is concrete and exists at w grounds itself. Irreflexivity only: it says nothing about cycles of length two or more. Acyclicity including self-loops, and well-foundedness of grounding on actual concreta, each imply it. It must be read on the same strict sense of grounds as the closure premise STMT-EVERY-CONTINGENT-GROUNDED-AT, which permits self-grounding: under the reflexive existence-requirement reading of #1593 (ReflexiveDependenceScope) the closure holds trivially and irreflexivity fails."
-definitions = ["DEF-BRUTE-ROOT-RELATIVE-GROUNDING", "a1b2e330-388f-4120-bc5c-969642317792", "DEF-CONCRETE-ESSE-IN-RE", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["a1b2e330-388f-4120-bc5c-969642317792", "DEF-CONCRETE-ESSE-IN-RE", "DEF-KANT-ONTOLOGICAL-MODEL"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]

@@ -1,0 +1,14 @@
+{
+  "id": "072e5e9c-5791-4d39-bec7-ab27e76e05d0",
+  "label": "Rowe's refined constraint, from FOR_SAKE_1 with dependence and balancing (inference)",
+  "input_statement_ids": [
+    "a1f3c56f-c682-4f26-9334-033288389a72",
+    "7635b00e-301b-4cc2-a8d8-439e89455a4f",
+    "cd94816b-6d42-4982-a85c-82d2b58a6da7"
+  ],
+  "output_statement_id": "d099c83c-5e28-5625-b55f-bcba057589fb",
+  "rule": "Instantiation of the rule, then the two bridges at the drawn good",
+  "meaning": "As for the simplified constraint, with the weaker balancing bridge (OUTWEIGHS_2) and Rowe's refined constraint, which counts a balance-neutral good loss as a blocking cost. The same intended-model reason applies; the support is exactly as strong as the dependence and balancing bridges.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

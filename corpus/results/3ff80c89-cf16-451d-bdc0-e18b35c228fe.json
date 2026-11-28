@@ -1,0 +1,11 @@
+{
+  "id": "3ff80c89-cf16-451d-bdc0-e18b35c228fe",
+  "label": "Permission-rule controls",
+  "argument_id": "86548793-bd6b-4297-a0bf-b113e8a1ac37",
+  "challenge_module": "TruthCore.Results.Ethics.PermissionRule.Challenge",
+  "solution_module": "TruthCore.Results.Ethics.PermissionRule.Solution",
+  "theorem": "TruthCore.Results.Ethics.PermissionRule.controls",
+  "comparator_config": "results/3ff80c89-cf16-451d-bdc0-e18b35c228fe/comparator.json",
+  "status": "solution-present",
+  "description": "Finite fire models and general lemmas comparing the classical rule, the two bridges, the WHOLLY_GOOD_3 reading with the sufferer link, the recorded ad 1 readings and Rowe's two constraints; see the statement. Senses appear side by side, not mixed. Models of non-entailment and nonvacuity only."
+}

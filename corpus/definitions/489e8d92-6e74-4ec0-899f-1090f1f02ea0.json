@@ -1,0 +1,23 @@
+{
+  "id": "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
+  "label": "DRAWS_GOOD_1: a good is actually produced out of the event",
+  "term": "draws good from (productive)",
+  "definition": "ClassicalFrame.DrawsGood g e y r: g brings the good of respect r in y out of the event e, as the lion's life is preserved through the ass's death. An event-level analogue of the recorded ad 1 relation, which is per evil-bearing subject or collective. Actual production only: no dependence, comparison or beneficiary is implied.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.ClassicalFrame.DrawsGood",
+  "note": "Analyst formulation for the permission-rule test (owner direction 2026-11-28, trolley lane), attribution deferred. See docs/notes/trolley-principles.md, section on the classical permission rule.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "g actually brings y's good in respect r out of the event e.",
+    "examples": [
+      "The lion is fed through the fawn's death in a fire."
+    ],
+    "exclusions": [
+      "A good that would have come about anyway without being brought out of e.",
+      "Mere permission of e."
+    ],
+    "open_obligations": [
+      "Whether a drawn good is a Rowe cost of preventing e (DRAWS_GOOD_2) and whether it outweighs e (OUTWEIGHS_1) are separate open bridges."
+    ]
+  }
+}
