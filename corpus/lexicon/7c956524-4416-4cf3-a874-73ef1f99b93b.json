@@ -1,0 +1,11 @@
+{
+  "id": "7c956524-4416-4cf3-a874-73ef1f99b93b",
+  "label": "lock (ordinary)",
+  "lemma": "lock",
+  "class": "ordinary",
+  "forms": [
+    "locked",
+    "locks"
+  ],
+  "gloss": "A mechanism that prevents simultaneous use."
+}

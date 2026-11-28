@@ -1,0 +1,10 @@
+{
+  "id": "05763eee-318f-4fc6-9991-b3f9de07fb13",
+  "label": "threat (ordinary)",
+  "lemma": "threat",
+  "class": "ordinary",
+  "forms": [
+    "threats"
+  ],
+  "gloss": "Something that may cause harm, as the runaway trolley."
+}

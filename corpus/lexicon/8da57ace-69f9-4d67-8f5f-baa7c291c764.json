@@ -3,5 +3,10 @@
   "label": "withhold (ordinary)",
   "lemma": "withhold",
   "class": "ordinary",
+  "forms": [
+    "withheld",
+    "withholding",
+    "withholds"
+  ],
   "gloss": "To refrain from asserting or granting."
 }

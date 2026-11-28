@@ -1,0 +1,10 @@
+{
+  "id": "995d8988-68e8-46cd-b876-4a2b9ac04132",
+  "label": "automorphism (ordinary)",
+  "lemma": "automorphism",
+  "class": "ordinary",
+  "forms": [
+    "automorphisms"
+  ],
+  "gloss": "A structure-preserving map of a structure onto itself."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "a6ba1794-eadb-4929-887f-725bb220997f",
+  "label": "heartbeat (ordinary)",
+  "lemma": "heartbeat",
+  "class": "ordinary",
+  "forms": [
+    "heartbeats"
+  ],
+  "gloss": "A periodic signal that a running process is alive."
+}

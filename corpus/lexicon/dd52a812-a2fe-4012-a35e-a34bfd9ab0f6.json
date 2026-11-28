@@ -1,0 +1,10 @@
+{
+  "id": "dd52a812-a2fe-4012-a35e-a34bfd9ab0f6",
+  "label": "specification (ordinary)",
+  "lemma": "specification",
+  "class": "ordinary",
+  "forms": [
+    "specifications"
+  ],
+  "gloss": "A precise statement of what something is or must satisfy; also a batch spec file (specs/*.toml)."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "2fa2fb78-0733-4ad5-a27b-9f2b17999ca5",
+  "label": "checkpoint (ordinary)",
+  "lemma": "checkpoint",
+  "class": "ordinary",
+  "forms": [
+    "checkpoints"
+  ],
+  "gloss": "A saved, reviewable stage of work, such as a pushed commit or merged PR."
+}

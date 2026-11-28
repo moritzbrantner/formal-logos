@@ -1,0 +1,13 @@
+{
+  "id": "f1b99c4d-9a63-42d1-a14c-44a460f7e62f",
+  "label": "actualizer (technical)",
+  "lemma": "actualizer",
+  "class": "technical",
+  "forms": [
+    "actualizers"
+  ],
+  "definition_ids": [
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
+  ],
+  "note": "Agent noun of actualize; it lists the same sense (MOTION_1)."
+}

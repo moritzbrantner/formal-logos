@@ -1,0 +1,12 @@
+{
+  "id": "f85f48ef-4786-4fd1-922d-1897a4858bdb",
+  "label": "wait (ordinary)",
+  "lemma": "wait",
+  "class": "ordinary",
+  "forms": [
+    "waited",
+    "waiting",
+    "waits"
+  ],
+  "gloss": "To stay until something happens."
+}

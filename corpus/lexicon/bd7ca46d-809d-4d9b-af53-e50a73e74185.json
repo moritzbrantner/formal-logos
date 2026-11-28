@@ -1,0 +1,7 @@
+{
+  "id": "bd7ca46d-809d-4d9b-af53-e50a73e74185",
+  "label": "xor (ordinary)",
+  "lemma": "xor",
+  "class": "ordinary",
+  "gloss": "Exclusive or: true when exactly one of two inputs is true."
+}

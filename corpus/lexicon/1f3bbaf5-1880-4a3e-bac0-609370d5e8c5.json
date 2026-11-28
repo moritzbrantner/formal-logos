@@ -1,0 +1,10 @@
+{
+  "id": "1f3bbaf5-1880-4a3e-bac0-609370d5e8c5",
+  "label": "hook (ordinary)",
+  "lemma": "hook",
+  "class": "ordinary",
+  "forms": [
+    "hooks"
+  ],
+  "gloss": "A point at which code is attached to run."
+}

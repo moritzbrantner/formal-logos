@@ -3,5 +3,10 @@
   "label": "lose (ordinary)",
   "lemma": "lose",
   "class": "ordinary",
+  "forms": [
+    "loses",
+    "losing",
+    "lost"
+  ],
   "gloss": "To cease to have."
 }

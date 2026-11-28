@@ -1,0 +1,7 @@
+{
+  "id": "673f13f0-f0ed-4c84-9838-2dbee2063e07",
+  "label": "lane (ordinary)",
+  "lemma": "lane",
+  "class": "ordinary",
+  "gloss": "A parallel line of repository work that owns its own directories and records (AGENTS.md, \"Lanes and shared files\"); also one line of analysis in a curation pass."
+}

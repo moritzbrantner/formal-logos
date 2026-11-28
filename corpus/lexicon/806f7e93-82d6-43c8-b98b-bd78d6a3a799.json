@@ -1,0 +1,12 @@
+{
+  "id": "806f7e93-82d6-43c8-b98b-bd78d6a3a799",
+  "label": "discover (ordinary)",
+  "lemma": "discover",
+  "class": "ordinary",
+  "forms": [
+    "discovered",
+    "discovering",
+    "discovers"
+  ],
+  "gloss": "To find; in the repository, truth discover, the automated proof search (docs/discover.md)."
+}

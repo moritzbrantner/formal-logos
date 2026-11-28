@@ -1,0 +1,10 @@
+{
+  "id": "500a43eb-78f0-412e-8b92-60ad3491972e",
+  "label": "port (ordinary)",
+  "lemma": "port",
+  "class": "ordinary",
+  "forms": [
+    "ports"
+  ],
+  "gloss": "An entry or exit point in a model."
+}

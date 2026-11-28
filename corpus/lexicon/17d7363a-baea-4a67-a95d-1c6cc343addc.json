@@ -1,0 +1,10 @@
+{
+  "id": "17d7363a-baea-4a67-a95d-1c6cc343addc",
+  "label": "sequent (ordinary)",
+  "lemma": "sequent",
+  "class": "ordinary",
+  "forms": [
+    "sequents"
+  ],
+  "gloss": "A formal statement that some conclusions follow from some hypotheses."
+}

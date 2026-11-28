@@ -3,5 +3,14 @@
   "label": "favouring (ordinary)",
   "lemma": "favouring",
   "class": "ordinary",
+  "forms": [
+    "favor",
+    "favored",
+    "favoring",
+    "favors",
+    "favour",
+    "favoured",
+    "favours"
+  ],
   "gloss": "Supporting one option over another."
 }
