@@ -1,0 +1,10 @@
+{
+  "id": "89802fd0-c211-4a7a-97ca-9db678a3512e",
+  "label": "Chinese-room controls test grade closure",
+  "subject_kind": "argument",
+  "subject_id": "f889ec9b-fd58-4aea-86ec-4466c3339dba",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "0bdb0436-34ad-5409-9bdf-20cd4bcc4fb8",
+  "note": "Conjuncts 6 and 7: the room with bearer identification, biological naturalism and teleosemantic physicalism hold together with the case's premises 5854ef2b and 44000fce both where grade closure fails (with the three exclusions) and where it holds (with the source reading). So the room together with the surviving mechanisms does not decide grade closure."
+}

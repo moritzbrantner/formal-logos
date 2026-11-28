@@ -1,0 +1,10 @@
+{
+  "id": "184c6884-e679-42b3-af9a-a8c717fc429a",
+  "label": "The exact difference tests the room refutation by bearer identification",
+  "subject_kind": "argument",
+  "subject_id": "67cac784-8ac7-4194-bebc-e60c2d61573a",
+  "predicate": "tests",
+  "object_kind": "argument",
+  "object_id": "e0848889-dbec-483b-8810-592cf2dbd1fd",
+  "note": "The full rival is exactly its exclusion plus program functionalism; the room refutation uses only program functionalism, so it refutes the rival through that difference and leaves the exclusion standing."
+}

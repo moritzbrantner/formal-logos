@@ -1,0 +1,11 @@
+{
+  "id": "7ff14c6d-dacc-4798-9633-db34115a666a",
+  "label": "HAS_INTELLECT_1 not closed upward along grades, from the causal-power exclusion",
+  "argument_id": "129e14f9-fe6d-42ad-9b73-88dd391746a9",
+  "challenge_module": "TruthCore.Results.Alternatives.ChineseRoom.Challenge",
+  "solution_module": "TruthCore.Results.Alternatives.ChineseRoom.Solution",
+  "theorem": "TruthCore.Results.Alternatives.ChineseRoom.gradeClosureFailsCausalPower",
+  "comparator_config": "results/7ff14c6d-dacc-4798-9633-db34115a666a/comparator.json",
+  "status": "solution-present",
+  "description": "Substantive contrapositive of the case grade argument (result 5ae23956): the causal-power exclusion with 5854ef2b and 44000fce yields the negation of 0bdb0436. It is not a restatement of its conclusion: the premise bundle is strictly stronger than the negation of 0bdb0436. But controls conjunct 8 certifies that, with the frame's profiles free, the causal-power exclusion is satisfiable exactly when some altogether immaterial bearer lacks intellect (the negation of STMT-IMMATERIAL-IS-INTELLECTUAL), by an intended witness (understanding-causing powers exactly where intellect is). So the route relocates the dispute into the exclusion and adds no warrant beyond it. Conjunct 9 certifies the same relocation on the case side: with the grade order free, 0bdb0436 with 44000fce is satisfiable exactly when the source reading holds (given 5854ef2b). The classification of 5ae23956 is issue #2202."
+}

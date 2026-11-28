@@ -1,0 +1,9 @@
+{
+  "id": "c395aa54-e0d8-4142-98f3-f01bd446331b",
+  "label": "UNDERSTANDING_2: behaving on the symbols exactly as some understander does",
+  "term": "understanding (behavioural competence)",
+  "definition": "BehavesAsUnderstander F x q: some bearer that understands q has the same behaviour (SAME_FORMAL_STRUCTURE_2) as x. The man in the room has it by construction. It does not imply UNDERSTANDING_1 unless behaviour fixes understanding, which the room contests.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.BehavesAsUnderstander",
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+}

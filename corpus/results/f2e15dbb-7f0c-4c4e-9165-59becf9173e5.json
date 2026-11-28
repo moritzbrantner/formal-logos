@@ -1,0 +1,12 @@
+{
+  "id": "f2e15dbb-7f0c-4c4e-9165-59becf9173e5",
+  "label": "Computational exclusion, from the full computational-functionalist rival",
+  "argument_id": "73c14139-324b-494b-9c41-02eebc466468",
+  "challenge_module": "TruthCore.Results.Alternatives.ChineseRoom.Challenge",
+  "solution_module": "TruthCore.Results.Alternatives.ChineseRoom.Solution",
+  "theorem": "TruthCore.Results.Alternatives.ChineseRoom.computationalExclusionOfRival",
+  "comparator_config": "results/f2e15dbb-7f0c-4c4e-9165-59becf9173e5/comparator.json",
+  "status": "solution-present",
+  "description": "Near-transcription (projection): strength registration of the full rival over its exclusion conjunct. Strictness: controls conjunct 6 satisfies the exclusion with program functionalism false.",
+  "transcription": "assembly"
+}

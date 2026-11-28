@@ -1,0 +1,15 @@
+{
+  "id": "2e819bdb-0f45-4587-9bb9-2691ba7ddc33",
+  "label": "The computational-functionalist rival is exactly its exclusion plus computational functionalism",
+  "paraphrase": "Analyst formulation, attribution deferred. On every frame and predicates, the full computational-functionalist rival holds exactly when the computational exclusion and computational functionalism (SAME_FORMAL_STRUCTURE_1 fixes UNDERSTANDING_1) both hold. Program functionalism is the exact difference between the rival and its exclusion.",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.ComputationalRivalExactDifference",
+  "definition_ids": [
+    "782834c1-4ddf-4fec-bef2-9380af4c914f",
+    "6b3adfbb-32b2-4dea-bb2a-88b4740647c8",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16"
+  ],
+  "disambiguation_ids": [
+    "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0",
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5"
+  ]
+}
