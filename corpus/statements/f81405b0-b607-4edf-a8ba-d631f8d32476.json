@@ -1,0 +1,14 @@
+{
+  "id": "f81405b0-b607-4edf-a8ba-d631f8d32476",
+  "label": "Whatever twirls something does PULL_OR_PUSH_2 to some part of it",
+  "paraphrase": "Weakest form of Aristotle, Physics VII.2, 244a2-4 (the twirler must pull one [part] and push the other): whatever twirls something pulls or pushes some integral part of it (PULL_OR_PUSH_2). The source says more, that one part is pulled and another pushed. Reading choice: 'one ... the other' are parts of the twirled thing. Attribution deferred: no claim is recorded for this weakening.",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.TwirlingPullsOrPushesSomePart",
+  "definition_ids": [
+    "5cef9ca7-1495-4a0e-8db8-eebcf62441ff",
+    "eccba277-3185-4bcd-9e7e-aad28c511098",
+    "701c8996-8d37-546d-9610-26b758dd04e8"
+  ],
+  "disambiguation_ids": [
+    "b6af6d79-eefa-40f4-b369-81f411c83f20"
+  ]
+}

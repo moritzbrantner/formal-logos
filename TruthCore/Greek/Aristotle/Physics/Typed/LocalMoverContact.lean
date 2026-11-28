@@ -71,12 +71,32 @@ that nothing is between (`PullingAndPushingLeaveNothingBetween`). -/
 def PullingAndPushingRequireTouching (Pulls Pushes Touches : B → B → Prop) : Prop :=
   (∀ y x, Pulls y x → Touches y x) ∧ (∀ y x, Pushes y x → Touches y x)
 
-/-- Twirling is a pulling or a pushing (weakest form of *Physics* VII.2, 244a2-4,
-where twirling is composed of pulling and pushing, the twirler pulling one part and
-pushing another). Reading choice: pulling or pushing a part of `x` counts as pulling
-or pushing `x`. -/
-def TwirlingIsPullingOrPushing (Pulls Pushes Twirls : B → B → Prop) : Prop :=
-  ∀ y x, Twirls y x → Pulls y x ∨ Pushes y x
+/-- PULL_OR_PUSH_1: `y` pulls or pushes the moved thing `x` itself (whole-directed).
+A transparent wrapper, so that the sense has its own declaration. -/
+def PullsOrPushesWhole (Pulls Pushes : B → B → Prop) (y x : B) : Prop :=
+  Pulls y x ∨ Pushes y x
+
+/-- PULL_OR_PUSH_2: `y` pulls or pushes some part of `x` (part-directed), with
+`PartOf p x` (DEF-MOVER-PART) supplied. Not the same as PULL_OR_PUSH_1: that pulling
+a part of a thing is pulling the thing is the separate open bridge
+`PartPullOrPushIsWholePullOrPush`. -/
+def PullsOrPushesSomePart (PartOf Pulls Pushes : B → B → Prop) (y x : B) : Prop :=
+  ∃ p, PartOf p x ∧ (Pulls y p ∨ Pushes y p)
+
+/-- Whatever twirls something pulls or pushes some part of it (PULL_OR_PUSH_2). Weakest
+form of *Physics* VII.2, 244a2-4 (ἀνάγκη γὰρ τὸ δινοῦν τὸ μὲν ἕλκειν τὸ δʼ ὠθεῖν: the
+twirler must pull one [part] and push the other), which says more: one part is pulled
+and another pushed. Reading choice: "one … the other" are parts of the twirled thing. -/
+def TwirlingPullsOrPushesSomePart (PartOf Pulls Pushes Twirls : B → B → Prop) : Prop :=
+  ∀ y x, Twirls y x → PullsOrPushesSomePart PartOf Pulls Pushes y x
+
+/-- Open sense bridge PULL_OR_PUSH_2 to PULL_OR_PUSH_1, analyst formulation, attribution
+deferred: whatever pulls or pushes some part of a thing pulls or pushes the thing
+itself. *Physics* V.1, 224a21-31, distinguishes a subject's changing because one of its
+parts changes from its changing directly, which is the strongest reason to doubt the
+bridge; it is not assumed in any type. -/
+def PartPullOrPushIsWholePullOrPush (PartOf Pulls Pushes : B → B → Prop) : Prop :=
+  ∀ y x, PullsOrPushesSomePart PartOf Pulls Pushes y x → PullsOrPushesWhole Pulls Pushes y x
 
 /-- Carrying leaves nothing between carrier and carried. Analyst formulation: VII.2,
 243b17-244a2, says that what is carried moves per accidens because it is in or on a
@@ -100,34 +120,36 @@ not definitional. -/
 def NothingBetweenIsContact (NothingBetween Touches : B → B → Prop) : Prop :=
   ∀ y x, NothingBetween y x → Touches y x
 
-/-- Re-presentation probe (#2190): some choice of the six case primitives makes the
-six VII.2 premises hold exactly when the conclusion holds. The recovering choice puts
+/-- Re-presentation probe (#2190): some choice of the seven case primitives makes the
+seven VII.2 premises hold exactly when the conclusion holds. The recovering choice puts
 every primary local mover "in" what it moves (`MoverIn := NothingBetween`) and makes
 no locomotion one by another. Whether that is an intended model is judged in the
 records (it is not: a horse pulling a cart is not in the cart). -/
 def ReinterpretationProbe (IsLocal : R → Prop) (MovesIn : B → B → R → Prop)
     (MovesPrimarily NothingBetween : B → B → Prop) : Prop :=
-  (∃ MoverIn MovesAsAnother Pulls Pushes Carries Twirls : B → B → Prop,
+  (∃ MoverIn MovesAsAnother Pulls Pushes Carries Twirls PartOf : B → B → Prop,
       LocomotionBySelfOrAnother IsLocal MovesIn MovesPrimarily MoverIn MovesAsAnother ∧
       InnerMoverHasNothingBetween MoverIn NothingBetween ∧
       LocomotionByAnotherHasFourKinds MovesAsAnother Pulls Pushes Carries Twirls ∧
       PullingAndPushingLeaveNothingBetween Pulls Pushes NothingBetween ∧
-      TwirlingIsPullingOrPushing Pulls Pushes Twirls ∧
+      TwirlingPullsOrPushesSomePart PartOf Pulls Pushes Twirls ∧
+      PartPullOrPushIsWholePullOrPush PartOf Pulls Pushes ∧
       CarryingLeavesNothingBetween Carries NothingBetween) ↔
     NoIntermediateBetweenPrimaryLocalMoverAndMoved IsLocal MovesIn MovesPrimarily NothingBetween
 
 /-- Re-presentation probe (#2190) for the contact premise by cases: some choice of the
-seven case primitives makes the seven premises hold exactly when the VII.1 contact
+eight case primitives makes the eight premises hold exactly when the VII.1 contact
 premise holds. The recovering choice puts every primary local mover "in" what it
 moves; whether that is an intended model is judged in the records. -/
 def ContactByCasesProbe (IsLocal : R → Prop) (MovesIn : B → B → R → Prop)
     (MovesPrimarily Touches : B → B → Prop) : Prop :=
-  (∃ MoverIn MovesAsAnother Pulls Pushes Carries Twirls NothingBetween : B → B → Prop,
+  (∃ MoverIn MovesAsAnother Pulls Pushes Carries Twirls NothingBetween PartOf : B → B → Prop,
       LocomotionBySelfOrAnother IsLocal MovesIn MovesPrimarily MoverIn MovesAsAnother ∧
       InnerMoverHasNothingBetween MoverIn NothingBetween ∧
       LocomotionByAnotherHasFourKinds MovesAsAnother Pulls Pushes Carries Twirls ∧
       PullingAndPushingRequireTouching Pulls Pushes Touches ∧
-      TwirlingIsPullingOrPushing Pulls Pushes Twirls ∧
+      TwirlingPullsOrPushesSomePart PartOf Pulls Pushes Twirls ∧
+      PartPullOrPushIsWholePullOrPush PartOf Pulls Pushes ∧
       CarryingLeavesNothingBetween Carries NothingBetween ∧
       NothingBetweenIsContact NothingBetween Touches) ↔
     TruthCore.Greek.Aristotle.Physics.Typed.PrimaryLocalMoverTouchesReading IsLocal MovesIn
@@ -164,7 +186,8 @@ def Control.Certificate : Prop :=
     Control.no Control.movesAsAnother ∧
   InnerMoverHasNothingBetween Control.no Control.no ∧
   PullingAndPushingLeaveNothingBetween Control.no Control.no Control.no ∧
-  TwirlingIsPullingOrPushing Control.no Control.no Control.no ∧
+  TwirlingPullsOrPushesSomePart Control.no Control.no Control.no Control.no ∧
+  PartPullOrPushIsWholePullOrPush Control.no Control.no Control.no ∧
   ¬ CarryingLeavesNothingBetween Control.carries Control.no ∧
   ¬ NoIntermediateBetweenPrimaryLocalMoverAndMoved Control.isLocal Control.movesIn
     Control.movesPrimarily Control.no

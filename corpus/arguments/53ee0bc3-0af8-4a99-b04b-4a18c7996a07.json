@@ -13,6 +13,7 @@
   "meaning": "Physics V.1, 225a34-225b3, typed: a motion (KINESIS_2) is a change (KINESIS_1) by the sense bridge, so it is of one of the three kinds; the subject-to-nonsubject and nonsubject-to-subject kinds are not motions; so it is from a subject to a subject. Typed revision of the legacy transcription ARIST-PHYS-225A-225B-ONLY-SUBJECT-TO-SUBJECT-MOTION, which mixes the two senses and lacks the bridge. The Comparator config also checks the omission control (without the bridge, a 'motion' from nonsubject to nonsubject satisfies the other premises and falsifies the conclusion) and the re-presentation lemma: with the change classifier free the premises hold exactly when the conclusion does, and V.1's own taxonomy is a recovering witness that counts generation and corruption as changes, so the result is marked as restating its conclusion (#2190). Its value is the explicit sense split and bridge, not independent support. Conditional consequence only; off the root, with a connection plan.",
   "definition_ids": [
     "455db201-a609-4d1a-9510-10c78ba89bc9",
+    "a2a78cb9-2a17-4847-9917-f7a36c1f1ddc",
     "cc050b08-93df-4d42-8d0f-f444caa81d56"
   ],
   "disambiguation_ids": [

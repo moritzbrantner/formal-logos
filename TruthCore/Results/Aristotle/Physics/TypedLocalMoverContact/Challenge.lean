@@ -10,13 +10,14 @@ moved or moves it as another; as another it pulls, pushes, carries or twirls; ea
 kind leaves nothing between (twirling through pulling or pushing). -/
 theorem noIntermediateBetweenPrimaryLocalMoverAndMoved {B R : Type}
     (IsLocal : R → Prop) (MovesIn : B → B → R → Prop)
-    (MovesPrimarily MoverIn MovesAsAnother Pulls Pushes Carries Twirls NothingBetween :
-      B → B → Prop)
+    (MovesPrimarily MoverIn MovesAsAnother Pulls Pushes Carries Twirls NothingBetween
+      PartOf : B → B → Prop)
     (hCases : LocomotionBySelfOrAnother IsLocal MovesIn MovesPrimarily MoverIn MovesAsAnother)
     (hInner : InnerMoverHasNothingBetween MoverIn NothingBetween)
     (hKinds : LocomotionByAnotherHasFourKinds MovesAsAnother Pulls Pushes Carries Twirls)
     (hPullPush : PullingAndPushingLeaveNothingBetween Pulls Pushes NothingBetween)
-    (hTwirl : TwirlingIsPullingOrPushing Pulls Pushes Twirls)
+    (hTwirl : TwirlingPullsOrPushesSomePart PartOf Pulls Pushes Twirls)
+    (hPart : PartPullOrPushIsWholePullOrPush PartOf Pulls Pushes)
     (hCarry : CarryingLeavesNothingBetween Carries NothingBetween) :
     NoIntermediateBetweenPrimaryLocalMoverAndMoved IsLocal MovesIn MovesPrimarily
       NothingBetween := by
@@ -28,12 +29,13 @@ through "nothing between" and the open bridge that nothing between is contact. -
 theorem primaryLocalMoverTouchesByCases {B R : Type}
     (IsLocal : R → Prop) (MovesIn : B → B → R → Prop)
     (MovesPrimarily MoverIn MovesAsAnother Pulls Pushes Carries Twirls NothingBetween
-      Touches : B → B → Prop)
+      Touches PartOf : B → B → Prop)
     (hCases : LocomotionBySelfOrAnother IsLocal MovesIn MovesPrimarily MoverIn MovesAsAnother)
     (hInner : InnerMoverHasNothingBetween MoverIn NothingBetween)
     (hKinds : LocomotionByAnotherHasFourKinds MovesAsAnother Pulls Pushes Carries Twirls)
     (hTouch : PullingAndPushingRequireTouching Pulls Pushes Touches)
-    (hTwirl : TwirlingIsPullingOrPushing Pulls Pushes Twirls)
+    (hTwirl : TwirlingPullsOrPushesSomePart PartOf Pulls Pushes Twirls)
+    (hPart : PartPullOrPushIsWholePullOrPush PartOf Pulls Pushes)
     (hCarry : CarryingLeavesNothingBetween Carries NothingBetween)
     (hContact : NothingBetweenIsContact NothingBetween Touches) :
     PrimaryLocalMoverTouchesReading IsLocal MovesIn MovesPrimarily Touches := by

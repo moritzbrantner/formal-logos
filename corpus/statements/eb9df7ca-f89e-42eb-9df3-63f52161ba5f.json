@@ -4,6 +4,7 @@
   "paraphrase": "Aristotle, Physics VII.2, 243a13-15, typed: when the mover is in the moved, as in things that move themselves, nothing is between them.",
   "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.InnerMoverHasNothingBetween",
   "definition_ids": [
-    "53fefcc8-8e91-4ba3-baa2-aa211a85839a"
+    "53fefcc8-8e91-4ba3-baa2-aa211a85839a",
+    "8566aaa7-2f80-4cac-994c-10a2728be14e"
   ]
 }

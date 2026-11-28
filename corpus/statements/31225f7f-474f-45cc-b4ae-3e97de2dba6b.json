@@ -4,7 +4,8 @@
   "paraphrase": "Aristotle, Physics V.1, 225a7-12, typed: every change in V.1's sense (KINESIS_1) is from a subject to a subject, from a subject to a nonsubject, or from a nonsubject to a subject, where a subject is a terminus indicated by an affirmation (225a6-7). Typed sibling of STMT-THREE-KINDS-OF-CHANGE, whose Lean is a disjunction of Prop atoms.",
   "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.ChangeKinds.ChangesAreOfThreeKinds",
   "definition_ids": [
-    "cc050b08-93df-4d42-8d0f-f444caa81d56"
+    "cc050b08-93df-4d42-8d0f-f444caa81d56",
+    "a2a78cb9-2a17-4847-9917-f7a36c1f1ddc"
   ],
   "disambiguation_ids": [
     "159dd6f6-9ff6-4038-8783-1a39fde483de"

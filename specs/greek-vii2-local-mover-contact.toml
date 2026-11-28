@@ -13,13 +13,13 @@ results = "TruthCore.Results.Aristotle.Physics.TypedLocalMoverContact"
 id = "A primary local mover is in what it moves or moves it as another"
 lean = "LocomotionBySelfOrAnother"
 paraphrase = "Aristotle, Physics VII.2, 243a11-12, typed: whatever primarily moves something in local motion (MovesPrimarily, MovesIn in a local respect) is in the moved, as the first mover is in a self-mover, or moves it as another."
-definitions = ["315fb7d0-ddae-5a72-b089-e832cdf8fc66", "b4c14a65-2a0c-5d35-a43d-bf3018f11401", "5cef9ca7-1495-4a0e-8db8-eebcf62441ff", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
+definitions = ["315fb7d0-ddae-5a72-b089-e832cdf8fc66", "b4c14a65-2a0c-5d35-a43d-bf3018f11401", "5cef9ca7-1495-4a0e-8db8-eebcf62441ff", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "8566aaa7-2f80-4cac-994c-10a2728be14e"]
 
 [[statement]]
 id = "A mover that is in what it moves has nothing between it and the moved"
 lean = "InnerMoverHasNothingBetween"
 paraphrase = "Aristotle, Physics VII.2, 243a13-15, typed: when the mover is in the moved, as in things that move themselves, nothing is between them."
-definitions = ["53fefcc8-8e91-4ba3-baa2-aa211a85839a"]
+definitions = ["53fefcc8-8e91-4ba3-baa2-aa211a85839a", "8566aaa7-2f80-4cac-994c-10a2728be14e"]
 
 [[statement]]
 id = "Locomotion by another is a pulling, a pushing, a carrying or a twirling"
@@ -40,10 +40,18 @@ paraphrase = "Aristotle, Physics VII.2, 244a14-244b1, typed: whatever pulls some
 definitions = ["5cef9ca7-1495-4a0e-8db8-eebcf62441ff", "f505cd6a-9513-51c4-a473-6b57637f3e8d"]
 
 [[statement]]
-id = "Twirling is a pulling or a pushing"
-lean = "TwirlingIsPullingOrPushing"
-paraphrase = "Weakest form of Aristotle, Physics VII.2, 244a2-4 (twirling is composed of pulling and pushing: the twirler pulls one part and pushes another): whatever twirls something pulls it or pushes it. Reading choice, not stated in the text: pulling or pushing a part of a thing counts as pulling or pushing the thing."
-definitions = ["5cef9ca7-1495-4a0e-8db8-eebcf62441ff"]
+id = "Whatever twirls something does PULL_OR_PUSH_2 to some part of it"
+lean = "TwirlingPullsOrPushesSomePart"
+paraphrase = "Weakest form of Aristotle, Physics VII.2, 244a2-4 (the twirler must pull one [part] and push the other): whatever twirls something pulls or pushes some integral part of it (PULL_OR_PUSH_2). The source says more, that one part is pulled and another pushed. Reading choice: 'one ... the other' are parts of the twirled thing. Attribution deferred: no claim is recorded for this weakening."
+definitions = ["5cef9ca7-1495-4a0e-8db8-eebcf62441ff", "eccba277-3185-4bcd-9e7e-aad28c511098", "701c8996-8d37-546d-9610-26b758dd04e8"]
+disambiguations = ["b6af6d79-eefa-40f4-b369-81f411c83f20"]
+
+[[statement]]
+id = "Doing PULL_OR_PUSH_2 to a part of a thing is doing PULL_OR_PUSH_1 to the thing"
+lean = "PartPullOrPushIsWholePullOrPush"
+paraphrase = "Open sense bridge PULL_OR_PUSH_2 to PULL_OR_PUSH_1, analyst formulation, attribution deferred: whatever pulls or pushes some integral part of a thing pulls or pushes the thing itself. Physics V.1, 224a21-31, distinguishes a subject's changing because one of its parts changes from its changing directly; that is the strongest reason to doubt the bridge, which the typed VII.2 arguments list as their sense bridge."
+definitions = ["85c4469b-3beb-4f4c-a5b5-2581f92391bb", "eccba277-3185-4bcd-9e7e-aad28c511098", "701c8996-8d37-546d-9610-26b758dd04e8"]
+disambiguations = ["b6af6d79-eefa-40f4-b369-81f411c83f20"]
 
 [[statement]]
 id = "Carrying leaves nothing between carrier and carried"
@@ -70,19 +78,21 @@ definitions = ["53fefcc8-8e91-4ba3-baa2-aa211a85839a", "f505cd6a-9513-51c4-a473-
 [[argument]]
 id = "Nothing is between a primary local mover and the moved, from the four kinds case by case"
 theorem = "noIntermediateBetweenPrimaryLocalMoverAndMoved"
-premises = ["A primary local mover is in what it moves or moves it as another", "A mover that is in what it moves has nothing between it and the moved", "Locomotion by another is a pulling, a pushing, a carrying or a twirling", "Pulling and pushing each leave nothing between mover and moved", "Twirling is a pulling or a pushing", "Carrying leaves nothing between carrier and carried"]
+sense_bridges = [{ term = "PULL_OR_PUSH", from = "1cf0d4cb-23e2-4e3e-ad18-ad309503cb69", to = "216b9c6d-33e1-4b1c-b5cf-9a00d6323314", statement_id = "Doing PULL_OR_PUSH_2 to a part of a thing is doing PULL_OR_PUSH_1 to the thing" }]
+premises = ["A primary local mover is in what it moves or moves it as another", "A mover that is in what it moves has nothing between it and the moved", "Locomotion by another is a pulling, a pushing, a carrying or a twirling", "Pulling and pushing each leave nothing between mover and moved", "Whatever twirls something does PULL_OR_PUSH_2 to some part of it", "Doing PULL_OR_PUSH_2 to a part of a thing is doing PULL_OR_PUSH_1 to the thing", "Carrying leaves nothing between carrier and carried"]
 conclusion = "Nothing is between a primary local mover and what it moves"
 comparator_theorems = ["reinterpretationProbe", "controlCertificate"]
 axioms = []
-rule = "Case split: inner mover, then the four kinds of locomotion by another, twirling through pulling or pushing"
-meaning = "Physics VII.2, 243a11-244b2, typed by cases: a primary local mover is in the moved (nothing between) or moves it as another; then it pulls, pushes, carries or twirls it; pulling and pushing leave nothing between, twirling is a pulling or a pushing, and carrying leaves nothing between (analyst case premise). Typed revision of the legacy transcription ARIST-PHYS-243A-244B-NO-LOCAL-INTERMEDIATE, whose four-modes premise is a conjunction. The Comparator config also checks a control (a carrying-only locomotion satisfies the disjunctive premise and falsifies the conjunctive reading; without the carrying case premise every other premise holds and the conclusion fails) and the re-presentation probe (with the six case primitives free, the premises hold exactly when the conclusion does, by putting every primary local mover in what it moves; no intended model, since a puller is not in what it pulls, so the case premises are substantive and the result is not marked as restating its conclusion). Conditional consequence only; off the root, with a connection plan."
+rule = "Case split: inner mover, then the four kinds of locomotion by another, twirling through a part and the PULL_OR_PUSH bridge"
+meaning = "Physics VII.2, 243a11-244b2, typed by cases: a primary local mover is in the moved (nothing between) or moves it as another; then it pulls, pushes, carries or twirls it; pulling and pushing leave nothing between, twirling pulls or pushes some part of the twirled thing (PULL_OR_PUSH_2), which counts as pulling or pushing the thing itself by the open sense bridge, and carrying leaves nothing between (analyst case premise). Typed revision of the legacy transcription ARIST-PHYS-243A-244B-NO-LOCAL-INTERMEDIATE, whose four-modes premise is a conjunction. The Comparator config also checks a control (a carrying-only locomotion satisfies the disjunctive premise and falsifies the conjunctive reading; without the carrying case premise every other premise holds and the conclusion fails) and the re-presentation probe (with the seven case primitives free, the premises hold exactly when the conclusion does, by putting every primary local mover in what it moves; no intended model, since a puller is not in what it pulls, so the case premises are substantive and the result is not marked as restating its conclusion). Conditional consequence only; off the root, with a connection plan."
 
 [[argument]]
 id = "Primary local movers touch what they move, by VII.2's cases"
 theorem = "primaryLocalMoverTouchesByCases"
-premises = ["A primary local mover is in what it moves or moves it as another", "A mover that is in what it moves has nothing between it and the moved", "Locomotion by another is a pulling, a pushing, a carrying or a twirling", "Pulling and pushing each require touching", "Twirling is a pulling or a pushing", "Carrying leaves nothing between carrier and carried", "What has nothing between it and another touches it or is continuous with it"]
+sense_bridges = [{ term = "PULL_OR_PUSH", from = "1cf0d4cb-23e2-4e3e-ad18-ad309503cb69", to = "216b9c6d-33e1-4b1c-b5cf-9a00d6323314", statement_id = "Doing PULL_OR_PUSH_2 to a part of a thing is doing PULL_OR_PUSH_1 to the thing" }]
+premises = ["A primary local mover is in what it moves or moves it as another", "A mover that is in what it moves has nothing between it and the moved", "Locomotion by another is a pulling, a pushing, a carrying or a twirling", "Pulling and pushing each require touching", "Whatever twirls something does PULL_OR_PUSH_2 to some part of it", "Doing PULL_OR_PUSH_2 to a part of a thing is doing PULL_OR_PUSH_1 to the thing", "Carrying leaves nothing between carrier and carried", "What has nothing between it and another touches it or is continuous with it"]
 conclusion = "STMT-PRIMARY-LOCAL-MOVER-TOUCHES"
 comparator_theorems = ["contactByCasesProbe"]
 axioms = []
-rule = "Case split: inner mover, then the four kinds of locomotion by another; pulling and pushing touch, twirling through pulling or pushing, inner mover and carrying through the contact bridge"
-meaning = "VII.1 asserts the contact premise (242b24-26, 'as we see in all cases'); VII.2 argues for its analogue by cases. Here the VII.1 contact premise STMT-PRIMARY-LOCAL-MOVER-TOUCHES is derived by those cases: pulling and pushing touch what they move (244a14-b1, the source's own premise), twirling is a pulling or a pushing, and only the inner-mover and carrying cases pass through 'nothing between' and the open analyst bridge that what has nothing between it and another touches it. A conditional support option for that premise, which keeps its direct-assumption option; the bridge and the carrying premise stay open. The Comparator config also checks the re-presentation probe: with the seven case primitives free, the premises hold exactly when the conclusion does, by putting every primary local mover in what it moves; no intended model, since a puller is not in what it pulls and any recovering witness must assign the kinds by fiat, so the case premises are substantive and the result is not marked as restating its conclusion. Conditional consequence only."
+rule = "Case split: inner mover, then the four kinds of locomotion by another; pulling and pushing touch, twirling through a part and the PULL_OR_PUSH bridge, inner mover and carrying through the contact bridge"
+meaning = "VII.1 asserts the contact premise (242b24-26, 'as we see in all cases'); VII.2 argues for its analogue by cases. Here the VII.1 contact premise STMT-PRIMARY-LOCAL-MOVER-TOUCHES is derived by those cases: pulling and pushing touch what they move (244a14-b1, the source's own premise), twirling pulls or pushes some part of the twirled thing, which counts as pulling or pushing it by the open PULL_OR_PUSH sense bridge, and only the inner-mover and carrying cases pass through 'nothing between' and the open analyst bridge that what has nothing between it and another touches it. A conditional support option for that premise, which keeps its direct-assumption option; the bridge and the carrying premise stay open. The Comparator config also checks the re-presentation probe: with the eight case primitives free, the premises hold exactly when the conclusion does, by putting every primary local mover in what it moves; no intended model, since a puller is not in what it pulls and any recovering witness must assign the kinds by fiat, so the case premises are substantive and the result is not marked as restating its conclusion. Conditional consequence only."

@@ -6,7 +6,8 @@
     "eb9df7ca-f89e-42eb-9df3-63f52161ba5f",
     "b5943f43-4569-427d-8e80-d56e02203f7e",
     "de0ab8e1-b8b6-4893-9655-ec6f8d425842",
-    "b8131a30-4ea3-4ef9-a4ba-637e8f4ea066",
+    "f81405b0-b607-4edf-a8ba-d631f8d32476",
+    "9308521d-72ad-4aab-8b29-16cebc639d22",
     "c155829e-afd8-47c5-b9e5-67c513a834cc",
     "27cea30b-425a-4762-a726-2ab53352b244"
   ],
@@ -14,13 +15,28 @@
   "inference_ids": [
     "4dbced21-3aa2-4959-9165-c665bb8b9351"
   ],
-  "meaning": "VII.1 asserts the contact premise (242b24-26, 'as we see in all cases'); VII.2 argues for its analogue by cases. Here the VII.1 contact premise STMT-PRIMARY-LOCAL-MOVER-TOUCHES is derived by those cases: pulling and pushing touch what they move (244a14-b1, the source's own premise), twirling is a pulling or a pushing, and only the inner-mover and carrying cases pass through 'nothing between' and the open analyst bridge that what has nothing between it and another touches it. A conditional support option for that premise, which keeps its direct-assumption option; the bridge and the carrying premise stay open. The Comparator config also checks the re-presentation probe: with the seven case primitives free, the premises hold exactly when the conclusion does, by putting every primary local mover in what it moves; no intended model, since a puller is not in what it pulls and any recovering witness must assign the kinds by fiat, so the case premises are substantive and the result is not marked as restating its conclusion. Conditional consequence only.",
+  "meaning": "VII.1 asserts the contact premise (242b24-26, 'as we see in all cases'); VII.2 argues for its analogue by cases. Here the VII.1 contact premise STMT-PRIMARY-LOCAL-MOVER-TOUCHES is derived by those cases: pulling and pushing touch what they move (244a14-b1, the source's own premise), twirling pulls or pushes some part of the twirled thing, which counts as pulling or pushing it by the open PULL_OR_PUSH sense bridge, and only the inner-mover and carrying cases pass through 'nothing between' and the open analyst bridge that what has nothing between it and another touches it. A conditional support option for that premise, which keeps its direct-assumption option; the bridge and the carrying premise stay open. The Comparator config also checks the re-presentation probe: with the eight case primitives free, the premises hold exactly when the conclusion does, by putting every primary local mover in what it moves; no intended model, since a puller is not in what it pulls and any recovering witness must assign the kinds by fiat, so the case premises are substantive and the result is not marked as restating its conclusion. Conditional consequence only.",
   "definition_ids": [
     "53fefcc8-8e91-4ba3-baa2-aa211a85839a",
     "5cef9ca7-1495-4a0e-8db8-eebcf62441ff",
+    "8566aaa7-2f80-4cac-994c-10a2728be14e",
+    "85c4469b-3beb-4f4c-a5b5-2581f92391bb",
     "f505cd6a-9513-51c4-a473-6b57637f3e8d",
     "315fb7d0-ddae-5a72-b089-e832cdf8fc66",
+    "701c8996-8d37-546d-9610-26b758dd04e8",
     "b4c14a65-2a0c-5d35-a43d-bf3018f11401",
-    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "eccba277-3185-4bcd-9e7e-aad28c511098"
+  ],
+  "sense_bridges": [
+    {
+      "term": "PULL_OR_PUSH",
+      "from": "1cf0d4cb-23e2-4e3e-ad18-ad309503cb69",
+      "to": "216b9c6d-33e1-4b1c-b5cf-9a00d6323314",
+      "statement_id": "9308521d-72ad-4aab-8b29-16cebc639d22"
+    }
+  ],
+  "disambiguation_ids": [
+    "b6af6d79-eefa-40f4-b369-81f411c83f20"
   ]
 }

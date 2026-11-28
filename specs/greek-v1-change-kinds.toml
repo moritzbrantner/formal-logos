@@ -25,7 +25,7 @@ blocker = "No carrier map between change individuals with termini and MotionMode
 id = "Every KINESIS_1 change is subject to subject, subject to nonsubject, or nonsubject to subject"
 lean = "ChangesAreOfThreeKinds"
 paraphrase = "Aristotle, Physics V.1, 225a7-12, typed: every change in V.1's sense (KINESIS_1) is from a subject to a subject, from a subject to a nonsubject, or from a nonsubject to a subject, where a subject is a terminus indicated by an affirmation (225a6-7). Typed sibling of STMT-THREE-KINDS-OF-CHANGE, whose Lean is a disjunction of Prop atoms."
-definitions = ["cc050b08-93df-4d42-8d0f-f444caa81d56"]
+definitions = ["cc050b08-93df-4d42-8d0f-f444caa81d56", "a2a78cb9-2a17-4847-9917-f7a36c1f1ddc"]
 disambiguations = ["159dd6f6-9ff6-4038-8783-1a39fde483de"]
 [statement.connection_plan]
 target_statement_id = "STMT-EVERY-REDUCTION-TO-ACT-IS-PHYSICAL-MOTION"
@@ -36,7 +36,7 @@ blocker = "No carrier map between change individuals with termini and MotionMode
 id = "No change from subject to nonsubject or from nonsubject to subject is a KINESIS_2 motion"
 lean = "GenerationAndCorruptionAreNotMotions"
 paraphrase = "Aristotle, Physics V.1, 225a20-225b1, typed: corruption (from subject to nonsubject) and generation (from nonsubject to subject) are not motions in the strict sense (KINESIS_2). Only the 'not motions' half of STMT-GENERATION-AND-CORRUPTION-ARE-NOT-MOTIONS; that they are changes is not used."
-definitions = ["455db201-a609-4d1a-9510-10c78ba89bc9"]
+definitions = ["455db201-a609-4d1a-9510-10c78ba89bc9", "a2a78cb9-2a17-4847-9917-f7a36c1f1ddc"]
 disambiguations = ["159dd6f6-9ff6-4038-8783-1a39fde483de"]
 [statement.connection_plan]
 target_statement_id = "STMT-EVERY-REDUCTION-TO-ACT-IS-PHYSICAL-MOTION"
@@ -47,7 +47,7 @@ blocker = "No carrier map between change individuals with termini and MotionMode
 id = "Every KINESIS_2 motion is from a subject to a subject"
 lean = "OnlySubjectToSubjectIsMotion"
 paraphrase = "Aristotle, Physics V.1, 225b1-3, typed: only change from subject to subject is motion, read as the restriction that every motion in the strict sense (KINESIS_2) is from a subject to a subject. The converse (every subject-to-subject change is a motion) is not stated. Typed sibling of STMT-ONLY-SUBJECT-TO-SUBJECT-CHANGE-IS-MOTION, whose Lean is a Prop atom."
-definitions = ["455db201-a609-4d1a-9510-10c78ba89bc9"]
+definitions = ["455db201-a609-4d1a-9510-10c78ba89bc9", "a2a78cb9-2a17-4847-9917-f7a36c1f1ddc"]
 disambiguations = ["159dd6f6-9ff6-4038-8783-1a39fde483de"]
 [statement.connection_plan]
 target_statement_id = "STMT-EVERY-REDUCTION-TO-ACT-IS-PHYSICAL-MOTION"

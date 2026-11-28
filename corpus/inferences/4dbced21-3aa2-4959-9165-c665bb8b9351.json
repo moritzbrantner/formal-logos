@@ -6,13 +6,14 @@
     "eb9df7ca-f89e-42eb-9df3-63f52161ba5f",
     "b5943f43-4569-427d-8e80-d56e02203f7e",
     "de0ab8e1-b8b6-4893-9655-ec6f8d425842",
-    "b8131a30-4ea3-4ef9-a4ba-637e8f4ea066",
+    "f81405b0-b607-4edf-a8ba-d631f8d32476",
+    "9308521d-72ad-4aab-8b29-16cebc639d22",
     "c155829e-afd8-47c5-b9e5-67c513a834cc",
     "27cea30b-425a-4762-a726-2ab53352b244"
   ],
   "output_statement_id": "62bb984f-1cea-5695-af72-d83c31d4210e",
-  "rule": "Case split: inner mover, then the four kinds of locomotion by another; pulling and pushing touch, twirling through pulling or pushing, inner mover and carrying through the contact bridge",
-  "meaning": "VII.1 asserts the contact premise (242b24-26, 'as we see in all cases'); VII.2 argues for its analogue by cases. Here the VII.1 contact premise STMT-PRIMARY-LOCAL-MOVER-TOUCHES is derived by those cases: pulling and pushing touch what they move (244a14-b1, the source's own premise), twirling is a pulling or a pushing, and only the inner-mover and carrying cases pass through 'nothing between' and the open analyst bridge that what has nothing between it and another touches it. A conditional support option for that premise, which keeps its direct-assumption option; the bridge and the carrying premise stay open. The Comparator config also checks the re-presentation probe: with the seven case primitives free, the premises hold exactly when the conclusion does, by putting every primary local mover in what it moves; no intended model, since a puller is not in what it pulls and any recovering witness must assign the kinds by fiat, so the case premises are substantive and the result is not marked as restating its conclusion. Conditional consequence only.",
+  "rule": "Case split: inner mover, then the four kinds of locomotion by another; pulling and pushing touch, twirling through a part and the PULL_OR_PUSH bridge, inner mover and carrying through the contact bridge",
+  "meaning": "VII.1 asserts the contact premise (242b24-26, 'as we see in all cases'); VII.2 argues for its analogue by cases. Here the VII.1 contact premise STMT-PRIMARY-LOCAL-MOVER-TOUCHES is derived by those cases: pulling and pushing touch what they move (244a14-b1, the source's own premise), twirling pulls or pushes some part of the twirled thing, which counts as pulling or pushing it by the open PULL_OR_PUSH sense bridge, and only the inner-mover and carrying cases pass through 'nothing between' and the open analyst bridge that what has nothing between it and another touches it. A conditional support option for that premise, which keeps its direct-assumption option; the bridge and the carrying premise stay open. The Comparator config also checks the re-presentation probe: with the eight case primitives free, the premises hold exactly when the conclusion does, by putting every primary local mover in what it moves; no intended model, since a puller is not in what it pulls and any recovering witness must assign the kinds by fiat, so the case premises are substantive and the result is not marked as restating its conclusion. Conditional consequence only.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

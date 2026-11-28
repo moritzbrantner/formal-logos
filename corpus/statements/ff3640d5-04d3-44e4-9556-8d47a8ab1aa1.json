@@ -4,7 +4,8 @@
   "paraphrase": "Aristotle, Physics V.1, 225b1-3, typed: only change from subject to subject is motion, read as the restriction that every motion in the strict sense (KINESIS_2) is from a subject to a subject. The converse (every subject-to-subject change is a motion) is not stated. Typed sibling of STMT-ONLY-SUBJECT-TO-SUBJECT-CHANGE-IS-MOTION, whose Lean is a Prop atom.",
   "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.ChangeKinds.OnlySubjectToSubjectIsMotion",
   "definition_ids": [
-    "455db201-a609-4d1a-9510-10c78ba89bc9"
+    "455db201-a609-4d1a-9510-10c78ba89bc9",
+    "a2a78cb9-2a17-4847-9917-f7a36c1f1ddc"
   ],
   "disambiguation_ids": [
     "159dd6f6-9ff6-4038-8783-1a39fde483de"

@@ -1,0 +1,14 @@
+{
+  "id": "9308521d-72ad-4aab-8b29-16cebc639d22",
+  "label": "Doing PULL_OR_PUSH_2 to a part of a thing is doing PULL_OR_PUSH_1 to the thing",
+  "paraphrase": "Open sense bridge PULL_OR_PUSH_2 to PULL_OR_PUSH_1, analyst formulation, attribution deferred: whatever pulls or pushes some integral part of a thing pulls or pushes the thing itself. Physics V.1, 224a21-31, distinguishes a subject's changing because one of its parts changes from its changing directly; that is the strongest reason to doubt the bridge, which the typed VII.2 arguments list as their sense bridge.",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.PartPullOrPushIsWholePullOrPush",
+  "definition_ids": [
+    "85c4469b-3beb-4f4c-a5b5-2581f92391bb",
+    "eccba277-3185-4bcd-9e7e-aad28c511098",
+    "701c8996-8d37-546d-9610-26b758dd04e8"
+  ],
+  "disambiguation_ids": [
+    "b6af6d79-eefa-40f4-b369-81f411c83f20"
+  ]
+}
