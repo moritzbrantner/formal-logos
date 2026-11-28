@@ -1,0 +1,66 @@
+{
+  "id": "cf82ce06-6a8a-4dc1-9b0d-582e2036c993",
+  "label": "Objective probability law: determination, law fork and realization at the will step",
+  "statement_ids": [
+    "1a78611f-1f13-4f04-9633-41e9d00fa099",
+    "b07f01e7-28c3-4b49-8ea1-c993e39873a1",
+    "769cc04f-2560-4292-ba73-f613272a82b4",
+    "66aecdd7-ea4e-55c6-9377-10db08893854",
+    "4be0f774-2c0a-4691-9088-6e790940960a",
+    "55892476-1e99-444b-a6bd-5430b0f115c4"
+  ],
+  "date": "2026-11-28",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Delivers the #2145 Probability-law slice (issue comment 2026-11-27 09:06) in TruthCore.Explanation.ObjectiveProbability, stacked on #2144's shared BinaryLaw module. Formalized: unique_invariant_of_transitive (one orbit fixes the uniform law; two orbits on Bool x Bool leave the orbit mass free, a continuum of invariant full-support laws); stationary_binary_iff (stationary iff x(a+b)=b in real masses; unique for a+b>0 with an explicit stationary law, every law for a+b=0; identity, reset and flip controls; uniqueness is not convergence: the flip orbit of a point mass alternates and never reaches the unique stationary law); mixture_preserves_invariance, binary_mixture_injective, the bind_const collapse and the worked 3/4, 1/4 mixture (lower mass 1/4 + t/2); law_fork as a general value fork on PSRStrength.Arena (constant across accessible worlds, hence not contingent, or varying and explained), applied symmetrically: if the operating law is a selector's adopted law and varies, both the law fact and the adoption fact need admitted reasons; matched controls (same record and credence, different law; admitted base reason does not fix the law); realization_independent_of_support on #462's varying profile versus the same profile with causal edges removed (a structural independence control, not a countermodel to an actual intrinsically productive disposition); a STIT model in which seeing to a law's adoption sees to neither its sample nor the contrary, and the general STIT lemma in its weakest form (a cell-mate where the effect fails gives no Cstit on the effect; the slice's Dstit-on-the-law hypothesis does no work and is dropped; no plan vocabulary). Review repair (2026-11-28): kernel relocation stated; connection plan to 66aecdd7 now requires contingency (existing premise fbd0a6d3) AND only-intentional admissibility; the realization test retargeted from 4be0f774 to 2f9a99cc (argument 9203e79c); LawProfile field propensity renamed law. Removed from the earlier draft: RealizationRoute (returned its own hypothesis with the existing necessaryRootAncestor: a projection, effectively a transcription), ProductiveControl (replaced by the slice's varying/emptied control), FixedBy/RepresentsLaw/operative (replaced by TracksValue/FixesValue). Deferred: general finite-kernel existence and irreducible uniqueness, infinite chains, topological convergence, the 1/12-grid arithmetic diagnostic (superseded by the general binary theorems); fixed ranking and no universal net selection are reused from PSRLaterAxes.probability, not re-proved. Provisional comparison: a necessary intrinsic law passes the contingent-fact PSR's constant branch; one symmetry orbit fixes only the uniform law, and a stationary law is fixed only relative to a kernel that is itself a quantitative law, so a non-uniform law needs quantitative input (relocation, not determination) or, per the second repair, finer structure with a coarse-graining, and the open questions are whether that input is grounded in the source and whether the law is productively realized; a contingent brute law conflicts with the contingent-fact PSR (not logically inconsistent apart from it); a higher-order mixture helps only if its upper law is warranted and operative; personal selection claims to settle content for reasons without necessitating effects, faces the matched weight-specificity question, and faces the same demand for any contingent adoption. No demonstrated defeat of the impersonal account and no premise discharged. Lean build, binding and Comparator/NanoDa pass locally; independent semantic review followed (see current_assessment). Second repair (2026-11-28, after the independent challenge of e9a5afbd2): the claim that a non-uniform law needs quantitative input is restricted to a symmetry on the outcome space; result 1 now proves that the uniform law on a finite space pushed along any map gives each outcome its fibre fraction, and that the unique all-permutation-invariant law on four micro outcomes, coarse-grained three to one, is exactly the 3/4, 1/4 law (typicality or statistical-mechanical chance, with no calibrated mass); a uniform CHANCE_3 law needs no quantitative input, and the DNP_inv test now charges a non-uniform rival either quantitative input or finer structure, whose grounding in the source is the open question. Result 2 now proves that FixesValue under tracking is pairwise PSRStrength.Necessitating (SUFFICIENT_REASON_2), so in a Necessitating arena every admitted reason fixes the law, and that a supervenience base fixes the law and is itself contingent when it varies (the Humean placement); its matched control states that the law is not a function of the record (not a finite-frequentist model) and that the arena is not Necessitating; law and credence are now distinct types ChanceLaw and Credence, appended as PROBABILITY_ASSIGNMENT_5 and _6 of 4d54ff26; the statement links the Sufficient reason disambiguation instead of Explained absence. The STIT gloss no longer imports rationality. The 66aecdd7 plan now states which sense of sufficient reason (a) is read in and names the further bridges 65e0179f and the GOD_4 identification (75974d26, or 0050b6ed with 5f93d4f0). The note adds typicality, Humean best-system and finite-frequentist rows and the matched specificity question for personal selection (the tied-optima control: reasons constrain eligibility, not weights).",
+  "evidence": [
+    "44d5916b-b017-4030-b8c2-0f125a13ac8b",
+    "b0dd0673-74b8-47e6-9573-649f10630b9d",
+    "cf8e0adc-91ac-49b1-929f-bbc21fbab807",
+    "725538ae-ef24-4c5f-bca9-7bab754ba1aa",
+    "PR-2151",
+    "PR-2144"
+  ],
+  "blocker": "Open interfaces: productive calibration of a law to the actual same root; warrant for the contingent-fact PSR's coverage of the law fact; explanation of the particular outcome beyond comparative probabilities; positive actual rational apprehension and exercise (#2145 beede613/4be0f774, same witness 29818edd/66aecdd7). Next test: a premise identifying the admitted reason for a contingent law or content fact at the root with intentional exercise, assessed against a necessary intrinsic law with a structurally unique form.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "openai",
+      "model": "GPT-6.2",
+      "date": "2026-11-27"
+    },
+    {
+      "role": "repair",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-28",
+      "pr": "PR-2151"
+    },
+    {
+      "role": "repair",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-28",
+      "pr": "PR-2151"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-11-28",
+    "statement_ids": [
+      "1a78611f-1f13-4f04-9633-41e9d00fa099",
+      "b07f01e7-28c3-4b49-8ea1-c993e39873a1",
+      "769cc04f-2560-4292-ba73-f613272a82b4"
+    ],
+    "scope": "The #2145 probability-law slice as delivered in PR #2151: determination controls, the symmetric law fork and the realization/sample controls.",
+    "assessment": "Structure fixes a probability law only in limited ways: a symmetry on the outcome space gives only the uniform law (which needs no quantitative input), stationarity relocates the law question to a kernel that is itself a quantitative law, and a symmetry on a finer space with a qualitative coarse-graining fixes a non-uniform law by counting. The contingent-fact PSR demands a reason for a varying law and equally for a varying adoption; an admitted reason in the bare sense need not fix the law, while a necessitating one does; a supervenience base (Humean mosaic, frequentist record) fixes the law and takes over the demand. Neither the impersonal nor the personal account is shown to answer what fixes non-uniform weights. Support matching does not establish realization, and seeing to a law's adoption does not see to its sample (in a model with no rationality vocabulary). No defeat of the impersonal account; no premise discharged.",
+    "next_test": "Find or formulate premise (b) of the 66aecdd7 connection plan (only intentional exercise is admissible as a reason for a contingent law or content fact at the root) and test it against a necessary intrinsic law and a necessary typicality structure (micro symmetry plus partition) grounded in the source; pose the matched weight-specificity question to personal selection.",
+    "note": "docs/notes/objective-probability.md",
+    "reviewed_revision": "e77f513bf114628235dce2c76cfe958f04ad8346",
+    "review": "accepted_qualified",
+    "publication": "unpublished",
+    "evidence": "Independent semantic challenge of PR #2151 at e9a5afbd2 (2026-11-28): two P1s (non-uniform law needs quantitative input overstated, with a Lean coarse-graining counterexample; rationality imported into the STIT gloss) and five P2s (FixesValue re-presents pairwise Necessitating and the wrong disambiguation was linked; the 66aecdd7 plan omitted bridges 65e0179f and the GOD_4 identification; uneven personal/impersonal treatment; missing Humean, frequentist and typicality rivals; probability senses not disambiguated and law/credence sharing one type). All repaired at e77f513bf; a targeted re-check by the same challenger ACCEPTED the repair (2026-11-28). The earlier review at 95104a53b was repaired before this challenge.",
+    "supersedes": "None."
+  }
+}

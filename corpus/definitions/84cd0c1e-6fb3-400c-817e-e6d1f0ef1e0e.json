@@ -1,0 +1,9 @@
+{
+  "id": "84cd0c1e-6fb3-400c-817e-e6d1f0ef1e0e",
+  "label": "PROBABILITY_ASSIGNMENT_5: a PMF read as the physical chance law of a context",
+  "term": "objective chance law",
+  "basis": "stipulative",
+  "definition": "A PMF on outcomes wrapped as the physical chance law of a context (ChanceLaw). A distinct Lean type from a credence, so a law and a credence cannot be exchanged without an explicit conversion.",
+  "note": "Analyst vocabulary for the law profile of #2151. Mathematical data, not a causal power; whether a chance law is an actual propensity, a best-system law, a typicality measure or a frequency is not decided by the type.",
+  "lean_declaration": "TruthCore.Explanation.ObjectiveProbability.ChanceLaw"
+}
