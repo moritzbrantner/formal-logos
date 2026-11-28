@@ -65,6 +65,14 @@
         {
           "declaration": "TruthCore.Causality.Frame.CausalityFrame",
           "parameter": "DependsForBeing"
+        },
+        {
+          "declaration": "TruthCore.Causality.DependenceStrictGroundMap.DependenceMapsToStrictExistenceGround",
+          "parameter": "D"
+        },
+        {
+          "declaration": "TruthCore.Causality.DependenceStrictGroundMapStrength.DistinctDependenceAcyclic",
+          "parameter": "D"
         }
       ]
     },

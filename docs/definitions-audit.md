@@ -799,3 +799,29 @@ case-count marker as ordinary individual causation. Its helper is not yet indexe
 existing opportunity proposition. A distinct bounded child is registering that
 two-input connection and correcting the navigation note; it is not a sole-premise
 strength relation, a duplicate theory, or a philosophical discharge.
+
+### Reaching-root statements without definition links (#1114, 2026-11-28)
+
+Recomputed from `truth frontier --reaching-root --json` at `6a097c52f`: 14
+reaching-root statements had no `definition_ids`. Each was reviewed on its
+bound Lean type and the arguments that consume it. A link is added only where
+an existing definition matches the type's use; `truth type-lints` judges the
+added links against the elaborated types.
+
+| Statement | Lean declaration | Disposition |
+|---|---|---|
+| `b35ce743` (`STMT-COMPOSITE-HAS-COMPONENT-OTHER-THAN-ITSELF`) | `CompositeHasComponentOtherThanItselfReading` | Linked `DEF-COMPOSITION-COMPONENT` (`98ac7aa1`), whose `lean_declaration` is this very constant. |
+| `fea5942a` (selected PLG consistency) | `PureLogicOfGround.Consistent` | Linked `DEF-FINE-PLG-DERIVABILITY` (`df5284cb`): `Consistent S` is `∃ s, ¬ Derivable S s`, so derivability is its only load-bearing notion. |
+| `42756c07` (dependence-to-strict-ground map) | `DependenceMapsToStrictExistenceGround` | Linked `DEF-DEPENDS-FOR-BEING` (`bf26b9b2`), `DEF-FINE-PLG-STRICT-PARTIAL-GROUND` (`5d9a94e0`) and DISAMB `23dd6f32`, whose resolution names this statement as the OPEN map from sense 1 (`D`) to sense 2 (`StrictlyGrounds`). The consuming arguments already list it in `sense_bridges`. `D` is a binder, so sense 1 now carries a `lean_parameters` tag for it. |
+| `702dc502` (distinct-step acyclicity) | `DistinctDependenceAcyclic` | Linked `DEF-DEPENDS-FOR-BEING` with DISAMB `23dd6f32`, and a `lean_parameters` tag for its `D` binder. It is the same `D` as in `42756c07` and is derived from that map. The label now carries the sense tag that the label check requires. |
+| `34f9ad6f`, `9968af58` (finite-throughput ledger) | `FiniteThroughput.ReturnOrNetExport`, `FiniteOneWayTransfer` | No definition needed. The types are statements about an arbitrary `ℝ≥0∞`-valued flow on a type `V` (Mathlib `tsum` and `ReflTransGen`). The interpretation as actual exercises and intrinsic contributors is carried by separate open application premises, not by these statements. |
+| `4b4d62a2`, `c9545c29` (receipt matching) | `ReceiptMatching.OneWayFiniteAncestry`, `UnmatchedUpstream` | No definition needed. These are graph-theoretic statements about `sender`/`receiver` maps, using local `Reaches`/`CanMatch` and Mathlib `Finite`; they contain no philosophical term. |
+| `d1c47547` (populated PLG atom type) | `SelectedPlgTheory.PopulatedAtomType` | No definition needed: the type is `Nonempty Atom` for a type parameter. Its role as a consistency witness lies in the consuming argument, not in this statement. |
+| `c425f0c5` (`STMT-CASE-NON-CONTRADICTION`) | `CasePredicateNonContradiction` | No definition needed. Being, respect and predicate are bound variables at arbitrary sorts, so no case definition applies. `DEF-RESPECT` (motion-model respect) would narrow the sort. The classical-negation relativity is recorded in the floor note. |
+| `f56b2ee7` (`STMT-THERE-ARE-EPISTEMIC-REASONS`) | `EpistemicReasons.ThereAreEpistemicReasons` | **Blocked by #1376.** `DEF-EPISTEMIC-REASON-THIN-EXISTENCE` (`dcbd9590`) is the exact definition, but it is sense 4 of `EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING`, whose sense 1 is the shared `Frame`. Linking it makes argument `5ce876b8` mix senses 1 and 4 (checked: `truth check` error). The misclassified `Frame` sense must be repaired first; no bookkeeping bridge is added. |
+| `070cef3e`, `658814de`, `efda546f` (quinta via source readings) | `RegularityIsNotByChanceReading`, `NaturalBodiesActRegularlyForTheBestReading`, `NaturalBodiesLackCognitionReading` | **Definition missing; none linked.** `NaturalBody`, `RegularlyAttains`, `Best`, `ByChance` and the cognition predicate are free parameters, and no existing record defines them in the fifth way's sense. `DEF-TELEONOMY-MODEL-SCOPE` (`b5b918e7`) fixes one finite model's scope only. The CHANCE_1/CHANCE_2 senses (`e0179074`, `0fe412ef`) concern a giver's giving of being, not rare accidental attainment, so linking either would be false. Needed: a sourced definition of *a casu* (ST I q.2 a.3 co., which follows *Physics* II.5: what happens rarely) and of regular attainment, each with a primitive pointer to the binder. |
+
+No premise, Lean type or closure changes. The same batch trims `c86cc1d1` and
+`c57e2682` from `STMT-ACTUAL-GROUNDING-ASYMMETRIC` (#1524), because its type
+uses only `ActualConcrete` and `grounds`. It also adds the #1375 links whose
+definitions the bound control certificates reach.

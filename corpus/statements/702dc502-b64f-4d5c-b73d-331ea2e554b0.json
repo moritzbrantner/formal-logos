@@ -1,6 +1,12 @@
 {
   "id": "702dc502-b64f-4d5c-b73d-331ea2e554b0",
-  "label": "Distinct-step dependence for being has no finite cycle",
+  "label": "Distinct-step DEPENDENCE_FOR_BEING_VERSUS_STRICT_GROUND_1 has no finite cycle",
   "paraphrase": "Structural property of the dependence relation D on beings: no finite chain of D-edges, each between two distinct beings, returns to its starting being. It implies STMT-DISTINCT-BEINGS-NOT-MUTUALLY-DEPENDENT, which excludes only two-step cycles, and also excludes longer cycles such as a three-cycle of distinct beings (that strictness is elementary and not separately certified). It says nothing about infinite descent or well-foundedness.",
-  "lean_declaration": "TruthCore.Causality.DependenceStrictGroundMapStrength.DistinctDependenceAcyclic"
+  "lean_declaration": "TruthCore.Causality.DependenceStrictGroundMapStrength.DistinctDependenceAcyclic",
+  "definition_ids": [
+    "bf26b9b2-41ed-55b0-9557-dae90ab9b81f"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ]
 }
