@@ -85,8 +85,11 @@ theorem sameProgram_refl (P : Program α) : SameProgram P P :=
   ⟨Equiv.refl _, rfl⟩
 
 /-- A program that never changes state: every transition returns to the state it
-started from. A bearer in which no change of state occurs realizes at most such
-a program on any symbol interface. -/
+started from. `Static` constrains every state, reachable or not: a bearer whose
+executions never change state realizes a program whose *reachable* transitions are
+fixed, which is `Static` only after trimming unreachable states. So "no change of
+state" gives `Static` only under a reachability assumption, an OPEN qualification of
+the immutability-to-static bridge. -/
 def Static (P : Program α) : Prop :=
   ∀ s a, P.dfa.step s a = s
 
