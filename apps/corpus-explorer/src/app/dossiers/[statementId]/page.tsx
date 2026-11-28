@@ -88,7 +88,7 @@ export default async function DossierPage({ params }: { params: Promise<{ statem
             <p className="mt-2 text-sm leading-6">{argument.meaning}</p>
             {results.length ? results.map((result) => <p className="mt-2 text-sm" key={result.id}>
               <Link className="link-quiet font-mono text-xs" href={`/results/${result.id}`}>{nameOf(result.id)}</Link>
-              {dossier.transcription_result_ids.includes(result.id) ? " · transcription; no independent closure" : " · see result and remaining premises"}
+              {dossier.transcription_result_ids.includes(result.id) ? " · transcription; no independent closure" : dossier.restating_result_ids?.includes(result.id) ? " · restates its conclusion; no independent closure" : " · see result and remaining premises"}
               <span className="mt-1 block font-mono text-xs break-all text-[var(--muted)]">{result.theorem}</span>
             </p>) : <p className="mt-2 text-sm text-[var(--muted)]">No result recorded.</p>}
           </li>;

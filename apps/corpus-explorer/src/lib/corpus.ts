@@ -295,6 +295,13 @@ type RawCorpusResult = {
   status: "solution-present";
   /** Declared transcription kind (invariant 16, #391); closes nothing by rule (a). */
   transcription?: "opaque_atoms" | "single_application" | "assembly" | "instantiation";
+  /** #2190: a verified lemma shows the premises restate the conclusion; closes only by rule (d). */
+  restates_conclusion?: {
+    lemma: string;
+    note: string;
+    unrestated_premise_ids?: string[];
+    side_conditions?: Array<{ hypothesis: string; note: string; discharged_by?: string }>;
+  };
   description?: string;
 };
 

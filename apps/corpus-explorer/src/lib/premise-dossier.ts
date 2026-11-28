@@ -30,6 +30,8 @@ export type PremiseDossier = {
   argument_ids: string[];
   result_ids: string[];
   transcription_result_ids: string[];
+  /** #2190: verified results whose premises restate the conclusion; absent when none. */
+  restating_result_ids?: string[];
   instantiation_result_ids: string[];
   alternative_relation_ids: string[];
   objection_relation_ids: string[];
@@ -73,7 +75,8 @@ function dossier(value: unknown): value is PremiseDossier {
   }
   const idLists = ["claim_ids", "supporting_claim_ids", "definition_ids", "disambiguation_ids", "argument_ids", "result_ids",
     "transcription_result_ids", "instantiation_result_ids", "alternative_relation_ids", "objection_relation_ids", "countermodel_attempt_ids"];
-  return idLists.every((key) => strings(value[key])) && Array.isArray(value.attempts) && value.attempts.every(attempt)
+  return idLists.every((key) => strings(value[key]))
+    && (value.restating_result_ids === undefined || strings(value.restating_result_ids)) && Array.isArray(value.attempts) && value.attempts.every(attempt)
     && (value.configuration_cases === undefined || (Array.isArray(value.configuration_cases) && value.configuration_cases.every((entry: unknown) => record(entry)
       && typeof entry.id === "string" && typeof entry.semantics_id === "string" && typeof entry.href === "string" && typeof entry.verification === "string")))
     && Array.isArray(value.model_evaluations) && value.model_evaluations.every((model: unknown) => record(model)

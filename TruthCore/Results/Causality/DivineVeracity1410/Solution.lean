@@ -64,6 +64,28 @@ theorem accuracyFromDefects (σ : Signature) (V : Veracity σ) (G : Grounds σ)
     intro g hg hc p hp
     exact Classical.byContradiction (fun hn => h1 g hg hc p (h0 g p hp hn))
 
+/-- Structural boundary (#2190 review): with the grounds `G` free, some choice
+of them satisfies both defect premises exactly when divine assent is accurate.
+The converse takes `Defect g p := V.Believes g p ∧ ¬ p`, the false assents
+themselves. That witness is not an intended model of general cognitive defect,
+under which `GodDefectFree` is strictly stronger than accuracy, so the lemma
+shows only that the encoding does not fix the generality of `Defect`.
+`accuracyFromDefects` is therefore not marked `restates_conclusion`. Not a
+registered result. -/
+theorem defectsRepresentationIff (σ : Signature) (V : Veracity σ) :
+    (∃ G : Grounds σ, FalseAssentDefective σ V G ∧ GodDefectFree σ V G) ↔
+      GodAssentAccurate σ V := by
+  constructor
+  · rintro ⟨G, h0, h1⟩
+    exact accuracyFromDefects σ V G h0 h1
+  · intro accurate
+    refine ⟨⟨fun _ _ => True, fun g p => V.Believes g p ∧ ¬ p, fun _ _ => True,
+      fun _ _ => True⟩, ?_, ?_⟩
+    · intro g p believed notTrue
+      exact ⟨believed, notTrue⟩
+    · intro g god attributes p ⟨believed, notTrue⟩
+      exact notTrue (accurate g god attributes p believed)
+
 /-- Every truth is actually present to the same intellect; actual access and propositional assent bridges yield completeness. No capacity-to-actuality inference. -/
 theorem completenessFromActualCognition (σ : Signature) (V : Veracity σ) (G : Grounds σ)
     (h0 : GodTruthPresent σ V G)

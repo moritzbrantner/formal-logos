@@ -158,6 +158,10 @@ pub struct Dossier {
     pub argument_ids: Vec<String>,
     pub result_ids: Vec<String>,
     pub transcription_result_ids: Vec<String>,
+    /// Results that declare `restates_conclusion` (#2190): verified, closing
+    /// by rule (d) only, and not transcriptions; absent when none.
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub restating_result_ids: Vec<String>,
     pub instantiation_result_ids: Vec<String>,
     pub alternative_relation_ids: Vec<String>,
     pub objection_relation_ids: Vec<String>,
@@ -433,11 +437,14 @@ impl<'a> DossierIndex<'a> {
         }
         let mut attempts: Vec<&Record> = self.attempts.get(sid).cloned().unwrap_or_default();
         attempts.sort_by_key(|attempt| (text(attempt, "date"), text(attempt, "id")));
-        let transcriptions: Vec<String> = result_ids
+        let restates = |id: &String| {
+            report.transcription_results[id].kind == crate::transcription::RESTATES_CONCLUSION
+        };
+        let (restating, transcriptions): (Vec<String>, Vec<String>) = result_ids
             .iter()
             .filter(|id| report.transcription_results.contains_key(*id))
             .cloned()
-            .collect();
+            .partition(restates);
         let witnessed = |witness: &str| {
             // Python keeps a claim twice when it both states and supports.
             ids(&claims
@@ -481,6 +488,7 @@ impl<'a> DossierIndex<'a> {
                 .cloned()
                 .collect(),
             transcription_result_ids: transcriptions,
+            restating_result_ids: restating,
             result_ids,
             alternative_relation_ids: predicate_ids("alternative_to"),
             objection_relation_ids: predicate_ids("attacks"),
@@ -752,6 +760,12 @@ pub fn format_dossier(dossier: &Dossier, index: &DossierIndex, limit: Option<usi
         if entries.is_empty() {
             lines.push("  none recorded".into());
         }
+    }
+    if !dossier.restating_result_ids.is_empty() {
+        lines.push(format!(
+            "\nResults that restate their conclusion (#2190; rule (d) only): {}",
+            dossier.restating_result_ids.join(", ")
+        ));
     }
     for (entries, label) in [
         (&dossier.transcription_result_ids, "Transcriptions"),
