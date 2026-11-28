@@ -1,0 +1,20 @@
+{
+  "id": "1ef0c08f-4f43-46cb-b7f0-3d4229f0a7c0",
+  "label": "Vat-robustness finite interpretations",
+  "paraphrase": "Closed controls over Bool beings (false a subject, true a body), Bool respects (false a thought respect, true a place) and Bool times (false before true, both present). (1) Disembodied thinker: the subject perceives the body arriving at the place, but the body never has it, so perceptual veridicality fails; the subject's thought arises, thought respects are bearer-real, both transfer premises hold and the subject is moved while the body is not. (2) Static mind: non-veridical perception, no thought arises, all transfer premises hold, nothing is moved. (3) At-at: the thought arises from capacity, earlier ability holds, the passage premise fails, its rival holds, nothing is moved. (4) Megarian: able only when having; earlier ability fails, the passage premise holds vacuously, nothing is moved. (5) Cambridge: the thought arises but no respect is bearer-real; both transfer premises hold vacuously, nothing is moved. (6) Cessation only: the thought only ceases; variation holds, acquisition and the onset premise fail, every other premise holds, nothing is moved. Statements about these interpretations only.",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.Control.Certificate",
+  "definition_ids": [
+    "348efcc1-22eb-428b-b5c7-41a959667296",
+    "5e748cf8-0f59-41d4-810c-69023c605fb0",
+    "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011",
+    "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d",
+    "965349d3-1c28-483a-9187-e8f88a467e4c",
+    "2f736415-02b1-4428-9572-61cd481de934",
+    "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6",
+    "6c9d2576-ecc3-4f7d-98db-98c18be858ca",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
+  ],
+  "disambiguation_ids": [
+    "b78ea957-23e7-48e1-a3a3-62582b171036"
+  ]
+}

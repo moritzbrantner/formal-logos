@@ -1,0 +1,15 @@
+{
+  "id": "5434da14-a834-4be6-98bf-3930fed07e8d",
+  "label": "Something in this world is being moved, from the subject's own arising thought (inference)",
+  "input_statement_ids": [
+    "981f3cb0-02bf-4861-a6f5-dcd9b2638181",
+    "39791943-cf40-498d-9c8f-d2062641a809",
+    "045b1258-a9dc-4745-99a3-4e18aa9c328a",
+    "8c406b05-97d3-4a12-8ac8-cdb0a57b86c1"
+  ],
+  "output_statement_id": "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67",
+  "rule": "Elimination of the datum's witness, then the two transfer premises at that witness",
+  "meaning": "The subject's thought arises within the present (EVIDENT_2, PRESENT_CHANGE_1), the thought respect is bearer-real, so the subject was earlier able to have it; the passage from that unexercised capacity to possession is a being moved (the sense bridge to MOTION_1). So something, the thinker, is being moved in the respect of its thinking. No premise mentions perception or bodies, so the support survives the brain-in-a-vat scenario; it shares both transfer premises with the perceptual support. Conditional consequence only; it gives the floor content, not its 'evident to the senses' warrant, and establishes no premise.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

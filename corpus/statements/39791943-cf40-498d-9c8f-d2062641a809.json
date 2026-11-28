@@ -1,0 +1,13 @@
+{
+  "id": "39791943-cf40-498d-9c8f-d2062641a809",
+  "label": "Every THOUGHT_2 respect is bearer-real",
+  "paraphrase": "Open premise, analyst formulation, attribution deferred: acquiring a respect of occurrent thinking (THOUGHT_2, read on the vehicle: that an episode of a given kind is going on) is a change in the thinker itself, not a Cambridge change. Content externalism makes some wide contents depend on the environment; this premise concerns the occurrent vehicle only.",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.OccurrentThoughtIsBearerReal",
+  "definition_ids": [
+    "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6",
+    "2f736415-02b1-4428-9572-61cd481de934"
+  ],
+  "disambiguation_ids": [
+    "694daf6b-e9b6-46a9-af0b-a31f714f1442"
+  ]
+}

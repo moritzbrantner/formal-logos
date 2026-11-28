@@ -1,0 +1,11 @@
+{
+  "id": "35c6dda3-f65d-42b3-a05d-095e801f9ca8",
+  "label": "An own thought arises, from the subject's present thought variation and onset",
+  "argument_id": "a9bc617d-b727-49d7-858a-36e9459126ef",
+  "challenge_module": "TruthCore.Results.Epistemology.VatRobustness.Challenge",
+  "solution_module": "TruthCore.Results.Epistemology.VatRobustness.Solution",
+  "theorem": "TruthCore.Results.Epistemology.VatRobustness.ownThoughtAcquisitionOfVariation",
+  "comparator_config": "results/35c6dda3-f65d-42b3-a05d-095e801f9ca8/comparator.json",
+  "status": "solution-present",
+  "description": "From the weak datum (the subject's thinking gains or loses a thought respect within the present, the typed CHANGE_2 reading) and the onset premise, some thought respect is acquired within the present. A gain is already an acquisition; a loss yields one by the onset premise. Without the onset premise a mere cessation gives no acquisition (Control.CessationOnly). Conditional consequence only."
+}

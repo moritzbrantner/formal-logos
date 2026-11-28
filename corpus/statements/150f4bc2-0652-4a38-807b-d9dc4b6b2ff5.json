@@ -1,0 +1,15 @@
+{
+  "id": "150f4bc2-0652-4a38-807b-d9dc4b6b2ff5",
+  "label": "The subject's own thinking varies in a THOUGHT_2 respect within the present",
+  "paraphrase": "Open premise, analyst formulation, attribution deferred. Weak sibling of the arising-thought datum: some occurrent-thought respect (THOUGHT_2) is gained or lost by the selected subject between two present times. It is the typed present reading of F3 (CHANGE_2, 'something changes, thoughts included') for the subject's own thinking. A mere cessation satisfies it without any thought arising.",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.OwnThoughtVariation",
+  "definition_ids": [
+    "5e748cf8-0f59-41d4-810c-69023c605fb0",
+    "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011",
+    "965349d3-1c28-483a-9187-e8f88a467e4c",
+    "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6"
+  ],
+  "disambiguation_ids": [
+    "694daf6b-e9b6-46a9-af0b-a31f714f1442"
+  ]
+}

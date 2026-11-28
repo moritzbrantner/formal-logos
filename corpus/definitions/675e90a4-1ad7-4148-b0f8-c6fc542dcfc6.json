@@ -1,0 +1,25 @@
+{
+  "id": "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6",
+  "label": "THOUGHT_2: r is a respect of the bearer's occurrent thinking",
+  "term": "occurrent-thought respect",
+  "definition": "`OccurrentThought r`: r is a respect of a bearer's occurrent thinking, read on its vehicle: that an episode of thinking of a given kind (doubting, judging, imagining, attending) is going on in the bearer. It classifies respects, not episodes (THOUGHT_1, `ThoughtOccurs`) and not the opining relation (`Opines`, OPINING_2). Wide content that the environment fixes is not what it classifies. Example: entertaining the question whether one is a brain in a vat. Non-example: being an opiner of a proposition held unchanged for years (a state, not a respect whose onset is at issue).",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.OccurrentThoughtIsBearerReal",
+  "note": "Analyst formulation for the vat-robustness diagnostic (owner direction 2026-11-28, Lane 6), attribution deferred. See docs/notes/vat-robustness.md.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "OccurrentThought r says that r is a respect of occurrent thinking in its bearer.",
+    "examples": [
+      "Entertaining a question.",
+      "Judging that a conclusion follows."
+    ],
+    "exclusions": [
+      "Being an occurring episode (THOUGHT_1).",
+      "Holding an opinion (THOUGHT_2).",
+      "Wide content fixed by the environment."
+    ],
+    "open_obligations": [
+      "That such respects are bearer-real is the open premise OccurrentThoughtIsBearerReal."
+    ]
+  }
+}

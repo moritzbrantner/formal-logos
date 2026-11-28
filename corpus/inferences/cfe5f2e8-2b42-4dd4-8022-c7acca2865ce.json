@@ -1,0 +1,10 @@
+{
+  "id": "cfe5f2e8-2b42-4dd4-8022-c7acca2865ce",
+  "label": "Vat-robustness finite interpretations, checked (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "1ef0c08f-4f43-46cb-b7f0-3d4229f0a7c0",
+  "rule": "Explicit finite interpretations over Bool, checked by case analysis",
+  "meaning": "Six finite interpretations. The disembodied thinker separates the supports: perceptual veridicality fails while the first-personal support goes through and its conclusion holds. The static mind, at-at, Megarian, Cambridge and cessation-only interpretations each satisfy every other premise of the first-personal support (with the variation datum in the last) while one premise fails and nothing is moved, so the datum, the passage premise, earlier ability, bearer-reality and the onset premise are each needed. The at-at interpretation shows that a present acquisition does not by itself give a being moved (PRESENT_CHANGE_1 without the bridge). Facts about these finite interpretations only.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

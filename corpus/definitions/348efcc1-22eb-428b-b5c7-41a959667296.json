@@ -1,0 +1,9 @@
+{
+  "id": "348efcc1-22eb-428b-b5c7-41a959667296",
+  "label": "PRESENT_CHANGE_1: within the present x lacks r earlier and has it later",
+  "term": "present acquisition",
+  "definition": "`PresentAcquisitionIn Before Present HasAt x r`: there are times t, t' within the present (`Present`), t before t' (`Before`), such that x does not have r at t (¬ HasAt t x r) and has it at t'. It is a change read on time-indexed possession. It is not being moved (`MovedIn`, MOTION_1: reduction from potency to act), not A-series change (CHANGE_1) and not the opaque general `Changes` (CHANGE_2); that a present acquisition is a being moved is the separate open bridge `PresentPassageIsBeingMoved`. Example: a thought arising in the reader now (not entertaining a question, then entertaining it). Non-example: having had a thought yesterday and still having it (a finished change, no present passage).",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.PresentAcquisitionIn",
+  "note": "Analyst formulation for the vat-robustness diagnostic (owner direction 2026-11-28, Lane 6), attribution deferred. See docs/notes/vat-robustness.md."
+}

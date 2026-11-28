@@ -1,0 +1,39 @@
+{
+  "id": "f2a1c6b0-7d3e-4b8a-9c51-6e0f2d4a9b17",
+  "label": "Brain in a vat: vat-robust and perceptual supports of the sensible-motion floor",
+  "date": "2026-11-28",
+  "statement_ids": [
+    "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67",
+    "981f3cb0-02bf-4861-a6f5-dcd9b2638181",
+    "150f4bc2-0652-4a38-807b-d9dc4b6b2ff5",
+    "39791943-cf40-498d-9c8f-d2062641a809",
+    "e97f584f-1a7a-48ab-a9fc-243c6f8d77cf",
+    "0dd8dfd1-5f97-4e69-b9de-ee0d0003fe4f",
+    "20ab4640-673f-49a4-9e4e-236f0f62c75e",
+    "d4653e5b-faad-4f09-82d6-cdbca4bcab6b",
+    "045b1258-a9dc-4745-99a3-4e18aa9c328a",
+    "8c406b05-97d3-4a12-8ac8-cdb0a57b86c1",
+    "99612449-7b1c-4e6b-ae22-c76cf017beff"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Lane 6, owner direction 2026-11-28. The brain-in-a-vat case is used as a robustness diagnostic, not as an objection. An unspecified possibility of perceptual error is not evidence against the sensible-motion floor fbc516c1. The vat hypothesis does not deny its content (a stimulated brain and a running computer are moved); it removes only the discriminating force of the perceptual warrant. Computed dependency map (frontier JSON at base 6a097c52f, bottleneck semantics and full structural expansion): 16 of 28 root routes need fbc516c1, all in the prima via and efficient-regress families, including the designated 3b0f4fa5. Ten quarta-via, fork, full-description, identity and q11 routes do not; seven of them need the open existential e7cbb87f (some actual thing does not live). Two concrete routes need the cogito population premise 56f68b40. No stage-1 derivation structurally needs fbc516c1. Typed bridge PRESENT_CHANGE_1 (present acquisition on time-indexed possession) to MOTION_1 (MovedIn), restricted to bearer-real respects. A bare CHANGE_2-to-MOTION_1 bridge is false on intended relational (Cambridge) instances. Transfer premises: 045b1258 (what is acquired within the present was earlier able: anti-Megarian) and 8c406b05 (a present passage from unexercised capacity to possession is a being moved). Two zero-axiom supports conclude fbc516c1. The first-personal support 5424b18c uses an arising occurrent-thought respect 981f3cb0 and bearer-reality of thought respects 39791943. The perceptual support 520c5979 uses perceiving 0dd8dfd1, veridicality 20ab4640 and bearer-reality of perceived respects d4653e5b. Both share the transfer pair. The variation datum 150f4bc2 with the onset premise e97f584f gives 981f3cb0, registered as a strength order. Six finite interpretations (89d14255): a disembodied thinker (veridicality fails, the thinker is moved) and static, at-at, Megarian, Cambridge and cessation-only interpretations, each needing one premise. Re-presentation probe (6f6bf871): the transfer pair with some bearer-real acquisition is equivalent to the floor content over free parameters, so that step alone would restate it, and no argument uses it alone. Both full supports are recoverable only through witnesses that are not intended models (a moved stone as a thinker, an unperceived motion as perceived), so neither is marked restates_conclusion. Finding: perception supplies at most an acquisition; MOTION_1 needs the same transfer pair on either support, so DISAMB-MOTION's 'holds on either reading' implicitly uses it. Replacing perception by thought change costs 39791943 and actual succession in thought, and removes dependence on 20ab4640, the only premise the vat targets.",
+  "blocker": "Open: warrant for actual succession in one's own thinking (981f3cb0), denied by McTaggart's later view that appearers do not change. A retorsion of an acquired denial is typable but misses a timelessly held denial. A discriminating test between 8c406b05 and the at-at rival 99612449: the rival denies it for perceived bodily change too, so it does not discriminate between the supports. e7cbb87f remains an external-world-type existential leaf of the quarta-via family. No certified strength difference for 981f3cb0 over 150f4bc2. No adapter from HasAt/CanBeAt to the untimed InAct/CanBe.",
+  "evidence": [
+    "35c6dda3-f65d-42b3-a05d-095e801f9ca8",
+    "520c5979-bc63-4c6b-ac1a-2f9452a89c21",
+    "5424b18c-3bc5-43b4-af1f-5150d4c49ca0",
+    "6f6bf871-5c5f-4bb0-a66c-4405587a722a",
+    "89d14255-3989-4c06-a346-c411fca5eaa0",
+    "cd8857dd-f90a-433d-87ed-1914352e9068"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5.5",
+      "effort": "high",
+      "date": "2026-11-28"
+    }
+  ]
+}

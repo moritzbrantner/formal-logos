@@ -1,0 +1,11 @@
+{
+  "id": "cd8857dd-f90a-433d-87ed-1914352e9068",
+  "label": "The subject's own thinking varies, from its arising thought",
+  "argument_id": "ca29c1c4-088f-450c-abaf-700d929288eb",
+  "challenge_module": "TruthCore.Results.Epistemology.VatRobustness.Challenge",
+  "solution_module": "TruthCore.Results.Epistemology.VatRobustness.Solution",
+  "theorem": "TruthCore.Results.Epistemology.VatRobustness.ownThoughtVariationOfAcquisition",
+  "comparator_config": "results/cd8857dd-f90a-433d-87ed-1914352e9068/comparator.json",
+  "status": "solution-present",
+  "description": "An arising thought is a variation of thinking. Registered as a strength order; Control.CessationOnly makes it strict. An instance, not a new derivation."
+}

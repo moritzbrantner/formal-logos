@@ -1,0 +1,11 @@
+{
+  "id": "520c5979-bc63-4c6b-ac1a-2f9452a89c21",
+  "label": "Something in this world is being moved, from veridical perception of an acquisition",
+  "argument_id": "60849964-2f3a-4f9a-836e-c064f4105b40",
+  "challenge_module": "TruthCore.Results.Epistemology.VatRobustness.Challenge",
+  "solution_module": "TruthCore.Results.Epistemology.VatRobustness.Solution",
+  "theorem": "TruthCore.Results.Epistemology.VatRobustness.movedOfPerception",
+  "comparator_config": "results/520c5979-bc63-4c6b-ac1a-2f9452a89c21/comparator.json",
+  "status": "solution-present",
+  "description": "The typed form of the floor item's observation warrant: the subject perceives a being acquiring a respect (EVIDENT_1); the perceiving is veridical, so the being acquires it within the present (PRESENT_CHANGE_1); the respect is bearer-real, so the being was earlier able to have it, and the passage is a being moved (MOTION_1). Perception alone supplies at most the acquisition; that it is a reduction from potency to act needs the same two transfer premises as the first-personal support. The vat scenario falsifies only the veridicality premise (Control.DisembodiedThinker). Conditional consequence only."
+}

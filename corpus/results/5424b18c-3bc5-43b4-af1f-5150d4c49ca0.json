@@ -1,0 +1,11 @@
+{
+  "id": "5424b18c-3bc5-43b4-af1f-5150d4c49ca0",
+  "label": "Something in this world is being moved, from the subject's own arising thought",
+  "argument_id": "8f0e8add-0ebb-42e1-8ce3-4d8aff26b303",
+  "challenge_module": "TruthCore.Results.Epistemology.VatRobustness.Challenge",
+  "solution_module": "TruthCore.Results.Epistemology.VatRobustness.Solution",
+  "theorem": "TruthCore.Results.Epistemology.VatRobustness.movedOfOwnThought",
+  "comparator_config": "results/5424b18c-3bc5-43b4-af1f-5150d4c49ca0/comparator.json",
+  "status": "solution-present",
+  "description": "The subject's thought arises within the present (EVIDENT_2, PRESENT_CHANGE_1), the thought respect is bearer-real, so the subject was earlier able to have it; the passage from that unexercised capacity to possession is a being moved (the sense bridge to MOTION_1). So something, the thinker, is being moved in the respect of its thinking. No premise mentions perception or bodies, so the support survives the brain-in-a-vat scenario; it shares both transfer premises with the perceptual support. Conditional consequence only; it gives the floor content, not its 'evident to the senses' warrant, and establishes no premise."
+}
