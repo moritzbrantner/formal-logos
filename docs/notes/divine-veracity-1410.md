@@ -589,6 +589,20 @@ that extension and actual cognition, not whether a finite human lacks divine
 perfection. The source's proposed derivation must be assessed as a package,
 without silently replacing it with the weaker premises that our rival satisfies.
 
+Formal boundary (#2190 review). The registered derivation `7464d5a7` takes the
+grounds `G`, and with them the `Defect` predicate, as a theorem parameter. Some
+choice of grounds satisfies both of its premises exactly when `7dd8a624` holds
+(`defectsRepresentationIff`, an unregistered boundary lemma). Its witness reads
+`Defect` as the false assents themselves. That is not an intended model of the
+general cognitive defect that DEF 3d69a2b8 records. Under that meaning
+`GodDefectFree` is strictly stronger than accuracy, and premises (1)-(3) above
+are its own warrant family. So the lemma shows only that the Lean encoding does
+not fix the generality of `Defect`. The derivation discriminates exactly as far
+as `GodDefectFree` is warranted for general defect. Unlike `88e2451e`, whose
+disquotational witness is an intended model of its content and assent
+parameters, `7464d5a7` does not carry the `restates_conclusion` marker, and it
+remains substantive conditional support for `7dd8a624`.
+
 ### Error channels and the strongest standing weaker-premise rival
 
 An intellect may genuinely aim at truth and accurately recognize its own
@@ -1530,8 +1544,9 @@ second clause equivalent to the truth of each assent; the invariant-content
 control already admits such contents. This is the defect
 `unrestrictedRepresentationIff` diagnoses, one level up. So `88e2451e`
 re-presents accuracy, and the DOXASTIC_BELIEF_1 to DOXASTIC_BELIEF_2 bridge
-carries no warrant beyond it. The frontier's computed closure of `7dd8a624`
-through it records no further warrant. The calibration would discriminate
+carries no warrant beyond it. Its `restates_conclusion` marker (#2190) names
+`fixedContentRepresentationIff`, so the frontier closes `7dd8a624` through it
+only by rule (d), when both premises are closed. The calibration would discriminate
 only with the content theory and assent relation pinned to an independently
 interpreted theory shared with another route, for example the
 DivineVeracityContent1410 interpretation of the assertion route, together with
