@@ -1,0 +1,9 @@
+{
+  "id": "ba4702f1-551f-475a-985b-af811df6a1d9",
+  "label": "DESIRABLE_3: desirable for the bearer, the respects that ground betterness for its subject",
+  "term": "desirable for the bearer, prudential (DESIRABLE_3)",
+  "definition": "DESIRABLE_3: desirability for the bearer as a subject: the respects whose presence and absence ground betterness for a subject, so that every betterness has a respect of difference and respect dominance makes a life better for its subject. Lean: the structure DesirabilityPrudential with the fields grounds and dominance over BetterFor.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.ExperienceMachine.DesirabilityPrudential",
+  "note": "Analyst sense for the welfare side of the experience machine, attribution deferred. It is the sense in which the stay-out verdict and the transfer statements bear on desirability. It concerns the conscious bearer's own good; q.5 a.1's omnia appetunt suam perfectionem also covers the natural appetite of non-cognitive things, which this sense does not."
+}

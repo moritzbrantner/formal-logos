@@ -1,0 +1,32 @@
+{
+  "id": "b7c917bd-66f8-4c60-b1a6-395ead48f06d",
+  "label": "Desirable in a respect: bare parameter, as having the perfection, or for the bearer",
+  "term": "desirable in a respect",
+  "term_label": "DESIRABLE",
+  "sense_definition_ids": [
+    "e63157b3-b44d-42f0-8325-a22fdfa7e4ed",
+    "9029a7bf-ecb7-474b-a17b-d2673b3c55f8",
+    "ba4702f1-551f-475a-985b-af811df6a1d9"
+  ],
+  "resolution": "Whose appetite and what presupposition 'desirable' carries is the reading choice. DESIRABLE_1 (bare parameter) is what q.5's DesirableIn is in Lean; the experientialism statements, the halves of desirable insofar as PERFECT_1 and the generic comparison conjuncts use it, and their finding that experientialism is jointly satisfiable with each half alone (controls rows 2 and 3) holds only in this sense. DESIRABLE_2 (as having the perfection) is the gloss of DEF-DESIRABLE-IN-A-PERFECTION read as a presupposition: under it, with the perfect-in-act reading, the backward half follows (comparison conjunct 13), and controls row 3 violates it. DESIRABLE_3 (for the bearer, grounding betterness for a subject) is the sense in which the stay-out verdict bears on desirability. The same-profile transfer bridge is the explicit passage from DESIRABLE_3 to the q.5 parameter: the refutation of experientialism lists it as a sense bridge, so its conclusion concerns the desirability that satisfies the bridge. q.5 a.1 co. 'omnia appetunt suam perfectionem' includes natural appetite in non-cognitive things, so no record identifies the q.5 parameter with DESIRABLE_3 beyond that bridge. No other step passes between senses.",
+  "senses": [
+    {
+      "id": "9104f6c2-4046-45ac-abc5-7144cba2b4f3",
+      "label": "DESIRABLE_1",
+      "definition_id": "e63157b3-b44d-42f0-8325-a22fdfa7e4ed",
+      "lean_declaration": "TruthCore.Ethics.ExperienceMachine.DesirabilityBare"
+    },
+    {
+      "id": "b5370094-a550-4a69-9f00-cd7d9e35e62e",
+      "label": "DESIRABLE_2",
+      "definition_id": "9029a7bf-ecb7-474b-a17b-d2673b3c55f8",
+      "lean_declaration": "TruthCore.Ethics.ExperienceMachine.DesirabilityAsHaving"
+    },
+    {
+      "id": "99c28ef2-dc78-4359-9e75-efa34505ca35",
+      "label": "DESIRABLE_3",
+      "definition_id": "ba4702f1-551f-475a-985b-af811df6a1d9",
+      "lean_declaration": "TruthCore.Ethics.ExperienceMachine.DesirabilityPrudential"
+    }
+  ]
+}

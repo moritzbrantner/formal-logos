@@ -12,18 +12,18 @@ open TruthCore.Latin.Aquinas.SummaTheologiae TruthCore.Ethics.ExperienceMachine
 open TruthCore.Logic.StrengthComparison
 
 /-- Near-transcription (instantiation): the stay-out verdict on two lives with the
-same experiential profile, with the transfer bridge, gives a respect in which one
-is desirable and the other is not, which experientialism excludes. Conjunct 8 of
-`ExperienceMachineComparison` shows that the premise bundle, with the lives and
-the betterness relation existentially closed, is equivalent to the conclusion: the
-verdict is exactly a counterexample to experientialism, and all evidential weight
-lies in the verdict and the bridge. -/
+same experiential profile, with the same-profile transfer bridge, gives a respect in
+which one is desirable and the other is not, which experientialism about
+desirability excludes. Conjunct 8 of `ExperienceMachineComparison` shows that the
+premise bundle, with the lives and the betterness relation existentially closed, is
+equivalent to the conclusion: the verdict is exactly a counterexample, and all
+evidential weight lies in the verdict and the bridge. -/
 theorem experientialismFailsFromStayOut {Being Perfection Profile : Type}
     (experience : Being → Profile) (DesirableIn : Being → Perfection → Prop)
     (BetterFor : Being → Being → Prop) (real machine : Being)
     (hSame : SameExperience experience real machine)
     (hVerdict : StayOutVerdict BetterFor real machine)
-    (hBridge : BetterRequiresRespectDifference BetterFor DesirableIn) :
+    (hBridge : SameProfileBetterRequiresRespectDifference experience BetterFor DesirableIn) :
     ExperientialismFails experience DesirableIn := by
   sorry
 

@@ -1,6 +1,6 @@
 {
   "id": "68d2ed4e-ca47-435f-81d5-77d569a7f347",
-  "label": "Desirable-insofar-as-perfect gives its forward half",
+  "label": "Desirable insofar as PERFECT_1 gives its forward half",
   "argument_id": "c5a4cf7c-9992-45c7-ad62-91f5aa500606",
   "challenge_module": "TruthCore.Results.Ethics.ExperienceMachine.Challenge",
   "solution_module": "TruthCore.Results.Ethics.ExperienceMachine.Solution",

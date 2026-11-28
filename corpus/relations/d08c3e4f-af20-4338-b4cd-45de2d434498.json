@@ -1,0 +1,10 @@
+{
+  "id": "d08c3e4f-af20-4338-b4cd-45de2d434498",
+  "label": "Test by the experience-machine comparison of the q.5 goodness-from-desirability argument",
+  "subject_kind": "argument",
+  "subject_id": "19b4aafd-0c0a-4e7b-a319-578abef6e5fa",
+  "predicate": "tests",
+  "object_kind": "argument",
+  "object_id": "a5a50fe3-80c4-51ca-8b9e-80886a66424e",
+  "note": "Conjunct 14: with either half of desirable insofar as PERFECT_1 in place of the biconditional, the argument's other two premises do not entail goodness as actuality; this is the reason recorded in a5a50fe3's strong_version_needed."
+}

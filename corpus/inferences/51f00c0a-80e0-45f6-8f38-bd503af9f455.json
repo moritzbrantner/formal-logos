@@ -1,6 +1,6 @@
 {
   "id": "51f00c0a-80e0-45f6-8f38-bd503af9f455",
-  "label": "Exact difference of desirable-insofar-as-perfect over its backward half (inference)",
+  "label": "Exact difference of desirable insofar as PERFECT_1 over its backward half (inference)",
   "input_statement_ids": [],
   "output_statement_id": "f5c23139-9785-4b93-b40e-e8724d086e27",
   "rule": "split a pointwise biconditional into its two directions",

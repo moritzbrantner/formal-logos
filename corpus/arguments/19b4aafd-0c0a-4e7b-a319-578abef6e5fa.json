@@ -6,13 +6,13 @@
   "inference_ids": [
     "b61d5bd3-d5e0-48e9-a9b0-eeec36337bb6"
   ],
-  "meaning": "Premise-free comparison. The exact price of holding q.5's desirability biconditional together with experientialism is that perfection supervenes on experience; so the coherence of the machine case (same profile, a perfection one life has and the other lacks), not its verdict, already makes the two contraries. Given the case, the biconditional with respect dominance predicts the stay-out verdict and experientialism with the transfer bridge forbids it. Experientialism conflicts with each half of the biconditional only together with the case: with the forward half it makes the machine life desirable in the respect it lacks, with the backward half it makes the real life not desirable in the respect it has. Conjunct 8 is the re-presentation probe for the refutation result. Nothing here establishes any premise or the verdict.",
+  "meaning": "Premise-free comparison, for experientialism stated of q.5's DesirableIn (DESIRABLE_1). The exact price of holding q.5's biconditional together with it is that perfection supervenes on experience; this is near-definitional, since the biconditional identifies desirability with perfection. If both theses are read as necessary, ranging over possible lives, the machine case's possibility makes them contraries; the Lean conjunct takes the case facts as holding of two bearers in the domain. Given the case, the biconditional with respect dominance predicts the stay-out verdict, and experientialism with the same-profile bridge forbids it. Together with the case, experientialism plus the forward half forces a violation of the backward half at the machine life, and experientialism plus the backward half forces a violation of the forward half at the real life; each half alone is jointly satisfiable with experientialism and the case (controls rows 2 and 3, DESIRABLE_1 only; under the as-having sense DESIRABLE_2 the backward half follows, conjunct 13). Welfare experientialism (the experience requirement) is refuted by the verdict without a bridge, meets q.5 only through respect dominance, and yields experientialism about desirability only through the converse same-profile transfer. The pinned per-respect verdict is exactly one instance of each half at the case. Conjunct 8 is the re-presentation probe for the refutation result; conjunct 14 certifies that the q.5 derivation a5a50fe3 needs both halves. Nothing here establishes any premise or the verdict.",
   "definition_ids": [
     "2ac9b4f7-1019-4795-ba51-ea05fa7ae54b",
     "8645429d-e970-46a8-a0fc-5b02949bceaf",
     "918ec28e-5b8a-4642-8e0c-d4b1098851e3",
-    "661ad6ef-309b-5334-b770-bfbf173a6784",
-    "bf9ced33-dbd9-5921-99ef-e1e92fa7e063"
+    "bf9ced33-dbd9-5921-99ef-e1e92fa7e063",
+    "e63157b3-b44d-42f0-8325-a22fdfa7e4ed"
   ],
   "disambiguation_ids": [
     "b4099355-0e3b-510a-9398-8ef97b4881b1"

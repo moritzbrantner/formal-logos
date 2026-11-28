@@ -9,12 +9,15 @@
     "0f73882f-e343-41db-b69c-944d3e6478ff",
     "c94b13c5-e51e-47b1-a2a4-3dd8b9e9158e",
     "7391aaac-7447-459f-b869-d3c7db4c1c36",
-    "9c2cd0fb-503f-49d6-a693-865c24393058"
+    "9c2cd0fb-503f-49d6-a693-865c24393058",
+    "4441b345-59ce-48cb-905c-87c5159e53a2",
+    "9182f3de-4d69-4fef-8446-02d1007b56f6",
+    "a35d1358-a3e1-4f65-99c0-c5767929486b"
   ],
   "date": "2026-11-28",
   "kind": "derivation",
   "outcome": "succeeded",
-  "summary": "Exhibit-map lane 2. Recorded experientialism (desirability in each respect factors through the experiential profile, Mathlib Function.FactorsThrough) as alternative_to 060e7a1a. Premise-free comparison: q.5's biconditional and experientialism are jointly satisfiable exactly when perfection supervenes on experience, so the coherence of the machine case (same profile, a perfection one life lacks) already makes them contraries; with respect dominance the biconditional predicts the stay-out verdict, and with the transfer bridge experientialism forbids it. Experientialism conflicts with neither half alone (hedonism with the backward half, presentational experientialism with the forward half: controls rows 2 and 3). The refutation of experientialism from same experience, the verdict and the bridge is declared a near-transcription: comparison conjunct 8 proves the premise bundle, existentially closed over lives and betterness, equivalent to its conclusion, so the evidential weight is the verdict's. The verdict also holds in a partial-experientialist model denying the backward half and in a restricted model denying the forward half (rows 4 and 5): it supports the existential core 'some real perfection makes a desirability difference with experience fixed', not either half universally. The two halves are registered as weak versions with certified exact differences. The case does not bear on ff35f485, which no encoding here uses. Strongest objection recorded: status-quo bias / reversed machine (De Brigard 2010, Weijers 2014, unread), targeting the verdict premise; it would undercut the verdict, not rebut q.5. frontier-diff: no change. See docs/notes/experience-machine.md.",
+  "summary": "Exhibit-map lane 2, repaired after the independent challenge of 42254068a. Recorded experientialism about q.5 desirability (DESIRABLE_1 factors through the experiential profile, Mathlib Function.FactorsThrough) as alternative_to 060e7a1a, kept distinct from welfare experientialism (the experience requirement about betterness for a subject), which yields it only through an OPEN converse same-profile transfer, is jointly satisfiable with q.5, the case and the bridge, and is refuted by same experience and the verdict alone. Added DISAMB DESIRABLE (bare parameter, as having the perfection, for the bearer). Premise-free comparison: q.5's biconditional and the rival are jointly satisfiable exactly when perfection supervenes on experience (near-definitional); with the case facts in the domain they are not jointly true; with respect dominance the biconditional predicts the stay-out verdict, and with the same-profile bridge the rival forbids it. With the case, each half plus the rival forces a violation of the other half, and each half alone is jointly satisfiable with the rival and the case on DESIRABLE_1; under DESIRABLE_2 the backward half follows. The refutation of the rival is a near-transcription (conjunct 8). The verdict with the bridge pins no respect (controls row 7): only a separate pinned verdict instantiates the halves, one each. The verdict entails neither half (rows 4 and 5). Both halves are registered as weak versions with certified exact differences; a5a50fe3 records strong_version_needed, certified by conjunct 14. Two objections to the verdict are recorded as attacks (non-prudential values; status-quo bias), both unread like the verdict. frontier-diff: no change. See docs/notes/experience-machine.md.",
   "evidence": [
     "39364840-21f8-49aa-b138-77c73259166c",
     "c7ace51f-7bb6-4590-b04a-93f7ef10de50",
@@ -24,10 +27,17 @@
     "af8859a4-d87f-4a25-989b-823f48100573",
     "aa54797d-5f45-4eb9-991a-9609456b7429"
   ],
-  "blocker": "The case-based support is conditional on three OPEN inputs: the stay-out verdict (contested by unread reversed-machine data), the transfer bridge from person-level betterness to q.5 per-perfection desirability, and the same-profile stipulation (fails if profiles are individuated by content). Next tests: read the debunking data; a degree-valued bridge; record a composite welfare rival to the backward half if its warrant is read; add strong_version_needed to a5a50fe3 (outside this batch's ownership).",
+  "blocker": "The case-based support is conditional on OPEN inputs: the stay-out verdict (attacked by two unread objections), the same-profile transfer bridge from DESIRABLE_3 to the q.5 parameter, the same-profile stipulation, and, for any instance of either half, the separate pinned verdict. Closure hazard: while the rival is 060e7a1a's only alternative, a counted refutation would defend 060e7a1a under rule (c) although the verdict entails neither half. Next tests: read the objection data; a degree-valued bridge; record the joint-necessity hybrid against F and the disjunctive partial view against B once their warrant is read.",
   "workers": [
     {
       "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-28"
+    },
+    {
+      "role": "repair",
       "provider": "claude",
       "model": "claude-opus-5-5",
       "effort": "high",

@@ -6,13 +6,13 @@
   "inference_ids": [
     "16028a02-ae43-456f-83de-b5db2fe1bf3e"
   ],
-  "meaning": "Joint models on one finite carrier for each side: q.5's biconditional with the stay-out verdict (row 1), and experientialism with the case facts and indifference between the two lives (rows 2 and 3). Rows 4 and 5 show that the stay-out verdict is also satisfied by a model that denies the backward half (partial experientialism) and by one that denies the forward half (restricted), so the verdict discriminates experientialism from both halves' common core but certifies neither half universally. Row 2 also shows that hedonism proper is compatible with the backward half. Omission controls for the refutation: row 2 (no verdict), row 6 (no bridge), row 2's real/drab pair (different profiles). The betterness relation is set to strict respect dominance, so the transfer statements hold by construction there; models witness satisfiability of these finite interpretations only and refute no position.",
+  "meaning": "Joint models on one finite carrier, DESIRABLE_1 throughout: q.5's biconditional with the stay-out verdict (row 1), and experientialism with the case facts where the stay-out verdict fails (rows 2 and 3; there the failure replays comparison conjunct 5 with the bridge built into the dominance betterness). Rows 4 and 5 show that the stay-out verdict does not entail either half: disjunctive partial experientialism denies the backward half and joint-necessity hybridism the forward half, and both give the verdict. Row 7 shows that the verdict with the bridge does not pin the respect of difference to the case's perfection. Row 8 shows welfare experientialism jointly satisfiable with q.5, the case facts and the bridge. Row 2 shows hedonism proper compatible with the backward half where felt pleasure is counted as a had perfection. Omission controls for the refutation: row 2 (no verdict), row 6 (no bridge), row 2's real/drab pair (different profiles). Models witness satisfiability of these finite interpretations only and refute no position.",
   "definition_ids": [
     "2ac9b4f7-1019-4795-ba51-ea05fa7ae54b",
     "8645429d-e970-46a8-a0fc-5b02949bceaf",
     "918ec28e-5b8a-4642-8e0c-d4b1098851e3",
-    "661ad6ef-309b-5334-b770-bfbf173a6784",
-    "bf9ced33-dbd9-5921-99ef-e1e92fa7e063"
+    "bf9ced33-dbd9-5921-99ef-e1e92fa7e063",
+    "e63157b3-b44d-42f0-8325-a22fdfa7e4ed"
   ],
   "disambiguation_ids": [
     "b4099355-0e3b-510a-9398-8ef97b4881b1"

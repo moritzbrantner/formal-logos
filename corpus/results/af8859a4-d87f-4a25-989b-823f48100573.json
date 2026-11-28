@@ -1,6 +1,6 @@
 {
   "id": "af8859a4-d87f-4a25-989b-823f48100573",
-  "label": "Exact difference of desirable-insofar-as-perfect over its forward half",
+  "label": "Exact difference of desirable insofar as PERFECT_1 over its forward half",
   "argument_id": "3181065b-bc8b-4d5e-8cc2-c700d37c053d",
   "challenge_module": "TruthCore.Results.Ethics.ExperienceMachine.Challenge",
   "solution_module": "TruthCore.Results.Ethics.ExperienceMachine.Solution",
