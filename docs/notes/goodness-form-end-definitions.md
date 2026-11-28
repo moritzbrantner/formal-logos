@@ -843,12 +843,15 @@ voluntarist bullet-biting. Its target is invariance. Its mechanism is that
 goodness is constituted by the will, so a variation in will is a variation in
 goodness. Its independent justification is unrestricted sovereignty: nothing
 distinct from the divine will constrains it. The voluntarist model shows that
-this rival is formally consistent. It pays by making "God is good" trivially
-true, since goodness is whatever God approves. It also conflicts with divine
-simplicity and the priority of intellect in the case's own theology, but that
-conflict does not refute it for a non-Thomist theist. Provisional assessment:
-prima facie warrant from the knife intuition alone, an unrefuted but costly
-rival, and kept open.
+this rival is formally consistent. The classic triviality worry ("God is
+good" would only say that God approves himself) is not a checked price here.
+It would need two further premises that are not encoded: that God is among the
+evaluated bearers, and that God approves his own goodness. The encoded account
+says only that goodness coextends with approval. The rival also conflicts with
+divine simplicity and the priority of intellect in the case's own theology,
+but that conflict does not refute it for a non-Thomist theist. Provisional
+assessment: prima facie warrant from the knife intuition alone, an unrefuted
+rival whose cost relative to the case is that conflict, and kept open.
 
 **Nature-fixed variation (`cd616911`).** The statement is instance-neutral.
 Its warrant depends on the instance. For a human assessor, it is ordinary
@@ -888,10 +891,12 @@ nature-fixed profiles is the command and obligation to keep a promise, a
 natural-law-type act. The checked general fact (command-constituted
 obligation with command variation is not invariant) is a definitional
 substitution. The model witnesses only that the theory permits such
-variation. On Adams's view, God's loving nature would rule out varying a
-commanded natural-law obligation; that is the same nature-fixing move one
-level up, and it is not modeled. A variation in a ceremonial obligation would
-not tell Adams apart from Thomist positive divine law, which also varies.
+variation. A modified command theorist could reply, hypothetically and
+without attribution, that a loving divine nature rules out varying a commanded
+natural-law obligation. That would be the same nature-fixing move one level
+up, and it is not modeled. Whether Adams holds it is not checked; he remains
+an unread lead. A variation in a ceremonial obligation would not tell such a
+theory apart from Thomist positive divine law, which also varies.
 
 ### Is the dilemma exhaustive? The identity reply
 
@@ -998,25 +1003,30 @@ from the nature-fixed modal account and is not implied by it.
 - *(b) Plantinga-style property collapse.* Target: the identity of God with
   goodness. The first prong's mechanism is that if God is goodness and
   goodness is a property, God is a property and cannot be a person or a
-  cause. This is checked: the collapse needs the further identification of
-  the goodness by which God is good with the universal that good things
-  share. The property model has God identical with his goodness, that
-  goodness distinct from the universal, the universal a property and God not
-  one. That model shows only that the distinction is formally consistent. The
-  second prong says that all divine attributes become one, by transitivity
-  through God. It is met in the same way as triviality below, by distinct
-  presentations of one referent, and it is not separately encoded. A
+  cause. What is checked is a sufficient condition: identifying the goodness
+  by which God is good with the universal that good things share transports
+  the property predicate to God. This is not shown to be necessary. Any other
+  premise making God's goodness a property would also give the collapse. The
+  property model has God identical with his goodness, that goodness distinct
+  from the universal, the universal a property and God not one. It shows only
+  that identity of God with his goodness does not by itself make God a
+  property, and that the distinction is formally consistent. The second prong
+  says that all divine attributes become one, by transitivity through God. A
+  reply by distinct senses or presentations of one referent is a candidate,
+  but it is **not encoded**. `PropertyPresentation` relates referents to
+  extensions and has no sense or presentation layer. So this prong is open. A
   positive account of subsistent, non-universal goodness is open. The corpus
   has participation vocabulary for esse but none for analogical predication
   of goodness. Provisional standing: the objection is relocated to whether
   that distinction can be given content, and it is neither defeated nor
   established.
-- *(c) Others.* Triviality ("God is good" would mean "God is God") is met by
-  the sense/reference distinction already encoded (`PropertyPresentation`:
-  distinct presentations can denote one referent). The regress "what makes
+- *(c) Others.* Triviality ("God is good" would mean "God is God") is open.
+  The candidate reply is a sense/reference distinction, which is not encoded:
+  `PropertyPresentation` has referents and extensions but no sense or
+  presentation layer, so it does not answer this. The regress "what makes
   the nature good?" is answered conditionally by the q.5 route to `e0dae79f`
   (good as actuality, God maximal in actuality). No further substantive
-  objection is identified.
+  objection is identified; (b)'s second prong and (c)'s triviality remain open.
 
 ### Fit with the Catholic case
 
@@ -1027,11 +1037,20 @@ apart (DISAMB `f5b1a1e9`). `6cc47d1b` uses sense 2, goodness as due actuality.
 unrestricted actuality. On sense 2, the divine assessor approves exactly the
 due actualities (`79ba9d77`) only if God's approval is read as due-actuality
 approval. On the convertibility reading, God approves or loves every
-actuality (ST I q.20 a.2 is an unread lead). Then the divine approval
-account fails against due-actuality goodness, and `9134209f` holds through its
-`50d8be94` disjunct, not through `79ba9d77`. The weak premise holds on either
-reading, so "the weak premise route applies" survives. The claim that the
-divine assessor is a nature-fixed tracker of due actuality is sense-relative.
+actuality (ST I q.20 a.2 is an unread lead). Unrestricted approval alone
+establishes neither disjunct of `9134209f`. The controls check this in the
+unrestricted model: approval of every actual perfection, goodness as mere
+actuality, the artifact due standards. There the approval account is correct,
+so `50d8be94` fails, and the knife's actual but non-due mass blocks
+coextension with due actuality, so `79ba9d77` fails too. The failure disjunct
+follows only with two further inputs, both checked as a general conjunct: the
+due-actuality thesis and an actual non-due perfection. The due thesis is the
+route's own conclusion, so using it here would be circular; on this reading
+the weak premise needs independent support. The weak premise route therefore
+applies straightforwardly on the due-approval reading of the divine assessor.
+On the convertibility reading it is conditional on that support. The claim
+that the divine assessor is a nature-fixed tracker of due actuality is
+sense-relative.
 
 On this reading, obligation belongs to law as an ordinance of reason, and the
 eternal law is in the divine intellect. Natural-law obligations follow from
@@ -1039,7 +1058,7 @@ natures and do not vary under command. Positive divine law (for example
 ceremonial precepts) can vary. The relevant places are ST I q.6, I q.19, I-II
 q.90 a.1, q.93, q.94 a.5 and q.100 a.8. They are unread leads, and nothing
 is attributed to them here. The case therefore does not depend on a command
-theory, which would make `e0dae79f` trivial.
+theory.
 
 ### Not established; next tests
 

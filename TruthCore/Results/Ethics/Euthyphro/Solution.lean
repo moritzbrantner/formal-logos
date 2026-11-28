@@ -137,7 +137,7 @@ theorem bundleIffApprovalFails {f : Frame} {s : DefinitionSpace f} (m : ProfileF
 theorem controls : Controls := by
   refine ⟨?robust, ?stable, ?equivalence, ?rigid, ?adamsPrice, ?divine, ?human, ?coincident,
     ?voluntarist, ?adams, ?adamsWitness, ?divineSingleton, ?bundle, ?transferEquivalent,
-    ?dueGivesWeak⟩
+    ?dueGivesWeak, ?unrestrictedFails, ?unrestrictedModel⟩
   case robust =>
     intro f s m hRobust w v hSame x p
     exact (hRobust w x p).trans
@@ -258,6 +258,19 @@ theorem controls : Controls := by
     rcases hExcludedMiddle (CorrectAccount s s.approvalAccount) with hCorrect | hFails
     · exact Or.inr fun x p => (hCorrect x p).symm.trans ((hDue x p).trans (s.dueMeaning x p).symm)
     · exact Or.inl hFails
+  case unrestrictedFails =>
+    intro f s hApproves hDue ⟨x, p, hHas, hNotDue⟩ hCorrect
+    have hGood : f.GoodIn x p :=
+      (hCorrect x p).2 ((s.approvalMeaning x p).2 ((hApproves x p).2 hHas))
+    exact hNotDue ((hDue x p).1 hGood).1
+  case unrestrictedModel =>
+    have hNotCoincides : ¬ ApprovalCoincidesWithDue unrestrictedSpace :=
+      fun h => ((h .knife .mass).1 trivial).1
+    have hNotFails : ¬ ApprovalAccountFails unrestrictedSpace := fun h => h (fun _ _ => Iff.rfl)
+    refine ⟨fun _ _ => Iff.rfl, hNotFails, hNotCoincides, ?_⟩
+    rintro (h | h)
+    · exact hNotFails h
+    · exact hNotCoincides h
   case transferEquivalent =>
     intro f s m hInvariant hVaries
     have hNot := approvalNotGroundFromInvariance m hInvariant hVaries

@@ -212,6 +212,26 @@ def exactSpace : DefinitionSpace (artifactWithGood false) where
   featureMeaning := fun _ _ => Iff.rfl
   approvalMeaning := fun _ _ => Iff.rfl
 
+/-- Unrestricted approval: the assessor approves every actual perfection, and
+goodness is mere actuality (`surplusArtifact`). Due standards are the artifact
+ones, so the knife's actual mass is not due. -/
+def unrestrictedSpace : DefinitionSpace surplusArtifact where
+  Candidate := Proposal
+  denotes := fun d x p => match d with
+    | .due => artifactGood x p
+    | .feature => artifactHas x p
+    | .approval => artifactHas x p
+    | .other => x = .knife ∧ p = .mass
+  admissible := fun d => d ≠ .other
+  dueAccount := .due
+  featureAccount := .feature
+  approvalAccount := .approval
+  featureCriterion := fun _ p => artifactHas .knife p
+  approves := artifactHas
+  dueMeaning := fun _ _ => Iff.rfl
+  featureMeaning := fun _ _ => Iff.rfl
+  approvalMeaning := fun _ _ => Iff.rfl
+
 /-- Profile `true` gives the knife its edge; profile `false` is the base. -/
 def edgedHas (w : Bool) (x : Bearer) (p : Perfection) : Prop :=
   artifactHas x p ∨ (w = true ∧ x = .knife ∧ p = .edge)
@@ -321,7 +341,10 @@ fixed approvals); the divine joint model's only nature-fixed profile is the
 base, so its modal conjuncts are degenerate; and the premise bundle of the
 extensional step (modal failure plus the transfer bridge) is equivalent to the
 extensional failure, and, given invariance and variation, the bridge alone is;
-with excluded middle, the due thesis gives the weak approval premise.
+with excluded middle, the due thesis gives the weak approval premise. Unrestricted
+approval (of every actual perfection) gives the failure disjunct only together with
+the due thesis and an actual non-due perfection; in the unrestricted model, where
+goodness is mere actuality, both disjuncts of the weak premise fail.
 These are formal interpretations, not metaphysical possibility claims. -/
 def Controls : Prop :=
   (∀ {f : Frame} {s : DefinitionSpace f} (m : ProfileFamily s),
@@ -367,6 +390,11 @@ def Controls : Prop :=
       GoodnessInvariantUnderApprovalVariation m → ApprovalVariesWithNaturesFixed m →
         (ApprovalCorrectnessTransfers m ↔ ApprovalAccountFails s)) ∧
   (∀ {f : Frame} (s : DefinitionSpace f), ExcludedMiddle → DueActualityThesis f →
-      ApprovalFailsOrCoincidesWithDue s)
+      ApprovalFailsOrCoincidesWithDue s) ∧
+  (∀ {f : Frame} (s : DefinitionSpace f), (∀ x p, s.approves x p ↔ f.Has x p) →
+      DueActualityThesis f → (∃ x p, f.Has x p ∧ ¬ Due f x p) → ApprovalAccountFails s) ∧
+  ((∀ x p, unrestrictedSpace.approves x p ↔ surplusArtifact.Has x p) ∧
+    ¬ ApprovalAccountFails unrestrictedSpace ∧ ¬ ApprovalCoincidesWithDue unrestrictedSpace ∧
+    ¬ ApprovalFailsOrCoincidesWithDue unrestrictedSpace)
 
 end TruthCore.Ethics.Euthyphro

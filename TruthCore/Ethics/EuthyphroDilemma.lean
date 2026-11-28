@@ -218,7 +218,8 @@ def collapseModel : PropertyFrame where
 /-- Controls for the coverage question. General conjuncts: identity with a
 necessary nature leaves goodness fixed across nature profiles; identity with
 approval following nature gives the literal horn 1 ("approved because good"); the property
-collapse needs the identification of God's goodness with the shared universal.
+collapse follows from (sufficient condition) the identification of God's goodness with
+the shared universal, and identity of God with his goodness alone does not give it.
 Finite conjuncts: in the identity model the literal horn 1 holds, literal
 horn 2 fails, and the consequence-reading horn 1 fails; a dependent-nature model
 (goodness is God's nature, which is not God but depends on him: neither
