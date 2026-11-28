@@ -7,7 +7,7 @@
     "179d4557-bda1-59c4-938a-b91e9974a27f",
     "3055e6f1-5de7-5c32-9b6f-d023d0c82025"
   ],
-  "resolution": "Sufficient reason is read in the bare sense (DEF-PSR-STRENGTH-REASON) in every coverage formulation. The necessitating sense (DEF-PSR-REASON-NECESSITATING) appears only as the separately listed hypothesis Necessitating. The results never pass from one to the other: the collapse core lists Necessitating as a member, and the model ground true satisfies the other members without it. Which sense a source or a worldview intends is not decided here.",
+  "resolution": "Sufficient reason is read in the bare sense (DEF-PSR-STRENGTH-REASON) in every coverage formulation. The necessitating sense (DEF-PSR-REASON-NECESSITATING) appears only as the separately listed hypothesis Necessitating. The results never pass from one to the other: the collapse core lists Necessitating as a member, and the model ground true satisfies the other members without it. Which sense a source or a worldview intends is not decided here. The law fork of #2151 (statement b07f01e7) relates the two senses in a premise-free control: under a fact that tracks a selected law, a reason fixes the law exactly when it necessitates the tracking fact at that pair, so in a Necessitating arena every admitted reason for such a fact fixes the law, while its matched arena admits a reason in the bare sense that is not necessitating and does not fix the law.",
   "term_label": "SUFFICIENT_REASON",
   "senses": [
     {
