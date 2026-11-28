@@ -3,10 +3,10 @@
   "label": "Permits: occurs though preventable versus allowing a collection of evils",
   "term": "permits",
   "term_label": "PERMITS",
-  "resolution": "PERMITS_1 is Rowe's: the event occurs and the being could prevent it. PERMITS_2 is the recorded ad 1 sense: allowing the fixed collection of evils to be in one's works, distinct from ability to prevent. Willing to permit (ST I q.19 a.9 ad 3) is a third notion owned by issue #1456 and not formalized here. The event-level classical rule uses PERMITS_1; the recorded collective reading uses PERMITS_2; no argument passes between them.",
+  "resolution": "PERMITS_1 is Rowe's: the event occurs and the being could prevent it. PERMITS_2 is the recorded ad 1 sense: allowing the fixed collection of evils to be in one's works (Ad1Permits, read from the PermitsEvils parameter of the collective reading), distinct from ability to prevent. Willing to permit (ST I q.19 a.9 ad 3) is a third notion owned by issue #1456 and not formalized here. The event-level classical rule uses PERMITS_1; the recorded collective reading uses PERMITS_2; no argument passes between them.",
   "sense_definition_ids": [
     "f8752977-e71b-41ac-b4b1-40a06e0400c1",
-    "b4d64cab-bf94-5cd2-91cc-190b717c6e61"
+    "4b178876-7b6e-4a1c-ab5e-abf9b8edf0f5"
   ],
   "senses": [
     {
@@ -16,10 +16,10 @@
       "lean_declaration": "TruthCore.Ethics.PermissionRule.RowePermits"
     },
     {
-      "id": "523e77b5-629e-49c8-8f63-c007ef06bda2",
+      "id": "7cd61c24-0894-4f66-b358-12f973d4f905",
       "label": "PERMITS_2",
-      "definition_id": "b4d64cab-bf94-5cd2-91cc-190b717c6e61",
-      "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.GodDrawsGoodFromPermittedEvilsCollectivelyReading"
+      "definition_id": "4b178876-7b6e-4a1c-ab5e-abf9b8edf0f5",
+      "lean_declaration": "TruthCore.Ethics.PermissionRule.Ad1Permits"
     }
   ]
 }

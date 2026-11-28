@@ -1,17 +1,18 @@
 {
-  "id": "840b6eba-215f-4e2c-8ee5-cbc90e8f2cff",
-  "label": "Outweighing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_1 its event",
-  "paraphrase": "Analyst formulation, attribution deferred. OPEN bridge: every good drawn out of an event is strictly greater than that event's evil in Rowe's sense (GreaterGood). The recorded ad 1 readings do not say this.",
-  "lean_declaration": "TruthCore.Ethics.PermissionRule.DrawnGoodOutweighs",
+  "id": "a1f3c56f-c682-4f26-9334-033288389a72",
+  "label": "FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1",
+  "paraphrase": "Analyst formulation, attribution deferred. On Rowe's signature with Rowe's WhollyGood read as the bearer predicate: for every such being g and every intense suffering e that occurs although g could prevent it (PERMITS_1), g actually draws some good, a being's being good in some respect, out of e (DRAWS_GOOD_1). No comparison with the suffering, no dependence and no beneficiary is required. An event-level strengthening of the recorded per-subject ad 1 reading.",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.ClassicalPermissionRule",
   "definition_ids": [
     "f95a6853-108a-45f1-942d-1cc58a859d07",
+    "f8752977-e71b-41ac-b4b1-40a06e0400c1",
     "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
-    "ee9d4fbf-139a-41a5-9bce-3b545506b95e",
-    "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db"
+    "493ac7e4-15a2-4dae-a7dd-5010a28f9fd4"
   ],
   "disambiguation_ids": [
+    "563a7016-a69b-4847-8d76-cd7044bf4648",
     "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3",
-    "08bb6695-0431-4984-bad8-5e0a257b8b4a"
+    "ea334d66-e711-4a96-a68f-080ced61cc33"
   ],
   "connection_plan": {
     "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",

@@ -25,10 +25,12 @@ bearer predicate (shared carrier). All fields are supplied interpretations.
 
 Senses:
 * PERMITS_1 `RowePermits`: the event occurs and the being could prevent it.
-  Distinct from ad 1's allowing a collection of evils to be (`PermitsEvils`) and
-  from willing to permit (ST I q.19 a.9 ad 3, issue #1456).
+  PERMITS_2 `Ad1Permits`: ad 1's allowing a collection of evils to be (the
+  `PermitsEvils` parameter of the recorded collective reading). Willing to permit
+  (ST I q.19 a.9 ad 3, issue #1456) is a third notion, not formalized here.
 * DRAWS_GOOD_1 `ClassicalFrame.DrawsGood`: actual production of a good out of
-  the event. DRAWS_GOOD_2 `DrawsDependentGood`: produced, and preventing the
+  the event, an event-level analogue of the recorded ad 1 relation (which is per
+  evil-bearing subject or collective). DRAWS_GOOD_2 `DrawsDependentGood`: produced, and preventing the
   event would lose it (Rowe's `Cost`). DRAWS_GOOD_3 `DrawsBlockingGood`:
   dependent and strictly greater (`GreaterGood`), so a Rowe blocking cost.
 * OUTWEIGHS_1 `Outweighs` (Rowe's `GreaterGood`); OUTWEIGHS_2
@@ -56,6 +58,18 @@ structure ClassicalFrame (s : Sig) where
 
 /-- PERMITS_1: the event occurs although the being could prevent it. -/
 def RowePermits (s : Sig) (b : s.Being) (e : s.Event) : Prop := s.Occurs e ∧ s.CanPrevent b e
+
+/-- PERMITS_2: ad 1's allowing the collection of evils `E` to be, read from the
+supplied relation (the parameter of the recorded collective reading). -/
+def Ad1Permits {B : Type} (PermitsEvils : B → (B → Prop) → Prop) (g : B) (E : B → Prop) : Prop :=
+  PermitsEvils g E
+
+/-- Rowe's constraint restricted to greater-good costs and without the omniscience
+antecedent: every intense suffering a wholly good being permits has a cost of
+prevention that is a strictly greater good. -/
+def GreaterGoodPermissionConstraint (s : Sig) : Prop :=
+  ∀ g e, s.WhollyGood g → s.IntenseSuffering e → RowePermits s g e →
+    ∃ o, s.Cost g e o ∧ s.GreaterGood o e
 
 /-- OUTWEIGHS_1: Rowe's strictly greater, unreplaceable good. -/
 def Outweighs (s : Sig) (o : s.Outcome) (e : s.Event) : Prop := s.GreaterGood o e
@@ -87,21 +101,27 @@ def JustifyingPermissionRule (s : Sig) (F : ClassicalFrame s) : Prop :=
   ∀ g e, s.WhollyGood g → s.IntenseSuffering e → RowePermits s g e →
     ∃ y r, F.GoodIn y r ∧ DrawsBlockingGood s F g e y r
 
-/-- OPEN dependence bridge: every drawn good is one that preventing its event
-would lose. For an omnipotent drawer this holds only of goods that cannot be had
-without that very event. -/
+/-- OPEN dependence bridge, at permitted intense sufferings only: every good a
+wholly good being draws from an intense suffering it permits is one that
+preventing that suffering would lose. For an omnipotent drawer this holds only of
+goods that cannot be had without that very event. -/
 def DrawnGoodDependence (s : Sig) (F : ClassicalFrame s) : Prop :=
-  ∀ g e y r, F.DrawsGood g e y r → s.Cost g e (F.goodOutcome y r)
+  ∀ g e y r, s.WhollyGood g → s.IntenseSuffering e → RowePermits s g e →
+    F.DrawsGood g e y r → s.Cost g e (F.goodOutcome y r)
 
-/-- OPEN outweighing bridge (OUTWEIGHS_1): every drawn good is strictly greater
-than the evil it is drawn from. The recorded ad 1 readings do not say this. -/
+/-- OPEN outweighing bridge (OUTWEIGHS_1), at permitted intense sufferings only:
+every such drawn good is strictly greater than the evil it is drawn from. The
+recorded ad 1 readings do not say this; the interpretation of the per-subject
+claim adds that the good need not outweigh the evil. -/
 def DrawnGoodOutweighs (s : Sig) (F : ClassicalFrame s) : Prop :=
-  ∀ g e y r, F.DrawsGood g e y r → Outweighs s (F.goodOutcome y r) e
+  ∀ g e y r, s.WhollyGood g → s.IntenseSuffering e → RowePermits s g e →
+    F.DrawsGood g e y r → Outweighs s (F.goodOutcome y r) e
 
-/-- Weaker outweighing bridge (OUTWEIGHS_2). -/
+/-- Weaker outweighing bridge (OUTWEIGHS_2), at permitted intense sufferings only. -/
 def DrawnGoodOutweighsOrBalances (s : Sig) (F : ClassicalFrame s)
     (BN : s.Outcome → s.Event → Prop) : Prop :=
-  ∀ g e y r, F.DrawsGood g e y r → OutweighsOrBalances s BN (F.goodOutcome y r) e
+  ∀ g e y r, s.WhollyGood g → s.IntenseSuffering e → RowePermits s g e →
+    F.DrawsGood g e y r → OutweighsOrBalances s BN (F.goodOutcome y r) e
 
 /-- WHOLLY_GOOD_3 on the frame, with the sufferer link: the two stage-2 goodness
 predicates hold of Rowe's `WhollyGood`, and every being who suffers an occurring
@@ -206,14 +226,26 @@ Rowe-gratuitous suffering coexists with a wholly good omnipotent omniscient bein
 Rowe's constraint fails.
 (4) Without the rule: the linked ontological goodness holds and the constraint
 fails; no good is drawn (dependence and outweighing hold only vacuously).
-(5) Non-restatement: Rowe's constraint (and its refined form) holds through an
-equal-or-worse evil cost, while no productive relation and good-outcome map
-satisfy the rule together with even the weaker outweighing-or-balancing bridge
-(so neither derivation's premise bundle is equivalent to its conclusion).
-(6) The rule with both bridges gives the justifying rule, which gives the rule.
+(5) The constraint does not require the bridges: Rowe's constraint (and its
+refined form) holds through an equal-or-worse evil cost, while no productive
+relation and good-outcome map satisfy the rule with even the balancing bridge.
+Artifact: this works by emptying `GreaterGood` and the balance relation.
+(6) The rule with both bridges gives the justifying rule, which gives the rule;
+the justifying rule alone gives Rowe's constraint.
 (7) The event-level rule gives the recorded per-subject ad 1 reading; the
-converse fails when one subject suffers two events.
+converse fails when one subject suffers two events. The translation reads the
+reading's privative `Evil` in a subject as "subject of an intense suffering every
+wholly good being permits": an analyst bridge.
 (8) The recorded collective ad 1 reading holds while the event-level rule fails.
+Structural surrogate: the collective reading's permission and production
+relations are chosen freely, unlinked to the frame's `DrawsGood`.
+(10) Relocation shape (after the independent challenge's probe `r1_bundle_iff`):
+with the frame free, given a sufferer map and one outcome, the premises of the
+simplified-constraint derivation hold for some frame exactly when the
+greater-good-only constraint holds. The witness reads `DrawsGood` as "is a
+greater-good cost", which is not production; the derivation is therefore not a
+restatement under the intended-model test, and its support for the constraint is
+exactly as strong as the two bridges.
 (9) With balance-neutral drawn goods, the refined constraint holds and Rowe's
 simplified constraint fails. -/
 def PermissionRuleControls : Prop :=
@@ -230,7 +262,8 @@ def PermissionRuleControls : Prop :=
     ¬ DrawnGoodOutweighs _ (fireFrame burnOnly lionFedCost noOutcome noOutcome lionDraw) ∧
     TheisticBeingExists (fireSig burnOnly lionFedCost noOutcome noOutcome) ∧
     ¬ PermissionConstraintReading (fireSig burnOnly lionFedCost noOutcome noOutcome) ∧
-    GratuitousSufferingReading (fireSig burnOnly lionFedCost noOutcome noOutcome)) ∧
+    GratuitousSufferingReading (fireSig burnOnly lionFedCost noOutcome noOutcome) ∧
+    ¬ JustifyingPermissionRule _ (fireFrame burnOnly lionFedCost noOutcome noOutcome lionDraw)) ∧
   (ClassicalPermissionRule _ (fireFrame burnOnly noCost lionFedGreater noOutcome lionDraw) ∧
     LinkedOntologicalGoodness _ (fireFrame burnOnly noCost lionFedGreater noOutcome lionDraw) ∧
     ¬ DrawnGoodDependence _ (fireFrame burnOnly noCost lionFedGreater noOutcome lionDraw) ∧
@@ -247,7 +280,8 @@ def PermissionRuleControls : Prop :=
   (∀ (s : Sig) (F : ClassicalFrame s),
     (ClassicalPermissionRule s F ∧ DrawnGoodDependence s F ∧ DrawnGoodOutweighs s F →
       JustifyingPermissionRule s F) ∧
-    (JustifyingPermissionRule s F → ClassicalPermissionRule s F)) ∧
+    (JustifyingPermissionRule s F → ClassicalPermissionRule s F) ∧
+    (JustifyingPermissionRule s F → PermissionConstraintReading s)) ∧
   ((∀ (s : Sig) (F : ClassicalFrame s), ClassicalPermissionRule s F →
       TruthCore.Latin.Aquinas.SummaTheologiae.GodDrawsGoodFromEveryEvilReading
         s.WhollyGood (PermittedSufferer s F) F.GoodIn (SubjectDrawsGood s F)) ∧
@@ -266,6 +300,10 @@ def PermissionRuleControls : Prop :=
     ¬ DrawnGoodOutweighs _ (fireFrame burnOnly lionFedCost noOutcome noOutcome lionDraw) ∧
     RefinedPermissionConstraintReading (fireSig burnOnly lionFedCost noOutcome noOutcome)
       lionFedGreater ∧
-    ¬ PermissionConstraintReading (fireSig burnOnly lionFedCost noOutcome noOutcome))
+    ¬ PermissionConstraintReading (fireSig burnOnly lionFedCost noOutcome noOutcome)) ∧
+  (∀ (s : Sig) (subj : s.Event → s.Being) (o0 : s.Outcome),
+    (∃ F : ClassicalFrame s, F.Subject = subj ∧ ClassicalPermissionRule s F ∧
+        DrawnGoodDependence s F ∧ DrawnGoodOutweighs s F) ↔
+      GreaterGoodPermissionConstraint s)
 
 end TruthCore.Ethics.PermissionRule

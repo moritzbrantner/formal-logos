@@ -29,6 +29,11 @@ theorem outweighsGivesOrBalances (s : Sig) (F : ClassicalFrame s)
     DrawnGoodOutweighsOrBalances s F BN := by
   sorry
 
+/-- The justifying rule (FOR_SAKE_2) gives the rule (FOR_SAKE_1). -/
+theorem justifyingGivesRule (s : Sig) (F : ClassicalFrame s)
+    (hJ : JustifyingPermissionRule s F) : ClassicalPermissionRule s F := by
+  sorry
+
 theorem controls : PermissionRuleControls := by
   sorry
 

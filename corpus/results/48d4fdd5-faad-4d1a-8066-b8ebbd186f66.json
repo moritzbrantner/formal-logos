@@ -1,0 +1,11 @@
+{
+  "id": "48d4fdd5-faad-4d1a-8066-b8ebbd186f66",
+  "label": "Rowe's permission constraint, from FOR_SAKE_1 with dependence and outweighing",
+  "argument_id": "5daec6df-adf8-49ce-8227-e3f13fb7a966",
+  "challenge_module": "TruthCore.Results.Ethics.PermissionRule.Challenge",
+  "solution_module": "TruthCore.Results.Ethics.PermissionRule.Solution",
+  "theorem": "TruthCore.Results.Ethics.PermissionRule.classicalRuleYieldsPermissionConstraint",
+  "comparator_config": "results/48d4fdd5-faad-4d1a-8066-b8ebbd186f66/comparator.json",
+  "status": "solution-present",
+  "description": "If a wholly good omniscient being permits an intense suffering, the rule supplies a drawn good; dependence makes its outcome a cost of prevention and outweighing makes it strictly greater, so a blocking cost exists. Control 10: with the frame free, the premises hold for some frame exactly when the greater-good-only constraint holds, but the witness reads the productive relation as 'is a greater-good cost', which is not production (DRAWS_GOOD_1's recorded meaning); under the intended-model test this is therefore not a restatement. Its support for the constraint is exactly as strong as the two bridges, which carry the contested load. Unlike the WHOLLY_GOOD_1 relocation (whose free comparison Better is anchored to nothing and whose witness is an intended model of an outcome comparison), the rule here is tied to a recorded ad 1 reading (control 7). The bridges are stated only at permitted intense sufferings; the justifying rule alone also suffices (control 6)."
+}

@@ -3,7 +3,7 @@
   "label": "Drawing good from evil: production, dependence, blocking cost",
   "term": "drawing good from evil",
   "term_label": "DRAWS_GOOD",
-  "resolution": "DRAWS_GOOD_1 is actual production of a good out of the event (the recorded ad 1 relation). DRAWS_GOOD_2 adds that preventing the event would lose the good (Rowe's Cost); DRAWS_GOOD_3 adds that the good strictly outweighs the event, which makes it a Rowe blocking cost. The classical rule uses DRAWS_GOOD_1; the dependence and outweighing bridges are what turn it into DRAWS_GOOD_3. No argument passes between the senses without those bridges. This axis is independent of the distributive/collective and actual/capable axis of the bringing-good-from-evil disambiguation.",
+  "resolution": "DRAWS_GOOD_1 is actual production of a good out of the event, an event-level analogue of the recorded ad 1 relation. DRAWS_GOOD_2 adds that preventing the event would lose the good (Rowe's Cost); DRAWS_GOOD_3 adds that the good strictly outweighs the event, which makes it a Rowe blocking cost. The classical rule uses DRAWS_GOOD_1; the dependence and outweighing bridges are what turn it into DRAWS_GOOD_3. No argument passes between the senses without those bridges. This axis is independent of the distributive/collective and actual/capable axis of the bringing-good-from-evil disambiguation.",
   "sense_definition_ids": [
     "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
     "40cc0fd2-55a0-4a74-a58d-e49154009aa2",

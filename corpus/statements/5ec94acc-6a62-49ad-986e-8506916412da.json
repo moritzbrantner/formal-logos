@@ -1,16 +1,17 @@
 {
-  "id": "8dd377b8-ff24-4c14-97f9-e202063b7886",
-  "label": "Dependence bridge: every DRAWS_GOOD_1 good is a Rowe cost of preventing its event",
-  "paraphrase": "Analyst formulation, attribution deferred. OPEN bridge: whenever g draws y's good in r out of e, preventing e would lose that good outcome (Rowe's Cost). For an omnipotent drawer it holds only of goods that cannot be had without that very event.",
-  "lean_declaration": "TruthCore.Ethics.PermissionRule.DrawnGoodDependence",
+  "id": "5ec94acc-6a62-49ad-986e-8506916412da",
+  "label": "Outweighing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_1 its event",
+  "paraphrase": "Analyst formulation, attribution deferred. OPEN bridge, at permitted intense sufferings only: every good a wholly good being draws out of an intense suffering it permits is strictly greater than that suffering's evil in Rowe's sense (GreaterGood). The recorded ad 1 readings do not say this; the interpretation of the per-subject claim adds that the good need not outweigh the evil.",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.DrawnGoodOutweighs",
   "definition_ids": [
     "f95a6853-108a-45f1-942d-1cc58a859d07",
     "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
-    "40cc0fd2-55a0-4a74-a58d-e49154009aa2",
+    "ee9d4fbf-139a-41a5-9bce-3b545506b95e",
     "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db"
   ],
   "disambiguation_ids": [
-    "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3"
+    "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3",
+    "08bb6695-0431-4984-bad8-5e0a257b8b4a"
   ],
   "connection_plan": {
     "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",

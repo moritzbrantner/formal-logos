@@ -1,10 +1,10 @@
 {
-  "id": "06d017b5-ddf0-4a80-a397-b037adb1bc1b",
+  "id": "8fe3f18e-f62a-4598-981c-e6de5d87ea7a",
   "label": "Balancing bridge, from the outweighing bridge (inference)",
   "input_statement_ids": [
-    "840b6eba-215f-4e2c-8ee5-cbc90e8f2cff"
+    "5ec94acc-6a62-49ad-986e-8506916412da"
   ],
-  "output_statement_id": "7d06bf9d-5ef0-47a2-bb2d-17419525c50a",
+  "output_statement_id": "cd94816b-6d42-4982-a85c-82d2b58a6da7",
   "rule": "Disjunction introduction under the universal quantifier",
   "meaning": "OUTWEIGHS_1 implies OUTWEIGHS_2 for any balance relation. Strength registration; control 9 shows the converse fails.",
   "assumption_statement_ids": [],

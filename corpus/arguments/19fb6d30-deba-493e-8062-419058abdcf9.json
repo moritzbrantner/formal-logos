@@ -1,16 +1,16 @@
 {
-  "id": "11d01307-e102-4972-9123-1c6b3f950906",
+  "id": "19fb6d30-deba-493e-8062-419058abdcf9",
   "label": "Rowe's refined constraint, from FOR_SAKE_1 with dependence and balancing",
   "premise_statement_ids": [
-    "858bcf30-5c48-4ed5-9946-37a271bd5f4c",
-    "8dd377b8-ff24-4c14-97f9-e202063b7886",
-    "7d06bf9d-5ef0-47a2-bb2d-17419525c50a"
+    "a1f3c56f-c682-4f26-9334-033288389a72",
+    "7635b00e-301b-4cc2-a8d8-439e89455a4f",
+    "cd94816b-6d42-4982-a85c-82d2b58a6da7"
   ],
   "conclusion_statement_id": "d099c83c-5e28-5625-b55f-bcba057589fb",
   "inference_ids": [
-    "c67c95c1-eef8-4d8b-bdc7-9ebdf9fd2b0e"
+    "072e5e9c-5791-4d39-bec7-ab27e76e05d0"
   ],
-  "meaning": "As for the simplified constraint, with the weaker balancing bridge (OUTWEIGHS_2) and Rowe's refined constraint, which counts a balance-neutral good loss as a blocking cost. Control 5 shows the premise bundle does not restate the refined constraint.",
+  "meaning": "As for the simplified constraint, with the weaker balancing bridge (OUTWEIGHS_2) and Rowe's refined constraint, which counts a balance-neutral good loss as a blocking cost. The same intended-model reason applies; the support is exactly as strong as the dependence and balancing bridges.",
   "definition_ids": [
     "40cc0fd2-55a0-4a74-a58d-e49154009aa2",
     "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
@@ -38,7 +38,7 @@
       "term": "DRAWS_GOOD",
       "from": "d00b72b5-be3f-47c0-8408-bb1bd3f6cedf",
       "to": "102646aa-ccfe-4c9e-9096-4f112101e544",
-      "statement_id": "8dd377b8-ff24-4c14-97f9-e202063b7886"
+      "statement_id": "7635b00e-301b-4cc2-a8d8-439e89455a4f"
     }
   ]
 }
