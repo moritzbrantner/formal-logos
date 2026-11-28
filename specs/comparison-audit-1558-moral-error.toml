@@ -32,16 +32,34 @@ target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
 missing_bridge = "As for the robust moral-error reading: the moral-disagreement row serves the problem-of-evil comparison (#181 for #160) only through a verified argument from the evil premise, in a stated truth sense, to the negation of STMT-GOD-EXISTS, and through the step that a quasi-realist objector has the moral-evil premise only in the minimal sense."
 blocker = "No verified problem-of-evil argument concludes the negation of STMT-GOD-EXISTS, and no record states which truth sense its evil premise requires."
 
+[[statement]]
+id = "Every TRUE_4 robustly apt sentence is TRUTH_APT_1"
+lean = "RobustAptnessIsAptitude"
+paraphrase = "Open, unattributed bridge (#1558): every sentence that is robustly truth-apt (DEF-TRUTH-ROBUST, the van Roojen readings' RobustlyTruthApt) is apt for truth in the neutral sense of O'Connor's gloss, the kind of sentence that can be true or false (DEF-TRUTH-VALUE, TRUTH_APT_1). Robust aptness is a kind of aptitude. Only this direction: an apt sentence need not be robustly apt. It carries O'Connor's denial of aptitude to a denial of robust aptness, so that his column answers the robust error and disagreement questions."
+definitions = ["543c2ef3-ff28-55bd-8442-1906661502bc", "b83ce6c8-65a0-5006-a68c-250addcf1eac"]
+disambiguations = ["80b5fc49-ed55-5c61-b14b-3621d2aa1520", "8e55e523-3436-5f78-a43a-85d1233db2c5"]
+
+[[statement]]
+id = "The robust and minimal moral-error questions come apart"
+lean = "RobustExclusionMissesMinimalError"
+paraphrase = "There is an interpretation (one person and one moral sentence) in which quasi-realism's reading holds (every moral sentence minimally but not robustly truth-apt), no one errs about a moral matter over robust truth-aptness, and someone errs over minimal truth-aptness. So excluding robust moral error does not exclude minimal moral error: the two rows of the moral-error question are different questions. A control that mixing the senses fails; it asserts no actual error."
+definitions = ["75f4c7ef-62fc-5752-9ee9-6f680c1651ac", "543c2ef3-ff28-55bd-8442-1906661502bc", "ebde7b6b-f826-55a2-a6d1-73df6b9475df"]
+disambiguations = ["80b5fc49-ed55-5c61-b14b-3621d2aa1520", "8e55e523-3436-5f78-a43a-85d1233db2c5"]
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "The moral-error comparison serves the external problem of evil against GOD_4 (#181 for #160). Missing: a verified argument from the evil premise, in a stated truth sense, to the negation of STMT-GOD-EXISTS; only then does it matter that robust and minimal error come apart, since an objector with only minimal truth (a quasi-realist) has the moral-evil premise only in the minimal sense."
+blocker = "No verified problem-of-evil argument concludes the negation of STMT-GOD-EXISTS (the Rowe cores are themselves only planned to it), and no record states which truth sense its evil premise requires."
+
 [[argument]]
 id = "No robust moral error, from quasi-realism"
 theorem = "quasiRealismExcludesRobustMoralError"
 premises = ["2aeed907-013b-5c13-8bfb-c66d25734bc8"]
 conclusion = "No one errs about a moral matter over robust truth-aptness"
 sense_bridges = [{ term = "TRUE", from = "TRUE_4", to = "TRUE_5", statement_id = "2aeed907-013b-5c13-8bfb-c66d25734bc8" }]
-comparator_theorems = ["errorProbe", "minimalErrorControl"]
+comparator_theorems = ["errorProbe"]
 axioms = []
 rule = "Unfold error over robust aptness; the reading's robust conjunct excludes it"
-meaning = "Q-MORAL-ERROR, robust reading (#1558; owner decision of 2026-10-26 on #390, item 1). Quasi-realism grants moral sentences minimal truth-aptness but denies them robust truth-aptness (SEP §1.1, STMT-QUASI-REALIST-MINIMAL-TRUTH-APT). An error over robust aptness needs an accepted, robustly truth-apt, untrue moral sentence, so no one errs robustly about a moral matter. Only the robust conjunct is used. The quasi-realist premise is the sense bridge for TRUE: it is the statement that relates minimal (TRUE_5) and robust (TRUE_4) truth for moral sentences. The Comparator config also checks the re-presentation probe (#2190): with the minimal predicate, the agents, acceptance and truth left free, the premise holds exactly when the conclusion holds for every acceptance and truth assignment, since both then say that no moral sentence is robustly truth-apt; the derivation's content is the definition of error, the same shape as EMOTIVISM-EXCLUDES-MORAL-ERROR, and the free assignments (everything accepted, nothing true) are not an intended model. And the minimal-error control: one quasi-realist interpretation (one person, one moral sentence, minimally but not robustly truth-apt, not true, accepted; the model of QUASI-REALISM-ADMITS-MORAL-ERROR) excludes robust error and has an error over the minimal predicate (SomeMinimalMoralError), so the robust and minimal rows answer different questions; this control is the sense-correct witness for the minimal row, whose legacy result records its error commitment with DEF-TRUTH-VALUE (TRUTH_APT_1). It shows what quasi-realism must say on the robust question, not that quasi-realism is false. Conditional consequence; off the root, with a connection plan."
+meaning = "Q-MORAL-ERROR, robust reading (#1558; owner decision of 2026-10-26 on #390, item 1). Quasi-realism grants moral sentences minimal truth-aptness but denies them robust truth-aptness (SEP §1.1, STMT-QUASI-REALIST-MINIMAL-TRUTH-APT). An error over robust aptness needs an accepted, robustly truth-apt, untrue moral sentence, so no one errs robustly about a moral matter. Only the robust conjunct is used. The quasi-realist premise is the sense bridge for TRUE: it is the statement that relates minimal (TRUE_5) and robust (TRUE_4) truth for moral sentences. It is a bridge in the premise-internal form: the one record that mentions both senses, while the argument passes from neither sense to the other. The Comparator config also checks the re-presentation probe (#2190): with the minimal predicate existentially closed, the premise holds exactly when the conclusion holds for every acceptance and truth assignment. Acceptance and truth are not free selectors (the world fixes them), and at fixed acceptance and truth the conclusion is strictly weaker (a robustly apt moral sentence that no one wrongly accepts satisfies it and falsifies the premise), so the result does not restate its conclusion; its content is the definition of error, the same shape as EMOTIVISM-EXCLUDES-MORAL-ERROR. That the robust and minimal rows answer different questions is the separate control result 'The robust and minimal moral-error questions come apart'. It shows what quasi-realism must say on the robust question, not that quasi-realism is false. Conditional consequence; off the root, with a connection plan."
 
 [[argument]]
 id = "No robust MORAL_DISAGREEMENT_AND_CONTRADICTION_2, from quasi-realism"
@@ -53,3 +71,41 @@ axioms = []
 rule = "Unfold genuine contradiction over robust aptness; the reading's robust conjunct excludes it"
 meaning = "Q-MORAL-DISAGREEMENT, robust reading (#1558). A genuine contradiction over robust aptness needs a moral sentence that one person accepts, another rejects, and that is robustly truth-apt; quasi-realism denies every moral sentence robust truth-aptness (STMT-QUASI-REALIST-MINIMAL-TRUTH-APT), so there is none. Only the robust conjunct is used; the quasi-realist premise is the sense bridge for TRUE as in the error argument. Same shape as EMOTIVISM-EXCLUDES-GENUINE-MORAL-CONTRADICTION. It says nothing about disagreement in the minimal sense or about disagreement in attitude. Conditional consequence; off the root, with a connection plan."
 
+[[argument]]
+id = "No robust moral error, from O'Connor's denial of truth value and the aptitude bridge"
+theorem = "emotivismExcludesRobustMoralError"
+premises = ["5b0b9f9e-c64e-58b5-99c4-adee054275ea", "Every TRUE_4 robustly apt sentence is TRUTH_APT_1"]
+conclusion = "No one errs about a moral matter over robust truth-aptness"
+comparator_theorems = ["bridgeOmissionControl"]
+axioms = []
+rule = "Unfold error over robust aptness; the bridge makes the sentence apt; emotivism denies aptness"
+meaning = "Q-MORAL-ERROR, robust reading, O'Connor's column (#1558; revised result for the row whose legacy answer EMOTIVISM-EXCLUDES-MORAL-ERROR is over O'Connor's neutral aptitude, TRUTH_APT_1). O'Connor's emotivism denies every moral sentence a truth value (STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE); with the open, unattributed bridge that a robustly truth-apt sentence can be true or false, no moral sentence is robustly truth-apt, so no one errs robustly about a moral matter. The bridge is the passage between the two senses: a conditional from robust aptness (TRUE_4, DEF-TRUTH-ROBUST) to aptitude (TRUTH_APT_1, DEF-TRUTH-VALUE), in the direction the argument uses contrapositively. The records file the two senses under different terms (TRUTH_APT and TRUE), so the sense index sees no mixing and no `sense_bridges` entry can be declared (bridges are per term); the bridge is an ordinary listed premise, and its content meets #1376's direction condition. Non-triviality (#1376): the Comparator config checks an omission control in which emotivism holds, the bridge fails, and a robust moral error occurs. Now O'Connor and quasi-realism answer the same statement in row 3R. It shows what emotivism must say on the robust question, not that it is false. Conditional consequence; off the root, with the connection plan of its conclusion."
+
+[[argument]]
+id = "No robust MORAL_DISAGREEMENT_AND_CONTRADICTION_2, from O'Connor's denial of truth value"
+theorem = "emotivismExcludesRobustGenuineContradiction"
+premises = ["5b0b9f9e-c64e-58b5-99c4-adee054275ea", "Every TRUE_4 robustly apt sentence is TRUTH_APT_1"]
+conclusion = "No two people genuinely contradict each other about a moral matter over robust truth-aptness"
+axioms = []
+rule = "Unfold genuine contradiction over robust aptness; the bridge makes the sentence apt; emotivism denies aptness"
+meaning = "Q-MORAL-DISAGREEMENT, robust reading, O'Connor's column (#1558; revised result for the row whose legacy answer EMOTIVISM-EXCLUDES-GENUINE-MORAL-CONTRADICTION is over O'Connor's neutral aptitude). From STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE and the open bridge that a robustly truth-apt sentence can be true or false, no moral sentence is robustly truth-apt, so no moral disagreement is a genuine contradiction over robust truth-aptness. The bridge is the TRUTH_APT_1/TRUE_4 passage as in the error argument, whose Comparator config checks the omission control. Says nothing about disagreement in attitude or in the minimal sense. Conditional consequence; off the root, with the connection plan of its conclusion."
+
+[[argument]]
+id = "The robust and minimal moral-error questions come apart, checked"
+theorem = "robustExclusionMissesMinimalError"
+premises = []
+conclusion = "The robust and minimal moral-error questions come apart"
+sense_mixing_control = true
+axioms = []
+rule = "One explicit interpretation: one person and one moral sentence, minimally but not robustly truth-apt, not true, accepted"
+meaning = "Premise-free control (#1558): the model of QUASI-REALISM-ADMITS-MORAL-ERROR satisfies quasi-realism's reading, has no error over robust truth-aptness, and has an error over minimal truth-aptness. So a robust-error exclusion does not reach minimal error, and the moral-error answer map keeps the two in separate rows. This is the sense-correct witness for quasi-realism's minimal-error cell: the legacy result's error commitment is recorded with DEF-TRUTH-VALUE (TRUTH_APT_1) and stays an allowlisted mixing. A consistency control, not evidence that anyone errs."
+
+[[relation]]
+id = "Robust and minimal moral-error control tests the robust-error question"
+label = "Robust and minimal moral-error control tests the robust-error question"
+subject_kind = "argument"
+subject_id = "The robust and minimal moral-error questions come apart, checked"
+predicate = "tests"
+object_kind = "statement"
+object_id = "No one errs about a moral matter over robust truth-aptness"
+note = "Tests the scope of the robust-error statement: one quasi-realist interpretation satisfies it and still has a minimal moral error, so the statement does not settle the minimal question."

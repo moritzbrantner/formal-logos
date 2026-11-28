@@ -8,14 +8,24 @@
     "5ba4f9a9-befa-5940-ac1c-4193fd53a54a",
     "ebde7b6b-f826-55a2-a6d1-73df6b9475df"
   ],
-  "resolution": "Three senses. Aptitude (DEF-TRUTH-VALUE, O'Connor's `TruthApt`): being the kind of sentence that can be true or false, in the robust sense of DEF-TRUTH-ROBUST. Having a truth value in fact (DEF-THOUGHT-TRUE-OR-FALSE, `TrueT t ∨ FalseT t`): the sense of Metaphysics IV.7, reading A. STMT-TRUTH-APT-THOUGHT-AFFIRMS-OR-DENIES and STMT-TRUTH-APT-THOUGHT-DECIDES-ITS-OBJECT are about thoughts true or false in fact, so their conclusion excludes no third thought that is merely apt. No step passes from aptitude to having a truth value: bivalence, that every object of thought is judged truly or falsely, is the separate explicit premise STMT-EVERY-OBJECT-OF-THOUGHT-JUDGED-TRULY-OR-FALSELY (reading B), and ARIST-MET-1012A-THOUGHT-BIVALENCE-IFF-EXCLUDED-MIDDLE shows it is equivalent to excluded middle rather than assuming it. Minimal aptness (DEF-MINIMAL-TRUTH-APTNESS, the `TruthApt` of the van Roojen readings, #185 and #190): truth-apt in the deflationary sense only. It is a different Lean parameter from O'Connor's `TruthApt`, and in the van Roojen readings robust aptness is the separate predicate `RobustlyTruthApt` (DEF-TRUTH-ROBUST), so no step passes from minimal to robust aptness silently. The only bridge between them is the explicit, open collapse premise STMT-NO-ROBUST-TRUTH-APTNESS-BEYOND-MINIMAL: the collapse argument on the robust-truth deviation assumes it, and the anti-realist argument on the same deviation denies it from other open premises.",
+  "resolution": "Three senses. Aptitude (DEF-TRUTH-VALUE, O'Connor's `TruthApt`): being the kind of sentence that can be true or false, neutral between robust and minimal truth, as the sourced definition states. Having a truth value in fact (DEF-THOUGHT-TRUE-OR-FALSE, `TrueT t ∨ FalseT t`): the sense of Metaphysics IV.7, reading A. STMT-TRUTH-APT-THOUGHT-AFFIRMS-OR-DENIES and STMT-TRUTH-APT-THOUGHT-DECIDES-ITS-OBJECT are about thoughts true or false in fact, so their conclusion excludes no third thought that is merely apt. No step passes from aptitude to having a truth value: bivalence, that every object of thought is judged truly or falsely, is the separate explicit premise STMT-EVERY-OBJECT-OF-THOUGHT-JUDGED-TRULY-OR-FALSELY (reading B), and ARIST-MET-1012A-THOUGHT-BIVALENCE-IFF-EXCLUDED-MIDDLE shows it is equivalent to excluded middle rather than assuming it. Minimal aptness (DEF-MINIMAL-TRUTH-APTNESS, the `TruthApt` of the van Roojen readings, #185 and #190): truth-apt in the deflationary sense only. It is a different Lean parameter from O'Connor's `TruthApt`, and in the van Roojen readings robust aptness is the separate predicate `RobustlyTruthApt` (DEF-TRUTH-ROBUST, a sense of TRUE), so no step passes from minimal to robust aptness silently. Robust aptness reaches aptitude only through the explicit, open, unattributed bridge aa8fb5ca (every robustly truth-apt sentence can be true or false, #1558), in that direction only: no step passes from aptitude to robust or to minimal aptness. Whether O'Connor's 'no truth value at all' also denies minimal aptness is an interpretation fork recorded in the moral-error answer map (TruthCore.Comparison.Metaethics), not settled here. The only bridge between them is the explicit, open collapse premise STMT-NO-ROBUST-TRUTH-APTNESS-BEYOND-MINIMAL: the collapse argument on the robust-truth deviation assumes it, and the anti-realist argument on the same deviation denies it from other open premises.",
   "term_label": "TRUTH_APT",
   "senses": [
     {
       "id": "8c7dda6e-2c1a-4304-8c30-088b9c8893c9",
       "label": "TRUTH_APT_1",
       "definition_id": "b83ce6c8-65a0-5006-a68c-250addcf1eac",
-      "lean_declaration": "TruthCore.English.OConnor.LackingTruthValueExcludesTruthReading"
+      "lean_declaration": "TruthCore.English.OConnor.LackingTruthValueExcludesTruthReading",
+      "lean_parameters": [
+        {
+          "declaration": "TruthCore.Metaethics.RobustAptnessIsAptitude",
+          "parameter": "TruthApt"
+        },
+        {
+          "declaration": "TruthCore.English.OConnor.MoralStatementsLackTruthValueReading",
+          "parameter": "TruthApt"
+        }
+      ]
     },
     {
       "id": "1e12bcc0-f021-4f7d-ac62-4c0584230eaa",
@@ -27,7 +37,17 @@
       "id": "05fc5fff-e2ed-4c3c-8876-5cff5e5cf38c",
       "label": "TRUTH_APT_3",
       "definition_id": "ebde7b6b-f826-55a2-a6d1-73df6b9475df",
-      "lean_declaration": "TruthCore.English.VanRoojen.MinimalConstraintsSufficeForTruthAptnessReading"
+      "lean_declaration": "TruthCore.English.VanRoojen.MinimalConstraintsSufficeForTruthAptnessReading",
+      "lean_parameters": [
+        {
+          "declaration": "TruthCore.English.VanRoojen.QuasiRealistMinimalTruthAptReading",
+          "parameter": "TruthApt"
+        },
+        {
+          "declaration": "TruthCore.Metaethics.SomeMinimalMoralError",
+          "parameter": "MinimalTruthApt"
+        }
+      ]
     }
   ]
 }

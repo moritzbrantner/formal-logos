@@ -1,0 +1,11 @@
+{
+  "id": "830d2140-ee3b-400b-826b-a4b917221437",
+  "label": "No robust MORAL_DISAGREEMENT_AND_CONTRADICTION_2, from O'Connor's denial of truth value",
+  "argument_id": "8cb1152d-1773-4afa-9948-acd5544373ec",
+  "challenge_module": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Challenge",
+  "solution_module": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Solution",
+  "theorem": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.emotivismExcludesRobustGenuineContradiction",
+  "comparator_config": "results/830d2140-ee3b-400b-826b-a4b917221437/comparator.json",
+  "status": "solution-present",
+  "description": "Q-MORAL-DISAGREEMENT, robust reading, O'Connor's column (#1558; revised result for the row whose legacy answer EMOTIVISM-EXCLUDES-GENUINE-MORAL-CONTRADICTION is over O'Connor's neutral aptitude). From STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE and the open bridge that a robustly truth-apt sentence can be true or false, no moral sentence is robustly truth-apt, so no moral disagreement is a genuine contradiction over robust truth-aptness. The bridge is the TRUTH_APT_1/TRUE_4 passage as in the error argument, whose Comparator config checks the omission control. Says nothing about disagreement in attitude or in the minimal sense. Conditional consequence; off the root, with the connection plan of its conclusion."
+}

@@ -37,9 +37,9 @@ They refine the existing VII.29 readings: `philosophicalCause_regularCause` and
 `TruthCore.Modern.Hume.Regularity.RegularCause` / `MentalCause` instantiated with
 `Precedes` as "followed by". VII.29 (pinned witness HUME-ENQUIRY-VII, claims
 HUME-VII-29-FIRST-DEFINITION and -SECOND-DEFINITION) states neither definition with
-contiguity. **Contiguity is an analyst component, attribution deferred**: the Treatise
-places it among the components of the relation (I.3.2, I.3.14), but no pinned
-witness of those sections is read here, so no claim attributes it.
+contiguity. **Contiguity is an analyst component, attribution deferred**: no pinned
+witness covers it and no passage was read for it. Treatise I.3.2 and I.3.14 are named
+only as the expected places to look (navigation), not as a reading.
 
 **Applicability.** Every primitive is a parameter. Nothing here says that any actual
 relation is a Hume cause, that Hume's analysis is correct, or that his relation is
@@ -109,9 +109,15 @@ thing begins strictly earlier, another carrier on the same history in which that
 earlier thing is a cause of it in all three senses. (`_esse` only supplies the respect
 of being that a frame needs.)
 
-This is a statement about the vocabulary, not about the world: it shows that "whatever
-begins has a cause" is not settled by the history, as I.3.3 says it is not settled by
-the ideas. It does not say that anything actually begins without a cause. -/
+This is a statement about the vocabulary, not about the world. It holds by the frame's
+design: being-giving (`GivesAt`) and Hume's components are primitives independent of
+presence, so any premise relating them to presence is independent of the history in
+this sense. It records that "whatever begins has a cause" is not analytic relative to
+the history: a model-theoretic analogue of the separability of ideas that I.3.3 §3
+claims, not a reconstruction of Hume's conceivability argument. The second carrier's
+cause need not satisfy any concreteness predicate, so it does not witness the case
+premise that beginnings have a *concrete* originating cause. It does not say that
+anything actually begins without a cause. -/
 def BeginningSeparableFromCause : Prop :=
   ∀ (W B T R : Type) [Preorder T] (h : History W B T) (_esse : R) (v : W) (x : B) (t : T),
     BeginsAt h v x t →

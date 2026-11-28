@@ -1,6 +1,7 @@
 module
 
 public import TruthCore.Metaethics.Questions
+public import TruthCore.English.VanRoojen.MoralCognitivism
 
 /-!
 # The moral-error questions per sense of truth-aptness (#1558)
@@ -20,6 +21,11 @@ is the thin, deflationary truth-aptness (DEF-MINIMAL-TRUTH-APTNESS). The definit
 not relate the two predicates: whether anything is robustly truth-apt beyond minimal
 aptness is the open collapse premise STMT-NO-ROBUST-TRUTH-APTNESS-BEYOND-MINIMAL, and
 neither direction is assumed here.
+
+Neither predicate is O'Connor's `TruthApt` (DEF-TRUTH-VALUE, TRUTH_APT_1): being the kind
+of sentence that can be true or false, neutral between robust and minimal truth. How
+robust aptness relates to it is the separate, explicit and open bridge
+`RobustAptnessIsAptitude` below; it is no part of any definition here.
 -/
 
 @[expose] public section
@@ -48,5 +54,24 @@ def SomeMinimalMoralError {Agent : Sort u} {Sentence : Sort v}
     (Accepts : Agent → Sentence → Prop) (Moral MinimalTruthApt Holds : Sentence → Prop) :
     Prop :=
   ∃ x φ, Moral φ ∧ Errs Accepts MinimalTruthApt Holds x φ
+
+/-- Bridge, open and unattributed (#1558): a robustly truth-apt sentence can be true or
+false. Robust aptness (`RobustlyTruthApt`, DEF-TRUTH-ROBUST) is a kind of aptitude for
+truth (`TruthApt`, DEF-TRUTH-VALUE, the neutral aptitude of O'Connor's gloss). Only this
+direction is stated; an apt sentence need not be robustly apt. -/
+def RobustAptnessIsAptitude {Sentence : Sort v} (RobustlyTruthApt TruthApt : Sentence → Prop) :
+    Prop :=
+  ∀ φ, RobustlyTruthApt φ → TruthApt φ
+
+/-- The robust and minimal error questions come apart (#1558): there is an
+interpretation in which quasi-realism's reading holds (every moral sentence minimally
+but not robustly truth-apt), no one errs over robust aptness, and someone errs over
+minimal aptness. A control that mixing the two senses fails, not a theory bundle. -/
+def RobustExclusionMissesMinimalError : Prop :=
+  ∃ (Accepts : Unit → Unit → Prop) (Moral MinimalTruthApt RobustlyTruthApt Holds : Unit → Prop),
+    TruthCore.English.VanRoojen.QuasiRealistMinimalTruthAptReading Moral MinimalTruthApt
+        RobustlyTruthApt ∧
+      NoRobustMoralError Accepts Moral RobustlyTruthApt Holds ∧
+      SomeMinimalMoralError Accepts Moral MinimalTruthApt Holds
 
 end TruthCore.Metaethics

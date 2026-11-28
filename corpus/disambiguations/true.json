@@ -22,7 +22,25 @@
     {
       "id": "7e487b70-340c-454b-b10e-89d73a7da594",
       "label": "TRUE_4",
-      "definition_id": "543c2ef3-ff28-55bd-8442-1906661502bc"
+      "definition_id": "543c2ef3-ff28-55bd-8442-1906661502bc",
+      "lean_parameters": [
+        {
+          "declaration": "TruthCore.English.VanRoojen.QuasiRealistMinimalTruthAptReading",
+          "parameter": "RobustlyTruthApt"
+        },
+        {
+          "declaration": "TruthCore.Metaethics.NoRobustMoralError",
+          "parameter": "RobustlyTruthApt"
+        },
+        {
+          "declaration": "TruthCore.Metaethics.NoRobustGenuineMoralContradiction",
+          "parameter": "RobustlyTruthApt"
+        },
+        {
+          "declaration": "TruthCore.Metaethics.RobustAptnessIsAptitude",
+          "parameter": "RobustlyTruthApt"
+        }
+      ]
     },
     {
       "id": "da3d8181-b596-4480-a4eb-2ef40485a519",

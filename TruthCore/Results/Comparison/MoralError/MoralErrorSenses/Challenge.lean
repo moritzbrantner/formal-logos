@@ -1,8 +1,10 @@
 import TruthCore.English.VanRoojen.MoralCognitivism
+import TruthCore.English.OConnor.Metaethics
 import TruthCore.Metaethics.ErrorSenses
 
 namespace TruthCore.Results.Comparison.MoralError.MoralErrorSenses
 open TruthCore.English.VanRoojen
+open TruthCore.English.OConnor
 open TruthCore.Metaethics
 
 /-- Q-MORAL-ERROR, robust reading (#1558): error taken over robust truth-aptness. Since
@@ -22,11 +24,14 @@ theorem quasiRealismExcludesRobustGenuineContradiction {Agent Sentence : Type}
     NoRobustGenuineMoralContradiction Accepts Rejects Moral RobustlyTruthApt := by
   sorry
 
-/-- Re-presentation probe for the error result (#2190): with the minimal predicate, the
-agents and acceptance left free, the premise holds exactly when the conclusion holds for
-every acceptance and truth assignment; both say that no moral sentence is robustly
-truth-apt. The derivation's content is the definition of error applied to the robust
-predicate, as in EMOTIVISM-EXCLUDES-MORAL-ERROR. -/
+/-- Re-presentation probe for the error result (#2190): with the minimal predicate
+existentially closed, the premise holds exactly when the conclusion holds for every
+acceptance and truth assignment. Acceptance and truth are not free selectors (the world
+fixes them), and at fixed acceptance and truth the conclusion is strictly weaker than the
+premise: a robustly apt moral sentence that no one wrongly accepts satisfies the
+conclusion and falsifies the premise. So the result does not restate its conclusion; its
+content is the definition of error applied to the robust predicate, as in
+EMOTIVISM-EXCLUDES-MORAL-ERROR. -/
 theorem errorProbe {Sentence : Type} (Moral RobustlyTruthApt : Sentence → Prop) :
     (∃ TruthApt : Sentence → Prop,
         QuasiRealistMinimalTruthAptReading Moral TruthApt RobustlyTruthApt) ↔
@@ -34,14 +39,40 @@ theorem errorProbe {Sentence : Type} (Moral RobustlyTruthApt : Sentence → Prop
         NoRobustMoralError Accepts Moral RobustlyTruthApt Holds := by
   sorry
 
-/-- Control: the robust exclusion does not reach error over the minimal predicate. A
-quasi-realist interpretation in which an accepted moral sentence is minimally but not
-robustly truth-apt and not true is an error in the minimal sense. -/
-theorem minimalErrorControl :
+/-- The robust and minimal error questions come apart (premise-free control, #1558):
+one quasi-realist interpretation (one person and one moral sentence, minimally but not
+robustly truth-apt, not true, accepted; the model of QUASI-REALISM-ADMITS-MORAL-ERROR)
+has no robust error and has a minimal one. -/
+theorem robustExclusionMissesMinimalError : RobustExclusionMissesMinimalError := by
+  sorry
+
+/-- Q-MORAL-ERROR, robust reading, O'Connor's column (#1558): his emotivism denies every
+moral sentence aptitude for truth (TRUTH_APT_1); with the open bridge that robust aptness
+is a kind of aptitude, no moral sentence is robustly truth-apt, so no one errs robustly
+about a moral matter. -/
+theorem emotivismExcludesRobustMoralError {Agent Sentence : Type}
+    (Accepts : Agent → Sentence → Prop) (Moral TruthApt RobustlyTruthApt Holds : Sentence → Prop)
+    (hEmotivism : MoralStatementsLackTruthValueReading Moral TruthApt)
+    (hBridge : RobustAptnessIsAptitude RobustlyTruthApt TruthApt) :
+    NoRobustMoralError Accepts Moral RobustlyTruthApt Holds := by
+  sorry
+
+/-- Q-MORAL-DISAGREEMENT, robust reading, O'Connor's column (#1558). -/
+theorem emotivismExcludesRobustGenuineContradiction {Agent Sentence : Type}
+    (Accepts Rejects : Agent → Sentence → Prop) (Moral TruthApt RobustlyTruthApt : Sentence → Prop)
+    (hEmotivism : MoralStatementsLackTruthValueReading Moral TruthApt)
+    (hBridge : RobustAptnessIsAptitude RobustlyTruthApt TruthApt) :
+    NoRobustGenuineMoralContradiction Accepts Rejects Moral RobustlyTruthApt := by
+  sorry
+
+/-- Omission control for the bridge (non-triviality, #1376): without it, a moral sentence
+can lack O'Connor's aptitude and still be robustly truth-apt, and then an accepted, untrue
+one is a robust error. So the robust exclusion does not follow from emotivism alone. -/
+theorem bridgeOmissionControl :
     ∃ (Accepts : Unit → Unit → Prop) (Moral TruthApt RobustlyTruthApt Holds : Unit → Prop),
-      QuasiRealistMinimalTruthAptReading Moral TruthApt RobustlyTruthApt ∧
-        NoRobustMoralError Accepts Moral RobustlyTruthApt Holds ∧
-        SomeMinimalMoralError Accepts Moral TruthApt Holds := by
+      MoralStatementsLackTruthValueReading Moral TruthApt ∧
+        ¬ RobustAptnessIsAptitude RobustlyTruthApt TruthApt ∧
+        ¬ NoRobustMoralError Accepts Moral RobustlyTruthApt Holds := by
   sorry
 
 end TruthCore.Results.Comparison.MoralError.MoralErrorSenses

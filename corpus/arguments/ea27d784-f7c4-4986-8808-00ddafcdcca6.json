@@ -1,0 +1,20 @@
+{
+  "id": "ea27d784-f7c4-4986-8808-00ddafcdcca6",
+  "label": "The robust and minimal moral-error questions come apart, checked",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "fe7d1d08-358e-43ec-ad0c-33dc829076c8",
+  "inference_ids": [
+    "939aff19-b95f-4506-b2dc-65db805fd061"
+  ],
+  "meaning": "Premise-free control (#1558): the model of QUASI-REALISM-ADMITS-MORAL-ERROR satisfies quasi-realism's reading, has no error over robust truth-aptness, and has an error over minimal truth-aptness. So a robust-error exclusion does not reach minimal error, and the moral-error answer map keeps the two in separate rows. This is the sense-correct witness for quasi-realism's minimal-error cell: the legacy result's error commitment is recorded with DEF-TRUTH-VALUE (TRUTH_APT_1) and stays an allowlisted mixing. A consistency control, not evidence that anyone errs.",
+  "definition_ids": [
+    "ebde7b6b-f826-55a2-a6d1-73df6b9475df",
+    "75f4c7ef-62fc-5752-9ee9-6f680c1651ac",
+    "543c2ef3-ff28-55bd-8442-1906661502bc"
+  ],
+  "disambiguation_ids": [
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
+    "8e55e523-3436-5f78-a43a-85d1233db2c5"
+  ],
+  "sense_mixing_control": true
+}

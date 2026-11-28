@@ -1,0 +1,10 @@
+{
+  "id": "e37a9ede-a4d7-408e-ab55-8816a588a86a",
+  "label": "Robust and minimal moral-error control tests the robust-error question",
+  "subject_kind": "argument",
+  "subject_id": "ea27d784-f7c4-4986-8808-00ddafcdcca6",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "fb612068-2eec-4e49-994f-588ea4254b5d",
+  "note": "Tests the scope of the robust-error statement: one quasi-realist interpretation satisfies it and still has a minimal moral error, so the statement does not settle the minimal question."
+}

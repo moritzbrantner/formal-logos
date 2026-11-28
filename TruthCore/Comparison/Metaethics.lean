@@ -83,10 +83,10 @@ The questions:
 | Question | O'Connor | Stevenson | Quasi-realism | Catholic natural law |
 |---|---|---|---|---|
 | 1. Grounding | S: no objective moral truths | U | U: explanatory order (§5.2) and supervenience (§3.4) are recorded, but neither answers what makes a moral judgment true | S: actuality and privation (q.5, q.48); ontological good, which no derivation links to the moral question (`DISAMB-GOOD-PRACTICAL-AND-ONTOLOGICAL`) |
-| 2. Validity | U | U | S: constant meaning across embedding (`STMT-EXPRESSIVIST-MORAL-MEANING-INVARIANT`, SEP §2.4, §2.5); `EXPRESSIVISM-CONSISTENT-WITH-GEACH-VALIDITY` shows consistency with validity but derives no explanation of it | U: the only claim is truth-aptness, which supplies no compositional semantics |
-| 3R. Robust error | V: none (`EMOTIVISM-EXCLUDES-MORAL-ERROR`; O'Connor's "no truth value" is read in the robust sense, `DEF-TRUTH-ROBUST`) | U | V: none (result 59b36e65 ("No robust moral error, from quasi-realism"), #1558) | U: re-upgrade with a sourced robust reading of q.94 a.4 (row 6); `AQUINAS-ST-I-II-Q94-A4-GERMANS-ERRED` then applies unchanged |
-| 3M. Minimal error | U | U | V, possibility: minimal error in a model (`QUASI-REALISM-ADMITS-MORAL-ERROR`; its sense-correct witness is the minimal-error control of result 59b36e65 ("No robust moral error, from quasi-realism")) | U: needs the bridge that Aquinas's truth-aptness is at least minimal |
-| 4R. Robust disagreement | V: no contradiction (`EMOTIVISM-EXCLUDES-GENUINE-MORAL-CONTRADICTION`) | S: the disagreement is one of opposed interests and mutual redirection (Stevenson 1937, pp. 27–29) | V: no contradiction (result 8cd8ef5c (no robust genuine contradiction, from quasi-realism), #1558) | U: as in 3R |
+| 2. Validity | U | U | S: Gibbard's compositional content (the content of a normative judgment is the set of world-norm pairs it rules out, and complex sentences combine these: claim SEP-MORAL-COGNITIVISM-2-5-GIBBARD-CONTENT-INVARIANT), with constant meaning across embedding (`STMT-EXPRESSIVIST-MORAL-MEANING-INVARIANT`, §2.4); `EXPRESSIVISM-CONSISTENT-WITH-GEACH-VALIDITY` shows consistency with validity but derives no explanation of it | U: the only claim is truth-aptness, which supplies no compositional semantics |
+| 3R. Robust error | V: none (result 32c8cef3, from his denial of truth value and the open bridge aa8fb5ca that a robustly truth-apt sentence can be true or false) | U | V: none (result 59b36e65 ("No robust moral error, from quasi-realism"), #1558) | U: the q.94 a.4 claim affirms aptitude (DEF-TRUTH-VALUE), which entails neither robust nor minimal aptness; re-upgrade with a sourced robust reading of q.94 a.4 (row 6), and `AQUINAS-ST-I-II-Q94-A4-GERMANS-ERRED` then applies unchanged |
+| 3M. Minimal error | U on the robust-only reading of "no truth value at all"; on the any-sense reading the parallel open bridge (a minimally truth-apt sentence can be true or false) would give "none" (fork below) | U | V, possibility: robust and minimal error come apart in a quasi-realist model (control result e460d7de; the legacy `QUASI-REALISM-ADMITS-MORAL-ERROR` records its error commitment in the neutral aptitude sense) | U: needs the bridge that Aquinas's truth-aptness is at least minimal |
+| 4R. Robust disagreement | V: no contradiction (result 830d2140, with the same bridge) | S: the disagreement is one of opposed interests and mutual redirection (Stevenson 1937, pp. 27–29) | V: no contradiction (result 8cd8ef5c (no robust genuine contradiction, from quasi-realism), #1558) | U: as in 3R |
 | 4M. Minimal disagreement | U | U | U (was S, an analyst inference from minimal truth-aptness; re-upgrade with the one-step derivation from `STMT-QUASI-REALIST-MINIMAL-TRUTH-APT`) | U (was S, inferred from truth-aptness; re-upgrade as in 3M) |
 | 5. Progress | U (on the cognitive reading of correction) | U | S: minimal correction (§4.3) | S: correction of corruption (q.94 a.5 ad 1) |
 | 6. Robust truth | S: no truth value at all | U | V: not robust, a deviation (`QUASI-REALISM-DEVIATES-ON-ROBUST-TRUTH`); sustained on the anti-realist order of explanation (`ANTIREALIST-ORDER-SUSTAINS-ROBUST-TRUTH-DEVIATION`), collapsed by the collapse premise (`MINIMALISM-COLLAPSES-ROBUST-TRUTH-DEVIATION`), open | U (was S, #1558): q.94 a.4 states practical truth or rectitude, "the same for all" as to the common principles: truth-aptness and universality, not truth beyond the minimal. Re-upgrade with a sourced claim reading it as robust |
@@ -111,10 +111,19 @@ in `docs/notes/comparison-audit-390-dispositions.md`.
 Prose:
 
 * **Emotivism, in O'Connor's form,** answers the robust error and disagreement
-  questions only by denial; nothing recorded addresses minimal truth-aptness. Its
-  conflict with the evil premise is real but needs a commitment outside this bundle
-  (below). It leaves validity, progress (on the cognitive reading) and normative
-  reasons unexplained.
+  questions only by denial, through the open bridge that a robustly truth-apt sentence
+  can be true or false: his "no truth value at all" denies aptitude (DEF-TRUTH-VALUE,
+  neutral between robust and minimal truth). The legacy results
+  `EMOTIVISM-EXCLUDES-MORAL-ERROR` and `EMOTIVISM-EXCLUDES-GENUINE-MORAL-CONTRADICTION`
+  remain his answers over aptitude itself. **Interpretation fork for 3M/4M:** read as
+  a denial of truth value in any sense, his view would also deny minimal aptness
+  through the parallel bridge (a minimally truth-apt sentence can be true or false) and
+  answer "no"; read as the robust-only denial that quasi-realists attribute to classical
+  emotivism, it leaves the minimal questions unanswered. Neither the parallel bridge
+  nor a claim choosing the reading is recorded, so 3M and 4M stay U. Its conflict
+  with the evil premise is real but needs a commitment outside this bundle (below).
+  It leaves validity, progress (on the cognitive reading) and normative reasons
+  unexplained.
 * **Stevenson's form** now has a primary-source refinement: opposed interests
   and mutual attempts to redirect them can persist under factual agreement.
   `STEVENSON-FACTUAL-AGREEMENT` verifies an enriched model with an actual
@@ -125,16 +134,17 @@ Prose:
   error, no robust contradiction: its minimal truth-aptness is not robust) and the
   realist answer, as a possibility, on minimal error. It deviates on robust truth
   and on explanatory order (#190, #191); its answer to the grounding question is
-  not in the pinned witness. Its validity answer is sourced (constant meaning), but
+  not in the pinned witness. Its validity answer is sourced (Gibbard's compositional content, §2.5, with constant meaning, §2.4), but
   `EXPRESSIVISM-CONSISTENT-WITH-GEACH-VALIDITY` supplies validity as shared data in a
   joint model rather than deriving it from constant meaning.
 * **The Catholic natural-law theory**, as recorded, answers grounding (with the
   ontological-good caveat), progress and normative reasons from sources. Its error
-  and disagreement answers depend on reading q.94 a.4's practical truth as robust or
-  at least minimal, which no claim states; the verified Germans result
-  (`AQUINAS-ST-I-II-Q94-A4-GERMANS-ERRED`) answers the question in the recorded
-  aptitude sense of `STMT-MORAL-JUDGMENTS-ARE-TRUTH-APT` (DEF-TRUTH-VALUE) and enters
-  3R or 3M as soon as that reading is sourced.
+  and disagreement answers are over aptitude (`STMT-MORAL-JUDGMENTS-ARE-TRUTH-APT`,
+  DEF-TRUTH-VALUE): affirming aptitude entails neither robust nor minimal aptness,
+  which is the same rule that makes O'Connor's denial reach the robust rows only
+  through the bridge. So the verified Germans result
+  (`AQUINAS-ST-I-II-Q94-A4-GERMANS-ERRED`) is its answer over aptitude, and enters 3R or
+  3M as soon as a source reads q.94 a.4's practical truth as robust or minimal.
 
 **The evil premise, one rule for both columns.** O'Connor's conflict is
 `POE-EXTERNAL-PREMISE-VS-EMOTIVISM`: from three of his bundle's readings and his

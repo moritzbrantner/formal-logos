@@ -93,10 +93,12 @@ expressly adopted shared compositional semantics**, so those cells stay S rather
 than V. The same logical result would apply to Catholic natural law under the
 same open bridge, but no recorded claim gives that account a propositional
 semantics (only truth-aptness), so its cell is U (#1558; the older #185 record
-also counted it unexplained). The error row is the shared question in the recorded
-aptitude sense (DEF-TRUTH-VALUE) for all three columns; the robust and minimal
-readings are split in `TruthCore.Comparison.Metaethics` (#1558), where the Catholic
-robust-error cell waits on the same robust reading of q.94 a.4 as Q-ROBUST-TRUTH. The open bridge is
+also counted it unexplained). The error row is the shared question over aptitude
+(DEF-TRUTH-VALUE: the kind of sentence that can be true or false, neutral between
+robust and minimal truth) for all three columns. The robust and minimal readings are
+split in `TruthCore.Comparison.Metaethics` (#1558). There, affirming aptitude entails
+neither robust nor minimal aptness, so the Catholic robust-error cell waits on the same
+sourced robust reading of q.94 a.4 as Q-ROBUST-TRUTH. The open bridge is
 `STMT-DESCRIPTIVE-MORAL-ASCRIPTIONS-HAVE-COMPOSITIONAL-TRUTH-CONDITIONS`,
 with a research candidate. Truth-aptness by itself is not a proof that a
 historical theory supplies that full semantics. The result is a logical

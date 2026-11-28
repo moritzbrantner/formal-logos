@@ -3,8 +3,7 @@
   "solution_module": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Solution",
   "theorem_names": [
     "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.quasiRealismExcludesRobustMoralError",
-    "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.errorProbe",
-    "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.minimalErrorControl"
+    "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.errorProbe"
   ],
   "permitted_axioms": [],
   "enable_nanoda": true
