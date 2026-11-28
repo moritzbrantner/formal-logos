@@ -590,15 +590,18 @@ perfection. The source's proposed derivation must be assessed as a package,
 without silently replacing it with the weaker premises that our rival satisfies.
 
 Formal boundary (#2190 review). The registered derivation `7464d5a7` takes the
-grounds `G`, and with them the `Defect` predicate, as a free parameter. Some
+grounds `G`, and with them the `Defect` predicate, as a theorem parameter. Some
 choice of grounds satisfies both of its premises exactly when `7dd8a624` holds
-(`defectsRepresentationIff`; the converse reads `Defect` as the false assents
-themselves). The definition of defect is stipulative prose that pins nothing in
-Lean, just as the `Attitudes` of `88e2451e` are. So `7464d5a7` re-presents
-accuracy, like `88e2451e`, and carries the `restates_conclusion` marker. The
-three premises above are what an independently interpreted `Defect` would have
-to deliver before the derivation discriminates. `7dd8a624` stays computed as
-proved through `a8cbcdd0`.
+(`defectsRepresentationIff`, an unregistered boundary lemma). Its witness reads
+`Defect` as the false assents themselves. That is not an intended model of the
+general cognitive defect that DEF 3d69a2b8 records. Under that meaning
+`GodDefectFree` is strictly stronger than accuracy, and premises (1)-(3) above
+are its own warrant family. So the lemma shows only that the Lean encoding does
+not fix the generality of `Defect`. The derivation discriminates exactly as far
+as `GodDefectFree` is warranted for general defect. Unlike `88e2451e`, whose
+disquotational witness is an intended model of its content and assent
+parameters, `7464d5a7` does not carry the `restates_conclusion` marker, and it
+remains substantive conditional support for `7dd8a624`.
 
 ### Error channels and the strongest standing weaker-premise rival
 

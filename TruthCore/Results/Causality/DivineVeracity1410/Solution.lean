@@ -67,9 +67,11 @@ theorem accuracyFromDefects (σ : Signature) (V : Veracity σ) (G : Grounds σ)
 /-- Structural boundary (#2190 review): with the grounds `G` free, some choice
 of them satisfies both defect premises exactly when divine assent is accurate.
 The converse takes `Defect g p := V.Believes g p ∧ ¬ p`, the false assents
-themselves. So with `Defect` unpinned by any record the defect pair adds no
-constraint beyond accuracy, as `fixedContentRepresentationIff` shows for the
-fixed-content calibration. Not a registered result. -/
+themselves. That witness is not an intended model of general cognitive defect,
+under which `GodDefectFree` is strictly stronger than accuracy, so the lemma
+shows only that the encoding does not fix the generality of `Defect`.
+`accuracyFromDefects` is therefore not marked `restates_conclusion`. Not a
+registered result. -/
 theorem defectsRepresentationIff (σ : Signature) (V : Veracity σ) :
     (∃ G : Grounds σ, FalseAssentDefective σ V G ∧ GodDefectFree σ V G) ↔
       GodAssentAccurate σ V := by

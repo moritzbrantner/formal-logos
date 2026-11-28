@@ -118,7 +118,8 @@ export function buildGodWalkthrough(corpus: Corpus, report: FrontierReport): God
       premises,
       focus,
       sourceClaims: (focusClaims.length ? focusClaims : allClaims).slice(0, 3),
-      transcription: Boolean(report.transcription_results[result.id]),
+      // A restating result (#2190) is a verified derivation, not an assembly.
+      transcription: (report.transcription_results[result.id]?.kind ?? "restates_conclusion") !== "restates_conclusion",
     };
   });
   if (stages.at(-1)?.conclusion.id !== GOD_ROOT_ID || route.cost !== openLeaves.length) {

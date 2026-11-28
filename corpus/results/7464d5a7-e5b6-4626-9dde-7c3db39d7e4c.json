@@ -7,9 +7,5 @@
   "theorem": "TruthCore.Results.Causality.DivineVeracity1410.accuracyFromDefects",
   "comparator_config": "results/7464d5a7-e5b6-4626-9dde-7c3db39d7e4c/comparator.json",
   "status": "solution-present",
-  "description": "Classically a false actual assent would instantiate the forbidden cognitive defect. Non-discursiveness alone is not a premise. With the grounds G free, some choice of them satisfies both defect premises exactly when 7dd8a624 holds (Lean defectsRepresentationIff, #2190), as for 88e2451e: the argument adds warrant only if Defect is fixed by an independently interpreted theory of cognitive defect. Its restates_conclusion marker (#2190) makes the frontier close 7dd8a624 through it only by rule (d), when both premises are closed.",
-  "restates_conclusion": {
-    "lemma": "TruthCore.Results.Causality.DivineVeracity1410.defectsRepresentationIff",
-    "note": "With the grounds G existentially closed, the false-assent defect premise and the divine defect exclusion hold exactly when 7dd8a624 holds; the converse reads Defect as the false assents themselves. Grounds.Defect is a free field that no record pins in Lean (its definition is stipulative prose), as Attitudes is for 88e2451e, so the pair re-presents divine assent accuracy unless an independently interpreted theory of cognitive defect fixes it."
-  }
+  "description": "Classically a false actual assent would instantiate the forbidden cognitive defect. Non-discursiveness alone is not a premise."
 }

@@ -7,7 +7,7 @@
   ],
   "output_statement_id": "7dd8a624-b04d-4ea0-9ecf-2d9e5cab95ad",
   "rule": "Universal specialization and implication composition",
-  "meaning": "Classically a false actual assent would instantiate the forbidden cognitive defect. Non-discursiveness alone is not a premise. With the grounds G free, some choice of them satisfies both defect premises exactly when 7dd8a624 holds (Lean defectsRepresentationIff, #2190), as for 88e2451e: the argument adds warrant only if Defect is fixed by an independently interpreted theory of cognitive defect. Its restates_conclusion marker (#2190) makes the frontier close 7dd8a624 through it only by rule (d), when both premises are closed.",
+  "meaning": "Classically a false actual assent would instantiate the forbidden cognitive defect. Non-discursiveness alone is not a premise.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

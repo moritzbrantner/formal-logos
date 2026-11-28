@@ -94,7 +94,8 @@ export default function StatePage() {
   const rootArguments = corpus.arguments.filter((argument) => argument.conclusion_statement_id === DEFAULT_ROOT_STATEMENT_ID);
   const kinds = corpus.results.map((result) => resultKind(report, result.id));
   const derivations = kinds.filter((kind) => kind.kind === "derivation").length;
-  const transcriptions = kinds.length - derivations;
+  const restatements = kinds.filter((kind) => kind.kind === "restatement").length;
+  const transcriptions = kinds.length - derivations - restatements;
 
   const closedByReason: Partial<Record<ClosureReason, number>> = {};
   for (const [id, reason] of Object.entries(report.closed_statements)) {
@@ -137,6 +138,7 @@ export default function StatePage() {
           />
           <Count label="Verified derivations" value={derivations} />
           <Count label="Transcriptions" value={transcriptions} note="verified, but close nothing alone" />
+          <Count label="Restatements" value={restatements} note="premises restate the conclusion; close nothing alone (#2190)" />
         </dl>
       </section>
 
