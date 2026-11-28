@@ -1,0 +1,23 @@
+{
+  "id": "a005efaa-fb1a-4da2-b30a-04cb1c82719a",
+  "label": "Sufferer of an event: the being who undergoes a Rowe suffering event",
+  "term": "sufferer of an event",
+  "definition": "ClassicalFrame.Subject e is the being who undergoes the event e. It is the typed link from Rowe's events to the beings to whom goods are willed or in whom goods are drawn.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.ClassicalFrame.Subject",
+  "note": "Analyst formulation for the permission-rule test (owner direction 2026-11-28, trolley lane), attribution deferred. See docs/notes/trolley-principles.md, section on the classical permission rule.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "The being who suffers the event e.",
+    "examples": [
+      "The fawn burned in a forest fire is the subject of that burning."
+    ],
+    "exclusions": [
+      "A being merely affected at a distance by the event.",
+      "The bearer of a good drawn from the event."
+    ],
+    "open_obligations": [
+      "One subject may undergo several events; no event is assumed to have several subjects."
+    ]
+  }
+}

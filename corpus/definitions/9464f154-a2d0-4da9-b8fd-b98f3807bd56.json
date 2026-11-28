@@ -1,0 +1,9 @@
+{
+  "id": "9464f154-a2d0-4da9-b8fd-b98f3807bd56",
+  "label": "OUTWEIGHS_2: strictly greater or balance-neutral",
+  "term": "outweighs (or balances)",
+  "definition": "OutweighsOrBalances s BN o e: o is greater than e, or its loss would leave the good/evil balance unchanged in the supplied sense BN (Rowe p.336 n.3).",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.OutweighsOrBalances",
+  "note": "Analyst formulation for the permission-rule test (owner direction 2026-11-28, trolley lane), attribution deferred. See docs/notes/trolley-principles.md, section on the classical permission rule."
+}

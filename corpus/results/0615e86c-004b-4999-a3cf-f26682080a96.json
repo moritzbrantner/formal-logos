@@ -1,0 +1,11 @@
+{
+  "id": "0615e86c-004b-4999-a3cf-f26682080a96",
+  "label": "Balancing bridge, from the outweighing bridge",
+  "argument_id": "df14abca-7eb2-4856-9589-4e45a6505db1",
+  "challenge_module": "TruthCore.Results.Ethics.PermissionRule.Challenge",
+  "solution_module": "TruthCore.Results.Ethics.PermissionRule.Solution",
+  "theorem": "TruthCore.Results.Ethics.PermissionRule.outweighsGivesOrBalances",
+  "comparator_config": "results/0615e86c-004b-4999-a3cf-f26682080a96/comparator.json",
+  "status": "solution-present",
+  "description": "OUTWEIGHS_1 implies OUTWEIGHS_2 for any balance relation. Strength registration; control 9 shows the converse fails."
+}

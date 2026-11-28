@@ -1,0 +1,11 @@
+{
+  "id": "509f44a2-2610-40d5-97dd-027319a26f32",
+  "label": "Rowe's refined constraint, from FOR_SAKE_1 with dependence and balancing",
+  "argument_id": "19fb6d30-deba-493e-8062-419058abdcf9",
+  "challenge_module": "TruthCore.Results.Ethics.PermissionRule.Challenge",
+  "solution_module": "TruthCore.Results.Ethics.PermissionRule.Solution",
+  "theorem": "TruthCore.Results.Ethics.PermissionRule.classicalRuleYieldsRefinedConstraint",
+  "comparator_config": "results/509f44a2-2610-40d5-97dd-027319a26f32/comparator.json",
+  "status": "solution-present",
+  "description": "As for the simplified constraint, with the weaker balancing bridge (OUTWEIGHS_2) and Rowe's refined constraint, which counts a balance-neutral good loss as a blocking cost. The same intended-model reason applies; the support is exactly as strong as the dependence and balancing bridges."
+}

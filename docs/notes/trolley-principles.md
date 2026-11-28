@@ -231,8 +231,142 @@ welfare scales, not death counts), and the q.94 natural-law vocabulary.
 APPARENTLY_POINTLESS definition, because the constraint concerns actual blocking
 costs, not costs recognized by an investigator; with that link, every argument
 concluding the statement mixed the two POINTLESS_GRATUITOUS senses. Added a
-connection plan to STMT-GOD-EXISTS. The relocation leaves the statement's closure
-as on main.
+connection plan to STMT-GOD-EXISTS. The same edit was later made to
+`rowe-refined-permission-constraint.json` (STMT-ROWE-REFINED-PERMISSION-CONSTRAINT).
+The WHOLLY_GOOD_1 relocation left the constraint's closure as on main; the
+classical-rule derivation below now proves both constraints from open premises,
+and their connection plans name that derivation and its open bridges.
+
+## The classical permission rule on Rowe's signature (next test 2)
+
+`TruthCore.Ethics.PermissionRule` restores the rule the WHOLLY_GOOD_3 surrogate
+omitted. `ClassicalFrame s` adds to a Rowe signature, on the same carrier, the
+stage-2 goodness vocabulary, the sufferer of each event (`Subject`, the typed link
+from Rowe's events to beings willed good), a productive relation `DrawsGood g e y
+r` (DRAWS_GOOD_1) and `goodOutcome y r`, the Rowe outcome that is y's being good
+in r, so that Rowe's `Cost` and `GreaterGood` can be asked of a drawn good. The
+recorded ad 1 readings ([STMT-GOD-DRAWS-GOOD-FROM-EVERY-EVIL] per evil-bearing
+subject; the collective actual and capability readings) are reused as stated; the
+source is not re-read here.
+
+Reading choices, each a disambiguation: PERMITS_1 (occurs though preventable,
+Rowe) versus PERMITS_2 (ad 1's allowing a collection to be); willing to permit
+(q.19 a.9 ad 3) is left to #1456. DRAWS_GOOD_1 production (an event-level
+analogue of the recorded ad 1 relation), DRAWS_GOOD_2 a
+produced good that prevention would lose, DRAWS_GOOD_3 a dependent good that
+strictly outweighs (a Rowe blocking cost). OUTWEIGHS_1 strictly greater,
+OUTWEIGHS_2 greater or balance-neutral. FOR_SAKE_1 "permits only to draw good"
+as a necessary condition (some drawn good); FOR_SAKE_2 as a justifying purpose
+(a blocking drawn good).
+
+The analyst rule (FOR_SAKE_1) is event-level: every intense suffering a wholly
+good being permits (PERMITS_1) has some good drawn out of that very event.
+Control 7 proves it gives the recorded per-subject reading, and the converse
+fails when one subject suffers two events; control 8 shows the recorded
+collective reading holds while no good is drawn from the particular event. So
+the event-level rule is a strengthening of what the source readings state, used
+because Rowe's argument is event-level.
+
+Results:
+
+- `classicalRuleYieldsPermissionConstraint`: rule, dependence bridge
+  (DRAWS_GOOD_1 → Rowe cost) and outweighing bridge (OUTWEIGHS_1) give Rowe's
+  permission constraint. Both bridges are stated only at intense sufferings that a
+  wholly good being permits, the weakest form the derivation uses.
+- `classicalRuleYieldsRefinedConstraint`: with the weaker balancing bridge
+  (OUTWEIGHS_2) they give Rowe's refined constraint.
+- `outweighsGivesOrBalances` and `justifyingGivesRule` (FOR_SAKE_2 → FOR_SAKE_1),
+  each registered as a strength order; controls 9 and 2 show the converses fail.
+- `controls`, ten conjuncts on finite fire models (God, fawn, lion), with no
+  all-true relations. Control 6 also proves that the justifying rule alone gives
+  Rowe's constraint. Disclosed artifacts: control 5 works by emptying the
+  greater-good and balance relations; control 7 reads the recorded reading's
+  privative evil in a subject as "subject of a permitted intense suffering" (an
+  analyst bridge); control 8 is a structural surrogate, with the collective
+  reading's permission and production relations chosen freely.
+
+Probe, `(∃ free parameters, premises) ↔ conclusion`. Control 10 (the challenger's
+probe `r1_bundle_iff`) proves that, with the frame free and a sufferer map and one
+outcome given, the premises of the simplified-constraint derivation hold for some
+frame exactly when a greater-good-only constraint holds (no omniscience
+antecedent, no equal-or-worse evil branch). The witness reads `DrawsGood` as "is a
+greater-good cost", which does not realise its recorded meaning, actual
+production. Under the intended-model test (corpus model, #2190) the derivation is
+therefore not a restatement, and no marker is set; its support for the constraint
+is exactly as strong as the dependence and outweighing bridges, which carry the
+contested load. The WHOLLY_GOOD_1 relocation has the same shape but was declared a
+near-transcription; the two are treated differently on purpose. There, `Better`
+is anchored to nothing, and the witness `Better := ¬ BlockingCost` is an intended
+model of an outcome comparison. Here, the rule is tied to a recorded ad 1 reading
+(control 7), and the witness is not a model of production. Consequence:
+STMT-ROWE-PERMISSION-CONSTRAINT and STMT-ROWE-REFINED-PERMISSION-CONSTRAINT now have
+the status "proved" (from open premises); neither is established, and the root
+frontier is unchanged.
+
+**Does drawing good from evil count as a blocking cost?** A DRAWS_GOOD_3 good
+does, in the greater-good branch of Rowe's blocking cost: preventing the event
+would lose it, and it strictly outweighs (or, for the refined constraint, at least
+balances). The rule gives Rowe's constraint when the drawn goods are dependent and
+outweighing (`classicalRuleYieldsPermissionConstraint`); without either bridge it
+does not (controls 2, 3). The constraint can also hold through an equal-or-worse
+evil cost that the rule does not touch (control 5), so the bridges are sufficient,
+not necessary, for the constraint.
+
+Comparison at matching scope (Rowe's signature; an omniscient wholly good being;
+an occurring, preventable intense suffering):
+
+| Sense of WhollyGood | Further premises | What follows about permitting | Standing |
+| --- | --- | --- | --- |
+| WHOLLY_GOOD_1, outcome-minimizing | outcome bridge over a free `Better` | Rowe's constraint | relocation (near-transcription) |
+| WHOLLY_GOOD_2, constraint-respecting rescuer | same bridge | blocking cost or constraint-blocked | relocation (near-transcription) |
+| WHOLLY_GOOD_3 with the sufferer link | none | nothing: the rule and the constraint both fail (control 4) | non-entailment, specific model |
+| WHOLLY_GOOD_3 with the classical rule (FOR_SAKE_1) | none | a good drawn from each permitted suffering; the constraint fails, and Rowe-gratuitous suffering is consistent with an omniscient omnipotent bearer (control 2) | non-entailment, specific model |
+| the same | dependence and outweighing | Rowe's constraint | substantive derivation |
+| the same | dependence and balancing | Rowe's refined constraint | substantive derivation |
+
+The linked ontological goodness does not give the rule (control 4): willing some
+good to the sufferer is not drawing a good from its suffering. In the nonvacuity
+model the drawn good goes to the lion, not to the fawn; neither the rule nor the
+ad 1 readings require the sufferer to benefit.
+
+**Positions considered here.** Two positions on this signature are considered;
+they are not ranked, and they are not claimed to exhaust the options. In
+particular, the classical good-of-the-whole justification (providence permits
+particular defects for the order of the whole; ST I q.22 a.2 ad 2, unread lead,
+not in the corpus) would call for a collective outweighing bridge. That gives a
+collective constraint, not Rowe's event-level one, and is not encoded here.
+
+1. *The rule as the whole permission standard* (FOR_SAKE_1, no bridges). Rowe's
+   premise (2) is then not derivable, and Rowe-gratuitous suffering is consistent
+   with a wholly good omniscient omnipotent being (control 2). This position
+   denies that a rescue requirement applies to divine permitting: a being may
+   permit a suffering whose prevention would lose no greater good, provided it
+   draws some good from it. A candidate ground is the classical claim that God is
+   not a moral agent among agents (unread lead), with permission versus intention
+   (#1456).
+2. *The justifying rule* (FOR_SAKE_2). This accepts Rowe's premise (2) and
+   denies gratuitous suffering: every permitted intense suffering has at least one
+   dependent, outweighing good drawn from it. The bridge bundle (every drawn good
+   at a permitted intense suffering is dependent and outweighing) is sufficient
+   for FOR_SAKE_2 (control 6) but strictly stronger: a further lesser, replaceable
+   good drawn from the same suffering falsifies both bridges while FOR_SAKE_2
+   still holds. A defender of FOR_SAKE_2 carries only the weaker commitment. The
+   price is a universal, event-level claim
+   that the recorded readings do not state: the source gives neither outweighing
+   nor dependence, and only per-subject or collective scope. For an omnipotent
+   drawer, dependence restricts the drawn goods to goods that cannot be had
+   without that very suffering. This position meets Rowe's inductive evidence
+   (apparently pointless suffering) head on; the recognition results are the
+   existing place to weigh it.
+
+Burdens, stated symmetrically. Rowe's premise (2) rests on a rescue intuition
+about human agents; its application to divine permitting is an open bridge (next
+test 6). The triad tests no rescue duty, and WHOLLY_GOOD_1 and WHOLLY_GOOD_2 add no
+warrant, being relocations over a free comparison. Rowe's side must supply a
+reason for that application; position 1 must deny the application or the
+intuition; position 2 must carry the event-level dependence and outweighing
+bridges. None of these burdens is assessed here, so no verdict follows between
+Rowe and either classical position.
 
 ## Overall provisional assessment
 
@@ -250,22 +384,36 @@ verdicts.
 For the case: these results establish no premise. The Rowe connection is a map of
 senses, not support: WHOLLY_GOOD_1 and WHOLLY_GOOD_2 relocate Rowe's constraint
 through a free comparison, and the WHOLLY_GOOD_3 surrogate shows only that two
-stage-2 predicates without a permission rule fix nothing about permitting.
+stage-2 predicates without a permission rule fix nothing about permitting. With
+the classical permission rule restored, the rule gives Rowe's constraint when the
+drawn goods are dependent and outweighing (`classicalRuleYieldsPermissionConstraint`);
+without either bridge it does not (controls 2, 3), and the constraint can also hold
+through an equal-or-worse evil cost the rule does not touch (control 5). Without
+the bridges the rule leaves Rowe-gratuitous suffering consistent with a wholly good
+being; whether a rescue requirement applies to divine permitting is the open,
+unassessed burden on both sides.
 
 ## Next tests
 
 1. Give `Better` typed content that can fail, for example from Rowe's cost fields
    or from the ways' death counts, and retest the WHOLLY_GOOD_1 and WHOLLY_GOOD_2
    relocations.
-2. Restore the classical permission rule (ST I q.2 a.3 ad 1, one of its recorded
-   readings) on Rowe's signature, with a link from Rowe's events to the beings
-   willed good, and retest WHOLLY_GOOD_3.
+2. Done for the event-level rule (section above). Open: warrant for the
+   dependence and outweighing bridges as properties of the case GOD_4's drawing
+   good from evil (evil-dependent goods), and a reading of ad 1 that fixes the
+   event-level scope, or an argument from the collective reading to it.
 3. Closeness: add separate impact and death events, and test a closeness
    criterion that lets the intention reading keep the footbridge impermissible.
 4. Warrant of the loop and malicious-switcher verdicts at matching scope with the
    triad.
 5. Rowe: a concrete prevention case for which every way of preventing an intense
    suffering is constraint-violating (free agency), coordinated with #1456.
-6. Source leads, unread: Aquinas ST II-II q.64 a.7; manualist four conditions;
+6. Rescue duty and divine goodness: whether the rescue requirement of
+   WHOLLY_GOOD_1 and WHOLLY_GOOD_2 applies to divine permitting, with #1456
+   (permission versus intention) and #1735 (the WhollyGood bridge).
+   Collective outweighing: encode the good-of-the-whole justification (ST I q.22
+   a.2 ad 2, unread) as a collective bridge and compare its collective constraint
+   with Rowe's event-level one.
+7. Source leads, unread: Aquinas ST II-II q.64 a.7; manualist four conditions;
    Thomson 1985 and 2008; Kamm on triple effect and the Principle of Permissible
    Harm; debunking and loop survey evidence.

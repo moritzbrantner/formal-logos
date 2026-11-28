@@ -7,6 +7,7 @@ public import TruthCore.Results.Ethics.ExperienceMachine.Solution
 public import TruthCore.Results.Ethics.HardCaseGoods.Solution
 public import TruthCore.Results.Ethics.HardCaseTyped.Solution
 public import TruthCore.Results.Ethics.MoralAccessFibers.Solution
+public import TruthCore.Results.Ethics.PermissionRule.Solution
 public import TruthCore.Results.Ethics.PopulationAggregation.Solution
 public import TruthCore.Results.Ethics.PopulationComparability.Solution
 public import TruthCore.Results.Ethics.PopulationScoring.Solution
