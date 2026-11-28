@@ -1,0 +1,30 @@
+{
+  "id": "3c221415-4b5f-4a14-94b6-428f1c6dedf7",
+  "label": "Goal-relative force fixes when an ordinary-role reason is preference independent",
+  "premise_statement_ids": [
+    "0c1a5185-eb02-4905-be59-2bb4d8f95ff7"
+  ],
+  "conclusion_statement_id": "f3694f47-6e1f-45cb-8b4b-ebd8989e2b84",
+  "inference_ids": [
+    "5bbc81f9-97f6-4a6e-b841-a8ad0401c443"
+  ],
+  "meaning": "Conditional analyst argument, attribution deferred: if force at a supplied preference holds exactly when the ordinary role holds and that preference satisfies the aim, then a consideration is a preference-independent reason exactly when it is an attributed ordinary-role reason and every supplied preference satisfies the aim. The conclusion is a biconditional relation between the ordinary-role and preference-independent senses, and the argument declares it as that bridge. It also shows how the goal-relative premise relates the two senses in the goal-relative exclusion argument.",
+  "definition_ids": [
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
+    "603ba4fa-53ac-5de1-b0de-393209fa8faf",
+    "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88"
+  ],
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ],
+  "sense_bridges": [
+    {
+      "term": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
+      "from": "eac235f4-b126-4e9d-92ea-90718277ce71",
+      "to": "9da6e2cc-c5cf-44c2-aae9-dd3e92ab5b44",
+      "statement_id": "f3694f47-6e1f-45cb-8b4b-ebd8989e2b84",
+      "role": "conclusion"
+    }
+  ]
+}

@@ -43,6 +43,89 @@ fn string<'a>(record: &'a Record, field: &str) -> Option<&'a str> {
     record.get(field).and_then(Value::as_str)
 }
 
+/// Whether a disambiguation's sense entry is retired (#1376). A retired entry
+/// keeps its uuid, label and definition so that neither is ever reused or
+/// renumbered, but it is no longer a sense of the term: linking its
+/// definition is not a use of the term, and no `term_senses`, `sense_bridges`
+/// or parameter tag may name it. `truth check` requires a non-empty reason.
+pub(crate) fn is_retired(sense: &Value) -> bool {
+    sense.get("retired").is_some()
+}
+
+/// The senses of a disambiguation that are not retired, in order.
+pub(crate) fn active_senses(disambiguation: &Record) -> impl Iterator<Item = &Value> {
+    disambiguation
+        .get("senses")
+        .and_then(Value::as_array)
+        .into_iter()
+        .flatten()
+        .filter(|sense| !is_retired(sense))
+}
+
+/// The categories a retirement may give (#1376): the entry names no meaning
+/// of the term (for example a shared dictionary type), or it duplicates
+/// another active sense of the same record.
+pub const RETIREMENT_CATEGORIES: &[&str] = &["not_a_meaning", "duplicate_of"];
+
+/// Whether `reference` cites an issue (`#1376`) or a decision entry
+/// (`docs/decisions/<date>-<NN>-<slug>.md`). Existence of the decision file
+/// is checked by `truth senses ratchet`, which has the checkout.
+pub fn retirement_reference(reference: &str) -> bool {
+    let issue = reference.strip_prefix('#').is_some_and(|n| {
+        !n.is_empty() && n.bytes().all(|b| b.is_ascii_digit()) && !n.starts_with('0')
+    });
+    let decision = reference
+        .strip_prefix("docs/decisions/")
+        .is_some_and(|name| name.ends_with(".md") && !name.contains('/') && name.len() > 3);
+    issue || decision
+}
+
+/// The problem with a sense's `retired` object, if any: `{category, reason,
+/// reference[, duplicate_of]}`, where `duplicate_of` (required exactly for
+/// that category) names another active sense of the same record.
+pub(crate) fn retirement_problem(retired: &Value, active: &[&str]) -> Option<String> {
+    let Some(object) = retired.as_object() else {
+        return Some(
+            "retired must be an object {category, reason, reference[, duplicate_of]}".into(),
+        );
+    };
+    if let Some(key) = object.keys().find(|key| {
+        !matches!(
+            key.as_str(),
+            "category" | "reason" | "reference" | "duplicate_of"
+        )
+    }) {
+        return Some(format!(
+            "retired has unknown field {key}; allowed: category, reason, reference, duplicate_of"
+        ));
+    }
+    let field = |key: &str| object.get(key).and_then(Value::as_str).map(str::trim);
+    let category = field("category").unwrap_or_default();
+    if !RETIREMENT_CATEGORIES.contains(&category) {
+        return Some(format!(
+            "retired.category must be one of {}",
+            RETIREMENT_CATEGORIES.join(", ")
+        ));
+    }
+    if field("reason").is_none_or(str::is_empty) {
+        return Some("retired.reason must be a non-empty string".into());
+    }
+    if !field("reference").is_some_and(retirement_reference) {
+        return Some(
+            "retired.reference must cite an issue (#NNNN) or a decision entry (docs/decisions/<file>.md)"
+                .into(),
+        );
+    }
+    match (category, field("duplicate_of")) {
+        ("duplicate_of", Some(other)) if active.contains(&other) => None,
+        ("duplicate_of", _) => {
+            Some("retired.duplicate_of must name an active sense of the same record".into())
+        }
+        (_, Some(_)) => Some("retired.duplicate_of is only for the duplicate_of category".into()),
+        _ => None,
+    }
+}
+
 fn list<'a>(record: &'a Record, field: &str) -> Vec<&'a str> {
     record
         .get(field)
@@ -65,8 +148,7 @@ impl<'a> SenseLabels<'a> {
         let mut seen = HashSet::new();
         for disambiguation in corpus.records("disambiguations") {
             let term = text(disambiguation, "term_label");
-            let senses = disambiguation.get("senses").and_then(Value::as_array);
-            for sense in senses.into_iter().flatten().filter_map(Value::as_object) {
+            for sense in active_senses(disambiguation).filter_map(Value::as_object) {
                 let id = text(sense, "id");
                 if !seen.insert(id) {
                     continue;
@@ -176,7 +258,20 @@ pub(crate) struct SenseIndex {
 pub(crate) fn sense_index<'a>(
     disambiguations: impl IntoIterator<Item = &'a Entry>,
 ) -> Result<SenseIndex, String> {
+    sense_index_activating(disambiguations, None)
+}
+
+/// [`sense_index`] with the retired sense `activate` treated as active: what
+/// the corpus would use if that retirement were undone (`truth senses report`).
+pub(crate) fn sense_index_activating<'a>(
+    disambiguations: impl IntoIterator<Item = &'a Entry>,
+    activate: Option<&str>,
+) -> Result<SenseIndex, String> {
     let mut index = SenseIndex::default();
+    // Every entry, retired ones included: a retired sense keeps its uuid,
+    // label and definition reserved, so they take part in the consistency
+    // and label checks, but only active senses enter the index (#1376).
+    let mut all: HashMap<String, (IndexedSense, bool)> = HashMap::new();
     let mut order: Vec<String> = Vec::new();
     let mut term_definition: HashMap<(String, String), String> = HashMap::new();
     for disambiguation in disambiguations {
@@ -190,13 +285,19 @@ pub(crate) fn sense_index<'a>(
                 definition_id: field("definition_id").to_owned(),
                 term: text(fields, "term_label").to_owned(),
             };
-            let known = index.by_id.get(&entry.id);
-            if let Some(known) = known
-                && *known != entry
+            let retired = is_retired(sense);
+            let known = all.get(&entry.id);
+            if let Some((known, known_retired)) = known
+                && (*known != entry || *known_retired != retired)
             {
                 return Err(format!(
-                    "{}: sense {} is already {} ({}) of {}",
-                    disambiguation.path, entry.id, known.label, known.definition_id, known.term
+                    "{}: sense {} is already {} ({}{}) of {}",
+                    disambiguation.path,
+                    entry.id,
+                    known.label,
+                    known.definition_id,
+                    if *known_retired { ", retired" } else { "" },
+                    known.term
                 ));
             }
             let key = (entry.term.clone(), entry.definition_id.clone());
@@ -210,19 +311,22 @@ pub(crate) fn sense_index<'a>(
                 ));
             }
             if known.is_none() {
-                index
-                    .by_definition
-                    .entry(entry.definition_id.clone())
-                    .or_default()
-                    .push(entry.id.clone());
+                if !retired || activate == Some(entry.id.as_str()) {
+                    index
+                        .by_definition
+                        .entry(entry.definition_id.clone())
+                        .or_default()
+                        .push(entry.id.clone());
+                    index.by_id.insert(entry.id.clone(), entry.clone());
+                }
                 order.push(entry.id.clone());
-                index.by_id.insert(entry.id.clone(), entry);
+                all.insert(entry.id.clone(), (entry, retired));
             }
         }
     }
     let mut labels: HashMap<(&str, &str), &str> = HashMap::new();
     for id in &order {
-        let entry = &index.by_id[id];
+        let entry = &all[id].0;
         let first = labels
             .entry((entry.term.as_str(), entry.label.as_str()))
             .or_insert(entry.id.as_str());
@@ -295,12 +399,7 @@ pub(crate) fn senses_without_distinct_declaration<'a>(
 ) -> Vec<(&'a str, &'a Record)> {
     let mut missing = Vec::new();
     for disambiguation in disambiguations {
-        let senses: Vec<&Record> = disambiguation
-            .fields
-            .get("senses")
-            .and_then(Value::as_array)
-            .into_iter()
-            .flatten()
+        let senses: Vec<&Record> = active_senses(&disambiguation.fields)
             .filter_map(Value::as_object)
             .collect();
         let mut declared: HashMap<Option<&str>, usize> = HashMap::new();
@@ -398,8 +497,30 @@ pub struct Report {
     pub senses_without_lean_declaration: Vec<Undeclared>,
     /// Number of disambiguation records.
     pub disambiguations: usize,
-    /// Number of senses they list.
+    /// Number of active (not retired) senses they list.
     pub senses: usize,
+    /// Every retired sense (#1376), with the arguments that would mix
+    /// senses without a bridge if it were active again.
+    pub retired: Vec<Retired>,
+}
+
+/// One retired sense and what its retirement does.
+#[derive(Debug, Serialize, PartialEq)]
+pub struct Retired {
+    pub path: String,
+    pub disambiguation_id: String,
+    pub id: String,
+    pub label: String,
+    pub term: String,
+    pub category: String,
+    pub reference: String,
+    pub reason: String,
+    /// Arguments that would use this sense and another sense of the term
+    /// without a bridge if the sense were active (sorted, deduplicated).
+    pub would_mix: Vec<String>,
+    /// Statements linking the retired sense's definition: the sense
+    /// attributions the retirement withdraws.
+    pub linking_statements: usize,
 }
 
 /// The current mixing and undeclared senses (Python `sense_index.mixing()`
@@ -429,19 +550,63 @@ pub fn report(corpus: &Corpus) -> Result<Report, String> {
         .collect();
     let senses = disambiguations
         .iter()
-        .map(|record| {
-            record
-                .fields
-                .get("senses")
-                .and_then(Value::as_array)
-                .map_or(0, Vec::len)
-        })
+        .map(|record| active_senses(&record.fields).count())
         .sum();
+    let mut retired = Vec::new();
+    for disambiguation in &disambiguations {
+        let fields = &disambiguation.fields;
+        let entries = fields.get("senses").and_then(Value::as_array);
+        for sense in entries
+            .into_iter()
+            .flatten()
+            .filter(|sense| is_retired(sense))
+        {
+            let id = sense.get("id").and_then(Value::as_str).unwrap_or_default();
+            let definition = sense
+                .get("definition_id")
+                .and_then(Value::as_str)
+                .unwrap_or_default();
+            let activated = sense_index_activating(disambiguations.iter().copied(), Some(id))?;
+            let would_mix: BTreeSet<String> =
+                mixing_in(corpus.entries("arguments"), &statements, &activated)
+                    .into_iter()
+                    .filter(|entry| entry.sense_ids.iter().any(|sense| sense == id))
+                    .map(|entry| entry.argument_id)
+                    .collect();
+            let field = |key: &str| {
+                sense["retired"]
+                    .get(key)
+                    .and_then(Value::as_str)
+                    .unwrap_or_default()
+                    .to_owned()
+            };
+            retired.push(Retired {
+                path: disambiguation.path.clone(),
+                disambiguation_id: text(fields, "id").to_owned(),
+                id: id.to_owned(),
+                label: sense
+                    .get("label")
+                    .and_then(Value::as_str)
+                    .unwrap_or_default()
+                    .to_owned(),
+                term: text(fields, "term_label").to_owned(),
+                category: field("category"),
+                reference: field("reference"),
+                reason: field("reason"),
+                would_mix: would_mix.into_iter().collect(),
+                linking_statements: statements
+                    .values()
+                    .filter(|statement| list(statement, "definition_ids").contains(&definition))
+                    .count(),
+            });
+        }
+    }
     Ok(Report {
         mixing,
         senses_without_lean_declaration: undeclared,
         disambiguations: disambiguations.len(),
         senses,
+        retired,
     })
 }
 
@@ -528,7 +693,50 @@ impl Report {
                 entry.labels.join(", ")
             ));
         }
+        lines.extend(self.retired_lines());
         lines.join("\n") + "\n"
+    }
+
+    /// The retired-senses section: each retirement and the arguments it
+    /// keeps from mixing (#1376), so that its effect stays inspectable.
+    pub fn retired_lines(&self) -> Vec<String> {
+        if self.retired.is_empty() {
+            return Vec::new();
+        }
+        let mut lines = vec![
+            String::new(),
+            "## Retired senses".to_owned(),
+            String::new(),
+            "A retired sense keeps its uuid and label but is no longer a sense of its term".to_owned(),
+            "(docs/corpus-model.md, \"Retired senses\"). \"Linking statements\" counts the statements whose".to_owned(),
+            "sense attribution the retirement withdraws; \"would mix\" lists the arguments that".to_owned(),
+            "would use it with another sense of the term, unbridged, if it were active.".to_owned(),
+            String::new(),
+            "| Sense | Category | Reference | Linking statements | Would mix |".to_owned(),
+            "| --- | --- | --- | --- | --- |".to_owned(),
+        ];
+        for retired in &self.retired {
+            let mix = if retired.would_mix.is_empty() {
+                "none".to_owned()
+            } else {
+                retired
+                    .would_mix
+                    .iter()
+                    .map(|id| format!("`{id}`"))
+                    .collect::<Vec<_>>()
+                    .join(", ")
+            };
+            lines.push(format!(
+                "| {} `{}` | {} | {} | {} | {} |",
+                retired.label,
+                retired.id,
+                retired.category,
+                retired.reference,
+                retired.linking_statements,
+                mix
+            ));
+        }
+        lines
     }
 }
 
@@ -581,12 +789,111 @@ pub fn allowlist_entries(
 /// The outcome of [`ratchet`].
 #[derive(Debug, Serialize)]
 pub struct Ratchet {
+    /// Senses retired at the head but not at the base (#1376); each is
+    /// listed, and the ratchet fails when one cites no issue or decision.
+    pub newly_retired: Vec<NewlyRetired>,
     /// Head entries no longer needed (may be removed).
     pub stale: Vec<AllowlistEntry>,
     /// Head entries the base did not have (the failure).
     pub added: Vec<AllowlistEntry>,
     /// Whether the allowlist exists at the base revision.
     pub compared: bool,
+}
+
+/// A sense retired since the ratchet's base, and whether its reference holds.
+#[derive(Debug, Serialize, PartialEq)]
+pub struct NewlyRetired {
+    pub id: String,
+    pub label: String,
+    pub term: String,
+    pub category: String,
+    pub reference: String,
+    pub reason: String,
+    pub would_mix: Vec<String>,
+    pub linking_statements: usize,
+    /// Why the reference does not hold (a malformed reference, or a
+    /// decision entry absent at the head), or `None`.
+    pub problem: Option<String>,
+}
+
+/// The sense uuids retired in the disambiguations at `base` (empty when the
+/// revision has none or cannot be read).
+fn retired_at(root: &Path, base: &str) -> BTreeSet<String> {
+    let git = |args: &[&str]| {
+        std::process::Command::new("git")
+            .arg("-C")
+            .arg(root)
+            .args(args)
+            .output()
+            .ok()
+            .filter(|output| output.status.success())
+            .map(|output| output.stdout)
+    };
+    let mut ids = BTreeSet::new();
+    let Some(listed) = git(&[
+        "grep",
+        "-l",
+        "\"retired\"",
+        base,
+        "--",
+        "corpus/disambiguations",
+    ]) else {
+        return ids;
+    };
+    for line in String::from_utf8_lossy(&listed).lines() {
+        let Some(shown) = git(&["show", line]) else {
+            continue;
+        };
+        let Ok(record) = serde_json::from_slice::<Value>(&shown) else {
+            continue;
+        };
+        let senses = record.get("senses").and_then(Value::as_array);
+        for sense in senses
+            .into_iter()
+            .flatten()
+            .filter(|sense| is_retired(sense))
+        {
+            if let Some(id) = sense.get("id").and_then(Value::as_str) {
+                ids.insert(id.to_owned());
+            }
+        }
+    }
+    ids
+}
+
+/// The senses retired at the head and not at `base`, with reference checks.
+pub fn newly_retired(root: &Path, report: &Report, base: &str) -> Vec<NewlyRetired> {
+    let before = retired_at(root, base);
+    report
+        .retired
+        .iter()
+        .filter(|retired| !before.contains(&retired.id))
+        .map(|retired| {
+            let problem = if !retirement_reference(&retired.reference) {
+                Some("the reference cites no issue (#NNNN) or decision entry".to_owned())
+            } else if retired.reference.starts_with("docs/")
+                && !root.join(&retired.reference).is_file()
+            {
+                Some(format!(
+                    "decision entry {} does not exist",
+                    retired.reference
+                ))
+            } else {
+                None
+            };
+            NewlyRetired {
+                id: retired.id.clone(),
+                label: retired.label.clone(),
+                term: retired.term.clone(),
+                category: retired.category.clone(),
+                reference: retired.reference.clone(),
+                reason: retired.reason.clone(),
+                would_mix: retired.would_mix.clone(),
+                linking_statements: retired.linking_statements,
+                problem,
+            }
+        })
+        .collect()
 }
 
 /// Python `sense_index.ratchet`: the head allowlist (`head`, the validated
@@ -603,6 +910,7 @@ pub fn ratchet(
     let head = allowlist_entries(head, Some(&aliases))?;
     let needed = allowlist_entries(&report.allowlist(), None)?;
     let stale = head.difference(&needed).cloned().collect();
+    let newly_retired = newly_retired(root, report, base);
     let shown = std::process::Command::new("git")
         .arg("-C")
         .arg(root)
@@ -611,6 +919,7 @@ pub fn ratchet(
         .map_err(|error| format!("git show: {error}"))?;
     if !shown.status.success() {
         return Ok(Ratchet {
+            newly_retired,
             stale,
             added: Vec::new(),
             compared: false,
@@ -620,6 +929,7 @@ pub fn ratchet(
         .map_err(|error| format!("{ALLOWLIST} at {base}: {error}"))?;
     let base_entries = allowlist_entries(&base_data, Some(&aliases))?;
     Ok(Ratchet {
+        newly_retired,
         stale,
         added: head.difference(&base_entries).cloned().collect(),
         compared: true,

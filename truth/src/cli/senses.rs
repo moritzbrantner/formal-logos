@@ -7,7 +7,8 @@
 //!   and the senses without a distinct Lean declaration;
 //! - `allowlist [--write]` — regenerate `corpus/sense-index-allowlist.json`,
 //!   or fail when it is stale;
-//! - `ratchet --base REV` — fail when the allowlist gained an entry since REV
+//! - `ratchet --base REV` — fail when the allowlist gained an entry since REV,
+//!   or when a sense retired since REV cites no issue or decision entry (#1376)
 //!   (#1233); list entries that no longer fail and can be removed;
 //! - `parameters` — the authored parameter-level sense tags (#1784,
 //!   `truth::parameter_tags`), by sense; `--json` lists every tag.
@@ -140,25 +141,56 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                 senses::ratchet(&args.root, &corpus, &report, &head, base).map_err(failure)?;
             let stale = entries_text(&outcome.stale);
             let added = entries_text(&outcome.added);
-            let value = json!({"schema_version": 1, "base": base, "ok": added.is_empty(),
-                               "compared": outcome.compared, "stale": outcome.stale,
-                               "added": outcome.added});
-            let mut stdout: String = stale
+            let unreferenced: Vec<&senses::NewlyRetired> = outcome
+                .newly_retired
                 .iter()
-                .map(|entry| format!("no longer needed, remove from {ALLOWLIST}: {entry}\n"))
+                .filter(|retired| retired.problem.is_some())
                 .collect();
+            let ok = added.is_empty() && unreferenced.is_empty();
+            let value = json!({"schema_version": 1, "base": base, "ok": ok,
+                               "compared": outcome.compared, "stale": outcome.stale,
+                               "added": outcome.added,
+                               "newly_retired": outcome.newly_retired});
+            // Every retirement since the base is listed: it removes a sense
+            // from the mixing rule, so it is reviewed like allowlist growth.
+            let mut stdout: String = outcome
+                .newly_retired
+                .iter()
+                .map(|retired| {
+                    format!(
+                        "newly retired sense: {} [{}] of {} ({}; {}): {}; linked by {} statement(s); would mix without it: {}\n",
+                        retired.label,
+                        retired.id,
+                        retired.term,
+                        retired.category,
+                        retired.reference,
+                        retired.reason.trim_end_matches('.'),
+                        retired.linking_statements,
+                        if retired.would_mix.is_empty() {
+                            "none".to_owned()
+                        } else {
+                            retired.would_mix.join(", ")
+                        }
+                    )
+                })
+                .collect();
+            stdout.extend(
+                stale
+                    .iter()
+                    .map(|entry| format!("no longer needed, remove from {ALLOWLIST}: {entry}\n")),
+            );
             if !outcome.compared {
                 stdout.push_str(&format!(
                     "sense ratchet: {ALLOWLIST} is new at {base}; nothing to compare\n"
                 ));
-            } else if added.is_empty() {
+            } else if ok {
                 let count = stale.len();
                 stdout.push_str(&format!(
                     "sense ratchet: ok ({count} removable entr{})\n",
                     if count == 1 { "y" } else { "ies" }
                 ));
             }
-            if added.is_empty() {
+            if ok {
                 return if args.machine {
                     Ok((value, None))
                 } else {
@@ -169,10 +201,20 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                 .iter()
                 .map(|entry| format!("sense ratchet: entry added to {ALLOWLIST}: {entry}\n"))
                 .collect();
-            stderr.push_str(
-                "sense ratchet: the legacy allowlists may only shrink (#1233); split the argument per sense, \
-                 list a sense bridge, or give the sense its own Lean declaration instead\n",
-            );
+            if !added.is_empty() {
+                stderr.push_str(
+                    "sense ratchet: the legacy allowlists may only shrink (#1233); split the argument per sense, \
+                     list a sense bridge, or give the sense its own Lean declaration instead\n",
+                );
+            }
+            for retired in &unreferenced {
+                stderr.push_str(&format!(
+                    "sense ratchet: newly retired sense {} [{}] needs a reviewed reference: {}\n",
+                    retired.label,
+                    retired.id,
+                    retired.problem.as_deref().unwrap_or_default()
+                ));
+            }
             if args.machine {
                 let mut error = value;
                 error["code"] = json!("sense_ratchet");

@@ -171,11 +171,9 @@ impl<'a> Semantics<'a> {
             .collect();
         let mut sense_declaration = HashMap::new();
         for disambiguation in &disambiguations {
-            let senses = disambiguation
-                .fields
-                .get("senses")
-                .and_then(Value::as_array);
-            for sense in senses.into_iter().flatten().filter_map(Value::as_object) {
+            for sense in
+                crate::senses::active_senses(&disambiguation.fields).filter_map(Value::as_object)
+            {
                 sense_declaration
                     .entry(text(sense, "id").to_owned())
                     .or_insert_with(|| {

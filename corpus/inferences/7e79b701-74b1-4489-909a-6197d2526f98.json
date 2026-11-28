@@ -1,0 +1,10 @@
+{
+  "id": "7e79b701-74b1-4489-909a-6197d2526f98",
+  "label": "Epistemic authority transfer finite controls (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "1d122bea-ac12-4564-b6bb-942fe00a5251",
+  "rule": "Finite counterinterpretations",
+  "meaning": "Explicit Unit-subject finite frames reusing the count/reassurance profiles. They separate the two premises of each authority argument (the concession from the restricted transfer, the ordinary-role reason from the unrestricted transfer) and of the universal-aim transfer argument (goal-relative force from universal aim satisfaction), show that answerability is strictly stronger than the restricted transfer, and give nonvacuity witnesses for both routes. In the goal-relative frames ordinary-role reasons exist without a preference-independent one, so the passage between the two senses fails there. Analyst interpretations, not actual normative facts or possibility claims.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

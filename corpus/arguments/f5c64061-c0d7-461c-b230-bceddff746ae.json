@@ -1,0 +1,29 @@
+{
+  "id": "f5c64061-c0d7-461c-b230-bceddff746ae",
+  "label": "Preference-independent reasons from an ordinary reason and the unrestricted transfer",
+  "premise_statement_ids": [
+    "bea77d88-037f-5ff1-9798-a99bbbc27206",
+    "28571a60-07ef-4452-a1f7-6f940ab8d808"
+  ],
+  "conclusion_statement_id": "2ca463c2-bd1f-5a13-a395-0e2c57a5ad8f",
+  "inference_ids": [
+    "ecc61ed8-27f5-4f0f-ae5f-f24a7deda883"
+  ],
+  "meaning": "Conditional analyst argument, attribution deferred: if some attributed ordinary-role reason exists and every such reason keeps force at every supplied preference, some preference-independent reason exists. The passage between the two senses is the transfer premise, not the conclusion. With the existing thin-to-ordinary argument and the universal-aim transfer argument this registers the route of the retained lemma constitutiveAimAuthority; that route excludes aim-lacking profiles from the comparison class and supplies no reason for an indifferent subject. A finite control has the transfer without an ordinary-role reason or the conclusion.",
+  "definition_ids": [
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
+    "603ba4fa-53ac-5de1-b0de-393209fa8faf"
+  ],
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ],
+  "sense_bridges": [
+    {
+      "term": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
+      "from": "eac235f4-b126-4e9d-92ea-90718277ce71",
+      "to": "9da6e2cc-c5cf-44c2-aae9-dd3e92ab5b44",
+      "statement_id": "28571a60-07ef-4452-a1f7-6f940ab8d808"
+    }
+  ]
+}

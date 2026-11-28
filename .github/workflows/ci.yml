@@ -128,12 +128,25 @@ jobs:
             python3 scripts/label_cleanup.py check --base HEAD^1
           fi
       # Sense-index legacy allowlists may only shrink (#1233): a PR that adds an
-      # entry fails; entries that no longer fail are listed for removal.
+      # entry fails; entries that no longer fail are listed for removal. A sense
+      # retired since the base must cite an issue or decision entry (#1376).
       - name: Ratchet the sense-index allowlists
         if: github.event_name == 'pull_request'
         run: |
           if git rev-parse --verify HEAD^1 >/dev/null 2>&1; then
-            target/release/truth senses ratchet --base HEAD^1
+            # A retirement (#1376) removes a sense from the mixing rule, so
+            # every sense retired since the base is shown in the job summary.
+            if ! target/release/truth senses ratchet --base HEAD^1 > "$RUNNER_TEMP/sense-ratchet.txt"; then
+              cat "$RUNNER_TEMP/sense-ratchet.txt"
+              exit 1
+            fi
+            cat "$RUNNER_TEMP/sense-ratchet.txt"
+            if grep -q '^newly retired sense:' "$RUNNER_TEMP/sense-ratchet.txt"; then
+              {
+                echo '### Newly retired senses (#1376; review like allowlist growth)'
+                grep '^newly retired sense:' "$RUNNER_TEMP/sense-ratchet.txt" | sed 's/^/- /'
+              } >> "$GITHUB_STEP_SUMMARY"
+            fi
             target/release/truth lexicon ratchet --base HEAD^1
             target/release/truth definitions ratchet --base HEAD^1
           fi

@@ -389,9 +389,8 @@ impl<'a> Index<'a> {
         }
         let mut senses_of: HashMap<String, Vec<SenseUse>> = HashMap::new();
         for (id, record) in corpus.records_by_id("disambiguations") {
-            let senses = record.fields.get("senses").and_then(Value::as_array);
             let mut covered = HashSet::new();
-            for sense in senses.into_iter().flatten() {
+            for sense in crate::senses::active_senses(&record.fields) {
                 let Some(definition) = sense["definition_id"].as_str() else {
                     continue;
                 };

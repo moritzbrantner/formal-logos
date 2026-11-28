@@ -13,7 +13,9 @@ The two lemmas concluding the target remain in Lean with their frozen types;
 their direct graph registrations are deferred because their sense-bridge
 annotations were invalid. The four registered results concern the goal-relative
 exclusion, the concession for aiming subjects, the inconsistent bundle and the
-finite controls. Direct support for the target is not added to the corpus graph.
+finite controls. The two target routes are registered in decomposed form since
+#1376, each with an explicit transfer premise relating the ordinary-role and
+preference-independent senses ([sense repair](#sense-repair-and-registered-routes-1376)).
 
 ## What the existing results already give, and where the rival escapes
 
@@ -115,6 +117,10 @@ as support for the indifference case.
 
 ## Connection plan (unconnected)
 
+The typed `connection_plan` on the target (#1376) names `STMT-GOD-EXISTS`
+through the open #933 normative-convergence bridge, and mentions the
+premise-assessment alternative below.
+
 None of these results reaches the root. Proposed bridge: the case's premise
 assessments, its acceptance or rejection of a root-route premise, are governed
 by the same evidential considerations as factual belief; if those
@@ -164,32 +170,111 @@ Their former Comparator paths are
 The argument, inference and result records use the corresponding UUID-named
 JSON paths under `corpus/arguments/`, `corpus/inferences/` and `corpus/results/`.
 
-The shared registration problem remains open: the target links the comparison
-`Frame`, ordinary role and independent role as senses 1, 2 and 3 of
-disambiguation `339c6bf8`. Keeping only the target's independent-role link still
-leaves sense 1 in the premises, since `Frame` is their shared vocabulary.
-Definition dependencies must distinguish that common vocabulary from asserted
-sense relations. No checker change, new assumption, substitute bridge
-annotation or stable-sense change has been applied here.
+At reviewed head `6aac309f` the shared registration problem was that the
+target links the comparison `Frame`, ordinary role and independent role as
+senses 1, 2 and 3 of disambiguation `339c6bf8`, while `Frame` is the shared
+vocabulary of every premise. The profile definition was then linked by 12
+arguments and 22 statements; apart from the disambiguation, the sense-1 uuid
+occurred only in the legacy allowlist entries for
+`EP-ROLE-INDEPENDENT-FROM-THIN`, `EP-ROLE-INDEPENDENT-STRENGTHENS-ORDINARY`,
+`EP-ROLE-NAMED-DEFINITION-ELIMINATION` and `EP-ROLE-ORDINARY-FROM-THIN`, and no
+argument declared sense 1 through `term_senses`.
 
-At reviewed head `6aac309f`, the profile definition is directly linked by 12
-arguments and 22 statements; only this disambiguation registers it as a sense.
-Apart from the disambiguation and the two new annotations, the sense-1 UUID
-occurs only in the legacy allowlist entries for `EP-ROLE-INDEPENDENT-FROM-THIN`,
-`EP-ROLE-INDEPENDENT-STRENGTHENS-ORDINARY`,
-`EP-ROLE-NAMED-DEFINITION-ELIMINATION` and `EP-ROLE-ORDINARY-FROM-THIN`.
-No argument declares sense 1 through `term_senses`. The current schema has no
-sense-retirement field, so removing or repurposing the stable sense would
-require a separate repair decision.
+## Sense repair and registered routes (#1376)
 
-Reopen the direct registrations when the shared vocabulary/sense boundary is
-repaired without hiding genuine ordinary-to-independent or thin-to-independent
-transfers. Represent any needed transfer as an explicit conditional relation,
-preserving the actual-force/answerability and goal-relative/universal-aim
-assumptions. Restore the reserved records through the owning batch spec, then
-check corpus references, exact theorem binding, Comparator and NanoDa evidence,
-the computed premise delta and independent semantic review before treating
-either route as registered target support.
+**Classification.** Sense `_1` (`4a484c8b`, `Frame`) is retired, not deleted
+or renumbered: the entry keeps its uuid, label, definition and declaration and
+states its category, reason and reference in the new `retired` field
+(docs/corpus-model.md, "Retired senses";
+[decision](../decisions/2026-11-28-01-retired-senses.md)). `Frame` is the dictionary in which the thin, ordinary-role and
+preference-independent existentials are all stated, so it is not a meaning of
+"there are epistemic reasons". Statements keep linking the profile definition
+as their vocabulary; that link is no longer a use of the term. The three
+meanings stay distinct senses `_2`, `_3` and `_4`. The legacy allowlist shrinks:
+`EP-ROLE-ORDINARY-FROM-THIN` and `EP-ROLE-NAMED-DEFINITION-ELIMINATION` no
+longer mix senses, and the other two entries lose sense 1. No bridge, exemption
+or allowlist entry was added, and the checker gained the retirement rules
+(`truth/tests/retired_senses.rs`).
+
+**Bridges.** The passage from the ordinary-role sense to the
+preference-independent sense is a premise whose own type relates the two
+senses (`TruthCore/Logic/EpistemicAuthorityTransfer.lean`):
+
+- `ActualForceTransfer`, the issue's first candidate boundary: an ordinary-role
+  belief reason with force at the actual preference has force at every supplied
+  preference. `answerabilityTransfer` derives it from `BeliefAnswerability`
+  alone, which is the strong version (registered `strengthens`; the
+  `mixedForce` control has the transfer without answerability).
+- `OrdinaryTransfer`, the conclusion of the second candidate boundary:
+  `constitutiveAimTransfer` derives it from `GoalRelativeForce` and
+  `ConstitutiveAim`, keeping both.
+- `GoalRelativeIndependenceCriterion`: under `GoalRelativeForce`, an instance is
+  preference independent exactly when it is an ordinary-role instance and every
+  supplied preference satisfies the aim (`goalRelativeIndependence`).
+
+These three bridge arguments declare their conclusions as conclusion-role
+bridges; each conclusion relates the two senses pointwise. None relates `Frame`
+to a meaning.
+
+**Routes.** `authorityFromActualForceTransfer` (concession and restricted
+transfer) and `authorityFromOrdinaryTransfer` (an ordinary-role reason and the
+unrestricted transfer) conclude the target, each declaring its transfer premise
+as the premise-role bridge. With the bridge arguments, and with
+`EP-ROLE-ORDINARY-FROM-THIN` for the ordinary-role reason, they register the
+routes of the two retained lemmas through the same inputs, the first with the
+weaker transfer in place of answerability. The reserved identities in the table
+above stay unregistered: the direct lemmas' premise lists contain no statement
+whose type relates the two senses. `transferControls` separates every premise
+of the new arguments and gives nonvacuity witnesses for both routes.
+
+**Existing arguments.** With the ordinary-role and preference-independent
+definitions now linked where their constants occur (#1375), the goal-relative
+exclusion argument passes from the ordinary-role premise to the
+preference-independent conclusion. It declares `GoalRelativeForce` as its
+premise-role bridge. That premise fixes the force clause, the only clause
+separating the two senses, in terms of the ordinary role, and
+`goalRelativeIndependence` derives the explicit criterion from it alone. This
+is the one bridge whose own type does not mention `IndependentInstance`; it is
+recorded here for review. The finite controls argument is marked a
+sense-mixing control: its first two frames have ordinary-role reasons without a
+preference-independent one.
+
+**Link audit after retirement.** Once the profile link stopped counting, a
+statement that linked only `Frame` named no sense its body uses. Each body was
+read and the active senses it reaches are now linked, following the
+convention in docs/corpus-model.md ("Which senses a statement links"):
+- ordinary role on `eaee221f` (ordinary-role definition), `b5f35b0d`
+  (preference-independent definition, whose body adds force but does not use
+  `IndependentInstance`), `da3a45ec` (named coverage), `3ba47476` (bundle
+  inconsistency) and `8c6a14f8` (no preference-independent reason, which, like
+  the target, unfolds to the ordinary role);
+- thin F6 on the credentialing bundle `2d39f0cf` and its controls `8f394797`.
+
+None of these links creates an unbridged mixing. `f56b2ee7` stays unlinked
+(below).
+
+**Still open.** The target remains underdetermined: answerability (or the
+restricted transfer) and universal aim satisfaction are open inputs, and the
+constitutive route still gives no reason to an indifferent subject. The
+registrations are conditional support options, not a discharge. The target
+now records its connection plan to `STMT-GOD-EXISTS` through the open #933
+normative-convergence bridge; the three bridge statements carry the same plan.
+The thin-sense link `DEF-EPISTEMIC-REASON-THIN-EXISTENCE` on
+`STMT-THERE-ARE-EPISTEMIC-REASONS` (#1114) is still blocked, but now by real
+passages between the thin and ordinary-role senses: `5ce876b8`,
+`EP-ROLE-ORDINARY-FROM-THIN`, `EP-ROLE-NAMED-DEFINITION-ELIMINATION` and
+`EP-ROLE-INDEPENDENT-FROM-THIN` would mix senses `_2` and `_4` without a premise
+whose type relates them (consideration presentation and the ordinary
+definition relate them only jointly). The same link would also mix senses `_4`
+and `_5` of `PRO_TANTO_SUPPORT_THRESHOLD_FULL_BELIEF` (`a6f612f9`), which
+registers `EpistemicRole` and `ThereAreEpistemicReasons` as two of its senses.
+A further cheap test: `AuthorityRivalBundleInconsistent` should stay
+inconsistent with `ActualForceTransfer` in place of answerability (a weaker
+member). Next step: a checked thin-to-ordinary transfer
+(`ConsiderationPresentation f → OrdinaryDefinition f → ∀ a p, f.Reason a p →
+∃ r, OrdinaryInstance f a r (f.believe p)`) and decomposed registrations of
+those routes, plus a review of whether that disambiguation's senses are
+meanings of one term.
 
 The review also corrected the constitutive-aim paraphrase and theorem comments:
 the type requires universal aim satisfaction but does not encode why the aim
