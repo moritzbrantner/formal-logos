@@ -19,7 +19,7 @@ definitions = ["Euclidean access at the selected world only", "f8948e28-b13a-524
 id = "Surrogate controls locating local versus global Euclidean access"
 lean = "Control.Certificate"
 paraphrase = "Closed mathematical controls on three worlds (actual, near, far); STRUCTURAL SURROGATES that encode no rival's grounding of access. (1) On the frame clustered (actual and near see each other and themselves, near also sees far, far sees only itself), Euclidean access at actual holds, transitivity at actual fails, and near is not Euclidean. (2) On the frame appendix (every world sees itself, far also sees actual), Euclidean access, transitivity and reflexivity at actual hold, actual does not see far, and the frame is not Euclidean. Statements about these finite frames only."
-definitions = ["Euclidean access at the selected world only", "f8948e28-b13a-5244-95f1-41a05cd4fff2"]
+definitions = ["Euclidean access at the selected world only", "Transitive access at the selected world only", "f8948e28-b13a-5244-95f1-41a05cd4fff2"]
 
 [[argument]]
 id = "Local axioms 5 and 4 at the selected world give axiom 5 at its successors"
