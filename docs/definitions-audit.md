@@ -799,3 +799,46 @@ case-count marker as ordinary individual causation. Its helper is not yet indexe
 existing opportunity proposition. A distinct bounded child is registering that
 two-input connection and correcting the navigation note; it is not a sole-premise
 strength relation, a duplicate theory, or a philosophical discharge.
+
+### Reaching-root statements without definition links (#1114, 2026-11-28)
+
+Recomputed from `truth frontier --reaching-root --json` at `6a097c52f`: 14
+reaching-root statements had no `definition_ids`. Each was reviewed on its
+bound Lean type and the arguments that consume it. A link is added only where
+an existing definition matches the type's use. `truth type-lints` judges each
+added link to a defined constant against the elaborated type. Where the sense
+comes from the statement's reading rather than the type, the lint reports the
+link as unreached; this is expected and advisory. The tests and remaining
+blockers are recorded in attempt
+[`52ed45e2`](../corpus/attempts/52ed45e2-42b9-4a02-9c0b-daa2b10a2bc3.json).
+
+| Statement | Lean declaration | Disposition |
+|---|---|---|
+| `b35ce743` (`STMT-COMPOSITE-HAS-COMPONENT-OTHER-THAN-ITSELF`) | `CompositeHasComponentOtherThanItselfReading` | Linked `DEF-COMPOSITION-COMPONENT` (`98ac7aa1`), whose `lean_declaration` is this very constant. |
+| `fea5942a` (selected PLG consistency) | `PureLogicOfGround.Consistent` | Linked `DEF-FINE-PLG-DERIVABILITY` (`df5284cb`): `Consistent S` is `∃ s, ¬ Derivable S s`, so derivability is its only load-bearing notion. |
+| `42756c07` (dependence-to-strict-ground map) | `DependenceMapsToStrictExistenceGround` | Linked `DEF-DEPENDS-FOR-BEING` (`bf26b9b2`), `DEF-FINE-PLG-STRICT-PARTIAL-GROUND` (`5d9a94e0`) and DISAMB `23dd6f32`. The DISAMB's resolution names this statement as the OPEN map from sense 1 (`D`) to sense 2 (`StrictlyGrounds`), and the consuming arguments already list it in `sense_bridges`. `D` is a generic binder: the declaration does not fix its sense, and the #2058 bridge tests instantiate it with other dependence relations. Sense 1 therefore comes from the statement's reading (its paraphrase and the DISAMB resolution), not from the type, and `type-lints` reports `bf26b9b2` as unreached. A type-level sense would need a Lean wrapper over `CausalityFrame.DependsForBeing`. |
+| `702dc502` (distinct-step acyclicity) | `DistinctDependenceAcyclic` | Linked `DEF-DEPENDS-FOR-BEING` with DISAMB `23dd6f32`. It is the same route-level `D` as in `42756c07` and is derived from that map. Its sense likewise comes from the statement reading, not the generic binder, so `type-lints` reports the link as unreached. The label now carries the sense tag that the label check requires. |
+| `34f9ad6f` (finite-throughput law) | `FiniteThroughput.ReturnOrNetExport` | No definition needed. This is a universally quantified law about every `ℝ≥0∞`-valued flow (Mathlib `tsum` and `ReflTransGen`). |
+| `9968af58` (finite one-way ledger) | `FiniteThroughput.FiniteOneWayTransfer` | No definition of its own. The type concerns a freely chosen flow on a type `V`. The ledger's interpretation on actual concreta is carried by the separate open premise `GroundedExportCovered`, so any definition gap sits there, not here. |
+| `c9545c29` (unmatched upstream) | `ReceiptMatching.UnmatchedUpstream` | No definition needed. It is universally quantified graph mathematics over `sender`/`receiver` maps, using the local `Reaches`/`CanMatch`. |
+| `4b4d62a2` (one-way finite ancestry) | `ReceiptMatching.OneWayFiniteAncestry` | No definition of its own. The type concerns a freely chosen transfer class. Its interpretation as actual receipts is carried by the separate open premise `GroundedCanMatch`, so any definition gap sits there. |
+| `d1c47547` (populated PLG atom type) | `SelectedPlgTheory.PopulatedAtomType` | No definition needed: the type is `Nonempty Atom` for a type parameter. Its role as a consistency witness lies in the consuming argument, not in this statement. |
+| `c425f0c5` (`STMT-CASE-NON-CONTRADICTION`) | `CasePredicateNonContradiction` | No definition needed. Being, respect and predicate are bound variables at arbitrary sorts, so no case definition applies. `DEF-RESPECT` (motion-model respect) would narrow the sort. The classical-negation relativity is recorded in the floor note. |
+| `f56b2ee7` (`STMT-THERE-ARE-EPISTEMIC-REASONS`) | `EpistemicReasons.ThereAreEpistemicReasons` | **Blocked by #1376.** `DEF-EPISTEMIC-REASON-THIN-EXISTENCE` (`dcbd9590`) is the exact definition, but it is sense 4 of `EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING`, whose sense 1 is the shared `Frame`. Linking it makes argument `5ce876b8` mix senses 1 and 4 (checked: `truth check` error). The misclassified `Frame` sense must be repaired first; no bookkeeping bridge is added. |
+| `070cef3e`, `658814de`, `efda546f` (quinta via source readings) | `RegularityIsNotByChanceReading`, `NaturalBodiesActRegularlyForTheBestReading`, `NaturalBodiesLackCognitionReading` | **Definition missing; none linked.** `NaturalBody`, `RegularlyAttains`, `Best`, `ByChance` and `HasCognition` are free parameters, and no existing record defines them in the fifth way's sense. `DEF-TELEONOMY-MODEL-SCOPE` (`b5b918e7`) fixes one finite model's scope only. The CHANCE_1/CHANCE_2 senses (`e0179074`, `0fe412ef`) concern a giver's giving of being, not rare accidental attainment, so linking either would be false. Needed: a sourced definition of *a casu* (ST I q.2 a.3 co., which follows *Physics* II.5: what happens rarely) and of regular attainment, each with a primitive pointer to the binder. |
+
+The same batch makes three related corrections.
+
+- **#1524.** It trims `c86cc1d1` (GroundAncestor) and `c57e2682` (ActualRoot)
+  from `STMT-ACTUAL-GROUNDING-ASYMMETRIC` and `STMT-ACTUAL-GROUNDING-IS-DEPENDENCE`,
+  and `c57e2682` from `2047d14b`, because their types use only `ActualConcrete`,
+  `grounds` and the `DependsForBeing` binder.
+- **#1375, delivered.** It adds the links whose definitions the bound control
+  certificates reach.
+- **#1375, blocked.** The epistemic-authority links (`58ca78b4`, `603ba4fa`,
+  `00afca5b` on `b391c809`, `d92ee0fc`, `0c1a5185`, `8c6a14f8`, `d75c014a`)
+  wait for #1376. Those statements already link `d13c0241` (`Frame`, sense 1 of
+  the same term). Adding `58ca78b4` to `b391c809` makes argument `1eae5cd6` mix
+  senses 1 and 2 (checked).
+
+No premise, Lean type or closure changes.

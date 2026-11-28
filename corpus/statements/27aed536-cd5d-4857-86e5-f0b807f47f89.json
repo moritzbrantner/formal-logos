@@ -1,0 +1,25 @@
+{
+  "id": "27aed536-cd5d-4857-86e5-f0b807f47f89",
+  "label": "FOR_SAKE_2 rule: a DRAWS_GOOD_3 good from every intense suffering a wholly good being PERMITS_1",
+  "paraphrase": "Analyst formulation, attribution deferred. For every wholly good being g and every intense suffering e it permits (PERMITS_1), g draws out of e a good that preventing e would lose and that strictly outweighs e (DRAWS_GOOD_3). The justifying reading (FOR_SAKE_2) of permitting evil only to draw good from it; the recorded ad 1 readings state neither the dependence nor the outweighing.",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.JustifyingPermissionRule",
+  "definition_ids": [
+    "f95a6853-108a-45f1-942d-1cc58a859d07",
+    "f8752977-e71b-41ac-b4b1-40a06e0400c1",
+    "362d9b0f-7d36-4b52-9cf2-a61c74a6368e",
+    "ee9d4fbf-139a-41a5-9bce-3b545506b95e",
+    "5b652eb4-4fff-4214-a282-19c39751ae79",
+    "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db"
+  ],
+  "disambiguation_ids": [
+    "563a7016-a69b-4847-8d76-cd7044bf4648",
+    "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3",
+    "08bb6695-0431-4984-bad8-5e0a257b8b4a",
+    "ea334d66-e711-4a96-a68f-080ced61cc33"
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "Through Rowe's core STMT-ROWE-NO-THEISTIC-BEING, whose plan targets GOD_4 exists. On Rowe's signature the event-level classical permission rule gives STMT-ROWE-PERMISSION-CONSTRAINT only together with the dependence and outweighing bridges (and the refined constraint with the weaker balancing bridge). Missing: warrant for or against those bridges as properties of the case GOD_4's drawing good from evil, and the bearer bridge from the case GOD_4 to Rowe's WhollyGood on a shared carrier.",
+    "blocker": "The bearer bridge is unbuilt (issue #1735). The event-level rule is an analyst strengthening of the recorded ad 1 readings, which state neither dependence nor outweighing; no source research on either has been done here. Divine permission versus intention is owned by issue #1456."
+  }
+}
