@@ -1,0 +1,44 @@
+{
+  "id": "19fb6d30-deba-493e-8062-419058abdcf9",
+  "label": "Rowe's refined constraint, from FOR_SAKE_1 with dependence and balancing",
+  "premise_statement_ids": [
+    "a1f3c56f-c682-4f26-9334-033288389a72",
+    "7635b00e-301b-4cc2-a8d8-439e89455a4f",
+    "cd94816b-6d42-4982-a85c-82d2b58a6da7"
+  ],
+  "conclusion_statement_id": "d099c83c-5e28-5625-b55f-bcba057589fb",
+  "inference_ids": [
+    "072e5e9c-5791-4d39-bec7-ab27e76e05d0"
+  ],
+  "meaning": "As for the simplified constraint, with the weaker balancing bridge (OUTWEIGHS_2) and Rowe's refined constraint, which counts a balance-neutral good loss as a blocking cost. The same intended-model reason applies; the support is exactly as strong as the dependence and balancing bridges.",
+  "definition_ids": [
+    "40cc0fd2-55a0-4a74-a58d-e49154009aa2",
+    "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
+    "493ac7e4-15a2-4dae-a7dd-5010a28f9fd4",
+    "9464f154-a2d0-4da9-b8fd-b98f3807bd56",
+    "fdcefe2f-887d-54af-b6f8-41a4d5cafd9f",
+    "06d6f1ae-bf4d-5b57-b722-44b068427820",
+    "4121dd26-3ee8-53b4-a73f-5453e5308764",
+    "086f1ece-8e43-5363-97cd-2d165e7dc3ed",
+    "3e77cec9-1728-578b-958b-5876f572ce42",
+    "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db",
+    "f8752977-e71b-41ac-b4b1-40a06e0400c1",
+    "f95a6853-108a-45f1-942d-1cc58a859d07"
+  ],
+  "disambiguation_ids": [
+    "08bb6695-0431-4984-bad8-5e0a257b8b4a",
+    "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3",
+    "563a7016-a69b-4847-8d76-cd7044bf4648",
+    "51142f83-40ad-50a3-83be-a6062eee1256",
+    "008747c9-744a-581c-adad-570e834abb4e",
+    "ea334d66-e711-4a96-a68f-080ced61cc33"
+  ],
+  "sense_bridges": [
+    {
+      "term": "DRAWS_GOOD",
+      "from": "d00b72b5-be3f-47c0-8408-bb1bd3f6cedf",
+      "to": "102646aa-ccfe-4c9e-9096-4f112101e544",
+      "statement_id": "7635b00e-301b-4cc2-a8d8-439e89455a4f"
+    }
+  ]
+}

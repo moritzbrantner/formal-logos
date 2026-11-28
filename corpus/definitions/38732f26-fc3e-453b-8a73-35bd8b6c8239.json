@@ -1,0 +1,9 @@
+{
+  "id": "38732f26-fc3e-453b-8a73-35bd8b6c8239",
+  "label": "Linked ontological goodness: WHOLLY_GOOD_3 with every sufferer in act",
+  "term": "linked ontological goodness",
+  "definition": "LinkedOntologicalGoodness s F: the two stage-2 goodness predicates hold of Rowe's WhollyGood on the frame, and the subject of every occurring event is in act in esse, so is willed some good.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.LinkedOntologicalGoodness",
+  "note": "Analyst formulation for the permission-rule test (owner direction 2026-11-28, trolley lane), attribution deferred. See docs/notes/trolley-principles.md, section on the classical permission rule."
+}

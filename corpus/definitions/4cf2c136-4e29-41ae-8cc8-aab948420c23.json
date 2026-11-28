@@ -1,0 +1,9 @@
+{
+  "id": "4cf2c136-4e29-41ae-8cc8-aab948420c23",
+  "label": "Greater-good-only permission constraint: a greater-good cost for every permitted suffering",
+  "term": "greater-good-only permission constraint",
+  "definition": "GreaterGoodPermissionConstraint s: every intense suffering a wholly good being permits (PERMITS_1) has a cost of prevention that is a strictly greater good. Rowe's constraint without the omniscience antecedent and without the equal-or-worse evil branch.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.GreaterGoodPermissionConstraint",
+  "note": "Analyst formulation for the permission-rule test (owner direction 2026-11-28, trolley lane), attribution deferred. See docs/notes/trolley-principles.md, section on the classical permission rule."
+}

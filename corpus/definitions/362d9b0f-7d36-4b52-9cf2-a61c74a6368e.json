@@ -1,0 +1,9 @@
+{
+  "id": "362d9b0f-7d36-4b52-9cf2-a61c74a6368e",
+  "label": "DRAWS_GOOD_3: a dependent drawn good that strictly outweighs the event",
+  "term": "draws good from (blocking)",
+  "definition": "DrawsBlockingGood s F g e y r: a dependent drawn good that is strictly greater than e (OUTWEIGHS_1), hence a Rowe blocking cost.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.DrawsBlockingGood",
+  "note": "Analyst formulation for the permission-rule test (owner direction 2026-11-28, trolley lane), attribution deferred. See docs/notes/trolley-principles.md, section on the classical permission rule."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "2cbc99b2-f26d-4ddb-9eab-3a8eeaa1fe09",
+  "label": "FOR_SAKE_1 rule, from the FOR_SAKE_2 rule",
+  "premise_statement_ids": [
+    "27aed536-cd5d-4857-86e5-f0b807f47f89"
+  ],
+  "conclusion_statement_id": "a1f3c56f-c682-4f26-9334-033288389a72",
+  "inference_ids": [
+    "556c1c0a-d767-4da1-bec7-921fc0f884c8"
+  ],
+  "meaning": "A DRAWS_GOOD_3 good drawn from each permitted intense suffering is in particular a DRAWS_GOOD_1 good. Strength registration; control 2 shows the converse fails.",
+  "definition_ids": [
+    "362d9b0f-7d36-4b52-9cf2-a61c74a6368e",
+    "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
+    "493ac7e4-15a2-4dae-a7dd-5010a28f9fd4",
+    "5b652eb4-4fff-4214-a282-19c39751ae79",
+    "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db",
+    "ee9d4fbf-139a-41a5-9bce-3b545506b95e",
+    "f8752977-e71b-41ac-b4b1-40a06e0400c1",
+    "f95a6853-108a-45f1-942d-1cc58a859d07"
+  ],
+  "disambiguation_ids": [
+    "08bb6695-0431-4984-bad8-5e0a257b8b4a",
+    "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3",
+    "563a7016-a69b-4847-8d76-cd7044bf4648",
+    "ea334d66-e711-4a96-a68f-080ced61cc33"
+  ],
+  "weakening": true,
+  "sense_bridges": [
+    {
+      "term": "DRAWS_GOOD",
+      "from": "8defe8f8-f553-468f-9f2d-d2c25b756fa1",
+      "to": "d00b72b5-be3f-47c0-8408-bb1bd3f6cedf",
+      "statement_id": "a1f3c56f-c682-4f26-9334-033288389a72",
+      "role": "conclusion"
+    },
+    {
+      "term": "FOR_SAKE",
+      "from": "bff1511d-c7ea-4ba6-a730-3e1644c2521a",
+      "to": "974b66f1-50ff-4c47-8c43-759452186c46",
+      "statement_id": "a1f3c56f-c682-4f26-9334-033288389a72",
+      "role": "conclusion"
+    }
+  ]
+}
