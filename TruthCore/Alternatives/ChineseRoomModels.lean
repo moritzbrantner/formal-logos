@@ -231,9 +231,9 @@ theorem wholeMan_reachable :
   | (true, true) => ⟨[false, true], rfl⟩
   | (true, false) => ⟨[true], rfl⟩
 
-/-- Joint model of the inheritance refutation's four premises: the realized
-system (the second speaker's role) runs the rulebook in the man and does not
-understand; program functionalism fails there. -/
+/-- Joint model of the inheritance refutation's four premises. In this model
+the bearer named `speaker2` plays the realized system: it runs the rulebook in
+the man and does not understand, so program functionalism fails there. -/
 def inheritanceModel : Frame RoomBearer Bool Unit Unit Unit where
   org b := prog (clsRoom b)
   power _ := ()
@@ -273,7 +273,7 @@ immaterial bearer. -/
 def humanOrGodIntellect (b : RoomBearer) : Prop := humanIntellect b ∨ b = .god
 
 /-- Unfold the finite models and decide. -/
-macro "room_simp" : tactic => `(tactic| simp [RoomVerdict, SpeakerUnderstands,
+scoped macro "room_simp" : tactic => `(tactic| simp [RoomVerdict, SpeakerUnderstands,
   UnderstandsIntrinsically, systemsModel, notesModel, roomModel, swampPowersModel,
   swampFunctionModel, clsSystems, clsRoom, profileRoom, powerSwamp, funcSwamp, humanIntellect,
   composite, componentRoom, gradeRoom, AltogetherImmaterial, inheritanceModel, profileBridge,

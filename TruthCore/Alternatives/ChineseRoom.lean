@@ -253,8 +253,8 @@ def AltogetherImmaterial (ComposedOfMatterAndForm : B → Prop)
   ¬ ComposedOfMatterAndForm z ∧ ∀ y, ¬ ComponentOf z y
 
 /-- What (a) needs: whatever has intellect realizes a non-static program (some
-transition leads to a different state: understanding is a computational
-process), and some altogether immaterial bearer realizes a static program. -/
+transition leads to a different state: having intellect requires a
+computational process), and some altogether immaterial bearer realizes a static program. -/
 def ComputationalExclusion (F : Frame B α Q K E) (HasIntellect : B → Prop)
     (ComposedOfMatterAndForm : B → Prop) (ComponentOf : B → B → Prop) : Prop :=
   (∀ x, HasIntellect x → ¬ Static (F.org x)) ∧

@@ -127,8 +127,7 @@ bearer at its own grade.
   (given `5854ef2b`). Whether it restates its conclusion turns on whether the
   witness order is an intended model of "at least as far removed from matter".
   The witness leaves every pair of material bearers incomparable, with no
-  intermediate grades. Its classification is outside this lane: follow-up
-  (coordinator).
+  intermediate grades. Its classification is outside this lane: issue #2202.
 - The room refutation by bearer identification (`aac34f97`) and the systems
   reply's price (`85e713ac`) are each one application of program functionalism
   at the case. As one-step instances of an open rule they are declared
@@ -332,7 +331,7 @@ here establishes or weights any of them.
   directions. `IntellectUnderstandsSomething` remains contested: the possible
   intellect before any act.
 - The classification of the case grade argument `5ae23956` (conjunct 9):
-  follow-up (coordinator).
+  issue #2202.
 - A hybrid supervening on program plus causal grounding (the robot reply) is
   not encoded. It would sit in the (b)/(c) cell for the room.
 
