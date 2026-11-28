@@ -1,0 +1,475 @@
+# Chinese room: three physicalist accounts of what fixes understanding, the room
+# as a test of computational functionalism, and what each account needs to deny
+# that intellect follows the grade of immateriality (0bdb0436). Analyst
+# formulations, attribution deferred. See docs/notes/chinese-room.md.
+
+[batch]
+vocab = "TruthCore.Alternatives.ChineseRoom"
+results = "TruthCore.Results.Alternatives.ChineseRoom"
+
+[[statement]]
+id = "33505359-306b-4208-b686-8c388a23d482"
+label = "Computational functionalism, supervenience half: SAME_FORMAL_STRUCTURE_1 fixes UNDERSTANDING_1"
+lean = "ProgramFixesUnderstanding"
+paraphrase = "Analyst formulation, attribution deferred. Supervenience half of computational functionalism's positive mechanism: any two bearers that realize the same program (isomorphic transition structures, SAME_FORMAL_STRUCTURE_1) understand (UNDERSTANDING_1) the same contents. It is the sufficiency half of 'understanding is running the right program'; the necessity half is the first conjunct of the computational exclusion. It says nothing about matter."
+definitions = ["782834c1-4ddf-4fec-bef2-9380af4c914f", "2d12e637-4a2b-44a9-8178-52272554eaf4", "60cf069c-9263-431d-a343-f299b4146499", "73eb4475-e00d-41bb-80d6-6656823d5b16", "ec66dff1-81d6-4fbd-beaa-de1845a871ec"]
+disambiguations = ["bc22fb73-65d6-4489-a6f5-ff2c8042a7a0", "0dfbd449-6bba-4263-b6d4-3fd5891562a5"]
+
+[[statement]]
+id = "The native speaker has UNDERSTANDING_1 of Chinese"
+label = "The native speaker has UNDERSTANDING_1 of Chinese"
+lean = "SpeakerUnderstands"
+paraphrase = "Analyst formulation, attribution deferred. Case fact of the Chinese room: the native speaker actually understands (UNDERSTANDING_1) the content of the Chinese symbols."
+definitions = ["60cf069c-9263-431d-a343-f299b4146499", "73eb4475-e00d-41bb-80d6-6656823d5b16"]
+disambiguations = ["bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"]
+
+[[statement]]
+id = "Room verdict: the man following the rulebook lacks UNDERSTANDING_1 of Chinese"
+label = "Room verdict: the man following the rulebook lacks UNDERSTANDING_1 of Chinese"
+lean = "RoomVerdict"
+paraphrase = "Analyst formulation, attribution deferred. The room verdict, a first-person prima facie datum: the man who follows the rulebook does not understand (UNDERSTANDING_1) the Chinese symbols. It concerns the man himself, not every system his activity realizes. Unread prima facie datum, on the same footing as the systems reply and as any debunking evidence."
+definitions = ["60cf069c-9263-431d-a343-f299b4146499", "73eb4475-e00d-41bb-80d6-6656823d5b16"]
+disambiguations = ["bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"]
+
+[[statement]]
+id = "Bearer identification: the man as a whole has the speaker's SAME_FORMAL_STRUCTURE_1"
+label = "Bearer identification: the man as a whole has the speaker's SAME_FORMAL_STRUCTURE_1"
+lean = "BearerIdentification"
+paraphrase = "Analyst formulation, attribution deferred. The man himself, as a whole bearer, realizes the same program (SAME_FORMAL_STRUCTURE_1) as the speaker. The classic systems reply denies that the man is the bearer of the speaker's program: he is one part of the system that runs it. How the whole-bearer program is individuated for the man and the speaker is a modelling choice the frame does not fix; see docs/notes/chinese-room.md."
+definitions = ["2d12e637-4a2b-44a9-8178-52272554eaf4", "73eb4475-e00d-41bb-80d6-6656823d5b16", "ec66dff1-81d6-4fbd-beaa-de1845a871ec"]
+disambiguations = ["0dfbd449-6bba-4263-b6d4-3fd5891562a5"]
+
+[[statement]]
+id = "Internalization: a system wholly realized in the man has the speaker's SAME_FORMAL_STRUCTURE_1"
+label = "Internalization: a system wholly realized in the man has the speaker's SAME_FORMAL_STRUCTURE_1"
+lean = "Internalization"
+paraphrase = "Analyst formulation, attribution deferred. Searle's internalized room: some bearer other than the man and the speaker, wholly realized by his activity (he has memorized the rulebook and works in his head), realizes the speaker's program (SAME_FORMAL_STRUCTURE_1)."
+definitions = ["2d12e637-4a2b-44a9-8178-52272554eaf4", "73eb4475-e00d-41bb-80d6-6656823d5b16", "3a89b880-7db3-42c5-83ed-96715115f23e", "ec66dff1-81d6-4fbd-beaa-de1845a871ec"]
+disambiguations = ["0dfbd449-6bba-4263-b6d4-3fd5891562a5"]
+
+[[statement]]
+id = "UNDERSTANDING_1 passes from a wholly realized system to the bearer realizing it"
+label = "UNDERSTANDING_1 passes from a wholly realized system to the bearer realizing it"
+lean = "UnderstandingInherits"
+paraphrase = "Analyst formulation, attribution deferred. Inheritance: whatever a wholly realized system understands (UNDERSTANDING_1), the bearer realizing it understands. The bridge by which the room verdict about the man reaches the system he runs."
+definitions = ["60cf069c-9263-431d-a343-f299b4146499", "73eb4475-e00d-41bb-80d6-6656823d5b16", "3a89b880-7db3-42c5-83ed-96715115f23e"]
+disambiguations = ["bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"]
+
+[[statement]]
+id = "Systems reply's price: a system wholly realized in the man has UNDERSTANDING_1 he lacks"
+label = "Systems reply's price: a system wholly realized in the man has UNDERSTANDING_1 he lacks"
+lean = "SystemsReplyPrice"
+paraphrase = "Analyst formulation, attribution deferred. The systems reply's commitment in the internalized room: some bearer other than the man, wholly realized by his activity, understands (UNDERSTANDING_1) the Chinese symbols while the man does not. It denies inheritance at the case."
+definitions = ["60cf069c-9263-431d-a343-f299b4146499", "73eb4475-e00d-41bb-80d6-6656823d5b16", "3a89b880-7db3-42c5-83ed-96715115f23e"]
+disambiguations = ["bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"]
+
+[[statement]]
+id = "Computational-functionalist rival: program fixes UNDERSTANDING_1 and the computational exclusion"
+label = "Computational-functionalist rival: program fixes UNDERSTANDING_1 and the computational exclusion"
+lean = "ComputationalFunctionalistRival"
+paraphrase = "Analyst formulation, attribution deferred. The full computational-functionalist rival to the immaterial-intellect reading: the program fixes understanding (UNDERSTANDING_1, SAME_FORMAL_STRUCTURE_1), whatever has intellect (HAS_INTELLECT_1) realizes a non-static program (some transition leads to a different state), and some altogether immaterial bearer (ALTOGETHER_IMMATERIAL_2) realizes a static program. Its first conjunct is what the room tests; its exclusion conjunct is what denies intellect to the altogether immaterial."
+definitions = ["782834c1-4ddf-4fec-bef2-9380af4c914f", "2d12e637-4a2b-44a9-8178-52272554eaf4", "60cf069c-9263-431d-a343-f299b4146499", "73eb4475-e00d-41bb-80d6-6656823d5b16", "ec66dff1-81d6-4fbd-beaa-de1845a871ec", "6b3adfbb-32b2-4dea-bb2a-88b4740647c8", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "dace8e73-8b5b-5378-8e62-17d534413168", "98ac7aa1-54cb-553c-826b-2a69257f6cbe"]
+disambiguations = ["bc22fb73-65d6-4489-a6f5-ff2c8042a7a0", "0dfbd449-6bba-4263-b6d4-3fd5891562a5"]
+
+[[statement]]
+id = "The computational-functionalist rival fails"
+label = "The computational-functionalist rival fails"
+lean = "ComputationalFunctionalistRivalFails"
+paraphrase = "Analyst formulation, attribution deferred. The full computational-functionalist rival (program functionalism together with the computational exclusion) is false on the given frame and predicates."
+definitions = ["782834c1-4ddf-4fec-bef2-9380af4c914f", "73eb4475-e00d-41bb-80d6-6656823d5b16", "6b3adfbb-32b2-4dea-bb2a-88b4740647c8", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "dace8e73-8b5b-5378-8e62-17d534413168"]
+disambiguations = ["bc22fb73-65d6-4489-a6f5-ff2c8042a7a0", "0dfbd449-6bba-4263-b6d4-3fd5891562a5"]
+
+[[statement]]
+id = "Computational exclusion: HAS_INTELLECT_1 needs state change; an ALTOGETHER_IMMATERIAL_2 is static"
+label = "Computational exclusion: HAS_INTELLECT_1 needs state change; an ALTOGETHER_IMMATERIAL_2 is static"
+lean = "ComputationalExclusion"
+paraphrase = "Analyst formulation, attribution deferred. What computational functionalism needs to deny intellect to the altogether immaterial: whatever has intellect (HAS_INTELLECT_1) realizes a non-static program (some transition leads to a different state: having intellect requires a computational process; its passage from the UNDERSTANDING_1 identity is an OPEN bridge), and some altogether immaterial bearer (ALTOGETHER_IMMATERIAL_2) realizes a static program. Necessity only: it survives the room, which tests sufficiency (controls conjunct 6)."
+definitions = ["6b3adfbb-32b2-4dea-bb2a-88b4740647c8", "73eb4475-e00d-41bb-80d6-6656823d5b16", "ec66dff1-81d6-4fbd-beaa-de1845a871ec", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "dace8e73-8b5b-5378-8e62-17d534413168", "98ac7aa1-54cb-553c-826b-2a69257f6cbe"]
+
+[[statement]]
+id = "ee9c0bc4-210c-4e20-8be5-37663176bfc4"
+label = "Biological naturalism, supervenience half: intrinsic causal powers fix UNDERSTANDING_1"
+lean = "CausalPowersFixUnderstanding"
+paraphrase = "Analyst formulation, attribution deferred. Supervenience half of biological naturalism's positive mechanism: any two bearers with the same intrinsic causal-power profile understand (UNDERSTANDING_1) the same contents, whatever program they run. The account's standard formulation also asserts the necessity conjunct of the causal-power exclusion (only what has brain-equivalent causal powers understands; Searle 1980, consequence 4, unread lead), which is recorded there. On it, an intrinsic duplicate of a speaker with no history (swampman) would understand what the speaker understands. Neither half says by itself that such powers are material."
+definitions = ["9938f07f-b490-43de-9b75-e45bc9d147d4", "407fa557-69d8-4b03-a677-3a03f51ae0d2", "60cf069c-9263-431d-a343-f299b4146499", "73eb4475-e00d-41bb-80d6-6656823d5b16"]
+disambiguations = ["bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"]
+
+[[statement]]
+id = "007c7a4d-d1f8-439f-98d9-e311c83528da"
+label = "Teleosemantic physicalism, supervenience half: etiological function fixes UNDERSTANDING_1"
+lean = "ConsumerFunctionFixesUnderstanding"
+paraphrase = "Analyst formulation, attribution deferred. Supervenience half of teleosemantic consumer-function physicalism's positive mechanism: any two bearers with the same etiological consumer-function profile understand (UNDERSTANDING_1) the same contents; intrinsic duplicates with different histories may differ. The account's constitutive formulation also asserts the necessity conjunct of the etiological exclusion (no history, no content: the swampman verdict; unread leads), which is recorded there. Whether consumer content amounts to understanding is the open bridge recorded in docs/notes/intentionality-943.md."
+definitions = ["d268d94e-68b6-4c17-a088-570ddf10f4f7", "0fe0f3cb-3f07-4e3b-bd7f-00e251219f92", "60cf069c-9263-431d-a343-f299b4146499", "73eb4475-e00d-41bb-80d6-6656823d5b16"]
+disambiguations = ["bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"]
+
+[[statement]]
+id = "Causal-power exclusion: HAS_INTELLECT_1 needs mind-causing powers; an ALTOGETHER_IMMATERIAL_2 lacks"
+label = "Causal-power exclusion: HAS_INTELLECT_1 needs mind-causing powers; an ALTOGETHER_IMMATERIAL_2 lacks"
+lean = "CausalPowerExclusion"
+paraphrase = "Analyst formulation, attribution deferred. What biological naturalism needs to deny intellect to the altogether immaterial: whatever has intellect (HAS_INTELLECT_1) has understanding-causing (brain-equivalent) causal powers, and some altogether immaterial bearer (ALTOGETHER_IMMATERIAL_2) has none. The supervenience half (causal powers fix understanding) supplies neither conjunct; the necessity conjunct is the other half of the account's standard formulation, and the open content is the lack conjunct (whether such powers must be material)."
+definitions = ["890e241e-09a2-4d12-bd1d-eeb8f19dfa37", "407fa557-69d8-4b03-a677-3a03f51ae0d2", "73eb4475-e00d-41bb-80d6-6656823d5b16", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "dace8e73-8b5b-5378-8e62-17d534413168", "98ac7aa1-54cb-553c-826b-2a69257f6cbe"]
+
+[[statement]]
+id = "Etiological exclusion: HAS_INTELLECT_1 needs a selected function; an ALTOGETHER_IMMATERIAL_2 lacks"
+label = "Etiological exclusion: HAS_INTELLECT_1 needs a selected function; an ALTOGETHER_IMMATERIAL_2 lacks"
+lean = "EtiologicalExclusion"
+paraphrase = "Analyst formulation, attribution deferred. What teleosemantic physicalism needs to deny intellect to the altogether immaterial: whatever has intellect (HAS_INTELLECT_1) has states with an etiological consumer function, and some altogether immaterial bearer (ALTOGETHER_IMMATERIAL_2) has none (no history of selection or learning). The supervenience half supplies neither conjunct; the necessity conjunct is the other half of the account's constitutive formulation (no history, no content)."
+definitions = ["3ea9661a-f8fe-4957-8352-7a0f0ac56b54", "0fe0f3cb-3f07-4e3b-bd7f-00e251219f92", "73eb4475-e00d-41bb-80d6-6656823d5b16", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "dace8e73-8b5b-5378-8e62-17d534413168", "98ac7aa1-54cb-553c-826b-2a69257f6cbe"]
+
+[[statement]]
+id = "HAS_INTELLECT_1 is not closed upward along grades of immateriality"
+label = "HAS_INTELLECT_1 is not closed upward along grades of immateriality"
+lean = "GradeClosureFails"
+paraphrase = "Analyst formulation, attribution deferred. The exact negation of the grade-closure premise; classically, some bearer is at least as immaterial as something with intellect (HAS_INTELLECT_1) and lacks intellect."
+definitions = ["88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "f68341ad-1d8f-51e7-83ce-1ae169bd9bb2"]
+
+[[statement]]
+id = "The computational-functionalist rival is exactly its exclusion plus computational functionalism"
+label = "The computational-functionalist rival is exactly its exclusion plus computational functionalism"
+lean = "ComputationalRivalExactDifference"
+paraphrase = "Analyst formulation, attribution deferred. On every frame and predicates, the full computational-functionalist rival holds exactly when the computational exclusion and computational functionalism (SAME_FORMAL_STRUCTURE_1 fixes UNDERSTANDING_1) both hold. Program functionalism is the exact difference between the rival and its exclusion."
+definitions = ["782834c1-4ddf-4fec-bef2-9380af4c914f", "6b3adfbb-32b2-4dea-bb2a-88b4740647c8", "73eb4475-e00d-41bb-80d6-6656823d5b16"]
+disambiguations = ["bc22fb73-65d6-4489-a6f5-ff2c8042a7a0", "0dfbd449-6bba-4263-b6d4-3fd5891562a5"]
+
+[[statement]]
+id = "Chinese-room joint models, omission controls and re-presentation probes"
+label = "Chinese-room joint models, omission controls and re-presentation probes"
+lean = "ChineseRoomControls"
+paraphrase = "Analyst formulation, attribution deferred. Finite interpretations and probes, none a metaphysical possibility claim: (1) same behaviour without the same program (SAME_FORMAL_STRUCTURE_2 without _1); (2) the systems reply: program functionalism, the speaker's understanding, the verdict and internalization with inheritance and bearer identification failing, a realized system understanding while the man does not, the man behaving exactly as the speaker (UNDERSTANDING_2 without UNDERSTANDING_1), and every state of his whole program reachable; (3) program functionalism, the case facts and inheritance without internalization, with a realized system; (4) the room with bearer identification together with biological naturalism and teleosemantic physicalism, each biting on two distinct understanders, program functionalism failing; (5) swampman: biological naturalism without teleosemantic physicalism and conversely; (6) the room, both mechanisms, all three exclusions, something with intellect and the altogether immaterial at the top grade, with program functionalism and grade closure failing; (7) the room, both mechanisms, something with intellect, the top grade, grade closure and the source reading, with an altogether immaterial bearer; (8) re-presentation probe: with the frame's profiles free, each exclusion is satisfiable exactly when some altogether immaterial bearer lacks intellect; (9) the symmetric probe on the case side: with the grade order free and something having intellect, grade closure plus the top-grade premise is satisfiable by a preorder exactly when the source reading holds; (10) a joint model of the four premises of the inheritance refutation; (11) and (12): conjuncts 6 and 7 again with the bridges between UNDERSTANDING_1 and HAS_INTELLECT_1 in both directions (understanding something implies intellect, intellect implies understanding something)."
+definitions = ["ec66dff1-81d6-4fbd-beaa-de1845a871ec", "2d12e637-4a2b-44a9-8178-52272554eaf4", "19deb631-a8e0-48e1-ac5e-c755c94762b7", "6b3adfbb-32b2-4dea-bb2a-88b4740647c8", "73eb4475-e00d-41bb-80d6-6656823d5b16", "782834c1-4ddf-4fec-bef2-9380af4c914f", "9938f07f-b490-43de-9b75-e45bc9d147d4", "d268d94e-68b6-4c17-a088-570ddf10f4f7", "890e241e-09a2-4d12-bd1d-eeb8f19dfa37", "3ea9661a-f8fe-4957-8352-7a0f0ac56b54", "60cf069c-9263-431d-a343-f299b4146499", "3a89b880-7db3-42c5-83ed-96715115f23e", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "dace8e73-8b5b-5378-8e62-17d534413168", "f68341ad-1d8f-51e7-83ce-1ae169bd9bb2"]
+disambiguations = ["bc22fb73-65d6-4489-a6f5-ff2c8042a7a0", "0dfbd449-6bba-4263-b6d4-3fd5891562a5"]
+[[argument]]
+id = "The computational-functionalist rival fails, from the room with bearer identification"
+label = "The computational-functionalist rival fails, from the room with bearer identification"
+theorem = "roomRefutesComputationalRivalByIdentification"
+premises = ["The native speaker has UNDERSTANDING_1 of Chinese", "Room verdict: the man following the rulebook lacks UNDERSTANDING_1 of Chinese", "Bearer identification: the man as a whole has the speaker's SAME_FORMAL_STRUCTURE_1"]
+conclusion = "The computational-functionalist rival fails"
+rule = "Universal instantiation of program functionalism at the man and the speaker, and modus tollens"
+meaning = "If the man as a whole bearer has the speaker's program, program functionalism gives him the speaker's understanding, against the room verdict; so the full computational-functionalist rival fails. Only its first conjunct (program functionalism) is used; its exclusion conjunct is untouched."
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+description = "Near-transcription (instantiation): the three premises are an instance of the room constraint, which roomConstraint_iff shows is exactly the negation of program functionalism, the rival's first conjunct. The refutation's whole weight is the verdict and bearer identification, both OPEN; the systems reply denies bearer identification (controls conjunct 2). It refutes only the conjunct the exact difference isolates and leaves the computational exclusion standing (controls conjunct 6)."
+transcription = "instantiation"
+
+[[argument]]
+id = "The computational-functionalist rival fails, from the internalized room and inheritance"
+label = "The computational-functionalist rival fails, from the internalized room and inheritance"
+theorem = "roomRefutesComputationalRivalByInheritance"
+premises = ["The native speaker has UNDERSTANDING_1 of Chinese", "Room verdict: the man following the rulebook lacks UNDERSTANDING_1 of Chinese", "Internalization: a system wholly realized in the man has the speaker's SAME_FORMAL_STRUCTURE_1", "UNDERSTANDING_1 passes from a wholly realized system to the bearer realizing it"]
+conclusion = "The computational-functionalist rival fails"
+rule = "Universal instantiation of program functionalism at the realized system and the speaker, inheritance, and modus tollens"
+meaning = "Searle's internalized room: a system other than the man, wholly realized by his activity, has the speaker's program; program functionalism makes it understand; inheritance passes the understanding to the man, against the room verdict. So the full computational-functionalist rival fails, through its first conjunct only. Each of inheritance and internalization is needed (controls conjuncts 2 and 3). Inheritance is the substantive middle premise: it is what the systems reply denies."
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+
+[[argument]]
+id = "Systems reply's price, from computational functionalism and the internalized room"
+label = "Systems reply's price, from computational functionalism and the internalized room"
+theorem = "systemsReplyPrice"
+premises = ["33505359-306b-4208-b686-8c388a23d482", "The native speaker has UNDERSTANDING_1 of Chinese", "Room verdict: the man following the rulebook lacks UNDERSTANDING_1 of Chinese", "Internalization: a system wholly realized in the man has the speaker's SAME_FORMAL_STRUCTURE_1"]
+conclusion = "Systems reply's price: a system wholly realized in the man has UNDERSTANDING_1 he lacks"
+rule = "Universal instantiation of program functionalism at the realized system, and conjunction"
+meaning = "Whoever keeps computational functionalism together with the speaker's understanding, the room verdict and internalization is committed to a system other than the man, wholly realized by his activity, that understands Chinese while he does not. That is the systems reply's price: inheritance fails at the case."
+description = "Near-transcription (instantiation): the proof applies computational functionalism once, at the realized system and the speaker, and repackages it with the verdict. Like the identification refutation, it is a one-step instance of an open rule; its conclusion keeps its role as the recorded alternative to inheritance."
+transcription = "instantiation"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+
+[[argument]]
+id = "Computational exclusion, from the full computational-functionalist rival"
+label = "Computational exclusion, from the full computational-functionalist rival"
+theorem = "computationalExclusionOfRival"
+premises = ["Computational-functionalist rival: program fixes UNDERSTANDING_1 and the computational exclusion"]
+conclusion = "Computational exclusion: HAS_INTELLECT_1 needs state change; an ALTOGETHER_IMMATERIAL_2 is static"
+rule = "Conjunction elimination"
+meaning = "The full computational-functionalist rival implies its exclusion conjunct."
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+description = "Near-transcription (projection): strength registration of the full rival over its exclusion conjunct. Strictness: controls conjunct 6 satisfies the exclusion with program functionalism false."
+transcription = "assembly"
+
+[[argument]]
+id = "Exact difference of the computational-functionalist rival over its exclusion"
+label = "Exact difference of the computational-functionalist rival over its exclusion"
+theorem = "computationalRivalExactDifference"
+premises = []
+conclusion = "The computational-functionalist rival is exactly its exclusion plus computational functionalism"
+rule = "Commutation of conjunction"
+meaning = "Premise-free equivalence certificate: on every frame and predicates the full computational-functionalist rival holds exactly when the computational exclusion and computational functionalism both hold. So the room, which bears only on computational functionalism, bears on the rival only through this exact difference."
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+
+[[argument]]
+id = "HAS_INTELLECT_1 not closed upward along grades, from the computational exclusion"
+label = "HAS_INTELLECT_1 not closed upward along grades, from the computational exclusion"
+theorem = "gradeClosureFailsComputational"
+premises = ["Computational exclusion: HAS_INTELLECT_1 needs state change; an ALTOGETHER_IMMATERIAL_2 is static", "5854ef2b-41dd-5617-99d2-f53a850c35fd", "44000fce-47be-5597-b176-61e2f270199c"]
+conclusion = "HAS_INTELLECT_1 is not closed upward along grades of immateriality"
+rule = "Existential elimination, universal instantiation of the top-grade and grade-closure premises, and modus tollens"
+meaning = "The computational exclusion, with the case's own premises that something has intellect and that the altogether immaterial is at the top grade, denies grade closure: the altogether immaterial bearer that lacks the exclusion's necessary condition is at least as immaterial as an intellectual exemplar and lacks intellect."
+axioms = []
+description = "Substantive contrapositive of the case grade argument (result 5ae23956): the computational exclusion with 5854ef2b and 44000fce yields the negation of 0bdb0436. It is not a restatement of its conclusion: the premise bundle is strictly stronger than the negation of 0bdb0436. But controls conjunct 8 certifies that, with the frame's profiles free, the computational exclusion is satisfiable exactly when some altogether immaterial bearer lacks intellect (the negation of STMT-IMMATERIAL-IS-INTELLECTUAL), by an intended witness (the altogether immaterial bearer as the only static one among changing bearers). So the route relocates the dispute into the exclusion and adds no warrant beyond it. Conjunct 9 certifies the same relocation on the case side: with the grade order free, 0bdb0436 with 44000fce is satisfiable exactly when the source reading holds (given 5854ef2b). The classification of 5ae23956 is issue #2202."
+
+[[argument]]
+id = "HAS_INTELLECT_1 not closed upward along grades, from the causal-power exclusion"
+label = "HAS_INTELLECT_1 not closed upward along grades, from the causal-power exclusion"
+theorem = "gradeClosureFailsCausalPower"
+premises = ["Causal-power exclusion: HAS_INTELLECT_1 needs mind-causing powers; an ALTOGETHER_IMMATERIAL_2 lacks", "5854ef2b-41dd-5617-99d2-f53a850c35fd", "44000fce-47be-5597-b176-61e2f270199c"]
+conclusion = "HAS_INTELLECT_1 is not closed upward along grades of immateriality"
+rule = "Existential elimination, universal instantiation of the top-grade and grade-closure premises, and modus tollens"
+meaning = "The causal-power exclusion, with the case's own premises that something has intellect and that the altogether immaterial is at the top grade, denies grade closure: the altogether immaterial bearer that lacks the exclusion's necessary condition is at least as immaterial as an intellectual exemplar and lacks intellect."
+axioms = []
+description = "Substantive contrapositive of the case grade argument (result 5ae23956): the causal-power exclusion with 5854ef2b and 44000fce yields the negation of 0bdb0436. It is not a restatement of its conclusion: the premise bundle is strictly stronger than the negation of 0bdb0436. But controls conjunct 8 certifies that, with the frame's profiles free, the causal-power exclusion is satisfiable exactly when some altogether immaterial bearer lacks intellect (the negation of STMT-IMMATERIAL-IS-INTELLECTUAL), by an intended witness (understanding-causing powers exactly where intellect is). So the route relocates the dispute into the exclusion and adds no warrant beyond it. Conjunct 9 certifies the same relocation on the case side: with the grade order free, 0bdb0436 with 44000fce is satisfiable exactly when the source reading holds (given 5854ef2b). The classification of 5ae23956 is issue #2202."
+
+[[argument]]
+id = "HAS_INTELLECT_1 not closed upward along grades, from the etiological exclusion"
+label = "HAS_INTELLECT_1 not closed upward along grades, from the etiological exclusion"
+theorem = "gradeClosureFailsEtiological"
+premises = ["Etiological exclusion: HAS_INTELLECT_1 needs a selected function; an ALTOGETHER_IMMATERIAL_2 lacks", "5854ef2b-41dd-5617-99d2-f53a850c35fd", "44000fce-47be-5597-b176-61e2f270199c"]
+conclusion = "HAS_INTELLECT_1 is not closed upward along grades of immateriality"
+rule = "Existential elimination, universal instantiation of the top-grade and grade-closure premises, and modus tollens"
+meaning = "The etiological exclusion, with the case's own premises that something has intellect and that the altogether immaterial is at the top grade, denies grade closure: the altogether immaterial bearer that lacks the exclusion's necessary condition is at least as immaterial as an intellectual exemplar and lacks intellect."
+axioms = []
+description = "Substantive contrapositive of the case grade argument (result 5ae23956): the etiological exclusion with 5854ef2b and 44000fce yields the negation of 0bdb0436. It is not a restatement of its conclusion: the premise bundle is strictly stronger than the negation of 0bdb0436. But controls conjunct 8 certifies that, with the frame's profiles free, the etiological exclusion is satisfiable exactly when some altogether immaterial bearer lacks intellect (the negation of STMT-IMMATERIAL-IS-INTELLECTUAL), by an intended witness (a selection history for every bearer except the altogether immaterial one). So the route relocates the dispute into the exclusion and adds no warrant beyond it. Conjunct 9 certifies the same relocation on the case side: with the grade order free, 0bdb0436 with 44000fce is satisfiable exactly when the source reading holds (given 5854ef2b). The classification of 5ae23956 is issue #2202."
+
+[[argument]]
+id = "Chinese-room joint models, omission controls and re-presentation probes"
+label = "Chinese-room joint models, omission controls and re-presentation probes"
+theorem = "chineseRoomControls"
+premises = []
+conclusion = "Chinese-room joint models, omission controls and re-presentation probes"
+rule = "Explicit finite interpretations and witness constructions"
+meaning = "Nonvacuity, omission and separation controls, and the re-presentation probe of the three exclusions; see the statement. None asserts a verdict, that anything understands, or that any interpretation is metaphysically possible. The senses SAME_FORMAL_STRUCTURE_1 and _2 and UNDERSTANDING_1 appear side by side, not mixed."
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+sense_mixing_control = true
+
+[[relation]]
+id = "The computational-functionalist rival is an alternative to the immaterial being intellectual"
+label = "The computational-functionalist rival is an alternative to the immaterial being intellectual"
+subject_kind = "statement"
+subject_id = "Computational-functionalist rival: program fixes UNDERSTANDING_1 and the computational exclusion"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "180f5ad2-a421-541a-85c9-9bca578b4a43"
+note = "Sibling of the rival 5b8f638c with a positive mechanism: understanding is the program, and the altogether immaterial realizes only a static one. It entails the negation of the source reading directly (notImmaterialIsIntellectual_of_exclusion on its exclusion conjunct)."
+
+[[relation]]
+id = "The computational exclusion is an alternative to the immaterial being intellectual"
+label = "The computational exclusion is an alternative to the immaterial being intellectual"
+subject_kind = "statement"
+subject_id = "Computational exclusion: HAS_INTELLECT_1 needs state change; an ALTOGETHER_IMMATERIAL_2 is static"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "180f5ad2-a421-541a-85c9-9bca578b4a43"
+note = "The necessity-only version of computational functionalism, which survives the room (controls conjunct 6). It entails the negation of the source reading directly. If the room refutes program functionalism (verdict and bearer identification, or internalization and inheritance, granted), one support of its necessity conjunct, the identity 'understanding (UNDERSTANDING_1) is running a program', is undercut; the passage from that identity to a claim about HAS_INTELLECT_1 is itself an OPEN bridge. The conjunct keeps other supports: generalization from understanders that change state, and explanatory arguments (systematicity, productivity; Fodor and Pylyshyn 1988, unread lead) whose scope is discursive thought. Searle's observer-relativity argument (Rediscovery of the Mind ch. 9, unread lead) is a separate argument against it."
+
+[[relation]]
+id = "The causal-power exclusion is an alternative to the immaterial being intellectual"
+label = "The causal-power exclusion is an alternative to the immaterial being intellectual"
+subject_kind = "statement"
+subject_id = "Causal-power exclusion: HAS_INTELLECT_1 needs mind-causing powers; an ALTOGETHER_IMMATERIAL_2 lacks"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "180f5ad2-a421-541a-85c9-9bca578b4a43"
+note = "Sibling of 5b8f638c on biological naturalism. It entails the negation of the source reading directly. Its necessity conjunct is not supplied by the supervenience half recorded as ee9c0bc4; it is the other half of the account's standard formulation (Searle 1980, consequence 4, unread lead), whose warrant is the account's own. Only the supervenience half is shown compatible with the case (controls conjuncts 7 and 12). The open content specific to the denial is the lack conjunct: whether brain-equivalent causal powers must be material or need constituent processes."
+
+[[relation]]
+id = "The etiological exclusion is an alternative to the immaterial being intellectual"
+label = "The etiological exclusion is an alternative to the immaterial being intellectual"
+subject_kind = "statement"
+subject_id = "Etiological exclusion: HAS_INTELLECT_1 needs a selected function; an ALTOGETHER_IMMATERIAL_2 lacks"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "180f5ad2-a421-541a-85c9-9bca578b4a43"
+note = "Sibling of 5b8f638c on teleosemantic physicalism. It entails the negation of the source reading directly. Its necessity conjunct is the constitutive half of teleosemantics (no history, no content: the swampman verdict; unread leads), not supplied by the supervenience half 007c7a4d. Its lack conjunct would be granted at the first being by the case's eternity reading only through OPEN bridges: the first being is the altogether immaterial bearer of the exclusion, and eternity implies no selected function."
+
+[[relation]]
+id = "Grade closure fails is an alternative to grade closure"
+label = "Grade closure fails is an alternative to grade closure"
+subject_kind = "statement"
+subject_id = "HAS_INTELLECT_1 is not closed upward along grades of immateriality"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "0bdb0436-34ad-5409-9bdf-20cd4bcc4fb8"
+note = "Exact negation of the grade-closure premise. Each exclusion yields it with the case's own premises 5854ef2b and 44000fce, by contrapositives of the case grade argument that relocate the dispute into the exclusion (controls conjuncts 8 and 9)."
+
+[[relation]]
+id = "The room with bearer identification refutes the computational-functionalist rival"
+label = "The room with bearer identification refutes the computational-functionalist rival"
+subject_kind = "argument"
+subject_id = "The computational-functionalist rival fails, from the room with bearer identification"
+predicate = "refutes"
+object_kind = "statement"
+object_id = "Computational-functionalist rival: program fixes UNDERSTANDING_1 and the computational exclusion"
+note = "Conditional refutation through the rival's first conjunct only: it counts only when the speaker's understanding, the room verdict and bearer identification are established, and none is. Even if counted it would not defend STMT-IMMATERIAL-IS-INTELLECTUAL: 5b8f638c and the three exclusions remain unrefuted alternatives, and the computational exclusion, the rival's weak version, is untouched."
+
+[[relation]]
+id = "The internalized room with inheritance refutes the computational-functionalist rival"
+label = "The internalized room with inheritance refutes the computational-functionalist rival"
+subject_kind = "argument"
+subject_id = "The computational-functionalist rival fails, from the internalized room and inheritance"
+predicate = "refutes"
+object_kind = "statement"
+object_id = "Computational-functionalist rival: program fixes UNDERSTANDING_1 and the computational exclusion"
+note = "Conditional refutation through the rival's first conjunct only, resting on the open verdict, internalization and inheritance. The systems reply rejects inheritance (its price is recorded as an alternative to it). Even if counted, 5b8f638c, the computational exclusion and the two other exclusions remain unrefuted alternatives of STMT-IMMATERIAL-IS-INTELLECTUAL."
+
+[[relation]]
+id = "The systems reply's price is an alternative to inheritance of understanding"
+label = "The systems reply's price is an alternative to inheritance of understanding"
+subject_kind = "statement"
+subject_id = "Systems reply's price: a system wholly realized in the man has UNDERSTANDING_1 he lacks"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "UNDERSTANDING_1 passes from a wholly realized system to the bearer realizing it"
+note = "The systems reply keeps computational functionalism by denying inheritance at the case: an understander wholly realized in a bearer that lacks that understanding. Navigation leads only (Cole's virtual-mind reply; Searle's internalization reply); no warrant for either side is read here."
+
+[[relation]]
+id = "Biological naturalism is an alternative to computational functionalism"
+label = "Biological naturalism is an alternative to computational functionalism"
+subject_kind = "statement"
+subject_id = "ee9c0bc4-210c-4e20-8be5-37663176bfc4"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "33505359-306b-4208-b686-8c388a23d482"
+note = "Rival positive mechanism for the same phenomenon: causal powers, not program, fix understanding. Not exclusive formally: the two can hold together where program and powers co-vary; the room with bearer identification separates them (controls conjunct 4)."
+
+[[relation]]
+id = "Teleosemantic physicalism is an alternative to computational functionalism"
+label = "Teleosemantic physicalism is an alternative to computational functionalism"
+subject_kind = "statement"
+subject_id = "007c7a4d-d1f8-439f-98d9-e311c83528da"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "33505359-306b-4208-b686-8c388a23d482"
+note = "Rival positive mechanism for the same phenomenon: etiological consumer function fixes understanding. Separated from computational functionalism by the room with bearer identification and from biological naturalism by swampman (controls conjuncts 4 and 5)."
+
+[[relation]]
+id = "Chinese-room controls test grade closure"
+label = "Chinese-room controls test grade closure"
+subject_kind = "argument"
+subject_id = "Chinese-room joint models, omission controls and re-presentation probes"
+predicate = "tests"
+object_kind = "statement"
+object_id = "0bdb0436-34ad-5409-9bdf-20cd4bcc4fb8"
+note = "Conjuncts 6 and 7: the room with bearer identification, biological naturalism and teleosemantic physicalism hold together with the case's premises 5854ef2b and 44000fce both where grade closure fails (with the three exclusions) and where it holds (with the source reading). So the room together with the surviving mechanisms does not decide grade closure."
+
+[[relation]]
+id = "Chinese-room controls test inheritance of understanding"
+label = "Chinese-room controls test inheritance of understanding"
+subject_kind = "argument"
+subject_id = "Chinese-room joint models, omission controls and re-presentation probes"
+predicate = "tests"
+object_kind = "statement"
+object_id = "UNDERSTANDING_1 passes from a wholly realized system to the bearer realizing it"
+note = "Conjunct 2: every other premise of the inheritance refutation holds and inheritance fails (the systems reply), so inheritance is needed."
+
+[[relation]]
+id = "Chinese-room controls test internalization"
+label = "Chinese-room controls test internalization"
+subject_kind = "argument"
+subject_id = "Chinese-room joint models, omission controls and re-presentation probes"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Internalization: a system wholly realized in the man has the speaker's SAME_FORMAL_STRUCTURE_1"
+note = "Conjunct 3: every other premise of the inheritance refutation holds with a realized system that does not run the speaker's program, so internalization is needed."
+
+[[relation]]
+id = "Chinese-room controls test biological naturalism"
+label = "Chinese-room controls test biological naturalism"
+subject_kind = "argument"
+subject_id = "Chinese-room joint models, omission controls and re-presentation probes"
+predicate = "tests"
+object_kind = "statement"
+object_id = "ee9c0bc4-210c-4e20-8be5-37663176bfc4"
+note = "Conjuncts 4 and 5: biological naturalism is jointly satisfiable with the room, biting on two distinct understanders that share a profile, and separates from teleosemantic physicalism on swampman."
+
+[[relation]]
+id = "Chinese-room controls test teleosemantic physicalism"
+label = "Chinese-room controls test teleosemantic physicalism"
+subject_kind = "argument"
+subject_id = "Chinese-room joint models, omission controls and re-presentation probes"
+predicate = "tests"
+object_kind = "statement"
+object_id = "007c7a4d-d1f8-439f-98d9-e311c83528da"
+note = "Conjuncts 4 and 5: teleosemantic physicalism is jointly satisfiable with the room, biting on two distinct understanders that share a profile, and separates from biological naturalism on swampman."
+
+[[relation]]
+id = "Chinese-room controls test the computational grade route"
+label = "Chinese-room controls test the computational grade route"
+subject_kind = "argument"
+subject_id = "Chinese-room joint models, omission controls and re-presentation probes"
+predicate = "tests"
+object_kind = "argument"
+object_id = "HAS_INTELLECT_1 not closed upward along grades, from the computational exclusion"
+note = "Conjunct 8: with the frame's profiles free, the computational exclusion is satisfiable exactly when some altogether immaterial bearer lacks intellect, so this derivation relocates the dispute into the exclusion. It is not a restatement of its own conclusion, and conjunct 9 shows the same relocation on the case side."
+
+[[relation]]
+id = "Chinese-room controls test the causal-power grade route"
+label = "Chinese-room controls test the causal-power grade route"
+subject_kind = "argument"
+subject_id = "Chinese-room joint models, omission controls and re-presentation probes"
+predicate = "tests"
+object_kind = "argument"
+object_id = "HAS_INTELLECT_1 not closed upward along grades, from the causal-power exclusion"
+note = "Conjunct 8: with the frame's profiles free, the causal-power exclusion is satisfiable exactly when some altogether immaterial bearer lacks intellect, so this derivation relocates the dispute into the exclusion. It is not a restatement of its own conclusion, and conjunct 9 shows the same relocation on the case side."
+
+[[relation]]
+id = "Chinese-room controls test the etiological grade route"
+label = "Chinese-room controls test the etiological grade route"
+subject_kind = "argument"
+subject_id = "Chinese-room joint models, omission controls and re-presentation probes"
+predicate = "tests"
+object_kind = "argument"
+object_id = "HAS_INTELLECT_1 not closed upward along grades, from the etiological exclusion"
+note = "Conjunct 8: with the frame's profiles free, the etiological exclusion is satisfiable exactly when some altogether immaterial bearer lacks intellect, so this derivation relocates the dispute into the exclusion. It is not a restatement of its own conclusion, and conjunct 9 shows the same relocation on the case side."
+
+[[relation]]
+id = "The exact difference tests the room refutation by bearer identification"
+label = "The exact difference tests the room refutation by bearer identification"
+subject_kind = "argument"
+subject_id = "Exact difference of the computational-functionalist rival over its exclusion"
+predicate = "tests"
+object_kind = "argument"
+object_id = "The computational-functionalist rival fails, from the room with bearer identification"
+note = "The full rival is exactly its exclusion plus program functionalism; the room refutation uses only program functionalism, so it refutes the rival through that difference and leaves the exclusion standing."
+
+[[relation]]
+id = "The computational-functionalist rival strengthens its computational exclusion"
+label = "The computational-functionalist rival strengthens its computational exclusion"
+subject_kind = "statement"
+subject_id = "c4daed8a-e519-469b-bf6d-2c4da76edb1d"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "7b0d138c-52f2-4d89-805b-b187a346322e"
+verification_result_id = "f2e15dbb-7f0c-4c4e-9165-59becf9173e5"
+strictness_result_id = "b8b02b40-11d9-45e5-a533-e9b31d428dd5"
+note = "Same frame, intellect, composition and component predicates. Controls conjunct 6 satisfies the exclusion with program functionalism false, so the exclusion does not imply the full rival. The added content is program functionalism (exact difference), which is the only conjunct the room tests."
+
+[[relation]]
+id = "Computational-functionalist rival over its exclusion, with program functionalism as delta"
+label = "Computational-functionalist rival over its exclusion, with program functionalism as delta"
+subject_kind = "statement"
+subject_id = "c4daed8a-e519-469b-bf6d-2c4da76edb1d"
+predicate = "strength_comparison"
+object_kind = "statement"
+object_id = "7b0d138c-52f2-4d89-805b-b187a346322e"
+comparison_spec = "computationalRivalComparison"
+delta_statement_id = "33505359-306b-4208-b686-8c388a23d482"
+evidence_result_ids = {implication = "f2e15dbb-7f0c-4c4e-9165-59becf9173e5", equivalence = "60247a91-8c3b-4783-b883-849a97a625c5"}
+statement_parameter_indices = {stronger = [0, 1, 2, 3, 4, 5, 6, 7, 8], weaker = [0, 1, 2, 3, 4, 5, 6, 7, 8], delta = [0, 1, 2, 3, 4, 5]}
+note = "No background: on the same frame and predicates the full rival is exactly the computational exclusion plus computational functionalism. The delta is stated without the exclusion and is non-degenerate (controls conjunct 6 satisfies the exclusion and violates it). The room refutations bear only on this delta."
+
+[[relation]]
+id = "Chinese-room controls test the case grade argument"
+label = "Chinese-room controls test the case grade argument"
+subject_kind = "argument"
+subject_id = "Chinese-room joint models, omission controls and re-presentation probes"
+predicate = "tests"
+object_kind = "argument"
+object_id = "2754fc54-f185-5819-b775-08f1774492cf"
+note = "Conjunct 9: with the grade order free (DEF f68341ad states no order laws) and something having intellect, grade closure plus the top-grade premise is satisfiable by a preorder exactly when the source reading holds. So this argument relocates the warrant for 180f5ad2 into 0bdb0436, as the exclusion routes relocate the warrant for its negation into the exclusions. Whether the witness order (only the altogether immaterial above others, every other bearer at its own grade) is an intended model of the grade's recorded meaning decides whether the result restates its conclusion; that classification is issue #2202, not made here."
+
+[[relation]]
+id = "Chinese-room controls test the inheritance refutation"
+label = "Chinese-room controls test the inheritance refutation"
+subject_kind = "argument"
+subject_id = "Chinese-room joint models, omission controls and re-presentation probes"
+predicate = "tests"
+object_kind = "argument"
+object_id = "The computational-functionalist rival fails, from the internalized room and inheritance"
+note = "Conjunct 10: the speaker's understanding, the verdict, internalization (a realized system other than the man and the speaker that runs the rulebook) and inheritance hold together, so the refutation's premises are jointly satisfiable; program functionalism fails there."

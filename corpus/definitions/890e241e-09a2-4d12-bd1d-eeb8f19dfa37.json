@@ -1,0 +1,9 @@
+{
+  "id": "890e241e-09a2-4d12-bd1d-eeb8f19dfa37",
+  "label": "Understanding-causing causal powers (MindCausing) and the causal-power exclusion",
+  "term": "understanding-causing causal powers (MindCausing)",
+  "definition": "MindCausing k: the causal-power profile k includes powers that cause understanding, as a brain's do (brain-equivalent powers). A parameter of CausalPowerExclusion, constrained only by it: whatever has intellect has such powers, and some altogether immaterial bearer has none. Whether such powers must be material, or need a lower level of constituent processes, is the open content of the exclusion's second conjunct.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.CausalPowerExclusion",
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+}

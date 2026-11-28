@@ -1,0 +1,14 @@
+{
+  "id": "e765b89e-ea1f-479e-8669-dba094d0e2fb",
+  "label": "HAS_INTELLECT_1 not closed upward along grades, from the causal-power exclusion (inference)",
+  "input_statement_ids": [
+    "3e5af6c3-dfd3-446f-bc8a-697d4a24338c",
+    "5854ef2b-41dd-5617-99d2-f53a850c35fd",
+    "44000fce-47be-5597-b176-61e2f270199c"
+  ],
+  "output_statement_id": "bf35851e-f413-4a61-b2f4-dce6da0a8a72",
+  "rule": "Existential elimination, universal instantiation of the top-grade and grade-closure premises, and modus tollens",
+  "meaning": "The causal-power exclusion, with the case's own premises that something has intellect and that the altogether immaterial is at the top grade, denies grade closure: the altogether immaterial bearer that lacks the exclusion's necessary condition is at least as immaterial as an intellectual exemplar and lacks intellect.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

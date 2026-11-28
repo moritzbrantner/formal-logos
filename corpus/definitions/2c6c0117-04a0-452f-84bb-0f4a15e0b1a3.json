@@ -1,0 +1,9 @@
+{
+  "id": "2c6c0117-04a0-452f-84bb-0f4a15e0b1a3",
+  "label": "EVIDENT_2, first-personal datum: the subject's own thinking acquires a respect within the present",
+  "term": "evident in first-person awareness (first-personal datum)",
+  "definition": "`OwnThoughtAcquisition Before Present HasAt OccurrentThought subject`: some occurrent-thought respect is acquired by the selected subject within the present. Its warrant is the subject's awareness of its own thinking, which the vat and demon scenarios leave untouched: an envatted or deceived thinker's thoughts still arise. It is denied by views on which appearers do not change (McTaggart's later position). It is not a perceptual datum and makes no claim about bodies.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.OwnThoughtAcquisition",
+  "note": "Analyst formulation for the vat-robustness diagnostic (owner direction 2026-11-28, Lane 6), attribution deferred. See docs/notes/vat-robustness.md."
+}

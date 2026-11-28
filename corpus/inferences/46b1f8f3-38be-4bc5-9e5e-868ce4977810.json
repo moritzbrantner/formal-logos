@@ -1,0 +1,12 @@
+{
+  "id": "46b1f8f3-38be-4bc5-9e5e-868ce4977810",
+  "label": "The subject's own thinking varies, from its arising thought (inference)",
+  "input_statement_ids": [
+    "981f3cb0-02bf-4861-a6f5-dcd9b2638181"
+  ],
+  "output_statement_id": "150f4bc2-0652-4a38-807b-d9dc4b6b2ff5",
+  "rule": "Left injection into the variation disjunction",
+  "meaning": "An arising thought is a variation of thinking. Registered as a strength order; Control.CessationOnly makes it strict. An instance, not a new derivation.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

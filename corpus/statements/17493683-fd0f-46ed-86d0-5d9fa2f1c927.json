@@ -1,0 +1,14 @@
+{
+  "id": "17493683-fd0f-46ed-86d0-5d9fa2f1c927",
+  "label": "Some being moved in a THOUGHT_2 respect moves itself in that same respect",
+  "paraphrase": "Rival at the first-personal witness, analyst formulation, attribution deferred (self-motion at thought onset). Target: the thought-respect instance of STMT-NOTHING-MOVES-ITSELF-IN-SAME-RESPECT and the premises it is derived from (STMT-NOTHING-IN-ACT-AND-POTENCY-IN-SAME-RESPECT with moving only as in act); STMT-NOTHING-REDUCED-TO-ACT-EXCEPT-BY-A-MOVER is satisfied by the self-mover. Mechanism: a thinker passes to actual thinking by itself, so the series of movers can stop at a finite thinker. Independent support, unread leads: De Anima II.5, 417b24 (the knower contemplates when he wishes); Phaedrus 245c and Laws X (the self-moving soul); ST I-II q.9 a.3 (the will moves itself); SCG I.13 (taking motion broadly, so that understanding counts, is Plato's sense and yields a self-moving first mover). Some being moved in a THOUGHT_2 respect moves itself in that same respect. Model: Control.SelfMovingThinker, where every premise of the first-personal support holds.",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.SomeThinkerMovesItselfAtThoughtOnset",
+  "definition_ids": [
+    "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
+  ],
+  "disambiguation_ids": [
+    "694daf6b-e9b6-46a9-af0b-a31f714f1442",
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
+  ]
+}

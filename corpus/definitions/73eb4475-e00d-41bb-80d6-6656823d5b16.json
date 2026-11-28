@@ -1,0 +1,9 @@
+{
+  "id": "73eb4475-e00d-41bb-80d6-6656823d5b16",
+  "label": "Chinese-room frame: bearers with whole-bearer program, causal-power and consumer-function profiles",
+  "term": "Chinese-room frame",
+  "definition": "Frame B α Q K E: for each bearer x, org x is the program x realizes on the symbol interface as a whole bearer (for the man this includes his English competence); power x is x's intrinsic causal-power profile in processing the symbols (primitive, values in K); func x is x's etiological consumer-function profile from selection or learning history (primitive, values in E); realizedIn s x says s is wholly realized by x's activity (primitive, no structural law assumed); Understands x q is actual understanding of the content q. No relation between the fields is assumed. Individuation of org is a modelling choice the frame does not fix. If the man's other competence counts as extra states of his whole-bearer program, the speaker's other cognitive states count equally, and internalization then needs the speaker's program restricted to her Chinese processing; if both are restricted, the extra-states correlate of the systems reply disappears and its ground is only that the man is not the bearer of the speaker's program.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.Frame",
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+}

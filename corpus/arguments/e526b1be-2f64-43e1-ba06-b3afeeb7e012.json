@@ -1,0 +1,25 @@
+{
+  "id": "e526b1be-2f64-43e1-ba06-b3afeeb7e012",
+  "label": "Vat-robustness finite interpretations, checked",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "1ef0c08f-4f43-46cb-b7f0-3d4229f0a7c0",
+  "inference_ids": [
+    "cfe5f2e8-2b42-4dd4-8022-c7acca2865ce"
+  ],
+  "meaning": "Ten finite interpretations. The demon interpretation separates the supports: perceptual veridicality fails while the first-personal support goes through and its conclusion holds. The computational vat keeps the perceptual support (veridical perception of a computational object) while the thought-onset premise fails and its energeia rival holds. Thought-only motion and the computational vat make the two passage versions strictly weaker than the general premise. The self-moving thinker satisfies the first-personal support with the thinker moving itself in the thought respect. The Cambridge-only change (an otherwise unchanging bearer gaining a relation) refutes the bare variation-to-motion bridge while the transfer premises hold. The static mind, at-at, Megarian, Cambridge and cessation-only interpretations each satisfy every other premise of the first-personal support (with the variation datum in the last) while one premise fails and nothing is moved, so the datum, the passage premise, earlier ability, bearer-reality and the onset premise are each needed. The at-at interpretation shows that a present acquisition does not by itself give a being moved (PRESENT_CHANGE_1 without the bridge). Facts about these finite interpretations only.",
+  "definition_ids": [
+    "2f736415-02b1-4428-9572-61cd481de934",
+    "348efcc1-22eb-428b-b5c7-41a959667296",
+    "5e748cf8-0f59-41d4-810c-69023c605fb0",
+    "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011",
+    "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6",
+    "6c9d2576-ecc3-4f7d-98db-98c18be858ca",
+    "965349d3-1c28-483a-9187-e8f88a467e4c",
+    "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
+  ],
+  "disambiguation_ids": [
+    "b78ea957-23e7-48e1-a3a3-62582b171036"
+  ],
+  "sense_mixing_control": true
+}

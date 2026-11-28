@@ -1,0 +1,12 @@
+{
+  "id": "aac34f97-29b6-4468-897a-5aac81a2881e",
+  "label": "The computational-functionalist rival fails, from the room with bearer identification",
+  "argument_id": "e0848889-dbec-483b-8810-592cf2dbd1fd",
+  "challenge_module": "TruthCore.Results.Alternatives.ChineseRoom.Challenge",
+  "solution_module": "TruthCore.Results.Alternatives.ChineseRoom.Solution",
+  "theorem": "TruthCore.Results.Alternatives.ChineseRoom.roomRefutesComputationalRivalByIdentification",
+  "comparator_config": "results/aac34f97-29b6-4468-897a-5aac81a2881e/comparator.json",
+  "status": "solution-present",
+  "description": "Near-transcription (instantiation): the three premises are an instance of the room constraint, which roomConstraint_iff shows is exactly the negation of program functionalism, the rival's first conjunct. The refutation's whole weight is the verdict and bearer identification, both OPEN; the systems reply denies bearer identification (controls conjunct 2). It refutes only the conjunct the exact difference isolates and leaves the computational exclusion standing (controls conjunct 6).",
+  "transcription": "instantiation"
+}

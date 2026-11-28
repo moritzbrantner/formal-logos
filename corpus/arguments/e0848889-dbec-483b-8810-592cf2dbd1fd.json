@@ -1,0 +1,28 @@
+{
+  "id": "e0848889-dbec-483b-8810-592cf2dbd1fd",
+  "label": "The computational-functionalist rival fails, from the room with bearer identification",
+  "premise_statement_ids": [
+    "59ca024b-b63b-4b6f-9dd6-b0cd7d9f1822",
+    "0840735b-87b3-478a-ac90-a40e766b1682",
+    "9256df12-64b0-4e14-b89c-f85ee149091a"
+  ],
+  "conclusion_statement_id": "2ddc6fe7-49be-4e3e-92ea-c1c81d1ce239",
+  "inference_ids": [
+    "9acc3bb4-f2aa-4740-b6cf-c6e11674e48d"
+  ],
+  "meaning": "If the man as a whole bearer has the speaker's program, program functionalism gives him the speaker's understanding, against the room verdict; so the full computational-functionalist rival fails. Only its first conjunct (program functionalism) is used; its exclusion conjunct is untouched.",
+  "definition_ids": [
+    "2d12e637-4a2b-44a9-8178-52272554eaf4",
+    "60cf069c-9263-431d-a343-f299b4146499",
+    "6b3adfbb-32b2-4dea-bb2a-88b4740647c8",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16",
+    "782834c1-4ddf-4fec-bef2-9380af4c914f",
+    "dace8e73-8b5b-5378-8e62-17d534413168",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4",
+    "ec66dff1-81d6-4fbd-beaa-de1845a871ec"
+  ],
+  "disambiguation_ids": [
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5",
+    "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "015da38a-f447-4038-937c-319911131845",
+  "label": "An own thought arises, from the subject's present thought variation and onset (inference)",
+  "input_statement_ids": [
+    "150f4bc2-0652-4a38-807b-d9dc4b6b2ff5",
+    "e97f584f-1a7a-48ab-a9fc-243c6f8d77cf"
+  ],
+  "output_statement_id": "981f3cb0-02bf-4861-a6f5-dcd9b2638181",
+  "rule": "Case split on the variation's explicit disjunction (gain, or loss followed by the onset premise)",
+  "meaning": "From the weak datum (the subject's thinking gains or loses a thought respect within the present, the typed CHANGE_2 reading) and the onset premise, some thought respect is acquired within the present. A gain is already an acquisition; a loss yields one by the onset premise. Without the onset premise a mere cessation gives no acquisition (Control.CessationOnly). Conditional consequence only.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

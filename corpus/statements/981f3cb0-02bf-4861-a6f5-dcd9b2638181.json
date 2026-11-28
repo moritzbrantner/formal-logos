@@ -1,0 +1,18 @@
+{
+  "id": "981f3cb0-02bf-4861-a6f5-dcd9b2638181",
+  "label": "The subject's own thinking acquires a THOUGHT_2 respect within the present",
+  "paraphrase": "Open premise, analyst formulation, attribution deferred. EVIDENT_2 datum: some occurrent-thought respect (THOUGHT_2) is acquired by the selected subject within the present (PRESENT_CHANGE_1): at an earlier present time the subject lacks it, at a later one has it. A thought arises; nothing is said about bodies or perception, so the datum is untouched by the brain-in-a-vat scenario. It does assert actual succession in thinking, which McTaggart's later view that appearers do not change denies.",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.OwnThoughtAcquisition",
+  "definition_ids": [
+    "2c6c0117-04a0-452f-84bb-0f4a15e0b1a3",
+    "348efcc1-22eb-428b-b5c7-41a959667296",
+    "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011",
+    "965349d3-1c28-483a-9187-e8f88a467e4c",
+    "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6"
+  ],
+  "disambiguation_ids": [
+    "b78ea957-23e7-48e1-a3a3-62582b171036",
+    "e7ea2b70-3221-4f7d-b21d-5873c545a041",
+    "694daf6b-e9b6-46a9-af0b-a31f714f1442"
+  ]
+}

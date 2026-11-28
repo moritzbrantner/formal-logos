@@ -1,0 +1,26 @@
+{
+  "id": "ca29c1c4-088f-450c-abaf-700d929288eb",
+  "label": "The subject's own thinking varies, from its arising thought",
+  "premise_statement_ids": [
+    "981f3cb0-02bf-4861-a6f5-dcd9b2638181"
+  ],
+  "conclusion_statement_id": "150f4bc2-0652-4a38-807b-d9dc4b6b2ff5",
+  "inference_ids": [
+    "46b1f8f3-38be-4bc5-9e5e-868ce4977810"
+  ],
+  "meaning": "An arising thought is a variation of thinking. Registered as a strength order; Control.CessationOnly makes it strict. An instance, not a new derivation.",
+  "definition_ids": [
+    "2c6c0117-04a0-452f-84bb-0f4a15e0b1a3",
+    "348efcc1-22eb-428b-b5c7-41a959667296",
+    "5e748cf8-0f59-41d4-810c-69023c605fb0",
+    "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011",
+    "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6",
+    "965349d3-1c28-483a-9187-e8f88a467e4c"
+  ],
+  "disambiguation_ids": [
+    "694daf6b-e9b6-46a9-af0b-a31f714f1442",
+    "b78ea957-23e7-48e1-a3a3-62582b171036",
+    "e7ea2b70-3221-4f7d-b21d-5873c545a041"
+  ],
+  "weakening": true
+}

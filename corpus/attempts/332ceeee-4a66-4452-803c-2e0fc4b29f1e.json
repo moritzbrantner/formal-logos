@@ -1,0 +1,51 @@
+{
+  "id": "332ceeee-4a66-4452-803c-2e0fc4b29f1e",
+  "label": "Chinese room: physicalist mechanisms of understanding and what each needs against grade closure",
+  "date": "2026-11-28",
+  "statement_ids": [
+    "0bdb0436-34ad-5409-9bdf-20cd4bcc4fb8",
+    "180f5ad2-a421-541a-85c9-9bca578b4a43",
+    "5b8f638c-1c4d-4b71-98c5-2753836a82d7",
+    "c4daed8a-e519-469b-bf6d-2c4da76edb1d",
+    "7b0d138c-52f2-4d89-805b-b187a346322e",
+    "3e5af6c3-dfd3-446f-bc8a-697d4a24338c",
+    "e270fe38-5013-4b09-8444-77e385e32747",
+    "33505359-306b-4208-b686-8c388a23d482",
+    "ee9c0bc4-210c-4e20-8be5-37663176bfc4",
+    "007c7a4d-d1f8-439f-98d9-e311c83528da",
+    "eb6e1a54-cdaf-4d9e-a87b-c1937b39975d",
+    "e13f67fe-fdfb-4272-9e94-42c0874ffd79",
+    "bf35851e-f413-4a61-b2f4-dce6da0a8a72"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Lane 4 (thought experiments as tests of implicit principles), analyst formulations with attribution deferred. The rival 5b8f638c's 'material organization' account is split into three accounts of UNDERSTANDING_1, each recorded as a supervenience half: (a) program functionalism, with SAME_FORMAL_STRUCTURE_1 defined as isomorphism of Mathlib DFAs (for recognizers this differs from same behaviour only by redundant states, by Myhill-Nerode); (b) intrinsic causal powers; (c) etiological consumer function. What each needs to deny intellect to the altogether immaterial is a separate exclusion (a necessary condition of HAS_INTELLECT_1 that some ALTOGETHER_IMMATERIAL_2 bearer lacks). For (b) and (c) the necessity conjunct is part of the account's standard formulation (Searle 1980 consequence 4; the teleosemantic swampman verdict; unread leads), so 'the mechanism is idle' holds only of the supervenience halves, by construction. Each exclusion is a sibling rival of 180f5ad2 and yields the negation of 0bdb0436 with 5854ef2b and 44000fce: contrapositives of the case grade argument 5ae23956. With the profiles free, each exclusion is satisfiable exactly when some altogether immaterial bearer lacks intellect (controls conjunct 8), so the routes relocate the dispute into the exclusions. Symmetrically, conjunct 9 shows that with the grade order free 5ae23956's bundle is satisfiable by a preorder exactly when 180f5ad2 holds; its classification is issue #2202. The room refutes the full computational-functionalist rival only through program functionalism, its certified exact difference: by bearer identification (near-transcription) or by internalization with inheritance (substantive; joint model of its premises in conjunct 10). The computational exclusion survives (strengthens and strength comparison registered). The systems reply (the man is not the bearer of the program) keeps (a) at a price, a near-transcription: a system wholly realized in the man understands while he does not, against inheritance. Joint models show the room together with the supervenience halves of (b) and (c) consistent both with grade closure failing and with grade closure and the source reading holding, also with the UNDERSTANDING_1/HAS_INTELLECT_1 bridges added (conjuncts 11 and 12). So the case is not warrant for immateriality. Revised after the independent semantic challenge (2 P1, 5 P2, 7 nits). Frontier-diff: no change. Details in docs/notes/chinese-room.md.",
+  "blocker": "The room verdict, bearer identification, internalization and inheritance are open unread prima facie inputs, as are the systems reply's support and the intuition-debunking reply. The necessity conjuncts of (b) and (c) are the accounts' own commitments (unread). (a)'s has generalization and systematicity/productivity supports and faces Searle's observer-relativity argument (unread leads). The case's immutability and eternity would grant the lack conjuncts of (a) and (c) only through three OPEN bridges: the first being is the exclusion's altogether immaterial bearer; immutability implies a static whole-bearer program; eternity implies no selected function. The UNDERSTANDING_1/HAS_INTELLECT_1 bridge is open. The classification of 5ae23956 is issue #2202. Next test: supply the missing semantics of non-discursiveness or a program-to-understanding bridge (the frame already represents a static-program understander, but a static DFA accepts all transcripts or none, so the program carries none of the understanding). Add an explicit non-discursive act-of-understanding predicate on the q.14 vocabulary and test whether the immutability reading is consistent with HAS_INTELLECT_1 at the first being. For (b): whether 'equivalent causal powers' admits a non-material bearer.",
+  "evidence": [
+    "26ba0e17-e313-4ff7-9a28-5576a923c977",
+    "54676e3c-3434-4efb-99ca-aa57acb27f98",
+    "60247a91-8c3b-4783-b883-849a97a625c5",
+    "7ff14c6d-dacc-4798-9633-db34115a666a",
+    "85e713ac-2d44-4b06-a15a-e0e81a9c6d81",
+    "aac34f97-29b6-4468-897a-5aac81a2881e",
+    "b8b02b40-11d9-45e5-a533-e9b31d428dd5",
+    "d3d6c8be-0909-4b0b-a114-8453a8884cc3",
+    "f2e15dbb-7f0c-4c4e-9165-59becf9173e5"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5.5",
+      "effort": "high",
+      "date": "2026-11-28"
+    },
+    {
+      "role": "repair",
+      "provider": "anthropic",
+      "model": "claude-opus-5.5",
+      "effort": "high",
+      "date": "2026-11-28"
+    }
+  ]
+}

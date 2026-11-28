@@ -1,0 +1,14 @@
+{
+  "id": "eb6e1a54-cdaf-4d9e-a87b-c1937b39975d",
+  "label": "UNDERSTANDING_1 passes from a wholly realized system to the bearer realizing it",
+  "paraphrase": "Analyst formulation, attribution deferred. Inheritance: whatever a wholly realized system understands (UNDERSTANDING_1), the bearer realizing it understands. The bridge by which the room verdict about the man reaches the system he runs.",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.UnderstandingInherits",
+  "definition_ids": [
+    "60cf069c-9263-431d-a343-f299b4146499",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16",
+    "3a89b880-7db3-42c5-83ed-96715115f23e"
+  ],
+  "disambiguation_ids": [
+    "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"
+  ]
+}

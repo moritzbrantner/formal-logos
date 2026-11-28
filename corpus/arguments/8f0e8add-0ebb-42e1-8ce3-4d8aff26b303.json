@@ -1,0 +1,43 @@
+{
+  "id": "8f0e8add-0ebb-42e1-8ce3-4d8aff26b303",
+  "label": "Something in this world is being moved, from the subject's own arising thought",
+  "premise_statement_ids": [
+    "981f3cb0-02bf-4861-a6f5-dcd9b2638181",
+    "39791943-cf40-498d-9c8f-d2062641a809",
+    "045b1258-a9dc-4745-99a3-4e18aa9c328a",
+    "c0d4fbbb-1842-47d4-947f-7dfd004c4737"
+  ],
+  "conclusion_statement_id": "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67",
+  "inference_ids": [
+    "5434da14-a834-4be6-98bf-3930fed07e8d"
+  ],
+  "meaning": "The subject's thought arises within the present (EVIDENT_2, PRESENT_CHANGE_1), the thought respect is bearer-real, so the subject was earlier able to have it; the onset from that unexercised capacity is a being moved (the thought-onset sense bridge to MOTION_1). So something is being moved; the conclusion records only that existence (the proof's witness is the thinker in the respect of its thinking, which the conclusion does not state). No premise mentions perception or bodies, so the support survives the vat and demon scenarios. It shares earlier ability with the perceptual support but uses the thought-onset version of the passage premise, which the energeia rival targets. Because its witness is a thought onset, downstream universal premises applied to that witness (no self-motion in the same respect, the regress premises) meet the self-motion rival where it is strongest. Conditional consequence only; it gives the floor content, not its 'evident to the senses' warrant, and establishes no premise.",
+  "definition_ids": [
+    "2c6c0117-04a0-452f-84bb-0f4a15e0b1a3",
+    "2f736415-02b1-4428-9572-61cd481de934",
+    "348efcc1-22eb-428b-b5c7-41a959667296",
+    "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011",
+    "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6",
+    "965349d3-1c28-483a-9187-e8f88a467e4c",
+    "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "disambiguation_ids": [
+    "694daf6b-e9b6-46a9-af0b-a31f714f1442",
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "b78ea957-23e7-48e1-a3a3-62582b171036",
+    "e7ea2b70-3221-4f7d-b21d-5873c545a041"
+  ],
+  "sense_bridges": [
+    {
+      "term": "PRESENT_CHANGE",
+      "from": "3f6a1115-7a9e-440d-80a3-53a6c29d205b",
+      "to": "169c36ba-1a91-4325-8cbe-6b7f6255c06d",
+      "statement_id": "c0d4fbbb-1842-47d4-947f-7dfd004c4737"
+    }
+  ],
+  "strong_version_needed": {
+    "981f3cb0-02bf-4861-a6f5-dcd9b2638181": "The weak version (the subject's thinking varies) also holds when a thought only ceases, and then no present acquisition, hence no passage from capacity to possession, is available for the passage premise: Control.CessationOnly satisfies the weak datum and every other premise with nothing moved. The onset premise recovers the strong version (ownThoughtAcquisitionOfVariation)."
+  }
+}

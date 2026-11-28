@@ -1,0 +1,14 @@
+{
+  "id": "e97f584f-1a7a-48ab-a9fc-243c6f8d77cf",
+  "label": "Within the present every cessation of a THOUGHT_2 respect has an onset",
+  "paraphrase": "Open premise, analyst formulation, attribution deferred: within the present, whenever the selected subject ceases to have an occurrent-thought respect (THOUGHT_2), it comes, between the same two times, to have some occurrent-thought respect it lacked. A stream of thinking does not change by mere cessation within the present. Its denial is a mind whose only present variation is a thought ending (Control.CessationOnly).",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.ThoughtCessationHasOnset",
+  "definition_ids": [
+    "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6",
+    "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011",
+    "965349d3-1c28-483a-9187-e8f88a467e4c"
+  ],
+  "disambiguation_ids": [
+    "694daf6b-e9b6-46a9-af0b-a31f714f1442"
+  ]
+}

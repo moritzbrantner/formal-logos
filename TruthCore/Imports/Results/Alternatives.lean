@@ -3,6 +3,7 @@ module
 
 public import TruthCore.Results.Alternatives.ActualHistoryIdentification.Solution
 public import TruthCore.Results.Alternatives.ActualityWithoutBeingNotEliminated.Solution
+public import TruthCore.Results.Alternatives.ChineseRoom.Solution
 public import TruthCore.Results.Alternatives.ConciliarGrammarDefinitions.Coverage.Solution
 public import TruthCore.Results.Alternatives.ConciliarGrammarDefinitions.Description.Solution
 public import TruthCore.Results.Alternatives.ConciliarGrammarDefinitions.Exclusion.Solution
