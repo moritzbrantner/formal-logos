@@ -19,6 +19,11 @@ export default function ResultsPage() {
       note: "Checked, but the proof applies one premise that already contains the conclusion (invariant 16). They close nothing unless every premise is closed.",
       entries: results.filter((entry) => entry.kind.kind === "transcription"),
     },
+    {
+      title: "Restatements",
+      note: "Verified, but a checked lemma shows that the premises, with free parameters existentially closed, restate the conclusion (#2190). They close nothing unless every premise is closed.",
+      entries: results.filter((entry) => entry.kind.kind === "restatement"),
+    },
   ];
 
   return (

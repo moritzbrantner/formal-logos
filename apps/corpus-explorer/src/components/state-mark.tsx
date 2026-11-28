@@ -51,6 +51,10 @@ export function ResultKindMark({ kind }: { kind: ResultKind }) {
     <Mark tone="transcription" title="The proof applies one premise that already contains the conclusion (invariant 16)">
       Transcription
     </Mark>
+  ) : kind.kind === "restatement" ? (
+    <Mark tone="transcription" title="Verified, but its premises restate the conclusion over free parameters (#2190); it closes only by rule (d)">
+      Restates its conclusion
+    </Mark>
   ) : (
     <Mark tone="proved">Verified derivation</Mark>
   );
