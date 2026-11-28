@@ -60,8 +60,9 @@ sense test WILL_3 without WILL_2 reuses the fixed-output control of
    existing intellect route (the will-versus-chance chance core, law 13).
 4. *Human versus invariant source.* In the three-world human model the same
    agent has RX_2 on a rollback pair, and has RX_3 and RX_1 on a pair whose
-   set-ups differ. The evidence that human choices are governed comes from
-   varying set-ups, and an invariant source has none.
+   set-ups differ. The responsiveness and contrastive evidence for human
+   guidance comes from pairs of worlds whose set-ups differ, and an invariant
+   source has no such pair.
 5. *Frankfurt.* The model has guidance control (CONTROL_1) without leeway
    control (CONTROL_2). `ThroughWill`'s control gives WILL_3 without WILL_2.
 6. *β versus K.* Settledness on every option is K-closed. The "no choice"
