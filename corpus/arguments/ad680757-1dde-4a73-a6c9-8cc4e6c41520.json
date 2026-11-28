@@ -1,0 +1,24 @@
+{
+  "id": "ad680757-1dde-4a73-a6c9-8cc4e6c41520",
+  "label": "The restricted governed-giving bridge, from the universal one",
+  "premise_statement_ids": [
+    "3d09eb36-8c54-44df-8df3-211b2c9060b3"
+  ],
+  "conclusion_statement_id": "91243982-6163-46e8-8279-38b1900b4b5d",
+  "inference_ids": [
+    "b489c5e3-4109-4814-aa7c-27be0ab83c06"
+  ],
+  "meaning": "The universal bridge holds at every world for every being; in particular at w for beings with an invariant set-up. Constructive.",
+  "definition_ids": [
+    "40b44511-f3a8-4bbe-8761-ccb340858f9f",
+    "582f44c3-7778-4806-b385-e1eff852ac5e",
+    "9a5cdca3-d706-4d66-882e-41e567e5b4a6",
+    "b4bb7bb4-4e2d-437d-825e-79a029340e77",
+    "b8061228-9131-40f2-83bd-cb7d719bd0a0",
+    "fd65df2c-eca4-4c05-b5ec-3a7da97afbbf"
+  ],
+  "disambiguation_ids": [
+    "e5417243-d6f3-4776-9694-40d85bb34ff4"
+  ],
+  "weakening": true
+}

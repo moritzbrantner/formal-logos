@@ -1,0 +1,9 @@
+{
+  "id": "3c00f30f-3fc8-4235-a15b-1dbda4317c50",
+  "label": "Apprehension needs intellect: whatever apprehends a standard as good has intellect",
+  "term": "apprehension needs intellect (ApprehensionNeedsIntellect)",
+  "definition": "ApprehensionNeedsIntellect M HasIntellect: for every world v, being y and standard k, if y apprehends k as good at v (ApprehendsAsGood), then y has intellect (HAS_INTELLECT_1).",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.ApprehensionNeedsIntellect",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. An OPEN bridge used only inside the controls' law 7. It fails on a sensory reading of apprehension."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "22a2fdf3-b672-4c17-a98b-ce63b97b1e4b",
+  "label": "Determinate options: every option has exactly one outcome world",
+  "term": "determinate options (OptionsDeterminate)",
+  "definition": "OptionsDeterminate out: every option o has some outcome world, and any two outcome worlds of one option are equal. No chance intervenes between the agent's option and its outcome.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.OptionsDeterminate",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. Under it rule beta holds for NO_CHOICE_ABOUT_1 (controls, law 10). The coin's toss option violates it."
+}

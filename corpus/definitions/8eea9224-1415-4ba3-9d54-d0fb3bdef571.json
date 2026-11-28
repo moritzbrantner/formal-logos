@@ -1,0 +1,9 @@
+{
+  "id": "8eea9224-1415-4ba3-9d54-d0fb3bdef571",
+  "label": "LUCK_1 (present): y gives x, and not at a same-set-up accessible world",
+  "term": "luck, present-luck sense (PresentLuckAt)",
+  "definition": "PresentLuckAt F A w y x: y gives x being at w, and there is a world v accessible from w where y exists with the same set-up (SetupSameIn) and does not give x being. Nothing in the set-up accounts for the difference.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.PresentLuckAt",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. Mele's 'present luck' (navigation, no claim). Example: a fair coin landing heads; equally an undetermined choice. Holds of willed and chancy two-way givers alike."
+}

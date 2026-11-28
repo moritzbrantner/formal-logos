@@ -1,0 +1,11 @@
+{
+  "id": "7d848eb2-eb3d-49ef-a472-89263815a79b",
+  "label": "Free-will cases controls checked",
+  "argument_id": "ccc390c4-6087-49aa-bd12-a2a4fa80cdad",
+  "challenge_module": "TruthCore.Results.Causality.FreeWillCases.Challenge",
+  "solution_module": "TruthCore.Results.Causality.FreeWillCases.Solution",
+  "theorem": "TruthCore.Results.Causality.FreeWillCases.freeWillCasesControls",
+  "comparator_config": "results/7d848eb2-eb3d-49ef-a472-89263815a79b/comparator.json",
+  "status": "solution-present",
+  "description": "Premise-free laws and models for the free-will cases lane. The laws themselves use no axioms; the finite models use the Mathlib three through simp. Sense-mixing control: they relate REASONS_EXPLANATION_1-3, AGENT_CONTROL_1-2, LUCK_1-2, NO_CHOICE_ABOUT_1-2, WILL_2 and WILL_3 and CHANCE_2 and CHANCE_3 without a bridge premise. Law 8 is the free-parameter probe of the governed route to DNP_inv: with the plan uninterpreted, the route's premises hold for some plan exactly when DNP_inv holds. The witness does not realise the recorded meaning of governance, so the route is registered as a substantive two-step composition and not marked restates_conclusion. Establishes no premise."
+}
