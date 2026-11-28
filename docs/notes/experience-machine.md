@@ -53,6 +53,10 @@ the same profile. It does not imply the recorded rival:
 
 - It yields the rival only through the OPEN converse transfer "same-profile lives
   differing in a DESIRABLE_1 respect differ in betterness" (comparison conjunct 11).
+  Conjunct 11 is a re-presentation: with betterness existentially closed (take the
+  empty relation), welfare experientialism plus the converse transfer is equivalent
+  to the rival, so the converse transfer can carry the rival's whole content. The
+  welfare warrant transfers only for a fixed, actual prudential betterness relation.
 - On its own it is jointly satisfiable with q.5's biconditional, the case facts and
   the bridge (controls row 8).
 - It conflicts with q.5 and the case only through respect dominance (conjunct 10).
@@ -75,6 +79,12 @@ DISAMB `b7c917bd` records three senses, each with its own Lean structure:
 The experientialism statements, the halves and the generic conjuncts use
 DESIRABLE_1. The same-profile bridge is the explicit passage from DESIRABLE_3 to
 DESIRABLE_1, listed as a sense bridge of the refutation.
+
+No theorem yet takes the three structures (conjunct 13 states the presupposition
+as an explicit hypothesis), so the sense separation is nominal: equivocation is not
+yet a type error. DESIRABLE_3's `grounds` field is the all-pairs bridge, so that sense
+excludes betterness by degree within a shared respect; only the restricted bridge
+`0f73882f` is used.
 
 Whose appetite is meant: q.5's *omnia appetunt suam perfectionem* includes the
 natural appetite of non-cognitive things. DESIRABLE_3 is the conscious subject's own
@@ -99,9 +109,12 @@ respect dominance or for betterness-for-a-subject. The strength comparisons reus
 | Exact differences (results `af8859a4`, `aa54797d`) | `forwardExactDifference`, `backwardExactDifference` | `strength_comparison` certificates | The delta judgment is recorded on both comparisons: each delta is the converse of the other half, and it is accepted as non-degenerate. |
 
 `a5a50fe3` now records `strong_version_needed` for 060e7a1a. Conjunct 14 certifies
-the reason: with either half in place of the biconditional, the argument's other two
-premises do not entail goodness as actuality. This is a cross-lane edit to a lane A
-record.
+the reason on the bare-parameter reading DESIRABLE_1: with either half in place of
+the biconditional, the argument's other two premises do not entail goodness as
+actuality. Under DESIRABLE_2 the forward half together with the as-having
+presupposition suffices (conjunct 13), a weaker sufficient premise set worth
+recording as a conditional support option. Cross-lane edits to lane A records:
+this reason, and links from 060e7a1a and a5a50fe3 to DISAMB `b7c917bd`.
 
 ## What the case does and does not show
 
