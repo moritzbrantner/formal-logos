@@ -1,0 +1,27 @@
+{
+  "id": "6d465a58-6372-4a72-ad27-d59cb1b6f10e",
+  "label": "DNP_inv from governed withheld giving and governed giving's rationality",
+  "premise_statement_ids": [
+    "3d09eb36-8c54-44df-8df3-211b2c9060b3",
+    "c83ceb77-bcfa-4fee-8ef8-c29d4515bef9"
+  ],
+  "conclusion_statement_id": "55892476-1e99-444b-a6bd-5430b0f115c4",
+  "inference_ids": [
+    "4efed51e-60a4-4f18-bcf1-823f04f826c1"
+  ],
+  "meaning": "Let y have an invariant set-up at w, give x at w by its power p and not give x at an accessible world where it exists. By the governance premise some apprehended standard requiring x governs that giving; by the bridge the owned power p exercised in it is rational. Constructive. A two-step composition through the substantive middle term Governing, not a near-transcription and not marked restates_conclusion: free-will cases law 8 shows that with the plan uninterpreted the premises hold for some plan exactly when DNP_inv holds, but its witness (every standard apprehended, governance read as rationality of every exercised power) does not realise the recorded meaning of governance. Under that meaning the premises are strictly stronger than DNP_inv: they add that the source's withheld givings are governed.",
+  "definition_ids": [
+    "40b44511-f3a8-4bbe-8761-ccb340858f9f",
+    "582f44c3-7778-4806-b385-e1eff852ac5e",
+    "62dfa893-b633-4513-9790-8f9a0a3087e0",
+    "78bc6d85-d2b0-4c1f-920b-008c1af6a7f0",
+    "9a5cdca3-d706-4d66-882e-41e567e5b4a6",
+    "a2840d96-8bdc-4e6a-a9a3-376a9505ec7c",
+    "b4bb7bb4-4e2d-437d-825e-79a029340e77",
+    "b8061228-9131-40f2-83bd-cb7d719bd0a0"
+  ],
+  "disambiguation_ids": [
+    "c18f084e-bb0a-4edd-84d6-fdd1bb2ede87",
+    "e5417243-d6f3-4776-9694-40d85bb34ff4"
+  ]
+}

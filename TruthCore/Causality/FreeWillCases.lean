@@ -46,16 +46,27 @@ sense test WILL_3 without WILL_2 reuses the fixed-output control of
    whatever its power. Rollback excludes contrastive and responsiveness
    explanations for willed and chancy givers alike.
 2. *Luck.* Leeway control (CONTROL_2) is present luck (LUCK_1). The theist model
-   has LUCK_1 together with guidance control (CONTROL_1), so it lacks LUCK_2 (an
-   unguided outcome). As an entailment, the luck objection's step from LUCK_1 to
-   LUCK_2 fails in the frame. As evidence, the question stays open: whether the
-   source's giving is in fact governed.
+   has LUCK_1 together with guidance control (CONTROL_1), so it lacks LUCK_2. It
+   escapes LUCK_2 only because its operative governance (`SpecifiesGiving`)
+   differs between two worlds with the same set-up. If governance is fixed by
+   the set-up and governance of an output is a giving of it, LUCK_1 entails
+   LUCK_2 and RX_2 is impossible (law 11). The luck objection is therefore
+   relocated, not settled: it turns on whether operative governance can differ
+   without a set-up difference, which is the agent-causation dispute. The
+   governed-chance model escapes LUCK_2 in the same way.
 3. *The reasons flip.* RX_2 does not mention `Rational`. Reclassifying every
    power as non-rational keeps RX_2 and yields CHANCE_3. RX_2 therefore excludes
    CHANCE_3 only through an added bridge, and two are available. Under
-   `GovernedGivingIsRational` it gives willed two-way giving. That relocates
+   `GovernedGivingIsRational` it gives willed two-way giving. That bridge is
+   near-definitional only when apprehension is intellectual: governance by a
+   sensory apprehension of a good, through a non-rational sensitive appetite,
+   falsifies it. On its near-definitional reading the two exits share
+   intellect. That relocates
    DNP_inv: for some plan, the bridge together with "every withheld giving at an
-   invariant source is governed" holds exactly when DNP_inv holds. Under
+   invariant source is governed" holds exactly when DNP_inv holds. The witness
+   plan does not realise the meaning of governance, so the route itself is
+   registered (`governedRouteGivesInvariantRationality`) as a substantive
+   composition whose discriminating premise is the governance premise. Under
    `ApprehensionNeedsIntellect` it gives intellect at the source, and that is the
    existing intellect route (the will-versus-chance chance core, law 13).
 4. *Human versus invariant source.* In the three-world human model the same
@@ -63,8 +74,9 @@ sense test WILL_3 without WILL_2 reuses the fixed-output control of
    set-ups differ. The responsiveness and contrastive evidence for human
    guidance comes from pairs of worlds whose set-ups differ, and an invariant
    source has no such pair.
-5. *Frankfurt.* The model has guidance control (CONTROL_1) without leeway
-   control (CONTROL_2). `ThroughWill`'s control gives WILL_3 without WILL_2.
+5. *Frankfurt.* A guided agent with fixed output (the structural core of a
+   Frankfurt case; the intervener is not modelled as acting) has guidance
+   control (CONTROL_1) without leeway control (CONTROL_2). `ThroughWill`'s control gives WILL_3 without WILL_2.
 6. *β versus K.* Settledness on every option is K-closed. The "no choice"
    operator obeys β when every option has exactly one outcome world, and fails β
    in the McKay–Johnson coin model, where one option has two outcomes.
@@ -92,16 +104,18 @@ variable {W B T R S P E K : Type}
 apprehends as good. If the set-up of `y` is the same at `u` and `v`, then `y`
 apprehends the same standards at `u` and at `v`. On this reading apprehension
 is an intrinsic state of the apprehender. Scope: antecedent apprehension of
-goods that could favour a giving. It does not cover knowledge of which giving
-occurs, such as the knowledge of vision posterior to a decree, which can differ
-between worlds without a difference in the set-up. -/
+goods that could favour a giving. It does not cover any apprehension that
+includes or follows a decree, such as the knowledge of vision or approbation,
+which can differ between worlds without a difference in the set-up. -/
 def ApprehensionFixedBySetup (A : AgencyFrame W B S P) (M : Plan W B R E K) : Prop :=
   ∀ y u v k, SetupSameIn A y u v → (M.ApprehendsAsGood u y k ↔ M.ApprehendsAsGood v y k)
 
-/-- OPEN bridge (inside the laws only): an owned power exercised in a governed
-giving is rational. It is near-definitional under DEF `b8061228` (a rational
-power is an inclination that follows intellectual apprehension of the good),
-read as "only a rational power is exercised under such governance". -/
+/-- OPEN bridge (premise of the governed route): an owned power exercised in a
+governed giving is rational. It is near-definitional under DEF `b8061228` (a
+rational power is an inclination that follows intellectual apprehension of the
+good) only when `ApprehendsAsGood` is intellectual apprehension. On a sensory
+reading it is substantive, and a non-rational sensitive appetite governed by a
+sensory apprehension of a good falsifies it. -/
 def GovernedGivingIsRational (F : CausalityFrame W B T R) (A : AgencyFrame W B S P)
     (M : Plan W B R E K) : Prop :=
   ∀ w y x k p, A.PowerOf y p → Governing M w y x k → GivesBy F A w y x p → A.Rational p
@@ -111,7 +125,8 @@ has intellect (HAS_INTELLECT_1). -/
 def ApprehensionNeedsIntellect (M : Plan W B R E K) (HasIntellect : B → Prop) : Prop :=
   ∀ v y k, M.ApprehendsAsGood v y k → HasIntellect y
 
-/-- OPEN (the libertarian thesis applied to the source; inside the laws only):
+/-- OPEN (the libertarian thesis applied to the source; premise of the governed
+route):
 every giving at `w`, by a being with an invariant set-up, that is withheld at an
 accessible world where the being exists, is governed by an apprehended standard
 requiring that effect. -/
@@ -121,6 +136,18 @@ def InvariantWithheldGivingGoverned (F : CausalityFrame W B T R) (A : AgencyFram
     F.history.ontic.frame.access w v → F.history.ontic.ExistsAt v y → A.PowerOf y p →
     GivesBy F A w y x p → ¬ GivesTo F v y x →
     ∃ k, Governing M w y x k ∧ M.Requirement k (.output x)
+
+/-- OPEN commitment of the luck objector (inside the laws only): operative
+governance is fixed by the set-up. If `y`'s set-up is the same at `u` and `v`,
+then a standard governs `y`'s giving of `x` at `u` exactly when it does at `v`.
+The agent-causal answer to luck denies it. -/
+def GovernanceFixedBySetup (A : AgencyFrame W B S P) (M : Plan W B R E K) : Prop :=
+  ∀ y u v x k, SetupSameIn A y u v → (Governing M u y x k ↔ Governing M v y x k)
+
+/-- OPEN (inside the laws only): governance of an output is a giving of it.
+`Governing` is successful giving, as its own documentation says. -/
+def GovernedOutputIsGiven (F : CausalityFrame W B T R) (M : Plan W B R E K) : Prop :=
+  ∀ v y x k, Governing M v y x k → M.Requirement k (.output x) → GivesTo F v y x
 
 /-! ## REASONS_EXPLANATION: three senses -/
 
@@ -156,7 +183,8 @@ worlds `u` and `v` accessible from `w` where `y` exists, a standard requiring
 at `v`. Example: an agent who acts when given a reason and refrains when it is
 absent (Fischer–Ravizza's mechanism-responsiveness, read on worlds; navigation,
 no claim). It is evidence that giving is guided. It does not certify that
-guidance. -/
+guidance. Only accessible worlds are typed: counterpossible responsiveness
+("had the goods been otherwise") is outside the frame. -/
 def ReasonsResponsiveAt (F : CausalityFrame W B T R) (M : Plan W B R E K) (w : W) (y : B) :
     Prop :=
   ∃ x u v k, F.history.ontic.frame.access w u ∧ F.history.ontic.frame.access w v ∧
@@ -254,7 +282,14 @@ def OptionsDeterminate {O : Type} (out : O → W → Prop) : Prop :=
    DNP_inv holds.
 9. **K.** Settledness is K-closed for every option structure.
 10. **β under determinate options.** If every option has exactly one outcome
-    world, rule β holds for NO_CHOICE_ABOUT_1. -/
+    world, rule β holds for NO_CHOICE_ABOUT_1.
+11. **Luck under fixed governance.** If operative governance is fixed by the
+    set-up and governance of an output is a giving of it, LUCK_1 entails LUCK_2
+    and no being has RX_2.
+
+Reuse: law 2 is the agency-frame counterpart of `GoodFavouring` law 1 and the
+#742 core; law 5 extends the #1941 flip (will-versus-chance law 5) to
+governance; law 7 applies will-versus-chance law 13. -/
 def Laws : Prop :=
   (∀ (W B T R S P : Type) (F : CausalityFrame W B T R) (A : AgencyFrame W B S P) (w : W) (y x : B),
     LeewayControlAt F A w y x → PresentLuckAt F A w y x) ∧
@@ -292,7 +327,11 @@ def Laws : Prop :=
     ((∃ M : Plan W B R E K, GovernedGivingIsRational F A M ∧ InvariantWithheldGivingGoverned F A M w) ↔
       InvariantSetupVariationIsRational F A w)) ∧
   (∀ (W O : Type) (out : O → W → Prop), SettledClosure out) ∧
-  (∀ (W O : Type) (out : O → W → Prop) (w : W), OptionsDeterminate out → TransferBeta out w)
+  (∀ (W O : Type) (out : O → W → Prop) (w : W), OptionsDeterminate out → TransferBeta out w) ∧
+  (∀ (W B T R S P E K : Type) (F : CausalityFrame W B T R) (A : AgencyFrame W B S P)
+      (M : Plan W B R E K) (w : W) (y : B),
+    GovernanceFixedBySetup A M → GovernedOutputIsGiven F M →
+    (∀ x, PresentLuckAt F A w y x → UnguidedOutcomeAt F A M w y x) ∧ ¬ GovernedTwoWayAt F A M w y)
 
 /-! ## Models -/
 
@@ -353,8 +392,10 @@ def antiTrackingPlan : Plan V3 Bg Bool Unit Bool where
 exists at both worlds. -/
 def frankfurtFrame : CausalityFrame Bool Bg Unit Bool := gFrame uni gcAlways givesCAlways
 
-/-- The Frankfurt agent: `simpleRational`, with the counterfactual intervener `d`
-as an external condition of `g`'s giving at every world. -/
+/-- The Frankfurt agent: `simpleRational`, with `d` recorded as an external
+condition of `g`'s giving at every world, standing in for the counterfactual
+intervener. It is idle: `d` exists at neither world, no intervention scenario is
+modelled, and the absence of leeway comes from the frame's fixed giving. -/
 def frankfurtAgency : TruthCore.Causality.WillVersusChance.AgencyFrame Bool Bg Unit Unit :=
   { simpleRational with ConditionOf := fun _ y z => y = .g ∧ z = .d }
 
@@ -385,11 +426,13 @@ access; `g` gives `c` at `false` only).
 
 1. *Theist.* With `simpleRational` and `twoStandards`: apprehension is fixed by the
    set-up, the set-up is invariant, RX_2, governance is rational, WILL_2, no RX_1,
-   no RX_3, CONTROL_1, CONTROL_2, LUCK_1, and not LUCK_2.
+   no RX_3, CONTROL_1, CONTROL_2, LUCK_1, and not LUCK_2. Governance is not
+   fixed by the set-up (it holds at `false` only), while governance of an
+   output is a giving of it: the model escapes law 11 exactly there.
 2. *Governed chance.* With `simpleChancy` and the same plan: apprehension is fixed
-   by the set-up, RX_2, CHANCE_3, and `GovernedGivingIsRational` fails. This is a
-   formal interpretation that assigns governance to a non-rational power. It
-   shows that nothing in the typed governance excludes this.
+   by the set-up, LUCK_1, CONTROL_1 and not LUCK_2, RX_2, CHANCE_3, and
+   `GovernedGivingIsRational` fails. Intended reading: an indeterministic
+   sensitive appetite governed by a sensory apprehension of a good.
 3. *Bare chance.* With `simpleChancy` and `noPlan`: no RX_2, CONTROL_2, LUCK_1,
    LUCK_2 and CHANCE_3.
 4. *Omission of the bridge.* With `simpleRational` and `driftingPlan`: an
@@ -404,8 +447,13 @@ def InvariantSourceModels : Prop :=
     GuidanceControlAt theistG simpleRational twoStandards false .g .c ∧
     LeewayControlAt theistG simpleRational false .g .c ∧
     PresentLuckAt theistG simpleRational false .g .c ∧
-    ¬ UnguidedOutcomeAt theistG simpleRational twoStandards false .g .c) ∧
+    ¬ UnguidedOutcomeAt theistG simpleRational twoStandards false .g .c ∧
+    ¬ GovernanceFixedBySetup simpleRational twoStandards ∧
+    GovernedOutputIsGiven theistG twoStandards) ∧
   (ApprehensionFixedBySetup simpleChancy twoStandards ∧
+    PresentLuckAt theistG simpleChancy false .g .c ∧
+    GuidanceControlAt theistG simpleChancy twoStandards false .g .c ∧
+    ¬ UnguidedOutcomeAt theistG simpleChancy twoStandards false .g .c ∧
     GovernedTwoWayAt theistG simpleChancy twoStandards false .g ∧
     PropensityChanceAt theistG simpleChancy false .g ∧
     ¬ GovernedGivingIsRational theistG simpleChancy twoStandards) ∧
@@ -438,7 +486,7 @@ def HumanContrast : Prop :=
   (ApprehensionFixedBySetup humanAgency antiTrackingPlan ∧
     ¬ ReasonsResponsiveAt threeWorldG antiTrackingPlan .a .g)
 
-/-- **Frankfurt.** (1) In the Frankfurt model, `g` has guidance control over
+/-- **Frankfurt (structural core).** (1) In the guided fixed-output model, `g` has guidance control over
 giving `c` (CONTROL_1). It has no leeway control (CONTROL_2), no present luck and
 no two-way willed giving (WILL_2), and it is a rational giver (WILL_3). (2) Reuse:
 `ThroughWill`'s fixed-output control (`model true false`, `agency (some true)`)
@@ -480,9 +528,25 @@ def OneActTermini : Prop :=
   OptionsDeterminate (fun (b u : Bool) => u = b) ∧
   ¬ NoChoiceAbout (fun (b u : Bool) => u = b) false (fun u => u = false)
 
+/-- **The governed route to DNP_inv.** Nonvacuity: the theist model satisfies
+both premises and DNP_inv. Omissions: governed chance keeps
+`InvariantWithheldGivingGoverned` and loses the rationality bridge and DNP_inv;
+bare chance keeps the bridge (vacuously: nothing is governed) and loses the
+governance premise and DNP_inv. -/
+def GovernedRouteModels : Prop :=
+  (GovernedGivingIsRational theistG simpleRational twoStandards ∧
+    InvariantWithheldGivingGoverned theistG simpleRational twoStandards false ∧
+    InvariantSetupVariationIsRational theistG simpleRational false) ∧
+  (¬ GovernedGivingIsRational theistG simpleChancy twoStandards ∧
+    InvariantWithheldGivingGoverned theistG simpleChancy twoStandards false ∧
+    ¬ InvariantSetupVariationIsRational theistG simpleChancy false) ∧
+  (GovernedGivingIsRational theistG simpleChancy noPlan ∧
+    ¬ InvariantWithheldGivingGoverned theistG simpleChancy noPlan false ∧
+    ¬ InvariantSetupVariationIsRational theistG simpleChancy false)
+
 /-- The certificate: laws and models. -/
 def Controls : Prop :=
-  Laws ∧ InvariantSourceModels ∧ HumanContrast ∧ FrankfurtCases ∧ CoinCase ∧ OneActTermini
+  Laws ∧ InvariantSourceModels ∧ HumanContrast ∧ FrankfurtCases ∧ CoinCase ∧ OneActTermini ∧ GovernedRouteModels
 
 end Model
 

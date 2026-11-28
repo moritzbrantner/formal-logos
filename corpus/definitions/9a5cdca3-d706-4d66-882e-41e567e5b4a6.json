@@ -1,0 +1,9 @@
+{
+  "id": "9a5cdca3-d706-4d66-882e-41e567e5b4a6",
+  "label": "Governed giving is rational: an owned power exercised in a governed giving is rational",
+  "term": "governed giving is rational (GovernedGivingIsRational)",
+  "definition": "GovernedGivingIsRational F A M: for every world w, beings y and x, standard k and power p, if p is an owned power of y, the giving of x by y at w is governed by k (Governing, DEF 40b44511), and y gives x at w by p (GivesBy), then p is rational.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.GovernedGivingIsRational",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. An OPEN bridge, premise of the governed route to DNP_inv. It is near-definitional under DEF b8061228 only when ApprehendsAsGood is intellectual apprehension; on a sensory reading it is substantive, and a non-rational sensitive appetite (DEF 44a0654e, DISAMB 1d765cae) governed by a sensory apprehension of a good falsifies it. On its near-definitional reading it presupposes the intellect exit (ApprehensionNeedsIntellect)."
+}

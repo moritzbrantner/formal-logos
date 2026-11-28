@@ -1,0 +1,9 @@
+{
+  "id": "78bc6d85-d2b0-4c1f-920b-008c1af6a7f0",
+  "label": "Invariant withheld giving is governed: every withheld giving at an invariant being is governed",
+  "term": "invariant withheld giving governed (InvariantWithheldGivingGoverned)",
+  "definition": "InvariantWithheldGivingGoverned F A M w: for every being y with an invariant set-up at w that exists at w, owned power p, being x and accessible world v where y exists, if y gives x at w by p and does not give x at v, then some standard k governs y's giving of x at w (Governing) and requires x's being as an output.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.InvariantWithheldGivingGoverned",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. An OPEN premise of the governed route to DNP_inv: the libertarian thesis (an undetermined choice is governed by reasons) applied to an invariant source. It is the route's discriminating premise. No warrant for it independent of DNP_inv or of intellect at the source was found; human responsiveness evidence does not transfer (controls, law 3)."
+}

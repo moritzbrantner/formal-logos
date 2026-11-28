@@ -1,0 +1,16 @@
+{
+  "id": "c83ceb77-bcfa-4fee-8ef8-c29d4515bef9",
+  "label": "Every withheld giving at a being with an invariant set-up is governed by a requiring standard",
+  "paraphrase": "OPEN (analyst formulation, unattributed): for every being y with an invariant set-up at w that exists at w, owned power p, being x and accessible world v where y exists, if y gives x being at w by p and does not give x being at v, then some apprehended standard requiring x's being governs y's giving of x at w. The libertarian thesis that an undetermined choice is governed by reasons, applied to an invariant source. It is the governed route's discriminating premise; no warrant for it independent of DNP_inv or of intellect at the source has been found, and human responsiveness evidence does not transfer to an invariant source (free-will cases controls, law 3).",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.InvariantWithheldGivingGoverned",
+  "definition_ids": [
+    "78bc6d85-d2b0-4c1f-920b-008c1af6a7f0",
+    "b4bb7bb4-4e2d-437d-825e-79a029340e77",
+    "40b44511-f3a8-4bbe-8761-ccb340858f9f",
+    "582f44c3-7778-4806-b385-e1eff852ac5e",
+    "62dfa893-b633-4513-9790-8f9a0a3087e0"
+  ],
+  "disambiguation_ids": [
+    "e5417243-d6f3-4776-9694-40d85bb34ff4"
+  ]
+}

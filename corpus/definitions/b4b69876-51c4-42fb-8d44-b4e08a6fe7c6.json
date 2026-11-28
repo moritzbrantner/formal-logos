@@ -5,5 +5,5 @@
   "definition": "SettledWhateverChosen out p: for every option o and every outcome world u of o, p holds at u.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.FreeWillCases.SettledWhateverChosen",
-  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. A box over the outcome worlds of all options; K-closed for every option structure (controls, law 9). It is the form of the necessity used by K-closure transfers such as the collapse core and set-up necessitation."
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. A box over the outcome worlds of all options; K-closed for every option structure (controls, law 9). By an unformalized analogy it has the universally quantified form of the collapse transfers, which quantify over accessible worlds rather than options."
 }

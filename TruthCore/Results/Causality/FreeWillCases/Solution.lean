@@ -26,7 +26,7 @@ open TruthCore.Modal.PrussPowerPremises.Model (Bg V3 Bg.forall_iff Bg.exists_iff
 open TruthCore.Latin.Aquinas.SummaTheologiae (WillFollowsIntellectReading)
 
 theorem laws : Laws := by
-  refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
   · -- 1. leeway is present luck
     rintro W B T R S P F A w y x ⟨p, v, _, hgb, hwv, hyv, hsame, hng⟩
     exact ⟨hgb.1, v, hwv, hyv, hsame, hng⟩
@@ -91,9 +91,20 @@ theorem laws : Laws := by
         subst he
         exact hall u hu (h hp0)⟩
     exact hnp ⟨o, ⟨u0, hu0⟩, fun u hu => (hdet o u u0 hu hu0) ▸ hnp0⟩
+  · -- 11. luck under fixed governance
+    intro W B T R S P E K F A M w y hFix hSucc
+    refine ⟨?_, ?_⟩
+    · rintro x ⟨hg, v, _, _, hsame, hng⟩
+      refine ⟨hg, ?_⟩
+      rintro ⟨p, k, _, _, hgov, hreq⟩
+      exact hng (hSucc v y x k ((hFix y w v x k hsame).1 hgov) hreq)
+    · rintro ⟨_, p, x, v, k, _, _, _, hsame, _, hng, hgov, hreq⟩
+      exact hng (hSucc v y x k ((hFix y w v x k hsame).1 hgov) hreq)
 
 macro "fw_unfold" : tactic => `(tactic|
   simp only [ApprehensionFixedBySetup, GovernedGivingIsRational, ContrastiveReasonsAt,
+    GovernanceFixedBySetup, GovernedOutputIsGiven, InvariantWithheldGivingGoverned,
+    InvariantSetupVariationIsRational,
     GovernedTwoWayAt, ReasonsResponsiveAt, GuidanceControlAt, LeewayControlAt, PresentLuckAt,
     UnguidedOutcomeAt, Governing, Meets, SetupSameIn, SetupInvariantAt, GivesBy,
     PropensityChanceAt, WilledTwoWayAt, SetupVariationAt, GivingSameIn, GivesTo,
@@ -106,7 +117,8 @@ macro "fw_unfold" : tactic => `(tactic|
 
 theorem invariantSourceModels : InvariantSourceModels := by
   unfold InvariantSourceModels
-  refine ⟨⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_, ?_⟩,
+  refine ⟨⟨?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_⟩,
+    ⟨?_, ?_, ?_, ?_, ?_⟩,
     ⟨?_, ?_, ?_, ?_⟩⟩ <;>
   fw_unfold <;> simp [Bool.forall_bool, Bool.exists_bool, Bg.forall_iff, Bg.exists_iff]
 
@@ -149,8 +161,29 @@ theorem oneActTermini : OneActTermini := by
   · exact ⟨fun b => ⟨b, rfl⟩, fun _ _ _ h h' => h.trans h'.symm⟩
   · simp [NoChoiceAbout]
 
+theorem governedRouteModels : GovernedRouteModels := by
+  unfold GovernedRouteModels
+  refine ⟨⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩⟩ <;>
+  fw_unfold <;> simp [Bool.forall_bool, Bool.exists_bool, Bg.forall_iff, Bg.exists_iff]
+
 /-- The certificate of laws and models. Premise-free. -/
 theorem freeWillCasesControls : Controls :=
-  ⟨laws, invariantSourceModels, humanContrast, frankfurtCases, coinCase, oneActTermini⟩
+  ⟨laws, invariantSourceModels, humanContrast, frankfurtCases, coinCase, oneActTermini,
+    governedRouteModels⟩
+
+/-- The governed route to DNP_inv (`55892476`). If an owned power exercised in a
+governed giving is rational, and every withheld giving at a being with an
+invariant set-up is governed by an apprehended standard requiring it, then
+DNP_inv holds. A two-step composition through the substantive middle term
+`Governing`. Its discriminating premise is the governance premise, the
+libertarian thesis applied to the source. Constructive. -/
+theorem governedRouteGivesInvariantRationality {W B T R S P E K : Type}
+    (F : TruthCore.Causality.Frame.CausalityFrame W B T R) (A : AgencyFrame W B S P)
+    (M : Plan W B R E K) (w : W)
+    (hGIR : GovernedGivingIsRational F A M) (hGov : InvariantWithheldGivingGoverned F A M w) :
+    InvariantSetupVariationIsRational F A w := by
+  intro y p x v hInv hyw hwv hyv hp hgb hng
+  obtain ⟨k, hgov, _⟩ := hGov y p x v hInv hyw hwv hyv hp hgb hng
+  exact hGIR w y x k p hp hgov hgb
 
 end TruthCore.Results.Causality.FreeWillCases

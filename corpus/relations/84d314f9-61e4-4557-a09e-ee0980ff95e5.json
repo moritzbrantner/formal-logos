@@ -1,0 +1,10 @@
+{
+  "id": "84d314f9-61e4-4557-a09e-ee0980ff95e5",
+  "label": "Free-will cases controls test the governed route to DNP_inv",
+  "subject_kind": "argument",
+  "subject_id": "ccc390c4-6087-49aa-bd12-a2a4fa80cdad",
+  "predicate": "tests",
+  "object_kind": "argument",
+  "object_id": "6d465a58-6372-4a72-ad27-d59cb1b6f10e",
+  "note": "Nonvacuity (theist model) and omission models: governed chance keeps the governance premise and fails the rationality bridge and DNP_inv; bare chance keeps the bridge and fails the governance premise and DNP_inv. Law 8 shows the premises add no formal strength over DNP_inv when the plan is uninterpreted."
+}

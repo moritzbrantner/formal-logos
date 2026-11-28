@@ -2128,174 +2128,270 @@ ultimate constitution; prior accepted continuations keep their scope.
 ## Free-will cases as tests of the will step (2026-11-28)
 
 Outcome label: **a documented stop** for the reasons-explanation approach to
-DNP_inv (`55892476`). Premise-free laws and models only. No premise changes
-status, no new root-route edge exists, and the frontier is unchanged. Lean:
-`TruthCore.Causality.FreeWillCases` (vocabulary, laws, models) and
-`TruthCore.Results.Causality.FreeWillCases` (result `7d848eb2`, theorem
-`freeWillCasesControls`). The laws use no axioms. The finite models use the
-Mathlib three through `simp`. Spec: `specs/free-will-cases.toml`. The controls
-statement `5fa1930b` `tests` DNP_inv. All formulations are analyst ones, and
-attribution is deferred. The named authors (Mele, O'Connor, Clarke, Kane,
-Fischer–Ravizza, Frankfurt, van Inwagen, McKay–Johnson) are navigation only,
-and none of their texts was materialized.
+DNP_inv (`55892476`), plus **one relocating support option**.
+
+- **Controls.** Result `7d848eb2`, theorem `freeWillCasesControls`:
+  premise-free laws and models. The laws use no axioms; the finite models use
+  the Mathlib three through `simp`. Its statement `5fa1930b` `tests` DNP_inv
+  and the governed route.
+- **Governed route.** Result `4175a2e5`, theorem
+  `governedRouteGivesInvariantRationality`, zero axioms. From "governed giving
+  is rational" (`3d09eb36`) and "every withheld giving at a being with an
+  invariant set-up is governed by a requiring standard" (`c83ceb77`) to
+  DNP_inv. It relocates DNP_inv's load onto the second premise (§2, item 3).
+  No premise is established.
+
+Lean: `TruthCore.Causality.FreeWillCases` and
+`TruthCore.Results.Causality.FreeWillCases`. Spec: `specs/free-will-cases.toml`.
+All formulations are analyst ones; attribution is deferred. The authors named
+here (Mele, O'Connor, Clarke, Kane, Fischer–Ravizza, Frankfurt, van Inwagen,
+McKay–Johnson) are navigation only. None of their texts was materialized.
 
 ### 1. Question and fixed meanings
 
-Classic cases are treated as tests of the principles people bring to the will
-step. The question is whether a reasons explanation of an undetermined choice
-adds a typed mark that CHANCE_3 lacks at a source with an invariant set-up.
-That is the libertarian answer to the rollback and luck objections. If it
-does, the mark discriminates at the will step. If it reduces to `Rational`,
+Classic cases are used here as tests of the principles people bring to the
+will step. The question: does a reasons explanation of an undetermined choice
+add a typed mark that CHANCE_3 lacks at a source with an invariant set-up?
+That is the libertarian answer to the rollback and luck objections. If such a
+mark exists, it discriminates at the will step. If it reduces to `Rational`,
 parity is confirmed.
 
 Apprehension and governance are reused from `PracticalSpecification.Plan`
-(`ApprehendsAsGood`, `SpecifiesGiving`, `Governing`, DEFs `a84afabf`,
-`40b44511`). Set-up, powers, WILL and CHANCE come from this note's batch. Four
-new disambiguations fix the reading choices:
+(`ApprehendsAsGood`, `SpecifiesGiving`, `Governing`; DEFs `a84afabf`,
+`40b44511`). `ApprehendsAsGood` does not by itself require intellect. Set-up,
+powers, WILL and CHANCE come from this note's batch. Four new disambiguations
+fix the reading choices:
 
 | Term | Senses (Lean) | Use |
 | --- | --- | --- |
-| REASONS_EXPLANATION `67c69d7c` | _1 contrastive (`ContrastiveReasonsAt`); _2 non-contrastive, governed two-way giving (`GovernedTwoWayAt`); _3 responsiveness across worlds (`ReasonsResponsiveAt`) | _2 is the agent-causal or plural-voluntariness answer to luck; _3 (and _1 on occasions whose set-ups differ) is how guidance is attributed to humans |
+| REASONS_EXPLANATION `67c69d7c` | _1 contrastive (`ContrastiveReasonsAt`); _2 non-contrastive governed two-way giving (`GovernedTwoWayAt`); _3 responsiveness across accessible worlds (`ReasonsResponsiveAt`) | _2 is the agent-causal or plural-voluntariness answer to luck. _3 (and _1 on occasions whose set-ups differ) is one way guidance is attributed to humans |
 | AGENT_CONTROL `bff2e009` | _1 guidance (actual sequence); _2 leeway (same-set-up two-way) | Frankfurt separates them |
 | LUCK `b490af99` | _1 present luck (same set-up, different outcome); _2 unguided outcome | the luck objection infers _2 from _1 |
-| NO_CHOICE_ABOUT `a3af3d85` | _1 the consequence argument's N through options; _2 settledness on every option | β versus K |
+| NO_CHOICE_ABOUT `a3af3d85` | _1 the consequence argument's N, read through options; _2 settledness on every option | β versus K |
 
-The laws use only three bridges, stated as definitions and never as premises
-of a registered argument. **Apprehension fixed by the set-up** (DEF `07088a3d`):
-apprehension is an intrinsic state. Its scope is antecedent apprehension of
-goods; it excludes knowledge of which giving occurs (the knowledge of vision,
-which on a classical reading differs between worlds only extrinsically).
-**Governed giving is rational**: near-definitional under DEF `b8061228`.
-**Apprehension needs intellect.**
+Six open bridges or commitments have DEF records:
+
+- Used inside the laws only:
+  - **apprehension fixed by the set-up** (`07088a3d`);
+  - **apprehension needs intellect** (`3c00f30f`);
+  - the luck objector's **governance fixed by the set-up** (`58181880`);
+  - **governed output is given** (`ccaf7887`).
+- Premises of the governed route:
+  - **governed giving is rational** (`9a5cdca3`);
+  - **invariant withheld giving is governed** (`78bc6d85`).
+
+Scope of the apprehension bridge: antecedent apprehension of goods. It
+excludes any apprehension that includes or follows a decree, such as the
+knowledge of vision or approbation, which on a classical reading differs
+between worlds only extrinsically. Rule β and K-closure have DEFs `3a460af0`
+and `1f27aa70`.
 
 ### 2. Findings
 
-1. **Rollback (laws 2, 3).** With apprehension fixed by the set-up, a being
-   with an invariant set-up has neither REASONS_EXPLANATION_1 nor _3, whatever
-   its power. Every _3 witness needs two accessible worlds whose set-ups
-   differ. Rollback thus removes contrastive and responsiveness explanation
-   from willed and chancy sources *alike*. This is the agency-frame counterpart
-   of `GoodFavouring` law 1 and of the #742 core on the cell carrier. Without
-   the bridge the drifting model has both at an invariant source, so the bridge
-   is needed.
-2. **Luck (law 1, theist model).** Leeway control is present luck. Here the
-   objection is right: an undetermined willed giving has LUCK_1 exactly as a
-   chancy one does. The theist model also has guidance control, so LUCK_2
-   fails. The step from LUCK_1 to LUCK_2 is not an entailment in the frame.
-   This settles the luck objection *as an inference*. It does not settle the
-   evidential question of whether a given source's giving is guided.
-3. **The governance flip (law 5) and its two exits (laws 6–8).**
+1. **Rollback (laws 2 and 3).** Assume apprehension is fixed by the set-up.
+   Then a being with an invariant set-up has neither REASONS_EXPLANATION_1 nor
+   _3, whatever its power. Every _3 witness needs two accessible worlds whose
+   set-ups differ. Counterpossible responsiveness ("had the goods been
+   otherwise") is outside the frame. Rollback therefore removes contrastive and
+   responsiveness explanation from willed and chancy sources *alike*.
+   - This is the agency-frame counterpart of `GoodFavouring` law 1 and of the
+     #742 core.
+   - Without the bridge, the drifting model has both explanations at an
+     invariant source.
+2. **Luck (laws 1 and 11; theist and governed-chance models).**
+   - *What holds.* Leeway control is present luck. An undetermined willed
+     giving has LUCK_1 exactly as a chancy one does. The theist model has
+     guidance control, so LUCK_2 fails, and the step from LUCK_1 to LUCK_2 is
+     not an entailment in the frame.
+   - *Why the model escapes.* Its operative governance (`SpecifiesGiving`)
+     differs between two worlds with the same set-up. Law 11: if governance is
+     fixed by the set-up and governance of an output is a giving of it, then
+     LUCK_1 entails LUCK_2, and no being has REASONS_EXPLANATION_2. The theist
+     model satisfies the second condition and violates exactly the first.
+   - *Result.* The luck objection is **relocated, not settled**. It turns on
+     whether an agent's operative governance can differ without any set-up
+     difference, which is the agent-causation dispute. The frame encodes the
+     agent-causal answer as a primitive possibility; it does not test that
+     answer.
+   - The governed-chance model escapes LUCK_2 in the same way. The luck finding
+     therefore does not discriminate will from chance.
+3. **The governance flip (law 5) and its exits (laws 6–8).**
    REASONS_EXPLANATION_2 does not mention `Rational`. Reclassifying every power
-   as non-rational keeps it and yields CHANCE_3 (the governed-chance model). It
-   excludes CHANCE_3 only through a bridge.
-   - Through **governed giving is rational**, it gives WILL_2. Law 8 is the
-     free-parameter probe of the resulting route to DNP_inv. For a nonempty
-     standard type, some plan satisfies "governed giving is rational" and
-     "every withheld giving at an invariant being is governed" exactly when
-     DNP_inv holds. The witness plan (every standard apprehended, governance
-     read as "every owned exercised power is rational") is *not* an intended
-     model of the recorded meaning of governance. Governance is a substantive
-     middle-term predicate, so the route is not a near-transcription. With the
-     plan free, though, its premises carry exactly DNP_inv's content. Its
-     warrant would have to come from the thesis that the source's withheld
-     givings are governed, and that thesis is the libertarian claim applied to
-     the source. The route was therefore not registered.
-   - Through **apprehension needs intellect**, with one power, will following
-     intellect and will as a rational power, it gives intellect and excludes
-     CHANCE_3. This is the chance core of law 13, reused by import: the
-     existing intellect route (arguments A and B), not a new discriminator.
-
-   **Answer to the question:** at an invariant source, a reasons explanation
-   adds no mark that excludes CHANCE_3 except by reduction to `Rational` (with
-   DNP_inv relocated) or to intellect at the source. **Parity at the will step
-   is confirmed by a third angle.**
-4. **Human versus invariant source (human model, anti-tracking control).**
-   *Specific difference:* a human has intrinsic states that vary across
-   accessible worlds, and patients. An invariant, patientless source has
-   neither (DEF `b4bb7bb4`). *Why it matters:* in the three-world model one
-   human agent has REASONS_EXPLANATION_2 on the rollback pair (`a`, `b`, same
-   set-up), and has _3 and _1 on the pair (`a`, `z`) whose set-ups differ. That
-   variation is CHANCE_2-shaped. The anti-tracking control keeps the frame,
-   set-up and giving and drops _3. Third-person evidence that a human's
-   undetermined choice is governed comes from responsiveness on *other*
-   occasions with different set-ups, from testimony, and from similarity to
-   ourselves. Law 3 excludes the first at an invariant source. Testimony would
-   be revelation (stage 3, deferred). Similarity presupposes intellect. Any
-   transfer from the human paradigm to a necessary, invariant source is
-   therefore an explicit bridge, and none is built here.
-5. **Frankfurt (sense test).** The Frankfurt model (fixed output, intervener `d`
-   as an external condition at every world) has AGENT_CONTROL_1 and WILL_3
-   without AGENT_CONTROL_2, LUCK_1 or WILL_2. Reused: `ThroughWill`'s
-   fixed-output control gives rationally without WILL_2 (the separation stated
-   in `8b3d47bc`, now an explicit clause). The bare-chance model has
-   AGENT_CONTROL_2 without _1, so the two control senses are independent.
-   Frankfurt's verdict bears on which sense *responsibility* needs. It is not
-   evidence for or against will at the source. Contingent creation (ST I q.19
-   a.3, unread here) needs WILL_2, which the Frankfurt sense cannot replace.
-6. **The consequence argument: β versus K (laws 9, 10; coin; one act).**
-   Settledness (NO_CHOICE_ABOUT_2) is K-closed for every option structure. The
-   N operator (NO_CHOICE_ABOUT_1) obeys β whenever every option has exactly one
-   outcome world, and it fails β in the McKay–Johnson coin model, whose toss
-   option has two outcomes. The collapse transfers (law 8 of the will-versus-chance batch,
-   #555 `rigid_core`) have the settledness form, so the compatibilist's denial of β
-   does not apply to divine modal collapse. The classical theist's escape is to
-   deny strict efficacy (NECESSITATE_1), that is, to allow one invariant act
-   with different effects across worlds. That is the same-set-up variation
-   profile, where this lane confirms parity between will and chance. The
-   one-act model adds a precise point. If options are individuated by the
-   intrinsic act, one act with two termini leaves the source "no choice"
-   about its effect in sense 1. If they are individuated by their termini, the
-   options are determinate. Which individuation is apt is not decided here.
+   as non-rational keeps it and yields CHANCE_3. It excludes CHANCE_3 only
+   through a bridge.
+   - **Governed giving is rational** gives WILL_2 (law 6). The bridge is
+     near-definitional under DEF `b8061228` only when apprehension is
+     intellectual. On a sensory reading it is substantive and false: a
+     non-rational sensitive appetite (DEF `44a0654e`, DISAMB `1d765cae`) can
+     be governed by a sensory apprehension of a good. That is the intended
+     reading of the governed-chance model. On its near-definitional reading,
+     this exit merges into the intellect exit.
+   - **Apprehension needs intellect**, together with one power, will following
+     intellect and will as a rational power, gives intellect and excludes
+     CHANCE_3 (law 7). This is will-versus-chance law 13, reused by import: the
+     existing intellect route of arguments A and B.
+   - **The governed route and law 8.** The route from both route premises to
+     DNP_inv is a two-step composition through the substantive middle term
+     `Governing`. It is registered as conditional support (`4175a2e5`) and not
+     marked `restates_conclusion`.
+     - Law 8: for a nonempty standard type, some plan satisfies both premises
+       exactly when DNP_inv holds. Its witness (every standard apprehended,
+       governance read as "every owned exercised power is rational") does not
+       realise the recorded meaning of governance. So law 8 shows only that the
+       pair adds no *formal* strength when the plan is uninterpreted.
+     - Under the intended meaning the pair is strictly stronger than DNP_inv: it
+       adds that the source's withheld givings are governed.
+     - The route's discriminating premise is `c83ceb77`, the libertarian thesis
+       applied to the source. No warrant for it was found that is independent
+       of DNP_inv or of intellect at the source. The theist, governed-chance and
+       bare-chance models give its nonvacuity and both omissions.
+   - **Answer to the question.** At an invariant source, a reasons explanation
+     adds no mark that excludes CHANCE_3 except through governance being
+     rational, whose near-definitional reading presupposes intellect, or
+     through intellect directly. **Parity at the will step is confirmed by a
+     third angle.**
+4. **Human versus invariant source (human model and anti-tracking control).**
+   - *The specific difference.* A human has varying intrinsic states and
+     patients. An invariant, patientless source has neither (DEF `b4bb7bb4`).
+   - *Why it matters.* In the three-world model, one human agent has
+     REASONS_EXPLANATION_2 on the rollback pair (`a`, `b`, same set-up). The
+     same agent has _3 and _1 on the pair (`a`, `z`) whose set-ups differ, a
+     CHANCE_2-shaped variation. The anti-tracking control keeps the frame,
+     set-up and giving, and drops _3.
+   - Of the kinds of third-person evidence that a human choice is governed,
+     four are considered here:
+     1. responsiveness on other occasions with different set-ups, which law 3
+        excludes at an invariant source;
+     2. testimony, which at the source would be revelation (stage 3, deferred);
+     3. similarity to ourselves, which presupposes intellect;
+     4. the good-directed order of the effect, judged against an independently
+        specified standard. This kind needs no varying set-up, so law 3 does
+        not exclude it. It belongs to the teleology family (§7 row and
+        "Would selection that tracks a good …" above) and is not tested here.
+   - For the first three kinds, transfer from the human case to a necessary,
+     invariant source is an explicit bridge, and none is built.
+5. **Frankfurt (sense test).**
+   - A guided agent with fixed output is the structural core of a Frankfurt
+     case. The intervener `d` is recorded as an external condition but is idle,
+     exists at neither world, and no intervention is modelled. This agent has
+     AGENT_CONTROL_1 and WILL_3 without AGENT_CONTROL_2, LUCK_1 or WILL_2.
+   - Reused: `ThroughWill`'s fixed-output control gives rationally without
+     WILL_2.
+   - The bare-chance model has AGENT_CONTROL_2 without _1. The two control
+     senses are therefore independent.
+   - Frankfurt's verdict bears on which sense *responsibility* needs. It is not
+     evidence about will at the source. Contingent creation by an invariant
+     source (ST I q.19 a.3, unread here) needs leeway, which on the theist
+     account is WILL_2.
+6. **The consequence argument: β versus K (laws 9 and 10; coin; one act).**
+   - Settledness (NO_CHOICE_ABOUT_2) is K-closed for every option structure.
+   - The N operator (NO_CHOICE_ABOUT_1) obeys β whenever every option has
+     exactly one outcome world. It fails β in the McKay–Johnson coin model,
+     whose toss option has two outcomes.
+   - *Unformalized analogy.* The collapse transfers (will-versus-chance law 8;
+     #555 `rigid_core`) quantify universally over accessible worlds, like
+     settledness, although over worlds rather than options. If the analogy
+     holds, the β-denial reply has no counterpart for them. The classical
+     theist's escape is then to deny strict efficacy (NECESSITATE_1), allowing
+     one invariant act to have different effects across worlds. That is the
+     same-set-up variation profile, where this lane confirms parity.
+   - *One act.* If options are individuated by the intrinsic act, one act with
+     two outcome worlds leaves the source "no choice" about its effect in sense
+     1. If they are individuated by their outcome worlds, the options are
+     determinate. Which individuation fits is not decided here.
 
 ### 3. Evidence weighting, rivals and assessment
 
-Libertarian rollback intuitions, the compatibilist replies (Frankfurt cases,
-reasons-responsiveness) and empirical or debunking data (readiness-potential
-experiments, confabulation studies) are all **unread prima facie data with
-the same status**. None is scored here. None bears on the invariant source
-except through the bridges above. No libertarian or compatibilist account is
-ranked above another, since the controls supply no discriminating criterion
-between them. The question here is only what any of them can transfer to the
-source.
+The following are all **unread prima facie data with the same status**:
 
-- **No substantive objection** was identified to the laws' inferences. The
-  models show only that the bridges are needed and that the stated
-  separations hold in their formal interpretations.
-- **Strongest standing rival at the will step:** the invariant CHANCE_3 source
-  of §6, with its price unchanged. The governed-chance model is no new rival.
-  It is a formal interpretation showing that the governance vocabulary does
-  not by itself exclude a non-rational power.
+- libertarian rollback intuitions;
+- the compatibilist replies (Frankfurt cases, reasons-responsiveness);
+- empirical or debunking data (readiness-potential experiments, confabulation
+  studies).
+
+None is scored here, and none bears on the invariant source except through the
+bridges above. The controls give no discriminating criterion between
+libertarian and compatibilist accounts, so none is ranked above another. The
+question here is only what any of them can transfer to the source.
+
+- **Reuse versus new content (angle count).** Laws 2, 5 and 7 re-apply
+  `GoodFavouring` law 1 and the #742 core, the #1941 flip and
+  will-versus-chance law 13. Materially different from angle 1 (structural
+  marks and flip) and angle 2 (good-directed selection likelihoods) are:
+  - governance (REASONS_EXPLANATION_2) as a candidate mark;
+  - the governed route and its relocation;
+  - the luck relocation (law 11);
+  - the control separations;
+  - the human contrast.
+- **Objections.** No substantive objection was identified to the inferences
+  of the laws or of the governed route. The models show only that the bridges
+  are needed and that the stated separations hold in their formal
+  interpretations.
+- **Strongest standing rival at the will step.** The invariant CHANCE_3 source
+  of §6, with its price unchanged. On the sensory reading, the governed-chance
+  model is a variant of it (an indeterministic sensitive appetite). It is not
+  a cheaper rival: it must deny that governance needs intellect.
 - **Provisional judgment.** DNP_inv still lacks warrant of its own. The
-  reasons-explanation approach (angle 3, after the structural marks and flip
-  law of #742 and #1941 and the good-directed selection probe above) relocates
-  it into governance of the source's withheld givings or reduces it to
-  intellect at the source. Under the owner's three-angles rule, vertical work
-  on DNP_inv stops here, and the premise stays open with its rival and price
-  recorded.
-- **Bearing on the case.** STMT-GOD-HAS-WILL (`66aecdd7`) stays closed through
-  the intellect route `571e36f0`, which remains its main support. This lane
-  strengthens the reason to rely on it: every discriminating path from the
-  will step to the source runs through intellect. The Θ.5 route (C, D) remains a
-  valid but non-discriminating support option. For divine freedom, the β/K
-  finding places the escape from collapse on the same node.
-- **Horizontal next tests.** (1) The intellect premise at the common root
-  (`0c27f65a`) and the NAR crux of
-  [holder identification](holder-root-identification.md). (2) An independent
-  family warranting will directly, such as the Fifth Way or governor routes
-  (will-versus-chance law 6: any warrant for will independent of
-  DNP_inv discriminates). (3) Option individuation for a simple act (the one-act
-  model), if the collapse cluster (#1737, #1241) resumes. **Reopen** the
-  vertical question on a reason, specific to invariant sources, why governance
-  must accompany a withheld giving, or on a defended bridge from human
-  responsiveness evidence to invariant sources.
+  reasons-explanation approach either relocates it into governance of the
+  source's withheld givings (the governed route, a support option with an
+  unwarranted discriminating premise) or reduces it to intellect at the source.
+  This is the third angle, after the structural marks and flip law of #742 and
+  #1941 and the good-directed selection probe above. Under the owner's
+  three-angles rule, vertical work on DNP_inv stops here. The premise stays
+  open with its rival and price recorded. With the governed route, the
+  frontier now records it as proved from open premises, not established (§4
+  below).
+- **Bearing on the case.** STMT-GOD-HAS-WILL (`66aecdd7`) is unchanged: it is
+  closed as proved from open premises, not established. Result `dd55f57a` of
+  `571e36f0` is a declared transcription and only connected. The closure comes
+  from non-transcription arguments (among them `64ba9d55`, `8db47127`,
+  `f512c46b` and `13338e9c`; `8db47127` is the Θ.5 route D, with DNP_inv
+  open). Its main warrant-bearing support is the intellect premises `29818edd`
+  (GOD_4 has intellect) and `090be689` (will follows intellect), which
+  `571e36f0` transcribes.
+  - Every discriminating path *found in the three angles* runs through
+    intellect at the source. Other families, such as a teleological warrant
+    for will, are untested and stay open (will-versus-chance law 6: any
+    warrant for will independent of DNP_inv discriminates).
+  - The Θ.5 route (C, D) and the new governed route remain valid support
+    options that do not discriminate. For divine freedom, the β/K analogy puts
+    the escape from collapse on the same node.
+- **Horizontal next tests.**
+  1. The intellect premise at the common root (`0c27f65a`) and the NAR crux of
+     the [holder identification](holder-root-identification.md).
+  2. An independent family warranting will directly: the Fifth Way or governor
+     routes, or the effect's good-directed order.
+  3. Option individuation for a simple act (the one-act model), if the
+     collapse cluster (#1737, #1241) resumes.
+- **Reopen conditions.** Reopen the vertical question on either of:
+  - a reason specific to invariant sources why governance must accompany a
+    withheld giving (warrant for `c83ceb77`);
+  - a defended bridge from human responsiveness evidence to invariant sources.
 
-**Claim versus type.** The controls statement's prose lists each law with its
-bridges as hypotheses: law 2 is `ApprehensionFixedBySetup A M →
-SetupInvariantAt F A w y → ¬ ContrastiveReasonsAt F M w y`, and law 8 is
-`Nonempty K → ((∃ M, GovernedGivingIsRational F A M ∧
-InvariantWithheldGivingGoverned F A M w) ↔ InvariantSetupVariationIsRational
-F A w)`. Every model clause concerns a named model at a named world. No
-premise is attributed, and no claim record is added.
+### 4. Frontier effect
+
+`truth frontier-diff` reports one change: DNP_inv (`55892476`) moves from bare
+to proved, closed from the governed route's two new bare premises
+(`3d09eb36`, `c83ceb77`). It is not established. This is conditional support
+with a relocated load, not new warrant. Nothing downstream changes status:
+`a9776d21` and `66aecdd7` were already closed.
+
+**Claim versus type.**
+
+- Law 2: `ApprehensionFixedBySetup A M → SetupInvariantAt F A w y →
+  ¬ ContrastiveReasonsAt F M w y`.
+- Law 8: `Nonempty K → ((∃ M, GovernedGivingIsRational F A M ∧
+  InvariantWithheldGivingGoverned F A M w) ↔ InvariantSetupVariationIsRational
+  F A w)`.
+- Law 11: `GovernanceFixedBySetup A M → GovernedOutputIsGiven F M →
+  (∀ x, PresentLuckAt F A w y x → UnguidedOutcomeAt F A M w y x) ∧
+  ¬ GovernedTwoWayAt F A M w y`.
+- The governed route: `GovernedGivingIsRational F A M →
+  InvariantWithheldGivingGoverned F A M w → InvariantSetupVariationIsRational
+  F A w` for every frame, overlay, plan and world. Its premises bind
+  `3d09eb36` and `c83ceb77`, and its conclusion binds `55892476`.
+- Every model clause concerns a named model at a named world.
+- No premise is attributed, and no claim record is added.
 
 ## Research attempts citing this note
 

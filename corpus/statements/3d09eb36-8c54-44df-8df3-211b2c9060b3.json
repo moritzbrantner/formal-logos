@@ -1,0 +1,15 @@
+{
+  "id": "3d09eb36-8c54-44df-8df3-211b2c9060b3",
+  "label": "An owned power exercised in a governed giving is rational",
+  "paraphrase": "OPEN bridge (analyst formulation, unattributed): for every world w, beings y and x, standard k and power p, if p is an owned power of y, the giving of x by y at w is governed by k (an apprehended standard actually specifies and is met by that giving), and y gives x at w by p, then p is rational. Near-definitional under the rational-power definition only when the apprehension is intellectual; on a sensory reading it is substantive, and a non-rational sensitive appetite governed by a sensory apprehension of a good falsifies it (the governed-chance model's intended reading). On its near-definitional reading it presupposes intellect at the governed giver.",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.GovernedGivingIsRational",
+  "definition_ids": [
+    "9a5cdca3-d706-4d66-882e-41e567e5b4a6",
+    "b8061228-9131-40f2-83bd-cb7d719bd0a0",
+    "40b44511-f3a8-4bbe-8761-ccb340858f9f",
+    "582f44c3-7778-4806-b385-e1eff852ac5e"
+  ],
+  "disambiguation_ids": [
+    "e5417243-d6f3-4776-9694-40d85bb34ff4"
+  ]
+}

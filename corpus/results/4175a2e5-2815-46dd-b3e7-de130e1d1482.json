@@ -1,0 +1,11 @@
+{
+  "id": "4175a2e5-2815-46dd-b3e7-de130e1d1482",
+  "label": "DNP_inv from governed withheld giving and governed giving's rationality",
+  "argument_id": "6d465a58-6372-4a72-ad27-d59cb1b6f10e",
+  "challenge_module": "TruthCore.Results.Causality.FreeWillCases.Challenge",
+  "solution_module": "TruthCore.Results.Causality.FreeWillCases.Solution",
+  "theorem": "TruthCore.Results.Causality.FreeWillCases.governedRouteGivesInvariantRationality",
+  "comparator_config": "results/4175a2e5-2815-46dd-b3e7-de130e1d1482/comparator.json",
+  "status": "solution-present",
+  "description": "A conditional support option for DNP_inv that relocates its load onto the governance premise, the libertarian thesis applied to an invariant source. That premise is the reopening condition of the free-will cases stop: no warrant for it independent of DNP_inv or of intellect at the source was found. On its near-definitional reading the bridge presupposes intellectual apprehension, so this route shares the intellect dependence of arguments A and B. Establishes no premise. Nonvacuity and omission models: free-will cases controls (governed route models)."
+}

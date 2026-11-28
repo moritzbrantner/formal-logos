@@ -6,7 +6,7 @@
   "c7b53552-bf67-443c-833e-da66d51dd4a4",
   "b4b69876-51c4-42fb-8d44-b4e08a6fe7c6"
  ],
- "resolution": "NO_CHOICE_ABOUT_1 (NoChoiceAbout) is the consequence argument's operator N read through options: p holds and no option ensures not-p. NO_CHOICE_ABOUT_2 (SettledWhateverChosen) is settledness: p holds at every outcome of every option. Sense 2 is K-closed everywhere (law 9). Sense 1 obeys rule beta when every option has exactly one outcome world (law 10) and fails it in the McKay-Johnson coin model. The modal-collapse transfers of the will-versus-chance batch (law 8 and law 14) and #555's rigid core have the universally quantified form of sense 2, so the compatibilist reply that denies beta for sense 1 does not apply to them. No argument passes from one sense to the other.",
+ "resolution": "NO_CHOICE_ABOUT_1 (NoChoiceAbout) is the consequence argument's operator N read through options: p holds and no option ensures not-p. NO_CHOICE_ABOUT_2 (SettledWhateverChosen) is settledness: p holds at every outcome of every option. Sense 2 is K-closed everywhere (law 9). Sense 1 obeys rule beta when every option has exactly one outcome world (law 10) and fails it in the McKay-Johnson coin model. By an unformalized structural analogy, the collapse transfers (will-versus-chance law 8 and #555's rigid core) quantify universally over accessible worlds, like sense 2, so the beta-denial reply for sense 1 has no counterpart for them; they quantify over same-set-up accessible worlds, not options, and no instance of out is built. No argument passes from one sense to the other.",
  "term_label": "NO_CHOICE_ABOUT",
  "senses": [
   {
