@@ -814,7 +814,7 @@
          "lean_declaration": null,
          "paraphrase": "W",
          "statement_id": "1ba09900-582f-5b83-9513-6107ce4ddae2",
-         "status": "source-only"
+         "status": "proved"
         },
         {
          "definition_ids": [],
@@ -2028,7 +2028,7 @@
      "statement_statuses": {
       "08aef4c0-5424-51ea-87a4-017b6427b687": "alternative",
       "1379f608-f427-589d-887d-381fbef3d5ba": "open",
-      "1ba09900-582f-5b83-9513-6107ce4ddae2": "source-only",
+      "1ba09900-582f-5b83-9513-6107ce4ddae2": "proved",
       "281c8376-8296-5be5-a0b2-508e4216295e": "proved",
       "299eb196-fda9-5ba6-b0a6-39963a8c4dc2": "proved",
       "3441518a-09ec-5bbb-8b2e-1df151303811": "alternative",
@@ -3036,7 +3036,7 @@
          "lean_declaration": null,
          "paraphrase": "W",
          "statement_id": "1ba09900-582f-5b83-9513-6107ce4ddae2",
-         "status": "source-only"
+         "status": "proved"
         },
         {
          "definition_ids": [],
@@ -4250,7 +4250,7 @@
      "statement_statuses": {
       "08aef4c0-5424-51ea-87a4-017b6427b687": "alternative",
       "1379f608-f427-589d-887d-381fbef3d5ba": "open",
-      "1ba09900-582f-5b83-9513-6107ce4ddae2": "source-only",
+      "1ba09900-582f-5b83-9513-6107ce4ddae2": "proved",
       "281c8376-8296-5be5-a0b2-508e4216295e": "proved",
       "299eb196-fda9-5ba6-b0a6-39963a8c4dc2": "proved",
       "3441518a-09ec-5bbb-8b2e-1df151303811": "alternative",
@@ -5341,7 +5341,7 @@
          "lean_declaration": null,
          "paraphrase": "W",
          "statement_id": "1ba09900-582f-5b83-9513-6107ce4ddae2",
-         "status": "source-only"
+         "status": "proved"
         },
         {
          "definition_ids": [],
@@ -6555,7 +6555,7 @@
      "statement_statuses": {
       "08aef4c0-5424-51ea-87a4-017b6427b687": "alternative",
       "1379f608-f427-589d-887d-381fbef3d5ba": "open",
-      "1ba09900-582f-5b83-9513-6107ce4ddae2": "source-only",
+      "1ba09900-582f-5b83-9513-6107ce4ddae2": "proved",
       "281c8376-8296-5be5-a0b2-508e4216295e": "proved",
       "299eb196-fda9-5ba6-b0a6-39963a8c4dc2": "proved",
       "3441518a-09ec-5bbb-8b2e-1df151303811": "alternative",
@@ -7563,7 +7563,7 @@
          "lean_declaration": null,
          "paraphrase": "W",
          "statement_id": "1ba09900-582f-5b83-9513-6107ce4ddae2",
-         "status": "source-only"
+         "status": "proved"
         },
         {
          "definition_ids": [],
@@ -8777,7 +8777,7 @@
      "statement_statuses": {
       "08aef4c0-5424-51ea-87a4-017b6427b687": "alternative",
       "1379f608-f427-589d-887d-381fbef3d5ba": "open",
-      "1ba09900-582f-5b83-9513-6107ce4ddae2": "source-only",
+      "1ba09900-582f-5b83-9513-6107ce4ddae2": "proved",
       "281c8376-8296-5be5-a0b2-508e4216295e": "proved",
       "299eb196-fda9-5ba6-b0a6-39963a8c4dc2": "proved",
       "3441518a-09ec-5bbb-8b2e-1df151303811": "alternative",

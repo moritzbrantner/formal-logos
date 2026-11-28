@@ -1848,8 +1848,13 @@ impl<'a> Frontier<'a> {
         defended: &HashSet<&str>,
         open_premises: &HashSet<&str>,
     ) -> Vec<(&'static str, Value)> {
+        // Every verified result, strength registrations included (#1822): a
+        // registration is an ordinary verified derivation of its weak version
+        // (owner decision 2026-11-12), so a weak version it concludes is
+        // `proved` (or `transcription`), never `source-only`. Display only:
+        // closure takes registrations through `registration_steps`.
         let mut verifying: HashMap<&str, Vec<&str>> = HashMap::new();
-        for result in &self.results {
+        for result in &self.records.results {
             if let Some(argument) = self.argument_by_id.get(text(result, "argument_id")) {
                 verifying
                     .entry(text(argument, "conclusion_statement_id"))
@@ -3888,6 +3893,41 @@ mod tests {
         let records = plain.records();
         let plain = Frontier::new("ROOT", &records, &[]).report(false);
         assert_eq!(plain["closed_statements"], report["closed_statements"]);
+    }
+
+    #[test]
+    fn weak_version_closed_by_a_registration_is_not_source_only() {
+        // #1822: W is bare (no claim, no other argument) and closed only by
+        // the registration from S. Its display status counts the registration
+        // as a verifying result, exactly as the same argument would count
+        // without the `strengthens` relation; closure is unchanged.
+        let fixture = strength_fixture(false);
+        let records = fixture.records();
+        let report = Frontier::new("ROOT", &records, &[]).report(false);
+        assert_eq!(report["closed_statements"]["W"], "proved");
+        assert_eq!(report["statement_statuses"]["W"], "proved");
+        assert_eq!(report["statement_statuses"]["S"], "open");
+        let mut plain = strength_fixture(false);
+        plain.relations.clear();
+        let records = plain.records();
+        let plain = Frontier::new("ROOT", &records, &[]).report(false);
+        assert_eq!(plain["statement_statuses"], report["statement_statuses"]);
+        assert_eq!(plain["closed_statements"], report["closed_statements"]);
+        assert_eq!(
+            plain["established_statements"],
+            report["established_statements"]
+        );
+
+        // A registration whose result is a declared transcription shows as one.
+        let mut transcribed = strength_fixture(false);
+        for result in &mut transcribed.results {
+            if result.get("id") == Some(&json!("RES-REG")) {
+                result.insert("transcription".into(), json!("single_application"));
+            }
+        }
+        let records = transcribed.records();
+        let report = Frontier::new("ROOT", &records, &[]).report(false);
+        assert_eq!(report["statement_statuses"]["W"], "transcription");
     }
 
     fn registration_cycle_fixture(
