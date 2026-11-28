@@ -1,0 +1,9 @@
+{
+  "id": "407fa557-69d8-4b03-a677-3a03f51ae0d2",
+  "label": "Intrinsic causal-power profile of a bearer's symbol processing",
+  "term": "intrinsic causal-power profile (power)",
+  "definition": "power x: the kind of process, by its intrinsic causal powers, that x engages in processing the symbols (for a brain, the kind of neural process). Primitive. Bearers with the same profile are intrinsic causal duplicates in this respect; swampman shares a speaker's profile. Not fixed by the program: the man and the speaker run the same program with different processes.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.Frame.power",
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+}

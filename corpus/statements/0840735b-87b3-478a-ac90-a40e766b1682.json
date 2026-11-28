@@ -1,0 +1,13 @@
+{
+  "id": "0840735b-87b3-478a-ac90-a40e766b1682",
+  "label": "Room verdict: the man following the rulebook lacks UNDERSTANDING_1 of Chinese",
+  "paraphrase": "Analyst formulation, attribution deferred. The room verdict, a first-person prima facie datum: the man who follows the rulebook does not understand (UNDERSTANDING_1) the Chinese symbols. It concerns the man himself, not every system his activity realizes. Unread prima facie datum, on the same footing as the systems reply and as any debunking evidence.",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.RoomVerdict",
+  "definition_ids": [
+    "60cf069c-9263-431d-a343-f299b4146499",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16"
+  ],
+  "disambiguation_ids": [
+    "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"
+  ]
+}

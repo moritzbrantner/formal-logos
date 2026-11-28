@@ -1,0 +1,12 @@
+{
+  "id": "26ba0e17-e313-4ff7-9a28-5576a923c977",
+  "label": "HAS_INTELLECT_1 not closed upward along grades, from the computational exclusion",
+  "argument_id": "201ff0b4-5cdf-427c-9b31-825371460609",
+  "challenge_module": "TruthCore.Results.Alternatives.ChineseRoom.Challenge",
+  "solution_module": "TruthCore.Results.Alternatives.ChineseRoom.Solution",
+  "theorem": "TruthCore.Results.Alternatives.ChineseRoom.gradeClosureFailsComputational",
+  "comparator_config": "results/26ba0e17-e313-4ff7-9a28-5576a923c977/comparator.json",
+  "status": "solution-present",
+  "description": "Near-transcription (instantiation of gradeClosureFails_of_exclusion): controls conjunct 8 certifies that, with the frame's profiles free, the computational exclusion is satisfiable exactly when some altogether immaterial bearer lacks intellect, the negation of STMT-IMMATERIAL-IS-INTELLECTUAL; the witnesses are intended models of the profiles' recorded meanings (the altogether immaterial bearer as the only static one among changing bearers; understanding-causing powers exactly where intellect is; a selection history for every bearer except the altogether immaterial one). So the derivation relocates the dispute into the exclusion's necessity conjunct and adds no warrant; the two case premises are reused unchanged.",
+  "transcription": "instantiation"
+}

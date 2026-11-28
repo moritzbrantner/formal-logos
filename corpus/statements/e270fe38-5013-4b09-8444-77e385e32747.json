@@ -1,0 +1,14 @@
+{
+  "id": "e270fe38-5013-4b09-8444-77e385e32747",
+  "label": "Etiological exclusion: HAS_INTELLECT_1 needs a selected function; an ALTOGETHER_IMMATERIAL_2 lacks",
+  "paraphrase": "Analyst formulation, attribution deferred. What teleosemantic physicalism needs to deny intellect to the altogether immaterial: whatever has intellect (HAS_INTELLECT_1) has states with an etiological consumer function, and some altogether immaterial bearer (ALTOGETHER_IMMATERIAL_2) has none (no history of selection or learning). The positive mechanism does not supply either conjunct.",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.EtiologicalExclusion",
+  "definition_ids": [
+    "3ea9661a-f8fe-4957-8352-7a0f0ac56b54",
+    "0fe0f3cb-3f07-4e3b-bd7f-00e251219f92",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4",
+    "dace8e73-8b5b-5378-8e62-17d534413168",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe"
+  ]
+}

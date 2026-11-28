@@ -1,0 +1,9 @@
+{
+  "id": "6b3adfbb-32b2-4dea-bb2a-88b4740647c8",
+  "label": "Static program: every transition returns to the state it started from",
+  "term": "static program",
+  "definition": "Static P: for every state s and symbol a, the transition from s on a is s. A bearer in which no change of state occurs realizes at most such a program on any symbol interface. Example: a one-state program. Counterexample: the rulebook program, which flips its state on the symbol true.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.Static",
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+}

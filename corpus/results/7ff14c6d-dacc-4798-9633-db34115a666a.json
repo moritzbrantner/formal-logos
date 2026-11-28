@@ -1,0 +1,12 @@
+{
+  "id": "7ff14c6d-dacc-4798-9633-db34115a666a",
+  "label": "HAS_INTELLECT_1 not closed upward along grades, from the causal-power exclusion",
+  "argument_id": "129e14f9-fe6d-42ad-9b73-88dd391746a9",
+  "challenge_module": "TruthCore.Results.Alternatives.ChineseRoom.Challenge",
+  "solution_module": "TruthCore.Results.Alternatives.ChineseRoom.Solution",
+  "theorem": "TruthCore.Results.Alternatives.ChineseRoom.gradeClosureFailsCausalPower",
+  "comparator_config": "results/7ff14c6d-dacc-4798-9633-db34115a666a/comparator.json",
+  "status": "solution-present",
+  "description": "Near-transcription (instantiation of gradeClosureFails_of_exclusion): controls conjunct 8 certifies that, with the frame's profiles free, the causal-power exclusion is satisfiable exactly when some altogether immaterial bearer lacks intellect, the negation of STMT-IMMATERIAL-IS-INTELLECTUAL; the witnesses are intended models of the profiles' recorded meanings (the altogether immaterial bearer as the only static one among changing bearers; understanding-causing powers exactly where intellect is; a selection history for every bearer except the altogether immaterial one). So the derivation relocates the dispute into the exclusion's necessity conjunct and adds no warrant; the two case premises are reused unchanged.",
+  "transcription": "instantiation"
+}

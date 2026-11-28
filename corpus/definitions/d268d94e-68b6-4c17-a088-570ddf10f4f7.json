@@ -1,0 +1,9 @@
+{
+  "id": "d268d94e-68b6-4c17-a088-570ddf10f4f7",
+  "label": "Teleosemantic physicalism, positive mechanism: etiological consumer function fixes understanding",
+  "term": "teleosemantic consumer-function physicalism (ConsumerFunctionFixesUnderstanding)",
+  "definition": "ConsumerFunctionFixesUnderstanding F: any two bearers with the same etiological consumer-function profile understand the same contents. Intrinsic duplicates with different histories may differ (swampman). Papineau and Millikan are navigation leads; docs/notes/intentionality-943.md records Papineau's consumer semantics as a retained rival. Whether consumer content amounts to understanding is the open content-to-understanding bridge recorded there.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.ConsumerFunctionFixesUnderstanding",
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+}

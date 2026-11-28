@@ -1,0 +1,14 @@
+{
+  "id": "9acc3bb4-f2aa-4740-b6cf-c6e11674e48d",
+  "label": "The computational-functionalist rival fails, from the room with bearer identification (inference)",
+  "input_statement_ids": [
+    "59ca024b-b63b-4b6f-9dd6-b0cd7d9f1822",
+    "0840735b-87b3-478a-ac90-a40e766b1682",
+    "9256df12-64b0-4e14-b89c-f85ee149091a"
+  ],
+  "output_statement_id": "2ddc6fe7-49be-4e3e-92ea-c1c81d1ce239",
+  "rule": "Universal instantiation of program functionalism at the man and the speaker, and modus tollens",
+  "meaning": "If the man as a whole bearer has the speaker's program, program functionalism gives him the speaker's understanding, against the room verdict; so the full computational-functionalist rival fails. Only its first conjunct (program functionalism) is used; its exclusion conjunct is untouched.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

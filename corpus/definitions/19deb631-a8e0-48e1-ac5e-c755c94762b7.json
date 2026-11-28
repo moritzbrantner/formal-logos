@@ -1,0 +1,9 @@
+{
+  "id": "19deb631-a8e0-48e1-ac5e-c755c94762b7",
+  "label": "SAME_FORMAL_STRUCTURE_2: same behaviour, the programs accept the same transcripts",
+  "term": "same formal structure (same behaviour)",
+  "definition": "SameBehaviour P Q: P and Q accept exactly the same transcripts, whatever their internal states (the Turing-test sense). Strictly weaker than SAME_FORMAL_STRUCTURE_1: oneState and twoState have the same behaviour and no isomorphism.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.SameBehaviour",
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+}

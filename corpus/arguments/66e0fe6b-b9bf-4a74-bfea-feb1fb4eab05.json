@@ -1,0 +1,23 @@
+{
+  "id": "66e0fe6b-b9bf-4a74-bfea-feb1fb4eab05",
+  "label": "HAS_INTELLECT_1 not closed upward along grades, from the etiological exclusion",
+  "premise_statement_ids": [
+    "e270fe38-5013-4b09-8444-77e385e32747",
+    "5854ef2b-41dd-5617-99d2-f53a850c35fd",
+    "44000fce-47be-5597-b176-61e2f270199c"
+  ],
+  "conclusion_statement_id": "bf35851e-f413-4a61-b2f4-dce6da0a8a72",
+  "inference_ids": [
+    "c5333f96-7189-4eae-8a5e-423ba98c757a"
+  ],
+  "meaning": "The etiological exclusion, with the case's own premises that something has intellect and that the altogether immaterial is at the top grade, denies grade closure: the altogether immaterial bearer that lacks the exclusion's necessary condition is at least as immaterial as an intellectual exemplar and lacks intellect.",
+  "definition_ids": [
+    "0fe0f3cb-3f07-4e3b-bd7f-00e251219f92",
+    "3ea9661a-f8fe-4957-8352-7a0f0ac56b54",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16",
+    "dace8e73-8b5b-5378-8e62-17d534413168",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe",
+    "f68341ad-1d8f-51e7-83ce-1ae169bd9bb2",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4"
+  ]
+}

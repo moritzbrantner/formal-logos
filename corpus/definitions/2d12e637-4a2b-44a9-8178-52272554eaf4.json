@@ -1,0 +1,9 @@
+{
+  "id": "2d12e637-4a2b-44a9-8178-52272554eaf4",
+  "label": "SAME_FORMAL_STRUCTURE_1: same program, the transition structures are isomorphic",
+  "term": "same formal structure (same program)",
+  "definition": "SameProgram P Q: some equivalence of states carries P's start, transitions and accepting states onto Q's (DFA.reindex g P.dfa = Q.dfa). Example: the man with the memorized rulebook and the speaker's Chinese processing, as the room stipulates. Counterexample: two programs that accept the same transcripts with different numbers of states (behaviour_not_program). Implies SAME_FORMAL_STRUCTURE_2 (sameProgram_sameBehaviour).",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.SameProgram",
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+}

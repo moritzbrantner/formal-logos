@@ -1,0 +1,9 @@
+{
+  "id": "0fe0f3cb-3f07-4e3b-bd7f-00e251219f92",
+  "label": "Etiological consumer-function profile of a bearer's symbol-processing states",
+  "term": "etiological consumer-function profile (func)",
+  "definition": "func x: the functions x's symbol-processing states have from a history of selection or learning, in particular which consumer responses they are for. Primitive, as the Consumer interface of Intentionality943 leaves selection primitive. Not fixed by intrinsic powers: swampman, an intrinsic duplicate with no history, differs from the speaker here.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.Frame.func",
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "9256df12-64b0-4e14-b89c-f85ee149091a",
+  "label": "Bearer identification: the man as a whole has the speaker's SAME_FORMAL_STRUCTURE_1",
+  "paraphrase": "Analyst formulation, attribution deferred. The man himself, as a whole bearer, realizes the same program (SAME_FORMAL_STRUCTURE_1) as the speaker. The systems reply denies it: the man's whole program also contains his English competence.",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.BearerIdentification",
+  "definition_ids": [
+    "2d12e637-4a2b-44a9-8178-52272554eaf4",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16",
+    "ec66dff1-81d6-4fbd-beaa-de1845a871ec"
+  ],
+  "disambiguation_ids": [
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5"
+  ]
+}

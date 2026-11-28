@@ -1,0 +1,27 @@
+{
+  "id": "69a3903a-75c3-4710-9af4-b62c32278dc9",
+  "label": "Chinese-room joint models, omission controls and re-presentation probes",
+  "paraphrase": "Analyst formulation, attribution deferred. Finite interpretations and probes, none a metaphysical possibility claim: (1) same behaviour without the same program (SAME_FORMAL_STRUCTURE_2 without _1); (2) the systems reply: program functionalism, the speaker's understanding, the verdict and internalization with inheritance and bearer identification failing, a realized system understanding while the man does not, and the man behaving exactly as the speaker (UNDERSTANDING_2 without UNDERSTANDING_1); (3) program functionalism, the case facts and inheritance without internalization, with a realized system; (4) the room with bearer identification together with biological naturalism and teleosemantic physicalism, each biting on two distinct understanders, program functionalism failing; (5) swampman: biological naturalism without teleosemantic physicalism and conversely; (6) the room, both mechanisms, all three exclusions, something with intellect and the altogether immaterial at the top grade, with program functionalism and grade closure failing; (7) the room, both mechanisms, something with intellect, the top grade, grade closure and the source reading, with an altogether immaterial bearer; (8) re-presentation probe: with the frame's profiles free, each exclusion is satisfiable exactly when some altogether immaterial bearer lacks intellect.",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.ChineseRoomControls",
+  "definition_ids": [
+    "ec66dff1-81d6-4fbd-beaa-de1845a871ec",
+    "2d12e637-4a2b-44a9-8178-52272554eaf4",
+    "19deb631-a8e0-48e1-ac5e-c755c94762b7",
+    "6b3adfbb-32b2-4dea-bb2a-88b4740647c8",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16",
+    "782834c1-4ddf-4fec-bef2-9380af4c914f",
+    "9938f07f-b490-43de-9b75-e45bc9d147d4",
+    "d268d94e-68b6-4c17-a088-570ddf10f4f7",
+    "890e241e-09a2-4d12-bd1d-eeb8f19dfa37",
+    "3ea9661a-f8fe-4957-8352-7a0f0ac56b54",
+    "60cf069c-9263-431d-a343-f299b4146499",
+    "3a89b880-7db3-42c5-83ed-96715115f23e",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4",
+    "dace8e73-8b5b-5378-8e62-17d534413168",
+    "f68341ad-1d8f-51e7-83ce-1ae169bd9bb2"
+  ],
+  "disambiguation_ids": [
+    "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0",
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5"
+  ]
+}

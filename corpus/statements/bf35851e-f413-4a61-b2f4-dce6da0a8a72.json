@@ -1,0 +1,10 @@
+{
+  "id": "bf35851e-f413-4a61-b2f4-dce6da0a8a72",
+  "label": "HAS_INTELLECT_1 is not closed upward along grades of immateriality",
+  "paraphrase": "Analyst formulation, attribution deferred. The exact negation of the grade-closure premise; classically, some bearer is at least as immaterial as something with intellect (HAS_INTELLECT_1) and lacks intellect.",
+  "lean_declaration": "TruthCore.Alternatives.ChineseRoom.GradeClosureFails",
+  "definition_ids": [
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4",
+    "f68341ad-1d8f-51e7-83ce-1ae169bd9bb2"
+  ]
+}

@@ -5,6 +5,7 @@ public import TruthCore.Alternatives.ActPotencyRegress
 public import TruthCore.Alternatives.ActualHistoryIdentification
 public import TruthCore.Alternatives.ActualPracticeRecognition
 public import TruthCore.Alternatives.ActualityWithoutBeing
+public import TruthCore.Alternatives.ChineseRoom
 public import TruthCore.Alternatives.ConciliarGrammarDefinitions
 public import TruthCore.Alternatives.Fideism
 public import TruthCore.Alternatives.FideismGrammarCases

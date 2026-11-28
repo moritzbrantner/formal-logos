@@ -1,0 +1,11 @@
+{
+  "id": "b8b02b40-11d9-45e5-a533-e9b31d428dd5",
+  "label": "Chinese-room joint models, omission controls and re-presentation probes",
+  "argument_id": "f889ec9b-fd58-4aea-86ec-4466c3339dba",
+  "challenge_module": "TruthCore.Results.Alternatives.ChineseRoom.Challenge",
+  "solution_module": "TruthCore.Results.Alternatives.ChineseRoom.Solution",
+  "theorem": "TruthCore.Results.Alternatives.ChineseRoom.chineseRoomControls",
+  "comparator_config": "results/b8b02b40-11d9-45e5-a533-e9b31d428dd5/comparator.json",
+  "status": "solution-present",
+  "description": "Nonvacuity, omission and separation controls, and the re-presentation probe of the three exclusions; see the statement. None asserts a verdict, that anything understands, or that any interpretation is metaphysically possible. The senses SAME_FORMAL_STRUCTURE_1 and _2 and UNDERSTANDING_1 appear side by side, not mixed."
+}
