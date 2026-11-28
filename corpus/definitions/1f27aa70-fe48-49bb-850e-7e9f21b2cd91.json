@@ -1,0 +1,9 @@
+{
+  "id": "1f27aa70-fe48-49bb-850e-7e9f21b2cd91",
+  "label": "K-closure of settledness: settled p and settled p-then-q give settled q",
+  "term": "K-closure of settledness (SettledClosure)",
+  "definition": "SettledClosure out: for all propositions p and q, if SettledWhateverChosen out p and SettledWhateverChosen out (p implies q), then SettledWhateverChosen out q.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.SettledClosure",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. Holds for every option structure (controls, law 9)."
+}

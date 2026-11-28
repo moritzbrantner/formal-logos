@@ -140,6 +140,7 @@ public import TruthCore.Causality.FixedContentDoxasticVeracity
 public import TruthCore.Causality.FixedDurationGrimReaper
 public import TruthCore.Causality.Frame
 public import TruthCore.Causality.FrameAdapters
+public import TruthCore.Causality.FreeWillCases
 public import TruthCore.Causality.FullFirstCause
 public import TruthCore.Causality.FullnessCandidates
 public import TruthCore.Causality.GiverIndexedApplication
@@ -168,6 +169,8 @@ public import TruthCore.Causality.HolderRootIdentification
 public import TruthCore.Causality.HoldingFirstMover
 public import TruthCore.Causality.HoldingMotion
 public import TruthCore.Causality.IlluminationReceipt
+public import TruthCore.Causality.ImitabilityGrounding
+public import TruthCore.Causality.ImitabilityPlurality
 public import TruthCore.Causality.ImpersonalFoundationJoint
 public import TruthCore.Causality.IndexedSignalProvenance
 public import TruthCore.Causality.IndexedSignalReaper
@@ -175,6 +178,7 @@ public import TruthCore.Causality.InertEmptiness
 public import TruthCore.Causality.IntellectualAppetite
 public import TruthCore.Causality.IntellectualInclination
 public import TruthCore.Causality.IntentionalExemplarExtension
+public import TruthCore.Causality.IntentionalUnity
 public import TruthCore.Causality.InterventionTransitivity
 public import TruthCore.Causality.JointGroups
 public import TruthCore.Causality.LifeBoundaryPotency
@@ -323,6 +327,7 @@ public import TruthCore.Causality.SelectionScope
 public import TruthCore.Causality.SelfCausationPriority
 public import TruthCore.Causality.SelfMotionSeparation
 public import TruthCore.Causality.SelfOperationLife
+public import TruthCore.Causality.SimpleUnityCarriage
 public import TruthCore.Causality.SoleEsseGiver
 public import TruthCore.Causality.SourceForest
 public import TruthCore.Causality.SourceIntellectControls

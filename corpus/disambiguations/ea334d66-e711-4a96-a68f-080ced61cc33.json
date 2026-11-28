@@ -1,0 +1,25 @@
+{
+  "id": "ea334d66-e711-4a96-a68f-080ced61cc33",
+  "label": "For the sake of good: some drawn good versus a justifying drawn good",
+  "term": "for the sake of good",
+  "term_label": "FOR_SAKE",
+  "resolution": "FOR_SAKE_1 reads 'permits evil only to draw good from it' as a necessary condition: some good is drawn from each permitted suffering. FOR_SAKE_2 reads it as a justifying purpose: the drawn good is dependent and outweighs. FOR_SAKE_1 with the dependence and outweighing bridges gives FOR_SAKE_2, which gives FOR_SAKE_1; the recorded ad 1 readings state neither outweighing nor dependence.",
+  "sense_definition_ids": [
+    "493ac7e4-15a2-4dae-a7dd-5010a28f9fd4",
+    "5b652eb4-4fff-4214-a282-19c39751ae79"
+  ],
+  "senses": [
+    {
+      "id": "974b66f1-50ff-4c47-8c43-759452186c46",
+      "label": "FOR_SAKE_1",
+      "definition_id": "493ac7e4-15a2-4dae-a7dd-5010a28f9fd4",
+      "lean_declaration": "TruthCore.Ethics.PermissionRule.ClassicalPermissionRule"
+    },
+    {
+      "id": "bff1511d-c7ea-4ba6-a730-3e1644c2521a",
+      "label": "FOR_SAKE_2",
+      "definition_id": "5b652eb4-4fff-4214-a282-19c39751ae79",
+      "lean_declaration": "TruthCore.Ethics.PermissionRule.JustifyingPermissionRule"
+    }
+  ]
+}

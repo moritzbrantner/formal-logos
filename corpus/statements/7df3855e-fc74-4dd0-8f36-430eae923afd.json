@@ -1,0 +1,20 @@
+{
+  "id": "7df3855e-fc74-4dd0-8f36-430eae923afd",
+  "label": "Some present onset of a bearer-real THOUGHT_2 respect from unexercised capacity is no being moved",
+  "paraphrase": "Rival, analyst formulation, attribution deferred (energeia, not kinesis). Target: the thought-onset passage premise. Mechanism: passing from a capacity for thinking to thinking is an activity complete at each moment, not an incomplete actualization of a potential, so it is no reduction from potency to act. Independent support, unread leads: De Anima II.5, 417b2-16 (passing from habit to contemplating is not an alteration, or is another kind); Metaphysics Θ.6, 1048b18-35 (thinking is energeia, not kinesis). Some present onset, from unexercised capacity, of a bearer-real THOUGHT_2 respect is no being moved. It concerns thought respects only, so it discriminates between the first-personal and the perceptual supports. As typed, it denies that some thought onset is a being moved (MovedIn) at all, and so rejects the knower example of DEF-MOTION-AS-REDUCTION (a knower passing from not contemplating to contemplating) as an instance of MOTION_1. A different claim, which grants that example and denies only that the regress premises' warrant, argued for kinesis, extends to thought onsets, would be a separate rival against the regress premises; it is not typed here. Models: Control.AtAtPassage and Control.ComputationalVat.",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.SomeThoughtOnsetWithoutBeingMoved",
+  "definition_ids": [
+    "348efcc1-22eb-428b-b5c7-41a959667296",
+    "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d",
+    "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011",
+    "965349d3-1c28-483a-9187-e8f88a467e4c",
+    "2f736415-02b1-4428-9572-61cd481de934",
+    "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
+  ],
+  "disambiguation_ids": [
+    "b78ea957-23e7-48e1-a3a3-62582b171036",
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "694daf6b-e9b6-46a9-af0b-a31f714f1442"
+  ]
+}

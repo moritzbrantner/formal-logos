@@ -1,0 +1,9 @@
+{
+  "id": "5b652eb4-4fff-4214-a282-19c39751ae79",
+  "label": "FOR_SAKE_2: a permitted intense suffering only if a blocking good is drawn from it",
+  "term": "for the sake of good (justifying)",
+  "definition": "JustifyingPermissionRule s F: every wholly good being draws a dependent, strictly outweighing good (DRAWS_GOOD_3) from every intense suffering it permits.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.JustifyingPermissionRule",
+  "note": "Analyst formulation for the permission-rule test (owner direction 2026-11-28, trolley lane), attribution deferred. See docs/notes/trolley-principles.md, section on the classical permission rule."
+}

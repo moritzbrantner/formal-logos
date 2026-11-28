@@ -205,6 +205,7 @@ public import TruthCore.Results.Causality.FirstMoverNecessity.Solution
 public import TruthCore.Results.Causality.FirstMoverUnderived.Solution
 public import TruthCore.Results.Causality.FixedContentDoxasticVeracity.Solution
 public import TruthCore.Results.Causality.FixedDurationGrimReaper.Solution
+public import TruthCore.Results.Causality.FreeWillCases.Solution
 public import TruthCore.Results.Causality.FullFirstCause.Solution
 public import TruthCore.Results.Causality.FullnessCandidates.Solution
 public import TruthCore.Results.Causality.GiverIndexedApplication.Solution
@@ -232,6 +233,8 @@ public import TruthCore.Results.Causality.HolderRootIdentification.Solution
 public import TruthCore.Results.Causality.HoldingFirstMover.Solution
 public import TruthCore.Results.Causality.HoldingMotion.Solution
 public import TruthCore.Results.Causality.IlluminationReceipt.Solution
+public import TruthCore.Results.Causality.ImitabilityGrounding.Solution
+public import TruthCore.Results.Causality.ImitabilityPlurality.Solution
 public import TruthCore.Results.Causality.ImpersonalFoundationJoint.Solution
 public import TruthCore.Results.Causality.IndexedSignalProvenance.Solution
 public import TruthCore.Results.Causality.IndexedSignalReaper.Solution
@@ -240,6 +243,7 @@ public import TruthCore.Results.Causality.InfiniteLocalTransmission.Solution
 public import TruthCore.Results.Causality.IntellectualAppetite.Solution
 public import TruthCore.Results.Causality.IntellectualInclination.Solution
 public import TruthCore.Results.Causality.IntentionalExemplarExtension.Solution
+public import TruthCore.Results.Causality.IntentionalUnity.Solution
 public import TruthCore.Results.Causality.InterventionTransitivity.Solution
 public import TruthCore.Results.Causality.JointGroups.Solution
 public import TruthCore.Results.Causality.LifeBoundaryPotency.Solution
@@ -431,6 +435,7 @@ public import TruthCore.Results.Causality.SelectionScope.Solution
 public import TruthCore.Results.Causality.SelfCausationPriority.Solution
 public import TruthCore.Results.Causality.SelfMotionSeparation.Solution
 public import TruthCore.Results.Causality.SelfOperationLife.Solution
+public import TruthCore.Results.Causality.SimpleUnityCarriage.Solution
 public import TruthCore.Results.Causality.SoleEsseGiver.Solution
 public import TruthCore.Results.Causality.SourceForest.Solution
 public import TruthCore.Results.Causality.SourceForestInterop.Solution

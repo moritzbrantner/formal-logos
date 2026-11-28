@@ -1,0 +1,9 @@
+{
+  "id": "493ac7e4-15a2-4dae-a7dd-5010a28f9fd4",
+  "label": "FOR_SAKE_1: a permitted intense suffering only if some good is drawn from it",
+  "term": "for the sake of good (drawn)",
+  "definition": "ClassicalPermissionRule s F: every wholly good being draws some good from every intense suffering it permits (PERMITS_1). The event-level analyst strengthening of the per-subject ad 1 reading; no comparison, dependence or beneficiary.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.ClassicalPermissionRule",
+  "note": "Analyst formulation for the permission-rule test (owner direction 2026-11-28, trolley lane), attribution deferred. See docs/notes/trolley-principles.md, section on the classical permission rule."
+}

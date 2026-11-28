@@ -1,0 +1,11 @@
+{
+  "id": "e4654dca-f0b0-4705-8ade-091ad2181797",
+  "label": "FOR_SAKE_1 rule, from the FOR_SAKE_2 rule",
+  "argument_id": "2cbc99b2-f26d-4ddb-9eab-3a8eeaa1fe09",
+  "challenge_module": "TruthCore.Results.Ethics.PermissionRule.Challenge",
+  "solution_module": "TruthCore.Results.Ethics.PermissionRule.Solution",
+  "theorem": "TruthCore.Results.Ethics.PermissionRule.justifyingGivesRule",
+  "comparator_config": "results/e4654dca-f0b0-4705-8ade-091ad2181797/comparator.json",
+  "status": "solution-present",
+  "description": "A DRAWS_GOOD_3 good drawn from each permitted intense suffering is in particular a DRAWS_GOOD_1 good. Strength registration; control 2 shows the converse fails."
+}

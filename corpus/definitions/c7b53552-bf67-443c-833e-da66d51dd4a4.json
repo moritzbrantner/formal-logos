@@ -1,0 +1,9 @@
+{
+  "id": "c7b53552-bf67-443c-833e-da66d51dd4a4",
+  "label": "NO_CHOICE_ABOUT_1: p holds and no option with an outcome has only not-p outcomes",
+  "term": "no choice about, consequence-argument sense (NoChoiceAbout)",
+  "definition": "NoChoiceAbout out w p: p holds at w, and there is no option o with some outcome world (out o u) all of whose outcome worlds are not-p. out o u says that world u is an outcome the agent's option o leaves open.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.NoChoiceAbout",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. The operator N of the consequence argument (van Inwagen's 'p and no one has any choice about whether p', read through options; navigation, no claim). Rule beta holds for it when every option has exactly one outcome world (controls, law 10) and fails in the McKay-Johnson coin model, where the toss has two outcomes."
+}

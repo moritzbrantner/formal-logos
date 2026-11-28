@@ -1,0 +1,35 @@
+{
+  "id": "e7dc4cee-f318-4d08-9fa2-08b1a439f8c9",
+  "label": "Permission-rule controls: bridges, relocation shape, ad 1 readings and balance",
+  "paraphrase": "Analyst formulation, attribution deferred. Finite fire models (God, fawn, lion; the fawn suffers, the lion is fed). (1) Rule, dependence and outweighing hold with the linked ontological goodness and Rowe's constraint; the drawn good goes to the lion, not the sufferer. (2) With the linked ontological goodness and without outweighing, Rowe's constraint and the justifying rule fail, and Rowe-gratuitous suffering coexists with an omniscient omnipotent bearer. (3) With the linked ontological goodness and without dependence, the constraint fails. (4) The linked ontological goodness holds while the rule and the constraint fail. (5) The constraint does not require the bridges: Rowe's constraint and its refined form hold through an equal-or-worse evil cost while no productive relation and good-outcome map satisfy the rule with even the balancing bridge (an artifact of emptying the greater-good and balance relations). (6) Rule with both bridges gives the justifying rule, which gives the rule; the justifying rule alone gives Rowe's constraint. (7) The event-level rule gives the recorded per-subject reading, translating its privative evil in a subject as subject of a permitted intense suffering (an analyst bridge); the converse fails when one subject suffers two events. (8) Structural surrogate: the recorded collective reading, with freely chosen permission and production relations, holds while the event-level rule fails. (9) With balance-neutral drawn goods the refined constraint holds and the simplified one fails. (10) With the frame free, given a sufferer map and one outcome, the premises of the simplified-constraint derivation hold for some frame exactly when the greater-good-only constraint holds.",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.PermissionRuleControls",
+  "definition_ids": [
+    "f95a6853-108a-45f1-942d-1cc58a859d07",
+    "a005efaa-fb1a-4da2-b30a-04cb1c82719a",
+    "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db",
+    "38732f26-fc3e-453b-8a73-35bd8b6c8239",
+    "48a22b44-e7ae-4a4f-9a67-e27cc0b32826",
+    "4cf2c136-4e29-41ae-8cc8-aab948420c23",
+    "f8752977-e71b-41ac-b4b1-40a06e0400c1",
+    "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
+    "40cc0fd2-55a0-4a74-a58d-e49154009aa2",
+    "362d9b0f-7d36-4b52-9cf2-a61c74a6368e",
+    "ee9d4fbf-139a-41a5-9bce-3b545506b95e",
+    "9464f154-a2d0-4da9-b8fd-b98f3807bd56",
+    "493ac7e4-15a2-4dae-a7dd-5010a28f9fd4",
+    "5b652eb4-4fff-4214-a282-19c39751ae79"
+  ],
+  "disambiguation_ids": [
+    "563a7016-a69b-4847-8d76-cd7044bf4648",
+    "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3",
+    "08bb6695-0431-4984-bad8-5e0a257b8b4a",
+    "ea334d66-e711-4a96-a68f-080ced61cc33",
+    "a9f886f9-c7ee-4680-8e88-91bd15fe0cc9",
+    "96042b66-e854-59f3-a8b5-061a3f7d8136"
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "Through Rowe's core STMT-ROWE-NO-THEISTIC-BEING, whose plan targets GOD_4 exists. On Rowe's signature the event-level classical permission rule gives STMT-ROWE-PERMISSION-CONSTRAINT only together with the dependence and outweighing bridges (and the refined constraint with the weaker balancing bridge). Missing: warrant for or against those bridges as properties of the case GOD_4's drawing good from evil, and the bearer bridge from the case GOD_4 to Rowe's WhollyGood on a shared carrier.",
+    "blocker": "The bearer bridge is unbuilt (issue #1735). The event-level rule is an analyst strengthening of the recorded ad 1 readings, which state neither dependence nor outweighing; no source research on either has been done here. Divine permission versus intention is owned by issue #1456."
+  }
+}

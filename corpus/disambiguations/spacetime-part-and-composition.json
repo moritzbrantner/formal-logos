@@ -20,7 +20,13 @@
       "id": "9e162733-067c-4369-adbc-89f2922e77e8",
       "label": "PART_OF_SPACETIME_AND_COMPOSITION_COMPONENT_2",
       "definition_id": "98ac7aa1-54cb-553c-826b-2a69257f6cbe",
-      "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.CompositeHasComponentOtherThanItselfReading"
+      "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.CompositeHasComponentOtherThanItselfReading",
+      "lean_parameters": [
+        {
+          "declaration": "TruthCore.Causality.SpineRivalsAttributes.FirstBeingIsAComponentReading",
+          "parameter": "ComponentOf"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "id": "56f20ccf-f349-47a6-b67a-28c587d02df6",
+  "label": "An arising thought strengthens a varying thought",
+  "subject_kind": "statement",
+  "subject_id": "981f3cb0-02bf-4861-a6f5-dcd9b2638181",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "150f4bc2-0652-4a38-807b-d9dc4b6b2ff5",
+  "verification_result_id": "cd8857dd-f90a-433d-87ed-1914352e9068",
+  "strictness_result_id": "89d14255-3989-4c06-a346-c411fca5eaa0",
+  "note": "Same HasAt, Present, Before, OccurrentThought and subject; the weak version also admits a loss. Control.CessationOnly: the subject's thought only ceases, so it varies but nothing arises. The onset premise closes the gap (ownThoughtAcquisitionOfVariation)."
+}

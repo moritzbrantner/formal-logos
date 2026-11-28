@@ -9206,12 +9206,1039 @@ raised three P2s, repaired in the following commit:
    that any future argument extending reason independence to necessary truths
    meets clause 4.
 
+## Carriage from the unity of a simple root (2026-11-28; provisional, #2145)
+
+### Question, fixed meanings and reuse
+
+Program [#2145](https://github.com/moritzbrantner/truth-core/issues/2145), lane
+U (owner-selected, 2026-11-28). Lanes E (#2174) and H2 (#2182) left carriage LE
+(`682e6436`) unsupported at a pure root: its inductive base contains only
+impure carriers (the reference-class objection), and every route to E
+(`9281317d`) that avoids N and EM runs through LE and the necessity direction
+MG (`89c988d9`). The question is whether LE can be argued from the unity of a
+simple being. In a being without real composition, nothing other than the one
+nature seems available to carry a necessary exclusion. If so, whatever is
+essentially true of the being is carried by its essence. The test is whether
+this is a derivation from typed simplicity premises or a relocation of LE into
+the definition of simplicity or of "carried".
+
+Analyst formulations, attribution deferred. Lean:
+[vocabulary](../../TruthCore/Causality/SimpleUnityCarriage.lean),
+[results and controls](../../TruthCore/Results/Causality/SimpleUnityCarriage/Solution.lean),
+[spec](../../specs/simple-unity-carriage.toml).
+
+**Simplicity.** The argument uses one simplicity notion: constitutive
+simplicity (`ConstitutivelySimple`, DEF `d6912ecb`, at most one real
+constituent), at roots `f4180d0c`. It does not use SIMPLE_4 (DEF `85f7f569`),
+#2153's "no represented limiting principle" (`HasLimitingPrinciple`), or
+RootPurity (`c78c77da`). Why they would not help is set out in part E. No
+passage between these notions is asserted. The unlinked-senses gap remains
+with #216.
+
+**New primitives and senses.**
+- `SeatedIn` (DEF `588792ba`). A condition in a being's own nature belongs to
+  what one of its constituents is.
+- `RealizedBy` (DEF `968526e1`). A being has a determination by one of its
+  constituents.
+- REQUIRES_LACK (DISAMB `ee069ef5`) has two senses, each with its own Lean
+  wrapper:
+  - REQUIRES_LACK_1 (DEF `88f7c656`, `RequiresLackAsSuch`) is the existing
+    `RequiresLack`. A determination *as such* requires every bearer to lack a
+    set. Member grounding, the purity of requirements (`0c8631bd`) and LE all
+    speak in this sense.
+  - REQUIRES_LACK_2 (DEF `34b90f09`, `RequiresLackIn`) is new and
+    bearer-relative. A determination *as realized in* `x` requires `x` to lack
+    a set.
+
+**The unity premises** (all open, about actual roots at `w`):
+
+| Label | Statement | Content |
+| --- | --- | --- |
+| S | `f4180d0c` (reused) | at most one real constituent |
+| SEAT | `900c2f06` | every condition of the root's own nature belongs to what some real constituent of it is |
+| REAL | `cae68373` | every determination the root has, it has by some real constituent |
+| ESSE | `3e5b5317` | the root has some determination |
+| TRANSFER_1 | `b100d7ae` | where a condition seated in a constituent that realizes some determination of the root fails at an admissible extension, some determination that constituent realizes requires, as such, the joint lack of some members of the extension |
+| TRANSFER_2 | `90e0d179` | the same, with requirement in the root |
+
+Further new statements:
+- own-nature carriage in each sense: LE_own `7c1db2e6` (REQUIRES_LACK_1) and
+  LE_in `a48bdc1a` (REQUIRES_LACK_2);
+- the sense bridge `c5396a7f`: what a root's determination requires in the
+  root, it requires as such;
+- own-nature exclusion XN_own `7f26189b`;
+- the purity of requirements in the root `d83785e2`;
+- the certificate `dfadd56d`.
+
+### A. The derivation, and where simplicity does work
+
+- `ownCarriageFromUnity` [`647184ac`]: S, SEAT, REAL, ESSE and TRANSFER_1 give
+  LE_own. SEAT puts the condition in a constituent `k`. ESSE and REAL give a
+  constituent that realizes some determination. S identifies the two, so the
+  seat realizes a determination of the root, and TRANSFER_1 applies.
+- `ownCarriageInFromUnity` [`2fc6dc5d`]: the same with TRANSFER_2, giving LE_in.
+- `ownCarriageOfCarriage` [`04751700`]: LE gives LE_own. This is registered as
+  LE `strengthens` LE_own. LE_own is the weakest form the unity argument
+  reaches, because simplicity bears on the root's own nature, not on
+  conditions in another being's nature.
+- `noUnexplainedAbsenceFromOwnExclusion` [`5761c221`]: XN_own, LE_own and MG
+  give E. It is the own-nature counterpart of route `915d06fd`.
+  `essentialExclusionOfOwn` [`5b7d0d9a`] registers XN_own `strengthens` XN
+  (`b2d6ac16`). The route records `strong_version_needed` for XN_own.
+
+Simplicity does real work, but only on one reading of "realizes". In
+`simpleUnityCarriageMap` clause 5, two constituents and a clause "lacks
+noesis" seated in one that realizes nothing (a bare limit) satisfy SEAT, REAL,
+ESSE and TRANSFER_1, while LE_own fails. So what simplicity contributes is the
+identification of the seat with the reality of the root's determinations.
+Clause 1 shows that this work disappears on the reading on which every real
+constituent realizes some determination (DEF `3aba5f19` counts intrinsic
+constituents as real determinations): there SEAT and TRANSFER_1 give LE_own
+without S. Clauses 6–8 drop SEAT, REAL and ESSE in turn, with every other
+premise holding and LE_own failing.
+
+### B. The relocation: at a simple root TRANSFER_1 is own-nature carriage
+
+`unityTransferOfOwnCarriage` [`039dc01d`] is one direction only: S and REAL
+with LE_own give TRANSFER_1. The other direction, `ownCarriageFromUnity` (part
+A), needs SEAT and ESSE as well; clauses 6 and 8 show that without either,
+TRANSFER_1 holds while LE_own fails. So only under all four of S, SEAT, REAL
+and ESSE are **TRANSFER_1 and LE_own equivalent**. The unity argument therefore gives LE no warrant of its own at a
+simple root. Whatever warrant TRANSFER_1 has there is LE_own's. Its general
+form (over all beings) would need an inductive base, and every base case
+(a triangle's form, a finite power) carries its exclusions by impure realized
+determinations. Lane E's reference-class objection applies to it unchanged.
+
+The same holds in sense 2. The Lean-only `unityTransferInOfOwnCarriageIn` gives
+TRANSFER_2 from S, REAL and LE_in (one direction); `ownCarriageInFromUnity`
+gives the other with SEAT and ESSE as well. So under all four of S, SEAT, REAL
+and ESSE, **TRANSFER_2 and LE_in are equivalent** as well. Unity gives
+LE_in only through the identity-thesis rationale for TRANSFER_2 (part C), not
+by a derivation that avoids relocation.
+
+### C. What unity does give: carriage in the root, and a sense gap
+
+The intuition "nothing but the one nature can carry it" is valid, but for
+requirement **in the root**. TRANSFER_2's rationale is the identity thesis for
+a simple being. Its one constituent is, in reality, each determination it
+realizes. So whatever a condition seated in that constituent excludes, the
+constituent's determinations, as realized in the root, require the root to
+lack. That rationale does not reach REQUIRES_LACK_1, which binds every bearer
+of a determination type.
+
+Clause 3 is the rival row. Take a simple source with being, `a` and `b`
+whose one nature also contains "lacks noesis", and whose being, as realized in
+it, requires the lack of noesis in it.
+- It meets S, SEAT, REAL, ESSE, TRANSFER_2, LE_in, XN_own, MG and `0c8631bd`.
+- TRANSFER_1, LE_own, LE, the bridge `c5396a7f` and E fail.
+- Disclosure: in this row the as-such relation is emptied.
+
+Clause 4 restores it. On the open family with MG, *no* requirement relation
+lets that source meet LE_own, because the admissible pure profile contains its
+determinations and noesis. Being, which the thinking effect shares, cannot
+require the lack of noesis as such, because the effect's profile is
+admissible. `ownCarriageFromCarriageIn` [`5d3cf89d`] makes the gap explicit.
+LE_in and the bridge give LE_own; the argument declares `sense_bridges`
+REQUIRES_LACK_2 → 1.
+
+**The bridge, and the granularity of determinations.**
+
+- *Coarse types.* Where the root's determinations are types it shares with
+  finite bearers (being, a, b), the bridge fails on the intended meaning of
+  REQUIRES_LACK_1. Clause 4 certifies this under MG. That is the coarse
+  reading.
+- *Fine-grained types.* Where the root has a determination of its own kind (a
+  "this nature" determination that only bearers of its nature have), the
+  bridge is near-analytic. Clause 10, on a fine-grained carrier, shows the
+  result. The rival's nature-determination carries the exclusion as such, and
+  the unity premises, TRANSFER_1, LE_own, MG and E all hold: the lack is now
+  excluded by admissibility. The rival then pays one of two prices, as in
+  lane E's "keep LE, carrier real" row:
+  - the purity of requirements, if its nature-determination is pure (the
+    Plotinian reading);
+  - strict root purity `3b39e0ba`, if it is impure.
+
+  Clause 13 runs route D (part D) on the same fine-grained carrier with the
+  requirement in the root `natReqIn`. With the nature determination pure
+  (Plotinian), the purity of requirements in the root and joint compossibility
+  both fail. With it impure, both hold and strict purity fails. Either way the
+  source lacks a pure determination.
+
+**What this does to LE's remaining warrant.** Lane E recorded that LE's only
+warrant at a pure root is the shared rationale that negative facts at a root
+have positive grounds. On the clause-3 assignment, a simple rival meets the
+sense-2 formalization of that rationale, LE_in: its lack of noesis is carried
+in the root by its one nature, which is its being as realized in it. The rationale favours LE
+over LE_in only in sense 1. In that sense it is the content of LE, or of the
+bridge, and not an independent reason for it.
+
+### D. A route that bypasses LE: carriage in the root and the in-root purity of requirements
+
+`everyPureFromCarriageIn` [`2b98650a`] concludes that every actual root has
+every pure perfection (`fe67d766`). Its premises:
+- excluded middle (`ee4ab504`);
+- XN_own;
+- LE_in;
+- the purity of requirements in the root (`d83785e2`);
+- strict purity (`3b39e0ba`);
+- admissible root profiles (`0a9d3a40`);
+- each pure determination admissible somewhere (`ee287fd3`);
+- joint compossibility (`500d0e2d`).
+
+It uses no LE, no bridge, no MG and no E. A lacked pure `k` joins the root's
+pure admissible profile. Nothing in the root requires the lack of pure items
+there, and carriage in the root then contradicts the excluding condition.
+
+`pureRequiresNoPureLackInOfAsSuch` [`691986b0`] shows that the in-root purity
+premise follows from `0c8631bd` with the bridge. The converse fails: a rival
+that denies the bridge keeps `0c8631bd` and denies the in-root premise.
+
+Clause 12 checks the route on the carrier:
+- The classical source meets every non-logical premise (strict purity and
+  the admissibility of its profile are certified in clause 12; own-nature
+  exclusion and carriage in the root in clause 2) and has every pure
+  determination. Its in-root requirement relation is empty, so it meets the
+  in-root purity premise vacuously.
+- The rival source meets every non-logical premise except the in-root purity
+  of requirements, and lacks noesis.
+
+The in-root premise is restricted to roots for a stated reason. A pure
+determination realized in a finite bearer can require there the lack of a pure
+one: a finite knower's knowing excludes knowing everything at once. The
+relevant difference is that in the finite case the requirement comes from a
+limiting principle of the bearer (a finite capacity), and actual roots have
+none (the open statement `a30c5963`).
+
+Whether every in-root requirement of a pure lack comes from a limiting
+principle is the same reference-class question lane E raised. All observed
+requirers of pure lacks are limited realizations, and the rival's root would
+be the first unlimited one. That is the Plotinian line: the unity of the first
+excludes the duality of thought, and this is no limitation. This lane does
+not decide it.
+
+**No tension with `0c8631bd` is shown.** `0c8631bd`'s stated rationale is
+that requiring the lack of a positive actuality is a limitation of the
+requirer. Applied in the root, it yields only that the root's being, as
+realized in it, is limited. A rival that keeps `0c8631bd`, which is a
+type-level claim, can accept that. To turn it into a conflict, the in-root
+application needs a further premise: an actual root's determinations, as
+realized in it, have no limitation. That premise is not `0c8631bd`. It is not
+`a30c5963` either, which the rival satisfies (part E), nor strict purity
+`3b39e0ba`, which is type-level. The finite-knower restriction above shows
+that the rationale needs such a root premise. The rival denies it; with the
+rationale, that root premise gives the in-root purity premise, so denying the
+root premise frees the rival from in-root purity. No internal tension is shown.
+
+### E. The other simplicity notions
+
+**SIMPLE_4** (no composition of any kind, with a primitive `Composite`).
+- A bare negative clause is a composition only if `Composite` is read to count
+  "act plus limiting clause". That reading is LE restated as a definition of
+  composition, which would be a relocation.
+- Its nature/suppositum and essence/esse clauses bear on SEAT, the option of a
+  nature distinct from the one reality. They do not bear on the transfer.
+- Its subject/accident clause bears on whether one world-invariant constituent
+  can realize different determinations at different worlds. That question is
+  not encoded (part F).
+
+**#2153's encoded simplicity** (`HasLimitingPrinciple`: composition, esse
+other than essence, a distinct prior being). None of its three disjuncts
+concerns a clause of a nature. On the #2153 carrier the source has no
+represented limiting principle when `composite` is off (`limitingIff`), and
+that does not depend on its profile, so a source with `{esse, a, b}` and a
+clause "lacks noesis" satisfies no-limitation.
+
+**RootPurity `c78c77da`** (no limiting principle gives only pure
+determinations). It bears on the purity of the carrier. On the fine-grained
+reading (clause 10) it makes the rival's nature-determination pure, which
+pushes the rival to deny `0c8631bd` rather than strict purity.
+
+### F. Symmetry: the classical root, its choices, and the relation-of-reason account
+
+The classical source passes the whole unity package (clause 2):
+- every pure determination;
+- a nature imposing only admissibility;
+- one constituent seating it and realizing everything;
+- both transfers, carriage in both senses, MG, XN_own, E, the in-root purity
+  of requirements, and every pure perfection (clause 12).
+
+Its nature excludes nothing at an admissible extension, so neither transfer is
+ever triggered.
+
+On lane E's selection carrier (clause 11), the selection is read as a real
+intrinsic determination that varies across worlds. The unity premises,
+TRANSFER_1, LE_own, MG, XN_own and E hold, and N fails, as in H2's row 5.
+Realization is encoded at the actual world only.
+
+On the identity thesis with one world-invariant constituent, a real selection
+that differs across worlds would be the same constituent in reality at each
+world. It would then not be a real intrinsic difference. That points to the
+relation-of-reason account (lane M, #2179), the commitment lanes E, M and P
+already found, counted once. The same holds for an impersonal permissive
+root's chance outcome. This is not encoded, and it is next test 1.
+
+### G. Negated-premise test and price table
+
+Take a simple impersonal root whose necessary lack of noesis is case (iii).
+Against the routes of parts A–D it must deny one of the following.
+
+| Denial | Price | Independent motivation | Classical root |
+| --- | --- | --- | --- |
+| SEAT | a clause of its nature in no real constituent: either a nature distinct from its one reality, or the clause as a non-real contained item, which falls under H1's conceptualist premise (`cde7f1dd`, parity there) | none identified beyond the rival's need | holds on the clause-2/12 assignment |
+| TRANSFER_2 (identity thesis) | a negative content of its one reality that belongs to none of its determinations as realized in it | none identified beyond the rival's need | holds on the clause-2/12 assignment; vacuously (the nature imposes only admissibility) |
+| purity of requirements in the root | its being, as realized in it, requires the lack of a pure perfection; it denies the root premise that a root's determinations, as realized, have no limitation (no tension with `0c8631bd` is shown, part D) | the Plotinian line | holds on the clause-2/12 assignment; vacuously (empty in-root requirement relation) |
+| XN_own | a necessary lack that no nature excludes | modal primitivism or brutalism | holds on the clause-2/12 assignment |
+| the bridge only (coarse types) | blocks the as-such routes (A, B) but not route D | shared determination types (certified under MG, clause 4) | not needed |
+| joint compossibility family | a case (i) or (ii) exclusion of noesis | priced in the compossibility lanes | holds on the clause-2/12 assignment |
+
+For a simple rival that grants SEAT and the identity thesis, lane E's "deny
+LE" row (an uncarried negative clause) is no longer available as such: the
+clause is carried in the root, and the denial becomes the in-root purity row.
+The table does not show that the rival must grant SEAT or the identity
+thesis, and it ranks none of the rows.
+
+### Assessment, standing rival and graph effect
+
+**What changed.**
+- LE gets no independent warrant from unity. Under S, SEAT, REAL and ESSE,
+  the unity argument's transfer premise is equivalent to own-nature carriage;
+  the direction from carriage to transfer needs only S and REAL (B). This
+  is the fifth angle on E/LE, and it relocates.
+- Unity gives **carriage in the root** through the identity-thesis rationale
+  for TRANSFER_2, which is itself equivalent to LE_in under S, SEAT, REAL and
+  ESSE (B, C).
+  It also gives a new support option for every pure perfection
+  (`2b98650a`) that bypasses LE, the bridge, MG and E. Its distinctive load
+  is the in-root purity of requirements. That premise shares `0c8631bd`'s
+  rationale and the Plotinian crux.
+- On route D, the bottleneck for every pure perfection (`fe67d766`; on the
+  other routes, LE + MG through E) moves to the in-root counterpart of
+  `0c8631bd`, which #2162 records as the requirement-form counterpart of joint
+  compossibility. Both rest on one question: can an unlimited root's own act,
+  as realized in it, require the lack of a pure perfection without
+  limitation? This is a consolidation, counted once, not new evidence.
+- "Negative facts at a root have positive grounds" no longer supplies warrant
+  for LE beyond the bridge. On the clause-3 assignment a simple rival meets
+  its sense-2 formalization, LE_in.
+- The unity package neither entails nor excludes MG on this carrier (clauses
+  2 and 9).
+
+**Standing rival and its price.** The impersonal eminent source (#1892) that
+is constitutively simple and lacks noesis by a clause of its one nature. It
+grants S, REAL and ESSE. Its cheapest options are:
+- the Plotinian denial of the root premise that its determinations, as
+  realized, have no limitation (with the rationale, that premise gives the
+  in-root purity of requirements);
+- a denial of the identity thesis, with negative content in the one reality
+  that belongs to no determination as realized;
+- a SEAT denial that moves the clause to H1's non-real items.
+
+The coarse-type escape from LE alone does not escape route D.
+
+**Provisional judgment.** It is scoped to a simple rival whose lack of noesis
+is case (iii), and to the typed premises above.
+- **On LE:** unchanged. LE is open; its support is low to moderate and
+  conditional, and the reference-class objection stands. Unity is a
+  relocation for LE, not support.
+- **On E and every pure perfection:** route `2b98650a` is a conditional
+  support option of comparable strength to the LE routes. It is not stronger,
+  because its crux (the in-root purity of requirements) faces the same
+  reference-class structure.
+- **What it adds** is discrimination of the rival's options. For a simple
+  rival that grants SEAT and the identity thesis, the uncarried-clause escape
+  becomes the Plotinian commitment in re. That commitment has a named
+  precedent. No internal tension with `0c8631bd` is shown: a rival can keep
+  that type-level premise and deny the in-root one.
+- **MG:** unaffected.
+
+Formal validity is unchanged by this judgment. Nothing is established.
+
+**Review state.** The independent semantic challenge of `c19d6fa49` confirmed
+the derivations, the relocation in sense 1, both `strengthens` registrations,
+the bridges, MG independence and placement. It found 2 P1s and 7 P2s, all
+repaired in the following commit:
+
+| Finding | Repair |
+| --- | --- |
+| P1-1: the "rationale parity" objection failed the Substantive Objection Standard; the in-root application of `0c8631bd`'s rationale needs a further root premise | replaced by "no tension with `0c8631bd` is shown" (part D); the denial menu, table G, the judgment and attempt `3d6179e4` updated |
+| P1-2: the classical source's compliance with route D was stated beyond clause 12 | clause 12 now also certifies strict purity and admissibility of its profile; the prose cites the clauses |
+| P2-3: the relocation test was applied only in sense 1 | Lean-only `unityTransferInOfOwnCarriageIn`: TRANSFER_2 ⇔ LE_in at a simple root (part B, assessment, spec) |
+| P2-4: "meets it in re" overstated a structural assignment | "meets its sense-2 formalization LE_in on the clause-3 assignment" (part C, assessment, attempt) |
+| P2-5: table G's classical column | "holds on the clause-2/12 assignment", vacuously for the transfers and in-root purity |
+| P2-6: "unity has no bearing on MG" | "neither entails nor excludes MG on this carrier (clauses 2, 9)" |
+| P2-7: DEF `88f7c656` stale | `lean_declaration` `RequiresLackAsSuch`, the "as such, every bearer" qualifier, and an updated note (cross-lane edit) |
+| P2-8: route D not run on the fine-grained carrier | new clause 13 (part C) |
+| P2-9: "On route D, E's bottleneck" | "the bottleneck for every pure perfection (`fe67d766`)" |
+
+### Next discriminating tests
+
+1. Encode realization indexed by world, with a world-invariant constituent
+   (the subject/accident clause of SIMPLE_4 as its own sense). Test whether
+   the identity thesis forces a real varying selection into the
+   relation-of-reason account, for the classical root and for an impersonal
+   permissive root alike.
+2. The Plotinian line: does it deny the in-root purity of requirements, or
+   the purity of noesis (`44e39691`)? These are different premises. Test which
+   one the "duality of thought" mechanism actually targets.
+3. Univocal or analogical typing of a root's determinations. Decide whether
+   granularity is a substantive premise (clause 10 against clause 4), and
+   connect it to the corpus's analogy records.
+4. The clause as a non-real contained item. Check whether
+   `NonRealContainmentIsApprehension` (`cde7f1dd`) applies to a negative
+   clause contained in a simple nature, which would connect the SEAT denial to
+   the cognition family.
+5. Done (coordinator, owner-approved cross-lane edit): the four existing
+   arguments that use LE (`44890767`, `a2560bca`, `a567c327`, `d25cad7b`)
+   now record `strong_version_needed` for LE over LE_own in
+   `specs/inquiry-closure.toml` and `specs/root-closure.toml`. Each needs full
+   carriage, because its other premise or its conclusion concerns conditions
+   in any being's nature.
+
+## Intrinsic and extrinsic grounding of imitability modes (2026-11-28; provisional, #2145)
+
+### Question and overall provisional judgment
+
+**The restricted effect-grounded account fails under an explicit strict-priority
+bundle. Bare common-source identity also fails to explain a determinate ranking
+under an explicit completeness constraint. Neither result excludes primitive
+formal or dispositional differentiation, and both constrain a simple intellect
+on the same terms.** A4 now has a stronger, positively specified interpretation
+than an empty apprehension field: its necessary source has modes and a ranking
+when effects are absent, a source-nature truthmaker, positive explanatory paths,
+and a rank-sensitive productive exercise. Those properties are encoded and
+checked in Lean. Their metaphysical application remains open, especially the
+non-composing status and explanatory relevance of the intrinsic table and the
+coverage of the represented dependence relation. The personal interpretation
+has corresponding positive commitments, with a single cognitive exercise on
+the explanatory path. Neither interpretation is certified metaphysically
+possible by its finite model.
+
+This is a scoped continuation of [#2178](https://github.com/moritzbrantner/formal-logos/pull/2178),
+[#2180](https://github.com/moritzbrantner/formal-logos/pull/2180), and the
+simplicity/self-intellect investigations
+[#1879](https://github.com/moritzbrantner/formal-logos/pull/1879) and
+[#1892](https://github.com/moritzbrantner/formal-logos/pull/1892).
+The successor [attempt](../../corpus/attempts/b45aef67-a349-4a84-a239-e98530f11712.json) replaces the
+unperformed identity, truthmaker and productive-role tests in H1 only to the
+extent described below. It does not erase H1's historical findings or certify
+equal warrant from constructed structural parity. All new philosophical
+formulations are analyst reconstructions; historical attribution is deferred.
+
+The same target meanings are retained: recognition `d1fb6414`, cognition
+`3b40009e`, conceptualist non-real containment `cde7f1dd`, content `5a3a1432`,
+constitutive simplicity `f4180d0c`, no independent stand-in `65805e5a`, and no
+merely produced stand-in `69b9f887`. The new work does not prove a cognitive
+conclusion by renaming one of these bridges. The independent tests concern
+priority, realizer identity, symmetry, and modal sufficiency.
+
+### 1. What must distinguish the modes?
+
+There must be a difference relevant to their different specifications or rank.
+The mere statements that both belong to one source, are realized in one nature,
+or occur in one operation do not specify such a difference. This is an
+explanatory demand, not the assumption that every distinction is a constituent.
+
+[Identity and ranking laws](../../corpus/results/28f1b4f2-2468-4382-99ae-97498f1a98e0.json)
+separate three claims. First, constitutive simplicity equates all **real
+realizers**. It equates their modes only given an injective realizer map.
+Second, an irreflexive mode ranking cannot factor through that one realizer
+alone. The proof reuses the existing degree-only realization theorem from
+`AxiarchicGuidance`, rather than inventing another individuation lemma. Third,
+if a description is preserved by exchanging c and d, and the description
+exhausts the ranking's grounds in the stated symmetry-respecting sense, an
+asymmetric ranking cannot place c above d. Applying this last law requires the
+OPEN completeness premise `RankingRespectsDescriptionSymmetries`; common
+grounding does not entail it.
+
+The [matched initial controls](../../corpus/results/d77ef09e-07c2-4a9c-8190-a4e1e216909f.json)
+exhibit distinct modes with one realizer and one operation. Their maps are
+noninjective. Common source, common act, and uniform apprehension all preserve
+the c/d exchange. The explicit mode-sensitive values break it. Thus the bare
+claim that the source understands everything does not yet explain why these
+contents differ or why one candidate is better. The personal side needs
+determinate intentional content, just as A4 needs determinate formal or
+dispositional specification.
+
+This resolves the proposed identity objection at its logical step. If two modes
+are literally equal in the same type, substitution forbids contradictory
+predication of them. But equality of their images under a realizer map is not
+their literal equality. Declaring the map injective would close that gap; doing
+so would also collapse distinct contents realized in one simple intellectual
+act. Neither side may assume the extra premise only against its rival.
+
+### 2. Extrinsic grounding: actual effects, possible recipients, and a necessary basis
+
+The [priority application](../../corpus/results/7e026e27-520f-4b65-a031-5acc6a5342fe.json)
+uses four separately registered commitments at the same world:
+
+1. The selected fact-priority relation is asymmetric (`fb66f07f`).
+2. That same relation is transitive (`5cd0b154`).
+3. The mode or ranking fact explains the productive-exercise fact (`bbc8c9b5`).
+4. Whenever the source gives an effect being, that exercise fact is prior to
+   the existence fact of the same effect (`0f5b7197`).
+
+An effect-existence-to-mode edge then creates a forbidden cycle. The proof
+applies `PriorityOmission.constitutionNotPriorOfWholeFirst`. Asymmetry is the
+chosen strict-priority interpretation; irreflexivity plus transitivity would
+suffice. Populated companion controls retain actual distinct source and effect,
+giving, coherent existence facts and factivity while omitting each core premise
+in turn. They establish the formal need for the selected premises in that
+signature, not their truth in every metaphysical theory.
+
+The rationale for strict priority is independent of cognition: a productive
+explanation cannot obtain its relevant explanatory antecedent only from that
+very product if the order is genuinely prior and composable. Its application
+is contestable at a precise point. Efficient giving and fact grounding are
+different relations; asymmetry of each does not prove asymmetry of their
+union. The giving-to-fact-priority bridge is therefore retained. A mode's mere
+reference to an effect also need not make that effect its ground. Personal
+ideas whose content depends explanatorily on the effects they explain face
+exactly the same test.
+
+It would overstate the result to infer that **every extrinsic distinction**
+presupposes actual creatures. An independent necessary realm, a condition on
+possible recipients, or a relation founded in the source's essence can have
+modal availability without the recipients' actuality. The
+[availability control](../../corpus/results/422f9341-3541-4ae3-8f03-b985bca91667.json)
+represents two rigid possible recipients absent in one world and actual in
+another. Their distinct mode facts and ranked profile persist, with positive
+possibility-basis explanation edges; actual giving and the cycle premises are
+populated in the produced world. The worlds are complete alternatives, not
+times before and after creation. Reason-variation scenarios from #2178 remain
+a separate carrier.
+
+This basis is independent of actual effects **in the displayed graph**. It is
+not asserted to be an independently existing abstract entity, and is not an
+instance of `AxiarchicFoundation.Independent` merely because of that wording.
+An interpretation making it a second independent locus must answer
+`65805e5a`; one founded in source nature belongs to the intrinsic branch below.
+Calling it a possible-recipient relation without specifying a prior modal
+basis does no work. Conversely, a complete relational essence account need
+not reintroduce actual recipients as its grounds. The remaining demand is
+positive modal and productive relevance, not a prohibition of all relations.
+
+### 3. Intrinsic grounding and primitive formal distinctions
+
+The intrinsic alternatives divide by what their differentiating structure
+claims to be. Distinct real constituent powers or representations conflict
+with the selected constitutive simplicity. A bare realizer without additional
+mode-sensitive information cannot support the rank under realizer-only
+factorization. Primitive formal/dispositional differentiation supplies such
+information while denying that it introduces several real constituents.
+This is a definite extra commitment: a nontrivial intrinsic modal/value profile
+and laws relating it to production. It is not automatically composition, and
+calling it additional structure is not itself an objection to it.
+
+The positive warrant for taking that option seriously is its concrete
+explanatory proposal: distinct possible manifestations and their order are
+fixed by one nature's primitive profile, so they need neither an actual
+recipient nor a separate representation in a knower. The models expose this
+proposal's consequences and prevent its being rejected merely by literal
+identity or by an actual-effect cycle. They do not establish an uncontested
+metaphysical instance of non-composing differentiation, or show why this
+particular profile is its nature. A direct primitive remains a live option;
+there is no general requirement that every primitive receive a deeper proof.
+Its scope and compatibility with the intended strong simplicity nevertheless
+have to be defended.
+
+The terminology does not decide the case. A **formal distinction**, in the
+selected rival reading, is a mind-independent distinction of specification
+within one real nature without distinct real constituents. A **virtual
+distinction** can mean one power's ability to account for different possible
+effects; if that means only the undifferentiated power label, it fails the
+contrast test, whereas a determinate manifestation profile is the substantive
+structure A4 proposes. A **dispositional** reading supplies counterfactual
+manifestation conditions; multiple real powers face simplicity, but one power
+with a structured profile does not fall under that objection without another
+premise. These are interpretations of the exposed mode/value structure, not
+three independently verified metaphysical theories or historical attributions.
+Their common unresolved application is whether the specified differentiation
+is admissible without constitutive composition.
+
+Constitutive simplicity here is exactly at-most-one under `RealConstituent`,
+whose role and counterexamples were fixed in #1892/#2180. It is not a proof
+of `SIMPLE_4`, absence of every limiting principle, or a complete theory of
+essence/act identity. The word *aspect* in the inherited real-constituent
+definition cannot silently settle whether every intrinsic formality is a real
+constituent: its stated examples explicitly leave A4's claim under examination.
+A bridge counting all relevant mind-independent formalities as real
+constituents would exclude this model's intended A4 application, but needs an
+independent reason and a matched account of why intentional contents escape it.
+
+### 4. Restored matched accounts and exact limits
+
+[Positive source-grounding controls](../../corpus/results/c34e1b3e-082c-4275-8b32-b7f19c5b4de8.json)
+extend the SAME source, mode/stand-in indices and contingent-effect frame used
+by the initial comparison. They do not switch to unrelated ontologies to
+claim a common model. Both accounts share necessary source existence, the
+selected simplicity, distinct non-real contained modes, the same primitive
+value table, an effect-absent world, a sound and necessitating source-nature
+maker, positive nature-to-mode/ranking explanation paths, strict fact priority,
+and a rank-sensitive actual giving exercise. The existing priority theorem is
+applied to both accounts on that frame.
+
+The exclusive personal commitment is the represented cognitive exercise: one
+selected operation apprehends all modes, and its cognition fact contributes
+to their explanation. The exclusive impersonal commitment is no apprehension
+anywhere in the model and no path from the represented cognition fact into
+the modes or rank. These alternatives contradict one another on the same
+interpretation because the personal row has actual apprehension; neither is
+defined to follow from the shared causal or ranking structure.
+
+The restored clauses make more explicit than #2180's `appNone` assignment,
+but preserve their exact limits. The no-cognitive-path property concerns the
+sole cognition fact and transitive priority relation represented here. It
+does not establish that no unrepresented intellect or different kind of
+dependence matters. `natureMaker` is a specified interpretation of Making
+whose soundness and necessitation are proved; relevance is not independently
+derived. In fact, the nature/mode equalities in `holds` reduce definitionally
+for any supplied table; these clauses do not independently determine that
+table. Absence of cognition-to-mode/rank paths follows from false cognition
+and factivity. What the restoration adds is the explicitly selected positive
+source-nature graph, the discriminating table and rank-sensitive giving. The
+table's metaphysical placement as non-composing intrinsic structure and the
+graph's explanatory relevance remain disputed applications.
+
+The rank is a necessary condition of this selected giving exercise and a
+partial explanatory contributor. Flattening the table removes the giving
+exercise. That omission leaves the separate effect-existence field in place;
+it is a local test of the mechanism, not a complete alternative explanation
+of that effect. Nor does the model identify the Bool effect's form with c,
+prove that a maximizing policy selects c, or explain the contingent
+world-true exercise condition. These are exact missing bridges, not facts
+inferred from naming the relation productive.
+
+The [maker-contingency result](../../corpus/results/74ec4d5b-81cc-4626-a4bf-0e478f473ca2.json)
+provides a further reusable boundary: every world-immanent necessitating maker
+of a contingent fact is contingent. It reuses `PSRStrength.failure_transport`,
+without assuming a maker exists. The converse about necessary facts is false
+under the weak conditions: `RootClosure.necessaryFactAnyMaker`
+already exhibits why necessitation alone does not establish relevance.
+Likewise the existing [modal incompatibility](../../corpus/results/GROUNDING-NECESSITATION-INCOMPATIBLE.json)
+proves that a necessary basis plus a necessary implication to a contingent
+productive fact is inconsistent. Both matched models expressly deny global
+explanatory necessitation. A theory of free or nonnecessitating exercise is
+still needed on either side; necessary ranked possibilities alone do not
+give it.
+
+### 5. Goodness, intentionality, and the classical comparison
+
+The tables specify determinate possibilities and an asymmetric rank, while
+the inherited good-general tests read that rank as value. This separates two
+questions: whether a profile can be specified without apprehension, and what
+makes the profile **goodness** rather than a different ordering. The first is
+answered positively for the formal interpretation. The second is not answered
+by an ordered table, by an explanation edge, or by making the source apprehend
+the same table. A4 can take objective value as intrinsic primitive structure;
+the personal account can take it as intrinsic perfection intelligible in the
+essence. Neither description alone supplies the other's missing warrant.
+
+Nonintentional directedness and intentional apprehension also remain distinct
+claims. Structural correspondence, ranking-sensitive production and
+counterfactual guidance do not define the primitive Apprehends relation.
+#2178's guidance test discriminates responsive from fixed or respect-blind
+profiles, but the strongest A4 and personal profile pass together. The new
+positive grounding paths show exactly where the personal account places
+cognition and A4 omits it. Concluding that the latter paths really are
+intellectual would require a substantive cognition-exclusivity or content
+argument; replacing Apprehends by the desired structural role would merely
+change the question.
+
+The classical account has an intelligible positive proposal: one act can
+have multiple intentional objects without those objects being multiple real
+operations. Its model makes that act/content distinction explicit, rather
+than assuming that several objects imply several acts. This establishes the
+logical difference between content plurality and act plurality; it does not
+derive that an absolutely simple act has the requisite determinate contents,
+that the act is its essence in every relevant sense, or that its content is
+prior to the effects. Familiar discourse about understanding several things
+is not by itself a demonstrated instance of that stronger metaphysical
+unity. No claim about the number of physical or real representations in a
+human act is needed for the present conditional tests.
+
+The strongest discriminating opportunity is therefore a justified account of
+intentional unity and content that permits the personal case while ruling out
+the corresponding primitive noncognitive profile. The present identity,
+priority and symmetry results do not supply that asymmetry. They identify
+shared constraints. This is narrower than a verdict of equal overall warrant,
+and stronger than leaving the intrinsic/extrinsic options unanalyzed.
+
+### 6. Graph effect, contradictions, and indispensable open applications
+
+The new results have explicit `tests` connections to recognition, cognition,
+the source-of-differences rationale, constitutive simplicity, and the
+pure-perfection application. These are placed diagnostics, not support edges
+that establish those targets. The two generic extrinsic theorems have open
+inputs, so the placement policy also requires explicit connection plans on
+`7b9166b9` and `41350b46`: item/fact, giving/production, modal availability
+and relevance mappings to `69b9f887` remain unbuilt. Their `tests` links
+describe their diagnostic purpose; those links do not turn conditional
+library results into premise-free controls or into target derivations. The intellect destination remains
+`3a32d91c` through the existing `fad1a1ac` bridge to `29818edd`; this work
+does not add an apprehension premise to that route. For pure perfection,
+`fe67d766` and `d164b1ff` still require the relevant cognition/wisdom property
+to be a pure perfection, compossible with the SAME source and strong
+simplicity. #1879's primary-object bridges and #1892's objective-eminence
+fork are not discharged by a generic one-operation map or a value table.
+
+The refreshed baseline also includes [#2184](https://github.com/moritzbrantner/formal-logos/pull/2184),
+whose `SimpleUnityCarriage` results separate carriage in the root from carriage
+as such. Its new route to `fe67d766` uses the in-root purity of requirements
+(`d83785e2`); identity of a real seat does not supply that premise. The present
+realizer and symmetry tests preserve that distinction and do not discharge
+the in-root purity application or identify mode facts with real seats.
+
+The incompatible bundles are precise: strict composed priority with the
+three-edge production cycle; constitutive simplicity with distinct modes and
+injective real realization; an irreflexive nonempty rank factoring through
+one realizer alone; an asymmetric rank of a swapped pair with both
+description symmetry and explanatory completeness; necessary full
+sufficiency for a contingent exercise; and actual apprehension with its
+universal denial. Each contradiction is conditional. None uses the general
+claim that every distinction composes or that correspondence is intentional.
+
+The remaining indispensable applications are:
+
+- **Non-composition:** which intrinsic differentiations count as real
+  constituents or limiting principles, and why the rule treats both accounts
+  consistently. The result changes if primitive formal structure is shown to
+  compose while intentional content demonstrably does not, or vice versa.
+- **Explanatory completeness and relevance:** whether the selected source
+  nature and mode-sensitive profile really ground these specifications and
+  rank; whether the displayed dependence fragment covers all relevant mental
+  dependence; and whether the causal-to-fact-priority bridge applies.
+- **Objective value and determinacy:** what warrants the rank as goodness and
+  the mode specifications as possibilities. A bare common nature fails the
+  contrast test, but primitive structured nature and determinate intentional
+  content remain coexisting positive options.
+- **Cognitive discrimination:** an independent reason that the admissible
+  explanation requires apprehension, or a defended instance/principle of
+  mind-independent non-composing specification. Restating `d1fb6414`,
+  `3b40009e`, or `cde7f1dd` in the new vocabulary would add no warrant.
+- **Productive realization and contingency:** the candidate-to-effect-form
+  connection and the reason for the contingent exercise without global
+  necessitation. Neither matched interpretation is a complete selection
+  theory, and the issue is not peculiar to A4.
+
+These results exclude identifiable weaker accounts and sharpen the surviving
+strongest rival. They do **not** establish that A4 is a genuinely coherent
+metaphysical alternative, or that it is incoherent. Its status is a positively
+specified candidate whose decisive semantic applications remain open. The
+simple-intellect interpretation is subject to the same restriction. Further
+logical changes that merely duplicate the displayed tables or rename the
+recognition bridge would not resolve it; an independently warranted
+restriction or constructive metaphysical account of the surviving structure
+is the next discriminating evidence.
+
+### Verification and review scope
+
+The ordinary frozen Challenges precede the handwritten proofs. Prove-sweep
+closed the two generic extrinsic targets and, in its later separate run, the
+maker-omission certificate; the other finite/symmetry targets remained
+unresolved without errors. The finite finder could not represent
+`K.history.now` for the cycle theorem or `A.exist` for maker contingency;
+explicit omission controls were therefore selected. These search outcomes
+are tool-fragment limits, not philosophical evidence. Certification and the
+independent semantic challenge are recorded in the successor attempt and the
+delivery PR; only completed exact-revision checks count as passed.
+
+## Constituency, intentional unity and formal determinations (2026-11-28, provisional)
+
+This investigation follows [#2187](https://github.com/moritzbrantner/formal-logos/pull/2187),
+[#2180](https://github.com/moritzbrantner/formal-logos/pull/2180) and
+[#2184](https://github.com/moritzbrantner/formal-logos/pull/2184). Its
+[attempt](../../corpus/attempts/82832441-1450-4b68-a714-1b70e46b7406.json)
+records the delivered revision and verification/review status. The question is
+whether a defensible constituency criterion distinguishes multiple objects of
+one intellectual act from A4's mind-independent formal determinations. The
+criteria below are analyst formulations, not attributed historical premises.
+
+**Proposed assessment.** The useful distinction is between proper grounds
+constituting an actuality and specifications or objects dependent on that
+actuality. It concerns explanatory direction and the exact fact explained;
+it is not a privilege of cognition. This gives a reason why object plurality
+alone does not establish composition, and also permits A4 to make the same
+reply when its modes are derivative specifications of one nature. Neither
+account thereby establishes the completeness or non-composition of that
+nature. These tests do not establish equal overall warrant, defeat A4, or
+discharge recognition `d1fb6414`, cognition `3b40009e` or pure perfection.
+
+### 1. A neutral criterion of constituency
+
+A real, intrinsic, proper co-principle whose actuality helps constitute the
+very actuality being explained is sufficient evidence of constituency.
+"Proper" excludes the entire actuality itself. Matter/form and distinct
+actualizing powers motivate this criterion: a whole or operation is actual
+through its constituting factors. The criterion does not require temporal
+priority, detachability or separate existence; inseparable factors can still
+be constituents. Neither an irredundant conjunction of truths nor two
+non-synonymous predicates establishes corresponding real co-principles.
+
+This is a sufficient diagnostic, not an exhaustive definition. To infer the
+absence of constituents from the absence of such priority requires a second,
+stronger **coverage** commitment: every proper real constituent relevant to
+this actuality would contribute in the selected constitutive-priority
+relation. That commitment is defensible for an account explicitly analyzing
+constitution through actualizing factors. It is not established for every
+theory of composition, and it cannot be imposed on a formal-distinction
+account merely because its determinations are intrinsic.
+
+This preserves the earlier [composition and unity investigation](composition-causal-scope.md#positive-argument-what-diversity-contributes-and-what-still-needs-defense):
+an inventory of factors is not yet their obtaining as this unified actuality.
+Necessary covariance also leaves the direction of explanation undecided;
+whole-first accounts can accept covariance and reverse the proposed priority.
+The rationale for the selected direction comes from the actualizing role
+assigned to a proper co-principle, not from covariance or object counting.
+Constitutive explanation does not thereby become efficient production by a
+second concrete being. The earlier [whole-first](worldwise-composite-ground.md)
+and [Plotinian need](plotinian-composition-unity.md) investigations retain
+their distinct priority and causal-bridge obligations.
+
+Keep three explananda separate: the subject's actuality, its operation's
+actuality, and a particular object's being apprehended. A power can depend
+on its subject and explain an operation without explaining that subject's
+whole actuality. An external object can explain the correctness of cognition
+without being part of the knower. The object itself is also distinct from
+the fact of its intentional presence. Treating all these arrows as one
+unqualified dependence claim manufactures a cycle.
+
+The formal application therefore retains one selected `Arena.explains`
+relation, one world and one target fact. If that target is strictly prior to
+the eligible specification facts, those facts cannot be strict prior grounds
+of the **same** target. This reuses
+`PriorityOmission.priorExcludesSelfAndPosterior`. To obtain a statement about
+real constituents, a separate guarded bridge says that an eligible realizer
+counted as a real constituent and different from the whole contributes prior
+to that target. The guard preserves the existing definition's allowance that
+the whole nature is its own sole real constituent. Only with coverage of all
+real constituents by those eligible realizers does the argument reach
+`ConstitutivelySimple`. Without coverage it excludes only the specified
+proper realizers; unrepresented constituents remain possible.
+
+These bridges are open metaphysical applications. The logical theorem does
+not establish that an actual intellect or A4 nature satisfies them, and no
+primitive is renamed to make the desired conclusion true. In particular,
+absence of reverse priority alone is not proof of metaphysical simplicity.
+
+### 2. What individuates an act?
+
+The candidate principle identifies an operation token by its **complete
+immediate actuality**, within the selected bearer and exercise. This is not
+identity of the bearer, its remote source, its faculty or its objects. The
+same subject can repeat an act directed at the same objects. One occurrence
+can concern several objects. Calling a coordinated episode "one" does not
+show that it contains only one operation.
+
+The formal act-individuation condition is explicit extensionality of a
+complete operation description; it is not inferred from a constant
+realization map. The application reuses #2187's injective-realizer collapse
+law for the operations selected at a fixed bearer and exercise. Realizer
+membership and faithfulness of that description remain separate hypotheses.
+The object-of relation contributes no injectivity assumption. Its cardinality
+therefore cannot by itself establish the number of acts or constituents.
+
+An ordinary occasion can help individuate a repeated operation, but temporal
+individuation does not automatically extend to an eternal act. At a simple
+source the application requires an account of one complete immediate
+actuality, including its determinate cognitive or productive specification.
+Neither the subject's numerical identity nor a bare assertion that it has one
+act supplies that account. The same condition is available to an impersonal
+operation; it introduces no apprehension predicate by definition.
+
+### 3. The three plurality questions
+
+**Plurality in the subject.** If two determinations are distinct proper real
+co-principles constituting the source, they conflict with the agreed
+constitutive simplicity. Cognitive representations and noncognitive powers
+receive the same treatment. The application must establish their status as
+proper actualizers; intrinsic predicability alone is insufficient.
+
+**Plurality in the operation.** Several operation tokens do not follow from
+several objects, and several operations do not establish composition of the
+subject without an operation-to-constituent bridge. A faithful complete
+immediate-realizer description and real-constituent membership provide an
+explicit route for that inference. Repeated exercises and distinct
+descriptions of one exercise must not be conflated.
+
+**Plurality in the objects.** Distinct termini of one operation can be
+distinguished by what is apprehended or specified without being distinct
+proper actualizers of that operation. Nevertheless the operation must be
+determinate enough to concern these objects. This leaves a real question:
+does its determinacy consist in proper factors, or belong to its whole
+actuality? An intentional interpretation owes an answer; an unapprehended
+mode-sensitive manifestation profile is A4's proposed answer to the same
+question.
+
+These are diagnostic branches, not a claimed exhaustive or exclusive
+ontology. A theory can have plurality at more than one level. No deduction
+here selects a preferred branch from an unstated coverage disjunction.
+
+### 4. Calibration and the strongest standing alternatives
+
+An ordinary comparison apprehends terms in their relation. It motivates
+distinguishing an act from its objects, but it does not show that the
+cognitive occurrence lacks intrinsic representations, capacities or other
+constituents. It also does not demonstrate exhaustive distinct knowledge of
+arbitrarily many objects through one simple act. Those are specific stronger
+claims requiring further warrant. The scope distinction matters to the
+classical comparison, not just to A4.
+
+Natural causal powers and relational properties supply the corresponding
+limited rationale on the impersonal side. One power's manifestations can
+vary with recipient conditions; one subject can be taller than one person
+and shorter than another without tall and short constituents. These cases
+undercut the rule "different relational roles imply different source parts".
+They do not establish that all source-level possibilities or their values
+are available without recipients. A4 must still supply a determinate prior
+basis for possible-recipient conditions. #2187's result excludes grounding
+productive modes in the very actual effects they explain under its stated
+priority bridges; it does not exclude every relation to a possible effect.
+
+The strongest formal-distinction account holds that different formal
+contents are one concrete reality without being forms informing a substrate
+or parts jointly actualizing it. Its proposed difference is neither mere
+synonymy nor a plurality of additional actualities. The burden is to defend
+that interpretation, not merely label its modes "formal". Conversely,
+rejecting it requires a reason that these determinations must be proper
+co-principles. Defining every intrinsic distinction as composition would
+apply to intellect, will and goodness on the classical side as well.
+
+The existing [identity and ranking laws](../../corpus/results/28f1b4f2-2468-4382-99ae-97498f1a98e0.json)
+already settle the logical identity point. Numerical equality in one type
+permits substitution: if each determination is literally equal to the
+foundation, the determinations are equal to each other, and any fixed
+predicate or relation must treat those equal terms alike. This does not
+prevent the foundation from satisfying several different predicates.
+Equality of real realizers is different: a noninjective map can realize
+distinct formal roles in one nature. Different roles must retain
+their formal or relational indices. Bare common realization cannot by itself
+explain an asymmetric value order. This is the same demand for intentional
+contents and A4 modes; the present work does not duplicate those laws.
+
+A further constraint applies to the intellectual explanation itself. If a
+comparison is said to generate mode distinctions, those same distinctions
+cannot also be its strict prior constitutive grounds in the same explanation.
+An account may instead ground possibility in the essence and intentional
+presence in apprehension, preserving two different explananda. It must make
+that distinction explicit; cognition does not automatically explain the
+possibility profile merely by apprehending it.
+
+For primary-source navigation, the relevant loci are Aquinas,
+[*ST* I q.15 a.2, body and replies](https://www.newadvent.org/summa/1015.htm#article2),
+[*ST* I q.85 a.4](https://www.newadvent.org/summa/1085.htm#article4),
+Scotus, [*Ordinatio* I d.8 p.1 q.4, nn.193–194 and 213–217](https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D8/Q4),
+and [I d.35, nn.7–8, 21, 25 and 27–32](https://www.logicmuseum.com/wiki/Authors/Duns_Scotus/Ordinatio/Ordinatio_I/D35).
+These passages were consulted to calibrate the alternatives; no new theorem
+is attributed to an author, no historical claim record is added, and a
+Scotist account of divine intellection is not attributed to A4.
+
+### 5. Formal consequences and omission tests
+
+The [posterior-constitution law](../../corpus/results/697e2177-62a3-4c3c-b7c3-c4032f2bcf7a.json)
+has two conclusions. Strict priority, posteriority of the selected
+specifications and the guarded constituent-to-priority bridge exclude
+selected real realizers distinct from the whole. Coverage then extends
+that conclusion to all real constituents. The argument allows nonempty
+finite explanation chains; transitivity converts them into the priority
+edge needed by the reused no-cycle result. It asserts neither that an
+actual intellect has these properties nor that there exists a constituent.
+
+The [priority controls](../../corpus/results/1b46fbae-427e-40ee-aa4c-1ff883e0045f.json)
+populate the interpretation and independently omit coverage, contribution
+and posteriority. A constituent left outside the realization map defeats
+the conclusion when coverage is omitted. Covered real constituents can
+coexist with posterior specification facts if the item-to-fact bridge is
+omitted. Reversing the priority order gives a nonvacuous proper constituent
+contributing to the target while posteriority fails. A separate case allows
+the target to explain a specification that explains a different operation
+fact, without a cycle. These controls concern countably many specification
+facts, distinguished from both source and effect existence facts; they are
+not further finite personal/impersonal duplicates.
+
+The same result applies the law to both of #2187's restored source-based
+interpretations, using their positive nature-to-mode explanation paths.
+Their realization maps already identify every realizer with the whole.
+Consequently the proper-realizer guard has no instances and simplicity
+already holds. This is a check of equal application, not independent support
+for either nature's simplicity. The omission cases expose what that
+application alone leaves untested.
+
+The [local operation-unity law](../../corpus/results/b1da92ca-e297-434d-a9cf-8312e23e4420.json)
+uses simplicity, intrinsic membership of operation realizers and faithful
+individuation by bearer, exercise and complete immediate realizer to show
+at most one operation at a fixed bearer and exercise. The
+[operation controls](../../corpus/results/dce2992b-13d9-47ca-9881-fd196e7fc0a7.json)
+allow an arbitrary object carrier and selected object set. They also give
+repeated operations with identical object profiles and omission cases for
+individuation, intrinsic membership and simplicity. One operation is
+compatible with a composite subject as well. The `ObjectOf` relation records
+incidence only: these are not proofs of correct apprehension or of the
+metaphysical possibility of a simple cognitive act. The complete-profile
+premise states the disputed adequacy of individuation; its name does not
+supply that warrant. The attempt records the verification and review of
+these exact results.
+
+### 6. Explanatory advantage and route consequences
+
+Conditional on independently warranted source-level cognition, the classical
+account gives an intelligible explanation of the intentional-presence facts:
+they depend on apprehension. This explains why the objects as apprehended
+need not be prior actualizers of the act. It does not prove that the act
+lacks all intrinsic constituents or derive cognition from simplicity.
+
+A4 can employ the same priority principle without intentionality. Its modes
+can depend on its nature while remaining independent of cognition. A mode's
+being mind-independent does not make it independent of its own source.
+If those modes are derivative specifications, the reverse-constitution
+objection fails for them too. If they are proper actualizing factors, the
+simplicity objection applies. The same fork applies to the classical account.
+
+The resulting judgment is **no demonstrated simplicity advantage from these
+criteria alone**. This is neither global metaphysical parity nor a finding
+that cognition has no explanatory value. It preserves A4 as a substantive
+candidate with unresolved source-level realization, and preserves the
+classical account's corresponding unity obligation. The strong principles
+needed to make object plurality compose were not independently defended by
+the ordinary cases. The weaker direction-sensitive criterion has the limited
+rationale stated above; its universal applicability remains open.
+
+The results are diagnostics for `f4180d0c`, `d1fb6414` and `3b40009e` and for
+the applications to `fe67d766` and `d164b1ff`. They are not new derivations of
+the actual-root apprehension conclusion `3a32d91c` or its intellect consumer
+`29818edd`. #1879's primary-object account and #1892's objective-eminence
+alternative remain relevant applications, not corollaries of generic act
+unity. #2184's carriage in the root remains distinct from carriage as such;
+its in-root purity premise `d83785e2` is not supplied by common real identity
+or by the constituency test.
+
+The next potentially discriminating evidence is a source-level argument
+establishing the complete immediate actuality and constituent coverage for
+one account, together with a reason the counterpart cannot satisfy the same
+conditions. Repeating a matched finite interpretation, counting objects,
+or restating the recognition criterion does not supply that evidence. This
+bounded investigation resolves the inference and coverage questions; it
+leaves those substantive realization and cognition applications open.
+
+## Effect-local perfection-as-mode: findings persisted from #1789 (2026-11-19; recorded 2026-11-28)
+
+These findings were posted as comments on issue #1789 on 2026-11-19 and are recorded in attempt [`8a110952`](../../corpus/attempts/8a110952-0313-4faa-b0f0-3b654ed1768b.json). A standalone JavaScript relation evaluator checked them. **No Lean, Comparator or corpus result certifies them, and no premise status changes.**
+
+- **Weakening.** In the conditional derivation of `b26c10a0` (`universalCauseTransfers`), the global premise `791fa216` can be replaced by the constructive classification `EffectLocalEsseOrMode`. The classification applies to a distinct effect `x` of a universal esse cause `c`: if `CausesIn c x esse` and `InAct x r`, then `r = esse ∨ ModeOfBeing x r`. The `esse` branch is closed by the antecedent. This avoids a classical case split on `r = esse`, which the existing zero-axiom Comparator would forbid. Exhaustive two-being, two-respect enumeration (run with the classically equivalent `r ≠ esse` form) found no assignment where `5e281daf`, `2f6b9eff` and the classification hold and the transfer fails. It found 20,944 assignments that separate this condition from the global and effect-local `InAct → ModeOfBeing` forms. Under the formal reading, q.4 a.2 co. and ad 3 give the classification its strongest positive warrant. `PerfectionOfBeing.PerfectOnlyInsofarAsBeing` (bearer in act in esse only) and `WholePowerPerfection.PurePerfectionsPertainToBeing` (determination kinds, with no respect dictionary or adapter to `ModeOfBeing`) do not supply it. The consumers `CausalPerfectionTransfer.naming` and `.goodness` take the unchanged transfer formula, so a certified replacement would compose with them unchanged.
+- **Sense discriminator.** On one shared assignment (root, producer, recipient; esse, skill, power to produce skill) both the classification and the transfer hold under IN_ACT_1 (formal) of `DISAMB-IN-ACT`. Both fail under IN_ACT_3 (formal-or-virtual), at the producer's virtual skill. That reading needs a different-respect virtual-power adapter. This is a sense-separating control, not evidence that the virtual reading is false.
+- **Concurrence control.** The current q.105 a.5 reading `CreatedAgentIsAppliedToActByGodReading` gives only that the created agent is moved in some respect. A nonvacuous model makes eight inputs true: `God(root)`, `CausesAllInGenus(root, esse)`, `5e281daf`, the IN_ACT_1 classification, `ActualityOnlyInsofarAsBeing`, `PerfectionsOfEffectPreexistInCauseReading`, that q.105 a.5 reading and `MoverCausesWhatItMovesTo`. In it, `2f6b9eff` and `b26c10a0` both fail at (root, recipient, skill). This is an entailment failure of the present encodings, not a critique of Aquinas's argument. The secondary-only rival in [shared-background tests](#shared-background-tests-and-surviving-rival) survives this bridge.
+
+**Next tests.**
+1. Compile `EffectLocalEsseOrMode` as a formal-actuality sibling: a zero-axiom transfer theorem plus a `decide` separator.
+2. State the inclusive virtual-power adapter as an open conditional bridge with its distinct respect index.
+3. Test a typed, non-God-indexed application/concurrence bridge for `2f6b9eff`, with the intermediary and the respect fixed.
+
 ## Research attempts citing this note
 
 - [Batch certification of eight exploration maps deriving eight bare root-path premises from deeper…](../../corpus/attempts/round2-perfection-primacy.json)
 - [Cartesian causal adequacy compared with q.4 a.2 preexistence and the cause-of-perfection premises](../../corpus/attempts/59336904-26c1-4562-a276-d7c4252ffb23.json)
 - [Distinguish grounding by the selected recipient from immanent life at the ultimate source](../../corpus/attempts/05c967c9-61b1-4090-b0dd-6556f974f46e.json)
 - [Does the actual self-knowing source affirm its own possessed goodness?](../../corpus/attempts/3648a6d9-446e-4afd-a319-294a358a065b.json)
+- [Effect-local esse-or-mode weakening of perfection-as-mode for perfection transfer (#1789)](../../corpus/attempts/8a110952-0313-4faa-b0f0-3b654ed1768b.json)
 - [Immanent primary-object route to subsistent self-understanding](../../corpus/attempts/8e3a7c52-90f4-4a72-a88d-61321ef294bc.json)
 - [Locate the generator's work in the onset of a new individual at division](../../corpus/attempts/f78f9ad3-617f-4238-9e5d-c565a718740c.json)
 - [Read issue354,related/dossier/previous unreceived-esse attempt and InfinityEternity.lean…](../../corpus/attempts/subsistent-infinity-reception-audit-20261031.json)

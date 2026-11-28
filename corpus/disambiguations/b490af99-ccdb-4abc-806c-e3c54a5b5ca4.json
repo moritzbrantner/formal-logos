@@ -1,0 +1,25 @@
+{
+ "id": "b490af99-ccdb-4abc-806c-e3c54a5b5ca4",
+ "label": "Luck of an undetermined outcome: present luck versus unguided outcome",
+ "term": "luck (of an undetermined outcome)",
+ "sense_definition_ids": [
+  "8eea9224-1415-4ba3-9d54-d0fb3bdef571",
+  "7f1ca0fb-f771-494c-9033-047038ab24e5"
+ ],
+ "resolution": "LUCK_1 (PresentLuckAt) is the same-set-up difference in outcome: nothing in the set-up accounts for it. It holds of every willed and every chancy two-way giver, and AGENT_CONTROL_2 implies it (controls, law 1). LUCK_2 (UnguidedOutcomeAt) is the absence of guidance control. The luck objection concludes LUCK_2 from LUCK_1. The step is not an entailment in the frame: the controls' theist model has LUCK_1 without LUCK_2. But the model escapes only because its operative governance differs between two worlds with the same set-up; with governance fixed by the set-up and governance of an output as a giving of it, LUCK_1 entails LUCK_2 and no being has the non-contrastive governed two-way profile (law 11). The objection is therefore relocated, not settled: it turns on whether operative governance can differ without a set-up difference, the agent-causation dispute. The governed-chance model escapes LUCK_2 in the same way, so the luck finding does not discriminate will from chance. No argument passes from one sense to the other.",
+ "term_label": "LUCK",
+ "senses": [
+  {
+   "id": "6d3a6cd0-a7c5-4a52-be5a-9ded7290648b",
+   "label": "LUCK_1",
+   "definition_id": "8eea9224-1415-4ba3-9d54-d0fb3bdef571",
+   "lean_declaration": "TruthCore.Causality.FreeWillCases.PresentLuckAt"
+  },
+  {
+   "id": "a8c0e1d0-d795-4ef5-ac24-16cb78930151",
+   "label": "LUCK_2",
+   "definition_id": "7f1ca0fb-f771-494c-9033-047038ab24e5",
+   "lean_declaration": "TruthCore.Causality.FreeWillCases.UnguidedOutcomeAt"
+  }
+ ]
+}

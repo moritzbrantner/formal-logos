@@ -1,0 +1,12 @@
+{
+  "id": "043b010f-0245-4d6d-8a75-c8ccc963f568",
+  "label": "The computational-functionalist rival strengthens its computational exclusion",
+  "subject_kind": "statement",
+  "subject_id": "c4daed8a-e519-469b-bf6d-2c4da76edb1d",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "7b0d138c-52f2-4d89-805b-b187a346322e",
+  "verification_result_id": "f2e15dbb-7f0c-4c4e-9165-59becf9173e5",
+  "strictness_result_id": "b8b02b40-11d9-45e5-a533-e9b31d428dd5",
+  "note": "Same frame, intellect, composition and component predicates. Controls conjunct 6 satisfies the exclusion with program functionalism false, so the exclusion does not imply the full rival. The added content is program functionalism (exact difference), which is the only conjunct the room tests."
+}

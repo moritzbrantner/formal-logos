@@ -47,7 +47,10 @@ pub mod synthesis;
 pub mod territory;
 pub mod thickness;
 mod transcription;
+/// The closure kind of a result that declares `restates_conclusion` (#2190).
+pub use transcription::RESTATES_CONCLUSION;
 pub mod tree;
+pub mod type_lints;
 pub mod unused_premises;
 pub mod workers;
 

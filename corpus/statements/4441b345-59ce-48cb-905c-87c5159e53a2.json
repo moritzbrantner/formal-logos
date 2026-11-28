@@ -1,0 +1,10 @@
+{
+  "id": "4441b345-59ce-48cb-905c-87c5159e53a2",
+  "label": "Welfare experientialism: no life is better for its subject than another with the same profile",
+  "paraphrase": "Analyst formulation of the experience requirement about welfare, attribution deferred: for all lives x and y with the same experiential profile, x is not better for its subject than y. Unread leads for its warrant: L. W. Sumner, Welfare, Happiness and Ethics; R. Crisp, Reasons and the Good. The stay-out verdict with same experience refutes it without any bridge (comparison conjunct 9). It is jointly satisfiable with q.5's biconditional, the case facts and the same-profile bridge (controls row 8), and it excludes q.5 with the case facts only through respect dominance (conjunct 10). It is not recorded as a rival to 060e7a1a.",
+  "lean_declaration": "TruthCore.Ethics.ExperienceMachine.WelfareExperientialismReading",
+  "definition_ids": [
+    "918ec28e-5b8a-4642-8e0c-d4b1098851e3",
+    "2ac9b4f7-1019-4795-ba51-ea05fa7ae54b"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "f95a6853-108a-45f1-942d-1cc58a859d07",
+  "label": "Classical frame on Rowe's signature: stage-2 goodness vocabulary, sufferer link, drawn goods",
+  "term": "classical frame on Rowe's signature",
+  "definition": "ClassicalFrame s adds to a Rowe signature, on the same carrier, the stage-2 goodness vocabulary (respects, InAct, GoodIn, CausesIn, WillsGoodFor, esse), the sufferer of each event, a productive relation from events to goods, and the Rowe outcome that consists in a being's being good in a respect.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.ClassicalFrame",
+  "note": "Analyst formulation for the permission-rule test (owner direction 2026-11-28, trolley lane), attribution deferred. See docs/notes/trolley-principles.md, section on the classical permission rule."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "54676e3c-3434-4efb-99ca-aa57acb27f98",
+  "label": "The computational-functionalist rival fails, from the internalized room and inheritance",
+  "argument_id": "7d2cfa9c-3131-47e3-b0fe-3c43a2e90f6d",
+  "challenge_module": "TruthCore.Results.Alternatives.ChineseRoom.Challenge",
+  "solution_module": "TruthCore.Results.Alternatives.ChineseRoom.Solution",
+  "theorem": "TruthCore.Results.Alternatives.ChineseRoom.roomRefutesComputationalRivalByInheritance",
+  "comparator_config": "results/54676e3c-3434-4efb-99ca-aa57acb27f98/comparator.json",
+  "status": "solution-present",
+  "description": "Searle's internalized room: a system other than the man, wholly realized by his activity, has the speaker's program; program functionalism makes it understand; inheritance passes the understanding to the man, against the room verdict. So the full computational-functionalist rival fails, through its first conjunct only. Each of inheritance and internalization is needed (controls conjuncts 2 and 3). Inheritance is the substantive middle premise: it is what the systems reply denies."
+}

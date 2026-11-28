@@ -20,7 +20,7 @@ function StatementLink({ id, names }: { id: string; names: Map<string, string> }
 function Bundles({ bundles, names }: { bundles: Case["bundles"]; names: Map<string, string> }) {
   return <ul>{bundles.map((bundle) => <li key={bundle.id} className="mt-5" id={`argument-${bundle.id}`}>
     <h3 className="font-medium">{bundle.label ?? bundle.id}</h3>
-    <p className="text-sm">{bundle.status === "verified" ? "Verified conditional derivation" : bundle.status === "transcription" ? "Transcription only" : "Verification required"}</p>
+    <p className="text-sm">{bundle.status === "verified" ? "Verified conditional derivation" : bundle.status === "transcription" ? "Transcription only" : bundle.status === "restatement" ? "Restates its conclusion (rule (d) only)" : "Verification required"}</p>
     {bundle.proofs.map(({ id, theorem }) => <Link key={id} className="link-quiet mt-2 block font-mono text-sm" href={`/results/${id}#lean-evidence`}>{theorem}</Link>)}
     <p className="mt-2">All premises required together:</p>
     <ul className="ml-5 list-disc">{bundle.premise_statement_ids.map((id) => <li key={id}>

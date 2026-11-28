@@ -5,6 +5,7 @@ public import TruthCore.Results.Modal.A5HistoryScope.Solution
 public import TruthCore.Results.Modal.AccessibilityComponents.Solution
 public import TruthCore.Results.Modal.ActualReasonWitness.Solution
 public import TruthCore.Results.Modal.ActualRecipientReplacement.Solution
+public import TruthCore.Results.Modal.ActualistContingencyRoute.Solution
 public import TruthCore.Results.Modal.ActualistDomains.Solution
 public import TruthCore.Results.Modal.B.Countermodels.Solution
 public import TruthCore.Results.Modal.B.DisconnectedScope.Solution
@@ -58,6 +59,7 @@ public import TruthCore.Results.Modal.PopulationClosureExactImpliesAmalgamation.
 public import TruthCore.Results.Modal.PopulationClosureSeparation.Solution
 public import TruthCore.Results.Modal.PossibilityTransfer.Solution
 public import TruthCore.Results.Modal.PossibleImpossibility.Solution
+public import TruthCore.Results.Modal.ProbabilityUnderdetermination.Solution
 public import TruthCore.Results.Modal.PrussPowerPremises.Solution
 public import TruthCore.Results.Modal.ReasonResponseHistory.Solution
 public import TruthCore.Results.Modal.ResearchFixture.Solution

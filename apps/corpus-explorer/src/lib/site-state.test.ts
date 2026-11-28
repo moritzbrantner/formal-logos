@@ -21,8 +21,14 @@ describe("state of the case (#200)", () => {
   });
 
   test("transcriptions are the results truth frontier lists as transcriptions", () => {
-    const transcriptions = corpus.results.filter((result) => resultKind(report, result.id).kind === "transcription");
-    expect(transcriptions.length).toBe(Object.keys(report.transcription_results).length);
+    // The frontier lists restatements (#2190) with the transcriptions: both close by rule (d) only.
+    const exempt = corpus.results.filter((result) => resultKind(report, result.id).kind !== "derivation");
+    expect(exempt.length).toBe(Object.keys(report.transcription_results).length);
+    for (const result of corpus.results) {
+      if (result.restates_conclusion) {
+        expect(resultKind(report, result.id)).toMatchObject({ kind: "restatement", transcription: { kind: "restates_conclusion", declared: true } });
+      }
+    }
     // Declared in the record (#391), or found by the single-application and assembly heuristics.
     for (const result of corpus.results) {
       const declared = result.transcription;

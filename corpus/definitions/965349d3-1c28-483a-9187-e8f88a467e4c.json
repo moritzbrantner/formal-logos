@@ -1,0 +1,23 @@
+{
+  "id": "965349d3-1c28-483a-9187-e8f88a467e4c",
+  "label": "The present window and precedence: Present t, t lies within the subject's present; Before t t'",
+  "term": "present window (specious present) and temporal precedence",
+  "definition": "`Present t`: the time t lies within the present of the selected subject, a short window (the specious present) within which a passage is experienced as going on rather than remembered. `Before t t'`: t is strictly earlier than t'. Both are supplied; no order axioms are assumed beyond what each statement states. The window is what lets a passage between two present times count as a present being moved (MOTION_1 is read at one time, the present), not as a finished history. The named Lean declaration is a premise or definition that takes this primitive as a parameter, not a definition of it; the primitive has no declaration of its own.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.PresentAcquisitionIn",
+  "note": "Analyst formulation for the vat-robustness diagnostic (owner direction 2026-11-28, Lane 6), attribution deferred. See docs/notes/vat-robustness.md.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "Present marks times within the subject's present window; Before is strict temporal precedence among times.",
+    "examples": [
+      "The interval in which the reader passes from not entertaining a question to entertaining it."
+    ],
+    "exclusions": [
+      "Yesterday's thoughts (outside the window)."
+    ],
+    "open_obligations": [
+      "Whether a window of positive length exists is part of the datum's warrant, which McTaggart's later view denies for appearers.",
+      "No metric or density of time is assumed."
+    ]
+  }
+}

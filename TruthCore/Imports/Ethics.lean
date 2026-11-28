@@ -2,11 +2,17 @@
 module
 
 public import TruthCore.Ethics.AgencyNeutrality
+public import TruthCore.Ethics.Euthyphro
+public import TruthCore.Ethics.EuthyphroDilemma
+public import TruthCore.Ethics.ExperienceMachine
 public import TruthCore.Ethics.HardCaseGoods
 public import TruthCore.Ethics.HardCaseTyped
 public import TruthCore.Ethics.MoralAccessFibers
+public import TruthCore.Ethics.PermissionRule
 public import TruthCore.Ethics.PopulationAggregation
 public import TruthCore.Ethics.PopulationComparability
 public import TruthCore.Ethics.PopulationScoring
 public import TruthCore.Ethics.RossDerived
 public import TruthCore.Ethics.RossPermission
+public import TruthCore.Ethics.Trolley
+public import TruthCore.Ethics.TrolleyRowe

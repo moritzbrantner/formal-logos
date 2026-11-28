@@ -1,0 +1,187 @@
+[batch]
+vocab = "TruthCore.Ethics.PermissionRule"
+results = "TruthCore.Results.Ethics.PermissionRule"
+
+[[statement]]
+id = "FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1"
+label = "FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1"
+lean = "ClassicalPermissionRule"
+paraphrase = "Analyst formulation, attribution deferred. On Rowe's signature with Rowe's WhollyGood read as the bearer predicate: for every such being g and every intense suffering e that occurs although g could prevent it (PERMITS_1), g actually draws some good, a being's being good in some respect, out of e (DRAWS_GOOD_1). No comparison with the suffering, no dependence and no beneficiary is required. An event-level strengthening of the recorded per-subject ad 1 reading."
+definitions = ["f95a6853-108a-45f1-942d-1cc58a859d07", "f8752977-e71b-41ac-b4b1-40a06e0400c1", "489e8d92-6e74-4ec0-899f-1090f1f02ea0", "493ac7e4-15a2-4dae-a7dd-5010a28f9fd4"]
+disambiguations = ["563a7016-a69b-4847-8d76-cd7044bf4648", "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3", "ea334d66-e711-4a96-a68f-080ced61cc33"]
+[statement.connection_plan]
+target_statement_id = "STMT-GOD-EXISTS"
+missing_bridge = "Through Rowe's core STMT-ROWE-NO-THEISTIC-BEING, whose plan targets GOD_4 exists. On Rowe's signature the event-level classical permission rule gives STMT-ROWE-PERMISSION-CONSTRAINT only together with the dependence and outweighing bridges (and the refined constraint with the weaker balancing bridge). Missing: warrant for or against those bridges as properties of the case GOD_4's drawing good from evil, and the bearer bridge from the case GOD_4 to Rowe's WhollyGood on a shared carrier."
+blocker = "The bearer bridge is unbuilt (issue #1735). The event-level rule is an analyst strengthening of the recorded ad 1 readings, which state neither dependence nor outweighing; no source research on either has been done here. Divine permission versus intention is owned by issue #1456."
+
+[[statement]]
+id = "7635b00e-301b-4cc2-a8d8-439e89455a4f"
+label = "Dependence bridge at permitted intense sufferings: each DRAWS_GOOD_1 good is a cost of prevention"
+lean = "DrawnGoodDependence"
+paraphrase = "Analyst formulation, attribution deferred. OPEN bridge, at permitted intense sufferings only: whenever a wholly good being g draws y's good in r out of an intense suffering e it permits, preventing e would lose that good outcome (Rowe's Cost). For an omnipotent drawer it holds only of goods that cannot be had without that very event."
+definitions = ["f95a6853-108a-45f1-942d-1cc58a859d07", "489e8d92-6e74-4ec0-899f-1090f1f02ea0", "40cc0fd2-55a0-4a74-a58d-e49154009aa2", "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db"]
+disambiguations = ["3eb8f657-20cd-46f3-9bc7-86e9730b8fa3"]
+[statement.connection_plan]
+target_statement_id = "STMT-GOD-EXISTS"
+missing_bridge = "Through Rowe's core STMT-ROWE-NO-THEISTIC-BEING, whose plan targets GOD_4 exists. On Rowe's signature the event-level classical permission rule gives STMT-ROWE-PERMISSION-CONSTRAINT only together with the dependence and outweighing bridges (and the refined constraint with the weaker balancing bridge). Missing: warrant for or against those bridges as properties of the case GOD_4's drawing good from evil, and the bearer bridge from the case GOD_4 to Rowe's WhollyGood on a shared carrier."
+blocker = "The bearer bridge is unbuilt (issue #1735). The event-level rule is an analyst strengthening of the recorded ad 1 readings, which state neither dependence nor outweighing; no source research on either has been done here. Divine permission versus intention is owned by issue #1456."
+
+[[statement]]
+id = "5ec94acc-6a62-49ad-986e-8506916412da"
+label = "Outweighing bridge at permitted intense sufferings: each DRAWS_GOOD_1 good OUTWEIGHS_1 it"
+lean = "DrawnGoodOutweighs"
+paraphrase = "Analyst formulation, attribution deferred. OPEN bridge, at permitted intense sufferings only: every good a wholly good being draws out of an intense suffering it permits is strictly greater than that suffering's evil in Rowe's sense (GreaterGood). The recorded ad 1 readings do not say this; the interpretation of the per-subject claim adds that the good need not outweigh the evil."
+definitions = ["f95a6853-108a-45f1-942d-1cc58a859d07", "489e8d92-6e74-4ec0-899f-1090f1f02ea0", "ee9d4fbf-139a-41a5-9bce-3b545506b95e", "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db"]
+disambiguations = ["3eb8f657-20cd-46f3-9bc7-86e9730b8fa3", "08bb6695-0431-4984-bad8-5e0a257b8b4a"]
+[statement.connection_plan]
+target_statement_id = "STMT-GOD-EXISTS"
+missing_bridge = "Through Rowe's core STMT-ROWE-NO-THEISTIC-BEING, whose plan targets GOD_4 exists. On Rowe's signature the event-level classical permission rule gives STMT-ROWE-PERMISSION-CONSTRAINT only together with the dependence and outweighing bridges (and the refined constraint with the weaker balancing bridge). Missing: warrant for or against those bridges as properties of the case GOD_4's drawing good from evil, and the bearer bridge from the case GOD_4 to Rowe's WhollyGood on a shared carrier."
+blocker = "The bearer bridge is unbuilt (issue #1735). The event-level rule is an analyst strengthening of the recorded ad 1 readings, which state neither dependence nor outweighing; no source research on either has been done here. Divine permission versus intention is owned by issue #1456."
+
+[[statement]]
+id = "cd94816b-6d42-4982-a85c-82d2b58a6da7"
+label = "Balancing bridge at permitted intense sufferings: each DRAWS_GOOD_1 good OUTWEIGHS_2 it"
+lean = "DrawnGoodOutweighsOrBalances"
+paraphrase = "Analyst formulation, attribution deferred. OPEN weaker bridge, at permitted intense sufferings only: every such drawn good is greater than the suffering's evil or balance-neutral in the supplied sense (Rowe p.336 n.3)."
+definitions = ["f95a6853-108a-45f1-942d-1cc58a859d07", "489e8d92-6e74-4ec0-899f-1090f1f02ea0", "9464f154-a2d0-4da9-b8fd-b98f3807bd56", "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db"]
+disambiguations = ["3eb8f657-20cd-46f3-9bc7-86e9730b8fa3", "08bb6695-0431-4984-bad8-5e0a257b8b4a"]
+[statement.connection_plan]
+target_statement_id = "STMT-GOD-EXISTS"
+missing_bridge = "Through Rowe's core STMT-ROWE-NO-THEISTIC-BEING, whose plan targets GOD_4 exists. On Rowe's signature the event-level classical permission rule gives STMT-ROWE-PERMISSION-CONSTRAINT only together with the dependence and outweighing bridges (and the refined constraint with the weaker balancing bridge). Missing: warrant for or against those bridges as properties of the case GOD_4's drawing good from evil, and the bearer bridge from the case GOD_4 to Rowe's WhollyGood on a shared carrier."
+blocker = "The bearer bridge is unbuilt (issue #1735). The event-level rule is an analyst strengthening of the recorded ad 1 readings, which state neither dependence nor outweighing; no source research on either has been done here. Divine permission versus intention is owned by issue #1456."
+
+[[statement]]
+id = "FOR_SAKE_2 rule: a DRAWS_GOOD_3 good from every intense suffering a wholly good being PERMITS_1"
+label = "FOR_SAKE_2 rule: a DRAWS_GOOD_3 good from every intense suffering a wholly good being PERMITS_1"
+lean = "JustifyingPermissionRule"
+paraphrase = "Analyst formulation, attribution deferred. For every wholly good being g and every intense suffering e it permits (PERMITS_1), g draws out of e a good that preventing e would lose and that strictly outweighs e (DRAWS_GOOD_3). The justifying reading (FOR_SAKE_2) of permitting evil only to draw good from it; the recorded ad 1 readings state neither the dependence nor the outweighing."
+definitions = ["f95a6853-108a-45f1-942d-1cc58a859d07", "f8752977-e71b-41ac-b4b1-40a06e0400c1", "362d9b0f-7d36-4b52-9cf2-a61c74a6368e", "ee9d4fbf-139a-41a5-9bce-3b545506b95e", "5b652eb4-4fff-4214-a282-19c39751ae79", "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db"]
+disambiguations = ["563a7016-a69b-4847-8d76-cd7044bf4648", "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3", "08bb6695-0431-4984-bad8-5e0a257b8b4a", "ea334d66-e711-4a96-a68f-080ced61cc33"]
+[statement.connection_plan]
+target_statement_id = "STMT-GOD-EXISTS"
+missing_bridge = "Through Rowe's core STMT-ROWE-NO-THEISTIC-BEING, whose plan targets GOD_4 exists. On Rowe's signature the event-level classical permission rule gives STMT-ROWE-PERMISSION-CONSTRAINT only together with the dependence and outweighing bridges (and the refined constraint with the weaker balancing bridge). Missing: warrant for or against those bridges as properties of the case GOD_4's drawing good from evil, and the bearer bridge from the case GOD_4 to Rowe's WhollyGood on a shared carrier."
+blocker = "The bearer bridge is unbuilt (issue #1735). The event-level rule is an analyst strengthening of the recorded ad 1 readings, which state neither dependence nor outweighing; no source research on either has been done here. Divine permission versus intention is owned by issue #1456."
+
+[[statement]]
+id = "Permission-rule controls: bridges, relocation shape, ad 1 readings and balance"
+label = "Permission-rule controls: bridges, relocation shape, ad 1 readings and balance"
+lean = "PermissionRuleControls"
+paraphrase = "Analyst formulation, attribution deferred. Finite fire models (God, fawn, lion; the fawn suffers, the lion is fed). (1) Rule, dependence and outweighing hold with the linked ontological goodness and Rowe's constraint; the drawn good goes to the lion, not the sufferer. (2) With the linked ontological goodness and without outweighing, Rowe's constraint and the justifying rule fail, and Rowe-gratuitous suffering coexists with an omniscient omnipotent bearer. (3) With the linked ontological goodness and without dependence, the constraint fails. (4) The linked ontological goodness holds while the rule and the constraint fail. (5) The constraint does not require the bridges: Rowe's constraint and its refined form hold through an equal-or-worse evil cost while no productive relation and good-outcome map satisfy the rule with even the balancing bridge (an artifact of emptying the greater-good and balance relations). (6) Rule with both bridges gives the justifying rule, which gives the rule; the justifying rule alone gives Rowe's constraint. (7) The event-level rule gives the recorded per-subject reading, translating its privative evil in a subject as subject of a permitted intense suffering (an analyst bridge); the converse fails when one subject suffers two events. (8) Structural surrogate: the recorded collective reading, with freely chosen permission and production relations, holds while the event-level rule fails. (9) With balance-neutral drawn goods the refined constraint holds and the simplified one fails. (10) With the frame free, given a sufferer map and one outcome, the premises of the simplified-constraint derivation hold for some frame exactly when the greater-good-only constraint holds."
+definitions = ["f95a6853-108a-45f1-942d-1cc58a859d07", "a005efaa-fb1a-4da2-b30a-04cb1c82719a", "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db", "38732f26-fc3e-453b-8a73-35bd8b6c8239", "48a22b44-e7ae-4a4f-9a67-e27cc0b32826", "4cf2c136-4e29-41ae-8cc8-aab948420c23", "f8752977-e71b-41ac-b4b1-40a06e0400c1", "489e8d92-6e74-4ec0-899f-1090f1f02ea0", "40cc0fd2-55a0-4a74-a58d-e49154009aa2", "362d9b0f-7d36-4b52-9cf2-a61c74a6368e", "ee9d4fbf-139a-41a5-9bce-3b545506b95e", "9464f154-a2d0-4da9-b8fd-b98f3807bd56", "493ac7e4-15a2-4dae-a7dd-5010a28f9fd4", "5b652eb4-4fff-4214-a282-19c39751ae79"]
+disambiguations = ["563a7016-a69b-4847-8d76-cd7044bf4648", "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3", "08bb6695-0431-4984-bad8-5e0a257b8b4a", "ea334d66-e711-4a96-a68f-080ced61cc33", "a9f886f9-c7ee-4680-8e88-91bd15fe0cc9", "96042b66-e854-59f3-a8b5-061a3f7d8136"]
+[statement.connection_plan]
+target_statement_id = "STMT-GOD-EXISTS"
+missing_bridge = "Through Rowe's core STMT-ROWE-NO-THEISTIC-BEING, whose plan targets GOD_4 exists. On Rowe's signature the event-level classical permission rule gives STMT-ROWE-PERMISSION-CONSTRAINT only together with the dependence and outweighing bridges (and the refined constraint with the weaker balancing bridge). Missing: warrant for or against those bridges as properties of the case GOD_4's drawing good from evil, and the bearer bridge from the case GOD_4 to Rowe's WhollyGood on a shared carrier."
+blocker = "The bearer bridge is unbuilt (issue #1735). The event-level rule is an analyst strengthening of the recorded ad 1 readings, which state neither dependence nor outweighing; no source research on either has been done here. Divine permission versus intention is owned by issue #1456."
+
+[[argument]]
+id = "Rowe's permission constraint, from FOR_SAKE_1 with dependence and outweighing"
+label = "Rowe's permission constraint, from FOR_SAKE_1 with dependence and outweighing"
+theorem = "classicalRuleYieldsPermissionConstraint"
+premises = ["FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1", "7635b00e-301b-4cc2-a8d8-439e89455a4f", "5ec94acc-6a62-49ad-986e-8506916412da"]
+conclusion = "STMT-ROWE-PERMISSION-CONSTRAINT"
+rule = "Instantiation of the rule, then the two bridges at the drawn good"
+meaning = "If a wholly good omniscient being permits an intense suffering, the rule supplies a drawn good; dependence makes its outcome a cost of prevention and outweighing makes it strictly greater, so a blocking cost exists. Control 10: with the frame free, the premises hold for some frame exactly when the greater-good-only constraint holds, but the witness reads the productive relation as 'is a greater-good cost', which is not production (DRAWS_GOOD_1's recorded meaning); under the intended-model test this is therefore not a restatement. Its support for the constraint is exactly as strong as the two bridges, which carry the contested load. Unlike the WHOLLY_GOOD_1 relocation (whose free comparison Better is anchored to nothing and whose witness is an intended model of an outcome comparison), the rule here is tied to a recorded ad 1 reading (control 7). The bridges are stated only at permitted intense sufferings; the justifying rule alone also suffices (control 6)."
+axioms = []
+sense_bridges = [{ term = "DRAWS_GOOD", from = "d00b72b5-be3f-47c0-8408-bb1bd3f6cedf", to = "102646aa-ccfe-4c9e-9096-4f112101e544", statement_id = "7635b00e-301b-4cc2-a8d8-439e89455a4f" }]
+
+[[argument]]
+id = "Rowe's refined constraint, from FOR_SAKE_1 with dependence and balancing"
+label = "Rowe's refined constraint, from FOR_SAKE_1 with dependence and balancing"
+theorem = "classicalRuleYieldsRefinedConstraint"
+premises = ["FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1", "7635b00e-301b-4cc2-a8d8-439e89455a4f", "cd94816b-6d42-4982-a85c-82d2b58a6da7"]
+conclusion = "STMT-ROWE-REFINED-PERMISSION-CONSTRAINT"
+rule = "Instantiation of the rule, then the two bridges at the drawn good"
+meaning = "As for the simplified constraint, with the weaker balancing bridge (OUTWEIGHS_2) and Rowe's refined constraint, which counts a balance-neutral good loss as a blocking cost. The same intended-model reason applies; the support is exactly as strong as the dependence and balancing bridges."
+axioms = []
+sense_bridges = [{ term = "DRAWS_GOOD", from = "d00b72b5-be3f-47c0-8408-bb1bd3f6cedf", to = "102646aa-ccfe-4c9e-9096-4f112101e544", statement_id = "7635b00e-301b-4cc2-a8d8-439e89455a4f" }]
+
+[[argument]]
+id = "Balancing bridge, from the outweighing bridge"
+label = "Balancing bridge, from the outweighing bridge"
+theorem = "outweighsGivesOrBalances"
+premises = ["5ec94acc-6a62-49ad-986e-8506916412da"]
+conclusion = "cd94816b-6d42-4982-a85c-82d2b58a6da7"
+rule = "Disjunction introduction under the universal quantifier"
+meaning = "OUTWEIGHS_1 implies OUTWEIGHS_2 for any balance relation. Strength registration; control 9 shows the converse fails."
+axioms = []
+weakening = true
+sense_bridges = [{ term = "OUTWEIGHS", from = "cb7e80ee-9427-4b8d-9b91-8dfb553f3e11", to = "cf31f0e9-d2b5-4b0a-809e-843b0acd6fd9", statement_id = "cd94816b-6d42-4982-a85c-82d2b58a6da7", role = "conclusion" }]
+
+[[argument]]
+id = "FOR_SAKE_1 rule, from the FOR_SAKE_2 rule"
+label = "FOR_SAKE_1 rule, from the FOR_SAKE_2 rule"
+theorem = "justifyingGivesRule"
+premises = ["FOR_SAKE_2 rule: a DRAWS_GOOD_3 good from every intense suffering a wholly good being PERMITS_1"]
+conclusion = "FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1"
+rule = "Projection of the drawn good"
+meaning = "A DRAWS_GOOD_3 good drawn from each permitted intense suffering is in particular a DRAWS_GOOD_1 good. Strength registration; control 2 shows the converse fails."
+axioms = []
+weakening = true
+sense_bridges = [{ term = "DRAWS_GOOD", from = "8defe8f8-f553-468f-9f2d-d2c25b756fa1", to = "d00b72b5-be3f-47c0-8408-bb1bd3f6cedf", statement_id = "FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1", role = "conclusion" }, { term = "FOR_SAKE", from = "bff1511d-c7ea-4ba6-a730-3e1644c2521a", to = "974b66f1-50ff-4c47-8c43-759452186c46", statement_id = "FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1", role = "conclusion" }]
+
+[[argument]]
+id = "Permission-rule controls"
+label = "Permission-rule controls"
+theorem = "controls"
+premises = []
+conclusion = "Permission-rule controls: bridges, relocation shape, ad 1 readings and balance"
+rule = "Explicit finite models and general lemmas"
+meaning = "Finite fire models and general lemmas comparing the classical rule, the two bridges, the WHOLLY_GOOD_3 reading with the sufferer link, the recorded ad 1 readings and Rowe's two constraints; see the statement. Senses appear side by side, not mixed. Models of non-entailment and nonvacuity only."
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+sense_mixing_control = true
+
+[[relation]]
+id = "Justifying rule strengthens the drawn-good rule"
+label = "Justifying rule strengthens the drawn-good rule"
+subject_kind = "statement"
+subject_id = "FOR_SAKE_2 rule: a DRAWS_GOOD_3 good from every intense suffering a wholly good being PERMITS_1"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1"
+note = "FOR_SAKE_2 implies FOR_SAKE_1; the converse fails (permission-rule controls 2)."
+verification_result_id = "FOR_SAKE_1 rule, from the FOR_SAKE_2 rule"
+strictness_result_id = "Permission-rule controls"
+
+[[relation]]
+id = "Outweighing strengthens balancing for drawn goods"
+label = "Outweighing strengthens balancing for drawn goods"
+subject_kind = "statement"
+subject_id = "5ec94acc-6a62-49ad-986e-8506916412da"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "cd94816b-6d42-4982-a85c-82d2b58a6da7"
+note = "OUTWEIGHS_1 for every drawn good at permitted intense sufferings implies OUTWEIGHS_2 for every such drawn good; the converse fails (permission-rule controls 9)."
+verification_result_id = "Balancing bridge, from the outweighing bridge"
+strictness_result_id = "Permission-rule controls"
+
+[[relation]]
+id = "Permission-rule controls test the per-subject ad 1 reading"
+label = "Permission-rule controls test the per-subject ad 1 reading"
+subject_kind = "argument"
+subject_id = "Permission-rule controls"
+predicate = "tests"
+object_kind = "statement"
+object_id = "STMT-GOD-DRAWS-GOOD-FROM-EVERY-EVIL"
+note = "Control 7: the event-level analyst rule implies this reading under the translation by sufferers; the converse fails when one subject suffers two events."
+
+[[relation]]
+id = "Permission-rule controls test the collective ad 1 reading"
+label = "Permission-rule controls test the collective ad 1 reading"
+subject_kind = "argument"
+subject_id = "Permission-rule controls"
+predicate = "tests"
+object_kind = "statement"
+object_id = "dbbe048f-8b90-5200-bdb3-d9c31c6c44d3"
+note = "Control 8: the collective actual reading holds while no good is drawn from the particular event, so it does not give the event-level rule."
+
+[[relation]]
+id = "Permission-rule controls test the simplified-constraint derivation"
+label = "Permission-rule controls test the simplified-constraint derivation"
+subject_kind = "argument"
+subject_id = "Permission-rule controls"
+predicate = "tests"
+object_kind = "argument"
+object_id = "Rowe's permission constraint, from FOR_SAKE_1 with dependence and outweighing"
+note = "Controls 2, 3 and 5: each bridge is needed, and the premise bundle is strictly stronger than the constraint."
+

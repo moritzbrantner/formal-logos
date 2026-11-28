@@ -1,0 +1,10 @@
+{
+  "id": "6197de2e-2f83-4f03-ac17-517ce56ed8cc",
+  "label": "Chinese-room controls test internalization",
+  "subject_kind": "argument",
+  "subject_id": "f889ec9b-fd58-4aea-86ec-4466c3339dba",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a4937389-694f-41af-aba6-ea5d5a7d359f",
+  "note": "Conjunct 3: every other premise of the inheritance refutation holds with a realized system that does not run the speaker's program, so internalization is needed."
+}

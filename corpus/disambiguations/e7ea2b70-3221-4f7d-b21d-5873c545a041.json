@@ -1,0 +1,25 @@
+{
+  "id": "e7ea2b70-3221-4f7d-b21d-5873c545a041",
+  "label": "Evident: to the senses versus in first-person awareness",
+  "term": "evident",
+  "term_label": "EVIDENT",
+  "resolution": "EVIDENT_1 is the perceptual datum (the subject perceives some being as acquiring a respect); EVIDENT_2 is the first-personal datum (the subject's own occurrent thinking acquires a respect). Each is the datum of a separate support of STMT-SOMETHING-IS-MOVED-IN-THIS-WORLD; no argument uses both. That statement's 'evident to the senses' names its observation warrant, EVIDENT_1, and is not part of its Lean type `∃ x r, MovedIn x r`. The vat scenario is a specific undercutting challenge to the EVIDENT_1 warrant (indiscriminability plus closure), whose force is contested; on an internalist reading of perceptual content it targets only the veridicality premise, and on the computational reading the perceptual support survives (Control.ComputationalVat). It leaves EVIDENT_2 untouched; the demon case (Control.DemonThinker) separates the two. Neither encoded datum delivers being moved (MOTION_1) by itself: both need earlier ability (the potency step) and a passage premise, each support the weakest version it uses (thought onsets or perceived passages). On per se or extensionalist accounts of perceiving change, the perceptual datum is richer, but the potency step is still not perceived.",
+  "sense_definition_ids": [
+    "6c9d2576-ecc3-4f7d-98db-98c18be858ca",
+    "2c6c0117-04a0-452f-84bb-0f4a15e0b1a3"
+  ],
+  "senses": [
+    {
+      "id": "6da78473-1f7a-4fe2-ba71-e4178b62408e",
+      "label": "EVIDENT_1",
+      "definition_id": "6c9d2576-ecc3-4f7d-98db-98c18be858ca",
+      "lean_declaration": "TruthCore.Epistemology.VatRobustness.PerceivesSomeAcquisition"
+    },
+    {
+      "id": "d923af55-08ec-45bb-bdd9-a525b99497e2",
+      "label": "EVIDENT_2",
+      "definition_id": "2c6c0117-04a0-452f-84bb-0f4a15e0b1a3",
+      "lean_declaration": "TruthCore.Epistemology.VatRobustness.OwnThoughtAcquisition"
+    }
+  ]
+}

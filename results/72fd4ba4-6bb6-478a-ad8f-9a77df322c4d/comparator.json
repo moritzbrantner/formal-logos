@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Epistemology.VatRobustness.Challenge",
+  "solution_module": "TruthCore.Results.Epistemology.VatRobustness.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Epistemology.VatRobustness.thoughtOnsetOfPassage"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

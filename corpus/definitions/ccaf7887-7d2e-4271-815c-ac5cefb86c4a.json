@@ -1,0 +1,9 @@
+{
+  "id": "ccaf7887-7d2e-4271-815c-ac5cefb86c4a",
+  "label": "Governed output is given: governance of an output by a standard is a giving of it",
+  "term": "governed output is given (GovernedOutputIsGiven)",
+  "definition": "GovernedOutputIsGiven F M: for every world v, beings y and x and standard k, if k governs y's giving of x at v and requires x's being as an output, then y gives x being at v (GivesTo).",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.GovernedOutputIsGiven",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. Used only inside the controls' law 11. Governing is successful giving, as the declaration's own documentation says; the theist model satisfies it."
+}

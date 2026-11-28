@@ -1,0 +1,23 @@
+{
+  "id": "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db",
+  "label": "Good outcome map: the Rowe outcome consisting in a being's being good in a respect",
+  "term": "good outcome map",
+  "definition": "ClassicalFrame.goodOutcome y r is the Rowe outcome that consists in y's being good in respect r, so that Rowe's Cost and GreaterGood can be asked of a drawn good.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.ClassicalFrame.goodOutcome",
+  "note": "Analyst formulation for the permission-rule test (owner direction 2026-11-28, trolley lane), attribution deferred. See docs/notes/trolley-principles.md, section on the classical permission rule.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "The Rowe outcome that is y's being good in respect r.",
+    "examples": [
+      "The lion's being fed (good in strength) as an outcome of a fire."
+    ],
+    "exclusions": [
+      "An outcome that is an evil.",
+      "A whole state of the world."
+    ],
+    "open_obligations": [
+      "No injectivity or surjectivity is assumed; outcomes that are not drawn goods remain in Rowe's signature."
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dcc7d709-587d-4b2c-948c-2cafc8aa6d01",
+  "label": "Computational exclusion, from the full computational-functionalist rival (inference)",
+  "input_statement_ids": [
+    "c4daed8a-e519-469b-bf6d-2c4da76edb1d"
+  ],
+  "output_statement_id": "7b0d138c-52f2-4d89-805b-b187a346322e",
+  "rule": "Conjunction elimination",
+  "meaning": "The full computational-functionalist rival implies its exclusion conjunct.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

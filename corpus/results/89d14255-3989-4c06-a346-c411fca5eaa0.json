@@ -1,0 +1,11 @@
+{
+  "id": "89d14255-3989-4c06-a346-c411fca5eaa0",
+  "label": "Vat-robustness finite interpretations, checked",
+  "argument_id": "e526b1be-2f64-43e1-ba06-b3afeeb7e012",
+  "challenge_module": "TruthCore.Results.Epistemology.VatRobustness.Challenge",
+  "solution_module": "TruthCore.Results.Epistemology.VatRobustness.Solution",
+  "theorem": "TruthCore.Results.Epistemology.VatRobustness.controls",
+  "comparator_config": "results/89d14255-3989-4c06-a346-c411fca5eaa0/comparator.json",
+  "status": "solution-present",
+  "description": "Ten finite interpretations. The demon interpretation separates the supports: perceptual veridicality fails while the first-personal support goes through and its conclusion holds. The computational vat keeps the perceptual support (veridical perception of a computational object) while the thought-onset premise fails and its energeia rival holds. Thought-only motion and the computational vat make the two passage versions strictly weaker than the general premise. The self-moving thinker satisfies the first-personal support with the thinker moving itself in the thought respect. The Cambridge-only change (an otherwise unchanging bearer gaining a relation) refutes the bare variation-to-motion bridge while the transfer premises hold. The static mind, at-at, Megarian, Cambridge and cessation-only interpretations each satisfy every other premise of the first-personal support (with the variation datum in the last) while one premise fails and nothing is moved, so the datum, the passage premise, earlier ability, bearer-reality and the onset premise are each needed. The at-at interpretation shows that a present acquisition does not by itself give a being moved (PRESENT_CHANGE_1 without the bridge). Facts about these finite interpretations only."
+}

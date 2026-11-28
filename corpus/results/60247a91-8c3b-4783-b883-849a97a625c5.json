@@ -1,0 +1,11 @@
+{
+  "id": "60247a91-8c3b-4783-b883-849a97a625c5",
+  "label": "Exact difference of the computational-functionalist rival over its exclusion",
+  "argument_id": "67cac784-8ac7-4194-bebc-e60c2d61573a",
+  "challenge_module": "TruthCore.Results.Alternatives.ChineseRoom.Challenge",
+  "solution_module": "TruthCore.Results.Alternatives.ChineseRoom.Solution",
+  "theorem": "TruthCore.Results.Alternatives.ChineseRoom.computationalRivalExactDifference",
+  "comparator_config": "results/60247a91-8c3b-4783-b883-849a97a625c5/comparator.json",
+  "status": "solution-present",
+  "description": "Premise-free equivalence certificate: on every frame and predicates the full computational-functionalist rival holds exactly when the computational exclusion and computational functionalism both hold. So the room, which bears only on computational functionalism, bears on the rival only through this exact difference."
+}

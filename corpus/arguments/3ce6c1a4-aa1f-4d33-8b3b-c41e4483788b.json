@@ -20,6 +20,7 @@
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "52352824-6be9-53c6-83d4-82fed9a08cbb",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe",
     "008cb21a-256c-5a90-822c-acd4591d699a",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
     "9969dfc2-1f2e-50be-b5e6-1f9cd402c7a6",
@@ -58,5 +59,9 @@
     "92df85d7-aae7-57ac-b84e-3780ade842f1",
     "c529e8d3-43e3-53a8-a82f-3955e9815265",
     "567c3e74-9514-52d9-b3b6-f5a3af078784"
-  ]
+  ],
+  "strong_version_needed": {
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3": "The premise is applied to a cause whose actual concreteness is not otherwise available: a maximum in esse (maximumEqualsRoot, actualRootMaximum), the uniting or external cause of a supposed composite or distinct-esse root, or an arbitrary given cause or prior. The proof relies on the premise's output that this cause is concrete and exists at w (ActualConcreteGround c x), either to contradict rootness or as part of the conclusion. The weak version ActualEsseCauseIsActualGround (b17a8954) assumes ActualConcrete c and yields only grounds w c x.",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof decides `p.esseOf n = p.essenceOf n` by excluded middle (in identityOfActualRootFromOtherCause). The negative branch ends in contradiction, so double-negation elimination would do. But the bearer is an actual root or bearer, which is not a GOD_4 candidate (the theorem has no GOD_4 predicate for it), and LocalLogic (ca432e24) gives double-negation elimination only for a GOD_4 candidate's esse–essence identity. LocalLogic otherwise decides only identity between a bearer in act and a GOD_4 candidate. The proof also applies excluded middle to the identity of an arbitrary being with the root (y = n or y = r), outside that scope."
+  }
 }

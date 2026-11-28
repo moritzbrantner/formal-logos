@@ -27,9 +27,9 @@ export const GRAPH_STATUSES: ReadonlyArray<{ id: GraphStatus; label: string; des
   },
   {
     id: "transcription",
-    label: "Transcription only",
+    label: "Transcription or restatement only",
     description:
-      "Conclusion only of transcription results (invariant 16): declared in the result record, or a proof that applies one premise or only assembles premises; verified, but not progress by itself. It is closed (off the frontier) only when every premise of such a result is closed.",
+      "Conclusion only of transcription results (invariant 16): declared in the result record, or a proof that applies one premise or only assembles premises; or of results whose premises restate it over free parameters (#2190). Verified, but not progress by itself. It is closed (off the frontier) only when every premise of such a result is closed.",
   },
   {
     id: "self-evident",
