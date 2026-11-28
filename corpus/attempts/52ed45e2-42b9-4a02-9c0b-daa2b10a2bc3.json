@@ -1,0 +1,35 @@
+{
+  "id": "52ed45e2-42b9-4a02-9c0b-daa2b10a2bc3",
+  "label": "Definition links checked against bound types: WELL_FOUNDEDNESS trim and blocked epistemic and fifth-way links",
+  "statement_ids": [
+    "39f7c63d-b372-564c-b18a-ed09d02dda9a",
+    "0f5b53ef-0872-597b-b2f0-fc22b8df600a",
+    "2047d14b-7f50-4e46-9284-8972d135ef9e",
+    "b391c809-50b9-488c-909d-6ba6658b989e",
+    "d92ee0fc-2b21-4e73-8fdb-4cf3fa2f5c4b",
+    "0c1a5185-eb02-4905-be59-2bb4d8f95ff7",
+    "8c6a14f8-5df6-4c29-916f-25185a160415",
+    "d75c014a-08dd-47d4-b470-806d59688896",
+    "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+    "070cef3e-cabc-56a5-9f78-af671d9ad194",
+    "658814de-ffeb-5824-afdd-2797e5cdad42",
+    "efda546f-c3e5-5a68-990b-73f96258f75c"
+  ],
+  "date": "2026-11-28",
+  "kind": "reading",
+  "outcome": "succeeded",
+  "summary": "Issues #1524, #1375 and #1114; next test (a) of attempt a4d430a0. (1) STMT-ACTUAL-GROUNDING-ASYMMETRIC (39f7c63d) and STMT-ACTUAL-GROUNDING-IS-DEPENDENCE (0f5b53ef) no longer link c86cc1d1 (GroundAncestor) or c57e2682 (ActualRoot), and 2047d14b no longer links c57e2682: their bound types use only ActualConcrete, grounds and (0f5b53ef) the DependsForBeing binder. The stale WELL_FOUNDEDNESS disambiguation links (c529e8d3, 6e92c6e3) on 39f7c63d and on the five arguments that use it as premise or conclusion were removed, and the sense-allowlist entries this freed were dropped (no entry added). The equivocation preflight of the unregistered sibling actualGroundingAsymmetricViaDistinct (premises 0f5b53ef, 0f49d71e, 2047d14b; conclusion 39f7c63d; Comparator-checked through the d86e618b config) now reports no unbridged mixing, so the sense obstacle to registering it is gone; registering it is a separate step. (2) #1375 epistemic-authority links are blocked: the definitions 58ca78b4 (EpistemicRole), 603ba4fa (IndependentInstance) and 00afca5b (ConstitutiveAim) all occur in the bound types, but b391c809, d92ee0fc, 0c1a5185, 8c6a14f8 and d75c014a already link d13c0241 (Frame), registered as sense 1 of EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING, whose senses 2 and 3 are 58ca78b4 and 603ba4fa. Test: adding 58ca78b4 to b391c809 makes argument 1eae5cd6 fail truth check (senses 1 and 2 mixed without a bridge); reverted. Likewise adding dcbd9590 (sense 4, the exact definition of ThereAreEpistemicReasons) to f56b2ee7 makes argument 5ce876b8 mix senses 1 and 4. No bookkeeping bridge or allowlist entry was added. (3) The fifth-way source readings 070cef3e, 658814de and efda546f take NaturalBody, RegularlyAttains, Best, ByChance and HasCognition as free binders, and no existing definition gives their fifth-way sense: b5b918e7 fixes one finite model's scope, and CHANCE_1/CHANCE_2 (e0179074, 0fe412ef) concern a giver's giving of being, not rare accidental attainment; linking either would be false. Dispositions are in docs/definitions-audit.md, section 'Reaching-root statements without definition links'. No Lean type, proof or frontier closure changed.",
+  "blocker": "Remaining: (a) the epistemic-authority links and the f56b2ee7 link wait for the #1376 reclassification of the shared Frame sense; (b) the fifth-way statements need a sourced definition of a casu (ST I q.2 a.3 co., following Physics II.5: what happens rarely) and of regular attainment, each pointing to its binder; (c) register actualGroundingAsymmetricViaDistinct as an argument concluding 39f7c63d.",
+  "evidence": [
+    "d86e618b-56d8-4e5d-9a30-1b4d20bdc82f"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-28"
+    }
+  ]
+}
