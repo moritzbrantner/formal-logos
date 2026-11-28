@@ -295,12 +295,14 @@ judgment, not a ranking of the supports, and it changes no establishment.
 
 ## Frontier effect
 
-`truth frontier-diff --base 6a097c52f`:
+`truth frontier-diff --base 24c86b3d0` (the merge base after merging
+`origin/main`):
 
-- Verified support alternatives: 882 → 888.
+- Verified support alternatives: 889 → 895.
   - Two are the new supports of fbc516c1.
   - Two are registration steps: 8c406b05 to c0d4fbbb, and 8c406b05 to
-    c1ec7d06.
+    c1ec7d06. `truth orphans` classifies them as bare-premise strength
+    registrations: connected only, no warrant.
   - Two are the mutual pair 981f3cb0 ⇄ 150f4bc2. Its strength-registration
     direction (150f4bc2 from 981f3cb0) is a loop back and adds no warrant.
 - Added bare premises: 045b1258, 0dd8dfd1, 150f4bc2, 20ab4640, 39791943,
