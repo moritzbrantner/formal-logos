@@ -1,0 +1,9 @@
+{
+  "id": "9029a7bf-ecb7-474b-a17b-d2673b3c55f8",
+  "label": "DESIRABLE_2: desirable as having the perfection, with the has-presupposition",
+  "term": "desirable as having the perfection (DESIRABLE_2)",
+  "definition": "DESIRABLE_2: x, as having the perfection p, is desirable; desirability in p presupposes that x actually has p (DesirableIn x p implies Has x p). Lean: the structure DesirabilityAsHaving with the field asHaving.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.ExperienceMachine.DesirabilityAsHaving",
+  "note": "Analyst sense reading the gloss of DEF-DESIRABLE-IN-A-PERFECTION ('x, as having the perfection p, is desirable') as a presupposition, attribution deferred. With q.5's perfect-in-act reading it yields the backward half of desirable insofar as PERFECT_1 (comparison conjunct 13), and with experientialism, the forward half and the machine case facts it is inconsistent. Whether q.5 a.1 co. intends this presupposition is not decided here."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "e63157b3-b44d-42f0-8325-a22fdfa7e4ed",
+  "label": "DESIRABLE_1: desirable in a respect, a bare per-respect parameter",
+  "term": "desirable in a respect, bare (DESIRABLE_1)",
+  "definition": "DESIRABLE_1: `DesirableIn x p` is a per-bearer, per-respect relation constrained only by the premises that mention it. Nothing in the sense says whose appetite is meant, and it carries no presupposition that x has p. Lean: the one-field structure DesirabilityBare.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.ExperienceMachine.DesirabilityBare",
+  "note": "Analyst sense for the experience-machine batch, attribution deferred. It is the formal content of q.5's DesirableIn parameter as encoded (DEF-DESIRABLE-IN-A-PERFECTION states that DesirableIn is a parameter fixed only by the q.5 premises). The experientialism statements, the two halves and the comparison's generic conjuncts use this sense. It differs from DESIRABLE_2 in lacking the has-presupposition and from DESIRABLE_3 in lacking any tie to betterness for a subject."
+}
