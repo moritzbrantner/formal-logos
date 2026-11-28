@@ -140,6 +140,7 @@ public import TruthCore.Causality.FixedContentDoxasticVeracity
 public import TruthCore.Causality.FixedDurationGrimReaper
 public import TruthCore.Causality.Frame
 public import TruthCore.Causality.FrameAdapters
+public import TruthCore.Causality.FreeWillCases
 public import TruthCore.Causality.FullFirstCause
 public import TruthCore.Causality.FullnessCandidates
 public import TruthCore.Causality.GiverIndexedApplication
