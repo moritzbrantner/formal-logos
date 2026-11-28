@@ -1,0 +1,10 @@
+{
+  "id": "07bdc472-5fac-4496-922a-554d842e79d9",
+  "label": "The grade-below-top countermodel tests the grade argument for the immaterial being intellectual",
+  "subject_kind": "argument",
+  "subject_id": "67370a6e-beb8-45f1-a576-c14cad0402bc",
+  "predicate": "tests",
+  "object_kind": "argument",
+  "object_id": "2754fc54-f185-5819-b775-08f1774492cf",
+  "note": "Restatement test of docs/corpus-model.md for 5ae23956 (#2202): over every order with a grade below the top, 180f5ad2 with 5854ef2b does not entail 0bdb0436, so with the order held to its recorded meaning the premise bundle is strictly stronger than the conclusion and the marker does not apply."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "d112eaaa-1317-4619-8aea-56c38d90ed0a",
+  "label": "Grade-order controls test the grade argument for the immaterial being intellectual",
+  "subject_kind": "argument",
+  "subject_id": "8aa9080e-2b93-4a5a-8b9f-2c980158aed7",
+  "predicate": "tests",
+  "object_kind": "argument",
+  "object_id": "2754fc54-f185-5819-b775-08f1774492cf",
+  "note": "Conjunct 1 locates the restatement exactly at orders degenerate below the top; conjunct 2 shows the Chinese-room conjunct-9 witness is such an order; conjunct 3 shows that order laws alone, with the order existentially closed, do not exclude a restatement witness, even with a strict top grade (one ranked by intellect below the top, which DEF f68341ad excludes from the grade's meaning); conjunct 4 shows the intended structure consistent with the whole case bundle."
+}

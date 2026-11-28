@@ -1,0 +1,12 @@
+{
+  "id": "e61be1b5-185e-40d0-9628-fba78cc00b59",
+  "label": "Belief answerability yields the actual-force transfer (inference)",
+  "input_statement_ids": [
+    "1ef64186-1d82-4801-bf3d-2ab1a6ae7f50"
+  ],
+  "output_statement_id": "48d830af-8925-4a4b-b939-4eb91d7d3310",
+  "rule": "Universal instantiation of answerability at the actual preference",
+  "meaning": "Conditional analyst argument, attribution deferred: if force for believing at one supplied preference carries over to every supplied preference, then an attributed ordinary-role reason for a belief with force at its subject's actual preference has force at every supplied preference. The conclusion is a conditional relation between the ordinary-role and preference-independent senses, and the argument declares it as that bridge. Answerability is the strong version: it also covers considerations that are not attributed reasons and force at preferences other than the actual one; a finite control has the transfer without answerability.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

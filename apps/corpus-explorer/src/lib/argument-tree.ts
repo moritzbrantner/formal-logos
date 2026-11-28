@@ -73,7 +73,7 @@ export type TreeDisambiguation = {
   id: string;
   label: string | null;
   term_label: string | null;
-  senses: Array<{ id?: string; label?: string; definition_id?: string; lean_declaration?: string }>;
+  senses: Array<{ id?: string; label?: string; definition_id?: string; lean_declaration?: string; retired?: unknown }>;
   used_by: string[];
 };
 

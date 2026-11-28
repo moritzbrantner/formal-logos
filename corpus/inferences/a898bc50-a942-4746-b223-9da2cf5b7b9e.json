@@ -1,0 +1,13 @@
+{
+  "id": "a898bc50-a942-4746-b223-9da2cf5b7b9e",
+  "label": "Goal-relative force and universal aim satisfaction yield the unrestricted transfer (inference)",
+  "input_statement_ids": [
+    "0c1a5185-eb02-4905-be59-2bb4d8f95ff7",
+    "c00292fd-600b-4bf1-9259-de782550ee36"
+  ],
+  "output_statement_id": "28571a60-07ef-4452-a1f7-6f940ab8d808",
+  "rule": "Goal-relative independence criterion with every preference satisfying the aim",
+  "meaning": "Conditional analyst argument, attribution deferred: if force is goal relative for the supplied aim and every supplied preference satisfies that aim, every attributed ordinary-role reason keeps force at every supplied preference. The conclusion is a conditional relation between the ordinary-role and preference-independent senses, and the argument declares it as that bridge. The universal-aim premise is only universal satisfaction of the aim: its constitutive origin and its difference from desire are not encoded, and it excludes aim-lacking profiles from the comparison class rather than giving an indifferent subject a reason. Finite controls separate each premise.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

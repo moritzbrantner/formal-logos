@@ -1,0 +1,10 @@
+{
+  "id": "a7593b86-8a73-4e48-825f-dbebede26a8b",
+  "label": "Transfer controls test goal-relative force in the universal-aim transfer",
+  "subject_kind": "result",
+  "subject_id": "85d8883f-90ef-4597-b44c-69c6801b3c82",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "0c1a5185-eb02-4905-be59-2bb4d8f95ff7",
+  "note": "Omission control for the universal-aim transfer: the goal-relative frame with the all-preferences aim has universal aim satisfaction but neither goal-relative force nor the unrestricted transfer."
+}

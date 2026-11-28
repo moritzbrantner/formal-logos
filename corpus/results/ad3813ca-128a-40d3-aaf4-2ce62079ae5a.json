@@ -1,0 +1,11 @@
+{
+  "id": "ad3813ca-128a-40d3-aaf4-2ce62079ae5a",
+  "label": "Preference-independent reasons from the concession and the actual-force transfer",
+  "argument_id": "331b8afb-262c-4e76-a360-9abb187e0607",
+  "challenge_module": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.Challenge",
+  "solution_module": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.Solution",
+  "theorem": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.authorityFromActualForceTransfer",
+  "comparator_config": "results/ad3813ca-128a-40d3-aaf4-2ce62079ae5a/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional analyst argument, attribution deferred: if some attributed ordinary-role reason for a belief has force at its subject's actual preference, and every such reason with actual force keeps force at every supplied preference, then some preference-independent reason exists. The passage between the two senses is the transfer premise, not the conclusion. With the answerability argument this registers the route of the retained lemma authorityFromAnswerability, using the weaker transfer instead of answerability. The goal-relative rival grants the concession and denies the transfer; a finite control has the concession without the transfer or the conclusion."
+}

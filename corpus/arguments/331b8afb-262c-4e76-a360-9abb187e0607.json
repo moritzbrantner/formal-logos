@@ -1,0 +1,29 @@
+{
+  "id": "331b8afb-262c-4e76-a360-9abb187e0607",
+  "label": "Preference-independent reasons from the concession and the actual-force transfer",
+  "premise_statement_ids": [
+    "b391c809-50b9-488c-909d-6ba6658b989e",
+    "48d830af-8925-4a4b-b939-4eb91d7d3310"
+  ],
+  "conclusion_statement_id": "2ca463c2-bd1f-5a13-a395-0e2c57a5ad8f",
+  "inference_ids": [
+    "5a8f2604-fb7a-46e2-aff1-409fdc02f9f2"
+  ],
+  "meaning": "Conditional analyst argument, attribution deferred: if some attributed ordinary-role reason for a belief has force at its subject's actual preference, and every such reason with actual force keeps force at every supplied preference, then some preference-independent reason exists. The passage between the two senses is the transfer premise, not the conclusion. With the answerability argument this registers the route of the retained lemma authorityFromAnswerability, using the weaker transfer instead of answerability. The goal-relative rival grants the concession and denies the transfer; a finite control has the concession without the transfer or the conclusion.",
+  "definition_ids": [
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
+    "603ba4fa-53ac-5de1-b0de-393209fa8faf"
+  ],
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ],
+  "sense_bridges": [
+    {
+      "term": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
+      "from": "eac235f4-b126-4e9d-92ea-90718277ce71",
+      "to": "9da6e2cc-c5cf-44c2-aae9-dd3e92ab5b44",
+      "statement_id": "48d830af-8925-4a4b-b939-4eb91d7d3310"
+    }
+  ]
+}

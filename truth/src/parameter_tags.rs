@@ -148,8 +148,7 @@ impl ParameterTags {
         let mut by_term: HashMap<(String, TaggedParameter), (String, String)> = HashMap::new();
         for (path, fields) in disambiguations {
             let term = text(fields, "term_label");
-            let senses = fields.get("senses").and_then(Value::as_array);
-            for sense in senses.into_iter().flatten().filter_map(Value::as_object) {
+            for sense in crate::senses::active_senses(fields).filter_map(Value::as_object) {
                 let Some(entries) = sense.get("lean_parameters") else {
                     continue;
                 };

@@ -1,0 +1,11 @@
+{
+  "id": "29f4b4a6-5022-4963-841d-e816e2fe8fe2",
+  "label": "Grade-order controls for the immaterial-intellect grade argument",
+  "argument_id": "8aa9080e-2b93-4a5a-8b9f-2c980158aed7",
+  "challenge_module": "TruthCore.Results.Causality.ImmaterialityGradeOrder.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ImmaterialityGradeOrder.Solution",
+  "theorem": "TruthCore.Results.Causality.ImmaterialityGradeOrder.gradeOrderControls",
+  "comparator_config": "results/29f4b4a6-5022-4963-841d-e816e2fe8fe2/comparator.json",
+  "status": "solution-present",
+  "description": "Characterization of when the source reading entails grade closure over a fixed order, exclusion of the conjunct-9 witness by a grade below the top, persistence of the existential equivalence under order laws (by an order ranked by intellect), and a nonvacuity model; see the statement. None asserts how the actual order runs or who has intellect."
+}
