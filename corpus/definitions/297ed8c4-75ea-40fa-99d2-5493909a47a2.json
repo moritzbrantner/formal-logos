@@ -1,0 +1,9 @@
+{
+  "id": "297ed8c4-75ea-40fa-99d2-5493909a47a2",
+  "label": "REASONS_EXPLANATION_1, contrastive: apprehension of a requiring standard differs between worlds",
+  "term": "reasons explanation, contrastive sense (ContrastiveReasonsAt)",
+  "definition": "ContrastiveReasonsAt F M w y: y gives some x being at w and not at an accessible world v where it exists, and some standard k requiring x's being as an output (Requirement k (output x)) is apprehended as good by y at w (ApprehendsAsGood) and not at v. The difference in apprehension accounts for the giving rather than the withholding.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.ContrastiveReasonsAt",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. Example: a person helps after learning of a need and does not help in a course of events where they never learned of it. Non-example: the same standards apprehended at both worlds. Only the giving-side contrast is typed; a standard favouring withholding is not, because Plan has no prohibiting clause. With apprehension fixed by the set-up, it is impossible at a being with an invariant set-up, whatever its power (controls, law 2); the cell-carrier counterpart is GoodFavouring law 1."
+}

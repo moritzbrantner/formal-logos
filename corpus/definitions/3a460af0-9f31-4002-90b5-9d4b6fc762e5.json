@@ -1,0 +1,9 @@
+{
+  "id": "3a460af0-9f31-4002-90b5-9d4b6fc762e5",
+  "label": "Rule beta for NO_CHOICE_ABOUT_1: no choice about p and about p-then-q gives no choice about q",
+  "term": "rule beta (TransferBeta)",
+  "definition": "TransferBeta out w: for all propositions p and q, if NoChoiceAbout out w p and NoChoiceAbout out w (p implies q), then NoChoiceAbout out w q.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.TransferBeta",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. The consequence argument's transfer rule (van Inwagen; navigation, no claim). It holds under determinate options (controls, law 10) and fails in the McKay-Johnson coin model."
+}

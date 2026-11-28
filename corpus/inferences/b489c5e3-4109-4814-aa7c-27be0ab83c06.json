@@ -1,0 +1,12 @@
+{
+  "id": "b489c5e3-4109-4814-aa7c-27be0ab83c06",
+  "label": "The restricted governed-giving bridge, from the universal one (inference)",
+  "input_statement_ids": [
+    "3d09eb36-8c54-44df-8df3-211b2c9060b3"
+  ],
+  "output_statement_id": "91243982-6163-46e8-8279-38b1900b4b5d",
+  "rule": "Instantiate the universal bridge at w and drop the invariance antecedent",
+  "meaning": "The universal bridge holds at every world for every being; in particular at w for beings with an invariant set-up. Constructive.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

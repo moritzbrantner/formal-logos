@@ -1,0 +1,9 @@
+{
+  "id": "fd65df2c-eca4-4c05-b5ec-3a7da97afbbf",
+  "label": "Invariant governed giving is rational: governed giving by an invariant being uses a rational power",
+  "term": "invariant governed giving is rational (InvariantGovernedGivingIsRational)",
+  "definition": "InvariantGovernedGivingIsRational F A M w: for every being y with an invariant set-up at w, being x, standard k and owned power p of y, if k governs y's giving of x at w (Governing, DEF 40b44511) and y gives x at w by p (GivesBy), then p is rational.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.FreeWillCases.InvariantGovernedGivingIsRational",
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. The WEAK version of GovernedGivingIsRational (DEF 9a5cdca3) and the weakest the governed route uses. Reading of ApprehendsAsGood: neutral, as in DEF a84afabf (intellectual or sensory). On the intellectual reading it is near-definitional under DEF b8061228; on the neutral reading it is substantive, and its denial at an invariant source is the governed-chance rival (an indeterministic sensitive appetite governed by a sensory apprehension of a good). The varying-set-up sensitive appetites that falsify the universal version are outside its scope."
+}
