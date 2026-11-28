@@ -171,10 +171,15 @@ def dump(path: Path, record: dict, write: bool, planned: list[str]) -> None:
 
 
 def sense_table() -> dict[str, dict[str, str]]:
-    """term_label -> {label or uuid: uuid} from the disambiguations' senses."""
+    """term_label -> {label or uuid: uuid} from the disambiguations' active senses.
+
+    A retired entry (#1376) keeps its uuid and label reserved but is no longer
+    a sense of the term, so a spec cannot name it."""
     table: dict[str, dict[str, str]] = {}
     for _, (_, record) in load_ids("disambiguations").items():
         for sense in record.get("senses", []):
+            if "retired" in sense:
+                continue
             entry = table.setdefault(record["term_label"], {})
             entry[sense["label"]] = sense["id"]
             entry[sense["id"]] = sense["id"]

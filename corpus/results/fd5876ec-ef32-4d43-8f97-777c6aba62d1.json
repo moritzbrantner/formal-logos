@@ -1,0 +1,11 @@
+{
+  "id": "fd5876ec-ef32-4d43-8f97-777c6aba62d1",
+  "label": "Preference-independent reasons from an ordinary reason and the unrestricted transfer",
+  "argument_id": "f5c64061-c0d7-461c-b230-bceddff746ae",
+  "challenge_module": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.Challenge",
+  "solution_module": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.Solution",
+  "theorem": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.authorityFromOrdinaryTransfer",
+  "comparator_config": "results/fd5876ec-ef32-4d43-8f97-777c6aba62d1/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional analyst argument, attribution deferred: if some attributed ordinary-role reason exists and every such reason keeps force at every supplied preference, some preference-independent reason exists. The passage between the two senses is the transfer premise, not the conclusion. With the existing thin-to-ordinary argument and the universal-aim transfer argument this registers the route of the retained lemma constitutiveAimAuthority; that route excludes aim-lacking profiles from the comparison class and supplies no reason for an indifferent subject. A finite control has the transfer without an ordinary-role reason or the conclusion."
+}

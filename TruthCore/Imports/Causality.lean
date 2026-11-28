@@ -171,6 +171,7 @@ public import TruthCore.Causality.HoldingMotion
 public import TruthCore.Causality.IlluminationReceipt
 public import TruthCore.Causality.ImitabilityGrounding
 public import TruthCore.Causality.ImitabilityPlurality
+public import TruthCore.Causality.ImmaterialityGradeOrder
 public import TruthCore.Causality.ImpersonalFoundationJoint
 public import TruthCore.Causality.IndexedSignalProvenance
 public import TruthCore.Causality.IndexedSignalReaper

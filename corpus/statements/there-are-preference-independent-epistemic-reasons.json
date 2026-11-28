@@ -11,5 +11,10 @@
   "disambiguation_ids": [
     "339c6bf8-37f1-5d5e-9f26-3258957443cc"
   ],
-  "lean_declaration": "TruthCore.Logic.EpistemicReasonDefinitionFork.SomePreferenceIndependentReason"
+  "lean_declaration": "TruthCore.Logic.EpistemicReasonDefinitionFork.SomePreferenceIndependentReason",
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "Normative convergence (#933): a statement, with a checked inference, from preference-independent pro tanto epistemic force to a real ground of that authority, and a further bridge from that ground to a necessary concrete personal source identified with GOD_4. An alternative route would link belief-answerable reasons to the attitude by which the case assesses its premises.",
+    "blocker": "No record connects preference-independent epistemic force to any ground or to the case's premise-assessment attitude, which may be practical acceptance rather than belief. #933 is open: shared, plural and mixed grounds and impersonal normative orders remain uncompared rivals. The existential itself is underdetermined between belief answerability and goal-relative force."
+  }
 }

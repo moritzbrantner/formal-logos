@@ -1,0 +1,10 @@
+{
+  "id": "cb9411a4-573b-4e29-b33d-86074b9e415f",
+  "label": "Transfer controls test the ordinary-role reason premise",
+  "subject_kind": "result",
+  "subject_id": "85d8883f-90ef-4597-b44c-69c6801b3c82",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "bea77d88-037f-5ff1-9798-a99bbbc27206",
+  "note": "Omission control for the ordinary-transfer route: the remaining frame has the unrestricted transfer (vacuously) but no ordinary-role reason and no preference-independent reason."
+}

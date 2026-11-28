@@ -1,0 +1,10 @@
+{
+  "id": "137b1dc3-3aa0-45b7-8890-9f60cf0f15b1",
+  "label": "Transfer controls test the goal-relative independence criterion",
+  "subject_kind": "result",
+  "subject_id": "85d8883f-90ef-4597-b44c-69c6801b3c82",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "f3694f47-6e1f-45cb-8b4b-ebd8989e2b84",
+  "note": "Omission control for the goal-relative independence argument: the goal-relative frame with the all-preferences aim lacks goal-relative force and fails the criterion, since its ordinary count reason meets the aim at every preference but has no force at comfort."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ccc66b88-bc28-46a8-ad87-65b0ef7c2be4",
+  "label": "Transfer controls test the actual-force transfer",
+  "subject_kind": "result",
+  "subject_id": "85d8883f-90ef-4597-b44c-69c6801b3c82",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "48d830af-8925-4a4b-b939-4eb91d7d3310",
+  "note": "Omission control for the concession route: the goal-relative frame has the actual-force concession but fails the transfer and has no preference-independent reason."
+}

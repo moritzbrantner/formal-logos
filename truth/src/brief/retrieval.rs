@@ -1044,11 +1044,19 @@ fn declared(line: &str) -> Option<&str> {
 
 /// Every declaration of a Lean source with its fully qualified name, by a
 /// lexical `namespace`/`section`/`end` stack (enough to tell modules apart;
-/// not Lean's full name resolution).
+/// not Lean's full name resolution). A line that starts inside a (possibly
+/// nested) block comment or docstring is prose: it neither moves the stack nor
+/// declares anything, so a doc line beginning with `end ` closes no scope
+/// (#1829).
 pub fn qualified_declarations(text: &str) -> Vec<(String, usize)> {
+    let lines: Vec<&str> = text.lines().collect();
+    let commented = lines_in_block_comment(&lines);
     let mut stack: Vec<Vec<String>> = Vec::new();
     let mut out = Vec::new();
-    for (index, line) in text.lines().enumerate() {
+    for (index, line) in lines.iter().copied().enumerate() {
+        if commented[index] {
+            continue;
+        }
         let trimmed = line.trim_start();
         let mut words = trimmed.split_whitespace();
         match words.next() {
@@ -1575,6 +1583,49 @@ mod tests {
             superseded_lines("a\nSuperseded by the 2026 note\nc").len(),
             1
         );
+    }
+
+    #[test]
+    fn comment_and_docstring_lines_do_not_move_the_scope_stack() {
+        // #1829: a docstring line beginning with `end ` closed the namespace,
+        // so later declarations lost their qualified names. Nested block
+        // comments and module docs are prose too; a `/-` after `--` or inside a
+        // string literal opens no block.
+        let source = "/-!\nModule doc.\nend Demo\nnamespace Hidden\n-/\n\
+            namespace TruthCore.Alternatives.Demo\n\
+            -- a line comment /- opens no block\n\
+            def marker : String := \"a string /- opens no block\"\n\
+            /-- A rival raised at the\nend of the 1908 paper. -/\n\
+            def First (p : Prop) : Prop := p\n\
+            /- outer /- nested\nend TruthCore.Alternatives.Demo\n-/ still outer\nsection\n\
+            theorem notADeclaration : True := trivial\n-/\n\
+            def Second (p : Prop) : Prop := p\n\
+            end TruthCore.Alternatives.Demo\n\
+            def Third : Prop := True\n";
+        assert_eq!(
+            qualified_declarations(source),
+            vec![
+                ("TruthCore.Alternatives.Demo.marker".to_owned(), 7),
+                ("TruthCore.Alternatives.Demo.First".to_owned(), 10),
+                ("TruthCore.Alternatives.Demo.Second".to_owned(), 17),
+                ("Third".to_owned(), 19),
+            ]
+        );
+
+        let root =
+            std::env::temp_dir().join(format!("truth-lean-comment-end-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        let file = root.join("TruthCore/Alternatives/Demo.lean");
+        std::fs::create_dir_all(file.parent().unwrap()).unwrap();
+        std::fs::write(&file, source).unwrap();
+        let mut lean = LeanSource::new(&root);
+        let (_, line, block) = lean
+            .qualified_block("TruthCore.Alternatives.Demo.Second")
+            .expect("declaration after a doc line beginning with `end `");
+        assert_eq!(line, 18);
+        assert!(block.starts_with("def Second"));
+        assert!(lean.qualified_block("Second").is_none());
+        let _ = std::fs::remove_dir_all(&root);
     }
 
     #[test]

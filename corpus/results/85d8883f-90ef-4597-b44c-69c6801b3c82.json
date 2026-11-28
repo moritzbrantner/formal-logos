@@ -1,0 +1,11 @@
+{
+  "id": "85d8883f-90ef-4597-b44c-69c6801b3c82",
+  "label": "Epistemic authority transfer finite controls",
+  "argument_id": "d9ab09d8-1702-4540-80c9-740750a71bf0",
+  "challenge_module": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.Challenge",
+  "solution_module": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.Solution",
+  "theorem": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.transferControls",
+  "comparator_config": "results/85d8883f-90ef-4597-b44c-69c6801b3c82/comparator.json",
+  "status": "solution-present",
+  "description": "Explicit Unit-subject finite frames reusing the count/reassurance profiles. They separate the two premises of each authority argument (the concession from the restricted transfer, the ordinary-role reason from the unrestricted transfer) and of the universal-aim transfer argument (goal-relative force from universal aim satisfaction), show that answerability is strictly stronger than the restricted transfer, and give nonvacuity witnesses for both routes. In the goal-relative frames ordinary-role reasons exist without a preference-independent one, so the passage between the two senses fails there. Analyst interpretations, not actual normative facts or possibility claims."
+}

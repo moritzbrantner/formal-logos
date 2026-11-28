@@ -465,14 +465,7 @@ fn lint(corpus: &Corpus, described: &Described) -> Value {
     let mut sense_of: HashMap<&str, (&str, &str, &str)> = HashMap::new();
     let mut tagged: HashMap<&str, BTreeSet<&str>> = HashMap::new();
     for (id, record) in corpus.records_by_id("disambiguations") {
-        for sense in record
-            .fields
-            .get("senses")
-            .and_then(Value::as_array)
-            .into_iter()
-            .flatten()
-            .filter_map(Value::as_object)
-        {
+        for sense in crate::senses::active_senses(&record.fields).filter_map(Value::as_object) {
             let declaration = text(sense, "lean_declaration");
             if !declaration.is_empty() {
                 sense_of.insert(declaration, (id, text(sense, "label"), declaration));

@@ -213,7 +213,7 @@
         "lean_declaration": "TruthCore.Fix.fixB",
         "paraphrase": "STMT-B",
         "statement_id": "3be459bf-458d-516d-84b8-483b47465286",
-        "status": "source-only"
+        "status": "proved"
        },
        {
         "definition_ids": [],
@@ -563,7 +563,7 @@
         "lean_declaration": "TruthCore.Fix.fixB",
         "paraphrase": "STMT-B",
         "statement_id": "3be459bf-458d-516d-84b8-483b47465286",
-        "status": "source-only"
+        "status": "proved"
        },
        {
         "definition_ids": [],
@@ -913,7 +913,7 @@
         "lean_declaration": "TruthCore.Fix.fixB",
         "paraphrase": "STMT-B",
         "statement_id": "3be459bf-458d-516d-84b8-483b47465286",
-        "status": "source-only"
+        "status": "proved"
        },
        {
         "definition_ids": [],
