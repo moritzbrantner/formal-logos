@@ -2,7 +2,7 @@
   "id": "eccba277-3185-4bcd-9e7e-aad28c511098",
   "label": "PULL_OR_PUSH_2: y pulls or pushes some part of the moved thing",
   "term": "pull-or-push (part-directed)",
-  "definition": "`PullsOrPushesSomePart PartOf Pulls Pushes y x`: for some p with PartOf p x (DEF-MOVER-PART, integral part), y pulls p or y pushes p. The sense of VII.2, 244a2-4, where the twirler pulls one part and pushes another. That this is pulling or pushing x itself (PULL_OR_PUSH_1) is the separate open bridge PartPullOrPushIsWholePullOrPush.",
+  "definition": "`PullsOrPushesSomePart PartOf Pulls Pushes y x`: for some p with PartOf p x, where PartOf is a supplied parthood relation read as integral parthood of a body (as in DEF-MOVER-PART: not set membership, not a logical or metaphysical component; no mereological axioms), y pulls p or y pushes p. The sense of VII.2, 244a2-4, where the twirler pulls one part and pushes another. That this is pulling or pushing x itself (PULL_OR_PUSH_1) is the separate open bridge PartPullOrPushIsWholePullOrPush.",
   "basis": "stipulative",
   "note": "Analyst formulation for the typed reading of Physics VII.2 (#1557).",
   "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.PullsOrPushesSomePart"
