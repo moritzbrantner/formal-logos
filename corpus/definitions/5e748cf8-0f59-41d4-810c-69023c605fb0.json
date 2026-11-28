@@ -1,0 +1,9 @@
+{
+  "id": "5e748cf8-0f59-41d4-810c-69023c605fb0",
+  "label": "Present variation: within the present x gains or loses r between an earlier and a later time",
+  "term": "present variation",
+  "definition": "`PresentVariationIn Before Present HasAt x r`: there are present times t before t' such that x lacks r at t and has it at t', or has it at t and lacks it at t'. The typed reading, on time-indexed possession and restricted to the present, of the general change of CHANGE_2 (DEF-CHANGE-GENERAL: a thing changes in some characteristic, quality or relation). It is a weaker version of PRESENT_CHANGE_1 (registered strength order): a mere cessation is a variation without an acquisition. Stated as an explicit disjunction, so no excluded middle is used.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.PresentVariationIn",
+  "note": "Analyst formulation for the vat-robustness diagnostic (owner direction 2026-11-28, Lane 6), attribution deferred. See docs/notes/vat-robustness.md."
+}

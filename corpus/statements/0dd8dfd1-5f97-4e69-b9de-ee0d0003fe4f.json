@@ -1,0 +1,12 @@
+{
+  "id": "0dd8dfd1-5f97-4e69-b9de-ee0d0003fe4f",
+  "label": "The subject perceives some being as acquiring some respect",
+  "paraphrase": "Open premise, analyst formulation, attribution deferred. EVIDENT_1 datum: the selected subject perceives some being as acquiring some respect, as a ball is seen to come to a place. Only the occurrence of the perceiving is asserted.",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.PerceivesSomeAcquisition",
+  "definition_ids": [
+    "6c9d2576-ecc3-4f7d-98db-98c18be858ca"
+  ],
+  "disambiguation_ids": [
+    "e7ea2b70-3221-4f7d-b21d-5873c545a041"
+  ]
+}

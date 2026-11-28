@@ -8,3 +8,4 @@ public import TruthCore.Results.Epistemology.SleepingBeauty1401.Reflection.Solut
 public import TruthCore.Results.Epistemology.SleepingBeauty1401.Solution
 public import TruthCore.Results.Epistemology.SourceEvidenceAdequacy.Solution
 public import TruthCore.Results.Epistemology.UltimateExplanation.Solution
+public import TruthCore.Results.Epistemology.VatRobustness.Solution

@@ -1,0 +1,12 @@
+{
+  "id": "5be86b5e-bdf9-4fd1-b405-29e163e2ceab",
+  "label": "The general passage premise strengthens its perceived-passage version",
+  "subject_kind": "statement",
+  "subject_id": "8c406b05-97d3-4a12-8ac8-cdb0a57b86c1",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "c1ec7d06-9d10-4fb1-9171-adde3bcf82af",
+  "verification_result_id": "a5dd9e49-909f-411c-9cd8-e1a81513c435",
+  "strictness_result_id": "89d14255-3989-4c06-a346-c411fca5eaa0",
+  "note": "Same parameters; the weak version adds the antecedent that the subject perceives the being as acquiring the respect. Control.ComputationalVat: the perceived place passage is moved, the unperceived thought onset is not."
+}

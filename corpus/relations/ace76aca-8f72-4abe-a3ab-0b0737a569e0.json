@@ -1,0 +1,10 @@
+{
+  "id": "ace76aca-8f72-4abe-a3ab-0b0737a569e0",
+  "label": "Re-presentation probes test the sensible-motion floor supports",
+  "subject_kind": "argument",
+  "subject_id": "1259681a-b77d-429e-b295-e25cdea695c2",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67",
+  "note": "Formal recoverability of each support bundle from the floor content when its parameters are free; intended-model judgment in the note."
+}

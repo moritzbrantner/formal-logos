@@ -1,0 +1,25 @@
+{
+  "id": "694daf6b-e9b6-46a9-af0b-a31f714f1442",
+  "label": "Thought: occurring episode versus occurrent-thought respect",
+  "term": "thought",
+  "term_label": "THOUGHT",
+  "resolution": "THOUGHT_1 is the occurrence of a thought episode (`ThoughtOccurs`, DEF-THOUGHT-OCCURRENCE, over episodes). THOUGHT_2 is an occurrent-thought respect (a respect of a bearer's thinking, read on its vehicle), whose acquisition within the present is the first-personal datum of the vat-robustness support. The vat-robustness arguments use THOUGHT_2 only. Opining (`Opines`, OPINING_2, Aristotle's doxa) is a third, separately disambiguated notion (THOUGHT_EPISODE_VERSUS_OPINING); the new arguments do not use it or STMT-OPINION-IS-A-MOTION, the premise of the existing transcription from thought to motion. That premise makes holding an opinion a being moved, whereas the new support makes only the onset of a thought respect, from unexercised capacity, a being moved. No passage between THOUGHT_1 and THOUGHT_2 is assumed.",
+  "sense_definition_ids": [
+    "c0cbef1c-060a-54d4-bb49-8d59da40caf3",
+    "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6"
+  ],
+  "senses": [
+    {
+      "id": "a062aa90-7a63-4a0c-b734-0c52e95df31f",
+      "label": "THOUGHT_1",
+      "definition_id": "c0cbef1c-060a-54d4-bb49-8d59da40caf3",
+      "lean_declaration": "TruthCore.Logic.CogitoSubject.ThoughtOccurs"
+    },
+    {
+      "id": "69499f09-ff56-4351-9bf4-ff91642ec7dc",
+      "label": "THOUGHT_2",
+      "definition_id": "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6",
+      "lean_declaration": "TruthCore.Epistemology.VatRobustness.OccurrentThoughtRespect"
+    }
+  ]
+}

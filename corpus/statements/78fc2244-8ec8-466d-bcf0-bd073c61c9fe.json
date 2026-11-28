@@ -1,0 +1,15 @@
+{
+  "id": "78fc2244-8ec8-466d-bcf0-bd073c61c9fe",
+  "label": "Re-presentation probes for the vat-robustness supports",
+  "paraphrase": "Premise-free diagnostic, analyst formulation. For any carriers with two distinct ordered present times: (1) with possession, ability and bearer-reality chosen freely, 'some bearer-real present acquisition' plus earlier ability and the general passage premise is equivalent to the floor content ∃ x r, MovedIn x r; (2) from the floor content one can choose the thought classifier, the subject and possession so that the whole first-personal bundle (with the thought-onset passage premise) holds: the moved being becomes the subject, its moved respect a thought respect; (3) likewise the perceptual bundle (with the perceived-passage premise), by letting the subject perceive exactly a moved being's acquisition. Statements about formal recoverability only; whether such a witness is an intended model is judged in the records.",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.ReinterpretationProbes",
+  "definition_ids": [
+    "348efcc1-22eb-428b-b5c7-41a959667296",
+    "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011",
+    "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d",
+    "965349d3-1c28-483a-9187-e8f88a467e4c",
+    "2f736415-02b1-4428-9572-61cd481de934",
+    "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6",
+    "6c9d2576-ecc3-4f7d-98db-98c18be858ca"
+  ]
+}

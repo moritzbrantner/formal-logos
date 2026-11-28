@@ -1,0 +1,10 @@
+{
+  "id": "d87d9a6e-d196-4554-b56d-6c29c83f7609",
+  "label": "Energeia rival to the thought-onset passage premise",
+  "subject_kind": "statement",
+  "subject_id": "7df3855e-fc74-4dd0-8f36-430eae923afd",
+  "predicate": "alternative_to",
+  "object_kind": "statement",
+  "object_id": "c0d4fbbb-1842-47d4-947f-7dfd004c4737",
+  "note": "Contradictory on the same parameters. Target: the thought-onset passage premise only. Mechanism: thinking is an activity complete at each moment (energeia), not an incomplete actualization (kinesis). Independent support (unread leads): De Anima II.5 417b2-16; Metaphysics Θ.6 1048b18-35. It discriminates between the supports: the perceptual support does not use the thought-onset version. Not refuted."
+}

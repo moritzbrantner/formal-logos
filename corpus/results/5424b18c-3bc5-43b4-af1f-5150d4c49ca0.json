@@ -1,0 +1,11 @@
+{
+  "id": "5424b18c-3bc5-43b4-af1f-5150d4c49ca0",
+  "label": "Something in this world is being moved, from the subject's own arising thought",
+  "argument_id": "8f0e8add-0ebb-42e1-8ce3-4d8aff26b303",
+  "challenge_module": "TruthCore.Results.Epistemology.VatRobustness.Challenge",
+  "solution_module": "TruthCore.Results.Epistemology.VatRobustness.Solution",
+  "theorem": "TruthCore.Results.Epistemology.VatRobustness.movedOfOwnThought",
+  "comparator_config": "results/5424b18c-3bc5-43b4-af1f-5150d4c49ca0/comparator.json",
+  "status": "solution-present",
+  "description": "The subject's thought arises within the present (EVIDENT_2, PRESENT_CHANGE_1), the thought respect is bearer-real, so the subject was earlier able to have it; the onset from that unexercised capacity is a being moved (the thought-onset sense bridge to MOTION_1). So something is being moved; the conclusion records only that existence (the proof's witness is the thinker in the respect of its thinking, which the conclusion does not state). No premise mentions perception or bodies, so the support survives the vat and demon scenarios. It shares earlier ability with the perceptual support but uses the thought-onset version of the passage premise, which the energeia rival targets. Because its witness is a thought onset, downstream universal premises applied to that witness (no self-motion in the same respect, the regress premises) meet the self-motion rival where it is strongest. Conditional consequence only; it gives the floor content, not its 'evident to the senses' warrant, and establishes no premise."
+}

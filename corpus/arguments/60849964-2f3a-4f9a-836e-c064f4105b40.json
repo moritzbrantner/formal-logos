@@ -1,0 +1,39 @@
+{
+  "id": "60849964-2f3a-4f9a-836e-c064f4105b40",
+  "label": "Something in this world is being moved, from veridical perception of an acquisition",
+  "premise_statement_ids": [
+    "0dd8dfd1-5f97-4e69-b9de-ee0d0003fe4f",
+    "20ab4640-673f-49a4-9e4e-236f0f62c75e",
+    "d4653e5b-faad-4f09-82d6-cdbca4bcab6b",
+    "045b1258-a9dc-4745-99a3-4e18aa9c328a",
+    "c1ec7d06-9d10-4fb1-9171-adde3bcf82af"
+  ],
+  "conclusion_statement_id": "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67",
+  "inference_ids": [
+    "37d4cc04-5956-41c2-9c06-e08e94e9a80b"
+  ],
+  "meaning": "The typed form of the floor item's observation warrant: the subject perceives a being acquiring a respect (EVIDENT_1); the perceiving is veridical, so the being acquires it within the present (PRESENT_CHANGE_1); the respect is bearer-real, so the being was earlier able to have it, and the passage is a being moved (MOTION_1). The conclusion records only that something is moved. The encoded perceptual datum is an acquisition (a snapshot reading); on per se or extensionalist accounts change itself is perceived, but the potency step (earlier ability and the capacity clause of the passage premise) is not. On an internalist reading of perceptual content the vat case targets only the veridicality premise, and the demon case falsifies it (Control.DemonThinker); on the computational reading the support survives (Control.ComputationalVat). Conditional consequence only.",
+  "definition_ids": [
+    "2f736415-02b1-4428-9572-61cd481de934",
+    "348efcc1-22eb-428b-b5c7-41a959667296",
+    "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011",
+    "6c9d2576-ecc3-4f7d-98db-98c18be858ca",
+    "965349d3-1c28-483a-9187-e8f88a467e4c",
+    "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "disambiguation_ids": [
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "b78ea957-23e7-48e1-a3a3-62582b171036",
+    "e7ea2b70-3221-4f7d-b21d-5873c545a041"
+  ],
+  "sense_bridges": [
+    {
+      "term": "PRESENT_CHANGE",
+      "from": "3f6a1115-7a9e-440d-80a3-53a6c29d205b",
+      "to": "169c36ba-1a91-4325-8cbe-6b7f6255c06d",
+      "statement_id": "c1ec7d06-9d10-4fb1-9171-adde3bcf82af"
+    }
+  ]
+}
