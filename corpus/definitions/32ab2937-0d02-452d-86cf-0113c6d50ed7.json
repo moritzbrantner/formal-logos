@@ -1,0 +1,9 @@
+{
+  "id": "32ab2937-0d02-452d-86cf-0113c6d50ed7",
+  "label": "Physical probability profile",
+  "term": "physical probability profile",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.ObjectiveProbability.LawProfile",
+  "definition": "At each context: a chance law (ChanceLaw, PROBABILITY_ASSIGNMENT_5), a credence (Credence, PROBABILITY_ASSIGNMENT_6) and an observed finite record (a list of outcomes), kept as three fields of three distinct types.",
+  "note": "No probability on contexts, and no assumption that a PMF acts as a cause. Whether the chance law is an actual propensity, a best-system law, a typicality measure or a frequency is open; the law is not assumed to be a function of the record."
+}
