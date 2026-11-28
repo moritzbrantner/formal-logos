@@ -2,12 +2,12 @@
   "id": "4efed51e-60a4-4f18-bcf1-823f04f826c1",
   "label": "DNP_inv from governed withheld giving and governed giving's rationality (inference)",
   "input_statement_ids": [
-    "3d09eb36-8c54-44df-8df3-211b2c9060b3",
+    "91243982-6163-46e8-8279-38b1900b4b5d",
     "c83ceb77-bcfa-4fee-8ef8-c29d4515bef9"
   ],
   "output_statement_id": "55892476-1e99-444b-a6bd-5430b0f115c4",
   "rule": "The governance premise supplies a governing standard for the withheld giving; the bridge makes its exercised power rational",
-  "meaning": "Let y have an invariant set-up at w, give x at w by its power p and not give x at an accessible world where it exists. By the governance premise some apprehended standard requiring x governs that giving; by the bridge the owned power p exercised in it is rational. Constructive. A two-step composition through the substantive middle term Governing, not a near-transcription and not marked restates_conclusion: free-will cases law 8 shows that with the plan uninterpreted the premises hold for some plan exactly when DNP_inv holds, but its witness (every standard apprehended, governance read as rationality of every exercised power) does not realise the recorded meaning of governance. Under that meaning the premises are strictly stronger than DNP_inv: they add that the source's withheld givings are governed.",
+  "meaning": "Let y have an invariant set-up at w, give x at w by its power p and not give x at an accessible world where it exists. By the governance premise some apprehended standard requiring x governs that giving; by the restricted bridge (y has an invariant set-up at w) the owned power p exercised in it is rational. Constructive. A two-step composition through the substantive middle term Governing, not a near-transcription and not marked restates_conclusion: free-will cases law 8 shows that with the plan uninterpreted the premises hold for some plan exactly when DNP_inv holds, but its witness (every standard apprehended, governance read as rationality of every exercised power) does not realise the recorded meaning of governance. For a fixed plan the premises are strictly stronger than DNP_inv: gratuitous rational giving (governed by an apprehended standard that does not require the effect) satisfies DNP_inv and the restricted bridge without the governance premise (controls, governed route models). The apprehension in governance is read neutrally in both premises.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

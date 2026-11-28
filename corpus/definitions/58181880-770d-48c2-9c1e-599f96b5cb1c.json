@@ -5,5 +5,5 @@
   "definition": "GovernanceFixedBySetup A M: for every y, worlds u and v, being x and standard k, if y's set-up is the same at u and v (SetupSameIn), then k governs y's giving of x at u exactly when it does at v.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.FreeWillCases.GovernanceFixedBySetup",
-  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. An OPEN commitment of the luck objector, used only inside the controls' law 11. The agent-causal answer to luck denies it; the theist and governed-chance models violate it."
+  "note": "Analyst formulation for the free-will cases lane (owner direction 2026-11-28), attribution deferred. See docs/notes/will-versus-chance.md, 'Free-will cases as tests of the will step'. An OPEN commitment of the luck objector, used only inside the controls' law 11. The agent-causal answer to luck denies it; the theist and governed-chance models violate it (both checked in the controls)."
 }

@@ -2135,11 +2135,14 @@ DNP_inv (`55892476`), plus **one relocating support option**.
   the Mathlib three through `simp`. Its statement `5fa1930b` `tests` DNP_inv
   and the governed route.
 - **Governed route.** Result `4175a2e5`, theorem
-  `governedRouteGivesInvariantRationality`, zero axioms. From "governed giving
-  is rational" (`3d09eb36`) and "every withheld giving at a being with an
-  invariant set-up is governed by a requiring standard" (`c83ceb77`) to
-  DNP_inv. It relocates DNP_inv's load onto the second premise (§2, item 3).
-  No premise is established.
+  `governedRouteGivesInvariantRationality`, zero axioms. From "at w, a
+  governed giving by a being with an invariant set-up exercises a rational
+  power" (`91243982`) and "every withheld giving at a being with an invariant
+  set-up is governed by a requiring standard" (`c83ceb77`) to DNP_inv. It
+  relocates DNP_inv's load onto the second premise (§2, item 3). The first
+  premise is the weakest version the proof uses. The universal bridge
+  `3d09eb36` is registered as its strong sibling (`strengthens`, backed by
+  result `5f9c9eb0`; strictness in the controls). No premise is established.
 
 Lean: `TruthCore.Causality.FreeWillCases` and
 `TruthCore.Results.Causality.FreeWillCases`. Spec: `specs/free-will-cases.toml`.
@@ -2177,8 +2180,17 @@ Six open bridges or commitments have DEF records:
   - the luck objector's **governance fixed by the set-up** (`58181880`);
   - **governed output is given** (`ccaf7887`).
 - Premises of the governed route:
-  - **governed giving is rational** (`9a5cdca3`);
+  - **governed giving at invariant beings is rational** (`fd65df2c`), the weak
+    version of **governed giving is rational** (`9a5cdca3`);
   - **invariant withheld giving is governed** (`78bc6d85`).
+- *Reading choice for both route premises:* `ApprehendsAsGood` is read
+  neutrally, as in DEF `a84afabf` (intellectual or sensory). On the
+  intellectual reading the restricted bridge is near-definitional and the
+  governance premise asserts intellectual apprehension at the source. On the
+  neutral reading the restricted bridge is substantive, and its denial at an
+  invariant source is the governed-chance rival. The varying-set-up sensitive
+  appetites that falsify the universal bridge are outside the restricted
+  bridge's scope.
 
 Scope of the apprehension bridge: antecedent apprehension of goods. It
 excludes any apprehension that includes or follows a decree, such as the
@@ -2239,12 +2251,17 @@ and `1f27aa70`.
        governance read as "every owned exercised power is rational") does not
        realise the recorded meaning of governance. So law 8 shows only that the
        pair adds no *formal* strength when the plan is uninterpreted.
-     - Under the intended meaning the pair is strictly stronger than DNP_inv: it
-       adds that the source's withheld givings are governed.
+     - For a fixed plan the pair is strictly stronger than DNP_inv. Gratuitous
+       rational giving is the witness: the giving is governed by an apprehended
+       standard that does not require the effect, the classical position that
+       no standard requires creation. It satisfies DNP_inv and the restricted
+       bridge without the governance premise (governed route models, clause 4).
      - The route's discriminating premise is `c83ceb77`, the libertarian thesis
        applied to the source. No warrant for it was found that is independent
        of DNP_inv or of intellect at the source. The theist, governed-chance and
-       bare-chance models give its nonvacuity and both omissions.
+       bare-chance models give its nonvacuity and both omissions. A governed
+       sensitive appetite with a varying set-up separates the restricted bridge
+       from the universal one.
    - **Answer to the question.** At an invariant source, a reasons explanation
      adds no mark that excludes CHANCE_3 except through governance being
      rational, whose near-definitional reading presupposes intellect, or
@@ -2338,9 +2355,8 @@ question here is only what any of them can transfer to the source.
   This is the third angle, after the structural marks and flip law of #742 and
   #1941 and the good-directed selection probe above. Under the owner's
   three-angles rule, vertical work on DNP_inv stops here. The premise stays
-  open with its rival and price recorded. With the governed route, the
-  frontier now records it as proved from open premises, not established (§4
-  below).
+  unestablished, with its rival and price recorded. It is formally closed only
+  as proved from the governed route's two new bare premises (§4 below).
 - **Bearing on the case.** STMT-GOD-HAS-WILL (`66aecdd7`) is unchanged: it is
   closed as proved from open premises, not established. Result `dd55f57a` of
   `571e36f0` is a declared transcription and only connected. The closure comes
@@ -2372,7 +2388,8 @@ question here is only what any of them can transfer to the source.
 
 `truth frontier-diff` reports one change: DNP_inv (`55892476`) moves from bare
 to proved, closed from the governed route's two new bare premises
-(`3d09eb36`, `c83ceb77`). It is not established. This is conditional support
+(`91243982`, `c83ceb77`). It is not established. The universal bridge
+`3d09eb36` is added as the strong sibling of `91243982`. This is conditional support
 with a relocated load, not new warrant. Nothing downstream changes status:
 `a9776d21` and `66aecdd7` were already closed.
 
@@ -2380,16 +2397,19 @@ with a relocated load, not new warrant. Nothing downstream changes status:
 
 - Law 2: `ApprehensionFixedBySetup A M → SetupInvariantAt F A w y →
   ¬ ContrastiveReasonsAt F M w y`.
-- Law 8: `Nonempty K → ((∃ M, GovernedGivingIsRational F A M ∧
+- Law 8: `Nonempty K → ((∃ M, InvariantGovernedGivingIsRational F A M w ∧
   InvariantWithheldGivingGoverned F A M w) ↔ InvariantSetupVariationIsRational
   F A w)`.
 - Law 11: `GovernanceFixedBySetup A M → GovernedOutputIsGiven F M →
   (∀ x, PresentLuckAt F A w y x → UnguidedOutcomeAt F A M w y x) ∧
   ¬ GovernedTwoWayAt F A M w y`.
-- The governed route: `GovernedGivingIsRational F A M →
+- The governed route: `InvariantGovernedGivingIsRational F A M w →
   InvariantWithheldGivingGoverned F A M w → InvariantSetupVariationIsRational
   F A w` for every frame, overlay, plan and world. Its premises bind
-  `3d09eb36` and `c83ceb77`, and its conclusion binds `55892476`.
+  `91243982` and `c83ceb77`, and its conclusion binds `55892476`.
+- The weakening: `GovernedGivingIsRational F A M →
+  InvariantGovernedGivingIsRational F A M w`, binding `3d09eb36` to
+  `91243982`.
 - Every model clause concerns a named model at a named world.
 - No premise is attributed, and no claim record is added.
 

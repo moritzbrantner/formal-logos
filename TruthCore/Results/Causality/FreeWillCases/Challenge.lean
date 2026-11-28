@@ -24,6 +24,7 @@ open TruthCore.Latin.Aquinas.SummaTheologiae (WillFollowsIntellectReading)
 macro "fw_unfold" : tactic => `(tactic|
   simp only [ApprehensionFixedBySetup, GovernedGivingIsRational, ContrastiveReasonsAt,
     GovernanceFixedBySetup, GovernedOutputIsGiven, InvariantWithheldGivingGoverned,
+    InvariantGovernedGivingIsRational, gratuitousPlan,
     InvariantSetupVariationIsRational,
     GovernedTwoWayAt, ReasonsResponsiveAt, GuidanceControlAt, LeewayControlAt, PresentLuckAt,
     UnguidedOutcomeAt, Governing, Meets, SetupSameIn, SetupInvariantAt, GivesBy,
@@ -39,8 +40,17 @@ macro "fw_unfold" : tactic => `(tactic|
 theorem freeWillCasesControls : Controls := by
   sorry
 
-/-- The governed route to DNP_inv (`55892476`). If an owned power exercised in a
-governed giving is rational, and every withheld giving at a being with an
+/-- The universal rationality bridge implies its restriction to beings with an
+invariant set-up at `w` (backs the strength order). Constructive. -/
+theorem governedGivingIsRationalWeakens {W B T R S P E K : Type}
+    (F : TruthCore.Causality.Frame.CausalityFrame W B T R) (A : AgencyFrame W B S P)
+    (M : Plan W B R E K) (w : W) (hGIR : GovernedGivingIsRational F A M) :
+    InvariantGovernedGivingIsRational F A M w := by
+  sorry
+
+/-- The governed route to DNP_inv (`55892476`). If, at `w`, an owned power
+exercised in a governed giving by a being with an invariant set-up is rational,
+and every withheld giving at a being with an
 invariant set-up is governed by an apprehended standard requiring it, then
 DNP_inv holds. A two-step composition through the substantive middle term
 `Governing`. Its discriminating premise is the governance premise, the
@@ -48,7 +58,8 @@ libertarian thesis applied to the source. Constructive. -/
 theorem governedRouteGivesInvariantRationality {W B T R S P E K : Type}
     (F : TruthCore.Causality.Frame.CausalityFrame W B T R) (A : AgencyFrame W B S P)
     (M : Plan W B R E K) (w : W)
-    (hGIR : GovernedGivingIsRational F A M) (hGov : InvariantWithheldGivingGoverned F A M w) :
+    (hGIR : InvariantGovernedGivingIsRational F A M w)
+    (hGov : InvariantWithheldGivingGoverned F A M w) :
     InvariantSetupVariationIsRational F A w := by
   sorry
 

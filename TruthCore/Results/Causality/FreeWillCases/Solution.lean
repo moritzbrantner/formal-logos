@@ -65,7 +65,7 @@ theorem laws : Laws := by
     constructor
     · rintro ⟨M, hGIR, hGov⟩ y p x v hInv hyw hwv hyv hp hgb hng
       obtain ⟨k, hgov, _⟩ := hGov y p x v hInv hyw hwv hyv hp hgb hng
-      exact hGIR w y x k p hp hgov hgb
+      exact hGIR y x k p hInv hp hgov hgb
     · intro hDNP
       obtain ⟨k0⟩ := hK
       refine ⟨{ Requirement := fun _ cl => ∃ x, cl = Clause.output x
@@ -73,7 +73,7 @@ theorem laws : Laws := by
                 SpecifiesGiving := fun w' y x _ =>
                   ∀ p, A.PowerOf y p → GivesBy F A w' y x p → A.Rational p
                 Realized := fun _ _ _ _ => True }, ?_, ?_⟩
-      · intro w' y x k p hp hgov hgb
+      · intro y x k p _ hp hgov hgb
         exact hgov.2.1 p hp hgb
       · intro y p x v hInv hyw hwv hyv _ _ hng
         exact ⟨k0, ⟨trivial, fun p' hp' hgb' => hDNP y p' x v hInv hyw hwv hyv hp' hgb' hng,
@@ -104,6 +104,7 @@ theorem laws : Laws := by
 macro "fw_unfold" : tactic => `(tactic|
   simp only [ApprehensionFixedBySetup, GovernedGivingIsRational, ContrastiveReasonsAt,
     GovernanceFixedBySetup, GovernedOutputIsGiven, InvariantWithheldGivingGoverned,
+    InvariantGovernedGivingIsRational, gratuitousPlan,
     InvariantSetupVariationIsRational,
     GovernedTwoWayAt, ReasonsResponsiveAt, GuidanceControlAt, LeewayControlAt, PresentLuckAt,
     UnguidedOutcomeAt, Governing, Meets, SetupSameIn, SetupInvariantAt, GivesBy,
@@ -163,16 +164,26 @@ theorem oneActTermini : OneActTermini := by
 
 theorem governedRouteModels : GovernedRouteModels := by
   unfold GovernedRouteModels
-  refine ⟨⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩⟩ <;>
-  fw_unfold <;> simp [Bool.forall_bool, Bool.exists_bool, Bg.forall_iff, Bg.exists_iff]
+  refine ⟨⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩, ⟨?_, ?_⟩, ?_⟩ <;>
+  fw_unfold <;> simp [Bool.forall_bool, Bool.exists_bool, Bg.forall_iff, Bg.exists_iff,
+    V3.forall_iff, V3.exists_iff]
 
 /-- The certificate of laws and models. Premise-free. -/
 theorem freeWillCasesControls : Controls :=
   ⟨laws, invariantSourceModels, humanContrast, frankfurtCases, coinCase, oneActTermini,
     governedRouteModels⟩
 
-/-- The governed route to DNP_inv (`55892476`). If an owned power exercised in a
-governed giving is rational, and every withheld giving at a being with an
+/-- The universal rationality bridge implies its restriction to beings with an
+invariant set-up at `w` (backs the strength order). Constructive. -/
+theorem governedGivingIsRationalWeakens {W B T R S P E K : Type}
+    (F : TruthCore.Causality.Frame.CausalityFrame W B T R) (A : AgencyFrame W B S P)
+    (M : Plan W B R E K) (w : W) (hGIR : GovernedGivingIsRational F A M) :
+    InvariantGovernedGivingIsRational F A M w :=
+  fun y x k p _ hp hgov hgb => hGIR w y x k p hp hgov hgb
+
+/-- The governed route to DNP_inv (`55892476`). If, at `w`, an owned power
+exercised in a governed giving by a being with an invariant set-up is rational,
+and every withheld giving at a being with an
 invariant set-up is governed by an apprehended standard requiring it, then
 DNP_inv holds. A two-step composition through the substantive middle term
 `Governing`. Its discriminating premise is the governance premise, the
@@ -180,10 +191,11 @@ libertarian thesis applied to the source. Constructive. -/
 theorem governedRouteGivesInvariantRationality {W B T R S P E K : Type}
     (F : TruthCore.Causality.Frame.CausalityFrame W B T R) (A : AgencyFrame W B S P)
     (M : Plan W B R E K) (w : W)
-    (hGIR : GovernedGivingIsRational F A M) (hGov : InvariantWithheldGivingGoverned F A M w) :
+    (hGIR : InvariantGovernedGivingIsRational F A M w)
+    (hGov : InvariantWithheldGivingGoverned F A M w) :
     InvariantSetupVariationIsRational F A w := by
   intro y p x v hInv hyw hwv hyv hp hgb hng
   obtain ⟨k, hgov, _⟩ := hGov y p x v hInv hyw hwv hyv hp hgb hng
-  exact hGIR w y x k p hp hgov hgb
+  exact hGIR y x k p hInv hp hgov hgb
 
 end TruthCore.Results.Causality.FreeWillCases

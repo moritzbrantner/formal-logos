@@ -66,7 +66,9 @@ sense test WILL_3 without WILL_2 reuses the fixed-output control of
    invariant source is governed" holds exactly when DNP_inv holds. The witness
    plan does not realise the meaning of governance, so the route itself is
    registered (`governedRouteGivesInvariantRationality`) as a substantive
-   composition whose discriminating premise is the governance premise. Under
+   composition whose discriminating premise is the governance premise. It uses
+   the bridge restricted to invariant beings at `w`
+   (`InvariantGovernedGivingIsRational`), the weakest version that suffices. Under
    `ApprehensionNeedsIntellect` it gives intellect at the source, and that is the
    existing intellect route (the will-versus-chance chance core, law 13).
 4. *Human versus invariant source.* In the three-world human model the same
@@ -119,6 +121,20 @@ sensory apprehension of a good falsifies it. -/
 def GovernedGivingIsRational (F : CausalityFrame W B T R) (A : AgencyFrame W B S P)
     (M : Plan W B R E K) : Prop :=
   ∀ w y x k p, A.PowerOf y p → Governing M w y x k → GivesBy F A w y x p → A.Rational p
+
+/-- OPEN (premise of the governed route; WEAK version of
+`GovernedGivingIsRational`): at `w`, an owned power exercised in a governed
+giving by a being with an invariant set-up at `w` is rational. It is the weakest
+version the route uses. Reading of `ApprehendsAsGood`: neutral, as in DEF
+`a84afabf` (intellectual or sensory). On the intellectual reading it is
+near-definitional. On the neutral reading it is substantive, and its denial at an
+invariant source is the governed-chance rival (an indeterministic sensitive
+appetite governed by a sensory apprehension). The varying-set-up sensitive
+appetites that falsify the universal version are outside its scope. -/
+def InvariantGovernedGivingIsRational (F : CausalityFrame W B T R) (A : AgencyFrame W B S P)
+    (M : Plan W B R E K) (w : W) : Prop :=
+  ∀ y x k p, SetupInvariantAt F A w y → A.PowerOf y p → Governing M w y x k →
+    GivesBy F A w y x p → A.Rational p
 
 /-- OPEN bridge (inside the laws only): whatever apprehends a standard as good
 has intellect (HAS_INTELLECT_1). -/
@@ -278,8 +294,8 @@ def OptionsDeterminate {O : Type} (out : O → W → Prop) : Prop :=
    will following intellect and will as a rational power, RX_2 gives intellect
    and excludes CHANCE_3. This is the will-versus-chance chance core (law 13).
 8. **Relocation.** For a nonempty standard type, some plan satisfies
-   `GovernedGivingIsRational` and `InvariantWithheldGivingGoverned` exactly when
-   DNP_inv holds.
+   `InvariantGovernedGivingIsRational` and `InvariantWithheldGivingGoverned`
+   exactly when DNP_inv holds.
 9. **K.** Settledness is K-closed for every option structure.
 10. **β under determinate options.** If every option has exactly one outcome
     world, rule β holds for NO_CHOICE_ABOUT_1.
@@ -324,7 +340,8 @@ def Laws : Prop :=
     HasIntellect y ∧ ¬ PropensityChanceAt F A w y) ∧
   (∀ (W B T R S P E K : Type) (F : CausalityFrame W B T R) (A : AgencyFrame W B S P) (w : W),
     Nonempty K →
-    ((∃ M : Plan W B R E K, GovernedGivingIsRational F A M ∧ InvariantWithheldGivingGoverned F A M w) ↔
+    ((∃ M : Plan W B R E K, InvariantGovernedGivingIsRational F A M w ∧
+        InvariantWithheldGivingGoverned F A M w) ↔
       InvariantSetupVariationIsRational F A w)) ∧
   (∀ (W O : Type) (out : O → W → Prop), SettledClosure out) ∧
   (∀ (W O : Type) (out : O → W → Prop) (w : W), OptionsDeterminate out → TransferBeta out w) ∧
@@ -528,21 +545,49 @@ def OneActTermini : Prop :=
   OptionsDeterminate (fun (b u : Bool) => u = b) ∧
   ¬ NoChoiceAbout (fun (b u : Bool) => u = b) false (fun u => u = false)
 
-/-- **The governed route to DNP_inv.** Nonvacuity: the theist model satisfies
-both premises and DNP_inv. Omissions: governed chance keeps
-`InvariantWithheldGivingGoverned` and loses the rationality bridge and DNP_inv;
-bare chance keeps the bridge (vacuously: nothing is governed) and loses the
-governance premise and DNP_inv. -/
+/-- Gratuitous giving: `g` apprehends a standard as good and its giving of `c`
+at `false` is governed by it, but the standard requires `d`'s being, not `c`'s.
+Intended reading: a rational giving under an apprehended good that does not
+require that effect, as on the classical position that no standard requires
+creation. -/
+def gratuitousPlan : Plan Bool Bg Bool Unit Bool where
+  Requirement := fun k cl => k = true ∧ cl = .output .d
+  ApprehendsAsGood := fun _ y _ => y = .g
+  SpecifiesGiving := fun v y x k => y = .g ∧ x = .c ∧ k = true ∧ v = false
+  Realized := fun _ _ _ _ => True
+
+/-- **The governed route to DNP_inv.**
+
+1. *Nonvacuity:* the theist model satisfies both premises and DNP_inv.
+2. *Omission of the rationality premise:* governed chance keeps the governance
+   premise and loses the restricted rationality premise and DNP_inv.
+3. *Omission of the governance premise:* bare chance keeps the rationality
+   premise (vacuously: nothing is governed) and loses the governance premise and
+   DNP_inv.
+4. *Strictly stronger than DNP_inv for a fixed plan:* gratuitous rational
+   giving satisfies DNP_inv and the rationality premise without the governance
+   premise.
+5. *Strength order:* on the three-world human frame with the non-rational
+   `threeWorldChancy` and `humanPlan` (a governed sensitive appetite whose
+   set-up varies), the restricted premise holds at `a` and the universal one
+   fails.
+6. Governed chance also violates `GovernanceFixedBySetup`. -/
 def GovernedRouteModels : Prop :=
-  (GovernedGivingIsRational theistG simpleRational twoStandards ∧
+  (InvariantGovernedGivingIsRational theistG simpleRational twoStandards false ∧
     InvariantWithheldGivingGoverned theistG simpleRational twoStandards false ∧
     InvariantSetupVariationIsRational theistG simpleRational false) ∧
-  (¬ GovernedGivingIsRational theistG simpleChancy twoStandards ∧
+  (¬ InvariantGovernedGivingIsRational theistG simpleChancy twoStandards false ∧
     InvariantWithheldGivingGoverned theistG simpleChancy twoStandards false ∧
     ¬ InvariantSetupVariationIsRational theistG simpleChancy false) ∧
-  (GovernedGivingIsRational theistG simpleChancy noPlan ∧
+  (InvariantGovernedGivingIsRational theistG simpleChancy noPlan false ∧
     ¬ InvariantWithheldGivingGoverned theistG simpleChancy noPlan false ∧
-    ¬ InvariantSetupVariationIsRational theistG simpleChancy false)
+    ¬ InvariantSetupVariationIsRational theistG simpleChancy false) ∧
+  (InvariantSetupVariationIsRational theistG simpleRational false ∧
+    InvariantGovernedGivingIsRational theistG simpleRational gratuitousPlan false ∧
+    ¬ InvariantWithheldGivingGoverned theistG simpleRational gratuitousPlan false) ∧
+  (InvariantGovernedGivingIsRational threeWorldG threeWorldChancy humanPlan .a ∧
+    ¬ GovernedGivingIsRational threeWorldG threeWorldChancy humanPlan) ∧
+  ¬ GovernanceFixedBySetup simpleChancy twoStandards
 
 /-- The certificate: laws and models. -/
 def Controls : Prop :=
