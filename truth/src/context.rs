@@ -320,7 +320,11 @@ pub struct ResultSummary {
     pub argument_id: String,
     pub theorem: Value,
     pub status: Value,
+    /// A transcription (invariant 16); a restating result is not one.
     pub transcription: bool,
+    /// The result declares `restates_conclusion` (#2190); absent when false.
+    #[serde(skip_serializing_if = "std::ops::Not::not")]
+    pub restates_conclusion: bool,
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -375,6 +379,8 @@ pub struct LeanEntry {
     pub theorem: String,
     pub status: Value,
     pub transcription: bool,
+    #[serde(skip_serializing_if = "std::ops::Not::not")]
+    pub restates_conclusion: bool,
     pub challenge_path: String,
     pub solution_path: String,
     pub advertised_statement: Option<TheoremBlock>,
@@ -487,6 +493,10 @@ pub struct Unresolved {
     pub open_premises_without_other_route: Vec<String>,
     pub blocked_or_failed_attempt_ids: Vec<String>,
     pub transcription_result_ids: Vec<String>,
+    /// Results that declare `restates_conclusion` (#2190), kept apart from
+    /// the transcriptions; absent when none.
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub restating_result_ids: Vec<String>,
     pub unchecked_companion_theorems: Vec<String>,
 }
 
@@ -676,13 +686,26 @@ pub fn context_pack(
         .chain([conclusion])
         .collect();
     let transcriptions = &report.transcription_results;
+    // A transcription proper, and a restating result (#2190); both close by
+    // rule (d) only, but they are reported apart.
+    let is_transcription = |id: &str| {
+        transcriptions
+            .get(id)
+            .is_some_and(|kind| kind.kind != crate::transcription::RESTATES_CONCLUSION)
+    };
+    let is_restating = |id: &str| {
+        transcriptions
+            .get(id)
+            .is_some_and(|kind| kind.kind == crate::transcription::RESTATES_CONCLUSION)
+    };
 
     let summary = |result: &Record| ResultSummary {
         result_id: text(result, "id").to_owned(),
         argument_id: text(result, "argument_id").to_owned(),
         theorem: get(result, "theorem"),
         status: get(result, "status"),
-        transcription: transcriptions.contains_key(text(result, "id")),
+        transcription: is_transcription(text(result, "id")),
+        restates_conclusion: is_restating(text(result, "id")),
     };
     let summaries = |aid: &str| -> Vec<ResultSummary> {
         results_by_argument
@@ -788,7 +811,8 @@ pub fn context_pack(
                     module: reuse.module,
                     depth: reuse.depth,
                     result: ResultSummary {
-                        transcription: transcriptions.contains_key(reuse.result_id.as_str()),
+                        transcription: is_transcription(reuse.result_id.as_str()),
+                        restates_conclusion: is_restating(reuse.result_id.as_str()),
                         result_id: reuse.result_id,
                         argument_id: reuse.argument_id,
                         theorem: reuse.theorem,
@@ -835,7 +859,8 @@ pub fn context_pack(
             result_id: text(result, "id").to_owned(),
             theorem: theorem.to_owned(),
             status: get(result, "status"),
-            transcription: transcriptions.contains_key(text(result, "id")),
+            transcription: is_transcription(text(result, "id")),
+            restates_conclusion: is_restating(text(result, "id")),
             challenge_path: module_path(challenge).to_string_lossy().into_owned(),
             solution_path: module_path(solution).to_string_lossy().into_owned(),
             companion_theorems: blocks
@@ -1174,7 +1199,21 @@ pub fn context_pack(
         transcription_result_ids: results
             .iter()
             .map(|r| text(r, "id"))
-            .filter(|id| transcriptions.contains_key(*id))
+            .filter(|id| {
+                transcriptions
+                    .get(*id)
+                    .is_some_and(|kind| kind.kind != crate::transcription::RESTATES_CONCLUSION)
+            })
+            .map(str::to_owned)
+            .collect(),
+        restating_result_ids: results
+            .iter()
+            .map(|r| text(r, "id"))
+            .filter(|id| {
+                transcriptions
+                    .get(*id)
+                    .is_some_and(|kind| kind.kind == crate::transcription::RESTATES_CONCLUSION)
+            })
             .map(str::to_owned)
             .collect(),
         unchecked_companion_theorems: lean
@@ -1464,6 +1503,8 @@ pub fn format_context(pack: &ContextPack, limit: i64) -> String {
                             "{status}{}",
                             if r.transcription {
                                 "/transcription"
+                            } else if r.restates_conclusion {
+                                "/restates_conclusion"
                             } else {
                                 ""
                             }
@@ -1569,6 +1610,8 @@ pub fn format_context(pack: &ContextPack, limit: i64) -> String {
     for entry in &pack.lean {
         let flag = if entry.transcription {
             "; TRANSCRIPTION"
+        } else if entry.restates_conclusion {
+            "; RESTATES ITS CONCLUSION (#2190)"
         } else {
             ""
         };
@@ -1965,6 +2008,12 @@ pub fn format_context(pack: &ContextPack, limit: i64) -> String {
         lines.push(format!(
             "  transcription results (close nothing by themselves): {}",
             u.transcription_result_ids.join(", ")
+        ));
+    }
+    if !u.restating_result_ids.is_empty() {
+        lines.push(format!(
+            "  results that restate their conclusion (close nothing by themselves; #2190): {}",
+            u.restating_result_ids.join(", ")
         ));
     }
     if !u.unchecked_companion_theorems.is_empty() {

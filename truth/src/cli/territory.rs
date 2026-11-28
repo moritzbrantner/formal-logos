@@ -68,10 +68,19 @@ fn run(args: &Args, operands: &[&str]) -> Output {
         claims: corpus.records("claims"),
         sources: index("sources"),
         models: corpus.records("models"),
-        // A map from result ID to its transcription kind.
+        // The transcriptions, which supply no entailment. A result that
+        // restates its conclusion (#2190) is still a genuine entailment, as
+        // configurations' `implication_result_ids` treat it; only its warrant
+        // is withheld, so it stays usable here.
         transcription_results: report["transcription_results"]
             .as_object()
-            .map(|kinds| kinds.keys().cloned().collect())
+            .map(|kinds| {
+                kinds
+                    .iter()
+                    .filter(|(_, kind)| kind["kind"] != truth::RESTATES_CONCLUSION)
+                    .map(|(id, _)| id.clone())
+                    .collect()
+            })
             .unwrap_or_default(),
         seeds: array(&report["items"])
             .iter()
