@@ -1,7 +1,7 @@
 {
   "id": "8c406b05-97d3-4a12-8ac8-cdb0a57b86c1",
   "label": "A present passage from unexercised capacity to possession in a bearer-real respect is a being moved",
-  "paraphrase": "Open premise, analyst formulation, attribution deferred. Sense bridge PRESENT_CHANGE_1 to PRESENT_CHANGE_2 (MOTION_1): whatever, between two present times, passes in a bearer-real respect from being able and not having (the Θ.6 reading of being in potency) to having, is being moved (MovedIn, reduced from potency to act) in that respect. The definition of MOTION_1 counts a knower passing from not contemplating to contemplating as an instance, so the reading choice is recorded there; this premise states it for every bearer-real present passage. An at-at account of change denies it (rival recorded).",
+  "paraphrase": "Open premise, analyst formulation, attribution deferred. Sense bridge PRESENT_CHANGE_1 to PRESENT_CHANGE_2 (MOTION_1): whatever, between two present times, passes in a bearer-real respect from being able and not having (the Θ.6 reading of being in potency) to having, is being moved (MovedIn, reduced from potency to act) in that respect. The definition of MOTION_1 counts a knower passing from not contemplating to contemplating as an instance, so the reading choice is recorded there; this premise states it for every bearer-real present passage. The eliminative at-at account of change denies it (rival recorded). Its weak versions for thought onsets and for perceived passages are registered; each support uses only the weak version it needs.",
   "lean_declaration": "TruthCore.Epistemology.VatRobustness.PresentPassageIsBeingMoved",
   "definition_ids": [
     "348efcc1-22eb-428b-b5c7-41a959667296",

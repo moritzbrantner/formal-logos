@@ -70,27 +70,56 @@ definitions = ["9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d", "5eb2f313-d3f3-4cc4-a27d-
 [[statement]]
 id = "A present passage from unexercised capacity to possession in a bearer-real respect is a being moved"
 lean = "PresentPassageIsBeingMoved"
-paraphrase = "Open premise, analyst formulation, attribution deferred. Sense bridge PRESENT_CHANGE_1 to PRESENT_CHANGE_2 (MOTION_1): whatever, between two present times, passes in a bearer-real respect from being able and not having (the Θ.6 reading of being in potency) to having, is being moved (MovedIn, reduced from potency to act) in that respect. The definition of MOTION_1 counts a knower passing from not contemplating to contemplating as an instance, so the reading choice is recorded there; this premise states it for every bearer-real present passage. An at-at account of change denies it (rival recorded)."
+paraphrase = "Open premise, analyst formulation, attribution deferred. Sense bridge PRESENT_CHANGE_1 to PRESENT_CHANGE_2 (MOTION_1): whatever, between two present times, passes in a bearer-real respect from being able and not having (the Θ.6 reading of being in potency) to having, is being moved (MovedIn, reduced from potency to act) in that respect. The definition of MOTION_1 counts a knower passing from not contemplating to contemplating as an instance, so the reading choice is recorded there; this premise states it for every bearer-real present passage. The eliminative at-at account of change denies it (rival recorded). Its weak versions for thought onsets and for perceived passages are registered; each support uses only the weak version it needs."
 definitions = ["348efcc1-22eb-428b-b5c7-41a959667296", "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d", "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011", "965349d3-1c28-483a-9187-e8f88a467e4c", "2f736415-02b1-4428-9572-61cd481de934", "a7904c82-eef8-58e4-ac7c-0bb93374cb43"]
 disambiguations = ["b78ea957-23e7-48e1-a3a3-62582b171036", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"]
 
 [[statement]]
-id = "Some present passage from capacity to possession in a bearer-real respect is no being moved"
+id = "99612449-7b1c-4e6b-ae22-c76cf017beff"
+label = "Eliminative at-at rival: some present bearer-real passage from capacity to possession is no being moved"
 lean = "SomePresentPassageWithoutBeingMoved"
-paraphrase = "Rival, analyst formulation, attribution deferred (an at-at account of change): some passage between two present times, in a bearer-real respect, from being able and not having to having, is not a being moved in that respect. Change is only having different states at different times; no reduction from potency to act occurs. Model: Control.AtAtPassage. It applies to perceived bodily change exactly as to change in thought."
+paraphrase = "Rival, analyst formulation, attribution deferred (the eliminative at-at account of change; a reductive at-at theorist, for whom being moved just is such a passage, accepts the passage premise and is not this rival): some passage between two present times, in a bearer-real respect, from being able and not having to having, is not a being moved in that respect. Change is only having different states at different times; no reduction from potency to act occurs. Model: Control.AtAtPassage. It applies to perceived bodily change exactly as to change in thought."
 definitions = ["348efcc1-22eb-428b-b5c7-41a959667296", "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d", "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011", "965349d3-1c28-483a-9187-e8f88a467e4c", "2f736415-02b1-4428-9572-61cd481de934", "a7904c82-eef8-58e4-ac7c-0bb93374cb43"]
 disambiguations = ["b78ea957-23e7-48e1-a3a3-62582b171036", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"]
+
+[[statement]]
+id = "A present onset of a bearer-real THOUGHT_2 respect from unexercised capacity is a being moved"
+lean = "ThoughtOnsetIsBeingMoved"
+paraphrase = "Open premise, analyst formulation, attribution deferred. Weak version of the passage premise, for thought respects only, and the sense bridge PRESENT_CHANGE_1 to PRESENT_CHANGE_2 (MOTION_1) used by the first-personal support: whatever, between two present times, passes in a bearer-real occurrent-thought respect (THOUGHT_2) from being able and not having to having, is being moved (MovedIn) in that respect. The definition of MOTION_1 lists a knower passing from not contemplating to contemplating as an instance; this premise states it for every bearer-real thought onset in the present. Its rival (energeia, not kinesis) is recorded."
+definitions = ["348efcc1-22eb-428b-b5c7-41a959667296", "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d", "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011", "965349d3-1c28-483a-9187-e8f88a467e4c", "2f736415-02b1-4428-9572-61cd481de934", "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6", "a7904c82-eef8-58e4-ac7c-0bb93374cb43"]
+disambiguations = ["b78ea957-23e7-48e1-a3a3-62582b171036", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7", "694daf6b-e9b6-46a9-af0b-a31f714f1442"]
+
+[[statement]]
+id = "A present perceived passage from unexercised capacity in a bearer-real respect is a being moved"
+lean = "PerceivedPassageIsBeingMoved"
+paraphrase = "Open premise, analyst formulation, attribution deferred. Weak version of the passage premise for perceived acquisitions, and the sense bridge PRESENT_CHANGE_1 to PRESENT_CHANGE_2 (MOTION_1) used by the perceptual support: whatever, between two present times, passes in a bearer-real respect that the selected subject perceives it as acquiring, from being able and not having to having, is being moved (MovedIn) in that respect."
+definitions = ["348efcc1-22eb-428b-b5c7-41a959667296", "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d", "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011", "965349d3-1c28-483a-9187-e8f88a467e4c", "2f736415-02b1-4428-9572-61cd481de934", "6c9d2576-ecc3-4f7d-98db-98c18be858ca", "a7904c82-eef8-58e4-ac7c-0bb93374cb43"]
+disambiguations = ["b78ea957-23e7-48e1-a3a3-62582b171036", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7", "e7ea2b70-3221-4f7d-b21d-5873c545a041"]
+
+[[statement]]
+id = "Some present onset of a bearer-real THOUGHT_2 respect from unexercised capacity is no being moved"
+lean = "SomeThoughtOnsetWithoutBeingMoved"
+paraphrase = "Rival, analyst formulation, attribution deferred (energeia, not kinesis). Target: the thought-onset passage premise. Mechanism: passing from a capacity for thinking to thinking is an activity complete at each moment, not an incomplete actualization of a potential, so it is no reduction from potency to act in the sense the regress premises were argued for. Independent support, unread leads: De Anima II.5, 417b2-16 (passing from habit to contemplating is not an alteration, or is another kind); Metaphysics Θ.6, 1048b18-35 (thinking is energeia, not kinesis). Some present onset, from unexercised capacity, of a bearer-real THOUGHT_2 respect is no being moved. It concerns thought respects only, so it discriminates between the first-personal and the perceptual supports. The corpus's broad MOTION_1 counts the knower's passage by stipulation; this rival denies that the stipulated application carries the regress premises' warrant, not the definition. Models: Control.AtAtPassage and Control.ComputationalVat."
+definitions = ["348efcc1-22eb-428b-b5c7-41a959667296", "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d", "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011", "965349d3-1c28-483a-9187-e8f88a467e4c", "2f736415-02b1-4428-9572-61cd481de934", "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6", "a7904c82-eef8-58e4-ac7c-0bb93374cb43"]
+disambiguations = ["b78ea957-23e7-48e1-a3a3-62582b171036", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7", "694daf6b-e9b6-46a9-af0b-a31f714f1442"]
+
+[[statement]]
+id = "Some being moved in a THOUGHT_2 respect moves itself in that same respect"
+lean = "SomeThinkerMovesItselfAtThoughtOnset"
+paraphrase = "Rival at the first-personal witness, analyst formulation, attribution deferred (self-motion at thought onset). Target: the thought-respect instance of STMT-NOTHING-MOVES-ITSELF-IN-SAME-RESPECT and the premises it is derived from (STMT-NOTHING-IN-ACT-AND-POTENCY-IN-SAME-RESPECT with moving only as in act); STMT-NOTHING-REDUCED-TO-ACT-EXCEPT-BY-A-MOVER is satisfied by the self-mover. Mechanism: a thinker passes to actual thinking by itself, so the series of movers can stop at a finite thinker. Independent support, unread leads: De Anima II.5, 417b24 (the knower contemplates when he wishes); Phaedrus 245c and Laws X (the self-moving soul); ST I-II q.9 a.3 (the will moves itself); SCG I.13 (taking motion broadly, so that understanding counts, is Plato's sense and yields a self-moving first mover). Some being moved in a THOUGHT_2 respect moves itself in that same respect. Model: Control.SelfMovingThinker, where every premise of the first-personal support holds."
+definitions = ["675e90a4-1ad7-4148-b0f8-c6fc542dcfc6", "a7904c82-eef8-58e4-ac7c-0bb93374cb43"]
+disambiguations = ["694daf6b-e9b6-46a9-af0b-a31f714f1442", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"]
 
 [[statement]]
 id = "Re-presentation probes for the vat-robustness supports"
 lean = "ReinterpretationProbes"
-paraphrase = "Premise-free diagnostic, analyst formulation. For any carriers with two distinct ordered present times: (1) with possession, ability and bearer-reality chosen freely, 'some bearer-real present acquisition' plus the two transfer premises is equivalent to the floor content ∃ x r, MovedIn x r; (2) from the floor content one can choose the thought classifier, the subject and possession so that the whole first-personal bundle holds (the moved being becomes the subject, its moved respect a thought respect); (3) likewise the perceptual bundle, by letting the subject perceive exactly a moved being's acquisition. Statements about formal recoverability only; whether such a witness is an intended model is judged in the records."
+paraphrase = "Premise-free diagnostic, analyst formulation. For any carriers with two distinct ordered present times: (1) with possession, ability and bearer-reality chosen freely, 'some bearer-real present acquisition' plus earlier ability and the general passage premise is equivalent to the floor content ∃ x r, MovedIn x r; (2) from the floor content one can choose the thought classifier, the subject and possession so that the whole first-personal bundle (with the thought-onset passage premise) holds: the moved being becomes the subject, its moved respect a thought respect; (3) likewise the perceptual bundle (with the perceived-passage premise), by letting the subject perceive exactly a moved being's acquisition. Statements about formal recoverability only; whether such a witness is an intended model is judged in the records."
 definitions = ["348efcc1-22eb-428b-b5c7-41a959667296", "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011", "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d", "965349d3-1c28-483a-9187-e8f88a467e4c", "2f736415-02b1-4428-9572-61cd481de934", "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6", "6c9d2576-ecc3-4f7d-98db-98c18be858ca"]
 
 [[statement]]
 id = "Vat-robustness finite interpretations"
 lean = "Control.Certificate"
-paraphrase = "Closed controls over Bool beings (false a subject, true a body), Bool respects (false a thought respect, true a place) and Bool times (false before true, both present). (1) Disembodied thinker: the subject perceives the body arriving at the place, but the body never has it, so perceptual veridicality fails; the subject's thought arises, thought respects are bearer-real, both transfer premises hold and the subject is moved while the body is not. (2) Static mind: non-veridical perception, no thought arises, all transfer premises hold, nothing is moved. (3) At-at: the thought arises from capacity, earlier ability holds, the passage premise fails, its rival holds, nothing is moved. (4) Megarian: able only when having; earlier ability fails, the passage premise holds vacuously, nothing is moved. (5) Cambridge: the thought arises but no respect is bearer-real; both transfer premises hold vacuously, nothing is moved. (6) Cessation only: the thought only ceases; variation holds, acquisition and the onset premise fail, every other premise holds, nothing is moved. Statements about these interpretations only."
+paraphrase = "Closed controls over Bool beings (false a subject, true a body), Bool respects (false a thought respect, true a place or a relation) and Bool times (false before true, both present). (1) Demon thinker: the subject perceives the body arriving at the place, but the body never has it, so perceptual veridicality fails; the subject's thought arises, thought respects are bearer-real, earlier ability and the thought-onset premise hold, the subject is moved and the body is not. (2) Computational vat: the subject perceives a computational object arriving and it does; the perceptual support's premises hold and the object is moved; the thought onset is not moved, so the thought-onset premise and the general passage premise fail and the energeia rival holds. (3) Thought-only motion: the thought-onset premise holds and the general passage premise fails. (4) Static mind: non-veridical perception, no thought arises, the other premises hold, nothing is moved. (5) Eliminative at-at: the thought arises from capacity, earlier ability holds, both passage premises fail, both their rivals hold, nothing is moved. (6) Megarian: able only when having; earlier ability fails, the thought-onset premise holds vacuously, nothing is moved. (7) Cambridge: the thought arises but no respect is bearer-real; the transfer premises hold vacuously, nothing is moved. (8) Cessation only: the thought only ceases; variation holds, acquisition and the onset premise fail, every other premise holds, nothing is moved. (9) Self-moving thinker: every premise of the first-personal support holds, the thinker is moved by something (itself) and moves itself in the thought respect, so no self-motion in the same respect fails. (10) Cambridge-only change: Socrates gains only a relation that is not bearer-real; he varies, earlier ability and the general passage premise hold, nothing is moved and the bare variation-to-motion bridge fails. Statements about these interpretations only."
 definitions = ["348efcc1-22eb-428b-b5c7-41a959667296", "5e748cf8-0f59-41d4-810c-69023c605fb0", "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011", "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d", "965349d3-1c28-483a-9187-e8f88a467e4c", "2f736415-02b1-4428-9572-61cd481de934", "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6", "6c9d2576-ecc3-4f7d-98db-98c18be858ca", "a7904c82-eef8-58e4-ac7c-0bb93374cb43"]
 disambiguations = ["b78ea957-23e7-48e1-a3a3-62582b171036"]
 
@@ -100,22 +129,22 @@ disambiguations = ["b78ea957-23e7-48e1-a3a3-62582b171036"]
 id = "Something in this world is being moved, from the subject's own arising thought"
 theorem = "movedOfOwnThought"
 strong_version_needed = { "981f3cb0-02bf-4861-a6f5-dcd9b2638181" = "The weak version (the subject's thinking varies) also holds when a thought only ceases, and then no present acquisition, hence no passage from capacity to possession, is available for the passage premise: Control.CessationOnly satisfies the weak datum and every other premise with nothing moved. The onset premise recovers the strong version (ownThoughtAcquisitionOfVariation)." }
-premises = ["The subject's own thinking acquires a THOUGHT_2 respect within the present", "Every THOUGHT_2 respect is bearer-real", "What comes to have a bearer-real respect within the present was earlier able to have it", "A present passage from unexercised capacity to possession in a bearer-real respect is a being moved"]
+premises = ["The subject's own thinking acquires a THOUGHT_2 respect within the present", "Every THOUGHT_2 respect is bearer-real", "What comes to have a bearer-real respect within the present was earlier able to have it", "A present onset of a bearer-real THOUGHT_2 respect from unexercised capacity is a being moved"]
 conclusion = "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67"
-sense_bridges = [{ term = "PRESENT_CHANGE", from = "3f6a1115-7a9e-440d-80a3-53a6c29d205b", to = "169c36ba-1a91-4325-8cbe-6b7f6255c06d", statement_id = "A present passage from unexercised capacity to possession in a bearer-real respect is a being moved" }]
+sense_bridges = [{ term = "PRESENT_CHANGE", from = "3f6a1115-7a9e-440d-80a3-53a6c29d205b", to = "169c36ba-1a91-4325-8cbe-6b7f6255c06d", statement_id = "A present onset of a bearer-real THOUGHT_2 respect from unexercised capacity is a being moved" }]
 axioms = []
 rule = "Elimination of the datum's witness, then the two transfer premises at that witness"
-meaning = "The subject's thought arises within the present (EVIDENT_2, PRESENT_CHANGE_1), the thought respect is bearer-real, so the subject was earlier able to have it; the passage from that unexercised capacity to possession is a being moved (the sense bridge to MOTION_1). So something is being moved; the conclusion records only that existence (the proof's witness is the thinker in the respect of its thinking, which the conclusion does not state). No premise mentions perception or bodies, so the support survives the brain-in-a-vat scenario; it shares both transfer premises with the perceptual support. Conditional consequence only; it gives the floor content, not its 'evident to the senses' warrant, and establishes no premise."
+meaning = "The subject's thought arises within the present (EVIDENT_2, PRESENT_CHANGE_1), the thought respect is bearer-real, so the subject was earlier able to have it; the onset from that unexercised capacity is a being moved (the thought-onset sense bridge to MOTION_1). So something is being moved; the conclusion records only that existence (the proof's witness is the thinker in the respect of its thinking, which the conclusion does not state). No premise mentions perception or bodies, so the support survives the vat and demon scenarios. It shares earlier ability with the perceptual support but uses the thought-onset version of the passage premise, which the energeia rival targets. Because its witness is a thought onset, downstream universal premises applied to that witness (no self-motion in the same respect, the regress premises) meet the self-motion rival where it is strongest. Conditional consequence only; it gives the floor content, not its 'evident to the senses' warrant, and establishes no premise."
 
 [[argument]]
 id = "Something in this world is being moved, from veridical perception of an acquisition"
 theorem = "movedOfPerception"
-premises = ["The subject perceives some being as acquiring some respect", "Every perceiving of an acquisition by the subject is veridical", "Every respect the subject perceives a being as acquiring is bearer-real", "What comes to have a bearer-real respect within the present was earlier able to have it", "A present passage from unexercised capacity to possession in a bearer-real respect is a being moved"]
+premises = ["The subject perceives some being as acquiring some respect", "Every perceiving of an acquisition by the subject is veridical", "Every respect the subject perceives a being as acquiring is bearer-real", "What comes to have a bearer-real respect within the present was earlier able to have it", "A present perceived passage from unexercised capacity in a bearer-real respect is a being moved"]
 conclusion = "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67"
-sense_bridges = [{ term = "PRESENT_CHANGE", from = "3f6a1115-7a9e-440d-80a3-53a6c29d205b", to = "169c36ba-1a91-4325-8cbe-6b7f6255c06d", statement_id = "A present passage from unexercised capacity to possession in a bearer-real respect is a being moved" }]
+sense_bridges = [{ term = "PRESENT_CHANGE", from = "3f6a1115-7a9e-440d-80a3-53a6c29d205b", to = "169c36ba-1a91-4325-8cbe-6b7f6255c06d", statement_id = "A present perceived passage from unexercised capacity in a bearer-real respect is a being moved" }]
 axioms = []
 rule = "Elimination of the perceived witness, veridicality at it, then the two transfer premises"
-meaning = "The typed form of the floor item's observation warrant: the subject perceives a being acquiring a respect (EVIDENT_1); the perceiving is veridical, so the being acquires it within the present (PRESENT_CHANGE_1); the respect is bearer-real, so the being was earlier able to have it, and the passage is a being moved (MOTION_1). The conclusion records only that something is moved. Perception alone supplies at most the acquisition; that it is a reduction from potency to act needs the same two transfer premises as the first-personal support. The vat scenario falsifies only the veridicality premise (Control.DisembodiedThinker). Conditional consequence only."
+meaning = "The typed form of the floor item's observation warrant: the subject perceives a being acquiring a respect (EVIDENT_1); the perceiving is veridical, so the being acquires it within the present (PRESENT_CHANGE_1); the respect is bearer-real, so the being was earlier able to have it, and the passage is a being moved (MOTION_1). The conclusion records only that something is moved. The encoded perceptual datum is an acquisition (a snapshot reading); on per se or extensionalist accounts change itself is perceived, but the potency step (earlier ability and the capacity clause of the passage premise) is not. On an internalist reading of perceptual content the vat case targets only the veridicality premise, and the demon case falsifies it (Control.DemonThinker); on the computational reading the support survives (Control.ComputationalVat). Conditional consequence only."
 
 [[argument]]
 id = "An own thought arises, from the subject's present thought variation and onset"
@@ -137,13 +166,35 @@ rule = "Left injection into the variation disjunction"
 meaning = "An arising thought is a variation of thinking. Registered as a strength order; Control.CessationOnly makes it strict. An instance, not a new derivation."
 
 [[argument]]
+id = "Thought onsets are being moved, from the general passage premise"
+theorem = "thoughtOnsetOfPassage"
+sense_bridges = [{ term = "PRESENT_CHANGE", from = "3f6a1115-7a9e-440d-80a3-53a6c29d205b", to = "169c36ba-1a91-4325-8cbe-6b7f6255c06d", statement_id = "A present passage from unexercised capacity to possession in a bearer-real respect is a being moved" }]
+premises = ["A present passage from unexercised capacity to possession in a bearer-real respect is a being moved"]
+conclusion = "A present onset of a bearer-real THOUGHT_2 respect from unexercised capacity is a being moved"
+weakening = true
+axioms = []
+rule = "Instantiation at thought respects"
+meaning = "The general passage premise gives its thought-onset version. Registered as a strength order; Control.ThoughtOnlyMotion makes it strict. An instance, not a new derivation."
+
+[[argument]]
+id = "Perceived passages are being moved, from the general passage premise"
+theorem = "perceivedPassageOfPassage"
+sense_bridges = [{ term = "PRESENT_CHANGE", from = "3f6a1115-7a9e-440d-80a3-53a6c29d205b", to = "169c36ba-1a91-4325-8cbe-6b7f6255c06d", statement_id = "A present passage from unexercised capacity to possession in a bearer-real respect is a being moved" }]
+premises = ["A present passage from unexercised capacity to possession in a bearer-real respect is a being moved"]
+conclusion = "A present perceived passage from unexercised capacity in a bearer-real respect is a being moved"
+weakening = true
+axioms = []
+rule = "Instantiation at perceived acquisitions"
+meaning = "The general passage premise gives its perceived-passage version. Registered as a strength order; Control.ComputationalVat makes it strict. An instance, not a new derivation."
+
+[[argument]]
 id = "Re-presentation probes for the vat-robustness supports, checked"
 theorem = "probes"
 premises = []
 conclusion = "Re-presentation probes for the vat-robustness supports"
 axioms = []
 rule = "Explicit witnesses: possession true exactly of the moved pair at the later present time, ability and bearer-reality everywhere"
-meaning = "Each support bundle is formally recoverable from the floor content when its parameters are chosen freely. The transfer pair with 'some bearer-real present acquisition' is equivalent to the floor content: that step alone adds no warrant beyond its datum. For the two full supports, the recovering witness makes the moved being the subject and its moved respect a thought respect, or posits a perceiving of exactly that acquisition. Neither is an intended model of the recorded meanings in general (a heated stone has no thought respect; an unperceived motion has no perceiving), so the middle terms are substantive and neither support is marked as restating its conclusion."
+meaning = "Each support bundle is formally recoverable from the floor content when its parameters are chosen freely. The transfer pair with 'some bearer-real present acquisition' is equivalent to the floor content: that step alone adds no warrant beyond its datum. For the two full supports (with their weak passage versions), the recovering witness makes the moved being the subject and its moved respect a thought respect, or posits a perceiving of exactly that acquisition. Neither is an intended model of the recorded meanings in general (a heated stone has no thought respect; an unperceived motion has no perceiving), so the middle terms are substantive and neither support is marked as restating its conclusion."
 
 [[argument]]
 id = "Vat-robustness finite interpretations, checked"
@@ -153,7 +204,7 @@ conclusion = "Vat-robustness finite interpretations"
 sense_mixing_control = true
 axioms = []
 rule = "Explicit finite interpretations over Bool, checked by case analysis"
-meaning = "Six finite interpretations. The disembodied thinker separates the supports: perceptual veridicality fails while the first-personal support goes through and its conclusion holds. The static mind, at-at, Megarian, Cambridge and cessation-only interpretations each satisfy every other premise of the first-personal support (with the variation datum in the last) while one premise fails and nothing is moved, so the datum, the passage premise, earlier ability, bearer-reality and the onset premise are each needed. The at-at interpretation shows that a present acquisition does not by itself give a being moved (PRESENT_CHANGE_1 without the bridge). Facts about these finite interpretations only."
+meaning = "Ten finite interpretations. The demon interpretation separates the supports: perceptual veridicality fails while the first-personal support goes through and its conclusion holds. The computational vat keeps the perceptual support (veridical perception of a computational object) while the thought-onset premise fails and its energeia rival holds. Thought-only motion and the computational vat make the two passage versions strictly weaker than the general premise. The self-moving thinker satisfies the first-personal support with the thinker moving itself in the thought respect. The Cambridge-only change (an otherwise unchanging bearer gaining a relation) refutes the bare variation-to-motion bridge while the transfer premises hold. The static mind, at-at, Megarian, Cambridge and cessation-only interpretations each satisfy every other premise of the first-personal support (with the variation datum in the last) while one premise fails and nothing is moved, so the datum, the passage premise, earlier ability, bearer-reality and the onset premise are each needed. The at-at interpretation shows that a present acquisition does not by itself give a being moved (PRESENT_CHANGE_1 without the bridge). Facts about these finite interpretations only."
 
 # ---------------------------------------------------------------- relations
 
@@ -171,7 +222,8 @@ note = "Same HasAt, Present, Before, OccurrentThought and subject; the weak vers
 [[relation]]
 id = "At-at passage is a rival to the present passage being a being moved"
 subject_kind = "statement"
-subject_id = "Some present passage from capacity to possession in a bearer-real respect is no being moved"
+subject_id = "99612449-7b1c-4e6b-ae22-c76cf017beff"
+label = "Eliminative at-at rival: some present bearer-real passage from capacity to possession is no being moved"
 predicate = "alternative_to"
 object_kind = "statement"
 object_id = "A present passage from unexercised capacity to possession in a bearer-real respect is a being moved"
@@ -184,7 +236,7 @@ subject_id = "Vat-robustness finite interpretations, checked"
 predicate = "tests"
 object_kind = "statement"
 object_id = "A present passage from unexercised capacity to possession in a bearer-real respect is a being moved"
-note = "The at-at interpretation satisfies every other premise of the first-personal support with nothing moved; the other interpretations show the datum, earlier ability, bearer-reality and the onset premise needed, and the disembodied thinker separates the perceptual from the first-personal support."
+note = "The at-at interpretation satisfies every other premise of the first-personal support with nothing moved; the other interpretations show the datum, earlier ability, bearer-reality and the onset premise needed; the demon interpretation separates the perceptual from the first-personal support and the computational vat keeps the perceptual one."
 
 [[relation]]
 id = "Re-presentation probes test the sensible-motion floor supports"
@@ -194,3 +246,43 @@ predicate = "tests"
 object_kind = "statement"
 object_id = "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67"
 note = "Formal recoverability of each support bundle from the floor content when its parameters are free; intended-model judgment in the note."
+
+[[relation]]
+id = "The general passage premise strengthens its thought-onset version"
+subject_kind = "statement"
+subject_id = "A present passage from unexercised capacity to possession in a bearer-real respect is a being moved"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "A present onset of a bearer-real THOUGHT_2 respect from unexercised capacity is a being moved"
+verification_result_id = "Thought onsets are being moved, from the general passage premise"
+strictness_result_id = "Vat-robustness finite interpretations, checked"
+note = "Same parameters; the weak version adds the antecedent that the respect is an occurrent-thought respect. Control.ThoughtOnlyMotion: thought and place both arise, only the thought onset is moved."
+
+[[relation]]
+id = "The general passage premise strengthens its perceived-passage version"
+subject_kind = "statement"
+subject_id = "A present passage from unexercised capacity to possession in a bearer-real respect is a being moved"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "A present perceived passage from unexercised capacity in a bearer-real respect is a being moved"
+verification_result_id = "Perceived passages are being moved, from the general passage premise"
+strictness_result_id = "Vat-robustness finite interpretations, checked"
+note = "Same parameters; the weak version adds the antecedent that the subject perceives the being as acquiring the respect. Control.ComputationalVat: the perceived place passage is moved, the unperceived thought onset is not."
+
+[[relation]]
+id = "Energeia rival to the thought-onset passage premise"
+subject_kind = "statement"
+subject_id = "Some present onset of a bearer-real THOUGHT_2 respect from unexercised capacity is no being moved"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "A present onset of a bearer-real THOUGHT_2 respect from unexercised capacity is a being moved"
+note = "Contradictory on the same parameters. Target: the thought-onset passage premise only. Mechanism: thinking is an activity complete at each moment (energeia), not an incomplete actualization (kinesis). Independent support (unread leads): De Anima II.5 417b2-16; Metaphysics Θ.6 1048b18-35. It discriminates between the supports: the perceptual support does not use the thought-onset version. Not refuted."
+
+[[relation]]
+id = "Self-motion at thought onset is a rival to no self-motion in the same respect"
+subject_kind = "statement"
+subject_id = "Some being moved in a THOUGHT_2 respect moves itself in that same respect"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "STMT-NOTHING-MOVES-ITSELF-IN-SAME-RESPECT"
+note = "Contradicts the instance at thought respects of no self-motion in the same respect. Mechanism: the thinker passes to thinking by itself (the knower contemplates when he wishes; the will moves itself), so the series of movers can stop at a finite thinker. Independent support (unread leads): De Anima II.5 417b24; Phaedrus 245c; Laws X; ST I-II q.9 a.3; SCG I.13. Relevance: on the first-personal support the witness of the floor content is a thought onset, so the prima via's downstream premises must hold exactly there. Aquinas's reply that the will moves itself only in another respect (willing the end moves it to will the means) is a next test, not a refutation here. Control.SelfMovingThinker satisfies every premise of the first-personal support together with this rival."

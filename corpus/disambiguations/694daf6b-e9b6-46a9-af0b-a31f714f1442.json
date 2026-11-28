@@ -19,7 +19,7 @@
       "id": "69499f09-ff56-4351-9bf4-ff91642ec7dc",
       "label": "THOUGHT_2",
       "definition_id": "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6",
-      "lean_declaration": "TruthCore.Epistemology.VatRobustness.OccurrentThoughtIsBearerReal"
+      "lean_declaration": "TruthCore.Epistemology.VatRobustness.OccurrentThoughtRespect"
     }
   ]
 }

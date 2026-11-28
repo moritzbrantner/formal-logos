@@ -6,11 +6,11 @@
     "20ab4640-673f-49a4-9e4e-236f0f62c75e",
     "d4653e5b-faad-4f09-82d6-cdbca4bcab6b",
     "045b1258-a9dc-4745-99a3-4e18aa9c328a",
-    "8c406b05-97d3-4a12-8ac8-cdb0a57b86c1"
+    "c1ec7d06-9d10-4fb1-9171-adde3bcf82af"
   ],
   "output_statement_id": "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67",
   "rule": "Elimination of the perceived witness, veridicality at it, then the two transfer premises",
-  "meaning": "The typed form of the floor item's observation warrant: the subject perceives a being acquiring a respect (EVIDENT_1); the perceiving is veridical, so the being acquires it within the present (PRESENT_CHANGE_1); the respect is bearer-real, so the being was earlier able to have it, and the passage is a being moved (MOTION_1). The conclusion records only that something is moved. Perception alone supplies at most the acquisition; that it is a reduction from potency to act needs the same two transfer premises as the first-personal support. The vat scenario falsifies only the veridicality premise (Control.DisembodiedThinker). Conditional consequence only.",
+  "meaning": "The typed form of the floor item's observation warrant: the subject perceives a being acquiring a respect (EVIDENT_1); the perceiving is veridical, so the being acquires it within the present (PRESENT_CHANGE_1); the respect is bearer-real, so the being was earlier able to have it, and the passage is a being moved (MOTION_1). The conclusion records only that something is moved. The encoded perceptual datum is an acquisition (a snapshot reading); on per se or extensionalist accounts change itself is perceived, but the potency step (earlier ability and the capacity clause of the passage premise) is not. On an internalist reading of perceptual content the vat case targets only the veridicality premise, and the demon case falsifies it (Control.DemonThinker); on the computational reading the support survives (Control.ComputationalVat). Conditional consequence only.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

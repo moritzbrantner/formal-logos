@@ -1,0 +1,11 @@
+{
+  "id": "72fd4ba4-6bb6-478a-ad8f-9a77df322c4d",
+  "label": "Thought onsets are being moved, from the general passage premise",
+  "argument_id": "fb4427cd-e769-4166-b11e-1ab07a5861f9",
+  "challenge_module": "TruthCore.Results.Epistemology.VatRobustness.Challenge",
+  "solution_module": "TruthCore.Results.Epistemology.VatRobustness.Solution",
+  "theorem": "TruthCore.Results.Epistemology.VatRobustness.thoughtOnsetOfPassage",
+  "comparator_config": "results/72fd4ba4-6bb6-478a-ad8f-9a77df322c4d/comparator.json",
+  "status": "solution-present",
+  "description": "The general passage premise gives its thought-onset version. Registered as a strength order; Control.ThoughtOnlyMotion makes it strict. An instance, not a new derivation."
+}

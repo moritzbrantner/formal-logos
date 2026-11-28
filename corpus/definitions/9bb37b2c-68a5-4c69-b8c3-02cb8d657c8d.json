@@ -2,7 +2,7 @@
   "id": "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d",
   "label": "Time-indexed ability: CanBeAt t x r, x is able at t to have the respect r",
   "term": "time-indexed ability to have a respect",
-  "definition": "`CanBeAt t x r`: at t, x is able to have r. A time-indexed reading of ABLE_TO_BE_1 (`CanBe`, the Metaphysics Θ capacity: the knower not contemplating is able to contemplate); not identified with it by any adapter. Together with ¬ HasAt t x r it is the Θ.6 reading of being in potency at t, which the passage premise uses directly instead of a separate potency parameter. Its Megarian denial (able only when having) is a model of the other premises (Control.MegarianAbility).",
+  "definition": "`CanBeAt t x r`: at t, x is able to have r. A time-indexed reading of ABLE_TO_BE_1 (`CanBe`, the Metaphysics Θ capacity: the knower not contemplating is able to contemplate); not identified with it by any adapter. Together with ¬ HasAt t x r it is the Θ.6 reading of being in potency at t, which the passage premise uses directly instead of a separate potency parameter. Its Megarian denial (able only when having) is a model of the other premises (Control.MegarianAbility). The named Lean declaration is a premise or definition that takes this primitive as a parameter, not a definition of it; the primitive has no declaration of its own.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Epistemology.VatRobustness.PresentAcquisitionWasAble",
   "note": "Analyst formulation for the vat-robustness diagnostic (owner direction 2026-11-28, Lane 6), attribution deferred. See docs/notes/vat-robustness.md.",
