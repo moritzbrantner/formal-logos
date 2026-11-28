@@ -33,7 +33,11 @@ fn read(root: &Path, path: &str) -> Value {
 }
 
 fn write(root: &Path, path: &str, value: &Value) {
-    fs::write(root.join(path), serde_json::to_string_pretty(value).unwrap()).unwrap();
+    fs::write(
+        root.join(path),
+        serde_json::to_string_pretty(value).unwrap(),
+    )
+    .unwrap();
 }
 
 /// The golden fixture with T_3 retired, DEF-Z linked from D and DEF-X from A.
@@ -57,7 +61,10 @@ fn fixture(name: &str) -> Fixture {
                 "basis": "stipulative", "note": "fixture"}),
     );
     let mut disambiguation = read(&root, DISAMBIGUATION);
-    disambiguation["senses"].as_array_mut().unwrap().push(json!({
+    disambiguation["senses"]
+        .as_array_mut()
+        .unwrap()
+        .push(json!({
         "id": SENSE_3, "label": "T_3", "definition_id": DEF_Z,
         "lean_declaration": "TruthCore.Fix.fixD",
         "retired": {"category": "not_a_meaning",
@@ -87,7 +94,10 @@ fn check(root: &Path) -> Output {
 fn fails_with(root: &Path, needle: &str) {
     let output = check(root);
     let stderr = String::from_utf8_lossy(&output.stderr);
-    assert!(!output.status.success(), "check passed; expected {needle:?}");
+    assert!(
+        !output.status.success(),
+        "check passed; expected {needle:?}"
+    );
     assert!(stderr.contains(needle), "{needle:?} not in {stderr}");
 }
 
@@ -125,33 +135,60 @@ fn the_same_entry_active_makes_the_argument_mix_senses() {
     let mut argument = read(&fixture.0, path);
     argument["disambiguation_ids"] = json!(["773fd0bb-0692-53eb-91f9-e86f277d54e8"]);
     write(&fixture.0, path, &argument);
-    fails_with(&fixture.0, "uses senses T_1, T_3 of T without a sense bridge");
+    fails_with(
+        &fixture.0,
+        "uses senses T_1, T_3 of T without a sense bridge",
+    );
 }
 
 #[test]
 fn a_retirement_states_its_reason() {
     let fixture = fixture("reason");
     edit_sense(&fixture.0, |sense| sense["retired"]["reason"] = json!(" "));
-    fails_with(&fixture.0, "sense T_3: retired.reason must be a non-empty string");
+    fails_with(
+        &fixture.0,
+        "sense T_3: retired.reason must be a non-empty string",
+    );
 }
 
 #[test]
 fn a_retirement_cites_an_issue_or_decision() {
     let fixture = fixture("reference");
-    edit_sense(&fixture.0, |sense| sense["retired"]["reference"] = json!("see the note"));
-    fails_with(&fixture.0, "retired.reference must cite an issue (#NNNN) or a decision entry");
+    edit_sense(&fixture.0, |sense| {
+        sense["retired"]["reference"] = json!("see the note")
+    });
+    fails_with(
+        &fixture.0,
+        "retired.reference must cite an issue (#NNNN) or a decision entry",
+    );
 }
 
 #[test]
 fn a_retirement_has_a_known_category() {
     let fixture = fixture("category");
-    edit_sense(&fixture.0, |sense| sense["retired"]["category"] = json!("obsolete"));
-    fails_with(&fixture.0, "retired.category must be one of not_a_meaning, duplicate_of");
-    edit_sense(&fixture.0, |sense| sense["retired"]["category"] = json!("duplicate_of"));
-    fails_with(&fixture.0, "retired.duplicate_of must name an active sense of the same record");
-    edit_sense(&fixture.0, |sense| sense["retired"]["duplicate_of"] = json!(SENSE_1));
+    edit_sense(&fixture.0, |sense| {
+        sense["retired"]["category"] = json!("obsolete")
+    });
+    fails_with(
+        &fixture.0,
+        "retired.category must be one of not_a_meaning, duplicate_of",
+    );
+    edit_sense(&fixture.0, |sense| {
+        sense["retired"]["category"] = json!("duplicate_of")
+    });
+    fails_with(
+        &fixture.0,
+        "retired.duplicate_of must name an active sense of the same record",
+    );
+    edit_sense(&fixture.0, |sense| {
+        sense["retired"]["duplicate_of"] = json!(SENSE_1)
+    });
     let output = check(&fixture.0);
-    assert!(output.status.success(), "{}", String::from_utf8_lossy(&output.stderr));
+    assert!(
+        output.status.success(),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
 }
 
 #[test]
@@ -163,7 +200,10 @@ fn sense_definition_ids_list_only_active_senses() {
         .unwrap()
         .push(json!(DEF_Z));
     write(&fixture.0, DISAMBIGUATION, &disambiguation);
-    fails_with(&fixture.0, "senses must list sense_definition_ids in the same order");
+    fails_with(
+        &fixture.0,
+        "senses must list sense_definition_ids in the same order",
+    );
 }
 
 #[test]
@@ -208,7 +248,11 @@ fn a_uuid_is_retired_in_every_record_or_none() {
         "id": SENSE_3, "label": "T_3", "definition_id": DEF_Z,
         "lean_declaration": "TruthCore.Fix.fixD"}]);
     other["sense_definition_ids"] = json!([DEF_X, DEF_Z]);
-    write(&fixture.0, "corpus/disambiguations/01-DISAMB-T-AGAIN.json", &other);
+    write(
+        &fixture.0,
+        "corpus/disambiguations/01-DISAMB-T-AGAIN.json",
+        &other,
+    );
     fails_with(&fixture.0, &format!("sense {SENSE_3} is already T_3"));
     fails_with(&fixture.0, ", retired) of T");
 }
@@ -217,7 +261,10 @@ fn a_uuid_is_retired_in_every_record_or_none() {
 fn a_retired_definition_does_not_return_under_a_new_uuid() {
     let fixture = fixture("revival");
     let mut disambiguation = read(&fixture.0, DISAMBIGUATION);
-    disambiguation["senses"].as_array_mut().unwrap().push(json!({
+    disambiguation["senses"]
+        .as_array_mut()
+        .unwrap()
+        .push(json!({
         "id": "44444444-4444-4444-8444-444444444444", "label": "T_4",
         "definition_id": DEF_Z, "lean_declaration": "TruthCore.Fix.fixE"}));
     disambiguation["sense_definition_ids"]
@@ -225,7 +272,10 @@ fn a_retired_definition_does_not_return_under_a_new_uuid() {
         .unwrap()
         .push(json!(DEF_Z));
     write(&fixture.0, DISAMBIGUATION, &disambiguation);
-    fails_with(&fixture.0, &format!("{DEF_Z} already has sense {SENSE_3} under T"));
+    fails_with(
+        &fixture.0,
+        &format!("{DEF_Z} already has sense {SENSE_3} under T"),
+    );
 }
 
 #[test]
@@ -235,7 +285,10 @@ fn term_senses_cannot_name_a_retired_sense() {
     let mut argument = read(&fixture.0, path);
     argument["term_senses"] = json!({"T": SENSE_3});
     write(&fixture.0, path, &argument);
-    fails_with(&fixture.0, &format!("term_senses T names '{SENSE_3}', which is not a sense of T"));
+    fails_with(
+        &fixture.0,
+        &format!("term_senses T names '{SENSE_3}', which is not a sense of T"),
+    );
 }
 
 #[test]
@@ -247,14 +300,21 @@ fn the_report_shows_what_each_retirement_keeps_from_mixing() {
         .args(["--json", "senses", "report"])
         .output()
         .unwrap();
-    assert!(output.status.success(), "{}", String::from_utf8_lossy(&output.stderr));
+    assert!(
+        output.status.success(),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
     let report: Value = serde_json::from_slice(&output.stdout).unwrap();
     let retired = &report["retired"][0];
     assert_eq!(retired["id"], SENSE_3);
     assert_eq!(retired["category"], "not_a_meaning");
     assert_eq!(retired["reference"], "#1376");
     // ARG-AD (A, linked to T_1, gives D, linked to T_3) would mix.
-    assert_eq!(retired["would_mix"], json!(["43fd1d4c-2bf8-50b8-bfe2-91dfc00495f2"]));
+    assert_eq!(
+        retired["would_mix"],
+        json!(["43fd1d4c-2bf8-50b8-bfe2-91dfc00495f2"])
+    );
 }
 
 #[test]
@@ -268,20 +328,39 @@ fn every_retirement_names_an_existing_decision() {
         "retired.reference docs/decisions/2099-01-01-01-missing.md does not exist",
     );
     fs::create_dir_all(fixture.0.join("docs/decisions")).unwrap();
-    fs::write(fixture.0.join("docs/decisions/2099-01-01-01-missing.md"), "entry\n").unwrap();
+    fs::write(
+        fixture.0.join("docs/decisions/2099-01-01-01-missing.md"),
+        "entry\n",
+    )
+    .unwrap();
     let output = check(&fixture.0);
-    assert!(output.status.success(), "{}", String::from_utf8_lossy(&output.stderr));
+    assert!(
+        output.status.success(),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
 }
 
 fn git(root: &Path, args: &[&str]) {
     let status = Command::new("git")
         .arg("-C")
         .arg(root)
-        .args(["-c", "user.name=t", "-c", "user.email=t@example.invalid", "-c", "commit.gpgsign=false"])
+        .args([
+            "-c",
+            "user.name=t",
+            "-c",
+            "user.email=t@example.invalid",
+            "-c",
+            "commit.gpgsign=false",
+        ])
         .args(args)
         .output()
         .unwrap();
-    assert!(status.status.success(), "git {args:?}: {}", String::from_utf8_lossy(&status.stderr));
+    assert!(
+        status.status.success(),
+        "git {args:?}: {}",
+        String::from_utf8_lossy(&status.stderr)
+    );
 }
 
 fn ratchet(root: &Path) -> Output {
@@ -299,7 +378,10 @@ fn retired_since_base(name: &str, reference: &str) -> Fixture {
     git(&fixture.0, &["init", "-q"]);
     let mut disambiguation = read(&fixture.0, DISAMBIGUATION);
     let retired = disambiguation["senses"][2]["retired"].clone();
-    disambiguation["senses"][2].as_object_mut().unwrap().remove("retired");
+    disambiguation["senses"][2]
+        .as_object_mut()
+        .unwrap()
+        .remove("retired");
     write(&fixture.0, DISAMBIGUATION, &disambiguation);
     git(&fixture.0, &["add", "-A"]);
     git(&fixture.0, &["commit", "-q", "-m", "base"]);
@@ -316,12 +398,21 @@ fn the_ratchet_lists_a_new_retirement() {
     let fixture = retired_since_base("ratchet-ok", "#1376");
     let output = ratchet(&fixture.0);
     let stdout = String::from_utf8_lossy(&output.stdout);
-    assert!(output.status.success(), "{stdout}{}", String::from_utf8_lossy(&output.stderr));
     assert!(
-        stdout.contains(&format!("newly retired sense: T_3 [{SENSE_3}] of T (not_a_meaning; #1376)")),
+        output.status.success(),
+        "{stdout}{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    assert!(
+        stdout.contains(&format!(
+            "newly retired sense: T_3 [{SENSE_3}] of T (not_a_meaning; #1376)"
+        )),
         "{stdout}"
     );
-    assert!(stdout.contains("linked by 1 statement(s); would mix without it: 43fd1d4c"), "{stdout}");
+    assert!(
+        stdout.contains("linked by 1 statement(s); would mix without it: 43fd1d4c"),
+        "{stdout}"
+    );
     // An unchanged retirement is not new at the next revision.
     git(&fixture.0, &["commit", "-q", "--allow-empty", "-m", "next"]);
     let again = String::from_utf8_lossy(&ratchet(&fixture.0).stdout).into_owned();

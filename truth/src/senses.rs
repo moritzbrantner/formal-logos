@@ -71,9 +71,9 @@ pub const RETIREMENT_CATEGORIES: &[&str] = &["not_a_meaning", "duplicate_of"];
 /// (`docs/decisions/<date>-<NN>-<slug>.md`). Existence of the decision file
 /// is checked by `truth senses ratchet`, which has the checkout.
 pub fn retirement_reference(reference: &str) -> bool {
-    let issue = reference
-        .strip_prefix('#')
-        .is_some_and(|n| !n.is_empty() && n.bytes().all(|b| b.is_ascii_digit()) && !n.starts_with('0'));
+    let issue = reference.strip_prefix('#').is_some_and(|n| {
+        !n.is_empty() && n.bytes().all(|b| b.is_ascii_digit()) && !n.starts_with('0')
+    });
     let decision = reference
         .strip_prefix("docs/decisions/")
         .is_some_and(|name| name.ends_with(".md") && !name.contains('/') && name.len() > 3);
@@ -85,12 +85,16 @@ pub fn retirement_reference(reference: &str) -> bool {
 /// that category) names another active sense of the same record.
 pub(crate) fn retirement_problem(retired: &Value, active: &[&str]) -> Option<String> {
     let Some(object) = retired.as_object() else {
-        return Some("retired must be an object {category, reason, reference[, duplicate_of]}".into());
+        return Some(
+            "retired must be an object {category, reason, reference[, duplicate_of]}".into(),
+        );
     };
-    if let Some(key) = object
-        .keys()
-        .find(|key| !matches!(key.as_str(), "category" | "reason" | "reference" | "duplicate_of"))
-    {
+    if let Some(key) = object.keys().find(|key| {
+        !matches!(
+            key.as_str(),
+            "category" | "reason" | "reference" | "duplicate_of"
+        )
+    }) {
         return Some(format!(
             "retired has unknown field {key}; allowed: category, reason, reference, duplicate_of"
         ));
@@ -552,7 +556,11 @@ pub fn report(corpus: &Corpus) -> Result<Report, String> {
     for disambiguation in &disambiguations {
         let fields = &disambiguation.fields;
         let entries = fields.get("senses").and_then(Value::as_array);
-        for sense in entries.into_iter().flatten().filter(|sense| is_retired(sense)) {
+        for sense in entries
+            .into_iter()
+            .flatten()
+            .filter(|sense| is_retired(sense))
+        {
             let id = sense.get("id").and_then(Value::as_str).unwrap_or_default();
             let definition = sense
                 .get("definition_id")
@@ -576,7 +584,11 @@ pub fn report(corpus: &Corpus) -> Result<Report, String> {
                 path: disambiguation.path.clone(),
                 disambiguation_id: text(fields, "id").to_owned(),
                 id: id.to_owned(),
-                label: sense.get("label").and_then(Value::as_str).unwrap_or_default().to_owned(),
+                label: sense
+                    .get("label")
+                    .and_then(Value::as_str)
+                    .unwrap_or_default()
+                    .to_owned(),
                 term: text(fields, "term_label").to_owned(),
                 category: field("category"),
                 reference: field("reference"),
@@ -818,8 +830,14 @@ fn retired_at(root: &Path, base: &str) -> BTreeSet<String> {
             .map(|output| output.stdout)
     };
     let mut ids = BTreeSet::new();
-    let Some(listed) = git(&["grep", "-l", "\"retired\"", base, "--", "corpus/disambiguations"])
-    else {
+    let Some(listed) = git(&[
+        "grep",
+        "-l",
+        "\"retired\"",
+        base,
+        "--",
+        "corpus/disambiguations",
+    ]) else {
         return ids;
     };
     for line in String::from_utf8_lossy(&listed).lines() {
@@ -830,7 +848,11 @@ fn retired_at(root: &Path, base: &str) -> BTreeSet<String> {
             continue;
         };
         let senses = record.get("senses").and_then(Value::as_array);
-        for sense in senses.into_iter().flatten().filter(|sense| is_retired(sense)) {
+        for sense in senses
+            .into_iter()
+            .flatten()
+            .filter(|sense| is_retired(sense))
+        {
             if let Some(id) = sense.get("id").and_then(Value::as_str) {
                 ids.insert(id.to_owned());
             }
@@ -849,8 +871,13 @@ pub fn newly_retired(root: &Path, report: &Report, base: &str) -> Vec<NewlyRetir
         .map(|retired| {
             let problem = if !retirement_reference(&retired.reference) {
                 Some("the reference cites no issue (#NNNN) or decision entry".to_owned())
-            } else if retired.reference.starts_with("docs/") && !root.join(&retired.reference).is_file() {
-                Some(format!("decision entry {} does not exist", retired.reference))
+            } else if retired.reference.starts_with("docs/")
+                && !root.join(&retired.reference).is_file()
+            {
+                Some(format!(
+                    "decision entry {} does not exist",
+                    retired.reference
+                ))
             } else {
                 None
             };

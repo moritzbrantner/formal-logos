@@ -422,7 +422,11 @@ fn show_text(value: &Value) -> String {
                 lines.push(format!(
                     "    {}{} → definition {}",
                     sense["label"].as_str().unwrap_or_default(),
-                    if sense["retired"] == true { " (retired)" } else { "" },
+                    if sense["retired"] == true {
+                        " (retired)"
+                    } else {
+                        ""
+                    },
                     &id[..8.min(id.len())]
                 ));
                 lines.extend(formal_lines(&sense["formal"], "      "));

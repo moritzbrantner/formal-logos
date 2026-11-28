@@ -3016,7 +3016,12 @@ fn validate(
         validate_disambiguation_senses(path, fields, &lean)?;
         // Every retirement's decision reference must exist, not only a new
         // one (the ratchet lists new retirements; this keeps old ones honest).
-        for sense in fields.get("senses").and_then(Value::as_array).into_iter().flatten() {
+        for sense in fields
+            .get("senses")
+            .and_then(Value::as_array)
+            .into_iter()
+            .flatten()
+        {
             let reference = sense
                 .get("retired")
                 .and_then(|retired| retired.get("reference"))
