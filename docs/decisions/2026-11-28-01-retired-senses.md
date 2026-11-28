@@ -12,8 +12,7 @@ meanings. Every statement of that family links the dictionary's definition,
 so the checker demanded bridges between the dictionary and each meaning. The
 schema had no way to correct a sense without deleting or repurposing it.
 
-This proposal **qualifies the #1233 stable, append-only rule; the owner
-must see it before the schema change merges.** A sense entry may carry
+This decision **qualifies the #1233 stable, append-only rule. The owner approved it on 2026-11-28 ("Approve with governance"): every future retirement is governed like allowlist growth and must cite an issue or decision.** A sense entry may carry
 `"retired": {"category", "reason", "reference"[, "duplicate_of"]}`. The
 entry keeps its uuid, label, definition and declaration, and its label stays
 reserved. Nothing is deleted or renumbered, and a new sense still takes the
