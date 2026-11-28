@@ -1,0 +1,33 @@
+{
+  "id": "e7fba66d-f619-44a6-a5c5-51bb75f1b733",
+  "label": "Balancing bridge, from the outweighing bridge",
+  "premise_statement_ids": [
+    "840b6eba-215f-4e2c-8ee5-cbc90e8f2cff"
+  ],
+  "conclusion_statement_id": "7d06bf9d-5ef0-47a2-bb2d-17419525c50a",
+  "inference_ids": [
+    "06d017b5-ddf0-4a80-a397-b037adb1bc1b"
+  ],
+  "meaning": "OUTWEIGHS_1 implies OUTWEIGHS_2 for any balance relation. Strength registration; control 9 shows the converse fails.",
+  "definition_ids": [
+    "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
+    "9464f154-a2d0-4da9-b8fd-b98f3807bd56",
+    "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db",
+    "ee9d4fbf-139a-41a5-9bce-3b545506b95e",
+    "f95a6853-108a-45f1-942d-1cc58a859d07"
+  ],
+  "disambiguation_ids": [
+    "08bb6695-0431-4984-bad8-5e0a257b8b4a",
+    "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3"
+  ],
+  "weakening": true,
+  "sense_bridges": [
+    {
+      "term": "OUTWEIGHS",
+      "from": "cb7e80ee-9427-4b8d-9b91-8dfb553f3e11",
+      "to": "cf31f0e9-d2b5-4b0a-809e-843b0acd6fd9",
+      "statement_id": "7d06bf9d-5ef0-47a2-bb2d-17419525c50a",
+      "role": "conclusion"
+    }
+  ]
+}

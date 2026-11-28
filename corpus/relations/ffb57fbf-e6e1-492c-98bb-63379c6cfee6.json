@@ -1,0 +1,10 @@
+{
+  "id": "ffb57fbf-e6e1-492c-98bb-63379c6cfee6",
+  "label": "Permission-rule controls test the collective ad 1 reading",
+  "subject_kind": "argument",
+  "subject_id": "25c64e86-6789-426b-b34d-960f4fccbb1c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "dbbe048f-8b90-5200-bdb3-d9c31c6c44d3",
+  "note": "Control 8: the collective actual reading holds while no good is drawn from the particular event, so it does not give the event-level rule."
+}

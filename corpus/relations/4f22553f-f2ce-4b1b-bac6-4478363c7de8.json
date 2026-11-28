@@ -1,0 +1,10 @@
+{
+  "id": "4f22553f-f2ce-4b1b-bac6-4478363c7de8",
+  "label": "Permission-rule controls test the simplified-constraint derivation",
+  "subject_kind": "argument",
+  "subject_id": "25c64e86-6789-426b-b34d-960f4fccbb1c",
+  "predicate": "tests",
+  "object_kind": "argument",
+  "object_id": "e0cc7f71-5116-420f-b975-12b3d98c45bb",
+  "note": "Controls 2, 3 and 5: each bridge is needed, and the premise bundle is strictly stronger than the constraint."
+}

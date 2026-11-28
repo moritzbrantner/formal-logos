@@ -1,0 +1,21 @@
+{
+  "id": "840b6eba-215f-4e2c-8ee5-cbc90e8f2cff",
+  "label": "Outweighing bridge: every DRAWS_GOOD_1 good OUTWEIGHS_1 its event",
+  "paraphrase": "Analyst formulation, attribution deferred. OPEN bridge: every good drawn out of an event is strictly greater than that event's evil in Rowe's sense (GreaterGood). The recorded ad 1 readings do not say this.",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.DrawnGoodOutweighs",
+  "definition_ids": [
+    "f95a6853-108a-45f1-942d-1cc58a859d07",
+    "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
+    "ee9d4fbf-139a-41a5-9bce-3b545506b95e",
+    "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db"
+  ],
+  "disambiguation_ids": [
+    "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3",
+    "08bb6695-0431-4984-bad8-5e0a257b8b4a"
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "Through Rowe's core STMT-ROWE-NO-THEISTIC-BEING, whose plan targets GOD_4 exists. On Rowe's signature the event-level classical permission rule gives STMT-ROWE-PERMISSION-CONSTRAINT only together with the dependence and outweighing bridges (and the refined constraint with the weaker balancing bridge). Missing: warrant for or against those bridges as properties of the case GOD_4's drawing good from evil, and the bearer bridge from the case GOD_4 to Rowe's WhollyGood on a shared carrier.",
+    "blocker": "The bearer bridge is unbuilt (issue #1735). The event-level rule is an analyst strengthening of the recorded ad 1 readings, which state neither dependence nor outweighing; no source research on either has been done here. Divine permission versus intention is owned by issue #1456."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3",
+  "label": "Drawing good from evil: production, dependence, blocking cost",
+  "term": "drawing good from evil",
+  "term_label": "DRAWS_GOOD",
+  "resolution": "DRAWS_GOOD_1 is actual production of a good out of the event (the recorded ad 1 relation). DRAWS_GOOD_2 adds that preventing the event would lose the good (Rowe's Cost); DRAWS_GOOD_3 adds that the good strictly outweighs the event, which makes it a Rowe blocking cost. The classical rule uses DRAWS_GOOD_1; the dependence and outweighing bridges are what turn it into DRAWS_GOOD_3. No argument passes between the senses without those bridges. This axis is independent of the distributive/collective and actual/capable axis of the bringing-good-from-evil disambiguation.",
+  "sense_definition_ids": [
+    "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
+    "40cc0fd2-55a0-4a74-a58d-e49154009aa2",
+    "362d9b0f-7d36-4b52-9cf2-a61c74a6368e"
+  ],
+  "senses": [
+    {
+      "id": "d00b72b5-be3f-47c0-8408-bb1bd3f6cedf",
+      "label": "DRAWS_GOOD_1",
+      "definition_id": "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
+      "lean_declaration": "TruthCore.Ethics.PermissionRule.ClassicalFrame.DrawsGood"
+    },
+    {
+      "id": "102646aa-ccfe-4c9e-9096-4f112101e544",
+      "label": "DRAWS_GOOD_2",
+      "definition_id": "40cc0fd2-55a0-4a74-a58d-e49154009aa2",
+      "lean_declaration": "TruthCore.Ethics.PermissionRule.DrawsDependentGood"
+    },
+    {
+      "id": "8defe8f8-f553-468f-9f2d-d2c25b756fa1",
+      "label": "DRAWS_GOOD_3",
+      "definition_id": "362d9b0f-7d36-4b52-9cf2-a61c74a6368e",
+      "lean_declaration": "TruthCore.Ethics.PermissionRule.DrawsBlockingGood"
+    }
+  ]
+}

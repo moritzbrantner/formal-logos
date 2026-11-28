@@ -1,0 +1,14 @@
+{
+  "id": "01b2bdce-448f-41e7-8687-27404b9f0879",
+  "label": "Rowe's permission constraint, from FOR_SAKE_1 with dependence and outweighing (inference)",
+  "input_statement_ids": [
+    "858bcf30-5c48-4ed5-9946-37a271bd5f4c",
+    "8dd377b8-ff24-4c14-97f9-e202063b7886",
+    "840b6eba-215f-4e2c-8ee5-cbc90e8f2cff"
+  ],
+  "output_statement_id": "0a95a3c3-5899-5350-9fef-6e88e79819e8",
+  "rule": "Instantiation of the rule, then the two bridges at the drawn good",
+  "meaning": "If a wholly good omniscient being permits an intense suffering, the rule supplies a drawn good; dependence makes its outcome a cost of prevention and outweighing makes it strictly greater, so a blocking cost exists. A derivation with a substantive middle term: control 5 shows the premise bundle is strictly stronger than the constraint (an equal-or-worse evil cost satisfies the constraint but no drawn good does), so it does not restate it. Omniscience and the intensity of the suffering are used only as in Rowe's antecedent. The bridges are stated for every drawn good; their instances at the goods drawn from permitted intense sufferings would suffice, and the justifying rule (FOR_SAKE_2) alone would also suffice (control 6).",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

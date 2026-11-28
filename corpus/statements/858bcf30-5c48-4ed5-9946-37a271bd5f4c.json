@@ -1,0 +1,22 @@
+{
+  "id": "858bcf30-5c48-4ed5-9946-37a271bd5f4c",
+  "label": "FOR_SAKE_1 rule: a DRAWS_GOOD_1 good from every intense suffering a wholly good being PERMITS_1",
+  "paraphrase": "Analyst formulation, attribution deferred. On Rowe's signature with Rowe's WhollyGood read as the bearer predicate: for every such being g and every intense suffering e that occurs although g could prevent it (PERMITS_1), g actually draws some good, a being's being good in some respect, out of e (DRAWS_GOOD_1). No comparison with the suffering, no dependence and no beneficiary is required. An event-level strengthening of the recorded per-subject ad 1 reading.",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.ClassicalPermissionRule",
+  "definition_ids": [
+    "f95a6853-108a-45f1-942d-1cc58a859d07",
+    "f8752977-e71b-41ac-b4b1-40a06e0400c1",
+    "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
+    "493ac7e4-15a2-4dae-a7dd-5010a28f9fd4"
+  ],
+  "disambiguation_ids": [
+    "563a7016-a69b-4847-8d76-cd7044bf4648",
+    "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3",
+    "ea334d66-e711-4a96-a68f-080ced61cc33"
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "Through Rowe's core STMT-ROWE-NO-THEISTIC-BEING, whose plan targets GOD_4 exists. On Rowe's signature the event-level classical permission rule gives STMT-ROWE-PERMISSION-CONSTRAINT only together with the dependence and outweighing bridges (and the refined constraint with the weaker balancing bridge). Missing: warrant for or against those bridges as properties of the case GOD_4's drawing good from evil, and the bearer bridge from the case GOD_4 to Rowe's WhollyGood on a shared carrier.",
+    "blocker": "The bearer bridge is unbuilt (issue #1735). The event-level rule is an analyst strengthening of the recorded ad 1 readings, which state neither dependence nor outweighing; no source research on either has been done here. Divine permission versus intention is owned by issue #1456."
+  }
+}

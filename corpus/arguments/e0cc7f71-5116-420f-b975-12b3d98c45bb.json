@@ -1,0 +1,43 @@
+{
+  "id": "e0cc7f71-5116-420f-b975-12b3d98c45bb",
+  "label": "Rowe's permission constraint, from FOR_SAKE_1 with dependence and outweighing",
+  "premise_statement_ids": [
+    "858bcf30-5c48-4ed5-9946-37a271bd5f4c",
+    "8dd377b8-ff24-4c14-97f9-e202063b7886",
+    "840b6eba-215f-4e2c-8ee5-cbc90e8f2cff"
+  ],
+  "conclusion_statement_id": "0a95a3c3-5899-5350-9fef-6e88e79819e8",
+  "inference_ids": [
+    "01b2bdce-448f-41e7-8687-27404b9f0879"
+  ],
+  "meaning": "If a wholly good omniscient being permits an intense suffering, the rule supplies a drawn good; dependence makes its outcome a cost of prevention and outweighing makes it strictly greater, so a blocking cost exists. A derivation with a substantive middle term: control 5 shows the premise bundle is strictly stronger than the constraint (an equal-or-worse evil cost satisfies the constraint but no drawn good does), so it does not restate it. Omniscience and the intensity of the suffering are used only as in Rowe's antecedent. The bridges are stated for every drawn good; their instances at the goods drawn from permitted intense sufferings would suffice, and the justifying rule (FOR_SAKE_2) alone would also suffice (control 6).",
+  "definition_ids": [
+    "40cc0fd2-55a0-4a74-a58d-e49154009aa2",
+    "489e8d92-6e74-4ec0-899f-1090f1f02ea0",
+    "493ac7e4-15a2-4dae-a7dd-5010a28f9fd4",
+    "06d6f1ae-bf4d-5b57-b722-44b068427820",
+    "4121dd26-3ee8-53b4-a73f-5453e5308764",
+    "086f1ece-8e43-5363-97cd-2d165e7dc3ed",
+    "3e77cec9-1728-578b-958b-5876f572ce42",
+    "a9d3c6a7-d07d-4066-92c6-cd5f4ede76db",
+    "ee9d4fbf-139a-41a5-9bce-3b545506b95e",
+    "f8752977-e71b-41ac-b4b1-40a06e0400c1",
+    "f95a6853-108a-45f1-942d-1cc58a859d07"
+  ],
+  "disambiguation_ids": [
+    "08bb6695-0431-4984-bad8-5e0a257b8b4a",
+    "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3",
+    "563a7016-a69b-4847-8d76-cd7044bf4648",
+    "51142f83-40ad-50a3-83be-a6062eee1256",
+    "008747c9-744a-581c-adad-570e834abb4e",
+    "ea334d66-e711-4a96-a68f-080ced61cc33"
+  ],
+  "sense_bridges": [
+    {
+      "term": "DRAWS_GOOD",
+      "from": "d00b72b5-be3f-47c0-8408-bb1bd3f6cedf",
+      "to": "102646aa-ccfe-4c9e-9096-4f112101e544",
+      "statement_id": "8dd377b8-ff24-4c14-97f9-e202063b7886"
+    }
+  ]
+}

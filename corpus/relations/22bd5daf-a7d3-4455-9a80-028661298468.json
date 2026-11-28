@@ -1,0 +1,12 @@
+{
+  "id": "22bd5daf-a7d3-4455-9a80-028661298468",
+  "label": "Outweighing strengthens balancing for drawn goods",
+  "subject_kind": "statement",
+  "subject_id": "840b6eba-215f-4e2c-8ee5-cbc90e8f2cff",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "7d06bf9d-5ef0-47a2-bb2d-17419525c50a",
+  "verification_result_id": "3d492134-7f58-43c2-b604-61203e2e5308",
+  "strictness_result_id": "86b6bee7-b3bf-4f1c-b4ba-60fe18435ed6",
+  "note": "OUTWEIGHS_1 for every drawn good implies OUTWEIGHS_2 for every drawn good; the converse fails (permission-rule controls 9)."
+}

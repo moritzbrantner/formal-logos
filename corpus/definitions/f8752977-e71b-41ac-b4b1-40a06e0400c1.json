@@ -1,0 +1,9 @@
+{
+  "id": "f8752977-e71b-41ac-b4b1-40a06e0400c1",
+  "label": "PERMITS_1: the event occurs although the being could prevent it",
+  "term": "permits (occurs, preventable)",
+  "definition": "RowePermits s b e: e occurs and b could prevent it. Rowe's sense. Distinct from ad 1's allowing a collection of evils to be in one's works, and from willing to permit (ST I q.19 a.9 ad 3, owned by issue #1456).",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.RowePermits",
+  "note": "Analyst formulation for the permission-rule test (owner direction 2026-11-28, trolley lane), attribution deferred. See docs/notes/trolley-principles.md, section on the classical permission rule."
+}

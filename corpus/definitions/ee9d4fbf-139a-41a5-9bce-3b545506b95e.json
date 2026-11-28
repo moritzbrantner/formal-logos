@@ -1,0 +1,23 @@
+{
+  "id": "ee9d4fbf-139a-41a5-9bce-3b545506b95e",
+  "label": "OUTWEIGHS_1: Rowe's strictly greater, unreplaceable good",
+  "term": "outweighs (strictly greater)",
+  "definition": "Outweighs s o e: o is a good greater than the evil of e in Rowe's sense (GreaterGood), including justice and goods not later in time, and excluding replaceable conjunctions.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ethics.PermissionRule.Outweighs",
+  "note": "Analyst formulation for the permission-rule test (owner direction 2026-11-28, trolley lane), attribution deferred. See docs/notes/trolley-principles.md, section on the classical permission rule.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "o is a greater good than e is an evil, in Rowe's comparison.",
+    "examples": [
+      "A good whose loss would be worse than the suffering's occurrence."
+    ],
+    "exclusions": [
+      "A merely equal good (balance-neutral).",
+      "A good that could be had without e."
+    ],
+    "open_obligations": [
+      "The comparison is Rowe's supplied GreaterGood; no axiology is fixed."
+    ]
+  }
+}

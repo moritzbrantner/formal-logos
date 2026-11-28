@@ -1,0 +1,10 @@
+{
+  "id": "51ec0ce9-4ca6-4405-9539-60618cb1f85a",
+  "label": "Permission-rule controls test the per-subject ad 1 reading",
+  "subject_kind": "argument",
+  "subject_id": "25c64e86-6789-426b-b34d-960f4fccbb1c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "42f642f4-189d-51da-91f0-7e19f0c0f87b",
+  "note": "Control 7: the event-level analyst rule implies this reading under the translation by sufferers; the converse fails when one subject suffers two events."
+}
