@@ -1,0 +1,10 @@
+{
+  "id": "b6f7cc9a-c38d-4587-8f7c-c2cf8d543776",
+  "label": "Transfer controls test universal aim satisfaction",
+  "subject_kind": "result",
+  "subject_id": "85d8883f-90ef-4597-b44c-69c6801b3c82",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "c00292fd-600b-4bf1-9259-de782550ee36",
+  "note": "Omission control for the universal-aim transfer: the goal-relative frame with the accuracy aim has goal-relative force but fails universal aim satisfaction and the unrestricted transfer."
+}

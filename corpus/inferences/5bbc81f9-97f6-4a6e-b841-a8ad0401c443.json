@@ -1,0 +1,12 @@
+{
+  "id": "5bbc81f9-97f6-4a6e-b841-a8ad0401c443",
+  "label": "Goal-relative force fixes when an ordinary-role reason is preference independent (inference)",
+  "input_statement_ids": [
+    "0c1a5185-eb02-4905-be59-2bb4d8f95ff7"
+  ],
+  "output_statement_id": "f3694f47-6e1f-45cb-8b4b-ebd8989e2b84",
+  "rule": "Rewriting the force clause by the goal-relative biconditional",
+  "meaning": "Conditional analyst argument, attribution deferred: if force at a supplied preference holds exactly when the ordinary role holds and that preference satisfies the aim, then a consideration is a preference-independent reason exactly when it is an attributed ordinary-role reason and every supplied preference satisfies the aim. The conclusion is a biconditional relation between the ordinary-role and preference-independent senses, and the argument declares it as that bridge. It also shows how the goal-relative premise relates the two senses in the goal-relative exclusion argument.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

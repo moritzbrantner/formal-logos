@@ -5,7 +5,8 @@
   "paraphrase": "Candidate stronger authority meaning: an attributed consideration counts as a reason iff it meets the ordinary epistemic role and retains pro tanto force across every supplied preference alternative, keeping subject, evidence, target and circumstances fixed. No claim exhausts actual psychology.",
   "lean_declaration": "TruthCore.Logic.EpistemicReasonDefinitionFork.PreferenceIndependentDefinition",
   "definition_ids": [
-    "d13c0241-320a-5d56-8927-341e46063e05"
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a"
   ],
   "disambiguation_ids": [
     "339c6bf8-37f1-5d5e-9f26-3258957443cc"
