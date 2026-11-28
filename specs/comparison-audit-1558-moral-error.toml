@@ -42,7 +42,7 @@ disambiguations = ["80b5fc49-ed55-5c61-b14b-3621d2aa1520", "8e55e523-3436-5f78-a
 [[statement]]
 id = "The robust and minimal moral-error questions come apart"
 lean = "RobustExclusionMissesMinimalError"
-paraphrase = "There is an interpretation (one person and one moral sentence) in which quasi-realism's reading holds (every moral sentence minimally but not robustly truth-apt), no one errs about a moral matter over robust truth-aptness, and someone errs over minimal truth-aptness. So excluding robust moral error does not exclude minimal moral error: the two rows of the moral-error question are different questions. A control that mixing the senses fails; it asserts no actual error."
+paraphrase = "There is an interpretation (one person and one moral sentence) in which quasi-realism's reading holds (every moral sentence minimally but not robustly truth-apt), no one errs about a moral matter over robust truth-aptness, and someone errs over minimal truth-aptness. So excluding robust moral error does not exclude minimal moral error: the two rows of the moral-error question are different questions. A control that mixing the senses fails; it asserts no actual error. The minimal sense enters through QuasiRealistMinimalTruthAptReading and SomeMinimalMoralError, whose minimal binders carry the TRUTH_APT_3 parameter tag; DEF-MINIMAL-TRUTH-APTNESS is not linked here because this statement's type reaches neither its declaration nor a tagged binder of its own (the binders are bound inside the existential)."
 definitions = ["75f4c7ef-62fc-5752-9ee9-6f680c1651ac", "543c2ef3-ff28-55bd-8442-1906661502bc"]
 disambiguations = ["80b5fc49-ed55-5c61-b14b-3621d2aa1520", "8e55e523-3436-5f78-a43a-85d1233db2c5"]
 [statement.connection_plan]

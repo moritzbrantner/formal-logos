@@ -61,7 +61,10 @@ Each cell takes one of four values:
 
 V and C cells count only what follows from the theory's own bundle as recorded
 here; a result that needs a further commitment of the same author is cited, not
-counted (owner decision on #390, item 2: one stricter rule for every column).
+counted (owner decision on #390, item 2: one stricter rule for every column). A V cell
+may rest on an open analyst bridge premise only when the cell names it, as O'Connor's
+3R and 4R cells name the bridge aa8fb5ca (a robustly truth-apt sentence can be true or
+false).
 
 The questions:
 
