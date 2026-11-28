@@ -1,0 +1,12 @@
+{
+  "id": "ec799d59-4a26-40ae-a75a-a0c0169b2587",
+  "label": "No robust moral error, from quasi-realism (inference)",
+  "input_statement_ids": [
+    "2aeed907-013b-5c13-8bfb-c66d25734bc8"
+  ],
+  "output_statement_id": "fb612068-2eec-4e49-994f-588ea4254b5d",
+  "rule": "Unfold error over robust aptness; the reading's robust conjunct excludes it",
+  "meaning": "Q-MORAL-ERROR, robust reading (#1558; owner decision of 2026-10-26 on #390, item 1). Quasi-realism grants moral sentences minimal truth-aptness but denies them robust truth-aptness (SEP §1.1, STMT-QUASI-REALIST-MINIMAL-TRUTH-APT). An error over robust aptness needs an accepted, robustly truth-apt, untrue moral sentence, so no one errs robustly about a moral matter. Only the robust conjunct is used. The quasi-realist premise is the sense bridge for TRUE: it is the statement that relates minimal (TRUE_5) and robust (TRUE_4) truth for moral sentences. The Comparator config also checks the re-presentation probe (#2190): with the minimal predicate, the agents, acceptance and truth left free, the premise holds exactly when the conclusion holds for every acceptance and truth assignment, since both then say that no moral sentence is robustly truth-apt; the derivation's content is the definition of error, the same shape as EMOTIVISM-EXCLUDES-MORAL-ERROR, and the free assignments (everything accepted, nothing true) are not an intended model. And the minimal-error control: one quasi-realist interpretation (one person, one moral sentence, minimally but not robustly truth-apt, not true, accepted; the model of QUASI-REALISM-ADMITS-MORAL-ERROR) excludes robust error and has an error over the minimal predicate (SomeMinimalMoralError), so the robust and minimal rows answer different questions; this control is the sense-correct witness for the minimal row, whose legacy result records its error commitment with DEF-TRUTH-VALUE (TRUTH_APT_1). It shows what quasi-realism must say on the robust question, not that quasi-realism is false. Conditional consequence; off the root, with a connection plan.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

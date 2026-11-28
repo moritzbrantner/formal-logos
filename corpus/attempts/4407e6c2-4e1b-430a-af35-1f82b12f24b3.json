@@ -1,0 +1,33 @@
+{
+  "id": "4407e6c2-4e1b-430a-af35-1f82b12f24b3",
+  "label": "Comparison audit #390 dispositions, sense-split moral error and typed Hume cause (#1558)",
+  "statement_ids": [
+    "fb612068-2eec-4e49-994f-588ea4254b5d",
+    "0e3d0129-32f5-4443-9e43-41db97a88bdb",
+    "9df3b2fc-a088-4e12-b879-86ffdcde6dfb",
+    "b90c4dd1-88d9-4afe-8455-4152d7836c99",
+    "2aeed907-013b-5c13-8bfb-c66d25734bc8",
+    "29326f30-3a01-5d85-a631-2d7eee718e22",
+    "4557cd02-11b8-5847-bf15-3575678e6c71",
+    "153a1380-89f3-56a5-bd02-6e0971e2c155"
+  ],
+  "date": "2026-11-28",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Triage of every unresolved finding of comparison audit #390 against main 8b9d86100, persisted with owners and evidence in docs/notes/comparison-audit-390-dispositions.md, and the four settled owner choices of 2026-10-26 implemented. (1) Robust and minimal truth-aptness: sense-specific question constants (NoRobustMoralError, NoRobustGenuineMoralContradiction, SomeMinimalMoralError); quasi-realism excludes robust moral error and robust genuine contradiction (two derivations from its minimal-not-robust reading, which is the TRUE sense bridge); re-presentation probe: with the minimal predicate, acceptance and truth free, premise and conclusion are equivalent, both saying no moral sentence is robustly truth-apt; the free assignments are not an intended model and the shape is that of the emotivist result, so it is not marked as restating; a minimal-error control shows one quasi-realist model excludes robust error and has a minimal one. The Metaethics answer map has rows 3R/3M and 4R/4M; DISAMB-TRUTH-APT is linked from the emotivism arguments. (2) Evil premise: one bundle-only rule for every column; O'Connor's C becomes U with POE-EXTERNAL-PREMISE-VS-EMOTIVISM cited for his wider commitments. (3) S cells: S only where a claim states the answer; Railton disagreement, Catholic mind-independence, robust truth, validity and disagreement downgraded to U with re-upgrade conditions; Railton epistemology narrowed to claimed pages; quasi-realist validity upgraded to S (STMT-EXPRESSIVIST-MORAL-MEANING-INVARIANT) under the same rule. (4) Hume's cause typed over the shared causality frame (priority by onset, contiguity as an analyst component with attribution deferred, resemblance, felt determination; reuse lemmas to the VII.29 readings); a premise-free diagnostic tests the root-path premise b90c4dd1: a beginning fixes neither a CAUSE_OF_BEING_1 originating cause nor a Hume cause on any history; Hume's asymmetry maxim holds of the typed relations on linear time from priority alone. Rejected approach: re-pointing the legacy quasi-realist consistency result's error commitment to a minimal-sense statement fails bind-check (each statement needs its own Lean declaration) and a revised consistency result cannot list its quasi-realist commitment as the TRUE sense bridge, so the legacy allowlisted mixing stays and the control is the sense-correct witness. No frozen Challenge edited; no premise established.",
+  "blocker": "Catholic error and robust-truth cells wait on a sourced robust (or minimal) reading of q.94 a.4's practical truth; DISAMB-TRUTH-APT's identification of TRUTH_APT_1 with robust aptness conflicts with that downgrade and is routed to #1233. The moral-error statements' plan to STMT-GOD-EXISTS is blocked until a verified problem-of-evil argument to its negation states which truth sense its evil premise needs. Remaining #390 rows are owned by #1558, #1114, #1233, #1214 and #338 as listed in the note.",
+  "evidence": [
+    "59b36e65-60ad-4a75-a8a1-5d7e330b6ed5",
+    "8cd8ef5c-9889-450c-9f85-44a972fafb2b",
+    "d48d0678-f2d6-45ba-911e-3935f2f8f18f"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5.5",
+      "effort": "high",
+      "date": "2026-11-28"
+    }
+  ]
+}

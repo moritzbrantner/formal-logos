@@ -1,0 +1,11 @@
+{
+  "challenge_module": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Challenge",
+  "solution_module": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.quasiRealismExcludesRobustMoralError",
+    "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.errorProbe",
+    "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.minimalErrorControl"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}
