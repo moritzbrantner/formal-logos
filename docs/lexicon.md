@@ -43,7 +43,8 @@ It skips the following, which are not words of prose:
   underscore (`definition_ids`);
 - any token containing a digit or other numeric character (`#1590`, `w₀`);
 - `#`/`@`/`$`/`\` references;
-- single letters other than `a` and `I`.
+- single letters other than `a` and `I`, and a single letter's possessive
+  (`x's`), which belongs to a variable just as the bare letter does.
 
 An upper snake case token with an underscore (`PRIOR_1`, `SIMPLY_PRIOR_1`,
 `WELL_FOUNDEDNESS`) is a sense or term tag. It is traced to the disambiguation
