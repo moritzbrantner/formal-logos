@@ -1,7 +1,7 @@
 {
   "id": "de0ab8e1-b8b6-4893-9655-ec6f8d425842",
   "label": "Pulling and pushing each require touching",
-  "paraphrase": "Aristotle, Physics VII.2, 244a14-244b1, typed: whatever pulls something touches it, and whatever pushes something touches it, since moving something from oneself to another or from another to oneself is impossible without touching. The source's own premise, from which it infers that nothing is between.",
+  "paraphrase": "Aristotle, Physics VII.2, 244a14-244b1, typed: whatever pulls something touches it, and whatever pushes something touches it, since moving something from oneself to another or from another to oneself is impossible without touching. The source's own premise, from which it infers that nothing is between. Reading choice: the sentence's two directions (from oneself to another, from another to oneself) are taken to cover the 'from another to another' forms of both kinds as well, since Aristotle introduces the definitions to show the point holds of pushing and pulling as such (τοῦτο δῆλον καὶ ἐκ τῶν ὁρισμῶν, 244a7).",
   "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.PullingAndPushingRequireTouching",
   "definition_ids": [
     "5cef9ca7-1495-4a0e-8db8-eebcf62441ff",

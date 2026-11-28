@@ -30,13 +30,13 @@ definitions = ["5cef9ca7-1495-4a0e-8db8-eebcf62441ff"]
 [[statement]]
 id = "Pulling and pushing each leave nothing between mover and moved"
 lean = "PullingAndPushingLeaveNothingBetween"
-paraphrase = "Aristotle, Physics VII.2, 244a14-244b1, typed: whatever pulls something has nothing between it and what it pulls, and whatever pushes something has nothing between it and what it pushes, since moving from oneself to another or from another to oneself is impossible without touching."
+paraphrase = "Aristotle, Physics VII.2, 244a14-244b1, typed: whatever pulls something has nothing between it and what it pulls, and whatever pushes something has nothing between it and what it pushes, since moving from oneself to another or from another to oneself is impossible without touching. Reading choice: the sentence's two directions (from oneself to another, from another to oneself) are taken to cover the 'from another to another' forms of both kinds as well, since Aristotle introduces the definitions to show the point holds of pushing and pulling as such (τοῦτο δῆλον καὶ ἐκ τῶν ὁρισμῶν, 244a7)."
 definitions = ["5cef9ca7-1495-4a0e-8db8-eebcf62441ff", "53fefcc8-8e91-4ba3-baa2-aa211a85839a"]
 
 [[statement]]
 id = "Pulling and pushing each require touching"
 lean = "PullingAndPushingRequireTouching"
-paraphrase = "Aristotle, Physics VII.2, 244a14-244b1, typed: whatever pulls something touches it, and whatever pushes something touches it, since moving something from oneself to another or from another to oneself is impossible without touching. The source's own premise, from which it infers that nothing is between."
+paraphrase = "Aristotle, Physics VII.2, 244a14-244b1, typed: whatever pulls something touches it, and whatever pushes something touches it, since moving something from oneself to another or from another to oneself is impossible without touching. The source's own premise, from which it infers that nothing is between. Reading choice: the sentence's two directions (from oneself to another, from another to oneself) are taken to cover the 'from another to another' forms of both kinds as well, since Aristotle introduces the definitions to show the point holds of pushing and pulling as such (τοῦτο δῆλον καὶ ἐκ τῶν ὁρισμῶν, 244a7)."
 definitions = ["5cef9ca7-1495-4a0e-8db8-eebcf62441ff", "f505cd6a-9513-51c4-a473-6b57637f3e8d"]
 
 [[statement]]
