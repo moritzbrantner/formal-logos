@@ -361,7 +361,7 @@ pub fn tool_input_with(
     let sense_constants: BTreeSet<String> = corpus
         .records("disambiguations")
         .into_iter()
-        .flat_map(|record| crate::senses::active_senses(record))
+        .flat_map(crate::senses::active_senses)
         .filter_map(|sense| sense.get("lean_declaration"))
         .filter(|declaration| pyfmt::truthy(Some(declaration)))
         .map(text)

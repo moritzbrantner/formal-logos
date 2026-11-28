@@ -38,7 +38,7 @@ paraphrase = "OPEN analyst premise, attribution deferred: every supplied prefere
 [[statement]]
 id = "No ordinary-role epistemic reason keeps force across every supplied preference"
 lean = "NoPreferenceIndependentReason"
-definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "603ba4fa-53ac-5de1-b0de-393209fa8faf"]
+definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "58ca78b4-33a8-5c4f-a3ee-e206d193f52a", "603ba4fa-53ac-5de1-b0de-393209fa8faf"]
 paraphrase = "In the frame, there is no subject, consideration and attitude such that the consideration is an attributed ordinary-role reason with pro tanto force at every supplied preference alternative. Negation of the preference-independent existential; it does not deny ordinary-role reasons or actual-preference force."
 
 [[statement]]
@@ -53,12 +53,11 @@ theorem = "goalRelativeExcludesAuthority"
 premises = ["Goal-relative epistemic force for a supplied accuracy aim", "Some supplied preference alternative lacks the accuracy aim"]
 conclusion = "No ordinary-role epistemic reason keeps force across every supplied preference"
 rule = "Universal instantiation at the indifferent preference"
-# The ordinary-role premise and the preference-independent conclusion are
-# related by goal-relative force, which fixes the force clause that separates
-# the two senses; `goalRelativeIndependence` (specs/epistemic-authority-transfer.toml)
-# derives the explicit criterion from this premise alone (#1376).
+# Bridge rationale: see the meaning above (#1376).
 sense_bridges = [{term = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING", from = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_2", to = "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_3", statement_id = "Goal-relative epistemic force for a supplied accuracy aim"}]
-meaning = "Conditional analyst argument, attribution deferred: if force at a preference requires the accuracy aim and some supplied preference lacks it, no reason has force at every supplied preference. Composed with the answerability argument in a separate checked theorem, the actual-force concession, answerability, the goal-relative account and an indifference alternative cannot all hold in one frame. Each premise fails in a finite control while the other holds."
+meaning = "Conditional analyst argument, attribution deferred: if force at a preference requires the accuracy aim and some supplied preference lacks it, no reason has force at every supplied preference. Composed with the answerability argument in a separate checked theorem, the actual-force concession, answerability, the goal-relative account and an indifference alternative cannot all hold in one frame. Each premise fails in a finite control while the other holds. The ordinary-role premise and the preference-independent conclusion are related by the goal-relative premise, declared as the sense bridge: it fixes force, the only clause separating the preference-independent sense from the ordinary-role sense, in terms of the ordinary role, and goalRelativeIndependence (result 8a96c7f9-aca0-4619-8710-7f9e0e9e8650, argument 3c221415-4b5f-4a14-94b6-428f1c6dedf7) derives the explicit criterion relating the two senses from that premise alone (docs/corpus-model.md, \"What a premise bridge must say\")."
+# The result keeps its original description; the meaning adds the bridge rationale (#1376).
+description = "Conditional analyst argument, attribution deferred: if force at a preference requires the accuracy aim and some supplied preference lacks it, no reason has force at every supplied preference. Composed with the answerability argument in a separate checked theorem, the actual-force concession, answerability, the goal-relative account and an indifference alternative cannot all hold in one frame. Each premise fails in a finite control while the other holds."
 
 [[argument]]
 id = "Epistemic authority finite controls"
@@ -67,7 +66,11 @@ premises = []
 conclusion = "Epistemic authority finite omission controls"
 rule = "Finite counterinterpretations"
 # Controls (1) and (2) witness ordinary-role reasons without a
-# preference-independent one: the passage between the two senses fails there.
+# preference-independent one: the passage between senses _2 and _3 of
+# 339c6bf8 fails there. The flag also covers the certificate's use of thin F6
+# (sense _4 of 339c6bf8 and _5 of the pro tanto support disambiguation
+# a6f612f9) next to the ordinary role (_4 of a6f612f9): the frames are finite
+# interpretations, not a passage between those senses (#1376).
 sense_mixing_control = true
 meaning = "Explicit Unit-subject finite frames reusing the existing count/reassurance profiles. They witness that thin F6, presentation and the ordinary-role definition are jointly satisfiable with the goal-relative account, an indifference alternative and the absence of any preference-independent reason, that each premise of the answerability argument can fail while the other holds, and (controls 5 and 6) that each premise of the goal-relative exclusion can fail while the other holds, control 6 with the all-preferences aim also witnessing nonvacuity of the constitutive-aim argument. Analyst interpretations, not actual normative facts or possibility claims."
 
@@ -80,7 +83,7 @@ paraphrase = "OPEN analyst premise, attribution deferred: some subject, consider
 [[statement]]
 id = "Concession, answerability, goal-relative force and indifference are jointly unsatisfiable"
 lean = "AuthorityRivalBundleInconsistent"
-definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "881687eb-aed5-47f8-a2fd-a1a7a8a11525", "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88"]
+definitions = ["d13c0241-320a-5d56-8927-341e46063e05", "881687eb-aed5-47f8-a2fd-a1a7a8a11525", "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88", "58ca78b4-33a8-5c4f-a3ee-e206d193f52a"]
 paraphrase = "For every frame and supplied accuracy-aim predicate, the actual-force concession, belief answerability, goal-relative force for that aim and an indifference alternative for that aim do not all hold. Says which bundle is inconsistent, not which member to reject."
 
 [[argument]]

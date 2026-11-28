@@ -1244,6 +1244,7 @@ pub fn show(loaded: &Loaded, word: &str, limit: usize) -> Value {
                             json!({
                                 "label": sense.get("label"),
                                 "definition_id": sense.get("definition_id"),
+                                "retired": crate::senses::is_retired(sense),
                             })
                         })
                         .collect();

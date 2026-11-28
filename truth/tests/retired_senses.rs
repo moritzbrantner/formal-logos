@@ -60,7 +60,9 @@ fn fixture(name: &str) -> Fixture {
     disambiguation["senses"].as_array_mut().unwrap().push(json!({
         "id": SENSE_3, "label": "T_3", "definition_id": DEF_Z,
         "lean_declaration": "TruthCore.Fix.fixD",
-        "retired": "Retired in the fixture: a shared dictionary, not a meaning of t."}));
+        "retired": {"category": "not_a_meaning",
+                    "reason": "Retired in the fixture: a shared dictionary, not a meaning of t.",
+                    "reference": "#1376"}}));
     write(&root, DISAMBIGUATION, &disambiguation);
     for (path, definition) in [
         ("corpus/statements/00-STMT-A.json", DEF_X),
@@ -129,8 +131,27 @@ fn the_same_entry_active_makes_the_argument_mix_senses() {
 #[test]
 fn a_retirement_states_its_reason() {
     let fixture = fixture("reason");
-    edit_sense(&fixture.0, |sense| sense["retired"] = json!(" "));
-    fails_with(&fixture.0, "sense T_3 retired must be a non-empty reason");
+    edit_sense(&fixture.0, |sense| sense["retired"]["reason"] = json!(" "));
+    fails_with(&fixture.0, "sense T_3: retired.reason must be a non-empty string");
+}
+
+#[test]
+fn a_retirement_cites_an_issue_or_decision() {
+    let fixture = fixture("reference");
+    edit_sense(&fixture.0, |sense| sense["retired"]["reference"] = json!("see the note"));
+    fails_with(&fixture.0, "retired.reference must cite an issue (#NNNN) or a decision entry");
+}
+
+#[test]
+fn a_retirement_has_a_known_category() {
+    let fixture = fixture("category");
+    edit_sense(&fixture.0, |sense| sense["retired"]["category"] = json!("obsolete"));
+    fails_with(&fixture.0, "retired.category must be one of not_a_meaning, duplicate_of");
+    edit_sense(&fixture.0, |sense| sense["retired"]["category"] = json!("duplicate_of"));
+    fails_with(&fixture.0, "retired.duplicate_of must name an active sense of the same record");
+    edit_sense(&fixture.0, |sense| sense["retired"]["duplicate_of"] = json!(SENSE_1));
+    let output = check(&fixture.0);
+    assert!(output.status.success(), "{}", String::from_utf8_lossy(&output.stderr));
 }
 
 #[test]
@@ -174,4 +195,64 @@ fn a_retired_label_stays_reserved() {
     disambiguation["senses"][1]["label"] = json!("T_3");
     write(&fixture.0, DISAMBIGUATION, &disambiguation);
     fails_with(&fixture.0, "sense labels must be distinct");
+}
+
+#[test]
+fn a_uuid_is_retired_in_every_record_or_none() {
+    let fixture = fixture("inconsistent");
+    let mut other = read(&fixture.0, DISAMBIGUATION);
+    other["id"] = json!("5d0c7f3e-2a41-4b8e-9c1d-0e6f4a2b7c91");
+    other["label"] = json!("T, second record");
+    other.as_object_mut().unwrap().remove("legacy_id");
+    other["senses"] = json!([other["senses"][0].clone(), {
+        "id": SENSE_3, "label": "T_3", "definition_id": DEF_Z,
+        "lean_declaration": "TruthCore.Fix.fixD"}]);
+    other["sense_definition_ids"] = json!([DEF_X, DEF_Z]);
+    write(&fixture.0, "corpus/disambiguations/01-DISAMB-T-AGAIN.json", &other);
+    fails_with(&fixture.0, &format!("sense {SENSE_3} is already T_3"));
+    fails_with(&fixture.0, ", retired) of T");
+}
+
+#[test]
+fn a_retired_definition_does_not_return_under_a_new_uuid() {
+    let fixture = fixture("revival");
+    let mut disambiguation = read(&fixture.0, DISAMBIGUATION);
+    disambiguation["senses"].as_array_mut().unwrap().push(json!({
+        "id": "44444444-4444-4444-8444-444444444444", "label": "T_4",
+        "definition_id": DEF_Z, "lean_declaration": "TruthCore.Fix.fixE"}));
+    disambiguation["sense_definition_ids"]
+        .as_array_mut()
+        .unwrap()
+        .push(json!(DEF_Z));
+    write(&fixture.0, DISAMBIGUATION, &disambiguation);
+    fails_with(&fixture.0, &format!("{DEF_Z} already has sense {SENSE_3} under T"));
+}
+
+#[test]
+fn term_senses_cannot_name_a_retired_sense() {
+    let fixture = fixture("term-senses");
+    let path = "corpus/arguments/03-ARG-AD.json";
+    let mut argument = read(&fixture.0, path);
+    argument["term_senses"] = json!({"T": SENSE_3});
+    write(&fixture.0, path, &argument);
+    fails_with(&fixture.0, &format!("term_senses T names '{SENSE_3}', which is not a sense of T"));
+}
+
+#[test]
+fn the_report_shows_what_each_retirement_keeps_from_mixing() {
+    let fixture = fixture("report");
+    let output = Command::new(BINARY)
+        .arg("--root")
+        .arg(&fixture.0)
+        .args(["--json", "senses", "report"])
+        .output()
+        .unwrap();
+    assert!(output.status.success(), "{}", String::from_utf8_lossy(&output.stderr));
+    let report: Value = serde_json::from_slice(&output.stdout).unwrap();
+    let retired = &report["retired"][0];
+    assert_eq!(retired["id"], SENSE_3);
+    assert_eq!(retired["category"], "not_a_meaning");
+    assert_eq!(retired["reference"], "#1376");
+    // ARG-AD (A, linked to T_1, gives D, linked to T_3) would mix.
+    assert_eq!(retired["would_mix"], json!(["43fd1d4c-2bf8-50b8-bfe2-91dfc00495f2"]));
 }

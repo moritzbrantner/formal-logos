@@ -16,7 +16,11 @@
       "label": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_1",
       "definition_id": "d13c0241-320a-5d56-8927-341e46063e05",
       "lean_declaration": "TruthCore.Logic.EpistemicReasonDefinitionFork.Frame",
-      "retired": "Retired 2026-11-28 (#1376): misclassified. Frame is the shared comparison dictionary (carriers and independently interpreted relations) in which the three existentials are stated, not a meaning of 'there are epistemic reasons'; every statement of the fork takes a Frame. Its uuid and label stay reserved and are never reused; DEF-EPISTEMIC-REASON-DEFINITION-PROFILE remains the vocabulary definition statements link."
+      "retired": {
+        "category": "not_a_meaning",
+        "reason": "Retired 2026-11-28: Frame is the shared comparison dictionary (carriers and independently interpreted relations) in which the thin, ordinary-role and preference-independent existentials are stated, not a meaning of 'there are epistemic reasons'; every statement of the fork takes a Frame. Its uuid and label stay reserved; DEF-EPISTEMIC-REASON-DEFINITION-PROFILE remains the vocabulary definition statements link.",
+        "reference": "docs/decisions/2026-11-28-01-retired-senses.md"
+      }
     },
     {
       "id": "eac235f4-b126-4e9d-92ea-90718277ce71",

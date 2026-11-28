@@ -184,8 +184,9 @@ argument declared sense 1 through `term_senses`.
 
 **Classification.** Sense `_1` (`4a484c8b`, `Frame`) is retired, not deleted
 or renumbered: the entry keeps its uuid, label, definition and declaration and
-states its reason in the new `retired` field (docs/corpus-model.md, "Retired
-senses"). `Frame` is the dictionary in which the thin, ordinary-role and
+states its category, reason and reference in the new `retired` field
+(docs/corpus-model.md, "Retired senses";
+[decision](../decisions/2026-11-28-01-retired-senses.md)). `Frame` is the dictionary in which the thin, ordinary-role and
 preference-independent existentials are all stated, so it is not a meaning of
 "there are epistemic reasons". Statements keep linking the profile definition
 as their vocabulary; that link is no longer a use of the term. The three
@@ -238,6 +239,20 @@ recorded here for review. The finite controls argument is marked a
 sense-mixing control: its first two frames have ordinary-role reasons without a
 preference-independent one.
 
+**Link audit after retirement.** Once the profile link stopped counting, a
+statement that linked only `Frame` named no sense its body uses. Each body was
+read and the active senses it reaches are now linked, following the
+convention in docs/corpus-model.md ("Which senses a statement links"):
+- ordinary role on `eaee221f` (ordinary-role definition), `b5f35b0d`
+  (preference-independent definition, whose body adds force but does not use
+  `IndependentInstance`), `da3a45ec` (named coverage), `3ba47476` (bundle
+  inconsistency) and `8c6a14f8` (no preference-independent reason, which, like
+  the target, unfolds to the ordinary role);
+- thin F6 on the credentialing bundle `2d39f0cf` and its controls `8f394797`.
+
+None of these links creates an unbridged mixing. `f56b2ee7` stays unlinked
+(below).
+
 **Still open.** The target remains underdetermined: answerability (or the
 restricted transfer) and universal aim satisfaction are open inputs, and the
 constitutive route still gives no reason to an indifferent subject. The
@@ -253,7 +268,9 @@ whose type relates them (consideration presentation and the ordinary
 definition relate them only jointly). The same link would also mix senses `_4`
 and `_5` of `PRO_TANTO_SUPPORT_THRESHOLD_FULL_BELIEF` (`a6f612f9`), which
 registers `EpistemicRole` and `ThereAreEpistemicReasons` as two of its senses.
-Next step: a checked thin-to-ordinary transfer
+A further cheap test: `AuthorityRivalBundleInconsistent` should stay
+inconsistent with `ActualForceTransfer` in place of answerability (a weaker
+member). Next step: a checked thin-to-ordinary transfer
 (`ConsiderationPresentation f → OrdinaryDefinition f → ∀ a p, f.Reason a p →
 ∃ r, OrdinaryInstance f a r (f.believe p)`) and decomposed registrations of
 those routes, plus a review of whether that disambiguation's senses are

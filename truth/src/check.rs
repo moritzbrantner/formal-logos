@@ -4273,12 +4273,14 @@ fn validate_disambiguation_senses(path: &str, fields: &Obj, lean: &LeanText) -> 
         // reserved; it states why it is no longer a sense of the term and
         // carries no parameter tags, since it names no sense a binder could
         // express.
-        if let Some(reason) = sense.get("retired") {
-            if !reason.as_str().is_some_and(|reason| !reason.trim().is_empty()) {
-                return Err(format!(
-                    "{path}: sense {} retired must be a non-empty reason",
-                    py_str(label)
-                ));
+        if let Some(retired) = sense.get("retired") {
+            let active: Vec<&str> = senses
+                .iter()
+                .filter(|other| !crate::senses::is_retired(other))
+                .filter_map(|other| other.get("id").and_then(Value::as_str))
+                .collect();
+            if let Some(problem) = crate::senses::retirement_problem(retired, &active) {
+                return Err(format!("{path}: sense {}: {problem}", py_str(label)));
             }
             if sense.get("lean_parameters").is_some() {
                 return Err(format!(

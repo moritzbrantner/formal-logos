@@ -115,7 +115,7 @@ theorem transferControls : TransferControls := by
       independentTransfer, independentSome⟩,
     ⟨?_, ?_⟩,
     ⟨goalForceAccuracy, ⟨(), .count, .even, ordinaryCount⟩, ?_, ?_, goalNoAuthority⟩,
-    ⟨fun _ => trivial, ?_, ?_⟩,
+    ⟨fun _ => trivial, ?_, ?_, ?_⟩,
     ⟨?_, ?_, ?_⟩,
     ⟨independentGoalAll, fun _ => trivial,
       constitutiveAimTransfer independent allAim independentGoalAll (fun _ => trivial),
@@ -149,6 +149,9 @@ theorem transferControls : TransferControls := by
       (by intro h; cases h)
   · intro h
     exact goalNoAuthority ⟨(), .count, .even, h () .count .even ordinaryCount⟩
+  · intro h
+    exact goalNoAuthority
+      ⟨(), .count, .even, (h () .count .even).mpr ⟨ordinaryCount, fun _ => trivial⟩⟩
   -- (7) `remaining`: vacuous transfer, no ordinary reason, no target
   · intro _ _ _ hOrd
     exact hOrd.2.2.2.elim

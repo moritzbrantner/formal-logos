@@ -258,7 +258,7 @@ function TermPanel({ tree }: { tree: ArgumentTree }) {
     <h3 className="mt-5 font-medium">Disambiguations ({disambiguations.length})</h3>
     {disambiguations.length ? <ul className="mt-2 grid gap-3">{disambiguations.map((entry) => <li key={entry.id} className={styles.term}>
       <span className="font-medium">{entry.label ?? entry.term_label ?? entry.id}</span>
-      <p className="mt-1">{entry.senses.map((sense, index) => <span key={sense.id ?? index} className={styles.sense}>{sense.label ?? sense.definition_id ?? "sense"}</span>)}</p>
+      <p className="mt-1">{entry.senses.map((sense, index) => <span key={sense.id ?? index} className={styles.sense}>{sense.label ?? sense.definition_id ?? "sense"}{sense.retired ? " (retired)" : ""}</span>)}</p>
       <p className="mt-1 text-xs text-[var(--muted)]">used by {entry.used_by.length} in view</p>
     </li>)}</ul> : <p className="mt-2 text-sm">No statement in view links a disambiguation.</p>}
   </aside>;

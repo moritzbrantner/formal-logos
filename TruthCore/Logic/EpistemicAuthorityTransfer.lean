@@ -75,7 +75,8 @@ answerability is strictly stronger than the transfer it yields; (5)
 `goalRelative` with the accuracy aim has goal-relative force and an ordinary
 reason but fails the unrestricted transfer, the constitutive aim and the
 target; (6) `goalRelative` with the all-preferences aim has the constitutive
-aim but not goal-relative force or the unrestricted transfer; (7) `remaining`
+aim but not goal-relative force, the unrestricted transfer or the
+goal-relative independence criterion; (7) `remaining`
 has the unrestricted transfer (vacuously) but no ordinary reason and no target;
 (8) `independent` with the all-preferences aim has goal-relative force, the
 constitutive aim, the unrestricted transfer, an ordinary reason and the target. -/
@@ -91,7 +92,8 @@ def TransferControls : Prop :=
     ¬ ConstitutiveAim goalRelative accuracyAim ∧ ¬ OrdinaryTransfer goalRelative ∧
     ¬ SomePreferenceIndependentReason goalRelative) ∧
   (ConstitutiveAim goalRelative allAim ∧ ¬ GoalRelativeForce goalRelative allAim ∧
-    ¬ OrdinaryTransfer goalRelative) ∧
+    ¬ OrdinaryTransfer goalRelative ∧
+    ¬ GoalRelativeIndependenceCriterion goalRelative allAim) ∧
   (OrdinaryTransfer remaining ∧ ¬ SomeOrdinaryReason remaining ∧
     ¬ SomePreferenceIndependentReason remaining) ∧
   (GoalRelativeForce independent allAim ∧ ConstitutiveAim independent allAim ∧

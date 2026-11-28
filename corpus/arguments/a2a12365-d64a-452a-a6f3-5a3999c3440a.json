@@ -9,7 +9,7 @@
   "inference_ids": [
     "28f508de-6f81-493f-b318-ce18b0264199"
   ],
-  "meaning": "Conditional analyst argument, attribution deferred: if force at a preference requires the accuracy aim and some supplied preference lacks it, no reason has force at every supplied preference. Composed with the answerability argument in a separate checked theorem, the actual-force concession, answerability, the goal-relative account and an indifference alternative cannot all hold in one frame. Each premise fails in a finite control while the other holds.",
+  "meaning": "Conditional analyst argument, attribution deferred: if force at a preference requires the accuracy aim and some supplied preference lacks it, no reason has force at every supplied preference. Composed with the answerability argument in a separate checked theorem, the actual-force concession, answerability, the goal-relative account and an indifference alternative cannot all hold in one frame. Each premise fails in a finite control while the other holds. The ordinary-role premise and the preference-independent conclusion are related by the goal-relative premise, declared as the sense bridge: it fixes force, the only clause separating the preference-independent sense from the ordinary-role sense, in terms of the ordinary role, and goalRelativeIndependence (result 8a96c7f9-aca0-4619-8710-7f9e0e9e8650, argument 3c221415-4b5f-4a14-94b6-428f1c6dedf7) derives the explicit criterion relating the two senses from that premise alone (docs/corpus-model.md, \"What a premise bridge must say\").",
   "definition_ids": [
     "d13c0241-320a-5d56-8927-341e46063e05",
     "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
