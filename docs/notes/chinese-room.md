@@ -147,8 +147,8 @@ and by the syllogism clause the result is not marked. Batch
 
 - OPEN premise `32e59091` (`GradeBelowTop`): some bearer that is not
   altogether immaterial is at least as immaterial as a distinct bearer. It is
-  the weakest order law that excludes the witness (controls `29f4b4a6`,
-  conjunct 2). Claim `5bfe3093` supports it, with the gap that the text ranks
+  the weakest order law that excludes every order of the witness's shape
+  (degenerate below the top; controls `29f4b4a6`, conjuncts 1 and 2). Claim `5bfe3093` supports it, with the gap that the text ranks
   kinds and powers, not bearers.
 - Result `69bcc7b9`: over every order with a grade below the top, some
   intellect assignment satisfies `180f5ad2` and `5854ef2b` while `0bdb0436`

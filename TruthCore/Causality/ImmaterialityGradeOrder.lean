@@ -25,7 +25,8 @@ separates that witness from the order's recorded meaning:
   least as immaterial as a bearer distinct from it. q.14 a.1 co. orders sense
   above plants and intellect above sense by separation from matter, all below
   God's highest immateriality; the passage from kinds and powers to bearers is
-  the analyst's. It is the weakest order law that excludes the conjunct-9 witness.
+  the analyst's. It is the weakest order law that excludes every order of the
+  conjunct-9 witness's shape (`DegenerateBelowTop`).
 * `GradeClosureExceedsSourceReading`: over the given order, some assignment of
   the intellect power satisfies the source reading and `5854ef2b` while grade
   closure fails, so the source reading does not entail grade closure there.
