@@ -1,0 +1,33 @@
+{
+  "id": "7ff82488-6c95-4f60-a674-1328215a4abf",
+  "label": "Unity of GOD_4 from convergence on the actual universal source, at-esse ascent",
+  "premise_statement_ids": [
+    "0881e859-c4c3-53ff-9bec-b61294e12d51",
+    "4c79298d-ee09-5e99-9ced-1be92c19b4cc",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "conclusion_statement_id": "33b18ae7-4578-54bc-a2b5-edce99b21fc2",
+  "inference_ids": [
+    "e993ec82-be9f-422a-ba45-5ab778fd1c86"
+  ],
+  "meaning": "Sibling of 'Unity of GOD_4 from convergence on the actual universal source' [d8529011] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: If a God were distinct from the universal source, it would receive esse and be outranked, contradicting its own maximality. Every God equals the same source.",
+  "definition_ids": [
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "d8e2ed12-8089-5202-ae51-e807cf611c76",
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "d980bbd2-1a96-564c-bc0d-4065d7786715"
+  ],
+  "disambiguation_ids": [
+    "d16b94fa-886f-54f3-85a3-7fc0c43d2b58",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "4f1d0cf6-88ba-59e3-814d-01450c2bf282",
+    "1795a62e-f78b-5f5b-94e7-9e7490824811"
+  ],
+  "strong_version_needed": {
+    "cffad050-e86d-48b8-b04b-be47fcc1352d": "The at-esse ascent premise is applied to the maximum m that causes all being, compared with a GOD_4 candidate g (AttributesFromEsse.namedSource). The weak version IdentityCauseAscent (8176a284) is stated over a q.3 a.4 Profile and lets only causes whose esse is their essence ascend. This theorem has no such Profile, and no premise supplies the cause's esse–essence identity."
+  }
+}

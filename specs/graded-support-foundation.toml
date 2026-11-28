@@ -142,6 +142,7 @@ meaning = "The global no-infinite-ascent premise implies its restriction to conc
 [[argument]]
 id = "Actual ground more in esse, from the cause-is-more principle and ground-cause bridge"
 theorem = "groundMoreInEsseOfCause"
+strong_version_needed = { "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d" = "Rerouted (#1517): the esse instance CauseOfBeingIsMoreInBeing (cffad050) suffices. The sibling argument 'Actual ground more in esse, from the cause-is-more principle…, at-esse ascent' (result 9a08639a) proves the same conclusion from it with the other premises unchanged. This argument keeps the unrestricted premise only because its Challenge is frozen." }
 premises = ["STMT-CAUSE-OF-QUALITY-IN-ANOTHER-IS-MORE-SUCH", "An actual concrete ground of an actual concretum is a distinct CAUSE_2 of its esse"]
 conclusion = "STMT-ACTUAL-GROUND-IS-MORE-IN-ESSE"
 axioms = []
@@ -151,7 +152,7 @@ meaning = "A first derivation of the ascent premise STMT-ACTUAL-GROUND-IS-MORE-I
 [[argument]]
 id = "Ascent at every world, from the cause-is-more principle and the every-world bridge"
 theorem = "everywhereAscentOfCause"
-strong_version_needed = { "402cf70f-66ff-415e-a9e2-2e1f288956d8" = "The conclusion SupportAscendsInEsseEverywhere quantifies over every admitted world v, and the bridge is applied at that arbitrary v (hBridge v a b …). The weak version ActualGroundIsDistinctEsseCause (98efaa9e) covers grounds at the selected world w only." }
+strong_version_needed = { "402cf70f-66ff-415e-a9e2-2e1f288956d8" = "The conclusion SupportAscendsInEsseEverywhere quantifies over every admitted world v, and the bridge is applied at that arbitrary v (hBridge v a b …). The weak version ActualGroundIsDistinctEsseCause (98efaa9e) covers grounds at the selected world w only.", "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d" = "Rerouted (#1517): the esse instance CauseOfBeingIsMoreInBeing (cffad050) suffices. The sibling argument 'Ascent at every world, from the cause-is-more principle…, at-esse ascent' (result 8547075c) proves the same conclusion from it with the other premises unchanged. This argument keeps the unrestricted premise only because its Challenge is frozen." }
 premises = ["STMT-CAUSE-OF-QUALITY-IN-ANOTHER-IS-MORE-SUCH", "A concrete ground at any admitted world is a distinct CAUSE_2 of its esse"]
 conclusion = "Concrete support at every admitted world ascends in esse"
 axioms = []

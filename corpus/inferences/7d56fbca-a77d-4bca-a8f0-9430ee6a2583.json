@@ -1,0 +1,18 @@
+{
+  "id": "7d56fbca-a77d-4bca-a8f0-9430ee6a2583",
+  "label": "Supreme goodness of GOD_4 at the actual universal source, at-esse ascent (inference)",
+  "input_statement_ids": [
+    "0881e859-c4c3-53ff-9bec-b61294e12d51",
+    "4c79298d-ee09-5e99-9ced-1be92c19b4cc",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "00e962ae-f109-55f7-a7fd-f107ce0dea6b",
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6"
+  ],
+  "output_statement_id": "e0dae79f-c042-5a08-a148-725d0468df91",
+  "rule": "Transfer perfections in just the universal-source distinct-effect case",
+  "meaning": "Sibling of 'Supreme goodness of GOD_4 at the actual universal source' [4c30239f] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Convergence identifies the bearer. Its esse actuality gives goodness; universality over actual recipients and actuality-to-being supply the distinct causal edges required by the restricted transfer rule.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

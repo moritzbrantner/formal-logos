@@ -1,0 +1,12 @@
+{
+  "id": "2c5decd6-1ffd-48ea-ad1f-3eb43f8f9489",
+  "label": "Every maximum in being excludes a distinct cause…, from Whatever…, at-esse ascent (inference)",
+  "input_statement_ids": [
+    "cffad050-e86d-48b8-b04b-be47fcc1352d"
+  ],
+  "output_statement_id": "18561596-1269-53ff-8505-c56e4348e335",
+  "rule": "maximality-contradiction",
+  "meaning": "Sibling of 'Every maximum in being excludes a distinct cause…, from Whatever causes a quality in another thing…' [8bbe817d] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Every maximum in being excludes a distinct cause of its being in the existing CausesIn relation: causal comparison would make that cause more in being, contrary to maximality. This does not exclude self-causation or arbitrary sustaining/withdrawal/modal power. The finite omission model verifies that maximality alone does not give this exclusion.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

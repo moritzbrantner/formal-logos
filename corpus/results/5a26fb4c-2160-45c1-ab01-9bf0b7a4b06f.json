@@ -1,0 +1,11 @@
+{
+  "id": "5a26fb4c-2160-45c1-ab01-9bf0b7a4b06f",
+  "label": "Perfection of GOD_4 at the actual universal source, at-esse ascent",
+  "argument_id": "e300c763-d27d-4778-9ca4-558c9d092c56",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AttributesFromEsse.perfectFromSource",
+  "comparator_config": "results/5a26fb4c-2160-45c1-ab01-9bf0b7a4b06f/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Perfection of GOD_4 at the actual universal source' [1c648123] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Actuality in a respect entails actuality at esse by the explicit premise. Convergence fixes the same God as the universal source, and effect-perfection preexistence supplies its represented actuality."
+}

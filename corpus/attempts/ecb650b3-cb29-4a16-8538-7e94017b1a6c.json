@@ -1,0 +1,38 @@
+{
+  "id": "ecb650b3-cb29-4a16-8538-7e94017b1a6c",
+  "label": "Re-route of the esse family of more such onto more in being at esse",
+  "statement_ids": [
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d"
+  ],
+  "date": "2026-11-29",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Owner-approved re-route (#1517, #1519) of the 62 consumers of 'more such' d5a94eb1 that use it only at esse (docs/notes/strength-consumer-audit.md, re-route section). Every declaration carrying the hypothesis was copied with the esse instance cffad050 in place; a Lean check confirms that all 66 public copies match their originals except for that hypothesis. 15 new sibling arguments are registered and verified; originals and frozen Challenges are unchanged and now record a re-route reason in strong_version_needed. 46 siblings are not registered because their originals carry allowlisted sense mixing (MAXIMAL, GOD, CAUSE, PER_SE and others) that a new argument may not inherit; one because its conclusion is off the root routes. No sibling restates its conclusion (#2190): the free parameters are substantive primitives. Frontier: routes 28 to 29, routes with d5a94eb1 as an open leaf 25 to 26, with cffad050 0 to 0. The routes expand cffad050 through its strength registration from d5a94eb1, the smaller leaf set, so no route loses an open leaf and no premise status changes. Direct warrant of cffad050: it covers only distinct causes of being, is derived from 4ccb319f, the reception bundle and the exceeding step without 'nothing gives what it does not have' or transfer, and avoids the arbitrary-perfection objections to d5a94eb1. Its strongest rival is an equal-grade cause of being (parents and their child), which applies only if parents cause the child's being and not only its coming to be. Plausible on provisional judgment and better placed than d5a94eb1, but with no stating claim it carries no independent weight on routes. Revision: an equal-grade cause of being, a defeater of the reception bundle, a stating claim for the esse instance, or establishment of its derivation's premises.",
+  "evidence": [
+    "354e320e-8796-4045-90bb-cbefdf13faf0",
+    "43dca5c9-a163-4332-ab79-73f7083434e5",
+    "5713e185-9c8e-47c1-8a8b-adf94a35de60",
+    "5a26fb4c-2160-45c1-ab01-9bf0b7a4b06f",
+    "5b7bb7af-0c60-4d86-b4fb-b9a399fab4e1",
+    "7f622385-c156-4423-b06a-907af89f486f",
+    "85392b82-6e74-4a5b-9d1f-c5b7f10c0a15",
+    "8547075c-337f-4b8b-8f8a-90386ef7ce53",
+    "9a08639a-b60b-4d32-84fc-3be305d4772e",
+    "ada866f7-04eb-4bbd-95c7-a28ab199d5fe",
+    "b199e0c2-e279-49e9-8276-536fcad8b924",
+    "bfe19932-c88f-4faa-9c44-082c58b016b2",
+    "c00c82df-b4f5-49ba-8ed6-7a89fbf2cd26",
+    "d573475e-3aca-421e-8343-928d7acaf79e",
+    "f3b0d4a7-8c3a-4d47-a369-aa1ccf6505b5"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ada866f7-04eb-4bbd-95c7-a28ab199d5fe",
+  "label": "All nine classical attributes of GOD_4 from its carrier-wide gift…, at-esse ascent",
+  "argument_id": "5462af4e-5a47-47d7-8305-8b10b02ff5a5",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AttributesFromEsse.fromGodCause",
+  "comparator_config": "results/ada866f7-04eb-4bbd-95c7-a28ab199d5fe/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'All nine classical attributes of GOD_4 from its carrier-wide gift of esse' [0acc8761] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: For each named God, causal ascent excludes any distinct cause of its esse at a maximum. The reviewed unity derivation uses this exclusion and the carrier-wide converse. Perfection and goodness use the same giver directly. The six remaining attribute proofs and the one-way sufficiency bridge apply at that same bearer. The logical equality splits retain excluded middle."
+}
