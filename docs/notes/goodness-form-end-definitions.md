@@ -1042,9 +1042,11 @@ establishes neither disjunct of `9134209f`. The controls check this in the
 unrestricted model: approval of every actual perfection, goodness as mere
 actuality, the artifact due standards. There the approval account is correct,
 so `50d8be94` fails, and the knife's actual but non-due mass blocks
-coextension with due actuality, so `79ba9d77` fails too. The failure disjunct
-follows only with two further inputs, both checked as a general conjunct: the
-due-actuality thesis and an actual non-due perfection. The due thesis is the
+coextension with due actuality, so `79ba9d77` fails too. Two further inputs suffice for
+the failure disjunct, checked as a general conjunct: the due-actuality thesis
+and an actual non-due perfection. They are sufficient, not necessary (an
+approval that wrongly includes a non-due actuality also fails, without the due
+thesis). The due thesis is the
 route's own conclusion, so using it here would be circular; on this reading
 the weak premise needs independent support. The weak premise route therefore
 applies straightforwardly on the due-approval reading of the divine assessor.
