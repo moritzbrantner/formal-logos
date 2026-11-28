@@ -1,0 +1,10 @@
+{
+  "id": "9dce8289-f701-4114-837f-94ab303fa60e",
+  "label": "HAS_INTELLECT_1 closure exceeds the source reading below the top grade (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "ab6ba01d-c2fe-49e7-a9a4-e61767da2ca1",
+  "rule": "Introduction of an intellect assignment from the comparability, and modus tollens",
+  "meaning": "If some bearer x that is not altogether immaterial is at least as immaterial as a distinct bearer y, assign intellect to y and to every altogether immaterial bearer only. Something then has intellect and the source reading holds, but grade closure would give x intellect, and x is neither y nor altogether immaterial. So over any order with a grade below the top, the source reading does not entail grade closure, and the premise bundle of 5ae23956 is strictly stronger than its conclusion.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

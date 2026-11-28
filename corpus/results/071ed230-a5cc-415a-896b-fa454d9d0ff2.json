@@ -1,0 +1,11 @@
+{
+  "id": "071ed230-a5cc-415a-896b-fa454d9d0ff2",
+  "label": "Belief answerability yields the actual-force transfer",
+  "argument_id": "8d87b189-6225-496f-9828-3967d314ab99",
+  "challenge_module": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.Challenge",
+  "solution_module": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.Solution",
+  "theorem": "TruthCore.Results.Logic.EpistemicAuthorityTransfer.answerabilityTransfer",
+  "comparator_config": "results/071ed230-a5cc-415a-896b-fa454d9d0ff2/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional analyst argument, attribution deferred: if force for believing at one supplied preference carries over to every supplied preference, then an attributed ordinary-role reason for a belief with force at its subject's actual preference has force at every supplied preference. The conclusion is a conditional relation between the ordinary-role and preference-independent senses, and the argument declares it as that bridge. Answerability is the strong version: it also covers considerations that are not attributed reasons and force at preferences other than the actual one; a finite control has the transfer without answerability."
+}

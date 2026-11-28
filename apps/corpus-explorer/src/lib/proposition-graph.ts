@@ -23,7 +23,7 @@ export const GRAPH_STATUSES: ReadonlyArray<{ id: GraphStatus; label: string; des
   {
     id: "proved",
     label: "Verified consequence",
-    description: "A checked derivation; its premises may remain unestablished.",
+    description: "A checked derivation (a registered weakening of a stronger version included); its premises may remain unestablished.",
   },
   {
     id: "transcription",

@@ -262,6 +262,8 @@ impl<'a> SenseIndex<'a> {
                 Some(senses) if !senses.is_empty() => senses
                     .iter()
                     .filter_map(Value::as_object)
+                    // A retired entry (#1376) is no longer a sense of the term.
+                    .filter(|sense| !sense.contains_key("retired"))
                     .map(|sense| sense.get("definition_id").cloned().unwrap_or(Value::Null))
                     .collect(),
                 _ => disambiguation

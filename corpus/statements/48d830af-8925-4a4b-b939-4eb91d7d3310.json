@@ -1,0 +1,19 @@
+{
+  "id": "48d830af-8925-4a4b-b939-4eb91d7d3310",
+  "label": "Ordinary-role belief reasons with actual force keep force at every supplied preference",
+  "paraphrase": "OPEN analyst bridge between senses, attribution deferred: for every subject, consideration and content p, if the consideration is an attributed ordinary-role reason for believing p and has pro tanto force for that subject at the subject's actual supplied preference, then it has that force at every supplied preference alternative, so it is a preference-independent reason in the sense of the disambiguation's third sense. Restricted to belief and to reasons that already have actual force; it asserts no reason and says nothing about reasons without actual force.",
+  "lean_declaration": "TruthCore.Logic.EpistemicAuthorityTransfer.ActualForceTransfer",
+  "definition_ids": [
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
+    "603ba4fa-53ac-5de1-b0de-393209fa8faf"
+  ],
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "This restricted transfer serves only the registered routes to the preference-independent existential (2ca463c2-bd1f-5a13-a395-0e2c57a5ad8f), whose own connection plan names the missing normative-convergence bridge (#933) from preference-independent epistemic force to a ground of that authority and on to GOD_4.",
+    "blocker": "The preference-independent existential has no checked route to the root: no record connects preference-independent epistemic force to a ground or to the case's premise-assessment attitude, and #933 is open."
+  }
+}

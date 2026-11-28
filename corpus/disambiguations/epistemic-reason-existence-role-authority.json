@@ -4,19 +4,23 @@
   "legacy_id": "DISAMB-EPISTEMIC-REASON-EXISTENCE-ROLE-AUTHORITY",
   "term": "existence of epistemic reasons: thin encoding, ordinary role and preference-independent authority",
   "sense_definition_ids": [
-    "d13c0241-320a-5d56-8927-341e46063e05",
     "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
     "603ba4fa-53ac-5de1-b0de-393209fa8faf",
     "dcbd9590-2c87-5550-a69c-b4af6e272fa4"
   ],
-  "resolution": "STMT-THERE-ARE-EPISTEMIC-REASONS keeps its existing meaning, declaration and owner approval; its formal existential does not encode the additional role conditions. STMT-THERE-ARE-ORDINARY-ROLE-EPISTEMIC-REASONS asserts actual instantiation of the ordinary-role sense and STMT-THERE-ARE-PREFERENCE-INDEPENDENT-EPISTEMIC-REASONS asserts actual instantiation of the stronger authority sense. These are distinct sibling analyst readings, not attributed claims or alternative IDs for F6. Their definitions specify what each would assert; neither new existential is marked established. The note argues for ordinary favorable bearing and separately considers the authority bridge. No argument transfers thin F6 approval to either reading, nor transfers an ordinary truth-directed role to preference-independent force by definition. Goal-relative instrumentalism remains compatible with the ordinary role; evidence-sensitive naturalistic constitution is not excluded by either definition. Objective in the last sense does not mean overriding, agent-neutral or irreducible. The ordinary and independent existentials now have conditional typed encodings. ConsiderationPresentation is needed to transport the thin content relation into a consideration-based account; each definition calibration is a separate open proposition. The four named meaning proposals are not assumed exhaustive: STMT-EPISTEMIC-REASON-DEFINITION-CANDIDATES-COVER and STMT-EPISTEMIC-REASON-ADDITIONAL-DEFINITION-REMAINS state that burden explicitly. The strong existential entails the ordinary one, but their definition-calibration propositions need not be equivalent.",
+  "resolution": "STMT-THERE-ARE-EPISTEMIC-REASONS keeps its existing meaning, declaration and owner approval; its formal existential does not encode the additional role conditions. STMT-THERE-ARE-ORDINARY-ROLE-EPISTEMIC-REASONS asserts actual instantiation of the ordinary-role sense and STMT-THERE-ARE-PREFERENCE-INDEPENDENT-EPISTEMIC-REASONS asserts actual instantiation of the stronger authority sense. These are distinct sibling analyst readings, not attributed claims or alternative IDs for F6. Their definitions specify what each would assert; neither new existential is marked established. The note argues for ordinary favorable bearing and separately considers the authority bridge. No argument transfers thin F6 approval to either reading, nor transfers an ordinary truth-directed role to preference-independent force by definition. Goal-relative instrumentalism remains compatible with the ordinary role; evidence-sensitive naturalistic constitution is not excluded by either definition. Objective in the last sense does not mean overriding, agent-neutral or irreducible. The ordinary and independent existentials now have conditional typed encodings. ConsiderationPresentation is needed to transport the thin content relation into a consideration-based account; each definition calibration is a separate open proposition. The four named meaning proposals are not assumed exhaustive: STMT-EPISTEMIC-REASON-DEFINITION-CANDIDATES-COVER and STMT-EPISTEMIC-REASON-ADDITIONAL-DEFINITION-REMAINS state that burden explicitly. The strong existential entails the ordinary one, but their definition-calibration propositions need not be equivalent. The active senses are _2 (ordinary role, EpistemicRole), _3 (preference independence, IndependentInstance) and _4 (thin F6, ThereAreEpistemicReasons). Sense _1 named the shared comparison Frame, which is vocabulary common to all three rather than a meaning; it is retired with its identity reserved (#1376), so linking the profile definition no longer counts as a use of the term. A passage from the ordinary to the preference-independent sense needs a premise that relates them, such as the answerability transfer or the goal-relative independence criterion, never the target existential itself.",
   "term_label": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
   "senses": [
     {
       "id": "4a484c8b-c410-47df-9ec0-ab727337427b",
       "label": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING_1",
       "definition_id": "d13c0241-320a-5d56-8927-341e46063e05",
-      "lean_declaration": "TruthCore.Logic.EpistemicReasonDefinitionFork.Frame"
+      "lean_declaration": "TruthCore.Logic.EpistemicReasonDefinitionFork.Frame",
+      "retired": {
+        "category": "not_a_meaning",
+        "reason": "Retired 2026-11-28: Frame is the shared comparison dictionary (carriers and independently interpreted relations) in which the thin, ordinary-role and preference-independent existentials are stated, not a meaning of 'there are epistemic reasons'; every statement of the fork takes a Frame. Its uuid and label stay reserved; DEF-EPISTEMIC-REASON-DEFINITION-PROFILE remains the vocabulary definition statements link.",
+        "reference": "docs/decisions/2026-11-28-01-retired-senses.md"
+      }
     },
     {
       "id": "eac235f4-b126-4e9d-92ea-90718277ce71",

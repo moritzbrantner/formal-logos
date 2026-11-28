@@ -1,0 +1,13 @@
+{
+  "id": "5a8f2604-fb7a-46e2-aff1-409fdc02f9f2",
+  "label": "Preference-independent reasons from the concession and the actual-force transfer (inference)",
+  "input_statement_ids": [
+    "b391c809-50b9-488c-909d-6ba6658b989e",
+    "48d830af-8925-4a4b-b939-4eb91d7d3310"
+  ],
+  "output_statement_id": "2ca463c2-bd1f-5a13-a395-0e2c57a5ad8f",
+  "rule": "Transfer of the conceded reason through the actual-force bridge",
+  "meaning": "Conditional analyst argument, attribution deferred: if some attributed ordinary-role reason for a belief has force at its subject's actual preference, and every such reason with actual force keeps force at every supplied preference, then some preference-independent reason exists. The passage between the two senses is the transfer premise, not the conclusion. With the answerability argument this registers the route of the retained lemma authorityFromAnswerability, using the weaker transfer instead of answerability. The goal-relative rival grants the concession and denies the transfer; a finite control has the concession without the transfer or the conclusion.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

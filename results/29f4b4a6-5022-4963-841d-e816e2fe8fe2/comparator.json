@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.ImmaterialityGradeOrder.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ImmaterialityGradeOrder.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.ImmaterialityGradeOrder.gradeOrderControls"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

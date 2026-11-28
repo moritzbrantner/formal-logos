@@ -398,11 +398,18 @@ fn show_text(value: &Value) -> String {
             lines.extend(formal_lines(&definition["formal"], "    "));
         }
         for disambiguation in entry["disambiguations"].as_array().into_iter().flatten() {
-            let senses: Vec<&str> = disambiguation["senses"]
+            let senses: Vec<String> = disambiguation["senses"]
                 .as_array()
                 .into_iter()
                 .flatten()
-                .filter_map(|s| s["label"].as_str())
+                .filter_map(|s| {
+                    let label = s["label"].as_str()?;
+                    Some(if s["retired"] == true {
+                        format!("{label} (retired)")
+                    } else {
+                        label.to_owned()
+                    })
+                })
                 .collect();
             lines.push(format!(
                 "  disambiguation {} — {} ({})",
@@ -413,8 +420,13 @@ fn show_text(value: &Value) -> String {
             for sense in disambiguation["senses"].as_array().into_iter().flatten() {
                 let id = sense["definition_id"].as_str().unwrap_or_default();
                 lines.push(format!(
-                    "    {} → definition {}",
+                    "    {}{} → definition {}",
                     sense["label"].as_str().unwrap_or_default(),
+                    if sense["retired"] == true {
+                        " (retired)"
+                    } else {
+                        ""
+                    },
                     &id[..8.min(id.len())]
                 ));
                 lines.extend(formal_lines(&sense["formal"], "      "));
