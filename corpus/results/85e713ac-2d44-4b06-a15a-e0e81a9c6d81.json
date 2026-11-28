@@ -7,5 +7,6 @@
   "theorem": "TruthCore.Results.Alternatives.ChineseRoom.systemsReplyPrice",
   "comparator_config": "results/85e713ac-2d44-4b06-a15a-e0e81a9c6d81/comparator.json",
   "status": "solution-present",
-  "description": "Whoever keeps computational functionalism together with the speaker's understanding, the room verdict and internalization is committed to a system other than the man, wholly realized by his activity, that understands Chinese while he does not. That is the systems reply's price: inheritance fails at the case."
+  "description": "Near-transcription (instantiation): the proof applies computational functionalism once, at the realized system and the speaker, and repackages it with the verdict. Like the identification refutation, it is a one-step instance of an open rule; its conclusion keeps its role as the recorded alternative to inheritance.",
+  "transcription": "instantiation"
 }

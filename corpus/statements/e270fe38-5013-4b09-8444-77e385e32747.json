@@ -1,7 +1,7 @@
 {
   "id": "e270fe38-5013-4b09-8444-77e385e32747",
   "label": "Etiological exclusion: HAS_INTELLECT_1 needs a selected function; an ALTOGETHER_IMMATERIAL_2 lacks",
-  "paraphrase": "Analyst formulation, attribution deferred. What teleosemantic physicalism needs to deny intellect to the altogether immaterial: whatever has intellect (HAS_INTELLECT_1) has states with an etiological consumer function, and some altogether immaterial bearer (ALTOGETHER_IMMATERIAL_2) has none (no history of selection or learning). The positive mechanism does not supply either conjunct.",
+  "paraphrase": "Analyst formulation, attribution deferred. What teleosemantic physicalism needs to deny intellect to the altogether immaterial: whatever has intellect (HAS_INTELLECT_1) has states with an etiological consumer function, and some altogether immaterial bearer (ALTOGETHER_IMMATERIAL_2) has none (no history of selection or learning). The supervenience half supplies neither conjunct; the necessity conjunct is the other half of the account's constitutive formulation (no history, no content).",
   "lean_declaration": "TruthCore.Alternatives.ChineseRoom.EtiologicalExclusion",
   "definition_ids": [
     "3ea9661a-f8fe-4957-8352-7a0f0ac56b54",

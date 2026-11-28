@@ -1,4 +1,4 @@
-import TruthCore.Alternatives.ChineseRoom
+import TruthCore.Alternatives.ChineseRoomModels
 
 /-! The Chinese room against three physicalist accounts of understanding, and
 what each account needs to deny that intellect follows the grade of
@@ -15,8 +15,9 @@ open TruthCore.Latin.Aquinas.SummaTheologiae
 /-! ## The room against computational functionalism -/
 
 /-- Near-transcription (instantiation): with the man himself realizing the
-speaker's program, the speaker's understanding and the room verdict are an
-first conjunct (`roomConstraint_iff`). -/
+speaker's program, the speaker's understanding and the room verdict form a
+case of the room constraint, which is the exact negation of the rival's first
+conjunct (`roomConstraint_iff`). -/
 theorem roomRefutesComputationalRivalByIdentification (F : Frame B α Q K E)
     (HasIntellect ComposedOfMatterAndForm : B → Prop) (ComponentOf : B → B → Prop)
     (man speaker : B) (q : Q)
@@ -37,7 +38,8 @@ theorem roomRefutesComputationalRivalByInheritance (F : Frame B α Q K E)
     ComputationalFunctionalistRivalFails F HasIntellect ComposedOfMatterAndForm ComponentOf := by
   sorry
 
-/-- The systems reply's price: whoever keeps program functionalism together with
+/-- Near-transcription (instantiation of program functionalism at the realized
+system). The systems reply's price: whoever keeps program functionalism together with
 the speaker's understanding, the verdict and internalization is committed to a
 bearer other than the man, wholly realized by his activity, that understands
 while he does not. -/
@@ -63,10 +65,12 @@ theorem computationalRivalExactDifference : ComputationalRivalExactDifference :=
 
 /-! ## What each account needs to deny grade closure -/
 
-/-- Near-transcription (instantiation of `gradeClosureFails_of_exclusion`):
-the computational exclusion, with the case's own premises that something has
+/-- The computational exclusion, with the case's own premises that something has
 intellect and that the altogether immaterial is at the top grade, denies grade
-closure. -/
+closure: the contrapositive of the case's grade argument. The exclusion
+re-presents the negation of the source reading once the profiles are free
+(controls conjunct 8), so the route relocates the dispute into it, as the case's
+grade argument relocates it into grade closure (conjunct 9). -/
 theorem gradeClosureFailsComputational (F : Frame B α Q K E)
     (HasIntellect ComposedOfMatterAndForm : B → Prop)
     (ComponentOf AtLeastAsImmaterial : B → B → Prop)
@@ -77,8 +81,8 @@ theorem gradeClosureFailsComputational (F : Frame B α Q K E)
     GradeClosureFails HasIntellect AtLeastAsImmaterial := by
   sorry
 
-/-- Near-transcription (instantiation): the causal-power exclusion denies grade
-closure with the same two case premises. -/
+/-- The causal-power exclusion denies grade closure with the same two case
+premises (contrapositive of the case's grade argument; relocation as above). -/
 theorem gradeClosureFailsCausalPower (F : Frame B α Q K E) (MindCausing : K → Prop)
     (HasIntellect ComposedOfMatterAndForm : B → Prop)
     (ComponentOf AtLeastAsImmaterial : B → B → Prop)
@@ -89,8 +93,8 @@ theorem gradeClosureFailsCausalPower (F : Frame B α Q K E) (MindCausing : K →
     GradeClosureFails HasIntellect AtLeastAsImmaterial := by
   sorry
 
-/-- Near-transcription (instantiation): the etiological exclusion denies grade
-closure with the same two case premises. -/
+/-- The etiological exclusion denies grade closure with the same two case
+premises (contrapositive of the case's grade argument; relocation as above). -/
 theorem gradeClosureFailsEtiological (F : Frame B α Q K E) (Selected : E → Prop)
     (HasIntellect ComposedOfMatterAndForm : B → Prop)
     (ComponentOf AtLeastAsImmaterial : B → B → Prop)
@@ -101,13 +105,7 @@ theorem gradeClosureFailsEtiological (F : Frame B α Q K E) (Selected : E → Pr
     GradeClosureFails HasIntellect AtLeastAsImmaterial := by
   sorry
 
-/-! ## Finite models -/
-
-/-- Unfold the finite models and decide. -/
-local macro "room_simp" : tactic => `(tactic| simp [RoomVerdict, SpeakerUnderstands,
-  UnderstandsIntrinsically, systemsModel, notesModel, roomModel, swampPowersModel,
-  swampFunctionModel, clsSystems, clsRoom, profileRoom, powerSwamp, funcSwamp, humanIntellect,
-  composite, componentRoom, gradeRoom, AltogetherImmaterial])
+open TruthCore.Alternatives.ChineseRoom.Models
 
 theorem chineseRoomControls : ChineseRoomControls := by
   sorry

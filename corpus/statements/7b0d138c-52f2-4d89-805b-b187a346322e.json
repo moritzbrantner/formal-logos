@@ -1,7 +1,7 @@
 {
   "id": "7b0d138c-52f2-4d89-805b-b187a346322e",
   "label": "Computational exclusion: HAS_INTELLECT_1 needs state change; an ALTOGETHER_IMMATERIAL_2 is static",
-  "paraphrase": "Analyst formulation, attribution deferred. What computational functionalism needs to deny intellect to the altogether immaterial: whatever has intellect (HAS_INTELLECT_1) realizes a non-static program (some transition leads to a different state: understanding is a computational process), and some altogether immaterial bearer (ALTOGETHER_IMMATERIAL_2) realizes a static program. Necessity only: it survives the room, which tests sufficiency.",
+  "paraphrase": "Analyst formulation, attribution deferred. What computational functionalism needs to deny intellect to the altogether immaterial: whatever has intellect (HAS_INTELLECT_1) realizes a non-static program (some transition leads to a different state: understanding is a computational process), and some altogether immaterial bearer (ALTOGETHER_IMMATERIAL_2) realizes a static program. Necessity only: it survives the room, which tests sufficiency (controls conjunct 6).",
   "lean_declaration": "TruthCore.Alternatives.ChineseRoom.ComputationalExclusion",
   "definition_ids": [
     "6b3adfbb-32b2-4dea-bb2a-88b4740647c8",

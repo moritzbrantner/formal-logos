@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "0bdb0436-34ad-5409-9bdf-20cd4bcc4fb8",
-  "note": "Exact negation of the grade-closure premise. Each exclusion yields it with the case's own premises 5854ef2b and 44000fce, by near-transcriptions (controls conjunct 8)."
+  "note": "Exact negation of the grade-closure premise. Each exclusion yields it with the case's own premises 5854ef2b and 44000fce, by contrapositives of the case grade argument that relocate the dispute into the exclusion (controls conjuncts 8 and 9)."
 }

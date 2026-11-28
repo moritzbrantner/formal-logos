@@ -1,7 +1,7 @@
 {
   "id": "a4937389-694f-41af-aba6-ea5d5a7d359f",
   "label": "Internalization: a system wholly realized in the man has the speaker's SAME_FORMAL_STRUCTURE_1",
-  "paraphrase": "Analyst formulation, attribution deferred. Searle's internalized room: some bearer other than the man, wholly realized by his activity (he has memorized the rulebook and works in his head), realizes the speaker's program (SAME_FORMAL_STRUCTURE_1).",
+  "paraphrase": "Analyst formulation, attribution deferred. Searle's internalized room: some bearer other than the man and the speaker, wholly realized by his activity (he has memorized the rulebook and works in his head), realizes the speaker's program (SAME_FORMAL_STRUCTURE_1).",
   "lean_declaration": "TruthCore.Alternatives.ChineseRoom.Internalization",
   "definition_ids": [
     "2d12e637-4a2b-44a9-8178-52272554eaf4",

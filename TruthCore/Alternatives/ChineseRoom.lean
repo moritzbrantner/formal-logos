@@ -132,8 +132,8 @@ The man in the room has it by construction. -/
 def BehavesAsUnderstander (F : Frame B α Q K E) (x : B) (q : Q) : Prop :=
   ∃ y, F.Understands y q ∧ SameBehaviour (F.org x) (F.org y)
 
-/-- UNDERSTANDING_3: derived intentionality, `x`'s symbols are about `q` only
-because some understander takes them so (`Interprets a x q`). The symbols in
+/-- UNDERSTANDING_3: derived intentionality, some understander of `q` takes
+`x`'s symbols to be about `q` (`Interprets a x q`). The symbols in
 the room have it from the rulebook's authors and the Chinese questioners. -/
 def DerivedIntentionality (F : Frame B α Q K E) (Interprets : B → B → Q → Prop)
     (x : B) (q : Q) : Prop :=
@@ -141,9 +141,9 @@ def DerivedIntentionality (F : Frame B α Q K E) (Interprets : B → B → Q →
 
 /-! ## Three accounts of what fixes understanding -/
 
-/-- (a) Computational functionalism, positive mechanism: understanding is
-fixed by the program. Bearers realizing the same program (SAME_FORMAL_STRUCTURE_1)
-understand the same contents. -/
+/-- (a) Computational functionalism, supervenience half of its positive
+mechanism: understanding is fixed by the program. Bearers realizing the same
+program (SAME_FORMAL_STRUCTURE_1) understand the same contents. -/
 def ProgramFixesUnderstanding (F : Frame B α Q K E) : Prop :=
   ∀ x y q, SameProgram (F.org x) (F.org y) →
     (UnderstandsIntrinsically F x q ↔ UnderstandsIntrinsically F y q)
@@ -159,16 +159,21 @@ theorem behaviourFixes_programFixes {F : Frame B α Q K E}
     (h : BehaviourFixesUnderstanding F) : ProgramFixesUnderstanding F :=
   fun x y q hp => h x y q (sameProgram_sameBehaviour hp)
 
-/-- (b) Biological naturalism, positive mechanism: understanding is fixed by
-the bearer's intrinsic causal powers. Bearers with the same causal-power profile
+/-- (b) Biological naturalism, supervenience half of its positive mechanism:
+understanding is fixed by the bearer's intrinsic causal powers. Its standard
+formulation also asserts the necessity conjunct of `CausalPowerExclusion`
+(only what has brain-equivalent powers understands); that half is stated
+there, not here. Bearers with the same causal-power profile
 understand the same contents, whatever program they run. -/
 def CausalPowersFixUnderstanding (F : Frame B α Q K E) : Prop :=
   ∀ x y q, F.power x = F.power y →
     (UnderstandsIntrinsically F x q ↔ UnderstandsIntrinsically F y q)
 
-/-- (c) Teleosemantic consumer-function physicalism, positive mechanism:
-understanding is fixed by the etiological functions of the bearer's
-symbol-processing states. Bearers with the same consumer-function profile
+/-- (c) Teleosemantic consumer-function physicalism, supervenience half of its
+positive mechanism: understanding is fixed by the etiological functions of the
+bearer's symbol-processing states. Its constitutive formulation also asserts
+the necessity conjunct of `EtiologicalExclusion` (no history, no content);
+that half is stated there, not here. Bearers with the same consumer-function profile
 understand the same contents; intrinsic duplicates with different histories
 need not. -/
 def ConsumerFunctionFixesUnderstanding (F : Frame B α Q K E) : Prop :=
@@ -214,16 +219,16 @@ def RoomVerdict (F : Frame B α Q K E) (man : B) (q : Q) : Prop :=
   ¬ UnderstandsIntrinsically F man q
 
 /-- Bearer identification: the man himself, as a whole bearer, realizes the
-speaker's program. The systems reply denies it: the man's whole program also
-contains his English competence. -/
+speaker's program. The systems reply denies that the man is the bearer of the
+speaker's program: he is one part of the system that runs it. -/
 def BearerIdentification (F : Frame B α Q K E) (man speaker : B) : Prop :=
   SameProgram (F.org man) (F.org speaker)
 
 /-- Internalization (Searle's reply to the systems reply): some bearer other
-than the man, wholly realized by his activity, realizes the speaker's program
-(the man has memorized the rulebook and works in his head). -/
+than the man and the speaker, wholly realized by his activity, realizes the
+speaker's program (the man has memorized the rulebook and works in his head). -/
 def Internalization (F : Frame B α Q K E) (man speaker : B) : Prop :=
-  ∃ s, s ≠ man ∧ F.realizedIn s man ∧ SameProgram (F.org s) (F.org speaker)
+  ∃ s, s ≠ man ∧ s ≠ speaker ∧ F.realizedIn s man ∧ SameProgram (F.org s) (F.org speaker)
 
 /-- Inheritance: understanding passes from a wholly realized system to the
 bearer that realizes it. -/
@@ -343,8 +348,9 @@ theorem notImmaterialIsIntellectual_of_exclusion
 2. The systems reply: program functionalism, the speaker's understanding, the
    room verdict and internalization hold, inheritance and bearer
    identification fail, some realized system understands while the man does
-   not (omission control for inheritance), and the man behaves exactly as the
-   speaker (UNDERSTANDING_2 without UNDERSTANDING_1).
+   not (omission control for inheritance at the program-functionalism step),
+   the man behaves exactly as the speaker (UNDERSTANDING_2 without
+   UNDERSTANDING_1), and every state of the man's whole program is reachable.
 3. Omission control for internalization: program functionalism, the case
    facts and inheritance hold, with a realized system distinct from its
    realizer that does not run the speaker's program.
@@ -360,14 +366,23 @@ theorem notImmaterialIsIntellectual_of_exclusion
    and the source reading hold, with an altogether immaterial bearer.
 8. Re-presentation probe: with the frame's profiles free, each exclusion is
    satisfiable over given intellect, composition and component predicates
-   exactly when some altogether immaterial bearer lacks intellect. -/
+   exactly when some altogether immaterial bearer lacks intellect.
+9. The symmetric probe on the case side: with the grade order free and
+   something having intellect, grade closure plus the top-grade premise is
+   satisfiable, by a preorder, exactly when the source reading holds.
+10. A joint model of the four premises of the inheritance refutation.
+11. Conjunct 6 again with the UNDERSTANDING_1 / HAS_INTELLECT_1 bridges in both
+    directions (understanding something implies intellect; intellect implies
+    understanding something).
+12. Conjunct 7 again with the same two bridges. -/
 def ChineseRoomControls : Prop :=
   (∃ P Q : Program Bool, SameBehaviour P Q ∧ ¬ SameProgram P Q) ∧
   (∃ (B : Type) (F : Frame B Bool Unit Unit Unit) (man speaker : B),
     ProgramFixesUnderstanding F ∧ SpeakerUnderstands F speaker () ∧ RoomVerdict F man () ∧
     Internalization F man speaker ∧ ¬ UnderstandingInherits F ∧
     ¬ BearerIdentification F man speaker ∧ SystemsReplyPrice F man () ∧
-    BehavesAsUnderstander F man ()) ∧
+    BehavesAsUnderstander F man () ∧
+    ∀ s, ∃ w, (F.org man).dfa.evalFrom (F.org man).dfa.start w = s) ∧
   (∃ (B : Type) (F : Frame B Bool Unit Unit Unit) (man speaker : B),
     ProgramFixesUnderstanding F ∧ SpeakerUnderstands F speaker () ∧ RoomVerdict F man () ∧
     UnderstandingInherits F ∧ ¬ Internalization F man speaker ∧
@@ -417,6 +432,45 @@ def ChineseRoomControls : Prop :=
       ∃ z, AltogetherImmaterial ComposedOfMatterAndForm ComponentOf z ∧ ¬ HasIntellect z) ∧
     ((∃ (F : Frame B Bool Unit Unit Prop) (Selected : Prop → Prop),
         EtiologicalExclusion F Selected HasIntellect ComposedOfMatterAndForm ComponentOf) ↔
-      ∃ z, AltogetherImmaterial ComposedOfMatterAndForm ComponentOf z ∧ ¬ HasIntellect z))
+      ∃ z, AltogetherImmaterial ComposedOfMatterAndForm ComponentOf z ∧ ¬ HasIntellect z)) ∧
+  (∀ (B : Type) (HasIntellect ComposedOfMatterAndForm : B → Prop) (ComponentOf : B → B → Prop),
+    SomeBeingHasIntellect HasIntellect →
+    ((∃ AtLeastAsImmaterial : B → B → Prop,
+        (∀ x, AtLeastAsImmaterial x x) ∧
+        (∀ x y z, AtLeastAsImmaterial x y → AtLeastAsImmaterial y z → AtLeastAsImmaterial x z) ∧
+        IntellectFollowsGradeOfImmateriality HasIntellect AtLeastAsImmaterial ∧
+        AltogetherImmaterialIsMaximallyImmaterial ComposedOfMatterAndForm ComponentOf
+          AtLeastAsImmaterial) ↔
+      ImmaterialIsIntellectualReading ComposedOfMatterAndForm HasIntellect ComponentOf)) ∧
+  (∃ (B : Type) (F : Frame B Bool Unit Unit Unit) (man speaker : B),
+    SpeakerUnderstands F speaker () ∧ RoomVerdict F man () ∧
+    Internalization F man speaker ∧ UnderstandingInherits F) ∧
+  (∃ (B : Type) (F : Frame B Bool Bool Nat Nat) (MindCausing Selected : Nat → Prop)
+      (HasIntellect ComposedOfMatterAndForm : B → Prop)
+      (ComponentOf AtLeastAsImmaterial : B → B → Prop) (man speaker : B),
+    BearerIdentification F man speaker ∧ SpeakerUnderstands F speaker true ∧
+    RoomVerdict F man true ∧ CausalPowersFixUnderstanding F ∧
+    ConsumerFunctionFixesUnderstanding F ∧
+    ComputationalExclusion F HasIntellect ComposedOfMatterAndForm ComponentOf ∧
+    CausalPowerExclusion F MindCausing HasIntellect ComposedOfMatterAndForm ComponentOf ∧
+    EtiologicalExclusion F Selected HasIntellect ComposedOfMatterAndForm ComponentOf ∧
+    SomeBeingHasIntellect HasIntellect ∧
+    AltogetherImmaterialIsMaximallyImmaterial ComposedOfMatterAndForm ComponentOf
+      AtLeastAsImmaterial ∧
+    GradeClosureFails HasIntellect AtLeastAsImmaterial ∧
+    (∀ x q, F.Understands x q → HasIntellect x) ∧ (∀ x, HasIntellect x → ∃ q, F.Understands x q)) ∧
+  (∃ (B : Type) (F : Frame B Bool Bool Nat Nat)
+      (HasIntellect ComposedOfMatterAndForm : B → Prop)
+      (ComponentOf AtLeastAsImmaterial : B → B → Prop) (man speaker : B),
+    BearerIdentification F man speaker ∧ SpeakerUnderstands F speaker true ∧
+    RoomVerdict F man true ∧ CausalPowersFixUnderstanding F ∧
+    ConsumerFunctionFixesUnderstanding F ∧
+    SomeBeingHasIntellect HasIntellect ∧
+    AltogetherImmaterialIsMaximallyImmaterial ComposedOfMatterAndForm ComponentOf
+      AtLeastAsImmaterial ∧
+    IntellectFollowsGradeOfImmateriality HasIntellect AtLeastAsImmaterial ∧
+    ImmaterialIsIntellectualReading ComposedOfMatterAndForm HasIntellect ComponentOf ∧
+    (∃ z, AltogetherImmaterial ComposedOfMatterAndForm ComponentOf z) ∧
+    (∀ x q, F.Understands x q → HasIntellect x) ∧ (∀ x, HasIntellect x → ∃ q, F.Understands x q))
 
 end TruthCore.Alternatives.ChineseRoom

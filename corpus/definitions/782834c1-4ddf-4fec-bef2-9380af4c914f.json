@@ -1,8 +1,8 @@
 {
   "id": "782834c1-4ddf-4fec-bef2-9380af4c914f",
-  "label": "Computational functionalism, positive mechanism: the program fixes understanding",
+  "label": "Computational functionalism, supervenience half: the program fixes understanding",
   "term": "computational functionalism (ProgramFixesUnderstanding)",
-  "definition": "ProgramFixesUnderstanding F: any two bearers with the same program (SAME_FORMAL_STRUCTURE_1) understand (UNDERSTANDING_1) the same contents. A supervenience thesis; it is the sufficiency half of 'understanding is running the right program'. It does not by itself say that intellect needs a program, nor anything about matter: an immaterial bearer could realize a program.",
+  "definition": "ProgramFixesUnderstanding F: any two bearers with the same program (SAME_FORMAL_STRUCTURE_1) understand (UNDERSTANDING_1) the same contents. A supervenience thesis: the sufficiency half of 'understanding is running the right program'. It does not by itself say that intellect needs a program, nor anything about matter: an immaterial bearer could realize a program. The necessity half (understanding requires a non-static program) is the first conjunct of ComputationalExclusion.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Alternatives.ChineseRoom.ProgramFixesUnderstanding",
   "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."

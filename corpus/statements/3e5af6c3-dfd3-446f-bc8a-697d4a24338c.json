@@ -1,7 +1,7 @@
 {
   "id": "3e5af6c3-dfd3-446f-bc8a-697d4a24338c",
   "label": "Causal-power exclusion: HAS_INTELLECT_1 needs mind-causing powers; an ALTOGETHER_IMMATERIAL_2 lacks",
-  "paraphrase": "Analyst formulation, attribution deferred. What biological naturalism needs to deny intellect to the altogether immaterial: whatever has intellect (HAS_INTELLECT_1) has understanding-causing (brain-equivalent) causal powers, and some altogether immaterial bearer (ALTOGETHER_IMMATERIAL_2) has none. The positive mechanism (causal powers fix understanding) does not supply either conjunct.",
+  "paraphrase": "Analyst formulation, attribution deferred. What biological naturalism needs to deny intellect to the altogether immaterial: whatever has intellect (HAS_INTELLECT_1) has understanding-causing (brain-equivalent) causal powers, and some altogether immaterial bearer (ALTOGETHER_IMMATERIAL_2) has none. The supervenience half (causal powers fix understanding) supplies neither conjunct; the necessity conjunct is the other half of the account's standard formulation, and the open content is the lack conjunct (whether such powers must be material).",
   "lean_declaration": "TruthCore.Alternatives.ChineseRoom.CausalPowerExclusion",
   "definition_ids": [
     "890e241e-09a2-4d12-bd1d-eeb8f19dfa37",

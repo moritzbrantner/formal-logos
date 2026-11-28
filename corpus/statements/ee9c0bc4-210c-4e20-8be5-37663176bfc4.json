@@ -1,7 +1,7 @@
 {
   "id": "ee9c0bc4-210c-4e20-8be5-37663176bfc4",
   "label": "Biological naturalism: intrinsic causal powers fix UNDERSTANDING_1",
-  "paraphrase": "Analyst formulation, attribution deferred. Positive mechanism of biological naturalism: any two bearers with the same intrinsic causal-power profile understand (UNDERSTANDING_1) the same contents, whatever program they run. On it, an intrinsic duplicate of a speaker with no history (swampman) would understand what the speaker understands. It does not by itself say that such powers are material.",
+  "paraphrase": "Analyst formulation, attribution deferred. Supervenience half of biological naturalism's positive mechanism: any two bearers with the same intrinsic causal-power profile understand (UNDERSTANDING_1) the same contents, whatever program they run. The account's standard formulation also asserts the necessity conjunct of the causal-power exclusion (only what has brain-equivalent causal powers understands; Searle 1980, consequence 4, unread lead), which is recorded there. On it, an intrinsic duplicate of a speaker with no history (swampman) would understand what the speaker understands. Neither half says by itself that such powers are material.",
   "lean_declaration": "TruthCore.Alternatives.ChineseRoom.CausalPowersFixUnderstanding",
   "definition_ids": [
     "9938f07f-b490-43de-9b75-e45bc9d147d4",

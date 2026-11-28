@@ -1,8 +1,8 @@
 {
   "id": "6cfb7553-7de8-4736-be92-7d2d428ddaf7",
-  "label": "UNDERSTANDING_3: symbols about a content only because some understander takes them so",
+  "label": "UNDERSTANDING_3: symbols taken by some understander to be about a content",
   "term": "understanding (derived intentionality)",
-  "definition": "DerivedIntentionality F Interprets x q: some bearer a understands q and takes x's symbols to mean q (Interprets a x q). The symbols in the room have it from the rulebook's authors and the questioners. It belongs to the interpreter's understanding, not to x's.",
+  "definition": "DerivedIntentionality F Interprets x q: some bearer a understands q and takes x's symbols to mean q (Interprets a x q); the Lean type does not say that this is the only source of their aboutness. The symbols in the room have it from the rulebook's authors and the questioners. It belongs to the interpreter's understanding, not to x's.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Alternatives.ChineseRoom.DerivedIntentionality",
   "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."

@@ -1,7 +1,7 @@
 {
   "id": "9256df12-64b0-4e14-b89c-f85ee149091a",
   "label": "Bearer identification: the man as a whole has the speaker's SAME_FORMAL_STRUCTURE_1",
-  "paraphrase": "Analyst formulation, attribution deferred. The man himself, as a whole bearer, realizes the same program (SAME_FORMAL_STRUCTURE_1) as the speaker. The systems reply denies it: the man's whole program also contains his English competence.",
+  "paraphrase": "Analyst formulation, attribution deferred. The man himself, as a whole bearer, realizes the same program (SAME_FORMAL_STRUCTURE_1) as the speaker. The classic systems reply denies that the man is the bearer of the speaker's program: he is one part of the system that runs it. How the whole-bearer program is individuated for the man and the speaker is a modelling choice the frame does not fix; see docs/notes/chinese-room.md.",
   "lean_declaration": "TruthCore.Alternatives.ChineseRoom.BearerIdentification",
   "definition_ids": [
     "2d12e637-4a2b-44a9-8178-52272554eaf4",
