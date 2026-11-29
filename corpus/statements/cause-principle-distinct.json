@@ -1,6 +1,6 @@
 {
   "id": "9709d14f-1324-58f1-8889-1110881c5b44",
-  "label": "Anything that comes to be has some distinct CAUSE_2",
+  "label": "Anything that comes to be has some distinct CAUSE_6",
   "legacy_id": "STMT-CAUSE-PRINCIPLE-DISTINCT",
   "paraphrase": "Anything that comes to be has some distinct cause.",
   "lean_declaration": "TruthCore.Greek.Plato.Timaeus.DistinctCausePrinciple",

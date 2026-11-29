@@ -1,6 +1,6 @@
 {
   "id": "f8ce97fe-1ebb-54dc-b96e-26cf9612b823",
-  "label": "In the specified Bool setting, the implication from broad to distinct CAUSE_2 is vacuously true…",
+  "label": "In the specified Bool setting, the implication from broad to distinct CAUSE_6 is vacuously true…",
   "legacy_id": "STMT-CAUSE-READINGS-DELTA-NOT-CONDITIONAL-RESTATEMENT",
   "paraphrase": "In the specified Bool setting, the implication from broad to distinct cause is vacuously true because one generated point is uncaused, while the local delta fails at the other generated point whose sole cause is itself. Thus the proposed delta is not equivalent to the bare conditional W → S.",
   "lean_declaration": "TruthCore.Logic.Strength.Cause.DeltaNotConditionalRestatement",

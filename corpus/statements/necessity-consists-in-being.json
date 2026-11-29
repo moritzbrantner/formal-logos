@@ -1,6 +1,6 @@
 {
   "id": "651a68d4-a36e-5237-925b-ffdedcf41144",
-  "label": "The necessity of every NECESSARY_1 being consists in the respect of being: its necessity is the…",
+  "label": "The necessity of every NECESSARY_3 being consists in the respect of being: its necessity is the…",
   "legacy_id": "STMT-NECESSITY-CONSISTS-IN-BEING",
   "paraphrase": "OPEN analyst premise: the necessity of every necessary being (tertia via sense: not possible not to be) consists in the respect of being (esse): its necessity is the necessity of its being.",
   "lean_declaration": "TruthCore.Causality.Round4Revisited.NecessityConsistsInBeing",

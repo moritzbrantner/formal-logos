@@ -1,6 +1,6 @@
 {
   "id": "2e32e30c-d88d-5695-ae86-41f21b459966",
-  "label": "For every shared entity type with decidable equality, generation predicate and CAUSE_2 relation…",
+  "label": "For every shared entity type with decidable equality, generation predicate and CAUSE_6 relation…",
   "legacy_id": "STMT-CAUSE-READINGS-EXACT-SELF-CAUSE-DELTA",
   "paraphrase": "For every shared entity type with decidable equality, generation predicate and cause relation, the distinct-cause principle holds exactly when the broad cause principle and the local alternative-cause condition for self-causing generated beings both hold.",
   "lean_declaration": "TruthCore.Logic.Strength.Cause.ExactDelta",

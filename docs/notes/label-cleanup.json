@@ -3,7 +3,7 @@
   "kind": "argument",
   "id": "83be8aad-711e-5d5c-be79-e02a76b7e234",
   "legacy_id": "NECESSARY-BEING-IN-ACT-FROM-INCORRUPTIBILITY",
-  "label": "A NECESSARY_1 being, one that cannot not-be, is in act as to being, from incorruptibility",
+  "label": "A NECESSARY_3 being, one that cannot not-be, is in act as to being, from incorruptibility",
   "flags": [
    "from-legacy-id"
   ]
@@ -626,7 +626,7 @@
   "kind": "argument",
   "id": "23054864-62af-5a7a-8f21-249e41215f70",
   "legacy_id": "STRENGTH-CAUSE-RECONSTRUCTION",
-  "label": "Anything that comes to be has some…, from Anything that comes to be has some CAUSE_2 and 1 more",
+  "label": "Anything that comes to be has some…, from Anything that comes to be has some CAUSE_6 and 1 more",
   "flags": [
    "truncated"
   ]
@@ -1146,7 +1146,7 @@
   "kind": "argument",
   "id": "bcc00761-8697-5103-b1ec-b10c991007c5",
   "legacy_id": "APPROACH-TO-PRIMARY-FROM-DEGREE-MEASURE",
-  "label": "BEING_2 is graded by approach to a primary: the primary has BEING_2, and one…, from degree measure",
+  "label": "BEING_4 is graded by approach to a primary: the primary has BEING_4, and one…, from degree measure",
   "flags": [
    "from-legacy-id",
    "truncated"
@@ -1879,7 +1879,7 @@
   "kind": "argument",
   "id": "12f07b36-55ac-555e-aefb-db911e5816c7",
   "legacy_id": "BRIDGE-TERTIA-NECESSITY-CAUSE-OR-NOT-FROM-EXCLUDED-MIDDLE",
-  "label": "Every NECESSARY_1 being either has the cause of its necessity from another…, from excluded middle",
+  "label": "Every NECESSARY_3 being either has the cause of its necessity from another…, from excluded middle",
   "flags": [
    "from-legacy-id",
    "truncated"
@@ -3337,7 +3337,7 @@
   "kind": "argument",
   "id": "9d79a6e1-a121-59ef-9fd4-e6e01a7d3469",
   "legacy_id": "QUARTA-VIA-HOMOGENEOUS-SCALE-GIVES-NO-CAUSE-OF-BEING",
-  "label": "Formal fact: a homogeneous scale of BEING_1 with a…, via homogeneous scale gives no cause of BEING_1",
+  "label": "Formal fact: a homogeneous scale of BEING_3 with a…, via homogeneous scale gives no cause of BEING_3",
   "flags": [
    "from-legacy-id",
    "truncated"
@@ -4435,7 +4435,7 @@
   "kind": "argument",
   "id": "4fd4e8f7-99a9-5afa-9471-6c5b5b0af1ce",
   "legacy_id": "NECESSARY-ROOT-PER-SE-FROM-GROUNDING",
-  "label": "NECESSARY_1-being node, per se reading: there is an actual root n that is God, the…, from grounding",
+  "label": "NECESSARY_3-being node, per se reading: there is an actual root n that is God, the…, from grounding",
   "flags": [
    "from-legacy-id",
    "truncated"
@@ -4445,7 +4445,7 @@
   "kind": "argument",
   "id": "553d9d51-06e3-5163-b1e1-191dff3c1128",
   "legacy_id": "NECESSARY-ROOT-BOX-K-STRENGTHENS-TERTIA-VIA",
-  "label": "NECESSARY_1-being node, tertia via reading: there is an…, from NECESSARY_1-being node, possibilist…",
+  "label": "NECESSARY_3-being node, tertia via reading: there is an…, from NECESSARY_1-being node, possibilist…",
   "flags": [
    "truncated"
   ]
@@ -4454,7 +4454,7 @@
   "kind": "argument",
   "id": "e650f80e-5786-532a-bd8a-c2ab4a69e835",
   "legacy_id": "NECESSARY-ROOT-PER-SE-STRENGTHENS-TERTIA-VIA",
-  "label": "NECESSARY_1-being node, tertia via reading: there is…, from NECESSARY_1-being node, per se reading…",
+  "label": "NECESSARY_3-being node, tertia via reading: there is…, from NECESSARY_3-being node, per se reading…",
   "flags": [
    "truncated"
   ]
@@ -6410,7 +6410,7 @@
   "kind": "argument",
   "id": "8211e9c4-07f0-538c-affb-630efcfca909",
   "legacy_id": "AQUINAS-ST-I-Q2-A3-TERTIA-VIA-NECESSARY-BEING",
-  "label": "Something is NECESSARY_1: some being cannot not-be, via necessary being",
+  "label": "Something is NECESSARY_3: some being cannot not-be, via necessary being",
   "flags": [
    "from-legacy-id",
    "untagged-sense"
@@ -6725,7 +6725,7 @@
   "kind": "argument",
   "id": "810ef31c-99e4-53dc-b931-38f9e1561218",
   "legacy_id": "PLATO-TIM-28A-28C-COSMOS-CAUSE-B",
-  "label": "The cosmos has a CAUSE_2 distinct…, from Anything that comes to be has some distinct… and 1 more",
+  "label": "The cosmos has a CAUSE_6 distinct…, from Anything that comes to be has some distinct… and 1 more",
   "flags": [
    "truncated"
   ]
@@ -8271,7 +8271,7 @@
   "kind": "argument",
   "id": "316f4a3f-f638-50c4-9baa-5357ff70efa9",
   "legacy_id": "QUASI-REALIST-NONEMPTY-IMPLIES-NOT-ROBUST",
-  "label": "Universal robust truth-aptness of…, from Quasi-realism: moral sentences can be TRUE_2… and 1 more",
+  "label": "Universal robust truth-aptness of…, from Quasi-realism: moral sentences can be TRUE_4… and 1 more",
   "flags": [
    "truncated"
   ]
@@ -8532,7 +8532,7 @@
   "kind": "argument",
   "id": "142d6218-de88-533c-9a87-6c69c546b803",
   "legacy_id": "CAUSE-OF-NECESSARY-BEING-FROM-PERFECTION",
-  "label": "Whatever causes the being of a NECESSARY_1 being causes its necessity, since its…, from perfection",
+  "label": "Whatever causes the being of a NECESSARY_3 being causes its necessity, since its…, from perfection",
   "flags": [
    "from-legacy-id",
    "truncated"
@@ -8542,7 +8542,7 @@
   "kind": "argument",
   "id": "30c06bc2-bf20-522a-b91b-18a67e347cec",
   "legacy_id": "CAUSE-OF-NECESSARY-BEING-FROM-NECESSITY-OF-BEING",
-  "label": "Whatever causes the being of a NECESSARY_1 being causes its necessity…, from necessity of being",
+  "label": "Whatever causes the being of a NECESSARY_3 being causes its necessity…, from necessity of being",
   "flags": [
    "from-legacy-id",
    "truncated"
@@ -8608,7 +8608,7 @@
   "kind": "argument",
   "id": "2a76d37d-1572-5f8c-b780-70dd555da539",
   "legacy_id": "GOD-MAXIMAL-FROM-PRIMARY-OF-BEING",
-  "label": "Whatever is GOD_4 is maximal in BEING_2, from primary of BEING_2",
+  "label": "Whatever is GOD_4 is maximal in BEING_4, from primary of BEING_4",
   "flags": [
    "from-legacy-id"
   ]
@@ -8798,7 +8798,7 @@
   "kind": "argument",
   "id": "f53dd124-1e36-5825-add7-181a52446635",
   "legacy_id": "MAXIMUM-FIRST-FROM-NECESSARY-ROOT",
-  "label": "Whatever is maximal in being is the first being, i.e. nothing other than it…, from NECESSARY_1 root",
+  "label": "Whatever is maximal in being is the first being, i.e. nothing other than it…, from NECESSARY_3 root",
   "flags": [
    "from-legacy-id",
    "truncated"
@@ -13339,7 +13339,7 @@
   "kind": "claim",
   "id": "77ac8a2a-0b7a-5e8a-be0b-49664f65f006",
   "legacy_id": "OCONNOR-DESTINY-ETHICS-NOT-TRUE-OR-FALSE",
-  "label": "Alex O'Connor, Destiny's Ethics Tested by…: A sentence that has no truth value is not TRUE_2",
+  "label": "Alex O'Connor, Destiny's Ethics Tested by…: A sentence that has no truth value is not TRUE_4",
   "flags": [
    "truncated"
   ]
@@ -13663,7 +13663,7 @@
   "kind": "claim",
   "id": "4db31058-d927-5b0b-8b56-9b335488f15d",
   "legacy_id": "ARIST-MET-1003A-BEING-SAID-PROS-HEN-A",
-  "label": "Aristotle, Metaphysics IV.2, 1003a33-b10: BEING_2 is said in many ways, but all in relation to one…",
+  "label": "Aristotle, Metaphysics IV.2, 1003a33-b10: BEING_4 is said in many ways, but all in relation to one…",
   "flags": [
    "truncated"
   ]
@@ -26186,7 +26186,7 @@
   "kind": "claim",
   "id": "8c7af84a-6a79-5b57-9f21-93caa7bbfc44",
   "legacy_id": "PLATO-PARM-131A-SPATIAL-DILEMMA",
-  "label": "Plato, Parmenides 131a: Every PARTICIPATION_3 is either allocation of the whole FORM_1 to a bearer…",
+  "label": "Plato, Parmenides 131a: Every PARTICIPATION_1 is either allocation of the whole FORM_1 to a bearer…",
   "flags": [
    "truncated"
   ]
@@ -27569,7 +27569,7 @@
   "kind": "claim",
   "id": "34148710-0f95-5e0b-b3f5-1c7c9496563b",
   "legacy_id": "AQUINAS-SCG-I-15-FIRST-NECESSARY-IS-FIRST-CAUSE",
-  "label": "Thomas Aquinas, Summa contra gentiles I.15: The first being NECESSARY_1 through itself is GOD_2…",
+  "label": "Thomas Aquinas, Summa contra gentiles I.15: The first being NECESSARY_3 through itself is GOD_2…",
   "flags": [
    "truncated"
   ]
@@ -28389,7 +28389,7 @@
   "kind": "claim",
   "id": "f8951495-107f-59da-aadf-e5f502e5ed0e",
   "legacy_id": "AQUINAS-ST-I-Q2-A3-NECESSITY-DICHOTOMY-A",
-  "label": "Thomas Aquinas, Summa theologiae I q.2 a.3…: Every NECESSARY_1 being either has the cause of its…",
+  "label": "Thomas Aquinas, Summa theologiae I q.2 a.3…: Every NECESSARY_3 being either has the cause of its…",
   "flags": [
    "truncated"
   ]
@@ -28652,7 +28652,7 @@
   "kind": "claim",
   "id": "885affcf-ef90-5288-9277-9a842c2e1263",
   "legacy_id": "AQUINAS-ST-I-Q2-A3-SOMETHING-NECESSARY-A",
-  "label": "Thomas Aquinas, Summa theologiae I q.2 a.3…: Something is NECESSARY_1: some being cannot not-be",
+  "label": "Thomas Aquinas, Summa theologiae I q.2 a.3…: Something is NECESSARY_3: some being cannot not-be",
   "flags": [
    "truncated"
   ]
@@ -28724,7 +28724,7 @@
   "kind": "claim",
   "id": "1600f379-0129-5180-8001-14d340b1e2cc",
   "legacy_id": "AQUINAS-ST-I-Q2-A3-NO-REGRESS-NECESSARIES-A",
-  "label": "Thomas Aquinas, Summa theologiae I q.2 a.3…: There is no infinite regress among NECESSARY_1 beings…",
+  "label": "Thomas Aquinas, Summa theologiae I q.2 a.3…: There is no infinite regress among NECESSARY_3 beings…",
   "flags": [
    "truncated"
   ]
@@ -28796,7 +28796,7 @@
   "kind": "claim",
   "id": "136282b0-3128-5d4b-b8bd-efe9914f3570",
   "legacy_id": "AQUINAS-ST-I-Q2-A3-CAUSE-OF-NECESSITY-NECESSARY-A",
-  "label": "Thomas Aquinas, Summa theologiae I q.2 a.3…: Whatever causes the necessity of a NECESSARY_1 being…",
+  "label": "Thomas Aquinas, Summa theologiae I q.2 a.3…: Whatever causes the necessity of a NECESSARY_3 being…",
   "flags": [
    "truncated"
   ]
@@ -28995,7 +28995,7 @@
   "kind": "claim",
   "id": "30a26aaa-48af-554f-9755-9530eed84a86",
   "legacy_id": "AQUINAS-ST-I-Q3-A5-AD2-APPROACH-ORDER-A",
-  "label": "Thomas Aquinas, Summa theologiae I q.3 a.5…: BEING_2 is graded by approach to a primary: the…",
+  "label": "Thomas Aquinas, Summa theologiae I q.3 a.5…: BEING_4 is graded by approach to a primary: the…",
   "flags": [
    "truncated"
   ]
@@ -31687,7 +31687,7 @@
   "kind": "definition",
   "id": "3c9fbe24-66c5-587e-9f7a-df0783510328",
   "legacy_id": "DEF-BEING-UNIVOCAL",
-  "label": "BEING_1: 'BEING_1' said of everything with one and the same ratio, so that all beings fall on one…",
+  "label": "BEING_3: 'BEING_3' said of everything with one and the same ratio, so that all beings fall on one…",
   "flags": [
    "truncated"
   ]
@@ -31976,7 +31976,7 @@
   "kind": "definition",
   "id": "f1f49212-b37b-5ead-8040-96bbeff01a3f",
   "legacy_id": "DEF-PLATONIC-EXPLANATION",
-  "label": "CAUSE_1: Explains f x q is the putative explanatory dependence of x being q on f, the Phaedo…",
+  "label": "CAUSE_5: Explains f x q is the putative explanatory dependence of x being q on f, the Phaedo…",
   "flags": [
    "truncated"
   ]
@@ -31985,7 +31985,7 @@
   "kind": "definition",
   "id": "fefbb205-07a2-595f-80d6-c6975c7cd185",
   "legacy_id": "DEF-PLATONIC-GENERATION-CAUSE",
-  "label": "CAUSE_2: Contrast and reuse: Timaeus.CausePrinciple asks for a CAUSE_2 of coming-to-be, with no…",
+  "label": "CAUSE_6: Contrast and reuse: Timaeus.CausePrinciple asks for a CAUSE_6 of coming-to-be, with no…",
   "flags": [
    "truncated"
   ]
@@ -37006,7 +37006,7 @@
   "kind": "definition",
   "id": "d77ab971-b9cb-5b31-85f7-7bf7f39fb237",
   "legacy_id": "DEF-NECESSARY-BEING",
-  "label": "NECESSARY_1, said of a being in the…: IsNecessary: x cannot not-be",
+  "label": "NECESSARY_3, said of a being in the…: IsNecessary: x cannot not-be",
   "flags": [
    "truncated"
   ]
@@ -38257,7 +38257,7 @@
   "kind": "definition",
   "id": "30672e93-1629-5da8-9ee7-e6aec3f6f623",
   "legacy_id": "DEF-PROCLUS-UNITY-PARTICIPATION",
-  "label": "PARTICIPATION_2: In the proposition-2 projection, Participates x one marks x participating in the…",
+  "label": "PARTICIPATION_3: In the proposition-2 projection, Participates x one marks x participating in the…",
   "flags": [
    "truncated"
   ]
@@ -39871,7 +39871,7 @@
   "kind": "definition",
   "id": "408fb3a5-02ea-53ca-a79d-32134c6cac69",
   "legacy_id": "DEF-PLATONIC-NONIDENTITY",
-  "label": "SEPARATION_2: Numerical SEPARATION_2 means f and the participating particular x are unequal in the…",
+  "label": "SEPARATION_4: Numerical SEPARATION_4 means f and the participating particular x are unequal in the…",
   "flags": [
    "truncated"
   ]
@@ -39880,7 +39880,7 @@
   "kind": "definition",
   "id": "0e46bfe6-5b88-5209-bb7c-de08c176b7fb",
   "legacy_id": "DEF-THIRD-MAN-PARTICIPANT-NONIDENTITY",
-  "label": "SEPARATION_2: ParticipantNonidentity quantifies over every admitted quality q, every Form f of q…",
+  "label": "SEPARATION_5: ParticipantNonidentity quantifies over every admitted quality q, every Form f of q…",
   "flags": [
    "truncated"
   ]
@@ -41207,7 +41207,7 @@
   "kind": "definition",
   "id": "543c2ef3-ff28-55bd-8442-1906661502bc",
   "legacy_id": "DEF-TRUTH-ROBUST",
-  "label": "TRUE_2, in the robust sense: Truth as a substantive property: a sentence is TRUE_2 when it…",
+  "label": "TRUE_4, in the robust sense: Truth as a substantive property: a sentence is TRUE_4 when it…",
   "flags": [
    "truncated"
   ]
@@ -41216,7 +41216,7 @@
   "kind": "definition",
   "id": "bfb442ed-de24-5be7-92fa-838b93157c91",
   "legacy_id": "DEF-TRUTH-MINIMAL",
-  "label": "TRUE_3, in the minimal sense: To call 'p' TRUE_3 is just to assert p: '\"p\" is TRUE_3' is…",
+  "label": "TRUE_5, in the minimal sense: To call 'p' TRUE_5 is just to assert p: '\"p\" is TRUE_5' is…",
   "flags": [
    "truncated"
   ]
@@ -42753,7 +42753,7 @@
   "kind": "inference",
   "id": "0f1dfc38-d1e1-5e8c-9c6b-bd76f1eb22c7",
   "legacy_id": "INF-NECESSARY-BEING-IN-ACT-FROM-INCORRUPTIBILITY",
-  "label": "A NECESSARY_1 being, one that cannot not-be, is in act as to being, by Necessary is incorruptible…",
+  "label": "A NECESSARY_3 being, one that cannot not-be, is in act as to being, by Necessary is incorruptible…",
   "flags": [
    "truncated"
   ]
@@ -44323,7 +44323,7 @@
   "kind": "inference",
   "id": "7580a5b3-68e7-598d-a614-d54d349ed1af",
   "legacy_id": "INF-APPROACH-TO-PRIMARY-FROM-DEGREE-MEASURE",
-  "label": "BEING_2 is graded by approach to a primary: the primary has…, by Transport of strict order…",
+  "label": "BEING_4 is graded by approach to a primary: the primary has…, by Transport of strict order…",
   "flags": [
    "truncated"
   ]
@@ -45135,7 +45135,7 @@
   "kind": "inference",
   "id": "46779675-cb34-5200-8cb4-67cbc17f6b41",
   "legacy_id": "INF-BRIDGE-TERTIA-NECESSITY-CAUSE-OR-NOT-FROM-EXCLUDED-MIDDLE",
-  "label": "Every NECESSARY_1 being either has the cause of its necessity from…, by Universal-instantiation",
+  "label": "Every NECESSARY_3 being either has the cause of its necessity from…, by Universal-instantiation",
   "flags": [
    "truncated"
   ]
@@ -45436,7 +45436,7 @@
   "kind": "inference",
   "id": "9b500c7e-0706-546f-9648-14149c02a84c",
   "legacy_id": "INF-STRENGTH-CAUSE-DELTA-FORWARD",
-  "label": "Every generated thing that causes itself has a CAUSE_2 distinct from…, by Typed strength comparison",
+  "label": "Every generated thing that causes itself has a CAUSE_6 distinct from…, by Typed strength comparison",
   "flags": [
    "truncated"
   ]
@@ -47587,7 +47587,7 @@
   "kind": "inference",
   "id": "4e450ba6-33d6-5924-85d4-e992f3b931e4",
   "legacy_id": "INF-QUARTA-VIA-HOMOGENEOUS-SCALE-GIVES-NO-CAUSE-OF-BEING",
-  "label": "Formal fact: a homogeneous scale of BEING_1 with a greatest element does…, by Model-construction",
+  "label": "Formal fact: a homogeneous scale of BEING_3 with a greatest element does…, by Model-construction",
   "flags": [
    "truncated"
   ]
@@ -48086,7 +48086,7 @@
   "kind": "inference",
   "id": "9548bf3e-d960-5929-a5de-ee54602cc5ca",
   "legacy_id": "INF-TERTIA-VIA-MAXIME-ENS-CAUSES-BEING-OF-NECESSARY",
-  "label": "If a per se NECESSARY_1 being were other than the maximum in being…, by Universal-instantiation",
+  "label": "If a per se NECESSARY_3 being were other than the maximum in being…, by Universal-instantiation",
   "flags": [
    "truncated"
   ]
@@ -49370,7 +49370,7 @@
   "kind": "inference",
   "id": "7f52ac39-9964-5693-8488-41e8f5401011",
   "legacy_id": "INF-NECESSARY-ROOT-PER-SE-FROM-GROUNDING",
-  "label": "NECESSARY_1-being node, per se reading: there is an actual root n that is…, by Box-diamond duality…",
+  "label": "NECESSARY_3-being node, per se reading: there is an actual root n that is…, by Box-diamond duality…",
   "flags": [
    "truncated"
   ]
@@ -49379,7 +49379,7 @@
   "kind": "inference",
   "id": "5fe060c3-b250-5e6a-8c62-c1fb0d9f8f59",
   "legacy_id": "INF-NECESSARY-ROOT-BOX-K-STRENGTHENS-TERTIA-VIA",
-  "label": "NECESSARY_1-being node, tertia via reading: there is an actual root n…, by Box-diamond duality…",
+  "label": "NECESSARY_3-being node, tertia via reading: there is an actual root n…, by Box-diamond duality…",
   "flags": [
    "truncated"
   ]
@@ -49388,7 +49388,7 @@
   "kind": "inference",
   "id": "2bb78cf0-14a9-503b-867c-24c8a648c1c7",
   "legacy_id": "INF-NECESSARY-ROOT-PER-SE-STRENGTHENS-TERTIA-VIA",
-  "label": "NECESSARY_1-being node, tertia via reading: there is an actual root n…, by Conjunction elimination",
+  "label": "NECESSARY_3-being node, tertia via reading: there is an actual root n…, by Conjunction elimination",
   "flags": [
    "truncated"
   ]
@@ -50159,7 +50159,7 @@
   "kind": "inference",
   "id": "4fe42908-685e-5266-aec2-2492312e99b3",
   "legacy_id": "INF-EMOTIVISM-EXCLUDES-EXTERNAL-EVIL-PREMISE",
-  "label": "On EMOTIVISM_1 and its bridges, the man-made-evil premise is not TRUE_2, so the…, by Modus-ponens",
+  "label": "On EMOTIVISM_1 and its bridges, the man-made-evil premise is not TRUE_4, so the…, by Modus-ponens",
   "flags": [
    "truncated"
   ]
@@ -50755,7 +50755,7 @@
   "kind": "inference",
   "id": "8a75afd1-0a54-5c03-ac39-b51cb255b9ad",
   "legacy_id": "INF-NECESSARY-BEING-IN-ACT-CONTROLS",
-  "label": "One-being, one-respect interpretations in which the being is NECESSARY_1, by Explicit finite…",
+  "label": "One-being, one-respect interpretations in which the being is NECESSARY_3, by Explicit finite…",
   "flags": [
    "truncated"
   ]
@@ -54852,7 +54852,7 @@
   "kind": "inference",
   "id": "4ae223f9-e02e-5eb3-9fa7-199e73d5071e",
   "legacy_id": "INF-CAUSE-OF-NECESSARY-BEING-FROM-PERFECTION",
-  "label": "Whatever causes the being of a NECESSARY_1 being causes its…, by Universal instantiation…",
+  "label": "Whatever causes the being of a NECESSARY_3 being causes its…, by Universal instantiation…",
   "flags": [
    "truncated"
   ]
@@ -54861,7 +54861,7 @@
   "kind": "inference",
   "id": "fe4f35c8-dc1e-5ca9-bb4a-5125897ea029",
   "legacy_id": "INF-CAUSE-OF-NECESSARY-BEING-FROM-NECESSITY-OF-BEING",
-  "label": "Whatever causes the being of a NECESSARY_1 being causes its…, by Universal instantiation… (2)",
+  "label": "Whatever causes the being of a NECESSARY_3 being causes its…, by Universal instantiation… (2)",
   "flags": [
    "duplicate",
    "truncated"
@@ -58752,7 +58752,7 @@
   "kind": "relation",
   "id": "7a48879c-3284-5b66-b957-dee876f04012",
   "legacy_id": "REL-NECESSARY-ROOT-PER-SE-STRENGTHENS-TERTIA-VIA",
-  "label": "NECESSARY_1-being node, per se reading… strengthens NECESSARY_1-being node, tertia via…",
+  "label": "NECESSARY_3-being node, per se reading… strengthens NECESSARY_3-being node, tertia via…",
   "flags": [
    "truncated"
   ]
@@ -58770,7 +58770,7 @@
   "kind": "relation",
   "id": "811c894c-747f-5d46-82c0-809991d454e9",
   "legacy_id": "REL-NECESSARY-ROOT-BOX-K-STRENGTHENS-TERTIA-VIA",
-  "label": "Necessary-being node, possibilist K… strengthens NECESSARY_1-being node, tertia via…",
+  "label": "Necessary-being node, possibilist K… strengthens NECESSARY_3-being node, tertia via…",
   "flags": [
    "truncated"
   ]
@@ -60123,7 +60123,7 @@
   "kind": "relation",
   "id": "d74d3f60-9bb9-5c71-8f25-4852e29a0def",
   "legacy_id": "REL-PARM-ATTACK-WHOLE-PART",
-  "label": "The spatial whole-or-proper-part…, from… attacks Every PARTICIPATION_3 is either allocation…",
+  "label": "The spatial whole-or-proper-part…, from… attacks Every PARTICIPATION_1 is either allocation…",
   "flags": [
    "truncated"
   ]
@@ -60422,7 +60422,7 @@
   "kind": "relation",
   "id": "bc03c865-21e0-5905-8a60-33850d69cfde",
   "legacy_id": "REL-AQUINAS-SCG-I-15-FIRST-NECESSARY-IS-FIRST-CAUSE-SUPPORTS-NECESSARY-BEING-HAS-BEING",
-  "label": "Thomas Aquinas, Summa contra gentiles I.15… supports A NECESSARY_1 being, one that cannot…",
+  "label": "Thomas Aquinas, Summa contra gentiles I.15… supports A NECESSARY_3 being, one that cannot…",
   "flags": [
    "truncated"
   ]
@@ -60431,7 +60431,7 @@
   "kind": "relation",
   "id": "120b03fb-fa83-57d3-b5d5-8942470f3b1e",
   "legacy_id": "REL-AQUINAS-SCG-I-15-FIRST-NECESSARY-IS-FIRST-CAUSE-SUPPORTS-CAUSE-OF-NECESSARY-BEING-CAUSES-ITS-NECESSITY",
-  "label": "Thomas Aquinas, Summa contra gentiles I.15… supports Whatever causes the being of a NECESSARY_1…",
+  "label": "Thomas Aquinas, Summa contra gentiles I.15… supports Whatever causes the being of a NECESSARY_3…",
   "flags": [
    "truncated"
   ]
@@ -64764,7 +64764,7 @@
   "kind": "statement",
   "id": "82286a91-a610-52d2-9f28-2cc459a75ac7",
   "legacy_id": "STMT-BEING-GRADED-BY-APPROACH-TO-A-PRIMARY",
-  "label": "BEING_2 is graded by approach to a primary: the primary has BEING_2, and one thing is more a…",
+  "label": "BEING_4 is graded by approach to a primary: the primary has BEING_4, and one thing is more a…",
   "flags": [
    "truncated"
   ]
@@ -66848,7 +66848,7 @@
   "kind": "statement",
   "id": "d483248e-677b-5120-989c-ccc30debac75",
   "legacy_id": "STMT-NECESSARY-BEING-IN-ACT-OF-NECESSITY",
-  "label": "Every NECESSARY_1 being is in act in a respect nec, its necessity, read as a perfection it actually…",
+  "label": "Every NECESSARY_3 being is in act in a respect nec, its necessity, read as a perfection it actually…",
   "flags": [
    "truncated"
   ]
@@ -66857,7 +66857,7 @@
   "kind": "statement",
   "id": "09cbec38-b5a3-5e2b-989e-daa3dbb195d5",
   "legacy_id": "STMT-PARM-SPATIAL-DILEMMA",
-  "label": "Every PARTICIPATION_3 is either allocation of the whole FORM_1 to a bearer or allocation of one of…",
+  "label": "Every PARTICIPATION_1 is either allocation of the whole FORM_1 to a bearer or allocation of one of…",
   "flags": [
    "truncated"
   ]
@@ -67202,7 +67202,7 @@
   "kind": "statement",
   "id": "5c2aeb5a-042c-5fd6-999c-10ac39de6834",
   "legacy_id": "STMT-SELF-CAUSING-GENERATED-ALTERNATIVE-CAUSE",
-  "label": "Every generated thing that causes itself has a CAUSE_2 distinct from itself; that alternative…",
+  "label": "Every generated thing that causes itself has a CAUSE_6 distinct from itself; that alternative…",
   "flags": [
    "truncated"
   ]
@@ -69409,7 +69409,7 @@
   "kind": "statement",
   "id": "2e32e30c-d88d-5695-ae86-41f21b459966",
   "legacy_id": "STMT-CAUSE-READINGS-EXACT-SELF-CAUSE-DELTA",
-  "label": "For every shared entity type with decidable equality, generation predicate and CAUSE_2 relation…",
+  "label": "For every shared entity type with decidable equality, generation predicate and CAUSE_6 relation…",
   "flags": [
    "truncated"
   ]
@@ -69761,7 +69761,7 @@
   "kind": "statement",
   "id": "d76abd3e-6b06-52d0-994f-c819bed63897",
   "legacy_id": "STMT-MODAL-NECESSARY-BEING-HAS-BEING",
-  "label": "For the supplied Profile and selected world, the OLD NECESSARY_1-being-to-act proposition…",
+  "label": "For the supplied Profile and selected world, the OLD NECESSARY_3-being-to-act proposition…",
   "flags": [
    "truncated"
   ]
@@ -69959,7 +69959,7 @@
   "kind": "statement",
   "id": "a3e0cd2b-94db-52b2-a187-da1377b22117",
   "legacy_id": "STMT-HOMOGENEOUS-SCALE-GIVES-NO-CAUSE-OF-BEING",
-  "label": "Formal fact: a homogeneous scale of BEING_1 with a greatest element does not yield that the maximum…",
+  "label": "Formal fact: a homogeneous scale of BEING_3 with a greatest element does not yield that the maximum…",
   "flags": [
    "truncated"
   ]
@@ -71108,7 +71108,7 @@
   "kind": "statement",
   "id": "684decd1-fa62-59d5-ad0f-302765670d3e",
   "legacy_id": "STMT-MAXIMUM-IN-BEING-CAUSES-BEING-OF-ANOTHER-NECESSARY",
-  "label": "If a per se NECESSARY_1 being were other than the maximum in being, the maximum would cause its…",
+  "label": "If a per se NECESSARY_3 being were other than the maximum in being, the maximum would cause its…",
   "flags": [
    "truncated"
   ]
@@ -72802,7 +72802,7 @@
   "kind": "statement",
   "id": "478e6119-f52b-5b9b-85f5-9008b5fb8dfc",
   "legacy_id": "STMT-CAUSE-READINGS-SELF-ONLY-SEPARATOR",
-  "label": "In the specified Bool setting only false is generated and the CAUSE_2 relation is identity: the…",
+  "label": "In the specified Bool setting only false is generated and the CAUSE_6 relation is identity: the…",
   "flags": [
    "truncated"
   ]
@@ -72811,7 +72811,7 @@
   "kind": "statement",
   "id": "f8ce97fe-1ebb-54dc-b96e-26cf9612b823",
   "legacy_id": "STMT-CAUSE-READINGS-DELTA-NOT-CONDITIONAL-RESTATEMENT",
-  "label": "In the specified Bool setting, the implication from broad to distinct CAUSE_2 is vacuously true…",
+  "label": "In the specified Bool setting, the implication from broad to distinct CAUSE_6 is vacuously true…",
   "flags": [
    "truncated"
   ]
@@ -74425,7 +74425,7 @@
   "kind": "statement",
   "id": "c639d164-4981-5b2b-bcf3-d6d7a5d5937f",
   "legacy_id": "STMT-NECESSARY-ROOT-PER-SE",
-  "label": "NECESSARY_1-being node, per se reading: there is an actual root n that is God, the one God, and has…",
+  "label": "NECESSARY_3-being node, per se reading: there is an actual root n that is God, the one God, and has…",
   "flags": [
    "truncated"
   ]
@@ -74434,7 +74434,7 @@
   "kind": "statement",
   "id": "32a2f51c-a630-56a0-acc3-800637c18253",
   "legacy_id": "STMT-NECESSARY-ROOT-TERTIA-VIA",
-  "label": "NECESSARY_1-being node, tertia via reading: there is an actual root n that is God, the one God, and…",
+  "label": "NECESSARY_3-being node, tertia via reading: there is an actual root n that is God, the one God, and…",
   "flags": [
    "truncated"
   ]
@@ -75391,7 +75391,7 @@
   "kind": "statement",
   "id": "debe46da-d5e7-5f92-b499-90bb076eb1aa",
   "legacy_id": "STMT-EMOTIVISM-INCONSISTENT-WITH-EXTERNAL-EVIL-PREMISE",
-  "label": "On EMOTIVISM_1 and its bridges, the man-made-evil premise is not TRUE_2, so the external form…",
+  "label": "On EMOTIVISM_1 and its bridges, the man-made-evil premise is not TRUE_4, so the external form…",
   "flags": [
    "truncated"
   ]
@@ -79422,7 +79422,7 @@
   "kind": "statement",
   "id": "d77d31cf-32db-58bf-af1f-4344dc26b51a",
   "legacy_id": "STMT-PLATONIC-COSMOS-EXEMPLAR",
-  "label": "The cosmos imitates a stable intelligible exemplar; the exemplar is not identified with its CAUSE_2…",
+  "label": "The cosmos imitates a stable intelligible exemplar; the exemplar is not identified with its CAUSE_6…",
   "flags": [
    "truncated"
   ]
@@ -80314,7 +80314,7 @@
   "kind": "statement",
   "id": "651a68d4-a36e-5237-925b-ffdedcf41144",
   "legacy_id": "STMT-NECESSITY-CONSISTS-IN-BEING",
-  "label": "The necessity of every NECESSARY_1 being consists in the respect of being: its necessity is the…",
+  "label": "The necessity of every NECESSARY_3 being consists in the respect of being: its necessity is the…",
   "flags": [
    "truncated"
   ]
@@ -82149,7 +82149,7 @@
   "kind": "statement",
   "id": "1be43c11-bd47-526a-baf1-c99baa2fc1eb",
   "legacy_id": "STMT-NO-INFINITE-REGRESS-IN-CAUSED-NECESSARIES",
-  "label": "There is no infinite regress among NECESSARY_1 beings that have the cause of their necessity from…",
+  "label": "There is no infinite regress among NECESSARY_3 beings that have the cause of their necessity from…",
   "flags": [
    "truncated"
   ]
@@ -83752,7 +83752,7 @@
   "kind": "statement",
   "id": "3c468121-b8fe-5342-a1ab-d35009e5fdd4",
   "legacy_id": "STMT-CAUSE-OF-NECESSARY-BEING-CAUSES-ITS-NECESSITY",
-  "label": "Whatever causes the being of a NECESSARY_1 being causes its necessity, since its necessity is the…",
+  "label": "Whatever causes the being of a NECESSARY_3 being causes its necessity, since its necessity is the…",
   "flags": [
    "truncated"
   ]
@@ -84847,7 +84847,7 @@
   "kind": "result",
   "id": "f2f3d880-51b5-5cb8-b9d5-ed7fc74d3ec3",
   "legacy_id": "AQUINAS-ST-I-Q2-A3-TERTIA-VIA-NECESSARY-BEING",
-  "label": "Something is NECESSARY_1: some being cannot not-be, via necessary being",
+  "label": "Something is NECESSARY_3: some being cannot not-be, via necessary being",
   "flags": [
    "untagged-sense"
   ]
