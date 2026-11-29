@@ -6,5 +6,5 @@
   "forms": [
     "checkpoints"
   ],
-  "gloss": "A saved, reviewable stage of work, such as a pushed commit or merged PR."
+  "gloss": "A stage at which progress is checked or recorded, such as a stage in a practical specification, or a pushed commit or merged PR."
 }
