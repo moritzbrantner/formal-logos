@@ -1,0 +1,11 @@
+{
+  "id": "2c5dc1a7-7881-4e40-8e95-8fd538dbc004",
+  "label": "Test fixed sufficient reason records against the B2 causal bridge",
+  "argument_id": "b7a76672-66f9-444b-9a84-38481954aad4",
+  "challenge_module": "TruthCore.Results.Explanation.B2IndependentWarrant.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.B2IndependentWarrant.Solution",
+  "theorem": "TruthCore.Results.Explanation.B2IndependentWarrant.independentReasonControls",
+  "comparator_config": "results/2c5dc1a7-7881-4e40-8e95-8fd538dbc004/comparator.json",
+  "status": "solution-present",
+  "description": "Strengthens the earlier sound-token omission control with fixed non-copy content and a whole worldwise-sufficient record for a contingent target. The externally borne content and ground are defined without esse-causation. This tests the missing BX2 commitment; it does not refute BX2 or discharge any root premise."
+}

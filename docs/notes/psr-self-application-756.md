@@ -648,6 +648,171 @@ the admitted tokens and leaves the relation of reasons to causes open, and `608a
 conditional support for B2. Its warrant is that of the reason premises under the
 intended, non-collapsing reading of "reason", which no Lean constraint enforces.
 
+### Independent reason warrant and grounding actuality (2026-11-29)
+
+**Assessment.** The converse obstacle for `19260537` is resolved, and the
+reason-to-cause question has a stronger structural test. Neither supplies new
+independent evidence for universal B2. The existing positive case for existential
+explanation remains relevant; the particular passage from explanation to
+CAUSE_2 remains open. This does not withdraw the two reason routes or add
+`restates_conclusion` markers. This successor to #2232 is recorded in
+[attempt 96c9c2f5](../../corpus/attempts/96c9c2f5-2258-4365-85d8-0d857d7376d1.json).
+
+**Keep the explanatory standards separate.** `ExistencePSR.Sound` (`70fccbe6`)
+requires only that the explained individual exists. Coverage `608a262d` adds
+an admitted reason for each contingent individual. Neither gives relevant,
+noncircular explanatory content. The existing
+`IntrinsicReasonBoundary.ActualRecord`, now linked by definition `d3a7d5e1`,
+retains a nonempty whole contributor/enabler record, actual truth and
+`WorldwiseSufficient` (`823ed8cf`). The latter is modal consequence in one
+accessibility frame. It still does not certify that the record genuinely
+explains existence, is metaphysically complete or avoids all presupposition.
+These are distinct tests; naming an admission relation "adequate" would not
+settle the missing interpretation.
+
+**Matched controls with independently specified content.** Result `2c5dc1a7`,
+`TruthCore.Results.Explanation.B2IndependentWarrant.independentReasonControls`,
+uses the shared causality frame and the existing whole-record definition.
+The three states have profiles `q ∧ p`, `p ∧ ¬q`, and `¬p ∧ ¬q`, where `p`
+is this same target's existence. The external bearer exists in all states.
+The full record has one `q` ingredient and no enablers: it is actual,
+worldwise sufficient and neither the target existence-fact label nor modally
+equivalent to that fact. The reason relation, ontology, content valuation and
+one-way actual grounding edge stay fixed while CAUSE_2 alone changes.
+
+In both assignments Sound, local reason coverage, BX1, external availability
+and actual-grounding coverage hold; B2 and BX2 hold exactly in the assignment
+with the external esse-cause. Retagging the ingredient as intrinsic preserves
+the actual sufficient record and coverage while losing BX1 and external
+availability. This is a varying nature-tagged feature, **not** an independently
+available essence. Deleting reason admission leaves existence unchanged and
+Sound vacuous while coverage fails, even with the causal edge restored.
+This last control records absence of admitted tokens, not a metaphysical
+verdict that the target is brute. These strengthen the earlier
+`FoundationalExistenceApplications.soundOccasionWithoutEsseCause` test;
+they do not replace it with an alleged real noncausal explanation. In
+particular strict `q → p` does not rule out every hidden presupposition in `q`.
+
+**What forces a cause.** The sufficient existing reason route is precisely
+coverage `608a262d`, external availability `6bac95a7`, and BX2 `0e44041e`
+(`093cc339`). Universal BX1 `6c6191dc` is stronger than that route needs:
+intrinsic contributions may coexist with an external reason. Sound and modal
+sufficiency do not discharge BX2. A relevant independent account would have
+to show why an actual external reason bears causal responsibility for the
+target's being, rather than only being true, entailing the target or being an
+existing ground under a selected relation. No such identification follows
+from the new finite controls.
+
+B2 concerns the mode-unspecified CAUSE_2, not efficient production alone.
+As the existing `EsseCauseEfficiency` distinction records, formal,
+constitutive, exemplar or final responsibility can inhabit that broad slot.
+Thus a non-efficient account need not deny B2. A rival to BX2 must deny the
+relevant CAUSE_2 responsibility, not merely an efficient agent. The matched
+causal frame still has empty `history.ontic.Causes` and strict `GivesAt`.
+The independently open `CausingAnothersEsseIsEfficient` bridge is tenseless;
+it does not itself identify a here-and-now efficient relation or strict
+giving. The latter also needs a bridge such as `CausesOfBeingConcur`.
+
+**The exact grounding obstacle.** Result `8158d1e1`,
+`B2IndependentWarrant.groundingActuality`, proves that existentially choosing
+`concrete` and `grounds` for the three premises of `19260537` is equivalent
+to the already registered `ContingentHasActualEsseGiverAt` (`2f9b4acb`):
+every contingent target has a distinct CAUSE_2 of its esse **existing at that
+same world**. The forward proof retains the ground's actuality from closure.
+The converse chooses all beings concrete and grounds as distinct esse-causes;
+it is a formal causal witness, not an intended account of grounding.
+
+Plain B2 is insufficient. The existing `ReceivedEsseActualGiver` absent-source
+certificate gives a contingent actual target and B2 without an actual giver;
+the new proof consequently rules out **every** choice of the grounding
+bundle there. This is an omission control, not a claim that absent things can
+productively cause. The existing `UnitingCausesPresent` premise (`7ce040a2`)
+repairs the converse from B2. It is sufficient, not necessary: the exact
+endpoint requires one actual witness per contingent target, whereas presence
+makes every relevant distinct cause actual. Actuality closes this formal
+gap; it supplies no independent ground-to-cause warrant.
+
+**Positive warrant and substantive resistance.** The strongest clean
+intrinsic exclusion is already proved by
+`BruteFoundationExplanations.contingentExcludesNecessaryNecessitatingReason`:
+a complete reason that necessarily obtains and necessitates this individual's
+existence conflicts with its contingency. It does not exclude an intrinsically
+contingent feature, an essential conditional about an instantiated individual,
+or a nonnecessitating reason. The same restriction applies to a proposed
+necessary divine reason if it necessitates this particular contingent effect.
+The [intrinsic-reason investigation](intrinsic-existence-reason-1595.md)
+distinguishes a nature's content from its instantiation; the
+[underived-essence analysis](underived-essence-identity.md#the-strongest-positive-inference-and-its-actual-depth)
+spells out the positive case and its limits.
+
+Spinoza's I8 note II and I11 second proof (pinned Elwes passage `b1fe3948`)
+give a useful instantiation test: the nature of a triangle or of humanity
+does not by itself account for these actual instances. But the nature-or-
+external exhaustion and the demand for reasons are substantive commitments
+there; "cause or reason" does not establish the modern BX2 identification.
+
+An incomplete description of a nature does leave a real why-question about
+its instantiation. That supports seeking an adequate account; existence of
+the question alone does not prove universal coverage. An independently
+identified productive reception supports a causal explanation, and
+`e60831c7` excludes productive self-origination under its four explicit
+priority/order premises. But a nonproductive intrinsic explanation or a
+persistence law is not thereby excluded. Inferring productive receipt merely
+from modal contingency would borrow the bridge under investigation.
+
+The strongest external and grounding rivals propose constitutive, qualitative
+or global content, not an empty reason flag. They owe a relevant full account
+of this individual's actual existence without covertly presupposing it.
+Success in explaining properties or events alone does not establish that
+application. Conversely, describing the target as "received" cannot establish
+causal contribution before that application is justified. The prior
+[adequacy investigation](explanatory-adequacy-750.md) distinguishes a genuinely
+relevant explanation from a determining full basis and records why an
+existential ingredient of a ground is not the entire ground. Necessitation
+must not be imposed selectively on nonpersonal candidates while waived for
+personal candidates. These are substantive scope burdens; the controls do
+not establish a metaphysically possible counterexample to BX2.
+
+The recorded Dasgupta reading makes this concrete: §9, p.397 requires at
+least one existential ingredient (`79af86ea`), while note 44, p.415 considers
+qualitative grounds that challenge that additional requirement. Fact-grounding
+does not by itself supply a numerically distinct existing bearer as source.
+Autonomous facts are proposed as not apt for grounding, rather than as
+self-producing facts; their necessity and complete-ground necessitation are
+separate commitments. These are reused findings of the earlier reading, not
+a new source adjudication or a demonstrated noncausal counterexample.
+
+A restricted brute-foundation account challenges coverage, or claims a
+principled class of facts not apt for grounding. It need not predict arbitrary
+new existents or destroy derivative explanations. It owes an independently
+motivated exemption or stopping rule; "fundamental" and "necessary" alone
+do not provide one. The existing parity arguments prevent an uneven demand
+for reasons, but do not produce reasons or convert them into causes.
+Accordingly the broader investigation's qualified motivation for genuine
+existential explanation cannot simply be counted again as evidence for BX2.
+
+**Connection and next test.** B2 remains on the same-mover necessity route
+`8cc169e3`, with B0/B1/B3 unchanged. The new results are typed `tests` of B2,
+BX2 and the actual-giver endpoint; they discharge none of those premises.
+The next discriminating task is to specify one candidate complete explanation
+of the independently selected first mover's existence, keeping its bearer,
+full basis and explanatory direction fixed. Determine whether its success
+requires CAUSE_2 responsibility, using the same standard for intrinsic,
+global/qualitative and personal nonnecessitating accounts. If it does, justify
+that application and the cause-to-priority bridge needed on this root route.
+If it does not, defend its explanatory adequacy without causal labels. Another
+arbitrary relation assignment, or another equivalent premise bundle, would
+not answer that question. Current independent warrant for universal B2 is
+therefore unchanged; the progress is an exact actuality result and a sharper
+test of the remaining explanatory commitment.
+
+The existing library theorem
+`FoundationalExistenceApplications.necessityFromCauseForFirstMover` already
+restricts the causal-coverage premise to the class of first unmoved movers
+and uses it for the selected witness. It leaves the other priority, actuality
+and first-mover premises intact and takes pure actuality as a premise. It is
+not a newly registered result or evidence for that narrower causal coverage.
+
 ### The rival at full strength
 
 `b36104ba`: some being contingent at w has no distinct CAUSE_2 of its esse and no

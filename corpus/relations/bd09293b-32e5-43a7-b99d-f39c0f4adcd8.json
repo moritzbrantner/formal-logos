@@ -1,0 +1,10 @@
+{
+  "id": "bd09293b-32e5-43a7-b99d-f39c0f4adcd8",
+  "label": "Grounding actuality characterization tests the strength of B2",
+  "subject_kind": "result",
+  "subject_id": "8158d1e1-ce9f-4cfa-90fd-2c7428c07706",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8a8d00e9-12b6-4cf0-b662-431cc4addd49",
+  "note": "The certificate includes a nonvacuous B2 instance with no selectable grounding bundle. It tests the proposed converse, not B2's truth or independent warrant."
+}

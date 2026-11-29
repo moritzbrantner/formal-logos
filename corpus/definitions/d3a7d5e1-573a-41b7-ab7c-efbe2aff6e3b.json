@@ -1,0 +1,9 @@
+{
+  "id": "d3a7d5e1-573a-41b7-ab7c-efbe2aff6e3b",
+  "label": "Actual full candidate existence-reason record",
+  "term": "actual full candidate existence-reason record",
+  "definition": "An admitted JointGroups record whose effect is the positive existence fact of the selected individual, with a nonempty full member set, every member true at the selected world, that individual existing there, and the entire record worldwise sufficient for its existence. Members retain both contributors and enabling conditions; a nature or external tag alone supplies no explanation.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.IntrinsicReasonBoundary.ActualRecord",
+  "note": "Registers the existing analyst definition without changing it. Worldwise sufficiency is 823ed8cf-b0e7-4c16-896f-451654e72be0. This is a candidate record, not a certificate of genuine explanation or an independently existing essence. Nonempty actual membership and modal entailment leave relevance, explanatory direction, full metaphysical completeness and application to reality open."
+}

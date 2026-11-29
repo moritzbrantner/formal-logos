@@ -1,0 +1,82 @@
+[batch]
+vocab = "TruthCore.Explanation.B2GroundingActuality"
+results = "TruthCore.Results.Explanation.B2IndependentWarrant"
+
+[[statement]]
+id = "f20833cb-5d0b-43e3-ba3b-2558c8baa143"
+label = "The selectable B2 grounding bundle requires an actual distinct CAUSE_2"
+lean = "Certificate"
+paraphrase = "Analyst scope certificate, with no metaphysical possibility or independent warrant claim. For every shared causality frame and selected world, existential closure of the exact three grounding premises of result 19260537 is equivalent to the existing actual-giver endpoint: every contingent bearer has a numerically distinct CAUSE_2 of its esse existing at that same world. B2 plus the existing UnitingCausesPresent premise supplies such a bundle. In the existing absent-source frame the contingent target exists and B2 holds, but no selectable grounding bundle exists and the presence premise fails. The converse uses a deliberately causal grounding witness; it is not an intended interpretation and warrants no restatement marker. The presence premise is sufficient and stronger than necessary: the endpoint needs one present witness per contingent target, not actuality of every cause."
+definitions = ["4e427ad0-6a5e-448c-9767-de3901fe5f74", "32606882-e6e0-43b5-8c81-3b2afd3473e0", "211a6432-8b8f-53ed-85e3-75173bb15b24", "008cb21a-256c-5a90-822c-acd4591d699a", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "e1ff44df-ed97-5990-8424-1abd720f23ea", "afc7a0c6-0b7d-5a08-b406-3ecad83e36ca"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "623ddbf6-9683-5361-bae4-e348a00ec680", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "35fa7162-6cb3-52e1-ac5b-66afc318c74f", "7507d645-874d-5434-add8-2f49c2801d36", "896d4cb9-3c62-5230-a499-f23feae9d204"]
+
+[[argument]]
+id = "7089c966-ff38-4e1b-9283-795433b4c875"
+label = "Characterize the actual-cause content of the B2 grounding bundle"
+theorem = "groundingActuality"
+premises = []
+conclusion = "f20833cb-5d0b-43e3-ba3b-2558c8baa143"
+sense_mixing_control = true
+axioms = []
+rule = "Retain the actual grounding witness, construct the converse witness, and reuse the absent-source control"
+meaning = "The forward direction keeps the same existing ground returned by closure when applying the ground-to-cause bridge. The reverse direction chooses all beings concrete and grounding as distinct esse-causation. Compose the existing presence interface for a sufficient converse from B2. Reuse the registered absent-source countermodel to refute every selectable grounding bundle there. These are formal scope facts, not an additional argument for B2 or an intended causal analysis of grounding."
+description = "Resolves the precise 19260537 converse obstacle without altering that theorem, its premises, or the decision against inappropriate restatement markers. Reuses the actual-giver proposition and absent-source certificate; no new metaphysical countermodel is asserted."
+
+[[relation]]
+id = "bd09293b-32e5-43a7-b99d-f39c0f4adcd8"
+label = "Grounding actuality characterization tests the strength of B2"
+subject_kind = "result"
+subject_id = "7089c966-ff38-4e1b-9283-795433b4c875"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8a8d00e9-12b6-4cf0-b662-431cc4addd49"
+note = "The certificate includes a nonvacuous B2 instance with no selectable grounding bundle. It tests the proposed converse, not B2's truth or independent warrant."
+
+[[relation]]
+id = "b6ef1d54-4c6f-4502-8df6-31f9ab306661"
+label = "Grounding actuality characterization tests the actual-giver endpoint"
+subject_kind = "result"
+subject_id = "7089c966-ff38-4e1b-9283-795433b4c875"
+predicate = "tests"
+object_kind = "statement"
+object_id = "2f9b4acb-4bd5-4adb-91ac-8935f46f2e69"
+note = "Exact characterization of the existentially quantified grounding bundle by the existing actual-giver endpoint, retaining frame, world and witness."
+
+[[statement]]
+id = "abd33fc8-482b-4565-a7f0-1732e012b43a"
+label = "Fixed full-record reason content leaves the B2 causal bridge independent"
+lean = "TruthCore.Explanation.B2IndependentReason.Controls"
+paraphrase = "Analyst structural controls, not certificates of genuine explanatory adequacy or metaphysical possibility. In one three-state interpretation q and the target's existence p hold together, p holds without q elsewhere, and neither holds at a third state. A separately specified q ingredient, not the target existence-fact label, is an actual nonempty full record and is worldwise sufficient for p. The external bearer exists in every state. The ontology, q-content, reason relation and directed actual grounding edge remain fixed as only CAUSE_2 changes: external reason coverage, Sound, BX1 and external availability hold in both frames, while B2 and BX2 hold exactly in the causal frame. Retagging q as the target's intrinsic ingredient preserves the actual sufficient record and reason coverage but violates BX1 and external availability; this varying feature is not an independently available essence. Deleting admitted tokens preserves existence and Sound but removes coverage, including in the causal frame. Even the frame satisfying B2 has empty world-relative efficient-causing and strict GivesAt relations. The certificate neither excludes hidden presupposition in q nor promotes modal consequence or an assigned grounding edge to an adequate existence explanation."
+definitions = ["d513fb8a-64ee-5d49-ae56-4d695f93ca71", "70fccbe6-be10-5709-9d73-53a436b97f25", "823ed8cf-b0e7-4c16-896f-451654e72be0", "d3a7d5e1-573a-41b7-ab7c-efbe2aff6e3b", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "158301bc-9585-4145-be60-34f08c9f922c"]
+
+[[argument]]
+id = "b7a76672-66f9-444b-9a84-38481954aad4"
+label = "Test fixed sufficient reason records against the B2 causal bridge"
+theorem = "independentReasonControls"
+premises = []
+conclusion = "abd33fc8-482b-4565-a7f0-1732e012b43a"
+sense_mixing_control = true
+axioms = []
+rule = "Evaluate a fixed full reason record under a change of the shared frame's CAUSE_2 field"
+meaning = "Check the entire contributor/enabler record, actual truth, strict modal sufficiency, external bearer existence, local coverage and directed actual grounding before comparing the two CAUSE_2 assignments. Evaluate the intrinsic-tag and token-deletion variants on that same ontology. Distinguish CAUSE_2 from world-relative efficient causing and strict giving, keeping the latter relations empty. These jointly proved properties constrain the proposed inference; no genuine metaphysical adequacy or real noncausal explanation follows from the finite interpretation."
+description = "Strengthens the earlier sound-token omission control with fixed non-copy content and a whole worldwise-sufficient record for a contingent target. The externally borne content and ground are defined without esse-causation. This tests the missing BX2 commitment; it does not refute BX2 or discharge any root premise."
+
+[[relation]]
+id = "a49f58fe-ef16-477a-ae88-33f7f55c60dd"
+label = "Fixed full-record reason controls test B2"
+subject_kind = "result"
+subject_id = "b7a76672-66f9-444b-9a84-38481954aad4"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8a8d00e9-12b6-4cf0-b662-431cc4addd49"
+note = "The same actual contingent target and candidate sufficient reason occur with and without B2; this is structural independence, not a metaphysical counterexample."
+
+[[relation]]
+id = "fb4f3cee-1539-4a6a-a1cc-e758d0238fd6"
+label = "Fixed full-record reason controls test BX2"
+subject_kind = "result"
+subject_id = "b7a76672-66f9-444b-9a84-38481954aad4"
+predicate = "tests"
+object_kind = "statement"
+object_id = "0e44041e-4591-4aad-857a-f6748032f142"
+note = "The source's actuality, modal sufficiency of its admitted content and a one-way ground assignment do not imply its CAUSE_2 responsibility in the shared frame. Genuine explanatory interpretation remains open."

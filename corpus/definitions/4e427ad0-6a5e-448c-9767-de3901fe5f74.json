@@ -1,0 +1,9 @@
+{
+  "id": "4e427ad0-6a5e-448c-9767-de3901fe5f74",
+  "label": "Existential closure of the three B2 grounding premises",
+  "term": "selectable B2 grounding bundle",
+  "definition": "On one fixed causality frame and selected world, there are a concreteness predicate and a world-indexed ground relation satisfying exactly ContingentsConcrete, EveryContingentGroundedAt and ActualGroundIsDistinctEsseCause. The existential quantifiers allow a relation to be chosen; they do not identify or warrant an independently interpreted grounding relation.",
+  "basis": "stipulative",
+  "note": "Analyst characterization of the formal converse question for result 19260537. The causal witness serves only the equivalence proof, preserves the selected world's actual ground, and is not an intended grounding interpretation or a restatement-marker certificate. Existing grounding, contingency, actuality and CAUSE_2 meanings are unchanged.",
+  "lean_declaration": "TruthCore.Explanation.B2GroundingActuality.SomeGroundingClosureBundle"
+}

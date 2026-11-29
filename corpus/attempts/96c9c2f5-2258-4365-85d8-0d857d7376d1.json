@@ -1,0 +1,36 @@
+{
+  "id": "96c9c2f5-2258-4365-85d8-0d857d7376d1",
+  "label": "Independent existence-reason warrant for B2 and the actuality of grounding",
+  "date": "2026-11-29",
+  "statement_ids": [
+    "8a8d00e9-12b6-4cf0-b662-431cc4addd49",
+    "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+    "6c6191dc-082d-4417-b675-b32d4fab4573",
+    "6bac95a7-17cc-4e96-8fed-569d02f21223",
+    "0e44041e-4591-4aad-857a-f6748032f142",
+    "2f9b4acb-4bd5-4adb-91ac-8935f46f2e69",
+    "98efaa9e-1c91-4e52-8c0d-faf03d4f8372"
+  ],
+  "kind": "derivation",
+  "outcome": "blocked",
+  "summary": "Successor to #2232 and PR #2263, delivered through #2271; preserves the settled refusal of inappropriate restatement markers. Two bounded formal findings succeed while the independent philosophical warrant question remains blocked. First, existentially closing the exact grounding bundle of 19260537 is equivalent to the existing actual distinct esse-giver endpoint, not plain B2. The proof retains the ground at the selected world, reuses the registered absent-source control, and repairs the converse using the existing UnitingCausesPresent premise; the causal converse witness is not an intended grounding interpretation. Second, fixed q-content with truth profiles q&p, p without q, and neither supplies an actual whole worldwise-sufficient candidate record, external reason coverage and a directed actual grounding edge in both CAUSE_2 assignments. B2 and BX2 change while reasons do not. Intrinsic-tag, token-deletion and efficient/giving boundaries separate further commitments. These are structural surrogates, not adequate-explanation or metaphysical-possibility certificates. Existing necessity-plus-necessitation and productive-self-origination results constrain particular accounts without establishing universal BX1, coverage or BX2. Non-efficient constitutive grounds can already count under mode-unspecified CAUSE_2; genuine opposition must deny that broader responsibility. The scope gain does not add independent evidential support for universal B2. Detailed warrant comparison and root connection are in docs/notes/psr-self-application-756.md#independent-reason-warrant-and-grounding-actuality-2026-11-29.",
+  "blocker": "Independently characterize and justify one genuine complete reason for the same selected target, including actual instantiation, full contributor/enabler basis, nonpresupposition and explanatory direction. Show why its adequacy entails CAUSE_2 responsibility, or establish a genuinely adequate alternative that lacks it. Coverage, external availability and any efficient-mode, concurrent-giving or cause-to-priority application remain separate. Neither a new arbitrary relation assignment nor the causal existential witness supplies that warrant.",
+  "evidence": [
+    "8158d1e1-ce9f-4cfa-90fd-2c7428c07706",
+    "2c5dc1a7-7881-4e40-8e95-8fd538dbc004",
+    "19260537-f06d-451c-9549-b248fefb14fd",
+    "7bf9cb77-0418-4363-9298-266eac105edd",
+    "093cc339-2688-4582-bb5c-908b239663b5",
+    "e60831c7-14fd-5225-9471-060dffa50386",
+    "PR-2263",
+    "PR-2271"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "GPT-6 Astra Pro",
+      "date": "2026-11-29"
+    }
+  ]
+}
