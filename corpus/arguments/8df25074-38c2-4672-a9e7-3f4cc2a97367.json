@@ -91,12 +91,6 @@
       "from": "295c9096-50b8-4ccd-960e-f833730a0774",
       "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
       "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
-    },
-    {
-      "term": "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST",
-      "from": "a833bcdb-8e99-4079-8cb6-fc1295eb690f",
-      "to": "9bea9a43-3a87-4d62-86de-e5873aea62f8",
-      "statement_id": "6c27657f-a2bf-5c1d-963c-c154b66bfa85"
     }
   ],
   "strong_version_needed": {

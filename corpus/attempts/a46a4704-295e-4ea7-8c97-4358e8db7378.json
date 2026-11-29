@@ -1,0 +1,25 @@
+{
+  "id": "a46a4704-295e-4ea7-8c97-4358e8db7378",
+  "label": "Stage 1-2 GOD, PER_SE, POTENCY and CAUSE mixings repaired by link fixes and an existing GOD bridge",
+  "statement_ids": [
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "c6d6379b-6a9b-55b5-a701-3df289dfcca4",
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d"
+  ],
+  "date": "2026-11-29",
+  "kind": "reading",
+  "outcome": "succeeded",
+  "summary": "Owner-directed repair (2026-11-28) of grandfathered sense mixings in stage 1-2 arguments that block weak-premise re-route siblings of d5a94eb1. Each allowlisted mixing of GOD, PER_SE, POTENCY and CAUSE was classified from the argument's bound Lean theorem. (a) Over-broad argument-level definition links, removed from the argument records only: DEF-SELF-EVIDENT-MARKING (PER_SE_3, a corpus record marking) from 27 arguments whose theorems use only the per se ordered series or necessary per se, as DISAMB-PER-SE already states; DEF-MOTION-AS-REDUCTION (CAUSE_1) from 6 without-motion arguments whose theorems have no MovesIn or MovedIn binder; DEF-POTENCY (adopted POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1) from 22 arguments whose theorems keep the free InPotency of DEF-INDEPENDENT-POTENCY and have no CanBe; the Aristotelian equation definition (POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_3, PotencyIsUnactualizedCapacityReading) from 13 adopted-potency arguments whose theorems never take that equation as a hypothesis, since the adopted function builds it in; DEF-GOD-AS-NAMED-IN-THE-SUMMA (GOD_2) from 17 of the GOD arguments below, whose theorems have no God parameter; and DEF-GOD-NOMINAL-Q13 (GOD_1) from the structural projection b773170a, whose theorem reaches no nominal predicate. (b) 24 arguments bind 1ec205ed at Signature.IsGod or at a free IsGod read as GOD_4 and pass from the full nominal profile to GOD_4 through it; each now declares 1ec205ed as its GOD_1 to GOD_4 sense bridge. It is already a premise, so no premise list or frozen Challenge changes; NOMINAL-BRIDGE-FROM-GOD-NAMES (0672644a) derives NominalGodIsClassicalGod from it alone, and that relation fails when some being meets the full description and IsGod is empty. No case (c) per-sense split was needed. 233 allowlist entries (106 argument-term pairs) are removed: 203 cleared by these repairs and 30 already stale for these terms on main. No proof, premise or frontier status changes. Left allowlisted with their missing bridges: GOD_2 to GOD_4 where 777646a5 (the Summa's God) is bound at Signature.IsGod (needs whatever is IsGod is what the Summa calls God, stated nowhere); 1ec205ed bound at the free Summa God with conclusion 957a71fe (needs a GOD_2 naming declaration); CAUSE_1 with CAUSE_2 in the prima via plus quarta via compositions, where both relations are genuinely used and 777646a5 relates them without stating a sense relation; POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1 with POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_2 where 4be9a4ac and 4a952b96 link the adopted sense while c6d6379b links the generic one on one free InPotency.",
+  "evidence": [
+    "0672644a-ac8d-5f06-bb96-89a0a69fba2e"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ]
+}

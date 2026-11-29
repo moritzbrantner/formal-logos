@@ -14,6 +14,7 @@
     "9146daed-3e78-5804-8291-70c4e2c9d6c1",
     "a2a8de58-42e0-5481-b7fb-848ae8602036",
     "18c78a19-096c-5987-8517-a67edaede564",
+    "ad844320-77ce-5786-96d7-4b02f874269d",
     "5766de66-8a37-5b04-aa65-9eec53319f50"
   ],
   "disambiguation_ids": [
@@ -22,7 +23,7 @@
   "sense_bridges": [
     {
       "term": "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST",
-      "from": "9bea9a43-3a87-4d62-86de-e5873aea62f8",
+      "from": "a833bcdb-8e99-4079-8cb6-fc1295eb690f",
       "to": "517baa9d-7981-4e2a-bdae-045467cb29fc",
       "statement_id": "c16ec481-ce5b-5a90-b8e4-247a2ebb2155",
       "role": "conclusion"

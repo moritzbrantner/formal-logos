@@ -13,21 +13,21 @@ results = "TruthCore.Results.Case.Catholicism.MaximeEnsIsGodStrength"
 id = "Every maximum in being outside the reduced nominal description is GOD_2"
 lean = "MaximeEnsOutsideReducedDescriptionIsGod"
 paraphrase = "Difference statement, analyst formulation: every being maximal in being (MAXIME_ENS_1) either meets the reduced nominal description (it causes the being of every other being, CausesAllInGenus at esse, and is the only maximum in being) or is GOD_2. Stated as a disjunction so that no decidability is assumed; classically, every maximum in being outside the reduced description is GOD_2. It says nothing about maxima that meet the description. Open; not attributed to a source."
-definitions = ["23e73af5-a0df-5838-9689-5899c37fdcda", "a2a8de58-42e0-5481-b7fb-848ae8602036", "211a6432-8b8f-53ed-85e3-75173bb15b24"]
+definitions = ["23e73af5-a0df-5838-9689-5899c37fdcda", "a2a8de58-42e0-5481-b7fb-848ae8602036", "211a6432-8b8f-53ed-85e3-75173bb15b24", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08", "4f1d0cf6-88ba-59e3-814d-01450c2bf282"]
 
 [[statement]]
 id = "Every maximum in being is GOD_2 iff the reduced naming holds and every maximum outside it is"
 lean = "MaximeEnsOverReducedNamingExact"
 paraphrase = "For every interpretation of InAct, MoreIn, esse, GOD_2 and every CausesIn: every being maximal in being is GOD_2 if and only if the reduced nominal description suffices for GOD_2 and every maximum in being outside that description is GOD_2. A premise-free comparison of encodings; it asserts none of the three statements."
-definitions = ["23e73af5-a0df-5838-9689-5899c37fdcda", "a2a8de58-42e0-5481-b7fb-848ae8602036", "211a6432-8b8f-53ed-85e3-75173bb15b24"]
+definitions = ["23e73af5-a0df-5838-9689-5899c37fdcda", "a2a8de58-42e0-5481-b7fb-848ae8602036", "211a6432-8b8f-53ed-85e3-75173bb15b24", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08", "4f1d0cf6-88ba-59e3-814d-01450c2bf282"]
 
 [[statement]]
 id = "A two-maxima interpretation separates 'every maximum in being is GOD_2' from reduced naming"
 lean = "TwoMaximaSeparate"
 paraphrase = "Closed mathematical control: on two beings, both in act as to being, with nothing more a being than anything, no causing and nothing GOD_2, both beings are maximal in being, so no maximum is unique (the causing condition also fails); the reduced nominal description holds vacuously and 'every maximum in being is GOD_2' fails. A statement about this finite interpretation only, not a claim that there are two maxima in being."
-definitions = ["23e73af5-a0df-5838-9689-5899c37fdcda", "a2a8de58-42e0-5481-b7fb-848ae8602036"]
+definitions = ["23e73af5-a0df-5838-9689-5899c37fdcda", "a2a8de58-42e0-5481-b7fb-848ae8602036", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08", "4f1d0cf6-88ba-59e3-814d-01450c2bf282"]
 
 [[argument]]
@@ -36,7 +36,7 @@ theorem = "godNamesTheUniqueMaximeEnsOfMaximeEnsIsGod"
 premises = ["957a71fe-ba7e-5633-bef2-f5d287362fc5"]
 conclusion = "e39a4fce-ccaf-5862-836e-9317923842f3"
 weakening = true
-definitions = ["23e73af5-a0df-5838-9689-5899c37fdcda", "a2a8de58-42e0-5481-b7fb-848ae8602036", "211a6432-8b8f-53ed-85e3-75173bb15b24", "16cf8319-84c7-5e24-9d18-5942b99c2e67"]
+definitions = ["23e73af5-a0df-5838-9689-5899c37fdcda", "a2a8de58-42e0-5481-b7fb-848ae8602036", "211a6432-8b8f-53ed-85e3-75173bb15b24", "16cf8319-84c7-5e24-9d18-5942b99c2e67", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08", "4f1d0cf6-88ba-59e3-814d-01450c2bf282"]
 axioms = []
 rule = "Drop antecedent conditions of a universal conditional"

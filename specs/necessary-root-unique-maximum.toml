@@ -13,7 +13,7 @@ theorem = "atMostOneMaximumOfNecessaryRoot"
 premises = ["d6549981-ba9d-53ac-9e0f-f578f3947d82"]
 conclusion = "5a594b1e-09b6-592c-862d-473874a6c49c"
 axioms = []
-definitions = ["a2a8de58-42e0-5481-b7fb-848ae8602036"]
+definitions = ["a2a8de58-42e0-5481-b7fb-848ae8602036", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["83264cf5-01fe-52fc-9a00-eeb024f6496e", "c529e8d3-43e3-53a8-a82f-3955e9815265"]
 sense_bridges = [
   { term = "NECESSARY", from = "NECESSARY_2", to = "NECESSARY_4", statement_id = "d6549981-ba9d-53ac-9e0f-f578f3947d82" },
