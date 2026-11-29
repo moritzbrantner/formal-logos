@@ -354,6 +354,7 @@ public import TruthCore.Causality.SubjectFocalRoles
 public import TruthCore.Causality.SubtractionArgument
 public import TruthCore.Causality.SuccessionPotency
 public import TruthCore.Causality.Supertasks
+public import TruthCore.Causality.SuppliedInference
 public import TruthCore.Causality.SupplierAudit
 public import TruthCore.Causality.SupplierAuditCertificates
 public import TruthCore.Causality.SupplierAuditLikelihood

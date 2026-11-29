@@ -1,0 +1,13 @@
+{
+  "id": "13445c23-2de0-4b8d-8caa-9cfbfae2ae54",
+  "label": "Test inferential truth preservation and the active recommendation port together",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "0da55d35-297e-4959-83e3-3ac6a8020415",
+  "inference_ids": [
+    "5ed6bbe7-f7f6-4c0c-940e-4e228420b85a"
+  ],
+  "meaning": "The truth-preservation component directly reuses MatchedRecommendation.truthPreserved, not a new validity argument. The composed routing calculation agrees at every natural input while the two port interventions distinguish mediation from bypass. No truth condition, personal ownership or apprehension is derived from the equality of output functions.",
+  "definition_ids": [
+    "dd75439c-71c6-43f5-afdb-cc9caf592b6b"
+  ]
+}

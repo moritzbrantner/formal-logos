@@ -1,0 +1,10 @@
+{
+  "id": "ca4432d4-b956-4b50-ac7f-7f63855b78ef",
+  "label": "Supplied constitution tests the scope of efficient totality and intrinsic possession",
+  "subject_kind": "result",
+  "subject_id": "03ef1cfa-bd4e-4e97-a2bc-279007115e87",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "191395d0-e3ac-4aea-bff5-77dd437993b9",
+  "note": "Tests how the Total and Has parameters of 191395d0-e3ac-4aea-bff5-77dd437993b9 could be read for a supplied recipient process. In the stipulated records, source coverage of every actual event (SourceCovers) differs from source ownership of all immediate productive inputs (OnlySourceInputs) and from operation possession, the realization of the processing respect (069d5bb3-bbce-4952-b877-3282716b34ca). The source has productive credit without realizing that respect. Operation possession is not Has: reading Has as Realized for a processing respect outside the admitted pure inventory would be an added identification, so the fixture is no preservation countermodel. The exact Total and pure cognitive Has interfaces remain open; this does not refute preservation or exclude a higher source mode."
+}
