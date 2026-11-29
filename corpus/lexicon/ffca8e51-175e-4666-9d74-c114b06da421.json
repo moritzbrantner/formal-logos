@@ -6,5 +6,5 @@
   "forms": [
     "exporters"
   ],
-  "gloss": "One that sends something out; a net exporter sends out more than it receives."
+  "gloss": "One that sends something out, as a net exporter that sends out more than it receives; also a tool that exports Lean declarations for an independent checker (the NanoDa exporter)."
 }

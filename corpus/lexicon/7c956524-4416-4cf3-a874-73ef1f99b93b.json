@@ -7,5 +7,5 @@
     "locked",
     "locks"
   ],
-  "gloss": "A mechanism that prevents simultaneous use."
+  "gloss": "A mechanism that holds something fixed or prevents simultaneous use, such as a mechanical lock or a file lock on a shared build."
 }
