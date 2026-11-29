@@ -6,5 +6,5 @@
   "forms": [
     "inhabitants"
   ],
-  "gloss": "One that lives in a place."
+  "gloss": "An element of a type, carrier or domain; a type with an inhabitant is nonempty. Inhabiting a mathematical type or candidate domain is not actual existence."
 }
