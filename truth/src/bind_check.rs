@@ -418,6 +418,21 @@ pub fn tool_input_with(
             ", \"tracked_constants\": {}",
             list(&mut crate::type_lints::tracked_constants(corpus).iter()),
         ));
+        // Tagged binders whose instantiations `type-lints` reads (#2239). A
+        // corpus with malformed tags (which `truth check` rejects) exports none.
+        let tags = crate::parameter_tags::ParameterTags::from_corpus(corpus).unwrap_or_default();
+        let pairs: Vec<String> = tags
+            .binders()
+            .into_iter()
+            .map(|(declaration, parameter)| {
+                format!(
+                    "[{}, {}]",
+                    pyfmt::json_str(declaration, true),
+                    pyfmt::json_str(parameter, true)
+                )
+            })
+            .collect();
+        out.push_str(&format!(", \"tagged_parameters\": [{}]", pairs.join(", ")));
     }
     if !contract_theorems.is_empty() {
         out.push_str(&format!(

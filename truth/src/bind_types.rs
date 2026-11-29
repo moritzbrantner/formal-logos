@@ -124,11 +124,12 @@ impl<'a> Inputs<'a> {
 }
 
 /// The exporter description without what `context` and `type-lints` do not use
-/// (wrappers, core heads, senses, expression contracts).
+/// (wrappers, core heads, senses, expression contracts). Tagged-binder
+/// `instantiations` (#2239) are kept for `type-lints`.
 fn slim(described: &Value) -> Value {
     fn item(value: &Value) -> Value {
         let mut out = Obj::new();
-        for key in ["name", "prop", "head", "type", "reaches"] {
+        for key in ["name", "prop", "head", "type", "reaches", "instantiations"] {
             if let Some(field) = value.get(key) {
                 out.insert(key.into(), field.clone());
             }
@@ -175,6 +176,15 @@ pub fn write(
         .iter()
         .find_map(|entry| entry.get("tracked_kinds").and_then(Value::as_object));
     let run_digest = run_kinds.map(|run| tracked_digest(run.keys().map(String::as_str)));
+    // The tagged binders the run exported instantiations for (#2239), as the
+    // exporter echoed them: each entry written records their digest, so a
+    // later change of the tags leaves the entry's instantiations unchecked.
+    let run_tagged = described.iter().find_map(|entry| {
+        let pairs = entry.get("tagged_parameters")?.as_array()?;
+        Some(tagged_digest(pairs.iter().filter_map(|pair| {
+            Some((pair.get(0)?.as_str()?, pair.get(1)?.as_str()?))
+        })))
+    });
     if let Some(run) = run_kinds {
         kinds.retain(|name, _| run.contains_key(name));
         for (name, kind) in run {
@@ -210,6 +220,9 @@ pub fn write(
         if let Some(digest) = &run_digest {
             entry["tracked_digest"] = json!(digest);
         }
+        if let Some(digest) = &run_tagged {
+            entry["tagged_digest"] = json!(digest);
+        }
         entries.insert(id.to_owned(), entry);
         written += 1;
     }
@@ -243,6 +256,16 @@ pub fn tracked_digest<'n>(names: impl Iterator<Item = &'n str>) -> String {
     sorted.sort_unstable();
     sorted.dedup();
     format!("sha256:{}", sha256_hex(sorted.join("\n").as_bytes()))
+}
+
+/// The digest of a set of tagged binders `(declaration, parameter)`
+/// (order-insensitive), as recorded per cache entry under `tagged_digest`
+/// (#2239).
+pub fn tagged_digest<'n>(pairs: impl Iterator<Item = (&'n str, &'n str)>) -> String {
+    let lines: Vec<String> = pairs
+        .map(|(declaration, parameter)| format!("{declaration}\t{parameter}"))
+        .collect();
+    tracked_digest(lines.iter().map(String::as_str))
 }
 
 /// A loaded cache.
@@ -288,6 +311,14 @@ impl Cache {
         self.entries
             .get(result)
             .and_then(|entry| entry.get("tracked_digest"))
+            .and_then(Value::as_str)
+    }
+
+    /// The tagged-binder digest recorded with a result's entry, if any.
+    pub fn tagged_digest_of(&self, result: &str) -> Option<&str> {
+        self.entries
+            .get(result)
+            .and_then(|entry| entry.get("tagged_digest"))
             .and_then(Value::as_str)
     }
 

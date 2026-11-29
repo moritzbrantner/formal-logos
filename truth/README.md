@@ -1308,7 +1308,9 @@ elaborated types `bind-check` cached: whole-argument `tests` relations whose
 subject's certificate does not reach a registered logical premise such as
 `ExcludedMiddle`, and statements that link a definition whose defined Lean
 constant their bound type does not reach, naming another sense of the same
-disambiguation when the type uses one. Only fresh cache entries are read, so
+disambiguation when the type uses one, and tagged binders (`lean_parameters`)
+that a theorem fills with another sense's predicate without a declared
+`sense_bridges` entry (#2239). Only fresh cache entries are read, so
 run `bind-check` (or `bind-check --affected --base REV`) after `lake build`
 first. With `--base`, it reports only the findings new since that revision:
 the corpus-wide findings minus those the same lints find on the base records

@@ -51,6 +51,25 @@ array element `{"tracked_kinds": {name: kind}}` gives each tracked constant's ki
 an alias (`aliasOf`); a type reaching that target reaches the alias too, and
 `{"tracked_aliases": {alias: target}}` lists them.
 
+Tagged-binder instantiations (#2239, option d). The input may list
+`tagged_parameters`, pairs `[declaration, parameter]` taken from the sense records'
+`lean_parameters` tags (their `arguments` patterns dropped). Each pair is resolved to
+the position of the binder of that name in the declaration's type telescope
+(implicit binders count, so the position is an application argument index). For
+every theorem, each binder and the result then get `instantiations`: at every
+application of a tagged declaration in the elaborated type, read syntactically
+(nothing unfolded, applications under binders included), with enough arguments,
+one object `{declaration, parameter, filler}`. The filler is the argument in the
+binder's position, metadata stripped and eta-reduced: `{"constant": c}` when its
+head is a constant (with `alias_of` when `c` is an alias, as for `sense_aliases`),
+`{"variable": i, "name": n}` when its head is the theorem's `i`-th binder,
+`{"bound": true}` for a variable bound inside the type, `{"other": true}`
+otherwise. Duplicates are dropped. One extra array element
+`{"tagged_parameters": [...], "tagged_unresolved": [[declaration, parameter, reason], ...]}`
+echoes the pairs given (the cache keys its freshness on them) and lists those
+that do not name a binder of the declaration's type (a structure field is a
+projection, not a binder of the structure's type).
+
 Restating lemmas (#2190). The input may list `restating`, objects
 `{"result": id, "lemma": name, "dischargers": [[hypothesis, name], ...]}` taken from
 results that declare `restates_conclusion`. For each, one extra array element
@@ -315,12 +334,84 @@ def aliasOf (env : Environment) : Nat → Name → Name
       | _ => n
     | _ => n
 
+/-- Tagged binders (#2239): declaration → (parameter, application argument index). -/
+abbrev TagIndex := Std.HashMap Name (Array (String × Nat))
+
+/-- Resolve `tagged_parameters` pairs to binder positions; the unresolved pairs
+come back with a reason. -/
+def resolveTags (pairs : Array (String × String)) : MetaM (TagIndex × Array Json) := do
+  let env ← getEnv
+  let mut index : TagIndex := {}
+  let mut unresolved : Array Json := #[]
+  for (d, p) in pairs do
+    let some info := env.find? d.toName
+      | do unresolved := unresolved.push (toJson #[d, p, "unknown declaration"]); continue
+    let names ← forallTelescope info.type fun xs _ =>
+      xs.mapM fun x => return (← x.fvarId!.getDecl).userName.eraseMacroScopes.toString
+    match names.findIdx? (· == p) with
+    | some i => index := index.insert d.toName ((index.getD d.toName #[]).push (p, i))
+    | none => unresolved := unresolved.push (toJson #[d, p, "not a binder of the declaration's type"])
+  return (index, unresolved)
+
+/-- What fills a tagged binder (see the module docstring). -/
+def fillerJson (env : Environment) (xs : Array Expr) (names : Array String) (a : Expr) : Json :=
+  match a.consumeMData.eta.getAppFn.consumeMData with
+  | .const c _ =>
+    let target := aliasOf env 32 c
+    if target != c then
+      Json.mkObj [("constant", Json.str c.toString), ("alias_of", Json.str target.toString)]
+    else Json.mkObj [("constant", Json.str c.toString)]
+  | .fvar id =>
+    match xs.findIdx? (fun x => x.isFVar && x.fvarId! == id) with
+    | some i => Json.mkObj [("variable", toJson i), ("name", Json.str (names.getD i ""))]
+    | none => Json.mkObj [("bound", Json.bool true)]
+  | .bvar _ => Json.mkObj [("bound", Json.bool true)]
+  | _ => Json.mkObj [("other", Json.bool true)]
+
+/-- The instantiations of tagged binders in `e`, syntactically (see the module docstring). -/
+partial def collectInstantiations (env : Environment) (index : TagIndex) (xs : Array Expr)
+    (names : Array String) (e : Expr) (acc : Array Json) : Array Json :=
+  let go := collectInstantiations env index xs names
+  match e with
+  | .app .. =>
+    let f := e.getAppFn
+    let args := e.getAppArgs
+    let acc := match f.consumeMData with
+      | .const n _ =>
+        (index.getD n #[]).foldl (init := acc) fun acc (p, i) =>
+          match args[i]? with
+          | some a => acc.push (Json.mkObj [("declaration", Json.str n.toString),
+              ("parameter", Json.str p), ("filler", fillerJson env xs names a)])
+          | none => acc
+      | _ => acc
+    args.foldl (fun acc a => go a acc) (go f acc)
+  | .lam _ d b _ => go b (go d acc)
+  | .forallE _ d b _ => go b (go d acc)
+  | .letE _ t v b _ => go b (go v (go t acc))
+  | .mdata _ e => go e acc
+  | .proj _ _ e => go e acc
+  | _ => acc
+
+/-- `instantiations` of one type, duplicates dropped. -/
+def instantiationsJson (env : Environment) (index : TagIndex) (xs : Array Expr)
+    (names : Array String) (e : Expr) : Json := Id.run do
+  let mut seen : Std.HashSet String := {}
+  let mut out : Array Json := #[]
+  for item in collectInstantiations env index xs names e #[] do
+    let key := item.compress
+    if !seen.contains key then
+      seen := seen.insert key
+      out := out.push item
+  return Json.arr out
+
 def describeTheorem (prefixes : Array String) (contracts : Array String) (senses : NameSet)
     (senseTheorems : Array String) (tracked : Tracked) (memo : IO.Ref (Std.HashMap Name NameSet))
-    (thm : Name) : MetaM Json := do
-  let some info := (← getEnv).find? thm
+    (tags : Option TagIndex) (thm : Name) : MetaM Json := do
+  let env ← getEnv
+  let some info := env.find? thm
     | return Json.mkObj [("theorem", Json.str thm.toString), ("error", Json.str "unknown constant")]
   forallTelescope info.type fun xs body => do
+    let names ← xs.mapM fun x => return (← x.fvarId!.getDecl).userName.eraseMacroScopes.toString
     let mut binders : Array Json := #[]
     for x in xs do
       let decl ← x.fvarId!.getDecl
@@ -332,12 +423,16 @@ def describeTheorem (prefixes : Array String) (contracts : Array String) (senses
         d := d.mergeObj (Json.mkObj [("senses", ← sensesJson senses decl.type)])
       if !tracked.isEmpty then
         d := d.mergeObj (Json.mkObj [("reaches", ← reachesJson tracked memo decl.type)])
+      if let some index := tags then
+        d := d.mergeObj (Json.mkObj [("instantiations", instantiationsJson env index xs names decl.type)])
       binders := binders.push (d.mergeObj (Json.mkObj [("name", Json.str decl.userName.eraseMacroScopes.toString)]))
     let mut result ← describeType body
     if senseTheorems.contains thm.toString then
       result := result.mergeObj (Json.mkObj [("senses", ← sensesJson senses body)])
     if !tracked.isEmpty then
       result := result.mergeObj (Json.mkObj [("reaches", ← reachesJson tracked memo body)])
+    if let some index := tags then
+      result := result.mergeObj (Json.mkObj [("instantiations", instantiationsJson env index xs names body)])
     if let some b ← resultBundle prefixes body then
       result := result.mergeObj (Json.mkObj [("bundle", b)])
     let mut out := Json.mkObj [
@@ -481,6 +576,11 @@ unsafe def main (args : List String) : IO UInt32 := do
   let trackedNames := ((input.getObjValAs? (Array String) "tracked_constants").toOption.getD #[]).map String.toName
   let memo ← IO.mkRef ({} : Std.HashMap Name NameSet)
   let restating ← IO.ofExcept (restatingInput input)
+  let taggedPairs : Option (Array (String × String)) :=
+    (input.getObjValAs? (Array (Array String)) "tagged_parameters").toOption.map fun pairs =>
+      pairs.filterMap fun pair => match pair.toList with
+        | [d, p] => some (d, p)
+        | _ => none
   initSearchPath (← findSysroot)
   enableInitializersExecution
   let env ← importModules (modules.map fun m => { module := m.toName }) {}
@@ -495,8 +595,10 @@ unsafe def main (args : List String) : IO UInt32 := do
         aliasesOf := tracked.aliasesOf.insert target ((tracked.aliasesOf.getD target #[]).push n) }
   let ctx : Core.Context := { fileName := "<bind-types>", fileMap := default, maxHeartbeats := 0 }
   let state : Core.State := { env }
+  let ((tags, unresolved), _) ← (MetaM.run' (resolveTags (taggedPairs.getD #[]))).toIO ctx state
+  let tags := taggedPairs.map fun _ => tags
   let (out, _) ← (MetaM.run' (theorems.mapM fun t =>
-    describeTheorem prefixes contracts senses senseTheorems tracked memo t.toName)).toIO ctx state
+    describeTheorem prefixes contracts senses senseTheorems tracked memo tags t.toName)).toIO ctx state
   let (restated, _) ← (MetaM.run' (restating.mapM fun (result, lemma, dischargers) =>
     describeRestating result lemma dischargers)).toIO ctx state
   let mut out := out ++ restated
@@ -512,5 +614,9 @@ unsafe def main (args : List String) : IO UInt32 := do
       let target := aliasOf env 32 n
       if target != n then some (n.toString, Json.str target.toString) else none
     out := out.push (Json.mkObj [("tracked_aliases", Json.mkObj aliases)])
+  if let some pairs := taggedPairs then
+    out := out.push (Json.mkObj [
+      ("tagged_parameters", toJson (pairs.map fun (d, p) => #[d, p])),
+      ("tagged_unresolved", Json.arr unresolved)])
   IO.println (Json.arr out).compress
   return 0
