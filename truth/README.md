@@ -1443,6 +1443,17 @@ reader other commands reuse (sense → tagged parameters, parameter → senses,
 declaration → tags); `truth check` runs `parameter_tags::validate`. An
 untagged parameter is unknown.
 
+`truth senses inclusions [--write]` runs `scripts/SenseInclusions.lean` after
+`lake build` and regenerates `corpus/sense-inclusions.json`: for each sense
+declaration, the other sense declarations of its disambiguation that its value
+reaches (#2212). Without `--write` it fails when the committed file differs; CI
+runs it in the Lean job. `truth check`, `senses report|allowlist|ratchet`,
+`semantics` and `discover` read the file offline (`truth::senses::inclusions`),
+ignore entries whose sources changed, and set aside a sense a record links only
+as the unfolding of a stronger linked sense (docs/corpus-model.md,
+"Definitional inclusion between senses"). `senses report` lists what the
+inclusions clear under "Definitional inclusions".
+
 ## `semantics`
 
 ```text

@@ -182,6 +182,14 @@ jobs:
         run: |
           set -o pipefail
           target/release/truth definitions refresh 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+      # Definitional inclusion between senses (#2212): Lean recomputes which
+      # sense declarations are defined from other senses of their
+      # disambiguation; the generated corpus/sense-inclusions.json must match
+      # (`truth senses inclusions --write` after `lake build`). `truth check`
+      # reads it offline and ignores entries whose sources changed.
+      - name: Recompute the definitional inclusions between senses
+        if: needs.comparator-plan.outputs.lean == 'true'
+        run: target/release/truth senses inclusions
       # Exemptions (intended full-theory bundles, each with a reason) live in
       # scripts/unused-premise-exemptions.json (owner decision on #571). The
       # release CLI orchestrates scripts/BindTypes.lean and

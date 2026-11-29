@@ -1168,9 +1168,12 @@ impl<'a> SenseCheck<'a> {
         }
     }
 
-    pub fn new(corpus: &'a Corpus) -> Result<Self, String> {
+    /// The sense index of `corpus` with the definitional inclusions committed
+    /// at `root` (#2212), as `truth check` judges mixing.
+    pub fn new(root: &Path, corpus: &'a Corpus) -> Result<Self, String> {
         let disambiguations = corpus.entries("disambiguations");
-        let index = senses::sense_index(disambiguations)?;
+        let (index, _) = senses::sense_index(disambiguations.iter().copied())?
+            .with_inclusions(root, disambiguations.iter().copied())?;
         let statements = corpus
             .records_by_id("statements")
             .map(|(id, r)| (id, &r.fields))
@@ -2295,7 +2298,7 @@ pub fn discover(
         &tell,
     );
     let graph = Graph::from_corpus(corpus);
-    let sense_check = SenseCheck::new(corpus)?;
+    let sense_check = SenseCheck::new(root, corpus)?;
     let mut findings: Vec<Finding> = trials
         .iter()
         .map(|t| classify(t, &outcomes[&t.label], &graph, &sense_check))

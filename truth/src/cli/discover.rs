@@ -196,7 +196,7 @@ fn run(args: &Args, operands: &[&str]) -> Output {
             .collect();
         let path = Path::new(spec);
         let batch = batch_module(path);
-        let sense_check = discover::SenseCheck::new(&corpus)
+        let sense_check = discover::SenseCheck::new(&args.root, &corpus)
             .map_err(|message| input_error("corpus/disambiguations", message))?;
         let spec_text = discover::render_spec(&batch, &chosen, &statements, &sense_check, &today());
         let solution = path.with_extension("Solution.lean");
