@@ -1,0 +1,10 @@
+{
+  "id": "0a27cbca-5c6e-43f8-998e-ca07c57cbada",
+  "label": "Check fixed functions admitting unique truth sets but distinct finer content tags (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "4e71b228-9522-4b17-a0ff-ac2b4a2b638d",
+  "rule": "Conditional structural derivation and explicit interpreted controls",
+  "meaning": "Check the admitted fibers pointwise and use the two named distinct members to falsify singleton or extensionality; restore the omitted tag constraint. This formalizes the earlier multifunction proposal without concluding that causal or teleological semantics always underdetermine content.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

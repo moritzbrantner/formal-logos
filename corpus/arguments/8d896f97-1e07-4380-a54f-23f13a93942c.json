@@ -1,0 +1,14 @@
+{
+  "id": "8d896f97-1e07-4380-a54f-23f13a93942c",
+  "label": "Represented satisfiability reaches modal realization only through soundness and coverage",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "3c8daf9c-99dc-48ec-ae79-dc8f43da34cd",
+  "inference_ids": [
+    "406e4d2e-b20c-4c4c-9960-4007347b3a76"
+  ],
+  "meaning": "Transport the supplied situation witness along the explicit accessible realization map; use coverage only in the converse. Check populated source/effect controls and the separately disclosed empty-description omission. Mathematical representation and metaphysical realization are never identified by the type.",
+  "definition_ids": [
+    "7081a362-b344-4763-9919-65f3a8eacf9a",
+    "a5948d99-d75c-4772-a110-eca7d70e4ead"
+  ]
+}

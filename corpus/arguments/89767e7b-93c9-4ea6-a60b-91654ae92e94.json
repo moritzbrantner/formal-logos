@@ -1,0 +1,14 @@
+{
+  "id": "89767e7b-93c9-4ea6-a60b-91654ae92e94",
+  "label": "Fixed productive nature leaves evaluative interpretation open until constitution is supplied",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "e8796050-097a-49c2-811e-cd6d7a8512b5",
+  "inference_ids": [
+    "c8abc2cb-7ca5-4f54-86d3-f23f52955911"
+  ],
+  "meaning": "Evaluate the existing c/d weights and actual giving, reject reverse constitution at that pair, and transport two supplied constitutive equivalences through the common numerical order. Neither correctness nor productive success supplies that order's objective normative interpretation.",
+  "definition_ids": [
+    "9ebec48d-c2f9-40d7-afd5-219c4455e661",
+    "e894ad07-da74-412f-b679-068ec08530b3"
+  ]
+}

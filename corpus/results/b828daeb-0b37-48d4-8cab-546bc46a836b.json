@@ -1,0 +1,11 @@
+{
+  "id": "b828daeb-0b37-48d4-8cab-546bc46a836b",
+  "label": "Content constraints distinguish intrinsic, relational, interpretive and unresolved cases",
+  "argument_id": "1b17d731-b0fe-4745-853b-0fb11d9bf8a0",
+  "challenge_module": "TruthCore.Results.Causality.SemanticGrounding.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SemanticGrounding.Solution",
+  "theorem": "TruthCore.Results.Causality.SemanticGrounding.groundingAndControls",
+  "comparator_config": "results/b828daeb-0b37-48d4-8cab-546bc46a836b/comparator.json",
+  "status": "solution-present",
+  "description": "Classify the nested candidate intersections, prove both directions of determinacy transport when external constraints admit every intrinsic candidate, and extract a different surviving candidate under explicit coverage. Check all four populated controls. Extrinsic natural grounding is not silently identified with interpretation."
+}

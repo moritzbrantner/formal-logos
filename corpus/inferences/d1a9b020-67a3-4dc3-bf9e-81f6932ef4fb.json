@@ -1,0 +1,10 @@
+{
+  "id": "d1a9b020-67a3-4dc3-bf9e-81f6932ef4fb",
+  "label": "Opposed tasks fix a factual condition while finer content needs more data (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "7c882d8d-e12b-49a9-bd2f-4507c7959d4b",
+  "rule": "Conditional structural derivation and explicit interpreted controls",
+  "meaning": "Compile the existing positive two-task construction and finer-content test. Reuse CorrectionCriterion.characterization: the named equal-data worlds falsify fiber invariance for the finer norm, while explicit classifiers establish the coarse and enriched cases. Supplied correctness is not justified by factorization.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

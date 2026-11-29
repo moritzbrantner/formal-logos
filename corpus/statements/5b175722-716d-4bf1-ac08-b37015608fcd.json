@@ -1,0 +1,13 @@
+{
+  "id": "5b175722-716d-4bf1-ac08-b37015608fcd",
+  "label": "Uniform functions determine truth conditions, with content identity conditional",
+  "paraphrase": "For arbitrary nonempty or empty carriers, a uniform selected-function profile makes all admitted contents agree in truth conditions at every selected situation. With content extensionality, the admitted fiber is at most a singleton. The separate final clause identifies this fiber with the existing ConsumerContent condition. No admitted content, cognition, objective norm or metaphysical realization is inferred to exist; the controls supply nonvacuity. The ConsumerContent equivalence is definitional bookkeeping and adds no warrant.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.FunctionalDeterminacyLaws",
+  "definition_ids": [
+    "c55a331f-ff13-4dc1-9f85-0cd5b92822e7",
+    "0a5b0a51-83f9-4aaf-8eb4-9f8b06d2dc46",
+    "33241bb8-6ea2-4b65-8403-834a068f4767",
+    "dd04a959-a145-5411-a63f-4d18a17ec56e",
+    "156668bb-4359-584e-aecc-f8679ae98456"
+  ]
+}
