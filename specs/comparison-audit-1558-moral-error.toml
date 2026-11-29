@@ -50,6 +50,35 @@ target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
 missing_bridge = "The moral-error comparison serves the external problem of evil against GOD_4 (#181 for #160). Missing: a verified argument from the evil premise, in a stated truth sense, to the negation of STMT-GOD-EXISTS; only then does it matter that robust and minimal error come apart, since an objector with only minimal truth (a quasi-realist) has the moral-evil premise only in the minimal sense."
 blocker = "No verified problem-of-evil argument concludes the negation of STMT-GOD-EXISTS (the Rowe cores are themselves only planned to it), and no record states which truth sense its evil premise requires."
 
+[[statement]]
+id = "No moral sentence is TRUE_4 robustly apt (robust-only reading of O'Connor)"
+lean = "NoMoralSentenceRobustlyTruthApt"
+paraphrase = "Robust-only reading of O'Connor's 'moral statements don't have truth value at all' (open analyst reading, attribution deferred; #1558): no moral sentence is robustly truth-apt (DEF-TRUTH-ROBUST). It says nothing about minimal truth-aptness. Weak version of a strength fork whose strong version is the any-sense reading; it also follows from his sourced denial of aptitude (STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE) with the open bridge that a robustly truth-apt sentence can be true or false, so it holds on both readings."
+definitions = ["543c2ef3-ff28-55bd-8442-1906661502bc"]
+disambiguations = ["80b5fc49-ed55-5c61-b14b-3621d2aa1520"]
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "The reading of O'Connor's denial serves the external problem of evil against GOD_4 (#181 for #160): POE-EXTERNAL-PREMISE-VS-EMOTIVISM shows his emotivism cannot assert the moral-evil premise as true. Missing: a verified argument from the evil premise, in a stated truth sense, to the negation of STMT-GOD-EXISTS; only then does it matter whether his denial reaches robust or also minimal truth."
+blocker = "No verified problem-of-evil argument concludes the negation of STMT-GOD-EXISTS (the Rowe cores are themselves only planned to it), and no record states which truth sense its evil premise requires."
+
+[[statement]]
+id = "No moral sentence is TRUE_4 robustly or TRUTH_APT_3 minimally apt (any-sense reading of O'Connor)"
+lean = "NoMoralSentenceTruthAptInAnySense"
+paraphrase = "Any-sense reading of O'Connor's 'moral statements don't have truth value at all' (open analyst reading, attribution deferred; #1558): no moral sentence is truth-apt in either sense, robustly (DEF-TRUTH-ROBUST) or minimally (DEF-MINIMAL-TRUTH-APTNESS). Strong version of the fork; it follows from his sourced denial of aptitude only with both open bridges (robust and minimal aptness are each a kind of aptitude). No claim chooses between this reading and the robust-only one."
+definitions = ["543c2ef3-ff28-55bd-8442-1906661502bc", "ebde7b6b-f826-55a2-a6d1-73df6b9475df"]
+disambiguations = ["80b5fc49-ed55-5c61-b14b-3621d2aa1520", "8e55e523-3436-5f78-a43a-85d1233db2c5"]
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "The reading of O'Connor's denial serves the external problem of evil against GOD_4 (#181 for #160): POE-EXTERNAL-PREMISE-VS-EMOTIVISM shows his emotivism cannot assert the moral-evil premise as true. Missing: a verified argument from the evil premise, in a stated truth sense, to the negation of STMT-GOD-EXISTS; only then does it matter whether his denial reaches robust or also minimal truth."
+blocker = "No verified problem-of-evil argument concludes the negation of STMT-GOD-EXISTS (the Rowe cores are themselves only planned to it), and no record states which truth sense its evil premise requires."
+
+[[statement]]
+id = "Every TRUTH_APT_3 minimally apt sentence is TRUTH_APT_1"
+lean = "MinimalAptnessIsAptitude"
+paraphrase = "Open, unattributed bridge (#1558): every minimally truth-apt sentence (DEF-MINIMAL-TRUTH-APTNESS) is apt for truth in the neutral sense of O'Connor's gloss, the kind of sentence that can be true or false (DEF-TRUTH-VALUE, TRUTH_APT_1). Only this direction. It is what the any-sense reading of O'Connor's denial needs beyond his sourced statement; the robust-only reading does not need it."
+definitions = ["ebde7b6b-f826-55a2-a6d1-73df6b9475df", "b83ce6c8-65a0-5006-a68c-250addcf1eac"]
+disambiguations = ["8e55e523-3436-5f78-a43a-85d1233db2c5"]
+
 [[argument]]
 id = "No robust moral error, from quasi-realism"
 theorem = "quasiRealismExcludesRobustMoralError"
@@ -109,3 +138,44 @@ predicate = "tests"
 object_kind = "statement"
 object_id = "No one errs about a moral matter over robust truth-aptness"
 note = "Tests the scope of the robust-error statement: one quasi-realist interpretation satisfies it and still has a minimal moral error, so the statement does not settle the minimal question."
+
+[[argument]]
+id = "No moral sentence is robustly apt, from O'Connor's denial and the aptitude bridge"
+theorem = "emotivismDeniesRobustAptness"
+premises = ["5b0b9f9e-c64e-58b5-99c4-adee054275ea", "Every TRUE_4 robustly apt sentence is TRUTH_APT_1"]
+conclusion = "No moral sentence is TRUE_4 robustly apt (robust-only reading of O'Connor)"
+comparator_theorems = ["bridgeOmissionControl"]
+axioms = []
+rule = "The bridge makes a robustly apt sentence apt; emotivism denies every moral sentence aptness"
+meaning = "Q-ROBUST-TRUTH, O'Connor's column (#1558): from his denial of truth value at all (STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE, neutral aptitude TRUTH_APT_1) and the open bridge aa8fb5ca that a robustly truth-apt sentence can be true or false, no moral sentence is robustly truth-apt. This is also the robust-only reading of his denial, so that reading holds whichever reading is chosen. The bridge relates TRUTH_APT_1 and TRUE_4, senses of different terms, so it is an ordinary listed premise, not a sense_bridges entry; it meets #1376's direction (used contrapositively) and non-triviality (Comparator checks the omission control) conditions. Conditional consequence; off the root, with a connection plan."
+
+[[argument]]
+id = "No moral sentence apt in any sense, from O'Connor's denial and both bridges"
+theorem = "emotivismDeniesAptnessInAnySense"
+premises = ["5b0b9f9e-c64e-58b5-99c4-adee054275ea", "Every TRUE_4 robustly apt sentence is TRUTH_APT_1", "Every TRUTH_APT_3 minimally apt sentence is TRUTH_APT_1"]
+conclusion = "No moral sentence is TRUE_4 robustly or TRUTH_APT_3 minimally apt (any-sense reading of O'Connor)"
+sense_bridges = [{ term = "TRUTH_APT", from = "TRUTH_APT_1", to = "TRUTH_APT_3", statement_id = "Every TRUTH_APT_3 minimally apt sentence is TRUTH_APT_1" }]
+comparator_theorems = ["minimalBridgeOmissionControl"]
+axioms = []
+rule = "Each bridge makes the sentence apt; emotivism denies every moral sentence aptness"
+meaning = "The any-sense reading of O'Connor's denial (#1558) follows from his sourced denial of aptitude (TRUTH_APT_1) with both open bridges: robust aptness and minimal aptness are each a kind of aptitude. The minimal bridge is the TRUTH_APT_1/TRUTH_APT_3 sense bridge: a conditional from TRUTH_APT_3 to TRUTH_APT_1, used contrapositively, and not derivable without the premise (Comparator checks an omission control in which O'Connor's statement and the robust bridge hold, the minimal bridge fails, and a moral sentence is minimally truth-apt). The robust bridge relates senses of different terms and is an ordinary premise. This shows what the any-sense reading needs; it does not choose that reading. Conditional consequence; off the root, with a connection plan."
+
+[[argument]]
+id = "The any-sense reading of O'Connor's denial entails the robust-only reading"
+theorem = "anySenseStrengthensRobustOnly"
+premises = ["No moral sentence is TRUE_4 robustly or TRUTH_APT_3 minimally apt (any-sense reading of O'Connor)"]
+conclusion = "No moral sentence is TRUE_4 robustly apt (robust-only reading of O'Connor)"
+axioms = []
+rule = "Projection of the robust conjunct"
+meaning = "Strength order of the reading fork (#1017, #1558): the any-sense reading (no moral sentence is robustly or minimally truth-apt) entails the robust-only reading (no moral sentence is robustly truth-apt). Backs the strengthens relation between the two sibling readings."
+
+[[relation]]
+id = "The any-sense reading of O'Connor's denial strengthens the robust-only reading"
+label = "The any-sense reading of O'Connor's denial strengthens the robust-only reading"
+subject_kind = "statement"
+subject_id = "No moral sentence is TRUE_4 robustly or TRUTH_APT_3 minimally apt (any-sense reading of O'Connor)"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "No moral sentence is TRUE_4 robustly apt (robust-only reading of O'Connor)"
+verification_result_id = "The any-sense reading of O'Connor's denial entails the robust-only reading"
+note = "Sibling readings of O'Connor's 'no truth value at all' (#1558): the any-sense reading entails the robust-only one by projection (result for 'The any-sense reading of O'Connor's denial entails the robust-only reading'). The fork is one of strength, so it is recorded as strong and weak versions rather than a disambiguation."

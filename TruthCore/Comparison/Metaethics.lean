@@ -88,11 +88,11 @@ The questions:
 | 1. Grounding | S: no objective moral truths | U | U: explanatory order (§5.2) and supervenience (§3.4) are recorded, but neither answers what makes a moral judgment true | S: actuality and privation (q.5, q.48); ontological good, which no derivation links to the moral question (`DISAMB-GOOD-PRACTICAL-AND-ONTOLOGICAL`) |
 | 2. Validity | U | U | S: Gibbard's compositional content (the content of a normative judgment is the set of world-norm pairs it rules out, and complex sentences combine these: claim SEP-MORAL-COGNITIVISM-2-5-GIBBARD-CONTENT-INVARIANT), with constant meaning across embedding (`STMT-EXPRESSIVIST-MORAL-MEANING-INVARIANT`, §2.4); `EXPRESSIVISM-CONSISTENT-WITH-GEACH-VALIDITY` shows consistency with validity but derives no explanation of it | U: the only claim is truth-aptness, which supplies no compositional semantics |
 | 3R. Robust error | V: none (result 32c8cef3, from his denial of truth value and the open bridge aa8fb5ca that a robustly truth-apt sentence can be true or false) | U | V: none (result 59b36e65 ("No robust moral error, from quasi-realism"), #1558) | U: the q.94 a.4 claim affirms aptitude (DEF-TRUTH-VALUE), which entails neither robust nor minimal aptness; re-upgrade with a sourced robust reading of q.94 a.4 (row 6), and `AQUINAS-ST-I-II-Q94-A4-GERMANS-ERRED` then applies unchanged |
-| 3M. Minimal error | U on the robust-only reading of "no truth value at all"; on the any-sense reading the parallel open bridge (a minimally truth-apt sentence can be true or false) would give "none" (fork below) | U | V, possibility: robust and minimal error come apart in a quasi-realist model (control result e460d7de; the legacy `QUASI-REALISM-ADMITS-MORAL-ERROR` records its error commitment in the neutral aptitude sense) | U: needs the bridge that Aquinas's truth-aptness is at least minimal |
+| 3M. Minimal error | U: answered ("none") only on the any-sense reading of his denial (statement a9e69bda, derived in result aac4ada3 with the open minimal bridge 67aca4f7); on the robust-only reading (d57dc81e) unanswered; no claim chooses the reading | U | V, possibility: robust and minimal error come apart in a quasi-realist model (control result e460d7de; the legacy `QUASI-REALISM-ADMITS-MORAL-ERROR` records its error commitment in the neutral aptitude sense) | U: needs the bridge that Aquinas's truth-aptness is at least minimal |
 | 4R. Robust disagreement | V: no contradiction (result 830d2140, with the same bridge) | S: the disagreement is one of opposed interests and mutual redirection (Stevenson 1937, pp. 27–29) | V: no contradiction (result 8cd8ef5c (no robust genuine contradiction, from quasi-realism), #1558) | U: as in 3R |
-| 4M. Minimal disagreement | U | U | U (was S, an analyst inference from minimal truth-aptness; re-upgrade with the one-step derivation from `STMT-QUASI-REALIST-MINIMAL-TRUTH-APT`) | U (was S, inferred from truth-aptness; re-upgrade as in 3M) |
+| 4M. Minimal disagreement | U: as in 3M | U | U (was S, an analyst inference from minimal truth-aptness; re-upgrade with the one-step derivation from `STMT-QUASI-REALIST-MINIMAL-TRUTH-APT`) | U (was S, inferred from truth-aptness; re-upgrade as in 3M) |
 | 5. Progress | U (on the cognitive reading of correction) | U | S: minimal correction (§4.3) | S: correction of corruption (q.94 a.5 ad 1) |
-| 6. Robust truth | S: no truth value at all | U | V: not robust, a deviation (`QUASI-REALISM-DEVIATES-ON-ROBUST-TRUTH`); sustained on the anti-realist order of explanation (`ANTIREALIST-ORDER-SUSTAINS-ROBUST-TRUTH-DEVIATION`), collapsed by the collapse premise (`MINIMALISM-COLLAPSES-ROBUST-TRUTH-DEVIATION`), open | U (was S, #1558): q.94 a.4 states practical truth or rectitude, "the same for all" as to the common principles: truth-aptness and universality, not truth beyond the minimal. Re-upgrade with a sourced claim reading it as robust |
+| 6. Robust truth | V: no moral sentence is robustly truth-apt (d57dc81e, result 8e7467e4, from his denial of truth value and the open bridge aa8fb5ca); it holds on both readings of his denial, since the any-sense reading a9e69bda strengthens it | U | V: not robust, a deviation (`QUASI-REALISM-DEVIATES-ON-ROBUST-TRUTH`); sustained on the anti-realist order of explanation (`ANTIREALIST-ORDER-SUSTAINS-ROBUST-TRUTH-DEVIATION`), collapsed by the collapse premise (`MINIMALISM-COLLAPSES-ROBUST-TRUTH-DEVIATION`), open | U (was S, #1558): q.94 a.4 states practical truth or rectitude, "the same for all" as to the common principles: truth-aptness and universality, not truth beyond the minimal. Re-upgrade with a sourced claim reading it as robust |
 | 7. Normative reasons | U | U | U | S: the first precept (a.2) |
 | 8. Evil premise | U: not derived from `OConnorEmotivism` (C under his further 2016 commitment, below) | U | U | U: not derived from `CatholicNaturalLaw`; the separate problem-of-evil theory entails it (see below) |
 
@@ -100,7 +100,7 @@ The questions:
 
 | Theory | V | S | U | C |
 |---|---|---|---|---|
-| O'Connor | 2 | 2 | 6 | 0 |
+| O'Connor | 3 | 1 | 6 | 0 |
 | Stevenson | 0 | 1 | 9 | 0 |
 | Quasi-realism | 4 | 2 | 4 | 0 |
 | Catholic natural law | 0 | 3 | 7 | 0 |
@@ -118,12 +118,14 @@ Prose:
   can be true or false: his "no truth value at all" denies aptitude (DEF-TRUTH-VALUE,
   neutral between robust and minimal truth). The legacy results
   `EMOTIVISM-EXCLUDES-MORAL-ERROR` and `EMOTIVISM-EXCLUDES-GENUINE-MORAL-CONTRADICTION`
-  remain his answers over aptitude itself. **Interpretation fork for 3M/4M:** read as
-  a denial of truth value in any sense, his view would also deny minimal aptness
-  through the parallel bridge (a minimally truth-apt sentence can be true or false) and
-  answer "no"; read as the robust-only denial that quasi-realists attribute to classical
-  emotivism, it leaves the minimal questions unanswered. Neither the parallel bridge
-  nor a claim choosing the reading is recorded, so 3M and 4M stay U. Its conflict
+  remain his answers over aptitude itself. **Interpretation fork for 3M/4M**, recorded as strong and weak sibling statements
+  (open analyst readings, attribution deferred): the any-sense reading a9e69bda (no moral
+  sentence is robustly or minimally truth-apt) strengthens the robust-only reading
+  d57dc81e (no moral sentence is robustly truth-apt). The robust-only reading follows
+  from his sourced denial with the bridge aa8fb5ca (result 8e7467e4) and answers rows 3R,
+  4R and 6. The any-sense reading needs the further open bridge 67aca4f7 (a minimally
+  truth-apt sentence can be true or false; result aac4ada3) and would also answer 3M and
+  4M ("none"). No claim chooses between the readings, so 3M and 4M stay U. Its conflict
   with the evil premise is real but needs a commitment outside this bundle (below).
   It leaves validity, progress (on the cognitive reading) and normative reasons
   unexplained.

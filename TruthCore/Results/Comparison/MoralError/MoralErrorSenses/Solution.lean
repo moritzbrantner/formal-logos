@@ -101,4 +101,48 @@ theorem bridgeOmissionControl :
     fun h => h () trivial,
     fun h => h () () trivial ⟨trivial, trivial, id⟩⟩
 
+/-- Q-ROBUST-TRUTH, O'Connor's column, and the robust-only reading of his denial (#1558):
+from his denial of truth value (aptitude, TRUTH_APT_1) and the open bridge that a
+robustly truth-apt sentence can be true or false, no moral sentence is robustly
+truth-apt. -/
+theorem emotivismDeniesRobustAptness {Sentence : Type}
+    (Moral TruthApt RobustlyTruthApt : Sentence → Prop)
+    (hEmotivism : MoralStatementsLackTruthValueReading Moral TruthApt)
+    (hBridge : RobustAptnessIsAptitude RobustlyTruthApt TruthApt) :
+    NoMoralSentenceRobustlyTruthApt Moral RobustlyTruthApt :=
+  fun φ hMoral hRobust => hEmotivism φ hMoral (hBridge φ hRobust)
+
+/-- The any-sense reading of O'Connor's denial (#1558) follows from his denial of truth
+value with both open bridges: robust and minimal aptness are each a kind of aptitude. -/
+theorem emotivismDeniesAptnessInAnySense {Sentence : Type}
+    (Moral TruthApt RobustlyTruthApt MinimalTruthApt : Sentence → Prop)
+    (hEmotivism : MoralStatementsLackTruthValueReading Moral TruthApt)
+    (hRobust : RobustAptnessIsAptitude RobustlyTruthApt TruthApt)
+    (hMinimal : MinimalAptnessIsAptitude MinimalTruthApt TruthApt) :
+    NoMoralSentenceTruthAptInAnySense Moral RobustlyTruthApt MinimalTruthApt :=
+  fun φ hMoral => ⟨fun h => hEmotivism φ hMoral (hRobust φ h),
+    fun h => hEmotivism φ hMoral (hMinimal φ h)⟩
+
+/-- Omission control for the minimal bridge (non-triviality, #1376): without it, a moral
+sentence can lack aptitude and still be minimally truth-apt, so the any-sense reading
+fails while O'Connor's statement and the robust bridge hold. -/
+theorem minimalBridgeOmissionControl :
+    ∃ (Moral TruthApt RobustlyTruthApt MinimalTruthApt : Unit → Prop),
+      MoralStatementsLackTruthValueReading Moral TruthApt ∧
+        RobustAptnessIsAptitude RobustlyTruthApt TruthApt ∧
+        ¬ MinimalAptnessIsAptitude MinimalTruthApt TruthApt ∧
+        ¬ NoMoralSentenceTruthAptInAnySense Moral RobustlyTruthApt MinimalTruthApt :=
+  ⟨fun _ => True, fun _ => False, fun _ => False, fun _ => True,
+    fun _ _ h => h, fun _ h => h,
+    fun h => h () trivial,
+    fun h => (h () trivial).2 trivial⟩
+
+/-- Strength order of the fork (#1017): the any-sense reading entails the robust-only
+reading. -/
+theorem anySenseStrengthensRobustOnly {Sentence : Type}
+    (Moral RobustlyTruthApt MinimalTruthApt : Sentence → Prop)
+    (hAnySense : NoMoralSentenceTruthAptInAnySense Moral RobustlyTruthApt MinimalTruthApt) :
+    NoMoralSentenceRobustlyTruthApt Moral RobustlyTruthApt :=
+  fun φ hMoral => (hAnySense φ hMoral).1
+
 end TruthCore.Results.Comparison.MoralError.MoralErrorSenses

@@ -39,8 +39,9 @@ questions in separate rows (#1558; owner decision on #390, item 1), is in
   result e460d7de states the same model's error over the minimal predicate and shows
   that robust and minimal error come apart. Where it deviates from realism is in what
   makes the error an error (the grounding question); that is #185's deviation map.
-  Emotivism: unanswered on the robust-only reading of "no truth value at all", "no" on
-  the any-sense reading through a parallel minimal bridge that is not recorded.
+  Emotivism: unanswered on the robust-only reading of "no truth value at all"
+  (statement d57dc81e), "no" on the any-sense reading (statement a9e69bda), which needs
+  the further open bridge that a minimally truth-apt sentence can be true or false.
 * **Q-MORAL-DISAGREEMENT** (is a moral disagreement a contradiction?), split the
   same way. Robust: emotivism **no**
   (result 830d2140, through the same bridge), quasi-realism **no**

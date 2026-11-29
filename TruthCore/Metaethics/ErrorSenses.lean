@@ -63,6 +63,30 @@ def RobustAptnessIsAptitude {Sentence : Sort v} (RobustlyTruthApt TruthApt : Sen
     Prop :=
   ∀ φ, RobustlyTruthApt φ → TruthApt φ
 
+/-- O'Connor's denial of truth value, robust-only reading (#1558; open analyst reading,
+attribution deferred): no moral sentence is robustly truth-apt (`RobustlyTruthApt`,
+DEF-TRUTH-ROBUST). Nothing is said about minimal truth-aptness. The weak version of the
+fork whose strong version is `NoMoralSentenceTruthAptInAnySense`. -/
+def NoMoralSentenceRobustlyTruthApt {Sentence : Sort v} (Moral RobustlyTruthApt : Sentence → Prop) :
+    Prop :=
+  ∀ φ, Moral φ → ¬ RobustlyTruthApt φ
+
+/-- O'Connor's denial of truth value, any-sense reading (#1558; open analyst reading,
+attribution deferred): no moral sentence is truth-apt in either sense, robustly
+(`RobustlyTruthApt`, DEF-TRUTH-ROBUST) or minimally (`MinimalTruthApt`,
+DEF-MINIMAL-TRUTH-APTNESS). The strong version of the fork. -/
+def NoMoralSentenceTruthAptInAnySense {Sentence : Sort v}
+    (Moral RobustlyTruthApt MinimalTruthApt : Sentence → Prop) : Prop :=
+  ∀ φ, Moral φ → ¬ RobustlyTruthApt φ ∧ ¬ MinimalTruthApt φ
+
+/-- Bridge, open and unattributed (#1558): a minimally truth-apt sentence can be true or
+false. Minimal aptness (`MinimalTruthApt`, DEF-MINIMAL-TRUTH-APTNESS) is a kind of aptitude
+for truth (`TruthApt`, DEF-TRUTH-VALUE, neutral aptitude). Only this direction. It is what
+the any-sense reading of O'Connor's denial needs beyond his sourced statement. -/
+def MinimalAptnessIsAptitude {Sentence : Sort v} (MinimalTruthApt TruthApt : Sentence → Prop) :
+    Prop :=
+  ∀ φ, MinimalTruthApt φ → TruthApt φ
+
 /-- The robust and minimal error questions come apart (#1558): there is an
 interpretation in which quasi-realism's reading holds (every moral sentence minimally
 but not robustly truth-apt), no one errs over robust aptness, and someone errs over

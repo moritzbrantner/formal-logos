@@ -1,0 +1,11 @@
+{
+  "id": "45e8df18-d740-44bd-a346-5683a41247d9",
+  "label": "The any-sense reading of O'Connor's denial strengthens the robust-only reading",
+  "subject_kind": "statement",
+  "subject_id": "a9e69bda-17a8-4e6b-8325-226c7ba5b269",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "d57dc81e-0720-4f36-a13c-40d951a96fe8",
+  "verification_result_id": "898cc0e8-3413-4279-aa2e-a6e1ea2a0292",
+  "note": "Sibling readings of O'Connor's 'no truth value at all' (#1558): the any-sense reading entails the robust-only one by projection (result for 'The any-sense reading of O'Connor's denial entails the robust-only reading'). The fork is one of strength, so it is recorded as strong and weak versions rather than a disambiguation."
+}

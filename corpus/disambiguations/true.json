@@ -39,6 +39,14 @@
         {
           "declaration": "TruthCore.Metaethics.RobustAptnessIsAptitude",
           "parameter": "RobustlyTruthApt"
+        },
+        {
+          "declaration": "TruthCore.Metaethics.NoMoralSentenceRobustlyTruthApt",
+          "parameter": "RobustlyTruthApt"
+        },
+        {
+          "declaration": "TruthCore.Metaethics.NoMoralSentenceTruthAptInAnySense",
+          "parameter": "RobustlyTruthApt"
         }
       ]
     },

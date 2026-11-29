@@ -24,6 +24,10 @@
         {
           "declaration": "TruthCore.English.OConnor.MoralStatementsLackTruthValueReading",
           "parameter": "TruthApt"
+        },
+        {
+          "declaration": "TruthCore.Metaethics.MinimalAptnessIsAptitude",
+          "parameter": "TruthApt"
         }
       ]
     },
@@ -45,6 +49,14 @@
         },
         {
           "declaration": "TruthCore.Metaethics.SomeMinimalMoralError",
+          "parameter": "MinimalTruthApt"
+        },
+        {
+          "declaration": "TruthCore.Metaethics.NoMoralSentenceTruthAptInAnySense",
+          "parameter": "MinimalTruthApt"
+        },
+        {
+          "declaration": "TruthCore.Metaethics.MinimalAptnessIsAptitude",
           "parameter": "MinimalTruthApt"
         }
       ]
