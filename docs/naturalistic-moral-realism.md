@@ -52,7 +52,12 @@ exhaustive reconstructions of either author's worldview.
 
 **V** means the indicated *scoped* answer has a formal result; **S** a sourced
 answer whose defense is open; **U** no answer to that question in the recorded
-account; **C** a contradiction of the stated shared datum. In particular,
+account; **C** a contradiction of the stated shared datum. A cell is **S** only
+when a recorded claim's own statement gives the account's answer to that question.
+An answer inferred by the analyst from a claim about something else (for example
+from truth-aptness alone) is **U** until a sourced claim or a verified result
+supplies it (owner decision of 2026-10-26 on #390, item 3; #1558). Each such
+downgrade below names what would re-upgrade it. In particular,
 consistency with moral error answers **can error occur?**, not **has error
 actually occurred?** Neither consistency nor a proposed definition establishes
 successful objective grounding in reality.
@@ -65,28 +70,35 @@ availability.
 | Shared question | Railton | Boyd | Catholic natural law |
 |---|---|---|---|
 | Q-MORAL-GROUNDING: what makes the evaluative judgment true; what is the explanatory order? | **S:** natural relational/dispositional facts ground objective interests; impartial rationality over those interests assesses rightness (pp.175–176,190–191). Ideal response tracks the basis. | **S:** human goods and their causal homeostasis, not approval alone, define goodness and regulate its recognition (§§4.3,4.5). | **S:** actuality for ontological good and privation of a *due* good for evil (ST I q.5 a.1, q.48 a.3). The bridge to each practical judgment remains substantive. |
-| Q-MORAL-LANGUAGE-VALIDITY: why does moral modus ponens preserve truth? | **S:** descriptive propositions are the proposed account. `NATURAL-PREDICATE-MODUS-PONENS` verifies its logical part under an adopted shared semantics; the full semantic bridge is open. | **S:** descriptive positive-goodness propositions; the same logical result applies conditionally, with the same open semantic bridge. | **S:** truth-apt practical propositions; the same logical result applies conditionally, with the same open semantic bridge. |
+| Q-MORAL-LANGUAGE-VALIDITY: why does moral modus ponens preserve truth? | **S:** descriptive propositions are the proposed account. `NATURAL-PREDICATE-MODUS-PONENS` verifies its logical part under an adopted shared semantics; the full semantic bridge is open. | **S:** descriptive positive-goodness propositions; the same logical result applies conditionally, with the same open semantic bridge. | **U** (was S; #1558): the only claim is truth-aptness (q.94 a.4), and truth-aptness alone supplies no compositional semantics (below). Re-upgrade: a sourced claim that the account gives moral sentences propositional, compositional truth conditions. |
 | Q-MORAL-ERROR: can an appraiser be mistaken? | **V, possibility:** the fragment admits a false, truth-apt moral belief alongside a true ascription (`NATURALIST-RAILTON-ASCRIPTION-CONSISTENT`). Fallible learning and mistaken moralities are explicit, pp.165,193–195. | **V, possibility:** the positive-case fragment admits cognitive error (`NATURALIST-BOYD-ASCRIPTION-CONSISTENT`); §§1.1,4.4,4.6. | **V:** the existing Germans result supplies an attributed instance (`AQUINAS-ST-I-II-Q94-A4-GERMANS-ERRED`). |
-| Q-MORAL-DISAGREEMENT: can contrary judgments conflict in belief? | **S:** yes, appraisers can disagree about an objective criterion (pp.165,195); a clash of feelings is not the account. | **S:** yes, divergent conceptions may concern a shared referent (§§4.5–4.6); hard cases can also be genuinely indeterminate. | **S:** yes, practical judgments can be true or false (q.94 a.4); disagreement need not be a different natural law. |
+| Q-MORAL-DISAGREEMENT: can contrary judgments conflict in belief? | **U** (was S; #1558): no recorded Railton claim states an answer to the disagreement question; the cell inferred one from his cognitivism and the pp.193–195 learning claim. Re-upgrade: a claim on a passage where Railton treats moral disagreement. | **S:** yes, divergent conceptions may concern a shared referent (§§4.5–4.6); hard cases can also be genuinely indeterminate. | **U** (was S; #1558): inferred from truth-aptness (q.94 a.4), not stated. Re-upgrade: a sourced claim, or the one-step derivation from `STMT-MORAL-JUDGMENTS-ARE-TRUTH-APT` to genuine contradiction (audit #390 section 6 candidate). |
 | Q-MORAL-PROGRESS: can revision correct a view? | **S:** feedback from excluded interests can correct norms; reversals and persistent domination remain possible (pp.193–195). | **S:** improved understanding of human goods and social experiments can correct judgments (§§4.3–4.4). No guarantee of convergence. | **S:** corruption of natural-law judgment needs correction (q.94 a.5 ad 1); this is not a theorem of inevitable historical progress. |
-| Q-ROBUST-TRUTH: is truth more than minimal acceptance? | **S:** non-epistemic truth and objective relational properties (p.165); the proposed truthmaking account is not proved adequate. | **S:** real properties and truth substantially independent of moral opinions (§1.1); no universal bivalence over vague cases is asserted. | **S:** practical truth/rectitude (q.94 a.4). This source answer has no new proof of a complete truth theory here. |
+| Q-ROBUST-TRUTH: is truth more than minimal acceptance? | **S:** non-epistemic truth and objective relational properties (p.165); the proposed truthmaking account is not proved adequate. | **S:** real properties and truth substantially independent of moral opinions (§1.1); no universal bivalence over vague cases is asserted. | **U** (was S; #1558): the q.94 a.4 claim states truth-aptness (practical truth or rectitude, the same for all as to common principles), not that this truth is more than minimal. Re-upgrade: a sourced claim reading Aquinas's practical truth as robust. |
 | Q-NORMATIVE-REASONS: why pursue the good? | **S:** instrumental reasons from actual/objective interests, and justification from an impartial standpoint; not every rational agent has an end-independent instrumental reason (pp.201–204). | **S:** human needs and sympathy contingently join moral cognition and reasons in normal humans (§4.7); informed indifference is logically possible. | **S:** the first practical precept says pursue good and avoid evil, in the order of natural inclinations (q.94 a.2). Its self-evidence/defense is an existing open candidate. |
 | Q-EVIL-PREMISE: is the problem of evil's existential sentence true? | **U:** this thin bundle does not assert an actual instance satisfying that separately identified sentence. A criterion for wrongness is not an existential premise. | **U:** similarly no actual evil-premise instance is derived. | **U:** similarly absent from `CatholicNaturalLaw`; the separately sourced problem-of-evil bundle proves it with additional premises. |
-| Q-MIND-INDEPENDENCE: independent of appraisers' moral beliefs? | **S:** yes; dependence on actual human constitution, needs and circumstances is not dependence on mere moral opinion (pp.165,182–183). | **S:** largely independent of opinions/theories, not independent of all psychological and social facts (§1.1). | **S:** general practical truth is common to all (q.94 a.4); variable circumstances and mistaken particular conclusions are distinguished. |
-| Q-MORAL-EPISTEMOLOGY: how can we know? | **S:** fallible experiential feedback and historically constrained inquiry (pp.179–182,193–199), with external criteria of warrant (p.171). | **S:** observation, sympathy, trained judgment and reflective equilibrium; adequate prior approximation and causal access are required (§§4.2–4.5). | **S:** first principles through practical reason and natural inclinations, with special conclusions liable to corruption (q.94 aa.2,4). No infallibility claim. |
+| Q-MIND-INDEPENDENCE: independent of appraisers' moral beliefs? | **S:** yes; dependence on actual human constitution, needs and circumstances is not dependence on mere moral opinion (pp.165,182–183). | **S:** largely independent of opinions/theories, not independent of all psychological and social facts (§1.1). | **U** (was S; #1558): "the same for all" is universality of the common principles, not independence from appraisers' beliefs. Re-upgrade: a sourced claim on appraiser independence. |
+| Q-MORAL-EPISTEMOLOGY: how can we know? | **S:** fallible experiential feedback and historically constrained inquiry (pp.193–195, claim RAILTON-193-FALLIBLE-LEARNING). The earlier citations of pp.179–182 and p.171 (external criteria of warrant) have no recorded claim and are withdrawn until one exists (#1558). | **S:** observation, sympathy, trained judgment and reflective equilibrium; adequate prior approximation and causal access are required (§§4.2–4.5). | **S:** first principles through practical reason and natural inclinations, with special conclusions liable to corruption (q.94 aa.2,4). No infallibility claim. |
 
 | Theory | V | S | U | C |
 |---|---:|---:|---:|---:|
-| Railton, recorded fragment | 1 | 8 | 1 | 0 |
+| Railton, recorded fragment | 1 | 7 | 2 | 0 |
 | Boyd, recorded fragment | 1 | 8 | 1 | 0 |
-| Catholic natural law, same expanded questions | 1 | 8 | 1 | 0 |
+| Catholic natural law, same expanded questions | 1 | 4 | 5 | 0 |
 
 These counts measure the availability and kind of recorded answers, not their
-truth, strength or equal philosophical merit. The source-backed propositional response in the validity cells has a verified
-logical part **only under the expressly adopted shared compositional
-semantics**, so those cells stay S rather than V. The response and this open
-bridge are made explicit equally for Catholic natural law, expanding the older
-#185 record. The open bridge is
+truth, strength or equal philosophical merit. The source-backed propositional response in the Railton and Boyd validity cells
+(their descriptive-truth claims) has a verified logical part **only under the
+expressly adopted shared compositional semantics**, so those cells stay S rather
+than V. The same logical result would apply to Catholic natural law under the
+same open bridge, but no recorded claim gives that account a propositional
+semantics (only truth-aptness), so its cell is U (#1558; the older #185 record
+also counted it unexplained). The error row is the shared question over aptitude
+(DEF-TRUTH-VALUE: the kind of sentence that can be true or false, neutral between
+robust and minimal truth) for all three columns. The robust and minimal readings are
+split in `TruthCore.Comparison.Metaethics` (#1558). There, affirming aptitude entails
+neither robust nor minimal aptness, so the Catholic robust-error cell waits on the same
+sourced robust reading of q.94 a.4 as Q-ROBUST-TRUTH. The open bridge is
 `STMT-DESCRIPTIVE-MORAL-ASCRIPTIONS-HAVE-COMPOSITIONAL-TRUTH-CONDITIONS`,
 with a research candidate. Truth-aptness by itself is not a proof that a
 historical theory supplies that full semantics. The result is a logical

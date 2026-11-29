@@ -1,0 +1,19 @@
+{
+  "id": "0e3d0129-32f5-4443-9e43-41db97a88bdb",
+  "label": "No two people genuinely contradict each other about a moral matter over robust truth-aptness",
+  "paraphrase": "Q-MORAL-DISAGREEMENT, robust reading: no one accepts and another rejects a moral sentence that is robustly truth-apt. TruthCore.Metaethics.NoRobustGenuineMoralContradiction: the shared notion (GenuinelyContradict) with the robust predicate RobustlyTruthApt of the van Roojen readings (DEF-TRUTH-ROBUST) in the contradiction definition's truth-aptness place. Says nothing about disagreement in the minimal sense or in attitude.",
+  "lean_declaration": "TruthCore.Metaethics.NoRobustGenuineMoralContradiction",
+  "definition_ids": [
+    "43e1d389-74c4-57d6-9be9-7c677869fe51",
+    "543c2ef3-ff28-55bd-8442-1906661502bc"
+  ],
+  "disambiguation_ids": [
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
+    "4cf1df76-5f0b-5b97-9cd8-e4616e994c6e"
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "As for the robust moral-error reading: the moral-disagreement row serves the problem-of-evil comparison (#181 for #160) only through a verified argument from the evil premise, in a stated truth sense, to the negation of STMT-GOD-EXISTS, and through the step that a quasi-realist objector has the moral-evil premise only in the minimal sense.",
+    "blocker": "No verified problem-of-evil argument concludes the negation of STMT-GOD-EXISTS, and no record states which truth sense its evil premise requires."
+  }
+}

@@ -4,6 +4,7 @@ module
 public import TruthCore.Results.Modern.Fine.InfiniteDescent.Solution
 public import TruthCore.Results.Modern.Fine.PlgDerivedRules.Solution
 public import TruthCore.Results.Modern.Fine.StrictGroundAcyclic.Solution
+public import TruthCore.Results.Modern.Hume.CauseCarrier.Solution
 public import TruthCore.Results.Modern.Hume.Conceivability.Solution
 public import TruthCore.Results.Modern.Hume.Induction.Solution
 public import TruthCore.Results.Modern.Hume.Regularity.Solution
