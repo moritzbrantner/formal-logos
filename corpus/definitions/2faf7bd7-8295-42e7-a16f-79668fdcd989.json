@@ -1,0 +1,9 @@
+{
+  "id": "2faf7bd7-8295-42e7-a16f-79668fdcd989",
+  "label": "CONDITIONAL_OBLIGATION_1: O(A | C), every selected ideal C-world is an A-world (vacuous)",
+  "term": "conditional obligation (dyadic ought, vacuous convention)",
+  "definition": "`COught I w C A := Would I.select w C A`, i.e. `I.select w C ⊆ A`. The extensional clause is CounterfactualSelection.Would, reused; the selector is an ideality standard, not closeness. With empty selection it holds of every A (vacuous convention; CoreLaws conjunct 8).",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.COught"
+}

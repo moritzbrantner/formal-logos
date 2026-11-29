@@ -30,14 +30,7 @@
     "c529e8d3-43e3-53a8-a82f-3955e9815265",
     "83264cf5-01fe-52fc-9a00-eeb024f6496e"
   ],
-  "sense_bridges": [
-    {
-      "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "statement_id": "2b20b5af-d653-56ba-8001-35903fb3d1ea"
-    }
-  ],
+  "sense_bridges": [],
   "strong_version_needed": {
     "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21": "The closed-collection weak version does not suffice: in ClosedGroundingRoots Control.rootedCycle (result 66b54b88-8c2f-4d4b-8efe-ed67ed9b1e8c, argument fdd9abd9-5e9a-43b3-b53d-5619071d3245) it holds with reflexive access and the one-way no-novel-edge condition while two necessary concreta support each other (a cycle grounded by a root)."
   }

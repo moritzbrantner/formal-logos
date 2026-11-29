@@ -1,0 +1,9 @@
+{
+  "id": "5362e7ca-9237-4c73-ab4c-0778807a86ae",
+  "label": "Alternating function and successful-output ancestry",
+  "term": "alternating function and successful-output ancestry",
+  "definition": "At one fixed world in the existing PSRStrength.Arena, g precedes f through an output exactly when some eligible output fact e has A.explains w g e and A.explains w e f. Both edges use the same explicitly interpreted fact relation. The first concerns a productive antecedent, the second the grounding of the later function. Temporal order, causal relevance, factivity, transitivity and well-foundedness are not primitive laws of Arena and are not assumed by this definition.",
+  "basis": "stipulative",
+  "note": "Analyst formulation; attribution deferred. See docs/notes/function-history-source-scope.md. Mechanism applicability, historical-function sufficiency and source-level cognitive transfer remain separate from checked consequence. No source claim or metaphysical coherence verdict is added.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.FunctionAncestry"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "a34adcec-4ca4-4c6b-8e06-478ad4431936",
+  "label": "Ordering profile: best context-worlds under a supplied ideality rank, not closeness",
+  "term": "ordering profile (best context-worlds under an ideality rank)",
+  "definition": "`bestIn rank C := {v | v ∈ C ∧ ∀ u ∈ C, rank v ≤ rank u}` and `ordering rank := ⟨fun _ C => bestIn rank C⟩`. Lower rank is more ideal, not closer. It is the same order-theoretic clause as `leastSelection` with a constant world index (CoreLaws), successful and choice-coherent for every preorder; natural-number ranks give nonempty selection, integer ranks need not.",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.bestIn"
+}

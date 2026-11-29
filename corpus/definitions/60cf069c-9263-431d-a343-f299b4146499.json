@@ -5,5 +5,21 @@
   "definition": "UnderstandsIntrinsically F x q: x itself actually understands q (original intentionality), the sense of DEF-UNDERSTANDS (0fa78db2) applied to a content of the symbols. Example: the native speaker understanding Chinese. Counterexample, if the room verdict holds: the man following the rulebook. Not behavioural competence (UNDERSTANDING_2) and not derived intentionality (UNDERSTANDING_3); not the power HAS_INTELLECT_1 (88bc0655), which this frame does not contain.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Alternatives.ChineseRoom.UnderstandsIntrinsically",
-  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "UnderstandsIntrinsically F x q is F.Understands x q: the bearer x itself actually understands the content q (original intentionality), the sense UNDERSTANDING_1 of DEF-UNDERSTANDS applied to a content of the symbols. The wrapper only names the frame's primitive Understands field; Lean fixes nothing about it beyond its type.",
+    "examples": [
+      "The native speaker understanding Chinese."
+    ],
+    "exclusions": [
+      "Behavioural competence (UNDERSTANDING_2, BehavesAsUnderstander), which the man in the room has by construction.",
+      "Derived intentionality (UNDERSTANDING_3, DerivedIntentionality).",
+      "The power HAS_INTELLECT_1 (88bc0655), which this frame does not contain."
+    ],
+    "open_obligations": [
+      "What fixes understanding (program, behaviour, causal powers or etiology) is the question the three accounts answer as separate premises; the primitive does not decide it.",
+      "Whether the man in the room understands is the room verdict, an explicit premise, not part of the meaning."
+    ]
+  }
 }

@@ -32,15 +32,7 @@
   "disambiguation_ids": [
     "83264cf5-01fe-52fc-9a00-eeb024f6496e"
   ],
-  "sense_bridges": [
-    {
-      "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "role": "conclusion",
-      "statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
-    }
-  ],
+  "sense_bridges": [],
   "strong_version_needed": {
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `m.ontic.ExistsAt v x` (in contingentRootOfNonnecessary); `∃ v, m.ontic.frame.access w v ∧ ¬m.ontic.ExistsAt v x` (in contingentRootOfNonnecessary). LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
   }

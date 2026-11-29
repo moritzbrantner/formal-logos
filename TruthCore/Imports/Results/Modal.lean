@@ -26,6 +26,7 @@ public import TruthCore.Results.Modal.DResearch.Scopes.Solution
 public import TruthCore.Results.Modal.DResearch.Witnesses.Solution
 public import TruthCore.Results.Modal.DeonticFutureBoundary.Solution
 public import TruthCore.Results.Modal.DesignatedValidity.Solution
+public import TruthCore.Results.Modal.DyadicDeontic.Solution
 public import TruthCore.Results.Modal.ExistenceDegreeAttainment.Solution
 public import TruthCore.Results.Modal.ExistenceDegreeUnboundedWorldControl.Solution
 public import TruthCore.Results.Modal.ExistenceDegrees.Solution

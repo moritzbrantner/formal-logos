@@ -1,0 +1,9 @@
+{
+  "id": "17359485-fd4a-4c16-a88b-ac656c7bdede",
+  "label": "CONDITIONAL_OBLIGATION_3: some consideration's own ideality standard favours A given C",
+  "term": "conditional obligation (pro tanto favouring)",
+  "definition": "`ProTanto N w C A := ∃ i, COught (N.source i) w C A`, over a `NormProfile` whose sources are one standard per reason-giving consideration. Opposite pro tanto favourings coexist (Controls); no aggregation into all-things-considered obligation is assumed.",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.ProTanto"
+}

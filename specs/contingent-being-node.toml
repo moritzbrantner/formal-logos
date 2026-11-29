@@ -26,10 +26,10 @@ disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]
 id = "STMT-ROUTE-COLLAPSED"
-label = "Rival: every truth at the route's world is NECESSARY_2 there (actual modal collapse)"
+label = "Rival: every truth at the route's world is NECESSARY_17 there (actual modal collapse)"
 lean = "RouteCollapsedAt"
-paraphrase = "Rival (Spinoza/Hume necessitarianism), analyst formulation: full modal collapse at w on the route's frame: every proposition true at w is true at every world accessible from w (the modal library's MC F allPredicates w, actual collapse). The box is the frame's Kripke box, the same box as NECESSARY_2."
-definitions = ["DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-KANT-ONTOLOGICAL-MODEL"]
+paraphrase = "Rival (Spinoza/Hume necessitarianism), analyst formulation: full modal collapse at w on the route's frame: every proposition true at w is true at every world accessible from w (the modal library's MC F allPredicates w, actual collapse). The box is the frame box NECESSARY_17, whose restriction to one individual's existence is NECESSARY_2."
+definitions = ["DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-KANT-ONTOLOGICAL-MODEL", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
 disambiguations = ["DISAMB-NECESSARY", "DISAMB-MODAL-K-COLLAPSE-MODES"]
 
 [[statement]]
@@ -37,7 +37,7 @@ id = "STMT-ROUTE-NEC-COLLAPSED"
 label = "Rival: modal collapse holds at every world accessible from the route's world"
 lean = "RouteNecessarilyCollapsedAt"
 paraphrase = "Rival (necessary collapse), analyst formulation: full modal collapse (MC F allPredicates) holds at every world accessible from w on the route's frame. In frame class K it is compatible with an actual contingent being (CONTINGENT-NODE-CONTROLS, step frame); it is a rival of the contingency node on the KT reading of NECESSARY_2."
-definitions = ["DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-KANT-ONTOLOGICAL-MODEL", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
 disambiguations = ["DISAMB-NECESSARY", "DISAMB-MODAL-K-COLLAPSE-MODES", "DISAMB-MODAL-T-COLLAPSE-MODES"]
 
 [[statement]]
@@ -66,10 +66,10 @@ disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]
 id = "STMT-ROUTE-NOT-COLLAPSED"
-label = "The route's world is not modally collapsed (some truth there is not NECESSARY_2)"
+label = "The route's world is not modally collapsed (some truth there is not NECESSARY_17)"
 lean = "RouteNotCollapsedAt"
 paraphrase = "Negation of STMT-ROUTE-COLLAPSED: it is not the case that every proposition true at w is true at every world accessible from w on the route's frame."
-definitions = ["DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-KANT-ONTOLOGICAL-MODEL", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
 disambiguations = ["DISAMB-NECESSARY", "DISAMB-MODAL-K-COLLAPSE-MODES"]
 
 [[statement]]
@@ -77,7 +77,7 @@ id = "STMT-ROUTE-NOT-NEC-COLLAPSED"
 label = "Modal collapse does not hold at every world accessible from the route's world"
 lean = "RouteNotNecessarilyCollapsedAt"
 paraphrase = "Negation of STMT-ROUTE-NEC-COLLAPSED: it is not the case that full modal collapse holds at every world accessible from w on the route's frame."
-definitions = ["DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-KANT-ONTOLOGICAL-MODEL", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
 disambiguations = ["DISAMB-NECESSARY", "DISAMB-MODAL-K-COLLAPSE-MODES", "DISAMB-MODAL-T-COLLAPSE-MODES"]
 
 [[statement]]
@@ -101,7 +101,7 @@ id = "STMT-CONTINGENT-NODE-CONTROLS"
 label = "Finite models for the CONTINGENT_1 node and its modal-collapse refutations"
 lean = "Control.Controls"
 paraphrase = "Formal controls on hand-written Bool/Unit carriers: (1) nonvacuity: on a two-world universal frame with one being at both worlds and one only at world false, the node, the T, B and 5 schemas, the Cogito population node and the grounding premise hold, and every refutation conclusion holds; (2) omissions: on a one-world frame (node omitted) all schemas hold and every rival holds; on the step frame (every world accesses only true) the node holds while the T schema fails and collapse holds at every accessible world, and the B schema fails and collapse holds at some accessible world; on the reflexive frame false-le-true the node and the T schema hold, the B and 5 schemas fail and collapse holds at an accessible world; (3) scope: concrete necessitarianism makes STMT-EVERY-CONTINGENT-GROUNDED-AT true vacuously at every profile and world. No model is claimed to describe reality."
-definitions = ["DEF-KANT-MODAL-CONTINGENCY", "DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-MODAL-STANDARD-T-D-CORRESPONDENCE", "DEF-MODAL-HIJK-CONVERGENCE"]
+definitions = ["DEF-KANT-MODAL-CONTINGENCY", "DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-MODAL-STANDARD-T-D-CORRESPONDENCE", "DEF-MODAL-HIJK-CONVERGENCE", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
 disambiguations = ["DISAMB-KANT-CONTINGENCY", "DISAMB-NECESSARY"]
 
 [[argument]]

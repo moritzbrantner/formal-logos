@@ -1,0 +1,9 @@
+{
+  "id": "a3c1e7ef-e783-4740-b18c-e13245c10e11",
+  "label": "Fixed unaided reserve challenge",
+  "term": "fixed unaided reserve challenge",
+  "definition": "The existing OrganizationalMaintenance.step recurrence runs five times from full reserve with drive enabled and help, regulation and shock disabled. challengeReserve is its final reserve. Positive reserve is the independently fixed benefit input of this toy selection filter. It is not all biological fitness, a normative optimum, or a psychological success condition.",
+  "basis": "stipulative",
+  "note": "Analyst formulation; attribution deferred. See docs/notes/function-history-source-scope.md. Mechanism applicability, historical-function sufficiency and source-level cognitive transfer remain separate from checked consequence. No source claim or metaphysical coherence verdict is added.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.challengeReserve"
+}

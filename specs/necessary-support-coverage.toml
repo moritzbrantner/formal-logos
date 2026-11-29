@@ -14,7 +14,7 @@ results = "TruthCore.Results.Causality.NecessarySupportCoverage"
 id = "A NECESSARY_2 concretum supported anywhere is supported by an actual concretum"
 lean = "NecessarySupportActuallyCovered"
 paraphrase = "Open premise, analyst formulation, unattributed: for every admitted world v and concrete candidates a and b, if b exists at every world accessible from w, a exists at v and a stands to b in the selected relation at v, then some concrete candidate existing at w stands to b in the selected relation at w. The supporter at w may differ from the one at v and need not be necessary; no support edge need persist between worlds. v ranges over every carrier world, including worlds inaccessible from w, so this is not the modal claim that whatever is possibly supported is actually supported; the target b need not exist at v."
-definitions = ["Actual coverage of support of a necessary concretum", "DEF-CONCRETE-SUPPORT-RESTRICTION", "DEF-KANT-MODAL-NECESSITY", "DEF-PRESENT-ESSE-SUPPORT", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["Actual coverage of support of a necessary concretum", "DEF-CONCRETE-SUPPORT-RESTRICTION", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-ONTOLOGICAL-MODEL"]
 disambiguations = ["DISAMB-EXISTENCE-ESSE-SUPPORT", "DISAMB-NECESSARY-EXISTENCE-VS-UNDERIVED"]
 
 [[statement]]
@@ -38,12 +38,11 @@ theorem = "unionWFOfNoNovel"
 strong_version_needed = { "STMT-ACTUAL-GROUNDING-WF" = "The closed-collection weak version does not suffice: in ClosedGroundingRoots Control.limitGrounder (result 66b54b88-8c2f-4d4b-8efe-ed67ed9b1e8c, argument fdd9abd9-5e9a-43b3-b53d-5619071d3245) it holds with reflexive access and the one-way no-novel-edge condition while J2 fails (an endless descending chain of necessary concreta, each also directly grounded by one root). The proof needs well-founded present support, which only the strong version supplies here." }
 premises = ["STMT-ACTUAL-MODAL-REFLEXIVITY", "STMT-ACTUAL-GROUNDING-WF", "STMT-NO-NOVEL-NECESSARY-SUPPORT"]
 sense_bridges = [
-  { term = "NECESSARY", from = "8c881fa6-2b9f-44be-a32a-c8ef29c13643", to = "7af298fb-a2c4-4239-919b-7685f2e1f67a", statement_id = "STMT-ACTUAL-MODAL-REFLEXIVITY" },
 ]
 conclusion = "STMT-CONCRETE-NECESSARY-UNION-WF"
 axioms = []
 rule = "Composition: present support is well-founded by actual grounding well-foundedness; union_wellFounded_of_actual_wellFounded"
-meaning = "Derives J2 of the join, well-foundedness of the cross-world union of support among necessary concreta, from three premises: the selected world accesses itself; the selected relation at w restricted to concreta existing at w is well-founded; and the existing one-way no-novel-edge condition on the concrete subtype (a support edge between necessary concreta at any world where the supporter exists also holds at w). The first two are already premises of the join. Composes the existing union_wellFounded_of_actual_wellFounded with a new lemma that actual grounding well-foundedness makes present support well-founded. The no-novel-edge condition is strictly stronger than J2 given the other two: in the uncovered-edge control J2 and the other two hold while the condition fails. Reflexive access is the sense bridge from frame accessibility (NECESSARY_11) to necessity from w (NECESSARY_2), as in the existing join. Conditional consequence only; no premise is established."
+meaning = "Derives J2 of the join, well-foundedness of the cross-world union of support among necessary concreta, from three premises: the selected world accesses itself; the selected relation at w restricted to concreta existing at w is well-founded; and the existing one-way no-novel-edge condition on the concrete subtype (a support edge between necessary concreta at any world where the supporter exists also holds at w). The first two are already premises of the join. Composes the existing union_wellFounded_of_actual_wellFounded with a new lemma that actual grounding well-foundedness makes present support well-founded. The no-novel-edge condition is strictly stronger than J2 given the other two: in the uncovered-edge control J2 and the other two hold while the condition fails. Reflexive access is a frame condition in the frame vocabulary (DEF-MODAL-FIXTURE-FRAME); its former sense NECESSARY_11 is retired as a carrier (#2242), so no NECESSARY bridge is needed. Conditional consequence only; no premise is established."
 
 [[argument]]
 id = "No mutual necessary support, from actual well-foundedness and no novel edge"
@@ -51,7 +50,6 @@ theorem = "mutualSupportExcluded"
 strong_version_needed = { "STMT-ACTUAL-GROUNDING-WF" = "The closed-collection weak version does not suffice: in ClosedGroundingRoots Control.rootedCycle (result 66b54b88-8c2f-4d4b-8efe-ed67ed9b1e8c, argument fdd9abd9-5e9a-43b3-b53d-5619071d3245) it holds with reflexive access and the one-way no-novel-edge condition while two necessary concreta support each other (a cycle grounded by a root)." }
 premises = ["STMT-ACTUAL-MODAL-REFLEXIVITY", "STMT-ACTUAL-GROUNDING-WF", "STMT-NO-NOVEL-NECESSARY-SUPPORT"]
 sense_bridges = [
-  { term = "NECESSARY", from = "8c881fa6-2b9f-44be-a32a-c8ef29c13643", to = "7af298fb-a2c4-4239-919b-7685f2e1f67a", statement_id = "STMT-ACTUAL-MODAL-REFLEXIVITY" },
 ]
 conclusion = "No two NECESSARY_2 concreta support each other, each at some admitted world"
 axioms = []
@@ -75,8 +73,6 @@ theorem = "underivedOfCoverage"
 strong_version_needed = { "STMT-ACTUAL-GROUNDING-WF" = "Not needed for this endpoint. This interface is retained for comparison with its original proof path; the weak version, the closed-collection condition (registered strengthens, strict by ClosedGroundingRoots Control.limitGrounder), suffices: ClosedGroundingRoots.underivedOfCoverageClosed proves the same endpoint from the same premises with it in place of well-founded actual grounding. That reduction establishes none of the remaining premises.", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `m.ontic.ExistsAt v x` (in contingentRootOfNonnecessary); `∃ v, m.ontic.frame.access w v ∧ ¬m.ontic.ExistsAt v x` (in contingentRootOfNonnecessary). LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity." }
 premises = ["STMT-COGITO-INHABITED-CONCRETE-WORLD", "STMT-ACTUAL-GROUNDING-WF", "STMT-EVERY-CONTINGENT-GROUNDED-AT", "STMT-EXCLUDED-MIDDLE", "A NECESSARY_2 concretum supported anywhere is supported by an actual concretum"]
 sense_bridges = [
-  { term = "NECESSARY", from = "8c881fa6-2b9f-44be-a32a-c8ef29c13643", to = "7af298fb-a2c4-4239-919b-7685f2e1f67a", statement_id = "c71c068c-bbae-5ed5-a99d-70b155c8d239" },
-  { term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "2e064a7b-b29f-4f0b-8978-782674012d86", to = "57356a7a-ed0a-478f-abfc-2d47dd631135", statement_id = "A NECESSARY_2 concretum supported anywhere is supported by an actual concretum" },
 ]
 conclusion = "STMT-NECESSARY-CONCRETE-UNDERIVED-AT"
 axioms = []
@@ -89,8 +85,6 @@ theorem = "underivedFromNecessityOfCoverage"
 strong_version_needed = { "STMT-ACTUAL-GROUNDING-WF" = "Not needed for this endpoint. This interface is retained for comparison with its original proof path; the weak version, the closed-collection condition (registered strengthens, strict by ClosedGroundingRoots Control.limitGrounder), suffices: ClosedGroundingRoots.underivedFromNecessityOfCoverageClosed proves the same endpoint from the same premises with it in place of well-founded actual grounding. That reduction establishes none of the remaining premises.", "b19ffd92-01bd-5c0b-9643-e7407137ea5e" = "The proof uses the witness's concreteness (hc : m.concrete x), e.g. to place it among the actual concreta or in the concrete subtype ontic. The weak version NecessaryBeing m.ontic w (c778a6ca; backing result necessaryBearer drops the concreteness conjunct) gives only an existing necessary individual, possibly not concrete.", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `TruthCore.Causality.NecessaryConcreteUnderived.NecessaryConcreteUnderivedAt m w`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity." }
 premises = ["STMT-NECESSARY-CONCRETE-AT", "STMT-ACTUAL-GROUNDING-WF", "STMT-NO-CONTINGENT-CONCRETE-SUPPORT", "A NECESSARY_2 concretum supported anywhere is supported by an actual concretum", "STMT-EXCLUDED-MIDDLE"]
 sense_bridges = [
-  { term = "NECESSARY", from = "8c881fa6-2b9f-44be-a32a-c8ef29c13643", to = "7af298fb-a2c4-4239-919b-7685f2e1f67a", statement_id = "STMT-NECESSARY-CONCRETE-AT" },
-  { term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "2e064a7b-b29f-4f0b-8978-782674012d86", to = "57356a7a-ed0a-478f-abfc-2d47dd631135", statement_id = "A NECESSARY_2 concretum supported anywhere is supported by an actual concretum" },
 ]
 conclusion = "STMT-NECESSARY-CONCRETE-UNDERIVED-AT"
 axioms = []
@@ -101,9 +95,6 @@ meaning = "An alternative to the stage-one join NecessaryConcreteUnderivedFromNe
 id = "Coverage, from reflexive access, no contingent support and no novel edge"
 theorem = "coverageOfNoContingentNoNovel"
 premises = ["STMT-ACTUAL-MODAL-REFLEXIVITY", "STMT-NO-CONTINGENT-CONCRETE-SUPPORT", "STMT-NO-NOVEL-NECESSARY-SUPPORT"]
-sense_bridges = [
-  { term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "2e064a7b-b29f-4f0b-8978-782674012d86", to = "57356a7a-ed0a-478f-abfc-2d47dd631135", statement_id = "STMT-ACTUAL-MODAL-REFLEXIVITY" },
-]
 conclusion = "A NECESSARY_2 concretum supported anywhere is supported by an actual concretum"
 strong_version_needed = { "STMT-NO-CONTINGENT-CONCRETE-SUPPORT" = "The selected-world instance does not suffice (Control.lateSupport), and whether an intermediate scope (supporters at accessible or admitted worlds only) suffices is untested: the supporter is found at another world and must be necessary to exist at w. In Control.lateSupport of the NecessarySupportActualScope batch the selected-world instance holds with reflexive access and no novel edge while J1 and coverage fail." }
 axioms = []

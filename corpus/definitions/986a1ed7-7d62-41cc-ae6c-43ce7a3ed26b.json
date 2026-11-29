@@ -1,0 +1,9 @@
+{
+  "id": "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b",
+  "label": "Selected role from a preceding retention episode",
+  "term": "selected role from a preceding retention episode",
+  "definition": "Selected h (0,v) is false; Selected h (n+1,v) is successful retention of variant v at n. The role is unaided maintenance with positive reserve under the specified demand. It has actual prior performance, inheritance and benefit-sensitive retention, unlike a primitive SelectedFor assignment. Current malfunction leaves the preceding episode unchanged. SomeSelected asserts an actual token bearing this profile. AcquisitionBoundary supplies a computed parent-child link with a selected child and an unselected parent; AcquisitionConsequence also records failure of universal backward transfer. This limited realization is not a definition of every proper function or content.",
+  "basis": "stipulative",
+  "note": "Analyst formulation; attribution deferred. See docs/notes/function-history-source-scope.md. Mechanism applicability, historical-function sufficiency and source-level cognitive transfer remain separate from checked consequence. No source claim or metaphysical coherence verdict is added.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.Selected"
+}

@@ -90,7 +90,7 @@ definitions = ["735d59a6-61de-5e43-bcf6-4ff64bceb90d","d8e2ed12-8089-5202-ae51-e
 disambiguations = ["4b02d34a-9226-5009-9ac2-3b52f4222b21","7181df76-d6ed-5226-a34b-08910ddbe6a0","7507d645-874d-5434-add8-2f49c2801d36","aee7e4c7-819b-5905-b363-813c06b7e92c","34ddfede-ff4d-59ad-9882-4bcb490df9bb","83264cf5-01fe-52fc-9a00-eeb024f6496e"]
 rule = "Obtain an accessible actual source and transport its necessity with selected-world successor access"
 meaning = "On the same Ontic, failed headless coverage supplies an existing source at an accessible v. The local causal principle and excluded middle give necessity there. Outgoing activity and the concreteness dictionary classify that same source at v. Euclidean access at w and reflexivity of w carry the source's existence to w and to each of its successors. Causal activity and sourcehood are used only at v."
-sense_bridges = [{ term = "NECESSARY", from = "8c881fa6-2b9f-44be-a32a-c8ef29c13643", to = "7af298fb-a2c4-4239-919b-7685f2e1f67a", statement_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e", role = "conclusion" }]
+sense_bridges = []
 
 [[argument]]
 id = "Necessary holder of global-absence power with selected-world Euclidean access"
@@ -103,4 +103,4 @@ definitions = ["6ecf24d5-5001-4571-937c-2632ac8c2c66","d8e2ed12-8089-5202-ae51-e
 disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680","35fa7162-6cb3-52e1-ac5b-66afc318c74f","7181df76-d6ed-5226-a34b-08910ddbe6a0","83264cf5-01fe-52fc-9a00-eeb024f6496e"]
 rule = "Use two successors of w to test contingency of the same power-holder at its initiating history"
 meaning = "The global-absence power-content, grounding, initiating-history and concreteness predicates are unchanged. The global absence possibility and actual contingency give a holder at w. Initiator presence puts that holder in a successor v with no contingent concrete beings. If any successor u of w lacked it, the edge from v to u given by EuclideanAt at w would make it contingent at v. Excluded middle gives necessary existence at w. The result keeps the global power content."
-sense_bridges = [{ term = "NECESSARY", from = "8c881fa6-2b9f-44be-a32a-c8ef29c13643", to = "7af298fb-a2c4-4239-919b-7685f2e1f67a", statement_id = "84d02356-5dac-4ce5-9f9e-4cebf12f96f2", role = "conclusion" }]
+sense_bridges = []
