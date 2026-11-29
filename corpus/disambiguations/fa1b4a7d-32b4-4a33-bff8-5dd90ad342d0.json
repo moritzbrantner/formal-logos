@@ -1,13 +1,13 @@
 {
   "id": "fa1b4a7d-32b4-4a33-bff8-5dd90ad342d0",
-  "label": "Function: role acquired through selection history versus intrinsic function",
-  "term": "function (of a bearer or token)",
+  "label": "Function: selected-history role versus function with no eligible explaining output",
+  "term": "function (selected-history role versus output-ungrounded function)",
   "term_label": "BEARER_FUNCTION",
   "sense_definition_ids": [
     "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b",
     "48a0dd45-aaf3-4b04-b9b0-230c8e71beec"
   ],
-  "resolution": "BEARER_FUNCTION_1 (Selected) is a role a token has because a preceding retention episode selected its variant: it is historical and relational, it is absent at generation zero, and it survives the token's current malfunction. BEARER_FUNCTION_2 (IntrinsicFunction) is a function in the eligible class that no eligible output explains: one a bearer has by its nature rather than through selection. The function-history results use the first sense for the mechanism (retentionLaws, acquisitionBoundary, preservationAudit, mechanismCalibration, historyAdapter) and the second only as the escape the coverage fork leaves open (coverageFork, coverageControls). No argument passes from one to the other. The preservation audit concerns the first sense only: unrestricted backward preservation of a selected role excludes every selected token, which says nothing about the preservation of an intrinsic function or of a pure determination (191395d0-e3ac-4aea-bff5-77dd437993b9). Likewise, that a selection history explains a determinate role without apprehension does not show that an intrinsic function at the source needs none; the recognition premise d1fb6414-976e-4833-908d-17787cca2502 has to exclude the second sense independently.",
+  "resolution": "BEARER_FUNCTION_1 (Selected) is a role a token has because a preceding retention episode selected its variant: it is historical and relational, it is absent at generation zero, and it survives the token's current malfunction. BEARER_FUNCTION_2 (OutputUngroundedFunction) is a function in the eligible class that no fact in the supplied Output class explains at the world. It records only that absence in the chosen scope. It is not an encoding of intrinsic or essential function: an acquired function also satisfies it when its grounding output is excluded from Output, and reading an output-ungrounded function as held by nature is an application bridge that is not encoded. The function-history results use the first sense for the mechanism (retentionLaws, acquisitionBoundary, preservationAudit, mechanismCalibration, historyAdapter). They use the second only as the condition under which the historical-coverage clause of the coverage fork fails (coverageFork, coverageControls). No argument passes from one sense to the other. The preservation audit concerns the first sense only, and preservation along the reproductive retention lineage; it bears on no other preservation relation, including the efficient total giving of participated esse in 191395d0-e3ac-4aea-bff5-77dd437993b9. None of these results interprets apprehension, so neither sense bears on the recognition premise d1fb6414-976e-4833-908d-17787cca2502 without a further application.",
   "senses": [
     {
       "id": "7a253648-1236-4702-a2c0-65734605c7cf",
@@ -19,7 +19,7 @@
       "id": "015d4494-cf7f-40fe-8773-76f8ae75cdfc",
       "label": "BEARER_FUNCTION_2",
       "definition_id": "48a0dd45-aaf3-4b04-b9b0-230c8e71beec",
-      "lean_declaration": "TruthCore.Causality.FunctionHistory.IntrinsicFunction"
+      "lean_declaration": "TruthCore.Causality.FunctionHistory.OutputUngroundedFunction"
     }
   ]
 }

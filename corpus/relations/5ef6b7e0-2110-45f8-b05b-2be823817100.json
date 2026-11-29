@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "d1fb6414-976e-4833-908d-17787cca2502",
-  "note": "States the scope fork that the recognition rationale for d1fb6414 must pass: given one accessible eligible function, either some eligible function lacks a grounding output (historical coverage fails) or some grounding output lacks an eligible-function antecedent (prior-function closure fails). A regress of selected functions cannot both explain every function and be closed under prior functions. The fork locates the exception a recognition route would have to fill with an apprehending basis, without excluding a noncognitive intrinsic base; the bridge stays planned on 04f2c494."
+  "note": "A structural coverage diagnostic for the route to d1fb6414: given one accessible eligible function, either some eligible function lacks an eligible explaining output (historical coverage fails) or some grounding output lacks an eligible-function antecedent (prior-function closure fails). A regress of selected functions over fixed classes cannot satisfy both. The fork does not interpret apprehension, so which basis fills the exception, and whether it must be apprehending, is the open application recorded in the connection plan on 04f2c494."
 }

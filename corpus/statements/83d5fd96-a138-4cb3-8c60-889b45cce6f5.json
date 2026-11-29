@@ -1,7 +1,7 @@
 {
   "id": "83d5fd96-a138-4cb3-8c60-889b45cce6f5",
   "label": "Intrinsic base and infinite history separate the coverage conditions",
-  "paraphrase": "On one finite three-fact arena, the acquired-function-only class satisfies historical coverage and accessibility but fails prior-function coverage; admitting the intrinsic function base instead satisfies prior-function coverage and accessibility but fails universal historical grounding. An infinite distinct-token interpretation satisfies both coverage conditions and has asymmetric transitive explanation, yet no accessible eligible function. Reverse-Nat indices point toward the past. These are scoped calibration interpretations, not full A4 or intellectual foundation models.",
+  "paraphrase": "On one finite three-fact arena, the acquired-function-only class satisfies historical coverage and accessibility but fails prior-function coverage; admitting fact 0 as well (an output-ungrounded fact; reading it as an intrinsic function base is not encoded) instead satisfies prior-function coverage and accessibility but fails universal historical grounding. An infinite distinct-token interpretation satisfies both coverage conditions and has asymmetric transitive explanation, yet no accessible eligible function. Reverse-Nat indices point toward the past. These are scoped calibration interpretations, not full A4 or intellectual foundation models.",
   "lean_declaration": "TruthCore.Causality.FunctionHistory.CoverageControl.Certificate",
   "definition_ids": [
     "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",

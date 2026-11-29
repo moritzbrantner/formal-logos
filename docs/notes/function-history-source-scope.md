@@ -133,7 +133,8 @@ that function class fails whenever a selected token exists.
 ([result](../../corpus/results/7fbf8905-c242-4483-975d-9ac7b373a69f.json))
 checks the remaining scope choices. On the same finite fact relation, counting
 only acquired functions leaves the initial activity outside the function
-class. Including a granted intrinsic function base instead defeats universal
+class. Including a granted function base that no eligible output explains
+(read, without encoding, as an intrinsic function) instead defeats universal
 historical grounding at that base. An infinite history satisfies both
 coverage clauses with asymmetric, transitive priority but fails accessibility.
 Its natural-number indices point toward earlier tokens; it has no finite
@@ -166,15 +167,20 @@ application from #2250 and recognition
 [`d1fb6414`](../../corpus/statements/d1fb6414-976e-4833-908d-17787cca2502.json)
 receive no discharge here. The premise-free audit, adapter and controls are
 placed diagnostics, and each `tests` note says which premise or rationale it
-calibrates. The preservation audit, acquisition boundary and mechanism
-calibration calibrate why `191395d0` must be restricted to pure
-determinations; the adapter, fork and coverage controls test the
-apprehension rationale for `d1fb6414`. The retention laws are support lemmas
+bears on. The preservation audit, acquisition boundary and mechanism
+calibration test backward preservation of a historical profile along the
+reproductive retention lineage. Because `191395d0` is already restricted to
+efficient total giving of participated esse, they do not show that its
+restriction to pure determinations is necessary; that question stays open.
+The adapter, fork and coverage controls are structural coverage diagnostics
+for the route to `d1fb6414`: they interpret no apprehension, so the
+recognition application stays open. The retention laws are support lemmas
 of the mechanism and are not placed as a test; their conclusion, like the
 conditional results, carries an explicit, currently unbuilt connection plan.
 None of these is a derivation of those existing targets. "Function" has two
-senses here, a role acquired through selection history and an intrinsic
-function that no output explains; the
+senses here, a role acquired through selection history and a function that
+no eligible output explains (`OutputUngroundedFunction`, which encodes no
+intrinsic or essential-function condition); the
 [disambiguation](../../corpus/disambiguations/fa1b4a7d-32b4-4a33-bff8-5dd90ad342d0.json)
 records which result uses which, and no argument passes between them.
 
@@ -225,6 +231,6 @@ The independent semantic challenge of 2026-11-29 returned REPAIR with no P1.
 The repair replaced the shared boilerplate `tests` notes with specific
 bearings and withdrew the `retentionLaws` placement as contrived (connection
 plan instead). It also added the function-sense disambiguation with its
-`IntrinsicFunction` declaration and restored the `SomeSelected` guard and
+`OutputUngroundedFunction` declaration and restored the `SomeSelected` guard and
 the finite-origin scope in two statement labels. No theorem or Challenge
 changed.

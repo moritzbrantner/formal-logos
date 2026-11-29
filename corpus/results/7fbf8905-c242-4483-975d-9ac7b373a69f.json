@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Causality.FunctionHistory.coverageControls",
   "comparator_config": "results/7fbf8905-c242-4483-975d-9ac7b373a69f/comparator.json",
   "status": "solution-present",
-  "description": "The same finite relation distinguishes scope over only acquired functions from scope also including an intrinsic function. The infinite interpretation shows asymmetry and transitivity alone do not supply accessibility. These controls are about the exact coverage criterion, without a new bare Apprehends assignment or A4 consistency result."
+  "description": "The same finite relation distinguishes scope over only acquired functions from scope also including an output-ungrounded fact (read, without encoding, as an intrinsic function). The infinite interpretation shows asymmetry and transitivity alone do not supply accessibility. These controls are about the exact coverage criterion, without a new bare Apprehends assignment or A4 consistency result."
 }

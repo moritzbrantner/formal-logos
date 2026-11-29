@@ -168,14 +168,15 @@ def GroundingActivityCovered (A : Arena W B F) (w : W)
   ∀ f e, Eligible f → Output e → A.explains w e f →
     ∃ g, Eligible g ∧ A.explains w g e
 
-/-- An eligible function that no eligible output explains at the world: a
-function had essentially or intrinsically, not acquired through a selection
-history. This is the sense of "function" an essential-function base uses,
-in contrast to `Selected`, a role acquired by a preceding retention episode.
-`¬ HistoricalCoverage` holds exactly when some eligible fact is such a
-function; the broad class of `CoverageControl` has one. It asserts neither
-that such a function exists nor that it is apprehended. -/
-def IntrinsicFunction (A : Arena W B F) (w : W) (Eligible Output : F → Prop)
+/-- An eligible function that no fact in the supplied Output class explains
+at the world. This is only the absence of an eligible explaining output in
+the chosen scope: it contains no bearer, nature or essential-function
+condition. An acquired function satisfies it when its actual grounding output
+is left out of `Output` (or `Output` is empty). Reading such a function as
+held by nature (an essential or intrinsic function) is an application bridge
+that is not encoded here. `¬ HistoricalCoverage` holds exactly when some
+eligible fact satisfies this condition. -/
+def OutputUngroundedFunction (A : Arena W B F) (w : W) (Eligible Output : F → Prop)
     (f : F) : Prop :=
   Eligible f ∧ ¬ ∃ e, Output e ∧ A.explains w e f
 

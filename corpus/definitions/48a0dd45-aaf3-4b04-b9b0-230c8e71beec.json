@@ -1,9 +1,9 @@
 {
   "id": "48a0dd45-aaf3-4b04-b9b0-230c8e71beec",
-  "label": "Intrinsic function with no explaining output",
-  "term": "intrinsic or essential function",
-  "definition": "IntrinsicFunction A w Eligible Output f: f is in the fixed Eligible class and no fact in the Output class explains f at w in the same Arena.explains relation. It is a function a bearer has by its nature, not one acquired through a history of successful outputs. Example: the intrinsic base (fact 0) of the broad class in CoverageControl. Non-example: Selected h (n+1, v), which a preceding retention episode explains. Some eligible fact is an intrinsic function exactly when HistoricalCoverage fails for that class. Neither its existence nor its apprehension is asserted.",
+  "label": "Function without an eligible explaining output",
+  "term": "function without an eligible explaining output (output-ungrounded function)",
+  "definition": "OutputUngroundedFunction A w Eligible Output f: f is in the fixed Eligible class and no fact in the supplied Output class explains f at w in the same Arena.explains relation. It records only the absence of an eligible explaining output in the chosen scope; it has no bearer, nature or essential-function condition. An acquired function satisfies it when its actual grounding output is left out of Output, or when Output is empty. Example: fact 0 of the broad class in CoverageControl. Non-example: Selected h (n+1, v) inside HistoryAdapter, whose retention output explains it. Some eligible fact satisfies it exactly when HistoricalCoverage fails for that class. Neither its existence nor any apprehension is asserted.",
   "basis": "stipulative",
-  "note": "Analyst formulation; attribution deferred (docs/notes/function-history-source-scope.md). Introduced to name the essential-function alternative that the coverage fork leaves open, the strongest A4 reading of a noncognitive source. A source would supply it by a text holding that a nature's operations or ends belong to it essentially rather than through selection; no such attribution is made.",
-  "lean_declaration": "TruthCore.Causality.FunctionHistory.IntrinsicFunction"
+  "note": "Analyst formulation; attribution deferred (docs/notes/function-history-source-scope.md). It names the condition under which the coverage fork's historical-coverage clause fails. Reading such a function as held by nature (an essential or intrinsic function, as the strongest A4 reading of a noncognitive source would) is an application bridge that is not encoded: it would need a bearer and a nature condition, plus a reason why no excluded output grounds the function.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.OutputUngroundedFunction"
 }
