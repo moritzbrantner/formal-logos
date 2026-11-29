@@ -1,0 +1,24 @@
+{
+  "id": "e743fe60-85e3-4341-a857-b827400d6c5e",
+  "label": "The maxime ens sense of MAXIMAL is maximality in a perfection at esse: one predicate, not two senses",
+  "statement_ids": [
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497",
+    "6c27657f-a2bf-5c1d-963c-c154b66bfa85",
+    "101bdd62-7cd0-5923-8f03-d9d443f4ba51"
+  ],
+  "date": "2026-11-29",
+  "kind": "reading",
+  "outcome": "blocked",
+  "summary": "All 44 MAXIMAL mixings among the 46 blocked re-route originals, and about 110 allowlisted arguments in all, combine MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_1 (DEF-MAXIME-ENS, IsMaximumIn) with MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6 (DEF-MAXIMUM-IN-A-PERFECTION, IsMaximalIn). Both senses are carried by premise statements, so no link fix applies (case a). They are not two meanings: DEF-MAXIME-ENS is DEF-MAXIMUM-IN-A-PERFECTION at the respect esse, IsMaximalIn is defined as IsMaximumIn (bind-check reports them as aliases and both sit in senses_without_lean_declaration), and both definition notes say no distinct sense is introduced. The passage from MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6 to MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_1 is instantiation of the respect plus a definitional alias, so any bridge would be provable without its premise and bridges nothing (case b is unavailable). The existing MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6 to MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_1 bridges in six arguments cite d9fad785, 6c27657f or 101bdd62, none of which relates the two senses; they do not meet the bridge rule. Proposed classification (case d, governed): retire MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_1 as duplicate_of MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6, add DEF-MAXIMUM-IN-A-PERFECTION to the 197 records that link only DEF-MAXIME-ENS so the merely-maximal meaning stays tracked (keeping real maximal-to-strict or maximal-to-greatest mixings visible), re-point bridges and term_senses that name MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_1 to MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6, and drop the bridges between those two senses. Dry run on this branch: about 219 MAXIMAL allowlist entries and both senses_without_lean_declaration entries clear; with the GOD, PER_SE, POTENCY and CAUSE repairs, 18 of the 46 blocked re-route originals have no remaining mixing (5 without them).",
+  "blocker": "Retirement needs an issue or decision citation and coordinator review like allowlist growth (owner decision 2026-11-28).",
+  "evidence": [],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ]
+}
