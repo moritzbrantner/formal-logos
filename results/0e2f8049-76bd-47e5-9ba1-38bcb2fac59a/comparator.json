@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Aquinas.DeEnte.AggregateEsseCauseIdentityAscent.Challenge",
+  "solution_module": "TruthCore.Results.Aquinas.DeEnte.AggregateEsseCauseIdentityAscent.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Aquinas.DeEnte.AggregateEsseCauseIdentityAscent.maximalCausesOfCommonFromIdentityAscent"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

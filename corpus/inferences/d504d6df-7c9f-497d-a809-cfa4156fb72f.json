@@ -7,7 +7,7 @@
   ],
   "output_statement_id": "d57dc81e-0720-4f36-a13c-40d951a96fe8",
   "rule": "The bridge makes a robustly apt sentence apt; emotivism denies every moral sentence aptness",
-  "meaning": "Q-ROBUST-TRUTH, O'Connor's column (#1558): from his denial of truth value at all (STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE, neutral aptitude TRUTH_APT_1) and the open bridge aa8fb5ca that a robustly truth-apt sentence can be true or false, no moral sentence is robustly truth-apt. This is also the robust-only reading of his denial, so that reading holds whichever reading is chosen. The bridge relates TRUTH_APT_1 and TRUE_4, senses of different terms, so it is an ordinary listed premise, not a sense_bridges entry; it meets #1376's direction (used contrapositively) and non-triviality (Comparator checks the omission control) conditions. Conditional consequence; off the root, with a connection plan.",
+  "meaning": "Q-ROBUST-TRUTH, O'Connor's column (#1558): from his denial of truth value at all (STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE, neutral aptitude TRUTH_APT_1) and the open bridge aa8fb5ca that a robustly truth-apt sentence can be true or false, no moral sentence is robustly truth-apt. This is also the robust-only reading of his denial, so that reading holds whichever reading is chosen. The bridge relates TRUTH_APT_4 and TRUTH_APT_1, two senses of one term since #2218, and is declared as the TRUTH_APT_4 to TRUTH_APT_1 sense bridge; it meets #1376's direction (used contrapositively) and non-triviality (Comparator checks the omission control) conditions. Conditional consequence; off the root, with a connection plan.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

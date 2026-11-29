@@ -167,6 +167,10 @@
         {
           "declaration": "TruthCore.Greek.Aristotle.Metaphysics.AsToBeingSoToTruthReading",
           "parameter": "being"
+        },
+        {
+          "declaration": "TruthCore.Case.Catholicism.GodNamesTheFullyDescribedPrinciple",
+          "parameter": "esse"
         }
       ]
     },
