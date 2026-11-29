@@ -208,6 +208,8 @@ public import TruthCore.Results.Causality.FixedDurationGrimReaper.Solution
 public import TruthCore.Results.Causality.FreeWillCases.Solution
 public import TruthCore.Results.Causality.FullFirstCause.Solution
 public import TruthCore.Results.Causality.FullnessCandidates.Solution
+public import TruthCore.Results.Causality.FunctionHistory.ControlProofs
+public import TruthCore.Results.Causality.FunctionHistory.Solution
 public import TruthCore.Results.Causality.GiverIndexedApplication.Solution
 public import TruthCore.Results.Causality.GivingChoice.Solution
 public import TruthCore.Results.Causality.GivingChoiceNar.Solution

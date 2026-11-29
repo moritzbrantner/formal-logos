@@ -1,0 +1,11 @@
+{
+  "id": "33dea29a-be9e-47a5-a77b-0a944c888f14",
+  "label": "A selected child has an unselected parent somewhere in the history",
+  "paraphrase": "Given at least one selected token in the supplied finite-origin mechanism, some actual retention link has a selected child and an unselected parent, and universal backward preservation of this same historical profile fails. This denies neither the parent’s actual capacities nor other functions, finality or possible intellectual governance. It is not a countermodel to pure-perfection preservation in total giving of esse.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.AcquisitionConsequence",
+  "definition_ids": [
+    "21d91875-505c-499c-a2c3-c502719f0eea",
+    "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b",
+    "9122cf3c-6805-41f4-bfbb-860f76f20a05"
+  ]
+}

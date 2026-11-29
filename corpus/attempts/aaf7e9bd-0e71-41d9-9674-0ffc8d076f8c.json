@@ -1,0 +1,54 @@
+{
+  "id": "aaf7e9bd-0e71-41d9-9674-0ffc8d076f8c",
+  "label": "Realize selected-function history and test its source-level scope",
+  "date": "2026-11-29",
+  "statement_ids": [
+    "191395d0-e3ac-4aea-bff5-77dd437993b9",
+    "d1fb6414-976e-4833-908d-17787cca2502",
+    "4187ac3c-16f7-546c-b855-ddc819ff8b2c",
+    "963995d4-371e-49b5-97ba-fa4b1fa71890",
+    "a60f3f85-5abc-4524-a110-3214acfd576e"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Owner-authorized continuation after PR-2250, on independent main baseline a320ec4bd0abef6b790b2f81f36479bcebeed1d2. Canonical related/context/brief/novelty/dossier/semantics retrieval found the broad first-occurrence qualification already stated in PR-1962 and the broad semantic-grounding tests in PR-2249 (read-only exact head 9ab0663a879c6d4eaf00f2d95944ed6bb78eb348). Those philosophical claims and the established structural A4 controls were not repeated. Reused Teleonomy.retained, OrganizationalMaintenance.step and RootDescent. The new typed history computes the advantage input from a fixed unaided reserve challenge, derives selectedness from actual prior retention, keeps generation tokens distinct from variant types, and connects the realized history to an explicit function/output fact interface. Proved retention conditions and interventions, an acquisition boundary, and an exact audit showing unrestricted backward preservation equivalent to no selected tokens in this finite-origin model. Applied the existing accessibility kernel to exact historical and grounding-activity coverage; the positive history satisfies historical coverage/accessibility but escapes prior-selected-function closure. Finite intrinsic-base and infinite acyclic controls locate the alternative escapes. Frozen Challenge at 457c4ff16 preceded all Solution work; canonical prove-sweep left all targets unresolved with no errors or likely transcriptions. The focused Solution build passes. General source intellect, pure-perfection preservation, ConsumerContent and A4 metaphysical coherence are not established or refuted. The note gives the scope and remaining warrants; this branch does not integrate concurrent investigations.",
+  "evidence": [
+    "34dda4ac-5504-4b22-ac8c-cbacbbc2e90e",
+    "cc24bd5e-404d-45a0-81c6-6c2a5d2166c6",
+    "925e529c-e3c2-40ca-870b-59a2014122aa",
+    "1ee454cd-ba22-41f1-8714-9043ebc12db2",
+    "2d937aa6-09d4-4279-ad49-949c27569911",
+    "0957aa3d-9375-498a-b759-91d9ac2a783d",
+    "7fbf8905-c242-4483-975d-9ac7b373a69f",
+    "PR-2187",
+    "PR-2192",
+    "PR-2249",
+    "PR-2250",
+    "PR-1962"
+  ],
+  "blocker": "The constructive profile is historical and its relation is reproduction; no premise admits it as a pure determination or identifies that relation with efficient total giving of participated esse. The Consumer adapter supplies no mental-kind classification or content truth conditions. The essential-function A4 account need not accept universal historical coverage; the personal account has the same exemption and warrant burden. A discriminatory continuation requires an independently warranted same-bearer realization/purity-preservation argument for actual understanding, or a positive essential-function constitution that fixes source content and nonactual recipient conditions. More historical regress, a free Apprehends flag or an unargued change of eligible class does not supply that evidence.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "openai",
+      "model": "gpt-6-astra-pro",
+      "date": "2026-11-29"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-11-29",
+    "statement_ids": [
+      "191395d0-e3ac-4aea-bff5-77dd437993b9",
+      "d1fb6414-976e-4833-908d-17787cca2502"
+    ],
+    "scope": "Realized historical-function acquisition and source-level preservation/coverage applicability; continuation independent of PR-2249 and PR-2250.",
+    "assessment": "The computed retention mechanism supplies a positive local history without a representation in its update rule. It separates present competence, acquired role and current performance, and shows that unrestricted backward preservation of the same historical profile excludes all acquisition in this finite-origin class. The exact alternating-ancestry fork leaves bootstrap activity and an intrinsic-function base available, with beginningless acyclic history additionally escaping accessibility. These results constrain broad historical-function and preservation heuristics. They do not refute pure-perfection/total-esse preservation, establish mental content or source apprehension, or discriminate the strongest essential-function A4 account from the intellectual account.",
+    "next_test": "Supply an independently motivated realization and purity criterion for actual subject-level understanding under the SAME total-giver relation, or a positive intrinsic essential-function constitution fixing source content and nonactual-recipient conditions. Check each against the existing same-bearer control and against its counterpart. Reopen the historical branch only if new evidence justifies one of the failed coverage applications; do not repeat its regress or first-occurrence observation.",
+    "note": "docs/notes/function-history-source-scope.md#finding-and-scope-2026-11-29",
+    "reviewed_revision": "457c4ff16dfa45cc46bc9a2966975c51707323ef",
+    "review": "unreviewed",
+    "publication": "unpublished",
+    "evidence": "Complete draft is being prepared for a fresh semantic challenge. Focused Solution build passed; binding, Comparator/NanoDa, full-library checks and review are not yet claimed. The frozen commit is recorded as a workflow boundary, not a reviewed proof delivery.",
+    "supersedes": "None. The PR-1962 first-occurrence and source-transfer qualifications, PR-2249 semantic scope, and PR-2250 simplicity/actualization assessment remain intact. This adds a realized token/fact adapter and exact coverage/preservation audit."
+  }
+}

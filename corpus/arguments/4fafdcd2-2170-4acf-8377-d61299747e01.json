@@ -1,0 +1,21 @@
+{
+  "id": "4fafdcd2-2170-4acf-8377-d61299747e01",
+  "label": "Realized retention histories instantiate the exact coverage escape",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "d282c0b1-f4bb-4598-b0bf-d2daae3a6fd5",
+  "inference_ids": [
+    "93c79f65-b42e-4774-bb03-ae7bd9618c2e"
+  ],
+  "meaning": "Connects the positive mechanism to the fixed fact vocabulary and general coverage test. Every selected role has its actual earlier successful retention ground, but some such output lacks a previously selected-function antecedent. Input/recurrence explanations of the initial activity remain available; the selected-function explanation relation is explicitly partial.",
+  "definition_ids": [
+    "21d91875-505c-499c-a2c3-c502719f0eea",
+    "317dc3dd-af75-4e12-aac4-3d2d1f987efa",
+    "5362e7ca-9237-4c73-ab4c-0778807a86ae",
+    "5501befb-8a07-4c82-bb25-54aa63274ed3",
+    "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "a3c1e7ef-e783-4740-b18c-e13245c10e11",
+    "e7164334-711b-4686-ad58-9ad5ccf0c4cf",
+    "ec9c4809-3f7e-457d-a3d1-f3dbcb5dafde"
+  ]
+}

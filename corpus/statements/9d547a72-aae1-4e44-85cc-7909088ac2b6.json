@@ -1,0 +1,12 @@
+{
+  "id": "9d547a72-aae1-4e44-85cc-7909088ac2b6",
+  "label": "Retention laws preserve history, occurrence and intervention scope",
+  "paraphrase": "For any supplied History, selection of a token is equivalent to positive generation and computed presence; a retention link exactly requires the same-variant successor, prior presence, heritability and positive challenged reserve; changing just its benefit input makes a present heritable variant retained or rejected. These are theorems of the declared deterministic mechanism, not empirical selection laws.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.RetentionLaws",
+  "definition_ids": [
+    "a3c1e7ef-e783-4740-b18c-e13245c10e11",
+    "21d91875-505c-499c-a2c3-c502719f0eea",
+    "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b",
+    "4055cd38-c059-55cc-88d0-0c864f4a21aa"
+  ]
+}

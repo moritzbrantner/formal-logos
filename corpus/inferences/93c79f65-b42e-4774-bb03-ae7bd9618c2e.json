@@ -1,0 +1,10 @@
+{
+  "id": "93c79f65-b42e-4774-bb03-ae7bd9618c2e",
+  "label": "Realized retention histories instantiate the exact coverage escape (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "d282c0b1-f4bb-4598-b0bf-d2daae3a6fd5",
+  "rule": "Extract the computed parent, prove the composed-ancestry generation bound, and apply the coverage fork",
+  "meaning": "Connects the positive mechanism to the fixed fact vocabulary and general coverage test. Every selected role has its actual earlier successful retention ground, but some such output lacks a previously selected-function antecedent. Input/recurrence explanations of the initial activity remain available; the selected-function explanation relation is explicitly partial.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "2d937aa6-09d4-4279-ad49-949c27569911",
+  "label": "Realized retention histories instantiate the exact coverage escape",
+  "argument_id": "4fafdcd2-2170-4acf-8377-d61299747e01",
+  "challenge_module": "TruthCore.Results.Causality.FunctionHistory.Challenge",
+  "solution_module": "TruthCore.Results.Causality.FunctionHistory.Solution",
+  "theorem": "TruthCore.Results.Causality.FunctionHistory.historyAdapter",
+  "comparator_config": "results/2d937aa6-09d4-4279-ad49-949c27569911/comparator.json",
+  "status": "solution-present",
+  "description": "Connects the positive mechanism to the fixed fact vocabulary and general coverage test. Every selected role has its actual earlier successful retention ground, but some such output lacks a previously selected-function antecedent. Input/recurrence explanations of the initial activity remain available; the selected-function explanation relation is explicitly partial."
+}

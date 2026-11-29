@@ -1,0 +1,10 @@
+{
+  "id": "bda1332f-0f90-4b2f-a403-68b5ffc3478e",
+  "label": "Check actual reserve selection, its acquisition boundary and malfunction tests source scope",
+  "subject_kind": "result",
+  "subject_id": "0957aa3d-9375-498a-b759-91d9ac2a783d",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "191395d0-e3ac-4aea-bff5-77dd437993b9",
+  "note": "Placed diagnostic only. Tests a proposed historical-function or explanatory-coverage rationale; neither the exact pure-perfection preservation premise nor containment-recognition is derived or refuted. An ultimate application needs the same bearer, content, causal scope and independently warranted eligibility."
+}

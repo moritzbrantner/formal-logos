@@ -1,0 +1,18 @@
+{
+  "id": "08f1fec6-3ca9-4421-9254-16e604a77807",
+  "label": "Check the intrinsic-base and beginningless-history alternatives",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "83d5fd96-a138-4cb3-8c60-889b45cce6f5",
+  "inference_ids": [
+    "e5a6e378-58b0-471b-8e16-2355b9c6ea6a"
+  ],
+  "meaning": "The same finite relation distinguishes scope over only acquired functions from scope also including an intrinsic function. The infinite interpretation shows asymmetry and transitivity alone do not supply accessibility. These controls are about the exact coverage criterion, without a new bare Apprehends assignment or A4 consistency result.",
+  "definition_ids": [
+    "317dc3dd-af75-4e12-aac4-3d2d1f987efa",
+    "5362e7ca-9237-4c73-ab4c-0778807a86ae",
+    "5501befb-8a07-4c82-bb25-54aa63274ed3",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "e7164334-711b-4686-ad58-9ad5ccf0c4cf",
+    "ec9c4809-3f7e-457d-a3d1-f3dbcb5dafde"
+  ]
+}

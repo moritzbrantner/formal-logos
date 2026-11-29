@@ -1,0 +1,11 @@
+{
+  "id": "7fbf8905-c242-4483-975d-9ac7b373a69f",
+  "label": "Check the intrinsic-base and beginningless-history alternatives",
+  "argument_id": "08f1fec6-3ca9-4421-9254-16e604a77807",
+  "challenge_module": "TruthCore.Results.Causality.FunctionHistory.Challenge",
+  "solution_module": "TruthCore.Results.Causality.FunctionHistory.Solution",
+  "theorem": "TruthCore.Results.Causality.FunctionHistory.coverageControls",
+  "comparator_config": "results/7fbf8905-c242-4483-975d-9ac7b373a69f/comparator.json",
+  "status": "solution-present",
+  "description": "The same finite relation distinguishes scope over only acquired functions from scope also including an intrinsic function. The infinite interpretation shows asymmetry and transitivity alone do not supply accessibility. These controls are about the exact coverage criterion, without a new bare Apprehends assignment or A4 consistency result."
+}
