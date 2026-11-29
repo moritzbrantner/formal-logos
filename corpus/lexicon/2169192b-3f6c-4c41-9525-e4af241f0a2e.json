@@ -3,5 +3,6 @@
   "label": "intentionally (ordinary)",
   "lemma": "intentionally",
   "class": "ordinary",
-  "gloss": "On purpose."
+  "gloss": "On purpose.",
+  "technical_separation": "As an ordinary adverb it means on purpose (\"intentionally omitted\", \"intentionally weaker\"). The technical entry is intentional containment, CONTAINED_IN_2 (ContainsIntentionally: containment, aboutness and apprehension), as in \"contains intentionally\" and \"contained intentionally or virtually\"; it is not purposeful action."
 }

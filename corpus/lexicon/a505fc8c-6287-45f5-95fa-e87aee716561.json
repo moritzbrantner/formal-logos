@@ -1,0 +1,10 @@
+{
+  "id": "a505fc8c-6287-45f5-95fa-e87aee716561",
+  "label": "rule beta (technical)",
+  "lemma": "rule beta",
+  "class": "technical",
+  "definition_ids": [
+    "3a460af0-9f31-4002-90b5-9d4b6fc762e5"
+  ],
+  "note": "TransferBeta, the transfer rule of the consequence argument for the no-choice operator."
+}
