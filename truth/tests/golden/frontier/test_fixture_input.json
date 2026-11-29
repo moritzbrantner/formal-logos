@@ -119,6 +119,21 @@
     ],
     "stdout_json": {
      "alternatives_recorded": true,
+     "closed_open_leaves": {
+      "1ba09900-582f-5b83-9513-6107ce4ddae2": [
+       "950a6cfe-96a1-5ae2-99ee-f4515eb6a02e"
+      ],
+      "8626f8a5-9531-5da7-9ebd-f901e74b1129": [
+       "be5e8712-66f3-5dd4-90bc-8bde109eb75c"
+      ],
+      "d02bb62e-b04b-5d65-a056-8784f2ca75fb": [
+       "efd4249c-653b-5651-ab0f-0a1f4188b976"
+      ],
+      "e1ffbf37-3640-539f-9c77-e06f5dd21788": [
+       "f4e18471-7fae-51db-9203-4e575526e689",
+       "f5217682-7432-5cf4-bb85-b21bca8055e9"
+      ]
+     },
      "closed_statements": {
       "1ba09900-582f-5b83-9513-6107ce4ddae2": "proved",
       "281c8376-8296-5be5-a0b2-508e4216295e": "proved",
@@ -141,6 +156,8 @@
      "closed_via_transcription": [
       {
        "argument_id": "5b6cf16b-f741-540e-9489-2b4f9c1f746a",
+       "established": true,
+       "open_leaf_statement_ids": [],
        "path_to_root": [
         "3a80a6b8-01d0-5f08-b642-cea6b77c2835",
         "a0f44884-8424-5c7c-87b3-cf0887fdf487",
@@ -156,6 +173,8 @@
       },
       {
        "argument_id": "04c99d31-4d6a-583c-87f8-d4cd60df4086",
+       "established": true,
+       "open_leaf_statement_ids": [],
        "path_to_root": [
         "de88c4e3-d01a-51a2-84e2-c6d5a6b6aba5",
         "d18719fa-3201-5769-bf7b-5d0944d10230",
@@ -2438,6 +2457,21 @@
     ],
     "stdout_json": {
      "alternatives_recorded": true,
+     "closed_open_leaves": {
+      "1ba09900-582f-5b83-9513-6107ce4ddae2": [
+       "950a6cfe-96a1-5ae2-99ee-f4515eb6a02e"
+      ],
+      "8626f8a5-9531-5da7-9ebd-f901e74b1129": [
+       "be5e8712-66f3-5dd4-90bc-8bde109eb75c"
+      ],
+      "d02bb62e-b04b-5d65-a056-8784f2ca75fb": [
+       "efd4249c-653b-5651-ab0f-0a1f4188b976"
+      ],
+      "e1ffbf37-3640-539f-9c77-e06f5dd21788": [
+       "f4e18471-7fae-51db-9203-4e575526e689",
+       "f5217682-7432-5cf4-bb85-b21bca8055e9"
+      ]
+     },
      "closed_statements": {
       "1ba09900-582f-5b83-9513-6107ce4ddae2": "proved",
       "281c8376-8296-5be5-a0b2-508e4216295e": "proved",
@@ -2460,6 +2494,8 @@
      "closed_via_transcription": [
       {
        "argument_id": "5b6cf16b-f741-540e-9489-2b4f9c1f746a",
+       "established": true,
+       "open_leaf_statement_ids": [],
        "path_to_root": [
         "3a80a6b8-01d0-5f08-b642-cea6b77c2835",
         "a0f44884-8424-5c7c-87b3-cf0887fdf487",
@@ -2475,6 +2511,8 @@
       },
       {
        "argument_id": "04c99d31-4d6a-583c-87f8-d4cd60df4086",
+       "established": true,
+       "open_leaf_statement_ids": [],
        "path_to_root": [
         "de88c4e3-d01a-51a2-84e2-c6d5a6b6aba5",
         "d18719fa-3201-5769-bf7b-5d0944d10230",
@@ -4678,6 +4716,21 @@
     ],
     "stdout_json": {
      "alternatives_recorded": true,
+     "closed_open_leaves": {
+      "1ba09900-582f-5b83-9513-6107ce4ddae2": [
+       "950a6cfe-96a1-5ae2-99ee-f4515eb6a02e"
+      ],
+      "8626f8a5-9531-5da7-9ebd-f901e74b1129": [
+       "be5e8712-66f3-5dd4-90bc-8bde109eb75c"
+      ],
+      "d02bb62e-b04b-5d65-a056-8784f2ca75fb": [
+       "efd4249c-653b-5651-ab0f-0a1f4188b976"
+      ],
+      "e1ffbf37-3640-539f-9c77-e06f5dd21788": [
+       "f4e18471-7fae-51db-9203-4e575526e689",
+       "f5217682-7432-5cf4-bb85-b21bca8055e9"
+      ]
+     },
      "closed_statements": {
       "1ba09900-582f-5b83-9513-6107ce4ddae2": "proved",
       "281c8376-8296-5be5-a0b2-508e4216295e": "proved",
@@ -4700,6 +4753,8 @@
      "closed_via_transcription": [
       {
        "argument_id": "5b6cf16b-f741-540e-9489-2b4f9c1f746a",
+       "established": true,
+       "open_leaf_statement_ids": [],
        "path_to_root": [
         "3a80a6b8-01d0-5f08-b642-cea6b77c2835",
         "a0f44884-8424-5c7c-87b3-cf0887fdf487",
@@ -4715,6 +4770,8 @@
       },
       {
        "argument_id": "04c99d31-4d6a-583c-87f8-d4cd60df4086",
+       "established": true,
+       "open_leaf_statement_ids": [],
        "path_to_root": [
         "de88c4e3-d01a-51a2-84e2-c6d5a6b6aba5",
         "d18719fa-3201-5769-bf7b-5d0944d10230",
@@ -6997,6 +7054,21 @@
     ],
     "stdout_json": {
      "alternatives_recorded": true,
+     "closed_open_leaves": {
+      "1ba09900-582f-5b83-9513-6107ce4ddae2": [
+       "950a6cfe-96a1-5ae2-99ee-f4515eb6a02e"
+      ],
+      "8626f8a5-9531-5da7-9ebd-f901e74b1129": [
+       "be5e8712-66f3-5dd4-90bc-8bde109eb75c"
+      ],
+      "d02bb62e-b04b-5d65-a056-8784f2ca75fb": [
+       "efd4249c-653b-5651-ab0f-0a1f4188b976"
+      ],
+      "e1ffbf37-3640-539f-9c77-e06f5dd21788": [
+       "f4e18471-7fae-51db-9203-4e575526e689",
+       "f5217682-7432-5cf4-bb85-b21bca8055e9"
+      ]
+     },
      "closed_statements": {
       "1ba09900-582f-5b83-9513-6107ce4ddae2": "proved",
       "281c8376-8296-5be5-a0b2-508e4216295e": "proved",
@@ -7019,6 +7091,8 @@
      "closed_via_transcription": [
       {
        "argument_id": "5b6cf16b-f741-540e-9489-2b4f9c1f746a",
+       "established": true,
+       "open_leaf_statement_ids": [],
        "path_to_root": [
         "3a80a6b8-01d0-5f08-b642-cea6b77c2835",
         "a0f44884-8424-5c7c-87b3-cf0887fdf487",
@@ -7034,6 +7108,8 @@
       },
       {
        "argument_id": "04c99d31-4d6a-583c-87f8-d4cd60df4086",
+       "established": true,
+       "open_leaf_statement_ids": [],
        "path_to_root": [
         "de88c4e3-d01a-51a2-84e2-c6d5a6b6aba5",
         "d18719fa-3201-5769-bf7b-5d0944d10230",
@@ -9237,6 +9313,17 @@
     ],
     "stdout_json": {
      "alternatives_recorded": true,
+     "closed_open_leaves": {
+      "1ba09900-582f-5b83-9513-6107ce4ddae2": [
+       "950a6cfe-96a1-5ae2-99ee-f4515eb6a02e"
+      ],
+      "8626f8a5-9531-5da7-9ebd-f901e74b1129": [
+       "be5e8712-66f3-5dd4-90bc-8bde109eb75c"
+      ],
+      "d02bb62e-b04b-5d65-a056-8784f2ca75fb": [
+       "efd4249c-653b-5651-ab0f-0a1f4188b976"
+      ]
+     },
      "closed_statements": {
       "1ba09900-582f-5b83-9513-6107ce4ddae2": "proved",
       "281c8376-8296-5be5-a0b2-508e4216295e": "proved",
@@ -9258,6 +9345,8 @@
      "closed_via_transcription": [
       {
        "argument_id": "5b6cf16b-f741-540e-9489-2b4f9c1f746a",
+       "established": true,
+       "open_leaf_statement_ids": [],
        "path_to_root": [
         "3a80a6b8-01d0-5f08-b642-cea6b77c2835",
         "a0f44884-8424-5c7c-87b3-cf0887fdf487",
@@ -9273,6 +9362,8 @@
       },
       {
        "argument_id": "04c99d31-4d6a-583c-87f8-d4cd60df4086",
+       "established": true,
+       "open_leaf_statement_ids": [],
        "path_to_root": [
         "de88c4e3-d01a-51a2-84e2-c6d5a6b6aba5",
         "d18719fa-3201-5769-bf7b-5d0944d10230",
