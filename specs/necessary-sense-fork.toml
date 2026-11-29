@@ -26,7 +26,7 @@ disambiguations = ["DISAMB-NECESSARY"]
 id = "STMT-NECESSARY-ROOT-DE-DICTO-K"
 lean = "NecessaryRootDeDictoK"
 paraphrase = "Necessary-being node, de dicto K reading: there is an actual root n (concrete, existing at w, with no actual concrete ground) that is God, the one God (every God is n), and has the classical attributes, and at every world accessible from w something exists (box of 'there is an existent', actualist inner quantifier). Necessity is attached to the proposition, not to n."
-definitions = ["DEF-KANT-MODAL-NECESSITY", "DEF-MODAL-FIXTURE-FRAME", "DEF-NECESSARY-IN-SENSE", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
+definitions = ["DEF-KANT-MODAL-NECESSITY", "DEF-MODAL-FIXTURE-FRAME", "DEF-NECESSARY-IN-SENSE", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]

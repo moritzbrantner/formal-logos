@@ -16,7 +16,7 @@ disambiguations = ["DISAMB-NECESSARY"]
 id = "Frame-to-schema strictness controls for the route frame's NECESSARY_17 box"
 lean = "Control.SchemaStrictness"
 paraphrase = "Formal controls on one explicit route frame (one world with no accessibility edge, one candidate individual present there): the B schema and the 5 schema of the frame's box are valid on it (vacuously: no world is accessible), while the route frame is neither KTB nor S5, because it is not reflexive. So neither schema premise entails its registered stronger frame premise. A statement about this interpretation only; no frame is claimed to be the frame of the route."
-definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-MODAL-HIJK-CONVERGENCE"]
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "DEF-MODAL-HIJK-CONVERGENCE"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[argument]]
