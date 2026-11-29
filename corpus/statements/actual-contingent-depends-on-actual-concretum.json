@@ -6,12 +6,9 @@
   "lean_declaration": "TruthCore.Causality.Round2Grounding.ActualContingentDependsOnActualConcretum",
   "definition_ids": [
     "bf26b9b2-41ed-55b0-9557-dae90ab9b81f",
-    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
-    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
-    "008cb21a-256c-5a90-822c-acd4591d699a"
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d"
   ],
   "disambiguation_ids": [
-    "7507d645-874d-5434-add8-2f49c2801d36",
-    "623ddbf6-9683-5361-bae4-e348a00ec680"
+    "7507d645-874d-5434-add8-2f49c2801d36"
   ]
 }

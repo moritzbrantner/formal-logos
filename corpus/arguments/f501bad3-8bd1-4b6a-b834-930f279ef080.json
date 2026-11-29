@@ -13,7 +13,6 @@
   ],
   "meaning": "Second derivation of the esse-cause bridge, beside Round2Grounding.esseCauseGroundViaDependence. Let c, distinct from x, cause the being of the actual concretum x. c exists at w; every existent at w is concrete, so c is concrete; x depends for its being on c; dependence between actual concreta is grounding, so c grounds x. It replaces the unscoped leaf STMT-ESSE-CAUSES-ARE-CONCRETE by the concreteness of existents, which is derived from the existence-to-act contract (already a premise of the stage-two composition) and the CONCRETE_6 calibration. Each premise is needed in a checked interpretation (controls 6 to 9). Conditional consequence only; no premise is established.",
   "definition_ids": [
-    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "008cb21a-256c-5a90-822c-acd4591d699a",
     "bf26b9b2-41ed-55b0-9557-dae90ab9b81f",

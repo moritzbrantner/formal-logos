@@ -70,7 +70,7 @@ meaning = "Whatever is moved in a respect is in potency in that respect, from th
 
 [[argument]]
 id = "PER-SE-MOVER-LINK-FROM-OCCASIONALIST-REFUTATION"
-definitions = ["DEF-PER-SE-EFFICIENT-CAUSE-LINK", "DEF-PER-SE-ORDERED-SERIES", "DEF-SELF-EVIDENT-MARKING"]
+definitions = ["DEF-PER-SE-EFFICIENT-CAUSE-LINK", "DEF-PER-SE-ORDERED-SERIES"]
 theorem = "perSeMoverLinkFromOccasionalistRefutation"
 strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `CausesAsCaused y x`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity." }
 premises = ["STMT-EXCLUDED-MIDDLE", "STMT-NO-OCCASIONALIST-MOVER-LINK-WITHOUT-CAUSE"]

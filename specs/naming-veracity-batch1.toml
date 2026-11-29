@@ -15,7 +15,7 @@ disambiguations = ["DISAMB-GOD", "DISAMB-CAUSE"]
 id = "STMT-UNIVERSAL-CAUSE-OF-BEING-IS-MAXIMAL"
 lean = "UniversalCauseOfBeingIsMaximal"
 paraphrase = "OPEN analyst bridge (attribution deferred): whatever causes the being of every other being is maximal in being: it has being, and nothing is more a being than it. The converse direction of the quarta via's principle that the maximum in a genus causes all in it; not stated by the source."
-definitions = ["DEF-MAXIME-ENS", "DEF-CAUSE-OF-PERFECTION", "DEF-ESSE"]
+definitions = ["DEF-MAXIME-ENS", "DEF-CAUSE-OF-PERFECTION", "DEF-ESSE", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["DISAMB-MAXIME-ENS", "DISAMB-CAUSE"]
 
 # ---- Veracity ----

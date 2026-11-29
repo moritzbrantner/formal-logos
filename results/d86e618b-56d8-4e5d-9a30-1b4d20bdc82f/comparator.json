@@ -2,8 +2,7 @@
   "challenge_module": "TruthCore.Results.Causality.ReflexiveDependenceScope.Challenge",
   "solution_module": "TruthCore.Results.Causality.ReflexiveDependenceScope.Solution",
   "theorem_names": [
-    "TruthCore.Results.Causality.ReflexiveDependenceScope.reflexiveDependenceForcesSelfGrounding",
-    "TruthCore.Results.Causality.ReflexiveDependenceScope.actualGroundingAsymmetricViaDistinct"
+    "TruthCore.Results.Causality.ReflexiveDependenceScope.reflexiveDependenceForcesSelfGrounding"
   ],
   "permitted_axioms": [
     "propext",

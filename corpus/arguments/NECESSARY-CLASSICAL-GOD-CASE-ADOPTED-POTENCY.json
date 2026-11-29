@@ -48,7 +48,6 @@
     "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
     "dace8e73-8b5b-5378-8e62-17d534413168",
     "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
-    "00ab0133-e353-5a2e-a231-b24a5c85107a",
     "e5f5bc14-e629-5a12-b8da-24944704f1f0",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "c8f9c2fb-8c17-5fc8-b558-4a6fad659296",
@@ -61,7 +60,6 @@
     "1291944d-a8b2-54eb-899d-66bd5f8b4762",
     "fc6f0e12-470f-5717-8c5b-ece7a450fe59",
     "25e19d5a-5cdf-5916-a888-f6a0ce970f11",
-    "23e73af5-a0df-5838-9689-5899c37fdcda",
     "18945900-2de0-5040-bdab-26268f257684",
     "88f9f6e8-997b-5f7d-afa1-c501954c3807",
     "4c8f0e6b-7ef6-5be5-851c-cdf4f0301546",
@@ -102,7 +100,6 @@
     "382558ae-a8ad-53b9-b02b-32c48434ec58",
     "6eb6b132-923a-5f08-9022-feddaba929b9",
     "30dfba72-8196-542a-85d9-d2e98d7f11c5",
-    "500ba323-cca5-5b35-8b75-947008256c43",
     "85f7f569-ab4d-514b-aa2c-cf75171ad105",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
     "ac767549-28c0-5a1a-813d-ee208a664d08",
@@ -142,6 +139,14 @@
     "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
     "c529e8d3-43e3-53a8-a82f-3955e9815265",
     "4f1d0cf6-88ba-59e3-814d-01450c2bf282"
+  ],
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "295c9096-50b8-4ccd-960e-f833730a0774",
+      "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+    }
   ],
   "strong_version_needed": {
     "d7741cdc-881b-5bda-85ce-d70223162f78": "The proof uses the second conjunct (And.right): a being whose esse differs from its essence is composite (in RootPositiveIntellectWill.derive), to exclude a distinct esse in a being known not to be composite. The weak version MatterFormIsComposite (6a9199b7) is only the matter–form conjunct.",

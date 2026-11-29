@@ -93,12 +93,12 @@
       "path": "corpus/arguments/CATHOLICISM-QUARTA-VIA-CLASSICAL-WITNESS.json",
       "status": "inspected",
       "classification": "adopted_potency_scope",
-      "finding": "Original Challenge unchanged. Fourth Way supplies m with maximality; full-description naming gives \u03c3.IsGod m. Eight proofs use local Maximal at m, while uniqueness uses original \u03c3.IsGod and retained hMaximal. The same m receives the sufficiency field. F7 continuation: inspected the new DISAMB-POTENCY navigation link; the generic theorem, argument premises and conclusion are unchanged. The disambiguation explicitly retains independent potency for this generic configuration. #1111: added required DISAMB-MAXIME-ENS navigation for the existing generic-perfection/maxime-ens vocabulary union; argument premises, inference IDs and theorem remain unchanged. Re-inspected 2026-11-28 (#1517): only strong_version_needed reasons were added; premises, conclusion, inferences, meaning and term links unchanged. Re-inspected 2026-11-28 after independent review (#1517): only the wording of a strong_version_needed reason changed (call path stated).",
+      "finding": "Original Challenge unchanged. Fourth Way supplies m with maximality; full-description naming gives \u03c3.IsGod m. Eight proofs use local Maximal at m, while uniqueness uses original \u03c3.IsGod and retained hMaximal. The same m receives the sufficiency field. F7 continuation: inspected the new DISAMB-POTENCY navigation link; the generic theorem, argument premises and conclusion are unchanged. The disambiguation explicitly retains independent potency for this generic configuration. #1111: added required DISAMB-MAXIME-ENS navigation for the existing generic-perfection/maxime-ens vocabulary union; argument premises, inference IDs and theorem remain unchanged. Re-inspected 2026-11-28 (#1517): only strong_version_needed reasons were added; premises, conclusion, inferences, meaning and term links unchanged. Re-inspected 2026-11-28 after independent review (#1517): only the wording of a strong_version_needed reason changed (call path stated). Re-reviewed 2026-11-29 (legacy sense-mixing repair, attempt a46a4704): removed the argument-level definition link(s) DEF-POTENCY (adopted POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1), DEF-GOD-AS-NAMED-IN-THE-SUMMA (GOD_2), which the bound theorem does not use; declared its existing premise 1ec205ed as the GOD_1 to GOD_4 sense bridge (NOMINAL-BRIDGE-FROM-GOD-NAMES derives the explicit relation from it alone). Premises, conclusion, inferences and the frozen theorem are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "6212fd81c2ecb0cfe08b4e2ff8c9d7567e06db20722fb5b49aaa88200a0897cd",
         "lean_declaration": null
       },
-      "reviewed_sha256": "46815bf6cfe5d8dfb76698e81eed287dbcc123089cacd397c94d3b920036f91f"
+      "reviewed_sha256": "b79a67a2bdb2db992ccd114fae507a64dad22ebb0a676ec31f0e1d5e314a5b3f"
     },
     {
       "kind": "arguments",
@@ -106,12 +106,12 @@
       "path": "corpus/arguments/CATHOLICISM-STAGE2-CLASSICAL-ATTRIBUTES-ALL.json",
       "status": "inspected",
       "classification": "adopted_potency_scope",
-      "finding": "Repaired misleading definitional-bridge prose. Exact original 19-hypothesis Challenge preserved, including IsImmutable InPotency, all ordered parameters and original \u03c3. Final conjunction application now uses the previously checked bridge equivalence at the same g. F7 continuation: inspected the new DISAMB-POTENCY navigation link; the generic theorem, argument premises and conclusion are unchanged. The disambiguation explicitly retains independent potency for this generic configuration. #1111: added required DISAMB-MAXIME-ENS navigation for the existing generic-perfection/maxime-ens vocabulary union; argument premises, inference IDs and theorem remain unchanged. Re-inspected 2026-11-28 (#1517): only strong_version_needed reasons were added; premises, conclusion, inferences, meaning and term links unchanged. Re-inspected 2026-11-28 after independent review (#1517): the ExcludedMiddle reason was withdrawn (LocalLogic suffices via GodIsOne; sibling ClassicalAttributesLocalLogic.godHasClassicalAttributes); only strong_version_needed changed.",
+      "finding": "Repaired misleading definitional-bridge prose. Exact original 19-hypothesis Challenge preserved, including IsImmutable InPotency, all ordered parameters and original \u03c3. Final conjunction application now uses the previously checked bridge equivalence at the same g. F7 continuation: inspected the new DISAMB-POTENCY navigation link; the generic theorem, argument premises and conclusion are unchanged. The disambiguation explicitly retains independent potency for this generic configuration. #1111: added required DISAMB-MAXIME-ENS navigation for the existing generic-perfection/maxime-ens vocabulary union; argument premises, inference IDs and theorem remain unchanged. Re-inspected 2026-11-28 (#1517): only strong_version_needed reasons were added; premises, conclusion, inferences, meaning and term links unchanged. Re-inspected 2026-11-28 after independent review (#1517): the ExcludedMiddle reason was withdrawn (LocalLogic suffices via GodIsOne; sibling ClassicalAttributesLocalLogic.godHasClassicalAttributes); only strong_version_needed changed. Re-reviewed 2026-11-29 (legacy sense-mixing repair, attempt a46a4704): removed the argument-level definition link(s) DEF-POTENCY (adopted POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1), which the bound theorem does not use. Premises, conclusion, inferences and the frozen theorem are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "856f10f071098b9ad6123c28ff09421360cc747c8fcbf2817c9e5608ee6eabfe",
         "lean_declaration": null
       },
-      "reviewed_sha256": "549f07b83ada6a365da7b2de174516f1daa80f86797624664dfc5d516d061275"
+      "reviewed_sha256": "ed1498287555ceaeb06c55ec369ec5c00d923d5c13a906ca23c845a5f668612c"
     },
     {
       "kind": "arguments",
@@ -119,11 +119,11 @@
       "path": "corpus/arguments/CATHOLICISM-STAGE2-CLASSICAL-ATTRIBUTES-IDENTITY.json",
       "status": "inspected",
       "classification": "adopted_potency_scope",
-      "finding": "New separately frozen Challenge and zero-axiom solution: explicit DecidableEq \u03c3.Being and DecidableEq Principle, the other 18 original premises and identical conclusion. Reuses the six EM-free imported attribute proofs; proves uniqueness/perfection/infinity with equality decisions only. No existence, no premise truth, no necessity or minimality claim. F7 continuation: inspected the new DISAMB-POTENCY navigation link; the generic theorem, argument premises and conclusion are unchanged. The disambiguation explicitly retains independent potency for this generic configuration. #1111: added required DISAMB-MAXIME-ENS navigation for the existing generic-perfection/maxime-ens vocabulary union; argument premises, inference IDs and theorem remain unchanged. Re-inspected 2026-11-28 (#1517): only strong_version_needed reasons were added; premises, conclusion, inferences, meaning and term links unchanged.",
+      "finding": "New separately frozen Challenge and zero-axiom solution: explicit DecidableEq \u03c3.Being and DecidableEq Principle, the other 18 original premises and identical conclusion. Reuses the six EM-free imported attribute proofs; proves uniqueness/perfection/infinity with equality decisions only. No existence, no premise truth, no necessity or minimality claim. F7 continuation: inspected the new DISAMB-POTENCY navigation link; the generic theorem, argument premises and conclusion are unchanged. The disambiguation explicitly retains independent potency for this generic configuration. #1111: added required DISAMB-MAXIME-ENS navigation for the existing generic-perfection/maxime-ens vocabulary union; argument premises, inference IDs and theorem remain unchanged. Re-inspected 2026-11-28 (#1517): only strong_version_needed reasons were added; premises, conclusion, inferences, meaning and term links unchanged. Re-reviewed 2026-11-29 (legacy sense-mixing repair, attempt a46a4704): removed the argument-level definition link(s) DEF-POTENCY (adopted POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1), which the bound theorem does not use. Premises, conclusion, inferences and the frozen theorem are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "absent (new record)"
       },
-      "reviewed_sha256": "f3e27597ab42043ccc85ac808ca6da8c96d1eec09f5bcbe15ec6914da45f3e0f"
+      "reviewed_sha256": "94c790f1e9eb723d41808db338be6288809e85e3484cfdfc2a01b45ce89fa82c"
     },
     {
       "kind": "arguments",
@@ -131,12 +131,12 @@
       "path": "corpus/arguments/CATHOLICISM-STAGES-ONE-TWO-Q11-NATURE.json",
       "status": "inspected",
       "classification": "adopted_potency_scope",
-      "finding": "Original Challenge unchanged. Same f and maximality transport as original composition. Ninth attribute uses Q11NatureUniqueness on original \u03c3.IsGod with explicit hIndividual, hNature, hCommon, rather than hMaximal. Same f receives all nine predicates and the primitive field. F7 continuation: inspected the new DISAMB-POTENCY navigation link; the generic theorem, argument premises and conclusion are unchanged. The disambiguation explicitly retains independent potency for this generic configuration. Strength-consumer audit (#1021): inspected the new strong_version_needed disposition. The original premise list, conclusion, Challenge and Solution are unchanged. Redundant for the conclusion; evidence and exact scope: CATHOLICISM-Q11-WITNESS-WITHOUT-MOTION and docs/notes/prima-via-strength-consumers.md. No global necessity or premise-truth claim is added. #1111: added required DISAMB-MAXIME-ENS navigation for the existing generic-perfection/maxime-ens vocabulary union; argument premises, inference IDs and theorem remain unchanged. Re-inspected 2026-11-28 (#1517): only strong_version_needed reasons were added; premises, conclusion, inferences, meaning and term links unchanged. Re-inspected 2026-11-28 after independent review (#1517): only the wording of a strong_version_needed reason changed (call path stated).",
+      "finding": "Original Challenge unchanged. Same f and maximality transport as original composition. Ninth attribute uses Q11NatureUniqueness on original \u03c3.IsGod with explicit hIndividual, hNature, hCommon, rather than hMaximal. Same f receives all nine predicates and the primitive field. F7 continuation: inspected the new DISAMB-POTENCY navigation link; the generic theorem, argument premises and conclusion are unchanged. The disambiguation explicitly retains independent potency for this generic configuration. Strength-consumer audit (#1021): inspected the new strong_version_needed disposition. The original premise list, conclusion, Challenge and Solution are unchanged. Redundant for the conclusion; evidence and exact scope: CATHOLICISM-Q11-WITNESS-WITHOUT-MOTION and docs/notes/prima-via-strength-consumers.md. No global necessity or premise-truth claim is added. #1111: added required DISAMB-MAXIME-ENS navigation for the existing generic-perfection/maxime-ens vocabulary union; argument premises, inference IDs and theorem remain unchanged. Re-inspected 2026-11-28 (#1517): only strong_version_needed reasons were added; premises, conclusion, inferences, meaning and term links unchanged. Re-inspected 2026-11-28 after independent review (#1517): only the wording of a strong_version_needed reason changed (call path stated). Re-reviewed 2026-11-29 (legacy sense-mixing repair, attempt a46a4704): removed the argument-level definition link(s) DEF-SELF-EVIDENT-MARKING (PER_SE_3), which the bound theorem does not use. Premises, conclusion, inferences and the frozen theorem are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "21a6d8efa53accb59532c6fafb164ee5d011344910fec0c6f53e51c648fae863",
         "lean_declaration": null
       },
-      "reviewed_sha256": "68b208e6af87c174cee41314c91ba95cd828f68d39334449791407673a3c95af"
+      "reviewed_sha256": "e5759560719917c3d14c9273415384f99cabfcfe741823f398ba08bfc2731392"
     },
     {
       "kind": "arguments",
@@ -144,12 +144,12 @@
       "path": "corpus/arguments/CATHOLICISM-STAGES-ONE-TWO-SAME-WITNESS.json",
       "status": "inspected",
       "classification": "adopted_potency_scope",
-      "finding": "Original Challenge unchanged. Obtain First-Way f, identify it with Fourth-Way m using the imported equality, transport maximality to f, name f, and apply all eight pointwise proofs to f. Ninth attribute uses original \u03c3.IsGod and retained hMaximal; bridge applied to that same f. F7 continuation: inspected the new DISAMB-POTENCY navigation link; the generic theorem, argument premises and conclusion are unchanged. The disambiguation explicitly retains independent potency for this generic configuration. Strength-consumer audit (#1021): inspected the new strong_version_needed disposition. The original premise list, conclusion, Challenge and Solution are unchanged. Redundant for the conclusion; evidence and exact scope: CATHOLICISM-QUARTA-VIA-CLASSICAL-WITNESS and docs/notes/prima-via-strength-consumers.md. No global necessity or premise-truth claim is added. #1111: added required DISAMB-MAXIME-ENS navigation for the existing generic-perfection/maxime-ens vocabulary union; argument premises, inference IDs and theorem remain unchanged. GOD_4 binding activated: the frozen theorem uses Signature.IsGod in both GodNamesTheFullyDescribedPrinciple and GodIsMaximalInBeing; no nominal converse or premise is added. Other legacy term links remain outside this activation. Re-inspected 2026-11-28 (#1517): only strong_version_needed reasons were added; premises, conclusion, inferences, meaning and term links unchanged. Re-inspected 2026-11-28 after independent review (#1517): only the wording of a strong_version_needed reason changed (call path stated).",
+      "finding": "Original Challenge unchanged. Obtain First-Way f, identify it with Fourth-Way m using the imported equality, transport maximality to f, name f, and apply all eight pointwise proofs to f. Ninth attribute uses original \u03c3.IsGod and retained hMaximal; bridge applied to that same f. F7 continuation: inspected the new DISAMB-POTENCY navigation link; the generic theorem, argument premises and conclusion are unchanged. The disambiguation explicitly retains independent potency for this generic configuration. Strength-consumer audit (#1021): inspected the new strong_version_needed disposition. The original premise list, conclusion, Challenge and Solution are unchanged. Redundant for the conclusion; evidence and exact scope: CATHOLICISM-QUARTA-VIA-CLASSICAL-WITNESS and docs/notes/prima-via-strength-consumers.md. No global necessity or premise-truth claim is added. #1111: added required DISAMB-MAXIME-ENS navigation for the existing generic-perfection/maxime-ens vocabulary union; argument premises, inference IDs and theorem remain unchanged. GOD_4 binding activated: the frozen theorem uses Signature.IsGod in both GodNamesTheFullyDescribedPrinciple and GodIsMaximalInBeing; no nominal converse or premise is added. Other legacy term links remain outside this activation. Re-inspected 2026-11-28 (#1517): only strong_version_needed reasons were added; premises, conclusion, inferences, meaning and term links unchanged. Re-inspected 2026-11-28 after independent review (#1517): only the wording of a strong_version_needed reason changed (call path stated). Re-reviewed 2026-11-29 (legacy sense-mixing repair, attempt a46a4704): removed the argument-level definition link(s) DEF-SELF-EVIDENT-MARKING (PER_SE_3), which the bound theorem does not use. Premises, conclusion, inferences and the frozen theorem are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "e01d0e55edc32c4c7bf7c5814ad9fe41f3a51bf5a12a67b7b46b1254b11a5c57",
         "lean_declaration": null
       },
-      "reviewed_sha256": "7ce24f684eb90569e9c6a8fae92d6fa09deee95de2565e1f28e179fd3263fac2"
+      "reviewed_sha256": "93d45128e0bb09209ee6a42ae9acb6505b9abd92a6f5f68978c84ca0f7c206bf"
     },
     {
       "kind": "statements",
@@ -183,12 +183,12 @@
       "path": "corpus/statements/at-most-one-maximum-in-being.json",
       "status": "inspected",
       "classification": "preservation",
-      "finding": "Reused intermediate, not admitted as a new external premise: There is at most one maximum in being: any two beings that are each maximal in being (each has being, and nothing is more a being than either) are the same. Exact applications are bound by the scoped Challenges. Existing source/attempt evidence is reused, not a renewed source-fidelity certification.",
+      "finding": "Reused intermediate, not admitted as a new external premise: There is at most one maximum in being: any two beings that are each maximal in being (each has being, and nothing is more a being than either) are the same. Exact applications are bound by the scoped Challenges. Existing source/attempt evidence is reused, not a renewed source-fidelity certification. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "669475f70f6608293ef50eda82c75329074e797c2ff6dd3e8800d7e7f42004be",
         "lean_declaration": "TruthCore.Case.Catholicism.AtMostOneMaximeEns"
       },
-      "reviewed_sha256": "43443fed7255305718efbfd098bf0215caeab50bee3c3e1f08bd8ca78ddc4adb"
+      "reviewed_sha256": "3b5b7acdef3ce6e31da7df9583149733e7f05451557d024e099104b8d0e02364"
     },
     {
       "kind": "statements",
@@ -404,12 +404,12 @@
       "path": "corpus/statements/god-is-maximal-in-being.json",
       "status": "unresolved",
       "classification": "open_premise",
-      "finding": "Open universal converse: every original \u03c3.IsGod is maximal at the same InAct/MoreIn/esse. Naming a selected maximum does not imply it. Retained by ALL and the two original witness consumers; Q11-NATURE replaces it with three explicit nature/individuation premises.",
+      "finding": "Open universal converse: every original \u03c3.IsGod is maximal at the same InAct/MoreIn/esse. Naming a selected maximum does not imply it. Retained by ALL and the two original witness consumers; Q11-NATURE replaces it with three explicit nature/individuation premises. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "1071a299a57acadb846854d6e6b6deea7061d02424f5f0d1cd4066e162ac40e3",
         "lean_declaration": "TruthCore.Case.Catholicism.GodIsMaximalInBeing"
       },
-      "reviewed_sha256": "2df0911959240a3c61e10a4f3fabe2ae6e11d6fd417515de603c0e75228fb2ca"
+      "reviewed_sha256": "76ce783d6930a870daa75b8f1528fefa74690332ab74073543786133133d9a4a"
     },
     {
       "kind": "statements",
@@ -469,12 +469,12 @@
       "path": "corpus/statements/god-names-the-fully-described-principle.json",
       "status": "unresolved",
       "classification": "scope_clarification",
-      "finding": "Retained exact open naming declaration, hypotheses and adopted component criterion. Paraphrase now qualifies source-condition retention by that explicit reading, rather than asserting all possible remoteness interpretations. Proper-genus exclusion remains a distinct interface; no meaning or premise truth is adopted.",
+      "finding": "Retained exact open naming declaration, hypotheses and adopted component criterion. Paraphrase now qualifies source-condition retention by that explicit reading, rather than asserting all possible remoteness interpretations. Proper-genus exclusion remains a distinct interface; no meaning or premise truth is adopted. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "b95b1348ce77a82fc8af3d2457b110f090493f02a6867ec7631a85f109fb6bdf",
         "lean_declaration": "TruthCore.Case.Catholicism.GodNamesTheFullyDescribedPrinciple"
       },
-      "reviewed_sha256": "bf48cb1c72d65e6a0000dd7a2fb4d2f4c233a95602a2d76a71067fa8ef6e22ac"
+      "reviewed_sha256": "9fc82a11c7f55437b771528b97816c5493ae14599f6be7a175fde38d9c6e2be4"
     },
     {
       "kind": "statements",
@@ -547,12 +547,12 @@
       "path": "corpus/statements/maxime-ens-causes-being-of-all.json",
       "status": "inspected",
       "classification": "preservation",
-      "finding": "Reused intermediate, not admitted as a new external premise: There is something maximally being that is the cause of being to every other being. Exact applications are bound by the scoped Challenges. Existing source/attempt evidence is reused, not a renewed source-fidelity certification.",
+      "finding": "Reused intermediate, not admitted as a new external premise: There is something maximally being that is the cause of being to every other being. Exact applications are bound by the scoped Challenges. Existing source/attempt evidence is reused, not a renewed source-fidelity certification. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "626e7efe4624f1fbea69b4ce3f29cd28e41cef95b1ab63f12eed0a0349fc952c",
         "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.MaximeEnsCausesBeingOfAllReading"
       },
-      "reviewed_sha256": "14fcb8a9e35abccda34c3bbf2194d9b5855f0fee10a446a5552de744b767a104"
+      "reviewed_sha256": "491e5235c9ae01e8269b3022a083de859f8ef1c9c43186077f1fcd821d40fa85"
     },
     {
       "kind": "statements",
@@ -560,12 +560,12 @@
       "path": "corpus/statements/maximum-in-being-is-first-being.json",
       "status": "unresolved",
       "classification": "open_premise",
-      "finding": "Retained explicit open commitment: Open bridge: whatever is maximal in being is the first being, i.e. nothing other than it is simply prior to it. Exact applications are bound by the scoped Challenges. Existing source/attempt evidence is reused, not a renewed source-fidelity certification.",
+      "finding": "Retained explicit open commitment: Open bridge: whatever is maximal in being is the first being, i.e. nothing other than it is simply prior to it. Exact applications are bound by the scoped Challenges. Existing source/attempt evidence is reused, not a renewed source-fidelity certification. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "9d6d9ba418e3eaf69906935566429bd254438e231220bed3cd68180232489caf",
         "lean_declaration": "TruthCore.Case.Catholicism.MaximumInBeingIsFirstBeing"
       },
-      "reviewed_sha256": "9b6d447f9146c55076a9b841453d5f28f53c4fa4a7548709f5e3b0615971d3ee"
+      "reviewed_sha256": "604d939d4539ac36b22b079aa00b8c809492dda54318b69c5ca7a786f31cc424"
     },
     {
       "kind": "statements",
@@ -1781,12 +1781,12 @@
       "path": "corpus/disambiguations/god.json",
       "status": "repaired",
       "classification": "defect",
-      "finding": "Repaired an overgeneral same-witness note: original consumers retain the God-to-maximality premise, while Q11-NATURE uses three explicit nature/individuation premises instead. Local Maximal never redefines \u03c3.IsGod. All theorem types and source readings unchanged. Follow-up review (term sense forks, batch 4): the appended fork paragraph names GOD_1-4 and their declarations (NominalGod and CalledGod are new, only in TruthCore.Causality.TermSenseForks4) and records the equivocation hazard of the God-generic naming declarations; the audited results still instantiate God with the signature's IsGod, so no step here changes sense. Re-reviewed 2026-11-22 (carrier and relation sense tags, #1832 follow-up, attempt b979db99): only whole-binder lean_parameters tags and a resolution sentence recording them were added; the senses, their definitions and the disambiguation's existing resolution are unchanged, so the disposition above stands. Re-reviewed 2026-11-22 (#1834): one more whole-binder GOD_4 tag (GodIncorruptibility.GodIsIncorruptibleSimply.IsGod) and one resolution sentence recording it were added; senses, definitions and the existing resolution are unchanged, and no audited result references the tagged declaration, so the disposition stands. Re-reviewed 2026-11-26 (#2028): one resolution sentence now records that the GOD_2 and GOD_3 naming bridges (e165f4aa, 6d85b363) have conditional shared-maximum proofs requiring an independently supplied GOD_4 bearer; senses, definitions and the audited results' instantiation of God are unchanged, so the disposition stands.",
+      "finding": "Repaired an overgeneral same-witness note: original consumers retain the God-to-maximality premise, while Q11-NATURE uses three explicit nature/individuation premises instead. Local Maximal never redefines \u03c3.IsGod. All theorem types and source readings unchanged. Follow-up review (term sense forks, batch 4): the appended fork paragraph names GOD_1-4 and their declarations (NominalGod and CalledGod are new, only in TruthCore.Causality.TermSenseForks4) and records the equivocation hazard of the God-generic naming declarations; the audited results still instantiate God with the signature's IsGod, so no step here changes sense. Re-reviewed 2026-11-22 (carrier and relation sense tags, #1832 follow-up, attempt b979db99): only whole-binder lean_parameters tags and a resolution sentence recording them were added; the senses, their definitions and the disambiguation's existing resolution are unchanged, so the disposition above stands. Re-reviewed 2026-11-22 (#1834): one more whole-binder GOD_4 tag (GodIncorruptibility.GodIsIncorruptibleSimply.IsGod) and one resolution sentence recording it were added; senses, definitions and the existing resolution are unchanged, and no audited result references the tagged declaration, so the disposition stands. Re-reviewed 2026-11-26 (#2028): one resolution sentence now records that the GOD_2 and GOD_3 naming bridges (e165f4aa, 6d85b363) have conditional shared-maximum proofs requiring an independently supplied GOD_4 bearer; senses, definitions and the audited results' instantiation of God are unchanged, so the disposition stands. Re-reviewed 2026-11-29 (legacy sense-mixing repair, attempt a46a4704): the resolution gained sentences recording that legacy arguments binding 1ec205ed at Signature.IsGod declare it as their GOD_1 to GOD_4 bridge, and naming the two uses that stay allowlisted; senses, definitions and the existing resolution are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "505abaa8a562b6a41bc0c21e89aa85696ac66ef5fdf7e3561720c0a8561932f2",
         "lean_declaration": null
       },
-      "reviewed_sha256": "1b1ccfb93dad125f46ae8bb44c0de6f91fe7a195bf3d6664ace4a5de7168ef4c"
+      "reviewed_sha256": "aaaf753864d54380ad96853a492951f24277d102e794ebcdc5e795a31747a18c"
     },
     {
       "kind": "disambiguations",
@@ -1859,12 +1859,12 @@
       "path": "corpus/disambiguations/maxime-ens.json",
       "status": "repaired",
       "classification": "intentional_abstraction",
-      "finding": "Source-scope re-review for PR905: Merely maximal (nothing above), greatest represented degree (all bearer degrees below or equivalent) and strict primacy remain distinct. Greatest degree permits tied bearers; no uniqueness or strict supremacy enters the new source reading. The old maximality theorem interfaces remain unchanged; weakening an antecedent strengthens a causal conditional. Earlier recorded disposition (historical context, not the current source attribution): Existing resolution retained: The case uses the weakest sense: maximal in being, nothing being more a being (`IsMaximumIn InAct MoreIn esse`). It does not assume a strict maximum that exceeds every other being, and it does not use Anselm's conceptual description. Uniqueness is derived (AQUINAS-ST-I-Q2-A3-AT-MOST-ONE-MAXIME-ENS), not built in. A reviewer who reads 'maxime ens' as 'the greatest possible being' is reading a stronger sense than any premise asserts. Definition-fork re-review: the new paragraph preserves every original meaning and source boundary; only separate conditional interfaces are registered. The old selected-esse maximal causal premise follows from greatest-degree causation only with explicit maximal-to-greatest transfer, itself derived under supplied active-pair degree calibration, local directedness and excluded middle. Neither source attribution nor old theorem inputs gain those assumptions silently. #1111: the existing maximal/greatest distinction now explicitly includes the generic selected-perfection IsMaximumIn sense and its esse specialization; #1141 bridges/countermodels and open source-to-old-I boundary retained. No proof premise changed. Follow-up review (term sense forks, batch 3): the appended sense-fork pointer names MAXIME_1-3 and their declarations (StrictlyGreatestIn is new, only in TruthCore.Causality.TermSenseForks3); the audited results still use the one merely-maximal IsMaximalIn at esse, so no step here changes sense. 2026-11-08 type audit: MAXIME_ENS points directly to the IsMaximumIn body occurring in the frozen types, rather than its IsMaximalIn alias. Both spellings express InAct m r \u2227 \u2200 y, \u00ac MoreIn r y m; no greatestness or new type distinction is claimed. The generic sixth sense remains an alias and an unfinished legacy distinction. 2026-11-09 conceptual-declaration review: NoGreaterConceivable now binds the existing conceptual sense with explicit accessible thought, entertainment and intentional-reference witnesses. The original three root readings and coverage enum remain unchanged; conceptual no-greater entails merely maximal only under separately supplied actuality, competitor coverage and directional alignment. Their omission controls retain the boundary. Both genuine maximality aliases remain unresolved. No audited theorem or frozen premise changed.",
+      "finding": "Source-scope re-review for PR905: Merely maximal (nothing above), greatest represented degree (all bearer degrees below or equivalent) and strict primacy remain distinct. Greatest degree permits tied bearers; no uniqueness or strict supremacy enters the new source reading. The old maximality theorem interfaces remain unchanged; weakening an antecedent strengthens a causal conditional. Earlier recorded disposition (historical context, not the current source attribution): Existing resolution retained: The case uses the weakest sense: maximal in being, nothing being more a being (`IsMaximumIn InAct MoreIn esse`). It does not assume a strict maximum that exceeds every other being, and it does not use Anselm's conceptual description. Uniqueness is derived (AQUINAS-ST-I-Q2-A3-AT-MOST-ONE-MAXIME-ENS), not built in. A reviewer who reads 'maxime ens' as 'the greatest possible being' is reading a stronger sense than any premise asserts. Definition-fork re-review: the new paragraph preserves every original meaning and source boundary; only separate conditional interfaces are registered. The old selected-esse maximal causal premise follows from greatest-degree causation only with explicit maximal-to-greatest transfer, itself derived under supplied active-pair degree calibration, local directedness and excluded middle. Neither source attribution nor old theorem inputs gain those assumptions silently. #1111: the existing maximal/greatest distinction now explicitly includes the generic selected-perfection IsMaximumIn sense and its esse specialization; #1141 bridges/countermodels and open source-to-old-I boundary retained. No proof premise changed. Follow-up review (term sense forks, batch 3): the appended sense-fork pointer names MAXIME_1-3 and their declarations (StrictlyGreatestIn is new, only in TruthCore.Causality.TermSenseForks3); the audited results still use the one merely-maximal IsMaximalIn at esse, so no step here changes sense. 2026-11-08 type audit: MAXIME_ENS points directly to the IsMaximumIn body occurring in the frozen types, rather than its IsMaximalIn alias. Both spellings express InAct m r \u2227 \u2200 y, \u00ac MoreIn r y m; no greatestness or new type distinction is claimed. The generic sixth sense remains an alias and an unfinished legacy distinction. 2026-11-09 conceptual-declaration review: NoGreaterConceivable now binds the existing conceptual sense with explicit accessible thought, entertainment and intentional-reference witnesses. The original three root readings and coverage enum remain unchanged; conceptual no-greater entails merely maximal only under separately supplied actuality, competitor coverage and directional alignment. Their omission controls retain the boundary. Both genuine maximality aliases remain unresolved. No audited theorem or frozen premise changed. Re-reviewed 2026-11-29 (#2222): sense MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_1 (DEF-MAXIME-ENS) is retired as a duplicate of _6, since maximality in being is maximality in a perfection at esse and the two declarations are aliases. Two other changes: sense _6's lean_declaration changed from IsMaximalIn to IsMaximumIn (definitionally equal; the body constant both spellings reach, because bind-check's sense reach does not follow aliases), and the resolution gained sentences recording the retirement, the dropped and repointed bridges and this declaration choice. The other senses and all definitions are unchanged, and the audited results use the same IsMaximumIn predicate, so the disposition above stands.",
       "before": {
         "sha256": "09f962384fd21f5a330426b296b4167a159e3fc4a30dd53f9d3bd9ab5ea0e713",
         "lean_declaration": null
       },
-      "reviewed_sha256": "f2debc453f3457937dc80bc8f666c1ed01411810a40b2b928f90bec322101d9c"
+      "reviewed_sha256": "f942f8af371f24a1052fe5fd19ccb5a186dadf104019b0abdf2d8c1bd00e43eb"
     },
     {
       "kind": "disambiguations",

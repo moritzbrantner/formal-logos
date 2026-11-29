@@ -405,13 +405,16 @@ last". If `x` has its being only as received through `y`'s own dependence on
   can instead use three premises: `STMT-ACTUAL-GROUNDING-IS-DEPENDENCE`, the
   distinct premise, and irreflexivity of the grounding relation itself
   (`actualGroundingAsymmetricViaDistinct`). This moves the self case from `D`
-  to `grounds`. The theorem is Comparator-checked through result `d86e618b`'s
-  configuration but **not registered as an argument**. Every new argument
-  concluding `STMT-ACTUAL-GROUNDING-ASYMMETRIC` fails the sense-mixing check:
-  that conclusion record itself links both `WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1`
-  (`c86cc1d1`, `GroundAncestor`) and `_2` (`c57e2682`, `ActualRoot`), although
-  neither occurs in its Lean type, and its existing arguments are allowlisted.
-  Registering the sibling first needs that record's sense links corrected.
+  to `grounds`. The sense-mixing obstacle that kept it unregistered (the
+  WELL_FOUNDEDNESS links `c86cc1d1`/`c57e2682` on `STMT-ACTUAL-GROUNDING-ASYMMETRIC`
+  and `STMT-ACTUAL-GROUNDING-IS-DEPENDENCE`, absent from both Lean types) was
+  removed under #1524, and the theorem is now registered as its own argument
+  (result `31875bf5`, 2026-11-28). With `D` existentially closed its bundle is
+  equivalent to the conclusion (`viaDistinctRepresentationIff`; witness: the
+  converse of actual concrete grounding). `D` is the substantive middle term
+  DEF-DEPENDS-FOR-BEING, which that witness does not realise, so the result is
+  not marked `restates_conclusion` (#2190); its warrant runs through the two
+  OPEN dependence premises.
 - **#1590's first bridge.** `STMT-ACTUAL-DEPENDENCE-IS-GROUNDING` has no
   distinctness condition. On reading (a) it makes every actual concretum ground
   itself (`reflexiveDependenceForcesSelfGrounding`, result `d86e618b`). With

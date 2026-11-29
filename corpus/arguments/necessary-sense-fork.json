@@ -79,7 +79,6 @@
     "16cf8319-84c7-5e24-9d18-5942b99c2e67",
     "7ac7fea6-5b3a-5e97-b687-c76569c58429",
     "d980bbd2-1a96-564c-bc0d-4065d7786715",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
     "a49e4cf1-ca4f-5519-9724-892af257cedb",
     "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
     "53b02c11-a28b-57c2-8d2e-7e013893db7e",
@@ -130,5 +129,13 @@
     "d7741cdc-881b-5bda-85ce-d70223162f78": "The proof uses the second conjunct (And.right): a being whose esse differs from its essence is composite (in RootPositiveIntellectWill.derive), to exclude a distinct esse in a being known not to be composite. The weak version MatterFormIsComposite (6a9199b7) is only the matter–form conjunct.",
     "cb1cdea9-eb6c-578c-8008-84e0d4107fd3": "The premise is applied to a cause whose actual concreteness is not otherwise available: a maximum in esse (maximumEqualsRoot, actualRootMaximum), the uniting or external cause of a supposed composite or distinct-esse root, or an arbitrary given cause or prior. The proof relies on the premise's output that this cause is concrete and exists at w (ActualConcreteGround c x), either to contradict rootness or as part of the conclusion. The weak version ActualEsseCauseIsActualGround (b17a8954) assumes ActualConcrete c and yields only grounds w c x.",
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `m.ontic.ExistsAt v x` (in contingentRootOfNonnecessary); `∃ y, (fun x y x_1 => MoreIn p.esse y x_1) () y x` (in actualFork). LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
-  }
+  },
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "295c9096-50b8-4ccd-960e-f833730a0774",
+      "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+    }
+  ]
 }

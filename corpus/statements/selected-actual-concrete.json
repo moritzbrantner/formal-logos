@@ -1,15 +1,13 @@
 {
   "id": "adb5020c-f115-5a26-a736-343ec2fc9d68",
-  "label": "The specified candidate is CONCRETE_6 and exists at the selected world",
+  "label": "The specified candidate is concrete and exists at the selected world",
   "legacy_id": "STMT-SELECTED-ACTUAL-CONCRETE",
   "lean_declaration": "TruthCore.Causality.NecessaryRootFork.ActualConcrete",
   "paraphrase": "The specified candidate is concrete and exists at the selected world. It is not assumed contingent, necessary, a thinker or a substance.",
   "definition_ids": [
-    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
-    "008cb21a-256c-5a90-822c-acd4591d699a"
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
   ],
   "disambiguation_ids": [
-    "7507d645-874d-5434-add8-2f49c2801d36",
-    "623ddbf6-9683-5361-bae4-e348a00ec680"
+    "7507d645-874d-5434-add8-2f49c2801d36"
   ]
 }

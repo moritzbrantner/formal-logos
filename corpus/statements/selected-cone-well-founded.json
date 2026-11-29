@@ -1,6 +1,6 @@
 {
   "id": "1b1e3f09-f2e9-5949-9c3b-8f7fce26a403",
-  "label": "The selected grounds relation restricted to the subtype of all actual CONCRETE_6 ancestors of…",
+  "label": "The selected grounds relation restricted to the subtype of all actual concrete ancestors of…",
   "legacy_id": "STMT-SELECTED-CONE-WELL-FOUNDED",
   "lean_declaration": "TruthCore.Causality.SelectedAncestry.ConeWellFounded",
   "paraphrase": "The selected grounds relation restricted to the subtype of all actual concrete ancestors of selected is well-founded. Unrelated actual grounding, non-concrete or absent candidates and other worlds are unconstrained. This is a local foundation premise, not a bound on total graph size or a finite observational report.",
@@ -12,13 +12,11 @@
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
     "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
-    "e1ff44df-ed97-5990-8424-1abd720f23ea",
-    "008cb21a-256c-5a90-822c-acd4591d699a"
+    "e1ff44df-ed97-5990-8424-1abd720f23ea"
   ],
   "disambiguation_ids": [
     "c529e8d3-43e3-53a8-a82f-3955e9815265",
     "7507d645-874d-5434-add8-2f49c2801d36",
-    "623ddbf6-9683-5361-bae4-e348a00ec680",
     "09a5b009-3548-5a02-80b6-9eafc755a10e"
   ]
 }

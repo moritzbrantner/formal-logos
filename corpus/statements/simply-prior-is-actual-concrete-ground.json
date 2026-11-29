@@ -1,18 +1,16 @@
 {
   "id": "86efed1a-f353-5b5d-9431-df7fc643ace1",
-  "label": "At the reading world w, whatever is SIMPLY_PRIOR_1 to something other than itself is CONCRETE_6…",
+  "label": "At the reading world w, whatever is SIMPLY_PRIOR_1 to something other than itself is concrete…",
   "legacy_id": "STMT-SIMPLY-PRIOR-IS-ACTUAL-CONCRETE-GROUND",
   "paraphrase": "Open bridge, not attributed to any source: at the reading world w, whatever is simply prior to something other than itself is concrete, exists at w and stands in the profile's selected relation at w to it. A non-concrete or absent simply prior thing would falsify it.",
   "lean_declaration": "TruthCore.Causality.NecessaryConcreteRouteBridge.SimplyPriorIsActualConcreteGround",
   "definition_ids": [
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
-    "008cb21a-256c-5a90-822c-acd4591d699a",
     "a1b2e330-388f-4120-bc5c-969642317792"
   ],
   "disambiguation_ids": [
-    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
-    "623ddbf6-9683-5361-bae4-e348a00ec680"
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b"
   ],
   "note": "Sense-link audit (2026-11-11, attempt a062ed2b-028c-40b3-928b-12925a28a261): SimplyPriorIsActualConcreteGround concludes ActualConcreteGround m w y x; it uses neither the thinker ground-ancestry (GroundAncestor, WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1, DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY) nor roothood (ActualRoot, sense 2, DEF-BRUTE-ROOT-RELATIVE-GROUNDING). Both links were replaced by the undisambiguated edge definition a1b2e330-388f-4120-bc5c-969642317792 (ActualConcreteGround), which is what the type uses. DEF-ROUTE-BRIDGE-MODAL-READING (modalPossible) was also unlinked: it is only declared in the same module and does not occur in the type. The proposition and its Lean declaration are unchanged."
 }

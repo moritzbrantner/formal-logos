@@ -57,13 +57,13 @@ definitions = ["DEF-THOUGHT-OCCURRENCE", "DEF-THOUGHT-BEARER", "DEF-SELECTED-ANC
 id = "STMT-ACTUAL-GROUNDING-FINITE-RANK"
 lean = "ActualGroundingFiniteRank"
 paraphrase = "OPEN analyst framework premise: actual concrete grounding at w descends along a natural-number rank: ∃ rank : B → ℕ, whenever an actual concretum y grounds an actual concretum x, rank y < rank x. Every actual concretum sits at a finite grounding level. Strictly stronger than STMT-ACTUAL-GROUNDING-WF: a transfinite grounding hierarchy is well-founded with no Nat rank."
-definitions = ["DEF-ACTUAL-GROUNDING-FINITE-RANK", "DEF-ACTUAL-GROUNDING-WF", "DEF-CONCRETE-ESSE-IN-RE"]
+definitions = ["DEF-ACTUAL-GROUNDING-FINITE-RANK", "DEF-ACTUAL-GROUNDING-WF"]
 
 [[statement]]
 id = "STMT-SELECTED-NO-CONTINGENT-ROOT-ANCESTOR"
 lean = "NoContingentRootAncestor"
 paraphrase = "OPEN premise: the selected being's complete actual grounding cone has no contingent root ancestor, i.e. no actual concrete ground-ancestor that is contingent at w and has no actual concrete ground: ¬ ContingentRootAncestor m w selected. With excluded middle it is the cone-local denial of a brute contingent foundation."
-definitions = ["DEF-SELECTED-ANCESTRY-CONE", "DEF-SELECTED-CONE-CONTINGENT-GROUNDED", "DEF-KANT-MODAL-CONTINGENCY", "DEF-CONCRETE-ESSE-IN-RE"]
+definitions = ["DEF-SELECTED-ANCESTRY-CONE", "DEF-SELECTED-CONE-CONTINGENT-GROUNDED", "DEF-KANT-MODAL-CONTINGENCY"]
 
 # ---- Act and potency ----
 

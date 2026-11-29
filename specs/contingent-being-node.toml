@@ -10,11 +10,11 @@ disambiguations = ["DISAMB-KANT-CONTINGENCY"]
 
 [[statement]]
 id = "STMT-SOME-ACTUAL-CONTINGENT"
-label = "Some actual CONCRETE_AND_ABSTRACT_6 being is CONTINGENT_1"
+label = "Some actual concrete being is CONTINGENT_1"
 lean = "SomeActualContingentAt"
 paraphrase = "OPEN premise, analyst formulation, attribution deferred: on the route's profile, some concrete individual exists at the selected world w and is absent at some world accessible from w (CONTINGENT_1, ContingentAt: accessible non-existence, not empirical change, CONTINGENT_2). It does not say which being is contingent, that the Cogito bearer is, that it is caused, or that every being other than the root is contingent. It implies STMT-COGITO-INHABITED-CONCRETE-WORLD and excludes concrete necessitarianism (STMT-ALL-ACTUAL-CONCRETE-NECESSARY) on the same frame; the converse of that exclusion needs excluded middle."
-definitions = ["DEF-KANT-ONTOLOGICAL-MODEL", "DEF-KANT-MODAL-CONTINGENCY", "DEF-INHABITED-CONCRETE-WORLD", "DEF-CONCRETE-ESSE-IN-RE"]
-disambiguations = ["DISAMB-KANT-CONTINGENCY", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
+definitions = ["DEF-KANT-ONTOLOGICAL-MODEL", "DEF-KANT-MODAL-CONTINGENCY", "DEF-INHABITED-CONCRETE-WORLD"]
+disambiguations = ["DISAMB-KANT-CONTINGENCY"]
 
 [[statement]]
 id = "STMT-ALL-ACTUAL-CONCRETE-NECESSARY"

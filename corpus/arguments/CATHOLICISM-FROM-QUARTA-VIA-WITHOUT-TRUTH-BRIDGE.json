@@ -44,7 +44,6 @@
   "meaning": "Alternative Fourth-Way root composition with exactly the premises of CATHOLICISM-FROM-QUARTA-VIA-WITH-CLASSICAL-ATTRIBUTES except STMT-MOST-TRUE-IS-MOST-BEING. The maximum comes from QuartaViaMaximumInBeing.maximeEnsCausesBeingOfAll, which adds no premise to the route but applies the grades-to-maximum principle at truth and, when something having esse has a comparator, at esse, and actuality only insofar as being at truth. In the flat case the maximum is vacuous; genus and cause-more-such then leave one being having esse. The route still uses unrestricted cause-more-such, whose use at analogical being DISAMB-BEING-UNIVOCITY says needs independent justification, so it is not profile-clean. The truth bridge is omitted, not refuted or proved. The historical end remains a structural transcription conditional on revelation, history and authority bridges. All listed premises remain open, and the selected First-Way root route is unchanged. Shared INF-CATHOLICISM-QUARTA-VIA-CLASSICAL-WITNESS takes its maximum from STMT-MAXIME-ENS-CAUSES-BEING-OF-ALL; here that conclusion comes from INF-QUARTA-VIA-MAXIME-ENS-WITHOUT-TRUTH-BRIDGE, not the existing Fourth-Way inference its meaning names.",
   "definition_ids": [
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "5766de66-8a37-5b04-aa65-9eec53319f50",
     "b412016a-43c1-5c4a-abb0-4e53d343d508",
@@ -61,7 +60,6 @@
     "88f9f6e8-997b-5f7d-afa1-c501954c3807",
     "16cf8319-84c7-5e24-9d18-5942b99c2e67",
     "53b02c11-a28b-57c2-8d2e-7e013893db7e",
-    "23e73af5-a0df-5838-9689-5899c37fdcda",
     "c8f9c2fb-8c17-5fc8-b558-4a6fad659296",
     "5f851204-5991-5e16-87f1-e8b3ed729708",
     "58e0de99-6199-5851-8e03-381bca0d44f0",
@@ -92,6 +90,14 @@
     "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
     "1795a62e-f78b-5f5b-94e7-9e7490824811",
     "3b0d67c5-59e4-5556-a728-26bd567f0fb1"
+  ],
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "295c9096-50b8-4ccd-960e-f833730a0774",
+      "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+    }
   ],
   "strong_version_needed": {
     "6c27657f-a2bf-5c1d-963c-c154b66bfa85": "QuartaViaMaximumInBeing.maximeEnsCausesBeingOfAll applies the grades premise at the respect verum (hApproach verum hVerum) to obtain a maximum in truth t. ActualityOnlyInsofarAsBeing then makes t a bearer of esse, which actualCore needs in the unbounded branch, where the premise is applied at esse. The weak version GradesToMaximumAtBeing (e4e6b0cd) is only the esse instance, and its antecedent (grades in esse) is supplied by no premise: GradesFoundInThingsReading gives grades in bonum, verum and nobile only. So it yields neither t nor a maximum in esse.",

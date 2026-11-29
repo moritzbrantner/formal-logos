@@ -1,0 +1,23 @@
+{
+  "id": "e743fe60-85e3-4341-a857-b827400d6c5e",
+  "label": "The maxime ens sense of MAXIMAL is maximality in a perfection at esse: one predicate, not two senses",
+  "statement_ids": [
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497",
+    "6c27657f-a2bf-5c1d-963c-c154b66bfa85",
+    "101bdd62-7cd0-5923-8f03-d9d443f4ba51"
+  ],
+  "date": "2026-11-29",
+  "kind": "reading",
+  "outcome": "succeeded",
+  "summary": "All 44 MAXIMAL mixings among the 46 blocked re-route originals, and about 110 allowlisted arguments in all, combine MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_1 (DEF-MAXIME-ENS, IsMaximumIn) with MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6 (DEF-MAXIMUM-IN-A-PERFECTION, IsMaximalIn). Both senses are carried by premise statements, so no link fix applies (case a). They are not two meanings: DEF-MAXIME-ENS is DEF-MAXIMUM-IN-A-PERFECTION at the respect esse, IsMaximalIn is defined as IsMaximumIn (bind-check reports them as aliases and both sit in senses_without_lean_declaration), and both definition notes say no distinct sense is introduced. The passage from MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6 to MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_1 is instantiation of the respect plus a definitional alias, so any bridge would be provable without its premise and bridges nothing (case b is unavailable). The existing MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6 to MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_1 bridges cite d9fad785, 6c27657f or 101bdd62. Those through d9fad785 and 6c27657f were vacuous: neither premise relates the two senses. The one through 101bdd62 (argument 39c30529, maximally true to maximally a being) was an honest passage under the old split. Applied under #2222 (retirement governance of 2026-11-28): MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_1 is retired as duplicate_of _6; the records that linked only DEF-MAXIME-ENS also link DEF-MAXIMUM-IN-A-PERFECTION, except four statements whose bound types reach neither predicate; MAXIMAL bridges and term_senses that named _1 name _6; the seven bridges between _6 and _1 are dropped (six vacuous; the 101bdd62 bridge is unnecessary after the merge, its change of respect being content the premise still carries); sense _6 now names the body constant IsMaximumIn, which both spellings reach, so bind-check's sense reach holds for the five results whose arguments declare the term. No Lean file, premise list or frozen Challenge changes. Two arguments (528ccadd, 930f418d) mixed _1 with the strict sense _2; their mixing is the same under _6, so their allowlist entries are relabelled from _1 to _6, which the ratchet counts as two added entries. 528ccadd passes from a maximal premise (da09703b) to a strict causal top, so this is a real maximal-to-strict passage that should stay visible.",
+  "evidence": [],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ]
+}
