@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Case.Catholicism.SummaGodApplication.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.SummaGodApplication.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Case.Catholicism.SummaGodApplication.Case.Catholicism.AdoptedPotency.FromPrimaViaWithClassicalAttributesIdentity.catholicismFromPrimaViaWithClassicalAttributes"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}
