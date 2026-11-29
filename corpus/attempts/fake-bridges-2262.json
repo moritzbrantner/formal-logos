@@ -1,0 +1,34 @@
+{
+  "id": "f3ace2fe-e3d0-4b14-9757-279cc888d94c",
+  "label": "Fake and vacuous sense bridges: 69 lint-flagged entries classified and repaired (#2262)",
+  "date": "2026-11-29",
+  "statement_ids": [
+    "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21",
+    "d149d238-2eeb-5c8b-a136-f95d7aa5c721",
+    "1f61f12c-2b5c-5871-bf56-03c65844ae30",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "c6d6379b-6a9b-55b5-a701-3df289dfcca4",
+    "2541318c-0e5a-5e1a-a732-a9ec1768690e",
+    "e27489c3-7419-5123-8476-386633e62532",
+    "e12657b4-8221-4b41-95fc-42b5a8a4029f",
+    "aca3baa1-9be6-4720-a53d-22050e638561",
+    "d4b138f2-d5c9-4b35-bc5a-dbf3aa7617e8",
+    "c71c068c-bbae-5ed5-a99d-70b155c8d239",
+    "d0718714-87b2-4f2e-9c8d-87081a7a2d41"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Repair of the sense_bridges entries the bridge-names-senses lint flagged as naming neither or one sense (#2262): 69 entries in 25 arguments citing 82cfaf26 ActualGroundingWF, d149d238, 1f61f12c, ee4ab504 ExcludedMiddle, c6d6379b, 2541318c GodSensesExhaustive and e27489c3 OwnerCommitmentAt. Method: drop every flagged entry in a scratch run and diff the unbridged mixing of `truth senses report` against base (12 pairs still mixed); for those, read each result's binder and result reaches in the bind cache and cross-check lint 2 (definition-not-in-type). Decisions: 54 entries stale (no record-level mixing of that term); 8 over-links removed (type does not reach the linked sense): WR_3 PresentEsseSupport from bd983df2, 47a34ac9, d149d238; WR_4 UnderivedRootAt from 1f61f12c; ActualRoot from c71c068c; argument-level NONNECESSARY_1 from 29398f60, c285b2d8, f62e68f6, ActualRoot from 9d8798ea, WR_4 from 15df6a6c and 3e93001a, WR_3 from a5e08c0c and fe4b5ec7. Real relating premise: a9992ee7 WR 1->3 moved from conclusion d149d238 to premise d0718714 (reaches Ontic and PresentEsseSupport); 09164174's c6d6379b entry was redundant with the coverage premise 887dea7d. Residue pending #2242: 9d8798ea NECESSARY 11->2 now cites c71c068c, which reaches only the Frame carrier NECESSARY_11; NecessarySupportActuallyCovered (df42581f) reaches Frame only through NecessaryAt, a definitional inclusion that bridges nothing, so it was not chosen. Derived bridge registered: e12657b4 (a nonnecessary root gives a contingent root) from excluded middle alone, result e1005ea2; universalImpliesExcludedMiddle shows the relation over all profiles implies excluded middle. It cannot be declared in the frozen closed-collection arguments (a bridge must be a premise or the conclusion; invariant 9), whose types state only the contingent sense. Kept as class (ii): 8a29551f GOD 1->2, 1->3 via GodSensesExhaustive (GOD_2 a free untagged parameter, GOD_3 a Prop declaration; #2239). Stopped: c10beed2 POTENCY 1->2 via c6d6379b stays: real record-level mixing (adopted vs generic InPotency on one free parameter), no relating premise, no allowlist entry (#2239). Independent review (REPAIR, three P2s) found: (1) 31b14428 WELL_FOUNDEDNESS_OF_THE_SELECTED_RELATION is a hidden real passage, not stale: ActualGroundingWF (_1) to ClosedGroundingCollectionsRooted, whose type reaches ActualRoot (_2), but conclusion aca3baa1 does not link c57e2682. The conclusion's type names only _2, so it is no relating bridge; linking it would make 31b14428 an unbridged mixing with no allowlist entry. Left unlinked and filed as #2266 with the follow-up on that disambiguation's sense _2 (ActualRoot registered as a sense of well-foundedness). (2) c6539b44 lost ActualRoot by propagation though its UnlocatedRootOrRegress binder reaches it: fixed by linking c57e2682 on premise d4b138f2 (pre-existing under-link), which restores it on c6539b44 and three sibling arguments, with no mixing change. (3) the 9d8798ea entry relabelled as residue (above). The same WR_3 over-link on df42581f is filed as #2265. Lint delta (75bde00e6 binary, fresh cache): 355 -> 290 bridge findings, 66 target findings gone, 1 class-(ii) finding added (9d8798ea via c71c068c); frontier-diff no change.",
+  "evidence": [
+    "e1005ea2-eb05-4600-8baa-ef64d63f5f2b"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ]
+}
