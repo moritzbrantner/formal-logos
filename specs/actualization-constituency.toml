@@ -1,0 +1,335 @@
+# Analyst formulations; attribution deferred. All foundation applications stay OPEN.
+# See docs/notes/actualization-constituency-grounds.md.
+
+[batch]
+vocab = "TruthCore.Causality.ActualizationConstituency"
+results = "TruthCore.Results.Causality.ActualizationConstituency"
+
+[[statement]]
+id = "484f5076-6de5-48fd-ae30-0d649dccea4d"
+label = "Coverage and simplicity are equivalent on the posterior contribution background"
+lean = "CoverageAuditLaw"
+definitions = ["31556747-5d71-4223-8608-617245f7129e", "855583da-620c-4c3e-9fa6-c00db8c8f348", "5bead611-8fba-4ed8-90f9-c35d44f396f1", "0d66d995-d9df-43ab-97a8-93e1439dbb37", "d6912ecb-aed2-411a-913e-0dab9106d910", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "fe123142-31a9-49b5-840b-716bd6a0a98f"]
+paraphrase = "For any fixed bearer, whole and eligible realizer presentation, strict asymmetric/transitive fact priority, posterior specifications, guarded proper-realizer contribution to the SAME target, and a presented real whole imply that exhaustive equality-coverage is equivalent to constitutive simplicity. Forward direction reuses #2192; reverse uses only a real presented whole and simplicity. Thus proposing coverage supplies no additional warrant by itself on that background. Logical equivalence does not preclude independent evidence for coverage."
+
+[[statement]]
+id = "f4c51e77-1ee2-41c7-8992-c9d05111f059"
+label = "Detection and locality give support coverage; closure gives realizer coverage"
+lean = "SupportCoverageLaws"
+definitions = ["31556747-5d71-4223-8608-617245f7129e", "534996d6-d588-48a3-a66e-66e79bcc3804", "3d9140cf-f85a-4cb4-91de-4e527094580a", "353e6902-48bd-43df-94d2-f1f3eafed5ad", "b967801c-c2c0-4a4d-a07b-aebcbdfdc7cf", "baf5c3e0-e928-479e-8510-4e5c1618a603", "cded971a-8853-452f-90b0-71a9e97af3d5", "f4ac2ec2-5071-4119-9b80-cec778f2753f", "0d66d995-d9df-43ab-97a8-93e1439dbb37"]
+paraphrase = "Three universal conditionals: proper supports plus response locality plus proper-constituent detectability imply support coverage; support coverage plus a presented whole and realizer-support closure imply exhaustive equality-coverage; singleton realizer supports imply closure. Probes are supplied analytical configurations, not certified possible worlds. None of locality, detectability or closure is established for a necessary foundation."
+
+[[statement]]
+id = "1079c3d6-b0cf-47a5-8d67-0c5da0767d22"
+label = "Support closure and equality-coverage coincide on the coverage background"
+lean = "SupportClosureAuditLaw"
+definitions = ["31556747-5d71-4223-8608-617245f7129e", "3d9140cf-f85a-4cb4-91de-4e527094580a", "baf5c3e0-e928-479e-8510-4e5c1618a603", "cded971a-8853-452f-90b0-71a9e97af3d5", "0d66d995-d9df-43ab-97a8-93e1439dbb37"]
+paraphrase = "For fixed proper supports, a presented real whole and support coverage, closure of the eligible realizer inventory under supporting factors is equivalent to exhaustive equality-coverage. The reverse direction needs only the reality of supporting factors. Decomposing the task locates independent evidence required; it does not discharge the coverage obligation."
+
+[[statement]]
+id = "6d9978bd-459b-44d9-acd4-89e144c741fa"
+label = "Simple intrinsic realization and uniform indices force response agreement"
+lean = "UniformRoleLaw"
+definitions = ["d6912ecb-aed2-411a-913e-0dab9106d910", "ad1ffa5f-1007-42e3-ade1-1e9902312a94", "38c927ee-3764-4c3a-aeb4-bcd1f7fa8e95"]
+paraphrase = "On any constitutively simple bearer, if all eligible realizers are real constituents, an exact indexed account and uniform indices imply all eligible response profiles agree. The uniformity condition does not follow from one realizer or one intellectual act."
+
+[[statement]]
+id = "90f0e345-882f-4161-bc23-8962eafd72c0"
+label = "A role difference forces plurality, represented inadequacy or different indices"
+lean = "RoleGroundTrilemmaLaw"
+definitions = ["d6912ecb-aed2-411a-913e-0dab9106d910", "ad1ffa5f-1007-42e3-ade1-1e9902312a94", "d335417a-f8fc-4694-bb5e-120840c8f7d7", "38c927ee-3764-4c3a-aeb4-bcd1f7fa8e95"]
+paraphrase = "If all eligible realizers are real constituents and two eligible response profiles differ, then the bearer is not constitutively simple, the supplied indexed account fails, or two eligible indices differ. These are nonexclusive horns. Inadequacy is failure of the specified response account, not explanatory inadequacy simpliciter. The third horn is an exact remaining demand for a warranted formal/relational differentiation, not certification that such an alternative is independently justified. No cognition predicate grants an exemption."
+
+[[statement]]
+id = "67c1dd34-ece7-4cff-a8af-7a2ebaee71c6"
+label = "With faithful evaluation index uniformity is equivalent to no role difference"
+lean = "RoleIndexAuditLaw"
+definitions = ["d6912ecb-aed2-411a-913e-0dab9106d910", "ad1ffa5f-1007-42e3-ade1-1e9902312a94", "38c927ee-3764-4c3a-aeb4-bcd1f7fa8e95", "d335417a-f8fc-4694-bb5e-120840c8f7d7", "2dfdaa84-0b45-4fbc-a94b-76629b9a3584"]
+paraphrase = "On the SAME simple bearer with intrinsic eligible realizers and an exact indexed account, if fixed-realizer evaluation separates indices by their profiles, uniform role indices are equivalent to absence of any represented response difference. A premise forbidding distinct indices can therefore re-present the desired no-difference conclusion on this background. Independent warrant is still possible; the equivalence alone provides none."
+
+[[statement]]
+id = "08692ea2-c3e5-425d-bac1-30dc2672da44"
+label = "Effective composite factors separate support coverage from realizer identity"
+lean = "Control.OrdinaryControls"
+definitions = ["31556747-5d71-4223-8608-617245f7129e", "c9c7351a-bff1-4f3c-ae63-ad342fe9011e", "534996d6-d588-48a3-a66e-66e79bcc3804", "3d9140cf-f85a-4cb4-91de-4e527094580a", "353e6902-48bd-43df-94d2-f1f3eafed5ad", "b967801c-c2c0-4a4d-a07b-aebcbdfdc7cf", "baf5c3e0-e928-479e-8510-4e5c1618a603", "cded971a-8853-452f-90b0-71a9e97af3d5", "f4ac2ec2-5071-4119-9b80-cec778f2753f", "0d66d995-d9df-43ab-97a8-93e1439dbb37", "d6912ecb-aed2-411a-913e-0dab9106d910", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7"]
+paraphrase = "Ordinary pair-factor controls: the whole has the full Boolean pair as state, realizes both AND and OR, and has two effective proper real factors. Proper supports, locality, detectability and support coverage hold, but equality-coverage, support closure and simplicity fail. All represented constituents are actual in the reused factive arena; this is simultaneous actuality, not pure act or no reception. A decomposed inventory including whole and both factors is closed and equality-complete while remaining composite and violating singleton supports. Holding the complete whole state fixed blocks every proper-variation probe. These are mathematical calibration cases, not metaphysical foundation models."
+
+[[statement]]
+id = "4ba788a4-ed14-4839-a2a2-5fa925beb979"
+label = "Populated controls isolate locality, detectability and proper support"
+lean = "Control.OmissionControls"
+definitions = ["31556747-5d71-4223-8608-617245f7129e", "534996d6-d588-48a3-a66e-66e79bcc3804", "3d9140cf-f85a-4cb4-91de-4e527094580a", "353e6902-48bd-43df-94d2-f1f3eafed5ad", "b967801c-c2c0-4a4d-a07b-aebcbdfdc7cf", "baf5c3e0-e928-479e-8510-4e5c1618a603"]
+paraphrase = "Three pair-factor omission controls keep a real presented whole and real proper factors. A left-only response leaves the right factor undetected despite correct locality. The AND/OR responses detect both factors while an alleged left-only support violates locality. Whole-state support supplies locality and detection but violates the proper-support restriction. In each case support coverage fails. These show each named step needs its displayed extra premise in this derivation, not that the whole package is logically weakest."
+
+[[statement]]
+id = "44965ba9-c4bc-4529-82a9-3464be807ddd"
+label = "One realizer admits distinct active profiles; redundant indices defeat the converse"
+lean = "Control.RoleControls"
+definitions = ["d6912ecb-aed2-411a-913e-0dab9106d910", "ad1ffa5f-1007-42e3-ade1-1e9902312a94", "2dfdaa84-0b45-4fbc-a94b-76629b9a3584", "38c927ee-3764-4c3a-aeb4-bcd1f7fa8e95", "d335417a-f8fc-4694-bb5e-120840c8f7d7"]
+paraphrase = "A Unit realizer with Boolean indices supports identity and negation responses to a Boolean configuration. The bearer is simple, intrinsic realization and exact indexed adequacy hold, evaluation is faithful, each role responds to configuration changes, and role profiles differ. This does not justify the indices metaphysically. A second active evaluator ignores the index: exact adequacy, simplicity and equal profiles persist while faithfulness and index uniformity fail. Formal response adequacy therefore gives no automatic distinct-intrinsic-ground principle."
+
+[[statement]]
+id = "c4bcacff-05b6-4845-b08f-7670ccaf6927"
+label = "Every actual root has a presented real whole"
+lean = "RootsHaveWholePresentations"
+definitions = ["d9b8c61c-9738-4d66-80e5-6eadaee69a54", "31556747-5d71-4223-8608-617245f7129e", "d6912ecb-aed2-411a-913e-0dab9106d910", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+paraphrase = "OPEN: each actual root of the supplied Profile at w has a real designated whole and some eligible specification whose realizer is that whole. It anchors a nonempty local constituent inventory if a root exists; it does not establish an actual root or unique constituency."
+
+[[statement]]
+id = "c8195feb-f29b-4a9c-8b08-322c74c808b9"
+label = "Root specification actualities are posterior to one fixed target"
+lean = "RootSpecificationsPosterior"
+definitions = ["d9b8c61c-9738-4d66-80e5-6eadaee69a54", "855583da-620c-4c3e-9fa6-c00db8c8f348", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "fe123142-31a9-49b5-840b-716bd6a0a98f", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+paraphrase = "OPEN: at each actual root, every eligible specification fact is downstream of the designated target actuality in a nonempty finite chain of the SAME fact-priority relation. A posterior description or intentional presence of a factor cannot silently replace the actuality of that factor when the contribution premise concerns the latter. Target identity and interpretation remain fixed across both premises."
+
+[[statement]]
+id = "72c9c8e5-dc23-473f-a4ff-6d685e0f977a"
+label = "Proper root realizers contribute to that same target actuality"
+lean = "RootRealizersContribute"
+definitions = ["d9b8c61c-9738-4d66-80e5-6eadaee69a54", "5bead611-8fba-4ed8-90f9-c35d44f396f1", "d6912ecb-aed2-411a-913e-0dab9106d910", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "fe123142-31a9-49b5-840b-716bd6a0a98f", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+paraphrase = "OPEN: at every actual root, an eligible realizer which is a real constituent and differs from the whole has its specification fact prior to the SAME target used by posteriority. This necessary constituency-to-priority application is not established by ordinary sufficient actualizing examples. The whole is exempt from strict self-priority."
+
+[[statement]]
+id = "ad4345dd-6c59-4756-949d-2e7d687ccf3e"
+label = "Root responses have proper real supports and are local to them"
+lean = "RootsHaveLocalSupports"
+definitions = ["d9b8c61c-9738-4d66-80e5-6eadaee69a54", "3d9140cf-f85a-4cb4-91de-4e527094580a", "353e6902-48bd-43df-94d2-f1f3eafed5ad", "d6912ecb-aed2-411a-913e-0dab9106d910", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+paraphrase = "OPEN: at each actual root, every supplied support of an eligible realizer contains only proper real constituents and agreement on its support states suffices for response agreement. Mathematical support locality is not a constitutive-priority relation, minimal support, or proof of modal possibility."
+
+[[statement]]
+id = "f6ba913f-1ec1-4508-9af8-8a1b5ae7f936"
+label = "Every proper root constituent affects an admitted response probe"
+lean = "RootConstituentsDetectable"
+definitions = ["d9b8c61c-9738-4d66-80e5-6eadaee69a54", "534996d6-d588-48a3-a66e-66e79bcc3804", "b967801c-c2c0-4a4d-a07b-aebcbdfdc7cf", "d6912ecb-aed2-411a-913e-0dab9106d910", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+paraphrase = "OPEN: each proper real constituent of every actual root can vary alone among the supplied non-whole state entries and change some eligible response. This completeness premise is not established for necessary, inseparable, redundant or dormant factors. Failure of these probes to detect something does not show it is unreal."
+
+[[statement]]
+id = "e360ec13-06fe-4e45-9ae7-d492c11d42c4"
+label = "Every contributing root factor has an eligible realizer specification"
+lean = "RootRealizersSupportClosed"
+definitions = ["d9b8c61c-9738-4d66-80e5-6eadaee69a54", "cded971a-8853-452f-90b0-71a9e97af3d5", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+paraphrase = "OPEN: each supporting factor of each eligible realizer at every actual root has an eligible specification realizing that factor. The SAME eligible set and specification map must also satisfy root posteriority and contribution. Adding a label or a posterior description of a factor does not establish its required actuality fact."
+
+[[argument]]
+id = "d026a892-ab6f-48f1-8814-06343cd6e7f5"
+label = "Coverage audit through the existing posterior constitution law"
+theorem = "coverageAudit"
+premises = []
+conclusion = "484f5076-6de5-48fd-ae30-0d649dccea4d"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Reuse posteriorConstitutionLaws and anchor the reverse implication at the real whole"
+meaning = "For any fixed bearer, whole and eligible realizer presentation, strict asymmetric/transitive fact priority, posterior specifications, guarded proper-realizer contribution to the SAME target, and a presented real whole imply that exhaustive equality-coverage is equivalent to constitutive simplicity. Forward direction reuses #2192; reverse uses only a real presented whole and simplicity. Thus proposing coverage supplies no additional warrant by itself on that background. Logical equivalence does not preclude independent evidence for coverage."
+
+[[argument]]
+id = "9795e527-8d24-472d-8599-83a225b4d84a"
+label = "Derive factor coverage, then realizer coverage under support closure"
+theorem = "supportCoverage"
+disambiguations = ["25927e54-9d77-4bb5-8bc7-fca7eefbebda"]
+sense_bridges = [{term = "CONSTITUENT_COVERAGE", from = "CONSTITUENT_COVERAGE_2", to = "CONSTITUENT_COVERAGE_1", statement_id = "f4c51e77-1ee2-41c7-8992-c9d05111f059", role = "conclusion"}]
+premises = []
+conclusion = "f4c51e77-1ee2-41c7-8992-c9d05111f059"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "A detected isolated variation contradicts locality if its proper factor is absent; compose support coverage with closure; singleton support supplies its own witness"
+meaning = "Three universal conditionals: proper supports plus response locality plus proper-constituent detectability imply support coverage; support coverage plus a presented whole and realizer-support closure imply exhaustive equality-coverage; singleton realizer supports imply closure. Probes are supplied analytical configurations, not certified possible worlds. None of locality, detectability or closure is established for a necessary foundation."
+
+[[argument]]
+id = "87ff0796-02d5-4160-9392-cc0844952cc3"
+label = "Audit closure against equality coverage with the supports held fixed"
+theorem = "supportClosureAudit"
+disambiguations = ["25927e54-9d77-4bb5-8bc7-fca7eefbebda"]
+sense_bridges = [{term = "CONSTITUENT_COVERAGE", from = "CONSTITUENT_COVERAGE_2", to = "CONSTITUENT_COVERAGE_1", statement_id = "1079c3d6-b0cf-47a5-8d67-0c5da0767d22", role = "conclusion"}]
+premises = []
+conclusion = "1079c3d6-b0cf-47a5-8d67-0c5da0767d22"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Use supportCoverage for one direction and the reality of each support member for the other"
+meaning = "For fixed proper supports, a presented real whole and support coverage, closure of the eligible realizer inventory under supporting factors is equivalent to exhaustive equality-coverage. The reverse direction needs only the reality of supporting factors. Decomposing the task locates independent evidence required; it does not discharge the coverage obligation."
+
+[[argument]]
+id = "4f101bdd-3308-41a5-90e2-75daa0837cd5"
+label = "Transport simple intrinsic realizer identity through uniform evaluation"
+theorem = "uniformRoles"
+premises = []
+conclusion = "6d9978bd-459b-44d9-acd4-89e144c741fa"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Constitutive simplicity identifies eligible realizers; uniform indices identify their evaluations"
+meaning = "On any constitutively simple bearer, if all eligible realizers are real constituents, an exact indexed account and uniform indices imply all eligible response profiles agree. The uniformity condition does not follow from one realizer or one intellectual act."
+
+[[argument]]
+id = "8f55cde9-c060-4b2c-b71f-cc196c6c60a3"
+label = "Separate the three exact responses to a represented role difference"
+theorem = "roleGroundTrilemma"
+premises = []
+conclusion = "90f0e345-882f-4161-bc23-8962eafd72c0"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Contrapose uniformRoles while preserving the represented adequacy and index alternatives"
+meaning = "If all eligible realizers are real constituents and two eligible response profiles differ, then the bearer is not constitutively simple, the supplied indexed account fails, or two eligible indices differ. These are nonexclusive horns. Inadequacy is failure of the specified response account, not explanatory inadequacy simpliciter. The third horn is an exact remaining demand for a warranted formal/relational differentiation, not certification that such an alternative is independently justified. No cognition predicate grants an exemption."
+
+[[argument]]
+id = "d6cc7c87-5037-4368-9210-bc228f761952"
+label = "Audit the reverse role-index inference under faithful evaluation"
+theorem = "roleIndexAudit"
+premises = []
+conclusion = "67c1dd34-ece7-4cff-a8af-7a2ebaee71c6"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Use uniformRoles forward; profile equality plus simple intrinsic realization and IndexFaithful identifies indices"
+meaning = "On the SAME simple bearer with intrinsic eligible realizers and an exact indexed account, if fixed-realizer evaluation separates indices by their profiles, uniform role indices are equivalent to absence of any represented response difference. A premise forbidding distinct indices can therefore re-present the desired no-difference conclusion on this background. Independent warrant is still possible; the equivalence alone provides none."
+
+[[argument]]
+id = "4544e28f-74a1-4eb5-865b-63917115edcc"
+label = "Check effective whole factors and strict support-closure separation"
+theorem = "ordinaryControls"
+disambiguations = ["25927e54-9d77-4bb5-8bc7-fca7eefbebda", "5e3f4831-207d-4fff-ae48-c414e06a01c3"]
+sense_mixing_control = true
+premises = []
+conclusion = "08692ea2-c3e5-425d-bac1-30dc2672da44"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Evaluate the complete pair-state calibration cases and the whole-fixed exclusion"
+meaning = "Ordinary pair-factor controls: the whole has the full Boolean pair as state, realizes both AND and OR, and has two effective proper real factors. Proper supports, locality, detectability and support coverage hold, but equality-coverage, support closure and simplicity fail. All represented constituents are actual in the reused factive arena; this is simultaneous actuality, not pure act or no reception. A decomposed inventory including whole and both factors is closed and equality-complete while remaining composite and violating singleton supports. Holding the complete whole state fixed blocks every proper-variation probe. These are mathematical calibration cases, not metaphysical foundation models."
+
+[[argument]]
+id = "c4a70008-984f-4aa8-aabf-e77616a2ff67"
+label = "Check separate failures when detection, locality or proper support is omitted"
+theorem = "omissionControls"
+premises = []
+conclusion = "4ba788a4-ed14-4839-a2a2-5fa925beb979"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Evaluate the populated pair-factor omission cases without using an empty constituent inventory"
+meaning = "Three pair-factor omission controls keep a real presented whole and real proper factors. A left-only response leaves the right factor undetected despite correct locality. The AND/OR responses detect both factors while an alleged left-only support violates locality. Whole-state support supplies locality and detection but violates the proper-support restriction. In each case support coverage fails. These show each named step needs its displayed extra premise in this derivation, not that the whole package is logically weakest."
+
+[[argument]]
+id = "188d4c14-0537-4315-9ab8-7dd11ed5868f"
+label = "Check active single-realizer roles and omission of index faithfulness"
+theorem = "roleControls"
+premises = []
+conclusion = "44965ba9-c4bc-4529-82a9-3464be807ddd"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Evaluate the Unit-realizer Boolean-state indexed and index-insensitive accounts"
+meaning = "A Unit realizer with Boolean indices supports identity and negation responses to a Boolean configuration. The bearer is simple, intrinsic realization and exact indexed adequacy hold, evaluation is faithful, each role responds to configuration changes, and role profiles differ. This does not justify the indices metaphysically. A second active evaluator ignores the index: exact adequacy, simplicity and equal profiles persist while faithfulness and index uniformity fail. Formal response adequacy therefore gives no automatic distinct-intrinsic-ground principle."
+
+[[argument]]
+id = "338c1eb3-348e-4ed3-a478-8e321968d6ee"
+label = "Root simplicity from explicit posterior actuality and complete support presentation"
+theorem = "rootsSimpleFromActualization"
+restates_conclusion = {lemma = "TruthCore.Results.Causality.ActualizationConstituency.presentationIffRootsSimple", note = "With the presentation D and its carrier types existentially closed, and asymmetry fb66f07f and transitivity 5cd0b154 held fixed, the six presentation premises c4bcacff, c8195feb, 72c9c8e5, ad4345dd, f6ba913f and e360ec13 hold exactly when f4180d0c holds, under three side conditions. The witness is an intended model of D's recorded meaning (definition d9b8c61c): the target is the root's own existence fact, the one eligible specification is a fact posterior to it and realized by the root's sole constituent, the contributing-factor supports are empty, and the responses are constant, as SimpleSupportConstancyLaw shows every simple-root model of the bundle must be. Detectability and closure hold vacuously for a simple bearer, and contribution is guarded by distinctness from the whole.", side_conditions = [{hypothesis = "inhabited", note = "The constituent carrier is inhabited. It is needed only to define the total whole map at bearers with no constituent; any actual root with a real constituent inhabits the carrier."}, {hypothesis = "constituent", note = "Each actual root has a real constituent. RootsHaveWholePresentations entails it, so it is needed only in the converse direction: a root with no real constituent is vacuously simple but has no presented real whole."}, {hypothesis = "posterior", note = "Each actual root's existence fact strictly explains some fact at the world. RootSpecificationsPosterior with a presented whole needs some fact posterior to the target; the witness takes the root's existence fact as target. Both the classical and the simple A4 foundation meet this with an idea or a derivative mode."}]}
+premises = ["fb66f07f-d114-4c9e-8588-152ffa557e0a", "5cd0b154-f9ce-4dfc-ac73-0477b33484fe", "c4bcacff-05b6-4845-b08f-7670ccaf6927", "c8195feb-f29b-4a9c-8b08-322c74c808b9", "72c9c8e5-dc23-473f-a4ff-6d685e0f977a", "ad4345dd-6c59-4756-949d-2e7d687ccf3e", "f6ba913f-1ec1-4508-9af8-8a1b5ae7f936", "e360ec13-06fe-4e45-9ae7-d492c11d42c4"]
+conclusion = "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "At each existing actual root, derive support coverage, lift through closure, then apply the earlier posterior constitution theorem"
+meaning = "Re-presentation of root simplicity f4180d0c, not independent support for it (#2190). All eight inputs are explicit: strict asymmetry and transitivity, a presented real whole, posterior specification actualities, guarded contribution to the same target, proper support plus locality, detectability of every proper constituent, and realizer-inventory support closure. At each actual root the theorem derives support coverage, lifts it through closure and applies the earlier posterior constitution law. The presentation D is a free parameter that no record fixes: with D existentially closed and asymmetry and transitivity held fixed, the six presentation premises hold exactly when every actual root is constitutively simple (Lean presentationIffRootsSimple), given an inhabited constituent carrier, a real constituent at each actual root, and a fact strictly explained by each actual root's existence fact. The witness realizes D's recorded meaning: the root's own existence fact as target, one posterior specification realized by the sole constituent, empty contributing-factor supports and constant responses. The argument adds warrant for f4180d0c only if an independently fixed presentation is supplied. Its restates_conclusion marker makes the frontier close f4180d0c through it only by rule (d), when every premise is closed. No actual root exists by this theorem alone, and no modal, ontic alignment, cognitive, source-actuality or metaphysical application is established."
+
+[[relation]]
+id = "bb4e985d-85d7-4434-9e78-0e6ddbb6d86a"
+label = "Coverage and simplicity are equivalent on the posterior contribution background test"
+subject_kind = "result"
+subject_id = "d026a892-ab6f-48f1-8814-06343cd6e7f5"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0"
+note = "Calibrates the coverage premise of any route to f4180d0c built on #2192's posterior-contribution background: there, with a presented real whole, exhaustive equality-coverage is equivalent to constitutive simplicity, so a route that takes coverage as a premise relocates the simplicity burden onto it rather than discharging it. Forward direction reuses #2192; reverse uses only a real presented whole and simplicity. Logical equivalence does not preclude independent evidence for coverage."
+
+[[relation]]
+id = "35720bd8-12a4-4ff1-8766-65ddc1873dda"
+label = "Detection and locality give support coverage; closure gives realizer coverage test"
+subject_kind = "result"
+subject_id = "9795e527-8d24-472d-8599-83a225b4d84a"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0"
+note = "Supplies the two steps by which the root application 8352638b replaces the coverage premise of f4180d0c: proper supports, response locality and proper-constituent detectability give support coverage, and support coverage with a presented whole and realizer-support closure gives equality-coverage. It so tests whether locality, detectability and closure suffice for coverage (they do, as a sufficient bundle); the third clause shows singleton supports are a stronger route to closure. Probes are supplied analytical configurations, not certified possible worlds, and none of these conditions is established for a necessary foundation."
+
+[[relation]]
+id = "02471893-df30-4c75-b0e9-38444aa484f0"
+label = "Support closure and equality-coverage coincide on the coverage background test"
+subject_kind = "result"
+subject_id = "87ff0796-02d5-4160-9392-cc0844952cc3"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0"
+note = "Tests whether the closure premise of the root application of f4180d0c adds warrant beyond coverage: with proper supports, a presented real whole and support coverage held fixed, closure of the eligible realizer inventory under supporting factors is equivalent to exhaustive equality-coverage, so on that background closure re-presents coverage. The reverse direction needs only the reality of supporting factors. The decomposition locates the independent evidence required; it does not discharge the coverage obligation."
+
+[[relation]]
+id = "c19221c1-2841-4558-ad55-4e5ea33c219c"
+label = "Simple intrinsic realization and uniform indices force response agreement test"
+subject_kind = "result"
+subject_id = "4f101bdd-3308-41a5-90e2-75daa0837cd5"
+predicate = "tests"
+object_kind = "statement"
+object_id = "3b40009e-1c56-4cce-86ba-1980fd2cb9a7"
+note = "Note §5–6 of actualization-constituency-grounds: a role-counting route argues that a good-general favouring has differentiated responses to its candidates, that differentiated responses need distinct intrinsic grounds, and that at a simple bearer those grounds can only be apprehended contents. This law tests that route from the converse side: on a simple bearer with intrinsic eligible realizers and an exact indexed account, uniform indices force agreeing response profiles, so differentiated responses at a simple bearer require differing indices and nothing more. Which kind of index (apprehended content, formal respect or virtual manifestation) is left open, so the law supplies no step to 3b40009e; the uniformity condition does not follow from one realizer or one intellectual act."
+
+[[relation]]
+id = "30cb0c89-b12e-4dc4-a1cc-6cdd8c220d4d"
+label = "A role difference forces plurality, represented inadequacy or different indices test"
+subject_kind = "result"
+subject_id = "8f55cde9-c060-4b2c-b71f-cc196c6c60a3"
+predicate = "tests"
+object_kind = "statement"
+object_id = "3b40009e-1c56-4cce-86ba-1980fd2cb9a7"
+note = "Note §5–6 of actualization-constituency-grounds: a role-counting route argues that a good-general favouring has differentiated responses to its candidates, that differentiated responses need distinct intrinsic grounds, and that at a simple bearer those grounds can only be apprehended contents. This trilemma tests the second step: if eligible realizers are real constituents and two response profiles differ, then the bearer is not constitutively simple, the supplied indexed account fails, or two eligible indices differ. The third horn is a formal or relational differentiation that is not apprehension by its form, so differentiated responses alone do not force apprehended contents at a simple bearer; the route needs a further premise that the differentiating indices are apprehended. The horns are nonexclusive, and the third is an exact remaining demand, not certification that a formal, virtual or intentional differentiation is independently justified. No cognition predicate grants an exemption."
+
+[[relation]]
+id = "30b8c21c-752e-4e09-b009-bcebe72a1040"
+label = "With faithful evaluation index uniformity is equivalent to no role difference test"
+subject_kind = "result"
+subject_id = "d6cc7c87-5037-4368-9210-bc228f761952"
+predicate = "tests"
+object_kind = "statement"
+object_id = "3b40009e-1c56-4cce-86ba-1980fd2cb9a7"
+note = "Note §5–6 of actualization-constituency-grounds: a role-counting route argues that a good-general favouring has differentiated responses to its candidates, that differentiated responses need distinct intrinsic grounds, and that at a simple bearer those grounds can only be apprehended contents. This audit tests whether a uniform-index premise could close that route: on the same simple bearer with intrinsic realizers and an exact indexed account, if fixed-realizer evaluation separates indices, uniform indices are equivalent to the absence of any represented response difference. Such a premise re-presents the no-difference conclusion and gives no reason why differentiated favouring requires apprehension. Independent warrant for uniformity remains possible; the equivalence alone provides none."
+
+[[relation]]
+id = "e99e1383-1628-4fae-a216-f7171af92f2f"
+label = "Effective composite factors separate support coverage from realizer identity test"
+subject_kind = "result"
+subject_id = "4544e28f-74a1-4eb5-865b-63917115edcc"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0"
+note = "Calibrates the root application's premises for f4180d0c on a composite: a whole with the full Boolean pair as state, realizing both AND and OR, with two effective proper real factors, meets proper supports, locality, detectability and support coverage but fails equality-coverage, support closure and simplicity. So closure is the premise that excludes this composite. A decomposed inventory including whole and both factors is closed and equality-complete while remaining composite and violating singleton supports; holding the complete whole state fixed blocks every proper-variation probe. All represented constituents are actual in the reused factive arena (simultaneous actuality, not pure act or no reception). These are mathematical calibration cases, not metaphysical foundation models."
+
+[[relation]]
+id = "b0382cac-4538-4a70-b8d9-3018013ab62b"
+label = "Populated controls isolate locality, detectability and proper support test"
+subject_kind = "result"
+subject_id = "c4a70008-984f-4aa8-aabf-e77616a2ff67"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0"
+note = "Tests the need for each support premise of the root application of f4180d0c: three pair-factor models keep a real presented whole and real proper factors and drop one condition each. A left-only response leaves the right factor undetected despite correct locality; the AND/OR responses detect both factors while an alleged left-only support violates locality; whole-state support supplies locality and detection but violates the proper-support restriction. Support coverage fails in each, so each step needs its displayed premise in this derivation; this does not show the package is logically weakest."
+
+[[relation]]
+id = "de1e69b5-c586-4f4b-8e6e-aabd8f47e2da"
+label = "One realizer admits distinct active profiles; redundant indices defeat the converse test"
+subject_kind = "result"
+subject_id = "188d4c14-0537-4315-9ab8-7dd11ed5868f"
+predicate = "tests"
+object_kind = "statement"
+object_id = "3b40009e-1c56-4cce-86ba-1980fd2cb9a7"
+note = "Note §5–6 of actualization-constituency-grounds: a role-counting route argues that a good-general favouring has differentiated responses to its candidates, that differentiated responses need distinct intrinsic grounds, and that at a simple bearer those grounds can only be apprehended contents. This control is a counter-model to the second step: one Unit realizer with Boolean indices gives identity and negation responses, so the bearer is simple, realization intrinsic, the indexed account exact and faithful, each role responsive and the role profiles different. Differentiated responses therefore do not by themselves require distinct intrinsic grounds, and a role-counting argument for 3b40009e must add an independent premise tying the differentiating indices to apprehended content. A second evaluator that ignores the index keeps adequacy, simplicity and equal profiles while faithfulness and index uniformity fail. The control does not justify the indices metaphysically."
+
+[[statement]]
+id = "31e697de-416d-4b88-9314-e897bc25402c"
+label = "Simple proper-support locality forces response constancy across probes"
+lean = "SimpleSupportConstancyLaw"
+definitions = ["d6912ecb-aed2-411a-913e-0dab9106d910", "31556747-5d71-4223-8608-617245f7129e", "3d9140cf-f85a-4cb4-91de-4e527094580a", "353e6902-48bd-43df-94d2-f1f3eafed5ad"]
+paraphrase = "For any fixed bearer, constitutive simplicity, a presented real whole, proper real supports and support locality imply that each eligible response is constant across every admitted configuration. Every support member would be a proper real constituent distinct from a real whole, contradicting simplicity; the empty agreement condition then triggers locality. Distinct eligible roles can still have different constant responses. This exposes a scope cost of the root bundle: its probe carrier cannot also vary external recipients or respects at a fixed role while responses change. The active single-realizer role control tests the weaker indexed account and is NOT a model of this stronger support bundle. A sufficiently rich, accurately scoped probe carrier requires independent warrant; arbitrarily shrinking it does not establish coverage."
+
+[[argument]]
+id = "3544afca-c5e4-45a5-8ad1-08d57507f7ed"
+label = "Expose the probe-scope cost of simple proper-support locality"
+theorem = "simpleSupportConstancy"
+premises = []
+conclusion = "31e697de-416d-4b88-9314-e897bc25402c"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Simplicity and the real whole exclude all proper support members; locality then applies vacuously"
+meaning = "For any fixed bearer, constitutive simplicity, a presented real whole, proper real supports and support locality imply that each eligible response is constant across every admitted configuration. Every support member would be a proper real constituent distinct from a real whole, contradicting simplicity; the empty agreement condition then triggers locality. Distinct eligible roles can still have different constant responses. This exposes a scope cost of the root bundle: its probe carrier cannot also vary external recipients or respects at a fixed role while responses change. The active single-realizer role control tests the weaker indexed account and is NOT a model of this stronger support bundle. A sufficiently rich, accurately scoped probe carrier requires independent warrant; arbitrarily shrinking it does not establish coverage."
+
+[[relation]]
+id = "274d46b3-3db4-4d32-bbe7-0c9a59e7e002"
+label = "Response constancy tests the root actualization probe scope"
+subject_kind = "result"
+subject_id = "3544afca-c5e4-45a5-8ad1-08d57507f7ed"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0"
+note = "Exposes a scope cost of the root application's premises for f4180d0c: on any simple bearer with a presented real whole, proper supports and locality force every eligible response to be constant across all admitted configurations, because every support member would be a proper real constituent. Detectability and locality can then hold at a simple root only on a probe carrier that holds recipient and respect variation fixed (or puts it into the role index); distinct roles may still have distinct constants. The same constancy is why the restatement witness of presentationIffRootsSimple, with constant responses, is an intended model of the bundle. The active single-realizer role control tests the weaker indexed account and is NOT a model of this support bundle."

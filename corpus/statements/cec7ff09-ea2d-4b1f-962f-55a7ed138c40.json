@@ -1,0 +1,11 @@
+{
+  "id": "cec7ff09-ea2d-4b1f-962f-55a7ed138c40",
+  "label": "Content constraints distinguish intrinsic, relational, interpretive and unresolved cases",
+  "paraphrase": "A classical case split classifies the first constraint layer yielding at-most-one content. Nonselective relational and interpretive constraints preserve intrinsic singleton status exactly. Under explicit GroundCoverage, an admitted actual candidate and nonsingleton full fiber yield a distinct candidate excluded by no listed actual ground. Inhabited controls instantiate intrinsic, natural-relational, interpreter-dependent and unresolved profiles. The partition is diagnostic bookkeeping, not an exhaustive metaphysical trilemma. Brute semantic actuality needs independently warranted exhaustive grounds and contrastive adequacy.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.GroundingAndControls",
+  "definition_ids": [
+    "580f31e9-7dee-423d-bc13-4414aa42121f",
+    "3d5c79fb-5a0d-4305-a72e-d54210b5d064",
+    "c55a331f-ff13-4dc1-9f85-0cd5b92822e7"
+  ]
+}

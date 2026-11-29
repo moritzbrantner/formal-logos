@@ -1,0 +1,9 @@
+{
+  "id": "42327ce3-b72b-4b1e-82a4-e16b0bfa25a8",
+  "label": "Goal-varying controller and finer content test",
+  "term": "goal-varying controller and finer content test",
+  "basis": "stipulative",
+  "definition": "A Boolean register directs approach to its recorded location and avoidance to the other location. Success depends on the first coordinate of a two-coordinate world. Both goals have the common success condition that register and location agree. A second coordinate distinguishes a finer target condition unseen by these tasks; adding that coordinate to the evidence restores exact classification.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.Control.taskData",
+  "note": "Analyst formulation, attribution deferred. This compiles the existing positive mechanism and finer-content proposal in intentionality-943.md. It is an abstract controller, not a biological history or conscious subject. CorrectionCriterion supplies the existing extensional factorization law; the chosen correctness norm and the scope of complete evidence remain open applications."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "0da55d35-297e-4959-83e3-3ac6a8020415",
+  "label": "Matched truth-preserving output leaves the active recommendation route distinguishable",
+  "paraphrase": "Closed selected protocol. Whenever the reused matching rule recommends q and its atomic and material-conditional premises are true under a supplied Boolean valuation, q is true. Mediated and bypass routes have identical natural response functions for every input and queried atom. Intervening on the intermediate recommendation port changes the mediated output and leaves the bypass output fixed. A matched and a mismatched input give a recommendation and its absence respectively. This is a rule-processing and routing diagnostic, not a criterion or realization of cognition.",
+  "lean_declaration": "TruthCore.Causality.SuppliedInference.ProtocolCertificate",
+  "definition_ids": [
+    "dd75439c-71c6-43f5-afdb-cc9caf592b6b"
+  ]
+}

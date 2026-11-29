@@ -1,6 +1,6 @@
 {
   "id": "c0f4a346-b265-4091-9d38-69c69582ea95",
-  "label": "One selected NECESSARY_2 root is GOD_4 with every Dei Filius attribute",
+  "label": "One selected NECESSARY_2 root is GOD_4 with every typed Dei Filius attribute",
   "paraphrase": "There exists ONE SAME selected actual concrete necessary root n retaining the PerfectRootAt body (selected-root uniqueness, esse maximum and formal-or-eminent perfection), represented esse/essence identity, firstness, matter/form exclusion and remoteness; this same n satisfies the signature IsGod predicate (GOD_4) and has every Dei Filius attribute in the typed reading of definition edcfac86 (DeiFiliusAttributes, which include the nine case predicates; weaker than the text for some attributes, stronger for goodness, a different reading for distinctness from the world). STMT-NECESSARY-CLASSICAL-GOD-ROOT with the primitive HasClassicalAttributes field replaced by the defined attributes. No uniqueness of all necessary individuals is asserted.",
   "lean_declaration": "TruthCore.Causality.DeiFiliusAttributeField.NecessaryDeiFiliusGodRootAt",
   "definition_ids": [

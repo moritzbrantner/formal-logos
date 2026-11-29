@@ -789,13 +789,28 @@ fn compare_exports(challenge: &Export, solution: &Export, config: &Config) -> Re
                     })
                 })
                 .map_or("<structure>", String::as_str);
-            bail!(
-                "constant does not match between challenge and solution: {name} ({differing_field})"
-            );
+            bail!("{}", constant_mismatch_message(&name, differing_field));
         }
         worklist.extend(solution.used_constants(solution_declaration)?);
     }
     Ok(())
+}
+
+/// The rejection for a constant that differs between the exports. A private
+/// auxiliary (`_private.…`, e.g. a match auxiliary of an imported lemma) gets a
+/// hint, since the usual fix is in the proof (#2176, docs/axiom-policy.md).
+fn constant_mismatch_message(name: &str, differing_field: &str) -> String {
+    let mut message = format!(
+        "constant does not match between challenge and solution: {name} ({differing_field})"
+    );
+    if name.starts_with("_private.") {
+        message.push_str(
+            "\nhint: a private auxiliary of an imported declaration; avoid the lemma whose proof \
+             uses it (close the goal by omega, decide or a public lemma); see docs/axiom-policy.md, \
+             \"Private auxiliary constants in Comparator\"",
+        );
+    }
+    message
 }
 
 fn check_axioms(solution: &Export, config: &Config) -> Result<()> {
@@ -1157,6 +1172,20 @@ mod tests {
             enable_nanoda: false,
             external_kernels: BTreeMap::new(),
         }
+    }
+
+    #[test]
+    fn private_auxiliary_mismatch_names_the_constant_and_hints() {
+        let private = "_private.Init.Data.Nat.Basic.0.Nat.add_le_add_left.match_1_1";
+        let message = constant_mismatch_message(private, "value");
+        assert!(message.starts_with(&format!(
+            "constant does not match between challenge and solution: {private} (value)"
+        )));
+        assert!(message.contains("hint: a private auxiliary"));
+        assert_eq!(
+            constant_mismatch_message("Nat.sub", "type"),
+            "constant does not match between challenge and solution: Nat.sub (type)"
+        );
     }
 
     #[test]

@@ -151,7 +151,7 @@ disambiguations = ["DISAMB-GOD"]
 
 [[statement]]
 id = "STMT-DESCRIBED-PRINCIPLE-IS-CALLED-GOD"
-label = "GOD_3: whatever meets the full description is called God in usage"
+label = "Whatever satisfies the full nominal description is called GOD_3 by the community"
 lean = "DescribedPrincipleIsCalledGod"
 paraphrase = "GOD_3 reading of the naming premise, OPEN analyst premise (attribution deferred): whatever meets the full nominal description is called 'God' by the speech community ('et hoc dicimus Deum', extended from the quarta via's maximal being to the fuller profile). Usage only: it says how the name is applied, not what its bearer is."
 definitions = ["DEF-GOD-WHAT-ALL-UNDERSTAND", "DEF-MAXIME-ENS", "DEF-CAUSE-OF-PERFECTION", "DEF-REMOTE-FROM-ALL", "DEF-MAXIMUM-IN-A-PERFECTION"]

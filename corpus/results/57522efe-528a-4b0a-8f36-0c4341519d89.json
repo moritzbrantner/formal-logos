@@ -1,0 +1,11 @@
+{
+  "id": "57522efe-528a-4b0a-8f36-0c4341519d89",
+  "label": "Transport simple intrinsic realizer identity through uniform evaluation",
+  "argument_id": "4f101bdd-3308-41a5-90e2-75daa0837cd5",
+  "challenge_module": "TruthCore.Results.Causality.ActualizationConstituency.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ActualizationConstituency.Solution",
+  "theorem": "TruthCore.Results.Causality.ActualizationConstituency.uniformRoles",
+  "comparator_config": "results/57522efe-528a-4b0a-8f36-0c4341519d89/comparator.json",
+  "status": "solution-present",
+  "description": "On any constitutively simple bearer, if all eligible realizers are real constituents, an exact indexed account and uniform indices imply all eligible response profiles agree. The uniformity condition does not follow from one realizer or one intellectual act."
+}

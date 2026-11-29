@@ -1,0 +1,10 @@
+{
+  "id": "bb4e985d-85d7-4434-9e78-0e6ddbb6d86a",
+  "label": "Coverage and simplicity are equivalent on the posterior contribution background test",
+  "subject_kind": "result",
+  "subject_id": "e0082729-d41c-4d93-b34b-bb178a820913",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0",
+  "note": "Calibrates the coverage premise of any route to f4180d0c built on #2192's posterior-contribution background: there, with a presented real whole, exhaustive equality-coverage is equivalent to constitutive simplicity, so a route that takes coverage as a premise relocates the simplicity burden onto it rather than discharging it. Forward direction reuses #2192; reverse uses only a real presented whole and simplicity. Logical equivalence does not preclude independent evidence for coverage."
+}

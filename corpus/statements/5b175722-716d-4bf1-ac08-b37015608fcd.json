@@ -1,0 +1,18 @@
+{
+  "id": "5b175722-716d-4bf1-ac08-b37015608fcd",
+  "label": "Uniform functions determine truth conditions, with content identity conditional",
+  "paraphrase": "For arbitrary nonempty or empty carriers, a uniform selected-function profile makes all admitted contents agree in truth conditions at every selected situation. With content extensionality, the admitted fiber is at most a singleton. The separate final clause identifies this fiber with the existing ConsumerContent condition. No admitted content, cognition, objective norm or metaphysical realization is inferred to exist; the controls supply nonvacuity. The ConsumerContent equivalence is definitional bookkeeping and adds no warrant.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.FunctionalDeterminacyLaws",
+  "definition_ids": [
+    "c55a331f-ff13-4dc1-9f85-0cd5b92822e7",
+    "0a5b0a51-83f9-4aaf-8eb4-9f8b06d2dc46",
+    "33241bb8-6ea2-4b65-8403-834a068f4767",
+    "dd04a959-a145-5411-a63f-4d18a17ec56e",
+    "156668bb-4359-584e-aecc-f8679ae98456"
+  ],
+  "connection_plan": {
+    "target_statement_id": "d1fb6414-976e-4833-908d-17787cca2502",
+    "missing_bridge": "An essential-function adapter that reads a bearer's CONTAINED_IN_1 stand-in for a non-present candidate, under the antecedent of d1fb6414-976e-4833-908d-17787cca2502, as a Consumer token whose selected response and end pairs are the bearer's value-dependent favourings. FunctionalDeterminacyLaws would then fix the stand-in's truth conditions from a uniform function profile in a vocabulary without Apprehends, and a control meeting the bridge's antecedent with the bearer's Apprehends false would test whether individuation forces its consequent.",
+    "blocker": "Consumer keeps its etiological SelectedFor, and an uncreated source has no selection history, so the adapter needs separately warranted essential functions. The semantic-grounding vocabulary has no favouring, BECAUSE_OF_GOODNESS or ContainsGenerically field, and the law is general over all consumers rather than a control on any bearer."
+  }
+}
