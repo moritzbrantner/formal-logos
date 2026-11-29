@@ -1,0 +1,11 @@
+{
+  "id": "f429a0e3-a302-430a-baa5-7eba0196499c",
+  "label": "Result: realism's TRUTH_APT_4 answer fails, from the robust-only denial and a moral witness",
+  "argument_id": "17811e00-708c-4857-9191-cc77d9d3d5c8",
+  "challenge_module": "TruthCore.Results.Comparison.MoralError.RobustOnlyDenialExcludesRealism.Challenge",
+  "solution_module": "TruthCore.Results.Comparison.MoralError.RobustOnlyDenialExcludesRealism.Solution",
+  "theorem": "TruthCore.Results.Comparison.MoralError.RobustOnlyDenialExcludesRealism.robustOnlyDenialExcludesRealism",
+  "comparator_config": "results/f429a0e3-a302-430a-baa5-7eba0196499c/comparator.json",
+  "status": "solution-present",
+  "description": "Incompatibility diagnostic at the TRUTH_APT_4 declaration (#2246): the robust-only denial and one moral sentence exclude realism's universal robust aptness. The types take robust aptness as the field of a RobustTruthAptness frame, so bind-check sees the sense. The premises are strictly stronger than the conclusion (conclusionWithoutDenial) and the moral witness is needed (witnessOmissionControl)."
+}

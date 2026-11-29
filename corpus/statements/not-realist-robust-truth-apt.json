@@ -2,12 +2,11 @@
   "id": "39bcd47c-3bf5-5349-9392-f80527b5c8a0",
   "label": "Universal robust truth-aptness of moral contents fails under the shared Moral and Robust predicates",
   "legacy_id": "STMT-NOT-REALIST-ROBUST-TRUTH-APT",
-  "paraphrase": "Universal robust truth-aptness of moral contents fails under the shared Moral and Robust predicates. This exact negation is the rival endpoint, derived from the unchanged full quasi-realist reading plus an explicit moral witness, not identified with that raw universal.",
+  "paraphrase": "Universal robust truth-aptness of moral contents fails under the shared Moral and Robust predicates. This exact negation is the rival endpoint of realism's robust answer; it is not identified with any raw universal. It is derived from the full quasi-realist reading with an explicit moral witness, and from the robust-only reading of O'Connor's denial with the same witness.",
   "lean_declaration": "TruthCore.Logic.MetaethicsTruthAptRivalBoundary.NotRealistRobustTruthApt",
   "definition_ids": [
     "6881cf55-b93a-5a81-9610-fd3aad5e2ac9",
     "2fb94648-6e37-4aa6-99a9-5d8fb577061a",
-    "ebde7b6b-f826-55a2-a6d1-73df6b9475df",
     "32a2df81-c1f1-5013-b87d-97a934b46036"
   ],
   "disambiguation_ids": [
