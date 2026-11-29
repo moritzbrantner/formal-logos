@@ -515,7 +515,8 @@ pub struct Retired {
     pub category: String,
     pub reference: String,
     pub reason: String,
-    /// The active sense a `duplicate_of` retirement names, or `None`.
+    /// The active sense of the same record a `duplicate_of` retirement
+    /// names, or `None` (also when the named sense is not such a sense).
     #[serde(skip_serializing_if = "Option::is_none")]
     pub duplicate_of: Option<String>,
     /// Arguments that would use this sense and another sense of the term
@@ -596,7 +597,10 @@ pub fn report(corpus: &Corpus) -> Result<Report, String> {
                 category: field("category"),
                 reference: field("reference"),
                 reason: field("reason"),
-                duplicate_of: Some(field("duplicate_of")).filter(|other| !other.is_empty()),
+                duplicate_of: Some(field("duplicate_of")).filter(|other| {
+                    active_senses(fields)
+                        .any(|sense| sense.get("id").and_then(Value::as_str) == Some(other))
+                }),
                 would_mix: would_mix.into_iter().collect(),
                 linking_statements: statements
                     .values()
