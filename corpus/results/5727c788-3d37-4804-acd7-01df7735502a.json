@@ -1,0 +1,11 @@
+{
+  "id": "5727c788-3d37-4804-acd7-01df7735502a",
+  "label": "Catholicism from efficient regress, attributes identity, adopted, GOD_4 is GOD_2",
+  "argument_id": "46601711-bc44-47da-b60a-53f08e941463",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.SummaGodApplication.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.SummaGodApplication.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.SummaGodApplication.Case.Catholicism.AdoptedPotency.FromEfficientRegressWithClassicalAttributesIdentity.catholicismFromEfficientRegressWithClassicalAttributes",
+  "comparator_config": "results/5727c788-3d37-4804-acd7-01df7735502a/comparator.json",
+  "status": "solution-present",
+  "description": "Thin composition, not an independent derivation: 777646a5 (ST I q.105 a.5) read at the Summa's God and the open identification 3273cc64 (whatever is GOD_4 is GOD_2) give q.105 a.5 at Signature.IsGod (appliedToClassicalGod); the re-routed sibling of 'Catholicism from efficient regress with classical attributes identity adopted POTENCY_1' [87ba10fe] (#2228, the at-esse instance cffad050 in place of d5a94eb1) then proves the same conclusion. The substance is that sibling's derivation; this result only states as its own premise the identification the original and sibling assume implicitly by binding 777646a5 at IsGod. God is a free parameter: with God taken as IsGod the identification holds trivially and the pair says exactly what the IsGod-bound hypothesis said, so the gain is an explicit, separately assessable premise, not extra warrant."
+}
