@@ -112,7 +112,6 @@ id = "STMT-ACTUAL-GROUNDING-IS-DEPENDENCE"
 lean = "ActualGroundingIsDependence"
 paraphrase = "OPEN analyst bridge: whenever an actual concretum a grounds an actual concretum b at w, b depends for its being on a. Converse direction of STMT-ACTUAL-DEPENDENCE-IS-GROUNDING."
 definitions = ["DEF-DEPENDS-FOR-BEING"]
-disambiguations = ["DISAMB-CAUSAL-POWER-GROUNDING"]
 
 [[statement]]
 id = "STMT-DEPENDENCE-FOR-BEING-ASYMMETRIC"

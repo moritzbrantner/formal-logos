@@ -10,7 +10,7 @@
   "inference_ids": [
     "388ea424-3636-4f4a-bd2b-bd4d6bced480"
   ],
-  "meaning": "Non-transcription conditional derivation on one profile m, one world w and one dependence relation D (sense DEPENDENCE_FOR_BEING_VERSUS_STRICT_GROUND_1). If actual concrete grounding at w is always matched by dependence for being of the grounded on the ground (STMT-ACTUAL-GROUNDING-IS-DEPENDENCE), distinct beings never depend for their being on each other (STMT-DISTINCT-BEINGS-NOT-MUTUALLY-DEPENDENT, neutral on the diagonal) and no actual concretum grounds itself at w (2047d14b), then actual concreta cannot ground each other at w. Unlike the via-dependence route it does not use STMT-DEPENDENCE-FOR-BEING-ASYMMETRIC, which presupposes the strict reading of D, so it is available also when D is read as a reflexive existence-requirement (#1593). The self case is carried by the separate irreflexivity premise about grounding, not by D. Re-presentation check (#2190): with D existentially closed the bundle is equivalent to the conclusion (witness: the converse of actual concrete grounding), but D is the substantive middle term DEF-DEPENDS-FOR-BEING (counterfactual dependence of an effect on its agent cause), which that witness does not realise, so the result is not marked restates_conclusion. Its warrant runs through the two OPEN dependence premises. All three premises remain open; nothing is established.",
+  "meaning": "Non-transcription conditional derivation on one profile m, one world w and one dependence relation D (sense DEPENDENCE_FOR_BEING_VERSUS_STRICT_GROUND_1). If actual concrete grounding at w is always matched by dependence for being of the grounded on the ground (STMT-ACTUAL-GROUNDING-IS-DEPENDENCE), distinct beings never depend for their being on each other (STMT-DISTINCT-BEINGS-NOT-MUTUALLY-DEPENDENT, neutral on the diagonal) and no actual concretum grounds itself at w (2047d14b), then actual concreta cannot ground each other at w. Unlike the via-dependence route it does not use STMT-DEPENDENCE-FOR-BEING-ASYMMETRIC, which presupposes the strict reading of D, so it is available also when D is read as a reflexive existence-requirement (#1593). The self case is carried by the separate irreflexivity premise about grounding, not by D. Re-presentation check (#2190): with D existentially closed the bundle is equivalent to the conclusion (witness: the converse of actual concrete grounding), but D is the substantive middle term DEF-DEPENDS-FOR-BEING (counterfactual dependence of an effect on its agent cause), which that witness does not realise: grounding is the Profile's world-local relation, which DISAMB c529e8d3 says 'is not Ontic.Causes, not temporal succession and not Aquinas's per se efficient link', and DISAMB 6e92c6e3 says reading it as efficient causing is a different profile (withCauses m). So the result is not marked restates_conclusion. Its warrant runs through the two OPEN dependence premises. All three premises remain open; nothing is established.",
   "definition_ids": [
     "b6854062-bec4-5480-8847-8e2314fee5b3",
     "bf26b9b2-41ed-55b0-9557-dae90ab9b81f",
@@ -18,8 +18,6 @@
     "a1b2e330-388f-4120-bc5c-969642317792"
   ],
   "disambiguation_ids": [
-    "23dd6f32-b456-4963-adb3-7befbf0dc4fb",
-    "4b02d34a-9226-5009-9ac2-3b52f4222b21",
-    "623ddbf6-9683-5361-bae4-e348a00ec680"
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
   ]
 }

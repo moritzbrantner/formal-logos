@@ -855,24 +855,31 @@ recorded in attempt
 **`c86cc1d1` (DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY, `GroundAncestor`,
 WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1).** Trimmed from 36 statements and
 kept on 2.
-- Kept: `3a2bb5f9` (STMT-COGITO-THINKER-GROUNDING-ACCESSIBLE) and `debcd4e1`
-  (thinking-bearer ancestry accessibility) are thinker-local premises. The
-  resolution of `DISAMB-THINKER-LOCAL-VS-GLOBAL-GROUNDING` assigns them that
-  sense.
+- Kept on two thinker-local premises.
+  - `3a2bb5f9` (STMT-COGITO-THINKER-GROUNDING-ACCESSIBLE) is named by the
+    resolution of `DISAMB-THINKER-LOCAL-VS-GLOBAL-GROUNDING`.
+  - `debcd4e1` (thinking-bearer ancestry accessibility) is not named there. It
+    states the ancestry definiens inline: `ThinkerPredecessor` is
+    `TransGen (ActualConcreteGround m w)`, a nonempty path of actual concrete
+    grounds below an occurring thought's bearer.
 - Trimmed: most of the other links predate the single-edge definition `a1b2e330`
   and used this record for "actual concrete ground". Where the type reaches
   `ActualConcreteGround`, `a1b2e330` now takes its place (31 statements).
 
 **`c57e2682` (DEF-BRUTE-ROOT-RELATIVE-GROUNDING, `ActualRoot`).** Trimmed
-from 26 statements and kept on 16.
+from 28 statements and kept on 14.
 - Kept for the global or whole-carrier sense that the resolutions of
   `c529e8d3` and `6e92c6e3` assign: statements that state
   `EveryContingentGroundedAt`, whole-carrier `WellFounded (grounds w)` or
   both senses. These are `c71c068c`, `6dd276f0`, `b27ec662`, `5a6c06bf`,
   `e3676f64`, `03f548c1`, `1d967e14`, `df62ec24`, `b5680eae`, `5b521600` and
   `c4db543a`.
-- Kept as declared sense bridges between senses 2 and 3: `191e9162` and
-  `973317de`.
+- `191e9162` and `973317de` are trimmed too. Their types follow grounding
+  edges among actual concreta and use no root notion. The
+  WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT `sense_bridges` that cited them on
+  `9926952b` and `8e4bbfb3` were bookkeeping. They are removed, and both
+  arguments now use sense 3 only. The two statements are relabelled by
+  content.
 - Kept because they state the rootness definiens inline (an actual concretum
   with no actual concrete ground): `177b9b54`, `63bd518f` and `e9946922`.
 - Trimmed from the selected-cone, thinker-local and unrelated statements.
