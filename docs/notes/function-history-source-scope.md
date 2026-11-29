@@ -179,7 +179,9 @@ eliminated by the results above.
 
 ## Verification and review
 
-The Challenge and vocabulary were committed at `457c4ff16` before Solution
+The Challenge and vocabulary were committed at
+[`a4ff585f2`](https://github.com/moritzbrantner/formal-logos/commit/a4ff585f20226e2898f36074987f383606307674)
+(local `457c4ff16`) before Solution
 work. The canonical proof-discovery sweep found no errors or likely
 transcriptions and left all targets unresolved. The focused Solution build,
 all seven affected bindings, and all seven Comparator checks pass; each
@@ -189,8 +191,20 @@ finite countermodel command cannot translate the higher-order frame field
 The explicit finite and infinite controls above are checked in Lean.
 
 Fresh independent semantic review accepted the complete substantive draft at
-`189542798a526cd0ba47ff17393f0bb977ed21c0` after a prose repair restored
+local `189542798a526cd0ba47ff17393f0bb977ed21c0`, published with the identical
+tree at [`f9be5e9ca`](https://github.com/moritzbrantner/formal-logos/commit/f9be5e9ca3e1f5946ae0d5a2b7689c2578b6a348), after a prose repair restored
 selected-token nonemptiness in one description and corrected two placement
-labels. No logical definition or theorem changed. Full-library checks,
-preflight and delivered-head CI are recorded in the owning attempt and PR as
-they complete. The investigation remains independent and unmerged.
+labels. No logical definition or theorem changed. Canonical preflight passed,
+including corpus, attribution, connectivity, placement, spec regeneration,
+bundle audit and its Python/Bun tests, generated documentation/imports, and
+changed-file lints. Module conventions and `git diff --check` also pass.
+
+The full-library build remains incomplete: unchanged baseline module
+`TruthCore.Logic.ActualInquiryControls` was killed with Lean exit 137,
+including a supported single-threaded, synchronous-elaboration retry. No
+source, proof obligation, dependency pin or tracked build setting was changed
+to work around it. Consequently full-root sense-inclusion generation,
+definition-status refresh and affected-library NanoDa are not locally
+certified; preflight explicitly skipped the inclusion check without the root
+build. These remain CI obligations, separate from the seven accepted
+result-level certificates. The investigation remains independent and unmerged.
