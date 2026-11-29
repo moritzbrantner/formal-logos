@@ -1,0 +1,9 @@
+{
+  "id": "fc6e0491-fe0e-4816-91a8-3921ee1a727a",
+  "label": "WELL_FOUNDEDNESS_OF_THE_SELECTED_RELATION_2: selected relation well-founded on the whole carrier",
+  "term": "whole-carrier well-foundedness of the selected relation",
+  "definition": "Over the #505 Profile, WholeCarrierGroundingWF m w is Lean's WellFounded of the profile's selected relation grounds w over every candidate of the carrier, whether or not it is concrete or exists at w: every nonempty set of candidates has a member with no grounds-w predecessor in the set. It excludes cycles and infinite descending chains everywhere in the carrier, including through absent or non-concrete candidates. It implies the restricted sense DEF-ACTUAL-GROUNDING-WF (actualGroundingWF_of_wholeCarrier) and is not implied by it: at world false of strictProfile, which is inhabited, the restricted sense holds and this one fails (wholeCarrier_strictly_stronger, from RestrictedWeakerControl in STMT-NECESSARY-ROOT-CONTROLS). Ordinary meaning: tracing the selected relation backwards from anything in the model, real or merely candidate, never runs forever or in a circle.",
+  "basis": "stipulative",
+  "note": "Analyst's name (#2266) for the whole-carrier condition that BRUTE-ROOT-DISJUNCTION negates in its escape horn and that RestrictedWeakerControl compares with ActualGroundingWF; both state it inline as WellFounded (m.grounds w), so their statements do not reach this declaration. Registered as sense _2 of DISAMB-ACTUAL-VS-WHOLE-CARRIER-WF, whose resolution has named this meaning since #553; until #2266 that sense pointed at DEF-BRUTE-ROOT-RELATIVE-GROUNDING (the root predicate ActualRoot), which is not a well-foundedness condition. Nothing here defends the condition for any real relation; withCauses selects a different relation.",
+  "lean_declaration": "TruthCore.Causality.SelectedRelationWF.WholeCarrierGroundingWF"
+}

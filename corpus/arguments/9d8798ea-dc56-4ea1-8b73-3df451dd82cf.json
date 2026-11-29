@@ -25,8 +25,7 @@
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "f8948e28-b13a-5244-95f1-41a05cd4fff2",
     "75c193e1-bab0-5ec2-890b-9ff608b05aa7",
-    "e1ff44df-ed97-5990-8424-1abd720f23ea",
-    "b242943a-34cc-582d-8c38-c1203b9d2c91"
+    "e1ff44df-ed97-5990-8424-1abd720f23ea"
   ],
   "disambiguation_ids": [
     "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
@@ -44,12 +43,6 @@
       "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
       "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
       "statement_id": "c71c068c-bbae-5ed5-a99d-70b155c8d239"
-    },
-    {
-      "term": "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY",
-      "from": "2e064a7b-b29f-4f0b-8978-782674012d86",
-      "to": "57356a7a-ed0a-478f-abfc-2d47dd631135",
-      "statement_id": "df42581f-5fff-4b5f-8b40-6e16d2b890f2"
     }
   ],
   "strong_version_needed": {

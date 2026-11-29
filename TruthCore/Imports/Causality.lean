@@ -325,6 +325,7 @@ public import TruthCore.Causality.SelectedAncestry
 public import TruthCore.Causality.SelectedAncestryUniqueControl
 public import TruthCore.Causality.SelectedConeSupply
 public import TruthCore.Causality.SelectedPlgTheory
+public import TruthCore.Causality.SelectedRelationWF
 public import TruthCore.Causality.SelectedSourcePath
 public import TruthCore.Causality.SelectionScope
 public import TruthCore.Causality.SelfCausationPriority

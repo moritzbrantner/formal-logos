@@ -5,9 +5,9 @@
   "term": "well-foundedness of the selected relation: restricted to actual concreta, or over the whole carrier, and which relation",
   "sense_definition_ids": [
     "58fee8ed-9b44-5399-95c8-5d239bea898d",
-    "c57e2682-08e6-527e-950f-0fa0a7ff11ef"
+    "fc6e0491-fe0e-4816-91a8-3921ee1a727a"
   ],
-  "resolution": "STMT-ACTUAL-GROUNDING-WF and every result of NECESSARY-OR-NONNECESSARY-ROOT, NECESSARY-ROOT-TRILEMMA and NECESSARY-CONCRETE-FROM-ACTUAL-GROUNDED use the restricted sense (DEF-ACTUAL-GROUNDING-WF). The whole-carrier sense WellFounded (grounds w), of BRUTE-ROOT-DISJUNCTION, implies the restricted one and is not implied by it (RestrictedWeakerControl in STMT-NECESSARY-ROOT-CONTROLS), so no step passes from restricted to whole-carrier. It is also a different condition from Acc at a thinker (DISAMB-THINKER-LOCAL-VS-GLOBAL-GROUNDING). In all these results the relation is the profile's grounds w. Reading it as efficient causing is the instance withCauses m, a different profile: RelationTypeControl shows a root of one relation need not be a root of the other, so a result at m is not a result about causing.",
+  "resolution": "STMT-ACTUAL-GROUNDING-WF and every result of NECESSARY-OR-NONNECESSARY-ROOT, NECESSARY-ROOT-TRILEMMA and NECESSARY-CONCRETE-FROM-ACTUAL-GROUNDED use the restricted sense (DEF-ACTUAL-GROUNDING-WF). The whole-carrier sense WellFounded (grounds w), of BRUTE-ROOT-DISJUNCTION, is named WholeCarrierGroundingWF (sense _2); it implies the restricted one and is not implied by it (actualGroundingWF_of_wholeCarrier, wholeCarrier_strictly_stronger, from RestrictedWeakerControl in STMT-NECESSARY-ROOT-CONTROLS), so no step passes from restricted to whole-carrier. Sense _2 pointed at DEF-BRUTE-ROOT-RELATIVE-GROUNDING (ActualRoot) until #2266. That is a root predicate, not a well-foundedness condition, and it stays a sense of the terms that contrast kinds of root (WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT, BRUTE_EXISTENCE_FACT_VERSUS_GROUNDING_BRUTE, COMPLETE_EXISTENCE_PRODUCTION_VERSUS_EXISTENTIAL_GROUNDING). It could not be retired as not_a_meaning, since ActualRoot is a Prop-valued meaning, so sense _2 was re-pointed to the meaning this resolution names. A statement that uses an actual root together with ActualGroundingWF (the step from well-founded actual grounding to a root) passes between no senses of this term. STMT-NECESSARY-ROOT-CONTROLS and BRUTE-ROOT-DISJUNCTION state the whole-carrier sense inline, so their statements do not reach the new declaration and do not link it. It is also a different condition from Acc at a thinker (DISAMB-THINKER-LOCAL-VS-GLOBAL-GROUNDING). In all these results the relation is the profile's grounds w. Reading it as efficient causing is the instance withCauses m, a different profile: RelationTypeControl shows a root of one relation need not be a root of the other, so a result at m is not a result about causing.",
   "term_label": "WELL_FOUNDEDNESS_OF_THE_SELECTED_RELATION",
   "senses": [
     {
@@ -19,8 +19,8 @@
     {
       "id": "f4609d52-a878-4d09-9af3-083b1945770c",
       "label": "WELL_FOUNDEDNESS_OF_THE_SELECTED_RELATION_2",
-      "definition_id": "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
-      "lean_declaration": "TruthCore.Causality.NecessaryRootFork.ActualRoot"
+      "definition_id": "fc6e0491-fe0e-4816-91a8-3921ee1a727a",
+      "lean_declaration": "TruthCore.Causality.SelectedRelationWF.WholeCarrierGroundingWF"
     }
   ]
 }
