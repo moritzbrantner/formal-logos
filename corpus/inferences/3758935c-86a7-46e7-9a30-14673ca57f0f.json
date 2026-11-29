@@ -1,0 +1,13 @@
+{
+  "id": "3758935c-86a7-46e7-9a30-14673ca57f0f",
+  "label": "Ascent at every world, from the cause-is-more principle…, at-esse ascent (inference)",
+  "input_statement_ids": [
+    "cffad050-e86d-48b8-b04b-be47fcc1352d",
+    "402cf70f-66ff-415e-a9e2-2e1f288956d8"
+  ],
+  "output_statement_id": "406f0cbe-49ce-4de6-9a7d-e1b10a55ed72",
+  "rule": "Instantiation of the cause-is-more principle at esse along the every-world ground-cause bridge",
+  "meaning": "Sibling of 'Ascent at every world, from the cause-is-more principle and the every-world bridge' [815d22c8] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Derives the every-world ascent premise, and through it both the J2 ascent premise and the actual-grounding ascent premise, from the unrestricted Aristotelian cause principle and the every-world bridge from support to causing being. Because neither the cause dictionary nor the comparative takes a world argument, the bridge is where rigidity enters: whoever supports a thing's being at any world is a cause of its being, hence more in esse, at every world. Conditional consequence only; the bridge and the principle remain open.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

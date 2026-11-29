@@ -1,0 +1,11 @@
+{
+  "id": "a7fa5909-00fe-4a39-afbf-117f250df503",
+  "label": "Whatever is GOD_4 satisfies the…, from A being that is SIMPLE_4…, at-esse ascent",
+  "argument_id": "2df1475c-7748-4457-88a8-3f531dc3a3e0",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributes.godHasClassicalAttributes",
+  "comparator_config": "results/a7fa5909-00fe-4a39-afbf-117f250df503/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Whatever is GOD_4 satisfies the…, from A being that is SIMPLE_4, PERFECT_2, GOOD_4… and 14 more' [1f42ffcd] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Conditional stage-2 assembly: for every g satisfying σ.IsGod, derive one, simple, perfect and supremely good from the listed causal and maximality premises, retain the five pointwise attribute premises as inputs, and apply the explicit one-way STMT-CLASSICAL-ATTRIBUTES-SUFFICE to those nine predicates at that same g. HasClassicalAttributes remains a primitive field; no converse or God-existence conclusion follows. Later stage-2 compositions derive the five attribute inputs separately. The bridge is motivated by Dei Filius ch. 1, not asserted by that text as a universal law over arbitrary predicates."
+}

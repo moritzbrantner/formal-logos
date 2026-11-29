@@ -1,6 +1,6 @@
 {
   "id": "c639d164-4981-5b2b-bcf3-d6d7a5d5937f",
-  "label": "NECESSARY_1-being node, per se reading: there is an actual root n that is God, the one God, and has…",
+  "label": "NECESSARY_3-being node, per se reading: there is an actual root n that is God, the one God, and has…",
   "legacy_id": "STMT-NECESSARY-ROOT-PER-SE",
   "paraphrase": "Necessary-being node, per se reading: there is an actual root n (concrete, existing at w, with no actual concrete ground) that is God, the one God (every God is n), and has the classical attributes, n cannot not-be (possibility read as the frame's diamond at w), and nothing other than n causes the necessity of n (IsNecessaryPerSe for the supplied relation 'c causes the necessity of x').",
   "lean_declaration": "TruthCore.Causality.NecessarySenseFork.NecessaryRootPerSe",

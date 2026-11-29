@@ -16,7 +16,7 @@ A pair is registered when, checked against the Lean types, the conclusion comes 
 
 | argument | strong version | weak version |
 |---|---|---|
-| `0b9fa40e` | Anything that comes to be has some distinct CAUSE_2 | Anything that comes to be has some CAUSE_2 |
+| `0b9fa40e` | Anything that comes to be has some distinct CAUSE_6 | Anything that comes to be has some CAUSE_6 |
 | `dbd2edfd` | For an arbitrary supplied type and predicate P, exactly one witness satisfies P | For an arbitrary supplied type and predicate P, at least one witness satisfies P |
 | `663b9235` | For an arbitrary supplied type and predicate P, exactly one witness satisfies P | For an arbitrary supplied type and predicate P, any two witnesses satisfying P are equal… |
 | `872d82a5` | For the supplied mathematical linear order and x,y, y is strictly greater than x | For the supplied mathematical linear order and x,y, y is at least x |
@@ -36,7 +36,7 @@ A pair is registered when, checked against the Lean types, the conclusion comes 
 | `f5b624bf` | Any two bearers of the selected perfection have comparable represented degrees | Each pair of selected-perfection bearers has a bearer at least as high in degree as both |
 | `2feb91b4` | Stipulated mathematical configuration component, not an attributed source reading: Some fi | Stipulated mathematical configuration component, not an attributed source reading: Every s |
 | `68ab085d` | Stipulated mathematical configuration component, not an attributed source reading: Some su | Stipulated mathematical configuration component, not an attributed source reading: Every m |
-| † `08e939d6` | Anything that comes to be has some distinct CAUSE_2 | Every generated thing that causes itself has a CAUSE_2 distinct from itself; that alternat |
+| † `08e939d6` | Anything that comes to be has some distinct CAUSE_6 | Every generated thing that causes itself has a CAUSE_6 distinct from itself; that alternat |
 | † `f74369e3` | Some bearer of the selected perfection is at its greatest represented degree | Each pair of selected-perfection bearers has a bearer at least as high in degree as both |
 | † `9df4ccfb` | There exists an actual concrete root n of the profile selected relation at w, n exists at  | Some concrete individual exists at w and at every world accessible from w: the same rigid… |
 | † `6d38a20b` | There are an accessible history v and the SAME concrete individual c with a count-one caus | At least one individual exists at the selected world and at every world accessible from it |
@@ -87,7 +87,7 @@ Effect on closure, computed against #1527 (where a registration is an ordinary v
 
 | argument | premise | conclusion | reason |
 |---|---|---|---|
-| `43fdb2ed` (existing registration `811c894c`) | Necessary-being node, possibilist K reading | NECESSARY_1-being node, tertia via reading | registered before this audit and left as it is: box existence of n gives 'n cannot not-be' with possibility read as the frame's diamond, and its note says the converse holds only classically, so the pair is classically equivalent, the shape this audit leaves unregistered for countercase steps |
+| `43fdb2ed` (existing registration `811c894c`) | Necessary-being node, possibilist K reading | NECESSARY_3-being node, tertia via reading | registered before this audit and left as it is: box existence of n gives 'n cannot not-be' with possibility read as the frame's diamond, and its note says the converse holds only classically, so the pair is classically equivalent, the shape this audit leaves unregistered for countercase steps |
 | `a161fd71` | One actual concrete root at w directly grounds every other actual concretum in the SAME se | Some actual concrete root of the selected grounding relation exists at w, and every actual | common direct grounding to uniqueness of the root: the conclusion adds uniqueness derived from coverage, new content |
 | `10d955b0` | Witness-local Fifth Way bundle | There is a first mover moved by none: something that moves another and is itself moved in  | from a composite Fifth Way bundle to the First Way conclusion only through the bundle's internal implications |
 | `c1ab1c3b` | Accidental mover coverage supplies a per-se mover | The finite mover fork supplies a per-se mover | from one branch's coverage to the soundness of a three-branch fork: a case-analysis consequence |
@@ -153,7 +153,7 @@ Effect on closure, computed against #1527 (where a registration is an ordinary v
 | `f867d897` | Excluded middle as a general principle: every proposition either holds or does not hold | For every supplied selected role/state profile, canonical reception holds at the selected  |
 | `72b49ae6` | Excluded middle as a general principle: every proposition either holds or does not hold | For each supplied preorder/profile, named superlative calibrations cover or all three fail |
 | `faf65c09` | Excluded middle as a general principle: every proposition either holds or does not hold | For every supplied frame, meaning predicate and scope, named coverage or the explicit conj |
-| `12f07b36` | Excluded middle as a general principle: every proposition either holds or does not hold | Every NECESSARY_1 being either has the cause of its necessity from another or does not |
+| `12f07b36` | Excluded middle as a general principle: every proposition either holds or does not hold | Every NECESSARY_3 being either has the cause of its necessity from another or does not |
 | `9cc7d6da` | Excluded middle as a general principle: every proposition either holds or does not hold | Either the explicit named-case coverage hypothesis holds or a precise relevant countercase |
 | `cc81f226` | Excluded middle as a general principle: every proposition either holds or does not hold | Structural fork: for every supplied profile, named temporal calibrations cover, or both fa |
 | `1052098f` | Excluded middle as a general principle: every proposition either holds or does not hold | For the SAME Before/now profile, every time up to now has a predecessor or some time up to |
@@ -247,7 +247,7 @@ Effect on closure, computed against #1527 (where a registration is an ordinary v
 | `93cfbafa` | Whenever x is not part of y, some part of x is disjoint from y, in the same supplied Mathl | For every family and candidate in this fixed partial order, the existing Sum2 Fusion predi |
 | `5cc78212` | Disjunction of the explicit set, Form or mathematical selected-world productive/no-esse co | At the selected world one candidate lacks esse in re and either possesses causal power or… |
 | `392cb64b` | Intuitionism: excluded middle is not a law of logic. p ∨ ¬p may be asserted only when a pr | The supplied stage-indexed assertion policy does not assert every excluded-middle instance |
-| `08dba28f` | What comes to be anew takes its origin from some INNOVATING_CAUSE_4 other than itself, sin | Anything that comes to be has some distinct CAUSE_2 |
+| `08dba28f` | What comes to be anew takes its origin from some INNOVATING_CAUSE_4 other than itself, sin | Anything that comes to be has some distinct CAUSE_6 |
 | `91a56014` | Any proposed first divisible interval of changing contains a proper subinterval in which c | There is no first extended time in which changing begins |
 | `fafc7d2c` | Any proposed first interval of coming to rest is self-defeating: if divisible, cessation a | There is no first extended interval in which coming to rest begins |
 | `e6f32278` | Sameness or difference of alteration tracks the affection, while equality or inequality tr | Under the two-factor comparison criterion, the same affection in equal affected amounts yi |

@@ -1,0 +1,27 @@
+{
+  "id": "41c70c15-1dc6-4ce8-a644-09b26c126e07",
+  "label": "Classical attributes from separate unity and perfection routes, at-esse ascent (inference)",
+  "input_statement_ids": [
+    "818a73cc-249d-5f9b-9c34-aee1f2cbf333",
+    "4c79298d-ee09-5e99-9ced-1be92c19b4cc",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "ca07cae9-6102-564e-a7fd-efb013744b3d",
+    "eaa4c679-98a3-5e82-95ff-18bd1177ce74",
+    "0cf675c4-4099-5df9-b294-05f2cfef057d",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "d7741cdc-881b-5bda-85ce-d70223162f78",
+    "75a37a91-732d-510c-9abc-b37c988c5c63",
+    "0659227c-0979-579c-910b-03a1967f49c5",
+    "180f5ad2-a421-541a-85c9-9bca578b4a43",
+    "090be689-b77f-51a1-9d5d-caf339169e4b",
+    "33b18ae7-4578-54bc-a2b5-edce99b21fc2",
+    "78b7c124-4419-4d55-8c2d-9cb8b37eb9b6",
+    "e0dae79f-c042-5a08-a148-725d0468df91"
+  ],
+  "output_statement_id": "d5ac1620-1de5-5cd8-862e-cfdfd6d8b8a5",
+  "rule": "Compose the stage-two derivations on the same named candidate",
+  "meaning": "Sibling of 'Classical attributes from separate unity and perfection routes' [7366a9b4] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Reuse the verified simplicity, infinity and intellect derivations on the supplied grades frame. The same maximal God candidate is first and is consequently potency-free. Apply the existing eternity and will premises to that candidate. Combine these six consequences with independent unity, frame perfection and causal goodness under the existing open sufficiency premise. InAct, CausesIn, esse and PriorSimply are shared across the inferences. No existence or reading of the represented actuality field as formal or eminent follows.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

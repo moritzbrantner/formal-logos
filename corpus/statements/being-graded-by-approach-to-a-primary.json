@@ -1,6 +1,6 @@
 {
   "id": "82286a91-a610-52d2-9f28-2cc459a75ac7",
-  "label": "BEING_2 is graded by approach to a primary: the primary has BEING_2, and one thing is more a…",
+  "label": "BEING_4 is graded by approach to a primary: the primary has BEING_4, and one thing is more a…",
   "legacy_id": "STMT-BEING-GRADED-BY-APPROACH-TO-A-PRIMARY",
   "paraphrase": "Being is graded by approach to a primary: the primary has being, and one thing is more a being than another exactly when it approaches the primary more nearly.",
   "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.ApproachToPrimaryReading",

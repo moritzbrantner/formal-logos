@@ -1,0 +1,27 @@
+{
+  "id": "13a0351e-a7e7-455c-b8c6-d23d17033fd2",
+  "label": "Catholicism from the quarta via's conclusion (MAXIME_1), the full…, at-esse ascent (inference)",
+  "input_statement_ids": [
+    "0881e859-c4c3-53ff-9bec-b61294e12d51",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "f8ba2429-b4f1-5712-a4d3-798213963d34",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "eaa4c679-98a3-5e82-95ff-18bd1177ce74",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "d5ac1620-1de5-5cd8-862e-cfdfd6d8b8a5",
+    "5fc7a6f9-94d7-5938-9e32-b2614c159646",
+    "a88d9b81-1246-5844-a119-4be2af4dd3f9",
+    "a8dfc0b8-140f-5351-a856-16a719251ac3",
+    "09d4f44b-d7b7-59b1-aa0e-4f44d9c42267",
+    "a04f711a-53cc-59c5-902e-86b605fb73b4",
+    "dd2d9776-6550-5ee9-a206-dad03027c003",
+    "41fb7463-d2be-5a8c-bdea-8c87b3dd4b36"
+  ],
+  "output_statement_id": "53964cbe-5831-5812-af33-4d87896d47a7",
+  "rule": "Composition of GOD-EXISTS-FROM-MAXIME-ENS-CAUSING-ALL with the case skeleton",
+  "meaning": "Sibling of 'Catholicism from the quarta via's conclusion (MAXIME_1), the full naming and stages 2-6' [fa24c576] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: The root route CATHOLICISM-FROM-FULL-DESCRIPTION-WITHOUT-MOTION with its four quarta via premises (grades found in things, grades by approach to a maximum, most true is most being, the maximum in a genus causes all in it) replaced by their conclusion STMT-MAXIME-ENS-CAUSES-BEING-OF-ALL, read in the MAXIME_1 sense (DISAMB-MAXIME-ENS). It connects the quarta via's own conclusion, and so the batch 3 per-sense layer MAXIME-ENS-CAUSES-ALL-AS-MAXIMAL, -AS-GREATEST-DEGREE and -AS-STRICTLY-GREATEST and the summary MAXIME-SENSE-FORK-CAUSES-BEING-OF-ALL, to the root. Conditional on all its premises; it establishes none of them.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

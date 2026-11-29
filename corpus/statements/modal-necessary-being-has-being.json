@@ -1,6 +1,6 @@
 {
   "id": "d76abd3e-6b06-52d0-994f-c819bed63897",
-  "label": "For the supplied Profile and selected world, the OLD NECESSARY_1-being-to-act proposition…",
+  "label": "For the supplied Profile and selected world, the OLD NECESSARY_3-being-to-act proposition…",
   "legacy_id": "STMT-MODAL-NECESSARY-BEING-HAS-BEING",
   "lean_declaration": "TruthCore.Causality.ModalNecessaryBeingActuality.ConfiguredHasBeing",
   "paraphrase": "For the supplied Profile and selected world, the OLD necessary-being-to-act proposition instantiated with modalPossible (accessible-world possibility) and modalIsAt (world-relative existence). Every candidate that cannot be absent at an accessible world is in the supplied act-in-esse extension. This is NOT the generic proposition over arbitrary temporal Possible/IsAt dictionaries.",

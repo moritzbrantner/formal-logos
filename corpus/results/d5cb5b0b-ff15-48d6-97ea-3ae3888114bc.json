@@ -1,0 +1,11 @@
+{
+  "id": "d5cb5b0b-ff15-48d6-97ea-3ae3888114bc",
+  "label": "Catholicism from identity witness without MOTION_1, at-esse ascent",
+  "argument_id": "5793866c-81d3-4ad5-beba-f5aa26d70e7d",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StrengthConsumers.RootIdentity.catholicismIdentityWithoutMotion",
+  "comparator_config": "results/d5cb5b0b-ff15-48d6-97ea-3ae3888114bc/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Catholicism from identity witness without MOTION_1' [2b96f446] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Analyst reduction of CATHOLICISM-FROM-PRIMA-VIA-WITH-CLASSICAL-ATTRIBUTES-IDENTITY: the existing Fourth-Way theorem supplies a maximum and the existing full-description naming theorem names that maximum. Use it directly, without the First-Way motion, absolute-unmovedness, or created-agent-identification detour. The same endpoint is retained; no minimality, premise truth, or philosophical discharge is claimed. DecidableEq Being and Principle remain explicit sufficient interfaces, exactly as in the old equality-decision result."
+}

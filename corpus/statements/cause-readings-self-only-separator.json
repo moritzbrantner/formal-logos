@@ -1,6 +1,6 @@
 {
   "id": "478e6119-f52b-5b9b-85f5-9008b5fb8dfc",
-  "label": "In the specified Bool setting only false is generated and the CAUSE_2 relation is identity: the…",
+  "label": "In the specified Bool setting only false is generated and the CAUSE_6 relation is identity: the…",
   "legacy_id": "STMT-CAUSE-READINGS-SELF-ONLY-SEPARATOR",
   "paraphrase": "In the specified Bool setting only false is generated and the cause relation is identity: the empty background and broad cause principle hold while the distinct-cause principle fails.",
   "lean_declaration": "TruthCore.Logic.Strength.Cause.SelfOnlySeparates",

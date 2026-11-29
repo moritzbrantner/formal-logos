@@ -1,0 +1,11 @@
+{
+  "id": "7f622385-c156-4423-b06a-907af89f486f",
+  "label": "GOD_4 HAS_WILL_1, from Whatever is GOD_4 is maximal in being and 7 more, at-esse ascent",
+  "argument_id": "fdc76936-5e05-492d-b471-729f6d798743",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.GodHasWill.godHasWill",
+  "comparator_config": "results/7f622385-c156-4423-b06a-907af89f486f/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'GOD_4 HAS_WILL_1, from Whatever is GOD_4 is maximal in being and 7 more' [13338e9c] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Stage 2, group 3: God has will (ST I q.19 a.1): will follows intellect. Composes CATHOLICISM-STAGE2-GOD-HAS-INTELLECT."
+}

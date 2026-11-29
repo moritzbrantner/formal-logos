@@ -25,6 +25,7 @@
     "1795a62e-f78b-5f5b-94e7-9e7490824811"
   ],
   "strong_version_needed": {
-    "402cf70f-66ff-415e-a9e2-2e1f288956d8": "The conclusion SupportAscendsInEsseEverywhere quantifies over every admitted world v, and the bridge is applied at that arbitrary v (hBridge v a b …). The weak version ActualGroundIsDistinctEsseCause (98efaa9e) covers grounds at the selected world w only."
+    "402cf70f-66ff-415e-a9e2-2e1f288956d8": "The conclusion SupportAscendsInEsseEverywhere quantifies over every admitted world v, and the bridge is applied at that arbitrary v (hBridge v a b …). The weak version ActualGroundIsDistinctEsseCause (98efaa9e) covers grounds at the selected world w only.",
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d": "Rerouted (#1517): the esse instance CauseOfBeingIsMoreInBeing (cffad050) suffices. The sibling argument 'Ascent at every world, from the cause-is-more principle…, at-esse ascent' (result 8547075c) proves the same conclusion from it with the other premises unchanged. This argument keeps the unrestricted premise only because its Challenge is frozen."
   }
 }

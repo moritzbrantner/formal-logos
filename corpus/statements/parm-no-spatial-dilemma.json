@@ -1,6 +1,6 @@
 {
   "id": "6909e73e-3df2-5f4a-8de1-71d0c31ed58e",
-  "label": "The spatial whole-or-proper-part allocation principle fails for this PARTICIPATION_3 structure",
+  "label": "The spatial whole-or-proper-part allocation principle fails for this PARTICIPATION_1 structure",
   "legacy_id": "STMT-PARM-NO-SPATIAL-DILEMMA",
   "paraphrase": "The spatial whole-or-proper-part allocation principle fails for this participation structure. This follows only under the advertised common-Form, distinct-bearer, exclusion and indivisibility premises.",
   "lean_declaration": "TruthCore.Greek.Plato.Parmenides.ParticipationChallenges.NoSpatialDilemma",
