@@ -16,6 +16,7 @@ public import TruthCore.Results.Comparison.MoralError.EmotivismExcludesGenuineMo
 public import TruthCore.Results.Comparison.MoralError.EmotivismExcludesMoralError.Solution
 public import TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Solution
 public import TruthCore.Results.Comparison.MoralError.QuasiRealismAdmitsMoralError.Solution
+public import TruthCore.Results.Comparison.MoralError.RobustOnlyDenialExcludesRealism.Solution
 public import TruthCore.Results.Comparison.MoralLanguage.ExpressivismConsistentWithGeachValidity.Solution
 public import TruthCore.Results.Comparison.MoralLanguage.FregeGeachRefutesNaiveEmotivism.Solution
 public import TruthCore.Results.Comparison.MoralLanguage.NaiveEmotivismInvalidatesGeachMP.Solution

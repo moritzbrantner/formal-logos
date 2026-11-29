@@ -1,0 +1,9 @@
+{
+  "id": "ee06f89a-a75a-4e38-a9be-a291596bdac2",
+  "label": "Ideality standard: primitive selection of the most ideal context-worlds by one standard",
+  "term": "ideality standard (selection of most ideal context-worlds)",
+  "definition": "`Ideality W` wraps a `CounterfactualSelection.Selector W`. It is a separate structure from closeness selection, so a closeness selector serves as an ideality standard only through an explicit construction, never by type alone. Its selection is primitive input: it is not similarity to w, not feasibility and not what actually happens. Which standard, if any, is the moral one is not fixed.",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.Ideality"
+}

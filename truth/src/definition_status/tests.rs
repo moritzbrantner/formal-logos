@@ -86,6 +86,21 @@ fn classifies_every_recorded_kind() {
     assert!(reason.contains("TruthCore.Alternatives.Fideism.Practice"));
 }
 
+#[test]
+fn an_inductive_predicate_wrapping_a_parameter_is_primitive() {
+    // `inductive Kinesis (kinesis : C → Prop) (c : C) : Prop
+    //  | intro : kinesis c → Kinesis kinesis c` repackages its parameter.
+    let wrapper = json!({"declaration": "TruthCore.Fixture.Kinesis", "found": true,
+        "module": "TruthCore.Fixture", "kind": "inductive", "proof": false,
+        "type_former": false, "parameter_wrapper": true});
+    let (status, reason) = classify(&wrapper);
+    assert_eq!(status, Status::Primitive);
+    assert!(reason.contains("one constructor"));
+    let mut settled = wrapper.clone();
+    settled["parameter_wrapper"] = json!(false);
+    assert_eq!(classify(&settled).0, Status::Defined);
+}
+
 fn fixture(name: &str) -> Fixture {
     let root = std::env::temp_dir().join(format!(
         "truth-definition-status-{name}-{}",

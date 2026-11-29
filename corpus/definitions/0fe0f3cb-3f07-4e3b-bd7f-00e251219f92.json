@@ -5,5 +5,20 @@
   "definition": "func x: the functions x's symbol-processing states have from a history of selection or learning, in particular which consumer responses they are for. Primitive, as the Consumer interface of Intentionality943 leaves selection primitive. Not fixed by intrinsic powers: swampman, an intrinsic duplicate with no history, differs from the speaker here.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Alternatives.ChineseRoom.Frame.func",
-  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "Frame.func x is the etiological consumer-function profile of the bearer x: the functions x's symbol-processing states have from a history of selection or learning, in particular which consumer responses they are for. A frame supplies the map into an unconstrained type E; Lean fixes only its type.",
+    "examples": [
+      "A native speaker's language-processing states, which have their functions from learning history."
+    ],
+    "exclusions": [
+      "The intrinsic causal-power profile (Frame.power): swampman, an intrinsic duplicate with no history, shares the speaker's power profile but not this profile.",
+      "The program realized (Frame.org)."
+    ],
+    "open_obligations": [
+      "Selection itself stays primitive, as in the Consumer interface of Intentionality943; no theory of function is supplied.",
+      "No relation between func and the other frame fields (org, power, realizedIn, Understands) is assumed."
+    ]
+  }
 }

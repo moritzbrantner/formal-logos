@@ -33,15 +33,7 @@
     "7181df76-d6ed-5226-a34b-08910ddbe6a0",
     "83264cf5-01fe-52fc-9a00-eeb024f6496e"
   ],
-  "sense_bridges": [
-    {
-      "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "statement_id": "84d02356-5dac-4ce5-9f9e-4cebf12f96f2",
-      "role": "conclusion"
-    }
-  ],
+  "sense_bridges": [],
   "strong_version_needed": {
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof decides the same holder's existence at an arbitrary successor of w. ca432e24 only decides equality of actual bearers against a GOD_4 candidate and permits double-negation elimination for that candidate's esse–essence equality."
   }

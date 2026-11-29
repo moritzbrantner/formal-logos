@@ -1,0 +1,9 @@
+{
+  "id": "9ba6dae0-d7da-45c8-b4e4-2cc0422de484",
+  "label": "CONDITIONAL_OBLIGATION_6: actual duty, atc obligation in the settled circumstances",
+  "term": "conditional obligation (actual duty)",
+  "definition": "`ActualDuty N w A := AllThings N w (N.circumstances w) A`. No detachment rule passes from another context to the settled circumstances: O(tell | ⊤) holds while actual duty in non-going circumstances is not-telling (Controls).",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.ActualDuty"
+}

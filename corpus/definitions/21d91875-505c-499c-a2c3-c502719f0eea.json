@@ -1,0 +1,9 @@
+{
+  "id": "21d91875-505c-499c-a2c3-c502719f0eea",
+  "label": "Computed retention history of generation tokens",
+  "term": "computed retention history of generation tokens",
+  "definition": "History supplies initial presence of two variants, generation-indexed heritability and actual input configurations. present at zero is initial; at n+1 it is the existing Teleonomy.retained filter applied to present at n, heritability, and benefit computed from positive challenged reserve. A token is Nat \u00d7 Bool: generation and variant. Different generations are different bearers; each within-token reserve challenge fixes one bearer. RetentionLink is the same-variant successor equation plus successful computed retention. No mutation, immigration or drift is modeled.",
+  "basis": "stipulative",
+  "note": "Analyst formulation; attribution deferred. See docs/notes/function-history-source-scope.md. Mechanism applicability, historical-function sufficiency and source-level cognitive transfer remain separate from checked consequence. No source claim or metaphysical coherence verdict is added.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.present"
+}

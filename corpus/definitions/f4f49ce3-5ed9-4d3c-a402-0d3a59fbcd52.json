@@ -1,0 +1,9 @@
+{
+  "id": "f4f49ce3-5ed9-4d3c-a402-0d3a59fbcd52",
+  "label": "CONDITIONAL_OBLIGATION_7: O(A | C ∩ D) for every further consistent circumstance D",
+  "term": "conditional obligation (exceptionless conditional obligation)",
+  "definition": "`Exceptionless I w C A := ∀ D, (C ∩ D).Nonempty → COught I w (C ∩ D) A`. It implies CONDITIONAL_OBLIGATION_1 at a nonempty context (CoreLaws) and is strictly stronger in the ordering profile (ExceptionBoundary); the monadic reduction makes every conditional obligation exceptionless.",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.Exceptionless"
+}

@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Modal.PrussPowerPremises.prussPowerControls",
   "comparator_config": "results/8ad1804e-06d1-4491-ba96-d3382245f2ad/comparator.json",
   "status": "solution-present",
-  "description": "Premise-free laws and models for the power premises of the route with Pruss's own premise. Sense-mixing control: they relate MODAL_CONTINGENCY_1, NECESSARY_2, POWER_OVER_ESSE_1 and the frame (NECESSARY_11 carrier) without a bridge premise. Establishes no premise."
+  "description": "Premise-free laws and models for the power premises of the route with Pruss's own premise. Sense-mixing control: they relate MODAL_CONTINGENCY_1, NECESSARY_2, POWER_OVER_ESSE_1 and the frame (the frame carrier, NECESSARY_11, retired as not a sense, #2242) without a bridge premise. Establishes no premise."
 }

@@ -1,0 +1,9 @@
+{
+  "id": "9122cf3c-6805-41f4-bfbb-860f76f20a05",
+  "label": "Backward preservation of the same selected-history profile",
+  "term": "backward preservation of the same selected-history profile",
+  "definition": "For every computed RetentionLink from parent to child, Selected child entails Selected parent. This is universal preservation of the same historical role along this lineage, not GivingPreservesDeterminations: reproduction is not identified with total efficient giving of participated esse and the historical profile is not assumed a pure perfection. PreservationAudit compares this universal with the absence of every selected token in the finite-origin mechanism.",
+  "basis": "stipulative",
+  "note": "Analyst formulation; attribution deferred. See docs/notes/function-history-source-scope.md. Mechanism applicability, historical-function sufficiency and source-level cognitive transfer remain separate from checked consequence. No source claim or metaphysical coherence verdict is added.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.BackwardPreservation"
+}
