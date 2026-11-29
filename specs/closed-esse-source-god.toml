@@ -28,7 +28,6 @@ premises = [
 conclusion = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
 sense_bridges = [
   { term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf" },
-  { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_1", statement_id = "6c27657f-a2bf-5c1d-963c-c154b66bfa85" },
 ]
 axioms = []
 comparator_theorems = ["sameSourceIsGodFromClosedCollections"]

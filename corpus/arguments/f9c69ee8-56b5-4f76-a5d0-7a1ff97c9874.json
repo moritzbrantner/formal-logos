@@ -12,7 +12,6 @@
   "meaning": "A second, non-numeric derivation of well-founded actual grounding (AGWF). If every actual concrete ground at w is more in esse than the actual concretum it grounds, and the same comparative MoreIn esse admits no infinite ascent among concreta existing at w, then a descending chain of actual concrete grounds would be such an ascent; so actual concrete grounding at w is well-founded. Both premises take the comparative and the respect esse as the same explicit parameters; no world, number or potential is used. Conditional consequence only; neither premise is established.",
   "definition_ids": [
     "58fee8ed-9b44-5399-95c8-5d239bea898d",
-    "008cb21a-256c-5a90-822c-acd4591d699a",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "5766de66-8a37-5b04-aa65-9eec53319f50",

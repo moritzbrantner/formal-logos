@@ -37,7 +37,6 @@
   "meaning": "Alternative witness composition: the imported QuartaVia theorem supplies the maximum from its four explicit source premises. Full-description naming and the eight pointwise attribute proofs apply to this same maximum; GodIsOne still uses the explicit GodIsMaximalInBeing premise. No First-Way motion, regress, particular excluded-middle or created-agent-identification hypothesis is used. All remaining philosophical premises are open; no source premise is proved by omitting it from this alternative.",
   "definition_ids": [
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "5766de66-8a37-5b04-aa65-9eec53319f50",
     "b412016a-43c1-5c4a-abb0-4e53d343d508",
@@ -54,7 +53,6 @@
     "88f9f6e8-997b-5f7d-afa1-c501954c3807",
     "16cf8319-84c7-5e24-9d18-5942b99c2e67",
     "53b02c11-a28b-57c2-8d2e-7e013893db7e",
-    "23e73af5-a0df-5838-9689-5899c37fdcda",
     "c8f9c2fb-8c17-5fc8-b558-4a6fad659296",
     "5f851204-5991-5e16-87f1-e8b3ed729708",
     "58e0de99-6199-5851-8e03-381bca0d44f0",
@@ -80,6 +78,14 @@
     "1aef8986-ed29-564f-9803-d812d2ff63e1",
     "002f42cb-3015-5644-80b3-d408538394e6",
     "4f1d0cf6-88ba-59e3-814d-01450c2bf282"
+  ],
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "295c9096-50b8-4ccd-960e-f833730a0774",
+      "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+    }
   ],
   "strong_version_needed": {
     "6c27657f-a2bf-5c1d-963c-c154b66bfa85": "The proof applies the grades premise at the respect verum (truth): QuartaVia.quartaVia finds a maximum in truth and only then passes to being by MostTrueIsMostBeingReading. The weak version GradesToMaximumAtBeing (e4e6b0cd) gives a maximum only in the respect esse.",

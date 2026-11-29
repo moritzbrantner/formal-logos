@@ -136,7 +136,7 @@ meaning = "What is hotter is hot, through degrees: if x is more r than y, x's de
 
 [[argument]]
 id = "GRADES-AT-BEING-FROM-NO-INFINITE-ASCENT"
-definitions = ["DEF-ACT", "DEF-ESSE", "DEF-GRADES-TO-MAXIMUM-AT-BEING", "DEF-MAXIME-ENS", "DEF-MORE-IN", "DEF-NO-INFINITE-ASCENT-IN-BEING", "DEF-SELF-EVIDENT-MARKING"]
+definitions = ["DEF-ACT", "DEF-ESSE", "DEF-GRADES-TO-MAXIMUM-AT-BEING", "DEF-MAXIME-ENS", "DEF-MORE-IN", "DEF-NO-INFINITE-ASCENT-IN-BEING", "DEF-SELF-EVIDENT-MARKING", "DEF-MAXIMUM-IN-A-PERFECTION"]
 theorem = "gradesAtBeingFromNoInfiniteAscent"
 strong_version_needed = { "7dfa068a-9974-5fcd-ba23-fac4dee2fc70" = "Well-founded induction over every being in act as to being (hWF.induction) climbs to a maximum in esse. This theorem has no Profile or world, and the beings climbed through are not known to be actual or necessary concreta. Both weak versions (78945dde among necessary concreta, c18faab2 among actual concreta at a selected world) restrict the order to such concreta.", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `∃ y, MoreIn esse y x`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity." }
 premises = ["STMT-NO-INFINITE-ASCENT-IN-BEING", "STMT-MORE-SUCH-HAS-THE-PERFECTION", "STMT-EXCLUDED-MIDDLE"]

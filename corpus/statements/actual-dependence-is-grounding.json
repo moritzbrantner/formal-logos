@@ -5,12 +5,9 @@
   "paraphrase": "OPEN analyst bridge: if an actual concretum x depends for its being on an actual concretum c, then c grounds x under the selected relation at w. One direction only: grounding is not claimed to be dependence, and dependence on absent or abstract things is not constrained.",
   "lean_declaration": "TruthCore.Causality.Round2Grounding.ActualDependenceIsGrounding",
   "definition_ids": [
-    "bf26b9b2-41ed-55b0-9557-dae90ab9b81f",
-    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
-    "008cb21a-256c-5a90-822c-acd4591d699a"
+    "bf26b9b2-41ed-55b0-9557-dae90ab9b81f"
   ],
   "disambiguation_ids": [
-    "4b02d34a-9226-5009-9ac2-3b52f4222b21",
-    "623ddbf6-9683-5361-bae4-e348a00ec680"
+    "4b02d34a-9226-5009-9ac2-3b52f4222b21"
   ]
 }

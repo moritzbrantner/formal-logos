@@ -1427,7 +1427,10 @@ entries and undeclared senses. `allowlist` regenerates
 `corpus/sense-index-allowlist.json` with `--write` and otherwise fails when it
 is stale. `ratchet --base REV` lists the entries that are no longer needed and
 fails (exit 1) when the allowlist gained an entry since REV, arguments compared
-by the uuid their key resolves to; CI's sense-index step runs it. Text,
+by the uuid their key resolves to; CI's sense-index step runs it. An entry that
+only renames a sense retired as `duplicate_of` to its target, other senses
+unchanged, is a permitted relabel listed under the retirement (#2222,
+docs/corpus-model.md "Retired senses"). Text,
 stderr and exit codes are Python's byte for byte
 (frozen in `truth/tests/golden/senses/`; the retired `scripts/truth_parity/senses.py`
 also compared the real corpus against several bases); `sense_index.py migrate`, a

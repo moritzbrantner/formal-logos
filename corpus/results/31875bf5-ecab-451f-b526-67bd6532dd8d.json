@@ -1,0 +1,11 @@
+{
+  "id": "31875bf5-ecab-451f-b526-67bd6532dd8d",
+  "label": "Grounding asymmetry from distinct nonmutual dependence and irreflexive grounding",
+  "argument_id": "b4dd7228-fe52-426e-9768-19d2a6523a83",
+  "challenge_module": "TruthCore.Results.Causality.ReflexiveDependenceScope.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ReflexiveDependenceScope.Solution",
+  "theorem": "TruthCore.Results.Causality.ReflexiveDependenceScope.actualGroundingAsymmetricViaDistinct",
+  "comparator_config": "results/31875bf5-ecab-451f-b526-67bd6532dd8d/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional support option for STMT-ACTUAL-GROUNDING-ASYMMETRIC from the grounding-to-dependence bridge, distinct nonmutuality of dependence for being and irreflexive actual grounding (#1593, #1612, #1524). It was Comparator-checked earlier under the d86e618b configuration and is now registered on its own."
+}
