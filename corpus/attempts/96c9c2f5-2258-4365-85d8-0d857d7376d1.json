@@ -23,7 +23,8 @@
     "093cc339-2688-4582-bb5c-908b239663b5",
     "e60831c7-14fd-5225-9471-060dffa50386",
     "PR-2263",
-    "PR-2271"
+    "PR-2271",
+    "PR-2300"
   ],
   "workers": [
     {
@@ -56,8 +57,8 @@
     "note": "docs/notes/psr-self-application-756.md#independent-reason-warrant-and-grounding-actuality-2026-11-29",
     "reviewed_revision": "ceaf59322ba3a2c1e3165224477fb3610476c422",
     "review": "accepted_qualified",
-    "publication": "unpublished",
-    "evidence": "Results 8158d1e1 and 2c5dc1a7 passed Comparator and NanoDa with no permitted axioms. Independent semantic challenge reviewed substantive head 8d0abd7af611de21a238c93abb2475499721357d, the exact records, source scope, note, current assessment and full proposed PR text. Its sole finding was an unsupported CONCRETE_6 link on the arbitrarily quantified grounding predicate. Repair 8a854daed2c01dcd8d71bc15f69c44d81077b5c8 removes that link through the owning spec and regenerated records without changing Lean content. The independent targeted recheck accepted the repaired head and final consequential wording with no unresolved semantic finding. This accepts formal scope and the qualified warrant judgment only, not genuine explanatory adequacy, metaphysical possibility, premise establishment or integration readiness. Remote Git objects preserve the reviewed content exactly: local initial tree 7db3175ecedc7b7448de2ff5d9063612c59dfb8f is remote f808c5609569926719318bf5f56cabe891551870; local repaired tree cb4c9b95a1f63e56e5620da5ecaad978444598f8 is remote ceaf59322ba3a2c1e3165224477fb3610476c422. The reviewed_revision names that identical repaired delivery tree; commit metadata differs. The independent reviewer confirmed that the identical-tree transport preserves acceptance at the remote repaired revision.",
+    "publication": "published",
+    "evidence": "Results 8158d1e1 and 2c5dc1a7 passed Comparator and NanoDa with no permitted axioms. Independent semantic challenge reviewed substantive head 8d0abd7af611de21a238c93abb2475499721357d, the exact records, source scope, note, current assessment and full proposed PR text. Its sole finding was an unsupported CONCRETE_6 link on the arbitrarily quantified grounding predicate. Repair 8a854daed2c01dcd8d71bc15f69c44d81077b5c8 removes that link through the owning spec and regenerated records without changing Lean content. The independent targeted recheck accepted the repaired head and final consequential wording with no unresolved semantic finding. This accepts formal scope and the qualified warrant judgment only, not genuine explanatory adequacy, metaphysical possibility, premise establishment or integration readiness. Remote Git objects preserve the reviewed content exactly: local initial tree 7db3175ecedc7b7448de2ff5d9063612c59dfb8f is remote f808c5609569926719318bf5f56cabe891551870; local repaired tree cb4c9b95a1f63e56e5620da5ecaad978444598f8 is remote ceaf59322ba3a2c1e3165224477fb3610476c422. The reviewed_revision names that identical repaired delivery tree; commit metadata differs. The independent reviewer confirmed that the identical-tree transport preserves acceptance at the remote repaired revision. Published in PR #2300; this records research publication, not merge or final CI completion.",
     "supersedes": "None. Preserves the historical #2232/#2263 decision and its original not-attempted report for 19260537; this is the later resolution of that formal obstacle. Other scoped brute-foundation and adequacy assessments remain intact."
   }
 }
