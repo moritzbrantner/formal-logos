@@ -3,6 +3,7 @@ module
 public import TruthCore.Causality.ActualizationConstituencyControls
 public import TruthCore.Results.Causality.IntentionalUnity.Solution
 public import TruthCore.Results.Causality.ActualizationConstituency.ControlProofs
+public import TruthCore.Results.Causality.ActualizationConstituency.Restatement
 
 /-! Consequences of the frozen criteria. The prior posterior-constitution
 result is reused rather than rebuilding its priority argument. Every

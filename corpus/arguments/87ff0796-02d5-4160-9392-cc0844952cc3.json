@@ -13,5 +13,17 @@
     "3d9140cf-f85a-4cb4-91de-4e527094580a",
     "baf5c3e0-e928-479e-8510-4e5c1618a603",
     "cded971a-8853-452f-90b0-71a9e97af3d5"
+  ],
+  "disambiguation_ids": [
+    "25927e54-9d77-4bb5-8bc7-fca7eefbebda"
+  ],
+  "sense_bridges": [
+    {
+      "term": "CONSTITUENT_COVERAGE",
+      "from": "ede86c49-a592-41ea-8a0d-8139a29683c0",
+      "to": "6052cb91-c307-45c8-9cba-78829f8d257b",
+      "statement_id": "1079c3d6-b0cf-47a5-8d67-0c5da0767d22",
+      "role": "conclusion"
+    }
   ]
 }

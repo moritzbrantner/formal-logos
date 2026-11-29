@@ -20,5 +20,10 @@
     "cded971a-8853-452f-90b0-71a9e97af3d5",
     "d6912ecb-aed2-411a-913e-0dab9106d910",
     "f4ac2ec2-5071-4119-9b80-cec778f2753f"
-  ]
+  ],
+  "disambiguation_ids": [
+    "25927e54-9d77-4bb5-8bc7-fca7eefbebda",
+    "5e3f4831-207d-4fff-ae48-c414e06a01c3"
+  ],
+  "sense_mixing_control": true
 }

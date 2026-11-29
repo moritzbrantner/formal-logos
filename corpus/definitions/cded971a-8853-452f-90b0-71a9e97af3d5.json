@@ -5,5 +5,5 @@
   "basis": "stipulative",
   "definition": "Each supporting factor of each eligible realizer is itself the realizer of an eligible specification. This does not identify a component with its original whole realizer. The composite inventory containing whole, left and right is closed without singleton supports. A new index alone does not justify the associated fact map or its posterior/contribution interpretation.",
   "lean_declaration": "TruthCore.Causality.ActualizationConstituency.RealizersClosedUnderSupport",
-  "note": "Analyst formulation, attribution deferred. Application to a necessary foundation is OPEN. Apply the same condition to an intellectual act and noncognitive derivative modes; mathematical probes do not certify metaphysical possibilities."
+  "note": "Stipulative analyst formulation, attribution deferred (docs/notes/actualization-constituency-grounds.md). Stipulated as the step that lifts support coverage to equality coverage; supportClosureAudit shows it re-presents equality coverage given the other support premises. A source would supply it by an inventory of a bearer's actualizers that already lists each contributing factor as a realizer."
 }

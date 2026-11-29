@@ -5,5 +5,5 @@
   "basis": "stipulative",
   "definition": "For each eligible specification, configurations agreeing on every factor in the support of its realizer have the same response. This is extensional sufficiency, not minimal support or constitutive priority. Distinct response functions may depend on the same support.",
   "lean_declaration": "TruthCore.Causality.ActualizationConstituency.SupportLocal",
-  "note": "Analyst formulation, attribution deferred. Application to a necessary foundation is OPEN. Apply the same condition to an intellectual act and noncognitive derivative modes; mathematical probes do not certify metaphysical possibilities."
+  "note": "Stipulative analyst formulation, attribution deferred (docs/notes/actualization-constituency-grounds.md). Stipulated as the extensional half of the support proposal. A source would supply it by an account on which a power's or act's manifestations are fixed by the factors it actually contributes from; its availability for a necessary foundation, whose probes are analytical, is OPEN."
 }

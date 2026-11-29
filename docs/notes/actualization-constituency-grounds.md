@@ -31,7 +31,9 @@ Comparator and independent NanoDa checks. The older
 [posterior-constitution result](../../corpus/results/697e2177-62a3-4c3c-b7c3-c4032f2bcf7a.json)
 and [identity/ranking result](../../corpus/results/28f1b4f2-2468-4382-99ae-97498f1a98e0.json)
 are reused. These checks certify the formal consequences; their philosophical
-applications remain the explicitly stated obligations below.
+applications remain the explicitly stated obligations below. The root
+application restates its conclusion in the sense of #2190 (§7), so it is
+connected to `f4180d0c` without supporting it.
 
 ## 1. What actualization can establish
 
@@ -291,6 +293,32 @@ or necessity nor identifies the source's being with an operation's actuality.
 The supplied ontic profiles and target interpretation require a coherent
 application; the formal consequence does not establish that alignment.
 
+**The bundle restates its conclusion (#2190).** No record fixes the
+presentation `D`; it is representation apparatus. With `D` and its carrier
+types existentially closed and the two priority properties held fixed,
+[`presentationIffRootsSimple`](../../TruthCore/Results/Causality/ActualizationConstituency/Restatement.lean)
+proves that the six presentation premises hold exactly when every actual root
+is constitutively simple. It has three side conditions: the constituent carrier
+is inhabited, each actual root has a real constituent, and each actual root's
+existence fact strictly explains some fact. The converse witness is an intended
+model of the recorded meaning of `Presentation` (definition `d9b8c61c`). Its target is the
+root's own existence fact. Its single specification is a posterior fact (an
+idea or a derivative mode) realized by the root's sole constituent. Its
+contributing-factor supports are empty and its responses constant, as
+`SimpleSupportConstancyLaw` shows any simple-root model of the bundle must be.
+Detectability and closure hold vacuously, and contribution is guarded by
+distinctness from the whole. No part of the recorded meaning of `D` excludes
+this witness, so the case differs from `5ae23956` (#2202). The coverage and
+closure audits already show the same thing step by step.
+
+Result `8352638b` therefore carries a `restates_conclusion` marker that cites
+this lemma, and bind-check verifies the marker. The frontier treats it like a
+transcription: `f4180d0c` closes through it only by rule (d), once all eight
+premises are closed, and it stays an open premise until then. The derivation
+still identifies the obligations that a non-restating route would have to
+meet, namely an independently fixed presentation whose coverage, closure and
+probe scope are warranted without assuming simplicity.
+
 The role and coverage diagnostics are linked as tests of the existing
 simplicity and cognition routes. They supply no derivation of `d1fb6414` or
 `3b40009e`, and no change to the in-root purity obligation. In particular,
@@ -329,9 +357,10 @@ More specific tests are available:
    `d1fb6414`, `3b40009e`, or the non-real-containment criterion supplies no
    additional reason.
 
-The verified root application supplies a conditional support option for
-`f4180d0c` under the complete declared bundle. Its application premises remain
-open. The recognition and cognition
+The verified root application derives `f4180d0c` from the complete declared
+bundle, but with the presentation free that bundle restates the conclusion
+(§7). It is therefore no conditional support option, and `f4180d0c` stays
+open. Its application premises remain open as well. The recognition and cognition
 targets, actual-root apprehension, and the pure-perfection applications remain open. A new matched
 consistency table, a larger object inventory, or another name for coverage
 would not answer these tests.
@@ -347,12 +376,12 @@ semantic challenge accepted the complete synthesis with qualifications after
 the constancy restriction was exposed. The attempt records the precise
 reviewed revision, identical publication tree, and scope of that acceptance.
 
-The computed frontier adds one conditional support option. It changes
-`f4180d0c` from `bare` to `closed` in the repository's derivability
-classification and places its eight explicit inputs on the reaching-root
-`bare` frontier. This is conditional proof progress, not establishment of
-those inputs or of the philosophical application. Recognition, cognition,
-and pure-perfection conclusions receive no discharge. The separate full-root
-library exporter and delivered-head integration checks remain CI's scope.
-This branch is intentionally unmerged and is not reconciled with concurrent
-investigations.
+The independent semantic challenge of 2026-11-29 required a #2190
+adjudication of the root application, and the restatement marker of §7 is its
+repair. With the marker the computed frontier no longer closes `f4180d0c`
+through this result. `f4180d0c` stays an open premise, and the result's
+provenance is `restates_conclusion` (connected only). Its eight explicit inputs
+reach the root only through this restating argument. Recognition, cognition
+and pure-perfection conclusions receive no discharge. The audits, controls and
+role results are placed diagnostics, and each `tests` note says which premise
+or step of which route it calibrates.
