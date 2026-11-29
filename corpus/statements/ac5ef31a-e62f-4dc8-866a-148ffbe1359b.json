@@ -1,0 +1,18 @@
+{
+  "id": "ac5ef31a-e62f-4dc8-866a-148ffbe1359b",
+  "label": "One-step recombination holds at every observation cutoff for the fixed selector",
+  "paraphrase": "Analyst formulation, attribution deferred. For one fixed selector of complete Boolean traces and every cutoff n: any selector-admitted trace that is true through n can be copied through any time m at or after n and continued at m+1 by either Boolean value, by a trace the same selector admits. This is #1874's OneStepRich at every cutoff. It includes neither prefix closure nor any claim that real histories recombine.",
+  "lean_declaration": "TruthCore.Explanation.NextValueExposure.OneStepRichAtEveryCutoff",
+  "definition_ids": [
+    "fd590c5f-56a2-44b3-8bd4-5e832572d3c3",
+    "1e04df16-fe72-467a-bc25-785f0e94fc70"
+  ],
+  "disambiguation_ids": [
+    "b6e7ec07-9a8e-51c4-a9f8-c9b8e9922ac5"
+  ],
+  "connection_plan": {
+    "target_statement_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+    "missing_bridge": "Derive one-step recombination of admitted histories at fixed evidence from the brute-contingency rival of the local existence PSR, or from a premise that rival accepts.",
+    "blocker": "Brute existence of one contingent being neither gives nor excludes recombination of later histories: the #1913 capacity-one control keeps a brute founder with a fixed population, and #1874's stable selector is closed but not rich. A modal recombination principle with real scope is needed and is unwarranted so far (attempt 6d1c811e)."
+  }
+}

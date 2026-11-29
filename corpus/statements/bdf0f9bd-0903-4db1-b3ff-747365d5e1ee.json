@@ -1,0 +1,18 @@
+{
+  "id": "bdf0f9bd-0903-4db1-b3ff-747365d5e1ee",
+  "label": "At every observation cutoff the fixed selector admits both values at the next coordinate",
+  "paraphrase": "Analyst formulation, attribution deferred. For one fixed selector of complete Boolean traces and every cutoff n, for each Boolean value b some selector-admitted trace that is true through n has value b at n+1. This is #1927's BitRich at k = n+1 at every cutoff. Because the selector is fixed, it also gives both values at every later coordinate after each cutoff (the witness for k comes from cutoff k-1; controls conjunct 7), but not arbitrary joint patterns of several coordinates.",
+  "lean_declaration": "TruthCore.Explanation.NextValueExposure.NextValueRich",
+  "definition_ids": [
+    "a54be3d2-c9ea-4fcc-8f11-0bfefec3671a",
+    "1e04df16-fe72-467a-bc25-785f0e94fc70"
+  ],
+  "disambiguation_ids": [
+    "b6e7ec07-9a8e-51c4-a9f8-c9b8e9922ac5"
+  ],
+  "connection_plan": {
+    "target_statement_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+    "missing_bridge": "Show that the brute-contingency rival of the local existence PSR admits, after the same record, histories with opposite next values at every cutoff.",
+    "blocker": "Bruteness of one contingent being neither gives nor excludes opposite admitted successors at fixed evidence; the #1913 capacity-one control keeps a brute founder with a fixed population (attempt 6d1c811e)."
+  }
+}
