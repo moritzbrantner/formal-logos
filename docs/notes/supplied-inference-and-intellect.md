@@ -45,8 +45,8 @@ port distinguish them. This is more specific than a claim about mere output
 agreement: the point of divergence and the relevant intervention are explicit.
 It remains a test of a contribution slot, not a person's whole belief.
 
-`constitution` joins this selected successful inference to actual event
-records. It reuses `JointGroups.Exercise`, `ExerciseContribution.Step`,
+`constitution` supplies stipulated event records for one selected successful
+matched-input case. It reuses `JointGroups.Exercise`, `ExerciseContribution.Step`,
 `Realized` and `Credit`, and the source/effect `CausalityFrame` and root
 profile from `IntentionalExemplarExtension.Control`. The source supplies both
 constitution and premises. The recipient's constitution enables its

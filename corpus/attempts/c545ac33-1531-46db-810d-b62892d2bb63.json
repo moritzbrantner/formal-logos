@@ -13,7 +13,8 @@
   "evidence": [
     "5ac90bb6-aa98-4892-9aff-f157cb15feac",
     "03ef1cfa-bd4e-4e97-a2bc-279007115e87",
-    "PR-2249"
+    "PR-2249",
+    "PR-2258"
   ],
   "workers": [
     {
@@ -22,6 +23,14 @@
       "model": "gpt-6.2-astra",
       "effort": "high",
       "date": "2026-11-29"
+    },
+    {
+      "role": "review",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "date": "2026-11-29",
+      "pr": "PR-2258"
     }
   ],
   "current_assessment": {
@@ -34,10 +43,10 @@
     "assessment": "The concrete rule-processing and source-coverage tests clarify how a recipient-owned operation can fall wholly within the modeled source account without belonging to the source. They neither realize genuine apprehension nor exclude its higher source mode, and therefore do not refute intellectual-perfection preservation. The strongest noncognitive account retains source-owned manifestation with recipient-owned realization; its semantic application is open. The affirmative causal-adequacy principle retains its direct rationale but is not derived from productive coverage. No new comparative victory or unconditional route to 29818edd is established.",
     "next_test": "Identify a mode-neutral realization criterion for the same positive content of apprehension in one supported cognitive act, then test whether a wholly source-supplied recipient constitution satisfies it without source-owned apprehension. A new source-noesis switch, correct output circuit or renamed preservation condition would not discriminate.",
     "note": "docs/notes/supplied-inference-and-intellect.md#surviving-rival-and-the-precise-blocker",
-    "reviewed_revision": "76f219fcd23ac709dc4fe2d530c7294150d932c7",
-    "review": "unreviewed",
-    "publication": "unpublished",
-    "evidence": "Proposed bounded outcome; independent semantic challenge and final binding/Comparator/NanoDa verification pending. The two Solution theorems compile.",
+    "reviewed_revision": "37463928e3295e24c760ef318c536cf15d0023b1",
+    "review": "accepted_qualified",
+    "publication": "published",
+    "evidence": "Fresh independent semantic challenge accepted the complete proposed outcome at local deb0368317df4d1c819d5561d54cb1b3cd9821fd, identical content tree 6b6941936b3bb6e7cd69991190a4af7edfb67331 to published 37463928e3295e24c760ef318c536cf15d0023b1. No P1/P2 findings. Qualification: the event fixture is a supplied interpretation of one successful matched input, not a compiled implementation bridge from Input/recommendation/routed or a realization of apprehension. The reviewer's exact nonblocking sentence clarification was adopted in the subsequent metadata/documentation commit. Both new results passed focused Lean, binding, Comparator and independent NanoDa. Sense preflight, corpus/attribution/connectivity/placement, batch regeneration, bundle audit/tests, generated imports/docs, preflight and diff hygiene passed; computed frontier-diff says no change. Draft PR-2258 remains independent and unmerged. Full aggregate build and sense-inclusion regeneration remain with hosted CI.",
     "supersedes": "None. Extends PR-2249 and earlier source-intellect controls without replacing their assessments or integrating their unmerged changes."
   }
 }
