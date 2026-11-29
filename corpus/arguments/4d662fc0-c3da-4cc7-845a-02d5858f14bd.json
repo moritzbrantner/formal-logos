@@ -24,14 +24,6 @@
     "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
     "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"
   ],
-  "sense_bridges": [
-    {
-      "term": "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY",
-      "from": "2e064a7b-b29f-4f0b-8978-782674012d86",
-      "to": "57356a7a-ed0a-478f-abfc-2d47dd631135",
-      "statement_id": "2b20b5af-d653-56ba-8001-35903fb3d1ea"
-    }
-  ],
   "strong_version_needed": {
     "dd41c165-129a-59d3-84ce-bd13c0944901": "The selected-world instance does not suffice (Control.lateSupport), and whether an intermediate scope (supporters at accessible or admitted worlds only) suffices is untested: the supporter is found at another world and must be necessary to exist at w. In Control.lateSupport of the NecessarySupportActualScope batch the selected-world instance holds with reflexive access and no novel edge while J1 and coverage fail."
   }
