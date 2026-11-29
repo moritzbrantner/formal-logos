@@ -19,6 +19,9 @@ theorem supportCoverage : SupportCoverageLaws := by
 theorem supportClosureAudit : SupportClosureAuditLaw := by
   sorry
 
+theorem simpleSupportConstancy : SimpleSupportConstancyLaw := by
+  sorry
+
 theorem uniformRoles : UniformRoleLaw := by
   sorry
 

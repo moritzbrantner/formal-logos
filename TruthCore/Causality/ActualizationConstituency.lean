@@ -157,6 +157,21 @@ def SupportClosureAuditLaw : Prop :=
       (RealizersClosedUnderSupport eligible realize support ↔
         RealizersCoverConstituents real b eligible realize)
 
+/-- A scope cost of the support proposal: a simple bearer with a presented
+real whole has no proper real supports. Locality then makes each eligible
+response constant across ALL supplied probes. Distinct roles may still have
+distinct constants. A root application must hold recipient/respect variation
+fixed in the probe carrier, or represent it in the role index. The active
+indexed controls do not satisfy this stronger support bundle. -/
+def SimpleSupportConstancyLaw : Prop :=
+  ∀ (B A C S V O : Type) (real : B → A → Prop) (b : B) (whole : A)
+      (eligible : Set C) (realize : C → A) (support : A → Set A)
+      (state : S → A → V) (response : S → C → O),
+    ConstitutivelySimple real b → WholePresented real b whole eligible realize →
+    ProperSupports real b whole eligible realize support →
+    SupportLocal eligible realize support state response →
+      ∀ c ∈ eligible, ∀ s t, response s c = response t c
+
 /-- A proposed account retains its formal/relational index explicitly. One
 uniform evaluation rule takes a realizer and that index. This is exact response
 adequacy for the represented profiles, not explanatory adequacy simpliciter. -/
