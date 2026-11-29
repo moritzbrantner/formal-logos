@@ -118,6 +118,7 @@ public import TruthCore.Causality.EsseCauseEfficiencyPriority
 public import TruthCore.Causality.EsseCausePriority
 public import TruthCore.Causality.EsseReception
 public import TruthCore.Causality.EsseReceptionDefinitionFork
+public import TruthCore.Causality.EsseSupportFirstOrder
 public import TruthCore.Causality.EssentialPower
 public import TruthCore.Causality.EternityDefinitionFork
 public import TruthCore.Causality.EventIdentityProfiles

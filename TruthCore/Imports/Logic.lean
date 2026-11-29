@@ -46,6 +46,7 @@ public import TruthCore.Logic.FallibleCorrection
 public import TruthCore.Logic.FinerContentCriterion
 public import TruthCore.Logic.FiniteInformation
 public import TruthCore.Logic.FiniteValidationLogic
+public import TruthCore.Logic.FirstOrderFamily
 public import TruthCore.Logic.FirstPersonWitness
 public import TruthCore.Logic.FirstPrincipleControls
 public import TruthCore.Logic.FirstPrincipleRoles

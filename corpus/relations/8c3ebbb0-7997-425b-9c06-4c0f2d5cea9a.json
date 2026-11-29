@@ -1,0 +1,10 @@
+{
+  "id": "8c3ebbb0-7997-425b-9c06-4c0f2d5cea9a",
+  "label": "Test by the first-order boundary for well-founded present existential support",
+  "subject_kind": "result",
+  "subject_id": "f21fc96e-960a-44f9-af93-0d1167d72f11",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "47a97912-335f-52f7-a715-63592368f0fe",
+  "note": "Tests what first-order content over the support relation alone can carry of this premise: its first-order shadow is independent of no self-support and of strict order, and no first-order theory in that language has exactly the well-founded interpretations as models. A derivation of the premise must therefore use vocabulary beyond the support relation (a rank, a well-ordered clock, local finiteness) or a non-first-order principle; finite countermodel search cannot separate it from strict order."
+}

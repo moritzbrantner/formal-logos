@@ -1,0 +1,16 @@
+{
+  "id": "ebdcd308-4552-4749-a8de-1eaa54001866",
+  "label": "First-order boundary of well-founded present existential support in the one-relation language",
+  "paraphrase": "In Mathlib's first-order semantics for the language with one binary relation R, read on the beings existing at w₀ as direct existential support: (1) the open premise well-founded present existential support holds exactly when the interpreted relation is well-founded; (2) the source sentence ∃x ∀y ¬R(y, x) (some existing being has no existing direct supporter) is independent of irreflexivity, with the one-point model and the finite two-cycle as witnesses; (3) it is independent of irreflexivity plus transitivity, with the one-point model and the infinite descending ℕ chain; (4) every finite nonempty model of irreflexivity plus transitivity satisfies it; (5) by Mathlib's compactness theorem, no first-order theory in this language has exactly the well-founded interpretations as its models. Model-class facts about formal interpretations only: they assert neither the premise nor its negation, nor metaphysical possibility of a regress; the expressivity limit concerns this language, not a language with an ℕ-valued rank or a well-ordered clock, nor a second-order reading.",
+  "lean_declaration": "TruthCore.Causality.EsseSupportFirstOrder.SupportPremiseFirstOrderBoundary",
+  "definition_ids": [
+    "c88574d8-2c6a-4307-af48-65257432ff5e",
+    "8b373f5d-308c-4876-a7da-d97cf29001b4",
+    "1a638b80-eda1-4eda-84b3-c3240c08571f",
+    "6af245c0-b443-51b1-a98e-4e8f8fc7bf3e",
+    "b242943a-34cc-582d-8c38-c1203b9d2c91"
+  ],
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6"
+  ]
+}
