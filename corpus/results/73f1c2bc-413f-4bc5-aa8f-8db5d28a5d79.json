@@ -1,0 +1,11 @@
+{
+  "id": "73f1c2bc-413f-4bc5-aa8f-8db5d28a5d79",
+  "label": "Stance discipline from opposite admitted next values at every cutoff",
+  "argument_id": "e57a18dc-d7e7-4d6f-a8f1-2da00b276ccc",
+  "challenge_module": "TruthCore.Results.Explanation.NextValueExposure.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.NextValueExposure.Solution",
+  "theorem": "TruthCore.Results.Explanation.NextValueExposure.disciplineFromNextValue",
+  "comparator_config": "results/73f1c2bc-413f-4bc5-aa8f-8db5d28a5d79/comparator.json",
+  "status": "solution-present",
+  "description": "Generalizes #1808's internalDiscipline from the two fixed histories on and delayedFailure (n+1) to any selector admitting both next values at every cutoff: the strict norm evaluates every method and policy on the observed record, so one admitted next value defeats each strict claim, and Norm.selfApplication gives the discipline. Registers the remainder of the #1874 Lean-only adapter to #1808 at the weakest input found. Not a re-presentation: with no claim entitled, the empty selector satisfies the conclusion but not the premise (controls conjunct 6). Establishes no premise."
+}

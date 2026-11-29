@@ -2,7 +2,7 @@
   "challenge_module": "TruthCore.Results.Explanation.NextValueExposure.Challenge",
   "solution_module": "TruthCore.Results.Explanation.NextValueExposure.Solution",
   "theorem_names": [
-    "TruthCore.Results.Explanation.NextValueExposure.disciplineFromRecombination"
+    "TruthCore.Results.Explanation.NextValueExposure.disciplineFromNextValue"
   ],
   "permitted_axioms": [
     "propext",

@@ -1,0 +1,22 @@
+{
+  "id": "94a642e3-6a87-437c-a853-af15403354f3",
+  "label": "Opposite admitted next values from populated one-step recombination at every cutoff",
+  "premise_statement_ids": [
+    "e82b6532-9043-4fca-b879-e41f26832d2f",
+    "ac5ef31a-e62f-4dc8-866a-148ffbe1359b"
+  ],
+  "conclusion_statement_id": "bdf0f9bd-0903-4db1-b3ff-747365d5e1ee",
+  "inference_ids": [
+    "d674e9f2-54c0-49ca-89c9-5406e528db5a"
+  ],
+  "meaning": "At each cutoff, #1874's recombinationFork turns population and one-step recombination into finite richness, and #1927's exposureCertificate turns that into adjacent-pair richness and then both values at n+1. Prefix closure and whole-suffix richness are not used (controls conjunct 3). Not a re-presentation: #1808's single-failure selector has both next values at every cutoff while one-step recombination fails (conjunct 4). Establishes neither premise; the bridge from brute contingency to recombination is open.",
+  "definition_ids": [
+    "1e04df16-fe72-467a-bc25-785f0e94fc70",
+    "a54be3d2-c9ea-4fcc-8f11-0bfefec3671a",
+    "c2bcaf58-7f0a-4712-a515-fad66746d9a6",
+    "fd590c5f-56a2-44b3-8bd4-5e832572d3c3"
+  ],
+  "disambiguation_ids": [
+    "b6e7ec07-9a8e-51c4-a9f8-c9b8e9922ac5"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "01b9663a-607a-47af-b0ea-9f603b357bcf",
+  "label": "Stance discipline from opposite admitted next values at every cutoff (inference)",
+  "input_statement_ids": [
+    "bdf0f9bd-0903-4db1-b3ff-747365d5e1ee"
+  ],
+  "output_statement_id": "eedb8731-8d03-4a54-ae23-09ccd058a169",
+  "rule": "Each strict forecast or policy fails on one of two admitted opposite next values; then the strict norm's self-application",
+  "meaning": "Generalizes #1808's internalDiscipline from the two fixed histories on and delayedFailure (n+1) to any selector admitting both next values at every cutoff: the strict norm evaluates every method and policy on the observed record, so one admitted next value defeats each strict claim, and Norm.selfApplication gives the discipline. Registers the remainder of the #1874 Lean-only adapter to #1808 at the weakest input found. Not a re-presentation: with no claim entitled, the empty selector satisfies the conclusion but not the premise (controls conjunct 6). Establishes no premise.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -76,16 +76,19 @@ theorem nextValue_of_recombination (allowed : Trace → Prop)
   exact cert.2.2.2.1 allowed n (cert.2.2.2.2 allowed n (populated n) (step n))
     (n+1) (Nat.le_refl _)
 
-/-- The registered composition: the #1808 stance discipline for any selector
-that is populated and one-step rich at every cutoff, for every supplied
-entitlement predicate. Prefix closure is not used. -/
-theorem disciplineFromRecombination (allowed : Trace → Prop)
-    (entitled : Claim → Prop)
-    (populated : PopulatedAtEveryCutoff allowed)
-    (step : OneStepRichAtEveryCutoff allowed) :
+/-- Registered step 1: next-value richness gives the #1808 stance discipline
+for every supplied entitlement predicate. -/
+theorem disciplineFromNextValue (allowed : Trace → Prop)
+    (entitled : Claim → Prop) (rich : NextValueRich allowed) :
     SelectorStanceDiscipline allowed entitled :=
-  discipline_of_nextValue allowed
-    (nextValue_of_recombination allowed populated step) entitled
+  discipline_of_nextValue allowed rich entitled
+
+/-- Registered step 2: population and one-step recombination at every cutoff
+give next-value richness. Prefix closure is not used. -/
+theorem nextValueFromRecombination (allowed : Trace → Prop)
+    (populated : PopulatedAtEveryCutoff allowed)
+    (step : OneStepRichAtEveryCutoff allowed) : NextValueRich allowed :=
+  nextValue_of_recombination allowed populated step
 
 private theorem prefix_admitted (n : Nat) (f : Trace)
     (hpre : ∀ i, i < n+1 → f i = true) :
@@ -152,7 +155,8 @@ private theorem single_not_step (n : Nat) : ¬ OneStepRich singleFailureClass n 
 
 theorem controls : Controls := by
   refine ⟨discipline_of_nextValue, nextValue_of_recombination,
-    ⟨?_, notOn_step, ?_, ?_⟩, ⟨?_, single_not_step⟩, ?_, ?_⟩
+    ⟨?_, notOn_step, ?_, ?_⟩, ⟨fun n b => single_rich n b, ?_, single_not_step⟩,
+    ⟨?_, ?_⟩, ⟨?_, ?_⟩⟩
   · exact fun n => ⟨_, cut_admitted n⟩
   · intro entitled both
     exact (both 0).1.2 rfl
@@ -165,5 +169,9 @@ theorem controls : Controls := by
       (fun n b => single_rich n b) entitled
   · exact fun n => (TruthCore.Results.Explanation.NoFoundationLawChaos.recombinationFork.2.2.2.2.1 n).1
   · exact fun n => (TruthCore.Results.Explanation.NoFoundationLawChaos.recombinationFork.2.2.2.2.1 n).2.1
+  · exact ⟨fun _ c h => h, fun ⟨_, h⟩ => h.elim⟩
+  · intro rich
+    obtain ⟨f, hf, _⟩ := rich 0 true
+    exact hf.2
 
 end TruthCore.Results.Explanation.NextValueExposure

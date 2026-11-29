@@ -21,14 +21,18 @@ open TruthCore.Explanation.NextValueExposure
 open TruthCore.Results.Explanation.NoFoundationLawChaos.Adapters (selectorStance)
 open TruthCore.Logic.SelfApplication
 
-/-- The registered composition: the #1808 stance discipline for any selector
-that is populated and one-step rich at every cutoff, for every supplied
-entitlement predicate. Prefix closure is not used. -/
-theorem disciplineFromRecombination (allowed : Trace → Prop)
-    (entitled : Claim → Prop)
-    (populated : PopulatedAtEveryCutoff allowed)
-    (step : OneStepRichAtEveryCutoff allowed) :
+/-- Registered step 1: next-value richness gives the #1808 stance discipline
+for every supplied entitlement predicate. -/
+theorem disciplineFromNextValue (allowed : Trace → Prop)
+    (entitled : Claim → Prop) (rich : NextValueRich allowed) :
     SelectorStanceDiscipline allowed entitled := by
+  sorry
+
+/-- Registered step 2: population and one-step recombination at every cutoff
+give next-value richness. Prefix closure is not used. -/
+theorem nextValueFromRecombination (allowed : Trace → Prop)
+    (populated : PopulatedAtEveryCutoff allowed)
+    (step : OneStepRichAtEveryCutoff allowed) : NextValueRich allowed := by
   sorry
 
 theorem controls : Controls := by

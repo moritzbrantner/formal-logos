@@ -1,8 +1,9 @@
 # #2103 slice 1: the owner's metaphysical-explosion chain (#1867/#1874/#1927)
 # from recombination to the #1808 stance discipline. Registers the Lean-only
 # adapter `selector_internalDiscipline` (NoFoundationLawChaos.Adapters, audit
-# class c in #2105) at the weakest inputs found: populated one-step
-# recombination at every cutoff, without #1874's prefix closure. The upstream
+# class c in #2105) in two steps: populated one-step recombination at every
+# cutoff gives opposite admitted next values, which alone give the stance
+# discipline; #1874's prefix closure is not used. The upstream
 # bridge from brute contingency (denial of 608a262d) to recombination stays
 # open (attempt 6d1c811e). Analyst formulations, attribution deferred; no
 # source claim.
@@ -49,21 +50,42 @@ target_statement_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
 missing_bridge = "Turn the stance discipline into a reason against the brute-contingency rival of the local existence PSR: the rival must accept the admitted alternatives and its own strict guarantee norm, and the discipline must bear on its epistemic standing."
 blocker = "The rival is not shown to admit the alternatives (the recombination bridge above) or to endorse the strict guarantee norm; a fallible or externalist entitlement standard avoids the discipline (#1808 openControls, attempt c3d8f7e1)."
 
+[[statement]]
+id = "At every observation cutoff the fixed selector admits both values at the next coordinate"
+lean = "NextValueRich"
+definitions = ["a54be3d2-c9ea-4fcc-8f11-0bfefec3671a", "1e04df16-fe72-467a-bc25-785f0e94fc70"]
+disambiguations = ["b6e7ec07-9a8e-51c4-a9f8-c9b8e9922ac5"]
+paraphrase = "Analyst formulation, attribution deferred. For one fixed selector of complete Boolean traces and every cutoff n, for each Boolean value b some selector-admitted trace that is true through n has value b at n+1. This is #1927's BitRich at k = n+1 at every cutoff. It says nothing about later coordinates or joint patterns."
+
+[statement.connection_plan]
+target_statement_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+missing_bridge = "Show that the brute-contingency rival of the local existence PSR admits, after the same record, histories with opposite next values at every cutoff."
+blocker = "Bruteness of one contingent being neither gives nor excludes opposite admitted successors at fixed evidence; the #1913 capacity-one control keeps a brute founder with a fixed population (attempt 6d1c811e)."
+
 [[argument]]
-id = "Stance discipline from populated one-step recombination at every cutoff"
-theorem = "disciplineFromRecombination"
-premises = ["At every observation cutoff the fixed selector admits a history matching the recorded prefix", "One-step recombination holds at every observation cutoff for the fixed selector"]
+id = "Stance discipline from opposite admitted next values at every cutoff"
+theorem = "disciplineFromNextValue"
+premises = ["At every observation cutoff the fixed selector admits both values at the next coordinate"]
 conclusion = "The selector's stance cannot both endorse its strict guarantee norm and hold a strict entitlement"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
-rule = "Finite richness from #1874, next-value richness from #1927, then the strict norm's self-application against opposite next values"
-meaning = "Registers the #1874 Lean-only adapter to #1808 at weaker inputs. At each cutoff, #1874's recombinationFork turns population and one-step recombination into finite richness; #1927's exposureCertificate turns that into both values at n+1. Every strict forecast or policy then fails on one admitted next value, and Norm.selfApplication gives the discipline. Prefix closure and whole-suffix richness are not used (controls conjunct 3). Not a re-presentation: #1808's single-failure selector satisfies the conclusion for every entitlement predicate while one-step recombination fails (conjunct 4). Establishes neither premise; the bridge from brute contingency to recombination is open."
+rule = "Each strict forecast or policy fails on one of two admitted opposite next values; then the strict norm's self-application"
+meaning = "Generalizes #1808's internalDiscipline from the two fixed histories on and delayedFailure (n+1) to any selector admitting both next values at every cutoff: the strict norm evaluates every method and policy on the observed record, so one admitted next value defeats each strict claim, and Norm.selfApplication gives the discipline. Registers the remainder of the #1874 Lean-only adapter to #1808 at the weakest input found. Not a re-presentation: with no claim entitled, the empty selector satisfies the conclusion but not the premise (controls conjunct 6). Establishes no premise."
+
+[[argument]]
+id = "Opposite admitted next values from populated one-step recombination at every cutoff"
+theorem = "nextValueFromRecombination"
+premises = ["At every observation cutoff the fixed selector admits a history matching the recorded prefix", "One-step recombination holds at every observation cutoff for the fixed selector"]
+conclusion = "At every observation cutoff the fixed selector admits both values at the next coordinate"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Finite richness from #1874's recombinationFork, then pair and one-bit richness from #1927's exposureCertificate at k = n+1"
+meaning = "At each cutoff, #1874's recombinationFork turns population and one-step recombination into finite richness, and #1927's exposureCertificate turns that into adjacent-pair richness and then both values at n+1. Prefix closure and whole-suffix richness are not used (controls conjunct 3). Not a re-presentation: #1808's single-failure selector has both next values at every cutoff while one-step recombination fails (conjunct 4). Establishes neither premise; the bridge from brute contingency to recombination is open."
 
 [[statement]]
 id = "Recombination-to-discipline composition: weakest inputs, idle closure and re-presentation controls"
 lean = "Controls"
 definitions = ["c2bcaf58-7f0a-4712-a515-fad66746d9a6", "fd590c5f-56a2-44b3-8bd4-5e832572d3c3", "a54be3d2-c9ea-4fcc-8f11-0bfefec3671a", "1e04df16-fe72-467a-bc25-785f0e94fc70", "DEF-SELF-APPLICATION-NORM"]
 disambiguations = ["b6e7ec07-9a8e-51c4-a9f8-c9b8e9922ac5"]
-paraphrase = "Five facts about the stated formal interpretation. (1) If both Boolean values occur at n+1 among admitted histories at every cutoff n, the selector stance discipline holds for every entitlement predicate. (2) Population and one-step recombination at every cutoff give that next-value richness. (3) The selector excluding only uninterrupted truth is populated and one-step rich at every cutoff, yet never admits uninterrupted truth, so #1808's two-successor premise and whole-suffix richness fail for it: prefix closure is not needed for the discipline. (4) The selector admitting uninterrupted truth and single permanent failures satisfies the discipline for every entitlement predicate while one-step recombination fails at every cutoff, so the conclusion does not give back the premises. (5) The unrestricted selector satisfies both premises."
+paraphrase = "Six facts about the stated formal interpretation. (1) If both Boolean values occur at n+1 among admitted histories at every cutoff n, the selector stance discipline holds for every entitlement predicate. (2) Population and one-step recombination at every cutoff give that next-value richness. (3) The selector excluding only uninterrupted truth is populated and one-step rich at every cutoff, yet never admits uninterrupted truth, so #1808's two-successor premise and whole-suffix richness fail for it: prefix closure is not needed for the discipline. (4) The selector admitting uninterrupted truth and single permanent failures has both next values at every cutoff, and so satisfies the discipline for every entitlement predicate, while one-step recombination fails at every cutoff: next-value richness does not give back the recombination premises. (5) The unrestricted selector satisfies population and one-step recombination at every cutoff. (6) With no claim entitled, the selector admitting nothing satisfies the discipline but lacks next-value richness: the discipline does not give back next-value richness."
 
 [statement.connection_plan]
 target_statement_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
@@ -77,7 +99,7 @@ premises = []
 conclusion = "Recombination-to-discipline composition: weakest inputs, idle closure and re-presentation controls"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Self-apply the strict norm against opposite next values; construct the not-on and single-failure selectors; reuse recombinationFork for the unrestricted selector"
-meaning = "Premise-free controls for the registered composition. The not-on selector shows prefix closure idle; #1808's single-failure selector is the re-presentation probe witness; the unrestricted selector gives nonvacuity. All conjuncts concern selectors of Boolean traces, not real possibility or warrant."
+meaning = "Premise-free controls for the two registered steps. The not-on selector shows prefix closure idle; #1808's single-failure selector is the re-presentation probe witness for step 2 and the empty selector with nothing entitled for step 1; the unrestricted selector gives nonvacuity. All conjuncts concern selectors of Boolean traces, not real possibility or warrant."
 
 [[relation]]
 id = "Recombination-to-discipline controls test the stance discipline composition"
