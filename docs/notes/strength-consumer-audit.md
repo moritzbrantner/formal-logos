@@ -332,7 +332,13 @@ Owner-approved follow-up (#1517, #1519): add new sibling arguments that prove th
 - the respect argument `esse` is dropped from each application of the hypothesis;
 - calls to other copied declarations point to the copies.
 
-A Lean check compares each copy with its original. For all 66 public copies, every binder and the conclusion are definitionally equal, except that the strong binder is replaced by the weak one.
+A statement-level Lean check (scratch, not committed) compares each copy's type with its original's. It certifies "same statement, weaker binder at the same instance", not "same proof"; proofs are not compared. For all 66 public copies:
+- every other binder and the conclusion are definitionally equal;
+- each strong binder became a `CauseOfBeingIsMoreInBeing` binder whose implicit types, `CausesIn` and `MoreIn` arguments are definitionally equal to the strong binder's;
+- its respect slot is the original theorem's own `esse` binder (`F.esse` for the frame-based theorems), except in the helper `causesRaiseDegree`, where it is `r`; the only use of that helper instantiates `r := esse`;
+- neither the copy's type nor its proof mentions d5a94eb1.
+
+An independent diff of ten copies against their originals showed only the binder type, the dropped `esse` at applications, and redirects to sibling copies.
 
 **Registered results.** Fifteen siblings are registered, verified by Comparator and NanoDa, and bound by bind-check. Their originals, by id, are listed in the re-route status above. One of them, `8efe604b` (sibling of `fa24c576`), is a new root route.
 
@@ -360,21 +366,26 @@ A Lean check compares each copy with its original. For all 66 public copies, eve
 
 **Direct prima facie warrant of the weak premise cffad050** ("a distinct cause of a thing's being is more in being than it").
 
-- *Scope.* Only distinct causes of being: CausesIn c x esse, CAUSE_2 at esse, with "more in being" the primitive MORE_1 at esse. Causes of other perfections, instruments and causes of becoming fall outside it, on the open reading of DISAMB-BECOMING-BEING-CAUSE.
+- *Scope.* Only distinct causes of being: CausesIn c x esse, CAUSE_2 at esse, with "more in being" the primitive MORE_1 at esse. Causes of other perfections, instruments and causes of becoming fall outside it, on the open reading of DISAMB-BECOMING-BEING-CAUSE. Every re-routed consumer applies it only where the cause gives being to another; this is a fact about use, not a reason for the premise.
 - *Positive reasons.*
   1. It is derived (`fa1d11a9`) from "a cause of being is in act as to being" (`4ccb319f`), the reception bundle (`a9036c3c`, `cdb79aa6`, `39a4c28c`, `d0b76fb9`) and the exceeding step (`7030af77`). This derivation uses neither "nothing gives what it does not have" (`376d6a5a`) nor any transfer principle.
   2. It is strictly narrower than d5a94eb1. The objections that the causal-possession audit found against arbitrary-perfection possession concern heat respects of an induction coil that causes no being, so they do not reach it ([causal-possession bottleneck §7](causal-possession-bottleneck.md#7-provisional-judgment-2026-11-27-second-repair)).
-  3. Every re-routed consumer uses it only where the cause gives being to another.
-- *Strongest rival.* An equal-grade cause of being: univocal generation, where parents would cause a child's being and are not more in being than it.
-  - Mechanism: such a case falsifies the premise directly.
-  - Justification: the ordinary judgment that parents bring children into existence.
-  - It bites only if parents are causes of being in the CAUSE_2-at-esse sense rather than causes of becoming. That is the open bridge reading of DISAMB-BECOMING-BEING-CAUSE.
-  - No case of a distinct sustaining cause of being at an equal grade is recorded.
-- *Assessment (provisional).* It is plausible prima facie and better placed than d5a94eb1, since it avoids the arbitrary-perfection objections. But it has no stating source claim, and its support is either a derivation from open premises or the strength registration from d5a94eb1. Under the frontier's expansion rules it therefore carries no independent weight on any route.
+- *Rivals.* Two recorded rivals bear on it directly. Neither is new to the re-route: both bear on d5a94eb1 equally.
+  - *Being has no degrees (shared dependency).* On a quantifier or univocity account of existence, "exists" admits no degrees, so `MoreIn esse c x` never holds. Then every distinct cause of being falsifies cffad050.
+    - Recorded as row 14 of [esse-root-leaves (f)](esse-root-leaves.md#f-recorded-objections-and-rivals-classified), against `e462cf2f`, `38cf20d9` and `331f4751`. See also the sense of "more being" in [(c)](esse-root-leaves.md#c-end-state-of-each-premise), DISAMB-BEING (univocity) and DISAMB-ORDER-OF-BEING.
+    - Justification as recorded there: the success of the quantificational analysis of existence statements (attribution deferred).
+    - It is sense-relative. It reaches the premise on the existence-as-quantifier reading of being. On DEF-ESSE's act reading it must deny graded actuality, which is a different thesis.
+    - It is shared with the grades premises of every esse route, so it does not discriminate between cffad050 and d5a94eb1 or between the re-routed and original arguments.
+  - *An equal-grade cause of being (specific to causes).* Univocal generation, where parents would cause a child's being and are not more in being than it.
+    - Mechanism: such a case falsifies the premise directly, even granting degrees of being.
+    - Justification: the ordinary judgment that parents bring children into existence.
+    - It bites only if parents are causes of being in the CAUSE_2-at-esse sense rather than causes of becoming. That is the open bridge reading of DISAMB-BECOMING-BEING-CAUSE.
+    - No case of a distinct sustaining cause of being at an equal grade is recorded.
+- *Assessment (provisional).* No direct prima facie warrant is recorded beyond the derivation `fa1d11a9` and the narrowing from d5a94eb1. It is better placed than d5a94eb1, since it avoids the arbitrary-perfection objections, but it inherits the degreeless-being rival in full. It has no stating source claim, and its support is either a derivation from open premises or the strength registration from d5a94eb1. Under the frontier's expansion rules it therefore carries no independent weight on any route.
 - *Revision conditions.*
   - A case of a distinct cause of being that is not more in being than its effect.
   - A defeater for the reception bundle, such as limitation without reception.
-  - A specification of MORE_1 at esse that breaks the asymmetric reading.
+  - A successful defence of univocal, degreeless existence against graded actuality, or conversely an established non-quantifier account of degrees of existence (the revision condition recorded for row 14 in [esse-root-leaves (g)](esse-root-leaves.md#g-overall-provisional-judgment-route-level-judgment-revision-conditions-and-next-test)).
   - Positively: a stating claim for the esse instance, or establishment of its derivation's premises. Either would let routes stop at cffad050 instead of d5a94eb1.
 
 **Warnings.**
