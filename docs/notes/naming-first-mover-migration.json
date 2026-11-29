@@ -369,12 +369,12 @@
       "path": "corpus/statements/at-most-one-maximum-in-being.json",
       "status": "inspected",
       "classification": "reused_unchanged_audit",
-      "finding": "Reuse unchanged prior audit disposition: Reused intermediate, not admitted as a new external premise: There is at most one maximum in being: any two beings that are each maximal in being (each has being, and nothing is more a being than either) are the same. Exact applications are bound by the scoped Challenges. Existing source/attempt evidence is reused, not a renewed source-fidelity certification.",
+      "finding": "Reuse unchanged prior audit disposition: Reused intermediate, not admitted as a new external premise: There is at most one maximum in being: any two beings that are each maximal in being (each has being, and nothing is more a being than either) are the same. Exact applications are bound by the scoped Challenges. Existing source/attempt evidence is reused, not a renewed source-fidelity certification. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "669475f70f6608293ef50eda82c75329074e797c2ff6dd3e8800d7e7f42004be",
         "lean_declaration": "TruthCore.Case.Catholicism.AtMostOneMaximeEns"
       },
-      "reviewed_sha256": "43443fed7255305718efbfd098bf0215caeab50bee3c3e1f08bd8ca78ddc4adb"
+      "reviewed_sha256": "3b5b7acdef3ce6e31da7df9583149733e7f05451557d024e099104b8d0e02364"
     },
     {
       "kind": "statements",
@@ -564,12 +564,12 @@
       "path": "corpus/statements/first-unmoved-mover-is-maxime-ens.json",
       "status": "inspected",
       "classification": "bounded_inspection",
-      "finding": "Inspected proposition and linked term records: Every first mover moved by none is the maximal being: it is identical with whatever is maximal in being. Quantifier scope and witness identity are preserved in the scoped complete applications; no source-fidelity renewal.",
+      "finding": "Inspected proposition and linked term records: Every first mover moved by none is the maximal being: it is identical with whatever is maximal in being. Quantifier scope and witness identity are preserved in the scoped complete applications; no source-fidelity renewal. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "e8ffd979f915ac585f8e48b9b3931218caedc274d0d95a98fb4f22d43ce72595",
         "lean_declaration": "TruthCore.Case.Catholicism.FirstUnmovedMoverIsMaximeEns"
       },
-      "reviewed_sha256": "935e3a01140b384fef319c75247defec9a16d3f0ec53a19182e65ce9d3eb55f8"
+      "reviewed_sha256": "fd6efdb0f797e91f7e6a13489a48edbf28dda1ed3dd6f8ebd1f0440a704f1bba"
     },
     {
       "kind": "statements",
@@ -590,12 +590,12 @@
       "path": "corpus/statements/god-is-maximal-in-being.json",
       "status": "unresolved",
       "classification": "reused_unchanged_audit",
-      "finding": "Reuse unchanged prior audit disposition: Open universal converse: every original \u03c3.IsGod is maximal at the same InAct/MoreIn/esse. Naming a selected maximum does not imply it. Retained by ALL and the two original witness consumers; Q11-NATURE replaces it with three explicit nature/individuation premises.",
+      "finding": "Reuse unchanged prior audit disposition: Open universal converse: every original \u03c3.IsGod is maximal at the same InAct/MoreIn/esse. Naming a selected maximum does not imply it. Retained by ALL and the two original witness consumers; Q11-NATURE replaces it with three explicit nature/individuation premises. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "1071a299a57acadb846854d6e6b6deea7061d02424f5f0d1cd4066e162ac40e3",
         "lean_declaration": "TruthCore.Case.Catholicism.GodIsMaximalInBeing"
       },
-      "reviewed_sha256": "2df0911959240a3c61e10a4f3fabe2ae6e11d6fd417515de603c0e75228fb2ca"
+      "reviewed_sha256": "76ce783d6930a870daa75b8f1528fefa74690332ab74073543786133133d9a4a"
     },
     {
       "kind": "statements",
@@ -603,12 +603,12 @@
       "path": "corpus/statements/god-names-the-fully-described-principle.json",
       "status": "unresolved",
       "classification": "scope_clarification",
-      "finding": "Retained exact open naming declaration, hypotheses and adopted component criterion. Paraphrase now qualifies source-condition retention by that explicit reading, rather than asserting all possible remoteness interpretations. Proper-genus exclusion remains a distinct interface; no meaning or premise truth is adopted.",
+      "finding": "Retained exact open naming declaration, hypotheses and adopted component criterion. Paraphrase now qualifies source-condition retention by that explicit reading, rather than asserting all possible remoteness interpretations. Proper-genus exclusion remains a distinct interface; no meaning or premise truth is adopted. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "b95b1348ce77a82fc8af3d2457b110f090493f02a6867ec7631a85f109fb6bdf",
         "lean_declaration": "TruthCore.Case.Catholicism.GodNamesTheFullyDescribedPrinciple"
       },
-      "reviewed_sha256": "bf48cb1c72d65e6a0000dd7a2fb4d2f4c233a95602a2d76a71067fa8ef6e22ac"
+      "reviewed_sha256": "9fc82a11c7f55437b771528b97816c5493ae14599f6be7a175fde38d9c6e2be4"
     },
     {
       "kind": "statements",
@@ -694,12 +694,12 @@
       "path": "corpus/statements/maxime-ens-causes-being-of-all.json",
       "status": "inspected",
       "classification": "reused_unchanged_audit",
-      "finding": "Reuse unchanged prior audit disposition: Reused intermediate, not admitted as a new external premise: There is something maximally being that is the cause of being to every other being. Exact applications are bound by the scoped Challenges. Existing source/attempt evidence is reused, not a renewed source-fidelity certification.",
+      "finding": "Reuse unchanged prior audit disposition: Reused intermediate, not admitted as a new external premise: There is something maximally being that is the cause of being to every other being. Exact applications are bound by the scoped Challenges. Existing source/attempt evidence is reused, not a renewed source-fidelity certification. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "626e7efe4624f1fbea69b4ce3f29cd28e41cef95b1ab63f12eed0a0349fc952c",
         "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.MaximeEnsCausesBeingOfAllReading"
       },
-      "reviewed_sha256": "14fcb8a9e35abccda34c3bbf2194d9b5855f0fee10a446a5552de744b767a104"
+      "reviewed_sha256": "491e5235c9ae01e8269b3022a083de859f8ef1c9c43186077f1fcd821d40fa85"
     },
     {
       "kind": "statements",
@@ -707,12 +707,12 @@
       "path": "corpus/statements/maxime-ens-is-god.json",
       "status": "inspected",
       "classification": "bounded_inspection",
-      "finding": "Inspected proposition and linked term records: Whatever is maximal in being is God, in the sense in which ST I q.105 a.5 speaks of God as the one who applies every created agent to act. Quantifier scope and witness identity are preserved in the scoped complete applications; no source-fidelity renewal.",
+      "finding": "Inspected proposition and linked term records: Whatever is maximal in being is God, in the sense in which ST I q.105 a.5 speaks of God as the one who applies every created agent to act. Quantifier scope and witness identity are preserved in the scoped complete applications; no source-fidelity renewal. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "68e31e91b9fd550a816a06feef4addaf539f2f887d141ac14cd3579a9cfb7d7e",
         "lean_declaration": "TruthCore.Case.Catholicism.MaximeEnsIsGod"
       },
-      "reviewed_sha256": "39ca114a88628082dd94efd172dd5c160cfab1455af527b40fc48e2e812dcf1b"
+      "reviewed_sha256": "7c6f0f117735b201e7305e43af6f682a823aa0df073b4c2f16bf2093bbf581ab"
     },
     {
       "kind": "statements",
@@ -720,12 +720,12 @@
       "path": "corpus/statements/maximum-in-being-causes-every-perfection-of-others.json",
       "status": "inspected",
       "classification": "bounded_inspection",
-      "finding": "Inspected proposition and linked term records: Whatever is maximal in being causes every perfection of every other being. Quantifier scope and witness identity are preserved in the scoped complete applications; no source-fidelity renewal.",
+      "finding": "Inspected proposition and linked term records: Whatever is maximal in being causes every perfection of every other being. Quantifier scope and witness identity are preserved in the scoped complete applications; no source-fidelity renewal. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "03ce1fc2d01cd063e807487522271093e6bfd92a36da6bfc4f5e1b21aa7de08e",
         "lean_declaration": null
       },
-      "reviewed_sha256": "7dfae6da45199bad44652dfeb7cfc23cce016da83dbc75b61b4564d50cdb157e"
+      "reviewed_sha256": "8a4450063c7a283dc2500febbea7cd0bed02212efed6d25d15e56d1a53dcfd31"
     },
     {
       "kind": "statements",
@@ -733,12 +733,12 @@
       "path": "corpus/statements/maximum-in-being-is-first-being.json",
       "status": "unresolved",
       "classification": "reused_unchanged_audit",
-      "finding": "Reuse unchanged prior audit disposition: Retained explicit open commitment: Open bridge: whatever is maximal in being is the first being, i.e. nothing other than it is simply prior to it. Exact applications are bound by the scoped Challenges. Existing source/attempt evidence is reused, not a renewed source-fidelity certification.",
+      "finding": "Reuse unchanged prior audit disposition: Retained explicit open commitment: Open bridge: whatever is maximal in being is the first being, i.e. nothing other than it is simply prior to it. Exact applications are bound by the scoped Challenges. Existing source/attempt evidence is reused, not a renewed source-fidelity certification. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "9d6d9ba418e3eaf69906935566429bd254438e231220bed3cd68180232489caf",
         "lean_declaration": "TruthCore.Case.Catholicism.MaximumInBeingIsFirstBeing"
       },
-      "reviewed_sha256": "9b6d447f9146c55076a9b841453d5f28f53c4fa4a7548709f5e3b0615971d3ee"
+      "reviewed_sha256": "604d939d4539ac36b22b079aa00b8c809492dda54318b69c5ca7a786f31cc424"
     },
     {
       "kind": "statements",
@@ -746,12 +746,12 @@
       "path": "corpus/statements/maximum-in-being-is-remote-from-all.json",
       "status": "inspected",
       "classification": "bounded_inspection",
-      "finding": "Inspected proposition and linked term records: Whatever is maximal in being enters into the composition of nothing. Quantifier scope and witness identity are preserved in the scoped complete applications; no source-fidelity renewal.",
+      "finding": "Inspected proposition and linked term records: Whatever is maximal in being enters into the composition of nothing. Quantifier scope and witness identity are preserved in the scoped complete applications; no source-fidelity renewal. Re-reviewed 2026-11-29 (#2222): added the DEF-MAXIMUM-IN-A-PERFECTION link next to DEF-MAXIME-ENS, whose sense is retired as its duplicate. The bound Lean type, premises and conclusion are unchanged, so the disposition above stands.",
       "before": {
         "sha256": "9289f61eb896059d7a99a8743808b119e079aebb36cae86c160c4951f3608eb2",
         "lean_declaration": null
       },
-      "reviewed_sha256": "d6a5bb1f5a9f8c352af3e30e3b06f7d80894ba5e90371a4092b33b3a1bdd8fb4"
+      "reviewed_sha256": "797d69c0b50a6a365114e1db9c3ce6c8be7ac462ea0f9d8b8bd333096357148b"
     },
     {
       "kind": "statements",
@@ -2059,12 +2059,12 @@
       "path": "corpus/disambiguations/maxime-ens.json",
       "status": "repaired",
       "classification": "intentional_abstraction",
-      "finding": "Source-scope re-review for PR905: Merely maximal (nothing above), greatest represented degree (all bearer degrees below or equivalent) and strict primacy remain distinct. Greatest degree permits tied bearers; no uniqueness or strict supremacy enters the new source reading. The old maximality theorem interfaces remain unchanged; weakening an antecedent strengthens a causal conditional. Earlier recorded disposition (historical context, not the current source attribution): Reuse unchanged prior audit disposition: Existing resolution retained: The case uses the weakest sense: maximal in being, nothing being more a being (`IsMaximumIn InAct MoreIn esse`). It does not assume a strict maximum that exceeds every other being, and it does not use Anselm's conceptual description. Uniqueness is derived (AQUINAS-ST-I-Q2-A3-AT-MOST-ONE-MAXIME-ENS), not built in. A reviewer who reads 'maxime ens' as 'the greatest possible being' is reading a stronger sense than any premise asserts. Definition-fork re-review: the new paragraph preserves every original meaning and source boundary; only separate conditional interfaces are registered. The old selected-esse maximal causal premise follows from greatest-degree causation only with explicit maximal-to-greatest transfer, itself derived under supplied active-pair degree calibration, local directedness and excluded middle. Neither source attribution nor old theorem inputs gain those assumptions silently. #1111: the existing maximal/greatest distinction now explicitly includes the generic selected-perfection IsMaximumIn sense and its esse specialization; #1141 bridges/countermodels and open source-to-old-I boundary retained. No proof premise changed. Follow-up review (term sense forks, batch 3): the appended sense-fork pointer names MAXIME_1-3 and their declarations (StrictlyGreatestIn is new, only in TruthCore.Causality.TermSenseForks3); the audited results still use the one merely-maximal IsMaximalIn at esse, so no step here changes sense. 2026-11-08 type audit: MAXIME_ENS points directly to the IsMaximumIn body occurring in the frozen types, rather than its IsMaximalIn alias. Both spellings express InAct m r \u2227 \u2200 y, \u00ac MoreIn r y m; no greatestness or new type distinction is claimed. The generic sixth sense remains an alias and an unfinished legacy distinction. 2026-11-09 conceptual-declaration review: NoGreaterConceivable now binds the existing conceptual sense with explicit accessible thought, entertainment and intentional-reference witnesses. The original three root readings and coverage enum remain unchanged; conceptual no-greater entails merely maximal only under separately supplied actuality, competitor coverage and directional alignment. Their omission controls retain the boundary. Both genuine maximality aliases remain unresolved. No audited theorem or frozen premise changed.",
+      "finding": "Source-scope re-review for PR905: Merely maximal (nothing above), greatest represented degree (all bearer degrees below or equivalent) and strict primacy remain distinct. Greatest degree permits tied bearers; no uniqueness or strict supremacy enters the new source reading. The old maximality theorem interfaces remain unchanged; weakening an antecedent strengthens a causal conditional. Earlier recorded disposition (historical context, not the current source attribution): Reuse unchanged prior audit disposition: Existing resolution retained: The case uses the weakest sense: maximal in being, nothing being more a being (`IsMaximumIn InAct MoreIn esse`). It does not assume a strict maximum that exceeds every other being, and it does not use Anselm's conceptual description. Uniqueness is derived (AQUINAS-ST-I-Q2-A3-AT-MOST-ONE-MAXIME-ENS), not built in. A reviewer who reads 'maxime ens' as 'the greatest possible being' is reading a stronger sense than any premise asserts. Definition-fork re-review: the new paragraph preserves every original meaning and source boundary; only separate conditional interfaces are registered. The old selected-esse maximal causal premise follows from greatest-degree causation only with explicit maximal-to-greatest transfer, itself derived under supplied active-pair degree calibration, local directedness and excluded middle. Neither source attribution nor old theorem inputs gain those assumptions silently. #1111: the existing maximal/greatest distinction now explicitly includes the generic selected-perfection IsMaximumIn sense and its esse specialization; #1141 bridges/countermodels and open source-to-old-I boundary retained. No proof premise changed. Follow-up review (term sense forks, batch 3): the appended sense-fork pointer names MAXIME_1-3 and their declarations (StrictlyGreatestIn is new, only in TruthCore.Causality.TermSenseForks3); the audited results still use the one merely-maximal IsMaximalIn at esse, so no step here changes sense. 2026-11-08 type audit: MAXIME_ENS points directly to the IsMaximumIn body occurring in the frozen types, rather than its IsMaximalIn alias. Both spellings express InAct m r \u2227 \u2200 y, \u00ac MoreIn r y m; no greatestness or new type distinction is claimed. The generic sixth sense remains an alias and an unfinished legacy distinction. 2026-11-09 conceptual-declaration review: NoGreaterConceivable now binds the existing conceptual sense with explicit accessible thought, entertainment and intentional-reference witnesses. The original three root readings and coverage enum remain unchanged; conceptual no-greater entails merely maximal only under separately supplied actuality, competitor coverage and directional alignment. Their omission controls retain the boundary. Both genuine maximality aliases remain unresolved. No audited theorem or frozen premise changed. Re-reviewed 2026-11-29 (#2222): sense MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_1 (DEF-MAXIME-ENS) is retired as a duplicate of _6, since maximality in being is maximality in a perfection at esse and the two declarations are aliases; the remaining senses, their definitions and the existing resolution are unchanged, and the audited results use the same IsMaximumIn predicate, so the disposition above stands. Sense _6 now names the body constant IsMaximumIn, which both spellings reach; its meaning and definition are unchanged.",
       "before": {
         "sha256": "09f962384fd21f5a330426b296b4167a159e3fc4a30dd53f9d3bd9ab5ea0e713",
         "lean_declaration": null
       },
-      "reviewed_sha256": "f2debc453f3457937dc80bc8f666c1ed01411810a40b2b928f90bec322101d9c"
+      "reviewed_sha256": "6edead466f7b3dbf34ed40bf0cf2055305b16ecd7def4db09c847049862b61e5"
     },
     {
       "kind": "disambiguations",
