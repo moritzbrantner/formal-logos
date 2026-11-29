@@ -1,0 +1,10 @@
+{
+  "id": "97893b23-388d-465c-b8d7-56647d944141",
+  "label": "intentional containment (technical)",
+  "lemma": "intentional containment",
+  "class": "technical",
+  "definition_ids": [
+    "c82c75e9-1786-43f1-8e0d-1b295ae5699a"
+  ],
+  "note": "CONTAINED_IN_2, ContainsIntentionally."
+}

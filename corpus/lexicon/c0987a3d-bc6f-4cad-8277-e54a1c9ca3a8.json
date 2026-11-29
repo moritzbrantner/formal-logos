@@ -3,5 +3,11 @@
   "label": "model (ordinary)",
   "lemma": "model",
   "class": "ordinary",
+  "forms": [
+    "modeled",
+    "modeling",
+    "modelled",
+    "modelling"
+  ],
   "gloss": "A structure interpreting a formal vocabulary in which given propositions can be evaluated, as in logic and model theory; also a scientific or explanatory model."
 }

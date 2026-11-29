@@ -3,5 +3,9 @@
   "label": "control (ordinary)",
   "lemma": "control",
   "class": "ordinary",
+  "forms": [
+    "controlled",
+    "controlling"
+  ],
   "gloss": "A model or check used to test a result's scope, such as a countermodel, omission model or nonvacuity witness; also, in agency, having power over an outcome."
 }

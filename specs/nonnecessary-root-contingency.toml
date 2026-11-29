@@ -1,0 +1,34 @@
+# The derived relation between the two senses of the root horn (#2262):
+# NONNECESSARY_VERSUS_CONTINGENT_ROOT_1 (NonnecessaryRootAt) and _2
+# (ContingentRootAt). The disambiguation's resolution says the passage is made
+# only with excluded middle; this batch registers it as a statement naming both
+# sense declarations, derived from excluded middle alone, so that it can serve
+# as the conclusion bridge for that passage. Analyst formulation, no source.
+
+[batch]
+vocab = "TruthCore.Causality.NonnecessaryRootContingency"
+results = "TruthCore.Results.Causality.NonnecessaryRootContingency"
+
+[[statement]]
+id = "A NONNECESSARY_VERSUS_CONTINGENT_ROOT_1 root gives a NONNECESSARY_VERSUS_CONTINGENT_ROOT_2 root"
+lean = "NonnecessaryRootsContingent"
+paraphrase = "Analyst formulation, not attributed to any source: for a grounding profile m and world w, if some actual root at w (an actual concretum with no actual concrete ground under the selected relation) is not necessary from w (NonnecessaryRootAt, NONNECESSARY_VERSUS_CONTINGENT_ROOT_1: not every accessible world has it), then some actual root at w is contingent at w (ContingentRootAt, NONNECESSARY_VERSUS_CONTINGENT_ROOT_2: an accessible world lacking it is exhibited). It is the derived relation between the two senses of DISAMB-NONNECESSARY-VS-CONTINGENT-ROOT that the root-horn closures (NecessaryRootFork.necessaryConcreteOfActualGrounded, ClosedGroundingRoots and their siblings) make inside their proofs through contingentRootOfNonnecessary. Derived from excluded middle alone (result below). Not definitional: asserted for every profile it implies excluded middle (NonnecessaryRootContingency.universalImpliesExcludedMiddle, a deciding profile where the root is nonnecessary exactly if not-not-q and contingent exactly if q), so it has no proof without excluded middle or something as strong. The converse passage, contingent to nonnecessary, holds with no premise (nonnecessaryRootOfContingent)."
+definitions = ["7ac7fea6-5b3a-5e97-b687-c76569c58429", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "c57e2682-08e6-527e-950f-0fa0a7ff11ef"]
+disambiguations = ["b9adce48-6b86-5f58-b2ea-b25f51c70cbd"]
+
+[statement.connection_plan]
+target_statement_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+missing_bridge = "An argument for the necessary concretum (b19ffd92) whose root-horn closure takes this relation as a premise in place of excluded middle, so that the nonnecessary-to-contingent passage which 29398f60, c285b2d8, f62e68f6 and NECESSARY-CONCRETE-FROM-ACTUAL-GROUNDED make inside their proofs is a declared premise and conclusion bridge rather than a proof step."
+blocker = "Those arguments' Challenges are frozen with excluded middle as the premise, so the relation cannot be added to them (no premise smuggling), and their interface types state only the contingent sense. A sibling route through this relation would add no warrant beyond excluded middle, which is equivalent to it over all profiles; it is worth building only if a route needs the relation at one profile without global excluded middle."
+
+[[argument]]
+id = "Nonnecessary roots make a contingent root, from excluded middle"
+theorem = "nonnecessaryRootsContingentOfExcludedMiddle"
+premises = ["ee4ab504-c8fe-59bc-bc96-7cbeefed6410"]
+conclusion = "A NONNECESSARY_VERSUS_CONTINGENT_ROOT_1 root gives a NONNECESSARY_VERSUS_CONTINGENT_ROOT_2 root"
+sense_bridges = [
+  { term = "NONNECESSARY_VERSUS_CONTINGENT_ROOT", from = "NONNECESSARY_VERSUS_CONTINGENT_ROOT_1", to = "NONNECESSARY_VERSUS_CONTINGENT_ROOT_2", statement_id = "A NONNECESSARY_VERSUS_CONTINGENT_ROOT_1 root gives a NONNECESSARY_VERSUS_CONTINGENT_ROOT_2 root", role = "conclusion" },
+]
+axioms = []
+rule = "Decide the accessible absence of the nonnecessary root by excluded middle; in the negative case decide its existence at each accessible world, contradicting nonnecessity"
+meaning = "Non-transcription conditional derivation of the relation between NONNECESSARY_VERSUS_CONTINGENT_ROOT_1 and _2. Let x be an actual root at w that is not necessary from w. By excluded middle either some accessible world lacks x, and x is a contingent root, or none does; in that case excluded middle at each accessible world v decides whether x exists at v, and an absence would be an accessible world lacking x, so x exists at every accessible world, contradicting nonnecessity. Applies NecessaryRootFork.contingentRootOfNonnecessary. The relation is not definitional: over all profiles it implies excluded middle (NonnecessaryRootContingency.universalImpliesExcludedMiddle). It establishes neither excluded middle nor any root."

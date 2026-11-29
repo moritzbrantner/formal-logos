@@ -385,6 +385,17 @@ fn compound_parts_are_checked_separately() {
 }
 
 #[test]
+fn single_letter_compound_parts_are_variables() {
+    let fx = fixture("lettercompound");
+    // `D` in `D-prior` is a variable, skipped like a standalone letter.
+    statement(&fx.0, "s1", "The D-prior sense is prior.", &[]);
+    check_ok(&fx.0);
+    statement(&fx.0, "s2", "The D-mysterious sense is prior.", &[]);
+    let error = super::check(&fx.0).unwrap_err();
+    assert!(error.contains("untraced word: 'd-mysterious'"), "{error}");
+}
+
+#[test]
 fn forms_of_a_phrase_are_indexed() {
     let fx = fixture("phraseform");
     entry(

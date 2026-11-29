@@ -1,0 +1,10 @@
+{
+  "id": "7fa1b401-da6f-4793-b691-4ddea97eaa0e",
+  "label": "good-general (technical)",
+  "lemma": "good-general",
+  "class": "technical",
+  "definition_ids": [
+    "071b24f0-ef72-4012-8c7d-ab3be3335961"
+  ],
+  "note": "GoodGeneral: the favouring profile depends on value with end content fixed at some scenario."
+}

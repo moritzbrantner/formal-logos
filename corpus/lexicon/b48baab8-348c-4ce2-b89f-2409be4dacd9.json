@@ -1,0 +1,10 @@
+{
+  "id": "b48baab8-348c-4ce2-b89f-2409be4dacd9",
+  "label": "repository (ordinary)",
+  "lemma": "repository",
+  "class": "ordinary",
+  "forms": [
+    "repositories"
+  ],
+  "gloss": "The truth-core Git repository."
+}

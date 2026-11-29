@@ -1,0 +1,7 @@
+{
+  "id": "c44a5e60-e3a4-4f8a-aa70-1018d649ccea",
+  "label": "compact (ordinary)",
+  "lemma": "compact",
+  "class": "ordinary",
+  "gloss": "Closely packed; in topology, a set every open cover of which has a finite subcover (Mathlib IsCompact). In the real line these are exactly the closed bounded sets; by Tychonoff's theorem any product of compact spaces, such as a Boolean sequence space I → Bool, is compact."
+}
