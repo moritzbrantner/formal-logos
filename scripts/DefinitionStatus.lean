@@ -22,6 +22,13 @@ Challenges) and prints one JSON object per declaration, in input order:
 - `proof`: whether the constant's type is itself a proposition, so that the
   constant is a proof (a premise, law or constraint) rather than a notion;
 - `structure`: for a projection, the structure it belongs to;
+- `type_former`: for a structure, class or inductive type, whether its type,
+  under its binders, is a universe that is never `Prop` (`Type u`, `Sort
+  (u+1)`): the declaration is a type of things, not a predicate whose values
+  are propositions. A `Prop`-valued structure or inductive predicate, or one
+  whose universe may be `Prop` (`Sort u`), reports `false`. `truth check`
+  reads it to confirm that a `not_a_meaning` sense retirement names a
+  dictionary or carrier type (#2242);
 - `parameter_wrapper`: for a definition, whether its body, under its leading
   lambdas, applies one of its own parameters or a structure field to at least
   one argument and no argument mentions a constant of the root package (as
@@ -87,6 +94,12 @@ def describe (package : Name) (decl : Name) : MetaM Json := do
   if let some proj := env.getProjectionFnInfo? decl then
     if let some (.ctorInfo c) := env.find? proj.ctorName then
       out := out.mergeObj (Json.mkObj [("structure", Json.str c.induct.toString)])
+  if let .inductInfo _ := info then
+    let former ← forallTelescopeReducing info.type fun _ body => do
+      match (← whnf body) with
+      | .sort u => return u.isNeverZero
+      | _ => return false
+    out := out.mergeObj (Json.mkObj [("type_former", Json.bool former)])
   if let .defnInfo d := info then
     let (wrapper, head) ← lambdaTelescope d.value fun xs body => do
       let body := body.consumeMData
