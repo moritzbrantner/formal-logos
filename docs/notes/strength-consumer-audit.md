@@ -402,7 +402,7 @@ An independent diff of ten copies against their originals showed only the binder
 
 **Warnings.**
 - The 37 originals record `strong_version_needed` "Rerouted …", naming their sibling. The d5a94eb1 strength warning now lists 25 arguments: the 24 still blocked and `c473ec4b`.
-- The 22 siblings of the later batches (18 + 4) leave the pair cffad050 → IdentityCauseAscent (`8176a284`) as a warning: their use sites are not yet classified.
+- The pair cffad050 → IdentityCauseAscent (`8176a284`) remains a `truth check` warning for 30 arguments whose use sites are not yet classified: the 22 siblings of the later batches (18 + 4), the six SummaGod wrappers of #2243 that apply siblings, and `dd09ba2e` (AggregateEsseCause) and `f4df2153` (MaximalFromEsseSource).
 - Each sibling records, for the weak version's own strength pair cffad050 → IdentityCauseAscent (8176a284), why that further restriction cannot be used: no q.3 a.4 Profile, and the cause's esse–essence identity is not supplied at the use sites.
 - The siblings inherit the originals' other weak-suffices pairs (d9fad785, 64498e7e, f8ba2429, ee4ab504, 3b2d2d46, d7741cdc, 957a71fe) as warnings, which are queued for those families.
 

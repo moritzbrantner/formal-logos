@@ -1,8 +1,9 @@
 # Batch 3 (module MoreInBeingRerouteB). Re-route of the consumers of "more such" (d5a94eb1) that use it only at esse (#1517, #1519).
 # Each argument below is a NEW sibling of an existing argument: same conclusion, same other
 # premises, with the instance at esse "A distinct cause of a thing's being is more in being
-# than it" (cffad050) in place of d5a94eb1. The Lean proofs copy the originals (Solution.lean
-# header). The originals, their results and frozen Challenges are unchanged. Analyst
+# than it" (cffad050) in place of d5a94eb1. Each Lean theorem here restates a re-routed copy in
+# MoreInBeingReroute (whose Challenge is frozen) and proves it by applying that copy. The
+# originals, their results and frozen Challenges are unchanged. Analyst
 # formulations, attribution deferred. No premise is established.
 
 [batch]
