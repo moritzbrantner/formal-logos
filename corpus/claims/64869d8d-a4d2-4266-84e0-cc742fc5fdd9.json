@@ -1,0 +1,11 @@
+{
+  "id": "64869d8d-a4d2-4266-84e0-cc742fc5fdd9",
+  "label": "Aristotle, Physics VII.2, 243a11-12: A local mover is in the moved or moves it as another",
+  "statement_id": "70ef3f74-63c1-496d-aa9c-b88c92977d06",
+  "source_id": "13799e73-292a-512c-a380-17b0dbf24740",
+  "locator": "VII.2, 243a11-12",
+  "interpretation": "Typed reading over primary movers: everything carried is moved by itself or by another (ἅπαν δὴ τὸ φερόμενον ἢ ὑφʼ ἑαυτοῦ κινεῖται ἢ ὑπʼ ἄλλου); by itself is read, after 243a13-14, as the first mover being in the moved.",
+  "attribution": "The passage states that everything carried is moved by itself or by another, which, with self-motion read as the first mover being in the moved, is the premise.",
+  "status": "formalized",
+  "interpretation_of": "6be8c286-db16-5940-a389-afb726d695f7"
+}

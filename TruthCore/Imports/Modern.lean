@@ -2,6 +2,7 @@
 module
 
 public import TruthCore.Modern.Fine.PureLogicOfGround
+public import TruthCore.Modern.Hume.CauseCarrier
 public import TruthCore.Modern.Hume.CauseEffectAsymmetry
 public import TruthCore.Modern.Hume.Conceivability
 public import TruthCore.Modern.Hume.Induction

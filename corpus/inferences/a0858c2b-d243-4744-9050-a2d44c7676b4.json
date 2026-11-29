@@ -1,0 +1,13 @@
+{
+  "id": "a0858c2b-d243-4744-9050-a2d44c7676b4",
+  "label": "No robust moral error, from O'Connor's denial of truth value and the aptitude bridge (inference)",
+  "input_statement_ids": [
+    "5b0b9f9e-c64e-58b5-99c4-adee054275ea",
+    "aa8fb5ca-a8ad-4ab6-a142-8399a91782d5"
+  ],
+  "output_statement_id": "fb612068-2eec-4e49-994f-588ea4254b5d",
+  "rule": "Unfold error over robust aptness; the bridge makes the sentence apt; emotivism denies aptness",
+  "meaning": "Q-MORAL-ERROR, robust reading, O'Connor's column (#1558; revised result for the row whose legacy answer EMOTIVISM-EXCLUDES-MORAL-ERROR is over O'Connor's neutral aptitude, TRUTH_APT_1). O'Connor's emotivism denies every moral sentence a truth value (STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE); with the open, unattributed bridge that a robustly truth-apt sentence can be true or false, no moral sentence is robustly truth-apt, so no one errs robustly about a moral matter. The bridge is the passage between the two senses: a conditional from robust aptness (TRUE_4, DEF-TRUTH-ROBUST) to aptitude (TRUTH_APT_1, DEF-TRUTH-VALUE), in the direction the argument uses contrapositively. The records file the two senses under different terms (TRUTH_APT and TRUE), so the sense index sees no mixing and no `sense_bridges` entry can be declared (bridges are per term); the bridge is an ordinary listed premise, and its content meets #1376's direction condition. Non-triviality (#1376): the Comparator config checks an omission control in which emotivism holds, the bridge fails, and a robust moral error occurs. Now O'Connor and quasi-realism answer the same statement in row 3R. It shows what emotivism must say on the robust question, not that it is false. Conditional consequence; off the root, with the connection plan of its conclusion.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

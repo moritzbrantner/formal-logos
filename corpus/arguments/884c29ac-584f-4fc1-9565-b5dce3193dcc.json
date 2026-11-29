@@ -1,0 +1,24 @@
+{
+  "id": "884c29ac-584f-4fc1-9565-b5dce3193dcc",
+  "label": "No moral sentence is robustly apt, from O'Connor's denial and the aptitude bridge",
+  "premise_statement_ids": [
+    "5b0b9f9e-c64e-58b5-99c4-adee054275ea",
+    "aa8fb5ca-a8ad-4ab6-a142-8399a91782d5"
+  ],
+  "conclusion_statement_id": "d57dc81e-0720-4f36-a13c-40d951a96fe8",
+  "inference_ids": [
+    "d504d6df-7c9f-497d-a809-cfa4156fb72f"
+  ],
+  "meaning": "Q-ROBUST-TRUTH, O'Connor's column (#1558): from his denial of truth value at all (STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE, neutral aptitude TRUTH_APT_1) and the open bridge aa8fb5ca that a robustly truth-apt sentence can be true or false, no moral sentence is robustly truth-apt. This is also the robust-only reading of his denial, so that reading holds whichever reading is chosen. The bridge relates TRUTH_APT_1 and TRUE_4, senses of different terms, so it is an ordinary listed premise, not a sense_bridges entry; it meets #1376's direction (used contrapositively) and non-triviality (Comparator checks the omission control) conditions. Conditional consequence; off the root, with a connection plan.",
+  "definition_ids": [
+    "b3a48f2f-1e63-5899-b8f4-de69de18cb8e",
+    "32a2df81-c1f1-5013-b87d-97a934b46036",
+    "543c2ef3-ff28-55bd-8442-1906661502bc",
+    "b83ce6c8-65a0-5006-a68c-250addcf1eac"
+  ],
+  "disambiguation_ids": [
+    "8ee14b40-9ec9-500b-bf89-e19cf52b6b4a",
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
+    "8e55e523-3436-5f78-a43a-85d1233db2c5"
+  ]
+}

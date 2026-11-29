@@ -1,0 +1,9 @@
+{
+  "id": "3c4983de-0041-4439-a498-2e055b0f1529",
+  "label": "Hume's cause carrier: frame relata and history, contiguity, resemblance and felt determination",
+  "term": "Hume's cause carrier (typed relata and components)",
+  "definition": "HumeCauseCarrier W B T R: a causality frame (CausalityFrame, owner decision #1784) whose beings are Hume's relata and whose temporal history locates them, plus three unconstrained primitives: contiguous v a b (a and b are contiguous in history v), resembles a a' (a' is similar to a) and determines a b (custom determines the mind from the idea of a to the idea of b). Priority is defined, not primitive: Precedes H v a b says that a begins strictly before b begins (BeginsAt at moments s < t). Constant conjunction is defined from resemblance, priority and contiguity.",
+  "basis": "stipulative",
+  "note": "Analyst carrier for #1558 (audit #390 section 4, P1; owner decision of 2026-10-26, item 4). VII.29's two definitions are pinned and claimed (HUME-VII-29-FIRST-DEFINITION, HUME-VII-29-SECOND-DEFINITION) and their existing readings RegularCause and MentalCause are implied by the typed relations (philosophicalCause_regularCause, naturalCause_mentalCause). Contiguity is an analyst component with attribution deferred: no pinned witness covers it and no passage was read for it; Treatise I.3.2 and I.3.14 are named only as the expected places to look (navigation), not as a reading. No field is related to the frame's GivesAt or to any other causal sense (DISAMB-HUME-MAXIM-RELATION).",
+  "lean_declaration": "TruthCore.Modern.Hume.CauseCarrier.HumeCauseCarrier"
+}

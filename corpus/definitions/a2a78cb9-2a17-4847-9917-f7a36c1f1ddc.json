@@ -1,0 +1,26 @@
+{
+  "id": "a2a78cb9-2a17-4847-9917-f7a36c1f1ddc",
+  "label": "Subject as terminus of change in Physics V.1: what is indicated by an affirmation",
+  "term": "terminus-subject (ὑποκείμενον as terminus, Physics V.1)",
+  "definition": "In Physics V.1, 225a6-7 (λέγω δὲ ὑποκείμενον τὸ καταφάσει δηλούμενον), a 'subject' is a terminus of a change that is indicated by an affirmation: white, hot, a place, a substance, as opposed to a 'nonsubject', a terminus indicated by a negation (not-white, not-being). It is not the underlying bearer that undergoes the change (the wood, the man), which V.1 also calls ὑποκείμενον in other contexts. The typed V.1 reading supplies two primitive predicates on change individuals: `FromSubject c` (the starting terminus of c is a subject in this sense) and `ToSubject c` (the final terminus is). The three kinds of change are defined from them (subject to subject, subject to nonsubject, nonsubject to subject). Example: alteration from black to white is subject to subject; a particular generation from not-white to white is nonsubject to subject.",
+  "basis": "sourced",
+  "claim_ids": [
+    "634fb8d7-6b40-56c9-9e2e-1f98e8189b31"
+  ],
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "FromSubject c and ToSubject c say that the starting, resp. final, terminus of the change c is indicated by an affirmation.",
+    "examples": [
+      "Black to white: both termini are subjects.",
+      "Not-white to white: only the final terminus is a subject."
+    ],
+    "exclusions": [
+      "The underlying bearer of the change (the wood that is heated).",
+      "Being a subject of predication or inherence (Categories 'in a subject')."
+    ],
+    "open_obligations": [
+      "Which description of one physical change fixes its termini (not-white to white or grey to white, 225a14-15) is not settled by the predicates; the carrier individuates changes by their termini.",
+      "That a terminus is either affirmative or negative is not assumed; the three-kinds premise states the classification."
+    ]
+  }
+}

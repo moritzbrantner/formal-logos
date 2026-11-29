@@ -1,0 +1,25 @@
+{
+  "id": "b6af6d79-eefa-40f4-b369-81f411c83f20",
+  "label": "Pulling or pushing a thing: the thing itself versus some part of it",
+  "term": "pull-or-push in Physics VII.2",
+  "term_label": "PULL_OR_PUSH",
+  "resolution": "PULL_OR_PUSH_1 (PullsOrPushesWhole) is pulling or pushing the moved thing itself; PULL_OR_PUSH_2 (PullsOrPushesSomePart) is pulling or pushing some integral part of it. VII.2, 244a2-4, describes twirling in the part-directed sense: the twirler pulls one part and pushes the other. The touching premise of 244a14-b1 is applied in the whole-directed sense. The typed VII.2 arguments use the part-directed twirling premise and pass to the whole-directed sense only through the explicit open bridge PartPullOrPushIsWholePullOrPush (whatever pulls or pushes some part of a thing pulls or pushes the thing), listed as their sense bridge. Physics V.1, 224a21-31, which distinguishes changing because a part changes from changing directly, is the strongest reason to doubt that bridge.",
+  "sense_definition_ids": [
+    "85c4469b-3beb-4f4c-a5b5-2581f92391bb",
+    "eccba277-3185-4bcd-9e7e-aad28c511098"
+  ],
+  "senses": [
+    {
+      "id": "216b9c6d-33e1-4b1c-b5cf-9a00d6323314",
+      "label": "PULL_OR_PUSH_1",
+      "definition_id": "85c4469b-3beb-4f4c-a5b5-2581f92391bb",
+      "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.PullsOrPushesWhole"
+    },
+    {
+      "id": "1cf0d4cb-23e2-4e3e-ad18-ad309503cb69",
+      "label": "PULL_OR_PUSH_2",
+      "definition_id": "eccba277-3185-4bcd-9e7e-aad28c511098",
+      "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.PullsOrPushesSomePart"
+    }
+  ]
+}

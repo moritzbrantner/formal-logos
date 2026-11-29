@@ -1,0 +1,9 @@
+{
+  "id": "85c4469b-3beb-4f4c-a5b5-2581f92391bb",
+  "label": "PULL_OR_PUSH_1: y pulls or pushes the moved thing itself",
+  "term": "pull-or-push (whole-directed)",
+  "definition": "`PullsOrPushesWhole Pulls Pushes y x`: y pulls x or y pushes x, the moved thing itself (Pulls and Pushes as in the VII.2 locomotion-kinds definition). The sense in which the touching premise of 244a14-b1 is applied in the typed VII.2 reading.",
+  "basis": "stipulative",
+  "note": "Analyst formulation for the typed reading of Physics VII.2 (#1557).",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.PullsOrPushesWhole"
+}

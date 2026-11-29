@@ -1,0 +1,29 @@
+{
+  "id": "455db201-a609-4d1a-9510-10c78ba89bc9",
+  "label": "KINESIS_2: c is a motion in the strict sense of Physics V.1-2",
+  "term": "kinesis (κίνησις, motion in the strict sense) in Physics V.1-2",
+  "definition": "`Kinesis kinesis c` (a transparent wrapper of the supplied classifier `kinesis`): c is a motion in the strict sense of Aristotle, Physics V.1, 225a34-225b3, the kind of change that V.1 concludes is from subject to subject and V.1-2 restrict to quality, quantity and place (225b5-9). It is classified by termini, not by respect: a particular generation such as not-white to white (225a14-15) is in a quality respect but is not a motion in this sense. It is neither MOTION_1 (MovedIn, reduction from potency to act, DEF-MOTION-AS-REDUCTION) nor MOTION_2 (PhysicalMotion, a broad reduction in a physical respect); no record identifies them. Example: wood growing hot from cold (alteration between contraries). Non-example: unqualified generation of a substance.",
+  "basis": "sourced",
+  "claim_ids": [
+    "74553863-6b4f-5c6c-b6be-b8a8cfa8f76c",
+    "d309653d-1a61-5e94-98ca-fbe51ee36fca"
+  ],
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.ChangeKinds.Kinesis",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "kinesis c says that the change c is a motion in V.1's strict sense.",
+    "examples": [
+      "Alteration from cold to hot.",
+      "Growth.",
+      "Local motion from one place to another."
+    ],
+    "exclusions": [
+      "Generation and corruption (V.1, 225a20-225b1).",
+      "A broad reduction from potency to act that is not a change between contrary termini, such as a knower passing to contemplating, if that counts as MOTION_1."
+    ],
+    "open_obligations": [
+      "That every motion in this sense is from subject to subject is the derived conclusion OnlySubjectToSubjectIsMotion, from explicit premises.",
+      "A bridge to MOTION_2 (PhysicalMotion) would need a carrier map from change individuals to (being, respect) pairs; none is on file."
+    ]
+  }
+}
