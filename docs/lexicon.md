@@ -200,6 +200,15 @@ checks:
    of a column" is Aristotle's pillar, not a table column). A load-bearing
    logical commitment with formal uses (*bivalence*) stays on the
    technical path even when an everyday gloss looks accurate.
+10. **Whole Lean paths and hidden technical senses.** Check 6 splits every
+    component of a Lean declaration path, namespaces included, not only the
+    last name (`JustificationIntrospection`, `DeonticFutureBoundary`,
+    `Fission1397`). The person-name, title and count exceptions still apply
+    (`Fitch`, `Theaetetus`). For every everyday word, also look for a
+    mathematical use or a second school sense among its uses. Examples are
+    a *sharp* bound, a *divergent* series and metaphysical as well as
+    epistemic *foundationalism*. The gloss covers that use, or the entry is
+    withdrawn.
 
 ## Ratchet
 

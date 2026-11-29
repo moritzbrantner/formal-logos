@@ -61,9 +61,176 @@ class ChallengeTextTest(unittest.TestCase):
         self.assertNotIn("end Helpers", text)
         self.assertIn("end of things, section headings and theorem names. -/", text)
 
+    def test_long_doc_comment_of_an_omitted_declaration_is_dropped(self) -> None:
+        # #2176: a doc comment of seven or more lines was left orphaned.
+        doc = "\n".join(["/-- A helper whose doc comment is long."] + [f"Line {n}." for n in range(2, 9)] + ["End. -/"])
+        solution = SOLUTION.replace("/-- Helper, omitted from the Challenge. -/", doc)
+        text = argument_batch.challenge_text(solution, ["main"])
+        self.assertNotIn("A helper whose doc comment", text)
+        self.assertNotIn("Line 5.", text)
+        self.assertNotIn("End. -/", text)
+        self.assertIn("/-- The advertised theorem. -/\ntheorem main", text)
+
+    def test_doc_comment_lines_are_never_read_as_declarations(self) -> None:
+        # A kept theorem's doc comment whose lines begin with a keyword
+        # (`instance`, `theorem`, `end`) stays whole.
+        doc = "/-- The advertised theorem, composed from the\ninstance above; it\ntheorem-checks nothing.\nend of doc. -/"
+        solution = SOLUTION.replace("/-- The advertised theorem. -/", doc)
+        text = argument_batch.challenge_text(solution, ["main"])
+        self.assertIn(doc + "\ntheorem main", text)
+
+    def test_omitted_declaration_without_doc_keeps_the_preceding_doc(self) -> None:
+        solution = SOLUTION.replace("/-- The advertised theorem. -/\n", "/-- The advertised theorem. -/\n"
+                                    "theorem main (p : Prop) (hp : p) :\n    p ∧ True :=\n  ⟨hp, trivial⟩\n\n"
+                                    "theorem other : True := trivial\n\n", 1)
+        solution = solution.replace("theorem main (p : Prop) (hp : p) :\n    p ∧ True :=\n  ⟨hp, helper⟩",
+                                    "theorem unused : True := trivial")
+        text = argument_batch.challenge_text(solution, ["main"])
+        self.assertIn("/-- The advertised theorem. -/\ntheorem main", text)
+        self.assertNotIn("other", text)
+
     def test_missing_theorem_is_an_error(self) -> None:
         with self.assertRaises(SystemExit):
             argument_batch.challenge_text(SOLUTION, ["absent"])
+
+    def test_qualified_names_resolve_within_their_namespaces(self) -> None:
+        # A name qualified by its enclosing namespaces (fully, or relative to
+        # an outer one, as a spec's theorem is to `batch.results`) selects
+        # that declaration only; a bare name keeps every declaration so
+        # written, as before.
+        solution = SOLUTION.replace("end Helpers\n", "end Helpers\n\nnamespace Inner\n"
+                                    "/-- Same bare name, inner namespace. -/\n"
+                                    "theorem main : True :=\n  trivial\nend Inner\n")
+        for name in ("Inner.main", "TruthCore.Results.Bar.Inner.main"):
+            text = argument_batch.challenge_text(solution, [name])
+            self.assertIn("namespace Inner\n/-- Same bare name, inner namespace. -/\n"
+                          "theorem main : True := by\n  sorry\nend Inner", text)
+            self.assertNotIn("theorem main (p : Prop)", text)
+            self.assertNotIn("The advertised theorem", text)
+        text = argument_batch.challenge_text(solution, ["TruthCore.Results.Bar.main"])
+        self.assertIn("theorem main (p : Prop) (hp : p) :\n    p ∧ True := by\n  sorry", text)
+        self.assertNotIn("Same bare name", text)
+        text = argument_batch.challenge_text(solution, ["main"])
+        self.assertIn("theorem main (p : Prop)", text)
+        self.assertIn("theorem main : True := by", text)
+        with self.assertRaises(SystemExit):
+            argument_batch.challenge_text(solution, ["Control.main"])
+
+
+class ChallengeSpecTheoremsTest(unittest.TestCase):
+    """#2176: Comparator companions of a spec are kept or warned about."""
+
+    SPEC = ('[batch]\nvocab = "TruthCore.Foo"\nresults = "TruthCore.Results.Bar"\n'
+            '[[argument]]\nid = "x"\ntheorem = "main"\ncomparator_theorems = ["helper"]\n')
+
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        self.solution = self.root / "TruthCore/Results/Bar/Solution.lean"
+        self.solution.parent.mkdir(parents=True)
+        self.solution.write_text(SOLUTION)
+        (self.root / "specs").mkdir()
+        self.spec = self.root / "specs/bar.toml"
+        self.spec.write_text(self.SPEC)
+        patcher = patch.object(argument_batch, "ROOT", self.root)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def test_spec_adds_companions(self) -> None:
+        names = argument_batch.challenge_theorems(self.solution, [], self.spec)
+        self.assertEqual(names, ["TruthCore.Results.Bar.main", "TruthCore.Results.Bar.helper"])
+        text = argument_batch.challenge_text(SOLUTION, names)
+        self.assertIn("theorem helper : True := by\n  sorry", text)
+
+    def test_spec_names_resolve_within_namespaces(self) -> None:
+        # Codex on #2270: spec theorems qualified below `batch.results`
+        # (specs/summa-god-application.toml) were matched against the bare
+        # name after `theorem` only, so `--spec` failed on them.
+        solution = SOLUTION.replace("end Helpers\n", "end Helpers\n\nnamespace Inner.Deep\n"
+                                    "theorem main : True :=\n  trivial\nend Inner.Deep\n")
+        self.solution.write_text(solution)
+        self.spec.write_text(self.SPEC.replace('theorem = "main"', 'theorem = "Inner.Deep.main"'))
+        names = argument_batch.challenge_theorems(self.solution, [], self.spec)
+        self.assertEqual(names, ["TruthCore.Results.Bar.Inner.Deep.main", "TruthCore.Results.Bar.helper"])
+        text = argument_batch.challenge_text(solution, names)
+        self.assertIn("namespace Inner.Deep\ntheorem main : True := by\n  sorry\nend Inner.Deep", text)
+        self.assertNotIn("theorem main (p : Prop)", text)
+        # Without --spec, naming the declaration by its bare name covers it.
+        from contextlib import redirect_stderr
+        from io import StringIO
+        err = StringIO()
+        with redirect_stderr(err):
+            argument_batch.challenge_theorems(self.solution, ["main", "helper"], None)
+        self.assertEqual(err.getvalue(), "")
+        err = StringIO()
+        with redirect_stderr(err):
+            argument_batch.challenge_theorems(self.solution, ["helper"], None)
+        self.assertIn("Inner.Deep.main", err.getvalue())
+
+    def test_spec_for_another_module_is_an_error(self) -> None:
+        self.spec.write_text(self.SPEC.replace("TruthCore.Results.Bar", "TruthCore.Results.Baz"))
+        with self.assertRaises(SystemExit):
+            argument_batch.challenge_theorems(self.solution, ["main"], self.spec)
+
+    def test_without_spec_a_left_out_companion_is_warned_about(self) -> None:
+        from contextlib import redirect_stderr
+        from io import StringIO
+        err = StringIO()
+        with redirect_stderr(err):
+            self.assertEqual(argument_batch.challenge_theorems(self.solution, ["main"], None), ["main"])
+        self.assertIn("helper", err.getvalue())
+        self.assertIn("--spec specs/bar.toml", err.getvalue())
+        err = StringIO()
+        with redirect_stderr(err):
+            argument_batch.challenge_theorems(self.solution, ["main", "helper"], None)
+        self.assertEqual(err.getvalue(), "")
+
+
+class SpecLabelTest(unittest.TestCase):
+    """#2176: an explicit spec label reaches an existing record; none keeps it."""
+
+    def test_spec_label_wins_and_absent_label_keeps_the_record(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            corpus = root / "corpus"
+            for kind in ("statements", "definitions", "disambiguations"):
+                (corpus / kind).mkdir(parents=True)
+            spec = {
+                "batch": {"vocab": "TruthCore.Test", "results": "TruthCore.Results.Test"},
+                "statement": [{"id": "A test proposition", "paraphrase": "A", "lean": "A"},
+                              {"id": "Another test proposition", "paraphrase": "B", "lean": "B"}],
+                "argument": [{"id": "A test argument", "theorem": "main", "premises": ["A test proposition"],
+                              "conclusion": "Another test proposition", "rule": "r", "meaning": "m"}],
+                "relation": [{"id": "A test relation", "subject_kind": "statement",
+                              "subject_id": "A test proposition", "predicate": "strengthens",
+                              "object_kind": "statement", "object_id": "Another test proposition"}],
+            }
+            with patch.object(argument_batch, "ROOT", root), patch.object(argument_batch, "CORPUS", corpus):
+                argument_batch.build_records(spec, True)
+
+                def labels(kind: str) -> set[str]:
+                    return {json.loads(p.read_text())["label"] for p in (corpus / kind).glob("*.json")}
+
+                self.assertEqual(labels("arguments"), {"A test argument"})
+                # A hand label on the inference is kept; labels absent from the spec stay.
+                inference_path = next((corpus / "inferences").glob("*.json"))
+                inference = json.loads(inference_path.read_text())
+                inference["label"] = "A hand-given inference label"
+                inference_path.write_text(json.dumps(inference, indent=2) + "\n")
+                self.assertEqual(argument_batch.build_records(spec, False), [])
+                # Corrected labels in the spec, with the old labels as handles.
+                spec["statement"][0]["label"] = "A corrected test proposition"
+                spec["argument"][0]["label"] = "A corrected test argument"
+                spec["relation"][0]["label"] = "A corrected test relation"
+                planned = argument_batch.build_records(spec, True)
+                self.assertEqual(sorted(Path(name).parts[1] for name in planned),
+                                 ["arguments", "relations", "results", "statements"])
+                self.assertEqual(labels("statements"), {"A corrected test proposition", "Another test proposition"})
+                self.assertEqual(labels("arguments"), {"A corrected test argument"})
+                self.assertEqual(labels("relations"), {"A corrected test relation"})
+                self.assertEqual(labels("inferences"), {"A hand-given inference label"})
+                self.assertEqual(argument_batch.build_records(spec, False), [])
 
 
 class HandlesTest(unittest.TestCase):
@@ -153,6 +320,15 @@ class IdempotenceTest(unittest.TestCase):
                 spec["argument"][0]["label"] = "A relabelled result"
                 statement_path = next((corpus / "statements").glob("*.json"))
                 statement_path.write_text(json.dumps(json.loads(statement_path.read_text()), indent=2) + "\n")
+                self.assertIn("\\u2026", statement_path.read_text())
+                # #2176: the spec label now reaches the argument and its derived
+                # inference label, and nothing else is rewritten.
+                planned = argument_batch.build_records(spec, True)
+                self.assertEqual(sorted(Path(name).parts[1] for name in planned), ["arguments", "inferences"])
+                argument = json.loads(next((corpus / "arguments").glob("*.json")).read_text())
+                inference = json.loads(next((corpus / "inferences").glob("*.json")).read_text())
+                self.assertEqual(argument["label"], "A relabelled result")
+                self.assertEqual(inference["label"], "A relabelled result (inference)")
                 self.assertIn("\\u2026", statement_path.read_text())
                 self.assertEqual(argument_batch.build_records(spec, False), [])
                 spec_path.write_text('[batch]\nvocab = "TruthCore.Test"\nresults = "TruthCore.Results.Test"\n'

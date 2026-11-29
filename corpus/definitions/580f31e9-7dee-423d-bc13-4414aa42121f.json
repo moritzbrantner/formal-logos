@@ -1,0 +1,9 @@
+{
+  "id": "580f31e9-7dee-423d-bc13-4414aa42121f",
+  "label": "Intrinsic, relational and interpretive constraints on content",
+  "term": "intrinsic, relational and interpretive constraints on content",
+  "basis": "stipulative",
+  "definition": "A GroundProfile contains three candidate sets: intrinsic constraints attributed to a bearer; mind-independent relational constraints beyond it; and interpreter-dependent constraints. Their intersections successively restrict admissible assignments. A singleton represents uniqueness relative to those constraints, not metaphysical grounding. The sets need not be disjoint and need not list every actual ground. The first sufficient layer is a diagnostic order, not causal priority.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.GroundProfile",
+  "note": "Analyst formulation, attribution deferred. Natural externalism is separated from external interpretation. A primitive intrinsic nature can impose a determinate constraint without derivation from deeper facts; primitiveness alone is not brute semantic determination. The controls keep every final set inhabited and exhibit each location with equal discriminatory information."
+}

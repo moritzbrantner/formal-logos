@@ -1,0 +1,10 @@
+{
+  "id": "e3d085ad-c957-421d-a2e3-24d41f3ab7bc",
+  "label": "Maximal truth from the one-way comparison, controls checked (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "9f8ed20a-9af2-435e-98cb-986860131cef",
+  "rule": "Explicit finite interpretations over Bool and a three-element carrier, checked by decision",
+  "meaning": "Strictness, omission, converse-direction and #2190 probe controls listed in the conclusion's paraphrase. A finite countermodel shows that a premise is needed in that interpretation, not that it is false.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

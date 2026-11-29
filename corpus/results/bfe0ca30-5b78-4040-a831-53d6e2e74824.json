@@ -1,0 +1,11 @@
+{
+  "id": "bfe0ca30-5b78-4040-a831-53d6e2e74824",
+  "label": "Check separate failures when detection, locality or proper support is omitted",
+  "argument_id": "c4a70008-984f-4aa8-aabf-e77616a2ff67",
+  "challenge_module": "TruthCore.Results.Causality.ActualizationConstituency.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ActualizationConstituency.Solution",
+  "theorem": "TruthCore.Results.Causality.ActualizationConstituency.omissionControls",
+  "comparator_config": "results/bfe0ca30-5b78-4040-a831-53d6e2e74824/comparator.json",
+  "status": "solution-present",
+  "description": "Three pair-factor omission controls keep a real presented whole and real proper factors. A left-only response leaves the right factor undetected despite correct locality. The AND/OR responses detect both factors while an alleged left-only support violates locality. Whole-state support supplies locality and detection but violates the proper-support restriction. In each case support coverage fails. These show each named step needs its displayed extra premise in this derivation, not that the whole package is logically weakest."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "1c15a3cf-cdb2-4755-baf3-7dd78f08c0fa",
+  "label": "Recommendation routing supplies a candidate determination for the preservation inventory",
+  "subject_kind": "result",
+  "subject_id": "5ac90bb6-aa98-4892-9aff-f157cb15feac",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "191395d0-e3ac-4aea-bff5-77dd437993b9",
+  "note": "Topical test of the inventory side of the preservation premise 191395d0-e3ac-4aea-bff5-77dd437993b9. The result exhibits a positive rule-processing mechanism: the reused matching rule preserves truth under a supplied valuation, and an intervention on the intermediate recommendation port detects the mediated route. This is a candidate recipient determination whose membership in the premise's selected inventory of pure determinations is not established. The type mentions no bearer, giver, Has, Pure or Total, so it neither meets the premise's antecedent nor tests its consequent, and it does not show that such processing is or is not the pure cognitive perfection the premise would preserve."
+}

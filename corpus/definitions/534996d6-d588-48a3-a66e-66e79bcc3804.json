@@ -1,0 +1,9 @@
+{
+  "id": "534996d6-d588-48a3-a66e-66e79bcc3804",
+  "label": "Proper factor variation with a variable whole",
+  "term": "analytical proper-factor variation",
+  "basis": "stipulative",
+  "definition": "Two admitted analytical configurations differ in the supplied state of one factor and agree on every other non-whole entry. The whole is exempt, since its complete state may vary with the factor. This is not temporal intervention or an assertion of possible variation in a necessary foundation. Fixing the full pair while changing one coordinate is a counterexample to the rejected stronger probe.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.ProperVariation",
+  "note": "Stipulative analyst formulation, attribution deferred (docs/notes/actualization-constituency-grounds.md). Stipulated as the probe for detectability, with the whole exempt because its complete state varies with its factors. A source would supply it by a method of distinguishing constituents by separate variation; for necessary or inseparable factors such variation is not asserted."
+}

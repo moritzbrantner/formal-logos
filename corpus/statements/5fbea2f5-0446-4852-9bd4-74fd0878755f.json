@@ -1,6 +1,6 @@
 {
   "id": "5fbea2f5-0446-4852-9bd4-74fd0878755f",
-  "label": "The nine SIMPLE_4, PERFECT_2, INFINITE_1 attributes give every Dei Filius attribute",
+  "label": "The nine SIMPLE_4, PERFECT_2, INFINITE_1 attributes give every typed Dei Filius attribute",
   "paraphrase": "Open premise, analyst formulation, unattributed: every being that is simple, perfect, supremely good, the one God, infinite, altogether immutable, eternal, and has intellect and will has every Dei Filius attribute in the typed reading of definition edcfac86 (DeiFiliusAttributes: one, living, creator of all, lord, almighty, eternal, immense, incomprehensible, intellect, will, perfect, infinite, simple, immutable, spiritual, remote from all, most blessed, maximal in being, supremely good). That reading is weaker than the text for some attributes, stronger for goodness, and a different reading for distinctness from the world. The sufficiency premise STMT-CLASSICAL-ATTRIBUTES-SUFFICE restated against the defined predicate instead of the primitive field. Ten conjuncts are among the nine or contained in them by definition; the others need open bridges (nineGiveDeiFilius). It supplies no existence witness and does not give that the being is God.",
   "lean_declaration": "TruthCore.Causality.DeiFiliusAttributeField.NineSufficeForDeiFilius",
   "definition_ids": [

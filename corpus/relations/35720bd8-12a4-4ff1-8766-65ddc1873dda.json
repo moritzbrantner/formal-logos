@@ -1,0 +1,10 @@
+{
+  "id": "35720bd8-12a4-4ff1-8766-65ddc1873dda",
+  "label": "Detection and locality give support coverage; closure gives realizer coverage test",
+  "subject_kind": "result",
+  "subject_id": "10ef361f-8a47-4883-9d2f-23afc2dc7e92",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0",
+  "note": "Supplies the two steps by which the root application 8352638b replaces the coverage premise of f4180d0c: proper supports, response locality and proper-constituent detectability give support coverage, and support coverage with a presented whole and realizer-support closure gives equality-coverage. It so tests whether locality, detectability and closure suffice for coverage (they do, as a sufficient bundle); the third clause shows singleton supports are a stronger route to closure. Probes are supplied analytical configurations, not certified possible worlds, and none of these conditions is established for a necessary foundation."
+}

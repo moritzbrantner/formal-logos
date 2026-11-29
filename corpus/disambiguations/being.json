@@ -107,6 +107,10 @@
         {
           "declaration": "TruthCore.Causality.TermSenseForks.SomeBeingMaximalInBeing",
           "parameter": "Being"
+        },
+        {
+          "declaration": "TruthCore.Case.Catholicism.MostTrueOneWayBridge.MoreInBeingIsMoreTrueReading",
+          "parameter": "Being"
         }
       ]
     },

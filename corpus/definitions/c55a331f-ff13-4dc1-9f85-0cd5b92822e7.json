@@ -1,0 +1,9 @@
+{
+  "id": "c55a331f-ff13-4dc1-9f85-0cd5b92822e7",
+  "label": "Functional candidates for one token",
+  "term": "functional candidates for one token",
+  "basis": "stipulative",
+  "definition": "The set of contents whose truth conditions across the selected situations coincide with the success condition of at least one selected response/end pair of the existing Consumer. It is the local fiber already quantified by ConsumerContent. Being admitted says neither that a content is instantiated nor that the token bearer apprehends it. One token with several incompatible functions can admit contrary contents.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.ContentCandidates",
+  "note": "Analyst formulation, attribution deferred. Consumer keeps its existing etiological SelectedFor and proper-function SuccessCondition primitives. No causal-reduction or metaphysical realization claim is added. A root-level essential-function reading requires an explicit adapter; the necessary source is not silently treated as historically selected."
+}
