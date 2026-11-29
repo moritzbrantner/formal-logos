@@ -1,0 +1,11 @@
+{
+  "id": "43dca5c9-a163-4332-ab79-73f7083434e5",
+  "label": "GOD_4 HAS_INTELLECT_1, from Whatever is GOD_4 is maximal in being…, at-esse ascent",
+  "argument_id": "44b3ed96-d589-4cad-889c-ee697e8af6ee",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.GodHasIntellect.godHasIntellect",
+  "comparator_config": "results/43dca5c9-a163-4332-ab79-73f7083434e5/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'GOD_4 HAS_INTELLECT_1, from Whatever is GOD_4 is maximal in being and 6 more' [26e368d3] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Stage 2, group 3: God has intellect (ST I q.14 a.1). God is altogether immaterial: not a matter-form composite (simple, CATHOLICISM-STAGE2-GOD-IS-SIMPLE; q.3 a.7) and a component of nothing (the first being, open bridge, with q.3 a.8). The altogether immaterial is intellectual (q.14 a.1)."
+}

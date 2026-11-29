@@ -19,5 +19,8 @@
   "disambiguation_ids": [
     "4f1d0cf6-88ba-59e3-814d-01450c2bf282",
     "3b0d67c5-59e4-5556-a728-26bd567f0fb1"
-  ]
+  ],
+  "strong_version_needed": {
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d": "Rerouted (#1517): the esse instance CauseOfBeingIsMoreInBeing (cffad050) suffices. The sibling argument 'Every maximum in being excludes a distinct cause…, from Whatever…, at-esse ascent' (result b199e0c2) proves the same conclusion from it with the other premises unchanged. This argument keeps the unrestricted premise only because its Challenge is frozen."
+  }
 }

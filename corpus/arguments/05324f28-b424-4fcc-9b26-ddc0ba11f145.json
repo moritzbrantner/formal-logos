@@ -1,0 +1,29 @@
+{
+  "id": "05324f28-b424-4fcc-9b26-ddc0ba11f145",
+  "label": "Every maximum in being excludes a distinct cause…, from Whatever…, at-esse ascent",
+  "premise_statement_ids": [
+    "cffad050-e86d-48b8-b04b-be47fcc1352d"
+  ],
+  "conclusion_statement_id": "18561596-1269-53ff-8505-c56e4348e335",
+  "inference_ids": [
+    "2c5decd6-1ffd-48ea-ad1f-3eb43f8f9489"
+  ],
+  "meaning": "Sibling of 'Every maximum in being excludes a distinct cause…, from Whatever causes a quality in another thing…' [8bbe817d] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Every maximum in being excludes a distinct cause of its being in the existing CausesIn relation: causal comparison would make that cause more in being, contrary to maximality. This does not exclude self-causation or arbitrary sustaining/withdrawal/modal power. The finite omission model verifies that maximality alone does not give this exclusion.",
+  "definition_ids": [
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "ad844320-77ce-5786-96d7-4b02f874269d",
+    "5766de66-8a37-5b04-aa65-9eec53319f50"
+  ],
+  "disambiguation_ids": [
+    "4f1d0cf6-88ba-59e3-814d-01450c2bf282",
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "d16b94fa-886f-54f3-85a3-7fc0c43d2b58",
+    "1795a62e-f78b-5f5b-94e7-9e7490824811"
+  ],
+  "strong_version_needed": {
+    "cffad050-e86d-48b8-b04b-be47fcc1352d": "The at-esse ascent premise is applied to an arbitrary distinct cause c of a maximum m. The weak version IdentityCauseAscent (8176a284) is stated over a q.3 a.4 Profile and lets only causes whose esse is their essence ascend. This theorem has no such Profile, and no premise supplies the cause's esse–essence identity."
+  }
+}

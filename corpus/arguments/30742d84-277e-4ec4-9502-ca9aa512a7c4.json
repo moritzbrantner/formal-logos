@@ -1,0 +1,31 @@
+{
+  "id": "30742d84-277e-4ec4-9502-ca9aa512a7c4",
+  "label": "Ascent at every world, from the cause-is-more principle…, at-esse ascent",
+  "premise_statement_ids": [
+    "cffad050-e86d-48b8-b04b-be47fcc1352d",
+    "402cf70f-66ff-415e-a9e2-2e1f288956d8"
+  ],
+  "conclusion_statement_id": "406f0cbe-49ce-4de6-9a7d-e1b10a55ed72",
+  "inference_ids": [
+    "3758935c-86a7-46e7-9a30-14673ca57f0f"
+  ],
+  "meaning": "Sibling of 'Ascent at every world, from the cause-is-more principle and the every-world bridge' [815d22c8] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Derives the every-world ascent premise, and through it both the J2 ascent premise and the actual-grounding ascent premise, from the unrestricted Aristotelian cause principle and the every-world bridge from support to causing being. Because neither the cause dictionary nor the comparative takes a world argument, the bridge is where rigidity enters: whoever supports a thing's being at any world is a cause of its being, hence more in esse, at every world. Conditional consequence only; the bridge and the principle remain open.",
+  "definition_ids": [
+    "32606882-e6e0-43b5-8c81-3b2afd3473e0",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "b242943a-34cc-582d-8c38-c1203b9d2c91",
+    "d2bba112-0652-47a3-bd64-df651447b40f"
+  ],
+  "disambiguation_ids": [
+    "d16b94fa-886f-54f3-85a3-7fc0c43d2b58",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "1795a62e-f78b-5f5b-94e7-9e7490824811"
+  ],
+  "strong_version_needed": {
+    "402cf70f-66ff-415e-a9e2-2e1f288956d8": "The conclusion SupportAscendsInEsseEverywhere quantifies over every admitted world v, and the bridge is applied at that arbitrary v (hBridge v a b …). The weak version ActualGroundIsDistinctEsseCause (98efaa9e) covers grounds at the selected world w only.",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d": "The at-esse ascent premise is applied to an arbitrary ground a of b at an arbitrary admitted world. The weak version IdentityCauseAscent (8176a284) is stated over a q.3 a.4 Profile and lets only causes whose esse is their essence ascend. This theorem has no such Profile, and no premise supplies the cause's esse–essence identity."
+  }
+}

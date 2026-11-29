@@ -1,0 +1,11 @@
+{
+  "id": "1bad2b69-6019-4601-87e5-4421939edc15",
+  "label": "There is one and the same being that is…, from Nothing…, at-esse ascent",
+  "argument_id": "304de597-9698-4d53-a220-e082c0ff7a13",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StrengthConsumers.IdentityWitness.uniqueClassicalGodIdentityWithoutMotion",
+  "comparator_config": "results/1bad2b69-6019-4601-87e5-4421939edc15/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'There is one and the same being that is…, from Nothing is simultaneously in act and in… and 21 more' [c8aa7df3] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Analyst reduction of CATHOLICISM-STAGES-ONE-TWO-SAME-WITNESS-IDENTITY: the existing Fourth-Way theorem supplies a maximum and the existing full-description naming theorem names that maximum. Use it directly, without the First-Way motion, absolute-unmovedness, or created-agent-identification detour. The same endpoint is retained; no minimality, premise truth, or philosophical discharge is claimed. DecidableEq Being and Principle remain explicit sufficient interfaces, exactly as in the old equality-decision result."
+}

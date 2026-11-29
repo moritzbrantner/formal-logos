@@ -1,0 +1,11 @@
+{
+  "id": "027ef744-6fa4-4131-b939-8271d4316489",
+  "label": "Catholicism from quarta via without truth bridge adopted…, at-esse ascent",
+  "argument_id": "bae9f518-9e32-4527-99c1-9b82f3402e00",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AdoptedPotency.FromQuartaViaWithoutTruthBridge.catholicismFromQuartaViaWithoutTruthBridge",
+  "comparator_config": "results/027ef744-6fa4-4131-b939-8271d4316489/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Catholicism from quarta via without truth bridge adopted…' [7217cf65] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Adopted-potency specialization of CATHOLICISM-FROM-QUARTA-VIA-WITHOUT-TRUTH-BRIDGE: uniformly replace the independent InPotency parameter in EVERY hypothesis by CanBe x r ∧ ¬ InAct x r, including act priority, motion, immutability, eternity and the attribute-sufficiency interface wherever present. Compose the unchanged verified generic theorem with ADOPTED-POTENCY-NONOVERLAP from established F1. This removes the generic non-overlap premise only in this explicitly adopted configuration. The original Challenge/result and rival interpretations are retained. No capacity existence or applicability-to-reality premise is established."
+}

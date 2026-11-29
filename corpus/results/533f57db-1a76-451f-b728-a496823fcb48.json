@@ -1,0 +1,11 @@
+{
+  "id": "533f57db-1a76-451f-b728-a496823fcb48",
+  "label": "Whatever is GOD_4 satisfies the…, from A being that is SIMPLE_4…, at-esse ascent (ii)",
+  "argument_id": "35c9e301-2ba7-478c-9245-85649e76e72d",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AdoptedPotency.ClassicalAttributesAll.godHasClassicalAttributes",
+  "comparator_config": "results/533f57db-1a76-451f-b728-a496823fcb48/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Whatever is GOD_4 satisfies the…, from A being that is SIMPLE_4, PERFECT_2, GOOD_4… and 18 more' [51fd6d58] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Adopted-potency specialization of CATHOLICISM-STAGE2-CLASSICAL-ATTRIBUTES-ALL: uniformly replace the independent InPotency parameter in EVERY hypothesis by CanBe x r ∧ ¬ InAct x r, including act priority, motion, immutability, eternity and the attribute-sufficiency interface wherever present. Compose the unchanged verified generic theorem with ADOPTED-POTENCY-NONOVERLAP from established F1. This removes the generic non-overlap premise only in this explicitly adopted configuration. The original Challenge/result and rival interpretations are retained. No capacity existence or applicability-to-reality premise is established."
+}
