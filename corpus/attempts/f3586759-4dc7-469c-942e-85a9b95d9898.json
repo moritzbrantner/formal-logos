@@ -1,0 +1,25 @@
+{
+  "id": "f3586759-4dc7-469c-942e-85a9b95d9898",
+  "label": "TRUTH_APT_4 adapter: robust-aptness readings at a RobustTruthAptness frame and a binding diagnostic",
+  "statement_ids": [
+    "d57dc81e-0720-4f36-a13c-40d951a96fe8",
+    "39bcd47c-3bf5-5349-9392-f80527b5c8a0"
+  ],
+  "date": "2026-11-29",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "#2246. A scratch probe showed that a reading instantiated at R.RobustlyTruthApt reaches TruthCore.Metaethics.RobustTruthAptness.RobustlyTruthApt and that Reading P is Reading (frameOf P).RobustlyTruthApt by Iff.rfl, so no new adapter predicates were needed: results can keep the readings' heads and bind to their existing statements. TruthCore.Metaethics.RobustTruthAptnessAdapter records frameOf, frameOf_eta and the nine Iff.rfl equivalences. Result f429a0e3 (argument 17811e00, term_senses TRUTH_APT_4) binds with no sense problem. Negative control: declaring TRUTH_APT_4 on QUASI-REALIST-NONEMPTY-IMPLIES-NOT-ROBUST (bare RobustlyTruthApt binder) gives declared-sense-not-mentioned and statement-sense-not-instantiated, so the check is live. Rejected: re-pointing the existing readings to take R, which would change frozen Challenge types; a quasi-realist route, whose premise also carries TRUTH_APT_3.",
+  "evidence": [
+    "f429a0e3-a302-430a-baa5-7eba0196499c"
+  ],
+  "blocker": "Existing robust-aptness results keep bare binders in their frozen types; each can declare term_senses TRUTH_APT_4 only after a frame-level re-statement. TRUTH_APT_1 and TRUTH_APT_3 (characteristic-reading declarations) got no adapter.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ]
+}

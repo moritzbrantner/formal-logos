@@ -11,5 +11,10 @@
   ],
   "disambiguation_ids": [
     "8e55e523-3436-5f78-a43a-85d1233db2c5"
-  ]
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "The failure of realism's robust answer matters for the external problem of evil against GOD_4 (#181 for #160) only through the truth sense its moral-evil premise needs: if that premise must be robustly true (TRUTH_APT_4), a view on which moral sentences are not all robustly truth-apt cannot assert it in that sense. Missing: a verified argument from the evil premise, in a stated truth sense, to the negation of STMT-GOD-EXISTS.",
+    "blocker": "No verified problem-of-evil argument concludes the negation of STMT-GOD-EXISTS (the Rowe cores are themselves only planned to it), and no record states which truth sense its evil premise requires; the same blocker as the robust-only denial d57dc81e."
+  }
 }
