@@ -187,7 +187,7 @@
    ],
    "expect": {
     "code": 0,
-    "stdout": "### Disconnected verified results (truth orphans)\n\nRoot: ROOT. Includes transcriptions; discovery, not certification.\n\n| Base revision | Base count | Head count | Delta (head − base) |\n| --- | ---: | ---: | ---: |\n| `LEGACY` | 0 | 1 | +1 |\n"
+    "stdout": "result placement changes for ROOT [78d58448] since LEGACY (placement is plumbing, not warrant)\nnow established:\n  A, from C (2) [b8488729] (conclusion A [281c8376]): absent -> established (reaching, substantive)\nnow unplaced (none of the four standings):\n  IDLE, from U [1234c3a2] (conclusion IDLE [2ed61517]): absent -> unplaced\ndiagnostic (scale, not progress): verified results not reaching the root 0 -> 1\n"
    },
    "externals": [],
    "git": {
@@ -362,7 +362,7 @@
    ],
    "expect": {
     "code": 0,
-    "stdout": "### Disconnected verified results (truth orphans)\n\nRoot: ROOT. Includes transcriptions; discovery, not certification.\n\n| Base revision | Base count | Head count | Delta (head − base) |\n| --- | ---: | ---: | ---: |\n| `OLD` | 0 | 1 | +1 |\n"
+    "stdout": "result placement changes for ROOT [78d58448] since OLD (placement is plumbing, not warrant)\nnow established:\n  A, from C (2) [b8488729] (conclusion A [281c8376]): absent -> established (reaching, substantive)\nnow unplaced (none of the four standings):\n  IDLE, from U [1234c3a2] (conclusion IDLE [2ed61517]): absent -> unplaced\ndiagnostic (scale, not progress): verified results not reaching the root 0 -> 1\n"
    },
    "externals": [],
    "git": {
@@ -530,7 +530,7 @@
    ],
    "expect": {
     "code": 0,
-    "stdout": "### Disconnected verified results (truth orphans)\n\nRoot: ROOT. Includes transcriptions; discovery, not certification.\n\n| Base revision | Base count | Head count | Delta (head − base) |\n| --- | ---: | ---: | ---: |\n| `SAME` | 0 | 1 | +1 |\n"
+    "stdout": "result placement changes for ROOT [78d58448] since SAME (placement is plumbing, not warrant)\nnow unplaced (none of the four standings):\n  IDLE, from U [1234c3a2] (conclusion IDLE [2ed61517]): absent -> unplaced\ndiagnostic (scale, not progress): verified results not reaching the root 0 -> 1\n"
    },
    "externals": [],
    "git": {
