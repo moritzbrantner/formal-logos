@@ -63,6 +63,7 @@
     "1795a62e-f78b-5f5b-94e7-9e7490824811"
   ],
   "strong_version_needed": {
-    "d7741cdc-881b-5bda-85ce-d70223162f78": "The proof uses the second conjunct (And.right): a being whose esse differs from its essence is composite (in top), to exclude a distinct esse in a being known not to be composite. The weak version MatterFormIsComposite (6a9199b7) is only the matter–form conjunct."
+    "d7741cdc-881b-5bda-85ce-d70223162f78": "The proof uses the second conjunct (And.right): a being whose esse differs from its essence is composite (in top), to exclude a distinct esse in a being known not to be composite. The weak version MatterFormIsComposite (6a9199b7) is only the matter–form conjunct.",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d": "The at-esse ascent premise is applied to one GOD_4 candidate g as the cause of another, g' (ClassicalAttributesIdentity.godHasClassicalAttributes); an arbitrary uniting cause c of a GOD_4 candidate assumed composite (GodIsSimple.godIsSimple). The weak version IdentityCauseAscent (8176a284) is stated over a q.3 a.4 Profile and lets only actual causes whose esse is their essence ascend. This theorem has esseOf and essenceOf but no Profile, and at the GodIsSimple.godIsSimple site the uniting cause c is arbitrary: no premise makes it actual or supplies its esse–essence identity."
   }
 }

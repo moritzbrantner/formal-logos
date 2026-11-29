@@ -1,0 +1,16 @@
+{
+  "id": "80c50e10-2289-4c9d-bd8c-ad58723ec0e2",
+  "label": "Maximal esse causality from the common uncaused cause, identity-source ascent only (inference)",
+  "input_statement_ids": [
+    "9ff2814e-3ed6-4135-a574-12d11dcbbd19",
+    "457698e4-eb21-4561-ab32-eccbfb0a992e",
+    "a576300f-4b01-45ae-902c-cfe3d0fbf2de",
+    "8176a284-769b-4ed0-b90b-ff655b7fd864",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "output_statement_id": "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+  "rule": "Coverage makes every uncaused actual bearer an identity bearer; uniqueness makes every actual bearer other than the common cause received, hence caused by it; causal ascent identifies any maximum with the common cause",
+  "meaning": "Sibling of 'Maximal esse causality from the common uncaused cause, without CCR or composition' [dd09ba2e] with IdentityCauseAscent (8176a284, 'actual identity bearers exceed the actual others whose esse they cause') in place of the unrestricted causal ascent cffad050. The original applies the ascent only to the common uncaused cause e and a maximum m: both are actual, and coverage (an uncaused actual bearer has esse equal to essence) gives e's identity, so the restricted ascent suffices with the other premises unchanged. The Lean proof is the original one with those three arguments supplied. Original meaning: Non-transcription alternative support for the fixed-esse maximum principle consumed by the GOD_4 existence bundle. Compared with the existing route (common ancestry c35b1a5c, open composition b4987085, ascent cffad050, excluded middle), it uses neither CCR, population nor the composition premise: the common uncaused cause already causes each received bearer, and coverage, identity uniqueness and excluded middle make every other actual bearer received. The composition-type content is not removed but moved: premise B already requires the totality cause to cause members it reaches only through intermediaries. If nothing is received, uniqueness leaves at most one actual bearer and the principle holds vacuously. Causing stays mode-unspecified; no necessity, maximum existence or naming is concluded.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

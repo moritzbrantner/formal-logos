@@ -397,6 +397,25 @@ An independent diff of ten copies against their originals showed only the binder
 - Each sibling records, for the weak version's own strength pair cffad050 → IdentityCauseAscent (8176a284), why that further restriction cannot be used: no q.3 a.4 Profile, and the cause's esse–essence identity is not supplied at the use sites.
 - The siblings inherit the originals' other weak-suffices pairs (d9fad785, 64498e7e, f8ba2429, ee4ab504, 3b2d2d46, d7741cdc, 957a71fe) as warnings, which are queued for those families.
 
+## cffad050 over IdentityCauseAscent (8176a284): classification (2026-11-29)
+
+`truth check` listed 30 arguments that use cffad050 without a `strong_version_needed` reason for the weaker IdentityCauseAscent (8176a284). That weaker version is stated over a q.3 a.4 Profile and lets only actual causes whose esse is their essence ascend. A Lean trace of every application of the cffad050 hypothesis gave the use sites (attempt `ca60e84a`).
+
+**Needed (28).** Each argument records the sites and the reason.
+- *No Profile and no esse or essence functions (10):* `29ae7549` `2df1475c` `4d8d85b4` `6e457455` `74566daf` `7d3cdc2e` `9892470b` `e6585d8c`, and #2257's `f710c690` `fdee05dd`.
+  - The restriction cannot be stated over these theorems' `CausesIn`, `MoreIn` and `esse`.
+  - The sites are one maximum as the cause of another (AtMostOneMaximeEns), an arbitrary uniting cause (GodIsSimple), an arbitrary cause of a maximum (MaximalBeingCauseExclusion), or a being simply prior to the maximum (FirstMoverIsFirstBeing).
+- *esseOf and essenceOf but no Profile (18):* `2cc6bedc` `304de597` `35c9e301` `42a46adc` `492c760e` `5793866c` `5b0068dc` `842c44bf` `b2b86305` `bae9f518` `fe5b6e4b`, the SummaGod wrappers `46601711` `694023e2` `81ac939d` `a342c95a` `be827fa6`, and #2257's `c285984d` `ac92d69d`.
+  - Every one applies the ascent in GodIsSimple.godIsSimple to an arbitrary uniting cause c of a candidate assumed composite. No premise makes c actual or supplies its identity.
+  - Their other sites (two maxima, two GOD_4 candidates, a candidate and the maximum) are not needed to decide the classification.
+- The four #2257 siblings get their reasons in that PR's spec.
+
+**Weak suffices, re-routed (2).**
+- `f4df2153` (MaximalFromEsseSource): the existing sibling `0609389b` (result `47efe91a`) already proves the same conclusion from 8176a284 with the other premises unchanged.
+- `dd09ba2e` (AggregateEsseCause): the ascent is applied only at (e, m). Here e is the common uncaused cause, both e and m are actual, and coverage gives e's esse–essence identity. A new sibling, `AggregateEsseCauseIdentityAscent.maximalCausesOfCommonFromIdentityAscent` (spec `specs/aggregate-esse-cause-identity-ascent.toml`), is the original proof with those three arguments supplied.
+  - A statement-level check finds every other binder and the conclusion definitionally equal, and the weak binder at the original's `p.CausesIn`, `MoreIn` and `p.esse`.
+  - It adds one support alternative for da09703b and changes no route.
+
 ## Re-pinned bundle-audit rows
 
 Changing `strong_version_needed` changes the record bytes of audited arguments, so `bundle_audit.py` required review. Each row was re-inspected, its `reviewed_sha256` updated, and its `finding` appended with a dated note.
