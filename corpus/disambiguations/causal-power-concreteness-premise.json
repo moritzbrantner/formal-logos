@@ -9,8 +9,7 @@
     "80402004-9797-5289-ad11-79648945871f",
     "d662ee50-cdd3-517b-bd8a-024dca5929d0",
     "0d5c04d5-bc05-5607-8614-93f0dbf71d97",
-    "b242943a-34cc-582d-8c38-c1203b9d2c91",
-    "c789e1fb-e4fc-5d7c-b594-58b3761067ab"
+    "b242943a-34cc-582d-8c38-c1203b9d2c91"
   ],
   "resolution": "The owner premise constrains independently supplied concreteness and power predicates. The earlier finite intervention model instead selects response capacity as its concreteness criterion; that model does not establish the new independent premise. Capacity need not be exercised now, and lacking outgoing power does not imply abstractness. Concreteness allows immaterial causal agents and is not materiality or spatial location. The owner commitment separately retains the direct actual-causer-to-concrete clause, without deriving it from capacity. Outgoing abstract causal inertness needs explicit abstract/concrete disjointness together with that direct clause; a cause-to-power interface is unnecessary for this route. It says nothing about incoming causation. Present existential support is another relation: neither every support nor every adequate explanation is identified with causal power. Intended P2-B/P3 profiles now require disjointness and the thin exercise-to-power dictionary in IntendedProfile, together with the owner power-to-concrete constraint; these are not optional label annotations. Generic Ontic remains unconstrained. The direct activity clause follows under this required interpretation, without pretending that Cause-to-Power holds for arbitrary supplied predicates. Under #1103 the intended sense of concrete is fixed (DEF-CONCRETE-ESSE-IN-RE), and DEF-ESSE-INTENDED-PROFILE is the intended interpretation that also requires that sense and the paradigm anchors; IntendedProfile alone remains the weaker #1094 contract. CausalConcreteRivalBoundary now separates the adopted esse calibration, set/Form productive witnesses, math relevance-to-production, no-esse classification and counter-witness-world identity. Exact selected-profile denial is the formal alternative; raw category/other-world views remain guarded objections. The named productive roster has explicit OPEN coverage and a capacity-only actual remainder control. No approved floor or original source claim is changed.",
   "term_label": "POWER_IMPLIES_CONCRETE_VERSUS_A_CAPACITY",
@@ -55,7 +54,12 @@
       "id": "9b211722-eea4-4c93-811f-8dd5075fefba",
       "label": "POWER_IMPLIES_CONCRETE_VERSUS_A_CAPACITY_7",
       "definition_id": "c789e1fb-e4fc-5d7c-b594-58b3761067ab",
-      "lean_declaration": "TruthCore.Causality.CausalConcreteRivalBoundary.Frame"
+      "lean_declaration": "TruthCore.Causality.CausalConcreteRivalBoundary.Frame",
+      "retired": {
+        "category": "not_a_meaning",
+        "reason": "Retired 2026-11-29 (#2242): CausalConcreteRivalBoundary.Frame is the thinner interface (worlds, beings, respects, an Ontic, supplied concrete and power predicates and classifiers) in which the owner commitment OwnerCommitmentAt and its rival cases are stated; it is a dictionary, not a reading of 'power implies concrete', and its statements apply OwnerCommitmentAt to its fields rather than contrast the frame with it. Its uuid and label stay reserved.",
+        "reference": "#2242"
+      }
     }
   ]
 }

@@ -8,13 +8,20 @@
   "inference_ids": [
     "96ebf24a-b083-43fb-95cd-f7af94b6f662"
   ],
-  "meaning": "Strength order of the reading fork (#1017, #1558): the any-sense reading (no moral sentence is robustly or minimally truth-apt) entails the robust-only reading (no moral sentence is robustly truth-apt). Backs the strengthens relation between the two sibling readings.",
+  "meaning": "Strength order of the reading fork (#1017, #1558): the any-sense reading (no moral sentence is robustly or minimally truth-apt) entails the robust-only reading (no moral sentence is robustly truth-apt). Backs the strengthens relation between the two sibling readings. Sense bridge (#2218): the any-sense premise states both TRUTH_APT_4 and TRUTH_APT_3; the argument uses only its robust conjunct and concludes in TRUTH_APT_4, so the premise is listed as its own bridge (premise-internal mixing, #1558). It asserts no relation between the senses.",
   "definition_ids": [
-    "ebde7b6b-f826-55a2-a6d1-73df6b9475df",
-    "543c2ef3-ff28-55bd-8442-1906661502bc"
+    "2fb94648-6e37-4aa6-99a9-5d8fb577061a",
+    "ebde7b6b-f826-55a2-a6d1-73df6b9475df"
   ],
   "disambiguation_ids": [
-    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
     "8e55e523-3436-5f78-a43a-85d1233db2c5"
+  ],
+  "sense_bridges": [
+    {
+      "term": "TRUTH_APT",
+      "from": "6ce6cd85-f266-46e1-b410-8f7415d96ed7",
+      "to": "05fc5fff-e2ed-4c3c-8876-5cff5e5cf38c",
+      "statement_id": "a9e69bda-17a8-4e6b-8325-226c7ba5b269"
+    }
   ]
 }

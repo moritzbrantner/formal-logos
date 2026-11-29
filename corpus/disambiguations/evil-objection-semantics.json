@@ -4,7 +4,6 @@
   "legacy_id": "DISAMB-EVIL-OBJECTION-SEMANTICS",
   "term": "evil, disapproval and internal objection",
   "sense_definition_ids": [
-    "b3d5b1ba-35a4-5404-b467-66d1bb61954b",
     "cc71b261-8c7f-5ff8-99be-2a8b7075807b",
     "cc9e4e40-da7a-5fb7-9322-194cff59a2bd",
     "c691e9a5-d493-5ee2-9efb-e52db55751cd"
@@ -16,7 +15,12 @@
       "id": "999ebfb8-fb72-4285-a224-e1f5e693dea8",
       "label": "EVIL_DISAPPROVAL_AND_INTERNAL_OBJECTION_1",
       "definition_id": "b3d5b1ba-35a4-5404-b467-66d1bb61954b",
-      "lean_declaration": "TruthCore.Metaethics.EvilObjection.Critic"
+      "lean_declaration": "TruthCore.Metaethics.EvilObjection.Critic",
+      "retired": {
+        "category": "not_a_meaning",
+        "reason": "Retired 2026-11-29 (#2242): EvilObjection.Critic supplies a sentence type, classification predicates and three utterance roles whose names, by its doc comment, fix no classification or truth; the meanings of this record (BadnessAsDisapproval, InternalPermissionChallenge, RemainingUse) are stated over it. Its uuid and label stay reserved.",
+        "reference": "#2242"
+      }
     },
     {
       "id": "3fde327f-3702-4b47-8040-cf3bb19aae4c",

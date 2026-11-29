@@ -1,0 +1,11 @@
+{
+  "id": "f36070a4-2dd6-491a-9eaa-7c62cc1a664b",
+  "label": "Every first mover moved by none is the first being, via the quarta via, at-esse ascent",
+  "argument_id": "fdee05dd-0168-40ab-8dde-8b65d30148ce",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingRerouteB.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingRerouteB.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingRerouteB.Aquinas.SummaTheologiae.FirstMoverIsFirstBeing.firstMoverIsFirstBeing",
+  "comparator_config": "results/f36070a4-2dd6-491a-9eaa-7c62cc1a664b/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Every first mover moved by none is…, from Grades are found in things: some things are… and 10 more' [f8992ef7] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean theorem restates the re-routed copy in MoreInBeingReroute (the original proof with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings) and applies it; the conclusion and every other premise are unchanged. Original meaning: Derives the #166 first-being bridge through the quarta via, relocating its gap into two narrower explicit open premises: STMT-MAXIME-ENS-IS-GOD (the maximal being is the God of q.105 a.5) and STMT-SIMPLY-PRIOR-IS-CAUSE-OF-BEING (q.3 a.1's simple priority is causation of being). With them, nothing other than the maximal being is simply prior to it (Metaphysics II.1: a cause of another's being is more a being), and every first mover moved by none is that maximal being. The Comparator config also verifies four countermodels, one for each of q.105 a.5, the two open premises and Metaphysics II.1 (each is needed), and premisesJointlySatisfiable (all premises of the #147 results, the prima via premises and act's simple priority hold in one finite model with a caused agent that moves and is moved)."
+}

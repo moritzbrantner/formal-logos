@@ -412,10 +412,36 @@ fn a_retired_sense_would_mix_only_where_it_is_used_on_its_own() {
             json!([DEF_X, "c19a7817-3eb9-50cc-a600-ea9e3d725464"]);
         write(root, DISAMBIGUATION, &disambiguation);
     };
+    // This test is about the report's use of inclusions for a retired
+    // sense, and T_3 is the Prop definition `fixD`, which a not_a_meaning
+    // retirement may not name (#2242). The fixture has no definition-status
+    // cache, so `truth check` cannot confirm or refute the retirement and
+    // only warns; with an entry that matches the source it fails, as
+    // truth/tests/retired_senses.rs checks for every case of the guard.
     let recorded = fixture("retired", STRONG, STRONG_D, false);
     retire(&recorded.0);
     record_inclusions(&recorded.0);
-    passes(&recorded.0);
+    assert!(passes(&recorded.0).contains("cannot be confirmed to be a Type-valued declaration"));
+    let refuted = fixture("retired-refuted", STRONG, STRONG_D, false);
+    retire(&refuted.0);
+    let module = "TruthCore/Fix/Solution.lean";
+    let identity = format!(
+        "source:{module}:{}",
+        truth::bind_check::sha256_hex(&fs::read(refuted.0.join(module)).unwrap())
+    );
+    write(
+        &refuted.0,
+        "corpus/definition-status.json",
+        &json!({"schema_version": 1, "note": "fixture", "tool_sha256": "missing",
+                "entries": {FIX_D: {"identity": identity, "lean": {
+                    "found": true, "kind": "definition", "module": "TruthCore.Fix.Solution",
+                    "proof": false, "parameter_wrapper": false, "head": "And",
+                    "constants": [FIX_B]}}}}),
+    );
+    fails_with(
+        &refuted.0,
+        "is a definition, not a structure, class or inductive type",
+    );
     assert_eq!(report(&recorded.0)["retired"][0]["would_mix"], json!([]));
     let unrecorded = fixture("retired-unrecorded", STRONG, STRONG_D, false);
     retire(&unrecorded.0);

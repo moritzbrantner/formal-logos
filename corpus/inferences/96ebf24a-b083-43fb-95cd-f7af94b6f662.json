@@ -6,7 +6,7 @@
   ],
   "output_statement_id": "d57dc81e-0720-4f36-a13c-40d951a96fe8",
   "rule": "Projection of the robust conjunct",
-  "meaning": "Strength order of the reading fork (#1017, #1558): the any-sense reading (no moral sentence is robustly or minimally truth-apt) entails the robust-only reading (no moral sentence is robustly truth-apt). Backs the strengthens relation between the two sibling readings.",
+  "meaning": "Strength order of the reading fork (#1017, #1558): the any-sense reading (no moral sentence is robustly or minimally truth-apt) entails the robust-only reading (no moral sentence is robustly truth-apt). Backs the strengthens relation between the two sibling readings. Sense bridge (#2218): the any-sense premise states both TRUTH_APT_4 and TRUTH_APT_3; the argument uses only its robust conjunct and concludes in TRUTH_APT_4, so the premise is listed as its own bridge (premise-internal mixing, #1558). It asserts no relation between the senses.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

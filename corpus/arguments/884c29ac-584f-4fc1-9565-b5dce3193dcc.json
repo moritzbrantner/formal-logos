@@ -9,16 +9,23 @@
   "inference_ids": [
     "d504d6df-7c9f-497d-a809-cfa4156fb72f"
   ],
-  "meaning": "Q-ROBUST-TRUTH, O'Connor's column (#1558): from his denial of truth value at all (STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE, neutral aptitude TRUTH_APT_1) and the open bridge aa8fb5ca that a robustly truth-apt sentence can be true or false, no moral sentence is robustly truth-apt. This is also the robust-only reading of his denial, so that reading holds whichever reading is chosen. The bridge relates TRUTH_APT_1 and TRUE_4, senses of different terms, so it is an ordinary listed premise, not a sense_bridges entry; it meets #1376's direction (used contrapositively) and non-triviality (Comparator checks the omission control) conditions. Conditional consequence; off the root, with a connection plan.",
+  "meaning": "Q-ROBUST-TRUTH, O'Connor's column (#1558): from his denial of truth value at all (STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE, neutral aptitude TRUTH_APT_1) and the open bridge aa8fb5ca that a robustly truth-apt sentence can be true or false, no moral sentence is robustly truth-apt. This is also the robust-only reading of his denial, so that reading holds whichever reading is chosen. The bridge relates TRUTH_APT_4 and TRUTH_APT_1, two senses of one term since #2218, and is declared as the TRUTH_APT_4 to TRUTH_APT_1 sense bridge; it meets #1376's direction (used contrapositively) and non-triviality (Comparator checks the omission control) conditions. Conditional consequence; off the root, with a connection plan.",
   "definition_ids": [
+    "2fb94648-6e37-4aa6-99a9-5d8fb577061a",
     "b3a48f2f-1e63-5899-b8f4-de69de18cb8e",
     "32a2df81-c1f1-5013-b87d-97a934b46036",
-    "543c2ef3-ff28-55bd-8442-1906661502bc",
     "b83ce6c8-65a0-5006-a68c-250addcf1eac"
   ],
   "disambiguation_ids": [
     "8ee14b40-9ec9-500b-bf89-e19cf52b6b4a",
-    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
     "8e55e523-3436-5f78-a43a-85d1233db2c5"
+  ],
+  "sense_bridges": [
+    {
+      "term": "TRUTH_APT",
+      "from": "6ce6cd85-f266-46e1-b410-8f7415d96ed7",
+      "to": "8c7dda6e-2c1a-4304-8c30-088b9c8893c9",
+      "statement_id": "aa8fb5ca-a8ad-4ab6-a142-8399a91782d5"
+    }
   ]
 }

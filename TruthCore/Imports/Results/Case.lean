@@ -48,6 +48,7 @@ public import TruthCore.Results.Case.Catholicism.MaximalBeingCauseExclusion.Solu
 public import TruthCore.Results.Case.Catholicism.MaximeEnsIsGodStrength.Solution
 public import TruthCore.Results.Case.Catholicism.MaximumFirstByPriorCause.Solution
 public import TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution
+public import TruthCore.Results.Case.Catholicism.MoreInBeingRerouteB.Solution
 public import TruthCore.Results.Case.Catholicism.NoSelfCauseScope.Solution
 public import TruthCore.Results.Case.Catholicism.PossessionConsumerReductions.Solution
 public import TruthCore.Results.Case.Catholicism.PreexistenceWithoutTransfer.Solution

@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.anySenseStrengthensRobustOnly",
   "comparator_config": "results/898cc0e8-3413-4279-aa2e-a6e1ea2a0292/comparator.json",
   "status": "solution-present",
-  "description": "Strength order of the reading fork (#1017, #1558): the any-sense reading (no moral sentence is robustly or minimally truth-apt) entails the robust-only reading (no moral sentence is robustly truth-apt). Backs the strengthens relation between the two sibling readings."
+  "description": "Strength order of the reading fork (#1017, #1558): the any-sense reading (no moral sentence is robustly or minimally truth-apt) entails the robust-only reading (no moral sentence is robustly truth-apt). Backs the strengthens relation between the two sibling readings. Sense bridge (#2218): the any-sense premise states both TRUTH_APT_4 and TRUTH_APT_3; the argument uses only its robust conjunct and concludes in TRUTH_APT_4, so the premise is listed as its own bridge (premise-internal mixing, #1558). It asserts no relation between the senses."
 }
