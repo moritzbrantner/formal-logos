@@ -1,6 +1,6 @@
 {
   "id": "6f474aba-fda0-57fa-8330-6246de589f63",
-  "label": "5 schema: whatever is possible is NECESSARY_2-ly possible on the route's frame",
+  "label": "5 schema: whatever is possible is NECESSARY_17-ly possible on the route's frame",
   "legacy_id": "STMT-ONTIC-5-SCHEMA",
   "paraphrase": "OPEN modal principle, attribution deferred: the 5 schema 'possibly p implies necessarily possibly p' (convergence formula 1 0 1 1) is valid on the route's modal frame, for every proposition and world. By the 5 correspondence it is equivalent to the frame being Euclidean.",
   "lean_declaration": "TruthCore.Causality.ModalSenseSupport.Ontic5SchemaValid",

@@ -135,7 +135,7 @@ premises = []
 conclusion = "Pruss power premises: a power for two actual contingents' joint absence without a power for either's absence"
 rule = "Explicit finite model"
 meaning = "Premise-free: a finite model with two actual contingents in which Pruss's own premises P1-prime to P5 hold with a power for the joint absence, while no being at the actual world has a power for either member's absence alone. Model-witnessed separation only; no premise is established and no reality claim is made."
-description = "Separates the collective reading of P1-prime from the varying-holder distributive reading at the level of PowerFor (the whole-to-member step for powers). Sense-mixing control: it relates MODAL_CONTINGENCY_1 and the frame (NECESSARY_11 carrier) without a bridge premise. Establishes no premise."
+description = "Separates the collective reading of P1-prime from the varying-holder distributive reading at the level of PowerFor (the whole-to-member step for powers). Sense-mixing control: it relates MODAL_CONTINGENCY_1 and the frame (the frame carrier, NECESSARY_11, retired as not a sense, #2242) without a bridge premise. Establishes no premise."
 
 [[argument]]
 id = "POWER_OVER_ESSE_1 over each actual contingent concretum, from Pruss's grounding and the transfer bridge"
@@ -232,7 +232,7 @@ premises = []
 conclusion = "Pruss power premises: laws, nonvacuity, collective and distributive separations, omission and rival models"
 rule = "General laws and explicit finite models"
 meaning = "Premise-free: nine laws (one-way exclusion, collapse, necessary fixed-output (deterministic) sources, P2-delta from the creator reading, withholding as two-way giving, the relocated abstention in Pruss's direction, the joint one, PGP's verdict from the distributive powers) and finite models (theist nonvacuity, collective without distributive, distributive without collective, mutual annihilators, eight omissions, three rivals). Model-witnessed separations only; no premise is established and no reality claim is made."
-description = "Premise-free laws and models for the power premises of the route with Pruss's own premise. Sense-mixing control: they relate MODAL_CONTINGENCY_1, NECESSARY_2, POWER_OVER_ESSE_1 and the frame (NECESSARY_11 carrier) without a bridge premise. Establishes no premise."
+description = "Premise-free laws and models for the power premises of the route with Pruss's own premise. Sense-mixing control: they relate MODAL_CONTINGENCY_1, NECESSARY_2, POWER_OVER_ESSE_1 and the frame (the frame carrier, NECESSARY_11, retired as not a sense, #2242) without a bridge premise. Establishes no premise."
 
 [[relation]]
 id = "0cd7ad37-3e66-4c20-8237-69c4365cff63"

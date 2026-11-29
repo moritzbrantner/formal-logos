@@ -1,6 +1,6 @@
 {
   "id": "0149a95b-8551-426a-ae7b-9608bf62e952",
-  "label": "Modal ontological argument on the case profile gives a necessary concretum",
+  "label": "Modal ontological argument on the case profile gives a NECESSARY_2 concretum",
   "argument_id": "410f8588-f2b8-48fd-87a2-8f4255f49679",
   "challenge_module": "TruthCore.Results.Modal.ModalOntologicalCase.Challenge",
   "solution_module": "TruthCore.Results.Modal.ModalOntologicalCase.Solution",

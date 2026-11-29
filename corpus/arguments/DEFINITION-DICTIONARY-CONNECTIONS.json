@@ -17,5 +17,14 @@
   ],
   "disambiguation_ids": [
     "83264cf5-01fe-52fc-9a00-eeb024f6496e"
+  ],
+  "sense_bridges": [
+    {
+      "term": "NECESSARY",
+      "from": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
+      "to": "0387096e-30de-4315-be9f-dbf84b5ee879",
+      "statement_id": "c42d1e07-4d99-5a32-8564-eb0f66cd4859",
+      "role": "conclusion"
+    }
   ]
 }

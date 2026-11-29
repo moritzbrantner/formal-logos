@@ -13,7 +13,7 @@ results = "TruthCore.Results.Causality.NecessarySenseBridges"
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]
-id = "Frame-to-schema strictness controls for the route's NECESSARY_2 box"
+id = "Frame-to-schema strictness controls for the route frame's NECESSARY_17 box"
 lean = "Control.SchemaStrictness"
 paraphrase = "Formal controls on one explicit route frame (one world with no accessibility edge, one candidate individual present there): the B schema and the 5 schema of the frame's box are valid on it (vacuously: no world is accessible), while the route frame is neither KTB nor S5, because it is not reflexive. So neither schema premise entails its registered stronger frame premise. A statement about this interpretation only; no frame is claimed to be the frame of the route."
 definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-MODAL-HIJK-CONVERGENCE"]
@@ -69,7 +69,7 @@ sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2"
 id = "Frame-to-schema strictness controls, checked"
 theorem = "schemaStrictness"
 premises = []
-conclusion = "Frame-to-schema strictness controls for the route's NECESSARY_2 box"
+conclusion = "Frame-to-schema strictness controls for the route frame's NECESSARY_17 box"
 axioms = []
 rule = "One explicit frame checked by unfolding"
 meaning = "Strictness of the two frame-to-schema strength orders: on the one-world frame with no accessibility edge the B and 5 schemas are valid on the route frame and the route frame is neither KTB nor S5. So the B schema does not entail the KTB frame premise and the 5 schema does not entail the S5 frame premise. Model-witnessed only."

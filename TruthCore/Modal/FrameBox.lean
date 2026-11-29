@@ -23,7 +23,8 @@ vocabulary unfolds to it:
   existence atoms; the converse passage, from arbitrary propositions to
   existence, is not definitional and is never claimed here;
 * the T schema premise of the route frame says exactly that the frame box is
-  factive for every one-atom valuation (`onticTSchemaValid_iff`);
+  factive for every one-atom valuation (`onticTSchemaValid_iff`), and it
+  yields the T schema for `NecessaryAt` (`necessaryAt_T_of_onticTSchemaValid`);
 * Scott's raw `GoedelGod.Box` has the same value (`goedelBox_iff`). The
   NECESSARY_8 and NECESSARY_10 senses name that declaration as the box of the
   Scott KB and Goedel 1970 embeddings; this declaration is the box of the
@@ -74,6 +75,15 @@ theorem onticTSchemaValid_iff {W B : Type}
       ∀ (valuation : Valuation W Unit) (w : W),
         FrameNecessaryAt o.frame (fun v => valuation v ()) w → valuation w () :=
   Iff.rfl
+
+/-- The T schema premise about the frame box yields the T schema for Kant's
+de re necessity: instantiate the one-atom valuation with the existence of the
+fixed individual. This is the passage the 17 → 2 schema bridges carry. -/
+theorem necessaryAt_T_of_onticTSchemaValid {W B : Type}
+    (o : TruthCore.German.Kant.CosmologicalInference.Ontic W B)
+    (hT : TruthCore.Causality.ModalSenseSupport.OnticTSchemaValid o) (w : W) (x : B) :
+    TruthCore.German.Kant.CosmologicalInference.NecessaryAt o w x → o.ExistsAt w x :=
+  fun h => hT (fun v _ => o.ExistsAt v x) w h
 
 /-- Scott's raw box over a frame has the same value; the senses differ by the
 embedding they are registered for, not by the operator. -/

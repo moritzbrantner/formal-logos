@@ -162,7 +162,7 @@ premises = []
 conclusion = "Subtraction argument: laws, omission models and the theist model"
 rule = "General laws, explicit finite and one infinite model"
 meaning = "Premise-free laws relating the subtraction conclusion to the stage-one and box K nodes, the literal non-necessitation premise, elementary existence, recombination, the analyst formulation of Lowe's reply, the exact status of S2 at w and the reach of the recombination difference; then nonvacuity, one omission model for each of S1, S3, transitivity and S2, the pairwise-recombination and analyst-Lowe model, and the theist model. Model-witnessed separations and compatibilities; no premise is established and no reality claim is made."
-description = "Premise-free laws and models for the subtraction batch. Sense-mixing control: the laws relate the NECESSARY_2 nodes to possibility over the frame (NECESSARY_11 carrier) without a bridge premise. Establishes no premise and no root obligation."
+description = "Premise-free laws and models for the subtraction batch. Sense-mixing control: the laws relate the NECESSARY_2 nodes to possibility over the frame (the frame carrier, NECESSARY_11, retired as not a sense, #2242) without a bridge premise. Establishes no premise and no root obligation."
 
 [[argument.research_comparisons]]
 target_statement_id = "STMT-NECESSARY-ROOT-BOX-K"

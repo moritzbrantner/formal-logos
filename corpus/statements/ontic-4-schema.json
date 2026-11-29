@@ -1,6 +1,6 @@
 {
   "id": "b5fea0e6-a058-512f-bf11-ca740ebd3f06",
-  "label": "4 schema: whatever is NECESSARY_2 is necessarily NECESSARY_2 on the route's frame",
+  "label": "4 schema: whatever is NECESSARY_17 on the route's frame is NECESSARY_17-ly NECESSARY_17",
   "legacy_id": "STMT-ONTIC-4-SCHEMA",
   "paraphrase": "OPEN modal principle, attribution deferred: the 4 schema 'necessarily p implies necessarily necessarily p' (Lemmon-Scott convergence formula 0 1 2 0) is valid on the route's modal frame, for every proposition and world. By the 4 correspondence it is equivalent to transitivity of the frame.",
   "lean_declaration": "TruthCore.Causality.ModalSenseSupport.Ontic4SchemaValid",

@@ -88,7 +88,7 @@ premises = []
 conclusion = "Pruss actual-absence route: laws, nonvacuity, omission, replacement and S4 conceivability models"
 rule = "General law and explicit finite models"
 meaning = "Premise-free: the global possibility premise implies Pruss's on Euclidean frames; nonvacuity of the sibling on theist and non-Euclidean frames; omission models for each of its five non-logical premises; replacement versus joint absence (Van Cleve); the S4 conceivability bundle, with the being not actual and with it actual at the reading world. Model-witnessed separations only; no premise is established and no reality claim is made."
-description = "Premise-free law and models for the Pruss actual-absence sibling. Sense-mixing control: they relate MODAL_CONTINGENCY_1, NECESSARY_2 and the frame (NECESSARY_11 carrier) without a bridge premise. Establishes no premise."
+description = "Premise-free law and models for the Pruss actual-absence sibling. Sense-mixing control: they relate MODAL_CONTINGENCY_1, NECESSARY_2 and the frame (the frame carrier, NECESSARY_11, retired as not a sense, #2242) without a bridge premise. Establishes no premise."
 
 [[relation]]
 id = "0a58d4c8-12f8-4935-a06e-3b23393149be"

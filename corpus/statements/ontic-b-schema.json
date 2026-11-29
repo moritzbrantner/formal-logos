@@ -1,6 +1,6 @@
 {
   "id": "98bede5a-c5ff-5c26-9af0-10d526d422e2",
-  "label": "B schema: whatever is true is NECESSARY_2-ly possible on the route's frame",
+  "label": "B schema: whatever is true is NECESSARY_17-ly possible on the route's frame",
   "legacy_id": "STMT-ONTIC-B-SCHEMA",
   "paraphrase": "OPEN modal principle, attribution deferred: the B schema 'p implies necessarily possibly p' (convergence formula 0 0 1 1) is valid on the route's modal frame, for every proposition and world. By the B correspondence it is equivalent to symmetry of the frame.",
   "lean_declaration": "TruthCore.Causality.ModalSenseSupport.OnticBSchemaValid",
