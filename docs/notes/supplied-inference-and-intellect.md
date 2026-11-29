@@ -2,7 +2,8 @@
 
 ## Scope and current finding
 
-This independently reviewable continuation of [PR #2249](https://github.com/moritzbrantner/formal-logos/pull/2249)
+This continuation of [PR #2249](https://github.com/moritzbrantner/formal-logos/pull/2249)
+and its note [noncognitive-semantic-grounding](noncognitive-semantic-grounding.md)
 tests a particular step toward `29818edd-9f5a-5414-baa2-9a7d0c8abf18`:
 whether accounting for a recipient's intellectual operation entails possessing
 its positive intellectual perfection. The direct target is
@@ -12,11 +13,13 @@ retains A4's strongest non-composing intrinsic modes from #2187 and #2192,
 the recognition bridge `d1fb6414-976e-4833-908d-17787cca2502`, and cognition
 criterion `3b40009e-1c56-4cce-86ba-1980fd2cb9a7`. No argument from simplicity
 against those modes is used; the documented will-versus-chance stop remains
-in place. This branch starts at main `a320ec4bd0abef6b790b2f81f36479bcebeed1d2`
-and does not incorporate the unmerged changes of #2249.
+in place. The two investigations were written in parallel; both stop at the
+same next test, an independently warranted criterion for the shared positive
+content of apprehension.
 
-**Finding.** There is a worked source-supplied rule-processing account whose
-productive coverage includes the recipient's constitution and execution.
+**Finding.** A stipulated fixture exhibits a consistent productive accounting
+of source-supplied rule processing whose coverage includes the recipient's
+constitution and execution.
 That coverage differs both from ownership of every immediate productive input
 and from performing the recipient's operation. The account therefore makes a
 specific contribution-taxonomy question testable. It does **not** establish
@@ -52,8 +55,9 @@ profile from `IntentionalExemplarExtension.Control`. The source supplies both
 constitution and premises. The recipient's constitution enables its
 comparison and conclusion. The comparison contributes to the conclusion in
 the mediated record; an independent route from the premises supplies the
-conclusion in the bypass record. Both have the same actual occurrences,
-bearers and cause-of-esse facts. Every occurring recipient event, including
+conclusion in the bypass record. By construction, not as proved conjuncts,
+both have the same occurrence function and bearer map; the cause-of-esse facts
+come from the one inherited frame. Every occurring recipient event, including
 constitution, has a productive path from the source.
 
 The certificate checks three distinctions within this interpretation:
@@ -67,7 +71,14 @@ The certificate checks three distinctions within this interpretation:
   is an enabler in the supplied records, not an additional productive input.
 - **Operation possession:** the recipient realizes the selected processing
   respect; the source does not, although it has productive credit for that
-  processing. The comparison-to-conclusion path occurs exactly in the
+  processing. Operation possession is defined in
+  [`069d5bb3`](../../corpus/definitions/069d5bb3-bbce-4952-b877-3282716b34ca.json)
+  as `Realized` for `Control.respect`: bearing an actually occurring
+  comparison or conclusion token. It is not `Has` of `191395d0`, a real
+  determination over the selected pure inventory, and it settles neither
+  formal possession of the same kind nor virtual or eminent possession in
+  another mode. Reading `Has` as `Realized` would be an added identification,
+  so the fixture is no countermodel to preservation. The comparison-to-conclusion path occurs exactly in the
   mediated record.
 
 The last distinction concerns this selected finite operation. It says nothing
@@ -151,7 +162,7 @@ The existing
 already gives the relevant conditional application. It requires:
 actual participated esse; efficient total giving; an independently admitted
 pure determination `k`; recipient possession; and a same-content realization
-interface identifying `Has b k` with the bearer's own correct, apprehended,+cognitively grounded content. Under preservation it derives such apprehension
+interface identifying `Has b k` with the bearer's own correct, apprehended and cognitively grounded content. Under preservation it derives such apprehension
 at the giver. This PR neither reproves that application nor presents it as
 an independent justification of preservation.
 
@@ -184,8 +195,8 @@ and imports none of its simplicity-based exclusions. Calling the turning
 already concealed in the term. The live question is what constitutes that
 act and warrants its classification.
 
-**Provisional assessment (2026-11-29).** The new results improve the strongest
-rival's productive accounting and sharpen the preservation argument's
+**Provisional assessment (2026-11-29).** The new results exhibit a consistent
+productive accounting for the strongest rival in a stipulated fixture and sharpen the preservation argument's
 application burden. They establish neither full noncognitive explanatory
 adequacy nor a new advantage for the intellectual account. The affirmative
 causal-adequacy commitment retains its direct rationale; the finite processing
@@ -220,8 +231,23 @@ adds the selected inferential content, constitutive role and actual route.
 The formal vocabulary and Challenges were committed before the Solution.
 
 Both new results are placed diagnostics for `191395d0`, not arguments that
-discharge it. The definition links state the mathematical interpretation and
-open application burdens. No definitional equivalence is offered as support
-for intellect. The intended root-premise change is none; computed frontier
-comparison, proof verification and independent semantic review are reported
-in the delivery PR. The changes remain separate and unmerged.
+discharge it. `constitution` tests how `Total` and `Has` could be read for a
+supplied recipient process. `protocol` is only a topical test: its type
+mentions no bearer, giver, `Has`, `Pure` or `Total`, and it supplies a
+candidate recipient determination whose membership in the pure inventory is
+not established. The definition links state the mathematical interpretation
+and open application burdens. No definitional equivalence is offered as
+support for intellect. The root-premise frontier is unchanged.
+
+An independent semantic challenge returned REPAIR with no P1. The repair
+rewrote the `protocol` placement note as a topical test, defined operation
+possession against `Has` and the modes of possession, removed paraphrase
+claims that were definitional rather than proved and corrected the term of
+`dd75439c`. The `protocol` argument keeps the three-axiom declaration, the
+only nonempty set the axiom policy permits, although its proof uses only
+`propext`. No
+Challenge or proof changed. A formal omission test, instantiating
+`GivingPreservesDeterminations` with the processing respect as a pure
+determination, `Realized` as `Has` and `SourceCovers` as `Total`, would show
+which of those readings the premise must reject; it needs a new result and
+remains a next step.

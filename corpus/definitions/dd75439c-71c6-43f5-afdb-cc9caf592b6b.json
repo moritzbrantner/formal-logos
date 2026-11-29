@@ -1,7 +1,7 @@
 {
   "id": "dd75439c-71c6-43f5-afdb-cc9caf592b6b",
   "label": "Matched recommendation and its contribution slot",
-  "term": "source-supplied inferential processing",
+  "term": "matched recommendation and its contribution slot",
   "definition": "The input carries three atomic content indices, an accepted atomic premise and an accepted conditional premise. recommendation reuses MatchedRecommendation.recommend: it returns the consequent exactly when both acceptance flags are true and the atomic premise matches the conditional antecedent. slot tests whether this route recommends a specified atom; routed reuses RevisionUptake.revise with an explicit intermediate recommendation port and bypass override.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.SuppliedInference.recommendation",

@@ -11,8 +11,8 @@ definitions = ["dd75439c-71c6-43f5-afdb-cc9caf592b6b"]
 [[statement]]
 id = "Source-covered recipient processing differs from source-owned processing and immediate inputs"
 lean = "Control.ConstitutionCertificate"
-paraphrase = "Two selected execution records reuse the same necessary actual source and distinct recipient frame. Every actual event, including recipient constitution, is source-owned or has a productive path from the source and belongs to an actual recipient whose esse the source causes. In both records the conclusion has a recipient-owned productive input, constitution is a recipient-owned enabler rather than a productive contributor, the recipient realizes the processing respect and the source does not, although the source has productive credit for recipient processing. A path from comparison to conclusion exists exactly in the mediated record. This is a finite interpretation and does not classify genuine apprehension, purity, metaphysical totality or any higher source mode."
-definitions = ["7892d62b-cc79-4354-ac53-432d8ba31213", "dd673fa1-b6fe-4272-987e-009b79493e0c", "dd75439c-71c6-43f5-afdb-cc9caf592b6b", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a", "211a6432-8b8f-53ed-85e3-75173bb15b24", "52352824-6be9-53c6-83d4-82fed9a08cbb", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
+paraphrase = "Two selected execution records reuse the same necessary actual source and distinct recipient frame. Every actual event, including recipient constitution, is source-owned or has a productive path from the source and belongs to an actual recipient whose esse the source causes. In both records the conclusion is not supplied only by source-owned productive inputs, constitution is an enabler of the conclusion rather than one of its productive contributors, the recipient realizes the processing respect and the source does not, although the source has productive credit for recipient processing. A path from comparison to conclusion exists exactly in the mediated record. This is a finite interpretation and does not classify genuine apprehension, purity, metaphysical totality or any higher source mode."
+definitions = ["7892d62b-cc79-4354-ac53-432d8ba31213", "dd673fa1-b6fe-4272-987e-009b79493e0c", "dd75439c-71c6-43f5-afdb-cc9caf592b6b", "069d5bb3-bbce-4952-b877-3282716b34ca", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a", "211a6432-8b8f-53ed-85e3-75173bb15b24", "52352824-6be9-53c6-83d4-82fed9a08cbb", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
 
 [[argument]]
 id = "Test inferential truth preservation and the active recommendation port together"
@@ -30,18 +30,18 @@ theorem = "constitution"
 premises = []
 conclusion = "Source-covered recipient processing differs from source-owned processing and immediate inputs"
 rule = "Compose actual contributor paths and distinguish their bearers from their productive source"
-meaning = "The source supplies constitution and premises, and its productive paths reach the selected comparison and conclusion. Both actual records are coherent. A last-step path analysis distinguishes using the comparison from bypassing it, while cause-of-esse, occurrences and the source's productive coverage stay fixed. The recipient's constitutive role is supplied by the model and is not promoted to an independently efficient input. Neither totality in the preservation premise nor the purity or realization of intellectual apprehension is proved. The inherited actual necessary root facts are reused unchanged."
+meaning = "The source supplies constitution and premises, and its productive paths reach the selected comparison and conclusion. Both actual records are coherent. A last-step path analysis distinguishes using the comparison from bypassing it, while cause-of-esse and the source's productive coverage hold in both records and the occurrence function and bearer map are the same by construction, not proved conjuncts. The recipient's constitutive role is supplied by the model and is not promoted to an independently efficient input. Neither totality in the preservation premise nor the purity or realization of intellectual apprehension is proved. The inherited actual necessary root facts are reused unchanged."
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 
 [[relation]]
 id = "1c15a3cf-cdb2-4755-baf3-7dd78f08c0fa"
-label = "Recommendation routing tests the processing basis of intellectual preservation"
+label = "Recommendation routing supplies a candidate determination for the preservation inventory"
 subject_kind = "result"
 subject_id = "Test inferential truth preservation and the active recommendation port together"
 predicate = "tests"
 object_kind = "statement"
 object_id = "191395d0-e3ac-4aea-bff5-77dd437993b9"
-note = "A positive rule-processing mechanism under supplied content is available, but output correctness and actual mediation do not identify the shared pure cognitive perfection required for the preservation application. This diagnostic is not a countermodel to that premise."
+note = "Topical test of the inventory side of the preservation premise 191395d0-e3ac-4aea-bff5-77dd437993b9. The result exhibits a positive rule-processing mechanism: the reused matching rule preserves truth under a supplied valuation, and an intervention on the intermediate recommendation port detects the mediated route. This is a candidate recipient determination whose membership in the premise's selected inventory of pure determinations is not established. The type mentions no bearer, giver, Has, Pure or Total, so it neither meets the premise's antecedent nor tests its consequent, and it does not show that such processing is or is not the pure cognitive perfection the premise would preserve."
 
 [[relation]]
 id = "ca4432d4-b956-4b50-ac7f-7f63855b78ef"
@@ -51,4 +51,4 @@ subject_id = "03ef1cfa-bd4e-4e97-a2bc-279007115e87"
 predicate = "tests"
 object_kind = "statement"
 object_id = "191395d0-e3ac-4aea-bff5-77dd437993b9"
-note = "Source coverage of every actual process event differs from source ownership of all immediate productive inputs and from realization of the recipient's processing respect. The exact Total and pure cognitive Has interfaces remain open; this does not refute preservation or exclude a higher source mode."
+note = "Tests how the Total and Has parameters of 191395d0-e3ac-4aea-bff5-77dd437993b9 could be read for a supplied recipient process. In the stipulated records, source coverage of every actual event (SourceCovers) differs from source ownership of all immediate productive inputs (OnlySourceInputs) and from operation possession, the realization of the processing respect (069d5bb3-bbce-4952-b877-3282716b34ca). The source has productive credit without realizing that respect. Operation possession is not Has: reading Has as Realized for a processing respect outside the admitted pure inventory would be an added identification, so the fixture is no preservation countermodel. The exact Total and pure cognitive Has interfaces remain open; this does not refute preservation or exclude a higher source mode."

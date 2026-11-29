@@ -1,12 +1,13 @@
 {
   "id": "f0278a5d-463f-449c-85d0-682946eb00e7",
   "label": "Source-covered recipient processing differs from source-owned processing and immediate inputs",
-  "paraphrase": "Two selected execution records reuse the same necessary actual source and distinct recipient frame. Every actual event, including recipient constitution, is source-owned or has a productive path from the source and belongs to an actual recipient whose esse the source causes. In both records the conclusion has a recipient-owned productive input, constitution is a recipient-owned enabler rather than a productive contributor, the recipient realizes the processing respect and the source does not, although the source has productive credit for recipient processing. A path from comparison to conclusion exists exactly in the mediated record. This is a finite interpretation and does not classify genuine apprehension, purity, metaphysical totality or any higher source mode.",
+  "paraphrase": "Two selected execution records reuse the same necessary actual source and distinct recipient frame. Every actual event, including recipient constitution, is source-owned or has a productive path from the source and belongs to an actual recipient whose esse the source causes. In both records the conclusion is not supplied only by source-owned productive inputs, constitution is an enabler of the conclusion rather than one of its productive contributors, the recipient realizes the processing respect and the source does not, although the source has productive credit for recipient processing. A path from comparison to conclusion exists exactly in the mediated record. This is a finite interpretation and does not classify genuine apprehension, purity, metaphysical totality or any higher source mode.",
   "lean_declaration": "TruthCore.Causality.SuppliedInference.Control.ConstitutionCertificate",
   "definition_ids": [
     "7892d62b-cc79-4354-ac53-432d8ba31213",
     "dd673fa1-b6fe-4272-987e-009b79493e0c",
     "dd75439c-71c6-43f5-afdb-cc9caf592b6b",
+    "069d5bb3-bbce-4952-b877-3282716b34ca",
     "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
     "7b20df90-a3d9-41c7-be8b-1d2beb5b995a",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",

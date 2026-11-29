@@ -8,7 +8,7 @@
   "date": "2026-11-29",
   "kind": "derivation",
   "outcome": "blocked",
-  "summary": "Continued PR-2249 independently from main a320ec4. The new SuppliedInference protocol composes the existing truth-preserving recommendation with mediated and bypass routing: whole natural response functions agree while recommendation-port interventions distinguish the active route. The constitution certificate reuses the actual necessary source frame and actual exercise/contributor machinery. Every occurring recipient event, including constitution and comparison, traces to the source, while the recipient owns the selected processing and its immediate conclusion input. Constitution is an enabler in the stipulated records, not a productive contributor. Source coverage is not identified with the canonical Total parameter, and lack of this finite processing mode at the source is not lack of intellectual perfection. Existing subjectGroundedApprehensionPreserved supplies the conditional intellectual-preservation application; no duplicate theorem or new unconditional intellect route is claimed. Strongest affirmative causal-adequacy warrant and the source-owned manifestation/recipient-realization rival remain explicit. Mathematical content interpretation and actual cognitive realization are separate. No simplicity-based exclusion, will-versus-chance reopening, merge or reconciliation.",
+  "summary": "Continued PR-2249 in parallel from main a320ec4. The new SuppliedInference protocol composes the existing truth-preserving recommendation with mediated and bypass routing: whole natural response functions agree while recommendation-port interventions distinguish the active route. The constitution certificate reuses the actual necessary source frame and actual exercise/contributor machinery. Every occurring recipient event, including constitution and comparison, traces to the source, while the recipient owns the selected processing and its immediate conclusion input. Constitution is an enabler in the stipulated records, not a productive contributor. Source coverage is not identified with the canonical Total parameter, and lack of this finite processing mode at the source is not lack of intellectual perfection. Existing subjectGroundedApprehensionPreserved supplies the conditional intellectual-preservation application; no duplicate theorem or new unconditional intellect route is claimed. Strongest affirmative causal-adequacy warrant and the source-owned manifestation/recipient-realization rival remain explicit. Mathematical content interpretation and actual cognitive realization are separate. No simplicity-based exclusion or will-versus-chance reopening is used. An independent semantic challenge returned REPAIR with no P1: the protocol placement note now records only a topical test, since its type mentions no bearer, giver, Has, Pure or Total; operation possession (Realized for the selected processing respect) is defined against Has of the preservation premise and against formal, virtual and eminent possession; paraphrases no longer state by-construction facts as proved conjuncts. The protocol argument keeps the three-axiom declaration, the only nonempty set the axiom policy permits, although its proof uses only propext. The companion semantic-grounding investigation (PR-2249) reaches the same next test.",
   "blocker": "The rule-processing implementation and source coverage do not supply a mode-neutral criterion for genuine subject-owned apprehension. To advance the intellectual route, warrant why adequate total production must preserve that same positive cognitive content in the source rather than realize it through a wholly source-supplied recipient constitution. To advance the rival, substantiate how its constitution realizes determinate intentional grasp, not just externally interpreted correct processing. The direct causal-adequacy commitment remains a legitimate support option; the finite diagnostic is not a metaphysical counterexample to it.",
   "evidence": [
     "5ac90bb6-aa98-4892-9aff-f157cb15feac",
@@ -28,6 +28,14 @@
       "role": "review",
       "provider": "codex",
       "model": "gpt-6.2-astra",
+      "effort": "high",
+      "date": "2026-11-29",
+      "pr": "PR-2258"
+    },
+    {
+      "role": "repair",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
       "effort": "high",
       "date": "2026-11-29",
       "pr": "PR-2258"
