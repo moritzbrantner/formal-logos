@@ -1,10 +1,7 @@
 {
   "id": "53c5d80d-1759-40f0-947d-1f551fe8c529",
-  "label": "cards (ordinary)",
-  "lemma": "cards",
+  "label": "card (ordinary)",
+  "lemma": "card",
   "class": "ordinary",
-  "forms": [
-    "card"
-  ],
-  "gloss": "Playing cards, as in two cards leaning on each other."
+  "gloss": "A playing card, as in two cards leaning on each other."
 }

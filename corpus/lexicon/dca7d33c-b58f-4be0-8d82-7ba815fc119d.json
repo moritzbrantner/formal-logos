@@ -1,0 +1,13 @@
+{
+  "id": "dca7d33c-b58f-4be0-8d82-7ba815fc119d",
+  "label": "stand-in (technical)",
+  "lemma": "stand-in",
+  "class": "technical",
+  "forms": [
+    "stand-ins"
+  ],
+  "definition_ids": [
+    "fae7bbb8-931c-4a95-9f44-1d59921d1c83"
+  ],
+  "note": "The stand b x relation of the favouring frame: what stands in for a candidate in a favouring."
+}

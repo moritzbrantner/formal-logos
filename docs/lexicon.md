@@ -137,6 +137,15 @@ word is technical (reuse those records), gets a reviewed ordinary sibling with
 A hit on a compound's first or last word needs a look at the uses: the gloss
 must not stand in for the compound's defined sense.
 
+Then run a stem pass for derived words: strip the prefixes `non-`, `un-`,
+`in-` and `self-` and the suffixes `-er`, `-ness`, `-ity`, `-ly`, `-ion` and
+`-ive` from each new lemma and form, and match the stem against the technical
+lemmas and forms and against the words deliberately left untraced. A hit is
+treated like an exact hit (`nonintrinsic`, `unexercised`, `bruteness`), unless
+the word is not derived from that base in meaning (`inform`, `respective`).
+Also check that a withdrawn hyphenated word is not still traced part by part
+(`stand-in` as `stand` and `in`).
+
 ## Ratchet
 
 `corpus/lexicon-allowlist.json` is generated. It grandfathers whole fields.
