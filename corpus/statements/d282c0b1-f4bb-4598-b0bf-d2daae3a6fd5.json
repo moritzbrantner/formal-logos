@@ -1,6 +1,6 @@
 {
   "id": "d282c0b1-f4bb-4598-b0bf-d2daae3a6fd5",
-  "label": "Computed histories satisfy historical coverage and escape prior-function closure",
+  "label": "Computed histories meet historical coverage; given a selected token, escape prior-function closure",
   "paraphrase": "For every History, its explicit token/fact interpretation satisfies historical coverage, every alternating ancestry edge decreases generation, and an inhabited selected history has an accessible eligible function while grounding-activity closure fails. The stipulated explanatory edges are partial; no assertion that every real explanation or all proper functions has this interpretation.",
   "lean_declaration": "TruthCore.Causality.FunctionHistory.HistoryAdapter.Certificate",
   "definition_ids": [

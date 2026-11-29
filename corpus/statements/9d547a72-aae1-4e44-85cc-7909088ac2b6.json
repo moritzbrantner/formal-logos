@@ -8,5 +8,10 @@
     "21d91875-505c-499c-a2c3-c502719f0eea",
     "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b",
     "4055cd38-c059-55cc-88d0-0c864f4a21aa"
-  ]
+  ],
+  "connection_plan": {
+    "target_statement_id": "191395d0-e3ac-4aea-bff5-77dd437993b9",
+    "missing_bridge": "The retention equations bear on 191395d0 only through acquisitionBoundary (33dea29a) and mechanismCalibration (5f06ef8a), which use them to locate where the selected profile is acquired. A direct test would need what those results also lack: the selected RetentionLink identified with efficient total giving of participated esse, and the Selected profile with an admitted determination of the giver.",
+    "blocker": "Reproduction is not total giving of participated esse, and a selected role is relational, not a pure determination; no record relates them. Until such a bridge exists these are support lemmas of the mechanism with no root-route consumer of their own, so they are not placed as a test."
+  }
 }

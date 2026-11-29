@@ -1,6 +1,6 @@
 {
   "id": "351e7307-9ea2-4f11-954b-4ab46edcdf0c",
-  "label": "Backward selected-history preservation is equivalent to no selected tokens",
+  "label": "Finite-origin histories: backward selected-role preservation iff no selected tokens",
   "paraphrase": "For any supplied finite-origin history, unrestricted backward preservation of the same selected profile is equivalent to the absence of all selected tokens. This is an exact strength audit inside the declared model class, not a characterization of the source-intellect preservation premise.",
   "lean_declaration": "TruthCore.Causality.FunctionHistory.PreservationAudit",
   "definition_ids": [

@@ -19,15 +19,14 @@ established by the historical-function test.
 
 This continuation starts at `a320ec4bd0abef6b790b2f81f36479bcebeed1d2`.
 It reads [#2249](https://github.com/moritzbrantner/formal-logos/pull/2249)
-at `9ab0663a879c6d4eaf00f2d95944ed6bb78eb348` and
-[#2250](https://github.com/moritzbrantner/formal-logos/pull/2250)
-as prior research, without importing or reconciling their changes. The
+and [#2250](https://github.com/moritzbrantner/formal-logos/pull/2250)
+as prior research (by PR, not a pinned head), without importing or reconciling their changes. The
 historical first-occurrence distinction was already stated in
 [the material-function investigation](goodness-form-end-definitions.md#from-material-function-to-source-finality-2026-11-25).
 The new work does not claim to discover it again. The earlier maintenance
 recurrence, selection filter, and `RootDescent` kernel are reused.
 
-Delivered as independently reviewable draft
+Delivered in
 [#2261](https://github.com/moritzbrantner/formal-logos/pull/2261).
 
 All new formulations are analyst reconstructions with attribution deferred.
@@ -165,9 +164,19 @@ Likewise, intellectual apprehension does not by its label establish either
 content individuation or exhaustive constituent coverage. The simplicity
 application from #2250 and recognition
 [`d1fb6414`](../../corpus/statements/d1fb6414-976e-4833-908d-17787cca2502.json)
-receive no discharge here. The premise-free controls are placed diagnostics; the conditional
-results carry explicit, currently unbuilt connection plans. Neither is a
-derivation of those existing targets.
+receive no discharge here. The premise-free audit, adapter and controls are
+placed diagnostics, and each `tests` note says which premise or rationale it
+calibrates. The preservation audit, acquisition boundary and mechanism
+calibration calibrate why `191395d0` must be restricted to pure
+determinations; the adapter, fork and coverage controls test the
+apprehension rationale for `d1fb6414`. The retention laws are support lemmas
+of the mechanism and are not placed as a test; their conclusion, like the
+conditional results, carries an explicit, currently unbuilt connection plan.
+None of these is a derivation of those existing targets. "Function" has two
+senses here, a role acquired through selection history and an intrinsic
+function that no output explains; the
+[disambiguation](../../corpus/disambiguations/fa1b4a7d-32b4-4a33-bff8-5dd90ad342d0.json)
+records which result uses which, and no argument passes between them.
 
 The remaining discriminating test needs a positive realization of source
 content or a justified restriction on preservation: why actual subject-level
@@ -210,4 +219,12 @@ to work around it. Consequently full-root sense-inclusion generation,
 definition-status refresh and affected-library NanoDa are not locally
 certified; preflight explicitly skipped the inclusion check without the root
 build. These remain CI obligations, separate from the seven accepted
-result-level certificates. The investigation remains independent and unmerged.
+result-level certificates.
+
+The independent semantic challenge of 2026-11-29 returned REPAIR with no P1.
+The repair replaced the shared boilerplate `tests` notes with specific
+bearings and withdrew the `retentionLaws` placement as contrived (connection
+plan instead). It also added the function-sense disambiguation with its
+`IntrinsicFunction` declaration and restored the `SomeSelected` guard and
+the finite-origin scope in two statement labels. No theorem or Challenge
+changed.

@@ -11,6 +11,11 @@ lean = "RetentionLaws"
 definitions = ["a3c1e7ef-e783-4740-b18c-e13245c10e11", "21d91875-505c-499c-a2c3-c502719f0eea", "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b", "4055cd38-c059-55cc-88d0-0c864f4a21aa"]
 paraphrase = "For any supplied History, selection of a token is equivalent to positive generation and computed presence; a retention link exactly requires the same-variant successor, prior presence, heritability and positive challenged reserve; changing just its benefit input makes a present heritable variant retained or rejected. These are theorems of the declared deterministic mechanism, not empirical selection laws."
 
+[statement.connection_plan]
+target_statement_id = "191395d0-e3ac-4aea-bff5-77dd437993b9"
+missing_bridge = "The retention equations bear on 191395d0 only through acquisitionBoundary (33dea29a) and mechanismCalibration (5f06ef8a), which use them to locate where the selected profile is acquired. A direct test would need what those results also lack: the selected RetentionLink identified with efficient total giving of participated esse, and the Selected profile with an admitted determination of the giver."
+blocker = "Reproduction is not total giving of participated esse, and a selected role is relational, not a pure determination; no record relates them. Until such a bridge exists these are support lemmas of the mechanism with no root-route consumer of their own, so they are not placed as a test."
+
 [[statement]]
 id = "963995d4-371e-49b5-97ba-fa4b1fa71890"
 label = "Some token has the computed selected-history profile"
@@ -32,7 +37,7 @@ blocker = "The actual mechanism is reproduction and its determination is relatio
 
 [[statement]]
 id = "351e7307-9ea2-4f11-954b-4ab46edcdf0c"
-label = "Backward selected-history preservation is equivalent to no selected tokens"
+label = "Finite-origin histories: backward selected-role preservation iff no selected tokens"
 lean = "PreservationAudit"
 definitions = ["21d91875-505c-499c-a2c3-c502719f0eea", "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b", "9122cf3c-6805-41f4-bfbb-860f76f20a05"]
 paraphrase = "For any supplied finite-origin history, unrestricted backward preservation of the same selected profile is equivalent to the absence of all selected tokens. This is an exact strength audit inside the declared model class, not a characterization of the source-intellect preservation premise."
@@ -58,7 +63,7 @@ blocker = "The positive history escapes prior-function closure, while the strong
 
 [[statement]]
 id = "d282c0b1-f4bb-4598-b0bf-d2daae3a6fd5"
-label = "Computed histories satisfy historical coverage and escape prior-function closure"
+label = "Computed histories meet historical coverage; given a selected token, escape prior-function closure"
 lean = "HistoryAdapter.Certificate"
 definitions = ["a3c1e7ef-e783-4740-b18c-e13245c10e11", "21d91875-505c-499c-a2c3-c502719f0eea", "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "5362e7ca-9237-4c73-ab4c-0778807a86ae", "5501befb-8a07-4c82-bb25-54aa63274ed3", "ec9c4809-3f7e-457d-a3d1-f3dbcb5dafde", "317dc3dd-af75-4e12-aac4-3d2d1f987efa", "e7164334-711b-4686-ad58-9ad5ccf0c4cf"]
 paraphrase = "For every History, its explicit token/fact interpretation satisfies historical coverage, every alternating ancestry edge decreases generation, and an inhabited selected history has an accessible eligible function while grounding-activity closure fails. The stipulated explanatory edges are partial; no assertion that every real explanation or all proper functions has this interpretation."
@@ -87,16 +92,6 @@ axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Unfold the existing filter and the successor recurrence, keeping token identity fixed"
 meaning = "Proves the actual law of this deterministic mechanism. It gives a positive prior presence/heredity/benefit account rather than assigning selectedness. The law is not an independent account of every function or mental content."
 
-[[relation]]
-id = "76f12d3d-3c92-4e1a-a180-3982a680a971"
-label = "Computed reserve retention fixes the historical-profile conditions tests source scope"
-subject_kind = "result"
-subject_id = "40ba4c47-4ab4-42af-bc05-0ce6db37eb50"
-predicate = "tests"
-object_kind = "statement"
-object_id = "191395d0-e3ac-4aea-bff5-77dd437993b9"
-note = "Placed diagnostic only. Tests a proposed historical-function or explanatory-coverage rationale; neither the exact pure-perfection preservation premise nor containment-recognition is derived or refuted. An ultimate application needs the same bearer, content, causal scope and independently warranted eligibility."
-
 [[argument]]
 id = "c6bf66a1-ed81-441c-b850-19ee96b72635"
 label = "Finite-origin selected function has an acquisition boundary"
@@ -115,12 +110,13 @@ subject_id = "c6bf66a1-ed81-441c-b850-19ee96b72635"
 predicate = "tests"
 object_kind = "statement"
 object_id = "191395d0-e3ac-4aea-bff5-77dd437993b9"
-note = "Conditional diagnostic; connection currently planned. Tests a proposed historical-function or explanatory-coverage rationale; neither the exact pure-perfection preservation premise nor containment-recognition is derived or refuted. An ultimate application needs the same bearer, content, causal scope and independently warranted eligibility."
+note = "Calibrates the same restriction of 191395d0 from the positive side: given some selected token, an actual retention link has a selected child and an unselected parent, so the selected profile is acquired along the lineage rather than preserved from the producer. That is a concrete case an unrestricted preservation principle would have to exclude; 191395d0 avoids it by admitting pure determinations only. The guard SomeSelected h is an explicit premise, and the conclusion keeps a connection plan (33dea29a) rather than a root-route consumer."
 
 [[argument]]
 id = "271d1e49-4c1d-4a8f-b870-6a1795f32cc4"
 label = "Audit unrestricted preservation against the actual acquisition mechanism"
 theorem = "preservationAudit"
+disambiguations = ["fa1b4a7d-32b4-4a33-bff8-5dd90ad342d0"]
 premises = []
 conclusion = "351e7307-9ea2-4f11-954b-4ab46edcdf0c"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
@@ -135,12 +131,13 @@ subject_id = "271d1e49-4c1d-4a8f-b870-6a1795f32cc4"
 predicate = "tests"
 object_kind = "statement"
 object_id = "191395d0-e3ac-4aea-bff5-77dd437993b9"
-note = "Placed diagnostic only. Tests a proposed historical-function or explanatory-coverage rationale; neither the exact pure-perfection preservation premise nor containment-recognition is derived or refuted. An ultimate application needs the same bearer, content, causal scope and independently warranted eligibility."
+note = "Calibrates why the preservation premise 191395d0 must be restricted to pure determinations: in any finite-origin history of this mechanism, unrestricted backward preservation of the same historical (selected) profile along the computed lineage holds exactly when no token is selected. A preservation principle ranging over relational historical profiles would therefore exclude every selected function, so GivingPreservesDeterminations has to admit pure determinations only. Reproduction is not identified with total giving of participated esse, and nothing here refutes 191395d0."
 
 [[argument]]
 id = "bdd957ed-d6ce-4254-a93c-4c5d47a8526e"
 label = "Accessible function ancestry requires an exception to one coverage claim"
 theorem = "coverageFork"
+disambiguations = ["fa1b4a7d-32b4-4a33-bff8-5dd90ad342d0"]
 premises = ["a60f3f85-5abc-4524-a110-3214acfd576e"]
 conclusion = "04f2c494-388b-4132-9de7-b6780c8f139b"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
@@ -155,12 +152,13 @@ subject_id = "bdd957ed-d6ce-4254-a93c-4c5d47a8526e"
 predicate = "tests"
 object_kind = "statement"
 object_id = "d1fb6414-976e-4833-908d-17787cca2502"
-note = "Conditional diagnostic; connection currently planned. Tests a proposed historical-function or explanatory-coverage rationale; neither the exact pure-perfection preservation premise nor containment-recognition is derived or refuted. An ultimate application needs the same bearer, content, causal scope and independently warranted eligibility."
+note = "States the scope fork that the recognition rationale for d1fb6414 must pass: given one accessible eligible function, either some eligible function lacks a grounding output (historical coverage fails) or some grounding output lacks an eligible-function antecedent (prior-function closure fails). A regress of selected functions cannot both explain every function and be closed under prior functions. The fork locates the exception a recognition route would have to fill with an apprehending basis, without excluding a noncognitive intrinsic base; the bridge stays planned on 04f2c494."
 
 [[argument]]
 id = "4fafdcd2-2170-4acf-8377-d61299747e01"
 label = "Realized retention histories instantiate the exact coverage escape"
 theorem = "historyAdapter"
+disambiguations = ["fa1b4a7d-32b4-4a33-bff8-5dd90ad342d0"]
 premises = []
 conclusion = "d282c0b1-f4bb-4598-b0bf-d2daae3a6fd5"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
@@ -175,7 +173,7 @@ subject_id = "4fafdcd2-2170-4acf-8377-d61299747e01"
 predicate = "tests"
 object_kind = "statement"
 object_id = "d1fb6414-976e-4833-908d-17787cca2502"
-note = "Placed diagnostic only. Tests a proposed historical-function or explanatory-coverage rationale; neither the exact pure-perfection preservation premise nor containment-recognition is derived or refuted. An ultimate application needs the same bearer, content, causal scope and independently warranted eligibility."
+note = "Tests the rationale for d1fb6414 that a favouring stand-in which determinately guides must be apprehended, at the derivative level: a noncognitive selection history explains a determinate derivative role with historical coverage, and given some selected token the role is accessible and escapes prior-function closure, with no representation or apprehension predicate. So determinate derivative guidance does not by itself require apprehension. The arena's explanation edges are a stipulated, partial reading of the mechanism, and no source-level application is made."
 
 [[argument]]
 id = "3959bf15-a541-4fe8-a2f5-717a0e3d18f5"
@@ -195,12 +193,13 @@ subject_id = "3959bf15-a541-4fe8-a2f5-717a0e3d18f5"
 predicate = "tests"
 object_kind = "statement"
 object_id = "191395d0-e3ac-4aea-bff5-77dd437993b9"
-note = "Placed diagnostic only. Tests a proposed historical-function or explanatory-coverage rationale; neither the exact pure-perfection preservation premise nor containment-recognition is derived or refuted. An ultimate application needs the same bearer, content, causal scope and independently warranted eligibility."
+note = "Shows the calibration of 191395d0 is nonvacuous: in one computed reserve-driven history, retention, an acquired selected role at generations 1 and 2, its absence at generation 0, and the generation-2 token's later malfunction are jointly realized, and the acquisition boundary holds. The selected role survives the token's current failure, so it is a relational historical profile rather than a determination of the bearer, the kind of profile that 191395d0's restriction to pure determinations leaves out. No truth-evaluable cognition is inferred from the role."
 
 [[argument]]
 id = "08f1fec6-3ca9-4421-9254-16e604a77807"
 label = "Check the intrinsic-base and beginningless-history alternatives"
 theorem = "coverageControls"
+disambiguations = ["fa1b4a7d-32b4-4a33-bff8-5dd90ad342d0"]
 premises = []
 conclusion = "83d5fd96-a138-4cb3-8c60-889b45cce6f5"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
@@ -215,4 +214,4 @@ subject_id = "08f1fec6-3ca9-4421-9254-16e604a77807"
 predicate = "tests"
 object_kind = "statement"
 object_id = "d1fb6414-976e-4833-908d-17787cca2502"
-note = "Placed diagnostic only. Tests a proposed historical-function or explanatory-coverage rationale; neither the exact pure-perfection preservation premise nor containment-recognition is derived or refuted. An ultimate application needs the same bearer, content, causal scope and independently warranted eligibility."
+note = "Tests the same rationale for d1fb6414 at the source: in two models an intrinsic (essential-function) base and a beginningless history each escape the coverage fork without apprehension. The broad class with an intrinsic base has an accessible function and prior-function closure but fails historical coverage; the infinite history meets both coverage claims and has no accessible function. A recognition argument for d1fb6414 must therefore exclude both alternatives independently; the fork alone does not make a basis intellectual."

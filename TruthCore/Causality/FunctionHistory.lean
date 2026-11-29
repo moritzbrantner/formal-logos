@@ -168,6 +168,17 @@ def GroundingActivityCovered (A : Arena W B F) (w : W)
   ∀ f e, Eligible f → Output e → A.explains w e f →
     ∃ g, Eligible g ∧ A.explains w g e
 
+/-- An eligible function that no eligible output explains at the world: a
+function had essentially or intrinsically, not acquired through a selection
+history. This is the sense of "function" an essential-function base uses,
+in contrast to `Selected`, a role acquired by a preceding retention episode.
+`¬ HistoricalCoverage` holds exactly when some eligible fact is such a
+function; the broad class of `CoverageControl` has one. It asserts neither
+that such a function exists nor that it is apprehended. -/
+def IntrinsicFunction (A : Arena W B F) (w : W) (Eligible Output : F → Prop)
+    (f : F) : Prop :=
+  Eligible f ∧ ¬ ∃ e, Output e ∧ A.explains w e f
+
 /-- Only one eligible accessible function is needed. Global well-foundedness
 of all explanation is stronger. Accessibility of the composed ancestry is
 not inferred from separate well-foundedness of the two sorts of edge. -/
