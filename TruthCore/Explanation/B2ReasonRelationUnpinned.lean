@@ -18,18 +18,21 @@ at `v`" as "a distinct cause of `x`'s esse, with `x` existing at `v`".
 
 These lemmas are not `restates_conclusion` certificates (#2190). The marker
 needs the witness to be an intended model of the parameter's recorded meaning.
-Here the parameter is the substantive middle term of the route, and the
-witness `B := C` reads it as the conclusion's own predicate: reasons by
-another are the distinct esse-causes. That settles BX1, BX2 and the converse
-of BX2 by construction. It is the syllogism collapse that docs/corpus-model.md
-("Results that restate their conclusion") excludes, as for 7464d5a7
-(`defectsRepresentationIff`). The recorded meaning keeps the relation apart
-from causes: DEF d513fb8a says a reason token "is neither an external
-efficient cause" nor a proof of explanatory sufficiency, and leaves the
-difference between explanatory relations and causes open. Statement 608a262d
-("a reason token need not be a cause") and BX2 ("does not say that every
-cause is a reason") are permissive; they alone would not exclude a model in
-which every reason is a cause.
+Here the parameter is the substantive middle term of the route ("a reason
+by another, distinct from `x`"), and the witness `B := C` defines it as B2's
+own predicate: a token is admitted exactly when its source is a distinct
+esse-cause. That makes the open bridges BX1 and BX2 (statements 6c6191dc,
+0e44041e; argument a8823bd2 records a rival with non-causal reasons for
+contingent existence as denying them) true by definition. So the witness is
+licensed by B2, not by the reason relation's recorded meaning, and under that
+meaning the premises still add the bridges.
+It is the syllogism collapse that docs/corpus-model.md ("Results that restate
+their conclusion") excludes, as for 7464d5a7 (`defectsRepresentationIff`).
+The records on the reason relation are permissive context only: DEF d513fb8a
+lets `Model.explains` stipulate which tokens explain which existence facts
+and leaves the relation of reasons to causes open; 608a262d ("a reason token
+need not be a cause") and BX2 ("does not say that every cause is a reason")
+likewise forbid nothing here.
 
 What the lemmas do show: Lean fixes nothing about `ex` beyond its type, and
 the #312 soundness condition does not fix it either. So the routes' formal
