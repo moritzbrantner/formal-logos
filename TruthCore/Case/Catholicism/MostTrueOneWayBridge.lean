@@ -100,16 +100,19 @@ being than `true`, nothing is more true than anything. -/
 def cInAct (_ _ : Bool) : Prop := True
 def cMoreIn (r x y : Bool) : Prop := r = esse ∧ x = false ∧ y = true
 
-/-- Three respects (`a` truth, `b` being, `top` another perfection): only the
-third is had, so truth-only-with-being holds vacuously and actuality fails. -/
-def tInAct (_ : Bool) (r : Trio) : Prop := r = .top
+/-- Three respects (`a` truth, `b` being, `top` another perfection). `true` has
+truth and being and not the third; `false` has only the third perfection and no
+being. Truth only with being holds (with something true), the full agreement
+holds with nothing compared, and actuality fails at `false`. -/
+def tInAct (x : Bool) (r : Trio) : Prop :=
+  (x = true ∧ r ≠ .top) ∨ (x = false ∧ r = .top)
 
-/-- First probe fixture (#2190): `false` has truth only, `true` has every
+/-- Probe fixture of control 7 (#2190): `false` has truth only, `true` has every
 perfection and is more true than `false`; nothing is compared in being. -/
 def pInAct (x r : Bool) : Prop := x = true ∨ r = verum
 def pMoreIn (r x y : Bool) : Prop := r = verum ∧ x = true ∧ y = false
 
-/-- Second probe fixture (#2190), beings `Trio`: `top` is more true than `a` and
+/-- Probe fixture of control 6 (#2190), beings `Trio`: `top` is more true than `a` and
 `b`; `b` is more a being than `a` without being more true than it. -/
 def qInAct (_ : Trio) (_ : Bool) : Prop := True
 def qMoreIn (r : Bool) (x y : Trio) : Prop :=
@@ -118,14 +121,16 @@ def qMoreIn (r : Bool) (x y : Trio) : Prop :=
 /-- The controls, one conjunct per numbered item.
 
 1. Strictness and nonvacuity: actuality, the one-way comparison and the target
-   hold, a maximum in truth exists (`top`), and the full agreement fails.
+   hold, a maximum in truth exists (`top`), and the full agreement fails; both
+   comparatives of the fixture are irreflexive and transitive in every respect.
 2. Omission of the one-way comparison (`CrossedTops`, reused): actuality holds,
    the comparison fails, the target fails.
 3. Omission of actuality: the one-way comparison holds, truth-only-with-being
    fails, the target fails.
 4. The converse direction does not suffice: actuality and the truth-to-being
    comparison hold, the target fails.
-5. Truth-only-with-being is strictly weaker than actuality.
+5. Truth only with being and the full agreement hold, with something true, and
+   actuality fails: neither entails actuality.
 6. #2190 probe: the target and actuality hold, the one-way comparison fails.
 7. #2190 probe: the target and the one-way comparison hold, actuality fails, with
    a maximum in truth (`true`). -/
@@ -134,7 +139,9 @@ def Controls : Prop :=
     MoreInBeingIsMoreTrueReading sMoreIn verum esse ∧
     MostTrueIsMostBeingReading sInAct sMoreIn verum esse ∧
     IsMaximumIn sInAct sMoreIn verum .top ∧
-    ¬ AsToBeingSoToTruthReading sInAct sMoreIn verum esse) ∧
+    ¬ AsToBeingSoToTruthReading sInAct sMoreIn verum esse ∧
+    (∀ r x, ¬ sMoreIn r x x) ∧
+    (∀ r x y z, sMoreIn r x y → sMoreIn r y z → sMoreIn r x z)) ∧
   (ActualityOnlyInsofarAsBeingReading
       TruthCore.Models.QuartaViaMaximumControls.CrossedTops.inAct esse ∧
     ¬ MoreInBeingIsMoreTrueReading
@@ -147,7 +154,8 @@ def Controls : Prop :=
   (ActualityOnlyInsofarAsBeingReading cInAct esse ∧
     MoreTrueIsMoreInBeing cMoreIn verum esse ∧
     ¬ MostTrueIsMostBeingReading cInAct cMoreIn verum esse) ∧
-  (TruthOnlyWithBeing tInAct Trio.a Trio.b ∧
+  (TruthOnlyWithBeing tInAct Trio.a Trio.b ∧ tInAct true Trio.a ∧
+    AsToBeingSoToTruthReading tInAct (fun _ _ _ => False) Trio.a Trio.b ∧
     ¬ ActualityOnlyInsofarAsBeingReading tInAct Trio.b) ∧
   (MostTrueIsMostBeingReading qInAct qMoreIn verum esse ∧
     ActualityOnlyInsofarAsBeingReading qInAct esse ∧

@@ -69,11 +69,11 @@ theorem mostTrue_iff_oneWayAtTruthMaxima {W B T R : Type} (F : GradesFrame W B T
   · intro hAt m hm
     exact ⟨hPresence m hm.1, fun y hy => hm.2 y (hAt m hm y hy)⟩
 
-/-- Horizontal support: the one-way comparison from one-way halves of the open
-premises `IntelligibilityProportionedToBeing` (being to intelligibility) and
-`TruthOfThingsIsIntelligibility` (intelligibility to truth), both in
-`Round3FourthWay`; no converse half is used. Not a corpus result: the halves are
-not corpus statements (docs/notes/most-true-one-way-bridge-1840.md). -/
+/-- A weakening of the existing intelligibility route (argument 2db4a37a): the
+one-way comparison from one-way halves of its premises, being to intelligibility
+(`IntelligibilityProportionedToBeing`) and intelligibility to truth
+(`TruthOfThingsIsIntelligibility`); no converse half is used. Not a corpus
+result (docs/notes/most-true-one-way-bridge-1840.md). -/
 theorem oneWayOfIntelligibilityHalves {W B T R : Type} (F : GradesFrame W B T R)
     (verum intel : R)
     (hBeingIntel : ∀ x y, F.MoreIn F.esse x y → F.MoreIn intel x y)
@@ -92,8 +92,8 @@ theorem controls : Control.Controls := by
     Control.qInAct, Control.qMoreIn,
     TruthCore.Models.QuartaViaMaximumControls.CrossedTops.inAct,
     TruthCore.Models.QuartaViaMaximumControls.CrossedTops.moreIn]
-  refine ⟨⟨?_, ?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩, ⟨?_, ?_⟩,
-    ⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_⟩⟩
-  all_goals decide
+  refine ⟨⟨?_, ?_, ?_, ?_, ?_, fun r x => ?_, fun r x y z => ?_⟩, ⟨?_, ?_, ?_⟩,
+    ⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_⟩, ⟨?_, ?_, ?_⟩, ⟨?_, ?_, ?_, ?_⟩⟩
+  all_goals (try cases r) <;> (try cases x) <;> (try cases y) <;> (try cases z) <;> decide
 
 end TruthCore.Results.Case.Catholicism.MostTrueOneWayBridge
