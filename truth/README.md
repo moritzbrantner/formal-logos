@@ -561,7 +561,28 @@ Explorer's synthetic-corpus tests, the Python corpus-content tests
 
 `truth frontier-diff --base REV [--head REV] [--frontier-root STATEMENT-ID]`
 ports `corpus.py frontier-diff`: the delta between the reaching-root frontier
-of the base revision and of the head revision or working tree.
+of the base revision and of the head revision or working tree. The text lists
+identities and status changes only (owner direction 2026-11-24): support
+bundles added or removed, premises added, removed or moved (a move to `closed`
+names its closure reason and, when it is not established, the open premises
+it rests on, traced through first closing steps), and route dependency
+changes; the support-bundle totals close it as a `diagnostic (scale, not
+progress)` line. A premise closed by rule (d) that is not established (so its
+closure rests on open premises) is reported apart, under
+`closed via transcription from an open leaf (relabeling, not discharge …)`,
+with the open leaves it rests on (JSON `relabeled_closures`; #1842,
+`docs/corpus-model.md`). `truth/tests/frontier_relabel.rs` reproduces the
+#1841 shape against the golden `tests/frontier_relabel.golden.txt`:
+
+```text
+moved (bare -> closed):
+  K validity [10000003] (proved from open premises: Tautology (stronger bare leaf) [10000002] (bare))
+  Defended premise [10000006] (alternatives_refuted)
+  Control consequence [10000008] (via_transcription)
+closed via transcription from an open leaf (relabeling, not discharge: rule (d) carries a closure that rests on open premises):
+  Frame validity [10000004] (bare -> closed): transcription step 2 [30000002] from K validity [10000003]; rests on open premises: Tautology (stronger bare leaf) [10000002] (bare)
+  Theory consequence [10000005] (bare -> closed): transcription step 3 [30000003] from Frame validity [10000004]; rests on open premises: Tautology (stronger bare leaf) [10000002] (bare)
+```
 
 **Head rules on base data** (owner decision for #954 R3, 2026-11-16): a
 revision is read from its `git archive` extract (its committed corpus and Lean
@@ -1216,16 +1237,31 @@ requires `--base`; `--base` excludes `--by`, `--senses` and `--all`. CI runs it
 on every pull request against `HEAD^1`, beside `connectivity --base`, which
 still judges statements; `scripts/preflight.sh` runs it against the merge base.
 
-`truth orphans --base REV` ports `scripts/orphan_summary.py --base REV`, the
-Markdown table CI adds to a PR's job summary: the disconnected count at the
-base revision and at the working tree, and their difference. The base is read
-as `frontier-diff` reads it: its `git archive` extract, judged by this
-binary's rules ("head rules on base data"). A base that cannot be read or computed is reported as
-unavailable (stderr names the error; `--json` has `base_error`) and does not
-fail the command; a head failure does. The text is byte-identical to
-Python's for the default root (Python always names `STMT-CATHOLICISM-TRUE`;
-Rust names the `--frontier-root` used); `--json` gives `base_count`,
-`head_count`, `delta` and `engines`. It excludes `--by` and `--senses`.
+`truth orphans --base REV` (CI's "Report result placement changes" job
+summary) lists, by identity, each verified result whose placement state,
+provenance key or standing changed since the base, results new at the head or
+no longer verified included: the result, its conclusion, and its base and head
+standing with the state and provenance key behind each. Results are grouped by
+the standing they have now, in the order of AGENTS.md "Placement is plumbing,
+not warrant": **established** (reaching, conclusion among the frontier's
+established statements), **conditionally supported by a substantive
+derivation** (`substantive`; `refutation_support` only as support for that
+refutation of a recorded rival), **connected only** (every other provenance
+key, and placed diagnostics and rivals), **planned**, then **unplaced** (none
+of the four) and **no longer a verified result**. Standings are report
+categories, not warrant. When nothing changed, the line after the heading is
+exactly `no change`. The number of verified results not reaching the root
+appears only on a closing `diagnostic (scale, not progress)` line (owner
+direction 2026-11-24: counts are never progress). The base is read as
+`frontier-diff` reads it: its `git archive` extract, judged by this binary's
+rules ("head rules on base data"). A base that cannot be read or computed is
+reported as unavailable (stderr names the error; `--json` has `base_error`)
+and does not fail the command; a head failure does. `--json` gives `changes`
+(per result `result_id`, `argument_id`, `conclusion_statement_id`, and `base`
+and `head` with `state`, `provenance` and `standing`, `null` when absent),
+`changed`, the diagnostic `base_count`, `head_count` and `delta`, and
+`engines`. It excludes `--by` and `--senses`. It replaced the Markdown
+count-delta table ported from `scripts/orphan_summary.py` (#2245).
 
 Results are grouped by Lean module area (`--by module`, the default: the
 first namespace component below `TruthCore`, after `Results`, so
