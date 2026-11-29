@@ -7,7 +7,7 @@
   ],
   "output_statement_id": "0e3d0129-32f5-4443-9e43-41db97a88bdb",
   "rule": "Unfold genuine contradiction over robust aptness; the bridge makes the sentence apt; emotivism denies aptness",
-  "meaning": "Q-MORAL-DISAGREEMENT, robust reading, O'Connor's column (#1558; revised result for the row whose legacy answer EMOTIVISM-EXCLUDES-GENUINE-MORAL-CONTRADICTION is over O'Connor's neutral aptitude). From STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE and the open bridge that a robustly truth-apt sentence can be true or false, no moral sentence is robustly truth-apt, so no moral disagreement is a genuine contradiction over robust truth-aptness. The bridge is the TRUTH_APT_1/TRUE_4 passage as in the error argument, whose Comparator config checks the omission control. Says nothing about disagreement in attitude or in the minimal sense. Conditional consequence; off the root, with the connection plan of its conclusion.",
+  "meaning": "Q-MORAL-DISAGREEMENT, robust reading, O'Connor's column (#1558; revised result for the row whose legacy answer EMOTIVISM-EXCLUDES-GENUINE-MORAL-CONTRADICTION is over O'Connor's neutral aptitude). From STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE and the open bridge that a robustly truth-apt sentence can be true or false, no moral sentence is robustly truth-apt, so no moral disagreement is a genuine contradiction over robust truth-aptness. The bridge is the TRUTH_APT_4 to TRUTH_APT_1 sense bridge as in the error argument, whose Comparator config checks the omission control. Says nothing about disagreement in attitude or in the minimal sense. Conditional consequence; off the root, with the connection plan of its conclusion.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

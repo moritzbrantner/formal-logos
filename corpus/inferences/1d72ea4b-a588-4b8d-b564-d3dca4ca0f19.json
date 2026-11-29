@@ -6,7 +6,7 @@
   ],
   "output_statement_id": "0e3d0129-32f5-4443-9e43-41db97a88bdb",
   "rule": "Unfold genuine contradiction over robust aptness; the reading's robust conjunct excludes it",
-  "meaning": "Q-MORAL-DISAGREEMENT, robust reading (#1558). A genuine contradiction over robust aptness needs a moral sentence that one person accepts, another rejects, and that is robustly truth-apt; quasi-realism denies every moral sentence robust truth-aptness (STMT-QUASI-REALIST-MINIMAL-TRUTH-APT), so there is none. Only the robust conjunct is used; the quasi-realist premise is the sense bridge for TRUE as in the error argument. Same shape as EMOTIVISM-EXCLUDES-GENUINE-MORAL-CONTRADICTION. It says nothing about disagreement in the minimal sense or about disagreement in attitude. Conditional consequence; off the root, with a connection plan.",
+  "meaning": "Q-MORAL-DISAGREEMENT, robust reading (#1558). A genuine contradiction over robust aptness needs a moral sentence that one person accepts, another rejects, and that is robustly truth-apt; quasi-realism denies every moral sentence robust truth-aptness (STMT-QUASI-REALIST-MINIMAL-TRUTH-APT), so there is none. Only the robust conjunct is used; the quasi-realist premise is the TRUTH_APT_3/TRUTH_APT_4 sense bridge as in the error argument. Same shape as EMOTIVISM-EXCLUDES-GENUINE-MORAL-CONTRADICTION. It says nothing about disagreement in the minimal sense or about disagreement in attitude. Conditional consequence; off the root, with a connection plan.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

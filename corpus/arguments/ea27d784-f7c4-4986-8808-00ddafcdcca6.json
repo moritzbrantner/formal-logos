@@ -8,11 +8,10 @@
   ],
   "meaning": "Premise-free control (#1558): the model of QUASI-REALISM-ADMITS-MORAL-ERROR satisfies quasi-realism's reading, has no error over robust truth-aptness, and has an error over minimal truth-aptness. So a robust-error exclusion does not reach minimal error, and the moral-error answer map keeps the two in separate rows. This is the sense-correct witness for quasi-realism's minimal-error cell: the legacy result's error commitment is recorded with DEF-TRUTH-VALUE (TRUTH_APT_1) and stays an allowlisted mixing. A consistency control, not evidence that anyone errs.",
   "definition_ids": [
-    "75f4c7ef-62fc-5752-9ee9-6f680c1651ac",
-    "543c2ef3-ff28-55bd-8442-1906661502bc"
+    "2fb94648-6e37-4aa6-99a9-5d8fb577061a",
+    "75f4c7ef-62fc-5752-9ee9-6f680c1651ac"
   ],
   "disambiguation_ids": [
-    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
     "8e55e523-3436-5f78-a43a-85d1233db2c5"
   ],
   "sense_mixing_control": true

@@ -7,23 +7,23 @@ and an argument valid in several senses is recorded once per sense
 (docs/corpus-model.md, "Sense-indexed terms"). The migration gave each of the
 444 disambiguations a `term_label` and uuid senses labelled TERM_n.
 
-861 existing arguments use two or more senses of one term without a
-sense bridge (1614 term uses). They are not rewritten: each is listed in
+857 existing arguments use two or more senses of one term without a
+sense bridge (1609 term uses). They are not rewritten: each is listed in
 `corpus/sense-index-allowlist.json`, so `truth check` reports them as one
 warning. A new argument, or an existing one that starts using a sense not
 allowlisted for it, is an error. To clear an entry, split the argument into one
 argument per sense, or list the premise relating the senses in `sense_bridges`,
 then regenerate the allowlist (`truth senses allowlist --write`).
 
-Of these, 295 arguments mix senses of a single-word
-term (389 uses, e.g. PRIOR, CAUSE, GOD, NECESSARY). The rest mix the senses
+Of these, 291 arguments mix senses of a single-word
+term (385 uses, e.g. PRIOR, CAUSE, GOD, NECESSARY). The rest mix the senses
 of a compound disambiguation whose `term` names several related words (for example
 "potency and mutability"); there the senses are often different words rather than
 rival senses of one word, and splitting the record into one disambiguation per word
 may clear the entry without splitting the argument.
 
 Senses are distinct Lean types: each sense names its own `lean_declaration`. Of the
-1325 senses, 234 have no distinct Lean declaration (none, or
+1326 senses, 234 have no distinct Lean declaration (none, or
 the same constant as another sense of the record); they are allowlisted in the same file
 and are not finished senses. The allowlists may only shrink (#1233):
 `truth senses ratchet --base <merge-base>` fails on any added entry.
@@ -340,7 +340,6 @@ and are not finished senses. The allowlists may only shrink (#1233):
 | `310b916d-ee16-56c4-9ae4-9c5613ef9376` | CONCEIVABILITY_POSSIBILITY_DEMONSTRABILITY | CONCEIVABILITY_POSSIBILITY_DEMONSTRABILITY_1, CONCEIVABILITY_POSSIBILITY_DEMONSTRABILITY_4 |
 | `310b916d-ee16-56c4-9ae4-9c5613ef9376` | CONCEIVING_DENIAL_OF_THE_BRIDGE_CONCEIVING | CONCEIVING_DENIAL_OF_THE_BRIDGE_CONCEIVING_1, CONCEIVING_DENIAL_OF_THE_BRIDGE_CONCEIVING_2 |
 | `312da820-f9f5-564d-b513-eb498a49a822` | END_DIRECTEDNESS | END_DIRECTEDNESS_1, END_DIRECTEDNESS_2, END_DIRECTEDNESS_3 |
-| `316f4a3f-f638-50c4-9baa-5357ff70efa9` | TRUE | TRUE_4, TRUE_5 |
 | `31b1c9cf-a833-5fbc-a8c9-0851361c0490` | NECESSARY | NECESSARY_11, NECESSARY_2 |
 | `31be64a6-d8f8-5a6e-869e-344dfdfc3211` | THEOLOGY_VERSUS_GRAMMAR_OF_A_RELIGIOUS | THEOLOGY_VERSUS_GRAMMAR_OF_A_RELIGIOUS_1, THEOLOGY_VERSUS_GRAMMAR_OF_A_RELIGIOUS_2 |
 | `320bd2af-2fdb-54d1-9bbc-32bdbacd47d0` | CAUSE | CAUSE_5, CAUSE_6 |
@@ -798,7 +797,6 @@ and are not finished senses. The allowlists may only shrink (#1233):
 | `72b49ae6-16d4-5ef5-b786-cb3e64053222` | MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST | MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_4, MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_5, MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6 |
 | `730b727a-6d25-5b04-9d55-d48acaba0087` | VARYING_DOMAINS_RIGID_IDENTITY_AND_NECESSITY | VARYING_DOMAINS_RIGID_IDENTITY_AND_NECESSITY_1, VARYING_DOMAINS_RIGID_IDENTITY_AND_NECESSITY_2, VARYING_DOMAINS_RIGID_IDENTITY_AND_NECESSITY_3, VARYING_DOMAINS_RIGID_IDENTITY_AND_NECESSITY_4, VARYING_DOMAINS_RIGID_IDENTITY_AND_NECESSITY_5, VARYING_DOMAINS_RIGID_IDENTITY_AND_NECESSITY_6 |
 | `731a50cb-0743-5260-8caf-a7e32cb10542` | MOVES_ONLY_AS_MOVED | MOVES_ONLY_AS_MOVED_1, MOVES_ONLY_AS_MOVED_2 |
-| `731d4652-2b65-53f2-98ab-c1f789525a66` | TRUE | TRUE_4, TRUE_5 |
 | `73706f84-2250-5a29-9957-796eca90fbb0` | COMMISSION_REPORTED_COMMISSION_VERSUS_JESUS_COMMISSIONING | COMMISSION_REPORTED_COMMISSION_VERSUS_JESUS_COMMISSIONING_1, COMMISSION_REPORTED_COMMISSION_VERSUS_JESUS_COMMISSIONING_2 |
 | `73706f84-2250-5a29-9957-796eca90fbb0` | GOVERNING_POWER_IN_A_COMMISSION | GOVERNING_POWER_IN_A_COMMISSION_1, GOVERNING_POWER_IN_A_COMMISSION_2 |
 | `738ad00d-1b85-5d3a-89e4-278c9f877e8f` | UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE | UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_1, UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_2, UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_3 |
@@ -1031,7 +1029,6 @@ and are not finished senses. The allowlists may only shrink (#1233):
 | `969ae822-46ee-5a55-a8c7-303e5557d0d4` | WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT | WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1, WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_2 |
 | `96c1d679-f776-58c7-93dc-1dcb812390a7` | CAN_DUTY_RETENTION_ACTION_IDENTITY | CAN_DUTY_RETENTION_ACTION_IDENTITY_1, CAN_DUTY_RETENTION_ACTION_IDENTITY_2 |
 | `96fc5477-f776-553d-b8f3-8fbaedd2aefb` | NATURAL_LIGHT_OF_HUMAN_REASON | NATURAL_LIGHT_OF_HUMAN_REASON_1, NATURAL_LIGHT_OF_HUMAN_REASON_2 |
-| `9754216e-3db0-5efd-a215-97e3461b5771` | TRUE | TRUE_4, TRUE_5 |
 | `977abdb2-6d5f-5755-8184-13d1b823adf1` | EVIL | EVIL_1, EVIL_2 |
 | `977abdb2-6d5f-5755-8184-13d1b823adf1` | GOOD_IN_BEING_AND_GOOD | GOOD_IN_BEING_AND_GOOD_1, GOOD_IN_BEING_AND_GOOD_2 |
 | `978d8118-31b5-505f-bcf9-63a81c3c52aa` | GENUS | GENUS_2, GENUS_3 |
@@ -1555,8 +1552,6 @@ and are not finished senses. The allowlists may only shrink (#1233):
 | `ef9e4732-8f01-5910-b9a7-c436ed042dcd` | ACTUAL_POSSIBLE_AND_NECESSARY_COLLAPSE_VERSUS_POSSIBILITY | ACTUAL_POSSIBLE_AND_NECESSARY_COLLAPSE_VERSUS_POSSIBILITY_1, ACTUAL_POSSIBLE_AND_NECESSARY_COLLAPSE_VERSUS_POSSIBILITY_2, ACTUAL_POSSIBLE_AND_NECESSARY_COLLAPSE_VERSUS_POSSIBILITY_3 |
 | `ef9e4732-8f01-5910-b9a7-c436ed042dcd` | PROPOSITION_SCOPE_AND_WORLD_IDENTITY | PROPOSITION_SCOPE_AND_WORLD_IDENTITY_1, PROPOSITION_SCOPE_AND_WORLD_IDENTITY_2, PROPOSITION_SCOPE_AND_WORLD_IDENTITY_3, PROPOSITION_SCOPE_AND_WORLD_IDENTITY_4, PROPOSITION_SCOPE_AND_WORLD_IDENTITY_5 |
 | `ef9e4732-8f01-5910-b9a7-c436ed042dcd` | TERMINAL_CLUSTER_FULL_COLLAPSE_AND_LANGUAGE | TERMINAL_CLUSTER_FULL_COLLAPSE_AND_LANGUAGE_1, TERMINAL_CLUSTER_FULL_COLLAPSE_AND_LANGUAGE_2, TERMINAL_CLUSTER_FULL_COLLAPSE_AND_LANGUAGE_3 |
-| `efd1306e-01ad-577a-85e1-e157a7f72617` | TRUE | TRUE_4, TRUE_5 |
-| `efd1306e-01ad-577a-85e1-e157a7f72617` | TRUTH_APT | TRUTH_APT_1, TRUTH_APT_3 |
 | `f0c4146c-b8e7-5b34-a322-029c38219691` | ANALYST_NONLIMITATION_POSSIBILITY_VERSUS_SOURCE_A8 | ANALYST_NONLIMITATION_POSSIBILITY_VERSUS_SOURCE_A8_1, ANALYST_NONLIMITATION_POSSIBILITY_VERSUS_SOURCE_A8_2, ANALYST_NONLIMITATION_POSSIBILITY_VERSUS_SOURCE_A8_5 |
 | `f1ef9206-8bbe-5f2d-b457-0b679f041f4a` | SERIES_OF_CAUSES | SERIES_OF_CAUSES_1, SERIES_OF_CAUSES_3 |
 | `f242e71f-de13-5d75-8f8b-cd16bcb57a99` | NATURALISM | NATURALISM_1, NATURALISM_2, NATURALISM_3, NATURALISM_4 |

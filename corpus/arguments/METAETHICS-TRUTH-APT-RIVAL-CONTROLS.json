@@ -7,15 +7,15 @@
   "inference_ids": [
     "abefda58-296a-558a-aa3a-88c5b0a5091e"
   ],
-  "meaning": "Export the prior checked empty-moral and neither-answer finite witnesses with the exact overlap/nonexhaustion properties relevant to alternative closure. Does not establish that the abstract predicates are entire philosophical theories.",
+  "meaning": "Export the prior checked empty-moral and neither-answer finite witnesses with the exact overlap/nonexhaustion properties relevant to alternative closure. Does not establish that the abstract predicates are entire philosophical theories. Sense control (#2218): the witnesses are models of quasi-realism's reading, which states minimal (TRUTH_APT_3) and robust (TRUTH_APT_4) aptness, and of realism's robust reading. Their purpose is to show that the minimal-and-not-robust answer cannot be traded for the negation of the robust answer, and conversely, so the argument is a premise-free control marked sense_mixing_control. It passes between no senses.",
   "definition_ids": [
     "6881cf55-b93a-5a81-9610-fd3aad5e2ac9",
-    "543c2ef3-ff28-55bd-8442-1906661502bc",
+    "2fb94648-6e37-4aa6-99a9-5d8fb577061a",
     "ebde7b6b-f826-55a2-a6d1-73df6b9475df",
     "32a2df81-c1f1-5013-b87d-97a934b46036"
   ],
   "disambiguation_ids": [
-    "8e55e523-3436-5f78-a43a-85d1233db2c5",
-    "80b5fc49-ed55-5c61-b14b-3621d2aa1520"
-  ]
+    "8e55e523-3436-5f78-a43a-85d1233db2c5"
+  ],
+  "sense_mixing_control": true
 }

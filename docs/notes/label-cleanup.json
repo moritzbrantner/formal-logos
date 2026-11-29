@@ -65922,15 +65922,6 @@
  },
  {
   "kind": "statement",
-  "id": "a2de44de-e8f9-5eb2-9d2b-33f4a61e38d1",
-  "legacy_id": "STMT-ROBUST-MORAL-TRUTH-SUITED-TO-EXPLAIN",
-  "label": "Dreier, as reported: if a moral sentence is robustly truth-apt, its truth conditions are suited to…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "7d0fea1b-ce74-595e-a952-da21e37387ac",
   "legacy_id": "STMT-CONTRADICTORY-CHANGE-IN-ONE-OPPOSITE-NOT-ALWAYS-WHOLLY-EITHER",
   "label": "During contradictory change, the subject is necessarily in one opposite while not always being…",
@@ -67609,15 +67600,6 @@
   "id": "31b2f976-415a-59dc-8330-f88f34747f11",
   "legacy_id": "STMT-RECIPIENT-DIFFERENCE-ALONE-RISKS-PROPERTY-COLLAPSE",
   "label": "Explaining every difference only by difference of recipient would collapse equal, sweet, and white…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "a77d4717-7569-5d49-a48f-6c842b6a4e62",
-  "legacy_id": "STMT-ROBUST-MORAL-TRUTH-IS-EXPLANATORY",
-  "label": "Explanatory bridge: if a moral sentence is robustly truth-apt, its truth conditions actually…",
   "flags": [
    "truncated"
   ]
