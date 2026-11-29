@@ -99,9 +99,6 @@ meaning = "An alternative to the stage-one join NecessaryConcreteUnderivedFromNe
 id = "Coverage, from reflexive access, no contingent support and no novel edge"
 theorem = "coverageOfNoContingentNoNovel"
 premises = ["STMT-ACTUAL-MODAL-REFLEXIVITY", "STMT-NO-CONTINGENT-CONCRETE-SUPPORT", "STMT-NO-NOVEL-NECESSARY-SUPPORT"]
-sense_bridges = [
-  { term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "2e064a7b-b29f-4f0b-8978-782674012d86", to = "57356a7a-ed0a-478f-abfc-2d47dd631135", statement_id = "STMT-ACTUAL-MODAL-REFLEXIVITY" },
-]
 conclusion = "A NECESSARY_2 concretum supported anywhere is supported by an actual concretum"
 strong_version_needed = { "STMT-NO-CONTINGENT-CONCRETE-SUPPORT" = "The selected-world instance does not suffice (Control.lateSupport), and whether an intermediate scope (supporters at accessible or admitted worlds only) suffices is untested: the supporter is found at another world and must be necessary to exist at w. In Control.lateSupport of the NecessarySupportActualScope batch the selected-world instance holds with reflexive access and no novel edge while J1 and coverage fail." }
 axioms = []
