@@ -66,7 +66,7 @@ with the instance at esse `CauseOfBeingIsMoreInBeing` (cffad050) in place of the
 unrestricted premise. Each declaration copies its original proof; only the
 hypothesis type, its applications (the respect argument esse is dropped) and
 references to other re-routed declarations change. #1517/#1519.
-Only fifteen of these declarations are registered results (specs/more-in-being-reroute.toml).
+Thirty-three of these declarations are registered results (specs/more-in-being-reroute.toml).
 The others are kept as Lean helpers: their original arguments carry an allowlisted
 sense mixing that a new argument may not inherit, or their conclusion is off the root
 routes (docs/notes/strength-consumer-audit.md, re-route section). -/

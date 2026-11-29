@@ -1,0 +1,11 @@
+{
+  "id": "74574b44-5443-432e-af78-dfec9f1396e4",
+  "label": "Catholicism from full description without MOTION_1, at-esse ascent",
+  "argument_id": "9892470b-f424-490b-91ef-72a93ddc60b4",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StrengthConsumers.RootFull.catholicismFullDescriptionWithoutMotion",
+  "comparator_config": "results/74574b44-5443-432e-af78-dfec9f1396e4/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Catholicism from full description without MOTION_1' [e02bea79] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Analyst reduction of CATHOLICISM-FROM-PRIMA-VIA-VIA-FULL-DESCRIPTION: the existing Fourth-Way theorem supplies a maximum and the existing full-description naming theorem names that maximum. Use it directly, without the First-Way motion, absolute-unmovedness, or created-agent-identification detour. The same endpoint is retained; no minimality, premise truth, or philosophical discharge is claimed."
+}

@@ -63,18 +63,51 @@ import TruthCore.Results.Causality.TermSenseForks4.Solution
 with the instance at esse `CauseOfBeingIsMoreInBeing` (cffad050) in place of the
 unrestricted premise. Each declaration copies its original proof; only the
 hypothesis type, its applications (the respect argument esse is dropped) and
-references to other re-routed declarations change. #1517/#1519. -/
+references to other re-routed declarations change. #1517/#1519.
+Thirty-three of these declarations are registered results (specs/more-in-being-reroute.toml).
+The others are kept as Lean helpers: their original arguments carry an allowlisted
+sense mixing that a new argument may not inherit, or their conclusion is off the root
+routes (docs/notes/strength-consumer-audit.md, re-route section). -/
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Aquinas.SummaTheologiae.AtMostOneMaximeEns
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Case.Catholicism (AtMostOneMaximeEns)
+open TruthCore.Results
+open TruthCore.Results.Aquinas
+open TruthCore.Results.Aquinas.SummaTheologiae
+open TruthCore.Results.Aquinas.SummaTheologiae.AtMostOneMaximeEns
+theorem atMostOneMaximeEns {Being : Type} {Respect : Type}
+    (InAct : Being → Respect → Prop)
+    (MoreIn : Respect → Being → Being → Prop)
+    (CausesIn : Being → Being → Respect → Prop) (esse : Respect)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle) :
+    AtMostOneMaximeEns InAct MoreIn esse := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Aquinas.SummaTheologiae.AtMostOneMaximeEns
 
-
-
-
-
-
-
-
-
-
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Aquinas.SummaTheologiae.MaximeEnsIsGod
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Case.Catholicism (AtMostOneMaximeEns MaximeEnsIsGod GodNamesTheUniqueMaximeEns)
+open TruthCore.Results
+open TruthCore.Results.Aquinas
+open TruthCore.Results.Aquinas.SummaTheologiae
+open TruthCore.Results.Aquinas.SummaTheologiae.MaximeEnsIsGod
+theorem maximeEnsIsGod {Being : Type} {Respect : Type}
+    (InAct : Being → Respect → Prop)
+    (MoreIn : Respect → Being → Being → Prop)
+    (CausesIn : Being → Being → Respect → Prop) (esse : Respect)
+    (God : Being → Prop)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle)
+    (hName : GodNamesTheUniqueMaximeEns InAct MoreIn CausesIn esse God) :
+    MaximeEnsIsGod InAct MoreIn esse God := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Aquinas.SummaTheologiae.MaximeEnsIsGod
 
 namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.GodHasIntellect
 open TruthCore.Latin.Aquinas.SummaTheologiae
@@ -161,34 +194,420 @@ theorem godIsInfinite {Being : Type} {Respect : Type} {Principle : Type}
   sorry
 end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.GodIsInfinite
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.GodIsOne
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Case.Catholicism
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.StageTwo
+open TruthCore.Results.Case.Catholicism.StageTwo.GodIsOne
+theorem godIsOne {Being : Type} {Respect : Type}
+    (IsGod : Being → Prop) (InAct : Being → Respect → Prop)
+    (MoreIn : Respect → Being → Being → Prop)
+    (CausesIn : Being → Being → Respect → Prop) (esse : Respect)
+    (hMaximal : GodIsMaximalInBeing IsGod InAct MoreIn esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle) :
+    GodIsOne IsGod := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.GodIsOne
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributesAll
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Case.Catholicism
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.StageTwo
+open TruthCore.Results.Case.Catholicism.StageTwo.ClassicalAttributesAll
+theorem godHasClassicalAttributes (σ : Signature) {Respect : Type} {Principle : Type}
+    (InPotency InAct GoodIn : σ.Being → Respect → Prop)
+    (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (CausesIn : σ.Being → σ.Being → Respect → Prop) (esse : Respect)
+    (ComponentOf PriorSimply : σ.Being → σ.Being → Prop)
+    (Composite ComposedOfMatterAndForm Infinite Eternal HasIntellect HasWill : σ.Being → Prop)
+    (essenceOf esseOf : σ.Being → Principle)
+    (hSuffice : ClassicalAttributesSuffice σ (IsSimple Composite) (IsPerfect InAct)
+      (IsSupremelyGood InAct GoodIn CausesIn esse) (IsTheOneGod σ.IsGod)
+      Infinite (IsImmutable InPotency) Eternal HasIntellect HasWill)
+    (hMaximal : GodIsMaximalInBeing σ.IsGod InAct MoreIn esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle)
+    (hUniting : CompositeHasAUnitingCauseReading Composite CausesIn esse)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading InAct CausesIn esse)
+    (hGoodness : GoodnessIsActualityReading GoodIn InAct)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hFirstBeing : MaximumInBeingIsFirstBeing InAct MoreIn esse PriorSimply)
+    (hPrior : ActSimplyPriorToPotencyReading InAct InPotency PriorSimply)
+    (hNotBoth : NotActAndPotencyInSameRespectReading InAct InPotency)
+    (hKinds : MatterFormAndEsseEssenceAreCompositionsReading ComposedOfMatterAndForm Composite
+      essenceOf esseOf)
+    (hInfinity : SubsistentBeingIsInfiniteReading essenceOf esseOf Infinite)
+    (hEternity : ImmutableIsEternalReading InPotency Eternal)
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hImmaterial : ImmaterialIsIntellectualReading ComposedOfMatterAndForm HasIntellect
+      ComponentOf)
+    (hWillFollows : WillFollowsIntellectReading HasIntellect HasWill) :
+    GodHasClassicalAttributes σ := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributesAll
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AdoptedPotency.ClassicalAttributesAll
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Case.Catholicism
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.AdoptedPotency
+open TruthCore.Results.Case.Catholicism.AdoptedPotency.ClassicalAttributesAll
+theorem godHasClassicalAttributes (σ : Signature)
+    {Respect : Type}
+    {Principle : Type}
+    (CanBe InAct GoodIn : σ.Being → Respect → Prop)
+    (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (CausesIn : σ.Being → σ.Being → Respect → Prop)
+    (esse : Respect)
+    (ComponentOf PriorSimply : σ.Being → σ.Being → Prop)
+    (Composite ComposedOfMatterAndForm Infinite Eternal HasIntellect HasWill : σ.Being → Prop)
+    (essenceOf esseOf : σ.Being → Principle)
+    (hSuffice : ClassicalAttributesSuffice σ (IsSimple Composite) (IsPerfect InAct)
+      (IsSupremelyGood InAct GoodIn CausesIn esse) (IsTheOneGod σ.IsGod)
+      Infinite (IsImmutable (TruthCore.Latin.Aquinas.SummaTheologiae.AdoptedPotency.InPotency InAct CanBe)) Eternal HasIntellect HasWill)
+    (hMaximal : GodIsMaximalInBeing σ.IsGod InAct MoreIn esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle)
+    (hUniting : CompositeHasAUnitingCauseReading Composite CausesIn esse)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading InAct CausesIn esse)
+    (hGoodness : GoodnessIsActualityReading GoodIn InAct)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hFirstBeing : MaximumInBeingIsFirstBeing InAct MoreIn esse PriorSimply)
+    (hPrior : ActSimplyPriorToPotencyReading InAct (TruthCore.Latin.Aquinas.SummaTheologiae.AdoptedPotency.InPotency InAct CanBe) PriorSimply)
+    (hF1 : TruthCore.Logic.CaseNonContradiction.CasePredicateNonContradiction.{1, 1})
+    (hKinds : MatterFormAndEsseEssenceAreCompositionsReading ComposedOfMatterAndForm Composite
+      essenceOf esseOf)
+    (hInfinity : SubsistentBeingIsInfiniteReading essenceOf esseOf Infinite)
+    (hEternity : ImmutableIsEternalReading (TruthCore.Latin.Aquinas.SummaTheologiae.AdoptedPotency.InPotency InAct CanBe) Eternal)
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hImmaterial : ImmaterialIsIntellectualReading ComposedOfMatterAndForm HasIntellect
+      ComponentOf)
+    (hWillFollows : WillFollowsIntellectReading HasIntellect HasWill):
+    GodHasClassicalAttributes σ := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AdoptedPotency.ClassicalAttributesAll
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributesIdentity
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Case.Catholicism
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.StageTwo
+open TruthCore.Results.Case.Catholicism.StageTwo.ClassicalAttributesIdentity
+theorem godHasClassicalAttributes (σ : Signature) {Respect : Type} {Principle : Type}
+    [DecidableEq σ.Being] [DecidableEq Principle]
+    (InPotency InAct GoodIn : σ.Being → Respect → Prop)
+    (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (CausesIn : σ.Being → σ.Being → Respect → Prop) (esse : Respect)
+    (ComponentOf PriorSimply : σ.Being → σ.Being → Prop)
+    (Composite ComposedOfMatterAndForm Infinite Eternal HasIntellect HasWill : σ.Being → Prop)
+    (essenceOf esseOf : σ.Being → Principle)
+    (hSuffice : ClassicalAttributesSuffice σ (IsSimple Composite) (IsPerfect InAct)
+      (IsSupremelyGood InAct GoodIn CausesIn esse) (IsTheOneGod σ.IsGod)
+      Infinite (IsImmutable InPotency) Eternal HasIntellect HasWill)
+    (hMaximal : GodIsMaximalInBeing σ.IsGod InAct MoreIn esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hUniting : CompositeHasAUnitingCauseReading Composite CausesIn esse)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading InAct CausesIn esse)
+    (hGoodness : GoodnessIsActualityReading GoodIn InAct)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hFirstBeing : MaximumInBeingIsFirstBeing InAct MoreIn esse PriorSimply)
+    (hPrior : ActSimplyPriorToPotencyReading InAct InPotency PriorSimply)
+    (hNotBoth : NotActAndPotencyInSameRespectReading InAct InPotency)
+    (hKinds : MatterFormAndEsseEssenceAreCompositionsReading ComposedOfMatterAndForm Composite
+      essenceOf esseOf)
+    (hInfinity : SubsistentBeingIsInfiniteReading essenceOf esseOf Infinite)
+    (hEternity : ImmutableIsEternalReading InPotency Eternal)
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hImmaterial : ImmaterialIsIntellectualReading ComposedOfMatterAndForm HasIntellect
+      ComponentOf)
+    (hWillFollows : WillFollowsIntellectReading HasIntellect HasWill) :
+    GodHasClassicalAttributes σ := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributesIdentity
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.QuartaViaClassicalWitness
+open TruthCore.Case.Catholicism
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.QuartaViaClassicalWitness
+theorem uniqueClassicalGodFromQuartaViaExists (σ : Signature) {Respect : Type} {Principle : Type}
+    (InPotency InAct GoodIn : σ.Being → Respect → Prop)
+    (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (CausesIn : σ.Being → σ.Being → Respect → Prop)
+    (bonum verum nobile esse : Respect)
+    (ComponentOf PriorSimply : σ.Being → σ.Being → Prop)
+    (Composite ComposedOfMatterAndForm Infinite Eternal HasIntellect HasWill : σ.Being → Prop)
+    (essenceOf esseOf : σ.Being → Principle)
+    (hNotBoth : NotActAndPotencyInSameRespectReading InAct InPotency)
+    (hGrades : GradesFoundInThingsReading MoreIn bonum verum nobile)
+    (hApproach : GradesByApproachToAMaximumReading InAct MoreIn)
+    (hTrue : MostTrueIsMostBeingReading InAct MoreIn verum esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hFirstBeing : MaximumInBeingIsFirstBeing InAct MoreIn esse PriorSimply)
+    (hFull : GodNamesTheFullyDescribedPrinciple InAct MoreIn CausesIn esse ComponentOf σ.IsGod)
+    (hSuffice : ClassicalAttributesSuffice σ (IsSimple Composite) (IsPerfect InAct)
+      (IsSupremelyGood InAct GoodIn CausesIn esse) (IsTheOneGod σ.IsGod)
+      Infinite (IsImmutable InPotency) Eternal HasIntellect HasWill)
+    (hMaximal : GodIsMaximalInBeing σ.IsGod InAct MoreIn esse)
+    (hUniting : CompositeHasAUnitingCauseReading Composite CausesIn esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading InAct CausesIn esse)
+    (hGoodness : GoodnessIsActualityReading GoodIn InAct)
+    (hPrior : ActSimplyPriorToPotencyReading InAct InPotency PriorSimply)
+    (hKinds : MatterFormAndEsseEssenceAreCompositionsReading ComposedOfMatterAndForm Composite
+      essenceOf esseOf)
+    (hInfinity : SubsistentBeingIsInfiniteReading essenceOf esseOf Infinite)
+    (hEternity : ImmutableIsEternalReading InPotency Eternal)
+    (hImmaterial : ImmaterialIsIntellectualReading ComposedOfMatterAndForm HasIntellect ComponentOf)
+    (hWillFollows : WillFollowsIntellectReading HasIntellect HasWill) :
+    UniqueClassicalGodExists σ := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.QuartaViaClassicalWitness
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.FromQuartaViaWithClassicalAttributes
+open TruthCore.Case.Catholicism
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.FromQuartaViaWithClassicalAttributes
+theorem catholicismFromQuartaViaWithClassicalAttributes (σ : Signature) {Respect : Type} {Principle : Type}
+    (InPotency InAct GoodIn : σ.Being → Respect → Prop)
+    (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (CausesIn : σ.Being → σ.Being → Respect → Prop)
+    (bonum verum nobile esse : Respect)
+    (ComponentOf PriorSimply : σ.Being → σ.Being → Prop)
+    (Composite ComposedOfMatterAndForm Infinite Eternal HasIntellect HasWill : σ.Being → Prop)
+    (essenceOf esseOf : σ.Being → Principle)
+    (hNotBoth : NotActAndPotencyInSameRespectReading InAct InPotency)
+    (hGrades : GradesFoundInThingsReading MoreIn bonum verum nobile)
+    (hApproach : GradesByApproachToAMaximumReading InAct MoreIn)
+    (hTrue : MostTrueIsMostBeingReading InAct MoreIn verum esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hFirstBeing : MaximumInBeingIsFirstBeing InAct MoreIn esse PriorSimply)
+    (hFull : GodNamesTheFullyDescribedPrinciple InAct MoreIn CausesIn esse ComponentOf σ.IsGod)
+    (hSuffice : ClassicalAttributesSuffice σ (IsSimple Composite) (IsPerfect InAct)
+      (IsSupremelyGood InAct GoodIn CausesIn esse) (IsTheOneGod σ.IsGod)
+      Infinite (IsImmutable InPotency) Eternal HasIntellect HasWill)
+    (hMaximal : GodIsMaximalInBeing σ.IsGod InAct MoreIn esse)
+    (hUniting : CompositeHasAUnitingCauseReading Composite CausesIn esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading InAct CausesIn esse)
+    (hGoodness : GoodnessIsActualityReading GoodIn InAct)
+    (hPrior : ActSimplyPriorToPotencyReading InAct InPotency PriorSimply)
+    (hKinds : MatterFormAndEsseEssenceAreCompositionsReading ComposedOfMatterAndForm Composite
+      essenceOf esseOf)
+    (hInfinity : SubsistentBeingIsInfiniteReading essenceOf esseOf Infinite)
+    (hEternity : ImmutableIsEternalReading InPotency Eternal)
+    (hImmaterial : ImmaterialIsIntellectualReading ComposedOfMatterAndForm HasIntellect ComponentOf)
+    (hWillFollows : WillFollowsIntellectReading HasIntellect HasWill)
+    (hRevelation : RevelationPossibleAndRecognizable σ)
+    (hJesus : JesusClaimedDivineAuthorityAndRose σ)
+    (hFounded : ChristFoundedVisibleChurch σ)
+    (hCatholic : ChristsChurchIsCatholicChurch σ)
+    (hDivineFounding : BridgeChristsChurchFoundedByGod σ)
+    (hOnlyTruth : BridgeGodFoundedAuthorityProposesOnlyTruth σ)
+    (hProposes : CatholicChurchDefinitivelyProposesCreed σ) :
+    CatholicismTrue σ := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.FromQuartaViaWithClassicalAttributes
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AdoptedPotency.FromQuartaViaWithClassicalAttributes
+open TruthCore.Case.Catholicism
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.AdoptedPotency
+open TruthCore.Results.Case.Catholicism.AdoptedPotency.FromQuartaViaWithClassicalAttributes
+theorem catholicismFromQuartaViaWithClassicalAttributes (σ : Signature)
+    {Respect : Type}
+    {Principle : Type}
+    (CanBe InAct GoodIn : σ.Being → Respect → Prop)
+    (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (CausesIn : σ.Being → σ.Being → Respect → Prop)
+    (bonum verum nobile esse : Respect)
+    (ComponentOf PriorSimply : σ.Being → σ.Being → Prop)
+    (Composite ComposedOfMatterAndForm Infinite Eternal HasIntellect HasWill : σ.Being → Prop)
+    (essenceOf esseOf : σ.Being → Principle)
+    (hF1 : TruthCore.Logic.CaseNonContradiction.CasePredicateNonContradiction.{1, 1})
+    (hGrades : GradesFoundInThingsReading MoreIn bonum verum nobile)
+    (hApproach : GradesByApproachToAMaximumReading InAct MoreIn)
+    (hTrue : MostTrueIsMostBeingReading InAct MoreIn verum esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hFirstBeing : MaximumInBeingIsFirstBeing InAct MoreIn esse PriorSimply)
+    (hFull : GodNamesTheFullyDescribedPrinciple InAct MoreIn CausesIn esse ComponentOf σ.IsGod)
+    (hSuffice : ClassicalAttributesSuffice σ (IsSimple Composite) (IsPerfect InAct)
+      (IsSupremelyGood InAct GoodIn CausesIn esse) (IsTheOneGod σ.IsGod)
+      Infinite (IsImmutable (TruthCore.Latin.Aquinas.SummaTheologiae.AdoptedPotency.InPotency InAct CanBe)) Eternal HasIntellect HasWill)
+    (hMaximal : GodIsMaximalInBeing σ.IsGod InAct MoreIn esse)
+    (hUniting : CompositeHasAUnitingCauseReading Composite CausesIn esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading InAct CausesIn esse)
+    (hGoodness : GoodnessIsActualityReading GoodIn InAct)
+    (hPrior : ActSimplyPriorToPotencyReading InAct (TruthCore.Latin.Aquinas.SummaTheologiae.AdoptedPotency.InPotency InAct CanBe) PriorSimply)
+    (hKinds : MatterFormAndEsseEssenceAreCompositionsReading ComposedOfMatterAndForm Composite
+      essenceOf esseOf)
+    (hInfinity : SubsistentBeingIsInfiniteReading essenceOf esseOf Infinite)
+    (hEternity : ImmutableIsEternalReading (TruthCore.Latin.Aquinas.SummaTheologiae.AdoptedPotency.InPotency InAct CanBe) Eternal)
+    (hImmaterial : ImmaterialIsIntellectualReading ComposedOfMatterAndForm HasIntellect ComponentOf)
+    (hWillFollows : WillFollowsIntellectReading HasIntellect HasWill)
+    (hRevelation : RevelationPossibleAndRecognizable σ)
+    (hJesus : JesusClaimedDivineAuthorityAndRose σ)
+    (hFounded : ChristFoundedVisibleChurch σ)
+    (hCatholic : ChristsChurchIsCatholicChurch σ)
+    (hDivineFounding : BridgeChristsChurchFoundedByGod σ)
+    (hOnlyTruth : BridgeGodFoundedAuthorityProposesOnlyTruth σ)
+    (hProposes : CatholicChurchDefinitivelyProposesCreed σ):
+    CatholicismTrue σ := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AdoptedPotency.FromQuartaViaWithClassicalAttributes
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.FromQuartaViaWithoutTruthBridge
+open TruthCore.Case.Catholicism
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.FromQuartaViaWithoutTruthBridge
+theorem catholicismFromQuartaViaWithoutTruthBridge (σ : Signature) {Respect : Type} {Principle : Type}
+    (InPotency InAct GoodIn : σ.Being → Respect → Prop)
+    (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (CausesIn : σ.Being → σ.Being → Respect → Prop)
+    (bonum verum nobile esse : Respect)
+    (ComponentOf PriorSimply : σ.Being → σ.Being → Prop)
+    (Composite ComposedOfMatterAndForm Infinite Eternal HasIntellect HasWill : σ.Being → Prop)
+    (essenceOf esseOf : σ.Being → Principle)
+    (hNotBoth : NotActAndPotencyInSameRespectReading InAct InPotency)
+    (hGrades : GradesFoundInThingsReading MoreIn bonum verum nobile)
+    (hApproach : GradesByApproachToAMaximumReading InAct MoreIn)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hFirstBeing : MaximumInBeingIsFirstBeing InAct MoreIn esse PriorSimply)
+    (hFull : GodNamesTheFullyDescribedPrinciple InAct MoreIn CausesIn esse ComponentOf σ.IsGod)
+    (hSuffice : ClassicalAttributesSuffice σ (IsSimple Composite) (IsPerfect InAct)
+      (IsSupremelyGood InAct GoodIn CausesIn esse) (IsTheOneGod σ.IsGod)
+      Infinite (IsImmutable InPotency) Eternal HasIntellect HasWill)
+    (hMaximal : GodIsMaximalInBeing σ.IsGod InAct MoreIn esse)
+    (hUniting : CompositeHasAUnitingCauseReading Composite CausesIn esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading InAct CausesIn esse)
+    (hGoodness : GoodnessIsActualityReading GoodIn InAct)
+    (hPrior : ActSimplyPriorToPotencyReading InAct InPotency PriorSimply)
+    (hKinds : MatterFormAndEsseEssenceAreCompositionsReading ComposedOfMatterAndForm Composite
+      essenceOf esseOf)
+    (hInfinity : SubsistentBeingIsInfiniteReading essenceOf esseOf Infinite)
+    (hEternity : ImmutableIsEternalReading InPotency Eternal)
+    (hImmaterial : ImmaterialIsIntellectualReading ComposedOfMatterAndForm HasIntellect ComponentOf)
+    (hWillFollows : WillFollowsIntellectReading HasIntellect HasWill)
+    (hRevelation : RevelationPossibleAndRecognizable σ)
+    (hJesus : JesusClaimedDivineAuthorityAndRose σ)
+    (hFounded : ChristFoundedVisibleChurch σ)
+    (hCatholic : ChristsChurchIsCatholicChurch σ)
+    (hDivineFounding : BridgeChristsChurchFoundedByGod σ)
+    (hOnlyTruth : BridgeGodFoundedAuthorityProposesOnlyTruth σ)
+    (hProposes : CatholicChurchDefinitivelyProposesCreed σ) :
+    CatholicismTrue σ := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.FromQuartaViaWithoutTruthBridge
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AdoptedPotency.FromQuartaViaWithoutTruthBridge
+open TruthCore.Case.Catholicism
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.AdoptedPotency
+open TruthCore.Results.Case.Catholicism.AdoptedPotency.FromQuartaViaWithoutTruthBridge
+theorem catholicismFromQuartaViaWithoutTruthBridge (σ : Signature)
+    {Respect : Type}
+    {Principle : Type}
+    (CanBe InAct GoodIn : σ.Being → Respect → Prop)
+    (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (CausesIn : σ.Being → σ.Being → Respect → Prop)
+    (bonum verum nobile esse : Respect)
+    (ComponentOf PriorSimply : σ.Being → σ.Being → Prop)
+    (Composite ComposedOfMatterAndForm Infinite Eternal HasIntellect HasWill : σ.Being → Prop)
+    (essenceOf esseOf : σ.Being → Principle)
+    (hF1 : TruthCore.Logic.CaseNonContradiction.CasePredicateNonContradiction.{1, 1})
+    (hGrades : GradesFoundInThingsReading MoreIn bonum verum nobile)
+    (hApproach : GradesByApproachToAMaximumReading InAct MoreIn)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hFirstBeing : MaximumInBeingIsFirstBeing InAct MoreIn esse PriorSimply)
+    (hFull : GodNamesTheFullyDescribedPrinciple InAct MoreIn CausesIn esse ComponentOf σ.IsGod)
+    (hSuffice : ClassicalAttributesSuffice σ (IsSimple Composite) (IsPerfect InAct)
+      (IsSupremelyGood InAct GoodIn CausesIn esse) (IsTheOneGod σ.IsGod)
+      Infinite (IsImmutable (TruthCore.Latin.Aquinas.SummaTheologiae.AdoptedPotency.InPotency InAct CanBe)) Eternal HasIntellect HasWill)
+    (hMaximal : GodIsMaximalInBeing σ.IsGod InAct MoreIn esse)
+    (hUniting : CompositeHasAUnitingCauseReading Composite CausesIn esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading InAct CausesIn esse)
+    (hGoodness : GoodnessIsActualityReading GoodIn InAct)
+    (hPrior : ActSimplyPriorToPotencyReading InAct (TruthCore.Latin.Aquinas.SummaTheologiae.AdoptedPotency.InPotency InAct CanBe) PriorSimply)
+    (hKinds : MatterFormAndEsseEssenceAreCompositionsReading ComposedOfMatterAndForm Composite
+      essenceOf esseOf)
+    (hInfinity : SubsistentBeingIsInfiniteReading essenceOf esseOf Infinite)
+    (hEternity : ImmutableIsEternalReading (TruthCore.Latin.Aquinas.SummaTheologiae.AdoptedPotency.InPotency InAct CanBe) Eternal)
+    (hImmaterial : ImmaterialIsIntellectualReading ComposedOfMatterAndForm HasIntellect ComponentOf)
+    (hWillFollows : WillFollowsIntellectReading HasIntellect HasWill)
+    (hRevelation : RevelationPossibleAndRecognizable σ)
+    (hJesus : JesusClaimedDivineAuthorityAndRose σ)
+    (hFounded : ChristFoundedVisibleChurch σ)
+    (hCatholic : ChristsChurchIsCatholicChurch σ)
+    (hDivineFounding : BridgeChristsChurchFoundedByGod σ)
+    (hOnlyTruth : BridgeGodFoundedAuthorityProposesOnlyTruth σ)
+    (hProposes : CatholicChurchDefinitivelyProposesCreed σ):
+    CatholicismTrue σ := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AdoptedPotency.FromQuartaViaWithoutTruthBridge
 
 namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AttributeHubConnections
 open TruthCore.Case.Catholicism
@@ -227,7 +646,6 @@ theorem attributesFromSeparateProofs (σ : Signature) {W T Respect Principle : T
     GodHasClassicalAttributes σ := by
   sorry
 end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AttributeHubConnections
-
 
 namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AttributesFromEsse
 open TruthCore.Case.Catholicism
@@ -272,7 +690,6 @@ theorem fromGodCause (σ : Signature) {W T Respect : Type} {Principle : Type}
     GodHasClassicalAttributes σ := by
   sorry
 end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AttributesFromEsse
-
 
 namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.AttributesFromEsse
 open TruthCore.Case.Catholicism
@@ -403,8 +820,62 @@ theorem maximumHasNoDistinctEsseCause {Being Respect : Type}
   sorry
 end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.MaximalBeingCauseExclusion
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.MaximalBeingCauseExclusion
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Case.Catholicism
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.MaximalBeingCauseExclusion
+theorem quartaViaWitness {Being Respect : Type}
+    (InAct : Being → Respect → Prop)
+    (MoreIn : Respect → Being → Being → Prop)
+    (CausesIn : Being → Being → Respect → Prop)
+    (bonum verum nobile esse : Respect)
+    (hGrades : GradesFoundInThingsReading MoreIn bonum verum nobile)
+    (hApproach : GradesByApproachToAMaximumReading InAct MoreIn)
+    (hTrue : MostTrueIsMostBeingReading InAct MoreIn verum esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse) :
+    MaximalCauseWithNoDistinctEsseCause InAct MoreIn CausesIn esse := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.MaximalBeingCauseExclusion
 
-
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributes
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Case.Catholicism
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.StageTwo
+open TruthCore.Results.Case.Catholicism.StageTwo.ClassicalAttributes
+theorem godHasClassicalAttributes (σ : Signature) {Respect : Type}
+    (InAct GoodIn : σ.Being → Respect → Prop)
+    (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (CausesIn : σ.Being → σ.Being → Respect → Prop) (esse : Respect)
+    (Composite Infinite Immutable Eternal HasIntellect HasWill : σ.Being → Prop)
+    (hSuffice : ClassicalAttributesSuffice σ (IsSimple Composite) (IsPerfect InAct)
+      (IsSupremelyGood InAct GoodIn CausesIn esse) (IsTheOneGod σ.IsGod)
+      Infinite Immutable Eternal HasIntellect HasWill)
+    (hMaximal : GodIsMaximalInBeing σ.IsGod InAct MoreIn esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle)
+    (hUniting : CompositeHasAUnitingCauseReading Composite CausesIn esse)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading InAct CausesIn esse)
+    (hGoodness : GoodnessIsActualityReading GoodIn InAct)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hInfinite : GodIsInfinite σ.IsGod Infinite)
+    (hImmutable : GodIsImmutable σ.IsGod Immutable)
+    (hEternal : GodIsEternal σ.IsGod Eternal)
+    (hIntellect : GodHasIntellect σ.IsGod HasIntellect)
+    (hWill : GodHasWill σ.IsGod HasWill) :
+    GodHasClassicalAttributes σ := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributes
 
 namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributesLocalLogic.Registration
 open TruthCore.Latin.Aquinas.SummaTheologiae
@@ -450,12 +921,216 @@ theorem godHasClassicalAttributes (σ : Signature) {Respect : Type} {Principle :
   sorry
 end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributesLocalLogic.Registration
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributesThroughGroupTwo
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Case.Catholicism
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.StageTwo
+open TruthCore.Results.Case.Catholicism.StageTwo.ClassicalAttributesThroughGroupTwo
+theorem godHasClassicalAttributes (σ : Signature) {Respect : Type} {Principle : Type}
+    (InPotency InAct GoodIn : σ.Being → Respect → Prop)
+    (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (CausesIn : σ.Being → σ.Being → Respect → Prop) (esse : Respect)
+    (PriorSimply : σ.Being → σ.Being → Prop)
+    (Composite ComposedOfMatterAndForm Infinite Eternal HasIntellect HasWill : σ.Being → Prop)
+    (essenceOf esseOf : σ.Being → Principle)
+    (hSuffice : ClassicalAttributesSuffice σ (IsSimple Composite) (IsPerfect InAct)
+      (IsSupremelyGood InAct GoodIn CausesIn esse) (IsTheOneGod σ.IsGod)
+      Infinite (IsImmutable InPotency) Eternal HasIntellect HasWill)
+    (hMaximal : GodIsMaximalInBeing σ.IsGod InAct MoreIn esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle)
+    (hUniting : CompositeHasAUnitingCauseReading Composite CausesIn esse)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading InAct CausesIn esse)
+    (hGoodness : GoodnessIsActualityReading GoodIn InAct)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hFirstBeing : MaximumInBeingIsFirstBeing InAct MoreIn esse PriorSimply)
+    (hPrior : ActSimplyPriorToPotencyReading InAct InPotency PriorSimply)
+    (hNotBoth : NotActAndPotencyInSameRespectReading InAct InPotency)
+    (hKinds : MatterFormAndEsseEssenceAreCompositionsReading ComposedOfMatterAndForm Composite
+      essenceOf esseOf)
+    (hInfinity : SubsistentBeingIsInfiniteReading essenceOf esseOf Infinite)
+    (hEternity : ImmutableIsEternalReading InPotency Eternal)
+    (hIntellect : GodHasIntellect σ.IsGod HasIntellect)
+    (hWill : GodHasWill σ.IsGod HasWill) :
+    GodHasClassicalAttributes σ := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributesThroughGroupTwo
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StrengthConsumers.IdentityWitness
+open TruthCore.Case.Catholicism
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.StrengthConsumers
+open TruthCore.Results.Case.Catholicism.StrengthConsumers.IdentityWitness
+theorem uniqueClassicalGodIdentityWithoutMotion (σ : Signature) {Respect : Type} {Principle : Type}
+    [DecidableEq σ.Being] [DecidableEq Principle]
+    (InPotency InAct GoodIn : σ.Being → Respect → Prop)
+    (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (CausesIn : σ.Being → σ.Being → Respect → Prop)
+    (bonum verum nobile esse : Respect)
+    (ComponentOf PriorSimply : σ.Being → σ.Being → Prop)
+    (Composite ComposedOfMatterAndForm Infinite Eternal HasIntellect HasWill : σ.Being → Prop)
+    (essenceOf esseOf : σ.Being → Principle)
+    (hNotBoth : NotActAndPotencyInSameRespectReading InAct InPotency)
+    (hGrades : GradesFoundInThingsReading MoreIn bonum verum nobile)
+    (hApproach : GradesByApproachToAMaximumReading InAct MoreIn)
+    (hTrue : MostTrueIsMostBeingReading InAct MoreIn verum esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hFirstBeing : MaximumInBeingIsFirstBeing InAct MoreIn esse PriorSimply)
+    (hFull : GodNamesTheFullyDescribedPrinciple InAct MoreIn CausesIn esse ComponentOf σ.IsGod)
+    (hSuffice : ClassicalAttributesSuffice σ (IsSimple Composite) (IsPerfect InAct)
+      (IsSupremelyGood InAct GoodIn CausesIn esse) (IsTheOneGod σ.IsGod)
+      Infinite (IsImmutable InPotency) Eternal HasIntellect HasWill)
+    (hMaximal : GodIsMaximalInBeing σ.IsGod InAct MoreIn esse)
+    (hUniting : CompositeHasAUnitingCauseReading Composite CausesIn esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading InAct CausesIn esse)
+    (hGoodness : GoodnessIsActualityReading GoodIn InAct)
+    (hPrior : ActSimplyPriorToPotencyReading InAct InPotency PriorSimply)
+    (hKinds : MatterFormAndEsseEssenceAreCompositionsReading ComposedOfMatterAndForm Composite
+      essenceOf esseOf)
+    (hInfinity : SubsistentBeingIsInfiniteReading essenceOf esseOf Infinite)
+    (hEternity : ImmutableIsEternalReading InPotency Eternal)
+    (hImmaterial : ImmaterialIsIntellectualReading ComposedOfMatterAndForm HasIntellect ComponentOf)
+    (hWillFollows : WillFollowsIntellectReading HasIntellect HasWill) :
+    UniqueClassicalGodExists σ := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StrengthConsumers.IdentityWitness
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StrengthConsumers.StageOneFull
+open TruthCore.Case.Catholicism
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.StrengthConsumers
+open TruthCore.Results.Case.Catholicism.StrengthConsumers.StageOneFull
+theorem stageOneFullDescriptionWithoutMotion {Being : Type} {Respect : Type}
+    (InAct : Being → Respect → Prop)
+    (MoreIn : Respect → Being → Being → Prop)
+    (CausesIn : Being → Being → Respect → Prop)
+    (bonum verum nobile esse : Respect)
+    (ComponentOf PriorSimply : Being → Being → Prop) (IsGod : Being → Prop)
+    (hGrades : GradesFoundInThingsReading MoreIn bonum verum nobile)
+    (hApproach : GradesByApproachToAMaximumReading InAct MoreIn)
+    (hTrue : MostTrueIsMostBeingReading InAct MoreIn verum esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hFirstBeing : MaximumInBeingIsFirstBeing InAct MoreIn esse PriorSimply)
+    (hFull : GodNamesTheFullyDescribedPrinciple InAct MoreIn CausesIn esse ComponentOf IsGod)
+ :
+    GodExists IsGod := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StrengthConsumers.StageOneFull
 
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StrengthConsumers.RootFull
+open TruthCore.Case.Catholicism
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.StrengthConsumers
+open TruthCore.Results.Case.Catholicism.StrengthConsumers.RootFull
+theorem catholicismFullDescriptionWithoutMotion (σ : Signature) {Respect : Type}
+    (InAct : σ.Being → Respect → Prop)
+    (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (CausesIn : σ.Being → σ.Being → Respect → Prop)
+    (bonum verum nobile esse : Respect)
+    (ComponentOf PriorSimply : σ.Being → σ.Being → Prop)
+    (hGrades : GradesFoundInThingsReading MoreIn bonum verum nobile)
+    (hApproach : GradesByApproachToAMaximumReading InAct MoreIn)
+    (hTrue : MostTrueIsMostBeingReading InAct MoreIn verum esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hEM : TruthCore.Logic.ExcludedMiddle)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hFirstBeing : MaximumInBeingIsFirstBeing InAct MoreIn esse PriorSimply)
+    (hFull : GodNamesTheFullyDescribedPrinciple InAct MoreIn CausesIn esse ComponentOf σ.IsGod)
+    (hAttributes : GodHasClassicalAttributes σ)
+    (hRevelation : RevelationPossibleAndRecognizable σ)
+    (hJesus : JesusClaimedDivineAuthorityAndRose σ)
+    (hFounded : ChristFoundedVisibleChurch σ)
+    (hCatholic : ChristsChurchIsCatholicChurch σ)
+    (hDivineFounding : BridgeChristsChurchFoundedByGod σ)
+    (hOnlyTruth : BridgeGodFoundedAuthorityProposesOnlyTruth σ)
+    (hProposes : CatholicChurchDefinitivelyProposesCreed σ) :
+    CatholicismTrue σ := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StrengthConsumers.RootFull
 
-
-
+namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StrengthConsumers.RootIdentity
+open TruthCore.Case.Catholicism
+open TruthCore.Latin.Aquinas.SummaTheologiae
+open TruthCore.Greek.Aristotle.Metaphysics (CauseOfQualityInAnotherIsMoreSuchReading)
+open TruthCore.Results
+open TruthCore.Results.Case
+open TruthCore.Results.Case.Catholicism
+open TruthCore.Results.Case.Catholicism.StrengthConsumers
+open TruthCore.Results.Case.Catholicism.StrengthConsumers.RootIdentity
+theorem catholicismIdentityWithoutMotion (σ : Signature) {Respect : Type} {Principle : Type}
+    [DecidableEq σ.Being] [DecidableEq Principle]
+    (InPotency InAct GoodIn : σ.Being → Respect → Prop)
+    (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (CausesIn : σ.Being → σ.Being → Respect → Prop)
+    (bonum verum nobile esse : Respect)
+    (ComponentOf PriorSimply : σ.Being → σ.Being → Prop)
+    (Composite ComposedOfMatterAndForm Infinite Eternal HasIntellect HasWill : σ.Being → Prop)
+    (essenceOf esseOf : σ.Being → Principle)
+    (hNotBoth : NotActAndPotencyInSameRespectReading InAct InPotency)
+    (hGrades : GradesFoundInThingsReading MoreIn bonum verum nobile)
+    (hApproach : GradesByApproachToAMaximumReading InAct MoreIn)
+    (hTrue : MostTrueIsMostBeingReading InAct MoreIn verum esse)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hCauseMore : TruthCore.Case.Catholicism.PreexistenceWithoutTransfer.CauseOfBeingIsMoreInBeing CausesIn MoreIn esse)
+    (hPerfections : CauseOfBeingCausesEveryPerfection InAct CausesIn esse)
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hFirstBeing : MaximumInBeingIsFirstBeing InAct MoreIn esse PriorSimply)
+    (hFull : GodNamesTheFullyDescribedPrinciple InAct MoreIn CausesIn esse ComponentOf σ.IsGod)
+    (hSuffice : ClassicalAttributesSuffice σ (IsSimple Composite) (IsPerfect InAct)
+      (IsSupremelyGood InAct GoodIn CausesIn esse) (IsTheOneGod σ.IsGod)
+      Infinite (IsImmutable InPotency) Eternal HasIntellect HasWill)
+    (hMaximal : GodIsMaximalInBeing σ.IsGod InAct MoreIn esse)
+    (hUniting : CompositeHasAUnitingCauseReading Composite CausesIn esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading InAct CausesIn esse)
+    (hGoodness : GoodnessIsActualityReading GoodIn InAct)
+    (hPrior : ActSimplyPriorToPotencyReading InAct InPotency PriorSimply)
+    (hKinds : MatterFormAndEsseEssenceAreCompositionsReading ComposedOfMatterAndForm Composite
+      essenceOf esseOf)
+    (hInfinity : SubsistentBeingIsInfiniteReading essenceOf esseOf Infinite)
+    (hEternity : ImmutableIsEternalReading InPotency Eternal)
+    (hImmaterial : ImmaterialIsIntellectualReading ComposedOfMatterAndForm HasIntellect ComponentOf)
+    (hWillFollows : WillFollowsIntellectReading HasIntellect HasWill)
+    (hRevelation : RevelationPossibleAndRecognizable σ)
+    (hJesus : JesusClaimedDivineAuthorityAndRose σ)
+    (hFounded : ChristFoundedVisibleChurch σ)
+    (hCatholic : ChristsChurchIsCatholicChurch σ)
+    (hDivineFounding : BridgeChristsChurchFoundedByGod σ)
+    (hOnlyTruth : BridgeGodFoundedAuthorityProposesOnlyTruth σ)
+    (hProposes : CatholicChurchDefinitivelyProposesCreed σ) :
+    CatholicismTrue σ := by
+  sorry
+end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StrengthConsumers.RootIdentity
 
 namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Causality.GradedSupportFoundation
 open TruthCore.Causality.BruteFoundationBoundary
@@ -535,7 +1210,6 @@ theorem firstMoverIsFirstInBeing {Being : Type} {Respect : Type}
     FirstUnmovedMoverIsFirstInBeing MovedIn MovesIn CanBeWithout := by
   sorry
 end TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Causality.PriorityInBeing
-
 
 namespace TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Causality.TermSenseForks4
 open TruthCore.Latin.Aquinas.SummaTheologiae

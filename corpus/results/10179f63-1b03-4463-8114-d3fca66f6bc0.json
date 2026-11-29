@@ -1,0 +1,11 @@
+{
+  "id": "10179f63-1b03-4463-8114-d3fca66f6bc0",
+  "label": "There is at most one maximum in being…, from What is maximal…, at-esse ascent",
+  "argument_id": "74566daf-88c2-4e53-a3fb-f779b0677df9",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Aquinas.SummaTheologiae.AtMostOneMaximeEns.atMostOneMaximeEns",
+  "comparator_config": "results/10179f63-1b03-4463-8114-d3fca66f6bc0/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'There is at most one maximum in being…, from What is maximal in a GENUS_2 is the cause… and 2 more' [ef122ccf] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: There is at most one maximum in being, from the quarta via's genus principle and Metaphysics II.1 by excluded middle: a second maximum would be caused in its being by the first and so be less a being than it. No ordering property of 'more' is assumed. Countermodels (two tied maxima) show that each of the two causal premises is needed."
+}
