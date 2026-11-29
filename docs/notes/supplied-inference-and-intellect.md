@@ -217,6 +217,11 @@ restating `Has x k → Has g k`. Evidence for either would revise this assessmen
 Another source-noesis switch, an output-equivalent circuit, or a renamed
 preservation condition would not.
 
+The horizontal continuation, [apprehension and emergence](apprehension-and-emergence.md),
+pursues this realization and preservation burden through primary philosophy-of-mind
+sources and a conditional minimal-apprehender origin fork. It does not treat
+productive coverage or the selected processing operation as genuine apprehension.
+
 ## Reuse and verification boundary
 
 Before adding the new composition we inspected the current `related`,
