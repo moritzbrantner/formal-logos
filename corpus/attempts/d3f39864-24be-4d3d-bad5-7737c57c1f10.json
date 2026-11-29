@@ -1,0 +1,76 @@
+{
+  "id": "d3f39864-24be-4d3d-bad5-7737c57c1f10",
+  "label": "Self-apprehension, receptive dependence and intellectual purity",
+  "statement_ids": [
+    "44e39691-9c30-4d4e-8a7d-254f18a3ec97",
+    "191395d0-e3ac-4aea-bff5-77dd437993b9",
+    "d41af47e-4252-4843-875c-f4a3cfc6d260",
+    "29818edd-9f5a-5414-baa2-9a7d0c8abf18"
+  ],
+  "date": "2026-11-29",
+  "kind": "reading",
+  "outcome": "blocked",
+  "summary": "Independent continuation of PR-2258 from main 67f2469d72bee89aeadcdbd01da6dedaa7905ab4. The bounded warrant audit is complete; the inference to source intellect remains blocked. The note docs/notes/self-apprehension-and-reception.md distinguishes the cognitive bearer, act, intentional object and productive or informational contributor. Self-directedness and epistemic immediacy do not themselves establish metaphysical unreceivedness. The primary reception and self-knowledge readings, exact locators and strongest replies are preserved there. The possible-intellect source account requires an additional scope argument before applying to every intellect. A positive account of self-verifying thought can retain content-enabling causal conditions. These findings narrow both shortcuts without proving purity, its denial, or a wholly noncognitive foundation. Reuse: SuppliedInference.constitution already supplies distinct recipient-owned events with an exercised contributor path, but no genuine self-apprehension; SourceIntellectControls.subjectGroundedApprehensionPreserved already composes preservation with the same-bearer realization condition. FormReception is aptitude for possible forms, not actual information transfer. No additional event circuit, cognition toggle, theorem, author-attributed universal or source claim is registered. The positive rationale that grasp is distinguishable from acquisition remains, together with the A4 account's burden to explain real recipient grasp and the intellectual account's burden to identify grasp in its proposed source mode. Non-composing intrinsic modes are granted; simplicity and will-versus-chance do no work. Current assessments of concurrent investigations are not reconciled.",
+  "blocker": "No independently warranted mode-neutral application criterion yet connects actual subject-owned grasp to reception in the sense excluded by Pure. Apprehends, CanHaveForm and ExerciseContribution.Step are different relations. The required purity, preservation and Has-realization commitments are already expressible in Lean; another opaque predicate or stipulated equivalence would not warrant their application. A positive nonreceptive cognitive realization, or a defended necessity of a specific receptive condition, is needed before this case discriminates. Source preservation remains a separate obligation.",
+  "evidence": [
+    "03ef1cfa-bd4e-4e97-a2bc-279007115e87",
+    "fd01e30c-360d-485c-9420-eedad060cecb",
+    "PR-2177",
+    "PR-2258"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-11-29",
+    "statement_ids": [
+      "44e39691-9c30-4d4e-8a7d-254f18a3ec97",
+      "191395d0-e3ac-4aea-bff5-77dd437993b9",
+      "d41af47e-4252-4843-875c-f4a3cfc6d260",
+      "29818edd-9f5a-5414-baa2-9a7d0c8abf18"
+    ],
+    "scope": "The possible-intellect and self-aboutness reception tests for intellectual purity, including epistemic immediacy versus receptive constitution; source consequences only under the unchanged purity and preservation bridges.",
+    "assessment": "Actual grasp is distinguishable from learning, error and search, which gives prima facie support for investigating a positive intellectual perfection apart from those limitations. It does not establish a real unreceived realization. The possible-intellect account does not supply a universal reception objection without a scope bridge, while immediate self-knowledge does not remove the causal conditions enabling its content. The strongest A4 account can retain genuine recipient apprehension, and must explain its realization; the intellectual account must identify the same positive content in its proposed source mode. No purity premise, source-possession premise or recognition bridge is discharged. Neither a general parity ranking nor a comparative victory follows from this bounded audit.",
+    "next_test": "In one actual case of content-aware self-understanding, identify the specific constitutive condition alleged to be receptive, and determine whether removing it preserves the subject's grasp rather than only output or external interpretation. A positive nonreceptive realization would strengthen purity's application; an independently justified necessity of the condition would strengthen the reception objection. Either still requires the separate source-preservation argument. Do not repeat the existing same-owner contribution model or a self-verification truth-condition calculation.",
+    "note": "docs/notes/self-apprehension-and-reception.md#exact-blocker-route-effect-and-reopening-condition",
+    "reviewed_revision": "67f2469d72bee89aeadcdbd01da6dedaa7905ab4",
+    "review": "unreviewed",
+    "publication": "unpublished",
+    "evidence": "Prepared from the exact main baseline. Independent semantic challenge and final offline checks are pending. This warrant-only slice changes no Lean declaration, argument, result, source claim or proof status; previous proof evidence is reused only for unchanged formal claims.",
+    "supersedes": "Advances only the previously unexamined possible-intellect and self-aboutness reception tests named in attempt 7ee3e5eb-37b5-4157-b591-f8d38a833ab1 and docs/notes/causal-perfection-transfer.md, subsection B, The reception fork as a reference-class comparison. Supersedes the status of those specific source and self-knowledge leads as unexamined, replacing it with the act/content/warrant/constitution distinction and the remaining realization test. Does not resolve the constitutive reception question. Retains the formal results, unresolved purity status, other assessment scopes and every concurrent investigation. It narrows, but does not complete or supersede, the broader realization task of c545ac33-1531-46db-810d-b62892d2bb63."
+  },
+  "revisions": [
+    {
+      "revision": "reception-scope-and-self-knowledge-warrant",
+      "kind": "premise_warrant",
+      "statement_ids": [
+        "44e39691-9c30-4d4e-8a7d-254f18a3ec97"
+      ],
+      "previous": "Attempt 7ee3e5eb-37b5-4157-b591-f8d38a833ab1, assessed revision 3a081ef06a30c6f7606eb25209feb92ad187b041; docs/notes/causal-perfection-transfer.md#b-the-reception-fork-as-a-reference-class-comparison",
+      "reason": "The selected source and first-person cases now have a bounded warrant audit. A possible-intellect theory does not by itself impose universal reception, and immediate self-knowledge does not by itself establish unreceivedness. The purity predicate, its logical status and its direct affirmative rationale remain unchanged; no overall parity or winner is newly inferred.",
+      "reassessments": [
+        {
+          "consumer": "arguments:57d42ac6-5d9d-48db-b7d9-377870c4679b",
+          "disposition": "retained",
+          "reason": "The complete conditional route retains Pure wisdom and every other premise. The reception audit neither establishes nor refutes that premise and changes none of the theorem's meanings. Its downstream intellect consumer therefore retains the same conditional standing."
+        },
+        {
+          "group": "tier:reference",
+          "disposition": "retained",
+          "reason": "Existing formal references retain the same open purity premise and proof status. The new assessment is explicitly confined to the reception tests and supplies no replacement realization or source-recognition bridge."
+        },
+        {
+          "group": "tier:prose",
+          "disposition": "retained",
+          "reason": "Historical findings and assessments of other scopes remain. The scoped successor note identifies the exact reception next-test rationale it completes and the new realization blocker; it does not reconcile concurrent investigations or silently revise their conclusions."
+        }
+      ]
+    }
+  ]
+}
