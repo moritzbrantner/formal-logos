@@ -27,6 +27,9 @@ historical first-occurrence distinction was already stated in
 The new work does not claim to discover it again. The earlier maintenance
 recurrence, selection filter, and `RootDescent` kernel are reused.
 
+Delivered as independently reviewable draft
+[#2261](https://github.com/moritzbrantner/formal-logos/pull/2261).
+
 All new formulations are analyst reconstructions with attribution deferred.
 The [vocabulary](../../TruthCore/Causality/FunctionHistory.lean),
 [controls](../../TruthCore/Causality/FunctionHistoryControls.lean),
