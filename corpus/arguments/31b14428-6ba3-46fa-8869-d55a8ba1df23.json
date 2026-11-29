@@ -21,31 +21,5 @@
     "b9adce48-6b86-5f58-b2ea-b25f51c70cbd",
     "c529e8d3-43e3-53a8-a82f-3955e9815265",
     "83264cf5-01fe-52fc-9a00-eeb024f6496e"
-  ],
-  "sense_bridges": [
-    {
-      "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "statement_id": "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"
-    },
-    {
-      "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
-      "from": "9232f675-db0a-474c-9f00-d8e5aba69ef7",
-      "to": "556515c9-1fcc-4ea0-b85d-2a4cad7eff79",
-      "statement_id": "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"
-    },
-    {
-      "term": "WELL_FOUNDEDNESS_OF_THE_SELECTED_RELATION",
-      "from": "2f42c0e7-46ae-4e2b-9ac4-95dcb865da61",
-      "to": "f4609d52-a878-4d09-9af3-083b1945770c",
-      "statement_id": "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"
-    },
-    {
-      "term": "NONNECESSARY_VERSUS_CONTINGENT_ROOT",
-      "from": "cf6a8bb9-2a70-4e90-86bd-06f69106da2f",
-      "to": "9f9108e2-3cc3-45dd-be1d-d8fdaaced708",
-      "statement_id": "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"
-    }
   ]
 }

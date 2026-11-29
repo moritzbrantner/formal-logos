@@ -3,5 +3,9 @@
   "label": "reverse (ordinary)",
   "lemma": "reverse",
   "class": "ordinary",
+  "forms": [
+    "reversed",
+    "reverses"
+  ],
   "gloss": "The opposite direction or order."
 }

@@ -3,5 +3,8 @@
   "label": "warrant (ordinary)",
   "lemma": "warrant",
   "class": "ordinary",
+  "forms": [
+    "warranted"
+  ],
   "gloss": "Epistemic support that entitles one to accept a proposition."
 }

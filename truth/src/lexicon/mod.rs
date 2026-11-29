@@ -594,7 +594,16 @@ impl Lexicon {
             return None;
         }
         let mut parts = Vec::new();
+        let variable = |part: &str| {
+            let mut chars = part.chars();
+            matches!((chars.next(), chars.next()), (Some(c), None) if c.is_alphabetic() && !matches!(c, 'a' | 'A' | 'I'))
+        };
         for part in word.split('-').filter(|part| !part.is_empty()) {
+            // A single-letter part is a variable (D-directed, R-dep), skipped
+            // as a standalone single letter is.
+            if variable(part) {
+                continue;
+            }
             parts.push((part.to_owned(), self.resolve_word(part)?.1));
         }
         (!parts.is_empty()).then_some(parts)

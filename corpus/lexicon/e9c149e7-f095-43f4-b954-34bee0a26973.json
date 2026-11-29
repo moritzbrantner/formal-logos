@@ -1,0 +1,10 @@
+{
+  "id": "e9c149e7-f095-43f4-b954-34bee0a26973",
+  "label": "estimator (ordinary)",
+  "lemma": "estimator",
+  "class": "ordinary",
+  "forms": [
+    "estimators"
+  ],
+  "gloss": "A rule that estimates an unknown value from data."
+}

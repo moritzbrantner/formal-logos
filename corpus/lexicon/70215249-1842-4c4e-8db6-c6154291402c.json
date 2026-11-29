@@ -1,0 +1,10 @@
+{
+  "id": "70215249-1842-4c4e-8db6-c6154291402c",
+  "label": "circuit (ordinary)",
+  "lemma": "circuit",
+  "class": "ordinary",
+  "forms": [
+    "circuits"
+  ],
+  "gloss": "A network of connected elements through which something passes or is computed: a closed path for a flow, such as an electric circuit, or an open feed-forward model in which inputs pass through gates to a receiver, such as a Boolean contributor/enabler circuit."
+}

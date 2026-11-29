@@ -1,0 +1,7 @@
+{
+  "id": "3948ba4d-a205-4053-966b-afff5b69cc64",
+  "label": "Zipperposition (name)",
+  "lemma": "Zipperposition",
+  "class": "name",
+  "gloss": "The Zipperposition automated prover, used by truth discover for premise selection."
+}

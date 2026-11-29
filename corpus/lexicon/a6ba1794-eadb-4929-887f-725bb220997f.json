@@ -1,0 +1,10 @@
+{
+  "id": "a6ba1794-eadb-4929-887f-725bb220997f",
+  "label": "heartbeat (ordinary)",
+  "lemma": "heartbeat",
+  "class": "ordinary",
+  "forms": [
+    "heartbeats"
+  ],
+  "gloss": "In Lean, a unit of elaboration work used as a resource budget: a proof search or tactic run that exceeds its heartbeat limit (maxHeartbeats) is stopped, so the run is unresolved rather than refuted."
+}

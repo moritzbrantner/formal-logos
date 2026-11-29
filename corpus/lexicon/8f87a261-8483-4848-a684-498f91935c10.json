@@ -3,5 +3,8 @@
   "label": "run (ordinary)",
   "lemma": "run",
   "class": "ordinary",
+  "forms": [
+    "ran"
+  ],
   "gloss": "To execute a command or check; also to extend, as a transfer runs from M to E."
 }
