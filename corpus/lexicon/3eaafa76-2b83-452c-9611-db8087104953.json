@@ -3,5 +3,5 @@
   "label": "stationarity (ordinary)",
   "lemma": "stationarity",
   "class": "ordinary",
-  "gloss": "Being stationary, unchanging over time."
+  "gloss": "Being stationary: unchanging over time; a stationary distribution is unchanged by one step of a transition kernel."
 }

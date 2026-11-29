@@ -3,5 +3,5 @@
   "label": "interior (ordinary)",
   "lemma": "interior",
   "class": "ordinary",
-  "gloss": "The inside of something; of a value in an interval, not at an endpoint."
+  "gloss": "The inside of something; in topology, the points of a set that have a neighbourhood inside it (an interior value of an interval is not an endpoint)."
 }

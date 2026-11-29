@@ -6,5 +6,5 @@
   "forms": [
     "sequents"
   ],
-  "gloss": "A formal statement that some conclusions follow from some hypotheses."
+  "gloss": "A formal statement relating some formulas to a formula, such as hypotheses entailing a conclusion, or in Fine's logic of ground a grounding statement."
 }

@@ -6,5 +6,5 @@
   "forms": [
     "permutations"
   ],
-  "gloss": "A rearrangement of elements."
+  "gloss": "A bijection of a set onto itself; a rearrangement of its elements."
 }

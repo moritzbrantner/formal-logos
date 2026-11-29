@@ -6,5 +6,5 @@
   "forms": [
     "ordinals"
   ],
-  "gloss": "A number giving position in an order, including transfinite ordinals."
+  "gloss": "The order type of a well-ordering, extending the natural numbers into the transfinite; also a number giving a position in an order."
 }

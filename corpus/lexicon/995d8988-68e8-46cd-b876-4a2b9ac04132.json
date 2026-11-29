@@ -6,5 +6,5 @@
   "forms": [
     "automorphisms"
   ],
-  "gloss": "A structure-preserving map of a structure onto itself."
+  "gloss": "An isomorphism of a structure with itself: a bijection that preserves the structure and whose inverse also preserves it, such as an order isomorphism T ≃o T."
 }
