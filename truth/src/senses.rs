@@ -515,6 +515,9 @@ pub struct Retired {
     pub category: String,
     pub reference: String,
     pub reason: String,
+    /// The active sense a `duplicate_of` retirement names, or `None`.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub duplicate_of: Option<String>,
     /// Arguments that would use this sense and another sense of the term
     /// without a bridge if the sense were active (sorted, deduplicated).
     pub would_mix: Vec<String>,
@@ -593,6 +596,7 @@ pub fn report(corpus: &Corpus) -> Result<Report, String> {
                 category: field("category"),
                 reference: field("reference"),
                 reason: field("reason"),
+                duplicate_of: Some(field("duplicate_of")).filter(|other| !other.is_empty()),
                 would_mix: would_mix.into_iter().collect(),
                 linking_statements: statements
                     .values()
@@ -796,8 +800,102 @@ pub struct Ratchet {
     pub stale: Vec<AllowlistEntry>,
     /// Head entries the base did not have (the failure).
     pub added: Vec<AllowlistEntry>,
+    /// Head entries the base did not have that only rename a sense retired
+    /// as `duplicate_of` to its target (permitted; listed, never silent).
+    pub relabels: Vec<Relabel>,
     /// Whether the allowlist exists at the base revision.
     pub compared: bool,
+}
+
+/// An allowlist entry renamed by a `duplicate_of` retirement (#2222): the
+/// base listed `argument`/`term` with the retired sense `from`; the head lists
+/// the retirement's target `to` in its place and keeps every other sense of
+/// the entry unchanged. The ratchet permits it and lists it under the
+/// retirement; any other new entry is still an addition.
+#[derive(Debug, Serialize, PartialEq)]
+pub struct Relabel {
+    pub argument: String,
+    pub term: String,
+    pub from: String,
+    pub to: String,
+    pub retired_label: String,
+    pub reference: String,
+}
+
+/// The per-(argument, term) sense sets of flattened allowlist entries.
+fn senses_by_argument_term(
+    entries: &BTreeSet<AllowlistEntry>,
+) -> BTreeMap<(String, String), BTreeSet<String>> {
+    let mut grouped: BTreeMap<(String, String), BTreeSet<String>> = BTreeMap::new();
+    for entry in entries {
+        if let [argument, term, sense] = entry.as_slice() {
+            grouped
+                .entry((argument.clone(), term.clone()))
+                .or_default()
+                .insert(sense.clone());
+        }
+    }
+    grouped
+}
+
+/// Split the head entries the base lacks into permitted relabels and real
+/// additions. An added entry `[argument, term, to]` is a relabel only when
+/// (i) the base had an entry for `argument`/`term` naming a sense `from`,
+/// (ii) `from` is retired at the head as `duplicate_of` `to`, (iii) the head
+/// entry names `to` and no longer names `from`, and (iv) the entry's other
+/// senses are unchanged.
+pub fn split_relabels(
+    added: Vec<AllowlistEntry>,
+    head: &BTreeSet<AllowlistEntry>,
+    base: &BTreeSet<AllowlistEntry>,
+    retired: &[Retired],
+) -> (Vec<AllowlistEntry>, Vec<Relabel>) {
+    let head_senses = senses_by_argument_term(head);
+    let base_senses = senses_by_argument_term(base);
+    let mut additions = Vec::new();
+    let mut relabels = Vec::new();
+    for entry in added {
+        let relabel = match entry.as_slice() {
+            [argument, term, to] => {
+                let key = (argument.clone(), term.clone());
+                let empty = BTreeSet::new();
+                let now = head_senses.get(&key).unwrap_or(&empty);
+                base_senses.get(&key).and_then(|before| {
+                    retired
+                        .iter()
+                        .find(|retirement| {
+                            let from = &retirement.id;
+                            retirement.term == *term
+                                && retirement.category == "duplicate_of"
+                                && retirement.duplicate_of.as_deref() == Some(to.as_str())
+                                && before.contains(from)
+                                && !now.contains(from)
+                                && !before.contains(to)
+                                && {
+                                    let mut expected = before.clone();
+                                    expected.remove(from);
+                                    expected.insert(to.clone());
+                                    expected == *now
+                                }
+                        })
+                        .map(|retirement| Relabel {
+                            argument: argument.clone(),
+                            term: term.clone(),
+                            from: retirement.id.clone(),
+                            to: to.clone(),
+                            retired_label: retirement.label.clone(),
+                            reference: retirement.reference.clone(),
+                        })
+                })
+            }
+            _ => None,
+        };
+        match relabel {
+            Some(relabel) => relabels.push(relabel),
+            None => additions.push(entry),
+        }
+    }
+    (additions, relabels)
 }
 
 /// A sense retired since the ratchet's base, and whether its reference holds.
@@ -922,16 +1020,24 @@ pub fn ratchet(
             newly_retired,
             stale,
             added: Vec::new(),
+            relabels: Vec::new(),
             compared: false,
         });
     }
     let base_data: Value = serde_json::from_slice(&shown.stdout)
         .map_err(|error| format!("{ALLOWLIST} at {base}: {error}"))?;
     let base_entries = allowlist_entries(&base_data, Some(&aliases))?;
+    let (added, relabels) = split_relabels(
+        head.difference(&base_entries).cloned().collect(),
+        &head,
+        &base_entries,
+        &report.retired,
+    );
     Ok(Ratchet {
         newly_retired,
         stale,
-        added: head.difference(&base_entries).cloned().collect(),
+        added,
+        relabels,
         compared: true,
     })
 }

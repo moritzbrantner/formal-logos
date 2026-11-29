@@ -427,3 +427,114 @@ fn the_ratchet_fails_a_new_retirement_without_a_decision() {
     assert!(!output.status.success());
     assert!(stderr.contains("does not exist"), "{stderr}");
 }
+
+// Permitted relabels (#2222). The base lists ARG-AD under T with T_1 and the
+// still active T_3; the head may retire T_3 and rename it in that entry.
+
+const SENSE_2: &str = "22222222-2222-4222-9222-222222222222";
+const ARG_AD: &str = "43fd1d4c-2bf8-50b8-bfe2-91dfc00495f2";
+const ALLOWLIST: &str = "corpus/sense-index-allowlist.json";
+
+fn write_allowlist(root: &Path, senses: &[&str]) {
+    let mut allowlist = read(root, ALLOWLIST);
+    allowlist["arguments"][ARG_AD] = json!({"T": senses});
+    write(root, ALLOWLIST, &allowlist);
+}
+
+/// Base: T_3 active and ARG-AD allowlisted with T_1 and T_3. Head: T_3 retired
+/// as `duplicate_of` `target` (or left active when `None`) and ARG-AD listed
+/// with `head_senses`.
+fn relabel_fixture(name: &str, target: Option<&str>, head_senses: &[&str]) -> Fixture {
+    let fixture = fixture(name);
+    git(&fixture.0, &["init", "-q"]);
+    let mut disambiguation = read(&fixture.0, DISAMBIGUATION);
+    disambiguation["senses"][2]
+        .as_object_mut()
+        .unwrap()
+        .remove("retired");
+    write(&fixture.0, DISAMBIGUATION, &disambiguation);
+    write_allowlist(&fixture.0, &[SENSE_1, SENSE_3]);
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "base"]);
+    if let Some(target) = target {
+        disambiguation["senses"][2]["retired"] = json!({
+            "category": "duplicate_of", "duplicate_of": target,
+            "reason": "Retired in the fixture: the same meaning as its target.",
+            "reference": "#2222"});
+        write(&fixture.0, DISAMBIGUATION, &disambiguation);
+    }
+    write_allowlist(&fixture.0, head_senses);
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "head"]);
+    fixture
+}
+
+fn added_entry(output: &Output, sense: &str) -> bool {
+    String::from_utf8_lossy(&output.stderr).contains(&format!(
+        "entry added to {ALLOWLIST}: {ARG_AD} / T / {sense}"
+    ))
+}
+
+#[test]
+fn the_ratchet_permits_a_relabel_to_the_retirement_target() {
+    let fixture = relabel_fixture("relabel-ok", Some(SENSE_2), &[SENSE_1, SENSE_2]);
+    let output = ratchet(&fixture.0);
+    let stdout = String::from_utf8_lossy(&output.stdout);
+    assert!(
+        output.status.success(),
+        "{stdout}{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    let retirement = stdout
+        .find(&format!("newly retired sense: T_3 [{SENSE_3}]"))
+        .expect("retirement listed");
+    let relabel = stdout
+        .find(&format!(
+            "  permitted relabel under T_3 [{SENSE_3}] (#2222): {ARG_AD} / T: {SENSE_3} -> {SENSE_2}"
+        ))
+        .unwrap_or_else(|| panic!("relabel not listed: {stdout}"));
+    assert!(retirement < relabel, "{stdout}");
+}
+
+#[test]
+fn the_ratchet_rejects_a_relabel_to_another_sense() {
+    // T_3 is a duplicate of T_1, so naming T_2 in its place is an addition.
+    let fixture = relabel_fixture("relabel-other", Some(SENSE_1), &[SENSE_1, SENSE_2]);
+    let output = ratchet(&fixture.0);
+    assert!(!output.status.success());
+    assert!(
+        added_entry(&output, SENSE_2),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+}
+
+#[test]
+fn the_ratchet_rejects_a_relabel_without_a_retirement() {
+    let fixture = relabel_fixture("relabel-unretired", None, &[SENSE_1, SENSE_2]);
+    let output = ratchet(&fixture.0);
+    assert!(!output.status.success());
+    assert!(
+        added_entry(&output, SENSE_2),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+}
+
+#[test]
+fn the_ratchet_rejects_a_relabel_that_changes_other_senses() {
+    // The target replaces T_3, but T_1 is dropped as well: not a pure rename.
+    let fixture = relabel_fixture("relabel-reshaped", Some(SENSE_2), &[SENSE_2]);
+    let output = ratchet(&fixture.0);
+    assert!(!output.status.success());
+    assert!(
+        added_entry(&output, SENSE_2),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    assert!(
+        !String::from_utf8_lossy(&output.stdout).contains("permitted relabel"),
+        "{}",
+        String::from_utf8_lossy(&output.stdout)
+    );
+}
