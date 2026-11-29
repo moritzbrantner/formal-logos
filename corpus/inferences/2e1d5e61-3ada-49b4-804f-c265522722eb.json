@@ -1,0 +1,29 @@
+{
+  "id": "2e1d5e61-3ada-49b4-804f-c265522722eb",
+  "label": "Something maximal in being directs every natural body to an end, at-esse ascent (inference)",
+  "input_statement_ids": [
+    "efda546f-c3e5-5a68-990b-73f96258f75c",
+    "658814de-ffeb-5824-afdd-2797e5cdad42",
+    "070cef3e-cabc-56a5-9f78-af671d9ad194",
+    "b43528e2-7188-56e9-941c-0d0cea7c03fb",
+    "564ce19b-c9df-5031-b20e-3cb1baee124f",
+    "11914511-b067-55d3-b8cc-094311021d08",
+    "ee9e3056-7bc5-5c35-9fe3-bf8550f8c136",
+    "c27dce66-864a-5a73-af62-0eeb4016514f",
+    "a9622441-2db2-5d32-9b02-a9d283bd2949",
+    "6c27657f-a2bf-5c1d-963c-c154b66bfa85",
+    "101bdd62-7cd0-5923-8f03-d9d443f4ba51",
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "e39a4fce-ccaf-5862-836e-9317923842f3",
+    "f296a694-aeea-5fa7-bdbf-0076530f9441",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "777646a5-3f40-5508-b59a-5e019cf2edce"
+  ],
+  "output_statement_id": "571094b6-28bd-5398-9940-5e76a4573a5f",
+  "rule": "existential-uniqueness",
+  "meaning": "Sibling of 'Something maximal in being is intelligent and directs every natural…, via governor is MAXIME_ENS_1' [117cc323] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean theorem restates the re-routed copy in MoreInBeingReroute (the original proof with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings) and applies it; the conclusion and every other premise are unchanged. Original meaning: The ways converge (handoff 2026-10-24 on #143): the quinta via's intelligent governor of nature is the quarta via's maximal being. A composition of verified results with no new premise: one intelligent first mover moved by none governs nature (AQUINAS-ST-I-Q2-A3-QUINTA-VIA-ONE-GOVERNOR), something is maximal in being (AQUINAS-ST-I-Q2-A3-QUARTA-VIA), and every first mover moved by none is that maximum (AQUINAS-ST-I-Q2-A3-FIRST-MOVER-IS-MAXIME-ENS with AQUINAS-ST-I-Q2-A3-MAXIME-ENS-IS-GOD). Its open premises are those of the composed results; #196 closes the quinta via's two scope bridges.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

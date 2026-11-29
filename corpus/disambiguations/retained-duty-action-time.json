@@ -4,7 +4,6 @@
   "legacy_id": "DISAMB-RETAINED-DUTY-ACTION-TIME",
   "term": "can, duty retention, action identity and retrospective responsibility",
   "sense_definition_ids": [
-    "200b70ef-cdce-5c01-9d1c-d802050f1f51",
     "21e29c57-c49c-57e9-b226-8a9f23f7968d",
     "ac8c1fd8-884f-5f95-8a3a-e25870b8a5bd",
     "25c5b73d-2d42-55c9-a222-54dfe1cca63e"
@@ -16,7 +15,12 @@
       "id": "044f58e3-4079-4f62-a1a4-e373a08f351f",
       "label": "CAN_DUTY_RETENTION_ACTION_IDENTITY_1",
       "definition_id": "200b70ef-cdce-5c01-9d1c-d802050f1f51",
-      "lean_declaration": "TruthCore.Modal.RetainedDuty.Case"
+      "lean_declaration": "TruthCore.Modal.RetainedDuty.Case",
+      "retired": {
+        "category": "not_a_meaning",
+        "reason": "Retired 2026-11-29 (#2242): RetainedDuty.Case is a record of one agent with four independent stipulated fields (duty, able, fulfilled, responsible); the meanings of 'can' and duty retention are the predicates stated over it (PresentOIC, Ought, Plan), not the record itself. Its uuid and label stay reserved.",
+        "reference": "#2242"
+      }
     },
     {
       "id": "2be33b2d-11f1-43cd-821c-da4c7c1984f4",

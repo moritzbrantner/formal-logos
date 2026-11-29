@@ -4,7 +4,6 @@
   "legacy_id": "DISAMB-POPULATION-MEAN-TOTAL-NORMATIVE-RANKING",
   "term": "average welfare, total welfare and morally better",
   "sense_definition_ids": [
-    "fcd359f6-f75f-56fb-8698-d4dcd8e41507",
     "c60b059a-7315-58e4-b957-e4116112cf12",
     "9ecfcde0-3084-57ed-ac66-772360640b26"
   ],
@@ -15,7 +14,12 @@
       "id": "9986df22-72b8-43a4-8305-0f77af9aaa78",
       "label": "AVERAGE_WELFARE_TOTAL_WELFARE_AND_MORALLY_1",
       "definition_id": "fcd359f6-f75f-56fb-8698-d4dcd8e41507",
-      "lean_declaration": "TruthCore.Ethics.PopulationAggregation.Profile"
+      "lean_declaration": "TruthCore.Ethics.PopulationAggregation.Profile",
+      "retired": {
+        "category": "not_a_meaning",
+        "reason": "Retired 2026-11-29 (#2242): PopulationAggregation.Profile is a stipulated population summary (count and mean); TotalRanking and AverageRanking are the meanings of 'morally better' compared over it. Its uuid and label stay reserved.",
+        "reference": "#2242"
+      }
     },
     {
       "id": "78216428-d4a5-45ef-9048-64c2994a2037",
