@@ -1,0 +1,10 @@
+{
+  "id": "3d321a83-d4d0-4027-bcf9-df30723a5a35",
+  "label": "pmf (technical)",
+  "lemma": "pmf",
+  "class": "technical",
+  "definition_ids": [
+    "8507f07d-6f40-4614-bb26-66e7f912f5de"
+  ],
+  "note": "Mathlib's probability mass function type, a probability law on outcomes."
+}

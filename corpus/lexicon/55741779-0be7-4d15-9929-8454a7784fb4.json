@@ -1,0 +1,14 @@
+{
+  "id": "55741779-0be7-4d15-9929-8454a7784fb4",
+  "label": "creaturely (technical)",
+  "lemma": "creaturely",
+  "class": "technical",
+  "definition_ids": [
+    "afcdd2c5-1167-5a73-97d7-cb99a6ad5817",
+    "fdfbbc59-1f33-4fab-a96f-b41f37974af5"
+  ],
+  "disambiguation_ids": [
+    "c49de1e9-c34f-424f-b144-b80c885974ca"
+  ],
+  "note": "Adjective of creature; it lists the same senses."
+}

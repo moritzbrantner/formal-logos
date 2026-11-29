@@ -1,0 +1,11 @@
+{
+  "id": "b9395b81-eaa4-4ddf-80ae-d2cc8a7e3e6d",
+  "label": "await (ordinary)",
+  "lemma": "await",
+  "class": "ordinary",
+  "forms": [
+    "awaited",
+    "awaits"
+  ],
+  "gloss": "To wait for."
+}

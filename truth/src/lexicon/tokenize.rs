@@ -136,8 +136,8 @@ fn word_char(c: char) -> bool {
 /// The tokens of `text` that the lexicon traces, in order. Skipped: code
 /// spans in backticks, URLs, uuids and hex id prefixes, legacy ids, dotted
 /// names and locators, identifiers with an inner capital or underscore, any
-/// token containing a digit, `#`/`@`/`$`/`\` references, and single letters
-/// other than `a` and `I`.
+/// token containing a digit, `#`/`@`/`$`/`\` references, single letters
+/// other than `a` and `I`, and a single letter's possessive (`x's`).
 pub fn tokenize(text: &str) -> Vec<Token> {
     let text = blank_code(text);
     let mut tokens = Vec::new();
@@ -204,7 +204,8 @@ fn emit(raw: &str, referenced: bool, joined: &mut bool, tokens: &mut Vec<Token>)
         || is_dotted(piece)
         || is_camel(piece)
         || (piece.contains('_') && !is_tag(piece))
-        || (piece.chars().count() == 1 && !matches!(piece, "a" | "A" | "I"));
+        || (piece.chars().count() == 1 && !matches!(piece, "a" | "A" | "I"))
+        || is_letter_possessive(piece);
     if skip {
         *joined = false;
         return;
@@ -219,6 +220,14 @@ fn emit(raw: &str, referenced: bool, joined: &mut bool, tokens: &mut Vec<Token>)
         joined: *joined,
     });
     *joined = !ended;
+}
+
+/// A single-letter variable with a possessive `'s` (`x's`, `R's`): skipped
+/// like the bare variable it belongs to.
+fn is_letter_possessive(piece: &str) -> bool {
+    piece
+        .strip_suffix("'s")
+        .is_some_and(|stem| stem.chars().count() == 1 && stem.chars().all(char::is_alphabetic))
 }
 
 /// The lowercase lookup key of a word: Unicode lowercase, typographic
@@ -326,6 +335,10 @@ mod tests {
         );
         assert_eq!(words("definition_ids ``a `b` c`` done"), ["done"]);
         assert_eq!(words("a I A b"), ["a", "I", "A"]);
+        assert_eq!(
+            words("x's esse and R’s root, a's own"),
+            ["esse", "and", "root", "own"]
+        );
     }
 
     #[test]

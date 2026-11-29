@@ -1,0 +1,12 @@
+{
+  "id": "9900cfa5-25c3-4951-8482-f31eb7401c7b",
+  "label": "pay (ordinary)",
+  "lemma": "pay",
+  "class": "ordinary",
+  "forms": [
+    "paid",
+    "paying",
+    "pays"
+  ],
+  "gloss": "To give in return; to bear a cost."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "2fa2fb78-0733-4ad5-a27b-9f2b17999ca5",
+  "label": "checkpoint (ordinary)",
+  "lemma": "checkpoint",
+  "class": "ordinary",
+  "forms": [
+    "checkpoints"
+  ],
+  "gloss": "A stage at which progress is checked or recorded, such as a stage in a practical specification, or a pushed commit or merged PR."
+}

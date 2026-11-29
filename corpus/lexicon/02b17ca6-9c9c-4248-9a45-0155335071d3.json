@@ -1,0 +1,10 @@
+{
+  "id": "02b17ca6-9c9c-4248-9a45-0155335071d3",
+  "label": "good-generality (technical)",
+  "lemma": "good-generality",
+  "class": "technical",
+  "definition_ids": [
+    "847ddbe3-1701-455e-acd1-7d989a84c971"
+  ],
+  "note": "The determination token goodGen of the supplied carrier D."
+}
