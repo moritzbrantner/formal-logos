@@ -1085,50 +1085,274 @@ fn state_counts<'p, 'a: 'p>(placements: impl Iterator<Item = &'p Placement<'a>>)
     Value::Object(counts)
 }
 
-/// The disconnected count at a Git revision (Python `orphan_summary.base_count`)
-/// on its `frontier::base_tree`, under this binary's rules, as for
-/// `frontier-diff`. `root` is `None` for the default frontier root,
-/// otherwise the root's uuid (a pre-migration revision is converted to uuids
-/// first).
-pub fn revision_count(
-    checkout: &Path,
-    revision: &str,
-    root: Option<&str>,
-) -> Result<usize, String> {
-    let tree = crate::frontier::base_tree(checkout, revision)?;
-    let corpus =
-        Corpus::load(tree.path()).map_err(|error| format!("{}: {}", error.path, error.message))?;
-    let root = root.unwrap_or(thickness::DEFAULT_ROOT);
-    Ok(disconnected_count(tree.path(), &corpus, root))
+/// The standings a progress report keeps apart (AGENTS.md, "Placement is
+/// plumbing, not warrant"; owner decision 2026-11-27), plus `unplaced` for a
+/// result in none of them, in report order, with their titles.
+pub const STANDINGS: [(&str, &str); 5] = [
+    ("established", "established"),
+    (
+        "conditionally_supported",
+        "conditionally supported by a substantive derivation",
+    ),
+    ("connected_only", "connected only"),
+    ("planned", "planned"),
+    (UNPLACED, "unplaced (none of the four standings)"),
+];
+
+/// The standing of a result in placement `state` with provenance `category`
+/// (AGENTS.md, "Placement is plumbing, not warrant"):
+///
+/// 1. `established`: it reaches the root and its conclusion is among the
+///    frontier's established statements;
+/// 2. `conditionally_supported`: it reaches the root by a `substantive`
+///    derivation, or by `refutation_support` (support for that refutation of
+///    a recorded rival only, not for a root route);
+/// 3. `connected_only`: it reaches the root by any other provenance
+///    (`transcription_closed`, `transcription_self`, `restates_conclusion`,
+///    `transcription_open`, `loop_back`, `registration_bare`,
+///    `unverified_route`), or it is a placed diagnostic or placed rival;
+/// 4. `planned`: its conclusion's `connection_plan` targets a root-path
+///    statement;
+///
+/// and `unplaced` otherwise. A standing is a report category, not warrant.
+pub fn standing(state: &str, category: Option<&str>, conclusion_established: bool) -> &'static str {
+    match state {
+        REACHING if conclusion_established => "established",
+        REACHING => match category {
+            Some(SUBSTANTIVE | "refutation_support") => "conditionally_supported",
+            _ => "connected_only",
+        },
+        "placed_diagnostic" | "placed_rival" => "connected_only",
+        "planned" => "planned",
+        _ => UNPLACED,
+    }
 }
 
-/// Python `orphan_summary.summary`: the Markdown orphan-count table CI adds
-/// to the job summary.
-pub fn format_count_summary(
-    root: &str,
-    base: &str,
-    head: usize,
-    previous: Option<usize>,
-) -> String {
-    let mut lines = vec![
-        "### Disconnected verified results (truth orphans)".to_owned(),
-        String::new(),
-        format!("Root: {root}. Includes transcriptions; discovery, not certification."),
-        String::new(),
-        "| Base revision | Base count | Head count | Delta (head \u{2212} base) |".to_owned(),
-        "| --- | ---: | ---: | ---: |".to_owned(),
-    ];
-    match previous {
-        None => {
-            lines.push(format!("| `{base}` | unavailable | {head} | unavailable |"));
-            lines.push(String::new());
-            lines.push("Historical data unavailable: base revision could not be read or its frontier could not be computed. See step log. No zero baseline is assumed.".to_owned());
+/// Every verified result's placement state, provenance key and standing,
+/// by result id.
+fn standings(checkout: &Path, corpus: &Corpus, root: &str) -> BTreeMap<String, Value> {
+    let records = Records::from_corpus(corpus);
+    let flags = crate::frontier::transcription_flags(checkout, &records);
+    let frontier = thickness::frontier_inputs(root, &records, &flags);
+    place(&records, &frontier)
+        .into_iter()
+        .map(|placement| {
+            let conclusion = text(placement.argument, "conclusion_statement_id");
+            let category = placement
+                .provenance
+                .as_ref()
+                .and_then(|value| value["category"].as_str())
+                .map(str::to_owned);
+            let standing = standing(
+                placement.state,
+                category.as_deref(),
+                frontier.established.contains(conclusion),
+            );
+            (
+                text(placement.result, "id").to_owned(),
+                json!({
+                    "argument_id": text(placement.argument, "id"),
+                    "conclusion_statement_id": conclusion,
+                    "state": placement.state,
+                    "provenance": category,
+                    "standing": standing,
+                }),
+            )
+        })
+        .collect()
+}
+
+/// The verified results whose placement state, provenance key or standing
+/// differs between `base` and `head` (both judged by this binary's rules,
+/// "head rules on base data"), including results new or no longer verified
+/// at the head; each change gives the base and head `state`, `provenance`
+/// and `standing` (`null` when absent). Ordered by head standing
+/// ([`STANDINGS`], results no longer verified last), then by result id.
+/// `base_count`/`head_count`/`delta` (results not reaching the root) are a
+/// scale diagnostic, not progress (owner direction 2026-11-24).
+pub fn placement_changes(
+    head_checkout: &Path,
+    head: &Corpus,
+    head_root: &str,
+    base_checkout: &Path,
+    base: &Corpus,
+    base_root: &str,
+    base_label: &str,
+) -> Value {
+    let head_standings = standings(head_checkout, head, head_root);
+    let base_standings = standings(base_checkout, base, base_root);
+    let summary = |entry: Option<&Value>| {
+        entry.map(|entry| {
+            (
+                entry["state"].clone(),
+                entry["provenance"].clone(),
+                entry["standing"].clone(),
+            )
+        })
+    };
+    let rank = |entry: &Value| {
+        STANDINGS
+            .iter()
+            .position(|(key, _)| entry["head"]["standing"] == *key)
+            .unwrap_or(STANDINGS.len())
+    };
+    let ids: BTreeSet<&String> = head_standings.keys().chain(base_standings.keys()).collect();
+    let mut changes: Vec<Value> = ids
+        .into_iter()
+        .filter_map(|id| {
+            let (old, new) = (base_standings.get(id), head_standings.get(id));
+            if summary(old) == summary(new) {
+                return None;
+            }
+            let side = |entry: Option<&Value>| {
+                entry.map_or(Value::Null, |entry| {
+                    json!({
+                        "state": entry["state"],
+                        "provenance": entry["provenance"],
+                        "standing": entry["standing"],
+                    })
+                })
+            };
+            let either = new.or(old).expect("in one revision");
+            Some(json!({
+                "result_id": id,
+                "argument_id": either["argument_id"],
+                "conclusion_statement_id": either["conclusion_statement_id"],
+                "base": side(old),
+                "head": side(new),
+            }))
+        })
+        .collect();
+    changes.sort_by_key(|entry| rank(entry));
+    let disconnected = |standings: &BTreeMap<String, Value>| {
+        standings
+            .values()
+            .filter(|entry| entry["state"] != REACHING)
+            .count()
+    };
+    let (base_count, head_count) = (disconnected(&base_standings), disconnected(&head_standings));
+    json!({
+        "root": head_root,
+        "base": base_label,
+        "changed": !changes.is_empty(),
+        "changes": changes,
+        "base_count": base_count,
+        "head_count": head_count,
+        "delta": head_count as i64 - base_count as i64,
+    })
+}
+
+/// [`placement_changes`] against a Git revision of `checkout`, read like
+/// [`revision_gate`] reads it. `root` is `None` for the default frontier
+/// root, otherwise the root's uuid (a pre-migration revision is converted to
+/// uuids first).
+pub fn revision_changes(
+    checkout: &Path,
+    head: &Corpus,
+    head_root: &str,
+    revision: &str,
+    root: Option<&str>,
+) -> Result<Value, String> {
+    let tree = crate::frontier::base_tree(checkout, revision)?;
+    let base =
+        Corpus::load(tree.path()).map_err(|error| format!("{}: {}", error.path, error.message))?;
+    let base_root = root.unwrap_or(thickness::DEFAULT_ROOT);
+    Ok(placement_changes(
+        checkout,
+        head,
+        head_root,
+        tree.path(),
+        &base,
+        base_root,
+        revision,
+    ))
+}
+
+/// The text form of [`placement_changes`]: the changed results by identity,
+/// grouped by the standing they have now, then the scale diagnostic; exactly
+/// `no change` below the heading when nothing changed. A report whose
+/// `base_error` is set says the base is unavailable instead (no zero
+/// baseline is assumed). Ids are left for the caller's alias humanization.
+pub fn format_placement_changes(report: &Value) -> String {
+    let mut lines = vec![format!(
+        "result placement changes for {} since {} (placement is plumbing, not warrant)",
+        report["root"].as_str().unwrap_or_default(),
+        report["base"].as_str().unwrap_or_default(),
+    )];
+    if let Some(error) = report["base_error"].as_str() {
+        lines.push(format!(
+            "base unavailable, no comparison (no zero baseline is assumed): {error}"
+        ));
+        return lines.join("\n");
+    }
+    let changes = report["changes"].as_array().cloned().unwrap_or_default();
+    if changes.is_empty() {
+        lines.push("no change".into());
+        return lines.join("\n");
+    }
+    let side = |side: &Value| -> String {
+        if side.is_null() {
+            return "absent".into();
         }
-        Some(previous) => {
-            let delta = head as i64 - previous as i64;
-            lines.push(format!("| `{base}` | {previous} | {head} | {delta:+} |"));
+        let standing = side["standing"].as_str().unwrap_or_default();
+        let title = match standing {
+            UNPLACED => UNPLACED,
+            _ => STANDINGS
+                .iter()
+                .find(|(key, _)| *key == standing)
+                .map_or(standing, |(_, title)| *title),
+        };
+        // The placement state and provenance key, where the standing does
+        // not already name them.
+        match (
+            side["state"].as_str().unwrap_or_default(),
+            side["provenance"].as_str(),
+        ) {
+            (state, Some(category)) => format!("{title} ({state}, {category})"),
+            ("placed_diagnostic", None) => format!("{title} (placed diagnostic)"),
+            ("placed_rival", None) => format!("{title} (placed rival)"),
+            _ => title.to_owned(),
+        }
+    };
+    let groups = STANDINGS
+        .iter()
+        .map(|(key, title)| (Some(*key), format!("now {title}:")))
+        .chain([(None, "no longer a verified result:".to_owned())]);
+    for (key, heading) in groups {
+        let members: Vec<&Value> = changes
+            .iter()
+            .filter(|entry| entry["head"]["standing"].as_str() == key)
+            .collect();
+        if members.is_empty() {
+            continue;
+        }
+        lines.push(heading);
+        for entry in members {
+            lines.push(format!(
+                "  {} (conclusion {}): {} -> {}",
+                entry["result_id"].as_str().unwrap_or_default(),
+                entry["conclusion_statement_id"]
+                    .as_str()
+                    .unwrap_or_default(),
+                side(&entry["base"]),
+                side(&entry["head"]),
+            ));
         }
     }
+    if changes
+        .iter()
+        .any(|entry| entry["head"]["provenance"] == "refutation_support")
+    {
+        lines.push(
+            "refutation_support counts as conditional support only for that refutation of a \
+             recorded rival, not for a root route."
+                .into(),
+        );
+    }
+    lines.push(format!(
+        "diagnostic (scale, not progress): verified results not reaching the root {} -> {}",
+        report["base_count"], report["head_count"]
+    ));
     lines.join("\n")
 }
 
@@ -2928,14 +3152,148 @@ mod tests {
     }
 
     #[test]
-    fn count_summary_signs_and_unavailable_base() {
-        for (previous, sign) in [(5, "-2"), (3, "+0"), (1, "+2")] {
-            let text = format_count_summary("ROOT", "BASE", 3, Some(previous));
-            assert!(text.ends_with(&format!("| `BASE` | {previous} | 3 | {sign} |")));
+    fn standings_follow_the_agents_md_provenance_mapping() {
+        for (state, category, established, expected) in [
+            (REACHING, Some(SUBSTANTIVE), true, "established"),
+            (REACHING, Some("transcription_closed"), true, "established"),
+            (
+                REACHING,
+                Some(SUBSTANTIVE),
+                false,
+                "conditionally_supported",
+            ),
+            (
+                REACHING,
+                Some("refutation_support"),
+                false,
+                "conditionally_supported",
+            ),
+            (
+                REACHING,
+                Some("transcription_closed"),
+                false,
+                "connected_only",
+            ),
+            (
+                REACHING,
+                Some("transcription_self"),
+                false,
+                "connected_only",
+            ),
+            (REACHING, Some(RESTATES_CONCLUSION), false, "connected_only"),
+            (
+                REACHING,
+                Some("transcription_open"),
+                false,
+                "connected_only",
+            ),
+            (REACHING, Some("loop_back"), false, "connected_only"),
+            (REACHING, Some("registration_bare"), false, "connected_only"),
+            (REACHING, Some("unverified_route"), false, "connected_only"),
+            ("placed_diagnostic", None, false, "connected_only"),
+            ("placed_rival", None, false, "connected_only"),
+            ("planned", None, true, "planned"),
+            (UNPLACED, None, true, UNPLACED),
+        ] {
+            assert_eq!(
+                standing(state, category, established),
+                expected,
+                "{state} {category:?} {established}"
+            );
         }
-        let text = format_count_summary("ROOT", "BASE", 3, None);
-        assert!(text.contains("| `BASE` | unavailable | 3 | unavailable |"));
-        assert!(text.ends_with("No zero baseline is assumed."));
+        // Every provenance key has a standing other than unplaced.
+        for (key, _) in PROVENANCES {
+            assert_ne!(standing(REACHING, Some(key), false), UNPLACED);
+        }
+    }
+
+    #[test]
+    fn placement_changes_lead_with_identities_and_close_with_the_count() {
+        // At the base, CAUSE-A reaches the root through C-ROOT (C -> ROOT).
+        let base = fixture();
+        write(
+            &base.0,
+            "corpus/arguments/C-ROOT.json",
+            &json!({"id": "C-ROOT", "premise_statement_ids": ["C"], "inference_ids": ["I"],
+                    "conclusion_statement_id": "ROOT", "meaning": "m"})
+            .to_string(),
+        );
+        write(
+            &base.0,
+            "corpus/results/C-ROOT.json",
+            &json!({"id": "C-ROOT", "argument_id": "C-ROOT", "challenge_module": "c",
+                    "solution_module": "TruthCore.Results.Case.C-ROOT.Solution",
+                    "theorem": "t", "comparator_config": "c", "status": "solution-present"})
+            .to_string(),
+        );
+        let run = |head: &Path| {
+            let (head_corpus, base_corpus) =
+                (Corpus::load(head).unwrap(), Corpus::load(&base.0).unwrap());
+            placement_changes(
+                head,
+                &head_corpus,
+                "ROOT",
+                &base.0,
+                &base_corpus,
+                "ROOT",
+                "BASE",
+            )
+        };
+        let head = copy(&base.0);
+        let report = run(&head.0);
+        assert_eq!(report["changed"], false);
+        assert_eq!(
+            format_placement_changes(&report),
+            "result placement changes for ROOT since BASE (placement is plumbing, not warrant)\n\
+             no change"
+        );
+
+        // The head drops C-ROOT (CAUSE-A loses its route) and plans M -> P
+        // (MODAL-A becomes planned).
+        fs::remove_file(head.0.join("corpus/arguments/C-ROOT.json")).unwrap();
+        fs::remove_file(head.0.join("corpus/results/C-ROOT.json")).unwrap();
+        plan(
+            &head.0,
+            "M",
+            "Necessary being exists in every accessible world.",
+            "TruthCore.Modal.Kripke.m",
+            json!({"target_statement_id": "P", "missing_bridge": "b", "blocker": "c"}),
+        );
+        let report = run(&head.0);
+        assert_eq!(report["changed"], true);
+        let changed: Vec<&str> = report["changes"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|entry| entry["result_id"].as_str().unwrap())
+            .collect();
+        assert_eq!(changed, ["MODAL-A", "CAUSE-A", "C-ROOT"]);
+        assert_eq!(report["changes"][1]["base"]["provenance"], SUBSTANTIVE);
+        assert_eq!(report["changes"][1]["head"]["standing"], UNPLACED);
+        assert_eq!(report["changes"][2]["head"], Value::Null);
+        assert_eq!(
+            (report["base_count"].as_u64(), report["head_count"].as_u64()),
+            (Some(2), Some(3))
+        );
+        assert_eq!(
+            format_placement_changes(&report),
+            "result placement changes for ROOT since BASE (placement is plumbing, not warrant)
+now planned:
+  MODAL-A (conclusion M): unplaced -> planned
+now unplaced (none of the four standings):
+  CAUSE-A (conclusion C): conditionally supported by a substantive derivation (reaching, substantive) -> unplaced
+no longer a verified result:
+  C-ROOT (conclusion ROOT): conditionally supported by a substantive derivation (reaching, substantive) -> absent
+diagnostic (scale, not progress): verified results not reaching the root 2 -> 3"
+        );
+
+        // An unavailable base is said so, with no comparison.
+        let unavailable = json!({"root": "ROOT", "base": "GONE", "base_error": "no such revision"});
+        assert_eq!(
+            format_placement_changes(&unavailable),
+            "result placement changes for ROOT since GONE (placement is plumbing, not warrant)\n\
+             base unavailable, no comparison (no zero baseline is assumed): no such revision"
+        );
     }
 
     /// The provenance of every reaching result of `root`, by result id.
