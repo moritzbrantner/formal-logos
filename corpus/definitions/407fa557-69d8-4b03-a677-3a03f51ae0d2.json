@@ -5,5 +5,21 @@
   "definition": "power x: the kind of process, by its intrinsic causal powers, that x engages in processing the symbols (for a brain, the kind of neural process). Primitive. Bearers with the same profile are intrinsic causal duplicates in this respect; swampman shares a speaker's profile. Not fixed by the program: the man and the speaker run the same program with different processes.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Alternatives.ChineseRoom.Frame.power",
-  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "Frame.power x is the intrinsic causal-power profile of the bearer x in processing the symbols: the kind of process, by its intrinsic causal powers, that x engages in (for a brain, the kind of neural process). A frame supplies the map into an unconstrained type K; bearers with the same value are intrinsic causal duplicates in this respect.",
+    "examples": [
+      "A native speaker's neural processing of Chinese symbols.",
+      "Swampman, who shares the speaker's profile."
+    ],
+    "exclusions": [
+      "The program (Frame.org): the man and the speaker run the same program with different processes.",
+      "The etiological function profile (Frame.func)."
+    ],
+    "open_obligations": [
+      "What individuates a kind of causal process is not supplied; equality in K is taken as given.",
+      "No relation between power and the other frame fields is assumed; that power fixes understanding is the separate account under test."
+    ]
+  }
 }

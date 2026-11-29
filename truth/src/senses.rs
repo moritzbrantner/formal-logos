@@ -65,9 +65,12 @@ pub(crate) fn active_senses(disambiguation: &Record) -> impl Iterator<Item = &Va
 }
 
 /// The categories a retirement may give (#1376): the entry names no meaning
-/// of the term (for example a shared dictionary type), or it duplicates
-/// another active sense of the same record.
-pub const RETIREMENT_CATEGORIES: &[&str] = &["not_a_meaning", "duplicate_of"];
+/// of the term (for example a shared dictionary type), it duplicates
+/// another active sense of the same record, or (#2266) it names a meaning of
+/// another term, registered under this one by mistake. A `misregistered`
+/// entry may name a Prop-valued declaration, but its definition must stay an
+/// active sense of some other term ([`sense_index`] checks this).
+pub const RETIREMENT_CATEGORIES: &[&str] = &["not_a_meaning", "duplicate_of", "misregistered"];
 
 /// Whether `reference` cites an issue (`#1376`) or a decision entry
 /// (`docs/decisions/<date>-<NN>-<slug>.md`). Existence of the decision file
@@ -337,6 +340,8 @@ pub(crate) fn sense_index_activating<'a>(
     let mut all: HashMap<String, (IndexedSense, bool)> = HashMap::new();
     let mut order: Vec<String> = Vec::new();
     let mut term_definition: HashMap<(String, String), String> = HashMap::new();
+    // `misregistered` retirements (#2266), checked once every record is read.
+    let mut misregistered: Vec<(String, IndexedSense)> = Vec::new();
     for disambiguation in disambiguations {
         let fields = &disambiguation.fields;
         let senses = fields.get("senses").and_then(Value::as_array);
@@ -349,6 +354,11 @@ pub(crate) fn sense_index_activating<'a>(
                 term: text(fields, "term_label").to_owned(),
             };
             let retired = is_retired(sense);
+            if retired
+                && sense["retired"].get("category").and_then(Value::as_str) == Some("misregistered")
+            {
+                misregistered.push((disambiguation.path.clone(), entry.clone()));
+            }
             let known = all.get(&entry.id);
             if let Some((known, known_retired)) = known
                 && (*known != entry || *known_retired != retired)
@@ -385,6 +395,20 @@ pub(crate) fn sense_index_activating<'a>(
                 order.push(entry.id.clone());
                 all.insert(entry.id.clone(), (entry, retired));
             }
+        }
+    }
+    // A misregistered entry names a meaning of another term (#2266): its
+    // definition must remain an active sense of a different term, so the
+    // retirement moves the meaning rather than silencing it.
+    for (path, entry) in &misregistered {
+        let elsewhere = all.values().any(|(other, other_retired)| {
+            !other_retired && other.definition_id == entry.definition_id && other.term != entry.term
+        });
+        if !elsewhere {
+            return Err(format!(
+                "{path}: sense {}: a misregistered retirement must name a definition that is an active sense of another term ({} is not)",
+                entry.label, entry.definition_id
+            ));
         }
     }
     let mut labels: HashMap<(&str, &str), &str> = HashMap::new();

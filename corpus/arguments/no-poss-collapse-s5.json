@@ -11,7 +11,7 @@
   "inference_ids": [
     "3589a785-a4a6-5d21-bb5c-ee8b606e4c2c"
   ],
-  "meaning": "S5 reading of NECESSARY_2. The OPEN T and 5 schemas give a reflexive Euclidean (S5) frame by the T and 5 correspondences; by the verified S5 law (MODAL-S5-LAWS) possible collapse at w leaves no proposition contingent at w (possibly true and possibly false). The existence of the node's witness is such a proposition: true at w, which w accesses, and false at the accessible world lacking it. Without the 5 schema the rival, the node and the T schema hold together (false-le-true frame); without the node the rival holds. Reconciled interface: closed modal laws and correspondence certificates are imported and applied as verified theorems, not retained as assumptions; only the displayed node and frame schemas remain premises. The schema premise explicitly uses the modal fixture frame (NECESSARY_11) of the same Ontic whose individual box-existence is NECESSARY_2; this is the registered frame-to-individual semantic bridge, not an equivalence with a different metaphysical necessity.",
+  "meaning": "S5 reading of NECESSARY_2. The OPEN T and 5 schemas give a reflexive Euclidean (S5) frame by the T and 5 correspondences; by the verified S5 law (MODAL-S5-LAWS) possible collapse at w leaves no proposition contingent at w (possibly true and possibly false). The existence of the node's witness is such a proposition: true at w, which w accesses, and false at the accessible world lacking it. Without the 5 schema the rival, the node and the T schema hold together (false-le-true frame); without the node the rival holds. Reconciled interface: closed modal laws and correspondence certificates are imported and applied as verified theorems, not retained as assumptions; only the displayed node and frame schemas remain premises. The schema premise states the frame box (NECESSARY_17) of the same Ontic whose individual box-existence is NECESSARY_2 (NecessaryAt is that box of one individual's existence, FrameBox.necessaryAt_iff); this is the registered frame-to-individual semantic bridge, not an equivalence with a different metaphysical necessity.",
   "definition_ids": [
     "008cb21a-256c-5a90-822c-acd4591d699a",
     "1b8baf77-84fa-5513-a138-7fa14840dd87",
@@ -36,7 +36,7 @@
   "sense_bridges": [
     {
       "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
+      "from": "0387096e-30de-4315-be9f-dbf84b5ee879",
       "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
       "statement_id": "cb456382-efd6-554b-8ee4-c8fc193f876a"
     }

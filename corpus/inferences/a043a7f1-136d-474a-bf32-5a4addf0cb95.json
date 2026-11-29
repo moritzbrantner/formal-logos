@@ -1,0 +1,10 @@
+{
+  "id": "a043a7f1-136d-474a-bf32-5a4addf0cb95",
+  "label": "Audit unrestricted preservation against the actual acquisition mechanism (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "351e7307-9ea2-4f11-954b-4ab46edcdf0c",
+  "rule": "Use the acquisition boundary in one direction and empty selected extension in the other",
+  "meaning": "Exact equivalence inside the finite-origin mechanism: unrestricted backward preservation has no nonempty selected realization. This exposes the cost of a proposed broad preservation heuristic without identifying it with GivingPreservesDeterminations.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

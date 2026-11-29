@@ -1,0 +1,9 @@
+{
+  "id": "6ad41f99-4293-4dcb-aeea-fc5fbde951d4",
+  "label": "CONDITIONAL_PERMISSION_2: free choice for 'A or B', each disjunct separately permitted",
+  "term": "conditional permission (free-choice permission)",
+  "definition": "`FreeChoice I w C A B := CPerm I w C A ∧ CPerm I w C B`. Dual permission of A ∪ B does not give it (Controls).",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.FreeChoice"
+}

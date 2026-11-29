@@ -2,15 +2,19 @@
   "id": "39bcd47c-3bf5-5349-9392-f80527b5c8a0",
   "label": "Universal robust truth-aptness of moral contents fails under the shared Moral and Robust predicates",
   "legacy_id": "STMT-NOT-REALIST-ROBUST-TRUTH-APT",
-  "paraphrase": "Universal robust truth-aptness of moral contents fails under the shared Moral and Robust predicates. This exact negation is the rival endpoint, derived from the unchanged full quasi-realist reading plus an explicit moral witness, not identified with that raw universal.",
+  "paraphrase": "Universal robust truth-aptness of moral contents fails under the shared Moral and Robust predicates. This exact negation is the rival endpoint of realism's robust answer; it is not identified with any raw universal. It is derived from the full quasi-realist reading with an explicit moral witness, and from the robust-only reading of O'Connor's denial with the same witness.",
   "lean_declaration": "TruthCore.Logic.MetaethicsTruthAptRivalBoundary.NotRealistRobustTruthApt",
   "definition_ids": [
     "6881cf55-b93a-5a81-9610-fd3aad5e2ac9",
     "2fb94648-6e37-4aa6-99a9-5d8fb577061a",
-    "ebde7b6b-f826-55a2-a6d1-73df6b9475df",
     "32a2df81-c1f1-5013-b87d-97a934b46036"
   ],
   "disambiguation_ids": [
     "8e55e523-3436-5f78-a43a-85d1233db2c5"
-  ]
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "The failure of realism's robust answer bears on the external problem of evil against GOD_4 (#181 for #160) only through the truth sense its moral-evil premise needs. This statement is the weak, universal-scope denial: it says not every moral sentence is robustly truth-apt, and that does not prevent asserting the particular moral-evil premise as robustly true (the conclusionWithoutDenial control exhibits a model where this conclusion holds while a moral sentence stays robustly apt). Missing, therefore, two bridges: (i) that the specific evil premise is not robustly truth-apt, which needs the stronger no-moral-sentence denial d57dc81e or a premise-specific exclusion, not this statement; and (ii) a verified argument from the evil premise, in a stated truth sense, to the negation of STMT-GOD-EXISTS.",
+    "blocker": "No verified problem-of-evil argument concludes the negation of STMT-GOD-EXISTS (the Rowe cores are themselves only planned to it), and no record states which truth sense its evil premise requires; the same blocker as the robust-only denial d57dc81e."
+  }
 }

@@ -1,0 +1,24 @@
+{
+  "id": "17811e00-708c-4857-9191-cc77d9d3d5c8",
+  "label": "Realism's TRUTH_APT_4 answer fails, from the robust-only denial and a moral witness",
+  "premise_statement_ids": [
+    "d57dc81e-0720-4f36-a13c-40d951a96fe8",
+    "58e2c7be-0cbf-5483-aaf4-2ab4087ae49b"
+  ],
+  "conclusion_statement_id": "39bcd47c-3bf5-5349-9392-f80527b5c8a0",
+  "inference_ids": [
+    "1595cc6c-d238-4813-b5f8-e05504a13aa4"
+  ],
+  "meaning": "TRUTH_APT_4 throughout, with robust aptness taken as the field R.RobustlyTruthApt of a frame R : RobustTruthAptness Sentence (#2246), so the premise and conclusion types reach the sense declaration. If no moral sentence is robustly truth-apt (the robust-only reading of O'Connor's denial) and the Geach minor premise is a moral sentence, then realism's robust answer (every moral sentence is robustly truth-apt) fails: it would make that sentence robustly apt, which the denial excludes. An incompatibility diagnostic: it shows the two robust answers cannot both hold once a moral sentence exists, and adds no warrant to either beyond the denial's own. conclusionWithoutDenial shows the premises are strictly stronger than the conclusion (#2190 probe: not a restatement); witnessOmissionControl shows the moral witness is needed.",
+  "term_senses": {
+    "TRUTH_APT": "6ce6cd85-f266-46e1-b410-8f7415d96ed7"
+  },
+  "definition_ids": [
+    "2fb94648-6e37-4aa6-99a9-5d8fb577061a",
+    "32a2df81-c1f1-5013-b87d-97a934b46036",
+    "6881cf55-b93a-5a81-9610-fd3aad5e2ac9"
+  ],
+  "disambiguation_ids": [
+    "8e55e523-3436-5f78-a43a-85d1233db2c5"
+  ]
+}

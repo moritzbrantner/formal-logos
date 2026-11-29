@@ -1,0 +1,11 @@
+{
+  "id": "fb502663-4d9b-4593-9ae9-aaeefc855dfb",
+  "label": "Retained-duty dyadic application under explicit applicability conditions",
+  "argument_id": "535a22d6-711a-4c71-9135-5a09cab5388a",
+  "challenge_module": "TruthCore.Results.Modal.DyadicDeontic.Challenge",
+  "solution_module": "TruthCore.Results.Modal.DyadicDeontic.Solution",
+  "theorem": "TruthCore.Results.Modal.DyadicDeontic.retainedApplication",
+  "comparator_config": "results/fb502663-4d9b-4593-9ae9-aaeefc855dfb/comparator.json",
+  "status": "solution-present",
+  "description": "The general clause is a derivation from the applicability conditions as hypotheses of a universally quantified statement, so the argument is premise-free; the conditions are not established for any real case. Its first two conjuncts restate the conditions primary and lost; the derived content is actual compensation duty, feasible compensation and no actual return duty. The step from CONDITIONAL_OBLIGATION_4 at the settled circumstances to CONDITIONAL_OBLIGATION_6 is a definitional bridge used as an inference and is declared as a derived sense bridge of the conclusion. Retention under the unrestricted-context reading holds by construction. Not a dissolution of the retention/ought-implies-can tension: the two readings are distinct senses linked by the disambiguation, and each single reading keeps its #1035 pattern. No #2190 marker: no premises."
+}

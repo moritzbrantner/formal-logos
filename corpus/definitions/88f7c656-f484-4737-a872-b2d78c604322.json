@@ -5,5 +5,22 @@
   "definition": "RequiresLack d S (REQUIRES_LACK_1): it belongs to what the determination d is, as such, that every bearer of d does not have every member of the set S. Examples: having exactly two units of extent requires the lack of having exactly three (S a singleton); a fixed capacity for two demands requires the lack of meeting three given demands together (no pair excluded). Non-example: knowing a truth requires the lack of nothing. It is not actual non-co-occurrence, not the incompatibility of two descriptions and not causal prevention. It is directed from d to S and need not be symmetric. The intended reading is upward closed in S (requiring the joint lack of S implies requiring the joint lack of any superset); that is not encoded, and nothing makes it irreflexive. It is a requirement of LACK, to be contrasted with a requirement of presence (d needs e alongside it), which this relation cannot express.",
   "basis": "stipulative",
   "note": "Stipulative analyst notion (#2145), attribution deferred. Its Lean declaration is the parameter wrapper RequiresLackAsSuch over the primitive parameter RequiresLack : D → Set D → Prop of TruthCore.Causality.RootPerfectionIntellect, constrained only by the open premises MemberGroundedAdmissibility and PureRequiresNoPureLack. It is sense REQUIRES_LACK_1 of DISAMB ee069ef5; the bearer-relative sense REQUIRES_LACK_2 is DEF 34b90f09. Its applicability to the determinations of a simple source is open.",
-  "lean_declaration": "TruthCore.Causality.SimpleUnityCarriage.RequiresLackAsSuch"
+  "lean_declaration": "TruthCore.Causality.SimpleUnityCarriage.RequiresLackAsSuch",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "RequiresLackAsSuch RequiresLack d S is RequiresLack d S: it belongs to what the determination d is, as such, that every bearer of d does not have every member of the set S. A requirement of lack, directed from d to S. A model supplies RequiresLack : D → Set D → Prop (the parameter of RootPerfectionIntellect).",
+    "examples": [
+      "Having exactly two units of extent requires the lack of having exactly three.",
+      "A fixed capacity for two demands requires the lack of meeting three given demands together."
+    ],
+    "exclusions": [
+      "Actual non-co-occurrence, the incompatibility of two descriptions, and causal prevention.",
+      "A requirement of presence (d needs e alongside it), which this relation cannot express.",
+      "Knowing a truth, which requires the lack of nothing."
+    ],
+    "open_obligations": [
+      "Upward closure in S is intended but not encoded, and nothing makes the relation irreflexive or symmetric.",
+      "It is constrained only by the open premises MemberGroundedAdmissibility and PureRequiresNoPureLack; its applicability to the determinations of a simple source is open."
+    ]
+  }
 }

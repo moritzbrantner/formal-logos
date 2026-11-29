@@ -1,0 +1,11 @@
+{
+  "id": "0957aa3d-9375-498a-b759-91d9ac2a783d",
+  "label": "Check actual reserve selection, its acquisition boundary and malfunction",
+  "argument_id": "3959bf15-a541-4fe8-a2f5-717a0e3d18f5",
+  "challenge_module": "TruthCore.Results.Causality.FunctionHistory.Challenge",
+  "solution_module": "TruthCore.Results.Causality.FunctionHistory.Solution",
+  "theorem": "TruthCore.Results.Causality.FunctionHistory.mechanismCalibration",
+  "comparator_config": "results/0957aa3d-9375-498a-b759-91d9ac2a783d/comparator.json",
+  "status": "solution-present",
+  "description": "Concrete positive retention and intervention evidence in the stipulated toy: present competence, historical role and current performance differ. Suppression and failure are computed, not opaque semantic assignments. The Consumer adapter does not establish ConsumerContent, actual apprehension, objective value or ultimate-source adequacy."
+}

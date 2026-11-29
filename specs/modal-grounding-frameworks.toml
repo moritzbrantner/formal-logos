@@ -161,7 +161,7 @@ id = "The stage-one node, from a necessary concrete foundational being"
 theorem = "foundationalNecessaryConcrete"
 premises = ["Every being foundational at w exists at every world accessible from w", "Some concrete being is foundational at w"]
 conclusion = "STMT-NECESSARY-CONCRETE-AT"
-sense_bridges = [{term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", statement_id = "STMT-NECESSARY-CONCRETE-AT", role = "conclusion"}]
+sense_bridges = []
 rule = "Instantiate the verdict at the concrete foundational witness"
 meaning = "The concrete foundational being exists at w and, by the necessity verdict, at every accessible world: it witnesses the stage-one node on the frame's own profile."
 description = "Projection of the foundational verdict onto STMT-NECESSARY-CONCRETE-AT. An instantiation; establishes no premise. With either verdict argument it gives two new routes to the node: {excluded middle, PGP, a concrete foundational being} and {excluded middle, B6, a concrete foundational being}, neither through C2 or the First Way."
@@ -182,7 +182,7 @@ theorem = "prussNecessaryPowerHolder"
 strong_version_needed = { "62b4a40a-919e-5da4-998c-131c386b7361" = "Historical global-frame interface. Sibling result 316fa523-efe7-49c1-839e-6faa96ba6ae9 uses selected-world Euclidean access, retaining the same global power content.", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `F.history.ontic.ExistsAt u y`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity." }
 premises = ["STMT-EXCLUDED-MIDDLE", "STMT-EUCLIDEAN-FRAME", "94393b5b-8950-4a52-aef1-50cd09232e64", "A power for there being no contingent concretum issues in a world where its holder exists", "Whatever has at w a power for there being no contingent concretum is concrete", "0dc833c1-3b2f-4769-a09e-531f0da12455", "Some concrete being is CONTINGENCY_1 at w"]
 conclusion = "Some necessary concrete being at w has a power for there being no contingent concretum"
-sense_bridges = [{term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", statement_id = "Some necessary concrete being at w has a power for there being no contingent concretum", role = "conclusion"}]
+sense_bridges = []
 rule = "Ground the non-actual global possibility, locate the holder in its world, transfer by Euclidean access"
 meaning = "Analyst reconstruction of Pruss's Aristotelian-modality argument. A concrete being is contingent at w, so the global possibility (no contingent concretum) fails at w, while it holds at some accessible world (P4). Aristotelian grounding (P1) gives a being y existing at w with a power for it; initiator presence (P2) gives an accessible world v where it obtains and y exists; y is concrete (P3), so y is not contingent at v. With excluded middle y exists at every world accessible from v, and Euclidean access makes every world accessible from w accessible from v."
 description = "Test 5's route to a necessary concrete being. Not a transcription: no premise mentions a necessary being. Establishes no premise. It uses neither PGP nor C2 (controls, prussWithoutPGP); each non-logical premise is needed (controls, six Pruss omission models). It uses the global possibility premise, a stronger analyst variant that Pruss declines; its Euclidean premise is an artefact of that variant (the holder is shown non-contingent at the contingent-free world, not at w), and the sibling with Pruss's own premise needs none (specs/modal-grounding-actual-absence.toml). Neither NECESSARY_2 nor STMT-NECESSARY-CONCRETE-AT assumes Euclidean access; on Euclidean frames the unrestricted conceivability bundle of law 9 is inconsistent, a cross-route dependency. It is not independent of the C2 crux's modal theory: P1 is power-grounded modality applied to a global possibility; with P4, Euclidean access and the transfer bridge (whose warrant is open) it yields PGP's power channel for every concrete contingent being (controls, laws 5-6)."
@@ -192,7 +192,7 @@ id = "The stage-one node, from a necessary concrete power-holder"
 theorem = "prussNecessaryConcrete"
 premises = ["Some necessary concrete being at w has a power for there being no contingent concretum"]
 conclusion = "STMT-NECESSARY-CONCRETE-AT"
-sense_bridges = [{term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", statement_id = "STMT-NECESSARY-CONCRETE-AT", role = "conclusion"}]
+sense_bridges = []
 rule = "Forget the power"
 meaning = "The Pruss conclusion's witness is concrete, exists at w and at every accessible world: it witnesses the stage-one node on the frame's own profile."
 description = "Projection of the Pruss conclusion onto STMT-NECESSARY-CONCRETE-AT. An assembly; establishes no premise."
