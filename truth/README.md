@@ -1272,7 +1272,17 @@ elaborated types `bind-check` cached: whole-argument `tests` relations whose
 subject's certificate does not reach a registered logical premise such as
 `ExcludedMiddle`, and statements that link a definition whose defined Lean
 constant their bound type does not reach, naming another sense of the same
-disambiguation when the type uses one. Only fresh cache entries are read, so
+disambiguation when the type uses one, and `sense_bridges` entries whose
+bridge statement's bound item (binders headed by its declaration, or the
+result type for `role: conclusion`) neither reaches nor carries a
+`lean_parameters` tag of one of the two senses (`bridge-names-senses`). That
+last check has two limits: it works per declaration, so a tag counts even
+where a route fills the tagged binder with another sense (777646a5's GOD_2
+`God` is filled with `σ.IsGod` on 16 root routes); and it checks only that
+both senses occur, not that the bridge relates them, so senses in unrelated
+conjuncts or under a negation pass. Direction and non-triviality stay with
+review. An entry with no fresh bound item is counted as unchecked. Only fresh
+cache entries are read, so
 run `bind-check` (or `bind-check --affected --base REV`) after `lake build`
 first. With `--base`, it reports only the findings new since that revision:
 the corpus-wide findings minus those the same lints find on the base records
