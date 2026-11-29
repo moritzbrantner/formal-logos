@@ -43,22 +43,30 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                 text.push(format!("warning: {}", report.summary()));
             }
             // A not_a_meaning retirement names a Type-valued declaration
-            // (#2242), confirmed from the offline definition-status cache.
+            // (#2242), checked against the offline definition-status cache:
+            // a refuting entry fails; a missing or stale one only warns here,
+            // since the cache may lag the sources (`truth senses ratchet
+            // --base` fails it for a retirement new since the base).
             let corpus = truth::Corpus::load(&args.root).map_err(|error| {
                 (
                     1,
                     json!({"code": "corpus_error", "message": format!("{}: {}", error.path, error.message)}),
                 )
             })?;
-            let carriers =
-                truth::definition_status::carrier_retirement_problems(&args.root, &corpus)
-                    .map_err(|message| (1, json!({"code": "corpus_error", "message": message})))?;
-            if !carriers.is_empty() {
+            let carriers = truth::definition_status::carrier_retirements(&args.root, &corpus)
+                .map_err(|message| (1, json!({"code": "corpus_error", "message": message})))?;
+            if !carriers.errors.is_empty() {
                 return Err((
                     1,
-                    json!({"code": "corpus_error", "message": carriers.join("\n")}),
+                    json!({"code": "corpus_error", "message": carriers.errors.join("\n")}),
                 ));
             }
+            text.extend(
+                carriers
+                    .unconfirmed
+                    .values()
+                    .map(|line| format!("warning: senses: {line}")),
+            );
             // The formal status of definitions (#1652 L3), also Rust-only.
             let definitions = truth::definition_status::check(&args.root)
                 .map_err(|message| (1, json!({"code": "corpus_error", "message": message})))?;

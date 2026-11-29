@@ -174,26 +174,54 @@ fn a_carrier_retirement_cannot_name_a_definition() {
     fails_with(&fixture.0, "not a structure, class or inductive type");
 }
 
+/// `truth check` passes and warns that the retirement is unconfirmed.
+fn warns_unconfirmed(root: &Path, needle: &str) {
+    let output = check(root);
+    let stderr = String::from_utf8_lossy(&output.stderr);
+    assert!(output.status.success(), "{stderr}");
+    assert!(
+        stderr.contains("warning: senses:") && stderr.contains(needle),
+        "{needle:?} not in {stderr}"
+    );
+}
+
 #[test]
-fn a_carrier_retirement_fails_without_definition_status() {
+fn a_carrier_retirement_without_definition_status_warns() {
+    // The cache may lag the sources: check warns, the ratchet decides.
     let fixture = fixture("no-status");
     fs::remove_file(fixture.0.join(STATUS)).unwrap();
-    fails_with(
+    warns_unconfirmed(
         &fixture.0,
         "cannot be confirmed to be a Type-valued declaration",
     );
 }
 
 #[test]
-fn a_carrier_retirement_fails_on_a_stale_entry() {
+fn a_stale_carrier_entry_warns() {
+    // A comment-only edit to the carrier's module stales its entry.
     let fixture = fixture("stale-status");
     let module = fixture.0.join(MODULE_FILE);
     let mut lean = fs::read_to_string(&module).unwrap();
     lean.push_str("-- edited after the refresh\n");
     fs::write(&module, lean).unwrap();
-    fails_with(
+    warns_unconfirmed(
         &fixture.0,
         "has no fresh entry for TruthCore.Fix.FixDictionary",
+    );
+}
+
+#[test]
+fn a_carrier_retirement_names_its_definitions_declaration() {
+    // A retired sense pointed at a structure while its definition names a
+    // predicate would let a meaning through.
+    let fixture = fixture("declaration-mismatch");
+    let path = "corpus/definitions/02-DEF-Z.json";
+    let mut definition = read(&fixture.0, path);
+    definition["lean_declaration"] = json!("TruthCore.Fix.fixD");
+    write(&fixture.0, path, &definition);
+    fails_with(
+        &fixture.0,
+        "a not_a_meaning retirement must name the same lean_declaration as its definition (TruthCore.Fix.FixDictionary against TruthCore.Fix.fixD)",
     );
 }
 
@@ -487,6 +515,31 @@ fn retired_since_base(name: &str, reference: &str) -> Fixture {
     git(&fixture.0, &["add", "-A"]);
     git(&fixture.0, &["commit", "-q", "-m", "retire"]);
     fixture
+}
+
+#[test]
+fn the_ratchet_fails_a_new_carrier_retirement_without_an_entry() {
+    let fixture = retired_since_base("ratchet-unconfirmed", "#1376");
+    fs::remove_file(fixture.0.join(STATUS)).unwrap();
+    let output = ratchet(&fixture.0);
+    let stderr = String::from_utf8_lossy(&output.stderr);
+    assert!(!output.status.success(), "{stderr}");
+    assert!(
+        stderr.contains("newly retired sense T_3")
+            && stderr.contains("cannot be confirmed to be a Type-valued declaration"),
+        "{stderr}"
+    );
+    // Once the retirement is in the base, a stale or missing entry no
+    // longer fails the ratchet; truth check only warns.
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "drop the cache"]);
+    git(&fixture.0, &["commit", "-q", "--allow-empty", "-m", "next"]);
+    let again = ratchet(&fixture.0);
+    assert!(
+        again.status.success(),
+        "{}",
+        String::from_utf8_lossy(&again.stderr)
+    );
 }
 
 #[test]

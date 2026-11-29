@@ -12,7 +12,7 @@ Each candidate of the issue's table was read against its definition record, its 
 
 When in doubt the class is (i) or (iii). A retirement acts like an exemption from the mixing rule, so each is listed with the arguments it would mix if active (`truth senses ratchet --base`), and each of those arguments states the carrier only as the type of the frame or table its statements range over.
 
-`truth check` now confirms mechanically that a `not_a_meaning` retirement names a Type-valued structure, class or inductive (`type_former` from `scripts/DefinitionStatus.lean`, read offline; a missing or stale entry fails). That is necessary, not sufficient: the (iii) rows below are Type-valued but not retired.
+`truth check` now confirms mechanically that a `not_a_meaning` retirement names a Type-valued structure, class or inductive (`type_former` from `scripts/DefinitionStatus.lean`, read offline). A refuting entry fails `truth check`; a missing or stale entry warns there and fails `truth senses ratchet --base` for a retirement new since the base. That is necessary, not sufficient: the (iii) rows below are Type-valued but not retired.
 
 ## Results
 
@@ -144,6 +144,12 @@ The "allowlist entries" column counts the entries of `corpus/sense-index-allowli
 ## Retirements and what they clear
 
 Each retirement's `would_mix` list below is copied from `truth senses ratchet --base a320ec4bd --json`: the arguments that mix senses only because the carrier was counted as a sense. In every one the carrier is the type of the frame, record or table the statements quantify over; no statement's declaration is the carrier itself, no resolution contrasts it with a sibling, and no `term_senses`, sense bridge or spec names it. The retirements change no other record.
+
+**Field-level contrasts (review F1).** Retiring a carrier removes only the spurious carrier/sibling mixing. In two terms a real contrast lies between fields of the retired carrier, and those fields are not registered or tagged as senses, so it is now unflagged:
+- RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE: `EsseReceptionDefinitionFork.Frame.Communicates` versus `.Received`; argument 24c24419 (`SameSenseTransferFails`) is the communication-to-reception transfer.
+- EVIL_DISAPPROVAL_AND_INTERNAL_OBJECTION: `EvilObjection.Critic.TruthApt` and `.Holds` carry TRUTH_APT and TRUE meanings.
+
+Before, the carrier's allowlist entries were the only marker that these arguments involve several notions; the marker was spurious, the contrast is not. Follow-up #2253 tags these fields with `lean_parameters` (#1784) and registers `Communicates`/`Received` as senses where the term contrasts them.
 
 - **POWER_IMPLIES_CONCRETE_VERSUS_A_CAPACITY_7** (26 linking statements). Would mix if active: `179378e2-941b-54ea-96f0-79a3776b93b8`, `25ce9863-88ad-53e6-9d11-e3c13b937102`, `29240c05-c980-56c9-82cd-bf9633516003`, `2e366851-7743-5a2a-a046-989b1a2af992`, `3dd5c9b2-5f01-52f9-bf27-87cd5b832f1d`, `3fca8683-cb57-5a2c-8163-a416d16dfbc3`, `485ea590-894d-5bff-8165-74dbdbfdd3b4`, `573a635d-835e-53fe-9c46-55565500b446`, `5cc78212-0aaa-5311-bf35-d54228187ad3`, `6d8826ce-3c48-550b-b3f2-d488bb754968`, `70a8a65e-cd3a-5967-9a20-821e90c03548`, `9cc7d6da-16d9-5ad1-a490-7a6ccef09741`, `a89232bc-d768-5410-b010-82ba0230a889`, `e2538f07-b0f7-5274-b810-2c993bf5c33b`, `e91ac9e8-6ec9-5809-8428-7f145783c7d9`, `faa38eda-4ef1-5009-84e9-69036fc4f006`.
 - **DOING_OTHERWISE_LAWFULNESS_AND_ABSENCE_1** (2 linking statements). Would mix if active: `3e6d2589-afc6-5c3c-a8bc-075190158bde`, `ba0149c2-629d-5410-8fa4-bc5d5dc9ff6c`.

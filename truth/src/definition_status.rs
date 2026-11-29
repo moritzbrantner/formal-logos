@@ -947,20 +947,34 @@ pub fn check(root: &Path) -> Result<Option<Report>, String> {
 /// The kinds of constant a `not_a_meaning` retirement may name.
 const CARRIER_KINDS: &[&str] = &["structure", "class", "inductive"];
 
-/// Why each `not_a_meaning` sense retirement (#1376, #2242) does not name a
-/// Type-valued declaration, one line per problem.
+/// What the offline data say about the `not_a_meaning` sense retirements
+/// (#1376, #2242).
+#[derive(Debug, Default)]
+pub struct CarrierRetirements {
+    /// Retirements the data refute: no declaration, a sense declaration that
+    /// differs from its definition's, or a fresh entry that is not a
+    /// Type-valued structure, class or inductive. `truth check` fails.
+    pub errors: Vec<String>,
+    /// Retirements the data cannot confirm, by sense uuid: the cache is
+    /// absent or stale for the declaration. `truth check` warns, since the
+    /// cache may lag the sources; `truth senses ratchet --base` fails for a
+    /// sense newly retired since the base.
+    pub unconfirmed: BTreeMap<String, String>,
+}
+
+/// Checks every `not_a_meaning` retirement against `corpus/definition-status.json`.
 ///
 /// Such a retirement says the entry is a dictionary or carrier type, not a
-/// meaning of its term. The fresh entry of `corpus/definition-status.json`
-/// for the sense's `lean_declaration` (or, without one, its definition's)
-/// must therefore be a structure, class or inductive type whose
-/// `type_former` is true: its values are things, not propositions. A
-/// `Prop`-valued predicate is a meaning and cannot be retired this way. When
-/// the cache is absent, stale or lacks the entry, the retirement cannot be
-/// confirmed offline, which is also a problem (`lake build && truth
-/// definitions refresh --write`). Retirements of another category are not
-/// checked here.
-pub fn carrier_retirement_problems(root: &Path, corpus: &Corpus) -> Result<Vec<String>, String> {
+/// meaning of its term. The declaration it names is the sense's
+/// `lean_declaration` and its definition's, which must agree when both are
+/// given (as a `duplicate_of` retirement must agree with its target): a
+/// retired sense cannot be pointed at an unrelated structure while its
+/// definition names a predicate. A fresh cache entry for that declaration
+/// must be a structure, class or inductive type whose `type_former` is true:
+/// its values are things, not propositions. A `Prop`-valued predicate is a
+/// meaning and cannot be retired this way. Retirements of another category
+/// are not checked here.
+pub fn carrier_retirements(root: &Path, corpus: &Corpus) -> Result<CarrierRetirements, String> {
     let cache = read_cache(root)?;
     let mut sources = Sources::new(root);
     let tool_fresh = cache
@@ -971,7 +985,7 @@ pub fn carrier_retirement_problems(root: &Path, corpus: &Corpus) -> Result<Vec<S
         .into_iter()
         .filter_map(|record| Some((record.get("id")?.as_str()?, record)))
         .collect();
-    let mut problems = Vec::new();
+    let mut out = CarrierRetirements::default();
     for record in corpus.entries("disambiguations") {
         let senses = record.fields.get("senses").and_then(Value::as_array);
         for sense in senses.into_iter().flatten() {
@@ -982,50 +996,67 @@ pub fn carrier_retirement_problems(root: &Path, corpus: &Corpus) -> Result<Vec<S
             if category != Some("not_a_meaning") {
                 continue;
             }
+            let id = sense.get("id").and_then(Value::as_str).unwrap_or_default();
             let label = sense.get("label").and_then(Value::as_str).unwrap_or("?");
-            let declaration = sense
-                .get("lean_declaration")
-                .and_then(Value::as_str)
-                .or_else(|| {
-                    let id = sense.get("definition_id")?.as_str()?;
-                    definitions.get(id)?.get("lean_declaration")?.as_str()
-                })
-                .filter(|name| !name.is_empty());
             let prefix = format!("{}: retired sense {label}", record.path);
-            let Some(declaration) = declaration else {
-                problems.push(format!(
-                    "{prefix}: a not_a_meaning retirement must name a lean_declaration (a structure, class or inductive type)"
-                ));
-                continue;
+            let nonempty = |value: Option<&Value>| {
+                value
+                    .and_then(Value::as_str)
+                    .filter(|name| !name.is_empty())
+                    .map(str::to_owned)
+            };
+            let own = nonempty(sense.get("lean_declaration"));
+            let defined = sense
+                .get("definition_id")
+                .and_then(Value::as_str)
+                .and_then(|id| definitions.get(id))
+                .and_then(|definition| nonempty(definition.get("lean_declaration")));
+            let declaration = match (own, defined) {
+                (Some(own), Some(defined)) if own != defined => {
+                    out.errors.push(format!(
+                        "{prefix}: a not_a_meaning retirement must name the same lean_declaration as its definition ({own} against {defined})"
+                    ));
+                    continue;
+                }
+                (Some(name), _) | (None, Some(name)) => name,
+                (None, None) => {
+                    out.errors.push(format!(
+                        "{prefix}: a not_a_meaning retirement must name a lean_declaration (a structure, class or inductive type)"
+                    ));
+                    continue;
+                }
             };
             let entry = cache
                 .as_ref()
                 .filter(|_| tool_fresh)
-                .and_then(|cache| cache.entries.get(declaration))
-                .filter(|entry| sources.identity(declaration, &entry.lean) == entry.identity);
+                .and_then(|cache| cache.entries.get(&declaration))
+                .filter(|entry| sources.identity(&declaration, &entry.lean) == entry.identity);
             let Some(entry) = entry else {
-                problems.push(format!(
-                    "{prefix}: {CACHE} has no fresh entry for {declaration}, so it cannot be confirmed to be a Type-valued declaration (run `lake build && truth definitions refresh --write`)"
-                ));
+                out.unconfirmed.insert(
+                    id.to_owned(),
+                    format!(
+                        "{prefix}: {CACHE} has no fresh entry for {declaration}, so it cannot be confirmed to be a Type-valued declaration (run `lake build && truth definitions refresh --write`)"
+                    ),
+                );
                 continue;
             };
             let kind = text(&entry.lean, "kind");
             if entry.lean.get("found") != Some(&Value::Bool(true)) {
-                problems.push(format!(
+                out.errors.push(format!(
                     "{prefix}: {declaration} is not a constant of the TruthCore environment"
                 ));
             } else if !CARRIER_KINDS.contains(&kind) {
-                problems.push(format!(
+                out.errors.push(format!(
                     "{prefix}: {declaration} is a {kind}, not a structure, class or inductive type; a not_a_meaning retirement names a dictionary or carrier type"
                 ));
             } else if entry.lean.get("type_former") != Some(&Value::Bool(true)) {
-                problems.push(format!(
+                out.errors.push(format!(
                     "{prefix}: {declaration} is a {kind} whose values may be propositions (Prop-valued): a predicate is a meaning and cannot be retired as not_a_meaning"
                 ));
             }
         }
     }
-    Ok(problems)
+    Ok(out)
 }
 
 // ---------------------------------------------------------------------------

@@ -302,7 +302,7 @@ fn run(args: &Args, operands: &[&str]) -> Output {
             }
             for retired in &unreferenced {
                 stderr.push_str(&format!(
-                    "sense ratchet: newly retired sense {} [{}] needs a reviewed reference: {}\n",
+                    "sense ratchet: newly retired sense {} [{}] is not accepted: {}\n",
                     retired.label,
                     retired.id,
                     retired.problem.as_deref().unwrap_or_default()
