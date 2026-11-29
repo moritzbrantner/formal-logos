@@ -124,11 +124,13 @@ impl<'a> Inputs<'a> {
 }
 
 /// The exporter description without what `context` and `type-lints` do not use
-/// (wrappers, core heads, senses, expression contracts).
+/// (wrappers, core heads, expression contracts). `senses` (sense constants
+/// reached, unfolding stopped at each) is kept where the exporter gave it: the
+/// theorems of arguments with `term_senses` or `sense_bridges`.
 fn slim(described: &Value) -> Value {
     fn item(value: &Value) -> Value {
         let mut out = Obj::new();
-        for key in ["name", "prop", "head", "type", "reaches"] {
+        for key in ["name", "prop", "head", "type", "reaches", "senses"] {
             if let Some(field) = value.get(key) {
                 out.insert(key.into(), field.clone());
             }

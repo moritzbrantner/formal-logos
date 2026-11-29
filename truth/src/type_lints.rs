@@ -14,14 +14,19 @@
 //!    dicto linked for de re, an adopted potency linked where the type
 //!    quantifies over a free `InPotency`).
 //! 3. **Bridge does not name both senses** (`bridge-names-senses`, #2239). A
-//!    `sense_bridges` entry whose bridge statement's bound item (its binders
-//!    in the argument's results, or the result type for `role: conclusion`)
-//!    neither reaches a sense's declaration nor carries a `lean_parameters`
-//!    tag of that sense on the statement's declaration. Two limits: a tag
-//!    counts per declaration, also where a route fills the tagged binder with
-//!    another sense; and occurrence is not relation, so a type that names
-//!    both senses in unrelated conjuncts or under a negation passes. The
-//!    bridge rule's direction and non-triviality conditions stay with review.
+//!    `sense_bridges` entry no bound item of whose bridge statement (a binder
+//!    headed by its declaration in one of the argument's results, or the
+//!    result type for `role: conclusion`) names both senses. An item names a
+//!    sense when it *states* the sense's declaration (the exporter's `senses`:
+//!    unfolding stops at sense constants, so a sense reached only through
+//!    another sense's definition, a definitional inclusion, does not count),
+//!    or when a `lean_parameters` tag of the sense sits on the statement's
+//!    declaration; a sense without a declaration can be named only by a tag.
+//!    Two limits: a tag counts per declaration, also where a route fills the
+//!    tagged binder with another sense; and occurrence is not relation, so a
+//!    type that states both senses in unrelated conjuncts or under a negation
+//!    passes. The bridge rule's direction and non-triviality conditions stay
+//!    with review.
 //!
 //! "Reaches" is computed by Lean (`scripts/BindTypes.lean`, `reaches`): the
 //! tracked constants occurring in the elaborated type or in the values of the
@@ -101,24 +106,32 @@ pub fn tracked_constants(corpus: &Corpus) -> BTreeSet<String> {
     tracked
 }
 
-/// One described type: its head constant and the tracked constants it
-/// reaches (`None` when the description predates `reaches`).
+/// One described type: its head constant, the tracked constants it reaches
+/// (`None` when the description predates `reaches`) and the sense constants
+/// it states, unfolding stopped at each (`None` where the exporter was not
+/// asked for them).
 #[derive(Clone)]
 struct Typed {
     head: String,
     reaches: Option<BTreeSet<String>>,
+    senses: Option<BTreeSet<String>>,
+}
+
+fn names(value: &Value) -> Option<BTreeSet<String>> {
+    value.as_array().map(|names| {
+        names
+            .iter()
+            .filter_map(Value::as_str)
+            .map(str::to_owned)
+            .collect()
+    })
 }
 
 fn typed(item: &Value) -> Typed {
     Typed {
         head: item["head"].as_str().unwrap_or_default().to_owned(),
-        reaches: item["reaches"].as_array().map(|names| {
-            names
-                .iter()
-                .filter_map(Value::as_str)
-                .map(str::to_owned)
-                .collect()
-        }),
+        reaches: names(&item["reaches"]),
+        senses: names(&item["senses"]),
     }
 }
 
@@ -597,8 +610,7 @@ fn lint(corpus: &Corpus, described: &Described) -> Value {
 /// The outcome of the `bridge-names-senses` lint over one corpus.
 struct BridgeLint {
     judged: usize,
-    /// Sides named by a parameter tag although the bound item does not reach
-    /// the sense's declaration (or no item is bound).
+    /// Sides named by a parameter tag and by no bound item's type.
     sides_tagged: usize,
     /// Entries a side of which only the cache could decide, with no fresh
     /// item bound to the bridge statement: `{argument_id, statement_id,
@@ -607,22 +619,29 @@ struct BridgeLint {
     warnings: Vec<Value>,
 }
 
-/// Lint 3: for each `sense_bridges` entry, whether the bridge statement's bound
-/// item names both senses: it reaches the sense's `lean_declaration`, or a
-/// `lean_parameters` tag of the sense sits on the statement's declaration.
-/// The bound item is every binder whose head is the statement's declaration
-/// (the result type for `role: conclusion`) in each fresh cache entry of the
-/// argument's results; their `reaches` are pooled. A side a tag names needs no
-/// cache; a side only the cache could decide, with no bound item, leaves the
-/// entry unchecked. Declaration-level and occurrence-only: see the module doc.
+/// One bridged sense: label, Lean declaration (possibly empty) and the
+/// declarations carrying a parameter tag of it.
+type BridgedSense<'a> = (&'a str, &'a str, BTreeSet<&'a str>);
+
+/// Lint 3: for each `sense_bridges` entry, whether one bound item of the
+/// bridge statement names both senses. The bound items are the binders whose
+/// head is the statement's declaration (the result type for `role:
+/// conclusion`) in each fresh cache entry of the argument's results; each is
+/// judged on its own. An item names a sense when it states the sense's
+/// declaration (its `senses`: unfolding stops at sense constants, so a sense
+/// reached only through another sense's definition is not stated, #1376 and
+/// #2212), or when a `lean_parameters` tag of the sense sits on the
+/// statement's declaration. A side a tag names needs no cache; a side only
+/// the cache could decide, with no bound item described with `senses`, leaves
+/// the entry unchecked. Declaration-level and occurrence-only: see the module
+/// doc.
 fn bridge_lint(
     corpus: &Corpus,
     described: &Described,
     results_of: &HashMap<&str, Vec<&str>>,
     label: &dyn Fn(&str) -> String,
 ) -> BridgeLint {
-    // Active sense id -> (label, declaration, tagged declarations).
-    let mut senses: HashMap<&str, (&str, &str, BTreeSet<&str>)> = HashMap::new();
+    let mut senses: HashMap<&str, BridgedSense> = HashMap::new();
     for (_, record) in corpus.records_by_id("disambiguations") {
         for sense in crate::senses::active_senses(&record.fields).filter_map(Value::as_object) {
             let tags = sense
@@ -668,9 +687,11 @@ fn bridge_lint(
                 .get("statements", statement_id)
                 .map(|statement| text(&statement.fields, "lean_declaration"))
                 .unwrap_or_default();
-            // The bound items' pooled `reaches`; `None` when no fresh entry
-            // (described for the current tracked set) binds the statement.
-            let mut reached: Option<BTreeSet<&str>> = None;
+            // The bound items of every fresh entry described for the current
+            // tracked set; `described_without_senses` counts those the
+            // exporter was not asked to give `senses` (an older cache).
+            let mut bound: Vec<&Typed> = Vec::new();
+            let mut described_without_senses = 0usize;
             for result in results_of.get(argument_id).into_iter().flatten() {
                 if described.tracking_outdated.contains(*result) {
                     continue;
@@ -678,41 +699,63 @@ fn bridge_lint(
                 let Some(items) = described.types.get(*result) else {
                     continue;
                 };
-                let bound: Vec<&Typed> = if role == "conclusion" {
+                let candidates: Vec<&Typed> = if role == "conclusion" {
                     items.last().into_iter().collect()
                 } else {
-                    let binders = &items[..items.len().saturating_sub(1)];
-                    binders
+                    items[..items.len().saturating_sub(1)]
                         .iter()
                         .filter(|item| !declaration.is_empty() && item.head == declaration)
                         .collect()
                 };
-                for item in bound {
-                    reached
-                        .get_or_insert_with(BTreeSet::new)
-                        .extend(item.reaches.iter().flatten().map(String::as_str));
+                for item in candidates {
+                    if item.senses.is_some() {
+                        bound.push(item);
+                    } else {
+                        described_without_senses += 1;
+                    }
                 }
             }
-            // Per side: Some(true) named, Some(false) not named, None undecided.
-            let mut tagged_only = 0;
-            let mut side = |(_, sense_declaration, tags): &(&str, &str, BTreeSet<&str>)| {
-                let by_type = reached.as_ref().map(|reached| {
-                    !sense_declaration.is_empty() && reached.contains(sense_declaration)
-                });
-                let by_tag = !declaration.is_empty() && tags.contains(declaration);
-                if by_tag && by_type != Some(true) {
-                    tagged_only += 1;
-                }
-                if by_tag { Some(true) } else { by_type }
+            let tagged = |(_, _, tags): &BridgedSense| -> bool {
+                !declaration.is_empty() && tags.contains(declaration)
             };
-            let (from_named, to_named) = (side(from), side(to));
-            let (Some(from_named), Some(to_named)) = (from_named, to_named) else {
+            let states = |item: &Typed, (_, sense_declaration, _): &BridgedSense| -> bool {
+                !sense_declaration.is_empty()
+                    && item
+                        .senses
+                        .as_ref()
+                        .is_some_and(|stated| stated.contains(*sense_declaration))
+            };
+            let (from_tagged, to_tagged) = (tagged(from), tagged(to));
+            // Per bound item, which sides it names (a tag names its side for
+            // every item); the best item names the most sides.
+            let best = bound
+                .iter()
+                .map(|item| {
+                    let named = (
+                        from_tagged || states(item, from),
+                        to_tagged || states(item, to),
+                    );
+                    (
+                        usize::from(named.0) + usize::from(named.1),
+                        named,
+                        Some(*item),
+                    )
+                })
+                .max_by_key(|(count, _, _)| *count)
+                .or_else(|| {
+                    // No bound item: only tags can decide, and only when both
+                    // sides are tagged.
+                    (from_tagged && to_tagged).then_some((2, (true, true), None))
+                });
+            let Some((_, (from_named, to_named), item)) = best else {
                 outcome.unchecked.push(json!({
                     "argument_id": argument_id,
                     "statement_id": statement_id,
                     "term": term,
-                    "reason": if declaration.is_empty() {
+                    "reason": if declaration.is_empty() && role != "conclusion" {
                         "the bridge statement has no Lean declaration"
+                    } else if described_without_senses > 0 {
+                        "cached without `senses`; rerun `truth bind-check`"
                     } else if role == "conclusion" {
                         "no fresh cache entry of the argument's results"
                     } else {
@@ -722,26 +765,37 @@ fn bridge_lint(
                 continue;
             };
             outcome.judged += 1;
-            outcome.sides_tagged += tagged_only;
+            let stated = |sense: &BridgedSense| item.is_some_and(|item| states(item, sense));
+            outcome.sides_tagged +=
+                usize::from(from_tagged && !stated(from)) + usize::from(to_tagged && !stated(to));
             let missing = match (from_named, to_named) {
                 (true, true) => continue,
                 (false, true) => "from",
                 (true, false) => "to",
                 (false, false) => "both",
             };
-            // The bridged senses the bound item does reach (a GOD_1 -> GOD_4
-            // bridge that reaches only GOD_4, say).
-            let reaches_senses: Vec<&str> = [from, to]
-                .into_iter()
-                .filter(|(_, sense_declaration, _)| {
-                    !sense_declaration.is_empty()
-                        && reached
+            // Of the best item: the bridged senses it states, and those it
+            // reaches only through the definition of another sense
+            // (definitional inclusion, which bridges nothing).
+            let reached_only_by_inclusion = |sense: &BridgedSense| {
+                !stated(sense)
+                    && item.is_some_and(|item| {
+                        item.reaches
                             .as_ref()
-                            .is_some_and(|reached| reached.contains(sense_declaration))
+                            .is_some_and(|reached| reached.contains(sense.1))
+                    })
+            };
+            let side = |prefix: &str, id: &str, sense: &BridgedSense, tag: bool| {
+                json!({
+                    format!("{prefix}_sense_id"): id,
+                    format!("{prefix}_label"): sense.0,
+                    format!("{prefix}_declaration"): (!sense.1.is_empty()).then_some(sense.1),
+                    format!("{prefix}_named_by_tag"): tag,
+                    format!("{prefix}_stated"): stated(sense),
+                    format!("{prefix}_reached_only_by_inclusion"): reached_only_by_inclusion(sense),
                 })
-                .map(|(label, _, _)| *label)
-                .collect();
-            outcome.warnings.push(json!({
+            };
+            let mut finding = json!({
                 "argument_id": argument_id,
                 "argument_label": text(argument, "label"),
                 "term": term,
@@ -749,15 +803,18 @@ fn bridge_lint(
                 "statement_label": label(statement_id),
                 "lean_declaration": declaration,
                 "role": role,
-                "from_sense_id": from_id,
-                "from_label": from.0,
-                "from_declaration": from.1,
-                "to_sense_id": to_id,
-                "to_label": to.0,
-                "to_declaration": to.1,
                 "missing": missing,
-                "reaches_senses": reaches_senses,
-            }));
+                "bound_items": bound.len(),
+            });
+            for part in [
+                side("from", from_id, from, from_tagged),
+                side("to", to_id, to, to_tagged),
+            ] {
+                if let (Some(finding), Value::Object(part)) = (finding.as_object_mut(), part) {
+                    finding.extend(part);
+                }
+            }
+            outcome.warnings.push(finding);
         }
     }
     outcome
@@ -918,12 +975,14 @@ pub fn format(report: &Value) -> String {
     if !bridges.is_empty() {
         lines.push(String::new());
         lines.push(
-            "Warning: these `sense_bridges` entries name a bridge statement whose bound item \
-             neither reaches a sense's Lean declaration nor carries a `lean_parameters` tag of \
-             it. A bridge's type names both senses, or (weaker form) cites a derivation of their \
-             relation from it alone (docs/corpus-model.md, \"What a premise bridge must say\"). \
-             Per declaration and occurrence only: a passing entry still needs review of \
-             direction and non-triviality. By term:"
+            "Warning: these `sense_bridges` entries name a bridge statement no bound item of \
+             which names both senses: it neither states a sense's Lean declaration (unfolding \
+             stops at sense declarations, so a definitional inclusion does not count) nor \
+             carries a `lean_parameters` tag of it. A bridge's type names both senses, or \
+             (weaker form) cites a derivation of their relation from it alone \
+             (docs/corpus-model.md, \"What a premise bridge must say\"). Per declaration and \
+             occurrence only: a passing entry still needs review of direction and \
+             non-triviality. By term:"
                 .into(),
         );
         // term -> (statement, from, to, missing) -> arguments
@@ -949,29 +1008,30 @@ pub fn format(report: &Value) -> String {
                 "  {term}: {count} entr{}",
                 if count == 1 { "y" } else { "ies" }
             ));
-            for ((statement, from, to, missing), arguments) in entries {
+            for ((statement, from, to, _), arguments) in entries {
                 let first = arguments[0];
-                let reaches: Vec<&str> = first["reaches_senses"]
-                    .as_array()
-                    .into_iter()
-                    .flatten()
-                    .filter_map(Value::as_str)
-                    .collect();
-                let missing = match missing {
-                    "from" => from.to_owned(),
-                    "to" => to.to_owned(),
-                    _ => format!("{from} and {to}"),
+                // Each side's state, as found for the first argument.
+                let side = |prefix: &str, label: &str| -> String {
+                    let flag = |key: &str| first[format!("{prefix}_{key}")] == true;
+                    let state = if flag("stated") {
+                        "stated"
+                    } else if flag("named_by_tag") {
+                        "named by a tag"
+                    } else if flag("reached_only_by_inclusion") {
+                        "not named (reached only through another sense's definition)"
+                    } else if first[format!("{prefix}_declaration")].is_null() {
+                        "not named (no Lean declaration: only a tag can name it)"
+                    } else {
+                        "not named"
+                    };
+                    format!("{label} {state}")
                 };
                 lines.push(format!(
-                    "    {from} -> {to} via {statement} ({}, {}): {missing} not named{}; {} \
-                     argument(s)",
+                    "    {from} -> {to} via {statement} ({}, {}): {}; {}; {} argument(s)",
                     first["role"].as_str().unwrap_or_default(),
                     first["lean_declaration"].as_str().unwrap_or_default(),
-                    if reaches.is_empty() {
-                        String::new()
-                    } else {
-                        format!(" (reaches {})", reaches.join(", "))
-                    },
+                    side("from", from),
+                    side("to", to),
                     arguments.len(),
                 ));
                 for entry in arguments.iter().take(GROUP_LIMIT) {
@@ -1435,8 +1495,9 @@ mod tests {
         assert_eq!(flagged_links(&unchanged), Vec::<String>::new());
     }
 
-    /// Term G has senses G_1 (`T.g1`) and G_2 (`T.g2`, tagged on a binder of
-    /// `T.Tag`). Each argument bridges G_1 -> G_2 through one statement.
+    /// Term G has senses G_1 (`T.g1`), G_2 (`T.g2`, tagged on a binder of
+    /// `T.Tag`) and G_3 (no Lean declaration). Each argument bridges through
+    /// one statement, G_1 -> G_2 except A-NODECL (G_3 -> G_2).
     fn bridge_fixture() -> Checkout {
         let checkout = Checkout::new("bridges");
         checkout.write(
@@ -1444,7 +1505,8 @@ mod tests {
             json!({"id": "DISAMB-G", "term": "G", "senses": [
                 {"id": "g1", "label": "G_1", "lean_declaration": "T.g1"},
                 {"id": "g2", "label": "G_2", "lean_declaration": "T.g2",
-                 "lean_parameters": [{"declaration": "T.Tag", "parameter": "God"}]}]}),
+                 "lean_parameters": [{"declaration": "T.Tag", "parameter": "God"}]},
+                {"id": "g3", "label": "G_3"}]}),
         );
         for (name, declaration, role) in [
             ("BOTH", "T.Both", "premise"),
@@ -1453,6 +1515,10 @@ mod tests {
             ("UNBOUND", "T.Unbound", "premise"),
             ("MISS", "T.One", "premise"),
             ("CONC", "T.Conc", "conclusion"),
+            ("INCL", "T.Incl", "premise"),
+            ("POOL", "T.Pool", "premise"),
+            ("OLD", "T.Old", "premise"),
+            ("NODECL", "T.NoDecl", "premise"),
         ] {
             let statement = format!("S-{name}");
             if name != "MISS" {
@@ -1466,11 +1532,12 @@ mod tests {
             } else {
                 statement
             };
+            let from = if name == "NODECL" { "g3" } else { "g1" };
             checkout.write(
                 "arguments",
                 json!({"id": format!("A-{name}"), "label": format!("A-{name}"),
                        "premise_statement_ids": [statement], "conclusion_statement_id": "C",
-                       "sense_bridges": [{"term": "G", "from": "g1", "to": "g2",
+                       "sense_bridges": [{"term": "G", "from": from, "to": "g2",
                                           "statement_id": statement, "role": role}]}),
             );
             checkout.write(
@@ -1482,36 +1549,90 @@ mod tests {
         checkout
     }
 
+    /// An item stating `senses` (unfolding stopped at sense constants) and
+    /// reaching `reaches` (unfolded through them).
+    fn stating(head: &str, senses: &[&str], reaches: &[&str]) -> Value {
+        json!({"head": head, "prop": true, "type": head, "reaches": reaches, "senses": senses})
+    }
+
     /// R-MISS has no cache entry; R-UNBOUND has one, but no binder headed by
-    /// the bridge statement's declaration.
+    /// the bridge statement's declaration; R-OLD's was described without
+    /// `senses`. R-INCL states G_2 only, whose definition unfolds to G_1;
+    /// R-POOL applies its bridge twice, each application stating one sense.
     fn bridge_types() -> Described {
         let entry =
             |binders: Vec<Value>, result: Value| json!({"binders": binders, "result": result});
+        let both = &["T.g1", "T.g2"];
         Described::from_descriptions(
             &BTreeMap::from([
                 (
                     "R-BOTH".to_owned(),
-                    entry(vec![item("T.Both", &["T.g1", "T.g2"])], item("T.C", &[])),
+                    entry(vec![stating("T.Both", both, both)], item("T.C", &[])),
                 ),
                 (
                     "R-ONE".to_owned(),
-                    entry(vec![item("T.One", &["T.g2"])], item("T.C", &[])),
+                    entry(
+                        vec![stating("T.One", &["T.g2"], &["T.g2"])],
+                        item("T.C", &[]),
+                    ),
                 ),
                 (
                     "R-TAG".to_owned(),
-                    entry(vec![item("T.Tag", &["T.g1"])], item("T.C", &[])),
+                    entry(
+                        vec![stating("T.Tag", &["T.g1"], &["T.g1"])],
+                        item("T.C", &[]),
+                    ),
                 ),
                 (
                     "R-UNBOUND".to_owned(),
-                    entry(vec![item("T.Other", &["T.g1", "T.g2"])], item("T.C", &[])),
+                    entry(vec![stating("T.Other", both, both)], item("T.C", &[])),
                 ),
                 (
                     "R-CONC".to_owned(),
-                    entry(vec![], item("T.Conc", &["T.g1", "T.g2"])),
+                    entry(vec![], stating("T.Conc", both, both)),
+                ),
+                (
+                    "R-INCL".to_owned(),
+                    entry(vec![stating("T.Incl", &["T.g2"], both)], item("T.C", &[])),
+                ),
+                (
+                    "R-POOL".to_owned(),
+                    entry(
+                        vec![
+                            stating("T.Pool", &["T.g1"], &["T.g1"]),
+                            stating("T.Pool", &["T.g2"], &["T.g2"]),
+                        ],
+                        item("T.C", &[]),
+                    ),
+                ),
+                (
+                    "R-OLD".to_owned(),
+                    entry(vec![item("T.Old", both)], item("T.C", &[])),
+                ),
+                (
+                    "R-NODECL".to_owned(),
+                    entry(
+                        vec![stating("T.NoDecl", &["T.g2"], &["T.g2"])],
+                        item("T.C", &[]),
+                    ),
                 ),
             ]),
             &[("T.g1", "definition"), ("T.g2", "definition")],
         )
+    }
+
+    fn flagged_bridges(report: &Value) -> Vec<(String, String)> {
+        report["bridge_sense_unnamed"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|entry| {
+                (
+                    entry["argument_id"].as_str().unwrap().to_owned(),
+                    entry["missing"].as_str().unwrap().to_owned(),
+                )
+            })
+            .collect()
     }
 
     #[test]
@@ -1519,50 +1640,116 @@ mod tests {
         let checkout = bridge_fixture();
         let corpus = Corpus::load(&checkout.0).unwrap();
         let report = report(&corpus, &bridge_types(), &Scope::All);
-        // Both senses reached (premise and conclusion role), and a tag
-        // supplying G_2: pass. Only G_2 reached: a finding naming G_1.
+        // Pass: both senses stated (premise and conclusion role), and a tag
+        // supplying G_2. Findings: only G_2 stated (A-ONE); G_1 reached only
+        // through G_2's definition (A-INCL); each sense stated by a different
+        // application, never both by one (A-POOL); G_3 without a declaration
+        // and untagged (A-NODECL).
+        assert_eq!(
+            flagged_bridges(&report),
+            [
+                ("A-INCL".to_owned(), "from".to_owned()),
+                ("A-NODECL".to_owned(), "from".to_owned()),
+                ("A-ONE".to_owned(), "from".to_owned()),
+                ("A-POOL".to_owned(), "from".to_owned()),
+            ],
+            "{report}"
+        );
         let findings = report["bridge_sense_unnamed"].as_array().unwrap();
-        assert_eq!(findings.len(), 1, "{report}");
-        assert_eq!(findings[0]["argument_id"], "A-ONE");
-        assert_eq!(findings[0]["missing"], "from");
-        assert_eq!(findings[0]["from_label"], "G_1");
-        assert_eq!(findings[0]["reaches_senses"], json!(["G_2"]));
-        assert_eq!(report["bridges_judged"], 4);
+        let one = &findings[2];
+        assert_eq!(one["from_label"], "G_1");
+        assert_eq!(one["to_stated"], true);
+        assert_eq!(one["to_named_by_tag"], false);
+        assert_eq!(findings[0]["from_reached_only_by_inclusion"], true);
+        assert_eq!(findings[1]["from_declaration"], Value::Null);
+        assert_eq!(findings[3]["bound_items"], 2);
+        assert_eq!(report["bridges_judged"], 7);
         assert_eq!(report["bridge_sides_tagged"], 1);
-        // No cache entry (R-MISS), or no item bound to the statement
-        // (R-UNBOUND): skipped as unchecked, with the reason, never a finding.
-        let unchecked: Vec<&str> = report["bridges_unchecked"]
+        // No cache entry (R-MISS), no item bound to the statement
+        // (R-UNBOUND), or an entry described without `senses` (R-OLD):
+        // unchecked, with the reason, never a finding.
+        let unchecked: Vec<(&str, &str)> = report["bridges_unchecked"]
             .as_array()
             .unwrap()
             .iter()
-            .map(|entry| entry["argument_id"].as_str().unwrap())
+            .map(|entry| {
+                (
+                    entry["argument_id"].as_str().unwrap(),
+                    entry["reason"].as_str().unwrap(),
+                )
+            })
             .collect();
-        assert_eq!(unchecked, ["A-MISS", "A-UNBOUND"]);
         assert_eq!(
-            report["bridges_unchecked"][0]["reason"],
-            "no fresh cache entry binds the bridge statement"
+            unchecked,
+            [
+                ("A-MISS", "no fresh cache entry binds the bridge statement"),
+                ("A-OLD", "cached without `senses`; rerun `truth bind-check`"),
+                (
+                    "A-UNBOUND",
+                    "no fresh cache entry binds the bridge statement"
+                ),
+            ]
         );
         let text = format(&report);
         assert!(
             text.contains(
-                "sense bridges (bridge-names-senses): 4 judged, 1 not naming both senses, 2 \
+                "sense bridges (bridge-names-senses): 7 judged, 4 not naming both senses, 3 \
                  unchecked"
             ),
             "{text}"
         );
-        assert!(
-            text.contains(
-                "  G: 1 entry\n    G_1 -> G_2 via S-ONE (premise, T.One): G_1 not named \
-                 (reaches G_2); 1 argument(s)\n      A-ONE"
-            ),
-            "{text}"
-        );
+        for line in [
+            "  G: 4 entries\n",
+            "    G_1 -> G_2 via S-ONE (premise, T.One): G_1 not named; G_2 stated; 1 \
+             argument(s)\n      A-ONE",
+            "    G_1 -> G_2 via S-INCL (premise, T.Incl): G_1 not named (reached only through \
+             another sense's definition); G_2 stated;",
+            "    G_3 -> G_2 via S-NODECL (premise, T.NoDecl): G_3 not named (no Lean \
+             declaration: only a tag can name it); G_2 stated;",
+        ] {
+            assert!(text.contains(line), "{line}\n{text}");
+        }
         // A tag decides its side without the cache; the other side still
         // needs it.
         let empty = Described::from_descriptions(&BTreeMap::new(), &[]);
         let uncached = super::report(&corpus, &empty, &Scope::All);
         assert_eq!(uncached["bridges_judged"], 0);
-        assert_eq!(uncached["bridges_unchecked"].as_array().unwrap().len(), 6);
+        assert_eq!(uncached["bridges_unchecked"].as_array().unwrap().len(), 10);
+    }
+
+    /// A tag names its side in the text, where no item states it.
+    #[test]
+    fn a_tag_named_side_reads_as_tagged() {
+        let checkout = bridge_fixture();
+        // A-ONE's statement now carries the G_2 tag, and its type states
+        // neither sense.
+        checkout.write(
+            "disambiguations",
+            json!({"id": "DISAMB-G", "term": "G", "senses": [
+                {"id": "g1", "label": "G_1", "lean_declaration": "T.g1"},
+                {"id": "g2", "label": "G_2", "lean_declaration": "T.g2",
+                 "lean_parameters": [{"declaration": "T.One", "parameter": "God"}]},
+                {"id": "g3", "label": "G_3"}]}),
+        );
+        let corpus = Corpus::load(&checkout.0).unwrap();
+        let types = Described::from_descriptions(
+            &BTreeMap::from([(
+                "R-ONE".to_owned(),
+                json!({"binders": [stating("T.One", &[], &[])], "result": item("T.C", &[])}),
+            )]),
+            &[],
+        );
+        let report = report(&corpus, &types, &Scope::All);
+        assert_eq!(
+            flagged_bridges(&report),
+            [("A-ONE".to_owned(), "from".to_owned())]
+        );
+        assert_eq!(report["bridge_sense_unnamed"][0]["to_named_by_tag"], true);
+        assert!(
+            format(&report).contains("G_1 not named; G_2 named by a tag;"),
+            "{}",
+            format(&report)
+        );
     }
 
     #[test]
@@ -1571,11 +1758,12 @@ mod tests {
         let corpus = Corpus::load(&checkout.0).unwrap();
         let same = since(&corpus, &bridge_types(), &corpus, Some(&[]));
         assert_eq!(same["bridge_sense_unnamed"], json!([]));
-        assert_eq!(same["bridges_preexisting"], 1);
+        assert_eq!(same["bridges_preexisting"], 4);
         // R-ONE's certificate may have changed: its finding is reported again.
         let changed = since(&corpus, &bridge_types(), &corpus, Some(&["R-ONE"]));
         assert_eq!(
-            changed["bridge_sense_unnamed"][0]["argument_id"], "A-ONE",
+            flagged_bridges(&changed),
+            [("A-ONE".to_owned(), "from".to_owned())],
             "{changed}"
         );
         // A tag removed since the base: the A-TAG entry is a new finding.
@@ -1584,17 +1772,16 @@ mod tests {
             "disambiguations",
             json!({"id": "DISAMB-G", "term": "G", "senses": [
                 {"id": "g1", "label": "G_1", "lean_declaration": "T.g1"},
-                {"id": "g2", "label": "G_2", "lean_declaration": "T.g2"}]}),
+                {"id": "g2", "label": "G_2", "lean_declaration": "T.g2"},
+                {"id": "g3", "label": "G_3"}]}),
         );
         let base_corpus = Corpus::load(&base.0).unwrap();
         let gained = since(&base_corpus, &bridge_types(), &corpus, Some(&[]));
-        let new: Vec<&str> = gained["bridge_sense_unnamed"]
-            .as_array()
-            .unwrap()
-            .iter()
-            .map(|entry| entry["argument_id"].as_str().unwrap())
-            .collect();
-        assert_eq!(new, ["A-TAG"], "{gained}");
+        assert_eq!(
+            flagged_bridges(&gained),
+            [("A-TAG".to_owned(), "to".to_owned())],
+            "{gained}"
+        );
     }
 
     #[test]
