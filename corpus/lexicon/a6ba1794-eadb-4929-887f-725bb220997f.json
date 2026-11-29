@@ -6,5 +6,5 @@
   "forms": [
     "heartbeats"
   ],
-  "gloss": "A periodic signal that a running process is alive."
+  "gloss": "In Lean, a unit of elaboration work used as a resource budget: a proof search or tactic run that exceeds its heartbeat limit (maxHeartbeats) is stopped, so the run is unresolved rather than refuted."
 }
