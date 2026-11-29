@@ -49,7 +49,10 @@ with first-order axioms still has nonstandard models with infinite descent.
 Such structure decides well-foundedness only under a standard, non-first-order
 reading (the actual ℕ as rank, a genuine well-order of times, finite ancestor
 sets) or a second-order reading of the premise. In-degree local finiteness does
-not suffice: the descending ℕ chain has one supporter per element.
+not suffice: the successor chain `succModel` (only `b + 1` supports `b`) gives
+each element exactly one supporter and is not well-founded
+(`succ_locally_finite_not_wellFounded`). The strict-order chain `chainModel`
+gives each element infinitely many supporters and is not that witness.
 -/
 
 @[expose] public section
@@ -144,6 +147,23 @@ abbrev cycleModel : Type := RelCarrier (fun a b : Bool => a ≠ b)
 
 /-- Endless descending chain: `n + 1` (and every larger number) supports `n`. -/
 abbrev chainModel : Type := RelCarrier (fun a b : ℕ => b < a)
+
+/-- Successor chain: exactly `b + 1` supports `b`. Not transitive, so it is not
+a strict-order model; it is the witness for in-degree local finiteness. -/
+abbrev succModel : Type := RelCarrier (fun a b : ℕ => a = b + 1)
+
+/-- In the successor chain every element has at most one supporter (in-degree
+local finiteness), and the interpreted relation is not well-founded. -/
+theorem succ_locally_finite_not_wellFounded :
+    (∀ b a a' : succModel, interpretedRel succModel a b →
+        interpretedRel succModel a' b → a = a') ∧
+      ¬ WellFounded (interpretedRel succModel) := by
+  refine ⟨fun b a a' h h' => ?_, fun hWF => ?_⟩
+  · change a = (show ℕ from b) + 1 at h
+    change a' = (show ℕ from b) + 1 at h'
+    exact h.trans h'.symm
+  · obtain ⟨x, -, hx⟩ := hWF.has_min Set.univ Set.univ_nonempty
+    exact hx ((show ℕ from x) + 1) trivial (show (show ℕ from x) + 1 = (show ℕ from x) + 1 from rfl)
 
 theorem point_irrefl : pointModel ⊨ irreflSentence := by
   rw [realize_irreflSentence]; intro a h; exact h
@@ -345,7 +365,8 @@ theorem exists_illFounded_model_of_wellFounded_consequences
 order; (4) every finite strict-order model has a source; (5) no first-order
 theory in this language has exactly the well-founded interpretations as its
 models; (6) any first-order theory in this language all of whose models are
-well-founded bounds descending-chain length uniformly. Model-class facts only:
+well-founded bounds descending-chain length uniformly; (7) the successor chain
+has in-degree at most one and is not well-founded. Model-class facts only:
 not the truth, falsity or metaphysical possibility of the premise. -/
 def SupportPremiseFirstOrderBoundary : Prop :=
   (∀ (World Being : Type) (m : Ontic World Being)
@@ -358,10 +379,13 @@ def SupportPremiseFirstOrderBoundary : Prop :=
       M ⊨ strictTheory → M ⊨ sourceSentence) ∧
   (¬ ∃ T : relLanguage.Theory, ∀ (M : Type) [relLanguage.Structure M] [Nonempty M],
       M ⊨ T ↔ WellFounded (interpretedRel M)) ∧
-  ∀ T : relLanguage.Theory,
+  (∀ T : relLanguage.Theory,
     (∀ (M : Type) [relLanguage.Structure M] [Nonempty M],
       M ⊨ T → WellFounded (interpretedRel M)) →
     ∃ N, ∀ (M : Type) [relLanguage.Structure M] [Nonempty M],
-      M ⊨ T → ¬ HasDescendingChain M N
+      M ⊨ T → ¬ HasDescendingChain M N) ∧
+  ((∀ b a a' : succModel, interpretedRel succModel a b →
+        interpretedRel succModel a' b → a = a') ∧
+      ¬ WellFounded (interpretedRel succModel))
 
 end TruthCore.Causality.EsseSupportFirstOrder
