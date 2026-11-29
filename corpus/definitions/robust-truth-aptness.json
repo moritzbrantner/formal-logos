@@ -26,7 +26,8 @@
     "open_obligations": [
       "That robust aptness is a kind of neutral aptitude (TRUTH_APT_4 to TRUTH_APT_1) is the open bridge aa8fb5ca; bridgeOmissionControl shows it can fail.",
       "That minimal aptness is robust aptness is the open collapse premise STMT-NO-ROBUST-TRUTH-APTNESS-BEYOND-MINIMAL; quasi-realism denies it for moral sentences.",
-      "How robust aptness relates to robust truth itself (TRUE_4) is stated only in prose: no Lean declaration of TRUE_4 exists."
+      "How robust aptness relates to robust truth itself (TRUE_4) is stated only in prose: no Lean declaration of TRUE_4 exists.",
+      "The declaration is nominal for now: no statement type reaches it. The readings take their own `RobustlyTruthApt` binder, which carries this sense only through parameter tags, and a tag changes no binding, so bind-check cannot see the sense and an argument declaring term_senses TRUTH_APT_4 would fail. The sense index checks the robust/neutral split through definition links. An adapter in which the readings take `R : RobustTruthAptness Sentence` and use `R.RobustlyTruthApt` would let their types reach it (#2246)."
     ]
   }
 }
