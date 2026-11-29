@@ -942,6 +942,124 @@ pub fn check(root: &Path) -> Result<Option<Report>, String> {
 }
 
 // ---------------------------------------------------------------------------
+// Carrier retirements (#2242).
+
+/// The kinds of constant a `not_a_meaning` retirement may name.
+const CARRIER_KINDS: &[&str] = &["structure", "class", "inductive"];
+
+/// What the offline data say about the `not_a_meaning` sense retirements
+/// (#1376, #2242).
+#[derive(Debug, Default)]
+pub struct CarrierRetirements {
+    /// Retirements the data refute: no declaration, a sense declaration that
+    /// differs from its definition's, or a fresh entry that is not a
+    /// Type-valued structure, class or inductive. `truth check` fails.
+    pub errors: Vec<String>,
+    /// Retirements the data cannot confirm, by sense uuid: the cache is
+    /// absent or stale for the declaration. `truth check` warns, since the
+    /// cache may lag the sources; `truth senses ratchet --base` fails for a
+    /// sense newly retired since the base.
+    pub unconfirmed: BTreeMap<String, String>,
+}
+
+/// Checks every `not_a_meaning` retirement against `corpus/definition-status.json`.
+///
+/// Such a retirement says the entry is a dictionary or carrier type, not a
+/// meaning of its term. The declaration it names is the sense's
+/// `lean_declaration` and its definition's, which must agree when both are
+/// given (as a `duplicate_of` retirement must agree with its target): a
+/// retired sense cannot be pointed at an unrelated structure while its
+/// definition names a predicate. A fresh cache entry for that declaration
+/// must be a structure, class or inductive type whose `type_former` is true:
+/// its values are things, not propositions. A `Prop`-valued predicate is a
+/// meaning and cannot be retired this way. Retirements of another category
+/// are not checked here.
+pub fn carrier_retirements(root: &Path, corpus: &Corpus) -> Result<CarrierRetirements, String> {
+    let cache = read_cache(root)?;
+    let mut sources = Sources::new(root);
+    let tool_fresh = cache
+        .as_ref()
+        .is_some_and(|cache| cache.tool_sha256 == sources.tool_sha256());
+    let definitions: HashMap<&str, &Obj> = corpus
+        .records("definitions")
+        .into_iter()
+        .filter_map(|record| Some((record.get("id")?.as_str()?, record)))
+        .collect();
+    let mut out = CarrierRetirements::default();
+    for record in corpus.entries("disambiguations") {
+        let senses = record.fields.get("senses").and_then(Value::as_array);
+        for sense in senses.into_iter().flatten() {
+            let category = sense
+                .get("retired")
+                .and_then(|retired| retired.get("category"))
+                .and_then(Value::as_str);
+            if category != Some("not_a_meaning") {
+                continue;
+            }
+            let id = sense.get("id").and_then(Value::as_str).unwrap_or_default();
+            let label = sense.get("label").and_then(Value::as_str).unwrap_or("?");
+            let prefix = format!("{}: retired sense {label}", record.path);
+            let nonempty = |value: Option<&Value>| {
+                value
+                    .and_then(Value::as_str)
+                    .filter(|name| !name.is_empty())
+                    .map(str::to_owned)
+            };
+            let own = nonempty(sense.get("lean_declaration"));
+            let defined = sense
+                .get("definition_id")
+                .and_then(Value::as_str)
+                .and_then(|id| definitions.get(id))
+                .and_then(|definition| nonempty(definition.get("lean_declaration")));
+            let declaration = match (own, defined) {
+                (Some(own), Some(defined)) if own != defined => {
+                    out.errors.push(format!(
+                        "{prefix}: a not_a_meaning retirement must name the same lean_declaration as its definition ({own} against {defined})"
+                    ));
+                    continue;
+                }
+                (Some(name), _) | (None, Some(name)) => name,
+                (None, None) => {
+                    out.errors.push(format!(
+                        "{prefix}: a not_a_meaning retirement must name a lean_declaration (a structure, class or inductive type)"
+                    ));
+                    continue;
+                }
+            };
+            let entry = cache
+                .as_ref()
+                .filter(|_| tool_fresh)
+                .and_then(|cache| cache.entries.get(&declaration))
+                .filter(|entry| sources.identity(&declaration, &entry.lean) == entry.identity);
+            let Some(entry) = entry else {
+                out.unconfirmed.insert(
+                    id.to_owned(),
+                    format!(
+                        "{prefix}: {CACHE} has no fresh entry for {declaration}, so it cannot be confirmed to be a Type-valued declaration (run `lake build && truth definitions refresh --write`)"
+                    ),
+                );
+                continue;
+            };
+            let kind = text(&entry.lean, "kind");
+            if entry.lean.get("found") != Some(&Value::Bool(true)) {
+                out.errors.push(format!(
+                    "{prefix}: {declaration} is not a constant of the TruthCore environment"
+                ));
+            } else if !CARRIER_KINDS.contains(&kind) {
+                out.errors.push(format!(
+                    "{prefix}: {declaration} is a {kind}, not a structure, class or inductive type; a not_a_meaning retirement names a dictionary or carrier type"
+                ));
+            } else if entry.lean.get("type_former") != Some(&Value::Bool(true)) {
+                out.errors.push(format!(
+                    "{prefix}: {declaration} is a {kind} whose values may be propositions (Prop-valued): a predicate is a meaning and cannot be retired as not_a_meaning"
+                ));
+            }
+        }
+    }
+    Ok(out)
+}
+
+// ---------------------------------------------------------------------------
 // Lexicon coverage by formal status.
 
 /// The coverage buckets of a technical token, weakest first.

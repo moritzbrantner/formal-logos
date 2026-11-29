@@ -1,0 +1,11 @@
+{
+  "id": "0fbe97c2-0b4a-4f37-8252-ed72ff18468e",
+  "label": "Something maximal in being directs every natural body to an end, at-esse ascent",
+  "argument_id": "f710c690-804d-45ae-9431-8b1291145ec0",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingRerouteB.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingRerouteB.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingRerouteB.Aquinas.SummaTheologiae.QuintaViaGovernorIsMaximeEns.governorIsMaximeEns",
+  "comparator_config": "results/0fbe97c2-0b4a-4f37-8252-ed72ff18468e/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Something maximal in being is intelligent and directs every natural…, via governor is MAXIME_ENS_1' [117cc323] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean theorem restates the re-routed copy in MoreInBeingReroute (the original proof with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings) and applies it; the conclusion and every other premise are unchanged. Original meaning: The ways converge (handoff 2026-10-24 on #143): the quinta via's intelligent governor of nature is the quarta via's maximal being. A composition of verified results with no new premise: one intelligent first mover moved by none governs nature (AQUINAS-ST-I-Q2-A3-QUINTA-VIA-ONE-GOVERNOR), something is maximal in being (AQUINAS-ST-I-Q2-A3-QUARTA-VIA), and every first mover moved by none is that maximum (AQUINAS-ST-I-Q2-A3-FIRST-MOVER-IS-MAXIME-ENS with AQUINAS-ST-I-Q2-A3-MAXIME-ENS-IS-GOD). Its open premises are those of the composed results; #196 closes the quinta via's two scope bridges."
+}

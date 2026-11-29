@@ -23,6 +23,7 @@
     "1795a62e-f78b-5f5b-94e7-9e7490824811"
   ],
   "strong_version_needed": {
-    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof is AtMostOneMaximeEns itself: excluded middle on m = m' for two arbitrary maxima in being. The theorem has no GOD_4 predicate. LocalLogic (ca432e24) decides only whether a bearer in act is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof is AtMostOneMaximeEns itself: excluded middle on m = m' for two arbitrary maxima in being. The theorem has no GOD_4 predicate. LocalLogic (ca432e24) decides only whether a bearer in act is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity.",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d": "The at-esse ascent premise is applied to one of two maxima m, m' as the cause of the other's being (AtMostOneMaximeEns.atMostOneMaximeEns). The weak version IdentityCauseAscent (8176a284) is stated over a q.3 a.4 Profile and lets only actual causes whose esse is their essence ascend. This theorem has no Profile and no esse or essence functions, so the restriction cannot be stated over its CausesIn, MoreIn and esse, and no premise supplies the cause's esse–essence identity."
   }
 }

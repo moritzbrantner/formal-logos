@@ -16,7 +16,8 @@ truth-aptness, one question per row).
 The declarations below give each sense-specific question its own constant, so that
 each answer-map row has one statement record. Each is the shared notion with the
 predicate's role named: `RobustlyTruthApt` is aptness for truth as a substantive
-property (DEF-TRUTH-ROBUST, the van Roojen readings' robust predicate) and `MinimalTruthApt`
+property (TRUTH_APT_4, the van Roojen readings' robust predicate; its sense declaration is
+`RobustTruthAptness.RobustlyTruthApt` below, #2218) and `MinimalTruthApt`
 is the thin, deflationary truth-aptness (DEF-MINIMAL-TRUTH-APTNESS). The definitions do
 not relate the two predicates: whether anything is robustly truth-apt beyond minimal
 aptness is the open collapse premise STMT-NO-ROBUST-TRUTH-APTNESS-BEYOND-MINIMAL, and
@@ -33,6 +34,21 @@ robust aptness relates to it is the separate, explicit and open bridge
 namespace TruthCore.Metaethics
 
 universe u v
+
+/-- Robust truth-aptness, TRUTH_APT_4 (#2218), declared as a primitive. A sentence is
+robustly truth-apt when it is apt for truth and falsity as a substantive property (TRUE_4):
+it states how things are, so that it is true when it represents things as they are, and
+has substantial truth conditions ("robust truth or falsity", SEP "Moral Cognitivism vs.
+Non-Cognitivism" §1.1 and preamble). The structure only names the predicate; its meaning
+is the prose of its definition record. Nothing here relates it to neutral aptitude (O'Connor's
+`TruthApt`, TRUTH_APT_1) or to minimal aptness (TRUTH_APT_3). The readings take the
+predicate as a parameter, tagged with this sense. That robust aptness is a kind of aptitude
+is the separate, open bridge `RobustAptnessIsAptitude` below, which no definition supplies;
+`bridgeOmissionControl` (`TruthCore.Results.Comparison.MoralError.MoralErrorSenses`) shows
+that it can fail. -/
+structure RobustTruthAptness (Sentence : Sort v) where
+  /-- `RobustlyTruthApt φ`: φ is robustly truth-apt. Primitive. -/
+  RobustlyTruthApt : Sentence → Prop
 
 /-- Q-MORAL-ERROR, robust reading: no one accepts a moral sentence that is robustly
 truth-apt and not true. -/
@@ -56,7 +72,7 @@ def SomeMinimalMoralError {Agent : Sort u} {Sentence : Sort v}
   ∃ x φ, Moral φ ∧ Errs Accepts MinimalTruthApt Holds x φ
 
 /-- Bridge, open and unattributed (#1558): a robustly truth-apt sentence can be true or
-false. Robust aptness (`RobustlyTruthApt`, DEF-TRUTH-ROBUST) is a kind of aptitude for
+false. Robust aptness (`RobustlyTruthApt`, TRUTH_APT_4) is a kind of aptitude for
 truth (`TruthApt`, DEF-TRUTH-VALUE, the neutral aptitude of O'Connor's gloss). Only this
 direction is stated; an apt sentence need not be robustly apt. -/
 def RobustAptnessIsAptitude {Sentence : Sort v} (RobustlyTruthApt TruthApt : Sentence → Prop) :
@@ -65,7 +81,7 @@ def RobustAptnessIsAptitude {Sentence : Sort v} (RobustlyTruthApt TruthApt : Sen
 
 /-- O'Connor's denial of truth value, robust-only reading (#1558; open analyst reading,
 attribution deferred): no moral sentence is robustly truth-apt (`RobustlyTruthApt`,
-DEF-TRUTH-ROBUST). Nothing is said about minimal truth-aptness. The weak version of the
+TRUTH_APT_4). Nothing is said about minimal truth-aptness. The weak version of the
 fork whose strong version is `NoMoralSentenceTruthAptInAnySense`. -/
 def NoMoralSentenceRobustlyTruthApt {Sentence : Sort v} (Moral RobustlyTruthApt : Sentence → Prop) :
     Prop :=
@@ -73,7 +89,7 @@ def NoMoralSentenceRobustlyTruthApt {Sentence : Sort v} (Moral RobustlyTruthApt 
 
 /-- O'Connor's denial of truth value, any-sense reading (#1558; open analyst reading,
 attribution deferred): no moral sentence is truth-apt in either sense, robustly
-(`RobustlyTruthApt`, DEF-TRUTH-ROBUST) or minimally (`MinimalTruthApt`,
+(`RobustlyTruthApt`, TRUTH_APT_4) or minimally (`MinimalTruthApt`,
 DEF-MINIMAL-TRUTH-APTNESS). The strong version of the fork. -/
 def NoMoralSentenceTruthAptInAnySense {Sentence : Sort v}
     (Moral RobustlyTruthApt MinimalTruthApt : Sentence → Prop) : Prop :=

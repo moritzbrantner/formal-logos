@@ -4,7 +4,6 @@
   "legacy_id": "DISAMB-CHOICE-CONTEXT-ALTERNATIVES",
   "term": "doing otherwise, lawfulness and absence of constraint",
   "sense_definition_ids": [
-    "02bd8b01-1bf4-558f-861c-632049e17c1f",
     "54150c17-a4b7-56ea-8874-ab274c412c2f",
     "3d89fd62-24e4-5056-8f59-146aed9b2e82",
     "355ed397-9e99-57d5-9498-91f96e930483"
@@ -16,7 +15,12 @@
       "id": "4389165c-f9ca-4b43-94d2-1aa49b22d75e",
       "label": "DOING_OTHERWISE_LAWFULNESS_AND_ABSENCE_1",
       "definition_id": "02bd8b01-1bf4-558f-861c-632049e17c1f",
-      "lean_declaration": "TruthCore.Modal.ChoiceContext.History"
+      "lean_declaration": "TruthCore.Modal.ChoiceContext.History",
+      "retired": {
+        "category": "not_a_meaning",
+        "reason": "Retired 2026-11-29 (#2242): ChoiceContext.History is a table of Boolean records (law selector, prior preference, imposed constraint); Alternative, Unconstrained and relationalLaw are the meanings stated over it. Its uuid and label stay reserved.",
+        "reference": "#2242"
+      }
     },
     {
       "id": "26efacca-bae3-4803-817e-fde8b3165e98",
