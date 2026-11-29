@@ -1,0 +1,13 @@
+{
+  "id": "d674e9f2-54c0-49ca-89c9-5406e528db5a",
+  "label": "Opposite admitted next values from populated one-step recombination at every cutoff (inference)",
+  "input_statement_ids": [
+    "e82b6532-9043-4fca-b879-e41f26832d2f",
+    "ac5ef31a-e62f-4dc8-866a-148ffbe1359b"
+  ],
+  "output_statement_id": "bdf0f9bd-0903-4db1-b3ff-747365d5e1ee",
+  "rule": "Instantiate #1927's exposureCertificate conjuncts 5 and 4 at k = n+1 at every cutoff",
+  "meaning": "An every-cutoff instance of 33c7a1c3 (exposureCertificate conjuncts 5 and 4 at k = n+1): population and one-step recombination give adjacent-pair richness and then both values at n+1. Prefix closure and whole-suffix richness are not used (controls conjunct 3). Not a re-presentation: #1808's single-failure selector has both next values at every cutoff while one-step recombination fails (conjunct 4), a non-vacuous witness. Establishes neither premise; the bridge from brute contingency to recombination is open.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

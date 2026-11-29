@@ -2444,6 +2444,78 @@ on finite recombination or infinite-prefix closure. A claim of epistemic
 undermining would still need an entitlement standard whose scope includes the
 retained channel and the newly admitted alternative.
 
+## Slice 1 proof coverage by owner claim (#2103, 2026-11-29)
+
+This table reconciles the owner's slice 1 argument sketches (#1872, #1874,
+#1904, #1908, #1910, #1913, #1927, #1933) with the typed records on main
+`a911ed935`. It reuses the #2105 classification and adds the two registrations of
+this checkpoint. Status: **real** is a verified non-transcription derivation (or a
+premise-free certificate whose content is the conditional); **transcription**
+is a declared transcription; **prose** is an argument with no Lean binding;
+**missing** is an inference no record states; **#2190 re-presentation**
+marks a real derivation whose premises, with a parameter no record fixes
+chosen suitably, are equivalent to its conclusion, so it adds no warrant
+beyond that description (probe evidence in #2232). A real derivation is
+conditional on its listed premises; none of these rows establishes a premise.
+
+| Owner claim (PR) | Intended conclusion | Statement / argument / result | Lean declaration | Status |
+|---|---|---|---|---|
+| Existence reasons point to distinct esse-causes (#1872) | B2 `8a8d00e9` for the First Way mover | premises 608a262d, 6c6191dc, 0e44041e; arg a8823bd2; result 7bf9cb77. Siblings 093cc339 and 19260537. Consumer 8cc169e3 concludes f9208664 | `BruteContingencyParity.esseCauseFromExistenceReasons` | real in Lean, **#2190 re-presentation**: reading the free reason relation `ex` as distinct esse-causation satisfies the premises exactly when B2 holds (`b2_iff`; the same holds for 093cc339, `external_iff`; 19260537 not shown). Markers are deferred to #2232 because they change closure. 608a262d stays open (moderate provisional preference for E) |
+| Symmetric parity against brute existence (#1872/#1910) | A feature-uniform demand for a reason why excludes accepting a brute contingent fact | concl fbf3f3e0 / 9df516be; results 6e7f5afd, 8fba6dd2; rival a8fd281e | `BruteContingencyParity.parity`, `parityUnreasoned` | real; the defended feature and demand for the God-versus-impersonal comparison are missing (e) |
+| Brute contingency leads to radical law arbitrariness (#1867/#1874) | U → R → F → S | 765d8679 (`c3d1c793`) gives populated R → F and F + C → S | `NoFoundationLawChaos.recombinationFork` | real for R → F → S; **missing** for U → R and U → C (attempt 6d1c811e; omissions 9d9c1993) |
+| Arbitrariness defeats law projection and forecasting (#1809/#1927) | No restrictive Profile, deterministic law or exact record forecast on admitted histories | 6e3bad3f (`d79c620f`) from S; 33c7a1c3 (`2e812d79`) from populated R; controls e52c1b06 | `NoFoundationLawChaos.certificate`, `AdjacentPairContainment.exposureCertificate` | real |
+| Arbitrariness makes the rival's stance self-undermining (#1808 via #1874) | The stance cannot endorse its strict guarantee norm and hold a strict entitlement | step 2: premises e82b6532, ac5ef31a → bdf0f9bd (arg 94a642e3, result **8d9eb3fd**, new); step 1: bdf0f9bd → eedb8731 (arg e57a18dc, result **73f1c2bc**, new); controls 869021d7 | `NextValueExposure.nextValueFromRecombination`, `disciplineFromNextValue` | real, registered in this checkpoint (was the Lean-only adapter `selector_internalDiscipline`, class c). Step 2 is 33c7a1c3's conjuncts 5 and 4 at k = n+1. Step 1 is a characterization: its premise is exactly the discipline for every entitlement predicate (**#2190 re-presentation** in universal form, disclosed, no marker; #2232). New formal content: the policy half, the self-application packaging and the idle-prefix-closure control. The rival's endorsement of the strict norm and U → opposite successors are missing |
+| Late law switch at fixed evidence (#1927/#2105) | Same old-record law, different successor law | 1a3273be (`1c262955`); 8888779b (`823496e6`) | `NoFoundationLawChaos.lawSwitch`, `HistoryObservationLaws.scheduleBoundary` | real; admission of both schedules missing |
+| Fabricated past and calibration (#1904/#1927/#1933) | Evidence alone cannot guarantee the disputed historical content; same-input calibration preserves a match | 83edc309, fe46786d, fc1a8179 (`9b461d83`), 84562a64, 3a404de1 | `AdaptiveHistoryAccess.adaptiveAgreement`, `historyControls`, `HistoryObservationLaws.historicalBoundary`, `InitialHistoryAuthenticity.authenticity`, `identityBridge` | real for the deterministic surrogate; **prose** for the #1904 analyst arguments on fallible warrant; actual channel admission missing |
+| Regress analogy to possible absence (#1908) | C2 `6508c239` route to the First Way mover's necessity | e5d49f99 (f644aee8 → f9208664) | `ContingencyGrounding.firstMoverNecessaryByReceptivityOrPriorCause` | real for the C2 route; the three-relay calculation, **prose** until this checkpoint, is now the premise-free certificate 095e7354 (`73cf9c0e`, `RelayBlockBound.relayCertificate`, reusing `vanishingTail`); its application to existential giving is missing |
+| Exemptions and determining explanation (#1910) | Moderate preference for E over a brute exception; suspension about universal D | uses 31a48b76, 9a2c5f49 | `ContainedSelection.exerciseComparison`, `restrictionBoundary` | controls real; the comparative judgment is **prose** (warrant, not a formal consequence) |
+| Brute contingency propagates new causes (#1913) | Bruteness alone does not license further unreceived causes | 9a461665, 495c506a, f7102f11 | `PopulationEntry.entryComparison`, `PairedInterventions.inputRange`, `offsetAccuracy` | real (refuting controls within scope); admission of an entrant missing |
+| Existential inheritance and source insufficiency (#1933) | Containment does not explain an indispensable brute input; truthful source reaches records only through a channel | 5acaabc5, af8321b9, 360411ab, 08c4864c, 07a1a262, 83d0e838, 24906f55; 841e7fc2 | `ExistentialInheritance.*`, `ActualExerciseExplanation.*`, `SourceEvidenceAdequacy.copyGuarantee`; `sourceGuarantee` | real, except **transcription** 841e7fc2 (declared typed assembly); actual channel and normative bridge e519065f missing |
+
+### The adapter registration and its probes
+
+The #1874 adapter reached #1808 through `WholeSuffixRich` at every cutoff.
+The registered chain has two steps. `nextValueFromRecombination` is an
+every-cutoff instance of 33c7a1c3: `exposureCertificate` conjuncts 5 and 4
+at k = n+1 (population and one-step recombination give pair richness, hence
+both values at n+1). `disciplineFromNextValue` generalizes #1808's `internalDiscipline`:
+that theorem needs the two fixed histories `on` and `delayedFailure (n+1)`,
+but the stance's strict norm evaluates every method and policy on the
+observed record, so any two admitted histories with opposite next values
+suffice, and `Norm.selfApplication` gives the discipline. Next-value
+richness is the exact input for the discipline over every entitlement
+predicate, so the discipline step uses it rather than the recombination
+premises. Its forecast half is `exposureCertificate` conjunct 2 at k = n+1;
+the policy half and the self-application packaging are new. Prefix
+closure is idle: the selector excluding only `on` is populated and one-step
+rich at every cutoff, yet it never admits `on` and is not prefix-closed
+(controls conjunct 3).
+
+**Re-presentation probes (#2190).** For step 2 the probe is negative with
+a non-vacuous witness: #1808's own single-failure selector (uninterrupted
+truth or one permanent failure) has both next values at every cutoff while
+one-step recombination fails at every cutoff (controls conjunct 4). So the
+recombination premises are strictly stronger than next-value richness. For
+step 1 the probe is positive in universal form: next-value richness holds
+exactly when the discipline holds for every entitlement predicate (conjunct
+6). Step 1 is therefore a characterization of its premise, not independent
+support for the discipline, and the chain's support comes from step 2's
+premises. For a single entitlement predicate the converse fails whenever
+the entitled set contains some claim, forecast or policy, that fails the
+strict standard on some admitted history; with nothing entitled the
+discipline holds of every selector. Next-value richness at every cutoff also
+gives both values at every later coordinate after each cutoff, because the
+selector is fixed, though not arbitrary joint patterns (conjunct 7).
+The #2190 marker has an existential form and this equivalence is a universal
+closure, so the result carries no marker; the disclosure stays in prose, and
+#2232 proposes a universal-form marker.
+
+What remains of slice 1: the U → R/C bridge, the rival's endorsement of the
+strict norm, admission of the delayed-switch and fabricated-past
+alternatives, an existential counterpart of the #1908 relay bound and the
+source-channel and normative bridges of #1933. Each is recorded with its next test in the
+attempts above and in #2105.
+
 ## Research attempts citing this note
 
 - [Finite recombination and prefix closure separate full-law arbitrariness](../../corpus/attempts/6d1c811e-ef70-4cc6-8e98-9e9dabc5547e.json)

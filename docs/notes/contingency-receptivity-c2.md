@@ -1633,6 +1633,8 @@ the remaining upstream contribution is at most 4/2ᵏ. The infinite chain
 now explains how one unit reaches the meter over the stated interval. How
 the cells obtained their charge is a different question one can still ask.
 [Existing results on borrowed power and vanishing upstream contributions](contractive-borrowed-power-1378.md).
+The whole calculation is typed as `RelayBlockBound.relayCertificate`
+(result 095e7354, #2103); it concerns the power surrogate only.
 
 For C2, the closest analogue would be an n-free inhabited order that
 promises both to retain some creature's received existence and to explain
