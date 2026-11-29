@@ -1,0 +1,17 @@
+{
+  "id": "87ff0796-02d5-4160-9392-cc0844952cc3",
+  "label": "Audit closure against equality coverage with the supports held fixed",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "1079c3d6-b0cf-47a5-8d67-0c5da0767d22",
+  "inference_ids": [
+    "3761cdb3-cdfc-4599-a7d6-ad2927ba747d"
+  ],
+  "meaning": "For fixed proper supports, a presented real whole and support coverage, closure of the eligible realizer inventory under supporting factors is equivalent to exhaustive equality-coverage. The reverse direction needs only the reality of supporting factors. Decomposing the task locates independent evidence required; it does not discharge the coverage obligation.",
+  "definition_ids": [
+    "0d66d995-d9df-43ab-97a8-93e1439dbb37",
+    "31556747-5d71-4223-8608-617245f7129e",
+    "3d9140cf-f85a-4cb4-91de-4e527094580a",
+    "baf5c3e0-e928-479e-8510-4e5c1618a603",
+    "cded971a-8853-452f-90b0-71a9e97af3d5"
+  ]
+}

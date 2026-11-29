@@ -1,0 +1,10 @@
+{
+  "id": "de1e69b5-c586-4f4b-8e6e-aabd8f47e2da",
+  "label": "One realizer admits distinct active profiles; redundant indices defeat the converse test",
+  "subject_kind": "result",
+  "subject_id": "517dd4ef-b94b-4658-a346-baf37201d5cf",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+  "note": "Tests the named route under one symmetric criterion. A Unit realizer with Boolean indices supports identity and negation responses to a Boolean configuration. The bearer is simple, intrinsic realization and exact indexed adequacy hold, evaluation is faithful, each role responds to configuration changes, and role profiles differ. This does not justify the indices metaphysically. A second active evaluator ignores the index: exact adequacy, simplicity and equal profiles persist while faithfulness and index uniformity fail. Formal response adequacy therefore gives no automatic distinct-intrinsic-ground principle."
+}

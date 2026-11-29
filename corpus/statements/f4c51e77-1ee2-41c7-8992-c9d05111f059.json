@@ -1,0 +1,17 @@
+{
+  "id": "f4c51e77-1ee2-41c7-8992-c9d05111f059",
+  "label": "Detection and locality give support coverage; closure gives realizer coverage",
+  "paraphrase": "Three universal conditionals: proper supports plus response locality plus proper-constituent detectability imply support coverage; support coverage plus a presented whole and realizer-support closure imply exhaustive equality-coverage; singleton realizer supports imply closure. Probes are supplied analytical configurations, not certified possible worlds. None of locality, detectability or closure is established for a necessary foundation.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.SupportCoverageLaws",
+  "definition_ids": [
+    "31556747-5d71-4223-8608-617245f7129e",
+    "534996d6-d588-48a3-a66e-66e79bcc3804",
+    "3d9140cf-f85a-4cb4-91de-4e527094580a",
+    "353e6902-48bd-43df-94d2-f1f3eafed5ad",
+    "b967801c-c2c0-4a4d-a07b-aebcbdfdc7cf",
+    "baf5c3e0-e928-479e-8510-4e5c1618a603",
+    "cded971a-8853-452f-90b0-71a9e97af3d5",
+    "f4ac2ec2-5071-4119-9b80-cec778f2753f",
+    "0d66d995-d9df-43ab-97a8-93e1439dbb37"
+  ]
+}

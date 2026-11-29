@@ -1,0 +1,9 @@
+{
+  "id": "ad1ffa5f-1007-42e3-ade1-1e9902312a94",
+  "label": "Indexed realization exactly reproduces represented responses",
+  "term": "indexed response adequacy",
+  "basis": "stipulative",
+  "definition": "For every configuration and role, its represented response equals one uniform evaluation rule applied to its realizer, its formal or relational index, and the configuration. This is exact extensional adequacy for the supplied profiles, not explanatory adequacy simpliciter. The evaluator can inspect configuration data, so its factorization alone provides no intrinsic sufficiency or explanation of its rule.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.IndexedRoleAccount",
+  "note": "Analyst formulation, attribution deferred. Application to a necessary foundation is OPEN. Apply the same condition to an intellectual act and noncognitive derivative modes; mathematical probes do not certify metaphysical possibilities."
+}

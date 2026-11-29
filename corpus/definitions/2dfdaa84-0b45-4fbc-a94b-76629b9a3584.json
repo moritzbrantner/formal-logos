@@ -1,0 +1,9 @@
+{
+  "id": "2dfdaa84-0b45-4fbc-a94b-76629b9a3584",
+  "label": "Evaluation distinguishes indices by their profiles",
+  "term": "index faithfulness",
+  "basis": "stipulative",
+  "definition": "For any fixed realizer, two indices giving equal responses at every configuration are equal. This injectivity of profiles is a separate constraint; redundant names can violate it. It supplies the reverse direction of the role-index audit, not warrant for uniformity.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.IndexFaithful",
+  "note": "Analyst formulation, attribution deferred. Application to a necessary foundation is OPEN. Apply the same condition to an intellectual act and noncognitive derivative modes; mathematical probes do not certify metaphysical possibilities."
+}

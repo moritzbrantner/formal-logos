@@ -1,0 +1,11 @@
+{
+  "id": "e0082729-d41c-4d93-b34b-bb178a820913",
+  "label": "Coverage audit through the existing posterior constitution law",
+  "argument_id": "d026a892-ab6f-48f1-8814-06343cd6e7f5",
+  "challenge_module": "TruthCore.Results.Causality.ActualizationConstituency.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ActualizationConstituency.Solution",
+  "theorem": "TruthCore.Results.Causality.ActualizationConstituency.coverageAudit",
+  "comparator_config": "results/e0082729-d41c-4d93-b34b-bb178a820913/comparator.json",
+  "status": "solution-present",
+  "description": "For any fixed bearer, whole and eligible realizer presentation, strict asymmetric/transitive fact priority, posterior specifications, guarded proper-realizer contribution to the SAME target, and a presented real whole imply that exhaustive equality-coverage is equivalent to constitutive simplicity. Forward direction reuses #2192; reverse uses only a real presented whole and simplicity. Thus proposing coverage supplies no additional warrant by itself on that background. Logical equivalence does not preclude independent evidence for coverage."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "35720bd8-12a4-4ff1-8766-65ddc1873dda",
+  "label": "Detection and locality give support coverage; closure gives realizer coverage test",
+  "subject_kind": "result",
+  "subject_id": "10ef361f-8a47-4883-9d2f-23afc2dc7e92",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0",
+  "note": "Tests the named route under one symmetric criterion. Three universal conditionals: proper supports plus response locality plus proper-constituent detectability imply support coverage; support coverage plus a presented whole and realizer-support closure imply exhaustive equality-coverage; singleton realizer supports imply closure. Probes are supplied analytical configurations, not certified possible worlds. None of locality, detectability or closure is established for a necessary foundation."
+}

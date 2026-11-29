@@ -1,0 +1,10 @@
+{
+  "id": "e99e1383-1628-4fae-a216-f7171af92f2f",
+  "label": "Effective composite factors separate support coverage from realizer identity test",
+  "subject_kind": "result",
+  "subject_id": "6eda11e2-263e-49c4-8d86-8e81a311b213",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0",
+  "note": "Tests the named route under one symmetric criterion. Ordinary pair-factor controls: the whole has the full Boolean pair as state, realizes both AND and OR, and has two effective proper real factors. Proper supports, locality, detectability and support coverage hold, but equality-coverage, support closure and simplicity fail. All represented constituents are actual in the reused factive arena; this is simultaneous actuality, not pure act or no reception. A decomposed inventory including whole and both factors is closed and equality-complete while remaining composite and violating singleton supports. Holding the complete whole state fixed blocks every proper-variation probe. These are mathematical calibration cases, not metaphysical foundation models."
+}

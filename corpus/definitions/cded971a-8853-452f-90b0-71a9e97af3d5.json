@@ -1,0 +1,9 @@
+{
+  "id": "cded971a-8853-452f-90b0-71a9e97af3d5",
+  "label": "Eligible realizers are closed under their supporting factors",
+  "term": "realizer inventory closure under support",
+  "basis": "stipulative",
+  "definition": "Each supporting factor of each eligible realizer is itself the realizer of an eligible specification. This does not identify a component with its original whole realizer. The composite inventory containing whole, left and right is closed without singleton supports. A new index alone does not justify the associated fact map or its posterior/contribution interpretation.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.RealizersClosedUnderSupport",
+  "note": "Analyst formulation, attribution deferred. Application to a necessary foundation is OPEN. Apply the same condition to an intellectual act and noncognitive derivative modes; mathematical probes do not certify metaphysical possibilities."
+}

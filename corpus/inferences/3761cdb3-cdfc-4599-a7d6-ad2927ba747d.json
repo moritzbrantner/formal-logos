@@ -1,0 +1,10 @@
+{
+  "id": "3761cdb3-cdfc-4599-a7d6-ad2927ba747d",
+  "label": "Audit closure against equality coverage with the supports held fixed (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "1079c3d6-b0cf-47a5-8d67-0c5da0767d22",
+  "rule": "Use supportCoverage for one direction and the reality of each support member for the other",
+  "meaning": "For fixed proper supports, a presented real whole and support coverage, closure of the eligible realizer inventory under supporting factors is equivalent to exhaustive equality-coverage. The reverse direction needs only the reality of supporting factors. Decomposing the task locates independent evidence required; it does not discharge the coverage obligation.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "8352638b-8792-4417-9c3d-2ebb932f11a0",
+  "label": "Root simplicity from explicit posterior actuality and complete support presentation",
+  "argument_id": "338c1eb3-348e-4ed3-a478-8e321968d6ee",
+  "challenge_module": "TruthCore.Results.Causality.ActualizationConstituency.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ActualizationConstituency.Solution",
+  "theorem": "TruthCore.Results.Causality.ActualizationConstituency.rootsSimpleFromActualization",
+  "comparator_config": "results/8352638b-8792-4417-9c3d-2ebb932f11a0/comparator.json",
+  "status": "solution-present",
+  "description": "A conditional support option for the EXISTING root-simplicity statement. All eight inputs are explicit: strict asymmetry and transitivity, a presented real whole, posterior specification actualities, guarded contribution to the same target, proper support plus locality, detectability of every proper constituent, and realizer-inventory support closure. No actual root exists by this theorem alone, and no modal, ontic alignment, cognitive, source-actuality or metaphysical application is established. The two audits show why splitting coverage does not by itself discharge the simplicity burden."
+}

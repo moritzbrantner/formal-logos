@@ -1,0 +1,9 @@
+{
+  "id": "c9c7351a-bff1-4f3c-ae63-ad342fe9011e",
+  "label": "All represented constituents are actual",
+  "term": "simultaneous constituent actuality",
+  "basis": "stipulative",
+  "definition": "Every represented real constituent has its assigned actuality fact holding at the selected world. This says neither pure act nor absence of reception, potency or proper constituents. A fully actual ordinary composite illustrates the distinction.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.AllConstituentsActualAt",
+  "note": "Analyst formulation, attribution deferred. Application to a necessary foundation is OPEN. Apply the same condition to an intellectual act and noncognitive derivative modes; mathematical probes do not certify metaphysical possibilities."
+}

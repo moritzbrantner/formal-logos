@@ -1,0 +1,10 @@
+{
+  "id": "b0382cac-4538-4a70-b8d9-3018013ab62b",
+  "label": "Populated controls isolate locality, detectability and proper support test",
+  "subject_kind": "result",
+  "subject_id": "bfe0ca30-5b78-4040-a831-53d6e2e74824",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0",
+  "note": "Tests the named route under one symmetric criterion. Three pair-factor omission controls keep a real presented whole and real proper factors. A left-only response leaves the right factor undetected despite correct locality. The AND/OR responses detect both factors while an alleged left-only support violates locality. Whole-state support supplies locality and detection but violates the proper-support restriction. In each case support coverage fails. These show each named step needs its displayed extra premise in this derivation, not that the whole package is logically weakest."
+}

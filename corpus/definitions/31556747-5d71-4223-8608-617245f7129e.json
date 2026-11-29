@@ -1,0 +1,9 @@
+{
+  "id": "31556747-5d71-4223-8608-617245f7129e",
+  "label": "Presented real whole",
+  "term": "presented whole",
+  "basis": "stipulative",
+  "definition": "The designated whole is a real constituent of the fixed bearer and is the realizer of some eligible specification. It supplies an existing anchor without asserting uniqueness. A complete ordinary composite can satisfy it; an empty inventory cannot.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.WholePresented",
+  "note": "Analyst formulation, attribution deferred. Application to a necessary foundation is OPEN. Apply the same condition to an intellectual act and noncognitive derivative modes; mathematical probes do not certify metaphysical possibilities."
+}

@@ -1,0 +1,24 @@
+{
+  "id": "4544e28f-74a1-4eb5-865b-63917115edcc",
+  "label": "Check effective whole factors and strict support-closure separation",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "08692ea2-c3e5-425d-bac1-30dc2672da44",
+  "inference_ids": [
+    "cd98a63b-e2cf-4b90-960c-2d9df64e6db5"
+  ],
+  "meaning": "Ordinary pair-factor controls: the whole has the full Boolean pair as state, realizes both AND and OR, and has two effective proper real factors. Proper supports, locality, detectability and support coverage hold, but equality-coverage, support closure and simplicity fail. All represented constituents are actual in the reused factive arena; this is simultaneous actuality, not pure act or no reception. A decomposed inventory including whole and both factors is closed and equality-complete while remaining composite and violating singleton supports. Holding the complete whole state fixed blocks every proper-variation probe. These are mathematical calibration cases, not metaphysical foundation models.",
+  "definition_ids": [
+    "0d66d995-d9df-43ab-97a8-93e1439dbb37",
+    "31556747-5d71-4223-8608-617245f7129e",
+    "353e6902-48bd-43df-94d2-f1f3eafed5ad",
+    "3d9140cf-f85a-4cb4-91de-4e527094580a",
+    "534996d6-d588-48a3-a66e-66e79bcc3804",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "b967801c-c2c0-4a4d-a07b-aebcbdfdc7cf",
+    "baf5c3e0-e928-479e-8510-4e5c1618a603",
+    "c9c7351a-bff1-4f3c-ae63-ad342fe9011e",
+    "cded971a-8853-452f-90b0-71a9e97af3d5",
+    "d6912ecb-aed2-411a-913e-0dab9106d910",
+    "f4ac2ec2-5071-4119-9b80-cec778f2753f"
+  ]
+}

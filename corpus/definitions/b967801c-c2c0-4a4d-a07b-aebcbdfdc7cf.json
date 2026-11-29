@@ -1,0 +1,9 @@
+{
+  "id": "b967801c-c2c0-4a4d-a07b-aebcbdfdc7cf",
+  "label": "Every proper constituent is detectable on the admitted probes",
+  "term": "proper constituent detectability",
+  "basis": "stipulative",
+  "definition": "Every proper real constituent admits two supplied configurations that vary it alone among non-whole entries and change an eligible response. This universal completeness premise is OPEN. Dormant, redundant, inseparable or necessarily fixed constituents need not satisfy it; failure to detect is not absence of reality.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.ConstituentsDetectable",
+  "note": "Analyst formulation, attribution deferred. Application to a necessary foundation is OPEN. Apply the same condition to an intellectual act and noncognitive derivative modes; mathematical probes do not certify metaphysical possibilities."
+}

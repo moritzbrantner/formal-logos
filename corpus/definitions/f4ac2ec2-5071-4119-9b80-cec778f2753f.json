@@ -1,0 +1,9 @@
+{
+  "id": "f4ac2ec2-5071-4119-9b80-cec778f2753f",
+  "label": "Every supporting factor equals its selected realizer",
+  "term": "singleton realizer support",
+  "basis": "stipulative",
+  "definition": "Every member of the support of an eligible realizer is identical with that realizer. Empty supports satisfy this; no existence or exactly-one claim is intended. It is sufficient for closure but stronger: a closed composite inventory can have a whole supported by two proper factors.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.SingletonRealizerSupports",
+  "note": "Analyst formulation, attribution deferred. Application to a necessary foundation is OPEN. Apply the same condition to an intellectual act and noncognitive derivative modes; mathematical probes do not certify metaphysical possibilities."
+}

@@ -1,0 +1,58 @@
+{
+  "id": "655bab5b-b97d-4fed-9b2d-cff30f92ff0a",
+  "label": "Actualization supports, exhaustive constituency and role-ground discrimination",
+  "statement_ids": [
+    "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0",
+    "d1fb6414-976e-4833-908d-17787cca2502",
+    "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+    "cde7f1dd-542c-4147-ab5b-381fefccbcf6",
+    "fe67d766-3e9f-57b5-bbff-c3e2c50c56fd"
+  ],
+  "date": "2026-11-29",
+  "kind": "derivation",
+  "outcome": "blocked",
+  "summary": "Continuation of #2187 and #2192 using an actualization-support proposal rather than another matched foundation interpretation. Frozen targets audit coverage versus simplicity, derive support coverage from proper supports, locality and detectable factors, separate closure from singleton supports, and state a represented role-ground trilemma with an index-faithfulness audit. Ordinary effective-factor and omission controls calibrate the criteria before a conditional application to the existing root-simplicity statement. An independent semantic challenge exposed the stronger bundle's response-constancy restriction; a separately frozen law and explicit probe-domain qualification record that cost. Formal verification is pending; the metaphysical discrimination remains unresolved.",
+  "blocker": "Neither account independently establishes complete source-level actualization, admissibility and completeness of the analytical probes, realizer-support closure with the SAME actuality facts, or the ontological status of differentiating role indices. The root application exposes these premises; it does not discharge them. No cognition-exclusive basis or A4 incoherence follows.",
+  "evidence": [
+    "e0082729-d41c-4d93-b34b-bb178a820913",
+    "10ef361f-8a47-4883-9d2f-23afc2dc7e92",
+    "0d4555cf-77dc-40f0-a6ae-4995266f2584",
+    "1299df16-0150-4f8e-8330-2457c236e1bb",
+    "57522efe-528a-4b0a-8f36-0c4341519d89",
+    "c4fb0000-8b62-4e3e-96d6-4ef5869b78a0",
+    "67586c1c-8d14-4f71-97db-c26b4ad42158",
+    "6eda11e2-263e-49c4-8d86-8e81a311b213",
+    "bfe0ca30-5b78-4040-a831-53d6e2e74824",
+    "517dd4ef-b94b-4658-a346-baf37201d5cf",
+    "8352638b-8792-4417-9c3d-2ebb932f11a0",
+    "PR-2187",
+    "PR-2192"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "openai",
+      "model": "gpt-6-astra-pro",
+      "date": "2026-11-29"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-11-29",
+    "statement_ids": [
+      "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0",
+      "d1fb6414-976e-4833-908d-17787cca2502",
+      "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+      "cde7f1dd-542c-4147-ab5b-381fefccbcf6",
+      "fe67d766-3e9f-57b5-bbff-c3e2c50c56fd"
+    ],
+    "scope": "Independent actualization and explanatory-role criteria for simple intellect versus the strongest necessary noncognitive A4 foundation.",
+    "assessment": "Proposed bounded assessment pending verification and fresh review: actual constitutive contribution offers a limited ordinary sufficient diagnostic, but source-level necessary coverage remains open. Support contribution need not identify a proper factor with the whole realizer. Splitting coverage into detection, locality and closure identifies obligations without providing independent warrant: the audits locate where equivalent premises can re-present the target. Active role-indexed responses provide no automatic distinct-intrinsic-ground principle. Both foundations owe a warranted account of their differentiating content and its relationship to the SAME actuality. Neither a simplicity advantage nor equality of overall metaphysical warrant is established. The root support bundle also forces each role response to be constant across its admitted probes, so it cannot include active external/recipient variation at a fixed role; the source-level probe scope itself needs independent warrant.",
+    "next_test": "Identify independently justified actualizing factors or a complete source presentation, preserve factor actuality rather than posterior descriptions across the contribution/posteriority bridge, and explain why the counterpart cannot meet the same criterion. Alternatively defend determinate derivative indices without constitutive plurality and independently connect them to apprehension if cognition is claimed.",
+    "note": "docs/notes/actualization-constituency-grounds.md#scope-and-proposed-assessment-2026-11-29",
+    "reviewed_revision": "6c375b77f5b9ff3ab8ae9085b19a9f7d17edcde4",
+    "review": "unreviewed",
+    "publication": "unpublished",
+    "evidence": "The original ten targets were frozen at 6c375b77f5b9ff3ab8ae9085b19a9f7d17edcde4 before Solution work. Canonical prove-sweep found five closed and five unresolved, zero errors and zero likely transcriptions. The separately frozen constancy target at 64d5deebf was then swept: one closed, zero errors, zero likely transcriptions. These are discovery results only. Formal certification and final independent review remain pending.",
+    "supersedes": "None. This is a narrower successor investigation of the next test in 82832441-1450-4b68-a714-1b70e46b7406 and b45aef67-a349-4a84-a239-e98530f11712. Their structural results and earlier assessments remain intact; no concurrent investigation is reconciled."
+  }
+}

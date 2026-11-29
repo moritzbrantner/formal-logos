@@ -1,0 +1,9 @@
+{
+  "id": "baf5c3e0-e928-479e-8510-4e5c1618a603",
+  "label": "Every proper real constituent appears in a realizer support",
+  "term": "coverage by contributing supports",
+  "basis": "stipulative",
+  "definition": "Every real constituent other than the designated whole is in the supplied support of some eligible realizer. Unlike equality-coverage, the selected realizer can be the whole while the contributing factor is proper. Both effective coordinates of an AND/OR pair illustrate the difference.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.SupportsCoverConstituents",
+  "note": "Analyst formulation, attribution deferred. Application to a necessary foundation is OPEN. Apply the same condition to an intellectual act and noncognitive derivative modes; mathematical probes do not certify metaphysical possibilities."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "38c927ee-3764-4c3a-aeb4-bcd1f7fa8e95",
+  "label": "Eligible roles have one formal or relational index",
+  "term": "role-index uniformity",
+  "basis": "stipulative",
+  "definition": "Any two eligible roles have equal supplied indices. This restriction is additional to one realizer, one act or a simple bearer. Equality is at this chosen index type; it is not a denial of every linguistic difference.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.UniformRoleIndex",
+  "note": "Analyst formulation, attribution deferred. Application to a necessary foundation is OPEN. Apply the same condition to an intellectual act and noncognitive derivative modes; mathematical probes do not certify metaphysical possibilities."
+}
