@@ -1,0 +1,11 @@
+{
+  "id": "aac4ada3-b604-4cad-aaf1-197c165ca4e6",
+  "label": "No moral sentence apt in any sense, from O'Connor's denial and both bridges",
+  "argument_id": "bea4eab2-0760-4e2e-aff9-d7fb3d7c5a9b",
+  "challenge_module": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Challenge",
+  "solution_module": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Solution",
+  "theorem": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.emotivismDeniesAptnessInAnySense",
+  "comparator_config": "results/aac4ada3-b604-4cad-aaf1-197c165ca4e6/comparator.json",
+  "status": "solution-present",
+  "description": "The any-sense reading of O'Connor's denial (#1558) follows from his sourced denial of aptitude (TRUTH_APT_1) with both open bridges: robust aptness and minimal aptness are each a kind of aptitude. The minimal bridge is the TRUTH_APT_1/TRUTH_APT_3 sense bridge: a conditional from TRUTH_APT_3 to TRUTH_APT_1, used contrapositively, and not derivable without the premise (Comparator checks an omission control in which O'Connor's statement and the robust bridge hold, the minimal bridge fails, and a moral sentence is minimally truth-apt). The robust bridge relates senses of different terms and is an ordinary premise. This shows what the any-sense reading needs; it does not choose that reading. Conditional consequence; off the root, with a connection plan."
+}

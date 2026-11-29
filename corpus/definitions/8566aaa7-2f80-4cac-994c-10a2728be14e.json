@@ -1,0 +1,26 @@
+{
+  "id": "8566aaa7-2f80-4cac-994c-10a2728be14e",
+  "label": "Mover in the moved: the first mover belongs within what it moves, as in a self-mover",
+  "term": "mover in the moved (MoverIn y x)",
+  "definition": "`MoverIn y x`: the mover y belongs within the moved thing x as its internal first mover, as the first mover is in things that move themselves (VII.2, 243a13-14: ἐνυπάρχει γὰρ αὐτοῖς τὸ πρῶτον κινοῦν), for example the soul or the moving part of an animal. It is a supplied primitive relation. It is read as internal belonging of a moving constituent or principle of x, not as mere spatial containment: a stone inside a box that pushes the box from within is spatially contained but moves the box as another. Whether y is a bodily part of x (DEF-MOVER-PART) or a non-bodily principle such as a soul is left open.",
+  "basis": "stipulative",
+  "note": "Analyst formulation for the typed reading of Physics VII.2 (#1557), attribution deferred; the claim on VII.2, 243a13-15 states the case premise that uses it.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "MoverIn y x says that y is the internal first mover of x, a constituent or principle of x that moves it from within.",
+    "examples": [
+      "The soul of an animal walking, read as its internal mover.",
+      "The moving part of a self-mover (Physics VIII.5)."
+    ],
+    "exclusions": [
+      "Spatial containment alone: a body inside x that moves x as another thing.",
+      "An external mover in contact with x (pulling, pushing, carrying, twirling).",
+      "The moved thing itself taken as a whole, unless its internal mover is meant."
+    ],
+    "open_obligations": [
+      "That a mover in the moved has nothing between it and the moved is the case premise InnerMoverHasNothingBetween, not part of this relation.",
+      "Whether the internal mover is a bodily part or a non-bodily principle, and how a non-bodily mover touches or has nothing between it and a body, are open.",
+      "That every primary local mover is in the moved or moves it as another is the case premise LocomotionBySelfOrAnother."
+    ]
+  }
+}

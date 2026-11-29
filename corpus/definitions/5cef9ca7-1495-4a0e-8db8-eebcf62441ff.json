@@ -1,0 +1,8 @@
+{
+  "id": "5cef9ca7-1495-4a0e-8db8-eebcf62441ff",
+  "label": "Locomotion by another and its kinds: pulling, pushing, carrying, twirling",
+  "term": "locomotion by another (ἡ ὑπʼ ἄλλου φορά) and its kinds",
+  "definition": "`MovesAsAnother y x`: y moves x in place as another thing, not as a mover that is in x (VII.2, 243a11-15). `Pulls`, `Pushes`, `Carries`, `Twirls y x`: y moves x by pulling (ἕλξις: from another towards oneself or another), pushing (ὦσις: from oneself or another towards another), carrying (ὄχησις: the carried is in or on the moved carrier and moves per accidens) or twirling (δίνησις: pulling one part and pushing another), VII.2, 243a15-244a20. These are four kinds of one genus: a locomotion by another falls under at least one of them, not under all four at once. All are supplied primitive relations; the typed reading states the kinds as a disjunction and gives each kind its own case premise.",
+  "basis": "stipulative",
+  "note": "Analyst formulation for the typed reading of Physics VII.2 (issue #1557); the descriptions paraphrase VII.2, 243a15-244a20, read in the pinned witness; the claim on 243a15-18 sources the disjunction."
+}

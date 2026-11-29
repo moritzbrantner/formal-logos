@@ -1,0 +1,14 @@
+{
+  "id": "701afae6-a561-45ac-bf12-2b08ce67ad57",
+  "label": "No moral sentence apt in any sense, from O'Connor's denial and both bridges (inference)",
+  "input_statement_ids": [
+    "5b0b9f9e-c64e-58b5-99c4-adee054275ea",
+    "aa8fb5ca-a8ad-4ab6-a142-8399a91782d5",
+    "67aca4f7-e42b-4925-adbb-0cdadda9c20f"
+  ],
+  "output_statement_id": "a9e69bda-17a8-4e6b-8325-226c7ba5b269",
+  "rule": "Each bridge makes the sentence apt; emotivism denies every moral sentence aptness",
+  "meaning": "The any-sense reading of O'Connor's denial (#1558) follows from his sourced denial of aptitude (TRUTH_APT_1) with both open bridges: robust aptness and minimal aptness are each a kind of aptitude. The minimal bridge is the TRUTH_APT_1/TRUTH_APT_3 sense bridge: a conditional from TRUTH_APT_3 to TRUTH_APT_1, used contrapositively, and not derivable without the premise (Comparator checks an omission control in which O'Connor's statement and the robust bridge hold, the minimal bridge fails, and a moral sentence is minimally truth-apt). The robust bridge relates senses of different terms and is an ordinary premise. This shows what the any-sense reading needs; it does not choose that reading. Conditional consequence; off the root, with a connection plan.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

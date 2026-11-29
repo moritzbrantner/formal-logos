@@ -1,0 +1,10 @@
+{
+  "challenge_module": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Challenge",
+  "solution_module": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.emotivismExcludesRobustMoralError",
+    "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.bridgeOmissionControl"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

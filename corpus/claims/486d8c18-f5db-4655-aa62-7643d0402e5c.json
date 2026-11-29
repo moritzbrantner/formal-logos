@@ -1,0 +1,14 @@
+{
+  "id": "486d8c18-f5db-4655-aa62-7643d0402e5c",
+  "label": "Aristotle, Physics V.1, 225a34-225b3: Every strict motion is from subject to subject (typed)",
+  "statement_id": "ff3640d5-04d3-44e4-9556-8d47a8ab1aa1",
+  "source_id": "13799e73-292a-512c-a380-17b0dbf24740",
+  "locator": "V.1, 225a34-225b3",
+  "interpretation": "Typed reading of the conclusion as a restriction (μόνην): every motion is a change from subject to subject. The converse, that every subject-to-subject change is a motion, is not read.",
+  "attribution": "The passage states that the change from subject to subject alone is motion (τὴν ἐξ ὑποκειμένου εἰς ὑποκείμενον μεταβολὴν κίνησιν εἶναι μόνην), whose restriction reading is the premise.",
+  "status": "formalized",
+  "disambiguation_ids": [
+    "159dd6f6-9ff6-4038-8783-1a39fde483de"
+  ],
+  "interpretation_of": "74553863-6b4f-5c6c-b6be-b8a8cfa8f76c"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "87cd3558-1efe-404c-8cfc-92c9ec371e79",
+  "label": "Nothing is between a primary local mover and the moved, from the four kinds case by case",
+  "premise_statement_ids": [
+    "70ef3f74-63c1-496d-aa9c-b88c92977d06",
+    "eb9df7ca-f89e-42eb-9df3-63f52161ba5f",
+    "b5943f43-4569-427d-8e80-d56e02203f7e",
+    "09fafafc-e90f-4dbc-9075-b7747ff0291a",
+    "f81405b0-b607-4edf-a8ba-d631f8d32476",
+    "9308521d-72ad-4aab-8b29-16cebc639d22",
+    "c155829e-afd8-47c5-b9e5-67c513a834cc"
+  ],
+  "conclusion_statement_id": "34bfabfb-ea8d-47e3-89e5-a749d80af598",
+  "inference_ids": [
+    "a768de2a-8d60-400c-84be-3f4796959e8d"
+  ],
+  "meaning": "Physics VII.2, 243a11-244b2, typed by cases: a primary local mover is in the moved (nothing between) or moves it as another; then it pulls, pushes, carries or twirls it; pulling and pushing leave nothing between, twirling pulls or pushes some part of the twirled thing (PULL_OR_PUSH_2), which counts as pulling or pushing the thing itself by the open sense bridge, and carrying leaves nothing between (analyst case premise). Typed revision of the legacy transcription ARIST-PHYS-243A-244B-NO-LOCAL-INTERMEDIATE, whose four-modes premise is a conjunction. The Comparator config also checks a control (a carrying-only locomotion satisfies the disjunctive premise and falsifies the conjunctive reading; without the carrying case premise every other premise holds and the conclusion fails) and the re-presentation probe (with the seven case primitives free, the premises hold exactly when the conclusion does, by putting every primary local mover in what it moves; no intended model, since a puller is not in what it pulls, so the case premises are substantive and the result is not marked as restating its conclusion). Conditional consequence only; off the root, with a connection plan.",
+  "definition_ids": [
+    "53fefcc8-8e91-4ba3-baa2-aa211a85839a",
+    "5cef9ca7-1495-4a0e-8db8-eebcf62441ff",
+    "8566aaa7-2f80-4cac-994c-10a2728be14e",
+    "85c4469b-3beb-4f4c-a5b5-2581f92391bb",
+    "315fb7d0-ddae-5a72-b089-e832cdf8fc66",
+    "b4c14a65-2a0c-5d35-a43d-bf3018f11401",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "eccba277-3185-4bcd-9e7e-aad28c511098"
+  ],
+  "sense_bridges": [
+    {
+      "term": "PULL_OR_PUSH",
+      "from": "1cf0d4cb-23e2-4e3e-ad18-ad309503cb69",
+      "to": "216b9c6d-33e1-4b1c-b5cf-9a00d6323314",
+      "statement_id": "9308521d-72ad-4aab-8b29-16cebc639d22"
+    }
+  ],
+  "disambiguation_ids": [
+    "b6af6d79-eefa-40f4-b369-81f411c83f20"
+  ]
+}

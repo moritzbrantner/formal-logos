@@ -112,6 +112,8 @@ public import TruthCore.Results.Aristotle.Physics.Typed.LocalRegressFromPerSeReg
 public import TruthCore.Results.Aristotle.Physics.Typed.MovedByAnotherRegressFromPerSeRegress.Solution
 public import TruthCore.Results.Aristotle.Physics.Typed.NoMoverMovesItself.Solution
 public import TruthCore.Results.Aristotle.Physics.Typed.PrimaViaPremiseFromPhysicalScope.Solution
+public import TruthCore.Results.Aristotle.Physics.TypedChangeKinds.Solution
+public import TruthCore.Results.Aristotle.Physics.TypedLocalMoverContact.Solution
 public import TruthCore.Results.Aristotle.Physics.VoidCannotMove.Solution
 public import TruthCore.Results.Aristotle.Physics.VoidFromMotionArgument.Solution
 public import TruthCore.Results.Aristotle.Physics.VoidNotNecessaryForMotion.Solution

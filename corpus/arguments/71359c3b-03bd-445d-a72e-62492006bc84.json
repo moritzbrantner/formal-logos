@@ -1,0 +1,32 @@
+{
+  "id": "71359c3b-03bd-445d-a72e-62492006bc84",
+  "label": "No robust moral error, from quasi-realism",
+  "premise_statement_ids": [
+    "2aeed907-013b-5c13-8bfb-c66d25734bc8"
+  ],
+  "conclusion_statement_id": "fb612068-2eec-4e49-994f-588ea4254b5d",
+  "inference_ids": [
+    "ec799d59-4a26-40ae-a75a-a0c0169b2587"
+  ],
+  "meaning": "Q-MORAL-ERROR, robust reading (#1558; owner decision of 2026-10-26 on #390, item 1). Quasi-realism grants moral sentences minimal truth-aptness but denies them robust truth-aptness (SEP §1.1, STMT-QUASI-REALIST-MINIMAL-TRUTH-APT). An error over robust aptness needs an accepted, robustly truth-apt, untrue moral sentence, so no one errs robustly about a moral matter. Only the robust conjunct is used. The quasi-realist premise is the sense bridge for TRUE: it is the statement that relates minimal (TRUE_5) and robust (TRUE_4) truth for moral sentences. It is a bridge in the premise-internal form: the one record that mentions both senses, while the argument passes from neither sense to the other. The Comparator config also checks the re-presentation probe (#2190): with the minimal predicate existentially closed, the premise holds exactly when the conclusion holds for every acceptance and truth assignment. Acceptance and truth are not free selectors (the world fixes them), and at fixed acceptance and truth the conclusion is strictly weaker (a robustly apt moral sentence that no one wrongly accepts satisfies it and falsifies the premise), so the result does not restate its conclusion; its content is the definition of error, the same shape as EMOTIVISM-EXCLUDES-MORAL-ERROR. That the robust and minimal rows answer different questions is the separate control result 'The robust and minimal moral-error questions come apart'. It shows what quasi-realism must say on the robust question, not that quasi-realism is false. Conditional consequence; off the root, with a connection plan.",
+  "definition_ids": [
+    "c7db6f2b-22bb-597e-ac91-fe396591a034",
+    "ebde7b6b-f826-55a2-a6d1-73df6b9475df",
+    "75f4c7ef-62fc-5752-9ee9-6f680c1651ac",
+    "32a2df81-c1f1-5013-b87d-97a934b46036",
+    "bfb442ed-de24-5be7-92fa-838b93157c91",
+    "543c2ef3-ff28-55bd-8442-1906661502bc"
+  ],
+  "disambiguation_ids": [
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
+    "8e55e523-3436-5f78-a43a-85d1233db2c5"
+  ],
+  "sense_bridges": [
+    {
+      "term": "TRUE",
+      "from": "7e487b70-340c-454b-b10e-89d73a7da594",
+      "to": "da3d8181-b596-4480-a4eb-2ef40485a519",
+      "statement_id": "2aeed907-013b-5c13-8bfb-c66d25734bc8"
+    }
+  ]
+}
