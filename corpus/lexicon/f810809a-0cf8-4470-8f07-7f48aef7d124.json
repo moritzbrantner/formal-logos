@@ -1,0 +1,7 @@
+{
+  "id": "f810809a-0cf8-4470-8f07-7f48aef7d124",
+  "label": "decidability (ordinary)",
+  "lemma": "decidability",
+  "class": "ordinary",
+  "gloss": "Being decidable: for a proposition or predicate, that some procedure (in Lean, a Decidable instance) settles in each case whether it holds."
+}

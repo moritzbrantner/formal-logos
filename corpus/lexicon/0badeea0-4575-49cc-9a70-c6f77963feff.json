@@ -1,0 +1,7 @@
+{
+  "id": "0badeea0-4575-49cc-9a70-c6f77963feff",
+  "label": "verifier (ordinary)",
+  "lemma": "verifier",
+  "class": "ordinary",
+  "gloss": "A program that checks proofs or results, such as the Lean checkers used here."
+}
