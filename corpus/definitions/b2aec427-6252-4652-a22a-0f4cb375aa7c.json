@@ -1,0 +1,9 @@
+{
+  "id": "b2aec427-6252-4652-a22a-0f4cb375aa7c",
+  "label": "Hume's cause as a natural relation: priority, contiguity and felt determination",
+  "term": "cause, Hume's natural relation (typed)",
+  "definition": "NaturalCause H v a b: in history v, a begins strictly before b (Precedes), a and b are contiguous, and custom determines the mind from the idea of a to the idea of b (determines). It implies VII.29's second definition (MentalCause with Precedes as 'followed by').",
+  "basis": "stipulative",
+  "note": "Typed refinement of the VII.29 second-definition reading (definition 4022af6e, CAUSE_REGULARITY_COUNTERFACTUAL_AND_EXPLANATION_4), adding the analyst contiguity clause (attribution deferred) and priority by onset in a temporal history. The felt determination is a primitive about ideas; it is not a relation between the objects' powers.",
+  "lean_declaration": "TruthCore.Modern.Hume.CauseCarrier.NaturalCause"
+}

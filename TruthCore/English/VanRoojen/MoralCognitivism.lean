@@ -166,9 +166,10 @@ deflationary sense, but not in a robust one. Most current non-cognitivists
 they can be true or false in a deflationary sense according to which there is
 no substantial property separating true and false sentences".
 
-`TruthApt φ` is having a truth value in the thin sense the shared questions
-use; `RobustlyTruthApt φ` is having a robust (substantial) truth value. The
-reading says nothing about how the two are related beyond this.
+`TruthApt φ` is having a truth value in the thin, deflationary sense of the
+quoted sentence (minimal truth-aptness); `RobustlyTruthApt φ` is having a robust
+(substantial) truth value. The reading says nothing about how the two are related
+beyond this.
 
 Source: Mark van Roojen, "Moral Cognitivism vs. Non-Cognitivism", *Stanford
 Encyclopedia of Philosophy* (Spring 2026), §1.1.

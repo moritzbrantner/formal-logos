@@ -1,0 +1,19 @@
+{
+  "id": "a9e69bda-17a8-4e6b-8325-226c7ba5b269",
+  "label": "No moral sentence is TRUE_4 robustly or TRUTH_APT_3 minimally apt (any-sense reading of O'Connor)",
+  "paraphrase": "Any-sense reading of O'Connor's 'moral statements don't have truth value at all' (open analyst reading, attribution deferred; #1558): no moral sentence is truth-apt in either sense, robustly (DEF-TRUTH-ROBUST) or minimally (DEF-MINIMAL-TRUTH-APTNESS). Strong version of the fork; it follows from his sourced denial of aptitude only with both open bridges (robust and minimal aptness are each a kind of aptitude). No claim chooses between this reading and the robust-only one.",
+  "lean_declaration": "TruthCore.Metaethics.NoMoralSentenceTruthAptInAnySense",
+  "definition_ids": [
+    "543c2ef3-ff28-55bd-8442-1906661502bc",
+    "ebde7b6b-f826-55a2-a6d1-73df6b9475df"
+  ],
+  "disambiguation_ids": [
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
+    "8e55e523-3436-5f78-a43a-85d1233db2c5"
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "The reading of O'Connor's denial serves the external problem of evil against GOD_4 (#181 for #160): POE-EXTERNAL-PREMISE-VS-EMOTIVISM shows his emotivism cannot assert the moral-evil premise as true. Missing: a verified argument from the evil premise, in a stated truth sense, to the negation of STMT-GOD-EXISTS; only then does it matter whether his denial reaches robust or also minimal truth.",
+    "blocker": "No verified problem-of-evil argument concludes the negation of STMT-GOD-EXISTS (the Rowe cores are themselves only planned to it), and no record states which truth sense its evil premise requires."
+  }
+}

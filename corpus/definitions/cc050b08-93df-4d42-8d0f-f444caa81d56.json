@@ -1,0 +1,29 @@
+{
+  "id": "cc050b08-93df-4d42-8d0f-f444caa81d56",
+  "label": "KINESIS_1: c is a change in the sense of Physics V.1, generation and corruption included",
+  "term": "metabole (μεταβολή, change) in Physics V.1",
+  "definition": "`Metabole metabole c` (a transparent wrapper of the supplied classifier `metabole`): c is a change in the sense of Aristotle, Physics V.1: a change that is not merely accidental (224b26-29), from something to something (225a1-3), whose termini are contraries, intermediates or contradictories (224b29-35). It includes generation (from nonsubject to subject, 225a12-17) and corruption (from subject to nonsubject, 225a17-20) as well as motion. It is also the sense in which Physics III.1 uses κίνησις and μεταβολή interchangeably. Example: a man becoming white from not-white (a particular generation). Non-example: a mere change of relation, such as becoming shorter than a growing neighbour, which V.2 (225b11-13) counts as change only accidentally.",
+  "basis": "sourced",
+  "claim_ids": [
+    "45b75d2d-24ba-5f81-8759-ac777ed81737"
+  ],
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.ChangeKinds.Metabole",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "metabole c says that the change c (individuated by its subject and its two termini) is a non-accidental change in V.1's sense.",
+    "examples": [
+      "Wood becoming hot from cold.",
+      "A man coming to be white from not-white.",
+      "A substance coming to be without qualification."
+    ],
+    "exclusions": [
+      "A merely accidental change (V.1, 224b26-29).",
+      "A change of relation only (V.2, 225b11-13).",
+      "A passage from a nonsubject to a nonsubject, which is no change (V.1, 225a10-12)."
+    ],
+    "open_obligations": [
+      "That every motion (KINESIS_2) is a change in this sense is the explicit premise EveryMotionIsAChange (V.1, 225a34), not part of the type.",
+      "No record identifies this sense with CHANGE_2 (McTaggart's general Changes) or with PRESENT_CHANGE_1 (present acquisition)."
+    ]
+  }
+}

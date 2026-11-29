@@ -1,0 +1,25 @@
+{
+  "id": "159dd6f6-9ff6-4038-8783-1a39fde483de",
+  "label": "Aristotle's kinesis: change in general versus motion strictly",
+  "term": "kinesis (κίνησις) and metabole (μεταβολή) in Aristotle's Physics",
+  "term_label": "KINESIS",
+  "resolution": "Physics III.1 uses κίνησις and μεταβολή interchangeably; Physics V.1 separates them. KINESIS_1 (Metabole) is change in V.1's sense, generation and corruption included; KINESIS_2 (Kinesis) is motion strictly, which V.1, 225a34-225b3, concludes is only change from subject to subject. The typed V.1 argument (TruthCore.Greek.Aristotle.Physics.Typed.ChangeKinds) uses KINESIS_1 in the three-kinds premise and KINESIS_2 in the not-motions premise and the conclusion, and passes between them only through Aristotle's own premise that every motion is a change (225a34), listed as its sense bridge. The legacy opaque-atom transcription ARIST-PHYS-225A-225B-ONLY-SUBJECT-TO-SUBJECT-MOTION (its frozen Challenge is unchanged) mixes the two: its atoms for 'this change is from subject to nonsubject' fill the slots for 'this is a motion', so it proves a claim about every change and lacks the bridge premise; its Prop atoms reach no sense constant, so the mixing is recorded here and in its result description rather than caught by bind-check. Neither sense is MOTION_1 (MovedIn, broad reduction from potency to act) or MOTION_2 (PhysicalMotion, a broad reduction in a physical respect) of DISAMB-MOTION: MOTION_2 classifies by respect, KINESIS_2 by termini, and a particular generation such as not-white to white (225a14-15) is in a quality respect without being a KINESIS_2 motion. Nor is KINESIS_1 the general CHANGE_2 (McTaggart's Changes), which includes mere changes of relation that V.2 (225b11-13) counts as change only accidentally; the vat lane found a bare CHANGE_2-to-MOTION_1 bridge false for such a change (Socrates at Theaetetus 155b-c). A nonsubject-to-subject change is the termini pattern that the vat lane's PRESENT_CHANGE_1 reads on time-indexed possession; V.1 denies that it is a KINESIS_2 motion, which does not conflict with that lane's passage premise, whose target is MOTION_1. No record relates KINESIS_2 to MOTION_1 or MOTION_2.",
+  "sense_definition_ids": [
+    "cc050b08-93df-4d42-8d0f-f444caa81d56",
+    "455db201-a609-4d1a-9510-10c78ba89bc9"
+  ],
+  "senses": [
+    {
+      "id": "74666731-9ffd-4d6c-89c4-5b6055a60c88",
+      "label": "KINESIS_1",
+      "definition_id": "cc050b08-93df-4d42-8d0f-f444caa81d56",
+      "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.ChangeKinds.Metabole"
+    },
+    {
+      "id": "f672207e-f404-4e6d-a7d8-3220e33422d1",
+      "label": "KINESIS_2",
+      "definition_id": "455db201-a609-4d1a-9510-10c78ba89bc9",
+      "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.ChangeKinds.Kinesis"
+    }
+  ]
+}

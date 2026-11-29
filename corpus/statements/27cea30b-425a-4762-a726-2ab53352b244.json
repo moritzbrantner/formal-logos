@@ -1,0 +1,10 @@
+{
+  "id": "27cea30b-425a-4762-a726-2ab53352b244",
+  "label": "What has nothing between it and another touches it or is continuous with it",
+  "paraphrase": "Open bridge, analyst formulation, attribution deferred: whatever has nothing between it and another touches it or is continuous with it. Aristotle's denial of void (Physics IV.8) is the orientation; Physics V.3, 226b21-23, defines touching by extremities being together, not by the absence of an intermediate, so the bridge is not definitional.",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.NothingBetweenIsContact",
+  "definition_ids": [
+    "53fefcc8-8e91-4ba3-baa2-aa211a85839a",
+    "f505cd6a-9513-51c4-a473-6b57637f3e8d"
+  ]
+}

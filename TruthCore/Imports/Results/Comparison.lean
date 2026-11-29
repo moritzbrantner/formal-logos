@@ -14,6 +14,7 @@ public import TruthCore.Results.Comparison.MindPhysicalism.Solution
 public import TruthCore.Results.Comparison.MoralError.AquinasGermansErred.Solution
 public import TruthCore.Results.Comparison.MoralError.EmotivismExcludesGenuineMoralContradiction.Solution
 public import TruthCore.Results.Comparison.MoralError.EmotivismExcludesMoralError.Solution
+public import TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Solution
 public import TruthCore.Results.Comparison.MoralError.QuasiRealismAdmitsMoralError.Solution
 public import TruthCore.Results.Comparison.MoralLanguage.ExpressivismConsistentWithGeachValidity.Solution
 public import TruthCore.Results.Comparison.MoralLanguage.FregeGeachRefutesNaiveEmotivism.Solution

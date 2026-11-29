@@ -1,0 +1,18 @@
+{
+  "id": "f9cbc188-5adf-4688-b975-59cc1a5cfd86",
+  "label": "A beginning fixes neither an originating cause of being nor a Hume cause, checked",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "9df3b2fc-a088-4e12-b879-86ffdcde6dfb",
+  "inference_ids": [
+    "9e7e09ad-4f47-4730-abe0-a4b1e70f0f72"
+  ],
+  "meaning": "Premise-free diagnostic of the root-path premise that a concrete thing that begins to be present has a CAUSE_OF_BEING_1 originating cause (b90c4dd1). An analogue, over the typed carrier, of Hume's I.3.3 §3 separability of the ideas of beginning and cause: on any history with a beginning, one carrier (GivesAt and contiguity empty) leaves the beginning without an originating cause and without a Hume cause of either definition; when something begins strictly earlier, another carrier on the same history (GivesAt and contiguity total, resemblance identity, determination total) makes it a cause of the beginning in all three senses. So the premise is not settled by the temporal history: it is a substantive commitment about GivesAt, as the dossier already records (OPEN analyst premise). This holds by the frame's design, because GivesAt is a primitive independent of presence: a model-theoretic analogue of Hume's I.3.3 §3 separability claim, not a reconstruction of his conceivability argument. The second carrier's cause need not satisfy b90c4dd1's concreteness predicate, so it does not witness the premise. This is no objection to the premise's truth and no evidence that anything begins uncaused. The Comparator config also checks typedCauseNeverMutual: Hume's asymmetry maxim (Treatise I.3.6 §7) holds of both typed relations on a linear order of moments, from the priority clause alone; it is a fact about the typed carrier, not a proof of STMT-HUME-NO-MUTUAL-CAUSE for Hume's uninterpreted relation.",
+  "definition_ids": [
+    "142e451d-a24f-4aa1-b38b-344e5f235e72",
+    "158301bc-9585-4145-be60-34f08c9f922c",
+    "3c4983de-0041-4439-a498-2e055b0f1529",
+    "60b36398-a152-552a-a413-ef649e5b7b1f",
+    "b2aec427-6252-4652-a22a-0f4cb375aa7c",
+    "b8ac5bac-94f6-41c0-90db-49531e152578"
+  ]
+}
