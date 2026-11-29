@@ -162,8 +162,9 @@ Likewise, intellectual apprehension does not by its label establish either
 content individuation or exhaustive constituent coverage. The simplicity
 application from #2250 and recognition
 [`d1fb6414`](../../corpus/statements/d1fb6414-976e-4833-908d-17787cca2502.json)
-receive no discharge here. All new results are placed diagnostics, not
-conditional derivations of those existing targets.
+receive no discharge here. The premise-free controls are placed diagnostics; the conditional
+results carry explicit, currently unbuilt connection plans. Neither is a
+derivation of those existing targets.
 
 The remaining discriminating test needs a positive realization of source
 content or a justified restriction on preservation: why actual subject-level
