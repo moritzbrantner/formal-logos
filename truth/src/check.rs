@@ -10,7 +10,7 @@
 mod manifest;
 
 use crate::senses::{
-    SenseIndex, argument_term_senses, bridged, mixing_in, sense_index,
+    SenseIndex, argument_linked_term_senses, argument_term_senses, bridged, mixing_in, sense_index,
     senses_without_distinct_declaration,
 };
 use crate::{Record, identity, thickness};
@@ -3044,7 +3044,14 @@ fn validate(
         validate_prose_ids(path, fields, &["resolution"], &citable)?;
         used_definitions.extend(senses);
     }
-    let senses_index = sense_index(&disambiguations)?;
+    // Definitional sense inclusions (#2212): a stale entry would silently
+    // drop an inclusion and surface as a misleading mixing error, so it fails
+    // here and names the entry and the regeneration command.
+    let (senses_index, stale_inclusions) = sense_index(&disambiguations)?
+        .with_inclusions(root, &disambiguations.iter().collect::<Vec<_>>())?;
+    if !stale_inclusions.is_empty() {
+        return Err(crate::senses::inclusions::stale_error(&stale_inclusions));
+    }
     let sense_allowlist = load_sense_allowlist(root)?;
     validate_sense_declarations(&disambiguations, &sense_allowlist)?;
     crate::parameter_tags::validate(
@@ -4048,7 +4055,7 @@ fn check_warnings(root: &Path, loaded: &Loaded, files: &[(Vec<String>, PathBuf)]
             ));
         }
     }
-    warnings.extend(sense_mixing_warnings(loaded));
+    warnings.extend(sense_mixing_warnings(root, loaded));
     warnings
 }
 
@@ -4553,6 +4560,10 @@ fn validate_argument_sense_fields(
         ));
     }
     let control = control == Some(&Value::Bool(true));
+    // A declared sense is checked against every linked sense; the mixing rule
+    // judges the used senses, where a sense linked only as an unfolding of a
+    // stronger linked sense is set aside (definitional inclusion, #2212).
+    let linked = argument_linked_term_senses(argument, statements, index);
     let used = argument_term_senses(argument, statements, index);
     let empty_map = Map::new();
     let declared = match argument.get("term_senses") {
@@ -4570,7 +4581,7 @@ fn validate_argument_sense_fields(
                 py_repr(Some(sense_id))
             ));
         };
-        if let Some(senses) = used.get(term)
+        if let Some(senses) = linked.get(term)
             && !senses.contains(&sense.id)
         {
             return Err(format!(
@@ -4614,8 +4625,10 @@ fn validate_sense_declarations(disambiguations: &[Record], allowlist: &Allowlist
 }
 
 /// Python `sense_mixing_warnings`: one summary of allowlisted mixing.
-fn sense_mixing_warnings(loaded: &Loaded) -> Vec<String> {
-    let Ok(index) = sense_index(&loaded.disambiguations) else {
+fn sense_mixing_warnings(root: &Path, loaded: &Loaded) -> Vec<String> {
+    let Ok(Ok((index, _))) = sense_index(&loaded.disambiguations).map(|index| {
+        index.with_inclusions(root, &loaded.disambiguations.iter().collect::<Vec<_>>())
+    }) else {
         return Vec::new();
     };
     let statements = ids_of(&loaded.statements);

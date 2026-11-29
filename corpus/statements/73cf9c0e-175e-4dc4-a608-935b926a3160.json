@@ -1,0 +1,14 @@
+{
+  "id": "73cf9c0e-175e-4dc4-a608-935b926a3160",
+  "label": "A capped line with three passive half-loss relays cannot deliver one unit, while cells can",
+  "paraphrase": "Analyst formulation, attribution deferred. Number relays from a meter, with real steady outputs. (1) If every output is at most M and the first k relays are purely passive, each passing on half what it receives, the meter reads at most M/2^k, whatever lies beyond. (2) With cap 4 and three passive relays the meter cannot read 1. (3) With two passive relays a reading of 1 remains possible: the relay just beyond them is not a passive half-loss relay (in the witness it passes on its full input of 4). (4) Lossless relays capped at 4 allow the constant flows 1 and 0 alike. (5) If relay i halves its input and its cell adds (3/4)/2^i, the flow 1/2^i balances, the meter reads 1 with 3/4 from the local cell, and every bounded balancing flow equals it. A surrogate for transmitted power only; not a claim about existential giving.",
+  "lean_declaration": "TruthCore.Causality.RelayBlockBound.RelayCertificate",
+  "definition_ids": [
+    "90dd18d6-de26-44e7-9bc6-214ee6b1cb35"
+  ],
+  "connection_plan": {
+    "target_statement_id": "6508c239-b36d-4010-b9e4-ff0cdd5757e5",
+    "missing_bridge": "C2's application to the First Way mover: show that existential giving along an inhabited order without a first giver obeys a common bound and a passive transfer inequality, so that a finite inspected block excludes every upstream route as in clause 2 and the order cannot retain its creatures without the unreceived mover.",
+    "blocker": "No bound on received actuality or passive transfer inequality for existential giving is warranted; the information-rich infinitist reply corresponds to clause 5, where the endless chain does explain the terminal output (docs/notes/contingency-receptivity-c2.md, regress analogy section)."
+  }
+}

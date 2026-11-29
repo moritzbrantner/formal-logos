@@ -24,7 +24,13 @@
       "id": "b11d7317-49bb-4c03-b1aa-fefada6943ff",
       "label": "GOD_2",
       "definition_id": "23e73af5-a0df-5838-9689-5899c37fdcda",
-      "lean_declaration": "TruthCore.Case.Catholicism.GodNamesTheUniqueMaximeEns"
+      "lean_declaration": "TruthCore.Case.Catholicism.GodNamesTheUniqueMaximeEns",
+      "lean_parameters": [
+        {
+          "declaration": "TruthCore.Case.Catholicism.ClassicalGodIsSummaGod",
+          "parameter": "God"
+        }
+      ]
     },
     {
       "id": "b7754ffd-e139-42d1-bf84-77579fa650cf",

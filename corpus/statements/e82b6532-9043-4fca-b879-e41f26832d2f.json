@@ -1,0 +1,18 @@
+{
+  "id": "e82b6532-9043-4fca-b879-e41f26832d2f",
+  "label": "At every observation cutoff the fixed selector admits a history matching the recorded prefix",
+  "paraphrase": "Analyst formulation, attribution deferred. For one fixed selector of complete Boolean traces and every cutoff n, some trace that is true at every time through n is allowed by the selector. Selector admission is a supplied formal relation, not metaphysical possibility or actuality.",
+  "lean_declaration": "TruthCore.Explanation.NextValueExposure.PopulatedAtEveryCutoff",
+  "definition_ids": [
+    "fd590c5f-56a2-44b3-8bd4-5e832572d3c3",
+    "1e04df16-fe72-467a-bc25-785f0e94fc70"
+  ],
+  "disambiguation_ids": [
+    "b6e7ec07-9a8e-51c4-a9f8-c9b8e9922ac5"
+  ],
+  "connection_plan": {
+    "target_statement_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+    "missing_bridge": "Show that the brute-contingency rival of the local existence PSR admits, at fixed evidence, a populated selector of alternative complete histories at every cutoff.",
+    "blocker": "No warranted bridge leads from a missing #312 existence reason for one contingent being to the admission of alternative complete histories after the same record (attempt 6d1c811e)."
+  }
+}

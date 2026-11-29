@@ -1,0 +1,11 @@
+{
+  "id": "8189beb9-fc2b-466e-8399-1acde5279ecf",
+  "label": "Catholicism from prima via with classical attributes, adopted, GOD_4 is GOD_2",
+  "argument_id": "be827fa6-889d-44ea-8637-4053ba9e67ef",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.SummaGodApplication.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.SummaGodApplication.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.SummaGodApplication.Case.Catholicism.AdoptedPotency.FromPrimaViaWithClassicalAttributes.catholicismFromPrimaViaWithClassicalAttributes",
+  "comparator_config": "results/8189beb9-fc2b-466e-8399-1acde5279ecf/comparator.json",
+  "status": "solution-present",
+  "description": "Thin composition, not an independent derivation: 777646a5 (ST I q.105 a.5) read at the Summa's God and the open identification 3273cc64 (whatever is GOD_4 is GOD_2) give q.105 a.5 at Signature.IsGod (appliedToClassicalGod); the re-routed sibling of 'Catholicism from prima via with classical attributes adopted…' [abccd997] (#2228, the at-esse instance cffad050 in place of d5a94eb1) then proves the same conclusion. The substance is that sibling's derivation; this result only states as its own premise the identification the original and sibling assume implicitly by binding 777646a5 at IsGod. God is a free parameter: with God taken as IsGod the identification holds trivially and the pair says exactly what the IsGod-bound hypothesis said, so the gain is an explicit, separately assessable premise, not extra warrant."
+}

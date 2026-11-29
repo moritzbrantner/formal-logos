@@ -1,0 +1,9 @@
+{
+  "id": "90dd18d6-de26-44e7-9bc6-214ee6b1cb35",
+  "label": "Relay outputs: cap, passive half-loss block, lossless rule and operating cells",
+  "term": "relay block",
+  "definition": "Relays are numbered from the meter (i = 0) and P i is the real steady output of relay i over the stated interval. Capped P M: every P i is at most M. PassiveBlock P k: each of the relays 0, ..., k-1 is purely passive, P i = P (i+1) / 2, so it passes on half of what it receives from the next relay upstream and adds nothing. Lossless P: P i = P (i+1). CellBalance P c: P i = P (i+1) / 2 + c i, a half-loss relay whose operating cell adds c i. The relays beyond an inspected block are unconstrained apart from the cap, so an active upstream supplier is allowed.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RelayBlockBound.PassiveBlock",
+  "note": "Analyst formulation of the #1908 relay example in docs/notes/contingency-receptivity-c2.md, attribution deferred. The quantities are a real-valued surrogate for transmitted power. They are not esse, existential giving, actuality or a measure of being, and no premise here says that existential giving obeys a cap or a passive half-transfer. This one stipulative record covers four declarations: lean_declaration names PassiveBlock, and the record also defines TruthCore.Causality.RelayBlockBound.Capped, Lossless and CellBalance in the same module. In clause 3 of the relay certificate a relay that is not passive need only fail the half-loss equation; nothing is said about how it is powered. Applying the bound to C2 (6508c239-b36d-4010-b9e4-ff0cdd5757e5) would need warrant for a corresponding existential bound and transfer condition, which is open."
+}

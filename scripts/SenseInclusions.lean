@@ -1,0 +1,185 @@
+/-
+Report which sense declarations are defined from other sense declarations,
+and which senses the declarations of statements actually use (#2212;
+docs/corpus-model.md, "Definitional inclusion between senses").
+
+Usage, after `lake build`:
+
+    lake env lean --run scripts/SenseInclusions.lean <input.json>
+
+`<input.json>` is `{"root_module": "TruthCore", "sense_constants": [...],
+"records": [...]}`: the `lean_declaration` of every disambiguation sense, and
+the `lean_declaration` of every statement whose senses the checker may read
+against an inclusion. The tool imports the root module (every library module,
+not the Challenges) and prints one JSON array:
+
+- one object per sense constant, in input order: `declaration`, `found`,
+  `reaches` (the other sense constants that occur in its value or in the
+  values of the project (`TruthCore.`) definitions that value uses, unfolded
+  transitively: the `reaches` notion of `scripts/BindTypes.lean` restricted
+  to sense constants; a sense constant is reported and still unfolded, library
+  constants are boundaries, binder types inside a value count) and `unfolded`
+  (the project definitions whose values were read, itself included);
+- one object per record declaration: `record`, `found`, `direct` (the sense
+  constants its type reaches when unfolding stops at every sense constant: the
+  senses it states, as `bind-check`'s sense check reads them), `positive` (the
+  same, skipping every negative position: the argument of `¬` and the
+  antecedent of a non-dependent `→`) and `unfolded`. A definition is read
+  through its value, any other constant through its type;
+- one final object `{"spans": {name: {"module", "start", "end"}}}`: the source
+  lines of every declaration listed under `unfolded` that has a declaration
+  range. `truth senses inclusions` hashes their text into the entries'
+  identities, so an edit elsewhere in a module stales nothing.
+
+Nothing here says that one sense implies another: `reaches` is occurrence after
+unfolding, and a value such as `¬ B x ∧ C x` reaches `B`.
+-/
+import Lean
+
+open Lean Meta
+
+structure Reach where
+  senses : NameSet := {}
+  unfolded : NameSet := {}
+
+def Reach.union (a b : Reach) : Reach :=
+  { senses := b.senses.foldl (·.insert ·) a.senses,
+    unfolded := b.unfolded.foldl (·.insert ·) a.unfolded }
+
+def isProject (n : Name) : Bool := "TruthCore.".isPrefixOf n.toString
+
+/-- Full reach of the constant `n` (sense constants still unfolded), memoized.
+A definition cycle contributes what was found before it closed. -/
+partial def fullReach (senses : NameSet) (memo : IO.Ref (Std.HashMap Name Reach)) (n : Name) :
+    MetaM Reach := do
+  if let some found := (← memo.get).get? n then return found
+  memo.modify (·.insert n {})
+  let mut found : Reach := {}
+  if senses.contains n then found := { found with senses := found.senses.insert n }
+  if isProject n then
+    if let some (.defnInfo d) := (← getEnv).find? n then
+      found := { found with unfolded := found.unfolded.insert n }
+      for c in d.value.getUsedConstants do
+        found := found.union (← fullReach senses memo c)
+  memo.modify (·.insert n found)
+  return found
+
+mutual
+/-- Reach of an expression that stops at sense constants. With `positive`,
+negative positions (the argument of `Not`, the antecedent of a non-dependent
+arrow) are skipped. `memo` caches the reach of a project definition. -/
+partial def stopReach (senses : NameSet) (positive : Bool) (memo : IO.Ref (Std.HashMap Name Reach))
+    (e : Expr) : MetaM Reach := do
+  match e.consumeMData with
+  | .const n _ => constReach senses positive memo n
+  | .app f a =>
+    if positive && f.consumeMData.isConstOf ``Not then return {}
+    return (← stopReach senses positive memo f).union (← stopReach senses positive memo a)
+  | .lam _ d b _ =>
+    return (← stopReach senses positive memo d).union (← stopReach senses positive memo b)
+  | .forallE _ d b _ =>
+    let body ← stopReach senses positive memo b
+    if positive && !b.hasLooseBVar 0 then return body
+    return (← stopReach senses positive memo d).union body
+  | .letE _ t v b _ =>
+    return ((← stopReach senses positive memo t).union (← stopReach senses positive memo v)).union
+      (← stopReach senses positive memo b)
+  | .proj _ _ s => stopReach senses positive memo s
+  | _ => return {}
+
+/-- The stopping reach of a constant in a position `stopReach` reads. -/
+partial def constReach (senses : NameSet) (positive : Bool)
+    (memo : IO.Ref (Std.HashMap Name Reach)) (n : Name) : MetaM Reach := do
+  if senses.contains n then return { senses := ({} : NameSet).insert n }
+  if !isProject n then return {}
+  if let some found := (← memo.get).get? n then return found
+  memo.modify (·.insert n {})
+  let mut found : Reach := {}
+  if let some (.defnInfo d) := (← getEnv).find? n then
+    let inner ← stopReach senses positive memo d.value
+    found := { inner with unfolded := inner.unfolded.insert n }
+  memo.modify (·.insert n found)
+  return found
+end
+
+def sortedNames (s : NameSet) : Json :=
+  toJson ((s.toArray.map Name.toString).qsort (· < ·))
+
+def describeSense (senses : NameSet) (memo : IO.Ref (Std.HashMap Name Reach)) (n : Name) :
+    MetaM (Json × NameSet) := do
+  let some info := (← getEnv).find? n
+    | return (Json.mkObj [("declaration", Json.str n.toString), ("found", Json.bool false)], {})
+  let mut reach : Reach := {}
+  if let .defnInfo d := info then
+    reach := { reach with unfolded := reach.unfolded.insert n }
+    for c in d.value.getUsedConstants do
+      reach := reach.union (← fullReach senses memo c)
+  let others := reach.senses.foldl (fun s m => if m == n then s else s.insert m) ({} : NameSet)
+  return (Json.mkObj [
+    ("declaration", Json.str n.toString),
+    ("found", Json.bool true),
+    ("reaches", sortedNames others),
+    ("unfolded", sortedNames reach.unfolded)], reach.unfolded)
+
+def describeRecord (senses : NameSet) (direct positive : IO.Ref (Std.HashMap Name Reach))
+    (n : Name) : MetaM (Json × NameSet) := do
+  let some info := (← getEnv).find? n
+    | return (Json.mkObj [("record", Json.str n.toString), ("found", Json.bool false)], {})
+  -- A statement whose declaration is itself a sense constant states that sense.
+  let body := if senses.contains n then Expr.const n [] else match info with
+    | .defnInfo d => d.value
+    | _ => info.type
+  let d ← stopReach senses false direct body
+  let p ← stopReach senses true positive body
+  let unfolded := (d.unfolded.foldl (·.insert ·) p.unfolded).insert n
+  return (Json.mkObj [
+    ("record", Json.str n.toString),
+    ("found", Json.bool true),
+    ("direct", sortedNames d.senses),
+    ("positive", sortedNames p.senses),
+    ("unfolded", sortedNames unfolded)], unfolded)
+
+def moduleOf (env : Environment) (n : Name) : Option Name :=
+  match env.getModuleIdxFor? n with
+  | some idx => env.header.moduleNames[idx.toNat]?
+  | none => none
+
+unsafe def main (args : List String) : IO UInt32 := do
+  let [path] := args
+    | IO.eprintln "usage: lean --run scripts/SenseInclusions.lean <input.json>"; return 2
+  let input ← IO.ofExcept (Json.parse (← IO.FS.readFile path))
+  let root ← IO.ofExcept (input.getObjValAs? String "root_module")
+  let names := (← IO.ofExcept (input.getObjValAs? (Array String) "sense_constants")).map String.toName
+  let records := ((input.getObjValAs? (Array String) "records").toOption.getD #[]).map String.toName
+  let senses : NameSet := names.foldl (fun s n => s.insert n) {}
+  initSearchPath (← findSysroot)
+  enableInitializersExecution
+  let env ← importModules #[{ module := root.toName }] {} (trustLevel := 1024) (loadExts := true)
+  let ctx : Core.Context := { fileName := "<sense-inclusions>", fileMap := default, maxHeartbeats := 0 }
+  let state : Core.State := { env }
+  let full ← IO.mkRef ({} : Std.HashMap Name Reach)
+  let direct ← IO.mkRef ({} : Std.HashMap Name Reach)
+  let positive ← IO.mkRef ({} : Std.HashMap Name Reach)
+  let run : MetaM (Array Json) := do
+    let mut out : Array Json := #[]
+    let mut unfolded : NameSet := {}
+    for n in names do
+      let (j, u) ← describeSense senses full n
+      out := out.push j
+      unfolded := u.foldl (·.insert ·) unfolded
+    for n in records do
+      let (j, u) ← describeRecord senses direct positive n
+      out := out.push j
+      unfolded := u.foldl (·.insert ·) unfolded
+    let mut spans : Array (String × Json) := #[]
+    for n in unfolded do
+      if let some ranges ← findDeclarationRanges? n then
+        if let some m := moduleOf (← getEnv) n then
+          spans := spans.push (n.toString, Json.mkObj [
+            ("module", Json.str m.toString),
+            ("start", toJson ranges.range.pos.line),
+            ("end", toJson ranges.range.endPos.line)])
+    return out.push (Json.mkObj [("spans", Json.mkObj spans.toList)])
+  let (out, _) ← (MetaM.run' run).toIO ctx state
+  IO.println (Json.arr out).compress
+  return 0
