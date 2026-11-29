@@ -1,0 +1,15 @@
+{
+  "id": "fc2bc00e-da10-4bdd-bcdb-d10b5fb7746c",
+  "label": "EVIDENCE_FOR_BELIEF_1 justification-logic core, profile controls, three cases and F6 boundary",
+  "paraphrase": "Minimal justification logic over a Fitting model with evidence terms built from variables and constants by application and sum. (1) Core laws: J_CS (minimal-intuitionistic base, application, sum, constant specification) is sound in every model whose evidence function is closed under application, sum and the specification and whose specified formulas hold throughout; reflexive alternatives make t:A factive; transitivity, admissibility monotonicity and a checker clause make t:A imply chk t:(t:A); every evidence pair generated from a base by application and sum contains a base term. (2) Controls: a closed model with a true evidence statement whose content is false; a closed, monotone, checker-closed but nontransitive model where introspection fails; a closed model with empty specification in which a derivable formula has no evidence term. (3) Cases: same truth and KD45 belief with and without an evidence term; a true evidence statement under reflexive (factive) alternatives whose content the agent withholds; a believed, nonfactively evidenced false content, known under no reflexive frame. (4) F6 boundary: under local factivity no term is true evidence for formal evidence nihilism; without factivity a term can be; evidence nihilism holds in a closed model with empty specification; any specification entry refutes it; generated evidence is nonempty only from a nonempty base; true evidence statements coexist with an empty thin reason relation, so the evidence-to-reason bridge fails there. All models are analyst interpretations; formal evidence is not an actual reason (EVIDENCE_FOR_BELIEF_1 versus _2).",
+  "lean_declaration": "TruthCore.Logic.JustificationLogic.Certificate",
+  "definition_ids": [
+    "5209e7d2-33af-46a2-8c13-33c3bd33cc52",
+    "4f9382cc-ac11-41ff-9175-6248d331301b",
+    "beca5392-7677-40f9-aa5c-d866018372e1",
+    "f0ca260e-a517-498f-9908-776d85ad8bde"
+  ],
+  "disambiguation_ids": [
+    "1cb022c9-e736-4918-98a3-31420e1200ae"
+  ]
+}

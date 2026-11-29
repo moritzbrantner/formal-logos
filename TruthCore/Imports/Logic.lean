@@ -62,6 +62,7 @@ public import TruthCore.Logic.Inversion
 public import TruthCore.Logic.Inversions.DivineVeracity1410AssertionTruthAContra2
 public import TruthCore.Logic.JointRouteFailure
 public import TruthCore.Logic.JustificationIntrospection
+public import TruthCore.Logic.JustificationLogic
 public import TruthCore.Logic.KnowabilityCompatibility
 public import TruthCore.Logic.KnowledgeAdmissibility
 public import TruthCore.Logic.KnowledgeRetorsion
