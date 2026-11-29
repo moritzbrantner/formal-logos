@@ -282,10 +282,15 @@ impl Described {
 
     /// The types read for the base run of [`Scope::Since`]: head's, except
     /// that the results whose certificate may have changed (`None`: every
-    /// result) are unknown at base.
-    fn at_base(&self, affected: Option<&BTreeSet<String>>) -> Self {
+    /// result) are unknown at base, and, when the base's active sense set
+    /// differs from head's (`senses_changed`), so are the `senses` of every
+    /// description: the exporter stops unfolding at the active sense
+    /// declarations, so head's `senses` need not be base's, and a corpus-only
+    /// sense registration or retirement selects no result.
+    fn at_base(&self, affected: Option<&BTreeSet<String>>, senses_changed: bool) -> Self {
         let changed = |id: &String| affected.is_none_or(|affected| affected.contains(id));
         let mut unchecked = self.unchecked.clone();
+        let mut senses_outdated = self.senses_outdated.clone();
         let types = self
             .types
             .iter()
@@ -296,13 +301,22 @@ impl Described {
                 }
                 keep
             })
-            .map(|(id, items)| (id.clone(), items.clone()))
+            .map(|(id, items)| {
+                let mut items = items.clone();
+                if senses_changed && items.iter().any(|item| item.senses.is_some()) {
+                    for item in &mut items {
+                        item.senses = None;
+                    }
+                    senses_outdated.insert(id.clone());
+                }
+                (id.clone(), items)
+            })
             .collect();
         Self {
             types,
             unchecked,
             tracking_outdated: self.tracking_outdated.clone(),
-            senses_outdated: self.senses_outdated.clone(),
+            senses_outdated,
             kinds: self.kinds.clone(),
             note: self.note.clone(),
         }
@@ -394,7 +408,9 @@ pub fn report(corpus: &Corpus, described: &Described, scope: &Scope) -> Value {
         );
         affected
     });
-    let at_base = lint(base, &described.at_base(affected.as_ref()));
+    let senses_changed =
+        bind_types::active_sense_digest(base) != bind_types::active_sense_digest(corpus);
+    let at_base = lint(base, &described.at_base(affected.as_ref(), senses_changed));
     for (kind, preexisting) in [
         ("tests_missing_logical_premise", "tests_preexisting"),
         ("definition_not_in_type", "definition_links_preexisting"),
@@ -1881,6 +1897,37 @@ mod tests {
         bind_types::write(&checkout.0, &registered, &[exported]).unwrap();
         assert_eq!(bridge_status(&registered).2, None);
         assert_eq!(bridge_status(&retired).2, stale);
+    }
+
+    /// A corpus-only change of the active sense set selects no result, but
+    /// head's `senses` need not be base's: the base run must not read them,
+    /// so head's bridge findings are reported again, never suppressed as
+    /// preexisting (Codex on #2264).
+    #[test]
+    fn a_changed_active_sense_set_leaves_base_senses_unknown() {
+        let checkout = bridge_fixture();
+        let base = Corpus::load(&checkout.0).unwrap();
+        // Head registers G_4 on a wrapper declaration; the cache was
+        // refreshed for head, so head's descriptions are bridge_types().
+        checkout.write(
+            "disambiguations",
+            json!({"id": "DISAMB-G", "term": "G", "senses": [
+                {"id": "g1", "label": "G_1", "lean_declaration": "T.g1"},
+                {"id": "g2", "label": "G_2", "lean_declaration": "T.g2",
+                 "lean_parameters": [{"declaration": "T.Tag", "parameter": "God"}]},
+                {"id": "g3", "label": "G_3"},
+                {"id": "g4", "label": "G_4", "lean_declaration": "T.wrapper"}]}),
+        );
+        let head = Corpus::load(&checkout.0).unwrap();
+        let all = flagged_bridges(&report(&head, &bridge_types(), &Scope::All));
+        assert_eq!(all.len(), 4);
+        let gained = since(&head, &bridge_types(), &base, Some(&[]));
+        assert_eq!(flagged_bridges(&gained), all, "{gained}");
+        assert_eq!(gained["bridges_preexisting"], 0);
+        // The same active set at base: the findings are preexisting.
+        let same = since(&head, &bridge_types(), &head, Some(&[]));
+        assert_eq!(same["bridge_sense_unnamed"], json!([]));
+        assert_eq!(same["bridges_preexisting"], 4);
     }
 
     #[test]
