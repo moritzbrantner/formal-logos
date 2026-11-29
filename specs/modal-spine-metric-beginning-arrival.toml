@@ -99,7 +99,7 @@ theorem = "necessaryConcreteOfFiniteDurationBeginning"
 premises = ["Any two successors of the selected world are mutually accessible", "STMT-ACTUAL-MODAL-REFLEXIVITY", "Possibly, time before each populated moment is finite (BEGINS_2, supplied clock; CLOCK_1 intended)", "If BEGINS_2 is possible, possibly with a being outside the contingents (supplied clock and cause)"]
 conclusion = "STMT-NECESSARY-CONCRETE-AT"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
-sense_bridges = [{term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", statement_id = "STMT-NECESSARY-CONCRETE-AT", role = "conclusion"}]
+sense_bridges = []
 transcription = "instantiation"
 rule = "Instantiate ActualEuclidean.externalNecessaryConcrete at the Scenario whose beginning predicate is BEGINS_2"
 meaning = "Instantiation of the verified Arrival B (ActualEuclidean.externalNecessaryConcrete, Euclidean access at the selected world only) at the Scenario built from the history with beginning predicate BEGINS_2; the Scenario's concrete individual necessary at w is the conclusion's, with the profile's grounding relation an arbitrary parameter. A BEGINS_2 history with a contingent concrete individual present satisfies the Scenario's beginning predicate; the opportunity premise gives an accessible history with an existing concrete individual outside the contingent totality (standing in the supplied, unconstrained totality-cause relation, which does no logical work), necessary there by ExternalCandidateNecessity, and carried to w by Euclidean access and reflexivity at w. It puts Arrival B in a definite sense on the route to STMT-NECESSARY-CONCRETE-AT, with B1 in that sense derivable from the metric Grim Reaper. B2 in sense BEGINS_2 does the decisive work: with B1 it already gives the possibility of a necessary concrete individual (possiblyNecessaryOfFiniteDurationOpportunity), and the Reaper premises with B1 do not reach the conclusion without it (control 2). All four premises are OPEN; no premise truth, uniqueness, causal role at w or divine attribute is established."
@@ -142,7 +142,7 @@ theorem = "necessaryActualWithPossibleConcurrentGiving"
 premises = ["1b1462e6-c285-448c-87e2-3053bc05a341", "2b20b5af-d653-56ba-8001-35903fb3d1ea", "951a2235-14e5-432e-8365-0efce1b8659d", "e4a3b917-7c61-49e3-a8fa-dc02155bbf80"]
 conclusion = "34b957cd-73e6-4a10-8fa1-958a4679e346"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
-sense_bridges = [{term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", statement_id = "34b957cd-73e6-4a10-8fa1-958a4679e346", role = "conclusion"}]
+sense_bridges = []
 rule = "Reconstruct the external causal opportunity witness; retain actual GivesAt on the same c in v; transport rigid necessity to w using Euclidean-at-w and actual reflexivity"
 meaning = "The stronger causal B2 is applied to a possible BEGINS_2 populated history, yielding one source c with actual memberwise GivesAt exercise in a witness history v. Externality of that same c among contingent concreta implies its de re necessity in v, and Euclidean-at-w plus actual reflexivity transport its necessary existence to w without changing c or projecting the causal exercise to w. This is a non-transcription conditional theorem retaining real causal content in a possible world, not a proof of B2's warrant."
 comparator_theorems = ["possiblyNecessaryConcurrentGiver", "inertGivingSeparatesOpportunity", "functioningConcurrentOpportunity", "mixedPossibleGivingWithoutActualGiving"]
@@ -155,7 +155,7 @@ theorem = "necessaryConcreteOfPossibleConcurrentGiver"
 premises = ["34b957cd-73e6-4a10-8fa1-958a4679e346"]
 conclusion = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
-sense_bridges = [{term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", statement_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e", role = "conclusion"}]
+sense_bridges = []
 transcription = "instantiation"
 rule = "Project the necessary concrete source c from the enriched causal conclusion to the existing necessary-concrete endpoint without changing witness identity"
 meaning = "The SAME rigid source c from the enriched modal causal conclusion is a necessary concrete being at w; the exercise-of-GivesAt conjunct is retained in the premise but not inferred as actual-world efficacy. A verified logical weakening, not independent metaphysical evidence. The existing stage-one necessary-concrete node retains its separate direct premise and other routes."

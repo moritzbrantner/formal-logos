@@ -10,7 +10,6 @@ theorem = "underivedOfFirstMoverRoot"
 premises = ["11958874-aa8f-4b09-97ba-4f6028d26cd9", "df42581f-5fff-4b5f-8b40-6e16d2b890f2"]
 conclusion = "0bdcf366-29c7-5d45-b603-5c929dcad976"
 sense_bridges = [
-  { term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", statement_id = "11958874-aa8f-4b09-97ba-4f6028d26cd9" },
   { term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1", to = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", statement_id = "df42581f-5fff-4b5f-8b40-6e16d2b890f2" },
 ]
 axioms = []

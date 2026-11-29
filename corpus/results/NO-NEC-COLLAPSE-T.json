@@ -1,6 +1,6 @@
 {
   "id": "278b1ba0-6ed5-5a8a-b533-a1d15f7fd916",
-  "label": "KT sense: a CONTINGENT_1 actual being excludes necessary collapse, by the T schema and T law",
+  "label": "KT sense: a CONTINGENT_1 actual being excludes NECESSARY_17 collapse, by the T schema and T law",
   "legacy_id": "NO-NEC-COLLAPSE-T",
   "argument_id": "eb868f3a-66d2-53ee-bd4b-47f7e7a33ac4",
   "challenge_module": "TruthCore.Results.Causality.ContingentBeingNodeReconciled.Challenge",
@@ -8,5 +8,5 @@
   "theorem": "TruthCore.Results.Causality.ContingentBeingNodeReconciled.notNecessarilyCollapsedT",
   "comparator_config": "results/NO-NEC-COLLAPSE-T/comparator.json",
   "status": "solution-present",
-  "description": "KT reading of NECESSARY_2. The OPEN T schema gives reflexivity of the route's frame by the T correspondence (MODAL-STANDARD-CORRESPONDENCE-CERTIFICATE); by the verified T law (MODAL-T-LAWS) necessary collapse at w then gives actual collapse at w, which NO-COLLAPSE-K excludes. Without the T schema the rival and the node hold together (step frame); without the node the rival holds (one-world frame). Reconciled interface: closed modal laws and correspondence certificates are imported and applied as verified theorems, not retained as assumptions; only the displayed node and frame schemas remain premises. The schema premise explicitly uses the modal fixture frame (NECESSARY_11) of the same Ontic whose individual box-existence is NECESSARY_2; this is the registered frame-to-individual semantic bridge, not an equivalence with a different metaphysical necessity."
+  "description": "KT reading of NECESSARY_2. The OPEN T schema gives reflexivity of the route's frame by the T correspondence (MODAL-STANDARD-CORRESPONDENCE-CERTIFICATE); by the verified T law (MODAL-T-LAWS) necessary collapse at w then gives actual collapse at w, which NO-COLLAPSE-K excludes. Without the T schema the rival and the node hold together (step frame); without the node the rival holds (one-world frame). Reconciled interface: closed modal laws and correspondence certificates are imported and applied as verified theorems, not retained as assumptions; only the displayed node and frame schemas remain premises. The schema premise states the frame box (NECESSARY_17) of the same Ontic whose individual box-existence is NECESSARY_2 (NecessaryAt is that box of one individual's existence, FrameBox.necessaryAt_iff); this is the registered frame-to-individual semantic bridge, not an equivalence with a different metaphysical necessity."
 }

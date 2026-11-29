@@ -36,13 +36,5 @@
     "7507d645-874d-5434-add8-2f49c2801d36",
     "dc40914a-48c9-48a2-941e-40b96d847a71"
   ],
-  "sense_bridges": [
-    {
-      "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "statement_id": "34b957cd-73e6-4a10-8fa1-958a4679e346",
-      "role": "conclusion"
-    }
-  ]
+  "sense_bridges": []
 }

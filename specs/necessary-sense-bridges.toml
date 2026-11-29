@@ -28,7 +28,7 @@ axioms = []
 rule = "Soundness of axiom T on reflexive frames (axiomT_valid of the modal library)"
 meaning = "If the route's modal frame is reflexive (KT), the T schema 'necessarily p implies p' of the route's box is valid on it, for every valuation of its atom and every world. Applies the existing modal-library theorem TruthCore.Modal.axiomT_valid to the route frame. Establishes neither premise; with the converse result it shows that the KT frame premise and the T schema premise are equivalent."
 description = "If the route's modal frame is reflexive (KT), the T schema of the route's box is valid on it. Applies the existing modal-library theorem TruthCore.Modal.axiomT_valid to the route frame. Establishes neither premise. No transcription is declared: the proof applies a proved library theorem with real content, not an open bridge, as in frameS5ToS4."
-sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", statement_id = "STMT-ONTIC-T-SCHEMA", role = "conclusion" }]
+sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "STMT-ONTIC-T-SCHEMA", role = "conclusion" }]
 
 [[argument]]
 id = "The T schema of the route's NECESSARY_2 box entails a KT route frame"
@@ -39,7 +39,7 @@ axioms = []
 rule = "T correspondence of the modal library (verified StandardCorrespondenceCertificate: T-schema validity iff reflexivity), applied to the route frame"
 meaning = "If the T schema of the route's box is valid on the route's modal frame, the frame is reflexive (KT). Applies the verified premise-free StandardCorrespondenceCertificate (MODAL-STANDARD-CORRESPONDENCE-CERTIFICATE) to the route frame. Establishes neither premise; with the forward result it shows that the T schema premise and the KT frame premise are equivalent."
 description = "If the T schema of the route's box is valid on the route's modal frame, the frame is reflexive (KT). Applies the verified premise-free theorem TruthCore.Results.Modal.StandardCorrespondenceCertificate.certificate (the T correspondence) to the route frame. Establishes neither premise. No transcription is declared: the proof applies a proved correspondence theorem, not an open bridge."
-sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", statement_id = "STMT-ONTIC-T-SCHEMA" }]
+sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "STMT-ONTIC-T-SCHEMA" }]
 
 [[argument]]
 id = "KTB route frame entails the B schema of the route's NECESSARY_2 box"
@@ -51,7 +51,7 @@ axioms = []
 rule = "Soundness of axiom B on symmetric frames (axiomB_valid of the modal library), from the symmetry conjunct of KTB"
 meaning = "Strength order registration: if the route's modal frame is reflexive and symmetric (KTB), the B schema (convergence formula 0 0 1 1: an atom that holds at a world is possible at every world accessible from it) of the route's box is valid on it. Applies the existing modal-library theorem TruthCore.Modal.axiomB_valid to the frame's symmetry. Establishes neither premise."
 description = "Strength order registration: if the route's modal frame is reflexive and symmetric (KTB), the B schema of the route's box is valid on it. Applies the existing modal-library theorem TruthCore.Modal.axiomB_valid to the frame's symmetry. Establishes neither premise. No transcription is declared: the proof applies a proved library theorem with real content."
-sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", statement_id = "STMT-ONTIC-B-SCHEMA", role = "conclusion" }]
+sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "STMT-ONTIC-B-SCHEMA", role = "conclusion" }]
 
 [[argument]]
 id = "S5 route frame entails the 5 schema of the route's NECESSARY_2 box"
@@ -63,7 +63,7 @@ axioms = []
 rule = "Soundness of axiom 5 on Euclidean frames (axiom5_valid of the modal library), from the Euclidean conjunct of S5"
 meaning = "Strength order registration: if the route's modal frame is reflexive and Euclidean (S5), the 5 schema 'whatever is possible is necessarily possible' (convergence formula 1 0 1 1) of the route's box is valid on it. Applies the existing modal-library theorem TruthCore.Modal.axiom5_valid to the frame's Euclidean condition. Establishes neither premise."
 description = "Strength order registration: if the route's modal frame is reflexive and Euclidean (S5), the 5 schema of the route's box is valid on it. Applies the existing modal-library theorem TruthCore.Modal.axiom5_valid to the frame's Euclidean condition. Establishes neither premise. No transcription is declared: the proof applies a proved library theorem with real content."
-sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", statement_id = "STMT-ONTIC-5-SCHEMA", role = "conclusion" }]
+sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "STMT-ONTIC-5-SCHEMA", role = "conclusion" }]
 
 [[argument]]
 id = "Frame-to-schema strictness controls, checked"
