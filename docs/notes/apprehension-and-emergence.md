@@ -338,3 +338,12 @@ derived distinction, possible downstream interpretation, the separate total-esse
 application, and the absence of an existential God witness were checked against
 concrete countercases. The scoped comparative assessment and remaining test above
 were accepted; no philosophical premise was marked established by that review.
+
+Publication preserves the reviewed Git trees: local `235cbc1c3` is mirrored by
+[`9a5e7806`](https://github.com/moritzbrantner/formal-logos/commit/9a5e78063fa39307c5a66a18b05628410bc8a7bc),
+and the bounded dependency/publication recheck at local `f5e343f47` by
+[`1ae93363`](https://github.com/moritzbrantner/formal-logos/commit/1ae93363a81374a0f9b5aacf1e5745fda4bed458).
+The published [frozen Challenge](https://github.com/moritzbrantner/formal-logos/commit/6f73d062d4270c58be6bf4cfb72a0358395b95b4)
+precedes the [Solution](https://github.com/moritzbrantner/formal-logos/commit/9d8e5f3d5c1d42c1136cc27abbce53adbf8ea59b)
+in that history. Only publication and validation metadata follow those reviewed
+substantive trees.

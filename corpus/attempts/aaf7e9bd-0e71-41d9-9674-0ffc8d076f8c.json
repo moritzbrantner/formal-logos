@@ -48,6 +48,12 @@
       "effort": "high",
       "date": "2026-11-29",
       "pr": "PR-2261"
+    },
+    {
+      "role": "repair",
+      "provider": "openai",
+      "model": "GPT-6 Astra Pro",
+      "date": "2026-11-29"
     }
   ],
   "current_assessment": {

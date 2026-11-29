@@ -53,6 +53,12 @@
       "effort": "high",
       "date": "2026-11-29",
       "pr": "PR-2249"
+    },
+    {
+      "role": "repair",
+      "provider": "openai",
+      "model": "GPT-6 Astra Pro",
+      "date": "2026-11-29"
     }
   ],
   "current_assessment": {
@@ -73,7 +79,7 @@
     "scope": "The independent semantic-grounding adequacy test for the strongest source-nature A4 rival and an intellectual source, including the seven new structural laws and controls. Recognition, source cognition and the root intellect conclusion are assessed only through this bounded investigation; other routes retain their own assessments.",
     "assessment": "Uniform independently specified functions can determine admitted truth conditions. Additional content extensionality is one sufficient identity condition, and explicit intrinsic selectors or enriched evidence remove the displayed finer-content omissions. Soundness, coverage and objective value constitution impose separate interpretation obligations. The new singleton fiber composes with source-owned specification, actual production of a cognitive recipient and the inherited objective exemplar account while source uptake remains separate. These controls sharpen what the grounds must distinguish; they do not establish actual noncognitive realization, strong emergence, source intellect or equal overall warrant. The general transition to the same source’s apprehension still requires recognition or positive-perfection preservation warrant. No simplicity exclusion or will-versus-chance reopening is used.",
     "next_test": "Seek an independently warranted content-individuation or positive-perfection-preservation principle that reaches the same necessary source’s actual apprehension and excludes the strongest essential-function A4 account under the same explanatory demands as the intellectual account. Distinguish its effects on truth conditions, finer content, objective possibility, evaluative authority and uptake; do not count definitional inclusion as warrant.",
-    "note": "docs/notes/noncognitive-semantic-grounding.md#independent-review-and-delivery-2026-11-29",
+    "note": "docs/notes/noncognitive-semantic-grounding.md#review-and-delivery-2026-11-29",
     "reviewed_revision": "808c2dd165cf3a7fba28f84d32d1ec6082a801cd",
     "review": "accepted_qualified",
     "publication": "merged",
