@@ -285,6 +285,77 @@ class SenseForkGenerationTest(unittest.TestCase):
                 self.assertEqual(argument_batch.build_records(spec, False), [])
 
 
+class SpecOwnedArgumentFieldsTest(unittest.TestCase):
+    """#2291: the spec owns an argument's bridges and sibling fields; a key it
+    omits is not kept from the record."""
+
+    def test_stale_record_fields_are_reported_and_removed(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            corpus = root / "corpus"
+            premise, conclusion = str(uuid.uuid4()), str(uuid.uuid4())
+            senses = [str(uuid.uuid4()), str(uuid.uuid4())]
+            for kind, records in {
+                "statements": [{"id": premise, "label": "A test premise", "paraphrase": "A"},
+                               {"id": conclusion, "label": "A test conclusion", "paraphrase": "B"}],
+                "definitions": [],
+                "disambiguations": [{"id": str(uuid.uuid4()), "term_label": "PRIOR", "senses": [
+                    {"id": sid, "label": f"PRIOR_{n}"} for n, sid in enumerate(senses, 1)]}],
+            }.items():
+                (corpus / kind).mkdir(parents=True)
+                for record in records:
+                    (corpus / kind / f"{record['id']}.json").write_text(json.dumps(record))
+            spec_path = root / "spec.toml"
+            spec_text = ('[batch]\nvocab = "TruthCore.Test"\nresults = "TruthCore.Results.Test"\n'
+                         '[[argument]]\nid = "A test argument"\ntheorem = "main"\n'
+                         f'premises = ["{premise}"]\nconclusion = "{conclusion}"\n'
+                         'rule = "r"\nmeaning = "m"\n')
+            stated = ('sense_bridges = [{ term = "PRIOR", from = "PRIOR_1", to = "PRIOR_2", '
+                      f'statement_id = "{premise}" }}]\n'
+                      f'strong_version_needed = {{ "{premise}" = "why" }}\n'
+                      'sense_mixing_control = false\nweakening = "w"\n'
+                      f'commitment_statement_ids = ["{premise}"]\nsenses = {{ PRIOR = "PRIOR_1" }}\n')
+            stale = {"sense_bridges": [{"term": "PRIOR", "from": senses[0], "to": senses[1],
+                                        "statement_id": premise}],
+                     "strong_version_needed": {premise: "why"}, "sense_mixing_control": False,
+                     "weakening": "w", "commitment_statement_ids": [premise],
+                     "term_senses": {"PRIOR": senses[0]}}
+            with patch.object(argument_batch, "ROOT", root), patch.object(argument_batch, "CORPUS", corpus):
+                def check(fields: str) -> int:
+                    spec_path.write_text(spec_text + fields)
+                    try:
+                        return argument_batch.check_specs([spec_path])
+                    finally:
+                        argument_batch.READ_CACHE = None
+
+                def write(fields: str) -> dict:
+                    spec_path.write_text(spec_text + fields)
+                    argument_batch.build_records(argument_batch.tomllib.loads(spec_path.read_text()), True)
+                    return json.loads(next((corpus / "arguments").glob("*.json")).read_text())
+
+                # A record that states what its spec states regenerates unchanged,
+                # with record fields the spec does not own.
+                argument = write(stated)
+                self.assertEqual({k: argument[k] for k in stale}, stale)
+                argument["note"] = "a hand-kept field the spec does not own"
+                argument["disambiguation_ids"] = [str(uuid.uuid4())]  # as `--fix` adds them
+                next((corpus / "arguments").glob("*.json")).write_text(json.dumps(argument, indent=2) + "\n")
+                self.assertEqual(check(stated), 0)
+                # The spec omits every key (the #2291 gap): the stale record values
+                # fail --check, and --write removes them and keeps the rest.
+                self.assertEqual(check(""), 1)
+                written = write("")
+                self.assertFalse(set(stale) & set(written))
+                self.assertEqual(written["note"], argument["note"])
+                self.assertEqual(written["disambiguation_ids"], argument["disambiguation_ids"])
+                self.assertEqual(check(""), 0)
+                # An explicit empty list is written as one and replaces stale bridges.
+                write(stated)
+                self.assertEqual(check("sense_bridges = []\n"), 1)
+                self.assertEqual(write("sense_bridges = []\n")["sense_bridges"], [])
+                self.assertEqual(check("sense_bridges = []\n"), 0)
+
+
 class IdempotenceTest(unittest.TestCase):
     """#1484: regenerating a committed spec writes nothing."""
 

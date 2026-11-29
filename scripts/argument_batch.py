@@ -38,7 +38,13 @@ from a spec argument, until the check passes or no such error remains.
 would change a file (CI runs it over `specs/*.toml`, #1484). A committed spec
 is the source of its records: carry a later edit of a generated record into
 the spec (pin uuid handles, `definitions`, `transcription`, `description`,
-`comparator_theorems`, ...) rather than editing the JSON alone. A result is
+`comparator_theorems`, ...) rather than editing the JSON alone. The spec owns
+an argument's `sense_bridges`, `senses` (`term_senses`), `definitions`,
+`strong_version_needed`, `weakening`, `commitment_statement_ids` and
+`sense_mixing_control`: an omitted key means none, so a value the record
+carries beyond the spec fails `--check` and `--write` removes it (#2291).
+An argument's `disambiguation_ids` stay record-owned once it exists, since
+`--fix` adds them there. A result is
 found by its argument and theorem before its handle or label, and records that
 differ only in JSON spelling (e.g. `\\u` escapes) count as unchanged.
 
@@ -140,6 +146,12 @@ ROOT = Path(__file__).resolve().parents[1]
 CORPUS = ROOT / "corpus"
 UUID4 = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}")
 
+
+# Argument fields a spec argument owns (#2291). Regeneration writes what the
+# spec states: an omitted key means none (no bridges, no term senses, ...)
+# and is never kept from an earlier record.
+SPEC_ARGUMENT_FIELDS = ("term_senses", "definition_ids", "strong_version_needed", "weakening",
+                        "commitment_statement_ids", "sense_mixing_control", "sense_bridges")
 
 # Corpus reads shared across specs by `records --check`, which writes nothing.
 READ_CACHE: dict | None = None
@@ -397,7 +409,12 @@ def build_records(spec: dict, write: bool) -> list[str]:
                               for end in ("from", "to")}}
                 for bridge in a["sense_bridges"]]
         if aid in existing["arguments"]:
-            argument = {**old_argument, **{k: v for k, v in argument.items() if k not in ("disambiguation_ids",)}}
+            # The spec owns SPEC_ARGUMENT_FIELDS: a stale record value of one the
+            # spec omits is dropped, so `--check` reports it (#2291). Other
+            # record fields, and `disambiguation_ids` (which `--fix` adds to the
+            # record), are kept.
+            kept = {k: v for k, v in old_argument.items() if k not in SPEC_ARGUMENT_FIELDS or k in argument}
+            argument = {**kept, **{k: v for k, v in argument.items() if k not in ("disambiguation_ids",)}}
         # A result is bound to its argument and theorem: find it there first, so a
         # relabelled result or argument is not minted again (#1484).
         theorem = f"{batch['results']}.{a['theorem']}"
