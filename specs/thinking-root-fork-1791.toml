@@ -4,7 +4,6 @@ results = "TruthCore.Results.Causality.ThinkingRootFork"
 definitions = [
   "a1b2e330-388f-4120-bc5c-969642317792",
   "8181eef7-4f03-42c3-bc1b-f440acc4556d",
-  "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
   "9c6e4314-2e35-52ff-951e-db752a3c8ce2",
   "52352824-6be9-53c6-83d4-82fed9a08cbb",
   "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
@@ -21,7 +20,7 @@ disambiguations = [
 id = "Thinking bearers have accessible distinct thinking ground ancestry"
 lean = "ThinkingBearerPredecessorAccessible"
 paraphrase = "Analyst formulation: every bearer of an occurring thought is Acc-accessible under the selected relation consisting of distinct thinking mediate actual-concrete-ground predecessors. No descent condition is imposed on nonthinking grounds, which may cycle. No well-foundedness of the full concrete cone, and no claim that direct existential support equals this mediate relation."
-definitions = ["12c3b24c-f278-499a-b127-db56a407af4c", "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce", "8181eef7-4f03-42c3-bc1b-f440acc4556d"]
+definitions = ["12c3b24c-f278-499a-b127-db56a407af4c", "a1b2e330-388f-4120-bc5c-969642317792", "8181eef7-4f03-42c3-bc1b-f440acc4556d"]
 disambiguations = ["1272a7e5-e3e1-4c91-a1d3-343018262841"]
 
 [[statement]]
@@ -43,7 +42,8 @@ lean = "NecessaryThinkingRootOfThought"
 paraphrase = "Some bearer b of an occurring thought has one actual concrete ground ancestor n (b itself or reached by a finite ground path) that bears an occurring thought, is concrete and exists at the selected world, has no incoming actual concrete ground at that world, and exists at every world accessible from it. The same n satisfies thinking, ancestry, selected-relation rootness and de re modal necessity. It is not asserted to think in all accessible worlds, to be underived under other relations, unique or God."
 definitions = [
   "12c3b24c-f278-499a-b127-db56a407af4c",
-  "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
+  "2665e6cb-6cec-4185-a290-ee7f37f662b3",
+  "a1b2e330-388f-4120-bc5c-969642317792",
   "52352824-6be9-53c6-83d4-82fed9a08cbb",
   "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
   "8181eef7-4f03-42c3-bc1b-f440acc4556d"
@@ -73,7 +73,7 @@ definitions = [
   "12c3b24c-f278-499a-b127-db56a407af4c",
   "51d205db-399e-4524-8e15-e04cf2532e24",
   "6f53f286-b5e8-4b75-997a-8e314e97d6ff",
-  "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
+  "2665e6cb-6cec-4185-a290-ee7f37f662b3",
   "52352824-6be9-53c6-83d4-82fed9a08cbb",
   "fd4d20b9-e6a1-5890-a2f5-f10d6c7441de",
   "008cb21a-256c-5a90-822c-acd4591d699a",
@@ -91,9 +91,11 @@ definitions = [
 # alone. The two Cogito actuality premises jointly give an actual bearer;
 # an actual root plus its ancestor path gives the selected Cone on one n.
 sense_bridges = [
-  { term = "A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE", from = "A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE_1", to = "A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE_2", statement_id = "An occurring thought has a necessary actual thinking ground root", role = "conclusion" },
-  { term = "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT", from = "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1", to = "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_3", statement_id = "An occurring thought has a necessary actual thinking ground root", role = "conclusion" }
+  { term = "A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE", from = "A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE_1", to = "A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE_2", statement_id = "An occurring thought has a necessary actual thinking ground root", role = "conclusion" }
 ]
+# The WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT _1 -> _3 bridge was dropped in #2292:
+# the conclusion states its thinker ancestry through the generic GroundAncestor,
+# which is no longer a sense, so no record here uses sense _1.
 rule = "Literal excluded-middle fork and accessible induction over the restricted thinking ancestor relation"
 meaning = "Select one actual concrete bearer via the existing Cogito result and the two separate actuality bridges. At every thinking ancestor x, excluded middle covers exactly P(x) or ¬P(x) under the *same* mediate G+ sense. Under P(x), a distinct earlier thinking G-ancestor c exists and accessibility of this restricted relation allows recursion while preserving the original bearer's finite ancestry. Under ¬P(x), no-fresh-thinker forces absence of any actual concrete G predecessor, so x is a thinking actual root. The separate contingent-thinker anti-brute premise excludes contingency of this SAME terminal witness, yielding accessibility-relative de re NecessaryAt. The proof uses no all-ground accessibility, no grounding of nonthinking contingent ancestors, no necessary→underived principle and no uniqueness/esse/God naming. The original direct existential-sustenance reading requires a separate philosophical translation; no independence premise or its negation is silently imported. Analyst reconstruction; attribution deferred. #1743/#1791; named downstream bridge #1787, not connected yet."
 # The selected sense is the ThinkerPredecessor definition in the argument and

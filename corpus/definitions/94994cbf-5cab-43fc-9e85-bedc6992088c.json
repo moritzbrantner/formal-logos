@@ -1,0 +1,9 @@
+{
+  "id": "94994cbf-5cab-43fc-9e85-bedc6992088c",
+  "label": "Thinker-local anti-brute-root premise: contingent ground-ancestors of a thinker are grounded",
+  "term": "thinker-local anti-brute-root premise",
+  "definition": "ThinkerAncestryGrounded m Occurs Bears w means that every actual concrete ground-ancestor x of a bearer of an occurring thought (the bearer included) that is concrete, exists at w and is contingent at w has an actual concrete ground at w. It says nothing about concreta outside that ancestry and does not say that the bearer is contingent.",
+  "basis": "stipulative",
+  "note": "Split from DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY (#2292). The anti-brute-root premise at the thinker-local scope; thinkerAncestryGrounded_iff shows that it quantifies over exactly ThinkerGroundAncestor, though its Lean body states the scope inline. Implied by EveryContingentGroundedAt (globalImpliesLocal) and strictly weaker (StrictlyWeakerModel).",
+  "lean_declaration": "TruthCore.Causality.CogitoNecessaryConcrete.ThinkerAncestryGrounded"
+}

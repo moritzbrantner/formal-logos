@@ -1,0 +1,26 @@
+{
+  "id": "363399d0-c3e9-4bb5-af3a-d914dde0d012",
+  "label": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1 re-pointed to ThinkerGroundAncestor; c86cc1d1 split",
+  "date": "2026-11-29",
+  "statement_ids": [
+    "3a2bb5f9-70c1-5f3f-9798-ac250deffa90",
+    "f8dafcc7-c5ea-5c62-885a-6a24cbb351ae",
+    "c4db543a-b899-5ed1-add5-37eb91d99ba1",
+    "177b9b54-212d-5162-b288-d0cb70899f3d",
+    "b401eca0-7fb9-48a7-a89c-3872f9912eea",
+    "db72222b-cf8d-4eca-8b80-56b418d488a6"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "#2292. Definition c86cc1d1 (DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY) defined the edge ActualConcreteGround, the generic GroundAncestor and the two thinker-local premises, declared CogitoNecessaryConcrete.GroundAncestor, and was sense WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1, the thinker-local scope of DISAMB-THINKER-LOCAL-VS-GLOBAL-GROUNDING. GroundAncestor m w x b names no thinker, and SelectedAncestry.Cone (_3) is ActualConcrete together with GroundAncestor, so every cone statement and every statement linking c86cc1d1 for the edge alone counted as a thinker-local use, and _1/_3 mixed by definition. Decision: the meaning of _1 (ground-ancestor of a thinker, the thinker-local scope, as the record's term and the resolution say) is unchanged; only its declaration was wrong, so the declaration alone was re-pointed (sense uuid 9232f675 keeps definition c86cc1d1). Retire-and-append was not available and not needed: c86cc1d1 is an active sense of no other term (the misregistered guard) and GroundAncestor is Prop-valued (the not_a_meaning guard). A premise-pair declaration (as for _4) was rejected because it would change the meaning from a scope to the premises over it. Lean (TruthCore/Causality/GlobalGroundingScope.lean, unregistered): ThinkerGroundAncestor m Occurs Bears w x := ∃ b e, Occurs e ∧ Bears b e ∧ GroundAncestor m w x b; thinkerAncestryGrounded_iff (ThinkerAncestryGrounded quantifies over exactly this scope), necessaryConcreteAncestorOfThinker_iff (the conclusion's witness lies in it) and thinkerGroundAncestor_iff_cone (for an actual concrete candidate, membership is membership in some bearer's selected cone, so the thinker scope is the union of the bearers' cones). Split: the edge reuses the existing a1b2e330 (no sense role); new records 2665e6cb (generic GroundAncestor), d00e4e21 (ThinkerGroundingAccessible), 94994cbf (ThinkerAncestryGrounded); c86cc1d1 now defines only ThinkerGroundAncestor. Relinks by type-level reach (scripts/SenseInclusions.lean over the affected declarations): all 18 statements drop c86cc1d1, none reaches ThinkerGroundAncestor; 115 arguments and one inference drop it for the replacements their statements reach. Residue: the thinker-local Lean vocabulary states the scope inline, so no statement reaches _1 now, as no statement reaches _4; routing ThinkerAncestryGrounded and the thinker-local conclusions through ThinkerGroundAncestor would make thinker-local uses visible to the mixing rule (a Lean refactor of CogitoNecessaryConcrete, not done here). Allowlist: the 12 legacy _1/_3 entries (e4914083, 95c5d052, a6291e49, f494d1b9, e191ba3d, 4db4a0ca, cdddec73, 3886c4ba, 8cf1e7bd, 850b2339, 1375ca5f, d36057d6) were checked statement by statement: every statement is cone-scoped or scope-neutral and none reaches thinker-local vocabulary, so _1 entered only through Cone's unfolding and c86cc1d1 links; no real passage; all 24 sense items removed, none added. Bridges: 6d64bcad (_3 to _1 via 177b9b54, premise-internal only through the unfolding), 6903f415 (_1 to _3, conclusion db72222b) and a66aacdc (_1 to _3, conclusion b401eca0) dropped: no record of those arguments uses _1. 6903f415 and a66aacdc do pass between the thinker-local and cone scopes, but each proves the step itself, as f1b416fb does for global to cone; recorded in the resolution.",
+  "evidence": [],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ]
+}

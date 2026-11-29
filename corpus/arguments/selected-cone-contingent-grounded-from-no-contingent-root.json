@@ -12,7 +12,8 @@
   ],
   "meaning": "If the selected cone has no contingent root ancestor (OPEN), then every contingent cone member has an actual concrete ground: by excluded middle it has one or has none, and if none it would be a contingent root ancestor. The cone-local analogue of everyContingentGrounded_iff_noContingentRoot; a relocation to the denial of a brute contingent foundation in the cone, not a defence of it.",
   "definition_ids": [
-    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
+    "2665e6cb-6cec-4185-a290-ee7f37f662b3",
+    "a1b2e330-388f-4120-bc5c-969642317792",
     "58fee8ed-9b44-5399-95c8-5d239bea898d",
     "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
     "008cb21a-256c-5a90-822c-acd4591d699a",

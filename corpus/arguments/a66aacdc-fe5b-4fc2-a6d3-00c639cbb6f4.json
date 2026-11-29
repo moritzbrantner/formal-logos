@@ -20,7 +20,7 @@
     "12c3b24c-f278-499a-b127-db56a407af4c",
     "51d205db-399e-4524-8e15-e04cf2532e24",
     "6f53f286-b5e8-4b75-997a-8e314e97d6ff",
-    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
+    "2665e6cb-6cec-4185-a290-ee7f37f662b3",
     "52352824-6be9-53c6-83d4-82fed9a08cbb",
     "fd4d20b9-e6a1-5890-a2f5-f10d6c7441de",
     "008cb21a-256c-5a90-822c-acd4591d699a",
@@ -44,13 +44,6 @@
       "term": "A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE",
       "from": "1c99ce91-24fc-4896-b1cc-ec13e1797d40",
       "to": "16318101-d4c4-4ea8-a28e-406fc06ca152",
-      "statement_id": "b401eca0-7fb9-48a7-a89c-3872f9912eea",
-      "role": "conclusion"
-    },
-    {
-      "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
-      "from": "9232f675-db0a-474c-9f00-d8e5aba69ef7",
-      "to": "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
       "statement_id": "b401eca0-7fb9-48a7-a89c-3872f9912eea",
       "role": "conclusion"
     }
