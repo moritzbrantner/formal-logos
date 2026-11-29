@@ -5,5 +5,19 @@
   "definition": "realizedIn s x: the bearer s exists only as the activity of x, as the system the man runs by following the memorized rulebook exists only in his work. Primitive: neither reflexive, transitive nor asymmetric by assumption. Distinct from ComponentOf (DEF 98ac7aa1): a realized system need not be a part in the matter-form sense, and the frame relates them only where a model or premise says so.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Alternatives.ChineseRoom.Frame.realizedIn",
-  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md."
+  "note": "Analyst formulation for the Chinese-room lane (owner direction 2026-11-28), attribution deferred. See docs/notes/chinese-room.md.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "Frame.realizedIn s x says that the bearer s exists only as the activity of the bearer x, as the system the man runs by following the memorized rulebook exists only in his work. A frame supplies the relation; Lean fixes only its type.",
+    "examples": [
+      "The rulebook-following system that the man in the room realizes in his head."
+    ],
+    "exclusions": [
+      "ComponentOf (DEF 98ac7aa1): a realized system need not be a part in the matter-form sense."
+    ],
+    "open_obligations": [
+      "No structural property is assumed: realizedIn is not stipulated reflexive, transitive or asymmetric.",
+      "Its relation to ComponentOf holds only where a model or premise says so."
+    ]
+  }
 }

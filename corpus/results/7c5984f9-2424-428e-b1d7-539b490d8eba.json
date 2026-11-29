@@ -7,7 +7,7 @@
   "theorem": "TruthCore.Results.Causality.SubtractionArgument.controls",
   "comparator_config": "results/7c5984f9-2424-428e-b1d7-539b490d8eba/comparator.json",
   "status": "solution-present",
-  "description": "Premise-free laws and models for the subtraction batch. Sense-mixing control: the laws relate the NECESSARY_2 nodes to possibility over the frame (NECESSARY_11 carrier) without a bridge premise. Establishes no premise and no root obligation.",
+  "description": "Premise-free laws and models for the subtraction batch. Sense-mixing control: the laws relate the NECESSARY_2 nodes to possibility over the frame (the frame carrier, NECESSARY_11, retired as not a sense, #2242) without a bridge premise. Establishes no premise and no root obligation.",
   "research_comparisons": [
     {
       "target_statement_id": "cdf897a8-5490-561a-b9d2-507486a3f192",

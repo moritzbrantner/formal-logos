@@ -8,5 +8,21 @@
   "definition_ids": [
     "183b48d2-1753-583d-aef9-4199cff86231"
   ],
-  "note": "The profile also supplies a separate esse respect used in act and cause predicates. Comparing esseOf with essenceOf uses values in the shared principle type."
+  "note": "The profile also supplies a separate esse respect used in act and cause predicates. Comparing esseOf with essenceOf uses values in the shared principle type.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "Profile.esseOf x is the act of being of x, represented as an element of the shared Principle sort so that it can be compared with x's essence, essenceOf x. A q.3 a.4 profile supplies the map; Lean fixes only that each being has one esse principle, and that esse differing from essence means esseOf x ≠ essenceOf x in that sort.",
+    "examples": [
+      "The act of being of Socrates, contrasted with his humanity.",
+      "In q.3 a.4 a being whose esse differs from its essence (DistinctEsseAt) is the case the first proof says has its esse caused by another."
+    ],
+    "exclusions": [
+      "The essence of x (essenceOf, DEF-ESSENCE-THOMISTIC-NATURE): a separate field.",
+      "The profile's separate esse respect, used in the act and cause predicates (InAct x esse)."
+    ],
+    "open_obligations": [
+      "That Principle identity tracks real identity of essence and esse is an interpretive application that remains OPEN.",
+      "That every being has exactly one esse principle is assumed by the function type rather than argued."
+    ]
+  }
 }

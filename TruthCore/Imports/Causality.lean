@@ -146,6 +146,8 @@ public import TruthCore.Causality.FrameAdapters
 public import TruthCore.Causality.FreeWillCases
 public import TruthCore.Causality.FullFirstCause
 public import TruthCore.Causality.FullnessCandidates
+public import TruthCore.Causality.FunctionHistory
+public import TruthCore.Causality.FunctionHistoryControls
 public import TruthCore.Causality.GiverIndexedApplication
 public import TruthCore.Causality.GiverPerfectionControls
 public import TruthCore.Causality.GivingChoice
@@ -328,6 +330,7 @@ public import TruthCore.Causality.SelectedAncestry
 public import TruthCore.Causality.SelectedAncestryUniqueControl
 public import TruthCore.Causality.SelectedConeSupply
 public import TruthCore.Causality.SelectedPlgTheory
+public import TruthCore.Causality.SelectedRelationWF
 public import TruthCore.Causality.SelectedSourcePath
 public import TruthCore.Causality.SelectionScope
 public import TruthCore.Causality.SelfCausationPriority

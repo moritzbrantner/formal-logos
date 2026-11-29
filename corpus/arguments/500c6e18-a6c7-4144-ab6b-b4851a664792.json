@@ -44,13 +44,6 @@
       "statement_id": "bd983df2-058a-5503-89a1-bbebe87f958b"
     },
     {
-      "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "role": "conclusion",
-      "statement_id": "ecbea06a-6431-4902-935f-c41bd21614e3"
-    },
-    {
       "term": "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL",
       "from": "2bba28ee-ea32-4fd0-b582-7500ea114b2f",
       "to": "6d0fde78-c9fd-40b9-9802-1d096b77f375",

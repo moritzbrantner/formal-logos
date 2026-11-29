@@ -1,0 +1,12 @@
+{
+  "id": "4811fcae-dd03-49b7-be11-272e991a6a40",
+  "label": "Accessible function ancestry requires an exception to one coverage claim (inference)",
+  "input_statement_ids": [
+    "a60f3f85-5abc-4524-a110-3214acfd576e"
+  ],
+  "output_statement_id": "04f2c494-388b-4132-9de7-b6780c8f139b",
+  "rule": "Compose the two fixed-scope coverage clauses and apply RootDescent.acc_not_of_inherited",
+  "meaning": "A scoped application of the existing no-regress kernel, not a new metaphysical regress principle. One eligible accessible fact suffices. Neither coverage premise is independently endorsed; the controls preserve each escape and a strict acyclic nonaccessible history. No cognition or simplicity predicate occurs.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

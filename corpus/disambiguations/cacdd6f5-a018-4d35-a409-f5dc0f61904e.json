@@ -1,0 +1,60 @@
+{
+  "id": "cacdd6f5-a018-4d35-a409-f5dc0f61904e",
+  "label": "Conditional obligation: dyadic, pro tanto, atc, authoritative, actual, exceptionless",
+  "term": "conditional obligation",
+  "sense_definition_ids": [
+    "2faf7bd7-8295-42e7-a16f-79668fdcd989",
+    "f792419e-d74f-4bc8-9ce6-ff2a568e5cae",
+    "17359485-fd4a-4c16-a88b-ac656c7bdede",
+    "f9b8d863-c44a-4628-8fdb-8ca8b2d1c3cf",
+    "ce5a97f3-ff62-4e94-902e-e52a54adc0c0",
+    "9ba6dae0-d7da-45c8-b4e4-2cc0422de484",
+    "f4f49ce3-5ed9-4d3c-a402-0d3a59fbcd52"
+  ],
+  "resolution": "CONDITIONAL_OBLIGATION_1 is the dyadic clause with the vacuous convention; _2 adds existential import; they differ exactly on empty selection. _3 is source-relative pro tanto favouring and _4 the separately supplied all-things-considered standard; opposite _3 favourings coexist while _4 excludes conflict at nonempty selection. _5 adds a primitive authority flag to _4 and is never inferred from a ranking. _6 is _4 evaluated in the settled circumstances; no detachment passes from _4 at another context to _6. _7 is closure of _1 under every consistent strengthening of the context and is strictly stronger in the ordering profile. In the retained-duty application the case's duty after the crash is read either as _4 at the unrestricted context or as _6, by an explicit Boolean switch in readCase; the case's own primitive duty field is not redefined. The contrary-assertion test compares _1 with _7. The monadic Ought (OUGHT_CAN_POSSIBLE_FUTURE_ACTUAL_FULFILLMENT_1) relates to _1 only through the reduction profile, by a proved equivalence.",
+  "term_label": "CONDITIONAL_OBLIGATION",
+  "senses": [
+    {
+      "id": "19c7161b-888d-4331-a7dd-66399d328b56",
+      "label": "CONDITIONAL_OBLIGATION_1",
+      "definition_id": "2faf7bd7-8295-42e7-a16f-79668fdcd989",
+      "lean_declaration": "TruthCore.Modal.DyadicDeontic.COught"
+    },
+    {
+      "id": "2333780d-896e-4679-a07c-6ae2df95d96b",
+      "label": "CONDITIONAL_OBLIGATION_2",
+      "definition_id": "f792419e-d74f-4bc8-9ce6-ff2a568e5cae",
+      "lean_declaration": "TruthCore.Modal.DyadicDeontic.COughtDefined"
+    },
+    {
+      "id": "62ec8600-afde-4e36-a5fb-b45a3ee8dbee",
+      "label": "CONDITIONAL_OBLIGATION_3",
+      "definition_id": "17359485-fd4a-4c16-a88b-ac656c7bdede",
+      "lean_declaration": "TruthCore.Modal.DyadicDeontic.ProTanto"
+    },
+    {
+      "id": "730bab18-b31e-4b0e-ad8f-41554d995a84",
+      "label": "CONDITIONAL_OBLIGATION_4",
+      "definition_id": "f9b8d863-c44a-4628-8fdb-8ca8b2d1c3cf",
+      "lean_declaration": "TruthCore.Modal.DyadicDeontic.AllThings"
+    },
+    {
+      "id": "5e1a3fb9-efed-4404-93df-155879d51131",
+      "label": "CONDITIONAL_OBLIGATION_5",
+      "definition_id": "ce5a97f3-ff62-4e94-902e-e52a54adc0c0",
+      "lean_declaration": "TruthCore.Modal.DyadicDeontic.Binding"
+    },
+    {
+      "id": "41ff4f32-0387-4cef-9169-2d46efeb4fab",
+      "label": "CONDITIONAL_OBLIGATION_6",
+      "definition_id": "9ba6dae0-d7da-45c8-b4e4-2cc0422de484",
+      "lean_declaration": "TruthCore.Modal.DyadicDeontic.ActualDuty"
+    },
+    {
+      "id": "223c3845-ed31-4f7b-894f-744eda027a99",
+      "label": "CONDITIONAL_OBLIGATION_7",
+      "definition_id": "f4f49ce3-5ed9-4d3c-a402-0d3a59fbcd52",
+      "lean_declaration": "TruthCore.Modal.DyadicDeontic.Exceptionless"
+    }
+  ]
+}

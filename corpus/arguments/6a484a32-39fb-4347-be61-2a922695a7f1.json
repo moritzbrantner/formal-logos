@@ -28,13 +28,5 @@
   "term_senses": {
     "NECESSARY": "7af298fb-a2c4-4239-919b-7685f2e1f67a"
   },
-  "sense_bridges": [
-    {
-      "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "role": "conclusion",
-      "statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
-    }
-  ]
+  "sense_bridges": []
 }

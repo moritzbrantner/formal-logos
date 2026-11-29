@@ -1,6 +1,6 @@
 {
   "id": "a09a6897-aec8-45f2-8cfe-5ae7bab3b8d4",
-  "label": "Concrete GOD_4 is necessary if existent at the standpoint",
+  "label": "Concrete GOD_4 is NECESSARY_17 if existent at the standpoint",
   "term": "necessary if existent (case instance)",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Modal.ModalOntologicalCase.GodNecessaryIfExistentAt",
