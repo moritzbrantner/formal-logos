@@ -6,7 +6,7 @@
   "inference_ids": [
     "5c23eaf1-38d9-4689-8eba-d5ad40b174e0"
   ],
-  "meaning": "Unconditional model-theoretic diagnostic of the open premise 47a97912 for #2056. The adequacy lemma fixes the interpretation; the independence certificates show that the premise's first-order shadow (some existing being with no existing direct supporter) is decided neither by no self-support nor by strict order, and that the regress side over strict order requires an infinite model; compactness shows that no first-order axiom set over the support relation alone can express the premise. No premise of the case is discharged or refuted.",
+  "meaning": "Unconditional model-theoretic diagnostic of the open premise 47a97912 for #2056. The adequacy lemma fixes the interpretation; the independence certificates show that one first-order consequence of the premise's model class (some existing being with no existing direct supporter) is decided neither by no self-support nor by strict order, and that the regress side over strict order requires an infinite model; compactness shows that no first-order theory over the support relation axiomatizes the premise exactly, and that any first-order theory there entailing it bounds support depth uniformly. Not axiomatizable is not underivable: smaller first-order theories (for example no support at all) entail it. No premise of the case is discharged or refuted.",
   "definition_ids": [
     "c88574d8-2c6a-4307-af48-65257432ff5e",
     "8b373f5d-308c-4876-a7da-d97cf29001b4",

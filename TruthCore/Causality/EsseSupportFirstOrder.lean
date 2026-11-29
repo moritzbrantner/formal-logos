@@ -16,26 +16,40 @@ as `supportsEsse w₀ c x` (`PresentEsseSupport` restricted to existing targets)
 `wellFoundedPresentEsseSupport_iff` proves that this restriction loses nothing:
 the premise is equivalent to well-foundedness of the interpreted relation.
 
-Findings (each scoped to this language and Mathlib's first-order semantics):
+Findings (each scoped to Mathlib's first-order semantics):
 
 1. `sourceSentence` (`∃x ∀y ¬R y x`: some existing being has no existing direct
-   supporter) is a first-order consequence of the premise on an inhabited
-   world (`realize_source_of_wellFounded`).
+   supporter) is satisfied by every nonempty well-founded interpretation
+   (`realize_source_of_wellFounded`). It is one first-order consequence of the
+   premise's model class, not the whole first-order theory of that class.
 2. That sentence is independent of the irreflexivity theory (finite witnesses,
    the two-cycle matching the recorded loop model) and of the strict-order
    theory (a one-point model and the descending ℕ chain); every finite
-   strict-order model satisfies it, so the regress side needs an infinite model.
+   strict-order model satisfies it, so the regress side over strict order needs
+   an infinite model. The strict-order theory assumes support is transitive,
+   which direct existential support need not be.
 3. By Mathlib's compactness theorem, no first-order theory in this language
    has exactly the well-founded interpretations as its models
    (`not_axiomatizable_wellFounded`). Hence every set of first-order sentences
    true in all well-founded interpretations also holds in some ill-founded one
    (`exists_illFounded_model_of_wellFounded_consequences`).
+4. Not axiomatizable is not underivable: a theory whose models are a proper
+   subclass of the well-founded ones can entail the premise (for example
+   `∀x ∀y ¬R x y`). The same compactness argument shows that any first-order
+   theory in this language all of whose models are well-founded imposes a
+   uniform finite bound on support depth
+   (`entails_wellFounded_implies_bounded_depth`). A first-order route to the
+   premise in this language must therefore commit to bounded depth.
 
 Nothing here asserts or denies the premise. A model witnesses only its formal
 interpretation; independence is model-class independence, not metaphysical
-possibility, and the non-axiomatizability limit concerns this language only.
-Extra non-first-order structure (an ℕ-valued rank, a well-ordered clock) or a
-second-order reading is what can decide well-foundedness.
+possibility. Well-foundedness is not first-order definable in any first-order
+expansion either: an ℕ-valued rank or a clock added as first-order vocabulary
+with first-order axioms still has nonstandard models with infinite descent.
+Such structure decides well-foundedness only under a standard, non-first-order
+reading (the actual ℕ as rank, a genuine well-order of times, finite ancestor
+sets) or a second-order reading of the premise. In-degree local finiteness does
+not suffice: the descending ℕ chain has one supporter per element.
 -/
 
 @[expose] public section
@@ -192,7 +206,7 @@ theorem finite_strict_model_source (M : Type) [relLanguage.Structure M]
   have : IsTrans M (interpretedRel M) := ⟨fun a b c h₁ h₂ => hTr a b c ⟨h₁, h₂⟩⟩
   exact realize_source_of_wellFounded M (Finite.wellFounded_of_trans_of_irrefl _)
 
-/-! ## Compactness: well-foundedness is not first-order in this language -/
+/-! ## Compactness: well-foundedness is not first-order axiomatizable here -/
 
 /-- `R(c_{n+1}, c_n)` over the language with fresh constants `c_n`. -/
 def chainSentence (n : ℕ) : relLanguage[[ℕ]].Sentence :=
@@ -231,23 +245,22 @@ theorem stage_satisfiable (T : relLanguage.Theory)
       omega
   exact Theory.Model.isSatisfiable M
 
-/-- **Expressivity limit.** No first-order theory in the one-relation language
-has exactly the (nonempty) well-founded interpretations as its models. Uses
-Mathlib's compactness theorem through `isSatisfiable_directed_union_iff`. -/
-theorem not_axiomatizable_wellFounded :
-    ¬ ∃ T : relLanguage.Theory, ∀ (M : Type) [relLanguage.Structure M] [Nonempty M],
-      M ⊨ T ↔ WellFounded (interpretedRel M) := by
-  rintro ⟨T, hT⟩
+/-- Compactness core: if every finite stage is satisfiable, some model of `T`
+has an ill-founded interpreted relation (the constants form an endless
+descending chain in the reduct). -/
+theorem exists_illFounded_of_stages (T : relLanguage.Theory)
+    (hStages : ∀ N, (stage T N).IsSatisfiable) :
+    ∃ K : Theory.ModelType.{0, 0, 0} T, ¬ WellFounded (interpretedRel K) := by
   have hU : Theory.IsSatisfiable (⋃ N, stage T N) :=
-    (Theory.isSatisfiable_directed_union_iff (stage_mono T).directed_le).2
-      (stage_satisfiable T hT)
+    (Theory.isSatisfiable_directed_union_iff (stage_mono T).directed_le).2 hStages
   obtain ⟨M⟩ := hU
   have hStage : ∀ N, M ⊨ stage T N := fun N =>
     Theory.Model.mono M.is_model (Set.subset_iUnion (stage T) N)
   have : M ⊨ (relLanguage.lhomWithConstants ℕ).onTheory T :=
     Theory.Model.mono (hStage 0) Set.subset_union_left
-  let K := (Theory.ModelType.of ((relLanguage.lhomWithConstants ℕ).onTheory T) M).reduct (relLanguage.lhomWithConstants ℕ)
-  have hWF : WellFounded (interpretedRel K) := (hT K).1 K.is_model
+  let K := (Theory.ModelType.of ((relLanguage.lhomWithConstants ℕ).onTheory T) M).reduct
+    (relLanguage.lhomWithConstants ℕ)
+  refine ⟨K, fun hWF => ?_⟩
   let f : ℕ → K := fun n =>
     (show M from (relLanguage.con n).term.realize (default : Empty → M))
   have hChain : ∀ n, interpretedRel K (f (n + 1)) (f n) := by
@@ -258,6 +271,56 @@ theorem not_axiomatizable_wellFounded :
     exact h
   obtain ⟨x, ⟨n, rfl⟩, hx⟩ := hWF.has_min (Set.range f) ⟨f 0, 0, rfl⟩
   exact hx (f (n + 1)) ⟨n + 1, rfl⟩ (hChain n)
+
+/-- **Expressivity limit.** No first-order theory in the one-relation language
+has exactly the (nonempty) well-founded interpretations as its models. Uses
+Mathlib's compactness theorem through `isSatisfiable_directed_union_iff`. -/
+theorem not_axiomatizable_wellFounded :
+    ¬ ∃ T : relLanguage.Theory, ∀ (M : Type) [relLanguage.Structure M] [Nonempty M],
+      M ⊨ T ↔ WellFounded (interpretedRel M) := by
+  rintro ⟨T, hT⟩
+  obtain ⟨K, hK⟩ := exists_illFounded_of_stages T (stage_satisfiable T hT)
+  exact hK ((hT K).1 K.is_model)
+
+/-- A descending `R`-chain of length `N` in `M`: `f (n+1)` supports `f n` for
+every `n < N`. -/
+def HasDescendingChain (M : Type) [relLanguage.Structure M] (N : ℕ) : Prop :=
+  ∃ f : ℕ → M, ∀ n < N, interpretedRel M (f (n + 1)) (f n)
+
+/-- A model of `T` with a descending chain of length `N` satisfies stage `N`. -/
+theorem stage_satisfiable_of_chain (T : relLanguage.Theory) (N : ℕ)
+    (M : Type) [relLanguage.Structure M] [Nonempty M] (hM : M ⊨ T)
+    (hChain : HasDescendingChain M N) : (stage T N).IsSatisfiable := by
+  obtain ⟨f, hf⟩ := hChain
+  let : (constantsOn ℕ).Structure M := constantsOn.structure f
+  have : M ⊨ stage T N := by
+    refine Theory.model_iff_subset_completeTheory.2 ?_
+    rintro φ (hφ | ⟨n, hn, rfl⟩)
+    · exact Theory.model_iff_subset_completeTheory.1
+        ((LHom.onTheory_model (relLanguage.lhomWithConstants ℕ) T).2 hM) hφ
+    · change M ⊨ chainSentence n
+      rw [chainSentence, Sentence.Realize, Formula.realize_rel₂]
+      exact hf n hn
+  exact Theory.Model.isSatisfiable M
+
+/-- **Bounded depth.** A first-order theory in this language whose every
+nonempty model is well-founded imposes a uniform finite bound on support depth:
+for some `N`, no model of it has a descending chain of length `N`. So a
+first-order route to well-foundedness in this language must commit to bounded
+depth. -/
+theorem entails_wellFounded_implies_bounded_depth (T : relLanguage.Theory)
+    (hT : ∀ (M : Type) [relLanguage.Structure M] [Nonempty M],
+      M ⊨ T → WellFounded (interpretedRel M)) :
+    ∃ N, ∀ (M : Type) [relLanguage.Structure M] [Nonempty M],
+      M ⊨ T → ¬ HasDescendingChain M N := by
+  by_contra hNo
+  push Not at hNo
+  have hStages : ∀ N, (stage T N).IsSatisfiable := by
+    intro N
+    obtain ⟨M, _, _, hM, hChain⟩ := hNo N
+    exact stage_satisfiable_of_chain T N M hM hChain
+  obtain ⟨K, hK⟩ := exists_illFounded_of_stages T hStages
+  exact hK (hT K K.is_model)
 
 /-- Every first-order consequence of well-foundedness in this language also
 holds in some ill-founded interpretation: the full first-order theory of the
@@ -281,8 +344,9 @@ theorem exists_illFounded_model_of_wellFounded_consequences
 (2) the source sentence is independent of no self-support and (3) of strict
 order; (4) every finite strict-order model has a source; (5) no first-order
 theory in this language has exactly the well-founded interpretations as its
-models. Model-class facts only: not the truth, falsity or metaphysical
-possibility of the premise. -/
+models; (6) any first-order theory in this language all of whose models are
+well-founded bounds descending-chain length uniformly. Model-class facts only:
+not the truth, falsity or metaphysical possibility of the premise. -/
 def SupportPremiseFirstOrderBoundary : Prop :=
   (∀ (World Being : Type) (m : Ontic World Being)
       (supportsEsse : World → Being → Being → Prop) (w₀ : World),
@@ -292,7 +356,12 @@ def SupportPremiseFirstOrderBoundary : Prop :=
   Independent strictTheory sourceSentence ∧
   (∀ (M : Type) [relLanguage.Structure M] [Nonempty M] [Finite M],
       M ⊨ strictTheory → M ⊨ sourceSentence) ∧
-  ¬ ∃ T : relLanguage.Theory, ∀ (M : Type) [relLanguage.Structure M] [Nonempty M],
-      M ⊨ T ↔ WellFounded (interpretedRel M)
+  (¬ ∃ T : relLanguage.Theory, ∀ (M : Type) [relLanguage.Structure M] [Nonempty M],
+      M ⊨ T ↔ WellFounded (interpretedRel M)) ∧
+  ∀ T : relLanguage.Theory,
+    (∀ (M : Type) [relLanguage.Structure M] [Nonempty M],
+      M ⊨ T → WellFounded (interpretedRel M)) →
+    ∃ N, ∀ (M : Type) [relLanguage.Structure M] [Nonempty M],
+      M ⊨ T → ¬ HasDescendingChain M N
 
 end TruthCore.Causality.EsseSupportFirstOrder

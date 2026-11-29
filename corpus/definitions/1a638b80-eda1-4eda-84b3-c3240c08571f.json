@@ -5,5 +5,5 @@
   "definition": "sourceSentence is the relLanguage sentence ∃x ∀y ¬R(y, x). realize_sourceSentence shows that a structure satisfies it exactly when some element has no interpreted R-predecessor; on the support interpretation (realize_source_supportModel_iff) exactly when some being exists at w₀ and satisfies NoExistingSupportAt there.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Logic.FirstOrderFamily.sourceSentence",
-  "note": "Analyst formulation for #2056, attribution deferred. It is the first-order shadow of well-foundedness, not well-foundedness: a well-founded nonempty interpretation satisfies it (realize_source_of_wellFounded), while the two-cycle and the descending ℕ chain show that irreflexivity, and irreflexivity with transitivity, do not decide it."
+  "note": "Analyst formulation for #2056, attribution deferred. It is one first-order consequence of the well-founded model class, not well-foundedness and not the whole first-order theory of that class (which also excludes n-cycles for every n): every nonempty well-founded interpretation satisfies it (realize_source_of_wellFounded), while the two-cycle and the descending ℕ chain show that irreflexivity, and irreflexivity with transitivity, do not decide it."
 }
