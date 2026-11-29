@@ -6,8 +6,8 @@
     "ac5ef31a-e62f-4dc8-866a-148ffbe1359b"
   ],
   "output_statement_id": "bdf0f9bd-0903-4db1-b3ff-747365d5e1ee",
-  "rule": "Finite richness from #1874's recombinationFork, then pair and one-bit richness from #1927's exposureCertificate at k = n+1",
-  "meaning": "At each cutoff, #1874's recombinationFork turns population and one-step recombination into finite richness, and #1927's exposureCertificate turns that into adjacent-pair richness and then both values at n+1. Prefix closure and whole-suffix richness are not used (controls conjunct 3). Not a re-presentation: #1808's single-failure selector has both next values at every cutoff while one-step recombination fails (conjunct 4). Establishes neither premise; the bridge from brute contingency to recombination is open.",
+  "rule": "Instantiate #1927's exposureCertificate conjuncts 5 and 4 at k = n+1 at every cutoff",
+  "meaning": "An every-cutoff instance of 33c7a1c3 (exposureCertificate conjuncts 5 and 4 at k = n+1): population and one-step recombination give adjacent-pair richness and then both values at n+1. Prefix closure and whole-suffix richness are not used (controls conjunct 3). Not a re-presentation: #1808's single-failure selector has both next values at every cutoff while one-step recombination fails (conjunct 4), a non-vacuous witness. Establishes neither premise; the bridge from brute contingency to recombination is open.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

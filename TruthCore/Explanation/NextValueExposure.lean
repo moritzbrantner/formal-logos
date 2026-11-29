@@ -78,15 +78,19 @@ def singleFailureClass (f : Trace) : Prop :=
    (through #1874's finite richness and #1927's pair richness).
 3. Prefix closure is idle: the selector excluding only `on` is populated and
    one-step rich at every cutoff, yet `on` is never admitted, so #1808's own
-   `BothSuccessors` premise and whole-suffix richness both fail for it.
+   `BothSuccessors` premise, whole-suffix richness and prefix closure all
+   fail for it.
 4. Re-presentation probe (#2190) for step 2: #1808's single-failure selector
    is next-value rich (and so satisfies the discipline for every entitlement
    predicate) while one-step recombination fails at every cutoff. So
    next-value richness does not give back the recombination premises.
 5. Nonvacuity: the unrestricted selector satisfies both premises.
-6. Re-presentation probe for step 1: with no claim entitled, the empty
-   selector satisfies the discipline but is not next-value rich, so the
-   discipline does not give back next-value richness. -/
+6. Step 1 is a characterization, not independent support: next-value
+   richness holds exactly when the discipline holds for every entitlement
+   predicate. The converse fails only per instance and only in cheap cases:
+   with nothing entitled the discipline holds of every selector, and it also
+   holds when the entitled set contains a forecast already wrong on every
+   admitted history. -/
 def Controls : Prop :=
   (∀ allowed, NextValueRich allowed →
     ∀ entitled, SelectorStanceDiscipline allowed entitled) ∧
@@ -94,13 +98,14 @@ def Controls : Prop :=
     OneStepRichAtEveryCutoff allowed → NextValueRich allowed) ∧
   (PopulatedAtEveryCutoff notOnClass ∧ OneStepRichAtEveryCutoff notOnClass ∧
     (∀ entitled, ¬ BothSuccessors (selectorStance notOnClass entitled)) ∧
-    ∀ n, ¬ WholeSuffixRich notOnClass n) ∧
+    (∀ n, ¬ WholeSuffixRich notOnClass n) ∧
+    ∀ n, ¬ PrefixClosed notOnClass n) ∧
   (NextValueRich singleFailureClass ∧
     (∀ entitled, SelectorStanceDiscipline singleFailureClass entitled) ∧
     ∀ n, ¬ OneStepRich singleFailureClass n) ∧
   (PopulatedAtEveryCutoff allHistoryClass ∧
     OneStepRichAtEveryCutoff allHistoryClass) ∧
-  (SelectorStanceDiscipline emptyHistoryClass (fun _ => False) ∧
-    ¬ NextValueRich emptyHistoryClass)
+  (∀ allowed, NextValueRich allowed ↔
+    ∀ entitled, SelectorStanceDiscipline allowed entitled)
 
 end TruthCore.Explanation.NextValueExposure

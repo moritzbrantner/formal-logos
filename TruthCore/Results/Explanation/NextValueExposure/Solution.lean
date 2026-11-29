@@ -26,17 +26,20 @@ open TruthCore.Results.Explanation.NoFoundationLawChaos.Adapters (selectorStance
 open TruthCore.Logic.SelfApplication
 
 /-- With both next values admitted, every particular strict claim fails the
-stance's own strict standard. -/
+stance's own strict standard. The forecast half reuses `exposureCertificate`;
+the policy half (the three-action payoff menu) is new. -/
 private theorem strict_fails (allowed : Trace → Prop) (entitled : Claim → Prop)
     (rich : NextValueRich allowed) (c : Claim) :
     ¬ (strictNorm (selectorStance allowed entitled)).standard c := by
   cases c with
   | scientific method n =>
+    -- The forecast half is #1927's `BitRich ↔ ForecastObstruction`
+    -- (`exposureCertificate`, conjunct 2) at k = n+1, for the constant
+    -- record-only estimator that returns the method's value on the record.
     intro guarantee
-    obtain ⟨f, hf, hfv⟩ := rich n (!(method on n))
-    have := guarantee f hf
-    rw [hfv] at this
-    cases h : method on n <;> simp [h] at this
+    exact (TruthCore.Results.Explanation.AdjacentPairContainment.exposureCertificate.2.1
+      allowed n (n+1)).1 (rich n) (fun _ => method on n) (fun _ _ _ => rfl)
+      (fun f hf => guarantee f hf)
   | practical policy n =>
     intro guarantee
     cases h : policy on n with
@@ -153,10 +156,49 @@ private theorem single_not_step (n : Nat) : ¬ OneStepRich singleFailureClass n 
       · omega
       · simp at hgv
 
+/-- Converse of step 1: if the discipline holds for every entitlement
+predicate, both next values are admitted at every cutoff. Entitle the single
+forecast that predicts the missing value; the discipline then forces that
+forecast to be unentitled, a contradiction unless the missing value occurs. -/
+private theorem nextValue_of_discipline (allowed : Trace → Prop)
+    (h : ∀ entitled, SelectorStanceDiscipline allowed entitled) :
+    NextValueRich allowed := by
+  intro n b
+  by_contra missing
+  let c : Claim := .scientific (fun _ _ => !b) n
+  apply (h (· = c)).1 ?_ c rfl
+  intro c' _ hc'
+  subst hc'
+  intro f hf
+  have hne : f (n+1) ≠ b := fun hfb => missing ⟨f, hf, hfb⟩
+  show (!b) = f (n+1)
+  cases b <;> cases hfv : f (n+1) <;> simp_all
+
+/-- Each finite
+prefix of `on` through the record is matched by an admitted `delayedFailure`,
+yet `on` itself is excluded. So the not-on selector is not prefix-closed. -/
+private theorem notOn_not_prefixClosed (n : Nat) : ¬ PrefixClosed notOnClass n := by
+  intro closed
+  apply closed on (prefix_admitted n on (fun _ _ => rfl)) ?_ rfl
+  intro m
+  refine ⟨delayedFailure (max m n + 1), ?_, ?_⟩
+  · refine ⟨prefix_admitted n _ ?_, ?_⟩
+    · intro i hi
+      have : i < max m n + 1 := by omega
+      simp [delayedFailure, this]
+    · intro hon
+      have := congrFun hon (max m n + 1)
+      simp [delayedFailure, on] at this
+  · intro t ht
+    have : t < max m n + 1 := by omega
+    simp [delayedFailure, on, this]
+
 theorem controls : Controls := by
   refine ⟨discipline_of_nextValue, nextValue_of_recombination,
-    ⟨?_, notOn_step, ?_, ?_⟩, ⟨fun n b => single_rich n b, ?_, single_not_step⟩,
-    ⟨?_, ?_⟩, ⟨?_, ?_⟩⟩
+    ⟨?_, notOn_step, ?_, ?_, notOn_not_prefixClosed⟩,
+    ⟨fun n b => single_rich n b, ?_, single_not_step⟩,
+    ⟨?_, ?_⟩, fun allowed => ⟨fun rich entitled => discipline_of_nextValue allowed rich entitled,
+      nextValue_of_discipline allowed⟩⟩
   · exact fun n => ⟨_, cut_admitted n⟩
   · intro entitled both
     exact (both 0).1.2 rfl
@@ -169,9 +211,5 @@ theorem controls : Controls := by
       (fun n b => single_rich n b) entitled
   · exact fun n => (TruthCore.Results.Explanation.NoFoundationLawChaos.recombinationFork.2.2.2.2.1 n).1
   · exact fun n => (TruthCore.Results.Explanation.NoFoundationLawChaos.recombinationFork.2.2.2.2.1 n).2.1
-  · exact ⟨fun _ c h => h, fun ⟨_, h⟩ => h.elim⟩
-  · intro rich
-    obtain ⟨f, hf, _⟩ := rich 0 true
-    exact hf.2
 
 end TruthCore.Results.Explanation.NextValueExposure

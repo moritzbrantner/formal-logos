@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "eedb8731-8d03-4a54-ae23-09ccd058a169",
-  "note": "Tests which inputs the stance discipline needs: next-value richness suffices, prefix closure is idle, and the conclusion holds of a selector without one-step recombination, so the composition does not restate its conclusion."
+  "note": "Tests which inputs the stance discipline needs: next-value richness is exactly the discipline for every entitlement predicate, prefix closure is idle, and the discipline holds of a selector without one-step recombination, so the recombination premises are strictly stronger than the conclusion."
 }
