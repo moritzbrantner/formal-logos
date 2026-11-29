@@ -181,7 +181,16 @@ eliminated by the results above.
 
 The Challenge and vocabulary were committed at `457c4ff16` before Solution
 work. The canonical proof-discovery sweep found no errors or likely
-transcriptions and left all targets unresolved. The focused Solution build
-passes. Final binding, Comparator/NanoDa, full-library checks, independent
-semantic review and delivered-head CI are recorded in the owning attempt
-and PR as they complete. The investigation remains independent and unmerged.
+transcriptions and left all targets unresolved. The focused Solution build,
+all seven affected bindings, and all seven Comparator checks pass; each
+Comparator run also passed independent NanoDa verification. The advisory
+finite countermodel command cannot translate the higher-order frame field
+`A.exist : B → F`; this is an unsupported search, not a no-countermodel result.
+The explicit finite and infinite controls above are checked in Lean.
+
+Fresh independent semantic review accepted the complete substantive draft at
+`189542798a526cd0ba47ff17393f0bb977ed21c0` after a prose repair restored
+selected-token nonemptiness in one description and corrected two placement
+labels. No logical definition or theorem changed. Full-library checks,
+preflight and delivered-head CI are recorded in the owning attempt and PR as
+they complete. The investigation remains independent and unmerged.
