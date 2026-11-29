@@ -1,0 +1,12 @@
+{
+  "id": "a1329dc8-d6c6-4869-8262-cdcf4961d932",
+  "label": "The truth/being agreement entails the one-way comparison (inference)",
+  "input_statement_ids": [
+    "5a948c37-a0c3-5438-87e6-b797b529f76e"
+  ],
+  "output_statement_id": "568508e2-fe43-438c-9e73-963eede09394",
+  "rule": "Keep the right-to-left direction of the comparative biconditional",
+  "meaning": "Strength order registration: the full agreement says that one thing is more true than another exactly when it is more a being; its right-to-left direction is the one-way comparison. Application only; it establishes neither. Strictness: control 1.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

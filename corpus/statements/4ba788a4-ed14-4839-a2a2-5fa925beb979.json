@@ -1,0 +1,14 @@
+{
+  "id": "4ba788a4-ed14-4839-a2a2-5fa925beb979",
+  "label": "Populated controls isolate locality, detectability and proper support",
+  "paraphrase": "Three pair-factor omission controls keep a real presented whole and real proper factors. A left-only response leaves the right factor undetected despite correct locality. The AND/OR responses detect both factors while an alleged left-only support violates locality. Whole-state support supplies locality and detection but violates the proper-support restriction. In each case support coverage fails. These show each named step needs its displayed extra premise in this derivation, not that the whole package is logically weakest.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.Control.OmissionControls",
+  "definition_ids": [
+    "31556747-5d71-4223-8608-617245f7129e",
+    "534996d6-d588-48a3-a66e-66e79bcc3804",
+    "3d9140cf-f85a-4cb4-91de-4e527094580a",
+    "353e6902-48bd-43df-94d2-f1f3eafed5ad",
+    "b967801c-c2c0-4a4d-a07b-aebcbdfdc7cf",
+    "baf5c3e0-e928-479e-8510-4e5c1618a603"
+  ]
+}

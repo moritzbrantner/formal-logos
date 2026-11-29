@@ -1,0 +1,25 @@
+{
+  "id": "5e3f4831-207d-4fff-ae48-c414e06a01c3",
+  "label": "Actuality: every constituent actual at a world versus pure act",
+  "term": "actuality of a bearer (fully actual)",
+  "term_label": "CONSTITUENT_ACTUALITY",
+  "sense_definition_ids": [
+    "c9c7351a-bff1-4f3c-ae63-ad342fe9011e",
+    "a49e4cf1-ca4f-5519-9724-892af257cedb"
+  ],
+  "resolution": "CONSTITUENT_ACTUALITY_1 (AllConstituentsActualAt) is factive: each represented real constituent's actuality fact holds at the selected world. CONSTITUENT_ACTUALITY_2 (PureAct) is the absence of potency in any respect. The first does not imply the second: the ordinary pair-factor whole of ordinaryControls has all its constituents actual in the reused factive arena while being composite, and nothing in it excludes reception or potency. The actualization-constituency arguments use only the first sense, and only in that control, to show that simultaneous actuality is no evidence of simplicity; no argument there passes to pure act. The factive sense corresponds to the having-in-act reading ACTUALIZED_THROUGH_1 of a409105e-8389-46ce-b14b-bebbc2864198 (x has r in act and has being), not to its act reading ACTUALIZED_THROUGH_2, on which esse is the act by which r is actual; the constituency arguments make no claim in that second sense either.",
+  "senses": [
+    {
+      "id": "7bb7f1e0-62d8-4ac8-9290-1320c022fe5d",
+      "label": "CONSTITUENT_ACTUALITY_1",
+      "definition_id": "c9c7351a-bff1-4f3c-ae63-ad342fe9011e",
+      "lean_declaration": "TruthCore.Causality.ActualizationConstituency.AllConstituentsActualAt"
+    },
+    {
+      "id": "d19b6ef5-eebf-474c-a23e-a0248f7d78c2",
+      "label": "CONSTITUENT_ACTUALITY_2",
+      "definition_id": "a49e4cf1-ca4f-5519-9724-892af257cedb",
+      "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.PureAct"
+    }
+  ]
+}

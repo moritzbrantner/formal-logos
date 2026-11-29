@@ -1,0 +1,15 @@
+{
+  "id": "6b483e8a-c8bb-44a0-9249-5432acd3484d",
+  "label": "Opposed tasks fix a factual condition while finer content needs more data",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "7c882d8d-e12b-49a9-bd2f-4507c7959d4b",
+  "inference_ids": [
+    "d1a9b020-67a3-4dc3-bf9e-81f6932ef4fb"
+  ],
+  "meaning": "Compile the existing positive two-task construction and finer-content test. Reuse CorrectionCriterion.characterization: the named equal-data worlds falsify fiber invariance for the finer norm, while explicit classifiers establish the coarse and enriched cases. Supplied correctness is not justified by factorization.",
+  "definition_ids": [
+    "42327ce3-b72b-4b1e-82a4-e16b0bfa25a8",
+    "a6e1ef95-8138-5cfc-8fe2-1202ba3b9a5c",
+    "c55a331f-ff13-4dc1-9f85-0cd5b92822e7"
+  ]
+}

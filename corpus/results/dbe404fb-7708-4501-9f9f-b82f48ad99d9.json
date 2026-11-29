@@ -1,0 +1,11 @@
+{
+  "id": "dbe404fb-7708-4501-9f9f-b82f48ad99d9",
+  "label": "Soundness transfers satisfiability; coverage supplies the converse",
+  "argument_id": "8d896f97-1e07-4380-a54f-23f13a93942c",
+  "challenge_module": "TruthCore.Results.Causality.SemanticGrounding.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SemanticGrounding.Solution",
+  "theorem": "TruthCore.Results.Causality.SemanticGrounding.realizationAndControls",
+  "comparator_config": "results/dbe404fb-7708-4501-9f9f-b82f48ad99d9/comparator.json",
+  "status": "solution-present",
+  "description": "Transport the supplied situation witness along the explicit accessible realization map; use coverage only in the converse. Check populated source/effect controls and the separately disclosed empty-description omission. Mathematical representation and metaphysical realization are never identified by the type."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "7081a362-b344-4763-9919-65f3a8eacf9a",
+  "label": "Coverage of accessible realizations by modeled situations",
+  "term": "coverage of accessible realizations by modeled situations",
+  "basis": "stipulative",
+  "definition": "Every realized condition at a world accessible from the designated standpoint has some representing situation where that same content holds. This is an additional coverage premise, independent of the soundness of the forward map. Empty representation can be sound vacuously while omitting a real condition available in the supplied frame.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.RealizationCoverage",
+  "note": "Analyst formulation, attribution deferred. The empty omission is disclosed and paired with an inhabited positive control. It is not evidence that a genuine intellect lacks content; neither necessary existence nor source self-knowledge by itself supplies coverage of all possible beings."
+}

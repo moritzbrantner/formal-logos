@@ -4,7 +4,7 @@ Challenge generated from a Solution module (owner decision 2026-11-07).
 
     python3 scripts/argument_batch.py records SPEC.toml [--write] [--fix]
     python3 scripts/argument_batch.py records --check SPEC.toml...
-    python3 scripts/argument_batch.py challenge SOLUTION.lean THEOREM... [--write]
+    python3 scripts/argument_batch.py challenge SOLUTION.lean [THEOREM...] [--spec SPEC.toml] [--write]
     python3 scripts/argument_batch.py map MAP.toml [--mermaid]
 
 `map` checks an exploration map (explorations/*.toml): the whole argument DAG
@@ -46,8 +46,14 @@ differ only in JSON spelling (e.g. `\\u` escapes) count as unchanged.
 file next to it: `public import` becomes `import`, `module` and
 `@[expose] public section` are dropped, `open` lines and the namespace are kept,
 only the named theorems are kept, and each keeps its exact signature with the
-proof replaced by `sorry`. Every other declaration of the Solution (helper
-lemmas, sections, controls proofs not named) is omitted.
+proof replaced by `sorry`. A name is the one written after `theorem` (every
+declaration so written is kept) or a name qualified by enclosing namespaces,
+fully or relative to an outer one, which selects that declaration only. Every other declaration of the Solution (helper
+lemmas, sections, controls proofs not named) is omitted, with its doc comment.
+`--spec` also keeps every `theorem` and `comparator_theorems` companion of the
+spec, each resolved below `batch.results` as its Comparator config names it;
+without it, a committed spec for the Solution that names a theorem left
+out draws a warning (#2176).
 
 The spec format:
 
@@ -281,10 +287,15 @@ def record_path(existing: dict[str, tuple[Path, dict]], directory: str, record_i
     return existing.get(record_id, (CORPUS / directory / f"{record_id}.json",))[0]
 
 
-def identity(record_id: str, label: str, existing: dict[str, tuple[Path, dict]]) -> dict:
-    """id, label and (for a migrated record) legacy_id, as the record has them."""
+def identity(record_id: str, label: str, existing: dict[str, tuple[Path, dict]],
+             spec_label: str | None = None) -> dict:
+    """id, label and (for a migrated record) legacy_id.
+
+    An explicit `label` of the spec (`spec_label`) wins over the stored one, so
+    a corrected spec label reaches an existing record (#2176); without one the
+    record keeps its label, and a new record takes `label`."""
     old = existing.get(record_id, (None, {}))[1]
-    out = {"id": record_id, "label": old.get("label", label)}
+    out = {"id": record_id, "label": spec_label or old.get("label", label)}
     if "legacy_id" in old:
         out["legacy_id"] = old["legacy_id"]
     return out
@@ -307,7 +318,8 @@ def build_records(spec: dict, write: bool) -> list[str]:
 
     for s in spec.get("statement", []):
         sid = handles.ref("statement", s["id"])
-        record = {**identity(sid, s.get("label") or s["id"], existing["statements"]), "paraphrase": s["paraphrase"]}
+        record = {**identity(sid, s.get("label") or s["id"], existing["statements"], s.get("label")),
+                  "paraphrase": s["paraphrase"]}
         if "lean" in s:
             record["lean_declaration"] = lean_name(batch, s["lean"])
         if s.get("definitions"):
@@ -339,7 +351,8 @@ def build_records(spec: dict, write: bool) -> list[str]:
     table = sense_table()
     for a in expanded:
         aid = handles.ref("argument", a["id"])
-        label = existing["arguments"].get(aid, (None, {}))[1].get("label") or a.get("label") or a["id"]
+        stored_label = existing["arguments"].get(aid, (None, {}))[1].get("label")
+        label = a.get("label") or stored_label or a["id"]
         premises = refs("statement", a["premises"])
         conclusion = handles.ref("statement", a["conclusion"])
         ids = premises + [conclusion]
@@ -353,10 +366,15 @@ def build_records(spec: dict, write: bool) -> list[str]:
         old_argument = existing["arguments"].get(aid, (None, {}))[1]
         iid = (old_argument.get("inference_ids") or [None])[0] or handles.get("inference", f"{label} (inference)",
                                                                                f"{label} (inference)")
-        inference = {**identity(iid, f"{label} (inference)", existing["inferences"]),
+        # The inference label follows a corrected argument label when it was
+        # derived from the stored one; a hand-given inference label stays.
+        stored_inference = existing["inferences"].get(iid, (None, {}))[1].get("label")
+        inference_label = (f"{label} (inference)" if a.get("label") and stored_inference == f"{stored_label} (inference)"
+                           else None)
+        inference = {**identity(iid, f"{label} (inference)", existing["inferences"], inference_label),
                      "input_statement_ids": premises, "output_statement_id": conclusion, "rule": a["rule"],
                      "meaning": a["meaning"], "assumption_statement_ids": [], "discharged_statement_ids": []}
-        argument = {**identity(aid, label, existing["arguments"]), "premise_statement_ids": premises,
+        argument = {**identity(aid, label, existing["arguments"], a.get("label")), "premise_statement_ids": premises,
                     "conclusion_statement_id": conclusion, "inference_ids": [iid], "meaning": a["meaning"]}
         if a["term_senses"]:
             argument["term_senses"] = a["term_senses"]
@@ -424,7 +442,7 @@ def build_records(spec: dict, write: bool) -> list[str]:
 
     for r in spec.get("relation", []):
         rel_id = handles.get("relation", r["id"], r.get("label"))
-        record = {**identity(rel_id, r.get("label") or r["id"], existing["relations"]),
+        record = {**identity(rel_id, r.get("label") or r["id"], existing["relations"], r.get("label")),
                   "subject_kind": r["subject_kind"], "subject_id": handles.ref(r["subject_kind"], r["subject_id"]),
                   "predicate": r["predicate"], "object_kind": r["object_kind"],
                   "object_id": handles.ref(r["object_kind"], r["object_id"])}
@@ -508,6 +526,49 @@ def fix_disambiguations(spec: dict) -> int:
 DECL = re.compile(r"^(?:private\s+|protected\s+)?(theorem|lemma|def|abbrev|instance|structure|inductive)\s+(\S+)")
 
 
+def full_name(namespaces: list[str], name: str) -> str:
+    """The declared name of `name`, written inside `namespaces` (outermost
+    first): Lean prefixes the enclosing namespaces unless it is `_root_.`."""
+    if name.startswith("_root_."):
+        return name[len("_root_."):]
+    return ".".join([*namespaces, name])
+
+
+def names_declaration(requested: str, written: str, declared: str) -> bool:
+    """Whether a requested theorem name denotes a declaration written as
+    `written` and declared as `declared`: the name written after `theorem`
+    (bare names, as Challenges have always been generated), the declared name,
+    or a dotted suffix of it (a name relative to an enclosing namespace, as a
+    spec's `theorem` is relative to `batch.results`)."""
+    return requested in (written, declared) or declared.endswith("." + requested)
+
+
+def declared_theorems(solution: str) -> list[tuple[str, str]]:
+    """The `(written, declared)` names of the Solution's top-level theorems and
+    lemmas, read as `challenge_text` reads them (doc comments skipped whole)."""
+    lines = solution.splitlines()
+    found: list[tuple[str, str]] = []
+    namespaces: list[str] = []
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if line.startswith(("/-!", "/--")):
+            j = i
+            while j < len(lines) and "-/" not in lines[j][3 if j == i else 0:]:
+                j += 1
+            i = j + 1
+            continue
+        m = DECL.match(line)
+        if m and m.group(1) in ("theorem", "lemma"):
+            found.append((m.group(2), full_name(namespaces, m.group(2))))
+        elif line.startswith("namespace "):
+            namespaces.append(line.split()[1])
+        elif line.startswith("end ") and namespaces and line.split()[1] == namespaces[-1]:
+            namespaces.pop()
+        i += 1
+    return found
+
+
 def challenge_text(solution: str, theorems: list[str]) -> str:
     lines = solution.splitlines()
     header, body = [], []
@@ -522,13 +583,16 @@ def challenge_text(solution: str, theorems: list[str]) -> str:
             body.append(line)
     out, i, kept = [], 0, set()
     namespaces: list[str] = []
+    doc: tuple[int, int] | None = None  # out[start:end] is the last top-level doc comment
     while i < len(body):
         line = body[i]
-        if line.startswith("/-!"):
-            # module docstring: copy verbatim up to its closing -/
+        if line.startswith(("/-!", "/--")):
+            # module docstring or doc comment: copy verbatim up to its closing -/
             j = i
             while j < len(body) and "-/" not in body[j][3 if j == i else 0:]:
                 j += 1
+            if line.startswith("/--"):
+                doc = (len(out), len(out) + len(body[i:j + 1]))
             out.extend(body[i:j + 1])
             i = j + 1
             continue
@@ -541,22 +605,19 @@ def challenge_text(solution: str, theorems: list[str]) -> str:
                 j += 1
             block = body[i:j]
             # drop a preceding doc comment unless the declaration is kept
-            if m.group(1) in ("theorem", "lemma") and m.group(2) in theorems:
+            declared = full_name(namespaces, m.group(2))
+            matched = [name for name in theorems if names_declaration(name, m.group(2), declared)]
+            if m.group(1) in ("theorem", "lemma") and matched:
                 text = "\n".join(block)
                 head = text.split(":=", 1)[0].rstrip()
                 out.append(f"{head} := by\n  sorry")
-                kept.add(m.group(2))
+                kept.update(matched)
             else:
-                while out and (out[-1].startswith(("/--", " ", "-/")) or out[-1].endswith("-/")) \
-                        and any(o.startswith("/--") for o in out[-6:]):
-                    # remove the doc comment attached to an omitted declaration
-                    k = len(out) - 1
-                    while k >= 0 and not out[k].startswith("/--"):
-                        k -= 1
-                    if k < 0:
-                        break
-                    del out[k:]
-                    break
+                # remove the doc comment attached to an omitted declaration,
+                # however many lines it spans (#2176)
+                if doc is not None and doc[1] == len(out):
+                    del out[doc[0]:]
+                    doc = None
             i = j
             continue
         if line.startswith("namespace "):
@@ -573,6 +634,64 @@ def challenge_text(solution: str, theorems: list[str]) -> str:
         raise SystemExit(f"theorems not found in the Solution: {sorted(missing)}")
     text = "\n".join(header) + "\n\n" + "\n".join(out).strip() + "\n"
     return re.sub(r"\n{3,}", "\n\n", text)
+
+
+def spec_theorems(spec: dict) -> list[str]:
+    """Every theorem a spec's Comparator configs name: each argument's (or
+    sense case's) `theorem` and its `comparator_theorems` companions."""
+    names: list[str] = []
+    for a in spec.get("argument", []):
+        for case in [a, *a.get("cases", {}).values()]:
+            for name in [case.get("theorem"), *case.get("comparator_theorems", [])]:
+                if name and name not in names:
+                    names.append(name)
+    return names
+
+
+def solution_module(solution: Path) -> str | None:
+    try:
+        return ".".join(solution.resolve().relative_to(ROOT).with_suffix("").parts)
+    except ValueError:  # outside the repository: no committed spec names it
+        return None
+
+
+def specs_for(module: str) -> list[Path]:
+    """Committed specs whose `batch.results` Solution is `module`."""
+    return [path for path in sorted((ROOT / "specs").glob("*.toml"))
+            if f"{tomllib.loads(path.read_text()).get('batch', {}).get('results')}.Solution" == module]
+
+
+def challenge_theorems(solution: Path, named: list[str], spec_path: Path | None) -> list[str]:
+    """The theorems a Challenge keeps: those named, plus (#2176) every theorem
+    and Comparator companion of `--spec`. Without `--spec`, a committed spec for
+    this Solution whose theorems are not all named draws a warning, since the
+    Comparator config would name a theorem the Challenge lacks."""
+    module = solution_module(solution)
+    if spec_path is not None:
+        spec = tomllib.loads(spec_path.read_text())
+        if f"{spec['batch']['results']}.Solution" != module:
+            raise SystemExit(f"{spec_path}: batch.results is {spec['batch']['results']}, not the module of {solution}")
+        # A spec's names are relative to `batch.results`, as its Comparator
+        # configs name them; qualified, they match only that declaration.
+        qualified = [f"{spec['batch']['results']}.{name}" for name in spec_theorems(spec)]
+        return named + [name for name in qualified if name not in named]
+    declarations = declared_theorems(solution.read_text())
+
+    def covered(name: str) -> bool:
+        """Whether a declaration the spec name denotes is also named here."""
+        return any(names_declaration(name, written, declared)
+                   and any(names_declaration(n, written, declared) for n in named)
+                   for written, declared in declarations)
+
+    for path in specs_for(module):
+        spec = tomllib.loads(path.read_text())
+        missing = [name for name in spec_theorems(spec)
+                   if name not in named and not covered(f"{spec['batch']['results']}.{name}")]
+        if missing:
+            print(f"warning: {path.relative_to(ROOT)} names {', '.join(missing)} for this Solution's Comparator "
+                  f"configs but they were not named here; pass --spec {path.relative_to(ROOT)} to keep them",
+                  file=sys.stderr)
+    return named
 
 
 def check_map(path: Path, mermaid: bool, *, allow_materialized_nodes: bool = False) -> int:
@@ -645,7 +764,9 @@ def main() -> int:
                          help="write nothing; fail if regenerating any given spec would change a file")
     challenge = sub.add_parser("challenge")
     challenge.add_argument("solution")
-    challenge.add_argument("theorems", nargs="+")
+    challenge.add_argument("theorems", nargs="*")
+    challenge.add_argument("--spec", type=Path,
+                           help="also keep every theorem and comparator_theorems companion of this spec")
     challenge.add_argument("--write", action="store_true")
     exploration = sub.add_parser("map")
     exploration.add_argument("map")
@@ -671,7 +792,10 @@ def main() -> int:
             return fix_disambiguations(spec)
         return 0
     solution = Path(args.solution).resolve()
-    text = challenge_text(solution.read_text(), args.theorems)
+    theorems = challenge_theorems(solution, args.theorems, args.spec)
+    if not theorems:
+        parser.error("challenge needs theorem names or --spec")
+    text = challenge_text(solution.read_text(), theorems)
     target = solution.with_name("Challenge.lean")
     if args.write:
         target.write_text(text)

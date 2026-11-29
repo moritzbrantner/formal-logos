@@ -1,0 +1,83 @@
+{
+  "id": "10c7a5c6-d6d4-4ba8-ae85-f95457260c1b",
+  "label": "Test noncognitive semantic grounding against source intellect without simplicity",
+  "date": "2026-11-29",
+  "statement_ids": [
+    "d1fb6414-976e-4833-908d-17787cca2502",
+    "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+    "29818edd-9f5a-5414-baa2-9a7d0c8abf18",
+    "4187ac3c-16f7-546c-b855-ddc819ff8b2c",
+    "5b175722-716d-4bf1-ac08-b37015608fcd",
+    "4e71b228-9522-4b17-a0ff-ac2b4a2b638d",
+    "7c882d8d-e12b-49a9-bd2f-4507c7959d4b",
+    "cec7ff09-ea2d-4b1f-962f-55a7ed138c40",
+    "3c8daf9c-99dc-48ec-ae79-dc8f43da34cd",
+    "e8796050-097a-49c2-811e-cd6d7a8512b5",
+    "c5d82b97-7f2a-4b44-a49b-1f21bb032d0e"
+  ],
+  "kind": "derivation",
+  "outcome": "blocked",
+  "summary": "Attempted a route from semantic and evaluative explanatory adequacy to source intellect while granting the strongest A4 source-nature account and non-composing intrinsic modes of PR-2187 and retaining PR-2192’s object/apprehension distinction. The Lean controls distinguish uniform function-derived truth conditions from full content identity, compile the existing approach/avoid mechanism and its finer-content omission through CorrectionCriterion.characterization, locate intrinsic, natural relational and interpretive selectors without conflating externalism with interpretation, and separate mathematical satisfiability from sound and covering realization maps. The source control composes the new singleton fiber with the prior actual cognitive recipient, source-owned content and objective exemplar eminence; the same displayed productive framework permits either source-uptake assignment. The value control keeps positive rank-sensitive giving while exposing the independent evaluative constitution premise. These are interpreted structural controls, not metaphysical realizations or new proofs of the inherited A4 comparison. Definitional interface equivalences and the classical locus classification add no substantive warrant. Contrastive adequacy motivates discriminatory grounds but does not itself identify them with apprehension; original meaning and positive-perfection preservation require the stated same-source bridges. The broader adequacy-to-intellect derivation remains blocked. Neither a universal defeat of noncognitive grounding, a demonstrated emergence mechanism, nor equal overall warrant for the rivals is claimed. The independent note preserves primary consultation, exact implication limits, candidate warrants and reopening conditions; no simplicity exclusion or will-versus-chance reopening is used. Independent review accepted the qualified synthesis after correcting two necessity wordings: global content extensionality is a sufficient condition, and soundness and coverage establish different directions. The repair changed comments and labels only, leaving every frozen proposition, Challenge and Solution proof unchanged. All seven results passed binding, Comparator and NanoDa. The computed root-premise frontier is unchanged. A later independent semantic challenge returned REPAIR with no P1: the normative result was relabelled to what its type proves (value constitution uniquely fixes the weight order and excludes its reverse), each of the five remaining tests relations now says which aspect of the recognition or cognition bridge it tests topically, the two general laws (functional determinacy and realization transfer) are placed by connection plans naming the missing stand-in adapter instead of tests relations, and the source control records its consumer-locus reading.",
+  "blocker": "An independently warranted content-individuation or positive-perfection-preservation principle must require the same necessary source’s actual apprehension and exclude the strongest essential-function A4 account under equal explanatory standards. Objective modality, value constitution and metaphysical realization of either account remain explicit application obligations.",
+  "evidence": [
+    "PR-2187",
+    "PR-2192",
+    "0590fe21-edb9-5915-9837-62560c8f40e2",
+    "e17ae351-c0ac-4c4d-a781-f71b7b19c2a7",
+    "8f18abfc-2c59-4177-ab6b-85ede43ca8af",
+    "870e9a57-bd71-4005-b944-f3624d501e15",
+    "afd3ffd6-10b6-494e-a1a6-9d840376f648",
+    "b6aa3394-24fa-4ae8-a597-e78b72f8fdbe",
+    "dbe404fb-7708-4501-9f9f-b82f48ad99d9",
+    "b828daeb-0b37-48d4-8cab-546bc46a836b",
+    "PR-2249"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "openai",
+      "model": "GPT-6 Astra Pro",
+      "date": "2026-11-29"
+    },
+    {
+      "role": "review",
+      "provider": "openai",
+      "model": "GPT-6 Astra Pro",
+      "date": "2026-11-29",
+      "pr": "PR-2249"
+    },
+    {
+      "role": "repair",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-29",
+      "pr": "PR-2249"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-11-29",
+    "statement_ids": [
+      "d1fb6414-976e-4833-908d-17787cca2502",
+      "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+      "29818edd-9f5a-5414-baa2-9a7d0c8abf18",
+      "4187ac3c-16f7-546c-b855-ddc819ff8b2c",
+      "5b175722-716d-4bf1-ac08-b37015608fcd",
+      "4e71b228-9522-4b17-a0ff-ac2b4a2b638d",
+      "7c882d8d-e12b-49a9-bd2f-4507c7959d4b",
+      "cec7ff09-ea2d-4b1f-962f-55a7ed138c40",
+      "3c8daf9c-99dc-48ec-ae79-dc8f43da34cd",
+      "e8796050-097a-49c2-811e-cd6d7a8512b5",
+      "c5d82b97-7f2a-4b44-a49b-1f21bb032d0e"
+    ],
+    "scope": "The independent semantic-grounding adequacy test for the strongest source-nature A4 rival and an intellectual source, including the seven new structural laws and controls. Recognition, source cognition and the root intellect conclusion are assessed only through this bounded investigation; other routes retain their own assessments.",
+    "assessment": "Uniform independently specified functions can determine admitted truth conditions. Additional content extensionality is one sufficient identity condition, and explicit intrinsic selectors or enriched evidence remove the displayed finer-content omissions. Soundness, coverage and objective value constitution impose separate interpretation obligations. The new singleton fiber composes with source-owned specification, actual production of a cognitive recipient and the inherited objective exemplar account while source uptake remains separate. These controls sharpen what the grounds must distinguish; they do not establish actual noncognitive realization, strong emergence, source intellect or equal overall warrant. The general transition to the same source’s apprehension still requires recognition or positive-perfection preservation warrant. No simplicity exclusion or will-versus-chance reopening is used.",
+    "next_test": "Seek an independently warranted content-individuation or positive-perfection-preservation principle that reaches the same necessary source’s actual apprehension and excludes the strongest essential-function A4 account under the same explanatory demands as the intellectual account. Distinguish its effects on truth conditions, finer content, objective possibility, evaluative authority and uptake; do not count definitional inclusion as warrant.",
+    "note": "docs/notes/noncognitive-semantic-grounding.md#independent-review-and-delivery-2026-11-29",
+    "reviewed_revision": "808c2dd165cf3a7fba28f84d32d1ec6082a801cd",
+    "review": "accepted_qualified",
+    "publication": "published",
+    "evidence": "PR-2249. A fresh independent semantic challenger read the complete actual definitions, frozen Challenge, Solution, corpus links, inherited witnesses and narrative, with primary-source passage checks. Initial review accepted the central scope but requested two necessary-condition wording repairs. A narrow recheck accepted the repaired delivery with no open P1/P2 findings, verifying remote808c2dd165cf3a7fba28f84d32d1ec6082a801cd and localebf48a0ad054a24665e9e203f759583ddf3bd120 share tree072593e87206152297cf742b2ee302649c03bffd. All theorem bodies and frozen propositions are unchanged from the mechanically verified delivery. Review accepts the qualified research findings, not the metaphysical truth of either foundation. The PR remains a draft and is not merged.",
+    "supersedes": "None. This is an independently scoped investigation; no earlier assessment, concurrent investigation or pure-perfection route is reconciled or displaced."
+  }
+}

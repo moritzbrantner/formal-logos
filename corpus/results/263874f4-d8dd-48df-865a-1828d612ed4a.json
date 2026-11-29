@@ -1,0 +1,11 @@
+{
+  "id": "263874f4-d8dd-48df-865a-1828d612ed4a",
+  "label": "The truth/being agreement entails the one-way comparison",
+  "argument_id": "c51f5276-541b-4d55-9647-4287c038ae97",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MostTrueOneWayBridge.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MostTrueOneWayBridge.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MostTrueOneWayBridge.oneWayOfAsToBeingSoToTruth",
+  "comparator_config": "results/263874f4-d8dd-48df-865a-1828d612ed4a/comparator.json",
+  "status": "solution-present",
+  "description": "Strength order registration: the full agreement says that one thing is more true than another exactly when it is more a being; its right-to-left direction is the one-way comparison. Application only; it establishes neither. Strictness: control 1."
+}

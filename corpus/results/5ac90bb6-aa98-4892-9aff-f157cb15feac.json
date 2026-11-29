@@ -1,0 +1,11 @@
+{
+  "id": "5ac90bb6-aa98-4892-9aff-f157cb15feac",
+  "label": "Test inferential truth preservation and the active recommendation port together",
+  "argument_id": "13445c23-2de0-4b8d-8caa-9cfbfae2ae54",
+  "challenge_module": "TruthCore.Results.Causality.SuppliedInference.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SuppliedInference.Solution",
+  "theorem": "TruthCore.Results.Causality.SuppliedInference.protocol",
+  "comparator_config": "results/5ac90bb6-aa98-4892-9aff-f157cb15feac/comparator.json",
+  "status": "solution-present",
+  "description": "The truth-preservation component directly reuses MatchedRecommendation.truthPreserved, not a new validity argument. The composed routing calculation agrees at every natural input while the two port interventions distinguish mediation from bypass. No truth condition, personal ownership or apprehension is derived from the equality of output functions."
+}

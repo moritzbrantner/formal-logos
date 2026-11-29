@@ -1,0 +1,11 @@
+{
+  "id": "4e71b228-9522-4b17-a0ff-ac2b4a2b638d",
+  "label": "Fixed functions admit unique truth sets but distinct finer content tags",
+  "paraphrase": "The fixed single-function profile admits exactly false as an extensional content. Over Bool-pair contents it admits both (false,false) and (false,true), so content extensionality and singleton determinacy fail. Adding the intrinsic tag selector yields exactly (false,mode). A fixed two-function consumer admits both contrary Boolean contents and fails function uniformity. All displayed fibers are inhabited. The uninterpreted second tag is a structural omission, not a demonstration of metaphysically distinct thoughts.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.Control.ContentControls",
+  "definition_ids": [
+    "c55a331f-ff13-4dc1-9f85-0cd5b92822e7",
+    "0a5b0a51-83f9-4aaf-8eb4-9f8b06d2dc46",
+    "33241bb8-6ea2-4b65-8403-834a068f4767"
+  ]
+}

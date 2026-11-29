@@ -1,0 +1,9 @@
+{
+  "id": "2dfdaa84-0b45-4fbc-a94b-76629b9a3584",
+  "label": "Evaluation distinguishes indices by their profiles",
+  "term": "index faithfulness",
+  "basis": "stipulative",
+  "definition": "For any fixed realizer, two indices giving equal responses at every configuration are equal. This injectivity of profiles is a separate constraint; redundant names can violate it. It supplies the reverse direction of the role-index audit, not warrant for uniformity.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.IndexFaithful",
+  "note": "Stipulative analyst formulation, attribution deferred (docs/notes/actualization-constituency-grounds.md). Stipulated to give the role-index audit its reverse direction. A source would supply it by holding that formal or relational respects of one act are individuated by what they yield, as some accounts of virtual distinction do; its application to an intellectual act or a noncognitive derivative mode is OPEN."
+}
