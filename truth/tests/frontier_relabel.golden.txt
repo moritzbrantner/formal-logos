@@ -1,0 +1,16 @@
+premise delta for ROOT [10000001]: BASE -> working tree
+verified support alternatives added:
+  K validity [10000003] <- Tautology (stronger bare leaf) [10000002]
+added (bare):
+  Tautology (stronger bare leaf) [10000002]
+moved (bare -> closed):
+  K validity [10000003] (proved)
+  Defended premise [10000006] (alternatives_refuted)
+  Control consequence [10000008] (via_transcription)
+closed via transcription from an open leaf (relabeling, not discharge: rule (d) carries a closure that rests on open premises):
+  Frame validity [10000004] (bare -> closed): transcription step 2 [30000002] from K validity [10000003]; rests on open premises: Tautology (stronger bare leaf) [10000002] (bare)
+  Theory consequence [10000005] (bare -> closed): transcription step 3 [30000003] from Frame validity [10000004]; rests on open premises: Tautology (stronger bare leaf) [10000002] (bare)
+route dependency changes:
+  step 1 [20000001]: verified -> verified
+    - Control consequence [10000008]
+diagnostic (scale, not progress): distinct verified support alternatives 0 -> 1

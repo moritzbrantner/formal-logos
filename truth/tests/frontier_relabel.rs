@@ -1,0 +1,243 @@
+//! #1842: a stronger bare leaf put on top of a transcription chain (the #1841
+//! shape) closes the weak statement by rule (a) from that open leaf, and rule
+//! (d) then closes the transcribed statements below it. `frontier-diff`
+//! reports those rule (d) closures apart from other closures, as relabeling
+//! resting on the open leaf, while a rule (d) closure from an established
+//! premise stays an ordinary closure. The closure rules are unchanged.
+//!
+//! The text output is compared with `tests/frontier_relabel.golden.txt`;
+//! `TRUTH_GOLDEN_BLESS=1` rewrites it after a deliberate change.
+
+use serde_json::{Value, json};
+use std::{
+    fs,
+    path::{Path, PathBuf},
+    process::Command,
+};
+
+const BINARY: &str = env!("CARGO_BIN_EXE_truth");
+const ROOT: &str = "10000001-0000-4000-8000-000000000000";
+/// The stronger bare leaf (72861c3a in #1841).
+const STRONG: &str = "10000002-0000-4000-8000-000000000000";
+/// The weak statement it strengthens (d912723b).
+const WEAK: &str = "10000003-0000-4000-8000-000000000000";
+/// Transcribed from WEAK (0b5da48f, via abca2584).
+const FRAME: &str = "10000004-0000-4000-8000-000000000000";
+/// Transcribed from FRAME (e068a626, via 7761d430).
+const THEORY: &str = "10000005-0000-4000-8000-000000000000";
+/// Control: a premise defended at HEAD (its one alternative refuted).
+const DEFENDED: &str = "10000006-0000-4000-8000-000000000000";
+const RIVAL: &str = "10000007-0000-4000-8000-000000000000";
+/// Control: transcribed from DEFENDED, an established premise.
+const CONTROL: &str = "10000008-0000-4000-8000-000000000000";
+/// The conclusion of the premise-free refutation of RIVAL.
+const REFUTATION: &str = "10000009-0000-4000-8000-000000000000";
+
+struct TempDir(PathBuf);
+
+impl TempDir {
+    fn new(name: &str) -> Self {
+        let path =
+            std::env::temp_dir().join(format!("truth-relabel-{name}-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&path);
+        fs::create_dir_all(&path).unwrap();
+        TempDir(path)
+    }
+}
+
+impl Drop for TempDir {
+    fn drop(&mut self) {
+        let _ = fs::remove_dir_all(&self.0);
+    }
+}
+
+fn write(root: &Path, path: &str, value: &Value) {
+    let path = root.join(path);
+    fs::create_dir_all(path.parent().unwrap()).unwrap();
+    fs::write(path, serde_json::to_string_pretty(value).unwrap()).unwrap();
+}
+
+fn git(root: &Path, args: &[&str]) {
+    let status = Command::new("git")
+        .args(["-c", "user.name=t", "-c", "user.email=t@example.invalid"])
+        .args(["-c", "commit.gpgsign=false"])
+        .args(args)
+        .current_dir(root)
+        .env("GIT_CONFIG_NOSYSTEM", "1")
+        .status()
+        .unwrap();
+    assert!(status.success(), "git {args:?}");
+}
+
+fn statement(root: &Path, id: &str, label: &str) {
+    write(
+        root,
+        &format!("corpus/statements/{id}.json"),
+        &json!({"id": id, "label": label, "paraphrase": label}),
+    );
+}
+
+/// An argument and its result; `transcription` declares the result's kind.
+fn argument(root: &Path, n: u8, premises: &[&str], conclusion: &str, transcription: Option<&str>) {
+    let argument = format!("200000{n:02}-0000-4000-8000-000000000000");
+    let result = format!("300000{n:02}-0000-4000-8000-000000000000");
+    let label = format!("step {n}");
+    write(
+        root,
+        &format!("corpus/arguments/{argument}.json"),
+        &json!({"id": argument, "label": label, "premise_statement_ids": premises,
+                "conclusion_statement_id": conclusion, "inference_ids": ["INF"],
+                "meaning": "m"}),
+    );
+    let mut record = json!({"id": result, "label": label, "argument_id": argument,
+        "status": "verified", "theorem": format!("X.t{n}"),
+        "challenge_module": "X.Challenge", "solution_module": "X.Solution",
+        "comparator_config": "c.json"});
+    if let Some(kind) = transcription {
+        record["transcription"] = json!(kind);
+    }
+    write(root, &format!("corpus/results/{result}.json"), &record);
+}
+
+fn relation(root: &Path, n: u8, subject: (&str, &str), predicate: &str, object: &str) -> String {
+    let id = format!("400000{n:02}-0000-4000-8000-000000000000");
+    write(
+        root,
+        &format!("corpus/relations/{id}.json"),
+        &json!({"id": id, "subject_kind": subject.0, "subject_id": subject.1,
+                "predicate": predicate, "object_kind": "statement", "object_id": object}),
+    );
+    id
+}
+
+/// BASE: ROOT <- THEORY, CONTROL (a sound step); THEORY <- FRAME <- WEAK by
+/// transcriptions; CONTROL <- DEFENDED by a transcription. WEAK, FRAME,
+/// THEORY, DEFENDED and CONTROL are open. HEAD adds the stronger bare leaf
+/// STRONG with a verified strength registration STRONG => WEAK, and a rival
+/// of DEFENDED refuted by a premise-free verified argument.
+fn fixture(root: &Path) {
+    git(root, &["init", "-q"]);
+    statement(root, ROOT, "ROOT");
+    statement(root, WEAK, "K validity");
+    statement(root, FRAME, "Frame validity");
+    statement(root, THEORY, "Theory consequence");
+    statement(root, DEFENDED, "Defended premise");
+    statement(root, CONTROL, "Control consequence");
+    argument(root, 1, &[THEORY, CONTROL], ROOT, None);
+    argument(root, 2, &[WEAK], FRAME, Some("instantiation"));
+    argument(root, 3, &[FRAME], THEORY, Some("single_application"));
+    argument(root, 4, &[DEFENDED], CONTROL, Some("instantiation"));
+    git(root, &["add", "-A"]);
+    git(root, &["commit", "-qm", "base"]);
+    git(root, &["tag", "BASE"]);
+
+    statement(root, STRONG, "Tautology (stronger bare leaf)");
+    argument(root, 5, &[STRONG], WEAK, None);
+    let registration = relation(root, 1, ("statement", STRONG), "strengthens", WEAK);
+    let path = root.join(format!("corpus/relations/{registration}.json"));
+    let mut record: Value = serde_json::from_str(&fs::read_to_string(&path).unwrap()).unwrap();
+    record["verification_result_id"] = json!("30000005-0000-4000-8000-000000000000");
+    fs::write(&path, serde_json::to_string_pretty(&record).unwrap()).unwrap();
+
+    statement(root, RIVAL, "Rival of the defended premise");
+    relation(root, 2, ("statement", RIVAL), "alternative_to", DEFENDED);
+    statement(root, REFUTATION, "Not the rival");
+    argument(root, 6, &[], REFUTATION, None);
+    relation(
+        root,
+        3,
+        ("argument", "20000006-0000-4000-8000-000000000000"),
+        "refutes",
+        RIVAL,
+    );
+    git(root, &["add", "-A"]);
+    git(root, &["commit", "-qm", "head"]);
+}
+
+fn truth(root: &Path, json: bool, args: &[&str]) -> String {
+    let mut command = Command::new(BINARY);
+    if json {
+        command.arg("--json");
+    }
+    let output = command
+        .arg("--root")
+        .arg(root)
+        .args(["--frontier-root", ROOT])
+        .args(args)
+        .output()
+        .unwrap();
+    assert!(
+        output.status.success(),
+        "truth {args:?}: {}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    String::from_utf8(output.stdout).unwrap()
+}
+
+#[test]
+fn transcription_closures_from_an_open_leaf_are_reported_as_relabeling() {
+    let directory = TempDir::new("diff");
+    let root = directory.0.as_path();
+    fixture(root);
+
+    // The closure rules are unchanged: WEAK is proved by rule (a) from the
+    // open leaf, FRAME and THEORY close by rule (d), CONTROL by rule (d)
+    // from the established DEFENDED.
+    let report: Value =
+        serde_json::from_str(&truth(root, true, &["frontier", "--reaching-root"])).unwrap();
+    let closed = &report["closed_statements"];
+    assert_eq!(closed[WEAK], "proved");
+    assert_eq!(closed[FRAME], "via_transcription");
+    assert_eq!(closed[THEORY], "via_transcription");
+    assert_eq!(closed[DEFENDED], "alternatives_refuted");
+    assert_eq!(closed[CONTROL], "via_transcription");
+    let leaves = |statement: &str| {
+        report["closed_via_transcription"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .find(|closure| closure["statement_id"] == statement)
+            .map(|closure| {
+                (
+                    closure["established"].clone(),
+                    closure["open_leaf_statement_ids"].clone(),
+                )
+            })
+            .unwrap()
+    };
+    assert_eq!(leaves(FRAME), (json!(false), json!([STRONG])));
+    assert_eq!(leaves(THEORY), (json!(false), json!([STRONG])));
+    assert_eq!(leaves(CONTROL), (json!(true), json!([])));
+
+    let delta: Value =
+        serde_json::from_str(&truth(root, true, &["frontier-diff", "--base", "BASE"])).unwrap();
+    let relabeled: Vec<&str> = delta["relabeled_closures"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|closure| closure["statement_id"].as_str().unwrap())
+        .collect();
+    assert_eq!(relabeled, [FRAME, THEORY]);
+    assert_eq!(
+        delta["relabeled_closures"][0]["open_leaf_statement_ids"],
+        json!([{"statement_id": STRONG, "status": "bare"}])
+    );
+    let moved: Vec<&str> = delta["moved"]["bare -> closed"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|id| id.as_str().unwrap())
+        .collect();
+    assert_eq!(moved, [WEAK, DEFENDED, CONTROL]);
+    assert_eq!(delta["closure_reasons"][WEAK], "proved");
+    assert_eq!(delta["closure_reasons"][CONTROL], "via_transcription");
+
+    let text = truth(root, false, &["frontier-diff", "--base", "BASE"]);
+    let text = text.replace(&root.display().to_string(), "<root>");
+    let golden =
+        PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("tests/frontier_relabel.golden.txt");
+    if std::env::var_os("TRUTH_GOLDEN_BLESS").is_some() {
+        fs::write(&golden, &text).unwrap();
+    }
+    assert_eq!(text, fs::read_to_string(&golden).expect("golden"), "{text}");
+}

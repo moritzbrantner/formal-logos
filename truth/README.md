@@ -561,7 +561,26 @@ Explorer's synthetic-corpus tests, the Python corpus-content tests
 
 `truth frontier-diff --base REV [--head REV] [--frontier-root STATEMENT-ID]`
 ports `corpus.py frontier-diff`: the delta between the reaching-root frontier
-of the base revision and of the head revision or working tree.
+of the base revision and of the head revision or working tree. The text lists
+identities and status changes only (owner direction 2026-11-24): support
+bundles added or removed, premises added, removed or moved (a move to `closed`
+names its closure reason), and route dependency changes; the support-bundle
+totals close it as a `diagnostic (scale, not progress)` line. A premise closed
+by rule (d) whose closure rests on open premises is reported apart, under
+`closed via transcription from an open leaf (relabeling, not discharge …)`,
+with the open leaves it rests on (JSON `relabeled_closures`; #1842,
+`docs/corpus-model.md`). `truth/tests/frontier_relabel.rs` reproduces the
+#1841 shape against the golden `tests/frontier_relabel.golden.txt`:
+
+```text
+moved (bare -> closed):
+  K validity [10000003] (proved)
+  Defended premise [10000006] (alternatives_refuted)
+  Control consequence [10000008] (via_transcription)
+closed via transcription from an open leaf (relabeling, not discharge: rule (d) carries a closure that rests on open premises):
+  Frame validity [10000004] (bare -> closed): transcription step 2 [30000002] from K validity [10000003]; rests on open premises: Tautology (stronger bare leaf) [10000002] (bare)
+  Theory consequence [10000005] (bare -> closed): transcription step 3 [30000003] from Frame validity [10000004]; rests on open premises: Tautology (stronger bare leaf) [10000002] (bare)
+```
 
 **Head rules on base data** (owner decision for #954 R3, 2026-11-16): a
 revision is read from its `git archive` extract (its committed corpus and Lean

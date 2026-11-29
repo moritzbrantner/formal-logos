@@ -179,6 +179,8 @@ struct Closure<'a> {
     established: HashSet<&'a str>,
     /// Closed by rule (a): a grounded verified non-transcription proof.
     proved: HashSet<&'a str>,
+    /// The rule (a) step (argument) that first closed each `proved` statement.
+    proved_by: HashMap<&'a str, &'a Record>,
     /// conclusion -> (result, argument, sorted distinct premises)
     via_transcription: BTreeMap<&'a str, (&'a str, &'a str, Vec<&'a str>)>,
     /// weak/strong statement -> index of the strength entry that propagated
@@ -771,6 +773,7 @@ impl<'a> Frontier<'a> {
             established.insert(hypothesis);
         }
         let mut proved: HashSet<&str> = HashSet::new();
+        let mut proved_by: HashMap<&str, &Record> = HashMap::new();
         let mut ungrounded: HashSet<&str> = HashSet::new();
         let mut via_transcription = BTreeMap::new();
         let mut established_via_strength = HashMap::new();
@@ -873,6 +876,7 @@ impl<'a> Frontier<'a> {
                         }) {
                             closed.insert(conclusion);
                             proved.insert(conclusion);
+                            proved_by.insert(conclusion, *argument);
                             proving = true;
                             changed = true;
                         }
@@ -894,6 +898,7 @@ impl<'a> Frontier<'a> {
                         {
                             closed.insert(conclusion);
                             proved.insert(conclusion);
+                            proved_by.insert(conclusion, *argument);
                             proving = true;
                             changed = true;
                         }
@@ -1036,6 +1041,7 @@ impl<'a> Frontier<'a> {
             refuted,
             established,
             proved,
+            proved_by,
             via_transcription,
             established_via_strength,
             refuted_via_strength,
@@ -1518,6 +1524,31 @@ impl<'a> Frontier<'a> {
         }
     }
 
+    /// The open premises on which a closed statement's closure rests (#1842):
+    /// none when it is established; otherwise every statement that is not
+    /// closed (an open leaf or an ungrounded cycle member) reached backwards
+    /// through the premises of the rule (d) step and of the rule (a) step that
+    /// closed each statement on the way. A rule (d) closure with open leaves
+    /// relabels those leaves; it discharges nothing.
+    fn open_leaves(&self, statement: &'a str, closure: &Closure<'a>) -> BTreeSet<&'a str> {
+        let mut leaves = BTreeSet::new();
+        let mut seen = HashSet::new();
+        let mut stack = vec![statement];
+        while let Some(node) = stack.pop() {
+            if !seen.insert(node) || closure.established.contains(node) {
+                continue;
+            }
+            if !closure.closed.contains(node) {
+                leaves.insert(node);
+            } else if let Some((_, _, premises)) = closure.via_transcription.get(node) {
+                stack.extend(premises.iter().copied());
+            } else if let Some(argument) = closure.proved_by.get(node) {
+                stack.extend(Self::premises(argument));
+            }
+        }
+        leaves
+    }
+
     /// Selected statements under the ordinary frontier fixpoint. Skip the
     /// unrelated upward walks, route expansion and full-corpus rendering.
     pub(crate) fn formal_statuses(&self, ids: &BTreeSet<&str>) -> BTreeMap<String, Value> {
@@ -1773,6 +1804,8 @@ impl<'a> Frontier<'a> {
                     "result_id": result_id,
                     "argument_id": argument_id,
                     "premise_statement_ids": premises,
+                    "established": established.contains(statement),
+                    "open_leaf_statement_ids": self.open_leaves(statement, &closure),
                     "path_to_root": self.upward(statement).2,
                 })
             })
@@ -2759,14 +2792,23 @@ pub fn format_frontier(report: &Value) -> String {
     ));
     for closure in &closures {
         let premises = strs(&closure["premise_statement_ids"]);
+        let leaves = strs(&closure["open_leaf_statement_ids"]);
         lines.push(format!(
-            "  {}: closed via transcription {} from closed premises ({})",
+            "  {}: closed via transcription {} from closed premises ({}){}",
             s(&closure["statement_id"]),
             s(&closure["result_id"]),
             if premises.is_empty() {
                 "none".to_owned()
             } else {
                 premises.join(", ")
+            },
+            if leaves.is_empty() {
+                String::new()
+            } else {
+                format!(
+                    "; rests on open premises ({}): relabeling, not discharge",
+                    leaves.join(", ")
+                )
             }
         ));
     }
@@ -2966,6 +3008,18 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
     let mut added: BTreeMap<String, Vec<&str>> = BTreeMap::new();
     let mut removed: BTreeMap<String, Vec<&str>> = BTreeMap::new();
     let mut moved: BTreeMap<String, Vec<&str>> = BTreeMap::new();
+    // #1842: a premise that leaves the open list only because rule (d)
+    // carries a closure resting on open premises is relabeled, not
+    // discharged; it is reported apart from the other moves.
+    let head_transcription_closures: HashMap<&str, &Value> = head["closed_via_transcription"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .map(|closure| (s(&closure["statement_id"]), closure))
+        .collect();
+    let head_reasons = &head["closed_statements"];
+    let mut relabeled = Vec::new();
+    let mut closure_reasons = Map::new();
     for &statement in &open_ids {
         let (before, after) = (
             frontier_status(&base, statement),
@@ -2973,6 +3027,36 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
         );
         if before == after {
             continue;
+        }
+        if after == CLOSED {
+            if let Some(closure) = head_transcription_closures
+                .get(statement)
+                .filter(|closure| !strs(&closure["open_leaf_statement_ids"]).is_empty())
+            {
+                relabeled.push(json!({
+                    "statement_id": statement,
+                    "base_status": before,
+                    "result_id": closure["result_id"],
+                    "argument_id": closure["argument_id"],
+                    "premise_statement_ids": closure["premise_statement_ids"],
+                    "open_leaf_statement_ids": closure["open_leaf_statement_ids"]
+                        .as_array()
+                        .into_iter()
+                        .flatten()
+                        .map(|leaf| json!({
+                            "statement_id": leaf,
+                            "status": frontier_status(&head, s(leaf)),
+                        }))
+                        .collect::<Vec<_>>(),
+                }));
+                continue;
+            }
+            if let Some(reason) = head_reasons
+                .get(statement)
+                .filter(|reason| reason.is_string())
+            {
+                closure_reasons.insert(statement.to_owned(), reason.clone());
+            }
         }
         if before == ABSENT {
             added.entry(after).or_default().push(statement);
@@ -3149,6 +3233,7 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
         || !added.is_empty()
         || !removed.is_empty()
         || !moved.is_empty()
+        || !relabeled.is_empty()
         || !route_changes.is_empty()
         || base_cheapest != head_cheapest;
     json!({
@@ -3158,6 +3243,8 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
         "added": added,
         "removed": removed,
         "moved": moved,
+        "closure_reasons": closure_reasons,
+        "relabeled_closures": relabeled,
         "bare_added": bare_added,
         "base_cheapest_route": base_cheapest,
         "head_cheapest_route": head_cheapest,
@@ -3171,7 +3258,10 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
     })
 }
 
-/// Python `format_frontier_delta`.
+/// Python `format_frontier_delta`, with identities only in the headline
+/// (owner direction 2026-11-24): the support-bundle totals close the text as
+/// a labelled scale diagnostic, and rule (d) closures resting on open
+/// premises are listed apart from other closures as relabeling (#1842).
 pub fn format_frontier_delta(delta: &Value) -> String {
     let mut lines = vec![format!(
         "premise delta for {}: {} -> {}",
@@ -3179,23 +3269,37 @@ pub fn format_frontier_delta(delta: &Value) -> String {
         s(&delta["base"]),
         s(&delta["head"])
     )];
-    if delta["support_bundle_comparison_available"] == true {
-        lines.push(format!(
-            "distinct verified support alternatives: {} -> {}",
-            delta["base_support_bundle_count"], delta["head_support_bundle_count"]
-        ));
+    let comparable = delta["support_bundle_comparison_available"] == true;
+    if !comparable {
+        lines.push(
+            "verified support alternatives: incomparable (historical projection unavailable)"
+                .into(),
+        );
+    }
+    if delta["changed"] != true {
+        lines.push(
+            if comparable {
+                "no change"
+            } else {
+                "no change in comparable premise and route diagnostics"
+            }
+            .into(),
+        );
+        return lines.join("\n");
+    }
+    if comparable {
         for (field, label) in [
             ("new_support_bundles", "added"),
             ("removed_support_bundles", "removed"),
         ] {
             let entries = delta[field].as_array().cloned().unwrap_or_default();
-            if label == "removed" && entries.is_empty() {
+            if entries.is_empty() {
+                if label == "added" {
+                    lines.push("verified support alternatives added: none".into());
+                }
                 continue;
             }
-            lines.push(format!(
-                "verified support alternatives {label}: {}",
-                entries.len()
-            ));
+            lines.push(format!("verified support alternatives {label}:"));
             for entry in entries {
                 let premises = strs(&entry["premise_statement_ids"]);
                 lines.push(format!(
@@ -3209,29 +3313,44 @@ pub fn format_frontier_delta(delta: &Value) -> String {
                 ));
             }
         }
-    } else {
-        lines.push(
-            "verified support alternatives: incomparable (historical projection unavailable)"
-                .into(),
-        );
-    }
-    if delta["changed"] != true {
-        lines.push(
-            if delta["support_bundle_comparison_available"] == true {
-                "no change"
-            } else {
-                "no change in comparable premise and route diagnostics"
-            }
-            .into(),
-        );
-        return lines.join("\n");
     }
     for label in ["added", "removed", "moved"] {
         for (status, statements) in delta[label].as_object().into_iter().flatten() {
             let statements = strs(statements);
             lines.push(format!("{label} ({status}):"));
-            lines.extend(statements.iter().map(|statement| format!("  {statement}")));
+            lines.extend(statements.iter().map(|statement| {
+                match delta["closure_reasons"][*statement].as_str() {
+                    Some(reason) => format!("  {statement} ({reason})"),
+                    None => format!("  {statement}"),
+                }
+            }));
         }
+    }
+    let relabeled = delta["relabeled_closures"]
+        .as_array()
+        .cloned()
+        .unwrap_or_default();
+    if !relabeled.is_empty() {
+        lines.push(
+            "closed via transcription from an open leaf (relabeling, not discharge: rule (d) carries a closure that rests on open premises):"
+                .into(),
+        );
+    }
+    for closure in &relabeled {
+        let leaves: Vec<String> = closure["open_leaf_statement_ids"]
+            .as_array()
+            .into_iter()
+            .flatten()
+            .map(|leaf| format!("{} ({})", s(&leaf["statement_id"]), s(&leaf["status"])))
+            .collect();
+        lines.push(format!(
+            "  {} ({} -> closed): transcription {} from {}; rests on open premises: {}",
+            s(&closure["statement_id"]),
+            s(&closure["base_status"]),
+            s(&closure["result_id"]),
+            strs(&closure["premise_statement_ids"]).join(", "),
+            leaves.join(", ")
+        ));
     }
     let changes = delta["route_changes"]
         .as_array()
@@ -3267,6 +3386,12 @@ pub fn format_frontier_delta(delta: &Value) -> String {
         if !closed.is_empty() {
             lines.push(format!("    - {}", closed.join(", ")));
         }
+    }
+    if comparable {
+        lines.push(format!(
+            "diagnostic (scale, not progress): distinct verified support alternatives {} -> {}",
+            delta["base_support_bundle_count"], delta["head_support_bundle_count"]
+        ));
     }
     lines.join("\n")
 }
@@ -4345,6 +4470,19 @@ mod tests {
         assert!(!text.contains("expanded-route diagnostic"));
         assert!(!text.contains("route cost changes:"));
         assert!(text.contains("route dependency changes:"));
+        // Support-bundle totals are a labelled scale diagnostic at the end,
+        // never a headline (owner direction 2026-11-24).
+        assert_eq!(
+            text.lines()
+                .filter(|line| line.contains("distinct verified support alternatives"))
+                .collect::<Vec<_>>(),
+            ["diagnostic (scale, not progress): distinct verified support alternatives 3 -> 3"]
+        );
+        assert!(text.ends_with("distinct verified support alternatives 3 -> 3"));
+        let unchanged = format_frontier_delta(&json!({"root": "ROOT", "base": "B", "head": "H",
+            "support_bundle_comparison_available": true, "changed": false,
+            "base_support_bundle_count": 3, "head_support_bundle_count": 3}));
+        assert_eq!(unchanged, "premise delta for ROOT: B -> H\nno change");
         let rendered = format_frontier(&head);
         assert!(rendered.starts_with("frontier: root ROOT"));
         assert!(!rendered.contains(" open premises:"));
