@@ -1,0 +1,22 @@
+{
+  "id": "4e895fe5-2e0a-4c7e-a90b-0e23ccb6ac1d",
+  "label": "Exception boundary for a contrary-assertion prohibition",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "8ffc5a08-4e3b-49b2-a277-d2fc184f7484",
+  "inference_ids": [
+    "3e640337-c1ac-49ce-81f9-2abbdde61b36"
+  ],
+  "meaning": "Diagnostic for DivineVeracity1410.ContraryAssertionImpermissible under a dyadic reading of Permitted (no adapter exists; Permitted takes no context in the Lean). The weakest faithful dyadic reading of its 'even for a beneficial further end' clause is robustness against beneficial-end contexts, O(not-assert | contrary assent ∩ beneficial end); the exceptionless sense CONDITIONAL_OBLIGATION_7 is a sufficient strengthening of it, not its content. The first finite model is no evidence against the norm: it shows that, read dyadically, even the weak clause is not delivered by the bare conditional prohibition in a defeasible ordering profile. Sufficient for the clause are the exceptionless sense, a reduction (strict-implication) profile, or, in an ordering profile, permitted benefit in the ideal contrary-assent situations (Sp); the last is not necessary, since the second model ranks not asserting best among beneficial-end contrary-assent worlds as well. No #2190 marker: no premises.",
+  "definition_ids": [
+    "2faf7bd7-8295-42e7-a16f-79668fdcd989",
+    "a34adcec-4ca4-4c6b-8e06-478ad4431936",
+    "a8cfe163-39bf-47e3-9198-20333b4f640a",
+    "e739d3d6-ae08-4aa2-8f15-29c21733f727",
+    "f4f49ce3-5ed9-4d3c-a402-0d3a59fbcd52"
+  ],
+  "disambiguation_ids": [
+    "8cf3d5d7-b9d9-4d92-a044-3a1a8dda6bd0",
+    "cacdd6f5-a018-4d35-a409-f5dc0f61904e"
+  ],
+  "sense_mixing_control": true
+}

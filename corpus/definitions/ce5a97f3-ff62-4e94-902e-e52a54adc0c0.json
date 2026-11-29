@@ -1,0 +1,9 @@
+{
+  "id": "ce5a97f3-ff62-4e94-902e-e52a54adc0c0",
+  "label": "CONDITIONAL_OBLIGATION_5: all-things-considered obligation with primitive authority",
+  "term": "conditional obligation (authoritative obligation)",
+  "definition": "`Binding N w C A := N.authoritative ∧ AllThings N w C A`. `authoritative` is a primitive Prop of the profile: no theorem infers authority from an ordering or a selection (Controls: atc obligation without Binding).",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.Binding"
+}
