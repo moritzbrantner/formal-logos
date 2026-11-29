@@ -289,7 +289,42 @@ advance the independent intellect route. Repeating an empty uptake assignment,
 renaming it explanatory inadequacy, or adding a cognitive meaning by definition
 would supply none of these findings.
 
-This note is the proposed complete synthesis for independent semantic review.
-Verification and publication dispositions belong to its linked attempt and
-PR; no proof, premise, metaphysical realization or merge status follows from
-this note's date or the existence of its records.
+## Independent review and delivery (2026-11-29)
+
+The independent semantic challenge accepted this synthesis with qualifications
+at `808c2dd165cf3a7fba28f84d32d1ec6082a801cd`, equivalent to local reviewed
+`ebf48a0ad054a24665e9e203f759583ddf3bd120`. The reviewer independently checked
+their common tree `072593e87206152297cf742b2ee302649c03bffd` and the preserved
+freeze-before-proof history. There are no open P1 or P2 findings from that
+review. The broader adequacy-to-intellect derivation remains blocked.
+
+The review rejected two stronger wording choices. First, a consumer may admit
+one content while other, unadmitted contents are distinct and coextensional;
+therefore global content extensionality is sufficient, not established as
+necessary for each determinate fiber. Second, a sound map can transfer a
+represented content while another accessible realized content remains
+unrepresented; forward transfer does not itself establish coverage. These
+finite review checks motivate the repaired prose and labels. They are not
+additional registered Lean results. The repair changed no frozen proposition,
+Challenge or Solution proof.
+
+The review also checked the restored commitments: the intrinsic selector,
+enriched task evidence, positive realization, evaluative constitution,
+source-owned content and actual recipient cognition. In the inherited
+`selectedInclusionIffSourceUptake`, adding the disputed same-determination
+inclusion would force source uptake when the recipient actually cognizes.
+That identifies the preservation burden; productive or objective exemplary
+possession alone does not supply it. The review accepted the primary-source
+scope and the symmetric application of the explanatory demands.
+
+The proof delivery passed the focused Lean build, binding of all seven
+results, Comparator and independent NanoDa verification. Corpus validation,
+batch regeneration, bundle audit, module convention checks, attribution
+self-check and preflight passed. The computed `frontier-diff` against
+`24e67d99405783879dd2bd65cd2420c989773434` reports no root-premise change.
+
+[PR #2249](https://github.com/moritzbrantner/formal-logos/pull/2249) is a draft
+for independent review. No changes were merged or reconciled with concurrent
+investigations. The linked attempt records the scoped assessment and publication
+disposition; neither review acceptance nor formal verification establishes the
+open metaphysical premises.
