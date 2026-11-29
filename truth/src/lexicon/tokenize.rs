@@ -335,7 +335,10 @@ mod tests {
         );
         assert_eq!(words("definition_ids ``a `b` c`` done"), ["done"]);
         assert_eq!(words("a I A b"), ["a", "I", "A"]);
-        assert_eq!(words("x's esse and R’s root, a's own"), ["esse", "and", "root", "own"]);
+        assert_eq!(
+            words("x's esse and R’s root, a's own"),
+            ["esse", "and", "root", "own"]
+        );
     }
 
     #[test]
