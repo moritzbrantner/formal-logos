@@ -4,6 +4,6 @@
   "term": "explicit evidence closure",
   "definition": "JModel M cs: the supplied evidence function of a Fitting model admits s·t for B whenever it admits s for A→B and t for A (AppClosed), admits s+t for A whenever it admits s or t for A (SumClosed), and admits each constant c for A at every world when the constant specification cs pairs c with A (RespectsCS). The closure is a model condition, not part of the meaning of admissible evidence, and it gives no term for a formula merely because the formula is derivable.",
   "basis": "stipulative",
-  "note": "Analyst formulation of the Artemov/Fitting J profile, attribution deferred (#2054). The propositional base of the matching Hilbert system Proves is minimal-intuitionistic to stay zero-axiom. Soundness additionally needs CSValidIn, an explicit hypothesis standing in for axiomatic appropriateness.",
+  "note": "Analyst formulation of the Artemov/Fitting J profile, attribution deferred (#2054). The propositional base of the matching Hilbert system Proves is the intuitionistic implicational fragment (K, S, ex falso, MP), to stay zero-axiom: soundness is proved for a proper subsystem of classical J_CS, without Peirce's law, ¬¬A→A and the theorems needing them. Internalization and the passage from an axiomatically appropriate specification to CSValidIn are not formalized. Soundness additionally needs CSValidIn, an explicit hypothesis standing in for axiomatic appropriateness.",
   "lean_declaration": "TruthCore.Logic.JustificationLogic.JModel"
 }

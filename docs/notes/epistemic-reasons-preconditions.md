@@ -1945,37 +1945,50 @@ and `A` at every alternative). Result `e3ed42d0` (`evidenceBoundary`,
 zero-axiom) certifies `Certificate`; it `tests` F6 (`f56b2ee7`) as a placed
 diagnostic and supports no root-route premise.
 
-**What is derived.** `soundness`: J_CS over a minimal-intuitionistic base is
-sound in every model satisfying `JModel` (application, sum and
+**What is derived.** `soundness`: J_CS over the intuitionistic implicational
+base (K, S, ex falso, MP) is sound in every model satisfying `JModel` (application, sum and
 constant-specification closure) together with `CSValidIn`, an explicit
-replacement for axiomatic appropriateness. `factive_of_reflexive` gives JT;
+replacement for axiomatic appropriateness. This is a proper subsystem of
+classical J_CS: Peirce's law, `¬¬A → A` and the theorems that need them are
+missing, chosen to stay zero-axiom. Internalization, and the passage from an
+axiomatically appropriate specification to `CSValidIn`, are not formalized.
+`factive_of_reflexive` gives JT;
 `introspection_sound` gives a J4-style law from transitivity, admissibility
 monotonicity and a supplied checker clause; `chainModel` satisfies all closure
 and checker clauses and fails introspection, so transitivity is doing the work,
-as in `JustificationIntrospection`. `generated_traces`: every pair in the least
-closure of a base contains a base term, so application and sum redistribute
-evidence and never create it. `ProfileControls` adds a derivable formula
-(`⊥ → p`) with no evidence term in a closed model with empty specification: no
-logical omniscience and no accessibility of every formal proof.
+as in `JustificationIntrospection`. `generated_traces`: every term in the least
+closure of a base contains some base term, and nothing is generated from an
+empty base. The base term's formula need not bear on the generated formula:
+application does produce evidence for new formulas. `ProfileControls` adds a
+derivable formula (`⊥ → p`) with no evidence term in a closed model with empty
+specification: with an empty specification, derivability does not give
+evidence. Justification logic's general point against logical omniscience,
+that evidence is term-specific, is not separately formalized here.
 
 **Three cases** (`ThreeCases`), all on the existing `Doxastic.Believes`/`Withholds`:
 (i) the same true KD45 belief with no evidence term (`emptyModel`) and with a
 true evidence statement (`varModel`), so truth and belief do not fix evidence;
 (ii) a true evidence statement under reflexive alternatives whose content the agent
-withholds: formal evidence is not adoption; (iii) a believed content with a
-true nonfactive evidence statement that is false, hence known under no
-reflexive frame: justified nonknowledge, without changing knowledge's factivity.
+withholds. Here the Doxastic belief relation is stipulated independent of the
+Fitting alternatives. On the standard reading, where those alternatives are the
+agent's own doxastic alternatives, t:A already entails belief in A
+(`beliefOfEvidence_identified`), and the case is impossible. So it shows only
+that factive evidence on one relation need not be adopted on another;
+(iii) a formally evidenced (EVIDENCE_FOR_BELIEF_1) false belief: the evidence
+is the supplied admissibility relation on a nonreflexive frame, not an epistemic
+standard, and "known under no reflexive frame" is immediate from the falsity.
 
 **F6 boundary** (`F6Boundary`). Under local factivity no term is true evidence
-for formal evidence nihilism (`factive_retorsion`, the evidence-layer analogue
-of `reasonedBeliefRefutesNihilism`), while `nihilismControl` shows a
+for formal evidence nihilism (`factive_retorsion`, near-immediate from the
+definitions; a structural analogue of `reasonedBeliefRefutesNihilism`), while `nihilismControl` shows a
 nonfactive term can be. Evidence nihilism holds in the closed `nihilismHolds`
 model with no term evidencing it, the analogue of
 `nihilismConsistentAndUnbelievable`. Any constant-specification entry refutes
-it (`cs_refutes_evidenceNihilism`), but that refutation is the stipulated entry
-itself; together with `generated_traces` this shows the term calculus supplies
-evidence only from a supplied base. Finally a true evidence statement coexists
-with an empty `Reason`, so thin F6 follows from evidence only through the named
+formal evidence nihilism (`cs_refutes_evidenceNihilism`), but that refutation is
+the stipulated entry itself, and F6 epistemic nihilism is untouched; with
+`generated_traces`, the term calculus generates no evidence from an empty base.
+Finally a true evidence statement coexists with an empty `Reason`, a
+near-trivial witness that the bridge is not automatic, so thin F6 follows from evidence only through the named
 `EvidenceReasonBridge` (`reasons_of_bridge` is a one-step transcription and is
 not registered). `DISAMB` `1cb022c9` (`EVIDENCE_FOR_BELIEF`) keeps sense `_1`
 (formal evidence statement) apart from sense `_2` (thin F6).
@@ -1984,8 +1997,7 @@ not registered). `DISAMB` `1cb022c9` (`EVIDENCE_FOR_BELIEF`) keeps sense `_1`
 issue asks for: truth, belief, admissible evidence, true evidence statement,
 knowledge and thin reasons are separately variable in checked models. They add
 no warrant authority and do not answer the regress of substantive warrants:
-the only nonempty evidence they deliver is the base or constant specification
-that was put in. No substantive objection to F6 arises from this layer, and no
+they generate no evidence without a supplied base or constant specification. No substantive objection to F6 arises from this layer, and no
 support for it either. **#2190 probe:** the registered theorem has no premises
 and no free parameters, so `(∃ params, premises) ↔ conclusion` is vacuous; it
 cannot restate its conclusion. **Next test:** whether a fixed finite
@@ -1993,4 +2005,8 @@ evidence-access profile with a reliability calibration (e.g. the
 `EpistemicAccuracy` or `ReflectiveCoherence` results) can give
 `EvidenceReasonBridge` independent support for one actual subject, without
 assuming the bridge or a nonempty reason base; and whether an agent-indexed,
-multi-agent evidence layer changes the conservation result.
+multi-agent evidence layer changes the base-dependence result.
+
+The independent challenge at `07af96e3f` returned REPAIR with P2 findings only
+(the case (ii) frame stipulation and the "redistribute, never create" wording);
+both are repaired above, with the P3 scope wording.

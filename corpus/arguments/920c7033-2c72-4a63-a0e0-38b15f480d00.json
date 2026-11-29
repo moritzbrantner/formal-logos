@@ -6,7 +6,7 @@
   "inference_ids": [
     "5f383672-45f9-466b-8cd2-888c1bafa729"
   ],
-  "meaning": "Structural induction on J_CS derivations, on generated evidence and on formula truth, plus explicit finite Fitting models. Application and sum only redistribute evidence from a supplied base; any refutation of evidence nihilism comes from the constant specification or a nonempty base, and reaching thin F6 needs the named EvidenceReasonBridge. The result establishes no epistemic standard, no reason, no force and no premise of a root route.",
+  "meaning": "Structural induction on J_CS derivations, on generated evidence and on formula truth, plus explicit finite Fitting models. Application and sum create no evidence from an empty base, and every generated term contains some base term; any refutation of formal evidence nihilism comes from the constant specification or a nonempty base, F6 epistemic nihilism is untouched, and reaching thin F6 needs the named EvidenceReasonBridge. The result establishes no epistemic standard, no reason, no force and no premise of a root route.",
   "definition_ids": [
     "5209e7d2-33af-46a2-8c13-33c3bd33cc52",
     "4f9382cc-ac11-41ff-9175-6248d331301b",

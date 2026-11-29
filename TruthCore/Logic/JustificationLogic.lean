@@ -25,8 +25,12 @@ operation and frame conditions.
 A formal evidence term is not an actual epistemic reason, nor a measure of a
 reason's force. The bridge to the thin F6 relation `Reason` and to belief in
 `Doxastic` is the separately named condition `EvidenceReasonBridge`; no theorem
-here assumes it. The propositional base is minimal-intuitionistic (K, S,
-ex falso, modus ponens), a fragment chosen to keep the layer zero-axiom.
+here assumes it. The propositional base is the intuitionistic implicational
+fragment (K, S, ex falso, modus ponens), chosen to keep the layer zero-axiom:
+soundness is proved for a proper subsystem of classical J_CS, without Peirce's
+law, `¬¬A → A` and the theorems that need them. Internalization and the passage
+from an axiomatically appropriate specification to `CSValidIn` are not
+formalized here.
 -/
 
 @[expose] public section
@@ -90,7 +94,8 @@ def CSValidIn (M : Model W Atom Var Const) (cs : ConstSpec Atom Var Const) : Pro
 def JModel (M : Model W Atom Var Const) (cs : ConstSpec Atom Var Const) : Prop :=
   AppClosed M ∧ SumClosed M ∧ RespectsCS M cs
 
-/-- The Hilbert system J_CS over a minimal-intuitionistic base. -/
+/-- The Hilbert system J_CS over the intuitionistic implicational base: a proper
+subsystem of classical J_CS (no Peirce's law, no `¬¬A → A`). -/
 inductive Proves (cs : ConstSpec Atom Var Const) : Formula Atom Var Const → Prop
   | k (A B) : Proves cs (.imp A (.imp B A))
   | s (A B C) : Proves cs (.imp (.imp A (.imp B C)) (.imp (.imp A B) (.imp A C)))
@@ -165,7 +170,7 @@ theorem introspection_sound (chk : Term Var Const → Term Var Const)
 
 end Soundness
 
-/-! ## Generated evidence: application and sum redistribute, they do not create -/
+/-! ## Generated evidence: none from an empty base; each generated term contains a base term -/
 
 /-- `u` occurs in `t` as a subterm. -/
 inductive Occurs : Term Var Const → Term Var Const → Prop
@@ -185,8 +190,9 @@ inductive Generated (base : Term Var Const → Formula Atom Var Const → Prop) 
   | sumLeft {s A} (t) : Generated base s A → Generated base (.sum s t) A
   | sumRight {t A} (s) : Generated base t A → Generated base (.sum s t) A
 
-/-- Each generated evidence term contains a base term: closure traces every
-admissible pair back to an item of the supplied base. -/
+/-- Each generated evidence term contains some base term. The base term's
+formula need not bear on the generated formula: application does yield evidence
+for new formulas. -/
 theorem generated_traces {base : Term Var Const → Formula Atom Var Const → Prop}
     {t : Term Var Const} {A : Formula Atom Var Const} (h : Generated base t A) :
     ∃ u B, base u B ∧ Occurs u t := by
@@ -332,8 +338,9 @@ def CoreLaws : Prop :=
 /-- Profile controls: nonfactive J-evidence (true evidence statement, false
 content); introspection failing without transitivity although closure,
 monotonicity and the checker clause hold; a derivable formula with no
-evidence term in a closed model with empty specification (no logical
-omniscience). -/
+evidence term in a closed model with empty specification (with an empty
+specification, derivability does not give evidence; internalization for an
+appropriate specification is not formalized). -/
 def ProfileControls : Prop :=
   (JModel (varModel towardTrue) (fun _ _ => False) ∧
     Sat (varModel towardTrue) false (.ev x p) ∧ ¬ Sat (varModel towardTrue) false p) ∧
@@ -347,9 +354,11 @@ def ProfileControls : Prop :=
 /-- The three cases. (i) Same truth and KD45 belief, different evidence: true
 belief with no evidence term, and true belief with a true evidence statement.
 (ii) A true evidence statement under reflexive (factive) alternatives whose
-content the agent withholds.
-(iii) A believed, nonfactively evidenced content that is false, hence known
-under no reflexive epistemic frame. -/
+content the agent withholds; the Doxastic belief relation is independent of the
+Fitting alternatives (with identified frames, `beliefOfEvidence_identified`
+shows evidence entails belief).
+(iii) A formally evidenced (EVIDENCE_FOR_BELIEF_1) false belief, hence known
+under no reflexive epistemic frame (immediate from falsity). -/
 def ThreeCases : Prop :=
   (JModel (emptyModel idFrame) (fun _ _ => False) ∧
     Doxastic.Believes (believerAt true) () (atomTruth (emptyModel idFrame) ()) true ∧
@@ -392,6 +401,17 @@ def F6Boundary : Prop :=
     EpistemicReasons.EpistemicNihilism (fun (_ : Unit) (_ : Formula Unit Unit Unit) => False) ∧
     ¬ EvidenceReasonBridge (varModel idFrame) true
       (fun (_ : Unit) (_ : Formula Unit Unit Unit) => False) () id)
+
+/-- Identified-frames control for case (ii): if the agent's Doxastic belief
+alternatives are the Fitting alternatives, a true evidence statement entails
+belief in its content. Case (ii) needs the two relations to differ. -/
+theorem beliefOfEvidence_identified {Agent : Type} (M : Model W Atom Var Const)
+    (c : Doxastic.Context Agent W) (a : Agent) (hId : c.belief a = M.frame) (w : W)
+    (t : Term Var Const) (A : Formula Atom Var Const) (h : Sat M w (.ev t A)) :
+    Doxastic.Believes c a (fun v => Sat M v A) w := by
+  intro v hv
+  rw [hId] at hv
+  exact h.2 v hv
 
 /-- The registered certificate: core laws, profile controls, three cases and
 the F6 boundary. -/

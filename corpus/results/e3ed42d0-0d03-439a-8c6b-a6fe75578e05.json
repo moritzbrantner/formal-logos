@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Logic.JustificationLogic.evidenceBoundary",
   "comparator_config": "results/e3ed42d0-0d03-439a-8c6b-a6fe75578e05/comparator.json",
   "status": "solution-present",
-  "description": "Zero-axiom. A checked minimal justification-logic layer: soundness relative to explicit closure, factive and introspective profiles with omission models, no logical omniscience, three belief/evidence cases, and the boundary between formal evidence and thin F6. The evidence calculus neither supplies an epistemic reason nor refutes nihilism by itself; the only refutations come from a supplied constant specification or base."
+  "description": "Zero-axiom. A checked minimal justification-logic layer over the intuitionistic implicational base (a proper subsystem of classical J_CS): soundness relative to explicit closure, factive and introspective profiles with omission models, derivability without evidence under an empty specification, three belief/evidence cases (case ii with a belief relation independent of the Fitting alternatives), and the boundary between formal evidence and thin F6. Formal evidence nihilism is refuted by any constant-specification entry, a stipulated input; F6 epistemic nihilism is untouched, and the evidence layer yields no epistemic reason without the named bridge."
 }
