@@ -942,6 +942,93 @@ pub fn check(root: &Path) -> Result<Option<Report>, String> {
 }
 
 // ---------------------------------------------------------------------------
+// Carrier retirements (#2242).
+
+/// The kinds of constant a `not_a_meaning` retirement may name.
+const CARRIER_KINDS: &[&str] = &["structure", "class", "inductive"];
+
+/// Why each `not_a_meaning` sense retirement (#1376, #2242) does not name a
+/// Type-valued declaration, one line per problem.
+///
+/// Such a retirement says the entry is a dictionary or carrier type, not a
+/// meaning of its term. The fresh entry of `corpus/definition-status.json`
+/// for the sense's `lean_declaration` (or, without one, its definition's)
+/// must therefore be a structure, class or inductive type whose
+/// `type_former` is true: its values are things, not propositions. A
+/// `Prop`-valued predicate is a meaning and cannot be retired this way. When
+/// the cache is absent, stale or lacks the entry, the retirement cannot be
+/// confirmed offline, which is also a problem (`lake build && truth
+/// definitions refresh --write`). Retirements of another category are not
+/// checked here.
+pub fn carrier_retirement_problems(root: &Path, corpus: &Corpus) -> Result<Vec<String>, String> {
+    let cache = read_cache(root)?;
+    let mut sources = Sources::new(root);
+    let tool_fresh = cache
+        .as_ref()
+        .is_some_and(|cache| cache.tool_sha256 == sources.tool_sha256());
+    let definitions: HashMap<&str, &Obj> = corpus
+        .records("definitions")
+        .into_iter()
+        .filter_map(|record| Some((record.get("id")?.as_str()?, record)))
+        .collect();
+    let mut problems = Vec::new();
+    for record in corpus.entries("disambiguations") {
+        let senses = record.fields.get("senses").and_then(Value::as_array);
+        for sense in senses.into_iter().flatten() {
+            let category = sense
+                .get("retired")
+                .and_then(|retired| retired.get("category"))
+                .and_then(Value::as_str);
+            if category != Some("not_a_meaning") {
+                continue;
+            }
+            let label = sense.get("label").and_then(Value::as_str).unwrap_or("?");
+            let declaration = sense
+                .get("lean_declaration")
+                .and_then(Value::as_str)
+                .or_else(|| {
+                    let id = sense.get("definition_id")?.as_str()?;
+                    definitions.get(id)?.get("lean_declaration")?.as_str()
+                })
+                .filter(|name| !name.is_empty());
+            let prefix = format!("{}: retired sense {label}", record.path);
+            let Some(declaration) = declaration else {
+                problems.push(format!(
+                    "{prefix}: a not_a_meaning retirement must name a lean_declaration (a structure, class or inductive type)"
+                ));
+                continue;
+            };
+            let entry = cache
+                .as_ref()
+                .filter(|_| tool_fresh)
+                .and_then(|cache| cache.entries.get(declaration))
+                .filter(|entry| sources.identity(declaration, &entry.lean) == entry.identity);
+            let Some(entry) = entry else {
+                problems.push(format!(
+                    "{prefix}: {CACHE} has no fresh entry for {declaration}, so it cannot be confirmed to be a Type-valued declaration (run `lake build && truth definitions refresh --write`)"
+                ));
+                continue;
+            };
+            let kind = text(&entry.lean, "kind");
+            if entry.lean.get("found") != Some(&Value::Bool(true)) {
+                problems.push(format!(
+                    "{prefix}: {declaration} is not a constant of the TruthCore environment"
+                ));
+            } else if !CARRIER_KINDS.contains(&kind) {
+                problems.push(format!(
+                    "{prefix}: {declaration} is a {kind}, not a structure, class or inductive type; a not_a_meaning retirement names a dictionary or carrier type"
+                ));
+            } else if entry.lean.get("type_former") != Some(&Value::Bool(true)) {
+                problems.push(format!(
+                    "{prefix}: {declaration} is a {kind} whose values may be propositions (Prop-valued): a predicate is a meaning and cannot be retired as not_a_meaning"
+                ));
+            }
+        }
+    }
+    Ok(problems)
+}
+
+// ---------------------------------------------------------------------------
 // Lexicon coverage by formal status.
 
 /// The coverage buckets of a technical token, weakest first.

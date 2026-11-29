@@ -6,7 +6,6 @@
   "sense_definition_ids": [
     "4433942e-aaf6-55a9-b777-66e55638103d",
     "e232f6c0-f1f9-5c99-9e26-946a8abe4f2e",
-    "cd5ae150-60fb-5992-8bd7-6a383b700ca6",
     "479d8b7c-1690-553b-9ad1-7aefcb82927f",
     "74837d29-c0ed-4e15-b7fa-4169f087d950"
   ],
@@ -29,7 +28,12 @@
       "id": "dc9f0fbf-65d2-4448-be7e-0dc5a30be896",
       "label": "RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_3",
       "definition_id": "cd5ae150-60fb-5992-8bd7-6a383b700ca6",
-      "lean_declaration": "TruthCore.Causality.EsseReceptionDefinitionFork.Frame"
+      "lean_declaration": "TruthCore.Causality.EsseReceptionDefinitionFork.Frame",
+      "retired": {
+        "category": "not_a_meaning",
+        "reason": "Retired 2026-11-29 (#2242): EsseReceptionDefinitionFork.Frame is the state-indexed interface (beings, principles, and independent Unites, Communicates and Received relations) in which the reception readings of this record are stated, like the #1376 definition-fork Frame; it is a dictionary, not a meaning of 'reception of esse'. Its uuid and label stay reserved.",
+        "reference": "#2242"
+      }
     },
     {
       "id": "7b7327fe-55b8-4fc4-8637-a9008a0f28f2",

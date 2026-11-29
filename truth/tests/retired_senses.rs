@@ -4,6 +4,11 @@
 //! statement A, now linked to T_1. As an active sense, T_3 makes ARG-AD mix
 //! senses; retired, it is no longer a sense of T, while its uuid and label
 //! stay reserved and no record may name it.
+//!
+//! T_3 names `TruthCore.Fix.FixDictionary`, a Type-valued structure added to
+//! the fixture's Lean module, and the fixture's offline
+//! `corpus/definition-status.json` confirms it (#2242): a `not_a_meaning`
+//! retirement must name such a carrier type, never a predicate.
 
 use serde_json::{Value, json};
 use std::{
@@ -19,6 +24,9 @@ const DEF_X: &str = "b18da513-0646-5838-a9e1-bc2d4ba6c378";
 const DEF_Z: &str = "7d1a3c55-0b6e-4f4e-9d0a-5a1f6f1d2c33";
 const SENSE_1: &str = "11111111-1111-4111-8111-111111111111";
 const SENSE_3: &str = "33333333-3333-4333-a333-333333333333";
+const MODULE_FILE: &str = "TruthCore/Fix/Solution.lean";
+const DICTIONARY: &str = "TruthCore.Fix.FixDictionary";
+const STATUS: &str = "corpus/definition-status.json";
 
 struct Fixture(PathBuf);
 
@@ -66,11 +74,20 @@ fn fixture(name: &str) -> Fixture {
         .unwrap()
         .push(json!({
         "id": SENSE_3, "label": "T_3", "definition_id": DEF_Z,
-        "lean_declaration": "TruthCore.Fix.fixD",
+        "lean_declaration": DICTIONARY,
         "retired": {"category": "not_a_meaning",
                     "reason": "Retired in the fixture: a shared dictionary, not a meaning of t.",
                     "reference": "#1376"}}));
     write(&root, DISAMBIGUATION, &disambiguation);
+    let module = root.join(MODULE_FILE);
+    let mut lean = fs::read_to_string(&module).unwrap();
+    lean.push_str("structure FixDictionary where\n  Carrier : Type\n");
+    fs::write(&module, lean).unwrap();
+    write_status(
+        &root,
+        json!({"found": true, "kind": "structure",
+        "module": "TruthCore.Fix.Solution", "proof": false, "type_former": true}),
+    );
     for (path, definition) in [
         ("corpus/statements/00-STMT-A.json", DEF_X),
         ("corpus/statements/03-STMT-D.json", DEF_Z),
@@ -80,6 +97,23 @@ fn fixture(name: &str) -> Fixture {
         write(&root, path, &statement);
     }
     Fixture(root)
+}
+
+/// The definition-status cache with one fresh entry for the dictionary: the
+/// fixture has no exporter, so the tool hash is `missing`, and the identity
+/// is the hash of the module file, as `truth definitions refresh` writes it.
+fn write_status(root: &Path, lean: Value) {
+    let module = fs::read(root.join(MODULE_FILE)).unwrap();
+    let identity = format!(
+        "source:{MODULE_FILE}:{}",
+        truth::bind_check::sha256_hex(&module)
+    );
+    write(
+        root,
+        STATUS,
+        &json!({"schema_version": 1, "note": "fixture", "tool_sha256": "missing",
+                "entries": {DICTIONARY: {"identity": identity, "lean": lean}}}),
+    );
 }
 
 fn check(root: &Path) -> Output {
@@ -116,6 +150,66 @@ fn a_retired_sense_is_not_a_use_of_the_term() {
         "{}",
         String::from_utf8_lossy(&output.stderr)
     );
+}
+
+#[test]
+fn a_carrier_retirement_needs_a_type_valued_declaration() {
+    let fixture = fixture("prop-valued");
+    write_status(
+        &fixture.0,
+        json!({"found": true, "kind": "inductive", "module": "TruthCore.Fix.Solution",
+               "proof": false, "type_former": false}),
+    );
+    fails_with(&fixture.0, "Prop-valued");
+}
+
+#[test]
+fn a_carrier_retirement_cannot_name_a_definition() {
+    let fixture = fixture("definition-kind");
+    write_status(
+        &fixture.0,
+        json!({"found": true, "kind": "definition", "module": "TruthCore.Fix.Solution",
+               "proof": false, "parameter_wrapper": false, "head": null, "constants": []}),
+    );
+    fails_with(&fixture.0, "not a structure, class or inductive type");
+}
+
+#[test]
+fn a_carrier_retirement_fails_without_definition_status() {
+    let fixture = fixture("no-status");
+    fs::remove_file(fixture.0.join(STATUS)).unwrap();
+    fails_with(
+        &fixture.0,
+        "cannot be confirmed to be a Type-valued declaration",
+    );
+}
+
+#[test]
+fn a_carrier_retirement_fails_on_a_stale_entry() {
+    let fixture = fixture("stale-status");
+    let module = fixture.0.join(MODULE_FILE);
+    let mut lean = fs::read_to_string(&module).unwrap();
+    lean.push_str("-- edited after the refresh\n");
+    fs::write(&module, lean).unwrap();
+    fails_with(
+        &fixture.0,
+        "has no fresh entry for TruthCore.Fix.FixDictionary",
+    );
+}
+
+#[test]
+fn a_duplicate_retirement_is_not_a_carrier_check() {
+    // Only not_a_meaning retirements are confirmed against the cache.
+    let fixture = fixture("duplicate-unchecked");
+    fs::remove_file(fixture.0.join(STATUS)).unwrap();
+    edit_sense(&fixture.0, |sense| {
+        sense["retired"]["category"] = json!("duplicate_of");
+        sense["retired"]["duplicate_of"] = json!(SENSE_1);
+        sense["lean_declaration"] = json!("TruthCore.Fix.fixB");
+    });
+    let output = check(&fixture.0);
+    let stderr = String::from_utf8_lossy(&output.stderr);
+    assert!(!stderr.contains("Type-valued"), "{stderr}");
 }
 
 #[test]
@@ -608,10 +702,11 @@ fn a_duplicate_names_the_same_lean_declaration_as_its_target() {
                                   "reason": "Retired in the fixture: the same meaning as T_1.",
                                   "reference": "#2222"});
     });
-    // T_3 names fixD and T_1 names fixB: distinct declarations, distinct senses.
+    // T_3 names FixDictionary and T_1 names fixB: distinct declarations,
+    // distinct senses.
     fails_with(
         &fixture.0,
-        "a duplicate_of retirement must name the same lean_declaration as its target (TruthCore.Fix.fixD against TruthCore.Fix.fixB)",
+        "a duplicate_of retirement must name the same lean_declaration as its target (TruthCore.Fix.FixDictionary against TruthCore.Fix.fixB)",
     );
     edit_sense(&fixture.0, |sense| {
         sense["lean_declaration"] = json!("TruthCore.Fix.fixB");
