@@ -73,6 +73,8 @@ pub struct Data {
     /// `sha256:` of the exporter, `lean-toolchain` and `lake-manifest.json`.
     pub inputs: String,
     pub spans: BTreeMap<String, Span>,
+    /// Source file -> `sha256` of its context lines ([`context_hash`]).
+    pub contexts: BTreeMap<String, String>,
     pub inclusions: BTreeMap<String, Inclusion>,
     pub records: BTreeMap<String, RecordReach>,
 }
@@ -196,6 +198,81 @@ pub fn tool_input(disambiguations: &[&Entry], statements: &[&Entry]) -> String {
            "sense_constants": sense_constants(disambiguations.iter().copied()),
            "records": records})
     .to_string()
+}
+
+/// Fails unless `lake build --no-build TruthCore` reports every target up
+/// to date: the exporter reads .olean files, and a build older than the
+/// sources must not be written as fresh.
+pub fn build_up_to_date(root: &Path) -> Result<(), String> {
+    let status = std::process::Command::new("lake")
+        .args(["build", "--no-build", ROOT_MODULE])
+        .current_dir(root)
+        .stdout(std::process::Stdio::null())
+        .stderr(std::process::Stdio::null())
+        .status()
+        .map_err(|error| format!("senses inclusions needs `lake` on PATH: {error}"))?;
+    if status.success() {
+        Ok(())
+    } else {
+        Err(format!(
+            "the Lean build is not up to date (`lake build --no-build {ROOT_MODULE}` failed); run `lake build` before `truth senses inclusions`"
+        ))
+    }
+}
+
+/// Keywords of the lines outside declarations that change how a module's
+/// declarations elaborate.
+const CONTEXT_KEYWORDS: &[&str] = &[
+    "variable",
+    "universe",
+    "open",
+    "namespace",
+    "section",
+    "noncomputable",
+    "end",
+    "set_option",
+    "attribute",
+    "notation",
+    "infix",
+    "infixl",
+    "infixr",
+    "prefix",
+    "postfix",
+    "macro",
+    "macro_rules",
+    "syntax",
+    "local",
+    "scoped",
+    "export",
+    "include",
+    "omit",
+    "import",
+    "public",
+];
+
+/// The `sha256` of a module's context lines: every line that starts (at
+/// column 0) with one of [`CONTEXT_KEYWORDS`], with its indented
+/// continuation lines. Comments and declarations do not count, so a comment
+/// edit leaves it unchanged while `variable {World : Type u}` becoming
+/// `{World : Type}` changes it.
+pub fn context_hash(text: &str) -> String {
+    let mut kept = Vec::new();
+    let mut continuing = false;
+    for line in text.lines() {
+        let indented = line.starts_with(char::is_whitespace);
+        if continuing && indented && !line.trim().is_empty() {
+            kept.push(line);
+            continue;
+        }
+        let word = line
+            .split(|c: char| !(c.is_alphanumeric() || c == '_'))
+            .next();
+        continuing = !indented && word.is_some_and(|word| CONTEXT_KEYWORDS.contains(&word));
+        if continuing {
+            kept.push(line);
+        }
+    }
+    sha256_hex(kept.join("\n").as_bytes())
 }
 
 /// Runs `scripts/SenseInclusions.lean` (after `lake build`).
@@ -384,6 +461,9 @@ pub fn build(
                     span.file
                 ));
             }
+            data.contexts
+                .entry(span.file.clone())
+                .or_insert_with(|| context_hash(&text));
             data.spans.insert(name, span);
         }
     }
@@ -433,8 +513,9 @@ pub fn render(data: &Data) -> String {
         "spans",
         &data.spans,
         |s| json!({"file": s.file, "first": s.first, "lines": s.lines, "sha256": s.sha256}),
-        true,
+        false,
     );
+    section(&mut out, "contexts", &data.contexts, |c| json!(c), true);
     out.push_str("}\n");
     out
 }
@@ -509,6 +590,12 @@ pub fn parse(source: &str) -> Result<Data, String> {
             },
         );
     }
+    for (file, hash) in object("contexts")? {
+        let hash = hash
+            .as_str()
+            .ok_or_else(|| format!("{FILE}: contexts: {file} must be a string"))?;
+        data.contexts.insert(file.clone(), hash.to_owned());
+    }
     Ok(data)
 }
 
@@ -577,6 +664,21 @@ pub fn stale(root: &Path, data: &Data) -> Vec<Stale> {
             let Some(span) = data.spans.get(declaration) else {
                 continue;
             };
+            let context = *fresh
+                .entry(format!("context\0{}", span.file))
+                .or_insert_with(|| {
+                    let text = files
+                        .entry(span.file.clone())
+                        .or_insert_with(|| fs::read_to_string(root.join(&span.file)).ok());
+                    text.as_deref().map(context_hash) == data.contexts.get(&span.file).cloned()
+                });
+            if !context {
+                changed = Some(format!(
+                    "the variable, open, notation or option lines of {}",
+                    span.file
+                ));
+                break;
+            }
             let ok = *fresh
                 .entry(declaration.clone())
                 .or_insert_with(|| span_fresh(root, span, &mut files));
@@ -664,6 +766,17 @@ mod tests {
     use super::*;
 
     #[test]
+    fn context_lines_exclude_comments_and_declarations() {
+        let base = "import A\nvariable {W : Type u}\n  (x : W)\n-- note\ndef f : Prop := True\n";
+        let hash = context_hash(base);
+        assert_eq!(context_hash(&base.replace("-- note", "-- other")), hash);
+        assert_eq!(context_hash(&base.replace("True", "False")), hash);
+        assert_ne!(context_hash(&base.replace("Type u", "Type")), hash);
+        assert_ne!(context_hash(&base.replace("(x : W)", "(y : W)")), hash);
+        assert_ne!(context_hash(&format!("open Nat\n{base}")), hash);
+    }
+
+    #[test]
     fn render_and_parse_round_trip() {
         let mut data = Data {
             inputs: "sha256:00".into(),
@@ -694,6 +807,7 @@ mod tests {
                 sha256: "ab".into(),
             },
         );
+        data.contexts.insert("N.lean".into(), "cd".into());
         assert_eq!(parse(&render(&data)).unwrap(), data);
         assert!(parse("{\"inputs\": \"x\", \"inclusions\": {\"x\": {\"reaches\": 1}}}").is_err());
     }

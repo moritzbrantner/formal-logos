@@ -341,6 +341,16 @@ fn a_stale_entry_fails_check_and_names_the_fix() {
         report(&edited.0)["stale_inclusions"],
         json!(["TruthCore.Fix.fixD (TruthCore.Fix.fixD in TruthCore/Fix/Solution.lean changed)"])
     );
+    // A context line (an option, `variable` or `open`) stales the entries
+    // whose declarations live in that module.
+    let context = fixture("stale-context", STRONG, STRONG_D, true);
+    let solution = context.0.join(SOLUTION);
+    let text = fs::read_to_string(&solution).unwrap();
+    fs::write(&solution, format!("set_option autoImplicit false\n{text}")).unwrap();
+    fails_with(
+        &context.0,
+        "(the variable, open, notation or option lines of TruthCore/Fix/Solution.lean changed)",
+    );
     // A toolchain change stales every entry.
     let toolchain = fixture("stale-toolchain", STRONG, STRONG_D, true);
     fs::write(

@@ -79,6 +79,7 @@ fn inclusions(args: &Args, corpus: &truth::Corpus) -> Output {
     use truth::senses::inclusions::{self as inc, FILE};
     let disambiguations = corpus.entries("disambiguations");
     let statements = corpus.entries("statements");
+    inc::build_up_to_date(&args.root).map_err(failure)?;
     let input = inc::tool_input(&disambiguations, &statements);
     let described = inc::run_tool(&args.root, &input).map_err(failure)?;
     let computed =
