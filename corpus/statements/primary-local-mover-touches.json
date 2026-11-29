@@ -9,5 +9,10 @@
     "315fb7d0-ddae-5a72-b089-e832cdf8fc66",
     "b4c14a65-2a0c-5d35-a43d-bf3018f11401",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
-  ]
+  ],
+  "connection_plan": {
+    "target_statement_id": "226c38f6-7bf4-552a-9a85-733cfa41d0fa",
+    "missing_bridge": "From this contact premise, the typed VII.1 local regress concludes that no infinite chain of local moved movers joined by contact exists; then a typed identification of each per se ordered series of movers in local motion (DEF-PER-SE-ORDERED-SERIES) with such a chain, and the scope step from local motion to every reduction from potency to act.",
+    "blocker": "VII.1's reductio covers only local, bodily motion joined by contact; no typed relation between such a chain and a per se ordered mover series is formalized, and the scope step is the open STMT-EVERY-REDUCTION-TO-ACT-IS-PHYSICAL-MOTION."
+  }
 }

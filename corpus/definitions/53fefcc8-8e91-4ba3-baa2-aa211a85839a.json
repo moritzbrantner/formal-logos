@@ -1,0 +1,8 @@
+{
+  "id": "53fefcc8-8e91-4ba3-baa2-aa211a85839a",
+  "label": "Nothing between: no intermediate lies between a mover and what it moves",
+  "term": "nothing between (οὐδὲν μεταξύ)",
+  "definition": "`NothingBetween y x`: nothing is between y and x. Physics VII.2, 243a4-5, explains the primary mover's being 'together' with the moved (ἅμα) as this. It is a supplied primitive relation. It is not touching or continuity (`Touches`, the VII.1 vocabulary): V.3, 226b21-23, defines touching by extremities being together, so passing from nothing between to touching is the separate open bridge NothingBetweenIsContact. Example: a hand pushing a stone it is pressed against. Non-example: a stone moved by a stick, with the stick between hand and stone (the hand is then not the primary mover).",
+  "basis": "stipulative",
+  "note": "Analyst formulation for the typed reading of Physics VII.2 (issue #1557, audit item ARIST-PHYS-243A15-FOUR-MODES-A); attribution deferred. A claim on VII.2, 243a4-5 (λέγω δὲ τὸ ἅμα, ὅτι οὐδέν ἐστιν αὐτῶν μεταξύ) would source it."
+}

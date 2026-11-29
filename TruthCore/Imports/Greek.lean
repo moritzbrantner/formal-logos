@@ -68,7 +68,9 @@ public import TruthCore.Greek.Aristotle.Physics.BookVII.Chapter4
 public import TruthCore.Greek.Aristotle.Physics.BookVII.Chapter5
 public import TruthCore.Greek.Aristotle.Physics.LocalContactComposition
 public import TruthCore.Greek.Aristotle.Physics.Typed.Capacity
+public import TruthCore.Greek.Aristotle.Physics.Typed.ChangeKinds
 public import TruthCore.Greek.Aristotle.Physics.Typed.CosmicChange
+public import TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact
 public import TruthCore.Greek.Aristotle.Physics.Typed.Motion
 public import TruthCore.Greek.Aristotle.Physics.Typed.Zeno
 public import TruthCore.Greek.Aristotle.SynonymousCause

@@ -1,0 +1,15 @@
+{
+  "id": "4c8eea18-eea4-461c-941d-0cc4db390028",
+  "label": "Every KINESIS_2 motion is from a subject to a subject, from the three kinds of change",
+  "argument_id": "53ee0bc3-0af8-4a99-b04b-4a18c7996a07",
+  "challenge_module": "TruthCore.Results.Aristotle.Physics.TypedChangeKinds.Challenge",
+  "solution_module": "TruthCore.Results.Aristotle.Physics.TypedChangeKinds.Solution",
+  "theorem": "TruthCore.Results.Aristotle.Physics.TypedChangeKinds.onlySubjectToSubjectIsMotion",
+  "comparator_config": "results/4c8eea18-eea4-461c-941d-0cc4db390028/comparator.json",
+  "status": "solution-present",
+  "description": "Physics V.1, 225a34-225b3, typed: a motion (KINESIS_2) is a change (KINESIS_1) by the sense bridge, so it is of one of the three kinds; the subject-to-nonsubject and nonsubject-to-subject kinds are not motions; so it is from a subject to a subject. Typed revision of the legacy transcription ARIST-PHYS-225A-225B-ONLY-SUBJECT-TO-SUBJECT-MOTION, which mixes the two senses and lacks the bridge. The Comparator config also checks the omission control (without the bridge, a 'motion' from nonsubject to nonsubject satisfies the other premises and falsifies the conclusion) and the re-presentation lemma: with the change classifier free the premises hold exactly when the conclusion does, and V.1's own taxonomy is a recovering witness that counts generation and corruption as changes, so the result is marked as restating its conclusion (#2190). Its value is the explicit sense split and bridge, not independent support. Conditional consequence only; off the root, with a connection plan.",
+  "restates_conclusion": {
+    "lemma": "TruthCore.Results.Aristotle.Physics.TypedChangeKinds.premisesIffConclusion",
+    "note": "With the change classifier (KINESIS_1) existentially closed, the bridge, the three-kinds premise and the not-motions premise hold exactly when the conclusion holds. One recovering witness, change := motion, is no intended model. Another, V.1's own taxonomy (change := motion or corruption or generation, secondWitness), counts generation and corruption as changes and not motions; it coincides with KINESIS_1 on non-accidental changes if every non-accidental subject-to-subject change is a motion, which 225b1-3 can be read to state and V.2 supports by excluding the other categories. The strongest case against restatement, accidental changes with contradictory termini in the carrier, is not a reason this argument needs. So within V.1's theory the middle term is recoverable from the motion classifier and the termini: the result re-presents its conclusion; its value is the explicit sense split and bridge, not independent warrant."
+  }
+}
