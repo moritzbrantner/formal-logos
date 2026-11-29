@@ -1,0 +1,9 @@
+{
+  "id": "dd673fa1-b6fe-4272-987e-009b79493e0c",
+  "label": "Source ownership of all immediate productive inputs",
+  "term": "only source-owned immediate inputs",
+  "definition": "OnlySourceInputs m g e requires that every productive contributor in every admitted and exercised record for e has g as bearer. An enabling condition is not counted as a productive contributor. A recipient-owned contributor may itself have a productive path from g while failing this test.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SuppliedInference.OnlySourceInputs",
+  "note": "This is a scope diagnostic, not a proposed definition of the Total parameter in GivingPreservesDeterminations. The test differs from lack of independently supplied productive actuality; treating either as sufficient or necessary for metaphysical no-co-cause totality requires separate warrant. The finite model supplies the contributor classification rather than proving it about actual cognition. See docs/notes/supplied-inference-and-intellect.md."
+}

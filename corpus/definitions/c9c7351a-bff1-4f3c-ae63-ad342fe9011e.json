@@ -1,0 +1,9 @@
+{
+  "id": "c9c7351a-bff1-4f3c-ae63-ad342fe9011e",
+  "label": "All represented constituents are actual",
+  "term": "simultaneous constituent actuality",
+  "basis": "stipulative",
+  "definition": "Every represented real constituent has its assigned actuality fact holding at the selected world. This says neither pure act nor absence of reception, potency or proper constituents. A fully actual ordinary composite illustrates the distinction.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.AllConstituentsActualAt",
+  "note": "Stipulative analyst formulation, attribution deferred (docs/notes/actualization-constituency-grounds.md). Stipulated as the factive sense CONSTITUENT_ACTUALITY_1 of disambiguation 5e3f4831-207d-4fff-ae48-c414e06a01c3, used only in the ordinary controls to show that simultaneous actuality is no evidence of simplicity. It is not a reading of pure act and attributes nothing to a source."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "8c9136ff-44e0-4dbf-8bca-76928c557be6",
+  "label": "Semantic grounding diagnostic: contentControls",
+  "subject_kind": "result",
+  "subject_id": "b6aa3394-24fa-4ae8-a597-e78b72f8fdbe",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d1fb6414-976e-4833-908d-17787cca2502",
+  "note": "Topical test of one rationale for the recognition bridge d1fb6414-976e-4833-908d-17787cca2502: that only the bearer's apprehension can fix an individuating stand-in's content. In a vocabulary without Apprehends, a fixed one-function consumer admits exactly one truth-set content; finer tagged contents stay coextensional until an added selector removes the tie; a two-function consumer leaves even truth conditions open. So the function fixes the truth-set grain without apprehension, while the finer grain needs a further selector whose bearer the type leaves open. No type reaches the bridge's ContainsGenerically, value-dependent favouring or Apprehends, so the result neither meets the antecedent nor refutes the consequent."
+}

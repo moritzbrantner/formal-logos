@@ -203,9 +203,27 @@ scripts/bootstrap-verifier.sh   # needs git, lake, cargo and go
 ```
 
 It checks out the `lean4export` tag that matches the pinned Lean version.
-Set `TRUTH_CORE_VERIFIER_HOME` to keep a separate verifier per toolchain.
-`verify-result.sh` and `verify-library.sh` stop with a message when the
-verifier's `lean4export` was built for a different toolchain.
+To keep a separate verifier per toolchain, set `TRUTH_CORE_VERIFIER_HOME` or
+`git config --local truthcore.verifierHome <path>`. `bootstrap-verifier.sh`,
+`verify-result.sh`, `verify-library.sh` and `scripts/worker_env.py` resolve the
+home the same way (the variable, then the Git setting, then
+`~/.cache/truth-core-verifier`; `python3 scripts/worker_env.py --verifier-home`
+prints it). `verify-result.sh` and `verify-library.sh` stop with a message when
+the verifier's `lean4export` was built for a different toolchain.
+
+### Private auxiliary constants in Comparator
+
+Comparator follows every constant a Solution theorem uses and compares it
+between the Challenge export and the Solution export. A proof that elaborates
+through a private auxiliary of an imported declaration, such as the match
+auxiliary `_private.….Nat.add_le_add_left.match_1_1` of a core lemma, can be
+rejected with `constant does not match between challenge and solution:
+_private.…` (seen on #2145, lane C round 3). The Challenge is an ordinary file
+and the Solution a `module`, and the two exports need not agree on such a
+private constant. The check is right to compare it; the fix is in the proof:
+avoid the lemma whose proof goes through the private auxiliary and close the
+goal by `omega`, `decide` or a public lemma instead. Comparator names the
+offending constant, and its message adds this hint for a `_private` name.
 
 To bump Mathlib, change `rev` in `lakefile.toml` to a release tag, copy that
 tag's `lean-toolchain`, run `lake update`, rebuild the verifier, and run

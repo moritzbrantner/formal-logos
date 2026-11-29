@@ -18,6 +18,8 @@ public import TruthCore.Causality.ActualPartsDeclarationControls
 public import TruthCore.Causality.ActualRootUniqueness
 public import TruthCore.Causality.ActualUnderivedEssenceEsse
 public import TruthCore.Causality.ActualityImportControls
+public import TruthCore.Causality.ActualizationConstituency
+public import TruthCore.Causality.ActualizationConstituencyControls
 public import TruthCore.Causality.AncestorIndividuation
 public import TruthCore.Causality.AppetiteAppraisal
 public import TruthCore.Causality.AppetitePowerExercise
@@ -332,6 +334,7 @@ public import TruthCore.Causality.SelectionScope
 public import TruthCore.Causality.SelfCausationPriority
 public import TruthCore.Causality.SelfMotionSeparation
 public import TruthCore.Causality.SelfOperationLife
+public import TruthCore.Causality.SemanticGrounding
 public import TruthCore.Causality.SimpleUnityCarriage
 public import TruthCore.Causality.SoleEsseGiver
 public import TruthCore.Causality.SourceForest
@@ -355,6 +358,7 @@ public import TruthCore.Causality.SubjectFocalRoles
 public import TruthCore.Causality.SubtractionArgument
 public import TruthCore.Causality.SuccessionPotency
 public import TruthCore.Causality.Supertasks
+public import TruthCore.Causality.SuppliedInference
 public import TruthCore.Causality.SupplierAudit
 public import TruthCore.Causality.SupplierAuditCertificates
 public import TruthCore.Causality.SupplierAuditLikelihood

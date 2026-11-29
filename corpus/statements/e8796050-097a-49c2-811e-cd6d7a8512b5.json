@@ -1,0 +1,10 @@
+{
+  "id": "e8796050-097a-49c2-811e-cd6d7a8512b5",
+  "label": "Value constitution uniquely fixes the weight order and excludes its reverse",
+  "paraphrase": "The inherited rank-sensitive source still actually gives being using its fixed intrinsic numerical table. The order defined by those weights satisfies ValueConstitution and ranks c over d; its reverse does neither. Any two relations satisfying constitution for the same weights agree pointwise. The type proves uniqueness under the constitution premise; it does not prove that evaluation is open. That the giving frame alone leaves the evaluative order unfixed is a fact about the vocabulary, which has no evaluative field: the constitution premise is the separate, open normative bridge, not a demonstrated variation of real goodness with all metaphysical grounds fixed.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.Control.NormativeControls",
+  "definition_ids": [
+    "9ebec48d-c2f9-40d7-afd5-219c4455e661",
+    "e894ad07-da74-412f-b679-068ec08530b3"
+  ]
+}

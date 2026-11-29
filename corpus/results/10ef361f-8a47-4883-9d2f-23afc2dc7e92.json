@@ -1,0 +1,11 @@
+{
+  "id": "10ef361f-8a47-4883-9d2f-23afc2dc7e92",
+  "label": "Derive factor coverage, then realizer coverage under support closure",
+  "argument_id": "9795e527-8d24-472d-8599-83a225b4d84a",
+  "challenge_module": "TruthCore.Results.Causality.ActualizationConstituency.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ActualizationConstituency.Solution",
+  "theorem": "TruthCore.Results.Causality.ActualizationConstituency.supportCoverage",
+  "comparator_config": "results/10ef361f-8a47-4883-9d2f-23afc2dc7e92/comparator.json",
+  "status": "solution-present",
+  "description": "Three universal conditionals: proper supports plus response locality plus proper-constituent detectability imply support coverage; support coverage plus a presented whole and realizer-support closure imply exhaustive equality-coverage; singleton realizer supports imply closure. Probes are supplied analytical configurations, not certified possible worlds. None of locality, detectability or closure is established for a necessary foundation."
+}

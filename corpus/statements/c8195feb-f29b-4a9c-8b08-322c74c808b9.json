@@ -1,0 +1,13 @@
+{
+  "id": "c8195feb-f29b-4a9c-8b08-322c74c808b9",
+  "label": "Root specification actualities are posterior to one fixed target",
+  "paraphrase": "OPEN: at each actual root, every eligible specification fact is downstream of the designated target actuality in a nonempty finite chain of the SAME fact-priority relation. A posterior description or intentional presence of a factor cannot silently replace the actuality of that factor when the contribution premise concerns the latter. Target identity and interpretation remain fixed across both premises.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.RootSpecificationsPosterior",
+  "definition_ids": [
+    "d9b8c61c-9738-4d66-80e5-6eadaee69a54",
+    "855583da-620c-4c3e-9fa6-c00db8c8f348",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "fe123142-31a9-49b5-840b-716bd6a0a98f",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ]
+}
