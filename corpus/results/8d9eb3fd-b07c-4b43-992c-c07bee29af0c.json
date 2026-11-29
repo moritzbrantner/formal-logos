@@ -1,0 +1,11 @@
+{
+  "id": "8d9eb3fd-b07c-4b43-992c-c07bee29af0c",
+  "label": "Opposite admitted next values from populated one-step recombination at every cutoff",
+  "argument_id": "94a642e3-6a87-437c-a853-af15403354f3",
+  "challenge_module": "TruthCore.Results.Explanation.NextValueExposure.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.NextValueExposure.Solution",
+  "theorem": "TruthCore.Results.Explanation.NextValueExposure.nextValueFromRecombination",
+  "comparator_config": "results/8d9eb3fd-b07c-4b43-992c-c07bee29af0c/comparator.json",
+  "status": "solution-present",
+  "description": "An every-cutoff instance of 33c7a1c3 (exposureCertificate conjuncts 5 and 4 at k = n+1): population and one-step recombination give adjacent-pair richness and then both values at n+1. Prefix closure and whole-suffix richness are not used (controls conjunct 3). Not a re-presentation: #1808's single-failure selector has both next values at every cutoff while one-step recombination fails (conjunct 4), a non-vacuous witness. Establishes neither premise; the bridge from brute contingency to recombination is open."
+}

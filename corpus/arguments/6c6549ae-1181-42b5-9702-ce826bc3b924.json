@@ -46,6 +46,7 @@
     "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "1d8890c0-afe2-5cdb-a400-0bbd4b79053d",
     "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "ad844320-77ce-5786-96d7-4b02f874269d",
     "5766de66-8a37-5b04-aa65-9eec53319f50",
     "d980bbd2-1a96-564c-bc0d-4065d7786715",
     "a49e4cf1-ca4f-5519-9724-892af257cedb",
@@ -76,6 +77,7 @@
     "508617ab-cf24-5f3b-a387-64b3991359ec"
   ],
   "strong_version_needed": {
-    "d7741cdc-881b-5bda-85ce-d70223162f78": "The proof uses the second conjunct (And.right): a being whose esse differs from its essence is composite (in ClassicalAttributesLocalLogic.godHasClassicalAttributes), to exclude a distinct esse in a being known not to be composite. The weak version MatterFormIsComposite (6a9199b7) is only the matter–form conjunct."
+    "d7741cdc-881b-5bda-85ce-d70223162f78": "The proof uses the second conjunct (And.right): a being whose esse differs from its essence is composite (in ClassicalAttributesLocalLogic.godHasClassicalAttributes), to exclude a distinct esse in a being known not to be composite. The weak version MatterFormIsComposite (6a9199b7) is only the matter–form conjunct.",
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d": "Rerouted (#1517): the esse instance CauseOfBeingIsMoreInBeing (cffad050) suffices. The sibling argument 'Classical attributes from actual-bearer local logic, at-esse ascent' (result c00c82df) proves the same conclusion from it with the other premises unchanged. This argument keeps the unrestricted premise only because its Challenge is frozen."
   }
 }

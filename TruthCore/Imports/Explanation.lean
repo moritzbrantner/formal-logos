@@ -54,6 +54,7 @@ public import TruthCore.Explanation.LocationPersistence
 public import TruthCore.Explanation.MechanismInterventionParity
 public import TruthCore.Explanation.NecessaryFactBoundary
 public import TruthCore.Explanation.NecessaryUltimateSource
+public import TruthCore.Explanation.NextValueExposure
 public import TruthCore.Explanation.NoBruteExistence
 public import TruthCore.Explanation.NoFoundationLawChaos
 public import TruthCore.Explanation.ObjectiveProbability

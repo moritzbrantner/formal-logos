@@ -1,0 +1,11 @@
+{
+  "id": "8e7467e4-3960-4729-8c8a-0c838383de2d",
+  "label": "No moral sentence is robustly apt, from O'Connor's denial and the aptitude bridge",
+  "argument_id": "884c29ac-584f-4fc1-9565-b5dce3193dcc",
+  "challenge_module": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Challenge",
+  "solution_module": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Solution",
+  "theorem": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.emotivismDeniesRobustAptness",
+  "comparator_config": "results/8e7467e4-3960-4729-8c8a-0c838383de2d/comparator.json",
+  "status": "solution-present",
+  "description": "Q-ROBUST-TRUTH, O'Connor's column (#1558): from his denial of truth value at all (STMT-MORAL-STATEMENTS-LACK-TRUTH-VALUE, neutral aptitude TRUTH_APT_1) and the open bridge aa8fb5ca that a robustly truth-apt sentence can be true or false, no moral sentence is robustly truth-apt. This is also the robust-only reading of his denial, so that reading holds whichever reading is chosen. The bridge relates TRUTH_APT_1 and TRUE_4, senses of different terms, so it is an ordinary listed premise, not a sense_bridges entry; it meets #1376's direction (used contrapositively) and non-triviality (Comparator checks the omission control) conditions. Conditional consequence; off the root, with a connection plan."
+}

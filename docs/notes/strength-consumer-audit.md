@@ -139,6 +139,8 @@ Grouped by strong → weak statement. Within a group, arguments that share one f
 
 ### d5a94eb1 `CauseOfQualityInAnotherIsMoreSuchReading` → `CauseOfBeingIsMoreInBeing` (cffad050): 62
 
+**Re-route status (2026-11-29, [re-route section](#re-route-of-the-esse-family-d5a94eb1-2026-11-29)).** Rerouted (33): 07d16972 0acc8761 100fd420 13338e9c 18dae702 1c648123 1f42ffcd 26e368d3 2b96f446 39c30529 3eafe507 4c30239f 51fd6d58 53819d8a 5ed93bb0 661ce61d 6948b865 6c6549ae 7217cf65 732e38d5 7366a9b4 79252a71 815d22c8 827fa9cd 87dd8489 8bbe817d bc0cff0b c1834d8b c8aa7df3 d8529011 e02bea79 ef122ccf fa24c576. Still blocked by inherited legacy sense mixing (28; the eighteen that #2227 repaired are now rerouted): CAUSE 117cc323 f8992ef7; GOD 1ac60473 3e86eea5 7be49bc0; CAUSE+GOD 7ce8ad4e 93b55dd2 abccd997 beec1dc1 c80c6911 fd1f7e75; CAUSE+GOD+POTENCY 3d06eda4 44782677 57cedd02 846a7b31 aad2f961 d49eccc1; CAUSE+GOD+SERIES_OF_CAUSES 1b0b6233 87ba10fe; CAUSE+GOD+POTENCY+SERIES_OF_CAUSES 1a88e3e9 3b0f4fa5; CAUSE+GOD+SUPPOSITUM ac6c9243; CAUSE+GOD+POTENCY+SUPPOSITUM 34293f25 5d2c8320; SUPPOSITUM d6e5072d f7cff910; BEING+MAXIMAL 210019ee 528ccadd. Not registered because its conclusion is off the root routes: c473ec4b.
+
 - 07d16972 0acc8761 100fd420 117cc323 13338e9c 18dae702 1a88e3e9 1ac60473 1b0b6233 1c648123 1f42ffcd 210019ee 26e368d3 2b96f446 34293f25 39c30529 3b0f4fa5 3d06eda4 3e86eea5 3eafe507 44782677 4c30239f 51fd6d58 528ccadd 53819d8a 57cedd02 5d2c8320 5ed93bb0 661ce61d 6948b865 6c6549ae 7217cf65 732e38d5 7366a9b4 79252a71 7be49bc0 7ce8ad4e 815d22c8 827fa9cd 846a7b31 87ba10fe 87dd8489 8bbe817d 93b55dd2 aad2f961 abccd997 ac6c9243 bc0cff0b beec1dc1 c1834d8b c473ec4b c80c6911 c8aa7df3 d49eccc1 d6e5072d d8529011 e02bea79 ef122ccf f7cff910 f8992ef7 fa24c576 fd1f7e75: Every application of the cause-is-more-such premise, including those inside the lemmas it is passed to (godIsSimple, atMostOneMaximeEns, maximeEnsIsGodViaFullDescription, …), is at the respect esse. That is exactly CauseOfBeingIsMoreInBeing CausesIn MoreIn esse (cffad050). Evidence: trace: all APPLY (y ; x ; esse ; …).
 
 ### 64498e7e `PerfectionsOfEffectPreexistInCauseReading` → `CauseOfABeingHasBeing` (4a5a43a5), `UniversalSourcePreexistence` (60176223), `WholeEffectContainmentInTotalCause` (4643a655): 58
@@ -320,6 +322,81 @@ Grouped by strong → weak statement. Within a group, arguments that share one f
 
 - ad5ad184: Only one natural body is used: x from hObs.1, with the directedness of that x. SomeNaturalBodiesActRegularlyForTheBestReading (fa37dde9) supplies such an x together with its regularly attained best end e, which is all the per-body reasoning of eachDirected needs at x. WitnessLocalTeleology.firstMover shows the same derivation from a single witness. Evidence: TeleologyFirstMover/Solution.lean:12-35; WitnessLocalTeleology/Solution.lean:9-29.
 
+## Re-route of the esse family d5a94eb1 (2026-11-29)
+
+Owner-approved follow-up (#1517, #1519): add new sibling arguments that prove the same conclusions from the weak version. Originals, their results and frozen Challenges are unchanged. Attempt record: [`corpus/attempts/ecb650b3-cb29-4a16-8538-7e94017b1a6c.json`](../../corpus/attempts/ecb650b3-cb29-4a16-8538-7e94017b1a6c.json). Batch: [`specs/more-in-being-reroute.toml`](../../specs/more-in-being-reroute.toml), Lean module `TruthCore.Results.Case.Catholicism.MoreInBeingReroute`.
+
+**Construction.** Every declaration that carries the "more such" hypothesis and is reachable from the 62 weak-suffices consumers was copied mechanically: 66 theorems plus two private helpers, in dependency order. Three things change in each copy:
+
+- the hypothesis type becomes `CauseOfBeingIsMoreInBeing CausesIn MoreIn esse` (for the selected-perfection lemma `causesRaiseDegree`, at its respect `r`);
+- the respect argument `esse` is dropped from each application of the hypothesis;
+- calls to other copied declarations point to the copies.
+
+A statement-level Lean check (scratch, not committed) compares each copy's type with its original's. It certifies "same statement, weaker binder at the same instance", not "same proof"; proofs are not compared. For all 66 public copies:
+- every other binder and the conclusion are definitionally equal;
+- each strong binder became a `CauseOfBeingIsMoreInBeing` binder whose implicit types, `CausesIn` and `MoreIn` arguments are definitionally equal to the strong binder's;
+- its respect slot is the original theorem's own `esse` binder (`F.esse` for the frame-based theorems), except in the helper `causesRaiseDegree`, where it is `r`; the only use of that helper instantiates `r := esse`;
+- neither the copy's type nor its proof mentions d5a94eb1.
+
+An independent diff of ten copies against their originals showed only the binder type, the dropped `esse` at applications, and redirects to sibling copies.
+
+**Registered results.** Thirty-three siblings are registered, verified by Comparator and NanoDa, and bound by bind-check. Their originals, by id, are listed in the re-route status above.
+- Fifteen were registered first. Eighteen more followed once #2227 repaired their originals' legacy sense mixing.
+- Each sibling's definitions and sense bridges follow its original's current record. Where #2227 changed the original, the sibling changes the same way: it links DEF-MAXIMUM-IN-A-PERFECTION, and the sibling of `39c30529` drops the MAXIMAL _6 → _1 bridge through `101bdd62`.
+- Seven are new root routes: `8efe604b` (sibling of `fa24c576`), `9892470b` (`e02bea79`), `bae9f518` (`7217cf65`), `42a46adc` (`18dae702`), `842c44bf` (`c1834d8b`), `492c760e` (`100fd420`) and `5793866c` (`2b96f446`). Each has exactly its original's open-leaf set.
+- The sibling of `ef122ccf` (result `10179f63`, at most one maximum in being) is placed, but it reaches the root only through transcriptions with closed premises (`transcription_closed`). It carries rule (d) closure there, not independent warrant.
+
+**Not registered (29).**
+- *Inherited sense mixing (28).* The originals still mix senses of CAUSE, GOD, POTENCY…ADOPTED, SUPPOSITUM…Q11, SERIES_OF_CAUSES, or BEING with MAXIMAL…GREATEST, without a sense bridge (grouped in the re-route status above). #2227 records the missing pieces: a GOD_4 → GOD_2 statement, a GOD_2 naming declaration, a split or reclassification of CAUSE_1/CAUSE_2, per-sense POTENCY statements, and SUPPOSITUM, SERIES_OF_CAUSES and BEING not yet examined. They are grandfathered in `corpus/sense-index-allowlist.json`, which may only shrink, so a new argument with the same statements fails `truth check`.
+  - This mixing does not come from d5a94eb1: cffad050 takes the same CAUSE_2 sense.
+  - The Lean copies exist as helpers. Registering them needs the sense bridges, which are separate research.
+- *Off the root routes (1).* The sibling of `c473ec4b` (GOD_4 is SIMPLE_4): its conclusion does not reach the root, so a new result fails the placement gate. The original is in the unplaced backlog. The copy remains a helper of the registered stage-two siblings.
+
+**Restatement probe (#2190).** None of the 33 is marked `restates_conclusion`, and neither is any of their originals.
+- The free parameters (InAct, MoreIn, CausesIn, the GOD_4 predicate, the frame fields) are the case's substantive primitives with recorded meanings, not selector or representation apparatus.
+- A witness that defined them from the conclusion would not be an intended model of those meanings, as `5ae23956` and `7464d5a7` show.
+- The originals are unmarked, and each sibling differs only by a weaker premise at the same use sites.
+
+**Frontier effect.** `truth frontier --routes --json`:
+
+| | routes | routes with d5a94eb1 as an open leaf | with cffad050 |
+|---|---|---|---|
+| main `951f8b593` | 28 | 25 | 0 |
+| this branch | 35 | 32 | 0 |
+
+- The seven new root routes still carry d5a94eb1. cffad050 has no stating claim, so the routes expand it through its smallest proof. That proof is the strength registration from d5a94eb1 (one leaf), not the six-premise derivation from reception limits (`fa1d11a9`).
+- `truth frontier-diff` adds 26 support alternatives (the 33 siblings less the seven whose conclusion is the root) and the seven routes. It changes no premise status. No existing route's leaves change. Nothing is formally lightened, and no frontier progress is claimed.
+- The circularity guard (#2214) does not apply: d5a94eb1 is derived from distinct-cause transfer, not through cffad050.
+
+**Direct prima facie warrant of the weak premise cffad050** ("a distinct cause of a thing's being is more in being than it").
+
+- *Scope.* Only distinct causes of being: CausesIn c x esse, CAUSE_2 at esse, with "more in being" the primitive MORE_1 at esse. Causes of other perfections, instruments and causes of becoming fall outside it, on the open reading of DISAMB-BECOMING-BEING-CAUSE. Every re-routed consumer applies it only where the cause gives being to another; this is a fact about use, not a reason for the premise.
+- *Positive reasons.*
+  1. It is derived (`fa1d11a9`) from "a cause of being is in act as to being" (`4ccb319f`), the reception bundle (`a9036c3c`, `cdb79aa6`, `39a4c28c`, `d0b76fb9`) and the exceeding step (`7030af77`). This derivation uses neither "nothing gives what it does not have" (`376d6a5a`) nor any transfer principle.
+  2. It is strictly narrower than d5a94eb1. The objections that the causal-possession audit found against arbitrary-perfection possession concern heat respects of an induction coil that causes no being, so they do not reach it ([causal-possession bottleneck §7](causal-possession-bottleneck.md#7-provisional-judgment-2026-11-27-second-repair)).
+- *Rivals.* Two recorded rivals bear on it directly. Neither is new to the re-route: both bear on d5a94eb1 equally.
+  - *Being has no degrees (shared dependency).* On a quantifier or univocity account of existence, "exists" admits no degrees, so `MoreIn esse c x` never holds. Then every distinct cause of being falsifies cffad050.
+    - Recorded as row 14 of [esse-root-leaves (f)](esse-root-leaves.md#f-recorded-objections-and-rivals-classified), against `e462cf2f`, `38cf20d9` and `331f4751`. See also the sense of "more being" in [(c)](esse-root-leaves.md#c-end-state-of-each-premise), DISAMB-BEING (univocity) and DISAMB-ORDER-OF-BEING.
+    - Justification as recorded there: the success of the quantificational analysis of existence statements (attribution deferred).
+    - It is sense-relative. It reaches the premise on the existence-as-quantifier reading of being. On DEF-ESSE's act reading it must deny graded actuality, which is a different thesis.
+    - It is shared with the grades premises of every esse route, so it does not discriminate between cffad050 and d5a94eb1 or between the re-routed and original arguments.
+  - *An equal-grade cause of being (specific to causes).* Univocal generation, where parents would cause a child's being and are not more in being than it.
+    - Mechanism: such a case falsifies the premise directly, even granting degrees of being.
+    - Justification: the ordinary judgment that parents bring children into existence.
+    - It bites only if parents are causes of being in the CAUSE_2-at-esse sense rather than causes of becoming. That is the open bridge reading of DISAMB-BECOMING-BEING-CAUSE.
+    - No case of a distinct sustaining cause of being at an equal grade is recorded.
+- *Assessment (provisional).* No direct prima facie warrant is recorded beyond the derivation `fa1d11a9` and the narrowing from d5a94eb1. It is better placed than d5a94eb1, since it avoids the arbitrary-perfection objections, but it inherits the degreeless-being rival in full. It has no stating source claim, and its support is either a derivation from open premises or the strength registration from d5a94eb1. Under the frontier's expansion rules it therefore carries no independent weight on any route.
+- *Revision conditions.*
+  - A case of a distinct cause of being that is not more in being than its effect.
+  - A defeater for the reception bundle, such as limitation without reception.
+  - A successful defence of univocal, degreeless existence against graded actuality, or conversely an established non-quantifier account of degrees of existence (the revision condition recorded for row 14 in [esse-root-leaves (g)](esse-root-leaves.md#g-overall-provisional-judgment-route-level-judgment-revision-conditions-and-next-test)).
+  - Positively: a stating claim for the esse instance, or establishment of its derivation's premises. Either would let routes stop at cffad050 instead of d5a94eb1.
+
+**Warnings.**
+- The 33 originals record `strong_version_needed` "Rerouted …", naming their sibling. The d5a94eb1 strength warning now lists 29 arguments: the 28 still blocked and `c473ec4b`.
+- Each sibling records, for the weak version's own strength pair cffad050 → IdentityCauseAscent (8176a284), why that further restriction cannot be used: no q.3 a.4 Profile, and the cause's esse–essence identity is not supplied at the use sites.
+- The siblings inherit the originals' other weak-suffices pairs (d9fad785, 64498e7e, f8ba2429, ee4ab504, 3b2d2d46, d7741cdc, 957a71fe) as warnings, which are queued for those families.
+
 ## Re-pinned bundle-audit rows
 
 Changing `strong_version_needed` changes the record bytes of audited arguments, so `bundle_audit.py` required review. Each row was re-inspected, its `reviewed_sha256` updated, and its `finding` appended with a dated note.
@@ -346,3 +423,7 @@ Changing `strong_version_needed` changes the record bytes of audited arguments, 
 | naming-first-mover-migration.json | fd1f7e75 | `corpus/arguments/CATHOLICISM-STAGE1-VIA-FULL-DESCRIPTION.json` | field added; reason reworded |
 | naming-first-mover-migration.json | d49eccc1 | `corpus/arguments/CATHOLICISM-STAGES-ONE-TWO-SAME-WITNESS.json` | field added; reason reworded |
 | naming-first-mover-migration.json | aad2f961 | `corpus/arguments/CATHOLICISM-STAGES-ONE-TWO-SAME-WITNESS-IDENTITY.json` | field added |
+| classical-attributes-migration.json | 1f42ffcd | `corpus/arguments/CATHOLICISM-STAGE2-CLASSICAL-ATTRIBUTES.json` | re-route reason added (2026-11-29, second batch) |
+| classical-attributes-all-migration.json | 07d16972 | `corpus/arguments/CATHOLICISM-QUARTA-VIA-CLASSICAL-WITNESS.json` | re-route reason added (2026-11-29, second batch) |
+| classical-attributes-all-migration.json | 79252a71 | `corpus/arguments/CATHOLICISM-STAGE2-CLASSICAL-ATTRIBUTES-ALL.json` | re-route reason added (2026-11-29, second batch) |
+| classical-attributes-all-migration.json | 53819d8a | `corpus/arguments/CATHOLICISM-STAGE2-CLASSICAL-ATTRIBUTES-IDENTITY.json` | re-route reason added (2026-11-29, second batch) |

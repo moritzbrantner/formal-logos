@@ -1427,7 +1427,10 @@ entries and undeclared senses. `allowlist` regenerates
 `corpus/sense-index-allowlist.json` with `--write` and otherwise fails when it
 is stale. `ratchet --base REV` lists the entries that are no longer needed and
 fails (exit 1) when the allowlist gained an entry since REV, arguments compared
-by the uuid their key resolves to; CI's sense-index step runs it. Text,
+by the uuid their key resolves to; CI's sense-index step runs it. An entry that
+only renames a sense retired as `duplicate_of` to its target, other senses
+unchanged, is a permitted relabel listed under the retirement (#2222,
+docs/corpus-model.md "Retired senses"). Text,
 stderr and exit codes are Python's byte for byte
 (frozen in `truth/tests/golden/senses/`; the retired `scripts/truth_parity/senses.py`
 also compared the real corpus against several bases); `sense_index.py migrate`, a
@@ -1439,6 +1442,21 @@ tags (`senses[].lean_parameters`, #1784; rules in `docs/corpus-model.md`,
 reader other commands reuse (sense → tagged parameters, parameter → senses,
 declaration → tags); `truth check` runs `parameter_tags::validate`. An
 untagged parameter is unknown.
+
+`truth senses inclusions [--write]` runs `scripts/SenseInclusions.lean` after
+`lake build` and regenerates `corpus/sense-inclusions.json`: for each sense
+declaration, the other sense declarations of its disambiguation that its value
+reaches, and for each statement declaration linking two senses of one
+disambiguation, the sense constants its type states directly and outside
+negative positions (#2212). Without `--write` it fails when the committed file
+differs; CI runs it in the Lean job before `truth check`. `truth check`,
+`senses report|allowlist|ratchet`, `semantics` and `discover` read the file
+offline (`truth::senses::inclusions`); `truth check` fails on an entry whose
+unfolded declarations' source text, exporter, toolchain or manifest changed
+and names it. A statement's sense is set aside only when Lean shows the
+statement states an including sense positively and not that sense itself
+(docs/corpus-model.md, "Definitional inclusion between senses"). `senses
+report` lists what the inclusions clear under "Definitional inclusions".
 
 ## `semantics`
 

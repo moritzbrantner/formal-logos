@@ -7,11 +7,17 @@
 //!   and the senses without a distinct Lean declaration;
 //! - `allowlist [--write]` — regenerate `corpus/sense-index-allowlist.json`,
 //!   or fail when it is stale;
-//! - `ratchet --base REV` — fail when the allowlist gained an entry since REV,
-//!   or when a sense retired since REV cites no issue or decision entry (#1376)
-//!   (#1233); list entries that no longer fail and can be removed;
+//! - `ratchet --base REV` — fail when the allowlist gained an entry since REV
+//!   (#1233), or when a sense retired since REV cites no issue or decision
+//!   entry (#1376); an entry that only renames a sense retired as
+//!   `duplicate_of` to its target is a permitted relabel, listed under the
+//!   retirement (#2222); list entries that no longer fail and can be removed;
 //! - `parameters` — the authored parameter-level sense tags (#1784,
-//!   `truth::parameter_tags`), by sense; `--json` lists every tag.
+//!   `truth::parameter_tags`), by sense; `--json` lists every tag;
+//! - `inclusions [--write]` — run `scripts/SenseInclusions.lean` (after
+//!   `lake build`) and regenerate `corpus/sense-inclusions.json`, the sense
+//!   declarations defined from other senses of their disambiguation (#2212),
+//!   or fail when the committed file differs.
 
 use super::{Accepts, Args, Command, Output, corpus_error, load, raw, raw_with_stderr, usage};
 use serde_json::{Value, json};
@@ -24,7 +30,7 @@ pub const COMMAND: Command = Command {
     run,
 };
 
-const USAGE: &str = "usage: truth senses (report [--write] | allowlist [--write] | ratchet --base REV | parameters)";
+const USAGE: &str = "usage: truth senses (report [--write] | allowlist [--write] | ratchet --base REV | parameters | inclusions [--write])";
 
 fn failure(message: impl Into<String>) -> super::Failure {
     (
@@ -67,6 +73,57 @@ fn parameters(args: &Args, corpus: &truth::Corpus) -> Output {
     Err(raw(0, text))
 }
 
+/// `senses inclusions [--write]`: Lean recomputes the definitional
+/// inclusions between senses (#2212); the committed file must match.
+fn inclusions(args: &Args, corpus: &truth::Corpus) -> Output {
+    use truth::senses::inclusions::{self as inc, FILE};
+    let disambiguations = corpus.entries("disambiguations");
+    let statements = corpus.entries("statements");
+    inc::build_up_to_date(&args.root).map_err(failure)?;
+    let input = inc::tool_input(&disambiguations, &statements);
+    let described = inc::run_tool(&args.root, &input).map_err(failure)?;
+    let computed =
+        inc::build(&args.root, &disambiguations, &statements, &described).map_err(failure)?;
+    let text = inc::render(&computed);
+    let target = args.root.join(FILE);
+    let stale = fs::read_to_string(&target).ok().as_deref() != Some(text.as_str());
+    if args.write && stale {
+        fs::write(&target, &text).map_err(|error| failure(format!("{FILE}: {error}")))?;
+    }
+    let pairs: usize = computed
+        .inclusions
+        .values()
+        .map(|inclusion| inclusion.reaches.len())
+        .sum();
+    let mut summary = format!(
+        "{} sense declaration(s) reach {pairs} other sense declaration(s) of their disambiguation; {} statement declaration(s) recorded",
+        computed.inclusions.len(),
+        computed.records.len()
+    );
+    for (name, inclusion) in &computed.inclusions {
+        for reached in &inclusion.reaches {
+            summary.push_str(&format!("\n  {name} ⊑ {reached}"));
+        }
+    }
+    if stale && !args.write {
+        let message = format!(
+            "{FILE} differs from what Lean reports; run `{}`",
+            inc::REGENERATE
+        );
+        return Err(if args.machine {
+            (1, json!({"code": "stale_inclusions", "message": message}))
+        } else {
+            raw_with_stderr(1, summary + "\n", message + "\n")
+        });
+    }
+    Ok((
+        json!({"schema_version": 1, "declarations": computed.inclusions.len(), "pairs": pairs,
+               "records": computed.records.len(),
+               "changed": stale, "written": args.write && stale}),
+        Some(summary),
+    ))
+}
+
 fn run(args: &Args, operands: &[&str]) -> Output {
     let ratchet = operands.first() == Some(&"ratchet");
     args.reject_research()?;
@@ -82,14 +139,17 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     }
     if args.write && ratchet {
         return Err(usage(
-            "--write applies only to senses report and senses allowlist",
+            "--write applies only to senses report, allowlist and inclusions",
         ));
     }
     let (corpus, _, _) = load(args)?;
     if operands[0] == "parameters" {
         return parameters(args, &corpus);
     }
-    let report = senses::report(&corpus).map_err(corpus_error)?;
+    if operands[0] == "inclusions" {
+        return inclusions(args, &corpus);
+    }
+    let report = senses::report(&args.root, &corpus).map_err(corpus_error)?;
     match operands[0] {
         "report" => {
             if args.write {
@@ -150,13 +210,34 @@ fn run(args: &Args, operands: &[&str]) -> Output {
             let value = json!({"schema_version": 1, "base": base, "ok": ok,
                                "compared": outcome.compared, "stale": outcome.stale,
                                "added": outcome.added,
+                               "relabels": outcome.relabels,
                                "newly_retired": outcome.newly_retired});
             // Every retirement since the base is listed: it removes a sense
             // from the mixing rule, so it is reviewed like allowlist growth.
+            // A permitted relabel (#2222) is listed under the retirement that
+            // allows it, so CI shows it next to that retirement.
+            let relabel_line = |relabel: &senses::Relabel| {
+                format!(
+                    "  permitted relabel under {} [{}] ({}): {} / {}: {} -> {}\n",
+                    relabel.retired_label,
+                    relabel.from,
+                    relabel.reference,
+                    relabel.argument,
+                    relabel.term,
+                    relabel.from,
+                    relabel.to
+                )
+            };
             let mut stdout: String = outcome
                 .newly_retired
                 .iter()
                 .map(|retired| {
+                    let relabels: String = outcome
+                        .relabels
+                        .iter()
+                        .filter(|relabel| relabel.from == retired.id)
+                        .map(relabel_line)
+                        .collect();
                     format!(
                         "newly retired sense: {} [{}] of {} ({}; {}): {}; linked by {} statement(s); would mix without it: {}\n",
                         retired.label,
@@ -171,9 +252,21 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                         } else {
                             retired.would_mix.join(", ")
                         }
-                    )
+                    ) + &relabels
                 })
                 .collect();
+            stdout.extend(
+                outcome
+                    .relabels
+                    .iter()
+                    .filter(|relabel| {
+                        !outcome
+                            .newly_retired
+                            .iter()
+                            .any(|retired| retired.id == relabel.from)
+                    })
+                    .map(relabel_line),
+            );
             stdout.extend(
                 stale
                     .iter()

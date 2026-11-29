@@ -1,0 +1,17 @@
+{
+  "id": "edf9d557-69e3-48fe-8ddf-606516f38aa1",
+  "label": "GOD_4 is INFINITE_1: whatever is GOD_4…, from Whatever is GOD_4…, at-esse ascent (inference)",
+  "input_statement_ids": [
+    "4c79298d-ee09-5e99-9ced-1be92c19b4cc",
+    "ca07cae9-6102-564e-a7fd-efb013744b3d",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d",
+    "d7741cdc-881b-5bda-85ce-d70223162f78",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "75a37a91-732d-510c-9abc-b37c988c5c63"
+  ],
+  "output_statement_id": "b0132989-4810-58d9-8aa3-1c9c7a0dfa28",
+  "rule": "reductio",
+  "meaning": "Sibling of 'GOD_4 is INFINITE_1: whatever is GOD_4…, from Whatever is GOD_4 is maximal in being and 5 more' [6948b865] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Stage 2, group 2: God is infinite (ST I q.7 a.1). Composes CATHOLICISM-STAGE2-GOD-IS-SIMPLE: an act of being other than the essence would be a composition (q.3 a.7), so God is his own esse, and subsistent being is infinite (q.7 a.1).",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

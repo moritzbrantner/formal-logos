@@ -16,6 +16,8 @@ use serde_json::{Map, Value, json};
 use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
 use std::path::Path;
 
+pub mod inclusions;
+
 type Record = Map<String, Value>;
 
 struct Sense<'a> {
@@ -253,6 +255,67 @@ pub(crate) struct IndexedSense {
 pub(crate) struct SenseIndex {
     pub(crate) by_id: HashMap<String, IndexedSense>,
     pub(crate) by_definition: HashMap<String, Vec<String>>,
+    /// Definitional inclusions (#2212): `(stronger, weaker)` sense uuids of
+    /// one disambiguation, the stronger sense's declaration reaching the
+    /// weaker one's ([`inclusions`]). Empty unless loaded with
+    /// [`SenseIndex::with_inclusions`].
+    pub(crate) includes: HashSet<(String, String)>,
+    /// Sense uuid -> its Lean declaration (with the inclusions).
+    pub(crate) declarations: HashMap<String, String>,
+    /// Statement declaration -> the sense declarations its type states
+    /// (`direct`) and states outside negative positions (`positive`).
+    pub(crate) record_reach: HashMap<String, (HashSet<String>, HashSet<String>)>,
+}
+
+impl SenseIndex {
+    /// The index with the fresh data of the committed
+    /// `corpus/sense-inclusions.json` at `root`; also returns the stale
+    /// entries, which are ignored.
+    pub(crate) fn with_inclusions(
+        mut self,
+        root: &Path,
+        disambiguations: &[&Entry],
+    ) -> Result<(Self, Vec<inclusions::Stale>), String> {
+        let loaded = inclusions::load(root, disambiguations)?;
+        self.includes = loaded.edges;
+        self.declarations = loaded.declarations;
+        self.record_reach = loaded.records;
+        Ok((self, loaded.stale))
+    }
+
+    /// Copies the inclusion data of `other`.
+    pub(crate) fn inclusions_from(&mut self, other: &SenseIndex) {
+        self.includes = other.includes.clone();
+        self.declarations = other.declarations.clone();
+        self.record_reach = other.record_reach.clone();
+    }
+
+    /// Whether `sense`, linked by a record whose Lean declaration is
+    /// `record` together with `senses`, is only an unfolding of another of
+    /// them (#2212). Lean must show that the record's type states an including
+    /// sense outside negative positions and does not state `sense` itself;
+    /// without that data (an argument, a statement without fresh data) no
+    /// sense is set aside.
+    fn derived(&self, sense: &str, senses: &BTreeSet<String>, record: Option<&str>) -> bool {
+        let Some((direct, positive)) = record.and_then(|decl| self.record_reach.get(decl)) else {
+            return false;
+        };
+        let Some(own) = self.declarations.get(sense) else {
+            return false;
+        };
+        if direct.contains(own) {
+            return false;
+        }
+        senses.iter().any(|other| {
+            other != sense
+                && self.includes.contains(&(other.clone(), sense.to_owned()))
+                && !self.includes.contains(&(sense.to_owned(), other.clone()))
+                && self
+                    .declarations
+                    .get(other)
+                    .is_some_and(|decl| positive.contains(decl))
+        })
+    }
 }
 
 pub(crate) fn sense_index<'a>(
@@ -340,28 +403,86 @@ pub(crate) fn sense_index_activating<'a>(
     Ok(index)
 }
 
-/// Python `argument_term_senses`: term label -> sense ids used.
-pub(crate) fn argument_term_senses(
-    argument: &Record,
-    statements: &HashMap<&str, &Record>,
-    index: &SenseIndex,
-) -> BTreeMap<String, BTreeSet<String>> {
-    let mut definitions: Vec<&str> = list(argument, "definition_ids");
+/// The records an argument's senses are read from, each with its Lean
+/// declaration and definition ids: the argument itself (no declaration),
+/// then its conclusion, premise and commitment statements.
+fn sense_records<'r>(
+    argument: &'r Record,
+    statements: &HashMap<&str, &'r Record>,
+) -> Vec<(Option<&'r str>, Vec<&'r str>)> {
+    let mut records = vec![(None, list(argument, "definition_ids"))];
     let ids = std::iter::once(text(argument, "conclusion_statement_id"))
         .chain(list(argument, "premise_statement_ids"))
         .chain(list(argument, "commitment_statement_ids"));
     for sid in ids {
         if let Some(statement) = statements.get(sid) {
-            definitions.extend(list(statement, "definition_ids"));
+            records.push((
+                string(statement, "lean_declaration"),
+                list(statement, "definition_ids"),
+            ));
         }
     }
+    records
+}
+
+/// The senses one record links, by term label.
+fn record_term_senses(
+    definitions: &[&str],
+    index: &SenseIndex,
+) -> BTreeMap<String, BTreeSet<String>> {
     let mut used: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
     for definition in definitions {
-        for id in index.by_definition.get(definition).into_iter().flatten() {
+        for id in index.by_definition.get(*definition).into_iter().flatten() {
             let sense = &index.by_id[id];
             used.entry(sense.term.clone())
                 .or_default()
                 .insert(sense.id.clone());
+        }
+    }
+    used
+}
+
+/// Every sense an argument's records link, by term label (Python
+/// `argument_term_senses` before #2212): no inclusion is applied.
+pub(crate) fn argument_linked_term_senses(
+    argument: &Record,
+    statements: &HashMap<&str, &Record>,
+    index: &SenseIndex,
+) -> BTreeMap<String, BTreeSet<String>> {
+    let mut used: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
+    for (_, definitions) in sense_records(argument, statements) {
+        for (term, senses) in record_term_senses(&definitions, index) {
+            used.entry(term).or_default().extend(senses);
+        }
+    }
+    used
+}
+
+/// The senses an argument uses, by term label: what the mixing rule judges.
+///
+/// Definitional inclusion (#2212): a statement that links a sense A whose
+/// declaration reaches the declaration of another sense B of the term, and
+/// whose own Lean type states A outside negative positions but not B, links
+/// B only as an unfolding of A ("Which senses a statement links",
+/// docs/corpus-model.md), so B is not a use of its own there. The argument
+/// uses B when some record links B otherwise. A pure-A argument therefore
+/// uses A alone, while an argument with a record in B (alone, stated
+/// directly, or linked without Lean data) still uses both senses and needs a
+/// bridge in either direction.
+pub(crate) fn argument_term_senses(
+    argument: &Record,
+    statements: &HashMap<&str, &Record>,
+    index: &SenseIndex,
+) -> BTreeMap<String, BTreeSet<String>> {
+    let mut used: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
+    for (record, definitions) in sense_records(argument, statements) {
+        for (term, senses) in record_term_senses(&definitions, index) {
+            let own = senses
+                .iter()
+                .filter(|sense| !index.derived(sense, &senses, record))
+                .cloned()
+                .collect::<Vec<_>>();
+            used.entry(term).or_default().extend(own);
         }
     }
     used
@@ -502,6 +623,79 @@ pub struct Report {
     /// Every retired sense (#1376), with the arguments that would mix
     /// senses without a bridge if it were active again.
     pub retired: Vec<Retired>,
+    /// Arguments whose linked senses would mix without a bridge but for a
+    /// definitional inclusion (#2212).
+    pub inclusions: Vec<InclusionEffect>,
+    /// Committed inclusion entries ignored because their sources changed.
+    pub stale_inclusions: Vec<String>,
+}
+
+/// What definitional inclusion (#2212) changes for one argument and term:
+/// the senses its records link, the senses it uses once senses that are
+/// only unfoldings of another linked sense are set aside, and the
+/// inclusions that did so.
+#[derive(Debug, Serialize, PartialEq)]
+pub struct InclusionEffect {
+    pub path: String,
+    pub argument_id: String,
+    pub term: String,
+    /// Sorted labels of every linked sense.
+    pub linked: Vec<String>,
+    /// Sorted labels of the senses the argument uses.
+    pub used: Vec<String>,
+    /// `STRONGER ⊑ WEAKER` labels of the inclusions among the linked senses.
+    pub inclusions: Vec<String>,
+    /// Whether the used senses still mix without a bridge.
+    pub still_mixing: bool,
+}
+
+/// The arguments whose unbridged mixing an inclusion clears or narrows.
+pub(crate) fn inclusion_effects_in<'a>(
+    arguments: impl IntoIterator<Item = &'a Entry>,
+    statements: &HashMap<&str, &Record>,
+    index: &SenseIndex,
+) -> Vec<InclusionEffect> {
+    let empty = Vec::new();
+    let mut effects = Vec::new();
+    let labels = |ids: &BTreeSet<String>| {
+        let mut labels: Vec<String> = ids.iter().map(|id| index.by_id[id].label.clone()).collect();
+        labels.sort();
+        labels
+    };
+    for argument in arguments {
+        let fields = &argument.fields;
+        if fields.get("sense_mixing_control") == Some(&Value::Bool(true)) {
+            continue;
+        }
+        let bridges = fields
+            .get("sense_bridges")
+            .and_then(Value::as_array)
+            .unwrap_or(&empty);
+        let used = argument_term_senses(fields, statements, index);
+        for (term, linked) in argument_linked_term_senses(fields, statements, index) {
+            let own = used.get(&term).cloned().unwrap_or_default();
+            if linked.len() < 2 || bridged(&term, &linked, bridges) || own == linked {
+                continue;
+            }
+            let mut pairs: Vec<String> = index
+                .includes
+                .iter()
+                .filter(|(a, b)| linked.contains(a) && linked.contains(b))
+                .map(|(a, b)| format!("{} ⊑ {}", index.by_id[a].label, index.by_id[b].label))
+                .collect();
+            pairs.sort();
+            effects.push(InclusionEffect {
+                path: argument.path.clone(),
+                argument_id: text(fields, "id").to_owned(),
+                still_mixing: own.len() > 1 && !bridged(&term, &own, bridges),
+                linked: labels(&linked),
+                used: labels(&own),
+                term,
+                inclusions: pairs,
+            });
+        }
+    }
+    effects
 }
 
 /// One retired sense and what its retirement does.
@@ -515,6 +709,10 @@ pub struct Retired {
     pub category: String,
     pub reference: String,
     pub reason: String,
+    /// The active sense of the same record a `duplicate_of` retirement
+    /// names, or `None` (also when the named sense is not such a sense).
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub duplicate_of: Option<String>,
     /// Arguments that would use this sense and another sense of the term
     /// without a bridge if the sense were active (sorted, deduplicated).
     pub would_mix: Vec<String>,
@@ -524,10 +722,13 @@ pub struct Retired {
 }
 
 /// The current mixing and undeclared senses (Python `sense_index.mixing()`
-/// and `undeclared()`); fails on an inconsistent sense index.
-pub fn report(corpus: &Corpus) -> Result<Report, String> {
+/// and `undeclared()`), with the definitional inclusions committed at `root`
+/// (#2212); fails on an inconsistent sense index.
+pub fn report(root: &Path, corpus: &Corpus) -> Result<Report, String> {
     let disambiguations = corpus.entries("disambiguations");
-    let index = sense_index(disambiguations.iter().copied())?;
+    let (index, stale) =
+        sense_index(disambiguations.iter().copied())?.with_inclusions(root, &disambiguations)?;
+    let stale_inclusions: Vec<String> = stale.iter().map(ToString::to_string).collect();
     let statements: HashMap<&str, &Record> = corpus
         .records("statements")
         .into_iter()
@@ -566,7 +767,8 @@ pub fn report(corpus: &Corpus) -> Result<Report, String> {
                 .get("definition_id")
                 .and_then(Value::as_str)
                 .unwrap_or_default();
-            let activated = sense_index_activating(disambiguations.iter().copied(), Some(id))?;
+            let mut activated = sense_index_activating(disambiguations.iter().copied(), Some(id))?;
+            activated.inclusions_from(&index);
             let would_mix: BTreeSet<String> =
                 mixing_in(corpus.entries("arguments"), &statements, &activated)
                     .into_iter()
@@ -593,6 +795,10 @@ pub fn report(corpus: &Corpus) -> Result<Report, String> {
                 category: field("category"),
                 reference: field("reference"),
                 reason: field("reason"),
+                duplicate_of: Some(field("duplicate_of")).filter(|other| {
+                    active_senses(fields)
+                        .any(|sense| sense.get("id").and_then(Value::as_str) == Some(other))
+                }),
                 would_mix: would_mix.into_iter().collect(),
                 linking_statements: statements
                     .values()
@@ -601,12 +807,15 @@ pub fn report(corpus: &Corpus) -> Result<Report, String> {
             });
         }
     }
+    let inclusions = inclusion_effects_in(corpus.entries("arguments"), &statements, &index);
     Ok(Report {
         mixing,
         senses_without_lean_declaration: undeclared,
         disambiguations: disambiguations.len(),
         senses,
         retired,
+        inclusions,
+        stale_inclusions,
     })
 }
 
@@ -694,7 +903,66 @@ impl Report {
             ));
         }
         lines.extend(self.retired_lines());
+        lines.extend(self.inclusion_lines());
         lines.join("\n") + "\n"
+    }
+
+    /// The definitional-inclusion section (#2212): each argument whose
+    /// linked senses would mix but for an inclusion, so that what the
+    /// inclusions clear stays inspectable.
+    pub fn inclusion_lines(&self) -> Vec<String> {
+        if self.inclusions.is_empty() && self.stale_inclusions.is_empty() {
+            return Vec::new();
+        }
+        let cleared = self.inclusions.iter().filter(|e| !e.still_mixing).count();
+        let mut lines = vec![
+            String::new(),
+            "## Definitional inclusions".to_owned(),
+            String::new(),
+            "A sense whose Lean declaration is defined from another sense's declaration".to_owned(),
+            "is linked together with it, so a record linking both uses the weaker sense only"
+                .to_owned(),
+            "as an unfolding of the stronger one (docs/corpus-model.md, \"Definitional".to_owned(),
+            "inclusion between senses\"; `corpus/sense-inclusions.json`). These arguments"
+                .to_owned(),
+            "would mix the linked senses without a bridge; the inclusions leave the used"
+                .to_owned(),
+            format!(
+                "senses. {cleared} of {} entr{} no longer mix.",
+                self.inclusions.len(),
+                if self.inclusions.len() == 1 {
+                    "y"
+                } else {
+                    "ies"
+                }
+            ),
+            String::new(),
+            "| Argument | Term | Linked | Used | Inclusions | Still mixing |".to_owned(),
+            "| --- | --- | --- | --- | --- | --- |".to_owned(),
+        ];
+        for effect in &self.inclusions {
+            lines.push(format!(
+                "| `{}` | {} | {} | {} | {} | {} |",
+                effect.argument_id,
+                effect.term,
+                effect.linked.join(", "),
+                effect.used.join(", "),
+                effect.inclusions.join("; "),
+                if effect.still_mixing { "yes" } else { "no" }
+            ));
+        }
+        if !self.stale_inclusions.is_empty() {
+            lines.push(String::new());
+            lines.push(format!(
+                "Stale inclusion entries, ignored until `truth senses inclusions --write`: {}.",
+                self.stale_inclusions
+                    .iter()
+                    .map(|name| format!("`{name}`"))
+                    .collect::<Vec<_>>()
+                    .join(", ")
+            ));
+        }
+        lines
     }
 
     /// The retired-senses section: each retirement and the arguments it
@@ -796,8 +1064,102 @@ pub struct Ratchet {
     pub stale: Vec<AllowlistEntry>,
     /// Head entries the base did not have (the failure).
     pub added: Vec<AllowlistEntry>,
+    /// Head entries the base did not have that only rename a sense retired
+    /// as `duplicate_of` to its target (permitted; listed, never silent).
+    pub relabels: Vec<Relabel>,
     /// Whether the allowlist exists at the base revision.
     pub compared: bool,
+}
+
+/// An allowlist entry renamed by a `duplicate_of` retirement (#2222): the
+/// base listed `argument`/`term` with the retired sense `from`; the head lists
+/// the retirement's target `to` in its place and keeps every other sense of
+/// the entry unchanged. The ratchet permits it and lists it under the
+/// retirement; any other new entry is still an addition.
+#[derive(Debug, Serialize, PartialEq)]
+pub struct Relabel {
+    pub argument: String,
+    pub term: String,
+    pub from: String,
+    pub to: String,
+    pub retired_label: String,
+    pub reference: String,
+}
+
+/// The per-(argument, term) sense sets of flattened allowlist entries.
+fn senses_by_argument_term(
+    entries: &BTreeSet<AllowlistEntry>,
+) -> BTreeMap<(String, String), BTreeSet<String>> {
+    let mut grouped: BTreeMap<(String, String), BTreeSet<String>> = BTreeMap::new();
+    for entry in entries {
+        if let [argument, term, sense] = entry.as_slice() {
+            grouped
+                .entry((argument.clone(), term.clone()))
+                .or_default()
+                .insert(sense.clone());
+        }
+    }
+    grouped
+}
+
+/// Split the head entries the base lacks into permitted relabels and real
+/// additions. An added entry `[argument, term, to]` is a relabel only when
+/// (i) the base had an entry for `argument`/`term` naming a sense `from`,
+/// (ii) `from` is retired at the head as `duplicate_of` `to`, (iii) the head
+/// entry names `to` and no longer names `from`, and (iv) the entry's other
+/// senses are unchanged.
+pub fn split_relabels(
+    added: Vec<AllowlistEntry>,
+    head: &BTreeSet<AllowlistEntry>,
+    base: &BTreeSet<AllowlistEntry>,
+    retired: &[Retired],
+) -> (Vec<AllowlistEntry>, Vec<Relabel>) {
+    let head_senses = senses_by_argument_term(head);
+    let base_senses = senses_by_argument_term(base);
+    let mut additions = Vec::new();
+    let mut relabels = Vec::new();
+    for entry in added {
+        let relabel = match entry.as_slice() {
+            [argument, term, to] => {
+                let key = (argument.clone(), term.clone());
+                let empty = BTreeSet::new();
+                let now = head_senses.get(&key).unwrap_or(&empty);
+                base_senses.get(&key).and_then(|before| {
+                    retired
+                        .iter()
+                        .find(|retirement| {
+                            let from = &retirement.id;
+                            retirement.term == *term
+                                && retirement.category == "duplicate_of"
+                                && retirement.duplicate_of.as_deref() == Some(to.as_str())
+                                && before.contains(from)
+                                && !now.contains(from)
+                                && !before.contains(to)
+                                && {
+                                    let mut expected = before.clone();
+                                    expected.remove(from);
+                                    expected.insert(to.clone());
+                                    expected == *now
+                                }
+                        })
+                        .map(|retirement| Relabel {
+                            argument: argument.clone(),
+                            term: term.clone(),
+                            from: retirement.id.clone(),
+                            to: to.clone(),
+                            retired_label: retirement.label.clone(),
+                            reference: retirement.reference.clone(),
+                        })
+                })
+            }
+            _ => None,
+        };
+        match relabel {
+            Some(relabel) => relabels.push(relabel),
+            None => additions.push(entry),
+        }
+    }
+    (additions, relabels)
 }
 
 /// A sense retired since the ratchet's base, and whether its reference holds.
@@ -922,16 +1284,24 @@ pub fn ratchet(
             newly_retired,
             stale,
             added: Vec::new(),
+            relabels: Vec::new(),
             compared: false,
         });
     }
     let base_data: Value = serde_json::from_slice(&shown.stdout)
         .map_err(|error| format!("{ALLOWLIST} at {base}: {error}"))?;
     let base_entries = allowlist_entries(&base_data, Some(&aliases))?;
+    let (added, relabels) = split_relabels(
+        head.difference(&base_entries).cloned().collect(),
+        &head,
+        &base_entries,
+        &report.retired,
+    );
     Ok(Ratchet {
         newly_retired,
         stale,
-        added: head.difference(&base_entries).cloned().collect(),
+        added,
+        relabels,
         compared: true,
     })
 }

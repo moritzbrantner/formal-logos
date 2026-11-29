@@ -1,0 +1,13 @@
+{
+  "id": "67aca4f7-e42b-4925-adbb-0cdadda9c20f",
+  "label": "Every TRUTH_APT_3 minimally apt sentence is TRUTH_APT_1",
+  "paraphrase": "Open, unattributed bridge (#1558): every minimally truth-apt sentence (DEF-MINIMAL-TRUTH-APTNESS) is apt for truth in the neutral sense of O'Connor's gloss, the kind of sentence that can be true or false (DEF-TRUTH-VALUE, TRUTH_APT_1). Only this direction. It is what the any-sense reading of O'Connor's denial needs beyond his sourced statement; the robust-only reading does not need it.",
+  "lean_declaration": "TruthCore.Metaethics.MinimalAptnessIsAptitude",
+  "definition_ids": [
+    "ebde7b6b-f826-55a2-a6d1-73df6b9475df",
+    "b83ce6c8-65a0-5006-a68c-250addcf1eac"
+  ],
+  "disambiguation_ids": [
+    "8e55e523-3436-5f78-a43a-85d1233db2c5"
+  ]
+}

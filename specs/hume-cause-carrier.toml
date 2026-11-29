@@ -1,0 +1,36 @@
+# Issue #1558 (comparison audit #390 follow-up), section 4 P1 and owner decision of
+# 2026-10-26 on #390, item 4: Hume's "cause" gets a typed carrier (relata and history
+# from the shared causality frame; priority by onset; contiguity, resemblance and felt
+# determination as Hume's own primitives). The legacy I.3.3 interface
+# (Conceivability.NarrowWithholding) and its frozen Challenges are unchanged.
+# See docs/notes/comparison-audit-390-dispositions.md.
+
+[batch]
+vocab = "TruthCore.Modern.Hume.CauseCarrier"
+results = "TruthCore.Results.Modern.Hume.CauseCarrier"
+
+[[statement]]
+id = "A beginning fixes neither an originating cause of being nor a Hume cause"
+lean = "BeginningSeparableFromCause"
+paraphrase = "An analogue of Treatise I.3.3 §3 over the shared causality frame (analyst reading; the existing claim HUME-TREATISE-I-3-3-NARROW-A records only the bounded non-demonstrability conclusion): for every temporal history and every thing that begins in it, the presence facts fix neither an originating cause of its being (CAUSE_OF_BEING_1, OriginatesBeing over the frame's GivesAt) nor a Hume cause in either typed definition (priority, contiguity and constant conjunction; priority, contiguity and felt determination). On that same history there is a carrier in which the beginning has no cause in any of the three senses, and, when something begins strictly earlier, a carrier in which that earlier thing is its cause in all three. A statement about the vocabulary: it holds by the frame's design (being-giving and Hume's components are primitives independent of presence), so it records that the causal premise is not analytic relative to the history, a model-theoretic analogue of Hume's separability claim, not a reconstruction of his conceivability argument. The second carrier's cause need not be concrete, so it does not witness the premise that beginnings have a concrete originating cause. It does not assert that anything actually begins without a cause, and it does not test the truth of the causal premise."
+definitions = ["3c4983de-0041-4439-a498-2e055b0f1529", "b8ac5bac-94f6-41c0-90db-49531e152578", "b2aec427-6252-4652-a22a-0f4cb375aa7c", "142e451d-a24f-4aa1-b38b-344e5f235e72", "158301bc-9585-4145-be60-34f08c9f922c", "60b36398-a152-552a-a413-ef649e5b7b1f"]
+
+[[argument]]
+id = "A beginning fixes neither an originating cause of being nor a Hume cause, checked"
+theorem = "beginningSeparableFromCause"
+premises = []
+conclusion = "A beginning fixes neither an originating cause of being nor a Hume cause"
+comparator_theorems = ["typedCauseNeverMutual"]
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Two explicit carriers on the given history: no giving and no contiguity; total giving and contiguity with identity as resemblance"
+meaning = "Premise-free diagnostic of the root-path premise that a concrete thing that begins to be present has a CAUSE_OF_BEING_1 originating cause (b90c4dd1). An analogue, over the typed carrier, of Hume's I.3.3 §3 separability of the ideas of beginning and cause: on any history with a beginning, one carrier (GivesAt and contiguity empty) leaves the beginning without an originating cause and without a Hume cause of either definition; when something begins strictly earlier, another carrier on the same history (GivesAt and contiguity total, resemblance identity, determination total) makes it a cause of the beginning in all three senses. So the premise is not settled by the temporal history: it is a substantive commitment about GivesAt, as the dossier already records (OPEN analyst premise). This holds by the frame's design, because GivesAt is a primitive independent of presence: a model-theoretic analogue of Hume's I.3.3 §3 separability claim, not a reconstruction of his conceivability argument. The second carrier's cause need not satisfy b90c4dd1's concreteness predicate, so it does not witness the premise. This is no objection to the premise's truth and no evidence that anything begins uncaused. The Comparator config also checks typedCauseNeverMutual: Hume's asymmetry maxim (Treatise I.3.6 §7) holds of both typed relations on a linear order of moments, from the priority clause alone; it is a fact about the typed carrier, not a proof of STMT-HUME-NO-MUTUAL-CAUSE for Hume's uninterpreted relation."
+
+[[relation]]
+id = "Hume cause-carrier separability tests the beginnings premise"
+label = "Hume cause-carrier separability tests the beginnings premise"
+subject_kind = "argument"
+subject_id = "A beginning fixes neither an originating cause of being nor a Hume cause, checked"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b90c4dd1-88d9-4afe-8455-4152d7836c99"
+note = "Tests whether the root-path premise that beginnings have a CAUSE_OF_BEING_1 originating cause is settled by the temporal history alone: it is not, in the case's own GivesAt vocabulary and for both typed Hume relations. An analogue of Hume's I.3.3 point as a fact about the vocabulary, holding because GivesAt is an independent primitive; it leaves the premise open, neither refuted nor supported."

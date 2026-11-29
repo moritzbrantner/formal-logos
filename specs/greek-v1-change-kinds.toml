@@ -1,0 +1,67 @@
+# Issue #1557 (Greek audit #388 follow-up), item ARIST-PHYS-225A-225B-ONLY-SUBJECT-TO-SUBJECT-MOTION:
+# the legacy opaque-atom transcription mixes change (KINESIS_1) and motion
+# (KINESIS_2) and lacks the premise "every motion is a change". Typed revision with
+# that premise as the sense bridge (Physics V.1, 225a34-225b3, read in the pinned
+# witness). The frozen legacy Challenge is unchanged.
+# See docs/notes/greek-audit-388-dispositions.md.
+
+[batch]
+vocab = "TruthCore.Greek.Aristotle.Physics.Typed.ChangeKinds"
+results = "TruthCore.Results.Aristotle.Physics.TypedChangeKinds"
+disambiguations = ["159dd6f6-9ff6-4038-8783-1a39fde483de"]
+
+[[statement]]
+id = "Every KINESIS_2 motion is a KINESIS_1 change"
+lean = "EveryMotionIsAChange"
+paraphrase = "Aristotle, Physics V.1, 225a34 (πᾶσα κίνησις μεταβολή τις): every motion in the strict sense (KINESIS_2) is a change in V.1's sense (KINESIS_1). The sense bridge of the typed V.1 elimination; the converse is not asserted (generation is a change and not a motion)."
+definitions = ["cc050b08-93df-4d42-8d0f-f444caa81d56", "455db201-a609-4d1a-9510-10c78ba89bc9"]
+disambiguations = ["159dd6f6-9ff6-4038-8783-1a39fde483de"]
+[statement.connection_plan]
+target_statement_id = "STMT-EVERY-REDUCTION-TO-ACT-IS-PHYSICAL-MOTION"
+missing_bridge = "Through the typed V.1 conclusion that every KINESIS_2 motion is from a subject to a subject: With Physics V.1, 225b5-9, and V.2 (every subject-to-subject motion is in quality, quantity or place, the respects DEF-PHYSICAL-RESPECT names), a carrier map from V.1 change individuals to MotionModel (being, respect) pairs that maps KINESIS_2 motions into MOTION_2 physical motions (an inclusion, not an identity: a particular generation is in a quality respect without being a KINESIS_2 motion); then test the scope bridge on generation: if an unqualified generation, a KINESIS_1 change that V.1 denies is a KINESIS_2 motion, is a MOTION_1 reduction from potency to act in a non-physical respect, the scope bridge fails on the broad reading."
+blocker = "No carrier map between change individuals with termini and MotionModel's beings and respects is formalized, and whether unqualified generation is a MOTION_1 reduction (matter reduced to the act of a form) is not encoded."
+
+[[statement]]
+id = "Every KINESIS_1 change is subject to subject, subject to nonsubject, or nonsubject to subject"
+lean = "ChangesAreOfThreeKinds"
+paraphrase = "Aristotle, Physics V.1, 225a7-12, typed: every change in V.1's sense (KINESIS_1) is from a subject to a subject, from a subject to a nonsubject, or from a nonsubject to a subject, where a subject is a terminus indicated by an affirmation (225a6-7). Typed sibling of STMT-THREE-KINDS-OF-CHANGE, whose Lean is a disjunction of Prop atoms."
+definitions = ["cc050b08-93df-4d42-8d0f-f444caa81d56", "a2a78cb9-2a17-4847-9917-f7a36c1f1ddc"]
+disambiguations = ["159dd6f6-9ff6-4038-8783-1a39fde483de"]
+[statement.connection_plan]
+target_statement_id = "STMT-EVERY-REDUCTION-TO-ACT-IS-PHYSICAL-MOTION"
+missing_bridge = "Through the typed V.1 conclusion that every KINESIS_2 motion is from a subject to a subject: With Physics V.1, 225b5-9, and V.2 (every subject-to-subject motion is in quality, quantity or place, the respects DEF-PHYSICAL-RESPECT names), a carrier map from V.1 change individuals to MotionModel (being, respect) pairs that maps KINESIS_2 motions into MOTION_2 physical motions (an inclusion, not an identity: a particular generation is in a quality respect without being a KINESIS_2 motion); then test the scope bridge on generation: if an unqualified generation, a KINESIS_1 change that V.1 denies is a KINESIS_2 motion, is a MOTION_1 reduction from potency to act in a non-physical respect, the scope bridge fails on the broad reading."
+blocker = "No carrier map between change individuals with termini and MotionModel's beings and respects is formalized, and whether unqualified generation is a MOTION_1 reduction (matter reduced to the act of a form) is not encoded."
+
+[[statement]]
+id = "No change from subject to nonsubject or from nonsubject to subject is a KINESIS_2 motion"
+lean = "GenerationAndCorruptionAreNotMotions"
+paraphrase = "Aristotle, Physics V.1, 225a20-225b1, typed: corruption (from subject to nonsubject) and generation (from nonsubject to subject) are not motions in the strict sense (KINESIS_2). Only the 'not motions' half of STMT-GENERATION-AND-CORRUPTION-ARE-NOT-MOTIONS; that they are changes is not used."
+definitions = ["455db201-a609-4d1a-9510-10c78ba89bc9", "a2a78cb9-2a17-4847-9917-f7a36c1f1ddc"]
+disambiguations = ["159dd6f6-9ff6-4038-8783-1a39fde483de"]
+[statement.connection_plan]
+target_statement_id = "STMT-EVERY-REDUCTION-TO-ACT-IS-PHYSICAL-MOTION"
+missing_bridge = "Through the typed V.1 conclusion that every KINESIS_2 motion is from a subject to a subject: With Physics V.1, 225b5-9, and V.2 (every subject-to-subject motion is in quality, quantity or place, the respects DEF-PHYSICAL-RESPECT names), a carrier map from V.1 change individuals to MotionModel (being, respect) pairs that maps KINESIS_2 motions into MOTION_2 physical motions (an inclusion, not an identity: a particular generation is in a quality respect without being a KINESIS_2 motion); then test the scope bridge on generation: if an unqualified generation, a KINESIS_1 change that V.1 denies is a KINESIS_2 motion, is a MOTION_1 reduction from potency to act in a non-physical respect, the scope bridge fails on the broad reading."
+blocker = "No carrier map between change individuals with termini and MotionModel's beings and respects is formalized, and whether unqualified generation is a MOTION_1 reduction (matter reduced to the act of a form) is not encoded."
+
+[[statement]]
+id = "Every KINESIS_2 motion is from a subject to a subject"
+lean = "OnlySubjectToSubjectIsMotion"
+paraphrase = "Aristotle, Physics V.1, 225b1-3, typed: only change from subject to subject is motion, read as the restriction that every motion in the strict sense (KINESIS_2) is from a subject to a subject. The converse (every subject-to-subject change is a motion) is not stated. Typed sibling of STMT-ONLY-SUBJECT-TO-SUBJECT-CHANGE-IS-MOTION, whose Lean is a Prop atom."
+definitions = ["455db201-a609-4d1a-9510-10c78ba89bc9", "a2a78cb9-2a17-4847-9917-f7a36c1f1ddc"]
+disambiguations = ["159dd6f6-9ff6-4038-8783-1a39fde483de"]
+[statement.connection_plan]
+target_statement_id = "STMT-EVERY-REDUCTION-TO-ACT-IS-PHYSICAL-MOTION"
+missing_bridge = "With Physics V.1, 225b5-9, and V.2 (every subject-to-subject motion is in quality, quantity or place, the respects DEF-PHYSICAL-RESPECT names), a carrier map from V.1 change individuals to MotionModel (being, respect) pairs that maps KINESIS_2 motions into MOTION_2 physical motions (an inclusion, not an identity: a particular generation is in a quality respect without being a KINESIS_2 motion); then test the scope bridge on generation: if an unqualified generation, a KINESIS_1 change that V.1 denies is a KINESIS_2 motion, is a MOTION_1 reduction from potency to act in a non-physical respect, the scope bridge fails on the broad reading."
+blocker = "No carrier map between change individuals with termini and MotionModel's beings and respects is formalized, and whether unqualified generation is a MOTION_1 reduction (matter reduced to the act of a form) is not encoded."
+
+[[argument]]
+id = "Every KINESIS_2 motion is from a subject to a subject, from the three kinds of change"
+theorem = "onlySubjectToSubjectIsMotion"
+premises = ["Every KINESIS_2 motion is a KINESIS_1 change", "Every KINESIS_1 change is subject to subject, subject to nonsubject, or nonsubject to subject", "No change from subject to nonsubject or from nonsubject to subject is a KINESIS_2 motion"]
+conclusion = "Every KINESIS_2 motion is from a subject to a subject"
+sense_bridges = [{ term = "KINESIS", from = "f672207e-f404-4e6d-a7d8-3220e33422d1", to = "74666731-9ffd-4d6c-89c4-5b6055a60c88", statement_id = "Every KINESIS_2 motion is a KINESIS_1 change" }]
+comparator_theorems = ["reinterpretationProbe", "premisesIffConclusion", "secondWitness", "controlCertificate"]
+restates_conclusion = { lemma = "TruthCore.Results.Aristotle.Physics.TypedChangeKinds.premisesIffConclusion", note = "With the change classifier (KINESIS_1) existentially closed, the bridge, the three-kinds premise and the not-motions premise hold exactly when the conclusion holds. One recovering witness, change := motion, is no intended model. Another, V.1's own taxonomy (change := motion or corruption or generation, secondWitness), counts generation and corruption as changes and not motions; it coincides with KINESIS_1 on non-accidental changes if every non-accidental subject-to-subject change is a motion, which 225b1-3 can be read to state and V.2 supports by excluding the other categories. The strongest case against restatement, accidental changes with contradictory termini in the carrier, is not a reason this argument needs. So within V.1's theory the middle term is recoverable from the motion classifier and the termini: the result re-presents its conclusion; its value is the explicit sense split and bridge, not independent warrant." }
+axioms = []
+rule = "Bridge to KINESIS_1, three-way case split, elimination of the two contradictory kinds"
+meaning = "Physics V.1, 225a34-225b3, typed: a motion (KINESIS_2) is a change (KINESIS_1) by the sense bridge, so it is of one of the three kinds; the subject-to-nonsubject and nonsubject-to-subject kinds are not motions; so it is from a subject to a subject. Typed revision of the legacy transcription ARIST-PHYS-225A-225B-ONLY-SUBJECT-TO-SUBJECT-MOTION, which mixes the two senses and lacks the bridge. The Comparator config also checks the omission control (without the bridge, a 'motion' from nonsubject to nonsubject satisfies the other premises and falsifies the conclusion) and the re-presentation lemma: with the change classifier free the premises hold exactly when the conclusion does, and V.1's own taxonomy is a recovering witness that counts generation and corruption as changes, so the result is marked as restating its conclusion (#2190). Its value is the explicit sense split and bridge, not independent support. Conditional consequence only; off the root, with a connection plan."

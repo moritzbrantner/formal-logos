@@ -1,0 +1,11 @@
+{
+  "id": "e460d7de-9c7c-43e3-bc99-6c1abf25f8e8",
+  "label": "The robust and minimal moral-error questions come apart, checked",
+  "argument_id": "ea27d784-f7c4-4986-8808-00ddafcdcca6",
+  "challenge_module": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Challenge",
+  "solution_module": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.Solution",
+  "theorem": "TruthCore.Results.Comparison.MoralError.MoralErrorSenses.robustExclusionMissesMinimalError",
+  "comparator_config": "results/e460d7de-9c7c-43e3-bc99-6c1abf25f8e8/comparator.json",
+  "status": "solution-present",
+  "description": "Premise-free control (#1558): the model of QUASI-REALISM-ADMITS-MORAL-ERROR satisfies quasi-realism's reading, has no error over robust truth-aptness, and has an error over minimal truth-aptness. So a robust-error exclusion does not reach minimal error, and the moral-error answer map keeps the two in separate rows. This is the sense-correct witness for quasi-realism's minimal-error cell: the legacy result's error commitment is recorded with DEF-TRUTH-VALUE (TRUTH_APT_1) and stays an allowlisted mixing. A consistency control, not evidence that anyone errs."
+}

@@ -89,12 +89,6 @@
       "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
     },
     {
-      "term": "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST",
-      "from": "a833bcdb-8e99-4079-8cb6-fc1295eb690f",
-      "to": "9bea9a43-3a87-4d62-86de-e5873aea62f8",
-      "statement_id": "d9fad785-40ab-555a-a1c1-5e39c9d50497"
-    },
-    {
       "term": "NECESSARY",
       "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
       "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",

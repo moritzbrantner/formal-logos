@@ -1,0 +1,11 @@
+{
+  "id": "d62241f4-9e32-4381-aaa1-9fa81dd3e7fb",
+  "label": "There is one and the same being that is GOD_4, is the only being…, at-esse ascent",
+  "argument_id": "fe5b6e4b-1e76-4ff3-8987-75a4663493fe",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.QuartaViaClassicalWitness.uniqueClassicalGodFromQuartaViaExists",
+  "comparator_config": "results/d62241f4-9e32-4381-aaa1-9fa81dd3e7fb/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'There is one and the same being that is God, is the only being to which the…, via classical witness' [07d16972] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Alternative witness composition: the imported QuartaVia theorem supplies the maximum from its four explicit source premises. Full-description naming and the eight pointwise attribute proofs apply to this same maximum; GodIsOne still uses the explicit GodIsMaximalInBeing premise. No First-Way motion, regress, particular excluded-middle or created-agent-identification hypothesis is used. All remaining philosophical premises are open; no source premise is proved by omitting it from this alternative."
+}

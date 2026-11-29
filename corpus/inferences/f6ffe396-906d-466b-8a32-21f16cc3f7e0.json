@@ -1,0 +1,14 @@
+{
+  "id": "f6ffe396-906d-466b-8a32-21f16cc3f7e0",
+  "label": "Every KINESIS_2 motion is from a subject to a subject, from the three kinds of change (inference)",
+  "input_statement_ids": [
+    "5876263a-79af-4a89-8850-f704a10c6ba1",
+    "31225f7f-474f-45cc-b4ae-3e97de2dba6b",
+    "af341661-2f02-477e-af97-a05bb297b5d8"
+  ],
+  "output_statement_id": "ff3640d5-04d3-44e4-9556-8d47a8ab1aa1",
+  "rule": "Bridge to KINESIS_1, three-way case split, elimination of the two contradictory kinds",
+  "meaning": "Physics V.1, 225a34-225b3, typed: a motion (KINESIS_2) is a change (KINESIS_1) by the sense bridge, so it is of one of the three kinds; the subject-to-nonsubject and nonsubject-to-subject kinds are not motions; so it is from a subject to a subject. Typed revision of the legacy transcription ARIST-PHYS-225A-225B-ONLY-SUBJECT-TO-SUBJECT-MOTION, which mixes the two senses and lacks the bridge. The Comparator config also checks the omission control (without the bridge, a 'motion' from nonsubject to nonsubject satisfies the other premises and falsifies the conclusion) and the re-presentation lemma: with the change classifier free the premises hold exactly when the conclusion does, and V.1's own taxonomy is a recovering witness that counts generation and corruption as changes, so the result is marked as restating its conclusion (#2190). Its value is the explicit sense split and bridge, not independent support. Conditional consequence only; off the root, with a connection plan.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

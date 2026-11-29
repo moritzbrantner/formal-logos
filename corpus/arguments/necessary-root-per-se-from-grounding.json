@@ -1,6 +1,6 @@
 {
   "id": "4fd4e8f7-99a9-5afa-9471-6c5b5b0af1ce",
-  "label": "NECESSARY_1-being node, per se reading: there is an actual root n that is God, the…, from grounding",
+  "label": "NECESSARY_3-being node, per se reading: there is an actual root n that is God, the…, from grounding",
   "legacy_id": "NECESSARY-ROOT-PER-SE-FROM-GROUNDING",
   "premise_statement_ids": [
     "32a2f51c-a630-56a0-acc3-800637c18253",
@@ -14,9 +14,6 @@
   ],
   "meaning": "The per se branch: the root n cannot not-be (the tertia via node, the weakest sense that suffices); if some c caused n's necessity, then c and n are actual concreta (OPEN), n depends on c (OPEN), and so c grounds n (OPEN), i.e. c is an actual concrete ground of n, which an actual root lacks. Without these premises the branch fails (controls: a box-existent individual whose necessity another causes).",
   "definition_ids": [
-    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
-    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
-    "008cb21a-256c-5a90-822c-acd4591d699a",
     "bf26b9b2-41ed-55b0-9557-dae90ab9b81f",
     "f8948e28-b13a-5244-95f1-41a05cd4fff2",
     "d77ab971-b9cb-5b31-85f7-7bf7f39fb237",

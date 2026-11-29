@@ -1,0 +1,11 @@
+{
+  "id": "5b7bb7af-0c60-4d86-b4fb-b9a399fab4e1",
+  "label": "Every first mover moved by none is first in being, from the quarta via…, at-esse ascent",
+  "argument_id": "6a0b8744-53f4-4dee-b43b-1f5091d838e1",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Causality.PriorityInBeing.firstMoverIsFirstInBeing",
+  "comparator_config": "results/5b7bb7af-0c60-4d86-b4fb-b9a399fab4e1/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Every first mover moved by none is first in being, from the quarta via with PRIOR_4' [39c30529] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: PRIOR_4 sibling of argument f8992ef7, by its existing theorem firstMoverIsFirstBeing instantiated with PriorInBeing CanBeWithout for its priority parameter. Something m is maximal in being (quarta via); whatever else is PRIOR_4 to m causes its being (the PRIOR_4 sibling of 70e98bb5), so it is more a being than m, which nothing is; every first mover moved by none is m. The premises are those of f8992ef7 with the PRIOR_4 sibling in place of 70e98bb5; all remain open. The CAUSE_1/CAUSE_2 and MAXIMAL_6/MAXIMAL_1 mixings are inherited from f8992ef7, where they are allowlisted legacy; here the premises that relate those senses are listed as bridges: 777646a5 (an agent whose being God causes is moved when it moves, relating causing being and moving) and 101bdd62 (maximally true is maximally a being, which links both maximality senses)."
+}

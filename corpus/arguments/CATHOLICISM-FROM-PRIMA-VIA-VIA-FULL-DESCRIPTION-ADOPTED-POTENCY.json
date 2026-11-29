@@ -45,9 +45,16 @@
     "508617ab-cf24-5f3b-a387-64b3991359ec",
     "4f1d0cf6-88ba-59e3-814d-01450c2bf282"
   ],
+  "sense_bridges": [
+    {
+      "term": "CAUSE",
+      "from": "bdc6001c-9699-4126-9e35-6fbd1da78100",
+      "to": "572f19f2-8833-4133-8bea-b8b5fa4ac24f",
+      "statement_id": "777646a5-3f40-5508-b59a-5e019cf2edce"
+    }
+  ],
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "00ab0133-e353-5a2e-a231-b24a5c85107a",
     "e5f5bc14-e629-5a12-b8da-24944704f1f0",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "c8f9c2fb-8c17-5fc8-b558-4a6fad659296",
@@ -76,7 +83,6 @@
     "9f874532-f37e-590b-bec9-a9affb2762ac",
     "53b02c11-a28b-57c2-8d2e-7e013893db7e",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
-    "500ba323-cca5-5b35-8b75-947008256c43",
     "85f7f569-ab4d-514b-aa2c-cf75171ad105",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
     "ac767549-28c0-5a1a-813d-ee208a664d08",

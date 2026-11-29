@@ -47,6 +47,7 @@ public import TruthCore.Results.Case.Catholicism.ImmanentOrigins.Solution
 public import TruthCore.Results.Case.Catholicism.MaximalBeingCauseExclusion.Solution
 public import TruthCore.Results.Case.Catholicism.MaximeEnsIsGodStrength.Solution
 public import TruthCore.Results.Case.Catholicism.MaximumFirstByPriorCause.Solution
+public import TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution
 public import TruthCore.Results.Case.Catholicism.NoSelfCauseScope.Solution
 public import TruthCore.Results.Case.Catholicism.PossessionConsumerReductions.Solution
 public import TruthCore.Results.Case.Catholicism.PreexistenceWithoutTransfer.Solution
@@ -99,4 +100,5 @@ public import TruthCore.Results.Case.Catholicism.StrengthConsumers.RootFull.Solu
 public import TruthCore.Results.Case.Catholicism.StrengthConsumers.RootIdentity.Solution
 public import TruthCore.Results.Case.Catholicism.StrengthConsumers.RootQ11.Solution
 public import TruthCore.Results.Case.Catholicism.StrengthConsumers.StageOneFull.Solution
+public import TruthCore.Results.Case.Catholicism.SummaGodApplication.Solution
 public import TruthCore.Results.Case.Catholicism.WeakEsseCalibration.Solution

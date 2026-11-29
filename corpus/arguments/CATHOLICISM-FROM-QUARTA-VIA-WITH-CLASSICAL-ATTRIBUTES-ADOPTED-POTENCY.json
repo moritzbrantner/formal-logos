@@ -42,7 +42,6 @@
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "dace8e73-8b5b-5378-8e62-17d534413168",
-    "00ab0133-e353-5a2e-a231-b24a5c85107a",
     "e5f5bc14-e629-5a12-b8da-24944704f1f0",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "c8f9c2fb-8c17-5fc8-b558-4a6fad659296",
@@ -51,7 +50,6 @@
     "183b48d2-1753-583d-aef9-4199cff86231",
     "1291944d-a8b2-54eb-899d-66bd5f8b4762",
     "25e19d5a-5cdf-5916-a888-f6a0ce970f11",
-    "23e73af5-a0df-5838-9689-5899c37fdcda",
     "18945900-2de0-5040-bdab-26268f257684",
     "88f9f6e8-997b-5f7d-afa1-c501954c3807",
     "4c8f0e6b-7ef6-5be5-851c-cdf4f0301546",
@@ -87,10 +85,19 @@
     "508617ab-cf24-5f3b-a387-64b3991359ec",
     "4f1d0cf6-88ba-59e3-814d-01450c2bf282"
   ],
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "295c9096-50b8-4ccd-960e-f833730a0774",
+      "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+    }
+  ],
   "strong_version_needed": {
     "6c27657f-a2bf-5c1d-963c-c154b66bfa85": "The proof applies the grades premise at the respect verum (truth): QuartaVia.quartaVia finds a maximum in truth and only then passes to being by MostTrueIsMostBeingReading. The weak version GradesToMaximumAtBeing (e4e6b0cd) gives a maximum only in the respect esse.",
     "d7741cdc-881b-5bda-85ce-d70223162f78": "The proof uses the second conjunct (And.right): a being whose esse differs from its essence is composite (in GodIsInfinite.godIsInfinite), to exclude a distinct esse in a being known not to be composite. The weak version MatterFormIsComposite (6a9199b7) is only the matter–form conjunct.",
-    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to m = m' in AtMostOneMaximeEns.atMostOneMaximeEns, reached through MaximeEnsIsGodViaFullDescription.maximeEnsIsGodViaFullDescription. There uniqueness of maxima in being is proved before any maximum is named GOD_4 (the naming premise takes uniqueness as an antecedent), so neither side is a GOD_4 candidate at that point. LocalLogic (ca432e24) decides only whether a bearer in act is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to m = m' in AtMostOneMaximeEns.atMostOneMaximeEns, reached through MaximeEnsIsGodViaFullDescription.maximeEnsIsGodViaFullDescription. There uniqueness of maxima in being is proved before any maximum is named GOD_4 (the naming premise takes uniqueness as an antecedent), so neither side is a GOD_4 candidate at that point. LocalLogic (ca432e24) decides only whether a bearer in act is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity.",
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d": "Rerouted (#1517): the esse instance CauseOfBeingIsMoreInBeing (cffad050) suffices. The sibling argument 'Catholicism from quarta via with classical attributes adopted POTENCY_1, at-esse ascent' (result 11d83b21) proves the same conclusion from it with the other premises unchanged. This argument keeps the unrestricted premise only because its Challenge is frozen."
   },
   "term_senses": {
     "GOD": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a"

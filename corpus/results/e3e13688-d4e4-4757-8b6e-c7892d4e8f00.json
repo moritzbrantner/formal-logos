@@ -1,0 +1,11 @@
+{
+  "id": "e3e13688-d4e4-4757-8b6e-c7892d4e8f00",
+  "label": "Whatever is GOD_4 satisfies the…, from A being that is SIMPLE_4…, at-esse ascent (iii)",
+  "argument_id": "5b0068dc-8329-42a6-b157-dc17bd98f9f6",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributesIdentity.godHasClassicalAttributes",
+  "comparator_config": "results/e3e13688-d4e4-4757-8b6e-c7892d4e8f00/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Whatever is GOD_4 satisfies the…, from A being that is SIMPLE_4, PERFECT_2, GOOD_4… and 17 more' [53819d8a] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Under explicit DecidableEq parameters on both σ.Being and Principle, derive the same universal conditional attributes field from the other 18 unchanged premises. Identity case splits suffice for uniqueness, perfection and esse/essence identity. This is a separate sufficient interface, not a proof of logical minimality or of either equality decision assumption; it supplies no existence witness and does not change the designated root route."
+}

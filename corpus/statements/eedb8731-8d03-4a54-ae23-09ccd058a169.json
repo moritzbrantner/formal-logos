@@ -1,0 +1,20 @@
+{
+  "id": "eedb8731-8d03-4a54-ae23-09ccd058a169",
+  "label": "The selector's stance cannot both endorse its strict guarantee norm and hold a strict entitlement",
+  "paraphrase": "Analyst formulation, attribution deferred. Take the #1808 stance that admits, at each cutoff n, exactly the histories a fixed selector admits after the all-true record through n, and that presents a supplied set of forecasts and policies as entitled. If its own strict norm holds of what it presents as entitled (each entitled forecast exactly right at n+1 on every admitted history; each entitled policy earning at least two on every admitted history), it presents nothing as entitled; and if it presents something as entitled, its strict norm fails of its entitled claims. Entitlement here is the stance's own attributed predicate, not epistemic warrant; fallible forecasts and the safe policy are untouched.",
+  "lean_declaration": "TruthCore.Explanation.NextValueExposure.SelectorStanceDiscipline",
+  "definition_ids": [
+    "c2bcaf58-7f0a-4712-a515-fad66746d9a6",
+    "89b927ef-37ac-5400-bb6a-26bc5e5ccca0",
+    "3ecfe3fd-61e4-58a3-adb3-483bf24f7a15",
+    "1e04df16-fe72-467a-bc25-785f0e94fc70"
+  ],
+  "disambiguation_ids": [
+    "b6e7ec07-9a8e-51c4-a9f8-c9b8e9922ac5"
+  ],
+  "connection_plan": {
+    "target_statement_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+    "missing_bridge": "Turn the stance discipline into a reason against the brute-contingency rival of the local existence PSR: the rival must accept the admitted alternatives and its own strict guarantee norm, and the discipline must bear on its epistemic standing.",
+    "blocker": "The rival is not shown to admit the alternatives (the recombination bridge above) or to endorse the strict guarantee norm; a fallible or externalist entitlement standard avoids the discipline (#1808 openControls, attempt c3d8f7e1)."
+  }
+}

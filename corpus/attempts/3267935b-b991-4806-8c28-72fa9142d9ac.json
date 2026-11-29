@@ -1,0 +1,31 @@
+{
+  "id": "3267935b-b991-4806-8c28-72fa9142d9ac",
+  "label": "Via-distinct asymmetry registered; ancestry, root and CONCRETE_6 links checked against types",
+  "statement_ids": [
+    "39f7c63d-b372-564c-b18a-ed09d02dda9a",
+    "0f5b53ef-0872-597b-b2f0-fc22b8df600a",
+    "0f49d71e-09e6-5a9c-b7e7-e0e9b8fe769c",
+    "2047d14b-7f50-4e46-9284-8972d135ef9e",
+    "3a2bb5f9-70c1-5f3f-9798-ac250deffa90",
+    "c71c068c-bbae-5ed5-a99d-70b155c8d239",
+    "2d9807a5-ebff-45fd-972f-e241f18713d4"
+  ],
+  "date": "2026-11-28",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Issue #1524, remaining items. (1) actualGroundingAsymmetricViaDistinct (#1593/#1612) is registered as its own argument concluding STMT-ACTUAL-GROUNDING-ASYMMETRIC from STMT-ACTUAL-GROUNDING-IS-DEPENDENCE, STMT-DISTINCT-BEINGS-NOT-MUTUALLY-DEPENDENT and 2047d14b (irreflexive actual grounding); result 31875bf5, Comparator and NanoDa accepted; the theorem left d86e618b's configuration. Re-presentation probe (#2190): viaDistinctRepresentationIff proves that with D existentially closed the bundle is equivalent to the conclusion (witness: the converse of actual concrete grounding); D is the substantive middle term DEF-DEPENDS-FOR-BEING, which that witness does not realise (grounding is the Profile's world-local relation, not Ontic.Causes or Aquinas's per se efficient link, per the c529e8d3 resolution; reading it as causing is a different profile, per 6e92c6e3), so the result is not marked restates_conclusion. (2) Against a fresh build, full bind-check and type-lints: c86cc1d1 (GroundAncestor) trimmed from 36 statements, kept on the two thinker-local premises 3a2bb5f9 (named by the c529e8d3 resolution) and debcd4e1 (its ThinkerPredecessor is TransGen of actual concrete grounds, the ancestry definiens inline); c57e2682 (ActualRoot) trimmed from 28, kept on 14 whose sense comes from the global or whole-carrier reading (EveryContingentGroundedAt, whole-carrier WellFounded, both senses) or from an inline rootness definiens; the bookkeeping WELL_FOUNDEDNESS sense bridges on 9926952b and 8e4bbfb3, which cited 191e9162 and 973317de although neither those types nor the arguments use a root notion, were removed (both arguments now single-sense 3); a1b2e330 kept on all 13 flagged statements, each stating the edge definiens inline; a1b2e330 added on 31 statements whose types reach ActualConcreteGround where the trimmed c86cc1d1 had stood for it. Stale WELL_FOUNDEDNESS disambiguation links were removed with their last linked sense. (3) Profile.concrete versus CONCRETE_6 (008cb21a): the Profile declaration does not fix the sense and the corpus records the CONCRETE_6 calibration of m.concrete as OPEN (2d9807a5; EsseIntendedProfile.concreteIsEsse), so no parameter tag is authored and the link is dropped from the 42 Profile users whose types do not reach HasEsseInRe, with their CONCRETE_6 label tags (32 labels). Details: docs/definitions-audit.md, section 'Ground-ancestry, actual-root and CONCRETE_6 links checked against bound types'.",
+  "blocker": "Remaining: 36 other 008cb21a links on free Concrete binders of History, CausalityFrame or Ontic statements follow the same pattern and await a separate pass; the 4448 other corpus-wide definition-link findings stay the #216 backlog.",
+  "evidence": [
+    "31875bf5-ecab-451f-b526-67bd6532dd8d",
+    "d86e618b-56d8-4e5d-9a30-1b4d20bdc82f"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-28"
+    }
+  ]
+}

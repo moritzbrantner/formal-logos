@@ -5,6 +5,6 @@
   "term": "metaphysical possibility (test interpretation)",
   "definition": "Existence of an accessible world satisfying P, using the reused Dia semantics. This is a stipulated interpretation of a modal model; no theorem establishes that its worlds are genuine metaphysical possibilities. Frame assumptions are explicit in each law.",
   "basis": "stipulative",
-  "note": "Issue #248 analytical vocabulary, scoped to this test. A source endorsement would require a separate passage-specific claim; the existing I.3.3 claim supplies only the narrow reading.",
-  "lean_declaration": "TruthCore.Modern.Hume.Conceivability.StrongBridge"
+  "note": "Issue #248 analytical vocabulary, scoped to this test. A source endorsement would require a separate passage-specific claim; the existing I.3.3 claim supplies only the narrow reading. The linked declaration was StrongBridge until #1558 (audit #390, section 4: it describes Dia, not the bridge); it is now the reused Dia.",
+  "lean_declaration": "TruthCore.Isabelle.AFP.GoedelGod.Dia"
 }

@@ -1,6 +1,6 @@
 {
   "id": "774bd5b1-07d9-573a-b690-fd9d0e3b0456",
-  "label": "One-being, one-respect interpretations in which the being is NECESSARY_1",
+  "label": "One-being, one-respect interpretations in which the being is NECESSARY_3",
   "legacy_id": "STMT-NECESSARY-BEING-IN-ACT-CONTROLS",
   "paraphrase": "One-being, one-respect interpretations in which the being is necessary (absence is impossible). Without the bridge the being can fail to be in substance, incorruptibility yields nothing, and it is not in act; without 'incorruptibles are in act' it cannot fail and is still not in act; with both it is in act as to being.",
   "lean_declaration": "TruthCore.Causality.NecessaryBeingInAct.Control.Certificate",

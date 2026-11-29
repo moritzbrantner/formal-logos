@@ -1,0 +1,10 @@
+{
+  "id": "c155829e-afd8-47c5-b9e5-67c513a834cc",
+  "label": "Carrying leaves nothing between carrier and carried",
+  "paraphrase": "Open premise, analyst formulation, attribution deferred: whatever carries something has nothing between it and what it carries. Physics VII.2, 243b17-244a2, says the carried moves per accidens because it is in or on a moved thing, and reduces the carrier's own motion to pulling, pushing or twirling; it does not state this case premise.",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.CarryingLeavesNothingBetween",
+  "definition_ids": [
+    "5cef9ca7-1495-4a0e-8db8-eebcf62441ff",
+    "53fefcc8-8e91-4ba3-baa2-aa211a85839a"
+  ]
+}

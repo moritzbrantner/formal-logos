@@ -1,0 +1,11 @@
+{
+  "id": "64b529ca-3069-4052-9b4c-469b65a9f104",
+  "label": "Aristotle, Physics VII.2, 244a14-244b1: Pulling and pushing are impossible without touching (typed)",
+  "statement_id": "de0ab8e1-b8b6-4893-9655-ec6f8d425842",
+  "source_id": "13799e73-292a-512c-a380-17b0dbf24740",
+  "locator": "VII.2, 244a14-244b1",
+  "interpretation": "From the definitions of pushing (from oneself or another to another) and pulling (from another to oneself or another): it is impossible to move something from oneself to another or from another to oneself without touching it (ἀδύνατον … κινεῖν μὴ ἁπτόμενον). Read as one premise for each of the two kinds. Reading choice: the sentence's two directions (from oneself to another, from another to oneself) are taken to cover the 'from another to another' forms of both kinds as well, since Aristotle introduces the definitions to show the point holds of pushing and pulling as such (τοῦτο δῆλον καὶ ἐκ τῶν ὁρισμῶν, 244a7).",
+  "attribution": "The passage states that it is impossible to move something from oneself to another or from another to oneself without touching it, as clear from the definitions of pushing and pulling, which, read as covering pushing and pulling as such (reading choice in the interpretation), is the premise.",
+  "status": "formalized",
+  "interpretation_of": "50b1297f-1b03-55cd-b692-8d2793db56a9"
+}

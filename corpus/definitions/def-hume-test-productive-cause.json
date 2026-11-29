@@ -5,6 +5,6 @@
   "term": "cause (productive principle in the narrow Hume reading)",
   "definition": "The productive principle whose idea is separated from the idea of a beginning in I.3.3 §3. No-cause excludes self-cause and nothing-as-cause in §§5–7. This is a description-level usage and does not identify the corpus’s distinct mover, act/potency, or per-se-order senses.",
   "basis": "stipulative",
-  "note": "Local reading interface for issue #248; no account of causal production or temporal ontology is supplied. A more substantive formalization needs its own source-backed account.",
+  "note": "Local reading interface for issue #248; no account of causal production or temporal ontology is supplied. A more substantive formalization needs its own source-backed account. A typed carrier now exists (#1558): Hume's cause as a philosophical relation (priority, contiguity, constant conjunction) or a natural one (priority, contiguity, felt determination) over the shared causality frame, TruthCore.Modern.Hume.CauseCarrier (definitions 3c4983de, b8ac5bac, b2aec427). This record keeps the legacy NarrowWithholding reading, whose cause is still carried only by opaque parameters.",
   "lean_declaration": "TruthCore.Modern.Hume.Conceivability.NarrowWithholding"
 }

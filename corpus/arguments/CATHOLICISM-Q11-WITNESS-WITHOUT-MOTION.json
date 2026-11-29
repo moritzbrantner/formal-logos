@@ -35,9 +35,7 @@
   ],
   "meaning": "Analyst reduction of CATHOLICISM-STAGES-ONE-TWO-Q11-NATURE: the existing Fourth-Way theorem supplies a maximum and the existing full-description naming theorem names that maximum. Use it directly, without the First-Way motion, absolute-unmovedness, or created-agent-identification detour. The same endpoint is retained; no minimality, premise truth, or philosophical discharge is claimed.",
   "definition_ids": [
-    "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "e765a03a-3017-5c77-acaa-ba33b6cd5279",
     "c9798301-e990-5ca2-a36e-6b11f76206c1",
@@ -49,7 +47,6 @@
     "a2a8de58-42e0-5481-b7fb-848ae8602036",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
-    "500ba323-cca5-5b35-8b75-947008256c43",
     "25e19d5a-5cdf-5916-a888-f6a0ce970f11",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
     "85f7f569-ab4d-514b-aa2c-cf75171ad105",
@@ -57,7 +54,6 @@
     "88f9f6e8-997b-5f7d-afa1-c501954c3807",
     "16cf8319-84c7-5e24-9d18-5942b99c2e67",
     "53b02c11-a28b-57c2-8d2e-7e013893db7e",
-    "23e73af5-a0df-5838-9689-5899c37fdcda",
     "c8f9c2fb-8c17-5fc8-b558-4a6fad659296",
     "5f851204-5991-5e16-87f1-e8b3ed729708",
     "58e0de99-6199-5851-8e03-381bca0d44f0",
@@ -88,6 +84,20 @@
     "508617ab-cf24-5f3b-a387-64b3991359ec",
     "852f282b-a69b-52f3-9d61-e7acadf0d8a7",
     "2eef7e66-376a-57e0-81de-9757a1ae1e14"
+  ],
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "295c9096-50b8-4ccd-960e-f833730a0774",
+      "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+    },
+    {
+      "term": "SUPPOSITUM_VERSUS_NATURE_IN_Q11",
+      "from": "6db84f4f-65fb-4837-8a2f-0887875b818e",
+      "to": "4bba06d2-6fd6-4501-ac7d-f739e6845537",
+      "statement_id": "bf422bd7-67a6-58c5-9b1f-c73e08f20b21"
+    }
   ],
   "strong_version_needed": {
     "6c27657f-a2bf-5c1d-963c-c154b66bfa85": "The proof applies the grades premise at the respect verum (truth): QuartaVia.quartaVia finds a maximum in truth and only then passes to being by MostTrueIsMostBeingReading. The weak version GradesToMaximumAtBeing (e4e6b0cd) gives a maximum only in the respect esse.",
