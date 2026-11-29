@@ -29,6 +29,10 @@
         {
           "declaration": "TruthCore.Causality.Frame.CausalityFrame",
           "parameter": "MovesIn"
+        },
+        {
+          "declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.CreatedAgentIsAppliedToActByGodReading",
+          "parameter": "MovesIn"
         }
       ]
     },
@@ -220,6 +224,14 @@
         },
         {
           "declaration": "TruthCore.Greek.Aristotle.Metaphysics.CauseOfQualityInAnotherIsMoreSuchReading",
+          "parameter": "CausesIn"
+        },
+        {
+          "declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.CreatedAgentIsAppliedToActByGodReading",
+          "parameter": "CausesIn"
+        },
+        {
+          "declaration": "TruthCore.Case.Catholicism.GodNamesTheFullyDescribedPrinciple",
           "parameter": "CausesIn"
         }
       ]

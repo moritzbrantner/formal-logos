@@ -1,14 +1,13 @@
 {
   "id": "a9e69bda-17a8-4e6b-8325-226c7ba5b269",
-  "label": "No moral sentence is TRUE_4 robustly or TRUTH_APT_3 minimally apt (any-sense reading of O'Connor)",
-  "paraphrase": "Any-sense reading of O'Connor's 'moral statements don't have truth value at all' (open analyst reading, attribution deferred; #1558): no moral sentence is truth-apt in either sense, robustly (DEF-TRUTH-ROBUST) or minimally (DEF-MINIMAL-TRUTH-APTNESS). Strong version of the fork; it follows from his sourced denial of aptitude only with both open bridges (robust and minimal aptness are each a kind of aptitude). No claim chooses between this reading and the robust-only one.",
+  "label": "No moral sentence is TRUTH_APT_4 or TRUTH_APT_3 apt (any-sense reading of O'Connor)",
+  "paraphrase": "Any-sense reading of O'Connor's 'moral statements don't have truth value at all' (open analyst reading, attribution deferred; #1558): no moral sentence is truth-apt in either sense, robustly (TRUTH_APT_4) or minimally (DEF-MINIMAL-TRUTH-APTNESS). Strong version of the fork; it follows from his sourced denial of aptitude only with both open bridges (robust and minimal aptness are each a kind of aptitude). No claim chooses between this reading and the robust-only one.",
   "lean_declaration": "TruthCore.Metaethics.NoMoralSentenceTruthAptInAnySense",
   "definition_ids": [
-    "543c2ef3-ff28-55bd-8442-1906661502bc",
+    "2fb94648-6e37-4aa6-99a9-5d8fb577061a",
     "ebde7b6b-f826-55a2-a6d1-73df6b9475df"
   ],
   "disambiguation_ids": [
-    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
     "8e55e523-3436-5f78-a43a-85d1233db2c5"
   ],
   "connection_plan": {

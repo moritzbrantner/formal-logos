@@ -1,14 +1,16 @@
 {
   "id": "fb612068-2eec-4e49-994f-588ea4254b5d",
   "label": "No one errs about a moral matter over robust truth-aptness",
-  "paraphrase": "Q-MORAL-ERROR, robust reading: no one accepts a moral sentence that is robustly truth-apt and not true. TruthCore.Metaethics.NoRobustMoralError: the shared error notion (Errs) with the robust predicate RobustlyTruthApt of the van Roojen readings (DEF-TRUTH-ROBUST: apt for truth as a substantive property) in the error definition's truth-aptness place. The minimal-sense question is the separate statement that someone errs about a moral matter in the minimal sense.",
+  "paraphrase": "Q-MORAL-ERROR, robust reading: no one accepts a moral sentence that is robustly truth-apt and not true. TruthCore.Metaethics.NoRobustMoralError: the shared error notion (Errs) with the robust predicate RobustlyTruthApt of the van Roojen readings (TRUTH_APT_4, robust truth-aptness: apt for truth as a substantive property) in the error definition's truth-aptness place; the error definition's 'not true' (Holds) is robust truth (TRUE_4, DEF-TRUTH-ROBUST), as in the emotivism results. The minimal-sense question is the separate statement that someone errs about a moral matter in the minimal sense.",
   "lean_declaration": "TruthCore.Metaethics.NoRobustMoralError",
   "definition_ids": [
     "75f4c7ef-62fc-5752-9ee9-6f680c1651ac",
+    "2fb94648-6e37-4aa6-99a9-5d8fb577061a",
     "543c2ef3-ff28-55bd-8442-1906661502bc"
   ],
   "disambiguation_ids": [
-    "80b5fc49-ed55-5c61-b14b-3621d2aa1520"
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
+    "8e55e523-3436-5f78-a43a-85d1233db2c5"
   ],
   "connection_plan": {
     "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",

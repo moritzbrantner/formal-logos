@@ -1173,8 +1173,10 @@ pub struct NewlyRetired {
     pub reason: String,
     pub would_mix: Vec<String>,
     pub linking_statements: usize,
-    /// Why the reference does not hold (a malformed reference, or a
-    /// decision entry absent at the head), or `None`.
+    /// Why the retirement is not accepted (a malformed reference, a
+    /// decision entry absent at the head, or, for `not_a_meaning`, no fresh
+    /// definition-status entry confirming a Type-valued declaration), or
+    /// `None`.
     pub problem: Option<String>,
 }
 
@@ -1224,7 +1226,18 @@ fn retired_at(root: &Path, base: &str) -> BTreeSet<String> {
 }
 
 /// The senses retired at the head and not at `base`, with reference checks.
-pub fn newly_retired(root: &Path, report: &Report, base: &str) -> Vec<NewlyRetired> {
+///
+/// A `not_a_meaning` retirement new since the base must also be confirmed
+/// by a fresh `corpus/definition-status.json` entry (#2242): `carriers`
+/// gives the retirements the cache cannot confirm, and their reason becomes
+/// the problem. `truth check` only warns on those, since an older
+/// retirement's entry may go stale with any edit to its module.
+pub fn newly_retired(
+    root: &Path,
+    report: &Report,
+    base: &str,
+    carriers: &crate::definition_status::CarrierRetirements,
+) -> Vec<NewlyRetired> {
     let before = retired_at(root, base);
     report
         .retired
@@ -1241,7 +1254,7 @@ pub fn newly_retired(root: &Path, report: &Report, base: &str) -> Vec<NewlyRetir
                     retired.reference
                 ))
             } else {
-                None
+                carriers.unconfirmed.get(&retired.id).cloned()
             };
             NewlyRetired {
                 id: retired.id.clone(),
@@ -1272,7 +1285,8 @@ pub fn ratchet(
     let head = allowlist_entries(head, Some(&aliases))?;
     let needed = allowlist_entries(&report.allowlist(), None)?;
     let stale = head.difference(&needed).cloned().collect();
-    let newly_retired = newly_retired(root, report, base);
+    let carriers = crate::definition_status::carrier_retirements(root, corpus)?;
+    let newly_retired = newly_retired(root, report, base, &carriers);
     let shown = std::process::Command::new("git")
         .arg("-C")
         .arg(root)

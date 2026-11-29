@@ -8,14 +8,13 @@
   "inference_ids": [
     "1d72ea4b-a588-4b8d-b564-d3dca4ca0f19"
   ],
-  "meaning": "Q-MORAL-DISAGREEMENT, robust reading (#1558). A genuine contradiction over robust aptness needs a moral sentence that one person accepts, another rejects, and that is robustly truth-apt; quasi-realism denies every moral sentence robust truth-aptness (STMT-QUASI-REALIST-MINIMAL-TRUTH-APT), so there is none. Only the robust conjunct is used; the quasi-realist premise is the sense bridge for TRUE as in the error argument. Same shape as EMOTIVISM-EXCLUDES-GENUINE-MORAL-CONTRADICTION. It says nothing about disagreement in the minimal sense or about disagreement in attitude. Conditional consequence; off the root, with a connection plan.",
+  "meaning": "Q-MORAL-DISAGREEMENT, robust reading (#1558). A genuine contradiction over robust aptness needs a moral sentence that one person accepts, another rejects, and that is robustly truth-apt; quasi-realism denies every moral sentence robust truth-aptness (STMT-QUASI-REALIST-MINIMAL-TRUTH-APT), so there is none. Only the robust conjunct is used; the quasi-realist premise is the TRUTH_APT_3/TRUTH_APT_4 sense bridge as in the error argument. Same shape as EMOTIVISM-EXCLUDES-GENUINE-MORAL-CONTRADICTION. It says nothing about disagreement in the minimal sense or about disagreement in attitude. Conditional consequence; off the root, with a connection plan.",
   "definition_ids": [
+    "2fb94648-6e37-4aa6-99a9-5d8fb577061a",
     "c7db6f2b-22bb-597e-ac91-fe396591a034",
     "43e1d389-74c4-57d6-9be9-7c677869fe51",
     "ebde7b6b-f826-55a2-a6d1-73df6b9475df",
-    "32a2df81-c1f1-5013-b87d-97a934b46036",
-    "bfb442ed-de24-5be7-92fa-838b93157c91",
-    "543c2ef3-ff28-55bd-8442-1906661502bc"
+    "32a2df81-c1f1-5013-b87d-97a934b46036"
   ],
   "disambiguation_ids": [
     "4cf1df76-5f0b-5b97-9cd8-e4616e994c6e",
@@ -24,9 +23,9 @@
   ],
   "sense_bridges": [
     {
-      "term": "TRUE",
-      "from": "7e487b70-340c-454b-b10e-89d73a7da594",
-      "to": "da3d8181-b596-4480-a4eb-2ef40485a519",
+      "term": "TRUTH_APT",
+      "from": "6ce6cd85-f266-46e1-b410-8f7415d96ed7",
+      "to": "05fc5fff-e2ed-4c3c-8876-5cff5e5cf38c",
       "statement_id": "2aeed907-013b-5c13-8bfb-c66d25734bc8"
     }
   ]

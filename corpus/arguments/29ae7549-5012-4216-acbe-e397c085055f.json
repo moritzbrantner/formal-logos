@@ -30,6 +30,7 @@
     "1795a62e-f78b-5f5b-94e7-9e7490824811"
   ],
   "strong_version_needed": {
-    "6c27657f-a2bf-5c1d-963c-c154b66bfa85": "The proof applies the grades premise at the respect verum (truth): QuartaVia.quartaVia finds a maximum in truth and only then passes to being by MostTrueIsMostBeingReading. The weak version GradesToMaximumAtBeing (e4e6b0cd) gives a maximum only in the respect esse."
+    "6c27657f-a2bf-5c1d-963c-c154b66bfa85": "The proof applies the grades premise at the respect verum (truth): QuartaVia.quartaVia finds a maximum in truth and only then passes to being by MostTrueIsMostBeingReading. The weak version GradesToMaximumAtBeing (e4e6b0cd) gives a maximum only in the respect esse.",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d": "The at-esse ascent premise is applied to an arbitrary distinct cause c of a maximum m (MaximalBeingCauseExclusion.maximumHasNoDistinctEsseCause). The weak version IdentityCauseAscent (8176a284) is stated over a q.3 a.4 Profile and lets only actual causes whose esse is their essence ascend. This theorem has no Profile and no esse or essence functions, so the restriction cannot be stated over its CausesIn, MoreIn and esse, and no premise supplies the cause's esse–essence identity."
   }
 }

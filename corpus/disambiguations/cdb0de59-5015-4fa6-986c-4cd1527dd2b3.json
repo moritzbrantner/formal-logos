@@ -148,6 +148,10 @@
         {
           "declaration": "TruthCore.Greek.Aristotle.Metaphysics.CauseOfQualityInAnotherIsMoreSuchReading",
           "parameter": "MoreIn"
+        },
+        {
+          "declaration": "TruthCore.Case.Catholicism.GodNamesTheFullyDescribedPrinciple",
+          "parameter": "MoreIn"
         }
       ]
     },
