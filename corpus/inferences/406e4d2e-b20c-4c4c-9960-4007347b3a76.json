@@ -1,6 +1,6 @@
 {
   "id": "406e4d2e-b20c-4c4c-9960-4007347b3a76",
-  "label": "Represented satisfiability reaches modal realization only through soundness and coverage (inference)",
+  "label": "Soundness transfers satisfiability; coverage supplies the converse (inference)",
   "input_statement_ids": [],
   "output_statement_id": "3c8daf9c-99dc-48ec-ae79-dc8f43da34cd",
   "rule": "Conditional structural derivation and explicit interpreted controls",

@@ -1,6 +1,6 @@
 {
   "id": "3c8daf9c-99dc-48ec-ae79-dc8f43da34cd",
-  "label": "Represented satisfiability reaches modal realization only through soundness and coverage",
+  "label": "Soundness transfers satisfiability; coverage supplies the converse",
   "paraphrase": "For any shared CausalityFrame, a sound situation-to-world map carries a satisfying representation to an accessible realization of the same content. Separate coverage gives the converse. Controls retain the existing necessary-source and produced-effect frame: constant-true descriptions soundly represent the available effect but cannot soundly represent absence of the necessary source. An empty description is sound vacuously and fails coverage of the available effect. All claims concern the interpreted frame, not actual metaphysical possibility, and no cognition follows.",
   "lean_declaration": "TruthCore.Causality.SemanticGrounding.RealizationAndControls",
   "definition_ids": [

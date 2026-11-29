@@ -10,7 +10,7 @@ will-versus-chance stop or integrate concurrent research.
 
 **The added constraints discriminate explanatory descriptions, but do not yet
 derive source intellect.** Independently fixed functions can determine truth
-conditions; full content identity needs a further individuation premise. A
+conditions; a further individuation premise can yield full content identity. A
 source-owned selector can supply that extra determination while the modeled
 recipient, rather than its source, apprehends the content. This strengthens the
 precision of the adequacy challenge without proving actual noncognitive
@@ -42,8 +42,10 @@ record the open derivation, checked evidence and review disposition.
 `ConsumerContent` interface from #943. If every selected response/end pair for
 one token has the same success conditions, then every admitted interpretation
 agrees on that token's truth conditions. Unique pair identity is unnecessary.
-Full identity of content follows only with `ContentExtensional`: agreement at
-every selected situation must individuate the content. This is appropriate for
+One sufficient further condition for full content identity is
+`ContentExtensional`: agreement at every selected situation individuates the
+content. The theorem does not assert that this global condition is necessary
+for every determinate fiber. The condition is appropriate for
 contents modeled as truth sets. It is not an established identity criterion for
 every structured proposition, intelligible object or mode of presentation.
 The theorem's local/global interface equivalence is definitional bookkeeping;
@@ -126,8 +128,8 @@ retained. No new broad definition makes every controller cognitive.
 `realizationAndControls` (`dbe404fb`) separates a formal satisfying situation
 from an accessible realization in the same `CausalityFrame`. A sound map must
 preserve the represented condition and reach an accessible world; the converse
-needs independent coverage. The controls use the inherited necessary source
-and available contingent effect. A constant-true description can soundly
+is established under separate coverage. The controls use the inherited
+necessary source and available contingent effect. A constant-true description can soundly
 describe the effect's realization, but cannot thereby make the necessary source
 absent. An empty description illustrates soundness without coverage; its
 vacuity is explicit and it is paired with an inhabited positive description.

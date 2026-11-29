@@ -60,10 +60,11 @@ propositions, modes of presentation or objects apprehended as such. -/
 def ContentExtensional (Holds : C → S → Prop) : Prop :=
   ∀ c d, (∀ s, Holds c s ↔ Holds d s) → c = d
 
-/-- Uniform function profiles determine truth conditions. Full content
-identity additionally needs extensionality; neither conclusion asserts an
-admitted content exists. The last clause connects the local fiber to the
-existing consumer-content interface without changing its interpretation. -/
+/-- Uniform function profiles determine truth conditions. The additional
+sufficient extensionality condition gives full content identity; neither
+conclusion asserts an admitted content exists. The last clause connects the
+local fiber to the existing consumer-content interface without changing its
+interpretation. -/
 def FunctionalDeterminacyLaws : Prop :=
   (∀ (O R E S C : Type) (consumer : Consumer O R E S)
       (Holds : C → S → Prop) (token : O),
@@ -148,8 +149,9 @@ def RealizationCoverage {W B T Q : Type} (F : CausalityFrame W B T Q) (w : W)
   ∀ c v, F.history.ontic.frame.access w v → Realized c v → ∃ s, Holds c s
 
 /-- Transfer uses an actual witness and the explicit realization map. The
-reverse direction requires coverage. Mathematical satisfiability alone is
-not metaphysical realization. No semantic or modal criterion implies uptake. -/
+reverse direction is established under coverage. Mathematical satisfiability
+alone is not metaphysical realization. No semantic or modal criterion implies
+uptake. -/
 def RealizationLaws : Prop :=
   ∀ (W B T Q S C : Type) (F : CausalityFrame W B T Q) (w : W)
       (Holds : C → S → Prop) (Realized : C → W → Prop) (map : S → W),

@@ -1,6 +1,6 @@
 {
   "id": "dbe404fb-7708-4501-9f9f-b82f48ad99d9",
-  "label": "Represented satisfiability reaches modal realization only through soundness and coverage",
+  "label": "Soundness transfers satisfiability; coverage supplies the converse",
   "argument_id": "8d896f97-1e07-4380-a54f-23f13a93942c",
   "challenge_module": "TruthCore.Results.Causality.SemanticGrounding.Challenge",
   "solution_module": "TruthCore.Results.Causality.SemanticGrounding.Solution",

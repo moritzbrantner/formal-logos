@@ -1,6 +1,6 @@
 {
   "id": "8d896f97-1e07-4380-a54f-23f13a93942c",
-  "label": "Represented satisfiability reaches modal realization only through soundness and coverage",
+  "label": "Soundness transfers satisfiability; coverage supplies the converse",
   "premise_statement_ids": [],
   "conclusion_statement_id": "3c8daf9c-99dc-48ec-ae79-dc8f43da34cd",
   "inference_ids": [
