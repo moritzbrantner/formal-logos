@@ -1,0 +1,11 @@
+{
+  "id": "6d9978bd-459b-44d9-acd4-89e144c741fa",
+  "label": "Simple intrinsic realization and uniform indices force response agreement",
+  "paraphrase": "On any constitutively simple bearer, if all eligible realizers are real constituents, an exact indexed account and uniform indices imply all eligible response profiles agree. The uniformity condition does not follow from one realizer or one intellectual act.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.UniformRoleLaw",
+  "definition_ids": [
+    "d6912ecb-aed2-411a-913e-0dab9106d910",
+    "ad1ffa5f-1007-42e3-ade1-1e9902312a94",
+    "38c927ee-3764-4c3a-aeb4-bcd1f7fa8e95"
+  ]
+}

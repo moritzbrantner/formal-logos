@@ -1,0 +1,11 @@
+{
+  "id": "b6aa3394-24fa-4ae8-a597-e78b72f8fdbe",
+  "label": "Check fixed functions admitting unique truth sets but distinct finer content tags",
+  "argument_id": "149abb2a-b697-4f15-bba6-2cc32f6ec753",
+  "challenge_module": "TruthCore.Results.Causality.SemanticGrounding.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SemanticGrounding.Solution",
+  "theorem": "TruthCore.Results.Causality.SemanticGrounding.contentControls",
+  "comparator_config": "results/b6aa3394-24fa-4ae8-a597-e78b72f8fdbe/comparator.json",
+  "status": "solution-present",
+  "description": "Check the admitted fibers pointwise and use the two named distinct members to falsify singleton or extensionality; restore the omitted tag constraint. This formalizes the earlier multifunction proposal without concluding that causal or teleological semantics always underdetermine content."
+}

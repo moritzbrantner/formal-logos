@@ -1,0 +1,11 @@
+{
+  "id": "7c882d8d-e12b-49a9-bd2f-4507c7959d4b",
+  "label": "Opposed tasks fix a factual condition while finer content needs more data",
+  "paraphrase": "For every Boolean register, world and approach/avoid goal, success is equivalent to agreement with the world's first coordinate. The two-task data exactly classify that coarse condition but cannot classify its conjunction with the second coordinate being true. Adding that coordinate restores classification; a world-insensitive reassurance datum fails even the coarse norm. The failure uses two inhabited worlds with identical task data and contrary finer correctness. This is an abstract controller, not a history or cognitive subject.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.Control.TaskControls",
+  "definition_ids": [
+    "42327ce3-b72b-4b1e-82a4-e16b0bfa25a8",
+    "c55a331f-ff13-4dc1-9f85-0cd5b92822e7",
+    "a6e1ef95-8138-5cfc-8fe2-1202ba3b9a5c"
+  ]
+}

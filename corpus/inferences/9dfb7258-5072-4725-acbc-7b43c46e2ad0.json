@@ -1,0 +1,10 @@
+{
+  "id": "9dfb7258-5072-4725-acbc-7b43c46e2ad0",
+  "label": "Separate the three exact responses to a represented role difference (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "90f0e345-882f-4161-bc23-8962eafd72c0",
+  "rule": "Contrapose uniformRoles while preserving the represented adequacy and index alternatives",
+  "meaning": "If all eligible realizers are real constituents and two eligible response profiles differ, then the bearer is not constitutively simple, the supplied indexed account fails, or two eligible indices differ. These are nonexclusive horns. Inadequacy is failure of the specified response account, not explanatory inadequacy simpliciter. The third horn is an exact remaining demand for a warranted formal/relational differentiation, not certification that such an alternative is independently justified. No cognition predicate grants an exemption.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "c4bcacff-05b6-4845-b08f-7670ccaf6927",
+  "label": "Every actual root has a presented real whole",
+  "paraphrase": "OPEN: each actual root of the supplied Profile at w has a real designated whole and some eligible specification whose realizer is that whole. It anchors a nonempty local constituent inventory if a root exists; it does not establish an actual root or unique constituency.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.RootsHaveWholePresentations",
+  "definition_ids": [
+    "d9b8c61c-9738-4d66-80e5-6eadaee69a54",
+    "31556747-5d71-4223-8608-617245f7129e",
+    "d6912ecb-aed2-411a-913e-0dab9106d910",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ]
+}

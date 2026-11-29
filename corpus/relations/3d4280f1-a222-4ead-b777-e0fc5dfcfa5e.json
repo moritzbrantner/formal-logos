@@ -1,0 +1,10 @@
+{
+  "id": "3d4280f1-a222-4ead-b777-e0fc5dfcfa5e",
+  "label": "Test by maximal truth from the one-way comparison controls, of the one-way comparison",
+  "subject_kind": "result",
+  "subject_id": "1f9b3059-f06c-4034-9b74-41ff7d2740af",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "568508e2-fe43-438c-9e73-963eede09394",
+  "note": "Tests the one-way comparison: it holds where the full truth/being agreement fails (control 1, strictness) and its omission falsifies the conditional under actuality (control 2)."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "fd194dfc-27b2-4e7d-b4f7-93fd4e309ca1",
+  "label": "Audit the reverse role-index inference under faithful evaluation (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "67c1dd34-ece7-4cff-a8af-7a2ebaee71c6",
+  "rule": "Use uniformRoles forward; profile equality plus simple intrinsic realization and IndexFaithful identifies indices",
+  "meaning": "On the SAME simple bearer with intrinsic eligible realizers and an exact indexed account, if fixed-realizer evaluation separates indices by their profiles, uniform role indices are equivalent to absence of any represented response difference. A premise forbidding distinct indices can therefore re-present the desired no-difference conclusion on this background. Independent warrant is still possible; the equivalence alone provides none.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

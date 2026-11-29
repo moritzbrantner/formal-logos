@@ -52,6 +52,10 @@
         {
           "declaration": "TruthCore.Greek.Aristotle.Metaphysics.AsToBeingSoToTruthReading",
           "parameter": "truth"
+        },
+        {
+          "declaration": "TruthCore.Case.Catholicism.MostTrueOneWayBridge.MoreInBeingIsMoreTrueReading",
+          "parameter": "verum"
         }
       ]
     }

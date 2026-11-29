@@ -1,0 +1,29 @@
+{
+  "id": "8352638b-8792-4417-9c3d-2ebb932f11a0",
+  "label": "Root simplicity from explicit posterior actuality and complete support presentation",
+  "argument_id": "338c1eb3-348e-4ed3-a478-8e321968d6ee",
+  "challenge_module": "TruthCore.Results.Causality.ActualizationConstituency.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ActualizationConstituency.Solution",
+  "theorem": "TruthCore.Results.Causality.ActualizationConstituency.rootsSimpleFromActualization",
+  "comparator_config": "results/8352638b-8792-4417-9c3d-2ebb932f11a0/comparator.json",
+  "status": "solution-present",
+  "description": "Re-presentation of root simplicity f4180d0c, not independent support for it (#2190). All eight inputs are explicit: strict asymmetry and transitivity, a presented real whole, posterior specification actualities, guarded contribution to the same target, proper support plus locality, detectability of every proper constituent, and realizer-inventory support closure. At each actual root the theorem derives support coverage, lifts it through closure and applies the earlier posterior constitution law. The presentation D is a free parameter that no record fixes: with D existentially closed and asymmetry and transitivity held fixed, the six presentation premises hold exactly when every actual root is constitutively simple (Lean presentationIffRootsSimple), given an inhabited constituent carrier, a real constituent at each actual root, and a fact strictly explained by each actual root's existence fact. The witness realizes D's recorded meaning: the root's own existence fact as target, one posterior specification realized by the sole constituent, empty contributing-factor supports and constant responses. The argument adds warrant for f4180d0c only if an independently fixed presentation is supplied. Its restates_conclusion marker makes the frontier close f4180d0c through it only by rule (d), when every premise is closed. No actual root exists by this theorem alone, and no modal, ontic alignment, cognitive, source-actuality or metaphysical application is established.",
+  "restates_conclusion": {
+    "lemma": "TruthCore.Results.Causality.ActualizationConstituency.presentationIffRootsSimple",
+    "note": "With the presentation D and its carrier types existentially closed, and asymmetry fb66f07f and transitivity 5cd0b154 held fixed, the six presentation premises c4bcacff, c8195feb, 72c9c8e5, ad4345dd, f6ba913f and e360ec13 hold exactly when f4180d0c holds, under three side conditions. The witness is an intended model of D's recorded meaning (definition d9b8c61c): the target is the root's own existence fact, the one eligible specification is a fact posterior to it and realized by the root's sole constituent, the contributing-factor supports are empty, and the responses are constant, as SimpleSupportConstancyLaw shows every simple-root model of the bundle must be. Detectability and closure hold vacuously for a simple bearer, and contribution is guarded by distinctness from the whole.",
+    "side_conditions": [
+      {
+        "hypothesis": "inhabited",
+        "note": "The constituent carrier is inhabited. It is needed only to define the total whole map at bearers with no constituent; any actual root with a real constituent inhabits the carrier."
+      },
+      {
+        "hypothesis": "constituent",
+        "note": "Each actual root has a real constituent. RootsHaveWholePresentations entails it, so it is needed only in the converse direction: a root with no real constituent is vacuously simple but has no presented real whole."
+      },
+      {
+        "hypothesis": "posterior",
+        "note": "Each actual root's existence fact strictly explains some fact at the world. RootSpecificationsPosterior with a presented whole needs some fact posterior to the target; the witness takes the root's existence fact as target. Both the classical and the simple A4 foundation meet this with an idea or a derivative mode."
+      }
+    ]
+  }
+}

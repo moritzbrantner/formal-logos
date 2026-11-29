@@ -1,0 +1,9 @@
+{
+  "id": "a5948d99-d75c-4772-a110-eca7d70e4ead",
+  "label": "Sound map from mathematical situations to accessible realizations",
+  "term": "sound map from mathematical situations to accessible realizations",
+  "basis": "stipulative",
+  "definition": "A map sends each modeled situation into a world accessible from the designated world of the same CausalityFrame, and whenever a represented content holds at a situation its independently supplied realized condition obtains at that mapped world. It preserves one direction of represented truth and says nothing about cognition. Realized is a condition on the frame worlds, distinct from the formal Holds table.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.SoundRealization",
+  "note": "Analyst formulation, attribution deferred. No set-theoretic model alone establishes real metaphysical possibility. Accessibility and realization retain open applicability; the explicit map can fail, as a constant-true formal description of a necessary source being absent demonstrates. No source, effect or causal relation is changed to produce that omission."
+}

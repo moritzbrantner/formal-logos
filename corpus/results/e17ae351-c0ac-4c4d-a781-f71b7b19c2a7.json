@@ -1,0 +1,11 @@
+{
+  "id": "e17ae351-c0ac-4c4d-a781-f71b7b19c2a7",
+  "label": "Unique source-owned content and actual cognitive effects leave source uptake separate",
+  "argument_id": "b5566bd5-f786-4137-b4ef-96dd9ac8c337",
+  "challenge_module": "TruthCore.Results.Causality.SemanticGrounding.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SemanticGrounding.Solution",
+  "theorem": "TruthCore.Results.Causality.SemanticGrounding.sourceControls",
+  "comparator_config": "results/e17ae351-c0ac-4c4d-a781-f71b7b19c2a7/comparator.json",
+  "status": "solution-present",
+  "description": "Compose the new singleton-fiber calculation with SourceIntellectControls.ContentSelection.recipientContent and selectedContentProfiles, and retain the #2187 source-based accounts via intrinsicGroundingControls. No existing productive, cognitive-effect or non-composition result is re-proved as a new finding. The missing subject-borne recognition or pure-perfection preservation bridge remains open."
+}

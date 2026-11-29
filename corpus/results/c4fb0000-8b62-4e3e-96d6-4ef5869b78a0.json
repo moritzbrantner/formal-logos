@@ -1,0 +1,11 @@
+{
+  "id": "c4fb0000-8b62-4e3e-96d6-4ef5869b78a0",
+  "label": "Separate the three exact responses to a represented role difference",
+  "argument_id": "8f55cde9-c060-4b2c-b71f-cc196c6c60a3",
+  "challenge_module": "TruthCore.Results.Causality.ActualizationConstituency.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ActualizationConstituency.Solution",
+  "theorem": "TruthCore.Results.Causality.ActualizationConstituency.roleGroundTrilemma",
+  "comparator_config": "results/c4fb0000-8b62-4e3e-96d6-4ef5869b78a0/comparator.json",
+  "status": "solution-present",
+  "description": "If all eligible realizers are real constituents and two eligible response profiles differ, then the bearer is not constitutively simple, the supplied indexed account fails, or two eligible indices differ. These are nonexclusive horns. Inadequacy is failure of the specified response account, not explanatory inadequacy simpliciter. The third horn is an exact remaining demand for a warranted formal/relational differentiation, not certification that such an alternative is independently justified. No cognition predicate grants an exemption."
+}

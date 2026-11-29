@@ -1,0 +1,10 @@
+{
+  "id": "20733ef6-aae9-41fa-873c-2a250cfc47e1",
+  "label": "Coverage audit through the existing posterior constitution law (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "484f5076-6de5-48fd-ae30-0d649dccea4d",
+  "rule": "Reuse posteriorConstitutionLaws and anchor the reverse implication at the real whole",
+  "meaning": "For any fixed bearer, whole and eligible realizer presentation, strict asymmetric/transitive fact priority, posterior specifications, guarded proper-realizer contribution to the SAME target, and a presented real whole imply that exhaustive equality-coverage is equivalent to constitutive simplicity. Forward direction reuses #2192; reverse uses only a real presented whole and simplicity. Thus proposing coverage supplies no additional warrant by itself on that background. Logical equivalence does not preclude independent evidence for coverage.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
