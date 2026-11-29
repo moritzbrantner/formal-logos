@@ -61,7 +61,9 @@ application of a tagged declaration in the elaborated type, read syntactically
 (nothing unfolded, applications under binders included), with enough arguments,
 one object `{declaration, parameter, filler}`. The filler is the argument in the
 binder's position, metadata stripped and eta-reduced: `{"constant": c}` when its
-head is a constant (with `alias_of` when `c` is an alias, as for `sense_aliases`),
+head is a constant (with `alias_of` when `c` is an alias, as for `sense_aliases`,
+and `projection_of` and `field` when `c` is a structure projection, so that a tag
+on that structure field gives the filler its sense),
 `{"variable": i, "name": n}` when its head is the theorem's `i`-th binder,
 `{"bound": true}` for a variable bound inside the type, `{"other": true}`
 otherwise. Duplicates are dropped. One extra array element
@@ -358,9 +360,13 @@ def fillerJson (env : Environment) (xs : Array Expr) (names : Array String) (a :
   match a.consumeMData.eta.getAppFn.consumeMData with
   | .const c _ =>
     let target := aliasOf env 32 c
-    if target != c then
-      Json.mkObj [("constant", Json.str c.toString), ("alias_of", Json.str target.toString)]
-    else Json.mkObj [("constant", Json.str c.toString)]
+    let out := Json.mkObj [("constant", Json.str c.toString)]
+    let out := if target != c then out.mergeObj (Json.mkObj [("alias_of", Json.str target.toString)])
+      else out
+    match env.getProjectionStructureName? c, c with
+    | some s, .str _ field =>
+      out.mergeObj (Json.mkObj [("projection_of", Json.str s.toString), ("field", Json.str field)])
+    | _, _ => out
   | .fvar id =>
     match xs.findIdx? (fun x => x.isFVar && x.fvarId! == id) with
     | some i => Json.mkObj [("variable", toJson i), ("name", Json.str (names.getD i ""))]

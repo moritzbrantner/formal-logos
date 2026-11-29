@@ -20,7 +20,8 @@
 //!    exporter's `instantiations` give, at every application of a tagged
 //!    declaration in a binder or result type, what fills the tagged binder.
 //!    A filler constant that is the `lean_declaration` of S' (directly or
-//!    as an alias), or one theorem variable filling binders tagged with S
+//!    as an alias) or a projection of a structure field tagged S', or one
+//!    theorem variable filling binders tagged with S
 //!    and S', is a passage between the senses: the argument must declare a
 //!    `sense_bridges` entry for the pair. Unknown fillers (a compound
 //!    predicate, a variable bound inside the type) are skipped. Entries
@@ -904,13 +905,25 @@ fn instantiation_lint(corpus: &Corpus, described: &Described) -> Value {
                     continue;
                 };
                 let filler = &instantiation["filler"];
-                let filler_senses: BTreeSet<(&str, &str)> = ["constant", "alias_of"]
+                let mut filler_senses: BTreeSet<(&str, &str)> = ["constant", "alias_of"]
                     .iter()
                     .filter_map(|field| filler[*field].as_str())
                     .filter_map(|constant| constant_senses.get(constant))
                     .flatten()
                     .copied()
                     .collect();
+                // A projection of a tagged structure field (a shared frame's
+                // `CausesIn`) carries that field's sense, when unambiguous.
+                if let (Some(structure), Some(field)) =
+                    (filler["projection_of"].as_str(), filler["field"].as_str())
+                    && let Some(field_terms) = binder_senses.get(&(structure, field))
+                {
+                    for (term, senses) in field_terms {
+                        if let [sense] = senses.iter().copied().collect::<Vec<_>>()[..] {
+                            filler_senses.insert((term, sense));
+                        }
+                    }
+                }
                 let variable = filler["variable"].as_u64();
                 for (term, senses) in terms {
                     let [sense] = senses.iter().copied().collect::<Vec<_>>()[..] else {
@@ -1761,14 +1774,17 @@ mod tests {
                 {"id": "g2", "label": "GOD_2", "lean_declaration": "TruthCore.Q.GodNames",
                  "lean_parameters": [{"declaration": READING, "parameter": "God"}]},
                 {"id": "g4", "label": "GOD_4", "lean_declaration": IS_GOD,
-                 "lean_parameters": [{"declaration": MAXIMAL, "parameter": "IsGod"}]}]}),
+                 "lean_parameters": [{"declaration": MAXIMAL, "parameter": "IsGod"},
+                                     {"declaration": "TruthCore.Q.Frame", "parameter": "god"}]}]}),
         );
         checkout.write(
             "statements",
             json!({"id": "B", "label": "Classical God is Summa God",
                    "lean_declaration": "TruthCore.Q.Bridge"}),
         );
-        for id in ["SAME", "OTHER", "UNTAGGED", "VAR", "BRIDGED", "UNKNOWN"] {
+        for id in [
+            "SAME", "OTHER", "UNTAGGED", "VAR", "BRIDGED", "UNKNOWN", "FIELD",
+        ] {
             let mut argument = json!({"id": format!("ARG-{id}"), "label": format!("arg {id}"),
                                       "premise_statement_ids": ["P", "B"],
                                       "conclusion_statement_id": "C"});
@@ -1857,6 +1873,20 @@ mod tests {
                         vec![],
                     ),
                 ),
+                // A projection of a structure field tagged GOD_4 fills the GOD_2 binder.
+                (
+                    "R-FIELD".to_owned(),
+                    instantiating(
+                        "thmFIELD",
+                        vec![filled(
+                            READING,
+                            "God",
+                            json!({"constant": "TruthCore.Q.Frame.god",
+                                   "projection_of": "TruthCore.Q.Frame", "field": "god"}),
+                        )],
+                        vec![],
+                    ),
+                ),
                 // A compound filler: unknown, no finding.
                 (
                     "R-UNKNOWN".to_owned(),
@@ -1898,6 +1928,7 @@ mod tests {
         assert_eq!(
             passages(&report),
             [
+                ("R-FIELD".to_owned(), "filled_with_other_sense".to_owned()),
                 ("R-OTHER".to_owned(), "filled_with_other_sense".to_owned()),
                 ("R-VAR".to_owned(), "variable_across_senses".to_owned()),
             ],
@@ -1906,8 +1937,8 @@ mod tests {
         assert_eq!(report["instantiations_consistent"], 1);
         assert_eq!(report["instantiations_unknown_filler"], 1);
         assert_eq!(report["instantiation_passages_bridged"], 1);
-        assert_eq!(report["instantiation_results_checked"], 6);
-        let other = &report["instantiation_sense_passages"][0];
+        assert_eq!(report["instantiation_results_checked"], 7);
+        let other = &report["instantiation_sense_passages"][1];
         assert_eq!(other["binder_sense_label"], "GOD_2");
         assert_eq!(other["other_sense_label"], "GOD_4");
         assert_eq!(other["allowlisted"], true);
@@ -1916,12 +1947,12 @@ mod tests {
             json!([{"statement_id": "B", "statement_label": "Classical God is Summa God",
                     "from_sense_label": "GOD_4", "to_sense_label": "GOD_2", "arguments": 1}])
         );
-        let variable = &report["instantiation_sense_passages"][1];
+        let variable = &report["instantiation_sense_passages"][2];
         assert_eq!(variable["allowlisted"], false);
         assert_eq!(variable["sites"].as_array().unwrap().len(), 2);
         let text = format(&report);
         assert!(
-            text.contains("  GOD_2 binder filled with GOD_4: 1 result(s), 1 of their arguments allowlisted for GOD\n    at God in TruthCore.Q.Reading by TruthCore.Sig.IsGod\n    known bridges for the pair: B (GOD_4 -> GOD_2, declared by 1 argument(s))\n    result R-OTHER (argument ARG-OTHER, allowlisted)"),
+            text.contains("  GOD_2 binder filled with GOD_4: 2 result(s), 1 of their arguments allowlisted for GOD\n    at God in TruthCore.Q.Reading by TruthCore.Q.Frame.god\n    at God in TruthCore.Q.Reading by TruthCore.Sig.IsGod\n    known bridges for the pair: B (GOD_4 -> GOD_2, declared by 1 argument(s))\n    result R-FIELD (argument ARG-FIELD)\n    result R-OTHER (argument ARG-OTHER, allowlisted)"),
             "{text}"
         );
         assert!(
@@ -1931,7 +1962,7 @@ mod tests {
         // Unchanged since the base: not repeated.
         let same = since(&corpus, &god_described(), &corpus, Some(&[]));
         assert_eq!(same["instantiation_sense_passages"], json!([]));
-        assert_eq!(same["instantiation_passages_preexisting"], 2);
+        assert_eq!(same["instantiation_passages_preexisting"], 3);
         // The bridge removed from BRIDGED since the base: a new passage.
         let base = god_fixture();
         let mut bridged = corpus
