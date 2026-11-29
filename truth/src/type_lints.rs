@@ -233,10 +233,7 @@ impl Described {
                             instantiated_map.insert(id.to_owned(), found);
                         }
                         (Ok(_), Some(_)) => {
-                            instantiations_unchecked.insert(
-                                id.to_owned(),
-                                "cached for another set of tagged binders".into(),
-                            );
+                            instantiations_unchecked.insert(id.to_owned(), OTHER_TAGS.into());
                         }
                     }
                     let items: Vec<Typed> = description["binders"]
@@ -775,12 +772,34 @@ fn site(found: &Instantiated, item: usize, instantiation: &Value, sense: &str) -
     json!({
         "item": found.names.get(item).map_or("⊢", String::as_str),
         "position": item,
+        "role": if item < found.names.len() { "binder" } else { "result" },
         "declaration": instantiation["declaration"],
         "parameter": instantiation["parameter"],
         "binder_sense_id": sense,
         "filler": shown,
     })
 }
+
+/// The tags of one term on one binder.
+#[derive(Default)]
+struct TermTags<'a> {
+    senses: BTreeSet<&'a str>,
+    /// Some tag carries an `arguments` pattern.
+    patterned: bool,
+}
+
+impl<'a> TermTags<'a> {
+    /// The one sense of a plain (pattern-free) tag.
+    fn single(&self) -> Option<&'a str> {
+        match self.senses.iter().collect::<Vec<_>>()[..] {
+            [sense] if !self.patterned => Some(sense),
+            _ => None,
+        }
+    }
+}
+
+/// Why a fresh entry's instantiations are not read: the tags changed since.
+const OTHER_TAGS: &str = "cached for another set of tagged binders";
 
 /// 3. Tagged binders instantiated with another sense of the same term (#2239).
 fn instantiation_lint(corpus: &Corpus, described: &Described) -> Value {
@@ -795,19 +814,22 @@ fn instantiation_lint(corpus: &Corpus, described: &Described) -> Value {
             });
         }
     };
-    // Tagged binder → term → senses (several senses of one term on one
-    // binder, through different `arguments` patterns, are ambiguous).
-    let mut binder_senses: HashMap<(&str, &str), BTreeMap<&str, BTreeSet<&str>>> = HashMap::new();
+    // Tagged binder → term → its tags. Several senses of one term on one
+    // binder are ambiguous. A tag with an `arguments` pattern gives the sense
+    // of the binder applied to those fixed arguments only; the exporter does
+    // not compare fixed arguments, so such a binder's fills are unknown.
+    let mut binder_senses: HashMap<(&str, &str), BTreeMap<&str, TermTags>> = HashMap::new();
     for tag in tags.all() {
-        binder_senses
+        let entry = binder_senses
             .entry((
                 tag.parameter.declaration.as_str(),
                 tag.parameter.parameter.as_str(),
             ))
             .or_default()
             .entry(tag.term.as_str())
-            .or_default()
-            .insert(tag.sense_id.as_str());
+            .or_default();
+        entry.senses.insert(tag.sense_id.as_str());
+        entry.patterned |= !tag.parameter.arguments.is_empty();
     }
     // Sense constant → (term, sense id); sense id → label.
     let mut constant_senses: HashMap<&str, BTreeSet<(&str, &str)>> = HashMap::new();
@@ -857,8 +879,9 @@ fn instantiation_lint(corpus: &Corpus, described: &Described) -> Value {
     let label = |id: &str| labels.get(id).copied().unwrap_or_default().to_owned();
 
     let (mut consistent, mut unknown, mut ambiguous) = (0usize, 0usize, 0usize);
-    let (mut bridged, mut controls, mut single_sense_variable_sites) = (0usize, 0usize, 0usize);
+    let (mut controls, mut single_sense_variable_sites, mut patterned) = (0usize, 0usize, 0usize);
     let mut passages = Vec::new();
+    let mut bridged_passages = Vec::new();
     for (result_id, found) in &described.instantiated {
         let argument_id = corpus
             .get("results", result_id)
@@ -879,8 +902,8 @@ fn instantiation_lint(corpus: &Corpus, described: &Described) -> Value {
         // A tag on the theorem's own binder gives that variable its sense.
         for (position, name) in found.names.iter().enumerate() {
             if let Some(terms) = binder_senses.get(&(found.theorem.as_str(), name.as_str())) {
-                for (term, senses) in terms {
-                    if let [sense] = senses.iter().collect::<Vec<_>>()[..] {
+                for (term, tags) in terms {
+                    if let Some(sense) = tags.single() {
                         variables
                             .entry(position as u64)
                             .or_default()
@@ -913,23 +936,38 @@ fn instantiation_lint(corpus: &Corpus, described: &Described) -> Value {
                     .copied()
                     .collect();
                 // A projection of a tagged structure field (a shared frame's
-                // `CausesIn`) carries that field's sense, when unambiguous.
-                if let (Some(structure), Some(field)) =
-                    (filler["projection_of"].as_str(), filler["field"].as_str())
-                    && let Some(field_terms) = binder_senses.get(&(structure, field))
+                // `CausesIn`) carries that field's sense, when unambiguous and
+                // not applied beyond the structure (`F.R esse` is not `F.R`).
+                if let (Some(structure), Some(field), Some(0)) = (
+                    filler["projection_of"].as_str(),
+                    filler["field"].as_str(),
+                    filler["extra_arguments"].as_u64(),
+                ) && let Some(field_terms) = binder_senses.get(&(structure, field))
                 {
-                    for (term, senses) in field_terms {
-                        if let [sense] = senses.iter().copied().collect::<Vec<_>>()[..] {
+                    for (term, tags) in field_terms {
+                        if let Some(sense) = tags.single() {
                             filler_senses.insert((term, sense));
                         }
                     }
                 }
-                let variable = filler["variable"].as_u64();
-                for (term, senses) in terms {
-                    let [sense] = senses.iter().copied().collect::<Vec<_>>()[..] else {
+                // A variable applied to arguments (`R esse`) is another
+                // predicate than the variable: unknown.
+                let variable = filler["variable"]
+                    .as_u64()
+                    .filter(|_| filler["applied"].as_u64() == Some(0));
+                for (term, tags) in terms {
+                    if tags.patterned {
+                        patterned += 1;
+                        continue;
+                    }
+                    let Some(sense) = tags.single() else {
                         ambiguous += 1;
                         continue;
                     };
+                    if filler["variable"].is_u64() && variable.is_none() {
+                        unknown += 1;
+                        continue;
+                    }
                     if let Some(variable) = variable {
                         variables
                             .entry(variable)
@@ -999,7 +1037,41 @@ fn instantiation_lint(corpus: &Corpus, described: &Described) -> Value {
                 continue;
             }
             if declared.contains(&key) {
-                bridged += 1;
+                // Coverage is unordered: list the declared direction for review.
+                let declarations: Vec<Value> = argument
+                    .get("sense_bridges")
+                    .and_then(Value::as_array)
+                    .into_iter()
+                    .flatten()
+                    .filter_map(Value::as_object)
+                    .filter(|bridge| {
+                        pair(
+                            text(bridge, "term"),
+                            text(bridge, "from"),
+                            text(bridge, "to"),
+                        ) == key
+                    })
+                    .map(|bridge| {
+                        json!({
+                            "statement_id": text(bridge, "statement_id"),
+                            "from_sense_label": label(text(bridge, "from")),
+                            "to_sense_label": label(text(bridge, "to")),
+                            "role": bridge.get("role").and_then(Value::as_str).unwrap_or("premise"),
+                        })
+                    })
+                    .collect();
+                bridged_passages.push(json!({
+                    "kind": kind,
+                    "result_id": result_id,
+                    "argument_id": argument_id,
+                    "term": term,
+                    "binder_sense_id": sense,
+                    "binder_sense_label": label(&sense),
+                    "other_sense_id": other,
+                    "other_sense_label": label(&other),
+                    "sites": sites,
+                    "declared_bridges": declarations,
+                }));
                 continue;
             }
             let bridges: Vec<Value> = known
@@ -1042,7 +1114,14 @@ fn instantiation_lint(corpus: &Corpus, described: &Described) -> Value {
         "instantiations_unknown_filler": unknown,
         "instantiations_variable_one_sense": single_sense_variable_sites,
         "instantiations_ambiguous_tag": ambiguous,
-        "instantiation_passages_bridged": bridged,
+        "instantiations_pattern_tag": patterned,
+        "instantiation_results_cached_for_other_tags": described
+            .instantiations_unchecked
+            .values()
+            .filter(|reason| reason.as_str() == OTHER_TAGS)
+            .count(),
+        "instantiation_passages_bridged": bridged_passages.len(),
+        "instantiation_bridged_passages": bridged_passages,
         "instantiation_passages_controls": controls,
         "instantiation_sense_passages": passages,
     })
@@ -1098,18 +1177,35 @@ pub fn format(report: &Value) -> String {
         lines.push(format!(
             "tagged-binder instantiations: {} result(s) read, {} unchecked (stale, missing or \
              cached for other tags); {} filled with the tagged sense, {} variable fill(s) in one \
-             sense, {} filler(s) of unknown sense, {} ambiguous tag(s); passages between senses: \
-             {} without a bridge, {} bridged, {} in controls",
+             sense, {} filler(s) of unknown sense, {} fill(s) of a pattern tag (unknown), {} \
+             ambiguous tag(s); passages between senses: {} without a bridge, {} bridged \
+             (direction listed below, not judged), {} in controls",
             report["instantiation_results_checked"],
             report["instantiation_results_unchecked"],
             report["instantiations_consistent"],
             report["instantiations_variable_one_sense"],
             report["instantiations_unknown_filler"],
+            report["instantiations_pattern_tag"],
             report["instantiations_ambiguous_tag"],
             passages.len(),
             report["instantiation_passages_bridged"],
             report["instantiation_passages_controls"],
         ));
+        let other_tags = report["instantiation_results_cached_for_other_tags"]
+            .as_u64()
+            .unwrap_or(0);
+        if other_tags > 0 {
+            lines.push(format!(
+                "{other_tags} result(s) were cached for another set of tagged binders (a \
+                 `lean_parameters` tag changed since; `bind-check --affected` does not select \
+                 results for a tag change): run a full `truth bind-check` to read them{}",
+                if report["instantiation_results_checked"] == json!(0) {
+                    "; no instantiation is checked until then"
+                } else {
+                    ""
+                }
+            ));
+        }
     }
     if report["scope"] == "since_base" {
         lines.push(format!(
@@ -1212,6 +1308,7 @@ pub fn format(report: &Value) -> String {
         }
     }
     format_passages(&passages, &mut lines);
+    format_bridged(&warnings("instantiation_bridged_passages"), &mut lines);
     lines.join("\n")
 }
 
@@ -1224,8 +1321,9 @@ fn format_passages(passages: &[Value], lines: &mut Vec<String>) {
     lines.push(
         "Warning: a tagged binder (`lean_parameters`) is instantiated with another sense of the \
          same term, or one variable fills binders of two senses: the argument passes between \
-         the senses and should declare a bridge (`sense_bridges`). Direction is not judged. By \
-         sense pair:"
+         the senses and should declare a bridge (`sense_bridges`). Where one variable fills both, \
+         the two tags may instead be wrong or the two senses coincide; check the tags first. \
+         Direction is not judged. By sense pair:"
             .into(),
     );
     let field = |entry: &Value, key: &str| entry[key].as_str().unwrap_or_default().to_owned();
@@ -1308,6 +1406,62 @@ fn format_passages(passages: &[Value], lines: &mut Vec<String>) {
                 entries.len() - GROUP_LIMIT * 4
             ));
         }
+    }
+}
+
+/// The bridged passages of [`format`], each with the direction its argument
+/// declares. Coverage is unordered in this report-only slice; a gate would
+/// need the polarity of the tagged binder in its declaration and a matching
+/// direction.
+fn format_bridged(bridged: &[Value], lines: &mut Vec<String>) {
+    if bridged.is_empty() {
+        return;
+    }
+    lines.push(String::new());
+    lines.push(
+        "Bridged passages (covered by a declared bridge in either direction; check that the \
+         declared direction is the one the passage needs):"
+            .into(),
+    );
+    let field = |entry: &Value, key: &str| entry[key].as_str().unwrap_or_default().to_owned();
+    for entry in bridged {
+        let sites: BTreeSet<String> = entry["sites"]
+            .as_array()
+            .into_iter()
+            .flatten()
+            .map(|site| {
+                format!(
+                    "{} {} in {} by {}",
+                    field(site, "role"),
+                    field(site, "parameter"),
+                    field(site, "declaration"),
+                    field(site, "filler"),
+                )
+            })
+            .collect();
+        let declared: Vec<String> = entry["declared_bridges"]
+            .as_array()
+            .into_iter()
+            .flatten()
+            .map(|bridge| {
+                format!(
+                    "{} {} -> {} ({})",
+                    field(bridge, "statement_id"),
+                    field(bridge, "from_sense_label"),
+                    field(bridge, "to_sense_label"),
+                    field(bridge, "role"),
+                )
+            })
+            .collect();
+        lines.push(format!(
+            "  result {} (argument {}): {} / {} at {}; declared {}",
+            field(entry, "result_id"),
+            field(entry, "argument_id"),
+            field(entry, "binder_sense_label"),
+            field(entry, "other_sense_label"),
+            sites.into_iter().collect::<Vec<_>>().join("; "),
+            declared.join("; "),
+        ));
     }
 }
 
@@ -1755,6 +1909,7 @@ mod tests {
     const READING: &str = "TruthCore.Q.Reading";
     const MAXIMAL: &str = "TruthCore.Q.Maximal";
     const IS_GOD: &str = "TruthCore.Sig.IsGod";
+    const PATTERNED: &str = "TruthCore.Q.Patterned";
 
     /// The fixture plus a term GOD: GOD_2 (`g2`) tags `God` in READING,
     /// GOD_4 (`g4`, declaration IS_GOD) tags `IsGod` in MAXIMAL. One
@@ -1772,7 +1927,9 @@ mod tests {
             "disambiguations",
             json!({"id": "DISAMB-GOD", "term_label": "GOD", "senses": [
                 {"id": "g2", "label": "GOD_2", "lean_declaration": "TruthCore.Q.GodNames",
-                 "lean_parameters": [{"declaration": READING, "parameter": "God"}]},
+                 "lean_parameters": [{"declaration": READING, "parameter": "God"},
+                                     {"declaration": PATTERNED, "parameter": "God",
+                                      "arguments": ["_", "esse"]}]},
                 {"id": "g4", "label": "GOD_4", "lean_declaration": IS_GOD,
                  "lean_parameters": [{"declaration": MAXIMAL, "parameter": "IsGod"},
                                      {"declaration": "TruthCore.Q.Frame", "parameter": "god"}]}]}),
@@ -1783,7 +1940,7 @@ mod tests {
                    "lean_declaration": "TruthCore.Q.Bridge"}),
         );
         for id in [
-            "SAME", "OTHER", "UNTAGGED", "VAR", "BRIDGED", "UNKNOWN", "FIELD",
+            "SAME", "OTHER", "UNTAGGED", "VAR", "BRIDGED", "UNKNOWN", "FIELD", "APPLIED", "PATTERN",
         ] {
             let mut argument = json!({"id": format!("ARG-{id}"), "label": format!("arg {id}"),
                                       "premise_statement_ids": ["P", "B"],
@@ -1821,7 +1978,7 @@ mod tests {
 
     fn god_described() -> Described {
         let constant = |name: &str| json!({"constant": name});
-        let variable = json!({"variable": 0, "name": "God"});
+        let variable = json!({"variable": 0, "name": "God", "applied": 0});
         Described::from_descriptions(
             &BTreeMap::from([
                 // GOD_4 binder filled with the GOD_4 constant (through an alias).
@@ -1882,8 +2039,43 @@ mod tests {
                             READING,
                             "God",
                             json!({"constant": "TruthCore.Q.Frame.god",
-                                   "projection_of": "TruthCore.Q.Frame", "field": "god"}),
+                                   "projection_of": "TruthCore.Q.Frame", "field": "god",
+                                   "extra_arguments": 0}),
                         )],
+                        // The same field applied beyond the structure: unknown.
+                        vec![filled(
+                            READING,
+                            "God",
+                            json!({"constant": "TruthCore.Q.Frame.god",
+                                   "projection_of": "TruthCore.Q.Frame", "field": "god",
+                                   "extra_arguments": 1}),
+                        )],
+                    ),
+                ),
+                // The variable applied (`God esse`) is another predicate: the
+                // GOD_2 fill is unknown, so no passage with the GOD_4 fill.
+                (
+                    "R-APPLIED".to_owned(),
+                    instantiating(
+                        "thmAPPLIED",
+                        vec![filled(
+                            READING,
+                            "God",
+                            json!({"variable": 0, "name": "God", "applied": 1}),
+                        )],
+                        vec![filled(
+                            MAXIMAL,
+                            "IsGod",
+                            json!({"variable": 0, "name": "God", "applied": 0}),
+                        )],
+                    ),
+                ),
+                // A binder whose GOD tag has an `arguments` pattern: unknown.
+                (
+                    "R-PATTERN".to_owned(),
+                    instantiating(
+                        "thmPATTERN",
+                        vec![filled(PATTERNED, "God", constant(IS_GOD))],
                         vec![],
                     ),
                 ),
@@ -1935,9 +2127,23 @@ mod tests {
             "{report}"
         );
         assert_eq!(report["instantiations_consistent"], 1);
-        assert_eq!(report["instantiations_unknown_filler"], 1);
+        // R-UNKNOWN's compound filler, R-FIELD's applied projection, R-APPLIED's applied variable.
+        assert_eq!(report["instantiations_unknown_filler"], 3);
+        assert_eq!(report["instantiations_pattern_tag"], 1);
+        // R-APPLIED's unapplied GOD_4 fill stands alone.
+        assert_eq!(report["instantiations_variable_one_sense"], 1);
         assert_eq!(report["instantiation_passages_bridged"], 1);
-        assert_eq!(report["instantiation_results_checked"], 7);
+        assert_eq!(report["instantiation_results_checked"], 9);
+        // The bridged passage is listed with the direction its argument declares.
+        assert_eq!(
+            report["instantiation_bridged_passages"][0]["declared_bridges"],
+            json!([{"statement_id": "B", "from_sense_label": "GOD_4",
+                    "to_sense_label": "GOD_2", "role": "premise"}])
+        );
+        assert_eq!(
+            report["instantiation_bridged_passages"][0]["sites"][0]["role"],
+            "binder"
+        );
         let other = &report["instantiation_sense_passages"][1];
         assert_eq!(other["binder_sense_label"], "GOD_2");
         assert_eq!(other["other_sense_label"], "GOD_4");
@@ -1957,6 +2163,14 @@ mod tests {
         );
         assert!(
             text.contains("one variable fills GOD_2 and GOD_4 binders: 1 result(s)"),
+            "{text}"
+        );
+        assert!(text.contains("the two senses coincide"), "{text}");
+        assert!(
+            text.contains(
+                "  result R-BRIDGED (argument ARG-BRIDGED): GOD_2 / GOD_4 at binder God in \
+                 TruthCore.Q.Reading by TruthCore.Sig.IsGod; declared B GOD_4 -> GOD_2 (premise)"
+            ),
             "{text}"
         );
         // Unchanged since the base: not repeated.
@@ -2036,6 +2250,15 @@ mod tests {
         let unchecked = report(&corpus_retagged, &outdated, &Scope::All);
         assert_eq!(unchecked["instantiation_sense_passages"], json!([]));
         assert_eq!(unchecked["instantiation_results_checked"], 0);
+        assert!(
+            format(&unchecked).contains(
+                "were cached for another set of tagged binders (a `lean_parameters` tag changed \
+                 since; `bind-check --affected` does not select results for a tag change): run a \
+                 full `truth bind-check` to read them; no instantiation is checked until then"
+            ),
+            "{}",
+            format(&unchecked)
+        );
 
         // An edited Lean input: the entry is stale.
         fs::write(checkout.0.join("M.lean"), "def x := 1\n").unwrap();

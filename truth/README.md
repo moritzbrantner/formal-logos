@@ -1310,14 +1310,17 @@ subject's certificate does not reach a registered logical premise such as
 constant their bound type does not reach, naming another sense of the same
 disambiguation when the type uses one, and tagged binders (`lean_parameters`)
 that a theorem fills with another sense's predicate without a declared
-`sense_bridges` entry (#2239). Only fresh cache entries are read, so
+`sense_bridges` entry (#2239; bridged passages are listed with their declared
+direction). Only fresh cache entries are read, so
 run `bind-check` (or `bind-check --affected --base REV`) after `lake build`
 first. With `--base`, it reports only the findings new since that revision:
 the corpus-wide findings minus those the same lints find on the base records
 (head rules on base data). No base cache exists offline, so the base run
 reads head's elaborated types and treats the results `bind-check --affected`
-selects for that diff as unknown. It always exits 0 (docs/corpus-model.md,
-"Type metadata lints").
+selects for that diff as unknown. A `lean_parameters` tag edit leaves every
+result's instantiations unchecked until a full `truth bind-check`
+(`--affected` does not select results for a tag change). It always exits 0
+(docs/corpus-model.md, "Type metadata lints").
 
 ## `connectivity`
 
