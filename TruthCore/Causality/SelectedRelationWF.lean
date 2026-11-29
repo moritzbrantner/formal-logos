@@ -13,9 +13,9 @@ Source-free and stipulative: an analyst's name for a condition that
 relation is well-founded": restricted to the actual concreta at `w`
 (`NecessaryRootFork.ActualGroundingWF`) and over the whole candidate carrier,
 absent and non-concrete candidates included (`WholeCarrierGroundingWF` here).
-Its second sense used to point at `NecessaryRootFork.ActualRoot`, a root
-predicate and no well-foundedness condition; this declaration is the meaning
-the resolution names.
+This declaration is its sense _3, the meaning the resolution names. Sense _2
+named `NecessaryRootFork.ActualRoot`, a root predicate and no well-foundedness
+condition, and is retired as misregistered.
 
 * `actualGroundingWF_of_wholeCarrier`: the whole-carrier sense implies the
   restricted one (the first conjunct of `restrictedWeakerControl`).
