@@ -1,6 +1,6 @@
 # Actualization, constituent coverage, and explanatory grounds
 
-## Scope and proposed assessment (2026-11-29)
+## Scope and assessment (2026-11-29)
 
 This continues [#2187](https://github.com/moritzbrantner/formal-logos/pull/2187)
 and [#2192](https://github.com/moritzbrantner/formal-logos/pull/2192), from
@@ -13,7 +13,7 @@ recognition [`d1fb6414`](../../corpus/statements/d1fb6414-976e-4833-908d-17787cc
 and cognition [`3b40009e`](../../corpus/statements/3b40009e-1c56-4cce-86ba-1980fd2cb9a7.json).
 All new formulations are analyst proposals; attribution is deferred.
 
-**Proposed assessment:** actual constitutive contribution is a defensible
+**Assessment:** actual constitutive contribution is a defensible
 sufficient diagnostic of a proper constituent. Different explanatory roles
 alone do not establish different intrinsic actualizers. The useful additional
 distinction is between a factor contributing to a selected realizer and that
@@ -24,14 +24,14 @@ roles by indices supplies independent warrant by itself. No simplicity
 advantage for simple intellect over the strongest A4 account follows from
 these criteria without further application evidence.
 
-The definitions and proposed laws are in
+The definitions and laws are in
 [`ActualizationConstituency.lean`](../../TruthCore/Causality/ActualizationConstituency.lean).
-At this draft stage their declarations specify proof targets, not completed
-verification. The older
+All eleven registered results pass the focused Lean build, theorem binding,
+Comparator and independent NanoDa checks. The older
 [posterior-constitution result](../../corpus/results/697e2177-62a3-4c3c-b7c3-c4032f2bcf7a.json)
 and [identity/ranking result](../../corpus/results/28f1b4f2-2468-4382-99ae-97498f1a98e0.json)
-are reused. Certification of the new consequences must be recorded separately
-from their philosophical applicability.
+are reused. These checks certify the formal consequences; their philosophical
+applications remain the explicitly stated obligations below.
 
 ## 1. What actualization can establish
 
@@ -87,7 +87,7 @@ response. This is a sufficiency condition, not minimality: a support can
 contain factors unused by a particular response. Nor is mathematical
 dependence itself a constitutive-priority edge. `ConstituentsDetectable`
 requires each proper real constituent to affect some eligible response under
-an admitted isolated variation. The intended proof is that a changed response
+an admitted isolated variation. The proof shows that a changed response
 must involve a changed support coordinate; every other relevant coordinate
 was held fixed, leaving the selected constituent.
 
@@ -131,7 +131,7 @@ changing it while holding the other fixed can change a response. The
 responses depend on the complete whole state, yet their selected realizer
 equals neither proper factor.
 
-This supplies the intended counterexample to replacing support coverage by
+The verified control supplies a counterexample to replacing support coverage by
 equality coverage. It also explains why a probe must allow the complete whole
 state to change. Holding that state fixed while changing one of its factors
 would either make the probe inconsistent with this interpretation or use an
@@ -329,9 +329,30 @@ More specific tests are available:
    `d1fb6414`, `3b40009e`, or the non-real-containment criterion supplies no
    additional reason.
 
-The proposed root application is intended to supply a conditional support
-option for `f4180d0c` under the complete declared bundle once certified, not
-a discharge of its application premises. The recognition and cognition
+The verified root application supplies a conditional support option for
+`f4180d0c` under the complete declared bundle. Its application premises remain
+open. The recognition and cognition
 targets, actual-root apprehension, and the pure-perfection applications remain open. A new matched
 consistency table, a larger object inventory, or another name for coverage
 would not answer these tests.
+
+## Certification and frontier
+
+The original ten Challenges were committed before Solution work; the
+constancy consequence was frozen separately before its proof. Canonical
+proof-discovery sweeps reported no errors or likely transcriptions. The
+focused build, all eleven affected bindings, and all eleven Comparators
+passed, each with independent NanoDa checking enabled. A fresh independent
+semantic challenge accepted the complete synthesis with qualifications after
+the constancy restriction was exposed. The attempt records the precise
+reviewed revision, identical publication tree, and scope of that acceptance.
+
+The computed frontier adds one conditional support option. It changes
+`f4180d0c` from `bare` to `closed` in the repository's derivability
+classification and places its eight explicit inputs on the reaching-root
+`bare` frontier. This is conditional proof progress, not establishment of
+those inputs or of the philosophical application. Recognition, cognition,
+and pure-perfection conclusions receive no discharge. The separate full-root
+library exporter and delivered-head integration checks remain CI's scope.
+This branch is intentionally unmerged and is not reconciled with concurrent
+investigations.
