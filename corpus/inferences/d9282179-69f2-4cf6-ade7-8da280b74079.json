@@ -1,0 +1,14 @@
+{
+  "id": "d9282179-69f2-4cf6-ade7-8da280b74079",
+  "label": "Locate an actual UNDERSTANDING_1 origin without excluding noncognitive grounds (inference)",
+  "input_statement_ids": [
+    "b701c31a-62da-463b-85d7-2c62305fe8fb",
+    "1b1e3f09-f2e9-5949-9c3b-8f7fce26a403",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "output_statement_id": "ad934e9e-e2f9-44bc-b7d8-5397879668d2",
+  "rule": "Minimal descent within complete actual grounding ancestry, followed by a same-bearer root fork",
+  "meaning": "Lift selected-cone well-foundedness to accessibility under the inherited actual-concrete-ground relation, then under its nonempty transitive closure. Use the existing minimality theorem on the actual apprehending members of that cone; the selected bearer witnesses nonemptiness. Reuse ThinkingRootFork's positive-path actuality and ancestry helpers to show that the terminal apprehender has no apprehending predecessor anywhere on such a path. Excluded middle on existence of an actual ground classifies this SAME apprehending bearer as selected-relation root or grounded terminal apprehender. The latter horn is retained, so no no-fresh-cognition principle, purity premise or hidden causal-adequacy bridge is assumed. The final content witness may differ from the initial content. Analyst reconstruction, attribution deferred; the real-world application premises and root-to-God connection remain OPEN.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
