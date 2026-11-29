@@ -1,0 +1,25 @@
+{
+  "id": "25927e54-9d77-4bb5-8bc7-fca7eefbebda",
+  "label": "Constituent coverage: equality coverage versus support coverage",
+  "term": "coverage of a bearer's real constituents",
+  "term_label": "CONSTITUENT_COVERAGE",
+  "sense_definition_ids": [
+    "0d66d995-d9df-43ab-97a8-93e1439dbb37",
+    "baf5c3e0-e928-479e-8510-4e5c1618a603"
+  ],
+  "resolution": "CONSTITUENT_COVERAGE_1 (RealizersCoverConstituents, equality coverage) says every real constituent of the bearer IS the realizer of some eligible specification. CONSTITUENT_COVERAGE_2 (SupportsCoverConstituents, support coverage) says every real constituent other than the designated whole is a member of the support of some eligible realizer, which may itself be the whole. Equality coverage is the premise of the posterior-constitution law that yields constitutive simplicity; support coverage is what detectability and locality deliver. Support coverage does not imply equality coverage: the AND/OR pair-factor whole of ordinaryControls has support coverage without equality coverage. Where an argument passes from the second sense to the first, the passage is made explicit: supportCoverage's second conjunct derives it from a presented whole and realizer-support closure, and supportClosureAudit shows that, with proper supports, a presented whole and support coverage fixed, closure is equivalent to equality coverage. Those two arguments declare their conclusions as the bridge, and the ordinary controls are a declared mixing control. The root application of f4180d0c uses equality coverage only internally, through that derived bridge; none of its premises names either coverage sense.",
+  "senses": [
+    {
+      "id": "6052cb91-c307-45c8-9cba-78829f8d257b",
+      "label": "CONSTITUENT_COVERAGE_1",
+      "definition_id": "0d66d995-d9df-43ab-97a8-93e1439dbb37",
+      "lean_declaration": "TruthCore.Causality.IntentionalUnity.RealizersCoverConstituents"
+    },
+    {
+      "id": "ede86c49-a592-41ea-8a0d-8139a29683c0",
+      "label": "CONSTITUENT_COVERAGE_2",
+      "definition_id": "baf5c3e0-e928-479e-8510-4e5c1618a603",
+      "lean_declaration": "TruthCore.Causality.ActualizationConstituency.SupportsCoverConstituents"
+    }
+  ]
+}

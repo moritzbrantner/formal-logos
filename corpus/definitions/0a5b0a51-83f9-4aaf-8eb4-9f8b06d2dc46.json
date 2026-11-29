@@ -1,0 +1,9 @@
+{
+  "id": "0a5b0a51-83f9-4aaf-8eb4-9f8b06d2dc46",
+  "label": "Uniform proper-function success profile",
+  "term": "uniform proper-function success profile",
+  "basis": "stipulative",
+  "definition": "For one token, every two selected response/end pairs have logically equivalent success conditions at every selected situation. The pairs need not be identical. An alarm or a register used for approach and avoidance may meet the condition; opposed selected goals without a common factual role can fail it. This is an open functional-individuation constraint, not a definition of content or goodness.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.UniformFunctionProfile",
+  "note": "Analyst formulation, attribution deferred. Warrant must come from function and architecture independently identified before the target semantic assignment. A proof from a manually supplied success table does not naturalize that table or establish its unique explanatory authority."
+}

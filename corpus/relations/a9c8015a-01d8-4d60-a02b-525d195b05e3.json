@@ -1,0 +1,10 @@
+{
+  "id": "a9c8015a-01d8-4d60-a02b-525d195b05e3",
+  "label": "Test by maximal truth from the one-way comparison controls, of actuality",
+  "subject_kind": "result",
+  "subject_id": "1f9b3059-f06c-4034-9b74-41ff7d2740af",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "7067553d-cad9-5d79-b6b2-912e35051530",
+  "note": "Tests actuality only insofar as being: its omission falsifies the conditional under the one-way comparison (control 3), and neither its instance at the truth respect nor the full truth/being agreement entails it (control 5)."
+}

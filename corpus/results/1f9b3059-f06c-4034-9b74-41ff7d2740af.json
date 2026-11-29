@@ -1,0 +1,11 @@
+{
+  "id": "1f9b3059-f06c-4034-9b74-41ff7d2740af",
+  "label": "Maximal truth from the one-way comparison, controls checked",
+  "argument_id": "0423c6c2-fe8c-45d2-a1fc-54de650d615d",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MostTrueOneWayBridge.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MostTrueOneWayBridge.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MostTrueOneWayBridge.controls",
+  "comparator_config": "results/1f9b3059-f06c-4034-9b74-41ff7d2740af/comparator.json",
+  "status": "solution-present",
+  "description": "Strictness, omission, converse-direction and #2190 probe controls listed in the conclusion's paraphrase. A finite countermodel shows that a premise is needed in that interpretation, not that it is false."
+}

@@ -1,0 +1,186 @@
+# Analyst formulations; attribution deferred. Grant non-composing A4 modes.
+# Independent review branch: no simplicity premise or will-versus-chance reopening.
+[batch]
+vocab = "TruthCore.Causality.SemanticGrounding"
+results = "TruthCore.Results.Causality.SemanticGrounding"
+
+[[statement]]
+id = "5b175722-716d-4bf1-ac08-b37015608fcd"
+label = "Uniform functions determine truth conditions, with content identity conditional"
+lean = "FunctionalDeterminacyLaws"
+definitions = ["c55a331f-ff13-4dc1-9f85-0cd5b92822e7", "0a5b0a51-83f9-4aaf-8eb4-9f8b06d2dc46", "33241bb8-6ea2-4b65-8403-834a068f4767", "dd04a959-a145-5411-a63f-4d18a17ec56e", "156668bb-4359-584e-aecc-f8679ae98456"]
+paraphrase = "For arbitrary nonempty or empty carriers, a uniform selected-function profile makes all admitted contents agree in truth conditions at every selected situation. With content extensionality, the admitted fiber is at most a singleton. The separate final clause identifies this fiber with the existing ConsumerContent condition. No admitted content, cognition, objective norm or metaphysical realization is inferred to exist; the controls supply nonvacuity. The ConsumerContent equivalence is definitional bookkeeping and adds no warrant."
+
+[statement.connection_plan]
+target_statement_id = "d1fb6414-976e-4833-908d-17787cca2502"
+missing_bridge = "An essential-function adapter that reads a bearer's CONTAINED_IN_1 stand-in for a non-present candidate, under the antecedent of d1fb6414-976e-4833-908d-17787cca2502, as a Consumer token whose selected response and end pairs are the bearer's value-dependent favourings. FunctionalDeterminacyLaws would then fix the stand-in's truth conditions from a uniform function profile in a vocabulary without Apprehends, and a control meeting the bridge's antecedent with the bearer's Apprehends false would test whether individuation forces its consequent."
+blocker = "Consumer keeps its etiological SelectedFor, and an uncreated source has no selection history, so the adapter needs separately warranted essential functions. The semantic-grounding vocabulary has no favouring, BECAUSE_OF_GOODNESS or ContainsGenerically field, and the law is general over all consumers rather than a control on any bearer."
+
+[[statement]]
+id = "4e71b228-9522-4b17-a0ff-ac2b4a2b638d"
+label = "Fixed functions admit unique truth sets but distinct finer content tags"
+lean = "Control.ContentControls"
+definitions = ["c55a331f-ff13-4dc1-9f85-0cd5b92822e7", "0a5b0a51-83f9-4aaf-8eb4-9f8b06d2dc46", "33241bb8-6ea2-4b65-8403-834a068f4767"]
+paraphrase = "The fixed single-function profile admits exactly false as an extensional content. Over Bool-pair contents it admits both (false,false) and (false,true), so content extensionality and singleton determinacy fail. Adding the intrinsic tag selector yields exactly (false,mode). A fixed two-function consumer admits both contrary Boolean contents and fails function uniformity. All displayed fibers are inhabited. The uninterpreted second tag is a structural omission, not a demonstration of metaphysically distinct thoughts."
+
+[[statement]]
+id = "7c882d8d-e12b-49a9-bd2f-4507c7959d4b"
+label = "Opposed tasks fix a factual condition while finer content needs more data"
+lean = "Control.TaskControls"
+definitions = ["42327ce3-b72b-4b1e-82a4-e16b0bfa25a8", "c55a331f-ff13-4dc1-9f85-0cd5b92822e7", "a6e1ef95-8138-5cfc-8fe2-1202ba3b9a5c"]
+paraphrase = "For every Boolean register, world and approach/avoid goal, success is equivalent to agreement with the world's first coordinate. The two-task data exactly classify that coarse condition but cannot classify its conjunction with the second coordinate being true. Adding that coordinate restores classification; a world-insensitive reassurance datum fails even the coarse norm. The failure uses two inhabited worlds with identical task data and contrary finer correctness. This is an abstract controller, not a history or cognitive subject."
+
+[[statement]]
+id = "cec7ff09-ea2d-4b1f-962f-55a7ed138c40"
+label = "Content constraints distinguish intrinsic, relational, interpretive and unresolved cases"
+lean = "GroundingAndControls"
+definitions = ["580f31e9-7dee-423d-bc13-4414aa42121f", "3d5c79fb-5a0d-4305-a72e-d54210b5d064", "c55a331f-ff13-4dc1-9f85-0cd5b92822e7"]
+paraphrase = "A classical case split classifies the first constraint layer yielding at-most-one content. Nonselective relational and interpretive constraints preserve intrinsic singleton status exactly. Under explicit GroundCoverage, an admitted actual candidate and nonsingleton full fiber yield a distinct candidate excluded by no listed actual ground. Inhabited controls instantiate intrinsic, natural-relational, interpreter-dependent and unresolved profiles. The partition is diagnostic bookkeeping, not an exhaustive metaphysical trilemma. Brute semantic actuality needs independently warranted exhaustive grounds and contrastive adequacy."
+
+[[statement]]
+id = "3c8daf9c-99dc-48ec-ae79-dc8f43da34cd"
+label = "Soundness transfers satisfiability; coverage supplies the converse"
+lean = "RealizationAndControls"
+definitions = ["a5948d99-d75c-4772-a110-eca7d70e4ead", "7081a362-b344-4763-9919-65f3a8eacf9a"]
+paraphrase = "For any shared CausalityFrame, a sound situation-to-world map carries a satisfying representation to an accessible realization of the same content. Separate coverage gives the converse. Controls retain the existing necessary-source and produced-effect frame: constant-true descriptions soundly represent the available effect but cannot soundly represent absence of the necessary source. An empty description is sound vacuously and fails coverage of the available effect. All claims concern the interpreted frame, not actual metaphysical possibility, and no cognition follows."
+
+[statement.connection_plan]
+target_statement_id = "d1fb6414-976e-4833-908d-17787cca2502"
+missing_bridge = "An adapter that reads a bearer's CONTAINED_IN_1 stand-in for a non-present candidate, under the antecedent of d1fb6414-976e-4833-908d-17787cca2502, as a description with a SoundRealization map into that bearer's CausalityFrame. RealizationLaws would then give each represented candidate an accessible realization without Apprehends, and a control meeting the bridge's antecedent would test whether specifying realizable candidates requires the bearer's own apprehension."
+blocker = "No type links ContainsGenerically, value-dependent favouring or the bridge's stand-in relation to Holds or SoundRealization. The law is general over all descriptions, and its controls concern the inherited necessary-source and produced-effect frame, not a favouring bearer."
+
+[[statement]]
+id = "e8796050-097a-49c2-811e-cd6d7a8512b5"
+label = "Value constitution uniquely fixes the weight order and excludes its reverse"
+lean = "Control.NormativeControls"
+definitions = ["9ebec48d-c2f9-40d7-afd5-219c4455e661", "e894ad07-da74-412f-b679-068ec08530b3"]
+paraphrase = "The inherited rank-sensitive source still actually gives being using its fixed intrinsic numerical table. The order defined by those weights satisfies ValueConstitution and ranks c over d; its reverse does neither. Any two relations satisfying constitution for the same weights agree pointwise. The type proves uniqueness under the constitution premise; it does not prove that evaluation is open. That the giving frame alone leaves the evaluative order unfixed is a fact about the vocabulary, which has no evaluative field: the constitution premise is the separate, open normative bridge, not a demonstrated variation of real goodness with all metaphysical grounds fixed."
+
+[[statement]]
+id = "c5d82b97-7f2a-4b44-a49b-1f21bb032d0e"
+label = "Unique source-owned content and actual cognitive effects leave source uptake separate"
+lean = "Control.SourceControls"
+definitions = ["548509f2-2c22-434a-80c8-de198dfa488c", "c55a331f-ff13-4dc1-9f85-0cd5b92822e7", "33241bb8-6ea2-4b65-8403-834a068f4767", "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5", "e894ad07-da74-412f-b679-068ec08530b3", "07f3fb85-6036-4e42-8eb8-a18db846719f"]
+paraphrase = "For each mode and each source-uptake Boolean, retain the existing positive source-nature account. The new refined content fiber is a singleton and exactly matches the actual recipient's apprehension set. The same source actually gives being to that distinct knower and satisfies existing objective exemplar eminence. Its own intrinsic self-knowledge holds exactly when its independently assigned uptake does; any source uptake requires that assignment. Thus unique interpreted content with an actual cognitive effect does not formally force source cognition in these explicit profiles. Locus reading: the consumer token is read as the recipient's register, since the Lean consumer has one unit token with an etiological SelectedFor and is linked to neither the recipient nor the source. The selector fixing the second coordinate to the mode counts as source-owned only through ContentSelection's owned argument, set to True; the same selector is bearer-owned in the intrinsic locus control. The refined fiber matches recipient uptake extensionally, by construction: both are the singleton of (false, mode). These are structural surrogates, not proof of actual emergence or A4's metaphysical realization."
+
+[[argument]]
+id = "dea1afe5-35ce-4f10-970f-2921fd9cd0f3"
+label = "Derive uniform-function truth conditions, with content identity conditional"
+theorem = "functionalDeterminacy"
+premises = []
+conclusion = "5b175722-716d-4bf1-ac08-b37015608fcd"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Conditional structural derivation and explicit interpreted controls"
+meaning = "Compose the two candidates' success-condition equivalences through functional uniformity; apply the separately explicit extensionality premise only to content identity. The final local/global interface equivalence is not substantive support."
+
+
+[[argument]]
+id = "149abb2a-b697-4f15-bba6-2cc32f6ec753"
+label = "Check fixed functions admitting unique truth sets but distinct finer content tags"
+theorem = "contentControls"
+premises = []
+conclusion = "4e71b228-9522-4b17-a0ff-ac2b4a2b638d"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Conditional structural derivation and explicit interpreted controls"
+meaning = "Check the admitted fibers pointwise and use the two named distinct members to falsify singleton or extensionality; restore the omitted tag constraint. This formalizes the earlier multifunction proposal without concluding that causal or teleological semantics always underdetermine content."
+
+[[relation]]
+id = "8c9136ff-44e0-4dbf-8bca-76928c557be6"
+label = "Semantic grounding diagnostic: contentControls"
+subject_kind = "result"
+subject_id = "149abb2a-b697-4f15-bba6-2cc32f6ec753"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d1fb6414-976e-4833-908d-17787cca2502"
+note = "Topical test of one rationale for the recognition bridge d1fb6414-976e-4833-908d-17787cca2502: that only the bearer's apprehension can fix an individuating stand-in's content. In a vocabulary without Apprehends, a fixed one-function consumer admits exactly one truth-set content; finer tagged contents stay coextensional until an added selector removes the tie; a two-function consumer leaves even truth conditions open. So the function fixes the truth-set grain without apprehension, while the finer grain needs a further selector whose bearer the type leaves open. No type reaches the bridge's ContainsGenerically, value-dependent favouring or Apprehends, so the result neither meets the antecedent nor refutes the consequent."
+
+[[argument]]
+id = "6b483e8a-c8bb-44a0-9249-5432acd3484d"
+label = "Opposed tasks fix a factual condition while finer content needs more data"
+theorem = "taskControls"
+premises = []
+conclusion = "7c882d8d-e12b-49a9-bd2f-4507c7959d4b"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Conditional structural derivation and explicit interpreted controls"
+meaning = "Compile the existing positive two-task construction and finer-content test. Reuse CorrectionCriterion.characterization: the named equal-data worlds falsify fiber invariance for the finer norm, while explicit classifiers establish the coarse and enriched cases. Supplied correctness is not justified by factorization."
+
+[[relation]]
+id = "973b07c8-c229-45e4-8f30-d31c5b9b6397"
+label = "Semantic grounding diagnostic: taskControls"
+subject_kind = "result"
+subject_id = "6b483e8a-c8bb-44a0-9249-5432acd3484d"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d1fb6414-976e-4833-908d-17787cca2502"
+note = "Topical test of the guidance clause of the recognition bridge d1fb6414-976e-4833-908d-17787cca2502. A register that guides opposed approach and avoid goals receives a world-involving correctness condition from task success data alone, with no Apprehends in the vocabulary, while a finer condition needs enriched data. This exhibits a noncognitive mechanism by which a stand-in guides action toward a location. It is no countermodel: the controller has no value-dependent favouring, no non-present candidate and no generic containment, so the bridge's antecedent is not met."
+
+[[argument]]
+id = "1b17d731-b0fe-4745-853b-0fb11d9bf8a0"
+label = "Content constraints distinguish intrinsic, relational, interpretive and unresolved cases"
+theorem = "groundingAndControls"
+premises = []
+conclusion = "cec7ff09-ea2d-4b1f-962f-55a7ed138c40"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Conditional structural derivation and explicit interpreted controls"
+meaning = "Classify the nested candidate intersections, prove both directions of determinacy transport when external constraints admit every intrinsic candidate, and extract a different surviving candidate under explicit coverage. Check all four populated controls. Extrinsic natural grounding is not silently identified with interpretation."
+
+[[relation]]
+id = "449a952f-4128-48a6-916a-884c0f0a7506"
+label = "Semantic grounding diagnostic: groundingAndControls"
+subject_kind = "result"
+subject_id = "1b17d731-b0fe-4745-853b-0fb11d9bf8a0"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d1fb6414-976e-4833-908d-17787cca2502"
+note = "Topical test of the locus that the recognition bridge d1fb6414-976e-4833-908d-17787cca2502 assigns to individuation. The bridge's antecedent places the stand-in in the bearer (CONTAINED_IN_1). The locus controls exhibit an intrinsic, bearer-owned selector that makes the content fiber a singleton, distinguished from relational and interpretive selectors with the same output, with no Apprehends in the vocabulary. So intrinsic determination is formally available without apprehension; that such a selector is apprehension is what the bridge asserts. The case split and the transport clause are bookkeeping, and the residual-candidate clause needs explicit GroundCoverage. No type reaches the bridge's containment, favouring or Apprehends."
+
+[[argument]]
+id = "8d896f97-1e07-4380-a54f-23f13a93942c"
+label = "Soundness transfers satisfiability; coverage supplies the converse"
+theorem = "realizationAndControls"
+premises = []
+conclusion = "3c8daf9c-99dc-48ec-ae79-dc8f43da34cd"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Conditional structural derivation and explicit interpreted controls"
+meaning = "Transport the supplied situation witness along the explicit accessible realization map; use coverage only in the converse. Check populated source/effect controls and the separately disclosed empty-description omission. Mathematical representation and metaphysical realization are never identified by the type."
+
+
+[[argument]]
+id = "89767e7b-93c9-4ea6-a60b-91654ae92e94"
+label = "Check that value constitution uniquely fixes the weight order and excludes its reverse"
+theorem = "normativeControls"
+premises = []
+conclusion = "e8796050-097a-49c2-811e-cd6d7a8512b5"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Conditional structural derivation and explicit interpreted controls"
+meaning = "Evaluate the existing c/d weights and actual giving, reject reverse constitution at that pair, and transport two supplied constitutive equivalences through the common numerical order. Neither correctness nor productive success supplies that order's objective normative interpretation."
+
+[[relation]]
+id = "e02a05c6-d932-44e6-baa8-a6ba8d4f4f00"
+label = "Semantic grounding diagnostic: normativeControls"
+subject_kind = "result"
+subject_id = "89767e7b-93c9-4ea6-a60b-91654ae92e94"
+predicate = "tests"
+object_kind = "statement"
+object_id = "3b40009e-1c56-4cce-86ba-1980fd2cb9a7"
+note = "Topical test of the value reading in the cognition criterion 3b40009e-1c56-4cce-86ba-1980fd2cb9a7, whose antecedent requires favouring that depends on betterness read as value. In the inherited rank-sensitive giving frame, actual giving from a fixed numerical table is populated, and the separate ValueConstitution premise, not the giving or its success, fixes the evaluative order uniquely and excludes its reverse. So the value reading the criterion needs enters through a constitutive premise that applies equally to cognitive and noncognitive sources. The type has no favouring profile and no Apprehends, so it neither meets the criterion's antecedent nor tests its consequent."
+
+[[argument]]
+id = "b5566bd5-f786-4137-b4ef-96dd9ac8c337"
+label = "Unique source-owned content and actual cognitive effects leave source uptake separate"
+theorem = "sourceControls"
+premises = []
+conclusion = "c5d82b97-7f2a-4b44-a49b-1f21bb032d0e"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Conditional structural derivation and explicit interpreted controls"
+meaning = "Compose the new singleton-fiber calculation with SourceIntellectControls.ContentSelection.recipientContent and selectedContentProfiles, and retain the #2187 source-based accounts via intrinsicGroundingControls. No existing productive, cognitive-effect or non-composition result is re-proved as a new finding. The missing subject-borne recognition or pure-perfection preservation bridge remains open."
+
+[[relation]]
+id = "a6164eeb-431f-480f-8e2a-4dbacd28c173"
+label = "Semantic grounding diagnostic: sourceControls"
+subject_kind = "result"
+subject_id = "b5566bd5-f786-4137-b4ef-96dd9ac8c337"
+predicate = "tests"
+object_kind = "statement"
+object_id = "3b40009e-1c56-4cce-86ba-1980fd2cb9a7"
+note = "Topical test of the cognition criterion 3b40009e-1c56-4cce-86ba-1980fd2cb9a7 against a structural analogue of its antecedent. A source whose production is explained by its ranking table actually gives being to a recipient that apprehends exactly the content the source's own mode selects, while the source's own uptake follows an independently assigned Boolean that may be false. In this represented framework, rank-explained production of a knower and unique content specification do not force uptake in the producer. The ranking is a numerical table whose evaluative reading is the open ValueConstitution premise, and the type has no good-general favouring profile, so the criterion's antecedent is not shown to hold. This is not a countermodel to the criterion."

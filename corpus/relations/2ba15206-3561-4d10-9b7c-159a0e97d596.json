@@ -1,0 +1,12 @@
+{
+  "id": "2ba15206-3561-4d10-9b7c-159a0e97d596",
+  "label": "The truth/being agreement strengthens the one-way comparison",
+  "subject_kind": "statement",
+  "subject_id": "5a948c37-a0c3-5438-87e6-b797b529f76e",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "568508e2-fe43-438c-9e73-963eede09394",
+  "verification_result_id": "263874f4-d8dd-48df-865a-1828d612ed4a",
+  "strictness_result_id": "1f9b3059-f06c-4034-9b74-41ff7d2740af",
+  "note": "Same InAct, MoreIn, truth respect and esse; the weak version keeps only the comparative clause read from being to truth, dropping the converse comparative and both having-clauses. Strict: control 1 (comparatives checked irreflexive and transitive, a maximum in truth)."
+}

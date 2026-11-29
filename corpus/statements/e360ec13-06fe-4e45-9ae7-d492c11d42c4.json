@@ -1,0 +1,11 @@
+{
+  "id": "e360ec13-06fe-4e45-9ae7-d492c11d42c4",
+  "label": "Every contributing root factor has an eligible realizer specification",
+  "paraphrase": "OPEN: each supporting factor of each eligible realizer at every actual root has an eligible specification realizing that factor. The SAME eligible set and specification map must also satisfy root posteriority and contribution. Adding a label or a posterior description of a factor does not establish its required actuality fact.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.RootRealizersSupportClosed",
+  "definition_ids": [
+    "d9b8c61c-9738-4d66-80e5-6eadaee69a54",
+    "cded971a-8853-452f-90b0-71a9e97af3d5",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ]
+}

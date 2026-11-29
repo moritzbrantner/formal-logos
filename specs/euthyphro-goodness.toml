@@ -328,7 +328,7 @@ blocker = "No participation or likeness vocabulary links the dependence frame to
 
 [[argument]]
 id = "8f102bd2-a54f-47cc-9fe3-8bc1269088d7"
-label = "EUTHYPHRO_HORN_2 coverage, from excluded middle, distinctness and approval-only dependence"
+label = "EUTHYPHRO_HORN_2 coverage, from excluded middle, distinctness, approval-only dependence"
 theorem = "hornsCoverFromDistinctness"
 premises = ["STMT-EXCLUDED-MIDDLE", "Goodness is distinct from God and from God's nature", "Other things that depend on God for what they are depend on his approval"]
 conclusion = "5bb03e95-b971-445a-beb9-c6ba1ccf706a"

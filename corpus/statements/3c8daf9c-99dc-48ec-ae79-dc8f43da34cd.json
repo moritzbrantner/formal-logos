@@ -1,0 +1,15 @@
+{
+  "id": "3c8daf9c-99dc-48ec-ae79-dc8f43da34cd",
+  "label": "Soundness transfers satisfiability; coverage supplies the converse",
+  "paraphrase": "For any shared CausalityFrame, a sound situation-to-world map carries a satisfying representation to an accessible realization of the same content. Separate coverage gives the converse. Controls retain the existing necessary-source and produced-effect frame: constant-true descriptions soundly represent the available effect but cannot soundly represent absence of the necessary source. An empty description is sound vacuously and fails coverage of the available effect. All claims concern the interpreted frame, not actual metaphysical possibility, and no cognition follows.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.RealizationAndControls",
+  "definition_ids": [
+    "a5948d99-d75c-4772-a110-eca7d70e4ead",
+    "7081a362-b344-4763-9919-65f3a8eacf9a"
+  ],
+  "connection_plan": {
+    "target_statement_id": "d1fb6414-976e-4833-908d-17787cca2502",
+    "missing_bridge": "An adapter that reads a bearer's CONTAINED_IN_1 stand-in for a non-present candidate, under the antecedent of d1fb6414-976e-4833-908d-17787cca2502, as a description with a SoundRealization map into that bearer's CausalityFrame. RealizationLaws would then give each represented candidate an accessible realization without Apprehends, and a control meeting the bridge's antecedent would test whether specifying realizable candidates requires the bearer's own apprehension.",
+    "blocker": "No type links ContainsGenerically, value-dependent favouring or the bridge's stand-in relation to Holds or SoundRealization. The law is general over all descriptions, and its controls concern the inherited necessary-source and produced-effect frame, not a favouring bearer."
+  }
+}

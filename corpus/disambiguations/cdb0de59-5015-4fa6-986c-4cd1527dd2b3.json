@@ -152,6 +152,10 @@
         {
           "declaration": "TruthCore.Case.Catholicism.GodNamesTheFullyDescribedPrinciple",
           "parameter": "MoreIn"
+        },
+        {
+          "declaration": "TruthCore.Case.Catholicism.MostTrueOneWayBridge.MoreInBeingIsMoreTrueReading",
+          "parameter": "MoreIn"
         }
       ]
     },

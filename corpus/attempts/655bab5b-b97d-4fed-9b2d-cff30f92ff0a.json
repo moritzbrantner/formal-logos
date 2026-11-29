@@ -1,0 +1,73 @@
+{
+  "id": "655bab5b-b97d-4fed-9b2d-cff30f92ff0a",
+  "label": "Actualization supports, exhaustive constituency and role-ground discrimination",
+  "statement_ids": [
+    "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0",
+    "d1fb6414-976e-4833-908d-17787cca2502",
+    "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+    "cde7f1dd-542c-4147-ab5b-381fefccbcf6",
+    "fe67d766-3e9f-57b5-bbff-c3e2c50c56fd"
+  ],
+  "date": "2026-11-29",
+  "kind": "derivation",
+  "outcome": "blocked",
+  "summary": "Continuation of #2187 and #2192 through an actualization-support proposal, without repeating matched foundation consistency tables. Eleven Lean results verify coverage/simplicity and closure audits, support coverage from proper supports/locality/detectability, closure versus singleton strictness, an exact represented role-ground trilemma, the faithfulness audit, populated ordinary and omission controls, an application to existing root simplicity, and the support bundle's response-constancy cost. The application restates its conclusion (#2190): with the free presentation existentially closed, its bundle is equivalent to root simplicity (presentationIffRootsSimple), so result 8352638b carries a restates_conclusion marker and f4180d0c stays open. Independent semantic challenge accepted the bounded synthesis with qualifications after identifying and repairing the omitted probe-scope restriction. The metaphysical discrimination remains unresolved: these criteria alone demonstrate no simplicity advantage, not equal overall warrant or A4 coherence.",
+  "blocker": "Neither account independently establishes complete source-level actualization, the scope and completeness of analytical probes compatible with response constancy, realizer-support closure with the SAME actuality facts, or the ontological status of differentiating role indices. The root application exposes these premises; it does not discharge them, and with a free presentation it restates root simplicity rather than supporting it. A posterior description of a factor cannot replace its constitutive actuality. No cognition-exclusive basis or A4 incoherence follows.",
+  "evidence": [
+    "e0082729-d41c-4d93-b34b-bb178a820913",
+    "10ef361f-8a47-4883-9d2f-23afc2dc7e92",
+    "0d4555cf-77dc-40f0-a6ae-4995266f2584",
+    "1299df16-0150-4f8e-8330-2457c236e1bb",
+    "57522efe-528a-4b0a-8f36-0c4341519d89",
+    "c4fb0000-8b62-4e3e-96d6-4ef5869b78a0",
+    "67586c1c-8d14-4f71-97db-c26b4ad42158",
+    "6eda11e2-263e-49c4-8d86-8e81a311b213",
+    "bfe0ca30-5b78-4040-a831-53d6e2e74824",
+    "517dd4ef-b94b-4658-a346-baf37201d5cf",
+    "8352638b-8792-4417-9c3d-2ebb932f11a0",
+    "PR-2187",
+    "PR-2192",
+    "PR-2250"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "openai",
+      "model": "gpt-6-astra-pro",
+      "date": "2026-11-29"
+    },
+    {
+      "role": "review",
+      "provider": "openai",
+      "model": "gpt-6-astra-pro",
+      "date": "2026-11-29"
+    },
+    {
+      "role": "repair",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-29",
+      "pr": "PR-2250"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-11-29",
+    "statement_ids": [
+      "f4180d0c-1759-4cc5-a4ab-5e7b36c408b0",
+      "d1fb6414-976e-4833-908d-17787cca2502",
+      "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+      "cde7f1dd-542c-4147-ab5b-381fefccbcf6",
+      "fe67d766-3e9f-57b5-bbff-c3e2c50c56fd"
+    ],
+    "scope": "Independent actualization and explanatory-role criteria for simple intellect versus the strongest necessary noncognitive A4 foundation.",
+    "assessment": "Verified conditional laws and independently reviewed bounded assessment: actual constitutive contribution offers a limited ordinary sufficient diagnostic, but source-level necessary coverage remains open. Support contribution need not identify a proper factor with the whole realizer. Splitting coverage into detection, locality and closure identifies obligations without providing independent warrant: the audits locate where equivalent premises can re-present the target. Active role-indexed responses provide no automatic distinct-intrinsic-ground principle. Both foundations owe a warranted account of their differentiating content and its relationship to the SAME actuality. Neither a simplicity advantage nor equality of overall metaphysical warrant is established. The root support bundle also forces each role response to be constant across its admitted probes, so it cannot include active external/recipient variation at a fixed role; the source-level probe scope itself needs independent warrant. The root application is a re-presentation, not a support option: with the presentation free, its six presentation premises hold exactly when every actual root is simple (presentationIffRootsSimple, under an inhabited carrier, a real constituent at each root and a fact explained by each root's existence fact), and the witness realizes the presentation's recorded meaning.",
+    "next_test": "Identify independently justified actualizing factors or a complete source presentation, preserve factor actuality rather than posterior descriptions across the contribution/posteriority bridge, and explain why the counterpart cannot meet the same criterion. Alternatively defend determinate derivative indices without constitutive plurality and independently connect them to apprehension if cognition is claimed. Defend a probe domain rich enough to detect proper factors while respecting the proved constancy restriction; arbitrarily shrinking it supplies no coverage warrant.",
+    "note": "docs/notes/actualization-constituency-grounds.md#scope-and-assessment-2026-11-29",
+    "reviewed_revision": "b0b025f758f071322015e1ba785078aced6e986f",
+    "review": "accepted_qualified",
+    "publication": "published",
+    "evidence": "Fresh independent semantic challenge accepted complete local efa93fd75564c940cdd19b73c453423675b82b3c with no remaining P1/P2 findings, after one targeted repair exposing response constancy under simple proper-support locality. Its remotely reproduced commit b0b025f758f071322015e1ba785078aced6e986f has the identical tree 605a961792b4b90ba497a37a6028c563bb984775. Publication preserves the frozen-Challenge sequence: local 6c375b77f5b9ff3ab8ae9085b19a9f7d17edcde4 maps to 9f6f7af1bdc65cbdad6ae6740c9c80f20da901f1, and local 64d5deebf9cdaf3c86a4be75131038c3ce01689e maps to 4604968ad865f772b5252b60f62cbe6ff7d5f56d, each with an identical tree. Both canonical prove-sweeps preceded the corresponding Solution proofs: the original ten targets had five closed/five unresolved and the constancy target closed, all with zero errors and zero likely transcriptions. Focused Solution build, eleven affected theorem bindings, and Comparator with independent NanoDa enabled for all eleven results passed. Corpus check and bundle audit passed. The original frontier-diff against 24e67d99405783879dd2bd65cd2420c989773434 moved f4180d0c from bare to closed through the root application. The 2026-11-29 independent semantic challenge of the PR returned REPAIR: the application meets the #2190 restatement shape. The repair adds presentationIffRootsSimple and a bind-checked restates_conclusion marker on 8352638b, so f4180d0c is no longer closed through it and the result's provenance is restates_conclusion (connected only). This does not establish the application premises or a cognition conclusion. A separate whole-library NanoDa/export run requires the full TruthCore build and is left to delivered-head CI; per-result independent NanoDa acceptance is complete. Certification/review/publication metadata updates do not alter these formal inputs. Draft PR #2250 publishes this independent investigation. Repository preflight passed against the frozen baseline, and the separate installed-Bun explorer bundle-audit test passed (one test, fourteen assertions). The public metadata successor d40538a7e4e41a8577b4a101ce55a041758fc287 has tree de2572eeb16858ddf62f9d4cbba775c7bd0e02ca, identical to local 6159ad2d6fd9230b99de3335477809b8a628870e; the independent reviewer confirmed qualified acceptance carries through those accurate metadata changes. The delivery reference is publication bookkeeping and changes no formal input. Delivered-head hosted CI remains separate from the completed local evidence.",
+    "supersedes": "None. This is a narrower successor investigation of the next test in 82832441-1450-4b68-a714-1b70e46b7406 and b45aef67-a349-4a84-a239-e98530f11712. Their structural results and earlier assessments remain intact; no concurrent investigation is reconciled."
+  }
+}

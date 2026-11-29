@@ -1,0 +1,10 @@
+{
+  "id": "7ce59637-a5bb-412e-9e5e-30832f294abd",
+  "label": "Check separate failures when detection, locality or proper support is omitted (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "4ba788a4-ed14-4839-a2a2-5fa925beb979",
+  "rule": "Evaluate the populated pair-factor omission cases without using an empty constituent inventory",
+  "meaning": "Three pair-factor omission controls keep a real presented whole and real proper factors. A left-only response leaves the right factor undetected despite correct locality. The AND/OR responses detect both factors while an alleged left-only support violates locality. Whole-state support supplies locality and detection but violates the proper-support restriction. In each case support coverage fails. These show each named step needs its displayed extra premise in this derivation, not that the whole package is logically weakest.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

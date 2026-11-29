@@ -171,6 +171,10 @@
         {
           "declaration": "TruthCore.Case.Catholicism.GodNamesTheFullyDescribedPrinciple",
           "parameter": "esse"
+        },
+        {
+          "declaration": "TruthCore.Case.Catholicism.MostTrueOneWayBridge.MoreInBeingIsMoreTrueReading",
+          "parameter": "esse"
         }
       ]
     },
