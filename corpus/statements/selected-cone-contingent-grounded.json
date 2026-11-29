@@ -1,6 +1,6 @@
 {
   "id": "b612735b-12a0-55a3-ac0c-3ce36f79e308",
-  "label": "Actual contingent members of the selected ancestry cone have actual CONCRETE_AND_ABSTRACT_6 grounds",
+  "label": "Actual contingent members of the selected ancestry cone have actual concrete grounds",
   "legacy_id": "STMT-SELECTED-CONE-CONTINGENT-GROUNDED",
   "lean_declaration": "TruthCore.Causality.SelectedAncestry.ConeContingentGrounded",
   "paraphrase": "Every actual concrete member of the full selected ancestry cone that is absent at some accessible world has an actual concrete ground at the selected world. The ground belongs to the same cone by predecessor closure. Nothing is demanded of unrelated contingent concreta, nor is selected assumed contingent.",
@@ -11,17 +11,15 @@
     "99f27f99-cf28-58bb-9e08-eb3fe8e752c1",
     "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
     "58fee8ed-9b44-5399-95c8-5d239bea898d",
-    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
     "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
     "e1ff44df-ed97-5990-8424-1abd720f23ea",
-    "008cb21a-256c-5a90-822c-acd4591d699a"
+    "a1b2e330-388f-4120-bc5c-969642317792"
   ],
   "disambiguation_ids": [
     "c529e8d3-43e3-53a8-a82f-3955e9815265",
     "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
-    "7507d645-874d-5434-add8-2f49c2801d36",
-    "623ddbf6-9683-5361-bae4-e348a00ec680"
+    "7507d645-874d-5434-add8-2f49c2801d36"
   ]
 }

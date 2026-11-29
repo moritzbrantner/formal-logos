@@ -12,7 +12,6 @@
   "meaning": "If c, distinct from the actual concretum x, causes x's esse, the OPEN esse-cause bridge makes c concrete, existing at w and a ground of x under the profile's selected relation; then c and x are both actual concreta related by grounding, so the OPEN grounding-to-priority bridge makes c simply prior to x. The second bridge's actuality antecedent for c is supplied by the first bridge's output. No dependence-for-being, dependence-to-grounding or possible-separation premise occurs. Each bridge is needed (Control.OmitEsseGround, Control.OmitGroundingPriority) and both hold jointly with a nonvacuous instance (Control.Witness). Conditional consequence only; neither bridge is established.",
   "definition_ids": [
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
-    "008cb21a-256c-5a90-822c-acd4591d699a",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
     "9969dfc2-1f2e-50be-b5e6-1f9cd402c7a6",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",

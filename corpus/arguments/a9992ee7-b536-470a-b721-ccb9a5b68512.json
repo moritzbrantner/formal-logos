@@ -12,7 +12,6 @@
   "meaning": "Compose the existing presentSupportWF with the library WellFounded.transGen theorem. Each all-world union edge between necessary concrete endpoints maps to a NONEMPTY actual guarded path with those SAME endpoints. Subrelation well-foundedness then yields the existing union-WF premise. No worldwise-to-union inference, frame reflexivity, J1, EM or necessary-source supply is inserted.",
   "definition_ids": [
     "58fee8ed-9b44-5399-95c8-5d239bea898d",
-    "008cb21a-256c-5a90-822c-acd4591d699a",
     "bb3af92a-7060-5e08-a82a-59a1337f8492",
     "9146789d-5b36-572f-baa1-7eef28967793",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",

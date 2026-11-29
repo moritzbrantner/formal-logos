@@ -16,7 +16,7 @@ paraphrase = "OPEN application premise about the same class of transfer occurren
 id = "Each actually grounded bearer can match its selected exports to distinct selected receipts"
 lean = "GroundedCanMatch"
 paraphrase = "OPEN application bridge. For a fixed selected class of transfer occurrences among actual concreta, each bearer with an actual concrete ground admits an injection from its outgoing events into its incoming events. One receipt used twice does not supply the injection. The definition asks for a matching, without asserting actual historical provenance or the existence of a particular tracer. Application to existential giving needs independent individuation of transfers and support for distinct receipts."
-definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109", "a1b2e330-388f-4120-bc5c-969642317792"]
 
 [[statement]]
 id = "Every positive integer regrading covers exports exactly when all upper-grade counts do"

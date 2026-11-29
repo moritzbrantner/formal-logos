@@ -1,15 +1,11 @@
 {
   "id": "39f7c63d-b372-564c-b18a-ed09d02dda9a",
-  "label": "Actual CONCRETE_AND_ABSTRACT_6 grounding is asymmetric at the selected world",
+  "label": "Actual concrete grounding is asymmetric at the selected world",
   "legacy_id": "STMT-ACTUAL-GROUNDING-ASYMMETRIC",
   "paraphrase": "OPEN structural application premise: at the selected world, actual concrete individuals cannot stand in the supplied grounding relation in both directions. This includes exclusion of self-grounding, but does not impose well-foundedness, transitivity, finite ancestry or global explanatory completeness.",
   "lean_declaration": "TruthCore.Causality.NecessaryConcreteRouteBridge.ActualGroundingAsymmetric",
   "definition_ids": [
-    "b6854062-bec4-5480-8847-8e2314fee5b3",
-    "008cb21a-256c-5a90-822c-acd4591d699a"
-  ],
-  "disambiguation_ids": [
-    "623ddbf6-9683-5361-bae4-e348a00ec680"
+    "b6854062-bec4-5480-8847-8e2314fee5b3"
   ],
   "note": " Scope audit: the maximum-based whole-roster/root consumers only use reverse-edge exclusion at their SAME selected maximal-in-esse candidate. STMT-ACTUAL-GROUNDING-ASYMMETRIC-AT-MAXIMAL-TARGET is a separate weaker sufficient framework input, with sole-premise strength and a populated reciprocal-nonmaximal-dependent strictness control. This does not establish either policy, identify grounds with direct production, or change the original universal proposition/source readings. See docs/notes/maximal-grounding-asymmetry.md."
 }

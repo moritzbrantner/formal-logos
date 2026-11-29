@@ -11,7 +11,6 @@
   "meaning": "Use the actual-concrete grounding graph with nodes restricted to candidates concrete and existing at the supplied world and with the same Profile.grounds edges there. Well-foundedness of those edges excludes every nonempty finite return path by the graph law. This introduces no actual inhabitant and requires no excluded-middle premise.",
   "definition_ids": [
     "58fee8ed-9b44-5399-95c8-5d239bea898d",
-    "008cb21a-256c-5a90-822c-acd4591d699a",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
     "a1b2e330-388f-4120-bc5c-969642317792"

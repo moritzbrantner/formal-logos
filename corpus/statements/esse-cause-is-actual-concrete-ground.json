@@ -1,6 +1,6 @@
 {
   "id": "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
-  "label": "An actual concretum's distinct esse CAUSE_2 is its actual CONCRETE_AND_ABSTRACT_6 ground",
+  "label": "An actual concretum's distinct esse CAUSE_2 is its actual concrete ground",
   "legacy_id": "STMT-ESSE-CAUSE-IS-ACTUAL-CONCRETE-GROUND",
   "paraphrase": "At the selected world w, for any c and x, if x is actual and concrete, c is distinct from x, and c causes the supplied esse actuality of x, then c is concrete, exists at w and grounds x under the selected relation.",
   "lean_declaration": "TruthCore.Causality.NecessaryConcreteRouteBridge.EsseCauseIsActualConcreteGround",
@@ -9,8 +9,7 @@
     "a1b2e330-388f-4120-bc5c-969642317792",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
-    "211a6432-8b8f-53ed-85e3-75173bb15b24",
-    "008cb21a-256c-5a90-822c-acd4591d699a"
+    "211a6432-8b8f-53ed-85e3-75173bb15b24"
   ],
   "disambiguation_ids": [
     "7507d645-874d-5434-add8-2f49c2801d36",
@@ -30,8 +29,7 @@
     "002f42cb-3015-5644-80b3-d408538394e6",
     "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
     "92df85d7-aae7-57ac-b84e-3780ade842f1",
-    "42948082-5c8f-5dfb-b762-5feb8e6a6fb4",
-    "623ddbf6-9683-5361-bae4-e348a00ec680"
+    "42948082-5c8f-5dfb-b762-5feb8e6a6fb4"
   ],
   "note": "Records the pre-existing EsseCauseIsActualConcreteGround predicate as an OPEN, unattributed interface, not a newly proved premise. No converse, global-world claim, causal sufficiency or completeness of explanation is asserted. ExistsAt w is world-relative existence, not temporal concurrence or presentism: a complete-history interpretation may include past producers not alive now. Historical production alone does not establish the supplied esse-cause or grounds relation; their sustaining interpretation requires separate defense. An explicit world/time coherence interface would be needed to read existence at w as presence at a designated time; none is part of this predicate."
 }
