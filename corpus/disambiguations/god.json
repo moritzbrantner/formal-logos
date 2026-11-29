@@ -29,6 +29,14 @@
         {
           "declaration": "TruthCore.Case.Catholicism.ClassicalGodIsSummaGod",
           "parameter": "God"
+        },
+        {
+          "declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.CreatedAgentIsAppliedToActByGodReading",
+          "parameter": "God"
+        },
+        {
+          "declaration": "TruthCore.Causality.TermSenseForks.SummaGodIsClassicalGod",
+          "parameter": "God"
         }
       ]
     },

@@ -175,6 +175,10 @@
         {
           "declaration": "TruthCore.Greek.Aristotle.Metaphysics.AsToBeingSoToTruthReading",
           "parameter": "Has"
+        },
+        {
+          "declaration": "TruthCore.Case.Catholicism.GodNamesTheFullyDescribedPrinciple",
+          "parameter": "InAct"
         }
       ]
     }
