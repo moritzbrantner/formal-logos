@@ -271,6 +271,64 @@ fn a_circular_rule_a_reproof_does_not_hide_the_first_rule_d_step() {
     );
 }
 
+/// The recheck's ordering artifact (#1842 P2): X is closed first by rule (d)
+/// from P, and only afterwards by a genuine rule (a) step from R, which rule
+/// (d) closed from P in the same pass and which does not reach back to X. X
+/// is `proved` (from open premises: LEAF), not relabeling; R, closed by rule
+/// (d) only, is relabeling resting on LEAF.
+#[test]
+fn a_later_non_circular_rule_a_step_keeps_the_proved_label() {
+    let directory = TempDir::new("order");
+    let root = directory.0.as_path();
+    git(root, &["init", "-q"]);
+    const LEAF: &str = STRONG;
+    const P: &str = WEAK;
+    const X: &str = FRAME;
+    const R: &str = THEORY;
+    statement(root, ROOT, "ROOT");
+    statement(root, LEAF, "Leaf");
+    statement(root, P, "P");
+    statement(root, X, "X");
+    statement(root, R, "R");
+    argument(root, 1, &[X, R], ROOT, None);
+    argument(root, 3, &[P], X, Some("instantiation"));
+    argument(root, 4, &[P], R, Some("instantiation"));
+    git(root, &["add", "-A"]);
+    git(root, &["commit", "-qm", "base"]);
+    git(root, &["tag", "BASE"]);
+    argument(root, 2, &[LEAF], P, None);
+    argument(root, 5, &[R], X, None);
+    git(root, &["add", "-A"]);
+    git(root, &["commit", "-qm", "head"]);
+
+    let report: Value =
+        serde_json::from_str(&truth(root, true, &["frontier", "--reaching-root"])).unwrap();
+    assert_leaf_invariant(&report);
+    let closed = &report["closed_statements"];
+    assert_eq!(closed[P], "proved");
+    assert_eq!(closed[X], "proved");
+    assert_eq!(closed[R], "via_transcription");
+    let listed: Vec<&str> = report["closed_via_transcription"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|closure| closure["statement_id"].as_str().unwrap())
+        .collect();
+    assert_eq!(listed, [R]);
+    assert_eq!(report["closed_open_leaves"][X], json!([LEAF]));
+
+    let delta: Value =
+        serde_json::from_str(&truth(root, true, &["frontier-diff", "--base", "BASE"])).unwrap();
+    assert_eq!(delta["relabeled_closures"][0]["statement_id"], R);
+    assert_eq!(delta["relabeled_closures"].as_array().unwrap().len(), 1);
+    assert_eq!(delta["moved"]["bare -> closed"], json!([P, X]));
+    assert_eq!(delta["closure_reasons"][X], "proved");
+    assert_eq!(
+        delta["closed_from_open_premises"][X],
+        json!([{"statement_id": LEAF, "status": "bare"}])
+    );
+}
+
 #[test]
 fn transcription_closures_from_an_open_leaf_are_reported_as_relabeling() {
     let directory = TempDir::new("diff");

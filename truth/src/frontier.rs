@@ -177,8 +177,18 @@ struct Closure<'a> {
     closed: HashSet<&'a str>,
     refuted: HashSet<&'a str>,
     established: HashSet<&'a str>,
-    /// Closed by rule (a): a grounded verified non-transcription proof.
+    /// Closed by rule (a): a grounded verified non-transcription proof. It may
+    /// overlap `via_transcription` (rule (a) also fires on a conclusion rule
+    /// (d) closed first); `closure_reason` says `proved` when rule (a) closed
+    /// it first or `proved_after_transcription` holds, then `self_evident`,
+    /// `alternatives_refuted`, `via_strength`, else `via_transcription`.
     proved: HashSet<&'a str>,
+    /// Statements closed first by rule (d) that also have a rule (a) step
+    /// firing at the fixpoint whose premises do not reach back to them
+    /// through first closing steps: an ordering artifact, labelled `proved`
+    /// (#1842). A re-proof only through a cycle back to the statement does
+    /// not count, so such a statement keeps `via_transcription`.
+    proved_after_transcription: HashSet<&'a str>,
     /// The rule (a) step (argument) of each statement whose first rule (a)
     /// or (d) closing step was rule (a) (#1842). With `via_transcription`
     /// (the first closing step when it was rule (d)) it gives each statement
@@ -779,7 +789,7 @@ impl<'a> Frontier<'a> {
         let mut proved: HashSet<&str> = HashSet::new();
         let mut proved_by: HashMap<&str, &Record> = HashMap::new();
         let mut ungrounded: HashSet<&str> = HashSet::new();
-        let mut via_transcription = BTreeMap::new();
+        let mut via_transcription: BTreeMap<&str, (&str, &str, Vec<&str>)> = BTreeMap::new();
         let mut established_via_strength = HashMap::new();
         let mut refuted_via_strength = HashMap::new();
         // Python `registration_steps` / `active_registrations`: a registration
@@ -1036,9 +1046,62 @@ impl<'a> Frontier<'a> {
             }
             ungrounded.extend(bottom);
         }
-        // Each closure is reported under the rule of its first closing step
-        // (#1842): a conclusion closed by rule (d) and only later re-proved by
-        // rule (a) (possibly through a cycle back to itself) stays under (d).
+        // #1842: a conclusion closed first by rule (d) is labelled `proved`
+        // when a rule (a) step fires on it at the fixpoint (every such step,
+        // not only the first: closed, ungrounded and not-concluded only grow
+        // where it matters) whose premises do not reach back to it through
+        // first closing steps. A re-proof only through such a cycle keeps it
+        // under rule (d). Closure sets are unaffected.
+        let first_step_premises = |node: &str| -> Vec<&'a str> {
+            if let Some((_, _, premises)) = via_transcription.get(node) {
+                premises.clone()
+            } else if let Some(argument) = proved_by.get(node) {
+                Self::premises(argument)
+            } else {
+                Vec::new()
+            }
+        };
+        let reaches = |from: Vec<&'a str>, target: &str| {
+            let mut seen = HashSet::new();
+            let mut stack = from;
+            while let Some(node) = stack.pop() {
+                if node == target {
+                    return true;
+                }
+                if seen.insert(node) {
+                    stack.extend(first_step_premises(node));
+                }
+            }
+            false
+        };
+        let fires = |premise: &str| {
+            closed.contains(premise) || ungrounded.contains(premise) || !concluded.contains(premise)
+        };
+        let proved_after_transcription: HashSet<&str> = via_transcription
+            .keys()
+            .copied()
+            .filter(|statement| proved.contains(statement))
+            .filter(|statement| {
+                let sound = self
+                    .sound_steps
+                    .iter()
+                    .copied()
+                    .filter(|argument| text(argument, "conclusion_statement_id") == *statement)
+                    .map(Self::premises);
+                let registered = self
+                    .registration_steps
+                    .iter()
+                    .filter(|(id, argument, transcribed)| {
+                        !*transcribed
+                            && active.contains(id)
+                            && text(argument, "conclusion_statement_id") == *statement
+                    })
+                    .map(|(_, argument, _)| vec![strong_of(argument)]);
+                sound.chain(registered).any(|premises| {
+                    premises.iter().all(|premise| fires(premise)) && !reaches(premises, statement)
+                })
+            })
+            .collect();
         let set_aside_registrations = self
             .registration_steps
             .iter()
@@ -1050,6 +1113,7 @@ impl<'a> Frontier<'a> {
             refuted,
             established,
             proved,
+            proved_after_transcription,
             proved_by,
             via_transcription,
             established_via_strength,
@@ -1520,7 +1584,9 @@ impl<'a> Frontier<'a> {
         closure: &Closure<'_>,
         floor_met: bool,
     ) -> &'static str {
-        if closure.proved.contains(statement) && !closure.via_transcription.contains_key(statement)
+        if (closure.proved.contains(statement)
+            && !closure.via_transcription.contains_key(statement))
+            || closure.proved_after_transcription.contains(statement)
         {
             "proved"
         } else if floor_met {
@@ -1832,6 +1898,7 @@ impl<'a> Frontier<'a> {
         let closures: Vec<Value> = closure
             .via_transcription
             .iter()
+            .filter(|(statement, _)| !closure.proved_after_transcription.contains(*statement))
             .map(|(statement, (result_id, argument_id, premises))| {
                 json!({
                     "statement_id": statement,

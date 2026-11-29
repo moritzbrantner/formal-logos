@@ -564,8 +564,8 @@ ports `corpus.py frontier-diff`: the delta between the reaching-root frontier
 of the base revision and of the head revision or working tree. The text lists
 identities and status changes only (owner direction 2026-11-24): support
 bundles added or removed, premises added, removed or moved (a move to `closed`
-names its closure reason, the reason of its first closing step, and the open
-premises it rests on when it is not established), and route dependency
+names its closure reason and, when it is not established, the open premises
+it rests on, traced through first closing steps), and route dependency
 changes; the support-bundle totals close it as a `diagnostic (scale, not
 progress)` line. A premise closed by rule (d) that is not established (so its
 closure rests on open premises) is reported apart, under
