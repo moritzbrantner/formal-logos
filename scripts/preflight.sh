@@ -52,7 +52,19 @@ step() {
   fi
 }
 
+# Definitional sense inclusions (#2212): Lean facts the offline check reads.
+# Needs the Lean build; skipped (and left to CI) without one. Run it after
+# `lake build` so the exporter reads current .olean files.
+sense_inclusions() {
+  if [[ ! -f .lake/build/lib/lean/TruthCore.olean ]]; then
+    echo "no TruthCore build here; CI recomputes corpus/sense-inclusions.json"
+    return 0
+  fi
+  target/release/truth senses inclusions > /dev/null
+}
+
 # Same invocations as .github/workflows/ci.yml (corpus-and-lean job).
+step "definitional sense inclusions (after lake build)" sense_inclusions
 step "corpus check" target/release/truth check
 step "attribution self-check" target/release/truth attribution-check --base "$base"
 step "connectivity gate (new statements join the root component or record a connection_plan)" \
