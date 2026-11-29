@@ -1,0 +1,18 @@
+{
+  "id": "271d1e49-4c1d-4a8f-b870-6a1795f32cc4",
+  "label": "Audit unrestricted preservation against the actual acquisition mechanism",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "351e7307-9ea2-4f11-954b-4ab46edcdf0c",
+  "inference_ids": [
+    "a043a7f1-136d-474a-bf32-5a4addf0cb95"
+  ],
+  "meaning": "Exact equivalence inside the finite-origin mechanism: unrestricted backward preservation has no nonempty selected realization. This exposes the cost of a proposed broad preservation heuristic without identifying it with GivingPreservesDeterminations.",
+  "definition_ids": [
+    "21d91875-505c-499c-a2c3-c502719f0eea",
+    "9122cf3c-6805-41f4-bfbb-860f76f20a05",
+    "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b"
+  ],
+  "disambiguation_ids": [
+    "fa1b4a7d-32b4-4a33-bff8-5dd90ad342d0"
+  ]
+}

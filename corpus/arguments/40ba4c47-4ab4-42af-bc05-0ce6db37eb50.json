@@ -1,0 +1,16 @@
+{
+  "id": "40ba4c47-4ab4-42af-bc05-0ce6db37eb50",
+  "label": "Computed reserve retention fixes the historical-profile conditions",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "9d547a72-aae1-4e44-85cc-7909088ac2b6",
+  "inference_ids": [
+    "ac8590b4-de3a-4d5c-af3f-ed48c9c6bdca"
+  ],
+  "meaning": "Proves the actual law of this deterministic mechanism. It gives a positive prior presence/heredity/benefit account rather than assigning selectedness. The law is not an independent account of every function or mental content.",
+  "definition_ids": [
+    "21d91875-505c-499c-a2c3-c502719f0eea",
+    "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b",
+    "4055cd38-c059-55cc-88d0-0c864f4a21aa",
+    "a3c1e7ef-e783-4740-b18c-e13245c10e11"
+  ]
+}

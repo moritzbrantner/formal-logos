@@ -1,0 +1,9 @@
+{
+  "id": "317dc3dd-af75-4e12-aac4-3d2d1f987efa",
+  "label": "One accessible eligible function in the composed ancestry",
+  "term": "one accessible eligible function in the composed ancestry",
+  "definition": "There exists a fact f in the fixed Eligible class with Lean Acc (FunctionAncestry A w Output) f. One accessible starting function suffices; global well-foundedness of all facts is not required. Separate well-foundedness of each kind of edge does not establish accessibility of their alternating composition. A beginningless acyclic sequence can fail this condition.",
+  "basis": "stipulative",
+  "note": "Analyst formulation; attribution deferred. See docs/notes/function-history-source-scope.md. Mechanism applicability, historical-function sufficiency and source-level cognitive transfer remain separate from checked consequence. No source claim or metaphysical coherence verdict is added.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.AccessibleFunction"
+}
