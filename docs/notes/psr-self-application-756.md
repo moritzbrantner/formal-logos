@@ -636,10 +636,14 @@ reason relation, and Lean does not. With `ex` existentially closed, the bundle o
 stays true when the #312 soundness condition is added. The witness reads a reason as
 a distinct esse-cause of an existent.
 
-That witness is not an intended model of the reason relation: a reason "need not be a
-cause" (DEF d513fb8a, `608a262d`), and BX2 does not make every cause a reason. Reading
-reasons as causes settles BX1, BX2 and BX2's converse by construction. So neither
-result carries a #2190 `restates_conclusion` marker, as for `7464d5a7`. Each stays
+That witness is the middle-term collapse `B := C`: it reads the reason relation as
+the conclusion's own predicate and settles BX1, BX2 and BX2's converse by construction,
+which docs/corpus-model.md excludes, as for `7464d5a7`. Nor is it an intended model:
+DEF d513fb8a says a reason token is neither an external efficient cause nor a proof of
+explanatory sufficiency, and leaves the difference between explanatory relations and
+causes open. (`608a262d`'s "need not be a cause" and BX2's not making every cause a
+reason are permissive and would not by themselves exclude it.) So neither result
+carries a #2190 `restates_conclusion` marker. Each stays
 conditional support for B2. Its warrant is that of the reason premises under the
 intended, non-collapsing reading of "reason", which no Lean constraint enforces.
 

@@ -18,14 +18,18 @@ at `v`" as "a distinct cause of `x`'s esse, with `x` existing at `v`".
 
 These lemmas are not `restates_conclusion` certificates (#2190). The marker
 needs the witness to be an intended model of the parameter's recorded meaning.
-Here the parameter is the substantive middle term of the route: the ontic
-reason relation of DEF d513fb8a and statement 608a262d, whose relation to
-causes is recorded as open ("a reason token need not be a cause"; BX2 "does
-not say that every cause is a reason"). The witness identifies reasons by
-another with distinct esse-causes. That settles BX1, BX2 and the converse of
-BX2 by construction, so it is the syllogism collapse `B := C` that
-docs/corpus-model.md ("Results that restate their conclusion") excludes, as
-for 7464d5a7 (`defectsRepresentationIff`).
+Here the parameter is the substantive middle term of the route, and the
+witness `B := C` reads it as the conclusion's own predicate: reasons by
+another are the distinct esse-causes. That settles BX1, BX2 and the converse
+of BX2 by construction. It is the syllogism collapse that docs/corpus-model.md
+("Results that restate their conclusion") excludes, as for 7464d5a7
+(`defectsRepresentationIff`). The recorded meaning keeps the relation apart
+from causes: DEF d513fb8a says a reason token "is neither an external
+efficient cause" nor a proof of explanatory sufficiency, and leaves the
+difference between explanatory relations and causes open. Statement 608a262d
+("a reason token need not be a cause") and BX2 ("does not say that every
+cause is a reason") are permissive; they alone would not exclude a model in
+which every reason is a cause.
 
 What the lemmas do show: Lean fixes nothing about `ex` beyond its type, and
 the #312 soundness condition does not fix it either. So the routes' formal
