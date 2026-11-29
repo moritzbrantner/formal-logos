@@ -5,9 +5,10 @@
 This horizontal continuation of [#2249](https://github.com/moritzbrantner/formal-logos/pull/2249),
 [#2258](https://github.com/moritzbrantner/formal-logos/pull/2258) and
 [#2261](https://github.com/moritzbrantner/formal-logos/pull/2261) investigates
-philosophy-of-mind warrant for the source-intellect bridges. The baseline is
-`57222440b840cfd78cbd13a1b45ac219aea56a9c`. The first two investigations are
-merged; #2261's reviewed scope is consulted without importing its open branch.
+philosophy-of-mind warrant for the source-intellect bridges. The investigation
+began at `57222440b840cfd78cbd13a1b45ac219aea56a9c`. Integration incorporates
+`main` at `67f2469d72bee89aeadcdbd01da6dedaa7905ab4`, which contains all three
+predecessors; their checked findings and qualifications are retained.
 A4 retains its non-composing intrinsic modes and strongest source-owned
 manifestation account. Simplicity supplies no exclusion in this investigation.
 
@@ -21,10 +22,11 @@ personal foundation and the strongest A4 remains underdetermined on this evidenc
 the positive explanandum and the rivals' explanatory obligations are more precise.
 
 The new formal contribution locates an apprehending ancestor with no apprehending
-strict predecessor, under an explicit accessibility premise, and distinguishes
+strict predecessor, under well-foundedness of its complete actual grounding
+cone, and distinguishes
 its being a ground-root from its being grounded. It does not classify the second
 case as strong emergence, identify the root with God, or establish the relevant
-metaphysical accessibility. The source readings below assess the premise that
+real-world well-foundedness. The source readings below assess the premise that
 would exclude that second case. They are not further A4 consistency models.
 
 ## What is reused and what changes
@@ -311,3 +313,28 @@ new source witness, numerical ranking or floor marking is introduced. Validation
 the independent challenge, and the scoped publication disposition are recorded
 in the [owning attempt](../../corpus/attempts/9a0eea98-55d5-4993-9808-dfbbc9d84ff8.json)
 and PR.
+
+## Independent semantic challenge
+
+A fresh reviewer accepted the complete substantive draft at
+`235cbc1c3ee542f4f46d38cfb6fe424616c332e4` with qualifications and no P1/P2
+repair findings. The review read the actual definitions, frozen Challenge,
+Solution, corpus records, complete existing intellect consumers and primary
+source passages. Acceptance concerns their qualified correspondence and
+consequences, not the truth of the metaphysical premises.
+
+The review assembled a concrete semantic probe from the existing
+`IntentionalExemplarExtension.Control.rootProfile` and `effectOnly`: at world
+`true`, the source `true` grounds recipient `false`, while only the recipient
+apprehends. This fits the new grounded horn. The probe is not a new certified
+result or a demonstration that the assignment realizes genuine cognition,
+intellectual purity or total-esse preservation. The same signature leaves room
+for source capacity without exercise, confirming why the stated caveat matters.
+
+The review also retained a distinction between the new **full actual ancestor
+cone** assumption and the older, weaker thinker-only accessibility premise.
+Neither may be substituted for the other without a bridge. The original-versus-
+derived distinction, possible downstream interpretation, the separate total-esse
+application, and the absence of an existential God witness were checked against
+concrete countercases. The scoped comparative assessment and remaining test above
+were accepted; no philosophical premise was marked established by that review.
