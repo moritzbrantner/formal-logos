@@ -18,5 +18,8 @@
     "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
     "3b0d67c5-59e4-5556-a728-26bd567f0fb1",
     "4f1d0cf6-88ba-59e3-814d-01450c2bf282"
-  ]
+  ],
+  "strong_version_needed": {
+    "5a948c37-a0c3-5438-87e6-b797b529f76e": "This argument has no other premise, and the weak version (568508e2, the comparative read from being to truth) does not by itself give that a maximum in truth has being: control 3 of result 1f9b3059 satisfies the weak version with something having truth and no being, and the conditional fails. The proof uses the full agreement's presence clause (truth to being) and its comparative clause read from being to truth. The sibling argument d42d6c33 replaces the full agreement by the weak version together with the existing actuality premise 7067553d."
+  }
 }

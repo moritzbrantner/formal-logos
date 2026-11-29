@@ -1,0 +1,13 @@
+{
+  "id": "34033109-bd84-4b57-8966-ada505d271b4",
+  "label": "Maximal truth implies maximal being, from actuality and the one-way comparison (inference)",
+  "input_statement_ids": [
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "568508e2-fe43-438c-9e73-963eede09394"
+  ],
+  "output_statement_id": "101bdd62-7cd0-5923-8f03-d9d443f4ba51",
+  "rule": "Presence from actuality at the respect of truth; maximality preserved by reflecting a being-exceedance into a truth-exceedance",
+  "meaning": "Second derivation of the Fourth Way's step from maximal truth to maximal being, over the grades frame (InAct, MoreIn, esse) with a supplied truth respect. Let m be maximal in truth (IsMaximumIn: weak maximality, nothing more true than it). m has truth, so by q.4 a.1 ad 3 (whatever is in act in some respect has being) m has being. If something were more a being than m, by the one-way comparison it would be more true than m, which the maximality of m excludes. So m is maximal in being. Of the actuality premise only its instance at the truth respect is used (core lemma mostTrueOfTruthOnlyWithBeing; control 5 shows that instance does not entail actuality). The full truth/being agreement of the first derivation (8542e377) is replaced by its comparative half read from being to truth; the converse comparative and the converse having-clause are not used, and the converse comparative alone with actuality does not suffice (control 4). Each premise is needed in a checked interpretation (controls 2 and 3). The new route shares the actuality premise with the quarta via's other root routes, so it adds exactly one open premise, the one-way comparison. Conditional consequence only; no premise is established.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

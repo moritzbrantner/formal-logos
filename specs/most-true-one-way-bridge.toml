@@ -1,0 +1,102 @@
+# Lemma DAG Graph 4 of the blueprint pilot #1832 (#1840): the Fourth Way's
+# maximal-truth/maximal-being step 101bdd62 from the existing q.4 a.1 ad 3 premise
+# 7067553d and a one-way comparison from being to truth, in place of the full
+# truth/being agreement 5a948c37. Registers the strength order full agreement =>
+# one-way comparison and the controls (strictness, omissions, the converse
+# direction, and the #2190 probe). Analyst formulation, attribution deferred.
+# No premise is established.
+
+[batch]
+vocab = "TruthCore.Case.Catholicism.MostTrueOneWayBridge"
+results = "TruthCore.Results.Case.Catholicism.MostTrueOneWayBridge"
+
+# ---------------------------------------------------------------- statements
+
+[[statement]]
+id = "Whatever is more a being than another is more TRUE_3 than it"
+lean = "MoreInBeingIsMoreTrueReading"
+paraphrase = "OPEN analyst premise, attribution deferred: whatever is more a being than another is more true than it (MoreIn esse x y implies MoreIn verum x y, the primitive comparative MORE_1 at the respect esse and at the truth respect, truth of things). Only the order from being to truth is asserted: not its converse (more true, therefore more a being), not that the two comparatives coincide, and nothing about which things have truth or being. It is the comparative half of 5a948c37 (truth and being go together, in having and in more and less) read from being to truth, entailed by it and strictly weaker (strength order; control 1, whose comparatives are checked irreflexive and transitive). As for 5a948c37, the Lean truth respect is a supplied thin parameter (TRUE_7 tag); its TRUE_3 interpretation is an open bridge (docs/notes/source-fidelity-1849.md). Warrant assessment: docs/notes/most-true-one-way-bridge-1840.md."
+definitions = ["aad0156a-e1eb-5b6a-bb97-526698065277", "5766de66-8a37-5b04-aa65-9eec53319f50", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "b412016a-43c1-5c4a-abb0-4e53d343d508"]
+disambiguations = ["80b5fc49-ed55-5c61-b14b-3621d2aa1520", "3b0d67c5-59e4-5556-a728-26bd567f0fb1"]
+
+[[statement]]
+id = "Controls for maximal truth from the one-way comparison of being and truth"
+lean = "Control.Controls"
+paraphrase = "Closed controls on finite interpretations (Bool and a three-element carrier); statements about these interpretations only. (1) Strictness and nonvacuity: actuality only insofar as being, the one-way comparison from being to truth and the maximal-truth/maximal-being conditional hold, something is maximal in truth, and the full truth/being agreement fails; both comparatives are irreflexive and transitive in every respect (checked), and truth has one comparison being lacks. (2) Without the one-way comparison (the existing CrossedTops fixture): actuality holds and the conditional fails. (3) Without actuality: the one-way comparison holds, something has truth without being, and the conditional fails. (4) The converse direction (more true, therefore more a being) with actuality does not give the conditional. (5) Truth only with being (the instance of actuality at the truth respect that the derivation uses) and the full truth/being agreement both hold, with something true, while actuality fails: neither entails actuality. (6) and (7), the #2190 probe: the conditional holds while the one-way comparison fails (with actuality), and while actuality fails (with the one-way comparison and a maximum in truth), so the conditional does not entail the premise bundle."
+definitions = ["aad0156a-e1eb-5b6a-bb97-526698065277", "5766de66-8a37-5b04-aa65-9eec53319f50", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"]
+disambiguations = ["80b5fc49-ed55-5c61-b14b-3621d2aa1520", "3b0d67c5-59e4-5556-a728-26bd567f0fb1"]
+
+# ---------------------------------------------------------------- arguments
+
+[[argument]]
+id = "Maximal truth implies maximal being, from actuality and the one-way comparison"
+theorem = "mostTrueOfActualityAndOneWay"
+premises = ["STMT-ACTUALITY-ONLY-INSOFAR-AS-BEING", "Whatever is more a being than another is more TRUE_3 than it"]
+conclusion = "STMT-MOST-TRUE-IS-MOST-BEING"
+definitions = ["ad844320-77ce-5786-96d7-4b02f874269d", "aad0156a-e1eb-5b6a-bb97-526698065277"]
+disambiguations = ["80b5fc49-ed55-5c61-b14b-3621d2aa1520", "3b0d67c5-59e4-5556-a728-26bd567f0fb1", "4f1d0cf6-88ba-59e3-814d-01450c2bf282"]
+axioms = []
+rule = "Presence from actuality at the respect of truth; maximality preserved by reflecting a being-exceedance into a truth-exceedance"
+meaning = "Second derivation of the Fourth Way's step from maximal truth to maximal being, over the grades frame (InAct, MoreIn, esse) with a supplied truth respect. Let m be maximal in truth (IsMaximumIn: weak maximality, nothing more true than it). m has truth, so by q.4 a.1 ad 3 (whatever is in act in some respect has being) m has being. If something were more a being than m, by the one-way comparison it would be more true than m, which the maximality of m excludes. So m is maximal in being. Of the actuality premise only its instance at the truth respect is used (core lemma mostTrueOfTruthOnlyWithBeing; control 5 shows that instance does not entail actuality). The full truth/being agreement of the first derivation (8542e377) is replaced by its comparative half read from being to truth; the converse comparative and the converse having-clause are not used, and the converse comparative alone with actuality does not suffice (control 4). Each premise is needed in a checked interpretation (controls 2 and 3). The new route shares the actuality premise with the quarta via's other root routes, so it adds exactly one open premise, the one-way comparison. Conditional consequence only; no premise is established."
+
+[[argument]]
+id = "The truth/being agreement entails the one-way comparison"
+theorem = "oneWayOfAsToBeingSoToTruth"
+premises = ["STMT-AS-TO-BEING-SO-TO-TRUTH"]
+conclusion = "Whatever is more a being than another is more TRUE_3 than it"
+weakening = true
+axioms = []
+rule = "Keep the right-to-left direction of the comparative biconditional"
+meaning = "Strength order registration: the full agreement says that one thing is more true than another exactly when it is more a being; its right-to-left direction is the one-way comparison. Application only; it establishes neither. Strictness: control 1."
+
+[[argument]]
+id = "Maximal truth from the one-way comparison, controls checked"
+theorem = "controls"
+premises = []
+conclusion = "Controls for maximal truth from the one-way comparison of being and truth"
+axioms = []
+rule = "Explicit finite interpretations over Bool and a three-element carrier, checked by decision"
+meaning = "Strictness, omission, converse-direction and #2190 probe controls listed in the conclusion's paraphrase. A finite countermodel shows that a premise is needed in that interpretation, not that it is false."
+
+# ---------------------------------------------------------------- relations
+
+[[relation]]
+id = "The truth/being agreement strengthens the one-way comparison"
+subject_kind = "statement"
+subject_id = "STMT-AS-TO-BEING-SO-TO-TRUTH"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "Whatever is more a being than another is more TRUE_3 than it"
+verification_result_id = "The truth/being agreement entails the one-way comparison"
+strictness_result_id = "Maximal truth from the one-way comparison, controls checked"
+note = "Same InAct, MoreIn, truth respect and esse; the weak version keeps only the comparative clause read from being to truth, dropping the converse comparative and both having-clauses. Strict: control 1 (comparatives checked irreflexive and transitive, a maximum in truth)."
+
+[[relation]]
+id = "Test by maximal truth from the one-way comparison controls, of the maximal-truth step"
+label = "Test by maximal truth from the one-way comparison controls, of the maximal-truth step"
+subject_kind = "result"
+subject_id = "1f9b3059-f06c-4034-9b74-41ff7d2740af"
+predicate = "tests"
+object_kind = "statement"
+object_id = "STMT-MOST-TRUE-IS-MOST-BEING"
+note = "Tests the maximal-truth/maximal-being conditional: it fails without the one-way comparison (control 2), without actuality (control 3) and with only the converse comparison (control 4), and it holds while either premise fails (controls 6 and 7, the #2190 probe)."
+
+[[relation]]
+id = "Test by maximal truth from the one-way comparison controls, of the one-way comparison"
+label = "Test by maximal truth from the one-way comparison controls, of the one-way comparison"
+subject_kind = "result"
+subject_id = "1f9b3059-f06c-4034-9b74-41ff7d2740af"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Whatever is more a being than another is more TRUE_3 than it"
+note = "Tests the one-way comparison: it holds where the full truth/being agreement fails (control 1, strictness) and its omission falsifies the conditional under actuality (control 2)."
+
+[[relation]]
+id = "Test by maximal truth from the one-way comparison controls, of actuality"
+label = "Test by maximal truth from the one-way comparison controls, of actuality"
+subject_kind = "result"
+subject_id = "1f9b3059-f06c-4034-9b74-41ff7d2740af"
+predicate = "tests"
+object_kind = "statement"
+object_id = "STMT-ACTUALITY-ONLY-INSOFAR-AS-BEING"
+note = "Tests actuality only insofar as being: its omission falsifies the conditional under the one-way comparison (control 3), and neither its instance at the truth respect nor the full truth/being agreement entails it (control 5)."
