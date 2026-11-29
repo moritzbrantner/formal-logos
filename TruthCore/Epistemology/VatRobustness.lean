@@ -92,6 +92,33 @@ has its own declaration and every use of the classifier goes through it. -/
 def OccurrentThoughtRespect (OccurrentThought : R → Prop) (r : R) : Prop :=
   OccurrentThought r
 
+/-! ### Names of the supplied primitives
+
+Each wrapper below only names one supplied primitive, so that its definition
+record has a declaration of its own (#2254). The premises of this module take
+the primitive directly as a parameter, so no statement type reaches these
+names; they settle nothing beyond the parameter's type. -/
+
+/-- The present window: `t` lies within the selected subject's present (the
+specious present). Primitive; `Before` is its sibling, strict precedence. -/
+def WithinPresent (Present : T → Prop) (t : T) : Prop :=
+  Present t
+
+/-- Time-indexed possession: at `t`, `x` actually has the respect `r`.
+Primitive. -/
+def HasRespectAt (HasAt : T → B → R → Prop) (t : T) (x : B) (r : R) : Prop :=
+  HasAt t x r
+
+/-- Time-indexed ability: at `t`, `x` is able to have the respect `r`, whether
+or not it has it then. Primitive. -/
+def AbleToHaveAt (CanBeAt : T → B → R → Prop) (t : T) (x : B) (r : R) : Prop :=
+  CanBeAt t x r
+
+/-- Bearer-real respect: acquiring `r` is a change in its bearer itself, not
+merely in something else (excludes Cambridge change). Primitive. -/
+def BearerRealRespect (BearerReal : R → Prop) (r : R) : Prop :=
+  BearerReal r
+
 /-- PRESENT_CHANGE_1: within the present, `x` lacks `r` at an earlier time and
 has it at a later one. Not being moved (`MovedIn`), not A-series change, and
 not the opaque general `Changes` of CHANGE_2. -/

@@ -132,6 +132,16 @@ pub fn classify(lean: &Value) -> (Status, String) {
                 text(lean, "structure")
             ),
         ),
+        "structure" | "class" | "inductive"
+            if lean.get("parameter_wrapper") == Some(&Value::Bool(true)) =>
+        {
+            (
+                Status::Primitive,
+                format!(
+                    "a {kind} predicate whose one constructor has one field applying one of its own parameters to arguments without project vocabulary: the parameter carries the meaning"
+                ),
+            )
+        }
         _ if lean.get("parameter_wrapper") == Some(&Value::Bool(true)) => (
             Status::Primitive,
             format!(
