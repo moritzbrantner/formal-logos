@@ -19,7 +19,7 @@
   ],
   "connection_plan": {
     "target_statement_id": "ec5817f6-7494-4e84-902d-a9e2beb71167",
-    "missing_bridge": "Read DivineVeracity1410.Grounds.Permitted as CONDITIONAL_PERMISSION_1 of asserting under an all-things-considered ideality standard over a speaker's situations, so that ContraryAssertionImpermissible becomes CONDITIONAL_OBLIGATION_7 of not asserting given contrary assent; the core laws then fix which profile makes its 'even for a beneficial further end' clause automatic.",
+    "missing_bridge": "Read DivineVeracity1410.Grounds.Permitted as CONDITIONAL_PERMISSION_1 of asserting under an all-things-considered ideality standard over a speaker's situations, so that the beneficial-end clause of ContraryAssertionImpermissible becomes O(not-assert | contrary assent ∩ beneficial end), with CONDITIONAL_OBLIGATION_7 a sufficient strengthening; the core laws then fix which profiles make that clause automatic.",
     "blocker": "No adapter maps the Veracity/Grounds signature to a carrier of speaker situations with a selected ideality standard; authority (CONDITIONAL_OBLIGATION_5) stays a primitive flag."
   }
 }

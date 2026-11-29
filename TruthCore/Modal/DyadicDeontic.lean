@@ -216,7 +216,12 @@ structure RetainedApplicability {ι : Type} (N : NormProfile W ι) (actual : W)
 crash both readings use the unrestricted context. After it, `ideal = true` keeps
 the unrestricted-context atc reading (CONDITIONAL_OBLIGATION_4) and `ideal = false` uses
 actual duty in the settled circumstances (CONDITIONAL_OBLIGATION_6). The two are distinct
-senses; neither redefines `RetainedDuty.Case.duty`, which stays primitive there. -/
+senses; neither redefines `RetainedDuty.Case.duty`, which stays primitive there.
+Under `ideal = true` the before and after duties are the identical proposition
+(same world, unrestricted context), so `Retention` holds by construction: the
+CONDITIONAL_OBLIGATION_4 reading cannot register the loss event, and its
+persistence is stipulated, not derived. Ability here is the case's stage-indexed
+`able` (#1035), not the profile's `feasible` continuation frame. -/
 def readCase (ideal : Bool) : RetainedDuty.Case where
   duty t a := match t, a with
     | .before, .originalReturn => AllThings retNorms retActual Set.univ returned
@@ -249,6 +254,18 @@ def exceptionRank : VW → ℕ
   | (false, _, _) => 0
 
 def exceptionStd : Ideality VW := ordering exceptionRank
+
+/-- Non-necessity witness for Sp: not asserting is best among contrary-assent
+worlds and also among contrary-assent worlds with a beneficial end, although
+no best contrary-assent world has the beneficial end. -/
+def altRank : VW → ℕ
+  | (true, false, false) => 1
+  | (true, true, false) => 2
+  | (true, true, true) => 3
+  | (true, false, true) => 5
+  | (false, _, _) => 0
+
+def altStd : Ideality VW := ordering altRank
 
 /-! ## Certificates. -/
 
@@ -338,7 +355,12 @@ def Controls : Prop :=
 unrestricted-context duty to return persists without ought-implies-can, while
 actual duty is compensation and is feasible. The witness profile meets the
 conditions, its actual world fulfils neither ideal, and the two `readCase`
-readings reproduce the #1035 tension for each single sense. -/
+readings reproduce the #1035 tension for each single sense. In the general
+clause the first two conjuncts restate the conditions `primary` and `lost`;
+derived are actual duty to compensate (by `settled`), feasible compensation (by
+`repairFeasible`) and no actual duty to return (by `success` and
+`repairFeasible`). The CONDITIONAL_OBLIGATION_4 to _6 step at the settled
+circumstances is the derived bridge of this clause. -/
 def RetainedApplication : Prop :=
   (∀ (W : Type) (ι : Type) (N : NormProfile W ι) (actual : W) (ret comp : Set W),
     RetainedApplicability N actual ret comp →
@@ -357,9 +379,15 @@ def RetainedApplication : Prop :=
     RetainedDuty.FutureCan (readCase false) .after .compensation)
 
 /-- Exception boundary for a contrary-assertion prohibition O(¬assert | contrary):
-the reduction makes it exceptionless; the ordering profile does not, and
-extends it to a beneficial-end context exactly when some ideal contrary-world
-has that end (sufficient by choice coherence; the witness lacks it). -/
+the reduction makes it exceptionless; the ordering profile does not. In the
+ordering profile, an ideal contrary-world with the beneficial end is SUFFICIENT
+for the prohibition to extend to the beneficial-end context (Sp, by choice
+coherence), and NOT NECESSARY: `altStd` extends it with no ideal contrary-world
+having the end, because it ranks not asserting best among beneficial-end
+contrary-worlds as well. The weakest dyadic reading of robustness against a
+beneficial further end is O(¬assert | contrary ∩ benefit); exceptionlessness
+is a sufficient strengthening of it. `exceptionStd` falsifies even the weak
+reading while keeping the bare prohibition. -/
 def ExceptionBoundary : Prop :=
   (∀ (W : Type) (i : Frame W) w (C A : Set W),
     COught (reduction i) w C A → ∀ D, COught (reduction i) w (C ∩ D) A) ∧
@@ -371,6 +399,9 @@ def ExceptionBoundary : Prop :=
     CPerm exceptionStd (false, false, false) (contrary ∩ benefit) asserts ∧
     ¬ CPerm exceptionStd (false, false, false) contrary benefit ∧
     ¬ Exceptionless exceptionStd (false, false, false) contrary assertsᶜ ∧
-    NonemptySel exceptionStd)
+    NonemptySel exceptionStd) ∧
+  (COught altStd (false, false, false) contrary assertsᶜ ∧
+    COught altStd (false, false, false) (contrary ∩ benefit) assertsᶜ ∧
+    ¬ CPerm altStd (false, false, false) contrary benefit)
 
 end TruthCore.Modal.DyadicDeontic

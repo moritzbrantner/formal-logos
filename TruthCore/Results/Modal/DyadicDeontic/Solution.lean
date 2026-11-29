@@ -101,7 +101,7 @@ theorem coreLaws : TruthCore.Modal.DyadicDeontic.CoreLaws :=
 /-- Unfold the finite models and decide by evaluation. -/
 macro "fin_eval" : tactic => `(tactic| (
   simp only [FreeChoice, CPerm, COught, Would, ActualDuty, AllThings, ProTanto, ordering, bestIn,
-    go, tell, returned, compensated, contrary, benefit, asserts, chis, exceptionStd,
+    go, tell, returned, compensated, contrary, benefit, asserts, chis, exceptionStd, altStd,
     chisNorms, retNorms, Bool.false_eq_true, ↓reduceIte,
     Set.subset_def, Set.mem_ofPred_eq, Set.mem_compl_iff, Set.mem_univ, Set.mem_union,
     Set.mem_inter_iff, Set.mem_empty_iff_false, true_and, forall_const]
@@ -232,7 +232,8 @@ theorem exceptionBoundary : TruthCore.Modal.DyadicDeontic.ExceptionBoundary := b
     fin_eval
   refine ⟨fun _ i w C A h D => reduction_strengthen i w C A h D,
     fun _ _ _ rank w C D A hA hD => coherent_sp _ w C D A (ordering_coherent rank) hA hD,
-    ⟨by fin_eval, hno, by fin_eval, by fin_eval, ?_, nat_nonempty _⟩⟩
+    ⟨by fin_eval, hno, by fin_eval, by fin_eval, ?_, nat_nonempty _⟩,
+    ⟨by fin_eval, by fin_eval, by fin_eval⟩⟩
   intro h
   exact hno (h benefit ⟨(true, true, true), rfl, rfl⟩)
 
