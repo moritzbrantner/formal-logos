@@ -91,6 +91,12 @@
       "from": "295c9096-50b8-4ccd-960e-f833730a0774",
       "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
       "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+    },
+    {
+      "term": "SUPPOSITUM_VERSUS_NATURE_IN_Q11",
+      "from": "6db84f4f-65fb-4837-8a2f-0887875b818e",
+      "to": "4bba06d2-6fd6-4501-ac7d-f739e6845537",
+      "statement_id": "bf422bd7-67a6-58c5-9b1f-c73e08f20b21"
     }
   ],
   "strong_version_needed": {

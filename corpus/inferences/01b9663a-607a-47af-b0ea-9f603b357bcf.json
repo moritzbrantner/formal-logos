@@ -1,0 +1,12 @@
+{
+  "id": "01b9663a-607a-47af-b0ea-9f603b357bcf",
+  "label": "Stance discipline from opposite admitted next values at every cutoff (inference)",
+  "input_statement_ids": [
+    "bdf0f9bd-0903-4db1-b3ff-747365d5e1ee"
+  ],
+  "output_statement_id": "eedb8731-8d03-4a54-ae23-09ccd058a169",
+  "rule": "Each strict forecast or policy fails on one of two admitted opposite next values; then the strict norm's self-application",
+  "meaning": "Characterization, not independent support. Next-value richness holds exactly when the discipline holds for every entitlement predicate (controls conjunct 6), so this step adds no warrant beyond its premise's own description; the chain's support for the discipline comes from step 2's premises. For a single entitlement predicate the converse fails whenever the entitled set contains some claim, forecast or policy, that fails the strict standard on some admitted history; with nothing entitled the discipline holds of every selector. The step generalizes #1808's internalDiscipline from the two fixed histories on and delayedFailure (n+1) to any two admitted opposite next values. The forecast half is #1927's exposureCertificate conjunct 2 at k = n+1; new are the policy half on the three-action payoff menu and the Norm.selfApplication packaging. No restates_conclusion marker: the #2190 marker has an existential form and this equivalence is a universal closure over the entitlement predicate (follow-up on #2190). Establishes no premise.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
