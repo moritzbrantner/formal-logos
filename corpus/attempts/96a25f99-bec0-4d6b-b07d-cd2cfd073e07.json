@@ -1,0 +1,28 @@
+{
+  "id": "96a25f99-bec0-4d6b-b07d-cd2cfd073e07",
+  "label": "Split of NECESSARY_11 into the Frame carrier and the frame box NECESSARY_17",
+  "statement_ids": [
+    "cb456382-efd6-554b-8ee4-c8fc193f876a",
+    "b5fea0e6-a058-512f-bf11-ca740ebd3f06",
+    "98bede5a-c5ff-5c26-9af0-10d526d422e2",
+    "6f474aba-fda0-57fa-8330-6246de589f63",
+    "ecc64d71-ff94-4352-80f0-3e40c6e14d65",
+    "906f9077-478e-4730-a46b-5c6ce27c62c0",
+    "32a2f51c-a630-56a0-acc3-800637c18253"
+  ],
+  "date": "2026-11-29",
+  "kind": "reading",
+  "outcome": "succeeded",
+  "summary": "Classified every use of NECESSARY_11 (declaration TruthCore.Modal.Frame, definition DEF-MODAL-FIXTURE-FRAME): 188 statement links, 56 sense-bridge entries in 49 arguments, 45 spec bridge entries, no term_senses or parameter tags. Box uses (a world-proposition at every accessible world): the T, 4, B and 5 schema statements of ModalSenseSupport, the schema-strictness control and RootClosure.RootAbsencesNecessary; they now link the new sense NECESSARY_17 (TruthCore.Modal.FrameBox.FrameNecessaryAt), and the 14 schema bridges were relabelled 11 to 17. The other links are frame vocabulary (worlds, accessibility); the 42 bridges that named NECESSARY_11 through that co-mention were dropped (the ExcludedMiddle bridge of fc46b7f9, NecessaryRootBoxK in the modal-fork arguments, NecessaryConcreteAt and similar NECESSARY_2 conclusions, frame conditions), and the tertia-via node's 3 to 11 bridge was dropped because its frame diamond reads possibility, not necessity. NECESSARY_11 is retired as not_a_meaning (#2242). Iff.rfl results in FrameBox: Holds's box clause, Kant NecessaryAt and the T schema premise unfold to FrameNecessaryAt, and GoedelGod.Box has the same value.",
+  "blocker": "The 14 remaining 17 to 2 bridges are schema premises stated with Modal.Valid and Holds, so their bound types reach neither FrameNecessaryAt nor NecessaryAt; the bridge-names-senses lint reports them as naming neither sense. Next tests: a derived bridge per schema whose type names both (for T: FrameNecessaryAt-factivity implies NecessaryAt-factivity, from onticTSchemaValid_iff and necessaryAt_iff), registered as a new argument, not an edit of the frozen Challenges. Open classification: 53 further statements use Box, Dia or possibility over a frame (modal research laws, NecessaryIfExistent, subtraction statements), mostly through GoedelGod.Box, the declaration of the sourced NECESSARY_8 and NECESSARY_10; whether they should link NECESSARY_17 (restated over FrameNecessaryAt) or whether 8, 10 and 17 are one operator needing a duplicate classification is left open.",
+  "evidence": [],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5.5",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ]
+}
