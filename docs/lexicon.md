@@ -127,6 +127,16 @@ bootstrapped, and follow these rules:
   *matter*, *privation* and *becoming*. Such a word waits for a definition
   under the existing definition rules; it gets no gloss as a stand-in.
 
+**Cross-check every new ordinary or name entry.** Before adding a batch,
+match each new `ordinary`/`name` lemma and form mechanically against every
+disambiguation `term` and `term_label` (lowercased, underscores as spaces), the
+head of every definition `term` (the text before `(`, `,` or `:`), and the
+first and last word of each multi-word definition term. An exact hit means the
+word is technical (reuse those records), gets a reviewed ordinary sibling with
+`technical_separation`, or stays untraced; it never gets a bare ordinary gloss.
+A hit on a compound's first or last word needs a look at the uses: the gloss
+must not stand in for the compound's defined sense.
+
 ## Ratchet
 
 `corpus/lexicon-allowlist.json` is generated. It grandfathers whole fields.

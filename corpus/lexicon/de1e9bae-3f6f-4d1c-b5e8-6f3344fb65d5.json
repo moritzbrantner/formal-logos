@@ -1,0 +1,10 @@
+{
+  "id": "de1e9bae-3f6f-4d1c-b5e8-6f3344fb65d5",
+  "label": "existentially receptive (technical)",
+  "lemma": "existentially receptive",
+  "class": "technical",
+  "definition_ids": [
+    "f9f58df7-d3be-4d66-b1f1-204d7049c450"
+  ],
+  "note": "The multi-word term of the C2/PGP route: x has a principle open to its being (ExistentiallyReceptive)."
+}
