@@ -1,0 +1,11 @@
+{
+  "id": "0e2f8049-76bd-47e5-9ba1-38bcb2fac59a",
+  "label": "Maximal esse causality from the common uncaused cause, identity-source ascent only",
+  "argument_id": "2a46c3b1-8485-4e7b-9d42-4f0a156b8cb8",
+  "challenge_module": "TruthCore.Results.Aquinas.DeEnte.AggregateEsseCauseIdentityAscent.Challenge",
+  "solution_module": "TruthCore.Results.Aquinas.DeEnte.AggregateEsseCauseIdentityAscent.Solution",
+  "theorem": "TruthCore.Results.Aquinas.DeEnte.AggregateEsseCauseIdentityAscent.maximalCausesOfCommonFromIdentityAscent",
+  "comparator_config": "results/0e2f8049-76bd-47e5-9ba1-38bcb2fac59a/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Maximal esse causality from the common uncaused cause, without CCR or composition' [dd09ba2e] with IdentityCauseAscent (8176a284, 'actual identity bearers exceed the actual others whose esse they cause') in place of the unrestricted causal ascent cffad050. The original applies the ascent only to the common uncaused cause e and a maximum m: both are actual, and coverage (an uncaused actual bearer has esse equal to essence) gives e's identity, so the restricted ascent suffices with the other premises unchanged. The Lean proof is the original one with those three arguments supplied. Original meaning: Non-transcription alternative support for the fixed-esse maximum principle consumed by the GOD_4 existence bundle. Compared with the existing route (common ancestry c35b1a5c, open composition b4987085, ascent cffad050, excluded middle), it uses neither CCR, population nor the composition premise: the common uncaused cause already causes each received bearer, and coverage, identity uniqueness and excluded middle make every other actual bearer received. The composition-type content is not removed but moved: premise B already requires the totality cause to cause members it reaches only through intermediaries. If nothing is received, uniqueness leaves at most one actual bearer and the principle holds vacuously. Causing stays mode-unspecified; no necessity, maximum existence or naming is concluded."
+}

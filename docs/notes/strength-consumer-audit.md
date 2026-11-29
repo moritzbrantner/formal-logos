@@ -139,7 +139,7 @@ Grouped by strong → weak statement. Within a group, arguments that share one f
 
 ### d5a94eb1 `CauseOfQualityInAnotherIsMoreSuchReading` → `CauseOfBeingIsMoreInBeing` (cffad050): 62
 
-**Re-route status (2026-11-29, [re-route section](#re-route-of-the-esse-family-d5a94eb1-2026-11-29)).** Rerouted (33): 07d16972 0acc8761 100fd420 13338e9c 18dae702 1c648123 1f42ffcd 26e368d3 2b96f446 39c30529 3eafe507 4c30239f 51fd6d58 53819d8a 5ed93bb0 661ce61d 6948b865 6c6549ae 7217cf65 732e38d5 7366a9b4 79252a71 815d22c8 827fa9cd 87dd8489 8bbe817d bc0cff0b c1834d8b c8aa7df3 d8529011 e02bea79 ef122ccf fa24c576. Still blocked by inherited legacy sense mixing (28; the eighteen that #2227 repaired are now rerouted): CAUSE 117cc323 f8992ef7; GOD 1ac60473 3e86eea5 7be49bc0; CAUSE+GOD 7ce8ad4e 93b55dd2 abccd997 beec1dc1 c80c6911 fd1f7e75; CAUSE+GOD+POTENCY 3d06eda4 44782677 57cedd02 846a7b31 aad2f961 d49eccc1; CAUSE+GOD+SERIES_OF_CAUSES 1b0b6233 87ba10fe; CAUSE+GOD+POTENCY+SERIES_OF_CAUSES 1a88e3e9 3b0f4fa5; CAUSE+GOD+SUPPOSITUM ac6c9243; CAUSE+GOD+POTENCY+SUPPOSITUM 34293f25 5d2c8320; SUPPOSITUM d6e5072d f7cff910; BEING+MAXIMAL 210019ee 528ccadd. Not registered because its conclusion is off the root routes: c473ec4b.
+**Re-route status (2026-11-29, [re-route section](#re-route-of-the-esse-family-d5a94eb1-2026-11-29)).** Rerouted (37; batch 3 adds 117cc323 d6e5072d f7cff910 f8992ef7): 07d16972 0acc8761 100fd420 13338e9c 18dae702 1c648123 1f42ffcd 26e368d3 2b96f446 39c30529 3eafe507 4c30239f 51fd6d58 53819d8a 5ed93bb0 661ce61d 6948b865 6c6549ae 7217cf65 732e38d5 7366a9b4 79252a71 815d22c8 827fa9cd 87dd8489 8bbe817d bc0cff0b c1834d8b c8aa7df3 d8529011 e02bea79 ef122ccf fa24c576. Still blocked by inherited legacy sense mixing (24; the eighteen that #2227 repaired and the four that #2243 repaired are now rerouted): GOD 1ac60473 3e86eea5 7be49bc0; CAUSE+GOD 7ce8ad4e 93b55dd2 abccd997 beec1dc1 c80c6911 fd1f7e75; CAUSE+GOD+POTENCY 3d06eda4 44782677 57cedd02 846a7b31 aad2f961 d49eccc1; CAUSE+GOD+SERIES_OF_CAUSES 1b0b6233 87ba10fe; CAUSE+GOD+POTENCY+SERIES_OF_CAUSES 1a88e3e9 3b0f4fa5; CAUSE+GOD+SUPPOSITUM ac6c9243; CAUSE+GOD+POTENCY+SUPPOSITUM 34293f25 5d2c8320; BEING+MAXIMAL 210019ee 528ccadd. Not registered because its conclusion is off the root routes: c473ec4b.
 
 - 07d16972 0acc8761 100fd420 117cc323 13338e9c 18dae702 1a88e3e9 1ac60473 1b0b6233 1c648123 1f42ffcd 210019ee 26e368d3 2b96f446 34293f25 39c30529 3b0f4fa5 3d06eda4 3e86eea5 3eafe507 44782677 4c30239f 51fd6d58 528ccadd 53819d8a 57cedd02 5d2c8320 5ed93bb0 661ce61d 6948b865 6c6549ae 7217cf65 732e38d5 7366a9b4 79252a71 7be49bc0 7ce8ad4e 815d22c8 827fa9cd 846a7b31 87ba10fe 87dd8489 8bbe817d 93b55dd2 aad2f961 abccd997 ac6c9243 bc0cff0b beec1dc1 c1834d8b c473ec4b c80c6911 c8aa7df3 d49eccc1 d6e5072d d8529011 e02bea79 ef122ccf f7cff910 f8992ef7 fa24c576 fd1f7e75: Every application of the cause-is-more-such premise, including those inside the lemmas it is passed to (godIsSimple, atMostOneMaximeEns, maximeEnsIsGodViaFullDescription, …), is at the respect esse. That is exactly CauseOfBeingIsMoreInBeing CausesIn MoreIn esse (cffad050). Evidence: trace: all APPLY (y ; x ; esse ; …).
 
@@ -346,8 +346,16 @@ An independent diff of ten copies against their originals showed only the binder
 - Seven are new root routes: `8efe604b` (sibling of `fa24c576`), `9892470b` (`e02bea79`), `bae9f518` (`7217cf65`), `42a46adc` (`18dae702`), `842c44bf` (`c1834d8b`), `492c760e` (`100fd420`) and `5793866c` (`2b96f446`). Each has exactly its original's open-leaf set.
 - The sibling of `ef122ccf` (result `10179f63`, at most one maximum in being) is placed, but it reaches the root only through transcriptions with closed premises (`transcription_closed`). It carries rule (d) closure there, not independent warrant.
 
-**Not registered (29).**
-- *Inherited sense mixing (28).* The originals still mix senses of CAUSE, GOD, POTENCY…ADOPTED, SUPPOSITUM…Q11, SERIES_OF_CAUSES, or BEING with MAXIMAL…GREATEST, without a sense bridge (grouped in the re-route status above). #2227 records the missing pieces: a GOD_4 → GOD_2 statement, a GOD_2 naming declaration, a split or reclassification of CAUSE_1/CAUSE_2, per-sense POTENCY statements, and SUPPOSITUM, SERIES_OF_CAUSES and BEING not yet examined. They are grandfathered in `corpus/sense-index-allowlist.json`, which may only shrink, so a new argument with the same statements fails `truth check`.
+**Batch 3 (2026-11-29, after #2243).** Sense-mixing batch 2 (#2243) gave four more originals CAUSE or SUPPOSITUM bridges and took them off the allowlist: `117cc323`, `f8992ef7`, `d6e5072d` and `f7cff910`.
+- Their Lean copies already exist in `MoreInBeingReroute`, but that module's Challenge is frozen. So a new module, `MoreInBeingRerouteB` (spec `specs/more-in-being-reroute-b.toml`), restates the four copies and proves each by applying it.
+- The siblings take their senses and bridges from the originals' current records.
+- Each is verified by Comparator and NanoDa and bound by bind-check. The statement-level check passes for all four: same statement, weaker binder at the same `esse` instance, and no mention of d5a94eb1.
+- No restatement marker applies (#2190), and the originals are unmarked.
+- The six GOD wrapper results of #2243 (`specs/summa-god-application.toml`) are untouched.
+- Frontier on main `a320ec4bd`: routes go from 41 to 42, and routes with d5a94eb1 as an open leaf from 38 to 39. The new route `c285984d` (sibling of `d6e5072d`) has its original's open-leaf set. `frontier-diff` adds 3 support alternatives, with no premise status change.
+
+**Not registered (25 after batch 3).**
+- *Inherited sense mixing (24).* The originals still mix senses of CAUSE, GOD, POTENCY…ADOPTED, SUPPOSITUM…Q11, SERIES_OF_CAUSES, or BEING with MAXIMAL…GREATEST, without a sense bridge (grouped in the re-route status above). #2227 records the missing pieces: a GOD_4 → GOD_2 statement, a GOD_2 naming declaration, a split or reclassification of CAUSE_1/CAUSE_2, per-sense POTENCY statements, and SUPPOSITUM, SERIES_OF_CAUSES and BEING not yet examined. They are grandfathered in `corpus/sense-index-allowlist.json`, which may only shrink, so a new argument with the same statements fails `truth check`.
   - This mixing does not come from d5a94eb1: cffad050 takes the same CAUSE_2 sense.
   - The Lean copies exist as helpers. Registering them needs the sense bridges, which are separate research.
 - *Off the root routes (1).* The sibling of `c473ec4b` (GOD_4 is SIMPLE_4): its conclusion does not reach the root, so a new result fails the placement gate. The original is in the unplaced backlog. The copy remains a helper of the registered stage-two siblings.
@@ -393,9 +401,30 @@ An independent diff of ten copies against their originals showed only the binder
   - Positively: a stating claim for the esse instance, or establishment of its derivation's premises. Either would let routes stop at cffad050 instead of d5a94eb1.
 
 **Warnings.**
-- The 33 originals record `strong_version_needed` "Rerouted …", naming their sibling. The d5a94eb1 strength warning now lists 29 arguments: the 28 still blocked and `c473ec4b`.
+- The 37 originals record `strong_version_needed` "Rerouted …", naming their sibling. The d5a94eb1 strength warning now lists 25 arguments: the 24 still blocked and `c473ec4b`.
+- The pair cffad050 → IdentityCauseAscent (`8176a284`) remains a `truth check` warning for 30 arguments whose use sites are not yet classified: the 22 siblings of the later batches (18 + 4), the six SummaGod wrappers of #2243 that apply siblings, and `dd09ba2e` (AggregateEsseCause) and `f4df2153` (MaximalFromEsseSource).
 - Each sibling records, for the weak version's own strength pair cffad050 → IdentityCauseAscent (8176a284), why that further restriction cannot be used: no q.3 a.4 Profile, and the cause's esse–essence identity is not supplied at the use sites.
 - The siblings inherit the originals' other weak-suffices pairs (d9fad785, 64498e7e, f8ba2429, ee4ab504, 3b2d2d46, d7741cdc, 957a71fe) as warnings, which are queued for those families.
+
+## cffad050 over IdentityCauseAscent (8176a284): classification (2026-11-29)
+
+`truth check` listed 30 arguments that use cffad050 without a `strong_version_needed` reason for the weaker IdentityCauseAscent (8176a284). That weaker version is stated over a q.3 a.4 Profile and lets only actual causes whose esse is their essence ascend. A Lean trace of every application of the cffad050 hypothesis gave the use sites (attempt `ca60e84a`).
+
+**Needed (28).** Each argument records the sites and the reason.
+- *No Profile and no esse or essence functions (10):* `29ae7549` `2df1475c` `4d8d85b4` `6e457455` `74566daf` `7d3cdc2e` `9892470b` `e6585d8c`, and #2257's `f710c690` `fdee05dd`.
+  - The restriction cannot be stated over these theorems' `CausesIn`, `MoreIn` and `esse`.
+  - The sites are one maximum as the cause of another (AtMostOneMaximeEns), an arbitrary uniting cause (GodIsSimple), an arbitrary cause of a maximum (MaximalBeingCauseExclusion), or a being simply prior to the maximum (FirstMoverIsFirstBeing).
+- *esseOf and essenceOf but no Profile (18):* `2cc6bedc` `304de597` `35c9e301` `42a46adc` `492c760e` `5793866c` `5b0068dc` `842c44bf` `b2b86305` `bae9f518` `fe5b6e4b`, the SummaGod wrappers `46601711` `694023e2` `81ac939d` `a342c95a` `be827fa6`, and #2257's `c285984d` `ac92d69d`.
+  - Every one applies the ascent in GodIsSimple.godIsSimple to an arbitrary uniting cause c of a candidate assumed composite. `CompositeHasAUnitingCauseReading` gives only `∃ c, c ≠ x ∧ CausesIn c x esse`.
+  - c is actual: all 18 have preexistence (`64498e7e`) as a premise, and the candidate's maximality makes it actual. But no premise supplies c's esse–essence identity, which the weak version requires of the cause.
+  - Their other sites (two maxima, two GOD_4 candidates, a candidate and the maximum) are not needed to decide the classification.
+- The four #2257 siblings get their reasons in that PR's spec.
+
+**Weak suffices, re-routed (2).**
+- `f4df2153` (MaximalFromEsseSource): the existing sibling `0609389b` (result `47efe91a`) already proves the same conclusion from 8176a284 with the other premises unchanged.
+- `dd09ba2e` (AggregateEsseCause): the ascent is applied only at (e, m). Here e is the common uncaused cause, both e and m are actual, and coverage gives e's esse–essence identity. A new sibling, `AggregateEsseCauseIdentityAscent.maximalCausesOfCommonFromIdentityAscent` (spec `specs/aggregate-esse-cause-identity-ascent.toml`), is the original proof with those three arguments supplied.
+  - A statement-level check finds every other binder and the conclusion definitionally equal, and the weak binder at the original's `p.CausesIn`, `MoreIn` and `p.esse`.
+  - It adds one support alternative for da09703b and changes no route.
 
 ## Re-pinned bundle-audit rows
 

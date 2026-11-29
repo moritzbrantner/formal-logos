@@ -1,14 +1,13 @@
 {
   "id": "aa8fb5ca-a8ad-4ab6-a142-8399a91782d5",
-  "label": "Every TRUE_4 robustly apt sentence is TRUTH_APT_1",
-  "paraphrase": "Open, unattributed bridge (#1558): every sentence that is robustly truth-apt (DEF-TRUTH-ROBUST, the van Roojen readings' RobustlyTruthApt) is apt for truth in the neutral sense of O'Connor's gloss, the kind of sentence that can be true or false (DEF-TRUTH-VALUE, TRUTH_APT_1). Robust aptness is a kind of aptitude. Only this direction: an apt sentence need not be robustly apt. It carries O'Connor's denial of aptitude to a denial of robust aptness, so that his column answers the robust error and disagreement questions.",
+  "label": "Every TRUTH_APT_4 robustly apt sentence is TRUTH_APT_1",
+  "paraphrase": "Open, unattributed bridge (#1558): every sentence that is robustly truth-apt (TRUTH_APT_4, the van Roojen readings' RobustlyTruthApt) is apt for truth in the neutral sense of O'Connor's gloss, the kind of sentence that can be true or false (DEF-TRUTH-VALUE, TRUTH_APT_1). Robust aptness is a kind of aptitude. Only this direction: an apt sentence need not be robustly apt. It carries O'Connor's denial of aptitude to a denial of robust aptness, so that his column answers the robust error and disagreement questions.",
   "lean_declaration": "TruthCore.Metaethics.RobustAptnessIsAptitude",
   "definition_ids": [
-    "543c2ef3-ff28-55bd-8442-1906661502bc",
+    "2fb94648-6e37-4aa6-99a9-5d8fb577061a",
     "b83ce6c8-65a0-5006-a68c-250addcf1eac"
   ],
   "disambiguation_ids": [
-    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
     "8e55e523-3436-5f78-a43a-85d1233db2c5"
   ]
 }

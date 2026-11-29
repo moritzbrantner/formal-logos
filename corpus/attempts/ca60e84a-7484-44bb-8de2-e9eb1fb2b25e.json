@@ -1,0 +1,25 @@
+{
+  "id": "ca60e84a-7484-44bb-8de2-e9eb1fb2b25e",
+  "label": "Classification of cffad050 consumers against its identity-source restriction IdentityCauseAscent",
+  "statement_ids": [
+    "cffad050-e86d-48b8-b04b-be47fcc1352d",
+    "8176a284-769b-4ed0-b90b-ff655b7fd864"
+  ],
+  "date": "2026-11-29",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Classified the 30 arguments that truth check listed for cffad050 over IdentityCauseAscent (8176a284) (docs/notes/strength-consumer-audit.md, section on that pair). A Lean trace of every application of the cffad050 hypothesis gave the use sites. 28 need cffad050, with a per-argument reason. (a) Ten theorems have no Profile and no esse or essence functions, so the restriction cannot be stated: their sites are AtMostOneMaximeEns (one maximum as the cause of another), MaximalBeingCauseExclusion (an arbitrary cause of a maximum), FirstMoverIsFirstBeing (a being simply prior to the maximum) or GodIsSimple (an arbitrary uniting cause). (b) Eighteen theorems have esseOf and essenceOf but no Profile, and all apply the ascent in GodIsSimple.godIsSimple to an arbitrary uniting cause c of a candidate assumed composite; c is actual by preexistence (64498e7e, a premise of all 16 on this branch and of c285984d and ac92d69d) and the candidate's maximality, but no premise supplies c's esse–essence identity, which the weak version requires of the cause. The 6 SummaGod wrappers reach the same sites through their siblings. Four of the 28 are the siblings of PR #2257 (f710c690, fdee05dd, c285984d, ac92d69d), whose reasons go into that spec. Two are weak-suffices and are re-routed: f4df2153 by the existing sibling 0609389b (result 47efe91a), and dd09ba2e by a new sibling, AggregateEsseCauseIdentityAscent.maximalCausesOfCommonFromIdentityAscent, which applies the restricted ascent at (e, m), where e is the common uncaused cause, both are actual and coverage gives e's identity. The new route adds one support alternative for da09703b; no root route changes (41 routes, 38 with d5a94eb1 as an open leaf, 0 with cffad050 or 8176a284).",
+  "evidence": [
+    "0e2f8049-76bd-47e5-9ba1-38bcb2fac59a",
+    "47efe91a-7ac9-445b-b99c-91c36acf7903"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ]
+}

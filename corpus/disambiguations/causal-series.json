@@ -16,7 +16,17 @@
       "id": "1f94774f-4c51-4448-bcf7-898a40648a95",
       "label": "SERIES_OF_CAUSES_1",
       "definition_id": "c9798301-e990-5ca2-a36e-6b11f76206c1",
-      "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.NoInfinitePerSeMoverSeriesReading"
+      "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.NoInfinitePerSeMoverSeriesReading",
+      "lean_parameters": [
+        {
+          "declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.NoInfinitePerSeMoverSeriesReading",
+          "parameter": "MovesAsMoved"
+        },
+        {
+          "declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.PerSeMoverLinkIsPerSeCauseLinkReading",
+          "parameter": "MovesAsMoved"
+        }
+      ]
     },
     {
       "id": "ec59040a-e849-4b6f-b370-1dcba48bc686",
@@ -27,7 +37,17 @@
       "id": "be30bf4e-59fd-43b8-8c85-905ec7c86387",
       "label": "SERIES_OF_CAUSES_3",
       "definition_id": "4a101a4c-12de-53c8-80c6-de7a523ea9d9",
-      "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.SecondEfficientCausesCauseOnlyAsCausedReading"
+      "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.SecondEfficientCausesCauseOnlyAsCausedReading",
+      "lean_parameters": [
+        {
+          "declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.SecondEfficientCausesCauseOnlyAsCausedReading",
+          "parameter": "CausesAsCaused"
+        },
+        {
+          "declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.PerSeMoverLinkIsPerSeCauseLinkReading",
+          "parameter": "CausesAsCaused"
+        }
+      ]
     },
     {
       "id": "4455d83d-d0be-4361-9a14-8e59dcc46eaf",

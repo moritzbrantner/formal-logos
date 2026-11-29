@@ -1,0 +1,33 @@
+{
+  "id": "2fb94648-6e37-4aa6-99a9-5d8fb577061a",
+  "label": "TRUTH_APT_4, in the robust sense: RobustlyTruthApt φ: φ is apt for TRUE_4 truth and falsity",
+  "term": "truth-apt, in the robust sense (Lean `RobustlyTruthApt` in the van Roojen readings)",
+  "definition": "`RobustlyTruthApt φ`: φ is apt for truth and falsity as a substantive property (TRUE_4, DEF-TRUTH-ROBUST): it states how things are, so it is true when it represents things as they are and false when it does not, and its truth conditions are substantial ('robust truth or falsity', 'apt for robust truth and falsity', SEP §1.1 and preamble). This is the predicate the realist asserts and the quasi-realist denies of moral sentences. It is aptness, not truth: a robustly truth-apt sentence may be false. It is neither minimal aptness (DEF-MINIMAL-TRUTH-APTNESS, TRUTH_APT_3), which needs only assertoric surface and disciplined use, nor neutral aptitude (DEF-TRUTH-VALUE, TRUTH_APT_1), O'Connor's 'the kind of sentence that can be true or false'. No definition relates these senses. That every robustly truth-apt sentence can be true or false is the open bridge aa8fb5ca (TRUTH_APT_4 to TRUTH_APT_1, that direction only); that whatever is minimally truth-apt is robustly truth-apt is the open collapse premise STMT-NO-ROBUST-TRUTH-APTNESS-BEYOND-MINIMAL.",
+  "basis": "stipulative",
+  "claim_ids": [
+    "dfa6d630-ae82-522d-a03d-34c84e085a0f",
+    "b48ea9aa-b8d1-58af-96a7-06d8259fe712"
+  ],
+  "note": "Split from DEF-TRUTH-ROBUST (TRUE_4) in #2218. That record defines robust truth, a property of sentences; the van Roojen readings' `RobustlyTruthApt` was linked there although it is aptness for that truth, so a passage between it and neutral aptitude (TRUTH_APT_1) was a passage between two terms, which the sense index cannot check (#1558). The SEP entry uses the phrases cited above but does not define robust truth-aptness; that it adds representation of how things are follows DEF-TRUTH-ROBUST's stipulation. A pinned definition of truth-aptness from the minimalism debate (Wright, Boghossian, Divers and Miller) would source it.",
+  "lean_declaration": "TruthCore.Metaethics.RobustTruthAptness.RobustlyTruthApt",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "RobustlyTruthApt φ: the sentence φ is apt for truth and falsity as a substantive property; it has substantial truth conditions, so it is true when it represents things as they are and false when it does not. A predicate of sentences, relative to the sentence type of the reading that takes it as a parameter.",
+    "examples": [
+      "On the realist reading the entry reports, 'murder is wrong' is robustly truth-apt: it represents a moral fact, truly or falsely.",
+      "'Snow is white' is robustly truth-apt on any representational view of truth."
+    ],
+    "exclusions": [
+      "Being true: a robustly truth-apt sentence may be false.",
+      "Minimal truth-aptness (TRUTH_APT_3): assertoric surface and disciplined use, which the quasi-realist grants to moral sentences while denying robust aptness.",
+      "Neutral aptitude (TRUTH_APT_1): being the kind of sentence that can be true or false, without saying in which sense of truth.",
+      "Imperatives and expressions of attitude, on the emotivist reading."
+    ],
+    "open_obligations": [
+      "That robust aptness is a kind of neutral aptitude (TRUTH_APT_4 to TRUTH_APT_1) is the open bridge aa8fb5ca; bridgeOmissionControl shows it can fail.",
+      "That minimal aptness is robust aptness is the open collapse premise STMT-NO-ROBUST-TRUTH-APTNESS-BEYOND-MINIMAL; quasi-realism denies it for moral sentences.",
+      "How robust aptness relates to robust truth itself (TRUE_4) is stated only in prose: no Lean declaration of TRUE_4 exists.",
+      "The declaration is nominal for now: no statement type reaches it. The readings take their own `RobustlyTruthApt` binder, which carries this sense only through parameter tags, and a tag changes no binding, so bind-check cannot see the sense and an argument declaring term_senses TRUTH_APT_4 would fail. The sense index checks the robust/neutral split through definition links. An adapter in which the readings take `R : RobustTruthAptness Sentence` and use `R.RobustlyTruthApt` would let their types reach it (#2246)."
+    ]
+  }
+}
