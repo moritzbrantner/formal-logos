@@ -462,6 +462,7 @@ public import TruthCore.Results.Causality.SupertaskOscillation.Solution
 public import TruthCore.Results.Causality.SupertaskStableEndpoint.Solution
 public import TruthCore.Results.Causality.SupertaskUnitCostDiverges.Solution
 public import TruthCore.Results.Causality.SupertaskUrnPointwise.Solution
+public import TruthCore.Results.Causality.SuppliedInference.Solution
 public import TruthCore.Results.Causality.SupplierAuditCertificates.Solution
 public import TruthCore.Results.Causality.SupplierAuditLikelihood.Solution
 public import TruthCore.Results.Causality.SupplierAuditVisibility.Solution

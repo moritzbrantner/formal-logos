@@ -1,0 +1,11 @@
+{
+  "id": "03ef1cfa-bd4e-4e97-a2bc-279007115e87",
+  "label": "Trace source-supplied constitution while retaining the recipient's operation",
+  "argument_id": "5d35f613-0b45-48ab-90d3-dda5e0c52fce",
+  "challenge_module": "TruthCore.Results.Causality.SuppliedInference.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SuppliedInference.Solution",
+  "theorem": "TruthCore.Results.Causality.SuppliedInference.constitution",
+  "comparator_config": "results/03ef1cfa-bd4e-4e97-a2bc-279007115e87/comparator.json",
+  "status": "solution-present",
+  "description": "The source supplies constitution and premises, and its productive paths reach the selected comparison and conclusion. Both actual records are coherent. A last-step path analysis distinguishes using the comparison from bypassing it, while cause-of-esse, occurrences and the source's productive coverage stay fixed. The recipient's constitutive role is supplied by the model and is not promoted to an independently efficient input. Neither totality in the preservation premise nor the purity or realization of intellectual apprehension is proved. The inherited actual necessary root facts are reused unchanged."
+}

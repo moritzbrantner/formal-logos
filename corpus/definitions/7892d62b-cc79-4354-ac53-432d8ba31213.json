@@ -1,0 +1,9 @@
+{
+  "id": "7892d62b-cc79-4354-ac53-432d8ba31213",
+  "label": "Source coverage of every event in a supplied process",
+  "term": "source coverage of a recipient process",
+  "definition": "SourceCovers F w m g requires that g exists at w and that each event occurring in the actual exercise either belongs to g or belongs to a recipient existing at w whose esse g causes and is reached by a nonempty actual productive contributor path from an event of g. Cause-of-esse is the unchanged shared CausalityFrame relation; the path uses ExerciseContribution.Step. Both are required at the same recipient.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SuppliedInference.SourceCovers",
+  "note": "This is a selected coverage criterion, not a definition of efficient totality, adequate explanation or intellectual possession. It includes the recipient constitution among the events to be accounted for. Productive contributors and constitutive enablers are different supplied roles; neither covariance nor event occurrence classifies them. No transitivity of cause-of-esse is inferred. Actual application of the frame, bearer map and productive records remains open. See docs/notes/supplied-inference-and-intellect.md."
+}

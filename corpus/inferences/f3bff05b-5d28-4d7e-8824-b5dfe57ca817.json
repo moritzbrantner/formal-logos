@@ -1,0 +1,10 @@
+{
+  "id": "f3bff05b-5d28-4d7e-8824-b5dfe57ca817",
+  "label": "Trace source-supplied constitution while retaining the recipient's operation (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "f0278a5d-463f-449c-85d0-682946eb00e7",
+  "rule": "Compose actual contributor paths and distinguish their bearers from their productive source",
+  "meaning": "The source supplies constitution and premises, and its productive paths reach the selected comparison and conclusion. Both actual records are coherent. A last-step path analysis distinguishes using the comparison from bypassing it, while cause-of-esse, occurrences and the source's productive coverage stay fixed. The recipient's constitutive role is supplied by the model and is not promoted to an independently efficient input. Neither totality in the preservation premise nor the purity or realization of intellectual apprehension is proved. The inherited actual necessary root facts are reused unchanged.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

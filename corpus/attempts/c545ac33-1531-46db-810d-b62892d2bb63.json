@@ -1,0 +1,43 @@
+{
+  "id": "c545ac33-1531-46db-810d-b62892d2bb63",
+  "label": "Source-supplied recipient constitution and the preservation of intellectual perfection",
+  "statement_ids": [
+    "191395d0-e3ac-4aea-bff5-77dd437993b9",
+    "44e39691-9c30-4d4e-8a7d-254f18a3ec97"
+  ],
+  "date": "2026-11-29",
+  "kind": "derivation",
+  "outcome": "blocked",
+  "summary": "Continued PR-2249 independently from main a320ec4. The new SuppliedInference protocol composes the existing truth-preserving recommendation with mediated and bypass routing: whole natural response functions agree while recommendation-port interventions distinguish the active route. The constitution certificate reuses the actual necessary source frame and actual exercise/contributor machinery. Every occurring recipient event, including constitution and comparison, traces to the source, while the recipient owns the selected processing and its immediate conclusion input. Constitution is an enabler in the stipulated records, not a productive contributor. Source coverage is not identified with the canonical Total parameter, and lack of this finite processing mode at the source is not lack of intellectual perfection. Existing subjectGroundedApprehensionPreserved supplies the conditional intellectual-preservation application; no duplicate theorem or new unconditional intellect route is claimed. Strongest affirmative causal-adequacy warrant and the source-owned manifestation/recipient-realization rival remain explicit. Mathematical content interpretation and actual cognitive realization are separate. No simplicity-based exclusion, will-versus-chance reopening, merge or reconciliation.",
+  "blocker": "The rule-processing implementation and source coverage do not supply a mode-neutral criterion for genuine subject-owned apprehension. To advance the intellectual route, warrant why adequate total production must preserve that same positive cognitive content in the source rather than realize it through a wholly source-supplied recipient constitution. To advance the rival, substantiate how its constitution realizes determinate intentional grasp, not just externally interpreted correct processing. The direct causal-adequacy commitment remains a legitimate support option; the finite diagnostic is not a metaphysical counterexample to it.",
+  "evidence": [
+    "5ac90bb6-aa98-4892-9aff-f157cb15feac",
+    "03ef1cfa-bd4e-4e97-a2bc-279007115e87",
+    "PR-2249"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-11-29",
+    "statement_ids": [
+      "191395d0-e3ac-4aea-bff5-77dd437993b9",
+      "44e39691-9c30-4d4e-8a7d-254f18a3ec97"
+    ],
+    "scope": "Source-supplied inferential constitution, efficient-totality scope and same-positive-content preservation; no simplicity or will-versus-chance argument.",
+    "assessment": "The concrete rule-processing and source-coverage tests clarify how a recipient-owned operation can fall wholly within the modeled source account without belonging to the source. They neither realize genuine apprehension nor exclude its higher source mode, and therefore do not refute intellectual-perfection preservation. The strongest noncognitive account retains source-owned manifestation with recipient-owned realization; its semantic application is open. The affirmative causal-adequacy principle retains its direct rationale but is not derived from productive coverage. No new comparative victory or unconditional route to 29818edd is established.",
+    "next_test": "Identify a mode-neutral realization criterion for the same positive content of apprehension in one supported cognitive act, then test whether a wholly source-supplied recipient constitution satisfies it without source-owned apprehension. A new source-noesis switch, correct output circuit or renamed preservation condition would not discriminate.",
+    "note": "docs/notes/supplied-inference-and-intellect.md#surviving-rival-and-the-precise-blocker",
+    "reviewed_revision": "76f219fcd23ac709dc4fe2d530c7294150d932c7",
+    "review": "unreviewed",
+    "publication": "unpublished",
+    "evidence": "Proposed bounded outcome; independent semantic challenge and final binding/Comparator/NanoDa verification pending. The two Solution theorems compile.",
+    "supersedes": "None. Extends PR-2249 and earlier source-intellect controls without replacing their assessments or integrating their unmerged changes."
+  }
+}
