@@ -1,6 +1,6 @@
 {
   "id": "08773c5f-0f9f-561d-94e6-6912ca9966c4",
-  "label": "In the specified Bool setting, the implication from broad to distinct CAUSE_2 is vacuously true…",
+  "label": "In the specified Bool setting, the implication from broad to distinct CAUSE_6 is vacuously true…",
   "legacy_id": "STRENGTH-CAUSE-NON-RESTATEMENT-CONTROL",
   "premise_statement_ids": [],
   "conclusion_statement_id": "f8ce97fe-1ebb-54dc-b96e-26cf9612b823",

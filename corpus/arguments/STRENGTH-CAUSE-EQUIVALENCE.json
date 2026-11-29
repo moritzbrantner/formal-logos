@@ -1,6 +1,6 @@
 {
   "id": "c64a25ba-8890-538a-9f83-33ed4e6b6895",
-  "label": "For every shared entity type with decidable equality, generation predicate and CAUSE_2 relation…",
+  "label": "For every shared entity type with decidable equality, generation predicate and CAUSE_6 relation…",
   "legacy_id": "STRENGTH-CAUSE-EQUIVALENCE",
   "premise_statement_ids": [],
   "conclusion_statement_id": "2e32e30c-d88d-5695-ae86-41f21b459966",

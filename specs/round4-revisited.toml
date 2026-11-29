@@ -499,8 +499,8 @@ object_id = "cc0f7879-dba8-5b47-ab8d-3905d1e518a6"
 note = "Tests omitting this premise in the encoded compositionsFromConstituents argument, with the other premises retained and the conclusion false in each corresponding control."
 
 [[relation]]
-id = "Test by Finite interpretations for the nine derivations of round for Every NECESSARY_1 being i (1)"
-label = "Test by Finite interpretations for the nine derivations of round for Every NECESSARY_1 being i (1)"
+id = "Test by Finite interpretations for the nine derivations of round for Every NECESSARY_3 being i (1)"
+label = "Test by Finite interpretations for the nine derivations of round for Every NECESSARY_3 being i (1)"
 subject_kind = "result"
 subject_id = "9b1c8d31-2458-5ece-9902-ea7dd0371d6c"
 predicate = "tests"

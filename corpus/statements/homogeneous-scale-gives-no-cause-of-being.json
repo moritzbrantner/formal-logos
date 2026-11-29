@@ -1,6 +1,6 @@
 {
   "id": "a3e0cd2b-94db-52b2-a187-da1377b22117",
-  "label": "Formal fact: a homogeneous scale of BEING_1 with a greatest element does not yield that the maximum…",
+  "label": "Formal fact: a homogeneous scale of BEING_3 with a greatest element does not yield that the maximum…",
   "legacy_id": "STMT-HOMOGENEOUS-SCALE-GIVES-NO-CAUSE-OF-BEING",
   "paraphrase": "Formal fact: a homogeneous scale of being with a greatest element does not yield that the maximum causes the being of the others; and a homogeneous scale, the broad genus principle and Aristotle's cause-is-more-such principle hold together with a maximum in being.",
   "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.HomogeneousScaleGivesNoCauseOfBeing",

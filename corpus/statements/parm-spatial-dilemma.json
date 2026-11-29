@@ -1,6 +1,6 @@
 {
   "id": "09cbec38-b5a3-5e2b-989e-daa3dbb195d5",
-  "label": "Every PARTICIPATION_3 is either allocation of the whole FORM_1 to a bearer or allocation of one of…",
+  "label": "Every PARTICIPATION_1 is either allocation of the whole FORM_1 to a bearer or allocation of one of…",
   "legacy_id": "STMT-PARM-SPATIAL-DILEMMA",
   "paraphrase": "Every participation is either allocation of the whole Form to a bearer or allocation of one of its proper constituents. This is the spatial dilemma under examination, not a definition of participation.",
   "lean_declaration": "TruthCore.Greek.Plato.Parmenides.ParticipationChallenges.SpatialDilemma",

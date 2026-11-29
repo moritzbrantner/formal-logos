@@ -1,6 +1,6 @@
 {
   "id": "543c2ef3-ff28-55bd-8442-1906661502bc",
-  "label": "TRUE_2, in the robust sense: Truth as a substantive property: a sentence is TRUE_2 when it…",
+  "label": "TRUE_4, in the robust sense: Truth as a substantive property: a sentence is TRUE_4 when it…",
   "legacy_id": "DEF-TRUTH-ROBUST",
   "term": "true, in the robust sense",
   "definition": "Truth as a substantive property: a sentence is true when it represents things as they are, and only sentences that state how things are (truth-apt sentences) can be true. O'Connor's 'no truth value: not the kind of sentence that can be true or false' denies moral statements aptitude for truth in the neutral sense of DEF-TRUTH-VALUE; it reaches robust truth-aptness only through the explicit, open bridge aa8fb5ca (every robustly truth-apt sentence can be true or false, #1558); `Holds` in the emotivism results is truth in this sense. In the van Roojen readings, `RobustlyTruthApt φ` is aptness for truth in this sense: 'robust truth or falsity', 'substantial truth conditions' (SEP §1.1), as opposed to minimal truth-aptness (DEF-MINIMAL-TRUTH-APTNESS).",

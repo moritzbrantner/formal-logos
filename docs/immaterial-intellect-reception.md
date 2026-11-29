@@ -1966,7 +1966,7 @@ earlier standing statement, its first standing statement is marked as such.
   rival denies even the two predicates, so this observation moves no burden.
 - **`3c468121`**: `∀ c x, IsNecessary Possible IsAt x → CausesIn c x esse →
   CausesNecessityOf c x`. `IsNecessary` is `¬ Possible (not being)` with
-  `Possible` primitive (NECESSARY_1, `DEF-NECESSARY-BEING`); there is no
+  `Possible` primitive (NECESSARY_3, `DEF-NECESSARY-BEING`); there is no
   actuality guard. `CausesNecessityOf` is a separate primitive relation.
   `CausesIn` is CAUSE_2 (`DEF-CAUSE-OF-PERFECTION`).
 - **`30a8373c`**: `∀ x, Creature x → InAct x r → CausesIn p x r`, for one

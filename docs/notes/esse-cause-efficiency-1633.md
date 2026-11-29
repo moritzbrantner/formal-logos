@@ -394,7 +394,7 @@ formal status changes. [Assessment record](../../corpus/attempts/c7445224-d3aa-4
   (`4d6a0f0e`) is efficient causation by the thing's own quiddity.
 - CORRUPTIBLE_INCORRUPTIBLE_1 (`051fe0e7`, DISAMB `ed4f1f3f`):
   `IncorruptibleSimply` is `¬ CanFailToBe x esse`, failing to be in substance
-  only. NECESSARY_1/NECESSARY_3 (`d77ab971`, DISAMB `83264cf5`): `IsNecessary`
+  only. NECESSARY_3 (`d77ab971`, DISAMB `83264cf5`): `IsNecessary`
   is `¬ Possible (fun t => ¬ IsAt x t)` with `Possible` a parameter; the
   temporal step "quod possibile est non esse, quandoque non est" is a separate
   statement (`WhatCanNotBeSometimeIsNotReading`) and is not imported here.

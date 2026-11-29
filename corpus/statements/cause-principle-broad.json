@@ -1,6 +1,6 @@
 {
   "id": "915e3df5-0975-5461-9fd6-83094ab526f3",
-  "label": "Anything that comes to be has some CAUSE_2",
+  "label": "Anything that comes to be has some CAUSE_6",
   "legacy_id": "STMT-CAUSE-PRINCIPLE-BROAD",
   "paraphrase": "Anything that comes to be has some cause.",
   "lean_declaration": "TruthCore.Greek.Plato.Timaeus.CausePrinciple",
