@@ -6,5 +6,5 @@
   "forms": [
     "circuits"
   ],
-  "gloss": "A closed path through which something flows, such as an electric circuit."
+  "gloss": "A network of connected elements through which something passes or is computed: a closed path for a flow, such as an electric circuit, or an open feed-forward model in which inputs pass through gates to a receiver, such as a Boolean contributor/enabler circuit."
 }
