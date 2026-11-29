@@ -12,34 +12,34 @@ disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]
 id = "STMT-ONTIC-T-SCHEMA"
-label = "T schema: whatever is NECESSARY_2 (box of the route's frame) is true"
+label = "T schema: whatever is NECESSARY_17 (the frame box; NECESSARY_2 is its existence case) is true"
 lean = "OnticTSchemaValid"
-paraphrase = "OPEN modal principle, attribution deferred: the T schema 'necessarily p implies p' is valid on the route's modal frame (worlds = complete possible histories): for every proposition (every valuation of the sentence letter) and every world, if p holds at every world accessible from it, p holds there. The box is the frame's box, the same box as the route's NECESSARY_2 box-existence. By the T correspondence it is equivalent to reflexivity of the frame."
-definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-MODAL-STANDARD-T-D-CORRESPONDENCE", "DEF-KANT-MODAL-NECESSITY"]
+paraphrase = "OPEN modal principle, attribution deferred: the T schema 'necessarily p implies p' is valid on the route's modal frame (worlds = complete possible histories): for every proposition (every valuation of the sentence letter) and every world, if p holds at every world accessible from it, p holds there. The box is the frame box NECESSARY_17; the route's NECESSARY_2 box-existence is that box applied to one individual's existence. By the T correspondence it is equivalent to reflexivity of the frame."
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "DEF-MODAL-STANDARD-T-D-CORRESPONDENCE", "DEF-KANT-MODAL-NECESSITY"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]
 id = "STMT-ONTIC-4-SCHEMA"
-label = "4 schema: whatever is NECESSARY_2 is necessarily NECESSARY_2 on the route's frame"
+label = "4 schema: whatever is NECESSARY_17 on the route's frame is NECESSARY_17-ly NECESSARY_17"
 lean = "Ontic4SchemaValid"
 paraphrase = "OPEN modal principle, attribution deferred: the 4 schema 'necessarily p implies necessarily necessarily p' (Lemmon-Scott convergence formula 0 1 2 0) is valid on the route's modal frame, for every proposition and world. By the 4 correspondence it is equivalent to transitivity of the frame."
-definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-MODAL-HIJK-CONVERGENCE", "DEF-KANT-MODAL-NECESSITY"]
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "DEF-MODAL-HIJK-CONVERGENCE", "DEF-KANT-MODAL-NECESSITY"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]
 id = "STMT-ONTIC-B-SCHEMA"
-label = "B schema: whatever is true is NECESSARY_2-ly possible on the route's frame"
+label = "B schema: whatever is true is NECESSARY_17-ly possible on the route's frame"
 lean = "OnticBSchemaValid"
 paraphrase = "OPEN modal principle, attribution deferred: the B schema 'p implies necessarily possibly p' (convergence formula 0 0 1 1) is valid on the route's modal frame, for every proposition and world. By the B correspondence it is equivalent to symmetry of the frame."
-definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-MODAL-HIJK-CONVERGENCE", "DEF-KANT-MODAL-NECESSITY"]
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "DEF-MODAL-HIJK-CONVERGENCE", "DEF-KANT-MODAL-NECESSITY"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]
 id = "STMT-ONTIC-5-SCHEMA"
-label = "5 schema: whatever is possible is NECESSARY_2-ly possible on the route's frame"
+label = "5 schema: whatever is possible is NECESSARY_17-ly possible on the route's frame"
 lean = "Ontic5SchemaValid"
 paraphrase = "OPEN modal principle, attribution deferred: the 5 schema 'possibly p implies necessarily possibly p' (convergence formula 1 0 1 1) is valid on the route's modal frame, for every proposition and world. By the 5 correspondence it is equivalent to the frame being Euclidean."
-definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-MODAL-HIJK-CONVERGENCE", "DEF-KANT-MODAL-NECESSITY"]
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "DEF-MODAL-HIJK-CONVERGENCE", "DEF-KANT-MODAL-NECESSITY"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]
@@ -95,7 +95,7 @@ id = "STMT-MODAL-FORK-CONTROLS"
 label = "Finite models for the modal-principle branches of the NECESSARY_2 sense fork"
 lean = "Control.Controls"
 paraphrase = "Formal controls: (1) nonvacuity: on a one-point universal frame the T, 4, B and 5 schemas are valid, the K node holds and each of the four fork theorems' conclusions holds on its reading; (2) one omission model per load-bearing premise: without the T schema (non-reflexive two-world frame), the 4 schema (reflexive non-transitive chain), the B or 5 schema (two worlds ordered false <= true), the reading choice (every sense intended) or the K node (the being exists nowhere), the fork node fails while the other premises hold; (3) the two recorded rivals are exactly negated: NoDistinctNecessaryPotentialCausers iff not modal ditheism, and the first clause of SimplicityCollapse.Core excludes NecessaryActStrictlyYieldsContingent. No model is claimed to describe reality."
-definitions = ["DEF-NECESSARY-IN-SENSE", "DEF-MODAL-FIXTURE-FRAME", "DEF-MODAL-STANDARD-T-D-CORRESPONDENCE", "DEF-MODAL-HIJK-CONVERGENCE"]
+definitions = ["DEF-NECESSARY-IN-SENSE", "DEF-MODAL-FIXTURE-FRAME", "DEF-MODAL-STANDARD-T-D-CORRESPONDENCE", "DEF-MODAL-HIJK-CONVERGENCE", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[argument]]

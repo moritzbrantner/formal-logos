@@ -19,7 +19,7 @@ paraphrase = "Closed mathematical controls, actual world false, universal two-wo
 [[argument]]
 id = "Same profile witness underived from the two support bridges and Kant identification"
 theorem = "sameWitnessUnderivedFromBridges"
-sense_bridges = [{term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1", to = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", statement_id = "bd983df2-058a-5503-89a1-bbebe87f958b"}, {term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", role = "conclusion", statement_id = "ecbea06a-6431-4902-935f-c41bd21614e3"}, {term = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL", from = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL_1", to = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL_2", role = "conclusion", statement_id = "ecbea06a-6431-4902-935f-c41bd21614e3"}]
+sense_bridges = [{term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1", to = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", statement_id = "bd983df2-058a-5503-89a1-bbebe87f958b"}, {term = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL", from = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL_1", to = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL_2", role = "conclusion", statement_id = "ecbea06a-6431-4902-935f-c41bd21614e3"}]
 senses = { NECESSARY = "NECESSARY_2" }
 premises = ["86badf93-78b1-46c1-90a2-97ed6a99d636", "93804e57-d09d-4d9b-908b-29b0d86eeef7", "84ae3700-f0a9-5d49-9c8c-0ccc9cb40e8a", "2107b9df-b7bc-5f62-af64-9c23f6819c08", "47a97912-335f-52f7-a715-63592368f0fe", "96d25c42-71aa-5fa0-841d-9aa62d91e1be", "bd983df2-058a-5503-89a1-bbebe87f958b"]
 conclusion = "ecbea06a-6431-4902-935f-c41bd21614e3"

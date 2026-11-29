@@ -10,7 +10,7 @@
   "inference_ids": [
     "3812d3f8-f8bf-4a36-9e46-f195f433ff93"
   ],
-  "meaning": "Derives J2 of the join, well-foundedness of the cross-world union of support among necessary concreta, from three premises: the selected world accesses itself; the selected relation at w restricted to concreta existing at w is well-founded; and the existing one-way no-novel-edge condition on the concrete subtype (a support edge between necessary concreta at any world where the supporter exists also holds at w). The first two are already premises of the join. Composes the existing union_wellFounded_of_actual_wellFounded with a new lemma that actual grounding well-foundedness makes present support well-founded. The no-novel-edge condition is strictly stronger than J2 given the other two: in the uncovered-edge control J2 and the other two hold while the condition fails. Reflexive access is the sense bridge from frame accessibility (NECESSARY_11) to necessity from w (NECESSARY_2), as in the existing join. Conditional consequence only; no premise is established.",
+  "meaning": "Derives J2 of the join, well-foundedness of the cross-world union of support among necessary concreta, from three premises: the selected world accesses itself; the selected relation at w restricted to concreta existing at w is well-founded; and the existing one-way no-novel-edge condition on the concrete subtype (a support edge between necessary concreta at any world where the supporter exists also holds at w). The first two are already premises of the join. Composes the existing union_wellFounded_of_actual_wellFounded with a new lemma that actual grounding well-foundedness makes present support well-founded. The no-novel-edge condition is strictly stronger than J2 given the other two: in the uncovered-edge control J2 and the other two hold while the condition fails. Reflexive access is a frame condition in the frame vocabulary (DEF-MODAL-FIXTURE-FRAME); its former sense NECESSARY_11 is retired as a carrier (#2242), so no NECESSARY bridge is needed. Conditional consequence only; no premise is established.",
   "definition_ids": [
     "58fee8ed-9b44-5399-95c8-5d239bea898d",
     "735d59a6-61de-5e43-bcf6-4ff64bceb90d",
@@ -30,14 +30,7 @@
     "c529e8d3-43e3-53a8-a82f-3955e9815265",
     "83264cf5-01fe-52fc-9a00-eeb024f6496e"
   ],
-  "sense_bridges": [
-    {
-      "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "statement_id": "2b20b5af-d653-56ba-8001-35903fb3d1ea"
-    }
-  ],
+  "sense_bridges": [],
   "strong_version_needed": {
     "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21": "The closed-collection weak version does not suffice: in ClosedGroundingRoots Control.limitGrounder (result 66b54b88-8c2f-4d4b-8efe-ed67ed9b1e8c, argument fdd9abd9-5e9a-43b3-b53d-5619071d3245) it holds with reflexive access and the one-way no-novel-edge condition while J2 fails (an endless descending chain of necessary concreta, each also directly grounded by one root). The proof needs well-founded present support, which only the strong version supplies here."
   }

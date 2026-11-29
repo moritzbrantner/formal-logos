@@ -1,6 +1,6 @@
 {
   "id": "410f8588-f2b8-48fd-87a2-8f4255f49679",
-  "label": "Modal ontological argument on the case profile gives a necessary concretum",
+  "label": "Modal ontological argument on the case profile gives a NECESSARY_2 concretum",
   "premise_statement_ids": [
     "1b1462e6-c285-448c-87e2-3053bc05a341",
     "2b20b5af-d653-56ba-8001-35903fb3d1ea",
@@ -28,7 +28,8 @@
     "baddf770-36bf-542f-bb3c-2297342d5452",
     "a09a6897-aec8-45f2-8cfe-5ae7bab3b8d4",
     "a287fbf6-eef6-4588-8ea9-ecf8e44581e1",
-    "c9576df7-8e9e-4ecc-a031-cc1560c733d9"
+    "c9576df7-8e9e-4ecc-a031-cc1560c733d9",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25"
   ],
   "disambiguation_ids": [
     "7181df76-d6ed-5226-a34b-08910ddbe6a0",
@@ -38,7 +39,7 @@
   "sense_bridges": [
     {
       "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
+      "from": "0387096e-30de-4315-be9f-dbf84b5ee879",
       "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
       "statement_id": "cce5a30e-c72f-43e6-ba29-19f8be68feeb",
       "role": "premise"
