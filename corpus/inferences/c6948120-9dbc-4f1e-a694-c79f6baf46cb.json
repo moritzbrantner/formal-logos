@@ -1,0 +1,15 @@
+{
+  "id": "c6948120-9dbc-4f1e-a694-c79f6baf46cb",
+  "label": "Whatever is maximal in being is GOD_2…, from What is maximal…, at-esse ascent (inference)",
+  "input_statement_ids": [
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "e39a4fce-ccaf-5862-836e-9317923842f3"
+  ],
+  "output_statement_id": "957a71fe-ba7e-5633-bef2-f5d287362fc5",
+  "rule": "reductio-with-excluded-middle",
+  "meaning": "Sibling of 'Whatever is maximal in being is GOD_2…, from What is maximal in a GENUS_2 is the cause… and 3 more' [5ed93bb0] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Closes the #173 open premise STMT-MAXIME-ENS-IS-GOD (owner decision on #143, 2026-10-24): the maximum in being is unique and causes the being of all others, so by the open premise STMT-GOD-NAMES-THE-UNIQUE-MAXIME-ENS (the reduced nominal description suffices; supported by q.13 a.8 ad 2 and et hoc dicimus Deum, which add conditions it drops) the name 'God' applies to it. The identification is nominal. Countermodels show that the description premise and uniqueness (hence Metaphysics II.1) are each needed.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

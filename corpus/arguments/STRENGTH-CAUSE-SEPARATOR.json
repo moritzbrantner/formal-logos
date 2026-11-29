@@ -1,6 +1,6 @@
 {
   "id": "82a87baf-3550-5fcf-ba64-35711894b17f",
-  "label": "In the specified Bool setting only false is generated and the CAUSE_2 relation is identity: the…",
+  "label": "In the specified Bool setting only false is generated and the CAUSE_6 relation is identity: the…",
   "legacy_id": "STRENGTH-CAUSE-SEPARATOR",
   "premise_statement_ids": [],
   "conclusion_statement_id": "478e6119-f52b-5b9b-85f5-9008b5fb8dfc",

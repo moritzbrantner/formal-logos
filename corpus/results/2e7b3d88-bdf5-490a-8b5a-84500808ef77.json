@@ -1,0 +1,11 @@
+{
+  "id": "2e7b3d88-bdf5-490a-8b5a-84500808ef77",
+  "label": "GOD_4 is one: whatever is GOD_4 is the same, from Whatever is GOD_4…, at-esse ascent",
+  "argument_id": "4d8d85b4-a408-4817-9555-bd6ce68bdec7",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.GodIsOne.godIsOne",
+  "comparator_config": "results/2e7b3d88-bdf5-490a-8b5a-84500808ef77/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'GOD_4 is one: whatever is GOD_4 is the same, from Whatever is GOD_4 is maximal in being and 3 more' [bc0cff0b] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Stage 2, group 1: God is one. Whatever is God is maximal in being, and there is at most one maximum in being (AQUINAS-ST-I-Q2-A3-AT-MOST-ONE-MAXIME-ENS, imported)."
+}

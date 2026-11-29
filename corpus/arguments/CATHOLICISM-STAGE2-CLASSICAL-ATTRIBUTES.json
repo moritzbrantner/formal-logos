@@ -55,5 +55,8 @@
   "disambiguation_ids": [
     "1aef8986-ed29-564f-9803-d812d2ff63e1",
     "4f1d0cf6-88ba-59e3-814d-01450c2bf282"
-  ]
+  ],
+  "strong_version_needed": {
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d": "Rerouted (#1517): the esse instance CauseOfBeingIsMoreInBeing (cffad050) suffices. The sibling argument 'Whatever is GOD_4 satisfies the…, from A being that is SIMPLE_4…, at-esse ascent' (result a7fa5909) proves the same conclusion from it with the other premises unchanged. This argument keeps the unrestricted premise only because its Challenge is frozen."
+  }
 }

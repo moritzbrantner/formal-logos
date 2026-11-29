@@ -1,0 +1,11 @@
+{
+  "id": "c27a2d31-022c-4830-8143-566de094fc56",
+  "label": "Catholicism from quarta via with classical attributes, at-esse ascent",
+  "argument_id": "492c760e-74f4-41f7-955f-dcd380d47864",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.FromQuartaViaWithClassicalAttributes.catholicismFromQuartaViaWithClassicalAttributes",
+  "comparator_config": "results/c27a2d31-022c-4830-8143-566de094fc56/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Catholicism from quarta via with classical attributes' [100fd420] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Distinct alternative Fourth-Way root composition: derive the same unique named God with attributes directly from the existing QuartaVia result, then import the original Skeleton theorem. The historical end remains a structural transcription conditional on revelation, history and authority bridges. The selected First-Way root route and its identity are preserved. This argument omits eight theorem inputs of the First-Way composition; it does not refute or prove those omitted premises. The maximum-existence principle, full-description naming, GodIsMaximalInBeing and all retained attribute and historical premises remain explicit."
+}

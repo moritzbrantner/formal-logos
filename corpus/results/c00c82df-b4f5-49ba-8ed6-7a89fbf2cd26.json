@@ -1,0 +1,11 @@
+{
+  "id": "c00c82df-b4f5-49ba-8ed6-7a89fbf2cd26",
+  "label": "Classical attributes from actual-bearer local logic, at-esse ascent",
+  "argument_id": "605bd6a6-6c20-461d-8309-e47493f8390e",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributesLocalLogic.Registration.godHasClassicalAttributes",
+  "comparator_config": "results/c00c82df-b4f5-49ba-8ed6-7a89fbf2cd26/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Classical attributes from actual-bearer local logic' [6c6549ae] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Definitionally identical eighteen nonlogical formulas as the frozen nineteen-input assembly, replacing global excluded middle by actual-bearer equality alternatives at God candidates and stability of their esse/essence equality. The selected metadata audit uses weak maximality specialized at esse and the original independent potency relation throughout. The priority and universal weak-maximality inputs are explicit analyst sibling records with transparent wrappers, not identifications with the legacy co-linked records. No extra bridge, premise truth, global EM closure, registry policy or existence follows."
+}

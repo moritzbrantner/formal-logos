@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.MaximalBeingCauseExclusion.maximumHasNoDistinctEsseCause"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

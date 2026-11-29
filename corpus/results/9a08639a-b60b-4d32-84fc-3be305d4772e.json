@@ -1,0 +1,11 @@
+{
+  "id": "9a08639a-b60b-4d32-84fc-3be305d4772e",
+  "label": "Actual ground more in esse, from the cause-is-more principle…, at-esse ascent",
+  "argument_id": "f21e576d-c01c-4be3-bb11-3ad34b4aa437",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Causality.GradedSupportFoundation.groundMoreInEsseOfCause",
+  "comparator_config": "results/9a08639a-b60b-4d32-84fc-3be305d4772e/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Actual ground more in esse, from the cause-is-more principle and ground-cause bridge' [3eafe507] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: A first derivation of the ascent premise STMT-ACTUAL-GROUND-IS-MORE-IN-ESSE. The unrestricted Aristotelian principle says a distinct cause of a quality in another is more such than it; the open bridge says an actual concrete ground at w of an actual concretum is distinct from it and a cause of its being. So the ground is more in esse. Both premises use the same supplied cause dictionary and comparative. The principle is the strengthening of Metaphysics II.1 that drops its synonymy condition; applying it to being needs independent justification (DISAMB-BEING-UNIVOCITY). Conditional consequence only."
+}

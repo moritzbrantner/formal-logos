@@ -1,0 +1,11 @@
+{
+  "id": "497fa9dc-5bdf-4788-921e-b00b4b25e8e4",
+  "label": "Whatever is GOD_4 satisfies the…, from A being…, at-esse ascent (iiiii)",
+  "argument_id": "2cc6bedc-bba0-4e98-b1db-649bbec1b301",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Case.Catholicism.StageTwo.ClassicalAttributesAll.godHasClassicalAttributes",
+  "comparator_config": "results/497fa9dc-5bdf-4788-921e-b00b4b25e8e4/comparator.json",
+  "status": "solution-present",
+  "description": "Sibling of 'Whatever is GOD_4 satisfies the…, from A being that is SIMPLE_4, PERFECT_2, GOOD_4… and 18 more (2)' [79252a71] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: Conditional complete Stage 2 assembly: for every g satisfying σ.IsGod, derive nine attributes at that same g, then apply the open one-way sufficiency premise to the primitive HasClassicalAttributes field. IsImmutable is specialized to InPotency on σ.Being and Respect; all other predicates and parameters retain their stated applications. The God-to-maximality converse, causal/first-being bridges, source readings and full excluded-middle interface remain explicit. No existence or converse from the field is derived. A separate identity-decision result supplies a narrower sufficient logical interface without changing this argument or its frozen Challenge."
+}

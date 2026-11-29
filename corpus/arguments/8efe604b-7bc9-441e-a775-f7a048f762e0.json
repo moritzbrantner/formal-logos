@@ -1,0 +1,92 @@
+{
+  "id": "8efe604b-7bc9-441e-a775-f7a048f762e0",
+  "label": "Catholicism from the quarta via's conclusion (MAXIME_1), the full…, at-esse ascent",
+  "premise_statement_ids": [
+    "0881e859-c4c3-53ff-9bec-b61294e12d51",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "f8ba2429-b4f1-5712-a4d3-798213963d34",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "eaa4c679-98a3-5e82-95ff-18bd1177ce74",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "d5ac1620-1de5-5cd8-862e-cfdfd6d8b8a5",
+    "5fc7a6f9-94d7-5938-9e32-b2614c159646",
+    "a88d9b81-1246-5844-a119-4be2af4dd3f9",
+    "a8dfc0b8-140f-5351-a856-16a719251ac3",
+    "09d4f44b-d7b7-59b1-aa0e-4f44d9c42267",
+    "a04f711a-53cc-59c5-902e-86b605fb73b4",
+    "dd2d9776-6550-5ee9-a206-dad03027c003",
+    "41fb7463-d2be-5a8c-bdea-8c87b3dd4b36"
+  ],
+  "conclusion_statement_id": "53964cbe-5831-5812-af33-4d87896d47a7",
+  "inference_ids": [
+    "13a0351e-a7e7-455c-b8c6-d23d17033fd2"
+  ],
+  "meaning": "Sibling of 'Catholicism from the quarta via's conclusion (MAXIME_1), the full naming and stages 2-6' [fa24c576] with the instance at esse of 'more such' (cffad050, 'a distinct cause of a thing's being is more in being than it') in place of the unrestricted premise d5a94eb1, which the original proof applies only at esse (audit docs/notes/strength-consumer-audit.md). The Lean proof is the original one with that hypothesis replaced, its respect argument dropped, and calls to other re-routed lemmas replaced by their siblings; the conclusion and every other premise are unchanged. Original meaning: The root route CATHOLICISM-FROM-FULL-DESCRIPTION-WITHOUT-MOTION with its four quarta via premises (grades found in things, grades by approach to a maximum, most true is most being, the maximum in a genus causes all in it) replaced by their conclusion STMT-MAXIME-ENS-CAUSES-BEING-OF-ALL, read in the MAXIME_1 sense (DISAMB-MAXIME-ENS). It connects the quarta via's own conclusion, and so the batch 3 per-sense layer MAXIME-ENS-CAUSES-ALL-AS-MAXIMAL, -AS-GREATEST-DEGREE and -AS-STRICTLY-GREATEST and the summary MAXIME-SENSE-FORK-CAUSES-BEING-OF-ALL, to the root. Conditional on all its premises; it establishes none of them.",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "c92cd48a-78fe-5f46-9017-3daf759f36bc",
+    "e5f5bc14-e629-5a12-b8da-24944704f1f0",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "ae24d537-d95b-5b41-a7be-d43fe4ca46c4",
+    "12d8270e-a003-557f-8434-490095c74177",
+    "c8f9c2fb-8c17-5fc8-b558-4a6fad659296",
+    "e67ab833-b652-53a1-aa13-e58389158dde",
+    "073468e1-25d6-5d46-836c-c6e8f230809d",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "1291944d-a8b2-54eb-899d-66bd5f8b4762",
+    "25e19d5a-5cdf-5916-a888-f6a0ce970f11",
+    "18945900-2de0-5040-bdab-26268f257684",
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4",
+    "7c64b499-6dba-5e03-bdf3-5acea95d8836",
+    "da5c0716-718e-5aaa-abec-95c9e93cac00",
+    "1d8890c0-afe2-5cdb-a400-0bbd4b79053d",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "16cf8319-84c7-5e24-9d18-5942b99c2e67",
+    "d980bbd2-1a96-564c-bc0d-4065d7786715",
+    "53b02c11-a28b-57c2-8d2e-7e013893db7e",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "c0b671c6-ae2f-5ccb-9330-6bd8f4bda866",
+    "500ba323-cca5-5b35-8b75-947008256c43",
+    "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
+    "ac767549-28c0-5a1a-813d-ee208a664d08",
+    "58e0de99-6199-5851-8e03-381bca0d44f0",
+    "5f851204-5991-5e16-87f1-e8b3ed729708",
+    "ad844320-77ce-5786-96d7-4b02f874269d"
+  ],
+  "disambiguation_ids": [
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1",
+    "d16b94fa-886f-54f3-85a3-7fc0c43d2b58",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "2c675c96-2539-5adc-a560-37609d0dc5fe",
+    "1e2ba680-dd18-5f7d-b5b5-198256c7bd6a",
+    "f561d4e4-ab8f-5d20-9926-d63a74df3b4e",
+    "87582d70-e56a-5e51-9377-84b6655b1b68",
+    "205a39c3-915d-5fe4-8076-a9ff91329e08",
+    "9b16c72e-e8dc-5d69-88bf-0daf61ab2f9b",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "587c53cf-c2a8-51f6-b8c1-013e67756dc6",
+    "c0fda0ee-3508-5101-94ba-043e3eb28b0e",
+    "4f1d0cf6-88ba-59e3-814d-01450c2bf282",
+    "1795a62e-f78b-5f5b-94e7-9e7490824811",
+    "2567d8a9-549e-5404-8658-3275b7029092",
+    "1fd4651d-77a7-5f25-9a1c-e28df367c602",
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520"
+  ],
+  "strong_version_needed": {
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to `m' = m` (in godExistsFromMaximeEnsCausingAll), an identity question about two maxima (m' = m), before any is shown to be GOD_4, where neither side is given as a GOD_4 candidate. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity.",
+    "cffad050-e86d-48b8-b04b-be47fcc1352d": "The at-esse ascent premise is applied to the maximum m compared with a second maximum m' (TermSenseForks4.godExistsFromMaximeEnsCausingAll). The weak version IdentityCauseAscent (8176a284) is stated over a q.3 a.4 Profile and lets only causes whose esse is their essence ascend. This theorem has no such Profile, and no premise supplies the cause's esse–essence identity."
+  },
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "295c9096-50b8-4ccd-960e-f833730a0774",
+      "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+    }
+  ]
+}
