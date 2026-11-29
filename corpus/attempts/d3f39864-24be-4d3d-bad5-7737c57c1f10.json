@@ -16,7 +16,8 @@
     "03ef1cfa-bd4e-4e97-a2bc-279007115e87",
     "fd01e30c-360d-485c-9420-eedad060cecb",
     "PR-2177",
-    "PR-2258"
+    "PR-2258",
+    "PR-2299"
   ],
   "workers": [
     {
@@ -25,6 +26,14 @@
       "model": "gpt-6.2-astra",
       "effort": "high",
       "date": "2026-11-29"
+    },
+    {
+      "role": "review",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "date": "2026-11-29",
+      "pr": "PR-2299"
     }
   ],
   "current_assessment": {
@@ -39,10 +48,10 @@
     "assessment": "Actual grasp is distinguishable from learning, error and search, which gives prima facie support for investigating a positive intellectual perfection apart from those limitations. It does not establish a real unreceived realization. The possible-intellect account does not supply a universal reception objection without a scope bridge, while immediate self-knowledge does not remove the causal conditions enabling its content. The strongest A4 account can retain genuine recipient apprehension, and must explain its realization; the intellectual account must identify the same positive content in its proposed source mode. No purity premise, source-possession premise or recognition bridge is discharged. Neither a general parity ranking nor a comparative victory follows from this bounded audit.",
     "next_test": "In one actual case of content-aware self-understanding, identify the specific constitutive condition alleged to be receptive, and determine whether removing it preserves the subject's grasp rather than only output or external interpretation. A positive nonreceptive realization would strengthen purity's application; an independently justified necessity of the condition would strengthen the reception objection. Either still requires the separate source-preservation argument. Do not repeat the existing same-owner contribution model or a self-verification truth-condition calculation.",
     "note": "docs/notes/self-apprehension-and-reception.md#exact-blocker-route-effect-and-reopening-condition",
-    "reviewed_revision": "67f2469d72bee89aeadcdbd01da6dedaa7905ab4",
-    "review": "unreviewed",
-    "publication": "unpublished",
-    "evidence": "Prepared from the exact main baseline. Independent semantic challenge and final offline checks are pending. This warrant-only slice changes no Lean declaration, argument, result, source claim or proof status; previous proof evidence is reused only for unchanged formal claims.",
+    "reviewed_revision": "8e4e478f20acd176f5eb825061725c57de5366b4",
+    "review": "accepted_qualified",
+    "publication": "published",
+    "evidence": "Fresh independent semantic challenge accepted the complete proposed outcome at local c68796198a039082ec7a694cb15ec193e9a0cb85, identical content tree 3f205321cc9e8eb3d79fa7024efa14fd07fea892 to published core 8e4e478f20acd176f5eb825061725c57de5366b4. No substantive P1/P2/P3 findings or semantic repair. Acceptance covers the bounded warrant assessment, not purity, its denial, metaphysical realization or source intellect. Corpus validation, full offline preflight, attribution/connectivity/placement/type lint, batch regeneration, bundle audit/tests, generated imports/docs and diff hygiene passed; computed frontier-diff reports no change. No Lean declaration, argument, result, source claim or proof input changes, so new Lean, binding, Comparator and NanoDa checks are inapplicable; previous proof evidence is reused only for unchanged formal claims. Draft PR-2299 is independent and unmerged. No current aggregate build is claimed; hosted CI owns any required aggregate and sense-inclusion checks. The following metadata commit records this review and publication without changing the reviewed findings.",
     "supersedes": "Advances only the previously unexamined possible-intellect and self-aboutness reception tests named in attempt 7ee3e5eb-37b5-4157-b591-f8d38a833ab1 and docs/notes/causal-perfection-transfer.md, subsection B, The reception fork as a reference-class comparison. Supersedes the status of those specific source and self-knowledge leads as unexamined, replacing it with the act/content/warrant/constitution distinction and the remaining realization test. Does not resolve the constitutive reception question. Retains the formal results, unresolved purity status, other assessment scopes and every concurrent investigation. It narrows, but does not complete or supersede, the broader realization task of c545ac33-1531-46db-810d-b62892d2bb63."
   },
   "revisions": [
