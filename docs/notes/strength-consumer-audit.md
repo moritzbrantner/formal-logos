@@ -406,7 +406,8 @@ An independent diff of ten copies against their originals showed only the binder
   - The restriction cannot be stated over these theorems' `CausesIn`, `MoreIn` and `esse`.
   - The sites are one maximum as the cause of another (AtMostOneMaximeEns), an arbitrary uniting cause (GodIsSimple), an arbitrary cause of a maximum (MaximalBeingCauseExclusion), or a being simply prior to the maximum (FirstMoverIsFirstBeing).
 - *esseOf and essenceOf but no Profile (18):* `2cc6bedc` `304de597` `35c9e301` `42a46adc` `492c760e` `5793866c` `5b0068dc` `842c44bf` `b2b86305` `bae9f518` `fe5b6e4b`, the SummaGod wrappers `46601711` `694023e2` `81ac939d` `a342c95a` `be827fa6`, and #2257's `c285984d` `ac92d69d`.
-  - Every one applies the ascent in GodIsSimple.godIsSimple to an arbitrary uniting cause c of a candidate assumed composite. No premise makes c actual or supplies its identity.
+  - Every one applies the ascent in GodIsSimple.godIsSimple to an arbitrary uniting cause c of a candidate assumed composite. `CompositeHasAUnitingCauseReading` gives only `∃ c, c ≠ x ∧ CausesIn c x esse`.
+  - c is actual: all 18 have preexistence (`64498e7e`) as a premise, and the candidate's maximality makes it actual. But no premise supplies c's esse–essence identity, which the weak version requires of the cause.
   - Their other sites (two maxima, two GOD_4 candidates, a candidate and the maximum) are not needed to decide the classification.
 - The four #2257 siblings get their reasons in that PR's spec.
 
