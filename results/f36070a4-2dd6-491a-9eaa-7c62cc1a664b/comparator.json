@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MoreInBeingRerouteB.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MoreInBeingRerouteB.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Case.Catholicism.MoreInBeingRerouteB.Aquinas.SummaTheologiae.FirstMoverIsFirstBeing.firstMoverIsFirstBeing"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

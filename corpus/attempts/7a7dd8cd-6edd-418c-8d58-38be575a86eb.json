@@ -1,0 +1,38 @@
+{
+  "id": "7a7dd8cd-6edd-418c-8d58-38be575a86eb",
+  "label": "Robust truth-aptness as TRUTH_APT_4 and the checked aptitude bridge (#2218)",
+  "statement_ids": [
+    "aa8fb5ca-a8ad-4ab6-a142-8399a91782d5",
+    "2aeed907-013b-5c13-8bfb-c66d25734bc8",
+    "1cf63d19-c42c-5ef6-bb2d-c2418568d2f6",
+    "a9e69bda-17a8-4e6b-8325-226c7ba5b269",
+    "5844b7cb-6430-54de-abab-6aec98e7f9b2"
+  ],
+  "date": "2026-11-29",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Robust truth-aptness, the van Roojen readings' RobustlyTruthApt, was linked to DEF-TRUTH-ROBUST (TRUE_4), so its passage to O'Connor's neutral aptitude (TRUTH_APT_1) through aa8fb5ca crossed two terms and the sense index could not see it (#1558). It is now sense TRUTH_APT_4 of DISAMB-TRUTH-APT, with its own primitive declaration TruthCore.Metaethics.RobustTruthAptness.RobustlyTruthApt and a stipulative definition record with a formal_gap; the robust binder tags moved from TRUE_4 to it. Eighteen statements whose types state RobustlyTruthApt were relinked to it; the two whose types state truth itself (LackingTruthValueExcludesTruthReading and MoralEvilPremiseNotTrue, O'Connor's Holds) keep TRUE_4. aa8fb5ca is not provable: the two predicates are independent parameters and bridgeOmissionControl is a model where it fails, so it stays an open premise and is now the declared TRUTH_APT_4 to TRUTH_APT_1 sense bridge of the four arguments that pass through it; without the bridge truth check reports the mixing. The relinking exposed one further passage, the collapse premise (minimal to robust aptness, TRUTH_APT_3 to TRUTH_APT_4), now declared as its argument's bridge, and premise- or conclusion-internal co-assertions of TRUTH_APT_3 and TRUTH_APT_4 in quasi-realism's reading and the any-sense reading, bridged by the statement itself. The premise-free rival-boundary controls (1ff1d7b4) list their conclusion as its own bridge, and the premise-free #183 countermodel (efd1306e) is marked sense_mixing_control; that flag also covers the legacy TRUTH_APT_1 tag of its error commitment, pending #1233. Four legacy allowlist entries (TRUE_4/TRUE_5 and TRUTH_APT_1/TRUTH_APT_3 mixings that were really this split) are removed; none is added.",
+  "blocker": "TRUE_4 still has no Lean declaration, so how robust aptness relates to robust truth is prose only. The legacy error commitment of QUASI-REALISM-ADMITS-MORAL-ERROR is still linked to TRUTH_APT_1 although its model's aptness is minimal; a commitment cannot serve as a sense bridge, so a premise-free argument with a commitment stating two senses has only the control flag. The TRUTH_APT_4 declaration is nominal: no statement type reaches it, so bind-check cannot see the sense until the readings take a RobustTruthAptness adapter.",
+  "evidence": [
+    "32c8cef3-d9b2-4039-a722-c4f85d69111e",
+    "830d2140-ee3b-400b-826b-a4b917221437",
+    "8e7467e4-3960-4729-8c8a-0c838383de2d",
+    "aac4ada3-b604-4cad-aaf1-197c165ca4e6"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5.5",
+      "effort": "high",
+      "date": "2026-11-29"
+    },
+    {
+      "role": "repair",
+      "provider": "anthropic",
+      "model": "claude-opus-5.5",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ]
+}

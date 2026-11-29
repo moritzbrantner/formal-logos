@@ -3,6 +3,7 @@ module
 
 public import TruthCore.Results.Aquinas.DeEnte.ActualIdentityExerciseLifting.Solution
 public import TruthCore.Results.Aquinas.DeEnte.AggregateEsseCause.Solution
+public import TruthCore.Results.Aquinas.DeEnte.AggregateEsseCauseIdentityAscent.Solution
 public import TruthCore.Results.Aquinas.DeEnte.AttenuatedEsseReception.Solution
 public import TruthCore.Results.Aquinas.DeEnte.BoundedIdentityExercise.Solution
 public import TruthCore.Results.Aquinas.DeEnte.ClosedEsseSource.Solution
