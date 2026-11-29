@@ -3,5 +3,5 @@
   "label": "decidability (ordinary)",
   "lemma": "decidability",
   "class": "ordinary",
-  "gloss": "Being decidable: for a proposition or predicate, that some procedure (in Lean, a Decidable instance) settles in each case whether it holds."
+  "gloss": "Being decidable: for a proposition or predicate, that each case is settled as holding or not; in Lean, a Decidable instance supplies this, possibly noncomputably by classical choice, so it is not by itself an effective procedure."
 }
