@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Set a worker environment; run --check once, then -- <command> without preflight."""
+"""Set a worker environment; run --check once, then -- <command> without preflight.
+
+The verifier home is `TRUTH_CORE_VERIFIER_HOME`, else `git config --local
+truthcore.verifierHome`, else ~/.cache/truth-core-verifier; `--verifier-home`
+prints it for the verifier shell scripts, which resolve it the same way."""
 import argparse
 import json
 import os
@@ -68,9 +72,20 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true', help='one startup preflight')
     parser.add_argument('--lean-version', action='store_true', help='also check lean --version')
+    parser.add_argument('--verifier-home', action='store_true',
+                        help='print the verifier home the scripts use (#2176)')
     parser.add_argument('command', nargs=argparse.REMAINDER)
     args = parser.parse_args(argv)
     command = args.command[1:] if args.command[:1] == ['--'] else args.command
+    if args.verifier_home:
+        if args.check or command:
+            parser.error('--verifier-home takes no other option or command')
+        try:
+            print(environment(ROOT, os.environ)['TRUTH_CORE_VERIFIER_HOME'])
+        except (OSError, ValueError) as exc:
+            print(f'worker_env: {exc}', file=sys.stderr)
+            return 2
+        return 0
     if args.check and command:
         parser.error('--check does not run a command')
     if args.lean_version and not args.check:

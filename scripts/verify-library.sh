@@ -36,7 +36,9 @@ if [[ -n "$MODULES_FILE" ]]; then
 fi
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-WORK="${TRUTH_CORE_VERIFIER_HOME:-$HOME/.cache/truth-core-verifier}"
+# The same verifier home as scripts/worker_env.py: TRUTH_CORE_VERIFIER_HOME, else
+# `git config --local truthcore.verifierHome`, else ~/.cache/truth-core-verifier (#2176).
+WORK="$(python3 "$ROOT/scripts/worker_env.py" --verifier-home)"
 LEAN4EXPORT_BIN="$WORK/lean4export/.lake/build/bin/lean4export"
 NANODA_BIN="$WORK/nanoda_lib/target/release/nanoda_bin"
 

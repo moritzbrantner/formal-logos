@@ -1,6 +1,6 @@
 {
   "id": "33505359-306b-4208-b686-8c388a23d482",
-  "label": "Computational functionalism: SAME_FORMAL_STRUCTURE_1 fixes UNDERSTANDING_1",
+  "label": "Computational functionalism, supervenience half: SAME_FORMAL_STRUCTURE_1 fixes UNDERSTANDING_1",
   "paraphrase": "Analyst formulation, attribution deferred. Supervenience half of computational functionalism's positive mechanism: any two bearers that realize the same program (isomorphic transition structures, SAME_FORMAL_STRUCTURE_1) understand (UNDERSTANDING_1) the same contents. It is the sufficiency half of 'understanding is running the right program'; the necessity half is the first conjunct of the computational exclusion. It says nothing about matter.",
   "lean_declaration": "TruthCore.Alternatives.ChineseRoom.ProgramFixesUnderstanding",
   "definition_ids": [

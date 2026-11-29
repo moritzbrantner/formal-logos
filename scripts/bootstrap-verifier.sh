@@ -4,7 +4,9 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 source "$ROOT/scripts/verifier-pins.env"
 
-WORK="${TRUTH_CORE_VERIFIER_HOME:-$HOME/.cache/truth-core-verifier}"
+# The same verifier home as scripts/worker_env.py: TRUTH_CORE_VERIFIER_HOME, else
+# `git config --local truthcore.verifierHome`, else ~/.cache/truth-core-verifier (#2176).
+WORK="$(python3 "$ROOT/scripts/worker_env.py" --verifier-home)"
 mkdir -p "$WORK" "$WORK/bin"
 
 need() {

@@ -76,7 +76,7 @@ disambiguations = ["b78ea957-23e7-48e1-a3a3-62582b171036", "a59fd0ac-f276-528d-8
 
 [[statement]]
 id = "99612449-7b1c-4e6b-ae22-c76cf017beff"
-label = "Eliminative at-at rival: some present bearer-real passage from capacity to possession is no being moved"
+label = "Eliminative at-at: some present bearer-real passage from capacity to possession is no being moved"
 lean = "SomePresentPassageWithoutBeingMoved"
 paraphrase = "Rival, analyst formulation, attribution deferred (the eliminative at-at account of change; a reductive at-at theorist, for whom being moved just is such a passage, accepts the passage premise and is not this rival): some passage between two present times, in a bearer-real respect, from being able and not having to having, is not a being moved in that respect. Change is only having different states at different times; no reduction from potency to act occurs. Model: Control.AtAtPassage. It applies to perceived bodily change exactly as to change in thought."
 definitions = ["348efcc1-22eb-428b-b5c7-41a959667296", "9bb37b2c-68a5-4c69-b8c3-02cb8d657c8d", "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011", "965349d3-1c28-483a-9187-e8f88a467e4c", "2f736415-02b1-4428-9572-61cd481de934", "a7904c82-eef8-58e4-ac7c-0bb93374cb43"]
@@ -223,7 +223,6 @@ note = "Same HasAt, Present, Before, OccurrentThought and subject; the weak vers
 id = "At-at passage is a rival to the present passage being a being moved"
 subject_kind = "statement"
 subject_id = "99612449-7b1c-4e6b-ae22-c76cf017beff"
-label = "Eliminative at-at rival: some present bearer-real passage from capacity to possession is no being moved"
 predicate = "alternative_to"
 object_kind = "statement"
 object_id = "A present passage from unexercised capacity to possession in a bearer-real respect is a being moved"
