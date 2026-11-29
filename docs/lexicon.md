@@ -127,24 +127,49 @@ bootstrapped, and follow these rules:
   *matter*, *privation* and *becoming*. Such a word waits for a definition
   under the existing definition rules; it gets no gloss as a stand-in.
 
-**Cross-check every new ordinary or name entry.** Before adding a batch,
-match each new `ordinary`/`name` lemma and form mechanically against every
-disambiguation `term` and `term_label` (lowercased, underscores as spaces), the
-head of every definition `term` (the text before `(`, `,` or `:`), and the
-first and last word of each multi-word definition term. An exact hit means the
-word is technical (reuse those records), gets a reviewed ordinary sibling with
-`technical_separation`, or stays untraced; it never gets a bare ordinary gloss.
-A hit on a compound's first or last word needs a look at the uses: the gloss
-must not stand in for the compound's defined sense.
+## Backfill batches
 
-Then run a stem pass for derived words: strip the prefixes `non-`, `un-`,
-`in-` and `self-` and the suffixes `-er`, `-ness`, `-ity`, `-ly`, `-ion` and
-`-ive` from each new lemma and form, and match the stem against the technical
-lemmas and forms and against the words deliberately left untraced. A hit is
-treated like an exact hit (`nonintrinsic`, `unexercised`, `bruteness`), unless
-the word is not derived from that base in meaning (`inform`, `respective`).
-Also check that a withdrawn hyphenated word is not still traced part by part
-(`stand-in` as `stand` and `in`).
+Lessons from the first backfill batch (#2224). They govern every later batch
+of ordinary, name and derived technical entries.
+
+- **About 100 entries per PR.** A batch must stay small enough to read every
+  use of every entry.
+- **Withdraw rather than guess.** An untraced word only stays pending; a
+  wrong gloss or a false technical link hides a defined sense. When a check
+  below is unclear, leave the word untraced.
+
+Run all of these checks before the first push:
+
+1. **Definition and stem rule.** Match each new `ordinary`/`name` lemma and
+   form mechanically against every disambiguation `term` and `term_label`
+   (lowercased, underscores as spaces), every definition `term` and label, and
+   the words of each definition's Lean declaration name. Then strip the
+   prefixes `non-`, `un-`, `in-` and `self-` and the suffixes `-er`, `-ness`,
+   `-ity`, `-ly`, `-ion` and `-ive`, and match the stem against the technical
+   lemmas and the words deliberately left untraced. Also withdraw the entry
+   when any use of the word, in any form, sits in a record that links a
+   definition or disambiguation sharing its stem. A hit means the word is
+   technical (reuse those records), gets a reviewed ordinary sibling with
+   `technical_separation`, or stays untraced; it never gets a bare ordinary
+   gloss. Dismiss a hit only when the word is not derived from that base in
+   meaning (`respective` from *respect*); `inform`, which looked like such a
+   case, is the scholastic "inform" of a formal principle.
+2. **Synonyms of sensed terms.** Check whether the word is a synonym,
+   morphological relative or near-translation of a term with senses
+   (movement and motion, purpose and end, conserve and preservation,
+   induce and cause, veridical and true). If its uses sit in records linking
+   those senses, link them or leave the word untraced.
+3. **Mathematical glosses.** A gloss for an order, topology, algebra,
+   measure, probability, logic or set-theory term must be correct in general
+   for the Mathlib or Lean definition its uses rely on, not only for one
+   example domain (an automorphism has an inverse; compactness is the
+   open-cover property).
+4. **Read every use.** Generate all contexts of every new entry (not a
+   sample) and read them. Rewrite a gloss only when a broader gloss honestly
+   covers every use (*charge* as accusation, commission and electric charge;
+   *ray* as a successor path); otherwise withdraw the entry.
+5. **Part-wise fallback.** A withdrawn hyphenated word must not still be
+   traced part by part (`stand-in` as `stand` and `in`).
 
 ## Ratchet
 

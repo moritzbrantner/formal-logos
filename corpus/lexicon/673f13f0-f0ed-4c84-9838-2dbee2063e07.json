@@ -3,5 +3,5 @@
   "label": "lane (ordinary)",
   "lemma": "lane",
   "class": "ordinary",
-  "gloss": "A parallel line of repository work that owns its own directories and records (AGENTS.md, \"Lanes and shared files\"); also one line of analysis in a curation pass."
+  "gloss": "A parallel line of work, in the repository (AGENTS.md, 'Lanes and shared files') or within a research program or curation pass (lane A, lane P, lane 2b), with its own files, records or questions."
 }
