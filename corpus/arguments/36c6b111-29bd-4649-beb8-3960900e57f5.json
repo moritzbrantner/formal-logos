@@ -25,7 +25,6 @@
     "e1ff44df-ed97-5990-8424-1abd720f23ea",
     "baddf770-36bf-542f-bb3c-2297342d5452",
     "47033c70-0aca-565d-9473-8399577fea54",
-    "b242943a-34cc-582d-8c38-c1203b9d2c91",
     "bfe1f490-ad43-4edb-b9c2-6b64e4b6d1f5"
   ],
   "disambiguation_ids": [
@@ -38,14 +37,7 @@
     "c529e8d3-43e3-53a8-a82f-3955e9815265",
     "83264cf5-01fe-52fc-9a00-eeb024f6496e"
   ],
-  "sense_bridges": [
-    {
-      "term": "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY",
-      "from": "2e064a7b-b29f-4f0b-8978-782674012d86",
-      "to": "57356a7a-ed0a-478f-abfc-2d47dd631135",
-      "statement_id": "df42581f-5fff-4b5f-8b40-6e16d2b890f2"
-    }
-  ],
+  "sense_bridges": [],
   "strong_version_needed": {
     "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21": "Not needed for this endpoint. This interface is retained for comparison with its original proof path; the weak version, the closed-collection condition (registered strengthens, strict by ClosedGroundingRoots Control.limitGrounder), suffices: ClosedGroundingRoots.underivedFromNecessityOfActualCoverageClosed proves the same endpoint from the same premises with it in place of well-founded actual grounding. That reduction establishes none of the remaining premises.",
     "b19ffd92-01bd-5c0b-9643-e7407137ea5e": "The proof uses the witness's concreteness (hc : m.concrete x), e.g. to place it among the actual concreta or in the concrete subtype ontic. The weak version NecessaryBeing m.ontic w (c778a6ca; backing result necessaryBearer drops the concreteness conjunct) gives only an existing necessary individual, possibly not concrete.",
