@@ -113,6 +113,16 @@ jobs:
             base=$BEFORE
           fi
           python3 scripts/affected_results.py check-research-metadata --base "$base" --head HEAD
+      # Definitional inclusion between senses (#2212): Lean recomputes which
+      # sense declarations are defined from other senses of their
+      # disambiguation and which senses statement declarations state; the
+      # generated corpus/sense-inclusions.json must match (`lake build &&
+      # truth senses inclusions --write`). It runs before `truth check`, which
+      # reads the file offline and fails on a stale entry, so a Lean PR sees
+      # this step's message first.
+      - name: Recompute the definitional inclusions between senses
+        if: needs.comparator-plan.outputs.lean == 'true'
+        run: target/release/truth senses inclusions
       - name: Validate corpus metadata and source bindings
         run: target/release/truth check
       - name: Keep research proofs in compiled Lean modules
@@ -252,9 +262,18 @@ jobs:
               echo '```'
             } | tee -a "$GITHUB_STEP_SUMMARY"
           fi
-      - name: Report the orphan-count delta
+      # Identities first (#2245): the results whose placement or provenance changed,
+      # with their old and new standing; counts only on a closing scale diagnostic.
+      - name: Report result placement changes
         if: always() && github.event_name == 'pull_request'
-        run: target/release/truth orphans --base HEAD^1 | tee -a "$GITHUB_STEP_SUMMARY"
+        run: |
+          set -o pipefail
+          {
+            echo "### Result placement changes (\`truth orphans --base HEAD^1\`)"
+            echo '```text'
+            target/release/truth orphans --base HEAD^1
+            echo '```'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
       # Cohesive-graph goal (owner direction, 2026-11-26): the report shows statements
       # with no recorded contact with the root (counts are not a score) and every
       # connection plan. On a PR (checkout is the merge commit, so HEAD^1 is the base)

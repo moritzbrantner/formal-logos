@@ -50,6 +50,7 @@ public import TruthCore.Results.Explanation.LocationPersistence.Solution
 public import TruthCore.Results.Explanation.MechanismInterventionParity.Solution
 public import TruthCore.Results.Explanation.NecessaryFactBoundary.Solution
 public import TruthCore.Results.Explanation.NecessaryUltimateSource.Solution
+public import TruthCore.Results.Explanation.NextValueExposure.Solution
 public import TruthCore.Results.Explanation.NoBruteCompatibility.Solution
 public import TruthCore.Results.Explanation.NoBruteExistence.Solution
 public import TruthCore.Results.Explanation.NoBruteExplainedSource.Solution

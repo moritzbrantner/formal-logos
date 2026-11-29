@@ -117,6 +117,30 @@ fn shared_transcription_closure_fixture_in_either_order() {
             fixture["expected_closed_via_transcription"],
             "reverse={reverse}"
         );
+        // #1842: T5's rule (d) closure rests on OPEN through PROVED (rule (a)
+        // from the open leaf), so it relabels OPEN; every other rule (d)
+        // closure here is established and rests on no open premise.
+        let leaves: BTreeMap<&str, &Value> = report["closed_via_transcription"]
+            .as_array()
+            .expect("closed_via_transcription")
+            .iter()
+            .map(|item| {
+                (
+                    item["statement_id"].as_str().unwrap(),
+                    &item["open_leaf_statement_ids"],
+                )
+            })
+            .collect();
+        assert_eq!(
+            json!(leaves),
+            json!({"D2": [], "T1": [], "T2": [], "T4": [], "T5": ["OPEN"]}),
+            "reverse={reverse}"
+        );
+        assert_eq!(
+            report["closed_open_leaves"],
+            json!({"PROVED": ["OPEN"], "REF2": ["OPEN"], "T5": ["OPEN"]}),
+            "reverse={reverse}"
+        );
     }
 }
 

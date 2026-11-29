@@ -1,8 +1,9 @@
 //! `truth orphans [--by module|family] [--all] [--senses]`: verified work
 //! that does not reach the frontier root, with each result's placement state
 //! (`--all` lists every disconnected result; by default only unplaced ones).
-//! `truth orphans --base REV`: the change of its count from a base revision
-//! (Python `scripts/orphan_summary.py --base`). `truth orphans --base REV
+//! `truth orphans --base REV`: the results whose placement or provenance
+//! changed since a base revision, by identity and standing (counts only as a
+//! closing scale diagnostic). `truth orphans --base REV
 //! --gate`: the placement gate; it fails (exit 1) when a result new since the
 //! base, or whose argument changed or placement was lost, is unplaced.
 
@@ -49,7 +50,7 @@ fn run(args: &Args, operands: &[&str]) -> Output {
         if args.gate {
             return gate(args, &corpus, &aliases, &frontier_root, base);
         }
-        return Ok(count_delta(args, &corpus, &aliases, &frontier_root, base));
+        return Ok(changes(args, &corpus, &aliases, &frontier_root, base));
     }
     let (mut output, text) = if args.senses {
         let report = orphans::sense_report(&args.root, &corpus, &frontier_root);
@@ -94,38 +95,46 @@ fn gate(
     })
 }
 
-/// Python `scripts/orphan_summary.py --base REV`: the disconnected count at
-/// the head (the working tree; its failure fails the command) and at `base`.
-/// A base that cannot be read or computed is reported as unavailable on
-/// stderr and in the output, never as a zero baseline, and does not fail.
-fn count_delta(
+/// The results whose placement state, provenance key or standing changed
+/// since `base` (the head is the working tree; its failure fails the
+/// command), by identity, with the count of results not reaching the root as
+/// a closing scale diagnostic. A base that cannot be read or computed is
+/// reported as unavailable on stderr and in the output, never as a zero
+/// baseline, and does not fail.
+fn changes(
     args: &Args,
     corpus: &Corpus,
     aliases: &Aliases,
     frontier_root: &str,
     base: &str,
 ) -> (Value, Option<String>) {
-    let head = orphans::disconnected_count(&args.root, corpus, frontier_root);
-    let legacy_root = aliases.legacy(frontier_root);
     let root = args.frontier_root_set().then_some(frontier_root);
-    let (previous, engine, error) = match orphans::revision_count(&args.root, base, root) {
-        Ok(count) => (Some(count), Some("rust"), None),
+    let mut output = match orphans::revision_changes(&args.root, corpus, frontier_root, base, root)
+    {
+        Ok(report) => {
+            let mut report = report;
+            report["base_error"] = Value::Null;
+            report["engines"] = json!({"base": "rust", "head": "rust"});
+            report
+        }
         Err(error) => {
             eprintln!("Orphan baseline unavailable: {error}");
-            (None, None, Some(error))
+            let head = orphans::disconnected_count(&args.root, corpus, frontier_root);
+            json!({
+                "root": frontier_root,
+                "base": base,
+                "changed": null,
+                "changes": null,
+                "base_count": null,
+                "head_count": head,
+                "delta": null,
+                "base_error": error,
+                "engines": {"base": null, "head": "rust"},
+            })
         }
     };
-    let text = orphans::format_count_summary(legacy_root, base, head, previous);
-    let output = json!({
-        "schema_version": 1,
-        "root": frontier_root,
-        "base": base,
-        "base_count": previous,
-        "head_count": head,
-        "delta": previous.map(|previous| head as i64 - previous as i64),
-        "base_error": error,
-        "engines": {"base": engine, "head": "rust"},
-        "input_identity": corpus.input_identity(),
-    });
+    output["schema_version"] = json!(1);
+    output["input_identity"] = json!(corpus.input_identity());
+    let text = aliases.humanize(&orphans::format_placement_changes(&output));
     (output, Some(text))
 }

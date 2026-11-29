@@ -389,6 +389,7 @@ public import TruthCore.Results.Causality.RegressAccessibilityUnboundedDepth.Sol
 public import TruthCore.Results.Causality.RegressReadingsCoincide.Solution
 public import TruthCore.Results.Causality.RegressRivalCoverage.Coverage.Solution
 public import TruthCore.Results.Causality.RelationalReceipt.Solution
+public import TruthCore.Results.Causality.RelayBlockBound.Solution
 public import TruthCore.Results.Causality.RelayCutSensitivity.Solution
 public import TruthCore.Results.Causality.RelayFeedInventory.Solution
 public import TruthCore.Results.Causality.RelaySourceRecognition.Solution

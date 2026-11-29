@@ -290,6 +290,7 @@ public import TruthCore.Causality.ReflexiveDependenceScope
 public import TruthCore.Causality.RegressReadings
 public import TruthCore.Causality.RegressRivalCoverage
 public import TruthCore.Causality.RelationalReceipt
+public import TruthCore.Causality.RelayBlockBound
 public import TruthCore.Causality.RelayCutSensitivity
 public import TruthCore.Causality.RelayFeedInventory
 public import TruthCore.Causality.RelaySourceRecognition

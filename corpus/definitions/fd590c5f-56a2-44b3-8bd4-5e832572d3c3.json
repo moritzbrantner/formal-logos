@@ -1,0 +1,9 @@
+{
+  "id": "fd590c5f-56a2-44b3-8bd4-5e832572d3c3",
+  "label": "Populated one-step recombination at every observation cutoff",
+  "term": "recombination at every cutoff",
+  "definition": "PopulatedAtEveryCutoff allowed holds when for every cutoff n some complete trace is Admitted allowed n, that is, true through n and allowed. OneStepRichAtEveryCutoff allowed holds when OneStepRich allowed n holds for every n: any admitted history can be copied through any m at or after n and continued at m+1 by either Boolean value within the same selector.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.NextValueExposure.OneStepRichAtEveryCutoff",
+  "note": "This one stipulative record covers two declarations: lean_declaration names OneStepRichAtEveryCutoff, and the record also defines TruthCore.Explanation.NextValueExposure.PopulatedAtEveryCutoff. The same fixed selector allowed is used at every cutoff; the #1927 parity selector, which depends on the cutoff, is not of this kind. The every-cutoff quantifier is needed because the #1808 stance norm quantifies over every horizon. PopulatedAtEveryCutoff is the companion nonemptiness premise; without it the empty selector is vacuously one-step rich. Neither premise includes #1874's prefix closure. Whether any real metaphysics admits such a selector, and in particular whether brute contingency supplies it, is OPEN (see the #1874 finite-recombination attempt recorded in docs/notes/no-foundation-law-chaos.md)."
+}
