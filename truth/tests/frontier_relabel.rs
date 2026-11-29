@@ -329,6 +329,71 @@ fn a_later_non_circular_rule_a_step_keeps_the_proved_label() {
     );
 }
 
+/// The strength-registration variant of the ordering artifact (#2247 review):
+/// X and R both close by rule (d) from P in the same pass, and a verified
+/// non-transcription registration R => X derives X from R. The registration
+/// loop skips X (already closed), but the derivation still counts: X is
+/// `proved`, exactly as with an ordinary argument, and R is relabeling.
+#[test]
+fn a_skipped_strength_registration_still_keeps_the_proved_label() {
+    let directory = TempDir::new("registration");
+    let root = directory.0.as_path();
+    git(root, &["init", "-q"]);
+    const LEAF: &str = STRONG;
+    const P: &str = WEAK;
+    const X: &str = FRAME;
+    const R: &str = THEORY;
+    statement(root, ROOT, "ROOT");
+    statement(root, LEAF, "Leaf");
+    statement(root, P, "P");
+    statement(root, X, "X");
+    statement(root, R, "R");
+    argument(root, 1, &[X, R], ROOT, None);
+    argument(root, 3, &[P], X, Some("instantiation"));
+    argument(root, 4, &[P], R, Some("instantiation"));
+    git(root, &["add", "-A"]);
+    git(root, &["commit", "-qm", "base"]);
+    git(root, &["tag", "BASE"]);
+    argument(root, 2, &[LEAF], P, None);
+    argument(root, 5, &[R], X, None);
+    let registration = relation(root, 1, ("statement", R), "strengthens", X);
+    let path = root.join(format!("corpus/relations/{registration}.json"));
+    let mut record: Value = serde_json::from_str(&fs::read_to_string(&path).unwrap()).unwrap();
+    record["verification_result_id"] = json!("30000005-0000-4000-8000-000000000000");
+    fs::write(&path, serde_json::to_string_pretty(&record).unwrap()).unwrap();
+    git(root, &["add", "-A"]);
+    git(root, &["commit", "-qm", "head"]);
+
+    let report: Value =
+        serde_json::from_str(&truth(root, true, &["frontier", "--reaching-root"])).unwrap();
+    assert_leaf_invariant(&report);
+    assert_eq!(
+        report["strength_order"][0]["argument_id"],
+        "20000005-0000-4000-8000-000000000000"
+    );
+    let closed = &report["closed_statements"];
+    assert_eq!(closed[P], "proved");
+    assert_eq!(closed[X], "proved");
+    assert_eq!(closed[R], "via_transcription");
+    assert_eq!(report["closed_open_leaves"][X], json!([LEAF]));
+
+    let delta: Value =
+        serde_json::from_str(&truth(root, true, &["frontier-diff", "--base", "BASE"])).unwrap();
+    let relabeled: Vec<&str> = delta["relabeled_closures"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|closure| closure["statement_id"].as_str().unwrap())
+        .collect();
+    assert_eq!(relabeled, [R]);
+    assert_eq!(delta["moved"]["bare -> closed"], json!([P, X]));
+    assert_eq!(delta["closure_reasons"][X], "proved");
+    assert_eq!(
+        delta["closed_from_open_premises"][X],
+        json!([{"statement_id": LEAF, "status": "bare"}])
+    );
+}
+
 #[test]
 fn transcription_closures_from_an_open_leaf_are_reported_as_relabeling() {
     let directory = TempDir::new("diff");

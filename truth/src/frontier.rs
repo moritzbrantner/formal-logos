@@ -1077,29 +1077,32 @@ impl<'a> Frontier<'a> {
         let fires = |premise: &str| {
             closed.contains(premise) || ungrounded.contains(premise) || !concluded.contains(premise)
         };
+        let derives = |premises: Vec<&'a str>, statement: &str| {
+            premises.iter().all(|premise| fires(premise)) && !reaches(premises, statement)
+        };
         let proved_after_transcription: HashSet<&str> = via_transcription
             .keys()
             .copied()
-            .filter(|statement| proved.contains(statement))
             .filter(|statement| {
-                let sound = self
-                    .sound_steps
-                    .iter()
-                    .copied()
-                    .filter(|argument| text(argument, "conclusion_statement_id") == *statement)
-                    .map(Self::premises);
-                let registered = self
-                    .registration_steps
-                    .iter()
-                    .filter(|(id, argument, transcribed)| {
-                        !*transcribed
-                            && active.contains(id)
-                            && text(argument, "conclusion_statement_id") == *statement
-                    })
-                    .map(|(_, argument, _)| vec![strong_of(argument)]);
-                sound.chain(registered).any(|premises| {
-                    premises.iter().all(|premise| fires(premise)) && !reaches(premises, statement)
-                })
+                // Every eligible strength registration counts, although the
+                // registration loop skips an already-closed weak version.
+                let registered =
+                    self.registration_steps
+                        .iter()
+                        .any(|(id, argument, transcribed)| {
+                            !*transcribed
+                                && active.contains(id)
+                                && text(argument, "conclusion_statement_id") == *statement
+                                && derives(vec![strong_of(argument)], statement)
+                        });
+                // A sound step whose premises qualify fires even on a closed
+                // conclusion, so only `proved` statements can have one.
+                registered
+                    || (proved.contains(statement)
+                        && self.sound_steps.iter().any(|argument| {
+                            text(argument, "conclusion_statement_id") == *statement
+                                && derives(Self::premises(argument), statement)
+                        }))
             })
             .collect();
         let set_aside_registrations = self
