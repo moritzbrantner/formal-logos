@@ -14,7 +14,7 @@ results = "TruthCore.Results.Causality.TermSenseForks3"
 id = "STMT-MAXIME-SENSES-EXHAUSTIVE"
 lean = "MaximeSensesExhaustive"
 paraphrase = "OPEN frontier premise (coverage, attribution deferred): each of the two uses of the superlative in the quarta via's last step (something is maxime ens; what is maxime in being causes being in all others) is read in one of three senses, merely maximal in being (MAXIME_1, IsMaximalIn at esse), greatest represented degree of being (MAXIME_2, GreatestDegreeBearer at esse) or more a being than every other thing (MAXIME_3, StrictlyGreatestIn at esse), selected by the route's reading, and the use's predicate is exactly that sense's predicate. Anselm's greatest conceivable being is not listed: a rival who reads the quarta via that way denies this premise."
-definitions = ["DEF-ROUTE-SENSE-SELECTION", "DEF-MAXIME-ENS", "DEF-GREATEST-DEGREE-IN-A-PERFECTION", "DEF-GREATEST-BEING-STRICT", "DEF-ESSE"]
+definitions = ["DEF-ROUTE-SENSE-SELECTION", "DEF-MAXIME-ENS", "DEF-GREATEST-DEGREE-IN-A-PERFECTION", "DEF-GREATEST-BEING-STRICT", "DEF-ESSE", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["DISAMB-MAXIME-ENS"]
 
 [[statement]]
@@ -42,7 +42,7 @@ disambiguations = ["DISAMB-MAXIME-ENS"]
 id = "STMT-SOME-BEING-MAXIMAL-IN-BEING"
 lean = "SomeBeingMaximalInBeing"
 paraphrase = "MAXIME_1 (attribution deferred): some being is MAXIMAL in being: it has being and nothing is more a being than it. It does not say that this being exceeds every other being."
-definitions = ["DEF-MAXIME-ENS", "DEF-MORE-IN", "DEF-ESSE"]
+definitions = ["DEF-MAXIME-ENS", "DEF-MORE-IN", "DEF-ESSE", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["DISAMB-MAXIME-ENS"]
 
 [[statement]]
@@ -70,14 +70,14 @@ disambiguations = ["DISAMB-MAXIME-ENS"]
 id = "STMT-GREATEST-IN-BEING-IS-MAXIMAL"
 lean = "GreatestInBeingIsMaximal"
 paraphrase = "OPEN sense bridge MAXIME_2 to MAXIME_1 (attribution deferred): whatever has the GREATEST represented degree of being is MAXIMAL in being, nothing being more a being than it."
-definitions = ["DEF-GREATEST-DEGREE-IN-A-PERFECTION", "DEF-MAXIME-ENS", "DEF-ESSE"]
+definitions = ["DEF-GREATEST-DEGREE-IN-A-PERFECTION", "DEF-MAXIME-ENS", "DEF-ESSE", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["DISAMB-MAXIME-ENS"]
 
 [[statement]]
 id = "STMT-STRICTLY-GREATEST-IN-BEING-IS-MAXIMAL"
 lean = "StrictlyGreatestInBeingIsMaximal"
 paraphrase = "OPEN sense bridge MAXIME_3 to MAXIME_1 (attribution deferred): whatever is STRICTLY greatest in being is MAXIMAL in being, nothing being more a being than it."
-definitions = ["DEF-GREATEST-BEING-STRICT", "DEF-MAXIME-ENS", "DEF-ESSE"]
+definitions = ["DEF-GREATEST-BEING-STRICT", "DEF-MAXIME-ENS", "DEF-ESSE", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["DISAMB-MAXIME-ENS"]
 
 [[statement]]
@@ -91,7 +91,7 @@ disambiguations = ["DISAMB-MAXIME-ENS"]
 id = "STMT-MAXIMAL-IN-BEING-IS-STRICTLY-GREATEST"
 lean = "MaximalInBeingIsStrictlyGreatest"
 paraphrase = "OPEN sense bridge MAXIME_1 to MAXIME_3 (attribution deferred): whatever is MAXIMAL in being is STRICTLY greatest in being, more a being than every other thing. What the STRICT reading of the causal principle needs to reach the MAXIMAL root statement STMT-MAXIMUM-IN-BEING-CAUSES-ALL-BEINGS."
-definitions = ["DEF-MAXIME-ENS", "DEF-GREATEST-BEING-STRICT", "DEF-ESSE"]
+definitions = ["DEF-MAXIME-ENS", "DEF-GREATEST-BEING-STRICT", "DEF-ESSE", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["DISAMB-MAXIME-ENS"]
 
 [[statement]]
@@ -163,7 +163,7 @@ disambiguations = ["DISAMB-POTENCY"]
 id = "STMT-TERM-SENSE-FORKS-3-CONTROLS"
 lean = "TermSenseForks3Controls"
 paraphrase = "Finite interpretations for the maxime-ens and potency forks: per term, a model in which coverage holds, exclusivity fails, the two uses are read in different senses, every other premise of the joint theorem holds and its conclusion fails; per term, the same with coverage failing instead; a nonvacuity witness per joint theorem; for MAXIME_2 and MAXIME_3, a model of the existence-layer branch without its sense bridge in which the conclusion fails; a tied-maxima model in which the STRICT causal principle holds vacuously and STMT-MAXIMUM-IN-BEING-CAUSES-ALL-BEINGS fails; a model with asymmetric more-in and two tied maximal beings, so that a MAXIMAL being exists and no STRICTLY greatest one does; and omission models for both premises of the ADOPTED potency branch. Satisfiability and omission only; no model describes reality."
-definitions = ["DEF-ROUTE-SENSE-SELECTION", "DEF-MAXIME-ENS", "DEF-GREATEST-DEGREE-IN-A-PERFECTION", "DEF-GREATEST-BEING-STRICT", "DEF-POTENCY", "DEF-CAPACITY-TO-BE"]
+definitions = ["DEF-ROUTE-SENSE-SELECTION", "DEF-MAXIME-ENS", "DEF-GREATEST-DEGREE-IN-A-PERFECTION", "DEF-GREATEST-BEING-STRICT", "DEF-POTENCY", "DEF-CAPACITY-TO-BE", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["DISAMB-MAXIME-ENS", "DISAMB-POTENCY"]
 
 # ---- Arguments: maxime ens ----

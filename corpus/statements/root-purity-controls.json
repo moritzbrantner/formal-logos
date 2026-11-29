@@ -6,7 +6,6 @@
   "lean_declaration": "TruthCore.Causality.RootPurity.Control.Certificate",
   "definition_ids": [
     "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
-    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
@@ -29,7 +28,8 @@
     "3aba5f19-f48d-50db-bc57-93ba2e99f845",
     "65e38ffa-5a1c-55d0-935c-6538d843b780",
     "b5ac268c-7497-5780-a154-3f84c34ac709",
-    "cfadc1f4-dd30-5f4f-a336-a0b9c1b1182d"
+    "cfadc1f4-dd30-5f4f-a336-a0b9c1b1182d",
+    "a1b2e330-388f-4120-bc5c-969642317792"
   ],
   "disambiguation_ids": [
     "9403807f-f7d4-5ce8-a8ba-ca53ed932959",

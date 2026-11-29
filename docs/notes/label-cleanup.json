@@ -1218,235 +1218,6 @@
  },
  {
   "kind": "argument",
-  "id": "d6e5072d-039d-50f3-af9d-22e4c7249db2",
-  "legacy_id": "CATHOLICISM-FROM-Q11-WITNESS-WITHOUT-MOTION",
-  "label": "Catholicism is TRUE_1: the Catholic Church is a teaching authority…, from q11 witness without…",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "e02bea79-5a3a-5a28-9214-6b98007aaccf",
-  "legacy_id": "CATHOLICISM-FROM-FULL-DESCRIPTION-WITHOUT-MOTION",
-  "label": "Catholicism is TRUE_1: the Catholic Church is a teaching…, from full description without MOTION_1",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "2b96f446-40e8-5331-a65b-1b9dcf59ba32",
-  "legacy_id": "CATHOLICISM-FROM-IDENTITY-WITNESS-WITHOUT-MOTION",
-  "label": "Catholicism is TRUE_1: the Catholic Church is a teaching…, from identity witness without MOTION_1",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "3d06eda4-a309-5dc2-867f-513e8015f186",
-  "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA-VIA-FULL-DESCRIPTION",
-  "label": "Catholicism is TRUE_1: the Catholic Church is a teaching…, from prima via via full description",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "44782677-87e7-5a7b-818e-efae124fd1e3",
-  "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA-WITH-CLASSICAL-ATTRIBUTES",
-  "label": "Catholicism is TRUE_1: the Catholic Church is a teaching…, from prima via with classical attributes",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "34293f25-0661-531c-ab37-e58a94e73514",
-  "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA-WITH-Q11-UNIQUENESS",
-  "label": "Catholicism is TRUE_1: the Catholic Church is a teaching…, from prima via with q11 uniqueness",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "100fd420-186b-5501-9b2b-3eecd57b33a5",
-  "legacy_id": "CATHOLICISM-FROM-QUARTA-VIA-WITH-CLASSICAL-ATTRIBUTES",
-  "label": "Catholicism is TRUE_1: the Catholic Church is a teaching…, from quarta via with classical attributes",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "18dae702-e9b4-5466-9481-c862b54a783f",
-  "legacy_id": "CATHOLICISM-FROM-QUARTA-VIA-WITHOUT-TRUTH-BRIDGE",
-  "label": "Catholicism is TRUE_1: the Catholic Church is a teaching…, from quarta via without truth bridge",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "3b0f4fa5-b147-557f-b169-dd789ce9b8c8",
-  "legacy_id": "CATHOLICISM-FROM-EFFICIENT-REGRESS-WITH-CLASSICAL-ATTRIBUTES",
-  "label": "Catholicism is TRUE_1: the Catholic Church is a…, from efficient regress with classical attributes",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "93b55dd2-b8d8-5012-823b-7cdd0fdac6f8",
-  "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA-VIA-FULL-DESCRIPTION-ADOPTED-POTENCY",
-  "label": "Catholicism is TRUE_1: the Catholic Church is a…, from prima via via full description adopted…",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "57cedd02-c0c6-5556-a43e-17be2b367986",
-  "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA-WITH-CLASSICAL-ATTRIBUTES-IDENTITY",
-  "label": "Catholicism is TRUE_1: the Catholic Church is a…, from prima via with classical attributes identity",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "ac6c9243-b40b-5902-873c-c74f2f42ec3e",
-  "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA-WITH-Q11-UNIQUENESS-ADOPTED-POTENCY",
-  "label": "Catholicism is TRUE_1: the Catholic Church is a…, from prima via with q11 uniqueness adopted…",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "7217cf65-f05f-56bf-a1e1-2f9f36b27d0b",
-  "legacy_id": "CATHOLICISM-FROM-QUARTA-VIA-WITHOUT-TRUTH-BRIDGE-ADOPTED-POTENCY",
-  "label": "Catholicism is TRUE_1: the Catholic Church is…, from quarta via without truth bridge adopted…",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "abccd997-e3ab-5391-bade-eb9f35b72c49",
-  "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA-WITH-CLASSICAL-ATTRIBUTES-ADOPTED-POTENCY",
-  "label": "Catholicism is TRUE_1: the Catholic Church…, from prima via with classical attributes adopted…",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "1deb1d29-d514-591d-9b2d-26eb4401d371",
-  "legacy_id": "NECESSARY-CLASSICAL-GOD-CASE-ADOPTED-POTENCY",
-  "label": "Catholicism is TRUE_1: the Catholic…, from Some candidate is CONCRETE_6 and exists at… and 31 more",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "3357fa30-62a8-5d78-b596-cef0d5fc5612",
-  "legacy_id": "NECESSARY-CLASSICAL-GOD-CASE",
-  "label": "Catholicism is TRUE_1: the Catholic…, from Some candidate is CONCRETE_6 and exists at… and 31… (2)",
-  "flags": [
-   "duplicate",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "1a88e3e9-bacc-5e4d-b53e-abb957a31dcb",
-  "legacy_id": "CATHOLICISM-FROM-EFFICIENT-REGRESS-WITH-CLASSICAL-ATTRIBUTES-IDENTITY",
-  "label": "Catholicism is TRUE_1: the Catholic…, from efficient regress with classical attributes identity",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "c1834d8b-eef3-569f-94ad-045e797870d2",
-  "legacy_id": "CATHOLICISM-FROM-QUARTA-VIA-WITH-CLASSICAL-ATTRIBUTES-ADOPTED-POTENCY",
-  "label": "Catholicism is TRUE_1: the Catholic…, from quarta via with classical attributes adopted POTENCY_1",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "1b0b6233-db6e-5f61-89fe-38d19ceda473",
-  "legacy_id": "CATHOLICISM-FROM-EFFICIENT-REGRESS-WITH-CLASSICAL-ATTRIBUTES-ADOPTED-POTENCY",
-  "label": "Catholicism is TRUE_1: the…, from efficient regress with classical attributes adopted POTENCY_1",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "c80c6911-4021-5efd-acee-03db7e988eb6",
-  "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA-WITH-CLASSICAL-ATTRIBUTES-IDENTITY-ADOPTED-POTENCY",
-  "label": "Catholicism is TRUE_1: the…, from prima via with classical attributes identity adopted POTENCY_1",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "87ba10fe-390a-526b-ab97-4b7107e3d3fe",
-  "legacy_id": "CATHOLICISM-FROM-EFFICIENT-REGRESS-WITH-CLASSICAL-ATTRIBUTES-IDENTITY-ADOPTED-POTENCY",
-  "label": "Catholicism is TRUE_1…, from efficient regress with classical attributes identity adopted POTENCY_1",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "1c5edad9-d40a-538f-946d-b427fcc25228",
-  "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA",
-  "label": "Catholicism is true: the Catholic Church is a teaching authority founded by GOD_4…, from prima via",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "db31cea1-b52f-502b-9ef5-2048d684c7d5",
-  "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA-ADOPTED-POTENCY",
-  "label": "Catholicism is true: the Catholic Church is a teaching authority…, from prima via adopted POTENCY_1",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "846a7b31-ebc1-56af-ad25-cbf057b037f3",
   "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA-VIA-MAXIME-ENS",
   "label": "Catholicism is true: the Catholic Church is a teaching authority…, from prima via via maxime ens",
@@ -1458,15 +1229,6 @@
  },
  {
   "kind": "argument",
-  "id": "8df2faad-cda4-5e37-b99b-1c5dca7be900",
-  "legacy_id": "NECESSARY-CLASSICAL-GOD-CASE-SENSE-FORK",
-  "label": "Catholicism is true: the Catholic Church is a…, from Fork node: the intended reading of… and 7 more",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "7ce8ad4e-e58c-5ec3-8f00-26e1d37f01ba",
   "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA-VIA-MAXIME-ENS-ADOPTED-POTENCY",
   "label": "Catholicism is true: the Catholic Church is a…, from prima via via maxime ens adopted POTENCY_1",
@@ -1474,15 +1236,6 @@
    "from-legacy-id",
    "truncated",
    "untagged-sense"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "88671579-84e3-59b5-b507-c05fb0336022",
-  "legacy_id": "CATHOLICISM-SKELETON",
-  "label": "Catholicism is true: the Catholic…, from GOD_4 exists: there is something that is… and 8 more",
-  "flags": [
-   "truncated"
   ]
  },
  {
@@ -5750,15 +5503,6 @@
   "id": "81676321-9948-58d8-832c-34458d552973",
   "legacy_id": "LOCAL-FRAME-POSSIBLE-EXTERNAL-CAUSE",
   "label": "Some SAME rigid individual satisfies the…, from The chosen frame is Euclidean: any two… and 3 more",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "a161fd71-f467-5191-af63-75c14fd0c87b",
-  "legacy_id": "ACTUAL-COMMON-ROOT-UNIQUENESS",
-  "label": "Some actual concrete root of the selected grounding…, from One actual concrete root at w directly…",
   "flags": [
    "truncated"
   ]
@@ -13601,15 +13345,6 @@
   "id": "f0677636-f91e-5545-8df8-d1946d8ef449",
   "legacy_id": "ARIST-MET-993B-CAUSE-MOST-SUCH-A",
   "label": "Aristotle, Metaphysics II.1, 993b24-31: If distinct cause and effect have a quality under a shared…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "claim",
-  "id": "b7d959b1-10df-5e0a-b7c6-d0773878ea0a",
-  "legacy_id": "ARIST-MET-993B-AS-TO-BEING-SO-TO-TRUTH-A",
-  "label": "Aristotle, Metaphysics II.1, 993b30-31: As each thing stands in respect of being, so it stands in…",
   "flags": [
    "truncated"
   ]
@@ -28198,15 +27933,6 @@
  },
  {
   "kind": "claim",
-  "id": "5bfe3093-c298-57bd-9550-a0e2ffe5e961",
-  "legacy_id": "AQUINAS-ST-I-Q14-A1-IMMATERIALITY-REASON-OF-KNOWLEDGE",
-  "label": "Thomas Aquinas, Summa theologiae I q.14 a.1…: What is ALTOGETHER_IMMATERIAL_2, neither composed of…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "claim",
   "id": "c9ad52b9-4eeb-5968-93d7-86e736a5d817",
   "legacy_id": "AQUINAS-ST-I-Q16-A1-TRUTH-OF-THINGS-A",
   "label": "Thomas Aquinas, Summa theologiae I q.16 a.1…: A thing is called TRUE_1 absolutely by its relation…",
@@ -28826,15 +28552,6 @@
   "label": "Thomas Aquinas, Summa theologiae I q.2 a.3…: Whatever is being moved in a respect is moved in… (2)",
   "flags": [
    "duplicate",
-   "truncated"
-  ]
- },
- {
-  "kind": "claim",
-  "id": "545c7ed6-cc7c-56f0-ab1a-7aa11de6cc2d",
-  "legacy_id": "AQUINAS-ST-I-Q2-A3-MOST-TRUE-MOST-BEING-A",
-  "label": "Thomas Aquinas, Summa theologiae I q.2 a.3…: Whatever is maximally TRUE_1 is maximally a being",
-  "flags": [
    "truncated"
   ]
  },
@@ -40176,16 +39893,6 @@
  },
  {
   "kind": "definition",
-  "id": "15399dcf-49c1-5054-9e71-4a192dfa3453",
-  "legacy_id": "DEF-ROOT-INTELLECT-WILL",
-  "label": "Same necessary root with structural…: Fifteen-input same-witness composition",
-  "flags": [
-   "ids-replaced",
-   "truncated"
-  ]
- },
- {
-  "kind": "definition",
   "id": "11b3c2a2-b568-5df5-ae85-99f14f206e75",
   "legacy_id": "DEF-SELECTED-EFFECT-SAME-ACT",
   "label": "Same performed act at every accessible…: For a selected standpoint w and one rigid token a…",
@@ -41190,15 +40897,6 @@
   "id": "a298c8b6-9c0f-51a5-8778-9022c22622d5",
   "legacy_id": "DEF-THOUGHT-CHANGE-CLASSIFICATION",
   "label": "THOUGHT_TO_CHANGE_CLASSIFICATION_2: ThoughtChangeBridge Thought Change means ∀ e, Thought e →…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "definition",
-  "id": "b412016a-43c1-5c4a-abb0-4e53d343d508",
-  "legacy_id": "DEF-ONTOLOGICAL-TRUTH",
-  "label": "TRUE_1, said of things: Truth said of a thing is its conformity to the intellect on which it…",
   "flags": [
    "truncated"
   ]
@@ -51189,15 +50887,6 @@
   "id": "5c48c96e-9860-53f9-90ec-4710d63394c7",
   "legacy_id": "INF-CHURCH-DEFINITION-INTERPRETATION-MODELS",
   "label": "Six schema controls witness triple overlap, the spiritual criterion alone…, by Constructive-proof",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "1116dc39-7cb2-55e1-80b7-091ab4a3be1c",
-  "legacy_id": "INF-COMPOSITE-UNITING-CAUSE-CONTROLS",
-  "label": "Six stipulated finite interpretations of the composition/uniting/causal…, by Model-construction",
   "flags": [
    "truncated"
   ]
@@ -63030,15 +62719,6 @@
  },
  {
   "kind": "statement",
-  "id": "a4d3261a-3239-5b44-9953-64ab1b0ed762",
-  "legacy_id": "STMT-ACT-SIMPLY-PRIOR-TO-POTENCY",
-  "label": "Act is SIMPLY_PRIOR_1 to POTENCY_1: whatever is in POTENCY_1 in a respect is simply posterior to…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "197ac723-487c-5fa2-8800-4b441d322014",
   "legacy_id": "STMT-ACT-PRIOR-TO-POTENCY-IN-ROUTE-SENSE",
   "label": "Act is prior to POTENCY_1 in the route's sense of 'prior': whatever is in POTENCY_1 in a respect is…",
@@ -64558,15 +64238,6 @@
   "id": "c41962ba-9ff9-511a-a837-d5339dc2c690",
   "legacy_id": "STMT-NECESSARY-IF-FORWARD-VALID-AT",
   "label": "At the named standpoint, every world predicate G satisfies the forward necessary-if-existent…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "86efed1a-f353-5b5d-9431-df7fc643ace1",
-  "legacy_id": "STMT-SIMPLY-PRIOR-IS-ACTUAL-CONCRETE-GROUND",
-  "label": "At the reading world w, whatever is SIMPLY_PRIOR_1 to something other than itself is CONCRETE_6…",
   "flags": [
    "truncated"
   ]
@@ -67890,15 +67561,6 @@
  },
  {
   "kind": "statement",
-  "id": "a1de3d6a-aed9-5b38-a4b1-4f41101c7d96",
-  "legacy_id": "STMT-SELECTED-CAUSAL-CONCRETENESS-COMMITMENT-FAILS",
-  "label": "Exact negation of the original two-clause OwnerCommitmentAt at the SAME selected world, CONCRETE_6…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "2961c9e0-02b5-582e-96bf-3df45cb4e0c4",
   "legacy_id": "STMT-RELIGIOUS-CROSS-DISCOURSE-FACE-VALUE-REJECTED",
   "label": "Exact negation of the stronger analyst local-plus-invariant profile, on the same…",
@@ -68075,15 +67737,6 @@
   "label": "Fideist reply to the shared-reason bridge, unattributed reconstruction: the tradition's 'natural…",
   "flags": [
    "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "beede613-2c17-5fe1-829e-16829d781cfd",
-  "legacy_id": "STMT-ROOT-INTELLECT-WILL",
-  "label": "Fifteen-input same-witness composition",
-  "flags": [
-   "ids-replaced"
   ]
  },
  {
@@ -75732,15 +75385,6 @@
  },
  {
   "kind": "statement",
-  "id": "a6b46d2e-fb76-5123-8fbd-aca4cdc8ebd9",
-  "legacy_id": "STMT-ACTUAL-COMMON-ROOT",
-  "label": "One actual concrete root at w directly grounds every other actual concretum in the SAME selected…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "6c37be2d-578b-5248-93b3-80fa32585e62",
   "legacy_id": "STMT-ROOT-WITHOUT-LIMITING-PRINCIPLE",
   "label": "One and the same actual concrete root at the selected world is necessary at accessible WORLDS_9 and…",
@@ -77730,15 +77374,6 @@
  },
  {
   "kind": "statement",
-  "id": "65602595-151d-5e39-9429-32f1fca0dd66",
-  "legacy_id": "STMT-COMPOSITE-UNITING-CAUSE-CONTROLS",
-  "label": "Six stipulated finite interpretations of the composition/uniting/causal vocabulary",
-  "flags": [
-   "ids-replaced"
-  ]
- },
- {
-  "kind": "statement",
   "id": "01d94ce9-c518-5c04-991e-a1224b0bb847",
   "legacy_id": "STMT-SUBSISTENT-INFINITY-RECEPTION-CONTROLS",
   "label": "Six stipulated finite interpretations of the shared…",
@@ -79645,15 +79280,6 @@
  },
  {
   "kind": "statement",
-  "id": "e27ea8e3-b61d-55a4-aea3-25adf8ff6c2d",
-  "legacy_id": "STMT-ACTUAL-CONCRETE-BORROWING-ESCAPE",
-  "label": "The existing Escape cut principle holds for the recorded actual-CONCRETE_6 existential-grounding…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "0def4617-676a-5780-b468-d5ac5edca964",
   "legacy_id": "STMT-REGRESS-MOTION-TRANSFER",
   "label": "The existing III.3 moving-in-the-moved premise, second-movers bridge and First Way accessibility…",
@@ -80647,15 +80273,6 @@
  },
  {
   "kind": "statement",
-  "id": "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21",
-  "legacy_id": "STMT-ACTUAL-GROUNDING-WF",
-  "label": "The profile's selected relation at w, restricted to candidates that are CONCRETE_6 and exist at w…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "06f229e0-b98f-55fc-b866-ff3c8914bacf",
   "legacy_id": "STMT-FULL-NOMINAL-NAMING-FAILS",
   "label": "The proper-sense full naming leaf is false: it is not the case that every unique fully described…",
@@ -81013,15 +80630,6 @@
   "id": "6f11f813-3b1d-5c3f-89c6-f45c086ee848",
   "legacy_id": "STMT-COMMISSION-GOVERNANCE-IS-NARROW",
   "label": "The selected governing predicate on the existing nine powers matches the unchanged fixed…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "1b1e3f09-f2e9-5949-9c3b-8f7fce26a403",
-  "legacy_id": "STMT-SELECTED-CONE-WELL-FOUNDED",
-  "label": "The selected grounds relation restricted to the subtype of all actual CONCRETE_6 ancestors of…",
   "flags": [
    "truncated"
   ]
@@ -84809,27 +84417,9 @@
  },
  {
   "kind": "result",
-  "id": "b63a1f75-e355-541f-a462-43f079a8b73c",
-  "legacy_id": "ACTUAL-ROOT-NECESSITY-UPGRADE",
-  "label": "There exists an actual concrete root n…, from Some actual concrete root of the selected… and 2 more",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
   "id": "49414f25-18d7-516e-91fa-bdea60dcfcb2",
   "legacy_id": "ACTUAL-ROOT-UNIQUENESS",
   "label": "Some actual concrete root of the…, from Some candidate is CONCRETE_6 and exists at… and 6 more",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
-  "id": "359906e4-9ca9-5779-9c37-2fe858b957d1",
-  "legacy_id": "ACTUAL-ROOTS-WITHOUT-LIMITING-PRINCIPLE",
-  "label": "Every actual concrete root of the…, from Excluded middle as a general principle… and 7 more",
   "flags": [
    "untagged-sense"
   ]
@@ -85052,15 +84642,6 @@
  },
  {
   "kind": "result",
-  "id": "ead7c30a-40a1-5207-8c52-3f1e9443edc6",
-  "legacy_id": "NECESSARY-ANCESTOR-FROM-CONTINGENT-FOUNDATION",
-  "label": "One member of the selected complete actual-concrete grounding cone…, from contingent foundation",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
   "id": "b359aa6d-968e-5398-8ef2-e5629d81e66d",
   "legacy_id": "NECESSARY-CLASSICAL-GOD-ROOT-FROM-MAXIMAL-TARGET-ASYMMETRY",
   "label": "There exists ONE SAME selected actual concrete necessary root n…, from maximal target asymmetry",
@@ -85082,24 +84663,6 @@
   "id": "dbfae638-c7e2-581e-b0d1-d1ef1754d5d1",
   "legacy_id": "NECESSARY-CONCRETE-FROM-BORROWING-ESCAPE",
   "label": "Some concrete individual exists at w and at every world accessible from w…, from borrowing escape",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
-  "id": "8398ecc4-ebc2-5037-9037-84d712bee739",
-  "legacy_id": "NECESSARY-CONCRETE-FROM-CONTINGENT-FOUNDATION",
-  "label": "Some concrete individual exists at w and at every world accessible…, from contingent foundation",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
-  "id": "4bfd6980-203e-5a5f-8646-91364f0c9146",
-  "legacy_id": "NECESSARY-CONCRETE-FROM-EXISTENTIAL-SUPPLY",
-  "label": "Some concrete individual exists at w and at every world accessible from…, from existential supply",
   "flags": [
    "untagged-sense"
   ]
@@ -85268,42 +84831,6 @@
  },
  {
   "kind": "result",
-  "id": "4fe0c132-e8d8-5528-98ed-bee2f2524c46",
-  "legacy_id": "ROOT-PERFECTION-FROM-INFINITY",
-  "label": "Every actual concrete root of the selected grounding relation at w really has every…, from infinity",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
-  "id": "c23092e4-ebda-5259-8355-d80a4d993074",
-  "legacy_id": "ROOT-PERFECTION-FROM-WHOLE-POWER",
-  "label": "Every actual concrete root of the selected grounding relation at w really has…, from whole power",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
-  "id": "3a22cd1f-3249-54e2-8e9f-c0a4759c7578",
-  "legacy_id": "ROOT-PURITY-FROM-NO-LIMITATION",
-  "label": "Every real determination of an actual concrete root of the selected grounding…, from no limitation",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
-  "id": "6e407746-ec13-59b1-b4f5-20e22813d244",
-  "legacy_id": "SELECTED-CONE-NECESSARY-CONCRETE",
-  "label": "Some concrete individual exists at w…, from The specified candidate is CONCRETE_6 and… and 3 more",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
   "id": "06f23500-cdaa-5797-b9a2-fe6d47e24a34",
   "legacy_id": "TERM-SENSE-FORKS-3-CONTROLS",
   "label": "Finite models for the maxime ens and potency sense forks",
@@ -85334,15 +84861,6 @@
   "id": "05817c68-3d1b-5d56-bebd-a551c98ea2b0",
   "legacy_id": "WHOLE-ROSTER-ROOT-EQUIVALENCE",
   "label": "Under actual concrete population and…, from Some candidate is CONCRETE_6 and exists at… and 1 more",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
-  "id": "6d5e7fdc-5a34-5726-a8d0-b461347004ea",
-  "legacy_id": "CLASSICAL-GOD-FROM-POSITIVE-ROOT",
-  "label": "There exists ONE SAME selected actual concrete necessary root n retaining the…, from positive root",
   "flags": [
    "untagged-sense"
   ]
@@ -85433,24 +84951,6 @@
   "id": "8631f4b8-12db-5279-917c-952476ae5eee",
   "legacy_id": "ROOT-WITHOUT-LIMITING-PRINCIPLE",
   "label": "One and the same actual concrete…, from Some candidate is CONCRETE_6 and exists at… and 10 more",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
-  "id": "6971850e-d66f-5507-824d-a384dcb66714",
-  "legacy_id": "SELECTED-NECESSARY-ROUTE-MAXIMUM",
-  "label": "Some concrete individual existing at w…, from The specified candidate is CONCRETE_6 and… and 7 more",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
-  "id": "71cc3e91-3146-53c5-9cad-a1dee0f4aa76",
-  "legacy_id": "UNDERIVED-ROOT-PERFECTION",
-  "label": "There exists ONE witness n that is an…, from One and the same candidate is concrete… and 7 more",
   "flags": [
    "untagged-sense"
   ]

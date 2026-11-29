@@ -17,10 +17,10 @@ results = "TruthCore.Results.Causality.EsseCausePriority"
 # ---------------------------------------------------------------- statements
 
 [[statement]]
-id = "A distinct esse CAUSE_2 of an actual CONCRETE_6 being at w is SIMPLY_PRIOR_1 to it"
+id = "A distinct esse CAUSE_2 of an actual concrete being at w is SIMPLY_PRIOR_1 to it"
 lean = "ActualEsseCausePriority"
 paraphrase = "At the selected world w, for any c and x, if c is distinct from x, x is concrete and exists at w, and c causes x's esse (CausesIn c x esse, the cause-of-perfection relation at esse), then c is simply prior to x. Scoped to actual concreta at one world and to the respect esse; nothing is said of self-causes, of respects other than esse, or of non-actual effects. Derived, not assumed, by composing STMT-ESSE-CAUSE-IS-ACTUAL-CONCRETE-GROUND with STMT-ACTUAL-GROUNDING-IS-SIMPLE-PRIORITY."
-definitions = ["DEF-CAUSE-OF-PERFECTION", "DEF-ESSE", "DEF-SIMPLE-PRIORITY", "DEF-CONCRETE-ESSE-IN-RE", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-CAUSE-OF-PERFECTION", "DEF-ESSE", "DEF-SIMPLE-PRIORITY", "DEF-KANT-ONTOLOGICAL-MODEL"]
 
 [[statement]]
 id = "A distinct esse CAUSE_2 of a thing is SIMPLY_PRIOR_1 to it"
@@ -41,7 +41,7 @@ id = "Actual esse CAUSE_2 is SIMPLY_PRIOR_1, from actual grounding"
 theorem = "actualEsseCausePriority"
 strong_version_needed = { "cb1cdea9-eb6c-578c-8008-84e0d4107fd3" = "The premise is applied to a cause whose actual concreteness is not otherwise available: a maximum in esse (maximumEqualsRoot, actualRootMaximum), the uniting or external cause of a supposed composite or distinct-esse root, or an arbitrary given cause or prior. The proof relies on the premise's output that this cause is concrete and exists at w (ActualConcreteGround c x), either to contradict rootness or as part of the conclusion. The weak version ActualEsseCauseIsActualGround (b17a8954) assumes ActualConcrete c and yields only grounds w c x." }
 premises = ["STMT-ESSE-CAUSE-IS-ACTUAL-CONCRETE-GROUND", "STMT-ACTUAL-GROUNDING-IS-SIMPLE-PRIORITY"]
-conclusion = "A distinct esse CAUSE_2 of an actual CONCRETE_6 being at w is SIMPLY_PRIOR_1 to it"
+conclusion = "A distinct esse CAUSE_2 of an actual concrete being at w is SIMPLY_PRIOR_1 to it"
 axioms = []
 rule = "Chain: the esse-cause bridge makes the cause an actual concrete ground; the grounding bridge applies to two actual concreta"
 meaning = "If c, distinct from the actual concretum x, causes x's esse, the OPEN esse-cause bridge makes c concrete, existing at w and a ground of x under the profile's selected relation; then c and x are both actual concreta related by grounding, so the OPEN grounding-to-priority bridge makes c simply prior to x. The second bridge's actuality antecedent for c is supplied by the first bridge's output. No dependence-for-being, dependence-to-grounding or possible-separation premise occurs. Each bridge is needed (Control.OmitEsseGround, Control.OmitGroundingPriority) and both hold jointly with a nonvacuous instance (Control.Witness). Conditional consequence only; neither bridge is established."
@@ -49,7 +49,7 @@ meaning = "If c, distinct from the actual concretum x, causes x's esse, the OPEN
 [[argument]]
 id = "Distinct esse CAUSE_2 is SIMPLY_PRIOR_1, from actual esse-cause priority"
 theorem = "distinctEsseCausePriority"
-premises = ["A distinct esse CAUSE_2 of an actual CONCRETE_6 being at w is SIMPLY_PRIOR_1 to it", "2f2f5bd2-9b6a-4251-8b93-885996ae08e2", "STMT-ACT-OF-ESSE-SUFFICES-FOR-EXISTENCE-AT", "2d9807a5-ebff-45fd-972f-e241f18713d4"]
+premises = ["A distinct esse CAUSE_2 of an actual concrete being at w is SIMPLY_PRIOR_1 to it", "2f2f5bd2-9b6a-4251-8b93-885996ae08e2", "STMT-ACT-OF-ESSE-SUFFICES-FOR-EXISTENCE-AT", "2d9807a5-ebff-45fd-972f-e241f18713d4"]
 conclusion = "A distinct esse CAUSE_2 of a thing is SIMPLY_PRIOR_1 to it"
 axioms = []
 rule = "Discharge of the actuality antecedent: the effect has esse, hence exists at w and is concrete in the profile"

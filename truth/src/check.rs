@@ -4302,6 +4302,30 @@ fn validate_disambiguation_senses(path: &str, fields: &Obj, lean: &LeanText) -> 
             if let Some(problem) = crate::senses::retirement_problem(retired, &active) {
                 return Err(format!("{path}: sense {}: {problem}", py_str(label)));
             }
+            // A duplicate carries its target's meaning, so it must name the
+            // same Lean declaration (#2222): a distinct declaration is a
+            // distinct sense, which a retirement may not silence.
+            if let Some(target) = retired.get("duplicate_of").and_then(Value::as_str) {
+                let declaration = |entry: &Value| {
+                    entry
+                        .get("lean_declaration")
+                        .and_then(Value::as_str)
+                        .map(str::to_owned)
+                };
+                let target_declaration = senses
+                    .iter()
+                    .find(|other| other.get("id").and_then(Value::as_str) == Some(target))
+                    .and_then(declaration);
+                let own = declaration(sense);
+                if own.is_none() || own != target_declaration {
+                    return Err(format!(
+                        "{path}: sense {}: a duplicate_of retirement must name the same lean_declaration as its target ({} against {})",
+                        py_str(label),
+                        own.as_deref().unwrap_or("none"),
+                        target_declaration.as_deref().unwrap_or("none")
+                    ));
+                }
+            }
             if sense.get("lean_parameters").is_some() {
                 return Err(format!(
                     "{path}: retired sense {} cannot carry lean_parameters",

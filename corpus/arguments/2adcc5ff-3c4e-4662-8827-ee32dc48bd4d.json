@@ -12,8 +12,6 @@
   ],
   "meaning": "The sibling of Round2Grounding.simplyPriorGroundViaDependence with the distinct-relata bridge: STMT-SIMPLY-PRIOR-IS-ACTUAL-CONCRETE-GROUND concerns only a y simply prior to something other than itself, so the dependence edge the requirement bridge supplies has distinct relata. Conditional consequence only; no premise is established.",
   "definition_ids": [
-    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
-    "008cb21a-256c-5a90-822c-acd4591d699a",
     "bf26b9b2-41ed-55b0-9557-dae90ab9b81f",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",

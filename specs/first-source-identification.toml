@@ -6,14 +6,14 @@ results = "TruthCore.Results.Case.Catholicism.FirstSourceIdentification"
 id = "Every GOD_2 bearer is maximal in being in the selected Fourth Way profile"
 lean = "SummaGodIsMaximum"
 paraphrase = "Open analyst premise. Every bearer of the GOD_2 predicate in the older stage-one routes is a MAXIME_ENS_1 for the selected Fourth Way profile. This is the reverse inclusion to the statement that every maximum is GOD_2. It supplies no bearer."
-definitions = ["DEF-GOD-AS-NAMED-IN-THE-SUMMA", "a2a8de58-42e0-5481-b7fb-848ae8602036"]
+definitions = ["DEF-GOD-AS-NAMED-IN-THE-SUMMA", "a2a8de58-42e0-5481-b7fb-848ae8602036", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["DISAMB-GOD", "4f1d0cf6-88ba-59e3-814d-01450c2bf282"]
 
 [[statement]]
 id = "Every GOD_3 bearer is maximal in being in the selected Fourth Way profile"
 lean = "CalledGodIsMaximum"
 paraphrase = "Open analyst premise. Everyone called God by the selected community is a MAXIME_ENS_1 for the selected Fourth Way profile. Even if the community names a bearer of the full description, this premise also requires that its use excludes every nonmaximum. It supplies no bearer."
-definitions = ["DEF-GOD-WHAT-ALL-UNDERSTAND", "a2a8de58-42e0-5481-b7fb-848ae8602036"]
+definitions = ["DEF-GOD-WHAT-ALL-UNDERSTAND", "a2a8de58-42e0-5481-b7fb-848ae8602036", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["DISAMB-GOD", "4f1d0cf6-88ba-59e3-814d-01450c2bf282"]
 
 [[argument]]

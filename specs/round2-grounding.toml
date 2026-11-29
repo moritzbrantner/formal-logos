@@ -22,8 +22,8 @@ disambiguations = ["DISAMB-CAUSE"]
 id = "STMT-ESSE-CAUSES-ARE-CONCRETE"
 lean = "EsseCausesAreConcrete"
 paraphrase = "OPEN analyst premise: whatever causes the esse of anything is concrete (concreteness read as causal capacity). An abstract cause of esse would falsify it."
-definitions = ["DEF-CAUSE-OF-PERFECTION", "DEF-ESSE", "DEF-CONCRETE-ESSE-IN-RE"]
-disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-CAUSE"]
+definitions = ["DEF-CAUSE-OF-PERFECTION", "DEF-ESSE"]
+disambiguations = ["DISAMB-CAUSE"]
 
 [[statement]]
 id = "STMT-ESSE-EFFECT-DEPENDS-ON-ITS-CAUSE"
@@ -36,8 +36,8 @@ disambiguations = ["DISAMB-CAUSE"]
 id = "STMT-ACTUAL-DEPENDENCE-IS-GROUNDING"
 lean = "ActualDependenceIsGrounding"
 paraphrase = "OPEN analyst bridge: if an actual concretum x depends for its being on an actual concretum c, then c grounds x under the selected relation at w. One direction only: grounding is not claimed to be dependence, and dependence on absent or abstract things is not constrained."
-definitions = ["DEF-DEPENDS-FOR-BEING", "DEF-BRUTE-ROOT-RELATIVE-GROUNDING", "DEF-CONCRETE-ESSE-IN-RE"]
-disambiguations = ["DISAMB-CAUSAL-POWER-GROUNDING", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
+definitions = ["DEF-DEPENDS-FOR-BEING"]
+disambiguations = ["DISAMB-CAUSAL-POWER-GROUNDING"]
 
 # ---- Simple priority and causes of necessity ----
 
@@ -45,8 +45,7 @@ disambiguations = ["DISAMB-CAUSAL-POWER-GROUNDING", "DISAMB-CONCRETE-ABSTRACT-CR
 id = "STMT-SIMPLE-PRIORITY-RELATES-ACTUAL-CONCRETA"
 lean = "SimplePriorityRelatesActualConcreta"
 paraphrase = "OPEN analyst premise: whenever y is simply prior to x, both y and x are concrete and exist at the reading world w. It excludes abstract or absent relata of simple priority."
-definitions = ["DEF-SIMPLE-PRIORITY", "DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY", "DEF-CONCRETE-ESSE-IN-RE"]
-disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
+definitions = ["DEF-SIMPLE-PRIORITY"]
 
 [[statement]]
 id = "STMT-NECESSITY-CAUSE-CAUSES-ESSE"
@@ -59,8 +58,8 @@ disambiguations = ["DISAMB-CAUSE"]
 id = "STMT-NECESSITY-CAUSE-RELATA-ACTUAL-CONCRETE"
 lean = "NecessityCauseRelataActualConcrete"
 paraphrase = "OPEN analyst premise: whenever c causes the necessity of x, both c and x are concrete and exist at the reading world w."
-definitions = ["DEF-NECESSARY-PER-SE", "DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY", "DEF-CONCRETE-ESSE-IN-RE"]
-disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-NECESSARY-INDIVIDUAL-SCOPE"]
+definitions = ["DEF-NECESSARY-PER-SE"]
+disambiguations = ["DISAMB-NECESSARY-INDIVIDUAL-SCOPE"]
 
 [[statement]]
 id = "STMT-NECESSITATED-DEPENDS-ON-ITS-CAUSE"
@@ -75,8 +74,8 @@ disambiguations = ["DISAMB-CAUSE"]
 id = "STMT-CONTINGENT-CONCRETUM-PARTICIPATES-ESSE"
 lean = "ContingentConcretumParticipatesEsse"
 paraphrase = "OPEN analyst bridge: every concrete individual that exists at w and is contingent at w (absent at some accessible world) has esse by participation. It relates modal contingency to participated esse in one direction only."
-definitions = ["DEF-PARTICIPATED-ESSE", "DEF-KANT-MODAL-CONTINGENCY", "DEF-CONCRETE-ESSE-IN-RE"]
-disambiguations = ["DISAMB-NECESSARY-INDIVIDUAL-SCOPE", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
+definitions = ["DEF-PARTICIPATED-ESSE", "DEF-KANT-MODAL-CONTINGENCY"]
+disambiguations = ["DISAMB-NECESSARY-INDIVIDUAL-SCOPE"]
 
 [[statement]]
 id = "STMT-PARTICIPATED-ESSE-HAS-DISTINCT-CAUSE"
@@ -89,15 +88,15 @@ disambiguations = ["DISAMB-CAUSE"]
 id = "STMT-ACTUAL-CONTINGENT-DEPENDS-ON-ACTUAL-CONCRETUM"
 lean = "ActualContingentDependsOnActualConcretum"
 paraphrase = "OPEN analyst premise: every concrete individual that exists and is contingent at w depends for its being on some concrete individual that exists at w. It does not require the latter to be distinct or necessary."
-definitions = ["DEF-DEPENDS-FOR-BEING", "DEF-KANT-MODAL-CONTINGENCY", "DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY", "DEF-CONCRETE-ESSE-IN-RE"]
-disambiguations = ["DISAMB-NECESSARY-INDIVIDUAL-SCOPE", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
+definitions = ["DEF-DEPENDS-FOR-BEING", "DEF-KANT-MODAL-CONTINGENCY"]
+disambiguations = ["DISAMB-NECESSARY-INDIVIDUAL-SCOPE"]
 
 [[statement]]
 id = "STMT-EXISTING-CAUSE-OF-ACTUAL-CONCRETUM-IS-CONCRETE-GROUND"
 lean = "ExistingCauseOfActualConcretumIsConcreteGround"
 paraphrase = "OPEN analyst bridge: at w, whatever exists at w and causes an actual concretum under the Kantian Ontic.Causes relation is concrete and grounds it under the selected relation. It relates the two relations of the profile in one direction only (DISAMB-CAUSAL-POWER-GROUNDING)."
-definitions = ["DEF-KANT-LOCAL-CAUSE", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-BRUTE-ROOT-RELATIVE-GROUNDING", "DEF-CONCRETE-ESSE-IN-RE"]
-disambiguations = ["DISAMB-CAUSAL-POWER-GROUNDING", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
+definitions = ["DEF-KANT-LOCAL-CAUSE", "DEF-KANT-ONTOLOGICAL-MODEL"]
+disambiguations = ["DISAMB-CAUSAL-POWER-GROUNDING"]
 
 # ---- Asymmetry ----
 
@@ -113,7 +112,6 @@ id = "STMT-ACTUAL-GROUNDING-IS-DEPENDENCE"
 lean = "ActualGroundingIsDependence"
 paraphrase = "OPEN analyst bridge: whenever an actual concretum a grounds an actual concretum b at w, b depends for its being on a. Converse direction of STMT-ACTUAL-DEPENDENCE-IS-GROUNDING."
 definitions = ["DEF-DEPENDS-FOR-BEING"]
-disambiguations = ["DISAMB-CAUSAL-POWER-GROUNDING"]
 
 [[statement]]
 id = "STMT-DEPENDENCE-FOR-BEING-ASYMMETRIC"

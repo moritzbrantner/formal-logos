@@ -17,18 +17,17 @@ results = "TruthCore.Results.Causality.DependenceGroundingPriority"
 # ---------------------------------------------------------------- statements
 
 [[statement]]
-id = "A different actual CONCRETE_6 being that one depends on for its being is SIMPLY_PRIOR_1 to it"
+id = "A different actual concrete being that one depends on for its being is SIMPLY_PRIOR_1 to it"
 lean = "ActualDistinctDependencePriority"
 paraphrase = "At the selected world w, for any c and x, if c is distinct from x, both are concrete and exist at w, and x depends for its being on c (DEF-DEPENDS-FOR-BEING), then c is simply prior to x (SIMPLY_PRIOR_1). The actual-concrete, distinct-relata counterpart of STMT-NONMUTUAL-DEPENDENCE-SUFFICES-FOR-PRIORITY: it needs no nonmutuality antecedent and no possible-separation premise, and it says nothing of D(x,x), of non-actual or non-concrete relata, or of whole-existence priority beyond the primitive SIMPLY_PRIOR_1. It does not give the unscoped premise. Derived, not assumed, by composing the distinct-relata dependence-to-grounding bridge with STMT-ACTUAL-GROUNDING-IS-SIMPLE-PRIORITY."
-definitions = ["DEF-DEPENDS-FOR-BEING", "DEF-SIMPLE-PRIORITY", "008cb21a-256c-5a90-822c-acd4591d699a", "DEF-KANT-ONTOLOGICAL-MODEL"]
-disambiguations = ["23dd6f32-b456-4963-adb3-7befbf0dc4fb", "623ddbf6-9683-5361-bae4-e348a00ec680"]
+definitions = ["DEF-DEPENDS-FOR-BEING", "DEF-SIMPLE-PRIORITY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+disambiguations = ["23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
 
 [[statement]]
-id = "No actual CONCRETE_6 individual exists at the selected world"
+id = "No actual concrete individual exists at the selected world"
 lean = "NoActualConcretumAt"
 paraphrase = "Nothing is both concrete and existing at the selected world w. Recorded as the conclusion of a checked incompatibility: reflexive dependence for being, the unrestricted dependence-to-grounding bridge, actual grounding as simple priority and priority requiring nonmutual dependence jointly yield it, so with any actual concretum at w (H, STMT-NECESSARY-CLASSICAL-GOD-ROOT, asserts one; G alone does not) at least one of those four must be rejected. It is not asserted."
-definitions = ["008cb21a-256c-5a90-822c-acd4591d699a", "DEF-KANT-ONTOLOGICAL-MODEL"]
-disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+definitions = ["DEF-KANT-ONTOLOGICAL-MODEL"]
 
 [[statement]]
 id = "Dependence-to-priority controls: reflexive compatibility, unrestricted failure and bridge omissions"
@@ -44,7 +43,7 @@ id = "Distinct actual dependence is SIMPLY_PRIOR_1, from actual grounding"
 theorem = "actualDistinctDependencePriority"
 comparator_theorems = ["actualNonmutualOfDistinct"]
 premises = ["a8298fbd-f3c5-480d-95e9-8316889c327f", "STMT-ACTUAL-GROUNDING-IS-SIMPLE-PRIORITY"]
-conclusion = "A different actual CONCRETE_6 being that one depends on for its being is SIMPLY_PRIOR_1 to it"
+conclusion = "A different actual concrete being that one depends on for its being is SIMPLY_PRIOR_1 to it"
 axioms = []
 rule = "Chain: the distinct-relata bridge gives a grounding edge between two actual concreta; the grounding bridge turns it into simple priority"
 meaning = "If x depends for its being on a distinct c and both are actual concreta at w, the OPEN distinct-relata bridge makes c ground x at w, and the OPEN grounding-to-priority bridge makes c simply prior to x. Plain conditional composition of two existing bridges; its value is that it reaches priority without STMT-INDEPENDENCE-ALLOWS-BEING-WITHOUT and without the unrestricted dependence-to-grounding bridge, so it stays consistent with a reflexive reading of DependsForBeing (Control.ReflexiveCompatible). Each bridge is needed (Control.OmitDistinctGround, Control.OmitGroundingPriority). The Comparator-checked corollary actualNonmutualOfDistinct gives STMT-NONMUTUAL-DEPENDENCE-SUFFICES-FOR-PRIORITY only for actual concrete relata, not unscoped. Conditional consequence only; neither bridge is established."
@@ -53,7 +52,7 @@ meaning = "If x depends for its being on a distinct c and both are actual concre
 id = "Actual esse CAUSE_2 is SIMPLY_PRIOR_1, via distinct actual dependence"
 theorem = "actualEsseCausePriorityViaDependence"
 strong_version_needed = { "2068f91c-1eeb-5dbb-a71a-f7b6a12bb495" = "The proof applies it to a distinct esse cause given only c ≠ x and CausesIn c x esse. The weak version SustainingEsseCauseIsDependedOn (149ed837) also requires that the cause give x being at every moment and world at which x is (a History/BeingGiving antecedent). This theorem has no such vocabulary and no premise supplies it." }
-premises = ["A different actual CONCRETE_6 being that one depends on for its being is SIMPLY_PRIOR_1 to it", "STMT-ESSE-EFFECT-DEPENDS-ON-ITS-CAUSE", "STMT-ESSE-CAUSES-EXIST-AT", "STMT-ESSE-CAUSES-ARE-CONCRETE"]
+premises = ["A different actual concrete being that one depends on for its being is SIMPLY_PRIOR_1 to it", "STMT-ESSE-EFFECT-DEPENDS-ON-ITS-CAUSE", "STMT-ESSE-CAUSES-EXIST-AT", "STMT-ESSE-CAUSES-ARE-CONCRETE"]
 conclusion = "b50fb858-ca2e-48fa-a111-84ac761976d3"
 axioms = []
 rule = "Discharge the scoped route's antecedents at a distinct cause of an actual concretum's esse"
@@ -111,7 +110,7 @@ id = "No actual CONCRETE_6 individual, from reflexive dependence with the unrest
 theorem = "reflexiveUnrestrictedExcludesActualConcreta"
 strong_version_needed = { "2e248016-f8bf-5d8a-931e-7f9ebbb13e42" = "The proof applies the premise reflexively at (a, a) to show that unrestricted reflexive dependence excludes actual concreta. The weak version ActualDistinctDependenceIsGrounding (a8298fbd) covers only distinct c ≠ x." }
 premises = ["56252cd8-955d-40a5-bd81-de4a496d9018", "STMT-ACTUAL-DEPENDENCE-IS-GROUNDING", "STMT-ACTUAL-GROUNDING-IS-SIMPLE-PRIORITY", "STMT-PRIORITY-REQUIRES-NONMUTUAL-DEPENDENCE"]
-conclusion = "No actual CONCRETE_6 individual exists at the selected world"
+conclusion = "No actual concrete individual exists at the selected world"
 axioms = []
 rule = "Each actual concretum would ground itself, hence be simply prior to itself, hence both depend and not depend on itself"
 meaning = "Certifies the step result d86e618b left elementary: on the reflexive reading of DependsForBeing, the unrestricted dependence-to-grounding bridge makes every actual concretum ground itself; actual grounding as simple priority makes it simply prior to itself; priority requiring nonmutual dependence then requires that it both depend and not depend on itself. So these four OPEN premises exclude every actual concretum. Since STMT-PRIORITY-REQUIRES-NONMUTUAL-DEPENDENCE lies in every terminal God-existence package and the #1604 i-free route uses the other two bridges, that route is consistent only with a strict, non-reflexive reading of D at actual concreta unless it uses the distinct-relata bridge. The control ReflexiveCompatible shows the distinct-relata bundle has a model with reflexive D and actual concreta. A forced rejection of at least one of the four, not of a preferred one."
