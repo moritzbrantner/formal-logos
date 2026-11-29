@@ -111,8 +111,8 @@ def GroundCoverage {G : Type} (p : GroundProfile C)
 
 /-- Classification of the first layer making a fiber at most single-valued
 (existence is separate and supplied by the controls),
-plus a substantive information limit: nonselective external constraints cannot
-repair intrinsic indeterminacy. The residual ground statement needs explicit
+plus an elementary set-algebra limit: external constraints admitting every
+intrinsic candidate cannot repair intrinsic indeterminacy. The residual ground statement needs explicit
 coverage. The four-way case split is bookkeeping, not a metaphysical proof or
 a three-way exhaustive dilemma about all possible explanations. -/
 def GroundingLaws : Prop :=
@@ -247,8 +247,11 @@ def TaskControls : Prop :=
   (∀ token, AdmitsCriterion (fun w => (taskData token w, w.2)) (fineCorrect token)) ∧
   (∀ token, ¬ AdmitsCriterion (fun _ : Bool × Bool => token) (coarseCorrect token))
 
-/-- The new determinate content is tied to the existing recipient's actual
-uptake through the source-owned mode, not an unconnected semantic table.
+/-- The new determinate content is compared with the existing recipient's
+actual uptake. The consumer token is READ as the recipient's register (the
+type links it to neither bearer), and the mode selector counts as
+source-owned only through ContentSelection's `owned := True`; the agreement
+of the refined fiber with recipient uptake is extensional, by construction.
 The upstream selectedContentProfiles theorem already supplies the actual
 root, genuine recipient cognition and their separate source-uptake slot.
 The composition adds no new evidence for that old structural comparison. -/

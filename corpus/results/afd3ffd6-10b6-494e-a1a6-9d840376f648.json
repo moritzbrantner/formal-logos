@@ -1,6 +1,6 @@
 {
   "id": "afd3ffd6-10b6-494e-a1a6-9d840376f648",
-  "label": "Fixed productive nature leaves evaluative interpretation open",
+  "label": "Check that value constitution uniquely fixes the weight order and excludes its reverse",
   "argument_id": "89767e7b-93c9-4ea6-a60b-91654ae92e94",
   "challenge_module": "TruthCore.Results.Causality.SemanticGrounding.Challenge",
   "solution_module": "TruthCore.Results.Causality.SemanticGrounding.Solution",

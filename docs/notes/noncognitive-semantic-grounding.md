@@ -10,9 +10,11 @@ will-versus-chance stop or integrate concurrent research.
 
 **The added constraints discriminate explanatory descriptions, but do not yet
 derive source intellect.** Independently fixed functions can determine truth
-conditions; a further individuation premise can yield full content identity. A
-source-owned selector can supply that extra determination while the modeled
-recipient, rather than its source, apprehends the content. This strengthens the
+conditions; a further individuation premise can yield full content identity.
+In a stipulated model, a selector read as source-owned (its ownership is the
+`owned` argument of the inherited `ContentSelection` control, not a derived
+fact) supplies that extra determination while the modeled recipient, rather
+than its source, apprehends the content. This strengthens the
 precision of the adequacy challenge without proving actual noncognitive
 realization. A merely interpretable structure is insufficient as an explanation
 of its own interpretation; that does not show that every noncognitive structure
@@ -24,8 +26,14 @@ and cognition
 [`3b40009e`](../../corpus/statements/3b40009e-1c56-4cce-86ba-1980fd2cb9a7.json).
 The existing path runs through `3a32d91c` and result `fad1a1ac` to
 [`29818edd`](../../corpus/statements/god-has-intellect.json).
-The new results have diagnostic `tests` placements at those open bridges;
-they do not add a derivation of the root conclusion or discharge a premise.
+Five results have diagnostic `tests` placements at those open bridges. Each
+relation note says which aspect it tests; all are topical tests, since no
+type reaches the bridges' containment, favouring or `Apprehends` vocabulary,
+so none is a countermodel. The two general laws, `functionalDeterminacy` and
+`realizationAndControls`, are not controls on any bearer: their conclusions
+carry `connection_plan`s targeting `d1fb6414` that name the missing adapter
+from a contained stand-in to the law's interface. No result adds a derivation
+of the root conclusion or discharges a premise.
 The existing pure-perfection routes remain separate support options.
 
 Formal authority: [vocabulary](../../TruthCore/Causality/SemanticGrounding.lean),
@@ -162,7 +170,7 @@ scope explicitly including it; necessary existence alone is not sole-ground
 coverage. Interpretation can settle artifact meaning, but an interpreter's
 own meaningful act then requires its own account.
 
-The formal information limit is stronger than a mere label: if both external
+The formal information limit is elementary set algebra: if both external
 constraint layers admit every intrinsically admissible candidate, adding them
 cannot repair intrinsic indeterminacy. Under `GroundCoverage`, a distinct
 candidate surviving all represented constraints is excluded by no actual
@@ -180,14 +188,17 @@ ultimate producer rather than at a produced cognitive subject.
 
 ## Objective ordering and recognition of goodness
 
-`normativeControls` (`afd3ffd6`) holds the earlier intrinsic numerical table,
+`normativeControls` (`afd3ffd6`, "Value constitution uniquely fixes the weight
+order and excludes its reverse") holds the earlier intrinsic numerical table,
 productive frame and capacities fixed while comparing an order and its
 reverse. Actual rank-sensitive giving remains populated. `ValueConstitution`
 excludes the reverse by identifying the intended objective comparison with the
 specified weights. Any two relations satisfying that same constitution agree.
 This is a conditional constraint on an interpretation, not a proof that the
 weights are objective goodness or that real goodness varies with its complete
-metaphysical grounds unchanged.
+metaphysical grounds unchanged. That the giving frame leaves evaluation open is
+not proved either: the frame simply has no evaluative field, so the
+constitution premise is the separate open bridge.
 
 Functional success, semantic truth and objective evaluative authority remain
 three different relations. Papineau's *Swampman, Teleosemantics and Kind
@@ -212,16 +223,21 @@ against an intrinsic good-directed nature.
 `ContentSelection.selectedContentProfiles`, retaining both positive
 `SourceBasedAccount` interpretations from #2187. The source-owned mode fixes
 exactly the content the actual recipient apprehends; the refined interpretation
-set is a singleton. The same source actually gives being to that distinct
+set is a singleton. The locus is a recorded reading, not a typed link: the
+consumer token is read as the recipient's register, the mode selector counts as
+source-owned only through `ContentSelection`'s `owned := True` (the same
+selector is bearer-owned in the intrinsic locus control), and the refined fiber
+equals recipient uptake extensionally, by construction. The same source actually gives being to that distinct
 knower and satisfies the existing objective-exemplar-eminence condition.
 Nevertheless source uptake remains its separately supplied condition.
 The source frame, positive explanatory paths and recipient cognition are
 reused, not new structural-consistency findings. Their primitives are not
 independently naturalized by this composition.
 
-This answers a specific attempted inference: **determinate specification plus
-actual production of a knower does not entail that the very producer knows in
-the represented framework.** It does not demonstrate actual strong emergence.
+This re-exhibits, now with a unique content fiber, the free source-uptake slot
+that `selectedContentProfiles` already contains: **determinate specification
+plus actual production of a knower does not entail that the very producer
+knows in the represented framework.** It does not demonstrate actual strong emergence.
 A4 still owes metaphysical realization of the entire content-sensitive
 production account. The intellectual account similarly owes realization of
 its act, its content and its causal connection to that effect.
@@ -289,42 +305,39 @@ advance the independent intellect route. Repeating an empty uptake assignment,
 renaming it explanatory inadequacy, or adding a cognitive meaning by definition
 would supply none of these findings.
 
-## Independent review and delivery (2026-11-29)
+## Review and delivery (2026-11-29)
 
-The independent semantic challenge accepted this synthesis with qualifications
-at `808c2dd165cf3a7fba28f84d32d1ec6082a801cd`, equivalent to local reviewed
-`ebf48a0ad054a24665e9e203f759583ddf3bd120`. The reviewer independently checked
-their common tree `072593e87206152297cf742b2ee302649c03bffd` and the preserved
-freeze-before-proof history. There are no open P1 or P2 findings from that
-review. The broader adequacy-to-intellect derivation remains blocked.
+The first semantic review accepted this synthesis with qualifications and rejected
+two stronger wording choices, which remain research findings. First, a
+consumer may admit one content while other, unadmitted contents are distinct
+and coextensional; therefore global content extensionality is sufficient, not
+established as necessary for each determinate fiber. Second, a sound map can
+transfer a represented content while another accessible realized content
+remains unrepresented; forward transfer does not itself establish coverage.
+These finite checks motivate the repaired prose and labels; they are not
+additional registered Lean results.
 
-The review rejected two stronger wording choices. First, a consumer may admit
-one content while other, unadmitted contents are distinct and coextensional;
-therefore global content extensionality is sufficient, not established as
-necessary for each determinate fiber. Second, a sound map can transfer a
-represented content while another accessible realized content remains
-unrepresented; forward transfer does not itself establish coverage. These
-finite review checks motivate the repaired prose and labels. They are not
-additional registered Lean results. The repair changed no frozen proposition,
-Challenge or Solution proof.
-
-The review also checked the restored commitments: the intrinsic selector,
+That review also checked the restored commitments: the intrinsic selector,
 enriched task evidence, positive realization, evaluative constitution,
 source-owned content and actual recipient cognition. In the inherited
 `selectedInclusionIffSourceUptake`, adding the disputed same-determination
 inclusion would force source uptake when the recipient actually cognizes.
 That identifies the preservation burden; productive or objective exemplary
-possession alone does not supply it. The review accepted the primary-source
-scope and the symmetric application of the explanatory demands.
+possession alone does not supply it.
 
-The proof delivery passed the focused Lean build, binding of all seven
-results, Comparator and independent NanoDa verification. Corpus validation,
-batch regeneration, bundle audit, module convention checks, attribution
-self-check and preflight passed. The computed `frontier-diff` against
-`24e67d99405783879dd2bd65cd2420c989773434` reports no root-premise change.
+An independent semantic challenge then returned REPAIR with no P1. It found
+an overstated label on `normativeControls`, `tests` notes that did not say how
+each result tests its bridge, an unstated consumer locus in `sourceControls`,
+and status prose that would turn false at merge. The repair relabelled the
+normative result, wrote one note per `tests` relation, replaced the two
+general-law placements with connection plans, recorded the locus reading in
+the statement, definition and docstring, and changed no frozen Challenge or
+proof.
 
-[PR #2249](https://github.com/moritzbrantner/formal-logos/pull/2249) is a draft
-for independent review. No changes were merged or reconciled with concurrent
-investigations. The linked attempt records the scoped assessment and publication
-disposition; neither review acceptance nor formal verification establishes the
-open metaphysical premises.
+The companion investigation of source-supplied inference and the
+preservation premise `191395d0` is
+[supplied-inference-and-intellect](supplied-inference-and-intellect.md). Both
+stop at the same next test: an independently warranted criterion for the
+shared positive content of apprehension. Neither review acceptance nor formal
+verification establishes the open metaphysical premises; the linked attempt
+records the scoped assessment.
