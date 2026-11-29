@@ -1,0 +1,10 @@
+{
+  "id": "e02a05c6-d932-44e6-baa8-a6ba8d4f4f00",
+  "label": "Semantic grounding diagnostic: normativeControls",
+  "subject_kind": "result",
+  "subject_id": "afd3ffd6-10b6-494e-a1a6-9d840376f648",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+  "note": "Topical test of the value reading in the cognition criterion 3b40009e-1c56-4cce-86ba-1980fd2cb9a7, whose antecedent requires favouring that depends on betterness read as value. In the inherited rank-sensitive giving frame, actual giving from a fixed numerical table is populated, and the separate ValueConstitution premise, not the giving or its success, fixes the evaluative order uniquely and excludes its reverse. So the value reading the criterion needs enters through a constitutive premise that applies equally to cognitive and noncognitive sources. The type has no favouring profile and no Apprehends, so it neither meets the criterion's antecedent nor tests its consequent."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dea1afe5-35ce-4f10-970f-2921fd9cd0f3",
+  "label": "Derive uniform-function truth conditions, with content identity conditional",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "5b175722-716d-4bf1-ac08-b37015608fcd",
+  "inference_ids": [
+    "108480ed-6245-40b9-abce-7f1245efa72c"
+  ],
+  "meaning": "Compose the two candidates' success-condition equivalences through functional uniformity; apply the separately explicit extensionality premise only to content identity. The final local/global interface equivalence is not substantive support.",
+  "definition_ids": [
+    "0a5b0a51-83f9-4aaf-8eb4-9f8b06d2dc46",
+    "33241bb8-6ea2-4b65-8403-834a068f4767",
+    "156668bb-4359-584e-aecc-f8679ae98456",
+    "dd04a959-a145-5411-a63f-4d18a17ec56e",
+    "c55a331f-ff13-4dc1-9f85-0cd5b92822e7"
+  ]
+}

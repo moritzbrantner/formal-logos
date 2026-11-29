@@ -1,0 +1,15 @@
+{
+  "id": "149abb2a-b697-4f15-bba6-2cc32f6ec753",
+  "label": "Check fixed functions admitting unique truth sets but distinct finer content tags",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "4e71b228-9522-4b17-a0ff-ac2b4a2b638d",
+  "inference_ids": [
+    "0a27cbca-5c6e-43f8-998e-ca07c57cbada"
+  ],
+  "meaning": "Check the admitted fibers pointwise and use the two named distinct members to falsify singleton or extensionality; restore the omitted tag constraint. This formalizes the earlier multifunction proposal without concluding that causal or teleological semantics always underdetermine content.",
+  "definition_ids": [
+    "0a5b0a51-83f9-4aaf-8eb4-9f8b06d2dc46",
+    "33241bb8-6ea2-4b65-8403-834a068f4767",
+    "c55a331f-ff13-4dc1-9f85-0cd5b92822e7"
+  ]
+}

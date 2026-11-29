@@ -1,0 +1,11 @@
+{
+  "id": "8f18abfc-2c59-4177-ab6b-85ede43ca8af",
+  "label": "Derive uniform-function truth conditions, with content identity conditional",
+  "argument_id": "dea1afe5-35ce-4f10-970f-2921fd9cd0f3",
+  "challenge_module": "TruthCore.Results.Causality.SemanticGrounding.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SemanticGrounding.Solution",
+  "theorem": "TruthCore.Results.Causality.SemanticGrounding.functionalDeterminacy",
+  "comparator_config": "results/8f18abfc-2c59-4177-ab6b-85ede43ca8af/comparator.json",
+  "status": "solution-present",
+  "description": "Compose the two candidates' success-condition equivalences through functional uniformity; apply the separately explicit extensionality premise only to content identity. The final local/global interface equivalence is not substantive support."
+}

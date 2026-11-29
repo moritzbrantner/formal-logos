@@ -1,0 +1,10 @@
+{
+  "id": "c756e0e1-eaac-44df-8412-9bd001a17a0f",
+  "label": "Content constraints distinguish intrinsic, relational, interpretive and unresolved cases (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "cec7ff09-ea2d-4b1f-962f-55a7ed138c40",
+  "rule": "Conditional structural derivation and explicit interpreted controls",
+  "meaning": "Classify the nested candidate intersections, prove both directions of determinacy transport when external constraints admit every intrinsic candidate, and extract a different surviving candidate under explicit coverage. Check all four populated controls. Extrinsic natural grounding is not silently identified with interpretation.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

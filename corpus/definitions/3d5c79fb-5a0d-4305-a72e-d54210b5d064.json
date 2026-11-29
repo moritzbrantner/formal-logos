@@ -1,0 +1,9 @@
+{
+  "id": "3d5c79fb-5a0d-4305-a72e-d54210b5d064",
+  "label": "Coverage of all actual semantic excluding grounds",
+  "term": "coverage of all actual semantic excluding grounds",
+  "basis": "stipulative",
+  "definition": "For every candidate, surviving all three represented constraint layers is equivalent to being ruled out by no actual ground in the specified ground carrier. ActualGround names which grounds really obtain; RulesOut means a ground excludes that candidate as the selected semantic determination. Neither primitive implies causation, temporal priority, transitivity, asymmetry or cognition. The condition explicitly claims exhaustive coverage of this explanatory domain.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.GroundCoverage",
+  "note": "Analyst formulation, attribution deferred. This is an OPEN interpretation premise. A surviving distinct candidate proves an unexplained alternative relative to the chosen inventory. Calling an actual semantic fact brute additionally requires this carrier to include every relevant actual ground and a warranted demand for contrastive determination. Ignorance of a ground is not its absence; no actual foundation is supplied as an example of exhaustive coverage."
+}

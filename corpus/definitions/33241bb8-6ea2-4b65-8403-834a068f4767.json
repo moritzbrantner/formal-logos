@@ -1,0 +1,9 @@
+{
+  "id": "33241bb8-6ea2-4b65-8403-834a068f4767",
+  "label": "Content identity from complete truth conditions",
+  "term": "content identity from complete truth conditions",
+  "basis": "stipulative",
+  "definition": "Any two contents agreeing in truth value at every situation are identical. This is a selected extensional individuation premise, not a default about all thought. If contents are sets of situations it is appropriate; structured propositions or modes of presentation can distinguish more. The Bool-pair control keeps an uninspected tag to expose this exact missing condition.",
+  "lean_declaration": "TruthCore.Causality.SemanticGrounding.ContentExtensional",
+  "note": "Analyst formulation, attribution deferred. The finite tag proves mathematical inequality only; whether a real semantic distinction corresponds to it remains open. The situation space must itself cover the intended distinctions. Extensional identity does not entail apprehension, truth, or correct modal interpretation."
+}

@@ -438,6 +438,7 @@ public import TruthCore.Results.Causality.SelectionScope.Solution
 public import TruthCore.Results.Causality.SelfCausationPriority.Solution
 public import TruthCore.Results.Causality.SelfMotionSeparation.Solution
 public import TruthCore.Results.Causality.SelfOperationLife.Solution
+public import TruthCore.Results.Causality.SemanticGrounding.Solution
 public import TruthCore.Results.Causality.SimpleUnityCarriage.Solution
 public import TruthCore.Results.Causality.SoleEsseGiver.Solution
 public import TruthCore.Results.Causality.SourceForest.Solution
