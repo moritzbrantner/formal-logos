@@ -93,6 +93,29 @@ class ChallengeTextTest(unittest.TestCase):
         with self.assertRaises(SystemExit):
             argument_batch.challenge_text(SOLUTION, ["absent"])
 
+    def test_qualified_names_resolve_within_their_namespaces(self) -> None:
+        # A name qualified by its enclosing namespaces (fully, or relative to
+        # an outer one, as a spec's theorem is to `batch.results`) selects
+        # that declaration only; a bare name keeps every declaration so
+        # written, as before.
+        solution = SOLUTION.replace("end Helpers\n", "end Helpers\n\nnamespace Inner\n"
+                                    "/-- Same bare name, inner namespace. -/\n"
+                                    "theorem main : True :=\n  trivial\nend Inner\n")
+        for name in ("Inner.main", "TruthCore.Results.Bar.Inner.main"):
+            text = argument_batch.challenge_text(solution, [name])
+            self.assertIn("namespace Inner\n/-- Same bare name, inner namespace. -/\n"
+                          "theorem main : True := by\n  sorry\nend Inner", text)
+            self.assertNotIn("theorem main (p : Prop)", text)
+            self.assertNotIn("The advertised theorem", text)
+        text = argument_batch.challenge_text(solution, ["TruthCore.Results.Bar.main"])
+        self.assertIn("theorem main (p : Prop) (hp : p) :\n    p ∧ True := by\n  sorry", text)
+        self.assertNotIn("Same bare name", text)
+        text = argument_batch.challenge_text(solution, ["main"])
+        self.assertIn("theorem main (p : Prop)", text)
+        self.assertIn("theorem main : True := by", text)
+        with self.assertRaises(SystemExit):
+            argument_batch.challenge_text(solution, ["Control.main"])
+
 
 class ChallengeSpecTheoremsTest(unittest.TestCase):
     """#2176: Comparator companions of a spec are kept or warned about."""
@@ -116,9 +139,34 @@ class ChallengeSpecTheoremsTest(unittest.TestCase):
 
     def test_spec_adds_companions(self) -> None:
         names = argument_batch.challenge_theorems(self.solution, [], self.spec)
-        self.assertEqual(names, ["main", "helper"])
+        self.assertEqual(names, ["TruthCore.Results.Bar.main", "TruthCore.Results.Bar.helper"])
         text = argument_batch.challenge_text(SOLUTION, names)
         self.assertIn("theorem helper : True := by\n  sorry", text)
+
+    def test_spec_names_resolve_within_namespaces(self) -> None:
+        # Codex on #2270: spec theorems qualified below `batch.results`
+        # (specs/summa-god-application.toml) were matched against the bare
+        # name after `theorem` only, so `--spec` failed on them.
+        solution = SOLUTION.replace("end Helpers\n", "end Helpers\n\nnamespace Inner.Deep\n"
+                                    "theorem main : True :=\n  trivial\nend Inner.Deep\n")
+        self.solution.write_text(solution)
+        self.spec.write_text(self.SPEC.replace('theorem = "main"', 'theorem = "Inner.Deep.main"'))
+        names = argument_batch.challenge_theorems(self.solution, [], self.spec)
+        self.assertEqual(names, ["TruthCore.Results.Bar.Inner.Deep.main", "TruthCore.Results.Bar.helper"])
+        text = argument_batch.challenge_text(solution, names)
+        self.assertIn("namespace Inner.Deep\ntheorem main : True := by\n  sorry\nend Inner.Deep", text)
+        self.assertNotIn("theorem main (p : Prop)", text)
+        # Without --spec, naming the declaration by its bare name covers it.
+        from contextlib import redirect_stderr
+        from io import StringIO
+        err = StringIO()
+        with redirect_stderr(err):
+            argument_batch.challenge_theorems(self.solution, ["main", "helper"], None)
+        self.assertEqual(err.getvalue(), "")
+        err = StringIO()
+        with redirect_stderr(err):
+            argument_batch.challenge_theorems(self.solution, ["helper"], None)
+        self.assertIn("Inner.Deep.main", err.getvalue())
 
     def test_spec_for_another_module_is_an_error(self) -> None:
         self.spec.write_text(self.SPEC.replace("TruthCore.Results.Bar", "TruthCore.Results.Baz"))

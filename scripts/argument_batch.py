@@ -46,10 +46,13 @@ differ only in JSON spelling (e.g. `\\u` escapes) count as unchanged.
 file next to it: `public import` becomes `import`, `module` and
 `@[expose] public section` are dropped, `open` lines and the namespace are kept,
 only the named theorems are kept, and each keeps its exact signature with the
-proof replaced by `sorry`. Every other declaration of the Solution (helper
+proof replaced by `sorry`. A name is the one written after `theorem` (every
+declaration so written is kept) or a name qualified by enclosing namespaces,
+fully or relative to an outer one, which selects that declaration only. Every other declaration of the Solution (helper
 lemmas, sections, controls proofs not named) is omitted, with its doc comment.
 `--spec` also keeps every `theorem` and `comparator_theorems` companion of the
-spec; without it, a committed spec for the Solution that names a theorem left
+spec, each resolved below `batch.results` as its Comparator config names it;
+without it, a committed spec for the Solution that names a theorem left
 out draws a warning (#2176).
 
 The spec format:
@@ -523,6 +526,49 @@ def fix_disambiguations(spec: dict) -> int:
 DECL = re.compile(r"^(?:private\s+|protected\s+)?(theorem|lemma|def|abbrev|instance|structure|inductive)\s+(\S+)")
 
 
+def full_name(namespaces: list[str], name: str) -> str:
+    """The declared name of `name`, written inside `namespaces` (outermost
+    first): Lean prefixes the enclosing namespaces unless it is `_root_.`."""
+    if name.startswith("_root_."):
+        return name[len("_root_."):]
+    return ".".join([*namespaces, name])
+
+
+def names_declaration(requested: str, written: str, declared: str) -> bool:
+    """Whether a requested theorem name denotes a declaration written as
+    `written` and declared as `declared`: the name written after `theorem`
+    (bare names, as Challenges have always been generated), the declared name,
+    or a dotted suffix of it (a name relative to an enclosing namespace, as a
+    spec's `theorem` is relative to `batch.results`)."""
+    return requested in (written, declared) or declared.endswith("." + requested)
+
+
+def declared_theorems(solution: str) -> list[tuple[str, str]]:
+    """The `(written, declared)` names of the Solution's top-level theorems and
+    lemmas, read as `challenge_text` reads them (doc comments skipped whole)."""
+    lines = solution.splitlines()
+    found: list[tuple[str, str]] = []
+    namespaces: list[str] = []
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if line.startswith(("/-!", "/--")):
+            j = i
+            while j < len(lines) and "-/" not in lines[j][3 if j == i else 0:]:
+                j += 1
+            i = j + 1
+            continue
+        m = DECL.match(line)
+        if m and m.group(1) in ("theorem", "lemma"):
+            found.append((m.group(2), full_name(namespaces, m.group(2))))
+        elif line.startswith("namespace "):
+            namespaces.append(line.split()[1])
+        elif line.startswith("end ") and namespaces and line.split()[1] == namespaces[-1]:
+            namespaces.pop()
+        i += 1
+    return found
+
+
 def challenge_text(solution: str, theorems: list[str]) -> str:
     lines = solution.splitlines()
     header, body = [], []
@@ -559,11 +605,13 @@ def challenge_text(solution: str, theorems: list[str]) -> str:
                 j += 1
             block = body[i:j]
             # drop a preceding doc comment unless the declaration is kept
-            if m.group(1) in ("theorem", "lemma") and m.group(2) in theorems:
+            declared = full_name(namespaces, m.group(2))
+            matched = [name for name in theorems if names_declaration(name, m.group(2), declared)]
+            if m.group(1) in ("theorem", "lemma") and matched:
                 text = "\n".join(block)
                 head = text.split(":=", 1)[0].rstrip()
                 out.append(f"{head} := by\n  sorry")
-                kept.add(m.group(2))
+                kept.update(matched)
             else:
                 # remove the doc comment attached to an omitted declaration,
                 # however many lines it spans (#2176)
@@ -623,9 +671,22 @@ def challenge_theorems(solution: Path, named: list[str], spec_path: Path | None)
         spec = tomllib.loads(spec_path.read_text())
         if f"{spec['batch']['results']}.Solution" != module:
             raise SystemExit(f"{spec_path}: batch.results is {spec['batch']['results']}, not the module of {solution}")
-        return named + [name for name in spec_theorems(spec) if name not in named]
+        # A spec's names are relative to `batch.results`, as its Comparator
+        # configs name them; qualified, they match only that declaration.
+        qualified = [f"{spec['batch']['results']}.{name}" for name in spec_theorems(spec)]
+        return named + [name for name in qualified if name not in named]
+    declarations = declared_theorems(solution.read_text())
+
+    def covered(name: str) -> bool:
+        """Whether a declaration the spec name denotes is also named here."""
+        return any(names_declaration(name, written, declared)
+                   and any(names_declaration(n, written, declared) for n in named)
+                   for written, declared in declarations)
+
     for path in specs_for(module):
-        missing = [name for name in spec_theorems(tomllib.loads(path.read_text())) if name not in named]
+        spec = tomllib.loads(path.read_text())
+        missing = [name for name in spec_theorems(spec)
+                   if name not in named and not covered(f"{spec['batch']['results']}.{name}")]
         if missing:
             print(f"warning: {path.relative_to(ROOT)} names {', '.join(missing)} for this Solution's Comparator "
                   f"configs but they were not named here; pass --spec {path.relative_to(ROOT)} to keep them",
