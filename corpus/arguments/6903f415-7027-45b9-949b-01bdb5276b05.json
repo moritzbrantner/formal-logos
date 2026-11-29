@@ -21,5 +21,14 @@
   "disambiguation_ids": [
     "c529e8d3-43e3-53a8-a82f-3955e9815265"
   ],
-  "weakening": true
+  "weakening": true,
+  "sense_bridges": [
+    {
+      "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
+      "from": "9232f675-db0a-474c-9f00-d8e5aba69ef7",
+      "to": "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
+      "statement_id": "db72222b-cf8d-4eca-8b80-56b418d488a6",
+      "role": "conclusion"
+    }
+  ]
 }
