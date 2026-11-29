@@ -115,7 +115,7 @@ subject_id = "c6bf66a1-ed81-441c-b850-19ee96b72635"
 predicate = "tests"
 object_kind = "statement"
 object_id = "191395d0-e3ac-4aea-bff5-77dd437993b9"
-note = "Placed diagnostic only. Tests a proposed historical-function or explanatory-coverage rationale; neither the exact pure-perfection preservation premise nor containment-recognition is derived or refuted. An ultimate application needs the same bearer, content, causal scope and independently warranted eligibility."
+note = "Conditional diagnostic; connection currently planned. Tests a proposed historical-function or explanatory-coverage rationale; neither the exact pure-perfection preservation premise nor containment-recognition is derived or refuted. An ultimate application needs the same bearer, content, causal scope and independently warranted eligibility."
 
 [[argument]]
 id = "271d1e49-4c1d-4a8f-b870-6a1795f32cc4"
@@ -155,7 +155,7 @@ subject_id = "bdd957ed-d6ce-4254-a93c-4c5d47a8526e"
 predicate = "tests"
 object_kind = "statement"
 object_id = "d1fb6414-976e-4833-908d-17787cca2502"
-note = "Placed diagnostic only. Tests a proposed historical-function or explanatory-coverage rationale; neither the exact pure-perfection preservation premise nor containment-recognition is derived or refuted. An ultimate application needs the same bearer, content, causal scope and independently warranted eligibility."
+note = "Conditional diagnostic; connection currently planned. Tests a proposed historical-function or explanatory-coverage rationale; neither the exact pure-perfection preservation premise nor containment-recognition is derived or refuted. An ultimate application needs the same bearer, content, causal scope and independently warranted eligibility."
 
 [[argument]]
 id = "4fafdcd2-2170-4acf-8377-d61299747e01"
@@ -165,7 +165,7 @@ premises = []
 conclusion = "d282c0b1-f4bb-4598-b0bf-d2daae3a6fd5"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Extract the computed parent, prove the composed-ancestry generation bound, and apply the coverage fork"
-meaning = "Connects the positive mechanism to the fixed fact vocabulary and general coverage test. Every selected role has its actual earlier successful retention ground, but some such output lacks a previously selected-function antecedent. Input/recurrence explanations of the initial activity remain available; the selected-function explanation relation is explicitly partial."
+meaning = "Connects the positive mechanism to the fixed fact vocabulary and general coverage test. Every selected role has its actual earlier successful retention ground. Whenever SomeSelected h holds, some such grounding output lacks a previously selected-function antecedent. Input/recurrence explanations of the initial activity remain available; the selected-function explanation relation is explicitly partial."
 
 [[relation]]
 id = "11a3dacf-11bd-4dcf-8b57-60804e475c38"

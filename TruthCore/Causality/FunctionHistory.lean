@@ -222,7 +222,7 @@ def output (h : History) (f : Fact) : Prop :=
 
 /-- Checked connection of the actual history to the scoped coverage test.
 The time-rank bound is on the alternating ancestry, not a conflation of modal
-worlds with generations. An inhabited history fails selected-function closure
+worlds with generations. A history containing a selected token fails selected-function closure
 although its historical coverage and accessibility both hold. -/
 def Certificate (h : History) : Prop :=
   HistoricalCoverage (arena h) () (eligible h) (output h) ∧
