@@ -2455,16 +2455,20 @@ is a declared transcription; **prose** is an argument with no Lean binding;
 **missing** is an inference no record states; **#2190 re-presentation**
 marks a real derivation whose premises, with a parameter no record fixes
 chosen suitably, are equivalent to its conclusion, so it adds no warrant
-beyond that description (probe evidence in #2232). A real derivation is
+beyond that description. **Unpinned parameter** marks a real derivation
+whose premises are formally equivalent to its conclusion once a parameter is
+existentially closed, but whose witness is not an intended model of the
+parameter's recorded meaning: Lean does not pin the parameter, and the
+route's warrant rests on that meaning (#2232). A real derivation is
 conditional on its listed premises; none of these rows establishes a premise.
 
 | Owner claim (PR) | Intended conclusion | Statement / argument / result | Lean declaration | Status |
 |---|---|---|---|---|
-| Existence reasons point to distinct esse-causes (#1872) | B2 `8a8d00e9` for the First Way mover | premises 608a262d, 6c6191dc, 0e44041e; arg a8823bd2; result 7bf9cb77. Siblings 093cc339 and 19260537. Consumer 8cc169e3 concludes f9208664 | `BruteContingencyParity.esseCauseFromExistenceReasons` | real in Lean, **#2190 re-presentation**: reading the free reason relation `ex` as distinct esse-causation satisfies the premises exactly when B2 holds (`b2_iff`; the same holds for 093cc339, `external_iff`; 19260537 not shown). Markers are deferred to #2232 because they change closure. 608a262d stays open (moderate provisional preference for E) |
+| Existence reasons point to distinct esse-causes (#1872) | B2 `8a8d00e9` for the First Way mover | premises 608a262d, 6c6191dc, 0e44041e; arg a8823bd2; result 7bf9cb77. Siblings 093cc339 and 19260537. Consumer 8cc169e3 concludes f9208664 | `BruteContingencyParity.esseCauseFromExistenceReasons` | real in Lean, **unpinned parameter** (#2232): reading the free reason relation `ex` as distinct esse-causation, even with #312 soundness, satisfies the premises exactly when B2 holds (`B2ReasonRelationUnpinned.b2_iff`; the same for 093cc339, `external_iff`; 19260537 not shown). No marker: that reading settles BX1, BX2 and BX2's converse by construction, so it is not an intended model of a reason that "need not be a cause" (DEF d513fb8a); the route's warrant is that of 608a262d, BX1 and BX2 under the intended reading. 608a262d stays open (moderate provisional preference for E) |
 | Symmetric parity against brute existence (#1872/#1910) | A feature-uniform demand for a reason why excludes accepting a brute contingent fact | concl fbf3f3e0 / 9df516be; results 6e7f5afd, 8fba6dd2; rival a8fd281e | `BruteContingencyParity.parity`, `parityUnreasoned` | real; the defended feature and demand for the God-versus-impersonal comparison are missing (e) |
 | Brute contingency leads to radical law arbitrariness (#1867/#1874) | U → R → F → S | 765d8679 (`c3d1c793`) gives populated R → F and F + C → S | `NoFoundationLawChaos.recombinationFork` | real for R → F → S; **missing** for U → R and U → C (attempt 6d1c811e; omissions 9d9c1993) |
 | Arbitrariness defeats law projection and forecasting (#1809/#1927) | No restrictive Profile, deterministic law or exact record forecast on admitted histories | 6e3bad3f (`d79c620f`) from S; 33c7a1c3 (`2e812d79`) from populated R; controls e52c1b06 | `NoFoundationLawChaos.certificate`, `AdjacentPairContainment.exposureCertificate` | real |
-| Arbitrariness makes the rival's stance self-undermining (#1808 via #1874) | The stance cannot endorse its strict guarantee norm and hold a strict entitlement | step 2: premises e82b6532, ac5ef31a → bdf0f9bd (arg 94a642e3, result **8d9eb3fd**, new); step 1: bdf0f9bd → eedb8731 (arg e57a18dc, result **73f1c2bc**, new); controls 869021d7 | `NextValueExposure.nextValueFromRecombination`, `disciplineFromNextValue` | real, registered in this checkpoint (was the Lean-only adapter `selector_internalDiscipline`, class c). Step 2 is 33c7a1c3's conjuncts 5 and 4 at k = n+1. Step 1 is a characterization: its premise is exactly the discipline for every entitlement predicate (**#2190 re-presentation** in universal form, disclosed, no marker; #2232). New formal content: the policy half, the self-application packaging and the idle-prefix-closure control. The rival's endorsement of the strict norm and U → opposite successors are missing |
+| Arbitrariness makes the rival's stance self-undermining (#1808 via #1874) | The stance cannot endorse its strict guarantee norm and hold a strict entitlement | step 2: premises e82b6532, ac5ef31a → bdf0f9bd (arg 94a642e3, result **8d9eb3fd**, new); step 1: bdf0f9bd → eedb8731 (arg e57a18dc, result **73f1c2bc**, new); controls 869021d7 | `NextValueExposure.nextValueFromRecombination`, `disciplineFromNextValue` | real, registered in this checkpoint (was the Lean-only adapter `selector_internalDiscipline`, class c). Step 2 is 33c7a1c3's conjuncts 5 and 4 at k = n+1. Step 1 is a characterization: its premise is exactly the discipline for every entitlement predicate (disclosed; a plain equivalence with a determinate premise, not a #2190 re-presentation, so no marker in any form; #2232). New formal content: the policy half, the self-application packaging and the idle-prefix-closure control. The rival's endorsement of the strict norm and U → opposite successors are missing |
 | Late law switch at fixed evidence (#1927/#2105) | Same old-record law, different successor law | 1a3273be (`1c262955`); 8888779b (`823496e6`) | `NoFoundationLawChaos.lawSwitch`, `HistoryObservationLaws.scheduleBoundary` | real; admission of both schedules missing |
 | Fabricated past and calibration (#1904/#1927/#1933) | Evidence alone cannot guarantee the disputed historical content; same-input calibration preserves a match | 83edc309, fe46786d, fc1a8179 (`9b461d83`), 84562a64, 3a404de1 | `AdaptiveHistoryAccess.adaptiveAgreement`, `historyControls`, `HistoryObservationLaws.historicalBoundary`, `InitialHistoryAuthenticity.authenticity`, `identityBridge` | real for the deterministic surrogate; **prose** for the #1904 analyst arguments on fallible warrant; actual channel admission missing |
 | Regress analogy to possible absence (#1908) | C2 `6508c239` route to the First Way mover's necessity | e5d49f99 (f644aee8 → f9208664) | `ContingencyGrounding.firstMoverNecessaryByReceptivityOrPriorCause` | real for the C2 route; the three-relay calculation, **prose** until this checkpoint, is now the premise-free certificate 095e7354 (`73cf9c0e`, `RelayBlockBound.relayCertificate`, reusing `vanishingTail`); its application to existential giving is missing |
@@ -2506,9 +2510,14 @@ strict standard on some admitted history; with nothing entitled the
 discipline holds of every selector. Next-value richness at every cutoff also
 gives both values at every later coordinate after each cutoff, because the
 selector is fixed, though not arbitrary joint patterns (conjunct 7).
-The #2190 marker has an existential form and this equivalence is a universal
-closure, so the result carries no marker; the disclosure stays in prose, and
-#2232 proposes a universal-form marker.
+The result carries no marker (#2232). The free entitlement parameter occurs
+only in the conclusion, so the premise is a determinate property of the
+selector with its own support route (step 2). Read per entitlement predicate,
+the premise is strictly stronger than the conclusion; read over every
+entitlement predicate, the two are plainly equivalent. Neither is the #2190
+case, where an unfixed parameter in the premises can be chosen to match the
+conclusion. A universal-form marker was therefore not built: step 1 transmits
+step 2's support to the discipline, and a marker would withdraw that standing.
 
 What remains of slice 1: the U → R/C bridge, the rival's endorsement of the
 strict norm, admission of the delayed-switch and fabricated-past

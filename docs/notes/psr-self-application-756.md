@@ -629,6 +629,20 @@ premise fails the sense check (it links both senses of
 BRUTE_EXISTENCE_FACT_VERSUS_GROUNDING_BRUTE), and that pre-existing record was left
 unchanged.
 
+**The reason relation is unpinned in Lean (#2232).** The models above fix the
+reason relation, and Lean does not. With `ex` existentially closed, the bundle of
+`7bf9cb77` holds exactly when B2 holds, and so does that of its sibling `093cc339`
+(`TruthCore.Explanation.B2ReasonRelationUnpinned`, `b2_iff` and `external_iff`). This
+stays true when the #312 soundness condition is added. The witness reads a reason as
+a distinct esse-cause of an existent.
+
+That witness is not an intended model of the reason relation: a reason "need not be a
+cause" (DEF d513fb8a, `608a262d`), and BX2 does not make every cause a reason. Reading
+reasons as causes settles BX1, BX2 and BX2's converse by construction. So neither
+result carries a #2190 `restates_conclusion` marker, as for `7464d5a7`. Each stays
+conditional support for B2. Its warrant is that of the reason premises under the
+intended, non-collapsing reading of "reason", which no Lean constraint enforces.
+
 ### The rival at full strength
 
 `b36104ba`: some being contingent at w has no distinct CAUSE_2 of its esse and no
