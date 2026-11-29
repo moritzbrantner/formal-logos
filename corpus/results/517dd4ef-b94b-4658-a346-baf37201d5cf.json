@@ -1,0 +1,11 @@
+{
+  "id": "517dd4ef-b94b-4658-a346-baf37201d5cf",
+  "label": "Check active single-realizer roles and omission of index faithfulness",
+  "argument_id": "188d4c14-0537-4315-9ab8-7dd11ed5868f",
+  "challenge_module": "TruthCore.Results.Causality.ActualizationConstituency.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ActualizationConstituency.Solution",
+  "theorem": "TruthCore.Results.Causality.ActualizationConstituency.roleControls",
+  "comparator_config": "results/517dd4ef-b94b-4658-a346-baf37201d5cf/comparator.json",
+  "status": "solution-present",
+  "description": "A Unit realizer with Boolean indices supports identity and negation responses to a Boolean configuration. The bearer is simple, intrinsic realization and exact indexed adequacy hold, evaluation is faithful, each role responds to configuration changes, and role profiles differ. This does not justify the indices metaphysically. A second active evaluator ignores the index: exact adequacy, simplicity and equal profiles persist while faithfulness and index uniformity fail. Formal response adequacy therefore gives no automatic distinct-intrinsic-ground principle."
+}

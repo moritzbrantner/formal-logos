@@ -113,5 +113,41 @@ class WorkerEnvironmentTests(unittest.TestCase):
         self.assertFalse(missing_cache.exists())  # No preflight, bootstrap or downloads.
 
 
+class VerifierHomeScriptTests(unittest.TestCase):
+    """#2176: the verifier scripts resolve the home as worker_env does."""
+
+    def test_verify_result_honours_local_git_config(self):
+        scripts = Path(__file__).resolve().parent
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory) / 'repo'
+            (root / 'scripts').mkdir(parents=True)
+            for name in ('verify-result.sh', 'worker_env.py'):
+                (root / 'scripts' / name).write_bytes((scripts / name).read_bytes())
+            (root / 'scripts/result_configs.py').write_text(
+                'import pathlib, sys\npath = pathlib.Path(sys.argv[0]).parent / "config.json"\n'
+                'path.write_text("{}")\nprint(path)\n')
+            (root / 'scripts/corpus_records.py').write_text('def permitted_axioms_error(config):\n    return None\n')
+            home = Path(directory) / 'configured verifier'
+            subprocess.run(['git', 'init', '-q', str(root)], check=True)
+            subprocess.run(['git', '-C', str(root), 'config', '--local', 'truthcore.verifierHome', str(home)],
+                           check=True)
+            env = {key: value for key, value in os.environ.items() if key != 'TRUTH_CORE_VERIFIER_HOME'}
+            env['HOME'] = str(Path(directory) / 'home')
+            printed = subprocess.run([sys.executable, str(root / 'scripts/worker_env.py'), '--verifier-home'],
+                                     env=env, capture_output=True, text=True, check=True)
+            self.assertEqual(printed.stdout.strip(), str(home))
+            run = subprocess.run(['bash', str(root / 'scripts/verify-result.sh'), 'RESULT'],
+                                 env=env, capture_output=True, text=True)
+            self.assertEqual(run.returncode, 2, run.stderr)
+            self.assertIn(f'missing verifier binary: {home}/rust-target', run.stderr)
+
+    def test_scripts_share_the_resolution(self):
+        scripts = Path(__file__).resolve().parent
+        for name in ('verify-result.sh', 'verify-library.sh', 'bootstrap-verifier.sh'):
+            text = (scripts / name).read_text()
+            self.assertIn('WORK="$(python3 "$ROOT/scripts/worker_env.py" --verifier-home)"', text, name)
+            self.assertNotIn('TRUTH_CORE_VERIFIER_HOME:-', text, name)
+
+
 if __name__ == '__main__':
     unittest.main()

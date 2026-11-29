@@ -1,0 +1,11 @@
+{
+  "id": "1299df16-0150-4f8e-8330-2457c236e1bb",
+  "label": "Expose the probe-scope cost of simple proper-support locality",
+  "argument_id": "3544afca-c5e4-45a5-8ad1-08d57507f7ed",
+  "challenge_module": "TruthCore.Results.Causality.ActualizationConstituency.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ActualizationConstituency.Solution",
+  "theorem": "TruthCore.Results.Causality.ActualizationConstituency.simpleSupportConstancy",
+  "comparator_config": "results/1299df16-0150-4f8e-8330-2457c236e1bb/comparator.json",
+  "status": "solution-present",
+  "description": "For any fixed bearer, constitutive simplicity, a presented real whole, proper real supports and support locality imply that each eligible response is constant across every admitted configuration. Every support member would be a proper real constituent distinct from a real whole, contradicting simplicity; the empty agreement condition then triggers locality. Distinct eligible roles can still have different constant responses. This exposes a scope cost of the root bundle: its probe carrier cannot also vary external recipients or respects at a fixed role while responses change. The active single-realizer role control tests the weaker indexed account and is NOT a model of this stronger support bundle. A sufficiently rich, accurately scoped probe carrier requires independent warrant; arbitrarily shrinking it does not establish coverage."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "f2aedd6d-7c7f-4a8c-bd41-d6def43f6ad3",
+  "label": "Check active single-realizer roles and omission of index faithfulness (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "44965ba9-c4bc-4529-82a9-3464be807ddd",
+  "rule": "Evaluate the Unit-realizer Boolean-state indexed and index-insensitive accounts",
+  "meaning": "A Unit realizer with Boolean indices supports identity and negation responses to a Boolean configuration. The bearer is simple, intrinsic realization and exact indexed adequacy hold, evaluation is faithful, each role responds to configuration changes, and role profiles differ. This does not justify the indices metaphysically. A second active evaluator ignores the index: exact adequacy, simplicity and equal profiles persist while faithfulness and index uniformity fail. Formal response adequacy therefore gives no automatic distinct-intrinsic-ground principle.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

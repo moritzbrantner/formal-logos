@@ -1,0 +1,10 @@
+{
+  "id": "a1aa03c1-57a5-4218-9cca-a3fcaeb57160",
+  "label": "Derive factor coverage, then realizer coverage under support closure (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "f4c51e77-1ee2-41c7-8992-c9d05111f059",
+  "rule": "A detected isolated variation contradicts locality if its proper factor is absent; compose support coverage with closure; singleton support supplies its own witness",
+  "meaning": "Three universal conditionals: proper supports plus response locality plus proper-constituent detectability imply support coverage; support coverage plus a presented whole and realizer-support closure imply exhaustive equality-coverage; singleton realizer supports imply closure. Probes are supplied analytical configurations, not certified possible worlds. None of locality, detectability or closure is established for a necessary foundation.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

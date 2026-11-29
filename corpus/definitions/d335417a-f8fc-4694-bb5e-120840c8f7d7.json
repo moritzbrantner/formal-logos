@@ -1,0 +1,9 @@
+{
+  "id": "d335417a-f8fc-4694-bb5e-120840c8f7d7",
+  "label": "Eligible roles have different response profiles",
+  "term": "difference of represented explanatory-role profiles",
+  "basis": "stipulative",
+  "definition": "Some two eligible roles give different represented responses at one admitted configuration. This witnesses profile inequality and is stronger than mere different names. It need not denote two actual processes or independent intrinsic grounds.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.DifferentRoleProfiles",
+  "note": "Stipulative analyst formulation, attribution deferred (docs/notes/actualization-constituency-grounds.md). Stipulated as the input of the role-ground trilemma: two roles with different response profiles, not merely different names. A source would supply it by a text holding that one act relates differently to different objects or recipients; whether those differences are intrinsic is left OPEN."
+}

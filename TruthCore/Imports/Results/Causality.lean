@@ -17,6 +17,9 @@ public import TruthCore.Results.Causality.ActualOnlyEuclidean.Solution
 public import TruthCore.Results.Causality.ActualRootNecessityUpgrade.Solution
 public import TruthCore.Results.Causality.ActualRootUniqueness.Solution
 public import TruthCore.Results.Causality.ActualUnderivedEssenceEsse.Solution
+public import TruthCore.Results.Causality.ActualizationConstituency.ControlProofs
+public import TruthCore.Results.Causality.ActualizationConstituency.Restatement
+public import TruthCore.Results.Causality.ActualizationConstituency.Solution
 public import TruthCore.Results.Causality.AncestorIndividuation.Solution
 public import TruthCore.Results.Causality.AppetiteStandard.Solution
 public import TruthCore.Results.Causality.AristotelianRivalRefutations.Solution
@@ -438,6 +441,7 @@ public import TruthCore.Results.Causality.SelectionScope.Solution
 public import TruthCore.Results.Causality.SelfCausationPriority.Solution
 public import TruthCore.Results.Causality.SelfMotionSeparation.Solution
 public import TruthCore.Results.Causality.SelfOperationLife.Solution
+public import TruthCore.Results.Causality.SemanticGrounding.Solution
 public import TruthCore.Results.Causality.SimpleUnityCarriage.Solution
 public import TruthCore.Results.Causality.SoleEsseGiver.Solution
 public import TruthCore.Results.Causality.SourceForest.Solution
@@ -463,6 +467,7 @@ public import TruthCore.Results.Causality.SupertaskOscillation.Solution
 public import TruthCore.Results.Causality.SupertaskStableEndpoint.Solution
 public import TruthCore.Results.Causality.SupertaskUnitCostDiverges.Solution
 public import TruthCore.Results.Causality.SupertaskUrnPointwise.Solution
+public import TruthCore.Results.Causality.SuppliedInference.Solution
 public import TruthCore.Results.Causality.SupplierAuditCertificates.Solution
 public import TruthCore.Results.Causality.SupplierAuditLikelihood.Solution
 public import TruthCore.Results.Causality.SupplierAuditVisibility.Solution

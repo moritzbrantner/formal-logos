@@ -1,0 +1,13 @@
+{
+  "id": "f6ba913f-1ec1-4508-9af8-8a1b5ae7f936",
+  "label": "Every proper root constituent affects an admitted response probe",
+  "paraphrase": "OPEN: each proper real constituent of every actual root can vary alone among the supplied non-whole state entries and change some eligible response. This completeness premise is not established for necessary, inseparable, redundant or dormant factors. Failure of these probes to detect something does not show it is unreal.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.RootConstituentsDetectable",
+  "definition_ids": [
+    "d9b8c61c-9738-4d66-80e5-6eadaee69a54",
+    "534996d6-d588-48a3-a66e-66e79bcc3804",
+    "b967801c-c2c0-4a4d-a07b-aebcbdfdc7cf",
+    "d6912ecb-aed2-411a-913e-0dab9106d910",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ]
+}

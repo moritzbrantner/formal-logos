@@ -1,0 +1,33 @@
+{
+  "id": "9795e527-8d24-472d-8599-83a225b4d84a",
+  "label": "Derive factor coverage, then realizer coverage under support closure",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "f4c51e77-1ee2-41c7-8992-c9d05111f059",
+  "inference_ids": [
+    "a1aa03c1-57a5-4218-9cca-a3fcaeb57160"
+  ],
+  "meaning": "Three universal conditionals: proper supports plus response locality plus proper-constituent detectability imply support coverage; support coverage plus a presented whole and realizer-support closure imply exhaustive equality-coverage; singleton realizer supports imply closure. Probes are supplied analytical configurations, not certified possible worlds. None of locality, detectability or closure is established for a necessary foundation.",
+  "definition_ids": [
+    "0d66d995-d9df-43ab-97a8-93e1439dbb37",
+    "31556747-5d71-4223-8608-617245f7129e",
+    "353e6902-48bd-43df-94d2-f1f3eafed5ad",
+    "3d9140cf-f85a-4cb4-91de-4e527094580a",
+    "534996d6-d588-48a3-a66e-66e79bcc3804",
+    "b967801c-c2c0-4a4d-a07b-aebcbdfdc7cf",
+    "baf5c3e0-e928-479e-8510-4e5c1618a603",
+    "cded971a-8853-452f-90b0-71a9e97af3d5",
+    "f4ac2ec2-5071-4119-9b80-cec778f2753f"
+  ],
+  "disambiguation_ids": [
+    "25927e54-9d77-4bb5-8bc7-fca7eefbebda"
+  ],
+  "sense_bridges": [
+    {
+      "term": "CONSTITUENT_COVERAGE",
+      "from": "ede86c49-a592-41ea-8a0d-8139a29683c0",
+      "to": "6052cb91-c307-45c8-9cba-78829f8d257b",
+      "statement_id": "f4c51e77-1ee2-41c7-8992-c9d05111f059",
+      "role": "conclusion"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "fc6014c6-d066-48af-9b97-8d907bd0f8cc",
+  "label": "Test by maximal truth from the one-way comparison controls, of the maximal-truth step",
+  "subject_kind": "result",
+  "subject_id": "1f9b3059-f06c-4034-9b74-41ff7d2740af",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "101bdd62-7cd0-5923-8f03-d9d443f4ba51",
+  "note": "Tests the maximal-truth/maximal-being conditional: it fails without the one-way comparison (control 2), without actuality (control 3) and with only the converse comparison (control 4), and it holds while either premise fails (controls 6 and 7, the #2190 probe)."
+}

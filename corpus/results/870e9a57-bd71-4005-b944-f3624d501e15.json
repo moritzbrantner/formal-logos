@@ -1,0 +1,11 @@
+{
+  "id": "870e9a57-bd71-4005-b944-f3624d501e15",
+  "label": "Opposed tasks fix a factual condition while finer content needs more data",
+  "argument_id": "6b483e8a-c8bb-44a0-9249-5432acd3484d",
+  "challenge_module": "TruthCore.Results.Causality.SemanticGrounding.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SemanticGrounding.Solution",
+  "theorem": "TruthCore.Results.Causality.SemanticGrounding.taskControls",
+  "comparator_config": "results/870e9a57-bd71-4005-b944-f3624d501e15/comparator.json",
+  "status": "solution-present",
+  "description": "Compile the existing positive two-task construction and finer-content test. Reuse CorrectionCriterion.characterization: the named equal-data worlds falsify fiber invariance for the finer norm, while explicit classifiers establish the coarse and enriched cases. Supplied correctness is not justified by factorization."
+}
