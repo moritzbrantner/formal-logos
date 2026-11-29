@@ -6,7 +6,7 @@ results = "TruthCore.Results.Causality.LocalTeleologyGodIntellect"
 id = "Local Fifth Way GOD_4 intellect attachment controls"
 lean = "Control.Controls"
 paraphrase = "Fixed two-being formal interpretations: false is a noncognitive natural body, true alone is its intellectual unmoved director/mover. One populated interpretation satisfies local teleology, first-mover/maximum identity, God-to-maximality and GOD_4 intellect. Three omissions respectively lack identity, God-to-maximality and local intellectual direction while retaining the other inputs and failing GOD_4 intellect. In the identity omission, the intellectual first mover and nonintellectual GOD_4 maximum are distinct. No actual-world or metaphysical possibility claim."
-definitions = ["DEF-HAS-INTELLECT", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "cfadc1f4-dd30-5f4f-a336-a0b9c1b1182d", "DEF-MAXIME-ENS", "6d97c59e-6d33-49bd-ba1c-1f15f3b9c21e"]
+definitions = ["DEF-HAS-INTELLECT", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "cfadc1f4-dd30-5f4f-a336-a0b9c1b1182d", "DEF-MAXIME-ENS", "6d97c59e-6d33-49bd-ba1c-1f15f3b9c21e", "DEF-MAXIMUM-IN-A-PERFECTION"]
 
 [[argument]]
 id = "GOD_4 HAS_INTELLECT_1 from local teleology and first-mover maximum identity"

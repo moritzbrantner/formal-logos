@@ -181,7 +181,9 @@ fn a_retirement_has_a_known_category() {
         "retired.duplicate_of must name an active sense of the same record",
     );
     edit_sense(&fixture.0, |sense| {
-        sense["retired"]["duplicate_of"] = json!(SENSE_1)
+        sense["retired"]["duplicate_of"] = json!(SENSE_1);
+        // A duplicate names its target's declaration (#2222).
+        sense["lean_declaration"] = json!("TruthCore.Fix.fixB");
     });
     let output = check(&fixture.0);
     assert!(
@@ -426,4 +428,198 @@ fn the_ratchet_fails_a_new_retirement_without_a_decision() {
     let stderr = String::from_utf8_lossy(&output.stderr);
     assert!(!output.status.success());
     assert!(stderr.contains("does not exist"), "{stderr}");
+}
+
+// Permitted relabels (#2222). The base lists ARG-AD under T with T_1 and the
+// still active T_3; the head may retire T_3 and rename it in that entry.
+
+const SENSE_2: &str = "22222222-2222-4222-9222-222222222222";
+const ARG_AD: &str = "43fd1d4c-2bf8-50b8-bfe2-91dfc00495f2";
+const ALLOWLIST: &str = "corpus/sense-index-allowlist.json";
+
+fn write_allowlist(root: &Path, senses: &[&str]) {
+    let mut allowlist = read(root, ALLOWLIST);
+    allowlist["arguments"][ARG_AD] = json!({"T": senses});
+    write(root, ALLOWLIST, &allowlist);
+}
+
+/// Base: T_3 active and ARG-AD allowlisted with T_1 and T_3. Head: T_3 retired
+/// as `duplicate_of` `target` (or left active when `None`) and ARG-AD listed
+/// with `head_senses`.
+fn relabel_fixture(name: &str, target: Option<&str>, head_senses: &[&str]) -> Fixture {
+    relabel_fixture_with(
+        name,
+        target.map(|target| {
+            json!({"category": "duplicate_of", "duplicate_of": target,
+                   "reason": "Retired in the fixture: the same meaning as its target.",
+                   "reference": "#2222"})
+        }),
+        head_senses,
+    )
+}
+
+/// [`relabel_fixture`] with an arbitrary head retirement of T_3.
+fn relabel_fixture_with(name: &str, retirement: Option<Value>, head_senses: &[&str]) -> Fixture {
+    let fixture = fixture(name);
+    git(&fixture.0, &["init", "-q"]);
+    let mut disambiguation = read(&fixture.0, DISAMBIGUATION);
+    disambiguation["senses"][2]
+        .as_object_mut()
+        .unwrap()
+        .remove("retired");
+    write(&fixture.0, DISAMBIGUATION, &disambiguation);
+    write_allowlist(&fixture.0, &[SENSE_1, SENSE_3]);
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "base"]);
+    if let Some(retirement) = retirement {
+        disambiguation["senses"][2]["retired"] = retirement;
+        write(&fixture.0, DISAMBIGUATION, &disambiguation);
+    }
+    write_allowlist(&fixture.0, head_senses);
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "head"]);
+    fixture
+}
+
+fn added_entry(output: &Output, sense: &str) -> bool {
+    String::from_utf8_lossy(&output.stderr).contains(&format!(
+        "entry added to {ALLOWLIST}: {ARG_AD} / T / {sense}"
+    ))
+}
+
+#[test]
+fn the_ratchet_permits_a_relabel_to_the_retirement_target() {
+    let fixture = relabel_fixture("relabel-ok", Some(SENSE_2), &[SENSE_1, SENSE_2]);
+    let output = ratchet(&fixture.0);
+    let stdout = String::from_utf8_lossy(&output.stdout);
+    assert!(
+        output.status.success(),
+        "{stdout}{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    let retirement = stdout
+        .find(&format!("newly retired sense: T_3 [{SENSE_3}]"))
+        .expect("retirement listed");
+    let relabel = stdout
+        .find(&format!(
+            "  permitted relabel under T_3 [{SENSE_3}] (#2222): {ARG_AD} / T: {SENSE_3} -> {SENSE_2}"
+        ))
+        .unwrap_or_else(|| panic!("relabel not listed: {stdout}"));
+    assert!(retirement < relabel, "{stdout}");
+}
+
+#[test]
+fn the_ratchet_rejects_a_relabel_to_another_sense() {
+    // T_3 is a duplicate of T_1, so naming T_2 in its place is an addition.
+    let fixture = relabel_fixture("relabel-other", Some(SENSE_1), &[SENSE_1, SENSE_2]);
+    let output = ratchet(&fixture.0);
+    assert!(!output.status.success());
+    assert!(
+        added_entry(&output, SENSE_2),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+}
+
+#[test]
+fn the_ratchet_rejects_a_relabel_without_a_retirement() {
+    let fixture = relabel_fixture("relabel-unretired", None, &[SENSE_1, SENSE_2]);
+    let output = ratchet(&fixture.0);
+    assert!(!output.status.success());
+    assert!(
+        added_entry(&output, SENSE_2),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+}
+
+#[test]
+fn the_ratchet_rejects_a_relabel_that_changes_other_senses() {
+    // The target replaces T_3, but T_1 is dropped as well: not a pure rename.
+    let fixture = relabel_fixture("relabel-reshaped", Some(SENSE_2), &[SENSE_2]);
+    let output = ratchet(&fixture.0);
+    assert!(!output.status.success());
+    assert!(
+        added_entry(&output, SENSE_2),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    assert!(
+        !String::from_utf8_lossy(&output.stdout).contains("permitted relabel"),
+        "{}",
+        String::from_utf8_lossy(&output.stdout)
+    );
+}
+
+#[test]
+fn the_ratchet_rejects_a_relabel_under_a_not_a_meaning_retirement() {
+    let retirement = json!({"category": "not_a_meaning",
+                            "reason": "Retired in the fixture: a shared dictionary.",
+                            "reference": "#2222"});
+    let fixture = relabel_fixture_with(
+        "relabel-not-a-meaning",
+        Some(retirement),
+        &[SENSE_1, SENSE_2],
+    );
+    let output = ratchet(&fixture.0);
+    assert!(!output.status.success());
+    assert!(
+        added_entry(&output, SENSE_2),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+}
+
+#[test]
+fn the_ratchet_rejects_a_relabel_to_another_terms_sense() {
+    // U_1 is a sense of another term; T_3 cannot be its duplicate, so naming
+    // it in T's entry is an addition, not a relabel.
+    const SENSE_U: &str = "44444444-4444-4444-8444-444444444444";
+    let fixture = relabel_fixture("relabel-other-term", Some(SENSE_U), &[SENSE_1, SENSE_U]);
+    write(
+        &fixture.0,
+        "corpus/disambiguations/01-DISAMB-U.json",
+        &json!({"id": "55555555-5555-4555-8555-555555555555", "label": "U", "term": "u",
+                "resolution": "fixture", "term_label": "U",
+                "sense_definition_ids": [DEF_Z],
+                "senses": [{"id": SENSE_U, "label": "U_1", "definition_id": DEF_Z,
+                            "lean_declaration": "TruthCore.Fix.fixD"}]}),
+    );
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "--amend", "-m", "head"]);
+    let output = ratchet(&fixture.0);
+    assert!(!output.status.success());
+    assert!(
+        added_entry(&output, SENSE_U),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    fails_with(
+        &fixture.0,
+        "duplicate_of must name an active sense of the same record",
+    );
+}
+
+#[test]
+fn a_duplicate_names_the_same_lean_declaration_as_its_target() {
+    let fixture = fixture("duplicate-declaration");
+    edit_sense(&fixture.0, |sense| {
+        sense["retired"] = json!({"category": "duplicate_of", "duplicate_of": SENSE_1,
+                                  "reason": "Retired in the fixture: the same meaning as T_1.",
+                                  "reference": "#2222"});
+    });
+    // T_3 names fixD and T_1 names fixB: distinct declarations, distinct senses.
+    fails_with(
+        &fixture.0,
+        "a duplicate_of retirement must name the same lean_declaration as its target (TruthCore.Fix.fixD against TruthCore.Fix.fixB)",
+    );
+    edit_sense(&fixture.0, |sense| {
+        sense["lean_declaration"] = json!("TruthCore.Fix.fixB");
+    });
+    let output = check(&fixture.0);
+    assert!(
+        output.status.success(),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
 }

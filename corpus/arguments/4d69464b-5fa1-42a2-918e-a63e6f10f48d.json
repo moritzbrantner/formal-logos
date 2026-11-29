@@ -11,7 +11,6 @@
   ],
   "meaning": "If x depends for its being on a distinct c and both are actual concreta at w, the OPEN distinct-relata bridge makes c ground x at w, and the OPEN grounding-to-priority bridge makes c simply prior to x. Plain conditional composition of two existing bridges; its value is that it reaches priority without STMT-INDEPENDENCE-ALLOWS-BEING-WITHOUT and without the unrestricted dependence-to-grounding bridge, so it stays consistent with a reflexive reading of DependsForBeing (Control.ReflexiveCompatible). Each bridge is needed (Control.OmitDistinctGround, Control.OmitGroundingPriority). The Comparator-checked corollary actualNonmutualOfDistinct gives STMT-NONMUTUAL-DEPENDENCE-SUFFICES-FOR-PRIORITY only for actual concrete relata, not unscoped. Conditional consequence only; neither bridge is established.",
   "definition_ids": [
-    "008cb21a-256c-5a90-822c-acd4591d699a",
     "bf26b9b2-41ed-55b0-9557-dae90ab9b81f",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",

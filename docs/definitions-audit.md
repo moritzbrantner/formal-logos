@@ -842,3 +842,74 @@ The same batch makes three related corrections.
   senses 1 and 2 (checked).
 
 No premise, Lean type or closure changes.
+
+### Ground-ancestry, actual-root and CONCRETE_6 links checked against bound types (#1524, 2026-11-28)
+
+This pass used a fresh `lake build`, a full `truth bind-check` and `truth
+type-lints`. A link was trimmed only where the statement's bound type does not
+reach the defined constant. Links whose sense comes from the statement's
+reading, or from a definiens stated inline, were kept. The tests and counts are
+recorded in attempt
+[`3267935b`](../corpus/attempts/3267935b-b991-4806-8c28-72fa9142d9ac.json).
+
+**`c86cc1d1` (DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY, `GroundAncestor`,
+WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1).** Trimmed from 36 statements and
+kept on 2.
+- Kept on two thinker-local premises.
+  - `3a2bb5f9` (STMT-COGITO-THINKER-GROUNDING-ACCESSIBLE) is named by the
+    resolution of `DISAMB-THINKER-LOCAL-VS-GLOBAL-GROUNDING`.
+  - `debcd4e1` (thinking-bearer ancestry accessibility) is not named there. It
+    states the ancestry definiens inline: `ThinkerPredecessor` is
+    `TransGen (ActualConcreteGround m w)`, a nonempty path of actual concrete
+    grounds below an occurring thought's bearer.
+- Trimmed: most of the other links predate the single-edge definition `a1b2e330`
+  and used this record for "actual concrete ground". Where the type reaches
+  `ActualConcreteGround`, `a1b2e330` now takes its place (31 statements).
+
+**`c57e2682` (DEF-BRUTE-ROOT-RELATIVE-GROUNDING, `ActualRoot`).** Trimmed
+from 28 statements and kept on 14.
+- Kept for the global or whole-carrier sense that the resolutions of
+  `c529e8d3` and `6e92c6e3` assign: statements that state
+  `EveryContingentGroundedAt`, whole-carrier `WellFounded (grounds w)` or
+  both senses. These are `c71c068c`, `6dd276f0`, `b27ec662`, `5a6c06bf`,
+  `e3676f64`, `03f548c1`, `1d967e14`, `df62ec24`, `b5680eae`, `5b521600` and
+  `c4db543a`.
+- `191e9162` and `973317de` are trimmed too. Their types follow grounding
+  edges among actual concreta and use no root notion. The
+  WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT `sense_bridges` that cited them on
+  `9926952b` and `8e4bbfb3` were bookkeeping. They are removed, and both
+  arguments now use sense 3 only. The two statements are relabelled by
+  content.
+- Kept because they state the rootness definiens inline (an actual concretum
+  with no actual concrete ground): `177b9b54`, `63bd518f` and `e9946922`.
+- Trimmed from the selected-cone, thinker-local and unrelated statements.
+
+**`a1b2e330` (actual concrete grounding edge).** Kept on all 13 flagged
+statements. Each states the definiens inline as a `grounds` edge between
+candidates guarded as actual and concrete, for example `2047d14b`:
+`∀ a, ActualConcrete m w a → ¬ m.grounds w a a`, which is
+`∀ a, ¬ ActualConcreteGround m w a a`. The lint reports them as unreached;
+this is expected.
+
+**`Profile.concrete` versus `008cb21a` (CONCRETE_6, `HasEsseInRe`).** One
+treatment for all users of `BruteFoundationBoundary.Profile`: **no parameter
+tag; drop the link where the type does not reach `HasEsseInRe`.**
+- The declaration's own text does not fix the sense. `Profile` reads only
+  "Concrete existence, with a world-relative grounding relation", and the field
+  `concrete : Being → Prop` carries no gloss.
+- The corpus records the CONCRETE_6 reading of this predicate as an OPEN
+  calibration: `2d9807a5` gives one direction ("whatever has esse in re is
+  CONCRETE_6 in the profile"), and `EsseIntendedProfile.concreteIsEsse` gives
+  the field. `DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY` and `a1b2e330` call it a
+  supplied primitive predicate whose interpretation is open.
+- A CONCRETE_6 link on a statement over `m.concrete` would assert that
+  calibration silently.
+- Applied to the 42 Profile users that the lint flags. Their labels drop the
+  CONCRETE_6 tag (32 relabelled; IDs unchanged). A route that needs CONCRETE_6
+  gets it through the explicit calibration premise.
+- The 36 other `008cb21a` links that the lint flags sit on free `Concrete`
+  binders of `History`, `CausalityFrame` or `Ontic` statements. They follow the
+  same pattern but are left for a separate pass.
+
+No Lean type, premise or closure changes, except the new registered argument
+for `STMT-ACTUAL-GROUNDING-ASYMMETRIC` (result `31875bf5`).

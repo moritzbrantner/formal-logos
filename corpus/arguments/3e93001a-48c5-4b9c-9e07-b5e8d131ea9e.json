@@ -11,8 +11,6 @@
   "meaning": "Replace each stipulated actual direct support edge by its one-edge nonempty path, on the concrete subtype. This is a representation weakening of the existing stronger presence input, not a defense of standing ancestry. Direct presence constrains even non-concrete candidates; no such extension is inferred in the reverse direction. The shortcut control witnesses failure of direct presence despite all-source paths.",
   "definition_ids": [
     "189efe37-3e78-45f9-83e7-bed94bbfd4b3",
-    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
-    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
     "9146789d-5b36-572f-baa1-7eef28967793",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",

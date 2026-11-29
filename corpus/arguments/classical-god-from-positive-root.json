@@ -70,7 +70,6 @@
     "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4",
     "7c64b499-6dba-5e03-bdf3-5acea95d8836",
     "382558ae-a8ad-53b9-b02b-32c48434ec58",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
     "a49e4cf1-ca4f-5519-9724-892af257cedb",
     "1d8890c0-afe2-5cdb-a400-0bbd4b79053d",
     "da5c0716-718e-5aaa-abec-95c9e93cac00",
@@ -112,6 +111,14 @@
     "9b16c72e-e8dc-5d69-88bf-0daf61ab2f9b",
     "c0fda0ee-3508-5101-94ba-043e3eb28b0e",
     "4f1d0cf6-88ba-59e3-814d-01450c2bf282"
+  ],
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "295c9096-50b8-4ccd-960e-f833730a0774",
+      "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+    }
   ],
   "strong_version_needed": {
     "cb1cdea9-eb6c-578c-8008-84e0d4107fd3": "The premise is applied to a cause whose actual concreteness is not otherwise available: a maximum in esse (maximumEqualsRoot, actualRootMaximum), the uniting or external cause of a supposed composite or distinct-esse root, or an arbitrary given cause or prior. The proof relies on the premise's output that this cause is concrete and exists at w (ActualConcreteGround c x), either to contradict rootness or as part of the conclusion. The weak version ActualEsseCauseIsActualGround (b17a8954) assumes ActualConcrete c and yields only grounds w c x.",

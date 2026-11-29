@@ -1,16 +1,14 @@
 {
   "id": "82eeeb3c-b96d-5483-b1ac-f6059ff02211",
-  "label": "Whatever causes the esse of anything is CONCRETE_6",
+  "label": "Whatever causes the esse of anything is concrete",
   "legacy_id": "STMT-ESSE-CAUSES-ARE-CONCRETE",
   "paraphrase": "OPEN analyst premise: whatever causes the esse of anything is concrete (concreteness read as causal capacity). An abstract cause of esse would falsify it.",
   "lean_declaration": "TruthCore.Causality.Round2Grounding.EsseCausesAreConcrete",
   "definition_ids": [
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
-    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
-    "008cb21a-256c-5a90-822c-acd4591d699a"
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"
   ],
   "disambiguation_ids": [
-    "623ddbf6-9683-5361-bae4-e348a00ec680",
     "00e0d443-eb39-56a3-9179-9c8852ca4a2b"
   ]
 }

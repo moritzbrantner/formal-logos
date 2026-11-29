@@ -33,7 +33,7 @@ disambiguations = ["DISAMB-NECESSARY-INDIVIDUAL-SCOPE", "DISAMB-NONNECESSARY-VS-
 id = "Some maximum in being leaves the being of another being to a third cause"
 lean = "SomeMaximumLeavesBeingToAnother"
 paraphrase = "Rival framework commitment, unattributed (motivated by eminence without universal efficient causation: a highest being as exemplar or final cause only): for some m, x and c, m is in act in esse and nothing is more in esse than m; x is other than m and in act in esse; m does not cause x's esse; and c, other than both m and x, causes x's esse. It does not say that there is no maximum or that the maximum causes nothing."
-definitions = ["Idle maximum in being: another cause gives being where the maximum does not", "DEF-MAXIME-ENS", "DEF-CAUSE-OF-PERFECTION"]
+definitions = ["Idle maximum in being: another cause gives being where the maximum does not", "DEF-MAXIME-ENS", "DEF-CAUSE-OF-PERFECTION", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["DISAMB-CAUSE"]
 
 [[statement]]
@@ -54,7 +54,7 @@ disambiguations = ["DISAMB-CAUSE", "DISAMB-EXISTENCE-ESSE-SUPPORT", "DISAMB-CONC
 id = "Some pair compares in esse and every individual in act in esse is exceeded by one in act"
 lean = "EveryActualGradeExceededAtBeing"
 paraphrase = "Rival framework commitment, unattributed (motivated by open-ended hierarchy: more and less without a most): some pair compares in the supplied esse respect, and for every individual in act in esse some individual in act in esse is more in esse than it. No order laws on the comparative are assumed."
-definitions = ["Unbounded grades of being: every actual grade is exceeded by an actual one", "DEF-GRADES-TO-MAXIMUM-AT-BEING", "DEF-MORE-IN", "DEF-MAXIME-ENS"]
+definitions = ["Unbounded grades of being: every actual grade is exceeded by an actual one", "DEF-GRADES-TO-MAXIMUM-AT-BEING", "DEF-MORE-IN", "DEF-MAXIME-ENS", "DEF-MAXIMUM-IN-A-PERFECTION"]
 disambiguations = ["DISAMB-BEING-UNIVOCITY", "DISAMB-IN-ACT"]
 
 [[statement]]
@@ -75,7 +75,7 @@ disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 id = "Something that is GOD_4 has being and is exceeded in being by something that is not GOD_4"
 lean = "SomeGodExceededInBeing"
 paraphrase = "Rival framework commitment, unattributed (motivated by demiurgic and finite-god theologies): for some g and y, g is God, g is in act in esse, y is not God, and y is more in esse than g. It is not atheism and does not say that God lacks being."
-definitions = ["Exceeded god: something divine with being is exceeded in being by a non-divine thing", "DEF-GOD-OF-CLASSICAL-THEISM", "DEF-MAXIME-ENS", "DEF-ESSE"]
+definitions = ["Exceeded god: something divine with being is exceeded in being by a non-divine thing", "DEF-GOD-OF-CLASSICAL-THEISM", "DEF-MAXIME-ENS", "DEF-ESSE", "DEF-MAXIMUM-IN-A-PERFECTION"]
 
 [[statement]]
 id = "Some necessary concretum is supported somewhere by a concretum absent from an accessible world"
