@@ -3,5 +3,5 @@
   "label": "entropy (ordinary)",
   "lemma": "entropy",
   "class": "ordinary",
-  "gloss": "A physical quantity measuring a system's disorder, which by the second law of thermodynamics does not decrease in a closed system."
+  "gloss": "A physical quantity measuring a system's disorder; by the second law of thermodynamics it does not decrease in an isolated system."
 }
