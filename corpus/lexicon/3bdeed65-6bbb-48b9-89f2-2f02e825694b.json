@@ -1,0 +1,11 @@
+{
+  "id": "3bdeed65-6bbb-48b9-89f2-2f02e825694b",
+  "label": "stand-in (ordinary)",
+  "lemma": "stand-in",
+  "class": "ordinary",
+  "forms": [
+    "stand-ins"
+  ],
+  "gloss": "A substitute or surrogate standing for something else, such as a Boolean stand-in respect in a finite model.",
+  "technical_separation": "As an ordinary noun it is any surrogate in a model or argument. The technical entry is the favouring-frame relation stand b x (DEF fae7bbb8): what stands in for a candidate in a favouring; records using that relation link it."
+}
