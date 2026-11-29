@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Explanation.NextValueExposure.controls",
   "comparator_config": "results/869021d7-4d43-4574-9bf8-39543f44a43f/comparator.json",
   "status": "solution-present",
-  "description": "Premise-free controls for the two registered steps. The not-on selector shows prefix closure idle; #1808's single-failure selector is the non-vacuous re-presentation probe witness for step 2; conjunct 6 proves that step 1's premise is exactly the discipline for every entitlement predicate, so step 1 is a characterization; the unrestricted selector gives nonvacuity. All conjuncts concern selectors of Boolean traces, not real possibility or warrant."
+  "description": "Premise-free controls for the two registered steps. The not-on selector shows prefix closure idle; #1808's single-failure selector is the non-vacuous re-presentation probe witness for step 2; conjunct 6 proves that step 1's premise is exactly the discipline for every entitlement predicate, so step 1 is a characterization; conjunct 7 gives next-value richness's reach to every later coordinate and its limit at joint patterns; the unrestricted selector gives nonvacuity. All conjuncts concern selectors of Boolean traces, not real possibility or warrant."
 }

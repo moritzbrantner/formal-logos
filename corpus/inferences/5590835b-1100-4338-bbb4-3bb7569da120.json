@@ -4,7 +4,7 @@
   "input_statement_ids": [],
   "output_statement_id": "082f75d2-6a6c-4b43-a46e-dacfe5c6afc5",
   "rule": "Self-apply the strict norm against opposite next values; construct the not-on and single-failure selectors; reuse recombinationFork for the unrestricted selector",
-  "meaning": "Premise-free controls for the two registered steps. The not-on selector shows prefix closure idle; #1808's single-failure selector is the non-vacuous re-presentation probe witness for step 2; conjunct 6 proves that step 1's premise is exactly the discipline for every entitlement predicate, so step 1 is a characterization; the unrestricted selector gives nonvacuity. All conjuncts concern selectors of Boolean traces, not real possibility or warrant.",
+  "meaning": "Premise-free controls for the two registered steps. The not-on selector shows prefix closure idle; #1808's single-failure selector is the non-vacuous re-presentation probe witness for step 2; conjunct 6 proves that step 1's premise is exactly the discipline for every entitlement predicate, so step 1 is a characterization; conjunct 7 gives next-value richness's reach to every later coordinate and its limit at joint patterns; the unrestricted selector gives nonvacuity. All conjuncts concern selectors of Boolean traces, not real possibility or warrant.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

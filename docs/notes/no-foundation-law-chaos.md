@@ -2500,9 +2500,12 @@ step 1 the probe is positive in universal form: next-value richness holds
 exactly when the discipline holds for every entitlement predicate (conjunct
 6). Step 1 is therefore a characterization of its premise, not independent
 support for the discipline, and the chain's support comes from step 2's
-premises. The converse fails only per instance, in cheap cases: with nothing
-entitled the discipline holds of every selector, and it holds when the
-entitled set contains a forecast already wrong on every admitted history.
+premises. For a single entitlement predicate the converse fails whenever
+the entitled set contains some claim, forecast or policy, that fails the
+strict standard on some admitted history; with nothing entitled the
+discipline holds of every selector. Next-value richness at every cutoff also
+gives both values at every later coordinate after each cutoff, because the
+selector is fixed, though not arbitrary joint patterns (conjunct 7).
 The #2190 marker has an existential form and this equivalence is a universal
 closure, so the result carries no marker; the disclosure stays in prose, and
 #2232 proposes a universal-form marker.

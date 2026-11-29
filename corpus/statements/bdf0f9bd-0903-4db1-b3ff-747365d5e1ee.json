@@ -1,7 +1,7 @@
 {
   "id": "bdf0f9bd-0903-4db1-b3ff-747365d5e1ee",
   "label": "At every observation cutoff the fixed selector admits both values at the next coordinate",
-  "paraphrase": "Analyst formulation, attribution deferred. For one fixed selector of complete Boolean traces and every cutoff n, for each Boolean value b some selector-admitted trace that is true through n has value b at n+1. This is #1927's BitRich at k = n+1 at every cutoff. It says nothing about later coordinates or joint patterns.",
+  "paraphrase": "Analyst formulation, attribution deferred. For one fixed selector of complete Boolean traces and every cutoff n, for each Boolean value b some selector-admitted trace that is true through n has value b at n+1. This is #1927's BitRich at k = n+1 at every cutoff. Because the selector is fixed, it also gives both values at every later coordinate after each cutoff (the witness for k comes from cutoff k-1; controls conjunct 7), but not arbitrary joint patterns of several coordinates.",
   "lean_declaration": "TruthCore.Explanation.NextValueExposure.NextValueRich",
   "definition_ids": [
     "a54be3d2-c9ea-4fcc-8f11-0bfefec3671a",

@@ -87,10 +87,15 @@ def singleFailureClass (f : Trace) : Prop :=
 5. Nonvacuity: the unrestricted selector satisfies both premises.
 6. Step 1 is a characterization, not independent support: next-value
    richness holds exactly when the discipline holds for every entitlement
-   predicate. The converse fails only per instance and only in cheap cases:
-   with nothing entitled the discipline holds of every selector, and it also
-   holds when the entitled set contains a forecast already wrong on every
-   admitted history. -/
+   predicate. For a single entitlement predicate the converse fails whenever
+   the entitled set contains some claim, forecast or policy, that fails the
+   strict standard on some admitted history (for example when nothing is
+   entitled the discipline holds of every selector).
+7. Next-value richness at every cutoff gives both values at every later
+   coordinate after each cutoff (witnesses for k come from cutoff k-1 and are
+   admitted at every earlier cutoff), but not arbitrary joint patterns: the
+   single-failure selector is next-value rich, yet after cutoff 0 no admitted
+   history has the pair false, true at times 1 and 2. -/
 def Controls : Prop :=
   (∀ allowed, NextValueRich allowed →
     ∀ entitled, SelectorStanceDiscipline allowed entitled) ∧
@@ -106,6 +111,8 @@ def Controls : Prop :=
   (PopulatedAtEveryCutoff allHistoryClass ∧
     OneStepRichAtEveryCutoff allHistoryClass) ∧
   (∀ allowed, NextValueRich allowed ↔
-    ∀ entitled, SelectorStanceDiscipline allowed entitled)
+    ∀ entitled, SelectorStanceDiscipline allowed entitled) ∧
+  (∀ allowed, NextValueRich allowed → ∀ n k, n+1 ≤ k → BitRich allowed n k) ∧
+  ¬ AdjacentPairRich singleFailureClass 0
 
 end TruthCore.Explanation.NextValueExposure

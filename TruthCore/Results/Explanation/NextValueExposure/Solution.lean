@@ -193,12 +193,38 @@ private theorem notOn_not_prefixClosed (n : Nat) : ¬ PrefixClosed notOnClass n 
     have : t < max m n + 1 := by omega
     simp [delayedFailure, on, this]
 
+/-- Next-value richness gives both values at every later coordinate: the
+witness for `k` comes from cutoff `k-1` and is admitted at every earlier
+cutoff, because admission at a cutoff only fixes the record through it. -/
+private theorem nextValue_later (allowed : Trace → Prop) (rich : NextValueRich allowed)
+    (n k : Nat) (hk : n+1 ≤ k) : BitRich allowed n k := by
+  intro b
+  obtain ⟨f, hf, hfv⟩ := rich (k-1) b
+  refine ⟨f, ⟨prefix_admitted n f (fun i hi => hf.1.2 i (by omega)), hf.2⟩, ?_⟩
+  have : k - 1 + 1 = k := by omega
+  rw [this] at hfv
+  exact hfv
+
+/-- After cutoff 0 the single-failure selector never returns to truth, so the
+pair false, true at times 1 and 2 is not admitted. -/
+private theorem single_not_pair : ¬ AdjacentPairRich singleFailureClass 0 := by
+  intro pair
+  obtain ⟨f, hf, h1, h2⟩ := pair 1 false true (by omega)
+  rcases hf.2 with rfl | ⟨k, rfl⟩
+  · simp [on] at h1
+  · simp only [delayedFailure] at h1 h2
+    split at h1
+    · simp at h1
+    · split at h2
+      · omega
+      · simp at h2
+
 theorem controls : Controls := by
   refine ⟨discipline_of_nextValue, nextValue_of_recombination,
     ⟨?_, notOn_step, ?_, ?_, notOn_not_prefixClosed⟩,
     ⟨fun n b => single_rich n b, ?_, single_not_step⟩,
     ⟨?_, ?_⟩, fun allowed => ⟨fun rich entitled => discipline_of_nextValue allowed rich entitled,
-      nextValue_of_discipline allowed⟩⟩
+      nextValue_of_discipline allowed⟩, nextValue_later, single_not_pair⟩
   · exact fun n => ⟨_, cut_admitted n⟩
   · intro entitled both
     exact (both 0).1.2 rfl
