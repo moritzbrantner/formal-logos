@@ -17,6 +17,9 @@ public import TruthCore.Results.Causality.ActualOnlyEuclidean.Solution
 public import TruthCore.Results.Causality.ActualRootNecessityUpgrade.Solution
 public import TruthCore.Results.Causality.ActualRootUniqueness.Solution
 public import TruthCore.Results.Causality.ActualUnderivedEssenceEsse.Solution
+public import TruthCore.Results.Causality.ActualizationConstituency.ControlProofs
+public import TruthCore.Results.Causality.ActualizationConstituency.Restatement
+public import TruthCore.Results.Causality.ActualizationConstituency.Solution
 public import TruthCore.Results.Causality.AncestorIndividuation.Solution
 public import TruthCore.Results.Causality.AppetiteStandard.Solution
 public import TruthCore.Results.Causality.AristotelianRivalRefutations.Solution

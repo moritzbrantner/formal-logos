@@ -1,0 +1,13 @@
+{
+  "id": "ad4345dd-6c59-4756-949d-2e7d687ccf3e",
+  "label": "Root responses have proper real supports and are local to them",
+  "paraphrase": "OPEN: at each actual root, every supplied support of an eligible realizer contains only proper real constituents and agreement on its support states suffices for response agreement. Mathematical support locality is not a constitutive-priority relation, minimal support, or proof of modal possibility.",
+  "lean_declaration": "TruthCore.Causality.ActualizationConstituency.RootsHaveLocalSupports",
+  "definition_ids": [
+    "d9b8c61c-9738-4d66-80e5-6eadaee69a54",
+    "3d9140cf-f85a-4cb4-91de-4e527094580a",
+    "353e6902-48bd-43df-94d2-f1f3eafed5ad",
+    "d6912ecb-aed2-411a-913e-0dab9106d910",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ]
+}

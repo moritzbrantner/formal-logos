@@ -18,6 +18,8 @@ public import TruthCore.Causality.ActualPartsDeclarationControls
 public import TruthCore.Causality.ActualRootUniqueness
 public import TruthCore.Causality.ActualUnderivedEssenceEsse
 public import TruthCore.Causality.ActualityImportControls
+public import TruthCore.Causality.ActualizationConstituency
+public import TruthCore.Causality.ActualizationConstituencyControls
 public import TruthCore.Causality.AncestorIndividuation
 public import TruthCore.Causality.AppetiteAppraisal
 public import TruthCore.Causality.AppetitePowerExercise
