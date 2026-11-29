@@ -1,0 +1,20 @@
+{
+  "id": "94736eab-9ee8-40cc-b0a4-1df0bc8eedad",
+  "label": "Recombination-to-discipline controls with an idle-closure and a re-presentation witness",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "082f75d2-6a6c-4b43-a46e-dacfe5c6afc5",
+  "inference_ids": [
+    "5590835b-1100-4338-bbb4-3bb7569da120"
+  ],
+  "meaning": "Premise-free controls for the registered composition. The not-on selector shows prefix closure idle; #1808's single-failure selector is the re-presentation probe witness; the unrestricted selector gives nonvacuity. All conjuncts concern selectors of Boolean traces, not real possibility or warrant.",
+  "definition_ids": [
+    "1e04df16-fe72-467a-bc25-785f0e94fc70",
+    "89b927ef-37ac-5400-bb6a-26bc5e5ccca0",
+    "a54be3d2-c9ea-4fcc-8f11-0bfefec3671a",
+    "c2bcaf58-7f0a-4712-a515-fad66746d9a6",
+    "fd590c5f-56a2-44b3-8bd4-5e832572d3c3"
+  ],
+  "disambiguation_ids": [
+    "b6e7ec07-9a8e-51c4-a9f8-c9b8e9922ac5"
+  ]
+}

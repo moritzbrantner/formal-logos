@@ -1,0 +1,9 @@
+{
+  "id": "c2bcaf58-7f0a-4712-a515-fad66746d9a6",
+  "label": "Selector stance discipline under its own strict guarantee norm",
+  "term": "selector stance discipline",
+  "definition": "SelectorStanceDiscipline allowed entitled concerns the #1808 stance selectorStance allowed entitled, which at each cutoff n admits exactly the histories Admitted allowed n and presents as entitled whatever entitled picks out. It holds when (i) if that stance's strictNorm holds of its entitled claims, no claim is entitled, and (ii) if some claim is entitled, the strict norm does not hold of the entitled claims. strictNorm demands that an entitled forecast method, applied to the observed all-true record at n, equal the value at n+1 of every admitted history, and that an entitled policy earn payoff at least two on every admitted history.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.NextValueExposure.SelectorStanceDiscipline",
+  "note": "entitled is the stance's attributed entitlement predicate, freely supplied, not epistemic warrant or justification (DISAMB-LAW-ACTUALITY-743; the norm is DEF-SELF-APPLICATION-NORM). The property is a conditional inconsistency of a stance that endorses the strict guarantee norm; a stance that rejects that norm, holds fallible forecasts or acts on the safe payoff-one policy is untouched. With entitled empty the property holds of every selector, so it carries content only for a stance that claims some strict entitlement. Admission is selector admission (1e04df16-fe72-467a-bc25-785f0e94fc70), not metaphysical possibility."
+}

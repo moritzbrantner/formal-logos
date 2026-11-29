@@ -1,0 +1,10 @@
+{
+  "id": "2700ed7a-6ebd-4ddf-93d1-1051b6b171df",
+  "label": "The relay calculation from a passive-block bound and a vanishing bounded difference (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "73cf9c0e-175e-4dc4-a608-935b926a3160",
+  "rule": "Induct on the passive block; exhibit the two-block and constant flows; apply vanishingTail to the difference of two bounded balancing flows",
+  "meaning": "Types the #1908 relay example (audit class d in #2105). The block bound is an induction on the inspected passive relays; the two-relay flow 1, 2, 4, 4, ... shows an active supplier beyond the block keeps a reading of 1 open; constant flows show a lossless rule leaves the amount open; uniqueness of the cell flow reuses QuantitativeTransferPaths.vanishingTail for the difference of two bounded balancing flows. Premise-free, about real-valued surrogates only. It does not show that existential giving obeys a bound or a transfer law; that bridge to C2 is open.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

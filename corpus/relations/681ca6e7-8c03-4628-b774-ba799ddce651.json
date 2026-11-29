@@ -1,0 +1,10 @@
+{
+  "id": "681ca6e7-8c03-4628-b774-ba799ddce651",
+  "label": "Recombination-to-discipline controls test the stance discipline composition",
+  "subject_kind": "argument",
+  "subject_id": "94736eab-9ee8-40cc-b0a4-1df0bc8eedad",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "eedb8731-8d03-4a54-ae23-09ccd058a169",
+  "note": "Tests which inputs the stance discipline needs: next-value richness suffices, prefix closure is idle, and the conclusion holds of a selector without one-step recombination, so the composition does not restate its conclusion."
+}

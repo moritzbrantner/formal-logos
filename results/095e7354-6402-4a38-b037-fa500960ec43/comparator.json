@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.RelayBlockBound.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RelayBlockBound.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.RelayBlockBound.relayCertificate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,30 @@
+# #2103 slice 1: the #1908 relay calculation (docs/notes/contingency-receptivity-c2.md,
+# "When additional links make a proposal worse"), audit class d in #2105. A
+# real-valued surrogate for power transfer. The application to C2 (6508c239)
+# is an open analogy recorded as a connection plan. Analyst formulation,
+# attribution deferred; no source claim.
+
+[batch]
+vocab = "TruthCore.Causality.RelayBlockBound"
+results = "TruthCore.Results.Causality.RelayBlockBound"
+definitions = ["90dd18d6-de26-44e7-9bc6-214ee6b1cb35"]
+
+[[statement]]
+id = "A capped line with three passive half-loss relays cannot deliver one unit, while cells can"
+lean = "RelayCertificate"
+definitions = ["90dd18d6-de26-44e7-9bc6-214ee6b1cb35"]
+paraphrase = "Analyst formulation, attribution deferred. Number relays from a meter, with real steady outputs. (1) If every output is at most M and the first k relays are purely passive, each passing on half what it receives, the meter reads at most M/2^k, whatever lies beyond. (2) With cap 4 and three passive relays the meter cannot read 1. (3) With two passive relays a reading of 1 remains possible, supplied by an active relay just beyond them. (4) Lossless relays capped at 4 allow the constant flows 1 and 0 alike. (5) If relay i halves its input and its cell adds (3/4)/2^i, the flow 1/2^i balances, the meter reads 1 with 3/4 from the local cell, and every bounded balancing flow equals it. A surrogate for transmitted power only; not a claim about existential giving."
+
+[statement.connection_plan]
+target_statement_id = "6508c239-b36d-4010-b9e4-ff0cdd5757e5"
+missing_bridge = "Show that existential giving along an inhabited order without a first giver obeys a common bound and a passive transfer inequality, so that a finite inspected block excludes every upstream route as in clause 2."
+blocker = "No bound on received actuality or passive transfer inequality for existential giving is warranted; the information-rich infinitist reply corresponds to clause 5, where the endless chain does explain the terminal output (docs/notes/contingency-receptivity-c2.md, regress analogy section)."
+
+[[argument]]
+id = "The relay calculation from a passive-block bound and a vanishing bounded difference"
+theorem = "relayCertificate"
+premises = []
+conclusion = "A capped line with three passive half-loss relays cannot deliver one unit, while cells can"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Induct on the passive block; exhibit the two-block and constant flows; apply vanishingTail to the difference of two bounded balancing flows"
+meaning = "Types the #1908 relay example (audit class d in #2105). The block bound is an induction on the inspected passive relays; the two-relay flow 1, 2, 4, 4, ... shows an active supplier beyond the block keeps a reading of 1 open; constant flows show a lossless rule leaves the amount open; uniqueness of the cell flow reuses QuantitativeTransferPaths.vanishingTail for the difference of two bounded balancing flows. Premise-free, about real-valued surrogates only. It does not show that existential giving obeys a bound or a transfer law; that bridge to C2 is open."

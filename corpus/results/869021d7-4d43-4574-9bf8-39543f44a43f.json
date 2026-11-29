@@ -1,0 +1,11 @@
+{
+  "id": "869021d7-4d43-4574-9bf8-39543f44a43f",
+  "label": "Recombination-to-discipline controls with an idle-closure and a re-presentation witness",
+  "argument_id": "94736eab-9ee8-40cc-b0a4-1df0bc8eedad",
+  "challenge_module": "TruthCore.Results.Explanation.NextValueExposure.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.NextValueExposure.Solution",
+  "theorem": "TruthCore.Results.Explanation.NextValueExposure.controls",
+  "comparator_config": "results/869021d7-4d43-4574-9bf8-39543f44a43f/comparator.json",
+  "status": "solution-present",
+  "description": "Premise-free controls for the registered composition. The not-on selector shows prefix closure idle; #1808's single-failure selector is the re-presentation probe witness; the unrestricted selector gives nonvacuity. All conjuncts concern selectors of Boolean traces, not real possibility or warrant."
+}
