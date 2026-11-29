@@ -1,0 +1,107 @@
+# #2060: finite conditional-deontic core. Dyadic O(A | C) over explicitly
+# selected ideal C-worlds (reusing CounterfactualSelection.Would), ordering and
+# bare-selection profiles, the monadic reduction, separated normative notions,
+# a retained-duty hard-case application and an exception test for the
+# contrary-assertion norm of DivineVeracity1410. Analyst formulations,
+# attribution deferred; no source claim.
+
+[batch]
+vocab = "TruthCore.Modal.DyadicDeontic"
+results = "TruthCore.Results.Modal.DyadicDeontic"
+definitions = ["2faf7bd7-8295-42e7-a16f-79668fdcd989"]
+disambiguations = ["cacdd6f5-a018-4d35-a409-f5dc0f61904e"]
+
+[[statement]]
+id = "CONDITIONAL_OBLIGATION_1 core laws: reduction, conventions, ordering profile, conditional OIC"
+lean = "CoreLaws"
+definitions = ["ee06f89a-a75a-4e38-a9be-a291596bdac2", "2faf7bd7-8295-42e7-a16f-79668fdcd989", "f792419e-d74f-4bc8-9ce6-ff2a568e5cae", "f4f49ce3-5ed9-4d3c-a402-0d3a59fbcd52", "e739d3d6-ae08-4aa2-8f15-29c21733f727", "a34adcec-4ca4-4c6b-8e06-478ad4431936", "a8cfe163-39bf-47e3-9198-20333b4f640a", "ac8c1fd8-884f-5f95-8a3a-e25870b8a5bd"]
+disambiguations = ["cacdd6f5-a018-4d35-a409-f5dc0f61904e", "8cf3d5d7-b9d9-4d92-a044-3a1a8dda6bd0"]
+paraphrase = "Analyst formulation, attribution deferred. Over every carrier: (1) in the monadic reduction profile, dyadic obligation at the trivial context is ordinary ideal-successor obligation, (2) reduction obligation O(A | C) is monadic O(C → A), (3) it is exceptionless and (4) makes every content obligatory conditional on violating an unconditional obligation; (5) at a fixed context dyadic obligation is closed under conjunction and (6) consequent weakening; (7) with nonempty selection O(A | C) excludes O(not-A | C); (8) with empty selection every content is obligatory, nothing is permitted and nothing is obligatory with existential import; (9) dual permission is some selected A-world; (10) conditional ought-implies-can holds at a context exactly when some selected ideal world is feasible; (11) the ordering profile is the least-selection clause with a constant index, (12) successful and choice-coherent for every preorder, (13) choice coherence gives restricted strengthening O(A | C), P(D | C) to O(A | C ∩ D); (14) natural-number ranks give nonempty selection; (15) exceptionless obligation gives obligation at a nonempty context. No law says which standard is moral or authoritative."
+
+[statement.connection_plan]
+target_statement_id = "ec5817f6-7494-4e84-902d-a9e2beb71167"
+missing_bridge = "Read DivineVeracity1410.Grounds.Permitted as CONDITIONAL_PERMISSION_1 of asserting under an all-things-considered ideality standard over a speaker's situations, so that ContraryAssertionImpermissible becomes CONDITIONAL_OBLIGATION_7 of not asserting given contrary assent; the core laws then fix which profile makes its 'even for a beneficial further end' clause automatic."
+blocker = "No adapter maps the Veracity/Grounds signature to a carrier of speaker situations with a selected ideality standard; authority (CONDITIONAL_OBLIGATION_5) stays a primitive flag."
+
+[[argument]]
+id = "Conditional-obligation core laws from the selection clause"
+theorem = "coreLaws"
+sense_bridges = [
+  { term = "CONDITIONAL_OBLIGATION", from = "CONDITIONAL_OBLIGATION_7", to = "CONDITIONAL_OBLIGATION_1", statement_id = "CONDITIONAL_OBLIGATION_1 core laws: reduction, conventions, ordering profile, conditional OIC", role = "conclusion" },
+  { term = "CONDITIONAL_OBLIGATION", from = "CONDITIONAL_OBLIGATION_2", to = "CONDITIONAL_OBLIGATION_1", statement_id = "CONDITIONAL_OBLIGATION_1 core laws: reduction, conventions, ordering profile, conditional OIC", role = "conclusion" },
+]
+premises = []
+conclusion = "CONDITIONAL_OBLIGATION_1 core laws: reduction, conventions, ordering profile, conditional OIC"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Unfold the selection clause; reuse CounterfactualSelection.conjunction, weaken_consequent, excludes_opposite and DeonticFutureBoundary.compatibility; Nat.find for the limit assumption"
+meaning = "Premise-free general laws. Reuses Would, accessibleSelection, leastSelection and the monadic compatibility theorem rather than restating them; new are the ideality wrapper, the ordering profile's choice coherence and restricted strengthening, the reduction's strengthening and contrary-to-duty triviality, the empty-selection conventions and the context-indexed ought-implies-can characterization. No #2190 marker: the argument has no premises. Establishes no moral premise."
+
+[[statement]]
+id = "CONDITIONAL_OBLIGATION controls: strengthening, Chisholm, free choice, separated notions"
+lean = "Controls"
+definitions = ["ee06f89a-a75a-4e38-a9be-a291596bdac2", "2faf7bd7-8295-42e7-a16f-79668fdcd989", "e739d3d6-ae08-4aa2-8f15-29c21733f727", "6ad41f99-4293-4dcb-aeea-fc5fbde951d4", "a34adcec-4ca4-4c6b-8e06-478ad4431936", "77252465-6c50-4b41-b24a-21c47ad8d949", "17359485-fd4a-4c16-a88b-ac656c7bdede", "f9b8d863-c44a-4628-8fdb-8ca8b2d1c3cf", "ce5a97f3-ff62-4e94-902e-e52a54adc0c0", "9ba6dae0-d7da-45c8-b4e4-2cc0422de484", "ac8c1fd8-884f-5f95-8a3a-e25870b8a5bd"]
+disambiguations = ["cacdd6f5-a018-4d35-a409-f5dc0f61904e", "8cf3d5d7-b9d9-4d92-a044-3a1a8dda6bd0"]
+paraphrase = "Analyst formulation, attribution deferred. Finite controls. (1) A successful, nonempty bare selection function on the four go/tell worlds is not choice-coherent: O(tell | ⊤) and P(go | ⊤) hold but O(tell | go) fails. (2) In the ordering profile strengthening the antecedent fails: O(tell | ⊤) but not O(tell | not-go). (3) Chisholm: O(go | ⊤), O(tell | go), O(not-tell | not-go) and actual not-going hold together, with no obligation to the impossible at ⊤ or at not-go and no O(tell | not-go). (4) The monadic rendering with factual detachment, O(go), O(go → tell), not-go → O(not-tell), not-go, has no model on any serial ideal frame. (5) Ross weakening holds; dual permission of tell-or-not-go holds without free choice. (6) An integer rank has no best world: selection is empty and the empty content is vacuously obligatory. (7) Two pro tanto standards favour going and not going; the all-things-considered standard requires going and not not-going; it is not binding because the authority flag is false; O(tell | ⊤) holds while actual duty in the not-going circumstances is not-telling, not telling."
+
+[statement.connection_plan]
+target_statement_id = "ec5817f6-7494-4e84-902d-a9e2beb71167"
+missing_bridge = "The same Grounds-to-dyadic adapter as for the core laws: the controls show that strengthening, factual detachment and authority are separate commitments a dyadic reading of the contrary-assertion norm must state."
+blocker = "No adapter from the Veracity/Grounds signature to a dyadic carrier; the authority flag is primitive."
+
+[[argument]]
+id = "Conditional-obligation finite controls"
+theorem = "controls"
+sense_mixing_control = true
+premises = []
+conclusion = "CONDITIONAL_OBLIGATION controls: strengthening, Chisholm, free choice, separated notions"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Evaluate the finite ordering models by decision; construct the incoherent selection; seriality plus factual detachment for the monadic Chisholm rendering"
+meaning = "Premise-free controls for the core. The Chisholm model and the monadic inconsistency are a model-witnessed contrast, not a refutation of monadic deontic logic: they show only that factual detachment over one serial ideal frame cannot hold the four Chisholm sentences. Finite countermodels show what a premise adds in these interpretations, not that the premise is false. No #2190 marker: no premises."
+
+[[statement]]
+id = "Retained duty: CONDITIONAL_OBLIGATION_4 return persists without OIC; actual duty compensates"
+lean = "RetainedApplication"
+definitions = ["683b2352-22c7-4cf9-8008-e381a20c27a7", "77252465-6c50-4b41-b24a-21c47ad8d949", "f9b8d863-c44a-4628-8fdb-8ca8b2d1c3cf", "9ba6dae0-d7da-45c8-b4e4-2cc0422de484", "a34adcec-4ca4-4c6b-8e06-478ad4431936", "200b70ef-cdce-5c01-9d1c-d802050f1f51", "21e29c57-c49c-57e9-b226-8a9f23f7968d", "25c5b73d-2d42-55c9-a222-54dfe1cca63e", "ac8c1fd8-884f-5f95-8a3a-e25870b8a5bd"]
+disambiguations = ["cacdd6f5-a018-4d35-a409-f5dc0f61904e", "c5ea8a79-2882-5ebc-84f7-6d98dc36867f"]
+paraphrase = "Analyst formulation, attribution deferred. For every normative profile satisfying the explicit applicability conditions (atc success, O(return | ⊤), O(compensate | not-return), settled non-return, no feasible return, some feasible ideal non-return world): the all-things-considered return duty at the unrestricted context holds while return is not feasible; actual duty is compensation, which is feasible; actual duty is not return. A finite profile meets the conditions with an actual world that neither returns nor compensates, and compensation is not obligatory at the unrestricted context. Reading the #1035 case's duty after the crash as the unrestricted-context reading reproduces the crash pattern (present duty, present inability, ought-implies-can fails, retention holds); reading it as actual duty gives initial duty, present inability, retention failing, and a compensation duty that is unable now but feasible later. Each reading keeps the #1035 tension for its single sense."
+
+[statement.connection_plan]
+target_statement_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+missing_bridge = "Through #1460 and #933: a warranted bridge from all-things-considered and actual duty (CONDITIONAL_OBLIGATION_4, _6) with the authority flag (_5) to a real ground of normative authority and the priority of obligations, and from that ground to GOD_4, as planned for preference-independent epistemic reasons."
+blocker = "Authority is a primitive flag and no theorem derives it from an ideality standard (Controls 7); which reading of the case's duty is correct is not decided; the #1460 authorship route is unbuilt."
+
+[[argument]]
+id = "Retained-duty dyadic application under explicit applicability conditions"
+theorem = "retainedApplication"
+sense_mixing_control = true
+premises = []
+conclusion = "Retained duty: CONDITIONAL_OBLIGATION_4 return persists without OIC; actual duty compensates"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Rewrite actual duty by the settled circumstances; success and the feasible ideal repair world exclude actual return duty; evaluate the finite profile; read the case through readCase"
+meaning = "The general clause is a derivation from the applicability conditions as hypotheses of a universally quantified statement, so the argument is premise-free; the conditions are not established for any real case. Not a dissolution of the retention/ought-implies-can tension: the two readings are distinct senses linked by the disambiguation, and each single reading keeps its #1035 pattern. No #2190 marker: no premises."
+
+[[statement]]
+id = "CONDITIONAL_OBLIGATION_7 exception boundary for a contrary-assertion prohibition"
+lean = "ExceptionBoundary"
+definitions = ["2faf7bd7-8295-42e7-a16f-79668fdcd989", "e739d3d6-ae08-4aa2-8f15-29c21733f727", "f4f49ce3-5ed9-4d3c-a402-0d3a59fbcd52", "a34adcec-4ca4-4c6b-8e06-478ad4431936", "a8cfe163-39bf-47e3-9198-20333b4f640a"]
+disambiguations = ["cacdd6f5-a018-4d35-a409-f5dc0f61904e", "8cf3d5d7-b9d9-4d92-a044-3a1a8dda6bd0"]
+paraphrase = "Analyst formulation, attribution deferred. In the monadic reduction profile every conditional obligation survives every strengthening of its context. In every ordering profile, O(A | C) and P(D | C) give O(A | C ∩ D). In a finite ordering model of contrary assent, a beneficial further end and asserting: O(not-assert | contrary assent) holds, O(not-assert | contrary assent and beneficial end) fails, asserting is permitted given contrary assent and the beneficial end, the beneficial end is not permitted given contrary assent alone, the prohibition is not exceptionless, and selection is nonempty."
+
+[[argument]]
+id = "Exception boundary for a contrary-assertion prohibition"
+theorem = "exceptionBoundary"
+sense_mixing_control = true
+premises = []
+conclusion = "CONDITIONAL_OBLIGATION_7 exception boundary for a contrary-assertion prohibition"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Reduction strengthening and ordering choice coherence from the core; evaluate the finite exception model"
+meaning = "Diagnostic for DivineVeracity1410.ContraryAssertionImpermissible, whose 'even for a beneficial further end' clause is the exceptionless sense CONDITIONAL_OBLIGATION_7. The finite model is no evidence against that premise: it shows that, read dyadically, the clause is not delivered by the bare conditional prohibition in a defeasible ordering profile and needs either the exceptionless sense, a reduction (strict-implication) profile, or permitted benefit in the ideal contrary-assent situations. No #2190 marker: no premises."
+
+[[relation]]
+id = "Exception boundary tests the contrary-assertion impermissibility norm"
+subject_kind = "argument"
+subject_id = "Exception boundary for a contrary-assertion prohibition"
+predicate = "tests"
+object_kind = "statement"
+object_id = "ec5817f6-7494-4e84-902d-a9e2beb71167"
+note = "Tests which reading the norm's 'even for a beneficial further end' clause needs: under a dyadic reading of Permitted, the clause is the exceptionless sense; a bare conditional prohibition in an ordering profile does not give it, the reduction profile does. No objection to the norm's warrant is implied."

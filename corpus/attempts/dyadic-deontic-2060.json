@@ -1,0 +1,31 @@
+{
+  "id": "34840d1a-a81b-48b4-bf73-60da5d836a45",
+  "label": "Dyadic conditional obligation for #2060: core laws, Chisholm and exception controls, retained duty",
+  "date": "2026-11-29",
+  "statement_ids": [
+    "de1b8911-817d-4f7e-86b5-610c540498bd",
+    "c32b7811-22ad-45d2-a831-ae7aae977e3d",
+    "85d1d3c3-8d57-4dc4-ba82-d1cdd83b71d2",
+    "8ffc5a08-4e3b-49b2-a277-d2fc184f7484",
+    "ec5817f6-7494-4e84-902d-a9e2beb71167"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "TruthCore.Modal.DyadicDeontic: O(A | C) as COught over an Ideality selector, reusing CounterfactualSelection.Would; an ordering profile (bestIn, the leastSelection clause with a constant index, rank read as ideality, not closeness) against a bare selection profile; the monadic reduction via accessibleSelection; conventions as explicit variants (vacuous COught, existential-import COughtDefined, NonemptySel, conflict-freedom derived from nonempty selection). Core laws: ordinary obligation is the reduction at the trivial context; the reduction validates strengthening and trivialises contrary-to-duty obligation; conjunction, weakening, no conflict at nonempty selection; empty selection gives every obligation and no permission; conditional ought-implies-can iff some selected ideal world is feasible (reusing DeonticFutureBoundary.compatibility); the ordering profile is choice-coherent for every preorder and gives restricted strengthening (Åqvist's Sp shape); ℕ ranks satisfy the limit assumption, ℤ ranks need not. Controls: a successful nonempty bare selection that fails Sp; failure of strengthening; a consistent nondegenerate Chisholm model against the monadic rendering with factual detachment, which has no serial model; Ross weakening and dual permission without free choice; pro tanto conflict without atc conflict, atc obligation without authority, and no detachment of O(tell | ⊤) into actual duty. Retained-duty application: under six explicit applicability conditions the unrestricted-context return duty persists without OIC while actual duty is feasible compensation; readCase keeps #1035's tension for each single reading. Exception boundary: ContraryAssertionImpermissible's 'even for a beneficial further end' clause is CONDITIONAL_OBLIGATION_7 under a dyadic reading of Permitted; the reduction delivers it automatically, the ordering profile only with a permitted beneficial end in the ideal contrary-assent situations; a finite model keeps the bare prohibition without the exceptionless one. No premise is discharged; the countermodel is not evidence against the veracity norm.",
+  "blocker": "No adapter yet maps DivineVeracity1410's Veracity/Grounds signature to a dyadic carrier (statement connection plans on ec5817f6). Authority is a primitive flag; no theorem relates the atc standard to the pro tanto sources (aggregation) or derives authority from a ranking. Which reading of the retained-duty case's duty is correct is open. STIT feasible-action integration (Modal.STIT CanEnsure as the feasible frame) and a trolley exception case (default no-killing duty with a redirection exception) are not yet built. Next test: the Grounds adapter, then whether DivineVeracity1410's warrant for ContraryAssertionImpermissible supports the exceptionless sense or only the bare conditional prohibition.",
+  "evidence": [
+    "a7e56122-5fa0-4722-b81e-e7e908a691fe",
+    "88bb0092-3694-4c9d-af1a-530d23c729b6",
+    "fb502663-4d9b-4593-9ae9-aaeefc855dfb",
+    "6c873af0-9003-48e2-813b-a27cc0110414"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5.5",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ]
+}

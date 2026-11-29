@@ -1,0 +1,11 @@
+{
+  "id": "6c873af0-9003-48e2-813b-a27cc0110414",
+  "label": "Exception boundary for a contrary-assertion prohibition",
+  "argument_id": "4e895fe5-2e0a-4c7e-a90b-0e23ccb6ac1d",
+  "challenge_module": "TruthCore.Results.Modal.DyadicDeontic.Challenge",
+  "solution_module": "TruthCore.Results.Modal.DyadicDeontic.Solution",
+  "theorem": "TruthCore.Results.Modal.DyadicDeontic.exceptionBoundary",
+  "comparator_config": "results/6c873af0-9003-48e2-813b-a27cc0110414/comparator.json",
+  "status": "solution-present",
+  "description": "Diagnostic for DivineVeracity1410.ContraryAssertionImpermissible, whose 'even for a beneficial further end' clause is the exceptionless sense CONDITIONAL_OBLIGATION_7. The finite model is no evidence against that premise: it shows that, read dyadically, the clause is not delivered by the bare conditional prohibition in a defeasible ordering profile and needs either the exceptionless sense, a reduction (strict-implication) profile, or permitted benefit in the ideal contrary-assent situations. No #2190 marker: no premises."
+}

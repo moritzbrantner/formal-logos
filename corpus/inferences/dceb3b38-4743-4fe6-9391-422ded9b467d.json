@@ -1,0 +1,10 @@
+{
+  "id": "dceb3b38-4743-4fe6-9391-422ded9b467d",
+  "label": "Conditional-obligation finite controls (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "c32b7811-22ad-45d2-a831-ae7aae977e3d",
+  "rule": "Evaluate the finite ordering models by decision; construct the incoherent selection; seriality plus factual detachment for the monadic Chisholm rendering",
+  "meaning": "Premise-free controls for the core. The Chisholm model and the monadic inconsistency are a model-witnessed contrast, not a refutation of monadic deontic logic: they show only that factual detachment over one serial ideal frame cannot hold the four Chisholm sentences. Finite countermodels show what a premise adds in these interpretations, not that the premise is false. No #2190 marker: no premises.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

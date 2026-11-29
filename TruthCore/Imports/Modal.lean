@@ -28,6 +28,7 @@ public import TruthCore.Modal.DeonticFutureBoundary
 public import TruthCore.Modal.DesignatedValidity
 public import TruthCore.Modal.DesignatedValidityCertificate
 public import TruthCore.Modal.DivineProfile
+public import TruthCore.Modal.DyadicDeontic
 public import TruthCore.Modal.Examples
 public import TruthCore.Modal.ExistenceDegreeAttainment
 public import TruthCore.Modal.ExistenceDegrees

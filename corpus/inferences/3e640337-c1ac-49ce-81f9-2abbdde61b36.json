@@ -1,0 +1,10 @@
+{
+  "id": "3e640337-c1ac-49ce-81f9-2abbdde61b36",
+  "label": "Exception boundary for a contrary-assertion prohibition (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "8ffc5a08-4e3b-49b2-a277-d2fc184f7484",
+  "rule": "Reduction strengthening and ordering choice coherence from the core; evaluate the finite exception model",
+  "meaning": "Diagnostic for DivineVeracity1410.ContraryAssertionImpermissible, whose 'even for a beneficial further end' clause is the exceptionless sense CONDITIONAL_OBLIGATION_7. The finite model is no evidence against that premise: it shows that, read dyadically, the clause is not delivered by the bare conditional prohibition in a defeasible ordering profile and needs either the exceptionless sense, a reduction (strict-implication) profile, or permitted benefit in the ideal contrary-assent situations. No #2190 marker: no premises.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

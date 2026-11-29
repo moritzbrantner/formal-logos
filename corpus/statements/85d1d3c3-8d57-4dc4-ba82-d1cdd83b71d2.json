@@ -1,0 +1,26 @@
+{
+  "id": "85d1d3c3-8d57-4dc4-ba82-d1cdd83b71d2",
+  "label": "Retained duty: CONDITIONAL_OBLIGATION_4 return persists without OIC; actual duty compensates",
+  "paraphrase": "Analyst formulation, attribution deferred. For every normative profile satisfying the explicit applicability conditions (atc success, O(return | ⊤), O(compensate | not-return), settled non-return, no feasible return, some feasible ideal non-return world): the all-things-considered return duty at the unrestricted context holds while return is not feasible; actual duty is compensation, which is feasible; actual duty is not return. A finite profile meets the conditions with an actual world that neither returns nor compensates, and compensation is not obligatory at the unrestricted context. Reading the #1035 case's duty after the crash as the unrestricted-context reading reproduces the crash pattern (present duty, present inability, ought-implies-can fails, retention holds); reading it as actual duty gives initial duty, present inability, retention failing, and a compensation duty that is unable now but feasible later. Each reading keeps the #1035 tension for its single sense.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.RetainedApplication",
+  "definition_ids": [
+    "683b2352-22c7-4cf9-8008-e381a20c27a7",
+    "77252465-6c50-4b41-b24a-21c47ad8d949",
+    "f9b8d863-c44a-4628-8fdb-8ca8b2d1c3cf",
+    "9ba6dae0-d7da-45c8-b4e4-2cc0422de484",
+    "a34adcec-4ca4-4c6b-8e06-478ad4431936",
+    "200b70ef-cdce-5c01-9d1c-d802050f1f51",
+    "21e29c57-c49c-57e9-b226-8a9f23f7968d",
+    "25c5b73d-2d42-55c9-a222-54dfe1cca63e",
+    "ac8c1fd8-884f-5f95-8a3a-e25870b8a5bd"
+  ],
+  "disambiguation_ids": [
+    "cacdd6f5-a018-4d35-a409-f5dc0f61904e",
+    "c5ea8a79-2882-5ebc-84f7-6d98dc36867f"
+  ],
+  "connection_plan": {
+    "target_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "missing_bridge": "Through #1460 and #933: a warranted bridge from all-things-considered and actual duty (CONDITIONAL_OBLIGATION_4, _6) with the authority flag (_5) to a real ground of normative authority and the priority of obligations, and from that ground to GOD_4, as planned for preference-independent epistemic reasons.",
+    "blocker": "Authority is a primitive flag and no theorem derives it from an ideality standard (Controls 7); which reading of the case's duty is correct is not decided; the #1460 authorship route is unbuilt."
+  }
+}

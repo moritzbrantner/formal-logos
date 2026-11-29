@@ -1,0 +1,17 @@
+{
+  "id": "8ffc5a08-4e3b-49b2-a277-d2fc184f7484",
+  "label": "CONDITIONAL_OBLIGATION_7 exception boundary for a contrary-assertion prohibition",
+  "paraphrase": "Analyst formulation, attribution deferred. In the monadic reduction profile every conditional obligation survives every strengthening of its context. In every ordering profile, O(A | C) and P(D | C) give O(A | C ∩ D). In a finite ordering model of contrary assent, a beneficial further end and asserting: O(not-assert | contrary assent) holds, O(not-assert | contrary assent and beneficial end) fails, asserting is permitted given contrary assent and the beneficial end, the beneficial end is not permitted given contrary assent alone, the prohibition is not exceptionless, and selection is nonempty.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.ExceptionBoundary",
+  "definition_ids": [
+    "2faf7bd7-8295-42e7-a16f-79668fdcd989",
+    "e739d3d6-ae08-4aa2-8f15-29c21733f727",
+    "f4f49ce3-5ed9-4d3c-a402-0d3a59fbcd52",
+    "a34adcec-4ca4-4c6b-8e06-478ad4431936",
+    "a8cfe163-39bf-47e3-9198-20333b4f640a"
+  ],
+  "disambiguation_ids": [
+    "cacdd6f5-a018-4d35-a409-f5dc0f61904e",
+    "8cf3d5d7-b9d9-4d92-a044-3a1a8dda6bd0"
+  ]
+}

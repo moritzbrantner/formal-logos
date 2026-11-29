@@ -1,0 +1,11 @@
+{
+  "id": "88bb0092-3694-4c9d-af1a-530d23c729b6",
+  "label": "Conditional-obligation finite controls",
+  "argument_id": "2114d4ee-bb09-46b2-b519-28c7e2568019",
+  "challenge_module": "TruthCore.Results.Modal.DyadicDeontic.Challenge",
+  "solution_module": "TruthCore.Results.Modal.DyadicDeontic.Solution",
+  "theorem": "TruthCore.Results.Modal.DyadicDeontic.controls",
+  "comparator_config": "results/88bb0092-3694-4c9d-af1a-530d23c729b6/comparator.json",
+  "status": "solution-present",
+  "description": "Premise-free controls for the core. The Chisholm model and the monadic inconsistency are a model-witnessed contrast, not a refutation of monadic deontic logic: they show only that factual detachment over one serial ideal frame cannot hold the four Chisholm sentences. Finite countermodels show what a premise adds in these interpretations, not that the premise is false. No #2190 marker: no premises."
+}

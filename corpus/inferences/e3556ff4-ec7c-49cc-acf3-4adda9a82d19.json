@@ -1,0 +1,10 @@
+{
+  "id": "e3556ff4-ec7c-49cc-acf3-4adda9a82d19",
+  "label": "Retained-duty dyadic application under explicit applicability conditions (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "85d1d3c3-8d57-4dc4-ba82-d1cdd83b71d2",
+  "rule": "Rewrite actual duty by the settled circumstances; success and the feasible ideal repair world exclude actual return duty; evaluate the finite profile; read the case through readCase",
+  "meaning": "The general clause is a derivation from the applicability conditions as hypotheses of a universally quantified statement, so the argument is premise-free; the conditions are not established for any real case. Not a dissolution of the retention/ought-implies-can tension: the two readings are distinct senses linked by the disambiguation, and each single reading keeps its #1035 pattern. No #2190 marker: no premises.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
