@@ -1,0 +1,11 @@
+{
+  "id": "e1005ea2-eb05-4600-8baa-ef64d63f5f2b",
+  "label": "Nonnecessary roots make a contingent root, from excluded middle",
+  "argument_id": "5c744f06-e713-47e9-baf8-0667807e34e0",
+  "challenge_module": "TruthCore.Results.Causality.NonnecessaryRootContingency.Challenge",
+  "solution_module": "TruthCore.Results.Causality.NonnecessaryRootContingency.Solution",
+  "theorem": "TruthCore.Results.Causality.NonnecessaryRootContingency.nonnecessaryRootsContingentOfExcludedMiddle",
+  "comparator_config": "results/e1005ea2-eb05-4600-8baa-ef64d63f5f2b/comparator.json",
+  "status": "solution-present",
+  "description": "Non-transcription conditional derivation of the relation between NONNECESSARY_VERSUS_CONTINGENT_ROOT_1 and _2. Let x be an actual root at w that is not necessary from w. By excluded middle either some accessible world lacks x, and x is a contingent root, or none does; in that case excluded middle at each accessible world v decides whether x exists at v, and an absence would be an accessible world lacking x, so x exists at every accessible world, contradicting nonnecessity. Applies NecessaryRootFork.contingentRootOfNonnecessary. The relation is not definitional: over all profiles it implies excluded middle (NonnecessaryRootContingency.universalImpliesExcludedMiddle). It establishes neither excluded middle nor any root."
+}

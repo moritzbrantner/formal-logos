@@ -1,0 +1,11 @@
+{
+  "id": "710ff26c-fe0a-42c8-86bb-61bd5953ae54",
+  "label": "prescribe (ordinary)",
+  "lemma": "prescribe",
+  "class": "ordinary",
+  "forms": [
+    "prescribed",
+    "prescribes"
+  ],
+  "gloss": "To lay down as a rule."
+}

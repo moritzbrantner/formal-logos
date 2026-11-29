@@ -3,5 +3,8 @@
   "label": "contribution (ordinary)",
   "lemma": "contribution",
   "class": "ordinary",
+  "forms": [
+    "contributions"
+  ],
   "gloss": "What something adds to a result."
 }

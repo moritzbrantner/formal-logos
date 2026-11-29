@@ -1,0 +1,39 @@
+{
+  "id": "8f1433ba-6174-4c92-bb49-69e29c857c74",
+  "label": "Restatement markers for the B2 reason routes and a universal-closure marker form",
+  "date": "2026-11-29",
+  "statement_ids": [
+    "8a8d00e9-12b6-4cf0-b662-431cc4addd49",
+    "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+    "eedb8731-8d03-4a54-ae23-09ccd058a169",
+    "bdf0f9bd-0903-4db1-b3ff-747365d5e1ee"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Issue #2232. (1) Universal-closure marker form rejected, not built. For 73f1c2bc, NextValueRich allowed ↔ ∀ entitled, SelectorStanceDiscipline allowed entitled (869021d7 conjunct 6). The free parameter occurs only in the conclusion, so the premise is determinate and has its own support route (step 2, 8d9eb3fd). Read per entitlement, the premise is strictly stronger (an instantiation). Read over every entitlement, premise and conclusion are plainly equivalent, the case #2190 deliberately leaves unmarked (its shape needs an existential binder in the premises). The #2190 defect, an unfixed parameter in the premises that can be chosen to match the conclusion, does not arise, so no use of a universal form was found; a marker on 73f1c2bc would withdraw the substantive standing through which step 2 supports the discipline. (2) B2 reason routes: TruthCore.Explanation.B2ReasonRelationUnpinned proves b2_iff (7bf9cb77) and external_iff (093cc339), with #312 soundness added to the existential bundle and zero axioms. The witness reads reasons as distinct esse-causes of existents. Markers are not added: the reason relation is the substantive middle term of the route, and the witness defines it as B2's own predicate, making the open bridges BX1 and BX2 true by definition: the B := C collapse excluded in docs/corpus-model.md, as for 7464d5a7. The witness is licensed by B2, not by the reason relation's recorded meaning; DEF d513fb8a, 608a262d and BX2 leave reasons and causes open and forbid nothing here. What the lemmas show is that Lean does not pin the reason relation, even with soundness. (3) 19260537 not attempted; left unmarked.",
+  "blocker": "A marker for the B2 reason routes would need the reason relation's recorded meaning to fix it as distinct esse-causation, which would itself settle the open BX2 question. A universal-closure form would need a case in which a parameter occurring only in the conclusion makes the premises unwarrantable except through the conclusion; none is known.",
+  "evidence": [
+    "7bf9cb77-0418-4363-9298-266eac105edd",
+    "093cc339-2688-4582-bb5c-908b239663b5",
+    "73f1c2bc-413f-4bc5-aa8f-8db5d28a5d79",
+    "869021d7-4d43-4574-9bf8-39543f44a43f",
+    "8d9eb3fd-b07c-4b43-992c-c07bee29af0c"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5.5",
+      "effort": "high",
+      "date": "2026-11-29"
+    },
+    {
+      "role": "repair",
+      "provider": "anthropic",
+      "model": "claude-opus-5.5",
+      "effort": "high",
+      "date": "2026-11-29",
+      "pr": "PR-2263"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "d2792f47-85ca-4046-96ad-c5dae6c098cc",
+  "label": "matrix (ordinary)",
+  "lemma": "matrix",
+  "class": "ordinary",
+  "gloss": "The part of a formula that remains after its quantifiers; also a rectangular array, or the truth-value tables that give a many-valued logic its semantics.",
+  "forms": [
+    "matrices"
+  ]
+}

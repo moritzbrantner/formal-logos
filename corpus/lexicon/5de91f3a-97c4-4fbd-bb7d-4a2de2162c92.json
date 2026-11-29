@@ -1,0 +1,10 @@
+{
+  "id": "5de91f3a-97c4-4fbd-bb7d-4a2de2162c92",
+  "label": "docstring (ordinary)",
+  "lemma": "docstring",
+  "class": "ordinary",
+  "forms": [
+    "docstrings"
+  ],
+  "gloss": "A documentation comment attached to a declaration."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "fd999d53-f720-4472-9d29-0d8f02e9bf9a",
+  "label": "intentionally (technical)",
+  "lemma": "intentionally",
+  "class": "technical",
+  "definition_ids": [
+    "c82c75e9-1786-43f1-8e0d-1b295ae5699a"
+  ],
+  "note": "Intentional containment (CONTAINED_IN_2, ContainsIntentionally): the item is contained in the bearer, is about a candidate and is apprehended, as in \"contains intentionally\" and \"contained intentionally or virtually\". The everyday \"on purpose\" reading is the ordinary sibling."
+}

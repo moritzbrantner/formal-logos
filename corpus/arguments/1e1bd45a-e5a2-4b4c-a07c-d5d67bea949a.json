@@ -31,31 +31,5 @@
   ],
   "strong_version_needed": {
     "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21": "The conclusion is full well-foundedness of PRIOR_4 among the actual concreta at w, so the premise must exclude every infinite descending grounding chain among them. The weak versions do not: ConeWellFounded (1b1e3f09) constrains only the ancestor cone of one selected individual, ActualGroundingAsymmetric (39f7c63d) excludes only two-cycles, and closed-collection rootedness (aca3baa1) admits an infinite descending chain whose members also descend from a root (RootedInfiniteControl of ClosedEsseSource)."
-  },
-  "sense_bridges": [
-    {
-      "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "statement_id": "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"
-    },
-    {
-      "term": "NONNECESSARY_VERSUS_CONTINGENT_ROOT",
-      "from": "cf6a8bb9-2a70-4e90-86bd-06f69106da2f",
-      "to": "9f9108e2-3cc3-45dd-be1d-d8fdaaced708",
-      "statement_id": "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"
-    },
-    {
-      "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
-      "from": "9232f675-db0a-474c-9f00-d8e5aba69ef7",
-      "to": "556515c9-1fcc-4ea0-b85d-2a4cad7eff79",
-      "statement_id": "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"
-    },
-    {
-      "term": "WELL_FOUNDEDNESS_OF_THE_SELECTED_RELATION",
-      "from": "2f42c0e7-46ae-4e2b-9ac4-95dcb865da61",
-      "to": "f4609d52-a878-4d09-9af3-083b1945770c",
-      "statement_id": "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"
-    }
-  ]
+  }
 }

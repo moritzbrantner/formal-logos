@@ -1,0 +1,11 @@
+{
+  "id": "211dff26-82ed-4ce7-9eea-eafd2879b0ca",
+  "label": "comment (ordinary)",
+  "lemma": "comment",
+  "class": "ordinary",
+  "forms": [
+    "commented",
+    "comments"
+  ],
+  "gloss": "A remark; a GitHub comment on an issue or pull request."
+}

@@ -229,6 +229,7 @@ public import TruthCore.Causality.NecessarySupportActualScope
 public import TruthCore.Causality.NecessarySupportCoverage
 public import TruthCore.Causality.NecessarySupportPathConnection
 public import TruthCore.Causality.NonlimitingConcreteExistence
+public import TruthCore.Causality.NonnecessaryRootContingency
 public import TruthCore.Causality.OccamRegress
 public import TruthCore.Causality.OccurrenceUnderivedEssence
 public import TruthCore.Causality.OneDependenceOrder

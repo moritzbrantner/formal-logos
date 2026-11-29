@@ -1,0 +1,10 @@
+{
+  "id": "4cd51767-2176-437c-8b5b-351660b65ef6",
+  "label": "ordinal (ordinary)",
+  "lemma": "ordinal",
+  "class": "ordinary",
+  "forms": [
+    "ordinals"
+  ],
+  "gloss": "The order type of a well-ordering, extending the natural numbers into the transfinite; also a number giving a position in an order."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "c347685d-2f39-4d53-b7f6-085b24a38e06",
+  "label": "designated-whole star (technical)",
+  "lemma": "designated-whole star",
+  "class": "technical",
+  "definition_ids": [
+    "7030c2d9-e059-4dcc-a61f-712381ed7951"
+  ],
+  "note": "The wholeStar model relation: only the designated whole supplies a link, to every other object."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "8732efdd-5dea-471b-ae90-91192efc886f",
+  "label": "attack (ordinary)",
+  "lemma": "attack",
+  "class": "ordinary",
+  "forms": [
+    "attacked",
+    "attacks"
+  ],
+  "gloss": "To assail or oppose; in the corpus also an objection directed at a premise or argument, recorded by the attacks relation."
+}

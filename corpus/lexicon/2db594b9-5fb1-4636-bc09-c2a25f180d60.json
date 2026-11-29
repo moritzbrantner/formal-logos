@@ -1,0 +1,15 @@
+{
+  "id": "2db594b9-5fb1-4636-bc09-c2a25f180d60",
+  "label": "disquote (technical)",
+  "lemma": "disquote",
+  "class": "technical",
+  "forms": [
+    "disquoted",
+    "disquotes",
+    "disquoting"
+  ],
+  "definition_ids": [
+    "b8539dd9-4b72-52b0-b24d-b8ee0c226bee"
+  ],
+  "note": "Disquotes truth p: if the content p is true, the proposition it says holds."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "6b06d5f6-7771-476e-8532-43d36aa7a2db",
+  "label": "occurrent-thought (technical)",
+  "lemma": "occurrent-thought",
+  "class": "technical",
+  "definition_ids": [
+    "675e90a4-1ad7-4148-b0f8-c6fc542dcfc6"
+  ],
+  "note": "The occurrent-thought respect (THOUGHT_2, OccurrentThoughtRespect)."
+}

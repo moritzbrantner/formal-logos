@@ -5,7 +5,6 @@
   "paraphrase": "Every concrete individual that exists at w and is contingent at w (absent at some accessible world) has a concrete individual existing at w as a ground under the selected relation at w. It does not require the ground to be distinct from it or say that nothing else is ungrounded. An open premise, not attributed to any source; given excluded middle it is equivalent to there being no contingent actual root of the selected relation.",
   "lean_declaration": "TruthCore.Causality.BruteFoundationBoundary.EveryContingentGroundedAt",
   "definition_ids": [
-    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
     "e1ff44df-ed97-5990-8424-1abd720f23ea",
     "f8948e28-b13a-5244-95f1-41a05cd4fff2",
     "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
