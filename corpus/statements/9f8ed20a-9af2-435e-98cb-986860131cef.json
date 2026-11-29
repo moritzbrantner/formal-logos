@@ -1,0 +1,15 @@
+{
+  "id": "9f8ed20a-9af2-435e-98cb-986860131cef",
+  "label": "Controls for maximal truth from the one-way comparison of being and truth",
+  "paraphrase": "Closed controls on finite interpretations (Bool and a three-element carrier); statements about these interpretations only. (1) Strictness and nonvacuity: actuality only insofar as being, the one-way comparison from being to truth and the maximal-truth/maximal-being conditional hold, something is maximal in truth, and the full truth/being agreement fails; both comparatives are strict partial orders, and truth has one comparison being lacks. (2) Without the one-way comparison (the existing CrossedTops fixture): actuality holds and the conditional fails. (3) Without actuality: the one-way comparison holds, something has truth without being, and the conditional fails. (4) The converse direction (more true, therefore more a being) with actuality does not give the conditional. (5) Truth only with being, the instance of actuality at the respect of truth that the derivation uses, holds where actuality fails. (6) and (7), the #2190 probe: the conditional holds while the one-way comparison fails (with actuality), and while actuality fails (with the one-way comparison and a maximum in truth), so the conditional does not entail the premise bundle.",
+  "lean_declaration": "TruthCore.Case.Catholicism.MostTrueOneWayBridge.Control.Controls",
+  "definition_ids": [
+    "aad0156a-e1eb-5b6a-bb97-526698065277",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"
+  ],
+  "disambiguation_ids": [
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1"
+  ]
+}

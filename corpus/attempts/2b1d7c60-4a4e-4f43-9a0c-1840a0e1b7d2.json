@@ -1,0 +1,29 @@
+{
+  "id": "2b1d7c60-4a4e-4f43-9a0c-1840a0e1b7d2",
+  "label": "Maximal truth to maximal being from actuality and a one-way being-to-truth comparison (#1840)",
+  "statement_ids": [
+    "101bdd62-7cd0-5923-8f03-d9d443f4ba51",
+    "5a948c37-a0c3-5438-87e6-b797b529f76e",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "568508e2-fe43-438c-9e73-963eede09394"
+  ],
+  "date": "2026-11-29",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Lemma DAG Graph 4 of #1832 (#1840), base a320ec4bd. Derived 101bdd62 (MostTrueIsMostBeingReading) over the grades frame from the existing q.4 a.1 ad 3 premise 7067553d and the new OPEN one-way comparison 568508e2 (MoreIn esse x y -> MoreIn verum x y), result 77295be3; the proof uses only the instance of 7067553d at the truth respect (core lemma mostTrueOfTruthOnlyWithBeing). Given truth only with being, the target is equivalent to the one-way comparison restricted to maxima in truth (mostTrue_iff_oneWayAtTruthMaxima, Lean only). Registered 5a948c37 strengthens 568508e2 (backing 263874f4, strictness 1f9b3059 control 1 with strict partial orders and a maximum in truth); 8542e377 records strong_version_needed (the one-way comparison alone gives no being to a maximum in truth, control 3). Controls 1f9b3059: omission of the comparison (reused CrossedTops), of actuality, the converse truth-to-being direction insufficient with actuality (control 4), truth-only-with-being strictly weaker than actuality (control 5), and the #2190 probe (controls 6, 7: the target entails neither premise at matched parameters; no selector or unrecorded middle term, so no restates_conclusion marker). Horizontal support: oneWayOfIntelligibilityHalves derives the comparison from the being-to-intelligibility half of 2a0e7f12 and the intelligibility-to-truth half of 1568610e (Lean only, not registered). Warrant: the one-way comparison is the monotone reading of 'knowable insofar as in act' (q.16 a.3, claim 191c4ad9); the full agreement adds only the converse proportion, for which no independent positive case was found. Strongest rival: flat conformity reading of verum (q.16 a.1), which defeats both versions and the grades-of-truth premise equally, so it does not discriminate. Knowability quoad nos objections break both directions and miss the TRUE_3 reading. Assessment and revision conditions: docs/notes/most-true-one-way-bridge-1840.md.",
+  "blocker": "No blocker for the derivation. Open: 568508e2 and 7067553d stay OPEN; the TRUE_3 / knowability-in-itself interpretation of the truth respect and the monotone reading of grounding are open bridges. Next tests: (1) register the two one-way intelligibility halves as weak siblings of 2a0e7f12 and 1568610e after an independent fidelity challenge; (2) materialize ST I q.12 a.1 and q.5 a.2 (lead only, not read); (3) test a monotonicity-of-grounding bridge over MORE_2.",
+  "evidence": [
+    "77295be3-fb91-4dcf-b399-6c843e0f7af6",
+    "263874f4-d8dd-48df-865a-1828d612ed4a",
+    "1f9b3059-f06c-4034-9b74-41ff7d2740af"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ]
+}

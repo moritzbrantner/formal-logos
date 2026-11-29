@@ -1,0 +1,19 @@
+{
+  "id": "0423c6c2-fe8c-45d2-a1fc-54de650d615d",
+  "label": "Maximal truth from the one-way comparison, controls checked",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "9f8ed20a-9af2-435e-98cb-986860131cef",
+  "inference_ids": [
+    "e3d085ad-c957-421d-a2e3-24d41f3ab7bc"
+  ],
+  "meaning": "Strictness, omission, converse-direction and #2190 probe controls listed in the conclusion's paraphrase. A finite countermodel shows that a premise is needed in that interpretation, not that it is false.",
+  "definition_ids": [
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "aad0156a-e1eb-5b6a-bb97-526698065277"
+  ],
+  "disambiguation_ids": [
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1",
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520"
+  ]
+}

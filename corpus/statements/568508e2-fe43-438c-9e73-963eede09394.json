@@ -1,0 +1,16 @@
+{
+  "id": "568508e2-fe43-438c-9e73-963eede09394",
+  "label": "Whatever is more a being than another is more TRUE_3 than it",
+  "paraphrase": "OPEN analyst premise, attribution deferred: whatever is more a being than another is more true than it (MoreIn esse x y implies MoreIn verum x y, the primitive comparative MORE_1 at the respect esse and at the respect of truth said of things). Only the order from being to truth is asserted: not its converse (more true, therefore more a being), not that the two comparatives coincide, and nothing about which things have truth or being. It is the comparative half of 'Truth tracks being, and greater truth tracks greater being' (5a948c37) read from being to truth, entailed by it and strictly weaker (strength order; control 1, where both comparatives are strict partial orders). As for 5a948c37, the Lean truth respect is a supplied parameter; its TRUE_3 conformity interpretation is an open bridge (docs/notes/source-fidelity-1849.md). Warrant assessment: docs/notes/most-true-one-way-bridge-1840.md.",
+  "lean_declaration": "TruthCore.Case.Catholicism.MostTrueOneWayBridge.MoreInBeingIsMoreTrueReading",
+  "definition_ids": [
+    "aad0156a-e1eb-5b6a-bb97-526698065277",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "b412016a-43c1-5c4a-abb0-4e53d343d508"
+  ],
+  "disambiguation_ids": [
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1"
+  ]
+}
