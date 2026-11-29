@@ -1,0 +1,57 @@
+[batch]
+vocab = "TruthCore.Explanation.RestrictedBruteness"
+results = "TruthCore.Results.Explanation.RestrictedBruteness"
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b"]
+definitions = ["dd58c571-5951-421b-a120-601469e47493", "2e12a982-424b-4801-a094-358f38067734", "68e34e2e-5a11-43d2-9fe8-7db8e3a13278", "DEF-PSR-REASON", "DEF-PSR-EXISTENCE-FACT", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-CAUSE-OF-PERFECTION", "DEF-MOTION-AS-REDUCTION", "DEF-DEPENDS-FOR-BEING", "DEF-SIMPLE-PRIORITY", "158301bc-9585-4145-be60-34f08c9f922c"]
+
+[[statement]]
+id = "Component copying preserves local existence, causal relations and existence reasons"
+lean = "LocalPreservation"
+definitions = ["dd58c571-5951-421b-a120-601469e47493", "2e12a982-424b-4801-a094-358f38067734", "68e34e2e-5a11-43d2-9fe8-7db8e3a13278", "e7302a28-f9fc-4961-811f-bf58bd86c28d", "DEF-PSR-REASON", "DEF-PSR-EXISTENCE-FACT", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+paraphrase = "For every supplied causality frame, reason interpretation and inhabited component-index type, simultaneous isolated copying preserves every encoded primitive within each component, its fixed world's accessibility and existence/presence profiles, each bearer's modal contingency and necessity, every embedded reason edge and existence of a reason. Factivity is preserved; the local contingent-existence PSR holds in the copied interpretation exactly when it holds in the original. The specified stronger brute-bearer predicate is likewise preserved. Cross-component frame edges are absent by construction. These are equations about formal interpretations. No global population law, metaphysical admission, adequacy or epistemic reliability is inferred."
+
+[[argument]]
+id = "Preserve each causal component and its reasons under simultaneous isolated copying"
+theorem = "localPreservation"
+premises = []
+conclusion = "Component copying preserves local existence, causal relations and existence reasons"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+sense_mixing_control = true
+rule = "Embed each bearer and reason at a fixed tag; project arbitrary copied reasons and same-tag causes"
+meaning = "The shared frame's fields reduce to their original interpretations on a fixed component. An arbitrary reason for a copied target projects to an original reason, and every original reason embeds. A distinct copied esse-cause must share the target's tag, so distinctness projects to the original carrier. These two witness correspondences preserve the local PSR and the stronger brute-bearer predicate. The supplied index witnesses nonempty copying. Different causal, motion and dependence senses are each preserved separately, never identified."
+description = "A structural diagnostic for 608a262d and its restricted-bruteness rival. Formalizes the earlier component-local versus global-domain warning without a new metaphysical premise. Existing downstream reason edges survive at exactly their original strength; the theorem does not certify adequate explanations or provide independent warrant for PSR or recombination."
+
+[[statement]]
+id = "Local component preservation leaves global brute and necessary uniqueness open"
+lean = "MultiplicityBoundary"
+definitions = ["dd58c571-5951-421b-a120-601469e47493", "2e12a982-424b-4801-a094-358f38067734", "68e34e2e-5a11-43d2-9fe8-7db8e3a13278", "8473d953-217a-4bc2-9a1c-3fe9ba7ed16e", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-MODAL-NECESSITY", "DEF-PSR-REASON", "DEF-CAUSE-OF-PERFECTION"]
+paraphrase = "For any shared frame and reason interpretation containing the existing brute-contingency rival at w, its two simultaneous copies have two distinct brute bearers and violate the whole-inventory at-most-one restriction. Independently, an actually existing necessary bearer gives two distinct actually existing necessary bearers in the copied interpretation. The existing brute-first/noReasons interpretation witnesses that the brute antecedent is satisfiable. That witness has no explanation tokens and is only a nonvacuity control. A rival that warrants a global uniqueness constraint may exclude the copied interpretation; no metaphysical admissibility, actual duplication, arbitrary-law freedom or skeptical consequence is proved."
+
+[[argument]]
+id = "Separate global uniqueness from laws preserved inside a causal component"
+theorem = "multiplicityBoundary"
+premises = []
+conclusion = "Local component preservation leaves global brute and necessary uniqueness open"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+sense_mixing_control = true
+rule = "Keep each witness at both Boolean tags; use their distinct tags against a global uniqueness demand"
+meaning = "The same contingent brute witness embeds at false and true with its original absence world, no distinct esse-cause and no reason. Product projection separates the two copies, contradicting AtMostOneBrute in that formal interpretation. The same embedding preserves actual existence and de re necessity for a necessary witness. Reuse the previously checked brute-first control to establish nonvacuity, not a second claimed model of the strongest rival. A global constraint need not be component-local, even if grounded in intrinsic nature."
+description = "Diagnostic, not rival defeat: the extension challenges a purported derivation of global exclusion from the specified local data alone. The strongest restricted rival can deny metaphysical admission of copies through a warranted global restriction. Necessary existence alone supplies no immunity from the same distinction. A universal-creator or unique-nature premise is global and is not among the preserved claims."
+
+[[relation]]
+id = "Component-copy preservation tests the local existence PSR without assuming recombination"
+subject_kind = "result"
+subject_id = "8e2fb1e7-1ae0-4c24-a9d6-239ecffba25a"
+predicate = "tests"
+object_kind = "statement"
+object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+note = "An exact comparison of reason coverage on the same world/frame data under an explicitly constructed larger carrier. It separates preservation of explanations from a global exclusion of brute alternatives; it is no implication to PSR and no metaphysical admission principle."
+
+[[relation]]
+id = "Component multiplicity tests the global boundary claimed by restricted bruteness"
+subject_kind = "result"
+subject_id = "8b2f53c3-b43c-4899-9ed2-17231ace0625"
+predicate = "tests"
+object_kind = "statement"
+object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+note = "Tests whether the stable local structure granted to a PSR denier settles the whole possible inventory. Exact whole-inventory exclusion requires further content; the theorem leaves its warrant and the admissibility of copying open and applies the same burden to necessary foundations."

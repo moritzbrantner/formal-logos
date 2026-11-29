@@ -1,0 +1,16 @@
+{
+  "id": "07dcfeb7-3b0e-4f46-bde5-01a71d536927",
+  "label": "Local component preservation leaves global brute and necessary uniqueness open",
+  "paraphrase": "For any shared frame and reason interpretation containing the existing brute-contingency rival at w, its two simultaneous copies have two distinct brute bearers and violate the whole-inventory at-most-one restriction. Independently, an actually existing necessary bearer gives two distinct actually existing necessary bearers in the copied interpretation. The existing brute-first/noReasons interpretation witnesses that the brute antecedent is satisfiable. That witness has no explanation tokens and is only a nonvacuity control. A rival that warrants a global uniqueness constraint may exclude the copied interpretation; no metaphysical admissibility, actual duplication, arbitrary-law freedom or skeptical consequence is proved.",
+  "lean_declaration": "TruthCore.Explanation.RestrictedBruteness.MultiplicityBoundary",
+  "definition_ids": [
+    "dd58c571-5951-421b-a120-601469e47493",
+    "2e12a982-424b-4801-a094-358f38067734",
+    "68e34e2e-5a11-43d2-9fe8-7db8e3a13278",
+    "8473d953-217a-4bc2-9a1c-3fe9ba7ed16e",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24"
+  ]
+}

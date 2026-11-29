@@ -2323,6 +2323,258 @@ all stated adequacy, interpretation and warrant limits; it establishes no
 open premise, adds no registered certificate and authorizes no merge.
 
 
+## Restricted bruteness: component laws and global exclusion (2026-11-29)
+
+This continuation of [the single-brute assessment](../../corpus/attempts/eac309a0-95b5-4d9a-8705-0819cd8b6d49.json)
+grants a contingent foundation with stable intrinsic properties, determinate
+laws, restricted possibilities and genuine downstream explanations. It reuses
+the containment and arbitrariness investigations, especially #1927, and keeps
+the demand-propagation pilot #2015 rejected. The new contribution is a checked
+formalization of the distinction between internal structure and a restriction
+on the whole inventory. It is not a new argument for unrestricted possibility.
+
+### Exact target and new formal diagnostic
+
+The registered existential PSR
+[`608a262d`](../../corpus/statements/608a262d-08fe-4dfd-9413-67e2ecf35b84.json)
+requires a #312 existence-reason token for each being contingent at the selected
+world. Its type does not itself require adequacy, determination, productive
+causation or noncircularity. Its negation therefore supplies an unreasoned
+contingent being, not automatically an uncaused one. The standing stronger rival
+[`b36104ba`](../../corpus/statements/b36104ba-4f53-409e-86d5-8d55492010b4.json)
+also denies a distinct CAUSE_2 cause of that being's esse. The present comparison
+allows this stronger rival and its substantive restrictions.
+
+[`RestrictedBruteness.localPreservation`](../../corpus/results/8e2fb1e7-1ae0-4c24-a9d6-239ecffba25a.json)
+copies an arbitrary shared causality frame into simultaneous isolated components,
+keeping its worlds, accessibility, time, respects and each bearer's existence
+profile. It proves the exact within-component equations for all frame primitives,
+preserves modal contingency and necessity, copies every existing reason edge,
+and preserves existence of a reason and the local PSR in both directions. If
+the supplied reason interpretation is factive, its copy is factive. The exact
+stronger brute-bearer predicate is preserved too. The supplied component index
+prevents an empty-copy coverage trick. No adequate-explanation interpretation is
+manufactured by assigning these tokens.
+
+[`RestrictedBruteness.multiplicityBoundary`](../../corpus/results/8b2f53c3-b43c-4899-9ed2-17231ace0625.json)
+places any supplied brute witness in both Boolean components, producing two
+distinct brute bearers and falsifying a whole-inventory at-most-one restriction.
+The same construction gives two distinct actual necessary bearers when supplied
+an actual necessary bearer. The reused brute-first/noReasons model witnesses
+nonvacuity only: its absence of all reason tokens is not advertised as the
+strongest rival with adequate downstream explanations. Both results are typed
+`tests` of `608a262d`, not support for its truth or a defeat of its rival.
+
+These are equations and consequences about formal interpretations. Component
+tags stipulate distinct identity. They establish neither metaphysical
+individuation nor permission to duplicate a real foundation. In particular,
+**intrinsic does not mean component-local**: a nature may entail uniqueness,
+exhaustive generation or a global resource limit. Such a restriction can exclude
+the constructed interpretation. The construction preserves the displayed
+primitive relations, not every sentence quantified over the enlarged carrier.
+The earlier `PopulationEntry.entryComparison` result
+[`9a461665`](../../corpus/results/9a461665-57c8-48cf-be37-07ec42d0f07f.json)
+and selected-ancestry controls address neighboring cases; the present certificate
+adds arbitrary simultaneous component copying, not a new philosophical novelty
+claim about local laws and global scope.
+
+### A non-arbitrary stopping criterion and its limits
+
+The strongest positive boundary is a substantive distinction between received
+and nonreceived actuality, identified independently of whether an explanation
+has already been found. When an act is independently identified as received,
+requiring its supplier follows the dependence being investigated. A genuinely
+nonreceiving bearer can therefore be a principled stopping point for productive
+causes. This criterion discriminates by explanatory role rather than by an
+exception invented solely to protect a favored bearer.
+
+Two bridges remain disputed. Contingency does not by itself establish receipt;
+and absence of a productive supplier does not establish absence of every
+intrinsic or noncausal existential reason. Defining the basic bearer merely as
+"whatever has no explanation" supplies neither bridge. A substantive defeater
+would instead identify an actual constitutive dependence, received input or
+other feature that contradicts the claimed nonreceipt under the same sense.
+No such real-foundation defeater is established by the copy construction.
+
+The positive case for further explanation also has content: specifying a
+conditional nature or operation can leave open why its bearer is actual, and
+answering that inclusive question would explain more of the same target.
+Successful explanation in a dependent domain supports looking for such an
+answer. It does not establish that all actuality is received or that every
+intelligible question must have an ontic answer. This is a defeasible warrant
+for continuing inquiry and for adequate existential intelligibility, not a
+derivation of universal coverage from the practice of asking why.
+
+### What would license further brute possibilities?
+
+Three claims must be assessed separately: the displayed copy is a coherent
+formal interpretation; it belongs to the rival's admitted metaphysical class;
+and there are rational grounds for accepting or excluding it. The first is
+checked here. The second requires a substantive admission principle. The third
+requires warrant, which need not itself be an ontic explanation of the actual
+foundation. A constitutive incompatibility, a warranted global uniqueness
+claim, or a calibrated exhaustive-generation/resource restriction can supply
+positive grounds for exclusion. A primitive restriction is not arbitrary merely
+because it is primitive; its content, scope and grounds still matter.
+
+The new result exposes a particular unsuccessful shortcut: the preserved
+within-component data alone do not exclude the constructed second component.
+It leaves the strongest rival free to warrant a global restriction. Ordinary
+composition of independent systems offers some motivation for testing
+recombination, but does not establish independence or composability of ultimate
+foundations. The extra premise cannot be justified merely by repeating that
+the first foundation lacks an explanation.
+
+Admission of one additional bearer requires individuation and **joint**
+coinstantiation, not just the separate possibility of each bearer. Repeated
+addition needs a reusable admission rule that survives each addition. Even that
+permits copies with the same fixed laws; it supplies neither arbitrary intrinsic
+properties nor law variation. Unrestricted alternatives would need corresponding
+variation permissions across the disputed features and joint admissibility of
+their combinations. To infer effects on the original domain, add effective
+coupling; to infer the forecast failures considered in #1927, add its specified
+input variation and history-closure conditions. These distinct bridges are
+analyzed in [the containment tests](no-foundation-law-chaos.md) and
+[the relocation and closure tests](psr-self-application-756.md). They have not
+acquired independent warrant merely from rejection of `608a262d`.
+
+The copied worlds retain their original accessibility and fixed local laws.
+No theorem here expands their range to all logically describable histories.
+Treating every otherwise consistent description as metaphysically admissible
+would itself adopt the unrestricted modal principle in dispute. Neither PSR
+denial nor a mathematical extension licenses that adoption.
+
+### Downstream explanation, rational exclusion and inquiry
+
+Grant the actual productive or explanatory relation to a derivative: its
+operation can explain that derivative while the producer's existence remains
+unexplained. The new certificate preserves reason edges at their original
+strength; the philosophical grant of genuine explanation remains a separate
+interpretation. Existing `ExistentialInheritance.resourceInheritance`
+[`af8321b9`](../../corpus/results/af8321b9-2bc0-4514-b3c7-e8ee6913da1c.json)
+already separates local production from the unresolved foundational input.
+An inclusive explanandum expressly including that input remains unanswered
+there. Transferring this deficit to every derivative explanation requires the
+additional ancestral-completeness standard examined above. It is not a free
+consequence of being downstream of something brute.
+
+Accepting one evidenced or explanatorily useful primitive can be rational while
+declining unevidenced alternatives. Economy and lack of positive evidence for
+extra bearers concern what to believe; they do not prove those bearers impossible.
+Conversely, admitting their possibility gives no numerical probability of their
+occurrence and no evidence that they are actual. The disconnected construction
+contains no mechanism corrupting evidence or cognition in the original component.
+A claim of epistemic defeat needs such a mechanism and grounds for its real
+application, rather than the bare observation that investigators depend on a
+brute base.
+
+Inquiry requires reasons to accept claims within its adopted epistemic standards.
+It need not require ontic reasons for every thing mentioned in those claims.
+The existing parity results
+[`6e7f5afd`](../../corpus/results/6e7f5afd-4d72-466d-bba0-b9eead60d2d2.json),
+[`8fba6dd2`](../../corpus/results/8fba6dd2-fefd-49d3-b832-9323f61477dd.json)
+and [`a1056aab`](../../corpus/results/a1056aab-cace-47f4-a12f-f29519964d59.json)
+retain a real conditional challenge: a rival cannot endorse the relevant uniform
+ontic demand and exempt its own matching case. The strongest restricted rival
+does not grant that demand. #2015's propagated demand plus coverage and
+WhyHonors reintroduced the target obligation; its rejection remains in
+[`ec8ec144`](../../corpus/attempts/ec8ec144-3f1d-4fd1-ac1e-2d821ec2c2eb.json).
+No inconsistent rejection of a presupposition of inquiry has been shown here.
+
+Restrictions themselves are further candidates for explanation, but the
+being-level contingent PSR does not automatically quantify over rules or their
+truth. A necessary constraint, a contingent fact about which rule operates, and
+the actuality of its bearer have different targets. Warrant for a restriction
+can be direct or cumulative. Requiring an ontic explanation of every restriction
+would be a further principle whose scope and warrant must be defended, not an
+unnoticed application of `608a262d`.
+
+### Necessary-source symmetry and the God-existence routes
+
+Necessary existence alone does not explain primitive determinations or actual
+exercise. The necessary-bearer part of `multiplicityBoundary` makes the limited
+symmetry exact: this modal profile alone does not prevent formal copying.
+It does not copy the full nature of a simple unique universal creator. A global
+uniqueness or universal-source commitment has additional content and must be
+assessed on its own merits under the same standards as the rival's restriction.
+The possible positive advantage remains substantive intrinsic intelligibility
+and adequate actual explanation or production of the same contingent target.
+Neither necessary presence nor a primitive exercise token supplies that advantage
+by itself; the earlier matched-input and actual-exercise blockers remain.
+
+For the registered route, `608a262d` plus BX1
+[`6c6191dc`](../../corpus/statements/6c6191dc-082d-4417-b675-b32d4fab4573.json)
+and BX2 [`0e44041e`](../../corpus/statements/0e44041e-4591-4aad-857a-f6748032f142.json)
+yield B2 [`8a8d00e9`](../../corpus/statements/8a8d00e9-12b6-4cf0-b662-431cc4addd49.json)
+through [`7bf9cb77`](../../corpus/results/7bf9cb77-0418-4363-9298-266eac105edd.json).
+The external-reason availability variant remains available through
+[`093cc339`](../../corpus/results/093cc339-2688-4582-bb5c-908b239663b5.json).
+No disappearance of intrinsic reasons, actual external reason or causal
+interpretation is established by the present diagnostics. #2232's
+`B2ReasonRelationUnpinned.b2_iff` and `.external_iff` additionally show why an
+existentially chosen reason relation, even factive, cannot substitute for a fixed
+intended explanatory interpretation: the existential support bundles are
+equivalent to B2.
+
+[`8cc169e3`](../../corpus/results/8cc169e3-7e88-48b1-b542-a6fdaaf8d41b.json)
+uses B2 at the selected first mover. The already elaborated
+`FoundationalExistenceApplications.necessityFromCauseForFirstMover` records that
+localized application; it is an existing unregistered helper, not a new result
+or route added here. An unrelated brute exception defeats universal coverage
+without automatically defeating necessity of that mover or every God route.
+The alternative C2
+[`6508c239`](../../corpus/statements/6508c239-b36d-4010-b9e4-ff0cdd5757e5.json)
+application still needs existential receptivity (received esse or matter–form
+composition) or a distinct, simply prior cause of esse. The reception and essence–esse obligations
+[`ae9d9473`](../../corpus/statements/ae9d9473-34f1-4b51-8f13-41d340d64ad1.json)
+and [`96971e31`](../../corpus/statements/96971e31-4782-4478-95b8-b6863a6a9412.json)
+remain open. Neither a causal stopping criterion nor bare necessity settles them.
+
+### Overall provisional judgment and discriminating next test
+
+Restricted bruteness survives this investigation. Its strongest positive grounds
+are a substantive dependence distinction, legitimate local explanatory scope,
+and direct or cumulative warrant for its restrictions. The new result weakens
+only the inference from the specified local structure to global exclusion; it
+does not reduce the credibility of an independently warranted global constraint.
+The contrary positive case retains the unanswered inclusive actuality question
+and the prospect of a source that actually answers it. That is a comparative
+explanatory consideration, not an established metaphysical contradiction or
+general epistemic defeat of the rival.
+
+Retain the moderate preference for adequate existential intelligibility **E**
+and suspension about universal determining explanation **D**. The restricted
+rival is more credible than portrayals that infer modal chaos, no genuine
+derivative explanation or self-refutation from PSR denial. Those unsuccessful
+portrayals provide no added warrant for PSR, BX1, BX2, B2 or C2. There is no new
+personal-over-impersonal ranking, no foundation identification and no premise
+discharge. The necessary-source alternative earns a stronger comparative claim
+only when its intrinsic intelligibility and actual target explanation are supplied.
+
+The next discriminating test is to identify the proposed real foundation's
+positive nature and the exact global restriction it is claimed to entail, then
+test that entailment and its warrant rather than silently omitting it from a
+copy. In parallel, require the necessary competitor to state the intrinsic and
+actually operative content that explains the same target, including whether its
+exercise is included. Demonstrated dependence, justified global incompatibility,
+or failure under the rival's own epistemic/ontic standard could change this
+assessment. Another fixed-law model, primitive count or renamed universal
+explanatory demand would not.
+
+**Independent semantic disposition: accepted with qualifications.** A fresh
+read-only challenger inspected the full proposed outcome at
+`210eb0b7c0e5a4c5f7b0230622a8f529a4db9076`: definitions, frozen Challenge,
+proofs, typed records, this synthesis, the scoped attempt, proposed PR body
+and user handoff. No P1 or P2 finding or repair was required. The reviewer
+restored whole-inventory uniqueness and actual universal-source commitments,
+confirming that they exclude the relevant copy and that the draft never claims
+to preserve them. The reviewer accepted the stated local/global, reason/adequacy,
+epistemic/ontic and necessary-source distinctions and the exact route applications.
+The actual foundations, restriction warrant and explanatory adequacy remain open.
+This semantic acceptance establishes no metaphysical premise and does not replace
+the separate binding, Comparator, NanoDa, CI or integration gates.
+
+
 ## Research attempts citing this note
 
 - [Designed positive necessary-fact extraction by composing the existing #750 forced descent lemma…](../../corpus/attempts/necessary-fact-boundary-786.json)

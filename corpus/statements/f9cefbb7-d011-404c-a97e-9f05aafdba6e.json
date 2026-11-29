@@ -1,0 +1,17 @@
+{
+  "id": "f9cefbb7-d011-404c-a97e-9f05aafdba6e",
+  "label": "Component copying preserves local existence, causal relations and existence reasons",
+  "paraphrase": "For every supplied causality frame, reason interpretation and inhabited component-index type, simultaneous isolated copying preserves every encoded primitive within each component, its fixed world's accessibility and existence/presence profiles, each bearer's modal contingency and necessity, every embedded reason edge and existence of a reason. Factivity is preserved; the local contingent-existence PSR holds in the copied interpretation exactly when it holds in the original. The specified stronger brute-bearer predicate is likewise preserved. Cross-component frame edges are absent by construction. These are equations about formal interpretations. No global population law, metaphysical admission, adequacy or epistemic reliability is inferred.",
+  "lean_declaration": "TruthCore.Explanation.RestrictedBruteness.LocalPreservation",
+  "definition_ids": [
+    "dd58c571-5951-421b-a120-601469e47493",
+    "2e12a982-424b-4801-a094-358f38067734",
+    "68e34e2e-5a11-43d2-9fe8-7db8e3a13278",
+    "e7302a28-f9fc-4961-811f-bf58bd86c28d",
+    "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
+    "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ]
+}
