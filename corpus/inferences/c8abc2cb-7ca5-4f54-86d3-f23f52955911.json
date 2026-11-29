@@ -1,6 +1,6 @@
 {
   "id": "c8abc2cb-7ca5-4f54-86d3-f23f52955911",
-  "label": "Fixed productive nature leaves evaluative interpretation open until constitution is supplied (inference)",
+  "label": "Fixed productive nature leaves evaluative interpretation open (inference)",
   "input_statement_ids": [],
   "output_statement_id": "e8796050-097a-49c2-811e-cd6d7a8512b5",
   "rule": "Conditional structural derivation and explicit interpreted controls",

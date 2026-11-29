@@ -32,7 +32,9 @@ Formal authority: [vocabulary](../../TruthCore/Causality/SemanticGrounding.lean)
 [frozen challenge](../../TruthCore/Results/Causality/SemanticGrounding/Challenge.lean),
 [proofs](../../TruthCore/Results/Causality/SemanticGrounding/Solution.lean), and
 [batch specification](../../specs/semantic-grounding.toml). All new formulations
-are analyst constructions, with attribution deferred.
+are analyst constructions, with attribution deferred. The
+[attempt and scoped assessment](../../corpus/attempts/10c7a5c6-d6d4-4ba8-ae85-f95457260c1b.json)
+record the open derivation, checked evidence and review disposition.
 
 ## What a noncognitive account can determine
 
@@ -89,6 +91,27 @@ systems. An uncreated source has no such selection history. That scope
 difference blocks silently applying the etiological interface to the source;
 it does not refute A4's alternative of intrinsic essential functions. The
 source comparison below uses the existing own-mode account instead.
+
+The matched descriptions share the specified causal and productive **reduct**:
+the fields retained when the disputed content or evaluative relation is left
+out. They are not proved to be complete metaphysical duplicates with different
+intrinsic meanings. If meaning belongs to the complete intrinsic nature, changing
+it changes that complete nature even while preserving the displayed reduct.
+Thus the controls locate the work a proposed ground must perform; they do not
+settle in advance which features a complete noncognitive nature may contain.
+
+| Proposed ground | Positive explanatory resource | What must be independently specified |
+| --- | --- | --- |
+| Causal covariance | Connects a register to an environmental difference | Which causal difference is its content, and how erroneous tokens remain about it |
+| Counterfactual disposition | Constrains responses beyond the actual causal history | The relevant inputs, circumstances and success conditions; richer dispositions may break an actual-history tie |
+| Natural external relation | Connects content to an object, environment or history without an interpreter | Why that relation individuates the content; an uncreated source cannot borrow an etiological history it lacks |
+| Proper or essential function | Supplies success conditions and permits malfunction | Function individuation and the content identity criterion; source-essential functions need their own warrant |
+| Intrinsic intentional act | Places apprehension in the subject itself | What is apprehended, why the act is veridical, and how it explains production |
+
+None of these rows is excluded merely because a coarse description omits its
+distinguishing information. Conversely, describing all of them as mechanisms
+for carrying information would erase the actual-apprehension distinction the
+investigation is meant to test.
 
 ## Representing a possible being versus apprehending it
 
@@ -229,6 +252,22 @@ formal resources, while the universal transition to subject-borne uptake still
 requires recognition or perfection-preservation warrant. Functional equivalence
 to cognition follows only under an independently defended functional criterion
 for cognition; the existing primitive `Apprehends` is not defined that way.
+
+The proposed adequacy-to-intellect routes therefore separate as follows. A
+contrastive adequacy requirement has an independent rationale: a determinate
+claim calls for grounds that discriminate its relevant alternatives. But this
+requirement alone favors discrimination, not apprehension. A demand for original
+rather than borrowed meaning blocks indefinitely outsourcing interpretation;
+it does not yet identify original meaning with a source's cognitive act or
+exclude its occurrence in a produced subject. A requirement that goodness be
+operative *as apprehended goodness* reaches cognition, but needs an argument
+that all adequate value-directed production has that form. The positive-
+perfection route offers a different proposed reason: actual understanding is
+a positive actuality whose finite limitations are distinguishable from the
+perfection itself. Its decisive further step is that this actuality must be
+preserved in the ultimate giver, with same-bearer apprehension rather than only
+productive power. The existing preservation and purity premises name that
+burden; neither semantic uniqueness nor the word "eminent" proves it.
 
 ## Reopening conditions and review boundary
 
