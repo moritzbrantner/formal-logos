@@ -2,9 +2,9 @@
   "id": "5eb2f313-d3f3-4cc4-a27d-3b6ce4990011",
   "label": "Time-indexed possession: HasAt t x r, x actually has the respect r at time t",
   "term": "time-indexed possession (in act as to a respect at a time)",
-  "definition": "`HasAt t x r`: at time t, x actually has (is in act as to) the respect r. A supplied primitive with the argument order of `InActAt` in TruthCore.Causality.ActPriorityThetaEight; not identified with it. Example: the thinker is at t actually entertaining a question. Non-example: being able to entertain it. The named Lean declaration is a premise or definition that takes this primitive as a parameter, not a definition of it; the primitive has no declaration of its own.",
+  "definition": "`HasAt t x r`: at time t, x actually has (is in act as to) the respect r. A supplied primitive with the argument order of `InActAt` in TruthCore.Causality.ActPriorityThetaEight; not identified with it. Example: the thinker is at t actually entertaining a question. Non-example: being able to entertain it. Its Lean declaration HasRespectAt only names the supplied primitive HasAt; the premises of the module (PresentAcquisitionIn and the rest) take the primitive directly as a parameter.",
   "basis": "stipulative",
-  "lean_declaration": "TruthCore.Epistemology.VatRobustness.PresentAcquisitionIn",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.HasRespectAt",
   "note": "Analyst formulation for the vat-robustness diagnostic (owner direction 2026-11-28, Lane 6), attribution deferred. See docs/notes/vat-robustness.md.",
   "formal_gap": {
     "kind": "primitive",

@@ -5,5 +5,20 @@
   "definition": "`IntensiveEsseFrame.OfEsse d`: d is a perfection of esse itself, a way of being that the act of being includes, so that subsistent esse includes it ('ipsum esse Dei includit in se vitam et sapientiam', ST I q.4 a.2 ad 3). Explicitly primitive. Distinguishing conditions: it is stronger than the thin reading (PERFECTION_OF_BEING_1) and, on the stated interfaces, is not implied by reception of esse in essence (R-act₁): the controls of ModeOfBeingMiddleTerm satisfy reception and the purity interfaces while it fails on the thin reading. That is non-entailment from the vocabulary alone, since R-act₁ and those interfaces never mention OfEsse. The candidate bridge is the q.7 a.1 family (ReceptionLimitation): unreceived esse is unlimited, so it includes every pure perfection. OPEN: a criterion for which determinations are perfections of esse beyond ad 3's examples.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.ModeOfBeingMiddleTerm.IntensiveEsseFrame.OfEsse",
-  "note": "Stipulative analyst primitive, attribution deferred; navigated from I q.4 a.2 ad 3 and I q.4 a.1 ad 3 (materialized SCTA witnesses)."
+  "note": "Stipulative analyst primitive, attribution deferred; navigated from I q.4 a.2 ad 3 and I q.4 a.1 ad 3 (materialized SCTA witnesses).",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "IntensiveEsseFrame.OfEsse d says that the determination d is a perfection of esse itself: a way of being that the act of being includes, so that subsistent esse includes it (ST I q.4 a.2 ad 3: 'ipsum esse Dei includit in se vitam et sapientiam'). A frame supplies the predicate; Lean fixes only its type D → Prop.",
+    "examples": [
+      "Life and wisdom, which q.4 a.2 ad 3 says subsistent esse includes."
+    ],
+    "exclusions": [
+      "The thin reading PERFECTION_OF_BEING_1 (ThinOfBeing): d is the determination being itself.",
+      "Reception of esse in an essence (R-act₁): the ModeOfBeingMiddleTerm controls satisfy reception and the purity interfaces while OfEsse fails on the thin reading."
+    ],
+    "open_obligations": [
+      "A criterion for which determinations are perfections of esse beyond ad 3's examples.",
+      "The candidate bridge from reception to intensive esse (the q.7 a.1 ReceptionLimitation family: unreceived esse is unlimited, so it includes every pure perfection) is not assumed."
+    ]
+  }
 }

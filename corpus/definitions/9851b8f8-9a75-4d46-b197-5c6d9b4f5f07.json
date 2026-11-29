@@ -5,5 +5,20 @@
   "basis": "stipulative",
   "definition": "V.Believes g p is the primitive relation of a bearer actually assenting to a proposition in the legacy divine-veracity vocabulary.",
   "lean_declaration": "TruthCore.Causality.NamingVeracityBatch1.Veracity.Believes",
-  "note": "Projection of the existing Veracity structure. Its extension is independently supplied, with no actual truth or accessibility condition built in."
+  "note": "Projection of the existing Veracity structure. Its extension is independently supplied, with no actual truth or accessibility condition built in.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "Veracity.Believes g p says that the bearer g actually assents to the proposition p (DOXASTIC_BELIEF_1) in the legacy divine-veracity vocabulary. A Veracity structure supplies the relation; Lean fixes only its type.",
+    "examples": [
+      "A witness assenting to what she reports having seen."
+    ],
+    "exclusions": [
+      "Assertion (Veracity.Asserts): putting p forward as true on one's own word.",
+      "Knowledge (Veracity.Knows).",
+      "Truth of p: no factivity or accessibility condition is built in."
+    ],
+    "open_obligations": [
+      "Its extension is independently supplied; no relation to Asserts or Knows is assumed."
+    ]
+  }
 }
