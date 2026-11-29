@@ -136,6 +136,11 @@ fn shared_transcription_closure_fixture_in_either_order() {
             json!({"D2": [], "T1": [], "T2": [], "T4": [], "T5": ["OPEN"]}),
             "reverse={reverse}"
         );
+        assert_eq!(
+            report["closed_open_leaves"],
+            json!({"PROVED": ["OPEN"], "REF2": ["OPEN"], "T5": ["OPEN"]}),
+            "reverse={reverse}"
+        );
     }
 }
 

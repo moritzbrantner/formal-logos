@@ -4,7 +4,7 @@ verified support alternatives added:
 added (bare):
   Tautology (stronger bare leaf) [10000002]
 moved (bare -> closed):
-  K validity [10000003] (proved)
+  K validity [10000003] (proved from open premises: Tautology (stronger bare leaf) [10000002] (bare))
   Defended premise [10000006] (alternatives_refuted)
   Control consequence [10000008] (via_transcription)
 closed via transcription from an open leaf (relabeling, not discharge: rule (d) carries a closure that rests on open premises):

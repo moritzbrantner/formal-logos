@@ -174,6 +174,103 @@ fn truth(root: &Path, json: bool, args: &[&str]) -> String {
     String::from_utf8(output.stdout).unwrap()
 }
 
+/// Every closed statement that is not established rests on some open
+/// premise, and an established one on none: `closed_open_leaves` lists
+/// exactly the closed, unestablished statements with non-empty leaves, and a
+/// rule (d) entry's leaves are empty exactly when it is established.
+fn assert_leaf_invariant(report: &Value) {
+    let established: Vec<&str> = report["established_statements"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|id| id.as_str().unwrap())
+        .collect();
+    let leaves = report["closed_open_leaves"].as_object().unwrap();
+    for statement in report["closed_statements"].as_object().unwrap().keys() {
+        let listed = leaves.get(statement);
+        assert_eq!(
+            listed.is_some(),
+            !established.contains(&statement.as_str()),
+            "{statement}"
+        );
+        assert!(listed.is_none_or(|leaves| !leaves.as_array().unwrap().is_empty()));
+    }
+    for closure in report["closed_via_transcription"].as_array().unwrap() {
+        assert_eq!(
+            closure["established"] == true,
+            closure["open_leaf_statement_ids"]
+                .as_array()
+                .unwrap()
+                .is_empty(),
+            "{closure}"
+        );
+    }
+}
+
+/// The review's regression (#1842 P1): S is closed first by rule (d) from
+/// WEAK, then re-proved by rule (a) from Q, which is proved from S. The first
+/// closing step decides both the label and the leaves, so S and T (rule (d)
+/// from S) are relabeling resting on LEAF, never discharge with no leaves.
+#[test]
+fn a_circular_rule_a_reproof_does_not_hide_the_first_rule_d_step() {
+    let directory = TempDir::new("cycle");
+    let root = directory.0.as_path();
+    git(root, &["init", "-q"]);
+    const LEAF: &str = STRONG;
+    const S: &str = FRAME;
+    const T: &str = THEORY;
+    const Q: &str = CONTROL;
+    statement(root, ROOT, "ROOT");
+    statement(root, LEAF, "Leaf");
+    statement(root, WEAK, "Weak");
+    statement(root, S, "S");
+    statement(root, Q, "Q");
+    statement(root, T, "T");
+    argument(root, 1, &[T, S], ROOT, None);
+    argument(root, 3, &[WEAK], S, Some("instantiation"));
+    argument(root, 4, &[S], Q, None);
+    argument(root, 5, &[Q], S, None);
+    argument(root, 6, &[S], T, Some("instantiation"));
+    git(root, &["add", "-A"]);
+    git(root, &["commit", "-qm", "base"]);
+    git(root, &["tag", "BASE"]);
+    argument(root, 2, &[LEAF], WEAK, None);
+    git(root, &["add", "-A"]);
+    git(root, &["commit", "-qm", "head"]);
+
+    let report: Value =
+        serde_json::from_str(&truth(root, true, &["frontier", "--reaching-root"])).unwrap();
+    assert_leaf_invariant(&report);
+    let closed = &report["closed_statements"];
+    assert_eq!(closed[WEAK], "proved");
+    assert_eq!(closed[Q], "proved");
+    assert_eq!(closed[S], "via_transcription");
+    assert_eq!(closed[T], "via_transcription");
+    assert_eq!(report["established_statements"], json!([]));
+    for statement in [S, T, Q, WEAK] {
+        assert_eq!(
+            report["closed_open_leaves"][statement],
+            json!([LEAF]),
+            "{statement}"
+        );
+    }
+
+    let delta: Value =
+        serde_json::from_str(&truth(root, true, &["frontier-diff", "--base", "BASE"])).unwrap();
+    let relabeled: Vec<&str> = delta["relabeled_closures"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|closure| closure["statement_id"].as_str().unwrap())
+        .collect();
+    assert_eq!(relabeled, [S, T]);
+    assert_eq!(delta["moved"]["bare -> closed"], json!([WEAK, Q]));
+    assert_eq!(
+        delta["closed_from_open_premises"][Q],
+        json!([{"statement_id": LEAF, "status": "bare"}])
+    );
+}
+
 #[test]
 fn transcription_closures_from_an_open_leaf_are_reported_as_relabeling() {
     let directory = TempDir::new("diff");
@@ -185,6 +282,7 @@ fn transcription_closures_from_an_open_leaf_are_reported_as_relabeling() {
     // from the established DEFENDED.
     let report: Value =
         serde_json::from_str(&truth(root, true, &["frontier", "--reaching-root"])).unwrap();
+    assert_leaf_invariant(&report);
     let closed = &report["closed_statements"];
     assert_eq!(closed[WEAK], "proved");
     assert_eq!(closed[FRAME], "via_transcription");

@@ -179,7 +179,11 @@ struct Closure<'a> {
     established: HashSet<&'a str>,
     /// Closed by rule (a): a grounded verified non-transcription proof.
     proved: HashSet<&'a str>,
-    /// The rule (a) step (argument) that first closed each `proved` statement.
+    /// The rule (a) step (argument) of each statement whose first rule (a)
+    /// or (d) closing step was rule (a) (#1842). With `via_transcription`
+    /// (the first closing step when it was rule (d)) it gives each statement
+    /// closed by (a) or (d) its first closing step, whose premises were all
+    /// closed earlier or are not closed.
     proved_by: HashMap<&'a str, &'a Record>,
     /// conclusion -> (result, argument, sorted distinct premises)
     via_transcription: BTreeMap<&'a str, (&'a str, &'a str, Vec<&'a str>)>,
@@ -876,7 +880,9 @@ impl<'a> Frontier<'a> {
                         }) {
                             closed.insert(conclusion);
                             proved.insert(conclusion);
-                            proved_by.insert(conclusion, *argument);
+                            if !via_transcription.contains_key(conclusion) {
+                                proved_by.insert(conclusion, *argument);
+                            }
                             proving = true;
                             changed = true;
                         }
@@ -898,7 +904,9 @@ impl<'a> Frontier<'a> {
                         {
                             closed.insert(conclusion);
                             proved.insert(conclusion);
-                            proved_by.insert(conclusion, *argument);
+                            if !via_transcription.contains_key(conclusion) {
+                                proved_by.insert(conclusion, *argument);
+                            }
                             proving = true;
                             changed = true;
                         }
@@ -1028,8 +1036,9 @@ impl<'a> Frontier<'a> {
             }
             ungrounded.extend(bottom);
         }
-        // A proved conclusion is reported under rule (a), not (d).
-        via_transcription.retain(|statement, _| !proved.contains(statement));
+        // Each closure is reported under the rule of its first closing step
+        // (#1842): a conclusion closed by rule (d) and only later re-proved by
+        // rule (a) (possibly through a cycle back to itself) stays under (d).
         let set_aside_registrations = self
             .registration_steps
             .iter()
@@ -1511,7 +1520,8 @@ impl<'a> Frontier<'a> {
         closure: &Closure<'_>,
         floor_met: bool,
     ) -> &'static str {
-        if closure.proved.contains(statement) {
+        if closure.proved.contains(statement) && !closure.via_transcription.contains_key(statement)
+        {
             "proved"
         } else if floor_met {
             "self_evident"
@@ -1527,9 +1537,14 @@ impl<'a> Frontier<'a> {
     /// The open premises on which a closed statement's closure rests (#1842):
     /// none when it is established; otherwise every statement that is not
     /// closed (an open leaf or an ungrounded cycle member) reached backwards
-    /// through the premises of the rule (d) step and of the rule (a) step that
-    /// closed each statement on the way. A rule (d) closure with open leaves
-    /// relabels those leaves; it discharges nothing.
+    /// through the first closing step (rule (a) or (d)) of each statement on
+    /// the way. A first step's premises were closed strictly earlier or are
+    /// not closed, so the walk is well-founded; and a closed statement that is
+    /// not established was closed by (a) or (d) from some premise that is not
+    /// established, so the list is non-empty exactly when the statement is
+    /// not established. With several such paths only the first step's leaves
+    /// are reported. A rule (d) closure with open leaves relabels those
+    /// leaves; it discharges nothing.
     fn open_leaves(&self, statement: &'a str, closure: &Closure<'a>) -> BTreeSet<&'a str> {
         let mut leaves = BTreeSet::new();
         let mut seen = HashSet::new();
@@ -1645,11 +1660,21 @@ impl<'a> Frontier<'a> {
         }
 
         let mut closed_statements = Map::new();
+        // #1842: the open premises each closed, unestablished statement rests on.
+        let mut closed_open_leaves = Map::new();
         let mut sorted_closed: Vec<&str> = closed.iter().copied().collect();
         sorted_closed.sort_unstable();
         for statement in sorted_closed {
             let reason = self.closure_reason(statement, &closure, floor_met.contains(statement));
             closed_statements.insert(statement.to_owned(), json!(reason));
+            if !established.contains(statement) {
+                let leaves = self.open_leaves(statement, &closure);
+                debug_assert!(
+                    !leaves.is_empty(),
+                    "{statement} is closed and not established but rests on no open premise"
+                );
+                closed_open_leaves.insert(statement.to_owned(), json!(leaves));
+            }
         }
 
         let (cheapest, routes) = self.root_routes(&closure);
@@ -1795,6 +1820,15 @@ impl<'a> Frontier<'a> {
                 })).collect::<Vec<_>>(),
             })).collect::<Vec<_>>(),
         });
+        let leaves = |statement: &'a str| {
+            let leaves = self.open_leaves(statement, &closure);
+            debug_assert_eq!(
+                leaves.is_empty(),
+                established.contains(statement),
+                "{statement}"
+            );
+            leaves
+        };
         let closures: Vec<Value> = closure
             .via_transcription
             .iter()
@@ -1805,7 +1839,7 @@ impl<'a> Frontier<'a> {
                     "argument_id": argument_id,
                     "premise_statement_ids": premises,
                     "established": established.contains(statement),
-                    "open_leaf_statement_ids": self.open_leaves(statement, &closure),
+                    "open_leaf_statement_ids": leaves(statement),
                     "path_to_root": self.upward(statement).2,
                 })
             })
@@ -1863,6 +1897,7 @@ impl<'a> Frontier<'a> {
             "strength_order": strength,
             "routes": route_report,
             "closed_statements": closed_statements,
+            "closed_open_leaves": closed_open_leaves,
             "floor": floor_report,
             "established_statements": sorted(established),
             "reaching_root_statements": reaching_root,
@@ -3018,8 +3053,17 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
         .map(|closure| (s(&closure["statement_id"]), closure))
         .collect();
     let head_reasons = &head["closed_statements"];
+    let leaves_with_status = |leaves: &Value| {
+        leaves
+            .as_array()
+            .into_iter()
+            .flatten()
+            .map(|leaf| json!({"statement_id": leaf, "status": frontier_status(&head, s(leaf))}))
+            .collect::<Vec<_>>()
+    };
     let mut relabeled = Vec::new();
     let mut closure_reasons = Map::new();
+    let mut closed_from_open = Map::new();
     for &statement in &open_ids {
         let (before, after) = (
             frontier_status(&base, statement),
@@ -3029,9 +3073,10 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
             continue;
         }
         if after == CLOSED {
+            // Not established is the criterion; the leaves only explain it.
             if let Some(closure) = head_transcription_closures
                 .get(statement)
-                .filter(|closure| !strs(&closure["open_leaf_statement_ids"]).is_empty())
+                .filter(|closure| closure["established"] == false)
             {
                 relabeled.push(json!({
                     "statement_id": statement,
@@ -3039,15 +3084,7 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
                     "result_id": closure["result_id"],
                     "argument_id": closure["argument_id"],
                     "premise_statement_ids": closure["premise_statement_ids"],
-                    "open_leaf_statement_ids": closure["open_leaf_statement_ids"]
-                        .as_array()
-                        .into_iter()
-                        .flatten()
-                        .map(|leaf| json!({
-                            "statement_id": leaf,
-                            "status": frontier_status(&head, s(leaf)),
-                        }))
-                        .collect::<Vec<_>>(),
+                    "open_leaf_statement_ids": leaves_with_status(&closure["open_leaf_statement_ids"]),
                 }));
                 continue;
             }
@@ -3056,6 +3093,9 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
                 .filter(|reason| reason.is_string())
             {
                 closure_reasons.insert(statement.to_owned(), reason.clone());
+            }
+            if let Some(leaves) = head["closed_open_leaves"].get(statement) {
+                closed_from_open.insert(statement.to_owned(), json!(leaves_with_status(leaves)));
             }
         }
         if before == ABSENT {
@@ -3244,6 +3284,7 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
         "removed": removed,
         "moved": moved,
         "closure_reasons": closure_reasons,
+        "closed_from_open_premises": closed_from_open,
         "relabeled_closures": relabeled,
         "bare_added": bare_added,
         "base_cheapest_route": base_cheapest,
@@ -3256,6 +3297,17 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
         "removed_support_bundles": removed_support,
         "changed": changed,
     })
+}
+
+/// `LEAF (status), …` for a delta's list of open leaves with their status.
+fn leaf_list(leaves: &Value) -> String {
+    leaves
+        .as_array()
+        .into_iter()
+        .flatten()
+        .map(|leaf| format!("{} ({})", s(&leaf["statement_id"]), s(&leaf["status"])))
+        .collect::<Vec<_>>()
+        .join(", ")
 }
 
 /// Python `format_frontier_delta`, with identities only in the headline
@@ -3319,7 +3371,11 @@ pub fn format_frontier_delta(delta: &Value) -> String {
             let statements = strs(statements);
             lines.push(format!("{label} ({status}):"));
             lines.extend(statements.iter().map(|statement| {
+                let leaves = leaf_list(&delta["closed_from_open_premises"][*statement]);
                 match delta["closure_reasons"][*statement].as_str() {
+                    Some(reason) if !leaves.is_empty() => {
+                        format!("  {statement} ({reason} from open premises: {leaves})")
+                    }
                     Some(reason) => format!("  {statement} ({reason})"),
                     None => format!("  {statement}"),
                 }
@@ -3337,19 +3393,14 @@ pub fn format_frontier_delta(delta: &Value) -> String {
         );
     }
     for closure in &relabeled {
-        let leaves: Vec<String> = closure["open_leaf_statement_ids"]
-            .as_array()
-            .into_iter()
-            .flatten()
-            .map(|leaf| format!("{} ({})", s(&leaf["statement_id"]), s(&leaf["status"])))
-            .collect();
+        let leaves = leaf_list(&closure["open_leaf_statement_ids"]);
         lines.push(format!(
             "  {} ({} -> closed): transcription {} from {}; rests on open premises: {}",
             s(&closure["statement_id"]),
             s(&closure["base_status"]),
             s(&closure["result_id"]),
             strs(&closure["premise_statement_ids"]).join(", "),
-            leaves.join(", ")
+            leaves
         ));
     }
     let changes = delta["route_changes"]

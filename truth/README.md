@@ -564,9 +564,11 @@ ports `corpus.py frontier-diff`: the delta between the reaching-root frontier
 of the base revision and of the head revision or working tree. The text lists
 identities and status changes only (owner direction 2026-11-24): support
 bundles added or removed, premises added, removed or moved (a move to `closed`
-names its closure reason), and route dependency changes; the support-bundle
-totals close it as a `diagnostic (scale, not progress)` line. A premise closed
-by rule (d) whose closure rests on open premises is reported apart, under
+names its closure reason, the reason of its first closing step, and the open
+premises it rests on when it is not established), and route dependency
+changes; the support-bundle totals close it as a `diagnostic (scale, not
+progress)` line. A premise closed by rule (d) that is not established (so its
+closure rests on open premises) is reported apart, under
 `closed via transcription from an open leaf (relabeling, not discharge …)`,
 with the open leaves it rests on (JSON `relabeled_closures`; #1842,
 `docs/corpus-model.md`). `truth/tests/frontier_relabel.rs` reproduces the
@@ -574,7 +576,7 @@ with the open leaves it rests on (JSON `relabeled_closures`; #1842,
 
 ```text
 moved (bare -> closed):
-  K validity [10000003] (proved)
+  K validity [10000003] (proved from open premises: Tautology (stronger bare leaf) [10000002] (bare))
   Defended premise [10000006] (alternatives_refuted)
   Control consequence [10000008] (via_transcription)
 closed via transcription from an open leaf (relabeling, not discharge: rule (d) carries a closure that rests on open premises):
