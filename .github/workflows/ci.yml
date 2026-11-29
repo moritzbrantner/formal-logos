@@ -262,9 +262,18 @@ jobs:
               echo '```'
             } | tee -a "$GITHUB_STEP_SUMMARY"
           fi
-      - name: Report the orphan-count delta
+      # Identities first (#2245): the results whose placement or provenance changed,
+      # with their old and new standing; counts only on a closing scale diagnostic.
+      - name: Report result placement changes
         if: always() && github.event_name == 'pull_request'
-        run: target/release/truth orphans --base HEAD^1 | tee -a "$GITHUB_STEP_SUMMARY"
+        run: |
+          set -o pipefail
+          {
+            echo "### Result placement changes (\`truth orphans --base HEAD^1\`)"
+            echo '```text'
+            target/release/truth orphans --base HEAD^1
+            echo '```'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
       # Cohesive-graph goal (owner direction, 2026-11-26): the report shows statements
       # with no recorded contact with the root (counts are not a score) and every
       # connection plan. On a PR (checkout is the merge commit, so HEAD^1 is the base)
