@@ -411,6 +411,23 @@ fn a_retired_sense_would_mix_only_where_it_is_used_on_its_own() {
         disambiguation["sense_definition_ids"] =
             json!([DEF_X, "c19a7817-3eb9-50cc-a600-ea9e3d725464"]);
         write(root, DISAMBIGUATION, &disambiguation);
+        // `truth check` confirms a not_a_meaning retirement against the
+        // definition-status cache (#2242). This test is about the report, so
+        // the fixture's cache declares fixD Type-valued, as the exporter
+        // output above is also stipulated; retired_senses.rs tests the guard.
+        let module = "TruthCore/Fix/Solution.lean";
+        let identity = format!(
+            "source:{module}:{}",
+            truth::bind_check::sha256_hex(&fs::read(root.join(module)).unwrap())
+        );
+        write(
+            root,
+            "corpus/definition-status.json",
+            &json!({"schema_version": 1, "note": "fixture", "tool_sha256": "missing",
+                    "entries": {FIX_D: {"identity": identity, "lean": {
+                        "found": true, "kind": "structure", "module": "TruthCore.Fix.Solution",
+                        "proof": false, "type_former": true}}}}),
+        );
     };
     let recorded = fixture("retired", STRONG, STRONG_D, false);
     retire(&recorded.0);
