@@ -2574,6 +2574,17 @@ The actual foundations, restriction warrant and explanatory adequacy remain open
 This semantic acceptance establishes no metaphysical premise and does not replace
 the separate binding, Comparator, NanoDa, CI or integration gates.
 
+Published in [PR #2288](https://github.com/moritzbrantner/formal-logos/pull/2288).
+The challenger independently mapped the accepted scope to published commit
+`9ff6bf7926772f2e3ecf94d1c0c7d54d3cc934e6`, whose tree
+`88733f21adc99ddc6bd6b10f5fbe3c907856ff44` exactly matches the checked local
+integration checkpoint `6a688b4397fb15cdc08c4ca5e982ab17faccc00d`.
+Only administrative acceptance/cache metadata and unrelated upstream work
+followed the original review; the reviewed meanings, dependencies and findings
+are unchanged. This publication mapping required no semantic repair and
+preserves every qualification above. Current delivery checks are linked in the
+PR; publication is not a merge disposition.
+
 
 ## Research attempts citing this note
 
