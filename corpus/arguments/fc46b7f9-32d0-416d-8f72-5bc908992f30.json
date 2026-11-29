@@ -24,7 +24,6 @@
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "f825624c-78af-5df8-ba76-c9ef691eb9af",
-    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "008cb21a-256c-5a90-822c-acd4591d699a",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
@@ -87,18 +86,6 @@
       "from": "295c9096-50b8-4ccd-960e-f833730a0774",
       "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
       "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
-    },
-    {
-      "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "statement_id": "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
-    },
-    {
-      "term": "NONNECESSARY_VERSUS_CONTINGENT_ROOT",
-      "from": "cf6a8bb9-2a70-4e90-86bd-06f69106da2f",
-      "to": "9f9108e2-3cc3-45dd-be1d-d8fdaaced708",
-      "statement_id": "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
     }
   ],
   "strong_version_needed": {
