@@ -1,0 +1,20 @@
+{
+  "id": "cfd33a2b-82e3-4f5e-b4b8-c0c1976d7761",
+  "label": "The any-sense reading of O'Connor's denial entails the robust-only reading",
+  "premise_statement_ids": [
+    "a9e69bda-17a8-4e6b-8325-226c7ba5b269"
+  ],
+  "conclusion_statement_id": "d57dc81e-0720-4f36-a13c-40d951a96fe8",
+  "inference_ids": [
+    "96ebf24a-b083-43fb-95cd-f7af94b6f662"
+  ],
+  "meaning": "Strength order of the reading fork (#1017, #1558): the any-sense reading (no moral sentence is robustly or minimally truth-apt) entails the robust-only reading (no moral sentence is robustly truth-apt). Backs the strengthens relation between the two sibling readings.",
+  "definition_ids": [
+    "ebde7b6b-f826-55a2-a6d1-73df6b9475df",
+    "543c2ef3-ff28-55bd-8442-1906661502bc"
+  ],
+  "disambiguation_ids": [
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
+    "8e55e523-3436-5f78-a43a-85d1233db2c5"
+  ]
+}

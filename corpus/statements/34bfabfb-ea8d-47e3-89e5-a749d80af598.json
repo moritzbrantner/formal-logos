@@ -1,0 +1,17 @@
+{
+  "id": "34bfabfb-ea8d-47e3-89e5-a749d80af598",
+  "label": "Nothing is between a primary local mover and what it moves",
+  "paraphrase": "Aristotle, Physics VII.2, 244a4-6 and 244b1-2, typed: for every primary mover of a thing in a local respect, nothing is between the mover and the moved. Typed sibling of STMT-NO-INTERMEDIATE-BETWEEN-LOCAL-MOVER-AND-MOVED, whose Lean is a Prop atom.",
+  "lean_declaration": "TruthCore.Greek.Aristotle.Physics.Typed.LocalMoverContact.NoIntermediateBetweenPrimaryLocalMoverAndMoved",
+  "definition_ids": [
+    "315fb7d0-ddae-5a72-b089-e832cdf8fc66",
+    "b4c14a65-2a0c-5d35-a43d-bf3018f11401",
+    "53fefcc8-8e91-4ba3-baa2-aa211a85839a",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "connection_plan": {
+    "target_statement_id": "226c38f6-7bf4-552a-9a85-733cfa41d0fa",
+    "missing_bridge": "The second argument of this batch derives the contact premise of the typed VII.1 local regress, STMT-PRIMARY-LOCAL-MOVER-TOUCHES, by the same cases (touching for pulling and pushing, the open contact bridge only for the inner-mover and carrying cases); then a typed identification of each per se ordered series of movers in local motion (DEF-PER-SE-ORDERED-SERIES) with a contact-joined chain of VII.1 local moved movers, and the scope step from local motion to every reduction from potency to act.",
+    "blocker": "VII.1's reductio covers only local, bodily motion joined by contact; no typed relation between such a chain and a per se ordered mover series is formalized, and the scope step is the open STMT-EVERY-REDUCTION-TO-ACT-IS-PHYSICAL-MOTION."
+  }
+}

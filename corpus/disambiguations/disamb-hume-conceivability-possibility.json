@@ -35,7 +35,7 @@
       "id": "84d66a6b-ae07-43e2-a72f-fbbbd00da68c",
       "label": "CONCEIVABILITY_POSSIBILITY_DEMONSTRABILITY_4",
       "definition_id": "2d3e6218-267d-56d4-b1b3-ef6191be6059",
-      "lean_declaration": "TruthCore.Modern.Hume.Conceivability.StrongBridge"
+      "lean_declaration": "TruthCore.Isabelle.AFP.GoedelGod.Dia"
     },
     {
       "id": "17e5feb7-9116-4b99-9684-569dc33f0f75",

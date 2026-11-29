@@ -1,0 +1,9 @@
+{
+  "id": "b8ac5bac-94f6-41c0-90db-49531e152578",
+  "label": "Hume's cause as a philosophical relation: priority, contiguity and constant conjunction",
+  "term": "cause, Hume's philosophical relation (typed)",
+  "definition": "PhilosophicalCause H v a b: in history v, a begins strictly before b (Precedes), a and b are contiguous, and every object resembling a is followed, with priority and contiguity, by some object resembling b (ConstantlyConjoined). It implies VII.29's first definition (RegularCause with Precedes as 'followed by').",
+  "basis": "stipulative",
+  "note": "Typed refinement of the VII.29 first-definition reading (definition 81ca9dbd, CAUSE_REGULARITY_COUNTERFACTUAL_AND_EXPLANATION_3), adding the analyst contiguity clause (attribution deferred) and priority by onset in a temporal history. Not identified with the case's causal relations.",
+  "lean_declaration": "TruthCore.Modern.Hume.CauseCarrier.PhilosophicalCause"
+}

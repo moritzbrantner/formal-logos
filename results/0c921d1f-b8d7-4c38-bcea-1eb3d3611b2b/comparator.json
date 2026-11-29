@@ -1,0 +1,11 @@
+{
+  "challenge_module": "TruthCore.Results.Aristotle.Physics.TypedLocalMoverContact.Challenge",
+  "solution_module": "TruthCore.Results.Aristotle.Physics.TypedLocalMoverContact.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Aristotle.Physics.TypedLocalMoverContact.noIntermediateBetweenPrimaryLocalMoverAndMoved",
+    "TruthCore.Results.Aristotle.Physics.TypedLocalMoverContact.reinterpretationProbe",
+    "TruthCore.Results.Aristotle.Physics.TypedLocalMoverContact.controlCertificate"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

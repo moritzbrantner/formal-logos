@@ -1,0 +1,14 @@
+{
+  "challenge_module": "TruthCore.Results.Modern.Hume.CauseCarrier.Challenge",
+  "solution_module": "TruthCore.Results.Modern.Hume.CauseCarrier.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Modern.Hume.CauseCarrier.beginningSeparableFromCause",
+    "TruthCore.Results.Modern.Hume.CauseCarrier.typedCauseNeverMutual"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

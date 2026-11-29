@@ -1,0 +1,11 @@
+{
+  "id": "48bc837f-709e-42e9-8669-7c3e6207858f",
+  "label": "Aristotle, Physics VII.2, 243a13-15: A mover in the moved has nothing between (typed)",
+  "statement_id": "eb9df7ca-f89e-42eb-9df3-63f52161ba5f",
+  "source_id": "13799e73-292a-512c-a380-17b0dbf24740",
+  "locator": "VII.2, 243a13-15",
+  "interpretation": "In things that move themselves the first mover is in them, so nothing is between (ἐνυπάρχει γὰρ αὐτοῖς τὸ πρῶτον κινοῦν, ὥστʼ οὐδέν ἐστιν ἀναμεταξύ).",
+  "attribution": "The passage states that in self-movers the first mover is in them, so that nothing is between mover and moved, which is the premise.",
+  "status": "formalized",
+  "interpretation_of": "15b79e09-0b60-5ffe-9bb3-958181a9d37d"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "772f3839-e27b-437d-84ef-f060743798d1",
+  "label": "Nothing rests in the now attacks Zeno's premise that the arrow is at rest in every now",
+  "subject_kind": "statement",
+  "subject_id": "8d13b508-e3a1-5706-8c11-544cd1a48fca",
+  "predicate": "attacks",
+  "object_kind": "statement",
+  "object_id": "34eba77c-6703-5168-9a5e-fbc246612e51",
+  "note": "Target: Zeno's premise as Aristotle reports it (Physics VI.9, 239b5-7), that the flying arrow is at rest in every now. Mechanism: rest, like motion, needs a stretch of time, since it compares a thing's present condition with an earlier one, so nothing rests in a now and the premise's 'at rest in every now' has no instance. Independent justification: Aristotle's own argument at VI.3, 234a31-234b8 (the claim on 'Nothing rests in the now'), which does not depend on the arrow case. Relevance: VI.9 rejects the arrow by denying that time is composed of nows; this relation records the contradiction #388 found unrecorded. Both statements are opaque-atom readings, so the contradiction is in their meanings, not in their Lean types; typing them belongs to the Zeno campaign (#338)."
+}

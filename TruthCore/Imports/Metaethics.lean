@@ -4,6 +4,7 @@ module
 public import TruthCore.Metaethics.AdoptionReasons
 public import TruthCore.Metaethics.AnswerMap
 public import TruthCore.Metaethics.DescriptivePlanBoundary
+public import TruthCore.Metaethics.ErrorSenses
 public import TruthCore.Metaethics.EvilObjection
 public import TruthCore.Metaethics.ExplanationOrder
 public import TruthCore.Metaethics.ExplanationRivalBoundary
