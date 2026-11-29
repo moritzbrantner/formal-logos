@@ -5,9 +5,11 @@
   "lean_declaration": "TruthCore.Metaethics.RobustExclusionMissesMinimalError",
   "definition_ids": [
     "75f4c7ef-62fc-5752-9ee9-6f680c1651ac",
-    "2fb94648-6e37-4aa6-99a9-5d8fb577061a"
+    "2fb94648-6e37-4aa6-99a9-5d8fb577061a",
+    "543c2ef3-ff28-55bd-8442-1906661502bc"
   ],
   "disambiguation_ids": [
+    "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
     "8e55e523-3436-5f78-a43a-85d1233db2c5"
   ],
   "connection_plan": {
