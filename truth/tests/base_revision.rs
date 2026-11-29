@@ -371,3 +371,107 @@ fn run_args(root: &Path, args: &[&str]) -> std::process::Output {
         .output()
         .unwrap()
 }
+
+/// `orphans --base REV` (the CI job summary) leads with identities: one
+/// result newly disconnected (its rival relation is gone) and one newly
+/// placed (its conclusion gains a connection plan), each with its old and new
+/// standing, the counts only on a closing scale diagnostic; `no change` when
+/// nothing changed. Golden text (#2245).
+#[test]
+fn orphans_base_reports_placement_changes_by_identity() {
+    let directory = TempDir::new("orphan-changes");
+    let root = directory.0.as_path();
+    fixture(root);
+    const X: &str = "55555555-5555-4555-8555-555555555555";
+    const Y: &str = "66666666-6666-4666-8666-666666666666";
+    let statement = |id: &str, label: &str, plan: &str| {
+        write(
+            root,
+            &format!("corpus/statements/{label}.json"),
+            &format!(r#"{{"id": "{id}", "label": "{label}", "paraphrase": "{label}"{plan}}}"#),
+        );
+    };
+    let result = |n: u8, label: &str, conclusion: &str| {
+        let argument = format!("{n}{n}{n}{n}{n}{n}{n}{n}-0000-4000-8000-00000000000{n}");
+        let result = format!("{n}{n}{n}{n}{n}{n}{n}{n}-0000-4000-8000-10000000000{n}");
+        write(
+            root,
+            &format!("corpus/arguments/{label}.json"),
+            &format!(
+                r#"{{"id": "{argument}", "label": "{label}, from A", "premise_statement_ids": ["{A}"],
+                    "conclusion_statement_id": "{conclusion}", "inference_ids": ["INF"], "meaning": "m"}}"#
+            ),
+        );
+        write(
+            root,
+            &format!("corpus/results/{label}.json"),
+            &format!(
+                r#"{{"id": "{result}", "label": "{label}, from A", "argument_id": "{argument}",
+                    "status": "verified", "theorem": "{label}.t", "challenge_module": "{label}.Challenge",
+                    "solution_module": "{label}.Solution", "comparator_config": "c.json"}}"#
+            ),
+        );
+    };
+    statement(X, "X", "");
+    statement(Y, "Y", "");
+    result(7, "X", X);
+    result(8, "Y", Y);
+    // At BASE, X is a placed rival of ROOT; Y is unplaced.
+    write(
+        root,
+        "corpus/relations/rival.json",
+        &format!(
+            r#"{{"id": "99999999-9999-4999-8999-999999999999", "subject_kind": "statement",
+                "subject_id": "{X}", "predicate": "alternative_to", "object_kind": "statement",
+                "object_id": "{ROOT}"}}"#
+        ),
+    );
+    git(root, &["add", "-A"]);
+    git(root, &["commit", "-qm", "rival"]);
+    git(root, &["tag", "-f", "BASE"]);
+    let text = |root: &Path| {
+        let output = Command::new(BINARY)
+            .arg("--root")
+            .arg(root)
+            .args(["--frontier-root", "ROOT", "orphans", "--base", "BASE"])
+            .output()
+            .unwrap();
+        assert!(output.status.success());
+        String::from_utf8(output.stdout).unwrap()
+    };
+    assert_eq!(
+        text(root),
+        "result placement changes for ROOT [11111111] since BASE (placement is plumbing, not \
+         warrant)\nno change\n"
+    );
+
+    // The working tree drops the rival relation and plans Y -> A.
+    fs::remove_file(root.join("corpus/relations/rival.json")).unwrap();
+    statement(
+        Y,
+        "Y",
+        &format!(
+            r#", "connection_plan": {{"target_statement_id": "{A}",
+                "missing_bridge": "Y implies A.", "blocker": "No shared vocabulary yet."}}"#
+        ),
+    );
+    assert_eq!(
+        text(root),
+        "\
+result placement changes for ROOT [11111111] since BASE (placement is plumbing, not warrant)
+now planned:
+  Y, from A [88888888] (conclusion Y [66666666]): unplaced -> planned
+now unplaced (none of the four standings):
+  X, from A [77777777] (conclusion X [55555555]): connected only (placed rival) -> unplaced
+diagnostic (scale, not progress): verified results not reaching the root 2 -> 2
+"
+    );
+    let report = truth(root, &["orphans", "--base", "BASE"]);
+    assert_eq!(report["changed"], true);
+    assert_eq!(report["changes"][1]["base"]["state"], "placed_rival");
+    assert_eq!(report["changes"][1]["head"]["standing"], "unplaced");
+    assert_eq!(
+        (report["base_count"].as_u64(), report["head_count"].as_u64()),
+        (Some(2), Some(2))
+    );
+}
