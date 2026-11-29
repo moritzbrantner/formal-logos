@@ -145,6 +145,10 @@ pub struct Described {
     /// (definitions or senses added or removed since): read for logical
     /// premises, which are always tracked, but not for definitions.
     tracking_outdated: BTreeSet<String>,
+    /// Fresh entries whose `senses` were computed for another active sense
+    /// set (a sense registered or retired since): their `senses` are dropped,
+    /// so the bridge lint leaves them unchecked rather than judging them.
+    senses_outdated: BTreeSet<String>,
     /// Tracked constant -> kind (`definition`, `projection`, …).
     kinds: BTreeMap<String, String>,
     /// Why nothing could be read, when the cache is unreadable.
@@ -164,10 +168,12 @@ impl Described {
         };
         let tracked = tracked_constants(corpus);
         let current = bind_types::tracked_digest(tracked.iter().map(String::as_str));
+        let current_senses = bind_types::active_sense_digest(corpus);
         let inputs = Inputs::new(root);
         let mut types = BTreeMap::new();
         let mut unchecked = BTreeMap::new();
         let mut tracking_outdated = BTreeSet::new();
+        let mut senses_outdated = BTreeSet::new();
         for (id, record) in corpus.records_by_id("results") {
             let lookup = match &cache {
                 Some(cache) => cache.lookup(&inputs, &record.fields),
@@ -175,7 +181,7 @@ impl Described {
             };
             match lookup {
                 Lookup::Fresh { description, .. } => {
-                    let items: Vec<Typed> = description["binders"]
+                    let mut items: Vec<Typed> = description["binders"]
                         .as_array()
                         .into_iter()
                         .flatten()
@@ -187,6 +193,15 @@ impl Described {
                             != Some(current.as_str())
                         {
                             tracking_outdated.insert(id.to_owned());
+                        }
+                        if items.iter().any(|item| item.senses.is_some())
+                            && cache.as_ref().and_then(|cache| cache.sense_digest_of(id))
+                                != Some(current_senses.as_str())
+                        {
+                            for item in &mut items {
+                                item.senses = None;
+                            }
+                            senses_outdated.insert(id.to_owned());
                         }
                         types.insert(id.to_owned(), items);
                     } else {
@@ -219,6 +234,7 @@ impl Described {
             types,
             unchecked,
             tracking_outdated,
+            senses_outdated,
             kinds,
             note,
         }
@@ -247,6 +263,7 @@ impl Described {
             types,
             unchecked: BTreeMap::new(),
             tracking_outdated: BTreeSet::new(),
+            senses_outdated: BTreeSet::new(),
             kinds: kinds
                 .iter()
                 .map(|(name, kind)| ((*name).to_owned(), (*kind).to_owned()))
@@ -285,6 +302,7 @@ impl Described {
             types,
             unchecked,
             tracking_outdated: self.tracking_outdated.clone(),
+            senses_outdated: self.senses_outdated.clone(),
             kinds: self.kinds.clone(),
             note: self.note.clone(),
         }
@@ -591,6 +609,7 @@ fn lint(corpus: &Corpus, described: &Described) -> Value {
     json!({
         "results_unchecked": described.unchecked.len(),
         "results_tracking_outdated": described.tracking_outdated.len(),
+        "results_senses_outdated": described.senses_outdated.len(),
         "cache_note": described.note,
         "tests_judged": tests_judged,
         "tests_unchecked_subjects": tests_unchecked,
@@ -692,6 +711,7 @@ fn bridge_lint(
             // exporter was not asked to give `senses` (an older cache).
             let mut bound: Vec<&Typed> = Vec::new();
             let mut described_without_senses = 0usize;
+            let mut senses_outdated = 0usize;
             for result in results_of.get(argument_id).into_iter().flatten() {
                 if described.tracking_outdated.contains(*result) {
                     continue;
@@ -710,6 +730,8 @@ fn bridge_lint(
                 for item in candidates {
                     if item.senses.is_some() {
                         bound.push(item);
+                    } else if described.senses_outdated.contains(*result) {
+                        senses_outdated += 1;
                     } else {
                         described_without_senses += 1;
                     }
@@ -754,6 +776,8 @@ fn bridge_lint(
                     "term": term,
                     "reason": if declaration.is_empty() && role != "conclusion" {
                         "the bridge statement has no Lean declaration"
+                    } else if senses_outdated > 0 {
+                        "`senses` cached for another active sense set; rerun `truth bind-check`"
                     } else if described_without_senses > 0 {
                         "cached without `senses`; rerun `truth bind-check`"
                     } else if role == "conclusion" {
@@ -893,6 +917,13 @@ pub fn format(report: &Value) -> String {
             "{} fresh result(s) were described for an older set of tracked definitions and are \
              not read for definition links; rerun `truth bind-check` to refresh them",
             report["results_tracking_outdated"]
+        ));
+    }
+    if report["results_senses_outdated"].as_u64().unwrap_or(0) > 0 {
+        lines.push(format!(
+            "{} fresh result(s) stated senses for an older set of active senses and are not \
+             read for sense bridges; rerun `truth bind-check` to refresh them",
+            report["results_senses_outdated"]
         ));
     }
     if !tests.is_empty() {
@@ -1750,6 +1781,106 @@ mod tests {
             "{}",
             format(&report)
         );
+    }
+
+    /// Registering an active sense on a declaration a definition already
+    /// tracks leaves the tracked set (and its digest) unchanged, but the
+    /// exporter now stops unfolding at that declaration: `senses` cached
+    /// before the registration are stale, so the entry is unchecked, never
+    /// judged (and never a finding). Retiring a sense likewise.
+    #[test]
+    fn senses_cached_for_another_active_sense_set_are_unchecked() {
+        let checkout = bridge_fixture();
+        checkout.write(
+            "definitions",
+            json!({"id": "DEF-X", "label": "X", "lean_declaration": "T.x"}),
+        );
+        let senses = |extra: Value| {
+            json!({"id": "DISAMB-G", "term": "G", "senses": [
+                {"id": "g1", "label": "G_1", "lean_declaration": "T.g1"},
+                {"id": "g2", "label": "G_2", "lean_declaration": "T.g2",
+                 "lean_parameters": [{"declaration": "T.Tag", "parameter": "God"}]},
+                {"id": "g3", "label": "G_3"}, extra]})
+        };
+        let corpus = Corpus::load(&checkout.0).unwrap();
+        let tracked = tracked_constants(&corpus);
+        let kinds: Obj = tracked
+            .iter()
+            .map(|name| (name.clone(), json!("definition")))
+            .collect();
+        // Described while `T.x` was only a definition: A-BOTH's binder states
+        // both bridged senses.
+        let both = &["T.g1", "T.g2"];
+        let exported = json!({"theorem": "BOTH",
+            "binders": [stating("T.Both", both, &["T.g1", "T.g2", "T.x"])],
+            "result": item("T.C", &[]), "tracked_kinds": kinds});
+        bind_types::write(&checkout.0, &corpus, &[exported]).unwrap();
+        let bridge_status = |corpus: &Corpus| {
+            let described = Described::load(&checkout.0, corpus);
+            let report = report(corpus, &described, &Scope::All);
+            let unchecked = report["bridges_unchecked"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .find(|entry| entry["argument_id"] == "A-BOTH")
+                .map(|entry| entry["reason"].as_str().unwrap().to_owned());
+            (
+                described.tracking_outdated.contains("R-BOTH"),
+                report["results_senses_outdated"].clone(),
+                unchecked,
+                flagged_bridges(&report),
+            )
+        };
+        let (outdated, senses_outdated, unchecked, flagged) = bridge_status(&corpus);
+        assert!(!outdated);
+        assert_eq!(senses_outdated, 0);
+        assert_eq!(unchecked, None);
+        assert!(!flagged.iter().any(|(argument, _)| argument == "A-BOTH"));
+        // A new active sense G_4 on `T.x`: the tracked set is the same, so
+        // only the active-sense digest tells the cached `senses` are stale.
+        checkout.write(
+            "disambiguations",
+            senses(json!({"id": "g4", "label": "G_4", "lean_declaration": "T.x"})),
+        );
+        let registered = Corpus::load(&checkout.0).unwrap();
+        assert_eq!(tracked_constants(&registered), tracked);
+        let stale = Some(
+            "`senses` cached for another active sense set; rerun `truth bind-check`".to_owned(),
+        );
+        let (outdated, senses_outdated, unchecked, flagged) = bridge_status(&registered);
+        assert!(!outdated);
+        assert_eq!(senses_outdated, 1);
+        assert_eq!(unchecked, stale);
+        assert!(!flagged.iter().any(|(argument, _)| argument == "A-BOTH"));
+        let text = format(&report(
+            &registered,
+            &Described::load(&checkout.0, &registered),
+            &Scope::All,
+        ));
+        assert!(
+            text.contains("1 fresh result(s) stated senses for an older set of active senses"),
+            "{text}"
+        );
+        // Retiring it again: tracked set unchanged, active set changed back
+        // to the one described, so the entry is read again.
+        checkout.write(
+            "disambiguations",
+            senses(
+                json!({"id": "g4", "label": "G_4", "lean_declaration": "T.x",
+                          "retired": {"category": "not_a_meaning", "reference": "#1376"}}),
+            ),
+        );
+        let retired = Corpus::load(&checkout.0).unwrap();
+        assert_eq!(tracked_constants(&retired), tracked);
+        assert_eq!(bridge_status(&retired).2, None);
+        // A cache written for the registered set, then the sense retired:
+        // stale in the other direction.
+        let exported = json!({"theorem": "BOTH",
+            "binders": [stating("T.Both", &["T.g1", "T.g2", "T.x"], &["T.g1", "T.g2", "T.x"])],
+            "result": item("T.C", &[]), "tracked_kinds": kinds});
+        bind_types::write(&checkout.0, &registered, &[exported]).unwrap();
+        assert_eq!(bridge_status(&registered).2, None);
+        assert_eq!(bridge_status(&retired).2, stale);
     }
 
     #[test]

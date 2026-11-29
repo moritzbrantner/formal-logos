@@ -1320,7 +1320,8 @@ counts even where a route fills the tagged binder with another sense
 checks only that both senses occur, not that the bridge relates them, so
 senses in unrelated conjuncts or under a negation pass. Direction and
 non-triviality stay with review. An entry with no fresh bound item is counted
-as unchecked. Only fresh cache entries are read, so run `bind-check` (or `bind-check --affected --base REV`) after `lake build`
+as unchecked, as is one whose `senses` were described for another set of
+active senses (a sense registered or retired since). Only fresh cache entries are read, so run `bind-check` (or `bind-check --affected --base REV`) after `lake build`
 first. With `--base`, it reports only the findings new since that revision:
 the corpus-wide findings minus those the same lints find on the base records
 (head rules on base data). No base cache exists offline, so the base run
