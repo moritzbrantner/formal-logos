@@ -164,7 +164,7 @@ impl<'a> Semantics<'a> {
         };
         let disambiguations = corpus.entries("disambiguations");
         let (index, _) = sense_index(disambiguations.iter().copied())?
-            .with_inclusions(root, disambiguations.iter().copied())?;
+            .with_inclusions(root, &disambiguations)?;
         let allowlist = load_sense_allowlist(root)?;
         let undeclared = senses_without_distinct_declaration(disambiguations.iter().copied())
             .into_iter()

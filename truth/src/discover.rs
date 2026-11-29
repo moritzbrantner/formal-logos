@@ -1173,7 +1173,7 @@ impl<'a> SenseCheck<'a> {
     pub fn new(root: &Path, corpus: &'a Corpus) -> Result<Self, String> {
         let disambiguations = corpus.entries("disambiguations");
         let (index, _) = senses::sense_index(disambiguations.iter().copied())?
-            .with_inclusions(root, disambiguations.iter().copied())?;
+            .with_inclusions(root, &disambiguations)?;
         let statements = corpus
             .records_by_id("statements")
             .map(|(id, r)| (id, &r.fields))

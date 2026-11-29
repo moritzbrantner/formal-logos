@@ -78,10 +78,11 @@ fn parameters(args: &Args, corpus: &truth::Corpus) -> Output {
 fn inclusions(args: &Args, corpus: &truth::Corpus) -> Output {
     use truth::senses::inclusions::{self as inc, FILE};
     let disambiguations = corpus.entries("disambiguations");
-    let input = inc::tool_input(disambiguations.iter().copied());
+    let statements = corpus.entries("statements");
+    let input = inc::tool_input(&disambiguations, &statements);
     let described = inc::run_tool(&args.root, &input).map_err(failure)?;
     let computed =
-        inc::build(&args.root, disambiguations.iter().copied(), &described).map_err(failure)?;
+        inc::build(&args.root, &disambiguations, &statements, &described).map_err(failure)?;
     let text = inc::render(&computed);
     let target = args.root.join(FILE);
     let stale = fs::read_to_string(&target).ok().as_deref() != Some(text.as_str());
@@ -89,21 +90,25 @@ fn inclusions(args: &Args, corpus: &truth::Corpus) -> Output {
         fs::write(&target, &text).map_err(|error| failure(format!("{FILE}: {error}")))?;
     }
     let pairs: usize = computed
+        .inclusions
         .values()
         .map(|inclusion| inclusion.reaches.len())
         .sum();
     let mut summary = format!(
-        "{} sense declaration(s) reach {pairs} other sense declaration(s) of their disambiguation",
-        computed.len()
+        "{} sense declaration(s) reach {pairs} other sense declaration(s) of their disambiguation; {} statement declaration(s) recorded",
+        computed.inclusions.len(),
+        computed.records.len()
     );
-    for (name, inclusion) in &computed {
+    for (name, inclusion) in &computed.inclusions {
         for reached in &inclusion.reaches {
             summary.push_str(&format!("\n  {name} ⊑ {reached}"));
         }
     }
     if stale && !args.write {
-        let message =
-            format!("{FILE} is stale; run `truth senses inclusions --write` after `lake build`");
+        let message = format!(
+            "{FILE} differs from what Lean reports; run `{}`",
+            inc::REGENERATE
+        );
         return Err(if args.machine {
             (1, json!({"code": "stale_inclusions", "message": message}))
         } else {
@@ -111,7 +116,8 @@ fn inclusions(args: &Args, corpus: &truth::Corpus) -> Output {
         });
     }
     Ok((
-        json!({"schema_version": 1, "declarations": computed.len(), "pairs": pairs,
+        json!({"schema_version": 1, "declarations": computed.inclusions.len(), "pairs": pairs,
+               "records": computed.records.len(),
                "changed": stale, "written": args.write && stale}),
         Some(summary),
     ))

@@ -260,29 +260,60 @@ pub(crate) struct SenseIndex {
     /// weaker one's ([`inclusions`]). Empty unless loaded with
     /// [`SenseIndex::with_inclusions`].
     pub(crate) includes: HashSet<(String, String)>,
+    /// Sense uuid -> its Lean declaration (with the inclusions).
+    pub(crate) declarations: HashMap<String, String>,
+    /// Statement declaration -> the sense declarations its type states
+    /// (`direct`) and states outside negative positions (`positive`).
+    pub(crate) record_reach: HashMap<String, (HashSet<String>, HashSet<String>)>,
 }
 
 impl SenseIndex {
-    /// The index with the fresh inclusions of the committed
+    /// The index with the fresh data of the committed
     /// `corpus/sense-inclusions.json` at `root`; also returns the stale
-    /// entries that were ignored.
-    pub(crate) fn with_inclusions<'a>(
+    /// entries, which are ignored.
+    pub(crate) fn with_inclusions(
         mut self,
         root: &Path,
-        disambiguations: impl IntoIterator<Item = &'a Entry> + Clone,
-    ) -> Result<(Self, Vec<String>), String> {
+        disambiguations: &[&Entry],
+    ) -> Result<(Self, Vec<inclusions::Stale>), String> {
         let loaded = inclusions::load(root, disambiguations)?;
         self.includes = loaded.edges;
+        self.declarations = loaded.declarations;
+        self.record_reach = loaded.records;
         Ok((self, loaded.stale))
     }
 
-    /// Whether `sense` is only an unfolding of another sense among `senses`:
-    /// some other sense there includes it, and it does not include that one.
-    fn derived(&self, sense: &str, senses: &BTreeSet<String>) -> bool {
+    /// Copies the inclusion data of `other`.
+    pub(crate) fn inclusions_from(&mut self, other: &SenseIndex) {
+        self.includes = other.includes.clone();
+        self.declarations = other.declarations.clone();
+        self.record_reach = other.record_reach.clone();
+    }
+
+    /// Whether `sense`, linked by a record whose Lean declaration is
+    /// `record` together with `senses`, is only an unfolding of another of
+    /// them (#2212). Lean must show that the record's type states an including
+    /// sense outside negative positions and does not state `sense` itself;
+    /// without that data (an argument, a statement without fresh data) no
+    /// sense is set aside.
+    fn derived(&self, sense: &str, senses: &BTreeSet<String>, record: Option<&str>) -> bool {
+        let Some((direct, positive)) = record.and_then(|decl| self.record_reach.get(decl)) else {
+            return false;
+        };
+        let Some(own) = self.declarations.get(sense) else {
+            return false;
+        };
+        if direct.contains(own) {
+            return false;
+        }
         senses.iter().any(|other| {
             other != sense
                 && self.includes.contains(&(other.clone(), sense.to_owned()))
                 && !self.includes.contains(&(sense.to_owned(), other.clone()))
+                && self
+                    .declarations
+                    .get(other)
+                    .is_some_and(|decl| positive.contains(decl))
         })
     }
 }
@@ -372,20 +403,23 @@ pub(crate) fn sense_index_activating<'a>(
     Ok(index)
 }
 
-/// The definition ids of the records an argument's senses are read from:
-/// the argument itself, then its conclusion, premise and commitment
-/// statements (each record separately).
+/// The records an argument's senses are read from, each with its Lean
+/// declaration and definition ids: the argument itself (no declaration),
+/// then its conclusion, premise and commitment statements.
 fn sense_records<'r>(
     argument: &'r Record,
     statements: &HashMap<&str, &'r Record>,
-) -> Vec<Vec<&'r str>> {
-    let mut records = vec![list(argument, "definition_ids")];
+) -> Vec<(Option<&'r str>, Vec<&'r str>)> {
+    let mut records = vec![(None, list(argument, "definition_ids"))];
     let ids = std::iter::once(text(argument, "conclusion_statement_id"))
         .chain(list(argument, "premise_statement_ids"))
         .chain(list(argument, "commitment_statement_ids"));
     for sid in ids {
         if let Some(statement) = statements.get(sid) {
-            records.push(list(statement, "definition_ids"));
+            records.push((
+                string(statement, "lean_declaration"),
+                list(statement, "definition_ids"),
+            ));
         }
     }
     records
@@ -416,7 +450,7 @@ pub(crate) fn argument_linked_term_senses(
     index: &SenseIndex,
 ) -> BTreeMap<String, BTreeSet<String>> {
     let mut used: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
-    for definitions in sense_records(argument, statements) {
+    for (_, definitions) in sense_records(argument, statements) {
         for (term, senses) in record_term_senses(&definitions, index) {
             used.entry(term).or_default().extend(senses);
         }
@@ -426,25 +460,26 @@ pub(crate) fn argument_linked_term_senses(
 
 /// The senses an argument uses, by term label: what the mixing rule judges.
 ///
-/// Definitional inclusion (#2212): a record (the argument or one of its
-/// statements) that links a sense A whose declaration reaches the declaration
-/// of another sense B of the term links B only as an unfolding of A ("Which
-/// senses a statement links", docs/corpus-model.md), so in that record B is
-/// not a use of its own. The argument uses B only when some record links B
-/// without a sense that includes it. A pure-A argument therefore uses A
-/// alone, while an argument with a premise or conclusion in B alone still
-/// uses both senses and needs a bridge in either direction.
+/// Definitional inclusion (#2212): a statement that links a sense A whose
+/// declaration reaches the declaration of another sense B of the term, and
+/// whose own Lean type states A outside negative positions but not B, links
+/// B only as an unfolding of A ("Which senses a statement links",
+/// docs/corpus-model.md), so B is not a use of its own there. The argument
+/// uses B when some record links B otherwise. A pure-A argument therefore
+/// uses A alone, while an argument with a record in B (alone, stated
+/// directly, or linked without Lean data) still uses both senses and needs a
+/// bridge in either direction.
 pub(crate) fn argument_term_senses(
     argument: &Record,
     statements: &HashMap<&str, &Record>,
     index: &SenseIndex,
 ) -> BTreeMap<String, BTreeSet<String>> {
     let mut used: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
-    for definitions in sense_records(argument, statements) {
+    for (record, definitions) in sense_records(argument, statements) {
         for (term, senses) in record_term_senses(&definitions, index) {
             let own = senses
                 .iter()
-                .filter(|sense| !index.derived(sense, &senses))
+                .filter(|sense| !index.derived(sense, &senses, record))
                 .cloned()
                 .collect::<Vec<_>>();
             used.entry(term).or_default().extend(own);
@@ -691,8 +726,9 @@ pub struct Retired {
 /// (#2212); fails on an inconsistent sense index.
 pub fn report(root: &Path, corpus: &Corpus) -> Result<Report, String> {
     let disambiguations = corpus.entries("disambiguations");
-    let (index, stale_inclusions) = sense_index(disambiguations.iter().copied())?
-        .with_inclusions(root, disambiguations.iter().copied())?;
+    let (index, stale) =
+        sense_index(disambiguations.iter().copied())?.with_inclusions(root, &disambiguations)?;
+    let stale_inclusions: Vec<String> = stale.iter().map(ToString::to_string).collect();
     let statements: HashMap<&str, &Record> = corpus
         .records("statements")
         .into_iter()
@@ -732,7 +768,7 @@ pub fn report(root: &Path, corpus: &Corpus) -> Result<Report, String> {
                 .and_then(Value::as_str)
                 .unwrap_or_default();
             let mut activated = sense_index_activating(disambiguations.iter().copied(), Some(id))?;
-            activated.includes = index.includes.clone();
+            activated.inclusions_from(&index);
             let would_mix: BTreeSet<String> =
                 mixing_in(corpus.entries("arguments"), &statements, &activated)
                     .into_iter()

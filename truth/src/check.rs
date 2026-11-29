@@ -3044,8 +3044,14 @@ fn validate(
         validate_prose_ids(path, fields, &["resolution"], &citable)?;
         used_definitions.extend(senses);
     }
-    let (senses_index, _) =
-        sense_index(&disambiguations)?.with_inclusions(root, disambiguations.iter())?;
+    // Definitional sense inclusions (#2212): a stale entry would silently
+    // drop an inclusion and surface as a misleading mixing error, so it fails
+    // here and names the entry and the regeneration command.
+    let (senses_index, stale_inclusions) = sense_index(&disambiguations)?
+        .with_inclusions(root, &disambiguations.iter().collect::<Vec<_>>())?;
+    if !stale_inclusions.is_empty() {
+        return Err(crate::senses::inclusions::stale_error(&stale_inclusions));
+    }
     let sense_allowlist = load_sense_allowlist(root)?;
     validate_sense_declarations(&disambiguations, &sense_allowlist)?;
     crate::parameter_tags::validate(
@@ -4620,9 +4626,9 @@ fn validate_sense_declarations(disambiguations: &[Record], allowlist: &Allowlist
 
 /// Python `sense_mixing_warnings`: one summary of allowlisted mixing.
 fn sense_mixing_warnings(root: &Path, loaded: &Loaded) -> Vec<String> {
-    let Ok(Ok((index, stale))) = sense_index(&loaded.disambiguations)
-        .map(|index| index.with_inclusions(root, loaded.disambiguations.iter()))
-    else {
+    let Ok(Ok((index, _))) = sense_index(&loaded.disambiguations).map(|index| {
+        index.with_inclusions(root, &loaded.disambiguations.iter().collect::<Vec<_>>())
+    }) else {
         return Vec::new();
     };
     let statements = ids_of(&loaded.statements);
@@ -4634,15 +4640,6 @@ fn sense_mixing_warnings(root: &Path, loaded: &Loaded) -> Vec<String> {
         warnings.push(format!(
             "{} pre-existing argument(s) use several senses of one term without a sense bridge ({uses} term use(s), allowlisted in {SENSE_ALLOWLIST}; see docs/notes/sense-index-migration.md)",
             arguments.len()
-        ));
-    }
-    if !stale.is_empty() {
-        warnings.push(format!(
-            "{} entr{} of {} no longer match their Lean sources and are ignored (definitional sense inclusions, #2212); run `truth senses inclusions --write` after `lake build`: {}",
-            stale.len(),
-            if stale.len() == 1 { "y" } else { "ies" },
-            crate::senses::inclusions::FILE,
-            stale.join(", ")
         ));
     }
     let undeclared: HashSet<&str> = senses_without_distinct_declaration(&loaded.disambiguations)
