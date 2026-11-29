@@ -1,0 +1,10 @@
+{
+  "id": "6983863f-5dc6-450f-9a35-7083e4ede787",
+  "label": "cstit (technical)",
+  "lemma": "cstit",
+  "class": "technical",
+  "definition_ids": [
+    "c54f0922-eb5c-4abd-9bde-6586e4127424"
+  ],
+  "note": "The Chellas \"sees to it that\" operator of the STIT frame: Cstit g k p holds when p holds on every history in the agent's choice cell."
+}

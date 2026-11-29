@@ -1,0 +1,10 @@
+{
+  "id": "c7193d4c-8c40-486d-b791-eb798504c9f9",
+  "label": "script (ordinary)",
+  "lemma": "script",
+  "class": "ordinary",
+  "forms": [
+    "scripts"
+  ],
+  "gloss": "A program file, such as those in scripts/."
+}

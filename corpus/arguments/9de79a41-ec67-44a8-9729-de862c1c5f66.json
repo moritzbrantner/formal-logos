@@ -49,24 +49,6 @@
       "from": "2e064a7b-b29f-4f0b-8978-782674012d86",
       "to": "57356a7a-ed0a-478f-abfc-2d47dd631135",
       "statement_id": "df42581f-5fff-4b5f-8b40-6e16d2b890f2"
-    },
-    {
-      "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
-      "from": "9232f675-db0a-474c-9f00-d8e5aba69ef7",
-      "to": "556515c9-1fcc-4ea0-b85d-2a4cad7eff79",
-      "statement_id": "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"
-    },
-    {
-      "term": "WELL_FOUNDEDNESS_OF_THE_SELECTED_RELATION",
-      "from": "2f42c0e7-46ae-4e2b-9ac4-95dcb865da61",
-      "to": "f4609d52-a878-4d09-9af3-083b1945770c",
-      "statement_id": "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"
-    },
-    {
-      "term": "NONNECESSARY_VERSUS_CONTINGENT_ROOT",
-      "from": "cf6a8bb9-2a70-4e90-86bd-06f69106da2f",
-      "to": "9f9108e2-3cc3-45dd-be1d-d8fdaaced708",
-      "statement_id": "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"
     }
   ],
   "strong_version_needed": {

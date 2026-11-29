@@ -14,8 +14,7 @@
     "9146789d-5b36-572f-baa1-7eef28967793",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
-    "b242943a-34cc-582d-8c38-c1203b9d2c91",
-    "eb435c88-4b7f-57dc-9ff9-fd6c0f8ad22f"
+    "b242943a-34cc-582d-8c38-c1203b9d2c91"
   ],
   "disambiguation_ids": [
     "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
@@ -29,19 +28,6 @@
       "to": "57356a7a-ed0a-478f-abfc-2d47dd631135",
       "statement_id": "1f61f12c-2b5c-5871-bf56-03c65844ae30",
       "role": "premise"
-    },
-    {
-      "term": "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY",
-      "from": "57356a7a-ed0a-478f-abfc-2d47dd631135",
-      "to": "4b9ab1c9-8d94-412b-8cbf-466b445847cb",
-      "statement_id": "1f61f12c-2b5c-5871-bf56-03c65844ae30",
-      "role": "premise"
-    },
-    {
-      "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
-      "from": "9232f675-db0a-474c-9f00-d8e5aba69ef7",
-      "to": "556515c9-1fcc-4ea0-b85d-2a4cad7eff79",
-      "statement_id": "1f61f12c-2b5c-5871-bf56-03c65844ae30"
     }
   ]
 }

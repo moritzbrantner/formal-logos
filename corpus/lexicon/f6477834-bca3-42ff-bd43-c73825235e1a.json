@@ -1,0 +1,10 @@
+{
+  "id": "f6477834-bca3-42ff-bd43-c73825235e1a",
+  "label": "k-valid (technical)",
+  "lemma": "k-valid",
+  "class": "technical",
+  "definition_ids": [
+    "560fae51-532f-46d8-81e8-6f4386e10a34"
+  ],
+  "note": "Valid in every frame of the modal logic K (AllFrameKValidity, the NECESSARY_14 reading)."
+}

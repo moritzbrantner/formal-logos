@@ -324,6 +324,7 @@ public import TruthCore.Results.Causality.NecessarySupportPathConnection.Solutio
 public import TruthCore.Results.Causality.NecessaryWholeReplacement.Solution
 public import TruthCore.Results.Causality.NecessaryWitnessConnection.Solution
 public import TruthCore.Results.Causality.NonlimitingConcreteExistence.Solution
+public import TruthCore.Results.Causality.NonnecessaryRootContingency.Solution
 public import TruthCore.Results.Causality.OccamRegress.Solution
 public import TruthCore.Results.Causality.OccurrenceUnderivedEssence.Solution
 public import TruthCore.Results.Causality.OneDependenceOrder.Solution

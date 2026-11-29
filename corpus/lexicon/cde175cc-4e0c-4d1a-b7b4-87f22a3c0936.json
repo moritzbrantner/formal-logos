@@ -1,0 +1,7 @@
+{
+  "id": "cde175cc-4e0c-4d1a-b7b4-87f22a3c0936",
+  "label": "preflight (ordinary)",
+  "lemma": "preflight",
+  "class": "ordinary",
+  "gloss": "A check run before pushing (scripts/preflight.sh) or before a derivation (truth semantics preflight)."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "612c9b4d-dbd6-4c48-b0f6-fab3758bfe08",
+  "label": "subrelation (ordinary)",
+  "lemma": "subrelation",
+  "class": "ordinary",
+  "forms": [
+    "subrelations"
+  ],
+  "gloss": "A relation contained in another relation."
+}

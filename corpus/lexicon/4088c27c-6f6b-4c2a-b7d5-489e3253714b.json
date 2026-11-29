@@ -1,0 +1,7 @@
+{
+  "id": "4088c27c-6f6b-4c2a-b7d5-489e3253714b",
+  "label": "Duper (name)",
+  "lemma": "Duper",
+  "class": "name",
+  "gloss": "The Duper automated theorem prover for Lean, used by truth discover."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "3d064108-3771-4e19-add1-4cb7c2b5499c",
+  "label": "computational functionalism (technical)",
+  "lemma": "computational functionalism",
+  "class": "technical",
+  "definition_ids": [
+    "782834c1-4ddf-4fec-bef2-9380af4c914f"
+  ],
+  "note": "ProgramFixesUnderstanding: bearers with the same program understand the same contents."
+}

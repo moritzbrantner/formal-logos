@@ -1,0 +1,7 @@
+{
+  "id": "5e0a245b-0a79-4a73-a27b-6b8943dbf5a4",
+  "label": "materialization (ordinary)",
+  "lemma": "materialization",
+  "class": "ordinary",
+  "gloss": "Fetching and verifying source text (source_evidence.py materialize)."
+}

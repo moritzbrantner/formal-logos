@@ -1,0 +1,10 @@
+{
+  "id": "ffca8e51-175e-4666-9d74-c114b06da421",
+  "label": "exporter (ordinary)",
+  "lemma": "exporter",
+  "class": "ordinary",
+  "forms": [
+    "exporters"
+  ],
+  "gloss": "One that sends something out, as a net exporter that sends out more than it receives; also a tool that exports Lean declarations for an independent checker (the NanoDa exporter)."
+}
