@@ -6,5 +6,5 @@
   "forms": [
     "panels"
   ],
-  "gloss": "A finite group of cases, items or recipients examined together."
+  "gloss": "A group of cases, items, observers or recipients examined together; in an observation model, a family of observation points over an arbitrary (possibly infinite) index type."
 }
