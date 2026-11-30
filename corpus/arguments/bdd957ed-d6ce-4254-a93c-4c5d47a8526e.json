@@ -1,0 +1,22 @@
+{
+  "id": "bdd957ed-d6ce-4254-a93c-4c5d47a8526e",
+  "label": "Accessible function ancestry requires an exception to one coverage claim",
+  "premise_statement_ids": [
+    "a60f3f85-5abc-4524-a110-3214acfd576e"
+  ],
+  "conclusion_statement_id": "04f2c494-388b-4132-9de7-b6780c8f139b",
+  "inference_ids": [
+    "4811fcae-dd03-49b7-be11-272e991a6a40"
+  ],
+  "meaning": "A scoped application of the existing no-regress kernel, not a new metaphysical regress principle. One eligible accessible fact suffices. Neither coverage premise is independently endorsed; the controls preserve each escape and a strict acyclic nonaccessible history. No cognition or simplicity predicate occurs.",
+  "definition_ids": [
+    "317dc3dd-af75-4e12-aac4-3d2d1f987efa",
+    "5362e7ca-9237-4c73-ab4c-0778807a86ae",
+    "5501befb-8a07-4c82-bb25-54aa63274ed3",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "ec9c4809-3f7e-457d-a3d1-f3dbcb5dafde"
+  ],
+  "disambiguation_ids": [
+    "fa1b4a7d-32b4-4a33-bff8-5dd90ad342d0"
+  ]
+}

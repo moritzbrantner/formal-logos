@@ -1,0 +1,10 @@
+{
+  "id": "963995d4-371e-49b5-97ba-fa4b1fa71890",
+  "label": "Some token has the computed selected-history profile",
+  "paraphrase": "OPEN nonemptiness input for a supplied history: some generation token has a computed prior successful retention episode. This is witnessed by MechanismControl.history but is not asserted of every history.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.SomeSelected",
+  "definition_ids": [
+    "21d91875-505c-499c-a2c3-c502719f0eea",
+    "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b"
+  ]
+}

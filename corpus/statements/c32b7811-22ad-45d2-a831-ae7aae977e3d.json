@@ -1,0 +1,28 @@
+{
+  "id": "c32b7811-22ad-45d2-a831-ae7aae977e3d",
+  "label": "CONDITIONAL_OBLIGATION controls: strengthening, Chisholm, free choice, separated notions",
+  "paraphrase": "Analyst formulation, attribution deferred. Finite controls. (1) A successful, nonempty bare selection function on the four go/tell worlds is not choice-coherent: O(tell | ⊤) and P(go | ⊤) hold but O(tell | go) fails. (2) In the ordering profile strengthening the antecedent fails: O(tell | ⊤) but not O(tell | not-go). (3) Chisholm: O(go | ⊤), O(tell | go), O(not-tell | not-go) and actual not-going hold together, with no obligation to the impossible at ⊤ or at not-go and no O(tell | not-go). (4) The monadic rendering with factual detachment, O(go), O(go → tell), not-go → O(not-tell), not-go, has no model on any serial ideal frame. (5) Ross weakening holds; dual permission of tell-or-not-go holds without free choice. (6) An integer rank has no best world: selection is empty and the empty content is vacuously obligatory. (7) Two pro tanto standards favour going and not going; the all-things-considered standard requires going and not not-going; it is not binding because the authority flag is false; O(tell | ⊤) holds while actual duty in the not-going circumstances is not-telling, not telling.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.Controls",
+  "definition_ids": [
+    "ee06f89a-a75a-4e38-a9be-a291596bdac2",
+    "2faf7bd7-8295-42e7-a16f-79668fdcd989",
+    "e739d3d6-ae08-4aa2-8f15-29c21733f727",
+    "6ad41f99-4293-4dcb-aeea-fc5fbde951d4",
+    "a34adcec-4ca4-4c6b-8e06-478ad4431936",
+    "77252465-6c50-4b41-b24a-21c47ad8d949",
+    "17359485-fd4a-4c16-a88b-ac656c7bdede",
+    "f9b8d863-c44a-4628-8fdb-8ca8b2d1c3cf",
+    "ce5a97f3-ff62-4e94-902e-e52a54adc0c0",
+    "9ba6dae0-d7da-45c8-b4e4-2cc0422de484",
+    "ac8c1fd8-884f-5f95-8a3a-e25870b8a5bd"
+  ],
+  "disambiguation_ids": [
+    "cacdd6f5-a018-4d35-a409-f5dc0f61904e",
+    "8cf3d5d7-b9d9-4d92-a044-3a1a8dda6bd0"
+  ],
+  "connection_plan": {
+    "target_statement_id": "ec5817f6-7494-4e84-902d-a9e2beb71167",
+    "missing_bridge": "The same Grounds-to-dyadic adapter as for the core laws: the controls show that strengthening, factual detachment and authority are separate commitments a dyadic reading of the contrary-assertion norm must state.",
+    "blocker": "No adapter from the Veracity/Grounds signature to a dyadic carrier; the authority flag is primitive."
+  }
+}

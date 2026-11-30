@@ -1,0 +1,10 @@
+{
+  "id": "ac8590b4-de3a-4d5c-af3f-ed48c9c6bdca",
+  "label": "Computed reserve retention fixes the historical-profile conditions (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "9d547a72-aae1-4e44-85cc-7909088ac2b6",
+  "rule": "Unfold the existing filter and the successor recurrence, keeping token identity fixed",
+  "meaning": "Proves the actual law of this deterministic mechanism. It gives a positive prior presence/heredity/benefit account rather than assigning selectedness. The law is not an independent account of every function or mental content.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

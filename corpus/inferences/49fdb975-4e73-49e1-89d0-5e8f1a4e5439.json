@@ -1,0 +1,12 @@
+{
+  "id": "49fdb975-4e73-49e1-89d0-5e8f1a4e5439",
+  "label": "Finite-origin selected function has an acquisition boundary (inference)",
+  "input_statement_ids": [
+    "963995d4-371e-49b5-97ba-fa4b1fa71890"
+  ],
+  "output_statement_id": "33dea29a-be9e-47a5-a77b-0a944c888f14",
+  "rule": "Map retention ancestry to natural-number generation and reuse RootDescent.acc_exists_unmarked",
+  "meaning": "Nonempty selected history and its computed well-founded lineage yield an unselected parent of a selected child; the explicit link refutes universal backward transfer. The existing regress kernel is reused. The historical profile and reproductive relation are not pure perfection and total esse giving.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

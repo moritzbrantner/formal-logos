@@ -1,0 +1,9 @@
+{
+  "id": "f9b8d863-c44a-4628-8fdb-8ca8b2d1c3cf",
+  "label": "CONDITIONAL_OBLIGATION_4: all-things-considered O(A | C) under the atc standard",
+  "term": "conditional obligation (all-things-considered conditional obligation)",
+  "definition": "`AllThings N w C A := COught N.atc w C A`. The atc standard is a separate field of `NormProfile`; no field relates it to the pro tanto sources, the authority flag or the settled circumstances.",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.AllThings"
+}

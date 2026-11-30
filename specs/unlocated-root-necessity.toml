@@ -13,7 +13,6 @@ rule = "Select a root at the fixed recipient, then exclude contingency by the se
 meaning = "The selected bearer x is actual and CONCRETE_6 by an explicit premise. The fork and recipient-local denial of an injective regress use that same x and give an actual concrete root upstream of x. Excluded middle and the existing nonnecessity-to-contingency result turn any failure of the root's de re necessity into an actual contingent root. Such a root contradicts the existing contingent-grounding premise on the same Profile and world. The root itself witnesses concrete necessity at w and its accessible worlds. Unlocatedness is a property of the recovered witness in the supplied spacetime frame and is unused in the modal step. Regress denial is local to the selected recipient. The proof requires neither global well-foundedness nor an identification of grounding with causal or spatial relations."
 disambiguations = ["83264cf5-01fe-52fc-9a00-eeb024f6496e"]
 sense_bridges = [
-  { term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", role = "conclusion", statement_id = "STMT-NECESSARY-CONCRETE-AT" },
 ]
 axioms = []
 

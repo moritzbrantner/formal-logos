@@ -1,0 +1,9 @@
+{
+  "id": "f792419e-d74f-4bc8-9ce6-ff2a568e5cae",
+  "label": "CONDITIONAL_OBLIGATION_2: O(A | C) with existential import of a selected ideal C-world",
+  "term": "conditional obligation (dyadic ought, existential-import convention)",
+  "definition": "`COughtDefined I w C A := HasSelection I.select w C ∧ COught I w C A`. The undefined-when-empty variant: on empty selection it fails for every A.",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.COughtDefined"
+}

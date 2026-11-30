@@ -1,0 +1,9 @@
+{
+  "id": "5501befb-8a07-4c82-bb25-54aa63274ed3",
+  "label": "Historical grounding coverage of eligible functions",
+  "term": "historical grounding coverage of eligible functions",
+  "definition": "For every fact in the supplied Eligible class there is a fact in the supplied Output class that explains it at the same world. The intended history application is a successful earlier performance explaining acquisition of a later function. Applying this to every genuine function, including proposed intrinsic essential functions, is a substantive open coverage claim. Retrospective function attribution is not silently identical to the capacity or its first performance.",
+  "basis": "stipulative",
+  "note": "Analyst formulation; attribution deferred. See docs/notes/function-history-source-scope.md. Mechanism applicability, historical-function sufficiency and source-level cognitive transfer remain separate from checked consequence. No source claim or metaphysical coherence verdict is added.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.HistoricalCoverage"
+}

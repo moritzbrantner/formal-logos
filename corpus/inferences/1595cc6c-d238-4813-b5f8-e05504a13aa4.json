@@ -1,0 +1,13 @@
+{
+  "id": "1595cc6c-d238-4813-b5f8-e05504a13aa4",
+  "label": "Realism's TRUTH_APT_4 answer fails under the robust-only denial, by constructive proof",
+  "input_statement_ids": [
+    "d57dc81e-0720-4f36-a13c-40d951a96fe8",
+    "58e2c7be-0cbf-5483-aaf4-2ab4087ae49b"
+  ],
+  "output_statement_id": "39bcd47c-3bf5-5349-9392-f80527b5c8a0",
+  "rule": "constructive-proof",
+  "meaning": "Suppose every moral sentence is robustly truth-apt (TRUTH_APT_4). The Geach minor premise is moral, so it is robustly apt; the robust-only denial says it is not. So realism's robust answer fails.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "a60f3f85-5abc-4524-a110-3214acfd576e",
+  "label": "An eligible function is accessible in the alternating ancestry",
+  "paraphrase": "OPEN: one function in the fixed eligible class is accessible in the SAME world’s function-output-function ancestry. Neither global well-foundedness nor a substantive metaphysical grounding principle is silently supplied.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.AccessibleFunction",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "5362e7ca-9237-4c73-ab4c-0778807a86ae",
+    "317dc3dd-af75-4e12-aac4-3d2d1f987efa"
+  ]
+}
