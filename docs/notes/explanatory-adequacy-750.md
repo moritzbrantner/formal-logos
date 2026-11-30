@@ -2533,8 +2533,10 @@ remain open. Neither a causal stopping criterion nor bare necessity settles them
 ### Overall provisional judgment and discriminating next test
 
 Restricted bruteness survives this investigation. Its strongest positive grounds
-are a substantive dependence distinction, legitimate local explanatory scope,
-and direct or cumulative warrant for its restrictions. The new result weakens
+are a substantive dependence distinction and legitimate local explanatory scope.
+Like the necessary-source side, it needs a global restriction to exclude the
+copied interpretation, and the warrant for any specific restriction has not yet
+been identified (next test). The new result weakens
 only the inference from the specified local structure to global exclusion; it
 does not reduce the credibility of an independently warranted global constraint.
 The contrary positive case retains the unanswered inclusive actuality question

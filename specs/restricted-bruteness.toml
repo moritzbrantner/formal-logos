@@ -7,6 +7,7 @@ definitions = ["dd58c571-5951-421b-a120-601469e47493", "2e12a982-424b-4801-a094-
 [[statement]]
 id = "Component copying preserves local existence, causal relations and existence reasons"
 lean = "LocalPreservation"
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "e63036c5-d9c0-55d3-9704-e23efcbed127"]
 definitions = ["dd58c571-5951-421b-a120-601469e47493", "2e12a982-424b-4801-a094-358f38067734", "68e34e2e-5a11-43d2-9fe8-7db8e3a13278", "e7302a28-f9fc-4961-811f-bf58bd86c28d", "DEF-PSR-REASON", "DEF-PSR-EXISTENCE-FACT", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-ONTOLOGICAL-MODEL"]
 paraphrase = "For every supplied causality frame, reason interpretation and inhabited component-index type, simultaneous isolated copying preserves every encoded primitive within each component, its fixed world's accessibility and existence/presence profiles, each bearer's modal contingency and necessity, every embedded reason edge and existence of a reason. Factivity is preserved; the local contingent-existence PSR holds in the copied interpretation exactly when it holds in the original. The specified stronger brute-bearer predicate is likewise preserved. Cross-component frame edges are absent by construction. These are equations about formal interpretations. No global population law, metaphysical admission, adequacy or epistemic reliability is inferred."
 
@@ -24,6 +25,7 @@ description = "A structural diagnostic for 608a262d and its restricted-bruteness
 [[statement]]
 id = "Local component preservation leaves global brute and necessary uniqueness open"
 lean = "MultiplicityBoundary"
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "e63036c5-d9c0-55d3-9704-e23efcbed127"]
 definitions = ["dd58c571-5951-421b-a120-601469e47493", "2e12a982-424b-4801-a094-358f38067734", "68e34e2e-5a11-43d2-9fe8-7db8e3a13278", "8473d953-217a-4bc2-9a1c-3fe9ba7ed16e", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-MODAL-NECESSITY", "DEF-PSR-REASON", "DEF-CAUSE-OF-PERFECTION"]
 paraphrase = "For any shared frame and reason interpretation containing the existing brute-contingency rival at w, its two simultaneous copies have two distinct brute bearers and violate the whole-inventory at-most-one restriction. Independently, an actually existing necessary bearer gives two distinct actually existing necessary bearers in the copied interpretation. The existing brute-first/noReasons interpretation witnesses that the brute antecedent is satisfiable. That witness has no explanation tokens and is only a nonvacuity control. A rival that warrants a global uniqueness constraint may exclude the copied interpretation; no metaphysical admissibility, actual duplication, arbitrary-law freedom or skeptical consequence is proved."
 
@@ -48,7 +50,8 @@ object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
 note = "An exact comparison of reason coverage on the same world/frame data under an explicitly constructed larger carrier. It separates preservation of explanations from a global exclusion of brute alternatives; it is no implication to PSR and no metaphysical admission principle."
 
 [[relation]]
-id = "Component multiplicity tests the global boundary claimed by restricted bruteness"
+id = "c669277f-db54-420b-99c2-e00594ca1495"
+label = "Component multiplicity tests whether local structure granted a PSR denier fixes the whole inventory"
 subject_kind = "result"
 subject_id = "8b2f53c3-b43c-4899-9ed2-17231ace0625"
 predicate = "tests"
