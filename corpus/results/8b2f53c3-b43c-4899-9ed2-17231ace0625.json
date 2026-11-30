@@ -1,0 +1,11 @@
+{
+  "id": "8b2f53c3-b43c-4899-9ed2-17231ace0625",
+  "label": "Separate global uniqueness from laws preserved inside a causal component",
+  "argument_id": "262ba653-5670-41aa-90e5-177f5b74cbdb",
+  "challenge_module": "TruthCore.Results.Explanation.RestrictedBruteness.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RestrictedBruteness.Solution",
+  "theorem": "TruthCore.Results.Explanation.RestrictedBruteness.multiplicityBoundary",
+  "comparator_config": "results/8b2f53c3-b43c-4899-9ed2-17231ace0625/comparator.json",
+  "status": "solution-present",
+  "description": "Diagnostic, not rival defeat: the extension challenges a purported derivation of global exclusion from the specified local data alone. The strongest restricted rival can deny metaphysical admission of copies through a warranted global restriction. Necessary existence alone supplies no immunity from the same distinction. A universal-creator or unique-nature premise is global and is not among the preserved claims."
+}

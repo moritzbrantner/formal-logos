@@ -1,0 +1,9 @@
+{
+  "id": "2e12a982-424b-4801-a094-358f38067734",
+  "label": "Existence reasons copied within one fixed causal component",
+  "term": "component copying of existence reasons",
+  "definition": "copyReason sends each existing intrinsic or circumstance token about x to the same constructor about (x,i). copyExplains admits such a token for the existence of (y,j) exactly when i equals j and the original relation admits the corresponding token for y. Thus all original reason edges are preserved within a component and no cross-component explanatory token is introduced.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.RestrictedBruteness.copyExplains",
+  "note": "Uses the #312 Reason and ExistenceFact constructors (DEF-PSR-REASON and DEF-PSR-EXISTENCE-FACT), and the same frame through BruteContingencyParity.reasonModel. This is exact edge transport under an embedding, not an improvement of the original reason's adequacy, causal productivity or epistemic warrant. Sound retains only target-existence factivity. Intrinsic token is a constructor, not a proof of intrinsic intelligibility. No new explanatory primitive or source attribution."
+}

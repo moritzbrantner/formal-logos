@@ -1,0 +1,10 @@
+{
+  "id": "7dd84af9-2327-4f24-825e-54e687d5d5ec",
+  "label": "Preserve each causal component and its reasons under simultaneous isolated copying (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "f9cefbb7-d011-404c-a97e-9f05aafdba6e",
+  "rule": "Embed each bearer and reason at a fixed tag; project arbitrary copied reasons and same-tag causes",
+  "meaning": "The shared frame's fields reduce to their original interpretations on a fixed component. An arbitrary reason for a copied target projects to an original reason, and every original reason embeds. A distinct copied esse-cause must share the target's tag, so distinctness projects to the original carrier. These two witness correspondences preserve the local PSR and the stronger brute-bearer predicate. The supplied index witnesses nonempty copying. Different causal, motion and dependence senses are each preserved separately, never identified.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -13,6 +13,8 @@ public import TruthCore.Explanation.AnselmCommonSourceAudit
 public import TruthCore.Explanation.AnselmUltimateSource
 public import TruthCore.Explanation.AutonomousGroundConcrete
 public import TruthCore.Explanation.AutonomousGroundNecessity
+public import TruthCore.Explanation.B2GroundingActuality
+public import TruthCore.Explanation.B2IndependentReason
 public import TruthCore.Explanation.B2ReasonRelationUnpinned
 public import TruthCore.Explanation.BCCFDerivative
 public import TruthCore.Explanation.BinaryLaw
@@ -67,6 +69,7 @@ public import TruthCore.Explanation.PairedInterventions
 public import TruthCore.Explanation.PathRelocation
 public import TruthCore.Explanation.PopulationEntry
 public import TruthCore.Explanation.PriorityOmission
+public import TruthCore.Explanation.RestrictedBruteness
 public import TruthCore.Explanation.SelectionCoverageBoundary
 public import TruthCore.Explanation.StoppingPoints
 public import TruthCore.Explanation.TargetCopyExpansion

@@ -1,0 +1,10 @@
+{
+  "id": "76e74e22-54b6-44a3-8a29-5540807304ee",
+  "label": "Separate global uniqueness from laws preserved inside a causal component (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "07dcfeb7-3b0e-4f46-bde5-01a71d536927",
+  "rule": "Keep each witness at both Boolean tags; use their distinct tags against a global uniqueness demand",
+  "meaning": "The same contingent brute witness embeds at false and true with its original absence world, no distinct esse-cause and no reason. Product projection separates the two copies, contradicting AtMostOneBrute in that formal interpretation. The same embedding preserves actual existence and de re necessity for a necessary witness. Reuse the previously checked brute-first control to establish nonvacuity, not a second claimed model of the strongest rival. A global constraint need not be component-local, even if grounded in intrinsic nature.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

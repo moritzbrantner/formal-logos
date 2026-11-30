@@ -1,0 +1,10 @@
+{
+  "id": "b6ef1d54-4c6f-4502-8df6-31f9ab306661",
+  "label": "Grounding actuality characterization tests the actual-giver endpoint",
+  "subject_kind": "result",
+  "subject_id": "8158d1e1-ce9f-4cfa-90fd-2c7428c07706",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "2f9b4acb-4bd5-4adb-91ac-8935f46f2e69",
+  "note": "Exact characterization of the existentially quantified grounding bundle by the existing actual-giver endpoint, retaining frame, world and witness."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "1fb7e5bf-7062-442a-b1ab-0d47af5b02ad",
+  "label": "Reaching episode: earlier perception correctness, interruption and outcome",
+  "term": "reaching episode with interruption",
+  "definition": "Episode is a pair of stipulated Booleans: whether the earlier perception of the glass was correct and whether an intervening event interrupted the grasp. outcome is success exactly when the perception was correct and nothing interrupted. AnticipationCorrect (the prospective content that this interaction will succeed) is outcome = true; PerceptionCorrect (the earlier perceptual content) is the first Boolean. outcomeAndInterruption adds the interruption signal to the outcome; Uninterrupted is the subtype of episodes without interruption. ErrorLocusControls states which of these correctness conditions the given data classify exactly in the AdmitsCriterion sense.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.InteractiveErrorLocus.Episode",
+  "definition_ids": [
+    "a6e1ef95-8138-5cfc-8fe2-1202ba3b9a5c"
+  ],
+  "note": "Analyst formulation of the content/time distinction in Milkowski's interrupted-grasp example as discussed in docs/notes/interactivist-apprehension.md; attribution deferred. Correctness is supplied, not derived. It is a structural surrogate, not a cognitive subject, organism, account of apprehension or model of neural error detection."
+}

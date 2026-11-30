@@ -1,0 +1,30 @@
+{
+  "id": "2c560013-1b83-4d78-a180-dadce21f0c4f",
+  "label": "Preserve each causal component and its reasons under simultaneous isolated copying",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "f9cefbb7-d011-404c-a97e-9f05aafdba6e",
+  "inference_ids": [
+    "7dd84af9-2327-4f24-825e-54e687d5d5ec"
+  ],
+  "meaning": "The shared frame's fields reduce to their original interpretations on a fixed component. An arbitrary reason for a copied target projects to an original reason, and every original reason embeds. A distinct copied esse-cause must share the target's tag, so distinctness projects to the original carrier. These two witness correspondences preserve the local PSR and the stronger brute-bearer predicate. The supplied index witnesses nonempty copying. Different causal, motion and dependence senses are each preserved separately, never identified.",
+  "definition_ids": [
+    "158301bc-9585-4145-be60-34f08c9f922c",
+    "2e12a982-424b-4801-a094-358f38067734",
+    "68e34e2e-5a11-43d2-9fe8-7db8e3a13278",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "bf26b9b2-41ed-55b0-9557-dae90ab9b81f",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
+    "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
+    "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
+    "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
+    "dd58c571-5951-421b-a120-601469e47493",
+    "e7302a28-f9fc-4961-811f-bf58bd86c28d"
+  ],
+  "sense_mixing_control": true,
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b"
+  ]
+}

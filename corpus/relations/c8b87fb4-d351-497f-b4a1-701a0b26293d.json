@@ -1,0 +1,10 @@
+{
+  "id": "c8b87fb4-d351-497f-b4a1-701a0b26293d",
+  "label": "Component-copy preservation tests the local existence PSR without assuming recombination",
+  "subject_kind": "result",
+  "subject_id": "8e2fb1e7-1ae0-4c24-a9d6-239ecffba25a",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+  "note": "An exact comparison of reason coverage on the same world/frame data under an explicitly constructed larger carrier. It separates preservation of explanations from a global exclusion of brute alternatives; it is no implication to PSR and no metaphysical admission principle."
+}
