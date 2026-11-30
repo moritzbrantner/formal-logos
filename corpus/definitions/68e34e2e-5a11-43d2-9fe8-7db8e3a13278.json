@@ -1,0 +1,9 @@
+{
+  "id": "68e34e2e-5a11-43d2-9fe8-7db8e3a13278",
+  "label": "A specified contingent bearer with no distinct esse cause or existence reason",
+  "term": "specified brute contingent bearer",
+  "definition": "BruteBearer F ex w x exposes the witness of BruteContingentBeingAt F (reasonModel F ex) w: x exists at w and is absent at an accessible world, no distinct c causes its esse through F.CausesIn, and no #312 reason token explains its existence at w. This is the existing stronger rival's matrix, not the mere negation of universal reason coverage.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.RestrictedBruteness.BruteBearer",
+  "note": "Needed to compare the original witness with particular copied witnesses. ContingentAt uses DEF-KANT-MODAL-CONTINGENCY, the causal conjunct uses DEF-CAUSE-OF-PERFECTION at F.esse, and the reason conjunct uses DEF-PSR-REASON and DEF-PSR-EXISTENCE-FACT. Neither absent cause nor absent token entails the other. No axiom about metaphysical applicability is added. A necessary unreasoned being is not brute in this contingent sense. The registered prior control 4c79358e supplies a formal witness; actual foundational instantiation and adequate-explanation interpretation remain OPEN."
+}
