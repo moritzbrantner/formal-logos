@@ -78,8 +78,9 @@ two-fact episode model, the outcome alone exactly classifies the prospective
 anticipation but not the earlier perception's correctness; adding an
 interruption signal still leaves interrupted episodes unclassified, and only
 on uninterrupted episodes does the outcome classify the earlier perception.
-A content-specific error locus therefore needs data beyond the outcome and the
-bare fact of interruption, such as renewed perception after the interruption.
+A content-specific error locus in interrupted episodes therefore needs data
+beyond the outcome and the bare fact of interruption; which data would serve
+(renewed perception, for example) is not modelled here.
 
 Hacohen and Aizawa's [*Error detection is not necessary for representation*
 (2026)](https://onlinelibrary.wiley.com/doi/10.1111/mila.70011), §§2–3 and
@@ -220,8 +221,9 @@ criterion to the interruption example.
   (`Results.Causality.InteractiveErrorLocus.errorLocusControls`, added after the
   independent semantic challenge of 2026-11-30) checks the interruption example
   in a stipulated episode model: the outcome exactly classifies the prospective
-  anticipation, not the earlier perception; an interruption signal restores
-  exact classification only on uninterrupted episodes. It reuses `0590fe21` on
+  anticipation, not the earlier perception; the outcome with an interruption
+  signal still fails over all episodes, and the outcome classifies the earlier
+  perception exactly only on the uninterrupted episodes. It reuses `0590fe21` on
   named equal-data episodes and is placed as a topical `tests` diagnostic of
   `d1fb6414`, not a countermodel. Correctness is supplied; exact classification
   is not thereby made a condition of cognition, and no organism access, neural
