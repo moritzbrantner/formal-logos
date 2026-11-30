@@ -16,9 +16,12 @@ This investigates the constitution test left by
 #2249, #2258 and #2261. The baseline is
 `67f2469d72bee89aeadcdbd01da6dedaa7905ab4`. The
 [predecessor assessment](https://github.com/moritzbrantner/formal-logos/blob/6b16b242ad6f6df6e75c26edff732d9e6a2531cb/docs/notes/apprehension-and-emergence.md#reassessment-and-next-discriminating-test)
-is published but unmerged at this baseline. Its origin theorem is not a typed
-dependency of this main-based continuation. The present work reuses results
-already on main and changes an application judgment, not a theorem or definition.
+is published but unmerged at this baseline. The origin theorem proposed there
+(result `0c25cf5b` in PR #2301 at `6b16b242`) is not a typed dependency of this
+main-based continuation, and nothing here presupposes that #2301 merges first.
+The present work reuses results already on main, adds one small checked control
+of the error-locus distinction below, and changes an application judgment, not
+an existing theorem or definition.
 
 The strongest A4 retains its source-owned manifestation powers and non-composing
 intrinsic modes. This note concerns the proposed finite realization of cognition;
@@ -69,7 +72,14 @@ the strongest interactivist reply: if the represented content is the prospective
 course, an interruption can indeed falsify it. The glass example therefore does
 not refute the architecture. It challenges moving between initial-state content
 and a complete future anticipation without an argument. Richer observations may
-help locate the error; outcome failure alone need not do so.
+help locate the error; outcome failure alone need not do so. The checked
+[error-locus control](../../corpus/results/ebf85c01-e55f-4b3c-bb57-ff55183e369a.json) makes this exact: in a
+two-fact episode model, the outcome alone exactly classifies the prospective
+anticipation but not the earlier perception's correctness; adding an
+interruption signal still leaves interrupted episodes unclassified, and only
+on uninterrupted episodes does the outcome classify the earlier perception.
+A content-specific error locus therefore needs data beyond the outcome and the
+bare fact of interruption, such as renewed perception after the interruption.
 
 Hacohen and Aizawa's [*Error detection is not necessary for representation*
 (2026)](https://onlinelibrary.wiley.com/doi/10.1111/mila.70011), §§2–3 and
@@ -194,8 +204,9 @@ independent proofs of that interpretation.
 
 ## Exact formal reuse and its application boundary
 
-The checked results already separate the relevant claims; this investigation
-introduces no new logical theorem or finite interpretation.
+The checked results below separate the relevant claims; the only new formal
+item is the finite error-locus control, which applies the existing exact
+criterion to the interruption example.
 
 * [Exact correction criterion](../../corpus/results/CORRECTION-CRITERION-EXACT-FACTORIZATION.json)
   (`0590fe21`, `Results.Logic.CorrectionCriterion.characterization`) uses
@@ -204,8 +215,17 @@ introduces no new logical theorem or finite interpretation.
   is constant on situations with equal observations. This does not supply
   computability, organism access or apprehension. Applying it to a fixed
   truth-at-a-time claim requires a justified observation map and content
-  interpretation. The interruption example above is source-based analysis,
-  **not a newly checked model** of that application.
+  interpretation.
+* [Error-locus control](../../corpus/results/ebf85c01-e55f-4b3c-bb57-ff55183e369a.json)
+  (`Results.Causality.InteractiveErrorLocus.errorLocusControls`, added after the
+  independent semantic challenge of 2026-11-30) checks the interruption example
+  in a stipulated episode model: the outcome exactly classifies the prospective
+  anticipation, not the earlier perception; an interruption signal restores
+  exact classification only on uninterrupted episodes. It reuses `0590fe21` on
+  named equal-data episodes and is placed as a topical `tests` diagnostic of
+  `d1fb6414`, not a countermodel. Correctness is supplied; exact classification
+  is not thereby made a condition of cognition, and no organism access, neural
+  error detection or apprehension is modelled.
 * [Task controls](../../corpus/results/870e9a57-bd71-4005-b944-f3624d501e15.json)
   already distinguish a task's coarse success condition from a finer condition,
   and show how enriching observations changes classification. Their coordinates
@@ -234,8 +254,8 @@ this does not establish an entirely noncognitive ultimate source.
 **Formalization boundary:** the new work concerns the applicability and warrant
 of a published constitutive identification and empirical interpretation.
 Registering an opaque claim that organization is understanding would only rename
-the disputed step. A further generic error classifier, reference control or A4
-model would duplicate the results above. A formal application becomes useful
+the disputed step. Beyond the error-locus control, a further generic error
+classifier, reference control or A4 model would duplicate the results above. A formal application becomes useful
 when a particular bearer, content, temporal scope and endogenous observation
 structure are independently specified. No new formal consequence is claimed in
 advance of that application.
@@ -316,8 +336,8 @@ The [owning attempt](../../corpus/attempts/a3c51dc3-e410-4d5a-9e3e-55e810ebf235.
 records this scoped successor assessment. It advances the candidate-selection
 part of the previous constitution test by evaluating this account's actual
 argument and evidence; it does not declare the worked-realization test complete.
-It preserves the predecessor's formal origin result and qualified overall
-comparison. Requiring an *uncontroversial* sufficiency
+It does not change the formal origin result proposed in #2301 or that
+investigation's qualified overall comparison. Requiring an *uncontroversial* sufficiency
 theorem would set the wrong warrant standard: the question is explanatory merit
 and defeaters, not unanimity.
 
@@ -327,7 +347,21 @@ extension, limited developmental evidence and a neural/component proposal are
 available. There is still no
 discriminating support here for either ultimate foundation over the other, and
 no discharge of an existing intellect-route premise. This is not a judgment of
-equal overall warrant across their other arguments.
+equal overall warrant across their other arguments. The provisional warrant of
+the preservation premise `191395d0` is unchanged: only the specificity of the
+recipient-side constitution candidate changed, and that candidate is
+incorporable by both foundations, so it does not discriminate between them.
+
+A naturalistic constitution of finite intellectual apprehension is also a direct
+rival to the q.75 non-organic-operation cluster:
+[`5c640570`](../../corpus/statements/q75-nonorganic-operation-attribution.json)
+(non-organic operation attribution),
+[`f2488429`](../../corpus/statements/organ-bodily-interference.json) (organ bodily
+interference) and
+[`5a8deceb`](../../corpus/statements/q75-intellect-weak-subsistence.json) (weak
+subsistence of the intellectual principle). This note audits only the
+source-intellect routes; the same candidate should be compared there at matching
+scope when that cluster is selected.
 
 Two specific applications remain open. First, connect an identified act of
 understanding to the proposed organization while fixing its owner, content, time
@@ -360,8 +394,8 @@ preservation and source-identification burdens; no additional equivalent premise
 is introduced here.
 
 The source discussions are traceable warrant research, not new source-attributed
-corpus claims. All formal dependencies retain their existing senses and
-certificates. The attempt and PR record the computed frontier effect, independent
+corpus claims. All reused formal dependencies retain their existing senses and
+certificates; the new error-locus control has its own. The attempt and PR record the computed frontier effect, independent
 semantic challenge and publication disposition separately from this philosophical
 assessment.
 

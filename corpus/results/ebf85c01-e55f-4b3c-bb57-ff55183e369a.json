@@ -1,0 +1,11 @@
+{
+  "id": "ebf85c01-e55f-4b3c-bb57-ff55183e369a",
+  "label": "Outcome data classify a failed grasp's anticipation but not its earlier perception",
+  "argument_id": "937d3e39-06d4-4b30-bc7c-0abf892a9826",
+  "challenge_module": "TruthCore.Results.Causality.InteractiveErrorLocus.Challenge",
+  "solution_module": "TruthCore.Results.Causality.InteractiveErrorLocus.Solution",
+  "theorem": "TruthCore.Results.Causality.InteractiveErrorLocus.errorLocusControls",
+  "comparator_config": "results/ebf85c01-e55f-4b3c-bb57-ff55183e369a/comparator.json",
+  "status": "solution-present",
+  "description": "Reuse CorrectionCriterion.characterization (result 0590fe21): two named episodes with the same failed outcome and contrary perceptual correctness falsify fiber invariance for the earlier perception under the outcome; two interrupted episodes with the same outcome and interruption signal do so under the enriched data. Explicit classifiers establish exact classification of the anticipation by the outcome and of the perception by the outcome on uninterrupted episodes. Supplied correctness is not justified by factorization."
+}

@@ -250,6 +250,7 @@ public import TruthCore.Results.Causality.IntellectualAppetite.Solution
 public import TruthCore.Results.Causality.IntellectualInclination.Solution
 public import TruthCore.Results.Causality.IntentionalExemplarExtension.Solution
 public import TruthCore.Results.Causality.IntentionalUnity.Solution
+public import TruthCore.Results.Causality.InteractiveErrorLocus.Solution
 public import TruthCore.Results.Causality.InterventionTransitivity.Solution
 public import TruthCore.Results.Causality.JointGroups.Solution
 public import TruthCore.Results.Causality.LifeBoundaryPotency.Solution

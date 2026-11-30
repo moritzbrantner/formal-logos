@@ -184,6 +184,7 @@ public import TruthCore.Causality.IntellectualAppetite
 public import TruthCore.Causality.IntellectualInclination
 public import TruthCore.Causality.IntentionalExemplarExtension
 public import TruthCore.Causality.IntentionalUnity
+public import TruthCore.Causality.InteractiveErrorLocus
 public import TruthCore.Causality.InterventionTransitivity
 public import TruthCore.Causality.JointGroups
 public import TruthCore.Causality.LifeBoundaryPotency
