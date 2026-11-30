@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.InteractiveErrorLocus.Challenge",
+  "solution_module": "TruthCore.Results.Causality.InteractiveErrorLocus.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.InteractiveErrorLocus.errorLocusControls"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

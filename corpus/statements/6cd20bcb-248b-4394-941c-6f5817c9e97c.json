@@ -1,0 +1,10 @@
+{
+  "id": "6cd20bcb-248b-4394-941c-6f5817c9e97c",
+  "label": "Outcome data classify a failed grasp's anticipation but not its earlier perception",
+  "paraphrase": "In a stipulated model of one reaching episode (two Booleans: earlier perception correct, interruption occurred; the grasp succeeds exactly when the perception was correct and nothing interrupted), the outcome alone exactly classifies the prospective anticipation that the interaction will succeed, but not the correctness of the earlier perception: a correct perception with an interruption and an incorrect perception without one share the failed outcome. Adding the interruption signal still does not classify the earlier perception over all episodes, because a correct and an incorrect perception both fail when interrupted. Restricted to uninterrupted episodes, the outcome alone classifies the earlier perception exactly. Correctness is supplied, not derived; nothing here is a cognitive subject, an account of apprehension or a model of neural error detection.",
+  "lean_declaration": "TruthCore.Causality.InteractiveErrorLocus.ErrorLocusControls",
+  "definition_ids": [
+    "1fb7e5bf-7062-442a-b1ab-0d47af5b02ad",
+    "a6e1ef95-8138-5cfc-8fe2-1202ba3b9a5c"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "823ed8cf-b0e7-4c16-896f-451654e72be0",
+  "label": "Worldwise sufficiency of a candidate existence-reason record",
+  "term": "worldwise sufficiency of a candidate existence-reason record",
+  "definition": "For one selected world, target individual and full JointGroups record, every accessible world in which all recorded contributors and enablers hold is a world in which that same individual exists. This is modal truth consequence of the whole antecedent, not an assertion of explanatory relevance, priority, productive contribution or complete metaphysical adequacy.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.IntrinsicReasonBoundary.WorldwiseSufficient",
+  "note": "Registers the existing analyst definition without changing it. The truth valuation and accessibility are supplied explicitly; they do not analyze why the antecedent explains its consequent. The finite B2 comparison keeps them fixed while varying CAUSE_2. No identification of modal sufficiency with adequate explanation is made."
+}
