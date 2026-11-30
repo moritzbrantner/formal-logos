@@ -19,8 +19,10 @@ the established grounding family's `Profile` rather than adding an unused
 frame or copying its primitives.
 
 The result supplies the unexcluded branch of the existing thinker-root
-investigation: under the selected cone's well-foundedness, actual cognition
-has an ancestor with no apprehending predecessor. That same bearer is either
+investigation: under accessibility of apprehending ground predecessors (a
+consequence of, and strictly weaker than, the selected cone's
+well-foundedness), actual cognition has an ancestor with no apprehending
+predecessor. That same bearer is either
 a selected-ground root or is grounded by nonapprehenders. The latter is a
 realization obligation, not a definition of strong emergence or a proof of
 inexplicability. Identity/reduction, whole-system realization, source-owned
@@ -65,11 +67,33 @@ def SelectedActualApprehender (m : Profile W B) (w : W)
 finite path of the SAME actual-concrete-ground relation at `w`. This permits
 nonapprehending grounds, does not deny a causal explanation, and is not the
 assertion that a noncognitive physical base fails to necessitate cognition.
-It also excludes a positive self-loop, should one be proposed; the result's
-well-foundedness independently precludes such a loop in the selected cone. -/
+It also excludes a positive self-loop, should one be proposed; either
+foundation premise of the origin results (selected-cone well-foundedness or the
+weaker apprehending-predecessor accessibility) precludes such a loop at the
+derived witness. -/
 def NoApprehendingPredecessor (m : Profile W B) (w : W)
     (F : Frame B α C K E) (x : B) : Prop :=
   ∀ y, Relation.TransGen (ActualConcreteGround m w) y x → ¬ Apprehender F y
+
+/-- `y` itself grasps some content and precedes `x` along a nonempty finite
+path of the SAME actual-concrete-ground relation at `w`. Unlike
+`ThinkingRootFork.ThinkerPredecessor`, distinctness is not required: an
+apprehending bearer on a positive ground cycle through itself is its own
+apprehending predecessor. Nonapprehending intermediate grounds are allowed. -/
+def ApprehendingPredecessor (m : Profile W B) (w : W)
+    (F : Frame B α C K E) (y x : B) : Prop :=
+  Apprehender F y ∧ Relation.TransGen (ActualConcreteGround m w) y x
+
+/-- OPEN foundation premise, weaker sibling of `ConeWellFounded`: the selected
+bearer is accessible under `ApprehendingPredecessor`, so there is no infinite
+descending chain, and hence no cycle, of apprehending actual-ground
+predecessors below it. Nonapprehending actual grounds are left unconstrained:
+they may regress without end or cycle among themselves. This premise concerns
+apprehenders only; it is not the well-foundedness of complete physical or
+metaphysical grounding below the bearer. -/
+def ApprehendingPredecessorAccessible (m : Profile W B) (w : W)
+    (F : Frame B α C K E) (selected : B) : Prop :=
+  Acc (ApprehendingPredecessor m w F) selected
 
 /-- Some actual concrete ancestor `x` itself understands the witnessed content
 and has no apprehending nonempty-path predecessor. The SAME `x` is either an
@@ -87,5 +111,40 @@ def ApprehensionOriginFork (m : Profile W B) (w : W)
   ∃ x content, Cone m w selected x ∧ UnderstandsIntrinsically F x content ∧
     NoApprehendingPredecessor m w F x ∧
     (ActualRoot m w x ∨ ∃ y, ActualConcreteGround m w y x)
+
+/-! ## Strictness control for the accessibility weakening
+
+One world and two concrete existing Booleans. `false` grounds every bearer,
+itself included; only `true` understands, and it has one content. The selected
+bearer `true` is an actual apprehender whose only ground is the nonapprehending
+`false`, so no apprehending predecessor lies below it. The selected cone still
+contains `false` with a ground self-loop, so the cone is not well-founded. This
+finite interpretation separates the two premises only; it is not a model of
+physical grounding, cognition or a real regress. -/
+
+namespace Control
+
+/-- The ground profile: `false` grounds every bearer at the single world. -/
+def profile : Profile Unit Bool where
+  ontic := ⟨⟨fun _ _ => True⟩, fun _ _ => True, fun _ _ _ => False⟩
+  concrete := fun _ => True
+  grounds := fun _ y _ => y = false
+
+/-- The understanding frame: only `true` grasps the one content. -/
+def frame : Frame Bool Unit Unit Unit Unit where
+  org := fun _ => ⟨Unit, ⟨fun _ _ => (), (), ∅⟩⟩
+  power := fun _ => ()
+  func := fun _ => ()
+  realizedIn := fun _ _ => False
+  Understands := fun x _ => x = true
+
+/-- The selected `true` is an actual apprehender, apprehending-predecessor
+accessibility holds at it, and its complete actual cone is not well-founded. -/
+def Strictness : Prop :=
+  SelectedActualApprehender profile () frame true ∧
+    ApprehendingPredecessorAccessible profile () frame true ∧
+    ¬ TruthCore.Causality.SelectedAncestry.ConeWellFounded profile () true
+
+end Control
 
 end TruthCore.Causality.ApprehensionOrigin

@@ -22,11 +22,13 @@ personal foundation and the strongest A4 remains underdetermined on this evidenc
 the positive explanandum and the rivals' explanatory obligations are more precise.
 
 The new formal contribution locates an apprehending ancestor with no apprehending
-strict predecessor, under well-foundedness of its complete actual grounding
-cone, and distinguishes
-its being a ground-root from its being grounded. It does not classify the second
-case as strong emergence, identify the root with God, or establish the relevant
-real-world well-foundedness. The source readings below assess the premise that
+strict predecessor and distinguishes its being a ground-root from its being
+grounded. Its weakest sufficient foundation premise is only that apprehending
+ground predecessors do not regress or cycle below the selected bearer;
+nonapprehending grounds may regress or cycle. Well-foundedness of the complete
+actual grounding cone is strictly stronger and not needed (see below). The
+result does not classify the second case as strong emergence, identify the root
+with God, or establish either foundation premise in the real world. The source readings below assess the premise that
 would exclude that second case. They are not further A4 consistency models.
 
 ## What is reused and what changes
@@ -59,6 +61,32 @@ recorded by result
 Its connection plan names the missing exclusion, source-identification and
 intellectual-capacity bridges to `29818edd`; it is not a support edge that
 discharges them.
+
+**Weakest sufficient foundation premise (repair, 2026-11-30).** The frozen
+result `0c25cf5b` assumes selected-cone well-foundedness
+[`1b1e3f09`](../../corpus/statements/1b1e3f09-f2e9-5949-9c3b-8f7fce26a403.json),
+but its minimal descent uses only apprehending ground predecessors. The
+[weaker sibling batch](../../specs/apprehension-origin-accessible.toml) states
+that weaker premise as
+[`78900de7`](../../corpus/statements/78900de7-0814-4a9a-9f57-c1450b3086ac.json)
+(`ApprehendingPredecessorAccessible`: accessibility of the selected bearer under
+"apprehends some content and precedes along a nonempty actual-ground path"),
+the apprehender analogue of the existing thinker-only accessibility premise.
+Result
+[`acae1d1f`](../../corpus/results/acae1d1f-7998-47e0-8dad-80eb4c3ead7a.json)
+derives the same conclusion `ad934e9e` from it. Result
+[`8d17f2a9`](../../corpus/results/8d17f2a9-f1ba-4b68-8a1a-7e8909fccd49.json)
+proves that `1b1e3f09` implies it for every understanding frame, registered as
+a `strengthens` relation, and the finite control
+[`e275041a`](../../corpus/results/e275041a-61da-4662-b2c6-a2a9d438eae1.json)
+shows the implication is strict: a self-grounded nonapprehender lies below an
+actual apprehender whose cone is therefore not well-founded, while no
+apprehending predecessor exists. The difference matters for warrant. Someone
+who doubts well-founded physical grounding (descending or cyclic dependence
+among noncognitive grounds) loses the stronger antecedent, but the origin fork
+remains available to anyone who denies only an infinite regress or cycle of
+apprehenders. The frozen `0c25cf5b` is kept unchanged and records in its
+argument why it retains the stronger premise.
 
 The primitive's actual application remains a philosophical obligation. Leaving
 it primitive prevents a disputed reduction from being built into a definition;
@@ -331,9 +359,12 @@ result or a demonstration that the assignment realizes genuine cognition,
 intellectual purity or total-esse preservation. The same signature leaves room
 for source capacity without exercise, confirming why the stated caveat matters.
 
-The review also retained a distinction between the new **full actual ancestor
-cone** assumption and the older, weaker thinker-only accessibility premise.
-Neither may be substituted for the other without a bridge. The original-versus-
+The review also retained a distinction between this result's **full actual
+ancestor cone** assumption and the older, weaker thinker-only accessibility
+premise. Neither may be substituted for the other without a bridge. A second
+independent challenge (2026-11-30) observed that the proof needs only the
+apprehender analogue of the weaker premise; the repair above adds that
+sibling route and the checked strength order. The original-versus-
 derived distinction, possible downstream interpretation, the separate total-esse
 application, and the absence of an existential God witness were checked against
 concrete countercases. The scoped comparative assessment and remaining test above

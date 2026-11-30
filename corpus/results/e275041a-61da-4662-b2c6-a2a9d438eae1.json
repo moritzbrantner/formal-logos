@@ -1,0 +1,11 @@
+{
+  "id": "e275041a-61da-4662-b2c6-a2a9d438eae1",
+  "label": "A self-grounded nonapprehender separates the two foundation premises",
+  "argument_id": "27c7ad65-bf62-42c7-b004-25c38ab7b71f",
+  "challenge_module": "TruthCore.Results.Causality.ApprehensionOriginAccessible.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ApprehensionOriginAccessible.Solution",
+  "theorem": "TruthCore.Results.Causality.ApprehensionOriginAccessible.strictness",
+  "comparator_config": "results/e275041a-61da-4662-b2c6-a2a9d438eae1/comparator.json",
+  "status": "solution-present",
+  "description": "Strictness control for selected-cone well-foundedness over apprehending-predecessor accessibility. Establishes no premise."
+}

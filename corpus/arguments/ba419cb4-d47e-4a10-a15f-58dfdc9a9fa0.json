@@ -10,7 +10,7 @@
   "inference_ids": [
     "d9282179-69f2-4cf6-ade7-8da280b74079"
   ],
-  "meaning": "Lift selected-cone well-foundedness to accessibility under the inherited actual-concrete-ground relation, then under its nonempty transitive closure. Use the existing minimality theorem on the actual apprehending members of that cone; the selected bearer witnesses nonemptiness. Reuse ThinkingRootFork's positive-path actuality and ancestry helpers to show that the terminal apprehender has no apprehending predecessor anywhere on such a path. Excluded middle on existence of an actual ground classifies this SAME apprehending bearer as selected-relation root or grounded terminal apprehender. The latter horn is retained, so no no-fresh-cognition principle, purity premise or hidden causal-adequacy bridge is assumed. The final content witness may differ from the initial content. Analyst reconstruction, attribution deferred; the real-world application premises and root-to-God connection remain OPEN.",
+  "meaning": "Lift selected-cone well-foundedness to accessibility under the inherited actual-concrete-ground relation, then under its nonempty transitive closure. Use the existing minimality theorem on the actual apprehending members of that cone; the selected bearer witnesses nonemptiness. Reuse ThinkingRootFork's positive-path actuality and ancestry helpers to show that the terminal apprehender has no apprehending predecessor anywhere on such a path. Excluded middle on existence of an actual ground classifies this SAME apprehending bearer as selected-relation root or grounded terminal apprehender. The latter horn is retained, so no no-fresh-cognition principle, purity premise or hidden causal-adequacy bridge is assumed. The final content witness may differ from the initial content. Sense use: the Cone conjunct of the conclusion is in WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_3; the NoApprehendingPredecessor conjunct quantifies over nonempty ActualConcreteGround paths, the strict part of the GroundAncestor relation (_1); the passage between them is the checked helper step that a strict path into a cone member starts at a cone member. Selected-cone well-foundedness is stronger than this proof needs: result apprehensionOriginOfAccessible derives the same conclusion from apprehending-predecessor accessibility, which the cone premise strictly entails. Analyst reconstruction, attribution deferred; the real-world application premises and root-to-God connection remain OPEN.",
   "definition_ids": [
     "593fa90b-2400-44ea-838c-f4d25a5d2fd5",
     "60cf069c-9263-431d-a343-f299b4146499",
@@ -37,6 +37,7 @@
     "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"
   ],
   "strong_version_needed": {
+    "1b1e3f09-f2e9-5949-9c3b-8f7fce26a403": "Not logically needed: retained only because this result's frozen Challenge states selected-cone well-foundedness. The sibling result apprehensionOriginOfAccessible derives the same conclusion from the strictly weaker apprehending-predecessor accessibility and is the weakest sufficient route (#1017).",
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "Minimal descent decides whether an actual apprehender has an apprehending nonempty-path predecessor; the final fork decides whether it has any actual concrete ground. These are outside LocalLogic's God-identity and esse-essence propositions."
   },
   "sense_bridges": [

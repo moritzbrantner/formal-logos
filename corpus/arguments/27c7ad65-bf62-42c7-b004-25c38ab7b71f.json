@@ -1,0 +1,19 @@
+{
+  "id": "27c7ad65-bf62-42c7-b004-25c38ab7b71f",
+  "label": "A self-grounded nonapprehender separates the two foundation premises",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "e2d93234-d4a9-4ec4-82ec-0bfdae06b022",
+  "inference_ids": [
+    "af61078b-1372-43f4-b1af-906525cbe4b0"
+  ],
+  "meaning": "In the finite control the selected apprehender has only a nonapprehending ground, so it has no apprehending predecessor and is accessible; the nonapprehending ground's self-loop lies in the selected cone, so the cone is not well-founded. The strengthening is strict. A structural interpretation only.",
+  "definition_ids": [
+    "2625e8f3-2d93-4c66-9cfd-81510c068e19",
+    "4a531959-03ed-481c-ba25-d8c26fd607c5",
+    "7b0fa9c6-f1fa-5b46-8a8b-31187fa3a28b",
+    "a5aead97-4f58-422e-ac1f-5a4c8ae66c94"
+  ],
+  "disambiguation_ids": [
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "64665a5e-234f-4192-a54b-7cc411338d02",
+  "label": "Locate an actual UNDERSTANDING_1 origin from apprehending-predecessor accessibility (inference)",
+  "input_statement_ids": [
+    "b701c31a-62da-463b-85d7-2c62305fe8fb",
+    "78900de7-0814-4a9a-9f57-c1450b3086ac",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "output_statement_id": "ad934e9e-e2f9-44bc-b7d8-5397879668d2",
+  "rule": "Minimal descent along apprehending ground predecessors, followed by a same-bearer root fork",
+  "meaning": "Weakest sufficient route to the origin fork (#1017). Apply the existing minimality theorem directly to accessibility under apprehending actual-ground predecessors, on the actual apprehending members of the selected cone; the selected bearer witnesses nonemptiness. An R-minimal member has no apprehending predecessor on any nonempty actual-ground path, because ThinkingRootFork's positive-path helpers place every such predecessor in the cone. Excluded middle on existence of an actual ground classifies this SAME bearer as selected-relation root or grounded terminal apprehender, retaining the grounded horn. Nonapprehending grounds below the selected bearer may regress or cycle; selected-cone well-foundedness is not assumed. Analyst reconstruction, attribution deferred; the application premises and root-to-God connection remain OPEN.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

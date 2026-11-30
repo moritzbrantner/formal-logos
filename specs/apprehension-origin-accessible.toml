@@ -1,0 +1,72 @@
+# Weakest sufficient foundation premise for the apprehension origin fork
+# (#1017; semantic challenge of PR 2301, P2-1). Analyst formulations,
+# attribution deferred. No premise is established. The frozen result 0c25cf5b
+# keeps its selected-cone premise; this batch adds the weaker sibling route,
+# the verified strong-to-weak implication and a strictness control.
+
+[batch]
+vocab = "TruthCore.Causality.ApprehensionOrigin"
+results = "TruthCore.Results.Causality.ApprehensionOriginAccessible"
+definitions = []
+disambiguations = []
+
+[[statement]]
+id = "The selected bearer is accessible under apprehending actual-ground predecessors"
+lean = "ApprehendingPredecessorAccessible"
+paraphrase = "OPEN analyst foundation premise, weaker sibling of selected-cone well-foundedness 1b1e3f09: the selected bearer is Acc-accessible under the relation 'y itself has UNDERSTANDING_1 of some content and precedes x along a nonempty finite actual-concrete-ground path at w'. So no infinite descending chain, and no cycle, of apprehending ground predecessors lies below it. Nonapprehending actual grounds are unconstrained: they may regress without end or cycle among themselves. It is not a claim about well-founded physical or metaphysical grounding below the bearer, and no real-world instance is established."
+definitions = ["4a531959-03ed-481c-ba25-d8c26fd607c5", "d81bce34-3a60-4a77-a5b8-5f58bed6f059", "a5aead97-4f58-422e-ac1f-5a4c8ae66c94", "60cf069c-9263-431d-a343-f299b4146499", "73eb4475-e00d-41bb-80d6-6656823d5b16", "a1b2e330-388f-4120-bc5c-969642317792"]
+disambiguations = ["c529e8d3-43e3-53a8-a82f-3955e9815265", "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"]
+
+[[statement]]
+id = "A self-grounded nonapprehender separates apprehender accessibility from cone well-foundedness"
+lean = "Control.Strictness"
+paraphrase = "In one finite interpretation (one world; two concrete existing Booleans; false grounds every bearer, itself included; only true understands its one content), the selected bearer true is an actual apprehender, it is accessible under apprehending actual-ground predecessors, and its complete actual grounding cone is not well-founded. This is a structural separation of the two premises only; it is not a model of physical grounding, cognition or a real regress, and it shows neither premise true or doubtful."
+definitions = ["2625e8f3-2d93-4c66-9cfd-81510c068e19", "4a531959-03ed-481c-ba25-d8c26fd607c5", "7b0fa9c6-f1fa-5b46-8a8b-31187fa3a28b", "a5aead97-4f58-422e-ac1f-5a4c8ae66c94"]
+disambiguations = ["c529e8d3-43e3-53a8-a82f-3955e9815265"]
+
+[[argument]]
+id = "Locate an actual UNDERSTANDING_1 origin from apprehending-predecessor accessibility"
+theorem = "apprehensionOriginOfAccessible"
+premises = ["b701c31a-62da-463b-85d7-2c62305fe8fb", "The selected bearer is accessible under apprehending actual-ground predecessors", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"]
+conclusion = "ad934e9e-e2f9-44bc-b7d8-5397879668d2"
+definitions = ["d81bce34-3a60-4a77-a5b8-5f58bed6f059", "4a531959-03ed-481c-ba25-d8c26fd607c5", "593fa90b-2400-44ea-838c-f4d25a5d2fd5", "79ad453a-c22f-48a9-b6df-ffa8e0a63c63", "a5aead97-4f58-422e-ac1f-5a4c8ae66c94", "60cf069c-9263-431d-a343-f299b4146499", "73eb4475-e00d-41bb-80d6-6656823d5b16", "a1b2e330-388f-4120-bc5c-969642317792", "9c6e4314-2e35-52ff-951e-db752a3c8ce2", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+disambiguations = ["c529e8d3-43e3-53a8-a82f-3955e9815265", "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"]
+rule = "Minimal descent along apprehending ground predecessors, followed by a same-bearer root fork"
+meaning = "Weakest sufficient route to the origin fork (#1017). Apply the existing minimality theorem directly to accessibility under apprehending actual-ground predecessors, on the actual apprehending members of the selected cone; the selected bearer witnesses nonemptiness. An R-minimal member has no apprehending predecessor on any nonempty actual-ground path, because ThinkingRootFork's positive-path helpers place every such predecessor in the cone. Excluded middle on existence of an actual ground classifies this SAME bearer as selected-relation root or grounded terminal apprehender, retaining the grounded horn. Nonapprehending grounds below the selected bearer may regress or cycle; selected-cone well-foundedness is not assumed. Analyst reconstruction, attribution deferred; the application premises and root-to-God connection remain OPEN."
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "Minimal descent decides whether an actual apprehender has an apprehending nonempty-path predecessor; the final fork decides whether it has any actual concrete ground. These are outside LocalLogic's God-identity and esse-essence propositions." }
+
+[[argument]]
+id = "Selected-cone well-foundedness entails apprehending-predecessor accessibility"
+theorem = "apprehendingAccessibleOfConeWellFounded"
+premises = ["1b1e3f09-f2e9-5949-9c3b-8f7fce26a403"]
+conclusion = "The selected bearer is accessible under apprehending actual-ground predecessors"
+weakening = true
+definitions = ["7b0fa9c6-f1fa-5b46-8a8b-31187fa3a28b", "9c6e4314-2e35-52ff-951e-db752a3c8ce2", "4a531959-03ed-481c-ba25-d8c26fd607c5", "d81bce34-3a60-4a77-a5b8-5f58bed6f059", "a1b2e330-388f-4120-bc5c-969642317792"]
+disambiguations = ["c529e8d3-43e3-53a8-a82f-3955e9815265"]
+axioms = []
+rule = "Every apprehending predecessor lies in the cone; restrict accessibility to a subrelation of the transitive closure"
+meaning = "Strength order registration: an apprehending actual-ground predecessor of the selected bearer is an actual concrete ground-ancestor, hence a cone member, so cone well-foundedness gives its accessibility under actual concrete grounding, hence under the transitive closure and under its apprehending subrelation. Holds for every understanding frame and needs no actuality of the selected bearer. Application only; it establishes neither statement."
+
+[[argument]]
+id = "A self-grounded nonapprehender separates the two foundation premises"
+theorem = "strictness"
+premises = []
+conclusion = "A self-grounded nonapprehender separates apprehender accessibility from cone well-foundedness"
+definitions = ["2625e8f3-2d93-4c66-9cfd-81510c068e19", "4a531959-03ed-481c-ba25-d8c26fd607c5", "7b0fa9c6-f1fa-5b46-8a8b-31187fa3a28b", "a5aead97-4f58-422e-ac1f-5a4c8ae66c94"]
+disambiguations = ["c529e8d3-43e3-53a8-a82f-3955e9815265"]
+axioms = []
+rule = "Finite check"
+meaning = "In the finite control the selected apprehender has only a nonapprehending ground, so it has no apprehending predecessor and is accessible; the nonapprehending ground's self-loop lies in the selected cone, so the cone is not well-founded. The strengthening is strict. A structural interpretation only."
+description = "Strictness control for selected-cone well-foundedness over apprehending-predecessor accessibility. Establishes no premise."
+
+[[relation]]
+id = "Selected-cone well-foundedness strengthens apprehending-predecessor accessibility"
+subject_kind = "statement"
+subject_id = "1b1e3f09-f2e9-5949-9c3b-8f7fce26a403"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "The selected bearer is accessible under apprehending actual-ground predecessors"
+verification_result_id = "Selected-cone well-foundedness entails apprehending-predecessor accessibility"
+strictness_result_id = "A self-grounded nonapprehender separates the two foundation premises"
+note = "Same Profile, world and selected bearer, for every understanding frame. The weak version constrains only descent through apprehending actual-ground predecessors, so nonapprehending grounds below the selected bearer may regress or cycle. Strict: the finite self-grounded-nonapprehender control satisfies the weak version and fails the strong one. No certified difference (#1598) is supplied. Neither statement is established by the relation."

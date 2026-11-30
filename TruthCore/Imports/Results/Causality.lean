@@ -23,6 +23,7 @@ public import TruthCore.Results.Causality.ActualizationConstituency.Solution
 public import TruthCore.Results.Causality.AncestorIndividuation.Solution
 public import TruthCore.Results.Causality.AppetiteStandard.Solution
 public import TruthCore.Results.Causality.ApprehensionOrigin.Solution
+public import TruthCore.Results.Causality.ApprehensionOriginAccessible.Solution
 public import TruthCore.Results.Causality.AristotelianRivalRefutations.Solution
 public import TruthCore.Results.Causality.AtomisticCausalSource.Solution
 public import TruthCore.Results.Causality.AtomisticNecessaryBeing.Solution

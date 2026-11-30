@@ -1,0 +1,15 @@
+{
+  "id": "e2d93234-d4a9-4ec4-82ec-0bfdae06b022",
+  "label": "A self-grounded nonapprehender separates apprehender accessibility from cone well-foundedness",
+  "paraphrase": "In one finite interpretation (one world; two concrete existing Booleans; false grounds every bearer, itself included; only true understands its one content), the selected bearer true is an actual apprehender, it is accessible under apprehending actual-ground predecessors, and its complete actual grounding cone is not well-founded. This is a structural separation of the two premises only; it is not a model of physical grounding, cognition or a real regress, and it shows neither premise true or doubtful.",
+  "lean_declaration": "TruthCore.Causality.ApprehensionOrigin.Control.Strictness",
+  "definition_ids": [
+    "2625e8f3-2d93-4c66-9cfd-81510c068e19",
+    "4a531959-03ed-481c-ba25-d8c26fd607c5",
+    "7b0fa9c6-f1fa-5b46-8a8b-31187fa3a28b",
+    "a5aead97-4f58-422e-ac1f-5a4c8ae66c94"
+  ],
+  "disambiguation_ids": [
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ]
+}
