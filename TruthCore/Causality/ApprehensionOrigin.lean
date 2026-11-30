@@ -127,7 +127,7 @@ namespace Control
 /-- The ground profile: `false` grounds every bearer at the single world. -/
 def profile : Profile Unit Bool where
   ontic := ⟨⟨fun _ _ => True⟩, fun _ _ => True, fun _ _ _ => False⟩
-  concrete := fun _ => True
+  concrete := fun _ => True  -- category-constant: intended (every bearer is concrete so that only grounding and understanding separate the two premises)
   grounds := fun _ y _ => y = false
 
 /-- The understanding frame: only `true` grasps the one content. -/
