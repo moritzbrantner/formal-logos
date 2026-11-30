@@ -2,9 +2,9 @@
   "id": "2f736415-02b1-4428-9572-61cd481de934",
   "label": "Bearer-real respect: acquiring r is a change in its bearer itself, not merely in something else",
   "term": "bearer-real respect (excludes Cambridge change)",
-  "definition": "`BearerReal r`: acquiring r is a change in its bearer itself, not merely a change in something else. Example: becoming hot; a body coming to a place (the moving body itself changes, though place is denominated from outside). Non-example (Cambridge change): Socrates becoming shorter than Theaetetus only because Theaetetus grows. Not the same as an intrinsic property: local motion counts as bearer-real. The named Lean declaration is a premise or definition that takes this primitive as a parameter, not a definition of it; the primitive has no declaration of its own.",
+  "definition": "`BearerReal r`: acquiring r is a change in its bearer itself, not merely a change in something else. Example: becoming hot; a body coming to a place (the moving body itself changes, though place is denominated from outside). Non-example (Cambridge change): Socrates becoming shorter than Theaetetus only because Theaetetus grows. Not the same as an intrinsic property: local motion counts as bearer-real. Its Lean declaration BearerRealRespect only names the supplied primitive BearerReal; the premises of the module (PresentPassageIsBeingMoved and its weak versions) take the primitive directly as a parameter.",
   "basis": "stipulative",
-  "lean_declaration": "TruthCore.Epistemology.VatRobustness.PresentPassageIsBeingMoved",
+  "lean_declaration": "TruthCore.Epistemology.VatRobustness.BearerRealRespect",
   "note": "Analyst formulation for the vat-robustness diagnostic (owner direction 2026-11-28, Lane 6), attribution deferred. See docs/notes/vat-robustness.md.",
   "formal_gap": {
     "kind": "primitive",

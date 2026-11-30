@@ -37,14 +37,7 @@
     "c529e8d3-43e3-53a8-a82f-3955e9815265",
     "83264cf5-01fe-52fc-9a00-eeb024f6496e"
   ],
-  "sense_bridges": [
-    {
-      "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
-    }
-  ],
+  "sense_bridges": [],
   "strong_version_needed": {
     "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21": "Not needed for this endpoint. This interface is retained for comparison with its original proof path; the weak version, the closed-collection condition (registered strengthens, strict by ClosedGroundingRoots Control.limitGrounder), suffices: ClosedGroundingRoots.underivedFromNecessityOfActualCoverageClosed proves the same endpoint from the same premises with it in place of well-founded actual grounding. That reduction establishes none of the remaining premises.",
     "b19ffd92-01bd-5c0b-9643-e7407137ea5e": "The proof uses the witness's concreteness (hc : m.concrete x), e.g. to place it among the actual concreta or in the concrete subtype ontic. The weak version NecessaryBeing m.ontic w (c778a6ca; backing result necessaryBearer drops the concreteness conjunct) gives only an existing necessary individual, possibly not concrete.",

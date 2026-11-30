@@ -1,0 +1,9 @@
+{
+  "id": "77252465-6c50-4b41-b24a-21c47ad8d949",
+  "label": "Normative profile: separate pro tanto, atc, authority, circumstance and feasibility fields",
+  "term": "normative profile with separate pro tanto, atc, authority, circumstances and feasibility fields",
+  "definition": "`NormProfile W ι` has fields `source : ι → Ideality W`, `atc`, `authoritative : Prop`, `circumstances : W → Set W`, `feasible : Frame W`. Ideal (selected), feasible (`feasible`) and actual (the evaluation world) are kept distinct. Open commitment: no aggregation relates the pro tanto sources to the atc standard, so the atc standard may favour what every source disfavours; pro tanto conflict without atc conflict is a model fact, not a weighing result.",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.NormProfile"
+}

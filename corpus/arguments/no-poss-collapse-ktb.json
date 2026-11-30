@@ -10,7 +10,7 @@
   "inference_ids": [
     "184ba503-48d2-5946-b636-ce665c63ff11"
   ],
-  "meaning": "KTB reading of NECESSARY_2 (only its symmetry is used). The OPEN B schema gives symmetry of the route's frame by the B correspondence of the convergence certificate (MODAL-HIJK-CONVERGENCE-CERTIFICATE); by the verified B law (MODAL-B-LAWS) collapse at an accessible world then propagates back to w, which NO-COLLAPSE-K excludes. Without the B schema the rival and the node hold together (step frame); without the node the rival holds. Reconciled interface: closed modal laws and correspondence certificates are imported and applied as verified theorems, not retained as assumptions; only the displayed node and frame schemas remain premises. The schema premise explicitly uses the modal fixture frame (NECESSARY_11) of the same Ontic whose individual box-existence is NECESSARY_2; this is the registered frame-to-individual semantic bridge, not an equivalence with a different metaphysical necessity.",
+  "meaning": "KTB reading of NECESSARY_2 (only its symmetry is used). The OPEN B schema gives symmetry of the route's frame by the B correspondence of the convergence certificate (MODAL-HIJK-CONVERGENCE-CERTIFICATE); by the verified B law (MODAL-B-LAWS) collapse at an accessible world then propagates back to w, which NO-COLLAPSE-K excludes. Without the B schema the rival and the node hold together (step frame); without the node the rival holds. Reconciled interface: closed modal laws and correspondence certificates are imported and applied as verified theorems, not retained as assumptions; only the displayed node and frame schemas remain premises. The schema premise states the frame box (NECESSARY_17) of the same Ontic whose individual box-existence is NECESSARY_2 (NecessaryAt is that box of one individual's existence, FrameBox.necessaryAt_iff); this is the registered frame-to-individual semantic bridge, not an equivalence with a different metaphysical necessity.",
   "definition_ids": [
     "008cb21a-256c-5a90-822c-acd4591d699a",
     "1b8baf77-84fa-5513-a138-7fa14840dd87",
@@ -34,7 +34,7 @@
   "sense_bridges": [
     {
       "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
+      "from": "0387096e-30de-4315-be9f-dbf84b5ee879",
       "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
       "statement_id": "98bede5a-c5ff-5c26-9af0-10d526d422e2"
     }

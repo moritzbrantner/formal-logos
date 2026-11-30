@@ -1,0 +1,11 @@
+{
+  "id": "34dda4ac-5504-4b22-ac8c-cbacbbc2e90e",
+  "label": "Computed reserve retention fixes the historical-profile conditions",
+  "argument_id": "40ba4c47-4ab4-42af-bc05-0ce6db37eb50",
+  "challenge_module": "TruthCore.Results.Causality.FunctionHistory.Challenge",
+  "solution_module": "TruthCore.Results.Causality.FunctionHistory.Solution",
+  "theorem": "TruthCore.Results.Causality.FunctionHistory.retentionLaws",
+  "comparator_config": "results/34dda4ac-5504-4b22-ac8c-cbacbbc2e90e/comparator.json",
+  "status": "solution-present",
+  "description": "Proves the actual law of this deterministic mechanism. It gives a positive prior presence/heredity/benefit account rather than assigning selectedness. The law is not an independent account of every function or mental content."
+}

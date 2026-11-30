@@ -26,7 +26,7 @@ disambiguations = ["DISAMB-NECESSARY"]
 id = "STMT-NECESSARY-ROOT-DE-DICTO-K"
 lean = "NecessaryRootDeDictoK"
 paraphrase = "Necessary-being node, de dicto K reading: there is an actual root n (concrete, existing at w, with no actual concrete ground) that is God, the one God (every God is n), and has the classical attributes, and at every world accessible from w something exists (box of 'there is an existent', actualist inner quantifier). Necessity is attached to the proposition, not to n."
-definitions = ["DEF-KANT-MODAL-NECESSITY", "DEF-MODAL-FIXTURE-FRAME", "DEF-NECESSARY-IN-SENSE"]
+definitions = ["DEF-KANT-MODAL-NECESSITY", "DEF-MODAL-FIXTURE-FRAME", "DEF-NECESSARY-IN-SENSE", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]
@@ -173,6 +173,7 @@ premises = ["STMT-NECESSARY-ROOT-BOX-K"]
 conclusion = "STMT-NECESSARY-ROOT-DE-DICTO-K"
 rule = "Existential introduction under the box"
 meaning = "Strength registration: de re box-existence of n implies de dicto 'necessarily something exists' (n witnesses at each accessible world). The converse fails (controls, universal two-world frame)."
+sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_2", to = "NECESSARY_17", statement_id = "STMT-NECESSARY-ROOT-DE-DICTO-K", role = "conclusion" }]
 
 [[argument]]
 id = "NECESSARY-ROOT-BOX-K-STRENGTHENS-TERTIA-VIA"
