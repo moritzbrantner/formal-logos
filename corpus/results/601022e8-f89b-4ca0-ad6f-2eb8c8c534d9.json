@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Causality.ThinkingRootForkStrength.thinkingGroundingOfAncestryGrounded",
   "comparator_config": "results/601022e8-f89b-4ca0-ad6f-2eb8c8c534d9/comparator.json",
   "status": "solution-present",
-  "description": "Strength order registration: grounding of every contingent actual concrete cone member of an occurring-thought bearer gives grounding of its contingent thinking cone members. Application only; it establishes neither statement. Strictness unverified (#1791)."
+  "description": "Strength order registration: grounding of every contingent actual concrete cone member of an occurring-thought bearer gives grounding of its contingent thinking cone members. Application only; it establishes neither statement. Strictness unverified (#1791). The premise is stated over the thinker-local scope (WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1) and the conclusion over a bearer's selected cone (_3); the proof passes between them by placing each cone member of a bearer in the thinker scope, the inclusion registered premise-free as result 415a6304 (BearerConesInThinkerScope), which the conclusion-role bridge _1 -> _3 records."
 }

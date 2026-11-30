@@ -74,7 +74,8 @@ such a bearer or a finite chain of actual concrete grounds leads from `x` to
 one. The generic `GroundAncestor` has no thinker in it, and
 `SelectedAncestry.Cone` is built on it too.
 
-Declared here, below the thinker-local vocabulary that quantifies over it, but
+Declared here, earlier in this file than the thinker-local vocabulary stated
+over it (and so imported by every module that uses that vocabulary), but
 under its registered name in `GlobalGroundingScope` (sense
 `WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1`), so the uuid-bound declaration is
 unchanged. `ThinkerAncestryGrounded`, `NecessaryConcreteAncestorOfThinker` and

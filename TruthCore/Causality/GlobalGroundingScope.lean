@@ -52,7 +52,8 @@ variable {W B Episode : Type}
 
 /-! `ThinkerGroundAncestor`, the thinker-local scope (sense _1, #2292), is
 declared in this namespace by `TruthCore.Causality.CogitoNecessaryConcrete`,
-below the thinker-local vocabulary that is stated over it (#2296). -/
+earlier in that file than the thinker-local vocabulary stated over it, which
+this module imports (#2296). -/
 
 /-- `ThinkerAncestryGrounded` is the anti-brute-root premise restricted to the
 thinker-local scope `ThinkerGroundAncestor`, and to nothing wider or narrower.
@@ -88,6 +89,27 @@ theorem thinkerGroundAncestor_iff_cone (m : Profile W B) (Occurs : Episode → P
     exact ⟨b, e, he, hb, hx, ha⟩
   · rintro ⟨b, e, he, hb, _, ha⟩
     exact ⟨b, e, he, hb, ha⟩
+
+/-- The one-way inclusion of the selected-cone scope in the thinker-local scope
+(#2296): every member of the selected cone of a bearer `b` of an occurring
+thought `e` is an actual concrete ground-ancestor of a thinker. No
+`ActualConcrete` side condition is needed in this direction. -/
+theorem thinkerGroundAncestor_of_cone {m : Profile W B} {Occurs : Episode → Prop}
+    {Bears : B → Episode → Prop} {w : W} {b : B} {e : Episode} {x : B}
+    (he : Occurs e) (hb : Bears b e) :
+    SelectedAncestry.Cone m w b x → ThinkerGroundAncestor m Occurs Bears w x :=
+  fun hx => ⟨b, e, he, hb, hx.2⟩
+
+/-- The selected cone (sense _3) of every bearer of an occurring thought lies
+in the thinker-local scope (sense _1) at `w`. This is the relation by which
+the thinker-local and cone-scoped Cogito arguments pass between the two scopes:
+restricting a thinker-scoped universal to a bearer's cone (`6903f415`) and
+placing a witness from a bearer's cone in the thinker scope (`a66aacdc`). The
+converse needs actual concreteness (`thinkerGroundAncestor_iff_cone`). -/
+def BearerConesInThinkerScope (m : Profile W B) (Occurs : Episode → Prop)
+    (Bears : B → Episode → Prop) (w : W) : Prop :=
+  ∀ b e x, Occurs e → Bears b e → SelectedAncestry.Cone m w b x →
+    ThinkerGroundAncestor m Occurs Bears w x
 
 /-- The global premises: the selected relation `grounds w` is well-founded over
 the whole candidate carrier, and every concretum that exists and is contingent

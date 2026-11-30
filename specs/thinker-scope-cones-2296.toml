@@ -1,0 +1,55 @@
+# #2296, semantic challenge P2-1 on PR #2313: the one-way inclusion of the
+# selected-cone scope (WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_3, Cone) in the
+# thinker-local scope (_1, ThinkerGroundAncestor). It is the verified relation
+# cited by the conclusion-role bridges of 6903f415 (_1 -> _3) and a66aacdc
+# (_3 -> _1); those arguments prove the step inside their own proofs and cannot
+# list it as a premise (their Challenges are frozen). Premise-free; placed by
+# `tests` links to the two arguments whose scope passage it certifies.
+# Analyst formulation, attribution deferred. No premise is established.
+
+[batch]
+vocab = "TruthCore.Causality.GlobalGroundingScope"
+results = "TruthCore.Results.Causality.ThinkerScopeCones"
+
+[[statement]]
+id = "The selected cone of every thought bearer lies in the thinker-local scope"
+lean = "BearerConesInThinkerScope"
+paraphrase = "Analyst formulation: for every bearer b of an occurring thought e at w, every member of b's selected actual concrete ground cone (WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_3) is an actual concrete ground-ancestor of a bearer of an occurring thought at w (the thinker-local scope, WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1). One-way: the converse holds only for actual concrete candidates (thinkerGroundAncestor_iff_cone). Nothing is said about any real grounding relation."
+definitions = ["c86cc1d1-c09f-5296-8ab9-2e5ddf217dce", "9c6e4314-2e35-52ff-951e-db752a3c8ce2"]
+disambiguations = ["c529e8d3-43e3-53a8-a82f-3955e9815265"]
+
+[[argument]]
+id = "Bearer cones lie in the thinker-local scope"
+theorem = "bearerConesInThinkerScope"
+premises = []
+conclusion = "The selected cone of every thought bearer lies in the thinker-local scope"
+axioms = []
+definitions = ["c86cc1d1-c09f-5296-8ab9-2e5ddf217dce", "9c6e4314-2e35-52ff-951e-db752a3c8ce2", "2665e6cb-6cec-4185-a290-ee7f37f662b3"]
+# The conclusion is itself the relation between the two scope senses (owner
+# decision 2026-11-08: an argument that derives such a relation declares its
+# conclusion as the bridge). It runs from the cone (_3) into the thinker scope (_1).
+sense_bridges = [
+  { term = "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT", from = "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_3", to = "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1", statement_id = "The selected cone of every thought bearer lies in the thinker-local scope", role = "conclusion" }
+]
+rule = "Unfold the selected cone to its ground-ancestry clause and take the bearer as the thinker witness"
+meaning = "Premise-free inclusion of scopes. Cone m w b x is ActualConcrete m w x together with GroundAncestor m w x b, and ThinkerGroundAncestor m Occurs Bears w x asks for some bearer of an occurring thought of which x is a ground-ancestor. For a bearer b of an occurring thought e, the cone member's ground-ancestry to b with the witnesses b and e gives the thinker-local scope (thinkerGroundAncestor_of_cone). The actual-concreteness clause of the cone is dropped; the converse inclusion needs it (thinkerGroundAncestor_iff_cone) and is not registered. This is the relation by which 6903f415 restricts the thinker-scoped anti-brute premise to a bearer's thinking cone members and a66aacdc places the cone root of the chosen bearer in the thinker scope; both proofs make that step themselves, and this result records it as a verified relation between WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_3 and WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1 for their conclusion-role bridges. It establishes no premise and asserts nothing about any real grounding relation. Analyst formulation; attribution deferred."
+
+[[relation]]
+id = "Bearer cone inclusion tests the contingent-thinking-cone weakening"
+label = "Bearer cone inclusion tests the contingent-thinking-cone weakening"
+subject_kind = "result"
+subject_id = "Bearer cones lie in the thinker-local scope"
+predicate = "tests"
+object_kind = "argument"
+object_id = "6903f415-7027-45b9-949b-01bdb5276b05"
+note = "Certifies, premise-free, the scope step of 6903f415: a thinking cone member of a bearer lies in ThinkerGroundAncestor, so the thinker-scoped ThinkerAncestryGrounded (_1) applies to it and yields the cone-scoped conclusion (_3). This is the relation its conclusion-role bridge _1 -> _3 records."
+
+[[relation]]
+id = "Bearer cone inclusion tests the literal thinking-root fork"
+label = "Bearer cone inclusion tests the literal thinking-root fork"
+subject_kind = "result"
+subject_id = "Bearer cones lie in the thinker-local scope"
+predicate = "tests"
+object_kind = "argument"
+object_id = "a66aacdc-fe5b-4fc2-a6d3-00c639cbb6f4"
+note = "Certifies, premise-free, the scope step of a66aacdc: the necessary thinking root found in the cone of the chosen bearer (_3 premises) lies in ThinkerGroundAncestor, which the conclusion b401eca0 states (_1). This is the relation its conclusion-role bridge _3 -> _1 records."

@@ -1,0 +1,10 @@
+{
+  "id": "6e049fd3-7f4f-4d83-9f34-bb3884d10a69",
+  "label": "Bearer cone inclusion tests the contingent-thinking-cone weakening",
+  "subject_kind": "result",
+  "subject_id": "415a6304-28aa-4ad0-828f-9a947c740ce3",
+  "predicate": "tests",
+  "object_kind": "argument",
+  "object_id": "6903f415-7027-45b9-949b-01bdb5276b05",
+  "note": "Certifies, premise-free, the scope step of 6903f415: a thinking cone member of a bearer lies in ThinkerGroundAncestor, so the thinker-scoped ThinkerAncestryGrounded (_1) applies to it and yields the cone-scoped conclusion (_3). This is the relation its conclusion-role bridge _1 -> _3 records."
+}
