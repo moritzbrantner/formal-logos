@@ -8164,6 +8164,12 @@ two ways:
   transfer;
 - an independent test of the possible-intellect account.
 
+*Forward pointer (2026-11-30).* Both tests have since been run, and the
+sentence above that the corpus records no argument either way on self-aboutness
+is out of date. See the
+[updated provisional verdict](self-apprehension-and-reception.md#updated-provisional-verdict-on-44e39691-2026-11-30)
+(#2299), which replaces this parity verdict for `44e39691`.
+
 ### C. Immutability versus tensed knowing
 
 `tensedOmniscienceExcludesImmutability` (Lean-only) proves the core. Suppose a
@@ -8340,7 +8346,8 @@ price with the personal root.
   ORIGINAL_FINALITY_2. It gives ORIGINAL_FINALITY_2 itself only against an
   ORIGINAL_FINALITY_1 background (A5).
 - The A6 route is a conditional reformulation, not added support.
-- `44e39691` stays at parity on the reception fork.
+- `44e39691` stays at parity on the reception fork (revised 2026-11-30;
+  see the forward pointer in §B above).
 - The classical selection carries the extrinsic-decree price (shared with lane
   E, counted once) and, with the axiarchic rival, the no-best price.
 

@@ -22,24 +22,36 @@ intellectual act involves receptive dependence. Neither shortcut settles
 purity or the source's possession of intellectual perfection.
 
 The positive rationale for purity survives: actual grasp is distinguishable
-from acquiring it, correcting an error or conducting a search. The outstanding
-step is to show that the positive content of grasp has a real realization
-without the receptive conditions excluded by `Pure`, and that the adequate
-source possesses that perfection. This note supplies a warrant assessment and
-exact formal reuse, not a new proof of either claim.
+from acquiring it, correcting an error or conducting a search. `44e39691` may
+be held directly on that prima facie rationale; an argument would add support
+without being a precondition of holding it. What would *establish* purity,
+beyond that direct option, is a showing that the positive content of grasp has
+a real realization without the receptive conditions excluded by `Pure` (see
+[which reception `Pure` excludes](#which-reception-pure-excludes)). Whether the
+adequate source possesses that perfection is a further question carried by the
+route's other premises. This note supplies a warrant assessment and exact
+formal reuse, not a proof of either claim; the updated provisional verdict is
+[below](#updated-provisional-verdict-on-44e39691-2026-11-30).
 
-The strongest A4 account retains non-composing intrinsic modes. No argument
-here excludes them by simplicity. The will-versus-chance stop is unchanged.
-Concurrent investigations are neither imported nor reconciled.
+The strongest [A4 account](causal-perfection-transfer.md#a-the-rivals-positive-account-on-matched-carriers)
+retains [non-composing intrinsic modes](causal-perfection-transfer.md#same-demand-different-proposed-payments).
+No argument here excludes them by simplicity. The
+[will-versus-chance stop](will-versus-chance.md#5-what-discriminates-will-from-chance)
+is unchanged.
+
+Related investigations are cross-linked, not reconciled.
+[#2301](https://github.com/moritzbrantner/formal-logos/pull/2301)
+(`apprehension-and-emergence.md`) also finds the personal-versus-A4 comparison
+underdetermined; its section "Pure perfection and eminent possession" states
+the shared positive purity rationale and the symmetric burdens, which this note
+cites rather than repeats.
+[#2303](https://github.com/moritzbrantner/formal-logos/pull/2303)
+(`interactivist-apprehension.md`) assesses interactivist constitution. Its
+"novel reflective transfer" is transfer of learning to new cases; this note's
+"transfer" is inter-act content transfer into a reflective act. The two senses
+are different.
 
 ## Exact Lean reuse and its limits
-
-The relevant formal distinctions already exist. Retrieval inspected the
-purity dossier, related premises, brief, semantics, novelty and synthesis,
-then the actual declarations and bundles. The broad context command was
-terminated by the runtime; the corresponding argument, result, Challenge,
-Solution and definition records were inspected directly. No novelty conclusion
-is drawn from that retrieval limitation.
 
 In [WholePowerPerfection](../../TruthCore/Causality/WholePowerPerfection.lean),
 `WisdomSelfUnderstanding.IntrinsicSelfKnowledge` is exactly
@@ -199,8 +211,9 @@ The strongest reply remains substantive. Macdonald, pp.733–734 of the paper
 cited above, grants the consequence of Burge's single-act construal while
 disputing its uniqueness or superiority. Reflection on an antecedently present
 state and memory support distinct-act accounts; rational content matching can
-coexist with causal connection. Those cases do not by themselves establish
-compulsory mediation in the selected present construction.
+coexist with causal connection. Aquinas's account of human reflection
+(q.87 a.3, below) is also a distinct-act account. Those cases do not by
+themselves establish compulsory mediation in the selected present construction.
 
 **The condition of the whole act.** Aristotle, *De Anima* II.5,
 417a21–417b28, distinguishes acquiring knowledge from exercising it; exercise
@@ -213,10 +226,28 @@ from exercise, without making the possessed competence unreceived.
 Aquinas, *ST* I q.87 a.1, especially the body and ad 3, makes this human
 intellect cognizable through its actual operation and the species actualizing
 it. Article 2, body and ad 2–3, distinguishes the form **by which** the subject
-knows from an object known. Article 3, body and ad 2–3, distinguishes human
-reflection while rejecting the ordinary sensory-organ analogy. The account
-therefore concerns actualization of an intellectual capacity, not simply
-information passing between two events.
+knows from an object known. Article 3 bears on the same-act question in two
+ways:
+
+- *Human reflection: distinct acts.* The body orders human knowledge: first the
+  nature of a material thing, then the act by which it is known, and through
+  that act the intellect itself. Ad 2 states that the act whereby the intellect
+  understands a stone is distinct from the act whereby it understands that it
+  understands a stone. The intellect itself is known *through* its act, not
+  through a separate information donor. Ad 3 denies that the intellect
+  understands through an organ's material alteration, so the sensory model on
+  which one power perceives another's act does not carry over. This
+  distinct-act thesis therefore does not by itself impose an inter-act causal
+  transfer.
+- *The angel: one act.* The body says the angelic intellect "is not its own act
+  of understanding", unlike the divine intellect, yet understands its essence
+  and that it understands "by one and the same act". For Aquinas, then,
+  same-act self-knowledge occurs in an intellect that is not its own act. This
+  further supports the first finding: same-act immediacy does not establish
+  unreceivedness.
+
+The account therefore concerns actualization of an intellectual capacity, not
+simply information passing between two events.
 [Question 87](https://www.newadvent.org/summa/1087.htm).
 
 Deleting this subject's content-determining competence with no replacement
@@ -277,47 +308,127 @@ an independent passage from noncognitive actuality to intellect. The strongest
 A4 account must still explain the recipient's actual grasp; the intellectual
 account must identify that positive activity in its proposed source mode.
 This neither establishes `Pure wisdom` nor defeats it, and it yields no overall
-ranking of the two foundations. Successful grasp as a positive achievement was
+ranking of the two foundations; its bearing on the reception fork is stated in
+the [updated provisional verdict](#updated-provisional-verdict-on-44e39691-2026-11-30).
+Successful grasp as a positive achievement was
 already recorded in the
 [cogito investigation](cogito-esse-1113.md#direct-warrant-local-not-unrestricted-ontological-commitments);
 the contribution here is the more specific reception and actualizer test.
 
 ## Positive warrant and the strongest noncognitive reply
 
-The affirmative case should retain its strongest independent consideration.
-Understanding can be distinguished from the process of overcoming ignorance.
-What is cognitively successful is the subject's actual grasp of intelligible
-content; having been mistaken, learning through one sensory route, and taking
-time to search are not themselves that success. This gives a prima facie reason
-to investigate those features as limitations of a realization rather than as
-the positive intellectual content. It is a reason for the purity inquiry,
-not a derivation of `Pure wisdom`.
+The positive purity rationale (grasp is distinguishable from error, learning
+and temporal search) and the symmetric burdens are stated in
+[#2301](https://github.com/moritzbrantner/formal-logos/pull/2301)'s section
+"Pure perfection and eminent possession" and are not repeated here. In brief,
+A4 can grant genuine recipient understanding without reducing it to syntax,
+but must explain what in the recipient's supplied constitution makes the
+content actually grasped by this subject; an output specification or an
+asserted emergence law alone does not complete that explanation. The
+intellectual account must identify grasp in the source's proposed mode;
+calling that mode eminent does not answer it.
 
-The comparison with shape and metabolism explains the required discipline.
-In their ordinary selected senses, spatial shape requires spatial organization
-and metabolism requires material turnover; deleting those conditions deletes
-the selected determinations. The proposed intellectual content is grasp,
-without a specified acquisition mechanism. But the absence of a condition
-from this description does not establish its absence from every real
-realization. The question is constitutive dependence, not a verbal permission
-to subtract whatever prevents the desired conclusion. Increasingly successful
-finite cognition does not itself supply an unreceived limiting instance.
-
-The strongest A4 reply can grant genuine recipient understanding, including
-its subjective and normative character, while locating its realization in a
-recipient whose constitution the noncognitive source supplies. It need not
-reduce understanding to syntax or deny the first-person datum. Its positive
-burden is to explain what in that constitution or essential manifestation
-makes the content actually grasped by this subject. An output specification or
-an asserted emergence law alone does not complete that explanation. The
-intellectual account faces the corresponding burden of identifying grasp in
-the source's proposed mode; calling that mode eminent does not answer it.
+The realization standard applied to shape above adds one constraint (metabolism,
+which requires material turnover, behaves the same way). That grasp is
+described without an acquisition mechanism does not establish that every real
+realization lacks one. The question is constitutive dependence, not a verbal
+permission to subtract whatever prevents the desired conclusion. Increasingly
+successful finite cognition does not itself supply an unreceived limiting
+instance.
 
 This comparison finds no independently warranted source-intellect conclusion
 from self-knowledge alone. It also supplies no substantive refutation of
 causal adequacy as a primitive commitment, and no general parity ranking of
 the two foundations. A source's ability to produce understanding and its own
 possession of understanding remain different claims.
+
+## Which reception Pure excludes
+
+DEF-PURE-PERFECTION (`65e38ffa`) says only that a pure determination involves
+"no potency, limitation or reception"; `Pure` is a free parameter with no Lean
+declaration fixing the sense. The four senses this note separates map onto the
+existing records as follows.
+
+| Sense in this note | Existing record |
+| --- | --- |
+| 1. Inter-act content transfer (one cognitive event informing another) | Unencoded as reception. `ExerciseContribution.Step` and the `SuppliedInference.constitution` contributor path encode exercised contribution between events, not reception of a form or act. |
+| 2. Acquisition or learning (passage from potency) | `InPotency` (DEF-POTENCY `9f874532`, `AdoptedPotency.InPotency`): capacity without actually having, in the same respect. It encodes the prior state; the passage itself is unencoded. It falls under `Pure`'s "potency" clause. |
+| 3. Actualization of the whole act by a received competence or species | `ReceivedIn` (`cf4875cb`: a perfection had as received act in a receiving potency) and `ReceptivePotencyTo` (`a67e6214`: potency to an act the recipient may already have). Unlike `InPotency`, both allow the act to be actual (DISAMB `8bb31748`). |
+| 4. Source-supplied constitution (A4) | The giving side: `SuppliedInference.constitution` coverage and the efficient total giving of `191395d0`. Its recipient side is `ReceivedIn` only through the open premise `a9036c3c` (a perfection caused in another is received in it); DISAMB `5921354b` keeps giving and receiving apart. |
+
+This note reads the "reception" that `Pure` excludes as sense 3 taken
+constitutively: a determination is impure in this respect when every
+realization of it is had as act received in a receptive potency. A received
+finite realization does not by itself make the determination impure. The
+central finding is then exact. Burge's account removes sense 1 for the
+selected case; sense 3 remains for the human act; `Pure` concerns sense 3 at
+the scope of every realization.
+
+This reading is an analyst disambiguation of a stipulative definition, and it
+is recorded here in prose only. No inference on this route passes between the
+senses: `RootPerfectionIntellect` takes `Pure` as a free parameter, and no
+premise of `57d42ac6` relates `Pure` to `ReceivedIn`, `ReceptivePotencyTo` or
+the adopted `InPotency`. (`ReceptionLimitation.NonRecipientDeterminationsArePure`
+relates `Pure` to a recipient predicate elsewhere, as a separate open premise
+off this route.) A future bridge from `Pure` to one of these relations would
+need a reception-senses disambiguation record.
+
+## Updated provisional verdict on 44e39691 (2026-11-30)
+
+[causal-perfection-transfer.md §B](causal-perfection-transfer.md#b-the-reception-fork-as-a-reference-class-comparison)
+left `44e39691` at parity on the reception fork. It named two ways to break
+the parity. This note runs both.
+
+1. **Does self-aboutness need information transfer?** Not compulsorily, on
+   the recorded evidence. For the selected pure-cogito case, Burge's same-act
+   account is a positive, specified alternative to inter-act transfer.
+   Macdonald's distinct-act rival stays open for reflection on antecedent
+   states and for memory, but she does not show that every self-ascription is
+   mediated. Aquinas's human account (q.87 a.3 ad 2) is distinct-act without a
+   separate information donor. The causal criterion of content (§B,
+   candidate 3) therefore does not establish that self-aboutness requires
+   transfer. The same evidence does not show that self-apprehension is
+   unreceived either: Aquinas's angel has same-act self-knowledge in an
+   intellect that is not its own act. So the mode side's "no distinct object to
+   receive" consideration answers the transfer criterion for self-apprehension;
+   it does not prove purity.
+2. **The possible-intellect account, tested on its sources.** De Anima III.4–5,
+   ST I q.14 a.2 ad 2–3 and q.87 a.1 scope its receptive account to an
+   intellect that is sometimes in potency, and III.5 describes a productive
+   intellect as essentially actual. It supports receptive dependence of human
+   intellection, not reception in every realization of the determination.
+
+The constitutive side's remaining consideration is whole-act actualization: a
+human act of grasp depends on a competence or species that actualizes it. At
+the scope of human realizations, that is a substantive point. `44e39691` needs a different scope: purity concerns the determination,
+so an objection must show that every realization of it is receptive. The only
+recorded extension to that scope is the unrestricted enumerative rule, which
+`PurityCriteria.enumerativeRuleOvergeneralizes` refutes. No restricted
+criterion showing that actualization by a received competence belongs to grasp
+as such, rather than to its finite realization, is recorded. **No substantive
+objection to `Pure wisdom` survives at the scope `44e39691` needs.**
+
+**Verdict (provisional).** The reception fork no longer stands at parity; it
+tilts toward purity. `44e39691` remains a directly held premise on its prima
+facie rationale that grasp is distinct from acquisition, error and search.
+Arguments for it would add support but are not required for holding it, and
+the recorded objections fail at the required scope. This is a judgment of
+relative standing, not an establishment:
+
+- no argument here derives `Pure wisdom`;
+- no real unreceived realization of grasp is exhibited;
+- the absence of a surviving objection is no proof;
+- nothing follows about whether the source possesses wisdom (`d41af47e`, the
+  `191395d0` application, `d1fb6414` and `3b40009e` are unchanged).
+
+The verdict would be revised by any of the following:
+
+- a criterion, not reducible to the enumerative rule, showing that
+  actualization by a received competence or species belongs to grasp as such;
+- an argument with a specified mechanism that every self-ascription, the
+  same-act case included, needs inter-act mediation;
+- a showing that the positive content of grasp cannot be separated from the
+  receptive conditions of its realizations, so that the direct rationale fails.
 
 ## Exact blocker, route effect and reopening condition
 
@@ -328,7 +439,8 @@ above needs its independent `Has` realization condition. None is discharged
 by the source audit or the first-person case.
 
 The precise blocker is a warranted connection between actual subject-owned
-grasp and reception in the sense excluded by `Pure`. The current
+grasp and reception in the sense excluded by `Pure` (sense 3 of
+[the mapping above](#which-reception-pure-excludes)). The current
 `Apprehends`, `CanHaveForm` and `ExerciseContribution.Step` interfaces denote
 different things. Neither inserting an opaque `EpistemicallyImmediate`
 predicate nor declaring these relations equivalent would supply that
@@ -358,11 +470,3 @@ the reopening condition for this bounded approach, not an exhaustion of
 intellectual purity, the immateriality route or source preservation. Another
 same-owner circuit, a noesis switch, or self-verification truth-condition
 calculation would repeat completed work.
-
-The first assessment replaced the earlier unexamined possible-intellect and
-self-aboutness tests. The 2026-11-30 continuation additionally replaces its
-request for a particular reception case with the examined case, its own-form
-actualizer continuation and the reopening condition above. The prior
-mathematical results, broader purity comparison, other argument families and concurrent investigations
-retain their standings. Publication and check evidence are maintained in the
-owning attempt and PR.
