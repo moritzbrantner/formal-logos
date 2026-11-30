@@ -139,7 +139,8 @@ jobs:
           fi
       # Sense-index legacy allowlists may only shrink (#1233): a PR that adds an
       # entry fails; entries that no longer fail are listed for removal. A sense
-      # retired since the base must cite an issue or decision entry (#1376).
+      # retired since the base must cite an issue or decision entry (#1376); a
+      # sense uuid never changes its definition (retire and append, #2297).
       - name: Ratchet the sense-index allowlists
         if: github.event_name == 'pull_request'
         run: |
@@ -155,6 +156,14 @@ jobs:
               {
                 echo '### Newly retired senses (#1376; review like allowlist growth)'
                 grep '^newly retired sense:' "$RUNNER_TEMP/sense-ratchet.txt" | sed 's/^/- /'
+              } >> "$GITHUB_STEP_SUMMARY"
+            fi
+            # A declaration-only re-point (#2297) can remove mixings too: listed
+            # for review like a retirement, never counted as progress.
+            if grep -q '^re-pointed sense:' "$RUNNER_TEMP/sense-ratchet.txt"; then
+              {
+                echo '### Declaration-only sense re-points (#2297; listed for review, not progress)'
+                grep '^re-pointed sense:' "$RUNNER_TEMP/sense-ratchet.txt" | sed 's/^/- /'
               } >> "$GITHUB_STEP_SUMMARY"
             fi
             target/release/truth lexicon ratchet --base HEAD^1
