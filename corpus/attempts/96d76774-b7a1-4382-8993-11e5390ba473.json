@@ -1,0 +1,18 @@
+{
+  "id": "96d76774-b7a1-4382-8993-11e5390ba473",
+  "label": "Organizational closure and complete productive supply for one dependent",
+  "statement_ids": [
+    "20babef7-6ae7-4b48-b72a-f417e8e63136",
+    "e95c2bab-9020-5e61-bb10-34696fc01687"
+  ],
+  "date": "2026-11-30",
+  "kind": "reading",
+  "outcome": "succeeded",
+  "summary": "Compared the production and persistence of a living system with a full account of one dependent's existence. Biological constraints can contribute to one another's persistence while the system depends on external conditions. An independently defended process identity can make persistence of the process the existence of the selected organism through the interval. The same observations may describe the maintenance of a state on a different identity criterion. Compared constitutive completeness with productive sufficiency at the same scope. The Lean lemma full_supply_contributor_path preserves a finite path entirely in admitted contributor edges from a selected fully supplied target to a declared stop, provided every admitted group has a contributor. The zero-length case is allowed. Reused the original path proof, trap result and fixed-point controls. No philosophical premise is discharged. See docs/notes/explanatory-closure-745.md.",
+  "blocker": "An actual application needs a supported identity criterion for the selected dependent, evidence that the exercised contributors supply its very existence, and warrant that the stop is a concrete underived bearer in that relation. A holistic account must supply the same recipient's actuality without using that same actuality as an unexplained input. Available enablers and a constraint on possible configurations leave this open. The all-collections, contingent-grounding and modal support commitments are separate.",
+  "evidence": [
+    "PR-2304",
+    "e0907d07-1e34-54cb-b60a-7290cc11f397",
+    "f85ac952-c629-597c-b903-741815744b9a"
+  ]
+}
