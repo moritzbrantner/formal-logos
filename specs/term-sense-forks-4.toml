@@ -178,6 +178,9 @@ disambiguations = ["DISAMB-POTENCY-IN-SUBJECT-VS-IN-ANOTHER", "DISAMB-GOD"]
 [[argument]]
 id = "LIFE-BOUNDARY-POTENCY-THROUGH-ANOTHER"
 label = "MUTABLE_2: a life boundary requires potency, through another's power and a sense bridge"
+sense_bridges = [
+  { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_2", to = "IN_POTENCY_MUTABLE_1", statement_id = "138a151b-285a-5181-829b-5464968164ac" },
+]
 theorem = "lifeBoundaryPotencyThroughAnother"
 premises = ["STMT-LIFE-BOUNDARY-REQUIRES-POWER-IN-ANOTHER", "STMT-SUBJECT-OF-ANOTHERS-POWER-HAS-POTENCY"]
 conclusion = "STMT-LIFE-BOUNDARY-REQUIRES-POTENCY"
@@ -188,6 +191,10 @@ meaning = "MUTABLE_2 (THROUGH_ANOTHER) branch of the boundary use: whatever begi
 [[argument]]
 id = "LIFE-BOUNDARY-POTENCY-FROM-SOME-MUTABILITY"
 label = "MUTABLE_3: a life boundary requires potency, from mutability in some way and a sense bridge"
+sense_bridges = [
+  { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_2", to = "IN_POTENCY_MUTABLE_1", statement_id = "138a151b-285a-5181-829b-5464968164ac" },
+  { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_3", to = "IN_POTENCY_MUTABLE_1", statement_id = "138a151b-285a-5181-829b-5464968164ac" },
+]
 theorem = "lifeBoundaryPotencyFromSomeMutability"
 premises = ["STMT-LIFE-BOUNDARY-REQUIRES-SOME-MUTABILITY", "STMT-SUBJECT-OF-ANOTHERS-POWER-HAS-POTENCY"]
 conclusion = "STMT-LIFE-BOUNDARY-REQUIRES-POTENCY"
@@ -197,6 +204,9 @@ meaning = "MUTABLE_3 (IN_SOME_WAY) branch of the boundary use, the reading close
 [[argument]]
 id = "LIFE-BOUNDARY-SOME-MUTABILITY-FROM-SUBJECT"
 label = "Strength order: the MUTABLE_1 boundary statement implies the MUTABLE_3 one"
+sense_bridges = [
+  { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_1", to = "IN_POTENCY_MUTABLE_3", statement_id = "fa2619ca-90b6-565a-99ea-5d11a89ef4be", role = "conclusion" },
+]
 theorem = "lifeBoundarySomeMutabilityFromSubject"
 premises = ["STMT-LIFE-BOUNDARY-REQUIRES-POTENCY"]
 conclusion = "STMT-LIFE-BOUNDARY-REQUIRES-SOME-MUTABILITY"
@@ -206,6 +216,9 @@ meaning = "Strength order between MUTABLE_1 and MUTABLE_3 in the boundary use: i
 [[argument]]
 id = "LIFE-BOUNDARY-SOME-MUTABILITY-FROM-ANOTHER"
 label = "Strength order: the MUTABLE_2 boundary statement implies the MUTABLE_3 one"
+sense_bridges = [
+  { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_2", to = "IN_POTENCY_MUTABLE_3", statement_id = "fa2619ca-90b6-565a-99ea-5d11a89ef4be", role = "conclusion" },
+]
 theorem = "lifeBoundarySomeMutabilityFromAnother"
 premises = ["STMT-LIFE-BOUNDARY-REQUIRES-POWER-IN-ANOTHER"]
 conclusion = "STMT-LIFE-BOUNDARY-REQUIRES-SOME-MUTABILITY"
@@ -215,6 +228,10 @@ meaning = "Strength order between MUTABLE_2 and MUTABLE_3 in the boundary use: i
 [[argument]]
 id = "MUTABILITY-SENSE-FORK-UNCHANGING-LIFE"
 label = "MUTABLE fork summary: immutable in one sense means no beginning, end or succession of life"
+sense_bridges = [
+  { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_1", to = "IN_POTENCY_MUTABLE_2", statement_id = "d6b23648-ef99-5a03-9562-f9a958a38a13" },
+  { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_1", to = "IN_POTENCY_MUTABLE_3", statement_id = "d6b23648-ef99-5a03-9562-f9a958a38a13" },
+]
 theorem = "unchangingLifeByMutabilitySenseFork"
 premises = ["STMT-MUTABILITY-SENSES-EXHAUSTIVE", "STMT-MUTABILITY-SENSE-UNIQUE", "STMT-ROUTE-SUCCESSION-IS-MUTABILITY", "STMT-ROUTE-BOUNDARY-IS-MUTABILITY"]
 conclusion = "STMT-ROUTE-IMMUTABLE-HAS-UNCHANGING-LIFE"
@@ -244,6 +261,9 @@ meaning = "GOD_1 (NOMINAL) branch of the converse premise: read as what the name
 [[argument]]
 id = "GOD-NAMES-DESCRIBED-FROM-NOMINAL"
 label = "GOD_1 to root: the GOD_1-to-GOD_4 bridge gives the naming premise (transcription)"
+sense_bridges = [
+  { term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "96eef8e2-1b96-5fac-9c00-333126427287" },
+]
 theorem = "godNamesDescribedFromNominal"
 premises = ["STMT-NOMINAL-GOD-IS-CLASSICAL-GOD"]
 conclusion = "STMT-GOD-NAMES-THE-FULLY-DESCRIBED-PRINCIPLE"
@@ -254,6 +274,9 @@ transcription = "single_application"
 [[argument]]
 id = "NOMINAL-BRIDGE-FROM-GOD-NAMES"
 label = "Converse: the GOD_4 naming premise gives the GOD_1-to-GOD_4 bridge (transcription)"
+sense_bridges = [
+  { term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "96eef8e2-1b96-5fac-9c00-333126427287", role = "conclusion" },
+]
 theorem = "nominalBridgeFromGodNames"
 premises = ["STMT-GOD-NAMES-THE-FULLY-DESCRIBED-PRINCIPLE"]
 conclusion = "STMT-NOMINAL-GOD-IS-CLASSICAL-GOD"
@@ -264,6 +287,10 @@ transcription = "single_application"
 [[argument]]
 id = "GOD-NAMES-DESCRIBED-FROM-SUMMA"
 label = "GOD_2: the reduced naming for the Summa's God and a GOD_2-to-GOD_4 bridge give the naming premise"
+sense_bridges = [
+  { term = "GOD", from = "GOD_2", to = "GOD_4", statement_id = "e165f4aa-e872-5e2f-8211-52d40df114cc" },
+  { term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf", role = "conclusion" },
+]
 theorem = "godNamesDescribedFromSumma"
 premises = ["STMT-GOD-NAMES-THE-UNIQUE-MAXIME-ENS", "STMT-SUMMA-GOD-IS-CLASSICAL-GOD"]
 conclusion = "STMT-GOD-NAMES-THE-FULLY-DESCRIBED-PRINCIPLE"
@@ -274,6 +301,10 @@ meaning = "GOD_2 (SUMMA) branch of the naming use: the only maximum in being tha
 [[argument]]
 id = "GOD-NAMES-DESCRIBED-FROM-USAGE"
 label = "GOD_3: usage naming and a GOD_3-to-GOD_4 bridge give the naming premise"
+sense_bridges = [
+  { term = "GOD", from = "GOD_3", to = "GOD_4", statement_id = "6d85b363-58ec-5a8a-9e20-58a93d188ea5" },
+  { term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf", role = "conclusion" },
+]
 theorem = "godNamesDescribedFromUsage"
 premises = ["STMT-DESCRIBED-PRINCIPLE-IS-CALLED-GOD", "STMT-CALLED-GOD-IS-CLASSICAL-GOD"]
 conclusion = "STMT-GOD-NAMES-THE-FULLY-DESCRIBED-PRINCIPLE"
@@ -283,6 +314,11 @@ meaning = "GOD_3 (USAGE) branch of the naming use: whatever meets the full descr
 [[argument]]
 id = "GOD-SENSE-FORK-DESCRIBED-PRINCIPLE-ATTRIBUTES"
 label = "GOD fork summary: the fully described principle has the classical attributes"
+sense_bridges = [
+  { term = "GOD", from = "GOD_1", to = "GOD_2", statement_id = "2541318c-0e5a-5e1a-a732-a9ec1768690e" },
+  { term = "GOD", from = "GOD_1", to = "GOD_3", statement_id = "2541318c-0e5a-5e1a-a732-a9ec1768690e" },
+  { term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "2541318c-0e5a-5e1a-a732-a9ec1768690e" },
+]
 theorem = "describedPrincipleAttributesByGodSenseFork"
 premises = ["STMT-GOD-SENSES-EXHAUSTIVE", "STMT-GOD-SENSE-UNIQUE", "STMT-ROUTE-NAMES-DESCRIBED-PRINCIPLE", "STMT-ROUTE-GOD-HAS-CLASSICAL-ATTRIBUTES"]
 conclusion = "STMT-DESCRIBED-PRINCIPLE-HAS-CLASSICAL-ATTRIBUTES"
@@ -292,6 +328,7 @@ meaning = "Optional summary over GOD_1-4. Coverage reads both uses of 'God' on t
 [[argument]]
 id = "TERM-SENSE-FORKS-4-CONTROLS"
 label = "Controls for the MUTABLE and GOD sense forks"
+sense_mixing_control = true
 theorem = "termSenseForks4Controls"
 premises = []
 conclusion = "STMT-TERM-SENSE-FORKS-4-CONTROLS"
@@ -302,6 +339,9 @@ meaning = "Finite interpretations for the mutability and God forks: the mixed re
 
 [[argument]]
 id = "GOD-EXISTS-FROM-MAXIME-ENS-CAUSING-ALL"
+sense_bridges = [
+  { term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf" },
+]
 strong_version_needed = { "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d" = "Not needed for this endpoint: only the comparison of two maxima at esse uses this premise. Existing sibling 5d2b7c6e-57b3-44c1-ac3a-9789b65c63fb replaces it with cffad050-e86d-48b8-b04b-be47fcc1352d and retains the other premises, including the GOD sense bridge. The frozen interface is retained for comparison.", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof applies excluded middle to `m' = m` (in godExistsFromMaximeEnsCausingAll), an identity question about two maxima (m' = m), before any is shown to be GOD_4, where neither side is given as a GOD_4 candidate. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity." }
 definitions = ["DEF-ACT", "DEF-CAUSE-OF-PERFECTION", "DEF-ESSE", "DEF-FIRST-BEING", "DEF-GOD-NOMINAL-Q13", "DEF-GOD-OF-CLASSICAL-THEISM", "DEF-MAXIME-ENS", "DEF-MORE-IN", "DEF-NOMINAL-DEFINITION", "DEF-REMOTE-FROM-ALL", "DEF-RESPECT", "DEF-SELF-EVIDENT-MARKING", "DEF-SIMPLE", "DEF-SIMPLE-PRIORITY", "DEF-MAXIMUM-IN-A-PERFECTION"]
 label = "Stage 1 from the quarta via's conclusion: a MAXIME_1 being causing all being is God"
@@ -313,6 +353,9 @@ meaning = "Stage 1 from the quarta via's own conclusion STMT-MAXIME-ENS-CAUSES-B
 
 [[argument]]
 id = "CATHOLICISM-FROM-MAXIME-ENS-CAUSING-ALL"
+sense_bridges = [
+  { term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf" },
+]
 definitions = ["DEF-ACT", "DEF-CATHOLIC-CHURCH-PROPOSAL-SUBJECT", "DEF-CATHOLICISM-TRUE-PHASE-1", "DEF-CAUSE-OF-PERFECTION", "DEF-CHURCH-CRITERION-CALIBRATION", "DEF-CHURCH-VISIBLE-AUTHORITATIVE-SOCIETY", "DEF-CLASSICAL-ATTRIBUTES-BUNDLE", "DEF-CREED-GREEK-C381-CONTENT", "DEF-DEFINITIVELY-PROPOSES-AS-REVEALED", "DEF-ESSE", "DEF-ETERNAL", "DEF-FIRST-BEING", "DEF-GOD-NOMINAL-Q13", "DEF-GOD-OF-CLASSICAL-THEISM", "DEF-HAS-INTELLECT", "DEF-HAS-WILL", "DEF-IMMUTABLE", "DEF-INFINITE", "DEF-MAXIME-ENS", "DEF-MORE-IN", "DEF-NOMINAL-DEFINITION", "DEF-ONE-GOD", "DEF-REMOTE-FROM-ALL", "DEF-RESPECT", "DEF-REVELATION-RECOGNITION-PROFILE", "DEF-SELF-EVIDENT-MARKING", "DEF-SIMPLE", "DEF-SIMPLE-PRIORITY", "DEF-SKELETON-OPEN-PREDICATES", "DEF-SUPREMELY-GOOD", "DEF-UNIVERSALLY-PERFECT", "DEF-MAXIMUM-IN-A-PERFECTION"]
 label = "Catholicism from the quarta via's conclusion (MAXIME_1), the full naming and stages 2-6"
 theorem = "catholicismFromMaximeEnsCausingAll"

@@ -171,6 +171,45 @@ Run all of these checks before the first push:
 5. **Part-wise fallback.** A withdrawn hyphenated word must not still be
    traced part by part (`stand-in` as `stand` and `in`).
 
+Lessons from the review of batches 2–4 (#2274, #2275, #2280) add four
+checks:
+
+6. **Every inflection, every term.** Run check 1 on all regular inflections
+   of the lemma (`-s`, `-es`, `-ed`, `-ing`, with `e`-drop and `y`→`ies`),
+   not only the forms that happen to be untraced (`minimizing` in "wholly
+   good (outcome-minimizing)"). A hit in a definition or disambiguation
+   term, label, term label, sense label or Lean name is dismissed only when
+   it is a person's name, a cited work's title or a count (`Dasgupta`,
+   "Hume, Treatise I.3.6", "full-eighteen-input"). A same-meaning word is
+   never dismissed as a mere modifier (`pragmatic` in "pragmatic adoption",
+   `risk` in `tokenRisk`).
+7. **No stronger gloss than the definition.** A scientific, mathematical or
+   logical gloss states the defining condition and nothing more: no extra
+   law, sufficient condition or side property (entropy does not decrease in
+   an *isolated* system, not a closed one; a sharp bound cannot be
+   improved, but need not be attained; a Lean `Decidable` instance may be
+   noncomputable). An everyday word is glossed by its own meaning, not a
+   stronger neighbour (*invisible* is not *imperceptible*).
+8. **Positions keep their open premises open.** A gloss of a position or
+   school (*intuitionism*, *positivist*) must not assert a thesis that the
+   corpus records as a separate or open premise about that position. Search
+   statements and claims naming the position before writing the gloss;
+   when its characterization is itself contested there, withdraw.
+9. **Read enough to fix the sense.** When a short context does not show
+   which sense a use takes, open the record (`column` in "the one-sided case
+   of a column" is Aristotle's pillar, not a table column). A load-bearing
+   logical commitment with formal uses (*bivalence*) stays on the
+   technical path even when an everyday gloss looks accurate.
+10. **Whole Lean paths and hidden technical senses.** Check 6 splits every
+    component of a Lean declaration path, namespaces included, not only the
+    last name (`JustificationIntrospection`, `DeonticFutureBoundary`,
+    `Fission1397`). The person-name, title and count exceptions still apply
+    (`Fitch`, `Theaetetus`). For every everyday word, also look for a
+    mathematical use or a second school sense among its uses. Examples are
+    a *sharp* bound, a *divergent* series and metaphysical as well as
+    epistemic *foundationalism*. The gloss covers that use, or the entry is
+    withdrawn.
+
 ## Ratchet
 
 `corpus/lexicon-allowlist.json` is generated. It grandfathers whole fields.

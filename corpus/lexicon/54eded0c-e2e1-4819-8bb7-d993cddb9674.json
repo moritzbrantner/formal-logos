@@ -1,0 +1,7 @@
+{
+  "id": "54eded0c-e2e1-4819-8bb7-d993cddb9674",
+  "label": "queue (ordinary)",
+  "lemma": "queue",
+  "class": "ordinary",
+  "gloss": "A list of items waiting to be processed in order; to queue an item is to place it on such a list."
+}

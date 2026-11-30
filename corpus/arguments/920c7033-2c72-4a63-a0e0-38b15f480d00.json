@@ -1,0 +1,21 @@
+{
+  "id": "920c7033-2c72-4a63-a0e0-38b15f480d00",
+  "label": "EVIDENCE_FOR_BELIEF_1 justification-logic core and F6 boundary (argument)",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "fc2bc00e-da10-4bdd-bcdb-d10b5fb7746c",
+  "inference_ids": [
+    "5f383672-45f9-466b-8cd2-888c1bafa729"
+  ],
+  "meaning": "Structural induction on J_CS derivations, on generated evidence and on formula truth, plus explicit finite Fitting models. Application and sum create no evidence from an empty base, and every generated term contains some base term; any refutation of formal evidence nihilism comes from the constant specification or a nonempty base, F6 epistemic nihilism is untouched, and reaching thin F6 needs the named EvidenceReasonBridge. The result establishes no epistemic standard, no reason, no force and no premise of a root route.",
+  "definition_ids": [
+    "5209e7d2-33af-46a2-8c13-33c3bd33cc52",
+    "4f9382cc-ac11-41ff-9175-6248d331301b",
+    "beca5392-7677-40f9-aa5c-d866018372e1",
+    "f0ca260e-a517-498f-9908-776d85ad8bde",
+    "eb1125b6-816b-4e58-bc27-e810399be48d",
+    "05a2afda-c654-5f6b-a0f7-796c5dc1be2e"
+  ],
+  "disambiguation_ids": [
+    "1cb022c9-e736-4918-98a3-31420e1200ae"
+  ]
+}

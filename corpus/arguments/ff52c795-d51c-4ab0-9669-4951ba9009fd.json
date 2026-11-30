@@ -42,14 +42,5 @@
     "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
     "c529e8d3-43e3-53a8-a82f-3955e9815265",
     "215fdc0a-7005-510d-91da-84fcbc77a9dc"
-  ],
-  "sense_bridges": [
-    {
-      "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
-      "from": "9232f675-db0a-474c-9f00-d8e5aba69ef7",
-      "to": "556515c9-1fcc-4ea0-b85d-2a4cad7eff79",
-      "statement_id": "593d7307-c8e1-5863-9776-a26cfe09d20c",
-      "role": "conclusion"
-    }
   ]
 }

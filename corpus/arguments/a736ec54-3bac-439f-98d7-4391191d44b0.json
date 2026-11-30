@@ -23,12 +23,6 @@
       "from": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
       "to": "7db71fb6-3f3b-49fc-9152-d214b3032ff8",
       "statement_id": "d6549981-ba9d-53ac-9e0f-f578f3947d82"
-    },
-    {
-      "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
-      "from": "9232f675-db0a-474c-9f00-d8e5aba69ef7",
-      "to": "556515c9-1fcc-4ea0-b85d-2a4cad7eff79",
-      "statement_id": "d6549981-ba9d-53ac-9e0f-f578f3947d82"
     }
   ]
 }

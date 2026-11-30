@@ -1,0 +1,9 @@
+{
+  "id": "f0ca260e-a517-498f-9908-776d85ad8bde",
+  "label": "Evidence-to-reason bridge: true evidence statements give the agent a thin reason",
+  "term": "evidence-to-reason bridge",
+  "definition": "EvidenceReasonBridge M w Reason a interp: for every term t and formula A, if t:A is true at w in M then Reason a (interp A). A named substantive premise relating the formal evidence layer to the thin F6 relation; no theorem of the module assumes it, and the certificate exhibits a model where it fails.",
+  "basis": "stipulative",
+  "note": "Analyst bridge (#2054). Whether it holds for actual subjects is open; it is not a definition of epistemic reasons.",
+  "lean_declaration": "TruthCore.Logic.JustificationLogic.EvidenceReasonBridge"
+}
