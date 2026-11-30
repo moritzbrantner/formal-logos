@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Modal.ModalGroundingActualAbsence.actualAbsenceControls",
   "comparator_config": "results/6cf3a8ce-9dff-434d-affb-787923538830/comparator.json",
   "status": "solution-present",
-  "description": "Premise-free law and models for the Pruss actual-absence sibling. Sense-mixing control: they relate MODAL_CONTINGENCY_1, NECESSARY_2 and the frame (NECESSARY_11 carrier) without a bridge premise. Establishes no premise."
+  "description": "Premise-free law and models for the Pruss actual-absence sibling. Sense-mixing control: they relate MODAL_CONTINGENCY_1, NECESSARY_2 and the frame (the frame carrier, NECESSARY_11, retired as not a sense, #2242) without a bridge premise. Establishes no premise."
 }

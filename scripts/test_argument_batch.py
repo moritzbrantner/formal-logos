@@ -449,6 +449,37 @@ class ConnectionPlanTest(unittest.TestCase):
                     argument_batch.build_records(spec, False)
 
 
+class DuplicateLinkTest(unittest.TestCase):
+    """#2282: a legacy id and its uuid name one definition, which is listed once."""
+
+    def test_legacy_id_and_uuid_alias_are_listed_once(self):
+        from corpus_ids import legacy_uuid
+        definition = legacy_uuid("definition", "DEF-TEST-TERM")
+        other = str(uuid.uuid4())
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            corpus = root / "corpus"
+            for kind in ("statements", "definitions", "disambiguations"):
+                (corpus / kind).mkdir(parents=True)
+            for record in ({"id": definition, "legacy_id": "DEF-TEST-TERM", "label": "Test term", "term": "t"},
+                           {"id": other, "label": "Other term", "term": "o"}):
+                (corpus / "definitions" / f"{record['id']}.json").write_text(json.dumps(record))
+            links = [definition, other, "DEF-TEST-TERM", other]
+            spec = {
+                "batch": {"vocab": "TruthCore.Test", "results": "TruthCore.Results.Test"},
+                "statement": [{"id": "A linked proposition", "paraphrase": "A", "definitions": links}],
+                "argument": [{"id": "A linked argument", "theorem": "main", "premises": [],
+                              "conclusion": "A linked proposition", "rule": "identity", "meaning": "A",
+                              "definitions": links}],
+            }
+            with patch.object(argument_batch, "ROOT", root), patch.object(argument_batch, "CORPUS", corpus):
+                self.assertTrue(argument_batch.build_records(spec, True))
+                for kind in ("statements", "arguments"):
+                    record = json.loads(next((corpus / kind).glob("*.json")).read_text())
+                    self.assertEqual(record["definition_ids"], [definition, other])
+                self.assertEqual(argument_batch.build_records(spec, False), [])
+
+
 class CommandSmokeTests(unittest.TestCase):
     def test_empty_map(self):
         with tempfile.TemporaryDirectory() as directory:

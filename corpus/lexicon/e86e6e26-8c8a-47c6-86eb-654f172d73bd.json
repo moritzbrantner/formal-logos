@@ -1,0 +1,7 @@
+{
+  "id": "e86e6e26-8c8a-47c6-86eb-654f172d73bd",
+  "label": "cursor (ordinary)",
+  "lemma": "cursor",
+  "class": "ordinary",
+  "gloss": "A marker of the current position in a sequence, such as the next source range to process."
+}

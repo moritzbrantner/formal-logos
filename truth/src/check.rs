@@ -1585,6 +1585,97 @@ fn validate_term_links<'a>(
     Ok(linked)
 }
 
+/// Id-list fields in which a repeated id is meaningless (#2282), with the
+/// corpus directory of the records they name. `truth check` rejects a
+/// repeat at any depth of any record.
+const DISTINCT_LINK_FIELDS: &[(&str, &str)] = &[
+    ("definition_ids", "definitions"),
+    ("disambiguation_ids", "disambiguations"),
+    ("claim_ids", "claims"),
+    ("inference_ids", "inferences"),
+];
+
+/// Id-list fields that may legitimately repeat an id, so a repeat is only
+/// reported. `bind-check` binds each theorem hypothesis to one listed
+/// premise, so a theorem with two hypotheses headed by one statement's
+/// declaration (instantiated differently) lists that statement twice.
+const REPEATABLE_LINK_FIELDS: &[(&str, &str)] = &[
+    ("premise_statement_ids", "statements"),
+    ("input_statement_ids", "statements"),
+];
+
+/// Every spelling of a record (uuid, `legacy_id`, `merged_legacy_ids`) mapped
+/// to its uuid, so a legacy id and its uuid count as one id.
+fn link_aliases(records: &[Record]) -> HashMap<&str, &str> {
+    let mut aliases = HashMap::new();
+    for record in records {
+        let id = text(&record.fields, "id");
+        aliases.insert(id, id);
+        if let Some(legacy) = string(&record.fields, "legacy_id") {
+            aliases.insert(legacy, id);
+        }
+        for merged in strings(&record.fields, "merged_legacy_ids") {
+            aliases.insert(merged, id);
+        }
+    }
+    aliases
+}
+
+/// One message per id that `object` (recursively) lists twice in one of
+/// `fields`, after resolving aliases through the named directory's map.
+fn repeated_links(
+    path: &str,
+    object: &Obj,
+    fields: &[(&str, &str)],
+    aliases: &HashMap<&str, HashMap<&str, &str>>,
+    found: &mut Vec<String>,
+) {
+    for (key, item) in object {
+        let named = fields.iter().find(|(field, _)| field == key);
+        if let (Some((field, kind)), Some(ids)) = (named, item.as_array()) {
+            let map = aliases.get(kind);
+            let mut seen: HashMap<&str, &str> = HashMap::new();
+            for id in ids.iter().filter_map(Value::as_str) {
+                let canonical = map.and_then(|map| map.get(id).copied()).unwrap_or(id);
+                match seen.get(canonical) {
+                    Some(first) if *first == id => {
+                        found.push(format!("{path}: {field} lists {id} twice"))
+                    }
+                    Some(first) => found.push(format!(
+                        "{path}: {field} lists {canonical} twice (as {first} and {id})"
+                    )),
+                    None => {
+                        seen.insert(canonical, id);
+                    }
+                }
+            }
+        }
+        let mut stack = vec![item];
+        while let Some(value) = stack.pop() {
+            match value {
+                Value::Object(inner) => repeated_links(path, inner, fields, aliases, found),
+                Value::Array(items) => stack.extend(items.iter().rev()),
+                _ => {}
+            }
+        }
+    }
+}
+
+/// Repeats in `fields` across every record of `kinds` ([`repeated_links`]).
+fn repeated_link_messages(kinds: &[(&str, &[Record])], fields: &[(&str, &str)]) -> Vec<String> {
+    let aliases: HashMap<&str, HashMap<&str, &str>> = kinds
+        .iter()
+        .map(|(kind, records)| (*kind, link_aliases(records)))
+        .collect();
+    let mut found = Vec::new();
+    for (_, records) in kinds {
+        for record in *records {
+            repeated_links(&record.path, &record.fields, fields, &aliases, &mut found);
+        }
+    }
+    found
+}
+
 fn validate_owner_approval(where_: &str, marking: &Obj) -> Res<()> {
     let Some(approval) = get(marking, "owner_approval") else {
         return Ok(());
@@ -2843,6 +2934,28 @@ fn validate(
     let definition_index = index_by_id(&definitions, "definition")?;
     let disambiguation_index = index_by_id(&disambiguations, "disambiguation")?;
     let attempt_index = index_by_id(&attempts, "attempt")?;
+    // #2282: a repeated id in a link list, legacy aliases resolved first.
+    if let Some(error) = repeated_link_messages(
+        &[
+            ("sources", &sources),
+            ("statements", &statements),
+            ("claims", &claims),
+            ("inferences", &inferences),
+            ("arguments", &arguments),
+            ("relations", &relations),
+            ("candidates", &candidates),
+            ("results", &results),
+            ("definitions", &definitions),
+            ("disambiguations", &disambiguations),
+            ("attempts", &attempts),
+        ],
+        DISTINCT_LINK_FIELDS,
+    )
+    .into_iter()
+    .next()
+    {
+        return Err(error);
+    }
 
     let statement_by_id = ids_of(&statements);
     let result_by_id = ids_of(&results);
@@ -3780,6 +3893,21 @@ fn check_warnings(root: &Path, loaded: &Loaded, files: &[(Vec<String>, PathBuf)]
         }
     }
 
+    // #2282: a repeated premise may be legitimate, so it is only reported.
+    warnings.extend(
+        repeated_link_messages(
+            &[
+                ("statements", &loaded.statements),
+                ("inferences", &loaded.inferences),
+                ("arguments", &loaded.arguments),
+            ],
+            REPEATABLE_LINK_FIELDS,
+        )
+        .into_iter()
+        .map(|message| {
+            format!("{message}; check that each listing binds its own theorem hypothesis")
+        }),
+    );
     warnings.extend(identity::warnings(root));
 
     let mut categories = trivial_category_warnings(files);
@@ -4772,6 +4900,97 @@ mod tests {
             .map(|record| text(&record.fields, "id"))
             .collect();
         assert_eq!(ids, ["a", "z"]);
+    }
+
+    fn records(kind: &str, values: Vec<Value>) -> Vec<Record> {
+        values
+            .into_iter()
+            .enumerate()
+            .map(|(n, value)| Record {
+                fields: value.as_object().cloned().unwrap(),
+                path: format!("corpus/{kind}/{n}.json"),
+            })
+            .collect()
+    }
+
+    #[test]
+    fn repeated_link_ids_are_found_through_legacy_aliases() {
+        let uuid = "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72";
+        let definitions = records(
+            "definitions",
+            vec![
+                serde_json::json!({"id": uuid, "legacy_id": "DEF-ESSE"}),
+                serde_json::json!({"id": "other"}),
+            ],
+        );
+        let found = |statement: Value| {
+            let statements = records("statements", vec![statement]);
+            repeated_link_messages(
+                &[("statements", &statements), ("definitions", &definitions)],
+                DISTINCT_LINK_FIELDS,
+            )
+        };
+        assert_eq!(
+            found(serde_json::json!({"id": "s", "definition_ids": [uuid, "other", uuid]})),
+            [format!(
+                "corpus/statements/0.json: definition_ids lists {uuid} twice"
+            )]
+        );
+        assert_eq!(
+            found(serde_json::json!({"id": "s", "definition_ids": [uuid, "DEF-ESSE"]})),
+            [format!(
+                "corpus/statements/0.json: definition_ids lists {uuid} twice (as {uuid} and DEF-ESSE)"
+            )]
+        );
+        assert_eq!(
+            found(serde_json::json!({"id": "s", "disambiguation_ids": ["d", "d"]})),
+            ["corpus/statements/0.json: disambiguation_ids lists d twice"]
+        );
+        // Nested lists count too (a self-evident disagreement's claims).
+        assert_eq!(
+            found(serde_json::json!({"id": "s", "self_evident": {
+                "disagreement": {"claim_ids": ["c", "c"]}}})),
+            ["corpus/statements/0.json: claim_ids lists c twice"]
+        );
+        assert!(
+            found(
+                serde_json::json!({"id": "s", "definition_ids": [uuid, "other"],
+                "disambiguation_ids": ["d"], "premise_statement_ids": ["p", "p"]})
+            )
+            .is_empty()
+        );
+        // A repeated premise is only reported (bind-check may bind it twice).
+        let arguments = records(
+            "arguments",
+            vec![serde_json::json!({"id": "a", "premise_statement_ids": ["p", "p"]})],
+        );
+        assert_eq!(
+            repeated_link_messages(&[("arguments", &arguments)], REPEATABLE_LINK_FIELDS),
+            ["corpus/arguments/0.json: premise_statement_ids lists p twice"]
+        );
+    }
+
+    #[test]
+    fn check_rejects_a_repeated_definition_link() {
+        let root = TestDirectory::new();
+        for kind in ["statements", "definitions"] {
+            fs::create_dir_all(root.0.join("corpus").join(kind)).unwrap();
+        }
+        fs::write(
+            root.0.join("corpus/definitions/d.json"),
+            r#"{"id": "d", "legacy_id": "DEF-D"}"#,
+        )
+        .unwrap();
+        fs::write(
+            root.0.join("corpus/statements/s.json"),
+            r#"{"id": "s", "paraphrase": "S", "definition_ids": ["DEF-D", "d"]}"#,
+        )
+        .unwrap();
+        let error = check(&root.0).err().expect("a repeated link must fail");
+        assert_eq!(
+            error,
+            "corpus/statements/s.json: definition_ids lists d twice (as DEF-D and d)"
+        );
     }
 
     #[test]

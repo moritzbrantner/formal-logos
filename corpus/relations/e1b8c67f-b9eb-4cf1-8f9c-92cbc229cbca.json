@@ -1,0 +1,10 @@
+{
+  "id": "e1b8c67f-b9eb-4cf1-8f9c-92cbc229cbca",
+  "label": "Exception boundary tests the contrary-assertion impermissibility norm",
+  "subject_kind": "argument",
+  "subject_id": "4e895fe5-2e0a-4c7e-a90b-0e23ccb6ac1d",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "ec5817f6-7494-4e84-902d-a9e2beb71167",
+  "note": "Tests what the norm's 'even for a beneficial further end' clause needs under a dyadic reading of Permitted (no adapter yet): its weakest reading is O(not-assert | contrary assent ∩ beneficial end), with the exceptionless sense a sufficient strengthening. A bare conditional prohibition in an ordering profile does not give even the weak reading; the reduction profile and the exceptionless sense give it, and permitted benefit in the ideal contrary-assent situations suffices but is not necessary. No objection to the norm's warrant is implied."
+}

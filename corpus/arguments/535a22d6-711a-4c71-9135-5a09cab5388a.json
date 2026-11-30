@@ -1,0 +1,36 @@
+{
+  "id": "535a22d6-711a-4c71-9135-5a09cab5388a",
+  "label": "Retained-duty dyadic application under explicit applicability conditions",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "85d1d3c3-8d57-4dc4-ba82-d1cdd83b71d2",
+  "inference_ids": [
+    "e3556ff4-ec7c-49cc-acf3-4adda9a82d19"
+  ],
+  "meaning": "The general clause is a derivation from the applicability conditions as hypotheses of a universally quantified statement, so the argument is premise-free; the conditions are not established for any real case. Its first two conjuncts restate the conditions primary and lost; the derived content is actual compensation duty, feasible compensation and no actual return duty. The step from CONDITIONAL_OBLIGATION_4 at the settled circumstances to CONDITIONAL_OBLIGATION_6 is a definitional bridge used as an inference and is declared as a derived sense bridge of the conclusion. Retention under the unrestricted-context reading holds by construction. Not a dissolution of the retention/ought-implies-can tension: the two readings are distinct senses linked by the disambiguation, and each single reading keeps its #1035 pattern. No #2190 marker: no premises.",
+  "definition_ids": [
+    "2faf7bd7-8295-42e7-a16f-79668fdcd989",
+    "683b2352-22c7-4cf9-8008-e381a20c27a7",
+    "77252465-6c50-4b41-b24a-21c47ad8d949",
+    "9ba6dae0-d7da-45c8-b4e4-2cc0422de484",
+    "ac8c1fd8-884f-5f95-8a3a-e25870b8a5bd",
+    "25c5b73d-2d42-55c9-a222-54dfe1cca63e",
+    "200b70ef-cdce-5c01-9d1c-d802050f1f51",
+    "21e29c57-c49c-57e9-b226-8a9f23f7968d",
+    "a34adcec-4ca4-4c6b-8e06-478ad4431936",
+    "f9b8d863-c44a-4628-8fdb-8ca8b2d1c3cf"
+  ],
+  "disambiguation_ids": [
+    "c5ea8a79-2882-5ebc-84f7-6d98dc36867f",
+    "cacdd6f5-a018-4d35-a409-f5dc0f61904e"
+  ],
+  "sense_mixing_control": true,
+  "sense_bridges": [
+    {
+      "term": "CONDITIONAL_OBLIGATION",
+      "from": "730bab18-b31e-4b0e-ad8f-41554d995a84",
+      "to": "41ff4f32-0387-4cef-9169-2d46efeb4fab",
+      "statement_id": "85d1d3c3-8d57-4dc4-ba82-d1cdd83b71d2",
+      "role": "conclusion"
+    }
+  ]
+}

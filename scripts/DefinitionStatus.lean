@@ -35,7 +35,13 @@ Challenges) and prints one JSON object per declaration, in input order:
   `CanBe x r`, `causableAtLeast 5` or `n.issued p`). Such a definition only renames a parameter (a section
   variable abstracted at the end of the section, say): the parameter carries
   the meaning. A body that is a bare parameter (`def sensor (o r : Bool) :=
-  o`) is a complete function and does not count;
+  o`) is a complete function and does not count. For an inductive predicate
+  (a structure or inductive type that is not a `type_former`), whether it has
+  no indices and exactly one constructor with exactly one field, and that
+  field's type applies one of the type's own parameters to plain arguments
+  in the same sense (`inductive Kinesis (kinesis : C → Prop) (c : C) : Prop
+  | intro : kinesis c → Kinesis kinesis c`): the type is equivalent to the
+  parameter application and adds no meaning;
 - `head`: for a definition, the head constant of its body under the leading
   lambdas, if any: the one-step unfolding;
 - `constants`: for a definition, the sorted constants of the root package
@@ -100,6 +106,25 @@ def describe (package : Name) (decl : Name) : MetaM Json := do
       | .sort u => return u.isNeverZero
       | _ => return false
     out := out.mergeObj (Json.mkObj [("type_former", Json.bool former)])
+    -- An inductive predicate with one constructor whose one field is an
+    -- application of one of its own parameters (`Kinesis kinesis c` with
+    -- `intro : kinesis c → Kinesis kinesis c`) only repackages that
+    -- parameter, as a wrapper definition does.
+    if let .inductInfo i := info then
+      let wrapper ← match i.ctors, i.numIndices with
+        | [ctor], 0 => do
+          let some (.ctorInfo c) := env.find? ctor | pure false
+          if c.numFields != 1 then pure false else
+          forallTelescopeReducing c.type fun xs _ => do
+            let some field := xs[i.numParams]? | return false
+            let fieldType := (← inferType field).consumeMData
+            let fn := fieldType.getAppFn.consumeMData
+            let args := fieldType.getAppArgs
+            let params := xs.extract 0 i.numParams
+            return !former && fn.isFVar && params.contains fn && !args.isEmpty &&
+              args.all fun a => a.getUsedConstants.all fun n => !isLocal env package n
+        | _, _ => pure false
+      out := out.mergeObj (Json.mkObj [("parameter_wrapper", Json.bool wrapper)])
   if let .defnInfo d := info then
     let (wrapper, head) ← lambdaTelescope d.value fun xs body => do
       let body := body.consumeMData

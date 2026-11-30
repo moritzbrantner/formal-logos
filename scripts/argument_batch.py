@@ -326,7 +326,11 @@ def build_records(spec: dict, write: bool) -> list[str]:
     spec_statements = {handles.ref("statement", s["id"]): s for s in spec.get("statement", [])}
 
     def refs(kind: str, handles_: list[str]) -> list[str]:
-        return [handles.ref(kind, handle) for handle in handles_]
+        resolved = [handles.ref(kind, handle) for handle in handles_]
+        if kind in ("definition", "disambiguation"):
+            # #2282: a legacy id and its uuid name one record; list it once, first spelling's place.
+            return list(dict.fromkeys(resolved))
+        return resolved
 
     for s in spec.get("statement", []):
         sid = handles.ref("statement", s["id"])

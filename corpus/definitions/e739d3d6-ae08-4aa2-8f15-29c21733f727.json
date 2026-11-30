@@ -1,0 +1,9 @@
+{
+  "id": "e739d3d6-ae08-4aa2-8f15-29c21733f727",
+  "label": "CONDITIONAL_PERMISSION_1: P(A | C) := not O(not-A | C), some ideal C-world is an A-world",
+  "term": "conditional permission (dual weak permission)",
+  "definition": "`CPerm I w C A := ¬ COught I w C Aᶜ`; equivalent to an A-world among the selected ideal C-worlds (CoreLaws, classical). Not issued authorization (RossPermission.Strong), not feasibility.",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.CPerm"
+}

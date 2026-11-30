@@ -1,0 +1,17 @@
+{
+  "id": "c6bf66a1-ed81-441c-b850-19ee96b72635",
+  "label": "Finite-origin selected function has an acquisition boundary",
+  "premise_statement_ids": [
+    "963995d4-371e-49b5-97ba-fa4b1fa71890"
+  ],
+  "conclusion_statement_id": "33dea29a-be9e-47a5-a77b-0a944c888f14",
+  "inference_ids": [
+    "49fdb975-4e73-49e1-89d0-5e8f1a4e5439"
+  ],
+  "meaning": "Nonempty selected history and its computed well-founded lineage yield an unselected parent of a selected child; the explicit link refutes universal backward transfer. The existing regress kernel is reused. The historical profile and reproductive relation are not pure perfection and total esse giving.",
+  "definition_ids": [
+    "21d91875-505c-499c-a2c3-c502719f0eea",
+    "9122cf3c-6805-41f4-bfbb-860f76f20a05",
+    "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b"
+  ]
+}
