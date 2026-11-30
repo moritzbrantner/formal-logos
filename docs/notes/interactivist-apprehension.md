@@ -364,3 +364,34 @@ corpus claims. All formal dependencies retain their existing senses and
 certificates. The attempt and PR record the computed frontier effect, independent
 semantic challenge and publication disposition separately from this philosophical
 assessment.
+
+## Independent semantic challenge
+
+A fresh reviewer accepted the complete substantive draft at
+`c034830889d45b3f0c5233c5d2ca48b54ca38837` with qualifications and no
+substantiated P1 or P2 findings. The review inspected the primary passages,
+actual definitions, theorem types and proof bodies, complete conditional
+intellect routes, attempt and proposed PR body. The Marzinzik evidence remained
+abstract-only. Existing proof certificates were reused; the review performed no
+fresh Lean or kernel verification.
+
+Acceptance preserves the positive constitutive argument and its prospective-
+content reply, the limited developmental evidence, and the distinction between
+the neural/component construction and a content-specific apprehension account.
+It also preserves the separation of exact classification from fallible cognition,
+efficient total giving from finite constitution, and the distinct self-aboutness
+and intellectual-grade requirements.
+
+The proposed Leaning Blocks extension was specifically challenged and accepted
+with its material caveats: the original study did not establish the child's
+reason or phenomenal grasp, and novel transfer does not uniquely entail
+reflection. A defensible content-to-neural mapping and selective intervention
+remain outstanding. The review neither establishes a metaphysical premise nor
+declares the wider inquiry exhausted. Validation and publication are recorded
+separately in the owning attempt and PR.
+
+The reviewed local tree is preserved in published commit
+[`bf7c303c`](https://github.com/moritzbrantner/formal-logos/commit/bf7c303c9139f88672098397778d55ac66ab3ac5),
+with the identical Git tree `16b0128b184f8e3e2948e3ab16e5cabb8f26b9dd`.
+Subsequent edits record review, validation and publication, plus punctuation
+repairs; they change no substantive conclusion or formal input.
