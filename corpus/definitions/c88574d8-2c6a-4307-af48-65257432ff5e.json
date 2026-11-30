@@ -1,0 +1,9 @@
+{
+  "id": "c88574d8-2c6a-4307-af48-65257432ff5e",
+  "label": "Model-class independence of a first-order sentence over a theory in a declared language",
+  "term": "model-class independence (Independent T φ, Mathlib first-order semantics)",
+  "definition": "Independent T φ holds when both T ∪ {φ} and T ∪ {¬φ} are satisfiable in Mathlib's sense: each has a model, a nonempty structure for the declared first-order language satisfying every sentence of the set. T and φ are object-language sentences (L.Sentence), not Lean propositions; a Lean proposition is linked to a sentence only through a stated adequacy lemma for a fixed interpretation. not_models_of_independent shows that independence excludes the semantic consequences T ⊨ φ and T ⊨ ¬φ.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.FirstOrderFamily.Independent",
+  "note": "Standard model-theoretic notion, stipulated for #2056 over Mathlib's FirstOrder.Language.Theory.IsSatisfiable. It is relative to the declared language and to nonempty domains. It is not metaphysical possibility of either side, not observed underdetermination, and not Boolean (SAT) consistency of propositional atoms; a model witnesses only its own formal interpretation."
+}

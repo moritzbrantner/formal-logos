@@ -1,0 +1,10 @@
+{
+  "id": "5c23eaf1-38d9-4689-8eba-d5ad40b174e0",
+  "label": "First-order boundary of well-founded present existential support, by explicit models and compactness",
+  "input_statement_ids": [],
+  "output_statement_id": "ebdcd308-4552-4749-a8de-1eaa54001866",
+  "rule": "explicit-model-and-theorem-composition",
+  "meaning": "Compose the adequacy lemma, the two pairs of explicit models (one point; two-cycle; descending ℕ chain), the finite strict-order lemma (Finite.wellFounded_of_trans_of_irrefl) and the non-axiomatizability theorem, which adds fresh constants c_n with R(c_{n+1}, c_n), satisfies each finite stage in (ℕ, <) with c_n := N - n, applies Mathlib's isSatisfiable_directed_union_iff (compactness) and reads an endless descending chain in the reduct. The bounded-depth theorem reuses the same stages: if models of T had descending chains of every finite length, each stage would be satisfiable (constants interpreted along the chain), and compactness would give an ill-founded model of T. The successor chain (a = b + 1) is checked directly: equal supporters by transitivity of equality, and no minimal element.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
