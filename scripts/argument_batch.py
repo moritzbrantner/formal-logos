@@ -44,7 +44,8 @@ an argument's `sense_bridges`, `senses` (`term_senses`), `definitions`,
 `sense_mixing_control`: an omitted key means none, so a value the record
 carries beyond the spec fails `--check` and `--write` removes it (#2291).
 An argument's `disambiguation_ids` stay record-owned once it exists, since
-`--fix` adds them there. A result is
+`--fix` adds them there; ids its spec lists in `disambiguations` are added to
+them, never removed (#2308). A result is
 found by its argument and theorem before its handle or label, and records that
 differ only in JSON spelling (e.g. `\\u` escapes) count as unchanged.
 
@@ -419,6 +420,14 @@ def build_records(spec: dict, write: bool) -> list[str]:
             # record), are kept.
             kept = {k: v for k, v in old_argument.items() if k not in SPEC_ARGUMENT_FIELDS or k in argument}
             argument = {**kept, **{k: v for k, v in argument.items() if k not in ("disambiguation_ids",)}}
+            # Ids the spec lists explicitly on the argument are added after the
+            # record's own, so a spec can link a disambiguation to an existing
+            # argument and `--check` reports a missing one (#2308).
+            if a.get("disambiguations"):
+                stored = list(argument.get("disambiguation_ids", []))
+                added = [d for d in refs("disambiguation", a["disambiguations"]) if d not in stored]
+                if added:
+                    argument["disambiguation_ids"] = stored + added
         # A result is bound to its argument and theorem: find it there first, so a
         # relabelled result or argument is not minted again (#1484).
         theorem = f"{batch['results']}.{a['theorem']}"
