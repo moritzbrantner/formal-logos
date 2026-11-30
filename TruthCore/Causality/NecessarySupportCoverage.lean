@@ -75,6 +75,15 @@ across worlds; the pair may coincide, so self-support is excluded too. -/
 def NoNecessaryConcretaMutualSupport (m : Profile W B) (w : W) : Prop :=
   ¬ NecessaryConcretaMutualSupport m w
 
+/-- No concretum necessary at `w` grounds itself under the selected relation at
+a world where it exists. This is the diagonal of
+`NoNecessaryConcretaMutualSupport` (`a = b`, one witness world): an
+irreflexivity condition on necessary concreta only. Distinct pairs supporting
+each other, at one world or across worlds, are not excluded. -/
+def NoNecessaryConcreteSelfSupport (m : Profile W B) (w : W) : Prop :=
+  ¬ ∃ a v, m.concrete a ∧ NecessaryAt m.ontic w a ∧ m.ontic.ExistsAt v a ∧
+    m.grounds v a a
+
 /-- Candidate discriminator tested in the controls: at every world, the selected
 relation restricted to concreta existing there is well-founded. -/
 def EveryWorldGroundingWF (m : Profile W B) : Prop :=

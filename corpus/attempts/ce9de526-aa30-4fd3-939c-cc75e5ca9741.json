@@ -1,0 +1,35 @@
+{
+  "id": "ce9de526-aa30-4fd3-939c-cc75e5ca9741",
+  "label": "Actual existential support after the first-order compactness result",
+  "statement_ids": [
+    "47a97912-335f-52f7-a715-63592368f0fe",
+    "0bdcf366-29c7-5d45-b603-5c929dcad976",
+    "47a34ac9-5496-43de-a9ac-61f688790148",
+    "7ff89ef4-13db-462b-b387-822ed02a2eab"
+  ],
+  "date": "2026-11-30",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Read the merged PR #2294 (result f21fc96e, seven conjuncts; the seventh, succ_locally_finite_not_wellFounded, uses its own successor chain to show that in-degree local finiteness does not give well-foundedness) and contrasted standard natural ranks, accessible unbounded depth, and genuine descent using existing certificates. Compactness limits ordinary first-order theories of the chosen support relation. It supplies no metaphysical warrant; the wider metalevel remarks in the note are unformalised. A new conditional derivation (result d9f1e8df) reaches the concrete-relative underivedness endpoint 0bdcf366 from the rigid Kant profile assumptions, all-world J1 and a ban on self-support of a NECESSARY_2 concretum at a world where it exists (7ff89ef4). It requires neither well-foundedness, nor transport of support edges, nor the ban on distinct mutual pairs. The self-support ban is registered as strictly weaker than the no-mutual-support condition 47a34ac9 (strength result 23051e69; strictness on the mutualPair control is a checked companion), replacing the first draft's use of 47a34ac9 after the independent semantic challenge of 2026-11-30 (P2-1). Checked companions of d9f1e8df: with Kant identification and uniqueness alone the endpoint entails 47a34ac9 (mutualBanOfUnderived); every-world irreflexivity of the selected relation implies the self-support ban; and well-foundedness of actual support restricted to edges between necessary individuals suffices for the non-refutation lift 2121d6bd (and, with excluded middle, for 01da1ff3 by the same composition, not separately checked) and for the union transfer 32656e6f and follows from their original premise. This comparison leaves the distinct existential-support and Profile.grounds interpretations visible. See docs/notes/contractive-borrowed-power-1378.md, What first-order compactness changes for the grounding routes.",
+  "blocker": "Warrant for actual supply of the selected bearer's existence, including the allegedly exhaustive contributors, is still needed. Warrant for any principled all-edge descent measure or primitive accessibility extends only as far as its exact support interpretation. For the new route, Kant identification, numerical profile uniqueness, J1 and the self-support ban remain open; every existing support of the stronger 47a34ac9 uses well-foundedness or no infinite ascent, so the route avoids a regress premise only if the self-support ban is held directly. Next tests: register the necessary-restricted well-foundedness premise as a strength sibling of 47a97912 only if a consumer route needs it; test whether every-world irreflexivity of Profile.grounds has warrant beyond the diagonal rationale. Reassess the provenance argument if an independently warranted global explanation selects the obtaining supply in a source-free order.",
+  "evidence": [
+    "PR-2294",
+    "PR-2304",
+    "c9da9c66-3a32-5d4a-84f4-9b70187ef1b9",
+    "965ce7d5-9d7a-590f-b00d-d062b1bf07e2",
+    "6844043f-7a10-5f75-b2a3-93712d07f2b7",
+    "787799b8-0996-4c27-a655-e4fdc9ba1679",
+    "d9f1e8df-b6c7-4f7d-80e7-b4a3f9df7449",
+    "23051e69-14d4-4dff-a11d-d5232cadb119"
+  ],
+  "workers": [
+    {
+      "role": "repair",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-30",
+      "pr": "PR-2304"
+    }
+  ]
+}
