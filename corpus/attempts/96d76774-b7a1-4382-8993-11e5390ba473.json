@@ -15,5 +15,15 @@
     "PR-2305",
     "e0907d07-1e34-54cb-b60a-7290cc11f397",
     "f85ac952-c629-597c-b903-741815744b9a"
+  ],
+  "workers": [
+    {
+      "role": "repair",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-30",
+      "pr": "PR-2305"
+    }
   ]
 }

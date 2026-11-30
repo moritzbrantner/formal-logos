@@ -76,8 +76,11 @@ whereas here members need only do so jointly. It forces no choice among the bran
 ## Can a self-maintaining whole supply this dependent? (2026-11-30)
 
 Fix one actual recipient and the actuality to be explained. The question
-after [PR #2304](https://github.com/moritzbrantner/formal-logos/pull/2304)
-is what warrants a *complete* productive account at that scope. A supplier
+is what warrants a *complete* productive account at that scope. It continues
+the comparison in [What first-order compactness changes for the grounding
+routes](contractive-borrowed-power-1378.md), which is added by the draft
+[PR #2304](https://github.com/moritzbrantner/formal-logos/pull/2304) and is
+not yet on `main`; nothing below depends on that PR's records or Lean. A supplier
 elsewhere in the ontology can coexist with an unsupplied recipient. The
 existing joint-power control shows the stronger point that an independent
 contributor can occur in every exercised group while every alternative still
@@ -85,6 +88,12 @@ requires a contributor from the same unsupplied branch.
 [Joint-power certificate](../../corpus/results/DERIVATIVE-JOINT-POWER-CERTIFICATE.json)
 
 ### What organizational closure explains
+
+The source summaries in this subsection (Montévil and Mossio, Dupré and
+Nicholson, the SEP entry on death, Trogdon and Witmer) are navigation only,
+with attribution deferred under the logic-first policy: the passages were not
+materialized, no claim record cites them, and the judgments below use them
+only in qualified form.
 
 Montévil and Mossio distinguish the reciprocal maintenance of constraints
 from the thermodynamically open processes they shape. For example, vascular
@@ -134,8 +143,13 @@ The new Lean lemma `full_supply_contributor_path` starts with
 `FullSupply` for the selected target and a nonempty contributor set for
 every admitted group. It retains a finite path to a declared stop using
 only contributor edges. The usual graph projection admits enablers as
-edges as well. A coherent exercise lets us restrict the admitted groups to
-the exercised groups and retain their occurring members. Whether those
+edges as well. Because the lemma is stated for arbitrary `Groups`, it applies
+to the exercised projection `Exercise.exercisedGroups`
+([`JointGroups.lean`](../../TruthCore/Causality/JointGroups.lean)), whose
+admitted groups are the admitted and exercised ones; under
+`Exercise.coherent` their members occur in the actual scenario. That
+instantiation and the occurrence of the path's members are not separately
+checked. Whether those
 records express genuine production remains an application question. The
 path can have length zero if the target
 itself is a stop. It need not include the other branches required by the
