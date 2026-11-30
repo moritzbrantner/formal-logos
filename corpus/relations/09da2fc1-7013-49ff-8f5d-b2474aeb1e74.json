@@ -4,7 +4,7 @@
   "subject_kind": "result",
   "subject_id": "415a6304-28aa-4ad0-828f-9a947c740ce3",
   "predicate": "tests",
-  "object_kind": "argument",
-  "object_id": "a66aacdc-fe5b-4fc2-a6d3-00c639cbb6f4",
-  "note": "Certifies, premise-free, the scope step of a66aacdc: the necessary thinking root found in the cone of the chosen bearer (_3 premises) lies in ThinkerGroundAncestor, which the conclusion b401eca0 states (_1). This is the relation its conclusion-role bridge _3 -> _1 records."
+  "object_kind": "statement",
+  "object_id": "b401eca0-7fb9-48a7-a89c-3872f9912eea",
+  "note": "Certifies, premise-free, the scope clause of b401eca0 as a66aacdc derives it: the necessary thinking root found in the cone of the chosen bearer (_3 premises) lies in ThinkerGroundAncestor, which b401eca0 states (_1). This is the relation the conclusion-role bridge _3 -> _1 of a66aacdc records. The object is the conclusion, not the whole argument, because the inclusion certifies none of a66aacdc's premises (excluded middle among them)."
 }
