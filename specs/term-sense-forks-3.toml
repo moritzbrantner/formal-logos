@@ -178,6 +178,10 @@ meaning = "MAXIME_1 branch of the quarta via's last step: some being is MAXIMAL 
 
 [[argument]]
 id = "MAXIME-ENS-CAUSES-ALL-AS-GREATEST-DEGREE"
+sense_bridges = [
+  { term = "GENUS", from = "GENUS_2", to = "GENUS_3", statement_id = "6f4824c9-b80e-5ea7-9d45-dbfb8d53d379" },
+  { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_4", statement_id = "c16ec481-ce5b-5a90-b8e4-247a2ebb2155" },
+]
 theorem = "maximeEnsCausesAllGreatestDegree"
 premises = ["STMT-SOME-BEING-GREATEST-IN-BEING", "STMT-GREATEST-DEGREE-IN-GENUS-CAUSES-ALL-IN-GENUS", "STMT-GREATEST-IN-BEING-IS-MAXIMAL"]
 conclusion = "STMT-MAXIME-ENS-CAUSES-BEING-OF-ALL"
@@ -186,6 +190,9 @@ meaning = "MAXIME_2 branch: some being has the GREATEST degree of being; a GREAT
 
 [[argument]]
 id = "MAXIME-ENS-CAUSES-ALL-AS-STRICTLY-GREATEST"
+sense_bridges = [
+  { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_2", statement_id = "a370254d-59b8-56a2-9552-0008e9baf2b3" },
+]
 theorem = "maximeEnsCausesAllStrict"
 premises = ["STMT-SOME-BEING-STRICTLY-GREATEST-IN-BEING", "STMT-STRICTLY-GREATEST-IN-BEING-CAUSES-ALL", "STMT-STRICTLY-GREATEST-IN-BEING-IS-MAXIMAL"]
 conclusion = "STMT-MAXIME-ENS-CAUSES-BEING-OF-ALL"
@@ -194,6 +201,10 @@ meaning = "MAXIME_3 branch: some being is STRICTLY greatest in being; such a bei
 
 [[argument]]
 id = "GREATEST-IN-BEING-MAXIMAL-FROM-DEGREE-TRACKING"
+sense_bridges = [
+  { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_4", statement_id = "c16ec481-ce5b-5a90-b8e4-247a2ebb2155", role = "conclusion" },
+  { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_5", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_4", statement_id = "c323e046-067c-5228-a4a8-55df7bdeb397" },
+]
 theorem = "greatestInBeingIsMaximal"
 premises = ["STMT-MORE-IN-BEING-TRACKS-DEGREE"]
 conclusion = "STMT-GREATEST-IN-BEING-IS-MAXIMAL"
@@ -202,6 +213,9 @@ meaning = "Derives the MAXIME_2 to MAXIME_1 sense bridge: if whatever is more a 
 
 [[argument]]
 id = "STRICTLY-GREATEST-MAXIMAL-FROM-ASYMMETRY"
+sense_bridges = [
+  { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_2", statement_id = "a370254d-59b8-56a2-9552-0008e9baf2b3", role = "conclusion" },
+]
 theorem = "strictlyGreatestInBeingIsMaximal"
 premises = ["STMT-MORE-IN-IS-ASYMMETRIC"]
 conclusion = "STMT-STRICTLY-GREATEST-IN-BEING-IS-MAXIMAL"
@@ -210,6 +224,12 @@ meaning = "Derives the MAXIME_3 to MAXIME_1 sense bridge: if being more such is 
 
 [[argument]]
 id = "MAXIME-SENSE-FORK-CAUSES-BEING-OF-ALL"
+sense_bridges = [
+  { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_2", statement_id = "89a4b3a6-c839-5599-b627-c55c2ba25b5f" },
+  { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_4", statement_id = "89a4b3a6-c839-5599-b627-c55c2ba25b5f" },
+  { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_4", statement_id = "c16ec481-ce5b-5a90-b8e4-247a2ebb2155" },
+  { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_2", statement_id = "a370254d-59b8-56a2-9552-0008e9baf2b3" },
+]
 theorem = "maximeEnsCausesAllBySenseFork"
 premises = ["STMT-MAXIME-SENSES-EXHAUSTIVE", "STMT-MAXIME-SENSE-UNIQUE", "STMT-SOME-MAXIME-IN-ROUTE-SENSE", "STMT-ROUTE-MAXIME-CAUSES-ALL-BEINGS", "STMT-GREATEST-IN-BEING-IS-MAXIMAL", "STMT-STRICTLY-GREATEST-IN-BEING-IS-MAXIMAL"]
 conclusion = "STMT-MAXIME-ENS-CAUSES-BEING-OF-ALL"
@@ -228,6 +248,9 @@ transcription = "instantiation"
 
 [[argument]]
 id = "MAXIMUM-IN-BEING-CAUSES-ALL-AS-STRICTLY-GREATEST"
+sense_bridges = [
+  { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_2", statement_id = "3e2fc282-1abe-5f5d-8596-ca40e79f37ba" },
+]
 theorem = "maximumInBeingCausesAllStrict"
 premises = ["STMT-STRICTLY-GREATEST-IN-BEING-CAUSES-ALL", "STMT-MAXIMAL-IN-BEING-IS-STRICTLY-GREATEST"]
 conclusion = "STMT-MAXIMUM-IN-BEING-CAUSES-ALL-BEINGS"
@@ -236,6 +259,9 @@ meaning = "MAXIME_3 branch of the causal principle at the root-route node: what 
 
 [[argument]]
 id = "MAXIMAL-IN-BEING-STRICT-FROM-CONNECTEDNESS"
+sense_bridges = [
+  { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_2", statement_id = "3e2fc282-1abe-5f5d-8596-ca40e79f37ba", role = "conclusion" },
+]
 theorem = "maximalInBeingIsStrictlyGreatest"
 premises = ["STMT-MORE-IN-BEING-CONNECTED"]
 conclusion = "STMT-MAXIMAL-IN-BEING-IS-STRICTLY-GREATEST"
@@ -246,6 +272,10 @@ meaning = "Derives the MAXIME_1 to MAXIME_3 sense bridge: if any two distinct th
 
 [[argument]]
 id = "NO-SELF-MOTION-FROM-ADOPTED-POTENCY"
+strong_version_needed = { "bc4051e9-7098-56f2-8204-e998c5be653b" = "The ADOPTED branch needs the not-in-act conjunct of adopted potency: it replaces the non-simultaneity premise. The weaker STMT-MOVED-ONLY-AS-CAPABLE gives the conclusion only with the CAPACITY non-simultaneity premise (NO-SELF-MOTION-FROM-CAPACITY), which is refuted under STMT-SOME-CAPACITY-EXERCISED; the omission control in TERM-SENSE-FORKS-3-CONTROLS shows the branch fails without its moved premise." }
+sense_bridges = [
+  { term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_3", statement_id = "bc4051e9-7098-56f2-8204-e998c5be653b" },
+]
 theorem = "noSelfMotionAdoptedPotency"
 premises = ["STMT-MOVED-ONLY-AS-IN-ADOPTED-POTENCY", "STMT-NOTHING-MOVES-EXCEPT-AS-IN-ACT"]
 conclusion = "STMT-NOTHING-MOVES-ITSELF-IN-SAME-RESPECT"
@@ -278,6 +308,9 @@ meaning = "The Megarian thesis (whatever can be r is r), with some CAPACITY, giv
 
 [[argument]]
 id = "MOVED-AS-CAPABLE-FROM-ADOPTED-POTENCY"
+sense_bridges = [
+  { term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_3", statement_id = "bc4051e9-7098-56f2-8204-e998c5be653b" },
+]
 theorem = "movedOnlyAsCapableFromAdopted"
 premises = ["STMT-MOVED-ONLY-AS-IN-ADOPTED-POTENCY"]
 conclusion = "STMT-MOVED-ONLY-AS-CAPABLE"
@@ -286,6 +319,10 @@ meaning = "Strength order between the ADOPTED and CAPACITY readings of the moved
 
 [[argument]]
 id = "POTENCY-SENSE-FORK-NO-SELF-MOTION"
+sense_bridges = [
+  { term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_2", statement_id = "887dea7d-64aa-54bb-8890-c105cd573f47" },
+  { term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_3", statement_id = "887dea7d-64aa-54bb-8890-c105cd573f47" },
+]
 theorem = "noSelfMotionByPotencySenseFork"
 premises = ["STMT-POTENCY-SENSES-EXHAUSTIVE", "STMT-POTENCY-SENSE-UNIQUE", "STMT-NOTHING-MOVED-EXCEPT-AS-IN-POTENCY", "STMT-NOTHING-MOVES-EXCEPT-AS-IN-ACT", "STMT-NOTHING-IN-ACT-AND-POTENCY-IN-SAME-RESPECT"]
 conclusion = "STMT-NOTHING-MOVES-ITSELF-IN-SAME-RESPECT"
@@ -294,6 +331,7 @@ meaning = "Optional summary over POTENCY_1-3. Coverage reads both uses of 'in po
 
 [[argument]]
 id = "TERM-SENSE-FORKS-3-CONTROLS"
+sense_mixing_control = true
 theorem = "termSenseForks3Controls"
 premises = []
 conclusion = "STMT-TERM-SENSE-FORKS-3-CONTROLS"

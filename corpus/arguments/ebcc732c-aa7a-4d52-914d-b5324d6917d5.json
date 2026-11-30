@@ -10,7 +10,8 @@
   ],
   "meaning": "Strength order registration: Acc for actual concrete grounding at every occurring-thought bearer gives Acc for its transitive closure, hence for the subrelation of distinct thinking G+ predecessors. Application only; it establishes neither statement. Strictness unverified (#1791).",
   "definition_ids": [
-    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
+    "d00e4e21-88b8-4a84-993a-7b4bc9e05430",
+    "a1b2e330-388f-4120-bc5c-969642317792",
     "12c3b24c-f278-499a-b127-db56a407af4c",
     "8181eef7-4f03-42c3-bc1b-f440acc4556d"
   ],
@@ -18,14 +19,5 @@
     "1272a7e5-e3e1-4c91-a1d3-343018262841",
     "c529e8d3-43e3-53a8-a82f-3955e9815265"
   ],
-  "weakening": true,
-  "sense_bridges": [
-    {
-      "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
-      "from": "556515c9-1fcc-4ea0-b85d-2a4cad7eff79",
-      "to": "9232f675-db0a-474c-9f00-d8e5aba69ef7",
-      "statement_id": "debcd4e1-017d-4db4-a47f-ca287fe7f283",
-      "role": "conclusion"
-    }
-  ]
+  "weakening": true
 }

@@ -1,7 +1,7 @@
 [batch]
 vocab = "TruthCore.Causality.ActualGroundingPotentialRank"
 results = "TruthCore.Results.Causality.ActualGroundingPotentialRank"
-definitions = ["DEF-ACTUAL-GROUNDING-FINITE-RANK", "DEF-ACTUAL-GROUNDING-WF", "DEF-CONCRETE-ESSE-IN-RE", "DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY", "Potential lower bound on selected-world actual concreta", "Uniform positive numerical gap", "Uniform potential increase toward actual grounding effects"]
+definitions = ["DEF-ACTUAL-GROUNDING-FINITE-RANK", "DEF-ACTUAL-GROUNDING-WF", "DEF-CONCRETE-ESSE-IN-RE", "a1b2e330-388f-4120-bc5c-969642317792", "Potential lower bound on selected-world actual concreta", "Uniform positive numerical gap", "Uniform potential increase toward actual grounding effects"]
 
 [[statement]]
 id = "Actual grounding potential lower bound"
@@ -34,7 +34,7 @@ paraphrase = "Closed mathematical controls on Unit-world Nat candidates, all act
 definitions = ["DEF-ACTUAL-GROUNDING-WF", "DEF-ACTUAL-GROUNDING-FINITE-RANK", "Potential lower bound on selected-world actual concreta", "Uniform positive numerical gap", "Uniform potential increase toward actual grounding effects"]
 
 [[argument]]
-definitions = ["DEF-ACTUAL-GROUNDING-FINITE-RANK", "DEF-ACTUAL-GROUNDING-WF", "DEF-CONCRETE-ESSE-IN-RE", "DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY", "Potential lower bound on selected-world actual concreta", "Uniform positive numerical gap", "Uniform potential increase toward actual grounding effects"]
+definitions = ["DEF-ACTUAL-GROUNDING-FINITE-RANK", "DEF-ACTUAL-GROUNDING-WF", "DEF-CONCRETE-ESSE-IN-RE", "a1b2e330-388f-4120-bc5c-969642317792", "Potential lower bound on selected-world actual concreta", "Uniform positive numerical gap", "Uniform potential increase toward actual grounding effects"]
 id = "Actual grounding finite rank from bounded uniform real potential"
 theorem = "finiteRankFromPotential"
 premises = ["Actual grounding potential lower bound", "Actual grounding potential positive gap", "Actual grounding potential uniform edge gap"]
@@ -55,7 +55,7 @@ exclusivity = "Negation of the identical ActualGroundingFiniteRank m w; incompat
 next_step = "Investigate independent real-world calibration or a separately encoded weaker profile; no original premise discharged."
 
 [[argument]]
-definitions = ["DEF-ACTUAL-GROUNDING-FINITE-RANK", "DEF-ACTUAL-GROUNDING-WF", "DEF-CONCRETE-ESSE-IN-RE", "DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY", "Potential lower bound on selected-world actual concreta", "Uniform positive numerical gap", "Uniform potential increase toward actual grounding effects"]
+definitions = ["DEF-ACTUAL-GROUNDING-FINITE-RANK", "DEF-ACTUAL-GROUNDING-WF", "DEF-CONCRETE-ESSE-IN-RE", "a1b2e330-388f-4120-bc5c-969642317792", "Potential lower bound on selected-world actual concreta", "Uniform positive numerical gap", "Uniform potential increase toward actual grounding effects"]
 id = "Actual grounding quantitative controls checked"
 theorem = "controls"
 premises = []

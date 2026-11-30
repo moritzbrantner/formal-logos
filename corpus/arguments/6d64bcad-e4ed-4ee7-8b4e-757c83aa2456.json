@@ -15,8 +15,8 @@
   ],
   "meaning": "Retain the SAME necessary actual concrete ancestor n. Explicit existence-to-esse and grades policies supply an esse maximum y; genus and esse-cause-to-actual-concrete-ground identify y with n and with every actual concrete root x. Therefore x=n. The Unit restriction retains the same carrier, selected world, esse and dictionaries. No global well-foundedness, all-world rootness, uniqueness of all necessary individuals, God naming or premise truth follows. This connects selected ancestry to the existing UniqueRootPerfection and Fourth Way consumer conditionally; it does not discharge an application premise.",
   "definition_ids": [
+    "2665e6cb-6cec-4185-a290-ee7f37f662b3",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
     "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
@@ -55,22 +55,6 @@
     "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
     "92df85d7-aae7-57ac-b84e-3780ade842f1",
     "c529e8d3-43e3-53a8-a82f-3955e9815265"
-  ],
-  "sense_bridges": [
-    {
-      "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
-      "from": "9232f675-db0a-474c-9f00-d8e5aba69ef7",
-      "to": "556515c9-1fcc-4ea0-b85d-2a4cad7eff79",
-      "statement_id": "177b9b54-212d-5162-b288-d0cb70899f3d",
-      "role": "premise"
-    },
-    {
-      "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
-      "from": "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-      "to": "556515c9-1fcc-4ea0-b85d-2a4cad7eff79",
-      "statement_id": "177b9b54-212d-5162-b288-d0cb70899f3d",
-      "role": "premise"
-    }
   ],
   "strong_version_needed": {
     "cb1cdea9-eb6c-578c-8008-84e0d4107fd3": "The premise is applied to a cause whose actual concreteness is not otherwise available: a maximum in esse (maximumEqualsRoot, actualRootMaximum), the uniting or external cause of a supposed composite or distinct-esse root, or an arbitrary given cause or prior. The proof relies on the premise's output that this cause is concrete and exists at w (ActualConcreteGround c x), either to contradict rootness or as part of the conclusion. The weak version ActualEsseCauseIsActualGround (b17a8954) assumes ActualConcrete c and yields only grounds w c x.",

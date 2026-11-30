@@ -1,0 +1,31 @@
+{
+  "id": "00f575c5-3678-40f5-9e36-ad6c796cdf29",
+  "label": "Justification logic (#2054): evidence-term closure soundness and the boundary with thin F6",
+  "statement_ids": [
+    "fc2bc00e-da10-4bdd-bcdb-d10b5fb7746c",
+    "f56b2ee7-c69e-5e3b-85b0-e671d907ba58"
+  ],
+  "date": "2026-11-29",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Mathlib has no justification logic (lean-explore search; leansearch unavailable, HTTP 502). Built TruthCore.Logic.JustificationLogic: terms (variables, constants, application, sum), formulas with t:A, single-agent Fitting models keeping admissibility apart from truth of t:A. Verified (zero-axiom, result e3ed42d0): soundness of J_CS over the intuitionistic implicational base (a proper subsystem: no Peirce's law or ¬¬A→A; internalization not formalized) relative to explicit application/sum/constant-specification closure plus an explicit model-validity hypothesis on the specification; factivity from reflexivity; introspection from transitivity, monotonicity and a checker clause, with a nontransitive omission model; every generated evidence term contains some base term, and none is generated from an empty base; with an empty specification a derivable formula has no evidence term. Three cases on Doxastic belief: same true KD45 belief with and without evidence; true factive evidence with withholding, where the Doxastic belief relation is stipulated independent of the Fitting alternatives (beliefOfEvidence_identified: identified frames make evidence entail belief); a formally evidenced (EVIDENCE_FOR_BELIEF_1) false belief, known under no reflexive frame. F6 boundary: factive evidence cannot evidence formal evidence nihilism, nonfactive can; evidence nihilism holds in a closed empty-specification model; any specification entry refutes formal evidence nihilism, leaving F6 epistemic nihilism untouched; true evidence coexists with an empty thin Reason, so EvidenceReasonBridge is needed and fails there. The bridge-to-F6 lemma reasons_of_bridge is a transcription and was deliberately not registered. #2190 probe: the registered theorem has no premises or free parameters. Placement: tests F6 (diagnostic), no premise change. Open: independent support for EvidenceReasonBridge for an actual subject; agent-indexed evidence. Independent challenge at 07af96e3f: REPAIR (P2 only: case ii frame disclosure, overstated conservation wording; P3 scope wording), repaired.",
+  "evidence": [
+    "e3ed42d0-0d03-439a-8c6b-a6fe75578e05"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-29"
+    },
+    {
+      "role": "repair",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-29"
+    }
+  ]
+}

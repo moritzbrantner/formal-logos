@@ -19,7 +19,7 @@ disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 id = "The actual CONCRETE_6 roster is inhabited and every member has an actual CONCRETE_6 ground"
 lean = "BottomlessActualGroundingAt"
 paraphrase = "Rival framework commitment, unattributed (motivated by metaphysical infinitism and coherentism about dependence): some concrete candidate exists at w, and every concrete candidate existing at w has a concrete ground existing at w under the selected relation at w. It does not say whether the grounding descends without end or runs in a circle, and says nothing about non-concrete or absent grounds."
-definitions = ["Bottomless actual concrete grounding at the selected world", "DEF-WHOLE-ROSTER-NOT-TRAPPED", "DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-CONCRETE-ESSE-IN-RE"]
+definitions = ["Bottomless actual concrete grounding at the selected world", "DEF-WHOLE-ROSTER-NOT-TRAPPED", "a1b2e330-388f-4120-bc5c-969642317792", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-CONCRETE-ESSE-IN-RE"]
 disambiguations = ["DISAMB-ACTUAL-VS-WHOLE-CARRIER-WF", "DISAMB-REGRESS-DOMAINS", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]

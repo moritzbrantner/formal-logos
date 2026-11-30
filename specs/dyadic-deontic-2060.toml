@@ -76,6 +76,7 @@ theorem = "retainedApplication"
 sense_bridges = [
   { term = "CONDITIONAL_OBLIGATION", from = "CONDITIONAL_OBLIGATION_4", to = "CONDITIONAL_OBLIGATION_6", statement_id = "Retained duty: CONDITIONAL_OBLIGATION_4 return persists without OIC; actual duty compensates", role = "conclusion" },
 ]
+sense_mixing_control = true  # covers the retained-duty case readings (CAN_DUTY_RETENTION_ACTION_IDENTITY_2/_3/_4); per-sense bridges are a follow-up (#2060). Restates the record value the pre-#2291 generator kept.
 premises = []
 conclusion = "Retained duty: CONDITIONAL_OBLIGATION_4 return persists without OIC; actual duty compensates"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
