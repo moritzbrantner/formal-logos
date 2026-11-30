@@ -1,0 +1,7 @@
+{
+  "id": "70d155fc-cc59-4469-91a9-1bced46a38aa",
+  "label": "toolchain (ordinary)",
+  "lemma": "toolchain",
+  "class": "ordinary",
+  "gloss": "The set of build tools used together, such as the pinned Lean, Lake and Cargo versions."
+}
