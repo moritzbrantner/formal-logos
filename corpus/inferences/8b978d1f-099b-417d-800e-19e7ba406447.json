@@ -1,0 +1,10 @@
+{
+  "id": "8b978d1f-099b-417d-800e-19e7ba406447",
+  "label": "Characterize the actual-cause content of the B2 grounding bundle (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "f20833cb-5d0b-43e3-ba3b-2558c8baa143",
+  "rule": "Retain the actual grounding witness, construct the converse witness, and reuse the absent-source control",
+  "meaning": "The forward direction keeps the same existing ground returned by closure when applying the ground-to-cause bridge. The reverse direction chooses all beings concrete and grounding as distinct esse-causation. Compose the existing presence interface for a sufficient converse from B2. Reuse the registered absent-source countermodel to refute every selectable grounding bundle there. These are formal scope facts, not an additional argument for B2 or an intended causal analysis of grounding.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

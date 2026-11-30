@@ -1,0 +1,26 @@
+{
+  "id": "b7a76672-66f9-444b-9a84-38481954aad4",
+  "label": "Test fixed sufficient reason records against the B2 causal bridge",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "abd33fc8-482b-4565-a7f0-1732e012b43a",
+  "inference_ids": [
+    "e586bbf9-c530-4a06-a49e-cb7840c8568a"
+  ],
+  "meaning": "Check the entire contributor/enabler record, actual truth, strict modal sufficiency, external bearer existence, local coverage and directed actual grounding before comparing the two CAUSE_2 assignments. Evaluate the intrinsic-tag and token-deletion variants on that same ontology. Distinguish CAUSE_2 from world-relative efficient causing and strict giving, keeping the latter relations empty. These jointly proved properties constrain the proposed inference; no genuine metaphysical adequacy or real noncausal explanation follows from the finite interpretation.",
+  "definition_ids": [
+    "158301bc-9585-4145-be60-34f08c9f922c",
+    "823ed8cf-b0e7-4c16-896f-451654e72be0",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
+    "70fccbe6-be10-5709-9d73-53a436b97f25",
+    "d3a7d5e1-573a-41b7-ab7c-efbe2aff6e3b",
+    "eafd5d52-a404-4fe7-ae0f-c06ecedb208b"
+  ],
+  "sense_mixing_control": true,
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6"
+  ]
+}

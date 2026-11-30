@@ -1,0 +1,11 @@
+{
+  "id": "8158d1e1-ce9f-4cfa-90fd-2c7428c07706",
+  "label": "Characterize the actual-cause content of the B2 grounding bundle",
+  "argument_id": "7089c966-ff38-4e1b-9283-795433b4c875",
+  "challenge_module": "TruthCore.Results.Explanation.B2IndependentWarrant.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.B2IndependentWarrant.Solution",
+  "theorem": "TruthCore.Results.Explanation.B2IndependentWarrant.groundingActuality",
+  "comparator_config": "results/8158d1e1-ce9f-4cfa-90fd-2c7428c07706/comparator.json",
+  "status": "solution-present",
+  "description": "Resolves the precise 19260537 converse obstacle without altering that theorem, its premises, or the decision against inappropriate restatement markers. Reuses the actual-giver proposition and absent-source certificate; no new metaphysical countermodel is asserted."
+}

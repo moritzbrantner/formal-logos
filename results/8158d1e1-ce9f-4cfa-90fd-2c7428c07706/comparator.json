@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.B2IndependentWarrant.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.B2IndependentWarrant.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.B2IndependentWarrant.groundingActuality"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}
