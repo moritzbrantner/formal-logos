@@ -1,0 +1,23 @@
+{
+  "id": "78900de7-0814-4a9a-9f57-c1450b3086ac",
+  "label": "The selected bearer is accessible under apprehending actual-ground predecessors",
+  "paraphrase": "OPEN analyst foundation premise, weaker sibling of selected-cone well-foundedness 1b1e3f09: the selected bearer is Acc-accessible under the relation 'y itself has UNDERSTANDING_1 of some content and precedes x along a nonempty finite actual-concrete-ground path at w'. So no infinite descending chain, and no cycle, of apprehending ground predecessors lies below it. Nonapprehending actual grounds are unconstrained: they may regress without end or cycle among themselves. It is not a claim about well-founded physical or metaphysical grounding below the bearer, and no real-world instance is established.",
+  "lean_declaration": "TruthCore.Causality.ApprehensionOrigin.ApprehendingPredecessorAccessible",
+  "definition_ids": [
+    "4a531959-03ed-481c-ba25-d8c26fd607c5",
+    "d81bce34-3a60-4a77-a5b8-5f58bed6f059",
+    "a5aead97-4f58-422e-ac1f-5a4c8ae66c94",
+    "60cf069c-9263-431d-a343-f299b4146499",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16",
+    "a1b2e330-388f-4120-bc5c-969642317792"
+  ],
+  "disambiguation_ids": [
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"
+  ],
+  "connection_plan": {
+    "target_statement_id": "29818edd-9f5a-5414-baa2-9a7d0c8abf18",
+    "missing_bridge": "This premise reaches the case only as a premise of the origin fork ad934e9e-e2f9-44bc-b7d8-5397879668d2 (sibling route to the selected-cone premise), whose own plan to 29818edd-9f5a-5414-baa2-9a7d0c8abf18 names the remaining bridges: independent exclusion of the grounded terminal-apprehender horn, identification of a surviving apprehending root with every relevant GOD_4 bearer, and a bridge from actual UNDERSTANDING_1 to the case's intellectual capacity.",
+    "blocker": "The origin fork retains the grounded horn, which reduction, whole-system realization, manifestation or irreducible-law proposals could occupy; original intentionality alone does not exclude them, and no root-to-God or intellectual-capacity bridge is supplied here."
+  }
+}

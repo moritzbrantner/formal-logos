@@ -1,0 +1,9 @@
+{
+  "id": "79ad453a-c22f-48a9-b6df-ffa8e0a63c63",
+  "label": "Actual UNDERSTANDING_1 origin fork: one same bearer is a root or has nonapprehending grounds",
+  "term": "actual apprehension origin fork",
+  "definition": "ApprehensionOriginFork m w F selected says there are x and content q such that x is an actual concrete member of selected's complete finite grounding ancestry, x itself understands q, no bearer on a nonempty finite actual-ground path to x apprehends any content, and this same x either is an ActualRoot m w or has an actual concrete ground at w. In the grounded horn all its actual concrete predecessors lack apprehension, by the nonempty-path condition. The final q can differ from the selected initial apprehender's content. The root is relative to this relation and world, with no necessity, uniqueness, divine identity or intellectual capacity bridge asserted. The grounded horn asserts no irreducibility, efficient total giving, psychophysical law or inexplicability. Identity/reduction, whole-system realization, intrinsic manifestation and an irreducible law remain proposals requiring independent application arguments. Both horns can be instantiated by different witnesses in one wider world; the selected witness is classified without switching bearer or content.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ApprehensionOrigin.ApprehensionOriginFork",
+  "note": "Analyst formulation; attribution deferred. Combines the existing ChineseRoom UNDERSTANDING_1 with SelectedAncestry.Cone and NecessaryRootFork.ActualRoot. This is the retained origin alternative when no-fresh-cognition is not assumed; it supplies no substantive warrant for that disputed exclusion. The preservation premise 191395d0 still requires actual participated esse, efficient total giving, a pure determination under one Has predicate and same-giver alignment to a ground. See docs/notes/apprehension-and-emergence.md."
+}

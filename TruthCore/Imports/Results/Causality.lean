@@ -22,6 +22,8 @@ public import TruthCore.Results.Causality.ActualizationConstituency.Restatement
 public import TruthCore.Results.Causality.ActualizationConstituency.Solution
 public import TruthCore.Results.Causality.AncestorIndividuation.Solution
 public import TruthCore.Results.Causality.AppetiteStandard.Solution
+public import TruthCore.Results.Causality.ApprehensionOrigin.Solution
+public import TruthCore.Results.Causality.ApprehensionOriginAccessible.Solution
 public import TruthCore.Results.Causality.AristotelianRivalRefutations.Solution
 public import TruthCore.Results.Causality.AtomisticCausalSource.Solution
 public import TruthCore.Results.Causality.AtomisticNecessaryBeing.Solution
@@ -445,6 +447,7 @@ public import TruthCore.Results.Causality.SelectionScope.Solution
 public import TruthCore.Results.Causality.SelfCausationPriority.Solution
 public import TruthCore.Results.Causality.SelfMotionSeparation.Solution
 public import TruthCore.Results.Causality.SelfOperationLife.Solution
+public import TruthCore.Results.Causality.SelfSupportDiagonal.Solution
 public import TruthCore.Results.Causality.SemanticGrounding.Solution
 public import TruthCore.Results.Causality.SimpleUnityCarriage.Solution
 public import TruthCore.Results.Causality.SoleEsseGiver.Solution

@@ -56,16 +56,26 @@ theorem escape_iff (h : Groups E G) (I A : E → Prop) (_hl : LocalPower h I A) 
       by_contra hnx
       exact hm x hx ⟨hc g hg hd.1 x hx, hnx⟩
 
-theorem source_path (h : Groups E G) (I : E → Prop)
+/-- Trace a supplied target along contributors only, retaining whichever
+relation the application warrants for those contributions. -/
+theorem source_path_of_contributor_edges (h : Groups E G) (I : E → Prop)
+    {R : E → E → Prop}
+    (edges : ∀ g, h.admitted g → ∀ a ∈ h.contributors g, R a (h.effect g))
     (hne : ∀ g, h.admitted g → (h.contributors g).Nonempty)
     (e : E) (hs : Supply h I e) :
-    ∃ s, FiniteCausalPath h.graph.edge e s ∧ I s := by
+    ∃ s, FiniteCausalPath R e s ∧ I s := by
   induction hs with
   | intrinsic e hi => exact ⟨e, .same e, hi⟩
   | joint g hg _ ih =>
     obtain ⟨a, ha⟩ := hne g hg
     obtain ⟨s, hp, hi⟩ := ih a ha
-    exact ⟨s, .link ⟨g, hg, rfl, Or.inl ha⟩ hp, hi⟩
+    exact ⟨s, .link (edges g hg a ha) hp, hi⟩
+
+theorem source_path (h : Groups E G) (I : E → Prop)
+    (hne : ∀ g, h.admitted g → (h.contributors g).Nonempty)
+    (e : E) (hs : Supply h I e) :
+    ∃ s, FiniteCausalPath h.graph.edge e s ∧ I s :=
+  source_path_of_contributor_edges h I (fun g hg _ ha => ⟨g, hg, rfl, Or.inl ha⟩) hne e hs
 
 theorem graph_grounded (x : Node) : FinitelyGroundedPower H.graph.edge intrinsic x := by
   cases x with

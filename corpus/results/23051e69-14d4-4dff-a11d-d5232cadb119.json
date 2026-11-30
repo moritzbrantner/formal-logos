@@ -1,0 +1,12 @@
+{
+  "id": "23051e69-14d4-4dff-a11d-d5232cadb119",
+  "label": "No mutual NECESSARY_2 support gives no NECESSARY_2 self-support",
+  "argument_id": "85f422b2-c1b5-4b7d-b081-9bc5082e14bd",
+  "challenge_module": "TruthCore.Results.Causality.SelfSupportDiagonal.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SelfSupportDiagonal.Solution",
+  "theorem": "TruthCore.Results.Causality.SelfSupportDiagonal.selfSupportBanOfMutualBan",
+  "comparator_config": "results/23051e69-14d4-4dff-a11d-d5232cadb119/comparator.json",
+  "status": "solution-present",
+  "description": "Transcription by instantiation (AGENTS.md invariant 16), registered as a strength order: the ban on mutual support among NECESSARY_2 concreta, instantiated at a = b and v = u, is the ban on self-support. It closes its conclusion only when its premise is closed. Strictness is checked by the companion theorem selfSupportBanStrictlyWeaker on SpineRivalsRootEsse.Control.mutualPair (not registered as a strictness result). Neither statement is established.",
+  "transcription": "instantiation"
+}

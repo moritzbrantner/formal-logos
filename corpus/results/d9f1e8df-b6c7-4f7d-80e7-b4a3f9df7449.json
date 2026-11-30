@@ -1,0 +1,11 @@
+{
+  "id": "d9f1e8df-b6c7-4f7d-80e7-b4a3f9df7449",
+  "label": "Same necessary concrete profile exemplar is underived by excluded self-support",
+  "argument_id": "4bf613d6-c01d-49c0-981c-a4449c5cbeae",
+  "challenge_module": "TruthCore.Results.Causality.SelfSupportDiagonal.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SelfSupportDiagonal.Solution",
+  "theorem": "TruthCore.Results.Causality.SelfSupportDiagonal.underivedOfNoSelfSupport",
+  "comparator_config": "results/d9f1e8df-b6c7-4f7d-80e7-b4a3f9df7449/comparator.json",
+  "status": "solution-present",
+  "description": "Reuse the necessary concrete profile witness n. J1 makes any existing concrete ground of n necessary. Kant identification and rigid profile uniqueness identify that ground with n, so its edge is a self-edge of n at a world where n exists, which the self-support ban excludes. The route uses neither well-foundedness, nor any transport of support edges, nor the stronger ban on distinct mutual pairs. Companion theorems checked by the same Comparator configuration: mutualBanOfUnderived (with Kant identification and uniqueness alone, the endpoint entails the stronger mutual-support ban 47a34ac9, hence also the self-support ban; J1 and population are not used, so the two directions characterize each other only relative to all six premises); selfSupportBanOfEveryWorldIrreflexive (irreflexivity of the selected relation among existing concreta at every world gives the self-support ban); and, for the existing lifting results NonRefutationLift.checks (2121d6bd) and UnionFromActual.checks (32656e6f), necessaryRestrictedWFOfActualWF, notNotUnderivedOfNecessaryRestrictedWF and unionWFOfNecessaryRestrictedWF, which check that well-foundedness of actual support restricted to edges between individuals necessary at the selected world suffices for each and follows from their original premise. None of the companions is a registered argument. The support condition stays on the independently specified Profile.grounds relation. No premise is established."
+}

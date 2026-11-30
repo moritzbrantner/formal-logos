@@ -1,0 +1,9 @@
+{
+  "id": "053c614b-0faf-4be6-92a6-cf86d888fed9",
+  "label": "Self-support of a NECESSARY_2 concretum at a world where it exists",
+  "term": "self-support of a necessary concretum",
+  "definition": "NoNecessaryConcreteSelfSupport m w holds when there is no concrete candidate a, existing at every world accessible from w, and world v such that a exists at v and stands to itself in the profile's selected relation at v. Ordinary meaning: nothing that could not have failed to exist sustains its own being, wherever it exists. Example of what it excludes: a necessary being whose existence at some world is sustained by itself under the selected relation. It is the diagonal (one candidate, one witness world) of NoNecessaryConcretaMutualSupport: it does not exclude two distinct necessary concreta supporting each other, at one world or across worlds, and it says nothing about contingent concreta or endless descent.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.NecessarySupportCoverage.NoNecessaryConcreteSelfSupport",
+  "note": "Analyst framework definition, attribution deferred. Introduced as the weak sibling of the no-mutual-support condition (#1017 strength order) because the same-exemplar route to the concrete underivedness endpoint uses only this diagonal. The selected relation is the profile's independently specified Profile.grounds, not identified with efficient causation. Irreflexivity of that relation among existing concreta at every world implies it (checked as selfSupportBanOfEveryWorldIrreflexive)."
+}

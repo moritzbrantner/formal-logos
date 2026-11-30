@@ -295,11 +295,12 @@ class SpecOwnedArgumentFieldsTest(unittest.TestCase):
             corpus = root / "corpus"
             premise, conclusion = str(uuid.uuid4()), str(uuid.uuid4())
             senses = [str(uuid.uuid4()), str(uuid.uuid4())]
+            disambiguation_id = str(uuid.uuid4())
             for kind, records in {
                 "statements": [{"id": premise, "label": "A test premise", "paraphrase": "A"},
                                {"id": conclusion, "label": "A test conclusion", "paraphrase": "B"}],
                 "definitions": [],
-                "disambiguations": [{"id": str(uuid.uuid4()), "term_label": "PRIOR", "senses": [
+                "disambiguations": [{"id": disambiguation_id, "term_label": "PRIOR", "senses": [
                     {"id": sid, "label": f"PRIOR_{n}"} for n, sid in enumerate(senses, 1)]}],
             }.items():
                 (corpus / kind).mkdir(parents=True)
@@ -348,6 +349,14 @@ class SpecOwnedArgumentFieldsTest(unittest.TestCase):
                 self.assertFalse(set(stale) & set(written))
                 self.assertEqual(written["note"], argument["note"])
                 self.assertEqual(written["disambiguation_ids"], argument["disambiguation_ids"])
+                self.assertEqual(check(""), 0)
+                # An id the spec lists on an existing argument is added after the
+                # record's own: --check reports it missing and --write adds it (#2308).
+                listed = f'disambiguations = ["{disambiguation_id}"]\n'
+                self.assertEqual(check(listed), 1)
+                self.assertEqual(write(listed)["disambiguation_ids"],
+                                 argument["disambiguation_ids"] + [disambiguation_id])
+                self.assertEqual(check(listed), 0)
                 self.assertEqual(check(""), 0)
                 # An explicit empty list is written as one and replaces stale bridges.
                 write(stated)

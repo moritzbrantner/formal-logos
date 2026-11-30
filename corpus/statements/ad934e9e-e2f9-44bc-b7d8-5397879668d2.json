@@ -1,0 +1,24 @@
+{
+  "id": "ad934e9e-e2f9-44bc-b7d8-5397879668d2",
+  "label": "An actual UNDERSTANDING_1 ancestor has a root or grounded origin boundary",
+  "paraphrase": "There is one actual concrete ancestor x of the selected bearer and one content q which x itself understands. No bearer on a nonempty finite actual-grounding path to x understands any content. The SAME x either is an actual root of that selected grounding relation at w or has an actual concrete ground there; any such ground is therefore a nonapprehender. The final q need not be the initial bearer's content. Neither necessity, divine identity, intrinsicness as causal underivedness, nor strong emergence follows. The grounded horn leaves reduction, whole-system realization, source-owned manifestation and irreducible-law accounts for independent evaluation.",
+  "lean_declaration": "TruthCore.Causality.ApprehensionOrigin.ApprehensionOriginFork",
+  "definition_ids": [
+    "a5aead97-4f58-422e-ac1f-5a4c8ae66c94",
+    "593fa90b-2400-44ea-838c-f4d25a5d2fd5",
+    "79ad453a-c22f-48a9-b6df-ffa8e0a63c63",
+    "60cf069c-9263-431d-a343-f299b4146499",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "9c6e4314-2e35-52ff-951e-db752a3c8ce2",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ],
+  "disambiguation_ids": [
+    "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"
+  ],
+  "connection_plan": {
+    "target_statement_id": "29818edd-9f5a-5414-baa2-9a7d0c8abf18",
+    "missing_bridge": "Independently warrant exclusion of the grounded terminal-apprehender horn, identify a surviving apprehending root with every relevant GOD_4 bearer, and bridge actual UNDERSTANDING_1 to the case's intellectual capacity. Existing ThinkingRootFork and RootPerfectionIntellect consumers retain those separate obligations; the present result supplies no God-intellect inference.",
+    "blocker": "A grounded terminal apprehender could be proposed as reduction, whole-system realization, manifestation or an irreducible-law outcome; original intentionality alone does not exclude those proposals. Applying preservation premise 191395d0 additionally requires a pure intellectual determination under one Has predicate, actual participated esse, efficient total giving and alignment of the efficient giver with this ground predecessor. Neither that warrant nor the pure-perfection recognition is established here."
+  }
+}

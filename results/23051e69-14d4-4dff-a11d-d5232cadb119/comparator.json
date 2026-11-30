@@ -1,0 +1,10 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.SelfSupportDiagonal.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SelfSupportDiagonal.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.SelfSupportDiagonal.selfSupportBanOfMutualBan",
+    "TruthCore.Results.Causality.SelfSupportDiagonal.selfSupportBanStrictlyWeaker"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

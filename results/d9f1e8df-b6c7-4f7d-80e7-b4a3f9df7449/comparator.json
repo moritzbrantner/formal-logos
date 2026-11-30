@@ -1,0 +1,14 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.SelfSupportDiagonal.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SelfSupportDiagonal.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.SelfSupportDiagonal.underivedOfNoSelfSupport",
+    "TruthCore.Results.Causality.SelfSupportDiagonal.mutualBanOfUnderived",
+    "TruthCore.Results.Causality.SelfSupportDiagonal.selfSupportBanOfEveryWorldIrreflexive",
+    "TruthCore.Results.Causality.SelfSupportDiagonal.necessaryRestrictedWFOfActualWF",
+    "TruthCore.Results.Causality.SelfSupportDiagonal.notNotUnderivedOfNecessaryRestrictedWF",
+    "TruthCore.Results.Causality.SelfSupportDiagonal.unionWFOfNecessaryRestrictedWF"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

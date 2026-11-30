@@ -1,0 +1,40 @@
+{
+  "id": "4bf613d6-c01d-49c0-981c-a4449c5cbeae",
+  "label": "Same necessary concrete profile exemplar is underived by excluded self-support",
+  "premise_statement_ids": [
+    "86badf93-78b1-46c1-90a2-97ed6a99d636",
+    "93804e57-d09d-4d9b-908b-29b0d86eeef7",
+    "84ae3700-f0a9-5d49-9c8c-0ccc9cb40e8a",
+    "2107b9df-b7bc-5f62-af64-9c23f6819c08",
+    "dd41c165-129a-59d3-84ce-bd13c0944901",
+    "7ff89ef4-13db-462b-b387-822ed02a2eab"
+  ],
+  "conclusion_statement_id": "0bdcf366-29c7-5d45-b603-5c929dcad976",
+  "inference_ids": [
+    "0bcd0a62-0ea0-4249-b073-d0cba389109e"
+  ],
+  "meaning": "Reuse the necessary concrete profile witness n. J1 makes any existing concrete ground of n necessary. Kant identification and rigid profile uniqueness identify that ground with n, so its edge is a self-edge of n at a world where n exists, which the self-support ban excludes. The route uses neither well-foundedness, nor any transport of support edges, nor the stronger ban on distinct mutual pairs. The support condition stays on the independently specified Profile.grounds relation. No premise is established.",
+  "term_senses": {
+    "NECESSARY": "7af298fb-a2c4-4239-919b-7685f2e1f67a"
+  },
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "c7c2f208-9651-5351-afc3-d5f3423ef415",
+    "b3c45d92-dee0-5a1a-9849-9924d3a1699d",
+    "75c193e1-bab0-5ec2-890b-9ff608b05aa7",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "47033c70-0aca-565d-9473-8399577fea54"
+  ],
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "29947523-056c-5415-a9e7-c6968fb926e1",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"
+  ],
+  "strong_version_needed": {
+    "dd41c165-129a-59d3-84ce-bd13c0944901": "The endpoint excludes concrete supporters of the exemplar at every admitted world, and the proof applies J1 at the supporter's own witness world v to make it necessary before identifying it with the exemplar. The weak selected-world version 84751fc2 constrains only supporters and edges at w, so a contingent concretum supporting the exemplar only at another world would escape both it and the self-support ban."
+  }
+}

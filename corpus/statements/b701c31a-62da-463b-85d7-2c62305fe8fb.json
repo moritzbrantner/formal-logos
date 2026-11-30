@@ -1,0 +1,15 @@
+{
+  "id": "b701c31a-62da-463b-85d7-2c62305fe8fb",
+  "label": "The selected actual concrete bearer has UNDERSTANDING_1 of some content",
+  "paraphrase": "OPEN analyst application premise: the selected bearer is concrete and exists at the selected world w, and itself actually grasps at least one content in the existing UNDERSTANDING_1 sense. The understanding predicate is interpreted at that world. No behavioural, causal-power, consumer-content or observer-attribution test is defined to settle genuine apprehension; first-person access does not itself establish the concreteness, grounding or ancestry interpretation.",
+  "lean_declaration": "TruthCore.Causality.ApprehensionOrigin.SelectedActualApprehender",
+  "definition_ids": [
+    "a5aead97-4f58-422e-ac1f-5a4c8ae66c94",
+    "60cf069c-9263-431d-a343-f299b4146499",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16",
+    "a1b2e330-388f-4120-bc5c-969642317792"
+  ],
+  "disambiguation_ids": [
+    "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"
+  ]
+}
