@@ -1,0 +1,21 @@
+{
+  "id": "ce9de526-aa30-4fd3-939c-cc75e5ca9741",
+  "label": "Actual existential support after the first-order compactness result",
+  "statement_ids": [
+    "47a97912-335f-52f7-a715-63592368f0fe",
+    "0bdcf366-29c7-5d45-b603-5c929dcad976"
+  ],
+  "date": "2026-11-30",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Audited PR #2294 at 0b20184d and contrasted standard natural ranks, accessible unbounded depth, and genuine descent using existing certificates. The unresolved local-finiteness review can reuse FiniteBranching's successor witness. Compactness limits ordinary first-order theories of the chosen support relation. It supplies no metaphysical warrant. A new conditional derivation reaches the same concrete-relative underivedness endpoint from the rigid Kant profile assumptions, all-world J1 and the diagonal of the existing no-mutual-support condition. It requires neither well-foundedness nor transport of support edges. Under Kant identification and uniqueness the endpoint also entails the no-mutual-support condition. This comparison leaves the distinct existential-support and Profile.grounds interpretations visible. A separate review checked the model scope, the six-premise argument and its reverse under the fixed profile assumptions. See docs/notes/contractive-borrowed-power-1378.md, What first-order compactness changes for the grounding routes.",
+  "blocker": "Warrant for actual supply of the selected bearer's existence, including the allegedly exhaustive contributors, is still needed. Warrant for any principled all-edge descent measure or primitive accessibility extends only as far as its exact support interpretation. For the new route, Kant identification, numerical profile uniqueness, J1 and the applicable no-self-support or stronger no-mutual-support condition remain open. Reassess the provenance argument if an independently warranted global explanation selects the obtaining supply in a source-free order.",
+  "evidence": [
+    "PR-2294",
+    "c9da9c66-3a32-5d4a-84f4-9b70187ef1b9",
+    "965ce7d5-9d7a-590f-b00d-d062b1bf07e2",
+    "6844043f-7a10-5f75-b2a3-93712d07f2b7",
+    "787799b8-0996-4c27-a655-e4fdc9ba1679",
+    "a95cbfd5-974c-44eb-b3bb-4492fae91fb6"
+  ]
+}

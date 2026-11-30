@@ -1,0 +1,37 @@
+{
+  "id": "9e9e6126-1ae1-4c5d-9c19-d88ecd6a1b44",
+  "label": "Same necessary concrete profile exemplar is underived by diagonal exclusion",
+  "premise_statement_ids": [
+    "86badf93-78b1-46c1-90a2-97ed6a99d636",
+    "93804e57-d09d-4d9b-908b-29b0d86eeef7",
+    "84ae3700-f0a9-5d49-9c8c-0ccc9cb40e8a",
+    "2107b9df-b7bc-5f62-af64-9c23f6819c08",
+    "dd41c165-129a-59d3-84ce-bd13c0944901",
+    "47a34ac9-5496-43de-a9ac-61f688790148"
+  ],
+  "conclusion_statement_id": "0bdcf366-29c7-5d45-b603-5c929dcad976",
+  "inference_ids": [
+    "a6f83b12-88e0-499d-af1e-a5225efa40ec"
+  ],
+  "meaning": "Reuse the necessary concrete profile witness. J1 makes any existing concrete ground of that witness necessary. Kant identification and rigid profile uniqueness identify the putative ground with the witness. The same present self-edge twice witnesses mutual necessary support in that world. The existing ban on mutual support therefore gives the concrete-relative endpoint, without well-foundedness or any transport of support edges. Only the diagonal of the ban is used. With Kant identification and uniqueness held fixed, the endpoint also entails the ban, since every necessary bearer would be the underived witness. The support condition stays on the independently specified Profile.grounds relation. No premise is established.",
+  "term_senses": {
+    "NECESSARY": "7af298fb-a2c4-4239-919b-7685f2e1f67a"
+  },
+  "definition_ids": [
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "c7c2f208-9651-5351-afc3-d5f3423ef415",
+    "b3c45d92-dee0-5a1a-9849-9924d3a1699d",
+    "75c193e1-bab0-5ec2-890b-9ff608b05aa7",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "47033c70-0aca-565d-9473-8399577fea54",
+    "d39970e4-1ec3-4977-9a65-a36aa90fe5d6"
+  ],
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "29947523-056c-5415-a9e7-c6968fb926e1",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"
+  ]
+}
