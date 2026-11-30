@@ -1,0 +1,10 @@
+{
+  "id": "8c3ebbb0-7997-425b-9c06-4c0f2d5cea9a",
+  "label": "Test by the first-order boundary for well-founded present existential support",
+  "subject_kind": "result",
+  "subject_id": "f21fc96e-960a-44f9-af93-0d1167d72f11",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "47a97912-335f-52f7-a715-63592368f0fe",
+  "note": "Tests what first-order theories over the support relation can carry of this premise. One first-order consequence of it (some existing being has no existing direct supporter) is independent of no self-support and of strict order, and no first-order theory in that language has exactly the well-founded interpretations as models. Not axiomatizable is not underivable: a first-order theory can entail the premise, but only by imposing a uniform finite bound on support depth (entails_wellFounded_implies_bounded_depth). A route to the premise therefore either commits to bounded depth or uses non-first-order structure (a standard ℕ-rank, a genuine well-order of times, finite ancestor sets) or a second-order reading; extra first-order vocabulary alone does not suffice. Finite countermodel search cannot separate the premise from strict order."
+}

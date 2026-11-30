@@ -1,0 +1,9 @@
+{
+  "id": "2665e6cb-6cec-4185-a290-ee7f37f662b3",
+  "label": "Actual concrete ground-ancestry: GroundAncestor m w x b, closure of actual concrete grounding",
+  "term": "actual concrete ground-ancestor",
+  "definition": "GroundAncestor m w x b is Mathlib's Relation.ReflTransGen of ActualConcreteGround m w (a1b2e330): x = b, or a finite chain of actual concrete grounds at w leads from x to b. It names no thinker and no selected existent: the thinker-local scope (ThinkerGroundAncestor) and the selected cone (Cone) are both built on it. It does not assert roothood, accessibility, well-foundedness or that the chain ends.",
+  "basis": "stipulative",
+  "note": "Split from DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY (#2292), which named this declaration while defining the thinker-local scope. Mathlib's closure, not a custom one (invariant 14). No sense role: it is generic ancestry, shared by both local scope senses of WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT.",
+  "lean_declaration": "TruthCore.Causality.CogitoNecessaryConcrete.GroundAncestor"
+}

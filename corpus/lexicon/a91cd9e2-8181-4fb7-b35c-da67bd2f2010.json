@@ -1,0 +1,7 @@
+{
+  "id": "a91cd9e2-8181-4fb7-b35c-da67bd2f2010",
+  "label": "fixpoint (ordinary)",
+  "lemma": "fixpoint",
+  "class": "ordinary",
+  "gloss": "A fixed point: a value that an operation maps to itself; a least fixpoint is the smallest set closed under given rules."
+}

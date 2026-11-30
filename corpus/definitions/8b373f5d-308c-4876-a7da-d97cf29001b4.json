@@ -1,0 +1,9 @@
+{
+  "id": "8b373f5d-308c-4876-a7da-d97cf29001b4",
+  "label": "First-order support interpretation: existing beings at w₀, R read as direct existential support",
+  "term": "support interpretation of the one-relation language (supportModel)",
+  "definition": "supportModel m supportsEsse w₀ interprets the one-binary-relation first-order language relLanguage on the beings that exist at w₀ (the subtype of m.ExistsAt w₀), reading R c x as supportsEsse w₀ c x. wellFoundedPresentEsseSupport_iff proves that WellFoundedPresentEsseSupport m supportsEsse w₀ holds exactly when the interpreted relation of this structure is well-founded: restricting targets to existing beings loses nothing because every PresentEsseSupport edge has an existing source.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.EsseSupportFirstOrder.supportModel",
+  "note": "Analyst interpretation adapter for #2056, attribution deferred. It adds no content to the primitive supportsEsse and fixes neither its applicability nor any identification with efficient causation. The language has one relation symbol and equality, no function symbols or constants. Adding first-order vocabulary (a rank sort, a clock) does not make well-foundedness first-order definable; only a standard, non-first-order reading of such structure decides it."
+}

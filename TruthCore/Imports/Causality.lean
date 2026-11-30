@@ -118,6 +118,7 @@ public import TruthCore.Causality.EsseCauseEfficiencyPriority
 public import TruthCore.Causality.EsseCausePriority
 public import TruthCore.Causality.EsseReception
 public import TruthCore.Causality.EsseReceptionDefinitionFork
+public import TruthCore.Causality.EsseSupportFirstOrder
 public import TruthCore.Causality.EssentialPower
 public import TruthCore.Causality.EternityDefinitionFork
 public import TruthCore.Causality.EventIdentityProfiles
@@ -152,6 +153,7 @@ public import TruthCore.Causality.GiverPerfectionControls
 public import TruthCore.Causality.GivingChoice
 public import TruthCore.Causality.GivingChoiceNar
 public import TruthCore.Causality.GivingPlanExceptions
+public import TruthCore.Causality.GlobalGroundingScope
 public import TruthCore.Causality.GodMaximalCausal
 public import TruthCore.Causality.GodNamingSenses
 public import TruthCore.Causality.GoodFavouring

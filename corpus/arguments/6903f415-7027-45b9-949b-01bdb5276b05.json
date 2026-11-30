@@ -10,7 +10,9 @@
   ],
   "meaning": "Strength order registration: grounding of every contingent actual concrete cone member of an occurring-thought bearer gives grounding of its contingent thinking cone members. Application only; it establishes neither statement. Strictness unverified (#1791).",
   "definition_ids": [
-    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
+    "94994cbf-5cab-43fc-9e85-bedc6992088c",
+    "2665e6cb-6cec-4185-a290-ee7f37f662b3",
+    "a1b2e330-388f-4120-bc5c-969642317792",
     "9c6e4314-2e35-52ff-951e-db752a3c8ce2",
     "6f53f286-b5e8-4b75-997a-8e314e97d6ff",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
@@ -21,13 +23,6 @@
   ],
   "weakening": true,
   "sense_bridges": [
-    {
-      "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
-      "from": "556515c9-1fcc-4ea0-b85d-2a4cad7eff79",
-      "to": "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-      "statement_id": "db72222b-cf8d-4eca-8b80-56b418d488a6",
-      "role": "conclusion"
-    },
     {
       "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
       "from": "9232f675-db0a-474c-9f00-d8e5aba69ef7",

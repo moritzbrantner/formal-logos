@@ -271,6 +271,21 @@ impl ParameterTags {
         map
     }
 
+    /// The distinct tagged binders as (declaration, parameter), their
+    /// `arguments` patterns dropped: the exporter's `tagged_parameters`
+    /// (#2239), whose instantiations `truth type-lints` reads.
+    pub fn binders(&self) -> std::collections::BTreeSet<(&str, &str)> {
+        self.tags
+            .iter()
+            .map(|tag| {
+                (
+                    tag.parameter.declaration.as_str(),
+                    tag.parameter.parameter.as_str(),
+                )
+            })
+            .collect()
+    }
+
     /// Tagged parameter → sense ids.
     pub fn by_parameter(&self) -> BTreeMap<&TaggedParameter, Vec<&str>> {
         let mut map: BTreeMap<&TaggedParameter, Vec<&str>> = BTreeMap::new();
