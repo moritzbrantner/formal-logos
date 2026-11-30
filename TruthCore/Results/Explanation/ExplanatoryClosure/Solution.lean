@@ -9,11 +9,12 @@ public import TruthCore.Results.Explanation.JointCooperation.Solution
 namespace TruthCore.Results.Explanation.ExplanatoryClosure
 open TruthCore.Explanation.ExplanatoryClosure
 open TruthCore.Causality.JointGroups TruthCore.Causality.DerivativeJointPower
+open TruthCore.Causality (FiniteCausalPath)
 open TruthCore.Logic.Regress Relation
 open TruthCore.Explanation.PSRStrength
 open TruthCore.Explanation.JointCooperation
 open TruthCore.German.Kant.CosmologicalInference
-open TruthCore.Results.Causality.DerivativeJointPower (trap_obstruction)
+open TruthCore.Results.Causality.DerivativeJointPower (source_path_of_contributor_edges trap_obstruction)
 set_option autoImplicit false
 set_option linter.constructorNameAsVariable false
 set_option linter.unusedTactic false
@@ -47,6 +48,17 @@ theorem full_supply (h : Groups E G) (Stop : E → Prop) (e : E) (hs : FullSuppl
   induction hs with
   | intrinsic e hi => exact Supply.intrinsic e hi
   | joint g ha _ ih => exact Supply.joint g ha fun y hy => ih y (Or.inl hy)
+
+/-- A full derivation reaches a stop by following contributor edges even
+though it also accounts for enablers. When the target is a stop, the
+path can have length zero. -/
+theorem full_supply_contributor_path (h : Groups E G) (Stop : E → Prop)
+    (hne : ∀ g, h.admitted g → (h.contributors g).Nonempty)
+    (e : E) (hs : FullSupply h Stop e) :
+    ∃ s, FiniteCausalPath
+      (fun a x => ∃ g, h.admitted g ∧ h.effect g = x ∧ a ∈ h.contributors g) e s ∧ Stop s :=
+  source_path_of_contributor_edges h Stop (fun g hg _ ha => ⟨g, hg, rfl, ha⟩)
+    hne e (full_supply h Stop e hs)
 
 theorem supply_full (h : Groups E G) (Stop : E → Prop) (he : ∀ g, h.enablers g = ∅) (e : E)
     (hs : Supply h Stop e) : FullSupply h Stop e := by
