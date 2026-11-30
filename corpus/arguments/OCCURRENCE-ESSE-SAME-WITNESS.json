@@ -23,7 +23,10 @@
   "meaning": "Compose the imported checks theorem while specializing concrete to HasEsseInRe of the q3 profile's own InAct and esse. The existing existence/esse premise now supplies C as well. Preserve all support-to-ground, source presence, typed cause/support and q3 dichotomy premises. The same ancestor remains the witness of necessity, root minimality, lack of existing support and represented essence–esse identity. This is an explicit intended-profile specialization, not a proof of the generic conclusion for an unrelated concrete parameter.",
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
+    "d00e4e21-88b8-4a84-993a-7b4bc9e05430",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "94994cbf-5cab-43fc-9e85-bedc6992088c",
+    "2665e6cb-6cec-4185-a290-ee7f37f662b3",
     "313f1c9b-a42e-57c1-95cc-ae404ef67fcb",
     "93f8ff82-1cff-5227-92d4-d1175c39f57b",
     "e342a237-70e5-57e5-83c7-4446383944ca",

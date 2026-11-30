@@ -16,7 +16,7 @@ premises = ["7abdee27-8abc-59d9-9b20-740616a1a8dd", "STMT-MAXIMUM-IN-BEING-CAUSE
 conclusion = "STMT-MAXIME-ENS-CAUSES-BEING-OF-ALL"
 rule = "Existential elimination, maximality projection, at-being genus policy"
 meaning = "Structural conditional connection of UNIQUE-ROOT-PERFECTION to the cheapest existing root route, via its exact Fourth Way conclusion (MAXIME_1). The SAME dictionaries and esse are retained. Project the supplied maximum and apply the existing at-being genus policy. No stronger full-genus policy, total comparison, causal identity, God naming, moral goodness, modal transport or premise truth follows. The remaining naming, classical attribute and stages 2-6 premises of the existing Catholicism route stay explicit and OPEN. Root uniqueness, necessity and perfection are surplus to this projection; it is a structural connection, not an independent philosophical discharge."
-senses = {NECESSARY = "NECESSARY_2", MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST = "a833bcdb-8e99-4079-8cb6-fc1295eb690f", WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT = "556515c9-1fcc-4ea0-b85d-2a4cad7eff79"}
+senses = {NECESSARY = "NECESSARY_2", MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST = "a833bcdb-8e99-4079-8cb6-fc1295eb690f"}
 
 [[argument]]
 id = "Selected root to Fourth Way finite controls"
@@ -34,7 +34,7 @@ premises = ["91b085c4-f1c7-5ada-9848-8e7dc753313a", "ee4ab504-c8fe-59bc-bc96-7cb
 conclusion = "STMT-MAXIME-ENS-CAUSES-BEING-OF-ALL"
 rule = "Composition with UniqueRootPerfection.derive and selected-package connection"
 meaning = "Apply the existing UniqueRootPerfection.derive theorem to its original eight hypotheses, then the selected-package connection. Retains all eight explicit policies, including the at-being genus policy; no new assumption, naming or modal transport. This is a conditional composition, not premise defense. Existing controls for the original package are reused; this batch tests the final two-premise connection separately."
-senses = {NECESSARY = "NECESSARY_2", MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST = "a833bcdb-8e99-4079-8cb6-fc1295eb690f", WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT = "556515c9-1fcc-4ea0-b85d-2a4cad7eff79"}
+senses = {NECESSARY = "NECESSARY_2", MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST = "a833bcdb-8e99-4079-8cb6-fc1295eb690f"}
 
 [[relation]]
 id = "Test by Selected root to Fourth Way finite controls"

@@ -145,6 +145,10 @@ disambiguations = ["DISAMB-BECOMING-BEING-CAUSE"]
 
 [[argument]]
 id = "UNITING-CAUSE-SENSE-FORK-COMPOSITE-HAS-UNITING-CAUSE"
+sense_bridges = [
+  { term = "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE", from = "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_1", to = "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_2", statement_id = "6af2aed7-d9bd-54f1-a4c2-4e981b22d099" },
+  { term = "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE", from = "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_1", to = "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_3", statement_id = "6af2aed7-d9bd-54f1-a4c2-4e981b22d099" },
+]
 theorem = "compositeUnitingCauseBySenseFork"
 premises = ["STMT-COMPOSITE-HAS-TWO-DISTINCT-COMPONENTS", "STMT-DIVERSE-COMPONENTS-UNITED-ONLY-BY-A-CAUSE", "STMT-UNITING-CAUSE-CAUSES-COMPOSITE-BEING", "STMT-UNITING-CAUSE-SENSES-EXHAUSTIVE", "STMT-UNITING-CAUSE-SENSE-UNIQUE", "STMT-UNITER-CAUSES-IN-ROUTE-SENSE", "STMT-UNITING-ROUTE-NO-SELF-CAUSE"]
 conclusion = "STMT-COMPOSITE-HAS-A-UNITING-CAUSE"
@@ -153,6 +157,9 @@ meaning = "Optional summary over UNITING-CAUSE_1-3 (joint sense fork) for the un
 
 [[argument]]
 id = "COMPOSITE-HAS-UNITING-CAUSE-UNITING-CAUSE-3"
+sense_bridges = [
+  { term = "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE", from = "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_1", to = "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_3", statement_id = "fbee7f15-f54b-5a67-9773-3c09ca7015f4" },
+]
 theorem = "compositeUnitingCauseFromOwnBeing"
 premises = ["STMT-COMPOSITE-HAS-TWO-DISTINCT-COMPONENTS", "STMT-DIVERSE-COMPONENTS-UNITED-ONLY-BY-A-CAUSE", "STMT-UNITING-CAUSE-CAUSES-COMPOSITE-BEING", "STMT-NOTHING-CAUSES-ITS-OWN-BEING"]
 conclusion = "STMT-COMPOSITE-HAS-A-UNITING-CAUSE"
@@ -161,6 +168,9 @@ meaning = "Per-sense argument, UNITING-CAUSE_3 (causing being): the uniter cause
 
 [[argument]]
 id = "COMPOSITE-HAS-UNITING-CAUSE-UNITING-CAUSE-1"
+sense_bridges = [
+  { term = "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE", from = "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_1", to = "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_3", statement_id = "fbee7f15-f54b-5a67-9773-3c09ca7015f4" },
+]
 theorem = "compositeUnitingCauseFromNoSelfUniting"
 premises = ["STMT-COMPOSITE-HAS-TWO-DISTINCT-COMPONENTS", "STMT-DIVERSE-COMPONENTS-UNITED-ONLY-BY-A-CAUSE", "STMT-UNITING-CAUSE-CAUSES-COMPOSITE-BEING", "STMT-NOTHING-UNITES-ITSELF"]
 conclusion = "STMT-COMPOSITE-HAS-A-UNITING-CAUSE"
@@ -177,6 +187,11 @@ meaning = "Strength order within UNITING-CAUSE_3 / BECOMING-BEING-CAUSE_3: nothi
 
 [[argument]]
 id = "IN-ACT-SENSE-FORK-NO-SELF-MOTION"
+sense_bridges = [
+  { term = "IN_ACT", from = "IN_ACT_1", to = "IN_ACT_2", statement_id = "fcf064ee-9b36-5990-b4fd-9b1549b10530" },
+  { term = "IN_ACT", from = "IN_ACT_1", to = "IN_ACT_3", statement_id = "fcf064ee-9b36-5990-b4fd-9b1549b10530" },
+  { term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_2", statement_id = "c6d6379b-6a9b-55b5-a701-3df289dfcca4" },
+]
 theorem = "noSelfMotionByActSenseFork"
 premises = ["STMT-IN-ACT-SENSES-EXHAUSTIVE", "STMT-IN-ACT-SENSE-UNIQUE", "STMT-NOTHING-MOVED-EXCEPT-AS-IN-POTENCY", "STMT-NOTHING-MOVES-EXCEPT-AS-IN-ACT", "STMT-NOTHING-IN-ACT-AND-POTENCY-IN-SAME-RESPECT"]
 conclusion = "STMT-NOTHING-MOVES-ITSELF-IN-SAME-RESPECT"
@@ -185,6 +200,7 @@ meaning = "Optional summary over IN-ACT_1-3 (joint sense fork) for the prima via
 
 [[argument]]
 id = "NO-SELF-MOTION-SAME-RESPECT-IN-ACT-1"
+strong_version_needed = { "f590a5d5-d592-5734-bffd-0936ec276c4b" = "Each per-sense argument keeps both act premises in its one sense (IN-ACT_1). The weak IN-ACT_3 mover premise with IN-ACT_1 non-simultaneity is the mixed reading, which the TERM-SENSE-FORKS-2-CONTROLS model refutes." }
 theorem = "noSelfMotionFormally"
 premises = ["STMT-NOTHING-MOVED-EXCEPT-AS-IN-POTENCY", "STMT-MOVES-ONLY-AS-FORMALLY-IN-ACT", "STMT-NOTHING-FORMALLY-IN-ACT-AND-IN-POTENCY"]
 conclusion = "STMT-NOTHING-MOVES-ITSELF-IN-SAME-RESPECT"
@@ -193,6 +209,7 @@ meaning = "Per-sense argument, IN-ACT_1 (formal act): both act premises read for
 
 [[argument]]
 id = "NO-SELF-MOTION-SAME-RESPECT-IN-ACT-3"
+strong_version_needed = { "d9daeb1e-1749-5473-9fae-04184dd5e40c" = "Each per-sense argument keeps both act premises in its one sense (IN-ACT_3). The weak IN-ACT_1 non-simultaneity with the IN-ACT_3 mover premise is the mixed reading, which the TERM-SENSE-FORKS-2-CONTROLS model refutes." }
 theorem = "noSelfMotionFormallyOrVirtually"
 premises = ["STMT-NOTHING-MOVED-EXCEPT-AS-IN-POTENCY", "STMT-MOVES-ONLY-AS-IN-ACT-FORMALLY-OR-VIRTUALLY", "STMT-NOTHING-IN-ACT-FORMALLY-OR-VIRTUALLY-AND-IN-POTENCY"]
 conclusion = "STMT-NOTHING-MOVES-ITSELF-IN-SAME-RESPECT"
@@ -225,6 +242,9 @@ meaning = "Explicit sense bridge BECOMING-BEING-CAUSE_2 → BECOMING-BEING-CAUSE
 
 [[argument]]
 id = "MOVES-AS-INCLUSIVE-ACT-FROM-FORMAL"
+sense_bridges = [
+  { term = "IN_ACT", from = "IN_ACT_1", to = "IN_ACT_3", statement_id = "f590a5d5-d592-5734-bffd-0936ec276c4b" },
+]
 theorem = "movesAsInActInclusiveFromFormal"
 premises = ["STMT-MOVES-ONLY-AS-FORMALLY-IN-ACT"]
 conclusion = "STMT-MOVES-ONLY-AS-IN-ACT-FORMALLY-OR-VIRTUALLY"
@@ -233,6 +253,9 @@ meaning = "Explicit sense bridge IN-ACT_1 → IN-ACT_3 (strength order): the for
 
 [[argument]]
 id = "FORMAL-NON-SIMULTANEITY-FROM-INCLUSIVE"
+sense_bridges = [
+  { term = "IN_ACT", from = "IN_ACT_3", to = "IN_ACT_1", statement_id = "d9daeb1e-1749-5473-9fae-04184dd5e40c" },
+]
 theorem = "nonSimultaneityFormalFromInclusive"
 premises = ["STMT-NOTHING-IN-ACT-FORMALLY-OR-VIRTUALLY-AND-IN-POTENCY"]
 conclusion = "STMT-NOTHING-FORMALLY-IN-ACT-AND-IN-POTENCY"
@@ -241,6 +264,7 @@ meaning = "Explicit sense bridge IN-ACT_3 → IN-ACT_1 (strength order): inclusi
 
 [[argument]]
 id = "TERM-SENSE-FORKS-2-CONTROLS"
+sense_mixing_control = true
 theorem = "controls"
 premises = []
 conclusion = "STMT-TERM-SENSE-FORKS-2-CONTROLS"

@@ -101,6 +101,9 @@ disambiguations = ["DISAMB-NECESSARY"]
 [[argument]]
 id = "MODAL-FORK-T"
 label = "NECESSARY_2 in KT for the root, from the T schema by T correspondence"
+sense_bridges = [
+  { term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "cb456382-efd6-554b-8ee4-c8fc193f876a" },
+]
 theorem = "forkT"
 premises = ["STMT-MODAL-STANDARD-CORRESPONDENCE-CERTIFICATE", "STMT-NECESSARY-ROOT-BOX-K", "STMT-ONTIC-T-SCHEMA", "STMT-INTENDED-BOX-T"]
 conclusion = "STMT-NECESSARY-ROOT-ON-INTENDED-READING"
@@ -111,6 +114,12 @@ strong_version_needed = { "STMT-NECESSARY-ROOT-BOX-K" = "The frame-class reading
 [[argument]]
 id = "MODAL-FORK-S4"
 label = "NECESSARY_2 in S4 for the root, from the T and 4 schemas by correspondence"
+sense_bridges = [
+  { term = "EXACT_PATH_LENGTH_VERSUS_ARBITRARY_FINITE", from = "EXACT_PATH_LENGTH_VERSUS_ARBITRARY_FINITE_1", to = "EXACT_PATH_LENGTH_VERSUS_ARBITRARY_FINITE_2", statement_id = "c3afabb3-3442-5b29-83bf-7114354b345a" },
+  { term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "cb456382-efd6-554b-8ee4-c8fc193f876a" },
+  { term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "b5fea0e6-a058-512f-bf11-ca740ebd3f06" },
+  { term = "ONE_STEP_ACCESSIBILITY_EDGE_FINITE_PATH", from = "ONE_STEP_ACCESSIBILITY_EDGE_FINITE_PATH_1", to = "ONE_STEP_ACCESSIBILITY_EDGE_FINITE_PATH_2", statement_id = "c3afabb3-3442-5b29-83bf-7114354b345a" },
+]
 theorem = "forkS4"
 premises = ["STMT-MODAL-STANDARD-CORRESPONDENCE-CERTIFICATE", "STMT-MODAL-HIJK-CONVERGENCE-CERTIFICATE", "STMT-NECESSARY-ROOT-BOX-K", "STMT-ONTIC-T-SCHEMA", "STMT-ONTIC-4-SCHEMA", "STMT-INTENDED-BOX-S4"]
 conclusion = "STMT-NECESSARY-ROOT-ON-INTENDED-READING"
@@ -121,6 +130,12 @@ strong_version_needed = { "STMT-NECESSARY-ROOT-BOX-K" = "The frame-class reading
 [[argument]]
 id = "MODAL-FORK-KTB"
 label = "NECESSARY_2 in KTB for the root, from the T and B schemas by correspondence"
+sense_bridges = [
+  { term = "EXACT_PATH_LENGTH_VERSUS_ARBITRARY_FINITE", from = "EXACT_PATH_LENGTH_VERSUS_ARBITRARY_FINITE_1", to = "EXACT_PATH_LENGTH_VERSUS_ARBITRARY_FINITE_2", statement_id = "c3afabb3-3442-5b29-83bf-7114354b345a" },
+  { term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "cb456382-efd6-554b-8ee4-c8fc193f876a" },
+  { term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "98bede5a-c5ff-5c26-9af0-10d526d422e2" },
+  { term = "ONE_STEP_ACCESSIBILITY_EDGE_FINITE_PATH", from = "ONE_STEP_ACCESSIBILITY_EDGE_FINITE_PATH_1", to = "ONE_STEP_ACCESSIBILITY_EDGE_FINITE_PATH_2", statement_id = "c3afabb3-3442-5b29-83bf-7114354b345a" },
+]
 theorem = "forkKTB"
 premises = ["STMT-MODAL-STANDARD-CORRESPONDENCE-CERTIFICATE", "STMT-MODAL-HIJK-CONVERGENCE-CERTIFICATE", "STMT-NECESSARY-ROOT-BOX-K", "STMT-ONTIC-T-SCHEMA", "STMT-ONTIC-B-SCHEMA", "STMT-INTENDED-BOX-B"]
 conclusion = "STMT-NECESSARY-ROOT-ON-INTENDED-READING"
@@ -131,6 +146,12 @@ strong_version_needed = { "STMT-NECESSARY-ROOT-BOX-K" = "The frame-class reading
 [[argument]]
 id = "MODAL-FORK-S5"
 label = "NECESSARY_2 in S5 for the root, from the T and 5 schemas by correspondence"
+sense_bridges = [
+  { term = "EXACT_PATH_LENGTH_VERSUS_ARBITRARY_FINITE", from = "EXACT_PATH_LENGTH_VERSUS_ARBITRARY_FINITE_1", to = "EXACT_PATH_LENGTH_VERSUS_ARBITRARY_FINITE_2", statement_id = "c3afabb3-3442-5b29-83bf-7114354b345a" },
+  { term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "cb456382-efd6-554b-8ee4-c8fc193f876a" },
+  { term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "6f474aba-fda0-57fa-8330-6246de589f63" },
+  { term = "ONE_STEP_ACCESSIBILITY_EDGE_FINITE_PATH", from = "ONE_STEP_ACCESSIBILITY_EDGE_FINITE_PATH_1", to = "ONE_STEP_ACCESSIBILITY_EDGE_FINITE_PATH_2", statement_id = "c3afabb3-3442-5b29-83bf-7114354b345a" },
+]
 theorem = "forkS5"
 premises = ["STMT-MODAL-STANDARD-CORRESPONDENCE-CERTIFICATE", "STMT-MODAL-HIJK-CONVERGENCE-CERTIFICATE", "STMT-NECESSARY-ROOT-BOX-K", "STMT-ONTIC-T-SCHEMA", "STMT-ONTIC-5-SCHEMA", "STMT-INTENDED-BOX-S5"]
 conclusion = "STMT-NECESSARY-ROOT-ON-INTENDED-READING"

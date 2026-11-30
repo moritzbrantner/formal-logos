@@ -177,6 +177,7 @@ public import TruthCore.Results.Causality.EsseReceptionDefinitions.RestrictedFai
 public import TruthCore.Results.Causality.EsseReceptionDefinitions.ScopeStrength.Solution
 public import TruthCore.Results.Causality.EsseReceptionDefinitions.SelectedCoverage.Solution
 public import TruthCore.Results.Causality.EsseReceptionDefinitions.TransferCoverage.Solution
+public import TruthCore.Results.Causality.EsseSupportFirstOrder.Solution
 public import TruthCore.Results.Causality.EssentialPowerUnderdetermined.Solution
 public import TruthCore.Results.Causality.EternityDefinitions.Controls.Solution
 public import TruthCore.Results.Causality.EternityDefinitions.Coverage.Solution

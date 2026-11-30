@@ -204,6 +204,7 @@ meaning = "Per-sense result for the perfection branch of 'cause': a subject that
 
 [[argument]]
 id = "NO-SELF-EFFICIENT-CAUSE-FROM-NO-SELF-MOVER"
+strong_version_needed = { "2ed50036-3aa7-5209-9aa0-ced7675701da" = "The weak version STMT-NOTHING-MOVES-ITSELF-IN-SAME-RESPECT excludes self-moving only in a respect in which the thing is being moved; a self-efficient cause need not be being moved in that respect, so the bridge to self-moving does not reach a premise of the weak version." }
 theorem = "noSelfEfficientCauseFromNoSelfMover"
 premises = ["STMT-NO-MOVER-MOVES-ITSELF-IN-ITS-RESPECT", "STMT-SELF-EFFICIENT-CAUSATION-IS-SELF-MOVING"]
 conclusion = "STMT-NOTHING-IS-EFFICIENT-CAUSE-OF-ITSELF"
