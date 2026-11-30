@@ -17,6 +17,11 @@ paraphrase = "OPEN analyst foundation premise, weaker sibling of selected-cone w
 definitions = ["4a531959-03ed-481c-ba25-d8c26fd607c5", "d81bce34-3a60-4a77-a5b8-5f58bed6f059", "a5aead97-4f58-422e-ac1f-5a4c8ae66c94", "60cf069c-9263-431d-a343-f299b4146499", "73eb4475-e00d-41bb-80d6-6656823d5b16", "a1b2e330-388f-4120-bc5c-969642317792"]
 disambiguations = ["c529e8d3-43e3-53a8-a82f-3955e9815265", "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"]
 
+[statement.connection_plan]
+target_statement_id = "29818edd-9f5a-5414-baa2-9a7d0c8abf18"
+missing_bridge = "This premise reaches the case only as a premise of the origin fork ad934e9e-e2f9-44bc-b7d8-5397879668d2 (sibling route to the selected-cone premise), whose own plan to 29818edd-9f5a-5414-baa2-9a7d0c8abf18 names the remaining bridges: independent exclusion of the grounded terminal-apprehender horn, identification of a surviving apprehending root with every relevant GOD_4 bearer, and a bridge from actual UNDERSTANDING_1 to the case's intellectual capacity."
+blocker = "The origin fork retains the grounded horn, which reduction, whole-system realization, manifestation or irreducible-law proposals could occupy; original intentionality alone does not exclude them, and no root-to-God or intellectual-capacity bridge is supplied here."
+
 [[statement]]
 id = "A self-grounded nonapprehender separates apprehender accessibility from cone well-foundedness"
 lean = "Control.Strictness"
@@ -70,3 +75,12 @@ object_id = "The selected bearer is accessible under apprehending actual-ground 
 verification_result_id = "Selected-cone well-foundedness entails apprehending-predecessor accessibility"
 strictness_result_id = "A self-grounded nonapprehender separates the two foundation premises"
 note = "Same Profile, world and selected bearer, for every understanding frame. The weak version constrains only descent through apprehending actual-ground predecessors, so nonapprehending grounds below the selected bearer may regress or cycle. Strict: the finite self-grounded-nonapprehender control satisfies the weak version and fails the strong one. No certified difference (#1598) is supplied. Neither statement is established by the relation."
+
+[[relation]]
+id = "Test by ApprehensionOriginAccessible.strictness (1b1e3f09)"
+subject_kind = "result"
+subject_id = "A self-grounded nonapprehender separates the two foundation premises"
+predicate = "tests"
+object_kind = "statement"
+object_id = "1b1e3f09-f2e9-5949-9c3b-8f7fce26a403"
+note = "Tests how much of selected-cone well-foundedness the apprehension origin fork needs. In the finite control the selected apprehender's only ground is a self-grounded nonapprehender: full-cone foundation fails, while apprehending-predecessor accessibility holds, so the origin fork's weakest sufficient premise is strictly weaker than 1b1e3f09-f2e9-5949-9c3b-8f7fce26a403. It says nothing about whether 1b1e3f09 holds."

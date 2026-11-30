@@ -14,5 +14,10 @@
   "disambiguation_ids": [
     "c529e8d3-43e3-53a8-a82f-3955e9815265",
     "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0"
-  ]
+  ],
+  "connection_plan": {
+    "target_statement_id": "29818edd-9f5a-5414-baa2-9a7d0c8abf18",
+    "missing_bridge": "This premise reaches the case only as a premise of the origin fork ad934e9e-e2f9-44bc-b7d8-5397879668d2 (sibling route to the selected-cone premise), whose own plan to 29818edd-9f5a-5414-baa2-9a7d0c8abf18 names the remaining bridges: independent exclusion of the grounded terminal-apprehender horn, identification of a surviving apprehending root with every relevant GOD_4 bearer, and a bridge from actual UNDERSTANDING_1 to the case's intellectual capacity.",
+    "blocker": "The origin fork retains the grounded horn, which reduction, whole-system realization, manifestation or irreducible-law proposals could occupy; original intentionality alone does not exclude them, and no root-to-God or intellectual-capacity bridge is supplied here."
+  }
 }

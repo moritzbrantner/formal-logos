@@ -1,0 +1,10 @@
+{
+  "id": "a63778ff-0959-4789-8256-6d937abc4a8a",
+  "label": "Test by ApprehensionOriginAccessible.strictness (1b1e3f09)",
+  "subject_kind": "result",
+  "subject_id": "e275041a-61da-4662-b2c6-a2a9d438eae1",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "1b1e3f09-f2e9-5949-9c3b-8f7fce26a403",
+  "note": "Tests how much of selected-cone well-foundedness the apprehension origin fork needs. In the finite control the selected apprehender's only ground is a self-grounded nonapprehender: full-cone foundation fails, while apprehending-predecessor accessibility holds, so the origin fork's weakest sufficient premise is strictly weaker than 1b1e3f09-f2e9-5949-9c3b-8f7fce26a403. It says nothing about whether 1b1e3f09 holds."
+}
