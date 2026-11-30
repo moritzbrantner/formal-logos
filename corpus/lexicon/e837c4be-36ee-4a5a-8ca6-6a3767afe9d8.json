@@ -1,0 +1,7 @@
+{
+  "id": "e837c4be-36ee-4a5a-8ca6-6a3767afe9d8",
+  "label": "setoid (ordinary)",
+  "lemma": "setoid",
+  "class": "ordinary",
+  "gloss": "A type with a chosen equivalence relation (Lean's Setoid structure), used to form a quotient."
+}
