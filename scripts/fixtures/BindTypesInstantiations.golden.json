@@ -1,0 +1,260 @@
+{
+ "echo": {
+  "tagged_parameters": [
+   [
+    "TruthCore.InstantiationFixture.Tagged",
+    "God"
+   ],
+   [
+    "TruthCore.InstantiationFixture.Tagged",
+    "Rel"
+   ],
+   [
+    "TruthCore.InstantiationFixture.Frame",
+    "pred"
+   ],
+   [
+    "TruthCore.InstantiationFixture.Missing",
+    "X"
+   ]
+  ],
+  "tagged_resolved": [
+   [
+    "TruthCore.InstantiationFixture.Tagged",
+    "God",
+    3
+   ],
+   [
+    "TruthCore.InstantiationFixture.Tagged",
+    "Rel",
+    4
+   ]
+  ],
+  "tagged_unresolved": [
+   [
+    "TruthCore.InstantiationFixture.Frame",
+    "pred",
+    "not a binder of the declaration's type"
+   ],
+   [
+    "TruthCore.InstantiationFixture.Missing",
+    "X",
+    "unknown declaration"
+   ]
+  ]
+ },
+ "instantiations": {
+  "F": [],
+  "G": [],
+  "Rel": [],
+  "Rel2": [],
+  "hAlias": [
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "alias_of": "TruthCore.InstantiationFixture.isGod",
+     "applied": 0,
+     "constant": "TruthCore.InstantiationFixture.isGodAlias"
+    },
+    "parameter": "God"
+   },
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "name": "Rel",
+     "variable": 1
+    },
+    "parameter": "Rel"
+   }
+  ],
+  "hApplied": [
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 1,
+     "name": "Rel2",
+     "variable": 2
+    },
+    "parameter": "God"
+   },
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "name": "Rel",
+     "variable": 1
+    },
+    "parameter": "Rel"
+   }
+  ],
+  "hAppliedProjection": [
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 3,
+     "constant": "TruthCore.InstantiationFixture.Frame.rel",
+     "extra_arguments": 1,
+     "field": "rel",
+     "projection_of": "TruthCore.InstantiationFixture.Frame"
+    },
+    "parameter": "God"
+   },
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "name": "Rel",
+     "variable": 1
+    },
+    "parameter": "Rel"
+   }
+  ],
+  "hBound": [
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "bound": true
+    },
+    "parameter": "God"
+   },
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "name": "Rel",
+     "variable": 1
+    },
+    "parameter": "Rel"
+   }
+  ],
+  "hConstant": [
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "constant": "TruthCore.InstantiationFixture.isGod"
+    },
+    "parameter": "God"
+   },
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "name": "Rel",
+     "variable": 1
+    },
+    "parameter": "Rel"
+   }
+  ],
+  "hEta": [
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "constant": "TruthCore.InstantiationFixture.isGod"
+    },
+    "parameter": "God"
+   },
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "name": "Rel",
+     "variable": 1
+    },
+    "parameter": "Rel"
+   }
+  ],
+  "hLambda": [
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "other": true
+    },
+    "parameter": "God"
+   },
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "name": "Rel",
+     "variable": 1
+    },
+    "parameter": "Rel"
+   }
+  ],
+  "hNone": [],
+  "hPartial": [
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "constant": "TruthCore.InstantiationFixture.isGod"
+    },
+    "parameter": "God"
+   }
+  ],
+  "hProjection": [
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 2,
+     "constant": "TruthCore.InstantiationFixture.Frame.pred",
+     "extra_arguments": 0,
+     "field": "pred",
+     "projection_of": "TruthCore.InstantiationFixture.Frame"
+    },
+    "parameter": "God"
+   },
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "name": "Rel",
+     "variable": 1
+    },
+    "parameter": "Rel"
+   }
+  ],
+  "hVariable": [
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "name": "G",
+     "variable": 0
+    },
+    "parameter": "God"
+   },
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "name": "Rel",
+     "variable": 1
+    },
+    "parameter": "Rel"
+   }
+  ],
+  "⊢": [
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "constant": "TruthCore.InstantiationFixture.isGod"
+    },
+    "parameter": "God"
+   },
+   {
+    "declaration": "TruthCore.InstantiationFixture.Tagged",
+    "filler": {
+     "applied": 0,
+     "name": "Rel",
+     "variable": 1
+    },
+    "parameter": "Rel"
+   }
+  ]
+ }
+}
