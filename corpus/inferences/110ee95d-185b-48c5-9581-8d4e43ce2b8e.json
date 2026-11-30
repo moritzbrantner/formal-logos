@@ -1,0 +1,10 @@
+{
+  "id": "110ee95d-185b-48c5-9581-8d4e43ce2b8e",
+  "label": "Outcome data classify a failed grasp's anticipation but not its earlier perception (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "6cd20bcb-248b-4394-941c-6f5817c9e97c",
+  "rule": "Explicit classifiers and the exact-criterion characterization on named equal-data episodes",
+  "meaning": "Reuse CorrectionCriterion.characterization (result 0590fe21): two named episodes with the same failed outcome and contrary perceptual correctness falsify fiber invariance for the earlier perception under the outcome; two interrupted episodes with the same outcome and interruption signal do so under the enriched data. Explicit classifiers establish exact classification of the anticipation by the outcome and of the perception by the outcome on uninterrupted episodes. Supplied correctness is not justified by factorization.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
