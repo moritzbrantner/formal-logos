@@ -36,13 +36,13 @@ theorem checks {W B Episode P A : Type}
     (hExhaustive : DistinctEsseCauseDichotomyReading p)
     (hNoSelfCause : EssentialPrinciplesCannotCauseDistinctEsseReading p) :
     SameWitnessEssenceIdentity m Occurs Bears R w p := by
-  obtain ⟨b, e, n, he, hb, ha, hc, hn, hNec, hRoot⟩ :=
+  obtain ⟨n, ha, hc, hn, hNec, hRoot⟩ :=
     TruthCore.Results.Causality.CogitoNecessaryConcrete.necessaryConcreteRootAncestor
       m Occurs Bears w hOccurs hBearer hConcrete hExists hAcc hGrounded hEM
   have hNo : ∀ c, m.ontic.ExistsAt w c → ¬ R w c n := by
     intro c hce hR
     exact hRoot c (hSupport c n hce hc hn hR)
-  refine ⟨b, e, n, he, hb, ha, hc, hn, hNec, hRoot, hNo, ?_⟩
+  refine ⟨n, ha, hc, hn, hNec, hRoot, hNo, ?_⟩
   exact TruthCore.Results.Causality.UnderivedEssenceEsse.actual_identity_direct
     m.ontic R w p n hn hNo hEM hInAct hPresent hTyped hExhaustive hNoSelfCause
 /-- A necessary bearer need not itself be the minimal ancestor. The root
@@ -61,10 +61,10 @@ theorem recipient_control : NecessaryRecipientControl := by
   refine ⟨⟨(), trivial⟩, (fun _ _ => ⟨true, rfl⟩), (fun _ _ _ _ => trivial),
     (fun _ _ _ _ => trivial), (fun b _ _ _ => hAcc b), ?_, ?_,
     (fun _ _ => trivial), ?_, (by decide), ?_, rfl⟩
-  · intro _ _ _ _ _ _ _ _ hcont
+  · intro _ _ _ _ hcont
     obtain ⟨_, v, _, hv⟩ := hcont
     exact (hv trivial).elim
-  · exact ⟨true, (), true, trivial, rfl, Relation.ReflTransGen.refl,
+  · exact ⟨true, ⟨true, (), trivial, rfl, Relation.ReflTransGen.refl⟩,
       trivial, trivial, fun _ _ => trivial⟩
   · intro h
     exact h false trivial ⟨rfl, rfl, rfl⟩

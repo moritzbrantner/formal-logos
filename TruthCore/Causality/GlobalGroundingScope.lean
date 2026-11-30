@@ -50,42 +50,29 @@ open TruthCore.German.Kant.CosmologicalInference (NecessaryAt ContingentAt)
 
 variable {W B Episode : Type}
 
-/-- The thinker-local scope (#2292): `x` is an actual concrete ground-ancestor
-of some bearer of an occurring thought at `w`, that is, `x` is such a bearer or
-a finite chain of actual concrete grounds leads from `x` to one. This is the
-scope over which `ThinkerAncestryGrounded` quantifies and in which the
-thinker-local conclusions place their witness. The generic `GroundAncestor`
-has no thinker in it, and `SelectedAncestry.Cone` is built on it too. -/
-def ThinkerGroundAncestor (m : Profile W B) (Occurs : Episode → Prop)
-    (Bears : B → Episode → Prop) (w : W) (x : B) : Prop :=
-  ∃ b e, Occurs e ∧ Bears b e ∧ GroundAncestor m w x b
+/-! `ThinkerGroundAncestor`, the thinker-local scope (sense _1, #2292), is
+declared in this namespace by `TruthCore.Causality.CogitoNecessaryConcrete`,
+below the thinker-local vocabulary that is stated over it (#2296). -/
 
 /-- `ThinkerAncestryGrounded` is the anti-brute-root premise restricted to the
-thinker-local scope `ThinkerGroundAncestor`, and to nothing wider or narrower. -/
+thinker-local scope `ThinkerGroundAncestor`, and to nothing wider or narrower.
+Since #2296 its body is stated over that scope, so this holds by `Iff.rfl`. -/
 theorem thinkerAncestryGrounded_iff (m : Profile W B) (Occurs : Episode → Prop)
     (Bears : B → Episode → Prop) (w : W) :
     ThinkerAncestryGrounded m Occurs Bears w ↔
       ∀ x, ThinkerGroundAncestor m Occurs Bears w x → m.concrete x →
         m.ontic.ExistsAt w x → ContingentAt m.ontic w x →
-          ∃ y, ActualConcreteGround m w y x := by
-  constructor
-  · rintro h x ⟨b, e, he, hb, hx⟩
-    exact h b e x he hb hx
-  · intro h b e x he hb hx
-    exact h x ⟨b, e, he, hb, hx⟩
+          ∃ y, ActualConcreteGround m w y x :=
+  Iff.rfl
 
 /-- The thinker-local necessary-ancestor conclusion places its witness in the
-thinker-local scope. -/
+thinker-local scope (by `Iff.rfl` since #2296). -/
 theorem necessaryConcreteAncestorOfThinker_iff (m : Profile W B)
     (Occurs : Episode → Prop) (Bears : B → Episode → Prop) (w : W) :
     NecessaryConcreteAncestorOfThinker m Occurs Bears w ↔
       ∃ x, ThinkerGroundAncestor m Occurs Bears w x ∧ m.concrete x ∧
-        m.ontic.ExistsAt w x ∧ NecessaryAt m.ontic w x := by
-  constructor
-  · rintro ⟨b, e, x, he, hb, hx, hc, hex, hn⟩
-    exact ⟨x, ⟨b, e, he, hb, hx⟩, hc, hex, hn⟩
-  · rintro ⟨x, ⟨b, e, he, hb, hx⟩, hc, hex, hn⟩
-    exact ⟨b, e, x, he, hb, hx, hc, hex, hn⟩
+        m.ontic.ExistsAt w x ∧ NecessaryAt m.ontic w x :=
+  Iff.rfl
 
 /-- How the thinker-local and selected-cone scopes relate: an actual concrete
 candidate lies in the thinker-local scope exactly when it lies in the selected
