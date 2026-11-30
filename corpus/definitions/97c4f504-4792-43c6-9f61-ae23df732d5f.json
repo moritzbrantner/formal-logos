@@ -5,5 +5,18 @@
   "definition": "`ActualizationFrame.quiddity x`: the nature of x, represented as the respect in which x is actually what it is ('humanitas ... in actu', q.3 a.4 co.). It is the same notion as DEF-ESSENCE-THOMISTIC-NATURE, represented as a respect of the GradesFrame rather than a value of q.3 a.4's Principle sort; no law identifies the two representations. Respect identity is identity of content.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.DependenceToActOfBeing.ActualizationFrame.quiddity",
-  "note": "Stipulative analyst definition, attribution deferred; navigated from ST I q.4 a.1 ad 3, q.3 a.4 co. and De ente capp.3-4 (Baur/Koch), read in the materialized witnesses (docs/notes/rdep-to-ract.md)."
+  "note": "Stipulative analyst definition, attribution deferred; navigated from ST I q.4 a.1 ad 3, q.3 a.4 co. and De ente capp.3-4 (Baur/Koch), read in the materialized witnesses (docs/notes/rdep-to-ract.md).",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "ActualizationFrame.quiddity x is the nature of x, represented as the respect in which x is actually what it is ('humanitas ... in actu', q.3 a.4 co.). A frame supplies the map from beings to respects; Lean fixes only its type.",
+    "examples": [
+      "The humanity of Socrates, as the respect in which he is actually a man."
+    ],
+    "exclusions": [
+      "q.3 a.4's essenceOf, a value of the Principle sort: the same notion (DEF-ESSENCE-THOMISTIC-NATURE) in another representation, with no law identifying the two."
+    ],
+    "open_obligations": [
+      "Respect identity is read as identity of content; that two beings' quiddities are identical exactly when their natures are is not argued."
+    ]
+  }
 }

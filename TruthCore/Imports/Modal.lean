@@ -28,12 +28,14 @@ public import TruthCore.Modal.DeonticFutureBoundary
 public import TruthCore.Modal.DesignatedValidity
 public import TruthCore.Modal.DesignatedValidityCertificate
 public import TruthCore.Modal.DivineProfile
+public import TruthCore.Modal.DyadicDeontic
 public import TruthCore.Modal.Examples
 public import TruthCore.Modal.ExistenceDegreeAttainment
 public import TruthCore.Modal.ExistenceDegrees
 public import TruthCore.Modal.FiniteHitting.FiniteControls
 public import TruthCore.Modal.FiniteHitting.Vocabulary
 public import TruthCore.Modal.FixedInitial535
+public import TruthCore.Modal.FrameBox
 public import TruthCore.Modal.GraphBridge
 public import TruthCore.Modal.GraphBridgeCertificate
 public import TruthCore.Modal.HistoryContrastive

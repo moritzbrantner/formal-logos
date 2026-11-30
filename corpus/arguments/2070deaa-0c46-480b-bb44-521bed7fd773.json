@@ -1,0 +1,40 @@
+{
+  "id": "2070deaa-0c46-480b-bb44-521bed7fd773",
+  "label": "Conditional-obligation core laws from the selection clause",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "de1b8911-817d-4f7e-86b5-610c540498bd",
+  "inference_ids": [
+    "fd1fdb9a-23fb-4dd6-a017-343030e2d0c1"
+  ],
+  "meaning": "Premise-free general laws. Reuses Would, accessibleSelection, leastSelection and the monadic compatibility theorem rather than restating them; new are the ideality wrapper, the ordering profile's choice coherence and restricted strengthening, the reduction's strengthening and contrary-to-duty triviality, the empty-selection conventions and the context-indexed ought-implies-can characterization. No #2190 marker: the argument has no premises. Establishes no moral premise.",
+  "definition_ids": [
+    "2faf7bd7-8295-42e7-a16f-79668fdcd989",
+    "ac8c1fd8-884f-5f95-8a3a-e25870b8a5bd",
+    "a34adcec-4ca4-4c6b-8e06-478ad4431936",
+    "a8cfe163-39bf-47e3-9198-20333b4f640a",
+    "e739d3d6-ae08-4aa2-8f15-29c21733f727",
+    "ee06f89a-a75a-4e38-a9be-a291596bdac2",
+    "f4f49ce3-5ed9-4d3c-a402-0d3a59fbcd52",
+    "f792419e-d74f-4bc8-9ce6-ff2a568e5cae"
+  ],
+  "disambiguation_ids": [
+    "8cf3d5d7-b9d9-4d92-a044-3a1a8dda6bd0",
+    "cacdd6f5-a018-4d35-a409-f5dc0f61904e"
+  ],
+  "sense_bridges": [
+    {
+      "term": "CONDITIONAL_OBLIGATION",
+      "from": "223c3845-ed31-4f7b-894f-744eda027a99",
+      "to": "19c7161b-888d-4331-a7dd-66399d328b56",
+      "statement_id": "de1b8911-817d-4f7e-86b5-610c540498bd",
+      "role": "conclusion"
+    },
+    {
+      "term": "CONDITIONAL_OBLIGATION",
+      "from": "2333780d-896e-4679-a07c-6ae2df95d96b",
+      "to": "19c7161b-888d-4331-a7dd-66399d328b56",
+      "statement_id": "de1b8911-817d-4f7e-86b5-610c540498bd",
+      "role": "conclusion"
+    }
+  ]
+}

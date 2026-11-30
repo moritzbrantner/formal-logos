@@ -1,0 +1,11 @@
+{
+  "id": "925e529c-e3c2-40ca-870b-59a2014122aa",
+  "label": "Audit unrestricted preservation against the actual acquisition mechanism",
+  "argument_id": "271d1e49-4c1d-4a8f-b870-6a1795f32cc4",
+  "challenge_module": "TruthCore.Results.Causality.FunctionHistory.Challenge",
+  "solution_module": "TruthCore.Results.Causality.FunctionHistory.Solution",
+  "theorem": "TruthCore.Results.Causality.FunctionHistory.preservationAudit",
+  "comparator_config": "results/925e529c-e3c2-40ca-870b-59a2014122aa/comparator.json",
+  "status": "solution-present",
+  "description": "Exact equivalence inside the finite-origin mechanism: unrestricted backward preservation has no nonempty selected realization. This exposes the cost of a proposed broad preservation heuristic without identifying it with GivingPreservesDeterminations."
+}

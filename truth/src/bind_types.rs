@@ -124,12 +124,22 @@ impl<'a> Inputs<'a> {
 }
 
 /// The exporter description without what `context` and `type-lints` do not use
-/// (wrappers, core heads, senses, expression contracts). Tagged-binder
+/// (wrappers, core heads, expression contracts). `senses` (sense constants
+/// reached, unfolding stopped at each) is kept where the exporter gave it: the
+/// theorems of arguments with `term_senses` or `sense_bridges`. Tagged-binder
 /// `instantiations` (#2239) are kept for `type-lints`.
 fn slim(described: &Value) -> Value {
     fn item(value: &Value) -> Value {
         let mut out = Obj::new();
-        for key in ["name", "prop", "head", "type", "reaches", "instantiations"] {
+        for key in [
+            "name",
+            "prop",
+            "head",
+            "type",
+            "reaches",
+            "senses",
+            "instantiations",
+        ] {
             if let Some(field) = value.get(key) {
                 out.insert(key.into(), field.clone());
             }
@@ -193,6 +203,7 @@ pub fn write(
             }
         }
     }
+    let senses_digest = active_sense_digest(corpus);
     let lookup: HashMap<&str, &Value> = described
         .iter()
         .filter(|entry| entry.get("error").is_none())
@@ -219,6 +230,10 @@ pub fn write(
                "input_digest": inputs.digest(solution), "description": slim(description)});
         if let Some(digest) = &run_digest {
             entry["tracked_digest"] = json!(digest);
+            // The run that gives `tracked_kinds` was also given the active
+            // sense constants, at which the exporter stops unfolding for
+            // `senses`: a later change of that set leaves `senses` stale.
+            entry["sense_digest"] = json!(senses_digest);
         }
         if let Some(digest) = &run_tagged {
             entry["tagged_digest"] = json!(digest);
@@ -266,6 +281,27 @@ pub fn tagged_digest<'n>(pairs: impl Iterator<Item = (&'n str, &'n str)>) -> Str
         .map(|(declaration, parameter)| format!("{declaration}\t{parameter}"))
         .collect();
     tracked_digest(lines.iter().map(String::as_str))
+}
+
+/// The digest of the active sense set (each active sense's id and Lean
+/// declaration), as recorded per cache entry under `sense_digest`. The
+/// exporter's `senses` stop unfolding at the active sense declarations, so an
+/// entry's `senses` hold only for the set it was described for: registering
+/// or retiring a sense changes them even where the tracked set (definition
+/// and sense declarations together) stays the same.
+pub fn active_sense_digest(corpus: &Corpus) -> String {
+    let mut lines: Vec<String> = corpus
+        .records("disambiguations")
+        .into_iter()
+        .flat_map(crate::senses::active_senses)
+        .map(|sense| {
+            let field = |key: &str| sense.get(key).and_then(Value::as_str).unwrap_or_default();
+            format!("{}\t{}", field("id"), field("lean_declaration"))
+        })
+        .collect();
+    lines.sort_unstable();
+    lines.dedup();
+    format!("sha256:{}", sha256_hex(lines.join("\n").as_bytes()))
 }
 
 /// A loaded cache.
@@ -319,6 +355,14 @@ impl Cache {
         self.entries
             .get(result)
             .and_then(|entry| entry.get("tagged_digest"))
+            .and_then(Value::as_str)
+    }
+
+    /// The active-sense digest recorded with a result's entry, if any.
+    pub fn sense_digest_of(&self, result: &str) -> Option<&str> {
+        self.entries
+            .get(result)
+            .and_then(|entry| entry.get("sense_digest"))
             .and_then(Value::as_str)
     }
 

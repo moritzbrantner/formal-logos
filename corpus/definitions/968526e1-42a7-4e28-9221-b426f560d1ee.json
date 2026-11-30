@@ -5,5 +5,22 @@
   "definition": "RealizedBy Realizes x k d: x has the determination d by its constituent k; k is the reality of d in x (Realizes, a declared primitive). Examples: a body has its shape by its form; on the classical account a simple being has its being, its wisdom and its power each by its one nature. Non-examples: a constituent that is a principle of limitation (prime matter, a bare limit) realizes no actuality; a cause outside x does not realize x's determinations. Distinguishing conditions: it is not identity of k with d (one constituent may realize several determinations distinguished by reason), and it is not causation. Whether realization at a simple being is real identity, and whether a constituent realizes the same determinations at every world (no accidents), are not encoded. Structural properties: none encoded.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.SimpleUnityCarriage.RealizedBy",
-  "note": "Stipulative analyst notion for #2145 lane U, attribution deferred. See docs/notes/causal-perfection-transfer.md, section 'Carriage from the unity of a simple root'."
+  "note": "Stipulative analyst notion for #2145 lane U, attribution deferred. See docs/notes/causal-perfection-transfer.md, section 'Carriage from the unity of a simple root'.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "RealizedBy Realizes x k d is Realizes x k d: the being x has the determination d by its constituent k; k is the reality of d in x. A model supplies Realizes : B → K → D → Prop.",
+    "examples": [
+      "A body has its shape by its form.",
+      "On the classical account a simple being has its being, its wisdom and its power each by its one nature."
+    ],
+    "exclusions": [
+      "Identity of k with d: one constituent may realize several determinations distinguished by reason.",
+      "Causation: a cause outside x does not realize x's determinations.",
+      "A principle of limitation (prime matter, a bare limit), which realizes no actuality."
+    ],
+    "open_obligations": [
+      "Whether realization at a simple being is real identity is not encoded.",
+      "Whether a constituent realizes the same determinations at every world (no accidents) is not encoded; no structural property is assumed."
+    ]
+  }
 }

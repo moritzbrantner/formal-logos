@@ -1,0 +1,10 @@
+{
+  "id": "fd1fdb9a-23fb-4dd6-a017-343030e2d0c1",
+  "label": "Conditional-obligation core laws from the selection clause (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "de1b8911-817d-4f7e-86b5-610c540498bd",
+  "rule": "Unfold the selection clause; reuse CounterfactualSelection.conjunction, weaken_consequent, excludes_opposite and DeonticFutureBoundary.compatibility; Nat.find for the limit assumption",
+  "meaning": "Premise-free general laws. Reuses Would, accessibleSelection, leastSelection and the monadic compatibility theorem rather than restating them; new are the ideality wrapper, the ordering profile's choice coherence and restricted strengthening, the reduction's strengthening and contrary-to-duty triviality, the empty-selection conventions and the context-indexed ought-implies-can characterization. No #2190 marker: the argument has no premises. Establishes no moral premise.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

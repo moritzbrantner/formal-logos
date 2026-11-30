@@ -1,0 +1,16 @@
+{
+  "id": "33dea29a-be9e-47a5-a77b-0a944c888f14",
+  "label": "A selected child has an unselected parent somewhere in the history",
+  "paraphrase": "Given at least one selected token in the supplied finite-origin mechanism, some actual retention link has a selected child and an unselected parent, and universal backward preservation of this same historical profile fails. This denies neither the parent’s actual capacities nor other functions, finality or possible intellectual governance. It is not a countermodel to pure-perfection preservation in total giving of esse.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.AcquisitionConsequence",
+  "definition_ids": [
+    "21d91875-505c-499c-a2c3-c502719f0eea",
+    "986a1ed7-7d62-41cc-ae6c-43ce7a3ed26b",
+    "9122cf3c-6805-41f4-bfbb-860f76f20a05"
+  ],
+  "connection_plan": {
+    "target_statement_id": "191395d0-e3ac-4aea-bff5-77dd437993b9",
+    "missing_bridge": "For a proposed application of pure-determination preservation, identify the SAME Has-profile in source and recipient with this Selected profile, identify the selected RetentionLink with efficient total giving of participated esse, and warrant actual participation and purity. The boundary would then constrain that specific application. No derivation of the preservation principle itself is claimed; an applicable purity criterion must independently explain why this historical profile is excluded or realized differently.",
+    "blocker": "The actual mechanism is reproduction and its determination is relational selection history. Neither total esse-giving nor purity is supplied, so this conditional result presently has no root-route consumer. The premise-free mechanism calibration separately tests the broad preservation rationale without refuting 191395d0."
+  }
+}

@@ -374,7 +374,12 @@ pub fn tool_input_with(
                 .get("argument_id")
                 .and_then(Value::as_str)
                 .and_then(|id| corpus.get("arguments", id));
-            argument.is_some_and(|argument| pyfmt::truthy(argument.fields.get("term_senses")))
+            // Sense checks (`term_senses`), and the bridge lint of `truth
+            // type-lints`, which reads `senses` from the cache.
+            argument.is_some_and(|argument| {
+                pyfmt::truthy(argument.fields.get("term_senses"))
+                    || pyfmt::truthy(argument.fields.get("sense_bridges"))
+            })
         })
         .map(|request| text(field(&request.record, "theorem")))
         .collect();

@@ -1,0 +1,9 @@
+{
+  "id": "e7164334-711b-4686-ad58-9ad5ccf0c4cf",
+  "label": "Token and fact adapter for the computed retention history",
+  "term": "token and fact adapter for the computed retention history",
+  "definition": "Uses the existing Arena with generation tokens as beings and token/phase pairs as facts (presence, selected function, successful output). Existence is computed presence; the reproductive cause field is the computed retention link. Function-to-output explanation requires the same selected and currently successful performer. Output-to-function explanation requires the computed retention of its successor. These are stipulated local explanatory readings, not deductions that history causes current capacity and not an exhaustive account of explanation. Historical coverage and decreasing generation rank of the alternating ancestry are checked. The finite three-fact calibration instead compares an eligible acquired function alone with a class also containing the granted intrinsic base; the reverse-Nat calibration tests accessibility independently of strict acyclicity.",
+  "basis": "stipulative",
+  "note": "Analyst formulation; attribution deferred. See docs/notes/function-history-source-scope.md. Mechanism applicability, historical-function sufficiency and source-level cognitive transfer remain separate from checked consequence. No source claim or metaphysical coherence verdict is added.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.HistoryAdapter.arena"
+}

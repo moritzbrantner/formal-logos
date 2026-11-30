@@ -1,0 +1,25 @@
+{
+  "id": "8cf3d5d7-b9d9-4d92-a044-3a1a8dda6bd0",
+  "label": "Conditional permission: dual weak permission versus free-choice permission",
+  "term": "conditional permission",
+  "sense_definition_ids": [
+    "e739d3d6-ae08-4aa2-8f15-29c21733f727",
+    "6ad41f99-4293-4dcb-aeea-fc5fbde951d4"
+  ],
+  "resolution": "CONDITIONAL_PERMISSION_1 is the dual of CONDITIONAL_OBLIGATION_1 at one context; CONDITIONAL_PERMISSION_2 requires each disjunct separately permitted. Dual permission of a disjunction does not give free choice (Controls); no argument passes from _1 of A ∪ B to _2. Neither is issued authorization (RossPermission.Strong) or feasibility.",
+  "term_label": "CONDITIONAL_PERMISSION",
+  "senses": [
+    {
+      "id": "8524fd00-ff12-465c-8aee-8cd153bd701a",
+      "label": "CONDITIONAL_PERMISSION_1",
+      "definition_id": "e739d3d6-ae08-4aa2-8f15-29c21733f727",
+      "lean_declaration": "TruthCore.Modal.DyadicDeontic.CPerm"
+    },
+    {
+      "id": "554ae47e-1279-41b3-a6d8-fb16b482d099",
+      "label": "CONDITIONAL_PERMISSION_2",
+      "definition_id": "6ad41f99-4293-4dcb-aeea-fc5fbde951d4",
+      "lean_declaration": "TruthCore.Modal.DyadicDeontic.FreeChoice"
+    }
+  ]
+}

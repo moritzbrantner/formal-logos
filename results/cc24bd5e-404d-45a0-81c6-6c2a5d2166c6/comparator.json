@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.FunctionHistory.Challenge",
+  "solution_module": "TruthCore.Results.Causality.FunctionHistory.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.FunctionHistory.acquisitionBoundary"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

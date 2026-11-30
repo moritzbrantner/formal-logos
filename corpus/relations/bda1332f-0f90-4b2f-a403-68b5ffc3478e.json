@@ -1,0 +1,10 @@
+{
+  "id": "bda1332f-0f90-4b2f-a403-68b5ffc3478e",
+  "label": "Check actual reserve selection, its acquisition boundary and malfunction tests source scope",
+  "subject_kind": "result",
+  "subject_id": "0957aa3d-9375-498a-b759-91d9ac2a783d",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "191395d0-e3ac-4aea-bff5-77dd437993b9",
+  "note": "Shows that the lineage-preservation tests of 191395d0 are nonvacuous: in one computed reserve-driven history, retention, an acquired selected role at generations 1 and 2, its absence at generation 0, and the generation-2 token's later malfunction are jointly realized, and the acquisition boundary holds. The selected role survives the token's current failure, so it is a relational historical profile, not a current performance of the bearer. Whether 191395d0 needs its purity restriction to exclude such a profile, or whether its restriction to total giving of esse already does, is not decided here. No truth-evaluable cognition is inferred from the role."
+}

@@ -1308,11 +1308,24 @@ elaborated types `bind-check` cached: whole-argument `tests` relations whose
 subject's certificate does not reach a registered logical premise such as
 `ExcludedMiddle`, and statements that link a definition whose defined Lean
 constant their bound type does not reach, naming another sense of the same
-disambiguation when the type uses one, and tagged binders (`lean_parameters`)
-that a theorem fills with another sense's predicate without a declared
-`sense_bridges` entry (#2239; bridged passages are listed with their declared
-direction). Only fresh cache entries are read, so
-run `bind-check` (or `bind-check --affected --base REV`) after `lake build`
+disambiguation when the type uses one; `sense_bridges` entries no bound
+item of whose bridge statement (a binder headed by its declaration, or the
+result type for `role: conclusion`) names both senses: states the sense's
+declaration, with unfolding stopped at sense declarations so that a
+definitional inclusion does not count, or carries a `lean_parameters` tag of
+it (`bridge-names-senses`). A sense without a Lean declaration can be named
+only by a tag. That check has two limits: it works per declaration, so a tag
+counts even where a route fills the tagged binder with another sense (the
+next lint reports those uses); and it checks only that both senses occur, not
+that the bridge relates them, so senses in unrelated conjuncts or under a
+negation pass. Direction and non-triviality stay with review. An entry with no
+fresh bound item is counted as unchecked, as is one whose `senses` were
+described for another set of active senses (a sense registered or retired
+since). It also reports tagged binders (`lean_parameters`) that a theorem fills
+with another sense's predicate without a declared `sense_bridges` entry
+(#2239; bridged passages are listed with their declared direction). Only fresh
+cache entries are read, so run `bind-check` (or `bind-check --affected --base
+REV`) after `lake build`
 first. With `--base`, it reports only the findings new since that revision:
 the corpus-wide findings minus those the same lints find on the base records
 (head rules on base data). No base cache exists offline, so the base run
