@@ -66,9 +66,9 @@ theorem groundingClosure_iff (F : CausalityFrame W B T R) (w : W) :
     · intro c x _ _ hc
       exact hc
 
-/-- Existing cause actuality is a sufficient additional premise. It is stronger
-than needed: it makes every distinct esse-cause of an existent present, whereas
-the characterization needs one present witness per contingent target. -/
+/-- Existing cause actuality is a sufficient additional premise. It quantifies
+over every distinct esse-cause of an existent, whereas the characterization
+needs one present witness per contingent target. -/
 theorem existingCauseOfB2AndPresence (F : CausalityFrame W B T R) (w : W)
     (hB2 : ContingentHasDistinctEsseCause F w)
     (hPresent : UnitingCausesPresent F.history.ontic F.CausesIn F.esse w) :

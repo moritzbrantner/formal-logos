@@ -651,7 +651,8 @@ intended, non-collapsing reading of "reason", which no Lean constraint enforces.
 ### Independent reason warrant and grounding actuality (2026-11-29)
 
 **Assessment.** The converse obstacle for `19260537` is resolved, and the
-reason-to-cause question has a stronger structural test. Neither supplies new
+reason-to-cause question has a nonvacuous strengthened reason profile showing
+that BX2 remains the only link in this vocabulary. Neither supplies new
 independent evidence for universal B2. The existing positive case for existential
 explanation remains relevant; the particular passage from explanation to
 CAUSE_2 remains open. This does not withdraw the two reason routes or add
@@ -682,7 +683,11 @@ one-way actual grounding edge stay fixed while CAUSE_2 alone changes.
 
 In both assignments Sound, local reason coverage, BX1, external availability
 and actual-grounding coverage hold; B2 and BX2 hold exactly in the assignment
-with the external esse-cause. Retagging the ingredient as intrinsic preserves
+with the external esse-cause. Because no reason-side predicate mentions
+`CausesIn`, the B2/BX2 switch is fixed by the vocabulary's signature. The
+model's substantive content is the nonvacuity of the strengthened reason
+profile with a contingent target and its intrinsic/deletion contrasts, not a
+discriminating test of BX2. Retagging the ingredient as intrinsic preserves
 the actual sufficient record and coverage while losing BX1 and external
 availability. This is a varying nature-tagged feature, **not** an independently
 available essence. Deleting reason admission leaves existence unchanged and
@@ -727,9 +732,9 @@ certificate gives a contingent actual target and B2 without an actual giver;
 the new proof consequently rules out **every** choice of the grounding
 bundle there. This is an omission control, not a claim that absent things can
 productively cause. The existing `UnitingCausesPresent` premise (`7ce040a2`)
-repairs the converse from B2. It is sufficient, not necessary: the exact
-endpoint requires one actual witness per contingent target, whereas presence
-makes every relevant distinct cause actual. Actuality closes this formal
+repairs the converse from B2. It is sufficient; it quantifies over every
+distinct esse-cause, whereas the endpoint needs one present witness per
+contingent target. Actuality closes this formal
 gap; it supplies no independent ground-to-cause warrant.
 
 **Positive warrant and substantive resistance.** The strongest clean

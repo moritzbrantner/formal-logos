@@ -13,7 +13,14 @@ not equivalent to it. This excludes a copied label and truth-profile identity,
 not every hidden presupposition of the target. The external bearer exists in
 all three states. Changing the
 CAUSE_2 field changes neither these profiles nor reason content, full-record
-membership, or the stipulated directed grounding edge.
+membership, or the stipulated directed grounding edge. Because no reason-side
+predicate mentions `CausesIn`, the B2/BX2 switch is fixed by the vocabulary's
+signature. The model's substantive content is the nonvacuity of the
+strengthened reason profile with a contingent target and its
+intrinsic/deletion contrasts, not a discriminating test of BX2. The admitted
+token relation `ex` and the full `record` are specified separately and linked
+by the same q-trigger and bearer tag by construction; the type does not
+identify them.
 
 `ActualRecord` proves actual truth and worldwise sufficiency of the entire
 record. It supplies neither genuine explanatory direction nor metaphysical
@@ -186,7 +193,8 @@ theorem externalAndGrounded (causal : Bool) :
     exact ⟨Or.inl rfl, Or.inr trivial, by decide⟩
 
 /-- Independent causal switching settles B2 and BX2 without changing reasons,
-actuality, sufficient-record content, externality, or grounds. -/
+actuality, sufficient-record content, externality, or grounds. The switch is
+fixed by the signatures: no reason-side predicate mentions `CausesIn`. -/
 theorem causalBoundary (causal : Bool) :
     (ContingentHasDistinctEsseCause (frame causal) .both ↔ causal = true) ∧
     (ExistenceReasonSourceCausesEsse (frame causal) (model causal false) .both ↔
