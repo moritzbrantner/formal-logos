@@ -1,0 +1,9 @@
+{
+  "id": "4f9382cc-ac11-41ff-9175-6248d331301b",
+  "label": "EVIDENCE_FOR_BELIEF_1: truth of t:A in a Fitting model, admissible and true at alternatives",
+  "term": "formal evidence statement",
+  "definition": "Sat M w (ev t A): at world w of the Fitting model M, the evidence term t (built from variables and constants by application and sum) is admissible for the formula A (M.admits w t A) and A is true at every alternative of w. Admissibility alone is not truth of the evidence statement. The statement is factive only where w is among its own alternatives.",
+  "basis": "stipulative",
+  "note": "Analyst formulation of Fitting semantics for justification logic, attribution deferred (#2054). A formal evidence term is not an actual epistemic reason, nor a measure of a reason's force; passing to the thin F6 relation needs the separately named EvidenceReasonBridge.",
+  "lean_declaration": "TruthCore.Logic.JustificationLogic.Sat"
+}

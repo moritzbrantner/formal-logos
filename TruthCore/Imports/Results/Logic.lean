@@ -58,6 +58,7 @@ public import TruthCore.Results.Logic.IntuitionisticKnowability.Solution
 public import TruthCore.Results.Logic.Inversions.DivineVeracity1410AssertionTruthAContra2.Solution
 public import TruthCore.Results.Logic.JointRouteFailure.Solution
 public import TruthCore.Results.Logic.JustificationIntrospection.Solution
+public import TruthCore.Results.Logic.JustificationLogic.Solution
 public import TruthCore.Results.Logic.KnowabilityCompatibility.Solution
 public import TruthCore.Results.Logic.KnowledgeAdmissibility.Solution
 public import TruthCore.Results.Logic.KnowledgeRetorsion.Solution
