@@ -1,0 +1,9 @@
+{
+  "id": "d00e4e21-88b8-4a84-993a-7b4bc9e05430",
+  "label": "Thinker-local well-foundedness: Acc of actual concrete grounding at each bearer of a thought",
+  "term": "thinker-local well-foundedness of actual concrete grounding",
+  "definition": "ThinkerGroundingAccessible m Occurs Bears w means that every bearer b of an occurring thought e is accessible for ActualConcreteGround m w (a1b2e330): every descending chain of actual concrete grounds from b is finite in the inductive sense of Acc. Cycles or regresses through non-concrete or absent grounds, and grounding outside the bearers' ancestry, are unconstrained.",
+  "basis": "stipulative",
+  "note": "Split from DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY (#2292). The well-foundedness premise at the thinker-local scope; implied by whole-carrier well-foundedness (globalImpliesLocal) and strictly weaker (StrictlyWeakerModel). It is stated through Acc at the bearers, not through ThinkerGroundAncestor, so it does not reach the thinker-local scope sense.",
+  "lean_declaration": "TruthCore.Causality.CogitoNecessaryConcrete.ThinkerGroundingAccessible"
+}

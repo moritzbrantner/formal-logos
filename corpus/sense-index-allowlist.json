@@ -1553,10 +1553,6 @@
       "NECESSARY_ANCESTOR_VERSUS_ACTUAL_CONCRETE_ROOT": [
         "1212c399-214a-4cae-b9e8-a48697e793cf",
         "f1c70d6d-5d7f-4505-a3f2-f22bc43017ca"
-      ],
-      "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT": [
-        "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-        "9232f675-db0a-474c-9f00-d8e5aba69ef7"
       ]
     },
     "501db7db-5521-5846-b92c-3690c514a8f1": {
@@ -2203,10 +2199,6 @@
       "NECESSARY_ANCESTOR_VERSUS_ACTUAL_CONCRETE_ROOT": [
         "1212c399-214a-4cae-b9e8-a48697e793cf",
         "f1c70d6d-5d7f-4505-a3f2-f22bc43017ca"
-      ],
-      "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT": [
-        "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-        "9232f675-db0a-474c-9f00-d8e5aba69ef7"
       ]
     },
     "2f906cd4-8414-5155-94aa-671024dff4c9": {
@@ -2237,12 +2229,6 @@
       "CAUSE_OF_ESSE_VERSUS_SUFFICIENT_REASON": [
         "4f63bd47-86a8-4076-ab17-208c0022aa18",
         "815a5a9b-f3c4-4853-8318-194f046cdf04"
-      ]
-    },
-    "a6291e49-d7ad-57b5-aba1-0cc3236b4e10": {
-      "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT": [
-        "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-        "9232f675-db0a-474c-9f00-d8e5aba69ef7"
       ]
     },
     "9a09031b-fa26-58a4-933e-93ab86c1e353": {
@@ -4049,10 +4035,6 @@
       "NECESSARY_ANCESTOR_VERSUS_ACTUAL_CONCRETE_ROOT": [
         "1212c399-214a-4cae-b9e8-a48697e793cf",
         "f1c70d6d-5d7f-4505-a3f2-f22bc43017ca"
-      ],
-      "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT": [
-        "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-        "9232f675-db0a-474c-9f00-d8e5aba69ef7"
       ]
     },
     "c9b9d4a5-538c-547e-aae3-7096a42716fd": {
@@ -4255,10 +4237,6 @@
       "NECESSARY_ANCESTOR_VERSUS_ACTUAL_CONCRETE_ROOT": [
         "1212c399-214a-4cae-b9e8-a48697e793cf",
         "f1c70d6d-5d7f-4505-a3f2-f22bc43017ca"
-      ],
-      "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT": [
-        "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-        "9232f675-db0a-474c-9f00-d8e5aba69ef7"
       ]
     },
     "9597b97d-22c7-538f-9fd2-a88795edfec6": {
@@ -4668,12 +4646,6 @@
       "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY": [
         "2e064a7b-b29f-4f0b-8978-782674012d86",
         "57356a7a-ed0a-478f-abfc-2d47dd631135"
-      ]
-    },
-    "4db4a0ca-3287-5ac3-91da-4f1162f1c358": {
-      "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT": [
-        "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-        "9232f675-db0a-474c-9f00-d8e5aba69ef7"
       ]
     },
     "78de92ec-c3ca-5fb9-9467-b00b00df16a6": {
@@ -6472,30 +6444,6 @@
         "1c99ce91-24fc-4896-b1cc-ec13e1797d40"
       ]
     },
-    "cdddec73-31fb-5cc8-aa5e-11bf42ee08aa": {
-      "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT": [
-        "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-        "9232f675-db0a-474c-9f00-d8e5aba69ef7"
-      ]
-    },
-    "3886c4ba-7753-5826-86db-5fe73495c40a": {
-      "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT": [
-        "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-        "9232f675-db0a-474c-9f00-d8e5aba69ef7"
-      ]
-    },
-    "8cf1e7bd-f096-5067-b97e-c7487db2d449": {
-      "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT": [
-        "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-        "9232f675-db0a-474c-9f00-d8e5aba69ef7"
-      ]
-    },
-    "850b2339-9186-5c48-99ab-72791b817328": {
-      "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT": [
-        "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-        "9232f675-db0a-474c-9f00-d8e5aba69ef7"
-      ]
-    },
     "febd22a3-3e29-5b2b-aec0-2a142b65bd8e": {
       "SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY": [
         "38164f24-cbfb-49ce-a7a0-ebd6042ab2a0",
@@ -6533,10 +6481,6 @@
       "NONNECESSARY_VERSUS_CONTINGENT_ROOT": [
         "9f9108e2-3cc3-45dd-be1d-d8fdaaced708",
         "cf6a8bb9-2a70-4e90-86bd-06f69106da2f"
-      ],
-      "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT": [
-        "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-        "9232f675-db0a-474c-9f00-d8e5aba69ef7"
       ]
     },
     "d36057d6-5260-5e2f-a8e6-7e43d6edf990": {
@@ -6552,10 +6496,6 @@
       "NONNECESSARY_VERSUS_CONTINGENT_ROOT": [
         "9f9108e2-3cc3-45dd-be1d-d8fdaaced708",
         "cf6a8bb9-2a70-4e90-86bd-06f69106da2f"
-      ],
-      "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT": [
-        "1e18ccd2-b582-4d6e-9c55-324d19151ce8",
-        "9232f675-db0a-474c-9f00-d8e5aba69ef7"
       ]
     },
     "6bf47066-0e5e-5641-9469-3513f293b80b": {
