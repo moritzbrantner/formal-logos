@@ -42,6 +42,14 @@
       "effort": "high",
       "date": "2026-11-30",
       "pr": "PR-2299"
+    },
+    {
+      "role": "review",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "date": "2026-11-30",
+      "pr": "PR-2299"
     }
   ],
   "current_assessment": {
@@ -56,10 +64,10 @@
     "assessment": "Burge's pure-cogito account gives a substantive same-act alternative to compulsory separate transfer into reflection. Macdonald's distinct-act rival and the Aristotle/Aquinas actualization account retain relevant dependencies, but do not establish receptive constitution for every intellect. The own-form test has been completed: the inspected q.14 reconstruction obtains intellect before actual understanding, and the narrower simplicity-free eminence helper requires actual understanding and immediate cognitive species. These open cognitive inputs are not furnished by objective form-possession. The positive case for separating grasp from acquisition survives, as does A4's obligation to explain actual recipient grasp. The case supplies no new independently warranted application to source intellect, no defeat of intellectual purity, and no overall parity or victory. No formal claim, premise status or concurrent assessment changes.",
     "next_test": "Reopen this bounded approach only with a substantive application criterion connecting a source's own intrinsic form-presence or formal amplitude to its own actual understanding and cognitive actualization, with the relevant realization and source-preservation obligations explicit. The criterion may have cumulative support but must not assume source intellect, perfection preservation or a simplicity-based exclusion of A4's non-composing modes. The selected case and own-form actualizer tests are complete; do not repeat them as unexamined work. This does not exhaust other purity, immateriality or causal-adequacy arguments.",
     "note": "docs/notes/self-apprehension-and-reception.md#a-present-self-ascription-and-its-actualizer-2026-11-30",
-    "reviewed_revision": "8d57f77b81da7d6068591d6c5f106436d3d83ae3",
-    "review": "unreviewed",
-    "publication": "unpublished",
-    "evidence": "Proposed continuation of draft PR-2299 from published head 8d57f77b81da7d6068591d6c5f106436d3d83ae3. The revision field presently names that baseline, not a review of these changes. Fresh semantic challenge and current offline validation of the complete draft are to be recorded before publication. The old head's CI passed (run 46313663119); that is unchanged-input evidence, not a final-head check. No Lean declaration, result, argument or proof input changes. The proof worker-environment check is unavailable because the verifier lean4export toolchain path is absent; no new Lean, binding, Comparator or NanoDa pass is claimed.",
+    "reviewed_revision": "f91194c01b2e3a0beea31713987bf2cca70d9fb6",
+    "review": "accepted_qualified",
+    "publication": "published",
+    "evidence": "Fresh independent semantic challenge accepted the complete November 30 outcome at local core 824f4b4a420657c872d7633a4e63319b2bd6f64d, whose tree 0a4e3ee9a36f3077b51f7cbd13dba719c05ca998 is identical to remote core f91194c01b2e3a0beea31713987bf2cca70d9fb6. It independently inspected the primary passages, exact cognitive/own-form definitions and proofs, unchanged downstream bundles, full proposed PR body and handoff. No substantiated P1/P2/P3 finding or semantic repair. Acceptance concerns the bounded source-informed warrant assessment: actual grasp remains an experience/testimony premise, deletion is interpretive, and purity, source intellect, metaphysical realization and comparative ranking remain open. Corpus validation and offline preflight passed on the reviewed core; computed frontier-diff against 67f2469d72bee89aeadcdbd01da6dedaa7905ab4 reports no change. The preflight retained three pinned-Lean fixture-test skips and left the explorer bundle-audit test to CI because Bun is absent. The proof worker startup audit failed on the missing lean4export/lean-toolchain path; no current aggregate local Lean build or proof-environment pass is claimed. No proof inputs change, so new Lean, binding, Comparator and NanoDa checks are inapplicable. Hosted CI owns aggregate and sense-inclusion checks; final-head check evidence is recorded in PR-2299. The following metadata-only commit records review and publication without changing the accepted findings. PR-2299 remains an independent unmerged draft; concurrent investigations are not reconciled.",
     "supersedes": "Replaces only this attempt's 2026-11-29 next_test at reviewed core 8e4e478f20acd176f5eb825061725c57de5366b4, published in PR-2299 head 8d57f77b81da7d6068591d6c5f106436d3d83ae3: the request for a particular content-aware self-understanding case and removal test is now examined, including its own-form actualizer continuation. Retains the first assessment as historical evidence, its scope restrictions, all earlier mathematical results and unresolved purity/source-preservation status. Does not supersede broader realization work, other argument families or concurrent investigations."
   },
   "revisions": [
