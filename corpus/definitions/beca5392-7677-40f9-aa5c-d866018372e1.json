@@ -1,0 +1,9 @@
+{
+  "id": "beca5392-7677-40f9-aa5c-d866018372e1",
+  "label": "Formal evidence nihilism: an atom true exactly where nothing is admissible evidence",
+  "term": "formal evidence nihilism",
+  "definition": "ExpressesEvidenceNihilism M n: for every world w, the atom n is true at w iff no term is admissible evidence for any formula at w in M. This is the evidence-layer analogue of global epistemic nihilism; it concerns the model's evidence function, not actual epistemic reasons.",
+  "basis": "stipulative",
+  "note": "Analyst formulation for the #2054 F6 boundary; the analogy to EpistemicReasons.ExpressesNihilism is structural only.",
+  "lean_declaration": "TruthCore.Logic.JustificationLogic.ExpressesEvidenceNihilism"
+}

@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Logic.JustificationLogic.Challenge",
+  "solution_module": "TruthCore.Results.Logic.JustificationLogic.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Logic.JustificationLogic.evidenceBoundary"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

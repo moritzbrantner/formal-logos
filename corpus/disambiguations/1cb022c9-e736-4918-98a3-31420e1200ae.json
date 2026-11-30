@@ -1,0 +1,25 @@
+{
+  "id": "1cb022c9-e736-4918-98a3-31420e1200ae",
+  "label": "Evidence for belief: formal evidence term versus thin epistemic reason",
+  "term": "evidence for belief: formal evidence term versus thin epistemic reason",
+  "sense_definition_ids": [
+    "4f9382cc-ac11-41ff-9175-6248d331301b",
+    "dcbd9590-2c87-5550-a69c-b4af6e272fa4"
+  ],
+  "resolution": "In the justification-logic certificate every evidence claim uses sense _1, the formal evidence statement t:A of a Fitting model (Sat on ev). Thin F6 (STMT-THERE-ARE-EPISTEMIC-REASONS, sense _2, ThereAreEpistemicReasons) concerns an agent's epistemic reason to believe a content. The certificate never passes from _1 to _2: its last clause exhibits a true evidence statement alongside an empty Reason relation, where the named EvidenceReasonBridge fails. A passage between the senses needs that bridge or another explicit premise. Formal evidence carries no claim about a reason's force or preference-independence (senses of DISAMB-EPISTEMIC-REASON-EXISTENCE-ROLE-AUTHORITY).",
+  "term_label": "EVIDENCE_FOR_BELIEF",
+  "senses": [
+    {
+      "id": "0de5af7b-8005-4189-8e94-e6c594fcbe5a",
+      "label": "EVIDENCE_FOR_BELIEF_1",
+      "definition_id": "4f9382cc-ac11-41ff-9175-6248d331301b",
+      "lean_declaration": "TruthCore.Logic.JustificationLogic.Sat"
+    },
+    {
+      "id": "3feeb2f4-6bf9-43df-bd7c-9028664bdc24",
+      "label": "EVIDENCE_FOR_BELIEF_2",
+      "definition_id": "dcbd9590-2c87-5550-a69c-b4af6e272fa4",
+      "lean_declaration": "TruthCore.Logic.EpistemicReasons.ThereAreEpistemicReasons"
+    }
+  ]
+}

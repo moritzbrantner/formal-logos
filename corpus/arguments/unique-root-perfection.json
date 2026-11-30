@@ -66,7 +66,6 @@
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `∃ y, more () y x` (in actualFork); `∃ m, TruthCore.Latin.Aquinas.SummaTheologiae.IsMaximumIn act more () m` (in actualFork). LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
   },
   "term_senses": {
-    "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT": "556515c9-1fcc-4ea0-b85d-2a4cad7eff79",
     "NECESSARY": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
     "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST": "a833bcdb-8e99-4079-8cb6-fc1295eb690f"
   }

@@ -46,6 +46,7 @@ public import TruthCore.Logic.FallibleCorrection
 public import TruthCore.Logic.FinerContentCriterion
 public import TruthCore.Logic.FiniteInformation
 public import TruthCore.Logic.FiniteValidationLogic
+public import TruthCore.Logic.FirstOrderFamily
 public import TruthCore.Logic.FirstPersonWitness
 public import TruthCore.Logic.FirstPrincipleControls
 public import TruthCore.Logic.FirstPrincipleRoles
@@ -62,6 +63,7 @@ public import TruthCore.Logic.Inversion
 public import TruthCore.Logic.Inversions.DivineVeracity1410AssertionTruthAContra2
 public import TruthCore.Logic.JointRouteFailure
 public import TruthCore.Logic.JustificationIntrospection
+public import TruthCore.Logic.JustificationLogic
 public import TruthCore.Logic.KnowabilityCompatibility
 public import TruthCore.Logic.KnowledgeAdmissibility
 public import TruthCore.Logic.KnowledgeRetorsion

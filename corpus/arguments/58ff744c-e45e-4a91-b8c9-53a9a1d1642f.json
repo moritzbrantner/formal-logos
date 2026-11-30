@@ -1,0 +1,20 @@
+{
+  "id": "58ff744c-e45e-4a91-b8c9-53a9a1d1642f",
+  "label": "First-order boundary of well-founded present existential support in the one-relation language",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "ebdcd308-4552-4749-a8de-1eaa54001866",
+  "inference_ids": [
+    "5c23eaf1-38d9-4689-8eba-d5ad40b174e0"
+  ],
+  "meaning": "Unconditional model-theoretic diagnostic of the open premise 47a97912 for #2056. The adequacy lemma fixes the interpretation; the independence certificates show that one first-order consequence of the premise's model class (some existing being with no existing direct supporter) is decided neither by no self-support nor by strict order, and that the regress side over strict order requires an infinite model; compactness shows that no first-order theory over the support relation axiomatizes the premise exactly, and that any first-order theory there entailing it bounds support depth uniformly. Not axiomatizable is not underivable: smaller first-order theories (for example no support at all) entail it. No premise of the case is discharged or refuted.",
+  "definition_ids": [
+    "c88574d8-2c6a-4307-af48-65257432ff5e",
+    "8b373f5d-308c-4876-a7da-d97cf29001b4",
+    "1a638b80-eda1-4eda-84b3-c3240c08571f",
+    "6af245c0-b443-51b1-a98e-4e8f8fc7bf3e",
+    "b242943a-34cc-582d-8c38-c1203b9d2c91"
+  ],
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6"
+  ]
+}

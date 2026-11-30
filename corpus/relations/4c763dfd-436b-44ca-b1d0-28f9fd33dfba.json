@@ -1,0 +1,10 @@
+{
+  "id": "4c763dfd-436b-44ca-b1d0-28f9fd33dfba",
+  "label": "Test by JustificationLogic.evidenceBoundary (f56b2ee7)",
+  "subject_kind": "result",
+  "subject_id": "e3ed42d0-0d03-439a-8c6b-a6fe75578e05",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+  "note": "Tests which inputs a formal evidence layer needs to bear on thin F6. In the varModel interpretation with identity alternatives the variable x is true evidence for the atom while the thin Reason relation is empty, so EvidenceReasonBridge fails; nihilismHolds is a closed model with empty specification where formal evidence nihilism holds and no term evidences it; any constant-specification entry refutes formal evidence nihilism, which leaves F6 epistemic nihilism untouched. Generated evidence is empty when the base is empty, and every generated term contains some base term (generated_traces). The empty-Reason clause witnesses only that the bridge is not automatic. No support for or against F6 follows without the bridge."
+}
