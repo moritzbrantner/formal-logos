@@ -33,7 +33,7 @@ theorem = "inertNecessaryConcrete"
 premises = ["Any two successors of the selected world are mutually accessible", "STMT-ACTUAL-MODAL-REFLEXIVITY", "STMT-COUNT-TEMPORAL-HISTORY-PRESENCE-ACTUAL", "A concrete-empty moment is followed only by concrete-empty moments", "Possibly, contingent concrete things are absent at a moment and present at a later one"]
 conclusion = "STMT-NECESSARY-CONCRETE-AT"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
-sense_bridges = [{term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", statement_id = "STMT-NECESSARY-CONCRETE-AT", role = "conclusion"}]
+sense_bridges = []
 rule = "Reuse earlierNecessary at the accessible history, then transfer along Euclidean access and reflexivity at the selected world"
 meaning = "New non-transcription conditional support option for stage one of the modal spine, replacing the global Euclidean premise of InertEmptiness.necessaryConcrete by Euclidean access at the selected world w only. The existing earlierNecessary gives a concrete individual c existing at the accessible history v and absent from no world accessible from v. Euclidean access at w with reflexivity at w gives that v accesses w and every successor of w, so the SAME c exists at w and at every world accessible from w. No causal, grounding or explanatory relation is used or concluded. All five premises are OPEN framework inputs; no premise truth, uniqueness or divine attribute is established."
 
@@ -43,7 +43,7 @@ definitions = ["5f4f8c56-51f8-43e2-8862-6e3152609c3c", "DEF-ACTUAL-MODAL-REFLEXI
 theorem = "externalNecessaryConcrete"
 premises = ["Any two successors of the selected world are mutually accessible", "STMT-ACTUAL-MODAL-REFLEXIVITY", "8ea0321d-293e-5767-9ab6-dc270457ef52", "df89f0d2-c051-5859-aa80-5898ec5c0a65"]
 conclusion = "679eb3f7-b81c-5c0f-8072-29294269c162"
-sense_bridges = [{term = "NECESSARY", from = "NECESSARY_11", to = "NECESSARY_2", statement_id = "679eb3f7-b81c-5c0f-8072-29294269c162", role = "conclusion"}]
+sense_bridges = []
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Apply causal opportunity to the possible beginning, reuse necessaryOfExternalCandidate, transfer along Euclidean access and reflexivity at the selected world"
 meaning = "Frame-scope weakening of LocalFramePossibleExternalCause.necessaryConcrete: the global Euclidean premise is replaced by Euclidean access at the selected world w only; the Scenario, possible-beginning and causal-opportunity predicates are unchanged. Opportunity applied to the possible beginning gives an accessible v with an existing concrete external totality-cause c; the existing necessaryOfExternalCandidate gives that c is necessary at v. Euclidean access and reflexivity at w carry the SAME c to w and to every successor of w. No causal role is transported to w. No premise is discharged."

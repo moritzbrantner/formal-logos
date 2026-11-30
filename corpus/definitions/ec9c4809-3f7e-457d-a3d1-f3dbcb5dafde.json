@@ -1,0 +1,9 @@
+{
+  "id": "ec9c4809-3f7e-457d-a3d1-f3dbcb5dafde",
+  "label": "Eligible-function coverage of grounding activity",
+  "term": "eligible-function coverage of grounding activity",
+  "definition": "For every eligible function f and eligible output e that explains f, some eligible function g explains e in the same world and fact relation. Coverage is restricted to relevant grounding outputs, not all outputs in the universe. A successful initial activity can have a capacity and causal explanation without an already selected function. The fixed Eligible class must not change midway through the inference.",
+  "basis": "stipulative",
+  "note": "Analyst formulation; attribution deferred. See docs/notes/function-history-source-scope.md. Mechanism applicability, historical-function sufficiency and source-level cognitive transfer remain separate from checked consequence. No source claim or metaphysical coherence verdict is added.",
+  "lean_declaration": "TruthCore.Causality.FunctionHistory.GroundingActivityCovered"
+}

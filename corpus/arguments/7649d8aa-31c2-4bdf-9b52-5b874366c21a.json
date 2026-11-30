@@ -23,8 +23,6 @@
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "1972f626-2de1-4d89-b1d0-46645eabe884",
     "7c05f92b-907d-4c9b-b219-fc4054c9912b",
-    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
-    "6e811e85-b983-5988-b20a-f4f3ee83c50e",
     "c0d65b45-33bb-47a2-b16b-48a493a762cb",
     "028c1066-481d-4eb4-a96e-01ad62f85a2c",
     "77254d4d-c318-40a3-b2a1-5c922632f011",
@@ -36,13 +34,5 @@
     "7507d645-874d-5434-add8-2f49c2801d36",
     "dc40914a-48c9-48a2-941e-40b96d847a71"
   ],
-  "sense_bridges": [
-    {
-      "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "statement_id": "34b957cd-73e6-4a10-8fa1-958a4679e346",
-      "role": "conclusion"
-    }
-  ]
+  "sense_bridges": []
 }

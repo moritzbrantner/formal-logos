@@ -8,5 +8,19 @@
     "0b73b0df-5927-492e-87d8-b1246f8b27bb"
   ],
   "lean_declaration": "TruthCore.Greek.Aristotle.Metaphysics.PriorInAccount",
-  "note": "PriorInAccount takes the reference relation from a capacity to its exercise as a parameter. This is a comparison of activity and capacity by reference in the account. Its arguments have different roles from the two beings of RoutePrior, and it supplies no witness of an actual bearer."
+  "note": "PriorInAccount takes the reference relation from a capacity to its exercise as a parameter. This is a comparison of activity and capacity by reference in the account. Its arguments have different roles from the two beings of RoutePrior, and it supplies no witness of an actual bearer.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "PriorInAccount accountRefersToExercise activity capacity is accountRefersToExercise capacity activity: the activity is prior in account to the capacity when the account of that capacity refers to the activity as its corresponding exercise (Metaphysics Θ.8, 1049b12-17). The reference relation is a supplied parameter; Lean fixes only its type.",
+    "examples": [
+      "The account of the capacity to build refers to building."
+    ],
+    "exclusions": [
+      "Priority between two beings (the arguments of RoutePrior have different roles).",
+      "A witness of an actual bearer: the relation compares an activity and a capacity by reference in the account."
+    ],
+    "open_obligations": [
+      "What makes an account refer to an activity as its exercise is not formalized; the reference relation is taken as given."
+    ]
+  }
 }

@@ -15,7 +15,7 @@
       "sense_definition_id": "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
       "outcome": "excluded",
       "conditions": "necessaryConcreteExcludesContingencyPremise: the node at (m, w) alone; no frame condition, no excluded middle. With excluded middle the converse holds too (controls, law 8): S2 at w is exactly the node's denial.",
-      "scope": "Same route profile m, world w, frame m.ontic.frame and rigid candidates; NECESSARY_2 box-existence at w against possible absence over the same frame (NECESSARY_11 carrier, bridged by the node itself); concreteness is the profile's predicate.",
+      "scope": "Same route profile m, world w, frame m.ontic.frame and rigid candidates; NECESSARY_2 box-existence at w against possible absence over the same frame (the frame is a carrier, not a sense: NECESSARY_11 retired, #2242); concreteness is the profile's predicate.",
       "coverage": "Not a sense fork: one necessity relation (NecessaryAt) and its dual possibility on the same frame.",
       "exclusivity": "Not used.",
       "next_step": "Whether S2 at the candidate necessary being has support independent of the node's denial: the conceivability-to-possibility bridge (#248 laws) at this node."

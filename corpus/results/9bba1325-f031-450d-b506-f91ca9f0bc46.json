@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Modal.PrussPowerPremises.twoMemberCollective",
   "comparator_config": "results/9bba1325-f031-450d-b506-f91ca9f0bc46/comparator.json",
   "status": "solution-present",
-  "description": "Separates the collective reading of P1-prime from the varying-holder distributive reading at the level of PowerFor (the whole-to-member step for powers). Sense-mixing control: it relates MODAL_CONTINGENCY_1 and the frame (NECESSARY_11 carrier) without a bridge premise. Establishes no premise."
+  "description": "Separates the collective reading of P1-prime from the varying-holder distributive reading at the level of PowerFor (the whole-to-member step for powers). Sense-mixing control: it relates MODAL_CONTINGENCY_1 and the frame (the frame carrier, NECESSARY_11, retired as not a sense, #2242) without a bridge premise. Establishes no premise."
 }

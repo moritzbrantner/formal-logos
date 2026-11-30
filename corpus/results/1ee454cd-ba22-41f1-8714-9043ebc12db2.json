@@ -1,0 +1,11 @@
+{
+  "id": "1ee454cd-ba22-41f1-8714-9043ebc12db2",
+  "label": "Accessible function ancestry requires an exception to one coverage claim",
+  "argument_id": "bdd957ed-d6ce-4254-a93c-4c5d47a8526e",
+  "challenge_module": "TruthCore.Results.Causality.FunctionHistory.Challenge",
+  "solution_module": "TruthCore.Results.Causality.FunctionHistory.Solution",
+  "theorem": "TruthCore.Results.Causality.FunctionHistory.coverageFork",
+  "comparator_config": "results/1ee454cd-ba22-41f1-8714-9043ebc12db2/comparator.json",
+  "status": "solution-present",
+  "description": "A scoped application of the existing no-regress kernel, not a new metaphysical regress principle. One eligible accessible fact suffices. Neither coverage premise is independently endorsed; the controls preserve each escape and a strict acyclic nonaccessible history. No cognition or simplicity predicate occurs."
+}

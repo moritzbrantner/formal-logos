@@ -1,0 +1,9 @@
+{
+  "id": "683b2352-22c7-4cf9-8008-e381a20c27a7",
+  "label": "Applicability of the dyadic core to the #1035 destroyed-original retained-duty case",
+  "term": "applicability conditions for the destroyed-original retained-duty case",
+  "definition": "`RetainedApplicability N actual ret comp` bundles six separate inputs: atc success; primary O(ret | ⊤); contrary-to-duty O(comp | retᶜ); circumstances at actual equal retᶜ; no feasible continuation returns; some selected ideal retᶜ-world is feasible. None is derived from the case description.",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.RetainedApplicability"
+}

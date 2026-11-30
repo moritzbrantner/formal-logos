@@ -1,0 +1,9 @@
+{
+  "id": "a8cfe163-39bf-47e3-9198-20333b4f640a",
+  "label": "Monadic reduction: O(A | C) := O(C → A) over one ideal frame by accessible selection",
+  "term": "monadic standard reduction of conditional obligation",
+  "definition": "`reduction ideal := ⟨accessibleSelection ideal⟩`. Equivalent to monadic `Ought ideal w (C → A)`; ordinary obligation is the trivial context. It validates strengthening and trivialises contrary-to-duty obligations (CoreLaws).",
+  "basis": "stipulative",
+  "note": "Analyst stipulation for #2060, attribution deferred. Prompted by the dyadic deontic tradition (Hansson, Lewis, Åqvist's systems E/F/G, Chisholm's contrary-to-duty puzzle) as navigation only; no source passage is read or claimed. A sourced reading would need a pinned witness for that system's truth clause.",
+  "lean_declaration": "TruthCore.Modal.DyadicDeontic.reduction"
+}

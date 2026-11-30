@@ -293,7 +293,7 @@ fn a_retirement_has_a_known_category() {
     });
     fails_with(
         &fixture.0,
-        "retired.category must be one of not_a_meaning, duplicate_of",
+        "retired.category must be one of not_a_meaning, duplicate_of, misregistered",
     );
     edit_sense(&fixture.0, |sense| {
         sense["retired"]["category"] = json!("duplicate_of")
@@ -769,5 +769,137 @@ fn a_duplicate_names_the_same_lean_declaration_as_its_target() {
         output.status.success(),
         "{}",
         String::from_utf8_lossy(&output.stderr)
+    );
+}
+
+// Misregistered senses (#2266): a meaning of another term registered under T
+// by mistake. The entry may name a Prop-valued declaration, but its
+// definition must stay an active sense of a different term.
+
+const DISAMBIGUATION_U: &str = "corpus/disambiguations/01-DISAMB-U.json";
+const SENSE_U1: &str = "44444444-4444-4444-8444-444444444444";
+const SENSE_U2: &str = "55555555-5555-4555-8555-555555555555";
+const SENSE_U3: &str = "66666666-6666-4666-8666-666666666666";
+const DEF_V: &str = "8b2c4d6e-1f3a-4b5c-8d7e-9f0a1b2c3d4e";
+const DEF_W: &str = "9c3d5e7f-2a4b-4c6d-9e8f-0a1b2c3d4e5f";
+
+/// T_3 retired as `misregistered`; with `elsewhere`, DEF-Z is also U_1, an
+/// active (or, with `u1_retired`, retired) sense of a second term U.
+fn misregistered_fixture(name: &str, elsewhere: bool, u1_retired: bool) -> Fixture {
+    let fixture = fixture(name);
+    edit_sense(&fixture.0, |sense| {
+        sense["retired"] = json!({"category": "misregistered",
+            "reason": "Retired in the fixture: a meaning of u, not of t.",
+            "reference": "#2266"});
+    });
+    if elsewhere {
+        let mut u1 = json!({"id": SENSE_U1, "label": "U_1", "definition_id": DEF_Z,
+                            "lean_declaration": DICTIONARY});
+        for (file, id, label) in [
+            ("03-DEF-V.json", DEF_V, "first reading"),
+            ("04-DEF-W.json", DEF_W, "second reading"),
+        ] {
+            write(
+                &fixture.0,
+                &format!("corpus/definitions/{file}"),
+                &json!({"id": id, "label": label, "term": "u",
+                        "definition": "a reading of u", "basis": "stipulative", "note": "fixture"}),
+            );
+        }
+        let mut listed = vec![json!(DEF_V), json!(DEF_W)];
+        if u1_retired {
+            u1["retired"] = json!({"category": "not_a_meaning",
+                "reason": "Retired in the fixture.", "reference": "#2266"});
+        } else {
+            listed.insert(0, json!(DEF_Z));
+        }
+        write(
+            &fixture.0,
+            DISAMBIGUATION_U,
+            &json!({"id": "6a1f0c4e-2d3b-4c5a-9e8f-7a6b5c4d3e2f", "label": "U",
+                    "term": "u", "resolution": "one sense here, another there",
+                    "sense_definition_ids": listed, "term_label": "U",
+                    "senses": [u1, {"id": SENSE_U2, "label": "U_2", "definition_id": DEF_V,
+                                    "lean_declaration": "TruthCore.Fix.fixB"},
+                               {"id": SENSE_U3, "label": "U_3", "definition_id": DEF_W,
+                                "lean_declaration": "TruthCore.Fix.fixE"}]}),
+        );
+    }
+    fixture
+}
+
+#[test]
+fn a_misregistered_retirement_keeps_its_meaning_under_another_term() {
+    let fixture = misregistered_fixture("misregistered-ok", true, false);
+    let output = check(&fixture.0);
+    assert!(
+        output.status.success(),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+}
+
+#[test]
+fn a_misregistered_retirement_needs_an_active_sense_of_another_term() {
+    let fixture = misregistered_fixture("misregistered-alone", false, false);
+    fails_with(
+        &fixture.0,
+        "sense T_3: a misregistered retirement must name a definition that is an active sense of another term",
+    );
+    let retired = misregistered_fixture("misregistered-retired-there", true, true);
+    fails_with(
+        &retired.0,
+        "sense T_3: a misregistered retirement must name a definition that is an active sense of another term",
+    );
+}
+
+#[test]
+fn a_misregistered_retirement_may_name_a_predicate() {
+    // The Type-valued guard is for not_a_meaning only.
+    let fixture = misregistered_fixture("misregistered-prop", true, false);
+    write_status(
+        &fixture.0,
+        json!({"found": true, "kind": "def", "module": "TruthCore.Fix.Solution",
+               "proof": false, "type_former": false}),
+    );
+    let output = check(&fixture.0);
+    let stderr = String::from_utf8_lossy(&output.stderr);
+    assert!(output.status.success(), "{stderr}");
+    assert!(!stderr.contains("Type-valued"), "{stderr}");
+}
+
+#[test]
+fn the_ratchet_lists_a_new_misregistered_retirement() {
+    let fixture = misregistered_fixture("misregistered-ratchet", true, false);
+    git(&fixture.0, &["init", "-q"]);
+    let mut disambiguation = read(&fixture.0, DISAMBIGUATION);
+    let retired = disambiguation["senses"][2]["retired"].clone();
+    disambiguation["senses"][2]
+        .as_object_mut()
+        .unwrap()
+        .remove("retired");
+    write(&fixture.0, DISAMBIGUATION, &disambiguation);
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "base"]);
+    disambiguation["senses"][2]["retired"] = retired;
+    write(&fixture.0, DISAMBIGUATION, &disambiguation);
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "retire"]);
+    let output = ratchet(&fixture.0);
+    let stdout = String::from_utf8_lossy(&output.stdout);
+    assert!(
+        output.status.success(),
+        "{stdout}{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    assert!(
+        stdout.contains(&format!(
+            "newly retired sense: T_3 [{SENSE_3}] of T (misregistered; #2266)"
+        )),
+        "{stdout}"
+    );
+    assert!(
+        stdout.contains("would mix without it: 43fd1d4c"),
+        "{stdout}"
     );
 }

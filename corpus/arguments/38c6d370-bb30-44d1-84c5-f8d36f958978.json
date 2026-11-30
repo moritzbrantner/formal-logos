@@ -40,14 +40,7 @@
     "b1640e51-d7d4-5a80-9992-29fa1ded8048",
     "215fdc0a-7005-510d-91da-84fcbc77a9dc"
   ],
-  "sense_bridges": [
-    {
-      "term": "NECESSARY",
-      "from": "8c881fa6-2b9f-44be-a32a-c8ef29c13643",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "statement_id": "c71c068c-bbae-5ed5-a99d-70b155c8d239"
-    }
-  ],
+  "sense_bridges": [],
   "strong_version_needed": {
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `F.history.ontic.ExistsAt v f`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
   }

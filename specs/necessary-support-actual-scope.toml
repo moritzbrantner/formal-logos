@@ -14,7 +14,7 @@ results = "TruthCore.Results.Causality.NecessarySupportActualScope"
 id = "Existing concrete supporters at the selected world of NECESSARY_2 concreta are NECESSARY_2"
 lean = "ActualNoContingentConcreteSupport"
 paraphrase = "Open premise, analyst formulation, unattributed: every concrete candidate that exists at the selected world w and stands, at w, in the selected relation to a concrete candidate existing at every world accessible from w itself exists at every world accessible from w. Supporters existing only at other worlds, and support edges at other worlds, are not constrained. The selected-world instance of STMT-NO-CONTINGENT-CONCRETE-SUPPORT, which constrains supporters and edges at every carrier world; it is the existing selected-world condition STMT-ACTUAL-NO-CONTINGENT instantiated on the concrete subtype."
-definitions = ["No contingent concrete supporter of a necessary concretum at the selected world", "DEF-NO-CONTINGENT-CONCRETE-SUPPORT", "DEF-CONCRETE-SUPPORT-RESTRICTION", "DEF-KANT-MODAL-NECESSITY", "DEF-PRESENT-ESSE-SUPPORT"]
+definitions = ["No contingent concrete supporter of a necessary concretum at the selected world", "DEF-NO-CONTINGENT-CONCRETE-SUPPORT", "DEF-CONCRETE-SUPPORT-RESTRICTION", "DEF-KANT-MODAL-NECESSITY"]
 disambiguations = ["DISAMB-EXISTENCE-ESSE-SUPPORT", "DISAMB-NECESSARY-EXISTENCE-VS-UNDERIVED"]
 
 [[statement]]
@@ -43,8 +43,6 @@ theorem = "underivedFromNecessityOfActualCoverage"
 strong_version_needed = { "STMT-ACTUAL-GROUNDING-WF" = "Not needed for this endpoint. This interface is retained for comparison with its original proof path; the weak version, the closed-collection condition (registered strengthens, strict by ClosedGroundingRoots Control.limitGrounder), suffices: ClosedGroundingRoots.underivedFromNecessityOfActualCoverageClosed proves the same endpoint from the same premises with it in place of well-founded actual grounding. That reduction establishes none of the remaining premises.", "b19ffd92-01bd-5c0b-9643-e7407137ea5e" = "The proof uses the witness's concreteness (hc : m.concrete x), e.g. to place it among the actual concreta or in the concrete subtype ontic. The weak version NecessaryBeing m.ontic w (c778a6ca; backing result necessaryBearer drops the concreteness conjunct) gives only an existing necessary individual, possibly not concrete.", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `∃ n, (TruthCore.Causality.NecessaryConcreteUnderived.concreteOntic m).ExistsAt w n ∧ TruthCore.German.Kant.Cos`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity." }
 premises = ["STMT-NECESSARY-CONCRETE-AT", "STMT-ACTUAL-GROUNDING-WF", "Existing concrete supporters at the selected world of NECESSARY_2 concreta are NECESSARY_2", "A NECESSARY_2 concretum supported anywhere is supported by an actual concretum", "STMT-EXCLUDED-MIDDLE"]
 sense_bridges = [
-  { term = "NECESSARY", from = "8c881fa6-2b9f-44be-a32a-c8ef29c13643", to = "7af298fb-a2c4-4239-919b-7685f2e1f67a", statement_id = "STMT-NECESSARY-CONCRETE-AT" },
-  { term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "2e064a7b-b29f-4f0b-8978-782674012d86", to = "57356a7a-ed0a-478f-abfc-2d47dd631135", statement_id = "A NECESSARY_2 concretum supported anywhere is supported by an actual concretum" },
 ]
 conclusion = "STMT-NECESSARY-CONCRETE-UNDERIVED-AT"
 axioms = []

@@ -1,6 +1,6 @@
 {
   "id": "e74a1cda-c57c-5727-b0b8-da533b32fd26",
-  "label": "Necessary-being node, de dicto K reading: there is an…, from Necessary-being node, possibilist K…",
+  "label": "De dicto K node (NECESSARY_17 that something exists): an…, from the NECESSARY_2 box K node",
   "legacy_id": "NECESSARY-ROOT-BOX-K-STRENGTHENS-DE-DICTO-K",
   "argument_id": "a5a1f99c-93b8-53a1-bf0d-a410ab600770",
   "challenge_module": "TruthCore.Results.Causality.NecessarySenseFork.Challenge",
