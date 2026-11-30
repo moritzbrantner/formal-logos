@@ -152,6 +152,7 @@ public import TruthCore.Causality.GiverPerfectionControls
 public import TruthCore.Causality.GivingChoice
 public import TruthCore.Causality.GivingChoiceNar
 public import TruthCore.Causality.GivingPlanExceptions
+public import TruthCore.Causality.GlobalGroundingScope
 public import TruthCore.Causality.GodMaximalCausal
 public import TruthCore.Causality.GodNamingSenses
 public import TruthCore.Causality.GoodFavouring

@@ -18,14 +18,5 @@
     "1272a7e5-e3e1-4c91-a1d3-343018262841",
     "c529e8d3-43e3-53a8-a82f-3955e9815265"
   ],
-  "weakening": true,
-  "sense_bridges": [
-    {
-      "term": "WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT",
-      "from": "556515c9-1fcc-4ea0-b85d-2a4cad7eff79",
-      "to": "9232f675-db0a-474c-9f00-d8e5aba69ef7",
-      "statement_id": "debcd4e1-017d-4db4-a47f-ca287fe7f283",
-      "role": "conclusion"
-    }
-  ]
+  "weakening": true
 }
