@@ -1,0 +1,7 @@
+{
+  "id": "86c87971-f2e1-4e31-962d-ededcd591cda",
+  "label": "reducible (ordinary)",
+  "lemma": "reducible",
+  "class": "ordinary",
+  "gloss": "Able to be reduced to something more basic, as a property to natural properties or a motion to simpler kinds; of a definition, stated in terms of other notions rather than primitive; in Lean, of reducible transparency, so that the checker unfolds it automatically."
+}
