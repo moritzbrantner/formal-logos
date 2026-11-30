@@ -646,7 +646,8 @@ transmission rules out the positive limitless case.
 
 ### What first-order compactness changes for the grounding routes (2026-11-30)
 
-[PR #2294 at `0b20184d`](https://github.com/moritzbrantner/formal-logos/blob/0b20184d02e200d2f1e03cbc625241f2aa5b090c/TruthCore/Causality/EsseSupportFirstOrder.lean)
+[`EsseSupportFirstOrder`](../../TruthCore/Causality/EsseSupportFirstOrder.lean)
+(#2294, result [`f21fc96e`](../../corpus/results/f21fc96e-960a-44f9-af93-0d1167d72f11.json))
 interprets `47a97912` on the individuals existing at the selected world. The
 raw `PresentEsseSupport` guards only the supporter. The adequacy theorem
 justifies guarding both ends when studying well-foundedness. The object-language
@@ -658,14 +659,15 @@ relation, a single finite edge-count is forbidden across all its models.
 That bound concerns the chosen existential support relation. No premise about
 the depth of temporal or generic causal chains follows.
 
-The strict-order witness in that head has infinitely many predecessors per
-node. The [open review](https://github.com/moritzbrantner/formal-logos/pull/2294#discussion_r4732862408)
-correctly calls for a separate witness. The existing
-[`FiniteBranching.successorPredecessor` and its two certificates](../../TruthCore/Causality/FiniteBranching.lean)
-are suitable evidence for that repair. They verify singleton in-degree and
-failure of well-foundedness for the successor relation. The local-finiteness
-claim lies outside the six registered conjuncts. The strict-order witness is
-still needed for transitivity.
+Its result has seven conjuncts. The seventh, `succ_locally_finite_not_wellFounded`,
+uses its own successor chain `succModel`, in which exactly `b + 1` supports
+`b`: each element has one supporter and the relation is not well-founded, so
+in-degree local finiteness does not give well-foundedness. The strict-order
+chain, with infinitely many supporters per element, remains the witness for
+independence over transitivity. The existing
+[`FiniteBranching.successorPredecessor`](../../TruthCore/Causality/FiniteBranching.lean)
+certifies the same fact for a plain relation; #2294 restates it for the
+interpreted first-order structure, which would otherwise need a carrier bridge.
 
 A decreasing rank in the **standard** naturals bounds descent from each
 starting point by that point's rank. The ordinary strict natural order has
@@ -673,7 +675,7 @@ such a rank and arbitrarily long finite chains across starts. The already
 verified [accessible top above all finite levels](../../corpus/results/REGRESS-ACCESSIBILITY-ALLOWS-UNBOUNDED-DEPTH.json)
 has arbitrarily long finite paths even from one start. Its accessibility
 rules out an infinite walk, while its top can have no natural rank decreasing
-on every edge. Conversely, the successor ray has one immediate supporter
+on every edge (an informal corollary, not part of that result). Conversely, the successor ray has one immediate supporter
 per vertex and an endless walk. Finite immediate branching combined with
 well-foundedness yields finite ancestry from each vertex, with no common
 bound supplied. A well-founded ranking into an arbitrary priority relation
@@ -682,7 +684,9 @@ interpretation and warrant. In the union setting, the existing
 [`CommonRank`](../../TruthCore/Causality/CommonPriority.lean) admits the identity
 ranking into the union relation itself.
 
-The compactness argument generalizes at the metalevel to an ordinary
+The following metalevel remarks are standard model theory and are
+unformalised: #2294's Lean covers only the one-relation language at the
+selected world. The compactness argument generalizes to an ordinary
 first-order world/being expansion. With the actual world named, the chain
 sentences can use a formula requiring both endpoints to exist there and the
 support edge to obtain there. Every finite prefix is satisfiable if the
@@ -720,6 +724,9 @@ the edges represent supply of that very esse, with the relevant contributions
 and enabling conditions included. Examples of supported activity establish
 less than that application.
 
+The next two paragraphs summarise sources for navigation only, with
+attribution deferred (logic-first policy): the passages were not
+materialized, and no record depends on these summaries.
 Cameron's unification argument supplies a comparative reason to prefer an
 independent basis that actually accounts for multiple dependents. A rival
 global law can compete on that criterion if it explains the same obtaining
@@ -744,15 +751,22 @@ must still come from the nature and coverage of those edges.
 [Dixon, §3](https://philpapers.org/archive/DIXWIT.pdf) ·
 [Rabin and Rabern, §§4.3–4.4](https://www.pure.ed.ac.uk/ws/files/21548574/RabinRabern_Well_Founding_Grounding_Grounding_preprint_JPL_2015.pdf)
 
-The general lifting results seek a source among the
+The general lifting results `2121d6bd` (`NonRefutationLift.checks`) and
+`01da1ff3` (`PositiveLift.checks`) seek a source among the
 actual necessary beings. The source sentence on its own may supply a
 contingent witness. Source existence itself is first-order and compatible
 with arbitrarily deep finite support, as the strict natural order illustrates.
-The induction follows only necessary predecessors from
-the initial necessary bearer, so accessibility there in the relation
-restricted to actual necessary beings suffices for that induction. The
-union transfer similarly uses actual well-foundedness only along the embedded
-necessary edges. The bearer argument starts from one bearer of an occurring
+Their induction follows only necessary predecessors from
+the initial necessary bearer. Well-foundedness of actual support restricted to
+edges between individuals necessary at the selected world suffices for the
+non-refutation form (`notNotUnderivedOfNecessaryRestrictedWF`; the positive
+form follows with its excluded-middle premise by the same composition, not
+separately checked), and the original premise implies
+that restriction (`necessaryRestrictedWFOfActualWF`). The union transfer
+`32656e6f` (`UnionFromActual.checks`) likewise needs only that restriction
+(`unionWFOfNecessaryRestrictedWF`). These three theorems are Comparator
+companions of result `d9f1e8df`; the weaker premise is not yet registered as a
+strength sibling, which a consumer route would first have to need. The bearer argument starts from one bearer of an occurring
 thought, and uses accessibility below that bearer with the ancestry
 coverage and substance premises still in force.
 The concrete routes can also seek a founded selected ancestry or a
@@ -762,15 +776,27 @@ bridge such as `df42581f`. The same-profile arguments
 `78dfeded` and `500c6e18` identify any qualifying supporter with the very
 profile exemplar. Their actual well-foundedness input is used only to
 exclude the resulting actual self-edge. For the concrete endpoint
-`0bdcf366`, the existing concrete no-mutual-support condition `47a34ac9`
-supplies the diagonal exclusion in the witness world itself, provided J1
+`0bdcf366`, a ban on self-support alone suffices, provided J1
 (`dd41c165`) and the rigid profile commitments are granted
-([`a95cbfd5`](../../corpus/results/a95cbfd5-974c-44eb-b3bb-4492fae91fb6.json)).
-Under Kant identification and uniqueness, the endpoint also implies
-`47a34ac9`, since any two candidate members of a mutual-support pair
-would be the underived witness. The argument shows exactly what can replace
-well-foundedness and edge transport under those profile commitments.
-The rationale for the diagonal prohibition is strongest when supplying the
+([`d9f1e8df`](../../corpus/results/d9f1e8df-b6c7-4f7d-80e7-b4a3f9df7449.json)): no
+NECESSARY_2 concretum grounds itself at a world where it exists (`7ff89ef4`).
+That premise is the diagonal of the no-mutual-support condition `47a34ac9`,
+which strictly strengthens it ([strength result](../../corpus/results/23051e69-14d4-4dff-a11d-d5232cadb119.json);
+the two-world mutual pair satisfies the weak ban and violates the strong
+one). Irreflexivity of the selected relation among existing concreta at
+every world also implies it (`selfSupportBanOfEveryWorldIrreflexive`,
+checked, not registered). The existing supports of `47a34ac9` all use
+well-foundedness or a no-infinite-ascent premise, so the route avoids a
+regress premise only if the self-support ban is held directly.
+Conversely, Kant identification and uniqueness alone make the endpoint
+imply `47a34ac9`, and hence the self-support ban, since any two members of
+a mutual-support pair would be the underived witness
+(`mutualBanOfUnderived`, checked by the same Comparator configuration).
+J1 and population are not needed for that direction, so the two directions
+characterise each other only relative to all six premises. Under those
+profile commitments the self-support ban can replace well-foundedness and
+edge transport.
+The rationale for the self-support ban is strongest when supplying the
 target's very existence already requires the giver's existence in the same
 respect. This supports the prohibition on productive self-supply, leaving
 distinct cross-world pairs and intrinsic explanation of existence as separate
@@ -782,7 +808,10 @@ The better-supported target for now is an independently warranted complete
 account of support for the selected dependent.
 The strongest present reason against an entirely derivative productive
 account is its need to explain why supply actually obtains, beyond the
-conditional transmission at each link. A global explanation with independent
+conditional transmission at each link. A primitive source owes the same
+account of its actual contribution. What would discriminate is that the
+source's contribution is not one more conditional link, which still has to be
+shown for the selected relation. A global explanation with independent
 warrant or a fully supplying foundation alongside an endless optional
 branch would defeat stronger claims made on that basis. Seek cone-wide
 well-foundedness where a consumer actually uses it, and retain the separate

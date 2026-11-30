@@ -1,0 +1,15 @@
+{
+  "id": "7ff89ef4-13db-462b-b387-822ed02a2eab",
+  "label": "No NECESSARY_2 concretum grounds itself at a world where it exists",
+  "paraphrase": "OPEN analyst premise, attribution deferred: for no concrete candidate a that exists at every world accessible from w, and no world v, does a exist at v and stand to itself in the profile's selected relation at v. It is the diagonal (one candidate, one witness world) of the no-mutual-support condition 47a34ac9, which strictly strengthens it. It does not exclude two distinct necessary concreta supporting each other, at one world or across worlds, and says nothing about contingent concreta, longer cycles or endless descent. Irreflexivity of the selected relation among existing concreta at every world, the all-world generalization of 2047d14b, implies it (checked as selfSupportBanOfEveryWorldIrreflexive, not registered).",
+  "lean_declaration": "TruthCore.Causality.NecessarySupportCoverage.NoNecessaryConcreteSelfSupport",
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "9146789d-5b36-572f-baa1-7eef28967793"
+  ],
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"
+  ]
+}
