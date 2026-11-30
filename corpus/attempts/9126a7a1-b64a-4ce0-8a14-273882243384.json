@@ -17,14 +17,16 @@
     "PR-2294",
     "DERIVATIVE-JOINT-POWER-CERTIFICATE",
     "7637c090-1cfd-4823-8c2d-cca1fbeec771",
-    "c6d92415-0a65-4f5d-8d1d-147f1fe55592"
+    "c6d92415-0a65-4f5d-8d1d-147f1fe55592",
+    "PR-2317"
   ],
   "workers": [
     {
       "role": "author",
       "provider": "openai",
       "model": "gpt-6.2",
-      "date": "2026-11-30"
+      "date": "2026-11-30",
+      "pr": "PR-2317"
     }
   ]
 }
