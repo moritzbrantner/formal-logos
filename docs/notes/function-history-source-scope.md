@@ -217,15 +217,16 @@ including corpus, attribution, connectivity, placement, spec regeneration,
 bundle audit and its Python/Bun tests, generated documentation/imports, and
 changed-file lints. Module conventions and `git diff --check` also pass.
 
-The full-library build remains incomplete: unchanged baseline module
+At this investigation's original delivery, the full-library build was incomplete:
+unchanged baseline module
 `TruthCore.Logic.ActualInquiryControls` was killed with Lean exit 137,
 including a supported single-threaded, synchronous-elaboration retry. No
 source, proof obligation, dependency pin or tracked build setting was changed
-to work around it. Consequently full-root sense-inclusion generation,
-definition-status refresh and affected-library NanoDa are not locally
+to work around it. At that delivery, full-root sense-inclusion generation,
+definition-status refresh and affected-library NanoDa were not locally
 certified; preflight explicitly skipped the inclusion check without the root
-build. These remain CI obligations, separate from the seven accepted
-result-level certificates.
+build. Those integration checks were left to CI, separate from the seven
+accepted result-level certificates.
 
 The independent semantic challenge of 2026-11-29 returned REPAIR with no P1.
 The repair replaced the shared boilerplate `tests` notes with specific
@@ -234,3 +235,12 @@ plan instead). It also added the function-sense disambiguation with its
 `OutputUngroundedFunction` declaration and restored the `SomeSelected` guard and
 the finite-origin scope in two statement labels. No theorem or Challenge
 changed.
+
+## Horizontal continuation
+
+This investigation is merged through #2261. The successor
+[apprehension and emergence](apprehension-and-emergence.md) addresses its
+realization and preservation blocker through philosophy-of-mind sources,
+retaining the historical-function results and their explicit application limits.
+It does not repeat the historical regress or interpret selected function as
+genuine apprehension.

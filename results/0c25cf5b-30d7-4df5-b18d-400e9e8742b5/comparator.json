@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.ApprehensionOrigin.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ApprehensionOrigin.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.ApprehensionOrigin.apprehensionOrigin"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

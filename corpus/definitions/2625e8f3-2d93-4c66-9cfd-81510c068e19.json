@@ -1,0 +1,9 @@
+{
+  "id": "2625e8f3-2d93-4c66-9cfd-81510c068e19",
+  "label": "Self-grounded nonapprehender control: apprehender accessibility without cone well-foundedness",
+  "term": "apprehension accessibility strictness control",
+  "definition": "Control.profile has one world and two concrete Booleans that exist there; false grounds every bearer, itself included. Control.frame lets only true understand its single content. Control.Strictness says that true is a selected actual apprehender, that it is accessible under apprehending actual-ground predecessors (its only ground is the nonapprehending false), and that its complete actual cone, which contains false with a ground self-loop, is not well-founded.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ApprehensionOrigin.Control.Strictness",
+  "note": "Finite structural interpretation only, not a model of physical grounding, a real regress or genuine cognition. It separates ApprehendingPredecessorAccessible from ConeWellFounded; it does not show that either premise is true or doubtful. See docs/notes/apprehension-and-emergence.md."
+}

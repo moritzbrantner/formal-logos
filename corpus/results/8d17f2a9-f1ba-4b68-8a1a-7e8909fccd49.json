@@ -1,0 +1,11 @@
+{
+  "id": "8d17f2a9-f1ba-4b68-8a1a-7e8909fccd49",
+  "label": "Selected-cone well-foundedness entails apprehending-predecessor accessibility",
+  "argument_id": "f312e8d1-b789-4781-add2-3190c0b64c3c",
+  "challenge_module": "TruthCore.Results.Causality.ApprehensionOriginAccessible.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ApprehensionOriginAccessible.Solution",
+  "theorem": "TruthCore.Results.Causality.ApprehensionOriginAccessible.apprehendingAccessibleOfConeWellFounded",
+  "comparator_config": "results/8d17f2a9-f1ba-4b68-8a1a-7e8909fccd49/comparator.json",
+  "status": "solution-present",
+  "description": "Strength order registration: an apprehending actual-ground predecessor of the selected bearer is an actual concrete ground-ancestor, hence a cone member, so cone well-foundedness gives its accessibility under actual concrete grounding, hence under the transitive closure and under its apprehending subrelation. Holds for every understanding frame and needs no actuality of the selected bearer. Application only; it establishes neither statement."
+}

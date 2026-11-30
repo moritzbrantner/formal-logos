@@ -1,0 +1,9 @@
+{
+  "id": "d81bce34-3a60-4a77-a5b8-5f58bed6f059",
+  "label": "Apprehending actual-ground predecessor along a nonempty path",
+  "term": "apprehending actual-ground predecessor",
+  "definition": "ApprehendingPredecessor m w F y x says that Apprehender F y holds (y itself has UNDERSTANDING_1 of some content) and that y precedes x along a nonempty finite Relation.TransGen path of ActualConcreteGround m w. Intermediate grounds on the path need not apprehend. Unlike ThinkerPredecessor no distinctness is required, so an apprehender on a positive ground cycle through itself is its own apprehending predecessor. It uses the same inherited Profile, world and understanding frame as NoApprehendingPredecessor, which is exactly the absence of such a predecessor.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ApprehensionOrigin.ApprehendingPredecessor",
+  "note": "Analyst formulation; attribution deferred. Reuses Mathlib Relation.TransGen of the existing ActualConcreteGround (a1b2e330) and Apprehender (a5aead97); it is the apprehender analogue of ThinkerPredecessor (12c3b24c) without its distinctness clause. See docs/notes/apprehension-and-emergence.md."
+}
