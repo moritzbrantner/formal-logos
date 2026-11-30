@@ -1,0 +1,35 @@
+# Content/time locus of a failed interaction (semantic challenge of PR 2303,
+# P2-1). Analyst formulation of the interrupted-grasp distinction discussed in
+# docs/notes/interactivist-apprehension.md; attribution deferred. Reuses the
+# exact data-relative correctness criterion (result 0590fe21). No premise is
+# established.
+
+[batch]
+vocab = "TruthCore.Causality.InteractiveErrorLocus"
+results = "TruthCore.Results.Causality.InteractiveErrorLocus"
+definitions = []
+disambiguations = []
+
+[[statement]]
+id = "Outcome data classify a failed grasp's anticipation but not its earlier perception"
+lean = "ErrorLocusControls"
+paraphrase = "In a stipulated model of one reaching episode (two Booleans: earlier perception correct, interruption occurred; the grasp succeeds exactly when the perception was correct and nothing interrupted), the outcome alone exactly classifies the prospective anticipation that the interaction will succeed, but not the correctness of the earlier perception: a correct perception with an interruption and an incorrect perception without one share the failed outcome. Adding the interruption signal still does not classify the earlier perception over all episodes, because a correct and an incorrect perception both fail when interrupted. Restricted to uninterrupted episodes, the outcome alone classifies the earlier perception exactly. Correctness is supplied, not derived; nothing here is a cognitive subject, an account of apprehension or a model of neural error detection."
+definitions = ["1fb7e5bf-7062-442a-b1ab-0d47af5b02ad", "a6e1ef95-8138-5cfc-8fe2-1202ba3b9a5c"]
+
+[[argument]]
+id = "Outcome data classify a failed grasp's anticipation but not its earlier perception"
+theorem = "errorLocusControls"
+premises = []
+conclusion = "Outcome data classify a failed grasp's anticipation but not its earlier perception"
+axioms = []
+rule = "Explicit classifiers and the exact-criterion characterization on named equal-data episodes"
+meaning = "Reuse CorrectionCriterion.characterization (result 0590fe21): two named episodes with the same failed outcome and contrary perceptual correctness falsify fiber invariance for the earlier perception under the outcome; two interrupted episodes with the same outcome and interruption signal do so under the enriched data. Explicit classifiers establish exact classification of the anticipation by the outcome and of the perception by the outcome on uninterrupted episodes. Supplied correctness is not justified by factorization."
+
+[[relation]]
+id = "Interactive error locus diagnostic: errorLocusControls"
+subject_kind = "result"
+subject_id = "Outcome data classify a failed grasp's anticipation but not its earlier perception"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d1fb6414-976e-4833-908d-17787cca2502"
+note = "Topical test of the individuation clause of the recognition bridge d1fb6414-976e-4833-908d-17787cca2502 against the interactivist error-access proposal. In a vocabulary without Apprehends, outcome feedback fixes the correctness condition of the prospective interaction exactly but leaves the correctness of an earlier perceptual content unclassified; an interruption datum locates the error only in uninterrupted episodes. So outcome-level error access individuates content at the grain of the prospective interaction, and a content-specific error locus needs further data. It is no countermodel: the episode has no value-dependent favouring, no non-present candidate and no generic containment, so the bridge's antecedent is not met, and the control neither supports nor refutes the bridge's consequent."

@@ -1,0 +1,11 @@
+{
+  "id": "8e2fb1e7-1ae0-4c24-a9d6-239ecffba25a",
+  "label": "Preserve each causal component and its reasons under simultaneous isolated copying",
+  "argument_id": "2c560013-1b83-4d78-a180-dadce21f0c4f",
+  "challenge_module": "TruthCore.Results.Explanation.RestrictedBruteness.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RestrictedBruteness.Solution",
+  "theorem": "TruthCore.Results.Explanation.RestrictedBruteness.localPreservation",
+  "comparator_config": "results/8e2fb1e7-1ae0-4c24-a9d6-239ecffba25a/comparator.json",
+  "status": "solution-present",
+  "description": "A structural diagnostic for 608a262d and its restricted-bruteness rival. Formalizes the earlier component-local versus global-domain warning without a new metaphysical premise. Existing downstream reason edges survive at exactly their original strength; the theorem does not certify adequate explanations or provide independent warrant for PSR or recombination."
+}

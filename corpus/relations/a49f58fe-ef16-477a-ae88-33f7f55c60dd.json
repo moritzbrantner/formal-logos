@@ -1,0 +1,10 @@
+{
+  "id": "a49f58fe-ef16-477a-ae88-33f7f55c60dd",
+  "label": "Fixed full-record reason controls test B2",
+  "subject_kind": "result",
+  "subject_id": "2c5dc1a7-7881-4e40-8e95-8fd538dbc004",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8a8d00e9-12b6-4cf0-b662-431cc4addd49",
+  "note": "The same actual contingent target and candidate sufficient reason occur with and without B2; this is structural independence, not a metaphysical counterexample."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "262ba653-5670-41aa-90e5-177f5b74cbdb",
+  "label": "Separate global uniqueness from laws preserved inside a causal component",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "07dcfeb7-3b0e-4f46-bde5-01a71d536927",
+  "inference_ids": [
+    "76e74e22-54b6-44a3-8a29-5540807304ee"
+  ],
+  "meaning": "The same contingent brute witness embeds at false and true with its original absence world, no distinct esse-cause and no reason. Product projection separates the two copies, contradicting AtMostOneBrute in that formal interpretation. The same embedding preserves actual existence and de re necessity for a necessary witness. Reuse the previously checked brute-first control to establish nonvacuity, not a second claimed model of the strongest rival. A global constraint need not be component-local, even if grounded in intrinsic nature.",
+  "definition_ids": [
+    "158301bc-9585-4145-be60-34f08c9f922c",
+    "2e12a982-424b-4801-a094-358f38067734",
+    "68e34e2e-5a11-43d2-9fe8-7db8e3a13278",
+    "8473d953-217a-4bc2-9a1c-3fe9ba7ed16e",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "bf26b9b2-41ed-55b0-9557-dae90ab9b81f",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
+    "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
+    "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
+    "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
+    "dd58c571-5951-421b-a120-601469e47493"
+  ],
+  "sense_mixing_control": true,
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b"
+  ]
+}

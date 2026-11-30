@@ -1,0 +1,25 @@
+{
+  "id": "f20833cb-5d0b-43e3-ba3b-2558c8baa143",
+  "label": "The selectable B2 grounding bundle requires an actual distinct CAUSE_2",
+  "paraphrase": "Analyst scope certificate, with no metaphysical possibility or independent warrant claim. For every shared causality frame and selected world, existential closure of the exact three grounding premises of result 19260537 is equivalent to the existing actual-giver endpoint: every contingent bearer has a numerically distinct CAUSE_2 of its esse existing at that same world. B2 plus the existing UnitingCausesPresent premise supplies such a bundle. In the existing absent-source frame the contingent target exists and B2 holds, but no selectable grounding bundle exists and the presence premise fails. The converse uses a deliberately causal grounding witness; it is not an intended interpretation and warrants no restatement marker. The presence premise is sufficient; it quantifies over every distinct esse-cause, whereas the endpoint needs one present witness per contingent target.",
+  "lean_declaration": "TruthCore.Explanation.B2GroundingActuality.Certificate",
+  "definition_ids": [
+    "4e427ad0-6a5e-448c-9767-de3901fe5f74",
+    "32606882-e6e0-43b5-8c81-3b2afd3473e0",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "eafd5d52-a404-4fe7-ae0f-c06ecedb208b",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "afc7a0c6-0b7d-5a08-b406-3ecad83e36ca"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "35fa7162-6cb3-52e1-ac5b-66afc318c74f",
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "896d4cb9-3c62-5230-a499-f23feae9d204"
+  ]
+}
