@@ -364,14 +364,26 @@ central finding is then exact. Burge's account removes sense 1 for the
 selected case; sense 3 remains for the human act; `Pure` concerns sense 3 at
 the scope of every realization.
 
-This reading is an analyst disambiguation of a stipulative definition, and it
-is recorded here in prose only. No inference on this route passes between the
-senses: `RootPerfectionIntellect` takes `Pure` as a free parameter, and no
-premise of `57d42ac6` relates `Pure` to `ReceivedIn`, `ReceptivePotencyTo` or
-the adopted `InPotency`. (`ReceptionLimitation.NonRecipientDeterminationsArePure`
-relates `Pure` to a recipient predicate elsewhere, as a separate open premise
-off this route.) A future bridge from `Pure` to one of these relations would
-need a reception-senses disambiguation record.
+This reading is an analyst-stipulated disambiguation of a stipulative
+definition. It is registered as disambiguation
+[`7938ca3a`](../../corpus/disambiguations/7938ca3a-c43a-4d89-a1a9-b4f418cba327.json)
+(term `RECEPTION_EXCLUDED_BY_PURITY`), which is linked from statement
+`44e39691`, DEF-PURE-PERFECTION (`65e38ffa`) and argument `57d42ac6`. It has two senses:
+
+- `_1` is `ReceivedIn` (sense 3), taken constitutively of the determination
+  as such;
+- `_2` is `InPotency` (sense 2), under the definition's separate "potency"
+  clause.
+
+Senses 1 and 4 are not registered as senses: inter-act transfer has no Lean
+declaration, and giving is kept apart from receiving by `5921354b`. The record
+is a reading choice, not a formal bridge. `RootPerfectionIntellect` takes
+`Pure` as a free parameter, and no premise of `57d42ac6` relates `Pure` to
+`ReceivedIn`, `ReceptivePotencyTo` or the adopted `InPotency`, so no inference
+on this route passes between the senses.
+(`ReceptionLimitation.NonRecipientDeterminationsArePure` relates `Pure` to a
+recipient predicate elsewhere, as a separate open premise off this route.) A
+future bridge from `Pure` to one of these relations must cite the record.
 
 ## Updated provisional verdict on 44e39691 (2026-11-30)
 
