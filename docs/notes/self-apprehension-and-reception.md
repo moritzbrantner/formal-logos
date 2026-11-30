@@ -1,6 +1,6 @@
 # Self-apprehension, reception and intellectual purity
 
-## Question and current finding
+## Question and first assessment (2026-11-29)
 
 This independent continuation of [#2258](https://github.com/moritzbrantner/formal-logos/pull/2258)
 examines one remaining warrant question: does genuine, immediate understanding
@@ -10,6 +10,9 @@ perfection? The target is `44e39691-9c30-4d4e-8a7d-254f18a3ec97`
 `29818edd-9f5a-5414-baa2-9a7d0c8abf18`. The
 [owning attempt](../../corpus/attempts/d3f39864-24be-4d3d-bad5-7737c57c1f10.json)
 records the scoped assessment, review and publication disposition.
+The [2026-11-30 continuation](#a-present-self-ascription-and-its-actualizer-2026-11-30)
+tests a particular self-ascription and then follows its actualizing condition;
+the first assessment below is retained as its starting point.
 
 **Finding:** epistemic immediacy and metaphysical unreceivedness answer
 different questions. A positive account of immediate self-knowledge can retain
@@ -163,6 +166,122 @@ Macdonald's proposal about some reflective cases cannot establish that every
 apprehension needs a distinct receiving act. Neither account establishes
 complete self-comprehension of an ultimate source's essence.
 
+## A present self-ascription and its actualizer (2026-11-30)
+
+The selected case is a competent person's current, content-aware self-ascription
+while entertaining the proposition that writing requires concentration: the
+person understands that content and correctly thinks that they are entertaining
+it. Actual grasp is an explicit first-person
+experience or testimony premise. The publications analyze such performances;
+they supply no controlled deletion experiment. Neither a formal assignment nor
+an accurate machine report establishes that premise.
+
+**A positive account of the particular connection.** Burge's *Self and
+Self-Understanding*, Lecture III, section V, pp.206–209, distinguishes using a
+content from representing that use. In the pure cogito, content and the very
+instance of entertaining it are present within the reflective act, without
+memory. On p.209 he denies that their preservation depends on a causal link
+between the item understood and the understanding. His contrast with
+self-ascribing a judgment also preserves the difference between entertaining
+and assenting. This is a proposed cognitive constitution, not merely a
+calculation of self-report truth conditions.
+[Author-hosted text in *Cognition Through Understanding* (2013)](https://philosophy.ucla.edu/wp-content/uploads/2016/08/Burge-Self-and-Self-Understanding.pdf).
+
+The removal test must specify its target. A proposed account requiring a
+separately preceding thought to transmit its content faces this positive
+alternative. Removing actual content-use instead removes the selected
+apprehension; retaining words does not repair it. Likewise, changing a judgment
+into mere consideration preserves less than the entire original act. These
+are assessments under the respective cognitive interpretations, not observed
+interventions or demonstrations of a reception-free bearer.
+
+The strongest reply remains substantive. Macdonald, pp.733–734 of the paper
+cited above, grants the consequence of Burge's single-act construal while
+disputing its uniqueness or superiority. Reflection on an antecedently present
+state and memory support distinct-act accounts; rational content matching can
+coexist with causal connection. Those cases do not by themselves establish
+compulsory mediation in the selected present construction.
+
+**The condition of the whole act.** Aristotle, *De Anima* II.5,
+417a21–417b28, distinguishes acquiring knowledge from exercising it; exercise
+is not ordinary destructive alteration. The universals enabling intellectual
+exercise are already possessed, unlike the external sensible required for
+current sensing. This gives positive support for distinguishing acquisition
+from exercise, without making the possessed competence unreceived.
+[Book II, Part 5](https://classics.mit.edu/Aristotle/soul.2.ii.html).
+
+Aquinas, *ST* I q.87 a.1, especially the body and ad 3, makes this human
+intellect cognizable through its actual operation and the species actualizing
+it. Article 2, body and ad 2–3, distinguishes the form **by which** the subject
+knows from an object known. Article 3, body and ad 2–3, distinguishes human
+reflection while rejecting the ordinary sensory-organ analogy. The account
+therefore concerns actualization of an intellectual capacity, not simply
+information passing between two events.
+[Question 87](https://www.newadvent.org/summa/1087.htm).
+
+Deleting this subject's content-determining competence with no replacement
+removes this realization of grasp. Merely asserting the same competence after
+deleting its basis has not explained a replacement. This reply survives the
+absence of a separate monitoring event, but it does not show that every
+realization of the positive intellectual determination is receptive. The
+generic reference-class inference is already tested by
+`PurityCriteria.enumerativeRuleOvergeneralizes`.
+
+**The own-form alternative was also tested.** In q.87 a.1, the relevant
+presence is the mind as principle of an actual intellectual operation. In
+q.14 a.2, own-form self-knowledge concerns an already intellectual bearer.
+Q.14 a.1 supplies a separate positive argument from immateriality and amplitude
+for other forms; it is not simply omitted or dismissed as circular. The
+present case, however, supplies no new reason why a noncognitive foundation's
+own form has the cognitive role that this argument requires. Being intelligible
+and being understood by this very bearer remain different claims. A habit or
+species is not the total efficient giver of `191395d0`, so its role supplies
+no counterexample to that premise.
+
+The actual Lean dependencies confirm this boundary.
+[`intrinsicSelfKnowledgeFromImmanentPrimaryForm`](../../TruthCore/Results/Causality/IntentionalExemplarExtension/Solution.lean)
+obtains intellect from the open immateriality reading, and actual understanding
+from capacity, exercise-or-potency and pure act, before applying the immediate
+form and self-aboutness premises. Its complete type retains additional
+noncomposition and species-identity commitments. It is not an inference
+from noncognitive self-presence; none of its simplicity inputs is used here.
+The narrower
+[`ObjectiveEminence.eminentFormApprehendedIfActual`](../../TruthCore/Results/Causality/IntentionalExemplarExtension/Solution.lean)
+does not require simplicity, but requires actual formal understanding and the
+source's own form as immediate cognitive species. This declared transcription
+does not derive those requirements from mere objective form-possession.
+Recognition `d1fb6414` still needs the generic-to-intentional containment
+bridge; criterion `3b40009e` still needs good-general favouring to yield
+apprehension. The case supplies neither their value-favouring antecedents nor
+independent source uptake.
+
+**What is preserved matters.** The giving theorem above keeps one determination
+`k`, then obtains some correct, apprehended and grounded content at each bearer.
+Its source content need not equal its recipient content; neither thought-token
+identity nor identity of their first-person propositions is proved. This is
+not the same preservation question as a reflexive act's relation to its own
+content. Reusing that word cannot transport warrant between the two.
+
+Apply the same realization standard to the comparison with shape. Replacing
+a material medium while retaining spatial organization can preserve spatial
+shape. Removing all spatial organization cannot preserve that determination;
+thinking of a triangle does not make the thinker spatially triangular.
+Similarly, preserving an output after removing subject-owned content-use does
+not preserve apprehension. Neither comparison licenses treating an omitted
+condition as dispensable merely because a description omits it.
+
+**Reassessment.** A compulsory extra transfer into a reflective act now faces
+a positive, specified alternative. The stronger actualization account survives.
+The own-form test reaches the existing cognitive-uptake obligation rather than
+an independent passage from noncognitive actuality to intellect. The strongest
+A4 account must still explain the recipient's actual grasp; the intellectual
+account must identify that positive activity in its proposed source mode.
+This neither establishes `Pure wisdom` nor defeats it, and it yields no overall
+ranking of the two foundations. Successful grasp as a positive achievement was
+already recorded in the
+[cogito investigation](cogito-esse-1113.md#direct-warrant-local-not-unrestricted-ontological-commitments);
+the contribution here is the more specific reception and actualizer test.
+
 ## Positive warrant and the strongest noncognitive reply
 
 The affirmative case should retain its strongest independent consideration.
@@ -225,19 +344,25 @@ route; this note uses none of their noncomposition assumptions as warrant.
 not silently acquire the giving-preservation premise. Recognition `d1fb6414`
 and criterion `3b40009e` are untouched. No root premise changes status.
 
-The next discriminating task is to identify, in one actual case of
-content-aware self-understanding, the specific constitutive condition claimed
-to be receptive. Test whether removing that condition preserves the subject's
-grasp, rather than merely its output or an external interpretation. A positive
-nonreceptive realization would strengthen purity's application; an
-independently justified necessity of that condition would strengthen the
-reception objection. Either finding still needs a separate argument connecting
-the positive intellectual perfection to the adequate total giver. Another
-same-owner circuit, a new noesis switch, or a self-verification truth-condition
+The selected self-ascription now has a specific reception test and an
+examined own-form continuation. The deletions examined here either remove
+the grasp granted by both accounts or preserve it by supplying a replacement
+already described as intellectual. Neither discriminates the
+source accounts. The remaining application would have to connect the source's
+intrinsic form-presence or formal amplitude to its own actual apprehension,
+without assuming source intellect, perfection preservation or an exclusion of
+A4's non-composing modes. That criterion may receive cumulative warrant; it
+does not need an evidential history wholly separate from the rest of the case.
+The inspected accounts do not provide the required new application. This is
+the reopening condition for this bounded approach, not an exhaustion of
+intellectual purity, the immateriality route or source preservation. Another
+same-owner circuit, a noesis switch, or self-verification truth-condition
 calculation would repeat completed work.
 
-The scoped successor assessment replaces only the earlier unexamined
-possible-intellect/self-aboutness next-test rationale. The prior mathematical
-results, broader purity comparison, other argument families and concurrent
-investigations retain their standings. Publication and check evidence are
-maintained in the owning attempt and PR.
+The first assessment replaced the earlier unexamined possible-intellect and
+self-aboutness tests. The 2026-11-30 continuation additionally replaces its
+request for a particular reception case with the examined case, its own-form
+actualizer continuation and the reopening condition above. The prior
+mathematical results, broader purity comparison, other argument families and concurrent investigations
+retain their standings. Publication and check evidence are maintained in the
+owning attempt and PR.
