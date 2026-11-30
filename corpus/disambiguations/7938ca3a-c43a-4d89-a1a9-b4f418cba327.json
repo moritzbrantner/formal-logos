@@ -1,0 +1,25 @@
+{
+  "id": "7938ca3a-c43a-4d89-a1a9-b4f418cba327",
+  "label": "Reception excluded by pure perfection: constitutive reception versus acquisition",
+  "term": "reception (as excluded by pure perfection)",
+  "sense_definition_ids": [
+    "cf4875cb-6baf-5bf5-8590-84a21777c66c",
+    "9f874532-f37e-590b-bec9-a9affb2762ac"
+  ],
+  "resolution": "Analyst-stipulated reading, attribution deferred (PR #2299). DEF-PURE-PERFECTION (65e38ffa) says that a pure determination involves 'no potency, limitation or reception' but fixes neither the sense nor the scope of 'reception'; Pure is a free parameter. For the purity premise 44e39691 (WisdomIsPure) and its reassessment in docs/notes/self-apprehension-and-reception.md, the reception that Pure excludes is RECEPTION_EXCLUDED_BY_PURITY_1: reception of a perfection, had as act received in a receiving potency (ReceivedIn, DEF-PERFECTION-RECEIVED-IN). Its recipient-side correlate is receptive potency (DEF-RECEPTIVE-POTENCY a67e6214), which DISAMB 8bb31748 already separates from InPotency. It is taken constitutively, of the determination as such and not of its finite realizations: d is impure in this respect when every realization of d is had as act received in a receiving potency. A received finite realization of d does not by itself make d impure. RECEPTION_EXCLUDED_BY_PURITY_2 is acquisition or learning, a passage from unactualized potency (InPotency, DEF-POTENCY: able to have a respect without actually having it). It falls under the definition's separate 'potency' clause and is not the reception that the purity verdict assesses. Two further uses of 'reception' in the note are not registered as senses here. Inter-act content transfer, one cognitive event informing another, has no Lean declaration; ExerciseContribution.Step encodes exercised contribution, not reception. Source-supplied constitution is giving, which DISAMB 5921354b keeps apart from receiving; its recipient side is ReceivedIn only through the open premise a9036c3c (a perfection caused in another is received in it). The verdict does not pass between senses. The objections it assesses concern sense _1 at the scope of every realization. Showing sense _2 for human learning, or inter-act transfer for one reflective act, is not taken to establish sense _1 at that scope. Conversely, the absence of inter-act transfer in a same-act self-ascription is not taken to remove sense _1 from the human act, which keeps its received competence or species. No Lean declaration on this route relates Pure to ReceivedIn, ReceptivePotencyTo or InPotency (argument 57d42ac6 takes Pure as a parameter). This record is therefore a reading choice, not a formal bridge; a future bridge from Pure to one of these relations must cite it. Sense _1 names the declaration of its definition record (CausalMapsBatch1.ReceivedPerfectionIsLimitedByRecipient, whose binder ReceivedIn carries the relation), because ReceivedIn has no standalone constant.",
+  "term_label": "RECEPTION_EXCLUDED_BY_PURITY",
+  "senses": [
+    {
+      "id": "dd26fac3-1da1-4240-a264-99384478eba2",
+      "label": "RECEPTION_EXCLUDED_BY_PURITY_1",
+      "definition_id": "cf4875cb-6baf-5bf5-8590-84a21777c66c",
+      "lean_declaration": "TruthCore.Causality.CausalMapsBatch1.ReceivedPerfectionIsLimitedByRecipient"
+    },
+    {
+      "id": "6eda18b4-167b-403e-b771-909f3aea7e4f",
+      "label": "RECEPTION_EXCLUDED_BY_PURITY_2",
+      "definition_id": "9f874532-f37e-590b-bec9-a9affb2762ac",
+      "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.AdoptedPotency.InPotency"
+    }
+  ]
+}
