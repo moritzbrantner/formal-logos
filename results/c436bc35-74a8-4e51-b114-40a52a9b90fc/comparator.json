@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Logic.ParetoDominance.Challenge",
+  "solution_module": "TruthCore.Results.Logic.ParetoDominance.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Logic.ParetoDominance.certificate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

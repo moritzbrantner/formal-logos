@@ -1,0 +1,25 @@
+{
+  "id": "9a31534c-d9ed-410d-b583-3015f14c4886",
+  "label": "Certify weight-free Pareto dominance laws and controls",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "ac426bfc-8e6d-47cd-a5ba-6524c4aca38a",
+  "inference_ids": [
+    "e21c4d6e-7813-4504-b6a9-29e9a64c20a3"
+  ],
+  "meaning": "Order-theoretic consequences of Mathlib's strict order, a matched-extension inclusion argument over the #755 arena, two finite-sum identities for acceptance policies and the reused squared-error regret identity, plus explicit finite controls decided by computation. The criteria, the Warranted predicate and the probabilities are supplied inputs; no weights, best option or Pareto frontier is assumed. The result establishes no epistemic reason, no rival defeat and no premise of a root route; the dominance-to-reason bridge stays open.",
+  "definition_ids": [
+    "4ec6dd89-d6a0-4464-876f-2c659ab2860f",
+    "92bfafb7-b7c7-4998-8ec7-5eb397725b03",
+    "c89d6b19-0d84-5124-8289-99f130113c74",
+    "4669119e-8bb3-5586-8ecb-6b3eba599efe",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "c0942087-6491-4f27-b5fb-961b4f733b2d",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "eadaa441-e41a-41ef-ae79-c208865efe7f",
+    "f0fb4822-e1a2-4ecb-9c85-29f4486f4492"
+  ],
+  "disambiguation_ids": [
+    "a61d3807-50e9-595e-9011-9123fd606a4b"
+  ]
+}

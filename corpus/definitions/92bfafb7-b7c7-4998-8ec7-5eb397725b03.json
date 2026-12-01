@@ -1,0 +1,9 @@
+{
+  "id": "92bfafb7-b7c7-4998-8ec7-5eb397725b03",
+  "label": "Unsupported posit of an account: a posited fact lacking the supplied independent warrant",
+  "term": "unsupported posit of an account",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.ParetoDominance.unsupported",
+  "definition": "unsupported Warranted T is the set of posits of T that fail the supplied Warranted predicate. Fewer unsupported posits are better (reverse inclusion). Comparison is by the same facts of the shared arena, not by raw premise counts, so parsimony is not inferred from counting.",
+  "note": "Stipulative analyst formulation for #2315; Warranted is the same supplied primitive as in warranted coverage."
+}

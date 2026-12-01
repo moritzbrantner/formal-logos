@@ -1,0 +1,9 @@
+{
+  "id": "4ec6dd89-d6a0-4464-876f-2c659ab2860f",
+  "label": "OPEN bridge from strict dominance to a comparative epistemic reason",
+  "term": "dominance-to-comparative-reason bridge",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.ParetoDominance.DominanceReasonBridge",
+  "definition": "DominanceReasonBridge prof Avail PreferReason: for all available a, b, if prof b strictly dominates prof a then PreferReason b a, where PreferReason b a is a supplied primitive read as a pro tanto epistemic reason for preferring b over a (a reason to accept or prefer, the epistemic reading of a61d3807-50e9-595e-9011-9123fd606a4b), not as an explanatory reason why a fact obtains. No theorem assumes it; in the finite arena it fails for the empty relation, so dominance supplies no reason by itself.",
+  "note": "Stipulative named OPEN bridge for #2315. Its warrant (relevance of the criteria, independence of the warrant predicate, epistemic versus practical costs) is the slice-2 question; a theorem that merely applies it would be a transcription (invariant 16)."
+}

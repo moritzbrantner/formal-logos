@@ -1,0 +1,9 @@
+{
+  "id": "c0942087-6491-4f27-b5fb-961b4f733b2d",
+  "label": "Expected true and false assertions of an acceptance policy",
+  "term": "expected-assertion profile of an acceptance policy",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.ParetoDominance.assertionProfile",
+  "definition": "For independently assessed probabilities p : ι → ℝ and an accepted finite set S, expectedTrue p S = Σ_{i∈S} p i and expectedFalse p S = Σ_{i∈S} (1 - p i). assertionProfile pairs them in ℝ × ℝᵒᵈ: more expected true assertions and fewer expected false ones are better. Accepting one proposition with 0 < p < 1 raises both counts (incomparable with withholding); reallocating one acceptance to a more probable proposition raises the first and lowers the second by the same difference.",
+  "note": "Stipulative analyst formulation for #2315 of the two-coordinate truth-acquisition/false-belief cost comparison over one shared question set. The probabilities are inputs, not proved; this is a comparison of policies, not a rule to substitute topics of different importance or a full-belief mandate."
+}

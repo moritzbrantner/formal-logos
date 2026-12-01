@@ -2010,3 +2010,62 @@ multi-agent evidence layer changes the base-dependence result.
 The independent challenge at `07af96e3f` returned REPAIR with P2 findings only
 (the case (ii) frame stipulation and the "redistribute, never create" wording);
 both are repaired above, with the P3 scope wording.
+
+## Weight-free Pareto dominance of accounts and policies (#2315 slice 1, 2026-12-01)
+
+Analyst formulation; attribution deferred. `TruthCore.Logic.ParetoDominance`
+compares accounts and acceptance policies by a fixed profile of criteria ordered
+by Mathlib's product, pointwise and `OrderDual` preorders, with no weights,
+score or assumed best option. Result `c436bc35` (`certificate`, Mathlib axioms)
+certifies `Certificate`. Its conclusion `ac426bfc` carries a connection plan to
+F6 (`f56b2ee7`); it supports and tests no root-route premise.
+
+**What is derived** (`GeneralLaws`). Strict dominance is Mathlib's `<`
+(irreflexive, asymmetric, transitive); pointwise it is weak improvement
+everywhere plus one strict criterion (`Pi.lt_def`). A strictly monotone ranking
+ranks a dominator above what it dominates, so choosing a dominated available
+option as top contradicts an admitted strictly monotone ranking; a merely
+monotone ranking can tie. Under admissible assessments, a common strict criterion
+gives strictness under every assessment, which with a nonempty family gives weak
+improvement throughout plus strictness under one. Over the #755 `Arena`
+(`fe4b7da0`), an account's profile is warranted coverage of fixed explananda
+(`f0fb4822`: a true, `Warranted`, admitted reason that is not a modal copy of
+its explanandum), live unresolved questions (`eadaa441`) and unsupported posits
+(`92bfafb7`). A matched extension that keeps the posits, adds only warranted
+posits it leaves unraised, and covers one further explanandum strictly
+dominates. For acceptance policies (`c0942087`), accepting one more
+proposition of probability strictly between 0 and 1 is incomparable with
+withholding it, while reallocating one acceptance to a more probable
+proposition dominates. With the reused regret identity, credence 4/5 beats 1/2
+in expected squared error by (3/5)q − 39/100 ≥ 3/100 for every q ≥ 7/10. This
+is not statewise dominance.
+
+**Controls.**
+- Two incomparable maximal profiles with no greatest one, and an infinite chain with no maximal member: undominated is not best, and a frontier need not exist.
+- Some-assessment strictness without strictness under every assessment, and strictness under every assessment without a common strict criterion.
+- Vacuous self-dominance under an empty assessment family, so nonemptiness is needed.
+- An option that is neither certified dominated nor certified undominated.
+- One finite arena:
+  - the empty account is dominated;
+  - a warranted modal copy gains no coverage and is dominated;
+  - an unwarranted extra posit is dominated;
+  - a broader account that raises a new unresolved question is incomparable;
+  - two distinct accounts have equal profiles.
+
+**Boundary.** `DominanceReasonBridge` (`4ec6dd89`) names the open passage from
+dominance to a pro tanto comparative epistemic reason (the epistemic reading of
+`a61d3807`, not an explanatory reason). No theorem assumes it, and it fails for
+an empty reason relation in the finite arena, so the certificate gives no
+support for or against F6. Dominance is a comparison of profiles under supplied
+criteria, a supplied warrant predicate and supplied probabilities. It is not
+truth, completeness, global inconsistency or rival defeat.
+
+**Deferred to slice 2** (owner decision 2026-12-01):
+- the application to a shared #750/#746 explanatory demand that compares the strongest foundations symmetrically;
+- the independent warrant for the relevance of the criteria and for the bridge;
+- epistemic versus practical costs, and omitted criteria.
+
+Next test: does the matched-extension comparison, applied with the #750
+matching semantics to the actual obtaining of an indispensable condition,
+separate any rival foundations without presupposing the criteria it is meant to
+justify?

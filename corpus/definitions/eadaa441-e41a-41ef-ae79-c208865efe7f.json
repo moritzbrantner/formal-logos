@@ -1,0 +1,9 @@
+{
+  "id": "eadaa441-e41a-41ef-ae79-c208865efe7f",
+  "label": "Live unresolved question of an account: a contingent posit it admits no reason for",
+  "term": "live unresolved question of an account",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.ParetoDominance.unresolved",
+  "definition": "unresolved A a T is the set of posits r of account T that are contingent at a (true at a and false at some accessible world) and for which no posit of T is admitted as a reason (A.explains a r' r). Fewer unresolved questions are better: the profile orders this criterion by reverse inclusion.",
+  "note": "Stipulative analyst formulation for #2315. It counts only questions raised by the account's own contingent posits within the shared arena, matched as the same facts; necessary posits raise none here, and the criterion does not judge whether a stopping point is acceptable (#746)."
+}
