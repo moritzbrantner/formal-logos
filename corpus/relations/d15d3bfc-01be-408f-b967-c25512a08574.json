@@ -1,0 +1,12 @@
+{
+  "id": "d15d3bfc-01be-408f-b967-c25512a08574",
+  "label": "Selected-cone well-foundedness strengthens apprehending-predecessor accessibility",
+  "subject_kind": "statement",
+  "subject_id": "1b1e3f09-f2e9-5949-9c3b-8f7fce26a403",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "78900de7-0814-4a9a-9f57-c1450b3086ac",
+  "verification_result_id": "8d17f2a9-f1ba-4b68-8a1a-7e8909fccd49",
+  "strictness_result_id": "e275041a-61da-4662-b2c6-a2a9d438eae1",
+  "note": "Same Profile, world and selected bearer, for every understanding frame. The weak version constrains only descent through apprehending actual-ground predecessors, so nonapprehending grounds below the selected bearer may regress or cycle. Strict: the finite self-grounded-nonapprehender control satisfies the weak version and fails the strong one. No certified difference (#1598) is supplied. Neither statement is established by the relation."
+}

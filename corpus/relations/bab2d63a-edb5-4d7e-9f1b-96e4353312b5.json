@@ -1,0 +1,11 @@
+{
+  "id": "bab2d63a-edb5-4d7e-9f1b-96e4353312b5",
+  "label": "No mutual NECESSARY_2 support strengthens no NECESSARY_2 self-support",
+  "subject_kind": "statement",
+  "subject_id": "47a34ac9-5496-43de-a9ac-61f688790148",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "7ff89ef4-13db-462b-b387-822ed02a2eab",
+  "verification_result_id": "23051e69-14d4-4dff-a11d-d5232cadb119",
+  "note": "Same Profile and selected world. The strong version forbids every reversed pair of support edges among NECESSARY_2 concreta, across worlds included; the weak version only a self-edge of one such concretum at a world where it exists. Strictness: on SpineRivalsRootEsse.Control.mutualPair the weak version holds and the strong one fails (companion theorem selfSupportBanStrictlyWeaker, not a registered strictness result). No certified difference (strength_comparison) is recorded yet."
+}

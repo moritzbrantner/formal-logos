@@ -39,6 +39,13 @@
       "effort": "high",
       "date": "2026-11-29",
       "pr": "PR-2258"
+    },
+    {
+      "role": "repair",
+      "provider": "openai",
+      "model": "GPT-6 Astra Pro",
+      "date": "2026-11-29",
+      "pr": "PR-2301"
     }
   ],
   "current_assessment": {
@@ -53,8 +60,8 @@
     "note": "docs/notes/supplied-inference-and-intellect.md#surviving-rival-and-the-precise-blocker",
     "reviewed_revision": "37463928e3295e24c760ef318c536cf15d0023b1",
     "review": "accepted_qualified",
-    "publication": "published",
-    "evidence": "Fresh independent semantic challenge accepted the complete proposed outcome at local deb0368317df4d1c819d5561d54cb1b3cd9821fd, identical content tree 6b6941936b3bb6e7cd69991190a4af7edfb67331 to published 37463928e3295e24c760ef318c536cf15d0023b1. No P1/P2 findings. Qualification: the event fixture is a supplied interpretation of one successful matched input, not a compiled implementation bridge from Input/recommendation/routed or a realization of apprehension. The reviewer's exact nonblocking sentence clarification was adopted in the subsequent metadata/documentation commit. Both new results passed focused Lean, binding, Comparator and independent NanoDa. Sense preflight, corpus/attribution/connectivity/placement, batch regeneration, bundle audit/tests, generated imports/docs, preflight and diff hygiene passed; computed frontier-diff says no change. Draft PR-2258 remains independent and unmerged. Full aggregate build and sense-inclusion regeneration remain with hosted CI.",
-    "supersedes": "None. Extends PR-2249 and earlier source-intellect controls without replacing their assessments or integrating their unmerged changes."
+    "publication": "merged",
+    "evidence": "Fresh independent semantic challenge accepted the complete proposed outcome at local deb0368317df4d1c819d5561d54cb1b3cd9821fd, identical content tree 6b6941936b3bb6e7cd69991190a4af7edfb67331 to published 37463928e3295e24c760ef318c536cf15d0023b1. No P1/P2 findings. Qualification: the event fixture is a supplied interpretation of one successful matched input, not a compiled implementation bridge from Input/recommendation/routed or a realization of apprehension. The reviewer's exact nonblocking sentence clarification was adopted in the subsequent metadata/documentation commit. Both new results passed focused Lean, binding, Comparator and independent NanoDa. Sense preflight, corpus/attribution/connectivity/placement, batch regeneration, bundle audit/tests, generated imports/docs, preflight and diff hygiene passed; computed frontier-diff says no change. PR-2258 merged on 2026-11-29 as 288d50d5f46ca873729d1232c4ab3156ac8c363c. Its merged baseline subsequently passed a local full TruthCore build in the horizontal successor investigation, attempt 9a0eea98-55d5-4993-9808-dfbbc9d84ff8. That successor concerns philosophy-of-mind warrant and retains this investigation's structural results and qualifications.",
+    "supersedes": "None. Extends PR-2249 and earlier source-intellect controls without replacing their assessments. The original research scope remains distinct; merged publication status and the horizontal successor are recorded above."
   }
 }

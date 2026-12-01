@@ -1,0 +1,9 @@
+{
+  "id": "4a531959-03ed-481c-ba25-d8c26fd607c5",
+  "label": "Accessibility of the selected bearer under apprehending actual-ground predecessors",
+  "term": "apprehending-predecessor accessibility",
+  "definition": "ApprehendingPredecessorAccessible m w F selected is Acc (ApprehendingPredecessor m w F) selected: no infinite descending chain, and therefore no cycle, of apprehending actual-ground predecessors lies below the selected bearer. Nonapprehending actual grounds below it are unconstrained and may regress without end or cycle among themselves. ConeWellFounded m w selected implies it for every understanding frame (registered strengthens relation); a finite control shows the converse fails.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ApprehensionOrigin.ApprehendingPredecessorAccessible",
+  "note": "Analyst formulation; attribution deferred. The apprehender-local analogue of ThinkingBearerPredecessorAccessible (debcd4e1), scoped to one selected bearer as in the selected-cone sense of c529e8d3. It concerns apprehenders only, not the well-foundedness of complete physical or metaphysical grounding. See docs/notes/apprehension-and-emergence.md."
+}

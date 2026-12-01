@@ -341,3 +341,8 @@ stop at the same next test: an independently warranted criterion for the
 shared positive content of apprehension. Neither review acceptance nor formal
 verification establishes the open metaphysical premises; the linked attempt
 records the scoped assessment.
+
+The horizontal continuation, [apprehension and emergence](apprehension-and-emergence.md),
+assesses that same next test through first-person cognition, intrinsic
+intentionality and competing realization accounts. It retains these structural
+results and does not count further output-equivalent A4 constructions as warrant.

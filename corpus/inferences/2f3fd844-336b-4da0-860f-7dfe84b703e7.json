@@ -1,0 +1,12 @@
+{
+  "id": "2f3fd844-336b-4da0-860f-7dfe84b703e7",
+  "label": "No mutual NECESSARY_2 support gives no NECESSARY_2 self-support (inference)",
+  "input_statement_ids": [
+    "47a34ac9-5496-43de-a9ac-61f688790148"
+  ],
+  "output_statement_id": "7ff89ef4-13db-462b-b387-822ed02a2eab",
+  "rule": "Diagonal instantiation of the mutual-support ban (a = b, v = u)",
+  "meaning": "Strength registration (not a route step on its own): a self-edge of one necessary concretum at a world where it exists would be a mutual-support pair with both members and both witness worlds identical, so the ban on mutual support gives the ban on self-support on the same Profile and selected world. The converse fails on the existing two-world mutualPair control, where two necessary concreta support each other across worlds and none grounds itself (companion selfSupportBanStrictlyWeaker). Neither statement is established.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

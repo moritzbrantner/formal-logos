@@ -1,0 +1,51 @@
+# Analyst formulation, attribution deferred. The conclusion is relative to
+# concrete supporters in the selected Profile.grounds relation. The weak
+# self-support ban replaces the mutual-support ban as the route premise
+# (independent semantic challenge of 2026-11-30, P2-1, #1017 strength order).
+[batch]
+vocab = "TruthCore.Causality.NecessarySupportCoverage"
+results = "TruthCore.Results.Causality.SelfSupportDiagonal"
+
+[[statement]]
+id = "No NECESSARY_2 concretum grounds itself at a world where it exists"
+lean = "NoNecessaryConcreteSelfSupport"
+paraphrase = "OPEN analyst premise, attribution deferred: for no concrete candidate a that exists at every world accessible from w, and no world v, does a exist at v and stand to itself in the profile's selected relation at v. It is the diagonal (one candidate, one witness world) of the no-mutual-support condition 47a34ac9, which strictly strengthens it. It does not exclude two distinct necessary concreta supporting each other, at one world or across worlds, and says nothing about contingent concreta, longer cycles or endless descent. Irreflexivity of the selected relation among existing concreta at every world, the all-world generalization of 2047d14b, implies it (checked as selfSupportBanOfEveryWorldIrreflexive, not registered)."
+definitions = ["053c614b-0faf-4be6-92a6-cf86d888fed9", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "9146789d-5b36-572f-baa1-7eef28967793"]
+disambiguations = ["6f1d1395-7c1d-5bd5-a45d-03380857aed6", "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"]
+
+[[argument]]
+id = "No mutual NECESSARY_2 support gives no NECESSARY_2 self-support"
+theorem = "selfSupportBanOfMutualBan"
+premises = ["47a34ac9-5496-43de-a9ac-61f688790148"]
+conclusion = "No NECESSARY_2 concretum grounds itself at a world where it exists"
+weakening = true
+senses = { NECESSARY = "NECESSARY_2" }
+comparator_theorems = ["selfSupportBanStrictlyWeaker"]
+axioms = []
+rule = "Diagonal instantiation of the mutual-support ban (a = b, v = u)"
+meaning = "Strength registration (not a route step on its own): a self-edge of one necessary concretum at a world where it exists would be a mutual-support pair with both members and both witness worlds identical, so the ban on mutual support gives the ban on self-support on the same Profile and selected world. The converse fails on the existing two-world mutualPair control, where two necessary concreta support each other across worlds and none grounds itself (companion selfSupportBanStrictlyWeaker). Neither statement is established."
+description = "Transcription by instantiation (AGENTS.md invariant 16), registered as a strength order: the ban on mutual support among NECESSARY_2 concreta, instantiated at a = b and v = u, is the ban on self-support. It closes its conclusion only when its premise is closed. Strictness is checked by the companion theorem selfSupportBanStrictlyWeaker on SpineRivalsRootEsse.Control.mutualPair (not registered as a strictness result). Neither statement is established."
+transcription = "instantiation"
+
+[[argument]]
+id = "Same necessary concrete profile exemplar is underived by excluded self-support"
+theorem = "underivedOfNoSelfSupport"
+premises = ["86badf93-78b1-46c1-90a2-97ed6a99d636", "93804e57-d09d-4d9b-908b-29b0d86eeef7", "84ae3700-f0a9-5d49-9c8c-0ccc9cb40e8a", "2107b9df-b7bc-5f62-af64-9c23f6819c08", "dd41c165-129a-59d3-84ce-bd13c0944901", "No NECESSARY_2 concretum grounds itself at a world where it exists"]
+conclusion = "0bdcf366-29c7-5d45-b603-5c929dcad976"
+senses = { NECESSARY = "NECESSARY_2" }
+strong_version_needed = { "dd41c165-129a-59d3-84ce-bd13c0944901" = "The endpoint excludes concrete supporters of the exemplar at every admitted world, and the proof applies J1 at the supporter's own witness world v to make it necessary before identifying it with the exemplar. The weak selected-world version 84751fc2 constrains only supporters and edges at w, so a contingent concretum supporting the exemplar only at another world would escape both it and the self-support ban." }
+comparator_theorems = ["mutualBanOfUnderived", "selfSupportBanOfEveryWorldIrreflexive", "necessaryRestrictedWFOfActualWF", "notNotUnderivedOfNecessaryRestrictedWF", "unionWFOfNecessaryRestrictedWF"]
+axioms = []
+rule = "Rigid witness identity and excluded self-support"
+meaning = "Reuse the necessary concrete profile witness n. J1 makes any existing concrete ground of n necessary. Kant identification and rigid profile uniqueness identify that ground with n, so its edge is a self-edge of n at a world where n exists, which the self-support ban excludes. The route uses neither well-foundedness, nor any transport of support edges, nor the stronger ban on distinct mutual pairs. The support condition stays on the independently specified Profile.grounds relation. No premise is established."
+description = "Reuse the necessary concrete profile witness n. J1 makes any existing concrete ground of n necessary. Kant identification and rigid profile uniqueness identify that ground with n, so its edge is a self-edge of n at a world where n exists, which the self-support ban excludes. The route uses neither well-foundedness, nor any transport of support edges, nor the stronger ban on distinct mutual pairs. Companion theorems checked by the same Comparator configuration: mutualBanOfUnderived (with Kant identification and uniqueness alone, the endpoint entails the stronger mutual-support ban 47a34ac9, hence also the self-support ban; J1 and population are not used, so the two directions characterize each other only relative to all six premises); selfSupportBanOfEveryWorldIrreflexive (irreflexivity of the selected relation among existing concreta at every world gives the self-support ban); and, for the existing lifting results NonRefutationLift.checks (2121d6bd) and UnionFromActual.checks (32656e6f), necessaryRestrictedWFOfActualWF, notNotUnderivedOfNecessaryRestrictedWF and unionWFOfNecessaryRestrictedWF, which check that well-foundedness of actual support restricted to edges between individuals necessary at the selected world suffices for each and follows from their original premise. None of the companions is a registered argument. The support condition stays on the independently specified Profile.grounds relation. No premise is established."
+
+[[relation]]
+id = "No mutual NECESSARY_2 support strengthens no NECESSARY_2 self-support"
+subject_kind = "statement"
+subject_id = "47a34ac9-5496-43de-a9ac-61f688790148"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "No NECESSARY_2 concretum grounds itself at a world where it exists"
+verification_result_id = "No mutual NECESSARY_2 support gives no NECESSARY_2 self-support"
+note = "Same Profile and selected world. The strong version forbids every reversed pair of support edges among NECESSARY_2 concreta, across worlds included; the weak version only a self-edge of one such concretum at a world where it exists. Strictness: on SpineRivalsRootEsse.Control.mutualPair the weak version holds and the strong one fails (companion theorem selfSupportBanStrictlyWeaker, not a registered strictness result). No certified difference (strength_comparison) is recorded yet."
