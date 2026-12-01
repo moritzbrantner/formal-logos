@@ -28,12 +28,16 @@ the existing vocabulary unfolds to it:
 * the T schema premise of the route frame says exactly that the frame box is
   factive for every one-atom valuation (`onticTSchemaValid_iff`), and it
   yields the T schema for `NecessaryAt` (`necessaryAt_T_of_onticTSchemaValid`);
-  the 4, B and 5 schema premises likewise yield the 4, B and 5 schemas for
-  `NecessaryAt` and for possible existence, the frame diamond of the same
-  existence atom (`necessaryAt_4_of_ontic4SchemaValid`,
-  `necessaryAt_B_of_onticBSchemaValid`, `necessaryAt_5_of_ontic5SchemaValid`);
-  these instantiate the one-atom valuation with the existence of the fixed
-  individual, which is the passage the 17 → 2 schema bridges carry;
+  the 4 schema premise likewise yields the 4 schema for `NecessaryAt`
+  (`necessaryAt_4_of_ontic4SchemaValid`); these T and 4 instances, which
+  instantiate the one-atom valuation with the existence of the fixed
+  individual, are the passage the 17 → 2 schema bridges carry;
+* the B and 5 schema premises yield the B and 5 schemas for the frame box of
+  possible existence (the frame diamond of the same existence atom):
+  `possibleExistence_B_of_onticBSchemaValid`,
+  `possibleExistence_5_of_ontic5SchemaValid`. No `NecessaryAt` occurs in
+  their conclusions: the outer box is NECESSARY_17 applied to a proposition
+  that is not an existence atom, so they carry no 17 → 2 passage;
 * Scott's raw `GoedelGod.Box` has the same value (`goedelBox_iff`); its body is
   stated as this box of the AFP world-proposition. The NECESSARY_8 and
   NECESSARY_10 senses name that declaration as the box of the Scott KB and
@@ -103,8 +107,10 @@ theorem necessaryAt_4_of_ontic4SchemaValid {W B : Type}
 /-- The route frame's B schema premise yields the B schema for the existence of
 a fixed individual: if it exists at `w`, then at every world accessible from
 `w` it possibly exists (some world accessible from there has it). Possible
-existence is the frame diamond of the same existence atom, stated inline. -/
-theorem necessaryAt_B_of_onticBSchemaValid {W B : Type}
+existence is the frame diamond of the same existence atom, stated inline. No
+`NecessaryAt` occurs: the outer box is the frame box (NECESSARY_17) of
+possible existence, so this is no 17 → 2 passage. -/
+theorem possibleExistence_B_of_onticBSchemaValid {W B : Type}
     (o : TruthCore.German.Kant.CosmologicalInference.Ontic W B)
     (hB : TruthCore.Causality.ModalSenseSupport.OnticBSchemaValid o) (w : W) (x : B) :
     o.ExistsAt w x →
@@ -113,8 +119,10 @@ theorem necessaryAt_B_of_onticBSchemaValid {W B : Type}
 
 /-- The route frame's 5 schema premise yields the 5 schema for the existence of
 a fixed individual: if it possibly exists at `w`, then at every world
-accessible from `w` it possibly exists. -/
-theorem necessaryAt_5_of_ontic5SchemaValid {W B : Type}
+accessible from `w` it possibly exists. No `NecessaryAt` occurs: the outer box
+is the frame box (NECESSARY_17) of possible existence, so this is no 17 → 2
+passage. -/
+theorem possibleExistence_5_of_ontic5SchemaValid {W B : Type}
     (o : TruthCore.German.Kant.CosmologicalInference.Ontic W B)
     (h5 : TruthCore.Causality.ModalSenseSupport.Ontic5SchemaValid o) (w : W) (x : B) :
     (∃ u, o.frame.access w u ∧ o.ExistsAt u x) →

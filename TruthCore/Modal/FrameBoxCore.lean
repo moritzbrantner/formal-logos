@@ -48,7 +48,9 @@ condition is assumed.
 
 It is reducible and a simp lemma so that proofs about the Kripke truth
 definition and the raw Scott box, both stated through it (#2277), see the
-same universally quantified clause as before. -/
+same universally quantified clause as before. State new declarations with
+`FrameNecessaryAt` (or `Box`/`Holds`), not with the unfolded clause that simp
+normal forms display: the sense checks see the constant, not the clause. -/
 @[reducible, simp]
 def FrameNecessaryAt (frame : Frame World) (P : World → Prop) (w : World) : Prop :=
   ∀ v, frame.access w v → P v
