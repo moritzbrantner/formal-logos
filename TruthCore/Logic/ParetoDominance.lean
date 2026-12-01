@@ -9,7 +9,6 @@ public import Mathlib.Tactic.Ring
 public import Mathlib.Order.Bounds.Basic
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 public import TruthCore.Explanation.PSRStrength
-public import TruthCore.Logic.EpistemicReasons
 public import TruthCore.Results.Logic.EpistemicAccuracy.Solution
 
 /-!
@@ -27,8 +26,9 @@ The layer separates:
 * strict dominance from greatest/best and from undominated (Mathlib `Maximal`),
   with incomparable maximal profiles and an infinite chain with no maximal member;
 * warranted explanatory coverage over the existing #755 `Arena` from raw reason
-  tokens: a posited reason counts only if it is true, independently warranted
-  (a supplied primitive predicate) and not a modal copy of its explanandum;
+  tokens: a posited reason counts only if it is true, satisfies a supplied
+  warrant predicate and, for a contingent explanandum, is not its modal copy
+  (the `ReasonIndependent` guard);
 * uniform, common-coordinate and some-assessment improvement under uncertainty
   about the assessment, with countermodels to the invalid upgrades;
 * abstention: accepting one uncertain proposition is incomparable with
@@ -39,8 +39,14 @@ The layer separates:
 
 Dominance is a comparison of profiles, not truth, rival defeat or an epistemic
 reason. `DominanceReasonBridge` names the open passage from dominance to a
-comparative reason; no theorem here assumes it, and `bridgeNotAutomatic` shows it
-fails when the reason relation is empty.
+comparative reason. No theorem here assumes it. `bridgeBoundary` only shows that
+`PreferReason` is a free parameter: the bridge fails for an emptied relation and
+holds trivially for the dominance relation itself.
+
+Dominance-order facts that are one-step Mathlib consequences (`orderLaws`,
+`strictlyDominates_pi_iff`, `rank_lt_of_dominates`, `dominated_choice_conflicts`)
+are transcriptions of Mathlib. The substantive content is the matched-extension
+theorem, the assertion identities and the controls.
 -/
 
 @[expose] public section
@@ -207,8 +213,10 @@ def rotProf (s : Bool) (x : Fin 3) : Fin 1 → ℕ :=
 
 /-- Upgrades that fail: some-assessment strictness does not give strictness in
 every assessment; strictness in every assessment does not give one common strict
-criterion; without an admissible assessment everything dominates itself; and
-not certified dominated is not certified undominated. -/
+criterion; with no admissible assessment an option vacuously dominates itself
+(one instance); and an option can be neither certified dominated (dominated under
+every assessment by one feasible option) nor certified undominated (dominated by
+no feasible option under any assessment). -/
 def AssessmentControls : Prop :=
   (WeakUniformSomeStrict Set.univ halfProf true false ∧
     ¬ StrictInEvery Set.univ halfProf true false) ∧
@@ -238,71 +246,85 @@ def CopyOf (A : Arena W B F) (a : W) (r f : F) : Prop :=
   ∀ v, Access A a v → (A.holds v r ↔ A.holds v f)
 
 /-- Account `T` (its posited reason facts) warrantedly explains `q` at `a`: some
-posit is true, independently warranted, admitted by the arena as a reason for
-`q`, and not a modal copy of `q`. `Warranted` is a supplied primitive standard of
-independent explanatory warrant, not derived here. -/
+posit is true, satisfies `Warranted`, is admitted by the arena as a reason for
+`q`, and, if `q` is contingent, is not a modal copy of `q` (the guard of
+`PSRStrength.ReasonIndependent`). `Warranted` is a supplied primitive standard of
+explanatory warrant, not derived here: raw tokens are excluded only insofar as it
+excludes them. -/
 def WarrantedExplains (A : Arena W B F) (a : W) (Warranted : F → Prop)
     (T : Set F) (q : F) : Prop :=
-  ∃ r ∈ T, Warranted r ∧ A.holds a r ∧ A.explains a r q ∧ ¬ CopyOf A a r q
+  ∃ r ∈ T, Warranted r ∧ A.holds a r ∧ A.explains a r q ∧
+    (Contingent A a q → ¬ CopyOf A a r q)
 
 /-- The fixed explananda `Q` that `T` warrantedly explains. -/
 def coverage (A : Arena W B F) (a : W) (Warranted : F → Prop) (Q T : Set F) : Set F :=
   {q | q ∈ Q ∧ WarrantedExplains A a Warranted T q}
 
-/-- Live unresolved questions raised by `T`: contingent posits for which `T`
-admits no reason. -/
-def unresolved (A : Arena W B F) (a : W) (T : Set F) : Set F :=
-  {r | r ∈ T ∧ Contingent A a r ∧ ¬ ∃ r' ∈ T, A.explains a r' r}
+/-- Live unresolved questions raised by `T`: contingent posits that `T` does not
+warrantedly explain, by the same standard as coverage. Only contingent posits
+count; necessary posits raise no question here, which is a stipulated stopping
+rule, not a judgment that stopping there is acceptable (#746). -/
+def unresolved (A : Arena W B F) (a : W) (Warranted : F → Prop) (T : Set F) : Set F :=
+  {r | r ∈ T ∧ Contingent A a r ∧ ¬ WarrantedExplains A a Warranted T r}
 
-/-- Posits of `T` without independent warrant, matched as facts of the same
-arena (not as raw premise counts). -/
-def unsupported (Warranted : F → Prop) (T : Set F) : Set F := {r | r ∈ T ∧ ¬ Warranted r}
+/-- Posits of `T` lacking the supplied independent support, matched as the same
+facts of the arena (identity of facts, not raw premise counts). `Supported` is
+separate from the explanatory `Warranted`; an unassessed posit counts as
+unsupported here. -/
+def unsupported (Supported : F → Prop) (T : Set F) : Set F := {r | r ∈ T ∧ ¬ Supported r}
 
 /-- The three-criterion profile: more coverage, fewer live unresolved questions,
-fewer unsupported posits. Reliability, consistency and empirical fit are held
-fixed by the shared arena and explananda. -/
-def accountProfile (A : Arena W B F) (a : W) (Warranted : F → Prop) (Q T : Set F) :
+fewer unsupported posits. Reliability, consistency and empirical fit are not
+encoded: they are omitted, not held fixed. A false posit adds no coverage, raises
+no question and, if supported, is not penalized, so the issue's eligibility
+condition is not encoded. -/
+def accountProfile (A : Arena W B F) (a : W) (Warranted Supported : F → Prop) (Q T : Set F) :
     Set F × (Set F)ᵒᵈ × (Set F)ᵒᵈ :=
-  (coverage A a Warranted Q T, OrderDual.toDual (unresolved A a T),
-    OrderDual.toDual (unsupported Warranted T))
+  (coverage A a Warranted Q T, OrderDual.toDual (unresolved A a Warranted T),
+    OrderDual.toDual (unsupported Supported T))
 
-/-- Matched extension: if `U` keeps `T`'s posits, adds only warranted posits
-that `U` leaves unraised, and warrantedly explains a further explanandum, then
+/-- Matched extension: if `U` keeps `T`'s posits, adds only supported posits that it
+does not leave unresolved, and warrantedly explains a further explanandum, then
 `U` strictly dominates `T`. -/
-theorem extension_dominates {A : Arena W B F} {a : W} {Warranted : F → Prop}
+theorem extension_dominates {A : Arena W B F} {a : W} {Warranted Supported : F → Prop}
     {Q T U : Set F} (hsub : T ⊆ U)
-    (hNewWarranted : ∀ r ∈ U, r ∉ T → Warranted r)
-    (hNewResolved : ∀ r ∈ U, r ∉ T → r ∉ unresolved A a U)
+    (hNewSupported : ∀ r ∈ U, r ∉ T → Supported r)
+    (hNewResolved : ∀ r ∈ U, r ∉ T → r ∉ unresolved A a Warranted U)
     (hGain : ∃ q ∈ coverage A a Warranted Q U, q ∉ coverage A a Warranted Q T) :
-    StrictlyDominates (accountProfile A a Warranted Q U) (accountProfile A a Warranted Q T) := by
+    StrictlyDominates (accountProfile A a Warranted Supported Q U)
+      (accountProfile A a Warranted Supported Q T) := by
   refine ⟨⟨?_, ?_, ?_⟩, fun hle => ?_⟩
   · rintro q ⟨hq, r, hr, hw⟩
     exact ⟨hq, r, hsub hr, hw⟩
-  · show unresolved A a U ⊆ unresolved A a T
+  · show unresolved A a Warranted U ⊆ unresolved A a Warranted T
     rintro r ⟨hrU, hc, hnone⟩
     by_cases hrT : r ∈ T
     · exact ⟨hrT, hc, fun ⟨r', hr', he⟩ => hnone ⟨r', hsub hr', he⟩⟩
     · exact (hNewResolved r hrU hrT ⟨hrU, hc, hnone⟩).elim
-  · show unsupported Warranted U ⊆ unsupported Warranted T
+  · show unsupported Supported U ⊆ unsupported Supported T
     rintro r ⟨hrU, hw⟩
     by_cases hrT : r ∈ T
     · exact ⟨hrT, hw⟩
-    · exact (hw (hNewWarranted r hrU hrT)).elim
+    · exact (hw (hNewSupported r hrU hrT)).elim
   · obtain ⟨q, hqU, hqT⟩ := hGain
     exact hqT (hle.1 hqU)
 
 /-- The profile order, criterion by criterion. -/
-theorem profile_le_iff {A : Arena W B F} {a : W} {Warranted : F → Prop} {Q T U : Set F} :
-    accountProfile A a Warranted Q T ≤ accountProfile A a Warranted Q U ↔
+theorem profile_le_iff {A : Arena W B F} {a : W} {Warranted Supported : F → Prop}
+    {Q T U : Set F} :
+    accountProfile A a Warranted Supported Q T ≤ accountProfile A a Warranted Supported Q U ↔
       coverage A a Warranted Q T ⊆ coverage A a Warranted Q U ∧
-        unresolved A a U ⊆ unresolved A a T ∧ unsupported Warranted U ⊆ unsupported Warranted T :=
+        unresolved A a Warranted U ⊆ unresolved A a Warranted T ∧
+          unsupported Supported U ⊆ unsupported Supported T :=
   Iff.rfl
 
 /-- Equal profiles, criterion by criterion. -/
-theorem profile_eq_iff {A : Arena W B F} {a : W} {Warranted : F → Prop} {Q T U : Set F} :
-    accountProfile A a Warranted Q T = accountProfile A a Warranted Q U ↔
+theorem profile_eq_iff {A : Arena W B F} {a : W} {Warranted Supported : F → Prop}
+    {Q T U : Set F} :
+    accountProfile A a Warranted Supported Q T = accountProfile A a Warranted Supported Q U ↔
       coverage A a Warranted Q T = coverage A a Warranted Q U ∧
-        unresolved A a T = unresolved A a U ∧ unsupported Warranted T = unsupported Warranted U := by
+        unresolved A a Warranted T = unresolved A a Warranted U ∧
+          unsupported Supported T = unsupported Supported U := by
   simp [accountProfile, Prod.ext_iff]
 
 end Coverage
@@ -315,28 +337,31 @@ open TruthCore.Explanation.PSRStrength (Arena)
 
 /-- Explananda `q`, `q2`; necessary warranted reasons `n`, `n'` for `q`; a
 contingent copy `c` of `q` labelled warranted; a contingent warranted reason `u`
-for `q2`; an unwarranted necessary posit `z`. -/
-inductive Item | q | q2 | n | n' | c | u | z
+for `q2`; an idle unwarranted necessary posit `z`; and a necessary token `t`
+admitted as a reason for every contingent truth but not warranted (a finite
+instance of #750's `tokenExpand`). Every fact is true at the actual world `0`, so
+both accounts are always eligible here. -/
+inductive Item | q | q2 | n | n' | c | u | z | t
   deriving DecidableEq
 
 open Item
 
 instance : Fintype Item :=
-  ⟨{q, q2, n, n', c, u, z}, fun x => by cases x <;> decide⟩
+  ⟨{q, q2, n, n', c, u, z, t}, fun x => by cases x <;> decide⟩
 
 /-- World `0` is actual. At the alternatives only the necessary facts `n`, `n'`,
-`z` hold, together with `q2` at world `1` and `u` at world `2`, so `u` is a
+`z`, `t` hold, together with `q2` at world `1` and `u` at world `2`, so `u` is a
 contingent reason for `q2` that is not its modal copy, while `c` (true only at
 `0`) is a copy of `q`. -/
 def holdsB : Fin 3 → Item → Bool
   | 0, _ => true
-  | 1, f => f == n || f == n' || f == z || f == q2
-  | 2, f => f == n || f == n' || f == z || f == u
+  | 1, f => f == n || f == n' || f == z || f == t || f == q2
+  | 2, f => f == n || f == n' || f == z || f == t || f == u
 
 /-- Admitted reasons, all at the actual world. -/
 def explainsB : Fin 3 → Item → Item → Bool
   | 0, r, f => (r == n && f == q) || (r == n' && f == q) || (r == c && f == q) ||
-      (r == u && f == q2)
+      (r == u && f == q2) || (r == t && (f == q || f == q2 || f == c || f == u))
   | _, _, _ => false
 
 def arena : Arena (Fin 3) Empty Item where
@@ -346,22 +371,28 @@ def arena : Arena (Fin 3) Empty Item where
   explains v r f := explainsB v r f = true
   conjunct := fun _ _ => False
 
-def warranted : Item → Prop := fun f => f ≠ z
+def warranted : Item → Prop := fun f => f ≠ z ∧ f ≠ t
+
+/-- Independent support, here assigned like warrant. -/
+def supported : Item → Prop := fun f => f ≠ z ∧ f ≠ t
 
 def Q : Set Item := {q, q2}
 
 /-- The profile of an account in this arena. -/
-abbrev prof (T : Set Item) := accountProfile arena 0 warranted Q T
+abbrev prof (T : Set Item) := accountProfile arena 0 warranted supported Q T
 
 end Arena7
 
 open Arena7 Arena7.Item in
-/-- Empty theory dominated by one warranted reason; a warranted modal copy gains
-no coverage and is dominated; an extra unwarranted claim is dominated; a broader
-account that raises a new unresolved question is incomparable; two distinct
-accounts perform equally and neither dominates. -/
+/-- Empty theory dominated by one warranted reason; an admitted but unwarranted
+token gains no coverage and is dominated (through `unsupported`); a warranted
+modal copy gains no coverage and is dominated (through `unresolved`, since it is
+contingent and nothing warrantedly explains it); an idle unsupported posit is
+dominated; a broader account that raises a new unresolved question is
+incomparable; two distinct accounts perform equally and neither dominates. -/
 def CoverageControls : Prop :=
   StrictlyDominates (prof {n}) (prof ∅) ∧
+  (coverage arena 0 warranted Q {t} = ∅ ∧ StrictlyDominates (prof {n}) (prof {n, t})) ∧
   (coverage arena 0 warranted Q {c} = ∅ ∧ StrictlyDominates (prof {n}) (prof {n, c})) ∧
   StrictlyDominates (prof {n}) (prof {n, z}) ∧
   (¬ prof {n} ≤ prof {n, u} ∧ ¬ prof {n, u} ≤ prof {n}) ∧
@@ -370,10 +401,10 @@ def CoverageControls : Prop :=
 set_option synthInstance.maxSize 4096 in
 open Arena7 Arena7.Item TruthCore.Explanation.PSRStrength in
 theorem coverageControls : CoverageControls := by
-  refine ⟨?_, ⟨?_, ?_⟩, ?_, ⟨?_, ?_⟩, ?_, ?_, ?_⟩
+  refine ⟨?_, ⟨?_, ?_⟩, ⟨?_, ?_⟩, ?_, ⟨?_, ?_⟩, ?_, ?_, ?_⟩
   all_goals try simp only [StrictlyDominates, prof, profile_le_iff, profile_eq_iff]
   all_goals simp only [coverage, unresolved, unsupported, WarrantedExplains, CopyOf, Contingent, Access,
-    arena, warranted, Q, Set.subset_def, Set.ext_iff, Set.mem_ofPred_eq, Set.mem_insert_iff,
+    arena, warranted, supported, Q, Set.subset_def, Set.ext_iff, Set.mem_ofPred_eq, Set.mem_insert_iff,
     Set.mem_singleton_iff, Set.mem_empty_iff_false, ne_eq]
   all_goals decide
 
@@ -465,20 +496,24 @@ def AssertionControls : Prop :=
 /-! ## The open bridge to a comparative epistemic reason -/
 
 /-- OPEN bridge, assumed by no theorem: strict dominance among available options
-gives a pro tanto comparative epistemic reason to prefer the dominator.
-`PreferReason b a` is a supplied primitive, read as an epistemic reason for
-preferring `b` over `a`; dominance alone does not define it. -/
+gives a pro tanto comparative reason to prefer the dominator. `PreferReason b a`
+is a supplied primitive comparative relation between options; its mapping to an
+epistemic reason, and to F6's agent-content `Reason a p`, is part of the open
+bridge. -/
 def DominanceReasonBridge {X P : Type} [Preorder P] (prof : X → P) (Avail : Set X)
     (PreferReason : X → X → Prop) : Prop :=
   ∀ a ∈ Avail, ∀ b ∈ Avail, StrictlyDominates (prof b) (prof a) → PreferReason b a
 
 open Arena7 Arena7.Item in
-/-- The bridge is not automatic: in the finite arena `{n}` dominates `∅` among the
-available accounts, so the bridge fails for an empty comparative-reason
-relation. Dominance therefore supplies no reason without the named bridge. -/
+/-- `PreferReason` is a free parameter of the bridge. In the finite arena `{n}`
+dominates `∅`, so the bridge fails for the emptied relation (a degenerate
+witness, not evidence against the bridge) and holds trivially when
+`PreferReason` is defined as dominance itself, which would make the bridge true
+by definition. Its warrant is the open question. -/
 def BridgeBoundary : Prop :=
   StrictlyDominates (prof {n}) (prof ∅) ∧
-  ¬ DominanceReasonBridge prof Set.univ (fun _ _ => False)
+  ¬ DominanceReasonBridge prof Set.univ (fun _ _ => False) ∧
+  DominanceReasonBridge prof Set.univ (fun b a => StrictlyDominates (prof b) (prof a))
 
 theorem assertionControls : AssertionControls := by
   refine ⟨accept_incomparable _ ∅ (Finset.notMem_empty ()) (by norm_num) (by norm_num), ?_,
@@ -489,7 +524,8 @@ theorem assertionControls : AssertionControls := by
 
 open Arena7 Arena7.Item in
 theorem bridgeBoundary : BridgeBoundary :=
-  ⟨coverageControls.1, fun h => h ∅ trivial {n} trivial coverageControls.1⟩
+  ⟨coverageControls.1, fun h => h ∅ trivial {n} trivial coverageControls.1,
+    fun _ _ _ _ h => h⟩
 
 open TruthCore.Explanation.PSRStrength (Arena) in
 /-- The general laws of the slice, stated for every type, order and arena. -/
@@ -503,10 +539,13 @@ def GeneralLaws : Prop :=
   (∀ (S X ι α : Type) [Preorder α] (Adm : Set S) (prof : S → X → ι → α) (a b : X),
     (CommonStrictCoordinate Adm prof b a → StrictInEvery Adm prof b a) ∧
     (Adm.Nonempty → StrictInEvery Adm prof b a → WeakUniformSomeStrict Adm prof b a)) ∧
-  (∀ (W B F : Type) (A : Arena W B F) (a : W) (Warranted : F → Prop) (Q T U : Set F),
-    T ⊆ U → (∀ r ∈ U, r ∉ T → Warranted r) → (∀ r ∈ U, r ∉ T → r ∉ unresolved A a U) →
+  (∀ (W B F : Type) (A : Arena W B F) (a : W) (Warranted Supported : F → Prop)
+      (Q T U : Set F),
+    T ⊆ U → (∀ r ∈ U, r ∉ T → Supported r) →
+    (∀ r ∈ U, r ∉ T → r ∉ unresolved A a Warranted U) →
     (∃ q ∈ coverage A a Warranted Q U, q ∉ coverage A a Warranted Q T) →
-    StrictlyDominates (accountProfile A a Warranted Q U) (accountProfile A a Warranted Q T)) ∧
+    StrictlyDominates (accountProfile A a Warranted Supported Q U)
+      (accountProfile A a Warranted Supported Q T)) ∧
   (∀ (ι : Type) [DecidableEq ι] (p : ι → ℝ) (S : Finset ι) (i j : ι),
     (i ∉ S → 0 < p i → p i < 1 →
       ¬ assertionProfile p (insert i S) ≤ assertionProfile p S ∧
@@ -524,7 +563,7 @@ theorem generalLaws : GeneralLaws := by
     fun P β _ _ f Avail a b hf hb h =>
       ⟨rank_lt_of_dominates hf h, fun hTop => dominated_choice_conflicts hf Avail hb hTop h⟩,
     fun S X ι α _ Adm prof a b => ⟨strictInEvery_of_common, someStrict_of_strictInEvery⟩,
-    fun W B F A a Warranted Q T U => extension_dominates,
+    fun W B F A a Warranted Supported Q T U => extension_dominates,
     fun ι _ p S i j => ⟨accept_incomparable p S, reallocate_dominates p S⟩,
     robust_credence⟩
 

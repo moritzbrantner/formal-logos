@@ -4,6 +4,6 @@
   "term": "live unresolved question of an account",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Logic.ParetoDominance.unresolved",
-  "definition": "unresolved A a T is the set of posits r of account T that are contingent at a (true at a and false at some accessible world) and for which no posit of T is admitted as a reason (A.explains a r' r). Fewer unresolved questions are better: the profile orders this criterion by reverse inclusion.",
-  "note": "Stipulative analyst formulation for #2315. It counts only questions raised by the account's own contingent posits within the shared arena, matched as the same facts; necessary posits raise none here, and the criterion does not judge whether a stopping point is acceptable (#746)."
+  "definition": "unresolved A a Warranted T is the set of posits r of account T that are contingent at a (true at a and false at some accessible world) and that T does not warrantedly explain by the coverage standard (no true, warranted, admitted, non-copy posit of T is a reason for r). Fewer unresolved questions are better: the profile orders this criterion by reverse inclusion.",
+  "note": "Stipulative analyst formulation for #2315. Only contingent posits raise a question, so necessary posits never count against an account on this axis. That is a stipulated stopping rule which in a comparison of necessary and brute foundations favours the necessary one by construction; it is not a judgment that stopping there is acceptable (#746), and slice 2 must justify or replace it before any such comparison."
 }

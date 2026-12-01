@@ -2020,52 +2020,75 @@ score or assumed best option. Result `c436bc35` (`certificate`, Mathlib axioms)
 certifies `Certificate`. Its conclusion `ac426bfc` carries a connection plan to
 F6 (`f56b2ee7`); it supports and tests no root-route premise.
 
-**What is derived** (`GeneralLaws`). Strict dominance is Mathlib's `<`
-(irreflexive, asymmetric, transitive); pointwise it is weak improvement
+**Transcribed from Mathlib.** Strict dominance is Mathlib's `<`
+(irreflexive, asymmetric, transitive). Pointwise it is weak improvement
 everywhere plus one strict criterion (`Pi.lt_def`). A strictly monotone ranking
 ranks a dominator above what it dominates, so choosing a dominated available
-option as top contradicts an admitted strictly monotone ranking; a merely
-monotone ranking can tie. Under admissible assessments, a common strict criterion
-gives strictness under every assessment, which with a nonempty family gives weak
-improvement throughout plus strictness under one. Over the #755 `Arena`
-(`fe4b7da0`), an account's profile is warranted coverage of fixed explananda
-(`f0fb4822`: a true, `Warranted`, admitted reason that is not a modal copy of
-its explanandum), live unresolved questions (`eadaa441`) and unsupported posits
-(`92bfafb7`). A matched extension that keeps the posits, adds only warranted
-posits it leaves unraised, and covers one further explanandum strictly
-dominates. For acceptance policies (`c0942087`), accepting one more
-proposition of probability strictly between 0 and 1 is incomparable with
-withholding it, while reallocating one acceptance to a more probable
-proposition dominates. With the reused regret identity, credence 4/5 beats 1/2
-in expected squared error by (3/5)q − 39/100 ≥ 3/100 for every q ≥ 7/10. This
-is not statewise dominance.
+option as top contradicts an admitted strictly monotone ranking. Only this
+sufficient direction is proved; the constant-ranking control shows that a
+merely monotone ranking can tie.
+
+**Derived.**
+- *Assessment upgrades* (`4660e1f3`). A common strict criterion gives strictness under every admissible assessment. With a nonempty family that gives weak improvement throughout plus strictness under one assessment.
+- *Explanatory accounts* over the #755 `Arena` (`fe4b7da0`). An account's profile has three criteria:
+  - warranted coverage of fixed explananda (`f0fb4822`): a true, admitted reason satisfying the supplied `Warranted` predicate that, for a contingent explanandum, is not its modal copy (the `ReasonIndependent` guard);
+  - live unresolved questions (`eadaa441`): contingent posits the account does not warrantedly explain;
+  - posits lacking a separate supplied support predicate (`92bfafb7`).
+- *Matched extension.* An extension that keeps the posits, adds only supported posits it leaves resolved, and covers one further explanandum strictly dominates.
+- *Acceptance policies* (`c0942087`). Accepting one more proposition of probability strictly between 0 and 1 is incomparable with withholding it, while reallocating one acceptance to a more probable proposition dominates.
+- *Credence.* With the reused regret identity, credence 4/5 beats 1/2 in expected squared error by (3/5)q − 39/100 ≥ 3/100 for every q ≥ 7/10. This is not statewise dominance.
+
+**Encoding limits.**
+- Reliability, consistency, empirical fit and the issue's eligibility condition are omitted, not held fixed. A false posit adds no coverage, raises no question and, if supported, is not penalized.
+- Only contingent posits raise questions. That stopping rule favours a necessary foundation over a brute one by construction, so slice 2 must justify or replace it before any #746 comparison.
+- Explananda and posits are matched by identity of arena facts, a structural surrogate for matching in content and meaning.
+- An unassessed posit counts as unsupported.
+- Raw tokens are excluded only insofar as `Warranted` excludes them.
 
 **Controls.**
 - Two incomparable maximal profiles with no greatest one, and an infinite chain with no maximal member: undominated is not best, and a frontier need not exist.
 - Some-assessment strictness without strictness under every assessment, and strictness under every assessment without a common strict criterion.
-- Vacuous self-dominance under an empty assessment family, so nonemptiness is needed.
+- One vacuous self-dominance under an empty assessment family.
 - An option that is neither certified dominated nor certified undominated.
-- One finite arena:
+- One finite arena in which every fact is true at the actual world:
   - the empty account is dominated;
-  - a warranted modal copy gains no coverage and is dominated;
-  - an unwarranted extra posit is dominated;
+  - an admitted but unwarranted token (a finite instance of #750's `tokenExpand`) gains no coverage and is dominated through `unsupported`;
+  - a warranted modal copy gains no coverage and is dominated through `unresolved`;
+  - an idle unsupported posit is dominated;
   - a broader account that raises a new unresolved question is incomparable;
   - two distinct accounts have equal profiles.
 
 **Boundary.** `DominanceReasonBridge` (`4ec6dd89`) names the open passage from
-dominance to a pro tanto comparative epistemic reason (the epistemic reading of
-`a61d3807`, not an explanatory reason). No theorem assumes it, and it fails for
-an empty reason relation in the finite arena, so the certificate gives no
-support for or against F6. Dominance is a comparison of profiles under supplied
-criteria, a supplied warrant predicate and supplied probabilities. It is not
-truth, completeness, global inconsistency or rival defeat.
+dominance to a pro tanto comparative reason. Its mapping to the epistemic reading
+of `a61d3807` and to F6's `Reason a p` is part of the bridge. No theorem assumes
+it. In the finite arena it fails for the emptied relation and holds trivially
+when the relation is dominance itself. That shows only that the reason relation
+is a free parameter, and it is no evidence for or against the bridge. No support
+for or against F6 follows, because nothing maps the comparison to an agent's
+reason for a content. Dominance is a comparison of profiles under supplied
+criteria, predicates and probabilities. It is not truth, completeness, global
+inconsistency or rival defeat.
 
 **Deferred to slice 2** (owner decision 2026-12-01):
 - the application to a shared #750/#746 explanatory demand that compares the strongest foundations symmetrically;
-- the independent warrant for the relevance of the criteria and for the bridge;
+- the independent warrant for the relevance of the criteria, the contingent-only stopping rule and the bridge;
 - epistemic versus practical costs, and omitted criteria.
 
 Next test: does the matched-extension comparison, applied with the #750
 matching semantics to the actual obtaining of an indispensable condition,
-separate any rival foundations without presupposing the criteria it is meant to
-justify?
+separate any rival foundations without presupposing the criteria or stopping rule
+it is meant to justify?
+
+The independent challenge at `cd2c2dd99` returned REPAIR with two P1s and seven
+P2s:
+- prose held omitted criteria fixed;
+- the assessment terms had no definition record;
+- `unresolved` used a weaker standard than coverage;
+- the copy guard was missing;
+- the token control was missing;
+- warrant and support were merged;
+- the emptied-relation witness was over-read;
+- the reason sense was stretched;
+- the contingent-only stopping rule was not disclosed.
+
+All are repaired above, together with the P3 labelling and wording findings.

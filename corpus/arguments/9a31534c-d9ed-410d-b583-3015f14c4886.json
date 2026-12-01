@@ -6,8 +6,9 @@
   "inference_ids": [
     "e21c4d6e-7813-4504-b6a9-29e9a64c20a3"
   ],
-  "meaning": "Order-theoretic consequences of Mathlib's strict order, a matched-extension inclusion argument over the #755 arena, two finite-sum identities for acceptance policies and the reused squared-error regret identity, plus explicit finite controls decided by computation. The criteria, the Warranted predicate and the probabilities are supplied inputs; no weights, best option or Pareto frontier is assumed. The result establishes no epistemic reason, no rival defeat and no premise of a root route; the dominance-to-reason bridge stays open.",
+  "meaning": "The order laws, the pointwise characterization, the ranking consequence and the dominated-choice conflict are one-step Mathlib transcriptions. The substantive content is a matched-extension inclusion argument over the #755 arena, two finite-sum identities for acceptance policies, the reused squared-error regret identity, and explicit finite and infinite controls decided by computation. The criteria, the warrant and support predicates and the probabilities are supplied inputs; no weights, best option or Pareto frontier is assumed. The result establishes no epistemic reason, no rival defeat and no premise of a root route; the dominance-to-reason bridge stays open.",
   "definition_ids": [
+    "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f",
     "4ec6dd89-d6a0-4464-876f-2c659ab2860f",
     "92bfafb7-b7c7-4998-8ec7-5eb397725b03",
     "c89d6b19-0d84-5124-8289-99f130113c74",

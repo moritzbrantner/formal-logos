@@ -1,9 +1,9 @@
 {
   "id": "92bfafb7-b7c7-4998-8ec7-5eb397725b03",
-  "label": "Unsupported posit of an account: a posited fact lacking the supplied independent warrant",
+  "label": "Unsupported posit of an account: a posited fact lacking the supplied independent support",
   "term": "unsupported posit of an account",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Logic.ParetoDominance.unsupported",
-  "definition": "unsupported Warranted T is the set of posits of T that fail the supplied Warranted predicate. Fewer unsupported posits are better (reverse inclusion). Comparison is by the same facts of the shared arena, not by raw premise counts, so parsimony is not inferred from counting.",
-  "note": "Stipulative analyst formulation for #2315; Warranted is the same supplied primitive as in warranted coverage."
+  "definition": "unsupported Supported T is the set of posits of T that fail the supplied Supported predicate (independent support, kept separate from the explanatory Warranted predicate). Fewer unsupported posits are better (reverse inclusion). Comparison is by identity of the shared arena's facts, not by raw premise counts, so parsimony is not inferred from counting.",
+  "note": "Stipulative analyst formulation for #2315. Supported is a supplied primitive. An unassessed posit counts as unsupported here, although #2315 item 2 treats a missing assessment as unknown; a three-valued assessment is not encoded. Matching by identity of facts is a structural surrogate for matching in content and meaning; it errs toward incomparability rather than spurious dominance."
 }
