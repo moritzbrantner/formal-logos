@@ -1471,7 +1471,7 @@ selection mode and canonical input IDs separately from the minimized proof.
 
 ## `senses`
 
-`truth senses (report [--write] | allowlist [--write] | ratchet --base REV)`
+`truth senses (report [--write | --base REV] | allowlist [--write] | ratchet --base REV)`
 ports `scripts/sense_index.py report|allowlist|ratchet` (#1233): the arguments
 that use several senses of one disambiguated term without a connecting sense
 bridge, and the senses without a distinct Lean declaration (`truth::senses`,
@@ -1484,8 +1484,28 @@ fails (exit 1) when the allowlist gained an entry since REV, arguments compared
 by the uuid their key resolves to; CI's sense-index step runs it. An entry that
 only renames a sense retired as `duplicate_of` to its target, other senses
 unchanged, is a permitted relabel listed under the retirement (#2222,
-docs/corpus-model.md "Retired senses"). Text,
-stderr and exit codes are Python's byte for byte
+docs/corpus-model.md "Retired senses").
+
+Declaration-only re-points (#2297, `truth::senses::repoints`): `ratchet --base
+REV` and `report --base REV` list every sense active at both ends whose uuid
+and `definition_id` are unchanged but whose `lean_declaration`, or its
+definition's, names a different constant than at REV (a declaration added
+where none was is not a re-point). Each `re-pointed sense:` line gives the
+label, uuid, term, old and new declarations and the arguments that mixed the
+sense, unbridged, with another still-active sense at REV and no longer do; CI
+copies the lines to the job summary. Re-points are listed for review, like
+retirements, and never counted as progress. `--json` gives them under
+`repoints`. A sense uuid whose `definition_id` changed since REV is refused
+(exit 1, `refused_repoints`): retire the sense and append a new one
+(docs/decisions/2026-11-29-01-misregistered-senses.md). The base's mixing is
+computed by this binary on REV's `git archive` extract with REV's own
+`corpus/sense-inclusions.json`, only when a re-point exists. Approximation:
+other edits in the range (an argument split, deleted or bridged) also remove
+mixings and are not told apart from the re-point; a pair with a sense retired
+since REV is left to that retirement's listing. `report --base` cannot be
+combined with `--write`, which writes the base-independent note.
+
+Otherwise (no re-point since the base), text, stderr and exit codes are Python's byte for byte
 (frozen in `truth/tests/golden/senses/`; the retired `scripts/truth_parity/senses.py`
 also compared the real corpus against several bases); `sense_index.py migrate`, a
 one-shot migration, stays Python.

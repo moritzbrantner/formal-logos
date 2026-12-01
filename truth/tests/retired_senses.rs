@@ -903,3 +903,142 @@ fn the_ratchet_lists_a_new_misregistered_retirement() {
         "{stdout}"
     );
 }
+
+// Declaration-only re-points (#2297). The base has T_3 active, linked from D,
+// so ARG-AD mixes T_1 and T_3 and is allowlisted; the head keeps T_3's uuid
+// and definition but changes its declaration and, as a re-point relinks
+// statements by their type's reach, unlinks D.
+
+const REPOINTED: &str = "TruthCore.Fix.FixDictionaryThin";
+const DEF_OTHER: &str = "8e5b0f3c-6a1d-4c7e-9b2a-3f4d5e6a7b8c";
+
+/// Base: T_3 active, ARG-AD allowlisted with T_1 and T_3; head: `edit`
+/// applied to T_3 and to the working tree, committed.
+fn repoint_fixture(name: &str, edit: impl FnOnce(&Path, &mut Value)) -> Fixture {
+    let fixture = fixture(name);
+    git(&fixture.0, &["init", "-q"]);
+    let mut disambiguation = read(&fixture.0, DISAMBIGUATION);
+    disambiguation["senses"][2]
+        .as_object_mut()
+        .unwrap()
+        .remove("retired");
+    write(&fixture.0, DISAMBIGUATION, &disambiguation);
+    write_allowlist(&fixture.0, &[SENSE_1, SENSE_3]);
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "base"]);
+    edit(&fixture.0, &mut disambiguation["senses"][2]);
+    write(&fixture.0, DISAMBIGUATION, &disambiguation);
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "head"]);
+    fixture
+}
+
+fn senses_json(root: &Path, args: &[&str]) -> (bool, Value) {
+    let output = Command::new(BINARY)
+        .arg("--root")
+        .arg(root)
+        .arg("--json")
+        .arg("senses")
+        .args(args)
+        .output()
+        .unwrap();
+    // A failure's JSON goes to stderr.
+    let text = if output.status.success() {
+        &output.stdout
+    } else {
+        &output.stderr
+    };
+    let value = serde_json::from_slice(text).unwrap_or_else(|_| {
+        panic!(
+            "{}{}",
+            String::from_utf8_lossy(&output.stdout),
+            String::from_utf8_lossy(&output.stderr)
+        )
+    });
+    (output.status.success(), value)
+}
+
+#[test]
+fn the_ratchet_lists_a_declaration_only_repoint_and_the_mixing_it_removes() {
+    let fixture = repoint_fixture("repoint", |root, sense| {
+        sense["lean_declaration"] = json!(REPOINTED);
+        let path = "corpus/statements/03-STMT-D.json";
+        let mut statement = read(root, path);
+        statement["definition_ids"] = json!([]);
+        write(root, path, &statement);
+        let mut allowlist = read(root, ALLOWLIST);
+        allowlist["arguments"]
+            .as_object_mut()
+            .unwrap()
+            .remove(ARG_AD);
+        write(root, ALLOWLIST, &allowlist);
+    });
+    let output = ratchet(&fixture.0);
+    let stdout = String::from_utf8_lossy(&output.stdout);
+    assert!(
+        output.status.success(),
+        "{stdout}{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    assert!(
+        stdout.contains("1 declaration-only re-point(s) since HEAD^, listed for review like retirements, not counted as progress"),
+        "{stdout}"
+    );
+    assert!(
+        stdout.contains(&format!(
+            "re-pointed sense: T_3 [{SENSE_3}] of T: {DICTIONARY} -> {REPOINTED}; \
+             mixing removed in 1 argument(s): {ARG_AD}"
+        )),
+        "{stdout}"
+    );
+    let (ok, value) = senses_json(&fixture.0, &["ratchet", "--base", "HEAD^"]);
+    assert!(ok, "{value}");
+    assert_eq!(
+        value["repoints"],
+        json!([{"path": DISAMBIGUATION, "id": SENSE_3, "label": "T_3", "term": "T",
+                "definition_id": DEF_Z,
+                "declaration": {"base": DICTIONARY, "head": REPOINTED},
+                "mixing_removed": [ARG_AD]}])
+    );
+    let (ok, value) = senses_json(&fixture.0, &["report", "--base", "HEAD^"]);
+    assert!(ok, "{value}");
+    assert_eq!(value["repoints"][0]["mixing_removed"], json!([ARG_AD]));
+    // An unchanged sense is no re-point at the next revision.
+    git(&fixture.0, &["commit", "-q", "--allow-empty", "-m", "next"]);
+    let again = String::from_utf8_lossy(&ratchet(&fixture.0).stdout).into_owned();
+    assert!(!again.contains("re-point"), "{again}");
+}
+
+#[test]
+fn the_ratchet_refuses_a_sense_uuid_given_another_definition() {
+    let fixture = repoint_fixture("redefined", |root, sense| {
+        write(
+            root,
+            "corpus/definitions/03-DEF-OTHER.json",
+            &json!({"id": DEF_OTHER, "label": "Another meaning of t", "term": "t",
+                    "definition": "a different meaning", "basis": "stipulative",
+                    "note": "fixture"}),
+        );
+        sense["definition_id"] = json!(DEF_OTHER);
+    });
+    let output = ratchet(&fixture.0);
+    let stderr = String::from_utf8_lossy(&output.stderr);
+    assert!(!output.status.success(), "{stderr}");
+    assert!(
+        stderr.contains(&format!(
+            "sense ratchet: sense T_3 [{SENSE_3}] of T changed its definition_id from {DEF_Z} to {DEF_OTHER}"
+        )) && stderr.contains("retire the sense and append a new one"),
+        "{stderr}"
+    );
+    let (ok, value) = senses_json(&fixture.0, &["ratchet", "--base", "HEAD^"]);
+    assert!(!ok);
+    let error = &value["error"];
+    assert_eq!(
+        error["refused_repoints"][0]["head_definition_id"],
+        DEF_OTHER
+    );
+    assert_eq!(error["repoints"], json!([]));
+    let (ok, value) = senses_json(&fixture.0, &["report", "--base", "HEAD^"]);
+    assert!(!ok);
+    assert_eq!(value["error"]["code"], "sense_redefined");
+}
