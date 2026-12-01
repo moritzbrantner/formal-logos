@@ -50,42 +50,30 @@ open TruthCore.German.Kant.CosmologicalInference (NecessaryAt ContingentAt)
 
 variable {W B Episode : Type}
 
-/-- The thinker-local scope (#2292): `x` is an actual concrete ground-ancestor
-of some bearer of an occurring thought at `w`, that is, `x` is such a bearer or
-a finite chain of actual concrete grounds leads from `x` to one. This is the
-scope over which `ThinkerAncestryGrounded` quantifies and in which the
-thinker-local conclusions place their witness. The generic `GroundAncestor`
-has no thinker in it, and `SelectedAncestry.Cone` is built on it too. -/
-def ThinkerGroundAncestor (m : Profile W B) (Occurs : Episode → Prop)
-    (Bears : B → Episode → Prop) (w : W) (x : B) : Prop :=
-  ∃ b e, Occurs e ∧ Bears b e ∧ GroundAncestor m w x b
+/-! `ThinkerGroundAncestor`, the thinker-local scope (sense _1, #2292), is
+declared in this namespace by `TruthCore.Causality.CogitoNecessaryConcrete`,
+earlier in that file than the thinker-local vocabulary stated over it, which
+this module imports (#2296). -/
 
 /-- `ThinkerAncestryGrounded` is the anti-brute-root premise restricted to the
-thinker-local scope `ThinkerGroundAncestor`, and to nothing wider or narrower. -/
+thinker-local scope `ThinkerGroundAncestor`, and to nothing wider or narrower.
+Since #2296 its body is stated over that scope, so this holds by `Iff.rfl`. -/
 theorem thinkerAncestryGrounded_iff (m : Profile W B) (Occurs : Episode → Prop)
     (Bears : B → Episode → Prop) (w : W) :
     ThinkerAncestryGrounded m Occurs Bears w ↔
       ∀ x, ThinkerGroundAncestor m Occurs Bears w x → m.concrete x →
         m.ontic.ExistsAt w x → ContingentAt m.ontic w x →
-          ∃ y, ActualConcreteGround m w y x := by
-  constructor
-  · rintro h x ⟨b, e, he, hb, hx⟩
-    exact h b e x he hb hx
-  · intro h b e x he hb hx
-    exact h x ⟨b, e, he, hb, hx⟩
+          ∃ y, ActualConcreteGround m w y x :=
+  Iff.rfl
 
 /-- The thinker-local necessary-ancestor conclusion places its witness in the
-thinker-local scope. -/
+thinker-local scope (by `Iff.rfl` since #2296). -/
 theorem necessaryConcreteAncestorOfThinker_iff (m : Profile W B)
     (Occurs : Episode → Prop) (Bears : B → Episode → Prop) (w : W) :
     NecessaryConcreteAncestorOfThinker m Occurs Bears w ↔
       ∃ x, ThinkerGroundAncestor m Occurs Bears w x ∧ m.concrete x ∧
-        m.ontic.ExistsAt w x ∧ NecessaryAt m.ontic w x := by
-  constructor
-  · rintro ⟨b, e, x, he, hb, hx, hc, hex, hn⟩
-    exact ⟨x, ⟨b, e, he, hb, hx⟩, hc, hex, hn⟩
-  · rintro ⟨x, ⟨b, e, he, hb, hx⟩, hc, hex, hn⟩
-    exact ⟨b, e, x, he, hb, hx, hc, hex, hn⟩
+        m.ontic.ExistsAt w x ∧ NecessaryAt m.ontic w x :=
+  Iff.rfl
 
 /-- How the thinker-local and selected-cone scopes relate: an actual concrete
 candidate lies in the thinker-local scope exactly when it lies in the selected
@@ -101,6 +89,27 @@ theorem thinkerGroundAncestor_iff_cone (m : Profile W B) (Occurs : Episode → P
     exact ⟨b, e, he, hb, hx, ha⟩
   · rintro ⟨b, e, he, hb, _, ha⟩
     exact ⟨b, e, he, hb, ha⟩
+
+/-- The one-way inclusion of the selected-cone scope in the thinker-local scope
+(#2296): every member of the selected cone of a bearer `b` of an occurring
+thought `e` is an actual concrete ground-ancestor of a thinker. No
+`ActualConcrete` side condition is needed in this direction. -/
+theorem thinkerGroundAncestor_of_cone {m : Profile W B} {Occurs : Episode → Prop}
+    {Bears : B → Episode → Prop} {w : W} {b : B} {e : Episode} {x : B}
+    (he : Occurs e) (hb : Bears b e) :
+    SelectedAncestry.Cone m w b x → ThinkerGroundAncestor m Occurs Bears w x :=
+  fun hx => ⟨b, e, he, hb, hx.2⟩
+
+/-- The selected cone (sense _3) of every bearer of an occurring thought lies
+in the thinker-local scope (sense _1) at `w`. This is the relation by which
+the thinker-local and cone-scoped Cogito arguments pass between the two scopes:
+restricting a thinker-scoped universal to a bearer's cone (`6903f415`) and
+placing a witness from a bearer's cone in the thinker scope (`a66aacdc`). The
+converse needs actual concreteness (`thinkerGroundAncestor_iff_cone`). -/
+def BearerConesInThinkerScope (m : Profile W B) (Occurs : Episode → Prop)
+    (Bears : B → Episode → Prop) (w : W) : Prop :=
+  ∀ b e x, Occurs e → Bears b e → SelectedAncestry.Cone m w b x →
+    ThinkerGroundAncestor m Occurs Bears w x
 
 /-- The global premises: the selected relation `grounds w` is well-founded over
 the whole candidate carrier, and every concretum that exists and is contingent

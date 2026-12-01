@@ -18,7 +18,7 @@ theorem actualRootOfThinkingRoot {W B Episode : Type} (m : Profile W B) (w : W)
     (Occurs : Episode → Prop) (Bears : B → Episode → Prop)
     (h : NecessaryThinkingRootOfThought m w Occurs Bears) :
     ActualRootExistsAt m w := by
-  obtain ⟨_, _, _, _, n, _, _, hRoot, _⟩ := h
+  obtain ⟨n, _, _, hRoot, _⟩ := h
   exact ⟨n, hRoot⟩
 
 end TruthCore.Results.Causality.CogitoActualRoot

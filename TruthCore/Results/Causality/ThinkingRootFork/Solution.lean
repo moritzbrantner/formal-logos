@@ -82,7 +82,7 @@ theorem oldGroundingSuppliesThinkingGrounding (m : Profile W B) (w : W)
     (hOld : ThinkerAncestryGrounded m Occurs Bears w) :
     ThinkingBearerConeContingentGrounded m w Occurs Bears := by
   intro b e he hb x hCone _ hCont
-  exact hOld b e x he hb hCone.2 hCone.1.1 hCone.1.2 hCont
+  exact hOld x ⟨b, e, he, hb, hCone.2⟩ hCone.1.1 hCone.1.2 hCont
 
 /-- The **literal negative** horn excludes every actual concrete ground of a
 thinking cone member, but only under the stated no-fresh-thinker premise. -/
@@ -211,7 +211,7 @@ theorem necessaryThinkingRootOfThought (m : Profile W B) (w : W)
   obtain ⟨b, e, he, hb⟩ :=
     TruthCore.Results.Logic.CogitoSubject.thinkingSubjectOfThought
       Occurs Bears hOccurs hBearer
-  exact ⟨b, e, he, hb,
+  exact necessaryThinkingRootOfThought_iff_bearers.mpr ⟨b, e, he, hb,
     necessaryThinkingRootOfSelected m w Occurs Bears b
       ⟨hConcrete b e he hb, hExists b e he hb⟩
       ⟨e, he, hb⟩ (hAcc b e he hb) (hNoFresh b e he hb)
@@ -317,7 +317,7 @@ theorem existingConcreteRootOfThinkingRoot (m : Profile W B) (w : W)
     (Occurs : Episode → Prop) (Bears : B → Episode → Prop)
     (h : NecessaryThinkingRootOfThought m w Occurs Bears) :
     NecessaryConcreteRootAncestorOfThinker m Occurs Bears w := by
-  obtain ⟨b, e, he, hb, n, _, hAnc, hRoot, hNec⟩ := h
-  exact ⟨b, e, n, he, hb, hAnc, hRoot.1.1, hRoot.1.2, hNec, hRoot.2⟩
+  obtain ⟨n, hAnc, _, hRoot, hNec⟩ := h
+  exact ⟨n, hAnc, hRoot.1.1, hRoot.1.2, hNec, hRoot.2⟩
 
 end TruthCore.Results.Causality.ThinkingRootFork

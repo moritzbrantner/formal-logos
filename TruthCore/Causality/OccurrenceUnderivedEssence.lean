@@ -27,17 +27,35 @@ def ActualSupportIsConcreteGround (m : TruthCore.Causality.BruteFoundationBounda
   ∀ c n, m.ontic.ExistsAt w c → m.concrete n → m.ontic.ExistsAt w n →
     R w c n → ActualConcreteGround m w c n
 
-/-- The very same ancestor is actual, concrete, necessary, minimal among
-actual concrete grounds, without actual incoming R-support, and has represented
+/-- The very same ancestor, an actual concrete ground-ancestor of a bearer of
+an occurring thought (the thinker-local scope `ThinkerGroundAncestor`, #2296),
+is actual, concrete, necessary, minimal among actual concrete grounds, without actual incoming R-support, and has represented
 essence–esse identity. No assertion about support at other worlds, uniqueness,
 God, or metaphysical adequacy of that identity. -/
 def SameWitnessEssenceIdentity (m : TruthCore.Causality.BruteFoundationBoundary.Profile W B)
     (Occurs : Episode → Prop) (Bears : B → Episode → Prop)
     (R : W → B → B → Prop) (w : W) (p : TruthCore.Latin.Aquinas.SummaTheologiae.PrimaPars.Question3.Article4.Profile B P A) : Prop :=
-  ∃ b e n, Occurs e ∧ Bears b e ∧ GroundAncestor m w n b ∧
+  ∃ n, TruthCore.Causality.GlobalGroundingScope.ThinkerGroundAncestor m Occurs Bears w n ∧
     m.concrete n ∧ m.ontic.ExistsAt w n ∧ NecessaryAt m.ontic w n ∧
     (∀ c, ¬ ActualConcreteGround m w c n) ∧
     NoExistingSupportAt m.ontic R w n ∧ p.esseOf n = p.essenceOf n
+
+/-- The pre-#2296 form: the thinker-local scope stated inline through a
+bearer `b` of an occurring episode `e`. -/
+theorem sameWitnessEssenceIdentity_iff_bearers
+    {m : TruthCore.Causality.BruteFoundationBoundary.Profile W B}
+    {Occurs : Episode → Prop} {Bears : B → Episode → Prop}
+    {R : W → B → B → Prop} {w : W} {p : TruthCore.Latin.Aquinas.SummaTheologiae.PrimaPars.Question3.Article4.Profile B P A} :
+    SameWitnessEssenceIdentity m Occurs Bears R w p ↔
+      ∃ b e n, Occurs e ∧ Bears b e ∧ GroundAncestor m w n b ∧
+        m.concrete n ∧ m.ontic.ExistsAt w n ∧ NecessaryAt m.ontic w n ∧
+        (∀ c, ¬ ActualConcreteGround m w c n) ∧
+        NoExistingSupportAt m.ontic R w n ∧ p.esseOf n = p.essenceOf n := by
+  constructor
+  · rintro ⟨n, ⟨b, e, he, hb, ha⟩, rest⟩
+    exact ⟨b, e, n, he, hb, ha, rest⟩
+  · rintro ⟨b, e, n, he, hb, ha, rest⟩
+    exact ⟨n, ⟨b, e, he, hb, ha⟩, rest⟩
 
 /-- Reuse #680's SAME ontology and q3 profile; the thought's bearer is the
 necessary recipient true, and its ground is the actual necessary source false. -/
