@@ -2043,6 +2043,7 @@ merely monotone ranking can tie.
 - Only contingent posits raise questions. That stopping rule favours a necessary foundation over a brute one by construction, so slice 2 must justify or replace it before any #746 comparison.
 - Explananda and posits are matched by identity of arena facts, a structural surrogate for matching in content and meaning.
 - An unassessed posit counts as unsupported.
+- `unresolved` admits circular resolution: two true, warranted, contingent, non-coextensive posits admitted as reasons for each other resolve each other, because #750's `Founded` is not imposed.
 - Raw tokens are excluded only insofar as `Warranted` excludes them.
 
 **Controls.**
@@ -2052,7 +2053,7 @@ merely monotone ranking can tie.
 - An option that is neither certified dominated nor certified undominated.
 - One finite arena in which every fact is true at the actual world:
   - the empty account is dominated;
-  - an admitted but unwarranted token (a finite instance of #750's `tokenExpand`) gains no coverage and is dominated through `unsupported`;
+  - an admitted but unwarranted token (in the style of #750's `tokenExpand`, added alongside the other reasons) gains no coverage and is dominated through `unsupported`;
   - a warranted modal copy gains no coverage and is dominated through `unresolved`;
   - an idle unsupported posit is dominated;
   - a broader account that raises a new unresolved question is incomparable;
@@ -2091,4 +2092,4 @@ P2s:
 - the reason sense was stretched;
 - the contingent-only stopping rule was not disclosed.
 
-All are repaired above, together with the P3 labelling and wording findings.
+All are repaired above, together with the P3 labelling and wording findings. The re-check at `474239aa1` returned ACCEPT; its remaining P3 wording items are applied.

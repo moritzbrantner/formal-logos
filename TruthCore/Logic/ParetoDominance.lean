@@ -339,8 +339,9 @@ open TruthCore.Explanation.PSRStrength (Arena)
 contingent copy `c` of `q` labelled warranted; a contingent warranted reason `u`
 for `q2`; an idle unwarranted necessary posit `z`; and a necessary token `t`
 admitted as a reason for every contingent truth but not warranted (a finite
-instance of #750's `tokenExpand`). Every fact is true at the actual world `0`, so
-both accounts are always eligible here. -/
+token in the style of #750's `tokenExpand`, added alongside the other reasons).
+Every fact is true at the actual world `0`, so no posit is false here and the
+gap where false posits go unpenalized is never exercised. -/
 inductive Item | q | q2 | n | n' | c | u | z | t
   deriving DecidableEq
 

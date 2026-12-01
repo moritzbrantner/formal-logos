@@ -1,9 +1,9 @@
 {
   "id": "eadaa441-e41a-41ef-ae79-c208865efe7f",
-  "label": "Live unresolved question of an account: a contingent posit it admits no reason for",
+  "label": "Live unresolved question of an account: a contingent posit it does not warrantedly explain",
   "term": "live unresolved question of an account",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Logic.ParetoDominance.unresolved",
   "definition": "unresolved A a Warranted T is the set of posits r of account T that are contingent at a (true at a and false at some accessible world) and that T does not warrantedly explain by the coverage standard (no true, warranted, admitted, non-copy posit of T is a reason for r). Fewer unresolved questions are better: the profile orders this criterion by reverse inclusion.",
-  "note": "Stipulative analyst formulation for #2315. Only contingent posits raise a question, so necessary posits never count against an account on this axis. That is a stipulated stopping rule which in a comparison of necessary and brute foundations favours the necessary one by construction; it is not a judgment that stopping there is acceptable (#746), and slice 2 must justify or replace it before any such comparison."
+  "note": "Stipulative analyst formulation for #2315. Only contingent posits raise a question, so necessary posits never count against an account on this axis. That is a stipulated stopping rule which in a comparison of necessary and brute foundations favours the necessary one by construction; it is not a judgment that stopping there is acceptable (#746), and slice 2 must justify or replace it before any such comparison. Circular resolution is admitted: two true, warranted, contingent, non-coextensive posits admitted as reasons for each other resolve each other, since #750's Founded is not imposed."
 }
