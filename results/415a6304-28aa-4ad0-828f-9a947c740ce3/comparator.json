@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.ThinkerScopeCones.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ThinkerScopeCones.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.ThinkerScopeCones.bearerConesInThinkerScope"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

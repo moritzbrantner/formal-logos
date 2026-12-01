@@ -1,0 +1,166 @@
+{
+  "id": "d3f39864-24be-4d3d-bad5-7737c57c1f10",
+  "label": "Self-apprehension, receptive dependence and intellectual purity",
+  "statement_ids": [
+    "44e39691-9c30-4d4e-8a7d-254f18a3ec97",
+    "191395d0-e3ac-4aea-bff5-77dd437993b9",
+    "d41af47e-4252-4843-875c-f4a3cfc6d260",
+    "29818edd-9f5a-5414-baa2-9a7d0c8abf18"
+  ],
+  "date": "2026-11-29",
+  "kind": "reading",
+  "outcome": "blocked",
+  "summary": "Independent continuation of PR-2258 from main 67f2469d72bee89aeadcdbd01da6dedaa7905ab4. The bounded warrant audit is complete; the inference to source intellect remains blocked. The note docs/notes/self-apprehension-and-reception.md distinguishes the cognitive bearer, act, intentional object and productive or informational contributor. Self-directedness and epistemic immediacy do not themselves establish metaphysical unreceivedness. The primary reception and self-knowledge readings, exact locators and strongest replies are preserved there. The possible-intellect source account requires an additional scope argument before applying to every intellect. A positive account of self-verifying thought can retain content-enabling causal conditions. These findings narrow both shortcuts without proving purity, its denial, or a wholly noncognitive foundation. Reuse: SuppliedInference.constitution already supplies distinct recipient-owned events with an exercised contributor path, but no genuine self-apprehension; SourceIntellectControls.subjectGroundedApprehensionPreserved already composes preservation with the same-bearer realization condition. FormReception is aptitude for possible forms, not actual information transfer. No additional event circuit, cognition toggle, theorem, author-attributed universal or source claim is registered. The positive rationale that grasp is distinguishable from acquisition remains, together with the A4 account's burden to explain real recipient grasp and the intellectual account's burden to identify grasp in its proposed source mode. Non-composing intrinsic modes are granted; simplicity and will-versus-chance do no work. Current assessments of concurrent investigations are not reconciled. Continuation (2026-11-30): a present content-aware self-ascription now supplies the particular reception case. Burge 2013 proposes same-act preservation of content and entertaining without an inter-act causal transfer; the Macdonald rival challenges uniqueness but does not establish universal mediation. Aristotle II.5 and Aquinas I q.87 locate a stronger dependence in the competence and actualization of the whole human act. The own-form continuation was also tested against I q.14 and the existing IntentionalExemplarExtension results: its cognitive uptake is an open input, not an inference from mere intrinsic form-presence. These are source-informed application assessments, not observed deletion experiments or a metaphysically realized unreceived intellect. The bounded case test is complete; source intellect remains blocked on the stated application criterion. Semantic-challenge repair (2026-11-30, PR-2299 head aa5199ec9285d076b95894cf940932a8bd3fa217, verdict REPAIR, three P2s, no P1): the note now states the updated provisional verdict on 44e39691 against section B's two tie-breakers (tilts toward purity; no substantive objection survives at the scope 44e39691 needs; a directly held premise, not established), maps its four reception senses onto ReceivedIn, ReceptivePotencyTo, InPotency or unencoded, and reports ST I q.87 a.3 ad 2 (distinct human acts) with the angelic same-act case. It cross-links #2301 and #2303, cites #2301's 'Pure perfection and eminent possession' section instead of repeating its purity rationale and burdens, and adds a forward pointer in causal-perfection-transfer.md section B. Process detail moved from the note: retrieval inspected the purity dossier, related premises, brief, semantics, novelty and synthesis, then the declarations and bundles; the broad context command was terminated by the runtime, so the argument, result, Challenge, Solution and definition records were inspected directly, and no novelty conclusion is drawn from that limitation. Codex P1 repair (2026-11-30, head 900b840c06b550d6f512cb39324c5eaa4951cb66): the constitutive-reception reading on which the purity verdict depends is registered as disambiguation 7938ca3a-c43a-4d89-a1a9-b4f418cba327 and linked from statement 44e39691 (through specs/root-perfection-intellect.toml), DEF-PURE-PERFECTION and argument 57d42ac6 (record-owned disambiguation_ids; spec disambiguations do not reach an existing argument, #2308).",
+  "blocker": "The examined self-ascription does not supply a warranted criterion by which a foundation's intrinsic form-presence or formal amplitude becomes that foundation's own actual apprehension. The extra inter-act transfer and the whole act's cognitive actualization are distinct conditions. Removing the former on the pure-cogito account does not remove the latter, while the own-form reconstruction already requires intellect or actual formal understanding and immediate cognitive species. Purity, its source-preservation application and the Has-realization bridge remain open. A different account must identify the positive intellectual determination in the source without merely stipulating uptake, assuming source intellect or excluding A4 modes by simplicity. Cumulative warrant is allowed; disjoint evidential ancestry is not required.",
+  "evidence": [
+    "03ef1cfa-bd4e-4e97-a2bc-279007115e87",
+    "fd01e30c-360d-485c-9420-eedad060cecb",
+    "PR-2177",
+    "PR-2258",
+    "PR-2299"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "date": "2026-11-29"
+    },
+    {
+      "role": "review",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "date": "2026-11-29",
+      "pr": "PR-2299"
+    },
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "date": "2026-11-30",
+      "pr": "PR-2299"
+    },
+    {
+      "role": "review",
+      "provider": "codex",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "date": "2026-11-30",
+      "pr": "PR-2299"
+    },
+    {
+      "role": "repair",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-11-30",
+      "pr": "PR-2299"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-11-30",
+    "statement_ids": [
+      "44e39691-9c30-4d4e-8a7d-254f18a3ec97",
+      "191395d0-e3ac-4aea-bff5-77dd437993b9",
+      "d41af47e-4252-4843-875c-f4a3cfc6d260",
+      "29818edd-9f5a-5414-baa2-9a7d0c8abf18"
+    ],
+    "scope": "The particular present self-ascription requested by the 2026-11-29 reception assessment, its proposed inter-act transfer, the stronger whole-act actualization condition, and the own-form continuation; no universal theory of cognition or comparative ranking of foundations.",
+    "assessment": "Burge's pure-cogito account gives a substantive same-act alternative to compulsory separate transfer into reflection. Macdonald's distinct-act rival and the Aristotle/Aquinas actualization account retain relevant dependencies, but do not establish receptive constitution for every intellect. The own-form test has been completed: the inspected q.14 reconstruction obtains intellect before actual understanding, and the narrower simplicity-free eminence helper requires actual understanding and immediate cognitive species. These open cognitive inputs are not furnished by objective form-possession. The positive case for separating grasp from acquisition survives, as does A4's obligation to explain actual recipient grasp. The case supplies no new independently warranted application to source intellect and no defeat of intellectual purity, and no overall ranking of the two foundations. No formal claim, premise status or concurrent assessment changes. Updated provisional verdict on 44e39691 against the two tie-breakers named in causal-perfection-transfer.md section B. (1) Self-aboutness and transfer: Burge's same-act account is a positive, specified alternative to inter-act transfer for the selected pure-cogito case; Macdonald's distinct-act rival stays open for reflection on antecedent states and memory but does not show that every self-ascription is mediated; Aquinas's human account (ST I q.87 a.3 ad 2) is distinct-act without a separate information donor. The causal criterion of content therefore does not establish that self-aboutness requires transfer. Nor is self-apprehension shown to be unreceived: Aquinas's angel (q.87 a.3 body) has same-act self-knowledge in an intellect that is not its own act. (2) Possible-intellect account: its sources (De Anima III.4-5; ST I q.14 a.2 ad 2-3; q.87 a.1) scope its receptive account to an intellect that is sometimes in potency; it supports receptive dependence of human intellection, not reception in every realization. The constitutive side's remaining consideration, whole-act actualization by a competence or species, is substantive for human realizations; extending it to every realization, the scope 44e39691 needs, has only the unrestricted enumerative rule on record, which enumerativeRuleOvergeneralizes refutes. No substantive objection to Pure wisdom survives at the scope 44e39691 needs. Verdict (provisional): the reception fork no longer stands at parity; it tilts toward purity. 44e39691 remains a directly held premise on its prima facie rationale that grasp is distinct from acquisition, error and search; arguments would add support but are not required for holding it. This is relative standing, not establishment: no argument derives Pure wisdom, no real unreceived realization is exhibited, absence of a surviving objection is no proof, and nothing follows about source possession (d41af47e, the 191395d0 application, d1fb6414 and 3b40009e are unchanged). Reception senses: the note maps inter-act transfer (unencoded as reception), acquisition (InPotency, DEF-POTENCY 9f874532), whole-act actualization (ReceivedIn cf4875cb / ReceptivePotencyTo a67e6214) and A4 source-supplied constitution (giving side; recipient side ReceivedIn only via open premise a9036c3c), and reads Pure's excluded reception as the third sense taken constitutively, of the determination as such. That reading is registered as disambiguation 7938ca3a-c43a-4d89-a1a9-b4f418cba327 (RECEPTION_EXCLUDED_BY_PURITY: _1 ReceivedIn, _2 InPotency), linked from 44e39691, DEF-PURE-PERFECTION and argument 57d42ac6; it is a reading choice, not a formal bridge. Revised if a criterion not reducible to the enumerative rule shows that actualization by a received competence or species belongs to grasp as such; if an argument with a specified mechanism shows that every self-ascription, the same-act case included, needs inter-act mediation; or if the positive content of grasp is shown inseparable from the receptive conditions of its realizations.",
+    "next_test": "Reopen this bounded approach only with a substantive application criterion connecting a source's own intrinsic form-presence or formal amplitude to its own actual understanding and cognitive actualization, with the relevant realization and source-preservation obligations explicit. The criterion may have cumulative support but must not assume source intellect, perfection preservation or a simplicity-based exclusion of A4's non-composing modes. The selected case and own-form actualizer tests are complete; do not repeat them as unexamined work. This does not exhaust other purity, immateriality or causal-adequacy arguments.",
+    "note": "docs/notes/self-apprehension-and-reception.md#updated-provisional-verdict-on-44e39691-2026-11-30",
+    "reviewed_revision": "970e96ac3bf3d500e15c939569739e76413e530f",
+    "review": "unreviewed",
+    "publication": "published",
+    "evidence": "Independent semantic challenge of PR-2299 head aa5199ec9285d076b95894cf940932a8bd3fa217 returned REPAIR with three P2s and no P1: the declared premise_warrant revision did not state the resulting verdict on 44e39691; the blocker's reception sense was not mapped to the existing reception records; the ST I q.87 a.3 reading omitted ad 2's distinct-act thesis and the angelic same-act case. It confirmed the Lean descriptions, records, source spot-checks (Burge 2013 pp.206-209, Macdonald 1999 pp.732-734, q.14 a.1 ad 1, q.87 a.2 ad 3), connection and objection-standard compliance. Repair commit 3ced94ad6949f32727acef2cac524c139efa146b applies all three P2s and the P3s; that repaired delivery is recorded here as proposed and unreviewed until its review is recorded. Codex review of 900b840c06b550d6f512cb39324c5eaa4951cb66 found one P1 (the constitutive-reception reading was unregistered); commit 970e96ac3bf3d500e15c939569739e76413e530f registers it as disambiguation 7938ca3a-c43a-4d89-a1a9-b4f418cba327 and is the delivery recorded here as proposed and unreviewed. The following metadata-only commit records this disposition without changing the findings. Earlier record: a prior challenge accepted the November 30 outcome at f91194c01b2e3a0beea31713987bf2cca70d9fb6. No proof inputs change; computed frontier-diff reports no premise change; hosted CI owns final-head check evidence in PR-2299.",
+    "supersedes": "Replaces only this attempt's 2026-11-29 next_test at reviewed core 8e4e478f20acd176f5eb825061725c57de5366b4, published in PR-2299 head 8d57f77b81da7d6068591d6c5f106436d3d83ae3: the request for a particular content-aware self-understanding case and removal test is now examined, including its own-form actualizer continuation. Retains the first assessment as historical evidence, its scope restrictions, all earlier mathematical results and unresolved purity/source-preservation status. Does not supersede broader realization work, other argument families or concurrent investigations. Repair (2026-11-30): also replaces this attempt's assessment at aa5199ec9285d076b95894cf940932a8bd3fa217, which declared a premise_warrant revision of attempt 7ee3e5eb's 'parity on the reception fork' without stating the resulting verdict; for 44e39691 that parity verdict is now replaced by the provisional tilt toward purity (revision reception-fork-verdict-2026-11-30)."
+  },
+  "revisions": [
+    {
+      "revision": "reception-scope-and-self-knowledge-warrant",
+      "kind": "premise_warrant",
+      "statement_ids": [
+        "44e39691-9c30-4d4e-8a7d-254f18a3ec97"
+      ],
+      "previous": "Attempt 7ee3e5eb-37b5-4157-b591-f8d38a833ab1, assessed revision 3a081ef06a30c6f7606eb25209feb92ad187b041; docs/notes/causal-perfection-transfer.md#b-the-reception-fork-as-a-reference-class-comparison",
+      "reason": "The selected source and first-person cases now have a bounded warrant audit. A possible-intellect theory does not by itself impose universal reception, and immediate self-knowledge does not by itself establish unreceivedness. The purity predicate, its logical status and its direct affirmative rationale remain unchanged. The resulting reception-fork verdict is declared separately (revision reception-fork-verdict-2026-11-30); no overall ranking of the foundations is inferred.",
+      "reassessments": [
+        {
+          "consumer": "arguments:57d42ac6-5d9d-48db-b7d9-377870c4679b",
+          "disposition": "retained",
+          "reason": "The complete conditional route retains Pure wisdom and every other premise. The reception audit neither establishes nor refutes that premise and changes none of the theorem's meanings. Its downstream intellect consumer therefore retains the same conditional standing."
+        },
+        {
+          "group": "tier:reference",
+          "disposition": "retained",
+          "reason": "Existing formal references retain the same open purity premise and proof status. The new assessment is explicitly confined to the reception tests and supplies no replacement realization or source-recognition bridge."
+        },
+        {
+          "group": "tier:prose",
+          "disposition": "retained",
+          "reason": "Historical findings and assessments of other scopes remain. The scoped successor note identifies the exact reception next-test rationale it completes and the new realization blocker; it does not reconcile concurrent investigations or silently revise their conclusions."
+        }
+      ]
+    },
+    {
+      "revision": "present-self-ascription-and-own-form-actualization",
+      "kind": "premise_warrant",
+      "statement_ids": [
+        "44e39691-9c30-4d4e-8a7d-254f18a3ec97"
+      ],
+      "previous": "This attempt's 2026-11-29 current_assessment at reviewed core 8e4e478f20acd176f5eb825061725c57de5366b4, published PR-2299 head 8d57f77b81da7d6068591d6c5f106436d3d83ae3; docs/notes/self-apprehension-and-reception.md, Question and first assessment (2026-11-29).",
+      "reason": "A specified present self-ascription now tests the proposed receptive condition. Same-act cognitive constitution is a positive alternative to separate inter-act transfer, but whole-act cognitive actualization remains. The tested own-form continuation reaches an already open cognitive application premise. This advances the warrant assessment without changing the meaning or formal status of Pure wisdom, dismissing its positive rationale or assigning an overall ranking.",
+      "reassessments": [
+        {
+          "consumer": "arguments:57d42ac6-5d9d-48db-b7d9-377870c4679b",
+          "disposition": "retained",
+          "reason": "The complete route still requires Pure wisdom and its unchanged joint premises. This case establishes neither a nonreceptive realization nor a universal reception objection. The route and its downstream intellect consumer retain their conditional standing; no source preservation premise is silently added."
+        },
+        {
+          "group": "tier:reference",
+          "disposition": "retained",
+          "reason": "Existing formal references keep their exact meanings, hypotheses and proof status. The own-form and objective-eminence helpers are reused with their open intellect, actual-understanding and species conditions visible; their definitions and transcriptions supply no new warrant."
+        },
+        {
+          "group": "tier:prose",
+          "disposition": "retained",
+          "reason": "The dated first assessment and earlier findings remain. Only the selected next-test request is replaced by the examined case and explicit reopening condition. No other assessment, broader support option or concurrent investigation is reconciled or revised."
+        }
+      ]
+    },
+    {
+      "revision": "reception-fork-verdict-2026-11-30",
+      "kind": "judgment",
+      "statement_ids": [
+        "44e39691-9c30-4d4e-8a7d-254f18a3ec97"
+      ],
+      "previous": "Attempt 7ee3e5eb-37b5-4157-b591-f8d38a833ab1 current_assessment ('44e39691: parity on the reception fork'); docs/notes/causal-perfection-transfer.md#b-the-reception-fork-as-a-reference-class-comparison",
+      "reason": "Both tie-breakers named in section B have been run. Self-aboutness does not compulsorily need inter-act transfer (Burge's same-act account; Macdonald's rival open but not universal; Aquinas q.87 a.3 human distinct acts without an information donor), and the possible-intellect account is scoped to an intellect sometimes in potency. Whole-act actualization dependence is substantive for human realizations, but its only recorded extension to every realization is the refuted enumerative rule. No substantive objection to Pure wisdom survives at the scope 44e39691 needs, so the provisional verdict moves from parity to a tilt toward purity as a directly held premise. It is not established: no derivation, no exhibited unreceived realization, and no consequence for source possession.",
+      "reassessments": [
+        {
+          "consumer": "arguments:57d42ac6-5d9d-48db-b7d9-377870c4679b",
+          "disposition": "retained",
+          "reason": "The argument keeps Pure wisdom as an open premise with its unchanged meaning; a provisional tilt in warrant changes no formal or premise status, and the downstream intellect consumer keeps its conditional standing."
+        },
+        {
+          "group": "tier:reference",
+          "disposition": "retained",
+          "reason": "Formal references keep the same open purity premise, hypotheses and proof status; the judgment is prose citing the existing results."
+        },
+        {
+          "group": "path:docs/notes/causal-perfection-transfer.md",
+          "disposition": "revised",
+          "reason": "Section B's parity verdict and its 'no argument either way' sentence now carry a dated forward pointer to self-apprehension-and-reception.md#updated-provisional-verdict-on-44e39691-2026-11-30, and the later provisional-judgment bullet notes the revision; the historical text is preserved."
+        },
+        {
+          "group": "tier:prose",
+          "disposition": "retained",
+          "reason": "Other notes mentioning the reception fork record dated judgments of their own scopes; they are not silently revised, and the current verdict is reachable from section B and this attempt."
+        }
+      ]
+    }
+  ]
+}

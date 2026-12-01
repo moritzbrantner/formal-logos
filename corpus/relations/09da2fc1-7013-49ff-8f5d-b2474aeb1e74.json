@@ -1,0 +1,10 @@
+{
+  "id": "09da2fc1-7013-49ff-8f5d-b2474aeb1e74",
+  "label": "Bearer cone inclusion tests the literal thinking-root fork",
+  "subject_kind": "result",
+  "subject_id": "415a6304-28aa-4ad0-828f-9a947c740ce3",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "b401eca0-7fb9-48a7-a89c-3872f9912eea",
+  "note": "Certifies, premise-free, the scope clause of b401eca0 as a66aacdc derives it: the necessary thinking root found in the cone of the chosen bearer (_3 premises) lies in ThinkerGroundAncestor, which b401eca0 states (_1). This is the relation the conclusion-role bridge _3 -> _1 of a66aacdc records. The object is the conclusion, not the whole argument, because the inclusion certifies none of a66aacdc's premises (excluded middle among them)."
+}

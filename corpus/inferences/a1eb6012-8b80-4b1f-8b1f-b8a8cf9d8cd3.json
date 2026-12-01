@@ -1,0 +1,10 @@
+{
+  "id": "a1eb6012-8b80-4b1f-8b1f-b8a8cf9d8cd3",
+  "label": "Bearer cones lie in the thinker-local scope (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "73a58061-b653-442a-89f7-f2b86bb832a3",
+  "rule": "Unfold the selected cone to its ground-ancestry clause and take the bearer as the thinker witness",
+  "meaning": "Premise-free inclusion of scopes. Cone m w b x is ActualConcrete m w x together with GroundAncestor m w x b, and ThinkerGroundAncestor m Occurs Bears w x asks for some bearer of an occurring thought of which x is a ground-ancestor. For a bearer b of an occurring thought e, the cone member's ground-ancestry to b with the witnesses b and e gives the thinker-local scope (thinkerGroundAncestor_of_cone). The actual-concreteness clause of the cone is dropped; the converse inclusion needs it (thinkerGroundAncestor_iff_cone) and is not registered. This is the relation by which 6903f415 restricts the thinker-scoped anti-brute premise to a bearer's thinking cone members and a66aacdc places the cone root of the chosen bearer in the thinker scope; both proofs make that step themselves, and this result records it as a verified relation between WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_3 and WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1 for their conclusion-role bridges. It establishes no premise and asserts nothing about any real grounding relation. Analyst formulation; attribution deferred.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -5,6 +5,7 @@
   "lean_declaration": "TruthCore.Causality.ThinkingRootFork.NecessaryThinkingRootOfThought",
   "definition_ids": [
     "12c3b24c-f278-499a-b127-db56a407af4c",
+    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
     "2665e6cb-6cec-4185-a290-ee7f37f662b3",
     "a1b2e330-388f-4120-bc5c-969642317792",
     "52352824-6be9-53c6-83d4-82fed9a08cbb",
@@ -12,6 +13,7 @@
     "8181eef7-4f03-42c3-bc1b-f440acc4556d"
   ],
   "disambiguation_ids": [
-    "1272a7e5-e3e1-4c91-a1d3-343018262841"
+    "1272a7e5-e3e1-4c91-a1d3-343018262841",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
   ]
 }

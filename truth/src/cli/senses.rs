@@ -4,7 +4,9 @@
 //! - `report [--write]` — the arguments that mix senses of one term without a
 //!   sense bridge, as the generated `docs/notes/sense-index-migration.md`
 //!   (printed, or written with `--write`); `--json` prints the mixing entries
-//!   and the senses without a distinct Lean declaration;
+//!   and the senses without a distinct Lean declaration; `--base REV` adds the
+//!   declaration-only re-points since REV (#2297, `repoints` in `--json`) and
+//!   fails when a sense uuid changed its definition;
 //! - `allowlist [--write]` — regenerate `corpus/sense-index-allowlist.json`,
 //!   or fail when it is stale;
 //! - `ratchet --base REV` — fail when the allowlist gained an entry since REV
@@ -12,6 +14,9 @@
 //!   entry (#1376); an entry that only renames a sense retired as
 //!   `duplicate_of` to its target is a permitted relabel, listed under the
 //!   retirement (#2222); list entries that no longer fail and can be removed;
+//!   list each declaration-only re-point since REV with its old and new
+//!   declarations and the arguments whose mixing it removes, and fail when a
+//!   sense uuid changed its `definition_id` (retire and append, #2297);
 //! - `parameters` — the authored parameter-level sense tags (#1784,
 //!   `truth::parameter_tags`), by sense; `--json` lists every tag;
 //! - `inclusions [--write]` — run `scripts/SenseInclusions.lean` (after
@@ -30,7 +35,7 @@ pub const COMMAND: Command = Command {
     run,
 };
 
-const USAGE: &str = "usage: truth senses (report [--write] | allowlist [--write] | ratchet --base REV | parameters | inclusions [--write])";
+const USAGE: &str = "usage: truth senses (report [--write | --base REV] | allowlist [--write] | ratchet --base REV | parameters | inclusions [--write])";
 
 fn failure(message: impl Into<String>) -> super::Failure {
     (
@@ -126,16 +131,22 @@ fn inclusions(args: &Args, corpus: &truth::Corpus) -> Output {
 
 fn run(args: &Args, operands: &[&str]) -> Output {
     let ratchet = operands.first() == Some(&"ratchet");
+    let report_base = operands.first() == Some(&"report");
     args.reject_research()?;
     if operands.len() != 1 || args.bridge_flags {
         return Err(usage(USAGE));
     }
     args.check_options(Accepts {
-        revisions: ratchet,
+        revisions: ratchet || report_base,
         ..Accepts::default()
     })?;
     if args.frontier.head.is_some() {
-        return Err(usage("senses ratchet takes --base only"));
+        return Err(usage("senses ratchet and report take --base only"));
+    }
+    if args.write && report_base && args.frontier.base.is_some() {
+        return Err(usage(
+            "senses report --write writes the base-independent note; list re-points with --base without --write",
+        ));
     }
     if args.write && ratchet {
         return Err(usage(
@@ -152,6 +163,46 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     let report = senses::report(&args.root, &corpus).map_err(corpus_error)?;
     match operands[0] {
         "report" => {
+            // `--base REV`: also the declaration-only re-points since REV
+            // (#2297), listed, never counted as progress; a redefined sense
+            // uuid is refused (exit 1) after the report is printed.
+            let repoints = match args.frontier.base.as_deref() {
+                Some(base) => Some((
+                    base,
+                    senses::repoints::since(&args.root, &corpus, &report.mixing, base)
+                        .map_err(failure)?,
+                )),
+                None => None,
+            };
+            let refused: Vec<String> = repoints
+                .iter()
+                .flat_map(|(_, found)| found.refused.iter().map(|refused| refused.message()))
+                .collect();
+            if let Some((base, found)) = &repoints {
+                let mut text = report.text();
+                text.push_str(&(found.report_lines(base).join("\n") + "\n"));
+                if args.machine {
+                    let mut value = serde_json::to_value(&report).unwrap_or(Value::Null);
+                    value["schema_version"] = json!(1);
+                    value["base"] = json!(base);
+                    value["repoints"] = json!(found.repoints);
+                    value["refused_repoints"] = json!(found.refused);
+                    if refused.is_empty() {
+                        return Ok((value, None));
+                    }
+                    value["code"] = json!("sense_redefined");
+                    value["message"] = json!(refused.join("\n"));
+                    return Err((1, value));
+                }
+                if refused.is_empty() {
+                    return Err(raw(0, text));
+                }
+                let stderr: String = refused
+                    .iter()
+                    .map(|message| format!("senses report: {message}\n"))
+                    .collect();
+                return Err(raw_with_stderr(1, text, stderr));
+            }
             if args.write {
                 fs::write(args.root.join(NOTE), report.text())
                     .map_err(|error| failure(format!("{NOTE}: {error}")))?;
@@ -206,12 +257,15 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                 .iter()
                 .filter(|retired| retired.problem.is_some())
                 .collect();
-            let ok = added.is_empty() && unreferenced.is_empty();
+            let refused = &outcome.repoints.refused;
+            let ok = added.is_empty() && unreferenced.is_empty() && refused.is_empty();
             let value = json!({"schema_version": 1, "base": base, "ok": ok,
                                "compared": outcome.compared, "stale": outcome.stale,
                                "added": outcome.added,
                                "relabels": outcome.relabels,
-                               "newly_retired": outcome.newly_retired});
+                               "newly_retired": outcome.newly_retired,
+                               "repoints": outcome.repoints.repoints,
+                               "refused_repoints": refused});
             // Every retirement since the base is listed: it removes a sense
             // from the mixing rule, so it is reviewed like allowlist growth.
             // A permitted relabel (#2222) is listed under the retirement that
@@ -267,6 +321,19 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                     })
                     .map(relabel_line),
             );
+            // Every declaration-only re-point since the base (#2297) is
+            // listed with the mixings it removes, like a retirement; it is
+            // reviewed, not counted as progress.
+            if !outcome.repoints.repoints.is_empty() {
+                stdout.push_str(&outcome.repoints.heading(base));
+                stdout.extend(
+                    outcome
+                        .repoints
+                        .repoints
+                        .iter()
+                        .map(|repoint| repoint.line()),
+                );
+            }
             stdout.extend(
                 stale
                     .iter()
@@ -299,6 +366,9 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                     "sense ratchet: the legacy allowlists may only shrink (#1233); split the argument per sense, \
                      list a sense bridge, or give the sense its own Lean declaration instead\n",
                 );
+            }
+            for redefined in refused {
+                stderr.push_str(&format!("sense ratchet: {}\n", redefined.message()));
             }
             for retired in &unreferenced {
                 stderr.push_str(&format!(

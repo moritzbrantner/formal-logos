@@ -8,9 +8,10 @@
   "inference_ids": [
     "fc226b82-afc1-43e4-8834-020dfe6730c2"
   ],
-  "meaning": "Strength order registration: grounding of every contingent actual concrete cone member of an occurring-thought bearer gives grounding of its contingent thinking cone members. Application only; it establishes neither statement. Strictness unverified (#1791).",
+  "meaning": "Strength order registration: grounding of every contingent actual concrete cone member of an occurring-thought bearer gives grounding of its contingent thinking cone members. Application only; it establishes neither statement. Strictness unverified (#1791). The premise is stated over the thinker-local scope (WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1) and the conclusion over a bearer's selected cone (_3); the proof passes between them by placing each cone member of a bearer in the thinker scope, the inclusion registered premise-free as result 415a6304 (BearerConesInThinkerScope), which the conclusion-role bridge _1 -> _3 records.",
   "definition_ids": [
     "94994cbf-5cab-43fc-9e85-bedc6992088c",
+    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
     "2665e6cb-6cec-4185-a290-ee7f37f662b3",
     "a1b2e330-388f-4120-bc5c-969642317792",
     "9c6e4314-2e35-52ff-951e-db752a3c8ce2",

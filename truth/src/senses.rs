@@ -17,6 +17,7 @@ use std::collections::{BTreeMap, BTreeSet, HashMap, HashSet};
 use std::path::Path;
 
 pub mod inclusions;
+pub mod repoints;
 
 type Record = Map<String, Value>;
 
@@ -745,6 +746,25 @@ pub struct Retired {
     pub linking_statements: usize,
 }
 
+/// The statement records of `corpus` by id.
+fn statements_by_id(corpus: &Corpus) -> HashMap<&str, &Record> {
+    corpus
+        .records("statements")
+        .into_iter()
+        .map(|record| (text(record, "id"), record))
+        .collect()
+}
+
+/// The unbridged mixing of `corpus` checked out at `root`, with the
+/// definitional inclusions committed there (the first part of [`report`]).
+fn mixing_at(root: &Path, corpus: &Corpus) -> Result<Vec<Mixing>, String> {
+    let disambiguations = corpus.entries("disambiguations");
+    let (index, _) =
+        sense_index(disambiguations.iter().copied())?.with_inclusions(root, &disambiguations)?;
+    let statements = statements_by_id(corpus);
+    Ok(mixing_in(corpus.entries("arguments"), &statements, &index))
+}
+
 /// The current mixing and undeclared senses (Python `sense_index.mixing()`
 /// and `undeclared()`), with the definitional inclusions committed at `root`
 /// (#2212); fails on an inconsistent sense index.
@@ -753,11 +773,7 @@ pub fn report(root: &Path, corpus: &Corpus) -> Result<Report, String> {
     let (index, stale) =
         sense_index(disambiguations.iter().copied())?.with_inclusions(root, &disambiguations)?;
     let stale_inclusions: Vec<String> = stale.iter().map(ToString::to_string).collect();
-    let statements: HashMap<&str, &Record> = corpus
-        .records("statements")
-        .into_iter()
-        .map(|record| (text(record, "id"), record))
-        .collect();
+    let statements = statements_by_id(corpus);
     let mixing = mixing_in(corpus.entries("arguments"), &statements, &index);
     let ids: HashMap<&str, &str> = disambiguations
         .iter()
@@ -1093,6 +1109,9 @@ pub struct Ratchet {
     pub relabels: Vec<Relabel>,
     /// Whether the allowlist exists at the base revision.
     pub compared: bool,
+    /// Declaration-only re-points since the base and refused redefinitions
+    /// (#2297): listed for review, never counted as progress.
+    pub repoints: repoints::Repoints,
 }
 
 /// An allowlist entry renamed by a `duplicate_of` retirement (#2222): the
@@ -1311,6 +1330,7 @@ pub fn ratchet(
     let stale = head.difference(&needed).cloned().collect();
     let carriers = crate::definition_status::carrier_retirements(root, corpus)?;
     let newly_retired = newly_retired(root, report, base, &carriers);
+    let repoints = repoints::since(root, corpus, &report.mixing, base)?;
     let shown = std::process::Command::new("git")
         .arg("-C")
         .arg(root)
@@ -1324,6 +1344,7 @@ pub fn ratchet(
             added: Vec::new(),
             relabels: Vec::new(),
             compared: false,
+            repoints,
         });
     }
     let base_data: Value = serde_json::from_slice(&shown.stdout)
@@ -1341,6 +1362,7 @@ pub fn ratchet(
         added,
         relabels,
         compared: true,
+        repoints,
     })
 }
 

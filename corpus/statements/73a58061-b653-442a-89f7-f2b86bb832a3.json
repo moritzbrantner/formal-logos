@@ -1,0 +1,13 @@
+{
+  "id": "73a58061-b653-442a-89f7-f2b86bb832a3",
+  "label": "The selected cone of every thought bearer lies in the thinker-local scope",
+  "paraphrase": "Analyst formulation: for every bearer b of an occurring thought e at w, every member of b's selected actual concrete ground cone (WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_3) is an actual concrete ground-ancestor of a bearer of an occurring thought at w (the thinker-local scope, WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1). One-way: the converse holds only for actual concrete candidates (thinkerGroundAncestor_iff_cone). Nothing is said about any real grounding relation.",
+  "lean_declaration": "TruthCore.Causality.GlobalGroundingScope.BearerConesInThinkerScope",
+  "definition_ids": [
+    "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
+    "9c6e4314-2e35-52ff-951e-db752a3c8ce2"
+  ],
+  "disambiguation_ids": [
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ]
+}
