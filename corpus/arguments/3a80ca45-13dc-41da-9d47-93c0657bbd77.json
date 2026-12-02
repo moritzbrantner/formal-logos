@@ -10,7 +10,7 @@
   "inference_ids": [
     "a05103b9-8443-4f5e-b319-4a7a2677cc01"
   ],
-  "meaning": "At a hypothetical self-edge of a NECESSARY_2 concretum a at v, the presentation derives a strict full ground of a's existence from admissible inputs. By the checked correspondence between PLG strict full grounds and FullSupply through initial full records (strictFull_iff_fullSupply, needing consistency), that existence is then fully supplied from its strict partial grounds; by the first-entry lemma some fact that a's existence weakly grounds is supplied by records using none of those facts, contradicting the no-entry bridge. Hence no such self-edge. Weak cycles, infinite strict descent and self-enabling records elsewhere are not excluded, and an autonomous full ground (an entry) defeats the no-entry bridge rather than the route's logic.",
+  "meaning": "At a hypothetical self-edge of a NECESSARY_2 concretum a at v, the presentation derives a strict full ground of a's existence from admissible inputs. By the checked correspondence between PLG strict full grounds and FullSupply through initial full records (strictFull_iff_fullSupply, needing consistency), that existence is then fully supplied from its strict partial grounds; by the first-entry lemma some fact that a's existence weakly grounds is supplied by records using none of those facts, contradicting the no-entry bridge. Hence no such self-edge. Weak cycles, infinite strict descent and self-enabling records elsewhere are not excluded, and any strict full ground from inputs admissible under I v (an autonomous one included) gives an entry and so defeats the no-entry bridge rather than the route's logic.",
   "term_senses": {
     "NECESSARY": "7af298fb-a2c4-4239-919b-7685f2e1f67a"
   },
