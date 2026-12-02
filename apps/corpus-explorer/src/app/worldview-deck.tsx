@@ -4,11 +4,11 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { exploreAssumptions } from "@/lib/argument-scenarios";
-import { reviewNewBelief, type BeliefConflictReview } from "@/lib/belief-conflicts";
+import { activeCertifiedCores, reviewNewBelief, type BeliefConflictReview } from "@/lib/belief-conflicts";
 import { BELIEF_STORAGE_KEY, EMPTY_BELIEFS, readBeliefProfile, writeBeliefProfile, type BeliefProfile } from "@/lib/belief-profile";
 import type { ForestTreeModel } from "@/lib/argument-forest";
 import type { DeckCore, DeckStatement } from "@/lib/worldview-deck-data";
-import { consequenceDelta, consequencesOf, recommendNext, type Consequence } from "@/lib/worldview-deck";
+import { consequenceDelta, consequencesOf, newCollisions, recommendNext, type Collision, type Consequence } from "@/lib/worldview-deck";
 
 import styles from "./worldview.module.css";
 
@@ -16,8 +16,11 @@ const SKIP_KEY = "formal-logos:deck-skipped:v1";
 const HISTORY_KEY = "formal-logos:deck-history:v1";
 const RETAINED_KEY = "formal-logos:deck-retained-conflicts:v1";
 const SWIPE_THRESHOLD = 110;
-const TOAST_LIMIT = 3;
-const TOAST_MS = 9000;
+/** Toast queue (owner answers #2220.Q9, Q10): at most two visible, one new toast every ~1.7 s. */
+const TOAST_VISIBLE = 2;
+const TOAST_GAP_MS = 1700;
+const CHECKED_TOAST_MS = 6000;
+const CANDIDATE_TOAST_MS = 9000;
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 /** Rebuild the scenario model from the compact payload; only the result count matters downstream. */
@@ -48,11 +51,10 @@ function fetchBucket(bucket: number): Promise<Record<string, DeckStatement>> {
   return request;
 }
 
-type HistoryEntry = { id: string; kind: Consequence["kind"] | "retracted"; routes: string[]; at: number };
-type Toast = { key: string; kind: Consequence["kind"] | "summary"; ids: string[]; routes: string[] };
-type Pending =
-  | { type: "certified"; id: string; review: BeliefConflictReview; next: BeliefProfile }
-  | { type: "collision"; id: string; denied: string; premises: string[]; routes: string[]; next: BeliefProfile };
+type HistoryEntry = { id: string; kind: Consequence["kind"] | "retracted" | "downgraded"; routes: string[]; substantive?: boolean; at: number };
+type Toast = { key: string; kind: Consequence["kind"]; id: string; routes: string[]; substantive: boolean };
+/** A proposed profile change that needs review before it is committed; every resolution is re-checked. */
+type Pending = { id: string; next: BeliefProfile; review: BeliefConflictReview | null; collisions: Collision[] };
 
 const checkedLabel = "Follows (checked)";
 const candidateLabel = "Candidate — not checked";
@@ -74,6 +76,36 @@ function KindMark({ kind }: { kind: Consequence["kind"] }) {
     : <span aria-hidden className={styles.markCandidate}>?</span>;
 }
 
+/** One toast: fades out on its own, pauses while hovered or focused (#2220.Q10). */
+function ToastView({ toast, name, onDone }: { toast: Toast; name: string; onDone: (key: string) => void }) {
+  const [paused, setPaused] = useState(false);
+  const remaining = useRef(toast.kind === "checked" ? CHECKED_TOAST_MS : CANDIDATE_TOAST_MS);
+  useEffect(() => {
+    if (paused) { return; }
+    const started = Date.now();
+    const timer = window.setTimeout(() => onDone(toast.key), remaining.current);
+    return () => { window.clearTimeout(timer); remaining.current -= Date.now() - started; };
+  }, [onDone, paused, toast.key]);
+  return (
+    <div
+      className={`${styles.toast} ${toast.kind === "checked" ? styles.checked : styles.candidate}`}
+      onBlur={() => setPaused(false)} onFocus={() => setPaused(true)}
+      onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}
+    >
+      <KindMark kind={toast.kind} />
+      <span className={styles.tag}>{toast.kind === "checked" ? checkedLabel : candidateLabel}</span>
+      <span className={styles.toastTitle}>{name}</span>
+      <span className={styles.meta}>
+        {toast.kind === "checked"
+          ? `A Lean-checked result from premises you accepted · ${toast.routes.length} ${toast.routes.length === 1 ? "route" : "routes"}${toast.substantive ? "" : " · transcription only"}`
+          : "Statement IDs line up across recorded arguments; no single checked proof covers the chain"}
+        {" · "}<Link href={`/statements/${toast.id}`}>details</Link>
+      </span>
+      <button aria-label="Dismiss" className={styles.dismiss} onClick={() => onDone(toast.key)} type="button">×</button>
+    </div>
+  );
+}
+
 export function WorldviewDeck({ core }: { core: DeckCore }) {
   const data = useMemo(() => ({
     model: modelFromCore(core),
@@ -91,15 +123,27 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
   const [hydrated, setHydrated] = useState(false);
   const [pending, setPending] = useState<Pending | null>(null);
   const [toasts, setToasts] = useState<Toast[]>([]);
+  const [queue, setQueue] = useState<Toast[]>([]);
+  const lastShown = useRef(0);
   const [drag, setDrag] = useState(0);
   const gesture = useRef<{ x: number; y: number; id: number; locked: boolean } | null>(null);
   const committing = useRef<string | null>(null);
+  /** Saved answers on statements this page does not load (made in the assumption explorer); kept on every write. */
+  const [foreign, setForeign] = useState<BeliefProfile>(EMPTY_BELIEFS);
+  const timers = useRef<number[]>([]);
+  const dialogRef = useRef<HTMLDivElement | null>(null);
+  const returnFocus = useRef<HTMLElement | null>(null);
+  useEffect(() => () => { for (const timer of timers.current) { window.clearTimeout(timer); } }, []);
 
   useEffect(() => {
     // Hydrate from this device, and follow other tabs; restored state never replays toasts.
     function refresh() {
       let stored = EMPTY_BELIEFS;
-      try { stored = readBeliefProfile(window.localStorage.getItem(BELIEF_STORAGE_KEY), known); } catch { /* memory only */ }
+      try {
+        const raw = window.localStorage.getItem(BELIEF_STORAGE_KEY);
+        stored = readBeliefProfile(raw, known);
+        setForeign(readBeliefProfile(raw, { has: (id: string) => !known.has(id) } as ReadonlySet<string>));
+      } catch { /* memory only */ }
       setPending(null);
       setProfile(stored);
       setSkipped(readJson(window.sessionStorage, SKIP_KEY, [] as string[]).filter((id) => known.has(id)));
@@ -134,20 +178,31 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
   }, [core.bucket, details, recommendation]);
 
   const persistProfile = useCallback((next: BeliefProfile) => {
-    try { window.localStorage.setItem(BELIEF_STORAGE_KEY, writeBeliefProfile(next)); } catch { /* memory only */ }
-  }, []);
+    const merged = { accepted: [...next.accepted, ...foreign.accepted], denied: [...next.denied, ...foreign.denied] };
+    try { window.localStorage.setItem(BELIEF_STORAGE_KEY, writeBeliefProfile(merged)); } catch { /* memory only */ }
+  }, [foreign]);
 
   const pushToasts = useCallback((added: Consequence[]) => {
     if (!added.length) { return; }
     const stamp = Date.now();
-    const next: Toast[] = added.length > TOAST_LIMIT
-      ? [{ key: `summary-${stamp}`, kind: "summary", ids: added.map((entry) => entry.id), routes: [] }]
-      : added.map((entry) => ({ key: `${entry.id}-${entry.kind}-${stamp}`, kind: entry.kind, ids: [entry.id], routes: entry.routes }));
-    setToasts((current) => [...next, ...current].slice(0, TOAST_LIMIT));
-    for (const toast of next) {
-      window.setTimeout(() => setToasts((current) => current.filter((entry) => entry.key !== toast.key)), TOAST_MS);
-    }
+    setQueue((current) => [...current, ...added.map((entry) => ({
+      key: `${entry.id}-${entry.kind}-${stamp}`, kind: entry.kind, id: entry.id, routes: entry.routes, substantive: entry.substantive,
+    }))]);
   }, []);
+
+  // Move queued toasts into view one at a time, never more than two at once.
+  useEffect(() => {
+    if (!queue.length || toasts.length >= TOAST_VISIBLE) { return; }
+    const wait = Math.max(0, lastShown.current + TOAST_GAP_MS - Date.now());
+    const timer = window.setTimeout(() => {
+      lastShown.current = Date.now();
+      setQueue((current) => current.slice(1));
+      setToasts((current) => [...current, queue[0]]);
+    }, wait);
+    return () => window.clearTimeout(timer);
+  }, [queue, toasts.length]);
+
+  const dismissToast = useCallback((key: string) => setToasts((current) => current.filter((entry) => entry.key !== key)), []);
 
   /** Commit one profile change atomically, then notify only the consequence delta. */
   const commit = useCallback((next: BeliefProfile, keepConflict?: string) => {
@@ -163,7 +218,8 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
     }
     const at = Date.now();
     const entries: HistoryEntry[] = [
-      ...delta.added.map((entry) => ({ id: entry.id, kind: entry.kind, routes: entry.routes, at })),
+      ...delta.added.map((entry) => ({ id: entry.id, kind: entry.kind, routes: entry.routes, substantive: entry.substantive, at })),
+      ...delta.downgraded.map((entry) => ({ id: entry.id, kind: "downgraded" as const, routes: entry.routes, at })),
       ...delta.retracted.map((id) => ({ id, kind: "retracted" as const, routes: [], at })),
     ];
     if (entries.length) {
@@ -175,6 +231,30 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
     setPending(null);
     setDrag(0);
   }, [data.model, history, persistProfile, profile, pushToasts, retained]);
+
+  /**
+   * Check a proposed profile against certified cores and against the visitor's
+   * own rejections, relative to the current profile; commit it only when clean.
+   * Every repair choice comes back through here, so a repair is never assumed
+   * sufficient before it is recomputed.
+   */
+  const propose = useCallback((id: string, next: BeliefProfile) => {
+    const prior = new Set([...profile.accepted, ...foreign.accepted]);
+    const added = next.accepted.filter((entry) => !prior.has(entry));
+    let review: BeliefConflictReview | null = null;
+    for (const entry of added) {
+      const candidate = reviewNewBelief(prior, entry, data.certifiedCores);
+      if (candidate.cores.length) { review = candidate; break; }
+    }
+    const collisions = newCollisions(data.model, scenario, exploreAssumptions(data.model, next.accepted, next.denied));
+    if (review || collisions.length) {
+      returnFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+      setPending({ id, next, review, collisions });
+      setDrag(0);
+      return;
+    }
+    commit(next);
+  }, [commit, data.certifiedCores, data.model, foreign.accepted, profile.accepted, scenario]);
 
   const answer = useCallback((value: "accept" | "reject" | "skip") => {
     // One gesture or key press answers a card at most once; the next card is free immediately.
@@ -191,41 +271,59 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
     const next: BeliefProfile = value === "accept"
       ? { accepted: [...profile.accepted.filter((entry) => entry !== id), id], denied: profile.denied.filter((entry) => entry !== id) }
       : { accepted: profile.accepted.filter((entry) => entry !== id), denied: [...profile.denied.filter((entry) => entry !== id), id] };
-    if (value === "accept") {
-      const review = reviewNewBelief(new Set(profile.accepted), id, data.certifiedCores);
-      if (review.cores.length) { setPending({ type: "certified", id, review, next }); setDrag(0); return; }
+    propose(id, next);
+  }, [card, pending, profile, propose, skipped]);
+
+  const keepConflicts = useCallback((current: Pending) => {
+    const keys = [...(current.review?.cores ?? []).map((entry) => entry.key), ...current.collisions.map((entry) => `collision:${entry.denied}`)];
+    commit(current.next, keys.join("+"));
+  }, [commit]);
+
+  const closeDialog = useCallback(() => {
+    setPending(null);
+    window.setTimeout(() => returnFocus.current?.focus(), 0);
+  }, []);
+
+  useEffect(() => {
+    if (!pending) { return; }
+    const dialog = dialogRef.current;
+    dialog?.querySelector<HTMLElement>("button")?.focus();
+    function onDialogKey(event: KeyboardEvent) {
+      if (event.key === "Escape") { event.preventDefault(); closeDialog(); return; }
+      if (event.key !== "Tab" || !dialog) { return; }
+      const focusable = [...dialog.querySelectorAll<HTMLElement>("button, a[href]")];
+      if (!focusable.length) { return; }
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
     }
-    const proposed = exploreAssumptions(data.model, next.accepted, next.denied);
-    const fresh = [...proposed.conflicts.entries()].find(([denied]) => !scenario.conflicts.has(denied));
-    if (fresh) {
-      const [denied, routes] = fresh;
-      const premises = [...new Set(routes.flatMap((routeId) => data.model.arguments[routeId]?.premises ?? []))]
-        .filter((premise) => next.accepted.includes(premise));
-      setPending({ type: "collision", id, denied, premises, routes: [...routes], next });
-      setDrag(0);
-      return;
-    }
-    commit(next);
-  }, [card, commit, data.certifiedCores, data.model, pending, profile, scenario.conflicts, skipped]);
+    window.addEventListener("keydown", onDialogKey);
+    return () => window.removeEventListener("keydown", onDialogKey);
+  }, [closeDialog, pending]);
 
   // A new card, a cancelled review or a committed repair frees the next action.
-  useEffect(() => { committing.current = null; }, [recommendation?.id, pending, profile]);
+  useEffect(() => { committing.current = null; }, [recommendation?.id, pending, profile, skipped]);
 
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
       const target = event.target as HTMLElement | null;
-      if (target?.closest("input, textarea, select, [contenteditable='true']") || event.altKey || event.ctrlKey || event.metaKey) { return; }
+      if (event.repeat || pending || event.altKey || event.ctrlKey || event.metaKey) { return; }
+      // Only on the page itself or inside the card, never on links, disclosures or form fields.
+      const onPage = !target || target === document.body || Boolean(target.closest("[data-deck-card]"));
+      if (!onPage || target?.closest("a, summary, input, textarea, select, [contenteditable='true']")) { return; }
       if (event.key === "ArrowRight") { event.preventDefault(); answer("accept"); }
       else if (event.key === "ArrowLeft") { event.preventDefault(); answer("reject"); }
       else if (event.key === "s" || event.key === "S") { answer("skip"); }
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [answer]);
+  }, [answer, pending]);
 
   function onPointerDown(event: React.PointerEvent) {
     const target = event.target as HTMLElement;
-    if (pending || target.closest("a, button, summary, details[open] > *:not(summary), input, select, textarea")) { return; }
+    // Mouse drags select text; only touch and pen swipes can answer.
+    if (event.pointerType === "mouse" || pending || target.closest("a, button, summary, details[open] > *:not(summary), input, select, textarea")) { return; }
     gesture.current = { x: event.clientX, y: event.clientY, id: event.pointerId, locked: false };
   }
   function onPointerMove(event: React.PointerEvent) {
@@ -237,7 +335,7 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
       if (Math.abs(dy) > 12 && Math.abs(dy) > Math.abs(dx)) { gesture.current = null; setDrag(0); return; }
       if (Math.abs(dx) > 12 && Math.abs(dx) > Math.abs(dy) * 1.5) {
         state.locked = true;
-        (event.currentTarget as HTMLElement).setPointerCapture(event.pointerId);
+        try { (event.currentTarget as HTMLElement).setPointerCapture(event.pointerId); } catch { /* synthetic or ended pointer */ }
       }
     }
     if (state.locked && !window.getSelection()?.toString()) { setDrag(dx); }
@@ -247,19 +345,29 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
     gesture.current = null;
     if (!state || !state.locked) { setDrag(0); return; }
     const dx = event.clientX - state.x;
+    if (window.getSelection()?.toString()) { setDrag(0); return; }
     if (dx > SWIPE_THRESHOLD) { answer("accept"); }
     else if (dx < -SWIPE_THRESHOLD) { answer("reject"); }
     else { setDrag(0); }
   }
 
   function resetProfile() {
+    if (!window.confirm("Clear every saved answer on this device, including answers given in the assumption explorer?")) { return; }
+    setForeign(EMPTY_BELIEFS);
     commit(EMPTY_BELIEFS);
+    try { window.localStorage.setItem(BELIEF_STORAGE_KEY, writeBeliefProfile(EMPTY_BELIEFS)); } catch { /* memory only */ }
     setSkipped([]);
     writeJson(window.sessionStorage, SKIP_KEY, []);
     setRetained([]);
     writeJson(window.localStorage, RETAINED_KEY, []);
   }
 
+  // Kept conflicts are shown only while they still hold (another tab or the explorer may have resolved them).
+  const activeKeys = new Set([
+    ...activeCertifiedCores(new Set([...profile.accepted, ...foreign.accepted]), data.certifiedCores).map((entry) => entry.key),
+    ...[...scenario.conflicts.keys()].map((denied) => `collision:${denied}`),
+  ]);
+  const keptConflicts = retained.filter((key) => key.split("+").some((part) => activeKeys.has(part)));
   const name = (id: string) => core.names[id] || details[id]?.paraphrase || id;
   const answered = profile.accepted.length + profile.denied.length;
   const checkedCount = [...consequences.values()].filter((entry) => entry.kind === "checked").length;
@@ -277,9 +385,9 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
         </span>
       </div>
 
-      {retained.length ? (
+      {keptConflicts.length ? (
         <p className={styles.warning} role="note">
-          You chose to keep {retained.length === 1 ? "a known conflict" : `${retained.length} known conflicts`} among your answers. Consistency is not certified.
+          You chose to keep {keptConflicts.length === 1 ? "a known conflict" : `${keptConflicts.length} known conflicts`} among your answers. Consistency is not certified.
         </p>
       ) : null}
 
@@ -311,15 +419,16 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
               <h1 className={styles.proposition} id="deck-proposition">{card.paraphrase}</h1>
               <p className={styles.commit}>
                 Accepting means you hold this statement true in the senses listed below. It is a premise of{" "}
-                {card.usedBy} checked {card.usedBy === 1 ? "route" : "routes"}; rejecting it records only your rejection, not a proof of its negation.
+                {card.usedBy} checked {card.usedBy === 1 ? "derivation" : "derivations"} (transcriptions not counted); rejecting it records only your rejection, not a proof of its negation.
               </p>
               {card.terms.length ? (
                 <ul className={styles.terms} aria-label="Linked senses">
                   {card.terms.map((term) => (
                     <li key={term.definitionId}>
                       <details className={styles.term}>
-                        <summary>{term.term} {term.senseLabels.map((label) => <code key={label}>{label}</code>)}</summary>
+                        <summary>{term.term}</summary>
                         <p>{term.definition}</p>
+                        {term.senseLabels.length ? <p className={styles.note}>Sense: {term.senseLabels.map((label) => <code key={label}>{label}</code>)}</p> : null}
                         <Link href={`/definitions/${term.definitionId}`}>Full definition</Link>
                       </details>
                     </li>
@@ -354,7 +463,7 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
                   <summary>Statement, dossier and Lean</summary>
                   <ul>
                     <li><Link href={`/statements/${card.id}`}>Statement page</Link></li>
-                    <li><Link href={`/dossiers/${card.id}`}>Premise dossier</Link></li>
+                    {card.hasDossier ? <li><Link href={`/dossiers/${card.id}`}>Premise dossier</Link></li> : null}
                     {card.leanDeclaration ? <li><code>{card.leanDeclaration}</code></li> : null}
                   </ul>
                 </details>
@@ -375,32 +484,21 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
             <div className={styles.info}>
               <p className={styles.eyebrow}>Deck finished</p>
               <h1 className={styles.proposition}>No open proposition is left on the routes to the main question.</h1>
-              <p className={styles.commit}>Every card is answered, follows from your answers, or conflicts with them. You can review and revise any answer in the <Link href="/forest/assumptions">assumption explorer</Link>, or start over.</p>
+              <p className={styles.commit}>Every card shown here is answered, follows from your answers, or conflicts with them. Premises whose recorded text is still a research note are held back until they have visitor summaries (<a href="https://github.com/moritzbrantner/formal-logos/issues/2328">#2328</a>). You can review and revise any answer in the <Link href="/forest/assumptions">assumption explorer</Link>, or start over.</p>
             </div>
           </article>
         )}
 
         <aside className={styles.side}>
           <div aria-live="polite" className={styles.toasts} role="status">
-            {toasts.map((toast) => toast.kind === "summary" ? (
-              <div className={`${styles.toast} ${styles.summary}`} key={toast.key}>
-                <span className={styles.tag}>{toast.ids.length} new consequences</span>
-                <span className={styles.toastTitle}>Several propositions now follow. See the history below.</span>
-              </div>
-            ) : (
-              <div className={`${styles.toast} ${toast.kind === "checked" ? styles.checked : styles.candidate}`} key={toast.key}>
-                <KindMark kind={toast.kind} />
-                <span className={styles.tag}>{toast.kind === "checked" ? checkedLabel : candidateLabel}</span>
-                <span className={styles.toastTitle}>{name(toast.ids[0])}</span>
-                <span className={styles.meta}>
-                  {toast.kind === "checked"
-                    ? `A Lean-checked result from premises you accepted · ${toast.routes.length} ${toast.routes.length === 1 ? "route" : "routes"}`
-                    : "Statement IDs line up across recorded arguments; no single checked proof covers the chain"}
-                  {" · "}<Link href={`/statements/${toast.ids[0]}`}>details</Link>
-                </span>
-                <button aria-label="Dismiss" className={styles.dismiss} onClick={() => setToasts((current) => current.filter((entry) => entry.key !== toast.key))} type="button">×</button>
-              </div>
+            {toasts.map((toast) => (
+              <ToastView key={toast.key} name={name(toast.id)} onDone={dismissToast} toast={toast} />
             ))}
+            {queue.length ? (
+              <button className={styles.queueButton} onClick={() => setQueue([])} type="button">
+                Skip {queue.length} more {queue.length === 1 ? "notification" : "notifications"} (all are in the history)
+              </button>
+            ) : null}
           </div>
           <section aria-labelledby="deck-history" className={styles.history}>
             <h2 id="deck-history">Consequence history</h2>
@@ -408,10 +506,14 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
               <ol>
                 {history.map((entry, index) => (
                   <li className={entry.kind === "retracted" ? styles.hRetracted : entry.kind === "checked" ? styles.hChecked : styles.hCandidate} key={`${entry.id}-${entry.at}-${index}`}>
-                    {entry.kind === "retracted" ? <span aria-hidden className={styles.markRetracted}>–</span> : <KindMark kind={entry.kind} />}
-                    <span className={styles.tag}>{entry.kind === "retracted" ? "No longer follows" : entry.kind === "checked" ? checkedLabel : candidateLabel}</span>
+                    {entry.kind === "retracted" ? <span aria-hidden className={styles.markRetracted}>–</span>
+                      : <KindMark kind={entry.kind === "downgraded" ? "candidate" : entry.kind} />}
+                    <span className={styles.tag}>{entry.kind === "retracted" ? "No longer follows" : entry.kind === "downgraded" ? `Now only ${candidateLabel.toLowerCase()}`
+                      : entry.kind === "checked" ? checkedLabel : candidateLabel}</span>
                     <Link className={styles.hTitle} href={`/statements/${entry.id}`}>{name(entry.id)}</Link>
-                    {entry.routes.length ? <span className={styles.meta}>{entry.routes.length} {entry.routes.length === 1 ? "route" : "routes"}</span> : null}
+                    {entry.routes.length ? <span className={styles.meta}>
+                      {entry.routes.length} {entry.routes.length === 1 ? "route" : "routes"}{entry.substantive === false ? " · transcription only: re-presents its premises, adds no independent warrant" : ""}
+                    </span> : null}
                   </li>
                 ))}
               </ol>
@@ -422,11 +524,15 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
 
       {pending ? (
         <div aria-labelledby="deck-conflict" aria-modal="true" className={styles.overlay} role="dialog">
-          <div className={styles.dialog}>
-            {pending.type === "certified" ? (
+          <div className={styles.dialog} ref={dialogRef}>
+            <h2 id="deck-conflict">{pending.review ? "This answer completes a certified incompatibility" : "Something you rejected would now follow"}</h2>
+            {pending.review ? (
               <>
-                <h2 id="deck-conflict">This answer completes a certified incompatibility</h2>
-                <p>Accepting “{name(pending.id)}” together with answers you already gave matches {pending.review.cores.length === 1 ? "a verified incompatible set" : `${pending.review.cores.length} verified incompatible sets`}:</p>
+                <p>
+                  With this change your accepted answers include every member of{" "}
+                  {pending.review.cores.length === 1 ? "a verified incompatible set" : `${pending.review.cores.length} verified incompatible sets`}.
+                  Certified sets are matched against your explicit accepts only, not against propositions that merely follow.
+                </p>
                 <ul>{pending.review.cores.map((core) => (
                   <li key={core.key}>
                     <p className={styles.note}>{core.profile}</p>
@@ -434,38 +540,43 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
                     <p className={styles.note}>Certificate: {core.resultIds.map((id) => core.resultLabels?.[id] ?? id).join(", ")}</p>
                   </li>))}
                 </ul>
-                <p className={styles.note}>Withdrawing a listed answer resolves only these displayed sets, not every possible conflict.{pending.review.truncated ? " The repair list is truncated." : ""}</p>
-                <div className={styles.choices}>
-                  {pending.review.repairs.map((repair) => (
-                    <button className={styles.button} key={repair.join("|")} type="button"
-                      onClick={() => commit({ accepted: pending.next.accepted.filter((id) => !repair.includes(id)), denied: pending.next.denied })}>
-                      Withdraw {repair.map((id) => `“${name(id).slice(0, 60)}”`).join(" and ")}
-                    </button>))}
-                  <button className={styles.button} onClick={() => { setPending(null); }} type="button">Don’t accept this card</button>
-                  <button className={styles.button} onClick={() => commit(pending.next, pending.review.cores.map((core) => core.key).join("+"))} type="button">Keep the conflict (stays flagged)</button>
-                </div>
+                {pending.review.cannotRepairByRejectingOldBeliefs
+                  ? <p className={styles.note}>No earlier answer can be withdrawn to resolve this; only this answer can.</p>
+                  : <p className={styles.note}>Withdrawing a listed answer resolves only these displayed sets; the result is checked again before it is saved.{pending.review.truncated ? " The list of repairs is truncated." : ""}</p>}
               </>
-            ) : (
+            ) : null}
+            {pending.collisions.length ? (
               <>
-                <h2 id="deck-conflict">Something you rejected would now follow</h2>
-                <p>With this answer, recorded checked routes lead to “{name(pending.denied)}”, which you rejected. This is a collision between your answers, not a certified incompatible set.</p>
-                <p>Accepted premises on those routes:</p>
-                <ul>{pending.premises.map((id) => <li key={id}>{name(id)}</li>)}</ul>
-                <div className={styles.choices}>
-                  <button className={styles.button} type="button"
-                    onClick={() => commit({ accepted: pending.next.accepted, denied: pending.next.denied.filter((id) => id !== pending.denied) })}>
-                    Clear my rejection of that statement
-                  </button>
-                  {pending.premises.map((id) => (
-                    <button className={styles.button} key={id} type="button"
-                      onClick={() => commit({ accepted: pending.next.accepted.filter((entry) => entry !== id), denied: pending.next.denied })}>
-                      Withdraw “{name(id).slice(0, 60)}”
-                    </button>))}
-                  <button className={styles.button} onClick={() => setPending(null)} type="button">Cancel this answer</button>
-                  <button className={styles.button} onClick={() => commit(pending.next, `collision:${pending.denied}`)} type="button">Keep the collision (stays flagged)</button>
-                </div>
+                {pending.review ? <h3>It also collides with your rejections</h3> : null}
+                <p>Recorded checked routes lead to statements you rejected. This is a collision between your answers, not a certified incompatible set.</p>
+                <ul>{pending.collisions.map((collision) => (
+                  <li key={collision.denied}>
+                    <strong>{name(collision.denied)}</strong> (you rejected it), from your accepted premises:{" "}
+                    {collision.premises.length ? collision.premises.map((id) => `“${name(id).slice(0, 80)}”`).join("; ") : "none could be traced"}
+                    {collision.truncated ? " (trace incomplete)" : ""}
+                  </li>))}
+                </ul>
               </>
-            )}
+            ) : null}
+            <div className={styles.choices}>
+              {(pending.review?.repairs ?? []).map((repair) => (
+                <button className={styles.button} key={repair.join("|")} type="button"
+                  onClick={() => propose(pending.id, { accepted: pending.next.accepted.filter((id) => !repair.includes(id)), denied: pending.next.denied })}>
+                  Withdraw {repair.map((id) => `“${name(id).slice(0, 60)}”`).join(" and ")}
+                </button>))}
+              {pending.collisions.map((collision) => (
+                <button className={styles.button} key={`clear-${collision.denied}`} type="button"
+                  onClick={() => propose(pending.id, { accepted: pending.next.accepted, denied: pending.next.denied.filter((id) => id !== collision.denied) })}>
+                  Clear my rejection of “{name(collision.denied).slice(0, 60)}”
+                </button>))}
+              {[...new Set(pending.collisions.flatMap((collision) => collision.premises))].filter((id) => id !== pending.id).map((id) => (
+                <button className={styles.button} key={`withdraw-${id}`} type="button"
+                  onClick={() => propose(pending.id, { accepted: pending.next.accepted.filter((entry) => entry !== id), denied: pending.next.denied })}>
+                  Withdraw “{name(id).slice(0, 60)}”
+                </button>))}
+              <button className={styles.button} onClick={closeDialog} type="button">Cancel this answer (Esc)</button>
+              <button className={styles.button} onClick={() => keepConflicts(pending)} type="button">Keep it anyway (stays flagged)</button>
+            </div>
           </div>
         </div>
       ) : null}

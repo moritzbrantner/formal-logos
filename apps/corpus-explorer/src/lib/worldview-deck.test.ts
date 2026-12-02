@@ -2,7 +2,7 @@ import { describe, expect, test } from "bun:test";
 
 import type { ForestTreeModel } from "./argument-forest";
 import { exploreAssumptions } from "./argument-scenarios";
-import { consequenceDelta, consequencesOf, deckPool, deckState, isLogicPrinciple, recommendNext, visitorReadability } from "./worldview-deck";
+import { consequenceDelta, consequencesOf, deckPool, deckState, isLogicPrinciple, newCollisions, recommendNext, visitorReadability } from "./worldview-deck";
 
 const statement = (id: string) => ({ id, paraphrase: `${id} paraphrase`, status: "open" as const,
   statusLabel: "Open premise", argumentIds: [], totalArguments: 0 });
@@ -40,7 +40,7 @@ describe("consequences", () => {
   test("AND: a route fires only with every premise", () => {
     expect(deckState(model, { accepted: ["A"], denied: [] }).consequences.size).toBe(0);
     const both = deckState(model, { accepted: ["A", "B"], denied: [] }).consequences;
-    expect(both.get("C")).toEqual({ id: "C", kind: "checked", routes: ["AB"] });
+    expect(both.get("C")).toEqual({ id: "C", kind: "checked", routes: ["AB"], substantive: true });
   });
   test("multi-step consequences are candidates, not checked", () => {
     const { consequences } = deckState(model, { accepted: ["A", "B"], denied: [] });
@@ -80,11 +80,19 @@ describe("consequence delta", () => {
   test("withdrawal keeps a consequence that another route still supports", () => {
     const both = deckState(model, { accepted: ["A", "B", "E"], denied: [] }).consequences;
     const withdrawn = deckState(model, { accepted: ["A", "E"], denied: [] }).consequences;
-    expect(consequenceDelta(both, withdrawn)).toEqual({ added: [], retracted: [] });
+    expect(consequenceDelta(both, withdrawn)).toEqual({ added: [], downgraded: [], retracted: [] });
+  });
+  test("a checked consequence that becomes a candidate is a downgrade, not a new consequence", () => {
+    // I is checked from H and A; withdrawing H leaves I reachable only through C -> H.
+    const direct = deckState(model, { accepted: ["A", "B", "H"], denied: [] }).consequences;
+    const chained = deckState(model, { accepted: ["A", "B"], denied: [] }).consequences;
+    const delta = consequenceDelta(direct, chained);
+    expect(delta.added.map((entry) => entry.id)).toEqual(["H"]);
+    expect(delta.downgraded.map((entry) => entry.id)).toEqual(["I"]);
   });
   test("no delta between equal states (reload, browsing)", () => {
     const state = deckState(model, { accepted: ["A", "B"], denied: [] }).consequences;
-    expect(consequenceDelta(state, new Map(state))).toEqual({ added: [], retracted: [] });
+    expect(consequenceDelta(state, new Map(state))).toEqual({ added: [], downgraded: [], retracted: [] });
   });
 });
 
@@ -163,4 +171,24 @@ describe("logic principles (#2220.Q8)", () => {
     expect(recommendNext(model, pool, scenario, [], new Set(["A"]))?.id).toBe("B");
     expect(recommendNext(model, pool, scenario, ["B", "D", "E"], new Set(["A"]))?.id).toBe("A");
   });
+});
+
+describe("collisions", () => {
+  test("trace a collision back to explicitly accepted premises through derived ones", () => {
+    const current = exploreAssumptions(model, ["A"], ["I"]);
+    const proposed = exploreAssumptions(model, ["A", "B"], ["I"]);
+    // B makes C follow, C makes H follow, H and A reach the rejected I.
+    expect(newCollisions(model, current, proposed)).toEqual([{ denied: "I", routes: ["HA"], premises: ["A", "B"], truncated: false }]);
+  });
+  test("existing collisions are not reported again", () => {
+    const current = exploreAssumptions(model, ["A", "B"], ["I"]);
+    expect(newCollisions(model, current, exploreAssumptions(model, ["A", "B", "D"], ["I"]))).toEqual([]);
+  });
+});
+
+test("transcription-only routes are checked but not substantive", () => {
+  const transcribed: ForestTreeModel = { ...model, arguments: { ...model.arguments,
+    AB: { ...model.arguments.AB, transcriptionOnly: true } } };
+  expect(deckState(transcribed, { accepted: ["A", "B"], denied: [] }).consequences.get("C"))
+    .toEqual({ id: "C", kind: "checked", routes: ["AB"], substantive: false });
 });

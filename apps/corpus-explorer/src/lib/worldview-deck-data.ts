@@ -3,6 +3,7 @@ import type { CertifiedBeliefCore } from "./belief-conflicts";
 import { disambiguationsForDefinition, findDefinition, findStatement, getCorpus, nameOf } from "./corpus";
 import { DEFAULT_ROOT_STATEMENT_ID } from "./proposition-graph";
 import { getPropositionGraph } from "./proposition-graph-data";
+import { getDossiers } from "./premise-dossier";
 import { getVerifiedConfigurations } from "./verified-configurations";
 import { certifiedCores } from "@/app/atlas/atlas-model";
 import { deckPool, isLogicPrinciple, visitorReadability } from "./worldview-deck";
@@ -28,8 +29,10 @@ export type DeckStatement = {
   /** Recorded rival or objection relations; research links, not entailments. */
   rivals: Array<{ id: string; predicate: string; paraphrase: string }>;
   totalRivals: number;
-  /** Applicable checked routes that use it as a premise. */
+  /** Applicable checked routes that use it as a premise, not counting transcriptions. */
   usedBy: number;
+  /** A premise dossier page exists for it. */
+  hasDossier: boolean;
   leanDeclaration?: string;
 };
 
@@ -94,7 +97,7 @@ export function getDeckData(): DeckData {
   const concluding = new Map<string, string[]>();
   for (const argument of Object.values(model.arguments)) {
     concluding.set(argument.conclusion, [...(concluding.get(argument.conclusion) ?? []), argument.id]);
-    if (!argument.resultIds.length || !argument.premises.length) { continue; }
+    if (!argument.resultIds.length || !argument.premises.length || argument.transcriptionOnly) { continue; }
     for (const premise of new Set(argument.premises)) { usedBy.set(premise, (usedBy.get(premise) ?? 0) + 1); }
   }
   // Cards, and every statement that can be shown as a consequence.
@@ -102,6 +105,7 @@ export function getDeckData(): DeckData {
   for (const argument of Object.values(model.arguments)) {
     if (argument.resultIds.length && argument.premises.length) { shown.add(argument.conclusion); }
   }
+  const dossierIds = new Set(Object.keys(getDossiers()));
   const statements: Record<string, DeckStatement> = {};
   for (const id of [...shown].sort()) {
     const record = findStatement(corpus, id);
@@ -135,6 +139,7 @@ export function getDeckData(): DeckData {
         paraphrase: rival.paraphrase.length > RIVAL_TEXT_LIMIT ? rival.paraphrase.slice(0, RIVAL_TEXT_LIMIT - 1) + "…" : rival.paraphrase })),
       totalRivals: full?.totalRivals ?? 0,
       usedBy: usedBy.get(id) ?? 0,
+      hasDossier: dossierIds.has(id),
       leanDeclaration: record.lean_declaration,
     };
   }
@@ -159,7 +164,8 @@ export function getDeckCore(): DeckCore {
   const applicable = Object.values(data.model.arguments)
     .filter((argument) => argument.resultIds.length > 0 && argument.premises.length > 0)
     .sort((a, b) => a.id.localeCompare(b.id));
-  const ids = [...new Set([...data.pool, ...applicable.flatMap((argument) => [argument.conclusion, ...argument.premises])])].sort();
+  const ids = [...new Set([...data.pool, ...applicable.flatMap((argument) => [argument.conclusion, ...argument.premises]),
+    ...data.certifiedCores.flatMap((core) => core.statementIds)])].sort();
   const index = new Map(ids.map((id, position) => [id, position]));
   const names: Record<string, string> = {};
   for (const id of ids) {

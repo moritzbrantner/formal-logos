@@ -87,6 +87,11 @@ export type Consequence = {
   kind: ConsequenceKind;
   /** Argument ids that carry it: for `checked`, the fully accepted routes. */
   routes: string[];
+  /**
+   * False when every carrying route is a transcription (a re-presentation of
+   * its premises): Lean checks it, but it adds no independent warrant.
+   */
+  substantive: boolean;
 };
 
 /** Consequences of explicit choices; accepted and denied statements are never consequences. */
@@ -97,21 +102,25 @@ export function consequencesOf(model: ForestTreeModel, scenario: AssumptionScena
     const target = argument.conclusion;
     if (scenario.accepted.has(target) || scenario.denied.has(target)) { continue; }
     if (!argument.premises.every((id) => scenario.accepted.has(id))) { continue; }
-    const entry = out.get(target) ?? { id: target, kind: "checked" as const, routes: [] };
+    const entry = out.get(target) ?? { id: target, kind: "checked" as const, routes: [], substantive: false };
     if (!entry.routes.includes(argument.id)) { entry.routes.push(argument.id); }
+    entry.substantive ||= !argument.transcriptionOnly;
     out.set(target, entry);
   }
   for (const [id, routes] of scenario.derived) {
     if (out.has(id) || scenario.accepted.has(id) || scenario.denied.has(id)) { continue; }
-    out.set(id, { id, kind: "candidate", routes: [...routes] });
+    out.set(id, { id, kind: "candidate", routes: [...routes],
+      substantive: routes.some((routeId) => !model.arguments[routeId]?.transcriptionOnly) });
   }
   for (const entry of out.values()) { entry.routes.sort(); }
   return out;
 }
 
 export type ConsequenceDelta = {
-  /** Newly following, or changed kind (candidate became checked, or the reverse). */
+  /** Newly following, or upgraded from candidate to checked: these are notified. */
   added: Consequence[];
+  /** Was checked, now only a candidate (a withdrawal removed its direct route): logged, not toasted. */
+  downgraded: Consequence[];
   /** Ids that no longer follow by any route. */
   retracted: string[];
 };
@@ -121,11 +130,16 @@ export function consequenceDelta(
   before: ReadonlyMap<string, Consequence>,
   after: ReadonlyMap<string, Consequence>,
 ): ConsequenceDelta {
-  const added = [...after.values()]
-    .filter((entry) => before.get(entry.id)?.kind !== entry.kind)
-    .sort((a, b) => Number(a.kind === "candidate") - Number(b.kind === "candidate") || a.id.localeCompare(b.id));
+  const order = (a: Consequence, b: Consequence) =>
+    Number(a.kind === "candidate") - Number(b.kind === "candidate") || a.id.localeCompare(b.id);
+  const added = [...after.values()].filter((entry) => {
+    const prior = before.get(entry.id);
+    return !prior || (prior.kind === "candidate" && entry.kind === "checked");
+  }).sort(order);
+  const downgraded = [...after.values()]
+    .filter((entry) => before.get(entry.id)?.kind === "checked" && entry.kind === "candidate").sort(order);
   const retracted = [...before.keys()].filter((id) => !after.has(id)).sort();
-  return { added, retracted };
+  return { added, downgraded, retracted };
 }
 
 export type DeckChoices = { accepted: readonly string[]; denied: readonly string[] };
@@ -134,6 +148,50 @@ export type DeckChoices = { accepted: readonly string[]; denied: readonly string
 export function deckState(model: ForestTreeModel, choices: DeckChoices) {
   const scenario = exploreAssumptions(model, choices.accepted, choices.denied);
   return { scenario, consequences: consequencesOf(model, scenario) };
+}
+
+export type Collision = {
+  /** A statement the visitor rejected that the proposed answers would reach. */
+  denied: string;
+  routes: string[];
+  /** Explicitly accepted statements under those routes, traced through derived premises. */
+  premises: string[];
+  /** True when the bounded trace stopped before reaching every premise. */
+  truncated: boolean;
+};
+
+/**
+ * New accepted-versus-rejected collisions of a proposed profile, relative to
+ * the current one. Each is traced back to the explicitly accepted premises that
+ * generate it, through derived intermediate premises, with a bounded walk. A
+ * collision is not a certified incompatible set.
+ */
+export function newCollisions(
+  model: ForestTreeModel,
+  current: AssumptionScenario,
+  proposed: AssumptionScenario,
+  limit = 400,
+): Collision[] {
+  const out: Collision[] = [];
+  for (const [denied, routes] of proposed.conflicts) {
+    if (current.conflicts.has(denied)) { continue; }
+    const premises = new Set<string>();
+    const seen = new Set<string>();
+    const queue = routes.flatMap((routeId) => model.arguments[routeId]?.premises ?? []);
+    let steps = 0;
+    while (queue.length && steps < limit) {
+      const id = queue.shift()!;
+      steps += 1;
+      if (seen.has(id)) { continue; }
+      seen.add(id);
+      if (proposed.accepted.has(id)) { premises.add(id); continue; }
+      for (const routeId of proposed.derived.get(id) ?? []) {
+        queue.push(...(model.arguments[routeId]?.premises ?? []));
+      }
+    }
+    out.push({ denied, routes: [...routes].sort(), premises: [...premises].sort(), truncated: queue.length > 0 });
+  }
+  return out.sort((a, b) => a.denied.localeCompare(b.denied));
 }
 
 export type RecommendationTier = "completes-route" | "advances-route" | "entry-point" | "skipped";
@@ -172,10 +230,12 @@ export function recommendNext(
   if (!open.length) { return null; }
   const completes = new Map<string, string[]>();
   const advances = new Map<string, string[]>();
+  // Substantive routes count; transcription-only routes (re-presentations) do not add warrant.
   const uses = new Map<string, number>();
   for (const argument of Object.values(model.arguments)) {
     if (!applicable(argument)) { continue; }
     const premises = [...new Set(argument.premises)];
+    if (argument.transcriptionOnly) { continue; }
     for (const premise of premises) { uses.set(premise, (uses.get(premise) ?? 0) + 1); }
     if (premises.some((id) => scenario.denied.has(id))) { continue; }
     if (scenario.reachable.has(argument.conclusion) || scenario.denied.has(argument.conclusion)) { continue; }
@@ -190,8 +250,11 @@ export function recommendNext(
   const skipRank = new Map(skipped.map((id, index) => [id, index]));
   const fresh = open.filter((id) => !skipRank.has(id));
   const later = (id: string) => Number(deferred.has(id));
+  const substantiveCount = (routes: string[] | undefined) =>
+    (routes ?? []).filter((routeId) => !model.arguments[routeId]?.transcriptionOnly).length;
   const byRoutes = (map: Map<string, string[]>) => (a: string, b: string) =>
     later(a) - later(b) ||
+    substantiveCount(map.get(b)) - substantiveCount(map.get(a)) ||
     (map.get(b)?.length ?? 0) - (map.get(a)?.length ?? 0) ||
     (uses.get(b) ?? 0) - (uses.get(a) ?? 0) || a.localeCompare(b);
   const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
@@ -213,7 +276,7 @@ export function recommendNext(
   if (fresh.length) {
     const id = [...fresh].sort((a, b) => later(a) - later(b) || (uses.get(b) ?? 0) - (uses.get(a) ?? 0) || a.localeCompare(b))[0];
     return { id, tier: "entry-point", routes: [],
-      reason: `A starting point: ${plural(uses.get(id) ?? 0, "checked route")} use it.` };
+      reason: `A starting point: ${plural(uses.get(id) ?? 0, "checked derivation")} (transcriptions not counted) use it.` };
   }
   const id = [...open].sort((a, b) => skipRank.get(a)! - skipRank.get(b)!)[0];
   return { id, tier: "skipped", routes: [], reason: "You skipped this earlier; it is shown again because every other open card was skipped too." };

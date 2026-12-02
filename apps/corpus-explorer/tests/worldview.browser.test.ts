@@ -75,32 +75,40 @@ test("deck: informed card, buttons, keyboard, skip, swipe, scroll safety, toasts
   await page.keyboard.press("ArrowRight");
   expect(await eventually(() => answered(page), (count) => count === 1)).toBe(1);
 
-  // A vertical drag on the card scrolls and never decides.
-  const card = await page.locator("[data-deck-card]").boundingBox();
-  if (!card) { throw new Error("no card"); }
-  await page.mouse.move(card.x + card.width / 2, card.y + 120);
-  await page.mouse.down();
-  await page.mouse.move(card.x + card.width / 2 + 10, card.y + 320, { steps: 8 });
-  await page.mouse.up();
-  expect(await answered(page)).toBe(1);
-
-  // A short horizontal drag below the threshold cancels; a long one accepts exactly once.
-  // Drags start on the proposition text, never on a link, chip or button.
+  // A mouse drag selects text and never decides.
   await ready(page);
   const heading = await proposition(page).boundingBox();
   if (!heading) { throw new Error("no heading"); }
-  const startX = heading.x + 40;
-  const startY = heading.y + heading.height / 2;
-  await page.mouse.move(startX, startY);
+  await page.mouse.move(heading.x + 20, heading.y + 10);
   await page.mouse.down();
-  await page.mouse.move(startX + 60, startY, { steps: 6 });
+  await page.mouse.move(heading.x + 320, heading.y + 12, { steps: 10 });
   await page.mouse.up();
   expect(await answered(page)).toBe(1);
-  await page.mouse.move(startX, startY);
-  await page.mouse.down();
-  await page.mouse.move(startX + 260, startY + 10, { steps: 10 });
-  await page.mouse.up();
+  await page.evaluate(() => window.getSelection()?.removeAllRanges());
+
+  // Touch swipes: vertical movement scrolls, a short swipe cancels, a long one accepts exactly once.
+  const swipe = (dx: number, dy: number) => page.evaluate(([dx, dy]) => {
+    const target = document.querySelector("#deck-proposition")!;
+    const box = target.getBoundingClientRect();
+    const x = box.left + 30, y = box.top + 20;
+    const fire = (type: string, cx: number, cy: number) => target.dispatchEvent(new PointerEvent(type,
+      { bubbles: true, pointerId: 7, pointerType: "touch", clientX: cx, clientY: cy, isPrimary: true }));
+    fire("pointerdown", x, y);
+    for (let step = 1; step <= 8; step += 1) { fire("pointermove", x + (dx * step) / 8, y + (dy * step) / 8); }
+    fire("pointerup", x + dx, y + dy);
+  }, [dx, dy] as const);
+  await swipe(8, 220);
+  expect(await answered(page)).toBe(1);
+  await swipe(60, 0);
+  expect(await answered(page)).toBe(1);
+  await swipe(260, 6);
   expect(await eventually(() => answered(page), (count) => count === 2)).toBe(2);
+  // A held arrow key (auto-repeat) answers at most one card.
+  await ready(page);
+  await page.keyboard.down("ArrowRight");
+  await page.keyboard.down("ArrowRight");
+  await page.keyboard.up("ArrowRight");
+  expect(await eventually(() => answered(page), (count) => count >= 3)).toBe(3);
 
   // Keep accepting route-completing cards until something follows; a toast and history entry appear.
   const history = page.getByRole("region", { name: "Consequence history" });
@@ -108,7 +116,7 @@ test("deck: informed card, buttons, keyboard, skip, swipe, scroll safety, toasts
     await ready(page);
     await page.getByRole("button", { name: /^Accept/ }).click();
     const dialog = page.getByRole("dialog");
-    if (await dialog.count()) { await dialog.getByRole("button", { name: /Keep the/ }).click(); }
+    if (await dialog.count()) { await dialog.getByRole("button", { name: /Keep it anyway/ }).click(); }
   }
   expect(await history.locator("li").count()).toBeGreaterThan(0);
   const labels = await history.locator("li").allTextContents();
@@ -149,7 +157,7 @@ test("deck screenshots (only with DECK_SCREENSHOT_DIR)", async () => {
       for (let step = 0; step < 8 && !(await page.getByRole("region", { name: "Consequence history" }).locator("li").count()); step += 1) {
         await page.getByRole("button", { name: /^Accept/ }).click();
         const dialog = page.getByRole("dialog");
-        if (await dialog.count()) { await dialog.getByRole("button", { name: /Keep the/ }).click(); }
+        if (await dialog.count()) { await dialog.getByRole("button", { name: /Keep it anyway/ }).click(); }
         await ready(page);
       }
       if (name === "desktop") { await page.locator("[data-deck-card] summary").first().click(); }
