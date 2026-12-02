@@ -1,0 +1,10 @@
+{
+  "id": "e21c4d6e-7813-4504-b6a9-29e9a64c20a3",
+  "label": "Certify weight-free Pareto dominance laws and controls (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "ac426bfc-8e6d-47cd-a5ba-6524c4aca38a",
+  "rule": "Reuse Mathlib's product, pointwise, OrderDual, Maximal and IsGreatest order notions and the verified EpistemicAccuracy regret identity; prove the general laws and check finite and infinite controls",
+  "meaning": "The order laws, the pointwise characterization, the ranking consequence and the dominated-choice conflict are one-step Mathlib transcriptions. The substantive content is a matched-extension inclusion argument over the #755 arena, two finite-sum identities for acceptance policies, the reused squared-error regret identity, and explicit finite and infinite controls decided by computation. The criteria, the warrant and support predicates and the probabilities are supplied inputs; no weights, best option or Pareto frontier is assumed. The result establishes no epistemic reason, no rival defeat and no premise of a root route; the dominance-to-reason bridge stays open.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

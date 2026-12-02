@@ -74,9 +74,16 @@ abbrev Positivity (World : Type u) (Ind : Type v) := Property World Ind → MPro
 
 variable {World : Type u} {Ind : Type v}
 
-/-- AFP `□ φ ≡ (λw. ∀v. w r v ⟶ φ v)`. -/
+/-- AFP `□ φ ≡ (λw. ∀v. w r v ⟶ φ v)`: at `w`, the world-proposition `λv. φ v`
+holds at every world accessible from `w`. That is the frame box
+(NECESSARY_17, `TruthCore.Modal.FrameBox.FrameNecessaryAt`) of `λv. φ v`, and
+the body says so (#2277); it unfolds to the AFP clause by `Iff.rfl`
+(`FrameBox.goedelBox_iff`). The operand is written as the AFP's
+world-proposition `λv. φ v`, not as a bare `φ`, so that `Box` stays a
+declaration of its own (the sourced NECESSARY_8 and NECESSARY_10) and is no
+eta-alias of the frame box's declaration. -/
 def Box (F : Frame World) (φ : MProp World) : MProp World :=
-  fun w => ∀ v, F.access w v → φ v
+  fun w => TruthCore.Modal.FrameBox.FrameNecessaryAt F (fun v => φ v) w
 
 /-- AFP `◇ φ ≡ (λw. ∃v. w r v ∧ φ v)`. -/
 def Dia (F : Frame World) (φ : MProp World) : MProp World :=

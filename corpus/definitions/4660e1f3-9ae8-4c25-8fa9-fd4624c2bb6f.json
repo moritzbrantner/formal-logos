@@ -1,0 +1,9 @@
+{
+  "id": "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f",
+  "label": "Dominance under assessment uncertainty: every, common-criterion, some, and certified forms",
+  "term": "dominance under assessment uncertainty",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.ParetoDominance.CertifiedUndominated",
+  "definition": "For a set Adm of admissible assessments s, each giving a pointwise criteria profile prof s x of option x: StrictInEvery Adm prof b a means prof s b strictly dominates prof s a for every s in Adm. CommonStrictCoordinate means weak improvement under every s and one criterion i strictly improved under every s. WeakUniformSomeStrict means weak improvement under every s and strict dominance under some s in Adm. CertifiedDominated Adm prof Feas a means some feasible b strictly dominates a under every admissible assessment. CertifiedUndominated Adm prof Feas a means that under no admissible assessment does any feasible option strictly dominate a. It is not the negation of CertifiedDominated: an option can satisfy neither.",
+  "note": "Stipulative analyst formulation for #2315 item 5. The assessment family is a supplied parameter; its admissibility and independent defensibility are not established here. With an empty family, StrictInEvery holds vacuously, so nonemptiness is required for the upgrade to some-assessment strictness."
+}

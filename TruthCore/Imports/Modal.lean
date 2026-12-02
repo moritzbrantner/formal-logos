@@ -36,6 +36,7 @@ public import TruthCore.Modal.FiniteHitting.FiniteControls
 public import TruthCore.Modal.FiniteHitting.Vocabulary
 public import TruthCore.Modal.FixedInitial535
 public import TruthCore.Modal.FrameBox
+public import TruthCore.Modal.FrameBoxCore
 public import TruthCore.Modal.GraphBridge
 public import TruthCore.Modal.GraphBridgeCertificate
 public import TruthCore.Modal.HistoryContrastive
