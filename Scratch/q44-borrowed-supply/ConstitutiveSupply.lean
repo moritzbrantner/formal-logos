@@ -4,8 +4,9 @@ import TruthCore.Causality.ConcreteRootAccess
 
 /-! # Existential inputs of native exercises and constituted wholes (#1724)
 
-Unregistered candidate, attribution deferred. Local Lean/Comparator checks
-were unavailable at authoring; see the linked assessment. Reuse the mixed
+Unregistered candidate, attribution deferred. Elaborated with
+`lake env lean` on 2026-12-02 (no Comparator certificate; not registered);
+see the linked assessment. Reuse the mixed
 existence/exercise tokens of ExistentialSelfActualization, existing Groups,
 FullSupply and RootAccess. No global well-foundedness or temporal order.
 A native exercise may have no productive contributors; its bearer's
@@ -117,6 +118,7 @@ theorem rootOrGap {W B E G : Type} (m : Profile W B) (w : W)
       | inr a => exact (hNoActStop a hi).elim
     | joint g hg _ ih =>
       change h.admitted g at hg
+      show PathAudit m w h bearer (subject bearer (h.effect g))
       cases he : h.effect g with
       | inl b =>
         have hb := hActual g b hg he
@@ -129,12 +131,11 @@ theorem rootOrGap {W B E G : Type} (m : Profile W B) (w : W)
             · exact Or.inl (RootAccess.step hr hb edge)
             · exact Or.inr ⟨z, hz, Relation.ReflTransGen.tail path edge, gap⟩
           · exact Or.inr ⟨b, hb, Relation.ReflTransGen.refl, g, hg, he, noGiver⟩
-        simpa [he, subject] using result
+        exact result
       | inr a =>
         have hm : Sum.inl (bearer a) ∈ (allMembers h).contributors g :=
           hAct g a hg he
-        have result : PathAudit m w h bearer (bearer a) := ih (.inl (bearer a)) hm
-        simpa [he, subject] using result
+        exact ih (.inl (bearer a)) hm
   exact audit (.inl x) hs
 
 /-- If all admitted existence groups have a warranted productive contributor

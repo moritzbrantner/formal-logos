@@ -372,10 +372,9 @@ contributor). All passed. These are bounded positive-rule closure
 diagnostics, not Lean compilation, proof certificates or metaphysical
 models. Reproduce with
 `python3 Scratch/q44-borrowed-supply/check_constitutive_supply.py`.
-The unregistered Lean candidate is to be checked with
-`python3 scripts/worker_env.py -- lake env lean Scratch/q44-borrowed-supply/ConstitutiveSupply.lean`.
-Local Lean, Truth CLI, canonical warm clone and independent challenger
-are unavailable; the result's semantics, exact novelty, preflight and
-proof certification remain pending. No new corpus proposition, proof
-registration, frontier change or independent semantic acceptance is
-claimed. [Attempt](../../corpus/attempts/9126a7a1-b64a-4ce0-8a14-273882243384.json).
+The unregistered Lean candidate elaborates without errors or `sorry`
+(2026-12-02, `python3 scripts/worker_env.py -- lake env lean Scratch/q44-borrowed-supply/ConstitutiveSupply.lean`;
+the first elaboration needed one repair in `rootOrGap`, where the goal's
+`(allMembers h).effect g` is now restated as `h.effect g` before the case
+split). It stays scratch: no corpus proposition, result registration,
+Comparator certificate or frontier change is claimed. [Attempt](../../corpus/attempts/9126a7a1-b64a-4ce0-8a14-273882243384.json).
