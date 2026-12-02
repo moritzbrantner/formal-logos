@@ -121,6 +121,7 @@ public import TruthCore.Results.Logic.SelfApplication.DemarcationTest.Solution
 public import TruthCore.Results.Logic.SelfApplication.Dilemma.Solution
 public import TruthCore.Results.Logic.SelfApplication.ScopeNeeded.Solution
 public import TruthCore.Results.Logic.SoritesBoundary.Solution
+public import TruthCore.Results.Logic.StoppingRuleDominance.Solution
 public import TruthCore.Results.Logic.Strength.NecessaryFrames.Solution
 public import TruthCore.Results.Logic.Strength.RouteSymmetryIdentity.Solution
 public import TruthCore.Results.Logic.StrengthCause.Solution

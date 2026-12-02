@@ -1,0 +1,10 @@
+{
+  "id": "a93abfa6-ffc6-4bb5-887a-5cdedae586c0",
+  "label": "Certify foundation dominance under three declared stopping rules (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "d8516a89-c0e5-406d-851f-99e2eac385f4",
+  "rule": "Inclusion arguments over the slice-1 profile with a rule-indexed unresolved criterion, and finite comparisons decided by computation",
+  "meaning": "The rule-1 identification and the monotonicity of the first two rules are one-step unfoldings. The substantive content is the rule-indexed matched extension, a countermodel showing the own-criterion rule can fail its monotonicity hypothesis, and the finite side-by-side comparison decided by computation, with the own criteria checked against the arena by #746's NecessaryFact and Terminal tests. The stopping rules, the intrinsic-explanation predicate and the stated criteria, and the warrant and support predicates are supplied inputs. No epistemic reason, rival defeat or root-route premise is established; the dominance-to-reason bridge stays open.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

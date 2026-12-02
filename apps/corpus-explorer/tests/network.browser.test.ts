@@ -135,11 +135,11 @@ for (const mobile of [false, true]) {
   }, 60000);
 }
 
-test("frontier is the homepage: dot statuses, direct workspace, and durable emphasis", async () => {
+test("frontier at /graph (the home page is the Worldview Explorer, #2220): dot statuses, direct workspace, and durable emphasis", async () => {
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
-  await page.goto(new URL(`${basePath}/`, server.url).toString());
+  await page.goto(new URL(`${basePath}/graph/`, server.url).toString());
   await page.getByRole("heading", { name: "Epistemic frontier" }).waitFor();
   await page.locator(".network-marker[data-kind='statement']").first().waitFor();
   // Count only once every wanted graph bucket has loaded (#491, #1609).
@@ -161,7 +161,7 @@ test("frontier is the homepage: dot statuses, direct workspace, and durable emph
   await page.locator('.graph-buckets[aria-busy="false"]').waitFor({ state: "attached" });
   expect(await page.getByRole("button", { name: "Show all equally" }).getAttribute("aria-pressed")).toBe("false");
   await expectCount(page.locator(".network-marker[data-frontier='true']"), count);
-  await page.goto(new URL(`${basePath}/?q=no-statement-has-this-query`, server.url).toString());
+  await page.goto(new URL(`${basePath}/graph/?q=no-statement-has-this-query`, server.url).toString());
   const dimmedEstablished = page.locator('.network-marker[data-established="true"][data-dimmed="true"]').first();
   await dimmedEstablished.waitFor();
   expect(await dimmedEstablished.evaluate((element) => getComputedStyle(element).opacity)).toBe("0.16");
@@ -173,7 +173,7 @@ test("recorded claim evidence links related propositions without changing proof 
   const projected = getPropositionGraph().relations.find((relation) => relation.originKind === "claim" && relation.subject !== relation.object);
   if (!projected) { throw new Error("The corpus needs an inspectable claim evidence relation"); }
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
-  const url = new URL(`${basePath}/`, server.url);
+  const url = new URL(`${basePath}/graph/`, server.url);
   url.searchParams.set("sel", projected.subject);
   await page.goto(url.toString());
   await page.locator(".network-marker[data-kind='statement']").first().waitFor();
@@ -202,7 +202,7 @@ for (const mobile of [false, true]) {
     page.on("pageerror", (error) => errors.push(error.message));
     // A retained research-queue selection must not suppress fit-to-view when
     // switching to a local constellation with multiple visible neighbors.
-    const url = new URL(`${basePath}/?sel=${encodeURIComponent(relation.subject)}&obligation=VIEW-TEST`, server.url);
+    const url = new URL(`${basePath}/graph/?sel=${encodeURIComponent(relation.subject)}&obligation=VIEW-TEST`, server.url);
     await page.goto(url.toString());
     await page.locator(".graph-detail").getByRole("button", { name: "Local graph", exact: true }).click();
     await page.waitForURL((location) => location.searchParams.get("view") === "local" && location.searchParams.get("node") === relation.subject);

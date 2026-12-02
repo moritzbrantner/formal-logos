@@ -64,7 +64,7 @@ export default async function StatementPage({ params }: StatementPageProps) {
 
   return (
     <article className="max-w-5xl">
-      <Link className="link-quiet text-sm" href="/">
+      <Link className="link-quiet text-sm" href="/state">
         ← State of the case
       </Link>
       <div className="mt-10 flex flex-wrap items-center gap-3">
