@@ -2,7 +2,7 @@ import { describe, expect, test } from "bun:test";
 
 import type { ForestTreeModel } from "./argument-forest";
 import { exploreAssumptions } from "./argument-scenarios";
-import { consequenceDelta, consequencesOf, deckPool, deckState, recommendNext } from "./worldview-deck";
+import { consequenceDelta, consequencesOf, deckPool, deckState, isLogicPrinciple, recommendNext, visitorReadability } from "./worldview-deck";
 
 const statement = (id: string) => ({ id, paraphrase: `${id} paraphrase`, status: "open" as const,
   statusLabel: "Open premise", argumentIds: [], totalArguments: 0 });
@@ -124,4 +124,43 @@ describe("recommendation", () => {
 test("consequencesOf ignores statements unknown to the model", () => {
   const scenario = exploreAssumptions(model, ["A", "B", "ZZZ"], []);
   expect([...consequencesOf(model, scenario).keys()].sort()).toEqual(["C", "H", "I"]);
+});
+
+describe("visitor readability (#2220.Q7)", () => {
+  test("plain premises are readable", () => {
+    expect(visitorReadability("No body moves anything without itself being moved in some respect.")).toEqual({ readable: true });
+    expect(visitorReadability("What a thing attains always or for the most part, it does not attain by chance.").readable).toBe(true);
+  });
+  test("research-note labels, markers and code identifiers are held back", () => {
+    expect(visitorReadability("OPEN interpretation bridge: in this profile …")).toEqual({ readable: false, reason: "note-label" });
+    expect(visitorReadability("Open premise: every x …")).toEqual({ readable: false, reason: "note-label" });
+    expect(visitorReadability("Analyst formulation of P2")).toEqual({ readable: false, reason: "note-label" });
+    expect(visitorReadability("Whatever lives is more noble. Analyst formulation, open.")).toEqual({ readable: false, reason: "note-marker" });
+    expect(visitorReadability("Nothing is in act (attribution deferred).")).toEqual({ readable: false, reason: "note-marker" });
+    expect(visitorReadability("At the SAME world every x …")).toEqual({ readable: false, reason: "note-marker" });
+    expect(visitorReadability("Every edge of Profile.grounds is actual.")).toEqual({ readable: false, reason: "code-identifier" });
+    expect(visitorReadability("Whatever is GOD_4 is simple.")).toEqual({ readable: false, reason: "code-identifier" });
+    expect(visitorReadability("The relation casesOn is total.")).toEqual({ readable: false, reason: "code-identifier" });
+    expect(visitorReadability("Strictly weaker than the controls (COGITO-ANCESTRY-CONTROLS).")).toEqual({ readable: false, reason: "code-identifier" });
+    expect(visitorReadability("Every x has a ground. An open premise, not attributed to any source.")).toEqual({ readable: false, reason: "note-marker" });
+  });
+  test("an ordinary word that merely starts with 'open' is not a label", () => {
+    expect(visitorReadability("Openness to evidence is a virtue.").readable).toBe(true);
+  });
+});
+
+describe("logic principles (#2220.Q8)", () => {
+  test("are recognised by their Lean namespace", () => {
+    expect(isLogicPrinciple("TruthCore.Logic.ExcludedMiddle")).toBe(true);
+    expect(isLogicPrinciple("TruthCore.Modal.Euclidean")).toBe(true);
+    expect(isLogicPrinciple("TruthCore.ModalFoo.X")).toBe(false);
+    expect(isLogicPrinciple("TruthCore.Causality.Frame.CausesIn")).toBe(false);
+    expect(isLogicPrinciple(undefined)).toBe(false);
+  });
+  test("rank after other cards of the same tier, but still appear", () => {
+    const pool = deckPool(model, reaches, "ROOT");
+    const scenario = exploreAssumptions(model, [], []);
+    expect(recommendNext(model, pool, scenario, [], new Set(["A"]))?.id).toBe("B");
+    expect(recommendNext(model, pool, scenario, ["B", "D", "E"], new Set(["A"]))?.id).toBe("A");
+  });
 });

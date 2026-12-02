@@ -5,7 +5,7 @@ import { DEFAULT_ROOT_STATEMENT_ID } from "./proposition-graph";
 import { getPropositionGraph } from "./proposition-graph-data";
 import { getVerifiedConfigurations } from "./verified-configurations";
 import { certifiedCores } from "@/app/atlas/atlas-model";
-import { deckPool } from "./worldview-deck";
+import { deckPool, isLogicPrinciple, visitorReadability } from "./worldview-deck";
 
 /** A linked sense, quoted from its definition record; never paraphrased here. */
 export type DeckTerm = {
@@ -44,6 +44,7 @@ export type DeckCore = {
   /** [argument id, conclusion index, premise indices, transcription only]. */
   args: Array<[string, number, number[], boolean]>;
   pool: number[];
+  deferred: number[];
   /** Short display names (paraphrase, cut) for pool and consequence statements. */
   names: Record<string, string>;
   /** Bucket file number for each pool statement. */
@@ -56,6 +57,8 @@ export type DeckData = {
   root: string;
   model: ForestTreeModel;
   pool: string[];
+  /** Pool cards ranked last within their tier: logic principles (#2220.Q8). */
+  deferred: string[];
   statements: Record<string, DeckStatement>;
   certifiedCores: CertifiedBeliefCore[];
   hasCertifiedEvidence: boolean;
@@ -80,7 +83,12 @@ export function getDeckData(): DeckData {
   const forest = buildArgumentForest(graph, [], { exhaustive: true });
   const root = DEFAULT_ROOT_STATEMENT_ID;
   const reaches = new Set(graph.statements.filter((statement) => statement.reachesRoot).map((statement) => statement.id));
-  const pool = deckPool(model, reaches, root);
+  // Readable premises only (#2220.Q7); held-back ones wait for visitor summaries (#2328).
+  const pool = deckPool(model, reaches, root).filter((id) => {
+    const record = findStatement(corpus, id);
+    return Boolean(record) && visitorReadability(record!.paraphrase).readable;
+  });
+  const deferred = pool.filter((id) => isLogicPrinciple(findStatement(corpus, id)?.lean_declaration));
 
   const usedBy = new Map<string, number>();
   const concluding = new Map<string, string[]>();
@@ -141,7 +149,7 @@ export function getDeckData(): DeckData {
     statementIds: core.statement_ids,
     resultIds: core.result_ids,
   })));
-  cached = { root, model, pool, statements, certifiedCores: cores, hasCertifiedEvidence: Boolean(verified) };
+  cached = { root, model, pool, deferred, statements, certifiedCores: cores, hasCertifiedEvidence: Boolean(verified) };
   return cached;
 }
 
@@ -164,6 +172,7 @@ export function getDeckCore(): DeckCore {
     args: applicable.map((argument) => [argument.id, index.get(argument.conclusion)!,
       argument.premises.map((premise) => index.get(premise)!), argument.transcriptionOnly]),
     pool: data.pool.map((id) => index.get(id)!),
+    deferred: data.deferred.map((id) => index.get(id)!),
     names,
     bucket: Object.fromEntries(data.pool.map((id, position) => [id, Math.floor(position / DECK_BUCKET_SIZE)])),
     certifiedCores: data.certifiedCores,

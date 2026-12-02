@@ -78,6 +78,7 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
   const data = useMemo(() => ({
     model: modelFromCore(core),
     pool: core.pool.map((position) => core.ids[position]),
+    deferred: new Set(core.deferred.map((position) => core.ids[position])),
     certifiedCores: core.certifiedCores,
   }), [core]);
   const known = useMemo(() => new Set(Object.keys(data.model.statements)), [data.model]);
@@ -117,8 +118,8 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
   const scenario = useMemo(() => exploreAssumptions(data.model, profile.accepted, profile.denied), [data.model, profile]);
   const consequences = useMemo(() => consequencesOf(data.model, scenario), [data.model, scenario]);
   const recommendation = useMemo(
-    () => (hydrated ? recommendNext(data.model, data.pool, scenario, skipped) : null),
-    [data.model, data.pool, scenario, skipped, hydrated]);
+    () => (hydrated ? recommendNext(data.model, data.pool, scenario, skipped, data.deferred) : null),
+    [data.model, data.pool, data.deferred, scenario, skipped, hydrated]);
   const card: DeckStatement | undefined = recommendation ? details[recommendation.id] : undefined;
   const loadingCard = Boolean(recommendation && !card);
 

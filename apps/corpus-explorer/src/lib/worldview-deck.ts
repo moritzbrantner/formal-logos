@@ -33,6 +33,47 @@ export function deckPool(model: ForestTreeModel, reachesRoot: ReadonlySet<string
     .sort();
 }
 
+/**
+ * Visitor readability of a statement's paraphrase (owner answer #2220.Q7).
+ * The corpus has no field that marks research-note paraphrases, so this rule
+ * uses their documented textual markers; it is a navigation filter, not a
+ * judgment of the statement. A statement is held back from the deck when its
+ * paraphrase
+ * 1. opens with a research-note label: OPEN, Open, Analyst, Explicit open,
+ *    Rival, Unattributed, Added premise, Transcription or Formal fact;
+ * 2. carries an analyst-note marker anywhere: "analyst formulation",
+ *    "attribution deferred", "not attributed", "open premise", "(navigation:"
+ *    or a capitalised SAME; or
+ * 3. contains a code identifier: a dotted Lean name (Profile.grounds), a sense
+ *    tag (GOD_4), a camelCase name (casesOn) or a legacy record id
+ *    (COGITO-ANCESTRY-CONTROLS).
+ * Held-back statements return once they have visitor-facing summaries (#2328).
+ */
+const NOTE_START = /^(OPEN|Open|Analyst|Explicit open|Rival|Unattributed|Added premise|Transcription|Formal fact)\b/;
+const NOTE_MARKER = /analyst formulation|attribution deferred|not attributed|open premise|\(navigation:|\bSAME\b/i;
+const CODE_IDENTIFIER = /\b[A-Z][A-Za-z]+\.[a-z][A-Za-z]+\b|\b[A-Z][A-Z_]+_\d+\b|\b[a-z]+[A-Z][A-Za-z]*\b|\b[A-Z]{2,}(?:-[A-Z0-9]+){2,}\b/;
+
+export type Readability = { readable: true } | { readable: false; reason: "note-label" | "note-marker" | "code-identifier" };
+
+export function visitorReadability(paraphrase: string): Readability {
+  const text = paraphrase.trim();
+  if (NOTE_START.test(text)) { return { readable: false, reason: "note-label" }; }
+  if (NOTE_MARKER.test(text)) { return { readable: false, reason: "note-marker" }; }
+  if (CODE_IDENTIFIER.test(text)) { return { readable: false, reason: "code-identifier" }; }
+  return { readable: true };
+}
+
+/**
+ * A pure logic principle (owner answer #2220.Q8): a statement whose Lean
+ * declaration lives in the TruthCore.Logic namespace (excluded middle,
+ * non-contradiction) or the TruthCore.Modal namespace (frame conditions such
+ * as "the chosen frame is Euclidean"). Such cards still appear, after the
+ * substantive premises of the same tier.
+ */
+export function isLogicPrinciple(leanDeclaration: string | undefined): boolean {
+  return Boolean(leanDeclaration && /^TruthCore\.(Logic|Modal)\./.test(leanDeclaration));
+}
+
 export type ConsequenceKind = "checked" | "candidate";
 
 export type Consequence = {
@@ -112,7 +153,8 @@ export type Recommendation = {
  * 1. a premise that is the last open premise of an applicable route,
  * 2. a premise of an applicable route that already has an accepted premise,
  * 3. entry points by the number of applicable routes that use them.
- * Ties break by statement id. Answered, implied and conflicting statements are
+ * Within each tier deferred cards (logic principles) come last; then ties break
+ * by statement id. Answered, implied and conflicting statements are
  * left out. Skipped cards come last, oldest skip first, so the deck never loops
  * on one card while unskipped ones remain.
  */
@@ -121,6 +163,8 @@ export function recommendNext(
   pool: readonly string[],
   scenario: AssumptionScenario,
   skipped: readonly string[] = [],
+  /** Cards ranked after the others within each tier (logic principles, #2220.Q8). */
+  deferred: ReadonlySet<string> = new Set(),
 ): Recommendation | null {
   const settled = (id: string) => scenario.accepted.has(id) || scenario.denied.has(id) ||
     scenario.reachable.has(id) || scenario.conflicts.has(id);
@@ -145,7 +189,9 @@ export function recommendNext(
   }
   const skipRank = new Map(skipped.map((id, index) => [id, index]));
   const fresh = open.filter((id) => !skipRank.has(id));
+  const later = (id: string) => Number(deferred.has(id));
   const byRoutes = (map: Map<string, string[]>) => (a: string, b: string) =>
+    later(a) - later(b) ||
     (map.get(b)?.length ?? 0) - (map.get(a)?.length ?? 0) ||
     (uses.get(b) ?? 0) - (uses.get(a) ?? 0) || a.localeCompare(b);
   const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? "" : "s"}`;
@@ -165,7 +211,7 @@ export function recommendNext(
       reason: `Shares ${plural(routes.length, "checked route")} with propositions you already accepted.` };
   }
   if (fresh.length) {
-    const id = [...fresh].sort((a, b) => (uses.get(b) ?? 0) - (uses.get(a) ?? 0) || a.localeCompare(b))[0];
+    const id = [...fresh].sort((a, b) => later(a) - later(b) || (uses.get(b) ?? 0) - (uses.get(a) ?? 0) || a.localeCompare(b))[0];
     return { id, tier: "entry-point", routes: [],
       reason: `A starting point: ${plural(uses.get(id) ?? 0, "checked route")} use it.` };
   }
