@@ -25,7 +25,7 @@ are relabelled:
 Uuids, definitions and meanings are unchanged, so every `term_senses`,
 `sense_bridges` and allowlist reference keeps working. `BEING_3` and
 `BEING_4` are **permanently reserved**. They are never reissued under
-`BEING`, and a new sense of DISAMB-BEING takes `BEING_5`. Earlier text that
+`BEING`, and a new sense of DISAMB-BEING takes `BEING_5`. This reservation is policy, not machine-checked (`truth check` enforces unique labels per term, and `scripts/sense_index.py migrate` takes the next index), so DISAMB-BEING's resolution repeats it where an agent adding a BEING sense looks. Earlier text that
 still says `BEING_3` or `BEING_4` (attempt records and other historical
 evidence, which are not rewritten) means the senses in the table above.
 

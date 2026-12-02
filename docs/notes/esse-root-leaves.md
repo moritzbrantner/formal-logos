@@ -293,7 +293,7 @@ other findings:
 | `563414ac`: A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE_1/_2 | **Not an equivocation.** The two senses are different propositions (premise and conclusion), and the argument derives the second from the first through explicit premises. CONCRETE_AND_ABSTRACT_3/_6 are reported bridged. |
 | `915ad35a` (a derivation of `cb1cdea9`): WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1/_2 | **Over-link.** Sense 1 enters only through the argument's own `definition_ids`; sense 2 through `2e248016`. |
 | Off-route consumers `0a26eff0` (RECEPTION_OF_ESSE_1/_3), `95c04a6d` (HAVING_EVERY_PERFECTION_1/_2), `fd940c01` (MAXIMAL_4/5/6, MORE_AND_LESS_IN_BEING_2/3), `bf5f323d` (CONCRETE_AND_ABSTRACT_3/_6) | Not on these six routes; not classified here. |
-| `bcc00761`, `8eab5889`, `18fe3293`: BEING_UNIVOCITY_2 (label said BEING_2 before #2221) "no distinct Lean declaration" | A sense label without a distinct type (P2). |
+| `bcc00761`, `8eab5889`, `18fe3293`: BEING_UNIVOCITY_2 (label said BEING_2 before #2221, BEING_4 before #2240) "no distinct Lean declaration" | A sense label without a distinct type (P2). |
 
 Findings the tool cannot see, because each runs through one Lean type or one
 link:
