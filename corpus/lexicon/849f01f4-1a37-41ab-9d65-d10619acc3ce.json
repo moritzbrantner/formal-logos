@@ -4,11 +4,17 @@
   "lemma": "dependence",
   "class": "technical",
   "definition_ids": [
+    "0c9a04bf-8233-5d2e-b1e3-d24845a9bf1e",
     "5d9a94e0-d64b-53ca-b9cc-504735060e0a",
-    "bf26b9b2-41ed-55b0-9557-dae90ab9b81f"
+    "68fff412-65a9-45ad-941d-665703c64d1c",
+    "bf26b9b2-41ed-55b0-9557-dae90ab9b81f",
+    "d421e2c9-4eb2-4bef-bb63-6c502c7732b4",
+    "d9716c00-9d36-4814-9ee5-456eb0bf7dce"
   ],
   "disambiguation_ids": [
-    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb",
+    "6f18f12d-7256-539b-9b61-40219cd4af21",
+    "a4b9e53e-d4d9-4f15-bc7f-e5fa913a96ea"
   ],
-  "note": "Dependence for being and strict ground (DEPENDENCE_FOR_BEING_VERSUS_STRICT_GROUND). The error dependence of assertion models is a separate term."
+  "note": "Dependence for being and strict ground (DEPENDENCE_FOR_BEING_VERSUS_STRICT_GROUND); also the Euthyphro constitutive dependence frame, the SCG I.22 dependence relata, the dependence sense of per se necessary esse (PER_SE_NECESSARY_2) and Schaffer's metaphysical dependence (PRIORITY_BASIC_WHOLE_MONISM_AND_EXTERNAL). The error dependence of assertion models is a separate term. Being able to be without another (CAN_BE_WITHOUT) is its own term and is not listed."
 }

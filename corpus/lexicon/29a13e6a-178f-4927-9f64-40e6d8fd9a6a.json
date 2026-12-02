@@ -9,13 +9,22 @@
     "given"
   ],
   "definition_ids": [
+    "02aa24f8-e6cc-4d47-8b34-d3b7149e7ee8",
+    "158301bc-9585-4145-be60-34f08c9f922c",
+    "220ca6f1-cec0-4e54-aaad-ae9dcc1194f4",
     "3fd6bddb-f10c-4df4-8694-3eb5e7c28617",
     "582f44c3-7778-4806-b385-e1eff852ac5e",
-    "bace3032-dfa4-4193-9408-30f584e6fe6d"
+    "62dfa893-b633-4513-9790-8f9a0a3087e0",
+    "8c945061-acb2-47e1-9865-d10f8f925757",
+    "bace3032-dfa4-4193-9408-30f584e6fe6d",
+    "bd4c434d-be19-43ca-936b-f33eb6c15a8c",
+    "de24ce2e-84e4-48d8-9cac-5f66ad532015",
+    "e006ddeb-2c88-4835-8558-2f360cc5a3eb"
   ],
   "disambiguation_ids": [
+    "5836e1f6-ccce-4ce8-b9d6-c89afc7120bb",
     "8b3d47bc-7fee-4936-99ad-6561aedc657a",
     "f5dda05f-ba3c-4fdf-82a3-e4803c24ddb5"
   ],
-  "note": "Giving being: y gives x being in a world, by a power (GivesBy) or by an owned rational power (WILL_CAPACITY_VERSUS_WILLED_GIVING_3), and the power to give, withhold or corrupt x's being (POWER_OVER_ESSE_1); their disambiguations are listed. Withholding giving is the withhold entry. A premise or step that gives a consequence is the ordinary entry."
+  "note": "Giving being: y gives x being at a moment (BeingGiving.GivesAt) or in a world (GivesTo), by a power (GivesBy) or by an owned rational power; willed two-way giving (WILL_CAPACITY_VERSUS_WILLED_GIVING_2, _3); power over esse (POWER_OVER_ESSE_1, _2); two-way, fixed and varying giving profiles (TwoWayGiverAt, TwoWayTowardAt, NECESSITATE_5, GivingVariesAt). Withholding giving is the withhold entry. A premise or step that gives a consequence is the ordinary entry."
 }

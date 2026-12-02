@@ -10,10 +10,12 @@
   ],
   "definition_ids": [
     "0772c968-5bd0-412f-ab83-cfc4f6bcc9c8",
+    "3c8f25cf-97ae-4d0f-bd4e-c46d3eba8ec4",
     "dba7c7df-b469-47e5-8130-1a6641e326b7"
   ],
   "disambiguation_ids": [
-    "419a65c2-f095-44c9-8459-06e72c77fbcd"
+    "419a65c2-f095-44c9-8459-06e72c77fbcd",
+    "6ce98992-366e-4115-a0db-e240a7701e42"
   ],
-  "note": "Withholding giving (WITHHOLD): the root's choice cell maps to a world where it does not give x being (WITHHOLD_1), or at some accessible world the giver exists and does not give x being (WITHHOLD_2). Withholding assent or an assertion is the ordinary entry."
+  "note": "Withholding giving (WITHHOLD): the root's choice cell maps to a world where it does not give x being (WITHHOLD_1), or at some accessible world the giver exists and does not give x being (WITHHOLD_2); and total refraining, where at some accessible world the source gives nothing (TOTAL_REFRAINING). Withholding assent or an assertion is the ordinary entry."
 }

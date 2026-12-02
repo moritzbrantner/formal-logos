@@ -4,12 +4,17 @@
   "lemma": "favouring",
   "class": "technical",
   "definition_ids": [
+    "177138ed-5cfd-4b94-ba05-771686976a24",
+    "45541b02-ec42-4bae-9d45-4c67d2902004",
+    "abd8cfa4-1887-47d5-86cc-e0f6092e4ded",
     "b2eab05f-01b6-4ec8-a367-5cb6702a18f3",
     "e14aa0f0-6271-42a2-9762-52a8285c3180",
-    "f2772e30-1d85-5063-8f4d-96fbd97a10a8"
+    "f2772e30-1d85-5063-8f4d-96fbd97a10a8",
+    "f58cd6bf-bcc0-4b47-97a1-a20e9933a086",
+    "fadca7e0-16af-53c0-a1ec-be79471754b6"
   ],
   "disambiguation_ids": [
     "da16b898-110d-457b-81fb-b987f55f07c3"
   ],
-  "note": "A bearer's favouring as formalized: the favouring frame (favours w r f g) and its standard, the value ranking (STANDARD_OF_FAVOURING_1) or the end-realization ordering (STANDARD_OF_FAVOURING_2). Plain preference for one option, or evidence favouring a hypothesis, is the ordinary entry."
+  "note": "Two technical uses. (1) The explanatory favouring frame: at w the fact r counts in favour of f over g (f2772e30), with base-fixed favouring (fadca7e0). (2) A bearer's favouring: its favouring determination (abd8cfa4), formal object (f58cd6bf), fixedness by a feature (177138ed), controlled dependence on a feature (45541b02) and its standard, a value ranking or an end-realization ordering (STANDARD_OF_FAVOURING). Tilting a rule or comparison toward one option by construction is the ordinary entry."
 }

@@ -7,7 +7,10 @@
     "received"
   ],
   "definition_ids": [
+    "181bb18f-72a4-4cb1-b5c0-9a70f5af2bb5",
+    "2a7f7142-70ae-4209-8266-9e0363cf0cb1",
     "4433942e-aaf6-55a9-b777-66e55638103d",
+    "506ea036-c6bf-4e2d-aee3-7b25bfcdfea6",
     "ac8dbcaa-09d9-4f9e-9d19-995b38642f82",
     "cf4875cb-6baf-5bf5-8590-84a21777c66c"
   ],
@@ -15,5 +18,5 @@
     "5921354b-51e6-5da3-8d8c-e9041840fd9f",
     "71d3bdb7-92cc-4023-b0ca-1739914628e4"
   ],
-  "note": "Verb of reception, in the senses of the reception entry: esse received in a principle (RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_1) and a perfection received in a recipient (ReceivedIn), plus receiving esse at a moment as passion (RECEIVES_ESSE_AT_1); both disambiguations are listed. Taking in an input, message or review is the ordinary entry."
+  "note": "Verb of reception (base entry: reception), in its senses: esse received in a principle (RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_1) and a perfection received in a recipient (ReceivedIn), plus the primitive present-tense receipt of esse (Receipt.ReceivesAt) and its three readings (RECEIVES_ESSE_AT_1 to _3). Taking in an input, message or review is the ordinary entry."
 }

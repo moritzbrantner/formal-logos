@@ -3,6 +3,6 @@
   "label": "dependent (ordinary)",
   "lemma": "dependent",
   "class": "ordinary",
-  "gloss": "Relying on another, or a dependent type in Lean.",
-  "technical_separation": "Relying on something in the plain sense, a dependent type or dependent function in Lean, or a node downstream of another in a graph. Dependence for being and strict ground of existence is the technical entry with the dependence senses."
+  "gloss": "Relying on another in the plain sense, a dependent type or function in Lean, or the axiom of dependent choice.",
+  "technical_separation": "Plain reliance, a dependent type or function in Lean, or the axiom of dependent choice. Dependence for being or by strict ground, a dependent node of a structural dependency graph, a dependent drawn good and a dependent bearer of a support ancestry are the technical entry."
 }

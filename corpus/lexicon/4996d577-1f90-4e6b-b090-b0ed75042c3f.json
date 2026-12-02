@@ -4,11 +4,25 @@
   "lemma": "dependent",
   "class": "technical",
   "definition_ids": [
+    "0c9a04bf-8233-5d2e-b1e3-d24845a9bf1e",
+    "12d64ea9-b32a-5cca-994c-7edcbb0096c7",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "362d9b0f-7d36-4b52-9cf2-a61c74a6368e",
+    "40cc0fd2-55a0-4a74-a58d-e49154009aa2",
+    "578d48f2-35b0-5daf-8a52-d63b61c50697",
     "5d9a94e0-d64b-53ca-b9cc-504735060e0a",
-    "bf26b9b2-41ed-55b0-9557-dae90ab9b81f"
+    "68fff412-65a9-45ad-941d-665703c64d1c",
+    "bf26b9b2-41ed-55b0-9557-dae90ab9b81f",
+    "d421e2c9-4eb2-4bef-bb63-6c502c7732b4",
+    "d9716c00-9d36-4814-9ee5-456eb0bf7dce",
+    "de89a38a-cab0-58db-8167-a5fb2d7d82ae"
   ],
   "disambiguation_ids": [
-    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb",
+    "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
+    "3eb8f657-20cd-46f3-9bc7-86e9730b8fa3",
+    "6f18f12d-7256-539b-9b61-40219cd4af21",
+    "a4b9e53e-d4d9-4f15-bc7f-e5fa913a96ea"
   ],
-  "note": "Adjective of dependence, in the senses of the dependence entry: dependence for being and strict ground (DEPENDENCE_FOR_BEING_VERSUS_STRICT_GROUND). A dependent type in Lean, or plain reliance, is the ordinary entry."
+  "note": "Adjective of dependence (base entry: dependence), in its senses, plus the dependent node of a structural dependency graph (STRUCTURAL_DEPENDENCY_GRAPH_1), dependent beings in the source glossary (578d48f2), a dependent drawn good (DRAWS_GOOD_2, DRAWS_GOOD_3) and the dependent bearer of a support ancestry (BearerRegress). A dependent type in Lean, the axiom of dependent choice, or plain reliance is the ordinary entry."
 }

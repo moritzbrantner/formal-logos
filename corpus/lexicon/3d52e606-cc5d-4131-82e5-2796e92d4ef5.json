@@ -9,11 +9,17 @@
   "definition_ids": [
     "181bb18f-72a4-4cb1-b5c0-9a70f5af2bb5",
     "2a7f7142-70ae-4209-8266-9e0363cf0cb1",
+    "4433942e-aaf6-55a9-b777-66e55638103d",
     "506ea036-c6bf-4e2d-aee3-7b25bfcdfea6",
-    "ac8dbcaa-09d9-4f9e-9d19-995b38642f82"
+    "91414c1b-813a-4b1d-bab5-715394ccd0bc",
+    "ac8dbcaa-09d9-4f9e-9d19-995b38642f82",
+    "cc5be5e2-5a9d-4831-86c9-32dd91482f5b",
+    "cf4875cb-6baf-5bf5-8590-84a21777c66c",
+    "f7a59b10-d135-473d-ad09-4da23e6e99ec"
   ],
   "disambiguation_ids": [
+    "5921354b-51e6-5da3-8d8c-e9041840fd9f",
     "71d3bdb7-92cc-4023-b0ca-1739914628e4"
   ],
-  "note": "Receipt of esse at a moment (Receipt.ReceivesAt), read as passion, standing composition or a real relation to a principle (RECEIVES_ESSE_AT_1 to _3). Receipt of an input, signal or allocated stock in a model is the ordinary entry."
+  "note": "Noun of receive (base entry: reception, 79d4c8c0). Receipt of esse at a moment (Receipt.ReceivesAt) and its readings as passion, standing composition or a real relation (RECEIVES_ESSE_AT_1 to _3); esse or a perfection received in a principle or recipient (RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE); and the defined receipt models: forward illumination receipt (f7a59b10), source allocation in a balanced window (cc5be5e2) and the source-token channel (91414c1b). Bookkeeping arrival with no defined receipt reading is the ordinary entry."
 }

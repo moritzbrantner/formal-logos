@@ -8,6 +8,6 @@
     "depended",
     "depending"
   ],
-  "gloss": "To vary with or be conditioned by something: a function or profile depends on a value, a result depends on its premises, a check depends on its inputs.",
-  "technical_separation": "Functional, logical or practical dependence (phi depends on value, the proof depends on a premise, depending on the reading). A thing depending on another for its being, or by strict ground of existence, is the technical entry with the dependence senses."
+  "gloss": "To be conditioned by something in the logical or practical sense: a result depends on its premises, a check depends on its inputs, an answer depends on the reading.",
+  "technical_separation": "Logical or practical dependence of a result, check or answer on its inputs (the proof depends on a premise, depending on the reading). Dependence for being or by strict ground, and the controlled dependence of a favouring on a feature or value (DependsUnder, BECAUSE_OF_GOODNESS), are the technical entry."
 }

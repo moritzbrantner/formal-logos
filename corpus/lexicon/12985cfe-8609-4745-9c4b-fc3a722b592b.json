@@ -5,14 +5,25 @@
   "class": "technical",
   "forms": [
     "depends",
-    "depended"
+    "depended",
+    "depending"
   ],
   "definition_ids": [
+    "0c9a04bf-8233-5d2e-b1e3-d24845a9bf1e",
+    "45541b02-ec42-4bae-9d45-4c67d2902004",
     "5d9a94e0-d64b-53ca-b9cc-504735060e0a",
-    "bf26b9b2-41ed-55b0-9557-dae90ab9b81f"
+    "68fff412-65a9-45ad-941d-665703c64d1c",
+    "bcb40191-d34f-4958-9ac8-f6a7192c8191",
+    "bf26b9b2-41ed-55b0-9557-dae90ab9b81f",
+    "d421e2c9-4eb2-4bef-bb63-6c502c7732b4",
+    "d9716c00-9d36-4814-9ee5-456eb0bf7dce",
+    "da7e9520-18d1-4514-8490-186e7b29a56d"
   ],
   "disambiguation_ids": [
-    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb",
+    "6f18f12d-7256-539b-9b61-40219cd4af21",
+    "8430c7dc-2972-4f47-87a9-ce4676533cdf",
+    "a4b9e53e-d4d9-4f15-bc7f-e5fa913a96ea"
   ],
-  "note": "Verb of dependence, in the senses of the dependence entry: dependence for being and strict ground (DEPENDENCE_FOR_BEING_VERSUS_STRICT_GROUND). Functional dependence (phi depends on value), dependence of a result on its premises or a check on its inputs is the ordinary entry."
+  "note": "Verb of dependence (base entry: dependence), in its senses: dependence for being and strict ground, the Euthyphro, SCG I.22, per se necessary and Schaffer dependence senses. It also lists controlled dependence of a favouring profile on a feature (DependsUnder, as in 'phi depends on value') and the BECAUSE_OF_GOODNESS readings, which are defined senses, not ordinary uses. The dependence of a result on its premises, of a check on its inputs, or 'depending on the reading' is the ordinary entry."
 }
