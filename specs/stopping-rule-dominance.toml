@@ -1,0 +1,33 @@
+# #2315 slice 2 (owner decision #2315.Q1 A): the #750/#746 foundation
+# comparison under three declared stopping rules side by side, dominance
+# claimed only where every rule agrees. Analyst formulation, attribution
+# deferred. Builds on #2322 (TruthCore.Logic.ParetoDominance).
+[batch]
+vocab = "TruthCore.Logic.StoppingRuleDominance"
+results = "TruthCore.Results.Logic.StoppingRuleDominance"
+
+[[statement]]
+id = "Pareto dominance of explanatory foundations under three declared stopping rules"
+lean = "Certificate"
+paraphrase = "Over a #755 explanatory arena, an account's slice-1 profile (warranted coverage of fixed explananda, live unresolved questions, unsupported posits) is read with a declared stopping rule saying which posits raise no question. Slice 1's profile is the profile under the contingent-only rule. A matched extension strictly dominates under any rule whose verdict on old posits does not get worse in the extension; this holds for the contingent-only rule and for the rule that every posit raises a question unless a supplied predicate counts it intrinsically explained, and can fail for the rule that each account stops at posits meeting the criterion it states. In one finite arena with one contingent explanandum and four accounts (a necessary foundation labelled personal, one labelled impersonal, a brute contingent foundation, and declining), every fact counted warranted and supported and each foundation an admitted reason: under the contingent-only rule each necessary foundation dominates the brute one and declining, and brute and declining are incomparable; under the intrinsic rule with nothing intrinsic, necessary and brute, necessary and declining, brute and declining, and personal and impersonal are each incomparable (unresolved posits compared by set inclusion); with the necessary foundations counted intrinsic (which there stops exactly what the contingent-only rule stops) each dominates the brute one and declining, and brute and declining stay incomparable; under each account's own criterion, checked against the arena (necessary facts for the necessary foundations, terminal facts for the brute one), all three foundations have equal profiles and each dominates declining, while judged by the necessary foundations' criterion the brute one raises a question. The personal and impersonal foundations are never separated (no agency predicate). Of the two intrinsic readings computed, a necessary foundation dominates declining under all three rules only in the one counting it intrinsic, and dominates the brute foundation under all three rules in neither. Models are analyst interpretations; dominance is not truth, rival defeat or an epistemic reason."
+definitions = ["0d1a9e8f-9c28-4228-ac42-727c9e9251c3", "0862cbc2-9476-4e9c-8c60-4d4c5fe05e4b", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "f0fb4822-e1a2-4ecb-9c85-29f4486f4492", "eadaa441-e41a-41ef-ae79-c208865efe7f", "92bfafb7-b7c7-4998-8ec7-5eb397725b03", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "4669119e-8bb3-5586-8ecb-6b3eba599efe"]
+disambiguations = ["a61d3807-50e9-595e-9011-9123fd606a4b"]
+
+[[argument]]
+id = "Certify foundation dominance under three declared stopping rules"
+theorem = "certificate"
+premises = []
+conclusion = "Pareto dominance of explanatory foundations under three declared stopping rules"
+rule = "Inclusion arguments over the slice-1 profile with a rule-indexed unresolved criterion, and finite comparisons decided by computation"
+meaning = "The rule-1 identification and the monotonicity of the first two rules are one-step unfoldings. The substantive content is the rule-indexed matched extension, a countermodel showing the own-criterion rule can fail its monotonicity hypothesis, and the finite side-by-side comparison decided by computation, with the own criteria checked against the arena by #746's NecessaryFact and Terminal tests. The stopping rules, the intrinsic-explanation predicate and the stated criteria, and the warrant and support predicates are supplied inputs. No epistemic reason, rival defeat or root-route premise is established; the dominance-to-reason bridge stays open."
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+
+[[relation]]
+id = "Test by Certify foundation dominance under three declared stopping rules"
+label = "Test by Certify foundation dominance under three declared stopping rules"
+subject_kind = "result"
+subject_id = "Certify foundation dominance under three declared stopping rules"
+predicate = "tests"
+object_kind = "statement"
+object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+note = "Structural diagnostic by analogy only: rule 1 of the comparison parallels the contingent-only scope of 608a262d, but the arena represents no beings or existence facts, so 608a262d itself is not instantiated. Tests whether weight-free Pareto dominance gives a stopping-rule-independent comparative reason to prefer a foundation answering a contingent explanandum over a brute contingent stop: it does not, since the advantage holds under the contingent-only rule by construction, under the intrinsic rule only with intrinsic explanation granted (which there coincides with the contingent-only rule), and is parity under each account's own criterion. No support for or against 608a262d follows."

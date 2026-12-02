@@ -1,0 +1,9 @@
+{
+  "id": "0862cbc2-9476-4e9c-8c60-4d4c5fe05e4b",
+  "label": "Strict dominance of accounts under every declared stopping rule",
+  "term": "dominance under every declared stopping rule",
+  "definition": "DominatesUnderAll A a Warranted Supported rules Q U T holds when, for every stopping rule in the family, U's three-criterion profile (warranted coverage of Q, live unresolved questions under that rule, unsupported posits) strictly dominates T's. It is the robust comparison of #2315.Q1 A: dominance is claimed only where every declared rule agrees.",
+  "basis": "stipulative",
+  "note": "Analyst formulation for #2315 slice 2, attribution deferred. A family-wide dominance is still a comparison of profiles under supplied criteria and predicates; it is not truth, rival defeat or an epistemic reason (the bridge 4ec6dd89 stays open).",
+  "lean_declaration": "TruthCore.Logic.StoppingRuleDominance.DominatesUnderAll"
+}

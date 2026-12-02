@@ -1,0 +1,9 @@
+{
+  "id": "0d1a9e8f-9c28-4228-ac42-727c9e9251c3",
+  "label": "Live unresolved question of an account under a declared stopping rule",
+  "term": "live unresolved question under a stopping rule",
+  "definition": "unresolvedBy A a Warranted stop T is the set of posits r of account T that the stopping rule does not stop (¬ stop T r) and that T does not warrantedly explain at a (slice 1's WarrantedExplains standard). A stopping rule is an account-indexed predicate StopRule F := Set F → F → Prop. Three rules are declared: contingentOnly (only contingent posits raise questions; with it unresolvedBy is slice 1's unresolved, eadaa441), intrinsicOnly Intrinsic (every posit raises a question unless it satisfies a supplied predicate of being intrinsically explained) and ownCriterion crit (each account T stops at those of its posits that meet the stopping criterion crit T it states; the owner's 'own stated criterion' rule, which unlike the first two need not be monotone under extension).",
+  "basis": "stipulative",
+  "note": "Analyst formulation for #2315 slice 2 (owner decision #2315.Q1 A), attribution deferred. The rules are compared side by side; none is selected. Intrinsic and crit are supplied inputs (in the slice-2 arena crit is checked against the arena with #746's NecessaryFact and Terminal tests): whether any posit is in fact intrinsically explained is the #750 question, not decided here.",
+  "lean_declaration": "TruthCore.Logic.StoppingRuleDominance.unresolvedBy"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "d8516a89-c0e5-406d-851f-99e2eac385f4",
+  "label": "Pareto dominance of explanatory foundations under three declared stopping rules",
+  "paraphrase": "Over a #755 explanatory arena, an account's slice-1 profile (warranted coverage of fixed explananda, live unresolved questions, unsupported posits) is read with a declared stopping rule saying which posits raise no question. Slice 1's profile is the profile under the contingent-only rule. A matched extension strictly dominates under any rule whose verdict on old posits does not get worse in the extension; this holds for the contingent-only rule and for the rule that every posit raises a question unless a supplied predicate counts it intrinsically explained, and can fail for the rule that each account stops at posits meeting the criterion it states. In one finite arena with one contingent explanandum and four accounts (a necessary foundation labelled personal, one labelled impersonal, a brute contingent foundation, and declining), every fact counted warranted and supported and each foundation an admitted reason: under the contingent-only rule each necessary foundation dominates the brute one and declining, and brute and declining are incomparable; under the intrinsic rule with nothing intrinsic, necessary and brute, necessary and declining, brute and declining, and personal and impersonal are each incomparable (unresolved posits compared by set inclusion); with the necessary foundations counted intrinsic (which there stops exactly what the contingent-only rule stops) each dominates the brute one and declining, and brute and declining stay incomparable; under each account's own criterion, checked against the arena (necessary facts for the necessary foundations, terminal facts for the brute one), all three foundations have equal profiles and each dominates declining, while judged by the necessary foundations' criterion the brute one raises a question. The personal and impersonal foundations are never separated (no agency predicate). Of the two intrinsic readings computed, a necessary foundation dominates declining under all three rules only in the one counting it intrinsic, and dominates the brute foundation under all three rules in neither. Models are analyst interpretations; dominance is not truth, rival defeat or an epistemic reason.",
+  "lean_declaration": "TruthCore.Logic.StoppingRuleDominance.Certificate",
+  "definition_ids": [
+    "0d1a9e8f-9c28-4228-ac42-727c9e9251c3",
+    "0862cbc2-9476-4e9c-8c60-4d4c5fe05e4b",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "f0fb4822-e1a2-4ecb-9c85-29f4486f4492",
+    "eadaa441-e41a-41ef-ae79-c208865efe7f",
+    "92bfafb7-b7c7-4998-8ec7-5eb397725b03",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "4669119e-8bb3-5586-8ecb-6b3eba599efe"
+  ],
+  "disambiguation_ids": [
+    "a61d3807-50e9-595e-9011-9123fd606a4b"
+  ]
+}
