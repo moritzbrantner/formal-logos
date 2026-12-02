@@ -14,7 +14,8 @@
   "evidence": [
     "931e179d-6008-44f5-bc1b-77b16088aa81",
     "c436bc35-74a8-4e51-b114-40a52a9b90fc",
-    "PR-2322"
+    "PR-2322",
+    "PR-2331"
   ],
   "current_assessment": {
     "date": "2026-12-02",
@@ -26,10 +27,10 @@
     "assessment": "It does not separate foundations: necessary over brute holds under the contingent-only rule by construction, under the intrinsic rule only with intrinsic explanation granted (which in the arena coincides with the contingent-only rule), and is parity under each account's own checked criterion. Of the two intrinsic readings computed, only foundation over declining is robust, and only when the foundation is counted intrinsic. Pareto dominance therefore adds no rule-independent comparative support for answering a contingent explanandum by a foundation over a brute stop; the comparison bears on 608a262d by analogy only.",
     "next_test": "Give rule 2's intrinsic-explanation predicate an independent criterion (for example an essence fact that strictly and fully grounds the existence fact without being grounded by it, as in the #2316 borrowed-region analysis) so it no longer coincides with rule 1 by stipulation; research each rule's warrant and the bridge 4ec6dd89 from sources; add infinite or plural foundations once an arena can represent them.",
     "note": "docs/notes/epistemic-reasons-preconditions.md#foundations-compared-under-three-stopping-rules-2315-slice-2-2026-12-02",
-    "reviewed_revision": "8ee3364e3af978300896e4eef059a8fe59e8a151",
-    "review": "unreviewed",
-    "publication": "unpublished",
-    "evidence": "Draft; independent semantic challenge not yet run.",
+    "reviewed_revision": "a486efe9afc8890878d47c008c236dd5fc6796b1",
+    "review": "accepted_qualified",
+    "publication": "published",
+    "evidence": "PR #2331. Independent semantic challenge: first pass REPAIR (2 P1, 6 P2), repaired by re-encoding rule 3 as checked own criteria and narrowing claims; re-check ACCEPT with four P3s, applied in a486efe9a. Qualifications: finite analyst arena; two rule-2 readings only; source-based warrant research open.",
     "supersedes": "none"
   },
   "workers": [
@@ -38,7 +39,15 @@
       "provider": "anthropic",
       "model": "claude-opus-5-5",
       "effort": "high",
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "pr": "PR-2331"
+    },
+    {
+      "role": "review",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "date": "2026-12-02",
+      "pr": "PR-2331"
     }
   ]
 }
