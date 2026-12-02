@@ -1144,16 +1144,6 @@
  },
  {
   "kind": "argument",
-  "id": "bcc00761-8697-5103-b1ec-b10c991007c5",
-  "legacy_id": "APPROACH-TO-PRIMARY-FROM-DEGREE-MEASURE",
-  "label": "BEING_4 is graded by approach to a primary: the primary has BEING_4, and one…, from degree measure",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "4876dc46-bbcb-5daa-a669-1abfce58b2ef",
   "legacy_id": "PARTICIPATED-EXTERNAL-ESSE-CAUSE-BECOMING-BEING-CAUSE-2",
   "label": "Becoming being-CAUSE_2: whatever has being…, from Whatever has being by participation… and 1 more",
@@ -1214,28 +1204,6 @@
   "label": "Bridge premise: whatever a society…, from Whatever a teaching authority founded by a… and 1 more",
   "flags": [
    "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "846a7b31-ebc1-56af-ad25-cbf057b037f3",
-  "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA-VIA-MAXIME-ENS",
-  "label": "Catholicism is true: the Catholic Church is a teaching authority…, from prima via via maxime ens",
-  "flags": [
-   "from-legacy-id",
-   "truncated",
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "7ce8ad4e-e58c-5ec3-8f00-26e1d37f01ba",
-  "legacy_id": "CATHOLICISM-FROM-PRIMA-VIA-VIA-MAXIME-ENS-ADOPTED-POTENCY",
-  "label": "Catholicism is true: the Catholic Church is a…, from prima via via maxime ens adopted POTENCY_1",
-  "flags": [
-   "from-legacy-id",
-   "truncated",
-   "untagged-sense"
   ]
  },
  {
@@ -3088,16 +3056,6 @@
  },
  {
   "kind": "argument",
-  "id": "9d79a6e1-a121-59ef-9fd4-e6e01a7d3469",
-  "legacy_id": "QUARTA-VIA-HOMOGENEOUS-SCALE-GIVES-NO-CAUSE-OF-BEING",
-  "label": "Formal fact: a homogeneous scale of BEING_3 with a…, via homogeneous scale gives no cause of BEING_3",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "c4427e08-df8b-5a07-b7f0-36dfa6a52365",
   "legacy_id": "QUARTA-VIA-ORDER-READINGS-DO-NOT-YIELD-FIRST-BEING",
   "label": "Formal fact: a homogeneous scale of being, an order…, via order readings do not yield first being",
@@ -4244,15 +4202,6 @@
   "id": "bc03d6a8-b2d4-5a57-a61c-b62e37dc8ddf",
   "legacy_id": "NECESSARY-ROOT-ACTUALIST-K",
   "label": "Necessary-being node, actualist K…, from Some candidate is CONCRETE_6 and exists at… and 24 more",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "a5a1f99c-93b8-53a1-bf0d-a410ab600770",
-  "legacy_id": "NECESSARY-ROOT-BOX-K-STRENGTHENS-DE-DICTO-K",
-  "label": "Necessary-being node, de dicto K reading: there is an…, from Necessary-being node, possibilist K…",
   "flags": [
    "truncated"
   ]
@@ -8352,7 +8301,7 @@
   "kind": "argument",
   "id": "2a76d37d-1572-5f8c-b780-70dd555da539",
   "legacy_id": "GOD-MAXIMAL-FROM-PRIMARY-OF-BEING",
-  "label": "Whatever is GOD_4 is maximal in BEING_4, from primary of BEING_4",
+  "label": "Whatever is GOD_4 is maximal in BEING_UNIVOCITY_2, from primary of BEING_UNIVOCITY_2",
   "flags": [
    "from-legacy-id"
   ]
@@ -13390,15 +13339,6 @@
   "id": "2c0a42e2-62fa-57d7-9d0e-33d71507ab1b",
   "legacy_id": "ARIST-MET-1003A-BEING-QUA-BEING-A",
   "label": "Aristotle, Metaphysics IV.1, 1003a21-26: There is an inquiry into being qua being and its…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "claim",
-  "id": "4db31058-d927-5b0b-8b56-9b335488f15d",
-  "legacy_id": "ARIST-MET-1003A-BEING-SAID-PROS-HEN-A",
-  "label": "Aristotle, Metaphysics IV.2, 1003a33-b10: BEING_4 is said in many ways, but all in relation to one…",
   "flags": [
    "truncated"
   ]
@@ -28710,15 +28650,6 @@
  },
  {
   "kind": "claim",
-  "id": "30a26aaa-48af-554f-9755-9530eed84a86",
-  "legacy_id": "AQUINAS-ST-I-Q3-A5-AD2-APPROACH-ORDER-A",
-  "label": "Thomas Aquinas, Summa theologiae I q.3 a.5…: BEING_4 is graded by approach to a primary: the…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "claim",
   "id": "ec55910c-ae2c-5a37-bf5d-42ca350a4f34",
   "legacy_id": "AQUINAS-ST-I-Q3-A5-EVERY-GENUS-HAS-DIFFERENTIAE-A",
   "label": "Thomas Aquinas, Summa theologiae I q.3 a.5…: Every GENUS_1 has at least one differentia dividing it",
@@ -30535,15 +30466,6 @@
  },
  {
   "kind": "definition",
-  "id": "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
-  "legacy_id": "DEF-ACTUAL-CONCRETE-GROUND-ANCESTRY",
-  "label": "ACTUAL_CONCRETE_GROUND_1…: Over the #505/#510 Profile, ActualConcreteGround m w y x means that y is…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "definition",
   "id": "dd957a86-5209-5878-801f-048b9e24f5cf",
   "legacy_id": "DEF-CONTRASTIVE-WORLDVIEW-CASE",
   "label": "ACTUAL_TRUTH_2, inherited testimony and…: A Case separately records a Comparison, an actual true…",
@@ -31396,15 +31318,6 @@
   "id": "4b8fac5c-91f0-5e82-b095-9f4e96d1d6a9",
   "legacy_id": "DEF-BEING-AS-ENTITY",
   "label": "BEING_1, as the entity of a thing: BEING_1 in the sense in which a thing is a BEING_1: the entity…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "definition",
-  "id": "3c9fbe24-66c5-587e-9f7a-df0783510328",
-  "legacy_id": "DEF-BEING-UNIVOCAL",
-  "label": "BEING_3: 'BEING_3' said of everything with one and the same ratio, so that all beings fall on one…",
   "flags": [
    "truncated"
   ]
@@ -44019,15 +43932,6 @@
  },
  {
   "kind": "inference",
-  "id": "7580a5b3-68e7-598d-a614-d54d349ed1af",
-  "legacy_id": "INF-APPROACH-TO-PRIMARY-FROM-DEGREE-MEASURE",
-  "label": "BEING_4 is graded by approach to a primary: the primary has…, by Transport of strict order…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
   "id": "2c5ac471-0379-57e7-8132-7950091d6da1",
   "legacy_id": "INF-PARTICIPATED-EXTERNAL-ESSE-CAUSE-BECOMING-BEING-CAUSE-2",
   "label": "Becoming being-CAUSE_2: whatever has being by participation has…, by Universal instantiation and…",
@@ -47277,15 +47181,6 @@
   "id": "2805b77e-9081-53e2-83e0-9c81c604111f",
   "legacy_id": "INF-AQUINAS-ST-I-Q2-A3-BEING-IN-ACT-READING-FACTS",
   "label": "Formal fact: 'whatever is moved has a mover' together with 'every…, by Entailment-and-countermodel",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "4e450ba6-33d6-5924-85d4-e992f3b931e4",
-  "legacy_id": "INF-QUARTA-VIA-HOMOGENEOUS-SCALE-GIVES-NO-CAUSE-OF-BEING",
-  "label": "Formal fact: a homogeneous scale of BEING_3 with a greatest element does…, by Model-construction",
   "flags": [
    "truncated"
   ]
@@ -64433,15 +64328,6 @@
  },
  {
   "kind": "statement",
-  "id": "82286a91-a610-52d2-9f28-2cc459a75ac7",
-  "legacy_id": "STMT-BEING-GRADED-BY-APPROACH-TO-A-PRIMARY",
-  "label": "BEING_4 is graded by approach to a primary: the primary has BEING_4, and one thing is more a…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "5a679bdc-d833-5919-8650-bc5c3bcd703a",
   "legacy_id": "STMT-BODILY-PLACE-WOULD-DUPLICATE-BODIES",
   "label": "Because a bodily place would put two bodies in the same location, the three-dimensionality of…",
@@ -69592,15 +69478,6 @@
  },
  {
   "kind": "statement",
-  "id": "a3e0cd2b-94db-52b2-a187-da1377b22117",
-  "legacy_id": "STMT-HOMOGENEOUS-SCALE-GIVES-NO-CAUSE-OF-BEING",
-  "label": "Formal fact: a homogeneous scale of BEING_3 with a greatest element does not yield that the maximum…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "fc556abf-c949-53fa-9184-c9eccf910223",
   "legacy_id": "STMT-ORDER-READINGS-DO-NOT-YIELD-FIRST-BEING",
   "label": "Formal fact: a homogeneous scale of being, an order of being by approach to a primary with strict…",
@@ -73683,15 +73560,6 @@
  },
  {
   "kind": "statement",
-  "id": "89a4b3a6-c839-5599-b627-c55c2ba25b5f",
-  "legacy_id": "STMT-MAXIME-SENSES-EXHAUSTIVE",
-  "label": "Maxime ens is read as MAXIME_1, MAXIME_2 or MAXIME_3 in both quarta via uses",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "statement",
   "id": "c22b9a37-717e-5ee6-bd94-e040f4faec78",
   "legacy_id": "STMT-MCTAGGART-SUCCESSIVE-REPLY",
   "label": "McTaggart considers the reply that past, present and future are incompatible only simultaneously…",
@@ -74241,15 +74109,6 @@
   "id": "7f24ce4d-9d93-56dc-9bd6-2dd947c224e5",
   "legacy_id": "STMT-NECESSARY-ROOT-ACTUALIST-K",
   "label": "Necessary-being node, actualist K reading: there is an actual root n that is God, the one God, and…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "0efe7b16-bf54-51b8-9329-cf03b742ccfe",
-  "legacy_id": "STMT-NECESSARY-ROOT-DE-DICTO-K",
-  "label": "Necessary-being node, de dicto K reading: there is an actual root n that is God, the one God, and…",
   "flags": [
    "truncated"
   ]
@@ -78021,15 +77880,6 @@
   "label": "Something is continuous exactly when it is divisible into things that are themselves always…",
   "flags": [
    "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "55a94a55-234d-50e1-8fda-1429ed5d2d3d",
-  "legacy_id": "STMT-SOME-MAXIME-IN-ROUTE-SENSE",
-  "label": "Something is maxime ens in the route's reading of the existence use",
-  "flags": [
-   "untagged-sense"
   ]
  },
  {
@@ -84408,15 +84258,6 @@
  },
  {
   "kind": "result",
-  "id": "3db713b4-b048-5733-b887-f4f3a12e15c9",
-  "legacy_id": "AQUINAS-ST-I-Q2-A3-ONE-FIRST-MOVER-VIA-MAXIME-ENS",
-  "label": "There is at most one first mover moved by none, via maxime ens",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
   "id": "f2f3d880-51b5-5cb8-b9d5-ed7fc74d3ec3",
   "legacy_id": "AQUINAS-ST-I-Q2-A3-TERTIA-VIA-NECESSARY-BEING",
   "label": "Something is NECESSARY_3: some being cannot not-be, via necessary being",
@@ -84447,15 +84288,6 @@
   "id": "5cb4b73f-a7d8-5aa1-9443-49090dbc8aa7",
   "legacy_id": "CATHOLICISM-QUARTA-VIA-CLASSICAL-WITNESS",
   "label": "There is one and the same being that is God, is the only being to which the…, via classical witness",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
-  "id": "eede73f3-1c40-5be4-8571-249c65d7a326",
-  "legacy_id": "CATHOLICISM-STAGE1-VIA-MAXIME-ENS",
-  "label": "GOD_4 exists: there is something that is GOD_4, in the sense of the GOD_4 of…, via maxime ens",
   "flags": [
    "untagged-sense"
   ]

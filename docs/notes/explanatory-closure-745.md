@@ -201,3 +201,206 @@ would either show that an actually instantiated whole gives a full
 constitutive account of a particular individual's existence without
 borrowing that very actuality, or identify and trace an unreceived giver
 that actually supplies it. [Research attempt](../../corpus/attempts/96d76774-b7a1-4382-8993-11e5390ba473.json)
+
+## Can a constituted whole remove the bearer-actuality deficit? (2026-11-30)
+
+Continues [#1724](https://github.com/moritzbrantner/formal-logos/issues/1724),
+[#2305](https://github.com/moritzbrantner/formal-logos/pull/2305) and the
+[target-local handoff](https://github.com/moritzbrantner/formal-logos/issues/1724#issuecomment-7293858248).
+The scope is the same recipient's actual esse, not merely its capacity,
+operation or individuating arrangement. The new distinction is whether the
+whole's **own actual existence** is supplied in an account that legitimately
+treats its organizing power as native. Use the same mixed-token convention
+as ExistentialSelfActualization (`Sum B E` with a bearer map; nothing is
+imported from it), the exercise/enablement separation of
+JointGroups, and PowerExistenceBoundary's externally conserved native
+power source. The earlier conditional assessment of unrestricted
+`20babef7` is unchanged. Analyst formulation, attribution deferred.
+
+### A whole can have new powers without furnishing their bearer
+
+The strongest organized-whole rival need not deny real production. Grant
+the whole a native power not possessed by any constituent separately.
+Grant also that its exercise actually supplies the selected constituents,
+rather than merely constraining which may exist. Its activity can still
+depend on the actual constitution of the whole itself. If that constitution
+requires the very actuality of some of these constituents, their existence
+remains an input to that whole's productive availability. There is no
+inference from "none of the parts can do X alone" to "the whole cannot do X".
+The question is whether the new capacity accounts for its own actual bearer
+in the very respect being explained.
+
+For example, realized arrangements of individually nonfunctional parts
+can constitute an operating device. Its working arrangement is a positive
+explanation of the new capability, not a fictional added source. The actual
+parts and material configuration are independently available when we explain
+the device's operation. That explains a new capability, and on an explicit
+identity criterion may explain the existence of the device as a distinct
+composite. It does not show that an organization whose own realization
+requires those very actual parts gives their actuality without presupposing
+it. This is the difference between production or constitution of the
+whole and production of the concrete inputs of that constitution. A
+priority-monist account instead proposes that the whole is actual in its
+own right and the members are its differentiations. That is a serious
+different account, not excluded by the ordinary assembly comparison.
+
+The mixed account uses one existence token per bearer and distinct tokens
+for actual productive exercises. The latter need their bearer as a
+required member even if their productive contributor set is empty. A
+constitutive record can likewise use actual constituent existence as a
+required member without classifying the member as an efficient cause. The
+word "required" matters: the interpretation must warrant the chosen
+sufficient alternatives, and must not list idle or merely co-occurring
+facts as indispensable. Neither occurrence coherence nor modal covariance
+alone warrants this interpretation. We do not infer strict priority merely
+from co-actuality.
+
+### Typed diagnostic and separation
+
+The [scratch candidate](../../Scratch/q44-borrowed-supply/ConstitutiveSupply.lean)
+reuses `DerivativeJointPower.Trap` and its checked `trap_obstruction`.
+`mixedTrap` lifts a region D of received bearers to the existence and
+exercise tokens belonging to D. Assume no token in the region is a
+legitimate stop, every admitted existence alternative for a member of D
+requires some token in the region, and every exercise alternative (in D
+or not) has its own bearer's existence token among its members. Its
+conclusion is a Trap for `allMembers h`. The first two hypotheses are the
+two Trap clauses themselves, restricted to D-tokens and existence effects;
+the theorem adds only the exercise-to-own-bearer lift, so the open load is
+entirely in the existence-alternative hypothesis. "Actual" bearer is the
+intended interpretation of the bearer token, not part of the type:
+`mixedTrap` mentions no Profile or actuality.
+`noFullSupplyInCut` then excludes FullSupply of any selected bearer in D.
+The own-bearer premise need not exclude native productive powers, and no
+priority, well-foundedness or all-path termination condition enters the
+candidate. The hypothesis on existence alternatives is not established by
+adding a whole to D: a whole's independent existential availability would
+give a competing stop or an escaping alternative. This is a mixed-token
+application of the prior trap theorem, not a second independent warrant
+obtained by renaming that theorem.
+
+The matched finite rule test retains an outside seed r and a whole H that
+gives actuality to a and b. All four bearers and their native exercises
+have a stipulated all-present fixed assignment. An exercise requires its
+own bearer as enabler, with no productive contributor. One alternative for
+H has both a and b as required existence enablers. The ordinary
+contributor-only closure reaches every token, even with no supplied
+existence of a, b or H. Requiring all members in FullSupply reaches only r
+and its exercise. The all-present assignment still satisfies the mixed
+local equations. Add a genuinely sufficient rule from the exercise of r to
+H, keeping the previous constitutive rule as an alternative, and FullSupply
+reaches all eight tokens. This is an OR alternative, not a claim that H can
+exist independently of its parts while they are stipulated as indispensable
+to every realization. If their actuality really is indispensable, the added
+alternative needs independent justification. The two fixtures isolate the
+availability question rather than another prohibition on graph cycles.
+They do not model actual biological or metaphysical powers.
+
+The proposed `rootOrGap` further protects the bridge to the necessary
+foundation route. It is a mixed-token variant of the prior path lemmas
+`source_path_of_contributor_edges` and `full_supply_contributor_path`: it
+follows one mapped exercise contributor of each existence group, passes
+through an exercise's own-bearer member, and has a gap branch where no
+contributor is mapped. Given a mixed FullSupply certificate for x, that
+every existence stop is an ActualRoot, that no exercise is a stop, that
+every admitted existence group's effect is actual concrete, that every
+exercise group has its bearer's existence token as a member, and explicit
+excluded middle, it yields either RootAccess to x or an actual
+ground-ancestor b of x (possibly x) with an admitted existence group that
+has no mapped productive exercise contributor. This branch is a missing
+map for that group, not proof that b lacks every productive cause or that
+the rival is false. The two branches can coexist. It permits a genuine
+constitutive explanation without counting it as a cause of esse. Under
+the additional OPEN productive mapping for all admitted existence groups,
+`rootAccessOfMappedFullSupply` excludes the diagnostic branch. The
+mapping concerns at least one contributor exercise of each such group;
+it does not require every condition or constituent to be a cause.
+
+A genuinely nonproductive, independently existence-conveying global reason
+may be sufficient without any productive edge in the selected sense. The
+theorem treats two cases differently. Under the four `rootOrGap` hypotheses
+every token in a FullSupply certificate has an actual concrete subject (a
+stop is an ActualRoot, an existence effect is actual concrete, an exercise
+needs its bearer's existence token), so a group with a nonconcrete member
+cannot occur in the certificate: a nonconcrete reason is excluded by
+construction and lands on neither branch. A concrete but nonproductive
+reason can occur: an admitted existence group whose members are only
+existence enablers (for example a single actual-root stop) has no
+contributor, so it is supplied and lands on the gap branch as an unmapped
+existence group. The gap branch therefore retains concrete nonproductive
+accounts; it records a missing productive map, not their failure. Either
+kind of reason needs its own
+existential-import justification (reuse the common-omission test of
+PriorityOmission and the intrinsic-existence-reason investigation).
+The mixed-token carrier intentionally does not encode abstract laws as
+concrete bearers. This limitation precludes treating failure of the mapping
+as a general refutation of such an account. If a necessary concrete whole
+itself has independently available existence and supplies the selected
+dependent, it can satisfy the relative source conclusion; the question of
+its own adequate intrinsic reason remains separate.
+
+### Connection, warrant and next test
+
+The philosophical separation of exercise from enablement, not the Lean,
+gives positive warrant for accounting for actuality inputs separately from
+the native powers that act through them; the scratch theorems supply none.
+That warrant is strongest when one can independently identify the
+operative contributors and the realization conditions of the actual
+whole. It supports excluding an incomplete productive account that uses
+such input without accounting for it. It does not prove that every
+adequate existential explanation must admit inductive FullSupply: the
+coinductive rival can take jointly obtaining activity or a necessary
+realization as primitive or propose a nonproductive intrinsic reason.
+A foundation account also owes that latter kind of warrant for its own
+existence at the enlarged total-actuality scope. A merely consistent
+populated model supplies no adjudication of this dispute. Independent
+actuality of one source is not inferred from uniqueness of a solution,
+strict priority, or the absence of a particular constituent.
+
+If the productive path is validated, the existing
+`ClosedEsseSource.sourceOfAccess` on `esseCauseGraph p` yields one
+actual identity-esse root with `457698e4` and explicit excluded middle.
+Root access for *every* actual bearer, not just this x, feeds
+`ConcreteRootAccess.closedOfAccess` / `4f4fab04` (finite root access implies CCR) to `20babef7`, then
+`c6d92415` to `c35b1a5c` with its remaining premises. On a
+world-relative concrete grounding profile, one actual root plus the
+existing contingent-grounding premise and excluded middle suffices for
+`b19ffd92`; the selected-cone restriction can suffice for that same
+ancestor, but needs the local composition from the handoff checked.
+Cross-world support coverage `df42581f` remains needed for this option
+toward `0bdcf366`. No identity between the q3a4 and world-relative
+relations, universal scope extension or same-source God bridge is
+asserted. #2304's necessary diagonal route remains a separate alternative.
+
+The next discriminating test is to identify a real, actual constituent or
+exercise required by the strongest proposed global constitution of a
+particular bearer, and determine whether its actuality is supplied
+independently or merely assumed. If the proposed whole is primitive,
+test its existentially importing nature on the same adequacy standard
+used for the simple underived source. If an actual productive stop is
+proposed, validate its non-reception using the existing reception
+interfaces, e.g. `74231a5c` with actual identity-esse and its four open
+premises, rather than identify a native power with underived being.
+An adequately warranted nonproductive global import would reopen the
+productive preference at the wider explanatory scope; a demonstrated
+unreceived actual giver with a genuine exercise strengthens the local
+productive route. The previously reviewed modest conditional preference
+and unrestricted CCR's open status are retained.
+
+**Validation boundary.** Python structural diagnostics executed: matched
+whole controls; 65,536 subsets of sixteen singleton contributor/enabler
+alternatives in a two-bearer cut with one outside seed and native exercises;
+24,000 selected-target comparisons (10,680 supplied) over all 64
+three-bearer distinct-edge relations and five possible existence records
+per bearer (none, one other bearer enabler, or one other bearer exercise
+contributor). All passed. These are bounded positive-rule closure
+diagnostics, not proof certificates or metaphysical models; the 65,536-case
+enumeration checks exactly the existence-alternative pattern that the Lean
+`mixedTrap` now proves, so it is only a sanity check. Reproduce with
+`python3 Scratch/q44-borrowed-supply/check_constitutive_supply.py`.
+The unregistered Lean candidate elaborates without errors or `sorry`
+(2026-12-02, `python3 scripts/worker_env.py -- lake env lean Scratch/q44-borrowed-supply/ConstitutiveSupply.lean`;
+the first elaboration needed one repair in `rootOrGap`, where the goal's
+`(allMembers h).effect g` is now restated as `h.effect g` before the case
+split). It stays scratch: no corpus proposition, result registration,
+Comparator certificate or frontier change is claimed. [Attempt](../../corpus/attempts/9126a7a1-b64a-4ce0-8a14-273882243384.json).

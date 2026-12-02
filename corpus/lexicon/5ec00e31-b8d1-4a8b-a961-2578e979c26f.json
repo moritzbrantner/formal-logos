@@ -3,5 +3,6 @@
   "label": "dependent (ordinary)",
   "lemma": "dependent",
   "class": "ordinary",
-  "gloss": "Relying on another, or a dependent type in Lean."
+  "gloss": "A dependent type or function in Lean, the axiom of dependent choice, or one workflow step depending on another.",
+  "technical_separation": "Only Lean dependent types and functions, dependent choice, and workflow ordering. Dependent beings (including the source glossary's plain 'x depends on y', 578d48f2), dependence for being or by strict ground, a dependent node of a structural dependency graph, a dependent drawn good and a dependent bearer of a support ancestry are the technical entry."
 }

@@ -3,5 +3,6 @@
   "label": "favouring (ordinary)",
   "lemma": "favouring",
   "class": "ordinary",
-  "gloss": "Supporting one option over another."
+  "gloss": "Tilting a rule, encoding or comparison toward one option by construction (a stopping rule favouring necessary foundations).",
+  "technical_separation": "Only a built-in tilt of a rule, encoding or comparison toward one option. A fact or reason counting in favour of an outcome (the favouring frame), and a bearer's favouring and its standard, are the technical entry."
 }
