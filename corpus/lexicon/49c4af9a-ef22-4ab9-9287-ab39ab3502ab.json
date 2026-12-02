@@ -7,7 +7,11 @@
     "actualizations"
   ],
   "definition_ids": [
-    "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
+    "ea1904bc-bdfa-4835-a4a7-8545c5221e2e"
   ],
-  "note": "Reduction from potency to act, as in MOTION_1 (to move is to educe something from potency to act)."
+  "disambiguation_ids": [
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
+  ],
+  "note": "Reduction from potency to act, as in MOTION_1 (to move is to educe something from potency to act), or present holding in act (MOTION_3); the MOTION disambiguation is listed."
 }

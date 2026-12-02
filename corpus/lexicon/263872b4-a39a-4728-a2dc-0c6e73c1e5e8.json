@@ -1,0 +1,15 @@
+{
+  "id": "263872b4-a39a-4728-a2dc-0c6e73c1e5e8",
+  "label": "favouring (technical)",
+  "lemma": "favouring",
+  "class": "technical",
+  "definition_ids": [
+    "b2eab05f-01b6-4ec8-a367-5cb6702a18f3",
+    "e14aa0f0-6271-42a2-9762-52a8285c3180",
+    "f2772e30-1d85-5063-8f4d-96fbd97a10a8"
+  ],
+  "disambiguation_ids": [
+    "da16b898-110d-457b-81fb-b987f55f07c3"
+  ],
+  "note": "A bearer's favouring as formalized: the favouring frame (favours w r f g) and its standard, the value ranking (STANDARD_OF_FAVOURING_1) or the end-realization ordering (STANDARD_OF_FAVOURING_2). Plain preference for one option, or evidence favouring a hypothesis, is the ordinary entry."
+}

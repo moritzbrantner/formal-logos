@@ -1,0 +1,13 @@
+{
+  "id": "e47cdbd2-6889-4eac-a3ad-d476f07164ab",
+  "label": "depend (ordinary)",
+  "lemma": "depend",
+  "class": "ordinary",
+  "forms": [
+    "depends",
+    "depended",
+    "depending"
+  ],
+  "gloss": "To vary with or be conditioned by something: a function or profile depends on a value, a result depends on its premises, a check depends on its inputs.",
+  "technical_separation": "Functional, logical or practical dependence (phi depends on value, the proof depends on a premise, depending on the reading). A thing depending on another for its being, or by strict ground of existence, is the technical entry with the dependence senses."
+}

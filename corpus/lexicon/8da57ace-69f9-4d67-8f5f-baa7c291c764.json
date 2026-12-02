@@ -3,5 +3,11 @@
   "label": "withhold (ordinary)",
   "lemma": "withhold",
   "class": "ordinary",
-  "gloss": "To refrain from asserting or granting."
+  "forms": [
+    "withholds",
+    "withheld",
+    "withholding"
+  ],
+  "gloss": "To refrain from asserting or granting.",
+  "technical_separation": "Withholding assent, belief, judgment or an assertion (an agnostic withholds belief), or holding back a record. A giver's not giving a thing being, at its choice cell or at an accessible world, is the technical entry with the WITHHOLD senses."
 }

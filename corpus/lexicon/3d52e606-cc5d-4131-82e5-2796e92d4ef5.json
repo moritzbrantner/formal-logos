@@ -1,0 +1,19 @@
+{
+  "id": "3d52e606-cc5d-4131-82e5-2796e92d4ef5",
+  "label": "receipt (technical)",
+  "lemma": "receipt",
+  "class": "technical",
+  "forms": [
+    "receipts"
+  ],
+  "definition_ids": [
+    "181bb18f-72a4-4cb1-b5c0-9a70f5af2bb5",
+    "2a7f7142-70ae-4209-8266-9e0363cf0cb1",
+    "506ea036-c6bf-4e2d-aee3-7b25bfcdfea6",
+    "ac8dbcaa-09d9-4f9e-9d19-995b38642f82"
+  ],
+  "disambiguation_ids": [
+    "71d3bdb7-92cc-4023-b0ca-1739914628e4"
+  ],
+  "note": "Receipt of esse at a moment (Receipt.ReceivesAt), read as passion, standing composition or a real relation to a principle (RECEIVES_ESSE_AT_1 to _3). Receipt of an input, signal or allocated stock in a model is the ordinary entry."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2200775b-0937-4920-bc5b-c7a1c7c59cce",
+  "label": "withhold (technical)",
+  "lemma": "withhold",
+  "class": "technical",
+  "forms": [
+    "withholds",
+    "withheld",
+    "withholding"
+  ],
+  "definition_ids": [
+    "0772c968-5bd0-412f-ab83-cfc4f6bcc9c8",
+    "dba7c7df-b469-47e5-8130-1a6641e326b7"
+  ],
+  "disambiguation_ids": [
+    "419a65c2-f095-44c9-8459-06e72c77fbcd"
+  ],
+  "note": "Withholding giving (WITHHOLD): the root's choice cell maps to a world where it does not give x being (WITHHOLD_1), or at some accessible world the giver exists and does not give x being (WITHHOLD_2). Withholding assent or an assertion is the ordinary entry."
+}

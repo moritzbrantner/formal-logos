@@ -1,0 +1,21 @@
+{
+  "id": "29a13e6a-178f-4927-9f64-40e6d8fd9a6a",
+  "label": "give (technical)",
+  "lemma": "give",
+  "class": "technical",
+  "forms": [
+    "gives",
+    "gave",
+    "given"
+  ],
+  "definition_ids": [
+    "3fd6bddb-f10c-4df4-8694-3eb5e7c28617",
+    "582f44c3-7778-4806-b385-e1eff852ac5e",
+    "bace3032-dfa4-4193-9408-30f584e6fe6d"
+  ],
+  "disambiguation_ids": [
+    "8b3d47bc-7fee-4936-99ad-6561aedc657a",
+    "f5dda05f-ba3c-4fdf-82a3-e4803c24ddb5"
+  ],
+  "note": "Giving being: y gives x being in a world, by a power (GivesBy) or by an owned rational power (WILL_CAPACITY_VERSUS_WILLED_GIVING_3), and the power to give, withhold or corrupt x's being (POWER_OVER_ESSE_1); their disambiguations are listed. Withholding giving is the withhold entry. A premise or step that gives a consequence is the ordinary entry."
+}

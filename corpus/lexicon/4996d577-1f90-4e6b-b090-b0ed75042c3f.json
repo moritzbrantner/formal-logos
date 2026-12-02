@@ -1,0 +1,14 @@
+{
+  "id": "4996d577-1f90-4e6b-b090-b0ed75042c3f",
+  "label": "dependent (technical)",
+  "lemma": "dependent",
+  "class": "technical",
+  "definition_ids": [
+    "5d9a94e0-d64b-53ca-b9cc-504735060e0a",
+    "bf26b9b2-41ed-55b0-9557-dae90ab9b81f"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ],
+  "note": "Adjective of dependence, in the senses of the dependence entry: dependence for being and strict ground (DEPENDENCE_FOR_BEING_VERSUS_STRICT_GROUND). A dependent type in Lean, or plain reliance, is the ordinary entry."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "4d23309b-113b-4ff9-9f86-08d289840553",
+  "label": "receipt (ordinary)",
+  "lemma": "receipt",
+  "class": "ordinary",
+  "forms": [
+    "receipts"
+  ],
+  "gloss": "The arrival or taking in of an input, signal, message or allocated stock, as in a ledger or a signal model.",
+  "technical_separation": "Receipt of an input, signal or stock in a model or ledger (selected receipts, signal receipt). A principle's receiving a thing's act of being at a moment is the technical entry with the RECEIVES_ESSE_AT senses."
+}

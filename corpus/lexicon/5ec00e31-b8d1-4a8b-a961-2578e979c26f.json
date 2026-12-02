@@ -3,5 +3,6 @@
   "label": "dependent (ordinary)",
   "lemma": "dependent",
   "class": "ordinary",
-  "gloss": "Relying on another, or a dependent type in Lean."
+  "gloss": "Relying on another, or a dependent type in Lean.",
+  "technical_separation": "Relying on something in the plain sense, a dependent type or dependent function in Lean, or a node downstream of another in a graph. Dependence for being and strict ground of existence is the technical entry with the dependence senses."
 }
