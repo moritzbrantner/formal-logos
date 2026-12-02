@@ -4,6 +4,13 @@
   "lemma": "desirable",
   "class": "technical",
   "definition_ids": [
-    "661ad6ef-309b-5334-b770-bfbf173a6784"
-  ]
+    "661ad6ef-309b-5334-b770-bfbf173a6784",
+    "9029a7bf-ecb7-474b-a17b-d2673b3c55f8",
+    "ba4702f1-551f-475a-985b-af811df6a1d9",
+    "e63157b3-b44d-42f0-8325-a22fdfa7e4ed"
+  ],
+  "disambiguation_ids": [
+    "b7c917bd-66f8-4c60-b1a6-395ead48f06d"
+  ],
+  "note": "q.5's appetibile parameter DesirableIn (DEF-DESIRABLE-IN-A-PERFECTION), and the three DESIRABLE readings of it: the bare parameter, as DesirableIn is encoded (DESIRABLE_1); as having the perfection, with the has-presupposition (DESIRABLE_2); and for the bearer (DESIRABLE_3)."
 }
