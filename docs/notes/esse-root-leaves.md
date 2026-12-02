@@ -86,7 +86,7 @@ Consumer arguments (all verified) and the instances their Solutions use:
 | Consumer (result, theorem) | Leaves | Instance used in the proof |
 | --- | --- | --- |
 | `c8002f3e` (`f2ca811c`, `nothingElseReachesPrimary`), concluding strict primacy `dd732014` | `29e71e43`, `7de89edb`, `1304b462`, `e2462fa8` (with `612078bf`, `fd2c8710`) | `29e71e43` and `7de89edb` at every x ≠ p; `1304b462` (contraposed) and `e2462fa8` at the supplied primary p only |
-| `bcc00761` (`0000c819`, `approachToPrimaryFromDegreeMeasure`), concluding `82286a91` | `38cf20d9`, `331f4751`, `e462cf2f` (with `dd732014`, `c11369aa`, excluded middle) | All at one respect, instantiated at `esse` (`82286a91` is BEING_4). `e462cf2f` is used once, to get a bearer and then `InAct p esse` |
+| `bcc00761` (`0000c819`, `approachToPrimaryFromDegreeMeasure`), concluding `82286a91` | `38cf20d9`, `331f4751`, `e462cf2f` (with `dd732014`, `c11369aa`, excluded middle) | All at one respect, instantiated at `esse` (`82286a91` is BEING_UNIVOCITY_2). `e462cf2f` is used once, to get a bearer and then `InAct p esse` |
 | `985d9280` (`f3e50c70`, `existingInActAtFromEleaticPower`), concluding `0436de86` | `ae68972c`, `0a7896e7` (with `7067553d`) | Universal over existents at w |
 | `57f22435` (`69c40b27`, `esseCauseGroundViaDistinctDependence`), concluding `cb1cdea9` | `2068f91c`, `82eeeb3c` (with `c99f9d23`, `a8298fbd`) | At each distinct esse-cause c of an actual concretum x |
 | `563414ac` (`04066382`, `inhabitedFromFloorActivity`), concluding `56f68b40` | `54b0131b` | At the bearer of the witnessed thought episode |
@@ -293,7 +293,7 @@ other findings:
 | `563414ac`: A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE_1/_2 | **Not an equivocation.** The two senses are different propositions (premise and conclusion), and the argument derives the second from the first through explicit premises. CONCRETE_AND_ABSTRACT_3/_6 are reported bridged. |
 | `915ad35a` (a derivation of `cb1cdea9`): WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1/_2 | **Over-link.** Sense 1 enters only through the argument's own `definition_ids`; sense 2 through `2e248016`. |
 | Off-route consumers `0a26eff0` (RECEPTION_OF_ESSE_1/_3), `95c04a6d` (HAVING_EVERY_PERFECTION_1/_2), `fd940c01` (MAXIMAL_4/5/6, MORE_AND_LESS_IN_BEING_2/3), `bf5f323d` (CONCRETE_AND_ABSTRACT_3/_6) | Not on these six routes; not classified here. |
-| `bcc00761`, `8eab5889`, `18fe3293`: BEING_4 (label said BEING_2 before #2221) "no distinct Lean declaration" | A sense label without a distinct type (P2). |
+| `bcc00761`, `8eab5889`, `18fe3293`: BEING_UNIVOCITY_2 (label said BEING_2 before #2221) "no distinct Lean declaration" | A sense label without a distinct type (P2). |
 
 Findings the tool cannot see, because each runs through one Lean type or one
 link:

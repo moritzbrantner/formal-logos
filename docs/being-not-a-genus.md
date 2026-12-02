@@ -243,7 +243,7 @@ the already recorded synonymy gap would not meet that obligation.
 ## Subject focal-role candidate (2026-11-09)
 
 `TruthCore.Causality.SubjectFocalRoles` tests one **analyst candidate**, with
-attribution deferred. It does not complete `BEING_4` or identify Aristotle's
+attribution deferred. It does not complete `BEING_UNIVOCITY_2` or identify Aristotle's
 substance focality with Aquinas' divine causal analogy. The existing order-only
 controls are reused, not relabelled as interpretations of diverse rationes.
 `Categories.PrimarySubstanceBySubjectRelationsReading` deliberately leaves
@@ -312,10 +312,10 @@ than the center as an accident.
 Claim/type self-sweep: role diversity is conditional on the explicit body;
 the joint controls are constructive finite evaluations; the bridge is an
 instance of the original causal interface at `HasBeing` and Unit esse. They
-establish neither full BEING_4 compatibility nor a source interpretation, premise
+establish neither full BEING_UNIVOCITY_2 compatibility nor a source interpretation, premise
 truth, divine uniqueness, uncausedness or the Catholicism root. Source findings
 at 993b and their rejected interpretations above are retained. The original
-BEING_4 declaration allowance stays open. The new candidate has its own
+BEING_UNIVOCITY_2 declaration allowance stays open. The new candidate has its own
 stipulative definitions, not a replacement binding for the original definition.
 
 Next discriminating cell: interpret a further focal account such as privation

@@ -3,7 +3,7 @@ public import TruthCore.Models.Order
 public import TruthCore.Latin.Aquinas.SummaTheologiae.PrimaPars.Question2.Article3QuartaViaOrder
 
 /-! Analyst subject/accident candidate, attribution deferred. This is neither the
-full BEING_4 interpretation nor a historical reconstruction of pros hen.
+full BEING_UNIVOCITY_2 interpretation nor a historical reconstruction of pros hen.
 The primary account is Substance x; the secondary account explicitly mentions
 an existing substance as subject. Distinct extensions do not encode all rationes.
 Inheres is primitive subject dependence, not efficient production. -/
@@ -101,7 +101,7 @@ end Control
 
 /-- One joint finite control certificate. Each row fixes carrier, world,
 substance, existence, subjects and secondary extensions unless its changed
-parameter is explicitly named. It does not assert full BEING_4 compatibility. -/
+parameter is explicitly named. It does not assert full BEING_UNIVOCITY_2 compatibility. -/
 def Controls : Prop :=
   SubjectFocalReading Control.existsAt Control.substance Control.common ∧
   (Account Control.substance Control.common .primary 0 ∧

@@ -15,8 +15,8 @@
       "sense_definition_id": "283c7d89-9f77-41b3-9370-866108af90f7",
       "outcome": "model-witnessed",
       "conditions": "SubjectFocalReading existsAt substance common, CreatureSubjectBridge, CommonCenter at 0. Controls proves OrderedToPrimaryAsCauseReading for subjectCause and its negation for noCause; efficient content is supplied independently by the named assignment.",
-      "scope": "Same Control.B (four named individuals) individuals, one implicit world, existence, substance, common inherence, HasBeing, Creature and primary 0. Only CausesIn changes between the two assignments. This tests a candidate instance of the exact interface, not full sourced BEING_4.",
-      "coverage": "Only primary substance and secondary subject-dependent accident accounts. No claim to all focal roles or all BEING_4 meanings.",
+      "scope": "Same Control.B (four named individuals) individuals, one implicit world, existence, substance, common inherence, HasBeing, Creature and primary 0. Only CausesIn changes between the two assignments. This tests a candidate instance of the exact interface, not full sourced BEING_UNIVOCITY_2.",
+      "coverage": "Only primary substance and secondary subject-dependent accident accounts. No claim to all focal roles or all BEING_UNIVOCITY_2 meanings.",
       "exclusivity": "The two candidate accounts are disjoint by endpoint constraints, as roleDiversity proves; this does not select a historical reading or exclude rival frameworks.",
       "witness": "Control.common edges 2->0 and 3->0; subjects 0 and 1, accidents 2 and 3. Control.subjectCause satisfies and noCause violates the interface in the SAME nonempty interpretation.",
       "next_step": "Test whether the subject-to-efficient-cause translation is philosophically applicable to this same dependence, and separately whether all intended creatures can be secondary subjects."
@@ -31,14 +31,14 @@
       "coverage": "Only the selected two-role analyst interpretation; partial and total degree assignments are finite tests, not exhaustive approaches or all focal senses.",
       "exclusivity": "Assignments select their explicit parameter values. They do not force exclusive philosophical readings or assert a univocal scalar ontology.",
       "witness": "Controls: partialNear 2=(true,false) and partialNear 0=(false,true); totalNear assigns 0,1,2,3 to the four named individuals. With totalNear fixed, totalMore is its strict comparison, noMore is empty. Both role accounts remain populated.",
-      "next_step": "Supply a nonstipulative approach interpretation/calibration for the same intended full BEING_4 meaning; neither arbitrary finite grading nor subject dependence provides it."
+      "next_step": "Supply a nonstipulative approach interpretation/calibration for the same intended full BEING_UNIVOCITY_2 meaning; neither arbitrary finite grading nor subject dependence provides it."
     },
     {
       "target_statement_id": "30a8373c-5188-581b-b746-e319d71311e4",
       "rival_statement_id": "c5368cf0-f017-4fc7-8a09-989995a329f3",
       "sense_definition_id": "954583f0-97f4-5f94-8fce-9e52ea267929",
       "outcome": "unresolved",
-      "conditions": "The closed controls interpret only the new analyst subject/accident body. No theorem binds full BEING_4 to this candidate.",
+      "conditions": "The closed controls interpret only the new analyst subject/accident body. No theorem binds full BEING_UNIVOCITY_2 to this candidate.",
       "scope": "Original diverse-rationes, substance-focal and God/creature source meanings kept distinct. Missing mappings are not model compatibility or countermodels to the original definition.",
       "coverage": "No full source-meaning coverage supplied.",
       "exclusivity": "No intended-reading selection supplied.",
