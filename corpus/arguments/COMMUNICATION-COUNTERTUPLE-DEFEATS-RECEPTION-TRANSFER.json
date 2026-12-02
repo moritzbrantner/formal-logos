@@ -24,6 +24,13 @@
       "term": "RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE",
       "from": "2e25535a-ec7f-4bff-b9b4-519a6d18786d",
       "to": "d2775c6d-664f-42b5-b583-a3580bc8daf7",
+      "statement_id": "fa965377-16bf-58f5-8a42-faee24fc45e4",
+      "role": "premise"
+    },
+    {
+      "term": "RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE",
+      "from": "2e25535a-ec7f-4bff-b9b4-519a6d18786d",
+      "to": "d2775c6d-664f-42b5-b583-a3580bc8daf7",
       "statement_id": "4fd3bd81-1c24-5894-b701-c658239a6f52",
       "role": "conclusion"
     }

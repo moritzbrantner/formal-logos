@@ -154,15 +154,15 @@ Before, the carrier's allowlist entries were the only marker that these argument
 **Delivered in #2253 (2026-12-02).**
 - `Frame.Received` is tagged with RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_1 (`lean_parameters`). The Frame's own definition (`cd5ae150`) states that `Received` is the existing `EsseReceivedIn` relation, read one state at a time. It is therefore sense 1, not a new sense.
 - `Frame.Communicates` is registered as the new sense RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_6, with its own definition (`897be08d`).
-  - It is neither reception in a potency (sense 1) nor an external efficient cause of esse (sense 2).
-  - The seven statements whose types reach it now link that definition: `UnitedCommunication`, `SameSenseTransfer`, `FurtherInterpretation`, `SameSenseTransferFails`, `TransferFork`, `Controls` and `IdentityScopeControl`.
+  - Its meaning is distinct from reception in a potency (sense 1) and from an external efficient cause of esse (sense 2). Whether a communication of the soul's esse also is such a reception is the open `SameSenseTransfer`.
+  - The seven statements whose types reach it now link that definition: `UnitedCommunication`, `SameSenseTransfer`, `FurtherInterpretation`, `SameSenseTransferFails`, `TransferFork`, `Controls` and `IdentityScopeControl`. `UnitedCommunication` never states `Received`, so its old over-link to sense 1 is dropped (the same over-link on `SelectedUnion` and `CommunicatedActIsSoulEsse` involves no sense 6 and is left as it is).
 - Computed mixing: of the 13 fork arguments, five then use senses 1 and 6 together. Each gets an honest bridge or a control flag, and the allowlist does not grow:
   - `855311f3` passes from communication to reception through the open bridge `SameSenseTransfer` (`90bf4b29`), whose docstring says it is that interpretive bridge. It is declared as a premise bridge.
-  - `24c24419` derives the failure of that transfer. Following the owner decision of 2026-11-08, its conclusion `SameSenseTransferFails` is declared as the bridge, with role `conclusion`. The argument relates the two senses only negatively and passes from neither to the other.
-  - `7a264b6b` derives the transfer fork (`TransferFork`): either the transfer holds or a countertuple exists. Its conclusion is declared as the bridge in the same way.
+  - `24c24419` derives the failure of that transfer. Its countertuple premise `FurtherInterpretation`, which uses both senses, is declared as its own bridge, and following the owner decision of 2026-11-08 its conclusion `SameSenseTransferFails` is declared with role `conclusion`. The argument relates the two senses only negatively, passes from neither to the other, and neither bridge asserts an inclusion.
+  - `7a264b6b` derives the transfer fork (`TransferFork`): either the transfer holds or a countertuple exists. Its conclusion is declared as the bridge in the same way. The fork is only a case split resting on excluded middle: it licenses no passage and asserts no inclusion.
   - `c8076d32` and `42ba31ab` are premise-free finite controls, flagged `sense_mixing_control: true`.
   - The other eight arguments do not reach `Communicates` and still use sense 1 alone.
-- `Critic.TruthApt` is tagged TRUTH_APT_1. It fills O'Connor's `TruthApt` binder in `MoralStatementsLackTruthValueReading` and `LackingTruthValueExcludesTruthReading` through `StrictTruthlessPolicy`, and that binder is already tagged TRUTH_APT_1.
+- `Critic.TruthApt` is tagged TRUTH_APT_1. It fills O'Connor's `TruthApt` binders through `StrictTruthlessPolicy`: the binder of `MoralStatementsLackTruthValueReading` is already tagged TRUTH_APT_1, and `LackingTruthValueExcludesTruthReading` is that sense's own declaration.
 - `Critic.Holds` stays untagged. It fills a binder whose statement reads TRUE_4, but `OwnTruePremise` speaks only of truth "under the critic's own interpretation", so its TRUE sense is not settled. An untagged parameter is unknown, not "no sense".
 - The evil-objection arguments' computed mixing is unchanged: senses 2–4 of EVIL_DISAPPROVAL_AND_INTERNAL_OBJECTION, on the legacy allowlist. Tags add no definition links.
 

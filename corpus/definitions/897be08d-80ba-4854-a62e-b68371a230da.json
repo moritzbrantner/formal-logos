@@ -1,9 +1,9 @@
 {
   "id": "897be08d-80ba-4854-a62e-b68371a230da",
-  "label": "Communication of an act from the soul to a bodily recipient in a selected state",
+  "label": "Communication of an act from the soul to a bodily recipient in a state",
   "term": "communication of the soul's act to the body",
   "definition": "Frame.Communicates s x e r: in state s, the bearer x (a soul role) communicates the act e to the principle r (a bodily-recipient role). It is a field of the state-indexed EsseReceptionDefinitionFork.Frame, independent of Received (canonical reception, EsseReceivedIn one state at a time) and of Unites. That communication of the soul's own esse to the united body counts as canonical reception is the open interpretive bridge SameSenseTransfer, not part of this meaning.",
   "basis": "stipulative",
-  "note": "Analyst reading of the united soul/body reception objection (#2242 slice 1 inventory, #2253): the communication contrasted with reception in the RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE record. It is neither reception in a potency (sense 1) nor an external efficient cause of esse (sense 2); a sourced reading of Aquinas's 'communicat esse' would replace this stipulation.",
+  "note": "Analyst reading of the united soul/body reception objection (#2242 slice 1 inventory, #2253): the communication contrasted with reception in the RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE record. Its meaning is distinct from reception in a potency (sense 1) and from an external efficient cause of esse (sense 2); whether a communication of the soul's esse also is such a reception is the open SameSenseTransfer. A sourced reading of Aquinas's 'communicat esse' (cf. SCG II.80, cited in this record's resolution) would replace this stipulation.",
   "lean_declaration": "TruthCore.Causality.EsseReceptionDefinitionFork.Frame.Communicates"
 }
