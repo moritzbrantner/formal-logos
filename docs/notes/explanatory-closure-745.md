@@ -317,13 +317,19 @@ mapping concerns at least one contributor exercise of each such group;
 it does not require every condition or constituent to be a cause.
 
 A genuinely nonproductive, independently existence-conveying global reason
-may be sufficient without any productive edge in the selected sense. It is
-not met on these terms at all. Under the four `rootOrGap` hypotheses every
-token in a FullSupply certificate has an actual concrete subject (a stop is
-an ActualRoot, an existence effect is actual concrete, an exercise needs
-its bearer's existence token), so no group with a nonconcrete or
-nonproductive member can occur in the certificate: such a reason is
-excluded by construction, landing on neither branch. It needs its own
+may be sufficient without any productive edge in the selected sense. The
+theorem treats two cases differently. Under the four `rootOrGap` hypotheses
+every token in a FullSupply certificate has an actual concrete subject (a
+stop is an ActualRoot, an existence effect is actual concrete, an exercise
+needs its bearer's existence token), so a group with a nonconcrete member
+cannot occur in the certificate: a nonconcrete reason is excluded by
+construction and lands on neither branch. A concrete but nonproductive
+reason can occur: an admitted existence group whose members are only
+existence enablers (for example a single actual-root stop) has no
+contributor, so it is supplied and lands on the gap branch as an unmapped
+existence group. The gap branch therefore retains concrete nonproductive
+accounts; it records a missing productive map, not their failure. Either
+kind of reason needs its own
 existential-import justification (reuse the common-omission test of
 PriorityOmission and the intrinsic-existence-reason investigation).
 The mixed-token carrier intentionally does not encode abstract laws as
