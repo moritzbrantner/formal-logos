@@ -85,6 +85,7 @@ public import TruthCore.Results.Logic.ObjectiveTruthDefinitionFork.Coverage.Solu
 public import TruthCore.Results.Logic.ObjectiveTruthDefinitionFork.ExternalBridge.Solution
 public import TruthCore.Results.Logic.ObjectiveTruthDefinitionFork.NamedElimination.Solution
 public import TruthCore.Results.Logic.ObjectiveTruthDefinitionFork.ProfileToTruth.Solution
+public import TruthCore.Results.Logic.ParetoDominance.Solution
 public import TruthCore.Results.Logic.PerformedDenial.EmptyControl.Solution
 public import TruthCore.Results.Logic.PerformedDenial.NoAccurateDenial.Solution
 public import TruthCore.Results.Logic.PerformedDenial.StaticControl.Solution

@@ -1,5 +1,7 @@
 module
 
+public import TruthCore.Modal.FrameBoxCore
+
 @[expose] public section
 
 universe u v
@@ -27,21 +29,23 @@ def conj (φ ψ : Formula Atom) : Formula Atom := neg (.imp φ (neg ψ))
 
 end Formula
 
-/-- A Kripke frame consists only of worlds and an accessibility relation. -/
-structure Frame (World : Type u) where
-  access : World → World → Prop
+-- `Frame`, the carrier of this vocabulary, is declared in
+-- `TruthCore.Modal.FrameBoxCore` (imported above) beside the frame box.
 
 /-- Atomic truth assignments are intentionally separate from the frame. -/
 abbrev Valuation (World : Type u) (Atom : Type v) := World → Atom → Prop
 
 variable {World : Type u} {Atom : Type v}
 
-/-- Truth of a modal formula at one world in one Kripke model. -/
+/-- Truth of a modal formula at one world in one Kripke model. The `box`
+clause is the frame box (NECESSARY_17, `FrameBox.FrameNecessaryAt`) of the
+operand's truth set; it unfolds to "the operand holds at every accessible
+world" (`FrameBox.holds_box_iff`, `Iff.rfl`). -/
 def Holds (frame : Frame World) (valuation : Valuation World Atom) (world : World) : Formula Atom → Prop
   | .atom atom => valuation world atom
   | .falsum => False
   | .imp φ ψ => Holds frame valuation world φ → Holds frame valuation world ψ
-  | .box φ => ∀ next, frame.access world next → Holds frame valuation next φ
+  | .box φ => FrameBox.FrameNecessaryAt frame (fun next => Holds frame valuation next φ) world
   | .diamond φ => ∃ next, frame.access world next ∧ Holds frame valuation next φ
 
 /-- Frame validity quantifies over every valuation and every world. -/

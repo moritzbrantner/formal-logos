@@ -336,7 +336,8 @@ theorem conceivabilityOneSided : ConceivabilityOneSided := by
   · intro v; exact Iff.rfl
   · intro h
     have := (h false).2
-    simp only [primitivistContingent, frameOn, onlyFHere, univ, Box] at this
+    simp only [primitivistContingent, frameOn, onlyFHere, univ, Box,
+      TruthCore.Modal.FrameBox.FrameNecessaryAt] at this
     simp at this
   · mg_unfold; simp
   · mg_unfold; simp
@@ -345,7 +346,8 @@ theorem conceivabilityOneSided : ConceivabilityOneSided := by
   · intro v; exact Iff.rfl
   · intro h
     have := (h true).2
-    simp only [fEverywhere, frameOn, onlyFEverywhere, univ, Box] at this
+    simp only [fEverywhere, frameOn, onlyFEverywhere, univ, Box,
+      TruthCore.Modal.FrameBox.FrameNecessaryAt] at this
     simp at this
   · mg_unfold; simp
 

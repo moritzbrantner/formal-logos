@@ -1,0 +1,9 @@
+{
+  "id": "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+  "label": "Strict criteria-profile dominance: at least as good on the fixed order and not conversely",
+  "term": "strict criteria-profile dominance",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.ParetoDominance.StrictlyDominates",
+  "definition": "StrictlyDominates b a for a preorder P of criteria profiles: a ≤ b and not b ≤ a, which is Mathlib's a < b. For pointwise profiles ι → α it is weak improvement on every criterion and strict improvement on one (Pi.lt_def). It compares profiles only: equal profiles of distinct accounts never dominate each other. It is not greatest/best (IsGreatest), not undominated (Maximal), not truth, rival defeat or an epistemic reason.",
+  "note": "Stipulative analyst formulation for #2315, reusing Mathlib's product, pointwise and OrderDual preorders; no weights or aggregate score. The criteria and their direction are explicit parameters whose independent relevance is not established here (slice 2). Distinct from respect dominance of desirability (ExperienceMachine.Dominates, a prudential betterness premise) and from the statewise accuracy comparison of EpistemicAccuracy.DominanceCertificate."
+}
