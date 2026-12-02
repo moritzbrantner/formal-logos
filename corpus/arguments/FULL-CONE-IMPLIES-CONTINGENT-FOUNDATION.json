@@ -40,5 +40,8 @@
     "f7bae38e-9b21-54fe-8236-2646c230568b",
     "f9e260b1-c206-5d41-a054-fac13cf68e67",
     "c54dd7d9-7674-5637-8a19-d7e9ab741c25"
-  ]
+  ],
+  "strong_version_needed": {
+    "1b1e3f09-f2e9-5949-9c3b-8f7fce26a403": "The conclusion constrains the contingent existence-fact arrows among all cone members, apprehending or not. Apprehending-predecessor accessibility (78900de7) constrains only predecessors that themselves apprehend, under an understanding frame this argument does not use, and holds vacuously for a frame in which no bearer apprehends; a cone of contingent bearers that ground themselves and one another then satisfies it while violating contingent-only foundation."
+  }
 }
