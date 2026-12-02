@@ -3,5 +3,11 @@
   "label": "withhold (ordinary)",
   "lemma": "withhold",
   "class": "ordinary",
-  "gloss": "To refrain from asserting or granting."
+  "forms": [
+    "withholds",
+    "withheld",
+    "withholding"
+  ],
+  "gloss": "To refrain, in an everyday and undefined way, from asserting, granting or believing something (an agnostic withholds belief).",
+  "technical_separation": "Only undefined everyday refraining. A giver's not giving a thing being (WITHHOLD, whole-roster withholding, total refraining) and the defined epistemic packages (withholding necessary-being verdicts, the excluded-middle withholding package, EPISTEMIC_ENTITLEMENT_3, the #115 normative withholding commitments) are the technical entry."
 }

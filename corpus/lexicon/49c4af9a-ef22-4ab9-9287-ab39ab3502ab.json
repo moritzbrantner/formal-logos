@@ -7,7 +7,14 @@
     "actualizations"
   ],
   "definition_ids": [
-    "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
+    "04cbb76b-147d-5738-9897-0472fa0e0513",
+    "6ab9a832-6b0f-47ac-9f08-144444bf1cb1",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
+    "ab0d1d6b-b777-51cc-ae11-c033081830e8",
+    "ea1904bc-bdfa-4835-a4a7-8545c5221e2e"
   ],
-  "note": "Reduction from potency to act, as in MOTION_1 (to move is to educe something from potency to act)."
+  "disambiguation_ids": [
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
+  ],
+  "note": "Noun of actualize (base entry), with its senses: reduction from potency to act (MOTION_1), present actualizing in a respect (Holding.ActualizesNow), the held state (MOTION_3), Aristotle's physical change (MOTION_2) and the actuality of the potential as such (ActualizedQuaPotential). The MOTION disambiguation is listed."
 }

@@ -99,7 +99,9 @@ A word that also has an `ordinary` or `function` entry is exempt from rule 2.
 That entry must state `technical_separation`, saying how the everyday use
 differs from the technical senses. This exemption is deliberate and needs
 review: add such an entry only when the everyday reading is common and really
-separable. The function word `one` is an example. Do not add one merely to
+separable. Review means the independent wording review of the PR plus its
+Codex review; the owner does not sign off each entry (owner decision
+2026-12-02, #2269). The function word `one` is an example. Do not add one merely to
 silence the rule for a word such as *necessary* or *being*.
 
 ## Technical entries for load-bearing words (L2b)
@@ -123,6 +125,11 @@ bootstrapped, and follow these rules:
   *composition* (of verified results). Technical inflections are explicit
   forms of the technical entry (`moved`, `moves`, `moving`), so only the
   ordinary lemma is exempt from rule 2.
+  Exception (owner decision 2026-12-02, #2269.Q2): when the everyday use
+  of a word is mainly inflected (*given*, *gives* of a premise or step;
+  *withheld* assent), its ordinary sibling may list those forms too, so they
+  are exempt like the lemma; the technical entry still lists every defined
+  sense.
 - **A word with no suitable definition stays untraced.** Examples are *nature*,
   *matter*, *privation* and *becoming*. Such a word waits for a definition
   under the existing definition rules; it gets no gloss as a stand-in.

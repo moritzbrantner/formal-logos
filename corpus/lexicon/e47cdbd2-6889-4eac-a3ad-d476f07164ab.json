@@ -1,0 +1,13 @@
+{
+  "id": "e47cdbd2-6889-4eac-a3ad-d476f07164ab",
+  "label": "depend (ordinary)",
+  "lemma": "depend",
+  "class": "ordinary",
+  "forms": [
+    "depends",
+    "depended",
+    "depending"
+  ],
+  "gloss": "To be conditioned by something in the logical or practical sense: a result depends on its premises, a check depends on its inputs, an answer depends on the reading.",
+  "technical_separation": "Logical or practical dependence of a result, check or answer on its inputs (the proof depends on a premise, depending on the reading). Dependence for being or by strict ground, and the controlled dependence of a favouring on a feature or value (DependsUnder, BECAUSE_OF_GOODNESS), are the technical entry."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "4d23309b-113b-4ff9-9f86-08d289840553",
+  "label": "receipt (ordinary)",
+  "lemma": "receipt",
+  "class": "ordinary",
+  "forms": [
+    "receipts"
+  ],
+  "gloss": "Arrival of a token, message or quantity in a model's bookkeeping where no defined receipt reading is meant.",
+  "technical_separation": "Only bookkeeping arrival that no record defines. A principle's receiving a thing's act of being (RECEIVES_ESSE_AT), reception of esse or of a perfection, and the defined illumination, allocation and source-token receipt models are the technical entry."
+}
