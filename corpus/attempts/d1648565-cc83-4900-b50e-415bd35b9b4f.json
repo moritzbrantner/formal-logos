@@ -19,7 +19,8 @@
     "ec12120e-1495-4100-b723-03f65385efc2",
     "48541c8f-99f8-4644-9a4e-8312e546e385",
     "d9f1e8df-b6c7-4f7d-80e7-b4a3f9df7449",
-    "PR-2317"
+    "PR-2317",
+    "PR-2330"
   ],
   "current_assessment": {
     "date": "2026-12-02",
@@ -30,10 +31,10 @@
     "assessment": "One conditional support option on the productive reading, borrowed strict source (88cd2e74), whose weight rests on the strict bridge and the Non-Circularity carried by consistency; and a diagnostic route, unentered borrowed region (ec12120e), reaching indirect and joint borrowing, whose no-entry bridge is no better warranted than excluding every admissible strict full ground at a self-edge. Neither discharges 7ff89ef4: the borrowing bridges need positive warrant at the selected relation (sense 3 of existence-esse-support), and an autonomous intrinsic-essence account, which has the independent entry any surviving complete account needs (entryOfStrictFull, a necessary condition only), is unrefuted. Narrowing the selected relation to strict receipt from an actual source would set that rival aside but would itself carry much of the ban.",
     "next_test": "Derive SelfEdgeSourceBorrows from the bearer-before-exercise premise d07314a3 under an explicit map from exercise facts into the presentation, and decide through the definition of present esse support whether the selected relation admits non-productive intrinsic reasons.",
     "note": "docs/notes/contractive-borrowed-power-1378.md#can-the-necessary-bearers-self-support-be-a-complete-ground-of-its-own-existence-2316-2026-12-02",
-    "reviewed_revision": "8ee3364e3af978300896e4eef059a8fe59e8a151",
-    "review": "unreviewed",
-    "publication": "unpublished",
-    "evidence": "Draft at the stated base; independent semantic challenge pending.",
+    "reviewed_revision": "c7a4b685c29a437b77a7a2f0f311cc5e57f34693",
+    "review": "accepted_qualified",
+    "publication": "published",
+    "evidence": "PR #2330. Independent semantic challenge of the draft: REPAIR (2 P1, 4 P2, P3s), all applied; re-check at c7a4b685c confirmed all fixed with one remaining P2 (route-2 record wording) and one P3 (blocker gloss), applied verbatim in 58af10e0d. Qualifications: conditional routes only; the four self-edge bridges and consistency stay OPEN; route 2 is a diagnostic.",
     "supersedes": "none"
   },
   "workers": [
@@ -42,7 +43,15 @@
       "provider": "anthropic",
       "model": "claude-opus-5-5",
       "effort": "high",
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "pr": "PR-2330"
+    },
+    {
+      "role": "review",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "date": "2026-12-02",
+      "pr": "PR-2330"
     }
   ]
 }

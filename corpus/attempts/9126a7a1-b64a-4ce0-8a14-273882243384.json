@@ -46,7 +46,8 @@
       "role": "repair",
       "provider": "anthropic",
       "model": "claude-opus-5.5",
-      "date": "2026-12-02"
+      "date": "2026-12-02",
+      "pr": "PR-2330"
     }
   ]
 }
