@@ -1,0 +1,127 @@
+import { describe, expect, test } from "bun:test";
+
+import type { ForestTreeModel } from "./argument-forest";
+import { exploreAssumptions } from "./argument-scenarios";
+import { consequenceDelta, consequencesOf, deckPool, deckState, recommendNext } from "./worldview-deck";
+
+const statement = (id: string) => ({ id, paraphrase: `${id} paraphrase`, status: "open" as const,
+  statusLabel: "Open premise", argumentIds: [], totalArguments: 0 });
+const argument = (id: string, premises: string[], conclusion: string, resultIds = [`R-${id}`]) =>
+  ({ id, premises, conclusion, meaning: id, resultIds, transcriptionOnly: false });
+
+// A, B -> C (checked route); C, D -> ROOT; E -> C (second route, OR);
+// F -> G has no result (research link only); C -> H; H, A -> I (cycle-free chain).
+const model: ForestTreeModel = {
+  defaultGoal: "ROOT",
+  statements: Object.fromEntries(["A", "B", "C", "D", "E", "F", "G", "H", "I", "ROOT", "OFF"].map((id) => [id, statement(id)])),
+  arguments: Object.fromEntries([
+    argument("AB", ["A", "B"], "C"),
+    argument("CD", ["C", "D"], "ROOT"),
+    argument("E1", ["E"], "C"),
+    argument("FG", ["F"], "G", []),
+    argument("CH", ["C"], "H"),
+    argument("HA", ["H", "A"], "I"),
+  ].map((entry) => [entry.id, entry])),
+};
+const reaches = new Set(["A", "B", "C", "D", "E", "H", "I", "ROOT", "F"]);
+
+describe("deck pool", () => {
+  test("keeps root-route premises of applicable routes, never their conclusions or the root", () => {
+    expect(deckPool(model, reaches, "ROOT")).toEqual(["A", "B", "D", "E"]);
+  });
+  test("leaves out statements off the root routes and research-only premises", () => {
+    const pool = deckPool(model, reaches, "ROOT");
+    expect(pool).not.toContain("OFF");
+    expect(pool).not.toContain("F");
+  });
+});
+
+describe("consequences", () => {
+  test("AND: a route fires only with every premise", () => {
+    expect(deckState(model, { accepted: ["A"], denied: [] }).consequences.size).toBe(0);
+    const both = deckState(model, { accepted: ["A", "B"], denied: [] }).consequences;
+    expect(both.get("C")).toEqual({ id: "C", kind: "checked", routes: ["AB"] });
+  });
+  test("multi-step consequences are candidates, not checked", () => {
+    const { consequences } = deckState(model, { accepted: ["A", "B"], denied: [] });
+    expect(consequences.get("H")?.kind).toBe("candidate");
+    expect(consequences.get("I")?.kind).toBe("candidate");
+  });
+  test("OR: either route makes C checked, and both are listed", () => {
+    expect(deckState(model, { accepted: ["E"], denied: [] }).consequences.get("C")?.routes).toEqual(["E1"]);
+    expect(deckState(model, { accepted: ["A", "B", "E"], denied: [] }).consequences.get("C")?.routes).toEqual(["AB", "E1"]);
+  });
+  test("explicit choices are never consequences; a denial is not a derived negation", () => {
+    const { consequences, scenario } = deckState(model, { accepted: ["A", "B", "C"], denied: ["D"] });
+    expect(consequences.has("C")).toBe(false);
+    expect(consequences.has("D")).toBe(false);
+    expect(scenario.reachable.has("ROOT")).toBe(false);
+  });
+  test("a denied conclusion is a conflict, not a consequence, and does not propagate", () => {
+    const { consequences, scenario } = deckState(model, { accepted: ["A", "B"], denied: ["C"] });
+    expect(consequences.has("C")).toBe(false);
+    expect(scenario.conflicts.get("C")).toEqual(["AB"]);
+    expect(consequences.has("H")).toBe(false);
+  });
+  test("routes without a result never fire", () => {
+    expect(deckState(model, { accepted: ["F"], denied: [] }).consequences.has("G")).toBe(false);
+  });
+});
+
+describe("consequence delta", () => {
+  test("reports new and kind-changed entries once, and retractions after withdrawal", () => {
+    const before = deckState(model, { accepted: ["A", "B"], denied: [] }).consequences;
+    const after = deckState(model, { accepted: ["A", "B", "C", "H"], denied: [] }).consequences;
+    // Accepting C and H makes I checked (H, A accepted) and removes C/H as consequences.
+    const delta = consequenceDelta(before, after);
+    expect(delta.added.map((entry) => [entry.id, entry.kind])).toEqual([["I", "checked"]]);
+    expect(delta.retracted).toEqual(["C", "H"]);
+  });
+  test("withdrawal keeps a consequence that another route still supports", () => {
+    const both = deckState(model, { accepted: ["A", "B", "E"], denied: [] }).consequences;
+    const withdrawn = deckState(model, { accepted: ["A", "E"], denied: [] }).consequences;
+    expect(consequenceDelta(both, withdrawn)).toEqual({ added: [], retracted: [] });
+  });
+  test("no delta between equal states (reload, browsing)", () => {
+    const state = deckState(model, { accepted: ["A", "B"], denied: [] }).consequences;
+    expect(consequenceDelta(state, new Map(state))).toEqual({ added: [], retracted: [] });
+  });
+});
+
+describe("recommendation", () => {
+  const pool = deckPool(model, reaches, "ROOT");
+  test("empty profile: entry point by route use, then id", () => {
+    const next = recommendNext(model, pool, exploreAssumptions(model, [], []));
+    expect(next).toMatchObject({ id: "A", tier: "entry-point" });
+  });
+  test("prefers the last open premise of a route", () => {
+    const next = recommendNext(model, pool, exploreAssumptions(model, ["A"], []));
+    expect(next).toMatchObject({ id: "B", tier: "completes-route", routes: ["AB"] });
+  });
+  test("a premise completing a route through a derived premise", () => {
+    // E makes C and H follow, so A completes HA and D completes CD; A is used by more routes.
+    const scenario = exploreAssumptions(model, ["E"], []);
+    expect(recommendNext(model, pool, scenario)).toMatchObject({ id: "A", tier: "completes-route", routes: ["HA"] });
+    expect(recommendNext(model, pool, scenario, ["A"])).toMatchObject({ id: "D", tier: "completes-route", routes: ["CD"] });
+  });
+  test("skips go last in skip order and never hide the deck", () => {
+    const scenario = exploreAssumptions(model, [], []);
+    expect(recommendNext(model, pool, scenario, ["A"])?.id).toBe("B");
+    expect(recommendNext(model, pool, scenario, ["B", "A", "D", "E"])).toMatchObject({ id: "B", tier: "skipped" });
+  });
+  test("answered, implied and denied-route cards are not shown; empty when done", () => {
+    const scenario = exploreAssumptions(model, ["A", "B", "D", "E"], []);
+    expect(recommendNext(model, pool, scenario)).toBeNull();
+    const denied = exploreAssumptions(model, ["A"], ["B"]);
+    expect(recommendNext(model, pool, denied)?.id).not.toBe("B");
+  });
+  test("is deterministic", () => {
+    const scenario = exploreAssumptions(model, ["A"], []);
+    expect(recommendNext(model, pool, scenario)).toEqual(recommendNext(model, pool, scenario));
+  });
+});
+
+test("consequencesOf ignores statements unknown to the model", () => {
+  const scenario = exploreAssumptions(model, ["A", "B", "ZZZ"], []);
+  expect([...consequencesOf(model, scenario).keys()].sort()).toEqual(["C", "H", "I"]);
+});

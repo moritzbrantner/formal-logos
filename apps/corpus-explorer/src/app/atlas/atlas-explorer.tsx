@@ -296,7 +296,7 @@ function FrontierView({ model, selectedGroup, selectGroup }: { model: AtlasModel
         <p>{premise.label}</p>
         <span>{premise.dependentStatements.length} recorded downstream statements · {premise.objections.length} objections</span>
       </li>)}</ul>
-      <p className={styles.listFoot}>Showing {Math.min(sorted.length, 18)} of {filtered.length} matching premises. <Link href="/">Open the complete frontier ↗</Link></p>
+      <p className={styles.listFoot}>Showing {Math.min(sorted.length, 18)} of {filtered.length} matching premises. <Link href="/graph">Open the complete frontier ↗</Link></p>
     </section>
   </div>;
 }

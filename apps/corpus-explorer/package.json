@@ -17,6 +17,8 @@
     "strength-inputs": "cd ../.. && cargo build --locked --release --quiet -p truth && target/release/truth strength-report --build-input"
   },
   "dependencies": {
+    "@fontsource-variable/inter": "latest",
+    "@fontsource/jetbrains-mono": "latest",
     "@xyflow/react": "latest",
     "d3-force": "^3.0.0",
     "next": "latest",

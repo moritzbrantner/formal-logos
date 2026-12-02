@@ -1,0 +1,161 @@
+import { afterAll, beforeAll, beforeEach, expect, test } from "bun:test";
+import { chromium, type Browser, type Page } from "playwright";
+import path from "node:path";
+
+import { eventually } from "./browser-waits";
+
+let browser: Browser;
+let server: ReturnType<typeof Bun.serve>;
+const root = path.resolve(import.meta.dir, "../out");
+const basePath = process.env.TEST_BASE_PATH ?? "";
+/** Optional: write desktop/mobile, light/dark screenshots of the real build (#2220). */
+const screenshots = process.env.DECK_SCREENSHOT_DIR;
+
+beforeAll(async () => {
+  // Serve the real static export on an OS-assigned port; no mocked corpus or APIs.
+  server = Bun.serve({
+    port: 0,
+    async fetch(request) {
+      const requested = decodeURIComponent(new URL(request.url).pathname);
+      const pathname = basePath && requested.startsWith(`${basePath}/`) ? requested.slice(basePath.length) : requested;
+      const relative = pathname.endsWith("/") ? `${pathname}index.html` : pathname;
+      const file = path.resolve(root, `.${relative}`);
+      if (!file.startsWith(`${root}${path.sep}`)) { return new Response("Not found", { status: 404 }); }
+      const artifact = Bun.file(file);
+      if (!(await artifact.exists())) { return new Response("Not found", { status: 404 }); }
+      return new Response(artifact);
+    },
+  });
+  browser = await chromium.launch({ headless: true });
+}, 30000);
+
+beforeEach(async () => {
+  if (!browser.isConnected()) { browser = await chromium.launch({ headless: true }); }
+});
+
+afterAll(async () => {
+  await browser?.close();
+  server?.stop();
+});
+
+const home = () => `${server.url}${basePath.replace(/^\//, "")}${basePath ? "/" : ""}`;
+const proposition = (page: Page) => page.locator("#deck-proposition");
+const answered = async (page: Page) => Number((await page.getByText(/\d+ answered/).first().textContent())?.match(/(\d+) answered/)?.[1] ?? NaN);
+
+async function ready(page: Page) {
+  await page.getByRole("button", { name: /^Accept/ }).waitFor({ timeout: 30000 });
+  return (await proposition(page).textContent()) ?? "";
+}
+
+test("deck: informed card, buttons, keyboard, skip, swipe, scroll safety, toasts and reload", async () => {
+  const page = await browser.newPage({ viewport: { width: 1280, height: 860 } });
+  const errors: string[] = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  await page.goto(home());
+  const first = await ready(page);
+  expect(first.length).toBeGreaterThan(10);
+  // Information above, decisions below, always visible.
+  const info = await proposition(page).boundingBox();
+  const accept = await page.getByRole("button", { name: /^Accept/ }).boundingBox();
+  expect(info && accept && info.y < accept.y).toBe(true);
+  await expect(page.getByText("Why it is shown").count()).resolves.toBe(1);
+
+  // Opening a definition or disclosure never decides.
+  await page.getByText("Why it is shown").click();
+  expect(await answered(page)).toBe(0);
+
+  // Skip defers without an answer.
+  await page.getByRole("button", { name: /^Skip/ }).click();
+  const second = await eventually(() => proposition(page).textContent(), (text) => text !== first);
+  expect(second).not.toBe(first);
+  expect(await answered(page)).toBe(0);
+
+  // Keyboard accept, once the card's details are shown.
+  await ready(page);
+  await page.keyboard.press("ArrowRight");
+  expect(await eventually(() => answered(page), (count) => count === 1)).toBe(1);
+
+  // A vertical drag on the card scrolls and never decides.
+  const card = await page.locator("[data-deck-card]").boundingBox();
+  if (!card) { throw new Error("no card"); }
+  await page.mouse.move(card.x + card.width / 2, card.y + 120);
+  await page.mouse.down();
+  await page.mouse.move(card.x + card.width / 2 + 10, card.y + 320, { steps: 8 });
+  await page.mouse.up();
+  expect(await answered(page)).toBe(1);
+
+  // A short horizontal drag below the threshold cancels; a long one accepts exactly once.
+  // Drags start on the proposition text, never on a link, chip or button.
+  await ready(page);
+  const heading = await proposition(page).boundingBox();
+  if (!heading) { throw new Error("no heading"); }
+  const startX = heading.x + 40;
+  const startY = heading.y + heading.height / 2;
+  await page.mouse.move(startX, startY);
+  await page.mouse.down();
+  await page.mouse.move(startX + 60, startY, { steps: 6 });
+  await page.mouse.up();
+  expect(await answered(page)).toBe(1);
+  await page.mouse.move(startX, startY);
+  await page.mouse.down();
+  await page.mouse.move(startX + 260, startY + 10, { steps: 10 });
+  await page.mouse.up();
+  expect(await eventually(() => answered(page), (count) => count === 2)).toBe(2);
+
+  // Keep accepting route-completing cards until something follows; a toast and history entry appear.
+  const history = page.getByRole("region", { name: "Consequence history" });
+  for (let step = 0; step < 12 && !(await history.locator("li").count()); step += 1) {
+    await ready(page);
+    await page.getByRole("button", { name: /^Accept/ }).click();
+    const dialog = page.getByRole("dialog");
+    if (await dialog.count()) { await dialog.getByRole("button", { name: /Keep the/ }).click(); }
+  }
+  expect(await history.locator("li").count()).toBeGreaterThan(0);
+  const labels = await history.locator("li").allTextContents();
+  expect(labels.every((text) => /Follows \(checked\)|Candidate — not checked|No longer follows/i.test(text))).toBe(true);
+  const toastRegion = page.getByRole("status").first();
+  expect(await toastRegion.textContent()).toMatch(/Follows \(checked\)|Candidate — not checked|new consequences/i);
+
+  // Reload keeps the profile and does not replay toasts.
+  const before = await answered(page);
+  await page.reload();
+  await ready(page);
+  expect(await answered(page)).toBe(before);
+  expect((await page.getByRole("status").first().textContent())?.trim() ?? "").toBe("");
+  expect(errors).toEqual([]);
+  await page.close();
+}, 120000);
+
+test("deck: mobile layout keeps controls reachable and swipe left rejects", async () => {
+  const page = await browser.newPage({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
+  await page.goto(home());
+  await ready(page);
+  const accept = await page.getByRole("button", { name: /^Accept/ }).boundingBox();
+  expect(accept && accept.y + accept.height <= 844).toBe(true);
+  await page.getByRole("button", { name: /^Reject/ }).click();
+  expect(await eventually(() => answered(page), (count) => count === 1)).toBe(1);
+  await page.close();
+}, 60000);
+
+test("deck screenshots (only with DECK_SCREENSHOT_DIR)", async () => {
+  if (!screenshots) { return; }
+  for (const theme of ["light", "dark"] as const) {
+    for (const [name, viewport] of [["desktop", { width: 1280, height: 860 }], ["mobile", { width: 390, height: 844 }]] as const) {
+      const context = await browser.newContext({ viewport, colorScheme: theme, deviceScaleFactor: name === "mobile" ? 2 : 1 });
+      const page = await context.newPage();
+      await page.goto(home());
+      await ready(page);
+      // Answer a few cards so the toasts and history have content.
+      for (let step = 0; step < 8 && !(await page.getByRole("region", { name: "Consequence history" }).locator("li").count()); step += 1) {
+        await page.getByRole("button", { name: /^Accept/ }).click();
+        const dialog = page.getByRole("dialog");
+        if (await dialog.count()) { await dialog.getByRole("button", { name: /Keep the/ }).click(); }
+        await ready(page);
+      }
+      if (name === "desktop") { await page.locator("[data-deck-card] summary").first().click(); }
+      await page.evaluate(() => window.scrollTo(0, 0));
+      await page.screenshot({ path: path.join(screenshots, `deck-${name}-${theme}.png`) });
+      await context.close();
+    }
+  }
+}, 180000);
