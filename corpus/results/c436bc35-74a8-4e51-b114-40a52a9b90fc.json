@@ -1,0 +1,11 @@
+{
+  "id": "c436bc35-74a8-4e51-b114-40a52a9b90fc",
+  "label": "Certify weight-free Pareto dominance laws and controls",
+  "argument_id": "9a31534c-d9ed-410d-b583-3015f14c4886",
+  "challenge_module": "TruthCore.Results.Logic.ParetoDominance.Challenge",
+  "solution_module": "TruthCore.Results.Logic.ParetoDominance.Solution",
+  "theorem": "TruthCore.Results.Logic.ParetoDominance.certificate",
+  "comparator_config": "results/c436bc35-74a8-4e51-b114-40a52a9b90fc/comparator.json",
+  "status": "solution-present",
+  "description": "The order laws, the pointwise characterization, the ranking consequence and the dominated-choice conflict are one-step Mathlib transcriptions. The substantive content is a matched-extension inclusion argument over the #755 arena, two finite-sum identities for acceptance policies, the reused squared-error regret identity, and explicit finite and infinite controls decided by computation. The criteria, the warrant and support predicates and the probabilities are supplied inputs; no weights, best option or Pareto frontier is assumed. The result establishes no epistemic reason, no rival defeat and no premise of a root route; the dominance-to-reason bridge stays open."
+}

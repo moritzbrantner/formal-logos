@@ -1,0 +1,9 @@
+{
+  "id": "f0fb4822-e1a2-4ecb-9c85-29f4486f4492",
+  "label": "Warranted explanatory coverage: explananda explained by a true, warranted, non-copy posit",
+  "term": "warranted explanatory coverage",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.ParetoDominance.coverage",
+  "definition": "coverage A a Warranted Q T is the set of fixed explananda q in Q for which some posit r of account T is true at a, satisfies the supplied Warranted predicate, is admitted by the arena as a reason for q (A.explains a r q, SUFFICIENT_REASON_3) and, when q is contingent, is not a modal copy of q (CopyOf: true at exactly the same accessible worlds), the guard of ReasonIndependent. Raw reason tokens are excluded only insofar as the supplied Warranted predicate excludes them; modal copies of contingent explananda never count.",
+  "note": "Stipulative analyst formulation for #2315 over the #755 Arena. Warranted is a supplied primitive standard of explanatory warrant, not derived or defended here. The copy guard is that of PSRStrength.ReasonIndependent and ExplanatoryAdequacy.ReasonClosed.nonCopy (contingent targets only); it does not establish relevance or explanatory direction. Explananda are matched by identity of arena facts, a structural surrogate for matching in content and meaning. More coverage is better on this criterion."
+}

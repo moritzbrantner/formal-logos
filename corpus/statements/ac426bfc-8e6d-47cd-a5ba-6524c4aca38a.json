@@ -1,0 +1,27 @@
+{
+  "id": "ac426bfc-8e6d-47cd-a5ba-6524c4aca38a",
+  "label": "Weight-free Pareto dominance of accounts and acceptance policies, with controls and bridge boundary",
+  "paraphrase": "Strict dominance on a fixed preorder of criteria profiles (b at least as good as a and not conversely) is Mathlib's strict order: irreflexive, asymmetric and transitive; for pointwise profiles it is weak improvement on every criterion and strict improvement on one. Every strictly monotone ranking puts a strict dominator above what it dominates, so ranking a dominated available option top contradicts an admitted strictly monotone ranking. Under a set of admissible assessments, one criterion strictly improved under every assessment (with weak improvement throughout) gives strict dominance under every assessment, which with a nonempty set gives weak improvement throughout and strict dominance under some. Over a #755 explanatory arena an account's profile is its warranted coverage of fixed explananda (true, admitted reasons satisfying a supplied warrant predicate and, for contingent explananda, not modal copies), its live unresolved questions (contingent posits it does not warrantedly explain) and its posits lacking a separate supplied support predicate; reliability, consistency, empirical fit and eligibility are not encoded. If U keeps T's posits, adds only supported posits it does not leave unresolved, and covers a further explanandum, U strictly dominates T. Accepting one more proposition of probability strictly between 0 and 1 is incomparable with withholding it on expected true and false assertions; reallocating one acceptance to a more probable proposition strictly dominates. For every probability assessment q ≥ 7/10, credence 4/5 has lower expected squared error than 1/2 by (3/5)q - 39/100 ≥ 3/100. Controls: two incomparable maximal profiles with no greatest one; an infinite chain with no maximal member; a constant monotone ranking that ties a dominating pair; weak improvement under both assessments with strictness under one only; strictness under both assessments with no common strict criterion; one vacuous self-dominance under an empty assessment set; an option neither certified dominated (by one option under every assessment) nor certified undominated (by no option under any assessment); in one finite arena where every fact is true at the actual world, the empty account is dominated by one warranted necessary reason, an admitted but unwarranted token and a warranted modal copy each gain no coverage and are dominated, an idle unsupported posit is dominated, a broader account raising a new unresolved question is incomparable, and two distinct accounts have equal profiles; there the bridge from dominance to a comparative reason fails for the emptied relation and holds when the relation is dominance itself, so its reason relation is a free parameter. All models are analyst interpretations; dominance is not truth, rival defeat or an epistemic reason.",
+  "lean_declaration": "TruthCore.Logic.ParetoDominance.Certificate",
+  "definition_ids": [
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "f0fb4822-e1a2-4ecb-9c85-29f4486f4492",
+    "eadaa441-e41a-41ef-ae79-c208865efe7f",
+    "92bfafb7-b7c7-4998-8ec7-5eb397725b03",
+    "c0942087-6491-4f27-b5fb-961b4f733b2d",
+    "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f",
+    "4ec6dd89-d6a0-4464-876f-2c659ab2860f",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "4669119e-8bb3-5586-8ecb-6b3eba599efe",
+    "c89d6b19-0d84-5124-8289-99f130113c74"
+  ],
+  "disambiguation_ids": [
+    "a61d3807-50e9-595e-9011-9123fd606a4b"
+  ],
+  "connection_plan": {
+    "target_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+    "missing_bridge": "DominanceReasonBridge (4ec6dd89-d6a0-4464-876f-2c659ab2860f) with independently warranted criteria and warrant and support predicates, mapped to an agent and content so that a comparative reason to prefer a dominating account is a thin epistemic reason Reason a p.",
+    "blocker": "Nothing in the certificate maps PreferReason to F6's Reason a p, and the relevance of the criteria, the independence of the warrant and support predicates, the contingent-only stopping rule of unresolved and the passage from dominance to a pro tanto epistemic reason are unargued (#2315 slice 2). The separate slice-2 application to the #750/#746 explanatory demand is not part of this bridge. No support for or against F6 follows."
+  }
+}
