@@ -6,6 +6,6 @@
   "forms": [
     "received"
   ],
-  "gloss": "To take in or accept.",
-  "technical_separation": "To take in or accept an input, message, review or value (the record received a link). Esse or a perfection received in a principle or recipient, and receiving esse at a moment, is the technical entry with the RECEPTION_OF_ESSE and RECEIVES_ESSE_AT senses."
+  "gloss": "To accept or take in a workflow item: a record receives a link, a PR receives a review.",
+  "technical_separation": "Only workflow acceptance of a review, link or message. Esse or a perfection received in a principle or recipient, receiving esse at a moment, and a token received through the defined source-token channel are the technical entry."
 }

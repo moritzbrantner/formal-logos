@@ -9,11 +9,14 @@
     "actualizing"
   ],
   "definition_ids": [
+    "04cbb76b-147d-5738-9897-0472fa0e0513",
+    "6ab9a832-6b0f-47ac-9f08-144444bf1cb1",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
+    "ab0d1d6b-b777-51cc-ae11-c033081830e8",
     "ea1904bc-bdfa-4835-a4a7-8545c5221e2e"
   ],
   "disambiguation_ids": [
     "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
   ],
-  "note": "To reduce from potency to act, as in MOTION_1, or presently to hold another in act in a respect (MOTION_3, holding), as in the actualizer premise; the MOTION disambiguation is listed."
+  "note": "To reduce from potency to act (MOTION_1); presently to actualize another in a respect (Holding.ActualizesNow, 6ab9a832), as in the actualizer premise; MOTION_3 is the held thing's state of being so actualized; Aristotle's physical change (MOTION_2) and the actuality of the potential as such (ActualizedQuaPotential, 04cbb76b). The MOTION disambiguation is listed."
 }
