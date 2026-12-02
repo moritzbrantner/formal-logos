@@ -68,6 +68,25 @@ finite chain of actual concrete grounds leads from `x` to `b`. -/
 def GroundAncestor (m : Profile W B) (w : W) (x b : B) : Prop :=
   Relation.ReflTransGen (ActualConcreteGround m w) x b
 
+/-- The thinker-local scope (#2292, #2296): `x` is an actual concrete
+ground-ancestor of some bearer of an occurring thought at `w`, that is, `x` is
+such a bearer or a finite chain of actual concrete grounds leads from `x` to
+one. The generic `GroundAncestor` has no thinker in it, and
+`SelectedAncestry.Cone` is built on it too.
+
+Declared here, earlier in this file than the thinker-local vocabulary stated
+over it (and so imported by every module that uses that vocabulary), but
+under its registered name in `GlobalGroundingScope` (sense
+`WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_1`), so the uuid-bound declaration is
+unchanged. `ThinkerAncestryGrounded`, `NecessaryConcreteAncestorOfThinker` and
+the root-fork predicates below are stated over it. -/
+def _root_.TruthCore.Causality.GlobalGroundingScope.ThinkerGroundAncestor
+    (m : Profile W B) (Occurs : Episode → Prop)
+    (Bears : B → Episode → Prop) (w : W) (x : B) : Prop :=
+  ∃ b e, Occurs e ∧ Bears b e ∧ GroundAncestor m w x b
+
+open TruthCore.Causality.GlobalGroundingScope (ThinkerGroundAncestor)
+
 /-- Thinker-local well-foundedness: every bearer of an occurring thought is
 accessible for actual concrete grounding at `w`, so no infinite descending
 chain of actual concrete grounds starts below it. Cycles or regresses through
@@ -84,7 +103,7 @@ about concreta outside the bearer's ancestry, and it does not say that the
 bearer is contingent. -/
 def ThinkerAncestryGrounded (m : Profile W B) (Occurs : Episode → Prop)
     (Bears : B → Episode → Prop) (w : W) : Prop :=
-  ∀ b e x, Occurs e → Bears b e → GroundAncestor m w x b →
+  ∀ x, ThinkerGroundAncestor m Occurs Bears w x →
     m.concrete x → m.ontic.ExistsAt w x → ContingentAt m.ontic w x →
       ∃ y, ActualConcreteGround m w y x
 
@@ -93,7 +112,7 @@ ground-ancestor (possibly itself) that exists at every world accessible
 from `w`. De re, relative to the frame's accessibility. -/
 def NecessaryConcreteAncestorOfThinker (m : Profile W B) (Occurs : Episode → Prop)
     (Bears : B → Episode → Prop) (w : W) : Prop :=
-  ∃ b e x, Occurs e ∧ Bears b e ∧ GroundAncestor m w x b ∧
+  ∃ x, ThinkerGroundAncestor m Occurs Bears w x ∧
     m.concrete x ∧ m.ontic.ExistsAt w x ∧ NecessaryAt m.ontic w x
 
 /-- Strengthening of the existing necessary-ancestor conclusion retaining the
@@ -101,7 +120,7 @@ actual-concrete-ground minimality used to select that same witness. This is
 not global underivedness, nor absence of abstract or unmodelled support. -/
 def NecessaryConcreteRootAncestorOfThinker (m : Profile W B) (Occurs : Episode → Prop)
     (Bears : B → Episode → Prop) (w : W) : Prop :=
-  ∃ b e x, Occurs e ∧ Bears b e ∧ GroundAncestor m w x b ∧
+  ∃ x, ThinkerGroundAncestor m Occurs Bears w x ∧
     m.concrete x ∧ m.ontic.ExistsAt w x ∧ NecessaryAt m.ontic w x ∧
       ∀ y, ¬ ActualConcreteGround m w y x
 
@@ -111,7 +130,7 @@ concrete ground at `w`. A root of this relation only: it may still have an
 abstract, non-concrete or otherwise unmodelled explanation. -/
 def ContingentRootAncestorOfThinker (m : Profile W B) (Occurs : Episode → Prop)
     (Bears : B → Episode → Prop) (w : W) : Prop :=
-  ∃ b e x, Occurs e ∧ Bears b e ∧ GroundAncestor m w x b ∧
+  ∃ x, ThinkerGroundAncestor m Occurs Bears w x ∧
     m.concrete x ∧ m.ontic.ExistsAt w x ∧ ContingentAt m.ontic w x ∧
       ∀ y, ¬ ActualConcreteGround m w y x
 
@@ -122,12 +141,66 @@ def ThinkerAncestryRootFork (m : Profile W B) (Occurs : Episode → Prop)
   NecessaryConcreteAncestorOfThinker m Occurs Bears w ∨
     ContingentRootAncestorOfThinker m Occurs Bears w
 
+/-! ## The pre-#2296 bearer-indexed forms
+
+Until #2296 the four predicates above stated the thinker-local scope inline,
+quantifying over a bearer `b` and an episode `e` directly. The restatement over
+`ThinkerGroundAncestor` changes no meaning: each predicate is equivalent to its
+former body. -/
+
+theorem thinkerAncestryGrounded_iff_bearers {m : Profile W B} {Occurs : Episode → Prop}
+    {Bears : B → Episode → Prop} {w : W} :
+    ThinkerAncestryGrounded m Occurs Bears w ↔
+      ∀ b e x, Occurs e → Bears b e → GroundAncestor m w x b →
+        m.concrete x → m.ontic.ExistsAt w x → ContingentAt m.ontic w x →
+          ∃ y, ActualConcreteGround m w y x := by
+  constructor
+  · intro h b e x he hb hx
+    exact h x ⟨b, e, he, hb, hx⟩
+  · rintro h x ⟨b, e, he, hb, hx⟩
+    exact h b e x he hb hx
+
+theorem necessaryConcreteAncestorOfThinker_iff_bearers {m : Profile W B}
+    {Occurs : Episode → Prop} {Bears : B → Episode → Prop} {w : W} :
+    NecessaryConcreteAncestorOfThinker m Occurs Bears w ↔
+      ∃ b e x, Occurs e ∧ Bears b e ∧ GroundAncestor m w x b ∧
+        m.concrete x ∧ m.ontic.ExistsAt w x ∧ NecessaryAt m.ontic w x := by
+  constructor
+  · rintro ⟨x, ⟨b, e, he, hb, hx⟩, hc, hex, hn⟩
+    exact ⟨b, e, x, he, hb, hx, hc, hex, hn⟩
+  · rintro ⟨b, e, x, he, hb, hx, hc, hex, hn⟩
+    exact ⟨x, ⟨b, e, he, hb, hx⟩, hc, hex, hn⟩
+
+theorem necessaryConcreteRootAncestorOfThinker_iff_bearers {m : Profile W B}
+    {Occurs : Episode → Prop} {Bears : B → Episode → Prop} {w : W} :
+    NecessaryConcreteRootAncestorOfThinker m Occurs Bears w ↔
+      ∃ b e x, Occurs e ∧ Bears b e ∧ GroundAncestor m w x b ∧
+        m.concrete x ∧ m.ontic.ExistsAt w x ∧ NecessaryAt m.ontic w x ∧
+          ∀ y, ¬ ActualConcreteGround m w y x := by
+  constructor
+  · rintro ⟨x, ⟨b, e, he, hb, hx⟩, hc, hex, hn, hr⟩
+    exact ⟨b, e, x, he, hb, hx, hc, hex, hn, hr⟩
+  · rintro ⟨b, e, x, he, hb, hx, hc, hex, hn, hr⟩
+    exact ⟨x, ⟨b, e, he, hb, hx⟩, hc, hex, hn, hr⟩
+
+theorem contingentRootAncestorOfThinker_iff_bearers {m : Profile W B}
+    {Occurs : Episode → Prop} {Bears : B → Episode → Prop} {w : W} :
+    ContingentRootAncestorOfThinker m Occurs Bears w ↔
+      ∃ b e x, Occurs e ∧ Bears b e ∧ GroundAncestor m w x b ∧
+        m.concrete x ∧ m.ontic.ExistsAt w x ∧ ContingentAt m.ontic w x ∧
+          ∀ y, ¬ ActualConcreteGround m w y x := by
+  constructor
+  · rintro ⟨x, ⟨b, e, he, hb, hx⟩, hc, hex, ht, hr⟩
+    exact ⟨b, e, x, he, hb, hx, hc, hex, ht, hr⟩
+  · rintro ⟨b, e, x, he, hb, hx, hc, hex, ht, hr⟩
+    exact ⟨x, ⟨b, e, he, hb, hx⟩, hc, hex, ht, hr⟩
+
 /-- The thinker-local conclusion gives the existing `NecessaryConcreteAt`. -/
 theorem necessaryConcreteAt_of_ancestor {m : Profile W B} {Occurs : Episode → Prop}
     {Bears : B → Episode → Prop} {w : W}
     (h : NecessaryConcreteAncestorOfThinker m Occurs Bears w) :
     NecessaryConcreteAt m w := by
-  obtain ⟨_, _, x, _, _, _, hc, he, hn⟩ := h
+  obtain ⟨x, _, hc, he, hn⟩ := h
   exact ⟨x, hc, he, hn⟩
 
 /-! ## Comparison with the global premises -/

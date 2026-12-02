@@ -24,6 +24,7 @@ namespace TruthCore.Causality.ThinkingRootFork
 
 open TruthCore.Causality.BruteFoundationBoundary
 open TruthCore.Causality.CogitoNecessaryConcrete
+open TruthCore.Causality.GlobalGroundingScope (ThinkerGroundAncestor)
 open TruthCore.Causality.NecessaryRootFork
 open TruthCore.Causality.SelectedAncestry
 open TruthCore.German.Kant.CosmologicalInference (NecessaryAt ContingentAt)
@@ -90,10 +91,29 @@ def NecessaryThinkingRootOf (m : Profile W B) (w : W)
   ∃ n, Thinks Occurs Bears n ∧ GroundAncestor m w n selected ∧
     ActualRoot m w n ∧ NecessaryAt m.ontic w n
 
-/-- Existing Cogito premises pick the thinker `selected`; the remaining
-hypotheses are explicit local requirements for each possible chosen bearer. -/
+/-- A necessary thinking root in the thinker-local scope: some actual
+concrete ground-ancestor `n` of a bearer of an occurring thought
+(`ThinkerGroundAncestor`, #2296) itself bears an occurring thought, is an actual
+root of the selected relation and is necessary *de re* at `w`. Existing Cogito
+premises pick the bearer; the remaining hypotheses are explicit local
+requirements for each possible chosen bearer. Equivalent to
+`NecessaryThinkingRootOf` at some bearer of an occurring thought
+(`necessaryThinkingRootOfThought_iff_bearers`). -/
 def NecessaryThinkingRootOfThought (m : Profile W B) (w : W)
     (Occurs : Episode → Prop) (Bears : B → Episode → Prop) : Prop :=
-  ∃ b e, Occurs e ∧ Bears b e ∧ NecessaryThinkingRootOf m w Occurs Bears b
+  ∃ n, ThinkerGroundAncestor m Occurs Bears w n ∧ Thinks Occurs Bears n ∧
+    ActualRoot m w n ∧ NecessaryAt m.ontic w n
+
+/-- The pre-#2296 form: the thinker-local scope stated inline, through a
+chosen bearer `b` and `NecessaryThinkingRootOf` at `b`. -/
+theorem necessaryThinkingRootOfThought_iff_bearers {m : Profile W B} {w : W}
+    {Occurs : Episode → Prop} {Bears : B → Episode → Prop} :
+    NecessaryThinkingRootOfThought m w Occurs Bears ↔
+      ∃ b e, Occurs e ∧ Bears b e ∧ NecessaryThinkingRootOf m w Occurs Bears b := by
+  constructor
+  · rintro ⟨n, ⟨b, e, he, hb, hAnc⟩, hThink, hRoot, hNec⟩
+    exact ⟨b, e, he, hb, n, hThink, hAnc, hRoot, hNec⟩
+  · rintro ⟨b, e, he, hb, n, hThink, hAnc, hRoot, hNec⟩
+    exact ⟨n, ⟨b, e, he, hb, hAnc⟩, hThink, hRoot, hNec⟩
 
 end TruthCore.Causality.ThinkingRootFork

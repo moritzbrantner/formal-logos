@@ -2,7 +2,7 @@
 #   docker build -f deploy/truth-mcp/Dockerfile -t truth-mcp .
 # The image holds only the two binaries; the server clones the public
 # repository into /data at runtime (deploy/truth-mcp/refresh.sh).
-FROM rust:1-bookworm@sha256:75d26c23c24cc6ea1cdabf0714a6bff8fd7bf3248716043fd7ae86dac7f41b94 AS build
+FROM rust:1-bookworm@sha256:49b7b30d7c9511319995d1d5f6ad7a1859588064d6d8cb67dac487c548d71d86 AS build
 WORKDIR /src
 COPY Cargo.toml Cargo.lock ./
 COPY truth truth

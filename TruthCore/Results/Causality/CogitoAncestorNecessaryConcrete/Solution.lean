@@ -28,9 +28,9 @@ theorem necessaryAncestorOfFork {W B Episode : Type} (m : Profile W B)
     (hFork : ThinkerAncestryRootFork m Occurs Bears w)
     (hGrounded : ThinkerAncestryGrounded m Occurs Bears w) :
     NecessaryConcreteAncestorOfThinker m Occurs Bears w := by
-  rcases hFork with hNecessary | ⟨b, e, x, he, hb, hAnc, hc, hx, hContingent, hRoot⟩
+  rcases hFork with hNecessary | ⟨x, hAnc, hc, hx, hContingent, hRoot⟩
   · exact hNecessary
-  · obtain ⟨y, hy⟩ := hGrounded b e x he hb hAnc hc hx hContingent
+  · obtain ⟨y, hy⟩ := hGrounded x hAnc hc hx hContingent
     exact absurd hy (hRoot y)
 
 end TruthCore.Results.Causality.CogitoAncestorNecessaryConcrete

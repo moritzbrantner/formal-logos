@@ -42,13 +42,14 @@ lean = "NecessaryThinkingRootOfThought"
 paraphrase = "Some bearer b of an occurring thought has one actual concrete ground ancestor n (b itself or reached by a finite ground path) that bears an occurring thought, is concrete and exists at the selected world, has no incoming actual concrete ground at that world, and exists at every world accessible from it. The same n satisfies thinking, ancestry, selected-relation rootness and de re modal necessity. It is not asserted to think in all accessible worlds, to be underived under other relations, unique or God."
 definitions = [
   "12c3b24c-f278-499a-b127-db56a407af4c",
+  "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
   "2665e6cb-6cec-4185-a290-ee7f37f662b3",
   "a1b2e330-388f-4120-bc5c-969642317792",
   "52352824-6be9-53c6-83d4-82fed9a08cbb",
   "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
   "8181eef7-4f03-42c3-bc1b-f440acc4556d"
 ]
-disambiguations = ["1272a7e5-e3e1-4c91-a1d3-343018262841"]
+disambiguations = ["1272a7e5-e3e1-4c91-a1d3-343018262841", "c529e8d3-43e3-53a8-a82f-3955e9815265"]
 
 [[argument]]
 id = "a66aacdc-fe5b-4fc2-a6d3-00c639cbb6f4"
@@ -71,6 +72,7 @@ conclusion = "An occurring thought has a necessary actual thinking ground root"
 # explicit bearer bridges, not the InhabitedConcreteAt population predicate.
 definitions = [
   "12c3b24c-f278-499a-b127-db56a407af4c",
+  "c86cc1d1-c09f-5296-8ab9-2e5ddf217dce",
   "51d205db-399e-4524-8e15-e04cf2532e24",
   "6f53f286-b5e8-4b75-997a-8e314e97d6ff",
   "2665e6cb-6cec-4185-a290-ee7f37f662b3",
@@ -96,12 +98,14 @@ sense_bridges = [
 ]
 # WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT runs cone (_3) -> thinker-local (_1): the
 # premises are cone-scoped thinking-bearer premises and the conclusion is a root
-# among a thinker's ground-ancestors (#2292 corrected the direction). The
-# conclusion states that scope inline, so it reaches no sense until the thinker
-# vocabulary is routed through ThinkerGroundAncestor; the bridge records the
-# passage the argument proves.
+# among a thinker's ground-ancestors (#2292 corrected the direction). Since
+# #2296 the conclusion is stated over ThinkerGroundAncestor and links _1, so the
+# argument uses _3 and _1; the bridge records the passage the argument proves.
+# The relation between the scopes is the premise-free result 415a6304
+# (BearerConesInThinkerScope: a bearer's cone lies in the thinker-local scope),
+# specs/thinker-scope-cones-2296.toml.
 rule = "Literal excluded-middle fork and accessible induction over the restricted thinking ancestor relation"
-meaning = "Select one actual concrete bearer via the existing Cogito result and the two separate actuality bridges. At every thinking ancestor x, excluded middle covers exactly P(x) or ¬P(x) under the *same* mediate G+ sense. Under P(x), a distinct earlier thinking G-ancestor c exists and accessibility of this restricted relation allows recursion while preserving the original bearer's finite ancestry. Under ¬P(x), no-fresh-thinker forces absence of any actual concrete G predecessor, so x is a thinking actual root. The separate contingent-thinker anti-brute premise excludes contingency of this SAME terminal witness, yielding accessibility-relative de re NecessaryAt. The proof uses no all-ground accessibility, no grounding of nonthinking contingent ancestors, no necessary→underived principle and no uniqueness/esse/God naming. The original direct existential-sustenance reading requires a separate philosophical translation; no independence premise or its negation is silently imported. Analyst reconstruction; attribution deferred. #1743/#1791; named downstream bridge #1787, not connected yet."
+meaning = "Select one actual concrete bearer via the existing Cogito result and the two separate actuality bridges. At every thinking ancestor x, excluded middle covers exactly P(x) or ¬P(x) under the *same* mediate G+ sense. Under P(x), a distinct earlier thinking G-ancestor c exists and accessibility of this restricted relation allows recursion while preserving the original bearer's finite ancestry. Under ¬P(x), no-fresh-thinker forces absence of any actual concrete G predecessor, so x is a thinking actual root. The separate contingent-thinker anti-brute premise excludes contingency of this SAME terminal witness, yielding accessibility-relative de re NecessaryAt. The proof uses no all-ground accessibility, no grounding of nonthinking contingent ancestors, no necessary→underived principle and no uniqueness/esse/God naming. The original direct existential-sustenance reading requires a separate philosophical translation; no independence premise or its negation is silently imported. The premises are scoped to the chosen bearer's selected cone (WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT_3) and the conclusion places the root in the thinker-local scope (_1); the proof makes that step by the inclusion of a bearer's cone in the thinker scope, registered premise-free as result 415a6304 (BearerConesInThinkerScope), which the conclusion-role bridge _3 -> _1 records. Analyst reconstruction; attribution deferred. #1743/#1791; named downstream bridge #1787, not connected yet."
 # The selected sense is the ThinkerPredecessor definition in the argument and
 # the premise's declared Lean type. The conclusion is an existential *root*,
 # so assigning that predecessor sense to the result's theorem head would fail

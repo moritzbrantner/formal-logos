@@ -39,8 +39,8 @@ theorem ancestryRootForkWithRoot {W B Episode : Type}
   rcases TruthCore.Causality.SelectedAncestry.rootForkOfAccessibility m w b
       ⟨hConcrete b e he hb, hExists b e he hb⟩ (hAcc b e he hb) hEM with
       ⟨x, ⟨⟨hc, hx⟩, hanc⟩, hn, hRoot⟩ | ⟨x, ⟨⟨hc, hx⟩, hanc⟩, ht, hRoot⟩
-  · exact Or.inl ⟨b, e, x, he, hb, hanc, hc, hx, hn, hRoot⟩
-  · exact Or.inr ⟨b, e, x, he, hb, hanc, hc, hx, ht, hRoot⟩
+  · exact Or.inl ⟨x, ⟨b, e, he, hb, hanc⟩, hc, hx, hn, hRoot⟩
+  · exact Or.inr ⟨x, ⟨b, e, he, hb, hanc⟩, hc, hx, ht, hRoot⟩
 
 /-- Original frozen fork, projected from the same descent with its minimality
 fact retained by `ancestryRootForkWithRoot`. -/
@@ -54,8 +54,8 @@ theorem ancestryRootFork {W B Episode : Type}
     (hEM : ExcludedMiddle) :
     ThinkerAncestryRootFork m Occurs Bears w := by
   rcases ancestryRootForkWithRoot m Occurs Bears w hOccurs hBearer hConcrete hExists hAcc hEM with
-    ⟨b, e, x, he, hb, ha, hc, hx, hn, _⟩ | h
-  · exact Or.inl ⟨b, e, x, he, hb, ha, hc, hx, hn⟩
+    ⟨x, ha, hc, hx, hn, _⟩ | h
+  · exact Or.inl ⟨x, ha, hc, hx, hn⟩
   · exact Or.inr h
 
 /-- The same minimal ancestor is necessary: the original ancestry-grounding
@@ -71,9 +71,9 @@ theorem necessaryConcreteRootAncestor {W B Episode : Type}
     (hEM : ExcludedMiddle) :
     NecessaryConcreteRootAncestorOfThinker m Occurs Bears w := by
   rcases ancestryRootForkWithRoot m Occurs Bears w hOccurs hBearer hConcrete hExists hAcc hEM with
-    h | ⟨b, e, x, he, hb, ha, hc, hx, ht, hroot⟩
+    h | ⟨x, ha, hc, hx, ht, hroot⟩
   · exact h
-  · obtain ⟨y, hy⟩ := hGrounded b e x he hb ha hc hx ht
+  · obtain ⟨y, hy⟩ := hGrounded x ha hc hx ht
     exact (hroot y hy).elim
 
 /-- Adding the thinker-local anti-brute-root principle closes the second horn
@@ -89,10 +89,10 @@ theorem necessaryConcreteAncestor {W B Episode : Type}
     (hGrounded : ThinkerAncestryGrounded m Occurs Bears w)
     (hEM : ExcludedMiddle) :
     NecessaryConcreteAncestorOfThinker m Occurs Bears w := by
-  obtain ⟨b, e, x, he, hb, ha, hc, hx, hn, _⟩ :=
+  obtain ⟨x, ha, hc, hx, hn, _⟩ :=
     necessaryConcreteRootAncestor m Occurs Bears w
       hOccurs hBearer hConcrete hExists hAcc hGrounded hEM
-  exact ⟨b, e, x, he, hb, ha, hc, hx, hn⟩
+  exact ⟨x, ha, hc, hx, hn⟩
 
 /-! ## Controls -/
 
@@ -101,7 +101,7 @@ theorem globalImpliesLocal : GlobalPremisesImplyThinkerLocal := by
   refine ⟨?_, ?_⟩
   · intro hWF b _ _ _
     exact Subrelation.accessible (fun h => h.2.2) (hWF.apply b)
-  · intro hDep _ _ x _ _ _ hc hex hcont
+  · intro hDep x _ hc hex hcont
     obtain ⟨y, hyc, hye, hyg⟩ := hDep x hc hex hcont
     exact ⟨y, hyc, hye, hyg⟩
 
@@ -140,7 +140,7 @@ theorem strictlyWeaker : StrictlyWeakerModel := by
     | left => exact hb.elim
     | right => exact hb.elim
     | brute => exact hb.elim
-  · intro b _ x _ hb hanc _ _ hcont
+  · rintro x ⟨b, _, _, hb, hanc⟩ _ _ hcont
     cases b with
     | thinker =>
       have hx := strict_ancestor_eq hanc
@@ -150,7 +150,7 @@ theorem strictlyWeaker : StrictlyWeakerModel := by
     | left => exact hb.elim
     | right => exact hb.elim
     | brute => exact hb.elim
-  · exact ⟨Cand.thinker, (), Cand.thinker, trivial, trivial, Relation.ReflTransGen.refl,
+  · exact ⟨Cand.thinker, ⟨Cand.thinker, (), trivial, trivial, Relation.ReflTransGen.refl⟩,
       trivial, trivial, fun _ _ => trivial⟩
   · intro ⟨_, v, _, hv⟩
     exact hv trivial
@@ -176,49 +176,49 @@ theorem ancestryControls : CogitoAncestryControls := by
   -- O omitted
   · refine ⟨unitProfile True True, fun _ => False, fun _ _ => True, fun ⟨_, h⟩ => h,
       fun _ h => h.elim, fun _ _ h => h.elim, fun _ _ h => h.elim, fun _ _ h => h.elim,
-      fun _ _ _ h => h.elim, ?_⟩
-    intro ⟨_, _, _, h, _⟩
+      fun _ ⟨_, _, h, _⟩ => h.elim, ?_⟩
+    intro ⟨_, ⟨_, _, h, _⟩, _⟩
     exact h
   -- B omitted
   · refine ⟨unitProfile True True, fun _ => True, fun _ _ => False, ⟨(), trivial⟩,
       fun h => (h () trivial).elim fun _ h => h, fun _ _ _ h => h.elim,
-      fun _ _ _ h => h.elim, fun _ _ _ h => h.elim, fun _ _ _ _ h => h.elim, ?_⟩
-    intro ⟨_, _, _, _, h, _⟩
+      fun _ _ _ h => h.elim, fun _ _ _ h => h.elim, fun _ ⟨_, _, _, h, _⟩ => h.elim, ?_⟩
+    intro ⟨_, ⟨_, _, _, h, _⟩, _⟩
     exact h
   -- C omitted: an existing, non-concrete bearer
   · refine ⟨unitProfile True False, fun _ => True, fun _ _ => True, ⟨(), trivial⟩,
       fun _ _ => ⟨(), trivial⟩, fun h => h () () trivial trivial,
       fun _ _ _ _ => trivial, fun _ _ _ _ => Acc.intro _ fun _ h => h.2.2.elim,
-      fun _ _ _ _ _ _ hc => hc.elim, ?_⟩
-    intro ⟨_, _, _, _, _, _, hc, _⟩
+      fun _ _ hc => hc.elim, ?_⟩
+    intro ⟨_, _, hc, _⟩
     exact hc
   -- E omitted: a concrete bearer existing nowhere
   · refine ⟨unitProfile False True, fun _ => True, fun _ _ => True, ⟨(), trivial⟩,
       fun _ _ => ⟨(), trivial⟩, fun _ _ _ _ => trivial,
       fun h => h () () trivial trivial, fun _ _ _ _ => Acc.intro _ fun _ h => h.2.2.elim,
-      fun _ _ _ _ _ _ _ hex => hex.elim, ?_⟩
-    intro ⟨_, _, _, _, _, _, _, hex, _⟩
+      fun _ _ _ hex => hex.elim, ?_⟩
+    intro ⟨_, _, _, hex, _⟩
     exact hex
   -- local well-foundedness omitted: a two-cycle through the thinker
   · refine ⟨⟨(), trivial⟩, fun _ _ => ⟨true, rfl⟩, fun _ _ _ _ => trivial,
       fun _ _ _ _ => rfl, ?_, ?_, ?_⟩
     · intro h
       exact cycle_not_acc true (h true () trivial rfl)
-    · intro _ _ x _ _ _ _ _ _
+    · intro x _ _ _ _
       cases x with
       | false => exact ⟨true, trivial, rfl, Bool.noConfusion⟩
       | true => exact ⟨false, trivial, rfl, Bool.noConfusion⟩
-    · intro ⟨_, _, x, _, _, _, _, _, hn⟩
+    · intro ⟨x, _, _, _, hn⟩
       have h : (false : Bool) = true := hn false trivial
       exact Bool.noConfusion h
   -- local anti-brute-root omitted: a contingent, ungrounded thinker
   · refine ⟨⟨(), trivial⟩, fun _ _ => ⟨(), trivial⟩, fun _ _ _ _ => trivial,
       fun _ _ _ _ => rfl, fun _ _ _ _ => Acc.intro _ fun _ h => h.2.2.elim, ?_, ?_⟩
     · intro h
-      obtain ⟨_, _, _, hy⟩ := h () () () trivial trivial Relation.ReflTransGen.refl trivial rfl
-        ⟨rfl, false, trivial, fun h => Bool.noConfusion h⟩
+      obtain ⟨_, _, _, hy⟩ := h () ⟨(), (), trivial, trivial, Relation.ReflTransGen.refl⟩
+        trivial rfl ⟨rfl, false, trivial, fun h => Bool.noConfusion h⟩
       exact hy
-    · intro ⟨_, _, _, _, _, _, _, _, hn⟩
+    · intro ⟨_, _, _, _, hn⟩
       have h : (false : Bool) = true := hn false trivial
       exact Bool.noConfusion h
 
