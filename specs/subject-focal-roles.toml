@@ -7,13 +7,13 @@ results = "TruthCore.Results.Causality.SubjectFocalRoles"
 definitions = ["283c7d89-9f77-41b3-9370-866108af90f7", "036a22b2-c6da-4278-867c-6fd9c91eb047"]
 id = "Subject focal role diversity"
 lean = "RoleDiversity"
-paraphrase = "For the explicitly analyst subject/accident candidate, populated primary and secondary predication accounts have distinct extensions: a secondary is not a substance. This does not interpret all diverse rationes or complete BEING_4."
+paraphrase = "For the explicitly analyst subject/accident candidate, populated primary and secondary predication accounts have distinct extensions: a secondary is not a substance. This does not interpret all diverse rationes or complete BEING_UNIVOCITY_2."
 
 [[statement]]
 definitions = ["283c7d89-9f77-41b3-9370-866108af90f7", "036a22b2-c6da-4278-867c-6fd9c91eb047"]
 id = "Subject focal role controls"
 lean = "Controls"
-paraphrase = "A four-individual one-world analyst subject/accident interpretation has populated distinct accounts and independently admits or denies the causal interface, degree comparability, calibration and a common substance instance; three open bridge omissions fail. Full BEING_4 applicability remains unresolved."
+paraphrase = "A four-individual one-world analyst subject/accident interpretation has populated distinct accounts and independently admits or denies the causal interface, degree comparability, calibration and a common substance instance; three open bridge omissions fail. Full BEING_UNIVOCITY_2 applicability remains unresolved."
 
 [[statement]]
 definitions = ["283c7d89-9f77-41b3-9370-866108af90f7", "036a22b2-c6da-4278-867c-6fd9c91eb047"]
@@ -39,7 +39,7 @@ theorem = "roleDiversity"
 premises = []
 conclusion = "Subject focal role diversity"
 rule = "Existential elimination and disjoint role extensions"
-meaning = "Analyst conditional semantic consequence: the explicit endpoint constraints imply disjointness and two populated different role accounts. This body is more than role labels but does not encode every philosophical ratio or the original BEING_4 applications. No premise truth or root closure."
+meaning = "Analyst conditional semantic consequence: the explicit endpoint constraints imply disjointness and two populated different role accounts. This body is more than role labels but does not encode every philosophical ratio or the original BEING_UNIVOCITY_2 applications. No premise truth or root closure."
 
 [[argument]]
 id = "Subject focal role controls, checked"
@@ -55,8 +55,8 @@ rival_statement_id = "Subject focal role controls"
 sense_definition_id = "Subject focal predication (analyst candidate)"
 outcome = "model-witnessed"
 conditions = "SubjectFocalReading existsAt substance common, CreatureSubjectBridge, CommonCenter at 0. Controls proves OrderedToPrimaryAsCauseReading for subjectCause and its negation for noCause; efficient content is supplied independently by the named assignment."
-scope = "Same Control.B (four named individuals) individuals, one implicit world, existence, substance, common inherence, HasBeing, Creature and primary 0. Only CausesIn changes between the two assignments. This tests a candidate instance of the exact interface, not full sourced BEING_4."
-coverage = "Only primary substance and secondary subject-dependent accident accounts. No claim to all focal roles or all BEING_4 meanings."
+scope = "Same Control.B (four named individuals) individuals, one implicit world, existence, substance, common inherence, HasBeing, Creature and primary 0. Only CausesIn changes between the two assignments. This tests a candidate instance of the exact interface, not full sourced BEING_UNIVOCITY_2."
+coverage = "Only primary substance and secondary subject-dependent accident accounts. No claim to all focal roles or all BEING_UNIVOCITY_2 meanings."
 exclusivity = "The two candidate accounts are disjoint by endpoint constraints, as roleDiversity proves; this does not select a historical reading or exclude rival frameworks."
 witness = "Control.common edges 2->0 and 3->0; subjects 0 and 1, accidents 2 and 3. Control.subjectCause satisfies and noCause violates the interface in the SAME nonempty interpretation."
 next_step = "Test whether the subject-to-efficient-cause translation is philosophically applicable to this same dependence, and separately whether all intended creatures can be secondary subjects."
@@ -71,14 +71,14 @@ scope = "Same Control.B (four named individuals), one implicit world, existence,
 coverage = "Only the selected two-role analyst interpretation; partial and total degree assignments are finite tests, not exhaustive approaches or all focal senses."
 exclusivity = "Assignments select their explicit parameter values. They do not force exclusive philosophical readings or assert a univocal scalar ontology."
 witness = "Controls: partialNear 2=(true,false) and partialNear 0=(false,true); totalNear assigns 0,1,2,3 to the four named individuals. With totalNear fixed, totalMore is its strict comparison, noMore is empty. Both role accounts remain populated."
-next_step = "Supply a nonstipulative approach interpretation/calibration for the same intended full BEING_4 meaning; neither arbitrary finite grading nor subject dependence provides it."
+next_step = "Supply a nonstipulative approach interpretation/calibration for the same intended full BEING_UNIVOCITY_2 meaning; neither arbitrary finite grading nor subject dependence provides it."
 
 [[argument.research_comparisons]]
 target_statement_id = "30a8373c-5188-581b-b746-e319d71311e4"
 rival_statement_id = "Subject focal role controls"
 sense_definition_id = "954583f0-97f4-5f94-8fce-9e52ea267929"
 outcome = "unresolved"
-conditions = "The closed controls interpret only the new analyst subject/accident body. No theorem binds full BEING_4 to this candidate."
+conditions = "The closed controls interpret only the new analyst subject/accident body. No theorem binds full BEING_UNIVOCITY_2 to this candidate."
 scope = "Original diverse-rationes, substance-focal and God/creature source meanings kept distinct. Missing mappings are not model compatibility or countermodels to the original definition."
 coverage = "No full source-meaning coverage supplied."
 exclusivity = "No intended-reading selection supplied."
@@ -104,7 +104,7 @@ premises = ["Every selected creature is secondary in the subject account", "A co
 conclusion = "30a8373c-5188-581b-b746-e319d71311e4"
 rule = "Immediate composition of open bridges"
 transcription = "assembly"
-meaning = "Transcription: applies the openly supplied subject-to-CausesIn bridge to the common-center edge obtained from creature applicability. The candidate role semantics alone supplies none of these bridges. This is a conditional instance of the existing root interface, not a new independent efficient-causal derivation, premise establishment or full BEING_4 completion."
+meaning = "Transcription: applies the openly supplied subject-to-CausesIn bridge to the common-center edge obtained from creature applicability. The candidate role semantics alone supplies none of these bridges. This is a conditional instance of the existing root interface, not a new independent efficient-causal derivation, premise establishment or full BEING_UNIVOCITY_2 completion."
 
 [[relation]]
 id = "8aa6abdc-6b82-4502-b6e9-68d3feee3160"
