@@ -1,0 +1,14 @@
+{
+  "id": "a05103b9-8443-4f5e-b319-4a7a2677cc01",
+  "label": "Unentered borrowed region excludes NECESSARY_2 self-support (inference)",
+  "input_statement_ids": [
+    "53e14bb5-66e0-48d5-9f1a-60218f49a4ab",
+    "9bf1bb0a-4d20-4bec-9082-666f16b710e6",
+    "9592a1eb-4a0c-4314-8b97-1079d832d65e"
+  ],
+  "output_statement_id": "7ff89ef4-13db-462b-b387-822ed02a2eab",
+  "rule": "Full-ground/full-supply correspondence and the first-entry lemma",
+  "meaning": "At a hypothetical self-edge of a NECESSARY_2 concretum a at v, the presentation derives a strict full ground of a's existence from admissible inputs. By the checked correspondence between PLG strict full grounds and FullSupply through initial full records (strictFull_iff_fullSupply, needing consistency), that existence is then fully supplied from its strict partial grounds; by the first-entry lemma some fact that a's existence weakly grounds is supplied by records using none of those facts, contradicting the no-entry bridge. Hence no such self-edge. Weak cycles, infinite strict descent and self-enabling records elsewhere are not excluded, and an autonomous full ground (an entry) defeats the no-entry bridge rather than the route's logic.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

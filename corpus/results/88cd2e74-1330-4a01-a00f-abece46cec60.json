@@ -1,0 +1,11 @@
+{
+  "id": "88cd2e74-1330-4a01-a00f-abece46cec60",
+  "label": "Borrowed strict source excludes NECESSARY_2 self-support",
+  "argument_id": "c0523788-9caf-4334-9bc5-975d67180d0d",
+  "challenge_module": "TruthCore.Results.Causality.BorrowedFullGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.BorrowedFullGround.Solution",
+  "theorem": "TruthCore.Results.Causality.BorrowedFullGround.selfSupportBanOfBorrowedSource",
+  "comparator_config": "results/88cd2e74-1330-4a01-a00f-abece46cec60/comparator.json",
+  "status": "solution-present",
+  "description": "Non-transcription conditional route to 7ff89ef4: the conclusion is derived through PLG rules from the consistency premise and the two OPEN self-edge bridges, none of which states it. Neither bridge is established; the borrowing bridge in particular needs a positive reason that the source obtains in virtue of the bearer's existence, not mere predication or co-presence. With source v a = positive a the borrowing bridge holds by PLG Identity and the route reduces to the strict bridge plus Non-Circularity, so its weight rests on the strict bridge and on the irreflexivity carried by consistency."
+}

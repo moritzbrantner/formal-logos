@@ -1,0 +1,94 @@
+# #2316: existential non-borrowing and complete joint grounds of the necessary
+# bearer. Analyst formulations, attribution deferred. Two conditional routes to
+# the self-support ban 7ff89ef4 through OPEN bridges between the selected
+# Profile.grounds relation and an independently specified PLG presentation of
+# facts, plus matched controls. Reuses the #2317 helpers (promoted to
+# TruthCore.Causality.ConstitutiveSupply) through the general entry lemma of
+# TruthCore.Causality.BorrowedRegionEntry.
+[batch]
+vocab = "TruthCore.Causality.BorrowedFullGround"
+results = "TruthCore.Results.Causality.BorrowedFullGround"
+
+[[statement]]
+id = "Selected PLG fact presentations are consistent at every world"
+lean = "PresentationsConsistent"
+paraphrase = "OPEN analyst premise, attribution deferred: for every world v, the selected presentation S v of initial ground sequents over the mixed positive/essential/other fact labels is PLG-consistent (some sequent is not derivable from it in Fine's PLG). Through PLG's rules this includes Non-Circularity (no fact is a derivable strict partial ground of itself) together with mixed transitivity, which is exactly what self-grounding and causa-sui positions dispute. It is a property of the specified presentations, not an axiom that all actual explanation is consistent or that the presentation is complete or faithful."
+definitions = ["df5284cb-8f1f-5b61-9b1c-ee4c1544b469", "e21a82a2-5129-554c-947e-597f22a567ab"]
+disambiguations = ["23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
+
+[[statement]]
+id = "At a NECESSARY_2 self-edge the selected source fact strictly grounds the bearer's existence"
+lean = "SelfEdgeSourceStrict"
+paraphrase = "OPEN analyst bridge, attribution deferred: whenever a concrete candidate a, existing at every world accessible from w, exists at a world v and stands to itself in the profile's selected support relation at v, the selected supporting fact source v a is a derivable strict partial ground of a's positive existence fact in the presentation at v (it contributes to that existence fact obtaining). It does not identify the selected relation with ground, and says nothing where there is no self-edge."
+definitions = ["053c614b-0faf-4be6-92a6-cf86d888fed9", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "9146789d-5b36-572f-baa1-7eef28967793", "5d9a94e0-d64b-53ca-b9cc-504735060e0a", "e21a82a2-5129-554c-947e-597f22a567ab"]
+disambiguations = ["6f1d1395-7c1d-5bd5-a45d-03380857aed6", "5d15d8f2-1080-53c9-886f-cee2a4ff23a9", "23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
+
+[[statement]]
+id = "At a NECESSARY_2 self-edge the bearer's existence weakly grounds the selected source fact"
+lean = "SelfEdgeSourceBorrows"
+paraphrase = "OPEN analyst bridge, attribution deferred: at such a self-edge (a concrete candidate necessary relative to w that exists at v and supports itself in the selected relation at v), a's positive existence fact is a derivable weak partial ground of the selected supporting fact source v a in the presentation at v: the supporting fact obtains at least partly in virtue of that very existence. Mere predication of a, existence-conditional content, necessary co-presence or material implication do not establish it."
+definitions = ["053c614b-0faf-4be6-92a6-cf86d888fed9", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "9146789d-5b36-572f-baa1-7eef28967793", "df5284cb-8f1f-5b61-9b1c-ee4c1544b469", "e21a82a2-5129-554c-947e-597f22a567ab"]
+disambiguations = ["6f1d1395-7c1d-5bd5-a45d-03380857aed6", "5d15d8f2-1080-53c9-886f-cee2a4ff23a9", "23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
+
+[[statement]]
+id = "A NECESSARY_2 self-edge comes with a strict full ground of the bearer's existence"
+lean = "SelfEdgeStrictFullGround"
+paraphrase = "OPEN analyst bridge, attribution deferred: at such a self-edge (a concrete candidate necessary relative to w that exists at v and supports itself in the selected relation at v), the presentation at v derives some strict full ground of a's positive existence fact all of whose antecedents satisfy the selected admissibility filter I v. The type does not tie that ground to the content of the self-edge; the intended reading is that a self-edge claims a complete strict account of that existence, not mere contribution, enabling or maintenance."
+definitions = ["053c614b-0faf-4be6-92a6-cf86d888fed9", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "9146789d-5b36-572f-baa1-7eef28967793", "df5284cb-8f1f-5b61-9b1c-ee4c1544b469", "e21a82a2-5129-554c-947e-597f22a567ab"]
+disambiguations = ["6f1d1395-7c1d-5bd5-a45d-03380857aed6", "5d15d8f2-1080-53c9-886f-cee2a4ff23a9", "23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
+
+[[statement]]
+id = "At a NECESSARY_2 self-edge the bearer's existence has no independently entered borrowed region"
+lean = "SelfEdgeNoIndependentEntry"
+paraphrase = "OPEN analyst bridge, attribution deferred: at such a self-edge, no fact that a's positive existence weakly grounds in the presentation at v (including that existence itself) is fully supplied, from admissible strict partial grounds of that existence, by the initial full ground records that use none of those borrowing facts. It reads the self-edge as one whose account borrows the existence it explains. With consistency it excludes every admissible strict full ground of that existence and is strictly stronger than that exclusion; any admissible strict full ground (for example one from an essential fact that the existence does not ground, provided that fact satisfies I v) makes it false. The filter I is shared with the complete-ground bridge, so excluding a rival's facts through I would hide that rival."
+definitions = ["053c614b-0faf-4be6-92a6-cf86d888fed9", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "9146789d-5b36-572f-baa1-7eef28967793", "df5284cb-8f1f-5b61-9b1c-ee4c1544b469", "e21a82a2-5129-554c-947e-597f22a567ab", "debff412-51c1-4ddb-9289-94ef2d039f41", "2547bfd4-7a05-4ddf-9801-eb63165faeab", "d6597ec4-b1b1-4477-8ed8-1554d46da675"]
+disambiguations = ["6f1d1395-7c1d-5bd5-a45d-03380857aed6", "5d15d8f2-1080-53c9-886f-cee2a4ff23a9", "23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
+
+[[statement]]
+id = "Borrowed full-ground matched controls"
+lean = "Control.Controls"
+paraphrase = "Five finite PLG presentations over fact labels a, f, b, c, s. A mixed self-enabling record ({f, a} weakly fully grounds a, f strictly partially grounds a) is consistent and derives no full ground of a omitting a; adding the strict full ground {f} of a keeps it consistent with the mixed record present. An indirect presentation (f strictly partially grounds a, {f, b} weakly fully grounds a, {a} weakly fully grounds b) is consistent, its only initial full record for a omits a, its borrowed region has no independent entry, and a has no strict full ground; adding {f} as a weak full ground of b keeps it consistent and derives {f} as a strict full ground of a. In an entry-only presentation the borrowed region of a has an independent entry (b) while a still has no strict full ground. Formal interpretations only, not metaphysical models."
+definitions = ["df5284cb-8f1f-5b61-9b1c-ee4c1544b469", "debff412-51c1-4ddb-9289-94ef2d039f41", "2547bfd4-7a05-4ddf-9801-eb63165faeab", "d6597ec4-b1b1-4477-8ed8-1554d46da675"]
+disambiguations = ["23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
+
+[[argument]]
+id = "Borrowed strict source excludes NECESSARY_2 self-support"
+theorem = "selfSupportBanOfBorrowedSource"
+premises = ["Selected PLG fact presentations are consistent at every world", "At a NECESSARY_2 self-edge the selected source fact strictly grounds the bearer's existence", "At a NECESSARY_2 self-edge the bearer's existence weakly grounds the selected source fact"]
+conclusion = "7ff89ef4-13db-462b-b387-822ed02a2eab"
+senses = { NECESSARY = "NECESSARY_2" }
+axioms = []
+rule = "PLG transitivity (weak then strict) and Non-Circularity in a consistent presentation"
+meaning = "At a hypothetical self-edge of a NECESSARY_2 concretum a at v, the selected source fact strictly grounds a's positive existence and that existence weakly grounds the source, so PLG's (≼/≺) transitivity derives a strict partial self-ground of a's existence, which no consistent presentation derives (strictIrrefl). Hence no such self-edge. The selected relation is not identified with ground; the two bridges carry the passage and stay OPEN. No well-foundedness, ban on weak cycles or modal deletion of a necessary being is used."
+description = "Non-transcription conditional route to 7ff89ef4: the conclusion is derived through PLG rules from the consistency premise and the two OPEN self-edge bridges, none of which states it. Neither bridge is established; the borrowing bridge in particular needs a positive reason that the source obtains in virtue of the bearer's existence, not mere predication or co-presence. With source v a = positive a the borrowing bridge holds by PLG Identity and the route reduces to the strict bridge plus Non-Circularity, so its weight rests on the strict bridge and on the irreflexivity carried by consistency."
+
+[[argument]]
+id = "Unentered borrowed region excludes NECESSARY_2 self-support"
+theorem = "selfSupportBanOfBorrowedRegion"
+premises = ["Selected PLG fact presentations are consistent at every world", "A NECESSARY_2 self-edge comes with a strict full ground of the bearer's existence", "At a NECESSARY_2 self-edge the bearer's existence has no independently entered borrowed region"]
+conclusion = "7ff89ef4-13db-462b-b387-822ed02a2eab"
+senses = { NECESSARY = "NECESSARY_2" }
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Full-ground/full-supply correspondence and the first-entry lemma"
+meaning = "At a hypothetical self-edge of a NECESSARY_2 concretum a at v, the presentation derives a strict full ground of a's existence from admissible inputs. By the checked correspondence between PLG strict full grounds and FullSupply through initial full records (strictFull_iff_fullSupply, needing consistency), that existence is then fully supplied from its strict partial grounds; by the first-entry lemma some fact that a's existence weakly grounds is supplied by records using none of those facts, contradicting the no-entry bridge. Hence no such self-edge. Weak cycles, infinite strict descent and self-enabling records elsewhere are not excluded, and an autonomous full ground (an entry) defeats the no-entry bridge rather than the route's logic."
+description = "Non-transcription conditional route to 7ff89ef4 through the checked full-ground characterization and entry lemma (the entry lemma's case split is classical, so the standard Mathlib axioms propext, Classical.choice and Quot.sound are used). The complete-ground bridge and the no-entry bridge stay OPEN: the first reads the self-edge as a claimed complete strict account, the second as a borrowing one; an autonomous intrinsic account of the necessary bearer's existence falsifies the second. Comparator also checks the general lemmas through this theorem's dependencies; noEntryControl is a checked companion."
+comparator_theorems = ["noEntryControl"]
+
+[[argument]]
+id = "Borrowed full-ground matched controls verified"
+theorem = "controls"
+premises = []
+conclusion = "Borrowed full-ground matched controls"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Explicit rank functions, the full-supply correspondence and trap/entry obstructions"
+meaning = "Consistency of each finite presentation is certified by an explicit rank (holdsAtRank_of_derivable); non-derivability of a strict full ground is shown through the full-supply correspondence and a trap or the absence of an independent entry; the repaired derivations are explicit cuts. These are formal interpretations of uninterpreted labels, not metaphysical models."
+
+[[relation]]
+id = "Test by Borrowed full-ground matched controls verified (borrowed region)"
+label = "Test by Borrowed full-ground matched controls verified (borrowed region)"
+subject_kind = "result"
+subject_id = "Borrowed full-ground matched controls verified"
+predicate = "tests"
+object_kind = "argument"
+object_id = "Unentered borrowed region excludes NECESSARY_2 self-support"
+note = "Separates the no-entry bridge from both a target-retention test (indirect borrowing omits the target from its only initial full record yet has no entry) and from the mere absence of a strict full ground (entry-only presentation), and shows that the mixed self-enabling record and an added autonomous full ground coexist consistently."

@@ -1,0 +1,10 @@
+{
+  "id": "32a03ca0-c33d-4f6d-aead-47dd62592003",
+  "label": "Test by Borrowed full-ground matched controls verified (borrowed region)",
+  "subject_kind": "result",
+  "subject_id": "48541c8f-99f8-4644-9a4e-8312e546e385",
+  "predicate": "tests",
+  "object_kind": "argument",
+  "object_id": "3a80ca45-13dc-41da-9d47-93c0657bbd77",
+  "note": "Separates the no-entry bridge from both a target-retention test (indirect borrowing omits the target from its only initial full record yet has no entry) and from the mere absence of a strict full ground (entry-only presentation), and shows that the mixed self-enabling record and an added autonomous full ground coexist consistently."
+}

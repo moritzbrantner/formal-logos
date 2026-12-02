@@ -1,0 +1,9 @@
+{
+  "id": "d6597ec4-b1b1-4477-8ed8-1554d46da675",
+  "label": "No independent entry into the borrowed region of a fact",
+  "term": "no independent entry into a borrowed region",
+  "definition": "NoIndependentEntry S I a holds when no member of BorrowedRegion S a has FullSupply, from stops that satisfy I and are derivable strict partial grounds of a, through those initial full records of S that consume no member of the region. Read informally: no fact that obtains partly in virtue of a can be fully accounted for from admissible strict partial grounds of a without already using such a fact. It is implied when every initial full record for a member of the region retains a member of the region (a borrowing trap), but in the generic Supply calculus no-entry is strictly weaker than the trap condition for a fixed region (BorrowedRegionEntry.Control.NoEntryControl, not a PLG borrowed-region instance).",
+  "basis": "stipulative",
+  "note": "Analyst formulation for #2316, attribution deferred, built on the #1724 deletion cut (ProductiveDeletion.withoutInputs) and the entry lemma BorrowedRegionEntry.supplyOrEntry. The cut removes records of the presentation, not facts from a world. With consistency, it excludes every strict full ground of a (noStrictFullGroundOfNoEntry), but it is not necessary for that exclusion (Control.Controls, entry-only case).",
+  "lean_declaration": "TruthCore.Causality.BorrowedFullGround.NoIndependentEntry"
+}

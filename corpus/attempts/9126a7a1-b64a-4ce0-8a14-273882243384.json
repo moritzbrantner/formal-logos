@@ -10,7 +10,7 @@
   "kind": "derivation",
   "outcome": "blocked",
   "summary": "Continued #2305 at the actual-bearer availability crux. Reused the mixed existence/exercise carrier, JointGroups, FullSupply and the existing trap obstruction. An unregistered candidate lifts a received-bearer region to both kinds of token, including required constitutive/enabling inputs rather than identifying all dependencies with productive contributions. A second candidate traces a mixed full-supply certificate to actual root access or a specific unmapped existence group on an actual ground-ancestor, retaining a genuine constitutive rival without inventing causal edges. The mapped case can feed, by instantiation not checked here, the existing q3a4 sourceOfAccess and world-relative necessary-foundation routes with their distinct bridges. Matched whole controls and 65,536 finite trap-preserving configurations and 24,000 path-audit target comparisons passed in Python; these are structural diagnostics only. See docs/notes/explanatory-closure-745.md, Can a constituted whole remove the bearer-actuality deficit? and the linked scratch candidate. Prior reviewed conditional judgment is retained; no premise established. The scratch elaborated with lake env lean on 2026-12-02 after one repair in rootOrGap; the independent semantic challenge (REPAIR, no P1) was applied.",
-  "blocker": "The candidates are unregistered scratch with no Comparator certificate (they elaborate with lake env lean, 2026-12-02). The substantive application still needs evidence of the actual required bearer-availability inputs and a justified full productive account with legitimate existence stops, or a positively warranted global existence-conveying explanation on the same scope. The one-recipient result does not discharge universal CCR, contingent dependence, modal support coverage or same-witness attribute bridges.",
+  "blocker": "The candidates are unregistered helpers with no Comparator certificate (scratch in #2317; promoted to the library module TruthCore.Causality.ConstitutiveSupply by #2316, where noFullSupplyInCut now follows from the general entry lemma). The substantive application still needs evidence of the actual required bearer-availability inputs and a justified full productive account with legitimate existence stops, or a positively warranted global existence-conveying explanation on the same scope. The one-recipient result does not discharge universal CCR, contingent dependence, modal support coverage or same-witness attribute bridges.",
   "evidence": [
     "PR-2305",
     "PR-2304",
@@ -41,6 +41,12 @@
       "model": "claude-opus-5.5",
       "date": "2026-12-02",
       "pr": "PR-2317"
+    },
+    {
+      "role": "repair",
+      "provider": "anthropic",
+      "model": "claude-opus-5.5",
+      "date": "2026-12-02"
     }
   ]
 }

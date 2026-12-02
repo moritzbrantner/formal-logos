@@ -1,0 +1,21 @@
+{
+  "id": "9592a1eb-4a0c-4314-8b97-1079d832d65e",
+  "label": "At a NECESSARY_2 self-edge the bearer's existence has no independently entered borrowed region",
+  "paraphrase": "OPEN analyst bridge, attribution deferred: at such a self-edge, no fact that a's positive existence weakly grounds in the presentation at v (including that existence itself) is fully supplied, from admissible strict partial grounds of that existence, by the initial full ground records that use none of those borrowing facts. It reads the self-edge as one whose account borrows the existence it explains. With consistency it excludes every admissible strict full ground of that existence and is strictly stronger than that exclusion; any admissible strict full ground (for example one from an essential fact that the existence does not ground, provided that fact satisfies I v) makes it false. The filter I is shared with the complete-ground bridge, so excluding a rival's facts through I would hide that rival.",
+  "lean_declaration": "TruthCore.Causality.BorrowedFullGround.SelfEdgeNoIndependentEntry",
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "e21a82a2-5129-554c-947e-597f22a567ab",
+    "debff412-51c1-4ddb-9289-94ef2d039f41",
+    "2547bfd4-7a05-4ddf-9801-eb63165faeab",
+    "d6597ec4-b1b1-4477-8ed8-1554d46da675"
+  ],
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9",
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ]
+}

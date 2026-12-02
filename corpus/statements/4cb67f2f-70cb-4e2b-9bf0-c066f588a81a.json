@@ -1,0 +1,15 @@
+{
+  "id": "4cb67f2f-70cb-4e2b-9bf0-c066f588a81a",
+  "label": "Borrowed full-ground matched controls",
+  "paraphrase": "Five finite PLG presentations over fact labels a, f, b, c, s. A mixed self-enabling record ({f, a} weakly fully grounds a, f strictly partially grounds a) is consistent and derives no full ground of a omitting a; adding the strict full ground {f} of a keeps it consistent with the mixed record present. An indirect presentation (f strictly partially grounds a, {f, b} weakly fully grounds a, {a} weakly fully grounds b) is consistent, its only initial full record for a omits a, its borrowed region has no independent entry, and a has no strict full ground; adding {f} as a weak full ground of b keeps it consistent and derives {f} as a strict full ground of a. In an entry-only presentation the borrowed region of a has an independent entry (b) while a still has no strict full ground. Formal interpretations only, not metaphysical models.",
+  "lean_declaration": "TruthCore.Causality.BorrowedFullGround.Control.Controls",
+  "definition_ids": [
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "debff412-51c1-4ddb-9289-94ef2d039f41",
+    "2547bfd4-7a05-4ddf-9801-eb63165faeab",
+    "d6597ec4-b1b1-4477-8ed8-1554d46da675"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ]
+}

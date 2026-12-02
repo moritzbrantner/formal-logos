@@ -1,4 +1,4 @@
-"""Finite structural checks for ConstitutiveSupply.lean, not Lean certification.
+"""Finite structural checks for TruthCore/Causality/ConstitutiveSupply.lean, not Lean certification.
 
 Existence tokens are 0..n-1, exercise tokens n..2*n-1. A recipe
 (effect, contributors, enablers) is a positive rule. All native exercise
