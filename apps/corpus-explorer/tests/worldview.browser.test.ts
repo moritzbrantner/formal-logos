@@ -109,6 +109,26 @@ test("deck: informed card, buttons, keyboard, skip, swipe, scroll safety, toasts
   await page.keyboard.down("ArrowRight");
   await page.keyboard.up("ArrowRight");
   expect(await eventually(() => answered(page), (count) => count >= 3)).toBe(3);
+  // A held Enter on the focused Accept button answers once.
+  await ready(page);
+  await page.getByRole("button", { name: /^Accept/ }).focus();
+  await page.keyboard.down("Enter");
+  await page.keyboard.down("Enter");
+  await page.keyboard.down("Enter");
+  await page.keyboard.up("Enter");
+  expect(await eventually(() => answered(page), (count) => count >= 4)).toBe(4);
+  // Arrow keys while text is selected adjust the selection, never answer.
+  await ready(page);
+  await page.evaluate(() => {
+    const range = document.createRange();
+    range.selectNodeContents(document.querySelector("#deck-proposition")!);
+    window.getSelection()?.removeAllRanges();
+    window.getSelection()?.addRange(range);
+  });
+  await page.keyboard.press("ArrowRight");
+  await page.waitForTimeout(300);
+  expect(await answered(page)).toBe(4);
+  await page.evaluate(() => window.getSelection()?.removeAllRanges());
 
   // Keep accepting route-completing cards until something follows; a toast and history entry appear.
   const history = page.getByRole("region", { name: "Consequence history" });

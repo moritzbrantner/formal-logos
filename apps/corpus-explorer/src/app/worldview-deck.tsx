@@ -227,6 +227,10 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
       setHistory(merged);
       writeJson(window.sessionStorage, HISTORY_KEY, merged);
     }
+    // Notifications that no longer hold (withdrawn premises, downgrades, Start over) are dropped; history keeps the record.
+    const holds = (toast: Toast) => after.get(toast.id)?.kind === toast.kind;
+    setToasts((current) => current.filter(holds));
+    setQueue((current) => current.filter(holds));
     pushToasts(delta.added);
     setPending(null);
     setDrag(0);
@@ -239,11 +243,14 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
    * sufficient before it is recomputed.
    */
   const propose = useCallback((id: string, next: BeliefProfile) => {
-    const prior = new Set([...profile.accepted, ...foreign.accepted]);
-    const added = next.accepted.filter((entry) => !prior.has(entry));
+    // Check the proposed accepted set itself, so a withdrawn answer no longer counts.
+    const current = new Set([...profile.accepted, ...foreign.accepted]);
+    const proposedAccepted = new Set([...next.accepted, ...foreign.accepted]);
+    const added = next.accepted.filter((entry) => !current.has(entry));
     let review: BeliefConflictReview | null = null;
     for (const entry of added) {
-      const candidate = reviewNewBelief(prior, entry, data.certifiedCores);
+      const others = new Set([...proposedAccepted].filter((other) => other !== entry));
+      const candidate = reviewNewBelief(others, entry, data.certifiedCores);
       if (candidate.cores.length) { review = candidate; break; }
     }
     const collisions = newCollisions(data.model, scenario, exploreAssumptions(data.model, next.accepted, next.denied));
@@ -308,7 +315,9 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
       const target = event.target as HTMLElement | null;
-      if (event.repeat || pending || event.altKey || event.ctrlKey || event.metaKey) { return; }
+      if (event.repeat || pending || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) { return; }
+      // Arrow keys adjust a text selection; they never answer while text is selected.
+      if (window.getSelection()?.toString()) { return; }
       // Only on the page itself or inside the card, never on links, disclosures or form fields.
       const onPage = !target || target === document.body || Boolean(target.closest("[data-deck-card]"));
       if (!onPage || target?.closest("a, summary, input, textarea, select, [contenteditable='true']")) { return; }
@@ -316,8 +325,17 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
       else if (event.key === "ArrowLeft") { event.preventDefault(); answer("reject"); }
       else if (event.key === "s" || event.key === "S") { answer("skip"); }
     }
+    // A held Enter on a focused answer button repeats native clicks; only the first press may answer.
+    function onRepeatActivation(event: KeyboardEvent) {
+      if (event.repeat && (event.key === "Enter" || event.key === " ") &&
+        (event.target as HTMLElement | null)?.closest("[data-deck-card] button")) { event.preventDefault(); }
+    }
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    window.addEventListener("keydown", onRepeatActivation, true);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("keydown", onRepeatActivation, true);
+    };
   }, [answer, pending]);
 
   function onPointerDown(event: React.PointerEvent) {
