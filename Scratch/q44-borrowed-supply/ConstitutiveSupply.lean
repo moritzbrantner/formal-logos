@@ -6,8 +6,8 @@ import TruthCore.Causality.ConcreteRootAccess
 
 Unregistered candidate, attribution deferred. Elaborated with
 `lake env lean` on 2026-12-02 (no Comparator certificate; not registered);
-see the linked assessment. Reuse the mixed
-existence/exercise tokens of ExistentialSelfActualization, existing Groups,
+see the linked assessment. Uses the same mixed existence/exercise token
+convention as ExistentialSelfActualization, and the existing Groups,
 FullSupply and RootAccess. No global well-foundedness or temporal order.
 A native exercise may have no productive contributors; its bearer's
 actuality can still be a required enabler. No actual supply or metaphysical
@@ -34,10 +34,11 @@ region; this is not an assumption that all composites are received. -/
 def mixedCut {B E : Type} (bearer : E → B) (D : Set B) : Set (Sum B E) :=
   {t | subject bearer t ∈ D}
 
-/-- A native exercise needs its actual bearer, even if its own productive
-contributors are empty. If each existence alternative within D also needs
-some token of D, no stop in D may be justified merely by intrinsic power.
-All required members are used, including constitutive/enabling inputs. -/
+/-- A native exercise needs its bearer's existence token, even if its own
+productive contributors are empty. Assuming no token whose subject is in D is
+a stop (`hStop`) and each existence alternative within D needs some token of
+D (`hExist`), the mixed cut is a trap. All required members are used,
+including constitutive/enabling inputs. -/
 theorem mixedTrap {B E G : Type} (h : Groups (Sum B E) G)
     (Stop : Sum B E → Prop) (bearer : E → B) (D : Set B)
     (hStop : ∀ t, subject bearer t ∈ D → ¬ Stop t)
@@ -95,8 +96,8 @@ def PathAudit {W B E G : Type} (m : Profile W B) (w : W)
 /-- Account for the bearer of each exercised contribution. A constitutive
 group need not map to the productive relation; if it does not, retain
 that exact boundary instead of falsely projecting a causal edge.
-Existence stops have already been independently validated as actual
-roots. This theorem does not validate them or supply FullSupply. -/
+Existence stops are assumed (`hStop`) to be actual roots. This theorem does
+not validate them or supply FullSupply. -/
 theorem rootOrGap {W B E G : Type} (m : Profile W B) (w : W)
     (h : Groups (Sum B E) G) (Stop : Sum B E → Prop)
     (bearer : E → B) (x : B)

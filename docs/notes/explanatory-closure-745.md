@@ -210,8 +210,9 @@ Continues [#1724](https://github.com/moritzbrantner/formal-logos/issues/1724),
 The scope is the same recipient's actual esse, not merely its capacity,
 operation or individuating arrangement. The new distinction is whether the
 whole's **own actual existence** is supplied in an account that legitimately
-treats its organizing power as native. Reuse the mixed-token distinction
-of ExistentialSelfActualization, the exercise/enablement separation of
+treats its organizing power as native. Use the same mixed-token convention
+as ExistentialSelfActualization (`Sum B E` with a bearer map; nothing is
+imported from it), the exercise/enablement separation of
 JointGroups, and PowerExistenceBoundary's externally conserved native
 power source. The earlier conditional assessment of unrestricted
 `20babef7` is unchanged. Analyst formulation, attribution deferred.
@@ -261,8 +262,14 @@ reuses `DerivativeJointPower.Trap` and its checked `trap_obstruction`.
 `mixedTrap` lifts a region D of received bearers to the existence and
 exercise tokens belonging to D. Assume no token in the region is a
 legitimate stop, every admitted existence alternative for a member of D
-requires some token in the region, and every exercise alternative requires
-its own actual bearer. Its conclusion is a Trap for `allMembers h`.
+requires some token in the region, and every exercise alternative (in D
+or not) has its own bearer's existence token among its members. Its
+conclusion is a Trap for `allMembers h`. The first two hypotheses are the
+two Trap clauses themselves, restricted to D-tokens and existence effects;
+the theorem adds only the exercise-to-own-bearer lift, so the open load is
+entirely in the existence-alternative hypothesis. "Actual" bearer is the
+intended interpretation of the bearer token, not part of the type:
+`mixedTrap` mentions no Profile or actuality.
 `noFullSupplyInCut` then excludes FullSupply of any selected bearer in D.
 The own-bearer premise need not exclude native productive powers, and no
 priority, well-foundedness or all-path termination condition enters the
@@ -290,9 +297,15 @@ availability question rather than another prohibition on graph cycles.
 They do not model actual biological or metaphysical powers.
 
 The proposed `rootOrGap` further protects the bridge to the necessary
-foundation route. Given a mixed FullSupply certificate for x, actual root
-validation at existence stops, no exercise stops, actual existence effects
-and required bearer inputs, it yields either RootAccess to x or an actual
+foundation route. It is a mixed-token variant of the prior path lemmas
+`source_path_of_contributor_edges` and `full_supply_contributor_path`: it
+follows one mapped exercise contributor of each existence group, passes
+through an exercise's own-bearer member, and has a gap branch where no
+contributor is mapped. Given a mixed FullSupply certificate for x, that
+every existence stop is an ActualRoot, that no exercise is a stop, that
+every admitted existence group's effect is actual concrete, that every
+exercise group has its bearer's existence token as a member, and explicit
+excluded middle, it yields either RootAccess to x or an actual
 ground-ancestor b of x (possibly x) with an admitted existence group that
 has no mapped productive exercise contributor. This branch is a missing
 map for that group, not proof that b lacks every productive cause or that
@@ -304,8 +317,13 @@ mapping concerns at least one contributor exercise of each such group;
 it does not require every condition or constituent to be a cause.
 
 A genuinely nonproductive, independently existence-conveying global reason
-may be sufficient without any productive edge in the selected sense. It
-then falls on the mapping side of this boundary, and needs its own
+may be sufficient without any productive edge in the selected sense. It is
+not met on these terms at all. Under the four `rootOrGap` hypotheses every
+token in a FullSupply certificate has an actual concrete subject (a stop is
+an ActualRoot, an existence effect is actual concrete, an exercise needs
+its bearer's existence token), so no group with a nonconcrete or
+nonproductive member can occur in the certificate: such a reason is
+excluded by construction, landing on neither branch. It needs its own
 existential-import justification (reuse the common-omission test of
 PriorityOmission and the intrinsic-existence-reason investigation).
 The mixed-token carrier intentionally does not encode abstract laws as
@@ -317,8 +335,9 @@ its own adequate intrinsic reason remains separate.
 
 ### Connection, warrant and next test
 
-The candidate distinction gives positive warrant for accounting for
-actuality inputs separately from the native powers that act through them.
+The philosophical separation of exercise from enablement, not the Lean,
+gives positive warrant for accounting for actuality inputs separately from
+the native powers that act through them; the scratch theorems supply none.
 That warrant is strongest when one can independently identify the
 operative contributors and the realization conditions of the actual
 whole. It supports excluding an incomplete productive account that uses
@@ -336,7 +355,7 @@ If the productive path is validated, the existing
 `ClosedEsseSource.sourceOfAccess` on `esseCauseGraph p` yields one
 actual identity-esse root with `457698e4` and explicit excluded middle.
 Root access for *every* actual bearer, not just this x, feeds
-`ConcreteRootAccess.closedOfAccess` / `7637c090` to `20babef7`, then
+`ConcreteRootAccess.closedOfAccess` / `4f4fab04` (finite root access implies CCR) to `20babef7`, then
 `c6d92415` to `c35b1a5c` with its remaining premises. On a
 world-relative concrete grounding profile, one actual root plus the
 existing contingent-grounding premise and excluded middle suffices for
@@ -369,8 +388,9 @@ alternatives in a two-bearer cut with one outside seed and native exercises;
 three-bearer distinct-edge relations and five possible existence records
 per bearer (none, one other bearer enabler, or one other bearer exercise
 contributor). All passed. These are bounded positive-rule closure
-diagnostics, not Lean compilation, proof certificates or metaphysical
-models. Reproduce with
+diagnostics, not proof certificates or metaphysical models; the 65,536-case
+enumeration checks exactly the existence-alternative pattern that the Lean
+`mixedTrap` now proves, so it is only a sanity check. Reproduce with
 `python3 Scratch/q44-borrowed-supply/check_constitutive_supply.py`.
 The unregistered Lean candidate elaborates without errors or `sorry`
 (2026-12-02, `python3 scripts/worker_env.py -- lake env lean Scratch/q44-borrowed-supply/ConstitutiveSupply.lean`;
