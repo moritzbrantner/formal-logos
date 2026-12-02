@@ -6,7 +6,7 @@
   "inference_ids": [
     "d5cdfbaa-0d4b-4914-8a44-c143492f212e"
   ],
-  "meaning": "Closed control over a single interpretation. Onset-only giving is compatible there with momentary explanation, origin accompaniment, standing receipt, non-self-giving, contact and concurrence, as well as the cessation law, foundation, irreflexivity and term coexistence. The three productive bridges, weak concurrent actualization and the universal sustaining reading all fail in that frame.",
+  "meaning": "Closed control over a single interpretation. Onset-only giving is compatible there with momentary explanation, origin accompaniment, standing receipt, non-self-giving, contact and concurrence, as well as the cessation law, foundation, irreflexivity and term coexistence. The three productive bridges, weak concurrent actualization and the universal sustaining reading all fail in that frame. The control states the tenseless cause of being (CAUSING_AN_EFFECT_3) and the per-moment sustaining reading (CAUSING_AN_EFFECT_5, SustainsBeing) only to show that the passage from the first to the second fails here; it is a sense-mixing control and assumes no sustaining bridge (owner direction on #2037, 2026-11-26).",
   "term_senses": {
     "CAUSE_OF_BEING": "5acddd28-aca0-410d-96d2-ef9386b8dc27",
     "RECEIVES_ESSE_AT": "5cbcd91f-285b-4c5c-bc2f-72106e483e43"
@@ -21,10 +21,12 @@
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
     "4433942e-aaf6-55a9-b777-66e55638103d",
     "56989bd0-a232-56ea-9093-c89350effff4",
-    "6e811e85-b983-5988-b20a-f4f3ee83c50e"
+    "ed47a5a7-fa84-43cb-950b-2552b33b99ff"
   ],
   "disambiguation_ids": [
     "71d3bdb7-92cc-4023-b0ca-1739914628e4",
-    "5921354b-51e6-5da3-8d8c-e9041840fd9f"
-  ]
+    "5921354b-51e6-5da3-8d8c-e9041840fd9f",
+    "c3c01e92-520e-5358-a58f-0cc7e9c9e6fa"
+  ],
+  "sense_mixing_control": true
 }
