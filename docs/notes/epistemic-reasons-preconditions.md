@@ -2093,3 +2093,109 @@ P2s:
 - the contingent-only stopping rule was not disclosed.
 
 All are repaired above, together with the P3 labelling and wording findings. The re-check at `474239aa1` returned ACCEPT; its remaining P3 wording items are applied.
+
+## Foundations compared under three stopping rules (#2315 slice 2, 2026-12-02)
+
+Analyst formulation; attribution deferred. Owner decision #2315.Q1 (option A):
+run the #750/#746 comparison under several declared stopping rules side by
+side, claim dominance only where every rule agrees, and research each rule's
+warrant separately. [`StoppingRuleDominance`](../../TruthCore/Logic/StoppingRuleDominance.lean)
+(result [`931e179d`](../../corpus/results/931e179d-6008-44f5-bc1b-77b16088aa81.json),
+Mathlib axioms) reads slice 1's unresolved criterion through an account-indexed
+stopping rule (`unresolvedBy`, `0d1a9e8f`); dominance under every rule of a
+family is `DominatesUnderAll` (`0862cbc2`). The rules:
+
+1. **Contingent only** (`contingentOnly`), slice 1's rule
+   (`profileBy_contingentOnly`: the profiles coincide).
+2. **Intrinsic only** (`intrinsicOnly`): every posit raises a question unless a
+   supplied predicate counts it intrinsically explained.
+3. **Own criterion** (`ownCriterion`): each account states a stopping criterion,
+   and its posits that meet it raise no question. In the arena the criteria are
+   checked against the arena with #746's tests: the necessary-foundation
+   accounts state "necessary facts stop" (`NecessaryFact`), the brute account
+   "terminal facts stop" (`Terminal`), declining states none.
+
+**General laws.** The matched extension of slice 1 holds under any rule whose
+verdict on old posits does not worsen in the extension
+(`extension_dominatesBy`); rules 1 and 2 satisfy this automatically, rule 3
+need not, because an extension may state a different criterion
+(`ownCriterion_notMonotone`).
+
+**Side-by-side comparison.** One contingent explanandum `q` (the actual
+obtaining of a condition) and four accounts: a necessary foundation labelled
+personal, one labelled impersonal, a brute contingent foundation that is not a
+modal copy of `q`, and declining to explain. Encoding facts, by construction:
+every fact counts as warranted and supported, so the unsupported criterion is
+empty throughout; each foundation is an admitted reason for `q`, so the three
+foundations have equal coverage; the necessary foundations' reason does not
+necessitate `q` (#746's fork), so "answering" here is non-necessitating
+answering; and unresolved questions are compared as sets of named facts by
+inclusion, so two accounts each leaving one different posit open are
+incomparable, where a count would tie them. In this arena rule 2 with the
+necessary foundations counted intrinsically explained stops exactly what rule 1
+stops (proved), so it inherits rule 1's exemption.
+
+| Comparison | Rule 1 | Rule 2, nothing intrinsic | Rule 2, necessary foundations intrinsic | Rule 3 (own criteria) |
+| --- | --- | --- | --- | --- |
+| necessary vs brute | dominates | incomparable (inclusion) | dominates | equal |
+| necessary vs declining | dominates | incomparable | dominates | dominates |
+| brute vs declining | incomparable | incomparable | incomparable | dominates |
+| personal vs impersonal | equal | incomparable (inclusion, symmetric) | equal | equal |
+
+Under rule 3 each foundation meets its own stated criterion; judged instead by
+the necessary foundations' criterion the brute account raises a question, so the
+criterion is not idle. Only the necessary criterion has that bite: `Terminal`
+holds of every true posit with no reason in the arena, so the brute account can
+fail its own criterion only for a false posit or one with a reason, and the
+rule-3 parity depends on assigning it that criterion (an analyst assignment,
+attribution deferred). Of the two rule-2 readings computed, a necessary
+foundation dominates declining under all three rules only in the one counting it
+intrinsically explained; it dominates the brute foundation under all three rules
+in neither, since rule 3 ties them. Personal and impersonal foundations are
+never separated: the arena has no agency predicate (as in #746's
+`StoppingPoints`). No general claim about every intrinsic predicate is made.
+
+**First-pass warrant assessment** (analyst, no sources; the separate warrant
+research the owner asked for remains open):
+
+- *Rule 1.* Rationale: a contingent posit could have been otherwise, so its
+  obtaining admits a contrastive why-question that a necessary truth does not;
+  the explanandum's modal profile fixes the contrast class. Limitation (not a
+  substantive objection to the rule's truth): it exempts exactly the posits a
+  necessary foundation uses, so necessary over brute is a construction under it,
+  not a discriminating finding.
+- *Rule 2.* Rationale: one demand for every posit, relaxed only where the
+  explanation is internal to the posit. Objection from rule 1's own rationale:
+  if a necessary truth admits no contrastive why-question, demanding an
+  explanation of it misplaces the contrast class. Limitation: its verdicts turn
+  on the supplied intrinsic predicate, which is the open #750 question; the
+  reading that grants it to the necessary foundations coincides here with rule 1
+  and inherits the same construction.
+- *Rule 3.* Rationale: neutrality; each account is judged by the criterion it
+  states, which avoids begging the question against it. Limitation: when each
+  account's criterion fits its own foundation (as here), it separates only
+  explaining from declining; it bites only where an account fails its own
+  stated test. This parity reading of "own criterion" is the owner's rule 3;
+  #746's note itself applies one uniform set of tests to every stop, which is
+  closer to rules 1 and 2.
+
+**Bridge `4ec6dd89`.** Dominance gives a pro tanto comparative reason only if
+the criteria are relevant to the epistemic aim, no omitted relevant criterion
+reverses the order, and the options are available. The rule-robust verdict
+here still rests on the contested rule-2 predicate, so robustness across these
+rules does not remove the dependence on a contested premise; omitted criteria
+(reliability, empirical fit, slice 1's eligibility) and practical costs are
+untouched.
+
+The result is placed as a structural `tests` diagnostic of `608a262d` by
+analogy only: rule 1 parallels that premise's contingent-only scope, but the
+arena represents no beings or existence facts. No support for or against
+`608a262d` or F6 follows.
+
+**Next test.** Give rule 2's intrinsic-explanation predicate an independent
+criterion (for example an essence fact that strictly and fully grounds the
+existence fact without being grounded by it, as in the #2316 borrowed-region
+analysis), so that it no longer coincides with rule 1 by stipulation; research
+each rule's warrant from sources; add infinite or plural foundations once an
+arena can represent them.
+[Research attempt](../../corpus/attempts/f6d2c154-734b-4943-92cc-0f41aac86ebd.json).

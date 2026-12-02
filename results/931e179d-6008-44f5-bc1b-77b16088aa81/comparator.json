@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Logic.StoppingRuleDominance.Challenge",
+  "solution_module": "TruthCore.Results.Logic.StoppingRuleDominance.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Logic.StoppingRuleDominance.certificate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

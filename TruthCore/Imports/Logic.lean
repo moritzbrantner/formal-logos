@@ -98,6 +98,7 @@ public import TruthCore.Logic.ScopedEmpiricalProofBarrier
 public import TruthCore.Logic.ScopedSufficientBasis
 public import TruthCore.Logic.SelfApplication
 public import TruthCore.Logic.SoritesBoundary
+public import TruthCore.Logic.StoppingRuleDominance
 public import TruthCore.Logic.Strength.Cause
 public import TruthCore.Logic.Strength.NecessaryFrames
 public import TruthCore.Logic.Strength.Order

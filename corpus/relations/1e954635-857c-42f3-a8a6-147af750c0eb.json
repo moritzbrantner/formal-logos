@@ -1,0 +1,10 @@
+{
+  "id": "1e954635-857c-42f3-a8a6-147af750c0eb",
+  "label": "Test by Certify foundation dominance under three declared stopping rules",
+  "subject_kind": "result",
+  "subject_id": "931e179d-6008-44f5-bc1b-77b16088aa81",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+  "note": "Structural diagnostic by analogy only: rule 1 of the comparison parallels the contingent-only scope of 608a262d, but the arena represents no beings or existence facts, so 608a262d itself is not instantiated. Tests whether weight-free Pareto dominance gives a stopping-rule-independent comparative reason to prefer a foundation answering a contingent explanandum over a brute contingent stop: it does not, since the advantage holds under the contingent-only rule by construction, under the intrinsic rule only with intrinsic explanation granted (which there coincides with the contingent-only rule), and is parity under each account's own criterion. No support for or against 608a262d follows."
+}

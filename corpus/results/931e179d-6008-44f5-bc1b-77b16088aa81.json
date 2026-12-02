@@ -1,0 +1,11 @@
+{
+  "id": "931e179d-6008-44f5-bc1b-77b16088aa81",
+  "label": "Certify foundation dominance under three declared stopping rules",
+  "argument_id": "ed55b6b3-e84b-4e0b-b6d7-9ab4b2ac3042",
+  "challenge_module": "TruthCore.Results.Logic.StoppingRuleDominance.Challenge",
+  "solution_module": "TruthCore.Results.Logic.StoppingRuleDominance.Solution",
+  "theorem": "TruthCore.Results.Logic.StoppingRuleDominance.certificate",
+  "comparator_config": "results/931e179d-6008-44f5-bc1b-77b16088aa81/comparator.json",
+  "status": "solution-present",
+  "description": "The rule-1 identification and the monotonicity of the first two rules are one-step unfoldings. The substantive content is the rule-indexed matched extension, a countermodel showing the own-criterion rule can fail its monotonicity hypothesis, and the finite side-by-side comparison decided by computation, with the own criteria checked against the arena by #746's NecessaryFact and Terminal tests. The stopping rules, the intrinsic-explanation predicate and the stated criteria, and the warrant and support predicates are supplied inputs. No epistemic reason, rival defeat or root-route premise is established; the dominance-to-reason bridge stays open."
+}
