@@ -18,5 +18,14 @@
   "disambiguation_ids": [
     "5921354b-51e6-5da3-8d8c-e9041840fd9f",
     "1aef8986-ed29-564f-9803-d812d2ff63e1"
+  ],
+  "sense_bridges": [
+    {
+      "term": "RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE",
+      "from": "2e25535a-ec7f-4bff-b9b4-519a6d18786d",
+      "to": "d2775c6d-664f-42b5-b583-a3580bc8daf7",
+      "statement_id": "4fd3bd81-1c24-5894-b701-c658239a6f52",
+      "role": "conclusion"
+    }
   ]
 }

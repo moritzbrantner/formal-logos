@@ -151,6 +151,21 @@ Each retirement's `would_mix` list below is copied from `truth senses ratchet --
 
 Before, the carrier's allowlist entries were the only marker that these arguments involve several notions; the marker was spurious, the contrast is not. Follow-up #2253 tags these fields with `lean_parameters` (#1784) and registers `Communicates`/`Received` as senses where the term contrasts them.
 
+**Delivered in #2253 (2026-12-02).**
+- `Frame.Received` is tagged with RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_1 (`lean_parameters`). The Frame's own definition (`cd5ae150`) states that `Received` is the existing `EsseReceivedIn` relation, read one state at a time. It is therefore sense 1, not a new sense.
+- `Frame.Communicates` is registered as the new sense RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_6, with its own definition (`897be08d`).
+  - It is neither reception in a potency (sense 1) nor an external efficient cause of esse (sense 2).
+  - The seven statements whose types reach it now link that definition: `UnitedCommunication`, `SameSenseTransfer`, `FurtherInterpretation`, `SameSenseTransferFails`, `TransferFork`, `Controls` and `IdentityScopeControl`.
+- Computed mixing: of the 13 fork arguments, five then use senses 1 and 6 together. Each gets an honest bridge or a control flag, and the allowlist does not grow:
+  - `855311f3` passes from communication to reception through the open bridge `SameSenseTransfer` (`90bf4b29`), whose docstring says it is that interpretive bridge. It is declared as a premise bridge.
+  - `24c24419` derives the failure of that transfer. Following the owner decision of 2026-11-08, its conclusion `SameSenseTransferFails` is declared as the bridge, with role `conclusion`. The argument relates the two senses only negatively and passes from neither to the other.
+  - `7a264b6b` derives the transfer fork (`TransferFork`): either the transfer holds or a countertuple exists. Its conclusion is declared as the bridge in the same way.
+  - `c8076d32` and `42ba31ab` are premise-free finite controls, flagged `sense_mixing_control: true`.
+  - The other eight arguments do not reach `Communicates` and still use sense 1 alone.
+- `Critic.TruthApt` is tagged TRUTH_APT_1. It fills O'Connor's `TruthApt` binder in `MoralStatementsLackTruthValueReading` and `LackingTruthValueExcludesTruthReading` through `StrictTruthlessPolicy`, and that binder is already tagged TRUTH_APT_1.
+- `Critic.Holds` stays untagged. It fills a binder whose statement reads TRUE_4, but `OwnTruePremise` speaks only of truth "under the critic's own interpretation", so its TRUE sense is not settled. An untagged parameter is unknown, not "no sense".
+- The evil-objection arguments' computed mixing is unchanged: senses 2–4 of EVIL_DISAPPROVAL_AND_INTERNAL_OBJECTION, on the legacy allowlist. Tags add no definition links.
+
 - **POWER_IMPLIES_CONCRETE_VERSUS_A_CAPACITY_7** (26 linking statements). Would mix if active: `179378e2-941b-54ea-96f0-79a3776b93b8`, `25ce9863-88ad-53e6-9d11-e3c13b937102`, `29240c05-c980-56c9-82cd-bf9633516003`, `2e366851-7743-5a2a-a046-989b1a2af992`, `3dd5c9b2-5f01-52f9-bf27-87cd5b832f1d`, `3fca8683-cb57-5a2c-8163-a416d16dfbc3`, `485ea590-894d-5bff-8165-74dbdbfdd3b4`, `573a635d-835e-53fe-9c46-55565500b446`, `5cc78212-0aaa-5311-bf35-d54228187ad3`, `6d8826ce-3c48-550b-b3f2-d488bb754968`, `70a8a65e-cd3a-5967-9a20-821e90c03548`, `9cc7d6da-16d9-5ad1-a490-7a6ccef09741`, `a89232bc-d768-5410-b010-82ba0230a889`, `e2538f07-b0f7-5274-b810-2c993bf5c33b`, `e91ac9e8-6ec9-5809-8428-7f145783c7d9`, `faa38eda-4ef1-5009-84e9-69036fc4f006`.
 - **DOING_OTHERWISE_LAWFULNESS_AND_ABSENCE_1** (2 linking statements). Would mix if active: `3e6d2589-afc6-5c3c-a8bc-075190158bde`, `ba0149c2-629d-5410-8fa4-bc5d5dc9ff6c`.
 - **RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_3** (18 linking statements). Would mix if active: `0a26eff0-44d9-531a-bb1a-713649f6625d`, `24c24419-407f-59c0-8a84-ca00021d2bf5`, `42ba31ab-e815-512d-906f-67b64eae56fe`, `46ce053d-17db-500c-816d-c29055d693a3`, `564f13a8-3f86-5936-8867-c2bc8397f04c`, `7a264b6b-0afc-5788-bfda-79f4f0833dd6`, `855311f3-b2f5-577c-9aad-776d6eeb20f3`, `888b3cb6-6b58-5e02-a86b-e8a5ed865319`, `c8076d32-3fb5-59f9-9674-f05cb47b4cf3`, `d582867d-734a-5331-95ac-a0cdf4e7e731`, `e6af6938-4a1a-53dc-9239-ab95073760a2`, `ecaadc17-38bd-505e-8bf1-ac737f8bb06c`, `f867d897-8fa0-5b34-ae35-bd0ae734fd5a`.
