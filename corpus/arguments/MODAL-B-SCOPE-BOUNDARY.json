@@ -4,6 +4,7 @@
   "legacy_id": "MODAL-B-SCOPE-BOUNDARY",
   "premise_statement_ids": [],
   "conclusion_statement_id": "9e00a02e-5648-57a2-bc9c-bd612b43c844",
+  "sense_mixing_control": true,
   "inference_ids": [
     "23021a85-d3b7-55a6-bc56-9724494ca304"
   ],
