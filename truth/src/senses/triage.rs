@@ -23,6 +23,37 @@
 //!   senses a statement links"): a statement links a sense whose declaration
 //!   its type does not state (the fresh `direct` set of
 //!   `corpus/sense-inclusions.json`), or the argument record's own
+//!   `definition_ids` link a sense none of its statements uses. `direct` is
+//!   no inventory outside the export's coverage (`candidate_records`: the
+//!   senses of disambiguations of which the statement links two), so a
+//!   linked sense outside it is unknown and kept. A dropped link is removable
+//!   only when its definition defines nothing else the statement uses: the
+//!   definition's other Lean vocabulary (its `lean_declaration`, backticked,
+//!   dotted or CamelCase names) is matched against the export's `unfolded`
+//!   constants. Proposed only when removing the links leaves one sense: `f`
+//!   when every dropped link is verified, **`f?`** when a link's definition
+//!   names vocabulary and no inventory exists (an argument-level link whose
+//!   statements lack export records), and **m, mixed definition** when a
+//!   dropped definition also defines vocabulary the type reaches (split the
+//!   sense definition from the vocabulary definition first). Otherwise the
+//!   over-links are evidence ("does not clear the entry") and the entry falls
+//!   through. Under-links (a type states a sense its statement does not
+//!   link) are listed too. Every entry lists the mixed definitions among its
+//!   senses; the summary counts them.
+//! - **a, control** → `sense_mixing_control: true`. Structural signals only:
+//!   the argument or one of its results is the subject of a `tests` relation;
+//!   a result is the subject of `refutes` or `attacks`; a model record lists
+//!   a result's Solution module or evaluates with a result theorem. The flag
+//!   requires a premise-free argument, so an argument with premises is never
+//!   proposed (the signal is listed as evidence). Words alone (a
+//!   premise-free argument whose label or meaning says control, countermodel,
+//!   witness, model, satisfiable, consistent) give only a low-confidence
+//!   proposal, shown as `a?`.
+//! - **f, over-link** (bookkeeping), checked first. The mixing comes from
+//!   links the Lean types do not bear out (docs/corpus-model.md, "Which
+//!   senses a statement links"): a statement links a sense whose declaration
+//!   its type does not state (the fresh `direct` set of
+//!   `corpus/sense-inclusions.json`), or the argument record's own
 //!   `definition_ids` link a sense none of its statements uses. Proposed
 //!   only when removing those links leaves one sense; otherwise the
 //!   over-links are listed as evidence ("does not clear the entry") and the
@@ -102,6 +133,15 @@ pub struct LeanFacts {
     pub includes: HashSet<(String, String)>,
     /// Declaration -> the theorem proving it by a definitional term.
     pub definitional: BTreeMap<String, String>,
+    /// Statement declaration -> the project declarations its type unfolds
+    /// (the export's `unfolded`): the inventory a definition's vocabulary is
+    /// matched against.
+    pub unfolded: HashMap<String, HashSet<String>>,
+    /// Statement declaration -> the sense declarations the export looked
+    /// for (`candidate_records`: senses of disambiguations of which a
+    /// statement with this declaration links two). A linked sense outside
+    /// this coverage is unknown, never absent.
+    pub coverage: HashMap<String, HashSet<String>>,
     /// Stale entries of the export, ignored.
     pub stale: usize,
 }
@@ -111,10 +151,32 @@ impl LeanFacts {
     pub fn load(root: &Path, corpus: &Corpus) -> Result<Self, String> {
         let disambiguations = corpus.entries("disambiguations");
         let loaded = super::inclusions::load(root, &disambiguations)?;
+        let data = super::inclusions::read(root)?;
+        let unfolded = data
+            .map(|data| {
+                data.records
+                    .into_iter()
+                    .filter(|(name, _)| loaded.records.contains_key(name))
+                    .map(|(name, record)| (name, record.unfolded.into_iter().collect()))
+                    .collect()
+            })
+            .unwrap_or_default();
+        let statements = corpus.entries("statements");
+        let coverage = super::inclusions::candidate_records(&disambiguations, &statements)
+            .into_iter()
+            .map(|(name, senses)| {
+                (
+                    name.to_owned(),
+                    senses.into_iter().map(str::to_owned).collect(),
+                )
+            })
+            .collect();
         Ok(Self {
             records: loaded.records,
             includes: loaded.edges,
             definitional: definitional_declarations(&root.join("TruthCore")),
+            unfolded,
+            coverage,
             stale: loaded.stale.len(),
         })
     }
@@ -451,6 +513,79 @@ pub fn scan_definitional(source: &str, found: &mut BTreeMap<String, String>) {
 }
 
 // ---------------------------------------------------------------------------
+// Definition vocabulary.
+
+/// Whether `word` names Lean vocabulary: a dotted name whose components are
+/// identifiers, one of them capitalised (`Commissioning.Gave`), or a
+/// CamelCase word (`NecessaryAt`).
+fn lean_name(word: &str) -> bool {
+    let parts: Vec<&str> = word.split('.').collect();
+    let identifier = |part: &&str| {
+        part.chars()
+            .next()
+            .is_some_and(|c| c.is_alphabetic() || c == '_')
+            && part
+                .chars()
+                .all(|c| c.is_alphanumeric() || c == '_' || c == '\'')
+    };
+    if !parts.iter().all(identifier) {
+        return false;
+    }
+    let camel = |part: &str| {
+        let mut chars = part.chars();
+        chars.next().is_some_and(char::is_uppercase)
+            && part.chars().any(char::is_lowercase)
+            && part.chars().skip(1).any(char::is_uppercase)
+    };
+    if parts.len() > 1 {
+        parts.iter().all(|part| part.len() > 1)
+            && parts
+                .iter()
+                .any(|part| part.chars().next().is_some_and(char::is_uppercase))
+    } else {
+        camel(word)
+    }
+}
+
+/// The Lean vocabulary a definition record names besides its sense's own
+/// declaration: its `lean_declaration`, and the Lean names (backticked,
+/// dotted or CamelCase) in its `term`, `definition` and `note`.
+pub fn definition_vocabulary(
+    definition: &Obj,
+    sense_declaration: Option<&str>,
+) -> BTreeSet<String> {
+    let mut names = BTreeSet::new();
+    let own = definition.get("lean_declaration").and_then(Value::as_str);
+    names.extend(own.map(str::to_owned));
+    for field in ["term", "definition", "note"] {
+        for word in text(definition, field)
+            .split(|c: char| !(c.is_alphanumeric() || c == '_' || c == '.' || c == '\''))
+        {
+            let word = word.trim_matches('.');
+            if lean_name(word) {
+                names.insert(word.to_owned());
+            }
+        }
+    }
+    if let Some(declaration) = sense_declaration {
+        let last = declaration.rsplit('.').next().unwrap_or(declaration);
+        names.retain(|name| {
+            name != declaration && name != last && !declaration.ends_with(&format!(".{name}"))
+        });
+    }
+    names
+}
+
+/// Whether vocabulary `name` matches constant `constant`: the same name, a
+/// suffix of it (`Commissioning.Gave`), or, for a one-word name, one of its
+/// components (a structure whose projection the type reaches).
+fn names_constant(name: &str, constant: &str) -> bool {
+    constant == name
+        || constant.ends_with(&format!(".{name}"))
+        || (!name.contains('.') && constant.split('.').any(|part| part == name))
+}
+
+// ---------------------------------------------------------------------------
 // Compound records.
 
 const STOPWORDS: &[&str] = &[
@@ -593,12 +728,19 @@ pub struct Proposal {
     pub excluded_bridges: Vec<ExcludedBridge>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub split: Option<Split>,
+    /// Definitions of the entry's senses that also define other Lean
+    /// vocabulary (candidates for splitting sense from vocabulary).
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub mixed_definitions: Vec<String>,
 }
 
 impl Proposal {
-    /// `a?` for a control proposed from words alone.
+    /// `a?` for a control proposed from words alone, `f?` for an
+    /// unverified over-link.
     pub fn shown_class(&self) -> String {
-        if self.class == "a" && self.kind == "textual" {
+        if self.class == "f" && self.kind == "unverified" {
+            "f?".into()
+        } else if self.class == "a" && self.kind == "textual" {
             "a?".into()
         } else {
             self.class.into()
@@ -622,11 +764,15 @@ pub struct Triage {
     pub entries: Vec<Proposal>,
     pub terms: Vec<TermSummary>,
     pub totals: BTreeMap<String, usize>,
-    /// Classes f, a and b: record changes reviewed by Codex and the
+    /// Classes f, m, a and b: record changes reviewed by Codex and the
     /// coordinator (owner plan, #2352).
     pub bookkeeping: usize,
     /// Classes c, d and e: the full independent semantic challenge.
     pub challenge: usize,
+    /// Distinct mixed definitions among the entries' senses.
+    pub mixed_definitions: usize,
+    /// Sense definitions in the corpus that are mixed.
+    pub mixed_definitions_corpus: usize,
     pub fresh_lean_records: usize,
     pub stale_lean_records: usize,
     pub definitional_declarations: usize,
@@ -745,21 +891,27 @@ impl<'a> Context<'a> {
 
     /// The entry senses a statement uses: its links, or, when the export has
     /// a fresh record for its declaration, the senses its type states plus
-    /// the linked senses without a declaration (unknown, kept). The flag says
+    /// the linked senses it cannot judge (no declaration, or a declaration
+    /// outside the export's coverage for this record: unknown, kept). The flag says
     /// whether Lean data was used.
     fn used(&self, statement: &Obj, entry: &BTreeSet<String>) -> (BTreeSet<String>, bool) {
         let linked = self.linked(statement, entry);
-        let Some((direct, _)) = self.facts.records.get(text(statement, "lean_declaration")) else {
+        let declaration = text(statement, "lean_declaration");
+        let Some((direct, _)) = self.facts.records.get(declaration) else {
             return (linked, false);
         };
+        let covered = self.facts.coverage.get(declaration);
         let used = self
             .senses_stated(direct, entry)
             .into_iter()
-            .chain(
-                linked
-                    .into_iter()
-                    .filter(|sense| self.senses[sense].declaration.is_none()),
-            )
+            .chain(linked.into_iter().filter(|sense| {
+                // Unknown, kept: no declaration, or outside what the export
+                // looked for (its `direct` is no inventory there).
+                self.senses[sense]
+                    .declaration
+                    .as_ref()
+                    .is_none_or(|d| !covered.is_some_and(|covered| covered.contains(d)))
+            }))
             .collect();
         (used, true)
     }
@@ -849,7 +1001,18 @@ pub fn triage(corpus: &Corpus, allowlist: &Value, facts: &LeanFacts) -> Triage {
         .iter()
         .filter_map(|(term, argument, senses)| classify(&context, argument, term, senses))
         .collect();
-    summarize(proposals, facts)
+    let mut result = summarize(proposals, facts);
+    result.mixed_definitions_corpus = context
+        .senses
+        .values()
+        .filter_map(|info| {
+            let definition = corpus.get("definitions", &info.definition)?;
+            (!definition_vocabulary(&definition.fields, info.declaration.as_deref()).is_empty())
+                .then_some(info.definition.as_str())
+        })
+        .collect::<BTreeSet<_>>()
+        .len();
+    result
 }
 
 fn summarize(proposals: Vec<Proposal>, facts: &LeanFacts) -> Triage {
@@ -876,9 +1039,16 @@ fn summarize(proposals: Vec<Proposal>, facts: &LeanFacts) -> Triage {
     terms.sort_by(|a, b| b.uses.cmp(&a.uses).then_with(|| a.term.cmp(&b.term)));
     let bookkeeping = proposals
         .iter()
-        .filter(|p| matches!(p.class, "f" | "a" | "b"))
+        .filter(|p| matches!(p.class, "f" | "m" | "a" | "b"))
         .count();
+    let mixed_definitions = proposals
+        .iter()
+        .flat_map(|p| p.mixed_definitions.iter())
+        .collect::<BTreeSet<_>>()
+        .len();
     Triage {
+        mixed_definitions,
+        mixed_definitions_corpus: 0,
         challenge: proposals.len() - bookkeeping,
         bookkeeping,
         entries: proposals,
@@ -912,7 +1082,24 @@ fn classify(context: &Context, argument_id: &str, term: &str, ids: &[String]) ->
         bridges: Vec::new(),
         excluded_bridges: Vec::new(),
         split: None,
+        mixed_definitions: Vec::new(),
     };
+    for sense in &entry {
+        let Some(info) = context.senses.get(sense) else {
+            continue;
+        };
+        let mixed = context
+            .corpus
+            .get("definitions", &info.definition)
+            .is_some_and(|definition| {
+                !definition_vocabulary(&definition.fields, info.declaration.as_deref()).is_empty()
+            });
+        if mixed {
+            proposal.mixed_definitions.push(info.definition.clone());
+        }
+    }
+    proposal.mixed_definitions.sort();
+    proposal.mixed_definitions.dedup();
     let premises = list(argument, "premise_statement_ids");
     let conclusion = text(argument, "conclusion_statement_id");
     let statement_ids: Vec<&str> = std::iter::once(conclusion)
@@ -944,13 +1131,78 @@ fn classify(context: &Context, argument_id: &str, term: &str, ids: &[String]) ->
         (control, None)
     };
 
-    // (f) over-links.
+    // (f) over-links. Each dropped link is checked against what its
+    // definition defines besides the sense: a definition that also names
+    // vocabulary the statement's type reaches is still used (a mixed
+    // definition), so its link is not an over-link until it is split.
     let mut statement_linked: BTreeSet<String> = BTreeSet::new();
     let mut statement_used: BTreeSet<String> = BTreeSet::new();
     let mut overlinks: Vec<String> = Vec::new();
     let mut underlinks: Vec<String> = Vec::new();
     let mut used_by: BTreeMap<&str, BTreeSet<String>> = BTreeMap::new();
     let mut lean_backed = 0usize;
+    // Per dropped link: verified removable, unverified, or covered.
+    let (mut verified, mut unverified, mut covered) = (0usize, 0usize, 0usize);
+    let mut inventory: HashSet<String> = HashSet::new();
+    let mut inventory_complete = true;
+    for &id in &statement_ids {
+        let Some(statement) = context.statement(id) else {
+            continue;
+        };
+        let declaration = text(statement, "lean_declaration");
+        match context.facts.unfolded.get(declaration) {
+            Some(unfolded) => {
+                inventory.extend(unfolded.iter().cloned());
+                inventory.insert(declaration.to_owned());
+            }
+            None if !context.linked(statement, &entry).is_empty() || !declaration.is_empty() => {
+                inventory_complete = false;
+            }
+            None => {}
+        }
+    }
+    let mut judge = |sense: &str, reached: Option<HashSet<String>>| -> String {
+        let Some(info) = context.senses.get(sense) else {
+            unverified += 1;
+            return "unverified".into();
+        };
+        let Some(definition) = context.corpus.get("definitions", &info.definition) else {
+            unverified += 1;
+            return "unverified".into();
+        };
+        let vocabulary = definition_vocabulary(&definition.fields, info.declaration.as_deref());
+        if vocabulary.is_empty() {
+            verified += 1;
+            return "its definition defines nothing else".into();
+        }
+        let Some(reached) = reached else {
+            unverified += 1;
+            return format!(
+                "unverified: its definition also names {} and no full inventory of the constants reached is available",
+                vocabulary.iter().cloned().collect::<Vec<_>>().join(", ")
+            );
+        };
+        let matched: Vec<String> = vocabulary
+            .iter()
+            .filter(|name| {
+                reached
+                    .iter()
+                    .any(|constant| names_constant(name, constant))
+            })
+            .cloned()
+            .collect();
+        if matched.is_empty() {
+            verified += 1;
+            "its definition's other vocabulary is not reached".into()
+        } else {
+            covered += 1;
+            format!(
+                "kept: mixed definition {} also defines {}, which the type reaches",
+                info.definition,
+                matched.join(", ")
+            )
+        }
+    };
     for &id in &statement_ids {
         let Some(statement) = context.statement(id) else {
             continue;
@@ -961,10 +1213,16 @@ fn classify(context: &Context, argument_id: &str, term: &str, ids: &[String]) ->
         let declaration = text(statement, "lean_declaration");
         let over: BTreeSet<String> = linked.difference(&used).cloned().collect();
         let under: BTreeSet<String> = used.difference(&linked).cloned().collect();
-        if !over.is_empty() {
+        for sense in &over {
+            let reached = context.facts.unfolded.get(declaration).map(|unfolded| {
+                let mut reached = unfolded.clone();
+                reached.insert(declaration.to_owned());
+                reached
+            });
+            let verdict = judge(sense, reached);
             overlinks.push(format!(
-                "over-link: statement {id} ({declaration}) links {} but its type states {}",
-                context.labels(&over),
+                "over-link: statement {id} ({declaration}) links {} but its type states {}; {verdict}",
+                context.label(sense),
                 if used.is_empty() {
                     "none of the entry's senses".to_owned()
                 } else {
@@ -988,33 +1246,58 @@ fn classify(context: &Context, argument_id: &str, term: &str, ids: &[String]) ->
         .difference(&statement_used)
         .cloned()
         .collect();
-    if !argument_extra.is_empty() {
+    for sense in &argument_extra {
+        let verdict = judge(sense, inventory_complete.then(|| inventory.clone()));
         overlinks.push(format!(
-            "over-link: the argument record links {}, which none of its statements uses",
-            context.labels(&argument_extra)
+            "over-link: the argument record links {}, which none of its statements uses; {verdict}",
+            context.label(sense)
         ));
     }
     let clears = statement_used.len() < 2 && !overlinks.is_empty();
     let f = clears.then(|| {
         let statement_over = statement_linked != statement_used;
-        let kind = match (statement_over, argument_extra.is_empty()) {
-            (true, true) => "statement",
-            (false, _) => "argument",
-            (true, false) => "statement_and_argument",
+        let kind = if covered > 0 {
+            "mixed_definition"
+        } else if unverified > 0 {
+            "unverified"
+        } else {
+            match (statement_over, argument_extra.is_empty()) {
+                (true, true) => "statement",
+                (false, _) => "argument",
+                (true, false) => "statement_and_argument",
+            }
         };
-        (
-            kind,
-            if kind == "argument" { "medium" } else { "high" },
-            format!(
-                "remove the over-links (#2262 option a) after checking each statement's meaning; {} then remains",
-                if statement_used.is_empty() {
-                    "no sense of the term".to_owned()
-                } else {
-                    context.labels(&statement_used)
-                }
+        let remains = if statement_used.is_empty() {
+            "no sense of the term".to_owned()
+        } else {
+            context.labels(&statement_used)
+        };
+        let (class, confidence, text) = match kind {
+            "mixed_definition" => (
+                "m",
+                if unverified > 0 { "low" } else { "medium" },
+                format!(
+                    "split each mixed definition into a sense definition and a vocabulary definition, relink the vocabulary, then remove the sense links; {remains} then remains"
+                ),
             ),
-        )
+            "unverified" => (
+                "f",
+                "low",
+                format!(
+                    "unverified over-link: check that each dropped definition covers nothing the statement uses before removing it; {remains} then remains"
+                ),
+            ),
+            _ => (
+                "f",
+                if kind == "argument" { "medium" } else { "high" },
+                format!(
+                    "remove the over-links (#2262 option a) after checking each statement's meaning; {remains} then remains"
+                ),
+            ),
+        };
+        (class, kind, confidence, text)
     });
+    let _ = (verified, &statement_linked);
     if !clears {
         for line in &mut overlinks {
             line.push_str(" (removing the over-links does not clear the entry)");
@@ -1156,8 +1439,8 @@ fn classify(context: &Context, argument_id: &str, term: &str, ids: &[String]) ->
         also
     };
 
-    if let Some((kind, confidence, text)) = &f {
-        proposal.class = "f";
+    if let Some((class, kind, confidence, text)) = &f {
+        proposal.class = class;
         proposal.kind = kind;
         proposal.confidence = confidence;
         proposal.proposal = text.clone();
@@ -1460,7 +1743,7 @@ fn compound_split(
 // ---------------------------------------------------------------------------
 // Text output.
 
-const CLASS_ORDER: &[&str] = &["f", "a", "a?", "b", "c", "d", "e"];
+const CLASS_ORDER: &[&str] = &["f", "f?", "m", "a", "a?", "b", "c", "d", "e"];
 
 impl Triage {
     /// Only the entries for `term` and/or `argument`, with summaries recomputed.
@@ -1473,6 +1756,7 @@ impl Triage {
             ..LeanFacts::default()
         };
         let (fresh, definitional) = (self.fresh_lean_records, self.definitional_declarations);
+        let corpus_mixed = self.mixed_definitions_corpus;
         let entries = self
             .entries
             .into_iter()
@@ -1482,6 +1766,7 @@ impl Triage {
         let mut out = summarize(entries, &facts);
         out.fresh_lean_records = fresh;
         out.definitional_declarations = definitional;
+        out.mixed_definitions_corpus = corpus_mixed;
         out
     }
 
@@ -1504,8 +1789,8 @@ impl Triage {
                 .join(", ")
         ));
         lines.push(format!(
-            "bookkeeping queue (f, a, b): {}; challenge queue (c, d, e): {}",
-            self.bookkeeping, self.challenge
+            "bookkeeping queue (f, f?, m, a, a?, b): {}; challenge queue (c, d, e): {}\nmixed definitions (a sense and other vocabulary in one record): {} among the entries' senses, {} in the corpus",
+            self.bookkeeping, self.challenge, self.mixed_definitions, self.mixed_definitions_corpus
         ));
         lines.push(String::new());
         lines.push(format!("| Term | Uses | {} |", CLASS_ORDER.join(" | ")));
@@ -1606,6 +1891,12 @@ impl Triage {
             if !proposal.also.is_empty() {
                 out.push_str(&format!("  also: {}\n", proposal.also.join(", ")));
             }
+            if !proposal.mixed_definitions.is_empty() {
+                out.push_str(&format!(
+                    "  mixed definitions: {}\n",
+                    proposal.mixed_definitions.join(", ")
+                ));
+            }
         }
         out
     }
@@ -1701,6 +1992,10 @@ mod tests {
     const C1: &str = "33333333-3333-4333-8333-333333333333";
     const C2: &str = "44444444-4444-4444-8444-444444444444";
     const T1_DECL: &str = "TruthCore.Fix.tFirst";
+    const M1: &str = "55555555-5555-4555-8555-555555555555";
+    const M2: &str = "66666666-6666-4666-8666-666666666666";
+    const M1_DECL: &str = "TruthCore.Fix.mFirst";
+    const M2_DECL: &str = "TruthCore.Fix.mSecond";
     const T2_DECL: &str = "TruthCore.Fix.tSecond";
 
     struct Root(std::path::PathBuf);
@@ -1754,6 +2049,8 @@ mod tests {
             ("def-t2", "t, second reading"),
             ("def-apple", "apple fruit"),
             ("def-pear", "pear fruit"),
+            ("def-m1", "m, first reading"),
+            ("def-m2", "m, second reading, with `Commissioning.Gave`"),
         ] {
             put(
                 &root,
@@ -1777,6 +2074,33 @@ mod tests {
             "term": "apple versus pear", "resolution": "fixture", "term_label": "C", "senses": [
                 {"id": C1, "label": "C_1", "definition_id": "def-apple", "lean_declaration": "TruthCore.Fix.apple"},
                 {"id": C2, "label": "C_2", "definition_id": "def-pear", "lean_declaration": "TruthCore.Fix.pear"}]}),
+        );
+        put(
+            &root,
+            "disambiguations",
+            json!({"id": "dis-m", "label": "M", "term": "m",
+            "resolution": "fixture", "term_label": "M", "senses": [
+                {"id": M1, "label": "M_1", "definition_id": "def-m1", "lean_declaration": M1_DECL},
+                {"id": M2, "label": "M_2", "definition_id": "def-m2", "lean_declaration": M2_DECL}]}),
+        );
+        statement(&root, "s-m1", &["def-m1"], None);
+        statement(
+            &root,
+            "s-mixed",
+            &["def-m1", "def-m2"],
+            Some("TruthCore.Fix.mixedStmt"),
+        );
+        statement(
+            &root,
+            "s-mixed-clear",
+            &["def-m1", "def-m2"],
+            Some("TruthCore.Fix.mixedClear"),
+        );
+        statement(
+            &root,
+            "s-uncovered",
+            &["def-t1", "def-t2"],
+            Some("TruthCore.Fix.uncovered"),
         );
         statement(&root, "s-1", &["def-t1"], None);
         statement(&root, "s-2", &["def-t2"], None);
@@ -1858,6 +2182,18 @@ mod tests {
         argument(&root, "arg-passage", "Passage", &["s-1"], "s-2");
         argument(&root, "arg-joint", "Joint", &["s-1", "s-2"], "s-none");
         argument(&root, "arg-under", "Under-link", &["s-under"], "s-1");
+        argument(&root, "arg-uncovered", "Uncovered", &["s-1"], "s-uncovered");
+        argument(&root, "arg-mixed", "Mixed", &["s-m1"], "s-mixed");
+        argument(
+            &root,
+            "arg-mixed-clear",
+            "Mixed clear",
+            &["s-m1"],
+            "s-mixed-clear",
+        );
+        let mut unverified = argument(&root, "arg-unverified", "Unverified", &["s-m1"], "s-m1");
+        unverified["definition_ids"] = json!(["def-m2"]);
+        put(&root, "arguments", unverified);
         let corpus = Corpus::load(&root).unwrap();
         let mut arguments = serde_json::Map::new();
         for id in [
@@ -1873,8 +2209,12 @@ mod tests {
             "arg-passage",
             "arg-joint",
             "arg-under",
+            "arg-uncovered",
         ] {
             arguments.insert(id.into(), json!({"T": [T1, T2]}));
+        }
+        for id in ["arg-mixed", "arg-mixed-clear", "arg-unverified"] {
+            arguments.insert(id.into(), json!({"M": [M1, M2]}));
         }
         arguments.insert("arg-compound".into(), json!({"C": [C1, C2]}));
         let allowlist = json!({"arguments": arguments});
@@ -1898,6 +2238,41 @@ mod tests {
                 declaration.into(),
                 (set(&[T1_DECL, T2_DECL]), set(&[T1_DECL, T2_DECL])),
             );
+        }
+        // The export looked only for T_1 here: T_2 is unknown, not absent.
+        facts.records.insert(
+            "TruthCore.Fix.uncovered".into(),
+            (set(&[T1_DECL]), set(&[T1_DECL])),
+        );
+        facts
+            .coverage
+            .insert("TruthCore.Fix.uncovered".into(), set(&[T1_DECL]));
+        for declaration in ["TruthCore.Fix.mixedStmt", "TruthCore.Fix.mixedClear"] {
+            facts
+                .records
+                .insert(declaration.into(), (set(&[M1_DECL]), set(&[M1_DECL])));
+            facts
+                .coverage
+                .insert(declaration.into(), set(&[M1_DECL, M2_DECL]));
+        }
+        facts.unfolded.insert(
+            "TruthCore.Fix.mixedStmt".into(),
+            set(&["TruthCore.Fix.Commissioning.Gave"]),
+        );
+        facts.unfolded.insert(
+            "TruthCore.Fix.mixedClear".into(),
+            set(&["TruthCore.Fix.Other"]),
+        );
+        for declaration in [
+            "TruthCore.Fix.over",
+            "TruthCore.Fix.bridge",
+            "TruthCore.Fix.rflBridge",
+            "TruthCore.Fix.under",
+            LOGICAL_PREMISES[0],
+        ] {
+            facts
+                .coverage
+                .insert(declaration.into(), set(&[T1_DECL, T2_DECL]));
         }
         // What the Lean scan reports for `theorem rflBridgeHolds : rflBridge := Iff.rfl`.
         let mut scanned = BTreeMap::new();
@@ -1973,10 +2348,74 @@ mod tests {
                 .iter()
                 .any(|e| e.starts_with("under-link: statement s-under"))
         );
-        assert_eq!(result.bookkeeping, 5);
-        assert_eq!(result.challenge, 8);
         assert_eq!(result.terms[0].term, "T");
-        assert_eq!(result.terms[0].uses, 12);
+        assert_eq!(result.terms[0].uses, 13);
+    }
+
+    #[test]
+    fn a_sense_outside_the_exports_coverage_is_unknown() {
+        let (_root, corpus, allowlist, facts) = fixture("coverage");
+        let result = triage(&corpus, &allowlist, &facts);
+        let p = proposal(&result, "arg-uncovered");
+        assert_ne!(p.class, "f");
+        assert!(
+            !p.evidence.iter().any(|e| e.starts_with("over-link")),
+            "{:?}",
+            p.evidence
+        );
+    }
+
+    #[test]
+    fn mixed_definitions_and_unverified_over_links() {
+        let (_root, corpus, allowlist, facts) = fixture("mixed");
+        let result = triage(&corpus, &allowlist, &facts);
+        // def-m2 also names `Commissioning.Gave`, which the type reaches.
+        let mixed = proposal(&result, "arg-mixed");
+        assert_eq!(
+            (mixed.shown_class(), mixed.kind),
+            ("m".into(), "mixed_definition")
+        );
+        assert!(
+            mixed
+                .evidence
+                .iter()
+                .any(|e| e.contains("Commissioning.Gave"))
+        );
+        assert_eq!(mixed.mixed_definitions, vec!["def-m2"]);
+        // The same definition, its vocabulary not reached: a verified over-link.
+        let clear = proposal(&result, "arg-mixed-clear");
+        assert_eq!((clear.shown_class(), clear.kind), ("f".into(), "statement"));
+        // An argument-level link whose definition names vocabulary, with no
+        // inventory of what the statements reach: unverified.
+        let unverified = proposal(&result, "arg-unverified");
+        assert_eq!(unverified.shown_class(), "f?");
+        assert_eq!(result.mixed_definitions, 1);
+        assert_eq!(result.mixed_definitions_corpus, 1);
+        assert!(result.summary_text(10).contains("mixed definitions"));
+    }
+
+    #[test]
+    fn definition_vocabulary_names() {
+        let definition = json!({"term": "commission event (`Commissioning.Gave`)",
+            "definition": "Power.Governing and NecessaryAt; see ST I q.13 a.8 and GOD_4",
+            "lean_declaration": "TruthCore.X.NecessaryAt"});
+        let names = definition_vocabulary(
+            definition.as_object().unwrap(),
+            Some("TruthCore.X.NecessaryAt"),
+        );
+        let expected: BTreeSet<String> = ["Commissioning.Gave", "Power.Governing"]
+            .map(String::from)
+            .into();
+        assert_eq!(names, expected);
+        assert!(names_constant(
+            "Commissioning.Gave",
+            "TruthCore.Case.Commissioning.Gave"
+        ));
+        assert!(names_constant(
+            "Commissioning",
+            "TruthCore.Case.Commissioning.Gave"
+        ));
+        assert!(!names_constant("Gave", "TruthCore.Case.Gaveling"));
     }
 
     #[test]

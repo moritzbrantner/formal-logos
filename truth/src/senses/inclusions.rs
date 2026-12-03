@@ -151,7 +151,7 @@ fn sense_declarations<'a>(
 /// Statement declarations whose statement links two senses (with
 /// declarations) of one disambiguation: the records the checker may read
 /// against an inclusion, with the sense declarations they link.
-fn candidate_records<'a>(
+pub(crate) fn candidate_records<'a>(
     disambiguations: &[&'a Entry],
     statements: &[&'a Entry],
 ) -> BTreeMap<&'a str, BTreeSet<&'a str>> {
