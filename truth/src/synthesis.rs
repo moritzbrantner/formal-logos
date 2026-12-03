@@ -287,6 +287,10 @@ pub fn build<'a>(
     let mut route_results = BTreeSet::new();
     for (id, argument) in corpus.records_by_id("arguments") {
         let fields = &argument.fields;
+        // A superseded argument (#2342) is history and no longer a route.
+        if crate::supersession::is_superseded(fields) {
+            continue;
+        }
         let conclusion = text(fields, "conclusion_statement_id");
         let premises = list(fields, "premise_statement_ids");
         let commitments = list(fields, "commitment_statement_ids");

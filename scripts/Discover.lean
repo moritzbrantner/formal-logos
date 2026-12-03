@@ -105,7 +105,22 @@ and reported in `domain_identified_by_name`, because without it no
 cross-module goal can be stated until carriers are tagged. `truth discover`
 keeps such goals out of spec drafts and lists them as needing a tag or a
 bridge. Every other binder becomes a new outer binder, so the goal stays
-universally quantified. -/
+universally quantified.
+
+**Ceiling measurement (`"bind_by_name": true`, #2344).** A diagnostic mode,
+never a source of discoveries, identifies *every* non-instance binder with an
+outer binder of the same name and definitionally equal type, across modules,
+relations and elements included. It measures how much of a failure is
+binding rather than search; names alone still identify nothing in a normal
+run. Each such match is recorded as a `ceiling` membership and reported in
+`ceiling_identified_by_name`, apart from the carrier fallback above, and every
+outcome of the run carries `"bind_by_name": true`. Carriers of different names
+(`Being` and `B`) are aligned first (`carrierAlignment`): a premise carrier is
+identified with the outer carrier at the same argument place of the first
+earlier relation binder of the same name and arity (`InAct : Being → Respect →
+Prop` against `InAct : B → R → Prop` aligns `B` with `Being` and `R` with
+`Respect`), so that the relations' types can agree; each alignment is listed in
+`ceiling_carrier_alignment` with the relation it came through. -/
 
 structure Origin where
   decl : Name
@@ -126,10 +141,86 @@ structure Membership where
   originDecl : Name
   originBinder : Name
   byName : Bool
+  /-- The match was made only by the ceiling measurement's name rule
+  (`bind_by_name`): a binder a normal run keeps separate. -/
+  ceiling : Bool := false
   deriving Inhabited
 
 def Membership.text (m : Membership) (decl binder : Name) : String :=
   s!"{m.decl}.{m.binder} = {decl}.{binder}"
+
+/-- A carrier alignment of the ceiling measurement: the declaration's carrier
+binder, the outer carrier's origin, and the relation binder name it came
+through. -/
+structure Alignment where
+  decl : Name
+  binder : Name
+  originDecl : Name
+  originBinder : Name
+  via : Name
+  deriving Inhabited
+
+def Alignment.text (a : Alignment) : String :=
+  s!"{a.decl}.{a.binder} = {a.originDecl}.{a.originBinder} (via {a.via})"
+
+/-- A declaration's carrier binders, and its relation binders (Prop-valued
+functions) with, per argument place, the carrier binder it ranges over. -/
+def carrierShape (d : Name) : MetaM (Array Name × Array (Name × Array (Option Name))) := do
+  let info ← getConstInfo d
+  forallTelescope info.type fun xs _ => do
+    let mut carriers : Array (FVarId × Name) := #[]
+    let mut rels : Array (Name × Array (Option Name)) := #[]
+    for x in xs do
+      let ty ← inferType x
+      let n := (← x.fvarId!.getUserName).eraseMacroScopes
+      if ty.isSort then
+        carriers := carriers.push (x.fvarId!, n)
+      else if ty.isForall then
+        let cs := carriers
+        let (isRel, args) ← forallTelescope ty fun as b => do
+          let args ← as.mapM fun a => do
+            let t ← inferType a
+            return match t with
+              | .fvar f => (cs.find? (·.1 == f)).map (·.2)
+              | _ => none
+          return (b.isProp, args)
+        if isRel && args.any Option.isSome then rels := rels.push (n, args)
+    return (carriers.map (·.2), rels)
+
+/-- The ceiling measurement's carrier alignment over `decls` in binding order
+(target first). A carrier of a later declaration is aligned with the outer
+carrier at the same argument place of the first earlier relation binder of the
+same name and arity; an unaligned carrier takes the origin of the first earlier
+carrier of its name, else its own, as `bind`'s name rules would. Names only:
+the alignment is part of the measurement, never evidence. -/
+def carrierAlignment (decls : List Name) : MetaM (Array Alignment) := do
+  let mut out : Array Alignment := #[]
+  let mut origin : Array ((Name × Name) × (Name × Name)) := #[]
+  let mut rels : Array (Name × Array (Option (Name × Name))) := #[]
+  for d in decls do
+    let (carriers, here) ← carrierShape d
+    let mut found : Array (Name × (Name × Name) × Name) := #[]
+    for (rn, args) in here do
+      let some (_, prior) := rels.find? fun (pn, pa) => pn == rn && pa.size == args.size
+        | continue
+      for (a, p) in args.zip prior do
+        if let (some c, some o) := (a, p) then
+          unless found.any (·.1 == c) do found := found.push (c, o, rn)
+    for c in carriers do
+      if let some (_, o, via) := found.find? (·.1 == c) then
+        if o != (d, c) then out := out.push ⟨d, c, o.1, o.2, via⟩
+        origin := origin.push ((d, c), o)
+      else
+        let o := ((origin.find? fun ((_, b), _) => b == c).map (·.2)).getD (d, c)
+        origin := origin.push ((d, c), o)
+    let o := origin
+    for (rn, args) in here do
+      -- Keyed by name and arity, as the lookup above: a unary `R` must not
+      -- hide a binary `R` from a later declaration's alignment.
+      unless rels.any fun (pn, pa) => pn == rn && pa.size == args.size do
+        rels := rels.push (rn, args.map fun a => a.bind fun c =>
+          (o.find? (·.1 == (d, c))).map (·.2))
+  return out
 
 def moduleOf (n : Name) : MetaM Name := do
   let env ← getEnv
@@ -151,6 +242,7 @@ def isStructureType (d : Expr) : MetaM Bool := do
   | _ => return false
 
 partial def bind (tags : Array (Name × Name × String)) (strict : Bool)
+    (ceiling : Option (Array Alignment))
     (byName : IO.Ref (Array Membership)) (decl : Name) (module : Name)
     (xs : Array Expr) (origins : Array Origin) (e : Expr)
     (k : Array Expr → Array Origin → Expr → TermElabM α) : TermElabM α := do
@@ -160,33 +252,47 @@ partial def bind (tags : Array (Name × Name × String)) (strict : Bool)
     let sense := senseOf tags decl n
     let carrier := d.isSort
     let bundle ← isStructureType d
+    let aligned := if carrier then ceiling.bind fun al =>
+        al.find? fun a => a.decl == decl && a.binder == n.eraseMacroScopes
+      else none
     for (x, o) in xs.zip origins do
       let xbi ← x.fvarId!.getBinderInfo
       let sameName := (← x.fvarId!.getUserName).eraseMacroScopes == n.eraseMacroScopes
       let authored := (sameName && o.module == module) || (sense.any wholeBinderTag && o.sense == sense)
       let fallback := !strict && (carrier || bundle) && sameName && !authored
-      let allowed := if bi.isInstImplicit then xbi.isInstImplicit else authored || fallback
+      -- The ceiling measurement's rule: any same-named binder, or the carrier
+      -- `carrierAlignment` chose; never in a normal run.
+      let viaAlignment := aligned.any fun a => a.originDecl == o.decl && a.originBinder == o.binder
+      -- By the outer binder's *original* name only: `freshUserName` renames a
+      -- second `R` of another type to `R_2`, which a later `R` must still meet,
+      -- while an authored `R_2` must not meet that generated display name.
+      let sameOrigin := o.binder.eraseMacroScopes == n.eraseMacroScopes
+      let byCeiling := ceiling.isSome && !authored &&
+        (if aligned.isSome then viaAlignment else sameOrigin && !fallback)
+      let allowed := if bi.isInstImplicit then xbi.isInstImplicit
+        else authored || (fallback && aligned.isNone) || byCeiling
       if allowed then
         if ← isDefEq (← inferType x) d then
           unless bi.isInstImplicit do
             -- decl, binder, module, origin declaration and binder, by name
-            let m : Membership := ⟨decl, n, module, o.decl, o.binder, fallback⟩
+            let m : Membership := ⟨decl, n, module, o.decl, o.binder, fallback && !byCeiling, byCeiling⟩
             byName.modify (·.push m)
-          return ← bind tags strict byName decl module xs origins (mkApp e x) k
+          return ← bind tags strict ceiling byName decl module xs origins (mkApp e x) k
     if bi.isInstImplicit then
       if let some inst ← (try synthInstance? d catch _ => pure none) then
-        return ← bind tags strict byName decl module xs origins (mkApp e inst) k
+        return ← bind tags strict ceiling byName decl module xs origins (mkApp e inst) k
     let n' ← freshUserName xs n
     unless bi.isInstImplicit do
-      let m : Membership := ⟨decl, n, module, decl, n, false⟩
+      let m : Membership := ⟨decl, n, module, decl, n, false, false⟩
       byName.modify (·.push m)
     withLocalDecl n' bi (← instantiateMVars d) fun y =>
-      bind tags strict byName decl module (xs.push y) (origins.push { decl, binder := n, module, sense })
+      bind tags strict ceiling byName decl module (xs.push y) (origins.push { decl, binder := n, module, sense })
         (mkApp e y) k
   | _ => k xs origins e
 
 /-- `bind` for every name in turn: the target first, then the premises. -/
 partial def bindAll (tags : Array (Name × Name × String)) (strict : Bool)
+    (ceiling : Option (Array Alignment))
     (byName : IO.Ref (Array Membership))
     (xs : Array Expr) (origins : Array Origin) (names : List Name) (acc : Array Expr)
     (k : Array Expr → Array Origin → Array Expr → TermElabM α) : TermElabM α := do
@@ -194,8 +300,8 @@ partial def bindAll (tags : Array (Name × Name × String)) (strict : Bool)
   | [] => k xs origins acc
   | n :: rest =>
     let e ← mkConstWithFreshMVarLevels n
-    bind tags strict byName n (← moduleOf n) xs origins e fun xs' os p =>
-      bindAll tags strict byName xs' os rest (acc.push p) k
+    bind tags strict ceiling byName n (← moduleOf n) xs origins e fun xs' os p =>
+      bindAll tags strict ceiling byName xs' os rest (acc.push p) k
 
 /-- The definitions a goal is normalized through: `delta`, the Prop-valued
 ones, delta-expanded; `eqns`, the definitions of values (not propositions or
@@ -550,12 +656,17 @@ by the cross-module name fallback, while another kept declaration of a
 different module shares that outer binder (by any rule: its origin, the
 same-module convention, a sense tag or the fallback). The originating
 declaration need not be kept: two retained declarations that share a binder
-only through a dropped one still share it by name. -/
-def keptIdentifications (all : Array Membership) (kept : Array Name) : Array String := Id.run do
+only through a dropped one still share it by name. With `ceiling`, the same
+for the matches of the ceiling measurement's name rule instead. -/
+def keptIdentifications (all : Array Membership) (kept : Array Name)
+    (ceiling : Bool := false) : Array String := Id.run do
   let mut out : Array String := #[]
   for m in all do
-    unless m.byName && kept.contains m.decl do continue
-    let partner := all.find? fun p => kept.contains p.decl && p.module != m.module &&
+    unless (if ceiling then m.ceiling else m.byName) && kept.contains m.decl do continue
+    -- A ceiling match is unauthored whatever the modules: any other kept
+    -- declaration sharing the outer binder is a partner.
+    let partner := all.find? fun p => kept.contains p.decl &&
+      (if ceiling then p.decl != m.decl else p.module != m.module) &&
       p.originDecl == m.originDecl && p.originBinder == m.originBinder
     if let some p := partner then
       let t := m.text p.decl p.binder
@@ -1066,6 +1177,8 @@ def finish (target : Name) (premises : Array Name) (heartbeats : Nat)
       -- An incompatibility concerns its core only; an implication, its premises and target.
       ("domain_identified_by_name", toJson (keptIdentifications identified
         (if vacuous.isSome then coreNames else minNames.push target))),
+      ("ceiling_identified_by_name", toJson (keptIdentifications identified
+        (if vacuous.isSome then coreNames else minNames.push target) true)),
       ("vacuous", proved vacuous),
       ("vacuous_core", vacuousCore),
       ("vacuous_core_proof", proved coreProof),
@@ -1081,13 +1194,13 @@ def finish (target : Name) (premises : Array Name) (heartbeats : Nat)
 
 def trial (target : Name) (premises : Array Name) (heartbeats : Nat) (zip : String)
     (tags : Array (Name × Name × String)) (bridges : Bool) (strict : Bool)
-    (byName : IO.Ref (Array Membership)) :
+    (ceiling : Option (Array Alignment)) (byName : IO.Ref (Array Membership)) :
     TermElabM Json := do
   let env ← getEnv
   for n in premises.push target do
     unless env.contains n do
       return Json.mkObj [("error", Json.str s!"unknown declaration {n}")]
-  bindAll tags strict byName #[] #[] (target :: premises.toList) #[] fun xs origins ps => do
+  bindAll tags strict ceiling byName #[] #[] (target :: premises.toList) #[] fun xs origins ps => do
     let concl := ps[0]!
     let hyps := (ps.extract 1 ps.size).zipIdx.map fun (h, i) => (i, h)
     for e in ps do
@@ -1186,18 +1299,32 @@ syntax (name := discoverTry) "#discover " str num str str ident " from " ident* 
       if t.size == 3 then some (t[0]!.toName, t[1]!.toName, t[2]!) else none
   let bridges := (config.getObjValAs? Bool "bridges").toOption.getD false
   let strict := (config.getObjValAs? Bool "strict_domains").toOption.getD false
+  let ceiling := (config.getObjValAs? Bool "bind_by_name").toOption.getD false
   let byName ← IO.mkRef (#[] : Array Membership)
   let target := stx[5].getId
   let premises := stx[7].getArgs.map (·.getId)
   let started ← IO.monoMsNow
   let result ← liftTermElabM do
-    try trial target premises heartbeats zip tags bridges strict byName
-    catch e => return Json.mkObj [("error", Json.str (← e.toMessageData.toString))]
+    let aligned ← if ceiling then
+        some <$> (try carrierAlignment (target :: premises.toList) catch _ => pure #[])
+      else pure none
+    let result ← try trial target premises heartbeats zip tags bridges strict aligned byName
+      catch e => pure (Json.mkObj [("error", Json.str (← e.toMessageData.toString))])
+    return match aligned with
+      | some al => result.setObjVal! "ceiling_carrier_alignment" (toJson (al.map Alignment.text))
+      | none => result
   let result := result.setObjVal! "label" (Json.str label)
   let all := (← byName.get).filterMap fun m =>
     if m.byName then some (m.text m.originDecl m.originBinder) else none
   let result := if (result.getObjVal? "domain_identified_by_name").isOk then result else
     result.setObjVal! "domain_identified_by_name" (toJson all)
+  -- Every outcome of a ceiling measurement says so, with its name matches
+  -- (all of them when no proof narrowed them to the kept declarations).
+  let result := result.setObjVal! "bind_by_name" (Json.bool ceiling)
+  let ceilingAll := (← byName.get).filterMap fun m =>
+    if m.ceiling then some (m.text m.originDecl m.originBinder) else none
+  let result := if (result.getObjVal? "ceiling_identified_by_name").isOk then result else
+    result.setObjVal! "ceiling_identified_by_name" (toJson ceilingAll)
   let result := result.setObjVal! "ms" (toJson ((← IO.monoMsNow) - started))
   -- `truth discover` reads this log, so finished targets survive a timed-out run.
   if let some path ← IO.getEnv "TRUTH_DISCOVER_LOG" then

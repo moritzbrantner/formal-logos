@@ -95,7 +95,9 @@ target/release/truth discover --target STATEMENT --write-spec specs/discover-cau
    its assumed elements): two retained declarations of different modules that
    share a binder only through a dropped declaration still share it by name.
    The text report prints these qualifications, and a bridge's assumed
-   elements, under each ranked bridge. Every other
+   elements, under each ranked bridge. The diagnostic `--bind-by-name` run
+   (below) also identifies relations and elements by name; it is a
+   measurement, never a discovery. Every other
    parameter becomes a new outer binder, so the theorem stays universally
    quantified, as a result theorem's binders are. A universe-polymorphic
    statement is taken at the lowest universe that keeps each carrier a type
@@ -276,6 +278,67 @@ same-module name convention identifies them); relating their tagged slices
 needs an explicit bridge premise, never a silent identification of the full
 relations. Retrieval (step 3) reads the same whole-binder tags: a shared
 authored sense admits a candidate and counts as shared vocabulary.
+
+## Ceiling measurement (`--bind-by-name`)
+
+`--bind-by-name` measures how much of a failure is binding rather than
+search (#2344). It is a measurement tool, **not evidence**: it identifies
+binders by name alone, which no record licenses.
+
+```bash
+flock /tmp/moenarch/truth-core-heavy.lock target/release/truth --json discover \
+  --target STATEMENT --premise P1 --premise P2 --bind-by-name \
+  --zipperposition ~/.cache/agent-work/bin/zipperposition
+```
+
+`scripts/Discover.lean` (`bind`, configuration `"bind_by_name": true`) then
+identifies every non-instance premise binder with an earlier outer binder of
+the *same name and definitionally equal type*, across modules, relations,
+predicates, functions and elements included, besides the normal rules (step
+4). Carriers of different names cannot meet that rule (`InAct : Being →
+Respect → Prop` against `InAct : B → R → Prop`), so they are aligned first
+(`carrierAlignment`): a premise carrier is identified with the outer carrier at
+the same argument place of the first earlier relation binder of the same name
+and arity, and each alignment is listed in `ceiling_carrier_alignment` with the
+relation it came through. Every such match is listed in
+`ceiling_identified_by_name` (recomputed
+among the retained declarations as for `domain_identified_by_name`; all of
+them for an unresolved goal), and every outcome carries `"bind_by_name": true`.
+A goal closed under that binding shows that the prover reaches the target once
+the identifications are granted; whether any of them is correct is the open
+question that a reviewed sense tag, a shared frame (#1784) or a bridge premise
+must answer.
+
+Every output path keeps such a goal apart from a normal one:
+
+- each finding gets the `ceiling_measurement` filter, listing the name
+  identifications the goal made (carrier fallback included), and the JSON
+  fields `ceiling_measurement: true` and `identified_by_name`. A closed goal
+  is `filtered`, never a `discovery`, `incompatibility` or
+  `vocabulary_theorem`; `proved` still counts it, which is the measurement;
+- the report carries top-level `ceiling_measurement: true`,
+  `options.bind_by_name`, `summary.ceiling_measurement` and a boundary saying
+  it is not evidence; the text report starts with `CEILING MEASUREMENT`;
+- nothing is certified, weakened or searched for missing bridges (a bridge
+  between relations the run equated would be meaningless);
+- `--write-spec` is rejected with `--bind-by-name`, and `render_spec` and
+  `render_solution` drop marked findings in any case;
+- `classify` marks any Lean outcome carrying `"bind_by_name": true`, whatever
+  the options, and `discover_blueprint.py diagnose`, `repair` and `retry`
+  refuse a report or finding marked as a ceiling measurement.
+
+A recall gain under the mode shows what the implemented name and carrier
+identifications recover with the same bundles and prover; it does not show
+that any identification holds. A goal still unresolved under it does **not**
+rule out a binding limitation: the mode tests only those identifications.
+Differently named relations (two equivalent predicates under different names)
+stay separate outer binders, which a reviewed whole-binder sense tag or a
+shared frame could identify; `carrierShape` aligns only carriers that are
+direct arguments of Prop-valued relation binders, not carriers reached through
+functions (`value : B → D`) or structure binders (`m : Model W B`); and the
+same-module convention can join a carrier before the alignment would. Only a
+goal whose binders are all joined, checked case by case, points to the goal
+shape or the prover.
 
 ## Output
 

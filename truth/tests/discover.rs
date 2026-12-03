@@ -275,3 +275,88 @@ fn unavailable_exact_declaration_is_an_error_not_a_skipped_goal() {
     assert!(String::from_utf8_lossy(&output.stderr).contains("not in the built library"));
     assert!(!calls(&fixture.0).iter().any(|c| c["stage"] == "search"));
 }
+
+#[test]
+fn bind_by_name_is_a_marked_ceiling_measurement_in_every_output() {
+    let fixture = fixture("ceiling");
+    let mut raw: Value =
+        serde_json::from_str(&fs::read_to_string(fixture.0.join("solver.json")).unwrap()).unwrap();
+    raw["bind_by_name"] = json!(true);
+    raw["ceiling_identified_by_name"] = json!(["P0.R = Goal.R"]);
+    write(&fixture.0, "solver.json", &raw.to_string());
+    let view = report(&truth(
+        &fixture.0,
+        &["--premise", "STMT-P0", "--bind-by-name"],
+    ));
+    assert_eq!(view["ceiling_measurement"], true);
+    assert_eq!(view["options"]["bind_by_name"], true);
+    assert_eq!(view["summary"]["ceiling_measurement"], true);
+    assert_eq!(view["summary"]["discoveries"], 0);
+    assert_eq!(view["summary"]["proved"], 1);
+    assert!(view["boundary"].as_str().unwrap().contains("not evidence"));
+    let finding = &view["findings"][0];
+    assert_eq!(finding["kind"], "filtered");
+    assert_eq!(finding["ceiling_measurement"], true);
+    assert_eq!(finding["identified_by_name"], json!(["P0.R = Goal.R"]));
+    assert_eq!(finding["filters"][0]["filter"], "ceiling_measurement");
+    assert!(finding["certified"].is_null());
+    let calls = calls(&fixture.0);
+    assert!(!calls.iter().any(|c| c["stage"] == "certify"));
+
+    // The text report says so too.
+    let output = Command::new(BINARY)
+        .args(["--root"])
+        .arg(&fixture.0)
+        .args([
+            "discover",
+            "--target",
+            "Target",
+            "--premise",
+            "STMT-P0",
+            "--bind-by-name",
+        ])
+        .env_remove("TRUTH_ZIPPERPOSITION")
+        .output()
+        .unwrap();
+    let text = String::from_utf8_lossy(&output.stdout);
+    assert!(
+        text.starts_with("CEILING MEASUREMENT (--bind-by-name)"),
+        "{text}"
+    );
+    assert!(text.contains("ceiling_measurement: bind-by-name ceiling measurement, not evidence"));
+    assert!(!text.contains("discovery ("));
+
+    // An outcome flagged by the Lean side stays marked whatever the options.
+    let view = report(&truth(&fixture.0, &["--premise", "STMT-P0"]));
+    assert_eq!(view["ceiling_measurement"], false);
+    assert_eq!(view["findings"][0]["ceiling_measurement"], true);
+    assert_eq!(view["summary"]["discoveries"], 0);
+
+    // A normal run of the same bundle is unmarked.
+    raw["bind_by_name"] = json!(false);
+    raw["ceiling_identified_by_name"] = json!([]);
+    write(&fixture.0, "solver.json", &raw.to_string());
+    let view = report(&truth(&fixture.0, &["--premise", "STMT-P0"]));
+    assert_eq!(view["findings"][0]["ceiling_measurement"], false);
+    assert_eq!(view["findings"][0]["kind"], "discovery");
+}
+
+#[test]
+fn bind_by_name_never_writes_a_spec() {
+    let fixture = fixture("ceiling-spec");
+    let spec = fixture.0.join("specs/draft.toml");
+    let output = truth(
+        &fixture.0,
+        &[
+            "--premise",
+            "STMT-P0",
+            "--bind-by-name",
+            "--write-spec",
+            spec.to_str().unwrap(),
+        ],
+    );
+    assert_eq!(output.status.code(), Some(2));
+    assert!(String::from_utf8_lossy(&output.stderr).contains("never writes a spec"));
+    assert!(!spec.exists());
+    assert!(calls(&fixture.0).is_empty());
+}

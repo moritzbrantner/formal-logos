@@ -63,6 +63,10 @@ def LitNotP (C : Type) (S : C → Prop) : Prop := ¬ LitP C S
 negation (the negative control: a genuine incompatibility). -/
 def GenSome (C : Type) (S : C → Prop) : Prop := ∃ y, ¬ S y
 
+/-- Ceiling measurement (#2344): a binary `R` (another type than the target's
+unary `R`) yields `Q`. -/
+def CeilStep (B : Type) (R : B → B → Prop) (Q : B → Prop) : Prop := ∀ x, R x x → Q x
+
 /-- Whatever is `R` is `Q` (the premise of the conjunctive-bridge fixture). -/
 def ConjRule (B : Type) (R Q : B → Prop) : Prop := ∀ g, R g → Q g
 

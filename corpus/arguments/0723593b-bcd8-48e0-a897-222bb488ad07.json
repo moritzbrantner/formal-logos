@@ -1,0 +1,35 @@
+{
+  "id": "0723593b-bcd8-48e0-a897-222bb488ad07",
+  "label": "NECESSARY_17 to NECESSARY_2 boxed-inclusion bridge, from excluded middle",
+  "premise_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "conclusion_statement_id": "404abf96-d2a0-49e4-b340-f8491300d31d",
+  "inference_ids": [
+    "996754cb-54a8-4ca0-864f-651580c08ddf"
+  ],
+  "meaning": "Assume the inclusion 'every concrete individual present at a world is possibly absent from there' is not NECESSARY_17 at w. By excluded middle, either some accessible world v has a concrete individual that is NECESSARY_2 there (done), or none has. In the second case the inclusion holds at every accessible world, against the assumption: for an accessible v and a concrete c present at v, excluded middle on possible absence of c from v leaves possible absence, or its denial; the denial gives, by excluded middle on c's presence at each world accessible from v, that c exists at every such world, so c is NECESSARY_2 at v, against the case. The conclusion is the conclusion bridge (owner decision 2026-11-08) from the frame box of a proposition to the necessity of one individual: it names both sense declarations (FrameNecessaryAt, NecessaryAt) in its type. It is not definitional: necessaryAt_iff relates NECESSARY_2 to the frame box of one individual's existence only, and the passage from a failed box to a counterexample world and from no possible absence to NecessaryAt both use excluded middle. Whether it fails without excluded middle is not shown (a Lean countermodel cannot show it; an intuitionistic Kripke model would).",
+  "definition_ids": [
+    "d8e2ed12-8089-5202-ae51-e807cf611c76",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "cf6fd9e6-5370-5f93-bb1b-d94f8f3402fe",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25"
+  ],
+  "disambiguation_ids": [
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ],
+  "strong_version_needed": {
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to propositions outside LocalLogic's scope: the bridge's existential consequent, `PossibleAbsence m c v` and `m.ontic.ExistsAt u c`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
+  },
+  "sense_bridges": [
+    {
+      "term": "NECESSARY",
+      "from": "0387096e-30de-4315-be9f-dbf84b5ee879",
+      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
+      "statement_id": "404abf96-d2a0-49e4-b340-f8491300d31d",
+      "role": "conclusion"
+    }
+  ]
+}

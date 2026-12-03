@@ -127,6 +127,10 @@ impl<'a> Index<'a> {
         let mut forward: BTreeMap<&str, BTreeSet<&str>> = BTreeMap::new();
         let mut backward: BTreeMap<&str, BTreeSet<&str>> = BTreeMap::new();
         for (_, argument) in corpus.records_by_id("arguments") {
+            // A superseded argument (#2342) no longer joins its statements.
+            if crate::supersession::is_superseded(&argument.fields) {
+                continue;
+            }
             let Some(conclusion) = argument
                 .fields
                 .get("conclusion_statement_id")

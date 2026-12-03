@@ -350,7 +350,14 @@ impl<'a> Index<'a> {
     pub fn new(corpus: &'a Corpus, report: &Value) -> Self {
         let mut concluding: HashMap<String, Vec<String>> = HashMap::new();
         let mut using: HashMap<String, Vec<String>> = HashMap::new();
+        // A superseded argument and its results (#2342) are history, not
+        // support: the tree indexes the live view, as the frontier does.
+        let mut superseded = HashSet::new();
         for (id, record) in corpus.records_by_id("arguments") {
+            if crate::supersession::is_superseded(&record.fields) {
+                superseded.insert(id.to_owned());
+                continue;
+            }
             if let Some(conclusion) = string(&record.fields, "conclusion_statement_id") {
                 concluding
                     .entry(conclusion)
@@ -370,6 +377,9 @@ impl<'a> Index<'a> {
             let Some(argument) = string(&record.fields, "argument_id") else {
                 continue;
             };
+            if superseded.contains(&argument) {
+                continue;
+            }
             if let Some(theorem) = string(&record.fields, "theorem") {
                 by_theorem
                     .entry(theorem)
@@ -1807,6 +1817,24 @@ mod tests {
             .iter()
             .filter(|edge| edge.kind == kind && edge.to == to)
             .collect()
+    }
+
+    #[test]
+    fn a_superseded_argument_is_no_support_in_the_tree() {
+        let dir = fixture();
+        let path = dir.0.join("corpus/arguments/ARG-1.json");
+        let mut argument: Value =
+            serde_json::from_str(&std::fs::read_to_string(&path).unwrap()).unwrap();
+        argument["superseded"] = json!({"by": "ARG-2", "reason": "r", "reference": "#2342"});
+        std::fs::write(&path, argument.to_string()).unwrap();
+        let view = build(&dir, "X", Options::default()).unwrap();
+        let supports: Vec<&str> = edges(&view, "supports", "X")
+            .iter()
+            .map(|edge| edge.from.as_str())
+            .collect();
+        assert_eq!(supports, ["ARG-2"]);
+        let text = serde_json::to_string(&view).unwrap();
+        assert!(!text.contains("RES-ARG-1"), "{text}");
     }
 
     #[test]

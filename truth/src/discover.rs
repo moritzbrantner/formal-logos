@@ -105,6 +105,10 @@ pub struct Options {
     /// Declaration prefixes (`TruthCore.Causality`) targets and retrieved
     /// candidates must match. Explicit premises are not filtered.
     pub modules: Vec<String>,
+    /// Ceiling measurement (#2344): bind every same-named binder of
+    /// definitionally equal type across modules. Diagnostic only: every goal
+    /// is marked [`CEILING`] and none is a discovery, a certificate or a spec.
+    pub bind_by_name: bool,
 }
 
 impl Default for Options {
@@ -119,6 +123,7 @@ impl Default for Options {
             jobs: 2,
             batch: 6,
             modules: Vec::new(),
+            bind_by_name: false,
         }
     }
 }
@@ -868,6 +873,7 @@ pub fn command_line(
     zipperposition: Option<&str>,
     tags: &SenseTags,
     bridges: bool,
+    bind_by_name: bool,
 ) -> String {
     let declarations: Vec<&str> = trial
         .premises
@@ -875,7 +881,10 @@ pub fn command_line(
         .chain([&trial.target])
         .map(|id| statements[id].declaration.as_str())
         .collect();
-    let config = json!({"tags": tags.for_declarations(&declarations), "bridges": bridges});
+    let mut config = json!({"tags": tags.for_declarations(&declarations), "bridges": bridges});
+    if bind_by_name {
+        config["bind_by_name"] = json!(true);
+    }
     let premises: Vec<&str> = trial
         .premises
         .iter()
@@ -1005,6 +1014,7 @@ pub fn search(
                 options.zipperposition.as_deref(),
                 tags,
                 options.bridges,
+                options.bind_by_name,
             )
         })
         .collect();
@@ -1397,8 +1407,64 @@ pub fn literal_negation(trial: &Trial, outcome: &Value) -> Option<(String, Strin
     }
 }
 
-/// Applies the filters of #1784 to one Lean outcome.
+/// The filter that marks every goal of a ceiling measurement (#2344).
+pub const CEILING: &str = "ceiling_measurement";
+
+/// The name identifications a goal made: the ceiling measurement's
+/// (`ceiling_identified_by_name`) and the carrier fallback's
+/// (`domain_identified_by_name`).
+pub fn name_identifications(outcome: &Value) -> Vec<String> {
+    ["ceiling_identified_by_name", "domain_identified_by_name"]
+        .iter()
+        .flat_map(|key| outcome[*key].as_array().into_iter().flatten())
+        .filter_map(Value::as_str)
+        .map(str::to_owned)
+        .collect()
+}
+
+/// Whether a finding comes from a ceiling measurement.
+pub fn is_ceiling(finding: &Finding) -> bool {
+    finding.filters.iter().any(|(name, _)| name == CEILING)
+}
+
+/// Marks a finding as a ceiling measurement: it lists the name
+/// identifications the goal made, and a proof under them is never a
+/// discovery, an incompatibility or a vocabulary theorem, so it is never
+/// certified, weakened or written to a spec draft. Idempotent.
+pub fn mark_ceiling(finding: &mut Finding) {
+    if is_ceiling(finding) {
+        return;
+    }
+    let names = name_identifications(&finding.outcome);
+    let detail = format!(
+        "bind-by-name ceiling measurement, not evidence: binders of the same name and type \
+         were identified across modules without a sense tag or bridge ({})",
+        if names.is_empty() {
+            "none in this goal".to_owned()
+        } else {
+            names.join("; ")
+        }
+    );
+    finding.filters.insert(0, (CEILING.to_owned(), detail));
+    if matches!(
+        finding.kind,
+        Kind::Discovery | Kind::Incompatibility | Kind::VocabularyTheorem
+    ) {
+        finding.kind = Kind::Filtered;
+    }
+}
+
+/// Applies the filters of #1784 to one Lean outcome. An outcome of a ceiling
+/// measurement (`"bind_by_name": true`) is marked as such ([`mark_ceiling`]).
 pub fn classify(trial: &Trial, outcome: &Value, graph: &Graph, senses: &SenseCheck) -> Finding {
+    let mut finding = classify_filters(trial, outcome, graph, senses);
+    if outcome["bind_by_name"] == json!(true) {
+        mark_ceiling(&mut finding);
+    }
+    finding
+}
+
+fn classify_filters(trial: &Trial, outcome: &Value, graph: &Graph, senses: &SenseCheck) -> Finding {
     let mut finding = Finding {
         trial: trial.clone(),
         kind: Kind::Unresolved,
@@ -1739,7 +1805,7 @@ pub fn certify(
     heartbeats: u64,
 ) -> Result<(), String> {
     let chosen: Vec<usize> = (0..findings.len())
-        .filter(|&i| findings[i].kind == Kind::Discovery)
+        .filter(|&i| findings[i].kind == Kind::Discovery && !is_ceiling(&findings[i]))
         .collect();
     if chosen.is_empty() {
         return Ok(());
@@ -1901,6 +1967,12 @@ pub fn render_spec(
     sense_check: &SenseCheck,
     date: &str,
 ) -> String {
+    // A ceiling measurement is never drafted, whoever selected it.
+    let findings: Vec<&Finding> = findings
+        .iter()
+        .copied()
+        .filter(|f| !is_ceiling(f))
+        .collect();
     let mut text = format!(
         "# Draft written by `truth discover` ({date}). NOT a corpus record: review every\n\
          # argument (semantic challenge of consequential bridges, docs/systematic-corpus-loop.md),\n\
@@ -1987,8 +2059,13 @@ pub fn render_solution(
     vocabulary: &BTreeMap<String, Vocabulary>,
     heartbeats: u64,
 ) -> String {
+    let findings: Vec<&Finding> = findings
+        .iter()
+        .copied()
+        .filter(|f| !is_ceiling(f))
+        .collect();
     let mut modules = BTreeSet::new();
-    for f in findings {
+    for f in &findings {
         for id in f.premises.iter().chain([&f.trial.target]) {
             if let Some(v) = vocabulary.get(&statements[id].declaration) {
                 modules.insert(v.module.clone());
@@ -2035,6 +2112,8 @@ pub fn finding_json(finding: &Finding, statements: &BTreeMap<String, Statement>)
     json!({
         "label": finding.trial.label,
         "kind": finding.kind.name(),
+        "ceiling_measurement": is_ceiling(finding),
+        "identified_by_name": name_identifications(&finding.outcome),
         "target": named(&finding.trial.target),
         "candidates": finding.trial.premises,
         "premises": finding.premises.iter().map(named).collect::<Vec<_>>(),
@@ -2303,6 +2382,10 @@ pub fn discover(
         .iter()
         .map(|t| classify(t, &outcomes[&t.label], &graph, &sense_check))
         .collect();
+    if options.bind_by_name {
+        // Also when the Lean outcome lacks the flag (an error before binding).
+        findings.iter_mut().for_each(mark_ceiling);
+    }
     dedupe_incompatibilities(&mut findings);
     // Weakening: replace one premise of a discovery by a weaker sibling.
     let mut weakened = Vec::new();

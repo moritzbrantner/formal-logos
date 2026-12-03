@@ -25,11 +25,25 @@ def NonlimitingAt {W B : Type} (L : Property W B → W → Prop)
 
 /-- Backward closure at one standpoint, under ordinary boxed universal
 property inclusion. This is an explicit input, not Scott A1a, a frame law,
-or a definition that selects full uniform-deficiency semantics. -/
+or a definition that selects full uniform-deficiency semantics. The box is
+the analyst frame box (NECESSARY_17, `FrameBox.FrameNecessaryAt`) of the
+inclusion over the supplied frame, not Scott's KB box; it is stated through
+that declaration with the value it had through `GoedelGod.Box`
+(`backwardClosedAt_iff_box`), so the sense is visible in the type (#2342). -/
 def BackwardClosedAt {W B : Type} (F : Frame W)
     (L : Property W B → W → Prop) (w : W) : Prop :=
   ∀ Phi Psi : Property W B,
-    Box F (fun v => ∀ x, Phi x v → Psi x v) w → L Psi w → L Phi w
+    TruthCore.Modal.FrameBox.FrameNecessaryAt F (fun v => ∀ x, Phi x v → Psi x v) w →
+      L Psi w → L Phi w
+
+/-- The restatement through the frame box keeps the value: it is the
+closure stated with the raw AFP box. -/
+theorem backwardClosedAt_iff_box {W B : Type} (F : Frame W)
+    (L : Property W B → W → Prop) (w : W) :
+    BackwardClosedAt F L w ↔
+      ∀ Phi Psi : Property W B,
+        Box F (fun v => ∀ x, Phi x v → Psi x v) w → L Psi w → L Phi w :=
+  Iff.rfl
 
 /-- Some accessible world has a bearer of the SAME supplied property.
 No actualist existence predicate or rigid necessary individual is supplied. -/

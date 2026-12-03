@@ -17,6 +17,10 @@
 //!   list each declaration-only re-point since REV with its old and new
 //!   declarations and the arguments whose mixing it removes, and fail when a
 //!   sense uuid changed its `definition_id` (retire and append, #2297);
+//!   list each argument superseded since REV (#2342) with its premise
+//!   changes, and fail when its reference is malformed or names a missing
+//!   decision entry; an entry that only carries a superseded argument's base
+//!   entry over to its successor is a permitted transfer, listed under it;
 //! - `parameters` — the authored parameter-level sense tags (#1784,
 //!   `truth::parameter_tags`), by sense; `--json` lists every tag;
 //! - `inclusions [--write]` — run `scripts/SenseInclusions.lean` (after
@@ -258,14 +262,24 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                 .filter(|retired| retired.problem.is_some())
                 .collect();
             let refused = &outcome.repoints.refused;
-            let ok = added.is_empty() && unreferenced.is_empty() && refused.is_empty();
+            let bad_supersessions: Vec<&truth::supersession::Supersession> = outcome
+                .superseded
+                .iter()
+                .filter(|supersession| supersession.problem.is_some())
+                .collect();
+            let ok = added.is_empty()
+                && unreferenced.is_empty()
+                && refused.is_empty()
+                && bad_supersessions.is_empty();
             let value = json!({"schema_version": 1, "base": base, "ok": ok,
                                "compared": outcome.compared, "stale": outcome.stale,
                                "added": outcome.added,
                                "relabels": outcome.relabels,
                                "newly_retired": outcome.newly_retired,
                                "repoints": outcome.repoints.repoints,
-                               "refused_repoints": refused});
+                               "refused_repoints": refused,
+                               "superseded": outcome.superseded,
+                               "transfers": outcome.transfers});
             // Every retirement since the base is listed: it removes a sense
             // from the mixing rule, so it is reviewed like allowlist growth.
             // A permitted relabel (#2222) is listed under the retirement that
@@ -334,6 +348,28 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                         .map(|repoint| repoint.line()),
                 );
             }
+            // Every supersession since the base (#2342) is listed with its
+            // premise changes; it removes an argument from every route and
+            // from the mixing rule, so it is reviewed, never counted as
+            // progress. A permitted allowlist transfer is listed under it.
+            for supersession in &outcome.superseded {
+                stdout.push_str(&supersession.line());
+                for transfer in outcome
+                    .transfers
+                    .iter()
+                    .filter(|transfer| transfer.from == supersession.argument_id)
+                {
+                    stdout.push_str(&format!(
+                        "  permitted transfer under {} ({}): {} / {}: {} -> {}\n",
+                        transfer.from,
+                        transfer.reference,
+                        transfer.term,
+                        transfer.senses.join(", "),
+                        transfer.from,
+                        transfer.to
+                    ));
+                }
+            }
             stdout.extend(
                 stale
                     .iter()
@@ -369,6 +405,13 @@ fn run(args: &Args, operands: &[&str]) -> Output {
             }
             for redefined in refused {
                 stderr.push_str(&format!("sense ratchet: {}\n", redefined.message()));
+            }
+            for supersession in &bad_supersessions {
+                stderr.push_str(&format!(
+                    "sense ratchet: supersession of {} is not accepted: {}\n",
+                    supersession.argument_id,
+                    supersession.problem.as_deref().unwrap_or_default()
+                ));
             }
             for retired in &unreferenced {
                 stderr.push_str(&format!(

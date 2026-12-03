@@ -209,13 +209,66 @@ struct Contact {
     reasons: Vec<Value>,
 }
 
+/// The results of superseded arguments (#2342): history, kept verified, but
+/// neither orphans nor support. Each entry names the result, its argument,
+/// the superseding argument and the conclusion.
+pub fn superseded_results(corpus: &Corpus) -> Vec<Value> {
+    let superseded: HashMap<&str, &Record> = corpus
+        .records("arguments")
+        .into_iter()
+        .filter(|argument| crate::supersession::is_superseded(argument))
+        .map(|argument| (text(argument, "id"), argument))
+        .collect();
+    let mut entries: Vec<Value> = corpus
+        .records("results")
+        .into_iter()
+        .filter_map(|result| {
+            let argument = superseded.get(text(result, "argument_id"))?;
+            Some(json!({
+                "result_id": text(result, "id"),
+                "argument_id": text(argument, "id"),
+                "superseded_by": crate::supersession::superseded_by(argument),
+                "conclusion_statement_id": text(argument, "conclusion_statement_id"),
+            }))
+        })
+        .collect();
+    entries.sort_by(|a, b| a["result_id"].as_str().cmp(&b["result_id"].as_str()));
+    entries
+}
+
+/// Text lines for [`superseded_results`] entries (none when empty).
+fn superseded_lines(entries: &Value) -> Vec<String> {
+    let entries = entries.as_array().cloned().unwrap_or_default();
+    if entries.is_empty() {
+        return Vec::new();
+    }
+    let mut lines = vec![
+        String::new(),
+        "Superseded results (#2342; history, still verified; neither orphans nor support):".into(),
+    ];
+    for entry in &entries {
+        lines.push(format!(
+            "  {} (argument {}, superseded by {}; conclusion {})",
+            entry["result_id"].as_str().unwrap_or_default(),
+            entry["argument_id"].as_str().unwrap_or_default(),
+            entry["superseded_by"].as_str().unwrap_or_default(),
+            entry["conclusion_statement_id"]
+                .as_str()
+                .unwrap_or_default(),
+        ));
+    }
+    lines
+}
+
 /// The report. `checkout` is read for Solution imports, declaration modules
 /// and the transcription heuristics.
 pub fn report(checkout: &Path, corpus: &Corpus, root: &str, by: GroupBy) -> Value {
     let records = Records::from_corpus(corpus);
     let flags = crate::frontier::transcription_flags(checkout, &records);
     let frontier = thickness::frontier_inputs(root, &records, &flags);
-    build(checkout, &records, &frontier, by)
+    let mut report = build(checkout, &records, &frontier, by);
+    report["superseded_results"] = json!(superseded_results(corpus));
+    report
 }
 
 /// The number of disconnected verified results (`disconnected_result_count`
@@ -233,6 +286,9 @@ pub fn disconnected_count(checkout: &Path, corpus: &Corpus, root: &str) -> usize
 /// A verified result reaches the root: its argument's conclusion is on a
 /// root path (or supports a verified refutation of a recorded rival of one).
 pub const REACHING: &str = "reaching";
+/// The state and standing of a superseded argument's result (#2342) in
+/// [`placement_changes`]: history, neither an orphan nor support.
+pub const SUPERSEDED: &str = "superseded";
 /// A verified result that is in none of the placed or planned states.
 pub const UNPLACED: &str = "unplaced";
 
@@ -891,6 +947,7 @@ pub fn gate(
         "backlog_count": backlog.len(),
         "backlog_transcription_count": backlog.iter().filter(|entry| !entry["transcription"].is_null()).count(),
         "backlog": backlog,
+        "superseded_results": superseded_results(head),
     })
 }
 
@@ -1069,6 +1126,7 @@ pub fn format_gate(report: &Value) -> String {
             ));
         }
     }
+    lines.extend(superseded_lines(&report["superseded_results"]));
     lines.join("\n")
 }
 
@@ -1134,6 +1192,18 @@ fn standings(checkout: &Path, corpus: &Corpus, root: &str) -> BTreeMap<String, V
     let records = Records::from_corpus(corpus);
     let flags = crate::frontier::transcription_flags(checkout, &records);
     let frontier = thickness::frontier_inputs(root, &records, &flags);
+    let superseded = superseded_results(corpus).into_iter().map(|entry| {
+        (
+            entry["result_id"].as_str().unwrap_or_default().to_owned(),
+            json!({
+                "argument_id": entry["argument_id"],
+                "conclusion_statement_id": entry["conclusion_statement_id"],
+                "state": SUPERSEDED,
+                "provenance": null,
+                "standing": SUPERSEDED,
+            }),
+        )
+    });
     place(&records, &frontier)
         .into_iter()
         .map(|placement| {
@@ -1159,6 +1229,7 @@ fn standings(checkout: &Path, corpus: &Corpus, root: &str) -> BTreeMap<String, V
                 }),
             )
         })
+        .chain(superseded)
         .collect()
 }
 
@@ -1227,7 +1298,7 @@ pub fn placement_changes(
     let disconnected = |standings: &BTreeMap<String, Value>| {
         standings
             .values()
-            .filter(|entry| entry["state"] != REACHING)
+            .filter(|entry| entry["state"] != REACHING && entry["state"] != SUPERSEDED)
             .count()
     };
     let (base_count, head_count) = (disconnected(&base_standings), disconnected(&head_standings));
@@ -1317,7 +1388,13 @@ pub fn format_placement_changes(report: &Value) -> String {
     let groups = STANDINGS
         .iter()
         .map(|(key, title)| (Some(*key), format!("now {title}:")))
-        .chain([(None, "no longer a verified result:".to_owned())]);
+        .chain([
+            (
+                Some(SUPERSEDED),
+                "now superseded (#2342; history, neither orphan nor support):".to_owned(),
+            ),
+            (None, "no longer a verified result:".to_owned()),
+        ]);
     for (key, heading) in groups {
         let members: Vec<&Value> = changes
             .iter()
@@ -2252,6 +2329,7 @@ pub fn format(report: &Value, all: bool) -> String {
             "{omitted} group(s) with no unplaced result omitted (--all lists them)."
         ));
     }
+    lines.extend(superseded_lines(&report["superseded_results"]));
     lines.join("\n")
 }
 
