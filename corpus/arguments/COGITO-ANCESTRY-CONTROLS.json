@@ -4,7 +4,6 @@
   "legacy_id": "COGITO-ANCESTRY-CONTROLS",
   "premise_statement_ids": [],
   "conclusion_statement_id": "c4db543a-b899-5ed1-add5-37eb91d99ba1",
-  "sense_mixing_control": true,
   "inference_ids": [
     "e2787e76-dd33-5f1d-b6b1-07c3502a80e7"
   ],

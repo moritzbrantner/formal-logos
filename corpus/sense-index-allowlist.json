@@ -996,6 +996,12 @@
         "aa98bacb-a677-44db-846c-b1c6572a2519"
       ]
     },
+    "d04ea16d-848c-5a8b-b7b2-ba250e699c14": {
+      "A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE": [
+        "16318101-d4c4-4ea8-a28e-406fc06ca152",
+        "1c99ce91-24fc-4896-b1cc-ec13e1797d40"
+      ]
+    },
     "03a4c1f5-0526-548c-9fa9-645b40f6eee6": {
       "A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE": [
         "16318101-d4c4-4ea8-a28e-406fc06ca152",
@@ -1015,6 +1021,17 @@
       ]
     },
     "80bb76d9-dfa5-58a6-87c7-a3ceda15f181": {
+      "THOUGHT_EPISODE_VERSUS_OPINING": [
+        "90265b1b-4b2e-4620-afd0-76c23cbd0942",
+        "b9a4069f-7ba8-481c-8268-45842431fabb"
+      ]
+    },
+    "5bada9c7-0861-5f45-85be-dfbc733cc723": {
+      "A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE": [
+        "02584ae6-3fb7-497f-8d42-644e1b943fc0",
+        "16318101-d4c4-4ea8-a28e-406fc06ca152",
+        "1c99ce91-24fc-4896-b1cc-ec13e1797d40"
+      ],
       "THOUGHT_EPISODE_VERSUS_OPINING": [
         "90265b1b-4b2e-4620-afd0-76c23cbd0942",
         "b9a4069f-7ba8-481c-8268-45842431fabb"
@@ -1068,6 +1085,12 @@
       "A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE": [
         "16318101-d4c4-4ea8-a28e-406fc06ca152",
         "1c99ce91-24fc-4896-b1cc-ec13e1797d40"
+      ]
+    },
+    "056d7d44-b263-598e-b44f-7db432f69692": {
+      "THOUGHT_EPISODE_VERSUS_CHANGE": [
+        "6ddc4e68-58c6-46ca-ba6f-e35d0ee72ca3",
+        "d6106345-7fcd-4f2f-a0f2-8e25e4898ab3"
       ]
     },
     "280040af-b027-529c-8dd3-58d7d9505f8a": {
@@ -1171,6 +1194,12 @@
         "57356a7a-ed0a-478f-abfc-2d47dd631135"
       ]
     },
+    "738ad00d-1b85-5d3a-89e4-278c9f877e8f": {
+      "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE": [
+        "2478812d-d2cd-4182-8ad0-d27a4bdb9ff2",
+        "a7854292-a7cb-403d-b926-f61af1bb435b"
+      ]
+    },
     "56f4e4b3-fd6d-584f-9300-7343b5cabc2c": {
       "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE": [
         "2478812d-d2cd-4182-8ad0-d27a4bdb9ff2",
@@ -1183,6 +1212,12 @@
         "018d4f0a-2276-42a7-b20d-b0fe6c9c3714",
         "2478812d-d2cd-4182-8ad0-d27a4bdb9ff2",
         "a7854292-a7cb-403d-b926-f61af1bb435b"
+      ]
+    },
+    "da68cc3f-604a-53e5-a969-00f427658869": {
+      "THEOLOGY_VERSUS_GRAMMAR_OF_A_RELIGIOUS": [
+        "c3f6a8e0-8691-4be7-b082-2e90c709c733",
+        "fbd70e35-1f99-4366-90bc-f9610b14d64e"
       ]
     },
     "a4a1c1db-3e20-5791-8b53-621622b782a4": {
@@ -1554,6 +1589,13 @@
         "bb7184d9-36f8-4bc9-9e83-e5435a74c37c"
       ]
     },
+    "bd363c47-866c-5b76-9826-c550870e5b90": {
+      "EVIL_DISAPPROVAL_AND_INTERNAL_OBJECTION": [
+        "3fde327f-3702-4b47-8040-cf3bb19aae4c",
+        "80a028e3-2e26-42d2-9cd3-1bca8f7089e1",
+        "bb7184d9-36f8-4bc9-9e83-e5435a74c37c"
+      ]
+    },
     "ed68067b-7533-5bfb-901f-c1e6b05c5626": {
       "EVIL_DISAPPROVAL_AND_INTERNAL_OBJECTION": [
         "3fde327f-3702-4b47-8040-cf3bb19aae4c",
@@ -1579,6 +1621,14 @@
         "3414b215-106a-483f-8346-c9ac88c64a8c",
         "a980f3a0-5d3e-4c9d-8072-bf1a293b7311",
         "b31e945d-2c5a-46c3-9a7f-e6157ba02428"
+      ]
+    },
+    "2ddf8e19-c4fa-502d-bd56-c033db43741b": {
+      "SIMPLE_PRIORITY_OF_BEINGS_VERSUS_MIXED": [
+        "019d320f-6bbb-4a7b-8456-032aae3f514a",
+        "3aeb2ef5-b688-46a3-b4d1-435ec5089c9d",
+        "4621236e-f022-4e33-8f6b-e730b9590970",
+        "a5256ddc-b359-48d2-a626-c58364c7330d"
       ]
     },
     "edff326f-5f09-52d4-abed-7dd4ab529b26": {
@@ -1843,6 +1893,12 @@
       "GOOD_QUA_ROLE_HUMAN_GOOD_GOOD": [
         "2b68f62d-1b60-4022-b70d-765e9fe0200d",
         "4fabcc7e-1867-44e4-9115-b505fe5608a9"
+      ]
+    },
+    "7391ff42-5474-5fb8-a590-aab557faed14": {
+      "COMMISSION_REPORTED_COMMISSION_VERSUS_JESUS_COMMISSIONING": [
+        "3d73c85d-3146-4fa8-87cf-701d53510d52",
+        "809d39ab-92f2-4c0c-8725-fe138c49eff8"
       ]
     },
     "9846490f-b9d5-5137-b4ab-2c189558bac7": {
@@ -5257,6 +5313,21 @@
       "NECESSITATION_RELATION_PERSISTENCE_AND_COMMON_PRIORITY": [
         "464c3a2e-755f-45c0-a744-753e9fef6c30",
         "7d8c05e8-1638-4476-b0bf-4ac705f71be7"
+      ]
+    },
+    "fa813834-2708-5dbd-ae51-29818c4206fa": {
+      "ATEMPORAL_CAUSE_IN_ESSE": [
+        "00e564e2-7170-44b7-a88d-076378ad675b",
+        "02217238-2075-4f8f-bff9-eaf03d2ec2eb",
+        "8ea914b9-567f-4714-802f-f3ad639b890f"
+      ],
+      "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL": [
+        "2bba28ee-ea32-4fd0-b582-7500ea114b2f",
+        "6d0fde78-c9fd-40b9-9802-1d096b77f375"
+      ],
+      "EXISTENTIAL_SUPPORT_SOURCE_VERSUS_ACTUAL_CAUSAL": [
+        "8afd07c5-d7be-4138-83c4-62c59317dc1a",
+        "b5a882ce-e70c-46e1-8e90-9843bcdacf6f"
       ]
     },
     "e60194eb-a0e8-5998-b0d0-2c2dc0045d60": {

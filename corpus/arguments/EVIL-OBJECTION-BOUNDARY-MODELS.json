@@ -4,7 +4,6 @@
   "legacy_id": "EVIL-OBJECTION-BOUNDARY-MODELS",
   "premise_statement_ids": [],
   "conclusion_statement_id": "9f1626f6-c488-5bb5-bd2a-bd9c227b8f77",
-  "sense_mixing_control": true,
   "inference_ids": [
     "0e2c7721-41af-54df-bbd4-a8ce22e86105"
   ],
