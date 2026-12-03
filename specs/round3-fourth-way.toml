@@ -58,7 +58,7 @@ disambiguations = ["DISAMB-ORDER-OF-BEING", "DISAMB-BEING-UNIVOCITY"]
 id = "STMT-SELECTED-BEARER-DEGREES-COMPARABLE"
 lean = "BearerDegreesComparable"
 paraphrase = "OPEN analyst premise: any two bearers of the selected perfection have comparable represented degrees (totality on bearers only; ties allowed)."
-definitions = ["DEF-MAXIMUM-CALIBRATION-PROFILE"]
+definitions = ["DEF-MAXIMUM-CALIBRATION-PROFILE", "DEF-GREATEST-DEGREE-IN-A-PERFECTION"]
 disambiguations = ["DISAMB-MAXIME-ENS"]
 
 [[statement]]

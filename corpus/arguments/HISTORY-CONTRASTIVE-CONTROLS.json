@@ -9,7 +9,9 @@
   ],
   "meaning": "Compute coverage and soundness for the same two infinite local chains under two reason-truth assignments. Evaluate a rival member to refute SameHistory and the constant reason discriminator; use internal reason truth to force the same world. An empty discovery assignment coexists with the latter discriminator. No actual selection explanation or root discharge follows.",
   "definition_ids": [
-    "22a86afc-adaa-5755-b644-da49d4d6dee1"
+    "22a86afc-adaa-5755-b644-da49d4d6dee1",
+    "6e811e85-b983-5988-b20a-f4f3ee83c50e",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef"
   ],
   "disambiguation_ids": [
     "6bd7d340-ccaa-5585-9d6f-a9e5cb4e1c34"

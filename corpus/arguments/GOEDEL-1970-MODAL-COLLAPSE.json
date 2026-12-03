@@ -17,6 +17,7 @@
   ],
   "meaning": "Modal collapse (the statement of Scott's MC) follows from Gödel's 1970 axioms Ax2a, Ax3 and Ax4, but only by explosion: they have no model with a world (GOEDEL-1970-INCONSISTENT), so modal collapse holds vacuously, and so would any statement about the model. The AFP theory GoedelVariantHOML1.thy does not state MC. Compared with Scott's modal collapse (SCOTT-MODAL-COLLAPSE), which is derived from satisfiable axioms through T3 and the essence of God-likeness, this result carries no information about the 1970 notions: it records that the consequence query has the same answer for a different reason. Formal consequence inside the Lean embedding of the AFP theory (DEF-HOML-ACTUALIST-NECESSITY) only: it shows nothing about what Gödel intended, how his manuscript developed, nor whether the axioms are true.",
   "definition_ids": [
+    "30ebc834-1c04-5b83-98c5-523c1dfdf436",
     "9010544f-188a-5d00-83dc-85d0c0b4052d",
     "9400c10f-e80b-5241-b9b6-e59c15631e19",
     "6300d642-4116-591e-bac8-7af32093ea6d",
