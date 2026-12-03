@@ -32,15 +32,8 @@
       "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
       "from": "5252f7f4-95a7-42f3-a420-23770702a0f4",
       "to": "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6",
-      "statement_id": "3c0b7bb3-1526-55a9-b71e-0d5fb3148782",
-      "role": "conclusion"
-    },
-    {
-      "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
-      "from": "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
-      "to": "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6",
-      "statement_id": "3c0b7bb3-1526-55a9-b71e-0d5fb3148782",
-      "role": "conclusion"
+      "statement_id": "c85e8ef5-3dc4-502d-90f8-da1429e33fd8",
+      "role": "premise"
     }
   ],
   "strong_version_needed": {
