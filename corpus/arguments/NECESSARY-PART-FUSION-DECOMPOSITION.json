@@ -13,6 +13,7 @@
   ],
   "meaning": "If x has no necessary part, choose x itself. Otherwise use the selected necessary-parts fusion n and its explicit necessity. Fusion’s no-extra-parts clause plus overlap-extensional parthood place n below x. Nonnecessity of x makes x distinct from necessary n, so x is not part of n. Classical overlap separation yields a common part q of x and an object disjoint from n. Any necessary r below q would belong to the selected family and hence be below n by Fusion’s upper-bound clause, contradiction. Return the SAME candidate q without necessary parts. No actual existence, ordinary contingency, necessity-downward, unrestricted fusion, causal role or source truth follows.",
   "definition_ids": [
+    "9ec56dce-572e-5230-8247-6b3e994cb98a",
     "094da9ef-9edb-5e88-8b7b-2eb87488e90d",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
