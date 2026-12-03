@@ -14,17 +14,18 @@ remain open. One-world conclusions concern successors of that world only. -/
 
 namespace TruthCore.Modal.NecessaryIfExistent
 open TruthCore.Isabelle.AFP.GoedelGod (MProp Box Dia)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 universe u v
 variable {W : Type u}
 
 /-- The boxed conditional □(G → □G), at the named standpoint. It differs from
 G w → □G w, and from a conditional asserted at every world in the frame. -/
 def NecessaryIf (F : Frame W) (G : MProp W) (w : W) : Prop :=
-  Box F (fun v => G v → Box F G v) w
+  FrameNecessaryAt F (fun v => G v → FrameNecessaryAt F G v) w
 
 /-- A conditional only at the actual standpoint; it asserts no other world conditional. -/
 def ActualConditional (F : Frame W) (G : MProp W) (w : W) : Prop :=
-  G w → Box F G w
+  G w → FrameNecessaryAt F G w
 
 /-- The positive possibility burden: at least one accessible G-world. -/
 def PossibleExistence (F : Frame W) (G : MProp W) (w : W) : Prop := Dia F G w
@@ -32,10 +33,10 @@ def PossibleExistence (F : Frame W) (G : MProp W) (w : W) : Prop := Dia F G w
 def PossibleNonexistence (F : Frame W) (G : MProp W) (w : W) : Prop :=
   Dia F (fun v => ¬ G v) w
 /-- Necessary G relative to the named standpoint, not frame-global truth. -/
-def NecessaryExistence (F : Frame W) (G : MProp W) (w : W) : Prop := Box F G w
+def NecessaryExistence (F : Frame W) (G : MProp W) (w : W) : Prop := FrameNecessaryAt F G w
 /-- Impossibility of G relative to the named standpoint. -/
 def ImpossibleExistence (F : Frame W) (G : MProp W) (w : W) : Prop :=
-  Box F (fun v => ¬ G v) w
+  FrameNecessaryAt F (fun v => ¬ G v) w
 /-- Coverage of the two necessary alternatives, with no exclusivity asserted. -/
 def Coverage (F : Frame W) (G : MProp W) (w : W) : Prop :=
   NecessaryExistence F G w ∨ ImpossibleExistence F G w
@@ -43,9 +44,9 @@ def Coverage (F : Frame W) (G : MProp W) (w : W) : Prop :=
 /-- Three conditional conclusions, including coverage but not exclusivity.
 The reverse takes possible nonexistence as seriously as possible existence. -/
 def Matrix (F : Frame W) (G : MProp W) (w : W) : Prop :=
-  (Dia F G w → Box F G w) ∧
-  (Dia F (fun v => ¬ G v) w → Box F (fun v => ¬ G v) w) ∧
-  (Box F G w ∨ Box F (fun v => ¬ G v) w)
+  (Dia F G w → FrameNecessaryAt F G w) ∧
+  (Dia F (fun v => ¬ G v) w → FrameNecessaryAt F (fun v => ¬ G v) w) ∧
+  (FrameNecessaryAt F G w ∨ FrameNecessaryAt F (fun v => ¬ G v) w)
 
 /-- A certified conditional schema: K5 suffices, so S5 suffices. EM is explicit;
 no claim that Euclideanness is a necessary or minimal frame characterization. -/
@@ -68,16 +69,16 @@ models witness both rival possibilities separately; neither is established. -/
 def Controls : Prop :=
   (FrameSatisfies .S4 ascending ∧ NecessaryIf ascending G false ∧
     Dia ascending G false ∧ Dia ascending (fun v => ¬ G v) false ∧
-    ¬ Box ascending G false ∧ ¬ Box ascending (fun v => ¬ G v) false) ∧
+    ¬ FrameNecessaryAt ascending G false ∧ ¬ FrameNecessaryAt ascending (fun v => ¬ G v) false) ∧
   (FrameSatisfies .S5 universal ∧ ActualConditional universal G false ∧
     ¬ NecessaryIf universal G false ∧ Dia universal G false ∧
     Dia universal (fun v => ¬ G v) false ∧
-    ¬ Box universal G false ∧ ¬ Box universal (fun v => ¬ G v) false) ∧
+    ¬ FrameNecessaryAt universal G false ∧ ¬ FrameNecessaryAt universal (fun v => ¬ G v) false) ∧
   (Euclidean empty ∧ ¬ Serial empty ∧ NecessaryIf empty G false ∧
-    Box empty G false ∧ Box empty (fun v => ¬ G v) false ∧
+    FrameNecessaryAt empty G false ∧ FrameNecessaryAt empty (fun v => ¬ G v) false ∧
     ¬ Dia empty G false ∧ ¬ Dia empty (fun v => ¬ G v) false) ∧
   (FrameSatisfies .S5 identity ∧ (∀ w, NecessaryIf identity G w) ∧
-    Box identity G true ∧ Box identity (fun v => ¬ G v) false ∧
+    FrameNecessaryAt identity G true ∧ FrameNecessaryAt identity (fun v => ¬ G v) false ∧
     ¬ (∀ w, G w) ∧ ¬ (∀ w, ¬ G w)) ∧
   (NecessaryIf universal (fun _ => True) false ∧
     Dia universal (fun _ => True) false ∧

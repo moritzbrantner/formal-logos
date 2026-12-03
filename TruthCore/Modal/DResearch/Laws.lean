@@ -11,6 +11,7 @@ The proposition domain, root and any identity criterion remain explicit. -/
 namespace TruthCore.Modal.DResearch
 open TruthCore.Modal.ResearchFixture
 open TruthCore.Isabelle.AFP.GoedelGod (MProp Box Dia)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 open TruthCore.Modern.Hume.Conceivability (Contingent)
 universe u
 
@@ -41,9 +42,9 @@ def NonvacuityLaw : Prop :=
   (∀ (W : Type) (F : Frame W) (D : Domain W) w (P : MProp W),
     Serial F → MC F D w → D P → P w → Dia F P w) ∧
   (∀ (W : Type) (F : Frame W) (D : Domain W) w,
-    Serial F → Box F (MC F D) w → Dia F (MC F D) w) ∧
+    Serial F → FrameNecessaryAt F (MC F D) w → Dia F (MC F D) w) ∧
   (∀ (W : Type) (F : Frame W) w,
-    Serial F → ¬ Box F (fun _ => False) w)
+    Serial F → ¬ FrameNecessaryAt F (fun _ => False) w)
 
 /-- Actual full collapse excludes a contingent predicate at that same root.
 Seriality is not needed for this clause: both possibilities supply successors. -/

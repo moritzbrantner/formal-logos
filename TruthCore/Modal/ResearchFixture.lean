@@ -10,6 +10,7 @@ Domains do not assert which propositions describe metaphysical possibilities. -/
 
 namespace TruthCore.Modal.ResearchFixture
 open TruthCore.Isabelle.AFP.GoedelGod (MProp Box)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 open TruthCore.Modern.Hume.Conceivability (Collapse)
 universe u v
 variable {W : Type u}
@@ -29,7 +30,7 @@ def corpusDomain {I : Type v} (inventory : I → MProp W) : Domain W :=
 
 /-- Root-relative modal collapse; quantification is restricted to D. -/
 def MC (F : Frame W) (D : Domain W) (w : W) : Prop :=
-  ∀ P, D P → P w → Box F P w
+  ∀ P, D P → P w → FrameNecessaryAt F P w
 
 /-- Identity predicates are admissible only when this condition is supplied. -/
 def IdentityAdmissible (D : Domain W) (w : W) : Prop := D (fun v => v = w)

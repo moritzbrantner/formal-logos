@@ -1,6 +1,6 @@
 {
   "id": "35ea71e7-c17d-5e83-a8d9-3d3dc666ea59",
-  "label": "Full #561 conditional cluster: FINITE_HITTING_1 plus subset amalgamation yields a NECESSARY_17…",
+  "label": "#561: FINITE_HITTING_1 and subset amalgamation give a fixed individual with NECESSARY_17 existence",
   "legacy_id": "STMT-FINITE-HITTING-PACKAGE",
   "paraphrase": "Full #561 conditional cluster: finite hitting plus subset amalgamation yields a fixed necessary individual; one finite possible population or genuine product-topological compactness supplies hitting under necessary population. Finite-world bound, three inclusion-minimal cores relative to inhabited universal components, deletion controls, strict weakening controls, and a coherent double-infinite noncompact tail survivor with finite but no global joint omission. Retains the exact existing finite-cover laws/controls, closure separation and tail convergence. No assumption truth, metaphysical possibility, God identity or root closure is established.",
   "lean_declaration": "TruthCore.Modal.FiniteHitting.Package",

@@ -11,6 +11,7 @@ namespace TruthCore.Modal.KResearch
 open TruthCore.Modal.ResearchFixture
 open TruthCore.Modal.ResearchFinite
 open TruthCore.Isabelle.AFP.GoedelGod (MProp Box Dia)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 open TruthCore.Modern.Hume.Conceivability (Contingent)
 
 /-- Every admissible possibility is actual at this root. Not MC by definition. -/
@@ -25,7 +26,7 @@ def Laws : Prop :=
     MC F allPredicates w ↔ PossibilityActuality F allPredicates w) ∧
   (∀ (W : Type) (F : Frame W) (D : Domain W) w,
     (∀ v, ¬ F.access w v) →
-      MC F D w ∧ Box F (MC F D) w ∧ ¬ Dia F (MC F D) w) ∧
+      MC F D w ∧ FrameNecessaryAt F (MC F D) w ∧ ¬ Dia F (MC F D) w) ∧
   (∀ (W : Type) (F : Frame W) w (P : MProp W),
     MC F allPredicates w → ¬ Contingent F P w)
 
@@ -88,10 +89,10 @@ def Countermodels : Prop :=
     MC (fork link).frame allPredicates .remote ∧
     ¬ (fork link).frame.access .root .remote ∧
     World.root ≠ World.remote) ∧
-  Box (fork false).frame (MC (fork false).frame allPredicates) .root ∧
-  Box (fork false).frame (MC (fork false).frame (language false)) .root ∧
-  (¬ Box (fork true).frame (MC (fork true).frame allPredicates) .root) ∧
-  (¬ Box (fork true).frame (MC (fork true).frame (language true)) .root) ∧
+  FrameNecessaryAt (fork false).frame (MC (fork false).frame allPredicates) .root ∧
+  FrameNecessaryAt (fork false).frame (MC (fork false).frame (language false)) .root ∧
+  (¬ FrameNecessaryAt (fork true).frame (MC (fork true).frame allPredicates) .root) ∧
+  (¬ FrameNecessaryAt (fork true).frame (MC (fork true).frame (language true)) .root) ∧
   (∀ (D : Domain Unit), MC deadEnd.frame D ()) ∧
   eval (fork true) .root (.diamond (.atom ())) = true ∧
   eval (fork true) .root (.diamond (.neg (.atom ()))) = true ∧
@@ -106,7 +107,7 @@ def ScopeBoundary : Prop :=
   MC duplicates.frame (expressible duplicates.frame duplicates.valuation) false ∧
   (¬ MC duplicates.frame allPredicates false) ∧
   Dia duplicates.frame (MC duplicates.frame (expressible duplicates.frame duplicates.valuation)) false ∧
-  Box duplicates.frame (MC duplicates.frame (expressible duplicates.frame duplicates.valuation)) false ∧
+  FrameNecessaryAt duplicates.frame (MC duplicates.frame (expressible duplicates.frame duplicates.valuation)) false ∧
   PossibilityActuality duplicates.frame (expressible duplicates.frame duplicates.valuation) false ∧
   (¬ PossibilityActuality duplicates.frame allPredicates false) ∧
   (¬ PropositionalExtensionality (expressible duplicates.frame duplicates.valuation)) ∧

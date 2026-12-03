@@ -1,6 +1,6 @@
 {
   "id": "fc902dc1-83ef-51de-8ddb-66e98c407bec",
-  "label": "Exact conditional quantifier laws: a fixed NECESSARY_17 witness implies NECESSARY_17 exemplification",
+  "label": "Quantifier laws: a fixed witness with NECESSARY_17 existence gives NECESSARY_17 exemplification",
   "legacy_id": "STMT-NECESSARY-INDIVIDUAL-LAWS",
   "paraphrase": "Exact conditional quantifier laws: a fixed necessary witness implies necessary exemplification, including an explicitly actuality-guarded variant; existence implies concrete exemplification only with an explicit successor-relative bridge. Joint absence implies individual contingency. The existing Third Way collective-possibility predicate, instantiated with shared Kripke Dia, is equivalent to the individual-to-joint implication. All parameters and hypotheses are quantified inside this mathematical law statement.",
   "lean_declaration": "TruthCore.Case.Catholicism.StageOne.NecessaryIndividual.Laws",

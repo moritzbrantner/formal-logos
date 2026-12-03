@@ -26,7 +26,7 @@ theorem evaluation0 : ¬ (DeRe alternatingFrame alternatingExists false) := by
 /-- Closed component evaluation in this explicit finite interpretation. -/
 theorem evaluation1 : DeDicto alternatingFrame alternatingExists false := by
   unfold DeDicto alternatingFrame alternatingExists
-    TruthCore.Isabelle.AFP.GoedelGod.Box
+    TruthCore.Modal.FrameBox.FrameNecessaryAt
   decide
 
 /-- Closed component evaluation in this explicit finite interpretation. -/
@@ -45,13 +45,13 @@ namespace AllPresent
 /-- Closed component evaluation in this explicit finite interpretation. -/
 theorem evaluation0 : DeRe alternatingFrame allPresent false := by
   unfold DeRe alternatingFrame allPresent
-    TruthCore.Isabelle.AFP.GoedelGod.Box
+    TruthCore.Modal.FrameBox.FrameNecessaryAt
   decide
 
 /-- Closed component evaluation in this explicit finite interpretation. -/
 theorem evaluation1 : DeDicto alternatingFrame allPresent false := by
   unfold DeDicto alternatingFrame allPresent
-    TruthCore.Isabelle.AFP.GoedelGod.Box
+    TruthCore.Modal.FrameBox.FrameNecessaryAt
   decide
 
 /-- Closed component evaluation in this explicit finite interpretation. -/
@@ -72,13 +72,13 @@ namespace AllAbsent
 /-- Closed component evaluation in this explicit finite interpretation. -/
 theorem evaluation0 : ¬ (DeRe alternatingFrame allAbsent false) := by
   unfold DeRe alternatingFrame allAbsent
-    TruthCore.Isabelle.AFP.GoedelGod.Box
+    TruthCore.Modal.FrameBox.FrameNecessaryAt
   decide
 
 /-- Closed component evaluation in this explicit finite interpretation. -/
 theorem evaluation1 : ¬ (DeDicto alternatingFrame allAbsent false) := by
   unfold DeDicto alternatingFrame allAbsent
-    TruthCore.Isabelle.AFP.GoedelGod.Box
+    TruthCore.Modal.FrameBox.FrameNecessaryAt
   decide
 
 /-- Closed component evaluation in this explicit finite interpretation. -/

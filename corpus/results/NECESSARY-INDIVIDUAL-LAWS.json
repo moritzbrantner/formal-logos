@@ -1,6 +1,6 @@
 {
   "id": "803298b6-0496-5105-a514-ef675486813b",
-  "label": "Exact conditional quantifier laws: a fixed NECESSARY_17 witness implies NECESSARY_17…",
+  "label": "Quantifier laws: a fixed witness with NECESSARY_17 existence gives NECESSARY_17 exemplification",
   "legacy_id": "NECESSARY-INDIVIDUAL-LAWS",
   "argument_id": "a5dde471-efec-53bb-b201-165430023f05",
   "challenge_module": "TruthCore.Results.Case.Catholicism.StageOne.NecessaryIndividual.Laws.Challenge",
