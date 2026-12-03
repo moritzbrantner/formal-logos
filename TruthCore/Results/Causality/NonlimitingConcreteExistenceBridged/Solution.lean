@@ -35,12 +35,12 @@ theorem boxedInclusionFailureGivesNecessaryAt {W B : Type} (m : Profile W B) (w 
     (hEM : ExcludedMiddle) : BoxedInclusionFailureGivesNecessaryAt m w := by
   intro hNotBox
   rcases hEM (∃ v, m.ontic.frame.access w v ∧
-      ∃ c, ConcreteExistence m c v ∧ NecessaryAt m.ontic v c) with hWitness | hNone
+      ∃ c, m.concrete c ∧ NecessaryAt m.ontic v c) with hWitness | hNone
   · exact hWitness
   · refine (hNotBox fun v hwv c hc => ?_).elim
     rcases hEM (PossibleAbsence m c v) with hAbsent | hNotAbsent
     · exact hAbsent
-    · refine (hNone ⟨v, hwv, c, hc, fun u hvu => ?_⟩).elim
+    · refine (hNone ⟨v, hwv, c, hc.1, fun u hvu => ?_⟩).elim
       rcases hEM (m.ontic.ExistsAt u c) with hPresent | hMissing
       · exact hPresent
       · exact (hNotAbsent ⟨u, hvu, hMissing⟩).elim
@@ -63,7 +63,7 @@ theorem necessaryConcrete {W B : Type} (m : Profile W B)
   have hNotBox : ¬ FrameNecessaryAt m.ontic.frame
       (fun v => ∀ c, ConcreteExistence m c v → PossibleAbsence m c v) w :=
     fun hBox => hTarget (hClosure (ConcreteExistence m) (PossibleAbsence m) hBox hKnown)
-  obtain ⟨v, hwv, c, ⟨hc, _⟩, hn⟩ := hBridge hNotBox
+  obtain ⟨v, hwv, c, hc, hn⟩ := hBridge hNotBox
   have hOrigin := necessaryAtOrigin m.ontic w v c hEuclidean hReflexive hwv hn
   exact ⟨c, hc, hOrigin.1, hOrigin.2⟩
 

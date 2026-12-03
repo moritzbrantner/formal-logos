@@ -13,7 +13,7 @@
   "inference_ids": [
     "0711fabc-b6c5-41ed-b10e-cf528b76a63e"
   ],
-  "meaning": "Recomposition of 15374d2f (NONLIMITING-CONCRETE-EXISTENCE), which it supersedes (#2342): same conclusion b19ffd92 and the same inputs except that excluded middle ee4ab504 is replaced by the bridge it derives. Phi is concrete-and-present and Q is accessible absence under the SAME Profile Ontic. If the inclusion of Phi in Q were NECESSARY_17 at w, backward closure (fb7dac91) would carry the known limitation of possible absence (95fb2244) to concrete existence, against its nonlimitation (0391e4d0); so the boxed inclusion fails, with no excluded middle. The bridge then gives an accessible world v and a concrete individual present there that is NECESSARY_2 at v. Euclidean sibling access (62b4a40a) and selected-world reflexivity (2b20b5af) transport that SAME individual to actual existence and necessity at w: the NecessaryConcreteAt endpoint. The bridge is the only passage from NECESSARY_17 to NECESSARY_2. Neither necessity nor powerful-NB identity occurs inside Phi. The Solution's checks shows, given excluded middle, that the inputs of the two arguments (these six and excluded middle) hold together on the earlier route's control, the unchanged mixed ontology with an analyst classifier; it is outside the Comparator gate because that earlier control's proof uses propext, as it was for 15374d2f. No PSR, sourcehood, causal law, R interpretation, source entitlement, God or uniqueness follows.",
+  "meaning": "Recomposition of 15374d2f (NONLIMITING-CONCRETE-EXISTENCE), which it supersedes (#2342): same conclusion b19ffd92 and the same inputs except that excluded middle ee4ab504 is replaced by the bridge it derives. Phi is concrete-and-present and Q is accessible absence under the SAME Profile Ontic. If the inclusion of Phi in Q were NECESSARY_17 at w, backward closure (fb7dac91) would carry the known limitation of possible absence (95fb2244) to concrete existence, against its nonlimitation (0391e4d0); so the boxed inclusion fails, with no excluded middle. The bridge then gives an accessible world v and a concrete individual that is NECESSARY_2 at v. Euclidean sibling access (62b4a40a) and selected-world reflexivity (2b20b5af) transport that SAME individual to actual existence and necessity at w: the NecessaryConcreteAt endpoint. The bridge is the only passage from NECESSARY_17 to NECESSARY_2. Neither necessity nor powerful-NB identity occurs inside Phi. The Solution's checks shows, given excluded middle, that the inputs of the two arguments (these six and excluded middle) hold together on the earlier route's control, the unchanged mixed ontology with an analyst classifier; it is outside the Comparator gate because that earlier control's proof uses propext, as it was for 15374d2f. No PSR, sourcehood, causal law, R interpretation, source entitlement, God or uniqueness follows.",
   "definition_ids": [
     "4f194c7b-c2f8-5701-b5e7-4c23d2d5a1a2",
     "f825624c-78af-5df8-ba76-c9ef691eb9af",
@@ -39,7 +39,8 @@
     "83264cf5-01fe-52fc-9a00-eeb024f6496e",
     "9403807f-f7d4-5ce8-a8ba-ca53ed932959",
     "89c496eb-64aa-5d5f-aea3-5b8971c2f55b",
-    "b9adce48-6b86-5f58-b2ea-b25f51c70cbd"
+    "b9adce48-6b86-5f58-b2ea-b25f51c70cbd",
+    "7507d645-874d-5434-add8-2f49c2801d36"
   ],
   "sense_bridges": [
     {

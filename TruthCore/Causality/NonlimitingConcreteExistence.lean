@@ -42,22 +42,23 @@ def ConcreteExistenceNonlimitingAt {W B : Type} (m : Profile W B)
     (L : Property W B → W → Prop) (w : W) : Prop :=
   NonlimitingAt L (ConcreteExistence m) w
 
-/-- OPEN bridge from the frame box (NECESSARY_17) to individual necessity
-(NECESSARY_2), in the direction the nonlimitation route passes (#2342). If
-the inclusion "every concrete individual present at a world is possibly
-absent from there" is not NECESSARY_17 at `w` (it fails to hold at every
-world accessible from `w`), then some world accessible from `w` has a
-concrete individual present there which is NECESSARY_2 there: it exists at
-every world accessible from that world. Both duality steps (a failed box
-gives a counterexample world, and the absence of possible absence gives
-NecessaryAt) are classical; `boxedInclusionFailureGivesNecessaryAt` derives
-this bridge from excluded middle. Analyst formulation, attribution
+/-- Bridge from the frame box (NECESSARY_17) to individual necessity
+(NECESSARY_2), in the direction the nonlimitation route passes (#2342);
+derived from excluded middle by `boxedInclusionFailureGivesNecessaryAt`
+(result 36e785cc). If the inclusion "every concrete individual present at a
+world is possibly absent from there" is not NECESSARY_17 at `w` (it fails at
+some world accessible from `w`), then some world accessible from `w` has a
+concrete individual that is NECESSARY_2 there: it exists at every world
+accessible from that world. The consequent is the weakest the route uses:
+it does not add the individual's presence at that world. Both duality steps
+(a failed box gives a counterexample world, and the absence of possible
+absence gives NecessaryAt) are classical. Analyst formulation, attribution
 deferred. -/
 def BoxedInclusionFailureGivesNecessaryAt {W B : Type} (m : Profile W B) (w : W) : Prop :=
   ¬ TruthCore.Modal.FrameBox.FrameNecessaryAt m.ontic.frame
       (fun v => ∀ c, ConcreteExistence m c v → PossibleAbsence m c v) w →
     ∃ v, m.ontic.frame.access w v ∧
-      ∃ c, ConcreteExistence m c v ∧ NecessaryAt m.ontic v c
+      ∃ c, m.concrete c ∧ NecessaryAt m.ontic v c
 
 /-- SAME Ontic-level transport algorithm as EmptyHistoryCausalAvailability's
 necessaryAtOrigin; no irrelevant Arena/fact fields are introduced to use it. -/
