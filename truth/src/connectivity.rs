@@ -119,7 +119,12 @@ impl<'a> Graph<'a> {
             undirected: HashMap::new(),
             premises_of: HashMap::new(),
         };
-        let arguments = corpus.records("arguments");
+        // A superseded argument (#2342) is history: its edges join nothing.
+        let arguments: Vec<_> = corpus
+            .records("arguments")
+            .into_iter()
+            .filter(|argument| !crate::supersession::is_superseded(argument))
+            .collect();
         let mut argument_statements: HashMap<&str, Vec<&str>> = HashMap::new();
         for argument in &arguments {
             let conclusion = text(argument, "conclusion_statement_id");
@@ -295,7 +300,11 @@ impl<'a> Classifier<'a> {
             concluded: HashSet::new(),
             in_attempt: HashSet::new(),
         };
-        for argument in corpus.records("arguments") {
+        for argument in corpus
+            .records("arguments")
+            .into_iter()
+            .filter(|argument| !crate::supersession::is_superseded(argument))
+        {
             let conclusion = text(argument, "conclusion_statement_id");
             classifier.concluded.insert(conclusion);
             if list(argument, "premise_statement_ids").is_empty() {

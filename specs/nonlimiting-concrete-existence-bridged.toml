@@ -1,0 +1,53 @@
+# The nonlimiting-concrete-existence route recomposed with a derived
+# NECESSARY_17 -> NECESSARY_2 bridge (#2342). The earlier argument 15374d2f
+# passed from the failure of the frame box of an inclusion (fb7dac91,
+# BackwardClosedAt, NECESSARY_17) to individual necessity (NECESSARY_2) inside
+# its proof through excluded middle; its frozen theorem has no slot for that
+# bridge, so it is superseded by the recomposed argument here (owner decision
+# 2026-12-03, docs/decisions/2026-12-03-01-superseded-arguments.md). Analyst
+# formulation, attribution deferred.
+
+[batch]
+vocab = "TruthCore.Causality.NonlimitingConcreteExistence"
+results = "TruthCore.Results.Causality.NonlimitingConcreteExistenceBridged"
+
+[[statement]]
+id = "Failure of the NECESSARY_17 boxed inclusion yields a NECESSARY_2 concrete individual"
+lean = "BoxedInclusionFailureGivesNecessaryAt"
+paraphrase = "For a profile and a world w: if it is not NECESSARY_17 at w (it does not hold at every world accessible from w) that every concrete individual present at a world is possibly absent from there, then at some world v accessible from w some concrete individual is NECESSARY_2 there, existing at every world accessible from v. Its presence at v is not added: the route does not use it, so this is the weakest form that suffices. The bridge carries the passage from the frame box of a proposition (NECESSARY_17) to the necessity of one individual (NECESSARY_2) in the direction the nonlimitation route makes it; it is derived from excluded middle (both duality steps are classical) and is not definitional."
+definitions = ["cf6fd9e6-5370-5f93-bb1b-d94f8f3402fe", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+disambiguations = ["83264cf5-01fe-52fc-9a00-eeb024f6496e", "7507d645-874d-5434-add8-2f49c2801d36"]
+
+[[argument]]
+id = "NECESSARY_17 to NECESSARY_2 boxed-inclusion bridge, from excluded middle"
+theorem = "boxedInclusionFailureGivesNecessaryAt"
+premises = ["ee4ab504-c8fe-59bc-bc96-7cbeefed6410"]
+conclusion = "Failure of the NECESSARY_17 boxed inclusion yields a NECESSARY_2 concrete individual"
+axioms = []
+disambiguations = ["83264cf5-01fe-52fc-9a00-eeb024f6496e", "7507d645-874d-5434-add8-2f49c2801d36"]
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof applies excluded middle to propositions outside LocalLogic's scope: the bridge's existential consequent, `PossibleAbsence m c v` and `m.ontic.ExistsAt u c`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity." }
+sense_bridges = [
+  { term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "Failure of the NECESSARY_17 boxed inclusion yields a NECESSARY_2 concrete individual", role = "conclusion" },
+]
+rule = "Excluded middle on the consequent, on possible absence at an accessible world, and on presence at each world accessible from it"
+meaning = "Assume the inclusion 'every concrete individual present at a world is possibly absent from there' is not NECESSARY_17 at w. By excluded middle, either some accessible world v has a concrete individual that is NECESSARY_2 there (done), or none has. In the second case the inclusion holds at every accessible world, against the assumption: for an accessible v and a concrete c present at v, excluded middle on possible absence of c from v leaves possible absence, or its denial; the denial gives, by excluded middle on c's presence at each world accessible from v, that c exists at every such world, so c is NECESSARY_2 at v, against the case. The conclusion is the conclusion bridge (owner decision 2026-11-08) from the frame box of a proposition to the necessity of one individual: it names both sense declarations (FrameNecessaryAt, NecessaryAt) in its type. It is not definitional: necessaryAt_iff relates NECESSARY_2 to the frame box of one individual's existence only, and the passage from a failed box to a counterexample world and from no possible absence to NecessaryAt both use excluded middle. Whether it fails without excluded middle is not shown (a Lean countermodel cannot show it; an intuitionistic Kripke model would)."
+
+[[argument]]
+id = "NECESSARY_2 concrete individual from nonlimitation and the derived 17-to-2 bridge"
+theorem = "necessaryConcrete"
+premises = [
+  "95fb2244-dd53-5e3a-9658-4a317078fc9b",
+  "0391e4d0-d998-5dfa-84bb-6b0ca0450938",
+  "fb7dac91-f7cc-560e-95cc-d5cb80201bdc",
+  "Failure of the NECESSARY_17 boxed inclusion yields a NECESSARY_2 concrete individual",
+  "62b4a40a-919e-5da4-998c-131c386b7361",
+  "2b20b5af-d653-56ba-8001-35903fb3d1ea",
+]
+conclusion = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+axioms = []
+disambiguations = ["83264cf5-01fe-52fc-9a00-eeb024f6496e", "7507d645-874d-5434-add8-2f49c2801d36"]
+sense_bridges = [
+  { term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "Failure of the NECESSARY_17 boxed inclusion yields a NECESSARY_2 concrete individual" },
+]
+rule = "Backward closure turns known limitation and nonlimitation into failure of the boxed inclusion; the bridge gives a NECESSARY_2 concrete individual at an accessible world; Euclidean transport and reflexivity bring it to w"
+meaning = "Recomposition of 15374d2f (NONLIMITING-CONCRETE-EXISTENCE), which it supersedes (#2342): same conclusion b19ffd92 and the same inputs except that excluded middle ee4ab504 is replaced by the bridge it derives. Phi is concrete-and-present and Q is accessible absence under the SAME Profile Ontic. If the inclusion of Phi in Q were NECESSARY_17 at w, backward closure (fb7dac91) would carry the known limitation of possible absence (95fb2244) to concrete existence, against its nonlimitation (0391e4d0); so the boxed inclusion fails, with no excluded middle. The bridge then gives an accessible world v and a concrete individual that is NECESSARY_2 at v. Euclidean sibling access (62b4a40a) and selected-world reflexivity (2b20b5af) transport that SAME individual to actual existence and necessity at w: the NecessaryConcreteAt endpoint. The bridge is the only passage from NECESSARY_17 to NECESSARY_2. Neither necessity nor powerful-NB identity occurs inside Phi. The Solution's checks shows, given excluded middle, that the inputs of the two arguments (these six and excluded middle) hold together on the earlier route's control, the unchanged mixed ontology with an analyst classifier; it is outside the Comparator gate because that earlier control's proof uses propext, as it was for 15374d2f. No PSR, sourcehood, causal law, R interpretation, source entitlement, God or uniqueness follows."

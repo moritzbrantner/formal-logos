@@ -141,6 +141,8 @@ REFERENCE_FIELDS: dict[str, tuple[tuple[tuple[str, ...], Any], ...]] = {
         (("term_senses", "{}", "definition_id"), "definition"),
         # `term_senses` values and sense-bridge ends are sense uuids, not records.
         (("sense_bridges", "[]", "statement_id"), "statement"),
+        # A superseded argument names its successor (#2342).
+        (("superseded", "by"), "argument"),
     ),
     "relation": (
         (("subject_id",), "@subject_kind"),

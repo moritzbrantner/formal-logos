@@ -3698,10 +3698,11 @@ impl Fixture {
     /// `restrict_to_root` when `reaching_root`: what [`current_frontier`]
     /// computes for a checkout with these records and flags.
     pub fn report(&self, root: &str, reaching_root: bool, next_steps: bool) -> Value {
+        let live = crate::supersession::live(self.kind("arguments"), self.kind("results"));
         let records = Records {
             statements: self.kind("statements"),
-            arguments: self.kind("arguments"),
-            results: self.kind("results"),
+            arguments: live.arguments,
+            results: live.results,
             relations: self.kind("relations"),
             claims: self.kind("claims"),
             attempts: Vec::new(),

@@ -2,12 +2,14 @@
   "id": "fb7dac91-f7cc-560e-95cc-d5cb80201bdc",
   "label": "Boxed property inclusion transmits limitation backward at the selected world",
   "legacy_id": "STMT-LIMITATION-BACKWARD-CLOSED-AT",
-  "paraphrase": "At selected w, for every pair of properties Phi/Psi, boxed universal inclusion from Phi to Psi together with the SAME classifier marking Psi limiting implies that it marks Phi limiting. This is explicit backwards closure over the existing constant-domain Property/Box semantics, not Scott complement exclusion or a selected full existential-deficiency definition.",
+  "paraphrase": "At selected w, for every pair of properties Phi/Psi, boxed universal inclusion from Phi to Psi together with the SAME classifier marking Psi limiting implies that it marks Phi limiting. The box is the analyst frame box (NECESSARY_17) of the inclusion over the supplied frame, with the value it had through the existing constant-domain Property/Box semantics (#2342). This is explicit backwards closure, not Scott complement exclusion or a selected full existential-deficiency definition.",
   "lean_declaration": "TruthCore.Modal.LimitationPossibility.BackwardClosedAt",
   "definition_ids": [
-    "3fb0a456-3dc6-500b-a8b7-0915d2514037"
+    "3fb0a456-3dc6-500b-a8b7-0915d2514037",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25"
   ],
   "disambiguation_ids": [
-    "1efd1154-f697-5442-9b14-7ce8f1215f23"
+    "1efd1154-f697-5442-9b14-7ce8f1215f23",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e"
   ]
 }

@@ -188,11 +188,15 @@ pub fn build(corpus: &Corpus, targets: &[String]) -> Result<SupportGraph, Error>
     for (id, result) in corpus.records_by_id("results") {
         // Corpus::load has already validated these required string fields.
         let argument_id = text(&result.fields, "argument_id");
-        if corpus.get("arguments", argument_id).is_none() {
+        let Some(argument) = corpus.get("arguments", argument_id) else {
             return Err(Error::MissingArgument {
                 result: id.into(),
                 argument: argument_id.into(),
             });
+        };
+        // A superseded argument's result (#2342) is history, not a rule.
+        if crate::supersession::is_superseded(&argument.fields) {
+            continue;
         }
         results_by_argument
             .entry(argument_id.into())

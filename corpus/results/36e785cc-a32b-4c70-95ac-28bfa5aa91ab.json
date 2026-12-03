@@ -1,0 +1,11 @@
+{
+  "id": "36e785cc-a32b-4c70-95ac-28bfa5aa91ab",
+  "label": "NECESSARY_17 to NECESSARY_2 boxed-inclusion bridge, from excluded middle",
+  "argument_id": "0723593b-bcd8-48e0-a897-222bb488ad07",
+  "challenge_module": "TruthCore.Results.Causality.NonlimitingConcreteExistenceBridged.Challenge",
+  "solution_module": "TruthCore.Results.Causality.NonlimitingConcreteExistenceBridged.Solution",
+  "theorem": "TruthCore.Results.Causality.NonlimitingConcreteExistenceBridged.boxedInclusionFailureGivesNecessaryAt",
+  "comparator_config": "results/36e785cc-a32b-4c70-95ac-28bfa5aa91ab/comparator.json",
+  "status": "solution-present",
+  "description": "Assume the inclusion 'every concrete individual present at a world is possibly absent from there' is not NECESSARY_17 at w. By excluded middle, either some accessible world v has a concrete individual that is NECESSARY_2 there (done), or none has. In the second case the inclusion holds at every accessible world, against the assumption: for an accessible v and a concrete c present at v, excluded middle on possible absence of c from v leaves possible absence, or its denial; the denial gives, by excluded middle on c's presence at each world accessible from v, that c exists at every such world, so c is NECESSARY_2 at v, against the case. The conclusion is the conclusion bridge (owner decision 2026-11-08) from the frame box of a proposition to the necessity of one individual: it names both sense declarations (FrameNecessaryAt, NecessaryAt) in its type. It is not definitional: necessaryAt_iff relates NECESSARY_2 to the frame box of one individual's existence only, and the passage from a failed box to a counterexample world and from no possible absence to NecessaryAt both use excluded middle. Whether it fails without excluded middle is not shown (a Lean countermodel cannot show it; an intuitionistic Kripke model would)."
+}
