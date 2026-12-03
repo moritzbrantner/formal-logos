@@ -233,9 +233,21 @@ def known_verdict(finding: dict, rows: list[dict]) -> str:
     return "+".join(sorted(gaps))
 
 
+def read_report(path: Path) -> dict:
+    """A `truth discover` report, refusing a `--bind-by-name` ceiling
+    measurement (#2344): its goals bind binders by name alone, so neither a
+    diagnosis nor a retry may start from them."""
+    report = json.loads(path.read_text())
+    if report.get("ceiling_measurement") or any(
+            f.get("ceiling_measurement") for f in report.get("findings", [])):
+        raise SystemExit(f"{path}: a --bind-by-name ceiling measurement, not evidence; "
+                         "rerun truth discover without --bind-by-name")
+    return report
+
+
 def diagnose(args: argparse.Namespace) -> int:
     root = Path(args.root)
-    report = json.loads(Path(args.report).read_text())
+    report = read_report(Path(args.report))
     statements = load_records(root, "statements")
     arguments = load_records(root, "arguments")
     results = load_records(root, "results")
@@ -1237,7 +1249,7 @@ def load_context(args):
     root = Path(args.root)
     corpus = Corpus(root)
     report_path = Path(args.report)
-    report = json.loads(report_path.read_text())
+    report = read_report(report_path)
     binders = load_binders(Path(args.binders)) if args.binders else {}
     wanted = set(args.target or [])
     findings = [f for f in report["findings"]

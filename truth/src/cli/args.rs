@@ -315,6 +315,8 @@ pub struct DiscoverArgs {
     pub jobs: Option<usize>,
     /// `--write-spec PATH`.
     pub write_spec: Option<String>,
+    /// `--bind-by-name`: the ceiling measurement (#2344), never evidence.
+    pub bind_by_name: bool,
 }
 
 /// The `prove-sweep` options.
@@ -812,6 +814,10 @@ pub fn parse(args: &[OsString]) -> Result<Args, Failure> {
                     "--zipperposition" => parsed.discover.zipperposition = Some(value),
                     _ => parsed.discover.write_spec = Some(value),
                 }
+            }
+            "--bind-by-name" => {
+                parsed.discover.flags = true;
+                parsed.discover.bind_by_name = true;
             }
             "--candidates" | "--jobs" => {
                 parsed.discover.flags = true;

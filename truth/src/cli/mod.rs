@@ -135,6 +135,7 @@ pub const HELP: &str = "Usage: truth [--root PATH] [--json] status
              [--module PREFIX]... [--premise STATEMENT]... [--limit N]
              [--premise-pool closed|proved|all] [--candidates N]
              [--heartbeats N] [--batch N] [--jobs N] [--zipperposition PATH] [--write-spec PATH]
+             [--bind-by-name]
        truth [--root PATH] [--json] workers [--authored-only-by MODEL] [--open] [--frontier-root STATEMENT]
        truth [--root PATH] [--json] bottlenecks [--stage N]... [--min-arguments N] [--min-routes N] [--limit N]
              [--authored-only-by MODEL] [--frontier-root STATEMENT]
@@ -308,7 +309,7 @@ pub fn run(args: &[OsString]) -> Output {
                 usage("--omit, --size and --no-check apply only to countermodel"),
             ),
             Some(command) if args.discover.flags && command.name != "discover" => Err(usage(
-                "--targets SELECTOR, --premise-pool, --candidates, --zipperposition, --jobs and --write-spec apply only to discover",
+                "--targets SELECTOR, --premise-pool, --candidates, --zipperposition, --jobs, --write-spec and --bind-by-name apply only to discover",
             )),
             Some(command)
                 if args.sweep.flags
