@@ -215,7 +215,9 @@ def carrierAlignment (decls : List Name) : MetaM (Array Alignment) := do
         origin := origin.push ((d, c), o)
     let o := origin
     for (rn, args) in here do
-      unless rels.any (·.1 == rn) do
+      -- Keyed by name and arity, as the lookup above: a unary `R` must not
+      -- hide a binary `R` from a later declaration's alignment.
+      unless rels.any fun (pn, pa) => pn == rn && pa.size == args.size do
         rels := rels.push (rn, args.map fun a => a.bind fun c =>
           (o.find? (·.1 == (d, c))).map (·.2))
   return out
@@ -261,8 +263,11 @@ partial def bind (tags : Array (Name × Name × String)) (strict : Bool)
       -- The ceiling measurement's rule: any same-named binder, or the carrier
       -- `carrierAlignment` chose; never in a normal run.
       let viaAlignment := aligned.any fun a => a.originDecl == o.decl && a.originBinder == o.binder
+      -- By the outer binder's *original* name: `freshUserName` renames a
+      -- second `R` of another type to `R_2`, which a later `R` must still meet.
+      let sameOrigin := o.binder.eraseMacroScopes == n.eraseMacroScopes
       let byCeiling := ceiling.isSome && !authored &&
-        (if aligned.isSome then viaAlignment else sameName && !fallback)
+        (if aligned.isSome then viaAlignment else (sameName || sameOrigin) && !fallback)
       let allowed := if bi.isInstImplicit then xbi.isInstImplicit
         else authored || (fallback && aligned.isNone) || byCeiling
       if allowed then

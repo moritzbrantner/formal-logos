@@ -327,10 +327,18 @@ Every output path keeps such a goal apart from a normal one:
   the options, and `discover_blueprint.py diagnose`, `repair` and `retry`
   refuse a report or finding marked as a ceiling measurement.
 
-A recall gain under the mode bounds what correct tagging can recover with the
-same bundles and prover; it does not show that any identification holds, and a
-goal still unresolved under it locates the limit in the goal shape or the
-prover, not in binding.
+A recall gain under the mode shows what the implemented name and carrier
+identifications recover with the same bundles and prover; it does not show
+that any identification holds. A goal still unresolved under it does **not**
+rule out a binding limitation: the mode tests only those identifications.
+Differently named relations (two equivalent predicates under different names)
+stay separate outer binders, which a reviewed whole-binder sense tag or a
+shared frame could identify; `carrierShape` aligns only carriers that are
+direct arguments of Prop-valued relation binders, not carriers reached through
+functions (`value : B → D`) or structure binders (`m : Model W B`); and the
+same-module convention can join a carrier before the alignment would. Only a
+goal whose binders are all joined, checked case by case, points to the goal
+shape or the prover.
 
 ## Output
 

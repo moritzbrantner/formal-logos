@@ -216,6 +216,17 @@ def FrameOnly (W : Type) (m : Prof W) : Prop := EuclFrame W m.frame
 /-- Uses `m` through `m.frame` and `m.other`. -/
 def FrameAndOther (W : Type) (m : Prof W) : Prop := EuclFrame W m.frame ∧ ∀ w, m.other w
 
+/-- Ceiling measurement (#2344): a unary `R` ahead of the premises' binary
+`R`, so the outer binary `R` is displayed `R_2`. -/
+def CeilTarget (B : Type) (R : B → Prop) (Q : B → Prop) : Prop := ∀ x, Q x
+
+/-- The binary `R` over the target's carrier, in this module. -/
+def CeilBase (B : Type) (R : B → B → Prop) : Prop := ∀ x, R x x
+
+/-- The binary `R` over a differently named carrier `C`: aligned with `B` only
+through an earlier *binary* `R` (the unary one has another arity). -/
+def CeilBaseC (C : Type) (R : C → C → Prop) : Prop := ∀ x, R x x
+
 /-- Uses `m` whole. -/
 def Whole (W : Type) (m : Prof W) : Prop := m = m
 
