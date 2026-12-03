@@ -16,5 +16,6 @@
   "disambiguation_ids": [
     "5921354b-51e6-5da3-8d8c-e9041840fd9f",
     "1aef8986-ed29-564f-9803-d812d2ff63e1"
-  ]
+  ],
+  "sense_mixing_control": true
 }
