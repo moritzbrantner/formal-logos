@@ -7,7 +7,7 @@
   ],
   "output_statement_id": "3c0b7bb3-1526-55a9-b71e-0d5fb3148782",
   "rule": "Substitute equivalent privation and lack of act under the retained capacity hypothesis",
-  "meaning": "For the supplied potency predicate, the analysis F gives capacity and lack of act in the same respect. On precisely those capable subjects, Q exchanges lack of act for privation in either direction. This derives T. At the adopted function F is definitional. For an independently supplied predicate F is an explicit input.",
+  "meaning": "For the supplied potency predicate, the analysis F gives capacity and lack of act in the same respect. On precisely those capable subjects, Q exchanges lack of act for privation in either direction. This derives T. At the adopted function F is definitional. For an independently supplied predicate F is an explicit input. Sense bridge: c85e8ef5 states the adopted definiens CanBe ∧ ¬ InAct inline, so the explicit POTENCY_1/POTENCY_2 relation it carries is derived from it alone in result af247887-8050-42b3-b743-75f2e690090e (IndependentPotencyIsAdopted; docs/corpus-model.md, weak form).",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

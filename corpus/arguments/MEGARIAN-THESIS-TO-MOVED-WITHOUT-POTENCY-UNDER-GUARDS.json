@@ -11,7 +11,7 @@
   "inference_ids": [
     "8213ebf2-7359-556e-a297-b4ea6dc38af4"
   ],
-  "meaning": "A real moved tuple and the SAME-sense weak potency-to-capacity/nonactuality analysis make the Megarian thesis yield the exact analyst moved/not-potent countertuple, without the existing historical occasionalist candidate additional story. The raw thesis alone is not an automatic opponent of moved-in-potency.",
+  "meaning": "A real moved tuple and the SAME-sense weak potency-to-capacity/nonactuality analysis make the Megarian thesis yield the exact analyst moved/not-potent countertuple, without the existing historical occasionalist candidate additional story. The raw thesis alone is not an automatic opponent of moved-in-potency. Sense bridge: d93acdf0 states the adopted definiens CanBe ∧ ¬ InAct inline, so the explicit POTENCY_2 to POTENCY_1 relation on moved tuples it carries (used here by contraposition) is derived from it alone in result 097433e1-621a-4a5d-af93-470a54f8bbcc (MovedIndependentPotencyIsAdopted; docs/corpus-model.md, weak form).",
   "definition_ids": [
     "2d9a0a6a-3406-55f0-ad49-d9963fdaf116",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",

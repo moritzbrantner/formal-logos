@@ -8,5 +8,5 @@
   "theorem": "TruthCore.Results.Causality.Round3CogitoBase.potencyIsUnactualizedCapacityFromPrivation",
   "comparator_config": "results/POTENCY-IS-UNACTUALIZED-CAPACITY-FROM-PRIVATION/comparator.json",
   "status": "solution-present",
-  "description": "Potency is capacity under privation (OPEN), and in a capable subject privation is lack of the act (OPEN); hence potency is unactualized capacity, the Metaphysics IX.6 reading. Middle term: privation. It routes the act/potency analysis through the Physics I subject-privation analysis; both premises stay open."
+  "description": "Potency is capacity under privation (OPEN), and in a capable subject privation is lack of the act (OPEN); hence potency is unactualized capacity, the Metaphysics IX.6 reading. Middle term: privation. It routes the act/potency analysis through the Physics I subject-privation analysis; both premises stay open. Sense bridge: c85e8ef5 states the adopted definiens CanBe ∧ ¬ InAct inline, so the explicit POTENCY_1/POTENCY_2 relation it carries is derived from it alone in result af247887-8050-42b3-b743-75f2e690090e (IndependentPotencyIsAdopted; docs/corpus-model.md, weak form)."
 }

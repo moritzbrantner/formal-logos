@@ -9,7 +9,7 @@
   "inference_ids": [
     "a8c3dbb5-10a2-59fb-a713-b4147ac1feb7"
   ],
-  "meaning": "Sole-premise restriction of the old full biconditional analysis to its forward direction at moved tuples only. Strictness is witnessed by the idle-potency control; no full source reading is reattributed to this weaker analyst proposition.",
+  "meaning": "Sole-premise restriction of the old full biconditional analysis to its forward direction at moved tuples only. Strictness is witnessed by the idle-potency control; no full source reading is reattributed to this weaker analyst proposition. Sense bridge: c85e8ef5 states the adopted definiens CanBe ∧ ¬ InAct inline, so the explicit POTENCY_1/POTENCY_2 relation it carries is derived from it alone in result af247887-8050-42b3-b743-75f2e690090e (IndependentPotencyIsAdopted; docs/corpus-model.md, weak form).",
   "definition_ids": [
     "2d9a0a6a-3406-55f0-ad49-d9963fdaf116",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",

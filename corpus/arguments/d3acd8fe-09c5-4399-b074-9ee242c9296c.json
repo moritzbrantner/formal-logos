@@ -1,0 +1,42 @@
+{
+  "id": "d3acd8fe-09c5-4399-b074-9ee242c9296c",
+  "label": "Moved independent POTENCY_2 is adopted POTENCY_1, from the moved-tuple analysis",
+  "premise_statement_ids": [
+    "d93acdf0-12aa-5d47-bd75-7df4e3b65204"
+  ],
+  "conclusion_statement_id": "6beb0498-f4d3-48ea-a0df-469bc1d33f0d",
+  "inference_ids": [
+    "63caa4fc-15f7-478d-b69a-70047b20785e"
+  ],
+  "meaning": "AnalysisOnMoved states that a moved tuple in independent potency is capable and not in act; that conjunction is AdoptedPotency.InPotency InAct CanBe x r. So the weak analysis alone gives the one-way relation from POTENCY_2 to POTENCY_1 on moved tuples, and by contraposition the passage from not adopted to not independent that d5acffad makes. It is not available without the analysis: movedIndependentIsAdoptedControl falsifies it in a one-tuple model that is moved, in act and in independent potency. This is the cited result for the sense bridge through d93acdf0 (docs/corpus-model.md, weak form); it restates the analysis with the adopted declaration named and adds no warrant to it.",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00ab0133-e353-5a2e-a231-b24a5c85107a",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
+    "2d9a0a6a-3406-55f0-ad49-d9963fdaf116",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
+    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "disambiguation_ids": [
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
+  ],
+  "sense_bridges": [
+    {
+      "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
+      "from": "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6",
+      "to": "5252f7f4-95a7-42f3-a420-23770702a0f4",
+      "statement_id": "6beb0498-f4d3-48ea-a0df-469bc1d33f0d",
+      "role": "conclusion"
+    },
+    {
+      "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
+      "from": "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
+      "to": "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6",
+      "statement_id": "d93acdf0-12aa-5d47-bd75-7df4e3b65204",
+      "role": "premise"
+    }
+  ]
+}

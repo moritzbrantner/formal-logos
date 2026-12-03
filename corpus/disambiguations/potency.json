@@ -136,6 +136,14 @@
         {
           "declaration": "TruthCore.Alternatives.ActPotencyRegress.MovedWithoutPotencyReading",
           "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.PotencySenseBridges.IndependentPotencyIsAdopted",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.PotencySenseBridges.MovedIndependentPotencyIsAdopted",
+          "parameter": "InPotency"
         }
       ]
     },
