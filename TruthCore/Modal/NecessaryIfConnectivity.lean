@@ -13,6 +13,7 @@ metaphysical adequacy or possibility premise is established. -/
 namespace TruthCore.Modal.NecessaryIfConnectivity
 open TruthCore.Modal.NecessaryIfExistent
 open TruthCore.Isabelle.AFP.GoedelGod (Box Dia)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 universe u
 variable {W : Type u}
 
@@ -31,7 +32,7 @@ def SuccessorConnected (F : Frame W) (w : W) : Prop :=
 
 /-- Validity of the forward conditional over all world predicates, at w. -/
 def ForwardAt (F : Frame W) (w : W) : Prop :=
-  ∀ G : W → Prop, NecessaryIf F G w → Dia F G w → Box F G w
+  ∀ G : W → Prop, NecessaryIf F G w → Dia F G w → FrameNecessaryAt F G w
 
 /-- Three worlds forming a reflexive symmetric line, with none at the center.
 The two leaves lack a direct edge to one another. -/

@@ -1,6 +1,6 @@
 {
   "id": "58fa71d7-159f-5e6c-9d03-0a2ed2e7ddf6",
-  "label": "On any reflexive frame, actual full-predicate collapse is equivalent to necessary full-predicate…",
+  "label": "On any reflexive frame, actual full-predicate collapse is equivalent to NECESSARY_17 full-predicate…",
   "legacy_id": "STMT-MODAL-S4-LAWS",
   "paraphrase": "On any reflexive frame, actual full-predicate collapse is equivalent to necessary full-predicate collapse. Without a frame condition, a full-collapsed world has at most one mutually accessible world, necessarily itself if any exists. Reflexivity, hence S4, supplies self-access and makes this set a genuine singleton. On a symmetric frame, possible full-predicate collapse entails actual collapse. These conditional laws do not add symmetry to S4.",
   "lean_declaration": "TruthCore.Modal.S4Research.Laws",
@@ -18,11 +18,13 @@
     "a97035e4-65f3-5c10-b2f3-8684762e0a01",
     "9a1a3a4a-2fa8-518b-bbbf-ac15782fdee4",
     "05b1498f-12d1-5e98-970d-1af8bf9e69f0",
-    "99cb659f-12a5-5cef-9ac9-d082af571a93"
+    "99cb659f-12a5-5cef-9ac9-d082af571a93",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25"
   ],
   "disambiguation_ids": [
     "70eab05f-3fde-575b-9de1-6692e7b71974",
     "2d935e8e-a7d0-50db-999d-a5271406a372",
-    "cf163892-fea4-58b3-b994-fbefb67963d6"
+    "cf163892-fea4-58b3-b994-fbefb67963d6",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e"
   ]
 }

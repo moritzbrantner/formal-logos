@@ -20,6 +20,7 @@ namespace TruthCore.Case.Catholicism.StageOne.NecessaryIndividual
 
 open TruthCore.Modal
 open TruthCore.Isabelle.AFP.GoedelGod (Box Dia)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 open TruthCore.Isabelle.AFP.NotesOnGoedel.GoedelVariantHOML1 (ExistsAt)
 
 universe u v
@@ -33,11 +34,11 @@ def ConcreteAt (ex concrete : ExistsAt W I) : ExistsAt W I :=
 /-- One fixed bearer has the supplied presence property in every successor.
 The outer quantifier is possibilist; no actuality at `w` is implicit. -/
 def DeRe (F : Frame W) (present : ExistsAt W I) (w : W) : Prop :=
-  ∃ x, Box F (present x) w
+  ∃ x, FrameNecessaryAt F (present x) w
 
 /-- Every successor has a bearer, which may vary with the successor. -/
 def DeDicto (F : Frame W) (present : ExistsAt W I) (w : W) : Prop :=
-  Box F (fun v => ∃ x, present x v) w
+  FrameNecessaryAt F (fun v => ∃ x, present x v) w
 
 /-- Every member of the fixed roster is absent at some accessible world. -/
 def IndividualContingency (F : Frame W) (present : ExistsAt W I) (w : W) : Prop :=
@@ -57,7 +58,7 @@ theorem deRe_to_deDicto (F : Frame W) (present : ExistsAt W I) (w : W)
 /-- The actualist outer-quantifier variant retains the same implication;
 actual existence is explicit rather than inferred from box without T. -/
 theorem actual_deRe_to_deDicto (F : Frame W) (ex : ExistsAt W I) (w : W)
-    (h : ∃ x, ex x w ∧ Box F (ex x) w) : DeDicto F ex w := by
+    (h : ∃ x, ex x w ∧ FrameNecessaryAt F (ex x) w) : DeDicto F ex w := by
   obtain ⟨x, _, hx⟩ := h
   exact deRe_to_deDicto F ex w ⟨x, hx⟩
 
@@ -96,7 +97,7 @@ def Laws : Prop :=
   (∀ (W I : Type) (F : Frame W) (ex : ExistsAt W I) w,
     DeRe F ex w → DeDicto F ex w) ∧
   (∀ (W I : Type) (F : Frame W) (ex : ExistsAt W I) w,
-    (∃ x, ex x w ∧ Box F (ex x) w) → DeDicto F ex w) ∧
+    (∃ x, ex x w ∧ FrameNecessaryAt F (ex x) w) → DeDicto F ex w) ∧
   (∀ (W I : Type) (F : Frame W) (ex concrete : ExistsAt W I) w,
     (∀ v, F.access w v → ∀ x, ex x v → concrete x v) →
     DeRe F ex w → DeDicto F (ConcreteAt ex concrete) w) ∧

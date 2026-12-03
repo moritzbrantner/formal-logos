@@ -14,7 +14,7 @@ disambiguations = ["DISAMB-NECESSARY"]
 id = "STMT-ONTIC-T-SCHEMA"
 label = "T schema: whatever is NECESSARY_17 (the frame box; NECESSARY_2 is its existence case) is true"
 lean = "OnticTSchemaValid"
-paraphrase = "OPEN modal principle, attribution deferred: the T schema 'necessarily p implies p' is valid on the route's modal frame (worlds = complete possible histories): for every proposition (every valuation of the sentence letter) and every world, if p holds at every world accessible from it, p holds there. The box is the frame box NECESSARY_17; the route's NECESSARY_2 box-existence is that box applied to one individual's existence. By the T correspondence it is equivalent to reflexivity of the frame."
+paraphrase = "OPEN modal principle, attribution deferred: the T schema 'necessarily p implies p' is valid on the route's modal frame (worlds = complete possible histories): for every proposition (every valuation of the sentence letter) and every world, if p holds at every world accessible from it, p holds there. The box is the frame box NECESSARY_17; the route's NECESSARY_2 box-existence is that box applied to one individual's existence. By the T correspondence it is equivalent to reflexivity of the frame. Its relation to NECESSARY_2 is derived from this premise alone by instantiating the one-atom valuation with one individual's existence: whatever is NECESSARY_2 at a world exists there (FrameBox.necessaryAt_T_of_onticTSchemaValid, a lemma; #2277)."
 definitions = ["DEF-MODAL-FIXTURE-FRAME", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "DEF-MODAL-STANDARD-T-D-CORRESPONDENCE", "DEF-KANT-MODAL-NECESSITY"]
 disambiguations = ["DISAMB-NECESSARY"]
 
@@ -22,7 +22,7 @@ disambiguations = ["DISAMB-NECESSARY"]
 id = "STMT-ONTIC-4-SCHEMA"
 label = "4 schema: whatever is NECESSARY_17 on the route's frame is NECESSARY_17-ly NECESSARY_17"
 lean = "Ontic4SchemaValid"
-paraphrase = "OPEN modal principle, attribution deferred: the 4 schema 'necessarily p implies necessarily necessarily p' (Lemmon-Scott convergence formula 0 1 2 0) is valid on the route's modal frame, for every proposition and world. By the 4 correspondence it is equivalent to transitivity of the frame."
+paraphrase = "OPEN modal principle, attribution deferred: the 4 schema 'necessarily p implies necessarily necessarily p' (Lemmon-Scott convergence formula 0 1 2 0) is valid on the route's modal frame, for every proposition and world. By the 4 correspondence it is equivalent to transitivity of the frame. Its relation to NECESSARY_2 is derived from this premise alone by instantiating the one-atom valuation with one individual's existence: whatever is NECESSARY_2 at w is NECESSARY_2 at every world accessible from w (FrameBox.necessaryAt_4_of_ontic4SchemaValid, a lemma; #2277)."
 definitions = ["DEF-MODAL-FIXTURE-FRAME", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "DEF-MODAL-HIJK-CONVERGENCE", "DEF-KANT-MODAL-NECESSITY"]
 disambiguations = ["DISAMB-NECESSARY"]
 
@@ -30,7 +30,7 @@ disambiguations = ["DISAMB-NECESSARY"]
 id = "STMT-ONTIC-B-SCHEMA"
 label = "B schema: whatever is true is NECESSARY_17-ly possible on the route's frame"
 lean = "OnticBSchemaValid"
-paraphrase = "OPEN modal principle, attribution deferred: the B schema 'p implies necessarily possibly p' (convergence formula 0 0 1 1) is valid on the route's modal frame, for every proposition and world. By the B correspondence it is equivalent to symmetry of the frame."
+paraphrase = "OPEN modal principle, attribution deferred: the B schema 'p implies necessarily possibly p' (convergence formula 0 0 1 1) is valid on the route's modal frame, for every proposition and world. By the B correspondence it is equivalent to symmetry of the frame. Its relation to NECESSARY_2 is derived from this premise alone by instantiating the one-atom valuation with one individual's absence: an individual absent at w is NECESSARY_2 at no world accessible from w (the B schema for NecessaryAt in the dual form, contraposed without excluded middle; FrameBox.necessaryAt_B_of_onticBSchemaValid, a lemma; #2277)."
 definitions = ["DEF-MODAL-FIXTURE-FRAME", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "DEF-MODAL-HIJK-CONVERGENCE", "DEF-KANT-MODAL-NECESSITY"]
 disambiguations = ["DISAMB-NECESSARY"]
 
@@ -38,7 +38,7 @@ disambiguations = ["DISAMB-NECESSARY"]
 id = "STMT-ONTIC-5-SCHEMA"
 label = "5 schema: whatever is possible is NECESSARY_17-ly possible on the route's frame"
 lean = "Ontic5SchemaValid"
-paraphrase = "OPEN modal principle, attribution deferred: the 5 schema 'possibly p implies necessarily possibly p' (convergence formula 1 0 1 1) is valid on the route's modal frame, for every proposition and world. By the 5 correspondence it is equivalent to the frame being Euclidean."
+paraphrase = "OPEN modal principle, attribution deferred: the 5 schema 'possibly p implies necessarily possibly p' (convergence formula 1 0 1 1) is valid on the route's modal frame, for every proposition and world. By the 5 correspondence it is equivalent to the frame being Euclidean. Its relation to NECESSARY_2 is derived from this premise alone by instantiating the one-atom valuation with one individual's absence: if the individual is NECESSARY_2 at some world accessible from w, its absence is excluded at every world accessible from w (the 5 schema for NecessaryAt, double-negated without excluded middle; FrameBox.necessaryAt_5_of_ontic5SchemaValid, a lemma; #2277)."
 definitions = ["DEF-MODAL-FIXTURE-FRAME", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "DEF-MODAL-HIJK-CONVERGENCE", "DEF-KANT-MODAL-NECESSITY"]
 disambiguations = ["DISAMB-NECESSARY"]
 

@@ -1,6 +1,6 @@
 {
   "id": "2afa490e-c43a-5cdb-b28a-dd1012c12b6e",
-  "label": "Full #561 conditional cluster: FINITE_HITTING_1 plus subset amalgamation yields a fixed necessary…",
+  "label": "#561: FINITE_HITTING_1 and subset amalgamation give a fixed individual with NECESSARY_17 existence",
   "legacy_id": "FINITE-HITTING",
   "premise_statement_ids": [],
   "conclusion_statement_id": "35ea71e7-c17d-5e83-a8d9-3d3dc666ea59",
