@@ -18,6 +18,7 @@ use std::path::Path;
 
 pub mod inclusions;
 pub mod repoints;
+pub mod triage;
 
 type Record = Map<String, Value>;
 

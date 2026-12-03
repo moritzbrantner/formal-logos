@@ -26,7 +26,12 @@
 //! - `inclusions [--write]` — run `scripts/SenseInclusions.lean` (after
 //!   `lake build`) and regenerate `corpus/sense-inclusions.json`, the sense
 //!   declarations defined from other senses of their disambiguation (#2212),
-//!   or fail when the committed file differs.
+//!   or fail when the committed file differs;
+//! - `triage [--term LABEL] [--argument ID]` — a proposed fix class for
+//!   every allowlist entry (#2352, `truth::senses::triage`): over-link,
+//!   control, compound split, sense bridge, per-sense split or research, with evidence and confidence; proposals only, nothing is
+//!   written. Text prints the summary (and the entries when filtered);
+//!   `--json` prints everything.
 
 use super::{Accepts, Args, Command, Output, corpus_error, load, raw, raw_with_stderr, usage};
 use serde_json::{Value, json};
@@ -39,7 +44,7 @@ pub const COMMAND: Command = Command {
     run,
 };
 
-const USAGE: &str = "usage: truth senses (report [--write | --base REV] | allowlist [--write] | ratchet --base REV | parameters | inclusions [--write])";
+const USAGE: &str = "usage: truth senses (report [--write | --base REV] | allowlist [--write] | ratchet --base REV | parameters | inclusions [--write] | triage [--term LABEL] [--argument ID])";
 
 fn failure(message: impl Into<String>) -> super::Failure {
     (
@@ -133,8 +138,56 @@ fn inclusions(args: &Args, corpus: &truth::Corpus) -> Output {
     ))
 }
 
+/// `senses triage`: proposals only (#2352).
+fn triage(args: &Args, corpus: &truth::Corpus) -> Output {
+    use truth::senses::triage::{LeanFacts, triage};
+    if args.write {
+        return Err(usage("--write does not apply to senses triage"));
+    }
+    let configuration = &args.configuration;
+    if configuration.case.is_some()
+        || configuration.seed.is_some()
+        || !configuration.premises.is_empty()
+        || configuration.registered
+        || configuration.check.is_some()
+        || configuration.verify
+        || configuration.max_atoms.is_some()
+    {
+        return Err(usage("senses triage takes only --term and --argument"));
+    }
+    let allowlist = senses::read_allowlist(&args.root).map_err(corpus_error)?;
+    let facts = LeanFacts::load(&args.root, corpus).map_err(failure)?;
+    let argument = match configuration.argument.as_deref() {
+        Some(given) => Some(
+            corpus
+                .aliases()
+                .resolve(given, Some(&["arguments"]))
+                .map_err(|_| usage(format!("unknown or ambiguous argument {given}")))?,
+        ),
+        None => None,
+    };
+    let filtered = args.term.is_some() || argument.is_some();
+    let result =
+        triage(corpus, &allowlist, &facts).filtered(args.term.as_deref(), argument.as_deref());
+    if args.machine {
+        let mut value = serde_json::to_value(&result).unwrap_or(Value::Null);
+        value["schema_version"] = json!(1);
+        return Ok((value, None));
+    }
+    let mut text = result.summary_text(if filtered { usize::MAX } else { 30 });
+    if filtered {
+        text.push_str(&result.entries_text());
+    } else {
+        text.push_str(
+            "filter with --term LABEL or --argument ID for the entries; --json lists all\n",
+        );
+    }
+    Err(raw(0, text))
+}
+
 fn run(args: &Args, operands: &[&str]) -> Output {
     let ratchet = operands.first() == Some(&"ratchet");
+    let triage_command = operands.first() == Some(&"triage");
     let report_base = operands.first() == Some(&"report");
     args.reject_research()?;
     if operands.len() != 1 || args.bridge_flags {
@@ -142,6 +195,8 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     }
     args.check_options(Accepts {
         revisions: ratchet || report_base,
+        term: triage_command,
+        configuration: triage_command,
         ..Accepts::default()
     })?;
     if args.frontier.head.is_some() {
@@ -163,6 +218,9 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     }
     if operands[0] == "inclusions" {
         return inclusions(args, &corpus);
+    }
+    if triage_command {
+        return triage(args, &corpus);
     }
     let report = senses::report(&args.root, &corpus).map_err(corpus_error)?;
     match operands[0] {
