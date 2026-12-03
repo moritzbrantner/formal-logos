@@ -1070,6 +1070,12 @@
         "aa98bacb-a677-44db-846c-b1c6572a2519"
       ]
     },
+    "d04ea16d-848c-5a8b-b7b2-ba250e699c14": {
+      "A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE": [
+        "16318101-d4c4-4ea8-a28e-406fc06ca152",
+        "1c99ce91-24fc-4896-b1cc-ec13e1797d40"
+      ]
+    },
     "03a4c1f5-0526-548c-9fa9-645b40f6eee6": {
       "A_THOUGHT_OCCURS_VERSUS_SOMETHING_CONCRETE": [
         "16318101-d4c4-4ea8-a28e-406fc06ca152",
@@ -1790,6 +1796,7 @@
     "89e7308b-d045-5c8d-b6dd-ff5886195689": {
       "CLOSURE": [
         "067cd129-e1d1-4c8c-bd4c-aaef9aa6038f",
+        "21f53c4d-9026-4201-a29f-c88a54ebe50f",
         "3b0cb064-0bec-4d2b-969c-e4b737a646f4",
         "4c55c776-978b-4286-9cc7-70902d723aa1",
         "9ceaa566-bc86-4cf7-956f-3d7d2e979f30"
@@ -2227,6 +2234,7 @@
       ],
       "SELECTION_OF_A_COMPLETE_HISTORY": [
         "1c98bd74-ddab-437a-8f0e-5e4b751a1081",
+        "36b52d1d-2641-4e43-a198-92136fc87724",
         "3ced40d0-923d-4054-b23b-f41747da4c47",
         "ebfc7f75-6a07-48f8-81a0-32b554e20264"
       ]
@@ -3294,6 +3302,7 @@
         "875fec90-d2e9-41eb-a14c-09688b1f4497"
       ],
       "COMPONENT_COLLAPSE_VERSUS_GLOBAL_IDENTITY": [
+        "02aa1c13-c8bf-47ef-8f65-6d9513daa3d8",
         "1b50004b-8e92-413c-9116-1b6ffbdba238",
         "e370d7b6-3214-4e6c-9f6b-2ab541a1003f"
       ],
@@ -3708,6 +3717,10 @@
       ]
     },
     "6a7338e3-2101-5d4e-8602-f414344191ba": {
+      "CAUSE_OF_ESSE_VERSUS_SUFFICIENT_REASON": [
+        "4f63bd47-86a8-4076-ab17-208c0022aa18",
+        "815a5a9b-f3c4-4853-8318-194f046cdf04"
+      ],
       "GOD": [
         "295c9096-50b8-4ccd-960e-f833730a0774",
         "52c2ebac-0a71-4dd4-8a21-804c1dd0847a"
@@ -4083,6 +4096,7 @@
     "19884ae4-3ba5-5d92-98d4-d27808315b16": {
       "BRUTE": [
         "01a699bf-d7cf-4659-a15b-5cf6173e7d4b",
+        "2e7d80b2-af98-4ecf-ab6a-64d5644d0b99",
         "f5212b2a-2b30-4ff6-9ff3-fb86fbba094d"
       ],
       "REASON": [
@@ -4898,6 +4912,12 @@
         "1b3facd5-b094-41e8-b013-0d6f380dab91"
       ]
     },
+    "8ce63a3b-90c5-56a2-b657-55ab1fac50b1": {
+      "BRUTE_EXISTENCE_FACT_VERSUS_GROUNDING_BRUTE": [
+        "1a4add85-6f05-423b-b798-c33fab84152a",
+        "1b3facd5-b094-41e8-b013-0d6f380dab91"
+      ]
+    },
     "2e6f6269-8d9e-55af-b5d3-45ab180e8776": {
       "BRUTE_EXISTENCE_FACT_VERSUS_GROUNDING_BRUTE": [
         "1a4add85-6f05-423b-b798-c33fab84152a",
@@ -5369,6 +5389,10 @@
       ]
     },
     "65d8afad-f803-562f-a503-343f09da1bff": {
+      "CAUSE_OF_ESSE_VERSUS_SUFFICIENT_REASON": [
+        "4f63bd47-86a8-4076-ab17-208c0022aa18",
+        "815a5a9b-f3c4-4853-8318-194f046cdf04"
+      ],
       "NECESSARY": [
         "7af298fb-a2c4-4239-919b-7685f2e1f67a",
         "7db71fb6-3f3b-49fc-9152-d214b3032ff8"
@@ -5784,6 +5808,10 @@
       ]
     },
     "e6c9b54d-3e89-50eb-bac3-ce5d05ae8d46": {
+      "BRUTE": [
+        "2e7d80b2-af98-4ecf-ab6a-64d5644d0b99",
+        "f5212b2a-2b30-4ff6-9ff3-fb86fbba094d"
+      ],
       "SUFFICIENT_REASON": [
         "2ba7933d-3007-44ad-9e21-755c285cd32e",
         "d575ec90-de51-42fa-9944-c9cece3ca1e4"
