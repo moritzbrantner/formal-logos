@@ -9,6 +9,7 @@ namespace TruthCore.Modal.DResearch
 open TruthCore.Modal.ResearchFixture
 open TruthCore.Modal.ResearchFinite (Model eval)
 open TruthCore.Isabelle.AFP.GoedelGod (Box Dia)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 open TruthCore.Modern.Hume.Conceivability (Contingent)
 
 /-- A serial two-cycle with no self-edges. Every atom of the fixed Unit
@@ -33,7 +34,7 @@ def LanguageChecks : Prop :=
   Serial cycle.frame ∧ (∀ w, ¬ cycle.frame.access w w) ∧
   (∀ w, MC cycle.frame cycleLanguage w) ∧
   Dia cycle.frame (MC cycle.frame cycleLanguage) false ∧
-  Box cycle.frame (MC cycle.frame cycleLanguage) false ∧
+  FrameNecessaryAt cycle.frame (MC cycle.frame cycleLanguage) false ∧
   (∀ w, ¬ MC cycle.frame allPredicates w) ∧
   ¬ IdentityAdmissible cycleLanguage false ∧
   ¬ PropositionalExtensionality cycleLanguage ∧

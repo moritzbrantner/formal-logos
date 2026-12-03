@@ -17,6 +17,7 @@ metaphysical possibility. See docs/necessary-concrete-causal-powers.md.
 namespace TruthCore.Case.Catholicism.StageOne.NecessaryIndividual.CausalPowers
 open TruthCore.Modal
 open TruthCore.Isabelle.AFP.GoedelGod (Box)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 open TruthCore.Isabelle.AFP.NotesOnGoedel.GoedelVariantHOML1 (ExistsAt)
 
 /-- Response of recipient y to activating bearer x at world w. The intervention
@@ -57,8 +58,8 @@ def Compatibility : Prop :=
   Reflexive alternatingFrame ∧ alternatingFrame.access false true ∧ true ≠ false ∧
   Disciplined existsAt response ∧
   existsAt false false ∧
-  Box alternatingFrame (existsAt false) false ∧
-  Box alternatingFrame (Capacity alternatingFrame existsAt response false) false ∧
+  FrameNecessaryAt alternatingFrame (existsAt false) false ∧
+  FrameNecessaryAt alternatingFrame (Capacity alternatingFrame existsAt response false) false ∧
   DeDicto alternatingFrame
     (ConcreteAt existsAt (Capacity alternatingFrame existsAt response)) false ∧
   (∀ x y, response x y false true = false) ∧

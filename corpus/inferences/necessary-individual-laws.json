@@ -1,6 +1,6 @@
 {
   "id": "0b1b7bf6-3d37-51a7-936c-697eb6514a2f",
-  "label": "Exact conditional quantifier laws: a fixed necessary witness implies necessary…, by Direct-proof",
+  "label": "Quantifier laws: a fixed witness with NECESSARY_17 existence gives…, by Direct-proof",
   "legacy_id": "INF-NECESSARY-INDIVIDUAL-LAWS",
   "input_statement_ids": [],
   "output_statement_id": "fc902dc1-83ef-51de-8ddb-66e98c407bec",

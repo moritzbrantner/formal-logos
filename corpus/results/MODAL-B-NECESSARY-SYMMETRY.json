@@ -1,6 +1,6 @@
 {
   "id": "562ea2cc-eaf3-5318-90f8-1273fb43303a",
-  "label": "On every symmetric frame, actual full-predicate MC is equivalent to necessary full-predicate MC at…",
+  "label": "On every symmetric frame, actual full-predicate MC is equivalent to NECESSARY_17 full-predicate MC…",
   "legacy_id": "MODAL-B-NECESSARY-SYMMETRY",
   "argument_id": "3cd28d4e-0194-5427-9ac5-26ecbd701b60",
   "challenge_module": "TruthCore.Results.Modal.B.NecessarySymmetry.Challenge",

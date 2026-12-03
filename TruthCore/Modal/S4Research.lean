@@ -14,6 +14,7 @@ open TruthCore.Modal.ResearchFixture
 open TruthCore.Modal.ResearchFinite
 open TruthCore.Modal.KResearch (PossibilityActuality)
 open TruthCore.Isabelle.AFP.GoedelGod (MProp Box Dia)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 open TruthCore.Modern.Hume.Conceivability (Contingent)
 
 /-- Mutual accessibility defines membership in the same cluster. -/
@@ -26,7 +27,7 @@ and hence a singleton cluster. Terminality alone does not. Symmetry supplies the
 backward edge absent from general S4 frames. -/
 def Laws : Prop :=
   (∀ (W : Type) (F : Frame W) w,
-    Reflexive F → (MC F allPredicates w ↔ Box F (MC F allPredicates) w)) ∧
+    Reflexive F → (MC F allPredicates w ↔ FrameNecessaryAt F (MC F allPredicates) w)) ∧
   (∀ (W : Type) (F : Frame W) w v,
     MC F allPredicates w → SameCluster F w v → v = w) ∧
   (∀ (W : Type) (F : Frame W) w,
@@ -89,8 +90,8 @@ def Countermodels : Prop :=
     Dia (pockets paired).frame (MC (pockets paired).frame (language paired)) .root ∧
     (¬ MC (pockets paired).frame allPredicates .root) ∧
     (¬ MC (pockets paired).frame (language paired) .root) ∧
-    (¬ Box (pockets paired).frame (MC (pockets paired).frame allPredicates) .root) ∧
-    (¬ Box (pockets paired).frame (MC (pockets paired).frame (language paired)) .root) ∧
+    (¬ FrameNecessaryAt (pockets paired).frame (MC (pockets paired).frame allPredicates) .root) ∧
+    (¬ FrameNecessaryAt (pockets paired).frame (MC (pockets paired).frame (language paired)) .root) ∧
     Contingent (pockets paired).frame p .root ∧
     (¬ PossibilityActuality (pockets paired).frame allPredicates .root) ∧
     (¬ PossibilityActuality (pockets paired).frame (language paired) .root)
@@ -104,9 +105,9 @@ def ScopeBoundary : Prop :=
   (¬ MC (pockets true).frame allPredicates .right) ∧
   MC (pockets true).frame (language true) .right ∧
   MC (pockets true).frame (language true) .twin ∧
-  (¬ Box (pockets true).frame (fun w => Dia (pockets true).frame
+  (¬ FrameNecessaryAt (pockets true).frame (fun w => Dia (pockets true).frame
     (MC (pockets true).frame allPredicates) w) .root) ∧
-  Box (pockets true).frame (fun w => Dia (pockets true).frame
+  FrameNecessaryAt (pockets true).frame (fun w => Dia (pockets true).frame
     (MC (pockets true).frame (language true)) w) .root ∧
   (¬ PropositionalExtensionality (language true)) ∧
   eval (pockets true) .root (.diamond (.atom false)) = true ∧
@@ -122,7 +123,7 @@ def Extensionality : Prop :=
   (∀ (W : Type), PropositionalExtensionality (allPredicates : Domain W)) ∧
   MC (pockets false).frame allPredicates .right ∧
   MC (pockets false).frame allPredicates .twin ∧
-  Box (pockets false).frame (fun w => Dia (pockets false).frame
+  FrameNecessaryAt (pockets false).frame (fun w => Dia (pockets false).frame
     (MC (pockets false).frame allPredicates) w) .root
 
 /-- Rows reproduce the finite edge table, atoms and independent contingency. -/
