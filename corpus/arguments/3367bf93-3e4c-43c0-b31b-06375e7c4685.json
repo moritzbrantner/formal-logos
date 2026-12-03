@@ -22,7 +22,6 @@
   "meaning": "Sibling of the twelve-input direct-esse route 5e8e6054 with STMT-GRADES-HAVE-A-MAXIMUM (6c27657f, every respect) replaced by its fixed-esse instance STMT-GRADES-TO-MAXIMUM-AT-BEING (e4e6b0cd); every other premise is the same statement. The old route applies grades only at esse, inside actualCore. actualRootExists gives an actual root n from population, whole-roster nontrapping and excluded middle, without contingent dependence; the priority correspondence gives firstness; ExistingInActAt gives n esse; the existing maximumExistsOfExistingRoot at the one-point esse respect type gives a maximum in esse; maximumEqualsRoot and reducedDescription name n as God. No modal necessity is used or concluded. No premise is discharged; the old route is unchanged. No NECESSARY, NONNECESSARY, WELL_FOUNDEDNESS or INTRINSIC bridge is needed: no NecessaryAt, NonnecessaryRootAt, ContingentAt or GroundAncestor occurs in any hypothesis or step, and since #1635 the definition_ids of 5c898d24 link only constants its Lean type uses, with INTRINSIC_2 alone (the type instantiates Trap's intrinsic parameter with the graph Source predicate, the source-backed application).",
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "f825624c-78af-5df8-ba76-c9ef691eb9af",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "008cb21a-256c-5a90-822c-acd4591d699a",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
