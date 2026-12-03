@@ -2,9 +2,11 @@
 //! [--module PREFIX]... [--premise STATEMENT]...
 //! [--premise-pool closed|proved|all] [--candidates N]
 //! [--limit N] [--heartbeats N] [--batch N] [--jobs N] [--zipperposition PATH]
-//! [--write-spec PATH]`: Duper search for new implications between corpus
-//! propositions (docs/discover.md, [`truth::discover`]). Advisory: it writes
-//! no corpus record; `--write-spec` writes a spec draft and a Solution draft.
+//! [--write-spec PATH] [--bind-by-name]`: Duper search for new implications
+//! between corpus propositions (docs/discover.md, [`truth::discover`]).
+//! Advisory: it writes no corpus record; `--write-spec` writes a spec draft and
+//! a Solution draft. `--bind-by-name` is a ceiling measurement (#2344): every
+//! goal is marked as such and none is a discovery, certified or drafted.
 
 use super::{Args, Command, Output, input_error, load, resolve_statement, usage};
 use serde_json::{Value, json};
@@ -78,6 +80,9 @@ fn names(ids: &[String], statements: &BTreeMap<String, Statement>) -> String {
         .join("; ")
 }
 
+/// The boundary of a `--bind-by-name` report.
+const CEILING_BOUNDARY: &str = "Ceiling measurement (--bind-by-name), not evidence: binders of the same name and type were identified across modules without a sense tag or bridge. A goal closed under that binding measures the prover's reach once binding is solved; it is no discovery, no support option and no certificate, and an unresolved goal is not a refutation.";
+
 fn run(args: &Args, operands: &[&str]) -> Output {
     if !operands.is_empty() || args.research.related.is_some() || args.research.frontier.is_some() {
         return Err(usage(super::HELP));
@@ -95,6 +100,11 @@ fn run(args: &Args, operands: &[&str]) -> Output {
             "--premise selects an exact bundle; --premise-pool and --candidates apply only to ranked retrieval",
         ));
     }
+    if given.bind_by_name && given.write_spec.is_some() {
+        return Err(usage(
+            "--bind-by-name is a ceiling measurement, not evidence: it never writes a spec (--write-spec)",
+        ));
+    }
     if bridge.targets.is_empty() && given.selectors.is_empty() {
         return Err(usage(
             "discover requires --target STATEMENT or --targets open-root|next-tests",
@@ -108,7 +118,9 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     };
     let defaults = Options::default();
     let mut options = Options {
-        bridges: true,
+        // Missing bridges over name-identified binders would be bridges
+        // between relations the measurement equated: none are searched.
+        bridges: !given.bind_by_name,
         heartbeats: args
             .sweep
             .heartbeats
@@ -124,6 +136,7 @@ fn run(args: &Args, operands: &[&str]) -> Output {
         jobs: given.jobs.unwrap_or(defaults.jobs),
         batch: args.sweep.batch.unwrap_or(defaults.batch),
         modules: args.modules.clone(),
+        bind_by_name: given.bind_by_name,
     };
     if let Some(path) = &options.zipperposition
         && !Path::new(path).is_file()
@@ -254,6 +267,7 @@ fn run(args: &Args, operands: &[&str]) -> Output {
         "unresolved": count(Kind::Unresolved),
         "errors": count(Kind::Error),
         "seconds": outcome.seconds,
+        "ceiling_measurement": options.bind_by_name,
     });
     let value = json!({
         "options": {
@@ -264,13 +278,17 @@ fn run(args: &Args, operands: &[&str]) -> Output {
             "premise_pool": (!exact).then_some(options.pool.name()),
             "zipperposition": options.zipperposition,
             "jobs": options.jobs, "batch": options.batch, "modules": options.modules,
+            "bind_by_name": options.bind_by_name,
         },
+        "ceiling_measurement": options.bind_by_name,
         "summary": summary,
         "skipped": outcome.skipped.iter().map(|(id, why)| json!({"statement_id": id, "reason": why})).collect::<Vec<_>>(),
         "findings": outcome.findings.iter().map(|f| discover::finding_json(f, &statements)).collect::<Vec<_>>(),
         "missing_bridges": bridges.iter().map(discover::bridge_json).collect::<Vec<_>>(),
         "spec": spec_written,
-        "boundary": "Advisory search. Every reported proof was kernel-checked; a discovery is a conditional support option for review, not a corpus record, and an unresolved target is not a refutation.",
+        "boundary": if options.bind_by_name { CEILING_BOUNDARY } else {
+            "Advisory search. Every reported proof was kernel-checked; a discovery is a conditional support option for review, not a corpus record, and an unresolved target is not a refutation."
+        },
     });
     Ok((
         value.clone(),
@@ -285,6 +303,12 @@ fn text(
     statements: &BTreeMap<String, Statement>,
 ) -> String {
     let mut lines = Vec::new();
+    let ceiling = value["ceiling_measurement"] == json!(true);
+    if ceiling {
+        lines.push(format!(
+            "CEILING MEASUREMENT (--bind-by-name): {CEILING_BOUNDARY}"
+        ));
+    }
     if !bridges.is_empty() {
         lines.push(format!(
             "missing bridges ({}), ranked by targets unlocked; candidate propositions, not premises:",
@@ -366,10 +390,17 @@ fn text(
             spec["arguments"]
         ));
     }
-    lines.push(
-        "Advisory: kernel-checked proofs of conditional implications; review before recording. \
-         Unresolved is not a refutation."
-            .to_owned(),
-    );
+    if ceiling {
+        lines.push(format!(
+            "{} goals closed under bind-by-name: a ceiling measurement, not discoveries.",
+            s["proved"]
+        ));
+    } else {
+        lines.push(
+            "Advisory: kernel-checked proofs of conditional implications; review before recording. \
+             Unresolved is not a refutation."
+                .to_owned(),
+        );
+    }
     lines.join("\n")
 }

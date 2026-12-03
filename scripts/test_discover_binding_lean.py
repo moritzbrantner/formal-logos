@@ -442,6 +442,41 @@ class DiscoverBindingTest(unittest.TestCase):
         self.assertEqual(outcome["projection"]["alternatives"], [f"{premise}.b.val"])
         self.assertEqual(outcome["projection"]["dropped_alternatives"], [f"{owner}.b.val"])
 
+    def ceiling(self, label: str, base: str) -> dict:
+        ns_t, ns_p = "TruthCore.DiscoverFixtureTarget", "TruthCore.DiscoverFixturePremise"
+        config = lean_string(json.dumps({"bind_by_name": True}))
+        return run([f'#discover "{label}" 20000 "" {config} {ns_t}.CeilTarget '
+                    f"from {ns_p}.CeilStep {ns_t}.{base}"])[label]
+
+    def test_ceiling_matches_binders_by_their_original_name(self):
+        # The premises' binary `R` is displayed `R_2` (the target's `R` is unary);
+        # the later `CeilBase.R` of the same type joins it by its original name.
+        outcome = self.ceiling("fresh", "CeilBase")
+        self.assertTrue(outcome["bind_by_name"])
+        self.assertIsNotNone(outcome["closed"])
+        self.assertIn(
+            "TruthCore.DiscoverFixtureTarget.CeilBase.R = TruthCore.DiscoverFixturePremise.CeilStep.R",
+            outcome["ceiling_identified_by_name"])
+
+    def test_ceiling_never_matches_a_generated_display_name(self):
+        # `CeilCollide.R_2` is authored; the outer `R_2` is the generated display
+        # name of `CeilStep.R`. The ceiling rule compares original names only,
+        # so they stay separate and the goal does not close.
+        outcome = self.ceiling("collide", "CeilCollide")
+        self.assertIsNone(outcome["closed"])
+        self.assertFalse(any("CeilCollide.R_2" in s for s in outcome["ceiling_identified_by_name"]))
+        self.assertIn("TruthCore.DiscoverFixtureTarget.CeilCollide.R_2",
+                      [b["from"] for b in outcome["binders"]])
+
+    def test_ceiling_aligns_carriers_through_a_relation_of_the_same_arity(self):
+        # `C` aligns with `B` through the earlier *binary* `R` of `CeilStep`,
+        # though a unary `R` of the target came first.
+        outcome = self.ceiling("arity", "CeilBaseC")
+        self.assertIn(
+            "TruthCore.DiscoverFixtureTarget.CeilBaseC.C = TruthCore.DiscoverFixtureTarget.CeilTarget.B (via R)",
+            outcome["ceiling_carrier_alignment"])
+        self.assertIsNotNone(outcome["closed"])
+
     def test_vocabulary_export_marks_projection_only_binders(self):
         ns = "TruthCore.DiscoverFixtureTarget"
         rows = export([f"{ns}.FrameOnly", f"{ns}.FrameAndOther", f"{ns}.Whole"])

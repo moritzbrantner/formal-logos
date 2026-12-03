@@ -72,6 +72,18 @@ class DiagnoseTests(unittest.TestCase):
         self.assertEqual([k["argument"] for k in known], ["a1"])  # a3 has no result
         self.assertEqual(sorted(known[0]["unidentified"]), ["N.P.B", "N.P.InAct"])
 
+    def test_a_bind_by_name_ceiling_report_is_refused(self):
+        report = self.root / "ceiling.json"
+        for data in ({"ceiling_measurement": True, "findings": []},
+                     {"findings": [dict(self.finding("t", ["p"]), ceiling_measurement=True)]}):
+            write(report, data)
+            for command in (["diagnose", str(report)], ["repair", str(report)]):
+                out = subprocess.run(
+                    [sys.executable, str(TOOL), "--root", str(self.root), *command],
+                    capture_output=True, text=True)
+                self.assertNotEqual(out.returncode, 0, command)
+                self.assertIn("ceiling measurement", out.stderr)
+
     def test_unretrieved_known_premise_is_a_retrieval_gap(self):
         rows = self.diagnose([self.finding("t", [])])
         self.assertEqual(rows["t"]["verdict"], "identification+retrieval")

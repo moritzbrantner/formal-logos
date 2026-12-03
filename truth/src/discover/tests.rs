@@ -89,6 +89,7 @@ fn command_line_names_declarations_and_quotes_the_configuration() {
         Some("/bin/zip"),
         &tags,
         true,
+        false,
     );
     assert_eq!(
         line,
@@ -1633,4 +1634,98 @@ fn a_conclusion_that_is_a_registered_bridge_bridges_its_senses() {
         spec.contains("statement_id = \"T\"\nrole = \"conclusion\"\n"),
         "{spec}"
     );
+}
+
+#[test]
+fn a_bind_by_name_outcome_is_a_ceiling_measurement_and_never_a_discovery() {
+    let senses = SenseCheck::empty();
+    let mut statements = BTreeMap::new();
+    statements.insert("T".to_owned(), statement("T", "M.Target", &[]));
+    statements.insert("P".to_owned(), statement("P", "N.P", &[]));
+    let mut ceiling = closed_outcome();
+    ceiling["bind_by_name"] = json!(true);
+    ceiling["ceiling_identified_by_name"] = json!(["N.P.CausesIn = M.Target.CausesIn"]);
+    ceiling["domain_identified_by_name"] = json!([]);
+    let mut f = classify(
+        &trial(&["P", "Q", "R"]),
+        &ceiling,
+        &Graph::default(),
+        &senses,
+    );
+    // Closed, minimized and otherwise unfiltered: still no discovery.
+    assert_eq!(f.kind, Kind::Filtered);
+    assert!(is_ceiling(&f));
+    assert_eq!(f.filters[0].0, CEILING);
+    assert!(f.filters[0].1.contains("N.P.CausesIn = M.Target.CausesIn"));
+    assert_eq!(proved_count(std::slice::from_ref(&f)), 1);
+    let json = finding_json(&f, &statements);
+    assert_eq!(json["ceiling_measurement"], true);
+    assert_eq!(
+        json["identified_by_name"],
+        json!(["N.P.CausesIn = M.Target.CausesIn"])
+    );
+    // Marking is idempotent, and a spec or Solution draft never includes it,
+    // even when a caller selects it as a discovery.
+    mark_ceiling(&mut f);
+    assert_eq!(f.filters.iter().filter(|(n, _)| n == CEILING).count(), 1);
+    f.kind = Kind::Discovery;
+    f.premises = vec!["P".into()];
+    let spec = render_spec(
+        "TruthCore.Results.Discover.Run",
+        &[&f],
+        &statements,
+        &senses,
+        "2026-12-03",
+    );
+    assert!(!spec.contains("[[argument]]"));
+    let solution = render_solution(
+        "TruthCore.Results.Discover.Run",
+        &[&f],
+        &statements,
+        &BTreeMap::new(),
+        5000,
+    );
+    assert!(!solution.contains("theorem discovered1"));
+
+    // An inconsistent core and an unresolved goal under the mode are marked
+    // too: no incompatibility, and every goal says what it is.
+    let mut inconsistent = ceiling.clone();
+    inconsistent["vacuous"] = json!({"prover": "duper", "used": [0], "axioms": []});
+    let f = classify(
+        &trial(&["P", "Q", "R"]),
+        &inconsistent,
+        &Graph::default(),
+        &senses,
+    );
+    assert_eq!(f.kind, Kind::Filtered);
+    assert!(is_ceiling(&f));
+    let unresolved = json!({"alone": null, "closed": null, "bind_by_name": true,
+        "ceiling_identified_by_name": []});
+    let f = classify(&trial(&["P"]), &unresolved, &Graph::default(), &senses);
+    assert_eq!(f.kind, Kind::Unresolved);
+    assert!(is_ceiling(&f));
+    assert!(f.filters[0].1.contains("none in this goal"));
+
+    // A normal outcome is untouched.
+    let f = classify(
+        &trial(&["P", "Q", "R"]),
+        &closed_outcome(),
+        &Graph::default(),
+        &senses,
+    );
+    assert_eq!(f.kind, Kind::Discovery);
+    assert!(!is_ceiling(&f));
+    assert_eq!(finding_json(&f, &statements)["ceiling_measurement"], false);
+}
+
+#[test]
+fn command_line_requests_name_binding_only_in_the_ceiling_measurement() {
+    let mut statements = BTreeMap::new();
+    statements.insert("T".to_owned(), statement("T", "M.Target", &[]));
+    statements.insert("P".to_owned(), statement("P", "M.P", &[]));
+    let tags = tags_of(&[], &[]);
+    let normal = command_line(&trial(&["P"]), &statements, 5000, None, &tags, false, false);
+    assert!(!normal.contains("bind_by_name"));
+    let ceiling = command_line(&trial(&["P"]), &statements, 5000, None, &tags, false, true);
+    assert!(ceiling.contains(r#"\"bind_by_name\":true"#), "{ceiling}");
 }

@@ -1453,7 +1453,7 @@ message classification without Lean.
 [--module PREFIX]... [--premise STATEMENT]...
 [--premise-pool closed|proved|all] [--candidates N]
 [--limit N] [--heartbeats N] [--batch N] [--jobs N] [--zipperposition PATH]
-[--write-spec PATH]` (`truth::discover`) searches for new implications between
+[--write-spec PATH] [--bind-by-name]` (`truth::discover`) searches for new implications between
 corpus propositions with Duper (#1784, docs/discover.md): candidate retrieval,
 goal generation over the statements' own Lean declarations
 (`scripts/Discover.lean`), minimization, the vacuity, transcription,
@@ -1468,6 +1468,12 @@ pipeline, bypassing retrieval and automatic bridge insertion. Open premises
 are allowed; `--module` filters only targets in this mode. Do not combine an
 exact bundle with `--premise-pool` or `--candidates`. The JSON records the
 selection mode and canonical input IDs separately from the minimized proof.
+
+`--bind-by-name` is a ceiling measurement (#2344), not evidence: it also
+identifies binders of the same name and type across modules. Every goal is
+marked `ceiling_measurement` with the identifications it made; none is a
+discovery, certified or written by `--write-spec`, which it rejects
+([docs/discover.md](../docs/discover.md#ceiling-measurement---bind-by-name)).
 
 ## `senses`
 
