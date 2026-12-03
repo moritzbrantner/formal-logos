@@ -1,0 +1,9 @@
+{
+  "id": "debff412-51c1-4ddb-9289-94ef2d039f41",
+  "label": "Initial full PLG sequents read as full-supply records",
+  "term": "full records of a PLG presentation",
+  "definition": "fullRecords S reads each initial weak full sequent Δ ≤ C and each initial strict full sequent Δ < C of a PLG presentation S as an admitted record with effect C whose members are all of Δ (no enablers). Initial partial sequents admit no record. Derived sequents are not records; the theorems fullSupply_of_weakFull and weakFull_of_fullSupply show that, for a consistent S, derivable weak full grounds of C from inputs satisfying I correspond exactly to FullSupply of C from stops I through these records.",
+  "basis": "stipulative",
+  "note": "A syntactic correspondence between Fine's PLG derivability (df5284cb) and the #745 FullSupply calculus, analyst formulation with attribution deferred. It says nothing about which presentation is faithful to real explanation, and a member of a full ground is not thereby an efficient cause. The empty antecedent set is allowed by PLG and kept.",
+  "lean_declaration": "TruthCore.Causality.BorrowedFullGround.fullRecords"
+}

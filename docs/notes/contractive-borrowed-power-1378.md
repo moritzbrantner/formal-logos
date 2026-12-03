@@ -820,3 +820,139 @@ the premises can be expressed and helps expose excess strength. It supplies
 no new metaphysical premise.
 
 [Research attempt](../../corpus/attempts/ce9de526-aa30-4fd3-939c-cc75e5ca9741.json).
+
+### Can the necessary bearer's self-support be a complete ground of its own existence? (#2316, 2026-12-02)
+
+Question: can a self-edge of the selected relation at a NECESSARY_2
+concretum be excluded because the account it would give borrows the very
+existence it explains, without well-foundedness, a general ban on loops, or a
+denial of intrinsic explanation? Analyst formulation, attribution deferred.
+The selected relation `Profile.grounds` is not identified with ground: each
+route below crosses into Fine's PLG over the mixed fact labels of
+`ExistenceIngredient` only through OPEN bridges restricted to a necessary
+self-edge (disambiguation `23dd6f32`, #2316 paragraph).
+
+**Checked structure.** For a PLG-consistent presentation, a strict full
+ground of a fact from admissible inputs is derivable exactly when that fact
+has full supply, through the initial full sequents read as records, from the
+admissible inputs that strictly ground it
+([`BorrowedFullGround`](../../TruthCore/Causality/BorrowedFullGround.lean):
+`strictFull_iff_fullSupply`, with the weak case `fullSupply_of_weakFull` and
+`weakFull_of_fullSupply`). This replaces the singleton target-retention test
+proposed in the issue: the *indirect* control below has no initial full record
+of `a` containing `a`, yet `a` has no strict full ground. The general
+[entry lemma](../../TruthCore/Causality/BorrowedRegionEntry.lean)
+(`supplyOrEntry`) says a supplied member of a selected region is reached from
+an *independent entry*: a member supplied by the records that consume no
+member of the region. A borrowing trap has no entry (`noEntryOfTrap`), but for
+a fixed region no-entry is strictly weaker than the trap condition
+(`NoEntryControl`). In a forward-closed region, original supply is exactly
+supply by the removed records seeded with what the cut supplies
+(`supply_iff_cutSeeded`). The #2317 helpers now live in the library module
+[`ConstitutiveSupply`](../../TruthCore/Causality/ConstitutiveSupply.lean);
+`noFullSupplyInCut` follows from the entry lemma and `mixedEntryOfFullSupply`
+drops its trap hypothesis.
+
+The *borrowed region* of a fact `A` is the set of facts that `A` weakly
+grounds. It contains `A`, is forward-closed along initial full records, and
+contains no strict ground of `A`. If no member of it is independently
+entered, `A` has no strict full ground (`noStrictFullGroundOfNoEntry`).
+Conversely, every strict full ground of `A` yields an entry that is weakly
+equivalent to `A` (`entryOfStrictFull`); in the simplest case the entry is `A`
+itself, with an initial full record none of whose members obtains in virtue of
+`A`. So a necessary condition of any surviving complete account is an
+admissible independent entry: a complete ground, relative to the filter and
+the presentation, of the existence fact or of a fact weakly equivalent to it
+from facts that do not obtain in virtue of it. It is not sufficient (the
+entry-only control below).
+
+**Two conditional routes to `7ff89ef4`.** Both use the consistency premise
+[`53e14bb5`](../../corpus/statements/53e14bb5-66e0-48d5-9f1a-60218f49a4ab.json)
+and no well-foundedness, no ban on weak cycles and no world where the
+necessary bearer fails to exist.
+
+1. *Borrowed strict source* ([result `88cd2e74`](../../corpus/results/88cd2e74-1330-4a01-a00f-abece46cec60.json)):
+   at a self-edge, a selected supporting fact strictly grounds the bearer's
+   positive existence (`f5d8fdb2`) and that existence weakly grounds the
+   supporting fact (`e25ee66e`). PLG `(≼/≺)` transitivity yields a strict
+   self-ground of the existence fact. Non-transcription, zero axioms.
+   The source is a free parameter: with `source v a = positive a` the
+   borrowing bridge holds by Identity and the route reduces to the strict
+   bridge plus the Non-Circularity that consistency carries.
+2. *Unentered borrowed region* ([result `ec12120e`](../../corpus/results/ec12120e-1495-4100-b723-03f65385efc2.json)):
+   at a self-edge, the presentation derives a strict full ground of the
+   existence fact (`9bf1bb0a`), but its borrowed region has no independent
+   entry (`9592a1eb`). As a diagnostic it reaches indirect and joint
+   borrowing that route 1 misses: the borrowed input need not itself be a
+   strict ground of the target and may sit anywhere in the region. With
+   consistency the no-entry bridge already excludes every admissible strict
+   full ground and is strictly stronger than that exclusion, so the two
+   route-2 bridges cannot both hold at a self-edge and the no-entry bridge
+   has no more warrant than "no admissible strict full ground at a
+   self-edge". Its contribution is a structural reason for that exclusion.
+
+[Matched controls](../../corpus/results/48541c8f-99f8-4644-9a4e-8312e546e385.json)
+(finite, consistent by explicit ranks; formal interpretations only): a mixed
+self-enabling record (`{f, a} ≤ a`, `f ≺ a`) derives no full ground of `a`
+omitting `a`; adding `{f} < a` coexists with it consistently, so no universal
+ban on self-enabling records is warranted. The indirect presentation
+(`f ≺ a`, `{f, b} ≤ a`, `{a} ≤ b`) has no entry and no strict full ground of
+`a`; adding `{f} ≤ b` repairs it and derives `{f} < a` while the weak cycle
+remains. In the entry-only presentation `b` is independently entered while
+`c` is not, so `a` still lacks a strict full ground: having an entry is not
+sufficient, and no-entry is not necessary for failure.
+
+**Assessment of the bridges.** Consistency of the selected presentation is
+not neutral: through PLG it brings Non-Circularity and mixed transitivity,
+which is exactly where self-grounding and causa-sui positions push back, and
+in route 1 the whole contradiction is a strict self-ground. The two route-1
+bridges together say that the self-edge is a genuine strict contribution by a
+fact that itself obtains in virtue of the bearer's existence. On the
+productive reading of present support, where the supporting fact is an
+exercised mode of the bearer, the borrowing half has a positive rationale: an
+exercise of a bearer is had in virtue of that bearer's being actual (bearer
+before exercise, `d07314a3`, as in `ExistentialSelfActualization`). That
+premise has a recorded activity-first and constitution rival, on which bearer
+and activity are jointly constituted
+([unique feedback explanation](unique-feedback-explanation-311.md)); the
+rationale is contested there. Mere predication of the bearer, necessary
+co-presence or material implication do not supply it. The route-2 bridges
+read the self-edge as a claimed complete strict account that borrows
+throughout; no positive rationale for the complete-ground bridge on the
+productive reading is offered here, so route 2 is a diagnostic rather than
+an independent support option on that reading. Where the self-edge stands
+only for a partial contribution or an enabling condition, the complete-ground
+bridge fails and route 1 is the relevant test.
+
+The strongest standing rival is an autonomous intrinsic account: an
+essential fact `E` of the bearer, not grounded by its existence, that
+strictly and fully grounds that existence (the existing `MixedCertificate`
+and the essential-fact control of `ExistenceIngredient`). It falsifies the
+no-entry bridge provided the essential fact is admissible under the filter
+`I` (any admissible strict full ground does), and the route-1 pair only when
+the selected source is that essential fact; the routes do not refute it. By
+`entryOfStrictFull` it has the independent entry that any surviving complete
+account needs. Whether it falls under the selected relation at all is the
+remaining interpretive crux. The selected relation is sense 3 of
+`existence-esse-support`: an actual present-source relation with no built-in
+distinctness restriction. If its intended reading is strict receipt of
+existence from an already actual source, an autonomous essence is no
+self-*support* edge and the ban is unaffected, but that narrower gloss would
+itself carry much of the ban and is not established. If it is a wider
+bearer-projected reason relation, the ban is contested on that sense, and the
+routes show only that a surviving self-edge needs an independent entry rather
+than a wholly borrowing account.
+
+**Provisional judgment.** Non-borrowing gives `7ff89ef4` a conditional
+support option on the productive reading (route 1) and a diagnostic route
+(route 2) whose coverage reaches indirect and joint borrowing. Neither
+discharges it: the borrowing
+bridges need positive warrant at the selected relation, and the
+intrinsic-essence reading is unrefuted. Next test: derive
+`SelfEdgeSourceBorrows` from the existing bearer-before-exercise premise
+(`d07314a3`) under an explicit map from exercise facts to the presentation,
+and decide, through the definition of present esse support, whether the
+selected relation admits non-productive intrinsic reasons. Reopen if a
+faithful presentation of the productive reading shows an independently
+entered member of the bearer's borrowed region.
+[Research attempt](../../corpus/attempts/d1648565-cc83-4900-b50e-415bd35b9b4f.json).

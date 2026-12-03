@@ -1,0 +1,10 @@
+{
+  "id": "f5b0f5b9-6eec-4156-8590-b6b827a2c5ea",
+  "label": "Borrowed full-ground matched controls verified (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "4cb67f2f-70cb-4e2b-9bf0-c066f588a81a",
+  "rule": "Explicit rank functions, the full-supply correspondence and trap/entry obstructions",
+  "meaning": "Consistency of each finite presentation is certified by an explicit rank (holdsAtRank_of_derivable); non-derivability of a strict full ground is shown through the full-supply correspondence and a trap or the absence of an independent entry; the repaired derivations are explicit cuts. These are formal interpretations of uninterpreted labels, not metaphysical models.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

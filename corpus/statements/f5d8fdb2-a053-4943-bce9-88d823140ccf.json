@@ -1,0 +1,18 @@
+{
+  "id": "f5d8fdb2-a053-4943-bce9-88d823140ccf",
+  "label": "At a NECESSARY_2 self-edge the selected source fact strictly grounds the bearer's existence",
+  "paraphrase": "OPEN analyst bridge, attribution deferred: whenever a concrete candidate a, existing at every world accessible from w, exists at a world v and stands to itself in the profile's selected support relation at v, the selected supporting fact source v a is a derivable strict partial ground of a's positive existence fact in the presentation at v (it contributes to that existence fact obtaining). It does not identify the selected relation with ground, and says nothing where there is no self-edge.",
+  "lean_declaration": "TruthCore.Causality.BorrowedFullGround.SelfEdgeSourceStrict",
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "5d9a94e0-d64b-53ca-b9cc-504735060e0a",
+    "e21a82a2-5129-554c-947e-597f22a567ab"
+  ],
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9",
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ]
+}
