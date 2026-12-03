@@ -10,12 +10,9 @@
   "meaning": "Construct the exact Boolean difference y minus x when nonzero. Common-part overlap of positive elements is equivalently nonzero meet. For a nonempty family its Boolean supremum is nonzero and supplies Mathlib IsLUB on the subtype. Import the checked Sum1-to-Sum2 transfer; no atomism premise is used.",
   "definition_ids": [
     "094da9ef-9edb-5e88-8b7b-2eb87488e90d",
-    "9ec56dce-572e-5230-8247-6b3e994cb98a",
     "700326c9-b157-5670-8ed5-9b4044581d41",
     "82e3885b-a845-5116-949e-07cb05353bf7",
     "e69257ea-29f2-5b04-b942-a2f865a5e992",
-    "416dfd08-eb27-5d9a-b2cd-fc8c7a7c2981",
-    "870ea6ed-87f4-504b-bef4-51bb8c7492c1",
     "ce255283-4a83-5a4a-ab5b-d58d01c792cf"
   ],
   "disambiguation_ids": [

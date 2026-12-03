@@ -5,7 +5,6 @@
   "paraphrase": "OPEN analyst witness premise, attribution deferred: for some God candidate g and society c, Jesus founded c in the FoundedInMandate relation to g and commissioned c to teach (the existing EnvoyTeachingEvent), and g founded c as a teaching authority. It does not say that every such event is a founding by God (that is STMT-ENVOY-FOUNDING-IS-GODS-FOUNDING) and it does not say whether g's founding was direct.",
   "lean_declaration": "TruthCore.Case.Catholicism.StageThree.Round6DefinitionForks.GodFoundedSomeJesusEnvoySociety",
   "definition_ids": [
-    "052f142e-f782-5787-b137-2c2fb539e5c7",
     "e225d39c-9081-5d1f-80f5-ed121dbb9a30",
     "88f9f6e8-997b-5f7d-afa1-c501954c3807"
   ],

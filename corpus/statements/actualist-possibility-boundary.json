@@ -5,7 +5,6 @@
   "lean_declaration": "TruthCore.Isabelle.AFP.NotesOnGoedel.ActualistPossibilityBoundary.NoPossibleActualistGodLike",
   "paraphrase": "In the encoded 1970 actualist interpretation, at every world it is false that some accessible world contains an existing God-like individual. This excludes the possibility antecedent of its Th3, not actual God-likeness at a world with no accessibility edges, ordinary God existence, or Scott’s different theory.",
   "definition_ids": [
-    "30ebc834-1c04-5b83-98c5-523c1dfdf436",
     "449a3134-3201-5f8b-bae0-76bd666e3818",
     "9010544f-188a-5d00-83dc-85d0c0b4052d",
     "9400c10f-e80b-5241-b9b6-e59c15631e19",

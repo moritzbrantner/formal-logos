@@ -5,7 +5,6 @@
   "lean_declaration": "TruthCore.Mereology.NecessaryPartFusionDecomposition.OverlapExtensionalParthood",
   "paraphrase": "For the supplied fixed Mathlib partial order, x is part of y exactly when every object overlapping x overlaps y, using the existing common-part Overlap. This explicit structural premise is not inferred from PartialOrder alone or identified with a source axiom by fiat.",
   "definition_ids": [
-    "9ec56dce-572e-5230-8247-6b3e994cb98a",
     "094da9ef-9edb-5e88-8b7b-2eb87488e90d",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",

@@ -5,8 +5,7 @@
   "paraphrase": "Formal fact: the quarta via's premises with 'genus' read broadly (any perfection admitting more and less), its conclusion, and Aristotle's three premises for being-not-a-genus hold together in one model that has a strict genus with a differentia.",
   "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.BroadGenusReadingCompatibleWithBeingNotAGenus",
   "definition_ids": [
-    "486bb45e-c4a2-5ba5-8b12-498a24eb1678",
-    "414f094b-7403-5a35-8527-b36ed4ea8bc1"
+    "486bb45e-c4a2-5ba5-8b12-498a24eb1678"
   ],
   "disambiguation_ids": [
     "4822a4f5-a93b-52dc-855a-00b7d57928d5"

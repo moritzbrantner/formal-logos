@@ -9,10 +9,8 @@
   ],
   "meaning": "For every event carrier, linearly ordered time carrier, clock and causal relation, exactly one of these semantic horns holds: every edge is strictly forward; all edges are non-backward and at least one is simultaneous; or at least one edge is backward. Coverage and pairwise incompatibility are separately certified. In the strict horn no nonempty finite directed event walk returns to its start. No populated carrier, actual chronology, theory of passage, well-foundedness, physical possibility or exhaustive list of named metaphysical theories is asserted.",
   "definition_ids": [
-    "962f5a85-018c-5d4d-967c-1047db5fecf0",
     "60f8aca0-80c5-55e9-a26d-bfff260a7060",
     "4ffdfea6-0a5a-513c-a710-050648c260bf",
-    "cacb293c-7ae7-52db-967a-776b4ac5dc97",
     "ab0d1d6b-b777-51cc-ae11-c033081830e8",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",

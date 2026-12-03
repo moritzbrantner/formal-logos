@@ -10,15 +10,11 @@
   "meaning": "Evaluate explicit actual-domain assignments and token denotation, then apply the unchanged shared Kripke semantics to an accessible missing candidate and a possible different one. This is coherence relative to the alternative semantics, not a contradiction within Russell’s strict-name analysis. Stipulated mathematical test of issue #273, not a proof that Russell is false, that any actual ground exists, or that all why-questions have answers.",
   "definition_ids": [
     "5873c837-35ba-5ca2-91a8-07808c67e461",
-    "9df718d1-8bfb-519b-b9f5-f58f6d2c256f",
     "ade44ac7-1482-56ae-ab9d-a6dd719afced",
     "988c2502-f555-5ff5-ac9d-aa5649d388de",
     "36e83237-9dc6-5803-a9b8-a053c6d663a6",
-    "77060332-2129-5e1d-b477-908cbe74080f",
-    "ddef645b-61e3-5df3-97a5-880f318f2e96",
     "9347232c-7f95-5f24-85de-94d3d49f5027",
-    "0cffde19-8afb-5fe5-9e0f-ef9a11283845",
-    "7917975f-a920-5ade-99df-11f19231f0a0"
+    "0cffde19-8afb-5fe5-9e0f-ef9a11283845"
   ],
   "disambiguation_ids": [
     "031a741a-57b4-5a20-b9f3-170876e69a02",

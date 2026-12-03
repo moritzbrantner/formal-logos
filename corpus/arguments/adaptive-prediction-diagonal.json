@@ -9,8 +9,7 @@
   ],
   "meaning": "For each total deterministic finite-history binary predictor, one recursively constructed infinite stream has coherent truthful histories, a wrong prediction at every round, and exactly n mistakes at every horizon n, using the existing FallibleCorrection.mistakes. The stream depends on the predictor; this does not assert a single stream defeats all predictors or identify prediction failure with semantic indeterminacy.",
   "definition_ids": [
-    "b98dc739-5b36-5952-a0cf-597185db8d5a",
-    "0331d7b3-ad25-59d1-b4c2-94218ddda0ca"
+    "b98dc739-5b36-5952-a0cf-597185db8d5a"
   ],
   "disambiguation_ids": [
     "4b2e6ada-7f7e-52b9-9c8b-59fd2fb7f48c",

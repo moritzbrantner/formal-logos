@@ -5,7 +5,6 @@
   "lean_declaration": "TruthCore.Mereology.NecessaryPartFusionDecomposition.HasNoNecessaryPartsPartAt",
   "paraphrase": "Some candidate q is part of the SAME selected x and has no necessary parts at w. Neither actual existence of x or q, ordinary ContingentAt, properness, causal role nor a concrete necessary being is asserted.",
   "definition_ids": [
-    "9ec56dce-572e-5230-8247-6b3e994cb98a",
     "094da9ef-9edb-5e88-8b7b-2eb87488e90d",
     "069e3555-ca4a-5737-ae1a-8e2cb67e3be5",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",

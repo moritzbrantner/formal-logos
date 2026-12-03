@@ -5,9 +5,7 @@
   "paraphrase": "The bijective enumerations of a fixed Nat-labeled roster have cardinality 2^aleph0, strictly greater than aleph0. Transporting the strict Nat order along an enumeration is injective, and the range of these distinct labeled order relations itself has cardinality 2^aleph0. This counts labeled orders of type omega (or their reversals), not unlabeled order types or independently established possible causal histories.",
   "lean_declaration": "TruthCore.Explanation.OrderingCardinality.Cardinality",
   "definition_ids": [
-    "c9e3d998-544d-55a1-8932-b1c68f182ad0",
-    "f6c46849-e1f6-5810-951c-ede141bcbc54",
-    "c8c357e8-33d1-5468-858d-78f8493e353b"
+    "c9e3d998-544d-55a1-8932-b1c68f182ad0"
   ],
   "disambiguation_ids": [
     "373537a1-250e-5874-93f9-78ca7c20e1f7"

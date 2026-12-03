@@ -12,8 +12,7 @@
   "meaning": "Import the existing commission_reports_give_teach_and_governing theorem and project its governing witness; no report/event inference is added.",
   "definition_ids": [
     "6dea072c-97c4-5ee9-9958-a3da6a2a049c",
-    "66200ff6-4af8-5b8f-a2c8-08ddf2d0f072",
-    "e225d39c-9081-5d1f-80f5-ed121dbb9a30"
+    "66200ff6-4af8-5b8f-a2c8-08ddf2d0f072"
   ],
   "disambiguation_ids": [
     "0f180711-5550-55b5-9da8-699215d6d95e"

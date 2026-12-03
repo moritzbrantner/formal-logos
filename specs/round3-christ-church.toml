@@ -29,14 +29,14 @@ disambiguations = ["DISAMB-MARK-FORGIVENESS-AUTHORITY"]
 id = "STMT-MARK-2-SON-OF-MAN-IS-SELF-REFERENCE"
 lean = "Mark2SonOfManIsSelfReference"
 paraphrase = "OPEN reference bridge (attribution deferred): in asserting the authority of the Son of Man (Mark 2.10), Jesus used the title of himself. Only that saying is meant; no cross-passage identity of the title is asserted."
-definitions = ["DEF-JESUS-SPEECH-EVENT", "DEF-MARK-FORGIVENESS-AUTHORITY-REPORT"]
+definitions = ["DEF-JESUS-SPEECH-EVENT"]
 disambiguations = ["DISAMB-MARK-FORGIVENESS-AUTHORITY"]
 
 [[statement]]
 id = "STMT-SELF-ASCRIBED-FORGIVENESS-AUTHORITY-IS-DIVINE-AUTHORITY-CLAIM"
 lean = "SelfAscribedForgivenessAuthorityIsDivineAuthorityClaim"
 paraphrase = "OPEN interpretation bridge (attribution deferred): if Jesus asserted, of a title he used of himself, authority to forgive sins on earth, he claimed divine authority. Its rival, the delegated-agency reading of Mark 2.10, takes the assertion as a claim to authority given to a human agent, not divine authority."
-definitions = ["DEF-JESUS-SPEECH-EVENT", "DEF-MARK-FORGIVENESS-AUTHORITY-REPORT", "DEF-SKELETON-OPEN-PREDICATES"]
+definitions = ["DEF-JESUS-SPEECH-EVENT", "DEF-SKELETON-OPEN-PREDICATES"]
 disambiguations = ["DISAMB-MARK-FORGIVENESS-AUTHORITY"]
 
 # ---- Attestation ----

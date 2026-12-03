@@ -10,7 +10,6 @@
   "meaning": "Formal shared-timeline controls: for arbitrary History W B T and a fixed bearer, all-worlds/all-times presence implies one common time (using History.now), which implies worldwise possibly different witness times. All-worlds/all-times presence is equivalent to worldwise witness times together with within-world propagation from any presence time to every time. In a fixed Bool-world, Unit-bearer, Bool-time diagonal interpretation each world has presence but no common time exists and neither world is everlasting. In a separate synchronized interpretation a common false-time witness exists but all-times presence fails and neither world is everlasting. Ontic assignments are supplied but no coherence with IsAt is asserted. These are quantifier controls, not definitions of modal necessity, metaphysical possibility, conservation or sourced eternity. No root premise is discharged.",
   "definition_ids": [
     "6ce344df-af88-5543-b255-56e3d4517b24",
-    "6e811e85-b983-5988-b20a-f4f3ee83c50e",
     "4b4e5631-b2c6-5c76-ac4a-2615eb87e17d",
     "000637e0-7c0d-5819-b8df-f58a0b826453",
     "a9886291-9c7c-59ac-808c-df4a1d657acd",
