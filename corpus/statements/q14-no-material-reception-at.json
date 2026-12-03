@@ -4,6 +4,9 @@
   "legacy_id": "STMT-Q14-NO-MATERIAL-RECEPTION-AT",
   "paraphrase": "At the chosen receiver every with-matter reception mode is excluded. This negative property asserts neither positive capacity nor structural immateriality.",
   "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.FormReception.NoMaterialReception",
+  "definition_ids": [
+    "a909fd1c-bb6b-54d1-a8f1-1a798c5ed129"
+  ],
   "disambiguation_ids": [
     "e557eab8-2eed-5b24-ade9-a23b5b26f9b3"
   ]

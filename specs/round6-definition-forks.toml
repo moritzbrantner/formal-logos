@@ -70,7 +70,7 @@ disambiguations = ["DISAMB-COMMISSION-GOVERNANCE-CRITERIA"]
 id = "STMT-TEACHING-GRANT-FOUNDS-IN-MANDATE"
 lean = "TeachingGrantFoundsInMandate"
 paraphrase = "OPEN analyst bridge, attribution deferred: for any being g, if Jesus holds a mandate from g and founded the Catholic Church as a visible society with an authority structure, then his giving or promising the power to teach (Gave .teach) founds the Catholic Church in the exercise of that mandate (FoundedInMandate). It is the teaching instance of the first clause of STMT-CHURCH-INSTITUTION-LINK-FOR-SELECTED-GOVERNANCE and does not assert that Jesus holds a mandate, founded the Church or gave the power. The message rival, which reads teaching as conveying content only, denies it."
-definitions = ["DEF-FOUNDED-BY-GOD-THROUGH-ENVOY", "DEF-CHURCH-VISIBLE-AUTHORITATIVE-SOCIETY"]
+definitions = ["DEF-COMMISSION-EVENT-AND-GOVERNING-POWER", "DEF-FOUNDED-BY-GOD-THROUGH-ENVOY", "DEF-CHURCH-VISIBLE-AUTHORITATIVE-SOCIETY"]
 disambiguations = ["DISAMB-COMMISSION-REPORT-AND-EVENT", "DISAMB-FOUNDED-BY-GOD"]
 
 # ---- Map 3: founding reading and attestation ----

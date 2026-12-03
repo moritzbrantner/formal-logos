@@ -5,7 +5,8 @@
   "paraphrase": "Report-to-event premise: the commission reported in Matthew 28.18-20 goes back to Jesus (he himself gave or promised his disciples the powers it names: to make disciples, to baptize and to teach), and the commission reported in at least one of Matthew 16.18-19, Matthew 18.17-18, John 20.21-23 and John 21.15-17 goes back to Jesus (he himself gave or promised the powers it names: the keys, binding and loosing, the church's judging, forgiving and retaining sins, or shepherding his flock). The substance of each commission is meant, not its wording. Which powers each report names is fixed by DEF-COMMISSION-REPORT-POWERS. It does not say which of the four goes back to Jesus, nor that the recipients are the twelve.",
   "lean_declaration": "TruthCore.Case.Catholicism.StageThree.Commissions.CommissionReportsGoBackToJesus",
   "definition_ids": [
-    "66200ff6-4af8-5b8f-a2c8-08ddf2d0f072"
+    "66200ff6-4af8-5b8f-a2c8-08ddf2d0f072",
+    "6dea072c-97c4-5ee9-9958-a3da6a2a049c"
   ],
   "disambiguation_ids": [
     "0f180711-5550-55b5-9da8-699215d6d95e"

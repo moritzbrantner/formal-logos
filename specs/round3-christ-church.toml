@@ -61,21 +61,21 @@ disambiguations = []
 id = "STMT-MT28-AND-JN21-REST-ON-TESTIMONY"
 lean = "Mt28AndJn21RestOnTestimony"
 paraphrase = "OPEN historical premise (attribution deferred): the commission reports of Matthew 28.18-20 and John 21.15-17 rest on the testimony of disciples present when the commission was given. Only the two reports needed are named."
-definitions = ["DEF-COMMISSION-TESTIMONY"]
+definitions = ["DEF-COMMISSION-TESTIMONY", "DEF-COMMISSION-REPORT-POWERS"]
 disambiguations = []
 
 [[statement]]
 id = "STMT-TESTIMONY-OF-THOSE-PRESENT-IS-ACCURATE"
 lean = "TestimonyOfThosePresentIsAccurate"
 paraphrase = "OPEN reliability premise (attribution deferred): a commission report that rests on the testimony of those present goes back to Jesus: he gave (or promised) each power it names. Its rival is the form-critical view that commission sayings are community formations."
-definitions = ["DEF-COMMISSION-TESTIMONY", "DEF-COMMISSION-REPORT-POWERS"]
+definitions = ["DEF-COMMISSION-TESTIMONY", "DEF-COMMISSION-EVENT-AND-GOVERNING-POWER", "DEF-COMMISSION-REPORT-POWERS"]
 disambiguations = []
 
 [[statement]]
 id = "STMT-ALL-COMMISSION-REPORTS-GO-BACK-TO-JESUS"
 lean = "TruthCore.Case.Catholicism.StageThree.Commissions.AllCommissionReportsGoBackToJesus"
 paraphrase = "Every one of the five reported commissions (Matthew 16.18-19, 18.17-18, 28.18-20; John 20.21-23, 21.15-17) goes back to Jesus: he gave (or promised) each power each report names. The strong version of STMT-COMMISSION-REPORTS-GO-BACK-TO-JESUS; not a premise of any route."
-definitions = ["DEF-COMMISSION-REPORT-POWERS"]
+definitions = ["DEF-COMMISSION-EVENT-AND-GOVERNING-POWER", "DEF-COMMISSION-REPORT-POWERS"]
 disambiguations = []
 
 # ---- Stage 5 ----
