@@ -7,5 +7,6 @@
   "theorem": "TruthCore.Results.Causality.PotencySenseBridges.movedIndependentIsAdoptedFromAnalysisOnMoved",
   "comparator_config": "results/097433e1-621a-4a5d-af93-470a54f8bbcc/comparator.json",
   "status": "solution-present",
-  "description": "AnalysisOnMoved states that a moved tuple in independent potency is capable and not in act; that conjunction is AdoptedPotency.InPotency InAct CanBe x r. So the weak analysis alone gives the one-way relation from POTENCY_2 to POTENCY_1 on moved tuples, and by contraposition the passage from not adopted to not independent that d5acffad makes. It is not available without the analysis: movedIndependentIsAdoptedControl falsifies it in a one-tuple model that is moved, in act and in independent potency. This is the cited result for the sense bridge through d93acdf0 (docs/corpus-model.md, weak form); it restates the analysis with the adopted declaration named and adds no warrant to it."
+  "description": "Transcription (single_application): the moved-tuple analysis d93acdf0 restated with AdoptedPotency.InPotency named. It is the cited result for the sense bridge through d93acdf0 (weak form) and adds no warrant; movedIndependentIsAdoptedControl shows the relation fails without the analysis.",
+  "transcription": "single_application"
 }
