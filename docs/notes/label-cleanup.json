@@ -264,16 +264,6 @@
  },
  {
   "kind": "argument",
-  "id": "6d1672a7-7dce-58c4-ad07-11d45e5e4bd2",
-  "legacy_id": "ACT-SIMPLY-PRIOR-FROM-MOTION-FORK",
-  "label": "Act is SIMPLY_PRIOR_1 to POTENCY_1: whatever is in POTENCY_1 in a respect is…, from MOTION_1 fork",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "c332764b-a83a-5f4e-ba4b-13c0182d7d97",
   "legacy_id": "ACT-SIMPLY-PRIOR-FROM-POTENCY-GROUND",
   "label": "Act is SIMPLY_PRIOR_1 to POTENCY_1: whatever is in POTENCY_1 in a respect is…, from POTENCY_1 ground",
@@ -73862,16 +73852,6 @@
   "legacy_id": "STMT-NECESSARY-ROOT-BOX-S5",
   "label": "Necessary-being node, possibilist box reading in frame class S5: there is an actual root n that is…",
   "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "6948dde0-64ef-550b-ae3c-d30b3e113986",
-  "legacy_id": "STMT-NO-MOVED-WITHOUT-POTENCY",
-  "label": "Negation of the Ash'arite rival moved without POTENCY_1 on the same MovedIn and InPotency: nothing…",
-  "flags": [
-   "ids-replaced",
    "truncated"
   ]
  },
