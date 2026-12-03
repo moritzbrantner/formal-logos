@@ -128,7 +128,7 @@ disambiguations = ["DISAMB-IN-ACT"]
 id = "STMT-CAUSAL-MAPS-BATCH1-CONTROLS"
 lean = "Control.Certificate"
 paraphrase = "Finite interpretations for the seven derivations of causal maps batch 1: for each premise other than excluded middle, a model in which the other premises hold and the conclusion fails, and one joint model with nonempty causing, moving, self-moving and efficient-causing relations in which every premise and conclusion of the batch holds. Satisfiability and omission only; no model is claimed to describe reality."
-definitions = ["DEF-CAUSE-OF-PERFECTION", "DEF-PERFECTION-RECEIVED-IN", "DEF-PERFECTION-LIMITED-BY", "DEF-DEPENDS-FOR-BEING", "DEF-MOVER-PART", "DEF-SIMPLE-PRIORITY"]
+definitions = ["DEF-CAUSE-OF-PERFECTION", "DEF-PERFECTION-RECEIVED-IN", "DEF-PERFECTION-LIMITED-BY", "DEF-DEPENDS-FOR-BEING", "DEF-MOVER-PART", "DEF-EFFICIENT-CAUSING", "DEF-SIMPLE-PRIORITY"]
 disambiguations = ["DISAMB-CAUSE", "DISAMB-ESSE-RECEPTION"]
 
 # ---- Arguments ----

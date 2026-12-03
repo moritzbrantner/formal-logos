@@ -5,6 +5,7 @@
   "lean_declaration": "TruthCore.Mereology.SupplementationFusion.UnrestrictedOverlap",
   "paraphrase": "Every nonempty Lean Set of candidates has a Sum3 overlap-profile fusion, without requiring selected members to be parts of that witness. No empty-family formation, actual ontology or first-order schema equivalence is asserted.",
   "definition_ids": [
+    "9ec56dce-572e-5230-8247-6b3e994cb98a",
     "094da9ef-9edb-5e88-8b7b-2eb87488e90d",
     "5a195922-93f5-5792-aeed-a532e32b1e4b"
   ],

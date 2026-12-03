@@ -5,7 +5,8 @@
   "paraphrase": "Finite Nat induction proves every value of the closed zero/successor recursive program equals its position; the identity enumeration has the successor upstream rule at every label by reduction. No universal test-outcome hypothesis, real-world law actuality or causal-grounding premise is assumed.",
   "lean_declaration": "TruthCore.Explanation.OrderingCardinality.FiniteRule",
   "definition_ids": [
-    "c9e3d998-544d-55a1-8932-b1c68f182ad0"
+    "c9e3d998-544d-55a1-8932-b1c68f182ad0",
+    "c8c357e8-33d1-5468-858d-78f8493e353b"
   ],
   "disambiguation_ids": [
     "373537a1-250e-5874-93f9-78ca7c20e1f7"

@@ -10,14 +10,20 @@
   "meaning": "Construct one simultaneous finite interpretation rather than combine unrelated omission witnesses. Reuse FirstMoverSimple.firstMoverSimple and FirstMoverPureAct.firstMoverPureAct to derive simplicity/pure act from the concrete source-premise assignments; apply Q11NatureUniqueness.godIsOneFromNature and OneFirstMover.oneFirstMover to show exactly which added principles exclude it. These are model-relative consequences, not defense of those principles or a root-premise discharge.",
   "definition_ids": [
     "96df1dda-1e15-5729-bad6-6e6d1d2d7fab",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "7059cad2-e5b6-5003-8871-a85c8f1924f5",
+    "5aef0b49-016a-5716-9bd9-423d957b28ab",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
     "183b48d2-1753-583d-aef9-4199cff86231",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "cfadc1f4-dd30-5f4f-a336-a0b9c1b1182d",
     "25e19d5a-5cdf-5916-a888-f6a0ce970f11",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
     "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "a49e4cf1-ca4f-5519-9724-892af257cedb",
+    "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
     "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
     "70fccbe6-be10-5709-9d73-53a436b97f25",
     "3f482cce-c9bc-5eab-9809-deed61c3ccee",
@@ -25,6 +31,7 @@
     "248eac32-3f30-5fa3-a34a-7c218d01021b",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "0ea9feb8-1f92-5b11-aa74-2f2e567c6106",
+    "e232f6c0-f1f9-5c99-9e26-946a8abe4f2e",
     "56c9a230-137d-5207-9262-27196af6e713"
   ],
   "disambiguation_ids": [

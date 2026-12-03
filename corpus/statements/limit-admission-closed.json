@@ -5,7 +5,9 @@
   "paraphrase": "The supplied admission subset is closed in its ambient topology. This separately named open premise is not inferred from finite stages, finite omission or clock convergence. Actual-domain applicability remains OPEN.",
   "lean_declaration": "TruthCore.Logic.LimitAdmission.ClosedAdmission",
   "definition_ids": [
-    "e45c109e-0311-5d0e-868b-49791595a013"
+    "e45c109e-0311-5d0e-868b-49791595a013",
+    "287f30f5-1a1c-52ad-b245-dc8de2a99e8e",
+    "708ec18d-f0e4-52a7-9351-6f86decc5206"
   ],
   "disambiguation_ids": [
     "909b6e8d-ab8d-5466-8a43-5351cc339328"

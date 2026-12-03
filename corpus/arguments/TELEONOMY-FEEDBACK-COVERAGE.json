@@ -9,6 +9,7 @@
   ],
   "meaning": "Local coupling creates alignment from a nonaligned initial condition and is idempotent for every state. No agent or selection predicate is used. This toy establishes possibility, not Dye’s quantitative model.",
   "definition_ids": [
+    "4055cd38-c059-55cc-88d0-0c864f4a21aa",
     "996de6a6-f12e-53ea-86bb-d3803f93f1ca",
     "b5b918e7-b170-5d37-acad-10004f3570b7",
     "c53b5fbe-121a-5d59-8e29-0f9f7eea85b1"

@@ -4,6 +4,10 @@
   "legacy_id": "STMT-LIMIT-ADMISSION-CONVERGES",
   "paraphrase": "The supplied Nat-indexed sequence converges to the supplied ambient point under Mathlib Tendsto atTop (nhds x). This open parameterized input says nothing about an admission subset.",
   "lean_declaration": "TruthCore.Logic.LimitAdmission.Converges",
+  "definition_ids": [
+    "e45c109e-0311-5d0e-868b-49791595a013",
+    "287f30f5-1a1c-52ad-b245-dc8de2a99e8e"
+  ],
   "disambiguation_ids": [
     "909b6e8d-ab8d-5466-8a43-5351cc339328"
   ]

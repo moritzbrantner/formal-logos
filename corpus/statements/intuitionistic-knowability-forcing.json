@@ -5,7 +5,8 @@
   "paraphrase": "The actual Mathlib Heyting implication and pseudocomplement on all persistent contents have the future-information forcing laws at every world.",
   "lean_declaration": "TruthCore.Logic.IntuitionisticKnowability.FutureForcing",
   "definition_ids": [
-    "bc05d419-dfac-58cd-9239-58b3506a3d3b"
+    "bc05d419-dfac-58cd-9239-58b3506a3d3b",
+    "854eaae1-7044-5c7c-9095-cc0caa525bf4"
   ],
   "disambiguation_ids": [
     "44e4bb2b-dd95-5357-82eb-186f5c0a1281"

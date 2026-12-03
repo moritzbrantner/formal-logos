@@ -51,14 +51,14 @@ disambiguations = ["DISAMB-ORDER-OF-BEING"]
 id = "STMT-DEGREE-AS-MUCH-AS-APPROACH"
 lean = "AsMuchAsItApproaches"
 paraphrase = "OPEN reading of ST I q.3 a.5 ad 2 (unumquodque tantum habet de esse, quantum ei appropinquat): for every pair of beings, x's represented degree is at most y's exactly when x approaches the primary at most as nearly as y."
-definitions = []
+definitions = ["DEF-ORDER-BY-APPROACH-TO-A-PRIMARY", "DEF-MAXIMUM-CALIBRATION-PROFILE"]
 disambiguations = ["DISAMB-ORDER-OF-BEING", "DISAMB-BEING-UNIVOCITY"]
 
 [[statement]]
 id = "STMT-SELECTED-BEARER-DEGREES-COMPARABLE"
 lean = "BearerDegreesComparable"
 paraphrase = "OPEN analyst premise: any two bearers of the selected perfection have comparable represented degrees (totality on bearers only; ties allowed)."
-definitions = ["DEF-MAXIMUM-CALIBRATION-PROFILE"]
+definitions = ["DEF-MAXIMUM-CALIBRATION-PROFILE", "DEF-GREATEST-DEGREE-IN-A-PERFECTION"]
 disambiguations = ["DISAMB-MAXIME-ENS"]
 
 [[statement]]

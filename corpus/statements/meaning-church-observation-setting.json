@@ -4,6 +4,11 @@
   "legacy_id": "STMT-MEANING-CHURCH-OBSERVATION-SETTING",
   "paraphrase": "The supplied empiricist frame contains the three observation statements and exactly the non-entailments used by the existing Church construction.",
   "lean_declaration": "TruthCore.Logic.MeaningDefinitionFork.ChurchObservationSetting",
+  "definition_ids": [
+    "cb72d072-0cc7-5523-8777-a3bd8f1779dc",
+    "e527ec55-0b4e-5a8c-be97-d6c4a11fbe37",
+    "7edf53fe-0b8a-5bd2-b023-9e847c9ef46a"
+  ],
   "disambiguation_ids": [
     "21cdb9e0-d4f0-5a57-8277-3345ec8c0fde",
     "b6529c83-9b6c-56f4-a87e-39d31f4f2126"

@@ -4,6 +4,10 @@
   "legacy_id": "STMT-LIMIT-ADMISSION-STAGES",
   "paraphrase": "The supplied admission subset contains every term of the supplied Nat-indexed sequence. This open input is separate from convergence and closedness.",
   "lean_declaration": "TruthCore.Logic.LimitAdmission.StagesAdmitted",
+  "definition_ids": [
+    "e45c109e-0311-5d0e-868b-49791595a013",
+    "287f30f5-1a1c-52ad-b245-dc8de2a99e8e"
+  ],
   "disambiguation_ids": [
     "909b6e8d-ab8d-5466-8a43-5351cc339328"
   ]

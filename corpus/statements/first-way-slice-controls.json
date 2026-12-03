@@ -5,7 +5,10 @@
   "paraphrase": "A universal conditional: under StrictForward, the link bridge, the time-sliced strong per se premise and the pure-act premise at each time, each mover of another at t has no potency in any respect at t. Four models of the local route premises with stipulated predicates: (1) strictly forward feedback A₀→B₁→A₂, where A is a first unmoved mover at t=1 and B at t=2, no being that ever moves is unmoved at every time, and FirstUnmovedMoverIsPureAct fails at t=1 because A has potency in another respect there; (2) a strictly forward successor chain with a first unmoved mover at each event's clock value, whose event relation has a cause for every event and is not well-founded; (3) the simultaneous alternating circle, where the slice regress premise and the slice first-mover conclusion fail at time 0; (4) a simultaneous chain 0→1→2 satisfying also the conditional regress premise, with 0 a first unmoved mover at time 0. Satisfiability controls only: not actual causal history, metaphysical possibility or explanatory sufficiency.",
   "lean_declaration": "TruthCore.Causality.TemporalPrimaVia.Controls",
   "definition_ids": [
+    "60f8aca0-80c5-55e9-a26d-bfff260a7060",
+    "4ffdfea6-0a5a-513c-a710-050648c260bf",
     "cacb293c-7ae7-52db-967a-776b4ac5dc97",
+    "939b42aa-ff78-54d7-b419-f2ae94c8f832",
     "284b5822-af4c-5110-9f89-07983274ecb2",
     "cfadc1f4-dd30-5f4f-a336-a0b9c1b1182d",
     "e765a03a-3017-5c77-acaa-ba33b6cd5279",

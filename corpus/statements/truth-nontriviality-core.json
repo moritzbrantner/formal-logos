@@ -5,6 +5,7 @@
   "paraphrase": "For every content type, predicate and negation operator: an expressive predicate does not collapse; each pole collapses; a collapsed predicate with a decided pivot is at a pole, and the poles exclude each other on inhabited contents; collapse with exclusive negation gives all-fail, with exhaustive negation all-hold, and with both is impossible on inhabited contents. For every truth semantics: no absolute truth entails that the absolute predicate collapses and is not expressive, and on inhabited contents that negation is not exhaustive for it; a thesis that disquotes and captures entails that the global denial fails; total nihilism entails that no assertion commitment in any sense is met and that no agent's predicate is expressive. Conditional laws: they do not say that any rival accepts a hypothesis.",
   "lean_declaration": "TruthCore.Logic.TruthNontriviality.TruthNontrivialityCore",
   "definition_ids": [
+    "2bcafccd-05ce-507b-b0d7-a8a503b8b5bd",
     "7ab6ece2-890b-5382-a73e-15e4b18a955c",
     "88562987-06db-5026-a671-b208c7dee6ab",
     "dd384482-d63f-5b76-9084-dd58aaba4f18",

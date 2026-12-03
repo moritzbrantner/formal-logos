@@ -5,6 +5,7 @@
   "lean_declaration": "TruthCore.Mereology.SupplementationFusion.StrongSupplementation",
   "paraphrase": "Whenever x is not part of y, some part of x is disjoint from y, in the same supplied Mathlib partial order with existing common-part overlap.",
   "definition_ids": [
+    "9ec56dce-572e-5230-8247-6b3e994cb98a",
     "094da9ef-9edb-5e88-8b7b-2eb87488e90d",
     "491073fa-38af-5d98-a6b8-77bf9c472525"
   ]
