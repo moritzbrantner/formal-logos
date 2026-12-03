@@ -28,7 +28,12 @@ runs:
       uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5
       with:
         path: .lake/packages
-        key: lake-packages-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain') }}-${{ hashFiles('lake-manifest.json') }}
+        # The `zp1` part starts fresh entries that also hold lean-auto's zipperposition binary
+        # (see "Fetch zipperposition once" below); entries saved before it lack the binary.
+        key: lake-packages-zp1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain') }}-${{ hashFiles('lake-manifest.json') }}
+        # Until main has saved a `zp1` entry, start from the older entry for the same toolchain
+        # and manifest (packages and Mathlib, no binary) rather than from nothing.
+        restore-keys: lake-packages-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain') }}-${{ hashFiles('lake-manifest.json') }}
     # lean-toolchain pins the exact Lean version that the Mathlib release in lake-manifest.json
     # requires. `use-mathlib-cache` runs `lake exe cache get`, so Mathlib is downloaded prebuilt
     # rather than compiled.
@@ -45,6 +50,14 @@ runs:
           unset MATHLIB_CACHE_GET_URL
         fi
         lake exe cache get
+    # lean-auto (through Duper) has a Lake target that downloads the zipperposition prover into
+    # .lake/packages/auto/.lake/build unless the binary is already there. Run it once, alone,
+    # before the packages cache is saved: the binary is then cached with the packages, later jobs
+    # skip the download, and the parallel full build can no longer race two downloads into one
+    # directory (unzip's overwrite prompt failed comparator-library on 2026-12-03, #2338).
+    - name: Fetch zipperposition once
+      shell: bash
+      run: lake build auto/zipperpositionAutoDownload
     - name: Save Lake packages and prebuilt Mathlib
       if: inputs.save == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && steps.packages-restore.outputs.cache-hit != 'true'
       uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5
