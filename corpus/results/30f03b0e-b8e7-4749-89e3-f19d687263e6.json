@@ -1,6 +1,6 @@
 {
   "id": "30f03b0e-b8e7-4749-89e3-f19d687263e6",
-  "label": "POTENCY_1 under privation from unactualized capacity and capable-subject lack",
+  "label": "POTENCY_2 under privation from unactualized capacity and capable-subject lack",
   "argument_id": "87950cb5-0733-491b-b58b-3f9c6b29002b",
   "challenge_module": "TruthCore.Results.Causality.PotencyPrivation.Challenge",
   "solution_module": "TruthCore.Results.Causality.PotencyPrivation.Solution",
