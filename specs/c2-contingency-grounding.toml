@@ -51,11 +51,11 @@ definitions = ["DEF-CAN-FAIL-TO-BE", "f9f58df7-d3be-4d66-b1f1-204d7049c450", "DE
 disambiguations = ["DISAMB-CORRUPTIBLE-SIMPLY-OR-IN-A-RESPECT", "DISAMB-CAN-FAIL-TO-BE-OR-BE-OTHERWISE", "DISAMB-RECEPTIVE-POTENCY", "DISAMB-ESSE-RECEPTION"]
 
 [[statement]]
-id = "Whatever is corruptible simply is in POTENCY_1 in some respect"
+id = "Whatever is corruptible simply is in POTENCY_2 in some respect"
 lean = "CorruptibleIsInSomePotency"
 paraphrase = "OPEN bridge, analyst formulation, attribution deferred: whatever can fail to be in substance (corruptible simply) is in POTENCY_1 (the adopted potency in the subject: able to be r and not in act of r) in at least one respect, any respect. Not at esse in particular: POTENCY_1 at esse is incompatible with actual existence (R2 law). The existing B4b (what can fail to be in substance is in POTENCY_1 as to esse) implies it (controls, law 8). It passes from simple corruptibility to a potency in some respect, the direction DISAMB-CORRUPTIBLE-SIMPLY-OR-IN-A-RESPECT does not forbid."
-definitions = ["DEF-CAN-FAIL-TO-BE", "DEF-POTENCY", "DEF-ESSE"]
-disambiguations = ["DISAMB-CORRUPTIBLE-SIMPLY-OR-IN-A-RESPECT", "DISAMB-CAN-FAIL-TO-BE-OR-BE-OTHERWISE", "DISAMB-POTENCY"]
+definitions = ["c8113f31-6208-5992-9ca4-712887a4594b", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"]
+disambiguations = ["ed4f1f3f-d0c2-57b7-8ce7-52245db29d79", "a13627bc-6b76-542d-9ca2-8c93487f685a", "508617ab-cf24-5f3b-a387-64b3991359ec"]
 
 [[statement]]
 id = "Every first mover moved by none receives its esse in no principle and has no matter and form"
@@ -141,13 +141,15 @@ description = "C2 from C2-minus and B3. An instantiation of B3 inside the disjun
 transcription = "instantiation"
 
 [[argument]]
-id = "POTENCY_1 or a distinct CAUSE_2 for contingents, from power grounding"
+id = "POTENCY_2 or a distinct CAUSE_2 for contingents, from power grounding"
 theorem = "potencyOrEsseCauseFromPowerGrounding"
 sense_bridges = [{term = "POSSIBLE_NOT_TO_BE", from = "POSSIBLE_NOT_TO_BE_2", to = "POSSIBLE_NOT_TO_BE_1", statement_id = "9163c423-bbf7-464d-9342-6e1cf38d54e6"}]
-premises = ["Every CONTINGENCY_1 being at w is corruptible simply or under some power over its esse", "9163c423-bbf7-464d-9342-6e1cf38d54e6", "STMT-NOTHING-CAUSES-ITS-OWN-BEING", "Whatever is corruptible simply is in POTENCY_1 in some respect"]
-conclusion = "Every being contingent at w is in POTENCY_1 or has a distinct CAUSE_2 of its esse"
+premises = ["Every CONTINGENCY_1 being at w is corruptible simply or under some power over its esse", "9163c423-bbf7-464d-9342-6e1cf38d54e6", "STMT-NOTHING-CAUSES-ITS-OWN-BEING", "Whatever is corruptible simply is in POTENCY_2 in some respect"]
+conclusion = "Every being contingent at w is in POTENCY_2 or has a distinct CAUSE_2 of its esse"
 rule = "Case analysis on the power-grounding disjunction; distinctness by no self-esse-cause"
 meaning = "Answers #1870's remaining gap 1 conditionally. A contingent being is corruptible simply, hence in POTENCY_1 in some respect, or under some power over its esse; correlation makes it corruptible or makes the power's holder a CAUSE_2 of its esse, distinct by no-self-esse-cause. This corresponds to the q.9 a.2 two-channel reading of B2 or B4 as follows: with no power of anything over its own esse and corruptible-has-POTENCY_1, PGP gives #1870 bridge (i), contingency gives MUTABLE_3 (controls, law 6); correlation yields #1870 bridge (ii) only for beings incorruptible simply (controls, law 5); the unrestricted form is not derived, and its countermodel is an uncaused corruptible composite (controls, corruptor)."
+disambiguations = ["a13627bc-6b76-542d-9ca2-8c93487f685a", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "ed4f1f3f-d0c2-57b7-8ce7-52245db29d79", "35fa7162-6cb3-52e1-ac5b-66afc318c74f", "508617ab-cf24-5f3b-a387-64b3991359ec", "557d8e44-4350-5031-81e3-ff6be5e30acc", "57f80020-fa6f-5b69-be58-b4cf95b7226f", "d25cee67-1d5c-4a4c-bda5-8571b731ddf3"]
+definitions = ["3fd6bddb-f10c-4df4-8694-3eb5e7c28617", "c8113f31-6208-5992-9ca4-712887a4594b", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "3ea2762f-1a85-5059-b4e7-d29f192b16b6"]
 description = "Support for the existing B2 or B4 from PGP, correlation, the existing no-self-esse-cause statement and a corruptible-has-POTENCY_1 bridge. Not a transcription. Establishes no premise. It shares PGP and correlation with the C2 argument; it is an alternative bundle for the same modal crux, not independent corroboration."
 
 [[argument]]

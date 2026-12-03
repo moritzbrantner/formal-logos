@@ -93,5 +93,10 @@
     "1e47e6db-da06-5a40-9ccf-fbd1f929c596": "This adopted-potency specialization retains the frozen generic root theorem’s strong per-se interface, whose proof imports the absolute first-mover route. The adopted definition supplies non-overlap and does not supply a weakening from the absolute conclusion to a relevant-respect root route. Whether the weak premise suffices for the final root through a different composition remains open; no necessity claim beyond the reused proof is made.",
     "6c27657f-a2bf-5c1d-963c-c154b66bfa85": "The proof applies the grades premise at the respect verum (truth): QuartaVia.quartaVia finds a maximum in truth and only then passes to being by MostTrueIsMostBeingReading. The weak version GradesToMaximumAtBeing (e4e6b0cd) gives a maximum only in the respect esse.",
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to m = m' in AtMostOneMaximeEns.atMostOneMaximeEns, reached through MaximeEnsIsGodViaFullDescription.maximeEnsIsGodViaFullDescription. There uniqueness of maxima in being is proved before any maximum is named GOD_4 (the naming premise takes uniqueness as an antecedent), so neither side is a GOD_4 candidate at that point. LocalLogic (ca432e24) decides only whether a bearer in act is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
+  },
+  "superseded": {
+    "by": "e410275b-bd2a-4089-9bd9-ba6bd6041920",
+    "reason": "Its frozen theorem binds the moved premise to the generic 4be9a4ac (MovedOnlyAsInPotencyReading) filled with adopted potency, while 4be9a4ac's other uses keep a free independent-potency binder, so one statement record carried two POTENCY senses (#2350, class 3). The successor proves the same conclusion from the same premises with that premise bound to the adopted universal bc4051e9 (MovedOnlyAsInAdoptedPotency), definitionally equal to the old hypothesis; no premise is strengthened. Superseded 2026-12-03 with owner approval of option (a).",
+    "reference": "#2350"
   }
 }

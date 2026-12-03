@@ -120,5 +120,10 @@
   },
   "term_senses": {
     "GOD": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a"
+  },
+  "superseded": {
+    "by": "d6312cfa-0b57-4389-986e-075190fcd4c9",
+    "reason": "Its frozen theorem binds the moved premise to the generic 4be9a4ac (MovedOnlyAsInPotencyReading) filled with adopted potency, while 4be9a4ac's other uses keep a free independent-potency binder, so one statement record carried two POTENCY senses (#2350, class 3). The successor proves the same conclusion from the same premises with that premise bound to the adopted universal bc4051e9 (MovedOnlyAsInAdoptedPotency), definitionally equal to the old hypothesis; no premise is strengthened. Superseded 2026-12-03 with owner approval of option (a).",
+    "reference": "#2350"
   }
 }

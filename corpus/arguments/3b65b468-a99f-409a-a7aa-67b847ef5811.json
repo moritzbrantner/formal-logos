@@ -1,0 +1,33 @@
+{
+  "id": "3b65b468-a99f-409a-a7aa-67b847ef5811",
+  "label": "Whatever is moved is in POTENCY_1, from MOTION_1 as unactualized capacity",
+  "premise_statement_ids": [
+    "76e0f716-8541-583b-94b4-bffae59c94bb"
+  ],
+  "conclusion_statement_id": "bc4051e9-7098-56f2-8204-e998c5be653b",
+  "inference_ids": [
+    "a9a60103-5d7c-444a-96ff-dd74e621c52e"
+  ],
+  "meaning": "76e0f716 says that being moved in r is exactly having an unactualized capacity for r (capable and not in act) that is being actualized qua potential. Its left-to-right direction gives, for every moved tuple, capacity and lack of act: adopted potency (POTENCY_1) by definition. So the adopted universal follows from the motion analysis alone, with no analysis of an independent potency predicate (c85e8ef5 is definitional under the adopted reading, AdoptedPotency.analysis). The control movedOnlyAsInAdoptedPotencyControl falsifies the conclusion in a one-tuple model that is moved without the capacity. Reading choice: the source premise 4be9a4ac is read here with in potentia as capacity without act; the claim on bc4051e9 records that reading as an alternative to the claim on 4be9a4ac.",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "04cbb76b-147d-5738-9897-0472fa0e0513",
+    "00ab0133-e353-5a2e-a231-b24a5c85107a",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
+    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "disambiguation_ids": [
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
+  ],
+  "sense_bridges": [
+    {
+      "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
+      "from": "5252f7f4-95a7-42f3-a420-23770702a0f4",
+      "to": "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
+      "statement_id": "bc4051e9-7098-56f2-8204-e998c5be653b",
+      "role": "conclusion"
+    }
+  ]
+}

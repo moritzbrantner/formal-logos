@@ -1,0 +1,19 @@
+# The adopted universal bc4051e9 (MovedOnlyAsInAdoptedPotency, POTENCY_1) from
+# the motion analysis 76e0f716 alone (#2350, class 3). Under the adopted
+# reading the Metaphysics IX.6 analysis c85e8ef5 is definitional, so the
+# adopted routes no longer need it for this premise. Analyst formulation.
+
+[batch]
+vocab = "TruthCore.Causality.TermSenseForks"
+results = "TruthCore.Results.Causality.AdoptedMovedPotency"
+disambiguations = ["508617ab-cf24-5f3b-a387-64b3991359ec"]
+
+[[argument]]
+id = "Whatever is moved is in POTENCY_1, from MOTION_1 as unactualized capacity"
+theorem = "movedOnlyAsInAdoptedPotencyFromCapacity"
+premises = ["76e0f716-8541-583b-94b4-bffae59c94bb"]
+conclusion = "bc4051e9-7098-56f2-8204-e998c5be653b"
+rule = "Biconditional elimination and conjunction elimination"
+meaning = "76e0f716 says that being moved in r is exactly having an unactualized capacity for r (capable and not in act) that is being actualized qua potential. Its left-to-right direction gives, for every moved tuple, capacity and lack of act: adopted potency (POTENCY_1) by definition. So the adopted universal follows from the motion analysis alone, with no analysis of an independent potency predicate (c85e8ef5 is definitional under the adopted reading, AdoptedPotency.analysis). The control movedOnlyAsInAdoptedPotencyControl falsifies the conclusion in a one-tuple model that is moved without the capacity. Reading choice: the source premise 4be9a4ac is read here with in potentia as capacity without act; the claim on bc4051e9 records that reading as an alternative to the claim on 4be9a4ac."
+sense_bridges = [{term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_3", statement_id = "bc4051e9-7098-56f2-8204-e998c5be653b", role = "conclusion"}]
+comparator_theorems = ["movedOnlyAsInAdoptedPotencyControl"]

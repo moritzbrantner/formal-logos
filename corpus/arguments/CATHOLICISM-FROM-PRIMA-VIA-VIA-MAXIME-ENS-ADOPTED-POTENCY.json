@@ -61,5 +61,10 @@
     "e39a4fce-ccaf-5862-836e-9317923842f3": "The naming premise is applied (in MaximeEnsIsGod.maximeEnsIsGod) to a maximum m, using only that m causes all in its genus and that maxima are unique. The weak version GodNamesTheFullyDescribedPrinciple (1ec205ed) also requires that m cause every perfection of others and be remote from all components. This argument has no ComponentOf relation or perfection-transfer premise to supply them.",
     "6c27657f-a2bf-5c1d-963c-c154b66bfa85": "The proof applies the grades premise at the respect verum (truth): QuartaVia.quartaVia finds a maximum in truth and only then passes to being by MostTrueIsMostBeingReading. The weak version GradesToMaximumAtBeing (e4e6b0cd) gives a maximum only in the respect esse.",
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to m = m' in AtMostOneMaximeEns.atMostOneMaximeEns, reached through MaximeEnsIsGod.maximeEnsIsGod. There uniqueness of maxima in being is proved before any maximum is named GOD_4 (the naming premise takes uniqueness as an antecedent), so neither side is a GOD_4 candidate at that point. LocalLogic (ca432e24) decides only whether a bearer in act is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
+  },
+  "superseded": {
+    "by": "eb745c5d-d2ac-4ff2-8b2d-ed3eba0569b8",
+    "reason": "Its frozen theorem binds the moved premise to the generic 4be9a4ac (MovedOnlyAsInPotencyReading) filled with adopted potency, while 4be9a4ac's other uses keep a free independent-potency binder, so one statement record carried two POTENCY senses (#2350, class 3). The successor proves the same conclusion from the same premises with that premise bound to the adopted universal bc4051e9 (MovedOnlyAsInAdoptedPotency), definitionally equal to the old hypothesis; no premise is strengthened. Superseded 2026-12-03 with owner approval of option (a).",
+    "reference": "#2350"
   }
 }

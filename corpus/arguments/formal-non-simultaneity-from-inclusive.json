@@ -11,7 +11,7 @@
   "definition_ids": [
     "a5bda545-3e76-5240-808d-25f897a07be5",
     "115f23e3-2a19-5dcb-bc7f-96408004f110",
-    "9f874532-f37e-590b-bec9-a9affb2762ac"
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6"
   ],
   "disambiguation_ids": [
     "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
@@ -24,6 +24,6 @@
       "statement_id": "d9daeb1e-1749-5473-9fae-04184dd5e40c"
     }
   ],
-  "label": "IN-ACT_1, formal reading: nothing is formally in act and in POTENCY_1 in the same…, from inclusive",
+  "label": "IN-ACT_1, formal reading: nothing is formally in act and in POTENCY_2 in the same…, from inclusive",
   "legacy_id": "FORMAL-NON-SIMULTANEITY-FROM-INCLUSIVE"
 }

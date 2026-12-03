@@ -14,7 +14,8 @@ results = "TruthCore.Results.Causality.Round4Revisited"
 id = "STMT-POTENCY-HAS-GROUND"
 lean = "PotencyHasGround"
 paraphrase = "OPEN analyst premise: every potency has a ground: whatever is in potency in a respect has some being on which that potency depends, whether or not the potency is now being actualized (idle potency included). A brute, free-floating possibility falsifies it."
-definitions = ["DEF-POTENCY", "DEF-POTENCY-GROUND", "DEF-RESPECT"]
+disambiguations = ["508617ab-cf24-5f3b-a387-64b3991359ec"]
+definitions = ["3ea2762f-1a85-5059-b4e7-d29f192b16b6", "66914b47-5881-5d7f-a18b-8b22447fb71c", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
 
 [[statement]]
 id = "STMT-GROUND-OF-POTENCY-IS-IN-ACT"
@@ -140,6 +141,8 @@ premises = ["STMT-POTENCY-HAS-GROUND", "STMT-GROUND-OF-POTENCY-IS-IN-ACT", "STMT
 conclusion = "STMT-ACT-SIMPLY-PRIOR-TO-POTENCY"
 rule = "Universal instantiation, existential elimination, conjunction introduction"
 meaning = "Act's simple priority over every potency, idle potency included, from three OPEN premises: every potency has a ground, the ground of a potency in a respect is in act in that respect, and the ground of a thing's potency is simply prior to it. The q.3 a.1 reason (reduction only by a being in act) bears on the second premise only for potencies being reduced."
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "be54be36-3ce8-53f9-8168-50d1114e6c76"]
+definitions = ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "66914b47-5881-5d7f-a18b-8b22447fb71c", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8"]
 
 [[argument]]
 id = "ACT-SIMPLY-PRIOR-FROM-MOTION-FORK"
@@ -259,8 +262,8 @@ object_id = "0014afa4-30be-5693-9a41-93bf0eaa923c"
 note = "Tests omitting this premise in the encoded necessityFromConsistsInBeing argument, with the other premises retained and the conclusion false in each corresponding control."
 
 [[relation]]
-id = "Test by Finite interpretations for the nine derivations of round for Whatever is in POTENCY_1 (1)"
-label = "Test by Finite interpretations for the nine derivations of round for Whatever is in POTENCY_1 (1)"
+id = "Test by Finite interpretations for the nine derivations of round for Whatever is in POTENCY_2 (1)"
+label = "Test by Finite interpretations for the nine derivations of round for Whatever is in POTENCY_2 (1)"
 subject_kind = "result"
 subject_id = "9b1c8d31-2458-5ece-9902-ea7dd0371d6c"
 predicate = "tests"
@@ -389,8 +392,8 @@ object_id = "8061edec-5af6-5d25-81b4-e1ccd98207fa"
 note = "Tests omitting this premise in the encoded inhabitedFromPower argument, with the other premises retained and the conclusion false in each corresponding control."
 
 [[relation]]
-id = "Test by Finite interpretations for the nine derivations of round for Every POTENCY_1 has a gro (1)"
-label = "Test by Finite interpretations for the nine derivations of round for Every POTENCY_1 has a gro (1)"
+id = "Test by Finite interpretations for the nine derivations of round for Every POTENCY_2 has a gro (1)"
+label = "Test by Finite interpretations for the nine derivations of round for Every POTENCY_2 has a gro (1)"
 subject_kind = "result"
 subject_id = "9b1c8d31-2458-5ece-9902-ea7dd0371d6c"
 predicate = "tests"

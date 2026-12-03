@@ -328,6 +328,8 @@ premises = ["STMT-POTENCY-SENSES-EXHAUSTIVE", "STMT-POTENCY-SENSE-UNIQUE", "STMT
 conclusion = "STMT-NOTHING-MOVES-ITSELF-IN-SAME-RESPECT"
 rule = "Uses agree from coverage and exclusivity; modus tollens"
 meaning = "Optional summary over POTENCY_1-3. Coverage reads both uses of 'in potency' (what is moved is in potency; nothing is in act and in potency) in selected senses among ADOPTED, INDEPENDENT and CAPACITY; exclusivity makes them one sense. Whichever it is, a self-mover in a respect in which it is moved would be in potency there in that one sense and in act there, which non-simultaneity excludes. The controls give the mixed reading (moved use CAPACITY, non-simultaneity ADOPTED) with self-motion."
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7", "508617ab-cf24-5f3b-a387-64b3991359ec"]
+definitions = ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "9f874532-f37e-590b-bec9-a9affb2762ac", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "00ab0133-e353-5a2e-a231-b24a5c85107a", "a7904c82-eef8-58e4-ac7c-0bb93374cb43", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "52ac2160-9482-5e6a-9cfe-3e6f67482e5a"]
 
 [[argument]]
 id = "TERM-SENSE-FORKS-3-CONTROLS"

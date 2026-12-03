@@ -1,12 +1,15 @@
 {
   "id": "8a1d7012-3a77-5c78-a5b1-30006aa4ae8c",
-  "label": "Every POTENCY_1 has a ground: whatever is in POTENCY_1 in a respect has some being on which that…",
+  "label": "Every POTENCY_2 has a ground: whatever is in POTENCY_2 in a respect has some being on which that…",
   "legacy_id": "STMT-POTENCY-HAS-GROUND",
   "paraphrase": "OPEN analyst premise: every potency has a ground: whatever is in potency in a respect has some being on which that potency depends, whether or not the potency is now being actualized (idle potency included). A brute, free-floating possibility falsifies it.",
   "lean_declaration": "TruthCore.Causality.Round4Revisited.PotencyHasGround",
   "definition_ids": [
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "66914b47-5881-5d7f-a18b-8b22447fb71c",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "disambiguation_ids": [
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

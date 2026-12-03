@@ -5,7 +5,7 @@
   "paraphrase": "Whenever an agent other than God whose being God causes moves something, there is some respect in which that agent is in potency and that potency, as such, is being actualized. Analyst formulation, open.",
   "lean_declaration": "TruthCore.Causality.MotionMapsBatch1.CreatureActingIsNewActuality",
   "definition_ids": [
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "04cbb76b-147d-5738-9897-0472fa0e0513",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "23e73af5-a0df-5838-9689-5899c37fdcda",
@@ -13,6 +13,7 @@
   ],
   "disambiguation_ids": [
     "205a39c3-915d-5fe4-8076-a9ff91329e08",
-    "00e0d443-eb39-56a3-9179-9c8852ca4a2b"
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }
