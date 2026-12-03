@@ -5,7 +5,8 @@
   "paraphrase": "In the exact switching model, existence of every necessary target follows conditionally at each accessible world regardless of the proposed source; common rank holds, while no-contingent-ground and necessarily-underivedness fail. This certifies only the necessary-target fragment, not all-target truth necessitation of that model.",
   "lean_declaration": "TruthCore.Causality.CommonPriority.NoContingentBoundary",
   "definition_ids": [
-    "c674f0d3-e810-545a-9e09-77f4038d1062"
+    "c674f0d3-e810-545a-9e09-77f4038d1062",
+    "5e797e6e-258c-5070-bd69-cb49f78ec98c"
   ],
   "disambiguation_ids": [
     "b8b4c985-8b2b-545d-b474-2b5356e90140"

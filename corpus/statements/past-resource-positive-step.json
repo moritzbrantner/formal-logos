@@ -5,7 +5,8 @@
   "paraphrase": "The fixed real epsilon is strictly positive. This is the common increment used by UniformPastGrowth, not a separate positive value chosen for each past step.",
   "lean_declaration": "TruthCore.Causality.BoundedPastResource.PositiveStep",
   "definition_ids": [
-    "12b6271c-f67a-5d26-94a0-a17b6192a053"
+    "12b6271c-f67a-5d26-94a0-a17b6192a053",
+    "b0944d60-ed09-519f-914b-899491e0e836"
   ],
   "disambiguation_ids": [
     "73c7ce46-6282-5403-ab0a-5b4f42e759fa"

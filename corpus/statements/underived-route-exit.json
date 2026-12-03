@@ -5,6 +5,7 @@
   "paraphrase": "At w at least one holds: some individual exists at w and at every accessible world and has no existing supporter at any world; or the selected relation is not well-founded on actual concreta; or some actual root is contingent, with an accessible world lacking it; or the present-support premise fails; or the concrete-supporters premise fails. The alternatives can overlap, and none is asserted.",
   "lean_declaration": "TruthCore.Causality.UnderivedRootRoute.UnderivedRouteExit",
   "definition_ids": [
+    "eb435c88-4b7f-57dc-9ff9-fd6c0f8ad22f",
     "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",

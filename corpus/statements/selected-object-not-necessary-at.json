@@ -5,9 +5,15 @@
   "lean_declaration": "TruthCore.Mereology.NecessaryPartFusionDecomposition.NotNecessaryAt",
   "paraphrase": "The selected candidate x does not satisfy existing NecessaryAt at w. This negation includes no actual existence, concreteness or ordinary ContingentAt guard.",
   "definition_ids": [
+    "9ec56dce-572e-5230-8247-6b3e994cb98a",
     "094da9ef-9edb-5e88-8b7b-2eb87488e90d",
+    "069e3555-ca4a-5737-ae1a-8e2cb67e3be5",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
-    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "6f09b078-c49b-5dc5-b7a8-524fdded7dc5",
+    "67108022-696b-5536-b15b-4d3b88695cee",
+    "a3d3f908-f1fd-5d6a-89ad-139a642dfba2"
   ],
   "disambiguation_ids": [
     "8db2b1c9-f3a6-55d3-b7e9-4939c27923e2",

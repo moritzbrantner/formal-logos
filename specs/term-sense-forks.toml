@@ -127,7 +127,7 @@ disambiguations = ["DISAMB-CAUSE"]
 id = "STMT-SELF-EFFICIENT-CAUSATION-IS-SELF-MOVING"
 lean = "SelfEfficientCausationIsSelfMoving"
 paraphrase = "OPEN analyst bridge (attribution deferred): whatever efficiently caused itself in a respect would move itself in that respect (efficient causing as source of motion)."
-definitions = ["DEF-MOTION-AS-REDUCTION"]
+definitions = ["DEF-EFFICIENT-CAUSING", "DEF-MOTION-AS-REDUCTION"]
 disambiguations = ["DISAMB-CAUSE"]
 
 [[statement]]
@@ -141,7 +141,7 @@ disambiguations = ["DISAMB-CAUSE"]
 id = "STMT-SELF-EFFICIENT-CAUSATION-IS-SELF-ORIGINATION"
 lean = "SelfEfficientCausationIsSelfOrigination"
 paraphrase = "OPEN analyst bridge (attribution deferred): whatever efficiently caused itself in some respect would be a cause of its own coming to be."
-definitions = ["DEF-CAUSE-OF-ORIGIN"]
+definitions = ["DEF-EFFICIENT-CAUSING", "DEF-CAUSE-OF-ORIGIN"]
 disambiguations = ["DISAMB-CAUSE"]
 
 [[statement]]

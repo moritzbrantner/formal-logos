@@ -9,6 +9,7 @@
   ],
   "meaning": "From Church's trivialization and no premises: suppose meaningfulness by the 1946 criterion is closed under negation and some sentence s is not meaningful. Then not-s is not meaningful (else s would be), so not-s is not directly verifiable, so s is indirectly verifiable, a contradiction. Closure under negation is a hypothesis inside the proved conditional, not a premise of the argument; the result is constructive, so it concludes that no sentence fails to be meaningful (not-not meaningful).",
   "definition_ids": [
+    "851dbf2e-5030-51ad-9b74-b960a87683f4",
     "c79be2d4-8641-5b1c-86bb-69a28cc4d184",
     "3b773947-a8cd-562d-91d9-952a9ce7cc58",
     "cb0b59e9-7a00-5d8c-ba11-802974a42992"

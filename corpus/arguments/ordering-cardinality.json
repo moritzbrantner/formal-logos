@@ -9,7 +9,8 @@
   ],
   "meaning": "Compose Mathlib Cardinal.mk_perm_eq_two_power, Cardinal.mk_nat and Cardinal.cantor. Prove injectivity of transported strict omega orders by the identity of increasing inverse maps on Nat, then count their range. No premise about real causes or explanatory obligation is assumed.",
   "definition_ids": [
-    "c9e3d998-544d-55a1-8932-b1c68f182ad0"
+    "c9e3d998-544d-55a1-8932-b1c68f182ad0",
+    "c8c357e8-33d1-5468-858d-78f8493e353b"
   ],
   "disambiguation_ids": [
     "373537a1-250e-5874-93f9-78ca7c20e1f7"
