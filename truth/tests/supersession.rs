@@ -61,9 +61,15 @@ fn fixture(name: &str) -> Fixture {
                 "challenge_module": "TruthCore.Fix.Challenge",
                 "solution_module": "TruthCore.Fix.Solution",
                 "theorem": "TruthCore.Fix.fixBC",
-                "comparator_config": "results/RES-BC/comparator.json",
+                "comparator_config": format!("results/{OLD_RESULT}/comparator.json"),
                 "status": "verified"}),
     );
+    fs::create_dir_all(root.join(format!("results/{OLD_RESULT}"))).unwrap();
+    fs::copy(
+        root.join("results/RES-BC/comparator.json"),
+        root.join(format!("results/{OLD_RESULT}/comparator.json")),
+    )
+    .unwrap();
     Fixture(root)
 }
 
