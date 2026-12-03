@@ -301,17 +301,26 @@ def generatedTheorem (env : Environment) (n : Name) : Bool :=
     | _ => false
   | _ => false
 
-/-- Whether `n` names an auxiliary a tactic created while proving (`_proof_N`,
-`_auxLemma.N`, `_simp_N`, also under `_private`): its value is part of the
-proof and is read through. -/
-def tacticAuxiliary (n : Name) : Bool :=
-  ((privateToUserName? n).getD n).components.any fun c => match c with
-    | .str _ s => s.startsWith "_proof_" || s == "_auxLemma" || s.startsWith "_simp_"
-    | _ => false
+/-- Whether `n` was declared in the file being elaborated (the search or
+certification scratch): an auxiliary the tactic created, whatever its kind of
+name (`_proof_N`, `_auxLemma.N`, `_simp_N`, …). Its value is part of the
+proof and is read through; nothing imported is. -/
+def localConstant (env : Environment) (n : Name) : Bool :=
+  (env.getModuleIdxFor? n).isNone
 
-/-- The project constants `stmt` is stated in: its constants, closed through
-the values of the definitions among them. They are the bundle's own
-declarations and vocabulary, never a premise outside it. -/
+/-- Whether a definition's type ends in `Prop`: its body is part of the
+statement's own meaning (`truth discover` delta-expands it, `Unfolding.delta`). -/
+def propValued (type : Expr) : MetaM Bool :=
+  forallTelescopeReducing type fun _ body => return body.isProp
+
+/-- The project constants `stmt` states, and the propositions among them it
+may use without a premise. The statement's constants are closed through the
+values of its *Prop-valued* definitions (its own meaning, as delta-expansion
+reads it); a value definition (`tagged n : {m // m = 2*n}`) joins the
+vocabulary, but nothing reached only through its body does: a lemma inside it
+(`dbl_eq`) is no part of the statement. For each inductive type reached, its
+constructors, recursors, auxiliary recursors and structure projections are the
+type's own rules, and matchers are pattern matching: those are exempt too. -/
 partial def statementVocabulary (stmt : Expr) : MetaM NameSet := do
   let env ← getEnv
   let mut seen : NameSet := {}
@@ -321,21 +330,46 @@ partial def statementVocabulary (stmt : Expr) : MetaM NameSet := do
     todo := todo.tail!
     if seen.contains n then continue
     seen := seen.insert n
-    if let some (.defnInfo d) := env.find? n then
-      if (`TruthCore).isPrefixOf n then todo := d.value.getUsedConstants.toList ++ todo
+    match env.find? n with
+    | some (.defnInfo d) =>
+      if (`TruthCore).isPrefixOf n && (← propValued d.type) then
+        todo := d.value.getUsedConstants.toList ++ todo
+    | some (.inductInfo i) =>
+      -- The type's own rules, and the inductive types they mention.
+      todo := i.ctors ++ todo
+      for c in i.ctors do
+        if let some (.ctorInfo ci) := env.find? c then todo := ci.type.getUsedConstants.toList ++ todo
+    | _ => pure ()
   return seen
+
+/-- Whether `n` is a rule of an inductive type in `vocabulary` (constructor,
+recursor, auxiliary recursor, `noConfusion`, structure projection) or a
+matcher. -/
+def inductiveRule (env : Environment) (vocabulary : NameSet) (n : Name) : Bool :=
+  isMatcherCore env n ||
+  (match env.find? n with
+    | some (.ctorInfo c) => vocabulary.contains c.induct
+    | some (.recInfo _) => vocabulary.contains n.getPrefix
+    | _ => false) ||
+  ((isAuxRecursor env n || isNoConfusion env n) && vocabulary.contains n.getPrefix) ||
+  (match env.getProjectionFnInfo? n with
+    | some info => match env.find? info.ctorName with
+      | some (.ctorInfo c) => vocabulary.contains c.induct
+      | _ => false
+    | none => false)
 
 /-- The project (`TruthCore.`) propositions a proof term of `stmt` rests on
 outside its statement: every constant whose type is a proposition (a theorem,
 but also a Prop-typed definition such as `abbrev alias := @lemma`, an opaque
-or an axiom), read through the auxiliaries the tactic created
-(`tacticAuxiliary`; an auxiliary of the library itself is reported). A
-portfolio tactic may use any `@[simp]`/`@[grind]` theorem, `aesop` rule or
-instance of the imported library: whatever the route, the proof term names
-it, and a proof that does is rejected (`truth discover` checks the same at
-certification, `outside_bundle`). Generated lemmas (`generatedTheorem`),
-definitions of non-propositions and the statement's own vocabulary are not
-premises. -/
+or an axiom), read through the constants the scratch file itself declared
+(`localConstant`: the tactic's auxiliaries). A portfolio tactic may use any
+`@[simp]`/`@[grind]` theorem, `aesop` rule or instance of the imported
+library: whatever the route, the proof term names it, and a proof that does
+is rejected (`truth discover` checks the same at certification,
+`outside_bundle`). Not premises: generated lemmas (`generatedTheorem`),
+definitions of non-propositions, the statement's own vocabulary
+(`statementVocabulary`) and the rules of its inductive types
+(`inductiveRule`). -/
 partial def projectTheorems (e stmt : Expr) : MetaM (Array Name) := do
   let env ← getEnv
   let vocabulary ← statementVocabulary stmt
@@ -348,13 +382,12 @@ partial def projectTheorems (e stmt : Expr) : MetaM (Array Name) := do
     if seen.contains n then continue
     seen := seen.insert n
     let some info := env.find? n | continue
-    let user := (privateToUserName? n).getD n
-    let project := (`TruthCore).isPrefixOf user
-    if tacticAuxiliary n && !project then
+    if localConstant env n then
       if let some v := info.value? (allowOpaque := true) then todo := v.getUsedConstants.toList ++ todo
       continue
-    unless project do continue
-    if vocabulary.contains n || generatedTheorem env n then continue
+    let user := (privateToUserName? n).getD n
+    unless (`TruthCore).isPrefixOf user do continue
+    if vocabulary.contains n || generatedTheorem env n || inductiveRule env vocabulary n then continue
     if ← isProp info.type then out := out.push user
   return out
 

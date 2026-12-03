@@ -334,3 +334,45 @@ theorem usesCtorInj (a b : Nat) (h : Pt.mk a = Pt.mk b) : a = b := by
   simpa only [Pt.mk.injEq] using h
 
 end TruthCore.DiscoverFixtureTarget
+
+namespace TruthCore.DiscoverFixtureTarget
+
+/-! The statement's vocabulary (#1926 re-review): a lemma inside a value
+definition is no part of the statement; an inductive type's own rules are. -/
+
+/-- A value definition whose body uses `double_eq`. -/
+def tagged (n : Nat) : {m : Nat // m = 2 * n} := ⟨double n, double_eq n⟩
+
+/-- Mentions `tagged`, proves the first conjunct through `double_eq`. -/
+theorem usesTaggedAndLemma (P : Nat → Prop) (n : Nat) (h : P (2 * n)) :
+    P (double n) ∧ (tagged n).val = (tagged n).val :=
+  ⟨by rw [double_eq]; exact h, rfl⟩
+
+/-- An inductive predicate. -/
+inductive Held (P : Nat → Prop) : Nat → Prop
+  | intro (n : Nat) : P n → Held P n
+
+/-- A target stated with it. -/
+def TgtI (P : Nat → Prop) : Prop := ∀ n, P n → Held P n
+
+/-- A premise of the same vocabulary. -/
+def PremI (P : Nat → Prop) : Prop := ∀ n, P n → P n
+
+/-- Proved by the inductive type's constructor. -/
+theorem usesIntro (P : Nat → Prop) (_h : PremI P) : TgtI P := fun n hn => Held.intro n hn
+
+/-- A Prop structure. -/
+structure Both (A B : Prop) : Prop where
+  left : A
+  right : B
+
+/-- A target stated with it. -/
+def TgtS (A B : Prop) : Prop := Both A B → A
+
+/-- Proved by its projection. -/
+theorem usesProjection (A B : Prop) : TgtS A B := fun h => h.left
+
+/-- Proved by its recursor (`casesOn`). -/
+theorem usesCases (P : Nat → Prop) (n : Nat) (h : Held P n) : P n := by cases h; assumption
+
+end TruthCore.DiscoverFixtureTarget

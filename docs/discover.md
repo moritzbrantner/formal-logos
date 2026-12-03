@@ -174,11 +174,16 @@ target/release/truth discover --target STATEMENT --write-spec specs/discover-cau
    attempt that rests on a project (`TruthCore.`) constant whose type is a
    proposition (a theorem, a Prop-typed definition such as `abbrev alias :=
    @lemma`, an opaque or an axiom) and that is no part of the statement's own
-   vocabulary (its constants closed through definition values) is discarded
-   and listed under `outside_bundle_rejected` with the constants it used.
-   Auxiliary lemmas the tactic created (`_proof_N`, `_auxLemma`, `_simp_N`,
-   also private) are read through; an auxiliary of the library itself is
-   reported. Exempt are only generated lemmas of the right kind: equation
+   vocabulary is discarded and listed under `outside_bundle_rejected` with the
+   constants it used. The vocabulary is the statement's constants closed
+   through the values of its Prop-valued definitions (its meaning, as
+   delta-expansion reads it), never through the body of a value definition:
+   a lemma inside `def tagged n : {m // m = 2*n} := ⟨dbl n, dbl_eq n⟩` stays a
+   premise. The rules of an inductive type it reaches (constructors,
+   recursors, auxiliary recursors, structure projections) and matchers are
+   its own, so a proof by `Held.intro` of a target stated with `Held` stands.
+   Every constant the scratch file itself declared (the tactic's auxiliary
+   lemmas, whatever their name) is read through; nothing imported is. Exempt are only generated lemmas of the right kind: equation
    lemmas (`eq_N`, `eq_def`, `eq_unfold`) of a definition and `inj`, `injEq`,
    `sizeOf_spec` of a constructor; a hand-written `@[simp] theorem f.inj` and
    every `ext` lemma are premises. Bridge checks stay Duper-only. When that fails and the goal

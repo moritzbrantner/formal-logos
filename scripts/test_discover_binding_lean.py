@@ -621,5 +621,29 @@ class DiscoverBindingTest(unittest.TestCase):
         worlds = sorted(b["name"] for b in outcome["binders"] if b["name"].startswith("w"))
         self.assertEqual(worlds, ["w", "w_2"])
 
+    def test_the_statement_vocabulary_is_its_meaning_not_value_bodies(self):
+        ns = "TruthCore.DiscoverFixtureTarget"
+        _, portfolio, _ = sweep_source()
+        config = lean_string(json.dumps({"portfolio": portfolio, "portfolio_heartbeats": 20000}))
+        stdout: list = []
+        outcomes = run([f"#discover_external {ns}.{t}" for t in
+                        ("usesTaggedAndLemma", "usesIntro", "usesProjection", "usesCases")]
+                       + [f'#discover "ind" 2000 "" {config} {ns}.TgtI from {ns}.PremI'],
+                       portfolio=True, raw=stdout)
+        reports = [
+            json.loads(line.split("discover-external: ", 1)[1])
+            for line in stdout[0].splitlines() if "discover-external: " in line
+        ]
+        # `double_eq` occurs in the body of the value definition `tagged`,
+        # which the statement mentions: that does not make it vocabulary.
+        self.assertEqual(reports[0], [f"{ns}.double_eq"])
+        # The constructor, projection and recursor of an inductive type the
+        # statement uses are its own rules.
+        self.assertEqual(reports[1:], [[], [], []])
+        # So a proof by the constructor stays a proof.
+        found = outcomes["ind"]
+        self.assertIsNotNone(found["alone"] or found["closed"])
+        self.assertNotIn("outside_bundle_rejected", found)
+
 if __name__ == "__main__":
     unittest.main()
