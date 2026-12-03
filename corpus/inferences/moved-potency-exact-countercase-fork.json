@@ -1,6 +1,6 @@
 {
   "id": "8968c3e0-dca2-540c-834d-d8e961094589",
-  "label": "Either every moved tuple is in POTENCY_1, or some actual moved tuple is not…, by Constructive-proof",
+  "label": "Either every moved tuple is in POTENCY_2, or some actual moved tuple is not…, by Constructive-proof",
   "legacy_id": "INF-MOVED-POTENCY-EXACT-COUNTERCASE-FORK",
   "input_statement_ids": [
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"

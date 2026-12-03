@@ -71,7 +71,8 @@ definitions = ["DEF-SELECTED-ANCESTRY-CONE", "DEF-SELECTED-CONE-CONTINGENT-GROUN
 id = "STMT-POTENCY-IS-CAPACITY-UNDER-PRIVATION"
 lean = "PotencyIsCapacityUnderPrivation"
 paraphrase = "OPEN analyst premise: to be in potency to r is to be capable of r and deprived of r: ∀ x r, InPotency x r ↔ CanBe x r ∧ Deprived x r. The subject-privation pair of Physics I.7-8 applied to capacities; the identification is the analyst's."
-definitions = ["DEF-POTENCY", "DEF-CAPACITY-TO-BE", "DEF-PRIVATION-IN-CAPABLE-SUBJECT", "DEF-RESPECT"]
+definitions = ["DEF-POTENCY", "DEF-INDEPENDENT-POTENCY", "DEF-CAPACITY-TO-BE", "DEF-PRIVATION-IN-CAPABLE-SUBJECT", "DEF-RESPECT"]
+disambiguations = ["DISAMB-POTENCY"]
 
 [[statement]]
 id = "STMT-PRIVATION-IS-LACK-OF-ACT-IN-CAPABLE"
@@ -169,6 +170,7 @@ id = "POTENCY-IS-UNACTUALIZED-CAPACITY-FROM-PRIVATION"
 theorem = "potencyIsUnactualizedCapacityFromPrivation"
 premises = ["STMT-POTENCY-IS-CAPACITY-UNDER-PRIVATION", "STMT-PRIVATION-IS-LACK-OF-ACT-IN-CAPABLE"]
 conclusion = "STMT-POTENCY-IS-UNACTUALIZED-CAPACITY"
+sense_bridges = [{term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_2", statement_id = "c85e8ef5-3dc4-502d-90f8-da1429e33fd8", role = "conclusion"}, {term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_3", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_2", statement_id = "c85e8ef5-3dc4-502d-90f8-da1429e33fd8", role = "conclusion"}]
 rule = "Biconditional chaining through a middle term"
 meaning = "Potency is capacity under privation (OPEN), and in a capable subject privation is lack of the act (OPEN); hence potency is unactualized capacity, the Metaphysics IX.6 reading. Middle term: privation. It routes the act/potency analysis through the Physics I subject-privation analysis; both premises stay open."
 
@@ -177,6 +179,7 @@ id = "BEING-MOVED-FROM-UNACTUALIZED-CAPACITY"
 theorem = "beingMovedFromUnactualizedCapacity"
 premises = ["STMT-BEING-MOVED-IS-ACTUALIZATION-OF-UNACTUALIZED-CAPACITY", "STMT-POTENCY-IS-UNACTUALIZED-CAPACITY"]
 conclusion = "STMT-BEING-MOVED-IS-ACTUALIZATION-OF-POTENCY"
+sense_bridges = [{term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_2", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1", statement_id = "c85e8ef5-3dc4-502d-90f8-da1429e33fd8", role = "premise"}, {term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_3", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1", statement_id = "c85e8ef5-3dc4-502d-90f8-da1429e33fd8", role = "premise"}]
 strong_version_needed = { "STMT-POTENCY-IS-UNACTUALIZED-CAPACITY" = "Both directions of the potency analysis are used at every being and respect: unactualized capacity to potency for the forward direction of the conclusion, and potency to unactualized capacity for the converse, including at tuples that are not moved. The weak version STMT-MOVED-TUPLE-POTENCY-HAS-UNACTUALIZED-CAPACITY gives only the second direction, only at moved tuples." }
 rule = "Biconditional chaining through a middle term"
 meaning = "Being moved is the actualization of an unactualized capacity (OPEN), and potency is unactualized capacity (Metaphysics IX.6 reading, stated); hence being moved is the actualization of a potency, the Physics III.1 reading. Middle term: unactualized capacity. Composes with POTENCY-IS-UNACTUALIZED-CAPACITY-FROM-PRIVATION."
