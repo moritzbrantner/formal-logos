@@ -38,6 +38,14 @@ the existing vocabulary unfolds to it:
   `possibleExistence_5_of_ontic5SchemaValid`. No `NecessaryAt` occurs in
   their conclusions: the outer box is NECESSARY_17 applied to a proposition
   that is not an existence atom, so they carry no 17 → 2 passage;
+* the 17 → 2 passages of the B and 5 schema premises instantiate the
+  valuation with the individual's absence instead: an individual absent at
+  `w` is `NecessaryAt` at no world accessible from `w`
+  (`necessaryAt_B_of_onticBSchemaValid`, the dual B form `◇□p → p`
+  contraposed), and if it is `NecessaryAt` at some world accessible from `w`,
+  its absence is excluded at every world accessible from `w`
+  (`necessaryAt_5_of_ontic5SchemaValid`, `◇□p → □p` with the conclusion
+  double-negated); neither uses excluded middle (#2277);
 * Scott's raw `GoedelGod.Box` has the same value (`goedelBox_iff`); its body is
   stated as this box of the AFP world-proposition. The NECESSARY_8 and
   NECESSARY_10 senses name that declaration as the box of the Scott KB and
@@ -128,6 +136,40 @@ theorem possibleExistence_5_of_ontic5SchemaValid {W B : Type}
     (∃ u, o.frame.access w u ∧ o.ExistsAt u x) →
       FrameNecessaryAt o.frame (fun v => ∃ u, o.frame.access v u ∧ o.ExistsAt u x) w :=
   fun h => h5 (fun v _ => o.ExistsAt v x) w h
+
+/-- The route frame's B schema premise yields the B schema for Kant's de re
+necessity in its dual form `◇□p → p`, contraposed so that no excluded middle is
+used: an individual absent at `w` is NECESSARY_2 (`NecessaryAt`) at no world
+accessible from `w`. The proof instantiates the one-atom valuation with the
+individual's absence. Unlike `possibleExistence_B_of_onticBSchemaValid`, the
+conclusion states `NecessaryAt`: this is a 17 → 2 passage (#2277). -/
+theorem necessaryAt_B_of_onticBSchemaValid {W B : Type}
+    (o : TruthCore.German.Kant.CosmologicalInference.Ontic W B)
+    (hB : TruthCore.Causality.ModalSenseSupport.OnticBSchemaValid o) (w : W) (x : B) :
+    ¬ o.ExistsAt w x →
+      ¬ ∃ v, o.frame.access w v ∧
+        TruthCore.German.Kant.CosmologicalInference.NecessaryAt o v x := by
+  rintro hAbs ⟨v, hwv, hNec⟩
+  obtain ⟨u, hvu, hAbsU⟩ := hB (fun u _ => ¬ o.ExistsAt u x) w hAbs v hwv
+  exact hAbsU (hNec u hvu)
+
+/-- The route frame's 5 schema premise yields the 5 schema for Kant's de re
+necessity in its form `◇□p → □p`, with the conclusion double-negated so that no
+excluded middle is used: if the individual is NECESSARY_2 (`NecessaryAt`) at
+some world accessible from `w`, then at every world accessible from `w` its
+absence is excluded. The proof instantiates the one-atom valuation with the
+individual's absence. The conclusion is the frame box (NECESSARY_17) of
+non-absence and the antecedent states `NecessaryAt`: a 17 → 2 passage (#2277).
+With excluded middle for existence the conclusion is `NecessaryAt o w x`. -/
+theorem necessaryAt_5_of_ontic5SchemaValid {W B : Type}
+    (o : TruthCore.German.Kant.CosmologicalInference.Ontic W B)
+    (h5 : TruthCore.Causality.ModalSenseSupport.Ontic5SchemaValid o) (w : W) (x : B) :
+    (∃ v, o.frame.access w v ∧
+        TruthCore.German.Kant.CosmologicalInference.NecessaryAt o v x) →
+      FrameNecessaryAt o.frame (fun u => ¬ ¬ o.ExistsAt u x) w := by
+  rintro ⟨v, hwv, hNec⟩ u hwu hAbs
+  obtain ⟨t, hvt, hAbsT⟩ := h5 (fun u _ => ¬ o.ExistsAt u x) w ⟨u, hwu, hAbs⟩ v hwv
+  exact hAbsT (hNec t hvt)
 
 /-- Scott's raw box over a frame has the same value; the senses differ by the
 embedding they are registered for, not by the operator. -/

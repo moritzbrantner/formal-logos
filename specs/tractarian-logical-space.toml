@@ -24,8 +24,8 @@ definitions = ["547cac5c-7089-4bce-b5e7-bb8b6c8d12b9"]
 [[statement]]
 id = "Only logical necessity at the selected world"
 lean = "OnlyLogicalNecessityAt"
-paraphrase = "Rival thesis 'there is only logical necessity', formal reading, attribution deferred: for the selected frame F, valuation V and world w, every truth-functional (box-free) formula whose NECESSARY_8 Kripke box holds at w is a NECESSARY_16 tautology. It says nothing about formulas containing box, and nothing about which beings exist at which worlds unless a valuation expresses existence."
-definitions = ["547cac5c-7089-4bce-b5e7-bb8b6c8d12b9", "6e8bf9ff-8e89-4247-9ffa-63ecf2d7d70d", "DEF-QML-KB-NECESSITY"]
+paraphrase = "Rival thesis 'there is only logical necessity', formal reading, attribution deferred: for the selected frame F, valuation V and world w, every truth-functional (box-free) formula whose NECESSARY_17 frame box (the box clause of Holds; relinked from NECESSARY_8 in #2277) holds at w is a NECESSARY_16 tautology. It says nothing about formulas containing box, and nothing about which beings exist at which worlds unless a valuation expresses existence."
+definitions = ["547cac5c-7089-4bce-b5e7-bb8b6c8d12b9", "6e8bf9ff-8e89-4247-9ffa-63ecf2d7d70d", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
 
 [[statement]]
 id = "Not every combination of the candidates' existence is realized at an accessible world"
@@ -78,9 +78,9 @@ theorem = "logicalSpaceOnlyLogicalNecessity"
 premises = ["Combinatorial logical space at the selected world"]
 conclusion = "Only logical necessity at the selected world"
 rule = "Witness selection from saturation and structural induction"
-meaning = "If every truth-value assignment to the atoms is realized at a world accessible from w, then a box-free formula boxed at w holds at the world realizing any given assignment, hence truth-functionally under that assignment: it is a tautology. The converse (tautologies are boxed) holds on every frame (controls). Derives the formal 'only logical necessity' thesis from combinatorial logical space, for the box of the selected frame and valuation; it says nothing about formulas with box or about existence unless a valuation expresses it."
+meaning = "If every truth-value assignment to the atoms is realized at a world accessible from w, then a box-free formula boxed at w holds at the world realizing any given assignment, hence truth-functionally under that assignment: it is a tautology. The converse (tautologies are boxed) holds on every frame (controls). Derives the formal 'only logical necessity' thesis from combinatorial logical space, for the box of the selected frame and valuation (the frame box NECESSARY_17, relinked from NECESSARY_8 in #2277); it says nothing about formulas with box or about existence unless a valuation expresses it."
 description = "Only logical necessity at w from combinatorial logical space at w. Not a transcription: the conclusion's tautology claim is derived by choosing the accessible world that realizes each assignment and applying holds_iff_tfHolds. Establishes neither node."
-sense_bridges = [{term = "NECESSARY", from = "NECESSARY_8", to = "NECESSARY_16", statement_id = "Only logical necessity at the selected world", role = "conclusion"}]
+sense_bridges = [{term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_16", statement_id = "Only logical necessity at the selected world", role = "conclusion"}]
 
 [[argument]]
 id = "The box K node excludes elementary existence at its world"

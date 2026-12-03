@@ -77,10 +77,12 @@ def GodPresenceRigidAt (σ : Signature) (m : Profile W σ.Being) (w : W) : Prop 
 /-- The de dicto to de re bridge used by the route: every concrete GOD_4 at
 `w` exists at every world accessible from `w` at which some concrete GOD_4
 exists. It asserts no existence and no uniqueness: other concrete GOD_4 may
-exist at `w` or at accessible worlds. -/
+exist at `w` or at accessible worlds. The quantifier over the accessible
+worlds is the frame box (NECESSARY_17), stated with `FrameNecessaryAt` (#2277;
+the value is unchanged). -/
 def GodPresencePersistsAt (σ : Signature) (m : Profile W σ.Being) (w : W) : Prop :=
-  ∀ x, GodConcretePresent σ m x w → ∀ v, m.ontic.frame.access w v →
-    (∃ y, GodConcretePresent σ m y v) → m.ontic.ExistsAt v x
+  ∀ x, GodConcretePresent σ m x w → FrameBox.FrameNecessaryAt m.ontic.frame
+    (fun v => (∃ y, GodConcretePresent σ m y v) → m.ontic.ExistsAt v x) w
 
 /-- Rigidity entails persistence. -/
 theorem persists_of_rigid (σ : Signature) (m : Profile W σ.Being) (w : W)

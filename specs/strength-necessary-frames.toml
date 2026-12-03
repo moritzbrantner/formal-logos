@@ -17,24 +17,26 @@ paraphrase = "Difference statement: the accessibility relation of the necessary-
 definitions = ["DEF-MODAL-FIXTURE-FRAME"]
 
 [[statement]]
-id = "S5 necessary-root node holds exactly when the S4 node holds and the frame is symmetric"
+id = "d3bb2f64-6d45-4d98-8b2a-fb298b664fa8"
+label = "S5 root node of NECESSARY_17 box-existence is exactly the S4 node with symmetric access"
 lean = "S5OverS4Exact"
 paraphrase = "For every world type, signature, profile, world w and relation CN: the necessary-being node in frame class S5 (reflexive and Euclidean frame) holds if and only if the node in frame class S4 (reflexive and transitive frame) holds and the route's frame is symmetric."
-definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-NECESSARY-IN-SENSE"]
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-NECESSARY-IN-SENSE", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]
-id = "KTB necessary-root node holds exactly when the T node holds and the frame is symmetric"
+id = "f7fb2fbe-02f1-46fb-b63f-c1e99ac89ea9"
+label = "KTB root node of NECESSARY_17 box-existence is exactly the T node with symmetric access"
 lean = "BOverTExact"
 paraphrase = "For every world type, signature, profile, world w and relation CN: the necessary-being node in frame class KTB (reflexive and symmetric frame) holds if and only if the node in frame class KT (reflexive frame) holds and the route's frame is symmetric."
-definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-NECESSARY-IN-SENSE"]
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-NECESSARY-IN-SENSE", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[argument]]
 id = "S5 node is the S4 node plus a symmetric frame"
 theorem = "s5OverS4Exact"
 premises = []
-conclusion = "S5 necessary-root node holds exactly when the S4 node holds and the frame is symmetric"
+conclusion = "d3bb2f64-6d45-4d98-8b2a-fb298b664fa8"
 rule = "Frame-condition algebra: a reflexive Euclidean frame is symmetric and transitive; a reflexive transitive symmetric frame is Euclidean"
 meaning = "Certified difference (#1598) of the registration S5 node strengthens S4 node: for every world type, signature, profile, world and relation, the S5 node holds iff the S4 node holds and the route's frame is symmetric. Premise-free; it compares the two encodings and asserts no frame class of the route."
 
@@ -42,7 +44,7 @@ meaning = "Certified difference (#1598) of the registration S5 node strengthens 
 id = "KTB node is the T node plus a symmetric frame"
 theorem = "bOverTExact"
 premises = []
-conclusion = "KTB necessary-root node holds exactly when the T node holds and the frame is symmetric"
+conclusion = "f7fb2fbe-02f1-46fb-b63f-c1e99ac89ea9"
 rule = "Conjunction regrouping under the root witness: frame class KTB is KT together with symmetry"
 meaning = "Certified difference (#1598) of the registration KTB node strengthens T node: for every world type, signature, profile, world and relation, the KTB node holds iff the T node holds and the route's frame is symmetric. Premise-free; it compares the two encodings and asserts no frame class of the route."
 

@@ -19,9 +19,11 @@ variable {W : Type u} {I : Type v}
 def AccessibleSuccessor (F : Frame W) (w : W) : Prop := ∃ v, F.access w v
 
 /-- Every individual present anywhere accessible lies in one finite list.
-This is a population cover, not a finite hitting set. -/
+This is a population cover, not a finite hitting set. The quantifier over the
+accessible worlds is the frame box (NECESSARY_17), stated with `FrameNecessaryAt`
+(#2277; the value is unchanged): some finite list necessarily covers the population. -/
 def FinitePopulationCover (F : Frame W) (present : ExistsAt W I) (w : W) : Prop :=
-  ∃ xs : List I, ∀ v, F.access w v → ∀ x, present x v → x ∈ xs
+  ∃ xs : List I, FrameBox.FrameNecessaryAt F (fun v => ∀ x, present x v → x ∈ xs) w
 
 /-- Infinite tails under universal accessibility. This local control uses the
 issue's explicit order semantics, not a new modal engine. -/

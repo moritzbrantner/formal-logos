@@ -2,7 +2,7 @@
   "id": "cb456382-efd6-554b-8ee4-c8fc193f876a",
   "label": "T schema: whatever is NECESSARY_17 (the frame box; NECESSARY_2 is its existence case) is true",
   "legacy_id": "STMT-ONTIC-T-SCHEMA",
-  "paraphrase": "OPEN modal principle, attribution deferred: the T schema 'necessarily p implies p' is valid on the route's modal frame (worlds = complete possible histories): for every proposition (every valuation of the sentence letter) and every world, if p holds at every world accessible from it, p holds there. The box is the frame box NECESSARY_17; the route's NECESSARY_2 box-existence is that box applied to one individual's existence. By the T correspondence it is equivalent to reflexivity of the frame.",
+  "paraphrase": "OPEN modal principle, attribution deferred: the T schema 'necessarily p implies p' is valid on the route's modal frame (worlds = complete possible histories): for every proposition (every valuation of the sentence letter) and every world, if p holds at every world accessible from it, p holds there. The box is the frame box NECESSARY_17; the route's NECESSARY_2 box-existence is that box applied to one individual's existence. By the T correspondence it is equivalent to reflexivity of the frame. Its relation to NECESSARY_2 is derived from this premise alone by instantiating the one-atom valuation with one individual's existence: whatever is NECESSARY_2 at a world exists there (FrameBox.necessaryAt_T_of_onticTSchemaValid, a lemma; #2277).",
   "lean_declaration": "TruthCore.Causality.ModalSenseSupport.OnticTSchemaValid",
   "definition_ids": [
     "f8948e28-b13a-5244-95f1-41a05cd4fff2",
