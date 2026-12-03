@@ -10,8 +10,6 @@
   "meaning": "Instantiate the constructed full profile on Mathlib Heyting-regular open real regions, using its Boolean algebra and the complete lattice lifted from its regularization Galois insertion. Every nonempty region contains a real interval; a strictly smaller open interval is regular and misses an interior point of the original region. Top supplies population; NoMinOrder excludes a least object and supplies infinitude.",
   "definition_ids": [
     "094da9ef-9edb-5e88-8b7b-2eb87488e90d",
-    "700326c9-b157-5670-8ed5-9b4044581d41",
-    "82e3885b-a845-5116-949e-07cb05353bf7",
     "416dfd08-eb27-5d9a-b2cd-fc8c7a7c2981",
     "ce255283-4a83-5a4a-ab5b-d58d01c792cf"
   ],

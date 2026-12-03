@@ -9,7 +9,6 @@
   ],
   "meaning": "From Church's trivialization and no premises: if a sentence m and its negation were both not literally meaningful by the 1946 criterion, the negation would in particular not be directly verifiable, so m would be indirectly verifiable and hence meaningful. So no language with Church's observation statements satisfies the V3 exclusion thesis STMT-AYER-1946-EXCLUDES-SENTENCE-AND-NEGATION, which this argument refutes.",
   "definition_ids": [
-    "851dbf2e-5030-51ad-9b74-b960a87683f4",
     "c79be2d4-8641-5b1c-86bb-69a28cc4d184",
     "3b773947-a8cd-562d-91d9-952a9ce7cc58",
     "cb0b59e9-7a00-5d8c-ba11-802974a42992"

@@ -10,7 +10,6 @@
   "meaning": "For the actual uniform measure on Fin N with N>0 and 0<t≤1, threshold beliefs are conjunction closed exactly when 1-1/N<t. For every fixed 0<t<1 there is N≥2 for which closure fails, every ticket-losing event is accepted, and their common intersection is empty. Changing the threshold with context or restricting licensed events is a distinct policy; the result does not refute pro tanto reasons.",
   "definition_ids": [
     "1f99af1e-04fe-5f06-bdd4-0db8178c79c2",
-    "e4f9bc2a-f6e6-54a6-86b5-1658eff0aef6",
     "50615194-355b-576c-897b-5e30289d0e2f"
   ],
   "disambiguation_ids": [

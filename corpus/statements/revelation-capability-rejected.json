@@ -5,10 +5,8 @@
   "paraphrase": "Exact negation of STMT-REVELATION-POSSIBLE-AND-RECOGNIZABLE on the unchanged root Signature: it is not the case that every God candidate can reveal recognizably. This is not merely the rejection of internal grammar or of a current correct move.",
   "lean_declaration": "TruthCore.Alternatives.RevelationRecognition.RevelationCapabilityRejected",
   "definition_ids": [
-    "c0b671c6-ae2f-5ccb-9330-6bd8f4bda866",
     "88f9f6e8-997b-5f7d-afa1-c501954c3807",
-    "8c86d489-cd62-5d8e-9207-2d846caf9c14",
-    "11d72af9-f562-5ef0-934e-556e0a6dcb83"
+    "8c86d489-cd62-5d8e-9207-2d846caf9c14"
   ],
   "disambiguation_ids": [
     "1fd4651d-77a7-5f25-9a1c-e28df367c602",

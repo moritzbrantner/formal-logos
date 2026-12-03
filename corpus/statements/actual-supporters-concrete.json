@@ -5,7 +5,6 @@
   "paraphrase": "Open premise, not attributed to any source: anything existing at w that supports, under the selected relation at w, a concrete individual existing at w is itself concrete. An existing abstract ground of an actual concretum would falsify it.",
   "lean_declaration": "TruthCore.Causality.UnderivedRootRoute.ActualSupportersConcrete",
   "definition_ids": [
-    "eb435c88-4b7f-57dc-9ff9-fd6c0f8ad22f",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"
   ],

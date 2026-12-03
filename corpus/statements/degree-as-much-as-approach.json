@@ -4,10 +4,6 @@
   "legacy_id": "STMT-DEGREE-AS-MUCH-AS-APPROACH",
   "paraphrase": "OPEN reading of ST I q.3 a.5 ad 2 (unumquodque tantum habet de esse, quantum ei appropinquat): for every pair of beings, x's represented degree is at most y's exactly when x approaches the primary at most as nearly as y.",
   "lean_declaration": "TruthCore.Causality.Round3FourthWay.AsMuchAsItApproaches",
-  "definition_ids": [
-    "d691dfb5-2df2-5e03-a951-cebcbb138316",
-    "18c78a19-096c-5987-8517-a67edaede564"
-  ],
   "disambiguation_ids": [
     "1795a62e-f78b-5f5b-94e7-9e7490824811",
     "d16b94fa-886f-54f3-85a3-7fc0c43d2b58"

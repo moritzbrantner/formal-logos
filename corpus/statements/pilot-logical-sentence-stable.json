@@ -5,10 +5,7 @@
   "paraphrase": "The interpretation of the designated logical sentence holds under every endorsement profile. This bridge from an object language to interpretations is an explicit open premise, not established by a Lean logical theorem alone.",
   "lean_declaration": "TruthCore.Logic.TruthPilot.LogicalSentenceStable",
   "definition_ids": [
-    "f83c4d57-8044-505c-9082-b9944f50223a",
-    "b826ed2e-99ea-5586-9c53-829115d34524",
-    "176d848b-e667-50c6-b986-bfcd84e1f5ed",
-    "18aeeeb5-ced9-5195-bf8f-62496c60addb"
+    "f83c4d57-8044-505c-9082-b9944f50223a"
   ],
   "disambiguation_ids": [
     "baab4b98-29b9-5275-9819-6dab48f39ab8",

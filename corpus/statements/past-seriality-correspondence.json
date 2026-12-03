@@ -5,8 +5,6 @@
   "paraphrase": "On the supplied Preorder, strict-past accessibility on the subtype of times equal to or earlier than now is serial exactly when the existing PastIsInfinite premise holds; the existing one-atom D correspondence gives exactly the same equivalence for validity under all valuations. Inclusive-past accessibility s\u2264t is reflexive and validates T and D. At Nat now0 there is an earliest time, PastIsInfinite and strict-past seriality fail, yet inclusive past remains serial. This connects existing semantics, not a proof of a physical beginningless or beginning past. No linearity, physical population, finite-duration, event-count, causal, or excluded-middle premise is hidden; Preorder and the strict/inclusive interpretation are explicit inside the universal certificate. Intended and actual root-premise delta none.",
   "lean_declaration": "TruthCore.Modal.PastSeriality.PastSerialityCertificate",
   "definition_ids": [
-    "d6904bf6-4b52-5927-8995-f29adc094e8c",
-    "b0a7367e-61e6-5a4a-a03e-c125756affa6",
     "f8948e28-b13a-5244-95f1-41a05cd4fff2",
     "ceded0b9-7c27-55c0-82db-4bf0afc66e47",
     "b6ddbdde-8055-5632-b934-ccd5eb79bbeb",

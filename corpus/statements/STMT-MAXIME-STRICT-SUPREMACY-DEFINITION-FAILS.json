@@ -5,8 +5,7 @@
   "paraphrase": "The strict-supremacy calibration fails for the supplied primitive superlative; this alone does not eliminate either nonstrict alternative.",
   "lean_declaration": "TruthCore.Causality.MaximumDefinitionFork.StrictDefinitionFails",
   "definition_ids": [
-    "18c78a19-096c-5987-8517-a67edaede564",
-    "ad844320-77ce-5786-96d7-4b02f874269d"
+    "18c78a19-096c-5987-8517-a67edaede564"
   ],
   "disambiguation_ids": [
     "4f1d0cf6-88ba-59e3-814d-01450c2bf282"

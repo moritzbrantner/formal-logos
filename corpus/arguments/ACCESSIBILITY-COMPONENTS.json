@@ -10,7 +10,6 @@
   "meaning": "For every frame with explicitly reflexive, symmetric and transitive accessibility, two worlds have equal Mathlib strongly connected component classes iff they are accessible. Paths include length zero. In the stipulated Bool order frame, all worlds have equal weakly connected component classes, but false and true have unequal strongly connected component classes. Thus weak connectivity does not imply strong connectivity. No causal roots, temporal travel, source attribution or philosophical premise discharge is inferred.",
   "definition_ids": [
     "f8948e28-b13a-5244-95f1-41a05cd4fff2",
-    "6db24697-d2c8-58f4-9065-893bbcc9f843",
     "228ae527-243a-56a8-8b99-eb355f8f6fc1"
   ],
   "disambiguation_ids": [

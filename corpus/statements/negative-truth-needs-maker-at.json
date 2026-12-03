@@ -4,11 +4,6 @@
   "legacy_id": "STMT-NEGATIVE-TRUTH-NEEDS-MAKER-AT",
   "lean_declaration": "TruthCore.Explanation.TruthmakerTheories.NeedsMakerAt",
   "paraphrase": "If the represented fact is true at the selected world, some eligible candidate makes it true there.",
-  "definition_ids": [
-    "e0c8ec60-1a50-5400-9aa2-927f472b96f5",
-    "aab6fdee-e29d-58d1-b7d7-baee6d81f73e",
-    "f79569b7-0cdd-5037-81d1-ba6062825856"
-  ],
   "disambiguation_ids": [
     "8bf8ec83-1cfe-5094-9c31-fa62a8ff1d78",
     "ec276045-4055-565e-89b4-75ee5897ecea"

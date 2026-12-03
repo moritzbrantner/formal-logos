@@ -9,7 +9,6 @@
   ],
   "meaning": "For fixed-roster Ontic semantics with arbitrary total predicates and existence-guarded universal quantification, box-forall to forall-box holds for all predicates/worlds exactly when domains increase along accessibility; the reverse transfer holds exactly when domains decrease. Increasing domains exclude the existing actual-plus-accessible-absence ContingentAt profile. In the unchanged PSR.ContingentOnly ontology, accessibility is universal, false is necessary, and true is contingent at false; both domain policies and both transfers fail. This is an explicit semantic correspondence and one joint countercontrol, not a theorem that S5 removes contingency, a general quantified proof calculus, or metaphysical possibility. Generic laws permit empty domains and require no frame, population, excluded-middle, causal or temporal premise. Intended and actual root-premise delta none.",
   "definition_ids": [
-    "7678a957-2e66-57d2-9a7e-9bf37e575e98",
     "bd3d37ae-a319-53df-ab69-5f8bea97dd31",
     "e8e991a4-e04b-53f5-a960-3b5efdc9c939",
     "a3b39c76-f1cb-53e8-bf5e-9e64d75f02bf",
