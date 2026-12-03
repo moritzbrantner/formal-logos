@@ -295,7 +295,13 @@ flock /tmp/moenarch/truth-core-heavy.lock target/release/truth --json discover \
 identifies every non-instance premise binder with an earlier outer binder of
 the *same name and definitionally equal type*, across modules, relations,
 predicates, functions and elements included, besides the normal rules (step
-4). Every such match is listed in `ceiling_identified_by_name` (recomputed
+4). Carriers of different names cannot meet that rule (`InAct : Being →
+Respect → Prop` against `InAct : B → R → Prop`), so they are aligned first
+(`carrierAlignment`): a premise carrier is identified with the outer carrier at
+the same argument place of the first earlier relation binder of the same name
+and arity, and each alignment is listed in `ceiling_carrier_alignment` with the
+relation it came through. Every such match is listed in
+`ceiling_identified_by_name` (recomputed
 among the retained declarations as for `domain_identified_by_name`; all of
 them for an unresolved goal), and every outcome carries `"bind_by_name": true`.
 A goal closed under that binding shows that the prover reaches the target once

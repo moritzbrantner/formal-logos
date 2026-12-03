@@ -68,7 +68,7 @@ def countermodel (target : Name) (premises : Array Name) (heartbeats : Nat)
   for n in premises.push target do
     unless env.contains n do
       return Json.mkObj [("error", Json.str s!"unknown declaration {n}")]
-  Discover.bindAll tags strict false byName #[] #[] (target :: premises.toList) #[] fun xs origins ps => do
+  Discover.bindAll tags strict none byName #[] #[] (target :: premises.toList) #[] fun xs origins ps => do
     let concl := ps[0]!
     let hyps := ps.extract 1 ps.size
     for e in ps do
