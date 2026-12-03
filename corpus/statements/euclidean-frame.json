@@ -5,8 +5,7 @@
   "paraphrase": "The chosen frame is Euclidean: any two successors of a world are mutually accessible.",
   "lean_declaration": "TruthCore.Modal.Euclidean",
   "definition_ids": [
-    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
-    "6f7a4ccc-10de-52fb-af44-41dcb793d8c9"
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2"
   ],
   "disambiguation_ids": [
     "7181df76-d6ed-5226-a34b-08910ddbe6a0"
