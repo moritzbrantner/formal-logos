@@ -7,9 +7,11 @@
 //! reaches the first constant also links the second sense. Lean decides both
 //! facts the checker needs: `scripts/SenseInclusions.lean` reports, for each
 //! sense declaration, the other sense declarations its value reaches, and for
-//! each statement declaration that may be read against an inclusion, the
-//! sense constants it states (`direct`, unfolding stops at sense constants)
-//! and those it states outside negative positions (`positive`). [`build`]
+//! each statement declaration that links a sense of a disambiguation with two
+//! or more declared senses, the sense constants it states (`direct`,
+//! unfolding stops at sense constants), those it states outside negative
+//! positions (`positive`) and those it reaches at all (`reached`, read by the
+//! used-sense rule of the owner decision of 2026-12-03, #2352). [`build`]
 //! keeps what the corpus can use and writes it, with the source text of every
 //! unfolded declaration as its identity, to the generated
 //! `corpus/sense-inclusions.json` (`truth senses inclusions --write`).
@@ -57,13 +59,18 @@ pub struct Inclusion {
     pub unfolded: Vec<String>,
 }
 
-/// The sense constants a statement declaration states.
+/// The sense constants a statement declaration states and reaches, among
+/// the sense declarations the statement links.
 #[derive(Clone, Debug, PartialEq)]
 pub struct RecordReach {
     /// Reached with unfolding stopped at sense constants.
     pub direct: Vec<String>,
     /// The same, outside negative positions.
     pub positive: Vec<String>,
+    /// Reached at all: `direct` together with every sense constant the
+    /// values of those reach when unfolded transitively (binder types and
+    /// negative positions included). The used-sense rule reads it.
+    pub reached: Vec<String>,
     pub unfolded: Vec<String>,
 }
 
@@ -148,14 +155,21 @@ fn sense_declarations<'a>(
     by_definition
 }
 
-/// Statement declarations whose statement links two senses (with
-/// declarations) of one disambiguation: the records the checker may read
-/// against an inclusion, with the sense declarations they link.
+/// Statement declarations whose statement links a sense (with a
+/// declaration) of a disambiguation with at least two such senses: the
+/// records the checker reads, against an inclusion and for the used-sense
+/// rule, with the sense declarations of those disambiguations they link.
 fn candidate_records<'a>(
     disambiguations: &[&'a Entry],
     statements: &[&'a Entry],
 ) -> BTreeMap<&'a str, BTreeSet<&'a str>> {
     let by_definition = sense_declarations(disambiguations);
+    let mut declared: HashMap<&str, BTreeSet<&str>> = HashMap::new();
+    for pairs in by_definition.values() {
+        for &(disambiguation, decl) in pairs {
+            declared.entry(disambiguation).or_default().insert(decl);
+        }
+    }
     let mut records: BTreeMap<&str, BTreeSet<&str>> = BTreeMap::new();
     for statement in statements {
         let Some(decl) = statement
@@ -182,8 +196,13 @@ fn candidate_records<'a>(
                     .insert(sense_decl);
             }
         }
-        for linked in per_record.into_values().filter(|linked| linked.len() > 1) {
-            records.entry(decl).or_default().extend(linked);
+        for (disambiguation, linked) in per_record {
+            if declared
+                .get(disambiguation)
+                .is_some_and(|all| all.len() > 1)
+            {
+                records.entry(decl).or_default().extend(linked);
+            }
         }
     }
     records
@@ -333,8 +352,8 @@ fn span_fresh(root: &Path, span: &Span, files: &mut HashMap<String, Option<Strin
 }
 
 /// The data of the exporter output `described`: the inclusions within one
-/// disambiguation, and the reach of the statement declarations that link
-/// two senses one of which includes the other.
+/// disambiguation, and the reach of every candidate statement declaration
+/// ([`candidate_records`]).
 pub fn build(
     root: &Path,
     disambiguations: &[&Entry],
@@ -371,6 +390,17 @@ pub fn build(
             }
         }
     }
+    // Every sense declaration's full reach (all sense constants, any term)
+    // and the definitions read for it, before the partner filter.
+    let mut sense_reach: HashMap<&str, (Vec<String>, Vec<String>)> = HashMap::new();
+    for item in described {
+        if item.get("found") != Some(&Value::Bool(true)) {
+            continue;
+        }
+        if let Some(name) = item.get("declaration").and_then(Value::as_str) {
+            sense_reach.insert(name, (strings(item, "reaches"), strings(item, "unfolded")));
+        }
+    }
     for item in described {
         if item.get("found") != Some(&Value::Bool(true)) {
             continue;
@@ -395,11 +425,6 @@ pub fn build(
             );
         }
     }
-    let includes = |a: &str, b: &str| {
-        data.inclusions
-            .get(a)
-            .is_some_and(|inclusion| inclusion.reaches.iter().any(|r| r == b))
-    };
     let candidates = candidate_records(disambiguations, statements);
     let mut records = BTreeMap::new();
     for item in described {
@@ -412,24 +437,33 @@ pub fn build(
         let Some(linked) = candidates.get(name) else {
             continue;
         };
-        if !linked
-            .iter()
-            .any(|a| linked.iter().any(|b| a != b && includes(a, b)))
-        {
-            continue;
-        }
         let keep = |key: &str| -> Vec<String> {
             strings(item, key)
                 .into_iter()
                 .filter(|sense| linked.contains(sense.as_str()))
                 .collect()
         };
+        // Full reach: the stated sense constants and what their values reach;
+        // the definitions read for those count towards freshness.
+        let direct_all = strings(item, "direct");
+        let mut reached: BTreeSet<String> = direct_all.iter().cloned().collect();
+        let mut unfolded: BTreeSet<String> = strings(item, "unfolded").into_iter().collect();
+        for stated in &direct_all {
+            if let Some((reaches, read)) = sense_reach.get(stated.as_str()) {
+                reached.extend(reaches.iter().cloned());
+                unfolded.extend(read.iter().cloned());
+            }
+        }
         records.insert(
             name.to_owned(),
             RecordReach {
                 direct: keep("direct"),
                 positive: keep("positive"),
-                unfolded: strings(item, "unfolded"),
+                reached: reached
+                    .into_iter()
+                    .filter(|sense| linked.contains(sense.as_str()))
+                    .collect(),
+                unfolded: unfolded.into_iter().collect(),
             },
         );
     }
@@ -491,7 +525,7 @@ fn section<T>(
 /// The file as `--write` writes it: one line per entry, sorted.
 pub fn render(data: &Data) -> String {
     let mut out = format!(
-        "{{\n  \"schema_version\": 2,\n  \"note\": \"Generated by `truth senses inclusions --write` from {TOOL} after `lake build`; do not edit (docs/corpus-model.md, Definitional inclusion between senses).\",\n  \"inputs\": {},\n",
+        "{{\n  \"schema_version\": 3,\n  \"note\": \"Generated by `truth senses inclusions --write` from {TOOL} after `lake build`; do not edit (docs/corpus-model.md, Definitional inclusion between senses).\",\n  \"inputs\": {},\n",
         json!(data.inputs)
     );
     section(
@@ -505,7 +539,7 @@ pub fn render(data: &Data) -> String {
         &mut out,
         "records",
         &data.records,
-        |r| json!({"direct": r.direct, "positive": r.positive, "unfolded": r.unfolded}),
+        |r| json!({"direct": r.direct, "positive": r.positive, "reached": r.reached, "unfolded": r.unfolded}),
         false,
     );
     section(
@@ -564,6 +598,7 @@ pub fn parse(source: &str) -> Result<Data, String> {
             RecordReach {
                 direct: list(name, entry, "direct")?,
                 positive: list(name, entry, "positive")?,
+                reached: list(name, entry, "reached")?,
                 unfolded: list(name, entry, "unfolded")?,
             },
         );
@@ -623,6 +658,16 @@ impl std::fmt::Display for Stale {
     }
 }
 
+/// The sense declarations one statement declaration states (`direct`),
+/// states outside negative positions (`positive`) and reaches (`reached`),
+/// among those it links.
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct Reach {
+    pub direct: HashSet<String>,
+    pub positive: HashSet<String>,
+    pub reached: HashSet<String>,
+}
+
 /// The fresh data the checker uses.
 #[derive(Debug, Default)]
 pub struct Loaded {
@@ -630,8 +675,8 @@ pub struct Loaded {
     pub edges: HashSet<(String, String)>,
     /// Sense uuid -> its declaration.
     pub declarations: HashMap<String, String>,
-    /// Statement declaration -> (direct, positive) sense declarations.
-    pub records: HashMap<String, (HashSet<String>, HashSet<String>)>,
+    /// Statement declaration -> its fresh reach.
+    pub records: HashMap<String, Reach>,
     /// Entries whose sources changed (ignored).
     pub stale: Vec<Stale>,
 }
@@ -712,10 +757,11 @@ pub fn load(root: &Path, disambiguations: &[&Entry]) -> Result<Loaded, String> {
         if !stale.contains(name) {
             loaded.records.insert(
                 name.clone(),
-                (
-                    record.direct.iter().cloned().collect(),
-                    record.positive.iter().cloned().collect(),
-                ),
+                Reach {
+                    direct: record.direct.iter().cloned().collect(),
+                    positive: record.positive.iter().cloned().collect(),
+                    reached: record.reached.iter().cloned().collect(),
+                },
             );
         }
     }
@@ -795,6 +841,7 @@ mod tests {
             RecordReach {
                 direct: vec!["N.strong".into()],
                 positive: vec![],
+                reached: vec!["N.strong".into(), "N.weak".into()],
                 unfolded: vec!["N.stmt".into()],
             },
         );

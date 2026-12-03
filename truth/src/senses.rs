@@ -267,8 +267,12 @@ pub(crate) struct SenseIndex {
     /// Sense uuid -> its Lean declaration (with the inclusions).
     pub(crate) declarations: HashMap<String, String>,
     /// Statement declaration -> the sense declarations its type states
-    /// (`direct`) and states outside negative positions (`positive`).
-    pub(crate) record_reach: HashMap<String, (HashSet<String>, HashSet<String>)>,
+    /// (`direct`), states outside negative positions (`positive`) and
+    /// reaches (`reached`), for the fresh entries of the generated file.
+    pub(crate) record_reach: HashMap<String, inclusions::Reach>,
+    /// `(sense uuid, declaration)` for every `lean_parameters` tag (#1784)
+    /// of an active sense: in that declaration a binder expresses the sense.
+    pub(crate) tagged: HashSet<(String, String)>,
 }
 
 impl SenseIndex {
@@ -294,6 +298,26 @@ impl SenseIndex {
         self.record_reach = other.record_reach.clone();
     }
 
+    /// Whether `sense`, linked by the statement whose Lean declaration is
+    /// `record`, is vocabulary documentation rather than a use (owner
+    /// decision 2026-12-03, #2352): Lean shows, with fresh data, that the
+    /// statement's type does not reach the sense's declaration, and no
+    /// parameter tag of the sense sits on that declaration. Without fresh
+    /// data for the statement, or for a sense without a declaration, the
+    /// link is a use (the rule before the decision); nothing is guessed.
+    pub(crate) fn unreached(&self, sense: &str, record: Option<&str>) -> bool {
+        let Some(decl) = record else {
+            return false;
+        };
+        let Some(reach) = self.record_reach.get(decl) else {
+            return false;
+        };
+        let Some(own) = self.declarations.get(sense) else {
+            return false;
+        };
+        !reach.reached.contains(own) && !self.tagged.contains(&(sense.to_owned(), decl.to_owned()))
+    }
+
     /// Whether `sense`, linked by a record whose Lean declaration is
     /// `record` together with `senses`, is only an unfolding of another of
     /// them (#2212). Lean must show that the record's type states an including
@@ -301,7 +325,10 @@ impl SenseIndex {
     /// without that data (an argument, a statement without fresh data) no
     /// sense is set aside.
     fn derived(&self, sense: &str, senses: &BTreeSet<String>, record: Option<&str>) -> bool {
-        let Some((direct, positive)) = record.and_then(|decl| self.record_reach.get(decl)) else {
+        let Some(inclusions::Reach {
+            direct, positive, ..
+        }) = record.and_then(|decl| self.record_reach.get(decl))
+        else {
             return false;
         };
         let Some(own) = self.declarations.get(sense) else {
@@ -386,6 +413,16 @@ pub(crate) fn sense_index_activating<'a>(
             }
             if known.is_none() {
                 if !retired || activate == Some(entry.id.as_str()) {
+                    for tag in sense
+                        .get("lean_parameters")
+                        .and_then(Value::as_array)
+                        .into_iter()
+                        .flatten()
+                    {
+                        if let Some(decl) = tag.get("declaration").and_then(Value::as_str) {
+                            index.tagged.insert((entry.id.clone(), decl.to_owned()));
+                        }
+                    }
                     index
                         .by_definition
                         .entry(entry.definition_id.clone())
@@ -485,6 +522,15 @@ pub(crate) fn argument_linked_term_senses(
 
 /// The senses an argument uses, by term label: what the mixing rule judges.
 ///
+/// Used senses (owner decision 2026-12-03, #2352): a statement uses a linked
+/// sense only when Lean shows that its type reaches the sense's declaration
+/// (`reached`: direct occurrence or through the values of the sense
+/// constants it states, any position), or a parameter tag of the sense sits
+/// on the statement's declaration ([`SenseIndex::unreached`]); other links
+/// document vocabulary. A statement without fresh data uses every sense it
+/// links. The argument record's own links count only for senses some
+/// statement uses.
+///
 /// Definitional inclusion (#2212): a statement that links a sense A whose
 /// declaration reaches the declaration of another sense B of the term, and
 /// whose own Lean type states A outside negative positions but not B, links
@@ -500,14 +546,23 @@ pub(crate) fn argument_term_senses(
     index: &SenseIndex,
 ) -> BTreeMap<String, BTreeSet<String>> {
     let mut used: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
-    for (record, definitions) in sense_records(argument, statements) {
+    // The first record is the argument itself: its own links count only for
+    // senses some statement uses, so they add nothing to the statements'.
+    for (record, definitions) in sense_records(argument, statements).into_iter().skip(1) {
         for (term, senses) in record_term_senses(&definitions, index) {
+            // A statement uses a linked sense it reaches (or links without
+            // data), unless it is only the unfolding of another linked
+            // sense (#2212).
             let own = senses
                 .iter()
-                .filter(|sense| !index.derived(sense, &senses, record))
+                .filter(|sense| {
+                    !index.unreached(sense, record) && !index.derived(sense, &senses, record)
+                })
                 .cloned()
                 .collect::<Vec<_>>();
-            used.entry(term).or_default().extend(own);
+            if !own.is_empty() {
+                used.entry(term).or_default().extend(own);
+            }
         }
     }
     used
@@ -1559,6 +1614,104 @@ mod tests {
             [entry("NEW", "U", "u1"), entry("NEW", "U", "u2")].into();
         let (_, transfers) = split_transfers(added, &head, &base, &needed, &[supersession("NEW")]);
         assert!(transfers.is_empty());
+    }
+
+    /// One term with senses s1 (declaration N.A) and s2 (N.B); a statement
+    /// `stmt` (declaration N.stmt) and argument `arg` linking both.
+    fn two_sense_fixture(tags: Value) -> (SenseIndex, Entry, Entry) {
+        let disambiguation = Entry {
+            path: "corpus/disambiguations/t.json".into(),
+            fields: json!({"id": "d", "term_label": "T", "senses": [
+                {"id": "s1", "label": "T_1", "definition_id": "D1", "lean_declaration": "N.A",
+                 "lean_parameters": tags},
+                {"id": "s2", "label": "T_2", "definition_id": "D2", "lean_declaration": "N.B"}]})
+            .as_object()
+            .unwrap()
+            .clone(),
+        };
+        let mut index = sense_index([&disambiguation]).unwrap();
+        index.declarations = [("s1", "N.A"), ("s2", "N.B")]
+            .map(|(s, d)| (s.to_owned(), d.to_owned()))
+            .into();
+        let statement = Entry {
+            path: "corpus/statements/s.json".into(),
+            fields:
+                json!({"id": "S", "lean_declaration": "N.stmt", "definition_ids": ["D1", "D2"]})
+                    .as_object()
+                    .unwrap()
+                    .clone(),
+        };
+        let argument = Entry {
+            path: "corpus/arguments/a.json".into(),
+            fields:
+                json!({"id": "A", "conclusion_statement_id": "S", "definition_ids": ["D1", "D2"]})
+                    .as_object()
+                    .unwrap()
+                    .clone(),
+        };
+        (index, statement, argument)
+    }
+
+    fn used_of(index: &SenseIndex, statement: &Entry, argument: &Entry) -> Vec<String> {
+        let statements: HashMap<&str, &Record> = [("S", &statement.fields)].into();
+        argument_term_senses(&argument.fields, &statements, index)
+            .get("T")
+            .map(|senses| senses.iter().cloned().collect())
+            .unwrap_or_default()
+    }
+
+    fn reach(reached: &[&str]) -> inclusions::Reach {
+        let set = |names: &[&str]| names.iter().map(|n| (*n).to_owned()).collect();
+        inclusions::Reach {
+            direct: set(reached),
+            positive: set(reached),
+            reached: set(reached),
+        }
+    }
+
+    #[test]
+    fn a_linked_sense_is_used_only_when_its_declaration_is_reached() {
+        let (mut index, statement, argument) = two_sense_fixture(json!([]));
+        // Fresh data: the type reaches N.A only, so s2 documents vocabulary
+        // and the argument (whose own link to s2 adds nothing) uses s1 alone.
+        index.record_reach.insert("N.stmt".into(), reach(&["N.A"]));
+        assert_eq!(used_of(&index, &statement, &argument), vec!["s1"]);
+        // Reaching both: both are used, so the argument mixes.
+        index
+            .record_reach
+            .insert("N.stmt".into(), reach(&["N.A", "N.B"]));
+        assert_eq!(used_of(&index, &statement, &argument), vec!["s1", "s2"]);
+        // Reaching neither: no use at all.
+        index.record_reach.insert("N.stmt".into(), reach(&[]));
+        assert!(used_of(&index, &statement, &argument).is_empty());
+    }
+
+    #[test]
+    fn missing_or_stale_data_keeps_every_link_a_use() {
+        // No entry for the statement (missing, or dropped as stale by
+        // `inclusions::load`): the rule before the decision applies.
+        let (index, statement, argument) = two_sense_fixture(json!([]));
+        assert_eq!(used_of(&index, &statement, &argument), vec!["s1", "s2"]);
+        // A sense without a declaration is never judged unreached.
+        let (mut index, statement, argument) = two_sense_fixture(json!([]));
+        index.declarations.remove("s2");
+        index.record_reach.insert("N.stmt".into(), reach(&["N.A"]));
+        assert_eq!(used_of(&index, &statement, &argument), vec!["s1", "s2"]);
+    }
+
+    #[test]
+    fn a_parameter_tag_on_the_statement_declaration_counts_as_use() {
+        let (mut index, statement, argument) = two_sense_fixture(json!([
+            {"declaration": "N.stmt", "parameter": "R"}
+        ]));
+        index.record_reach.insert("N.stmt".into(), reach(&["N.B"]));
+        assert_eq!(used_of(&index, &statement, &argument), vec!["s1", "s2"]);
+        // A tag on another declaration does not.
+        let (mut index, statement, argument) = two_sense_fixture(json!([
+            {"declaration": "N.other", "parameter": "R"}
+        ]));
+        index.record_reach.insert("N.stmt".into(), reach(&["N.B"]));
+        assert_eq!(used_of(&index, &statement, &argument), vec!["s2"]);
     }
 
     #[test]
