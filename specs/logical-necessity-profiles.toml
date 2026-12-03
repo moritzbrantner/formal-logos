@@ -23,13 +23,13 @@ definitions = ["3be2906f-9f8e-4dff-b523-41de89c6000d"]
 [[statement]]
 id = "Theory admitted on the selected accessible cone"
 lean = "TheoryOnCone"
-paraphrase = "OPEN admission bridge: every formula selected by the stated theory holds at the selected point and all its accessible successors, equivalently every theory formula is true and Kripke-boxed there. Combined with NECESSARY_15 consequence for the same theory, frame and formula, this licenses selected-interpretation NECESSARY_8 box truth. No frame law or equality of the two senses is assumed."
+paraphrase = "OPEN admission bridge: every formula selected by the stated theory holds at the selected point and all its accessible successors, equivalently every theory formula is true and Kripke-boxed there. Combined with NECESSARY_15 consequence for the same theory, frame and formula, this licenses selected-interpretation NECESSARY_17 box truth (the Holds box clause, FrameNecessaryAt; relinked from NECESSARY_8 in #2277). No frame law or equality of the two senses is assumed."
 definitions = ["699dde60-3c47-4bae-957b-4d696f0e90c3"]
 
 [[statement]]
 id = "Same-bearer existence dictionary for the selected formula"
 lean = "ExistenceDictionary"
-paraphrase = "OPEN dictionary bridge: at every world of the same Ontic frame, the selected formula in the selected valuation holds exactly when the same rigid candidate n exists. Thus selected-interpretation NECESSARY_8 boxing of that formula transfers to NECESSARY_2 box-existence of this same bearer, retaining the identical frame and accessible worlds. This is an explicit assumption, not an identification of arbitrary formula meanings with existence."
+paraphrase = "OPEN dictionary bridge: at every world of the same Ontic frame, the selected formula in the selected valuation holds exactly when the same rigid candidate n exists. Thus selected-interpretation NECESSARY_17 boxing (the Holds box clause, FrameNecessaryAt; relinked from NECESSARY_8 in #2277) of that formula transfers to NECESSARY_2 box-existence of this same bearer, retaining the identical frame and accessible worlds. This is an explicit assumption, not an identification of arbitrary formula meanings with existence."
 definitions = ["699dde60-3c47-4bae-957b-4d696f0e90c3"]
 
 [[statement]]
