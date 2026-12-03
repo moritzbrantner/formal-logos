@@ -1,0 +1,9 @@
+{
+  "id": "2547bfd4-7a05-4ddf-9801-eb63165faeab",
+  "label": "Borrowed region of a fact in a PLG presentation",
+  "term": "borrowed region of a fact",
+  "definition": "BorrowedRegion S a is the set of facts f such that the weak partial ground a ≼ f is derivable from S in PLG: facts that obtain at least partly in virtue of a. It contains a (identity), is closed forward along initial full records (every effect of a record with a member in the region is in it), and, when S is consistent, contains no strict partial ground of a.",
+  "basis": "stipulative",
+  "note": "Analyst formulation for #2316, attribution deferred. Weak partial ground is PLG's ≼, so the region is relative to the selected presentation: a missing sequent in an incomplete presentation is no evidence that a fact does not borrow a. Membership is not numerical identity, efficient causation or temporal posteriority.",
+  "lean_declaration": "TruthCore.Causality.BorrowedFullGround.BorrowedRegion"
+}

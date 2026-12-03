@@ -1,0 +1,32 @@
+{
+  "id": "3a80ca45-13dc-41da-9d47-93c0657bbd77",
+  "label": "Unentered borrowed region excludes NECESSARY_2 self-support",
+  "premise_statement_ids": [
+    "53e14bb5-66e0-48d5-9f1a-60218f49a4ab",
+    "9bf1bb0a-4d20-4bec-9082-666f16b710e6",
+    "9592a1eb-4a0c-4314-8b97-1079d832d65e"
+  ],
+  "conclusion_statement_id": "7ff89ef4-13db-462b-b387-822ed02a2eab",
+  "inference_ids": [
+    "a05103b9-8443-4f5e-b319-4a7a2677cc01"
+  ],
+  "meaning": "At a hypothetical self-edge of a NECESSARY_2 concretum a at v, the presentation derives a strict full ground of a's existence from admissible inputs. By the checked correspondence between PLG strict full grounds and FullSupply through initial full records (strictFull_iff_fullSupply, needing consistency), that existence is then fully supplied from its strict partial grounds; by the first-entry lemma some fact that a's existence weakly grounds is supplied by records using none of those facts, contradicting the no-entry bridge. Hence no such self-edge. Weak cycles, infinite strict descent and self-enabling records elsewhere are not excluded, and any strict full ground from inputs admissible under I v (an autonomous one included) gives an entry and so defeats the no-entry bridge rather than the route's logic.",
+  "term_senses": {
+    "NECESSARY": "7af298fb-a2c4-4239-919b-7685f2e1f67a"
+  },
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "2547bfd4-7a05-4ddf-9801-eb63165faeab",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "e21a82a2-5129-554c-947e-597f22a567ab",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "d6597ec4-b1b1-4477-8ed8-1554d46da675",
+    "debff412-51c1-4ddb-9289-94ef2d039f41"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"
+  ]
+}
