@@ -1,0 +1,43 @@
+{
+ "id": "a73c00e3-8363-4062-b318-c23ce00b5e28",
+ "label": "POTENCY link triage, part 1: rivals, negations and analyses on free InPotency read in POTENCY_2",
+ "date": "2026-12-03",
+ "statement_ids": [
+  "3ea60632-887d-53ff-88a3-b92596d15b8d",
+  "f6003a4c-fc27-5b0a-acf9-97515d131755",
+  "c85e8ef5-3dc4-502d-90f8-da1429e33fd8",
+  "3c0b7bb3-1526-55a9-b71e-0d5fb3148782",
+  "d93acdf0-12aa-5d47-bd75-7df4e3b65204",
+  "86c76b02-e2f7-5db1-87b1-0b025c3e6040",
+  "5c5bd564-13a5-5280-8df2-cf930bfca54f",
+  "09501f9a-6874-5165-8062-6299539b4e95",
+  "d9791d0f-87c3-5ef1-a0a3-5c85a0b43730",
+  "21cb6474-f926-5db0-83b7-985db2521593",
+  "1a93637d-28de-50cc-b1b5-4e50f91cbaed",
+  "af9f3ba5-b409-54f1-89b8-74266be0c671",
+  "c1acdf6c-5e9a-5ce9-b70b-b805061d317a",
+  "6ca87431-3383-58f6-9322-a1f0e8f0396b",
+  "010988b9-346a-5b81-8ad8-98a1c43debeb",
+  "8d4502a7-1f48-4acf-a849-1ddbb561fca3",
+  "c2307406-009c-56ad-ba01-0025eeb27a7d",
+  "4a952b96-be5f-5493-8277-985248151d01",
+  "6b9fedc2-6fea-530b-bc6d-116a5d307a54",
+  "4be9a4ac-699a-5adc-88d4-bbd958fa1576"
+ ],
+ "kind": "reading",
+ "outcome": "succeeded",
+ "summary": "Triage of the statements that link DEF-POTENCY (POTENCY_1, adopted CanBe ∧ ¬InAct) while their Lean declaration takes a free InPotency binder (42 found by scanning signatures; the fork coverage statements 887dea7d and d6b23648 are left alone). Part 1 corrects the rivals, their negations and the analyses that bridge to them. (a) Re-linked to DEF-INDEPENDENT-POTENCY, relabelled POTENCY_2 and tagged (sense _2 lean_parameters, InPotency): the Scotist rival 3ea60632 and its negation f6003a4c; the Megarian boundary statements 86c76b02, 5c5bd564, 09501f9a (their POTENCY_3 over-link dropped: no CanBe in the type); the Night statements d9791d0f, 21cb6474, 1a93637d, af9f3ba5 and the open bridge 6ca87431; the rival c1acdf6c; the Ash'arite rival c2307406 (same Lean body as the Megarian countertuple, derived from it in 7f236407); 010988b9 and 8d4502a7, which share arguments with the Night bridge. No result fills these binders with AdoptedPotency.InPotency (checked by grep; the full bind-check and type-lints confirm). (b) Class 1, analyses: c85e8ef5 (Θ.6) and d93acdf0 (its weak moved-tuple form) keep POTENCY_1 and POTENCY_3 and add POTENCY_2; both are tagged. They are the declared POTENCY_2 bridges in every argument that uses them (premise bridges; conclusion bridges for 804d2c83 and 349e0d34, owner decision 2026-11-08). 3c0b7bb3 adds POTENCY_2 and is the conclusion bridge of 87950cb5; it stays untagged because PotencyPrivation.adoptedEquivalence fills its binder with AdoptedPotency.InPotency. (c) Over-links dropped: 4a952b96 and 6b9fedc2 state MovedIn, MovesIn and InAct only, so their DEF-POTENCY link named no part of the type. Effect: 12 POTENCY allowlist entries removed, none added; frontier unchanged. Scotist finding: read in POTENCY_2 the rival is satisfiable (AristotelianRivalRefutations.Control.Certificate) and is no longer false by definition. Its only recorded refutation, ac0ca8ad, rests on the Θ.6 analysis c85e8ef5 alone. That analysis is an open leaf: its other derivation 804d2c83 uses 3c0b7bb3 and 7c3da33e, and each of those is derived only from c85e8ef5 and the other (87950cb5, 53dedf84), a closed cycle that adds no warrant. The Prima Via non-simultaneity premise c6d6379b closes only through the same leaf. So the refutation is conditional on exactly the analysis the Scotist rejects (with an InAct covering virtual act, DISAMB-IN-ACT). No substantive objection to Θ.6 was added and no new refutation was manufactured.",
+ "blocker": "Part 2 (class 3) is blocked on one shared statement. MovedOnlyAsInPotencyReading 4be9a4ac is bound generically (POTENCY_2) in the Prima Via, Ash'arite and Megarian negation routes (19250dc9, 20734c17, c10beed2 …) but filled with AdoptedPotency.InPotency (POTENCY_1) in the adopted Catholicism routes (db31cea1 and about 14 more). One record cannot carry both. Next test: rewire the adopted routes to the adopted sibling bc4051e9 (TermSenseForks.MovedOnlyAsInAdoptedPotency) if bind-check accepts the defeq hypothesis, or supersede them (decision 2026-12-03-01); then relink 4be9a4ac, 6948dde0, 8f183538, 0628359b and the other source readings (3c9d683b, 631e014f, 6e8942c8, 753269b3, 8bfc4ab7, 6884dcfd, ed993287, e2f8ffd6, f03798ba, 4f75d58e, f80a0209, aec71162, 812b52b3, 609af310, a12e77b7, 8a1d7012, 5208da50, 138a151b, ebccb272) to POTENCY_2. New adopted siblings were not created: no argument would use them, and an unconnected statement fails the connectivity gate. Also left listed: DISAMB-POTENCY sense _3's lean_declaration (the Θ.6 reading, not TermSenseForks.CapacityPotency; a declaration-only re-point changes what c85e8ef5 states, so it needs its own ratchet review); sense _2 naming the MotionModel structure; BEING_1's formal note (P2-c).",
+ "evidence": [
+  "58c37565-01af-5b69-8c28-da708612b717"
+ ],
+ "workers": [
+  {
+   "role": "author",
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "effort": "high",
+   "date": "2026-12-03"
+  }
+ ]
+}

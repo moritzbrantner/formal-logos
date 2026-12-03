@@ -13,20 +13,20 @@ its kind, free of id-like text and at most 100 characters. The list may only shr
 (#1233): CI runs `python3 scripts/label_cleanup.py check --base <base>`. After fixing
 labels, `python3 scripts/label_cleanup.py prune` removes the entries that now pass.
 
-Flagged labels remaining: 9317.
+Flagged labels remaining: 9296.
 
 | flag | count | meaning |
 | --- | ---: | --- |
-| `truncated` | 8963 | the prose was cut to fit the 100-character limit |
+| `truncated` | 8942 | the prose was cut to fit the 100-character limit |
 | `duplicate` | 285 | numbered to stay unique within its kind |
-| `ids-replaced` | 492 | readable-id tokens in the prose were replaced by their words |
-| `from-legacy-id` | 300 | part of the label (an argument's route, or a fallback) came from the old id |
+| `ids-replaced` | 489 | readable-id tokens in the prose were replaced by their words |
+| `from-legacy-id` | 298 | part of the label (an argument's route, or a fallback) came from the old id |
 | `fallback` | 0 | no prose to derive a label from |
 | `untagged-sense` | 203 | a term with several linked senses (or an undeterminable sense) is untagged |
 
 Flagged labels per kind:
 
-- argument: 937
+- argument: 930
 - attempt: 357
 - candidate: 84
 - claim: 1921
@@ -39,4 +39,4 @@ Flagged labels per kind:
 - relation: 532
 - result: 60
 - source: 9
-- statement: 2558
+- statement: 2544

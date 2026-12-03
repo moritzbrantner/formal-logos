@@ -72,6 +72,70 @@
         {
           "declaration": "TruthCore.Causality.WholePowerPerfection.WisdomSelfUnderstanding.SelfCapacityExercisedOrPotent",
           "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.ActPotencyRegress.InActAndPotencyInSameRespectReading",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.AristotelianRivalRefutations.NoActAndPotencyInSameRespect",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Greek.Aristotle.Metaphysics.PotencyIsUnactualizedCapacityReading",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.MegarianMovedPotencyBoundary.Countertuple",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.MegarianMovedPotencyBoundary.MovedPotencyFork",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.MegarianMovedPotencyBoundary.MovedPotencyFails",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.MegarianMovedPotencyBoundary.AnalysisOnMoved",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.NightCosmogony.UnprecededPotencyActualizedReading",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.NightActualizationFork.NightNonpriorOtherActualMover",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.NightActualizationFork.NightActualizationFork",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.NightCosmogony.GenerationFromNightFalse",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.ActPotencyRegress.PotencyPriorToActReading",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.NightCosmogony.ActualMoverIsSimplyPriorReading",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.Round4Revisited.IdlePotencyPosteriorToAct",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.PrimaViaCertificates.ReciprocalCrossRespectMoving",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.ActPotencyRegress.MovedWithoutPotencyReading",
+          "parameter": "InPotency"
         }
       ]
     },

@@ -7,5 +7,5 @@
   "predicate": "refutes",
   "object_kind": "statement",
   "object_id": "3ea60632-887d-53ff-88a3-b92596d15b8d",
-  "note": "Checked conditional contradiction on the same predicates. Its premise, an Aristotelian analysis, is open, so it does not count for closure; it records that the rival must reject that analysis."
+  "note": "Checked conditional contradiction on the same predicates. Its premise, an Aristotelian analysis, is open, so it does not count for closure; it records that the rival must reject that analysis. Reassessed under POTENCY_2 (#2350): the rival now has its own content, and this refutation is the only recorded one. It rests on the Metaphysics IX.6 analysis c85e8ef5 alone, read as the bridge from independent potency to unactualized capacity. That analysis is open: its other derivation (804d2c83, from 3c0b7bb3 and 7c3da33e) belongs to a closed cycle, since 3c0b7bb3 and 7c3da33e are each derived only from c85e8ef5 and the other, so it adds no warrant. The Prima Via non-simultaneity premise c6d6379b, the rival's recorded alternative, closes only through the same open leaf. The refutation is therefore conditional: the Scotist rejects exactly this analysis, read with an InAct that covers virtual act (DISAMB-IN-ACT)."
 }

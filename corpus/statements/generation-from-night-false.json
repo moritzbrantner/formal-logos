@@ -1,17 +1,18 @@
 {
   "id": "af9f3ba5-b409-54f1-89b8-74266be0c671",
-  "label": "The Night cosmogony's bundle does not hold: no being in POTENCY_1 in a respect, to which no being…",
+  "label": "The Night cosmogony's bundle does not hold: no being in POTENCY_2 in a respect, to which no being…",
   "legacy_id": "STMT-GENERATION-FROM-NIGHT-FALSE",
   "paraphrase": "The Night cosmogony's bundle does not hold: no being in potency in a respect, to which no being in act in that respect is simply prior, is being reduced to act in that respect (the negation of STMT-NIGHT-UNPRECEDED-POTENCY-ACTUALIZED). It does not deny the bare rival STMT-POTENCY-PRIOR-TO-ACT: an unpreceded potency that is never actualized is left open.",
   "lean_declaration": "TruthCore.Alternatives.NightCosmogony.GenerationFromNightFalse",
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
   ],
   "disambiguation_ids": [
     "be54be36-3ce8-53f9-8168-50d1114e6c76",
-    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

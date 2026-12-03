@@ -705,12 +705,6 @@
         "57356a7a-ed0a-478f-abfc-2d47dd631135"
       ]
     },
-    "08333363-5a42-50ac-bdcb-c35086fe9271": {
-      "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED": [
-        "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
-        "5252f7f4-95a7-42f3-a420-23770702a0f4"
-      ]
-    },
     "0be06b97-cd1c-5316-ade0-5833ad26b193": {
       "FRAME_CLOCK_SIMULTANEITY_GEOMETRIC_ORDER": [
         "a8dcd7df-e32b-436c-af80-5300091d3a35",
@@ -760,13 +754,6 @@
         "67f033e7-d8b2-4357-8bc1-db61fab15308",
         "bb5407ec-1ea1-421f-83d0-69233673c706",
         "c4eedb41-38b3-4a38-ada8-84aa4e1a4468"
-      ]
-    },
-    "63a8deb7-1819-5ef6-aba8-57a9fefcc3bc": {
-      "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED": [
-        "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
-        "5252f7f4-95a7-42f3-a420-23770702a0f4",
-        "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6"
       ]
     },
     "08dba28f-776e-565d-b579-9ee0cf3c1e8d": {
@@ -2211,12 +2198,6 @@
         "e238e6fa-0dfd-4c67-9a16-4635351b957a"
       ]
     },
-    "349e0d34-a6c8-5cbe-ba33-f0325aacc437": {
-      "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED": [
-        "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
-        "5252f7f4-95a7-42f3-a420-23770702a0f4"
-      ]
-    },
     "06906628-1d20-5b5f-b049-50461ad0fcbc": {
       "NO_NECESSARY_PARTS_ORDINARY_CONTINGENCY_SELECTED": [
         "42fa7368-f177-49f4-81b0-b3f7faa68f86",
@@ -3169,12 +3150,6 @@
         "5252f7f4-95a7-42f3-a420-23770702a0f4"
       ]
     },
-    "d5acffad-e8b6-5bf1-b983-c0b27d86d08c": {
-      "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED": [
-        "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
-        "5252f7f4-95a7-42f3-a420-23770702a0f4"
-      ]
-    },
     "23b6c552-82a6-5991-b804-0e215c3d4483": {
       "SOUL": [
         "196cd566-be31-4d61-8dae-c2374d7276fc",
@@ -3819,18 +3794,6 @@
       "EXPLANATION_GROUNDING": [
         "b4e32f93-1dd3-4123-b454-ede0b3456a77",
         "f13c0990-307c-49fc-8fea-8ff35e9fa68c"
-      ]
-    },
-    "4f65460e-b517-5a7f-8c03-57c5c4303454": {
-      "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED": [
-        "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
-        "5252f7f4-95a7-42f3-a420-23770702a0f4"
-      ]
-    },
-    "cba6df93-a4d1-5c19-8b87-6dbbded760a3": {
-      "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED": [
-        "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
-        "5252f7f4-95a7-42f3-a420-23770702a0f4"
       ]
     },
     "892db443-af2e-5925-9e3d-74b3f6788ac3": {
@@ -4650,24 +4613,6 @@
         "fbd70e35-1f99-4366-90bc-f9610b14d64e"
       ]
     },
-    "d6243bf3-929c-535e-a01c-7fcf1de81686": {
-      "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED": [
-        "5252f7f4-95a7-42f3-a420-23770702a0f4",
-        "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6"
-      ]
-    },
-    "1264644d-e917-52de-84ff-b3999b744a37": {
-      "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED": [
-        "5252f7f4-95a7-42f3-a420-23770702a0f4",
-        "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6"
-      ]
-    },
-    "ac0ca8ad-47ea-5cb6-b114-9b668a60baca": {
-      "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED": [
-        "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
-        "5252f7f4-95a7-42f3-a420-23770702a0f4"
-      ]
-    },
     "19884ae4-3ba5-5d92-98d4-d27808315b16": {
       "BRUTE": [
         "01a699bf-d7cf-4659-a15b-5cf6173e7d4b",
@@ -4701,12 +4646,6 @@
       "WHAT_A_BODY_PERSEVERES": [
         "1e568633-50fe-4187-847a-cba08d4101fb",
         "326470f2-67ab-4bc2-a1a0-f45013c6f765"
-      ]
-    },
-    "c97c86f5-3424-559f-ae6b-bf91562bb856": {
-      "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED": [
-        "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
-        "5252f7f4-95a7-42f3-a420-23770702a0f4"
       ]
     },
     "e3874506-91de-586c-94e3-4b2180706e89": {
@@ -4758,12 +4697,6 @@
       "NATURAL_LIGHT_OF_HUMAN_REASON": [
         "361468f9-1677-44f5-aecf-592a4baeec92",
         "439a2e92-f3f6-4a58-bba6-28de095ee818"
-      ]
-    },
-    "5d8b78ad-55da-5018-bb55-d4a9e59a4e44": {
-      "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED": [
-        "5252f7f4-95a7-42f3-a420-23770702a0f4",
-        "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6"
       ]
     },
     "480e3afc-c9b8-5806-8dec-f532d05464f3": {
@@ -5408,12 +5341,6 @@
       "SUM_AND_FUSION": [
         "443a4d2e-4beb-4880-a2c3-100a8f7beb1b",
         "cf3dcfe7-01e1-4c8f-8106-d8b4bb6c4e99"
-      ]
-    },
-    "804d2c83-cf37-5a1a-8534-13b8fcf5c307": {
-      "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED": [
-        "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
-        "5252f7f4-95a7-42f3-a420-23770702a0f4"
       ]
     },
     "463e2529-1b0b-5ede-8927-525d6a60f845": {

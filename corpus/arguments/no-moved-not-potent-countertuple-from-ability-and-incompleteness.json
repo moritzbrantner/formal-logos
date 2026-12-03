@@ -15,8 +15,8 @@
   "definition_ids": [
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "9f874532-f37e-590b-bec9-a9affb2762ac",
-    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "00ab0133-e353-5a2e-a231-b24a5c85107a",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
   ],
   "disambiguation_ids": [
@@ -26,5 +26,21 @@
   ],
   "strong_version_needed": {
     "c85e8ef5-3dc4-502d-90f8-da1429e33fd8": "The proof uses the right-to-left direction of the IX.6 analysis (able and not actual implies in potency). The weak version STMT-MOVED-TUPLE-POTENCY-HAS-UNACTUALIZED-CAPACITY keeps only the left-to-right direction at moved tuples, which cannot yield potency."
-  }
+  },
+  "sense_bridges": [
+    {
+      "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
+      "from": "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6",
+      "to": "5252f7f4-95a7-42f3-a420-23770702a0f4",
+      "statement_id": "c85e8ef5-3dc4-502d-90f8-da1429e33fd8",
+      "role": "premise"
+    },
+    {
+      "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
+      "from": "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
+      "to": "5252f7f4-95a7-42f3-a420-23770702a0f4",
+      "statement_id": "c85e8ef5-3dc4-502d-90f8-da1429e33fd8",
+      "role": "premise"
+    }
+  ]
 }
