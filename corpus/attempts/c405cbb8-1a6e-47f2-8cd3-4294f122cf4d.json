@@ -1,0 +1,24 @@
+{
+  "id": "c405cbb8-1a6e-47f2-8cd3-4294f122cf4d",
+  "label": "Sense allowlist batch 2: over-link correction across the allowlist (#2352)",
+  "date": "2026-12-03",
+  "statement_ids": [],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Batch 2 of #2352, the #2353 over-link method applied to every allowlisted argument except the senses of NECESSARY*, POTENCY*, GOD* and BEING (#2350, #2239). SenseInclusions run over 1173 statement declarations (full sense-constant set, closure under full reaches). Applied: 1646 links in 654 records less 2 bundle-audited records, split by the first term label of the dropped definition into stacked PRs A-C (#2356), D-L (#2357), M-Z (#2358). Allowlist 754 -> 656 arguments, 1201 -> 971 term uses; 24 terms cleared; frontier-diff no change. Deferred, not dropped: 460 records / 1231 links where the statement (or one of the argument's statements) takes a predicate or Prop binder, since the link may record that binder's sense (candidates for #1784 parameter tags), plus 17 bundle-audited records. Under-links reported, not fixed: 1228 (statement, sense) pairs in 412 statements where the type reaches an unlinked active sense (142 of them in excluded terms); lists in the #2358 comments. Premise-free allowlisted arguments left for a per-case control reading: 233.",
+  "evidence": [
+    "PR-2356",
+    "PR-2357",
+    "PR-2358"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-03",
+      "pr": "PR-2358"
+    }
+  ]
+}
