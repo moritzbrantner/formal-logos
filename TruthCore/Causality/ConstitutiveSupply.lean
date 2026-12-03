@@ -1,19 +1,28 @@
-import TruthCore.Results.Causality.DerivativeJointPower.Solution
-import TruthCore.Explanation.ExplanatoryClosure
-import TruthCore.Causality.ConcreteRootAccess
+module
+
+public import TruthCore.Results.Causality.DerivativeJointPower.Solution
+public import TruthCore.Explanation.ExplanatoryClosure
+public import TruthCore.Causality.ConcreteRootAccess
+public import TruthCore.Causality.BorrowedRegionEntry
 
 /-! # Existential inputs of native exercises and constituted wholes (#1724)
 
-Unregistered candidate, attribution deferred. Elaborated with
-`lake env lean` on 2026-12-02 (no Comparator certificate; not registered);
-see the linked assessment. Uses the same mixed existence/exercise token
+Analyst formulation, attribution deferred. Promoted from the #2317 scratch
+file (`Scratch/q44-borrowed-supply/ConstitutiveSupply.lean`) for reuse by
+#2316; its declarations are ordinary library helpers, not registered results
+(see docs/notes/explanatory-closure-745.md). `noFullSupplyInCut` now follows
+from the general entry lemma of `BorrowedRegionEntry`, and
+`mixedEntryOfFullSupply` is its generalization without the trap condition. Uses the same mixed existence/exercise token
 convention as ExistentialSelfActualization, and the existing Groups,
 FullSupply and RootAccess. No global well-foundedness or temporal order.
 A native exercise may have no productive contributors; its bearer's
 actuality can still be a required enabler. No actual supply or metaphysical
 adequacy follows from this accounting syntax.
 -/
-namespace ConstitutiveSupply
+
+@[expose] public section
+
+namespace TruthCore.Causality.ConstitutiveSupply
 
 open TruthCore.Causality.JointGroups (Groups)
 open TruthCore.Causality.DerivativeJointPower (Supply Trap)
@@ -24,6 +33,8 @@ open TruthCore.Causality.NecessaryRootFork (ActualConcrete ActualRoot)
 open TruthCore.Causality.CogitoNecessaryConcrete (ActualConcreteGround GroundAncestor)
 open TruthCore.Causality.ConcreteRootAccess (RootAccess)
 open TruthCore.Logic (ExcludedMiddle)
+open TruthCore.Causality.BorrowedRegionEntry (Entry noEntryOfTrap noSupplyOfNoEntry entryOfSupply)
+open TruthCore.Causality.ProductiveDeletion (SuppliedStep)
 
 def subject {B E : Type} (bearer : E → B) : Sum B E → B :=
   Sum.elim id bearer
@@ -61,8 +72,9 @@ theorem mixedTrap {B E G : Type} (h : Groups (Sum B E) G)
       have ha : bearer a ∈ D := by simpa [he, subject] using hd
       exact ⟨Sum.inl (bearer a), hAct g a hg he, ha⟩
 
-/-- Consequence of the existing trap theorem, not an independent foundation
-axiom. The cut may contain arbitrary cycles or infinitely many bearers. -/
+/-- Consequence of the trap condition through the general entry lemma (a
+trap has no independent entry), not an independent foundation axiom. The cut
+may contain arbitrary cycles or infinitely many bearers. -/
 theorem noFullSupplyInCut {B E G : Type} (h : Groups (Sum B E) G)
     (Stop : Sum B E → Prop) (bearer : E → B) (D : Set B)
     (hStop : ∀ t, subject bearer t ∈ D → ¬ Stop t)
@@ -72,8 +84,20 @@ theorem noFullSupplyInCut {B E G : Type} (h : Groups (Sum B E) G)
       Sum.inl (bearer a) ∈ h.members g)
     (x : B) (hx : x ∈ D) :
     ¬ FullSupply h Stop (.inl x) :=
-  trap_obstruction (allMembers h) Stop (mixedCut bearer D)
-    (mixedTrap h Stop bearer D hStop hExist hAct) (.inl x) hx
+  noSupplyOfNoEntry (allMembers h) Stop (mixedCut bearer D)
+    (noEntryOfTrap _ _ _ (mixedTrap h Stop bearer D hStop hExist hAct)) (.inl x) hx
+
+/-- Generalization without the trap condition: if a bearer of the receiving
+region `D` has full supply, some token whose subject is in `D` (an existence
+or an exercise token) is fully supplied by records consuming no token of the
+region, and reaches the bearer's existence token along supported steps. No
+stop, existence-alternative or own-bearer hypothesis is needed. -/
+theorem mixedEntryOfFullSupply {B E G : Type} (h : Groups (Sum B E) G)
+    (Stop : Sum B E → Prop) (bearer : E → B) (D : Set B)
+    (x : B) (hx : x ∈ D) (hs : FullSupply h Stop (.inl x)) :
+    ∃ t, Entry (allMembers h) Stop (mixedCut bearer D) t ∧
+      Relation.ReflTransGen (SuppliedStep (allMembers h) Stop) t (.inl x) :=
+  entryOfSupply (allMembers h) Stop (mixedCut bearer D) hx hs
 
 /-- An admitted existence group has no contributor exercise whose bearer is
 an actual concrete ground of its effect in the selected relation.
@@ -161,4 +185,4 @@ theorem rootAccessOfMappedFullSupply {W B E G : Type} (m : Profile W B) (w : W)
   · exact hr
   · exact (noGiver (hGive g b hg he)).elim
 
-end ConstitutiveSupply
+end TruthCore.Causality.ConstitutiveSupply

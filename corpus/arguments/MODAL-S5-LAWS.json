@@ -1,6 +1,6 @@
 {
   "id": "a8fa4489-95c5-5a29-b2c6-d40deadd030e",
-  "label": "In every S5 frame, full-predicate actual, possible and necessary MC coincide at the root",
+  "label": "In every S5 frame, full-predicate actual, possible and NECESSARY_17 MC coincide at the root",
   "legacy_id": "MODAL-S5-LAWS",
   "premise_statement_ids": [],
   "conclusion_statement_id": "1f21c751-c8eb-570e-8359-b139fe4fbcff",

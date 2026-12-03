@@ -1,0 +1,13 @@
+{
+  "id": "53e14bb5-66e0-48d5-9f1a-60218f49a4ab",
+  "label": "Selected PLG fact presentations are consistent at every world",
+  "paraphrase": "OPEN analyst premise, attribution deferred: for every world v, the selected presentation S v of initial ground sequents over the mixed positive/essential/other fact labels is PLG-consistent (some sequent is not derivable from it in Fine's PLG). Through PLG's rules this includes Non-Circularity (no fact is a derivable strict partial ground of itself) together with mixed transitivity, which is exactly what self-grounding and causa-sui positions dispute. It is a property of the specified presentations, not an axiom that all actual explanation is consistent or that the presentation is complete or faithful.",
+  "lean_declaration": "TruthCore.Causality.BorrowedFullGround.PresentationsConsistent",
+  "definition_ids": [
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "e21a82a2-5129-554c-947e-597f22a567ab"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ]
+}

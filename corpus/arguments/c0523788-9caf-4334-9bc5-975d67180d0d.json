@@ -1,0 +1,30 @@
+{
+  "id": "c0523788-9caf-4334-9bc5-975d67180d0d",
+  "label": "Borrowed strict source excludes NECESSARY_2 self-support",
+  "premise_statement_ids": [
+    "53e14bb5-66e0-48d5-9f1a-60218f49a4ab",
+    "f5d8fdb2-a053-4943-bce9-88d823140ccf",
+    "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e"
+  ],
+  "conclusion_statement_id": "7ff89ef4-13db-462b-b387-822ed02a2eab",
+  "inference_ids": [
+    "15d6f7d4-7c37-48e1-8028-6309e6d8e5a7"
+  ],
+  "meaning": "At a hypothetical self-edge of a NECESSARY_2 concretum a at v, the selected source fact strictly grounds a's positive existence and that existence weakly grounds the source, so PLG's (≼/≺) transitivity derives a strict partial self-ground of a's existence, which no consistent presentation derives (strictIrrefl). Hence no such self-edge. The selected relation is not identified with ground; the two bridges carry the passage and stay OPEN. No well-foundedness, ban on weak cycles or modal deletion of a necessary being is used.",
+  "term_senses": {
+    "NECESSARY": "7af298fb-a2c4-4239-919b-7685f2e1f67a"
+  },
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "e21a82a2-5129-554c-947e-597f22a567ab",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "5d9a94e0-d64b-53ca-b9cc-504735060e0a",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"
+  ]
+}

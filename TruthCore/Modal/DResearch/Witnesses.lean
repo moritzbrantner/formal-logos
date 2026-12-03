@@ -9,6 +9,7 @@ namespace TruthCore.Modal.DResearch
 open TruthCore.Modal.ResearchFixture
 open TruthCore.Modal.ResearchFinite (Model eval witnesses counterexamples)
 open TruthCore.Isabelle.AFP.GoedelGod (Box Dia)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 open TruthCore.Modern.Hume.Conceivability (Contingent)
 
 inductive PocketWorld where
@@ -110,7 +111,7 @@ def PocketChecks : Prop :=
   MC pocket.frame allPredicates 1 ∧ MC pocket.frame allPredicates 4 ∧
   ¬ MC pocket.frame allPredicates 0 ∧
   Dia pocket.frame (MC pocket.frame allPredicates) 0 ∧
-  ¬ Box pocket.frame (MC pocket.frame allPredicates) 0 ∧
+  ¬ FrameNecessaryAt pocket.frame (MC pocket.frame allPredicates) 0 ∧
   Contingent pocket.frame (fun w => w = 1) 0 ∧
   Dia pocket.frame (fun w => w = 1) 0 ∧ (0 : PocketWorld) ≠ 1 ∧
   (pocket.frame.access 2 3 ∧ pocket.frame.access 3 2) ∧
@@ -128,7 +129,7 @@ def ForkChecks : Prop :=
   MC fork.frame allPredicates 1 ∧ MC fork.frame allPredicates 2 ∧
   ¬ MC fork.frame allPredicates 0 ∧
   Dia fork.frame (MC fork.frame allPredicates) 0 ∧
-  Box fork.frame (MC fork.frame allPredicates) 0 ∧
+  FrameNecessaryAt fork.frame (MC fork.frame allPredicates) 0 ∧
   Contingent fork.frame (fun w => w = 1) 0 ∧
   Dia fork.frame (fun w => w = 1) 0 ∧ (0 : ForkWorld) ≠ 1 ∧
   witnesses fork 0 (.atom ()) = [1] ∧

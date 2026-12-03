@@ -1,11 +1,12 @@
 {
   "id": "f7fb2fbe-02f1-46fb-b63f-c1e99ac89ea9",
-  "label": "KTB necessary-root node holds exactly when the T node holds and the frame is symmetric",
+  "label": "KTB root node of NECESSARY_17 box-existence is exactly the T node with symmetric access",
   "paraphrase": "For every world type, signature, profile, world w and relation CN: the necessary-being node in frame class KTB (reflexive and symmetric frame) holds if and only if the node in frame class KT (reflexive frame) holds and the route's frame is symmetric.",
   "lean_declaration": "TruthCore.Logic.Strength.NecessaryFrames.BOverTExact",
   "definition_ids": [
     "f8948e28-b13a-5244-95f1-41a05cd4fff2",
-    "f830795a-b5d8-5f9f-800d-2f3d1f443a0a"
+    "f830795a-b5d8-5f9f-800d-2f3d1f443a0a",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25"
   ],
   "disambiguation_ids": [
     "83264cf5-01fe-52fc-9a00-eeb024f6496e"

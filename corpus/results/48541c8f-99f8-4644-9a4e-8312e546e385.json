@@ -1,0 +1,11 @@
+{
+  "id": "48541c8f-99f8-4644-9a4e-8312e546e385",
+  "label": "Borrowed full-ground matched controls verified",
+  "argument_id": "8dd80f32-89fa-4cc0-b105-84585d9cb88b",
+  "challenge_module": "TruthCore.Results.Causality.BorrowedFullGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.BorrowedFullGround.Solution",
+  "theorem": "TruthCore.Results.Causality.BorrowedFullGround.controls",
+  "comparator_config": "results/48541c8f-99f8-4644-9a4e-8312e546e385/comparator.json",
+  "status": "solution-present",
+  "description": "Consistency of each finite presentation is certified by an explicit rank (holdsAtRank_of_derivable); non-derivability of a strict full ground is shown through the full-supply correspondence and a trap or the absence of an independent entry; the repaired derivations are explicit cuts. These are formal interpretations of uninterpreted labels, not metaphysical models."
+}

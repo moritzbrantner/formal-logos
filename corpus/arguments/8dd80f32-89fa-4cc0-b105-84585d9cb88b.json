@@ -1,0 +1,19 @@
+{
+  "id": "8dd80f32-89fa-4cc0-b105-84585d9cb88b",
+  "label": "Borrowed full-ground matched controls verified",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "4cb67f2f-70cb-4e2b-9bf0-c066f588a81a",
+  "inference_ids": [
+    "f5b0f5b9-6eec-4156-8590-b6b827a2c5ea"
+  ],
+  "meaning": "Consistency of each finite presentation is certified by an explicit rank (holdsAtRank_of_derivable); non-derivability of a strict full ground is shown through the full-supply correspondence and a trap or the absence of an independent entry; the repaired derivations are explicit cuts. These are formal interpretations of uninterpreted labels, not metaphysical models.",
+  "definition_ids": [
+    "2547bfd4-7a05-4ddf-9801-eb63165faeab",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "d6597ec4-b1b1-4477-8ed8-1554d46da675",
+    "debff412-51c1-4ddb-9289-94ef2d039f41"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ]
+}

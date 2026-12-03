@@ -45,7 +45,7 @@ id = "STMT-ROUTE-POSS-COLLAPSED"
 label = "Rival: modal collapse holds at some world accessible from the route's world"
 lean = "RoutePossiblyCollapsedAt"
 paraphrase = "Rival (possible collapse, the premise of collapse-propagation arguments), analyst formulation: full modal collapse (MC F allPredicates) holds at some world accessible from w on the route's frame. In K and KT it is compatible with an actual contingent being (CONTINGENT-NODE-CONTROLS, step and false-le-true frames); it is a rival of the contingency node on the KTB and S5 readings of NECESSARY_2."
-definitions = ["DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-KANT-ONTOLOGICAL-MODEL", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
 disambiguations = ["DISAMB-NECESSARY", "DISAMB-MODAL-K-COLLAPSE-MODES"]
 
 [[statement]]
@@ -85,7 +85,7 @@ id = "STMT-ROUTE-NOT-POSS-COLLAPSED"
 label = "Modal collapse holds at no world accessible from the route's world"
 lean = "RouteNotPossiblyCollapsedAt"
 paraphrase = "Negation of STMT-ROUTE-POSS-COLLAPSED: full modal collapse holds at no world accessible from w on the route's frame."
-definitions = ["DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-MODAL-FIXTURE-MC", "DEF-MODAL-FIXTURE-FRAME", "DEF-KANT-ONTOLOGICAL-MODEL", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
 disambiguations = ["DISAMB-NECESSARY", "DISAMB-MODAL-K-COLLAPSE-MODES"]
 
 [[statement]]

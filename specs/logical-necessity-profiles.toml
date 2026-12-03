@@ -23,13 +23,13 @@ definitions = ["3be2906f-9f8e-4dff-b523-41de89c6000d"]
 [[statement]]
 id = "Theory admitted on the selected accessible cone"
 lean = "TheoryOnCone"
-paraphrase = "OPEN admission bridge: every formula selected by the stated theory holds at the selected point and all its accessible successors, equivalently every theory formula is true and Kripke-boxed there. Combined with NECESSARY_15 consequence for the same theory, frame and formula, this licenses selected-interpretation NECESSARY_8 box truth. No frame law or equality of the two senses is assumed."
+paraphrase = "OPEN admission bridge: every formula selected by the stated theory holds at the selected point and all its accessible successors, equivalently every theory formula is true and Kripke-boxed there. Combined with NECESSARY_15 consequence for the same theory, frame and formula, this licenses selected-interpretation NECESSARY_17 box truth (the Holds box clause, FrameNecessaryAt; relinked from NECESSARY_8 in #2277). No frame law or equality of the two senses is assumed."
 definitions = ["699dde60-3c47-4bae-957b-4d696f0e90c3"]
 
 [[statement]]
 id = "Same-bearer existence dictionary for the selected formula"
 lean = "ExistenceDictionary"
-paraphrase = "OPEN dictionary bridge: at every world of the same Ontic frame, the selected formula in the selected valuation holds exactly when the same rigid candidate n exists. Thus selected-interpretation NECESSARY_8 boxing of that formula transfers to NECESSARY_2 box-existence of this same bearer, retaining the identical frame and accessible worlds. This is an explicit assumption, not an identification of arbitrary formula meanings with existence."
+paraphrase = "OPEN dictionary bridge: at every world of the same Ontic frame, the selected formula in the selected valuation holds exactly when the same rigid candidate n exists. Thus selected-interpretation NECESSARY_17 boxing (the Holds box clause, FrameNecessaryAt; relinked from NECESSARY_8 in #2277) of that formula transfers to NECESSARY_2 box-existence of this same bearer, retaining the identical frame and accessible worlds. This is an explicit assumption, not an identification of arbitrary formula meanings with existence."
 definitions = ["699dde60-3c47-4bae-957b-4d696f0e90c3"]
 
 [[statement]]
@@ -41,8 +41,8 @@ definitions = ["699dde60-3c47-4bae-957b-4d696f0e90c3", "DEF-ACTUAL-ROOT", "DEF-G
 [[statement]]
 id = "Selected formula true and boxed in its interpretation"
 lean = "TrueAndBox"
-paraphrase = "The same formula holds at the selected world and every accessible world in one fixed frame and valuation. Its box clause uses NECESSARY_8 as the raw Kripke Box operator applied to v maps to Holds F V v phi; no KB symmetry, domain, comprehension or classical-host commitment is inherited."
-definitions = ["699dde60-3c47-4bae-957b-4d696f0e90c3", "DEF-QML-KB-NECESSITY"]
+paraphrase = "The same formula holds at the selected world and every accessible world in one fixed frame and valuation. Its box clause is the frame box NECESSARY_17 (the box clause of Holds, FrameNecessaryAt of v maps to Holds F V v phi; same value as the raw Box of NECESSARY_8 by goedelBox_iff, relinked from NECESSARY_8 in #2277); no KB symmetry, domain, comprehension or classical-host commitment is inherited."
+definitions = ["699dde60-3c47-4bae-957b-4d696f0e90c3", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
 
 [[statement]]
 id = "Joint model for the stated local theory"
@@ -91,8 +91,8 @@ senses = {NECESSARY = "NECESSARY_15"}
 premises = ["Stated-theory consequence of the selected formula", "Theory admitted on the selected accessible cone"]
 conclusion = "Selected formula true and boxed in its interpretation"
 rule = "Universal specialization, explicit semantic consequence and finite models"
-meaning = "Apply NECESSARY_15 local consequence at the selected point and every accessible point using the explicit cone admission bridge: every theory formula is true and raw Kripke-boxed there. The derived conclusion gives actual truth and NECESSARY_8 box truth for the same formula. NECESSARY_8 denotes only Box F (fun v => Holds F V v phi) w, definitionally the Holds box clause; none of the sourced KB embedding commitments is imported. Cone admission does not identify theory consequence with unrestricted validity or with box truth in unadmitted interpretations."
-sense_bridges = [{term = "NECESSARY", from = "NECESSARY_15", to = "NECESSARY_8", statement_id = "Theory admitted on the selected accessible cone", role = "premise"}, {term = "NECESSARY", from = "NECESSARY_15", to = "NECESSARY_8", statement_id = "Selected formula true and boxed in its interpretation", role = "conclusion"}]
+meaning = "Apply NECESSARY_15 local consequence at the selected point and every accessible point using the explicit cone admission bridge: every theory formula is true and raw Kripke-boxed there. The derived conclusion gives actual truth and NECESSARY_17 box truth for the same formula. NECESSARY_17 is the frame box, here the Holds box clause FrameNecessaryAt F (fun v => Holds F V v phi) w (relinked from NECESSARY_8, the same value as the raw Box by goedelBox_iff, in #2277); none of the sourced KB embedding commitments is imported. Cone admission does not identify theory consequence with unrestricted validity or with box truth in unadmitted interpretations."
+sense_bridges = [{term = "NECESSARY", from = "NECESSARY_15", to = "NECESSARY_17", statement_id = "Theory admitted on the selected accessible cone", role = "premise"}, {term = "NECESSARY", from = "NECESSARY_15", to = "NECESSARY_17", statement_id = "Selected formula true and boxed in its interpretation", role = "conclusion"}]
 
 [[argument]]
 id = "Joint satisfiability excludes falsum consequence"
@@ -109,8 +109,8 @@ senses = {NECESSARY = "NECESSARY_15"}
 premises = ["Stated-theory consequence of the selected formula", "Theory admitted on the selected accessible cone", "Same-bearer existence dictionary for the selected formula", "Independent root facts of the dictionary bearer"]
 conclusion = "STMT-NECESSARY-ROOT-BOX-K"
 rule = "Universal specialization, explicit semantic consequence and finite models"
-meaning = "Use local consequence at each accessible point, translate the same formula through the explicit dictionary for the same bearer, retain independent RootFacts and introduce that bearer as the box K root. Actual-point theory admission in the chosen cone guard also ensures a joint model; the box part of this proof consumes only the successor conjunct. No actual or divine witness follows from a nonempty carrier. The premise bridges are cone admission NECESSARY_15 to raw same-formula NECESSARY_8 boxing, then the pointwise existence dictionary NECESSARY_8 to NECESSARY_2 for the same bearer. They assert these precise conversion conditions, not any bridge to the Frame carrier misclassified as NECESSARY_11. No premise is discharged."
-sense_bridges = [{term = "NECESSARY", from = "NECESSARY_15", to = "NECESSARY_8", statement_id = "Theory admitted on the selected accessible cone", role = "premise"}, {term = "NECESSARY", from = "NECESSARY_8", to = "NECESSARY_2", statement_id = "Same-bearer existence dictionary for the selected formula", role = "premise"}, {term = "NECESSARY", from = "NECESSARY_15", to = "NECESSARY_2", statement_id = "STMT-NECESSARY-ROOT-BOX-K", role = "conclusion"}]
+meaning = "Use local consequence at each accessible point, translate the same formula through the explicit dictionary for the same bearer, retain independent RootFacts and introduce that bearer as the box K root. Actual-point theory admission in the chosen cone guard also ensures a joint model; the box part of this proof consumes only the successor conjunct. No actual or divine witness follows from a nonempty carrier. The premise bridges are cone admission NECESSARY_15 to same-formula NECESSARY_17 boxing (the frame box of the Holds box clause; relinked from NECESSARY_8 in #2277), then the pointwise existence dictionary NECESSARY_17 to NECESSARY_2 for the same bearer. They assert these precise conversion conditions, not any bridge to the Frame carrier misclassified as NECESSARY_11. No premise is discharged."
+sense_bridges = [{term = "NECESSARY", from = "NECESSARY_15", to = "NECESSARY_17", statement_id = "Theory admitted on the selected accessible cone", role = "premise"}, {term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "Same-bearer existence dictionary for the selected formula", role = "premise"}, {term = "NECESSARY", from = "NECESSARY_15", to = "NECESSARY_2", statement_id = "STMT-NECESSARY-ROOT-BOX-K", role = "conclusion"}]
 
 [[argument]]
 id = "Logical necessity profile controls checked"

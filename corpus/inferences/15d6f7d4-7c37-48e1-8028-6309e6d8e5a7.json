@@ -1,0 +1,14 @@
+{
+  "id": "15d6f7d4-7c37-48e1-8028-6309e6d8e5a7",
+  "label": "Borrowed strict source excludes NECESSARY_2 self-support (inference)",
+  "input_statement_ids": [
+    "53e14bb5-66e0-48d5-9f1a-60218f49a4ab",
+    "f5d8fdb2-a053-4943-bce9-88d823140ccf",
+    "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e"
+  ],
+  "output_statement_id": "7ff89ef4-13db-462b-b387-822ed02a2eab",
+  "rule": "PLG transitivity (weak then strict) and Non-Circularity in a consistent presentation",
+  "meaning": "At a hypothetical self-edge of a NECESSARY_2 concretum a at v, the selected source fact strictly grounds a's positive existence and that existence weakly grounds the source, so PLG's (≼/≺) transitivity derives a strict partial self-ground of a's existence, which no consistent presentation derives (strictIrrefl). Hence no such self-edge. The selected relation is not identified with ground; the two bridges carry the passage and stay OPEN. No well-foundedness, ban on weak cycles or modal deletion of a necessary being is used.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -63,7 +63,7 @@ theorem populationControls : PopulationControls := by
     MostRealUnique MostReal NecessaryConcreteAt NecessaryAt fixture reality
     TruthCore.Case.Catholicism.StageOne.NecessaryIndividual.DeDicto
     TruthCore.Case.Catholicism.StageOne.NecessaryIndividual.alternatingFrame
-    TruthCore.Isabelle.AFP.GoedelGod.Box
+    TruthCore.Modal.FrameBox.FrameNecessaryAt
   simp [Bool.forall_bool]
 
 theorem supportControls : SupportControls := by
@@ -95,7 +95,7 @@ theorem supportControls : SupportControls := by
         UnderivedConcreteProfile, NoExistingSupportAt, NecessaryAt, MostReal,
         fixture, reality, TruthCore.Case.Catholicism.StageOne.NecessaryIndividual.DeDicto,
         TruthCore.Case.Catholicism.StageOne.NecessaryIndividual.alternatingFrame,
-        TruthCore.Isabelle.AFP.GoedelGod.Box]
+        TruthCore.Modal.FrameBox.FrameNecessaryAt]
   · refine ⟨?_, ?_, ?_, ?_, hOther, ?_, ?_, ?_⟩ <;>
       simp [ActualConcreteProfile, NecessaryProfilePopulation, MostRealUnique,
         NecessaryIsMostReal, NecessaryPredecessorLifting, PresentEsseSupport,
@@ -103,6 +103,6 @@ theorem supportControls : SupportControls := by
         NecessaryAt, MostReal, fixture, reality, otherSupport,
         TruthCore.Case.Catholicism.StageOne.NecessaryIndividual.DeDicto,
         TruthCore.Case.Catholicism.StageOne.NecessaryIndividual.alternatingFrame,
-        TruthCore.Isabelle.AFP.GoedelGod.Box, Bool.forall_bool]
+        TruthCore.Modal.FrameBox.FrameNecessaryAt, Bool.forall_bool]
 
 end TruthCore.Results.Causality.ExistenceAccountIntegration

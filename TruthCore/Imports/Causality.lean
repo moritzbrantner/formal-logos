@@ -37,6 +37,8 @@ public import TruthCore.Causality.BearerRegress
 public import TruthCore.Causality.BegunComingToBe
 public import TruthCore.Causality.BegunOrHomogeneousGiving
 public import TruthCore.Causality.BenefitPlanWitness
+public import TruthCore.Causality.BorrowedFullGround
+public import TruthCore.Causality.BorrowedRegionEntry
 public import TruthCore.Causality.BoundedPastResource
 public import TruthCore.Causality.BruteFoundationBoundary
 public import TruthCore.Causality.BruteFoundationDoubling
@@ -74,6 +76,7 @@ public import TruthCore.Causality.ConcurrentGiving
 public import TruthCore.Causality.ConcurrentGivingPriorityBridge
 public import TruthCore.Causality.ConstitutiveConfiguration
 public import TruthCore.Causality.ConstitutiveNatureUniqueness
+public import TruthCore.Causality.ConstitutiveSupply
 public import TruthCore.Causality.ContingencyGrounding
 public import TruthCore.Causality.ContingentAncestry
 public import TruthCore.Causality.ContingentAtomicity

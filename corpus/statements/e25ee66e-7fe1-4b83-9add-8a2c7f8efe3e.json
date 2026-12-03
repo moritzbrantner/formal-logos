@@ -1,0 +1,18 @@
+{
+  "id": "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e",
+  "label": "At a NECESSARY_2 self-edge the bearer's existence weakly grounds the selected source fact",
+  "paraphrase": "OPEN analyst bridge, attribution deferred: at such a self-edge (a concrete candidate necessary relative to w that exists at v and supports itself in the selected relation at v), a's positive existence fact is a derivable weak partial ground of the selected supporting fact source v a in the presentation at v: the supporting fact obtains at least partly in virtue of that very existence. Mere predication of a, existence-conditional content, necessary co-presence or material implication do not establish it.",
+  "lean_declaration": "TruthCore.Causality.BorrowedFullGround.SelfEdgeSourceBorrows",
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "e21a82a2-5129-554c-947e-597f22a567ab"
+  ],
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9",
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ]
+}

@@ -84,9 +84,10 @@ is, is absent at some world accessible from `v`. -/
 def EachConcreteCouldFailAt (m : Profile W B) (v : W) : Prop :=
   ∀ x, ConcretePresence m x v → Dia m.ontic.frame (fun u => ¬ m.ontic.ExistsAt u x) v
 
-/-- S2 throughout the worlds accessible from `w`. -/
+/-- S2 throughout the worlds accessible from `w`: the frame box (NECESSARY_17,
+`FrameNecessaryAt`) of S2 at `w` (#2277; value unchanged). -/
 def EachConcreteCouldFailThroughout (m : Profile W B) (w : W) : Prop :=
-  ∀ v, m.ontic.frame.access w v → EachConcreteCouldFailAt m v
+  FrameBox.FrameNecessaryAt m.ontic.frame (fun v => EachConcreteCouldFailAt m v) w
 
 /-- No newcomer at `u` relative to `v`: every concrete object present at `u` is
 present at `v`. -/
@@ -100,9 +101,10 @@ def SubtractableAt (m : Profile W B) (v : W) : Prop :=
     Dia m.ontic.frame (fun u => ¬ m.ontic.ExistsAt u x) v →
     Dia m.ontic.frame (fun u => ¬ m.ontic.ExistsAt u x ∧ NoNewcomer m v u) v
 
-/-- S3 throughout the worlds accessible from `w`. -/
+/-- S3 throughout the worlds accessible from `w`: the frame box (NECESSARY_17,
+`FrameNecessaryAt`) of S3 at `w` (#2277; value unchanged). -/
 def SubtractableThroughout (m : Profile W B) (w : W) : Prop :=
-  ∀ v, m.ontic.frame.access w v → SubtractableAt m v
+  FrameBox.FrameNecessaryAt m.ontic.frame (fun v => SubtractableAt m v) w
 
 /-- The literal S3 at `v`: the non-existence of a concrete object present at
 `v` does not necessitate the existence of any concrete object absent at `v`

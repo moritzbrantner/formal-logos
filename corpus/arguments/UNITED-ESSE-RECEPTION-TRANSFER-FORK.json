@@ -21,5 +21,14 @@
   ],
   "strong_version_needed": {
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `f.Received s (f.soulOf h) (f.bodyOf h)`; `TruthCore.Causality.EsseReceptionDefinitionFork.FurtherInterpretation f`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
-  }
+  },
+  "sense_bridges": [
+    {
+      "term": "RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE",
+      "from": "2e25535a-ec7f-4bff-b9b4-519a6d18786d",
+      "to": "d2775c6d-664f-42b5-b583-a3580bc8daf7",
+      "statement_id": "b78847ae-bd5c-5b53-bf54-7e93693f2448",
+      "role": "conclusion"
+    }
+  ]
 }

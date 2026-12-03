@@ -257,8 +257,9 @@ from co-actuality.
 
 ### Typed diagnostic and separation
 
-The [scratch candidate](../../Scratch/q44-borrowed-supply/ConstitutiveSupply.lean)
-reuses `DerivativeJointPower.Trap` and its checked `trap_obstruction`.
+The [candidate helpers](../../TruthCore/Causality/ConstitutiveSupply.lean)
+(scratch in #2317, promoted to a library module by #2316; still unregistered)
+reuse `DerivativeJointPower.Trap` and its checked `trap_obstruction`.
 `mixedTrap` lifts a region D of received bearers to the existence and
 exercise tokens belonging to D. Assume no token in the region is a
 legitimate stop, every admitted existence alternative for a member of D
@@ -398,9 +399,15 @@ diagnostics, not proof certificates or metaphysical models; the 65,536-case
 enumeration checks exactly the existence-alternative pattern that the Lean
 `mixedTrap` now proves, so it is only a sanity check. Reproduce with
 `python3 Scratch/q44-borrowed-supply/check_constitutive_supply.py`.
-The unregistered Lean candidate elaborates without errors or `sorry`
-(2026-12-02, `python3 scripts/worker_env.py -- lake env lean Scratch/q44-borrowed-supply/ConstitutiveSupply.lean`;
-the first elaboration needed one repair in `rootOrGap`, where the goal's
-`(allMembers h).effect g` is now restated as `h.effect g` before the case
-split). It stays scratch: no corpus proposition, result registration,
-Comparator certificate or frontier change is claimed. [Attempt](../../corpus/attempts/9126a7a1-b64a-4ce0-8a14-273882243384.json).
+The unregistered Lean candidate elaborated without errors or `sorry`
+(2026-12-02; the first elaboration needed one repair in `rootOrGap`, where the
+goal's `(allMembers h).effect g` is now restated as `h.effect g` before the
+case split). #2316 promoted it unchanged in substance to the library module
+`TruthCore.Causality.ConstitutiveSupply`;
+`noFullSupplyInCut` now follows from the general entry lemma
+(`BorrowedRegionEntry.noEntryOfTrap`, `noSupplyOfNoEntry`), and
+`mixedEntryOfFullSupply` drops the trap condition: a fully supplied bearer of
+the receiving region needs some token of the region supplied without
+consuming any region token. The helpers stay unregistered: no corpus
+proposition, result registration, Comparator certificate or frontier change
+is claimed for them. [Attempt](../../corpus/attempts/9126a7a1-b64a-4ce0-8a14-273882243384.json).

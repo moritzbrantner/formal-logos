@@ -10,6 +10,7 @@ namespace TruthCore.Modal.BResearch
 open TruthCore.Modal.ResearchFixture
 open TruthCore.Modal.ResearchFinite
 open TruthCore.Isabelle.AFP.GoedelGod (MProp Box Dia)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 open TruthCore.Modern.Hume.Conceivability (Contingent)
 
 /-- Local back-edge plus identity expressibility; no global frame axioms. -/
@@ -21,19 +22,19 @@ def Laws : Prop :=
   (∀ (W : Type) (F : Frame W) w,
     Reflexive F → Symmetric F →
       (MC F allPredicates w ↔ Dia F (MC F allPredicates) w) ∧
-      (MC F allPredicates w ↔ Box F (MC F allPredicates) w))
+      (MC F allPredicates w ↔ FrameNecessaryAt F (MC F allPredicates) w))
 
 /-- Necessary and actual full collapse coincide on symmetric frames, even at sinks. -/
 def NecessarySymmetry : Prop :=
   ∀ (W : Type) (F : Frame W) w,
-    Symmetric F → (MC F allPredicates w ↔ Box F (MC F allPredicates) w)
+    Symmetric F → (MC F allPredicates w ↔ FrameNecessaryAt F (MC F allPredicates) w)
 
 /-- Closure assumptions are part of the theorem, not hidden domain defaults. -/
 def LanguagePropagation : Prop :=
   ∀ (W : Type) (F : Frame W) (D : Domain W) w,
     TruthCore.Logic.ExcludedMiddle →
     (∀ P, D P → D (fun x => ¬ P x)) →
-    (∀ P, D P → D (Box F P)) →
+    (∀ P, D P → D (FrameNecessaryAt F P)) →
     Symmetric F → Dia F (MC F D) w → MC F D w
 
 inductive World where
@@ -79,7 +80,7 @@ def Countermodels : Prop :=
   MC chain.frame atomsOnly .left ∧
   Dia chain.frame (MC chain.frame atomsOnly) .middle ∧
   ¬ MC chain.frame atomsOnly .middle ∧
-  (¬ ∀ P, atomsOnly P → atomsOnly (Box chain.frame P)) ∧
+  (¬ ∀ P, atomsOnly P → atomsOnly (FrameNecessaryAt chain.frame P)) ∧
   eval chain .middle (.diamond (.atom ())) = true ∧
   eval chain .middle (.diamond (.neg (.atom ()))) = true ∧
   witnesses chain .middle (.atom ()) = [.left, .middle] ∧
@@ -123,7 +124,7 @@ def DisconnectedScope : Prop :=
   Reflexive separated.frame ∧ Symmetric separated.frame ∧
   MC separated.frame allPredicates .left ∧
   Dia separated.frame (MC separated.frame allPredicates) .left ∧
-  Box separated.frame (MC separated.frame allPredicates) .left ∧
+  FrameNecessaryAt separated.frame (MC separated.frame allPredicates) .left ∧
   (World.left ≠ World.middle) ∧
   (¬ separated.frame.access .left .middle) ∧
   Contingent separated.frame p .middle

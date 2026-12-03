@@ -1,0 +1,11 @@
+{
+  "id": "ec12120e-1495-4100-b723-03f65385efc2",
+  "label": "Unentered borrowed region excludes NECESSARY_2 self-support",
+  "argument_id": "3a80ca45-13dc-41da-9d47-93c0657bbd77",
+  "challenge_module": "TruthCore.Results.Causality.BorrowedFullGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.BorrowedFullGround.Solution",
+  "theorem": "TruthCore.Results.Causality.BorrowedFullGround.selfSupportBanOfBorrowedRegion",
+  "comparator_config": "results/ec12120e-1495-4100-b723-03f65385efc2/comparator.json",
+  "status": "solution-present",
+  "description": "Non-transcription conditional route to 7ff89ef4 through the checked full-ground characterization and entry lemma (the entry lemma's case split is classical, so the standard Mathlib axioms propext, Classical.choice and Quot.sound are used). The complete-ground bridge and the no-entry bridge stay OPEN: the first reads the self-edge as a claimed complete strict account, the second as a borrowing one; an autonomous intrinsic account of the necessary bearer's existence falsifies the second provided its essential fact is admissible under I v, as does any admissible strict full ground. With consistency the no-entry bridge is strictly stronger than excluding every admissible strict full ground and has no more warrant than that exclusion, so the route is a diagnostic giving a structural reason for the exclusion rather than an independent support option. Comparator also checks the general lemmas through this theorem's dependencies; noEntryControl is a checked companion."
+}

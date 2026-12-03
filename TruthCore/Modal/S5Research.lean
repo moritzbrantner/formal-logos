@@ -13,6 +13,7 @@ namespace TruthCore.Modal.S5Research
 open TruthCore.Modal.ResearchFixture
 open TruthCore.Modal.ResearchFinite
 open TruthCore.Isabelle.AFP.GoedelGod (MProp Box Dia)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 open TruthCore.Modern.Hume.Conceivability (Conception StrongBridge Contingent)
 
 /-- Equivalence accessibility, using the existing modal cube's S5 basis. -/
@@ -30,13 +31,13 @@ def ComponentUniform {W : Type} (F : Frame W) (D : Domain W) (w : W) : Prop :=
 def Laws : Prop :=
   (∀ (W : Type) (F : Frame W) w, S5Frame F →
     (MC F allPredicates w ↔ Dia F (MC F allPredicates) w) ∧
-    (MC F allPredicates w ↔ Box F (MC F allPredicates) w)) ∧
+    (MC F allPredicates w ↔ FrameNecessaryAt F (MC F allPredicates) w)) ∧
   (∀ (W : Type) (F : Frame W) w, S5Frame F →
     Dia F (MC F allPredicates) w → ComponentUniform F allPredicates w) ∧
   (∀ (W : Type) (F : Frame W) w, S5Frame F →
     Dia F (MC F allPredicates) w →
     (∀ P : MProp W, Dia F P w ↔ P w) ∧
-    (∀ P : MProp W, P w ↔ Box F P w) ∧
+    (∀ P : MProp W, P w ↔ FrameNecessaryAt F P w) ∧
     (∀ P : MProp W, ¬ Contingent F P w)) ∧
   (∀ (W : Type) (F : Frame W) w, S5Frame F → Universal F →
     Dia F (MC F allPredicates) w → ∀ v, v = w)
@@ -46,7 +47,7 @@ def LanguageLaws : Prop :=
   (∀ (W : Type) (F : Frame W) (D : Domain W) w,
     S5Frame F → TruthCore.Logic.ExcludedMiddle →
     (∀ P, D P → D (fun v => ¬ P v)) → Dia F (MC F D) w →
-    ComponentUniform F D w ∧ MC F D w ∧ Box F (MC F D) w ∧
+    ComponentUniform F D w ∧ MC F D w ∧ FrameNecessaryAt F (MC F D) w ∧
     (∀ P, D P → (Dia F P w ↔ P w)) ∧
     (∀ P, D P → ¬ Contingent F P w)) ∧
   (∀ (W : Type) (F : Frame W) (D : Domain W) w,
@@ -111,7 +112,7 @@ def Countermodels : Prop :=
   S5Frame disconnected.frame ∧
   MC disconnected.frame allPredicates .root ∧
   Dia disconnected.frame (MC disconnected.frame allPredicates) .root ∧
-  Box disconnected.frame (MC disconnected.frame allPredicates) .root ∧
+  FrameNecessaryAt disconnected.frame (MC disconnected.frame allPredicates) .root ∧
   (¬ MC disconnected.frame allPredicates .left) ∧
   (¬ Universal disconnected.frame) ∧
   World.left ≠ World.root ∧
@@ -131,7 +132,7 @@ def Countermodels : Prop :=
   witnessedC (MC singleton.frame allPredicates) () ∧
   (∀ P : MProp Unit, ¬ Contingent singleton.frame P ()) ∧
   MC deadEnd.frame allPredicates () ∧
-  Box deadEnd.frame (MC deadEnd.frame allPredicates) () ∧
+  FrameNecessaryAt deadEnd.frame (MC deadEnd.frame allPredicates) () ∧
   (¬ Dia deadEnd.frame (MC deadEnd.frame allPredicates) ()) ∧
   (¬ S5Frame deadEnd.frame) ∧
   eval pair false (.diamond (.atom ())) = true ∧

@@ -394,6 +394,7 @@ open TruthCore.Causality.EsseCausePriority (DistinctEsseCausePriority)
 open TruthCore.Causality.TermSenseForks (NothingCausesItsOwnBeing)
 open TruthCore.Modern.Hume.Conceivability (Conception StrongBridge)
 open TruthCore.Isabelle.AFP.GoedelGod (Box)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 open TruthCore.Case.Catholicism (IsFirstUnmovedMover)
 open TruthCore.Causality.SubtractionArgument (UnrestrictedRecombinationAt ConcreteCompanionsAt
   PossiblyNoConcrete EachConcreteCouldFailAt)
@@ -494,7 +495,7 @@ def Laws : Prop :=
   (∀ (W B T R : Type) (F : CausalityFrame W B T R) (C : Conception W) (w : W) (n : B),
     TruthCore.Modal.Euclidean F.history.ontic.frame →
     StrongBridge F.history.ontic.frame C w →
-    C (Box F.history.ontic.frame (fun v => F.history.ontic.ExistsAt v n)) w →
+    C (FrameNecessaryAt F.history.ontic.frame (fun v => F.history.ontic.ExistsAt v n)) w →
     C (fun v => ¬ F.history.ontic.ExistsAt v n) w → False) ∧
   (∀ (W B T R P : Type) (F : CausalityFrame W B T R) (w : W) (MovedIn : B → R → Prop)
     (esseOf : B → P) (Received : B → P → Prop) (RP : P → P → Prop) (MF : B → Prop)
@@ -889,7 +890,7 @@ def conceiveAbsence {W : Type} (F : CausalityFrame W Bool Unit Bool) (n : Bool) 
 /-- Conceiving exactly the necessary existence of `n` (extensionally). -/
 def conceiveNecessity {W : Type} (F : CausalityFrame W Bool Unit Bool) (n : Bool) :
     Conception W :=
-  fun P _ => ∀ v, P v ↔ Box F.history.ontic.frame (fun u => F.history.ontic.ExistsAt u n) v
+  fun P _ => ∀ v, P v ↔ FrameNecessaryAt F.history.ontic.frame (fun u => F.history.ontic.ExistsAt u n) v
 
 /-- **conceivabilityOneSided** (#1887 F1): the unrestricted bridge with only
 one of the two conceivings is satisfiable either way. On `primitivistContingent`
@@ -904,13 +905,13 @@ def ConceivabilityOneSided : Prop :=
     conceiveAbsence primitivistContingent true
       (fun v => ¬ primitivistContingent.history.ontic.ExistsAt v true) true ∧
     ¬ conceiveAbsence primitivistContingent true
-      (Box primitivistContingent.history.ontic.frame
+      (FrameNecessaryAt primitivistContingent.history.ontic.frame
         (fun v => primitivistContingent.history.ontic.ExistsAt v true)) true ∧
     ContingentAt primitivistContingent.history.ontic true true) ∧
   (TruthCore.Modal.Euclidean fEverywhere.history.ontic.frame ∧
     StrongBridge fEverywhere.history.ontic.frame (conceiveNecessity fEverywhere true) true ∧
     conceiveNecessity fEverywhere true
-      (Box fEverywhere.history.ontic.frame (fun v => fEverywhere.history.ontic.ExistsAt v true))
+      (FrameNecessaryAt fEverywhere.history.ontic.frame (fun v => fEverywhere.history.ontic.ExistsAt v true))
       true ∧
     ¬ conceiveNecessity fEverywhere true
       (fun v => ¬ fEverywhere.history.ontic.ExistsAt v true) true ∧
@@ -1117,7 +1118,7 @@ def ConceivabilityS4Bundle : Prop :=
   ¬ TruthCore.Modal.Euclidean s4Frame.history.ontic.frame ∧
   StrongBridge s4Frame.history.ontic.frame (conceiveBoth s4Frame true) false ∧
   conceiveBoth s4Frame true
-    (Box s4Frame.history.ontic.frame (fun v => s4Frame.history.ontic.ExistsAt v true)) false ∧
+    (FrameNecessaryAt s4Frame.history.ontic.frame (fun v => s4Frame.history.ontic.ExistsAt v true)) false ∧
   conceiveBoth s4Frame true (fun v => ¬ s4Frame.history.ontic.ExistsAt v true) false
 
 /-- `Pt.a` sees every point; `b` and `c` see only themselves. Reflexive and
@@ -1143,7 +1144,7 @@ def ConceivabilityS4Actual : Prop :=
   s4ActualFrame.history.ontic.ExistsAt .a true ∧
   StrongBridge s4ActualFrame.history.ontic.frame (conceiveBoth s4ActualFrame true) .a ∧
   conceiveBoth s4ActualFrame true
-    (Box s4ActualFrame.history.ontic.frame (fun v => s4ActualFrame.history.ontic.ExistsAt v true))
+    (FrameNecessaryAt s4ActualFrame.history.ontic.frame (fun v => s4ActualFrame.history.ontic.ExistsAt v true))
     .a ∧
   conceiveBoth s4ActualFrame true (fun v => ¬ s4ActualFrame.history.ontic.ExistsAt v true) .a
 

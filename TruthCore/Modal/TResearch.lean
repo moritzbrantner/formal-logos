@@ -12,6 +12,7 @@ open TruthCore.Modal.ResearchFixture
 open TruthCore.Modal.ResearchFinite
 open TruthCore.Modal.KResearch (PossibilityActuality)
 open TruthCore.Isabelle.AFP.GoedelGod (MProp Box Dia)
+open TruthCore.Modal.FrameBox (FrameNecessaryAt)
 open TruthCore.Modern.Hume.Conceivability (Contingent)
 
 def branchingLanguage : Domain Bool := expressible branching.frame branching.valuation
@@ -22,10 +23,10 @@ def branchingP (w : Bool) : Prop := branching.atom w () = true
 def Laws : Prop :=
   (∀ (W : Type) (F : Frame W), Reflexive F → ∀ w,
     (MC F allPredicates w ↔ ∀ v, F.access w v ↔ v = w) ∧
-    (MC F allPredicates w ↔ Box F (MC F allPredicates) w) ∧
+    (MC F allPredicates w ↔ FrameNecessaryAt F (MC F allPredicates) w) ∧
     (MC F allPredicates w → Dia F (MC F allPredicates) w)) ∧
   (∀ (W : Type) (F : Frame W) (D : Domain W), Reflexive F → ∀ w,
-    (Box F (MC F D) w → MC F D w) ∧
+    (FrameNecessaryAt F (MC F D) w → MC F D w) ∧
     (MC F D w → Dia F (MC F D) w))
 
 /-- The independent atom distinguishes the root (false label) and endpoint
@@ -39,8 +40,8 @@ def Branching : Prop :=
   Dia branching.frame (MC branching.frame branchingLanguage) false ∧
   (¬ MC branching.frame allPredicates false) ∧
   (¬ MC branching.frame branchingLanguage false) ∧
-  (¬ Box branching.frame (MC branching.frame allPredicates) false) ∧
-  (¬ Box branching.frame (MC branching.frame branchingLanguage) false) ∧
+  (¬ FrameNecessaryAt branching.frame (MC branching.frame allPredicates) false) ∧
+  (¬ FrameNecessaryAt branching.frame (MC branching.frame branchingLanguage) false) ∧
   Contingent branching.frame branchingP false ∧
   (¬ PossibilityActuality branching.frame allPredicates false) ∧
   (¬ PossibilityActuality branching.frame branchingLanguage false) ∧
@@ -95,8 +96,8 @@ def FrameBoundary : Prop :=
   (¬ Dia chain.frame (MC chain.frame allPredicates) .root) ∧
   (¬ Dia chain.frame (MC chain.frame chainLanguage) .root) ∧
   Dia chain.frame (fun w => Dia chain.frame (MC chain.frame allPredicates) w) .root ∧
-  (¬ Box chain.frame (MC chain.frame allPredicates) .root) ∧
-  (¬ Box chain.frame (MC chain.frame chainLanguage) .root) ∧
+  (¬ FrameNecessaryAt chain.frame (MC chain.frame allPredicates) .root) ∧
+  (¬ FrameNecessaryAt chain.frame (MC chain.frame chainLanguage) .root) ∧
   eval chain .root (.diamond (.atom ())) = false ∧
   eval chain .root (.diamond (.diamond (.atom ()))) = true
 
@@ -109,9 +110,9 @@ def ScopeBoundary : Prop :=
   (∀ w : Bool, MC duplicates.frame (expressible duplicates.frame duplicates.valuation) w) ∧
   (∀ w : Bool, ¬ MC duplicates.frame allPredicates w) ∧
   Dia duplicates.frame (MC duplicates.frame (expressible duplicates.frame duplicates.valuation)) false ∧
-  Box duplicates.frame (MC duplicates.frame (expressible duplicates.frame duplicates.valuation)) false ∧
+  FrameNecessaryAt duplicates.frame (MC duplicates.frame (expressible duplicates.frame duplicates.valuation)) false ∧
   (¬ Dia duplicates.frame (MC duplicates.frame allPredicates) false) ∧
-  (¬ Box duplicates.frame (MC duplicates.frame allPredicates) false) ∧
+  (¬ FrameNecessaryAt duplicates.frame (MC duplicates.frame allPredicates) false) ∧
   PossibilityActuality duplicates.frame (expressible duplicates.frame duplicates.valuation) false ∧
   (¬ PossibilityActuality duplicates.frame allPredicates false) ∧
   (¬ PropositionalExtensionality (expressible duplicates.frame duplicates.valuation)) ∧
