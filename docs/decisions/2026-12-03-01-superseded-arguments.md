@@ -24,11 +24,18 @@ history (neither orphans nor support), and the one-sense-per-argument rule
 skips the superseded argument. `truth check` requires a well-formed marker
 whose reference cites an issue or an existing decision entry, a verified
 superseded argument, a verified successor with the same conclusion statement,
-and no cycle of `by` links. `truth senses ratchet --base` lists every
-supersession since the base with its premise changes and fails when the
-reference does not hold; it permits the successor to take over the
-superseded argument's legacy allowlist entries unchanged (a transfer, listed
-under the supersession), never new ones. A supersession is reviewed like
-allowlist growth and is never progress. The first is `15374d2f`, superseded
+no cycle of `by` links, and no relation still citing the superseded
+argument or its results (relink it to the successor first). `truth senses
+ratchet --base` lists every supersession since the base with its premise
+changes, flags each added premise that no live verified argument derives
+from the superseded argument's premises (a possible strengthening, which
+the `reason` must justify), and fails when the reference does not hold. A
+supersession is reviewed like allowlist growth and is never progress.
+**Allowlist transfer (owner approval, 2026-12-03, on the #2347 semantic
+challenge).** A superseding argument may inherit the superseded argument's
+legacy sense-allowlist entries unchanged: the same term and the same
+senses, with the superseded argument's entry removed and the successor
+actually mixing those senses. The ratchet lists each as a transfer under
+its supersession; any other new entry is still allowlist growth. The first is `15374d2f`, superseded
 by its recomposition with the derived NECESSARY_17 to NECESSARY_2 bridge
 (#2342).

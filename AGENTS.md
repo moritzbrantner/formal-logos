@@ -101,6 +101,8 @@ A verified library answering no question on a root route is not case progress: a
 3. **connected only**: `transcription_closed` carries rule (d) closure to the root but no independent warrant; `transcription_self` and `restates_conclusion` (#2190) contribute at most rule (d) closure; `transcription_open`, `loop_back`, `registration_bare` and `unverified_route` carry no support to the root;
 4. **planned**: placement state `planned` (no key).
 
+A result of a superseded argument (#2342) has no standing: it is history, neither an orphan nor support (`superseded` in `truth orphans`).
+
 Counts are never progress (owner direction, 2026-11-24).
 
 ## Proof-seeking stance
