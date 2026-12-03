@@ -130,7 +130,38 @@ pub fn validate(
     root: &Path,
     arguments: &[(&str, &Record)],
     results: &[&Record],
+    relations: &[(&str, &Record)],
 ) -> Result<(), String> {
+    // A relation that still cites a superseded argument or one of its
+    // results would silently lose that dependency once they leave every
+    // route (a strength order backed by the result, say): relink it first.
+    let mut retired: HashMap<&str, &str> = HashMap::new();
+    for (_, argument) in arguments {
+        if is_superseded(argument) {
+            retired.insert(text(argument, "id"), text(argument, "id"));
+        }
+    }
+    for result in results {
+        let argument = text(result, "argument_id");
+        if retired.contains_key(argument) && !text(result, "id").is_empty() {
+            retired.insert(text(result, "id"), argument);
+        }
+    }
+    if !retired.is_empty() {
+        for (path, relation) in relations {
+            let mut cited = Vec::new();
+            cited_ids(&Value::Object((*relation).clone()), true, &mut cited);
+            if let Some(id) = cited
+                .into_iter()
+                .find(|id| retired.contains_key(id.as_str()))
+            {
+                return Err(format!(
+                    "{path}: cites {id} of argument {}, which is superseded; relink the relation to the superseding argument or its result first (#2342)",
+                    retired[id.as_str()]
+                ));
+            }
+        }
+    }
     let by_id: HashMap<&str, &Record> = arguments
         .iter()
         .map(|(_, argument)| (text(argument, "id"), *argument))
@@ -194,6 +225,22 @@ pub fn validate(
     Ok(())
 }
 
+/// Every string value of `value`, recursively, except a top-level `id`.
+fn cited_ids(value: &Value, top: bool, out: &mut Vec<String>) {
+    match value {
+        Value::String(text) => out.push(text.clone()),
+        Value::Array(items) => items.iter().for_each(|item| cited_ids(item, false, out)),
+        Value::Object(map) => {
+            for (key, item) in map {
+                if !(top && key == "id") {
+                    cited_ids(item, false, out);
+                }
+            }
+        }
+        _ => {}
+    }
+}
+
 /// One supersession, with what changed between the two arguments.
 #[derive(Debug, Serialize, PartialEq)]
 pub struct Supersession {
@@ -210,6 +257,10 @@ pub struct Supersession {
     pub premises_added: Vec<String>,
     /// Premises of the superseded argument the superseding one lacks.
     pub premises_removed: Vec<String>,
+    /// Added premises that no live verified argument derives from premises
+    /// of the superseded argument alone: possible strengthening, flagged
+    /// for review (the `reason` must say why it is acceptable).
+    pub premises_added_underived: Vec<String>,
     /// A problem that makes the supersession unacceptable (set by [`since`]).
     pub problem: Option<String>,
 }
@@ -225,7 +276,7 @@ impl Supersession {
             }
         };
         format!(
-            "superseded argument: {} [{}] by {} [{}] ({}): {}; conclusion {}; premises added: {}; premises removed: {}; results kept as history: {}\n",
+            "superseded argument: {} [{}] by {} [{}] ({}): {}; conclusion {}; premises added: {}; premises removed: {}; premise added (not derived from the superseded premises): {}; results kept as history: {}\n",
             self.label,
             self.argument_id,
             self.by_label,
@@ -235,6 +286,7 @@ impl Supersession {
             self.conclusion_statement_id,
             ids(&self.premises_added),
             ids(&self.premises_removed),
+            ids(&self.premises_added_underived),
             ids(&self.result_ids),
         )
     }
@@ -248,6 +300,21 @@ pub fn list(corpus: &Corpus) -> Vec<Supersession> {
         .map(|argument| (text(argument, "id"), argument))
         .collect();
     let mut results: HashMap<&str, Vec<String>> = HashMap::new();
+    // Conclusion -> premise sets of live verified arguments.
+    let mut derivations: HashMap<&str, Vec<BTreeSet<&str>>> = HashMap::new();
+    let verified: HashSet<&str> = corpus
+        .records("results")
+        .into_iter()
+        .map(|result| text(result, "argument_id"))
+        .collect();
+    for argument in arguments.values() {
+        if verified.contains(text(argument, "id")) && !is_superseded(argument) {
+            derivations
+                .entry(text(argument, "conclusion_statement_id"))
+                .or_default()
+                .push(ids(argument, "premise_statement_ids").into_iter().collect());
+        }
+    }
     for result in corpus.records("results") {
         results
             .entry(text(result, "argument_id"))
@@ -288,6 +355,15 @@ pub fn list(corpus: &Corpus) -> Vec<Supersession> {
                 reason: field("reason"),
                 reference: field("reference"),
                 result_ids,
+                premises_added_underived: target_premises
+                    .difference(&premises)
+                    .filter(|added| {
+                        !derivations
+                            .get(**added)
+                            .is_some_and(|sets| sets.iter().any(|set| set.is_subset(&premises)))
+                    })
+                    .map(|id| (*id).to_owned())
+                    .collect(),
                 premises_added: target_premises
                     .difference(&premises)
                     .map(|id| (*id).to_owned())
@@ -398,7 +474,7 @@ mod tests {
         let run = |arguments: &[Record], results: &[Record]| {
             let pairs: Vec<(&str, &Record)> = arguments.iter().map(|a| ("a.json", a)).collect();
             let results: Vec<&Record> = results.iter().collect();
-            validate(root, &pairs, &results)
+            validate(root, &pairs, &results, &[])
         };
         let old = argument("A", "C", Some("B"));
         let new = argument("B", "C", None);

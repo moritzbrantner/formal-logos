@@ -3416,6 +3416,10 @@ fn validate(
             .iter()
             .map(|result| &result.fields)
             .collect::<Vec<_>>(),
+        &relations
+            .iter()
+            .map(|relation| (relation.path.as_str(), &relation.fields))
+            .collect::<Vec<_>>(),
     )?;
 
     let mut configs: HashMap<String, Obj> = HashMap::new();

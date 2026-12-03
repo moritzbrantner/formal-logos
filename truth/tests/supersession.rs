@@ -277,11 +277,53 @@ fn the_ratchet_lists_a_new_supersession() {
     assert!(
         stdout.contains(&format!(
             "superseded argument: C, from B [{OLD_ID}] by C, from B (2) [{NEW_ID}] (#2342)"
-        )) && stdout.contains(&format!("results kept as history: {OLD_RESULT}")),
+        )) && stdout.contains(&format!("results kept as history: {OLD_RESULT}"))
+            && stdout.contains("premise added (not derived from the superseded premises): none"),
         "{stdout}"
     );
     // Once in the base, it is no longer listed.
     git(&fixture.0, &["commit", "-q", "--allow-empty", "-m", "next"]);
     let again = truth(&fixture.0, &["senses", "ratchet", "--base", "HEAD^"]);
     assert!(!String::from_utf8_lossy(&again.stdout).contains("superseded argument:"));
+}
+
+#[test]
+fn a_relation_citing_a_superseded_result_blocks_the_supersession() {
+    let fixture = fixture("relation");
+    supersede(&fixture.0, marker());
+    passes(&fixture.0);
+    let path = "corpus/relations/01-REL-SUP.json";
+    let mut relation = read(&fixture.0, path);
+    relation["note"] = json!(format!("certified by {OLD_RESULT}"));
+    relation["verification_result_id"] = json!(OLD_RESULT);
+    write(&fixture.0, path, &relation);
+    fails_with(&fixture.0, "which is superseded; relink the relation");
+}
+
+#[test]
+fn the_ratchet_flags_an_added_premise_not_derived_from_the_old_ones() {
+    let fixture = fixture("strengthen");
+    git(&fixture.0, &["init", "-q"]);
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "base"]);
+    supersede(&fixture.0, marker());
+    // The successor ARG-BC gains premise A, which nothing derives from B.
+    let path = "corpus/arguments/01-ARG-BC.json";
+    let mut new = read(&fixture.0, path);
+    new["premise_statement_ids"]
+        .as_array_mut()
+        .unwrap()
+        .push(json!("a8459a54-228d-545e-9e81-bf462fcca7a6"));
+    write(&fixture.0, path, &new);
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "supersede"]);
+    let output = truth(&fixture.0, &["senses", "ratchet", "--base", "HEAD^"]);
+    let stdout = String::from_utf8_lossy(&output.stdout);
+    assert!(
+        stdout.contains(
+            "premise added (not derived from the superseded premises): a8459a54-228d-545e-9e81-bf462fcca7a6"
+        ),
+        "{stdout}{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
 }
