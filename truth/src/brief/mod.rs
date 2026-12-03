@@ -229,7 +229,9 @@ fn argument_entry(inputs: &Inputs, argument: &Record, results: &[&Record]) -> Va
             })
         })
         .collect();
-    let reading = if results.is_empty() {
+    let reading = if crate::supersession::is_superseded(fields) {
+        "superseded (#2342): history, still verified, but no support; only its successor (superseded_by) counts"
+    } else if results.is_empty() {
         "argument record without a verification result: no checked consequence"
     } else if open.is_empty() {
         "verified result whose premises are all established in the frontier"
@@ -249,6 +251,7 @@ fn argument_entry(inputs: &Inputs, argument: &Record, results: &[&Record]) -> Va
         "unestablished_premises": open,
         "results": result_entries,
         "reading": reading,
+        "superseded_by": crate::supersession::superseded_by(fields),
     })
 }
 
@@ -713,6 +716,7 @@ pub fn statement_brief(
                 "label": text(fields, "label"),
                 "conclusion": inputs.reference("statements", text(fields, "conclusion_statement_id")),
                 "verified": !results_of(text(fields, "id")).is_empty(),
+                "superseded_by": crate::supersession::superseded_by(fields),
             }));
         }
     }

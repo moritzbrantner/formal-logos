@@ -327,3 +327,32 @@ fn the_ratchet_flags_an_added_premise_not_derived_from_the_old_ones() {
         String::from_utf8_lossy(&output.stderr)
     );
 }
+
+#[test]
+fn thickness_against_a_base_filters_superseded_arguments_alike() {
+    let fixture = fixture("thickness");
+    supersede(&fixture.0, marker());
+    git(&fixture.0, &["init", "-q"]);
+    git(&fixture.0, &["add", "-A"]);
+    git(&fixture.0, &["commit", "-q", "-m", "superseded"]);
+    // Root C (02-STMT-C), concluded by both ARG-BC and the superseded ARG-BC-OLD.
+    let root = "b5a9b5d5-55b7-52aa-9e52-ef7d46305fc5";
+    let output = Command::new(BINARY)
+        .args(["--json", "--root"])
+        .arg(&fixture.0)
+        .args(["--frontier-root", root, "thickness", "--base", "HEAD"])
+        .output()
+        .unwrap();
+    assert!(
+        output.status.success(),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    let report: Value = serde_json::from_slice(&output.stdout).unwrap();
+    let delta = &report["delta"];
+    // A self-comparison: the base and the head are the same revision, so
+    // the base side must be filtered exactly as the head side.
+    let count = &delta["summary"]["derivation_count"];
+    assert_eq!(count[0], count[1], "{delta}");
+    assert!(!delta.to_string().contains(OLD_ID), "{delta}");
+}

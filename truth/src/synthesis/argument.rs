@@ -151,9 +151,10 @@ pub fn report(
             results.push(result_witness(root, record));
         }
     }
+    // A superseded argument (#2342) is history, not a rule.
     let rules: Vec<_> = corpus
         .records_by_id("arguments")
-        .filter(|(id, _)| backed.contains(id))
+        .filter(|(id, a)| backed.contains(id) && !crate::supersession::is_superseded(&a.fields))
         .map(|(id, a)| {
             let mut inputs = list(&a.fields, "premise_statement_ids");
             inputs.extend(list(&a.fields, "commitment_statement_ids"));

@@ -623,10 +623,13 @@ pub fn revision_thickness(
             .collect()
     };
     let (arguments, results) = (read("arguments")?, read("results")?);
+    // The same live view as `Records::from_corpus` (#2342), so a base and a
+    // head are filtered alike.
+    let live = crate::supersession::live(arguments.iter().collect(), results.iter().collect());
     let records = Records {
         statements: Vec::new(),
-        arguments: arguments.iter().collect(),
-        results: results.iter().collect(),
+        arguments: live.arguments,
+        results: live.results,
         relations: Vec::new(),
         claims: Vec::new(),
         attempts: Vec::new(),
