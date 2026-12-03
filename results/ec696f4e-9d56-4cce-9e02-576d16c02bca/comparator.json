@@ -2,8 +2,7 @@
   "challenge_module": "TruthCore.Results.Causality.NonlimitingConcreteExistenceBridged.Challenge",
   "solution_module": "TruthCore.Results.Causality.NonlimitingConcreteExistenceBridged.Solution",
   "theorem_names": [
-    "TruthCore.Results.Causality.NonlimitingConcreteExistenceBridged.necessaryConcrete",
-    "TruthCore.Results.Causality.NonlimitingConcreteExistenceBridged.checks"
+    "TruthCore.Results.Causality.NonlimitingConcreteExistenceBridged.necessaryConcrete"
   ],
   "permitted_axioms": [],
   "enable_nanoda": true

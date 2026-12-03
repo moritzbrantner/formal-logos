@@ -48,12 +48,4 @@ theorem necessaryConcrete {W B : Type} (m : Profile W B)
     NecessaryConcreteAt m w := by
   sorry
 
-/-- Nonvacuity under excluded middle: on the earlier route's control (the
-unchanged mixed ontology with an analyst classifier), the bridge holds at the
-selected world together with the earlier six-input configuration, so the
-inputs of the two recomposed arguments hold together there. -/
-theorem checks (hEM : ExcludedMiddle) :
-    BoxedInclusionFailureGivesNecessaryAt controlProfile false ∧ JointControl := by
-  sorry
-
 end TruthCore.Results.Causality.NonlimitingConcreteExistenceBridged

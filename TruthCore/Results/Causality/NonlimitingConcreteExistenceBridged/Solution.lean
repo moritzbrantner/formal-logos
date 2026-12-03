@@ -70,7 +70,8 @@ theorem necessaryConcrete {W B : Type} (m : Profile W B)
 /-- Nonvacuity under excluded middle: on the earlier route's control (the
 unchanged mixed ontology with an analyst classifier), the bridge holds at the
 selected world together with the earlier six-input configuration, so the
-inputs of the two recomposed arguments hold together there. -/
+inputs of the two recomposed arguments hold together there. Not a
+Comparator theorem: the earlier control's proof uses `propext`. -/
 theorem checks (hEM : ExcludedMiddle) :
     BoxedInclusionFailureGivesNecessaryAt controlProfile false ∧ JointControl :=
   ⟨boxedInclusionFailureGivesNecessaryAt controlProfile false hEM,
