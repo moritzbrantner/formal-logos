@@ -34,6 +34,8 @@ blocker = "Using it as a premise would need a new Challenge binding MovedIndepen
 
 [[argument]]
 id = "Independent POTENCY_2 is adopted POTENCY_1, from the Metaphysics IX.6 analysis"
+transcription = "single_application"
+description = "Transcription (single_application): the Θ.6 analysis c85e8ef5 restated with AdoptedPotency.InPotency named, InPotency x r ↔ AdoptedPotency.InPotency InAct CanBe x r. It is the cited result for the POTENCY_1/POTENCY_2 sense bridges through c85e8ef5 (weak form) and adds no warrant; independentIsAdoptedControl shows the relation fails without the analysis."
 theorem = "independentIsAdoptedFromAnalysis"
 premises = ["c85e8ef5-3dc4-502d-90f8-da1429e33fd8"]
 conclusion = "Independent POTENCY_2 coincides with adopted POTENCY_1 at every being and respect"
@@ -44,6 +46,8 @@ comparator_theorems = ["independentIsAdoptedControl"]
 
 [[argument]]
 id = "Moved independent POTENCY_2 is adopted POTENCY_1, from the moved-tuple analysis"
+transcription = "single_application"
+description = "Transcription (single_application): the moved-tuple analysis d93acdf0 restated with AdoptedPotency.InPotency named. It is the cited result for the sense bridge through d93acdf0 (weak form) and adds no warrant; movedIndependentIsAdoptedControl shows the relation fails without the analysis."
 theorem = "movedIndependentIsAdoptedFromAnalysisOnMoved"
 premises = ["d93acdf0-12aa-5d47-bd75-7df4e3b65204"]
 conclusion = "On moved things independent POTENCY_2 implies adopted POTENCY_1"
