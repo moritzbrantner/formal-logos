@@ -263,11 +263,12 @@ partial def bind (tags : Array (Name × Name × String)) (strict : Bool)
       -- The ceiling measurement's rule: any same-named binder, or the carrier
       -- `carrierAlignment` chose; never in a normal run.
       let viaAlignment := aligned.any fun a => a.originDecl == o.decl && a.originBinder == o.binder
-      -- By the outer binder's *original* name: `freshUserName` renames a
-      -- second `R` of another type to `R_2`, which a later `R` must still meet.
+      -- By the outer binder's *original* name only: `freshUserName` renames a
+      -- second `R` of another type to `R_2`, which a later `R` must still meet,
+      -- while an authored `R_2` must not meet that generated display name.
       let sameOrigin := o.binder.eraseMacroScopes == n.eraseMacroScopes
       let byCeiling := ceiling.isSome && !authored &&
-        (if aligned.isSome then viaAlignment else (sameName || sameOrigin) && !fallback)
+        (if aligned.isSome then viaAlignment else sameOrigin && !fallback)
       let allowed := if bi.isInstImplicit then xbi.isInstImplicit
         else authored || (fallback && aligned.isNone) || byCeiling
       if allowed then

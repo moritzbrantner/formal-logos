@@ -458,6 +458,16 @@ class DiscoverBindingTest(unittest.TestCase):
             "TruthCore.DiscoverFixtureTarget.CeilBase.R = TruthCore.DiscoverFixturePremise.CeilStep.R",
             outcome["ceiling_identified_by_name"])
 
+    def test_ceiling_never_matches_a_generated_display_name(self):
+        # `CeilCollide.R_2` is authored; the outer `R_2` is the generated display
+        # name of `CeilStep.R`. The ceiling rule compares original names only,
+        # so they stay separate and the goal does not close.
+        outcome = self.ceiling("collide", "CeilCollide")
+        self.assertIsNone(outcome["closed"])
+        self.assertFalse(any("CeilCollide.R_2" in s for s in outcome["ceiling_identified_by_name"]))
+        self.assertIn("TruthCore.DiscoverFixtureTarget.CeilCollide.R_2",
+                      [b["from"] for b in outcome["binders"]])
+
     def test_ceiling_aligns_carriers_through_a_relation_of_the_same_arity(self):
         # `C` aligns with `B` through the earlier *binary* `R` of `CeilStep`,
         # though a unary `R` of the target came first.

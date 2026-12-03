@@ -227,6 +227,10 @@ def CeilBase (B : Type) (R : B → B → Prop) : Prop := ∀ x, R x x
 through an earlier *binary* `R` (the unary one has another arity). -/
 def CeilBaseC (C : Type) (R : C → C → Prop) : Prop := ∀ x, R x x
 
+/-- An *authored* binder named `R_2`, the display name the ceiling gives the
+premises' binary `R`: names it does not share with that binder's original. -/
+def CeilCollide (B : Type) (R_2 : B → B → Prop) : Prop := ∀ x, R_2 x x
+
 /-- Uses `m` whole. -/
 def Whole (W : Type) (m : Prof W) : Prop := m = m
 
