@@ -609,7 +609,10 @@ pub(crate) fn mixing_in<'a>(
     let mut mixing = Vec::new();
     for argument in arguments {
         let fields = &argument.fields;
-        if fields.get("sense_mixing_control") == Some(&Value::Bool(true)) {
+        // A control is exempt; a superseded argument (#2342) no longer counts.
+        if fields.get("sense_mixing_control") == Some(&Value::Bool(true))
+            || crate::supersession::is_superseded(fields)
+        {
             continue;
         }
         let bridges = fields
@@ -689,7 +692,10 @@ pub(crate) fn inclusion_effects_in<'a>(
     };
     for argument in arguments {
         let fields = &argument.fields;
-        if fields.get("sense_mixing_control") == Some(&Value::Bool(true)) {
+        // A control is exempt; a superseded argument (#2342) no longer counts.
+        if fields.get("sense_mixing_control") == Some(&Value::Bool(true))
+            || crate::supersession::is_superseded(fields)
+        {
             continue;
         }
         let bridges = fields
@@ -1112,6 +1118,75 @@ pub struct Ratchet {
     /// Declaration-only re-points since the base and refused redefinitions
     /// (#2297): listed for review, never counted as progress.
     pub repoints: repoints::Repoints,
+    /// Arguments superseded since the base (#2342): listed for review, never
+    /// counted as progress; the ratchet fails when one's reference is bad.
+    pub superseded: Vec<crate::supersession::Supersession>,
+    /// Head entries the base did not have that only carry a superseded
+    /// argument's base entry over to its successor (permitted; listed).
+    pub transfers: Vec<Transfer>,
+}
+
+/// An allowlist entry carried from a superseded argument to the argument
+/// that supersedes it (#2342): the base listed `from`/`term` with exactly
+/// `senses`; `from` is superseded since the base by `to`; the head lists
+/// `to`/`term` with the same senses and the base had no entry for
+/// `to`/`term`. The successor inherits that legacy mixing unchanged; it
+/// adds none. Any other new entry is still an addition.
+#[derive(Debug, Serialize, PartialEq)]
+pub struct Transfer {
+    pub from: String,
+    pub to: String,
+    pub term: String,
+    pub senses: Vec<String>,
+    pub reference: String,
+}
+
+/// Split the head entries the base lacks into permitted transfers and real
+/// additions (see [`Transfer`]).
+pub fn split_transfers(
+    added: Vec<AllowlistEntry>,
+    head: &BTreeSet<AllowlistEntry>,
+    base: &BTreeSet<AllowlistEntry>,
+    superseded: &[crate::supersession::Supersession],
+) -> (Vec<AllowlistEntry>, Vec<Transfer>) {
+    let head_senses = senses_by_argument_term(head);
+    let base_senses = senses_by_argument_term(base);
+    let mut additions = Vec::new();
+    let mut transfers: Vec<Transfer> = Vec::new();
+    for entry in added {
+        let transfer = match entry.as_slice() {
+            [argument, term, _] => {
+                let key = (argument.clone(), term.clone());
+                let now = head_senses.get(&key);
+                superseded
+                    .iter()
+                    .filter(|supersession| supersession.by == *argument)
+                    .find(|supersession| {
+                        !base_senses.contains_key(&key)
+                            && now.is_some()
+                            && base_senses.get(&(supersession.argument_id.clone(), term.clone()))
+                                == now
+                    })
+                    .map(|supersession| Transfer {
+                        from: supersession.argument_id.clone(),
+                        to: argument.clone(),
+                        term: term.clone(),
+                        senses: now.into_iter().flatten().cloned().collect(),
+                        reference: supersession.reference.clone(),
+                    })
+            }
+            _ => None,
+        };
+        match transfer {
+            Some(transfer) => {
+                if !transfers.contains(&transfer) {
+                    transfers.push(transfer);
+                }
+            }
+            None => additions.push(entry),
+        }
+    }
+    (additions, transfers)
 }
 
 /// An allowlist entry renamed by a `duplicate_of` retirement (#2222): the
@@ -1331,6 +1406,7 @@ pub fn ratchet(
     let carriers = crate::definition_status::carrier_retirements(root, corpus)?;
     let newly_retired = newly_retired(root, report, base, &carriers);
     let repoints = repoints::since(root, corpus, &report.mixing, base)?;
+    let superseded = crate::supersession::since(root, corpus, base);
     let shown = std::process::Command::new("git")
         .arg("-C")
         .arg(root)
@@ -1345,6 +1421,8 @@ pub fn ratchet(
             relabels: Vec::new(),
             compared: false,
             repoints,
+            superseded,
+            transfers: Vec::new(),
         });
     }
     let base_data: Value = serde_json::from_slice(&shown.stdout)
@@ -1356,6 +1434,7 @@ pub fn ratchet(
         &base_entries,
         &report.retired,
     );
+    let (added, transfers) = split_transfers(added, &head, &base_entries, &superseded);
     Ok(Ratchet {
         newly_retired,
         stale,
@@ -1363,6 +1442,8 @@ pub fn ratchet(
         relabels,
         compared: true,
         repoints,
+        superseded,
+        transfers,
     })
 }
 
@@ -1394,6 +1475,61 @@ mod tests {
         .collect();
         assert_eq!(entries, expected);
         assert!(allowlist_entries(&json!({}), None).unwrap().is_empty());
+    }
+
+    #[test]
+    fn a_superseded_arguments_entry_may_move_to_its_successor() {
+        let entry = |argument: &str, term: &str, sense: &str| -> AllowlistEntry {
+            vec![argument.into(), term.into(), sense.into()]
+        };
+        let base: BTreeSet<AllowlistEntry> =
+            [entry("OLD", "T", "s1"), entry("OLD", "T", "s2")].into();
+        let head: BTreeSet<AllowlistEntry> = [
+            entry("NEW", "T", "s1"),
+            entry("NEW", "T", "s2"),
+            entry("NEW", "U", "u1"),
+            entry("NEW", "U", "u2"),
+        ]
+        .into();
+        let supersession = |by: &str| crate::supersession::Supersession {
+            argument_id: "OLD".into(),
+            label: String::new(),
+            by: by.into(),
+            by_label: String::new(),
+            conclusion_statement_id: "C".into(),
+            reason: "r".into(),
+            reference: "#2342".into(),
+            result_ids: Vec::new(),
+            premises_added: Vec::new(),
+            premises_removed: Vec::new(),
+            problem: None,
+        };
+        let added: Vec<AllowlistEntry> = head.difference(&base).cloned().collect();
+        let (additions, transfers) =
+            split_transfers(added.clone(), &head, &base, &[supersession("NEW")]);
+        // T moves unchanged; U is new mixing and still an addition.
+        assert_eq!(transfers.len(), 1);
+        assert_eq!(transfers[0].term, "T");
+        assert_eq!(transfers[0].senses, vec!["s1", "s2"]);
+        assert_eq!(
+            additions,
+            vec![entry("NEW", "U", "u1"), entry("NEW", "U", "u2")]
+        );
+        // Another successor gets no transfer.
+        let (additions, transfers) = split_transfers(added, &head, &base, &[supersession("OTHER")]);
+        assert!(transfers.is_empty());
+        assert_eq!(additions.len(), 4);
+        // A changed sense set is not a transfer.
+        let grown: BTreeSet<AllowlistEntry> = [
+            entry("NEW", "T", "s1"),
+            entry("NEW", "T", "s2"),
+            entry("NEW", "T", "s3"),
+        ]
+        .into();
+        let added: Vec<AllowlistEntry> = grown.difference(&base).cloned().collect();
+        let (additions, transfers) = split_transfers(added, &grown, &base, &[supersession("NEW")]);
+        assert!(transfers.is_empty());
+        assert_eq!(additions.len(), 3);
     }
 
     #[test]

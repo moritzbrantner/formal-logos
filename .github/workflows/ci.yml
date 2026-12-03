@@ -140,7 +140,8 @@ jobs:
       # Sense-index legacy allowlists may only shrink (#1233): a PR that adds an
       # entry fails; entries that no longer fail are listed for removal. A sense
       # retired since the base must cite an issue or decision entry (#1376); a
-      # sense uuid never changes its definition (retire and append, #2297).
+      # sense uuid never changes its definition (retire and append, #2297); a
+      # supersession since the base is listed and must cite one too (#2342).
       - name: Ratchet the sense-index allowlists
         if: github.event_name == 'pull_request'
         run: |
@@ -164,6 +165,14 @@ jobs:
               {
                 echo '### Declaration-only sense re-points (#2297; listed for review, not progress)'
                 grep '^re-pointed sense:' "$RUNNER_TEMP/sense-ratchet.txt" | sed 's/^/- /'
+              } >> "$GITHUB_STEP_SUMMARY"
+            fi
+            # A supersession (#2342) removes a verified argument from every
+            # route: listed for review with its premise changes, never progress.
+            if grep -q '^superseded argument:' "$RUNNER_TEMP/sense-ratchet.txt"; then
+              {
+                echo '### Superseded arguments (#2342; listed for review, not progress)'
+                grep -E '^superseded argument:|^  permitted transfer under' "$RUNNER_TEMP/sense-ratchet.txt" | sed 's/^ *//; s/^/- /'
               } >> "$GITHUB_STEP_SUMMARY"
             fi
             target/release/truth lexicon ratchet --base HEAD^1

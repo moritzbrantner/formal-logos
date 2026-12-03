@@ -50,5 +50,10 @@
   ],
   "strong_version_needed": {
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `m.ontic.ExistsAt u c` (in sameIndividual); `TruthCore.Causality.NonlimitingConcreteExistence.PossibleAbsence m c v` (in separate). LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
+  },
+  "superseded": {
+    "by": "83933a50-4d49-4ef8-9761-6dbd3a1b655e",
+    "reason": "Its proof passes from the failure of the NECESSARY_17 boxed inclusion (fb7dac91) to NECESSARY_2 individual necessity through excluded middle, and its frozen theorem has no premise that can carry that passage as a sense bridge. The recomposed argument derives the same conclusion b19ffd92 with the derived bridge 404abf96 (from excluded middle) in place of excluded middle. Superseded 2026-12-03.",
+    "reference": "#2342"
   }
 }

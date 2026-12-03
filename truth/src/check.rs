@@ -3404,6 +3404,20 @@ fn validate(
         }
     }
 
+    // Superseded arguments (#2342): marker shape, reference, a verified
+    // target with the same conclusion, no cycle.
+    crate::supersession::validate(
+        root,
+        &arguments
+            .iter()
+            .map(|argument| (argument.path.as_str(), &argument.fields))
+            .collect::<Vec<_>>(),
+        &results
+            .iter()
+            .map(|result| &result.fields)
+            .collect::<Vec<_>>(),
+    )?;
+
     let mut configs: HashMap<String, Obj> = HashMap::new();
     for result in &results {
         let config = checker.result_config(&result.path, &result.fields, &argument_index)?;
@@ -3772,10 +3786,14 @@ fn trivial_category_warnings(files: &[(Vec<String>, PathBuf)]) -> Vec<(String, u
 }
 
 fn check_warnings(root: &Path, loaded: &Loaded, files: &[(Vec<String>, PathBuf)]) -> Vec<String> {
+    let live = crate::supersession::live(
+        loaded.arguments.iter().map(|r| &r.fields).collect(),
+        loaded.results.iter().map(|r| &r.fields).collect(),
+    );
     let records = thickness::Records {
         statements: loaded.statements.iter().map(|r| &r.fields).collect(),
-        arguments: loaded.arguments.iter().map(|r| &r.fields).collect(),
-        results: loaded.results.iter().map(|r| &r.fields).collect(),
+        arguments: live.arguments,
+        results: live.results,
         relations: loaded.relations.iter().map(|r| &r.fields).collect(),
         claims: loaded.claims.iter().map(|r| &r.fields).collect(),
         attempts: loaded.attempts.iter().map(|r| &r.fields).collect(),
@@ -4719,8 +4737,11 @@ fn validate_argument_sense_fields(
             ));
         }
     }
+    // A superseded argument (#2342) no longer counts on any route, so its
+    // mixing no longer blocks; its frozen theorem is still verified.
+    let superseded = crate::supersession::is_superseded(argument);
     for (term, senses) in &used {
-        if senses.len() < 2 || control || bridged(term, senses, bridges) {
+        if senses.len() < 2 || control || superseded || bridged(term, senses, bridges) {
             continue;
         }
         if allowlist.covers(text(argument, "id"), term, senses) {

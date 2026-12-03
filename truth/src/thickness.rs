@@ -89,11 +89,16 @@ pub struct Records<'a> {
 }
 
 impl<'a> Records<'a> {
+    /// The records route computations read. A superseded argument and its
+    /// results (#2342) are left out: they stay in the corpus as history but
+    /// no longer count on any route ([`crate::supersession`]).
     pub fn from_corpus(corpus: &'a Corpus) -> Self {
+        let live =
+            crate::supersession::live(corpus.records("arguments"), corpus.records("results"));
         Self {
             statements: corpus.records("statements"),
-            arguments: corpus.records("arguments"),
-            results: corpus.records("results"),
+            arguments: live.arguments,
+            results: live.results,
             relations: corpus.records("relations"),
             claims: corpus.records("claims"),
             attempts: corpus.records("attempts"),

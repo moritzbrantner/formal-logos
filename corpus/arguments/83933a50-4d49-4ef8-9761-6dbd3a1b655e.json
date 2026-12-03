@@ -1,0 +1,52 @@
+{
+  "id": "83933a50-4d49-4ef8-9761-6dbd3a1b655e",
+  "label": "NECESSARY_2 concrete individual from nonlimitation and the derived 17-to-2 bridge",
+  "premise_statement_ids": [
+    "95fb2244-dd53-5e3a-9658-4a317078fc9b",
+    "0391e4d0-d998-5dfa-84bb-6b0ca0450938",
+    "fb7dac91-f7cc-560e-95cc-d5cb80201bdc",
+    "404abf96-d2a0-49e4-b340-f8491300d31d",
+    "62b4a40a-919e-5da4-998c-131c386b7361",
+    "2b20b5af-d653-56ba-8001-35903fb3d1ea"
+  ],
+  "conclusion_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "inference_ids": [
+    "0711fabc-b6c5-41ed-b10e-cf528b76a63e"
+  ],
+  "meaning": "Recomposition of 15374d2f (NONLIMITING-CONCRETE-EXISTENCE), which it supersedes (#2342): same conclusion b19ffd92 and the same inputs except that excluded middle ee4ab504 is replaced by the bridge it derives. Phi is concrete-and-present and Q is accessible absence under the SAME Profile Ontic. If the inclusion of Phi in Q were NECESSARY_17 at w, backward closure (fb7dac91) would carry the known limitation of possible absence (95fb2244) to concrete existence, against its nonlimitation (0391e4d0); so the boxed inclusion fails, with no excluded middle. The bridge then gives an accessible world v and a concrete individual present there that is NECESSARY_2 at v. Euclidean sibling access (62b4a40a) and selected-world reflexivity (2b20b5af) transport that SAME individual to actual existence and necessity at w: the NecessaryConcreteAt endpoint. The bridge is the only passage from NECESSARY_17 to NECESSARY_2. Neither necessity nor powerful-NB identity occurs inside Phi. The Comparator companion checks shows, given excluded middle, that the inputs of the two arguments (these six and excluded middle) hold together on the earlier route's control, the unchanged mixed ontology with an analyst classifier. No PSR, sourcehood, causal law, R interpretation, source entitlement, God or uniqueness follows.",
+  "definition_ids": [
+    "4f194c7b-c2f8-5701-b5e7-4c23d2d5a1a2",
+    "f825624c-78af-5df8-ba76-c9ef691eb9af",
+    "735d59a6-61de-5e43-bcf6-4ff64bceb90d",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "3fb0a456-3dc6-500b-a8b7-0915d2514037",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "6f7a4ccc-10de-52fb-af44-41dcb793d8c9",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "cf6fd9e6-5370-5f93-bb1b-d94f8f3402fe",
+    "7ac7fea6-5b3a-5e97-b687-c76569c58429",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "c2c8b139-fb8a-5ce2-8add-ec55a60d8b0b",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25"
+  ],
+  "disambiguation_ids": [
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "9403807f-f7d4-5ce8-a8ba-ca53ed932959",
+    "89c496eb-64aa-5d5f-aea3-5b8971c2f55b",
+    "b9adce48-6b86-5f58-b2ea-b25f51c70cbd"
+  ],
+  "sense_bridges": [
+    {
+      "term": "NECESSARY",
+      "from": "0387096e-30de-4315-be9f-dbf84b5ee879",
+      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
+      "statement_id": "404abf96-d2a0-49e4-b340-f8491300d31d"
+    }
+  ]
+}
