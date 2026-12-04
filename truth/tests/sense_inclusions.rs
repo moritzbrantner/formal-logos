@@ -333,13 +333,19 @@ fn a_stale_entry_fails_check_and_names_the_fix() {
         ),
     )
     .unwrap();
+    // The statement entries that state fixD read its definition for their
+    // `reached` senses (#2352), so they are stale too.
     fails_with(
         &edited.0,
-        "stale definitional sense inclusion entry (#2212): TruthCore.Fix.fixD (TruthCore.Fix.fixD in TruthCore/Fix/Solution.lean changed); run `lake build && truth senses inclusions --write`",
+        "3 stale definitional sense inclusion entries (#2212): TruthCore.Fix.fixD (TruthCore.Fix.fixD in TruthCore/Fix/Solution.lean changed), TruthCore.Fix.stmtStrong (TruthCore.Fix.fixD in TruthCore/Fix/Solution.lean changed), TruthCore.Fix.stmtStrongAgain (TruthCore.Fix.fixD in TruthCore/Fix/Solution.lean changed); run `lake build && truth senses inclusions --write`",
     );
     assert_eq!(
         report(&edited.0)["stale_inclusions"],
-        json!(["TruthCore.Fix.fixD (TruthCore.Fix.fixD in TruthCore/Fix/Solution.lean changed)"])
+        json!([
+            "TruthCore.Fix.fixD (TruthCore.Fix.fixD in TruthCore/Fix/Solution.lean changed)",
+            "TruthCore.Fix.stmtStrong (TruthCore.Fix.fixD in TruthCore/Fix/Solution.lean changed)",
+            "TruthCore.Fix.stmtStrongAgain (TruthCore.Fix.fixD in TruthCore/Fix/Solution.lean changed)"
+        ])
     );
     // A context line (an option, `variable` or `open`) stales the entries
     // whose declarations live in that module.
