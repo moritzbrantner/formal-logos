@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { notFound } from "next/navigation";
 
 import { findStatement, getCorpus, idOf, nameOf, recordHref, recordRef } from "@/lib/corpus";

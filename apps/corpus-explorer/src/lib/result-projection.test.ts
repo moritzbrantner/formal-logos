@@ -1,8 +1,8 @@
 import { describe, expect, test } from "bun:test";
 
-import { projectArgumentComposition, type ArgumentProjectionCorpus } from "./argument-projection";
+import { projectArgumentComposition, restrictProjection, type ArgumentProjectionCorpus } from "./argument-projection";
 import { getCorpus, type Corpus, type CorpusArgument, type CorpusInference, type CorpusResult } from "./corpus";
-import { resultProjectionCorpus } from "./result-projection";
+import { fullProjectionCorpus, INLINE_PROJECTION_BYTES, resultProjectionCorpus, resultProjectionProps } from "./result-projection";
 
 function argument(id: string, premises: string[], conclusion: string, inferences: string[] = []): CorpusArgument {
   return {
@@ -168,6 +168,27 @@ describe("result projection preparation", () => {
     const interval = Math.max(1, Math.floor(corpus.results.length / 16));
     for (const result of corpus.results.filter((_, index) => index % interval === 0)) {
       expect(resultProjectionCorpus(corpus, result.argument)).toEqual(clientFields(referenceProjection(corpus, result.argument)));
+    }
+  });
+
+  test("the shared whole-corpus file restricts to the same projection on the client (#2364)", () => {
+    const { corpus, root } = fixture();
+    expect(restrictProjection(fullProjectionCorpus(corpus), root.id)).toEqual(resultProjectionCorpus(corpus, root));
+    const real = getCorpus();
+    const interval = Math.max(1, Math.floor(real.results.length / 16));
+    for (const result of real.results.filter((_, index) => index % interval === 0)) {
+      expect(restrictProjection(fullProjectionCorpus(real), result.argument_id)).toEqual(resultProjectionCorpus(real, result.argument));
+    }
+  });
+
+  test("only small projections stay inline in their result page (#2364)", () => {
+    const { corpus, root } = fixture();
+    expect(resultProjectionProps(corpus, root)).toEqual({ kind: "inline", corpus: resultProjectionCorpus(corpus, root) });
+    const real = getCorpus();
+    const interval = Math.max(1, Math.floor(real.results.length / 16));
+    for (const result of real.results.filter((_, index) => index % interval === 0)) {
+      const props = resultProjectionProps(real, result.argument);
+      if (props.kind === "inline") expect(JSON.stringify(props.corpus).length).toBeLessThanOrEqual(INLINE_PROJECTION_BYTES);
     }
   });
 });

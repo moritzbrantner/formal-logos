@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { getCorpus, termsFor } from "@/lib/corpus";
 import { getDossiers } from "@/lib/premise-dossier";
 import { ProgressSearch } from "./search";

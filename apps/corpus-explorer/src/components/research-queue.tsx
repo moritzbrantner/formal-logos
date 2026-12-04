@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/link";
 import { useState } from "react";
 import type { GraphState } from "@/lib/graph-state";
 import type { ResearchObligation } from "@/lib/research-frontier";

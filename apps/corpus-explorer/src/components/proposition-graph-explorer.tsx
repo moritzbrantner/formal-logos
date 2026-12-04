@@ -14,7 +14,7 @@ import {
   type Node,
   type NodeProps,
 } from "@xyflow/react";
-import Link from "next/link";
+import Link from "@/components/link";
 import { ResearchQueue } from "./research-queue";
 import { orderObligations, type ResearchObligation } from "@/lib/research-frontier";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";

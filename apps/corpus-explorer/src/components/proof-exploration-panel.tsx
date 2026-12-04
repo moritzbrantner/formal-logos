@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/link";
 import styles from "./proof-overlay.module.css";
 import type { ProofExploration } from "@/lib/proof-exploration";
 import { suggestIntermediateLemma } from "@/lib/proof-exploration";

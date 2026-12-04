@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { NextWorkMap } from "@/components/next-work-map";
 import { DepthMark } from "@/components/state-mark";
 import type { NextDerivation, NextLeaf, NextRival, NextStepsReport } from "@/lib/next-steps";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 
 import { DepthMark, ResultKindMark, StatementStateMark } from "@/components/state-mark";
 import { findStatement, getCorpus, idOf, nameOf } from "@/lib/corpus";

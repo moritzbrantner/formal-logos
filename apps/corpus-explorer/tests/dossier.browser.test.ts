@@ -65,7 +65,8 @@ test("premise dossier: statement navigation, durable attempt evidence and route 
   expect(await registration.innerText()).toContain("TruthCore.Models.ActPotency.M3.evaluation9");
   const routes = page.getByRole("table", { name: `Open-leaf contribution to routes concluding ${label("statement", "STMT-CATHOLICISM-TRUE")}`, exact: true });
   // A new route to the root adds a row; the expectation follows the emitted dossier (#520).
-  const routeCount = getDossiers()[premise].route_contributions.length;
+  // Only routes that count the premise or use it directly get a row (#2364).
+  const routeCount = getDossiers()[premise].route_contributions.filter((route) => route.open_leaf || route.direct_premise).length;
   expect(routeCount).toBeGreaterThan(0);
   await expectCount(routes.locator("tbody tr"), routeCount);
   await page.reload();
