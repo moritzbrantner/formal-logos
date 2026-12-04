@@ -1,15 +1,16 @@
 {
   "id": "aec71162-953c-5236-b04c-a7486b2d0d20",
-  "label": "Whatever is in POTENCY_1 in no respect has a life that neither begins nor ends in the duration frame",
+  "label": "Whatever is in POTENCY_2 in no respect has a life that neither begins nor ends in the duration frame",
   "legacy_id": "STMT-IMMUTABLE-HAS-NO-LIFE-BOUNDARY",
   "paraphrase": "Whatever is in potency in no respect has a life that neither begins nor ends in the duration frame. Encodes ST I q.10 a.1 ('omnino immutabile ... nec principium nec finem habere potest') reading 'altogether immutable' as 'in potency in no respect' (potency in the subject); that reading is stronger than the source, whose 'omnino immutabile' also excludes q.9 a.2's mutability through a power in another.",
   "lean_declaration": "TruthCore.Causality.LifeBoundaryPotency.ImmutableHasNoLifeBoundary",
   "definition_ids": [
     "42635e18-7288-5194-88b7-02dda6aa0477",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "a49e4cf1-ca4f-5519-9724-892af257cedb"
   ],
   "disambiguation_ids": [
-    "557d8e44-4350-5031-81e3-ff6be5e30acc"
+    "557d8e44-4350-5031-81e3-ff6be5e30acc",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

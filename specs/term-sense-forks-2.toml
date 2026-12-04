@@ -87,15 +87,15 @@ disambiguations = ["DISAMB-IN-ACT"]
 id = "STMT-NOTHING-FORMALLY-IN-ACT-AND-IN-POTENCY"
 lean = "NothingFormallyInActAndInPotency"
 paraphrase = "IN-ACT_1, formal reading (attribution deferred): nothing is formally in act and in potency in the same respect."
-definitions = ["DEF-IN-ACT-FORMALLY", "DEF-POTENCY"]
-disambiguations = ["DISAMB-IN-ACT"]
+definitions = ["a5bda545-3e76-5240-808d-25f897a07be5", "3ea2762f-1a85-5059-b4e7-d29f192b16b6"]
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "508617ab-cf24-5f3b-a387-64b3991359ec"]
 
 [[statement]]
 id = "STMT-NOTHING-IN-ACT-FORMALLY-OR-VIRTUALLY-AND-IN-POTENCY"
 lean = "NothingInActFormallyOrVirtuallyAndInPotency"
 paraphrase = "IN-ACT_3, inclusive reading (attribution deferred): nothing is in act formally or virtually and in potency in the same respect. Stronger than the formal reading: it also excludes having a perfection virtually while being in potency to it formally."
-definitions = ["DEF-IN-ACT-FORMALLY-OR-VIRTUALLY", "DEF-POTENCY"]
-disambiguations = ["DISAMB-IN-ACT"]
+definitions = ["115f23e3-2a19-5dcb-bc7f-96408004f110", "3ea2762f-1a85-5059-b4e7-d29f192b16b6"]
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "508617ab-cf24-5f3b-a387-64b3991359ec"]
 
 [[statement]]
 id = "STMT-TERM-SENSE-FORKS-2-CONTROLS"
@@ -115,8 +115,8 @@ disambiguations = ["DISAMB-IN-ACT"]
 id = "STMT-NOTHING-VIRTUALLY-IN-ACT-AND-IN-POTENCY"
 lean = "NothingVirtuallyInActAndInPotency"
 paraphrase = "IN-ACT_2, virtual reading (attribution deferred): nothing is virtually in act and in potency in the same respect. It excludes having the power to produce a perfection while being in potency to it, a stronger demand than Metaphysics IX.6 states (DISAMB-IN-ACT)."
-definitions = ["DEF-IN-ACT-VIRTUALLY", "DEF-POTENCY"]
-disambiguations = ["DISAMB-IN-ACT"]
+definitions = ["f7833666-c764-5624-a766-708949d9feee", "3ea2762f-1a85-5059-b4e7-d29f192b16b6"]
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "508617ab-cf24-5f3b-a387-64b3991359ec"]
 
 # ---- "cause" of becoming or being ----
 
@@ -206,6 +206,8 @@ premises = ["STMT-NOTHING-MOVED-EXCEPT-AS-IN-POTENCY", "STMT-MOVES-ONLY-AS-FORMA
 conclusion = "STMT-NOTHING-MOVES-ITSELF-IN-SAME-RESPECT"
 rule = "Reductio"
 meaning = "Per-sense argument, IN-ACT_1 (formal act): both act premises read formally give no self-motion in the same respect. The formal mover premise faces causes that produce what they do not formally have."
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"]
+definitions = ["a5bda545-3e76-5240-808d-25f897a07be5", "a7904c82-eef8-58e4-ac7c-0bb93374cb43", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
 
 [[argument]]
 id = "NO-SELF-MOTION-SAME-RESPECT-IN-ACT-3"
@@ -215,6 +217,8 @@ premises = ["STMT-NOTHING-MOVED-EXCEPT-AS-IN-POTENCY", "STMT-MOVES-ONLY-AS-IN-AC
 conclusion = "STMT-NOTHING-MOVES-ITSELF-IN-SAME-RESPECT"
 rule = "Reductio"
 meaning = "Per-sense argument, IN-ACT_3 (formal-or-virtual act): both act premises read inclusively give no self-motion in the same respect. The inclusive non-simultaneity premise is the stronger one: it must exclude virtual act together with formal potency."
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"]
+definitions = ["115f23e3-2a19-5dcb-bc7f-96408004f110", "a7904c82-eef8-58e4-ac7c-0bb93374cb43", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
 
 [[argument]]
 id = "NO-SELF-MOTION-SAME-RESPECT-IN-ACT-2"
@@ -223,6 +227,8 @@ premises = ["STMT-NOTHING-MOVED-EXCEPT-AS-IN-POTENCY", "STMT-MOVES-ONLY-AS-VIRTU
 conclusion = "STMT-NOTHING-MOVES-ITSELF-IN-SAME-RESPECT"
 rule = "Reductio"
 meaning = "Per-sense argument, IN-ACT_2 (virtual act): both act premises read virtually give no self-motion in the same respect. The virtual mover premise avoids the counterexamples of causes that produce what they do not formally have; the virtual non-simultaneity premise carries the burden."
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"]
+definitions = ["f7833666-c764-5624-a766-708949d9feee", "a7904c82-eef8-58e4-ac7c-0bb93374cb43", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
 
 [[argument]]
 id = "PARTICIPATED-EXTERNAL-ESSE-CAUSE-BECOMING-BEING-CAUSE-2"
@@ -261,6 +267,8 @@ premises = ["STMT-NOTHING-IN-ACT-FORMALLY-OR-VIRTUALLY-AND-IN-POTENCY"]
 conclusion = "STMT-NOTHING-FORMALLY-IN-ACT-AND-IN-POTENCY"
 rule = "Disjunction introduction under negation"
 meaning = "Explicit sense bridge IN-ACT_3 → IN-ACT_1 (strength order): inclusive non-simultaneity implies formal non-simultaneity. The order runs opposite to the mover premise, so neither uniform reading is weaker in both premises."
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+definitions = ["a5bda545-3e76-5240-808d-25f897a07be5", "115f23e3-2a19-5dcb-bc7f-96408004f110", "3ea2762f-1a85-5059-b4e7-d29f192b16b6"]
 
 [[argument]]
 id = "TERM-SENSE-FORKS-2-CONTROLS"
