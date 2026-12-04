@@ -14,6 +14,7 @@ test("a retired view centred on a statement links that statement's page", () => 
   expect(retiredRouteTarget("/tree/", `?id=${ID}`)?.href).toBe(`/statements/${ID}/`);
   expect(retiredRouteTarget("/graph", `?view=focus&node=${ID}`)?.href).toBe(`/statements/${ID}/`);
   expect(retiredRouteTarget("/graph", `?node=${ID}`)?.moved).toBe(false);
+  expect(retiredRouteTarget("/graph/", `?view=root&target=${ID}`)?.href).toBe(`/statements/${ID}/`);
 });
 
 test("other retired views link the home page; unknown paths are not legacy", () => {
