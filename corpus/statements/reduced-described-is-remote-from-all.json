@@ -11,6 +11,6 @@
   "connection_plan": {
     "target_statement_id": "e39a4fce-ccaf-5862-836e-9317923842f3",
     "missing_bridge": "An inference-step record for the successor composition b58d32c5, which reuses this step of the superseded derivation 2dc44ef4 (ReducedDescriptionSuffices) unchanged through its frozen theorem, or for the GOD_2 route result that applies the same theorem with the Summa-God full naming premise.",
-    "blocker": "The batch tool records one inference per thin composition, so the intermediate steps of the reused frozen derivation are recorded only on the superseded argument (#2368, #2239)."
+    "blocker": "Not a substantive blocker: the batch tool records one inference per thin composition, so the intermediate steps of the reused frozen derivation are recorded only on the superseded argument; inference-step records for b58d32c5 or 47265c49 could be written by hand instead (#2368, #2239)."
   }
 }
