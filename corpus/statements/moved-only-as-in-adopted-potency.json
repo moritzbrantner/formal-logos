@@ -2,7 +2,7 @@
   "id": "bc4051e9-7098-56f2-8204-e998c5be653b",
   "label": "Whatever is moved is in POTENCY_1 (adopted: capable, not in act)",
   "legacy_id": "STMT-MOVED-ONLY-AS-IN-ADOPTED-POTENCY",
-  "paraphrase": "POTENCY_1, ADOPTED reading (attribution deferred): whatever is moved in a respect has the capacity for it and is not actually in act in that respect.",
+  "paraphrase": "POTENCY_1, ADOPTED reading (attributed under that reading by claim 481c4b0b): whatever is moved in a respect has the capacity for it and is not actually in act in that respect.",
   "lean_declaration": "TruthCore.Causality.TermSenseForks.MovedOnlyAsInAdoptedPotency",
   "definition_ids": [
     "9f874532-f37e-590b-bec9-a9affb2762ac",

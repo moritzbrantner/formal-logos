@@ -1,6 +1,6 @@
 {
   "id": "20734c17-8e86-5f23-bd99-9b9d22215f6e",
-  "label": "Nothing is moved except insofar as it is in POTENCY_1 to that toward…, from countertuple refutation",
+  "label": "Nothing is moved except insofar as it is in POTENCY_2 to that toward…, from countertuple refutation",
   "legacy_id": "MOVED-ONLY-AS-IN-POTENCY-FROM-COUNTERTUPLE-REFUTATION",
   "premise_statement_ids": [
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
@@ -13,7 +13,7 @@
   "meaning": "Whatever is moved in a respect is in potency in that respect, from the conclusion of NO-MOVED-NOT-POTENT-COUNTERTUPLE-FROM-ABILITY-AND-INCOMPLETENESS (the exact moved-not-potent countertuple fails on the same MovedIn and InPotency) and excluded middle. Its premises (what is being moved to r is able to be r and not yet r; potency as unactualized capacity) stay OPEN; the route premise is not established.",
   "definition_ids": [
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
     "500ba323-cca5-5b35-8b75-947008256c43"
   ],

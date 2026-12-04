@@ -954,6 +954,7 @@ fn instantiation_lint(corpus: &Corpus, described: &Described) -> Value {
     let (mut controls, mut single_sense_variable_sites, mut patterned) = (0usize, 0usize, 0usize);
     let mut passages = Vec::new();
     let mut bridged_passages = Vec::new();
+    let mut superseded = 0usize;
     for (result_id, found) in &described.instantiated {
         let argument_id = corpus
             .get("results", result_id)
@@ -963,6 +964,12 @@ fn instantiation_lint(corpus: &Corpus, described: &Described) -> Value {
             .get("arguments", &argument_id)
             .map(|record| record.fields.clone())
             .unwrap_or_default();
+        // A superseded argument's results are history (#2342): the sense
+        // machinery leaves them out, as the one-sense rule does.
+        if crate::supersession::is_superseded(&argument) {
+            superseded += 1;
+            continue;
+        }
         let declared = declared_bridges(&argument);
         let control = argument.get("sense_mixing_control") == Some(&json!(true));
         // (kind, term, binder sense, other sense) → sites.
@@ -1180,7 +1187,8 @@ fn instantiation_lint(corpus: &Corpus, described: &Described) -> Value {
         }
     }
     json!({
-        "instantiation_results_checked": described.instantiated.len(),
+        "instantiation_results_checked": described.instantiated.len() - superseded,
+        "instantiation_results_superseded": superseded,
         "instantiation_results_unchecked": described.instantiations_unchecked.len(),
         "instantiations_consistent": consistent,
         "instantiations_unknown_filler": unknown,
@@ -1258,6 +1266,9 @@ fn bridge_lint(
     };
     for (argument_id, record) in corpus.records_by_id("arguments") {
         let argument = &record.fields;
+        if crate::supersession::is_superseded(argument) {
+            continue;
+        }
         for bridge in argument
             .get("sense_bridges")
             .and_then(Value::as_array)
@@ -2564,6 +2575,27 @@ mod tests {
             ),
             "{text}"
         );
+        // A superseded argument's results are history (#2342): left out.
+        checkout.write(
+            "arguments",
+            json!({"id": "ARG-OTHER", "label": "arg OTHER",
+                   "premise_statement_ids": ["P", "B"], "conclusion_statement_id": "C",
+                   "superseded": {"by": "ARG-SAME", "reason": "r", "reference": "#2350"}}),
+        );
+        let superseded = super::report(
+            &Corpus::load(&checkout.0).unwrap(),
+            &god_described(),
+            &Scope::All,
+        );
+        assert_eq!(
+            passages(&superseded),
+            [
+                ("R-FIELD".to_owned(), "filled_with_other_sense".to_owned()),
+                ("R-VAR".to_owned(), "variable_across_senses".to_owned()),
+            ]
+        );
+        assert_eq!(superseded["instantiation_results_checked"], 8);
+        assert_eq!(superseded["instantiation_results_superseded"], 1);
         // Unchanged since the base: not repeated.
         let same = since(&corpus, &god_described(), &corpus, Some(&[]));
         assert_eq!(same["instantiation_sense_passages"], json!([]));

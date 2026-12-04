@@ -1,6 +1,6 @@
 {
   "id": "00b384a1-ff90-4170-bc54-f4234ba039e0",
-  "label": "POTENCY_1 or a distinct CAUSE_2 for contingents, from power grounding",
+  "label": "POTENCY_2 or a distinct CAUSE_2 for contingents, from power grounding",
   "premise_statement_ids": [
     "20d5fecd-950e-42f8-8dc9-3014491ff6ae",
     "9163c423-bbf7-464d-9342-6e1cf38d54e6",
@@ -19,7 +19,7 @@
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
     "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
-    "9f874532-f37e-590b-bec9-a9affb2762ac"
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6"
   ],
   "disambiguation_ids": [
     "a13627bc-6b76-542d-9ca2-8c93487f685a",
