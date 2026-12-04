@@ -24,7 +24,8 @@ an explicit premise, derives the naming premise at the Summa's God
 (`fullNamingAtSummaGod`), and then applies the frozen result. The derivation is
 the frozen result's; these are thin compositions that make the passage a stated,
 separately assessable premise. `classicalGodIsSummaGod_can_fail` shows that the
-identification is not provable without itself. With `God` taken as `σ.IsGod` the
+identification is not a logical truth; it is derived conditionally elsewhere
+(`ClassicalGodIsSummaGodDerivation`, `GodSenseBridgesFromMaximeEns`). With `God` taken as `σ.IsGod` the
 identification holds trivially and each theorem says what the frozen result says
 at `IsGod`, so the gain is an explicit premise, not extra warrant.
 -/

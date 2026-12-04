@@ -1,0 +1,33 @@
+{
+  "id": "de9217c4-a40e-49b0-bf57-41ae62cedf7c",
+  "label": "GOD_2 is GOD_4 from GOD_2 is maximal and maxime ens is GOD_4",
+  "premise_statement_ids": [
+    "f790dfca-0617-476d-b946-3d2e936062fe",
+    "01edb01a-15ba-4a8c-b360-fa354ee24ddc"
+  ],
+  "conclusion_statement_id": "e165f4aa-e872-5e2f-8211-52d40df114cc",
+  "inference_ids": [
+    "5ac4bda7-8ae2-4861-8964-3e33333ecf49"
+  ],
+  "meaning": "Every GOD_2 bearer is maximal in being (f790dfca), and every maximum in being is GOD_4, so every GOD_2 bearer is GOD_4. Unlike 31e93031 (summaFromCommonMaximum) it needs no GodExists premise, so it can serve routes that conclude GodExists. Through 'whatever is maximal in being is GOD_4' it rests on the root's naming premise 1ec205ed, so it cannot serve the closure of 1ec205ed itself (which since #2368 runs through 5b3b935c and e165f4aa).",
+  "definition_ids": [
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "23e73af5-a0df-5838-9689-5899c37fdcda",
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "ad844320-77ce-5786-96d7-4b02f874269d"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08",
+    "4f1d0cf6-88ba-59e3-814d-01450c2bf282"
+  ],
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "b11d7317-49bb-4c03-b1aa-fefada6943ff",
+      "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "statement_id": "e165f4aa-e872-5e2f-8211-52d40df114cc",
+      "role": "conclusion"
+    }
+  ]
+}

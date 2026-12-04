@@ -22,6 +22,7 @@ public import TruthCore.Results.Case.Catholicism.AttributesFromEsse.Solution
 public import TruthCore.Results.Case.Catholicism.CausalFinitism.Solution
 public import TruthCore.Results.Case.Catholicism.CauseOfBeingHasBeing.Solution
 public import TruthCore.Results.Case.Catholicism.ClassicalAttributesJointWitness.Solution
+public import TruthCore.Results.Case.Catholicism.ClassicalGodIsSummaGodDerivation.Solution
 public import TruthCore.Results.Case.Catholicism.DeadEndFreeSuccessor.Solution
 public import TruthCore.Results.Case.Catholicism.DivineLoveRoute.Solution
 public import TruthCore.Results.Case.Catholicism.DivineLoveSenseRoute.Solution
@@ -43,6 +44,7 @@ public import TruthCore.Results.Case.Catholicism.FromQuartaViaWithClassicalAttri
 public import TruthCore.Results.Case.Catholicism.FromQuartaViaWithoutTruthBridge.Solution
 public import TruthCore.Results.Case.Catholicism.GodIncorruptibility.Solution
 public import TruthCore.Results.Case.Catholicism.GodIsOneFromEsse.Solution
+public import TruthCore.Results.Case.Catholicism.GodSenseBridgesFromMaximeEns.Solution
 public import TruthCore.Results.Case.Catholicism.GoedelDeadEndExclusion.Solution
 public import TruthCore.Results.Case.Catholicism.ImmanentOrigins.Solution
 public import TruthCore.Results.Case.Catholicism.MaximalBeingCauseExclusion.Solution
