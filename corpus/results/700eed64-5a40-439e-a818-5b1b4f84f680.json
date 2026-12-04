@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.summaNamingFromReduced",
   "comparator_config": "results/700eed64-5a40-439e-a818-5b1b4f84f680/comparator.json",
   "status": "solution-present",
-  "description": "Strength registration within GOD_2 (not a route step): the reduced naming premise e39a4fce entails the fuller one at the same God, because the fuller description only adds antecedents (cause of every perfection; remote from all). Backs the strengthens relation from e39a4fce to the GOD_2 full naming, which replaces the retracted cross-sense relation f2ac92e7 (e39a4fce, GOD_2, strengthens 1ec205ed, GOD_4)."
+  "description": "Strength registration within GOD_2, and a support option for the GOD_2 full naming: the reduced naming premise e39a4fce entails the fuller one at the same God, because the fuller description only adds antecedents (cause of every perfection; remote from all). Backs the strengthens relation from e39a4fce to the GOD_2 full naming, which replaces the retracted cross-sense relation f2ac92e7 (e39a4fce, GOD_2, strengthens 1ec205ed, GOD_4)."
 }
