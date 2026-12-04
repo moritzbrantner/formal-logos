@@ -247,6 +247,8 @@ pub struct Args {
     pub bridge_flags: bool,
     pub queue: bool,
     pub senses: bool,
+    /// `--standings` (`orphans`): every verified result's standing.
+    pub standings: bool,
     pub group_by: Option<orphans::GroupBy>,
     pub frontier_root: String,
     pub frontier: FrontierArgs,
@@ -381,6 +383,7 @@ pub fn parse(args: &[OsString]) -> Result<Args, Failure> {
         bridge_flags: false,
         queue: false,
         senses: false,
+        standings: false,
         group_by: None,
         frontier_root: thickness::DEFAULT_ROOT.to_owned(),
         frontier: FrontierArgs::default(),
@@ -421,6 +424,7 @@ pub fn parse(args: &[OsString]) -> Result<Args, Failure> {
             "--json" => {}
             "--queue" => parsed.queue = true,
             "--senses" => parsed.senses = true,
+            "--standings" => parsed.standings = true,
             "--write" => parsed.write = true,
             "--by" => {
                 parsed.group_by = Some(
@@ -905,8 +909,10 @@ impl Args {
                 "--frontier-root applies only to thickness, frontier, frontier-diff, next-steps, orphans, dossier, context, unused-premises, workers and bottlenecks",
             ));
         }
-        if !accepts.orphans && (self.senses || self.group_by.is_some()) {
-            return Err(usage("--by and --senses apply only to orphans"));
+        if !accepts.orphans && (self.senses || self.standings || self.group_by.is_some()) {
+            return Err(usage(
+                "--by, --senses and --standings apply only to orphans",
+            ));
         }
         if self.senses && self.group_by.is_some() {
             return Err(usage("--senses and --by are alternatives"));

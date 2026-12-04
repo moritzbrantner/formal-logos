@@ -1262,6 +1262,15 @@ and `head` with `state`, `provenance` and `standing`, `null` when absent),
 `engines`. It excludes `--by` and `--senses`. It replaced the Markdown
 count-delta table ported from `scripts/orphan_summary.py` (#2245).
 
+`truth orphans --standings` lists every verified result at the working
+tree with its placement `state`, provenance key (`provenance`, `null` when the
+result does not reach the root) and `standing` by the same rule, by result id
+(`--json`: `root` and `results`; superseded results carry standing
+`superseded`). It reports no count. The explorer's argument walkthrough reads
+it to show the standing of each premise and route (`docs/github-pages.md`);
+standings are report categories, not warrant. `--standings` excludes `--base`,
+`--by`, `--senses` and `--all`.
+
 Results are grouped by Lean module area (`--by module`, the default: the
 first namespace component below `TruthCore`, after `Results`, so
 `TruthCore.Results.Modal.K.Solution` is `TruthCore.Modal`) or by family

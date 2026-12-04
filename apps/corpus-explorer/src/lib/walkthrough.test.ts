@@ -1,0 +1,125 @@
+import { describe, expect, test } from "bun:test";
+
+import type { ForestTreeModel } from "./argument-forest";
+import { exploreAssumptions } from "./argument-scenarios";
+import {
+  alternativeRoutes, bestStanding, conclusionStatus, EMPTY_REVIEW, guidedQueue, markSkipped, markViewed, matchesQuery,
+  personalState, readReviewHistory, reviewCoverage, routeStatus, sharedPremises, statementStanding, supportingRoutes,
+  topicOf, writeReviewHistory,
+} from "./walkthrough";
+
+const statement = (id: string) => ({ id, paraphrase: `${id} paraphrase`, status: "open" as const,
+  statusLabel: "Open premise", argumentIds: [], totalArguments: 0 });
+const argument = (id: string, premises: string[], conclusion: string, transcriptionOnly = false, resultIds = [`R-${id}`]) =>
+  ({ id, premises, conclusion, meaning: id, resultIds, transcriptionOnly });
+
+// Two routes to G: R1 = A, B, C and R2 = A, D (A shared). E -> B supports a premise.
+// A cycle: B -> X and X -> B. T is a transcription route E -> C.
+const model: ForestTreeModel = {
+  defaultGoal: "G",
+  statements: Object.fromEntries(["A", "B", "C", "D", "E", "G", "X"].map((id) => [id, statement(id)])),
+  arguments: Object.fromEntries([
+    argument("R1", ["A", "B", "C"], "G"),
+    argument("R2", ["A", "D"], "G"),
+    argument("EB", ["E"], "B"),
+    argument("BX", ["B"], "X"),
+    argument("XB", ["X"], "B"),
+    argument("T", ["E"], "C", true),
+  ].map((entry) => [entry.id, entry])),
+};
+
+describe("standings", () => {
+  test("established comes from the frontier, otherwise the best result standing, otherwise open", () => {
+    const results = new Map([["B", ["connected_only", "conditionally_supported"] as const], ["C", ["planned", "unplaced"] as const],
+      ["D", ["unplaced", "superseded"] as const]]);
+    const established = new Set(["A"]);
+    expect(statementStanding("A", established, results as never)).toBe("established");
+    expect(statementStanding("B", established, results as never)).toBe("conditionally_supported");
+    expect(statementStanding("C", established, results as never)).toBe("planned");
+    expect(statementStanding("D", established, results as never)).toBe("open");
+    expect(statementStanding("E", established, results as never)).toBe("open");
+  });
+  test("a result standing of established alone does not make a statement established", () => {
+    expect(statementStanding("Z", new Set(), new Map([["Z", ["established"] as const]]) as never)).toBe("open");
+    expect(bestStanding(["connected_only", "established"])).toBe("established");
+  });
+});
+
+describe("review history", () => {
+  test("viewing and skipping are recorded apart from decisions; old or unknown schemas start empty", () => {
+    let history = markViewed(EMPTY_REVIEW, "A");
+    history = markSkipped(history, "B");
+    expect(history).toEqual({ viewed: ["A", "B"], skipped: ["B"] });
+    expect(readReviewHistory(writeReviewHistory(history))).toEqual(history);
+    expect(readReviewHistory(JSON.stringify({ viewed: ["A"] }))).toEqual(EMPTY_REVIEW);
+    expect(readReviewHistory("not json")).toEqual(EMPTY_REVIEW);
+    // A skip without a view is impossible: it is dropped rather than invented.
+    expect(readReviewHistory(JSON.stringify({ version: 1, viewed: [], skipped: ["Q"] }))).toEqual(EMPTY_REVIEW);
+  });
+  test("personal state keeps review, explicit decision, derivation and conflict separate", () => {
+    const scenario = exploreAssumptions(model, ["E"], ["X"]);
+    const history = markViewed(EMPTY_REVIEW, "B");
+    // B follows from E (EB) and was reviewed: both hold at once.
+    expect(personalState("B", scenario, history)).toEqual({ decision: "none", implied: true, conflict: false, review: "viewed" });
+    // X was rejected, yet B -> X reaches it: a conflict beside the explicit rejection.
+    expect(personalState("X", scenario, history)).toEqual({ decision: "rejected", implied: false, conflict: true, review: "unviewed" });
+    expect(personalState("E", scenario, history).decision).toBe("accepted");
+  });
+});
+
+describe("route status and guided order", () => {
+  test("met, missing, rejected and conflict premises", () => {
+    expect(routeStatus(model, "R1", exploreAssumptions(model, ["A"], [])).status).toBe("open");
+    expect(routeStatus(model, "R1", exploreAssumptions(model, ["A", "E"], [])).premises)
+      .toEqual([{ id: "A", status: "met" }, { id: "B", status: "met" }, { id: "C", status: "met" }]);
+    expect(routeStatus(model, "R1", exploreAssumptions(model, ["A", "E"], [])).status).toBe("supported");
+    expect(routeStatus(model, "R1", exploreAssumptions(model, ["A"], ["C"])).status).toBe("blocked");
+    const conflict = routeStatus(model, "R1", exploreAssumptions(model, ["X"], ["B"]));
+    expect(conflict.premises.find((entry) => entry.id === "B")?.status).toBe("conflict");
+    expect(conflict.status).toBe("blocked");
+  });
+  test("the conclusion's status is conditional and never an endorsement", () => {
+    expect(conclusionStatus(model, "R2", exploreAssumptions(model, ["A", "D"], [])).kind).toBe("follows-here");
+    expect(conclusionStatus(model, "R1", exploreAssumptions(model, ["A", "D"], [])).kind).toBe("follows-elsewhere");
+    expect(conclusionStatus(model, "R1", exploreAssumptions(model, ["A", "D"], ["G"])).kind).toBe("conflict");
+    expect(conclusionStatus(model, "R1", exploreAssumptions(model, [], ["G"])).kind).toBe("rejected");
+    expect(conclusionStatus(model, "R1", exploreAssumptions(model, ["A"], [])).kind).toBe("open");
+  });
+  test("decided and implied premises are not re-prompted; skipped ones come last", () => {
+    const scenario = exploreAssumptions(model, ["E"], []);
+    // B and C follow from E (EB, T); only A is open.
+    expect(guidedQueue(model, "R1", scenario, EMPTY_REVIEW)).toEqual(["A"]);
+    const fresh = exploreAssumptions(model, [], []);
+    expect(guidedQueue(model, "R1", fresh, markSkipped(EMPTY_REVIEW, "A"))).toEqual(["B", "C", "A"]);
+    expect(guidedQueue(model, "R1", exploreAssumptions(model, [], ["A"]), EMPTY_REVIEW)).toEqual(["B", "C"]);
+  });
+  test("coverage counts review, decisions and implications of direct premises", () => {
+    const scenario = exploreAssumptions(model, ["A", "E"], []);
+    const history = markSkipped(markViewed(EMPTY_REVIEW, "A"), "C");
+    expect(reviewCoverage(model, "R1", scenario, history)).toEqual({ total: 3, reviewed: 2, decided: 1, implied: 2 });
+  });
+});
+
+describe("alternatives, tree and catalogue", () => {
+  test("an alternative route that omits the rejected premise is offered with its additional assumptions", () => {
+    const [alternative] = alternativeRoutes(model, "R1", exploreAssumptions(model, ["A"], ["C"]));
+    expect(alternative).toEqual({ id: "R2", additional: ["D"], omits: ["C"], shares: [], status: "open" });
+    const [sharing] = alternativeRoutes(model, "R1", exploreAssumptions(model, [], ["A"]));
+    expect(sharing.shares).toEqual(["A"]);
+    expect(sharing.status).toBe("blocked");
+  });
+  test("supporting routes list substantive routes before transcriptions; shared premises are counted", () => {
+    expect(supportingRoutes(model, "B")).toEqual(["EB", "XB"]);
+    expect(supportingRoutes(model, "C")).toEqual(["T"]);
+    expect(sharedPremises(model).get("A")).toBe(2);
+    expect(sharedPremises(model).has("D")).toBe(false);
+  });
+  test("search needs every token; topics are Lean module areas", () => {
+    expect(matchesQuery("god esse", ["GOD exists", "from esse"])).toBe(true);
+    expect(matchesQuery("god motion", ["GOD exists", "from esse"])).toBe(false);
+    expect(matchesQuery("  ", ["anything"])).toBe(true);
+    expect(topicOf("TruthCore.Results.Case.Stage.Solution")).toBe("Case");
+    expect(topicOf("TruthCore.Causality.Foo")).toBe("Causality");
+    expect(topicOf(undefined)).toBe("Other");
+  });
+});
