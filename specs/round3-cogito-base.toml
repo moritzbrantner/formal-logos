@@ -183,6 +183,8 @@ sense_bridges = [{term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "PO
 strong_version_needed = { "STMT-POTENCY-IS-UNACTUALIZED-CAPACITY" = "Both directions of the potency analysis are used at every being and respect: unactualized capacity to potency for the forward direction of the conclusion, and potency to unactualized capacity for the converse, including at tuples that are not moved. The weak version STMT-MOVED-TUPLE-POTENCY-HAS-UNACTUALIZED-CAPACITY gives only the second direction, only at moved tuples." }
 rule = "Biconditional chaining through a middle term"
 meaning = "Being moved is the actualization of an unactualized capacity (OPEN), and potency is unactualized capacity (Metaphysics IX.6 reading, stated); hence being moved is the actualization of a potency, the Physics III.1 reading. Middle term: unactualized capacity. Composes with POTENCY-IS-UNACTUALIZED-CAPACITY-FROM-PRIVATION. Sense bridge: c85e8ef5 states the adopted definiens CanBe ∧ ¬ InAct inline, so the explicit POTENCY_1/POTENCY_2 relation it carries is derived from it alone in result af247887-8050-42b3-b743-75f2e690090e (IndependentPotencyIsAdopted; docs/corpus-model.md, weak form)."
+disambiguations = ["a59fd0ac-f276-528d-8dc3-c3eddd331ac7", "508617ab-cf24-5f3b-a387-64b3991359ec"]
+definitions = ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "04cbb76b-147d-5738-9897-0472fa0e0513", "9f874532-f37e-590b-bec9-a9affb2762ac", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "00ab0133-e353-5a2e-a231-b24a5c85107a", "a7904c82-eef8-58e4-ac7c-0bb93374cb43", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
 
 [[argument]]
 id = "ROUND3-COGITO-BASE-CONTROLS"

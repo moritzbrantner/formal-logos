@@ -1,11 +1,11 @@
 {
   "id": "8bfc4ab7-cf80-467e-a594-71ee09c8cbaa",
-  "label": "Whatever is corruptible simply is in POTENCY_1 in some respect",
-  "paraphrase": "OPEN bridge, analyst formulation, attribution deferred: whatever can fail to be in substance (corruptible simply) is in POTENCY_1 (the adopted potency in the subject: able to be r and not in act of r) in at least one respect, any respect. Not at esse in particular: POTENCY_1 at esse is incompatible with actual existence (R2 law). The existing B4b (what can fail to be in substance is in POTENCY_1 as to esse) implies it (controls, law 8). It passes from simple corruptibility to a potency in some respect, the direction DISAMB-CORRUPTIBLE-SIMPLY-OR-IN-A-RESPECT does not forbid.",
+  "label": "Whatever is corruptible simply is in POTENCY_2 in some respect",
+  "paraphrase": "OPEN bridge, analyst formulation, attribution deferred: whatever can fail to be in substance (corruptible simply) is in potency (POTENCY_2, the generic InPotency parameter) in at least one respect, any respect, esse included. Only under the adopted specialization POTENCY_1 (able to be r and not in act of r) would potency at esse be incompatible with actual existence (the R2 law in the reception controls); the generic statement carries no such restriction. The existing B4b (what can fail to be in substance is in potency as to esse) implies it (controls, law 8). It passes from simple corruptibility to a potency in some respect, the direction DISAMB-CORRUPTIBLE-SIMPLY-OR-IN-A-RESPECT does not forbid.",
   "lean_declaration": "TruthCore.Causality.ContingencyGrounding.CorruptibleIsInSomePotency",
   "definition_ids": [
     "c8113f31-6208-5992-9ca4-712887a4594b",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"
   ],
   "disambiguation_ids": [

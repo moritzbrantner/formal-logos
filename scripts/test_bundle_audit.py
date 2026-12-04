@@ -19,7 +19,7 @@ class BundleAuditTest(unittest.TestCase):
 
     def test_all_specialization_and_consumer_scope(self):
         audit = bundle_audit.check(audit=json.loads(bundle_audit.AUDITS[1].read_text()))
-        self.assertEqual(len(audit['records']), 154)
+        self.assertEqual(len(audit['records']), 153)  # DEF-POTENCY left the scope (#2350 re-links)
         expected_records = {
             legacy_uuid('definition', 'DEF-INDEPENDENT-POTENCY'),
             legacy_uuid('disambiguation', 'DISAMB-POTENCY'),
