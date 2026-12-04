@@ -1,0 +1,11 @@
+{
+  "id": "47265c49-7913-4ee7-8319-8ed34d3f97b5",
+  "label": "Reduced naming for GOD_2, from the full description at GOD_2",
+  "argument_id": "81d30c4f-b668-49de-a938-3d7ff91eca22",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.reducedDescriptionSuffices",
+  "comparator_config": "results/47265c49-7913-4ee7-8319-8ed34d3f97b5/comparator.json",
+  "status": "solution-present",
+  "description": "The frozen result 'The reduced nominal description…, from Nothing has actuality except insofar as it… and 4 more' [2dc44ef4] with its naming premise read as what its theorem takes: the fuller naming at the Summa's God (GOD_2), not 1ec205ed at IsGod (GOD_4). The derivation is the frozen result's. An open weaker alternative to the composition that takes 1ec205ed at IsGod with the identification 3273cc64, since that pair entails this premise (summaNamingFromClassical) and no converse is claimed."
+}

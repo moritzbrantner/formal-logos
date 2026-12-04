@@ -104,4 +104,5 @@ public import TruthCore.Results.Case.Catholicism.StrengthConsumers.RootIdentity.
 public import TruthCore.Results.Case.Catholicism.StrengthConsumers.RootQ11.Solution
 public import TruthCore.Results.Case.Catholicism.StrengthConsumers.StageOneFull.Solution
 public import TruthCore.Results.Case.Catholicism.SummaGodApplication.Solution
+public import TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Solution
 public import TruthCore.Results.Case.Catholicism.WeakEsseCalibration.Solution

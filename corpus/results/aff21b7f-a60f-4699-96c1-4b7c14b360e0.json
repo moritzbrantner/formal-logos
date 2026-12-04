@@ -1,0 +1,11 @@
+{
+  "id": "aff21b7f-a60f-4699-96c1-4b7c14b360e0",
+  "label": "Reduced naming for GOD_2, by perfection transfer at GOD_2",
+  "argument_id": "5524d4e4-dada-4efb-9e3e-27b6e7b6aa7d",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.causalPerfectionTransferReducedDescription",
+  "comparator_config": "results/aff21b7f-a60f-4699-96c1-4b7c14b360e0/comparator.json",
+  "status": "solution-present",
+  "description": "The frozen result 'The reduced nominal description…, from Nothing has actuality except insofar as it… and 4 more (2)' [e28fb989] with its naming premise read as what its theorem takes: the fuller naming at the Summa's God (GOD_2), not 1ec205ed at IsGod (GOD_4). The derivation is the frozen result's. An open weaker alternative to the composition that takes 1ec205ed at IsGod with the identification 3273cc64, since that pair entails this premise (summaNamingFromClassical) and no converse is claimed."
+}

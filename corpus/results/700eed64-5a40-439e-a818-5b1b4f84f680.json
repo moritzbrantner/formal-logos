@@ -1,0 +1,11 @@
+{
+  "id": "700eed64-5a40-439e-a818-5b1b4f84f680",
+  "label": "Reduced GOD_2 naming strengthens the Summa GOD_2 full naming",
+  "argument_id": "eb3adc8b-32e5-471b-a068-f9be89af98ab",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.summaNamingFromReduced",
+  "comparator_config": "results/700eed64-5a40-439e-a818-5b1b4f84f680/comparator.json",
+  "status": "solution-present",
+  "description": "Strength registration within GOD_2 (not a route step): the reduced naming premise e39a4fce entails the fuller one at the same God, because the fuller description only adds antecedents (cause of every perfection; remote from all). Backs the strengthens relation from e39a4fce to the GOD_2 full naming, which replaces the retracted cross-sense relation f2ac92e7 (e39a4fce, GOD_2, strengthens 1ec205ed, GOD_4)."
+}
