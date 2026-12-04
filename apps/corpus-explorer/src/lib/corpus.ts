@@ -209,7 +209,12 @@ export type CorpusDisambiguation = {
     id: string; label: string; definition_id: string; lean_declaration?: string;
     /** Authored parameter-level tags (#1784): binders that express this sense. */
     lean_parameters?: Array<{ declaration: string; parameter: string; arguments?: string[] }>;
+    /** A retired entry (#1376) keeps its uuid and label but is no longer a sense of the term. */
+    retired?: { category: string; reason: string; reference?: string };
+    duplicate_of?: string;
   }>;
+  /** Stable term label of the sense family (TERM in TERM_n). */
+  term_label?: string;
   resolution: string;
   coverage_statement_id?: string;
   exclusivity_statement_id?: string;
@@ -271,6 +276,12 @@ export type CorpusArgument = TermLinks & {
   conclusion_statement_id: string;
   inference_ids: string[];
   meaning: string;
+  /** The one sense each term label takes in this argument (#1233): term label → sense uuid. */
+  term_senses?: Record<string, string>;
+  /** Declared passages between two senses of a term, each through a bridge premise. */
+  sense_bridges?: Array<{ term: string; from: string; to: string; statement_id?: string }>;
+  /** Marks an argument that mixes senses on purpose, as a control. */
+  sense_mixing_control?: boolean;
 };
 
 export type ResearchComparisonCell = {
@@ -850,7 +861,7 @@ export function recordHref(ref: Pick<CorpusRecordRef, "id" | "kind">): string | 
     case "source": return `/sources/${ref.id}`;
     case "candidate": return `/candidates/${ref.id}`;
     case "definition": return `/definitions/${ref.id}`;
-    case "disambiguation": return `/definitions#${ref.id}`;
+    case "disambiguation": return `/disambiguations/${ref.id}`;
     case "attempt": return `/attempts/${ref.id}`;
     default: return undefined;
   }

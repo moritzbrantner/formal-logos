@@ -35,7 +35,7 @@ export function ResearchComparison({ dossier }: { dossier: PremiseDossier }) {
     {!terms.disambiguations.length ? <p className="mt-2">Unknown / untested: no relevant sense mapping recorded.</p> : <>
       <p className="mt-2 text-sm">Select the same meaning, witness, domain and frame before comparing. Rivals: {rivalIds.length ? rivalIds.map((rival, index) => <span key={rival}>{index ? " · " : ""}<Link className="link-quiet" href={`/dossiers/${rival}#research-comparison`}>{nameOf(rival)}</Link></span>) : "unknown: no rival recorded"}.</p>
       <ul className="mt-2 grid gap-2 text-sm">{terms.disambiguations.map((term) => <li key={term.id}>
-        <Link className="link-quiet font-medium" href={`/definitions#${term.id}`}>{term.term}</Link>
+        <Link className="link-quiet font-medium" href={`/disambiguations/${term.id}`}>{term.term}</Link>
         {term.coverage_statement_id ? <> · coverage <Link className="link-quiet" href={`/statements/${term.coverage_statement_id}`}>{nameOf(term.coverage_statement_id)}</Link></> : null}
         {term.exclusivity_statement_id ? <> · exclusivity <Link className="link-quiet" href={`/statements/${term.exclusivity_statement_id}`}>{nameOf(term.exclusivity_statement_id)}</Link></> : null}
         <SenseRivalCells recordedCells={recordedCells} rivalIds={rivalIds} senseIds={term.sense_definition_ids} />
