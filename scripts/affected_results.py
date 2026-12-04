@@ -58,11 +58,30 @@ from typing import Iterable
 
 ROOT = Path(__file__).resolve().parent.parent
 
+# The scripts that select, build, export or check results for the Comparator, the NanoDa
+# check and the axiom audit, and the local modules they import (#2355). A change to one of
+# them can change how every result is checked, so it selects everything. The closure test
+# in test_affected_results.py fails when one of these starts reading an unlisted script.
+VERIFICATION_PATH_SCRIPTS = (
+    "scripts/verify-all.sh",
+    "scripts/verify-result.sh",
+    "scripts/verify-library.sh",
+    "scripts/bootstrap-verifier.sh",
+    "scripts/verifier-pins.env",
+    "scripts/affected_results.py",
+    "scripts/test_affected_results.py",
+    "scripts/result_configs.py",
+    "scripts/worker_env.py",
+    "scripts/corpus_ids.py",
+    "scripts/corpus_records.py",
+    "scripts/sense_labels.py",
+    "scripts/TruthCoreConstants.lean",
+    "scripts/DuperAxiomAudit.lean",
+)
+
 # A change to any of these can change how every result is built or checked.
 FULL_RUN_PATTERNS = (
-    # Tooling and its tests are trust-boundary changes, including new scripts; only the
-    # CLI-only TOOLING_PATTERNS below are exempt (input_kind runs first).
-    "scripts/*",
+    *VERIFICATION_PATH_SCRIPTS,
     ".github/*",
     "lean-toolchain",
     "lakefile.toml",
@@ -157,6 +176,11 @@ def input_kind(path: str) -> str:
     ):
         return "docs"
     if any(fnmatch.fnmatchcase(path, pattern) for pattern in TOOLING_PATTERNS):
+        return "tooling"
+    # Any other script (generators, research helpers, discovery, their tests and fixtures)
+    # is off the verification path: it keeps every CLI, corpus and explorer check through the
+    # tooling kind but selects no Comparator results and no full NanoDa run (#2355).
+    if path.startswith("scripts/") and path not in VERIFICATION_PATH_SCRIPTS:
         return "tooling"
     if changed_module(path):
         return "lean"
@@ -279,8 +303,8 @@ def impact_plan(root: Path, changed: Iterable[str] | None, *, main: bool = False
               "comparator_library": library or report,
               # The truth-cli job (Rust tests, golden replay) depends only on the CLI and its
               # fixtures; an exact diff inside corpus data or Lean changes neither, so only CLI
-              # changes and full runs (unknown or script inputs, main formal changes, nightly)
-              # re-run it.
+              # changes and full runs (unknown or verification-path inputs, main formal changes,
+              # nightly) re-run it; any other script counts as a CLI change here.
               "truth_cli": full or tooling, "full": full}
     return {"mode": mode, "selected": selected, "checks": checks, "reason": reason}
 

@@ -116,9 +116,43 @@ class AffectedResultsTest(unittest.TestCase):
             with self.subTest(path=path):
                 self.assertEqual(self.select(path, "docs/x.md"), everything)
 
-    def test_script_changes_use_the_conservative_safety_path(self):
-        self.assertEqual(self.select("scripts/source_evidence.py", "scripts/test_scaffold_result.py"),
-                         ("full", ["RESULT-A", "RESULT-B", "RESULT-C"]))
+    def test_scripts_off_the_verification_path_keep_checks_without_proof_shards(self):
+        # #2355: only the scripts that select, build, export or check results force a full
+        # Comparator run; any other script keeps every Lean, CLI, test and explorer check.
+        for path in ("scripts/source_evidence.py", "scripts/test_scaffold_result.py", "scripts/new.py",
+                     "scripts/Discover.lean", "scripts/discover_blueprint.py", "scripts/root_imports.py",
+                     "scripts/testdata/frontier-transcription-closure.json", "scripts/nested/x.py"):
+            with self.subTest(path=path):
+                self.assertEqual(ar.input_kind(path), "tooling")
+                plan = ar.impact_plan(self.root, [path])
+                self.assertEqual((plan["mode"], plan["selected"]), ("subset", []))
+                for key in ("lean", "truth_cli", "explorer", "explorer_tests", "report", "comparator_library"):
+                    self.assertTrue(plan["checks"][key], key)
+                self.assertFalse(plan["checks"]["full"])
+                self.assertEqual(ar.nanoda_scope(self.root, [path]), ("scoped", []))
+
+    def test_verification_path_scripts_read_only_listed_scripts(self):
+        # Fails when a verification-path script starts reading or importing a script that
+        # is not listed, which would otherwise escape the full run (#2355).
+        repo = Path(__file__).resolve().parent.parent
+        listed = set(ar.VERIFICATION_PATH_SCRIPTS)
+        # A shell script runs a script it names on a non-comment line; a Python script uses
+        # the local modules it imports (anywhere, including function-local imports). Script
+        # names inside data (pattern tables, fixtures) are not uses.
+        run = re.compile(r"scripts/([A-Za-z0-9_.-]+)")
+        imp = re.compile(r"^\s*(?:from|import)\s+([A-Za-z_][A-Za-z0-9_]*)", re.M)
+        for path in sorted(listed):
+            text = (repo / path).read_text(encoding="utf-8")
+            used = set()
+            if path.endswith(".sh"):
+                for line in text.splitlines():
+                    if not line.lstrip().startswith("#"):
+                        used |= {f"scripts/{n.rstrip('.')}" for n in run.findall(line)}
+            if path.endswith((".py", ".sh")):
+                used |= {f"scripts/{m}.py" for m in imp.findall(text)}
+            used = {u for u in used if (repo / u).is_file()}
+            with self.subTest(path=path):
+                self.assertLessEqual(used, listed, sorted(used - listed))
 
     def test_nanoda_scope_is_changed_modules_and_reverse_dependents(self):
         self.assertEqual(
@@ -350,10 +384,9 @@ class ImpactPlanTest(unittest.TestCase):
                 self.assertEqual(main["selected"], ["RESULT-A", "RESULT-B", "RESULT-C"])
 
     def test_unlisted_retrieval_scripts_and_fixtures_keep_full_fallback(self):
-        for path in ("scripts/retrieval_new.py", "scripts/test_retrieval_new.py",
-                     "scripts/retrieval_benchmark.py.bak", "scripts/nested/retrieval_benchmark.py",
-                     "scripts/testdata/retrieval-correctness-new.json",
-                     "scripts/testdata/retrieval-correctness-oracle.json.bak"):
+        # Since #2355 any script off the verification path is tooling; only inputs outside
+        # scripts/ fall back to a full run.
+        for path in ("retrieval_new.py", "tests/test_retrieval_new.py", "retrieval/benchmark.json"):
             with self.subTest(path=path):
                 plan = self.plan("scripts/retrieval_benchmark.py", path)
                 self.assertEqual((plan["mode"], plan["selected"]),
@@ -365,7 +398,7 @@ class ImpactPlanTest(unittest.TestCase):
         for path in ("scripts/affected_results.py", "scripts/verify-all.sh", "scripts/verify-result.sh",
                      "scripts/test_affected_results.py", "scripts/bootstrap-verifier.sh",
                      "verifier/Cargo.lock", "verifier/src/main.rs",
-                     ".github/workflows/ci.yml", "lean-toolchain", "lakefile.toml", "scripts/truth_other.py"):
+                     ".github/workflows/ci.yml", "lean-toolchain", "lakefile.toml", "scripts/result_configs.py"):
             with self.subTest(path=path):
                 self.assertNotEqual(ar.input_kind(path), "tooling")
                 plan = self.plan("truth/src/frontier.rs", "scripts/retrieval_benchmark.py", path)
@@ -412,9 +445,9 @@ class ImpactPlanTest(unittest.TestCase):
                 self.assertEqual(plan["selected"], [])
 
     def test_uncertain_tooling_generator_and_verifier_inputs_run_everything(self):
-        for path in ("unknown", "docs/executable.py", "TruthCore/new.data", "scripts/new.py",
-                     "scripts/source_evidence.py", "scripts/root_imports.py", "scripts/affected_results.py",
-                     "scripts/test_affected_results.py", "scripts/testdata/frontier-transcription-closure.json",
+        for path in ("unknown", "docs/executable.py", "TruthCore/new.data", "scripts/affected_results.py",
+                     "scripts/test_affected_results.py", "scripts/verify-library.sh",
+                     "scripts/TruthCoreConstants.lean", "scripts/corpus_records.py",
                      "scripts/verifier-pins.env", ".github/workflows/ci.yml", ".github/actions/new/action.yml",
                      "verifier/README.md", "lean-toolchain", "lake-manifest.json"):
             with self.subTest(path=path):
