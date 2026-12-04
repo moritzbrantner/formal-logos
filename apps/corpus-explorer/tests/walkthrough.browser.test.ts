@@ -160,9 +160,15 @@ test("walkthrough: skip, keyboard and button answers, review vs decision, revisi
   await page.getByRole("navigation", { name: "Breadcrumb" }).getByRole("button", { name: route.label }).waitFor();
   await page.getByRole("button", { name: /^← Return to/ }).click();
   await page.getByRole("heading", { name: route.label, exact: true }).waitFor();
+  // Back steps through the same places: the alternative, then the original route.
+  const current = () => Promise.resolve(new URL(page.url()).searchParams.get("a"));
   await page.goBack();
+  const alternative = await eventually(current, (id) => id !== route.id);
+  expect(alternative).not.toBe(route.id);
+  await page.getByRole("heading", { name: route.label, exact: true }).waitFor({ state: "detached" });
   await page.goBack();
-  expect(new URL(page.url()).searchParams.get("a")).toBe(route.id);
+  expect(await eventually(current, (id) => id === route.id)).toBe(route.id);
+  await page.getByRole("heading", { name: route.label, exact: true }).waitFor();
   expect(errors).toEqual([]);
   await context.close();
 }, 120000);
