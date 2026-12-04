@@ -2,7 +2,7 @@ import { legacyUuid } from "./corpus-ids";
 import type { ClosureReason, FloorEntry, FrontierReport, StatementStatus } from "./site-state";
 
 /**
- * Derived proposition graph for the /graph page (#161).
+ * Derived proposition graph (#161), used by the Worldview Explorer deck and answers page.
  *
  * This is a view over the typed corpus records, never a canonical model
  * (docs/corpus-model.md, "Composition and visualization"). Statements and
@@ -18,45 +18,6 @@ import type { ClosureReason, FloorEntry, FrontierReport, StatementStatus } from 
 export const DEFAULT_ROOT_STATEMENT_ID = legacyUuid("statement", "STMT-CATHOLICISM-TRUE");
 
 export type GraphStatus = StatementStatus;
-
-export const GRAPH_STATUSES: ReadonlyArray<{ id: GraphStatus; label: string; description: string }> = [
-  {
-    id: "proved",
-    label: "Verified consequence",
-    description: "A checked derivation (a registered weakening of a stronger version included); its premises may remain unestablished.",
-  },
-  {
-    id: "transcription",
-    label: "Transcription or restatement only",
-    description:
-      "Conclusion only of transcription results (invariant 16): declared in the result record, or a proof that applies one premise or only assembles premises; or of results whose premises restate it over free parameters (#2190). Verified, but not progress by itself. It is closed (off the frontier) only when every premise of such a result is closed.",
-  },
-  {
-    id: "self-evident",
-    label: "Self-evident",
-    description:
-      "Marked self_evident, and its floor basis criterion holds on the current records (#500). A marking whose criterion fails closes nothing and takes the next status.",
-  },
-  {
-    id: "defended",
-    label: "Alternatives refuted",
-    description: "Every recorded alternative is refuted by a verified argument whose premises are all established.",
-  },
-  { id: "alternative", label: "Alternative", description: "Recorded as an alternative to another statement." },
-  { id: "objection", label: "Objection", description: "Recorded as an objection attacking another statement." },
-  {
-    id: "open",
-    label: "Open premise",
-    description:
-      "Premise of an argument that is not closed: not proved (other than by a transcription from closed premises), self-evident or defended. The frontier.",
-  },
-  {
-    id: "derived",
-    label: "Intermediate step",
-    description: "Output of an inference step that is not an argument conclusion with a result.",
-  },
-  { id: "source-only", label: "Source reading only", description: "Stated by a source; no argument uses it yet." },
-];
 
 export type FrontierDepth = "bare" | "supported" | "stated";
 
@@ -149,10 +110,6 @@ export type GraphStatement = {
   closureReason?: ClosureReason;
   /** Its upward argument walk reaches the root (`reaching_root_statements` of `truth frontier`). */
   reachesRoot: boolean;
-  /** Import area of its Lean namespace (scripts/root_imports.py); set by the /graph buckets. */
-  area?: string;
-  /** Lane owning that area (AGENTS.md, "Lanes"); set by the /graph buckets. */
-  lane?: string;
   /** Open premise by the truth frontier rule. */
   frontier: boolean;
   /**
@@ -253,21 +210,6 @@ export function recordedNegationPairs(graph: PropositionGraph): Array<[string, s
     pairs.set(pair.join("\0"), pair);
   }
   return [...pairs.values()].sort((a, b) => a[0].localeCompare(b[0]) || a[1].localeCompare(b[1]));
-}
-
-/** Research links influence navigation and layout, never premise closure. */
-export function researchLinkedStatements(graph: PropositionGraph) {
-  const linked = new Set<string>();
-  for (const relation of graph.relations) {
-    if (relation.subject === relation.object) continue;
-    linked.add(relation.subject);
-    linked.add(relation.object);
-  }
-  for (const [left, right] of recordedNegationPairs(graph)) {
-    linked.add(left);
-    linked.add(right);
-  }
-  return linked;
 }
 
 function push<K, V>(map: Map<K, V[]>, key: K, value: V) {

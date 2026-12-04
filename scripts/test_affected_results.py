@@ -727,7 +727,7 @@ class ExplorerInputsTest(unittest.TestCase):
     def test_explorer_code_changes_run_the_explorer(self):
         changed = [
             "apps/corpus-explorer/src/lib/corpus.ts",
-            "apps/corpus-explorer/tests/graph-buckets.browser.test.ts",
+            "apps/corpus-explorer/tests/worldview.browser.test.ts",
             "bun.lock",
             "scripts/corpus_ids.py",
             "scripts/bundle_audit.py",

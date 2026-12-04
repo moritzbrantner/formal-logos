@@ -4,8 +4,7 @@ import { disambiguationsForDefinition, findDefinition, findStatement, getCorpus,
 import { DEFAULT_ROOT_STATEMENT_ID } from "./proposition-graph";
 import { getPropositionGraph } from "./proposition-graph-data";
 import { getDossiers } from "./premise-dossier";
-import { getVerifiedConfigurations } from "./verified-configurations";
-import { certifiedCores } from "@/app/atlas/atlas-model";
+import { certifiedBeliefCores, getVerifiedConfigurations } from "./verified-configurations";
 import { deckPool, isLogicPrinciple, visitorReadability } from "./worldview-deck";
 
 /** A linked sense, quoted from its definition record; never paraphrased here. */
@@ -145,15 +144,7 @@ export function getDeckData(): DeckData {
   }
 
   const verified = getVerifiedConfigurations();
-  const cores = (verified?.cases ?? []).flatMap((configuration) => certifiedCores(configuration).map((core) => ({
-    key: configuration.id + "::" + core.key,
-    caseId: configuration.id,
-    caseLabel: nameOf(configuration.id),
-    resultLabels: Object.fromEntries(core.result_ids.map((resultId) => [resultId, nameOf(resultId)])),
-    profile: `Profile ${configuration.semantics.id} · Logic ${configuration.semantics.logic} · Frame ${configuration.semantics.frame} · Domain ${configuration.semantics.domain} · Identity ${configuration.semantics.identity} · Vocabulary ${configuration.semantics.vocabulary}`,
-    statementIds: core.statement_ids,
-    resultIds: core.result_ids,
-  })));
+  const cores = certifiedBeliefCores(verified, nameOf);
   cached = { root, model, pool, deferred, statements, certifiedCores: cores, hasCertifiedEvidence: Boolean(verified) };
   return cached;
 }

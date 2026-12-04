@@ -48,7 +48,6 @@ export function ResearchComparison({ dossier }: { dossier: PremiseDossier }) {
     <h3 className="mt-4 font-semibold">Remaining gap and next step</h3>
     {dossier.attempts.filter((attempt) => attempt.blocker).map((attempt) => <p className="mt-2" key={attempt.id}><Link className="link-quiet" href={`/attempts/${attempt.id}`}>{attempt.kind} · {attempt.outcome}</Link>: {attempt.blocker}</p>)}
     <p className="mt-2">Next: inspect the recorded attempt evidence and resolve a named open condition, or select an untested sense/rival cell and record its exact comparison assumptions. Attempt success alone supplies no proof status.</p>
-    <Link className="link-quiet mt-3 inline-block" href="/progress">Find another argument, proposition or sense</Link>
   </section>;
 }
 
