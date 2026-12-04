@@ -4,6 +4,7 @@
   "legacy_id": "UNDERIVED-ESSENCE-INTERFACE-CONTROLS",
   "premise_statement_ids": [],
   "conclusion_statement_id": "0ab7fef2-7a05-53f2-99c2-34f768c763b0",
+  "sense_mixing_control": true,
   "inference_ids": [
     "f4bfccc9-2724-50e4-891b-40fe1a44d5d1"
   ],

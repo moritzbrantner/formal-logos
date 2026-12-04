@@ -1,1 +1,18 @@
-{"id": "e39a4fce-ccaf-5862-836e-9317923842f3", "label": "The reduced nominal description suffices for the name 'GOD_2' to apply: if a being is the only…", "legacy_id": "STMT-GOD-NAMES-THE-UNIQUE-MAXIME-ENS", "paraphrase": "The reduced nominal description suffices for the name 'God' to apply: if a being is the only being maximal in being and causes the being of every other being, it is God. The source descriptions add 'remote from all' (q.13 a.8 ad 2) and 'cause of goodness and every perfection' (quarta via); this statement drops them. Version (b) of its discharge (AQUINAS-REDUCED-DESCRIPTION-OF-GOD-SUFFICES) derives it from the fuller definition STMT-GOD-NAMES-THE-FULLY-DESCRIBED-PRINCIPLE.", "lean_declaration": "TruthCore.Case.Catholicism.GodNamesTheUniqueMaximeEns", "definition_ids": ["23e73af5-a0df-5838-9689-5899c37fdcda", "a2a8de58-42e0-5481-b7fb-848ae8602036", "211a6432-8b8f-53ed-85e3-75173bb15b24", "16cf8319-84c7-5e24-9d18-5942b99c2e67", "ad844320-77ce-5786-96d7-4b02f874269d"], "disambiguation_ids": ["205a39c3-915d-5fe4-8076-a9ff91329e08", "4f1d0cf6-88ba-59e3-814d-01450c2bf282"]}
+{
+  "id": "e39a4fce-ccaf-5862-836e-9317923842f3",
+  "label": "The reduced nominal description suffices for the name 'GOD_2' to apply: if a being is the only…",
+  "legacy_id": "STMT-GOD-NAMES-THE-UNIQUE-MAXIME-ENS",
+  "paraphrase": "The reduced nominal description suffices for the name 'God' to apply: if a being is the only being maximal in being and causes the being of every other being, it is God. The source descriptions add 'remote from all' (q.13 a.8 ad 2) and 'cause of goodness and every perfection' (quarta via); this statement drops them. Version (b) of its discharge (AQUINAS-REDUCED-DESCRIPTION-OF-GOD-SUFFICES) derives it from the fuller definition read at the Summa's God; from STMT-GOD-NAMES-THE-FULLY-DESCRIBED-PRINCIPLE, which reads God as IsGod (GOD_4), it needs the GOD_4 to GOD_2 identification 3273cc64 as well (#2239).",
+  "lean_declaration": "TruthCore.Case.Catholicism.GodNamesTheUniqueMaximeEns",
+  "definition_ids": [
+    "23e73af5-a0df-5838-9689-5899c37fdcda",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "16cf8319-84c7-5e24-9d18-5942b99c2e67",
+    "ad844320-77ce-5786-96d7-4b02f874269d"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08",
+    "4f1d0cf6-88ba-59e3-814d-01450c2bf282"
+  ]
+}

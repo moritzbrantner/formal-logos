@@ -1,0 +1,19 @@
+{
+  "id": "709fe3bc-6cd8-4279-8e76-bc70734446dd",
+  "label": "Maxime ens is GOD_4, via full description at GOD_4 (inference)",
+  "input_statement_ids": [
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497",
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "f8ba2429-b4f1-5712-a4d3-798213963d34",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "eaa4c679-98a3-5e82-95ff-18bd1177ce74",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+  ],
+  "output_statement_id": "01edb01a-15ba-4a8c-b360-fa354ee24ddc",
+  "rule": "Thin composition: apply the frozen full-description result at IsGod",
+  "meaning": "Thin composition, not an independent derivation: the frozen result 3e86eea5's theorem (MaximeEnsIsGodViaFullDescription.maximeEnsIsGodViaFullDescription) applied at Signature.IsGod, where the root's naming premise 1ec205ed is read and filled. A maximum in being causes the being of every other being (genus principle at esse), is the only maximum, causes every perfection of every other being and is part of nothing, so it meets the full description and 1ec205ed makes it GOD_4. One sense throughout at the conclusion (GOD_4); the GOD_1 to GOD_4 passage is 1ec205ed's own, as on the root routes.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

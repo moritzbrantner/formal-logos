@@ -121,7 +121,7 @@ pub const HELP: &str = "Usage: truth [--root PATH] [--json] status
        truth [--root PATH] [--json] index (build | search WORDS [--limit N] | show ID | duplicates [notes [check]] | summary
              | parity | export PATH | bundle --case ID [--premise STATEMENT]...
              | compare --case ID [--left STATEMENT]... [--right STATEMENT]...)
-       truth [--root PATH] [--json] senses (report [--write] | allowlist [--write] | ratchet --base REV)
+       truth [--root PATH] [--json] senses (report [--write] | allowlist [--write] | ratchet --base REV | triage [--term LABEL] [--argument ID])
        truth [--root PATH] [--json] semantics TARGET [--frontier-root STATEMENT] [--limit N]
        truth [--root PATH] [--json] semantics [--premise STATEMENT]... --conclusion STATEMENT
              [--definition DEF]... [--bridge STATEMENT[@SENSE,SENSE]]... [--strict]

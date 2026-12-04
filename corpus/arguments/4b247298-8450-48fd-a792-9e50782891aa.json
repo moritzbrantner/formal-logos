@@ -1,0 +1,47 @@
+{
+  "id": "4b247298-8450-48fd-a792-9e50782891aa",
+  "label": "Maxime ens is GOD_2, via full description identity at GOD_2",
+  "premise_statement_ids": [
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497",
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "f8ba2429-b4f1-5712-a4d3-798213963d34",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "eaa4c679-98a3-5e82-95ff-18bd1177ce74",
+    "30a433e0-5ec0-40a1-b75d-2a05ef30774e"
+  ],
+  "conclusion_statement_id": "957a71fe-ba7e-5633-bef2-f5d287362fc5",
+  "inference_ids": [
+    "b6d6264d-b249-4610-b54e-c3d50cdd285d"
+  ],
+  "meaning": "The frozen result 'Whatever is maximal in being is GOD_2, in the sense in which ST I…, via full description identity' [7be49bc0] with its naming premise read as what its theorem takes: the fuller naming at the Summa's God (GOD_2), not 1ec205ed at IsGod (GOD_4). The derivation is the frozen result's. An open weaker alternative to the composition that takes 1ec205ed at IsGod with the identification 3273cc64, since that pair entails this premise (summaNamingFromClassical) and no converse is claimed.",
+  "definition_ids": [
+    "ad844320-77ce-5786-96d7-4b02f874269d",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "500ba323-cca5-5b35-8b75-947008256c43",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "25e19d5a-5cdf-5916-a888-f6a0ce970f11",
+    "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
+    "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "18945900-2de0-5040-bdab-26268f257684",
+    "16cf8319-84c7-5e24-9d18-5942b99c2e67",
+    "53b02c11-a28b-57c2-8d2e-7e013893db7e",
+    "23e73af5-a0df-5838-9689-5899c37fdcda"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08",
+    "4f1d0cf6-88ba-59e3-814d-01450c2bf282"
+  ],
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "295c9096-50b8-4ccd-960e-f833730a0774",
+      "to": "b11d7317-49bb-4c03-b1aa-fefada6943ff",
+      "statement_id": "30a433e0-5ec0-40a1-b75d-2a05ef30774e"
+    }
+  ]
+}

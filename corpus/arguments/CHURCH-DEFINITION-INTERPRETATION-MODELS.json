@@ -4,6 +4,7 @@
   "legacy_id": "CHURCH-DEFINITION-INTERPRETATION-MODELS",
   "premise_statement_ids": [],
   "conclusion_statement_id": "2a6337d9-029e-5c1d-aea2-0cd143edbb14",
+  "sense_mixing_control": true,
   "inference_ids": [
     "5c48c96e-9860-53f9-90ec-4710d63394c7"
   ],

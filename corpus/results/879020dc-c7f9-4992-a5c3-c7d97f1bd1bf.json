@@ -1,0 +1,11 @@
+{
+  "id": "879020dc-c7f9-4992-a5c3-c7d97f1bd1bf",
+  "label": "Summa GOD_2 full naming from the GOD_4 naming and GOD_4 is GOD_2",
+  "argument_id": "a574ac2f-40ac-4605-9f52-b0870054bcf3",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.summaNamingFromClassical",
+  "comparator_config": "results/879020dc-c7f9-4992-a5c3-c7d97f1bd1bf/comparator.json",
+  "status": "solution-present",
+  "description": "The root's naming premise 1ec205ed at Signature.IsGod (GOD_4) and the open identification 3273cc64 (whatever is GOD_4 is GOD_2) give the naming premise at the Summa's God: for a unique fully described m, 1ec205ed gives IsGod m and 3273cc64 gives God m. Places the GOD_2 reading as a consequence of the pair; it establishes neither."
+}

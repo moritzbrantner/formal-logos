@@ -1,0 +1,11 @@
+{
+  "id": "6c65a2c8-83b0-4035-a0d5-35c9c84b37ca",
+  "label": "Maxime ens is GOD_2, via full description identity at GOD_2",
+  "argument_id": "4b247298-8450-48fd-a792-9e50782891aa",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.maximeEnsIsGodViaFullDescriptionIdentity",
+  "comparator_config": "results/6c65a2c8-83b0-4035-a0d5-35c9c84b37ca/comparator.json",
+  "status": "solution-present",
+  "description": "The frozen result 'Whatever is maximal in being is GOD_2, in the sense in which ST I…, via full description identity' [7be49bc0] with its naming premise read as what its theorem takes: the fuller naming at the Summa's God (GOD_2), not 1ec205ed at IsGod (GOD_4). The derivation is the frozen result's. An open weaker alternative to the composition that takes 1ec205ed at IsGod with the identification 3273cc64, since that pair entails this premise (summaNamingFromClassical) and no converse is claimed."
+}

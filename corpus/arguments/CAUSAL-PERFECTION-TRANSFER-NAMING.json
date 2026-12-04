@@ -44,5 +44,10 @@
   ],
   "strong_version_needed": {
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to m = m' in AtMostOneMaximeEns.atMostOneMaximeEns, reached through CausalPerfectionTransfer.naming. There uniqueness of maxima in being is proved before any maximum is named GOD_4 (the naming premise takes uniqueness as an antecedent), so neither side is a GOD_4 candidate at that point. LocalLogic (ca432e24) decides only whether a bearer in act is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
+  },
+  "superseded": {
+    "by": "6b50ea3c-6cec-45dd-b673-910b0de48559",
+    "reason": "Its frozen theorem applies the naming premise 1ec205ed, which the records and every root route read at Signature.IsGod (GOD_4), at the free God parameter of its GOD_2 conclusion, so as recorded it passes GOD_4 to GOD_2 with no premise relating the senses, and the frozen theorem cannot carry that bridge. The successor applies the same frozen theorem with 1ec205ed at IsGod and the open identification 3273cc64 (ClassicalGodIsSummaGod, GOD_4 to GOD_2) as an explicit premise. Superseded 2026-12-04 (owner decision on the challenge of #2368).",
+    "reference": "#2239"
   }
 }

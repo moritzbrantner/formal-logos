@@ -9,7 +9,7 @@
   "inference_ids": [
     "3795951c-2f8b-5168-aa2d-3b9e4dc2d1ec"
   ],
-  "meaning": "Strength registration (not a route step): the reduced naming leaf entails the fuller one, because the fuller description adds antecedents (cause of every perfection; remote from all). Backs the strengthens relation from the reduced to the fuller leaf.",
+  "meaning": "Strength registration (not a route step): the reduced naming leaf entails the fuller one, because the fuller description adds antecedents (cause of every perfection; remote from all). Formerly backed relation f2ac92e7 (reduced strengthens fuller), retracted in #2368: the theorem is a single-God schema, while the two statements read God as GOD_2 and GOD_4; the GOD_2 strength order is registered in specs/summa-god-full-naming.toml.",
   "definition_ids": [
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "23e73af5-a0df-5838-9689-5899c37fdcda",
@@ -23,5 +23,10 @@
   "disambiguation_ids": [
     "205a39c3-915d-5fe4-8076-a9ff91329e08",
     "4f1d0cf6-88ba-59e3-814d-01450c2bf282"
-  ]
+  ],
+  "superseded": {
+    "by": "5b3b935c-9c64-5936-b74c-2392f33a6d19",
+    "reason": "Its frozen theorem is a single-God schema: it derives the fuller naming premise 1ec205ed, read at Signature.IsGod (GOD_4), from the reduced naming premise e39a4fce, read at the Summa's God (GOD_2), so as recorded it passes GOD_2 to GOD_4 with no premise relating the senses, and the frozen theorem cannot carry that bridge. The successor GOD-NAMES-DESCRIBED-FROM-SUMMA derives the same conclusion from e39a4fce with the GOD_2 to GOD_4 bridge e165f4aa. The strength relation f2ac92e7 it verified is retracted; the GOD_2 strength order is registered separately. Superseded 2026-12-04 (owner decision on the challenge of #2368).",
+    "reference": "#2239"
+  }
 }

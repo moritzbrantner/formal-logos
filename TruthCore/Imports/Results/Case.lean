@@ -22,6 +22,7 @@ public import TruthCore.Results.Case.Catholicism.AttributesFromEsse.Solution
 public import TruthCore.Results.Case.Catholicism.CausalFinitism.Solution
 public import TruthCore.Results.Case.Catholicism.CauseOfBeingHasBeing.Solution
 public import TruthCore.Results.Case.Catholicism.ClassicalAttributesJointWitness.Solution
+public import TruthCore.Results.Case.Catholicism.ClassicalGodIsSummaGodDerivation.Solution
 public import TruthCore.Results.Case.Catholicism.DeadEndFreeSuccessor.Solution
 public import TruthCore.Results.Case.Catholicism.DivineLoveRoute.Solution
 public import TruthCore.Results.Case.Catholicism.DivineLoveSenseRoute.Solution
@@ -43,10 +44,12 @@ public import TruthCore.Results.Case.Catholicism.FromQuartaViaWithClassicalAttri
 public import TruthCore.Results.Case.Catholicism.FromQuartaViaWithoutTruthBridge.Solution
 public import TruthCore.Results.Case.Catholicism.GodIncorruptibility.Solution
 public import TruthCore.Results.Case.Catholicism.GodIsOneFromEsse.Solution
+public import TruthCore.Results.Case.Catholicism.GodSenseBridgesFromMaximeEns.Solution
 public import TruthCore.Results.Case.Catholicism.GoedelDeadEndExclusion.Solution
 public import TruthCore.Results.Case.Catholicism.ImmanentOrigins.Solution
 public import TruthCore.Results.Case.Catholicism.MaximalBeingCauseExclusion.Solution
 public import TruthCore.Results.Case.Catholicism.MaximeEnsIsGodStrength.Solution
+public import TruthCore.Results.Case.Catholicism.MaximeEnsSummaGod.Solution
 public import TruthCore.Results.Case.Catholicism.MaximumFirstByPriorCause.Solution
 public import TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution
 public import TruthCore.Results.Case.Catholicism.MoreInBeingRerouteB.Solution
@@ -104,4 +107,5 @@ public import TruthCore.Results.Case.Catholicism.StrengthConsumers.RootIdentity.
 public import TruthCore.Results.Case.Catholicism.StrengthConsumers.RootQ11.Solution
 public import TruthCore.Results.Case.Catholicism.StrengthConsumers.StageOneFull.Solution
 public import TruthCore.Results.Case.Catholicism.SummaGodApplication.Solution
+public import TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Solution
 public import TruthCore.Results.Case.Catholicism.WeakEsseCalibration.Solution

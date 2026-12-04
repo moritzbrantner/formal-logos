@@ -1,0 +1,11 @@
+{
+  "id": "23f022c1-7f17-4d60-b4c3-a5ba9daa5c61",
+  "label": "Maxime ens is GOD_2, by perfection-transfer naming at GOD_2",
+  "argument_id": "1d8f4ad1-7ecc-4c65-96eb-0059e60e6561",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.causalPerfectionTransferNaming",
+  "comparator_config": "results/23f022c1-7f17-4d60-b4c3-a5ba9daa5c61/comparator.json",
+  "status": "solution-present",
+  "description": "The frozen result 'Whatever is maximal in being is GOD_2…, from What is maximal in a GENUS_2 is the cause… and 7 more' [1ac60473] with its naming premise read as what its theorem takes: the fuller naming at the Summa's God (GOD_2), not 1ec205ed at IsGod (GOD_4). The derivation is the frozen result's. An open weaker alternative to the composition that takes 1ec205ed at IsGod with the identification 3273cc64, since that pair entails this premise (summaNamingFromClassical) and no converse is claimed."
+}

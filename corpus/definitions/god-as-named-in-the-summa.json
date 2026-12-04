@@ -11,5 +11,5 @@
     "36e89125-feeb-5dc9-af07-e4e3f637a9bc"
   ],
   "lean_declaration": "TruthCore.Case.Catholicism.GodNamesTheUniqueMaximeEns",
-  "note": "Stipulated by the case: no source states the reduced description. Its sufficiency is the open premise STMT-GOD-NAMES-THE-UNIQUE-MAXIME-ENS, which the q.13 a.8 ad 2 and quarta via passages support without stating. Version (b) of its discharge (AQUINAS-REDUCED-DESCRIPTION-OF-GOD-SUFFICES) derives it from the fuller STMT-GOD-NAMES-THE-FULLY-DESCRIBED-PRINCIPLE by showing that the unique maximum in being also has the omitted properties."
+  "note": "Stipulated by the case: no source states the reduced description. Its sufficiency is the open premise STMT-GOD-NAMES-THE-UNIQUE-MAXIME-ENS, which the q.13 a.8 ad 2 and quarta via passages support without stating. Version (b) of its discharge (AQUINAS-REDUCED-DESCRIPTION-OF-GOD-SUFFICES) derives it from the fuller STMT-GOD-NAMES-THE-FULLY-DESCRIBED-PRINCIPLE, with the GOD_4 to GOD_2 identification 3273cc64 (that premise reads God as IsGod), by showing that the unique maximum in being also has the omitted properties. The God binders of MaximeEnsIsGod, GodNamesTheUniqueMaximeEns and SummaGodNamesTheFullyDescribedPrinciple carry this sense as lean_parameters tags (#2239, #2368)."
 }

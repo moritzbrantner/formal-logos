@@ -25,6 +25,22 @@
         {
           "declaration": "TruthCore.Causality.SpineRivalsAttributes.FirstBeingIsAComponentReading",
           "parameter": "ComponentOf"
+        },
+        {
+          "declaration": "TruthCore.Ontology.NaturalismContrasts.ExistingProperPartsAreComponents",
+          "parameter": "ComponentOf"
+        },
+        {
+          "declaration": "TruthCore.Ontology.NaturalismContrasts.ExistingComponentsMakeWholeComposite",
+          "parameter": "ComponentOf"
+        },
+        {
+          "declaration": "TruthCore.Ontology.NaturalismContrasts.NoExistingSimpleRemote",
+          "parameter": "ComponentOf"
+        },
+        {
+          "declaration": "TruthCore.Ontology.NaturalismContrasts.RemoteSimplePopulationConstraint",
+          "parameter": "ComponentOf"
         }
       ]
     }

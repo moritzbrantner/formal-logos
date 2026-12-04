@@ -1,0 +1,13 @@
+{
+  "id": "a1965efb-c50b-4e6d-90ee-3317ebd010eb",
+  "label": "GOD_4 is GOD_2 from maxime ens is GOD_2 (inference)",
+  "input_statement_ids": [
+    "957a71fe-ba7e-5633-bef2-f5d287362fc5",
+    "4c79298d-ee09-5e99-9ced-1be92c19b4cc"
+  ],
+  "output_statement_id": "3273cc64-1739-4319-9fd2-73506ba29e20",
+  "rule": "Compose the two inclusions through the maximum in being",
+  "meaning": "A GOD_4 bearer is maximal in being (4c79298d), and every maximum in being is GOD_2 (957a71fe), so it is GOD_2. A smaller sufficient set for the identification 3273cc64 than the naming-premise derivations: it needs neither GodCausesBeingOfAllOthers (86d02b69) nor AtMostOneMaximeEns (5a594b1e). 957a71fe gives a sufficient condition for GOD_2; it is itself concluded from GOD_2 naming premises, so on a route that concludes 957a71fe this derivation is circular.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

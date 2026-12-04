@@ -1,1 +1,16 @@
-{"id": "2cd6c043-5feb-5b90-b34c-257ae71cd958", "label": "A being is the only being maximal in being and causes the being of every other being", "legacy_id": "STMT-REDUCED-DESCRIPTION-MET", "paraphrase": "A being is the only being maximal in being and causes the being of every other being (assumption).", "definition_ids": ["a2a8de58-42e0-5481-b7fb-848ae8602036", "211a6432-8b8f-53ed-85e3-75173bb15b24", "ad844320-77ce-5786-96d7-4b02f874269d"]}
+{
+  "id": "2cd6c043-5feb-5b90-b34c-257ae71cd958",
+  "label": "A being is the only being maximal in being and causes the being of every other being",
+  "legacy_id": "STMT-REDUCED-DESCRIPTION-MET",
+  "paraphrase": "A being is the only being maximal in being and causes the being of every other being (assumption).",
+  "definition_ids": [
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "ad844320-77ce-5786-96d7-4b02f874269d"
+  ],
+  "connection_plan": {
+    "target_statement_id": "e39a4fce-ccaf-5862-836e-9317923842f3",
+    "missing_bridge": "An inference-step record for the successor composition b58d32c5, which reuses this step of the superseded derivation 2dc44ef4 (ReducedDescriptionSuffices) unchanged through its frozen theorem, or for the GOD_2 route result that applies the same theorem with the Summa-God full naming premise.",
+    "blocker": "Not a substantive blocker: the batch tool records one inference per thin composition, so the intermediate steps of the reused frozen derivation are recorded only on the superseded argument; inference-step records for b58d32c5 or 47265c49 could be written by hand instead (#2368, #2239)."
+  }
+}

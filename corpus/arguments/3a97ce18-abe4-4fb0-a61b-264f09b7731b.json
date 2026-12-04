@@ -1,0 +1,33 @@
+{
+  "id": "3a97ce18-abe4-4fb0-a61b-264f09b7731b",
+  "label": "GOD_4 is GOD_2 from maxime ens is GOD_2",
+  "premise_statement_ids": [
+    "957a71fe-ba7e-5633-bef2-f5d287362fc5",
+    "4c79298d-ee09-5e99-9ced-1be92c19b4cc"
+  ],
+  "conclusion_statement_id": "3273cc64-1739-4319-9fd2-73506ba29e20",
+  "inference_ids": [
+    "a1965efb-c50b-4e6d-90ee-3317ebd010eb"
+  ],
+  "meaning": "A GOD_4 bearer is maximal in being (4c79298d), and every maximum in being is GOD_2 (957a71fe), so it is GOD_2. A smaller sufficient set for the identification 3273cc64 than the naming-premise derivations: it needs neither GodCausesBeingOfAllOthers (86d02b69) nor AtMostOneMaximeEns (5a594b1e). 957a71fe gives a sufficient condition for GOD_2; it is itself concluded from GOD_2 naming premises, so on a route that concludes 957a71fe this derivation is circular.",
+  "definition_ids": [
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "23e73af5-a0df-5838-9689-5899c37fdcda",
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "ad844320-77ce-5786-96d7-4b02f874269d"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08",
+    "4f1d0cf6-88ba-59e3-814d-01450c2bf282"
+  ],
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "to": "b11d7317-49bb-4c03-b1aa-fefada6943ff",
+      "statement_id": "3273cc64-1739-4319-9fd2-73506ba29e20",
+      "role": "conclusion"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "e02ef33a-52c5-4456-9700-781d802dba8a",
+  "label": "GOD_2 is GOD_4 from GOD_2 is maximal and maxime ens is GOD_4",
+  "argument_id": "de9217c4-a40e-49b0-bf57-41ae62cedf7c",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.GodSenseBridgesFromMaximeEns.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.GodSenseBridgesFromMaximeEns.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.GodSenseBridgesFromMaximeEns.summaGodIsClassicalGodFromMaximum",
+  "comparator_config": "results/e02ef33a-52c5-4456-9700-781d802dba8a/comparator.json",
+  "status": "solution-present",
+  "description": "Every GOD_2 bearer is maximal in being (f790dfca), and every maximum in being is GOD_4, so every GOD_2 bearer is GOD_4. Unlike 31e93031 (summaFromCommonMaximum) it needs no GodExists premise, so it can serve routes that conclude GodExists. Through 'whatever is maximal in being is GOD_4' it rests on the root's naming premise 1ec205ed, so it cannot serve the closure of 1ec205ed itself (which since #2368 runs through 5b3b935c and e165f4aa)."
+}
