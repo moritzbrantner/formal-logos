@@ -12,5 +12,6 @@
   "disambiguation_ids": [
     "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
     "508617ab-cf24-5f3b-a387-64b3991359ec"
-  ]
+  ],
+  "note": "Its InPotency binder is the generic one it shares with the rivals 86c76b02, c2307406 and 09501f9a; the refutes and alternative_to relations between them hold on that shared binder (POTENCY_2). The DEF-POTENCY (POTENCY_1) link is kept only because 4be9a4ac is also filled with AdoptedPotency.InPotency in the adopted Catholicism routes, and the sense ratchet forbids splitting it here; it is pending class 3 of #2350 (attempt a73c00e3). It does not mean that a POTENCY_2 countertuple bears on the adopted universal MovedOnlyAsInAdoptedPotency."
 }

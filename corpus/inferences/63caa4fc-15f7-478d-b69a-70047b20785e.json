@@ -1,0 +1,12 @@
+{
+  "id": "63caa4fc-15f7-478d-b69a-70047b20785e",
+  "label": "Moved independent POTENCY_2 is adopted POTENCY_1, from the moved-tuple analysis (inference)",
+  "input_statement_ids": [
+    "d93acdf0-12aa-5d47-bd75-7df4e3b65204"
+  ],
+  "output_statement_id": "6beb0498-f4d3-48ea-a0df-469bc1d33f0d",
+  "rule": "Unfold the adopted definition on each moved tuple",
+  "meaning": "AnalysisOnMoved states that a moved tuple in independent potency is capable and not in act; that conjunction is AdoptedPotency.InPotency InAct CanBe x r. So the weak analysis alone gives the one-way relation from POTENCY_2 to POTENCY_1 on moved tuples, and by contraposition the passage from not adopted to not independent that d5acffad makes. It is not available without the analysis: movedIndependentIsAdoptedControl falsifies it in a one-tuple model that is moved, in act and in independent potency. This is the cited result for the sense bridge through d93acdf0 (docs/corpus-model.md, weak form); it restates the analysis with the adopted declaration named and adds no warrant to it.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

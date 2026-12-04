@@ -366,6 +366,7 @@ public import TruthCore.Results.Causality.PossibleCausalSourceNecessity.Solution
 public import TruthCore.Results.Causality.PossibleCauseBruteSurvival.Solution
 public import TruthCore.Results.Causality.PostCutStore.Solution
 public import TruthCore.Results.Causality.PotencyPrivation.Solution
+public import TruthCore.Results.Causality.PotencySenseBridges.Solution
 public import TruthCore.Results.Causality.Power1392.Solution
 public import TruthCore.Results.Causality.Power1392Exercise.Solution
 public import TruthCore.Results.Causality.PowerExistenceBoundary.Solution
