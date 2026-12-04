@@ -273,9 +273,11 @@ pub(crate) struct SenseIndex {
     /// `(sense uuid, declaration)` for every `lean_parameters` tag (#1784)
     /// of an active sense: in that declaration a binder expresses the sense.
     pub(crate) tagged: HashSet<(String, String)>,
-    /// `(declaration, parameter)` of every tag of an active sense: a binder
-    /// whose reading is recorded.
-    pub(crate) tagged_parameters: HashSet<(String, String)>,
+    /// `(term, declaration, parameter)` of every tag of an active sense: a
+    /// binder whose reading is recorded for that term. A tag records what the
+    /// binder is for its own term only, so it accounts for the binder only
+    /// there (a sense of another term may still be written inline from it).
+    pub(crate) tagged_parameters: HashSet<(String, String, String)>,
 }
 
 impl SenseIndex {
@@ -306,9 +308,10 @@ impl SenseIndex {
     /// decision 2026-12-03, #2352; strict variant after the semantic
     /// challenge of #2362). It is, only when fresh data shows all of:
     /// the statement's type does not reach the sense's declaration; the type
-    /// has no explicit `Prop`-valued binder without a parameter tag (an
-    /// untagged free predicate may formalize the sense, so the reading is
-    /// unknown); and no parameter tag of the sense sits on the statement's
+    /// has no explicit `Prop`-valued binder without a parameter tag of the
+    /// sense's own term (an untagged free predicate may formalize the sense,
+    /// so the reading is unknown; a tag of another term does not say that
+    /// no sense of this term is written from the binder); and no parameter tag of the sense sits on the statement's
     /// declaration or on a definition its entry unfolded. Without fresh data
     /// for the statement, or for a sense without a declaration, the link is
     /// a use (the rule before the decision). No name is read.
@@ -325,10 +328,15 @@ impl SenseIndex {
         if reach.reached.contains(own) {
             return false;
         }
+        let term = self
+            .by_id
+            .get(sense)
+            .map(|entry| entry.term.clone())
+            .unwrap_or_default();
         let untagged_binder = reach.binders.iter().any(|binder| {
             !self
                 .tagged_parameters
-                .contains(&(decl.to_owned(), binder.clone()))
+                .contains(&(term.clone(), decl.to_owned(), binder.clone()))
         });
         if untagged_binder {
             return false;
@@ -443,9 +451,11 @@ pub(crate) fn sense_index_activating<'a>(
                         if let Some(decl) = tag.get("declaration").and_then(Value::as_str) {
                             index.tagged.insert((entry.id.clone(), decl.to_owned()));
                             if let Some(parameter) = tag.get("parameter").and_then(Value::as_str) {
-                                index
-                                    .tagged_parameters
-                                    .insert((decl.to_owned(), parameter.to_owned()));
+                                index.tagged_parameters.insert((
+                                    entry.term.clone(),
+                                    decl.to_owned(),
+                                    parameter.to_owned(),
+                                ));
                             }
                         }
                     }
@@ -1772,8 +1782,33 @@ mod tests {
         };
         let mut index2 = sense_index([&tagged]).unwrap();
         index2.declarations = index.declarations.clone();
-        index2.record_reach.insert("N.stmt".into(), open);
+        index2.record_reach.insert("N.stmt".into(), open.clone());
         assert_eq!(used_of(&index2, &statement, &argument), vec!["s2"]);
+        // A tag of another term on the binder does not account for it here:
+        // a sense of T may be written inline from a binder tagged for U.
+        let other = Entry {
+            path: "corpus/disambiguations/u.json".into(),
+            fields: json!({"id": "u", "term_label": "U", "senses": [
+                {"id": "u1", "label": "U_1", "definition_id": "E1", "lean_declaration": "N.U1",
+                 "lean_parameters": [{"declaration": "N.stmt", "parameter": "P"}]},
+                {"id": "u2", "label": "U_2", "definition_id": "E2", "lean_declaration": "N.U2"}]})
+            .as_object()
+            .unwrap()
+            .clone(),
+        };
+        let plain = Entry {
+            path: "corpus/disambiguations/t.json".into(),
+            fields: json!({"id": "d", "term_label": "T", "senses": [
+                {"id": "s1", "label": "T_1", "definition_id": "D1", "lean_declaration": "N.A"},
+                {"id": "s2", "label": "T_2", "definition_id": "D2", "lean_declaration": "N.B"}]})
+            .as_object()
+            .unwrap()
+            .clone(),
+        };
+        let mut index3 = sense_index([&plain, &other]).unwrap();
+        index3.declarations = index.declarations.clone();
+        index3.record_reach.insert("N.stmt".into(), open);
+        assert_eq!(used_of(&index3, &statement, &argument), vec!["s1", "s2"]);
     }
 
     #[test]
