@@ -273,6 +273,9 @@ pub(crate) struct SenseIndex {
     /// `(sense uuid, declaration)` for every `lean_parameters` tag (#1784)
     /// of an active sense: in that declaration a binder expresses the sense.
     pub(crate) tagged: HashSet<(String, String)>,
+    /// `(declaration, parameter)` of every tag of an active sense: a binder
+    /// whose reading is recorded.
+    pub(crate) tagged_parameters: HashSet<(String, String)>,
 }
 
 impl SenseIndex {
@@ -300,11 +303,15 @@ impl SenseIndex {
 
     /// Whether `sense`, linked by the statement whose Lean declaration is
     /// `record`, is vocabulary documentation rather than a use (owner
-    /// decision 2026-12-03, #2352): Lean shows, with fresh data, that the
-    /// statement's type does not reach the sense's declaration, and no
-    /// parameter tag of the sense sits on that declaration. Without fresh
-    /// data for the statement, or for a sense without a declaration, the
-    /// link is a use (the rule before the decision); nothing is guessed.
+    /// decision 2026-12-03, #2352; strict variant after the semantic
+    /// challenge of #2362). It is, only when fresh data shows all of:
+    /// the statement's type does not reach the sense's declaration; the type
+    /// has no explicit `Prop`-valued binder without a parameter tag (an
+    /// untagged free predicate may formalize the sense, so the reading is
+    /// unknown); and no parameter tag of the sense sits on the statement's
+    /// declaration or on a definition its entry unfolded. Without fresh data
+    /// for the statement, or for a sense without a declaration, the link is
+    /// a use (the rule before the decision). No name is read.
     pub(crate) fn unreached(&self, sense: &str, record: Option<&str>) -> bool {
         let Some(decl) = record else {
             return false;
@@ -315,7 +322,21 @@ impl SenseIndex {
         let Some(own) = self.declarations.get(sense) else {
             return false;
         };
-        !reach.reached.contains(own) && !self.tagged.contains(&(sense.to_owned(), decl.to_owned()))
+        if reach.reached.contains(own) {
+            return false;
+        }
+        let untagged_binder = reach.binders.iter().any(|binder| {
+            !self
+                .tagged_parameters
+                .contains(&(decl.to_owned(), binder.clone()))
+        });
+        if untagged_binder {
+            return false;
+        }
+        let tagged = std::iter::once(decl)
+            .chain(reach.unfolded.iter().map(String::as_str))
+            .any(|place| self.tagged.contains(&(sense.to_owned(), place.to_owned())));
+        !tagged
     }
 
     /// Whether `sense`, linked by a record whose Lean declaration is
@@ -421,6 +442,11 @@ pub(crate) fn sense_index_activating<'a>(
                     {
                         if let Some(decl) = tag.get("declaration").and_then(Value::as_str) {
                             index.tagged.insert((entry.id.clone(), decl.to_owned()));
+                            if let Some(parameter) = tag.get("parameter").and_then(Value::as_str) {
+                                index
+                                    .tagged_parameters
+                                    .insert((decl.to_owned(), parameter.to_owned()));
+                            }
                         }
                     }
                     index
@@ -1666,6 +1692,8 @@ mod tests {
             direct: set(reached),
             positive: set(reached),
             reached: set(reached),
+            binders: HashSet::new(),
+            unfolded: set(&["N.stmt"]),
         }
     }
 
@@ -1700,18 +1728,52 @@ mod tests {
     }
 
     #[test]
-    fn a_parameter_tag_on_the_statement_declaration_counts_as_use() {
+    fn a_parameter_tag_on_the_statement_or_an_unfolded_declaration_counts_as_use() {
         let (mut index, statement, argument) = two_sense_fixture(json!([
             {"declaration": "N.stmt", "parameter": "R"}
         ]));
         index.record_reach.insert("N.stmt".into(), reach(&["N.B"]));
         assert_eq!(used_of(&index, &statement, &argument), vec!["s1", "s2"]);
-        // A tag on another declaration does not.
+        // A tag on a definition the statement's entry unfolded counts too.
+        let (mut index, statement, argument) = two_sense_fixture(json!([
+            {"declaration": "N.helper", "parameter": "R"}
+        ]));
+        let mut through = reach(&["N.B"]);
+        through.unfolded.insert("N.helper".into());
+        index.record_reach.insert("N.stmt".into(), through);
+        assert_eq!(used_of(&index, &statement, &argument), vec!["s1", "s2"]);
+        // A tag on an unrelated declaration does not.
         let (mut index, statement, argument) = two_sense_fixture(json!([
             {"declaration": "N.other", "parameter": "R"}
         ]));
         index.record_reach.insert("N.stmt".into(), reach(&["N.B"]));
         assert_eq!(used_of(&index, &statement, &argument), vec!["s2"]);
+    }
+
+    #[test]
+    fn an_untagged_prop_binder_keeps_every_link_used_until_tagged() {
+        // `N.stmt` has a free predicate `P`: the reading of s1 is unknown.
+        let (mut index, statement, argument) = two_sense_fixture(json!([]));
+        let mut open = reach(&["N.B"]);
+        open.binders.insert("P".into());
+        index.record_reach.insert("N.stmt".into(), open.clone());
+        assert_eq!(used_of(&index, &statement, &argument), vec!["s1", "s2"]);
+        // Tagged (here with s2), the binder is accounted for and s1 is
+        // vocabulary again.
+        let tagged = Entry {
+            path: "corpus/disambiguations/t.json".into(),
+            fields: json!({"id": "d", "term_label": "T", "senses": [
+                {"id": "s1", "label": "T_1", "definition_id": "D1", "lean_declaration": "N.A"},
+                {"id": "s2", "label": "T_2", "definition_id": "D2", "lean_declaration": "N.B",
+                 "lean_parameters": [{"declaration": "N.stmt", "parameter": "P"}]}]})
+            .as_object()
+            .unwrap()
+            .clone(),
+        };
+        let mut index2 = sense_index([&tagged]).unwrap();
+        index2.declarations = index.declarations.clone();
+        index2.record_reach.insert("N.stmt".into(), open);
+        assert_eq!(used_of(&index2, &statement, &argument), vec!["s2"]);
     }
 
     #[test]

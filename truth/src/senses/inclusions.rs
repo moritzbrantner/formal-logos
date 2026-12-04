@@ -71,6 +71,10 @@ pub struct RecordReach {
     /// values of those reach when unfolded transitively (binder types and
     /// negative positions included). The used-sense rule reads it.
     pub reached: Vec<String>,
+    /// The explicit binders of the declaration's type whose type ends in
+    /// `Prop`: free predicate parameters. Untagged, they keep every linked
+    /// sense used (the reading is unknown).
+    pub binders: Vec<String>,
     pub unfolded: Vec<String>,
 }
 
@@ -463,6 +467,7 @@ pub fn build(
                     .into_iter()
                     .filter(|sense| linked.contains(sense.as_str()))
                     .collect(),
+                binders: strings(item, "binders"),
                 unfolded: unfolded.into_iter().collect(),
             },
         );
@@ -539,7 +544,7 @@ pub fn render(data: &Data) -> String {
         &mut out,
         "records",
         &data.records,
-        |r| json!({"direct": r.direct, "positive": r.positive, "reached": r.reached, "unfolded": r.unfolded}),
+        |r| json!({"direct": r.direct, "positive": r.positive, "reached": r.reached, "binders": r.binders, "unfolded": r.unfolded}),
         false,
     );
     section(
@@ -599,6 +604,7 @@ pub fn parse(source: &str) -> Result<Data, String> {
                 direct: list(name, entry, "direct")?,
                 positive: list(name, entry, "positive")?,
                 reached: list(name, entry, "reached")?,
+                binders: list(name, entry, "binders")?,
                 unfolded: list(name, entry, "unfolded")?,
             },
         );
@@ -666,6 +672,10 @@ pub struct Reach {
     pub direct: HashSet<String>,
     pub positive: HashSet<String>,
     pub reached: HashSet<String>,
+    /// Explicit `Prop`-valued binders of the declaration's type.
+    pub binders: HashSet<String>,
+    /// The project definitions read for the entry, the declaration included.
+    pub unfolded: HashSet<String>,
 }
 
 /// The fresh data the checker uses.
@@ -761,6 +771,8 @@ pub fn load(root: &Path, disambiguations: &[&Entry]) -> Result<Loaded, String> {
                     direct: record.direct.iter().cloned().collect(),
                     positive: record.positive.iter().cloned().collect(),
                     reached: record.reached.iter().cloned().collect(),
+                    binders: record.binders.iter().cloned().collect(),
+                    unfolded: record.unfolded.iter().cloned().collect(),
                 },
             );
         }
@@ -842,6 +854,7 @@ mod tests {
                 direct: vec!["N.strong".into()],
                 positive: vec![],
                 reached: vec!["N.strong".into(), "N.weak".into()],
+                binders: vec!["R".into()],
                 unfolded: vec!["N.stmt".into()],
             },
         );
