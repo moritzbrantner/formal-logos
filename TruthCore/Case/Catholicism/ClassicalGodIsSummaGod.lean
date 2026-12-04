@@ -38,7 +38,9 @@ def ClassicalGodIsSummaGod (σ : Signature) (God : σ.Being → Prop) : Prop :=
 /-- Every maximum in being is the God of classical theism (GOD_4, the
 signature's `IsGod`). The maxime ens conclusion `MaximeEnsIsGod` read at `IsGod`
 instead of the Summa's name-bearer (GOD_2), stated as its own declaration
-because `MaximeEnsIsGod`'s `God` binder is GOD_2. It supplies no bearer. -/
+because `MaximeEnsIsGod`'s `God` binder is GOD_2. That tag records how
+statement 957a71fe reads the schema; instantiating the schema at `IsGod`, as the
+root routes do inside their proofs, crosses no sense. It supplies no bearer. -/
 def MaximeEnsIsClassicalGod (σ : Signature) {Respect : Type}
     (InAct : σ.Being → Respect → Prop) (MoreIn : Respect → σ.Being → σ.Being → Prop)
     (esse : Respect) : Prop :=
