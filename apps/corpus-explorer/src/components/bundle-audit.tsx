@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { auditRecordHref, type BundleAudit } from "@/lib/bundle-audit";
 import { nameOf } from "@/lib/corpus";
 

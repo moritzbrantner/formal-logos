@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 
 import { StatusMark } from "@/components/status-mark";
 import { findSource, getCorpus } from "@/lib/corpus";

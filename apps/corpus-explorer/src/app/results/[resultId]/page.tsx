@@ -1,7 +1,7 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { notFound } from "next/navigation";
 
-import { ArgumentFlow } from "@/components/argument-flow";
+import { ResultArgumentFlow } from "@/components/result-argument-flow";
 import { BundleAuditSection } from "@/components/bundle-audit";
 import { getBundleAudit } from "@/lib/bundle-audit";
 import { StrengthComparisons } from "@/components/strength-comparisons";
@@ -13,8 +13,8 @@ import { claimsForResult, comparatorForResult, findResult, findStatement, getCor
 import { caseArgumentHref, GOD_EXISTS } from "@/lib/current-case";
 import { forkUses } from "@/lib/fork-use";
 import { theoremInModule } from "@/lib/lean-source";
-import { resultProjectionCorpus } from "@/lib/result-projection";
-import { TRANSCRIPTION_KIND_DESCRIPTIONS, getFrontierReport, resultKind, sourceUrl, statementState } from "@/lib/site-state";
+import { resultProjectionProps } from "@/lib/result-projection";
+import { TRANSCRIPTION_KIND_DESCRIPTIONS, getBuildInfo, getFrontierReport, resultKind, sourceUrl, statementState } from "@/lib/site-state";
 
 type ResultPageProps = {
   params: Promise<{ resultId: string }>;
@@ -42,7 +42,7 @@ export default async function ResultPage({ params }: ResultPageProps) {
   const argument = result.argument;
   const conclusion = findStatement(corpus, argument.conclusion_statement_id);
   const openPremises = argument.premise_statement_ids.filter((premise) => !report.closed_statements[premise]);
-  const projectionCorpus = resultProjectionCorpus(corpus, argument);
+  const projection = resultProjectionProps(corpus, argument);
   const appliedForks = forkUses(corpus, result);
   const heuristic = kind.flag && kind.kind === "derivation";
 
@@ -234,7 +234,7 @@ export default async function ResultPage({ params }: ResultPageProps) {
           Each argument is a reusable block. Expand a block to inspect its premises and inference steps.
         </p>
         <div className="mt-6">
-          <ArgumentFlow corpus={projectionCorpus} rootArgumentId={result.argument_id} />
+          <ResultArgumentFlow projection={projection} rootArgumentId={result.argument_id} version={getBuildInfo().shortCommit} />
         </div>
       </section>
 
