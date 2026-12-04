@@ -7,11 +7,16 @@
  * GitHub Pages refuses an artifact above 1 GB, and the deploy failed silently
  * for days once the export crossed it. `budget` prints the largest route
  * families and pages so a regression is visible in the pull request that causes
- * it. Pages measures the uploaded artifact, a tar of out/ that upload-artifact
- * deflates, so the budget applies to the gzip-compressed size of each file
- * (an estimate of that artifact within a few percent); the raw size is printed
- * beside it. The budget defaults to 800 MB and can be overridden with
- * EXPLORER_EXPORT_BUDGET_MB.
+ * it. Two limits apply, and the budget enforces both:
+ *
+ * - the uploaded artifact, a tar of out/ that upload-artifact deflates. Above
+ *   1 GB the deploy failed intermittently (2.23 GB succeeded once, 2.235 GB
+ *   failed 20 minutes later), so the compressed size, estimated as gzip of each
+ *   file (within a few percent of the artifact), must stay at or under
+ *   EXPLORER_EXPORT_BUDGET_MB (default 800);
+ * - the uncompressed site, which the deploy error bounds at 10 GB. The raw size
+ *   must stay at or under EXPLORER_EXPORT_RAW_BUDGET_MB (default 6144). Above
+ *   GitHub's documented 1 GB published-site guideline it prints a warning.
  */
 import { readdirSync, readFileSync, rmSync, statSync } from "node:fs";
 import path from "node:path";
@@ -75,6 +80,8 @@ function top<T>(map: Map<string, T>, size: (value: T) => number, count: number) 
 
 function budget() {
   const limitMb = Number(process.env.EXPLORER_EXPORT_BUDGET_MB ?? 800);
+  const rawLimitMb = Number(process.env.EXPLORER_EXPORT_RAW_BUDGET_MB ?? 6144);
+  const guidelineMb = 1024;
   const files = walk(root);
   for (const file of files) file.compressed = gzipSync(readFileSync(path.join(root, file.relative)), { level: 6 }).length;
   const raw = files.reduce((sum, file) => sum + file.size, 0);
@@ -93,8 +100,8 @@ function budget() {
     kinds.set(kind, (kinds.get(kind) ?? 0) + file.compressed!);
   }
   const lines = [
-    `Static export: ${(total / MB).toFixed(1)} MB compressed (${(raw / MB).toFixed(1)} MB raw) in ${files.length} files.`,
-    `Budget: ${limitMb} MB compressed; GitHub Pages refuses an artifact above 1 GB.`,
+    `Static export: ${(raw / MB).toFixed(1)} MB raw (uncompressed site), ${(total / MB).toFixed(1)} MB compressed (uploaded artifact), ${files.length} files.`,
+    `Budgets: ${limitMb} MB compressed (Pages deploys fail intermittently above a 1 GB artifact); ${rawLimitMb} MB raw (Pages rejects a site above 10 GB).`,
     "",
     "Route families (compressed, raw):",
     ...top(families, (value) => value.bytes, 20).map(
@@ -109,8 +116,15 @@ function budget() {
     ...top(pages, (value) => value, 15).map(([name, bytes]) => `  ${(bytes / 1024).toFixed(0).padStart(8)} KB  ${name}`),
   ];
   console.log(lines.join("\n"));
-  if (total > limitMb * MB) {
-    console.error(`\nThe static export is ${(total / MB).toFixed(1)} MB, compressed, above the ${limitMb} MB budget. Trim what the largest routes ship per page.`);
+  if (raw > guidelineMb * MB) {
+    console.log(`\nWARNING: the uncompressed site is ${(raw / MB).toFixed(1)} MB, above GitHub's documented 1 GB guideline for a published Pages site.`);
+  }
+  const failures = [
+    total > limitMb * MB ? `the compressed artifact is ${(total / MB).toFixed(1)} MB, above the ${limitMb} MB budget` : null,
+    raw > rawLimitMb * MB ? `the uncompressed site is ${(raw / MB).toFixed(1)} MB, above the ${rawLimitMb} MB budget` : null,
+  ].filter(Boolean);
+  if (failures.length) {
+    console.error(`\nOver budget: ${failures.join("; ")}. Trim what the largest routes ship per page.`);
     process.exit(1);
   }
 }
