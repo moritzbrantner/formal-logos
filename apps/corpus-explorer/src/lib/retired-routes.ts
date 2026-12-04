@@ -31,8 +31,8 @@ export function retiredRouteTarget(pathname: string, search: string): RetiredRou
     const query = params.toString();
     return { href: "/answers/" + (query ? "?" + query : ""), moved: true, label: "Your answers" };
   }
-  // /tree?id=…, /graph?node=…|sel=…, /forest?sel=…|goal=…: the statement the old view centred on.
-  const statementId = ["id", "node", "sel", "goal", "focus"].map((key) => params.get(key)).find((value) => value && UUID.test(value));
+  // /tree?id=…, /graph?node=…|target=…|sel=…, /forest?sel=…|goal=…: the statement the old view centred on.
+  const statementId = ["id", "node", "target", "sel", "goal", "focus"].map((key) => params.get(key)).find((value) => value && UUID.test(value));
   if (statementId) {
     return { href: `/statements/${statementId}/`, moved: false, label: "The proposition this view was centred on" };
   }
