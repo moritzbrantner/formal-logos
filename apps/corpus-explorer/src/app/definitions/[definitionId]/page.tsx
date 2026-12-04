@@ -66,7 +66,7 @@ export default async function DefinitionPage({ params }: DefinitionPageProps) {
         )}
       </section>
 
-      <section className="record-section" aria-labelledby="sense-heading">
+      <section className="record-section [overflow-wrap:anywhere]" aria-labelledby="sense-heading">
         <h2 className="eyebrow" id="sense-heading">Sense of a disambiguated term</h2>
         {senses.length ? (
           <ul className="mt-3 grid gap-4">

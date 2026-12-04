@@ -79,6 +79,10 @@ test("disambiguation: senses with labels, uuids, Lean links, retired reasons, br
   await expectCountAbove(page.locator('a[href*="github.com"][href*="/TruthCore/"]'), 0);
   await page.getByRole("heading", { name: "Declared bridges", exact: true }).waitFor();
   await page.getByRole("heading", { name: "Legacy allowlist", exact: true }).waitFor();
+  // Long TERM_n labels and uuids wrap on a phone instead of widening the page.
+  await page.setViewportSize({ width: 390, height: 844 });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
+  await page.setViewportSize({ width: 1280, height: 900 });
 
   // A term with legacy allowlist entries lists them.
   const [term, entries] = [...index.allowlist.entries()][0];

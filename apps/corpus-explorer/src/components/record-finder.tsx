@@ -39,7 +39,7 @@ export function RecordFinder({ file, version, facets, label, hrefBase }: {
   const values = (facet: FinderFacet) => [...new Set((entries ?? []).map((entry) => entry.facets[facet.key]).filter(Boolean))].sort();
 
   return (
-    <section className="record-section" aria-label={label}>
+    <section className="record-section [overflow-wrap:anywhere]">
       <div className="grid gap-3 sm:grid-cols-[1fr_auto]">
         <label className="block text-sm">
           {label}

@@ -14,7 +14,7 @@ export function TermsSection({ corpus, records, title = "Terms and senses" }: { 
   const { definitions, disambiguations } = termsFor(corpus, records);
   const used = new Set(definitions.map((definition) => definition.id));
   return (
-    <section className="record-section">
+    <section className="record-section [overflow-wrap:anywhere]">
       <p className="eyebrow">{title}</p>
       {definitions.length || disambiguations.length ? (
         <>
