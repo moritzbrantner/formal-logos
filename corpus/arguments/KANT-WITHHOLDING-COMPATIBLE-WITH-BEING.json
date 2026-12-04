@@ -4,6 +4,7 @@
   "legacy_id": "KANT-WITHHOLDING-COMPATIBLE-WITH-BEING",
   "premise_statement_ids": [],
   "conclusion_statement_id": "f5f6c55c-f58b-5076-b51c-738e3d590e88",
+  "sense_mixing_control": true,
   "inference_ids": [
     "c42eea92-1d92-551f-8c52-71046ac1e731"
   ],
