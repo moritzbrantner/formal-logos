@@ -23,6 +23,12 @@
 //!   entry over to its successor is a permitted transfer, listed under it;
 //! - `parameters` — the authored parameter-level sense tags (#1784,
 //!   `truth::parameter_tags`), by sense; `--json` lists every tag;
+//! - `neutral` — the `neutral_parameters` markers (#2352: binders that
+//!   express no sense of a term) with their reasons, then the candidates:
+//!   for each unbridged mixing, the untagged, unmarked `Prop`-valued binders
+//!   that alone keep an unreached linked sense used (to tag with the sense
+//!   they express, or to mark neutral after reading; nothing is inferred);
+//!   `--json` lists both;
 //! - `inclusions [--write]` — run `scripts/SenseInclusions.lean` (after
 //!   `lake build`) and regenerate `corpus/sense-inclusions.json`, the sense
 //!   declarations defined from other senses of their disambiguation (#2212),
@@ -39,7 +45,7 @@ pub const COMMAND: Command = Command {
     run,
 };
 
-const USAGE: &str = "usage: truth senses (report [--write | --base REV] | allowlist [--write] | ratchet --base REV | parameters | inclusions [--write])";
+const USAGE: &str = "usage: truth senses (report [--write | --base REV] | allowlist [--write] | ratchet --base REV | parameters | neutral | inclusions [--write])";
 
 fn failure(message: impl Into<String>) -> super::Failure {
     (
@@ -78,6 +84,53 @@ fn parameters(args: &Args, corpus: &truth::Corpus) -> Output {
     text.push_str(&format!(
         "{} parameter tag(s); untagged parameters are unknown\n",
         tags.all().len()
+    ));
+    Err(raw(0, text))
+}
+
+/// `senses neutral`: the neutral markers and the binder candidates (#2352).
+fn neutral(args: &Args, corpus: &truth::Corpus) -> Output {
+    if args.write {
+        return Err(usage("--write does not apply to senses neutral"));
+    }
+    let disambiguations = corpus.entries("disambiguations");
+    let markers = truth::parameter_tags::read_neutral(
+        disambiguations
+            .iter()
+            .map(|record| (record.path.as_str(), &record.fields)),
+    )
+    .map_err(failure)?;
+    let candidates = senses::binder_candidates(&args.root, corpus).map_err(failure)?;
+    if args.machine {
+        return Ok((
+            json!({"schema_version": 1, "markers": markers, "candidates": candidates}),
+            None,
+        ));
+    }
+    let mut text = String::new();
+    for marker in &markers {
+        text.push_str(&format!(
+            "{}: {} expresses no sense: {}\n",
+            marker.term,
+            marker.display(),
+            marker.reason
+        ));
+    }
+    text.push_str(&format!("{} neutral marker(s)\n", markers.len()));
+    for candidate in &candidates {
+        text.push_str(&format!(
+            "candidate: {} / {}: {} keep(s) {} used in {} ({})\n",
+            candidate.argument_id,
+            candidate.term,
+            candidate.binders.join(", "),
+            candidate.senses.join(", "),
+            candidate.declaration,
+            candidate.statement_id
+        ));
+    }
+    text.push_str(&format!(
+        "{} candidate statement(s); a binder is tagged with the sense it expresses, or marked neutral only when it expresses no sense of the term under any filling (docs/corpus-model.md)\n",
+        candidates.len()
     ));
     Err(raw(0, text))
 }
@@ -160,6 +213,9 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     let (corpus, _, _) = load(args)?;
     if operands[0] == "parameters" {
         return parameters(args, &corpus);
+    }
+    if operands[0] == "neutral" {
+        return neutral(args, &corpus);
     }
     if operands[0] == "inclusions" {
         return inclusions(args, &corpus);
@@ -279,7 +335,8 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                                "repoints": outcome.repoints.repoints,
                                "refused_repoints": refused,
                                "superseded": outcome.superseded,
-                               "transfers": outcome.transfers});
+                               "transfers": outcome.transfers,
+                               "new_neutral": outcome.new_neutral});
             // Every retirement since the base is listed: it removes a sense
             // from the mixing rule, so it is reviewed like allowlist growth.
             // A permitted relabel (#2222) is listed under the retirement that
@@ -347,6 +404,22 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                         .iter()
                         .map(|repoint| repoint.line()),
                 );
+            }
+            // Every neutral marker since the base (#2352) is listed with the
+            // entries it clears; it is reviewed like a retirement.
+            for marker in &outcome.new_neutral {
+                stdout.push_str(&format!(
+                    "new neutral marker: {} in {} for {}: {}; clears: {}\n",
+                    marker.parameter,
+                    marker.declaration,
+                    marker.term,
+                    marker.reason.trim_end_matches('.'),
+                    if marker.clears.is_empty() {
+                        "none".to_owned()
+                    } else {
+                        marker.clears.join(", ")
+                    }
+                ));
             }
             // Every supersession since the base (#2342) is listed with its
             // premise changes; it removes an argument from every route and

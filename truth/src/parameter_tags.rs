@@ -20,6 +20,21 @@
 //!
 //! [`ParameterTags`] is the reader (sense → tagged parameters, and the
 //! reverse); [`validate`] is the offline rule `truth check` applies.
+//!
+//! A disambiguation may also mark binders that express **no** sense of its
+//! term (#2352), each with the reason:
+//!
+//! ```json
+//! "neutral_parameters": [
+//!   {"declaration": "TruthCore.Explanation.JointCondition.ContingentMember",
+//!    "parameter": "S", "reason": "S is the set of member facts, …"}
+//! ]
+//! ```
+//!
+//! [`NeutralParameter`] / [`read_neutral`] read them and
+//! [`validate_neutral`] applies the offline rule. A marker is an authored
+//! reading like a tag, never inferred from names; it accounts for the
+//! binder in the used-sense rule for that term only.
 
 use crate::brief::retrieval::LeanSource;
 use serde::Serialize;
@@ -296,6 +311,176 @@ impl ParameterTags {
         }
         map
     }
+}
+
+/// One `neutral_parameters` marker (#2352): in `declaration`, the binder
+/// `parameter` expresses no sense of the record's `term`, for `reason`.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize)]
+pub struct NeutralParameter {
+    pub term: String,
+    pub disambiguation_id: String,
+    pub path: String,
+    pub declaration: String,
+    pub parameter: String,
+    pub reason: String,
+}
+
+impl NeutralParameter {
+    /// `S in TruthCore.Explanation.JointCondition.JointTrue`.
+    pub fn display(&self) -> String {
+        format!("{} in {}", self.parameter, self.declaration)
+    }
+}
+
+/// Read the `neutral_parameters` markers of `disambiguations` (path,
+/// fields). Fails on a malformed entry (exactly `declaration`, `parameter`
+/// and a non-empty `reason`), a marker listed twice for one term (across
+/// records), or a binder that a sense of the same term tags (any
+/// `arguments`): a binder cannot both express a sense of the term and none.
+pub fn read_neutral<'a>(
+    disambiguations: impl IntoIterator<Item = (&'a str, &'a Obj)>,
+) -> Result<Vec<NeutralParameter>, String> {
+    let disambiguations: Vec<(&str, &Obj)> = disambiguations.into_iter().collect();
+    let mut tagged: HashMap<(String, String, String), String> = HashMap::new();
+    for (_, fields) in &disambiguations {
+        let term = text(fields, "term_label");
+        for sense in crate::senses::active_senses(fields).filter_map(Value::as_object) {
+            for entry in sense
+                .get("lean_parameters")
+                .and_then(Value::as_array)
+                .into_iter()
+                .flatten()
+            {
+                let field = |key| entry.get(key).and_then(Value::as_str);
+                if let (Some(decl), Some(parameter)) = (field("declaration"), field("parameter")) {
+                    tagged.insert(
+                        (term.to_owned(), decl.to_owned(), parameter.to_owned()),
+                        text(sense, "label").to_owned(),
+                    );
+                }
+            }
+        }
+    }
+    let mut markers: Vec<NeutralParameter> = Vec::new();
+    for (path, fields) in disambiguations {
+        let Some(entries) = fields.get("neutral_parameters") else {
+            continue;
+        };
+        let term = text(fields, "term_label");
+        let entries = entries
+            .as_array()
+            .filter(|entries| !entries.is_empty())
+            .ok_or_else(|| format!("{path}: neutral_parameters must be a non-empty list"))?;
+        for entry in entries {
+            let marker = parse_neutral(entry)
+                .map_err(|error| format!("{path}: neutral_parameters: {error}"))?;
+            let (declaration, parameter, reason) = marker;
+            let display = format!("{parameter} in {declaration}");
+            if markers.iter().any(|known| {
+                known.term == term
+                    && known.declaration == declaration
+                    && known.parameter == parameter
+            }) {
+                return Err(format!(
+                    "{path}: neutral_parameters lists {display} twice for {term}"
+                ));
+            }
+            let key = (term.to_owned(), declaration.clone(), parameter.clone());
+            if let Some(label) = tagged.get(&key) {
+                return Err(format!(
+                    "{path}: {display} is both tagged with {label} and marked neutral for {term}; a binder that expresses a sense of the term is not neutral for it"
+                ));
+            }
+            markers.push(NeutralParameter {
+                term: term.to_owned(),
+                disambiguation_id: text(fields, "id").to_owned(),
+                path: path.to_owned(),
+                declaration,
+                parameter,
+                reason,
+            });
+        }
+    }
+    Ok(markers)
+}
+
+/// Parse one `neutral_parameters` entry into (declaration, parameter, reason).
+fn parse_neutral(entry: &Value) -> Result<(String, String, String), String> {
+    let object = entry.as_object().ok_or("each entry must be an object")?;
+    if let Some(key) = object
+        .keys()
+        .find(|key| !matches!(key.as_str(), "declaration" | "parameter" | "reason"))
+    {
+        return Err(format!(
+            "unknown key {key:?}; an entry is {{declaration, parameter, reason}}"
+        ));
+    }
+    let declaration = object
+        .get("declaration")
+        .and_then(Value::as_str)
+        .filter(|name| name.starts_with("TruthCore.") && name.split('.').all(is_ident))
+        .ok_or("declaration must be a fully qualified TruthCore Lean name")?;
+    let parameter = object
+        .get("parameter")
+        .and_then(Value::as_str)
+        .filter(|name| is_ident(name))
+        .ok_or("parameter must be a binder name")?;
+    let reason = object
+        .get("reason")
+        .and_then(Value::as_str)
+        .map(str::trim)
+        .filter(|reason| !reason.is_empty())
+        .ok_or("reason must be a non-empty string saying why the binder expresses no sense of the term")?;
+    Ok((declaration.to_owned(), parameter.to_owned(), reason.to_owned()))
+}
+
+/// The offline rule of `truth check` for neutral markers: they read
+/// ([`read_neutral`]); each declaration exists under `TruthCore/` and the
+/// binder occurs in its signature; and the fresh entry of the declaration in
+/// `corpus/sense-inclusions.json` (`binders`, the statement declaration's
+/// explicit `Prop`-valued binders) lists the binder. A marker on a
+/// declaration without a fresh entry, or on a binder that is implicit or not
+/// `Prop`-valued, would have no effect on the used-sense rule and is refused.
+pub fn validate_neutral<'a>(
+    root: &Path,
+    disambiguations: impl IntoIterator<Item = (&'a str, &'a Obj)>,
+    binders: &HashMap<String, crate::senses::inclusions::Reach>,
+) -> Result<Vec<NeutralParameter>, String> {
+    let markers = read_neutral(disambiguations)?;
+    let mut lean = LeanSource::new(root);
+    let mut found: HashMap<String, Option<Vec<String>>> = HashMap::new();
+    for marker in &markers {
+        let path = &marker.path;
+        let signature = found.entry(marker.declaration.clone()).or_insert_with(|| {
+            lean.qualified_block(&marker.declaration)
+                .map(|(_, _, block)| signature_binders(&block))
+        });
+        let Some(signature) = signature else {
+            return Err(format!(
+                "{path}: neutral_parameters declaration {} was not found under TruthCore/",
+                marker.declaration
+            ));
+        };
+        if !signature.contains(&marker.parameter) {
+            return Err(format!(
+                "{path}: neutral_parameters: {} is not a binder of the signature of {}",
+                marker.parameter, marker.declaration
+            ));
+        }
+        let Some(reach) = binders.get(&marker.declaration) else {
+            return Err(format!(
+                "{path}: neutral_parameters: {} has no fresh entry in corpus/sense-inclusions.json (only statement declarations linking a sense of a disambiguation with two or more declared senses are exported; run `truth senses inclusions --write`), so the marker on {} would have no effect",
+                marker.declaration, marker.parameter
+            ));
+        };
+        if !reach.binders.contains(&marker.parameter) {
+            return Err(format!(
+                "{path}: neutral_parameters: {} is not an explicit Prop-valued binder of {} (corpus/sense-inclusions.json), so the marker would have no effect",
+                marker.parameter, marker.declaration
+            ));
+        }
+    }
+    Ok(markers)
 }
 
 /// The binder names of a declaration's signature: the names before `:` in
@@ -666,6 +851,86 @@ mod tests {
             Some(json!(["_", "TruthCore.A.B.esse"])),
         ));
         assert!(validate(&root, [("a.json", &constant)]).is_ok());
+        std::fs::remove_dir_all(&root).unwrap();
+    }
+
+    #[test]
+    fn neutral_markers_read_and_refuse_conflicts_and_bad_shapes() {
+        let d = "TruthCore.A.Dep";
+        let neutral = |entries: Value| {
+            json!({"id": "D1", "term_label": "CAUSE", "senses": [
+                {"id": "s1", "label": "CAUSE_1", "definition_id": "d1",
+                 "lean_parameters": [entry(d, "CausesIn", Some(json!(["_", "esse"])))]}],
+                "neutral_parameters": entries})
+            .as_object()
+            .cloned()
+            .unwrap()
+        };
+        let ok = neutral(json!([{"declaration": d, "parameter": "S", "reason": "member set"}]));
+        let read = read_neutral([("a.json", &ok)]).unwrap();
+        assert_eq!(read.len(), 1);
+        assert_eq!(read[0].term, "CAUSE");
+        assert_eq!(read[0].display(), "S in TruthCore.A.Dep");
+        // Tagged with a sense of the same term (any arguments) and neutral: error.
+        let both = neutral(json!([{"declaration": d, "parameter": "CausesIn", "reason": "x"}]));
+        let error = read_neutral([("a.json", &both)]).err().unwrap();
+        assert!(error.contains("both tagged with CAUSE_1"), "{error}");
+        // A tag of another term does not conflict.
+        let other = disambiguation(
+            "D2",
+            "DEPENDS",
+            json!([{"id": "s3", "label": "DEPENDS_1", "definition_id": "d3",
+                     "lean_parameters": [entry(d, "S", None)]}]),
+        );
+        assert!(read_neutral([("a.json", &ok), ("b.json", &other)]).is_ok());
+        for bad in [
+            json!([]),
+            json!([{"declaration": d, "parameter": "S"}]),
+            json!([{"declaration": d, "parameter": "S", "reason": "  "}]),
+            json!([{"declaration": "Other.Dep", "parameter": "S", "reason": "r"}]),
+            json!([{"declaration": d, "parameter": "S", "reason": "r", "sense": "x"}]),
+            json!([{"declaration": d, "parameter": "S", "reason": "r"},
+                   {"declaration": d, "parameter": "S", "reason": "again"}]),
+        ] {
+            assert!(read_neutral([("a.json", &neutral(bad))]).is_err());
+        }
+    }
+
+    #[test]
+    fn validate_neutral_needs_an_explicit_prop_binder_with_fresh_data() {
+        let root =
+            std::env::temp_dir().join(format!("truth-neutral-markers-{}", std::process::id()));
+        std::fs::create_dir_all(root.join("TruthCore/A")).unwrap();
+        std::fs::write(
+            root.join("TruthCore/A/B.lean"),
+            "module\n\nnamespace TruthCore.A.B\n\ndef Dep (S : Nat → Prop) (n : Nat) : Prop :=\n  S n\n\nend TruthCore.A.B\n",
+        )
+        .unwrap();
+        let record = |parameter: &str| {
+            json!({"id": "D1", "term_label": "CAUSE", "senses": [],
+                   "neutral_parameters": [{"declaration": "TruthCore.A.B.Dep",
+                                           "parameter": parameter, "reason": "data"}]})
+            .as_object()
+            .cloned()
+            .unwrap()
+        };
+        let mut reach = crate::senses::inclusions::Reach::default();
+        reach.binders.insert("S".into());
+        let fresh: HashMap<String, crate::senses::inclusions::Reach> =
+            [("TruthCore.A.B.Dep".to_owned(), reach)].into();
+        assert!(validate_neutral(&root, [("a.json", &record("S"))], &fresh).is_ok());
+        let error = validate_neutral(&root, [("a.json", &record("n"))], &fresh)
+            .err()
+            .unwrap();
+        assert!(error.contains("not an explicit Prop-valued binder"), "{error}");
+        let error = validate_neutral(&root, [("a.json", &record("X"))], &fresh)
+            .err()
+            .unwrap();
+        assert!(error.contains("is not a binder"), "{error}");
+        let error = validate_neutral(&root, [("a.json", &record("S"))], &HashMap::new())
+            .err()
+            .unwrap();
+        assert!(error.contains("no fresh entry"), "{error}");
         std::fs::remove_dir_all(&root).unwrap();
     }
 }
