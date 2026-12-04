@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 
 import type { Corpus, TermLinks } from "@/lib/corpus";
 import { findDefinition, termsFor } from "@/lib/corpus";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { certificateOutcome, comparisonOutcomes, senseCellOutcome } from "@/lib/research-progress";
 import { getCorpus, nameOf, termsFor } from "@/lib/corpus";
 import type { PremiseDossier } from "@/lib/premise-dossier";

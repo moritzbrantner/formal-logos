@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { JudgmentReader } from "@/components/judgment-reader";
 import { getBuildInfo } from "@/lib/site-state";
 import { ResearchComparison } from "@/components/research-comparison";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { idOf, nameOf } from "@/lib/corpus";
 import type { ExpressionNode, StructureReport } from "@/lib/proposition-structure";
 

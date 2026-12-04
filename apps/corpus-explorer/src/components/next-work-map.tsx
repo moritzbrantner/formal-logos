@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/link";
 import { useState } from "react";
 import { shortId } from "@/lib/corpus-ids";
 import type { NextStepsReport } from "@/lib/next-steps";

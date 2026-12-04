@@ -32,14 +32,17 @@ function walk(directory: string, files: FileEntry[] = []): FileEntry[] {
 }
 
 /**
- * `__next._full.txt` is the whole-page flight response Next writes beside every
- * exported page for its server-side segment cache. In `output: "export"` the
- * client router fetches `index.txt` for navigations and the `__next.<segment>.txt`
- * files for prefetches, never `_full`, so on a static host each copy is dead
- * weight the size of the page's RSC payload.
+ * Next writes `__next.*.txt` flight files beside every exported page: the
+ * whole-page `_full` payload for its server-side segment cache, the route
+ * `_tree`, and one file per segment for client prefetches. In `output: "export"`
+ * the client router fetches `index.txt` for a navigation and reads the
+ * `__next.*` files only to prefetch; explorer links do not prefetch
+ * (`@/components/link`), so each of them is an unrequested copy of the page's
+ * payload. `index.txt` stays.
  */
 function isUnrequestedExportFile(relative: string) {
-  return path.basename(relative) === "__next._full.txt";
+  const name = path.basename(relative);
+  return name.startsWith("__next.") && name.endsWith(".txt");
 }
 
 function prune() {

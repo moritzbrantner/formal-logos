@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 
 import type { CorpusAttempt } from "@/lib/premise-dossier";
 import { nameOf } from "@/lib/corpus";
