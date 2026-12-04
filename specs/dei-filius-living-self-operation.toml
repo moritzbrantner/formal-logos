@@ -80,8 +80,8 @@ object_id = "1773079b-236a-5f7d-b1e9-fb8f23202341"
 note = "Tests omission of this premise from nineGiveDeiFiliusLivingFromPureAct in the pure-act life interpretation and the restricted life-sense comparison."
 
 [[relation]]
-id = "Test by Controls for the LIVING_2-to-LIVING_1 route at the Dei F for Whatever is in POTENCY_1 (1)"
-label = "Test by Controls for the LIVING_2-to-LIVING_1 route at the Dei F for Whatever is in POTENCY_1 (1)"
+id = "Test by Controls for the LIVING_2-to-LIVING_1 route at the Dei F for Whatever is in POTENCY_2 (1)"
+label = "Test by Controls for the LIVING_2-to-LIVING_1 route at the Dei F for Whatever is in POTENCY_2 (1)"
 subject_kind = "result"
 subject_id = "2de8c08d-9dc3-478b-9304-919a43435f20"
 predicate = "tests"

@@ -42,8 +42,8 @@ disambiguations = ["DISAMB-CAUSE"]
 id = "STMT-ACT-OR-POTENCY-IN-BEING"
 lean = "ActOrPotencyInBeing"
 paraphrase = "OPEN analyst division: each being is in act or in potency in the respect of its being (esse). Silent on other respects; it does not exclude being both."
-definitions = ["DEF-ACT", "DEF-POTENCY", "DEF-ESSE"]
-disambiguations = ["DISAMB-IN-ACT"]
+definitions = ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"]
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "508617ab-cf24-5f3b-a387-64b3991359ec"]
 
 [[statement]]
 id = "STMT-BEING-IN-ACT-HAS-OPERATION"
@@ -75,8 +75,8 @@ definitions = ["DEF-OPERATES-FROM-ITSELF-AT", "DEF-LIFE-PRESENT-AT"]
 id = "STMT-CHANGE-REQUIRES-POTENCY-IN-SUBJECT"
 lean = "ChangeRequiresPotencyInSubject"
 paraphrase = "OPEN analyst reading of ST I q.9 a.1 ('omne quod quocumque modo mutatur, est aliquo modo in potentia') for potency in the subject: whatever changes in a respect between two times is in potency in that respect. The potency-in-another reading of q.9 a.2 would not give it."
-definitions = ["DEF-CHANGE-BETWEEN-TIMES", "DEF-POTENCY", "DEF-RESPECT"]
-disambiguations = ["DISAMB-POTENCY-IN-SUBJECT-VS-IN-ANOTHER"]
+definitions = ["04c061b1-85ea-573f-8243-3b482c5fce23", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
+disambiguations = ["557d8e44-4350-5031-81e3-ff6be5e30acc", "508617ab-cf24-5f3b-a387-64b3991359ec"]
 
 [[statement]]
 id = "STMT-LIFE-BOUNDARY-IS-CHANGE"
@@ -193,6 +193,8 @@ premises = ["STMT-ACT-OR-POTENCY-IN-BEING", "STMT-BEING-IN-ACT-HAS-OPERATION", "
 conclusion = "STMT-PURE-ACT-OPERATES"
 rule = "Disjunctive syllogism, existential elimination, proof by cases, reductio"
 meaning = "Whatever is in potency in no respect operates from itself. A pure act is not in potency in its being, so by the OPEN act/potency division it is in act in being; by the OPEN premise that operation follows being in act it has an operation; by the OPEN dichotomy the operation is from itself or the thing is being moved in some respect; and the second case is excluded by the existing stated q.2 a.3 reading (nothing is moved except as in potency) since a pure act has no potency."
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"]
+definitions = ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "a7904c82-eef8-58e4-ac7c-0bb93374cb43", "d77b6ed3-f8d6-5839-8089-fdb5f3562e94", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "a49e4cf1-ca4f-5519-9724-892af257cedb", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
 
 [[argument]]
 id = "SELF-OPERATING-LIVES-FROM-PRESENT-OPERATION"
@@ -209,6 +211,8 @@ premises = ["STMT-LIFE-BOUNDARY-IS-CHANGE", "STMT-CHANGE-REQUIRES-POTENCY-IN-SUB
 conclusion = "STMT-IMMUTABLE-HAS-NO-LIFE-BOUNDARY"
 rule = "Existential elimination, universal instantiation, reductio"
 meaning = "Whatever is in potency in no respect has a life that neither begins nor ends: a life boundary between two times is a change in some respect between them (OPEN; denied by whoever holds that generation or creation is no change of the thing), and whatever changes in a respect is in potency in it (OPEN q.9 a.1 reading for potency in the subject); a pure act has no potency. The q.9 a.2 potency-in-another reading (DISAMB-POTENCY-IN-SUBJECT-VS-IN-ANOTHER) now sits in the second premise."
+disambiguations = ["557d8e44-4350-5031-81e3-ff6be5e30acc"]
+definitions = ["04c061b1-85ea-573f-8243-3b482c5fce23", "42635e18-7288-5194-88b7-02dda6aa0477", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "a49e4cf1-ca4f-5519-9724-892af257cedb", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
 
 [[argument]]
 id = "SUCCESSION-IS-MOTION-FROM-CHANGE"

@@ -14,7 +14,7 @@
     "5e77da13-998f-56ab-96b7-12731ac95f70",
     "42635e18-7288-5194-88b7-02dda6aa0477",
     "a49e4cf1-ca4f-5519-9724-892af257cedb",
-    "9f874532-f37e-590b-bec9-a9affb2762ac"
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6"
   ],
   "disambiguation_ids": [
     "508617ab-cf24-5f3b-a387-64b3991359ec",
@@ -24,6 +24,6 @@
     "812b52b3-de7d-5982-93a9-e46b6e169616": "Its pure-act conclusion quantifies over potency in the subject (MUTABLE_1), so the boundary premise is needed in that sense; the weaker MUTABLE_3 reading STMT-LIFE-BOUNDARY-REQUIRES-SOME-MUTABILITY reaches it only with the open bridge STMT-SUBJECT-OF-ANOTHERS-POWER-HAS-POTENCY (LIFE-BOUNDARY-POTENCY-FROM-SOME-MUTABILITY; batch 4 of #1233).",
     "1773079b-236a-5f7d-b1e9-fb8f23202341": "The conclusion is about every being in potency in no respect, and its possession-of-life conjunct is needed at each of them; the weak version (whatever has the nine is LIVING_2) covers only pure acts that also have the other eight of the nine, so it does not give the conclusion for a pure act without them (DeiFiliusLivingNineScope.Control.Controls part 2)."
   },
-  "label": "Whatever is in POTENCY_1 in no respect…, from Whatever is changed in any way is in some… and 2 more",
+  "label": "Whatever is in POTENCY_2 in no respect…, from Whatever is changed in any way is in some… and 2 more",
   "legacy_id": "IMMUTABLE-IS-BOETHIAN-ETERNAL"
 }
