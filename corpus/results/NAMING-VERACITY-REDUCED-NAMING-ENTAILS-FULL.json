@@ -8,5 +8,5 @@
   "theorem": "TruthCore.Results.Causality.NamingVeracityBatch1.reducedNamingEntailsFull",
   "comparator_config": "results/NAMING-VERACITY-REDUCED-NAMING-ENTAILS-FULL/comparator.json",
   "status": "solution-present",
-  "description": "Strength registration (not a route step): the reduced naming leaf entails the fuller one, because the fuller description adds antecedents (cause of every perfection; remote from all). Backs the strengthens relation from the reduced to the fuller leaf."
+  "description": "Strength registration (not a route step): the reduced naming leaf entails the fuller one, because the fuller description adds antecedents (cause of every perfection; remote from all). Formerly backed relation f2ac92e7 (reduced strengthens fuller), retracted in #2368: the theorem is a single-God schema, while the two statements read God as GOD_2 and GOD_4; the GOD_2 strength order is registered in specs/summa-god-full-naming.toml."
 }

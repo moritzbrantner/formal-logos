@@ -144,7 +144,7 @@ theorem = "reducedNamingEntailsFull"
 premises = ["STMT-GOD-NAMES-THE-UNIQUE-MAXIME-ENS"]
 conclusion = "STMT-GOD-NAMES-THE-FULLY-DESCRIBED-PRINCIPLE"
 rule = "Antecedent strengthening"
-meaning = "Strength registration (not a route step): the reduced naming leaf entails the fuller one, because the fuller description adds antecedents (cause of every perfection; remote from all). Backs the strengthens relation from the reduced to the fuller leaf."
+meaning = "Strength registration (not a route step): the reduced naming leaf entails the fuller one, because the fuller description adds antecedents (cause of every perfection; remote from all). Formerly backed relation f2ac92e7 (reduced strengthens fuller), retracted in #2368: the theorem is a single-God schema, while the two statements read God as GOD_2 and GOD_4; the GOD_2 strength order is registered in specs/summa-god-full-naming.toml."
 
 [[argument]]
 id = "NAMING-VERACITY-REDUCED-NAMING-FROM-OPERATION"
@@ -220,16 +220,6 @@ rule = "Explicit finite interpretations"
 meaning = "Controls: a joint finite model of every premise and conclusion of the batch with a God that has the classical attributes; and omission models for each premise of the veracity, authority, revelation and operation-naming steps (11 models)."
 
 # ---- Relations ----
-
-[[relation]]
-id = "REL-GOD-NAMES-UNIQUE-MAXIME-ENS-STRENGTHENS-FULLY-DESCRIBED"
-subject_kind = "statement"
-subject_id = "STMT-GOD-NAMES-THE-UNIQUE-MAXIME-ENS"
-predicate = "strengthens"
-object_kind = "statement"
-object_id = "STMT-GOD-NAMES-THE-FULLY-DESCRIBED-PRINCIPLE"
-verification_result_id = "NAMING-VERACITY-REDUCED-NAMING-ENTAILS-FULL"
-note = "The reduced naming leaf asserts that fewer conditions already suffice for the name to apply, so it entails the fuller leaf, which keeps every source condition. Both statement paraphrases already say so; this registers the order."
 
 [[relation]]
 id = "REL-DEI-FILIUS-CANNOT-DECEIVE-SUPPORTS-GOD-ASSERTS-ONLY-WHAT-HE-KNOWS"

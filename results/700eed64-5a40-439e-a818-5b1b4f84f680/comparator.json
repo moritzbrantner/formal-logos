@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Case.Catholicism.SummaGodFullNaming.summaNamingFromReduced"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

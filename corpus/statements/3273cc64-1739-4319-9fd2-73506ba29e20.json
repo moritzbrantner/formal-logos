@@ -1,7 +1,7 @@
 {
   "id": "3273cc64-1739-4319-9fd2-73506ba29e20",
   "label": "Whatever is GOD_4 is GOD_2, the converse of the GOD_2 to GOD_4 sense bridge",
-  "paraphrase": "OPEN sense bridge GOD_4 to GOD_2, analyst formulation, unattributed: every bearer of the signature's IsGod (the God of classical theism) falls under the Summa's God parameter of the older stage-1 routes. It is the converse of STMT-SUMMA-GOD-IS-CLASSICAL-GOD (e165f4aa). It is what applying ST I q.105 a.5, read with the Summa's God (777646a5), to IsGod requires. It is not provable without itself: classicalGodIsSummaGod_can_fail gives a signature with a GOD_4 bearer and a God parameter that holds of nothing.",
+  "paraphrase": "OPEN sense bridge GOD_4 to GOD_2, analyst formulation, unattributed: every bearer of the signature's IsGod (the God of classical theism) falls under the Summa's God parameter of the older stage-1 routes. It is the converse of STMT-SUMMA-GOD-IS-CLASSICAL-GOD (e165f4aa). It is what applying ST I q.105 a.5, read with the Summa's God (777646a5), to IsGod requires, and what passing from the naming premise STMT-GOD-NAMES-THE-FULLY-DESCRIBED-PRINCIPLE at IsGod to the maxime ens conclusions at the Summa's God (STMT-MAXIME-ENS-IS-GOD, STMT-GOD-NAMES-THE-UNIQUE-MAXIME-ENS) requires (specs/maxime-ens-summa-god.toml, #2239). It is not provable without itself: classicalGodIsSummaGod_can_fail gives a signature with a GOD_4 bearer and a God parameter that holds of nothing.",
   "lean_declaration": "TruthCore.Case.Catholicism.ClassicalGodIsSummaGod",
   "definition_ids": [
     "88f9f6e8-997b-5f7d-afa1-c501954c3807",
