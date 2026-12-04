@@ -7,7 +7,7 @@ import type { ForestTreeModel } from "@/lib/argument-forest";
 import { exploreAssumptions } from "@/lib/argument-scenarios";
 import { BELIEF_STORAGE_KEY, EMPTY_BELIEFS, readBeliefProfile, writeBeliefProfile, type BeliefProfile } from "@/lib/belief-profile";
 import {
-  alternativeRoutes, conclusionStatus, guidedQueue, markSkipped, markViewed, matchesQuery, personalLabel, personalState,
+  alternativeRoutes, conclusionStatus, guidedQueue, markSkipped, markViewed, matchesQuery, nextPremise, personalLabel, personalState,
   reviewCoverage, routeStatus, sharedPremises, STANDING_EXPLANATIONS, STANDING_LABELS, supportingRoutes,
   type PersonalState, type StatementStanding,
 } from "@/lib/walkthrough";
@@ -211,33 +211,36 @@ export function ArgumentWalkthrough() {
     return true;
   }, [commit, core, foreign.accepted, model, profile, scenario]);
 
-  const decide = useCallback((id: string, value: "accept" | "reject" | "clear"): boolean => {
+  /** The profile with one answer changed; `decide` proposes it. */
+  const withAnswer = useCallback((id: string, value: "accept" | "reject" | "clear"): BeliefProfile => {
     const accepted = profile.accepted.filter((entry) => entry !== id);
     const denied = profile.denied.filter((entry) => entry !== id);
     if (value === "accept") { accepted.push(id); }
     if (value === "reject") { denied.push(id); }
-    return propose(id, { accepted: accepted.sort(), denied: denied.sort() });
-  }, [profile, propose]);
+    return { accepted: accepted.sort(), denied: denied.sort() };
+  }, [profile]);
 
-  const advance = useCallback((from: string) => {
-    // Move to the next unresolved premise after this one, in recorded order; the summary when none is left.
+  const decide = useCallback((id: string, value: "accept" | "reject" | "clear"): boolean =>
+    propose(id, withAnswer(id, value)), [propose, withAnswer]);
+
+  /** Move on from `from` using the state after the answer; the summary when no premise is left. */
+  const advance = useCallback((from: string, after: BeliefProfile, reviewed: typeof history) => {
     if (!model || !selected) { return; }
-    const position = selectedPremises.indexOf(from);
-    const after = [...selectedPremises.slice(position + 1), ...selectedPremises.slice(0, position)];
-    const next = after.find((id) => queue.includes(id) && id !== from);
+    const next = nextPremise(model, selected.id, from, exploreAssumptions(model, after.accepted, after.denied), reviewed);
     go(next ? { premise: next, view: "guide" } : { premise: null, view: "summary" }, "replace");
-  }, [go, model, queue, selected, selectedPremises]);
+  }, [go, model, selected]);
 
   const answer = useCallback((value: "accept" | "reject" | "skip") => {
     if (!current || !card || pending) { return; }
     if (value === "skip") {
       recordReview((entry) => markSkipped(entry, current));
-      advance(current);
+      advance(current, profile, markSkipped(history, current));
       return;
     }
     // A change that needs review stays on this premise until the dialog resolves it.
-    if (decide(current, value)) { advance(current); }
-  }, [advance, card, current, decide, pending, recordReview]);
+    const next = withAnswer(current, value);
+    if (propose(current, next)) { advance(current, next, history); }
+  }, [advance, card, current, history, pending, profile, propose, recordReview, withAnswer]);
 
   useEffect(() => {
     if (place.view !== "guide") { return; }
@@ -454,7 +457,10 @@ function ArgumentView(props: {
         {place.view === "guide" ? <Guided {...props} /> : null}
         {place.view === "tree" ? <PremiseTree argument={argument} core={core} history={history} model={model} name={name}
           onOpenArgument={(id) => props.onOpen(id, [...place.trail, argument.id])}
-          onReview={(id) => go({ premise: id, view: "guide" }, "replace")} scenario={scenario} standingOf={standingOf} /> : null}
+          onReview={(id, route) => route && route !== argument.id
+            ? go({ argument: route, premise: id, view: "guide", trail: [...place.trail, argument.id] })
+            : go({ premise: id, view: "guide" }, "replace")}
+          scenario={scenario} standingOf={standingOf} /> : null}
         {place.view === "summary" ? <Summary {...props} conclusion={conclusion} route={route} /> : null}
       </div>
     </article>
@@ -514,7 +520,7 @@ function Guided({ argument, card, current, decide, go, history, model, name, onA
 
 function PremiseTree({ argument, core, history, model, name, onOpenArgument, onReview, scenario, standingOf }: {
   argument: WalkthroughArgument; core: WalkthroughCore; history: History; model: ForestTreeModel; name: (id: string) => string;
-  onOpenArgument: (id: string) => void; onReview: (id: string) => void; scenario: Scenario; standingOf: (id: string) => StatementStanding;
+  onOpenArgument: (id: string) => void; onReview: (id: string, route?: string) => void; scenario: Scenario; standingOf: (id: string) => StatementStanding;
 }) {
   const storageKey = `formal-logos:walk-tree:${argument.id}`;
   const [open, setOpen] = useState<Set<string>>(() => {
@@ -614,12 +620,15 @@ function Summary({ argument, conclusion, decide, go, history, model, name, onOpe
 
 type TreeContext = {
   core: WalkthroughCore; history: History; model: ForestTreeModel; name: (id: string) => string; onOpenArgument: (id: string) => void;
-  onReview: (id: string) => void; open: ReadonlySet<string>; scenario: Scenario; shared: ReadonlyMap<string, number>;
+  /** Opens a premise's review screen; `route` is the supporting route a nested premise belongs to. */
+  onReview: (id: string, route?: string) => void; open: ReadonlySet<string>; scenario: Scenario; shared: ReadonlyMap<string, number>;
   standingOf: (id: string) => StatementStanding; toggle: (key: string) => void;
 };
 
 /** One statement of the premise tree; its supporting routes (OR) and their premises (AND) expand on request. */
-function TreeNode({ id, path, ancestors, context }: { id: string; path: string; ancestors: ReadonlySet<string>; context: TreeContext }) {
+function TreeNode({ id, path, ancestors, context, route }: {
+  id: string; path: string; ancestors: ReadonlySet<string>; context: TreeContext; route?: string;
+}) {
   const { core, history, model, name, onOpenArgument, onReview, open, scenario, shared, standingOf, toggle } = context;
   const routes = supportingRoutes(model, id);
   const cycle = ancestors.has(id);
@@ -633,7 +642,7 @@ function TreeNode({ id, path, ancestors, context }: { id: string; path: string; 
             className={styles.toggle} onClick={() => toggle(path)} type="button">{expanded ? "−" : "+"}</button>
         ) : <span aria-hidden className={styles.leaf}>·</span>}
         <span className={styles.nodeText}>
-          <button className={styles.nodeName} onClick={() => onReview(id)} type="button">{name(id)}</button>
+          <button className={styles.nodeName} onClick={() => onReview(id, route)} type="button">{name(id)}</button>
           <span className={styles.nodeMeta}>
             <StandingBadge standing={standingOf(id)} /> <PersonalBadge state={personalState(id, scenario, history)} />
             {uses > 1 ? <span className={styles.shared}> shared: premise of {uses} catalogued routes</span> : null}
@@ -656,7 +665,7 @@ function TreeNode({ id, path, ancestors, context }: { id: string; path: string; 
                   {!route.premises.length ? <span className={deck.note}> · no ordinary premises recorded</span> : null}
                 </p>
                 <ul aria-label="Premises (all required together)" className={styles.and}>
-                  {[...new Set(route.premises)].map((premise) => <TreeNode ancestors={next} context={context} id={premise} key={premise} path={`${path}/${routeId}/${premise}`} />)}
+                  {[...new Set(route.premises)].map((premise) => <TreeNode ancestors={next} context={context} id={premise} key={premise} path={`${path}/${routeId}/${premise}`} route={routeId} />)}
                 </ul>
               </li>
             );

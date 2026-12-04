@@ -3,7 +3,7 @@ import { describe, expect, test } from "bun:test";
 import type { ForestTreeModel } from "./argument-forest";
 import { exploreAssumptions } from "./argument-scenarios";
 import {
-  alternativeRoutes, bestStanding, conclusionStatus, EMPTY_REVIEW, guidedQueue, markSkipped, markViewed, matchesQuery,
+  alternativeRoutes, bestStanding, conclusionStatus, EMPTY_REVIEW, guidedQueue, markSkipped, markViewed, matchesQuery, nextPremise,
   personalState, readReviewHistory, reviewCoverage, routeStatus, sharedPremises, statementStanding, supportingRoutes,
   topicOf, writeReviewHistory,
 } from "./walkthrough";
@@ -92,6 +92,21 @@ describe("route status and guided order", () => {
     const fresh = exploreAssumptions(model, [], []);
     expect(guidedQueue(model, "R1", fresh, markSkipped(EMPTY_REVIEW, "A"))).toEqual(["B", "C", "A"]);
     expect(guidedQueue(model, "R1", exploreAssumptions(model, [], ["A"]), EMPTY_REVIEW)).toEqual(["B", "C"]);
+  });
+  test("after an answer the next premise comes from the new state: an implied premise is not asked (Codex P2)", () => {
+    // Direct premises A and B of P, and a checked route A -> B.
+    const chained: ForestTreeModel = {
+      defaultGoal: "G",
+      statements: Object.fromEntries(["A", "B", "C", "G"].map((id) => [id, statement(id)])),
+      arguments: Object.fromEntries([argument("P", ["A", "B", "C"], "G"), argument("AB", ["A"], "B")].map((entry) => [entry.id, entry])),
+    };
+    const before = exploreAssumptions(chained, [], []);
+    expect(nextPremise(chained, "P", "A", before, EMPTY_REVIEW)).toBe("B");
+    const after = exploreAssumptions(chained, ["A"], []);
+    expect(nextPremise(chained, "P", "A", after, EMPTY_REVIEW)).toBe("C");
+    expect(nextPremise(chained, "P", "C", exploreAssumptions(chained, ["A", "C"], []), EMPTY_REVIEW)).toBeNull();
+    // Skipping wraps around to earlier open premises, skipped ones included.
+    expect(nextPremise(chained, "P", "C", before, markSkipped(EMPTY_REVIEW, "C"))).toBe("A");
   });
   test("coverage counts review, decisions and implications of direct premises", () => {
     const scenario = exploreAssumptions(model, ["A", "E"], []);

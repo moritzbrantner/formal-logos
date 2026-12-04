@@ -41,7 +41,7 @@ afterAll(async () => {
 const site = () => `${server.url}${basePath.replace(/^\//, "")}${basePath ? "/" : ""}`;
 const argumentsPage = () => `${site()}arguments/`;
 
-type Core = { ids: string[]; focus: string; arguments: Array<{ id: string; label: string; conclusion: number; premises: number[] }> };
+type Core = { ids: string[]; focus: string; certifiedCores: Array<{ statementIds: string[] }>; arguments: Array<{ id: string; label: string; conclusion: number; premises: number[] }> };
 async function loadCore(): Promise<Core> {
   const response = await fetch(`${site()}walkthrough-data/arguments.json`);
   expect(response.ok).toBe(true);
@@ -69,6 +69,9 @@ test("catalogue: searchable, topic-filterable, grouped by conclusion, opens a ro
   page.on("pageerror", (error) => errors.push(error.message));
   const core = await loadCore();
   const route = await pickRoute(core);
+  // Every certified-core member is in the page's mutable profile, so a conflict repair can withdraw it (Codex P2).
+  const known = new Set(core.ids);
+  expect(core.certifiedCores.flatMap((entry) => entry.statementIds).every((id) => known.has(id))).toBe(true);
   await page.goto(argumentsPage());
   await page.getByRole("heading", { name: "Walk through a recorded argument" }).waitFor({ timeout: 30000 });
   // The default view groups the God-existence routes under their one conclusion.
@@ -194,6 +197,18 @@ test("premise tree: keyboard expansion, AND/OR structure, shared and cycle marks
     expect(await eventually(() => tree.locator("[aria-expanded='true']").count(), (count) => count >= 1)).toBeGreaterThan(0);
   }
   expect(await page.getByText(/shared: premise of \d+ catalogued routes/).count()).toBeGreaterThan(0);
+  // A nested premise opens its own review screen inside its supporting route (Codex P2).
+  const nested = tree.getByRole("list", { name: /Premises \(all required together\)/ }).first().locator(":scope > li").first();
+  if (await nested.count()) {
+    const nestedName = (await nested.locator("button").filter({ hasNotText: /^[+−]$/ }).first().textContent()) ?? "";
+    await nested.locator("button").filter({ hasNotText: /^[+−]$/ }).first().click();
+    await page.locator("#walk-proposition").waitFor({ timeout: 30000 });
+    expect((await page.locator("#walk-proposition").textContent())?.startsWith(nestedName.replace(/…$/, ""))).toBe(true);
+    expect(new URL(page.url()).searchParams.get("a")).not.toBe(route.id);
+    expect(new URL(page.url()).searchParams.get("trail")).toBe(route.id);
+    await page.goBack();
+    await tree.waitFor();
+  }
   // Choosing a premise opens its review screen.
   await tree.locator(":scope > li").first().getByRole("button").filter({ hasNotText: /^[+−]$/ }).first().click();
   await premiseReady(page);

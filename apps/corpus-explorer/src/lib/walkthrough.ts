@@ -236,6 +236,22 @@ export function guidedQueue(model: ForestTreeModel, argumentId: string, scenario
   return [...open.filter((id) => !history.skipped.includes(id)), ...open.filter((id) => history.skipped.includes(id))];
 }
 
+/**
+ * The premise the guided walkthrough shows after answering or skipping
+ * `from`: the next one in recorded order (wrapping) that is still in the
+ * guided queue of the state *after* the answer, so a premise the answer made
+ * follow is not asked. Null when none is left (the walkthrough then shows the summary).
+ */
+export function nextPremise(
+  model: ForestTreeModel, argumentId: string, from: string, scenario: AssumptionScenario, history: ReviewHistory,
+): string | null {
+  const premises = [...new Set(model.arguments[argumentId]?.premises ?? [])];
+  const queue = new Set(guidedQueue(model, argumentId, scenario, history));
+  const position = premises.indexOf(from);
+  const order = [...premises.slice(position + 1), ...premises.slice(0, Math.max(position, 0))];
+  return order.find((id) => id !== from && queue.has(id)) ?? null;
+}
+
 /** Review coverage of an argument's direct premises: counts of coverage, never of truth or strength. */
 export function reviewCoverage(model: ForestTreeModel, argumentId: string, scenario: AssumptionScenario, history: ReviewHistory) {
   const premises = [...new Set(model.arguments[argumentId]?.premises ?? [])];

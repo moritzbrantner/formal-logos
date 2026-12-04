@@ -81,7 +81,11 @@ function build() {
       (reaches.has(argument.conclusion) || argument.conclusion === deck.root) &&
       (byArgument.get(argument.id) ?? []).some(([, standing]) => standing !== "superseded"))
     .sort((a, b) => a.id.localeCompare(b.id));
-  const ids = [...new Set(catalogued.flatMap((argument) => [argument.conclusion, ...argument.premises]))].sort();
+  // Certified-core members are included so every answer a conflict review can
+  // offer to withdraw belongs to the page's mutable profile (as in the deck).
+  const ids = [...new Set([...catalogued.flatMap((argument) => [argument.conclusion, ...argument.premises]),
+    ...deck.certifiedCores.flatMap((entry) => entry.statementIds)])]
+    .filter((id) => deck.model.statements[id]).sort();
   const index = new Map(ids.map((id, position) => [id, position]));
   const withDetails = ids.filter((id) => deck.statements[id]);
   const bucketOf = new Map(withDetails.map((id, position) => [id, Math.floor(position / WALKTHROUGH_BUCKET_SIZE)]));
