@@ -1,6 +1,6 @@
 {
   "id": "6838d6af-ddeb-5615-a8f7-0f5d17a6771d",
-  "label": "Whatever is changed in any way is in some way in POTENCY_1, read for succession in a…, from MOTION_1",
+  "label": "Whatever is changed in any way is in some way in POTENCY_2, read for succession in a…, from MOTION_1",
   "legacy_id": "SUCCESSION-REQUIRES-POTENCY-FROM-MOTION",
   "premise_statement_ids": [
     "487fb7ab-609f-5695-b1b3-77fe21538c7f",
@@ -12,7 +12,7 @@
   ],
   "meaning": "A life whose state differs between two times at which it lives is being moved in some respect (STMT-SUCCESSION-IS-BEING-MOVED, supported by the q.9 a.1 claim), and whatever is being moved in a respect is in potency in it (left-to-right half of Physics III.1, STMT-BEING-MOVED-IS-ACTUALIZATION-OF-POTENCY). Derives STMT-SUCCESSION-REQUIRES-POTENCY, which reaches the root with no recorded derivation. Potency is potency in the subject, the sense Physics III.1 uses and DISAMB-POTENCY-IN-SUBJECT-VS-IN-ANOTHER selects for q.9 a.1. Both premises stay open.",
   "definition_ids": [
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "42635e18-7288-5194-88b7-02dda6aa0477",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "04cbb76b-147d-5738-9897-0472fa0e0513",

@@ -1,6 +1,6 @@
 {
   "id": "cba6df93-a4d1-5c19-8b87-6dbbded760a3",
-  "label": "Exact negation of the original…, from Some actual moved tuple is not in POTENCY_1…",
+  "label": "Exact negation of the original…, from Some actual moved tuple is not in POTENCY_2…",
   "legacy_id": "MOVED-WITHOUT-POTENCY-NEGATES-UNIVERSAL",
   "premise_statement_ids": [
     "86c76b02-e2f7-5db1-87b1-0b025c3e6040"
@@ -13,8 +13,7 @@
   "definition_ids": [
     "2d9a0a6a-3406-55f0-ad49-d9963fdaf116",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "00ab0133-e353-5a2e-a231-b24a5c85107a",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
   ],
   "disambiguation_ids": [

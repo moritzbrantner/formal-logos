@@ -48,8 +48,8 @@ id = "STMT-SUBJECT-OF-ANOTHERS-POWER-HAS-POTENCY"
 label = "Sense bridge MUTABLE_2 to MUTABLE_1: what another can change is in potency in itself"
 lean = "SubjectOfAnothersPowerHasPotency"
 paraphrase = "OPEN sense bridge MUTABLE_2 to MUTABLE_1 (attribution deferred): whatever some other being has power to change is in potency in itself in some respect. Q.9 a.2 keeps the two channels apart; a dependent being with no potency in itself (an emanated pure intelligence) would deny this bridge."
-definitions = ["DEF-POTENCY", "DEF-MUTABLE-THROUGH-ANOTHER"]
-disambiguations = ["DISAMB-POTENCY-IN-SUBJECT-VS-IN-ANOTHER"]
+definitions = ["3ea2762f-1a85-5059-b4e7-d29f192b16b6", "df39ed3e-20d4-5132-b6dd-b782b64f470d"]
+disambiguations = ["557d8e44-4350-5031-81e3-ff6be5e30acc", "508617ab-cf24-5f3b-a387-64b3991359ec"]
 
 [[statement]]
 id = "STMT-ROUTE-SUCCESSION-IS-MUTABILITY"
@@ -187,6 +187,8 @@ conclusion = "STMT-LIFE-BOUNDARY-REQUIRES-POTENCY"
 strong_version_needed = { "STMT-LIFE-BOUNDARY-REQUIRES-POWER-IN-ANOTHER" = "This is the MUTABLE_2 branch of the fork and keeps its own boundary reading by design; the weaker MUTABLE_3 reading also suffices with the same bridge (LIFE-BOUNDARY-POTENCY-FROM-SOME-MUTABILITY)." }
 rule = "Hypothetical syllogism through the sense bridge"
 meaning = "MUTABLE_2 (THROUGH_ANOTHER) branch of the boundary use: whatever begins or ceases to live is in another being's power, and (explicit sense bridge) whatever is in another's power is in potency in itself; so whatever begins or ceases to live is in potency in itself in some respect, the root-route node. The controls give a model in which the MUTABLE_2 premise holds, the bridge fails and the node fails."
+disambiguations = ["557d8e44-4350-5031-81e3-ff6be5e30acc"]
+definitions = ["42635e18-7288-5194-88b7-02dda6aa0477", "df39ed3e-20d4-5132-b6dd-b782b64f470d", "3ea2762f-1a85-5059-b4e7-d29f192b16b6"]
 
 [[argument]]
 id = "LIFE-BOUNDARY-POTENCY-FROM-SOME-MUTABILITY"
@@ -200,6 +202,8 @@ premises = ["STMT-LIFE-BOUNDARY-REQUIRES-SOME-MUTABILITY", "STMT-SUBJECT-OF-ANOT
 conclusion = "STMT-LIFE-BOUNDARY-REQUIRES-POTENCY"
 rule = "Disjunction elimination; the second case through the sense bridge"
 meaning = "MUTABLE_3 (IN_SOME_WAY) branch of the boundary use, the reading closest to q.10 a.1: whatever begins or ceases to live is mutable in itself or through another. In the first case it is in potency in itself; in the second the explicit sense bridge gives potency in itself. So whatever begins or ceases to live is in potency in itself in some respect. The same omission model shows the bridge is needed."
+disambiguations = ["557d8e44-4350-5031-81e3-ff6be5e30acc"]
+definitions = ["42635e18-7288-5194-88b7-02dda6aa0477", "63420c26-d66a-585c-899a-964a997f83eb", "df39ed3e-20d4-5132-b6dd-b782b64f470d", "3ea2762f-1a85-5059-b4e7-d29f192b16b6"]
 
 [[argument]]
 id = "LIFE-BOUNDARY-SOME-MUTABILITY-FROM-SUBJECT"
@@ -212,6 +216,8 @@ premises = ["STMT-LIFE-BOUNDARY-REQUIRES-POTENCY"]
 conclusion = "STMT-LIFE-BOUNDARY-REQUIRES-SOME-MUTABILITY"
 rule = "Disjunction introduction (left)"
 meaning = "Strength order between MUTABLE_1 and MUTABLE_3 in the boundary use: if whatever begins or ceases to live is in potency in itself, it is mutable in some way."
+disambiguations = ["557d8e44-4350-5031-81e3-ff6be5e30acc"]
+definitions = ["42635e18-7288-5194-88b7-02dda6aa0477", "63420c26-d66a-585c-899a-964a997f83eb", "3ea2762f-1a85-5059-b4e7-d29f192b16b6"]
 
 [[argument]]
 id = "LIFE-BOUNDARY-SOME-MUTABILITY-FROM-ANOTHER"

@@ -1,0 +1,10 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.AdoptedMovedPotency.Challenge",
+  "solution_module": "TruthCore.Results.Causality.AdoptedMovedPotency.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.AdoptedMovedPotency.movedOnlyAsInAdoptedPotencyFromCapacity",
+    "TruthCore.Results.Causality.AdoptedMovedPotency.movedOnlyAsInAdoptedPotencyControl"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

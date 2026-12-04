@@ -1,6 +1,6 @@
 {
   "id": "19250dc9-eb55-5a39-8fa5-d61797b48db2",
-  "label": "Nothing is moved except insofar as it is in POTENCY_1 to that toward…, from asharite refutation",
+  "label": "Nothing is moved except insofar as it is in POTENCY_2 to that toward…, from asharite refutation",
   "legacy_id": "MOVED-ONLY-AS-IN-POTENCY-FROM-ASHARITE-REFUTATION",
   "premise_statement_ids": [
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
@@ -13,7 +13,7 @@
   "meaning": "Whatever is moved in a respect is in potency in that respect, from the conclusion of NO-MOVED-WITHOUT-POTENCY-FROM-ANALYSIS (the Ash'arite rival fails on the same MovedIn and InPotency) and excluded middle. The refutation's premise (STMT-BEING-MOVED-IS-ACTUALIZATION-OF-POTENCY) stays OPEN; the route premise is not established.",
   "definition_ids": [
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
     "500ba323-cca5-5b35-8b75-947008256c43"
   ],

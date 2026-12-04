@@ -1,6 +1,6 @@
 {
   "id": "78797303-ad17-5b64-93c9-a87c25f5293b",
-  "label": "Either every moved tuple is in POTENCY_1, or some…, from Excluded middle as a general principle…",
+  "label": "Either every moved tuple is in POTENCY_2, or some…, from Excluded middle as a general principle…",
   "legacy_id": "MOVED-POTENCY-EXACT-COUNTERCASE-FORK",
   "argument_id": "4f65460e-b517-5a7f-8c03-57c5c4303454",
   "challenge_module": "TruthCore.Results.Alternatives.MegarianMovedPotencyBoundary.Coverage.Challenge",

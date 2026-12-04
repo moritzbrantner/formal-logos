@@ -1,15 +1,16 @@
 {
   "id": "ed993287-249f-5bd1-ad0d-430acdf698f2",
-  "label": "OPEN analyst reading of ST I q.9 a.1 for POTENCY_1 in the subject: whatever changes in a respect…",
+  "label": "OPEN analyst reading of ST I q.9 a.1 for POTENCY_2 in the subject: whatever changes in a respect…",
   "legacy_id": "STMT-CHANGE-REQUIRES-POTENCY-IN-SUBJECT",
   "paraphrase": "OPEN analyst reading of ST I q.9 a.1 ('omne quod quocumque modo mutatur, est aliquo modo in potentia') for potency in the subject: whatever changes in a respect between two times is in potency in that respect. The potency-in-another reading of q.9 a.2 would not give it.",
   "lean_declaration": "TruthCore.Causality.Round5Worklist.ChangeRequiresPotencyInSubject",
   "definition_ids": [
     "04c061b1-85ea-573f-8243-3b482c5fce23",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
   ],
   "disambiguation_ids": [
-    "557d8e44-4350-5031-81e3-ff6be5e30acc"
+    "557d8e44-4350-5031-81e3-ff6be5e30acc",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

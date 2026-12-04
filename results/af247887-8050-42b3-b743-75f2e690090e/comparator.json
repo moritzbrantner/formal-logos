@@ -1,0 +1,10 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.PotencySenseBridges.Challenge",
+  "solution_module": "TruthCore.Results.Causality.PotencySenseBridges.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.PotencySenseBridges.independentIsAdoptedFromAnalysis",
+    "TruthCore.Results.Causality.PotencySenseBridges.independentIsAdoptedControl"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

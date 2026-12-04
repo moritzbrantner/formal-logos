@@ -268,6 +268,7 @@ public import TruthCore.Causality.PossibiliaContent
 public import TruthCore.Causality.PossibleCausalSourceNecessity
 public import TruthCore.Causality.PossibleCauseOfContingency
 public import TruthCore.Causality.PostCutStore
+public import TruthCore.Causality.PotencySenseBridges
 public import TruthCore.Causality.Power1392
 public import TruthCore.Causality.Power1392Exercise
 public import TruthCore.Causality.PowerExistenceBoundary
