@@ -1,18 +1,25 @@
 {
   "id": "0f44587f-9e8d-4b21-b6e2-5b315f011c30",
-  "label": "GOD_4 is GOD_2 derived from a GOD_2 naming premise and root-route IsGod statements",
+  "label": "GOD_4/GOD_2 bridges derived from GOD_2 sufficient conditions and maxime ens statements",
   "statement_ids": [
     "3273cc64-1739-4319-9fd2-73506ba29e20",
     "e165f4aa-e872-5e2f-8211-52d40df114cc",
-    "e39a4fce-ccaf-5862-836e-9317923842f3"
+    "e39a4fce-ccaf-5862-836e-9317923842f3",
+    "957a71fe-ba7e-5633-bef2-f5d287362fc5",
+    "f790dfca-0617-476d-b946-3d2e936062fe",
+    "01edb01a-15ba-4a8c-b360-fa354ee24ddc",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
   ],
   "date": "2026-12-04",
   "kind": "derivation",
   "outcome": "succeeded",
-  "summary": "Owner question (C) on #2368: can the GOD_4/GOD_2 identifications be derived rather than left open? GOD_4 -> GOD_2 (3273cc64, ClassicalGodIsSummaGod): yes, conditionally. classicalGodIsSummaGodFromReducedNaming derives it from the reduced GOD_2 naming e39a4fce with GodIsMaximalInBeing (4c79298d), GodCausesBeingOfAllOthers (86d02b69) and AtMostOneMaximeEns (5a594b1e, itself derived); classicalGodIsSummaGodFromSummaFullNaming from the weaker fuller GOD_2 naming 30a433e0 with the same three plus CauseOfBeingCausesEveryPerfection (f8ba2429), NoComponentIsFirstBeingReading (09c6d5f0) and MaximumInBeingIsFirstBeing (eaa4c679). No new open premise. Limit: GOD_2 is a primitive parameter whose content comes only from naming premises, so every derivation of GOD_4 -> GOD_2 needs a GOD_2 naming premise; on a route that concludes e39a4fce the reduced version is circular, and a GOD_2 naming premise already yields the GOD_2 maxime ens conclusions directly, so the derivation exposes what the identification rests on rather than opening a route that avoids it. GOD_2 -> GOD_4 (e165f4aa, SummaGodIsClassicalGod): already derived by 31e93031 from SummaGodIsMaximum (f790dfca, open: every GOD_2 bearer is maximal), GodIsMaximalInBeing, AtMostOneMaximeEns and GodExists (8626f8a5); it needs an existing GOD_4 bearer, so using it to support GOD_4 existence is circular. No result derives either direction from definitions alone; Iff.rfl or definitional bridges were not used. Search: truth related 3273cc64 found no prior derivation; TermSenseForks4 relates GOD_2 to GOD_4 only through the open bridge e165f4aa.",
+  "summary": "Owner question (C) on #2368: can the GOD_4/GOD_2 identifications be derived rather than left open? GOD_4 -> GOD_2 (3273cc64, ClassicalGodIsSummaGod): yes, conditionally, from any premise that gives a sufficient condition for GOD_2 together with root-route statements about IsGod. Smallest found: classicalGodIsSummaGodFromMaximeEns, from MaximeEnsIsGod at the Summa's God (957a71fe, every maximum in being is GOD_2) and GodIsMaximalInBeing (4c79298d) alone. With a naming premise: classicalGodIsSummaGodFromReducedNaming from the reduced GOD_2 naming e39a4fce with 4c79298d, GodCausesBeingOfAllOthers (86d02b69) and AtMostOneMaximeEns (5a594b1e, itself derived); classicalGodIsSummaGodFromSummaFullNaming from the weaker fuller GOD_2 naming 30a433e0 with the same three plus CauseOfBeingCausesEveryPerfection (f8ba2429), NoComponentIsFirstBeingReading (09c6d5f0) and MaximumInBeingIsFirstBeing (eaa4c679). No new open premise. Limit: GOD_2 is a primitive parameter whose content comes only from premises that use it, so every derivation of GOD_4 -> GOD_2 needs a premise giving a sufficient condition for GOD_2 (957a71fe, e39a4fce or 30a433e0). On a route that concludes that premise the derivation is circular, and such a premise already yields the GOD_2 maxime ens conclusions directly, so the derivation exposes what the identification rests on rather than opening a route that avoids it. 3273cc64's closure, and with it the GOD_4 -> GOD_2 step on the six root siblings that use it (00cd54c6, 01ea7aa8, 3d293a64, 46e10586, 51422adc, 9a20b582), now rests on the closure of e39a4fce through 61ac44a6, which the challenge of #2368 flagged as a relabel candidate (premise 709ad5d2 links GOD_1 while its binder is filled at GOD_2); a relabel there would change this closure. GOD_2 -> GOD_4 (e165f4aa, SummaGodIsClassicalGod): derived by 31e93031 (FirstSourceIdentification.summaFromCommonMaximum) from SummaGodIsMaximum (f790dfca, open: every GOD_2 bearer is maximal), GodIsMaximalInBeing, AtMostOneMaximeEns and GodExists (8626f8a5). GodExists has many routes that never touch GOD_2, so the existence premise is no general gap; the real limit is that 31e93031 cannot serve a route that concludes GodExists, nor (since #2368) the closure of 1ec205ed through 5b3b935c. New existence-free path (challenge-2368b P2-C): summaGodIsClassicalGodFromMaximum derives e165f4aa from f790dfca and the new statement 'whatever is maximal in being is GOD_4' (MaximeEnsIsClassicalGod, its own GOD_4 declaration, since MaximeEnsIsGod's binder is GOD_2); maximeEnsIsClassicalGodViaFullDescription derives that statement from the root's naming premise 1ec205ed and the stage-1 maxime ens bridges by the frozen full-description theorem at IsGod. This path needs no GodExists, so it can serve routes concluding GodExists; it rests on 1ec205ed, so it is circular only for the closure of 1ec205ed itself. No result derives either direction from definitions alone; Iff.rfl or definitional bridges were not used. Search: truth related 3273cc64 found no prior derivation; TermSenseForks4 declares both bridges, and e165f4aa was already derived by 31e93031.",
   "evidence": [
     "182526ae-aff7-4786-9e0e-c13ba4fad981",
-    "3133e53f-9ea5-4ed9-b483-165616cdcbbf"
+    "3133e53f-9ea5-4ed9-b483-165616cdcbbf",
+    "535e4eef-7387-492a-9ca8-db76c69fbc98",
+    "e02ef33a-52c5-4456-9700-781d802dba8a",
+    "34f04289-6dba-4d31-95e3-66d8dc0fc842"
   ],
   "workers": [
     {
@@ -20,7 +27,8 @@
       "provider": "claude",
       "model": "claude-opus-5-5",
       "effort": "high",
-      "date": "2026-12-04"
+      "date": "2026-12-04",
+      "pr": "PR-2373"
     }
   ]
 }

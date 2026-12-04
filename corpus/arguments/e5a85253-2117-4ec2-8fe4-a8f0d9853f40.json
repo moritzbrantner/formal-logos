@@ -1,0 +1,51 @@
+{
+  "id": "e5a85253-2117-4ec2-8fe4-a8f0d9853f40",
+  "label": "Maxime ens is GOD_4, via full description at GOD_4",
+  "premise_statement_ids": [
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497",
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "f8ba2429-b4f1-5712-a4d3-798213963d34",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "eaa4c679-98a3-5e82-95ff-18bd1177ce74",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+  ],
+  "conclusion_statement_id": "01edb01a-15ba-4a8c-b360-fa354ee24ddc",
+  "inference_ids": [
+    "709fe3bc-6cd8-4279-8e76-bc70734446dd"
+  ],
+  "meaning": "Thin composition, not an independent derivation: the frozen result 3e86eea5's theorem (MaximeEnsIsGodViaFullDescription.maximeEnsIsGodViaFullDescription) applied at Signature.IsGod, where the root's naming premise 1ec205ed is read and filled. A maximum in being causes the being of every other being (genus principle at esse), is the only maximum, causes every perfection of every other being and is part of nothing, so it meets the full description and 1ec205ed makes it GOD_4. One sense throughout at the conclusion (GOD_4); the GOD_1 to GOD_4 passage is 1ec205ed's own, as on the root routes.",
+  "definition_ids": [
+    "ad844320-77ce-5786-96d7-4b02f874269d",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "500ba323-cca5-5b35-8b75-947008256c43",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "25e19d5a-5cdf-5916-a888-f6a0ce970f11",
+    "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
+    "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "18945900-2de0-5040-bdab-26268f257684",
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "16cf8319-84c7-5e24-9d18-5942b99c2e67",
+    "53b02c11-a28b-57c2-8d2e-7e013893db7e"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08",
+    "4f1d0cf6-88ba-59e3-814d-01450c2bf282"
+  ],
+  "strong_version_needed": {
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to m = m' in AtMostOneMaximeEns.atMostOneMaximeEns, reached through MaximeEnsIsGodViaFullDescription.maximeEnsIsGodViaFullDescription. There uniqueness of maxima in being is proved before any maximum is named GOD_4 (the naming premise takes uniqueness as an antecedent), so neither side is a GOD_4 candidate at that point. LocalLogic (ca432e24) decides only whether a bearer in act is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
+  },
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "295c9096-50b8-4ccd-960e-f833730a0774",
+      "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+    }
+  ]
+}

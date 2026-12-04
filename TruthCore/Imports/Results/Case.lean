@@ -44,6 +44,7 @@ public import TruthCore.Results.Case.Catholicism.FromQuartaViaWithClassicalAttri
 public import TruthCore.Results.Case.Catholicism.FromQuartaViaWithoutTruthBridge.Solution
 public import TruthCore.Results.Case.Catholicism.GodIncorruptibility.Solution
 public import TruthCore.Results.Case.Catholicism.GodIsOneFromEsse.Solution
+public import TruthCore.Results.Case.Catholicism.GodSenseBridgesFromMaximeEns.Solution
 public import TruthCore.Results.Case.Catholicism.GoedelDeadEndExclusion.Solution
 public import TruthCore.Results.Case.Catholicism.ImmanentOrigins.Solution
 public import TruthCore.Results.Case.Catholicism.MaximalBeingCauseExclusion.Solution

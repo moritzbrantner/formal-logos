@@ -8,9 +8,11 @@ public import TruthCore.Causality.GodMaximalCausal
 
 `ClassicalGodIsSummaGod` (3273cc64): whatever is the God of classical theism
 (`Signature.IsGod`, GOD_4) is what the *Summa* calls God (the free `God`, GOD_2).
-GOD_2 is a primitive parameter whose content comes only from the naming premises
-that use it, so no derivation of the identification can avoid a GOD_2 naming
-premise. Given one, the identification follows from what the root route already
+GOD_2 is a primitive parameter whose content comes only from the premises that
+use it, so no derivation of the identification can avoid a premise that gives a
+sufficient condition for GOD_2 (a naming premise here; the smaller
+`GodSenseBridgesFromMaximeEns.classicalGodIsSummaGodFromMaximeEns` uses
+`MaximeEnsIsGod`). Given a naming premise, the identification follows from what the root route already
 says of `IsGod`: a classical God is maximal in being (`GodIsMaximalInBeing`,
 4c79298d), causes the being of every other being (`GodCausesBeingOfAllOthers`,
 86d02b69), and there is at most one maximum in being (`AtMostOneMaximeEns`,
@@ -25,7 +27,8 @@ says of `IsGod`: a classical God is maximal in being (`GodIsMaximalInBeing`,
   `NoComponentIsFirstBeingReading` with `MaximumInBeingIsFirstBeing`).
 
 Neither result makes a route to a GOD_2 naming conclusion non-circular: each
-needs a GOD_2 naming premise, which already yields the GOD_2 conclusions.
+needs a sufficient condition for GOD_2, which already yields the GOD_2
+conclusions.
 -/
 
 @[expose] public section

@@ -14,8 +14,13 @@ apply it to `Signature.IsGod` (GOD_4). That application needs the
 identification stated here as its own OPEN premise: whatever is the God of
 classical theism is what the Summa calls God. It is the converse of
 `TruthCore.Causality.TermSenseForks.SummaGodIsClassicalGod` (e165f4aa).
-Analyst formulation, unattributed; it is not provable without itself
-(`classicalGodIsSummaGod_can_fail`).
+Analyst formulation, unattributed. It is not a logical truth
+(`classicalGodIsSummaGod_can_fail`). It is derived conditionally from a premise
+that gives a sufficient condition for GOD_2 (`ClassicalGodIsSummaGodDerivation`,
+`GodSenseBridgesFromMaximeEns`), and it may also be held directly.
+
+`MaximeEnsIsClassicalGod` is the maxime ens conclusion read at GOD_4: every
+maximum in being is the God of classical theism.
 -/
 
 @[expose] public section
@@ -29,6 +34,15 @@ God of classical theism) falls under `God`, the Summa's God parameter of the
 stage-1 routes. OPEN. -/
 def ClassicalGodIsSummaGod (σ : Signature) (God : σ.Being → Prop) : Prop :=
   ∀ g, σ.IsGod g → God g
+
+/-- Every maximum in being is the God of classical theism (GOD_4, the
+signature's `IsGod`). The maxime ens conclusion `MaximeEnsIsGod` read at `IsGod`
+instead of the Summa's name-bearer (GOD_2), stated as its own declaration
+because `MaximeEnsIsGod`'s `God` binder is GOD_2. It supplies no bearer. -/
+def MaximeEnsIsClassicalGod (σ : Signature) {Respect : Type}
+    (InAct : σ.Being → Respect → Prop) (MoreIn : Respect → σ.Being → σ.Being → Prop)
+    (esse : Respect) : Prop :=
+  ∀ m, IsMaximumIn InAct MoreIn esse m → σ.IsGod m
 
 /-- ST I q.105 a.5 read at the Summa's God, together with the identification,
 gives its reading at the God of classical theism. -/
@@ -44,7 +58,7 @@ theorem appliedToClassicalGod (σ : Signature) {Respect : Type}
 
 /-- Omission control: the identification can fail. In the two-being signature
 whose God of classical theism is `true`, a `God` parameter that holds of
-nothing violates it, so it is not provable without itself. -/
+nothing violates it, so it is not a logical truth: some premise is needed. -/
 theorem classicalGodIsSummaGod_can_fail :
     ¬ ClassicalGodIsSummaGod TruthCore.Causality.SubtractionArgument.Model.pairSignature
       (fun _ => False) :=
