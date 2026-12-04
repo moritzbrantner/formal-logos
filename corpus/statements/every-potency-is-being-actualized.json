@@ -1,15 +1,16 @@
 {
   "id": "4f75d58e-8b48-58df-945d-3d670964d9b9",
-  "label": "Every POTENCY_1 is being actualized",
+  "label": "Every POTENCY_2 is being actualized",
   "legacy_id": "STMT-EVERY-POTENCY-IS-BEING-ACTUALIZED",
   "paraphrase": "Open premise, unattributed: every potency is being actualized. Whatever is in potency in a respect is being moved (reduced to act) in that respect. It is the converse of STMT-NOTHING-MOVED-EXCEPT-AS-IN-POTENCY and the one premise the motion route to STMT-ACT-SIMPLY-PRIOR-TO-POTENCY needs beyond the case's own (result ACT-PRIOR-FROM-MOTION-FACTS). No source states it. Physics III.1, 201b8-9 (STMT-POTENCY-CAN-BE-INACTIVE) denies it only read as holding in every situation; read of the present situation alone, its contradictory STMT-SOME-POTENCY-NOT-BEING-ACTUALIZED is unattributed and no source decides it.",
   "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.EveryPotencyIsBeingActualizedReading",
   "definition_ids": [
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
   ],
   "disambiguation_ids": [
-    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

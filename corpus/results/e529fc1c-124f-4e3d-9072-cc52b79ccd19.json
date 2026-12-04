@@ -1,0 +1,11 @@
+{
+  "id": "e529fc1c-124f-4e3d-9072-cc52b79ccd19",
+  "label": "Catholicism from efficient regress with classical attributes adopte… [adopted universal]",
+  "argument_id": "3a47e1fd-850c-4d1b-a688-1efe17f019bd",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.AdoptedPotencySuccessors.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.AdoptedPotencySuccessors.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.AdoptedPotencySuccessors.FromEfficientRegressWithClassicalAttributes.catholicismFromEfficientRegressWithClassicalAttributes",
+  "comparator_config": "results/e529fc1c-124f-4e3d-9072-cc52b79ccd19/comparator.json",
+  "status": "solution-present",
+  "description": "Successor of 1b0b6233-db6e-5f61-89fe-38d19ceda473 (#2350, supersession under decision 2026-12-03-01): the same composition, with the moved premise bound to the adopted universal bc4051e9 (MovedOnlyAsInAdoptedPotency MovedIn InAct CanBe) instead of the generic 4be9a4ac filled with adopted potency. The two hypotheses are definitionally equal; the proof applies the superseded theorem. bc4051e9 is derived from the motion analysis 76e0f716 alone, so this route no longer reaches the Metaphysics IX.6 analysis c85e8ef5 through its moved premise. Superseded argument's meaning: Adopted-potency specialization of CATHOLICISM-FROM-EFFICIENT-REGRESS-WITH-CLASSICAL-ATTRIBUTES: uniformly replace the independent InPotency parameter in EVERY hypothesis by CanBe x r ∧ ¬ InAct x r, including act priority, motion, immutability, eternity and the attribute-sufficiency interface wherever present. Compose the unchanged verified generic theorem with ADOPTED-POTENCY-NONOVERLAP from established F1. This removes the generic non-overlap premise only in this explicitly adopted configuration. The original Challenge/result and rival interpretations are retained. No capacity existence or applicability-to-reality premise is established."
+}

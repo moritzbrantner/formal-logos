@@ -1,6 +1,6 @@
 {
   "id": "3bc5181b-5487-5154-8240-08e266d95fe9",
-  "label": "Whatever is in POTENCY_1 in no respect lives at some time of the duration frame, from self operation",
+  "label": "Whatever is in POTENCY_2 in no respect lives at some time of the duration frame, from self operation",
   "legacy_id": "PURE-ACT-LIVES-FROM-SELF-OPERATION",
   "argument_id": "aa1c3134-b7f0-5cb7-a4c7-8b745f77d962",
   "challenge_module": "TruthCore.Results.Causality.SelfOperationLife.Challenge",

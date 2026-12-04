@@ -144,6 +144,98 @@
         {
           "declaration": "TruthCore.Causality.PotencySenseBridges.MovedIndependentPotencyIsAdopted",
           "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.AristotelianRivalRefutations.NoMovedWithoutPotency",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.CausedMoverCStar.CausedMoverInPotencyToItsOperation",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.ContingencyGrounding.CorruptibleIsInSomePotency",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.FirstMoverNecessity.ContingentHasPotencyOrEsseCause",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.FirstMoverNecessity.ContingentReceptionIsSubjectPotency",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.FirstMoverNecessity.PossibleNonexistenceIsPotency",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.LifeBoundaryPotency.ImmutableHasNoLifeBoundary",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.MotionMapsBatch1.CreatureActingIsNewActuality",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.MotionMapsBatch1.CreatureInPotencyToItsOperation",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.RivalRefutationsRound2.NoMovedNotPotentCountertuple",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.Round4Revisited.PotencyHasGround",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.Round5Worklist.ActOrPotencyInBeing",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.Round5Worklist.ChangeRequiresPotencyInSubject",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Causality.TermSenseForks.SubjectOfAnothersPowerHasPotency",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Greek.Aristotle.Physics.BeingMovedIsActualizationOfPotencyReading",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Greek.Aristotle.Physics.Typed.PhysicalMotionRequiresCapacityReading",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Latin.Aquinas.InMetaphysicam.MoverMovedAtNoTimeIsInActOnlyReading",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Latin.Aquinas.InMetaphysicam.PotencyIsOfContradictionReading",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.EveryPotencyIsBeingActualizedReading",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.LifeBoundaryRequiresPotencyReading",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.MovedOnlyAsInPotencyReading",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.SomePotencyNotBeingActualizedReading",
+          "parameter": "InPotency"
+        },
+        {
+          "declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.SuccessionRequiresPotencyReading",
+          "parameter": "InPotency"
         }
       ]
     },
