@@ -11,12 +11,12 @@
   "inference_ids": [
     "b4cb703a-f8e4-5e10-91a6-1b24ca850b53"
   ],
-  "meaning": "Conditional refutation of the exact countertuple STMT-ACTUAL-MOVED-NOT-POTENT-COUNTERTUPLE. What is being moved toward r is able to be r (Metaphysics IX.3, STMT-WHAT-IS-BEING-MOVED-TO-R-IS-ABLE-TO-BE-R) and is not yet actually r (Physics III.2, STMT-WHAT-IS-BEING-MOVED-TO-R-IS-NOT-YET-R); by the right-to-left direction of Metaphysics IX.6's analysis (STMT-POTENCY-IS-UNACTUALIZED-CAPACITY) it is then in potency to r. The countertuple must reject one of these three Aristotelian analyses; this route does not use the Physics III.1 analysis. Each premise is needed (STMT-RIVAL-REFUTATIONS-ROUND2-CONTROLS). Sense-relative: InAct, InPotency and CanBe must be read in one sense across the three premises (DISAMB-IN-ACT, DISAMB-POTENCY). The premises are open, so the refutation does not count for closure.",
+  "meaning": "Conditional refutation of the exact countertuple STMT-ACTUAL-MOVED-NOT-POTENT-COUNTERTUPLE. What is being moved toward r is able to be r (Metaphysics IX.3, STMT-WHAT-IS-BEING-MOVED-TO-R-IS-ABLE-TO-BE-R) and is not yet actually r (Physics III.2, STMT-WHAT-IS-BEING-MOVED-TO-R-IS-NOT-YET-R); by the right-to-left direction of Metaphysics IX.6's analysis (STMT-POTENCY-IS-UNACTUALIZED-CAPACITY) it is then in potency to r. The countertuple must reject one of these three Aristotelian analyses; this route does not use the Physics III.1 analysis. Each premise is needed (STMT-RIVAL-REFUTATIONS-ROUND2-CONTROLS). Sense-relative: InAct, InPotency and CanBe must be read in one sense across the three premises (DISAMB-IN-ACT, DISAMB-POTENCY). The premises are open, so the refutation does not count for closure. Sense bridge: c85e8ef5 states the adopted definiens CanBe ∧ ¬ InAct inline, so the explicit POTENCY_1/POTENCY_2 relation it carries is derived from it alone in result af247887-8050-42b3-b743-75f2e690090e (IndependentPotencyIsAdopted; docs/corpus-model.md, weak form).",
   "definition_ids": [
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "9f874532-f37e-590b-bec9-a9affb2762ac",
-    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "00ab0133-e353-5a2e-a231-b24a5c85107a",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
   ],
   "disambiguation_ids": [
@@ -26,5 +26,21 @@
   ],
   "strong_version_needed": {
     "c85e8ef5-3dc4-502d-90f8-da1429e33fd8": "The proof uses the right-to-left direction of the IX.6 analysis (able and not actual implies in potency). The weak version STMT-MOVED-TUPLE-POTENCY-HAS-UNACTUALIZED-CAPACITY keeps only the left-to-right direction at moved tuples, which cannot yield potency."
-  }
+  },
+  "sense_bridges": [
+    {
+      "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
+      "from": "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6",
+      "to": "5252f7f4-95a7-42f3-a420-23770702a0f4",
+      "statement_id": "c85e8ef5-3dc4-502d-90f8-da1429e33fd8",
+      "role": "premise"
+    },
+    {
+      "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
+      "from": "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
+      "to": "5252f7f4-95a7-42f3-a420-23770702a0f4",
+      "statement_id": "c85e8ef5-3dc4-502d-90f8-da1429e33fd8",
+      "role": "premise"
+    }
+  ]
 }

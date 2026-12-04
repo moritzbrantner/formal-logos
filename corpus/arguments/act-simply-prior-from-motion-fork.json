@@ -1,6 +1,6 @@
 {
   "id": "6d1672a7-7dce-58c4-ad07-11d45e5e4bd2",
-  "label": "Act is SIMPLY_PRIOR_1 to POTENCY_1: whatever is in POTENCY_1 in a respect is…, from MOTION_1 fork",
+  "label": "Act is SIMPLY_PRIOR_1 to potency at the supplied predicate, from MOTION_1 fork",
   "legacy_id": "ACT-SIMPLY-PRIOR-FROM-MOTION-FORK",
   "premise_statement_ids": [
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
@@ -17,7 +17,7 @@
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
     "500ba323-cca5-5b35-8b75-947008256c43",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8"

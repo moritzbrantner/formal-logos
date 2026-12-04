@@ -1,0 +1,57 @@
+# Explicit POTENCY_2/POTENCY_1 relations for the #2350 sense bridges.
+# The Θ.6 analysis (c85e8ef5) and its moved-tuple form (d93acdf0) state the
+# adopted definiens inline; per docs/corpus-model.md ("What a premise bridge
+# must say", weak form) each bridge through them cites the result here that
+# derives, from that premise alone, the relation naming AdoptedPotency.InPotency.
+# Analyst formulations, attribution deferred.
+
+[batch]
+vocab = "TruthCore.Causality.PotencySenseBridges"
+results = "TruthCore.Results.Causality.PotencySenseBridges"
+disambiguations = ["508617ab-cf24-5f3b-a387-64b3991359ec"]
+
+[[statement]]
+id = "Independent POTENCY_2 coincides with adopted POTENCY_1 at every being and respect"
+lean = "IndependentPotencyIsAdopted"
+paraphrase = "Analyst formulation (attribution deferred): for the supplied predicates, a being is in independent potency (POTENCY_2) in a respect exactly when it is in adopted potency (POTENCY_1) there, that is, capable of it and not in act in it. The explicit relation that the Metaphysics IX.6 analysis c85e8ef5 carries between the two senses; it fails wherever something is in independent potency while in act."
+definitions = ["DEF-POTENCY", "DEF-INDEPENDENT-POTENCY", "DEF-ACT", "DEF-RESPECT"]
+disambiguations = ["DISAMB-POTENCY"]
+[statement.connection_plan]
+target_statement_id = "c85e8ef5-3dc4-502d-90f8-da1429e33fd8"
+missing_bridge = "This relation is what the sense_bridges through c85e8ef5 carry between POTENCY_2 and POTENCY_1 in the root-path arguments ac0ca8ad, 63a8deb7, 08333363, c97c86f5, 349e0d34, 804d2c83 and 87950cb5. Those frozen theorems bind the Θ.6 analysis itself, so this statement is cited by their bridges rather than used as a premise."
+blocker = "Using it as a premise would need new Challenges that bind IndependentPotencyIsAdopted in place of the Θ.6 analysis, superseding verified root-path arguments, which is not proposed: c85e8ef5 already enters those routes."
+
+[[statement]]
+id = "On moved things independent POTENCY_2 implies adopted POTENCY_1"
+lean = "MovedIndependentPotencyIsAdopted"
+paraphrase = "Analyst formulation (attribution deferred): whatever is being moved in a respect and is in independent potency (POTENCY_2) in it is in adopted potency (POTENCY_1) in it, capable of it and not in act in it. One direction, moved tuples only: the relation that the weak analysis d93acdf0 carries between the two senses."
+definitions = ["DEF-POTENCY", "DEF-INDEPENDENT-POTENCY", "DEF-ACT", "DEF-RESPECT", "DEF-MOTION-AS-REDUCTION"]
+disambiguations = ["DISAMB-POTENCY"]
+[statement.connection_plan]
+target_statement_id = "4be9a4ac-699a-5adc-88d4-bbd958fa1576"
+missing_bridge = "This relation is what the sense bridge through d93acdf0 carries between POTENCY_1 and POTENCY_2 in d5acffad, which derives the moved/not-potent countertuple 86c76b02, the recorded alternative to 4be9a4ac. The frozen theorem binds AnalysisOnMoved itself, so this statement is cited by the bridge rather than used as a premise."
+blocker = "Using it as a premise would need a new Challenge binding MovedIndependentPotencyIsAdopted in place of AnalysisOnMoved, which is not proposed."
+
+[[argument]]
+id = "Independent POTENCY_2 is adopted POTENCY_1, from the Metaphysics IX.6 analysis"
+transcription = "single_application"
+description = "Transcription (single_application): the Θ.6 analysis c85e8ef5 restated with AdoptedPotency.InPotency named, InPotency x r ↔ AdoptedPotency.InPotency InAct CanBe x r. It is the cited result for the POTENCY_1/POTENCY_2 sense bridges through c85e8ef5 (weak form) and adds no warrant; independentIsAdoptedControl shows the relation fails without the analysis."
+theorem = "independentIsAdoptedFromAnalysis"
+premises = ["c85e8ef5-3dc4-502d-90f8-da1429e33fd8"]
+conclusion = "Independent POTENCY_2 coincides with adopted POTENCY_1 at every being and respect"
+rule = "Unfold the adopted definition at each being and respect"
+meaning = "The Θ.6 analysis states, for the supplied independent predicate, InPotency x r ↔ CanBe x r ∧ ¬ InAct x r; the right side is AdoptedPotency.InPotency InAct CanBe x r. So the analysis alone gives the explicit two-way relation between POTENCY_2 and POTENCY_1. The relation is not available without it: independentIsAdoptedControl falsifies it in a one-tuple model that is in act and in independent potency. This is the cited result for the POTENCY_1/POTENCY_2 sense bridges through c85e8ef5 (docs/corpus-model.md, weak form); it restates the analysis with the adopted declaration named and adds no warrant to it."
+sense_bridges = [{term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_2", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1", statement_id = "Independent POTENCY_2 coincides with adopted POTENCY_1 at every being and respect", role = "conclusion"}, {term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_3", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_2", statement_id = "c85e8ef5-3dc4-502d-90f8-da1429e33fd8", role = "premise"}]
+comparator_theorems = ["independentIsAdoptedControl"]
+
+[[argument]]
+id = "Moved independent POTENCY_2 is adopted POTENCY_1, from the moved-tuple analysis"
+transcription = "single_application"
+description = "Transcription (single_application): the moved-tuple analysis d93acdf0 restated with AdoptedPotency.InPotency named. It is the cited result for the sense bridge through d93acdf0 (weak form) and adds no warrant; movedIndependentIsAdoptedControl shows the relation fails without the analysis."
+theorem = "movedIndependentIsAdoptedFromAnalysisOnMoved"
+premises = ["d93acdf0-12aa-5d47-bd75-7df4e3b65204"]
+conclusion = "On moved things independent POTENCY_2 implies adopted POTENCY_1"
+rule = "Unfold the adopted definition on each moved tuple"
+meaning = "AnalysisOnMoved states that a moved tuple in independent potency is capable and not in act; that conjunction is AdoptedPotency.InPotency InAct CanBe x r. So the weak analysis alone gives the one-way relation from POTENCY_2 to POTENCY_1 on moved tuples, and by contraposition the passage from not adopted to not independent that d5acffad makes. It is not available without the analysis: movedIndependentIsAdoptedControl falsifies it in a one-tuple model that is moved, in act and in independent potency. This is the cited result for the sense bridge through d93acdf0 (docs/corpus-model.md, weak form); it restates the analysis with the adopted declaration named and adds no warrant to it."
+sense_bridges = [{term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_2", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_1", statement_id = "On moved things independent POTENCY_2 implies adopted POTENCY_1", role = "conclusion"}, {term = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED", from = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_3", to = "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_2", statement_id = "d93acdf0-12aa-5d47-bd75-7df4e3b65204", role = "premise"}]
+comparator_theorems = ["movedIndependentIsAdoptedControl"]

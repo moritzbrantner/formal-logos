@@ -1,0 +1,12 @@
+{
+  "id": "1ab1d19f-42ff-4d77-8802-8442583c9acf",
+  "label": "Independent POTENCY_2 is adopted POTENCY_1, from the Metaphysics IX.6 analysis (inference)",
+  "input_statement_ids": [
+    "c85e8ef5-3dc4-502d-90f8-da1429e33fd8"
+  ],
+  "output_statement_id": "4062530b-7dc6-4700-9e4f-dcd6c1ac8966",
+  "rule": "Unfold the adopted definition at each being and respect",
+  "meaning": "The Θ.6 analysis states, for the supplied independent predicate, InPotency x r ↔ CanBe x r ∧ ¬ InAct x r; the right side is AdoptedPotency.InPotency InAct CanBe x r. So the analysis alone gives the explicit two-way relation between POTENCY_2 and POTENCY_1. The relation is not available without it: independentIsAdoptedControl falsifies it in a one-tuple model that is in act and in independent potency. This is the cited result for the POTENCY_1/POTENCY_2 sense bridges through c85e8ef5 (docs/corpus-model.md, weak form); it restates the analysis with the adopted declaration named and adds no warrant to it.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

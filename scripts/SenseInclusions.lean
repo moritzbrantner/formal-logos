@@ -24,7 +24,9 @@ not the Challenges) and prints one JSON array:
   constants its type reaches when unfolding stops at every sense constant: the
   senses it states, as `bind-check`'s sense check reads them), `positive` (the
   same, skipping every negative position: the argument of `¬` and the
-  antecedent of a non-dependent `→`) and `unfolded`. A definition is read
+  antecedent of a non-dependent `→`), `binders` (the explicit binders of its
+  type whose type ends in `Prop`: free predicate parameters, which the
+  used-sense rule reads as unknown unless tagged) and `unfolded`. A definition is read
   through its value, any other constant through its type;
 - one final object `{"spans": {name: {"module", "start", "end"}}}`: the source
   lines of every declaration listed under `unfolded` that has a declaration
@@ -121,6 +123,21 @@ def describeSense (senses : NameSet) (memo : IO.Ref (Std.HashMap Name Reach)) (n
     ("reaches", sortedNames others),
     ("unfolded", sortedNames reach.unfolded)], reach.unfolded)
 
+/-- The explicit binders of `n`'s type whose own type ends in `Prop`
+(`Prop`, `α → Prop`, `α → β → Prop`, …): the free predicate parameters a
+statement may formalize a sense through. Read after `whnf` of the binder
+type's result, so an abbreviation for `… → Prop` counts. -/
+def propBinders (n : Name) : MetaM (Array String) := do
+  let some info := (← getEnv).find? n | return #[]
+  forallTelescopeReducing info.type fun xs _ => do
+    let mut out := #[]
+    for x in xs do
+      let d ← x.fvarId!.getDecl
+      unless d.binderInfo.isExplicit do continue
+      let endsInProp ← forallTelescopeReducing d.type fun _ b => return (← whnf b).isProp
+      if endsInProp then out := out.push d.userName.toString
+    return out
+
 def describeRecord (senses : NameSet) (direct positive : IO.Ref (Std.HashMap Name Reach))
     (n : Name) : MetaM (Json × NameSet) := do
   let some info := (← getEnv).find? n
@@ -137,6 +154,7 @@ def describeRecord (senses : NameSet) (direct positive : IO.Ref (Std.HashMap Nam
     ("found", Json.bool true),
     ("direct", sortedNames d.senses),
     ("positive", sortedNames p.senses),
+    ("binders", toJson (← propBinders n)),
     ("unfolded", sortedNames unfolded)], unfolded)
 
 def moduleOf (env : Environment) (n : Name) : Option Name :=

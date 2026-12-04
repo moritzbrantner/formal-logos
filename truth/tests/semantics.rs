@@ -107,7 +107,9 @@ fn statement_mode_reports_senses_and_verdicts() {
         [
             ("C, from B (2)".into(), "T:bridged".into()),
             ("C, from B".into(), "T:allowlisted_mixing".into()),
-            ("control argument".into(), "T:mixing_control".into()),
+            // Its two senses are linked only by the argument record itself,
+            // which adds no use (owner decision 2026-12-03, #2352).
+            ("control argument".into(), "T:single_sense".into()),
         ]
     );
     let bridged = &view["arguments"]["concluding"]["shown"][0]["terms"][0];
@@ -122,7 +124,7 @@ fn statement_mode_reports_senses_and_verdicts() {
     let summary = &view["summary"];
     assert_eq!(summary["term_uses"]["allowlisted_mixing"], 1);
     assert_eq!(summary["term_uses"]["bridged"], 1);
-    assert_eq!(summary["term_uses"]["mixing_control"], 1);
+    assert_eq!(summary["term_uses"]["mixing_control"], 0);
     assert_eq!(summary["equivocation_risks_total"], 1);
 
     let text = truth(&fixture.0, &["semantics", "STMT-C", "--limit", "1"]);
@@ -251,8 +253,10 @@ fn preflight_agrees_with_check_for_a_new_argument() {
     assert_eq!(output.status.code(), Some(3));
 }
 
-/// A batch writes its `definitions` into each argument's `definition_ids`;
-/// `truth check` counts their senses, so the preflight must too.
+/// A batch writes its `definitions` into each argument's `definition_ids`.
+/// An argument-level link counts as a use only for a sense some statement
+/// uses (owner decision 2026-12-03, #2352), so the preflight and `truth
+/// check` both ignore an argument-level sense no statement links.
 #[test]
 fn preflight_counts_argument_level_definitions() {
     let fixture = fixture("definitions");
@@ -268,7 +272,7 @@ fn preflight_counts_argument_level_definitions() {
         "{}",
         String::from_utf8_lossy(&output.stderr)
     );
-    // The argument-level DEF-Y adds T_2: both reject it, with one message.
+    // The argument-level DEF-Y links T_2 but adds no use: both accept it.
     let view = json(root, &[&base[..], &["--definition", "DEF-Y"]].concat());
     assert_eq!(
         view["candidate"]["definition_ids"]
@@ -277,23 +281,14 @@ fn preflight_counts_argument_level_definitions() {
             .len(),
         1
     );
-    assert_eq!(view["unbridged"][0]["term"], "T");
-    assert_eq!(view["check"]["passes"], false);
+    assert_eq!(view["unbridged"], serde_json::json!([]));
+    assert_eq!(view["check"]["passes"], true);
     assert_eq!(view["agrees_with_check"], true);
-    let carriers = &view["terms"][0]["senses"][1]["carriers"];
-    assert_eq!(carriers[0]["role"], "argument");
     let output = check_candidate(root, &view["candidate"], INF_AB);
-    assert!(!output.status.success());
-    let suffix = view["check"]["message"]
-        .as_str()
-        .unwrap()
-        .strip_prefix("candidate argument: ")
-        .unwrap()
-        .to_owned();
-    let stderr = String::from_utf8_lossy(&output.stderr);
     assert!(
-        stderr.contains(&format!("{CANDIDATE}: {suffix}")),
-        "{stderr}"
+        output.status.success(),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
     );
     // An unknown definition is an unknown id.
     let output = truth(root, &[&base[..], &["--definition", "DEF-NONE"]].concat());
