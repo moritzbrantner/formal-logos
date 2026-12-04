@@ -1,0 +1,18 @@
+{
+  "id": "5b6ed9b7-0163-4661-9f9b-8d075c0d9103",
+  "label": "GOD_4 is GOD_2 from the fuller GOD_2 naming (inference)",
+  "input_statement_ids": [
+    "4c79298d-ee09-5e99-9ced-1be92c19b4cc",
+    "86d02b69-87eb-5594-9958-ccaa5fe6b685",
+    "5a594b1e-09b6-592c-862d-473874a6c49c",
+    "f8ba2429-b4f1-5712-a4d3-798213963d34",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "eaa4c679-98a3-5e82-95ff-18bd1177ce74",
+    "30a433e0-5ec0-40a1-b75d-2a05ef30774e"
+  ],
+  "output_statement_id": "3273cc64-1739-4319-9fd2-73506ba29e20",
+  "rule": "Instantiate the naming premise at a GOD_4 bearer that meets its description",
+  "meaning": "As the reduced version, with the weaker fuller GOD_2 naming 30a433e0: a GOD_4 bearer also causes every perfection of every other being (from 86d02b69 and the bridge f8ba2429) and is part of nothing (09c6d5f0 with eaa4c679 at its maximality), so it meets the full description and 30a433e0 makes it GOD_2. Weaker naming premise, two more bridges.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "7da7992f-49b5-4786-9549-24e09d2428aa",
+  "label": "Parameter tags for the #2352 untagged-binder queue: most binders express no sense of the linked term",
+  "statement_ids": [
+    "27d15954-567a-5321-b4ec-81bfe7ef1653",
+    "8b2561cd-3743-536d-a110-3352fdb0c6b9",
+    "8e44a618-09cf-5ae0-8a0e-c8c7e60b5d26",
+    "d29cebca-ee1c-5bd8-9080-f7226770e809",
+    "96d25c42-71aa-5fa0-841d-9aa62d91e1be",
+    "fbc516c1-a6cb-5495-9d31-6e2bb45e8e67",
+    "81649957-e59e-52ed-9822-83ce111561b1",
+    "8e5da2fb-6205-5431-983a-365ff9419143",
+    "9240fa60-3e34-59a7-867e-f7a2294c6660",
+    "afa7a288-a1d5-5958-a1d0-3f68d4d186ad"
+  ],
+  "date": "2026-12-04",
+  "kind": "reading",
+  "outcome": "blocked",
+  "summary": "Under the used-sense rule of #2362 a Prop-valued binder without a tag keeps every linked sense the type does not reach of a term used, and only a lean_parameters tag of a sense of that same term covers it. Reading the queue on 239fb744d (about 222 entries, GOD, THE_NAME_GOD_APPLIES and POTENCY set aside), almost no binder can be tagged with the sense it expresses. Most are components of a sense rather than the sense: the support relation supportsEsse or R (WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY senses 2 to 4, DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL, NECESSITATION_RELATION_PERSISTENCE_AND_COMMON_PRIORITY, CAUSE_OF_ESSE_VERSUS_SUFFICIENT_REASON, ATEMPORAL_CAUSE_IN_ESSE, EXISTENTIAL_SUPPORT_SOURCE_VERSUS_ACTUAL_CAUSAL), CausesNecessityOf (NECESSARY_4 is IsNecessaryPerSe, which takes it as input), the member set S : Set F of JointCondition and the subset A of LimitAdmission. Others are deliberately neutral slots between senses: governing in CommissionDefinitions, which the criteria pin to the narrow or the teaching-inclusive sense; MovedIn and MovesIn, whose sense SomethingIsMovedReading leaves to the Respect instantiation. A third group belongs to another term, such as InAct, InPotency and Bears. Where a tag is clean, it shows mixing rather than removing it. The Unites, EfficientlyCausesIn and CausesIn esse tags of UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE senses 1 to 3 made COMPOSITE-UNITING-CAUSE-CONTROLS and TEMPORAL-COMPOSER-FROM-ATTRIBUTION fail: ComposerTemporalDefinitionFork fills the EfficientlyCausesIn binder of UnitingCauseIsEfficientCauseReading with Attributed, Temporal or Current, and its Frame carrier (sense 4) contains Unites. Those tags were withheld. The ComponentOf tags of PART_OF_SPACETIME_AND_COMPOSITION_COMPONENT_2 on four NaturalismContrasts declarations were kept. Removing the remaining entries needs either a record that a binder expresses no sense of a term (a rule change for the independent challenge) or per-entry bridges or splits.",
+  "evidence": [
+    "PR-2362"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-04"
+    }
+  ],
+  "blocker": "No record can say that a Prop-valued binder expresses no sense of a term, so a binder that is a component of a sense, a slot between senses or another term's primitive keeps every linked sense the type does not reach in use; tagging it with a sense would misreport its meaning."
+}

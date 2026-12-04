@@ -1,0 +1,53 @@
+{
+  "id": "88b4dae4-2376-45dd-ad95-4a8283a6153e",
+  "label": "Reduced naming for GOD_2, by perfection transfer at GOD_4, GOD_4 is GOD_2",
+  "premise_statement_ids": [
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "eaa4c679-98a3-5e82-95ff-18bd1177ce74",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "3273cc64-1739-4319-9fd2-73506ba29e20"
+  ],
+  "conclusion_statement_id": "e39a4fce-ccaf-5862-836e-9317923842f3",
+  "inference_ids": [
+    "c9613d94-5b6f-4c7e-b035-f727e6a5398a"
+  ],
+  "meaning": "Thin composition, not an independent derivation: the fuller naming premise 1ec205ed read at Signature.IsGod (GOD_4), as every root route reads and fills it, and the open identification 3273cc64 (whatever is GOD_4 is GOD_2) give the naming premise at the Summa's God (fullNamingAtSummaGod); the frozen result 'The reduced nominal description…, from Nothing has actuality except insofar as it… and 4 more (2)' [e28fb989] (TruthCore.Results.Aquinas.SummaTheologiae.CausalPerfectionTransfer.reducedDescription) then proves the same conclusion at that God. The frozen result applies 1ec205ed at its conclusion's free God parameter (GOD_2) while the statement's record reads it at GOD_4; this result states the GOD_4 to GOD_2 passage as its own premise (#2239). God is a free parameter: with God taken as IsGod the identification holds trivially and the result says what the frozen one says at IsGod, so the gain is an explicit, separately assessable premise, not extra warrant.",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "25e19d5a-5cdf-5916-a888-f6a0ce970f11",
+    "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
+    "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "18945900-2de0-5040-bdab-26268f257684",
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "16cf8319-84c7-5e24-9d18-5942b99c2e67",
+    "53b02c11-a28b-57c2-8d2e-7e013893db7e",
+    "23e73af5-a0df-5838-9689-5899c37fdcda",
+    "c19faf56-0908-5e6e-8c39-ccba40dce5d1",
+    "ad844320-77ce-5786-96d7-4b02f874269d"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ],
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "295c9096-50b8-4ccd-960e-f833730a0774",
+      "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+    },
+    {
+      "term": "GOD",
+      "from": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "to": "b11d7317-49bb-4c03-b1aa-fefada6943ff",
+      "statement_id": "3273cc64-1739-4319-9fd2-73506ba29e20"
+    }
+  ]
+}

@@ -35,7 +35,7 @@ premises = ["STMT-GOD-NAMES-THE-UNIQUE-MAXIME-ENS"]
 conclusion = "STMT-GOD-NAMES-THE-FULLY-DESCRIBED-PRINCIPLE"
 kind = "derivation"
 status = "certified"
-note = "NAMING-VERACITY-REDUCED-NAMING-ENTAILS-FULL backs REL-GOD-NAMES-UNIQUE-MAXIME-ENS-STRENGTHENS-FULLY-DESCRIBED (a registration, not a route step: the reduced leaf is itself derived from the fuller one in AQUINAS-REDUCED-DESCRIPTION-OF-GOD-SUFFICES)."
+note = "NAMING-VERACITY-REDUCED-NAMING-ENTAILS-FULL backed the strength relation f2ac92e7 (a registration, not a route step). Both it and the relation were retired in #2368: the theorem is a single-God schema while the statements read God as GOD_2 and GOD_4. The argument is superseded by GOD-NAMES-DESCRIBED-FROM-SUMMA (bridge e165f4aa); the GOD_2 strength order is in specs/summa-god-full-naming.toml."
 
 [[edge]]
 premises = ["STMT-MAXIME-ENS-IS-WHAT-WE-CALL-GOD", "STMT-NAME-GOD-IMPOSED-FROM-OPERATION"]

@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MaximeEnsSummaGod.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MaximeEnsSummaGod.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Case.Catholicism.MaximeEnsSummaGod.causalPerfectionTransferNaming"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

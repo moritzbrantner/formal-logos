@@ -163,7 +163,7 @@ fn sense_declarations<'a>(
 /// declaration) of a disambiguation with at least two such senses: the
 /// records the checker reads, against an inclusion and for the used-sense
 /// rule, with the sense declarations of those disambiguations they link.
-fn candidate_records<'a>(
+pub(crate) fn candidate_records<'a>(
     disambiguations: &[&'a Entry],
     statements: &[&'a Entry],
 ) -> BTreeMap<&'a str, BTreeSet<&'a str>> {

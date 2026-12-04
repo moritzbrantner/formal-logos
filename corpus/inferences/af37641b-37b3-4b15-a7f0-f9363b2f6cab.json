@@ -1,0 +1,13 @@
+{
+  "id": "af37641b-37b3-4b15-a7f0-f9363b2f6cab",
+  "label": "Summa GOD_2 full naming from the GOD_4 naming and GOD_4 is GOD_2 (inference)",
+  "input_statement_ids": [
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "3273cc64-1739-4319-9fd2-73506ba29e20"
+  ],
+  "output_statement_id": "30a433e0-5ec0-40a1-b75d-2a05ef30774e",
+  "rule": "Monotonicity of the naming premise in the named predicate",
+  "meaning": "The root's naming premise 1ec205ed at Signature.IsGod (GOD_4) and the open identification 3273cc64 (whatever is GOD_4 is GOD_2) give the naming premise at the Summa's God: for a unique fully described m, 1ec205ed gives IsGod m and 3273cc64 gives God m. Places the GOD_2 reading as a consequence of the pair; it establishes neither.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

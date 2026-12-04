@@ -1,0 +1,12 @@
+{
+  "id": "03b3dd2d-28fd-4052-a866-231c1fd63b04",
+  "label": "Reduced GOD_2 naming strengthens the Summa GOD_2 full naming (inference)",
+  "input_statement_ids": [
+    "e39a4fce-ccaf-5862-836e-9317923842f3"
+  ],
+  "output_statement_id": "30a433e0-5ec0-40a1-b75d-2a05ef30774e",
+  "rule": "Antecedent strengthening",
+  "meaning": "Strength registration within GOD_2, and a support option for the GOD_2 full naming: the reduced naming premise e39a4fce entails the fuller one at the same God, because the fuller description only adds antecedents (cause of every perfection; remote from all). Backs the strengthens relation from e39a4fce to the GOD_2 full naming, which replaces the retracted cross-sense relation f2ac92e7 (e39a4fce, GOD_2, strengthens 1ec205ed, GOD_4).",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,19 @@
+{
+  "id": "39190389-9f24-46e3-8f66-c0c54c2a9aa2",
+  "label": "Maxime ens is GOD_2, via full description at GOD_2 (inference)",
+  "input_statement_ids": [
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497",
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "f8ba2429-b4f1-5712-a4d3-798213963d34",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "eaa4c679-98a3-5e82-95ff-18bd1177ce74",
+    "30a433e0-5ec0-40a1-b75d-2a05ef30774e"
+  ],
+  "output_statement_id": "957a71fe-ba7e-5633-bef2-f5d287362fc5",
+  "rule": "Thin composition: apply the frozen result with its naming premise read at the Summa God",
+  "meaning": "The frozen result 'Whatever is maximal in being is GOD_2, in the sense in which ST I q.105 a.5…, via full description' [3e86eea5] with its naming premise read as what its theorem takes: the fuller naming at the Summa's God (GOD_2), not 1ec205ed at IsGod (GOD_4). The derivation is the frozen result's. An open weaker alternative to the composition that takes 1ec205ed at IsGod with the identification 3273cc64, since that pair entails this premise (summaNamingFromClassical) and no converse is claimed.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

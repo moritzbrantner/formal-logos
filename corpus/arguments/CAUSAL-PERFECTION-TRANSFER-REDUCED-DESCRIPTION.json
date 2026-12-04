@@ -35,5 +35,10 @@
     "205a39c3-915d-5fe4-8076-a9ff91329e08",
     "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
     "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
-  ]
+  ],
+  "superseded": {
+    "by": "88b4dae4-2376-45dd-ad95-4a8283a6153e",
+    "reason": "Its frozen theorem applies the naming premise 1ec205ed, which the records and every root route read at Signature.IsGod (GOD_4), at the free God parameter of its GOD_2 conclusion, so as recorded it passes GOD_4 to GOD_2 with no premise relating the senses, and the frozen theorem cannot carry that bridge. The successor applies the same frozen theorem with 1ec205ed at IsGod and the open identification 3273cc64 (ClassicalGodIsSummaGod, GOD_4 to GOD_2) as an explicit premise. Superseded 2026-12-04 (owner decision on the challenge of #2368).",
+    "reference": "#2239"
+  }
 }
