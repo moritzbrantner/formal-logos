@@ -804,6 +804,16 @@ fn argument_signature(argument: &Record) -> (String, String, BTreeSet<String>, B
 /// backlog: reported, never failed. Both corpora are judged by this
 /// binary's rules ("head rules on base data"); `checkout`s supply the Lean
 /// files of the transcription heuristics.
+///
+/// A successor inherits its predecessor's placement standing (owner decision
+/// 2026-12-03, #2350): a new result of an argument that supersedes others
+/// (#2342) is backlog, not judged, when every argument it supersedes had
+/// verified results at the base and all of them were unplaced there; a
+/// predecessor itself superseding others within the same diff is followed
+/// back to the base.
+/// Supersession never creates placement debt and never hides it: a
+/// successor of a result placed at the base, or of one that is new since the
+/// base (itself gated), is judged like any new result.
 pub fn gate(
     head_checkout: &Path,
     head: &Corpus,
@@ -834,11 +844,14 @@ pub fn gate(
             .map(|record| text(&record.fields, "label").to_owned())
             .unwrap_or_default()
     };
+    let inherited = inherited_backlog(head, &base_records, &base_frontier);
     let mut judged = Vec::new();
     let mut backlog = Vec::new();
     for placement in &head_places {
         let id = text(placement.result, "id");
+        let argument_id = text(placement.argument, "id");
         let change = match base_places.get(id) {
+            None if inherited.contains_key(argument_id) => None,
             None => Some("new"),
             Some((_, signature)) if *signature != argument_signature(placement.argument) => {
                 Some("argument_changed")
@@ -849,9 +862,9 @@ pub fn gate(
             Some(_) => None,
         };
         let conclusion = text(placement.argument, "conclusion_statement_id");
-        let entry = json!({
+        let mut entry = json!({
             "result_id": id,
-            "argument_id": text(placement.argument, "id"),
+            "argument_id": argument_id,
             "conclusion_statement_id": conclusion,
             "conclusion_label": label(conclusion),
             "state": placement.state,
@@ -860,6 +873,9 @@ pub fn gate(
             "provenance": placement.provenance,
             "change": change,
         });
+        if let Some(predecessors) = inherited.get(argument_id) {
+            entry["inherited_from"] = json!(predecessors);
+        }
         match change {
             Some(_) => judged.push(entry),
             None if placement.state == UNPLACED => backlog.push(entry),
@@ -946,9 +962,77 @@ pub fn gate(
         "offending": offending,
         "backlog_count": backlog.len(),
         "backlog_transcription_count": backlog.iter().filter(|entry| !entry["transcription"].is_null()).count(),
+        "backlog_inherited_count": backlog.iter().filter(|entry| !entry["inherited_from"].is_null()).count(),
         "backlog": backlog,
         "superseded_results": superseded_results(head),
     })
+}
+
+/// The head arguments whose new results inherit backlog standing from the
+/// arguments they supersede ([`gate`]), each mapped to the base arguments
+/// its standing comes from. A predecessor absent at the base is followed
+/// back through its own predecessors (a chain superseded within one diff), so
+/// a successor inherits when every chain ends in base arguments that had
+/// verified results there, all unplaced. A chain reaching a base argument
+/// with a placed result, or an argument new since the base that supersedes
+/// nothing (itself gated), leaves the successor judged.
+fn inherited_backlog(
+    head: &Corpus,
+    base_records: &Records<'_>,
+    base_frontier: &FrontierInputs,
+) -> HashMap<String, Vec<String>> {
+    let mut base_states: HashMap<&str, Vec<&str>> = HashMap::new();
+    for placement in place(base_records, base_frontier) {
+        base_states
+            .entry(text(placement.argument, "id"))
+            .or_default()
+            .push(placement.state);
+    }
+    let mut predecessors: BTreeMap<&str, Vec<&str>> = BTreeMap::new();
+    for argument in head.records("arguments") {
+        if let Some(by) = crate::supersession::superseded_by(argument) {
+            predecessors
+                .entry(by)
+                .or_default()
+                .push(text(argument, "id"));
+        }
+    }
+    // The base arguments `argument`'s standing comes from, when all of them
+    // were unplaced there; `None` when any chain ends elsewhere.
+    fn base_backlog<'a>(
+        argument: &'a str,
+        base_states: &HashMap<&str, Vec<&str>>,
+        predecessors: &BTreeMap<&'a str, Vec<&'a str>>,
+        seen: &mut BTreeSet<&'a str>,
+    ) -> Option<BTreeSet<&'a str>> {
+        if let Some(states) = base_states.get(argument) {
+            return (!states.is_empty() && states.iter().all(|state| *state == UNPLACED))
+                .then(|| BTreeSet::from([argument]));
+        }
+        if !seen.insert(argument) {
+            return None;
+        }
+        let olds = predecessors.get(argument)?;
+        let mut sources = BTreeSet::new();
+        for old in olds {
+            sources.extend(base_backlog(old, base_states, predecessors, seen)?);
+        }
+        Some(sources)
+    }
+    predecessors
+        .iter()
+        .filter_map(|(successor, olds)| {
+            let mut sources = BTreeSet::new();
+            for old in olds {
+                let mut seen = BTreeSet::from([*successor]);
+                sources.extend(base_backlog(old, &base_states, &predecessors, &mut seen)?);
+            }
+            Some((
+                (*successor).to_owned(),
+                sources.into_iter().map(str::to_owned).collect(),
+            ))
+        })
+        .collect()
 }
 
 /// [`gate`] against a Git revision of `checkout`, read from its committed
@@ -1008,8 +1092,10 @@ pub fn format_gate(report: &Value) -> String {
             provenance_line(&report["judged_provenance_counts"])
         ),
         format!(
-            "backlog (pre-existing unplaced results, reported, not failed): {} ({} transcription)",
-            report["backlog_count"], report["backlog_transcription_count"]
+            "backlog (pre-existing unplaced results, reported, not failed): {} ({} transcription; {} successors inheriting a superseded result's backlog standing)",
+            report["backlog_count"],
+            report["backlog_transcription_count"],
+            report["backlog_inherited_count"]
         ),
         format!(
             "every verified result at the head: {}",
@@ -3111,6 +3197,134 @@ mod tests {
         assert_eq!(
             offending(&run_gate(&head.0, &base.0)),
             [("CAUSE-A".to_owned(), "placement_lost".to_owned())]
+        );
+    }
+
+    /// Writes a verified argument and its result, both `id`.
+    fn successor(dir: &Path, id: &str, premises: &[&str], conclusion: &str) {
+        write(
+            dir,
+            &format!("corpus/arguments/{id}.json"),
+            &json!({"id": id, "premise_statement_ids": premises, "inference_ids": ["I"],
+                    "conclusion_statement_id": conclusion, "meaning": "m"})
+            .to_string(),
+        );
+        write(
+            dir,
+            &format!("corpus/results/{id}.json"),
+            &json!({"id": id, "argument_id": id, "challenge_module": "c",
+                    "solution_module": format!("TruthCore.Results.Modal.{id}.Solution"),
+                    "theorem": "t", "comparator_config": "c", "status": "solution-present",
+                    "transcription": "single_application"})
+            .to_string(),
+        );
+    }
+
+    fn supersede(dir: &Path, old: &str, by: &str) {
+        let path = dir.join(format!("corpus/arguments/{old}.json"));
+        let mut record: Value = serde_json::from_str(&fs::read_to_string(&path).unwrap()).unwrap();
+        record["superseded"] = json!({"by": by, "reason": "r", "reference": "#2350"});
+        fs::write(path, record.to_string()).unwrap();
+    }
+
+    /// A successor inherits its predecessor's placement standing (owner
+    /// decision 2026-12-03, #2350).
+    #[test]
+    fn a_successor_inherits_its_predecessors_placement_standing() {
+        let base = fixture();
+        relation(
+            &base.0,
+            "RIVAL",
+            ("statement", "C"),
+            "alternative_to",
+            ("statement", "P"),
+        );
+
+        // Backlog predecessor: its unplaced successor is backlog, not a failure.
+        let head = copy(&base.0);
+        successor(&head.0, "SUCC-B", &["N"], "Q");
+        supersede(&head.0, "MODAL-B", "SUCC-B");
+        let report = run_gate(&head.0, &base.0);
+        assert_eq!(report["passed"], true, "{}", format_gate(&report));
+        assert_eq!(report["judged"], json!([]));
+        let inherited: Vec<&Value> = report["backlog"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .filter(|entry| entry["result_id"] == "SUCC-B")
+            .collect();
+        assert_eq!(inherited.len(), 1);
+        assert_eq!(inherited[0]["inherited_from"], json!(["MODAL-B"]));
+        assert_eq!(report["backlog_inherited_count"], 1);
+        assert!(format_gate(&report).contains("1 successors inheriting"));
+
+        // Placed predecessor: the successor must still be placed or reach.
+        let head = copy(&base.0);
+        successor(&head.0, "SUCC-C", &["P"], "N");
+        supersede(&head.0, "CAUSE-A", "SUCC-C");
+        assert_eq!(
+            offending(&run_gate(&head.0, &base.0)),
+            [("SUCC-C".to_owned(), "new".to_owned())]
+        );
+        // Placed like its predecessor (a rival), it passes.
+        successor(&head.0, "SUCC-C", &["P"], "C");
+        let report = run_gate(&head.0, &base.0);
+        assert_eq!(report["passed"], true, "{}", format_gate(&report));
+        assert_eq!(report["judged"][0]["result_id"], "SUCC-C");
+
+        // A predecessor new since the base and unplaced was itself gated:
+        // superseding it does not launder its debt into the backlog.
+        let head = copy(&base.0);
+        write(
+            &head.0,
+            "corpus/statements/Y.json",
+            &json!({"id": "Y", "paraphrase": "y"}).to_string(),
+        );
+        successor(&head.0, "NEW", &["Q"], "Y");
+        successor(&head.0, "SUCC-NEW", &["Q"], "Y");
+        supersede(&head.0, "NEW", "SUCC-NEW");
+        assert_eq!(
+            offending(&run_gate(&head.0, &base.0)),
+            [("SUCC-NEW".to_owned(), "new".to_owned())]
+        );
+        // A chain within one diff (MODAL-B, backlog, superseded by MID,
+        // superseded by END) is followed back: END inherits MODAL-B's standing.
+        let chained = copy(&base.0);
+        successor(&chained.0, "MID", &["N"], "Q");
+        successor(&chained.0, "END", &["N"], "Q");
+        supersede(&chained.0, "MODAL-B", "MID");
+        supersede(&chained.0, "MID", "END");
+        let report = run_gate(&chained.0, &base.0);
+        assert_eq!(report["passed"], true, "{}", format_gate(&report));
+        let end = report["backlog"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .find(|entry| entry["result_id"] == "END")
+            .unwrap();
+        assert_eq!(end["inherited_from"], json!(["MODAL-B"]));
+        // The same chain from a placed base argument stays judged.
+        let chained = copy(&base.0);
+        successor(&chained.0, "MID", &["P"], "C");
+        successor(&chained.0, "END", &["P"], "Y");
+        write(
+            &chained.0,
+            "corpus/statements/Y.json",
+            &json!({"id": "Y", "paraphrase": "y"}).to_string(),
+        );
+        supersede(&chained.0, "CAUSE-A", "MID");
+        supersede(&chained.0, "MID", "END");
+        assert_eq!(
+            offending(&run_gate(&chained.0, &base.0)),
+            [("END".to_owned(), "new".to_owned())]
+        );
+
+        // Mixed predecessors (one backlog, one gated) leave the successor gated.
+        successor(&head.0, "SUCC-NEW", &["N"], "Q");
+        supersede(&head.0, "MODAL-B", "SUCC-NEW");
+        assert_eq!(
+            offending(&run_gate(&head.0, &base.0)),
+            [("SUCC-NEW".to_owned(), "new".to_owned())]
         );
     }
 

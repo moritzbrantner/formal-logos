@@ -1,0 +1,11 @@
+{
+  "id": "a8811d4a-4f52-4dda-9a06-9643d72e974e",
+  "label": "Catholicism from prima via with q11 uniqueness, adopted, GOD_4 is G… [adopted universal]",
+  "argument_id": "9a20b582-f21d-4783-adaf-a106ce7bb801",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.AdoptedPotencySuccessors.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.AdoptedPotencySuccessors.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.AdoptedPotencySuccessors.SummaFromPrimaViaWithQ11Uniqueness.catholicismFromPrimaViaWithQ11Uniqueness",
+  "comparator_config": "results/a8811d4a-4f52-4dda-9a06-9643d72e974e/comparator.json",
+  "status": "solution-present",
+  "description": "Successor of 694023e2-4a22-4479-b920-f2ca541f82a5 (#2350, supersession under decision 2026-12-03-01): the same composition, with the moved premise bound to the adopted universal bc4051e9 (MovedOnlyAsInAdoptedPotency MovedIn InAct CanBe) instead of the generic 4be9a4ac filled with adopted potency. The two hypotheses are definitionally equal; the proof applies the superseded theorem. bc4051e9 is derived from the motion analysis 76e0f716 alone, so this route no longer reaches the Metaphysics IX.6 analysis c85e8ef5 through its moved premise. Superseded argument's meaning: Thin composition, not an independent derivation: 777646a5 (ST I q.105 a.5) read at the Summa's God and the open identification 3273cc64 (whatever is GOD_4 is GOD_2) give q.105 a.5 at Signature.IsGod (appliedToClassicalGod); the re-routed sibling of 'Catholicism from prima via with q11 uniqueness adopted…' [ac6c9243] (#2228, the at-esse instance cffad050 in place of d5a94eb1) then proves the same conclusion. The substance is that sibling's derivation; this result only states as its own premise the identification the original and sibling assume implicitly by binding 777646a5 at IsGod. God is a free parameter: with God taken as IsGod the identification holds trivially and the pair says exactly what the IsGod-bound hypothesis said, so the gain is an explicit, separately assessable premise, not extra warrant."
+}

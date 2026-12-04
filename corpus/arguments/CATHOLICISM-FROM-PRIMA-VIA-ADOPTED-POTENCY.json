@@ -39,5 +39,10 @@
   ],
   "strong_version_needed": {
     "1e47e6db-da06-5a40-9ccf-fbd1f929c596": "This adopted-potency specialization retains the frozen generic root theorem\u2019s strong per-se interface, whose proof imports the absolute first-mover route. The adopted definition supplies non-overlap and does not supply a weakening from the absolute conclusion to a relevant-respect root route. Whether the weak premise suffices for the final root through a different composition remains open; no necessity claim beyond the reused proof is made."
+  },
+  "superseded": {
+    "by": "e9153e07-462c-4101-8e95-89d1c1e73f4d",
+    "reason": "Its frozen theorem binds the moved premise to the generic 4be9a4ac (MovedOnlyAsInPotencyReading) filled with adopted potency, while 4be9a4ac's other uses keep a free independent-potency binder, so one statement record carried two POTENCY senses (#2350, class 3). The successor proves the same conclusion from the same premises except 4be9a4ac, replaced by the definitionally equal adopted universal bc4051e9 (MovedOnlyAsInAdoptedPotency), which is derived from 76e0f716; no premise is strengthened. Superseded 2026-12-03 with owner approval of option (a).",
+    "reference": "#2350"
   }
 }

@@ -50,23 +50,25 @@ meaning = "Nothing is in act and in potency in the same respect (the Prima Via p
 
 [[argument]]
 id = "MOVED-ONLY-AS-IN-POTENCY-FROM-ASHARITE-REFUTATION"
-definitions = ["DEF-MOTION-AS-REDUCTION", "DEF-POTENCY", "DEF-RESPECT", "DEF-SELF-EVIDENT-MARKING"]
+definitions = ["a7904c82-eef8-58e4-ac7c-0bb93374cb43", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "500ba323-cca5-5b35-8b75-947008256c43"]
 theorem = "movedOnlyAsInPotencyFromAshariteRefutation"
 strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `InPotency x r`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity." }
 premises = ["STMT-EXCLUDED-MIDDLE", "STMT-NO-MOVED-WITHOUT-POTENCY"]
 conclusion = "STMT-NOTHING-MOVED-EXCEPT-AS-IN-POTENCY"
 rule = "Excluded middle on InPotency x r, reductio against the negated existential"
 meaning = "Whatever is moved in a respect is in potency in that respect, from the conclusion of NO-MOVED-WITHOUT-POTENCY-FROM-ANALYSIS (the Ash'arite rival fails on the same MovedIn and InPotency) and excluded middle. The refutation's premise (STMT-BEING-MOVED-IS-ACTUALIZATION-OF-POTENCY) stays OPEN; the route premise is not established."
+disambiguations = ["a59fd0ac-f276-528d-8dc3-c3eddd331ac7"]
 
 [[argument]]
 id = "MOVED-ONLY-AS-IN-POTENCY-FROM-COUNTERTUPLE-REFUTATION"
-definitions = ["DEF-MOTION-AS-REDUCTION", "DEF-POTENCY", "DEF-RESPECT", "DEF-SELF-EVIDENT-MARKING"]
+definitions = ["a7904c82-eef8-58e4-ac7c-0bb93374cb43", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "500ba323-cca5-5b35-8b75-947008256c43"]
 theorem = "movedOnlyAsInPotencyFromCountertupleRefutation"
 strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `InPotency x r`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity." }
 premises = ["STMT-EXCLUDED-MIDDLE", "STMT-NO-ACTUAL-MOVED-NOT-POTENT-COUNTERTUPLE"]
 conclusion = "STMT-NOTHING-MOVED-EXCEPT-AS-IN-POTENCY"
 rule = "Excluded middle on InPotency x r, reductio against the negated existential"
 meaning = "Whatever is moved in a respect is in potency in that respect, from the conclusion of NO-MOVED-NOT-POTENT-COUNTERTUPLE-FROM-ABILITY-AND-INCOMPLETENESS (the exact moved-not-potent countertuple fails on the same MovedIn and InPotency) and excluded middle. Its premises (what is being moved to r is able to be r and not yet r; potency as unactualized capacity) stay OPEN; the route premise is not established."
+disambiguations = ["a59fd0ac-f276-528d-8dc3-c3eddd331ac7", "508617ab-cf24-5f3b-a387-64b3991359ec"]
 
 [[argument]]
 id = "PER-SE-MOVER-LINK-FROM-OCCASIONALIST-REFUTATION"

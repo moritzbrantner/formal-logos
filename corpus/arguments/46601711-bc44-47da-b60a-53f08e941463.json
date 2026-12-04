@@ -130,5 +130,10 @@
       "to": "b11d7317-49bb-4c03-b1aa-fefada6943ff",
       "statement_id": "3273cc64-1739-4319-9fd2-73506ba29e20"
     }
-  ]
+  ],
+  "superseded": {
+    "by": "3d293a64-de27-4790-b10f-217208d04f46",
+    "reason": "Its frozen theorem binds the moved premise to the generic 4be9a4ac (MovedOnlyAsInPotencyReading) filled with adopted potency, while 4be9a4ac's other uses keep a free independent-potency binder, so one statement record carried two POTENCY senses (#2350, class 3). The successor proves the same conclusion from the same premises except 4be9a4ac, replaced by the definitionally equal adopted universal bc4051e9 (MovedOnlyAsInAdoptedPotency), which is derived from 76e0f716; no premise is strengthened. Superseded 2026-12-03 with owner approval of option (a).",
+    "reference": "#2350"
+  }
 }
