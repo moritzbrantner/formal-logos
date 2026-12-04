@@ -1,0 +1,26 @@
+{
+  "id": "0f44587f-9e8d-4b21-b6e2-5b315f011c30",
+  "label": "GOD_4 is GOD_2 derived from a GOD_2 naming premise and root-route IsGod statements",
+  "statement_ids": [
+    "3273cc64-1739-4319-9fd2-73506ba29e20",
+    "e165f4aa-e872-5e2f-8211-52d40df114cc",
+    "e39a4fce-ccaf-5862-836e-9317923842f3"
+  ],
+  "date": "2026-12-04",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Owner question (C) on #2368: can the GOD_4/GOD_2 identifications be derived rather than left open? GOD_4 -> GOD_2 (3273cc64, ClassicalGodIsSummaGod): yes, conditionally. classicalGodIsSummaGodFromReducedNaming derives it from the reduced GOD_2 naming e39a4fce with GodIsMaximalInBeing (4c79298d), GodCausesBeingOfAllOthers (86d02b69) and AtMostOneMaximeEns (5a594b1e, itself derived); classicalGodIsSummaGodFromSummaFullNaming from the weaker fuller GOD_2 naming 30a433e0 with the same three plus CauseOfBeingCausesEveryPerfection (f8ba2429), NoComponentIsFirstBeingReading (09c6d5f0) and MaximumInBeingIsFirstBeing (eaa4c679). No new open premise. Limit: GOD_2 is a primitive parameter whose content comes only from naming premises, so every derivation of GOD_4 -> GOD_2 needs a GOD_2 naming premise; on a route that concludes e39a4fce the reduced version is circular, and a GOD_2 naming premise already yields the GOD_2 maxime ens conclusions directly, so the derivation exposes what the identification rests on rather than opening a route that avoids it. GOD_2 -> GOD_4 (e165f4aa, SummaGodIsClassicalGod): already derived by 31e93031 from SummaGodIsMaximum (f790dfca, open: every GOD_2 bearer is maximal), GodIsMaximalInBeing, AtMostOneMaximeEns and GodExists (8626f8a5); it needs an existing GOD_4 bearer, so using it to support GOD_4 existence is circular. No result derives either direction from definitions alone; Iff.rfl or definitional bridges were not used. Search: truth related 3273cc64 found no prior derivation; TermSenseForks4 relates GOD_2 to GOD_4 only through the open bridge e165f4aa.",
+  "evidence": [
+    "182526ae-aff7-4786-9e0e-c13ba4fad981",
+    "3133e53f-9ea5-4ed9-b483-165616cdcbbf"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-04"
+    }
+  ]
+}

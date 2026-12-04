@@ -1,0 +1,11 @@
+{
+  "id": "182526ae-aff7-4786-9e0e-c13ba4fad981",
+  "label": "GOD_4 is GOD_2 from the fuller GOD_2 naming",
+  "argument_id": "c2f54193-58bf-4337-8c0c-b7b4c225faac",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.ClassicalGodIsSummaGodDerivation.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.ClassicalGodIsSummaGodDerivation.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.ClassicalGodIsSummaGodDerivation.classicalGodIsSummaGodFromSummaFullNaming",
+  "comparator_config": "results/182526ae-aff7-4786-9e0e-c13ba4fad981/comparator.json",
+  "status": "solution-present",
+  "description": "As the reduced version, with the weaker fuller GOD_2 naming 30a433e0: a GOD_4 bearer also causes every perfection of every other being (from 86d02b69 and the bridge f8ba2429) and is part of nothing (09c6d5f0 with eaa4c679 at its maximality), so it meets the full description and 30a433e0 makes it GOD_2. Weaker naming premise, two more bridges."
+}

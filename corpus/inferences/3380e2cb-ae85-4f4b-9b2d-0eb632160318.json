@@ -1,0 +1,15 @@
+{
+  "id": "3380e2cb-ae85-4f4b-9b2d-0eb632160318",
+  "label": "GOD_4 is GOD_2 from the reduced GOD_2 naming (inference)",
+  "input_statement_ids": [
+    "4c79298d-ee09-5e99-9ced-1be92c19b4cc",
+    "86d02b69-87eb-5594-9958-ccaa5fe6b685",
+    "5a594b1e-09b6-592c-862d-473874a6c49c",
+    "e39a4fce-ccaf-5862-836e-9317923842f3"
+  ],
+  "output_statement_id": "3273cc64-1739-4319-9fd2-73506ba29e20",
+  "rule": "Instantiate the naming premise at a GOD_4 bearer that meets its description",
+  "meaning": "A GOD_4 bearer g is maximal in being (4c79298d), causes the being of every other being (86d02b69), and is the only maximum in being (5a594b1e with its own maximality); so it meets the reduced naming description, and the reduced GOD_2 naming premise e39a4fce makes it GOD_2. Derives the identification 3273cc64 from a GOD_2 naming premise and root-route statements about IsGod; it does not remove the need for a GOD_2 naming premise, and using it on a route that concludes e39a4fce would be circular.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
