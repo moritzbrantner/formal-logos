@@ -431,7 +431,11 @@ fn parse_neutral(entry: &Value) -> Result<(String, String, String), String> {
         .map(str::trim)
         .filter(|reason| !reason.is_empty())
         .ok_or("reason must be a non-empty string saying why the binder expresses no sense of the term")?;
-    Ok((declaration.to_owned(), parameter.to_owned(), reason.to_owned()))
+    Ok((
+        declaration.to_owned(),
+        parameter.to_owned(),
+        reason.to_owned(),
+    ))
 }
 
 /// The offline rule of `truth check` for neutral markers: they read
@@ -922,7 +926,10 @@ mod tests {
         let error = validate_neutral(&root, [("a.json", &record("n"))], &fresh)
             .err()
             .unwrap();
-        assert!(error.contains("not an explicit Prop-valued binder"), "{error}");
+        assert!(
+            error.contains("not an explicit Prop-valued binder"),
+            "{error}"
+        );
         let error = validate_neutral(&root, [("a.json", &record("X"))], &fresh)
             .err()
             .unwrap();

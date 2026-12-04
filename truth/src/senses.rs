@@ -1532,7 +1532,11 @@ pub fn binder_candidates(root: &Path, corpus: &Corpus) -> Result<Vec<BinderCandi
 }
 
 /// The id of the argument's statement whose declaration is `decl`.
-fn sense_statement_id(argument: &Record, statements: &HashMap<&str, &Record>, decl: &str) -> String {
+fn sense_statement_id(
+    argument: &Record,
+    statements: &HashMap<&str, &Record>,
+    decl: &str,
+) -> String {
     std::iter::once(text(argument, "conclusion_statement_id"))
         .chain(list(argument, "premise_statement_ids"))
         .chain(list(argument, "commitment_statement_ids"))
@@ -2089,7 +2093,10 @@ mod tests {
             built
         };
         // Without the marker the untagged binder keeps s1 used.
-        let plain = record("t.json", json!({"id": "d", "term_label": "T", "senses": senses}));
+        let plain = record(
+            "t.json",
+            json!({"id": "d", "term_label": "T", "senses": senses}),
+        );
         assert_eq!(
             used_of(&build(&[&plain], &open), &statement, &argument),
             vec!["s1", "s2"]
