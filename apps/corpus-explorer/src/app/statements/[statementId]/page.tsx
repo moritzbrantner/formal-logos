@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 
 import { treeHref } from "@/lib/argument-tree";
 import { PropositionStructure } from "@/components/proposition-structure";

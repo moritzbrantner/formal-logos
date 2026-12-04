@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import type { StrengthComparison } from "@/lib/strength-comparisons";
 import { Expression } from "@/components/proposition-structure";
 import { idOf, nameOf } from "@/lib/corpus";

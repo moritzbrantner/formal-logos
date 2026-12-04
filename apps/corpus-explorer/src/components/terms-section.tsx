@@ -1,7 +1,8 @@
-import Link from "next/link";
+import Link from "@/components/link";
 
 import type { Corpus, TermLinks } from "@/lib/corpus";
 import { findDefinition, termsFor } from "@/lib/corpus";
+import { excerpt } from "@/lib/excerpt";
 
 /**
  * The senses of the terms a record depends on, and the ambiguities it must be
@@ -24,7 +25,7 @@ export function TermsSection({ corpus, records, title = "Terms and senses" }: { 
                     {definition.term}
                   </Link>{" "}
                   <span className="eyebrow">{definition.basis}</span>
-                  <p className="mt-1 text-sm leading-6 text-[var(--muted)]">{definition.definition}</p>
+                  <p className="mt-1 text-sm leading-6 text-[var(--muted)]">{excerpt(definition.definition, 120)}</p>
                 </li>
               ))}
             </ul>
@@ -32,7 +33,7 @@ export function TermsSection({ corpus, records, title = "Terms and senses" }: { 
           {disambiguations.map((disambiguation) => (
             <div className="mt-5 border-l-2 border-[var(--line)] pl-4" id={disambiguation.id} key={disambiguation.id}>
               <p className="eyebrow">Ambiguous term: {disambiguation.term}</p>
-              <p className="mt-2 text-sm leading-6">{disambiguation.resolution}</p>
+              <p className="mt-2 text-sm leading-6">{excerpt(disambiguation.resolution, 160)}</p>
               <p className="mt-2 text-xs leading-5 text-[var(--muted)]">
                 Senses:{" "}
                 {disambiguation.sense_definition_ids.map((id, index) => (

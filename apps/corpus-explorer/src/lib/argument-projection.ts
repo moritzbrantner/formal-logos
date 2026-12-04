@@ -59,6 +59,55 @@ export type ArgumentProjection = {
   edges: ProjectedArgumentEdge[];
 };
 
+const conclusionIndexes = new WeakMap<ArgumentProjectionCorpus, Map<string, number[]>>();
+
+/**
+ * Restrict a whole-corpus projection to one argument and the arguments
+ * supporting its premises, transitively (#2364). The result pages of large
+ * proofs fetch the shared whole-corpus file once instead of carrying their own
+ * copy of it; this is the same restriction `resultProjectionCorpus` makes on the
+ * server, in the same corpus order.
+ */
+export function restrictProjection(source: ArgumentProjectionCorpus, rootArgumentId: string): ArgumentProjectionCorpus {
+  let byConclusion = conclusionIndexes.get(source);
+  if (!byConclusion) {
+    byConclusion = new Map();
+    for (const [position, argument] of source.arguments.entries()) {
+      const entries = byConclusion.get(argument.conclusion_statement_id) ?? [];
+      entries.push(position);
+      byConclusion.set(argument.conclusion_statement_id, entries);
+    }
+    conclusionIndexes.set(source, byConclusion);
+  }
+  const rootPosition = source.arguments.findIndex((argument) => argument.id === rootArgumentId);
+  if (rootPosition < 0) {
+    throw new Error(`Unknown argument in projection: ${rootArgumentId}`);
+  }
+  const reachable = new Map([[rootArgumentId, source.arguments[rootPosition]]]);
+  for (const current of reachable.values()) {
+    const candidates = [...new Set(current.premise_statement_ids.flatMap((id) => byConclusion.get(id) ?? []))].sort((left, right) => left - right);
+    for (const position of candidates) {
+      const candidate = source.arguments[position];
+      if (!reachable.has(candidate.id)) {
+        reachable.set(candidate.id, candidate);
+      }
+    }
+  }
+  const arguments_ = [...reachable.values()];
+  const inferenceIds = new Set(arguments_.flatMap((entry) => entry.inference_ids));
+  const inferences = source.inferences.filter((inference) => inferenceIds.has(inference.id));
+  const statementIds = new Set([
+    ...arguments_.flatMap((entry) => [...entry.premise_statement_ids, entry.conclusion_statement_id]),
+    ...inferences.flatMap((inference) => [...inference.input_statement_ids, inference.output_statement_id]),
+  ]);
+  return {
+    statements: source.statements.filter((statement) => statementIds.has(statement.id)),
+    inferences,
+    arguments: arguments_,
+    verified_argument_ids: source.verified_argument_ids.filter((id) => reachable.has(id)),
+  };
+}
+
 function requiredStatement(statements: Map<string, ProjectionStatement>, statementId: string) {
   const statement = statements.get(statementId);
   if (!statement) {

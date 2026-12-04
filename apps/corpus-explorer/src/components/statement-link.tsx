@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 
 import { StatementStateMark } from "@/components/state-mark";
 import type { Corpus } from "@/lib/corpus";

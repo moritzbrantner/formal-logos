@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { JudgmentReader } from "@/components/judgment-reader";
 import { treeHref } from "@/lib/argument-tree";
 import { caseArgumentHref, casePremiseHref, GOD_EXISTS, type currentCase } from "@/lib/current-case";

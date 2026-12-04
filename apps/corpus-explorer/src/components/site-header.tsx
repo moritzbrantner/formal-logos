@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 
 import { ThemeSwitcher } from "@/components/theme-switcher";
 import { DEFAULT_ROOT_STATEMENT_ID } from "@/lib/proposition-graph";
