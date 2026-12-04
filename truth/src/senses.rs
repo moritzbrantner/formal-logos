@@ -56,7 +56,7 @@ pub(crate) fn is_retired(sense: &Value) -> bool {
 }
 
 /// The senses of a disambiguation that are not retired, in order.
-pub(crate) fn active_senses(disambiguation: &Record) -> impl Iterator<Item = &Value> {
+pub fn active_senses(disambiguation: &Record) -> impl Iterator<Item = &Value> {
     disambiguation
         .get("senses")
         .and_then(Value::as_array)
@@ -1256,8 +1256,12 @@ pub struct Ratchet {
     /// argument's base entry over to its successor (permitted; listed).
     pub transfers: Vec<Transfer>,
     /// Neutral markers added since the base (#2352), with the entries each
-    /// clears: listed for review, never counted as progress.
+    /// clears or narrows: listed for review, never counted as progress.
     pub new_neutral: Vec<NewNeutral>,
+    /// Results added or changed since the base that bind a declaration
+    /// carrying a neutral marker, with the Challenge lines applying it: each
+    /// new filling is reviewed like a new marker (#2352).
+    pub marked_bindings: Vec<MarkedBinding>,
 }
 
 /// An allowlist entry carried from a superseded argument to the argument
@@ -1550,7 +1554,8 @@ fn sense_statement_id(
 }
 
 /// A `neutral_parameters` marker added since the ratchet's base (#2352),
-/// with the allowlist entries (`argument / term`) it clears: it removes a
+/// with the mixing entries (`argument / term: senses`) it clears or narrows
+/// (the entry as it is without the marker): it removes a
 /// binder from the used-sense rule, so it is listed for review like a
 /// retirement, never counted as progress.
 #[derive(Debug, Serialize, PartialEq)]
@@ -1624,7 +1629,16 @@ pub fn new_neutral(root: &Path, corpus: &Corpus, base: &str) -> Result<Vec<NewNe
             .map(|record| (record.path.as_str(), &record.fields)),
     )?;
     let statements = statements_by_id(corpus);
-    let key = |entry: &Mixing| format!("{} / {}", entry.argument_id, entry.term);
+    // Keyed on the senses too, so that a marker that only narrows an entry
+    // (three senses to two) is attributed as well.
+    let key = |entry: &Mixing| {
+        format!(
+            "{} / {}: {}",
+            entry.argument_id,
+            entry.term,
+            entry.labels.join(", ")
+        )
+    };
     let now: BTreeSet<String> = mixing_in(corpus.entries("arguments"), &statements, &index)
         .iter()
         .map(key)
@@ -1658,6 +1672,178 @@ pub fn new_neutral(root: &Path, corpus: &Corpus, base: &str) -> Result<Vec<NewNe
         });
     }
     Ok(out)
+}
+
+/// A result added or changed since the ratchet's base that binds a statement
+/// whose declaration carries a neutral marker (#2352): the marker's
+/// criterion quantifies over every filling, so each new binding is listed
+/// for review with the lines of the result's Challenge that apply the
+/// declaration, where the filler of the marked binder is written (a filling
+/// such as `JointTrue A {x | NecessaryAt m w x} w` would state a sense the
+/// marker denies). Read from the source text; nothing is judged.
+#[derive(Debug, Serialize, PartialEq)]
+pub struct MarkedBinding {
+    pub result_id: String,
+    pub argument_id: String,
+    pub statement_id: String,
+    pub declaration: String,
+    /// `parameter (TERM)` of each marker on the declaration.
+    pub markers: Vec<String>,
+    /// Trimmed Challenge lines naming the declaration (its last component).
+    pub applications: Vec<String>,
+}
+
+/// The [`MarkedBinding`]s among `results` whose record, argument record or
+/// Challenge file is in `changed` (repository-relative paths); `source`
+/// reads a repository-relative file.
+pub(crate) fn marked_bindings_in(
+    changed: &BTreeSet<String>,
+    results: &[&Entry],
+    arguments: &HashMap<&str, &Entry>,
+    statements: &HashMap<&str, &Record>,
+    markers: &[crate::parameter_tags::NeutralParameter],
+    source: &dyn Fn(&str) -> Option<String>,
+) -> Vec<MarkedBinding> {
+    let mut by_declaration: BTreeMap<&str, Vec<String>> = BTreeMap::new();
+    for marker in markers {
+        by_declaration
+            .entry(marker.declaration.as_str())
+            .or_default()
+            .push(format!("{} ({})", marker.parameter, marker.term));
+    }
+    let mut out = Vec::new();
+    if by_declaration.is_empty() {
+        return out;
+    }
+    for result in results {
+        let fields = &result.fields;
+        let argument_id = text(fields, "argument_id");
+        let Some(argument) = arguments.get(argument_id) else {
+            continue;
+        };
+        let challenge = format!(
+            "{}.lean",
+            text(fields, "challenge_module").replace('.', "/")
+        );
+        let touched = [
+            result.path.as_str(),
+            argument.path.as_str(),
+            challenge.as_str(),
+        ]
+        .iter()
+        .any(|path| changed.contains(*path));
+        if !touched {
+            continue;
+        }
+        let ids = std::iter::once(text(&argument.fields, "conclusion_statement_id"))
+            .chain(list(&argument.fields, "premise_statement_ids"))
+            .chain(list(&argument.fields, "commitment_statement_ids"));
+        let text_of = source(&challenge).unwrap_or_default();
+        for sid in ids {
+            let Some(decl) = statements
+                .get(sid)
+                .and_then(|statement| string(statement, "lean_declaration"))
+            else {
+                continue;
+            };
+            let Some(marked) = by_declaration.get(decl) else {
+                continue;
+            };
+            let short = decl.rsplit('.').next().unwrap_or(decl);
+            let applications = text_of
+                .lines()
+                .filter(|line| {
+                    line.match_indices(short).any(|(index, _)| {
+                        let before = line[..index].chars().next_back();
+                        let after = line[index + short.len()..].chars().next();
+                        let ident = |c: char| c.is_alphanumeric() || c == '_' || c == '\'';
+                        !before.is_some_and(ident) && !after.is_some_and(ident)
+                    })
+                })
+                .map(|line| line.trim().to_owned())
+                .collect();
+            out.push(MarkedBinding {
+                result_id: text(fields, "id").to_owned(),
+                argument_id: argument_id.to_owned(),
+                statement_id: sid.to_owned(),
+                declaration: decl.to_owned(),
+                markers: marked.clone(),
+                applications,
+            });
+        }
+    }
+    out
+}
+
+/// The results added or changed since `base` that bind a marked declaration.
+pub fn marked_bindings(
+    root: &Path,
+    corpus: &Corpus,
+    base: &str,
+) -> Result<Vec<MarkedBinding>, String> {
+    let markers = crate::parameter_tags::read_neutral(
+        corpus
+            .entries("disambiguations")
+            .iter()
+            .map(|record| (record.path.as_str(), &record.fields)),
+    )?;
+    if markers.is_empty() {
+        return Ok(Vec::new());
+    }
+    let output = std::process::Command::new("git")
+        .arg("-C")
+        .arg(root)
+        .args([
+            "diff",
+            "--name-only",
+            base,
+            "--",
+            "corpus/results",
+            "corpus/arguments",
+            "TruthCore",
+        ])
+        .output()
+        .map_err(|error| format!("git diff: {error}"))?;
+    let mut changed: BTreeSet<String> = String::from_utf8_lossy(&output.stdout)
+        .lines()
+        .map(str::to_owned)
+        .collect();
+    // Untracked new files count as added.
+    if let Ok(untracked) = std::process::Command::new("git")
+        .arg("-C")
+        .arg(root)
+        .args([
+            "ls-files",
+            "--others",
+            "--exclude-standard",
+            "--",
+            "corpus/results",
+            "corpus/arguments",
+            "TruthCore",
+        ])
+        .output()
+    {
+        changed.extend(
+            String::from_utf8_lossy(&untracked.stdout)
+                .lines()
+                .map(str::to_owned),
+        );
+    }
+    let arguments: HashMap<&str, &Entry> = corpus
+        .entries("arguments")
+        .into_iter()
+        .map(|entry| (text(&entry.fields, "id"), entry))
+        .collect();
+    let statements = statements_by_id(corpus);
+    let results = corpus.entries("results");
+    Ok(marked_bindings_in(
+        &changed,
+        &results,
+        &arguments,
+        &statements,
+        &markers,
+        &|path| std::fs::read_to_string(root.join(path)).ok(),
+    ))
 }
 
 /// The sense uuids retired in the disambiguations at `base` (empty when the
@@ -1770,6 +1956,7 @@ pub fn ratchet(
     let repoints = repoints::since(root, corpus, &report.mixing, base)?;
     let superseded = crate::supersession::since(root, corpus, base);
     let new_neutral = new_neutral(root, corpus, base)?;
+    let marked_bindings = marked_bindings(root, corpus, base)?;
     let shown = std::process::Command::new("git")
         .arg("-C")
         .arg(root)
@@ -1787,6 +1974,7 @@ pub fn ratchet(
             superseded,
             transfers: Vec::new(),
             new_neutral,
+            marked_bindings,
         });
     }
     let base_data: Value = serde_json::from_slice(&shown.stdout)
@@ -1809,6 +1997,7 @@ pub fn ratchet(
         superseded,
         transfers,
         new_neutral,
+        marked_bindings,
     })
 }
 
@@ -2132,6 +2321,66 @@ mod tests {
         let mut stale = build(&[&marked], &open);
         stale.record_reach.clear();
         assert_eq!(used_of(&stale, &statement, &argument), vec!["s1", "s2"]);
+    }
+
+    #[test]
+    fn ratchet_lists_new_bindings_of_marked_declarations_with_their_fillings() {
+        let result = record(
+            "corpus/results/r.json",
+            json!({"id": "r", "argument_id": "a",
+                   "challenge_module": "TruthCore.Results.X.Challenge"}),
+        );
+        let argument = record(
+            "corpus/arguments/a.json",
+            json!({"id": "a", "conclusion_statement_id": "S", "premise_statement_ids": []}),
+        );
+        let statement = json!({"id": "S", "lean_declaration": "N.JointTrue"});
+        let statements: HashMap<&str, &Record> = [("S", statement.as_object().unwrap())].into();
+        let arguments: HashMap<&str, &Entry> = [("a", &argument)].into();
+        let marker = crate::parameter_tags::NeutralParameter {
+            term: "T".into(),
+            disambiguation_id: "d".into(),
+            path: "t.json".into(),
+            declaration: "N.JointTrue".into(),
+            parameter: "S".into(),
+            reason: "data".into(),
+        };
+        let source = |path: &str| {
+            (path == "TruthCore/Results/X/Challenge.lean").then(|| {
+                "theorem t : JointTrue A {x | NecessaryAt m w x} w := sorry\n-- JointTrueish\n"
+                    .to_owned()
+            })
+        };
+        let changed: BTreeSet<String> = ["TruthCore/Results/X/Challenge.lean".to_owned()].into();
+        let found = marked_bindings_in(
+            &changed,
+            &[&result],
+            &arguments,
+            &statements,
+            std::slice::from_ref(&marker),
+            &source,
+        );
+        assert_eq!(found.len(), 1);
+        assert_eq!(found[0].markers, ["S (T)"]);
+        // The hostile filling surfaces; a longer identifier does not match.
+        assert_eq!(
+            found[0].applications,
+            ["theorem t : JointTrue A {x | NecessaryAt m w x} w := sorry"]
+        );
+        // Unchanged since the base: nothing is listed.
+        let none = marked_bindings_in(
+            &BTreeSet::new(),
+            &[&result],
+            &arguments,
+            &statements,
+            std::slice::from_ref(&marker),
+            &source,
+        );
+        assert!(none.is_empty());
+        // No marker on the declaration: nothing is listed.
+        let unmarked =
+            marked_bindings_in(&changed, &[&result], &arguments, &statements, &[], &source);
+        assert!(unmarked.is_empty());
     }
 
     #[test]

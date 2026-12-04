@@ -473,7 +473,7 @@ pub fn validate_neutral<'a>(
         }
         let Some(reach) = binders.get(&marker.declaration) else {
             return Err(format!(
-                "{path}: neutral_parameters: {} has no fresh entry in corpus/sense-inclusions.json (only statement declarations linking a sense of a disambiguation with two or more declared senses are exported; run `truth senses inclusions --write`), so the marker on {} would have no effect",
+                "{path}: neutral_parameters: {} has no fresh entry in corpus/sense-inclusions.json (only statement declarations linking a sense of a disambiguation with two or more declared senses are exported; run `truth senses inclusions --write`, or remove the marker when the declaration is no longer a statement declaration with a two-sense link), so the marker on {} would have no effect",
                 marker.declaration, marker.parameter
             ));
         };

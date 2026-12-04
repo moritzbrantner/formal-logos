@@ -101,9 +101,53 @@ fn neutral(args: &Args, corpus: &truth::Corpus) -> Output {
     )
     .map_err(failure)?;
     let candidates = senses::binder_candidates(&args.root, corpus).map_err(failure)?;
+    // Review prompt (#2378 challenge, P2-b): a binder named like one of the
+    // term's sense declarations or tagged parameters. A name decides
+    // nothing; it only asks the reviewer to read that binder first.
+    let mut names: std::collections::HashMap<String, std::collections::BTreeSet<String>> =
+        std::collections::HashMap::new();
+    for record in &disambiguations {
+        let term = record
+            .fields
+            .get("term_label")
+            .and_then(Value::as_str)
+            .unwrap_or_default();
+        let entry = names.entry(term.to_owned()).or_default();
+        for sense in truth::senses::active_senses(&record.fields) {
+            if let Some(decl) = sense.get("lean_declaration").and_then(Value::as_str) {
+                entry.insert(decl.rsplit('.').next().unwrap_or(decl).to_owned());
+            }
+            for tag in sense
+                .get("lean_parameters")
+                .and_then(Value::as_array)
+                .into_iter()
+                .flatten()
+            {
+                if let Some(parameter) = tag.get("parameter").and_then(Value::as_str) {
+                    entry.insert(parameter.to_owned());
+                }
+            }
+        }
+    }
+    let matches =
+        |term: &str, binder: &str| names.get(term).is_some_and(|known| known.contains(binder));
+    let prompts: Vec<Value> = markers
+        .iter()
+        .filter(|marker| matches(&marker.term, &marker.parameter))
+        .map(|marker| json!({"term": marker.term, "declaration": marker.declaration, "binder": marker.parameter, "marked": true}))
+        .chain(candidates.iter().flat_map(|candidate| {
+            candidate
+                .binders
+                .iter()
+                .filter(|binder| matches(&candidate.term, binder))
+                .map(|binder| json!({"term": candidate.term, "declaration": candidate.declaration, "binder": binder, "marked": false}))
+                .collect::<Vec<_>>()
+        }))
+        .collect();
     if args.machine {
         return Ok((
-            json!({"schema_version": 1, "markers": markers, "candidates": candidates}),
+            json!({"schema_version": 1, "markers": markers, "candidates": candidates,
+                   "name_prompts": prompts}),
             None,
         ));
     }
@@ -115,6 +159,12 @@ fn neutral(args: &Args, corpus: &truth::Corpus) -> Output {
             marker.display(),
             marker.reason
         ));
+        if matches(&marker.term, &marker.parameter) {
+            text.push_str(&format!(
+                "  warning: {} is named like a sense declaration or tagged parameter of {}; read it before keeping the marker\n",
+                marker.parameter, marker.term
+            ));
+        }
     }
     text.push_str(&format!("{} neutral marker(s)\n", markers.len()));
     for candidate in &candidates {
@@ -127,10 +177,23 @@ fn neutral(args: &Args, corpus: &truth::Corpus) -> Output {
             candidate.declaration,
             candidate.statement_id
         ));
+        let named: Vec<&String> = candidate
+            .binders
+            .iter()
+            .filter(|binder| matches(&candidate.term, binder))
+            .collect();
+        if !named.is_empty() {
+            text.push_str(&format!(
+                "  warning: {} named like a sense declaration or tagged parameter of {} (a review prompt, not a reading)\n",
+                named.iter().map(|b| b.as_str()).collect::<Vec<_>>().join(", "),
+                candidate.term
+            ));
+        }
     }
     text.push_str(&format!(
-        "{} candidate statement(s); a binder is tagged with the sense it expresses, or marked neutral only when it expresses no sense of the term under any filling (docs/corpus-model.md)\n",
-        candidates.len()
+        "{} candidate row(s) (argument, term, statement); {} name prompt(s); a binder is tagged with the sense it expresses, or marked neutral only when it expresses no sense of the term under any filling (docs/corpus-model.md)\n",
+        candidates.len(),
+        prompts.len()
     ));
     Err(raw(0, text))
 }
@@ -336,7 +399,8 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                                "refused_repoints": refused,
                                "superseded": outcome.superseded,
                                "transfers": outcome.transfers,
-                               "new_neutral": outcome.new_neutral});
+                               "new_neutral": outcome.new_neutral,
+                               "marked_bindings": outcome.marked_bindings});
             // Every retirement since the base is listed: it removes a sense
             // from the mixing rule, so it is reviewed like allowlist growth.
             // A permitted relabel (#2222) is listed under the retirement that
@@ -409,7 +473,7 @@ fn run(args: &Args, operands: &[&str]) -> Output {
             // entries it clears; it is reviewed like a retirement.
             for marker in &outcome.new_neutral {
                 stdout.push_str(&format!(
-                    "new neutral marker: {} in {} for {}: {}; clears: {}\n",
+                    "new neutral marker: {} in {} for {}: {}; clears or narrows: {}\n",
                     marker.parameter,
                     marker.declaration,
                     marker.term,
@@ -420,6 +484,26 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                         marker.clears.join(", ")
                     }
                 ));
+            }
+            // Every result added or changed since the base that binds a
+            // marked declaration is listed with its applications (#2352).
+            for binding in &outcome.marked_bindings {
+                stdout.push_str(&format!(
+                    "binding of a marked declaration: result {} (argument {}) binds {} ({}), marked neutral: {}\n",
+                    binding.result_id,
+                    binding.argument_id,
+                    binding.declaration,
+                    binding.statement_id,
+                    binding.markers.join(", ")
+                ));
+                for line in &binding.applications {
+                    stdout.push_str(&format!("  {line}\n"));
+                }
+                if binding.applications.is_empty() {
+                    stdout.push_str(
+                        "  (no Challenge line names the declaration; read the bound type)\n",
+                    );
+                }
             }
             // Every supersession since the base (#2342) is listed with its
             // premise changes; it removes an argument from every route and
