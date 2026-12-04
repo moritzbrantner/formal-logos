@@ -18,6 +18,7 @@ const links = [
   { href: "/candidates", label: "Research" },
   { href: "/results", label: "Results" },
   { href: "/sources", label: "Sources" },
+  { href: "/definitions", label: "Terms" },
 ];
 
 export function SiteHeader() {
@@ -39,6 +40,8 @@ export function SiteHeader() {
           <div>
             <Link href="/claims">Source readings</Link>
             <Link href="/definitions">Definitions</Link>
+            <Link href="/disambiguations">Disambiguations</Link>
+            <Link href="/lexicon">Lexicon</Link>
             <Link href="/comparisons">Proposition strength</Link>
             <Link href="/skeleton">Skeleton details</Link>
             <Link href="/modal">Modal logic lab</Link>

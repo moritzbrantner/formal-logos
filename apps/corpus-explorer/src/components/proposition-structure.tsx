@@ -76,7 +76,7 @@ export function PropositionStructure({ report }: { report?: StructureReport }) {
             <h3 className="eyebrow">Semantic interpretation · corpus records</h3>
             {[
               ...report.semantic_links.definitions.map((record) => ({ record, href: `/definitions/${record.id}` })),
-              ...report.semantic_links.disambiguations.map((record) => ({ record, href: `/definitions#${record.id}` })),
+              ...report.semantic_links.disambiguations.map((record) => ({ record, href: `/disambiguations/${record.id}` })),
             ].map(({ record, href }) => <details className="mt-3 text-sm leading-6" key={record.id}>
               <summary className="cursor-pointer">{record.term ?? record.id}</summary>
               <Link className="link-quiet break-all font-mono text-xs" href={href}>{idOf(record.id)}</Link>

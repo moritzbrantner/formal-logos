@@ -14,7 +14,7 @@ test("dossier term index retains canonical links and local anchors without copyi
 
   const html = renderToStaticMarkup(createElement(DossierTermIndex, { terms }));
   expect(html).toContain('href="/definitions/DEF-CAUSE-A"');
-  expect(html).toContain('href="/definitions#DISAMB-CAUSE"');
+  expect(html).toContain('href="/disambiguations/DISAMB-CAUSE"');
   expect(html).toContain('id="DISAMB-CAUSE"');
   expect(html).toContain("(sourced)");
   expect(html).not.toContain("Full definition text");

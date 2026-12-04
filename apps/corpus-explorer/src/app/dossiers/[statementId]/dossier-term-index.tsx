@@ -33,7 +33,7 @@ export function DossierTermIndex({ terms }: { terms: Terms }) {
               <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
                 {disambiguations.map((disambiguation) => (
                   <li id={disambiguation.id} key={disambiguation.id}>
-                    <Link className="link-quiet" href={`/definitions#${disambiguation.id}`}>{disambiguation.term}</Link>
+                    <Link className="link-quiet" href={`/disambiguations/${disambiguation.id}`}>{disambiguation.term}</Link>
                   </li>
                 ))}
               </ul>
