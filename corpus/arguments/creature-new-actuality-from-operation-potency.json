@@ -1,6 +1,6 @@
 {
   "id": "56175b8f-6848-551c-9763-25003bef5adb",
-  "label": "Whenever an agent other than GOD_2 whose being GOD_2 causes moves…, from operation POTENCY_1",
+  "label": "Whenever an agent other than GOD_2 whose being GOD_2 causes moves…, from operation POTENCY_2",
   "legacy_id": "CREATURE-NEW-ACTUALITY-FROM-OPERATION-POTENCY",
   "premise_statement_ids": [
     "f03798ba-e9d8-5594-b354-81fb9e9048c0",
@@ -17,7 +17,7 @@
     "23e73af5-a0df-5838-9689-5899c37fdcda",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "c195d490-07ab-5cbc-82e9-d0d7c82abd2e",
-    "9f874532-f37e-590b-bec9-a9affb2762ac"
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6"
   ],
   "disambiguation_ids": [
     "00e0d443-eb39-56a3-9179-9c8852ca4a2b",

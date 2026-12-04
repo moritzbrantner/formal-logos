@@ -20,6 +20,7 @@ public import TruthCore.Results.Causality.ActualUnderivedEssenceEsse.Solution
 public import TruthCore.Results.Causality.ActualizationConstituency.ControlProofs
 public import TruthCore.Results.Causality.ActualizationConstituency.Restatement
 public import TruthCore.Results.Causality.ActualizationConstituency.Solution
+public import TruthCore.Results.Causality.AdoptedMovedPotency.Solution
 public import TruthCore.Results.Causality.AncestorIndividuation.Solution
 public import TruthCore.Results.Causality.AppetiteStandard.Solution
 public import TruthCore.Results.Causality.ApprehensionOrigin.Solution
@@ -366,6 +367,7 @@ public import TruthCore.Results.Causality.PossibleCausalSourceNecessity.Solution
 public import TruthCore.Results.Causality.PossibleCauseBruteSurvival.Solution
 public import TruthCore.Results.Causality.PostCutStore.Solution
 public import TruthCore.Results.Causality.PotencyPrivation.Solution
+public import TruthCore.Results.Causality.PotencySenseBridges.Solution
 public import TruthCore.Results.Causality.Power1392.Solution
 public import TruthCore.Results.Causality.Power1392Exercise.Solution
 public import TruthCore.Results.Causality.PowerExistenceBoundary.Solution

@@ -1,6 +1,6 @@
 {
   "id": "4f65460e-b517-5a7f-8c03-57c5c4303454",
-  "label": "Either every moved tuple is in POTENCY_1, or some…, from Excluded middle as a general principle…",
+  "label": "Either every moved tuple is in POTENCY_2, or some…, from Excluded middle as a general principle…",
   "legacy_id": "MOVED-POTENCY-EXACT-COUNTERCASE-FORK",
   "premise_statement_ids": [
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
@@ -13,8 +13,7 @@
   "definition_ids": [
     "2d9a0a6a-3406-55f0-ad49-d9963fdaf116",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "00ab0133-e353-5a2e-a231-b24a5c85107a",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
   ],
   "disambiguation_ids": [

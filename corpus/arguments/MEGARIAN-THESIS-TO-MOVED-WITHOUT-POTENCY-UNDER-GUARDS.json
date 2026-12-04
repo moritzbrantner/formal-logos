@@ -11,17 +11,33 @@
   "inference_ids": [
     "8213ebf2-7359-556e-a297-b4ea6dc38af4"
   ],
-  "meaning": "A real moved tuple and the SAME-sense weak potency-to-capacity/nonactuality analysis make the Megarian thesis yield the exact analyst moved/not-potent countertuple, without the existing historical occasionalist candidate additional story. The raw thesis alone is not an automatic opponent of moved-in-potency.",
+  "meaning": "A real moved tuple and the SAME-sense weak potency-to-capacity/nonactuality analysis make the Megarian thesis yield the exact analyst moved/not-potent countertuple, without the existing historical occasionalist candidate additional story. The raw thesis alone is not an automatic opponent of moved-in-potency. Sense bridge: d93acdf0 states the adopted definiens CanBe ∧ ¬ InAct inline, so the explicit POTENCY_2 to POTENCY_1 relation on moved tuples it carries (used here by contraposition) is derived from it alone in result 097433e1-621a-4a5d-af93-470a54f8bbcc (MovedIndependentPotencyIsAdopted; docs/corpus-model.md, weak form).",
   "definition_ids": [
     "2d9a0a6a-3406-55f0-ad49-d9963fdaf116",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "00ab0133-e353-5a2e-a231-b24a5c85107a",
     "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "00ab0133-e353-5a2e-a231-b24a5c85107a",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
   ],
   "disambiguation_ids": [
     "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
     "508617ab-cf24-5f3b-a387-64b3991359ec",
     "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ],
+  "sense_bridges": [
+    {
+      "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
+      "from": "5252f7f4-95a7-42f3-a420-23770702a0f4",
+      "to": "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6",
+      "statement_id": "d93acdf0-12aa-5d47-bd75-7df4e3b65204",
+      "role": "premise"
+    },
+    {
+      "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
+      "from": "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
+      "to": "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6",
+      "statement_id": "d93acdf0-12aa-5d47-bd75-7df4e3b65204",
+      "role": "premise"
+    }
   ]
 }

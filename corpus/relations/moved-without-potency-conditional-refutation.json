@@ -7,5 +7,5 @@
   "predicate": "refutes",
   "object_kind": "statement",
   "object_id": "4be9a4ac-699a-5adc-88d4-bbd958fa1576",
-  "note": "Exact conditional countertuple contradiction; its countertuple premise remains OPEN and no original premise is independently refuted."
+  "note": "Exact conditional countertuple contradiction; its countertuple premise remains OPEN and no original premise is independently refuted. Sense (#2350): both sides use the same generic InPotency binder, read as POTENCY_2 and so linked; the relation does not reach the adopted universal bc4051e9 (MovedOnlyAsInAdoptedPotency, POTENCY_1) that the adopted routes bind since class 3 (attempt a73c00e3)."
 }

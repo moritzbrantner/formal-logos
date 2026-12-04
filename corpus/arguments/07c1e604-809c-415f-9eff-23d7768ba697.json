@@ -24,7 +24,8 @@
   "disambiguation_ids": [
     "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
     "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
-    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ],
   "sense_bridges": [
     {
@@ -36,5 +37,10 @@
   ],
   "strong_version_needed": {
     "67aa5b5c-694b-50a1-90e5-d843234db924": "The certificate concerns the route member itself, which reaches the GOD_4 root through 90e85f77 and f632c6e5. The esse-restricted weak version 2f2f5bd2 does not suffice: the moved respect r is arbitrary, not esse."
+  },
+  "superseded": {
+    "by": "29b0039f-47f4-4e95-b4a8-bdc0facde021",
+    "reason": "Its frozen theorem binds the moved premise to the generic 4be9a4ac (MovedOnlyAsInPotencyReading) filled with adopted potency, while 4be9a4ac's other uses keep a free independent-potency binder, so one statement record carried two POTENCY senses (#2350, class 3). The successor proves the same conclusion from the same premises except 4be9a4ac, replaced by the definitionally equal adopted universal bc4051e9 (MovedOnlyAsInAdoptedPotency), which is derived from 76e0f716; no premise is strengthened. Superseded 2026-12-03 with owner approval of option (a).",
+    "reference": "#2350"
   }
 }

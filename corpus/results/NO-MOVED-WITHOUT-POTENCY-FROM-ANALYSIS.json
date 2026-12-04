@@ -1,6 +1,6 @@
 {
   "id": "bd98bd58-99cc-544e-ad30-cb6c62afc0d2",
-  "label": "Negation of the Ash'arite rival moved without POTENCY_1 on the same MovedIn and…, from analysis",
+  "label": "Negation of the Ash'arite rival moved without POTENCY_2 on the same MovedIn and…, from analysis",
   "legacy_id": "NO-MOVED-WITHOUT-POTENCY-FROM-ANALYSIS",
   "argument_id": "61d691f0-260c-5774-b1c1-ce0d83ef8dcb",
   "challenge_module": "TruthCore.Results.Causality.AristotelianRivalRefutations.Challenge",

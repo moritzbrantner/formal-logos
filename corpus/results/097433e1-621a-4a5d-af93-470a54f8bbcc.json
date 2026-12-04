@@ -1,0 +1,12 @@
+{
+  "id": "097433e1-621a-4a5d-af93-470a54f8bbcc",
+  "label": "Moved independent POTENCY_2 is adopted POTENCY_1, from the moved-tuple analysis",
+  "argument_id": "d3acd8fe-09c5-4399-b074-9ee242c9296c",
+  "challenge_module": "TruthCore.Results.Causality.PotencySenseBridges.Challenge",
+  "solution_module": "TruthCore.Results.Causality.PotencySenseBridges.Solution",
+  "theorem": "TruthCore.Results.Causality.PotencySenseBridges.movedIndependentIsAdoptedFromAnalysisOnMoved",
+  "comparator_config": "results/097433e1-621a-4a5d-af93-470a54f8bbcc/comparator.json",
+  "status": "solution-present",
+  "description": "Transcription (single_application): the moved-tuple analysis d93acdf0 restated with AdoptedPotency.InPotency named. It is the cited result for the sense bridge through d93acdf0 (weak form) and adds no warrant; movedIndependentIsAdoptedControl shows the relation fails without the analysis.",
+  "transcription": "single_application"
+}

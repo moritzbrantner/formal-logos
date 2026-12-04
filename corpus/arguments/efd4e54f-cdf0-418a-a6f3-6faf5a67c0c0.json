@@ -1,0 +1,38 @@
+{
+  "id": "efd4e54f-cdf0-418a-a6f3-6faf5a67c0c0",
+  "label": "Independent POTENCY_2 is adopted POTENCY_1, from the Metaphysics IX.6 analysis",
+  "premise_statement_ids": [
+    "c85e8ef5-3dc4-502d-90f8-da1429e33fd8"
+  ],
+  "conclusion_statement_id": "4062530b-7dc6-4700-9e4f-dcd6c1ac8966",
+  "inference_ids": [
+    "1ab1d19f-42ff-4d77-8802-8442583c9acf"
+  ],
+  "meaning": "The Θ.6 analysis states, for the supplied independent predicate, InPotency x r ↔ CanBe x r ∧ ¬ InAct x r; the right side is AdoptedPotency.InPotency InAct CanBe x r. So the analysis alone gives the explicit two-way relation between POTENCY_2 and POTENCY_1. The relation is not available without it: independentIsAdoptedControl falsifies it in a one-tuple model that is in act and in independent potency. This is the cited result for the POTENCY_1/POTENCY_2 sense bridges through c85e8ef5 (docs/corpus-model.md, weak form); it restates the analysis with the adopted declaration named and adds no warrant to it.",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00ab0133-e353-5a2e-a231-b24a5c85107a",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
+    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "disambiguation_ids": [
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
+  ],
+  "sense_bridges": [
+    {
+      "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
+      "from": "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6",
+      "to": "5252f7f4-95a7-42f3-a420-23770702a0f4",
+      "statement_id": "4062530b-7dc6-4700-9e4f-dcd6c1ac8966",
+      "role": "conclusion"
+    },
+    {
+      "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
+      "from": "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
+      "to": "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6",
+      "statement_id": "c85e8ef5-3dc4-502d-90f8-da1429e33fd8",
+      "role": "premise"
+    }
+  ]
+}

@@ -30,16 +30,6 @@
  },
  {
   "kind": "argument",
-  "id": "804d2c83-cf37-5a1a-8534-13b8fcf5c307",
-  "legacy_id": "POTENCY-IS-UNACTUALIZED-CAPACITY-FROM-PRIVATION",
-  "label": "A being is in POTENCY_1 in a respect exactly when it is able to be so and is not…, from privation",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "afb8cba3-98ad-556c-8fc9-bad4b9798268",
   "legacy_id": "UNIVERSAL-CAUSE-TRANSFERS-FROM-TOTAL-CAUSATION",
   "label": "A cause of every other actual being transfers causation of a distinct…, from total causation",
@@ -269,16 +259,6 @@
   "legacy_id": "ARIST-PHYS-245A-245B-NO-INTERMEDIATE-THREE-MOTIONS",
   "label": "Across locomotion, alteration, and…, from No intermediate lies between a thing… and 2 more",
   "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "6d1672a7-7dce-58c4-ad07-11d45e5e4bd2",
-  "legacy_id": "ACT-SIMPLY-PRIOR-FROM-MOTION-FORK",
-  "label": "Act is SIMPLY_PRIOR_1 to POTENCY_1: whatever is in POTENCY_1 in a respect is…, from MOTION_1 fork",
-  "flags": [
-   "from-legacy-id",
    "truncated"
   ]
  },
@@ -1476,15 +1456,6 @@
  },
  {
   "kind": "argument",
-  "id": "4f65460e-b517-5a7f-8c03-57c5c4303454",
-  "legacy_id": "MOVED-POTENCY-EXACT-COUNTERCASE-FORK",
-  "label": "Either every moved tuple is in POTENCY_1, or some…, from Excluded middle as a general principle…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "86a473fc-1145-5d09-9ca5-63775fdb2f2a",
   "legacy_id": "NAME-APPLICATION-TRANSFER-CASES",
   "label": "Either every proper instance is preserved in…, from Excluded middle as a general principle…",
@@ -2418,15 +2389,6 @@
   "id": "4a87de05-3120-50f4-b26b-641ef97621d1",
   "legacy_id": "COLLECTIVE-COUNTERCASE-NEGATES-COLLECTIVE-PREMISE",
   "label": "Exact negation of the original…, from Each being can not-be, yet common absence…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "cba6df93-a4d1-5c19-8b87-6dbbded760a3",
-  "legacy_id": "MOVED-WITHOUT-POTENCY-NEGATES-UNIVERSAL",
-  "label": "Exact negation of the original…, from Some actual moved tuple is not in POTENCY_1…",
   "flags": [
    "truncated"
   ]
@@ -3392,16 +3354,6 @@
  },
  {
   "kind": "argument",
-  "id": "be63edb7-93be-5ae3-a700-f31e698753dd",
-  "legacy_id": "FORMAL-NON-SIMULTANEITY-FROM-INCLUSIVE",
-  "label": "IN-ACT_1, formal reading: nothing is formally in act and in POTENCY_1 in the same…, from inclusive",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "329c975b-88a4-51b9-9951-13c784e60dc3",
   "legacy_id": "MOVES-AS-INCLUSIVE-ACT-FROM-FORMAL",
   "label": "IN-ACT_3, inclusive reading: whatever moves something in a respect is in act in that…, from formal",
@@ -3997,24 +3949,6 @@
  },
  {
   "kind": "argument",
-  "id": "aa026502-1ae3-5293-8465-a6703e4a4c37",
-  "legacy_id": "LIFE-BOUNDARY-POTENCY-THROUGH-ANOTHER",
-  "label": "MUTABLE_2: a life boundary requires potency, through another's power and a sense bridge",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "158efe69-7391-5227-9f0b-6523d0360375",
-  "legacy_id": "LIFE-BOUNDARY-POTENCY-FROM-SOME-MUTABILITY",
-  "label": "MUTABLE_3: a life boundary requires potency, from mutability in some way and a sense bridge",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "argument",
   "id": "7a63cacd-546a-5166-ad6d-fa1164f73464",
   "legacy_id": "ARIST-PHYS-231B-232A-MAGNITUDE-MOTION-TIME-NOT-INDIVISIBLES",
   "label": "Magnitude, motion, and time are not…, from No continuum is composed of indivisibles… and 1 more",
@@ -4300,26 +4234,6 @@
   "label": "Necessary-being node, possibilist box reading in…, from Necessary-being node, possibilist box… (4)",
   "flags": [
    "duplicate",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "61d691f0-260c-5774-b1c1-ce0d83ef8dcb",
-  "legacy_id": "NO-MOVED-WITHOUT-POTENCY-FROM-ANALYSIS",
-  "label": "Negation of the Ash'arite rival moved without POTENCY_1 on the same MovedIn and…, from analysis",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "ac0ca8ad-47ea-5cb6-b114-9b668a60baca",
-  "legacy_id": "NO-ACT-AND-POTENCY-IN-SAME-RESPECT-FROM-ANALYSIS",
-  "label": "Negation of the Scotist rival act and POTENCY_1 in same respect on the same InAct…, from analysis",
-  "flags": [
-   "from-legacy-id",
    "truncated"
   ]
  },
@@ -4686,26 +4600,6 @@
  },
  {
   "kind": "argument",
-  "id": "19250dc9-eb55-5a39-8fa5-d61797b48db2",
-  "legacy_id": "MOVED-ONLY-AS-IN-POTENCY-FROM-ASHARITE-REFUTATION",
-  "label": "Nothing is moved except insofar as it is in POTENCY_1 to that toward…, from asharite refutation",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "20734c17-8e86-5f23-bd99-9b9d22215f6e",
-  "legacy_id": "MOVED-ONLY-AS-IN-POTENCY-FROM-COUNTERTUPLE-REFUTATION",
-  "label": "Nothing is moved except insofar as it is in POTENCY_1 to that toward…, from countertuple refutation",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "b4eccbb4-4430-568f-ab78-f181f1db5b06",
   "legacy_id": "BRIDGE-ARIST-MOTION-ANALYSIS-MOVED-AS-IN-POTENCY",
   "label": "Nothing is moved except insofar as it is in…, from A being is being moved in a respect exactly…",
@@ -4729,15 +4623,6 @@
   "label": "Nothing is simultaneously in act and in POTENCY_1 in the same respect…, from scotist refutation",
   "flags": [
    "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "63a8deb7-1819-5ef6-aba8-57a9fefcc3bc",
-  "legacy_id": "BRIDGE-ARIST-POTENCY-ANALYSIS-NON-SIMULTANEITY",
-  "label": "Nothing is simultaneously in act and in POTENCY_1 in…, from A being is in POTENCY_1 in a respect…",
-  "flags": [
    "truncated"
   ]
  },
@@ -5487,15 +5372,6 @@
  },
  {
   "kind": "argument",
-  "id": "7f236407-fab1-5c67-8142-39651fced682",
-  "legacy_id": "OCCASIONALIST-CANDIDATE-ENVELOPE-TO-ACTUAL-COUNTERTUPLE",
-  "label": "Some actual moved tuple is not in POTENCY_1 in…, from Ash'arite occasionalist rival: things are…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "d5acffad-e8b6-5bf1-b983-c0b27d86d08c",
   "legacy_id": "MEGARIAN-THESIS-TO-MOVED-WITHOUT-POTENCY-UNDER-GUARDS",
   "label": "Some actual moved tuple is not in…, from The Megarian thesis: a thing is able only… and 2 more",
@@ -6056,24 +5932,6 @@
  },
  {
   "kind": "argument",
-  "id": "1264644d-e917-52de-84ff-b3999b744a37",
-  "legacy_id": "NIGHT-NONPRIOR-OTHER-ACTUAL-MOVER",
-  "label": "Some unpreceded moved POTENCY_1 has a…, from Generation from Night: some BEING_1 is in… and 3 more",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "0c6188d8-bd53-55d6-b99e-a580ea23e0ee",
-  "legacy_id": "NIGHT-ACTUALIZATION-FORK",
-  "label": "Some unpreceded moved POTENCY_1 has one…, from Generation from Night: some BEING_1 is in… and 1 more",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "2654a175-3063-5f58-8a49-722f75163efb",
   "legacy_id": "LIMITATION-NONLIMITING-POSSIBILITY",
   "label": "Some world accessible from w has an…, from The SAME supplied analyst classifier marks… and 3 more",
@@ -6282,16 +6140,6 @@
   "legacy_id": "MEGARIAN-THESIS-ABOLISHES-MOTION",
   "label": "The Megarian thesis that a thing is able…, from Something in this world is being moved… and 2 more",
   "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "5dcbac24-aba3-5657-89fc-68894ff4bb48",
-  "legacy_id": "GENERATION-FROM-NIGHT-REFUTED",
-  "label": "The Night cosmogony's bundle does not hold: no being in POTENCY_1 in a…, from night refuted",
-  "flags": [
-   "from-legacy-id",
    "truncated"
   ]
  },
@@ -8025,15 +7873,6 @@
  },
  {
   "kind": "argument",
-  "id": "349e0d34-a6c8-5cbe-ba33-f0325aacc437",
-  "legacy_id": "FULL-POTENCY-ANALYSIS-STRENGTHENS-MOVED-TUPLE-DIRECTION",
-  "label": "Weak OPEN POTENCY_1 interpretation needed by the…, from A being is in POTENCY_1 in a respect…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "55954987-3ff6-565f-8372-f33a06e49c14",
   "legacy_id": "REALIZED-POSSIBILITY-STRENGTHENS-COMMON-ABSENCE",
   "label": "Weak OPEN realization interface consumed by the…, from Every condition realized at some admitted…",
@@ -8393,59 +8232,11 @@
  },
  {
   "kind": "argument",
-  "id": "6838d6af-ddeb-5615-a8f7-0f5d17a6771d",
-  "legacy_id": "SUCCESSION-REQUIRES-POTENCY-FROM-MOTION",
-  "label": "Whatever is changed in any way is in some way in POTENCY_1, read for succession in a…, from MOTION_1",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "ccd7d1cd-3bff-561b-9317-c59596947ca6",
   "legacy_id": "COMPOSITIONS-FROM-DISTINCT-CONSTITUENTS",
   "label": "Whatever is composed of matter and form, or has an act of being other…, from distinct constituents",
   "flags": [
    "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "5344f278-35e8-55f2-b598-1c197361c21f",
-  "legacy_id": "NO-LIFE-BOUNDARY-FROM-CHANGE",
-  "label": "Whatever is in POTENCY_1 in no respect has a life that neither begins nor ends in the…, from change",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "aa1c3134-b7f0-5cb7-a4c7-8b745f77d962",
-  "legacy_id": "PURE-ACT-LIVES-FROM-SELF-OPERATION",
-  "label": "Whatever is in POTENCY_1 in no respect lives at some time of the duration frame, from self operation",
-  "flags": [
-   "from-legacy-id"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "8de2d2ee-d860-50c8-ba5c-fb7a5db8e04b",
-  "legacy_id": "PURE-ACT-OPERATES-FROM-BEING-IN-ACT",
-  "label": "Whatever is in POTENCY_1 in no respect operates from itself. q.18 a.3 ad 2 says…, from being in act",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "7cae15fe-4326-5572-9265-fa6a46588d73",
-  "legacy_id": "IMMUTABLE-IS-BOETHIAN-ETERNAL",
-  "label": "Whatever is in POTENCY_1 in no respect…, from Whatever is changed in any way is in some… and 2 more",
-  "flags": [
    "truncated"
   ]
  },
@@ -8644,16 +8435,6 @@
   "legacy_id": "CROSS-DISCOURSE-FACE-VALUE-SUPPLIES-UNIFORM",
   "label": "Whenever a selected religious sentence is assigned…, from Stronger analyst profile combining local…",
   "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "56175b8f-6848-551c-9763-25003bef5adb",
-  "legacy_id": "CREATURE-NEW-ACTUALITY-FROM-OPERATION-POTENCY",
-  "label": "Whenever an agent other than GOD_2 whose being GOD_2 causes moves…, from operation POTENCY_1",
-  "flags": [
-   "from-legacy-id",
    "truncated"
   ]
  },
@@ -13534,15 +13315,6 @@
  },
  {
   "kind": "claim",
-  "id": "4eb6f90c-55cd-59bd-8a25-48f9e09196a2",
-  "legacy_id": "ARIST-MET-1048A-POTENCY-AS-UNACTUALIZED-CAPACITY-A",
-  "label": "Aristotle, Metaphysics IX.6, 1048a30-35: A being is in POTENCY_1 in a respect exactly when it is…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "claim",
   "id": "41dcdf2b-0e4b-52dd-b9b3-a69ed77790d5",
   "legacy_id": "ARIST-MET-1049B-ACTUAL-BY-ACTUAL-A",
   "label": "Aristotle, Metaphysics IX.8, 1049b24-26: Whatever is being moved in a respect is moved in that…",
@@ -13618,24 +13390,6 @@
   "id": "baca92f9-71f0-5038-bdab-b378321d2a94",
   "legacy_id": "ARIST-MET-1071B-MOTION-NEEDS-ACTUAL-CAUSE-A",
   "label": "Aristotle, Metaphysics XII.6, 1071b12-14 and…: Whatever is being moved in a respect is moved in…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "claim",
-  "id": "b11f2b0b-e81d-5727-8621-1ad081da38ba",
-  "legacy_id": "ARIST-MET-1071B-POTENCY-PRIOR-A",
-  "label": "Aristotle, Metaphysics XII.6, 1071b22-28: Rival: some POTENCY_1 in a respect is not simply…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "claim",
-  "id": "fdf05b33-6da7-52ba-a370-dc433f779a82",
-  "legacy_id": "ARIST-MET-1071B-NIGHT-GENERATION-A",
-  "label": "Aristotle, Metaphysics XII.6, 1071b26-29: Generation from Night: some being is in POTENCY_1 in a…",
   "flags": [
    "truncated"
   ]
@@ -42389,15 +42143,6 @@
  },
  {
   "kind": "inference",
-  "id": "11e43d3b-17d8-5c98-be11-467fd74ca9be",
-  "legacy_id": "INF-POTENCY-IS-UNACTUALIZED-CAPACITY-FROM-PRIVATION",
-  "label": "A being is in POTENCY_1 in a respect exactly when it is able to be so…, by Biconditional chaining…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
   "id": "107a54bb-cfc8-585b-a7b3-fb381030ca96",
   "legacy_id": "INF-AQUINAS-REDUCED-DESCRIPTION-CAUSES-EVERY-PERFECTION",
   "label": "A being that meets the reduced description causes every perfection of…, by Universal-instantiation",
@@ -44615,15 +44360,6 @@
  },
  {
   "kind": "inference",
-  "id": "8968c3e0-dca2-540c-834d-d8e961094589",
-  "legacy_id": "INF-MOVED-POTENCY-EXACT-COUNTERCASE-FORK",
-  "label": "Either every moved tuple is in POTENCY_1, or some actual moved tuple is not…, by Constructive-proof",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
   "id": "e759b4cf-0a70-5a00-8fc9-4689a1bffbd3",
   "legacy_id": "INF-NAME-APPLICATION-TRANSFER-CASES",
   "label": "Either every proper instance is preserved in practice reference, or a…, by Constructive-proof",
@@ -45526,15 +45262,6 @@
   "id": "c66f8bd6-4460-51eb-a077-b0609d9b29dc",
   "legacy_id": "INF-UNITED-RECEPTION-DEFEATS-BROAD-OWN-ESSENCE",
   "label": "Exact negation of the original broad all-bearer/all-recipient own-essence…, by Constructive-proof",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "ddff46b5-d573-54d4-82ac-a580c60358bd",
-  "legacy_id": "INF-MOVED-WITHOUT-POTENCY-NEGATES-UNIVERSAL",
-  "label": "Exact negation of the original moved-only-as-in-POTENCY_1 universal in the…, by Constructive-proof",
   "flags": [
    "truncated"
   ]
@@ -49124,24 +48851,6 @@
  },
  {
   "kind": "inference",
-  "id": "b1d1a29e-3125-5ced-a66a-5b752b04424a",
-  "legacy_id": "INF-NO-MOVED-WITHOUT-POTENCY-FROM-ANALYSIS",
-  "label": "Negation of the Ash'arite rival moved without POTENCY_1 on the same…, by Aristotelian analysis…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "0038563b-c80a-5122-bc4a-90443eb9f059",
-  "legacy_id": "INF-NO-ACT-AND-POTENCY-IN-SAME-RESPECT-FROM-ANALYSIS",
-  "label": "Negation of the Scotist rival act and POTENCY_1 in same respect on the…, by Aristotelian analysis…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
   "id": "b4cb703a-f8e4-5e10-91a6-1b24ca850b53",
   "legacy_id": "INF-NO-MOVED-NOT-POTENT-COUNTERTUPLE-FROM-ABILITY-AND-INCOMPLETENESS",
   "label": "Negation of the exact countertuple actual moved not potent…, by Rival excluded by deeper…",
@@ -49508,34 +49217,6 @@
   "legacy_id": "INF-NO-ACTUALITY-WITHOUT-BEING-FROM-PERFECTION",
   "label": "Nothing is in act in some respect without having being: the negation…, by In act, so perfect, so…",
   "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "749773a1-15e4-52b4-bf55-9a0e582eace0",
-  "legacy_id": "INF-BRIDGE-ARIST-MOTION-ANALYSIS-MOVED-AS-IN-POTENCY",
-  "label": "Nothing is moved except insofar as it is in POTENCY_1 to that toward…, by Biconditional-elimination",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "cf9840a9-8dfc-5f00-9bf0-718901ccf554",
-  "legacy_id": "INF-MOVED-ONLY-AS-IN-POTENCY-FROM-ASHARITE-REFUTATION",
-  "label": "Nothing is moved except insofar as it is in POTENCY_1 to that…, by Excluded middle on InPotency…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "d5658952-8392-501c-9d27-eb3cc0b44e7d",
-  "legacy_id": "INF-MOVED-ONLY-AS-IN-POTENCY-FROM-COUNTERTUPLE-REFUTATION",
-  "label": "Nothing is moved except insofar as it is in POTENCY_1 to that…, by Excluded middle on InPotency… (2)",
-  "flags": [
-   "duplicate",
    "truncated"
   ]
  },
@@ -50861,25 +50542,6 @@
  },
  {
   "kind": "inference",
-  "id": "8213ebf2-7359-556e-a297-b4ea6dc38af4",
-  "legacy_id": "INF-MEGARIAN-THESIS-TO-MOVED-WITHOUT-POTENCY-UNDER-GUARDS",
-  "label": "Some actual moved tuple is not in POTENCY_1 in the SAME respect under the…, by Constructive-proof",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "b5b36863-d970-532b-aaa4-a40854e3ec2b",
-  "legacy_id": "INF-OCCASIONALIST-CANDIDATE-ENVELOPE-TO-ACTUAL-COUNTERTUPLE",
-  "label": "Some actual moved tuple is not in POTENCY_1 in the SAME respect under the…, by… (2)",
-  "flags": [
-   "duplicate",
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
   "id": "8e43b61f-7741-5fda-a19f-521bbe47890f",
   "legacy_id": "INF-GLOBAL-NO-MOTION-APPEARINGS-STRENGTHENS-LOCAL-OPINER-COUNTERCASE",
   "label": "Some actual opiner of a supplied content is not moved in the SAME asOpinion…, by Constructive-proof",
@@ -51408,24 +51070,6 @@
  },
  {
   "kind": "inference",
-  "id": "923c709e-2a73-59cb-92b8-e2f6e58fe875",
-  "legacy_id": "INF-NIGHT-NONPRIOR-OTHER-ACTUAL-MOVER",
-  "label": "Some unpreceded moved POTENCY_1 has a distinct mover in act in its respect…, by Constructive-proof",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "582aa6d8-f55c-5c76-bfe1-a4b4ec43001a",
-  "legacy_id": "INF-NIGHT-ACTUALIZATION-FORK",
-  "label": "Some unpreceded moved POTENCY_1 has one of three alternatives in the same…, by Constructive-proof",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
   "id": "5e8b7247-945e-5a09-be4f-7710793bbced",
   "legacy_id": "INF-LIMITATION-NONLIMITING-POSSIBILITY",
   "label": "Some world accessible from w has an individual exemplifying the SAME…, by Constructive-proof",
@@ -51646,15 +51290,6 @@
   "id": "49ebb8b6-d863-5869-a8dc-9920cd0dd59e",
   "legacy_id": "INF-CATHOLICISM-SKELETON-CATHOLIC-CHURCH-GOD-FOUNDED",
   "label": "The Catholic Church is a teaching authority founded by GOD_4…, by Existential-instantiation-and…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "2bd42cb8-dadc-5ac4-a1af-8ee0c1e6301c",
-  "legacy_id": "INF-GENERATION-FROM-NIGHT-REFUTED",
-  "label": "The Night cosmogony's bundle does not hold: no being in POTENCY_1 in a respect, to…, by Reductio",
   "flags": [
    "truncated"
   ]
@@ -54561,27 +54196,9 @@
  },
  {
   "kind": "inference",
-  "id": "4b416a2e-2932-538a-bcb4-d42a6d51d679",
-  "legacy_id": "INF-SUCCESSION-REQUIRES-POTENCY-FROM-MOTION",
-  "label": "Whatever is changed in any way is in some way in POTENCY_1, read…, by Succession is motion, motion…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
   "id": "93b48a06-0a42-515e-8b6c-0da7fc73c16a",
   "legacy_id": "INF-COMPOSITIONS-FROM-DISTINCT-CONSTITUENTS",
   "label": "Whatever is composed of matter and form, or has an act of being other…, by Universal instantiation…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "c33c80ff-5e1b-5766-ba78-a0c4bac2a236",
-  "legacy_id": "INF-NO-LIFE-BOUNDARY-FROM-CHANGE",
-  "label": "Whatever is in POTENCY_1 in no respect has a life that neither begins…, by Existential elimination…",
   "flags": [
    "truncated"
   ]
@@ -56196,15 +55813,6 @@
  },
  {
   "kind": "relation",
-  "id": "3383f375-9d4a-5930-ad96-80ffa14ddb48",
-  "legacy_id": "REL-FULL-POTENCY-ANALYSIS-STRENGTHENS-MOVED-TUPLE-DIRECTION",
-  "label": "A being is in POTENCY_1 in a respect… strengthens Weak OPEN POTENCY_1 interpretation needed…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
   "id": "4d7ea506-5012-55a9-a16a-8db74dca38c1",
   "legacy_id": "REL-INFINITE-LOCAL-TRANSMISSION-MODEL-ATTACKS-UNQUALIFIED-CAUSAL-REGRESS",
   "label": "A chain with infinitely many predecessors… attacks A per se ordered series of efficient causes…",
@@ -56487,15 +56095,6 @@
   "id": "3e4eda93-4e3b-5b20-9c62-c0ae4e895b3b",
   "legacy_id": "REL-ARIST-PHYS-185A-NATURAL-MOTION-SUPPORTS-SOMETHING-IS-MOVED",
   "label": "Aristotle, Physics I.2, 185a12-14: Natural… supports Something in this world is being moved…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
-  "id": "2b18703b-2fd8-5a81-bb57-a61e9da07b50",
-  "legacy_id": "REL-PHYS-191B-PRIVATION-SUPPORTS-POTENCY-UNDER-PRIVATION",
-  "label": "Aristotle, Physics I.8, 191b13-17: Nothing… supports To be in POTENCY_1 to r is to be capable of…",
   "flags": [
    "truncated"
   ]
@@ -58427,24 +58026,6 @@
  },
  {
   "kind": "relation",
-  "id": "a0f739f2-7ac0-5aa2-a81c-57c61bb0799e",
-  "legacy_id": "REL-NO-ACT-AND-POTENCY-IN-SAME-RESPECT-FROM-ANALYSIS-REFUTES",
-  "label": "Negation of the Scotist rival act and… refutes Rival: something is in act and in POTENCY_1…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
-  "id": "79bdf9d2-d52f-5ae8-ad7a-83dec4d29302",
-  "legacy_id": "REL-NO-MOVED-NOT-POTENT-COUNTERTUPLE-FROM-ABILITY-AND-INCOMPLETENESS-REFUTES",
-  "label": "Negation of the exact countertuple actual… refutes Some actual moved tuple is not in POTENCY_1…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
   "id": "c3cabe3e-917c-5510-9919-88a3a8beca5d",
   "legacy_id": "REL-NO-INERTIAL-UNIFORM-MOTION-WITHOUT-MOVER-FROM-STATE-READING-REFUTES",
   "label": "Negation of the inertial rival inertial… refutes Inertial rival: some body is being moved in…",
@@ -59132,15 +58713,6 @@
   "id": "4ab58256-4eca-5d0c-90ea-2407e6a43bca",
   "legacy_id": "REL-PERPETUAL-SUCCESSION-ALTERNATIVE-TO-COLLECTIVE-POSSIBILITY",
   "label": "Rival to collective possibility: every… alternative to Collective possibility: if every being…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
-  "id": "e6f29eb5-0a65-5caa-81e1-7e0d7dbfd68c",
-  "legacy_id": "REL-POTENCY-PRIOR-TO-ACT-ALTERNATIVE-TO-ACT-SIMPLY-PRIOR-TO-POTENCY",
-  "label": "Rival: some POTENCY_1 in a respect is… alternative to Act is SIMPLY_PRIOR_1 to POTENCY_1…",
   "flags": [
    "truncated"
   ]
@@ -60031,15 +59603,6 @@
  },
  {
   "kind": "relation",
-  "id": "9b6bdf56-2933-51ca-a052-1bc7254f9e09",
-  "legacy_id": "REL-SCG-I16-ACT-PRIOR-SUPPORTS-POTENCY-HAS-GROUND",
-  "label": "Thomas Aquinas, Summa contra gentiles I.16… supports Every POTENCY_1 has a ground: whatever is…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
   "id": "43439764-a650-5261-b0af-68baf52d8d11",
   "legacy_id": "REL-AQUINAS-SCG-I-16-GOD-FIRST-BEING-SUPPORTS-FIRST-UNMOVED-MOVER-IS-FIRST-BEING",
   "label": "Thomas Aquinas, Summa contra gentiles I.16… supports Every first mover moved by none is the…",
@@ -60233,15 +59796,6 @@
   "id": "c8f62698-6a19-5d14-ab56-3effb6626a8b",
   "legacy_id": "REL-AQUINAS-ST-I-Q10-A1-SUPPORTS-LIFE-BOUNDARY-REQUIRES-POTENCY",
   "label": "Thomas Aquinas, Summa theologiae I q.10… supports Whatever begins or ceases to live between…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
-  "id": "2ae0478e-4eec-51bd-83df-3438d57000c6",
-  "legacy_id": "REL-Q10A1-SUPPORTS-IMMUTABLE-HAS-NO-LIFE-BOUNDARY",
-  "label": "Thomas Aquinas, Summa theologiae I q.10… supports Whatever is in POTENCY_1 in no respect has…",
   "flags": [
    "truncated"
   ]
@@ -61109,33 +60663,6 @@
   "id": "226c38f6-7bf4-552a-9a85-733cfa41d0fa",
   "legacy_id": "STMT-NO-INFINITE-PER-SE-MOVER-SERIES",
   "label": "A PER_SE_1 ordered series of moved movers cannot go on to infinity: the relation 'moves as a moved…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "6ca87431-3383-58f6-9322-a1f0e8f0396b",
-  "legacy_id": "STMT-ACTUAL-MOVER-IS-SIMPLY-PRIOR",
-  "label": "A being in act in a respect that moves another being, which is in POTENCY_1 in that respect, is…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "0628359b-4a71-5c67-a84b-0fd80104aceb",
-  "legacy_id": "STMT-BEING-MOVED-IS-ACTUALIZATION-OF-POTENCY",
-  "label": "A being is being moved in a respect exactly when it is potentially so and that POTENCY_1, precisely…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "c85e8ef5-3dc4-502d-90f8-da1429e33fd8",
-  "legacy_id": "STMT-POTENCY-IS-UNACTUALIZED-CAPACITY",
-  "label": "A being is in POTENCY_1 in a respect exactly when it is able to be so and is not actually so, as…",
   "flags": [
    "truncated"
   ]
@@ -63796,15 +63323,6 @@
  },
  {
   "kind": "statement",
-  "id": "c2307406-009c-56ad-ba01-0025eeb27a7d",
-  "legacy_id": "STMT-MOVED-WITHOUT-POTENCY",
-  "label": "Ash'arite occasionalist rival: things are moved to new states without being in POTENCY_1 to them…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "f97568ac-456e-5f51-9e83-66907aabab76",
   "legacy_id": "STMT-NECESSARY-INDIVIDUAL-ALTERNATING",
   "label": "At actual world false in the explicit two-world, two-individual universal frame, a concrete…",
@@ -66123,15 +65641,6 @@
  },
  {
   "kind": "statement",
-  "id": "5c5bd564-13a5-5280-8df2-cf930bfca54f",
-  "legacy_id": "STMT-MOVED-IN-POTENCY-OR-EXACT-COUNTERTUPLE",
-  "label": "Either every moved tuple is in POTENCY_1, or some actual moved tuple is not in POTENCY_1, in the…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "42aa5dcb-f3a3-5e87-91d0-bc63c3f35f69",
   "legacy_id": "STMT-NAME-APPLICATION-TRANSFER-CASES-COVER",
   "label": "Either every proper instance is preserved in practice reference, or a proper instance lost by…",
@@ -66406,33 +65915,6 @@
   "id": "09cbec38-b5a3-5e2b-989e-daa3dbb195d5",
   "legacy_id": "STMT-PARM-SPATIAL-DILEMMA",
   "label": "Every PARTICIPATION_1 is either allocation of the whole FORM_1 to a bearer or allocation of one of…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "8a1d7012-3a77-5c78-a5b1-30006aa4ae8c",
-  "legacy_id": "STMT-POTENCY-HAS-GROUND",
-  "label": "Every POTENCY_1 has a ground: whatever is in POTENCY_1 in a respect has some being on which that…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "4f75d58e-8b48-58df-945d-3d670964d9b9",
-  "legacy_id": "STMT-EVERY-POTENCY-IS-BEING-ACTUALIZED",
-  "label": "Every POTENCY_1 is being actualized",
-  "flags": [
-   "ids-replaced"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "f80a0209-8181-5f37-a173-a46e6f315b00",
-  "legacy_id": "STMT-EVERY-POTENCY-IS-OF-CONTRADICTION",
-  "label": "Every POTENCY_1 is of the contradictory: whatever is in POTENCY_1 in a respect can fail to be so in…",
   "flags": [
    "truncated"
   ]
@@ -69822,16 +69304,6 @@
  },
  {
   "kind": "statement",
-  "id": "d9791d0f-87c3-5ef1-a0a3-5c85a0b43730",
-  "legacy_id": "STMT-NIGHT-UNPRECEDED-POTENCY-ACTUALIZED",
-  "label": "Generation from Night: some being is in POTENCY_1 in a respect, no being in act in that respect is…",
-  "flags": [
-   "ids-replaced",
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "ae5fad7b-6e2c-5cac-bb8c-f1089b5c9340",
   "legacy_id": "STMT-NOTHING-FROM-ABSOLUTE-NOT-BEING",
   "label": "Generation from absolute not-being is rejected in the attributed reasoning Aristotle reconstructs…",
@@ -70421,15 +69893,6 @@
   "id": "ca54f04a-092a-5bbb-8098-388aa2f09c7f",
   "legacy_id": "STMT-CONDITIONAL-ACTUAL-NO-NECESSARY-PARTS-FUSION",
   "label": "IF the selected family of actual candidates with NoNecessaryPartsAt is nonempty at w, THEN there…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "d9daeb1e-1749-5473-9fae-04184dd5e40c",
-  "legacy_id": "STMT-NOTHING-IN-ACT-FORMALLY-OR-VIRTUALLY-AND-IN-POTENCY",
-  "label": "IN-ACT_3, inclusive reading: nothing is in act formally or virtually and in POTENCY_1 in the same…",
   "flags": [
    "truncated"
   ]
@@ -74160,26 +73623,6 @@
  },
  {
   "kind": "statement",
-  "id": "6948dde0-64ef-550b-ae3c-d30b3e113986",
-  "legacy_id": "STMT-NO-MOVED-WITHOUT-POTENCY",
-  "label": "Negation of the Ash'arite rival moved without POTENCY_1 on the same MovedIn and InPotency: nothing…",
-  "flags": [
-   "ids-replaced",
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "f6003a4c-fc27-5b0a-acf9-97515d131755",
-  "legacy_id": "STMT-NO-ACT-AND-POTENCY-IN-SAME-RESPECT",
-  "label": "Negation of the Scotist rival act and POTENCY_1 in same respect on the same InAct and InPotency…",
-  "flags": [
-   "ids-replaced",
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "8f183538-204e-5a50-8a07-3d88dc999b47",
   "legacy_id": "STMT-NO-ACTUAL-MOVED-NOT-POTENT-COUNTERTUPLE",
   "label": "Negation of the exact countertuple actual moved not potent countertuple on the same MovedIn and…",
@@ -74749,15 +74192,6 @@
   "label": "OPEN analyst reading of ST I q.7 a.1 co., 'infinitum dicitur aliquid ex eo quod non est finitum'…",
   "flags": [
    "ids-replaced",
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "ed993287-249f-5bd1-ad0d-430acdf698f2",
-  "legacy_id": "STMT-CHANGE-REQUIRES-POTENCY-IN-SUBJECT",
-  "label": "OPEN analyst reading of ST I q.9 a.1 for POTENCY_1 in the subject: whatever changes in a respect…",
-  "flags": [
    "truncated"
   ]
  },
@@ -76666,27 +76100,9 @@
  },
  {
   "kind": "statement",
-  "id": "c1acdf6c-5e9a-5ce9-b70b-b805061d317a",
-  "legacy_id": "STMT-POTENCY-PRIOR-TO-ACT",
-  "label": "Rival: some POTENCY_1 in a respect is not simply posterior to any being in act in that respect…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "0de4cf4f-d0fa-5445-8b96-c15167cc69a0",
   "legacy_id": "STMT-MOVED-MOVER-MOVES-NOT-AS-MOVED",
   "label": "Rival: some mover other than the moved thing is itself being moved in some respect and yet does…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "3ea60632-887d-53ff-88a3-b92596d15b8d",
-  "legacy_id": "STMT-ACT-AND-POTENCY-IN-SAME-RESPECT",
-  "label": "Rival: something is in act and in POTENCY_1 in the same respect, motivated by Scotus' defence of…",
   "flags": [
    "truncated"
   ]
@@ -77053,15 +76469,6 @@
  },
  {
   "kind": "statement",
-  "id": "138a151b-285a-5181-829b-5464968164ac",
-  "legacy_id": "STMT-SUBJECT-OF-ANOTHERS-POWER-HAS-POTENCY",
-  "label": "Sense bridge MUTABLE_2 to MUTABLE_1: what another can change is in potency in itself",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "statement",
   "id": "b7b7a936-e0e1-5541-a8d0-5b4edb9c8127",
   "legacy_id": "STMT-Q14-SENSE-WITHOUT-MATTER",
   "label": "Sense has aptitude to receive species without matter; this does not by itself assert intellectual…",
@@ -77289,15 +76696,6 @@
  },
  {
   "kind": "statement",
-  "id": "5208da50-ad9e-5231-9bda-115ceaf8be5c",
-  "legacy_id": "STMT-SOME-POTENCY-NOT-BEING-ACTUALIZED",
-  "label": "Some POTENCY_1 is not being actualized now",
-  "flags": [
-   "ids-replaced"
-  ]
- },
- {
-  "kind": "statement",
   "id": "679eb3f7-b81c-5c0f-8072-29294269c162",
   "legacy_id": "STMT-SCENARIO-NECESSARY-CONCRETE-AT",
   "label": "Some SAME rigid individual satisfies the supplied Scenario concrete predicate, exists at the…",
@@ -77328,15 +76726,6 @@
   "id": "e41595d4-5911-57a5-aca4-e928fed4bfe2",
   "legacy_id": "STMT-PSR-EXPLAINED-SOURCE-AT",
   "label": "Some actual existent has a stipulated explanation of its existence fact but lacks an incoming…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "86c76b02-e2f7-5db1-87b1-0b025c3e6040",
-  "legacy_id": "STMT-ACTUAL-MOVED-NOT-POTENT-COUNTERTUPLE",
-  "label": "Some actual moved tuple is not in POTENCY_1 in the SAME respect under the supplied…",
   "flags": [
    "truncated"
   ]
@@ -77806,24 +77195,6 @@
   "id": "a2e48b9a-892c-591c-b0a1-87f8ab5937fa",
   "legacy_id": "STMT-UNCAUSED-CAUSE-WITH-UNIVERSAL-EFFECT",
   "label": "Some uncaused complete cause has an effect that is ontologically prior to or includes every other…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "21cb6474-f926-5db0-83b7-985db2521593",
-  "legacy_id": "STMT-NIGHT-NONPRIOR-OTHER-ACTUAL-MOVER",
-  "label": "Some unpreceded moved POTENCY_1 has a distinct mover in act in its respect that is not…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "1a93637d-28de-50cc-b1b5-4e50f91cbaed",
-  "legacy_id": "STMT-NIGHT-ACTUALIZATION-FORK",
-  "label": "Some unpreceded moved POTENCY_1 has one of three alternatives in the same respect: no mover in act…",
   "flags": [
    "truncated"
   ]
@@ -78402,16 +77773,6 @@
   "legacy_id": "STMT-KLEIN-TURRI-INFINITIST-NECESSARY-CONDITIONS",
   "label": "The Klein–Turri enhancement account requires exclusion of target-presupposing reasons and rejects…",
   "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "af9f3ba5-b409-54f1-89b8-74266be0c671",
-  "legacy_id": "STMT-GENERATION-FROM-NIGHT-FALSE",
-  "label": "The Night cosmogony's bundle does not hold: no being in POTENCY_1 in a respect, to which no being…",
-  "flags": [
-   "ids-replaced",
    "truncated"
   ]
  },
@@ -81960,15 +81321,6 @@
  },
  {
   "kind": "statement",
-  "id": "3c0b7bb3-1526-55a9-b71e-0d5fb3148782",
-  "legacy_id": "STMT-POTENCY-IS-CAPACITY-UNDER-PRIVATION",
-  "label": "To be in POTENCY_1 to r is to be capable of r and deprived of r: ∀ x r, InPotency x r ↔ CanBe x r ∧…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "31ef93be-6f54-5245-82ae-c2e721d35130",
   "legacy_id": "STMT-TELEONOMY-ABIOTIC-CHEMICAL-PATTERN",
   "label": "Tompkins and colleagues report that diffusively coupled emulsion droplets of Belousov–Zhabotinsky…",
@@ -83381,24 +82733,6 @@
  },
  {
   "kind": "statement",
-  "id": "ebccb272-1275-5558-948a-4485504229a0",
-  "legacy_id": "STMT-SUCCESSION-REQUIRES-POTENCY",
-  "label": "Whatever is changed in any way is in some way in POTENCY_1, read for succession in a duration frame…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "010988b9-346a-5b81-8ad8-98a1c43debeb",
-  "legacy_id": "STMT-IDLE-POTENCY-POSTERIOR-TO-ACT",
-  "label": "Whatever is in POTENCY_1 in a respect and is not being moved in that respect is simply posterior to…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "d1258afa-b9f2-56e8-8ed0-7ae3512ac9d8",
   "legacy_id": "STMT-ACT-PRIOR-TO-POTENCY-IN-SUBSTANCE",
   "label": "Whatever is in POTENCY_1 in any respect has some being in act in that respect that is prior to it…",
@@ -83556,15 +82890,6 @@
   "id": "0434c90e-18e8-590a-bc84-25c6d8a452c3",
   "legacy_id": "STMT-CATHOLIC-CHURCH-PROPOSES-WHAT-C381-TAUGHT",
   "label": "Whatever the Council of Constantinople taught in its creed as revealed, the Catholic Church…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "a12e77b7-8e9b-5c34-a0ac-61108f0ad15b",
-  "legacy_id": "STMT-PHYSICAL-MOTION-REQUIRES-CAPACITY",
-  "label": "Whatever undergoes MOTION_2 in a physical respect is in POTENCY_1 for the terminus of that…",
   "flags": [
    "truncated"
   ]

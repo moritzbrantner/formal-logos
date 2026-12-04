@@ -6,13 +6,14 @@
   "lean_declaration": "TruthCore.Causality.MotionMapsBatch1.CreatureInPotencyToItsOperation",
   "definition_ids": [
     "c195d490-07ab-5cbc-82e9-d0d7c82abd2e",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "23e73af5-a0df-5838-9689-5899c37fdcda",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
   ],
   "disambiguation_ids": [
     "205a39c3-915d-5fe4-8076-a9ff91329e08",
-    "00e0d443-eb39-56a3-9179-9c8852ca4a2b"
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

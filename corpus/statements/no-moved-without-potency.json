@@ -1,15 +1,17 @@
 {
   "id": "6948dde0-64ef-550b-ae3c-d30b3e113986",
-  "label": "Negation of the Ash'arite rival moved without POTENCY_1 on the same MovedIn and InPotency: nothing…",
+  "label": "Negation of the Ash'arite rival moved without POTENCY_2 on the same MovedIn and InPotency binder",
   "legacy_id": "STMT-NO-MOVED-WITHOUT-POTENCY",
   "paraphrase": "Negation of the Ash'arite rival STMT-MOVED-WITHOUT-POTENCY on the same MovedIn and InPotency: nothing is moved in a respect without being in potency in it.",
   "lean_declaration": "TruthCore.Causality.AristotelianRivalRefutations.NoMovedWithoutPotency",
   "definition_ids": [
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
   ],
   "disambiguation_ids": [
-    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
-  ]
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
+  ],
+  "note": "Its InPotency binder is the generic one it shares with the rivals 86c76b02, c2307406 and 09501f9a; the refutes and alternative_to relations between them hold on that shared binder (POTENCY_2). Since #2350 class 3 the adopted Catholicism routes bind their moved premise to the adopted universal bc4051e9 (MovedOnlyAsInAdoptedPotency, POTENCY_1) instead, so this record links DEF-INDEPENDENT-POTENCY only (attempt a73c00e3). A POTENCY_2 countertuple does not bear on bc4051e9."
 }
