@@ -115,7 +115,7 @@ export function StrengthComparisons({ comparisons, showEmpty = false }: { compar
           <summary className="cursor-pointer">{definition.term}</summary><Link className="link-quiet text-xs" href={`/definitions/${definition.id}`}>{idOf(definition.id)}</Link>
           <p className="mt-2">{definition.definition}</p>{definition.note ? <p className="mt-2 text-[var(--muted)]">{definition.note}</p> : null}
         </details>)}
-        {comparison.disambiguations.map((disambiguation) => <details className="mt-3" key={disambiguation.id}><summary className="cursor-pointer">{disambiguation.term ?? disambiguation.id}</summary><Link className="link-quiet text-xs" href={`/definitions#${disambiguation.id}`}>{idOf(disambiguation.id)}</Link><p className="mt-2">{disambiguation.resolution}</p></details>)}
+        {comparison.disambiguations.map((disambiguation) => <details className="mt-3" key={disambiguation.id}><summary className="cursor-pointer">{disambiguation.term ?? disambiguation.id}</summary><Link className="link-quiet text-xs" href={`/disambiguations/${disambiguation.id}`}>{idOf(disambiguation.id)}</Link><p className="mt-2">{disambiguation.resolution}</p></details>)}
       </details>
       <div className="mt-5 text-sm leading-6" aria-label="Remaining comparison obligations">
         <h4 className="eyebrow">Remaining obligations</h4>

@@ -28,6 +28,6 @@ export function auditRecordHref(kind: string, id: string): string | undefined {
   if (kind === "statements") return `/statements/${id}`;
   if (kind === "results") return `/results/${id}`;
   if (kind === "definitions") return `/definitions/${id}`;
-  if (kind === "disambiguations") return `/definitions#${id}`;
+  if (kind === "disambiguations") return `/disambiguations/${id}`;
   if (kind === "claims") return `/claims/${id}`;
 }
