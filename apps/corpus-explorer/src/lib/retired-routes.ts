@@ -9,7 +9,17 @@ export type RetiredRouteTarget = {
   /** Whether the old page moved unchanged, so the 404 page may forward at once. */
   moved: boolean;
   label: string;
+  /**
+   * A record id the old view centred on. A graph node may be a statement or an
+   * inference junction, so it is resolved with `resolveRetiredNode` before linking.
+   */
+  nodeId?: string;
 };
+
+export const HOME_TARGET: RetiredRouteTarget = { href: "/", moved: false, label: "The Worldview Explorer" };
+
+/** Static file mapping each inference id to its output statement, loaded only by the 404 page. */
+export const INFERENCE_OUTPUTS_FILE = "/retired-data/inference-outputs.json";
 
 const RETIRED_PREFIXES = [
   "/graph", "/forest", "/tree", "/atlas", "/guide", "/state", "/next", "/progress",
@@ -31,10 +41,26 @@ export function retiredRouteTarget(pathname: string, search: string): RetiredRou
     const query = params.toString();
     return { href: "/answers/" + (query ? "?" + query : ""), moved: true, label: "Your answers" };
   }
-  // /tree?id=…, /graph?node=…|target=…|sel=…, /forest?sel=…|goal=…: the statement the old view centred on.
-  const statementId = ["id", "node", "target", "sel", "goal", "focus"].map((key) => params.get(key)).find((value) => value && UUID.test(value));
-  if (statementId) {
-    return { href: `/statements/${statementId}/`, moved: false, label: "The proposition this view was centred on" };
+  // /tree?id=…, /graph?node=…|target=…|sel=…, /forest?sel=…|goal=…: the record the old view centred on.
+  const nodeId = ["id", "node", "target", "sel", "goal", "focus"].map((key) => params.get(key)).find((value) => value && UUID.test(value));
+  return nodeId ? { ...HOME_TARGET, nodeId } : HOME_TARGET;
+}
+
+/**
+ * Link a retired view's centre: a statement to its page, an inference
+ * junction to the statement it outputs, anything else to the home page.
+ */
+export function resolveRetiredNode(
+  nodeId: string,
+  inferenceOutputs: Readonly<Record<string, string>>,
+  isStatement: (id: string) => boolean,
+): RetiredRouteTarget {
+  if (isStatement(nodeId)) {
+    return { href: `/statements/${nodeId}/`, moved: false, label: "The proposition this view was centred on" };
   }
-  return { href: "/", moved: false, label: "The Worldview Explorer" };
+  const output = inferenceOutputs[nodeId];
+  if (output && isStatement(output)) {
+    return { href: `/statements/${output}/`, moved: false, label: "The proposition this inference step concludes" };
+  }
+  return HOME_TARGET;
 }
