@@ -60,3 +60,47 @@ export function resultProjectionCorpus(corpus: Corpus, argument: CorpusArgument)
     verified_argument_ids: corpus.results.map((entry) => entry.argument_id).filter((id) => reachable.has(id)),
   };
 }
+
+/**
+ * The whole-corpus projection every large result page shares (#2364): one
+ * static file at `/argument-flow-data/corpus.json`, which the client restricts
+ * with `restrictProjection`. Before this, each result page carried its own
+ * transitive projection, about 1 GB of props in total across the result pages,
+ * written several times per page by the static export.
+ */
+const fullProjections = new WeakMap<Corpus, ArgumentProjectionCorpus>();
+
+export function fullProjectionCorpus(corpus: Corpus): ArgumentProjectionCorpus {
+  let projection = fullProjections.get(corpus);
+  if (!projection) {
+    projection = {
+      statements: corpus.statements.map(({ id, paraphrase }) => ({ id, paraphrase })),
+      inferences: corpus.inferences.map(({ id, input_statement_ids, output_statement_id, rule, meaning }) => ({
+        id, input_statement_ids, output_statement_id, rule, meaning,
+      })),
+      arguments: corpus.arguments.map(({ id, premise_statement_ids, conclusion_statement_id, inference_ids, meaning }) => ({
+        id, premise_statement_ids, conclusion_statement_id, inference_ids, meaning,
+      })),
+      verified_argument_ids: corpus.results.map((entry) => entry.argument_id),
+    };
+    fullProjections.set(corpus, projection);
+  }
+  return projection;
+}
+
+/**
+ * Projections up to this many bytes of JSON stay inline in their page, so most
+ * result pages render without a second request; larger ones load the shared file.
+ */
+export const INLINE_PROJECTION_BYTES = 32 * 1024;
+
+export type ResultProjectionProps =
+  | { kind: "inline"; corpus: ArgumentProjectionCorpus }
+  | { kind: "shared"; argumentCount: number };
+
+export function resultProjectionProps(corpus: Corpus, argument: CorpusArgument): ResultProjectionProps {
+  const projection = resultProjectionCorpus(corpus, argument);
+  return JSON.stringify(projection).length <= INLINE_PROJECTION_BYTES
+    ? { kind: "inline", corpus: projection }
+    : { kind: "shared", argumentCount: projection.arguments.length };
+}

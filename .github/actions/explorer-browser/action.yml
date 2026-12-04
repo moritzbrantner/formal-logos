@@ -62,6 +62,13 @@ runs:
         TRUTH_CORE_STRENGTH_REPORT: .cache/strength-comparisons.json
         TRUTH_CORE_REQUIRE_STRENGTH_REPORT: "true"
       run: bun run build
+    # The Pages build is the deployed artifact; GitHub Pages refuses one above 1 GB (#2364).
+    - name: Check the static export against its size budget
+      if: inputs.github-pages == 'true'
+      shell: bash
+      run: |
+        set -o pipefail
+        { echo '### Static export size'; echo '```text'; status=0; bun run --cwd apps/corpus-explorer export-budget 2>&1 || status=$?; echo '```'; exit $status; } | tee -a "$GITHUB_STEP_SUMMARY"
     - name: Test frontier in the browser
       shell: bash
       env:

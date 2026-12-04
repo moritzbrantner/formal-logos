@@ -39,6 +39,8 @@ export default async function DossierPage({ params }: { params: Promise<{ statem
     }];
   }).sort((a, b) => b.current.date.localeCompare(a.current.date) || a.current.attempt_id.localeCompare(b.current.attempt_id));
   const build = getBuildInfo();
+  // Routes that neither count this proposition nor use it directly are the same rows on every dossier (#2364).
+  const counted = dossier.route_contributions.filter((route) => route.open_leaf || route.direct_premise);
   return (
     <article className="max-w-5xl [overflow-wrap:anywhere]">
       <Link className="link-quiet text-sm" href={`/statements/${statementId}`}>← Statement and proof context</Link>
@@ -122,13 +124,14 @@ export default async function DossierPage({ params }: { params: Promise<{ statem
       <section className="record-section" aria-labelledby="dossier-routes">
         <h2 id="dossier-routes" className="eyebrow">Route contribution</h2>
         <p className="mt-3 text-sm text-[var(--muted)]">A counted open leaf contributes one distinct member to that route’s current premise set. This is not the cost reduction that would follow from proving it.</p>
-        <div className="mt-4 overflow-x-auto"><table className="w-full text-left text-sm">
+        <p className="mt-2 text-sm">{counted.length} of {dossier.route_contributions.length} routes concluding {nameOf(dossier.root)} count this proposition as an open leaf or use it as a direct premise{counted.length < dossier.route_contributions.length ? "; the others are omitted" : ""}.</p>
+        {counted.length ? <div className="mt-4 overflow-x-auto"><table className="w-full text-left text-sm">
           <caption className="sr-only">Open-leaf contribution to routes concluding {nameOf(dossier.root)}</caption>
           <thead><tr><th className="p-2">Route</th><th className="p-2">Open leaves</th><th className="p-2">Counted open leaf</th><th className="p-2">Direct premise</th></tr></thead>
-          <tbody>{dossier.route_contributions.map((route) => <tr className="border-t border-[var(--line)]" key={route.argument_id}>
+          <tbody>{counted.map((route) => <tr className="border-t border-[var(--line)]" key={route.argument_id}>
             <td className="p-2 font-mono text-xs break-all">{idOf(route.argument_id)}</td><td className="p-2">{route.cost}</td><td className="p-2">{route.open_leaf ? "Yes" : "No"}</td><td className="p-2">{route.direct_premise ? "Yes" : "No"}</td>
           </tr>)}</tbody>
-        </table></div>
+        </table></div> : null}
       </section>
       <DossierAttemptIndex attempts={dossier.attempts} />
     </article>
