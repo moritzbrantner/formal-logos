@@ -1,6 +1,6 @@
 {
   "id": "970be12e-6853-547f-8a05-ba5ca8ab932b",
-  "label": "Whenever an agent other than GOD_2 whose being GOD_2 causes moves…, from operation POTENCY_1",
+  "label": "Whenever an agent other than GOD_2 whose being GOD_2 causes moves…, from operation POTENCY_2",
   "legacy_id": "CREATURE-NEW-ACTUALITY-FROM-OPERATION-POTENCY",
   "argument_id": "56175b8f-6848-551c-9763-25003bef5adb",
   "challenge_module": "TruthCore.Results.Causality.MotionMapsBatch1.Challenge",

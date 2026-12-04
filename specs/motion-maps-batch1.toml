@@ -51,15 +51,15 @@ meaning = "The relevant-respect per se reading together with the scope bridge (a
 id = "STMT-CREATURE-ACTING-IS-NEW-ACTUALITY"
 lean = "CreatureActingIsNewActuality"
 paraphrase = "Whenever an agent other than God whose being God causes moves something, there is some respect in which that agent is in potency and that potency, as such, is being actualized. Analyst formulation, open."
-definitions = ["DEF-POTENCY", "DEF-ACTUALIZATION-QUA-POTENTIAL", "DEF-CAUSE-OF-PERFECTION", "DEF-GOD-AS-NAMED-IN-THE-SUMMA", "DEF-MOTION-AS-REDUCTION"]
-disambiguations = ["DISAMB-GOD", "DISAMB-CAUSE"]
+definitions = ["3ea2762f-1a85-5059-b4e7-d29f192b16b6", "04cbb76b-147d-5738-9897-0472fa0e0513", "211a6432-8b8f-53ed-85e3-75173bb15b24", "23e73af5-a0df-5838-9689-5899c37fdcda", "a7904c82-eef8-58e4-ac7c-0bb93374cb43"]
+disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "508617ab-cf24-5f3b-a387-64b3991359ec"]
 
 [[statement]]
 id = "STMT-CREATURE-IN-POTENCY-TO-ITS-OPERATION"
 lean = "CreatureInPotencyToItsOperation"
 paraphrase = "Whenever an agent other than God whose being God causes moves something, that moving is an operation of the agent in some respect of its own in which it is in potency (a creature is not its own operation). Analyst formulation, open."
-definitions = ["DEF-OPERATION-RESPECT", "DEF-POTENCY", "DEF-CAUSE-OF-PERFECTION", "DEF-GOD-AS-NAMED-IN-THE-SUMMA", "DEF-MOTION-AS-REDUCTION"]
-disambiguations = ["DISAMB-GOD", "DISAMB-CAUSE"]
+definitions = ["c195d490-07ab-5cbc-82e9-d0d7c82abd2e", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "211a6432-8b8f-53ed-85e3-75173bb15b24", "23e73af5-a0df-5838-9689-5899c37fdcda", "a7904c82-eef8-58e4-ac7c-0bb93374cb43"]
+disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "508617ab-cf24-5f3b-a387-64b3991359ec"]
 
 [[statement]]
 id = "STMT-ACTING-ACTUALIZES-OPERATION-POTENCY"
@@ -76,6 +76,8 @@ premises = ["STMT-CREATURE-ACTING-IS-NEW-ACTUALITY", "STMT-BEING-MOVED-IS-ACTUAL
 conclusion = "STMT-EVERY-CREATED-AGENT-ACTS-AS-APPLIED-TO-ACT-BY-GOD"
 rule = "right-to-left direction of the Physics III.1 biconditional applied to the new-actuality witness"
 meaning = "If whenever an agent other than God whose being God causes moves something it has a potency that is being actualized as such, and (Physics III.1) a being is being moved in a respect exactly when it is in potency in it and that potency is actualized as such, then every such agent that moves something is itself being moved in some respect (the formalized part of the q.105 a.5 reading). That its mover is God, and God's applying its powers, are not formalized here either. The map's NEW-PASSAGE-TO-ACT-IS-BEING-MOVED node is replaced by the existing Physics III.1 statement."
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "205a39c3-915d-5fe4-8076-a9ff91329e08", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"]
+definitions = ["04cbb76b-147d-5738-9897-0472fa0e0513", "211a6432-8b8f-53ed-85e3-75173bb15b24", "23e73af5-a0df-5838-9689-5899c37fdcda", "a7904c82-eef8-58e4-ac7c-0bb93374cb43", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
 
 [[argument]]
 id = "CREATURE-NEW-ACTUALITY-FROM-OPERATION-POTENCY"
@@ -84,6 +86,8 @@ premises = ["STMT-CREATURE-IN-POTENCY-TO-ITS-OPERATION", "STMT-ACTING-ACTUALIZES
 conclusion = "STMT-CREATURE-ACTING-IS-NEW-ACTUALITY"
 rule = "universal chaining through the operation respect"
 meaning = "If every created agent's moving is an operation in a respect in which the agent is in potency, and every agent's operation actualizes its potency in that respect as such, then whenever an agent other than God whose being God causes moves something, it has a potency being actualized as such. Both premises are open analyst formulations; omitting the second leaves the Aristotelian alternative (the agent in potency to its operation, motion only in the moved) as a finite countermodel."
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "205a39c3-915d-5fe4-8076-a9ff91329e08", "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"]
+definitions = ["04cbb76b-147d-5738-9897-0472fa0e0513", "211a6432-8b8f-53ed-85e3-75173bb15b24", "23e73af5-a0df-5838-9689-5899c37fdcda", "a7904c82-eef8-58e4-ac7c-0bb93374cb43", "c195d490-07ab-5cbc-82e9-d0d7c82abd2e", "3ea2762f-1a85-5059-b4e7-d29f192b16b6"]
 
 # --- Map 3: grades found in things -------------------------------------------
 

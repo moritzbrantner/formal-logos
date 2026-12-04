@@ -15,6 +15,7 @@ public import TruthCore.Results.Case.Catholicism.AdoptedPotency.FromPrimaViaWith
 public import TruthCore.Results.Case.Catholicism.AdoptedPotency.FromQuartaViaWithClassicalAttributes.Solution
 public import TruthCore.Results.Case.Catholicism.AdoptedPotency.FromQuartaViaWithoutTruthBridge.Solution
 public import TruthCore.Results.Case.Catholicism.AdoptedPotency.NecessaryClassicalGodCase.Solution
+public import TruthCore.Results.Case.Catholicism.AdoptedPotencySuccessors.Solution
 public import TruthCore.Results.Case.Catholicism.AncestralEsseAttributes.Solution
 public import TruthCore.Results.Case.Catholicism.AttributeHubConnections.Solution
 public import TruthCore.Results.Case.Catholicism.AttributesFromEsse.Solution

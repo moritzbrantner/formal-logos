@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Case.Catholicism.AdoptedPotencySuccessors.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.AdoptedPotencySuccessors.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Case.Catholicism.AdoptedPotencySuccessors.FromPrimaViaViaMaximeEns.catholicismFromPrimaViaViaMaximeEns"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}
