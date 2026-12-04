@@ -90,8 +90,12 @@
 //!
 //! Which senses a statement uses: the entry's senses its `definition_ids`
 //! link; with a fresh `corpus/sense-inclusions.json` record for its
-//! declaration, only those whose declaration the type states (`direct`),
-//! plus linked senses without a declaration (unknown, kept). Steps are the
+//! declaration, those whose declaration the type states (`direct`), the
+//! linked senses the checker's used-sense rule counts as used (#2362:
+//! reached, an untagged `Prop` binder, or a tag of the sense on the
+//! declaration or a definition it unfolds), and linked senses it cannot
+//! judge (no declaration, or outside the export's coverage: unknown, kept).
+//! A link the checker counts as a use is never proposed as an over-link. Steps are the
 //! argument's inference records (inputs and assumptions to output); an
 //! argument without them is one step from its premises and commitments to
 //! its conclusion.
@@ -123,8 +127,13 @@ fn list<'a>(record: &'a Obj, key: &str) -> Vec<&'a str> {
 }
 
 /// The Lean facts the triage reads besides the records.
-#[derive(Debug, Default)]
+#[derive(Default)]
 pub struct LeanFacts {
+    /// The checker's sense index with the fresh inclusion data: the used-sense
+    /// rule (owner decision 2026-12-03, #2362) is read from it
+    /// ([`super::SenseIndex::unreached`]), so a link the checker counts as a
+    /// use is never proposed for removal.
+    pub(crate) index: super::SenseIndex,
     /// Statement declaration -> (direct, positive) sense declarations its
     /// type states (fresh entries of `corpus/sense-inclusions.json`).
     pub records: HashMap<String, (HashSet<String>, HashSet<String>)>,
@@ -134,8 +143,9 @@ pub struct LeanFacts {
     /// Declaration -> the theorem proving it by a definitional term.
     pub definitional: BTreeMap<String, String>,
     /// Statement declaration -> the project declarations its type unfolds
-    /// (the export's `unfolded`): the inventory a definition's vocabulary is
-    /// matched against.
+    /// (the export's `unfolded`) and the sense constants it states or
+    /// reaches (`direct`, `reached`): the inventory a definition's vocabulary
+    /// is matched against.
     pub unfolded: HashMap<String, HashSet<String>>,
     /// Statement declaration -> the sense declarations the export looked
     /// for (`candidate_records`: senses of disambiguations with at least
@@ -158,7 +168,18 @@ impl LeanFacts {
                 data.records
                     .into_iter()
                     .filter(|(name, _)| loaded.records.contains_key(name))
-                    .map(|(name, record)| (name, record.unfolded.into_iter().collect()))
+                    .map(|(name, record)| {
+                        // The export's `unfolded` stops at sense constants:
+                        // the ones the type states or reaches belong to the
+                        // inventory too.
+                        let inventory = record
+                            .unfolded
+                            .into_iter()
+                            .chain(record.direct)
+                            .chain(record.reached)
+                            .collect();
+                        (name, inventory)
+                    })
                     .collect()
             })
             .unwrap_or_default();
@@ -172,12 +193,15 @@ impl LeanFacts {
                 )
             })
             .collect();
+        let (index, _) = super::sense_index(disambiguations.iter().copied())?
+            .with_inclusions(root, &disambiguations)?;
         Ok(Self {
             records: loaded
                 .records
                 .into_iter()
                 .map(|(name, reach)| (name, (reach.direct, reach.positive)))
                 .collect(),
+            index,
             includes: loaded.edges,
             definitional: definitional_declarations(&root.join("TruthCore")),
             unfolded,
@@ -896,9 +920,12 @@ impl<'a> Context<'a> {
 
     /// The entry senses a statement uses: its links, or, when the export has
     /// a fresh record for its declaration, the senses its type states plus
-    /// the linked senses it cannot judge (no declaration, or a declaration
-    /// outside the export's coverage for this record: unknown, kept). The flag says
-    /// whether Lean data was used.
+    /// the linked senses the used-sense rule counts as used (#2362: reached,
+    /// an untagged `Prop` binder, or a tag of the sense on the declaration or
+    /// a definition it unfolds; [`super::SenseIndex::unreached`]) and those
+    /// it cannot judge (no declaration, or a declaration outside the export's
+    /// coverage for this record: unknown, kept). The flag says whether Lean
+    /// data was used.
     fn used(&self, statement: &Obj, entry: &BTreeSet<String>) -> (BTreeSet<String>, bool) {
         let linked = self.linked(statement, entry);
         let declaration = text(statement, "lean_declaration");
@@ -910,12 +937,14 @@ impl<'a> Context<'a> {
             .senses_stated(direct, entry)
             .into_iter()
             .chain(linked.into_iter().filter(|sense| {
-                // Unknown, kept: no declaration, or outside what the export
-                // looked for (its `direct` is no inventory there).
-                self.senses[sense]
-                    .declaration
-                    .as_ref()
-                    .is_none_or(|d| !covered.is_some_and(|covered| covered.contains(d)))
+                // Used under the checker's rule (#2362): never an over-link.
+                !self.facts.index.unreached(sense, Some(declaration))
+                    // Unknown, kept: no declaration, or outside what the
+                    // export looked for (its `direct` is no inventory there).
+                    || self.senses[sense]
+                        .declaration
+                        .as_ref()
+                        .is_none_or(|d| !covered.is_some_and(|covered| covered.contains(d)))
             }))
             .collect();
         (used, true)
@@ -2136,6 +2165,14 @@ mod tests {
             Some(LOGICAL_PREMISES[0]),
         );
         statement(&root, "s-under", &["def-t1"], Some("TruthCore.Fix.under"));
+        // Both links reached through a sense constant, neither stated
+        // directly (ACTUAL-FULL-FUSION-WITHOUT-NECESSITY under SUM_AND_FUSION).
+        statement(
+            &root,
+            "s-reached",
+            &["def-t1", "def-t2"],
+            Some("TruthCore.Fix.reached"),
+        );
         statement(&root, "s-apple", &["def-apple"], None);
         statement(&root, "s-pear", &["def-pear"], None);
         argument(&root, "arg-tests", "Fixture control", &[], "s-12");
@@ -2173,6 +2210,7 @@ mod tests {
         linked["definition_ids"] = json!(["def-t2"]);
         put(&root, "arguments", linked);
         argument(&root, "arg-over", "Over-link", &["s-1"], "s-over");
+        argument(&root, "arg-reached", "Reached links", &[], "s-reached");
         argument(&root, "arg-compound", "Compound", &["s-apple"], "s-pear");
         argument(&root, "arg-bridge", "Bridge", &["s-1", "s-bridge"], "s-2");
         argument(
@@ -2207,6 +2245,7 @@ mod tests {
             "arg-tests-premised",
             "arg-link",
             "arg-over",
+            "arg-reached",
             "arg-bridge",
             "arg-rfl",
             "arg-lem",
@@ -2286,7 +2325,55 @@ mod tests {
             &mut scanned,
         );
         facts.definitional = scanned;
+        facts
+            .records
+            .insert("TruthCore.Fix.reached".into(), (set(&[]), set(&[])));
+        facts
+            .coverage
+            .insert("TruthCore.Fix.reached".into(), set(&[T1_DECL, T2_DECL]));
+        index_facts(&mut facts, &corpus);
+        facts
+            .index
+            .record_reach
+            .get_mut("TruthCore.Fix.reached")
+            .unwrap()
+            .reached = set(&[T1_DECL, T2_DECL]);
         (Root(root), corpus, allowlist, facts)
+    }
+
+    /// The checker's index for the fixture: each record reaches exactly what
+    /// it states (`direct`), with no binders and no tags, unless a test says
+    /// otherwise.
+    fn index_facts(facts: &mut LeanFacts, corpus: &Corpus) {
+        let disambiguations = corpus.entries("disambiguations");
+        let mut index = crate::senses::sense_index(disambiguations.iter().copied()).unwrap();
+        for disambiguation in &disambiguations {
+            for sense in disambiguation.fields["senses"]
+                .as_array()
+                .into_iter()
+                .flatten()
+            {
+                index.declarations.insert(
+                    sense["id"].as_str().unwrap().to_owned(),
+                    sense["lean_declaration"].as_str().unwrap().to_owned(),
+                );
+            }
+        }
+        for (declaration, (direct, positive)) in &facts.records {
+            let mut unfolded = facts.unfolded.get(declaration).cloned().unwrap_or_default();
+            unfolded.insert(declaration.clone());
+            index.record_reach.insert(
+                declaration.clone(),
+                crate::senses::inclusions::Reach {
+                    direct: direct.clone(),
+                    positive: positive.clone(),
+                    reached: direct.clone(),
+                    binders: HashSet::new(),
+                    unfolded,
+                },
+            );
+        }
+        facts.index = index;
     }
 
     fn proposal<'t>(triage: &'t Triage, argument: &str) -> &'t Proposal {
@@ -2354,7 +2441,38 @@ mod tests {
                 .any(|e| e.starts_with("under-link: statement s-under"))
         );
         assert_eq!(result.terms[0].term, "T");
-        assert_eq!(result.terms[0].uses, 13);
+        assert_eq!(result.terms[0].uses, 14);
+    }
+
+    #[test]
+    fn links_the_used_sense_rule_counts_are_never_over_links() {
+        // Both senses reached (not stated directly): both are used under the
+        // checker's rule (#2362), so no link is proposed for removal.
+        let (_root, corpus, allowlist, facts) = fixture("reached");
+        let result = triage(&corpus, &allowlist, &facts);
+        let p = proposal(&result, "arg-reached");
+        assert!(!["f", "m"].contains(&p.class), "{p:?}");
+        assert!(
+            !p.evidence.iter().any(|e| e.starts_with("over-link")),
+            "{:?}",
+            p.evidence
+        );
+        // An untagged Prop binder keeps every link used too.
+        let (_root, corpus, allowlist, mut facts) = fixture("binder");
+        facts
+            .index
+            .record_reach
+            .get_mut("TruthCore.Fix.over")
+            .unwrap()
+            .binders
+            .insert("P".into());
+        let result = triage(&corpus, &allowlist, &facts);
+        assert_ne!(proposal(&result, "arg-over").class, "f");
+        // Without data in the index, every link is a use.
+        let (_root, corpus, allowlist, mut facts) = fixture("nodata");
+        facts.index.record_reach.remove("TruthCore.Fix.over");
+        let result = triage(&corpus, &allowlist, &facts);
+        assert_ne!(proposal(&result, "arg-over").class, "f");
     }
 
     #[test]
