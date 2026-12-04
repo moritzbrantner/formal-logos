@@ -138,8 +138,9 @@ pub struct LeanFacts {
     /// matched against.
     pub unfolded: HashMap<String, HashSet<String>>,
     /// Statement declaration -> the sense declarations the export looked
-    /// for (`candidate_records`: senses of disambiguations of which a
-    /// statement with this declaration links two). A linked sense outside
+    /// for (`candidate_records`: senses of disambiguations with at least
+    /// two declared senses, one of which a statement with this declaration
+    /// links). A linked sense outside
     /// this coverage is unknown, never absent.
     pub coverage: HashMap<String, HashSet<String>>,
     /// Stale entries of the export, ignored.
@@ -172,7 +173,11 @@ impl LeanFacts {
             })
             .collect();
         Ok(Self {
-            records: loaded.records,
+            records: loaded
+                .records
+                .into_iter()
+                .map(|(name, reach)| (name, (reach.direct, reach.positive)))
+                .collect(),
             includes: loaded.edges,
             definitional: definitional_declarations(&root.join("TruthCore")),
             unfolded,
