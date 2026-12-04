@@ -1,0 +1,21 @@
+{
+  "id": "6beb0498-f4d3-48ea-a0df-469bc1d33f0d",
+  "label": "On moved things independent POTENCY_2 implies adopted POTENCY_1",
+  "paraphrase": "Analyst formulation (attribution deferred): whatever is being moved in a respect and is in independent potency (POTENCY_2) in it is in adopted potency (POTENCY_1) in it, capable of it and not in act in it. One direction, moved tuples only: the relation that the weak analysis d93acdf0 carries between the two senses.",
+  "lean_declaration": "TruthCore.Causality.PotencySenseBridges.MovedIndependentPotencyIsAdopted",
+  "definition_ids": [
+    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
+  ],
+  "disambiguation_ids": [
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
+  ],
+  "connection_plan": {
+    "target_statement_id": "4be9a4ac-699a-5adc-88d4-bbd958fa1576",
+    "missing_bridge": "This relation is what the sense bridge through d93acdf0 carries between POTENCY_1 and POTENCY_2 in d5acffad, which derives the moved/not-potent countertuple 86c76b02, the recorded alternative to 4be9a4ac. The frozen theorem binds AnalysisOnMoved itself, so this statement is cited by the bridge rather than used as a premise.",
+    "blocker": "Using it as a premise would need a new Challenge binding MovedIndependentPotencyIsAdopted in place of AnalysisOnMoved, which is not proposed."
+  }
+}

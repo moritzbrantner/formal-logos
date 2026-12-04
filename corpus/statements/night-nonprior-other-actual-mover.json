@@ -1,13 +1,13 @@
 {
   "id": "21cb6474-f926-5db0-83b7-985db2521593",
-  "label": "Some unpreceded moved POTENCY_1 has a distinct mover in act in its respect that is not…",
+  "label": "Some unpreceded moved POTENCY_2 has a distinct mover in act in its respect that is not…",
   "legacy_id": "STMT-NIGHT-NONPRIOR-OTHER-ACTUAL-MOVER",
   "paraphrase": "Some unpreceded moved potency has a distinct mover in act in its respect that is not simply prior to it. The moved being, its potency, its unprecededness and the respect belong to the same witness. No temporal-priority claim is made.",
   "lean_declaration": "TruthCore.Alternatives.NightActualizationFork.NightNonpriorOtherActualMover",
   "definition_ids": [
     "4b8fac5c-91f0-5e82-b095-9f4e96d1d6a9",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "e13e749b-d266-5f18-bc50-59b340444c1f",
@@ -17,6 +17,7 @@
     "be54be36-3ce8-53f9-8168-50d1114e6c76",
     "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
     "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
-    "aa925dce-cf10-535e-a9ef-a5a0f00a677f"
+    "aa925dce-cf10-535e-a9ef-a5a0f00a677f",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

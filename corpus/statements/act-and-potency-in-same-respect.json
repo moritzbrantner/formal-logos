@@ -1,15 +1,17 @@
 {
   "id": "3ea60632-887d-53ff-88a3-b92596d15b8d",
-  "label": "Rival: something is in act and in POTENCY_1 in the same respect, motivated by Scotus' defence of…",
+  "label": "Rival: something is in act and in POTENCY_2 in the same respect, motivated by Scotus' defence of…",
   "legacy_id": "STMT-ACT-AND-POTENCY-IN-SAME-RESPECT",
   "paraphrase": "Rival: something is in act and in potency in the same respect, motivated by Scotus' defence of self-motion (attribution waits for a witness): a self-mover would be virtually in act and formally in potency to the same perfection.",
   "lean_declaration": "TruthCore.Alternatives.ActPotencyRegress.InActAndPotencyInSameRespectReading",
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
   ],
   "disambiguation_ids": [
-    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
-  ]
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
+  ],
+  "note": "Sense (#2350): the InPotency binder is the independently supplied potency predicate (POTENCY_2, DEF-INDEPENDENT-POTENCY), as the Lean type takes it. Read with the adopted DEF-POTENCY (POTENCY_1) and the same InAct, the rival would be false by definition (AdoptedPotency.NonOverlap), so that reading would not state the Scotist position. Under POTENCY_2 the rival is satisfiable (AristotelianRivalRefutations.Control.Certificate) and its refutation needs a substantive premise: see REL-NO-ACT-AND-POTENCY-IN-SAME-RESPECT-FROM-ANALYSIS-REFUTES."
 }

@@ -1,13 +1,17 @@
 {
   "id": "c85e8ef5-3dc4-502d-90f8-da1429e33fd8",
-  "label": "A being is in POTENCY_1 in a respect exactly when it is able to be so and is not actually so, as…",
+  "label": "A being is in POTENCY_2 in a respect exactly when it is able to be so and is not actually so, as…",
   "legacy_id": "STMT-POTENCY-IS-UNACTUALIZED-CAPACITY",
   "paraphrase": "A being is in potency in a respect exactly when it is able to be so and is not actually so, as the knower who is not contemplating but is able to is potentially contemplating.",
   "lean_declaration": "TruthCore.Greek.Aristotle.Metaphysics.PotencyIsUnactualizedCapacityReading",
   "definition_ids": [
     "9f874532-f37e-590b-bec9-a9affb2762ac",
-    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "00ab0133-e353-5a2e-a231-b24a5c85107a",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "disambiguation_ids": [
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

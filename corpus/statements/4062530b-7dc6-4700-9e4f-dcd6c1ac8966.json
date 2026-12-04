@@ -1,0 +1,20 @@
+{
+  "id": "4062530b-7dc6-4700-9e4f-dcd6c1ac8966",
+  "label": "Independent POTENCY_2 coincides with adopted POTENCY_1 at every being and respect",
+  "paraphrase": "Analyst formulation (attribution deferred): for the supplied predicates, a being is in independent potency (POTENCY_2) in a respect exactly when it is in adopted potency (POTENCY_1) there, that is, capable of it and not in act in it. The explicit relation that the Metaphysics IX.6 analysis c85e8ef5 carries between the two senses; it fails wherever something is in independent potency while in act.",
+  "lean_declaration": "TruthCore.Causality.PotencySenseBridges.IndependentPotencyIsAdopted",
+  "definition_ids": [
+    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "disambiguation_ids": [
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
+  ],
+  "connection_plan": {
+    "target_statement_id": "c85e8ef5-3dc4-502d-90f8-da1429e33fd8",
+    "missing_bridge": "This relation is what the sense_bridges through c85e8ef5 carry between POTENCY_2 and POTENCY_1 in the root-path arguments ac0ca8ad, 63a8deb7, 08333363, c97c86f5, 349e0d34, 804d2c83 and 87950cb5. Those frozen theorems bind the Θ.6 analysis itself, so this statement is cited by their bridges rather than used as a premise.",
+    "blocker": "Using it as a premise would need new Challenges that bind IndependentPotencyIsAdopted in place of the Θ.6 analysis, superseding verified root-path arguments, which is not proposed: c85e8ef5 already enters those routes."
+  }
+}
