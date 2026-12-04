@@ -24,11 +24,11 @@ paraphrase = "OPEN meaning-postulate candidate, analyst formulation, attribution
 definitions = ["d0b06beb-e8cb-5cb8-af2f-bc7f8cc004b2"]
 
 [[statement]]
-id = "Two distinct beings each move the other, each mover in act and each moved in POTENCY_1"
+id = "Two distinct beings each move the other, each mover in act and each moved in POTENCY_2"
 lean = "ReciprocalCrossRespectMoving"
 paraphrase = "OPEN analyst observation premise, unattributed: there are beings y and x with y ≠ x and respects r and r' such that y is in act in r, x is in potency in r and y moves x in r, and x is in act in r', y is in potency in r' and x moves y in r'. Moving is MOTION_1, reduction from potency to act; InAct and InPotency are the prima via's shared predicates. Candidate instances: two people each telling the other something the other did not know; mutual heating or pushing of two bodies in contact, where the mover is acted on in turn (Physics III.2, 202a3-7, cited as orientation only; no claim is recorded). The Lean type does not require r ≠ r' and does not say that either moving is per se ordered. Not established here: the PR registers it so that the reciprocity incompatibility has an explicit member, not a hidden case."
-definitions = ["a7904c82-eef8-58e4-ac7c-0bb93374cb43", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "9f874532-f37e-590b-bec9-a9affb2762ac", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
-disambiguations = ["a59fd0ac-f276-528d-8dc3-c3eddd331ac7", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+definitions = ["a7904c82-eef8-58e4-ac7c-0bb93374cb43", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
+disambiguations = ["a59fd0ac-f276-528d-8dc3-c3eddd331ac7", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "508617ab-cf24-5f3b-a387-64b3991359ec"]
 
 [[statement]]
 id = "Every edge of the studied causal history is a per se ordered efficient-cause link"
@@ -57,7 +57,7 @@ meaning = "Under adopted POTENCY_1 (InPotency x r := CanBe x r ∧ ¬ InAct x r)
 id = "Logical falsity, from reciprocal cross-respect moving and respect-free simple priority"
 theorem = "reciprocityIncompatible"
 comparator_theorems = ["reciprocityControls"]
-premises = ["6ca87431-3383-58f6-9322-a1f0e8f0396b", "7ad36aca-d55e-5b66-92fa-30749333df4f", "32d77f18-a9c2-5486-b51c-a24f32863af4", "Two distinct beings each move the other, each mover in act and each moved in POTENCY_1"]
+premises = ["6ca87431-3383-58f6-9322-a1f0e8f0396b", "7ad36aca-d55e-5b66-92fa-30749333df4f", "32d77f18-a9c2-5486-b51c-a24f32863af4", "Two distinct beings each move the other, each mover in act and each moved in POTENCY_2"]
 conclusion = "STMT-CONFIGURATION-FALSE"
 axioms = []
 rule = "Apply priority from actual moving to each direction of the case, compose by transitivity, contradict irreflexivity"
@@ -66,7 +66,7 @@ meaning = "With one respect-free PriorSimply: the case gives y ≠ x, y in act i
 [[argument]]
 id = "Logical falsity, from reciprocal moving and priority requiring nonmutual dependence"
 theorem = "reciprocityIncompatibleViaDependence"
-premises = ["6ca87431-3383-58f6-9322-a1f0e8f0396b", "47aff057-35ef-5418-930b-fef72e1104d2", "Two distinct beings each move the other, each mover in act and each moved in POTENCY_1"]
+premises = ["6ca87431-3383-58f6-9322-a1f0e8f0396b", "47aff057-35ef-5418-930b-fef72e1104d2", "Two distinct beings each move the other, each mover in act and each moved in POTENCY_2"]
 conclusion = "STMT-CONFIGURATION-FALSE"
 axioms = []
 rule = "Apply priority from actual moving to both directions of the case and the dependence bridge to both priorities"

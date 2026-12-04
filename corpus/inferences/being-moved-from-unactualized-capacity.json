@@ -8,7 +8,7 @@
   ],
   "output_statement_id": "0628359b-4a71-5c67-a84b-0fd80104aceb",
   "rule": "Biconditional chaining through a middle term",
-  "meaning": "Being moved is the actualization of an unactualized capacity (OPEN), and potency is unactualized capacity (Metaphysics IX.6 reading, stated); hence being moved is the actualization of a potency, the Physics III.1 reading. Middle term: unactualized capacity. Composes with POTENCY-IS-UNACTUALIZED-CAPACITY-FROM-PRIVATION.",
+  "meaning": "Being moved is the actualization of an unactualized capacity (OPEN), and potency is unactualized capacity (Metaphysics IX.6 reading, stated); hence being moved is the actualization of a potency, the Physics III.1 reading. Middle term: unactualized capacity. Composes with POTENCY-IS-UNACTUALIZED-CAPACITY-FROM-PRIVATION. Sense bridge: c85e8ef5 states the adopted definiens CanBe ∧ ¬ InAct inline, so the explicit POTENCY_1/POTENCY_2 relation it carries is derived from it alone in result af247887-8050-42b3-b743-75f2e690090e (IndependentPotencyIsAdopted; docs/corpus-model.md, weak form).",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

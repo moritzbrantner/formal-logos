@@ -1,11 +1,11 @@
 {
   "id": "a0f739f2-7ac0-5aa2-a81c-57c61bb0799e",
-  "label": "Negation of the Scotist rival act and… refutes Rival: something is in act and in POTENCY_1…",
+  "label": "Negation of the Scotist rival act and… refutes Rival: something is in act and in POTENCY_2…",
   "legacy_id": "REL-NO-ACT-AND-POTENCY-IN-SAME-RESPECT-FROM-ANALYSIS-REFUTES",
   "subject_kind": "argument",
   "subject_id": "ac0ca8ad-47ea-5cb6-b114-9b668a60baca",
   "predicate": "refutes",
   "object_kind": "statement",
   "object_id": "3ea60632-887d-53ff-88a3-b92596d15b8d",
-  "note": "Checked conditional contradiction on the same predicates. Its premise, an Aristotelian analysis, is open, so it does not count for closure; it records that the rival must reject that analysis."
+  "note": "Checked conditional contradiction on the same predicates. Its premise, an Aristotelian analysis, is open, so it does not count for closure; it records that the rival must reject that analysis. Reassessed under POTENCY_2 (#2350): the rival now has its own content, and this refutation is the only recorded one. It rests on the Metaphysics IX.6 analysis c85e8ef5 alone, read as the bridge from independent potency to unactualized capacity. That analysis is open. Its other derivation, 804d2c83 from 3c0b7bb3 and 7c3da33e, re-presents the same assumption rather than adding an independent one: given 7c3da33e, 3c0b7bb3 is equivalent to Θ.6, and 3c0b7bb3 and 7c3da33e are each derived only from c85e8ef5 and the other (87950cb5, 53dedf84). The two may still be held on their own merits, but the only recorded independent entry, 2b18703b (Physics I.8, 191b13-17), states that identifying potency with capacity under privation is the analyst's, not the passage's. Θ.6 also bites against the Scotist only if InAct covers virtual act; DISAMB-IN-ACT records that IX.6 states 'not actually r' of formal act, and its source claim 4eb6f90c supports only that formal reading. The Prima Via non-simultaneity premise c6d6379b, the rival's recorded alternative, closes only through the same open leaf. The refutation is therefore conditional: the Scotist rejects exactly this analysis, read with an InAct that covers virtual act (DISAMB-IN-ACT)."
 }

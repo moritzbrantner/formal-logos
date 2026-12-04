@@ -1,6 +1,6 @@
 {
   "id": "53dedf84-8edd-4853-8325-b56b0defdcb6",
-  "label": "Privation on capable subjects from the two POTENCY_1 analyses",
+  "label": "Privation on capable subjects from the two POTENCY_2 analyses",
   "premise_statement_ids": [
     "c85e8ef5-3dc4-502d-90f8-da1429e33fd8",
     "3c0b7bb3-1526-55a9-b71e-0d5fb3148782"
@@ -13,6 +13,7 @@
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "00ab0133-e353-5a2e-a231-b24a5c85107a",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "9f874532-f37e-590b-bec9-a9affb2762ac",
     "f605c9a9-f05c-52cf-a56f-c1ccd4cd45bc",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
@@ -24,6 +25,13 @@
     {
       "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
       "from": "5252f7f4-95a7-42f3-a420-23770702a0f4",
+      "to": "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
+      "statement_id": "c85e8ef5-3dc4-502d-90f8-da1429e33fd8",
+      "role": "premise"
+    },
+    {
+      "term": "POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED",
+      "from": "d0b17a2e-febf-45e8-9b9e-11a75b2ccbc6",
       "to": "02e3f1d0-4ba1-498f-b34d-40bdd348d8c4",
       "statement_id": "c85e8ef5-3dc4-502d-90f8-da1429e33fd8",
       "role": "premise"
