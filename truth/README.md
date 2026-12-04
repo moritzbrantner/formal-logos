@@ -1523,6 +1523,14 @@ reader other commands reuse (sense → tagged parameters, parameter → senses,
 declaration → tags); `truth check` runs `parameter_tags::validate`. An
 untagged parameter is unknown.
 
+`truth senses neutral [--json]` lists the `neutral_parameters` markers of the
+disambiguations (#2352: a binder that expresses no sense of the record's term,
+with its reason) and, for each unbridged mixing, the untagged and unmarked
+`Prop`-valued binders that alone keep an unreached linked sense used: the
+candidates to read and then tag or mark (never inferred). `truth check` runs
+`parameter_tags::validate_neutral`; `truth senses ratchet` lists each marker
+added since its base with the allowlist entries it clears.
+
 `truth senses inclusions [--write]` runs `scripts/SenseInclusions.lean` after
 `lake build` and regenerates `corpus/sense-inclusions.json`: for each sense
 declaration, the other sense declarations of its disambiguation that its value
