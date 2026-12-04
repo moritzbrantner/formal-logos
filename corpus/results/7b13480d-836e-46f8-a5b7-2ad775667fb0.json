@@ -1,0 +1,11 @@
+{
+  "id": "7b13480d-836e-46f8-a5b7-2ad775667fb0",
+  "label": "Reduced naming for GOD_2, from the full description at GOD_4, GOD_4 is GOD_2",
+  "argument_id": "b58d32c5-daca-469a-a8de-45bbfe3f7bfa",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MaximeEnsSummaGod.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MaximeEnsSummaGod.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MaximeEnsSummaGod.reducedDescriptionSuffices",
+  "comparator_config": "results/7b13480d-836e-46f8-a5b7-2ad775667fb0/comparator.json",
+  "status": "solution-present",
+  "description": "Thin composition, not an independent derivation: the fuller naming premise 1ec205ed read at Signature.IsGod (GOD_4), as every root route reads and fills it, and the open identification 3273cc64 (whatever is GOD_4 is GOD_2) give the naming premise at the Summa's God (fullNamingAtSummaGod); the frozen result 'The reduced nominal description…, from Nothing has actuality except insofar as it… and 4 more' [2dc44ef4] (TruthCore.Results.Aquinas.SummaTheologiae.ReducedDescriptionSuffices.reducedDescriptionSuffices) then proves the same conclusion at that God. The frozen result applies 1ec205ed at its conclusion's free God parameter (GOD_2) while the statement's record reads it at GOD_4; this result states the GOD_4 to GOD_2 passage as its own premise (#2239). God is a free parameter: with God taken as IsGod the identification holds trivially and the result says what the frozen one says at IsGod, so the gain is an explicit, separately assessable premise, not extra warrant."
+}

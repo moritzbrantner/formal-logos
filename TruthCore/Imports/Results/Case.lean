@@ -46,6 +46,7 @@ public import TruthCore.Results.Case.Catholicism.GoedelDeadEndExclusion.Solution
 public import TruthCore.Results.Case.Catholicism.ImmanentOrigins.Solution
 public import TruthCore.Results.Case.Catholicism.MaximalBeingCauseExclusion.Solution
 public import TruthCore.Results.Case.Catholicism.MaximeEnsIsGodStrength.Solution
+public import TruthCore.Results.Case.Catholicism.MaximeEnsSummaGod.Solution
 public import TruthCore.Results.Case.Catholicism.MaximumFirstByPriorCause.Solution
 public import TruthCore.Results.Case.Catholicism.MoreInBeingReroute.Solution
 public import TruthCore.Results.Case.Catholicism.MoreInBeingRerouteB.Solution

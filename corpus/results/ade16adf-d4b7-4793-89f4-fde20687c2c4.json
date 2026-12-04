@@ -1,0 +1,11 @@
+{
+  "id": "ade16adf-d4b7-4793-89f4-fde20687c2c4",
+  "label": "Maxime ens is GOD_2, via full description identity at GOD_4, GOD_4 is GOD_2",
+  "argument_id": "da7e834e-b4ef-4940-aab1-f490117b3679",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.MaximeEnsSummaGod.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.MaximeEnsSummaGod.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.MaximeEnsSummaGod.maximeEnsIsGodViaFullDescriptionIdentity",
+  "comparator_config": "results/ade16adf-d4b7-4793-89f4-fde20687c2c4/comparator.json",
+  "status": "solution-present",
+  "description": "Thin composition, not an independent derivation: the fuller naming premise 1ec205ed read at Signature.IsGod (GOD_4), as every root route reads and fills it, and the open identification 3273cc64 (whatever is GOD_4 is GOD_2) give the naming premise at the Summa's God (fullNamingAtSummaGod); the frozen result 'Whatever is maximal in being is GOD_2, in the sense in which ST I…, via full description identity' [7be49bc0] (TruthCore.Results.Aquinas.SummaTheologiae.MaximeEnsIsGodViaFullDescriptionIdentity.maximeEnsIsGodViaFullDescription) then proves the same conclusion at that God. The frozen result applies 1ec205ed at its conclusion's free God parameter (GOD_2) while the statement's record reads it at GOD_4; this result states the GOD_4 to GOD_2 passage as its own premise (#2239). God is a free parameter: with God taken as IsGod the identification holds trivially and the result says what the frozen one says at IsGod, so the gain is an explicit, separately assessable premise, not extra warrant."
+}
