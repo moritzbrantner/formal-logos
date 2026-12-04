@@ -808,7 +808,9 @@ fn argument_signature(argument: &Record) -> (String, String, BTreeSet<String>, B
 /// A successor inherits its predecessor's placement standing (owner decision
 /// 2026-12-03, #2350): a new result of an argument that supersedes others
 /// (#2342) is backlog, not judged, when every argument it supersedes had
-/// verified results at the base and all of them were unplaced there.
+/// verified results at the base and all of them were unplaced there; a
+/// predecessor itself superseding others within the same diff is followed
+/// back to the base.
 /// Supersession never creates placement debt and never hides it: a
 /// successor of a result placed at the base, or of one that is new since the
 /// base (itself gated), is judged like any new result.
@@ -967,10 +969,13 @@ pub fn gate(
 }
 
 /// The head arguments whose new results inherit backlog standing from the
-/// arguments they supersede ([`gate`]): each maps to its predecessors, every
-/// one of which had verified results at the base, all unplaced. A
-/// predecessor absent at the base (new, or already superseded there) or
-/// with a placed result there leaves its successor judged.
+/// arguments they supersede ([`gate`]), each mapped to the base arguments
+/// its standing comes from. A predecessor absent at the base is followed
+/// back through its own predecessors (a chain superseded within one diff), so
+/// a successor inherits when every chain ends in base arguments that had
+/// verified results there, all unplaced. A chain reaching a base argument
+/// with a placed result, or an argument new since the base that supersedes
+/// nothing (itself gated), leaves the successor judged.
 fn inherited_backlog(
     head: &Corpus,
     base_records: &Records<'_>,
@@ -983,27 +988,49 @@ fn inherited_backlog(
             .or_default()
             .push(placement.state);
     }
-    let mut predecessors: BTreeMap<String, Vec<String>> = BTreeMap::new();
+    let mut predecessors: BTreeMap<&str, Vec<&str>> = BTreeMap::new();
     for argument in head.records("arguments") {
         if let Some(by) = crate::supersession::superseded_by(argument) {
             predecessors
-                .entry(by.to_owned())
+                .entry(by)
                 .or_default()
-                .push(text(argument, "id").to_owned());
+                .push(text(argument, "id"));
         }
     }
+    // The base arguments `argument`'s standing comes from, when all of them
+    // were unplaced there; `None` when any chain ends elsewhere.
+    fn base_backlog<'a>(
+        argument: &'a str,
+        base_states: &HashMap<&str, Vec<&str>>,
+        predecessors: &BTreeMap<&'a str, Vec<&'a str>>,
+        seen: &mut BTreeSet<&'a str>,
+    ) -> Option<BTreeSet<&'a str>> {
+        if let Some(states) = base_states.get(argument) {
+            return (!states.is_empty() && states.iter().all(|state| *state == UNPLACED))
+                .then(|| BTreeSet::from([argument]));
+        }
+        if !seen.insert(argument) {
+            return None;
+        }
+        let olds = predecessors.get(argument)?;
+        let mut sources = BTreeSet::new();
+        for old in olds {
+            sources.extend(base_backlog(old, base_states, predecessors, seen)?);
+        }
+        Some(sources)
+    }
     predecessors
-        .into_iter()
-        .filter(|(_, olds)| {
-            olds.iter().all(|old| {
-                base_states.get(old.as_str()).is_some_and(|states| {
-                    !states.is_empty() && states.iter().all(|state| *state == UNPLACED)
-                })
-            })
-        })
-        .map(|(successor, mut olds)| {
-            olds.sort();
-            (successor, olds)
+        .iter()
+        .filter_map(|(successor, olds)| {
+            let mut sources = BTreeSet::new();
+            for old in olds {
+                let mut seen = BTreeSet::from([*successor]);
+                sources.extend(base_backlog(old, &base_states, &predecessors, &mut seen)?);
+            }
+            Some((
+                (*successor).to_owned(),
+                sources.into_iter().map(str::to_owned).collect(),
+            ))
         })
         .collect()
 }
@@ -3260,6 +3287,38 @@ mod tests {
             offending(&run_gate(&head.0, &base.0)),
             [("SUCC-NEW".to_owned(), "new".to_owned())]
         );
+        // A chain within one diff (MODAL-B, backlog, superseded by MID,
+        // superseded by END) is followed back: END inherits MODAL-B's standing.
+        let chained = copy(&base.0);
+        successor(&chained.0, "MID", &["N"], "Q");
+        successor(&chained.0, "END", &["N"], "Q");
+        supersede(&chained.0, "MODAL-B", "MID");
+        supersede(&chained.0, "MID", "END");
+        let report = run_gate(&chained.0, &base.0);
+        assert_eq!(report["passed"], true, "{}", format_gate(&report));
+        let end = report["backlog"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .find(|entry| entry["result_id"] == "END")
+            .unwrap();
+        assert_eq!(end["inherited_from"], json!(["MODAL-B"]));
+        // The same chain from a placed base argument stays judged.
+        let chained = copy(&base.0);
+        successor(&chained.0, "MID", &["P"], "C");
+        successor(&chained.0, "END", &["P"], "Y");
+        write(
+            &chained.0,
+            "corpus/statements/Y.json",
+            &json!({"id": "Y", "paraphrase": "y"}).to_string(),
+        );
+        supersede(&chained.0, "CAUSE-A", "MID");
+        supersede(&chained.0, "MID", "END");
+        assert_eq!(
+            offending(&run_gate(&chained.0, &base.0)),
+            [("END".to_owned(), "new".to_owned())]
+        );
+
         // Mixed predecessors (one backlog, one gated) leave the successor gated.
         successor(&head.0, "SUCC-NEW", &["N"], "Q");
         supersede(&head.0, "MODAL-B", "SUCC-NEW");
