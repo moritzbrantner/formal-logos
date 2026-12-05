@@ -551,6 +551,8 @@ class Corpus:
                 key=lambda record: record.get("id", ""))
         for record in self._disambiguations:
             for sense in record.get("senses", []):
+                if "retired" in sense:
+                    continue
                 for entry in sense.get("lean_parameters") or []:
                     if entry.get("declaration") not in wanted:
                         continue
@@ -562,6 +564,26 @@ class Corpus:
                     if row not in rows:
                         rows.append(row)
         return rows
+
+    def projection_senses(self, premise_declarations) -> list[list[str]]:
+        """Authored sense declarations for the premise binders (as in `truth discover`)."""
+        wanted = {key for _, _, key in self.lean_tags(premise_declarations) if "|" not in key}
+        if not wanted:
+            return []
+        by_declaration: dict[tuple[str, str], set[str]] = {}
+        for record in self._disambiguations:
+            term = record.get("term_label")
+            if not term:
+                continue
+            for sense in record.get("senses", []):
+                declaration = sense.get("lean_declaration")
+                if declaration and "retired" not in sense:
+                    by_declaration.setdefault((declaration, term), set()).add(sense["id"])
+        return [
+            [declaration, term, sense]
+            for (declaration, term), senses in sorted(by_declaration.items()) if wanted & senses
+            for sense in sorted(senses)
+        ]
 
 
 SOLVER_INPUTS = ("corpus", "TruthCore", "scripts/Discover.lean", "scripts/DiscoverRepair.lean",
@@ -609,6 +631,8 @@ def solver_key(goal: dict, corpus: Corpus) -> str:
                "target": decls[0], "premises": sorted(decls[1:]),
                "heartbeats": goal["heartbeats"], "strict": goal.get("strict_domains", False),
                "tags": corpus.lean_tags(decls), "probe": prelude_digest(lean_root(corpus))}
+    if projections := corpus.projection_senses(decls[1:]):
+        payload["projection_senses"] = projections
     return hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()[:16]
 
 
@@ -1027,8 +1051,11 @@ def lean_string(text: str) -> str:
 def command_line(label: str, goal: dict, corpus: Corpus) -> str:
     target = corpus.declaration(goal["target"])
     premises = [corpus.declaration(p) for p in goal["premises"]]
-    config = json.dumps({"tags": corpus.lean_tags([target, *premises]), "bridges": False,
-                         "strict_domains": goal.get("strict_domains", False)})
+    options = {"tags": corpus.lean_tags([target, *premises]), "bridges": False,
+               "strict_domains": goal.get("strict_domains", False)}
+    if projections := corpus.projection_senses(premises):
+        options["projection_senses"] = projections
+    config = json.dumps(options)
     if goal["command"] == "countermodel":
         return (f"#discover_countermodel {lean_string(label)} {goal['heartbeats']} "
                 f"{lean_string(config)} {target} from {' '.join(premises)}")
@@ -1165,13 +1192,21 @@ def assess(raw: dict, goal: dict, corpus: Corpus, senses: bool = True) -> dict:
                 "notes": ["no proof within the budget; unresolved, not refuted"]}
     premises = goal["premises"]
     minimal = [premises[i] for i in raw.get("minimal", []) if i < len(premises)]
+    projection = raw.get("projection") or None
     if raw.get("literal_negation"):
         return {"status": "rejected-literal-negation", "minimal": minimal,
                 "notes": ["P/¬P core: not support, not an incompatibility"]}
     if raw.get("vacuous"):
         core = [premises[i] for i in raw.get("vacuous_core") or [] if i < len(premises)]
-        return {"status": "incompatibility", "core": core,
-                "notes": ["the premises prove False: an incompatibility, never support"]}
+        out = {"status": "incompatibility", "core": core,
+               "notes": ["the premises prove False: an incompatibility, never support"]}
+        if isinstance(projection, dict):
+            out["projection"] = projection
+            if raw.get("projection_unused"):
+                out["status"] = "rejected-projection-unused"
+            elif projection.get("ambiguous"):
+                out["status"] = "rejected-projection-ambiguous"
+        return out
     # The minimized proof's axioms, as the engine reads them (`outcome["proof"]`);
     # the full proof may use more.
     axioms = (raw.get("proof") or closed).get("axioms") or []
@@ -1201,7 +1236,6 @@ def assess(raw: dict, goal: dict, corpus: Corpus, senses: bool = True) -> dict:
         out["by_name"] = raw["domain_identified_by_name"]
         return out
     # The engine's projection filters (docs/discover.md, step 4).
-    projection = raw.get("projection") or None
     if raw.get("projection_unused"):
         out["status"] = "rejected-projection-unused"
         out["projection"] = projection
@@ -1211,8 +1245,9 @@ def assess(raw: dict, goal: dict, corpus: Corpus, senses: bool = True) -> dict:
         if projection.get("ambiguous"):
             out["status"] = "rejected-projection-ambiguous"
             return out
+        role = "premise" if projection.get("direction") == "premise_to_target" else "target"
         out["notes"].append(f"closed only with {projection.get('binder')} bound to "
-                            f"{projection.get('bound_to')}: a specialization of the target")
+                            f"{projection.get('bound_to')}: a specialization of the {role}")
     if raw.get("probe"):
         out["status"] = "rejected-transcription"
         return out

@@ -506,6 +506,7 @@ pub fn selected_targets(report: &Value, selector: &str) -> Result<Vec<String>, S
 pub struct SenseTags {
     pub tags: Vec<parameter_tags::ParameterTag>,
     pub bridges: Vec<Value>,
+    projection_senses: BTreeMap<(String, String), BTreeSet<String>>,
 }
 
 /// Whether a tag names its whole binder (no fixed argument).
@@ -541,18 +542,36 @@ impl SenseTags {
         Self {
             tags: tags.all().to_vec(),
             bridges,
+            projection_senses: BTreeMap::new(),
         }
     }
 
     pub fn new(corpus: &Corpus) -> Result<Self, String> {
         let tags = parameter_tags::ParameterTags::from_corpus(corpus)?;
-        Ok(Self::from_parts(
+        let mut result = Self::from_parts(
             &tags,
             corpus
                 .records("arguments")
                 .into_iter()
                 .filter(|argument| !supersession::is_superseded(argument)),
-        ))
+        );
+        for record in corpus.entries("disambiguations") {
+            let Some(term) = record.fields.get("term_label").and_then(Value::as_str) else {
+                continue;
+            };
+            for sense in crate::senses::active_senses(&record.fields) {
+                if let (Some(declaration), Some(id)) =
+                    (sense["lean_declaration"].as_str(), sense["id"].as_str())
+                {
+                    result
+                        .projection_senses
+                        .entry((declaration.to_owned(), term.to_owned()))
+                        .or_default()
+                        .insert(id.to_owned());
+                }
+            }
+        }
+        Ok(result)
     }
 
     /// `[declaration, binder, key]` for the binding policy of
@@ -567,6 +586,29 @@ impl SenseTags {
                     t.parameter.parameter.clone(),
                     tag_key(t),
                 ]
+            })
+            .collect()
+    }
+
+    /// Authored sense declarations that might match a whole premise binder.
+    /// Lean checks whether each name is a direct projection used by the target.
+    /// Send every reading of a matching term for that name so a conflict is visible.
+    fn projection_senses_for(&self, declarations: &[&str]) -> Vec<[&str; 3]> {
+        let premise_senses: BTreeSet<&String> = self
+            .tags
+            .iter()
+            .filter(|tag| {
+                declarations.contains(&tag.parameter.declaration.as_str()) && whole_binder(tag)
+            })
+            .map(|tag| &tag.sense_id)
+            .collect();
+        self.projection_senses
+            .iter()
+            .filter(|(_, senses)| senses.iter().any(|id| premise_senses.contains(id)))
+            .flat_map(|((name, term), senses)| {
+                senses
+                    .iter()
+                    .map(|id| [name.as_str(), term.as_str(), id.as_str()])
             })
             .collect()
     }
@@ -1022,6 +1064,11 @@ pub fn command_line(
     let mut config = json!({"tags": tags.for_declarations(&declarations), "bridges": bridges});
     if bind_by_name {
         config["bind_by_name"] = json!(true);
+    } else {
+        let projection_senses = tags.projection_senses_for(&declarations[..trial.premises.len()]);
+        if !projection_senses.is_empty() {
+            config["projection_senses"] = json!(projection_senses);
+        }
     }
     let premises: Vec<&str> = trial
         .premises
@@ -1464,11 +1511,22 @@ pub fn domain_flag(outcome: &Value) -> Option<String> {
 }
 
 /// The projection binding choice the goal was closed under, if any
-/// (`scripts/Discover.lean`, projection binding, #1819): the target binder was
-/// replaced by a field of a premise's structure binder. Always reported.
+/// (`scripts/Discover.lean`, projection binding). Always reported.
 pub fn projection_flag(outcome: &Value) -> Option<String> {
     let choice = outcome["projection"].as_object()?;
     let field = |k: &str| choice.get(k).and_then(Value::as_str).unwrap_or_default();
+    if field("direction") == "premise_to_target" {
+        return Some(format!(
+            concat!(
+                "binding of premise binder {} to the target projection {} ({}) ",
+                "specializes the premise under the shared authored sense {}"
+            ),
+            field("binder"),
+            field("bound_to"),
+            field("projection_declaration"),
+            field("sense")
+        ));
+    }
     Some(format!(
         "binding choice: the target binder {} is bound to the projection {} (field {} of {}); \
          the theorem is a specialization of the target to the projection, not the target over \
@@ -1508,13 +1566,18 @@ pub fn projection_filters(outcome: &Value) -> Vec<(String, String)> {
         ));
     }
     if outcome["projection_unused"].as_bool() == Some(true) {
-        out.push((
-            "projection_unused".to_owned(),
+        let detail = if choice["direction"] == "premise_to_target" {
+            format!(
+                "minimization dropped the premise whose binder {} was projected",
+                choice["binder"].as_str().unwrap_or_default()
+            )
+        } else {
             format!(
                 "minimization dropped the premise that introduced {}: the derivation does not use the structure it projects",
                 choice["structure_binder"].as_str().unwrap_or_default()
-            ),
-        ));
+            )
+        };
+        out.push(("projection_unused".to_owned(), detail));
     }
     if out.is_empty() {
         out.push(("projection_binding".to_owned(), detail));

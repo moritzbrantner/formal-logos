@@ -326,7 +326,70 @@ class DiscoverBindingTest(unittest.TestCase):
         self.assertIsNone(useless["closed"])
         self.assertEqual([c["bound_to"] for c in useless["projections_tried"]], [f"{wrong}.b.val"])
 
-    def test_predicate_binders_are_never_bound_to_a_field(self):
+    def test_reverse_projection_requires_unique_authored_whole_predicates_and_matching_types(self):
+        target_module = "TruthCore.DiscoverFixtureTarget"
+        premise_module = "TruthCore.DiscoverFixturePremise"
+        premise = f"{premise_module}.ReversePremise"
+        target_field = f"{target_module}.FixedSig.IsGod"
+        whole = [[premise, "R", "god"]]
+        fields = [[target_field, "GOD", "god"]]
+
+        def trial(label, target="ReverseTarget", tags=whole, projections=fields, extra="", source=premise):
+            config = lean_string(json.dumps({"tags": tags, "projection_senses": projections}))
+            return f'#discover "{label}" 20000 "" {config} {target_module}.{target} from {source} {extra}'
+
+        dependent = f"{premise_module}.ReverseDependent"
+        outcomes = run([
+            trial("matched", projections=fields + [[target_field, "OTHER", "other"]]),
+            trial("no-field-tag", projections=[]),
+            trial("untagged-premise", tags=[]),
+            trial("conflicting-field-tag", projections=fields + [[target_field, "GOD", "another"]]),
+            trial("different-sense", projections=[[target_field, "GOD", "another"]]),
+            trial("partial-binder", tags=[[premise, "R", "god|true"]]),
+            trial("extra-partial-tag", tags=whole + [[premise, "R", "other|true"]]),
+            trial("unused-field", projections=[[f"{target_module}.FixedSig.Rose", "GOD", "god"]]),
+            trial("shared-binder", extra=f"{premise_module}.ReverseExtra"),
+            trial("ambiguous", "ReverseAmbiguous"),
+            trial("dependent-carrier", "AboutGod",
+                  projections=[[f"{target_module}.Sig.IsGod", "GOD", "god"]]),
+            trial("dependent-binder", source=dependent, tags=[[dependent, "R", "god"]]),
+            trial("partial-field", "ReverseApplied",
+                  projections=[[f"{target_module}.FixedSig.ByMode", "GOD", "god"]]),
+        ])
+        matched = outcomes.pop("matched")
+        self.assertIsNotNone(matched["proof"])
+        self.assertLessEqual(set(matched["proof"]["axioms"]), {"propext", "Classical.choice", "Quot.sound"})
+        self.assertEqual(matched["minimal"], [0])
+        self.assertEqual(matched["projection"]["direction"], "premise_to_target")
+        self.assertEqual(matched["projection"]["projection_declaration"], target_field)
+        self.assertEqual(matched["projection"]["sense"], "god")
+        self.assertEqual(matched["projection"]["binder"], f"{premise}.R")
+        self.assertEqual(
+            [b["from"] for b in matched["binders"] if b.get("bound_to")], [f"{premise}.R"]
+        )
+        self.assertIn(target_field, matched["signature"])
+        self.assertNotIn("(R :", matched["signature"])
+        check(f"set_option maxHeartbeats 100000 in\ntheorem discovered {matched['signature']} := by\n"
+              f"  delta {' '.join(matched['unfold'])} at *\n  duper [*]\n")
+        for label, outcome in outcomes.items():
+            with self.subTest(label=label):
+                self.assertIsNone(outcome["closed"])
+                self.assertEqual(outcome["projections_tried"], [])
+        self.assertEqual(
+            {c["reason"] for c in outcomes["ambiguous"]["reverse_projections_refused"]},
+            {"ambiguous"},
+        )
+        for label in ("dependent-carrier", "partial-field"):
+            self.assertEqual(
+                [c["reason"] for c in outcomes[label]["reverse_projections_refused"]],
+                ["type_mismatch"],
+            )
+        self.assertEqual(
+            [c["reason"] for c in outcomes["dependent-binder"]["reverse_projections_refused"]],
+            ["dependent_binder"],
+        )
+
+    def test_target_predicate_binders_are_never_bound_to_a_premise_field(self):
         target = "TruthCore.DiscoverFixtureTarget.PredTarget"
         premise = "TruthCore.DiscoverFixtureTarget.PredPremise"
         outcome = run([f'#discover "pred" 20000 "" "{{}}" {target} from {premise}'])["pred"]
