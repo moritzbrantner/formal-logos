@@ -978,13 +978,15 @@ route (`693522aa`). It uses one selected existence claim and a finite model.
 The interpretation and application below are analyst formulations, with
 attribution deferred. [Group 7 attempt](../../corpus/attempts/e641ca1d-d06b-461a-8270-c9030fa4fc29.json)
 
-`DivineVeracitySelectedExistence1732.selectedExemplar` applies the #1873 effect-knowledge
-fixture to its actual `CAUSE_2` effect `false` at world `true`. The same
-bearer `true` is the fixture's source and is assigned GOD_4 and the
-classical field by the assertion signature. The #1873 output is about the
-effect, with its own correctness assignment. That fixture interprets both
-apprehension and grounding by `sourceTakesUp`. The selected
-interpretation maps that output index to the content *the effect exists*.
+`selectedExemplar` applies the #1873 effect-knowledge result to the fixture's
+actual `CAUSE_2` effect `false` at world `true`. The same
+bearer `true` is the fixture's source and is assigned GOD_4 by the assertion
+signature, whose classical field is stipulated as `True`. From that field
+alone the model has no rule connecting intellectual perfection to judgment.
+The #1873 output is about the effect, with its own correctness assignment.
+That fixture interprets both apprehension and grounding by `sourceTakesUp`.
+The selected interpretation maps that output index to the content
+*the effect exists*.
 `existenceContentTruth` checks this interpretation against the shared
 frame's existence predicate at both worlds, separately from #1873's
 `Correct` assignment. The effect exists at world `true` and is absent
@@ -1001,11 +1003,11 @@ existence proposition for this same effect at the same world. Its assertion
 field never queries the content profile. `representsSelectedAssertion`
 matches that assertion by the fixed content and disquotes through the
 existence calibration. Both profiles represent the same assertion, and
-that assertion is true and lies in the same domain. The first assents to
-the asserted content, so sincerity and scoped accuracy hold. The second
-assents to the false countercontent and
-does not assent to the asserted content, so both fail. The domain includes
-the countercontent, and the second profile has an actual assent. The
+that assertion is true and lies in the same domain. The first assents only
+to the asserted content, so sincerity and scoped accuracy hold. The second
+assents to the false countercontent and does not assent to the asserted
+content, so both conditions fail together. The domain includes the
+countercontent, and the second profile has an actual assent. The
 legacy belief and knowledge fields are unused. The second assignment
 separates the typed apprehension and assent relations. It would fail a
 reading of the apprehension relation that already entails assent to the
@@ -1023,8 +1025,13 @@ matched profiles have equal truth and representation, so both assignments
 have the same standing on those criteria. The profile with false assent
 identifies an inferential gap under the stipulated assignments. The burden
 on the positive route is to defend actual uptake of this existence proposition
-and transfer from such uptake to actual assent by the same bearer. The
-corresponding burden on a rival is to defend propositional apprehension
+and transfer from such uptake to actual assent to that proposition by the
+same bearer. The test addresses this selected judgment. A global bridge
+would also require assent to the fixture's self-content, which the positive
+profile leaves unassented. `ApprehensionAssented` (`b30a3b5a`) is the legacy
+bridge to `V.Believes` for a `Prop`. This application needs a judgment
+bridge to `Attitudes.Assents` for the selected individuated content.
+The corresponding burden on a rival is to defend propositional apprehension
 without assent under the same standard of intellectual perfection. The
 #2057 re-presentation finding below still applies to an unpinned assent
 calibration. Independent identification of the operation, content and
