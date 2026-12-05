@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "f243decd-163b-4cab-a78d-827ab973f19f",
-  "note": "In the fixed history-level source and target predicates of the control, moving one extra history adds a target outcome that the map never reaches from the guaranteeing source cell. Availability, source guarantee, pointwise covariance and forward coverage hold together with failure of an available covering target and loss of guarantee. The positive assignment keeps the local coverage while failing it at a different pair."
+  "note": "In the fixed history-level source and target predicates of the control, moving one extra history adds a member of the target cell that the source-cell map misses and on which the target predicate is false. Availability, source guarantee, pointwise covariance and forward coverage hold together with failure of an available covering target and loss of guarantee. The positive assignment keeps the local coverage while failing it at a different pair."
 }

@@ -918,7 +918,8 @@ therefore can supply an existential realization while giving no
 guarantee, and the same condition applies to an operation chosen for
 reasons. The direct capacity account additionally needs the premise
 that the possibility of choosing and guaranteeing an outcome is
-grounded in the actor's productive contribution. A guarantee can arise
+grounded in the actor's ability to initiate a process that produces the
+outcome. An available productive exercise can remain unexercised. A guarantee can arise
 from what is already settled, as `STIT.necessary_cstit` shows.
 
 `accessibleWorldOfEnsure` reuses `GivingChoice.Admissible` to obtain
