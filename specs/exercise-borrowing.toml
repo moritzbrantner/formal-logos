@@ -44,7 +44,7 @@ conclusion = "Matched exercise-borrowing omission controls"
 senses = { NECESSARY = "NECESSARY_2" }
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Matched one-world interpretations and PLG rank obstruction"
-meaning = "Fix an occurring token, its bearer and world, the selected edge, the act priority and its source label. A strict singleton full sequent yields strict contribution; rank labels with the exercise below existence to exclude the reverse weak edge. A weak partial sequent in the opposite direction yields the export and borrowing; reversing the rank excludes strict contribution. In each presentation the omitted sequent also certifies consistency."
+meaning = "Fix an occurring token, its bearer and world, the selected edge, the act priority and its source label. A strict singleton full sequent yields strict contribution; rank labels with the exercise below existence to exclude the reverse weak edge. A weak partial sequent in the opposite direction yields the export and borrowing; reversing the rank excludes strict contribution. The rank obstruction supplies a nonderivable sequent and therefore witnesses consistency in each presentation."
 
 [[relation]]
 id = "The exercise controls test the selected source's borrowing"
@@ -72,7 +72,7 @@ senses = { NECESSARY = "NECESSARY_2" }
 axioms = []
 rule = "Select the same exercise, extract the bearer fact's weak partial ground by PLG subsumption, and transport along the witness equalities"
 meaning = "The source-coverage premise gives an occurring exercise for the specified self-edge. Some derivable weak full ground of that exercise includes the bearer's positive existence. Subsumption makes that member a weak partial ground of the exercise, which gives the return to the selected source. This route to e25ee66e needs no separate premise on the mixed priority relation."
-description = "Conditional route to the borrowing half from an independently specified full account of the selected exercise. It neither supplies such an account nor derives the separate strict contribution premise used by 88cd2e74."
+description = "Conditional route to the borrowing half from a separately assumed derivable weak full ground of the selected exercise. Its antecedents may include the exercise label itself or enabling inputs. The return is weak partial ground. The separate strict-contribution premise used by 88cd2e74 remains open."
 
 [[statement]]
 id = "A strict full essential ground coexists with a separate borrowing exercise"

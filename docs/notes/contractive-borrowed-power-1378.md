@@ -979,22 +979,25 @@ world. The interpretation requires fidelity of that label to the exercise.
   (`04120185`). A full ground of the exercise may include the bearer's
   existence among several members. Weak-full subsumption supplies the
   partial return. This route needs no mixed priority assumptions. The
-  premise supplies the full-ground description independently. It is
-  stated at exercise level so that the same account can apply when the
-  exercise is used outside the self-edge argument. The application here
-  needs it only for the acts matched by `0f2d357f` at selected self-edges.
-  Passing from those cases to every occurring exercise at its bearer's
-  world of existence would require further warrant.
+  premise assumes a derivable weak full ground. Its antecedents can
+  include the exercise label itself or enabling inputs. Subsumption yields
+  weak partial ground, leaving any independent complete explanation of the
+  exercise open. The premise is stated at exercise level for reuse outside
+  the self-edge argument. The application here needs it only for the acts
+  matched by `0f2d357f` at selected self-edges.
 
-**Provisional assessment.** For an exercise individuated as the very action
-of an already actual bearer, the source-match condition has a rationale.
-An actual transition of a running counter, for example, involves that
-counter's presence and its current state, together with a trigger. The
-example motivates checking for a bearer fact within a joint account of the
-exercise. It leaves open whether the bare existence fact partly grounds the
-transition or merely enables it. A process-first account can instead take the
-ongoing process to constitute the bearer and its activity together. A proof
-about bearer-priority leaves that difference open.
+**Provisional assessment.** Once an act is identified as the very operation
+of a bearer, its performance as that operation requires the bearer's being
+available. A running counter's transition illustrates this dependence. The
+mechanism requires the identified counter to be present in its current state
+and a trigger. That supports the availability premise for the preidentified
+act, while leaving its positive existence fact's role as partial ground or
+enabler open. It gives no evidence that the act supplies the bearer's
+existence. On the recorded process-first account an organized exercise and
+its bearer can be constituted together. Process individuation gives that
+account its foothold, since replacing the organizing activity can change
+which individual persists. This leaves its application to the exact bearer
+and activity at issue open. [Bearer-priority comparison](unique-feedback-explanation-311.md#provisional-judgments-at-the-fixed-token-scope)
 
 A strict, autonomous essence fact remains a candidate on a bearer-projected
 account of reasons. The formal control `f6c30939` selects the essential
@@ -1007,14 +1010,20 @@ presentation allows the two descriptions to coexist. Its fact labels
 supply no reason that this intrinsic explanation applies to a real bearer
 or that the selected present-support relation admits it.
 
-The result gives an exact conditional application of the productive reading.
-The present-source relation in `Profile` supplies only a parameter, so
-coverage of real self-edges by an already actual bearer's exercise remains
-open. For the priority route, the separate weak-ground export needs a reason.
-For the full-ground route, a faithfully specified account needs to include
-the bearer's positive existence among its grounds. Both routes still need
-the consistency and strict-contribution premises of `88cd2e74`. Reassess
-after identifying a case that distinguishes constitutive involvement of the
-same bearer actuality from enabling or process-first constitution, then test
-its applicability to present existential supply.
+The application needs a faithful map that tracks the actual occurrence, the
+identity of the source fact and the same bearer's existence in the same
+respect as the explanandum. `SelectedSourceExercise` encodes token matching
+and label equality. Occurrence is a supplied predicate and the label map
+needs semantic warrant. The premise contains no production field or label
+injectivity requirement. `SelfEdgeSourceStrict` supplies the separate
+formal strict partial ground. A productive reading of that ground needs
+positive evidence that the very exercise identified as the source supplies
+the bearer's positive existence. The available example supplies no such
+evidence. The priority route still needs a reason to export weak partial
+ground and the full-ground route still needs a faithful grounding account
+with bearer existence among its members. Using either return to derive the
+ban through `88cd2e74` additionally requires PLG consistency and strict
+contribution. Reassess when a case discriminates constitutive
+involvement of the same bearer actuality from enabling or process-first
+constitution, then test its applicability to present existential supply.
 [Research attempt](../../corpus/attempts/d1648565-cc83-4900-b50e-415bd35b9b4f.json).

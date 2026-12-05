@@ -4,7 +4,7 @@
   "input_statement_ids": [],
   "output_statement_id": "3675d621-600e-41d4-9772-99cf710a0194",
   "rule": "Matched one-world interpretations and PLG rank obstruction",
-  "meaning": "Fix an occurring token, its bearer and world, the selected edge, the act priority and its source label. A strict singleton full sequent yields strict contribution; rank labels with the exercise below existence to exclude the reverse weak edge. A weak partial sequent in the opposite direction yields the export and borrowing; reversing the rank excludes strict contribution. In each presentation the omitted sequent also certifies consistency.",
+  "meaning": "Fix an occurring token, its bearer and world, the selected edge, the act priority and its source label. A strict singleton full sequent yields strict contribution; rank labels with the exercise below existence to exclude the reverse weak edge. A weak partial sequent in the opposite direction yields the export and borrowing; reversing the rank excludes strict contribution. The rank obstruction supplies a nonderivable sequent and therefore witnesses consistency in each presentation.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

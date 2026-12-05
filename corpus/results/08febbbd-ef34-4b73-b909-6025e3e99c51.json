@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Causality.ExerciseBorrowing.controls",
   "comparator_config": "results/08febbbd-ef34-4b73-b909-6025e3e99c51/comparator.json",
   "status": "solution-present",
-  "description": "Fix an occurring token, its bearer and world, the selected edge, the act priority and its source label. A strict singleton full sequent yields strict contribution; rank labels with the exercise below existence to exclude the reverse weak edge. A weak partial sequent in the opposite direction yields the export and borrowing; reversing the rank excludes strict contribution. In each presentation the omitted sequent also certifies consistency."
+  "description": "Fix an occurring token, its bearer and world, the selected edge, the act priority and its source label. A strict singleton full sequent yields strict contribution; rank labels with the exercise below existence to exclude the reverse weak edge. A weak partial sequent in the opposite direction yields the export and borrowing; reversing the rank excludes strict contribution. The rank obstruction supplies a nonderivable sequent and therefore witnesses consistency in each presentation."
 }
