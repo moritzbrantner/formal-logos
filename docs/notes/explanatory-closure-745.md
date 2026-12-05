@@ -411,3 +411,51 @@ the receiving region needs some token of the region supplied without
 consuming any region token. The helpers stay unregistered: no corpus
 proposition, result registration, Comparator certificate or frontier change
 is claimed for them. [Attempt](../../corpus/attempts/9126a7a1-b64a-4ce0-8a14-273882243384.json).
+
+### Exercise provenance and the writer's existence (#1724, 2026-12-05)
+
+Fix the second writer in the [shared-socket experiment](de-ente-esse-source-1628.md#what-can-a-finite-audit-establish-about-this-recipients-first-giver)
+at its send. The first writer had already exited. The receiver matched a fresh
+payload and the second writer's PID to the kernel credentials of that datagram.
+The second writer held the inherited sending endpoint and got the payload
+through its own input pipe. This traces a particular exercised transmission
+and identifies the process that performed it. The shared endpoint explains how
+either writer could send. The payload input is needed for sending *that datum*;
+its availability answers a different question from what made the writer be
+actual. The recorded launch is a concrete candidate for the writer's origin
+as an operating-system process. The sender PID lets us trace the exercise to
+that launch without settling what continues or confers the writer's very
+existence through the send. Interpreting that actuality in the q3a4 relation
+still needs a criterion of concrete bearer identity and a mapping from the
+candidate origin or conserver to an actual esse cause.
+[Experiment](../../Scratch/q44-borrowed-supply/sender_identity.py)
+
+The first two proposed accounts retain a required input from the receiving
+region in every sufficient alternative. The globally admitted account can
+instead propose a constitutive explanation of the same writer's actuality.
+
+| Proposed account | Reuse and outstanding burden |
+| --- | --- |
+| Every offered alternative uses some input from the receiving region, with no legitimate stop there | `noFullSupplyInCut` excludes inductive supply if these claims cover all admitted existence alternatives and an exercise requires its own bearer. The same test applies to a chain and to a cycle. The trace of one actual send identifies neither the writer's existential suppliers nor a closed receiving region. The [regress package](../../corpus/results/REGRESS-SCHEMA-PACKAGE.json) keeps causal, explanatory and justificatory transfers conditional on their respective bridges. |
+| A genuine external contribution joins the writer's already available actuality in every offered account | The [joint-power control](../../corpus/results/DERIVATIVE-JOINT-POWER-CERTIFICATE.json) has an intrinsic source in every exercised group and still lacks derivative contributor supply, since every group requires another borrowed input. In the experiment the parent provides the input and inherited endpoint, and the second writer sends. That combination delivers the fresh datagram even with the first writer gone. The successful exercise still consumes the actuality of the second writer. A sufficient account of that existence that uses only independently available inputs would change the cut premise. |
+| The whole arrangement obtains and thereby explains the writer | The [global feedback control](../../corpus/results/UNIQUE-FEEDBACK-CONTROL.json) establishes uniqueness of one Boolean solution. The all-on scenario of the joint-power control can likewise be selected without derivative supply. Neither supplies evidence that global admission constitutes the concrete writer's existence. The strongest rival specifies organization that makes the writer an actual process, with criteria for its individuation and for when that organization is realized. It could explain its existence as a process given the realization of the machine. To answer the wider existential question it must account for the relevant realizing activity's actuality. The source account owes the same warrant for its proposed source's productive availability. |
+
+**Boundary.** In the [strict/weak grounding controls](../../corpus/results/48541c8f-99f8-4644-9a4e-8312e546e385.json), adding an independently supplied alternative yields strict full grounding while weak borrowing remains. A separate control has an independent entry and still lacks a strict full ground. By `strictFull_iff_fullSupply` these tests concern a PLG-consistent presentation and admissible inputs that strictly ground the target. For the writer, a requirement of its send is weaker than a claim that the exercise obtains *in virtue of* its existence in PLG. No such mapping follows from the sender evidence. In the mixed supply calculus, `mixedEntryOfFullSupply` also gives a necessary entry, with sufficiency still requiring the other members of the selected account. A concrete and independently warranted constitutive group could give `rootOrGap` an actual ancestor with an unmapped existence group. That branch may coexist with a productive path. The sender trace alone supplies neither a complete existence certificate nor a warrant to classify constitution as `ActualEsseCause`.
+
+**Connection.** In the fixed q3a4 relation, the [selected-recipient composition](../../Scratch/q44-borrowed-supply/MixedEsseApplication.lean) applies `rootAccessOfMappedFullSupply` and `sourceOfAccess`. Each admitted existence group in the chosen account needs an exercise contributor whose bearer actually causes its effect's esse. That edge also gives the effect's actuality. An exercise requires its own bearer and has no stop status. Each existence stop requires actual presence and independent evidence of no reception in the chosen `Received` predicate. With `da72ae93` this rules out every incoming `ActualEsseCause` to that stop in the full relation, including edges omitted from the chosen account. `457698e4` and explicit excluded middle then give one actual essence–esse identity root with a finite path to this recipient (possibly the recipient itself). The source is not inferred from seeing a producer, or from the available list of its operations.
+
+The [finite-audit route](../../corpus/results/e82069f5-f287-41f7-a6c0-53f260424a1c.json) is a positive alternative when there is already one finite path in the full relation and a warranted empty incoming list for its identified root. That single positive certificate needs no exhaustive inventory of the recipient's predecessor cone. To certify that *no* such root is reachable, the existing negative criterion requires complete incoming lists throughout the cone. To infer `20babef7`, the positive root-access or audit premise must cover every actual bearer. A root for the selected writer leaves both that extension and the common-source inputs of `c6d92415` open.
+
+The earlier modest preference for independent availability at exhaustive
+productive scope stands. The experiment gives positive evidence about who
+exercised the transmission and which part of the arrangement could vary while
+the endpoint persisted. It does not adjudicate the writer's existential
+dependence. The next test is to identify one proposed contributor that
+accounts for the writer's very actuality at the send. Hold the endpoint and
+payload evidence fixed and ask whether an independently warranted realization
+condition identifies a necessary existence input, an actually exercised esse
+contributor, or an adequate nonproductive ground. If a productive path is
+warranted, test its named terminal through cause-to-receipt and independently
+warranted non-reception, or a complete incoming-list audit. A warranted
+constitutive account answering that same existential question would reopen
+the comparison. [Updated attempt](../../corpus/attempts/9126a7a1-b64a-4ce0-8a14-273882243384.json)
