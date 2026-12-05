@@ -1,0 +1,28 @@
+{
+  "id": "b51b6336-2212-41a9-87fa-7f2b45a08d33",
+  "label": "Matched exercise-borrowing omission controls verified",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "3675d621-600e-41d4-9772-99cf710a0194",
+  "inference_ids": [
+    "8b924dc0-9fb4-4881-80fb-fee80ac2678f"
+  ],
+  "meaning": "Fix an occurring token, its bearer and world, the selected edge, the act priority and its source label. A strict singleton full sequent yields strict contribution; rank labels with the exercise below existence to exclude the reverse weak edge. A weak partial sequent in the opposite direction yields the export and borrowing; reversing the rank excludes strict contribution. In each presentation the omitted sequent also certifies consistency.",
+  "term_senses": {
+    "NECESSARY": "7af298fb-a2c4-4239-919b-7685f2e1f67a"
+  },
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "e21a82a2-5129-554c-947e-597f22a567ab",
+    "c921cc7b-97c0-5726-9a29-34bf248d6f99",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "5d9a94e0-d64b-53ca-b9cc-504735060e0a",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "800029ee-6554-5995-9b23-72ff1e57db2b",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"
+  ]
+}

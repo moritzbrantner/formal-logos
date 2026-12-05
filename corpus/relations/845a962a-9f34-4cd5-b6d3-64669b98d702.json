@@ -1,0 +1,10 @@
+{
+  "id": "845a962a-9f34-4cd5-b6d3-64669b98d702",
+  "label": "The exercise controls test the selected source's borrowing",
+  "subject_kind": "result",
+  "subject_id": "08febbbd-ef34-4b73-b909-6025e3e99c51",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e",
+  "note": "With the exercise label, occurrence, bearer priority and selected self-edge fixed, changing the presentation separates the borrowing conclusion from mere priority and from strict contribution."
+}

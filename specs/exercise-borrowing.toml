@@ -1,0 +1,102 @@
+# #2316, productive reading of selected NECESSARY_2 self-support. Reuses
+# d07314a3 and gives e25ee66e a conditional route feeding result 88cd2e74.
+[batch]
+vocab = "TruthCore.Causality.ExerciseBorrowing"
+results = "TruthCore.Results.Causality.ExerciseBorrowing"
+
+[[statement]]
+id = "A NECESSARY_2 self-edge presents an occurring exercise of the same bearer"
+lean = "SelectedSourceExercise"
+paraphrase = "Open analyst premise. At each selected self-edge of a concrete bearer necessary relative to w, at a world v where that bearer exists, some occurring act token belongs to that bearer and world, and the selected supporting fact equals the other-fact label of that token. Applicability requires interpreting the label as the fact of the exercise."
+definitions = ["053c614b-0faf-4be6-92a6-cf86d888fed9", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "9146789d-5b36-572f-baa1-7eef28967793", "e21a82a2-5129-554c-947e-597f22a567ab"]
+disambiguations = ["6f1d1395-7c1d-5bd5-a45d-03380857aed6", "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"]
+
+[[statement]]
+id = "Mixed bearer priority exports to weak ground for occurring exercises"
+lean = "BearerPriorityToWeakGround"
+paraphrase = "Open analyst bridge. For each occurring exercise whose bearer exists at the world assigned to the exercise, if the bearer's existence token is prior to that exercise token in the mixed relation, the bearer's positive existence is a derivable weak partial ground of the exercise's other-fact label in that world's PLG presentation. This is a one-directional interpretation condition on that class of edges."
+definitions = ["c921cc7b-97c0-5726-9a29-34bf248d6f99", "df5284cb-8f1f-5b61-9b1c-ee4c1544b469", "e21a82a2-5129-554c-947e-597f22a567ab"]
+disambiguations = ["800029ee-6554-5995-9b23-72ff1e57db2b", "23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
+
+[[statement]]
+id = "Matched exercise-borrowing omission controls"
+lean = "Control.MatchedControls"
+paraphrase = "One world and one present NECESSARY_2 concrete bearer with a selected self-edge, an occurring exercise, a fixed source labelling that exercise and mixed bearer-priority. In one consistent PLG presentation the label strictly grounds the bearer's positive existence, with no priority export and no weak ground in return. In the other consistent presentation, the priority export and the weak ground in return hold and the strict ground fails. These are formal interpretations of the independent parameters."
+definitions = ["053c614b-0faf-4be6-92a6-cf86d888fed9", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "9146789d-5b36-572f-baa1-7eef28967793", "c921cc7b-97c0-5726-9a29-34bf248d6f99", "df5284cb-8f1f-5b61-9b1c-ee4c1544b469", "e21a82a2-5129-554c-947e-597f22a567ab", "5d9a94e0-d64b-53ca-b9cc-504735060e0a"]
+disambiguations = ["6f1d1395-7c1d-5bd5-a45d-03380857aed6", "5d15d8f2-1080-53c9-886f-cee2a4ff23a9", "800029ee-6554-5995-9b23-72ff1e57db2b", "23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
+
+[[argument]]
+id = "The selected source borrows via its occurrence and mixed bearer priority"
+theorem = "sourceBorrowsOfExercise"
+premises = ["d07314a3-ac99-58df-8fa1-e21f0d53db5d", "A NECESSARY_2 self-edge presents an occurring exercise of the same bearer", "Mixed bearer priority exports to weak ground for occurring exercises"]
+conclusion = "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e"
+senses = { NECESSARY = "NECESSARY_2" }
+axioms = []
+rule = "Select the same exercise, instantiate mixed priority, export and transport along bearer, world and label equalities"
+meaning = "The source-coverage premise gives an occurring exercise for the specified self-edge. Use bearer-before-exercise on that act and export the edge through the independently stipulated priority-to-PLG map. Transport the resulting weak ground to the same bearer, world and selected supporting fact. This supplies e25ee66e to 88cd2e74; that consumer separately requires PLG consistency and strict contribution."
+description = "Conditional derivation of the borrowing half e25ee66e. It depends jointly on act token coverage, the existing d07314a3 priority premise and a separate export condition. No requirement of global irreflexivity, transitivity or well-foundedness is added."
+
+[[argument]]
+id = "Matched exercise-borrowing omission controls verified"
+theorem = "controls"
+premises = []
+conclusion = "Matched exercise-borrowing omission controls"
+senses = { NECESSARY = "NECESSARY_2" }
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Matched one-world interpretations and PLG rank obstruction"
+meaning = "Fix an occurring token, its bearer and world, the selected edge, the act priority and its source label. A strict singleton full sequent yields strict contribution; rank labels with the exercise below existence to exclude the reverse weak edge. A weak partial sequent in the opposite direction yields the export and borrowing; reversing the rank excludes strict contribution. In each presentation the omitted sequent also certifies consistency."
+
+[[relation]]
+id = "The exercise controls test the selected source's borrowing"
+label = "The exercise controls test the selected source's borrowing"
+subject_kind = "result"
+subject_id = "Matched exercise-borrowing omission controls verified"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e"
+note = "With the exercise label, occurrence, bearer priority and selected self-edge fixed, changing the presentation separates the borrowing conclusion from mere priority and from strict contribution."
+
+[[statement]]
+id = "A full ground of each occurring exercise includes its bearer's existence"
+lean = "ExerciseFullGroundWithBearer"
+paraphrase = "Open analyst premise. For every occurring exercise whose bearer exists at its assigned world, some weak full ground derivable in that world's PLG presentation has the exercise's other-fact label as consequent and the bearer's positive existence fact among its antecedents. It may have other members, and the bearer fact need not suffice individually."
+definitions = ["df5284cb-8f1f-5b61-9b1c-ee4c1544b469", "e21a82a2-5129-554c-947e-597f22a567ab"]
+disambiguations = ["23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
+
+[[argument]]
+id = "The selected source borrows via a full ground of its exercise"
+theorem = "sourceBorrowsOfExerciseFullGround"
+premises = ["A NECESSARY_2 self-edge presents an occurring exercise of the same bearer", "A full ground of each occurring exercise includes its bearer's existence"]
+conclusion = "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e"
+senses = { NECESSARY = "NECESSARY_2" }
+axioms = []
+rule = "Select the same exercise, extract the bearer fact's weak partial ground by PLG subsumption, and transport along the witness equalities"
+meaning = "The source-coverage premise gives an occurring exercise for the specified self-edge. Some derivable weak full ground of that exercise includes the bearer's positive existence. Subsumption makes that member a weak partial ground of the exercise, which gives the return to the selected source. This route to e25ee66e needs no separate premise on the mixed priority relation."
+description = "Conditional route to the borrowing half from an independently specified full account of the selected exercise. It neither supplies such an account nor derives the separate strict contribution premise used by 88cd2e74."
+
+[[statement]]
+id = "A strict full essential ground coexists with a separate borrowing exercise"
+lean = "Control.EssentialSourceControl"
+paraphrase = "Keep the present necessary bearer, its selected self-edge and its occurring exercise. In one consistent PLG presentation, the essential-existence fact is the selected source and strictly and fully grounds the bearer's positive existence. The bearer's existence weakly grounds the exercise fact by the priority export and gives no weak return to the essential source. The essential source is outside the exercise coverage. Formal interpretation only."
+definitions = ["053c614b-0faf-4be6-92a6-cf86d888fed9", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "9146789d-5b36-572f-baa1-7eef28967793", "c921cc7b-97c0-5726-9a29-34bf248d6f99", "df5284cb-8f1f-5b61-9b1c-ee4c1544b469", "e21a82a2-5129-554c-947e-597f22a567ab", "5d9a94e0-d64b-53ca-b9cc-504735060e0a"]
+disambiguations = ["6f1d1395-7c1d-5bd5-a45d-03380857aed6", "5d15d8f2-1080-53c9-886f-cee2a4ff23a9", "800029ee-6554-5995-9b23-72ff1e57db2b", "23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
+
+[[argument]]
+id = "Essential-fact source and borrowing exercise control verified"
+theorem = "essentialSourceControl"
+premises = []
+conclusion = "A strict full essential ground coexists with a separate borrowing exercise"
+senses = { NECESSARY = "NECESSARY_2" }
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Sequent assumptions, rank obstruction and distinct fact constructors"
+meaning = "The selected source is essential (), a label distinct from the exercise label other (). A strict singleton full sequent yields strict contribution. In the same presentation a weak partial sequent from positive () to the exercise validates the priority export. A rank of 0 for the essential fact and 1 for the other two labels excludes the return to essential and certifies consistency. This witnesses the omission of exercise coverage for the selected source."
+
+[[relation]]
+id = "The essential-source control tests exercise coverage"
+label = "The essential-source control tests exercise coverage"
+subject_kind = "result"
+subject_id = "Essential-fact source and borrowing exercise control verified"
+predicate = "tests"
+object_kind = "statement"
+object_id = "A NECESSARY_2 self-edge presents an occurring exercise of the same bearer"
+note = "The export holds for an actual exercise while the selected supporting fact is an essential fact with a consistent strict full ground of existence and no weak return."

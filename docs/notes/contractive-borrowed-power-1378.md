@@ -956,3 +956,64 @@ selected relation admits non-productive intrinsic reasons. Reopen if a
 faithful presentation of the productive reading shows an independently
 entered member of the bearer's borrowed region.
 [Research attempt](../../corpus/attempts/d1648565-cc83-4900-b50e-415bd35b9b4f.json).
+
+### Does bearer-priority give the weak return? (#2316, 2026-12-05)
+
+Two conditional derivations of `e25ee66e` give the same weak return to
+the selected source in result `88cd2e74`. Both require
+`SelectedSourceExercise` (`0f2d357f`). It identifies the source with the
+label of an actually occurring exercise of the same bearer at the same
+world. The interpretation requires fidelity of that label to the exercise.
+
+- Priority route `c762879f` combines `d07314a3` with
+  `BearerPriorityToWeakGround` (`48c208ec`). The latter is a separate
+  interpretation of bearer-priority in the chosen presentation. The
+  pair of controls `08febbbd` holds the occurrence, bearer-priority,
+  selected source and actual necessary self-edge fixed. One consistent
+  presentation gives strict contribution and lacks the weak return. The
+  other gives the weak return and lacks strict contribution. Both contain
+  only the one stipulated sequent and use opposite ranks for the two
+  facts. This is a formal non-entailment of the weak return from
+  bearer-priority, even with source coverage and strict contribution.
+- Full-ground route `97f36b71` uses `ExerciseFullGroundWithBearer`
+  (`04120185`). A full ground of the exercise may include the bearer's
+  existence among several members. Weak-full subsumption supplies the
+  partial return. This route needs no mixed priority assumptions. The
+  premise supplies the full-ground description independently. It is
+  stated at exercise level so that the same account can apply when the
+  exercise is used outside the self-edge argument. The application here
+  needs it only for the acts matched by `0f2d357f` at selected self-edges.
+  Passing from those cases to every occurring exercise at its bearer's
+  world of existence would require further warrant.
+
+**Provisional assessment.** For an exercise individuated as the very action
+of an already actual bearer, the source-match condition has a rationale.
+An actual transition of a running counter, for example, involves that
+counter's presence and its current state, together with a trigger. The
+example motivates checking for a bearer fact within a joint account of the
+exercise. It leaves open whether the bare existence fact partly grounds the
+transition or merely enables it. A process-first account can instead take the
+ongoing process to constitute the bearer and its activity together. A proof
+about bearer-priority leaves that difference open.
+
+A strict, autonomous essence fact remains a candidate on a bearer-projected
+account of reasons. The formal control `f6c30939` selects the essential
+fact as the source in the same one-world profile. A singleton strict full
+ground runs from the essential fact to existence, and a weak partial ground
+runs from existence to the exercise. The rank proof excludes the weak
+return to the essential fact. The exercise-priority export holds and the
+source-coverage premise fails by the distinct fact constructors. The
+presentation allows the two descriptions to coexist. Its fact labels
+supply no reason that this intrinsic explanation applies to a real bearer
+or that the selected present-support relation admits it.
+
+The result gives an exact conditional application of the productive reading.
+The present-source relation in `Profile` supplies only a parameter, so
+coverage of real self-edges by an already actual bearer's exercise remains
+open. For the priority route, the separate weak-ground export needs a reason.
+For the full-ground route, a faithfully specified account needs to include
+the bearer's positive existence among its grounds. Both routes still need
+the consistency and strict-contribution premises of `88cd2e74`. Reassess
+after identifying a case that distinguishes constitutive involvement of the
+same bearer actuality from enabling or process-first constitution, then test
+its applicability to present existential supply.
