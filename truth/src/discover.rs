@@ -718,6 +718,14 @@ fn frame_constant(vocabulary: &BTreeMap<String, Vocabulary>, c: &str) -> bool {
         .is_some_and(|v| v.structure || (!v.projection_of.is_empty() && v.carrier_field))
 }
 
+/// Whether the constant `c` is a carrier field of a structure
+/// (`Signature.Being : Type`).
+fn carrier_constant(vocabulary: &BTreeMap<String, Vocabulary>, c: &str) -> bool {
+    vocabulary
+        .get(c)
+        .is_some_and(|v| !v.projection_of.is_empty() && v.carrier_field)
+}
+
 /// The non-carrier fields of the structure `structure` that `constants` (a
 /// declaration's closed vocabulary) use: the projection functions the export
 /// marks as fields of that structure.
@@ -836,7 +844,7 @@ fn rank_direct(
                     && v.binder_fields.get(i).is_some_and(|f| {
                         f.iter().any(|h| {
                             goal_types.contains(h.as_str())
-                                && !frame_constant(vocabulary, h)
+                                && !carrier_constant(vocabulary, h)
                                 && agree(h)
                         })
                     })
@@ -851,7 +859,7 @@ fn rank_direct(
                         !u.is_empty()
                             && u.iter().all(|h| {
                                 goal_types.contains(h.as_str())
-                                    && !frame_constant(vocabulary, h)
+                                    && !carrier_constant(vocabulary, h)
                                     && agree(h)
                             })
                     })

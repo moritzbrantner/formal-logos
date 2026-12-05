@@ -999,6 +999,28 @@ mod tests {
     }
 
     #[test]
+    fn ids_with_prefix_reads_short_uuid_prefixes_only() {
+        let mut aliases = Aliases::default();
+        for id in [
+            "3273cc64-1739-4319-9fd2-73506ba29e20",
+            "3273aaaa-1739-4319-9fd2-73506ba29e20",
+        ] {
+            let record: Obj = serde_json::from_value(serde_json::json!({"id": id, "label": id})).unwrap();
+            aliases.add("statements", &record);
+        }
+        assert_eq!(
+            aliases.ids_with_prefix("3273cc64", "statements"),
+            ["3273cc64-1739-4319-9fd2-73506ba29e20"]
+        );
+        assert_eq!(aliases.ids_with_prefix("3273", "statements").len(), 2);
+        // Another kind, too short a prefix, or no hex: nothing.
+        assert!(aliases.ids_with_prefix("3273cc64", "arguments").is_empty());
+        assert!(aliases.ids_with_prefix("327", "statements").is_empty());
+        assert!(aliases.ids_with_prefix("God!", "statements").is_empty());
+        assert!(aliases.ids_with_prefix("3273CC64", "statements").is_empty());
+    }
+
+    #[test]
     fn labels_and_heads() {
         assert_eq!(
             idlike_text("from STMT-FOO and Q11-OLD"),
