@@ -1,0 +1,15 @@
+{
+  "id": "48c208ec-dfa0-43f1-bf1f-fe57f270b7c2",
+  "label": "Mixed bearer priority exports to weak ground for occurring exercises",
+  "paraphrase": "Open analyst bridge. For each occurring exercise whose bearer exists at the world assigned to the exercise, if the bearer's existence token is prior to that exercise token in the mixed relation, the bearer's positive existence is a derivable weak partial ground of the exercise's other-fact label in that world's PLG presentation. This is a one-directional interpretation condition on that class of edges.",
+  "lean_declaration": "TruthCore.Causality.ExerciseBorrowing.BearerPriorityToWeakGround",
+  "definition_ids": [
+    "c921cc7b-97c0-5726-9a29-34bf248d6f99",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "e21a82a2-5129-554c-947e-597f22a567ab"
+  ],
+  "disambiguation_ids": [
+    "800029ee-6554-5995-9b23-72ff1e57db2b",
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ]
+}

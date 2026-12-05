@@ -1,0 +1,16 @@
+{
+  "id": "e51e5126-b9f6-4422-bbbe-a2c76b0af5c7",
+  "label": "Initiator presence holds for the MIRROR_2 description class",
+  "paraphrase": "OPEN analyst formulation. Applied to the CPT-image description, existing InitiatorPresentFor says that any holder who has power for that description class at w exists at some accessible world with that description.",
+  "lean_declaration": "TruthCore.Modal.MirrorPowers.CPTDescriptionInitiatorPresentAt",
+  "definition_ids": [
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "8c444e0c-5094-4fb6-9036-8899423a8901",
+    "7147bcb5-56be-414e-8079-46db23329fd9",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ],
+  "disambiguation_ids": [
+    "e5417243-d6f3-4776-9694-40d85bb34ff4",
+    "dec35f6f-156a-489e-a542-7681a8ab2530"
+  ]
+}

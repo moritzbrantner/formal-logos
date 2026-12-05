@@ -1,0 +1,15 @@
+{
+  "id": "c5592b49-e4ca-48a7-8f8d-371bace4e664",
+  "label": "Actual concrete contingency from power and MIRROR_2 description class exclusion (inference)",
+  "input_statement_ids": [
+    "79c3b80b-5eba-4fd0-97dc-41ce58a64c16",
+    "567a23d5-160c-425e-98f2-e22c11a69637",
+    "e51e5126-b9f6-4422-bbbe-a2c76b0af5c7",
+    "7f1e8c18-a9f3-49d0-8d7c-a43233b48a8a"
+  ],
+  "output_statement_id": "c94b5446-e7e7-5b36-9bed-288959725526",
+  "rule": "Apply covariance and initiator presence to obtain an accessible member of the class, then use the class-wide exclusion on its fixed bearer",
+  "meaning": "The concrete bearer identified by class exclusion exists at w and is absent at the accessible realization supplied by covariance and initiator presence. This is CONTINGENT_1 on the ground profile of the same shared frame. No particular CPT token or distinct description premise is required for this route.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

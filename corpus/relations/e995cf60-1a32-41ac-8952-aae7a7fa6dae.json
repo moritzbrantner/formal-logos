@@ -1,0 +1,10 @@
+{
+  "id": "e995cf60-1a32-41ac-8952-aae7a7fa6dae",
+  "label": "Test actual contingent-existence coverage by varying only existence tokens",
+  "subject_kind": "result",
+  "subject_id": "232c9b20-be09-491c-b454-b7425fb6a87e",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+  "note": "The same coherent fact arena satisfies the contingent-fact PSR at every world. At the fixed world and contingent bearer, leaving tokens empty yields failure of the local existence PSR. Supplying the specified token yields that PSR. The result tests the projection premise in the formal signatures, with no claim about the bruteness of anything in reality."
+}

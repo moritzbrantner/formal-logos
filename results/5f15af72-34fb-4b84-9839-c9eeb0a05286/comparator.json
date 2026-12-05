@@ -1,0 +1,14 @@
+{
+  "challenge_module": "TruthCore.Results.Modal.MirrorPowers.Challenge",
+  "solution_module": "TruthCore.Results.Modal.MirrorPowers.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Modal.MirrorPowers.cptDescriptionBoundary",
+    "TruthCore.Results.Modal.MirrorPowers.notCollapsedOfCPTDescription"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

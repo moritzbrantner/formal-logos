@@ -1,0 +1,10 @@
+{
+  "id": "2d1dd4aa-ccaa-4666-9e8c-97ec211af614",
+  "label": "Essential-fact source and borrowing exercise control verified (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "c28addf8-9498-4b04-bff8-8a406c038bd8",
+  "rule": "Sequent assumptions, rank obstruction and distinct fact constructors",
+  "meaning": "The selected source is essential (), a label distinct from the exercise label other (). A strict singleton full sequent yields strict contribution. In the same presentation a weak partial sequent from positive () to the exercise validates the priority export. A rank of 0 for the essential fact and 1 for the other two labels excludes the return to essential and certifies consistency. This witnesses the omission of exercise coverage for the selected source.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

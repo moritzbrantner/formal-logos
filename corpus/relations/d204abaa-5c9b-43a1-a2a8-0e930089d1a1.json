@@ -1,0 +1,10 @@
+{
+  "id": "d204abaa-5c9b-43a1-a2a8-0e930089d1a1",
+  "label": "Test of assertion Route A with the same represented assertion and two assent assignments",
+  "subject_kind": "result",
+  "subject_id": "18e050b5-f291-49f3-9f2b-2907fea5b537",
+  "predicate": "tests",
+  "object_kind": "argument",
+  "object_id": "9cb3d63f-de88-4184-b87d-709e7d89606b",
+  "note": "Tests the sincerity and scoped accuracy inputs of the assembled Route A in a fixed assertion and exemplar fixture. Only the assent assignment changes, while representation, domain coverage and content assertion truth hold in both profiles."
+}

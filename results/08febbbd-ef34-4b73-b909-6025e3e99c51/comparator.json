@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.ExerciseBorrowing.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseBorrowing.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.ExerciseBorrowing.controls"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

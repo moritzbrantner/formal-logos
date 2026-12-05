@@ -1,0 +1,13 @@
+{
+  "id": "79c3b80b-5eba-4fd0-97dc-41ce58a64c16",
+  "label": "The selected holder has power for the actual outcome description",
+  "paraphrase": "OPEN analyst formulation. At w, the selected holder g has PowerFor the worlds with the same fixed description as w. That some world, including w, has that description supplies no power premise.",
+  "lean_declaration": "TruthCore.Modal.MirrorPowers.ActualDescriptionPoweredAt",
+  "definition_ids": [
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "8c444e0c-5094-4fb6-9036-8899423a8901"
+  ],
+  "disambiguation_ids": [
+    "e5417243-d6f3-4776-9694-40d85bb34ff4"
+  ]
+}
