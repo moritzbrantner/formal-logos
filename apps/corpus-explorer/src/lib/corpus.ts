@@ -282,6 +282,7 @@ export type CorpusArgument = TermLinks & {
   sense_bridges?: Array<{ term: string; from: string; to: string; statement_id?: string }>;
   /** Marks an argument that mixes senses on purpose, as a control. */
   sense_mixing_control?: boolean;
+  superseded?: { by: string; reason: string; reference: string };
 };
 
 export type ResearchComparisonCell = {
@@ -382,8 +383,10 @@ export type Corpus = {
   disambiguations: CorpusDisambiguation[];
 };
 
+type CorpusSnapshot = Corpus & { supersededResultConclusions: ReadonlyMap<string, string> };
+
 const corpusDirectory = path.resolve(process.cwd(), "../..", "corpus");
-let cachedBuildCorpus: Corpus | undefined;
+let cachedBuildCorpus: CorpusSnapshot | undefined;
 
 function readRecords<Record>(directory: string): Record[] {
   if (!existsSync(directory)) {
@@ -426,7 +429,7 @@ function passageForRawClaim(passages: CorpusPassage[], claim: RawCorpusClaim) {
   return matches[0];
 }
 
-export function getCorpus(): Corpus {
+export function getCorpus(): CorpusSnapshot {
   // Static export renders thousands of pages in each worker. Its corpus inputs
   // are a build snapshot, while development and tests must see fresh files.
   if (process.env.NODE_ENV === "production") {
@@ -442,7 +445,7 @@ export function getCorpus(): Corpus {
   const statements = readRecords<CorpusStatement>(path.join(corpusDirectory, "statements"));
   const rawClaims = readRecords<RawCorpusClaim>(path.join(corpusDirectory, "claims"));
   const inferences = readRecords<CorpusInference>(path.join(corpusDirectory, "inferences"));
-  const arguments_ = readRecords<CorpusArgument>(path.join(corpusDirectory, "arguments"));
+  const rawArguments = readRecords<CorpusArgument>(path.join(corpusDirectory, "arguments"));
   const relations = readRecords<CorpusRelation>(path.join(corpusDirectory, "relations"));
   const rawResults = readRecords<RawCorpusResult>(path.join(corpusDirectory, "results"));
   const candidates = readRecords<CorpusCandidate>(path.join(corpusDirectory, "candidates"));
@@ -450,7 +453,7 @@ export function getCorpus(): Corpus {
   const disambiguations = readRecords<CorpusDisambiguation>(path.join(corpusDirectory, "disambiguations"));
 
   const statementById = new Map(statements.map((statement) => [statement.id, statement]));
-  const argumentById = new Map(arguments_.map((argument) => [argument.id, argument]));
+  const argumentById = new Map(rawArguments.map((argument) => [argument.id, argument]));
 
   const claims = rawClaims.map((claim) => {
     const statement = statementById.get(claim.statement_id);
@@ -467,12 +470,17 @@ export function getCorpus(): Corpus {
     };
   });
 
-  const results = rawResults.map((result) => {
+  const supersededResultConclusions = new Map<string, string>();
+  const results = rawResults.flatMap((result) => {
     const argument = argumentById.get(result.argument_id);
     if (!argument) {
       throw new Error(`Unknown argument ${result.argument_id} for result ${result.id}`);
     }
-    return { ...result, argument, meaning: argument.meaning };
+    if (argument.superseded) {
+      supersededResultConclusions.set(result.id, argument.conclusion_statement_id);
+      return [];
+    }
+    return [{ ...result, argument, meaning: argument.meaning }];
   });
 
   const corpus = {
@@ -481,12 +489,13 @@ export function getCorpus(): Corpus {
     statements,
     claims,
     inferences,
-    arguments: arguments_,
+    arguments: rawArguments.filter((argument) => !argument.superseded),
     relations,
     results,
     candidates,
     definitions,
     disambiguations,
+    supersededResultConclusions,
   };
 
   if (process.env.NODE_ENV === "production") {

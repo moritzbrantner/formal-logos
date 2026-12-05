@@ -8,6 +8,10 @@ use std::{
     path::{Path, PathBuf},
     process::{Command, Output},
 };
+use truth::{
+    Corpus,
+    discover::{Pool, pool_ids},
+};
 
 const BINARY: &str = env!("CARGO_BIN_EXE_truth");
 const TARGET: &str = "11111111-1111-4111-8111-111111111111";
@@ -226,6 +230,63 @@ fn exact_bundle_reuses_certification_and_rejection_filters() {
             .count(),
         before
     );
+}
+
+#[test]
+fn a_superseded_derivation_is_neither_known_nor_admitted_to_the_proved_pool() {
+    let fixture = fixture("supersession");
+    for (argument, index, marker) in [
+        (
+            "previous",
+            0,
+            Some(
+                json!({"by": "replacement", "reason": "Different premises", "reference": "#2348"}),
+            ),
+        ),
+        ("replacement", 1, None),
+    ] {
+        let inference = format!("{argument}-inference");
+        let mut record = json!({"id": argument, "conclusion_statement_id": TARGET,
+            "meaning": "fixture", "premise_statement_ids": [premise(index)], "inference_ids": [inference]});
+        if let Some(marker) = marker {
+            record["superseded"] = marker;
+        }
+        write(
+            &fixture.0,
+            &format!("corpus/arguments/{argument}.json"),
+            &record.to_string(),
+        );
+        write(
+            &fixture.0,
+            &format!("corpus/inferences/{argument}.json"),
+            &json!({
+                "id": inference, "meaning": "fixture", "input_statement_ids": [premise(index)],
+                "output_statement_id": TARGET, "rule": "fixture",
+                "assumption_statement_ids": [], "discharged_statement_ids": []
+            })
+            .to_string(),
+        );
+        write(&fixture.0, &format!("corpus/results/{argument}.json"), &json!({
+            "id": format!("{argument}-result"), "argument_id": argument,
+            "challenge_module": "Fixture.Challenge", "solution_module": "Fixture.Solution",
+            "theorem": "Fixture.proof", "comparator_config": "fixture.json", "status": "solution-present"
+        }).to_string());
+    }
+
+    let found = report(&truth(&fixture.0, &["--premise", "STMT-P0"]));
+    assert_eq!(found["findings"][0]["kind"], "discovery", "{found}");
+    let known = report(&truth(&fixture.0, &["--premise", "STMT-P1"]));
+    assert_eq!(
+        known["findings"][0]["filters"][0]["filter"], "known",
+        "{known}"
+    );
+
+    let corpus = Corpus::load(&fixture.0).unwrap();
+    // When the live certificate is a transcription, only the old result
+    // would qualify this conclusion for the proved pool.
+    let frontier = json!({"transcription_results": {"replacement-result": {}}});
+    assert!(!pool_ids(&corpus, &frontier, Pool::Proved).contains(TARGET));
+    assert!(pool_ids(&corpus, &json!({}), Pool::Proved).contains(TARGET));
 }
 
 #[test]

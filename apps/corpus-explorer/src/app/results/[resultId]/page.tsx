@@ -21,7 +21,11 @@ type ResultPageProps = {
 };
 
 export function generateStaticParams() {
-  return getCorpus().results.map((result) => ({ resultId: result.id }));
+  const corpus = getCorpus();
+  return [
+    ...corpus.results.map((result) => ({ resultId: result.id })),
+    ...Array.from(corpus.supersededResultConclusions.keys(), (resultId) => ({ resultId })),
+  ];
 }
 
 export default async function ResultPage({ params }: ResultPageProps) {
@@ -30,6 +34,16 @@ export default async function ResultPage({ params }: ResultPageProps) {
   const result = findResult(corpus, resultId);
 
   if (!result) {
+    const conclusionId = corpus.supersededResultConclusions.get(resultId);
+    if (conclusionId) {
+      return <article className="max-w-4xl">
+        <h1 className="font-serif text-4xl">Superseded result</h1>
+        <p className="mt-4">A later argument derives the same conclusion.</p>
+        <Link className="link-quiet mt-4 inline-block" href={`/statements/${conclusionId}`}>
+          View the proposition and its current arguments
+        </Link>
+      </article>;
+    }
     notFound();
   }
 

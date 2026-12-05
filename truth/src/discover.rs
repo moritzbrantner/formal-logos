@@ -18,7 +18,7 @@
 //! `--write-spec` writes an `argument_batch.py` spec draft and a Solution draft
 //! and nothing else. A target without a proof is unresolved, never refuted.
 
-use crate::{Corpus, parameter_tags, prove_sweep, senses, subprocess};
+use crate::{Corpus, parameter_tags, prove_sweep, senses, subprocess, supersession};
 use serde_json::{Value, json};
 use std::{
     collections::{BTreeMap, BTreeSet, HashMap},
@@ -223,7 +223,7 @@ pub struct Known {
     pub conclusion: String,
 }
 
-/// The verified derivation graph: every argument a result verifies.
+/// The live verified derivation graph.
 #[derive(Default)]
 pub struct Graph {
     pub arguments: Vec<Known>,
@@ -240,7 +240,7 @@ impl Graph {
             .collect();
         let mut arguments = Vec::new();
         for (id, record) in corpus.records_by_id("arguments") {
-            if !verified.contains(id) {
+            if !verified.contains(id) || supersession::is_superseded(&record.fields) {
                 continue;
             }
             let fields = &record.fields;
@@ -412,6 +412,7 @@ pub fn pool_ids(corpus: &Corpus, report: &Value, pool: Pool) -> BTreeSet<String>
             let transcriptions = keys("transcription_results");
             let arguments: HashMap<&str, &str> = corpus
                 .records_by_id("arguments")
+                .filter(|(_, r)| !supersession::is_superseded(&r.fields))
                 .filter_map(|(id, r)| {
                     Some((id, r.fields.get("conclusion_statement_id")?.as_str()?))
                 })
@@ -530,7 +531,13 @@ impl SenseTags {
 
     pub fn new(corpus: &Corpus) -> Result<Self, String> {
         let tags = parameter_tags::ParameterTags::from_corpus(corpus)?;
-        Ok(Self::from_parts(&tags, corpus.records("arguments")))
+        Ok(Self::from_parts(
+            &tags,
+            corpus
+                .records("arguments")
+                .into_iter()
+                .filter(|argument| !supersession::is_superseded(argument)),
+        ))
     }
 
     /// `[declaration, binder, key]` for the binding policy of
@@ -1191,6 +1198,7 @@ impl<'a> SenseCheck<'a> {
         let bridges = corpus
             .records("arguments")
             .into_iter()
+            .filter(|argument| !supersession::is_superseded(argument))
             .filter_map(|a| a.get("sense_bridges").and_then(Value::as_array))
             .flatten()
             .cloned()
