@@ -39,10 +39,10 @@
     "assessment": "The borrowing half of 88cd2e74 admits two conditional support options on the exercise reading of present support. Matching the source to the same actual exercise is shared. Mixed bearer-priority needs an independent weak-ground export. A separately assumed weak full ground of the exercise containing bearer existence gives the same return by PLG subsumption, with no mixed priority premise. The input set may contain the exercise fact or enabling members. Neither result gives semantic warrant for those premises, discharges the strict contribution or consistency premises, or excludes an essential-fact source. The matched essential-source control shows the export for an occurring exercise can hold while the distinct selected source has no weak return. The no-entry analysis still diagnoses indirect and joint borrowing and permits independent entry.",
     "next_test": "Identify, on one present existential-support case, whether the bearer existence in a proposed full ground contributes constitutively to the matched exercise or only enables it. The application requires an actual exercise that serves as the selected source and supplies that same bearer's existence in the relevant respect. Compare against process-first constitution and the essential-fact reading in the same scope.",
     "note": "docs/notes/contractive-borrowed-power-1378.md#does-bearer-priority-give-the-weak-return-2316-2026-12-05",
-    "reviewed_revision": "ae8eaf41cf56d50595f32932fae3027c22391689",
-    "review": "unreviewed",
+    "reviewed_revision": "eb7280d7743076eb15b664abfb30eab4f77c3a5e",
+    "review": "accepted_qualified",
     "publication": "unpublished",
-    "evidence": "Proposed #2316 checkpoint. Conditional results c762879f and 97f36b71 feed existing result 88cd2e74. Controls 08febbbd and f6c30939 test the return and exercise coverage. Independent semantic review is pending.",
+    "evidence": "Independent semantic challenge of the #2316 draft at 561ee0c03, with scope repairs confirmed at eb7280d7743076eb15b664abfb30eab4f77c3a5e. Scope: c762879f and 97f36b71 give a conditional return feeding existing result 88cd2e74. Controls 08febbbd and f6c30939 witness only their presented PLG interpretations. Source matching and the appropriate ground reading remain open, and the full-ground route gives only a weak partial return.",
     "supersedes": "Revises the #2330 2026-12-02 next test that asked for an explicit derivation of SelfEdgeSourceBorrows from bearer-before-exercise. Preserves its conditional standing and the remaining interpretation and warrant burdens."
   },
   "workers": [
