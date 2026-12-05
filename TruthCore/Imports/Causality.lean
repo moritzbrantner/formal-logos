@@ -113,6 +113,7 @@ public import TruthCore.Causality.DirectEsseRootUniquenessAtBeing
 public import TruthCore.Causality.DivineVeracity1410
 public import TruthCore.Causality.DivineVeracityAssembly1732
 public import TruthCore.Causality.DivineVeracityContent1410
+public import TruthCore.Causality.DivineVeracitySelectedExistence1732
 public import TruthCore.Causality.DoxasticVeracity
 public import TruthCore.Causality.DurationMeasureCandidates
 public import TruthCore.Causality.EndlessTemporalDuration
