@@ -33,6 +33,7 @@
 .pAccepted { background: color-mix(in srgb, var(--d-accent) 14%, transparent); color: var(--d-ink); }
 .pRejected { background: color-mix(in srgb, var(--d-reject) 16%, transparent); color: var(--d-ink); }
 .pImplied { border: 1px dashed var(--d-accent); color: var(--d-ink); }
+.pCandidate { border: 1px dashed var(--d-candidate); color: var(--d-ink); font-style: italic; }
 .pConflict { border: 2px solid var(--d-reject); color: var(--d-ink); }
 .pOpen { border: 1px solid var(--d-line); color: var(--d-muted); }
 
@@ -59,7 +60,8 @@
 }
 .chip[aria-current="step"] { border-color: var(--d-accent); box-shadow: 0 0 0 2px var(--d-accent); }
 .chipNumber { font-weight: 700; margin-right: 4px; }
-.c_met { border-color: var(--d-checked); }
+.c_accepted { border-color: var(--d-checked); }
+.c_follows { border-color: var(--d-checked); border-style: dashed; }
 .c_rejected, .c_conflict { border-color: var(--d-reject); }
 
 .walkCard { height: calc(100vh - 120px); min-height: 520px; }

@@ -2,6 +2,7 @@ import { describe, expect, test } from "bun:test";
 
 import type { ForestTreeModel } from "./argument-forest";
 import { exploreAssumptions } from "./argument-scenarios";
+import { consequencesOf } from "./worldview-deck";
 import {
   alternativeRoutes, bestStanding, conclusionStatus, EMPTY_REVIEW, guidedQueue, markSkipped, markViewed, matchesQuery, nextPremise, activeConflicts, decodeTrail, encodeTrail,
   personalState, readReviewHistory, reviewCoverage, routeStatus, sharedPremises, statementStanding, supportingRoutes,
@@ -58,32 +59,52 @@ describe("review history", () => {
   });
   test("personal state keeps review, explicit decision, derivation and conflict separate", () => {
     const scenario = exploreAssumptions(model, ["E"], ["X"]);
+    const consequences = consequencesOf(model, scenario);
     const history = markViewed(EMPTY_REVIEW, "B");
-    // B follows from E (EB) and was reviewed: both hold at once.
-    expect(personalState("B", scenario, history)).toEqual({ decision: "none", implied: true, conflict: false, review: "viewed" });
+    // B follows from E (EB, one checked result with E accepted) and was reviewed: both hold at once.
+    expect(personalState("B", scenario, history, consequences))
+      .toEqual({ decision: "none", implied: true, impliedKind: "checked", conflict: false, review: "viewed" });
     // X was rejected, yet B -> X reaches it: a conflict beside the explicit rejection.
-    expect(personalState("X", scenario, history)).toEqual({ decision: "rejected", implied: false, conflict: true, review: "unviewed" });
-    expect(personalState("E", scenario, history).decision).toBe("accepted");
+    expect(personalState("X", scenario, history, consequences))
+      .toEqual({ decision: "rejected", implied: false, impliedKind: null, conflict: true, review: "unviewed" });
+    expect(personalState("E", scenario, history, consequences).decision).toBe("accepted");
   });
 });
 
 describe("route status and guided order", () => {
-  test("met, missing, rejected and conflict premises", () => {
+  test("accepted, following, missing, rejected and conflict premises", () => {
     expect(routeStatus(model, "R1", exploreAssumptions(model, ["A"], [])).status).toBe("open");
     expect(routeStatus(model, "R1", exploreAssumptions(model, ["A", "E"], [])).premises)
-      .toEqual([{ id: "A", status: "met" }, { id: "B", status: "met" }, { id: "C", status: "met" }]);
-    expect(routeStatus(model, "R1", exploreAssumptions(model, ["A", "E"], [])).status).toBe("supported");
+      .toEqual([{ id: "A", status: "accepted" }, { id: "B", status: "follows" }, { id: "C", status: "follows" }]);
+    // B and C are only reached through EB and T: a candidate, not this route's checked result (Codex P2).
+    expect(routeStatus(model, "R1", exploreAssumptions(model, ["A", "E"], [])).status).toBe("candidate");
+    expect(routeStatus(model, "R1", exploreAssumptions(model, ["A", "B", "C"], [])).status).toBe("supported");
     expect(routeStatus(model, "R1", exploreAssumptions(model, ["A"], ["C"])).status).toBe("blocked");
     const conflict = routeStatus(model, "R1", exploreAssumptions(model, ["X"], ["B"]));
     expect(conflict.premises.find((entry) => entry.id === "B")?.status).toBe("conflict");
     expect(conflict.status).toBe("blocked");
   });
   test("the conclusion's status is conditional and never an endorsement", () => {
-    expect(conclusionStatus(model, "R2", exploreAssumptions(model, ["A", "D"], [])).kind).toBe("follows-here");
-    expect(conclusionStatus(model, "R1", exploreAssumptions(model, ["A", "D"], [])).kind).toBe("follows-elsewhere");
+    expect(conclusionStatus(model, "R2", exploreAssumptions(model, ["A", "D"], [])).kind).toBe("checked-here");
+    expect(conclusionStatus(model, "R1", exploreAssumptions(model, ["A", "D"], [])).kind).toBe("checked-elsewhere");
     expect(conclusionStatus(model, "R1", exploreAssumptions(model, ["A", "D"], ["G"])).kind).toBe("conflict");
     expect(conclusionStatus(model, "R1", exploreAssumptions(model, [], ["G"])).kind).toBe("rejected");
     expect(conclusionStatus(model, "R1", exploreAssumptions(model, ["A"], [])).kind).toBe("open");
+  });
+  test("a chained consequence is a candidate, as in the deck, never this route's checked result (Codex P2)", () => {
+    // A -> B and B -> G; only A accepted: G is reached by chaining two results.
+    const chain: ForestTreeModel = {
+      defaultGoal: "G",
+      statements: Object.fromEntries(["A", "B", "G"].map((id) => [id, statement(id)])),
+      arguments: Object.fromEntries([argument("AB", ["A"], "B"), argument("BG", ["B"], "G")].map((entry) => [entry.id, entry])),
+    };
+    const scenario = exploreAssumptions(chain, ["A"], []);
+    expect(consequencesOf(chain, scenario).get("G")?.kind).toBe("candidate");
+    expect(routeStatus(chain, "BG", scenario).status).toBe("candidate");
+    expect(conclusionStatus(chain, "BG", scenario).kind).toBe("candidate");
+    expect(personalState("G", scenario, EMPTY_REVIEW, consequencesOf(chain, scenario)).impliedKind).toBe("candidate");
+    // Accepting B explicitly makes BG's checked result apply.
+    expect(conclusionStatus(chain, "BG", exploreAssumptions(chain, ["A", "B"], [])).kind).toBe("checked-here");
   });
   test("decided and implied premises are not re-prompted; skipped ones come last", () => {
     const scenario = exploreAssumptions(model, ["E"], []);
@@ -147,10 +168,15 @@ describe("certified conflicts", () => {
 describe("alternatives, tree and catalogue", () => {
   test("an alternative route that omits the rejected premise is offered with its additional assumptions", () => {
     const [alternative] = alternativeRoutes(model, "R1", exploreAssumptions(model, ["A"], ["C"]));
-    expect(alternative).toEqual({ id: "R2", additional: ["D"], omits: ["C"], shares: [], status: "open" });
+    expect(alternative).toEqual({ id: "R2", additional: ["D"], rejected: [], omits: ["C"], shares: [], status: "open" });
     const [sharing] = alternativeRoutes(model, "R1", exploreAssumptions(model, [], ["A"]));
     expect(sharing.shares).toEqual(["A"]);
     expect(sharing.status).toBe("blocked");
+  });
+  test("a blocked alternative lists its own rejected premises and never reads as needing nothing (Codex P2)", () => {
+    // R2 = A, D: A accepted, D rejected; R1 lists no rejected premise of its own.
+    const [blocked] = alternativeRoutes(model, "R1", exploreAssumptions(model, ["A"], ["D"]));
+    expect(blocked).toEqual({ id: "R2", additional: [], rejected: ["D"], omits: [], shares: [], status: "blocked" });
   });
   test("supporting routes list substantive routes before transcriptions; shared premises are counted", () => {
     expect(supportingRoutes(model, "B")).toEqual(["EB", "XB"]);

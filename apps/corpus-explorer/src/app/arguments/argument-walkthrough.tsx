@@ -13,6 +13,7 @@ import {
 } from "@/lib/walkthrough";
 import type { WalkthroughArgument, WalkthroughCore } from "@/lib/walkthrough-data";
 import type { DeckStatement } from "@/lib/worldview-deck-data";
+import { consequencesOf, type Consequence } from "@/lib/worldview-deck";
 
 import { checkProposal, ConflictDialog, PropositionDetails, RETAINED_KEY, useReviewHistory, type Pending } from "../proposition-review";
 import deck from "../worldview.module.css";
@@ -46,6 +47,14 @@ function placeUrl(place: Place): string {
   return `${window.location.pathname}${query ? `?${query}` : ""}`;
 }
 
+/** The deck's consequence classification (checked vs candidate) of one scenario, computed once per scenario object. */
+const consequenceCache = new WeakMap<object, ReadonlyMap<string, Consequence>>();
+function consequencesFor(model: ForestTreeModel, scenario: ReturnType<typeof exploreAssumptions>): ReadonlyMap<string, Consequence> {
+  let cached = consequenceCache.get(scenario);
+  if (!cached) { cached = consequencesOf(model, scenario); consequenceCache.set(scenario, cached); }
+  return cached;
+}
+
 let coreRequest: Promise<WalkthroughCore> | undefined;
 function fetchCore(): Promise<WalkthroughCore> {
   coreRequest ??= fetch(`${basePath}/walkthrough-data/arguments.json`).then((response) => {
@@ -76,7 +85,7 @@ function StandingBadge({ standing }: { standing: StatementStanding }) {
 
 function PersonalBadge({ state }: { state: PersonalState }) {
   const tone = state.conflict ? styles.pConflict : state.decision === "accepted" ? styles.pAccepted
-    : state.decision === "rejected" ? styles.pRejected : state.implied ? styles.pImplied : styles.pOpen;
+    : state.decision === "rejected" ? styles.pRejected : state.implied ? (state.impliedKind === "checked" ? styles.pImplied : styles.pCandidate) : styles.pOpen;
   return <span className={`${styles.personal} ${tone}`}>{personalLabel(state)}</span>;
 }
 
@@ -207,7 +216,7 @@ export function ArgumentWalkthrough() {
       const after = exploreAssumptions(model, next.accepted, next.denied);
       const route = routeStatus(model, selected.id, after).status;
       const conclusion = conclusionStatus(model, selected.id, after).kind;
-      setAnnouncement(`Route ${route === "supported" ? "supported by your answers" : route === "blocked" ? "blocked by a rejected premise" : "still open"}; conclusion: ${conclusionText(conclusion)}.`);
+      setAnnouncement(`Route: ${routeText(route)}; conclusion: ${conclusionText(conclusion)}.`);
     }
   }, [model, persist, selected]);
 
@@ -337,12 +346,22 @@ export function ArgumentWalkthrough() {
   );
 }
 
+function routeText(status: ReturnType<typeof routeStatus>["status"]): string {
+  switch (status) {
+    case "supported": return "every premise accepted by you: its checked result applies";
+    case "candidate": return "candidate — not checked: some premises are only reached through other routes";
+    case "blocked": return "blocked by a rejected premise";
+    default: return "open";
+  }
+}
+
 function conclusionText(kind: ReturnType<typeof conclusionStatus>["kind"]): string {
   switch (kind) {
     case "accepted": return "you accepted it";
     case "rejected": return "you rejected it";
-    case "follows-here": return "follows from your answers by this checked route (conditional on those answers)";
-    case "follows-elsewhere": return "follows from your answers by another recorded route";
+    case "checked-here": return "follows (checked) from premises you accepted, by this route's Lean-checked result: conditional on those answers";
+    case "checked-elsewhere": return "follows (checked) from premises you accepted, by another route's Lean-checked result";
+    case "candidate": return "candidate — not checked: reached only by chaining recorded routes, which no single checked proof covers";
     case "conflict": return "you rejected it, yet your accepted answers reach it";
     default: return "open: not reached by your answers";
   }
@@ -387,7 +406,7 @@ function Catalogue({ core, model, scenario, history, name, onOpen }: {
       <h1 className={styles.title} id="catalogue-title">Walk through a recorded argument</h1>
       <p className={styles.lead}>
         Choose an argument to review its premises one at a time, or open its premise tree. Each argument here has a
-        Lean-checked result: if its premises are true, its conclusion follows. A checked result does not establish its
+        Lean-checked result: if its premises are true, its conclusion follows (routes marked “transcription only” re-present their premises and add no independent warrant). A checked result does not establish its
         premises; rejecting a premise blocks that route, not the conclusion. Your answers are the ones the{" "}
         <Link href="/">proposition deck</Link> and <Link href="/answers">your answers</Link> page use, saved on this device.
       </p>
@@ -409,7 +428,7 @@ function Catalogue({ core, model, scenario, history, name, onOpen }: {
         {groups.slice(0, shown).map(([conclusion, routes]) => (
           <li key={conclusion}>
             <h2 className={styles.groupTitle}>{name(conclusion)}</h2>
-            <p className={deck.note}><StandingBadge standing={core.standings[core.ids.indexOf(conclusion)]} /> · {routes.length} recorded checked {routes.length === 1 ? "route" : "routes"} · <PersonalBadge state={personalState(conclusion, scenario, history)} /></p>
+            <p className={deck.note}><StandingBadge standing={core.standings[core.ids.indexOf(conclusion)]} /> · {routes.length} recorded checked {routes.length === 1 ? "route" : "routes"} · <PersonalBadge state={personalState(conclusion, scenario, history, consequencesFor(model, scenario))} /></p>
             <ul className={styles.routes}>
               {routes.map((argument) => {
                 const coverage = reviewCoverage(model, argument.id, scenario, history);
@@ -421,7 +440,7 @@ function Catalogue({ core, model, scenario, history, name, onOpen }: {
                       <span className={styles.routeMeta}>
                         {argument.premises.length} {argument.premises.length === 1 ? "premise" : "premises"} · {STANDING_LABELS[argument.standing]}
                         {argument.transcriptionOnly ? " · transcription only" : ""} · {argument.topic} · reviewed {coverage.reviewed} of {coverage.total}
-                        {route === "supported" ? " · supported by your answers" : route === "blocked" ? " · blocked by your rejection" : ""}
+                        {route === "open" ? "" : ` · ${routeText(route)}`}
                       </span>
                     </button>
                   </li>
@@ -477,8 +496,8 @@ function ArgumentView(props: {
         </p>
         <details className={styles.meaning}><summary>Recorded explanation</summary><p>{argument.meaning}</p></details>
         <p className={styles.progress}>
-          Direct premises: {coverage.total} · reviewed {coverage.reviewed} · decided {coverage.decided} · follow from your answers {coverage.implied}.
-          {" "}Route: <strong>{route.status === "supported" ? "supported by your answers" : route.status === "blocked" ? "blocked by a rejected premise" : "open"}</strong>.
+          Direct premises: {coverage.total} · reviewed {coverage.reviewed} · decided {coverage.decided} · reached from your accepts {coverage.implied}.
+          {" "}Route: <strong>{routeText(route.status)}</strong>.
           {" "}Conclusion: {conclusionText(conclusionStatus(model, argument.id, scenario).kind)}.
           <span className={deck.note}> Counts measure your review coverage, never truth or strength.</span>
         </p>
@@ -495,7 +514,7 @@ function ArgumentView(props: {
 
       <ol aria-label="Direct premises (all required together)" className={styles.chips}>
         {premises.map((id, position) => {
-          const state = personalState(id, scenario, history);
+          const state = personalState(id, scenario, history, consequencesFor(model, scenario));
           const status = route.premises.find((entry) => entry.id === id)?.status;
           return (
             <li key={id}>
@@ -526,11 +545,11 @@ function Guided({ argument, card, current, decide, go, history, model, name, onA
   if (!current) {
     return (
       <div className={styles.panel}>
-        <p>No premise of this route is left undecided: each is answered or follows from your answers. Revisit any premise above, or see <button className={deck.textButton} onClick={() => go({ view: "summary" }, "replace")} type="button">where you stand</button>.</p>
+        <p>No premise of this route is left undecided: each is answered by you or reached from your accepts (marked checked or candidate). Revisit any premise above, or see <button className={deck.textButton} onClick={() => go({ view: "summary" }, "replace")} type="button">where you stand</button>.</p>
       </div>
     );
   }
-  const state = personalState(current, scenario, history);
+  const state = personalState(current, scenario, history, consequencesFor(model, scenario));
   const position = premises.indexOf(current);
   const supports = supportingRoutes(model, current).filter((id) => argumentsById.has(id));
   return (
@@ -539,7 +558,7 @@ function Guided({ argument, card, current, decide, go, history, model, name, onA
         {card ? (
           <PropositionDetails card={card} eyebrow={`Premise ${position + 1} of ${premises.length} · all premises are required together`} headingId="walk-proposition"
             status={<p className={styles.statusLine}><StandingBadge standing={standingOf(current)} /> <PersonalBadge state={state} /></p>}
-            why={<p>{queue.includes(current) ? "The next premise of this route you have not decided and that does not follow from your answers." : "You chose to revisit it."} This is navigation, not a judgment of truth.</p>} />
+            why={<p>{queue.includes(current) ? "The next premise of this route you have not decided and that is not reached from your accepts." : "You chose to revisit it."} This is navigation, not a judgment of truth.</p>} />
         ) : (
           <>
             <p className={deck.eyebrow}>Premise {position + 1} of {premises.length}</p>
@@ -553,7 +572,7 @@ function Guided({ argument, card, current, decide, go, history, model, name, onA
             <p className={deck.note}>Before answering you can explore {supports.length === 1 ? "the recorded checked route" : `the ${supports.length} recorded checked routes`} to this premise; you return here afterwards.</p>
             <ul>{supports.slice(0, 6).map((id) => (
               <li key={id}><button className={deck.textButton} onClick={() => onOpen(id, [...place.trail, { argument: argument.id, view: "guide", premise: current }])} type="button">{argumentsById.get(id)?.label ?? id}</button>
-                {" "}<span className={deck.note}>({STANDING_LABELS[argumentsById.get(id)!.standing]})</span></li>))}
+                {" "}<span className={deck.note}>({STANDING_LABELS[argumentsById.get(id)!.standing]}{argumentsById.get(id)!.transcriptionOnly ? " · transcription only" : ""})</span></li>))}
             </ul>
           </div>
         ) : null}
@@ -605,34 +624,37 @@ function PremiseTree({ argument, core, history, model, name, onOpenArgument, onR
 function Summary({ argument, conclusion, decide, go, history, model, name, onOpen, place, premises, route, scenario, argumentsById }:
   Parameters<typeof ArgumentView>[0] & { conclusion: string; route: ReturnType<typeof routeStatus> }) {
   const groups: Array<[string, string[]]> = [
-    ["Met: you accepted them or they follow from your answers", route.premises.filter((entry) => entry.status === "met").map((entry) => entry.id)],
+    ["Accepted by you", route.premises.filter((entry) => entry.status === "accepted").map((entry) => entry.id)],
+    ["Not accepted, but reached from your accepts (each is marked checked or candidate)", route.premises.filter((entry) => entry.status === "follows").map((entry) => entry.id)],
     ["Rejected by you: this route is blocked", route.premises.filter((entry) => entry.status === "rejected").map((entry) => entry.id)],
     ["In conflict: you rejected them, yet your accepted answers reach them", route.premises.filter((entry) => entry.status === "conflict").map((entry) => entry.id)],
     ["Unresolved: what this route still needs from you", route.premises.filter((entry) => entry.status === "missing").map((entry) => entry.id)],
   ];
   const alternatives = alternativeRoutes(model, argument.id, scenario);
-  const conclusionState = personalState(conclusion, scenario, history);
+  const conclusionState = personalState(conclusion, scenario, history, consequencesFor(model, scenario));
   const status = conclusionStatus(model, argument.id, scenario).kind;
   return (
     <section aria-labelledby="summary-title" className={styles.panel}>
       <h2 className={styles.panelTitle} id="summary-title">Where you stand on this route</h2>
       <p>
-        Route status: <strong>{route.status === "supported" ? "supported by your answers" : route.status === "blocked" ? "blocked" : "open"}</strong>.
+        Route status: <strong>{routeText(route.status)}</strong>.
         {" "}Conclusion: <strong>{conclusionText(status)}</strong>.
       </p>
       <p className={deck.note}>
-        {status === "follows-here"
-          ? "Under your answers the checked result applies: the conclusion follows if those premises are true. That is not an endorsement, and you may still accept or reject the conclusion yourself."
+        {status === "checked-here"
+          ? "Under your answers this route's Lean-checked result applies: the conclusion follows if the premises you accepted are true. That does not establish those premises, is not an endorsement, and you may still accept or reject the conclusion yourself."
           : route.status === "blocked"
             ? "A rejected premise blocks this route only. It does not refute the conclusion, and the theorem stays valid; another recorded route may avoid the rejected premise."
-            : "The conclusion does not yet follow from your answers by this route."}
+            : route.status === "candidate"
+              ? "Every premise is accepted or reached from your accepts, but some only through other recorded routes. Chaining matching statement ids is a candidate: no single checked proof covers the chain. Accepting those premises explicitly would make this route's checked result apply."
+              : "The conclusion does not follow from your answers by this route: some premises are still undecided."}
       </p>
       {groups.map(([title, ids]) => ids.length ? (
         <div key={title}>
           <h3 className={styles.subTitle}>{title}</h3>
           <ul className={styles.plain}>{ids.map((id) => (
             <li key={id}><button className={deck.textButton} onClick={() => go({ premise: id, view: "guide" }, "replace")} type="button">{name(id)}</button>
-              {" "}<span className={deck.note}>({personalLabel(personalState(id, scenario, history))})</span></li>))}
+              {" "}<span className={deck.note}>({personalLabel(personalState(id, scenario, history, consequencesFor(model, scenario)))})</span></li>))}
           </ul>
         </div>
       ) : null)}
@@ -651,11 +673,14 @@ function Summary({ argument, conclusion, decide, go, history, model, name, onOpe
             <li key={entry.id} className={styles.alternative}>
               <button className={deck.textButton} onClick={() => onOpen(entry.id, [...place.trail, { argument: argument.id, view: "summary", premise: null }])} type="button">{argumentsById.get(entry.id)?.label ?? entry.id}</button>
               <span className={deck.note}>
-                {" "}· {entry.status === "supported" ? "supported by your answers" : entry.status === "blocked" ? "blocked by your rejections" : "open"}
+                {" "}· {routeText(entry.status)}
+                {entry.rejected.length ? ` · blocked by your rejection of ${entry.rejected.length === 1 ? "one of its premises" : `${entry.rejected.length} of its premises`}` : ""}
                 {entry.omits.length ? ` · does not list ${entry.omits.length === 1 ? "your rejected premise" : `${entry.omits.length} of your rejected premises`}` : ""}
                 {entry.shares.length ? ` · also lists ${entry.shares.length === 1 ? "a premise you rejected" : `${entry.shares.length} premises you rejected`}` : ""}
-                {" "}· {entry.additional.length ? `needs ${entry.additional.length} more ${entry.additional.length === 1 ? "assumption" : "assumptions"}` : "needs nothing further from you"}
+                {entry.additional.length ? ` · needs ${entry.additional.length} more ${entry.additional.length === 1 ? "assumption" : "assumptions"}` : ""}
+                {entry.status === "supported" ? " · every premise is one you accepted" : ""}
               </span>
+              {entry.rejected.length ? <details><summary>Premises you rejected that it needs</summary><ul>{entry.rejected.map((id) => <li key={id}>{name(id)}</li>)}</ul></details> : null}
               {entry.additional.length ? <details><summary>Its additional assumptions</summary><ul>{entry.additional.map((id) => <li key={id}>{name(id)}</li>)}</ul></details> : null}
             </li>))}
           </ul>
@@ -699,7 +724,7 @@ function TreeNode({ id, path, ancestors, context, route }: {
         <span className={styles.nodeText}>
           <button className={styles.nodeName} onClick={() => onReview(id, route)} type="button">{name(id)}</button>
           <span className={styles.nodeMeta}>
-            <StandingBadge standing={standingOf(id)} /> <PersonalBadge state={personalState(id, scenario, history)} />
+            <StandingBadge standing={standingOf(id)} /> <PersonalBadge state={personalState(id, scenario, history, consequencesFor(model, scenario))} />
             {uses > 1 ? <span className={styles.shared}> shared: premise of {uses} catalogued routes</span> : null}
             {cycle ? <span className={styles.cycle}> cycle: already above on this branch, not expanded again</span> : null}
             {!routes.length ? <span className={deck.note}> no checked route concludes it</span> : null}

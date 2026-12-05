@@ -1,6 +1,7 @@
 import type { ForestTreeModel } from "./argument-forest";
 import type { AssumptionScenario } from "./argument-scenarios";
 import { activeCertifiedCores, type CertifiedBeliefCore } from "./belief-conflicts";
+import { consequencesOf, type Consequence, type ConsequenceKind } from "./worldview-deck";
 
 /**
  * The argument walkthrough and premise tree (#2233): navigation and
@@ -37,9 +38,9 @@ export const STANDING_LABELS: Record<StatementStanding, string> = {
 
 export const STANDING_EXPLANATIONS: Record<StatementStanding, string> = {
   established: "The frontier lists it as established: reached from self-evident or defended statements through verified results only.",
-  conditionally_supported: "A verified, non-transcription derivation concludes it and reaches the root; that derivation's own premises may still be open.",
-  connected_only: "Verified results connect it to the root (transcriptions, restatements or diagnostics) but carry no independent warrant.",
-  planned: "A recorded connection plan names the missing bridge to a root-path statement.",
+  conditionally_supported: "A verified non-transcription result concludes it and it reaches the root through verified non-transcription arguments (or the result supports a verified refutation of a recorded rival); the derivation's own premises may still be open.",
+  connected_only: "Verified results connect it to the root, but none by a substantive derivation (for example transcriptions, restatements, loop-backs, routes through unverified records, diagnostics or rival placements); the connection carries no independent warrant.",
+  planned: "A recorded connection plan on a result's conclusion names the missing bridge to a root-path statement; it is not yet connected.",
   open: "No verified result concluding it has one of the four standings: it is an open premise here.",
 };
 
@@ -115,16 +116,26 @@ export type PersonalState = {
   decision: Decision;
   /** Reached from explicit accepts through recorded checked routes (not an explicit decision). */
   implied: boolean;
+  /**
+   * How it follows, by the deck's rule (`consequencesOf`): `checked` when one
+   * Lean-checked result has all its premises explicitly accepted; `candidate`
+   * when it is reached only by chaining recorded routes. Null unless implied.
+   */
+  impliedKind: ConsequenceKind | null;
   /** Explicitly rejected, yet reached from explicit accepts. */
   conflict: boolean;
   review: "unviewed" | "viewed" | "skipped";
 };
 
-export function personalState(id: string, scenario: AssumptionScenario, history: ReviewHistory): PersonalState {
+export function personalState(
+  id: string, scenario: AssumptionScenario, history: ReviewHistory, consequences: ReadonlyMap<string, Consequence>,
+): PersonalState {
   const decision: Decision = scenario.accepted.has(id) ? "accepted" : scenario.denied.has(id) ? "rejected" : "none";
+  const implied = decision !== "accepted" && scenario.derived.has(id);
   return {
     decision,
-    implied: decision !== "accepted" && scenario.derived.has(id),
+    implied,
+    impliedKind: implied ? consequences.get(id)?.kind ?? "candidate" : null,
     conflict: scenario.conflicts.has(id),
     review: history.skipped.includes(id) ? "skipped" : history.viewed.includes(id) ? "viewed" : "unviewed",
   };
@@ -135,20 +146,29 @@ export function personalLabel(state: PersonalState): string {
   const parts: string[] = [];
   if (state.decision === "accepted") { parts.push("you accepted"); }
   else if (state.decision === "rejected") { parts.push("you rejected"); }
-  else if (state.implied) { parts.push("follows from your answers"); }
+  else if (state.implied) {
+    parts.push(state.impliedKind === "checked" ? "follows (checked) from your accepts" : "candidate — not checked: reached only by chaining routes");
+  }
   else { parts.push("undecided"); }
-  if (state.conflict) { parts.push("conflict: your accepted answers reach it"); }
+  if (state.conflict) { parts.push("conflict: routes from your accepts reach it"); }
   if (state.review === "skipped") { parts.push("skipped"); }
   else if (state.review === "viewed") { parts.push("reviewed"); }
   else { parts.push("not yet reviewed"); }
   return parts.join(" · ");
 }
 
-export type PremiseStatus = "met" | "rejected" | "conflict" | "missing";
+/** `accepted`: explicitly accepted; `follows`: not accepted, but reached from the visitor's accepts. */
+export type PremiseStatus = "accepted" | "follows" | "rejected" | "conflict" | "missing";
 
 export type RouteStatus = {
-  /** `supported`: every premise is accepted or follows; `blocked`: a premise is rejected; `open` otherwise. */
-  status: "supported" | "blocked" | "open";
+  /**
+   * `supported`: every premise is explicitly accepted, so this checked result
+   * applies to the visitor's answers; `candidate`: every premise is accepted or
+   * reached, but some only through other routes, so no single checked proof
+   * covers the chain (the deck's "Candidate — not checked"); `blocked`: a
+   * premise is rejected; `open` otherwise.
+   */
+  status: "supported" | "candidate" | "blocked" | "open";
   premises: Array<{ id: string; status: PremiseStatus }>;
 };
 
@@ -158,22 +178,27 @@ export function routeStatus(model: ForestTreeModel, argumentId: string, scenario
   const premises = [...new Set(argument?.premises ?? [])].map((id) => {
     const status: PremiseStatus = scenario.conflicts.has(id) ? "conflict"
       : scenario.denied.has(id) ? "rejected"
-        : scenario.reachable.has(id) ? "met" : "missing";
+        : scenario.accepted.has(id) ? "accepted"
+          : scenario.reachable.has(id) ? "follows" : "missing";
     return { id, status };
   });
   const status = premises.some((entry) => entry.status === "rejected" || entry.status === "conflict") ? "blocked"
-    : premises.every((entry) => entry.status === "met") ? "supported" : "open";
+    : premises.every((entry) => entry.status === "accepted") ? "supported"
+      : premises.every((entry) => entry.status === "accepted" || entry.status === "follows") ? "candidate" : "open";
   return { status, premises };
 }
 
 export type ConclusionStatus =
-  | { kind: "accepted" | "rejected" | "follows-here" | "follows-elsewhere" | "conflict" | "open" };
+  | { kind: "accepted" | "rejected" | "checked-here" | "checked-elsewhere" | "candidate" | "conflict" | "open" };
 
 /**
- * The conclusion's conditional status for the visitor. `follows-here`: this
- * route's premises all hold for the visitor, so the checked result applies;
- * `follows-elsewhere`: another recorded route reaches it; `conflict`: the
- * visitor rejected it, yet accepted premises reach it. Never an endorsement.
+ * The conclusion's conditional status for the visitor, by the deck's
+ * consequence rule (`consequencesOf`), never a new one. `checked-here`: this
+ * route's premises are all explicitly accepted, so its checked result applies;
+ * `checked-elsewhere`: another single checked result has all its premises
+ * accepted; `candidate`: reached only by chaining recorded routes, which no
+ * single checked proof covers; `conflict`: the visitor rejected it, yet
+ * accepted premises reach it. Never an endorsement.
  */
 export function conclusionStatus(model: ForestTreeModel, argumentId: string, scenario: AssumptionScenario): ConclusionStatus {
   const argument = model.arguments[argumentId];
@@ -182,8 +207,9 @@ export function conclusionStatus(model: ForestTreeModel, argumentId: string, sce
   if (scenario.conflicts.has(target)) { return { kind: "conflict" }; }
   if (scenario.accepted.has(target)) { return { kind: "accepted" }; }
   if (scenario.denied.has(target)) { return { kind: "rejected" }; }
-  if (routeStatus(model, argumentId, scenario).status === "supported") { return { kind: "follows-here" }; }
-  if (scenario.reachable.has(target)) { return { kind: "follows-elsewhere" }; }
+  const consequence = consequencesOf(model, scenario).get(target);
+  if (consequence?.kind === "checked") { return { kind: consequence.routes.includes(argumentId) ? "checked-here" : "checked-elsewhere" }; }
+  if (consequence) { return { kind: "candidate" }; }
   return { kind: "open" };
 }
 
@@ -191,6 +217,8 @@ export type Alternative = {
   id: string;
   /** Its premises the visitor has not accepted and that do not follow: the additional assumptions. */
   additional: string[];
+  /** Its own premises the visitor rejected (or rejected while accepted answers reach them): it is blocked until one is reversed. */
+  rejected: string[];
   /** Premises of the selected route the visitor rejected that this route does not list directly. */
   omits: string[];
   /** Rejected premises it lists too. */
@@ -217,6 +245,7 @@ export function alternativeRoutes(model: ForestTreeModel, argumentId: string, sc
       return {
         id: argument.id,
         additional: route.premises.filter((entry) => entry.status === "missing").map((entry) => entry.id),
+        rejected: route.premises.filter((entry) => entry.status === "rejected" || entry.status === "conflict").map((entry) => entry.id),
         omits: rejected.filter((id) => !premises.has(id)),
         shares: rejected.filter((id) => premises.has(id)),
         status: route.status,
@@ -278,7 +307,11 @@ export function decodeTrail(raw: string | null): TrailStop[] {
 /** Review coverage of an argument's direct premises: counts of coverage, never of truth or strength. */
 export function reviewCoverage(model: ForestTreeModel, argumentId: string, scenario: AssumptionScenario, history: ReviewHistory) {
   const premises = [...new Set(model.arguments[argumentId]?.premises ?? [])];
-  const states = premises.map((id) => personalState(id, scenario, history));
+  const states = premises.map((id) => ({
+    review: history.skipped.includes(id) ? "skipped" : history.viewed.includes(id) ? "viewed" : "unviewed",
+    decision: scenario.accepted.has(id) ? "accepted" : scenario.denied.has(id) ? "rejected" : "none",
+    implied: !scenario.accepted.has(id) && scenario.derived.has(id),
+  }));
   return {
     total: premises.length,
     reviewed: states.filter((state) => state.review !== "unviewed").length,
