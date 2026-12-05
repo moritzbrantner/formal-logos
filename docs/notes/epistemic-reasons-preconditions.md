@@ -2276,13 +2276,15 @@ fixed-initial-history proposal illustrate how a rival can explain downstream
 occurrences by laws and earlier conditions. His modal proposal puts the relevant
 absence world in question. Sharing initial history leaves open the numerical
 identity of a particular bearer across metaphysical possibilities and the reason
-for its actual existence.
-Likewise, a proponent of a necessary personal or impersonal bearer still needs
+for its actual existence. In §VII Oppy treats ontological necessities as
+theoretical primitives and limits his comparison of the cost of a necessary
+initial singularity with a necessary god to general causal considerations.
+The simulated brute stop in #2331 is contingent. A proponent of a necessary personal or impersonal bearer still needs
 warrant for that bearer's necessity and for any claimed intrinsic explanation.
-Giving each account its own stopping criterion tests internal consistency.
-The criterion that a terminal fact has no admitted reason will accept a brute
+The own-criterion rule checks whether each posit meets its account's
+declared stopping criterion. The criterion that a terminal fact has no admitted reason will accept a brute
 terminal without showing that terminality merits exemption.
-[Oppy §§I–II, VI–VII](../../corpus/claims/oppy-shared-laws-initial-history.json),
+[Oppy §§I–II, VI–VII](../../corpus/passages/oppy-universe-no-cause.json),
 [fixed-history identity analysis](fixed-initial-history-535.md#oppys-modal-readings-in-the-pinned-chapter).
 
 **Provisional judgment.** Contingency gives a defensible, symmetric reason to
