@@ -956,3 +956,74 @@ selected relation admits non-productive intrinsic reasons. Reopen if a
 faithful presentation of the productive reading shows an independently
 entered member of the bearer's borrowed region.
 [Research attempt](../../corpus/attempts/d1648565-cc83-4900-b50e-415bd35b9b4f.json).
+
+### Does bearer-priority give the weak return? (#2316, 2026-12-05)
+
+Two conditional derivations of `e25ee66e` give the same weak return to
+the selected source in result `88cd2e74`. Both require
+`SelectedSourceExercise` (`0f2d357f`). It identifies the source with the
+label of an actually occurring exercise of the same bearer at the same
+world. The interpretation requires fidelity of that label to the exercise.
+
+- Priority route `c762879f` combines `d07314a3` with
+  `BearerPriorityToWeakGround` (`48c208ec`). The latter is a separate
+  interpretation of bearer-priority in the chosen presentation. The
+  pair of controls `08febbbd` holds the occurrence, bearer-priority,
+  selected source and actual necessary self-edge fixed. One consistent
+  presentation gives strict contribution and lacks the weak return. The
+  other gives the weak return and lacks strict contribution. Both contain
+  only the one stipulated sequent and use opposite ranks for the two
+  facts. This is a formal non-entailment of the weak return from
+  bearer-priority, even with source coverage and strict contribution.
+- Full-ground route `97f36b71` uses `ExerciseFullGroundWithBearer`
+  (`04120185`). A full ground of the exercise may include the bearer's
+  existence among several members. Weak-full subsumption supplies the
+  partial return. This route needs no mixed priority assumptions. The
+  premise assumes a derivable weak full ground. Its antecedents can
+  include the exercise label itself or enabling inputs. Subsumption yields
+  weak partial ground, leaving any independent complete explanation of the
+  exercise open. The premise is stated at exercise level for reuse outside
+  the self-edge argument. The application here needs it only for the acts
+  matched by `0f2d357f` at selected self-edges.
+
+**Provisional assessment.** Once an act is identified as the very operation
+of a bearer, its performance as that operation requires the bearer's being
+available. A running counter's transition illustrates this dependence. The
+mechanism requires the identified counter to be present in its current state
+and a trigger. That supports the availability premise for the preidentified
+act, while leaving its positive existence fact's role as partial ground or
+enabler open. It gives no evidence that the act supplies the bearer's
+existence. On the recorded process-first account an organized exercise and
+its bearer can be constituted together. Process individuation gives that
+account its foothold, since replacing the organizing activity can change
+which individual persists. This leaves its application to the exact bearer
+and activity at issue open. [Bearer-priority comparison](unique-feedback-explanation-311.md#provisional-judgments-at-the-fixed-token-scope)
+
+A strict, autonomous essence fact remains a candidate on a bearer-projected
+account of reasons. The formal control `f6c30939` selects the essential
+fact as the source in the same one-world profile. A singleton strict full
+ground runs from the essential fact to existence, and a weak partial ground
+runs from existence to the exercise. The rank proof excludes the weak
+return to the essential fact. The exercise-priority export holds and the
+source-coverage premise fails by the distinct fact constructors. The
+presentation allows the two descriptions to coexist. Its fact labels
+supply no reason that this intrinsic explanation applies to a real bearer
+or that the selected present-support relation admits it.
+
+The application needs a faithful map that tracks the actual occurrence, the
+identity of the source fact and the same bearer's existence in the same
+respect as the explanandum. `SelectedSourceExercise` encodes token matching
+and label equality. Occurrence is a supplied predicate and the label map
+needs semantic warrant. The premise contains no production field or label
+injectivity requirement. `SelfEdgeSourceStrict` supplies the separate
+formal strict partial ground. A productive reading of that ground needs
+positive evidence that the very exercise identified as the source supplies
+the bearer's positive existence. The available example supplies no such
+evidence. The priority route still needs a reason to export weak partial
+ground and the full-ground route still needs a faithful grounding account
+with bearer existence among its members. Using either return to derive the
+ban through `88cd2e74` additionally requires PLG consistency and strict
+contribution. Reassess when a case discriminates constitutive
+involvement of the same bearer actuality from enabling or process-first
+constitution, then test its applicability to present existential supply.
+[Research attempt](../../corpus/attempts/d1648565-cc83-4900-b50e-415bd35b9b4f.json).

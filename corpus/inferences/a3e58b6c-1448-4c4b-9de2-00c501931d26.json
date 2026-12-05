@@ -1,0 +1,10 @@
+{
+  "id": "a3e58b6c-1448-4c4b-9de2-00c501931d26",
+  "label": "Fixed existence assertion separates representation from sincerity and accuracy (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "e6aba8c4-32fb-4146-ab33-e01d79bbaaef",
+  "rule": "Reuse the exemplar output, check the existence calibration, and evaluate both assent assignments",
+  "meaning": "Analyst finite diagnostic, attribution deferred. Keep the bearer, world, effect, exemplar output, existence content, assertion domain and independently specified legacy assertion profile fixed. The same representation and content assertion truth hold for both assent assignments. In the changed profile, actual assent to the false countercontent in the shared domain witnesses the failure of scoped accuracy, and the unchanged true assertion without assent to it witnesses the failure of sincerity. The scope is that of these fixed interfaces and assignments. The causal and cognitive interpretation and any application to the case's selected bearer remain open.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

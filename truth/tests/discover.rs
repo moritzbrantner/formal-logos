@@ -8,6 +8,10 @@ use std::{
     path::{Path, PathBuf},
     process::{Command, Output},
 };
+use truth::{
+    Corpus,
+    discover::{Pool, pool_ids},
+};
 
 const BINARY: &str = env!("CARGO_BIN_EXE_truth");
 const TARGET: &str = "11111111-1111-4111-8111-111111111111";
@@ -229,10 +233,73 @@ fn exact_bundle_reuses_certification_and_rejection_filters() {
 }
 
 #[test]
+fn a_superseded_derivation_is_neither_known_nor_admitted_to_the_proved_pool() {
+    let fixture = fixture("supersession");
+    for (argument, index, marker) in [
+        (
+            "previous",
+            0,
+            Some(
+                json!({"by": "replacement", "reason": "Different premises", "reference": "#2348"}),
+            ),
+        ),
+        ("replacement", 1, None),
+    ] {
+        let inference = format!("{argument}-inference");
+        let mut record = json!({"id": argument, "conclusion_statement_id": TARGET,
+            "meaning": "fixture", "premise_statement_ids": [premise(index)], "inference_ids": [inference]});
+        if let Some(marker) = marker {
+            record["superseded"] = marker;
+        }
+        write(
+            &fixture.0,
+            &format!("corpus/arguments/{argument}.json"),
+            &record.to_string(),
+        );
+        write(
+            &fixture.0,
+            &format!("corpus/inferences/{argument}.json"),
+            &json!({
+                "id": inference, "meaning": "fixture", "input_statement_ids": [premise(index)],
+                "output_statement_id": TARGET, "rule": "fixture",
+                "assumption_statement_ids": [], "discharged_statement_ids": []
+            })
+            .to_string(),
+        );
+        write(&fixture.0, &format!("corpus/results/{argument}.json"), &json!({
+            "id": format!("{argument}-result"), "argument_id": argument,
+            "challenge_module": "Fixture.Challenge", "solution_module": "Fixture.Solution",
+            "theorem": "Fixture.proof", "comparator_config": "fixture.json", "status": "solution-present"
+        }).to_string());
+    }
+
+    let found = report(&truth(&fixture.0, &["--premise", "STMT-P0"]));
+    assert_eq!(found["findings"][0]["kind"], "discovery", "{found}");
+    let known = report(&truth(&fixture.0, &["--premise", "STMT-P1"]));
+    assert_eq!(
+        known["findings"][0]["filters"][0]["filter"], "known",
+        "{known}"
+    );
+
+    let corpus = Corpus::load(&fixture.0).unwrap();
+    // When the live certificate is a transcription, only the old result
+    // would qualify this conclusion for the proved pool.
+    let frontier = json!({"transcription_results": {"replacement-result": {}}});
+    assert!(!pool_ids(&corpus, &frontier, Pool::Proved).contains(TARGET));
+    assert!(pool_ids(&corpus, &json!({}), Pool::Proved).contains(TARGET));
+}
+
+#[test]
 fn invalid_exact_inputs_fail_before_building() {
     let fixture = fixture("invalid");
     for (args, code, message) in [
-        (vec!["--premise", "missing"], 3, "unknown premise"),
+        (vec!["--premise", "missing"], 3, "no statement has this id"),
+        (
+            vec!["--premise", "aaaaaaaa"],
+            3,
+            "the prefix names 10 statements",
+        ),
+        (vec!["--premise", "3333"], 2, "no lean_declaration"),
         (vec!["--premise", ""], 2, "non-empty"),
         (vec!["--premise", "Unbound"], 2, "no lean_declaration"),
         (vec!["--premise", "Target"], 2, "target is also a premise"),
@@ -264,6 +331,79 @@ fn invalid_exact_inputs_fail_before_building() {
             "invalid input reached the build: {args:?}"
         );
     }
+}
+
+fn run_targets(root: &Path, args: &[&str]) -> Output {
+    Command::new(BINARY)
+        .args(["--root"])
+        .arg(root)
+        .args(["--json", "discover"])
+        .args(args)
+        .env_remove("TRUTH_ZIPPERPOSITION")
+        .output()
+        .unwrap()
+}
+
+#[test]
+fn a_target_id_prefix_resolves_or_fails_clearly() {
+    let fixture = fixture("prefix");
+    // A unique uuid prefix names its statement, as the full uuid does.
+    let view = report(&run_targets(
+        &fixture.0,
+        &["--target", "11111111", "--premise", "STMT-P0"],
+    ));
+    assert_eq!(
+        view["findings"][0]["target"]["statement_id"], TARGET,
+        "{view}"
+    );
+    assert!(view["skipped"].as_array().unwrap().is_empty());
+    let before = calls(&fixture.0).len();
+    for (target, code, message) in [
+        ("aaaaaaaa", 3, "the prefix names 10 statements"),
+        ("4444", 3, "no statement has this id, label or id prefix"),
+        ("33333333", 2, "has no lean_declaration"),
+        ("Unbound", 2, "has no lean_declaration"),
+    ] {
+        let output = run_targets(&fixture.0, &["--target", target, "--premise", "STMT-P0"]);
+        let stderr = String::from_utf8_lossy(&output.stderr);
+        assert_eq!(output.status.code(), Some(code), "{target}: {stderr}");
+        assert!(stderr.contains(message), "{target}: {stderr}");
+        assert!(
+            stderr.contains(&format!("--target {target}")),
+            "{target}: {stderr}"
+        );
+    }
+    assert_eq!(
+        calls(&fixture.0).len(),
+        before,
+        "an invalid target reached the build"
+    );
+}
+
+#[test]
+fn explain_retrieval_ranks_and_searches_nothing() {
+    let fixture = fixture("explain");
+    let view = report(&truth(
+        &fixture.0,
+        &["--explain-retrieval", "--premise-pool", "all"],
+    ));
+    assert_eq!(view["options"]["explain_retrieval"], true);
+    let retrieval = view["retrieval"].as_array().unwrap();
+    assert_eq!(retrieval.len(), 1, "{view}");
+    assert_eq!(retrieval[0]["target"]["statement_id"], TARGET);
+    // The fixture export shares no vocabulary: nothing is admitted.
+    assert!(retrieval[0]["candidates"].as_array().unwrap().is_empty());
+    let calls = calls(&fixture.0);
+    assert!(calls.iter().any(|c| c["stage"] == "export"));
+    assert!(
+        !calls
+            .iter()
+            .any(|c| c["stage"] == "search" || c["stage"] == "certify")
+    );
+    // Explanation is of ranked retrieval only.
+    let output = truth(&fixture.0, &["--explain-retrieval", "--premise", "STMT-P0"]);
+    assert_eq!(output.status.code(), Some(2));
+    assert!(String::from_utf8_lossy(&output.stderr).contains("--explain-retrieval"));
 }
 
 #[test]

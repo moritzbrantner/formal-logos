@@ -882,6 +882,27 @@ impl Aliases {
         Vec::new()
     }
 
+    /// The record ids of `kind` that start with `prefix`, sorted: a short
+    /// uuid prefix as printed in reports (`3273cc64`). Only a lowercase hex
+    /// prefix (dashes allowed) of at least four characters is looked up.
+    pub fn ids_with_prefix(&self, prefix: &str, kind: &str) -> Vec<String> {
+        if prefix.len() < 4
+            || !prefix
+                .chars()
+                .all(|c| c.is_ascii_digit() || ('a'..='f').contains(&c) || c == '-')
+        {
+            return Vec::new();
+        }
+        let mut ids: Vec<String> = self
+            .kinds_of
+            .iter()
+            .filter(|(id, kinds)| id.starts_with(prefix) && kinds.contains(kind))
+            .map(|(id, _)| id.clone())
+            .collect();
+        ids.sort();
+        ids
+    }
+
     /// The uuid `token` names.
     pub fn resolve(&self, token: &str, kinds: Option<&[&str]>) -> Result<String, Unresolved> {
         let found = self.candidates(token, kinds);
@@ -975,6 +996,29 @@ mod tests {
         assert_eq!(hex, "a9993e364706816aba3e25717850c26c9cd0d89d");
         assert!(is_uuid("53964cbe-5831-5812-af33-4d87896d47a7"));
         assert!(!is_uuid("53964CBE-5831-5812-af33-4d87896d47a7"));
+    }
+
+    #[test]
+    fn ids_with_prefix_reads_short_uuid_prefixes_only() {
+        let mut aliases = Aliases::default();
+        for id in [
+            "3273cc64-1739-4319-9fd2-73506ba29e20",
+            "3273aaaa-1739-4319-9fd2-73506ba29e20",
+        ] {
+            let record: Obj =
+                serde_json::from_value(serde_json::json!({"id": id, "label": id})).unwrap();
+            aliases.add("statements", &record);
+        }
+        assert_eq!(
+            aliases.ids_with_prefix("3273cc64", "statements"),
+            ["3273cc64-1739-4319-9fd2-73506ba29e20"]
+        );
+        assert_eq!(aliases.ids_with_prefix("3273", "statements").len(), 2);
+        // Another kind, too short a prefix, or no hex: nothing.
+        assert!(aliases.ids_with_prefix("3273cc64", "arguments").is_empty());
+        assert!(aliases.ids_with_prefix("327", "statements").is_empty());
+        assert!(aliases.ids_with_prefix("God!", "statements").is_empty());
+        assert!(aliases.ids_with_prefix("3273CC64", "statements").is_empty());
     }
 
     #[test]

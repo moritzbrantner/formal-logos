@@ -1,0 +1,10 @@
+{
+  "id": "6e266fda-a137-423f-9844-7361a2da8707",
+  "label": "Check actual existence-token transfer with a fixed contingent-fact PSR model (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "6d7deb38-bb90-42e2-b842-ba862850c66d",
+  "rule": "Use the existing necessary-ground and contingent-choice fact arena with two token assignments",
+  "meaning": "Reuse the existing arena coverage and coherence. At false, its contingent choice bearer has an explained existence proposition. With empty tokens it has no existence token, so transfer and the local token PSR fail. The specified token for that bearer at false gives transfer there, and the projection result applies. This tests exactly the formal independence of the separate token relation on the fixed fact arena.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

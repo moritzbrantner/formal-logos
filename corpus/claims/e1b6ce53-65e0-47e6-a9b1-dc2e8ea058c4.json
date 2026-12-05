@@ -1,0 +1,18 @@
+{
+  "id": "e1b6ce53-65e0-47e6-a9b1-dc2e8ea058c4",
+  "label": "Alexander R. Pruss, LCA §2.1: on the restricted PSR, every contingent fact has an explanation",
+  "statement_id": "5a07cebc-9d3a-438c-8a32-940e9f4e2502",
+  "source_id": "1af21533-3d87-520f-9fb4-b6c84e2f7a08",
+  "locator": "§2.1, opening two paragraphs",
+  "attribution": "The passage states that, on the restricted formulation, every contingently true proposition has an explanation, which is the premise.",
+  "interpretation": "This records the restricted formulation presented in §2.1; the later defense in the already-pinned §2.3.2.3 explicitly adopts contingent-proposition scope without demanding the best kind of explanation. The selected-world formulation instantiates the scope at one world and treats the arena relation as admitted explanation there. Pruss accepts truth of the explaining proposition (§2.3.2.1, premise (14)) and argues that a non-entailing reason can qualify (§2.3.2.2). The bound proposition isolates coverage; source-faithful application requires interpreting the relation as good-enough actual explanation with a true explaining proposition. The Lean coverage predicate by itself imposes neither factivity nor independent adequacy. The text does not state the analyst ontology, accessibility relation or existence-token projection. The distinct rationale for restricting scope in §2.1 is limited understanding of what explains necessary truths, illustrated by the need to identify an explanatory proof and appropriate starting axioms. The section considers replies for explanations of necessary truths.",
+  "status": "formalized",
+  "definition_ids": [
+    "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f"
+  ],
+  "disambiguation_ids": [
+    "f9e260b1-c206-5d41-a054-fac13cf68e67"
+  ]
+}

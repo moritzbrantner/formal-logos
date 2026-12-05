@@ -5,8 +5,10 @@ import {
   claimsForResult,
   findArgument,
   findClaim,
+  findResult,
   findStatement,
   getCorpus,
+  recordRef,
   resultsForClaim,
   termsFor,
   usesOfTerm,
@@ -44,6 +46,18 @@ describe("definitions and disambiguations (#204)", () => {
 });
 
 describe("corpus reader", () => {
+  test("excludes superseded derivations from the live corpus and keeps their successors", () => {
+    const corpus = getCorpus();
+    expect(findArgument(corpus, "15374d2f-4765-51a9-9808-0ff403ddb013")).toBeUndefined();
+    expect(findResult(corpus, "eefabfd5-7e32-5fee-9771-c2e65e3daa65")).toBeUndefined();
+    const successor = findResult(corpus, "ec696f4e-9d56-4cce-9e02-576d16c02bca");
+    expect(successor?.argument.id).toBe("83933a50-4d49-4ef8-9761-6dbd3a1b655e");
+    expect(corpus.supersededResults.get("eefabfd5-7e32-5fee-9771-c2e65e3daa65")?.argument.conclusion_statement_id)
+      .toBe(successor?.argument.conclusion_statement_id);
+    expect(recordRef(corpus, "15374d2f-4765-51a9-9808-0ff403ddb013")?.kind).toBe("argument");
+    expect(recordRef(corpus, "eefabfd5-7e32-5fee-9771-c2e65e3daa65")?.kind).toBe("result");
+  });
+
   test("reuses a production build snapshot but reloads outside production", () => {
     const originalMode = process.env.NODE_ENV;
     try {

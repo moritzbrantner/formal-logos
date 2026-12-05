@@ -1,0 +1,16 @@
+{
+  "id": "0f2d357f-efd7-47f1-965d-89ab3654a72b",
+  "label": "A NECESSARY_2 self-edge presents an occurring exercise of the same bearer",
+  "paraphrase": "Open analyst premise. At each selected self-edge of a concrete bearer necessary relative to w, at a world v where that bearer exists, some occurring act token belongs to that bearer and world, and the selected supporting fact equals the other-fact label of that token. Applicability requires interpreting the label as the fact of the exercise.",
+  "lean_declaration": "TruthCore.Causality.ExerciseBorrowing.SelectedSourceExercise",
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "e21a82a2-5129-554c-947e-597f22a567ab"
+  ],
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"
+  ]
+}

@@ -113,6 +113,7 @@ public import TruthCore.Causality.DirectEsseRootUniquenessAtBeing
 public import TruthCore.Causality.DivineVeracity1410
 public import TruthCore.Causality.DivineVeracityAssembly1732
 public import TruthCore.Causality.DivineVeracityContent1410
+public import TruthCore.Causality.DivineVeracitySelectedExistence1732
 public import TruthCore.Causality.DoxasticVeracity
 public import TruthCore.Causality.DurationMeasureCandidates
 public import TruthCore.Causality.EndlessTemporalDuration
@@ -127,6 +128,7 @@ public import TruthCore.Causality.EssentialPower
 public import TruthCore.Causality.EternityDefinitionFork
 public import TruthCore.Causality.EventIdentityProfiles
 public import TruthCore.Causality.EventStatePreservation
+public import TruthCore.Causality.ExerciseBorrowing
 public import TruthCore.Causality.ExerciseContribution
 public import TruthCore.Causality.ExerciseEndpointControls
 public import TruthCore.Causality.ExistenceAccountIntegration

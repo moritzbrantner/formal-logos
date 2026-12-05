@@ -18,7 +18,7 @@
 //! `--write-spec` writes an `argument_batch.py` spec draft and a Solution draft
 //! and nothing else. A target without a proof is unresolved, never refuted.
 
-use crate::{Corpus, parameter_tags, prove_sweep, senses, subprocess};
+use crate::{Corpus, parameter_tags, prove_sweep, senses, subprocess, supersession};
 use serde_json::{Value, json};
 use std::{
     collections::{BTreeMap, BTreeSet, HashMap},
@@ -109,6 +109,9 @@ pub struct Options {
     /// definitionally equal type across modules. Diagnostic only: every goal
     /// is marked [`CEILING`] and none is a discovery, a certificate or a spec.
     pub bind_by_name: bool,
+    /// Retrieval only: rank each target's candidates with their score
+    /// components (`--explain-retrieval`) and search nothing.
+    pub explain_retrieval: bool,
 }
 
 impl Default for Options {
@@ -124,6 +127,7 @@ impl Default for Options {
             batch: 6,
             modules: Vec::new(),
             bind_by_name: false,
+            explain_retrieval: false,
         }
     }
 }
@@ -148,6 +152,14 @@ pub struct Vocabulary {
     /// constants of those fields' types; empty otherwise. Aligned with
     /// `binders` (#1845).
     pub binder_uses: Vec<BTreeSet<String>>,
+    /// The declaration is a TruthCore structure type (`Signature`).
+    pub structure: bool,
+    /// For a projection function of a TruthCore structure, that structure;
+    /// empty otherwise (`Signature.IsGod` → `Signature`).
+    pub projection_of: String,
+    /// The projection returns a type (`Signature.Being : Type`): a carrier
+    /// field, which names a domain rather than content.
+    pub carrier_field: bool,
 }
 
 /// Parses the `StatementConstants.lean` export.
@@ -200,6 +212,9 @@ pub fn parse_vocabulary(value: &Value) -> Result<BTreeMap<String, Vocabulary>, S
                 binder_types: strings("binder_types"),
                 binder_fields: nested("binder_fields"),
                 binder_uses: nested("binder_uses"),
+                structure: row["structure"].as_bool().unwrap_or(false),
+                projection_of: row["projection_of"].as_str().unwrap_or_default().to_owned(),
+                carrier_field: row["carrier_field"].as_bool().unwrap_or(false),
             },
         );
     }
@@ -223,7 +238,7 @@ pub struct Known {
     pub conclusion: String,
 }
 
-/// The verified derivation graph: every argument a result verifies.
+/// The live verified derivation graph.
 #[derive(Default)]
 pub struct Graph {
     pub arguments: Vec<Known>,
@@ -240,7 +255,7 @@ impl Graph {
             .collect();
         let mut arguments = Vec::new();
         for (id, record) in corpus.records_by_id("arguments") {
-            if !verified.contains(id) {
+            if !verified.contains(id) || supersession::is_superseded(&record.fields) {
                 continue;
             }
             let fields = &record.fields;
@@ -412,6 +427,7 @@ pub fn pool_ids(corpus: &Corpus, report: &Value, pool: Pool) -> BTreeSet<String>
             let transcriptions = keys("transcription_results");
             let arguments: HashMap<&str, &str> = corpus
                 .records_by_id("arguments")
+                .filter(|(_, r)| !supersession::is_superseded(&r.fields))
                 .filter_map(|(id, r)| {
                     Some((id, r.fields.get("conclusion_statement_id")?.as_str()?))
                 })
@@ -530,7 +546,13 @@ impl SenseTags {
 
     pub fn new(corpus: &Corpus) -> Result<Self, String> {
         let tags = parameter_tags::ParameterTags::from_corpus(corpus)?;
-        Ok(Self::from_parts(&tags, corpus.records("arguments")))
+        Ok(Self::from_parts(
+            &tags,
+            corpus
+                .records("arguments")
+                .into_iter()
+                .filter(|argument| !supersession::is_superseded(argument)),
+        ))
     }
 
     /// `[declaration, binder, key]` for the binding policy of
@@ -613,6 +635,9 @@ pub struct Candidate {
     /// The original direct candidate that admitted this second-hop addition.
     /// Retrieval provenance only, not a proof dependency; `None` is direct.
     pub via: Option<String>,
+    /// The score's components (`--explain-retrieval`): what admitted the
+    /// candidate and what ranked it.
+    pub explain: Value,
 }
 
 /// Ranks premises without displacing the direct candidates. When direct
@@ -690,6 +715,63 @@ pub fn rank(
     ranked
 }
 
+/// Whether the constant `c` is a structure type or a carrier field of one
+/// (`Signature`, `Signature.Being : Type`): it says that a statement speaks of
+/// such a value, not what it says of it, as a carrier binder `B : Type` does.
+/// Such constants are no shared vocabulary (#1784). Unknown constants are not.
+fn frame_constant(vocabulary: &BTreeMap<String, Vocabulary>, c: &str) -> bool {
+    vocabulary
+        .get(c)
+        .is_some_and(|v| v.structure || (!v.projection_of.is_empty() && v.carrier_field))
+}
+
+/// Whether the constant `c` is a carrier field of a structure
+/// (`Signature.Being : Type`).
+fn carrier_constant(vocabulary: &BTreeMap<String, Vocabulary>, c: &str) -> bool {
+    vocabulary
+        .get(c)
+        .is_some_and(|v| !v.projection_of.is_empty() && v.carrier_field)
+}
+
+/// The non-carrier fields of the structure `structure` that `constants` (a
+/// declaration's closed vocabulary) use: the projection functions the export
+/// marks as fields of that structure.
+fn fields_used<'a>(
+    vocabulary: &BTreeMap<String, Vocabulary>,
+    constants: &'a BTreeSet<String>,
+    structure: &str,
+) -> BTreeSet<&'a String> {
+    constants
+        .iter()
+        .filter(|c| {
+            vocabulary
+                .get(*c)
+                .is_some_and(|v| v.projection_of == structure && !v.carrier_field)
+        })
+        .collect()
+}
+
+/// Whether a candidate binder of type `head` can count as joining a target
+/// binder of that type. For a structure (`σ : Signature`) it does only when
+/// the two statements use a common field of it: a statement about
+/// `σ.RoseFromTheDead` and one about `σ.IsGod` share the bundle's type and
+/// nothing they say. When either uses no field (the value is passed whole to a
+/// binder), the fields cannot decide and the type match stands. A type that is
+/// no exported structure keeps the type match.
+fn fields_agree(
+    vocabulary: &BTreeMap<String, Vocabulary>,
+    candidate: &BTreeSet<String>,
+    goal: &BTreeSet<String>,
+    head: &str,
+) -> bool {
+    if !vocabulary.get(head).is_some_and(|v| v.structure) {
+        return true;
+    }
+    let a = fields_used(vocabulary, candidate, head);
+    let b = fields_used(vocabulary, goal, head);
+    a.is_empty() || b.is_empty() || !a.is_disjoint(&b)
+}
+
 /// Ranks pool statements as premises for `target`. A candidate must share
 /// project vocabulary or a definition with the target, and at least one
 /// parameter name, so that its binders can be identified with the target's,
@@ -699,7 +781,11 @@ pub fn rank(
 /// or projects to (type fit), the share of its TruthCore constants the target uses
 /// (precision) and of the target's constants it uses (recall), plus shared
 /// definitions, the same module, a strength order with the target and a
-/// projection fit. A ranking only: Lean decides whether the types compose.
+/// projection fit. A shared structure counts per field both statements use:
+/// the structure type and its carrier fields are no vocabulary, and a
+/// structure binder (by name or projection) fits only when the two use a common
+/// field of it (`fields_agree`, #1784). A ranking only: Lean decides whether
+/// the types compose.
 fn rank_direct(
     target: &Statement,
     pool: &[&Statement],
@@ -725,6 +811,11 @@ fn rank_direct(
         .map(String::as_str)
         .filter(|t| !t.is_empty())
         .collect();
+    let goal_content: BTreeSet<&String> = goal
+        .constants
+        .iter()
+        .filter(|c| !frame_constant(vocabulary, c))
+        .collect();
     let strength = |a: &str, b: &str| {
         weaker.get(a).is_some_and(|w| w.contains(b)) || weaker.get(b).is_some_and(|w| w.contains(a))
     };
@@ -733,43 +824,76 @@ fn rank_direct(
         .filter(|s| s.id != target.id && s.declaration != target.declaration)
         .filter_map(|s| {
             let v = vocabulary.get(&s.declaration)?;
-            let shared = v.constants.intersection(&goal.constants).count()
+            let agree = |head: &str| fields_agree(vocabulary, &v.constants, &goal.constants, head);
+            let content: BTreeSet<&String> = v
+                .constants
+                .iter()
+                .filter(|c| !frame_constant(vocabulary, c))
+                .collect();
+            let shared_constants: Vec<&String> =
+                content.intersection(&goal_content).copied().collect();
+            let shared = shared_constants.len()
                 + usize::from(goal.constants.contains(&s.declaration))
                 + usize::from(v.constants.contains(&target.declaration));
             let definitions = s.definitions.intersection(&target.definitions).count();
-            let named = v
-                .binders
-                .iter()
-                .filter(|b| goal_binders.contains(b))
-                .count();
+            // A binder shared by name; one of structure type only when the two
+            // statements use a common field of it.
+            let is_named = |i: usize, b: &String| {
+                goal_binders.contains(b) && v.binder_types.get(i).is_none_or(|head| agree(head))
+            };
             // A binder not shared by name whose structure has a field of a
-            // target binder's type (`m : Profile` with `m.ontic : Ontic`).
-            let projecting = v
-                .binders
-                .iter()
-                .enumerate()
-                .filter(|(i, b)| {
-                    !goal_binders.contains(b)
-                        && v.binder_fields
-                            .get(*i)
-                            .is_some_and(|f| f.iter().any(|h| goal_types.contains(h.as_str())))
-                })
-                .count();
+            // target binder's type (`m : Profile` with `m.ontic : Ontic`),
+            // when the two use a common field of that type. A carrier-typed
+            // field (`jesus : σ.Being`) projects to any element: no fit.
+            let is_projecting = |i: usize, b: &String| {
+                !goal_binders.contains(b)
+                    && v.binder_fields.get(i).is_some_and(|f| {
+                        f.iter().any(|h| {
+                            goal_types.contains(h.as_str())
+                                && !carrier_constant(vocabulary, h)
+                                && agree(h)
+                        })
+                    })
+            };
             // A projecting binder the candidate uses only through fields of a
             // target binder's type (`OnticFrameKT (m : Profile W B) :=
             // FrameSatisfies .KT m.ontic.frame`): the candidate is a statement
             // about that field's value, which projection binding supplies whole.
-            let projection_only = v
-                .binders
-                .iter()
-                .enumerate()
-                .filter(|(i, b)| {
-                    !goal_binders.contains(b)
-                        && v.binder_uses.get(*i).is_some_and(|u| {
-                            !u.is_empty() && u.iter().all(|h| goal_types.contains(h.as_str()))
-                        })
-                })
-                .count();
+            let is_projection_only = |i: usize, b: &String| {
+                !goal_binders.contains(b)
+                    && v.binder_uses.get(i).is_some_and(|u| {
+                        !u.is_empty()
+                            && u.iter().all(|h| {
+                                goal_types.contains(h.as_str())
+                                    && !carrier_constant(vocabulary, h)
+                                    && agree(h)
+                            })
+                    })
+            };
+            // A binder whose type match the fields refuse (explanation only).
+            let is_refused = |i: usize, b: &String| {
+                let heads: Vec<&String> = if goal_binders.contains(b) {
+                    v.binder_types.get(i).into_iter().collect()
+                } else {
+                    v.binder_fields
+                        .get(i)
+                        .into_iter()
+                        .flatten()
+                        .filter(|h| goal_types.contains(h.as_str()))
+                        .collect()
+                };
+                heads.iter().any(|h| !agree(h))
+            };
+            let count = |pred: &dyn Fn(usize, &String) -> bool| {
+                v.binders
+                    .iter()
+                    .enumerate()
+                    .filter(|(i, b)| pred(*i, b))
+                    .count()
+            };
+            let named = count(&is_named);
+            let projecting = count(&is_projecting);
+            let projection_only = count(&is_projection_only);
             // A binder not shared by name or projection but tagged, as a whole
             // binder, with a sense one of the target's binders is tagged with:
             // `scripts/Discover.lean` identifies the two by that tag.
@@ -779,21 +903,13 @@ fn rank_direct(
                 .flatten()
                 .filter(|sense| goal_senses.contains(*sense))
                 .collect();
-            let tagged = v
-                .binders
-                .iter()
-                .enumerate()
-                .filter(|(i, b)| {
-                    !goal_binders.contains(b)
-                        && !v
-                            .binder_fields
-                            .get(*i)
-                            .is_some_and(|f| f.iter().any(|h| goal_types.contains(h.as_str())))
-                        && senses
-                            .get(*b)
-                            .is_some_and(|ss| ss.iter().any(|sense| goal_senses.contains(sense)))
-                })
-                .count();
+            let tagged = count(&|i, b| {
+                !goal_binders.contains(b)
+                    && !is_projecting(i, b)
+                    && senses
+                        .get(b)
+                        .is_some_and(|ss| ss.iter().any(|sense| goal_senses.contains(sense)))
+            });
             let binders = named + projecting + tagged;
             // Shared vocabulary, a shared definition or a shared authored sense
             // admits a candidate; a parameter name alone never does.
@@ -808,9 +924,8 @@ fn rank_direct(
             // it expresses, as a constant would.
             let candidate_senses: BTreeSet<&String> = senses.values().flatten().collect();
             let overlap = shared + shared_senses.len();
-            let precision =
-                overlap as f64 / (v.constants.len() + candidate_senses.len() + 1) as f64;
-            let recall = overlap as f64 / (goal.constants.len() + goal_senses.len()).max(1) as f64;
+            let precision = overlap as f64 / (content.len() + candidate_senses.len() + 1) as f64;
+            let recall = overlap as f64 / (goal_content.len() + goal_senses.len()).max(1) as f64;
             let fit = binders as f64 / v.binders.len().max(1) as f64;
             let mut score = 0.4 * precision.min(1.0) + 0.2 * recall + 0.5 * fit;
             score += 0.1 * definitions as f64;
@@ -832,11 +947,34 @@ fn rank_direct(
             if projection_only > 0 {
                 score += 0.3;
             }
-
+            let names = |pred: &dyn Fn(usize, &String) -> bool| -> Vec<&String> {
+                v.binders
+                    .iter()
+                    .enumerate()
+                    .filter(|(i, b)| pred(*i, b))
+                    .map(|(_, b)| b)
+                    .collect()
+            };
+            let explain = json!({
+                "shared_constants": shared_constants,
+                "shared_senses": shared_senses,
+                "shared_definitions": definitions,
+                "named_binders": names(&is_named),
+                "projecting_binders": names(&is_projecting),
+                "projection_only_binders": names(&is_projection_only),
+                "tagged_binders": tagged,
+                "refused_structure_binders": names(&is_refused),
+                "precision": precision.min(1.0),
+                "recall": recall,
+                "fit": fit,
+                "same_module": v.module == goal.module,
+                "strength": strength(&s.id, &target.id),
+            });
             Some(Candidate {
                 id: s.id.clone(),
                 score,
                 via: None,
+                explain,
             })
         })
         .collect();
@@ -1191,6 +1329,7 @@ impl<'a> SenseCheck<'a> {
         let bridges = corpus
             .records("arguments")
             .into_iter()
+            .filter(|argument| !supersession::is_superseded(argument))
             .filter_map(|a| a.get("sense_bridges").and_then(Value::as_array))
             .flatten()
             .cloned()
@@ -2195,6 +2334,8 @@ pub type Discovered = (
 /// Everything a run produced.
 pub struct Run {
     pub findings: Vec<Finding>,
+    /// `--explain-retrieval`: each target's ranked candidates, in order.
+    pub retrieval: Vec<(String, Vec<Candidate>)>,
     /// Targets skipped before search, with the reason.
     pub skipped: Vec<(String, String)>,
     pub trials: usize,
@@ -2287,6 +2428,7 @@ pub fn discover(
     let weaker = weaker_siblings(corpus);
     let tags = SenseTags::new(corpus)?;
     let mut trials = Vec::new();
+    let mut retrieval = Vec::new();
     for target in &chosen {
         if !vocabulary.contains_key(&target.declaration) {
             skipped.push((
@@ -2298,17 +2440,22 @@ pub fn discover(
         let mut premises: Vec<String> = if exact {
             options.premises.clone()
         } else {
-            rank(
+            let ranked = rank(
                 target,
                 &pool,
                 &vocabulary,
                 &weaker,
                 &tags,
                 options.candidates,
-            )
-            .into_iter()
-            .map(|candidate| candidate.id)
-            .collect()
+            );
+            let ids = ranked
+                .iter()
+                .map(|candidate| candidate.id.clone())
+                .collect();
+            if options.explain_retrieval {
+                retrieval.push((target.id.clone(), ranked));
+            }
+            ids
         };
         if premises.is_empty() {
             skipped.push((
@@ -2342,6 +2489,19 @@ pub fn discover(
             weakening: None,
             sense_bridges: bridges,
         });
+    }
+    if options.explain_retrieval {
+        return Ok((
+            Run {
+                findings: Vec::new(),
+                retrieval,
+                skipped,
+                trials: 0,
+                seconds: started.elapsed().as_secs(),
+            },
+            statements,
+            vocabulary,
+        ));
     }
     let missing: BTreeSet<&str> = trials
         .iter()
@@ -2474,6 +2634,7 @@ pub fn discover(
     Ok((
         Run {
             findings,
+            retrieval: Vec::new(),
             skipped,
             trials: trials_count,
             seconds: started.elapsed().as_secs(),

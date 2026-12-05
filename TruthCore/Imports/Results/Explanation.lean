@@ -19,6 +19,7 @@ public import TruthCore.Results.Explanation.CompleteResponseParity.Solution
 public import TruthCore.Results.Explanation.CondensationSufficiency.Solution
 public import TruthCore.Results.Explanation.ConservativeReasonExpansion.Solution
 public import TruthCore.Results.Explanation.ContainedSelection.Solution
+public import TruthCore.Results.Explanation.ContingentPSRProjection.Solution
 public import TruthCore.Results.Explanation.DisjunctionGround.Solution
 public import TruthCore.Results.Explanation.EmptyHistoryCausalAvailability.Solution
 public import TruthCore.Results.Explanation.EmptyHistoryCountControl.Solution

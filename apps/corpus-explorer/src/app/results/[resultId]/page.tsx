@@ -21,13 +21,17 @@ type ResultPageProps = {
 };
 
 export function generateStaticParams() {
-  return getCorpus().results.map((result) => ({ resultId: result.id }));
+  const corpus = getCorpus();
+  return [
+    ...corpus.results.map((result) => ({ resultId: result.id })),
+    ...Array.from(corpus.supersededResults.keys(), (resultId) => ({ resultId })),
+  ];
 }
 
 export default async function ResultPage({ params }: ResultPageProps) {
   const { resultId } = await params;
   const corpus = getCorpus();
-  const result = findResult(corpus, resultId);
+  const result = findResult(corpus, resultId) ?? corpus.supersededResults.get(resultId);
 
   if (!result) {
     notFound();
@@ -35,14 +39,15 @@ export default async function ResultPage({ params }: ResultPageProps) {
 
   const report = getFrontierReport();
   const kind = resultKind(report, result.id);
-  const claims = claimsForResult(corpus, result.id);
+  const claims = claimsForResult(corpus, result);
   const comparator = comparatorForResult(result);
   const challenge = theoremInModule(result.challenge_module, result.theorem);
   const solution = theoremInModule(result.solution_module, result.theorem);
   const argument = result.argument;
+  const supersession = argument.superseded;
   const conclusion = findStatement(corpus, argument.conclusion_statement_id);
   const openPremises = argument.premise_statement_ids.filter((premise) => !report.closed_statements[premise]);
-  const projection = resultProjectionProps(corpus, argument);
+  const projection = supersession ? null : resultProjectionProps(corpus, argument);
   const appliedForks = forkUses(corpus, result);
   const heuristic = kind.flag && kind.kind === "derivation";
 
@@ -52,7 +57,7 @@ export default async function ResultPage({ params }: ResultPageProps) {
         ← All verified arguments
       </Link>
       <div className="mt-10 flex flex-wrap items-center gap-3">
-        <ResultKindMark kind={kind} />
+        {supersession ? <span className="eyebrow">Superseded result</span> : <ResultKindMark kind={kind} />}
         <p className="font-mono text-xs break-all text-[var(--muted)]">{result.label ?? result.id} · {idOf(result.id)}</p>
       </div>
       <h1 className="mt-5 max-w-4xl font-serif text-4xl leading-[1.02] tracking-[-0.04em] sm:text-5xl">
@@ -102,7 +107,7 @@ export default async function ResultPage({ params }: ResultPageProps) {
       </section>
 
       <p className="mt-6 max-w-4xl text-lg leading-8 text-[var(--muted)]">{result.meaning}</p>
-      {kind.kind === "derivation" && argument.conclusion_statement_id === GOD_EXISTS ? (
+      {!supersession && kind.kind === "derivation" && argument.conclusion_statement_id === GOD_EXISTS ? (
         <Link className="link-quiet mt-3 inline-block" href={caseArgumentHref(argument.id)}>Compare premise assumptions for this argument</Link>
       ) : null}
 
@@ -110,7 +115,14 @@ export default async function ResultPage({ params }: ResultPageProps) {
       <BundleAuditSection audit={getBundleAudit(result.id)} />
 
       <aside className="mt-10 max-w-4xl border-l-2 border-[var(--accent)] bg-[var(--callout)] px-5 py-5 text-sm leading-6 text-[var(--muted)]">
-        {kind.kind === "restatement" ? (
+        {supersession ? (
+          <>
+            <p>{supersession.reason}</p>
+            <Link className="link-quiet mt-3 inline-block" href={`/statements/${argument.conclusion_statement_id}`}>
+              View the proposition and its current arguments
+            </Link>
+          </>
+        ) : kind.kind === "restatement" ? (
           <>
             <strong className="font-semibold text-[var(--ink)]">Restates its conclusion.</strong> The Lean proof is verified, but
             the lemma {result.restates_conclusion?.lemma ?? "named in the record"} shows that its premises, with free parameters
@@ -227,7 +239,7 @@ export default async function ResultPage({ params }: ResultPageProps) {
         </section>
       ) : null}
 
-      <section id="proof-projection" className="record-section">
+      {projection ? <section id="proof-projection" className="record-section">
         <p className="eyebrow">Argument composition</p>
         <h2 className="mt-3 font-serif text-3xl tracking-[-0.03em]">Proof projection</h2>
         <p className="mt-3 max-w-3xl text-sm leading-6 text-[var(--muted)]">
@@ -236,7 +248,7 @@ export default async function ResultPage({ params }: ResultPageProps) {
         <div className="mt-6">
           <ResultArgumentFlow projection={projection} rootArgumentId={result.argument_id} version={getBuildInfo().shortCommit} />
         </div>
-      </section>
+      </section> : null}
 
       {claims.length ? (
         <section className="record-section max-w-4xl">

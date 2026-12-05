@@ -21,7 +21,8 @@ export default async function AttemptPage({ params }: { params: Promise<{ attemp
     }
     const ref = recordRef(corpus, id);
     if (ref?.kind === "argument") {
-      const result = corpus.results.find((entry) => entry.argument_id === id);
+      const result = corpus.results.find((entry) => entry.argument_id === id)
+        ?? Array.from(corpus.supersededResults.values()).find((entry) => entry.argument_id === id);
       return result ? `/results/${result.id}` : undefined;
     }
     return ref ? recordHref(ref) : undefined;
