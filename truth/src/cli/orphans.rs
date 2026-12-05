@@ -6,6 +6,9 @@
 //! closing scale diagnostic). `truth orphans --base REV
 //! --gate`: the placement gate; it fails (exit 1) when a result new since the
 //! base, or whose argument changed or placement was lost, is unplaced.
+//! `truth orphans --standings`: every verified result's placement state,
+//! provenance key and standing, by result id (the explorer's walkthrough
+//! reads it; standings are report categories, not warrant).
 
 use super::{Accepts, Args, Command, HELP, Output, load, raw, usage};
 use serde_json::Value;
@@ -36,8 +39,17 @@ fn run(args: &Args, operands: &[&str]) -> Output {
         return Err(usage(HELP));
     }
     args.check_options(accepts)?;
-    if args.frontier.base.is_some() && (args.senses || args.group_by.is_some() || research.all) {
-        return Err(usage("--base and --by/--senses/--all are alternatives"));
+    if args.frontier.base.is_some()
+        && (args.senses || args.standings || args.group_by.is_some() || research.all)
+    {
+        return Err(usage(
+            "--base and --by/--senses/--standings/--all are alternatives",
+        ));
+    }
+    if args.standings && (args.senses || args.group_by.is_some() || research.all) {
+        return Err(usage(
+            "--standings and --by/--senses/--all are alternatives",
+        ));
     }
     if args.gate && args.frontier.base.is_none() {
         return Err(usage("--gate requires --base REV"));
@@ -52,7 +64,11 @@ fn run(args: &Args, operands: &[&str]) -> Output {
         }
         return Ok(changes(args, &corpus, &aliases, &frontier_root, base));
     }
-    let (mut output, text) = if args.senses {
+    let (mut output, text) = if args.standings {
+        let report = orphans::standings_report(&args.root, &corpus, &frontier_root);
+        let text = orphans::format_standings(&report);
+        (report, text)
+    } else if args.senses {
         let report = orphans::sense_report(&args.root, &corpus, &frontier_root);
         let text = orphans::format_senses(&report);
         (report, text)

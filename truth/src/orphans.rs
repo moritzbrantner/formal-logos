@@ -1319,6 +1319,35 @@ fn standings(checkout: &Path, corpus: &Corpus, root: &str) -> BTreeMap<String, V
         .collect()
 }
 
+/// `truth orphans --standings`: every verified result's placement state,
+/// provenance key and standing at the working tree, by result id
+/// (superseded results included with standing `superseded`). Standings are
+/// report categories (AGENTS.md, "Placement is plumbing, not warrant"), not
+/// warrant; no count is reported.
+pub fn standings_report(checkout: &Path, corpus: &Corpus, root: &str) -> Value {
+    let results: Map<String, Value> = standings(checkout, corpus, root).into_iter().collect();
+    json!({"root": root, "results": results})
+}
+
+/// Text form of [`standings_report`]: one line per result, by standing order.
+pub fn format_standings(report: &Value) -> String {
+    let mut lines = vec![format!(
+        "Result standings for {}",
+        report["root"].as_str().unwrap_or_default()
+    )];
+    if let Some(results) = report["results"].as_object() {
+        for (id, entry) in results {
+            lines.push(format!(
+                "{id}  {}  {}  {}",
+                entry["standing"].as_str().unwrap_or_default(),
+                entry["state"].as_str().unwrap_or_default(),
+                entry["provenance"].as_str().unwrap_or("-"),
+            ));
+        }
+    }
+    lines.join("\n")
+}
+
 /// The verified results whose placement state, provenance key or standing
 /// differs between `base` and `head` (both judged by this binary's rules,
 /// "head rules on base data"), including results new or no longer verified
@@ -3704,6 +3733,21 @@ diagnostic (scale, not progress): verified results not reaching the root 2 -> 3"
         // A second route for D through a sound argument makes DER substantive.
         argument("DUP", &["D"], "ROOT", None);
         assert_eq!(provenances(root)["DER"]["category"], SUBSTANTIVE);
+
+        // `--standings` lists every verified result, unplaced ones included,
+        // with the standing its state and provenance give.
+        let report = standings_report(root, &Corpus::load(root).unwrap(), "ROOT");
+        let results = &report["results"];
+        assert_eq!(results["DER"]["standing"], "conditionally_supported");
+        assert_eq!(results["DER"]["provenance"], SUBSTANTIVE);
+        assert_eq!(results["TR"]["standing"], "connected_only");
+        assert_eq!(results["LOOP"]["standing"], "connected_only");
+        assert_eq!(results["OFF"]["standing"], UNPLACED);
+        assert!(results["OFF"]["provenance"].is_null());
+        assert!(
+            format_standings(&report)
+                .contains("DER  conditionally_supported  reaching  substantive")
+        );
     }
     /// #2190: a result that declares `restates_conclusion` is connected only
     /// (its own provenance key), and a route through it is a transcription

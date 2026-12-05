@@ -6,6 +6,7 @@ import { DEFAULT_ROOT_STATEMENT_ID } from "@/lib/proposition-graph";
 /** The Worldview Explorer's modes (#2220, #2236); follow-up modes add themselves here when they ship. */
 const links = [
   { href: "/", label: "Propositions" },
+  { href: "/arguments", label: "Arguments" },
   { href: "/answers", label: "Your answers" },
   { href: "/lexicon", label: "Lexicon" },
 ];
