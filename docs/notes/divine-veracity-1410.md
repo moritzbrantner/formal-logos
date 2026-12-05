@@ -970,6 +970,69 @@ survives with genuine assertion and reasonable audience agency retained.
 Owners: #1439/#1440 (assertion-premise investigations), #1737 (common
 perfect-agency policy), #1734 (source and cognitive reliability).
 
+### A fixed existence assertion and its cognitive application (2026-12-05)
+
+This test serves `GodAssertsOnlyTruth` (`5a035a1e`) through the existing
+`AssertionRepresentation` (`f221d6c6`) and individuated assertion-truth
+route (`693522aa`). It uses one selected existence claim and a finite model.
+The interpretation and application below are analyst formulations, with
+attribution deferred. [Group 7 attempt](../../corpus/attempts/e641ca1d-d06b-461a-8270-c9030fa4fc29.json)
+
+`DivineVeracitySelectedExistence1732.selectedExemplar` applies the #1873 effect-knowledge
+fixture to its actual `CAUSE_2` effect `false` at world `true`. The same
+bearer `true` is the fixture's source and is assigned GOD_4 and the
+classical field by the assertion signature. The #1873 output is about the
+effect, with its own correctness assignment. That fixture interprets both
+apprehension and grounding by `sourceTakesUp`. The selected
+interpretation maps that output index to the content *the effect exists*.
+`existenceContentTruth` checks this interpretation against the shared
+frame's existence predicate at both worlds, separately from #1873's
+`Correct` assignment. The effect exists at world `true` and is absent
+at world `false`. The source exists at both. These truth conditions are
+fixed before assigning the assertion or assent. Both worlds are accessible
+from the designated world in the reused frame. The reading of this
+particular exemplar output as an existence claim is stipulated for the model.
+[Lean application and controls](../../TruthCore/Results/Causality/DivineVeracitySelectedExistence1732/Solution.lean)
+
+`matchedAssentControls` holds the source, exemplar output, actual world,
+truth interpretation, asserted content and two-content domain fixed. The
+legacy profile is supplied separately and asserts the causal frame's
+existence proposition for this same effect at the same world. Its assertion
+field never queries the content profile. `representsSelectedAssertion`
+matches that assertion by the fixed content and disquotes through the
+existence calibration. Both profiles represent the same assertion, and
+that assertion is true and lies in the same domain. The first assents to
+the asserted content, so sincerity and scoped accuracy hold. The second
+assents to the false countercontent and
+does not assent to the asserted content, so both fail. The domain includes
+the countercontent, and the second profile has an actual assent. The
+legacy belief and knowledge fields are unused. The second assignment
+separates the typed apprehension and assent relations. It would fail a
+reading of the apprehension relation that already entails assent to the
+very proposition apprehended. This is a structural diagnostic for the
+stated interfaces in the finite profiles. The certificate `18e050b5` tests
+the sincerity and accuracy premises of the assembled Route A (`9cb3d63f`).
+[Result record](../../corpus/results/18e050b5-f291-49f3-9f2b-2907fea5b537.json)
+
+**Provisional assessment.** Exemplar cognition offers a specific positive
+reason for correct awareness when a selected actual effect and the content
+asserting its existence are independently identified and the source's
+actual operation takes up that very content. Truth calibration and
+referent sharing alone leave judgment open. On the assertion side, the
+matched profiles have equal truth and representation, so both assignments
+have the same standing on those criteria. The profile with false assent
+identifies an inferential gap under the stipulated assignments. The burden
+on the positive route is to defend actual uptake of this existence proposition
+and transfer from such uptake to actual assent by the same bearer. The
+corresponding burden on a rival is to defend propositional apprehension
+without assent under the same standard of intellectual perfection. The
+#2057 re-presentation finding below still applies to an unpinned assent
+calibration. Independent identification of the operation, content and
+report, followed by a defended judgment bridge, would revise this
+assessment for the single application. A root-route use additionally
+needs transport to the case's selected GOD_4 bearer and coverage of the
+assertions quantified over in `f221d6c6` and `5a035a1e`.
+
 ## Recipient-directed nondeception and historical inquiry (2026-11-24)
 
 This is a further analyst assessment of the application of individuated source
