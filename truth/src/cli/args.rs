@@ -319,6 +319,8 @@ pub struct DiscoverArgs {
     pub write_spec: Option<String>,
     /// `--bind-by-name`: the ceiling measurement (#2344), never evidence.
     pub bind_by_name: bool,
+    /// `--explain-retrieval`: rank and explain candidates, search nothing.
+    pub explain_retrieval: bool,
 }
 
 /// The `prove-sweep` options.
@@ -831,6 +833,10 @@ pub fn parse(args: &[OsString]) -> Result<Args, Failure> {
             "--bind-by-name" => {
                 parsed.discover.flags = true;
                 parsed.discover.bind_by_name = true;
+            }
+            "--explain-retrieval" => {
+                parsed.discover.flags = true;
+                parsed.discover.explain_retrieval = true;
             }
             "--candidates" | "--jobs" => {
                 parsed.discover.flags = true;

@@ -882,6 +882,27 @@ impl Aliases {
         Vec::new()
     }
 
+    /// The record ids of `kind` that start with `prefix`, sorted: a short
+    /// uuid prefix as printed in reports (`3273cc64`). Only a lowercase hex
+    /// prefix (dashes allowed) of at least four characters is looked up.
+    pub fn ids_with_prefix(&self, prefix: &str, kind: &str) -> Vec<String> {
+        if prefix.len() < 4
+            || !prefix
+                .chars()
+                .all(|c| c.is_ascii_digit() || ('a'..='f').contains(&c) || c == '-')
+        {
+            return Vec::new();
+        }
+        let mut ids: Vec<String> = self
+            .kinds_of
+            .iter()
+            .filter(|(id, kinds)| id.starts_with(prefix) && kinds.contains(kind))
+            .map(|(id, _)| id.clone())
+            .collect();
+        ids.sort();
+        ids
+    }
+
     /// The uuid `token` names.
     pub fn resolve(&self, token: &str, kinds: Option<&[&str]>) -> Result<String, Unresolved> {
         let found = self.candidates(token, kinds);

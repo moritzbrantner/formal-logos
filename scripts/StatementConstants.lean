@@ -155,14 +155,44 @@ def binderUses (env : Environment) (package : Name) (info : ConstantInfo) : List
         out := out ++ [if heads.any (·.isEmpty) then #[] else heads]
   return out
 
+/-- The projection functions of primitive projections (`.proj S i x`) in `e`,
+which `getUsedConstants` does not list. -/
+def primitiveProjections (env : Environment) (e : Expr) : Array Name :=
+  (go e).run #[] |>.2
+where
+  go (e : Expr) : StateM (Array Name) Unit := do
+    match e with
+    | .proj s i b =>
+      match (getStructureFields env s)[i]? >>= fun f => getProjFnForField? env s f with
+      | some p => modify fun ps => if ps.contains p then ps else ps.push p
+      | none => pure ()
+      go b
+    | .app f a => do go f; go a
+    | .lam _ d b _ | .forallE _ d b _ => do go d; go b
+    | .letE _ t v b _ => do go t; go v; go b
+    | .mdata _ b => go b
+    | _ => pure ()
+
+/-- For a projection function of a local structure: the structure, and whether
+the field is a carrier (its type a sort, `Being : Type`). -/
+def projectionOf (env : Environment) (package : Name) (decl : Name) : Option (Name × Bool) := do
+  let info ← env.getProjectionFnInfo? decl
+  let s := info.ctorName.getPrefix
+  guard (isLocal env package s)
+  let c ← env.find? decl
+  let carrier := match dropForalls (info.numParams + 1) c.type with
+    | .sort _ => true
+    | _ => false
+  return (s, carrier)
+
 def describe (env : Environment) (package : Name) (decl : Name) : Json :=
   match env.find? decl with
   | none => Json.mkObj [("declaration", Json.str decl.toString), ("error", Json.str "unknown declaration")]
   | some info =>
     let body := match info with
-      | .defnInfo d => d.value.getUsedConstants
+      | .defnInfo d => d.value.getUsedConstants ++ primitiveProjections env d.value
       | _ => #[]
-    let used := (info.type.getUsedConstants ++ body).push decl
+    let used := (info.type.getUsedConstants ++ primitiveProjections env info.type ++ body).push decl
     let owned := used.filter fun n => !n.isInternal && isLocal env package n
     let names := (owned.map toString).qsort (· < ·)
     let unique := names.foldl (init := (#[] : Array String)) fun acc n =>
@@ -179,7 +209,10 @@ def describe (env : Environment) (package : Name) (decl : Name) : Json :=
         Json.arr (fs.map Json.str)).toArray),
       ("binder_uses", Json.arr ((binderUses env package info).map fun hs =>
         Json.arr (hs.map Json.str)).toArray),
-      ("constants", Json.arr (unique.map Json.str))]
+      ("constants", Json.arr (unique.map Json.str)),
+      ("structure", Json.bool (isStructure env decl)),
+      ("projection_of", Json.str ((projectionOf env package decl).map (·.1.toString) |>.getD "")),
+      ("carrier_field", Json.bool ((projectionOf env package decl).map (·.2) |>.getD false))]
 
 def main (args : List String) : IO UInt32 := do
   let [root, file] := args
