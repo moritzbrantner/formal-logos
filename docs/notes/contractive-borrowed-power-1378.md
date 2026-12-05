@@ -1017,3 +1017,4 @@ the consistency and strict-contribution premises of `88cd2e74`. Reassess
 after identifying a case that distinguishes constitutive involvement of the
 same bearer actuality from enabling or process-first constitution, then test
 its applicability to present existential supply.
+[Research attempt](../../corpus/attempts/d1648565-cc83-4900-b50e-415bd35b9b4f.json).
