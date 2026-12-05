@@ -99,10 +99,14 @@ export function getDeckData(): DeckData {
     if (!argument.resultIds.length || !argument.premises.length || argument.transcriptionOnly) { continue; }
     for (const premise of new Set(argument.premises)) { usedBy.set(premise, (usedBy.get(premise) ?? 0) + 1); }
   }
-  // Cards, and every statement that can be shown as a consequence.
+  // Cards, every statement that can be shown as a consequence, and every
+  // premise of an applicable argument (the argument walkthrough's screens, #2233).
   const shown = new Set(pool);
   for (const argument of Object.values(model.arguments)) {
-    if (argument.resultIds.length && argument.premises.length) { shown.add(argument.conclusion); }
+    if (argument.resultIds.length && argument.premises.length) {
+      shown.add(argument.conclusion);
+      for (const premise of argument.premises) { shown.add(premise); }
+    }
   }
   const dossierIds = new Set(Object.keys(getDossiers()));
   const statements: Record<string, DeckStatement> = {};

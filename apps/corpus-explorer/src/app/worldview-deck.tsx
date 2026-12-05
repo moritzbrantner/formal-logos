@@ -4,17 +4,19 @@ import Link from "@/components/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { exploreAssumptions } from "@/lib/argument-scenarios";
-import { activeCertifiedCores, reviewNewBelief, type BeliefConflictReview } from "@/lib/belief-conflicts";
+import { activeCertifiedCores } from "@/lib/belief-conflicts";
 import { BELIEF_STORAGE_KEY, EMPTY_BELIEFS, readBeliefProfile, writeBeliefProfile, type BeliefProfile } from "@/lib/belief-profile";
 import type { ForestTreeModel } from "@/lib/argument-forest";
 import type { DeckCore, DeckStatement } from "@/lib/worldview-deck-data";
-import { consequenceDelta, consequencesOf, newCollisions, recommendNext, type Collision, type Consequence } from "@/lib/worldview-deck";
+import { consequenceDelta, consequencesOf, recommendNext, type Consequence } from "@/lib/worldview-deck";
+import { markSkipped, markViewed } from "@/lib/walkthrough";
+
+import { checkProposal, ConflictDialog, PropositionDetails, RETAINED_KEY, useReviewHistory, type Pending } from "./proposition-review";
 
 import styles from "./worldview.module.css";
 
 const SKIP_KEY = "formal-logos:deck-skipped:v1";
 const HISTORY_KEY = "formal-logos:deck-history:v1";
-const RETAINED_KEY = "formal-logos:deck-retained-conflicts:v1";
 const SWIPE_THRESHOLD = 110;
 /** Toast queue (owner answers #2220.Q9, Q10): at most two visible, one new toast every ~1.7 s. */
 const TOAST_VISIBLE = 2;
@@ -53,8 +55,6 @@ function fetchBucket(bucket: number): Promise<Record<string, DeckStatement>> {
 
 type HistoryEntry = { id: string; kind: Consequence["kind"] | "retracted" | "downgraded"; routes: string[]; substantive?: boolean; at: number };
 type Toast = { key: string; kind: Consequence["kind"]; id: string; routes: string[]; substantive: boolean };
-/** A proposed profile change that needs review before it is committed; every resolution is re-checked. */
-type Pending = { id: string; next: BeliefProfile; review: BeliefConflictReview | null; collisions: Collision[] };
 
 const checkedLabel = "Follows (checked)";
 const candidateLabel = "Candidate — not checked";
@@ -131,7 +131,6 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
   /** Saved answers on statements this page does not load (made in the assumption explorer); kept on every write. */
   const [foreign, setForeign] = useState<BeliefProfile>(EMPTY_BELIEFS);
   const timers = useRef<number[]>([]);
-  const dialogRef = useRef<HTMLDivElement | null>(null);
   const returnFocus = useRef<HTMLElement | null>(null);
   useEffect(() => () => { for (const timer of timers.current) { window.clearTimeout(timer); } }, []);
 
@@ -166,6 +165,9 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
     [data.model, data.pool, data.deferred, scenario, skipped, hydrated]);
   const card: DeckStatement | undefined = recommendation ? details[recommendation.id] : undefined;
   const loadingCard = Boolean(recommendation && !card);
+  const [, recordReview] = useReviewHistory();
+  // Showing a card's full screen counts as reviewing it (#2233); a loading placeholder does not.
+  useEffect(() => { if (card) { recordReview((history) => markViewed(history, card.id)); } }, [card, recordReview]);
 
   useEffect(() => {
     if (!recommendation || details[recommendation.id]) { return; }
@@ -243,25 +245,16 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
    * sufficient before it is recomputed.
    */
   const propose = useCallback((id: string, next: BeliefProfile) => {
-    // Check the proposed accepted set itself, so a withdrawn answer no longer counts.
-    const current = new Set([...profile.accepted, ...foreign.accepted]);
-    const proposedAccepted = new Set([...next.accepted, ...foreign.accepted]);
-    const added = next.accepted.filter((entry) => !current.has(entry));
-    let review: BeliefConflictReview | null = null;
-    for (const entry of added) {
-      const others = new Set([...proposedAccepted].filter((other) => other !== entry));
-      const candidate = reviewNewBelief(others, entry, data.certifiedCores);
-      if (candidate.cores.length) { review = candidate; break; }
-    }
-    const collisions = newCollisions(data.model, scenario, exploreAssumptions(data.model, next.accepted, next.denied));
-    if (review || collisions.length) {
+    const review = checkProposal({ id, next, current: profile, foreignAccepted: foreign.accepted,
+      model: data.model, scenario, certifiedCores: data.certifiedCores });
+    if (review) {
       returnFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
-      setPending({ id, next, review, collisions });
+      setPending(review);
       setDrag(0);
       return;
     }
     commit(next);
-  }, [commit, data.certifiedCores, data.model, foreign.accepted, profile.accepted, scenario]);
+  }, [commit, data.certifiedCores, data.model, foreign.accepted, profile, scenario]);
 
   const answer = useCallback((value: "accept" | "reject" | "skip") => {
     // One gesture or key press answers a card at most once; the next card is free immediately.
@@ -272,6 +265,7 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
       const next = [...skipped.filter((entry) => entry !== id), id];
       setSkipped(next);
       writeJson(window.sessionStorage, SKIP_KEY, next);
+      recordReview((history) => markSkipped(history, id));
       setDrag(0);
       return;
     }
@@ -279,7 +273,7 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
       ? { accepted: [...profile.accepted.filter((entry) => entry !== id), id], denied: profile.denied.filter((entry) => entry !== id) }
       : { accepted: profile.accepted.filter((entry) => entry !== id), denied: [...profile.denied.filter((entry) => entry !== id), id] };
     propose(id, next);
-  }, [card, pending, profile, propose, skipped]);
+  }, [card, pending, profile, propose, recordReview, skipped]);
 
   const keepConflicts = useCallback((current: Pending) => {
     const keys = [...(current.review?.cores ?? []).map((entry) => entry.key), ...current.collisions.map((entry) => `collision:${entry.denied}`)];
@@ -290,24 +284,6 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
     setPending(null);
     window.setTimeout(() => returnFocus.current?.focus(), 0);
   }, []);
-
-  useEffect(() => {
-    if (!pending) { return; }
-    const dialog = dialogRef.current;
-    dialog?.querySelector<HTMLElement>("button")?.focus();
-    function onDialogKey(event: KeyboardEvent) {
-      if (event.key === "Escape") { event.preventDefault(); closeDialog(); return; }
-      if (event.key !== "Tab" || !dialog) { return; }
-      const focusable = [...dialog.querySelectorAll<HTMLElement>("button, a[href]")];
-      if (!focusable.length) { return; }
-      const first = focusable[0];
-      const last = focusable[focusable.length - 1];
-      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
-      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
-    }
-    window.addEventListener("keydown", onDialogKey);
-    return () => window.removeEventListener("keydown", onDialogKey);
-  }, [closeDialog, pending]);
 
   // A new card, a cancelled review or a committed repair frees the next action.
   useEffect(() => { committing.current = null; }, [recommendation?.id, pending, profile, skipped]);
@@ -433,59 +409,8 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
             style={drag ? { transform: `translateX(${drag}px) rotate(${drag / 40}deg)` } : undefined}
           >
             <div className={styles.info}>
-              <p className={styles.eyebrow}>Proposition · on a route to the main question · premise</p>
-              <h1 className={styles.proposition} id="deck-proposition">{card.paraphrase}</h1>
-              <p className={styles.commit}>
-                Accepting means you hold this statement true in the senses listed below. It is a premise of{" "}
-                {card.usedBy} checked {card.usedBy === 1 ? "derivation" : "derivations"} (transcriptions not counted); rejecting it records only your rejection, not a proof of its negation.
-              </p>
-              {card.terms.length ? (
-                <ul className={styles.terms} aria-label="Linked senses">
-                  {card.terms.map((term) => (
-                    <li key={term.definitionId}>
-                      <details className={styles.term}>
-                        <summary>{term.term}</summary>
-                        <p>{term.definition}</p>
-                        {term.senseLabels.length ? <p className={styles.note}>Sense: {term.senseLabels.map((label) => <code key={label}>{label}</code>)}</p> : null}
-                        <Link href={`/definitions/${term.definitionId}`}>Full definition</Link>
-                      </details>
-                    </li>
-                  ))}
-                </ul>
-              ) : <p className={styles.note}>No linked definition is recorded for this statement yet.</p>}
-              <div className={styles.disclose}>
-                <details>
-                  <summary>Why it is shown</summary>
-                  <p>{recommendation.reason} This is a navigation signal, not a judgment of truth.</p>
-                  <p>Research status: {card.statusLabel}.</p>
-                </details>
-                <details>
-                  <summary>Support ({card.totalSupport} recorded)</summary>
-                  {card.support.length ? (
-                    <ul>{card.support.map((entry) => (
-                      <li key={entry.argumentId}>
-                        <span className={entry.checked ? styles.badgeChecked : styles.badgeOpen}>{entry.checked ? "Lean-checked derivation" : "proposed argument, no result"}</span>{" "}
-                        {entry.label} · {entry.premiseCount} {entry.premiseCount === 1 ? "premise" : "premises"}
-                      </li>))}
-                    </ul>
-                  ) : <p>No argument concluding it is recorded; it is held here as a premise. A derivation would not remove its direct option.</p>}
-                </details>
-                <details>
-                  <summary>Rivals and objections ({card.totalRivals})</summary>
-                  {card.rivals.length ? (
-                    <ul>{card.rivals.map((rival) => <li key={rival.id + rival.predicate}><em>{rival.predicate.replaceAll("_", " ")}</em> · {rival.paraphrase}</li>)}</ul>
-                  ) : <p>No rival or objection is recorded. That absence is not evidence that none exists.</p>}
-                  <p className={styles.note}>Recorded research links, not entailments.</p>
-                </details>
-                <details>
-                  <summary>Statement, dossier and Lean</summary>
-                  <ul>
-                    <li><Link href={`/statements/${card.id}`}>Statement page</Link></li>
-                    {card.hasDossier ? <li><Link href={`/dossiers/${card.id}`}>Premise dossier</Link></li> : null}
-                    {card.leanDeclaration ? <li><code>{card.leanDeclaration}</code></li> : null}
-                  </ul>
-                </details>
-              </div>
+              <PropositionDetails card={card} eyebrow="Proposition · on a route to the main question · premise" headingId="deck-proposition"
+                why={<p>{recommendation.reason} This is a navigation signal, not a judgment of truth.</p>} />
             </div>
             <div className={styles.decide}>
               <div className={styles.why}>{recommendation.reason}</div>
@@ -541,62 +466,7 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
       </div>
 
       {pending ? (
-        <div aria-labelledby="deck-conflict" aria-modal="true" className={styles.overlay} role="dialog">
-          <div className={styles.dialog} ref={dialogRef}>
-            <h2 id="deck-conflict">{pending.review ? "This answer completes a certified incompatibility" : "Something you rejected would now follow"}</h2>
-            {pending.review ? (
-              <>
-                <p>
-                  With this change your accepted answers include every member of{" "}
-                  {pending.review.cores.length === 1 ? "a verified incompatible set" : `${pending.review.cores.length} verified incompatible sets`}.
-                  Certified sets are matched against your explicit accepts only, not against propositions that merely follow.
-                </p>
-                <ul>{pending.review.cores.map((core) => (
-                  <li key={core.key}>
-                    <p className={styles.note}>{core.profile}</p>
-                    <ul>{core.statementIds.map((id) => <li key={id}>{name(id)}{id === pending.id ? " (this answer)" : ""}</li>)}</ul>
-                    <p className={styles.note}>Certificate: {core.resultIds.map((id) => core.resultLabels?.[id] ?? id).join(", ")}</p>
-                  </li>))}
-                </ul>
-                {pending.review.cannotRepairByRejectingOldBeliefs
-                  ? <p className={styles.note}>No earlier answer can be withdrawn to resolve this; only this answer can.</p>
-                  : <p className={styles.note}>Withdrawing a listed answer resolves only these displayed sets; the result is checked again before it is saved.{pending.review.truncated ? " The list of repairs is truncated." : ""}</p>}
-              </>
-            ) : null}
-            {pending.collisions.length ? (
-              <>
-                {pending.review ? <h3>It also collides with your rejections</h3> : null}
-                <p>Recorded checked routes lead to statements you rejected. This is a collision between your answers, not a certified incompatible set.</p>
-                <ul>{pending.collisions.map((collision) => (
-                  <li key={collision.denied}>
-                    <strong>{name(collision.denied)}</strong> (you rejected it), from your accepted premises:{" "}
-                    {collision.premises.length ? collision.premises.map((id) => `“${name(id).slice(0, 80)}”`).join("; ") : "none could be traced"}
-                    {collision.truncated ? " (trace incomplete)" : ""}
-                  </li>))}
-                </ul>
-              </>
-            ) : null}
-            <div className={styles.choices}>
-              {(pending.review?.repairs ?? []).map((repair) => (
-                <button className={styles.button} key={repair.join("|")} type="button"
-                  onClick={() => propose(pending.id, { accepted: pending.next.accepted.filter((id) => !repair.includes(id)), denied: pending.next.denied })}>
-                  Withdraw {repair.map((id) => `“${name(id).slice(0, 60)}”`).join(" and ")}
-                </button>))}
-              {pending.collisions.map((collision) => (
-                <button className={styles.button} key={`clear-${collision.denied}`} type="button"
-                  onClick={() => propose(pending.id, { accepted: pending.next.accepted, denied: pending.next.denied.filter((id) => id !== collision.denied) })}>
-                  Clear my rejection of “{name(collision.denied).slice(0, 60)}”
-                </button>))}
-              {[...new Set(pending.collisions.flatMap((collision) => collision.premises))].filter((id) => id !== pending.id).map((id) => (
-                <button className={styles.button} key={`withdraw-${id}`} type="button"
-                  onClick={() => propose(pending.id, { accepted: pending.next.accepted.filter((entry) => entry !== id), denied: pending.next.denied })}>
-                  Withdraw “{name(id).slice(0, 60)}”
-                </button>))}
-              <button className={styles.button} onClick={closeDialog} type="button">Cancel this answer (Esc)</button>
-              <button className={styles.button} onClick={() => keepConflicts(pending)} type="button">Keep it anyway (stays flagged)</button>
-            </div>
-          </div>
-        </div>
+        <ConflictDialog name={name} onCancel={closeDialog} onKeep={keepConflicts} onPropose={propose} pending={pending} />
       ) : null}
     </div>
   );

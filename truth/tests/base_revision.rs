@@ -347,7 +347,11 @@ fn the_placement_gate_fails_on_new_unplaced_results() {
         (&["orphans", "--gate"][..], "--gate requires --base REV"),
         (
             &["orphans", "--base", "BASE", "--all"][..],
-            "--base and --by/--senses/--all are alternatives",
+            "--base and --by/--senses/--standings/--all are alternatives",
+        ),
+        (
+            &["orphans", "--standings", "--senses"][..],
+            "--standings and --by/--senses/--all are alternatives",
         ),
         (
             &["connectivity", "--base", "BASE", "--gate"][..],
