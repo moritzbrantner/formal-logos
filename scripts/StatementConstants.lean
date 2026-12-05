@@ -13,8 +13,12 @@ premise whose structure binder projects to a target binder's type, #1819), for
 each binder used only through field projections the heads of those fields'
 types (a premise that speaks of a structure only through one field, #1845), and
 the sorted TruthCore-local constants that occur syntactically in its type and,
-for a definition, its stored body (the declaration itself included). Nothing
-is unfolded. Shared constants are a ranking signal only: they are not
+for a definition, its stored body (the declaration itself included; the
+projection functions of primitive projections count as constants). Each row
+also says whether the declaration is a local structure type (`structure`) and,
+for a projection function, the structure it projects (`projection_of`) and
+whether its field is a type (`carrier_field`), so that ranking counts a shared
+structure per field used (#1784). Nothing is unfolded. Shared constants are a ranking signal only: they are not
 evidence of entailment, equivalence or a common interpretation.
 -/
 import Lean
@@ -155,14 +159,45 @@ def binderUses (env : Environment) (package : Name) (info : ConstantInfo) : List
         out := out ++ [if heads.any (·.isEmpty) then #[] else heads]
   return out
 
+/-- The projection functions of primitive projections (`.proj S i x`) in `e`,
+which `getUsedConstants` does not list. -/
+def primitiveProjections (env : Environment) (e : Expr) : Array Name :=
+  (go e).run #[] |>.2
+where
+  go (e : Expr) : StateM (Array Name) Unit := do
+    match e with
+    | .proj s i b =>
+      match (getStructureFields env s)[i]? >>= fun f => getProjFnForField? env s f with
+      | some p => modify fun ps => if ps.contains p then ps else ps.push p
+      | none => pure ()
+      go b
+    | .app f a => do go f; go a
+    | .lam _ d b _ | .forallE _ d b _ => do go d; go b
+    | .letE _ t v b _ => do go t; go v; go b
+    | .mdata _ b => go b
+    | _ => pure ()
+
+/-- For a projection function of a local structure: the structure, and whether
+the field is a carrier (its type a sort of data, `Being : Type`). A
+proposition-valued field (`creed : Prop`) is content, not a carrier. -/
+def projectionOf (env : Environment) (package : Name) (decl : Name) : Option (Name × Bool) := do
+  let info ← env.getProjectionFnInfo? decl
+  let s := info.ctorName.getPrefix
+  guard (isLocal env package s)
+  let c ← env.find? decl
+  let carrier := match dropForalls (info.numParams + 1) c.type with
+    | .sort u => !u.isZero
+    | _ => false
+  return (s, carrier)
+
 def describe (env : Environment) (package : Name) (decl : Name) : Json :=
   match env.find? decl with
   | none => Json.mkObj [("declaration", Json.str decl.toString), ("error", Json.str "unknown declaration")]
   | some info =>
     let body := match info with
-      | .defnInfo d => d.value.getUsedConstants
+      | .defnInfo d => d.value.getUsedConstants ++ primitiveProjections env d.value
       | _ => #[]
-    let used := (info.type.getUsedConstants ++ body).push decl
+    let used := (info.type.getUsedConstants ++ primitiveProjections env info.type ++ body).push decl
     let owned := used.filter fun n => !n.isInternal && isLocal env package n
     let names := (owned.map toString).qsort (· < ·)
     let unique := names.foldl (init := (#[] : Array String)) fun acc n =>
@@ -179,7 +214,10 @@ def describe (env : Environment) (package : Name) (decl : Name) : Json :=
         Json.arr (fs.map Json.str)).toArray),
       ("binder_uses", Json.arr ((binderUses env package info).map fun hs =>
         Json.arr (hs.map Json.str)).toArray),
-      ("constants", Json.arr (unique.map Json.str))]
+      ("constants", Json.arr (unique.map Json.str)),
+      ("structure", Json.bool (isStructure env decl)),
+      ("projection_of", Json.str ((projectionOf env package decl).map (·.1.toString) |>.getD "")),
+      ("carrier_field", Json.bool ((projectionOf env package decl).map (·.2) |>.getD false))]
 
 def main (args : List String) : IO UInt32 := do
   let [root, file] := args
