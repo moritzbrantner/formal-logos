@@ -2,13 +2,15 @@
 //! [--module PREFIX]... [--premise STATEMENT]...
 //! [--premise-pool closed|proved|all] [--candidates N]
 //! [--limit N] [--heartbeats N] [--batch N] [--jobs N] [--zipperposition PATH]
-//! [--write-spec PATH] [--bind-by-name]`: Duper search for new implications
+//! [--write-spec PATH] [--bind-by-name] [--explain-retrieval]`: Duper search for new implications
 //! between corpus propositions (docs/discover.md, [`truth::discover`]).
 //! Advisory: it writes no corpus record; `--write-spec` writes a spec draft and
 //! a Solution draft. `--bind-by-name` is a ceiling measurement (#2344): every
 //! goal is marked as such and none is a discovery, certified or drafted.
+//! `--explain-retrieval` ranks each target's candidates, prints the score
+//! components and searches nothing.
 
-use super::{Args, Command, Output, input_error, load, resolve_statement, usage};
+use super::{Args, Command, Failure, Output, input_error, load, resolve_statement, usage};
 use serde_json::{Value, json};
 use std::{
     collections::{BTreeMap, BTreeSet},
@@ -80,6 +82,55 @@ fn names(ids: &[String], statements: &BTreeMap<String, Statement>) -> String {
         .join("; ")
 }
 
+/// A `--target` or `--premise` token as the statement it names: a uuid,
+/// legacy id or label, else a unique uuid prefix (`3273cc64`). An unknown or
+/// ambiguous token, or a statement without a Lean declaration, is an error
+/// naming the token, never a skipped target.
+pub fn resolve_discover_statement(
+    aliases: &truth::identity::Aliases,
+    corpus: &truth::Corpus,
+    flag: &str,
+    token: &str,
+) -> Result<String, Failure> {
+    let mut id = resolve_statement(aliases, token)?;
+    if corpus.get("statements", &id).is_none() {
+        match aliases.ids_with_prefix(token, "statements").as_slice() {
+            [one] => id = one.clone(),
+            [] => {
+                return Err(super::unknown(&format!(
+                    "{flag} {token}: no statement has this id, label or id prefix"
+                )));
+            }
+            many => {
+                return Err(super::unknown(&format!(
+                    "{flag} {token}: the prefix names {} statements ({}); pass more of the uuid",
+                    many.len(),
+                    many.iter()
+                        .map(|id| aliases.show(id))
+                        .collect::<Vec<_>>()
+                        .join(", ")
+                )));
+            }
+        }
+    }
+    let declared = corpus
+        .get("statements", &id)
+        .and_then(|record| {
+            record
+                .fields
+                .get("lean_declaration")
+                .and_then(Value::as_str)
+        })
+        .is_some_and(|declaration| !declaration.trim().is_empty());
+    if !declared {
+        return Err(usage(format!(
+            "{flag} {token}: statement {} has no lean_declaration",
+            aliases.show(&id)
+        )));
+    }
+    Ok(id)
+}
+
 /// The boundary of a `--bind-by-name` report.
 const CEILING_BOUNDARY: &str = "Ceiling measurement (--bind-by-name), not evidence: binders of the same name and type were identified across modules without a sense tag or bridge. A goal closed under that binding measures the prover's reach once binding is solved; it is no discovery, no support option and no certificate, and an unresolved goal is not a refutation.";
 
@@ -98,6 +149,11 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     if exact && (given.pool.is_some() || given.candidates.is_some()) {
         return Err(usage(
             "--premise selects an exact bundle; --premise-pool and --candidates apply only to ranked retrieval",
+        ));
+    }
+    if given.explain_retrieval && (exact || given.write_spec.is_some() || given.bind_by_name) {
+        return Err(usage(
+            "--explain-retrieval explains ranked retrieval only: it takes no --premise, --write-spec or --bind-by-name",
         ));
     }
     if given.bind_by_name && given.write_spec.is_some() {
@@ -137,6 +193,7 @@ fn run(args: &Args, operands: &[&str]) -> Output {
         batch: args.sweep.batch.unwrap_or(defaults.batch),
         modules: args.modules.clone(),
         bind_by_name: given.bind_by_name,
+        explain_retrieval: given.explain_retrieval,
     };
     if let Some(path) = &options.zipperposition
         && !Path::new(path).is_file()
@@ -147,7 +204,9 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     let report = frontier::current_frontier(&args.root, &corpus, &frontier_root, false, true);
     let mut targets = Vec::new();
     for token in &bridge.targets {
-        targets.push(resolve_statement(&aliases, token)?);
+        targets.push(resolve_discover_statement(
+            &aliases, &corpus, "--target", token,
+        )?);
     }
     for selector in &given.selectors {
         targets.extend(discover::selected_targets(&report, selector).map_err(usage)?);
@@ -158,20 +217,7 @@ fn run(args: &Args, operands: &[&str]) -> Output {
         if token.trim().is_empty() {
             return Err(usage("--premise requires a non-empty statement"));
         }
-        let id = resolve_statement(&aliases, token)?;
-        let record = corpus
-            .get("statements", &id)
-            .ok_or_else(|| super::unknown(&format!("unknown premise: {token}")))?;
-        if !record
-            .fields
-            .get("lean_declaration")
-            .and_then(Value::as_str)
-            .is_some_and(|declaration| !declaration.trim().is_empty())
-        {
-            return Err(usage(format!(
-                "explicit premise {token}: no lean_declaration"
-            )));
-        }
+        let id = resolve_discover_statement(&aliases, &corpus, "--premise", token)?;
         if targets.contains(&id) {
             return Err(usage(format!("target is also a premise: {token}")));
         }
@@ -200,6 +246,9 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     let (outcome, statements, vocabulary) =
         discover::discover(&args.root, &corpus, &report, &targets, &options, &progress)
             .map_err(|message| input_error("discover", message))?;
+    if options.explain_retrieval {
+        return Ok(explain(&options, &outcome, &statements));
+    }
     let mut spec_written = None;
     if let Some(spec) = &given.write_spec {
         let chosen: Vec<&Finding> = outcome
@@ -294,6 +343,72 @@ fn run(args: &Args, operands: &[&str]) -> Output {
         value.clone(),
         Some(text(&value, &outcome.findings, &bridges, &statements)),
     ))
+}
+
+/// The `--explain-retrieval` report: each target's ranked candidates with the
+/// components of their scores. No goal is built or searched.
+fn explain(
+    options: &Options,
+    outcome: &discover::Run,
+    statements: &BTreeMap<String, Statement>,
+) -> (Value, Option<String>) {
+    let show = |id: &str| {
+        statements.get(id).map_or_else(
+            || json!({"statement_id": id}),
+            |s| json!({"statement_id": id, "label": s.label, "lean_declaration": s.declaration}),
+        )
+    };
+    let targets: Vec<Value> = outcome
+        .retrieval
+        .iter()
+        .map(|(target, ranked)| {
+            json!({
+                "target": show(target),
+                "candidates": ranked.iter().enumerate().map(|(rank, c)| {
+                    let mut row = show(&c.id);
+                    row["rank"] = json!(rank + 1);
+                    row["score"] = json!(c.score);
+                    row["via"] = json!(c.via);
+                    row["explain"] = c.explain.clone();
+                    row
+                }).collect::<Vec<_>>(),
+            })
+        })
+        .collect();
+    let value = json!({
+        "options": {
+            "candidates": options.candidates,
+            "premise_pool": options.pool.name(),
+            "modules": options.modules,
+            "explain_retrieval": true,
+        },
+        "retrieval": targets,
+        "skipped": outcome.skipped.iter().map(|(id, why)| json!({"statement_id": id, "reason": why})).collect::<Vec<_>>(),
+        "boundary": "Retrieval explanation only: a ranking of candidate premises by shared vocabulary and parameter fit. No goal was built or searched; a rank is no evidence of entailment.",
+    });
+    let mut lines = Vec::new();
+    for (target, ranked) in &outcome.retrieval {
+        lines.push(format!(
+            "target {}",
+            names(std::slice::from_ref(target), statements)
+        ));
+        for (rank, c) in ranked.iter().enumerate() {
+            lines.push(format!(
+                "  {:>2}. {:.3} {}{}",
+                rank + 1,
+                c.score,
+                names(std::slice::from_ref(&c.id), statements),
+                c.via
+                    .as_ref()
+                    .map_or_else(String::new, |v| format!(" (via {})", &v[..v.len().min(8)]))
+            ));
+            lines.push(format!("      {}", c.explain));
+        }
+    }
+    for (id, why) in &outcome.skipped {
+        lines.push(format!("skipped {id}: {why}"));
+    }
+    (value, Some(lines.join("\n")))
 }
 
 fn text(
