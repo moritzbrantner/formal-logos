@@ -1,0 +1,19 @@
+{
+  "id": "c29db459-b22c-430c-9305-3a15cc44426a",
+  "label": "Brute contingent bearer with a discriminating datum",
+  "term": "brute bearer with local epistemic support",
+  "definition": "In the specified three-world primitiveArena, the representation is coherent, explanations are factive and contingently irreflexive, and an explanation of a contingent fact is not modally equivalent to that target. At a the contingent bearer false has no admitted explanation of its existence, while it explains and ordinarily causes the contingent detector true. The detector existence datum is admitted as epistemic support for that same bearer; all admitted evidence is true, and at every represented world accessible from a, detector existence entails bearer existence. Contingent existence-image PSR fails. This does not certify knowledge, empirical process reliability or completeness of the represented alternatives.",
+  "basis": "stipulative",
+  "note": "Analyst formulation for the 2026-12-06 contingent-existence frontier investigation; source attribution deferred. See docs/notes/psr-self-application-756.md#contingent-existence-on-the-current-root-frontier-2026-12-06.",
+  "lean_declaration": "TruthCore.Explanation.ContingentExistenceScope.BruteBearerControl",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "ee49bbd7-51d3-43ce-a5e3-c6c45d83c625",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "4669119e-8bb3-5586-8ecb-6b3eba599efe",
+    "02c59c61-4cd1-5698-9338-e4a37ebf71f4",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ]
+}

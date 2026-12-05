@@ -1,0 +1,10 @@
+{
+  "id": "9992702e-02d8-416d-8467-9a4c83699f56",
+  "label": "Check nonvacuous strict weakness of contingent existence-fact coverage (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "b3b69029-b6b4-4275-bb94-cce66eca5b0e",
+  "rule": "Extend the existing ground arena by an independent event coordinate and inspect the fixed interpretation",
+  "meaning": "The choice bearer's existence is contingent and explained, so the weak principle's positive instance is nonvacuous. The independent contingent event is unexplained and outside the existence image. The same coherent, factive and contingently irreflexive arena satisfies the weak principle and falsifies universal contingent-fact coverage. This certifies formal strictness, not a real brute event.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
