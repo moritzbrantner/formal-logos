@@ -1,0 +1,16 @@
+{
+  "id": "cc0a4135-e729-4a79-97de-55eac09d0225",
+  "label": "A power for the actual description has an available guaranteeing choice",
+  "paraphrase": "OPEN analyst formulation. If the selected being has outcome power for the actual description, some choice available to it guarantees that description at every history in the chosen cell. The description is evaluated through the fixed history-to-world map at the world of the base history.",
+  "lean_declaration": "TruthCore.Modal.MirrorChoiceTransport.ActualPowerHasGuaranteeingChoice",
+  "definition_ids": [
+    "c54f0922-eb5c-4abd-9bde-6586e4127424",
+    "2ffca475-f8ae-5f4c-a952-e80a94e5a281",
+    "8c444e0c-5094-4fb6-9036-8899423a8901",
+    "bf7eddca-8291-4744-8470-379babcd7781"
+  ],
+  "disambiguation_ids": [
+    "a52f7404-8b4e-5c5a-a9a2-60b500c79109",
+    "e5417243-d6f3-4776-9694-40d85bb34ff4"
+  ]
+}
