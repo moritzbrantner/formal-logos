@@ -51,7 +51,7 @@ describe("corpus reader", () => {
     expect(findResult(corpus, "eefabfd5-7e32-5fee-9771-c2e65e3daa65")).toBeUndefined();
     const successor = findResult(corpus, "ec696f4e-9d56-4cce-9e02-576d16c02bca");
     expect(successor?.argument.id).toBe("83933a50-4d49-4ef8-9761-6dbd3a1b655e");
-    expect(corpus.supersededResultConclusions.get("eefabfd5-7e32-5fee-9771-c2e65e3daa65"))
+    expect(corpus.supersededResults.get("eefabfd5-7e32-5fee-9771-c2e65e3daa65")?.argument.conclusion_statement_id)
       .toBe(successor?.argument.conclusion_statement_id);
   });
 

@@ -383,7 +383,7 @@ export type Corpus = {
   disambiguations: CorpusDisambiguation[];
 };
 
-type CorpusSnapshot = Corpus & { supersededResultConclusions: ReadonlyMap<string, string> };
+type CorpusSnapshot = Corpus & { supersededResults: ReadonlyMap<string, CorpusResult> };
 
 const corpusDirectory = path.resolve(process.cwd(), "../..", "corpus");
 let cachedBuildCorpus: CorpusSnapshot | undefined;
@@ -470,17 +470,18 @@ export function getCorpus(): CorpusSnapshot {
     };
   });
 
-  const supersededResultConclusions = new Map<string, string>();
+  const supersededResults = new Map<string, CorpusResult>();
   const results = rawResults.flatMap((result) => {
     const argument = argumentById.get(result.argument_id);
     if (!argument) {
       throw new Error(`Unknown argument ${result.argument_id} for result ${result.id}`);
     }
+    const expanded = { ...result, argument, meaning: argument.meaning };
     if (argument.superseded) {
-      supersededResultConclusions.set(result.id, argument.conclusion_statement_id);
+      supersededResults.set(result.id, expanded);
       return [];
     }
-    return [{ ...result, argument, meaning: argument.meaning }];
+    return [expanded];
   });
 
   const corpus = {
@@ -495,7 +496,7 @@ export function getCorpus(): CorpusSnapshot {
     candidates,
     definitions,
     disambiguations,
-    supersededResultConclusions,
+    supersededResults,
   };
 
   if (process.env.NODE_ENV === "production") {
@@ -682,8 +683,8 @@ export function claimsForSource(corpus: Corpus, sourceId: string) {
   return matches(queries(corpus).claimsBySource, sourceId);
 }
 
-export function claimsForResult(corpus: Corpus, resultId: string) {
-  const result = findResult(corpus, resultId);
+export function claimsForResult(corpus: Corpus, resultOrId: CorpusResult | string) {
+  const result = typeof resultOrId === "string" ? findResult(corpus, resultOrId) : resultOrId;
   if (!result) {
     return [];
   }
