@@ -2295,9 +2295,11 @@ actual-explanation requirement and leaves the comparative adequacy of the stops
 open. Pruss's reason for restricting scope and Leibniz's positive claim of
 intrinsic explanation are different supports. Neither establishes that
 `intrinsicOnly` should exempt the required bearer or that the contingent-only
-profile gives a rule-independent advantage. `4ec6dd89`, the dominance-to-reason
-bridge, continues to depend on the relevance and completeness of the criteria
-and on the availability of the rival accounts.
+profile gives a rule-independent advantage. The pro tanto bridge `4ec6dd89`
+still needs relevant criteria, available accounts and a mapping from comparative
+preference to epistemic reason. Overall rankings also depend on how fully the
+comparison covers relevant criteria and whether any countervailing reason
+changes the verdict.
 
 **Next test.** Fix one proposed initial bearer and its existence proposition,
 then seek a warranted fact-explanation of its actual obtaining and check for
