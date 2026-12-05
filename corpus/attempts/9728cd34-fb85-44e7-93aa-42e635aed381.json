@@ -1,0 +1,30 @@
+{
+  "id": "9728cd34-fb85-44e7-93aa-42e635aed381",
+  "label": "Tested local guarantee transport for the MIRROR_2 outcome power",
+  "date": "2026-12-05",
+  "statement_ids": [
+    "567a23d5-160c-425e-98f2-e22c11a69637",
+    "f243decd-163b-4cab-a78d-827ab973f19f",
+    "cc0a4135-e729-4a79-97de-55eac09d0225",
+    "e137bfa9-c51b-4051-8ba9-15696edf1558",
+    "98435460-20f9-4aae-bee4-fcda2dd6e191",
+    "7cae1111-3537-41c9-8ca8-b22db62689bd"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "#2145 lane M, continuation of #2388. The result composes available source representation, local target coverage, description transport and productive target interpretation to yield covariance 567a23d5 for the same holder on one history-to-world map. A uniform choice-transport guarantee for arbitrary matching outcome predicates characterizes the coverage of one available target cell. The matched assignments support an available target outcome under both choices of an extra history’s cell, but only the assignment without that extra target history admits a guaranteed target choice. This tests the selected-cell condition without grounding any PowerFor claim. The earlier finite control studied accessible descriptions versus exact tokens. This control studies existential versus guaranteed outcomes at a fixed practical decision. The frontier marks covariance derived from the four open premises. Its downstream root connection has transcription_closed provenance.",
+  "blocker": "Application requires a source power that gives a choice guarantee, availability and coverage of some target choice, and productive initiation by the same being under the world interpretation. Modal admissibility and preserving an outcome description do not alone supply productive initiation. The Aristotelian alternative needs target nonactuality, modal grounding of the accessible outcome in real power, and a reason to identify that power's actual holder with the original being.",
+  "evidence": [
+    "3ca0e295-256e-4681-9b30-5b3e510bf38a",
+    "5cca0a4d-cdbf-4893-bc8b-a5841672dcfe",
+    "PR-2388"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-05"
+    }
+  ]
+}

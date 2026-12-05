@@ -1,0 +1,15 @@
+{
+  "id": "c61fcb63-8ef0-4ba2-a0a2-a1ebe853453f",
+  "label": "MIRROR_2 outcome power covariance from transport of a guaranteeing choice (inference)",
+  "input_statement_ids": [
+    "cc0a4135-e729-4a79-97de-55eac09d0225",
+    "f243decd-163b-4cab-a78d-827ab973f19f",
+    "e137bfa9-c51b-4051-8ba9-15696edf1558",
+    "98435460-20f9-4aae-bee4-fcda2dd6e191"
+  ],
+  "output_statement_id": "567a23d5-160c-425e-98f2-e22c11a69637",
+  "rule": "Use an actual-class guaranteeing choice, then pull each history of an available target cell back to the guaranteeing source cell and apply the productive power interpretation to the resulting target guarantee",
+  "meaning": "The hypothetical actual-class power supplies an available guaranteeing choice. Pick an available target choice with a source witness for every history in its cell. Every such source witness realizes the actual description, so its image realizes the CPT-class description. The resulting target guarantee supplies the productive power of the same being under the target interpretation. The agent, base-history world, history-to-world map and description remain fixed.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

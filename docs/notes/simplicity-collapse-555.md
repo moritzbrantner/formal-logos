@@ -877,3 +877,57 @@ supply the designated bearer's absence there. A grain that identifies the
 actual and opposite descriptions defeats the
 first contrast test. Both scenarios leave the question of an exact
 terminus's sufficient explanation on the separate relation-of-reason route.
+
+
+### Transporting an available choice (2026-12-05, #2145 lane M)
+
+[The choice transport attempt](../../corpus/attempts/9728cd34-fb85-44e7-93aa-42e635aed381.json)
+addresses `567a23d5` on the same actor, world interpretation and outcome
+description as the power argument. Result `3ca0e295` supplies covariance
+from `cc0a4135`, `f243decd`, `e137bfa9` and `98435460`. It starts at the
+world of the base history and retains that world and the same agent in the
+target power claim. On this checkpoint, `frontier-diff` records `567a23d5`
+as derived from the four open premises. The resulting connection to the
+case root passes through existing transcription-closed steps.
+
+`uniformChosenCellIff` characterizes preservation of a guarantee for
+every pair of predicates related by the history map on the source cell.
+It requires availability of the designated target representative and
+coverage of its full cell by the source image. `uniformSomeCellIff`
+allows any available cell contained in that image. These conditions are
+uniform over predicates. A particular target predicate may hold even
+at histories outside the image.
+
+In `5cca0a4d` the same involution sends the source outcome to the target
+outcome and the source cell into the designated target cell in both
+assignments. One extra history joins the target cell and fails the target
+predicate. Access and the outcome assignments agree across the pair.
+That change preserves an available outcome history and removes both
+coverage and the guarantee. Before the extra history joins, selected
+coverage holds even though it fails for another pair of cells. The model
+is a finite practical interpretation of choice. A metaphysical or
+productive interpretation needs further evidence.
+
+**Provisional assessment.** A verified pairing of outcomes gives reason
+to look for transport of a real operation. Warrant for the coverage
+premise would require evidence about which alternative histories the
+transformed operation admits, including independently varying conditions.
+An extra history can affect the outcome while the nominal control
+setting agrees. A governed chance operation with a mixed outcome cell
+therefore can supply an existential realization while giving no
+guarantee, and the same condition applies to an operation chosen for
+reasons. The direct capacity account additionally needs the premise
+that the possibility of choosing and guaranteeing an outcome is
+grounded in the actor's productive contribution. A guarantee can arise
+from what is already settled, as `STIT.necessary_cstit` shows.
+
+`accessibleWorldOfEnsure` reuses `GivingChoice.Admissible` to obtain
+metaphysical accessibility under the history-to-world interpretation.
+`powerOfEnsuredAlternative` can replace the direct productive
+interpretation if the target is nonactual, the Aristotelian grounding
+direction applies, and the actual power holder it supplies is identified
+with the selected actor. The first-source application remains
+underdetermined. The next test is a specified pair of available
+operations with a justified map covering the target cell's independently
+varying outcomes, then evidence of productive initiation by the same
+source in the transformed operation.
