@@ -38,6 +38,18 @@
     {
      "declaration": "TruthCore.Causality.WillVersusChance.ActualAbsenceHolderGivesByWill",
      "parameter": "PowerFor"
+    },
+    {
+     "declaration": "TruthCore.Modal.MirrorPowers.ActualDescriptionPoweredAt",
+     "parameter": "PowerFor"
+    },
+    {
+     "declaration": "TruthCore.Modal.MirrorPowers.CPTDescriptionCovarianceAt",
+     "parameter": "PowerFor"
+    },
+    {
+     "declaration": "TruthCore.Modal.MirrorPowers.CPTDescriptionInitiatorPresentAt",
+     "parameter": "PowerFor"
     }
    ]
   },
