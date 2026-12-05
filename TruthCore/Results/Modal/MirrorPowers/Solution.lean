@@ -59,6 +59,18 @@ open TruthCore.Modal.MirrorCollapse
   (ChiralAtCPTImageAt HandednessReversedByCPTAt HandednessReversedAt)
 open TruthCore.Modal.ModalGrounding (InitiatorPresentFor)
 
+/-- The CPT map preserves access on the full control carrier. -/
+theorem cptPreservesControlAccess (u v : World) :
+    access (cpt.image u) (cpt.image v) ↔ access u v := by
+  rcases u with ⟨i, j⟩
+  rcases v with ⟨k, l⟩
+  cases i <;> cases j <;> cases k <;> cases l <;> simp [access, cpt]
+
+/-- Every token's exact CPT image lies outside that token's access class. -/
+theorem cptLeavesControlAccessClass (v : World) : ¬ access v (cpt.image v) := by
+  rcases v with ⟨i, j⟩
+  cases i <;> cases j <;> simp [access, cpt]
+
 /-- The chosen outcome table realizes every advertised power at actuality,
 regardless of the second bearer's persistence at the alternative. -/
 private theorem actualPowersHaveInitiator (persists : Bool) :
@@ -92,8 +104,7 @@ private theorem sharedControl (persists : Bool) :
     change existsAt persists (cpt.image actual) false at hn
     simp [existsAt, cpt, actual, alternate] at hn
   · simp [HandednessReversedByCPTAt, HandednessReversedAt, handed, desc, cpt, actual]
-  · change ¬ access actual (cpt.image actual)
-    simp [access, cpt, actual]
+  · exact cptLeavesControlAccessClass actual
 
 /-- All bearers exist at every accessible token in the persistence control. -/
 private theorem presentAtEveryAccessibleToken (v : World) (x : Bool)

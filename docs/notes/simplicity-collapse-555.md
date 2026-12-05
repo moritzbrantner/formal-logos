@@ -826,8 +826,14 @@ accessible world has the image's description. The other actual bearer
 persists at that accessible world in the first assignment and fails to
 exist there in the second. Both witness description noncollapse. Only the
 second witnesses concrete contingency, through that bearer. The power
-table and local chirality clauses hold in both. The assignments test
-the encoded implications. Applicability to real productive powers or
+table and local chirality clauses hold in both. The absence assignment witnesses joint satisfiability of the four
+premises. Result `03f859ed` derives their consequence. The controls
+have S5 accessibility given by equality of the two-valued component
+classifier. The CPT involution preserves access on the entire carrier
+and exchanges its two components (`cptPreservesControlAccess`,
+`cptLeavesControlAccessClass`). Restricting the carrier to actuality’s
+component removes the exact image from the carrier, so that restriction
+does not model a total CPT map within the component. Applicability to real productive powers or
 metaphysical possibility remains open.
 
 **Provisional assessment.** Actual production is a reason to consider a
