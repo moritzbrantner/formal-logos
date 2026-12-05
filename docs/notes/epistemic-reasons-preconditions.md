@@ -2220,10 +2220,14 @@ He considers necessity itself, self-explanation, and particular kinds of
 explanation of necessary truths as live responses. He notes that both scopes
 lack a general account of how their truths are explained. In §2.3.2.3 his defended
 principle requires an actual explanation of each contingent proposition and
-allows an explanation short of the best kind. His criticism of entailment as
-mandatory in §2.3.2.2 concerns the quality of an explanation one already has.
-The #755 possibility-of-explanation formulation allows an explanation at an
-accessible world, so it leaves actual coverage open. [Pruss passages](../../corpus/passages/pruss-leibnizian-cosmological-arguments.json).
+allows an explanation short of the best kind. In §2.3.2.2 he argues that a
+non-entailing reason can qualify as a good-enough actual explanation. He
+accepts the separate condition in §2.3.2.1 (14) that the explaining proposition
+be true. The projection below uses `ContingentPSR` to check admitted coverage.
+Factivity and independent explanatory adequacy are further conditions on
+interpreting the admitted reasons. The #755 possibility-of-explanation
+formulation allows an explanation at an accessible world and leaves actual
+coverage open. [Pruss passages](../../corpus/passages/pruss-leibnizian-cosmological-arguments.json).
 
 **Formal scope.** Result [`71a2f1ba`](../../corpus/results/71a2f1ba-6c87-489d-b98e-f17b54fc61b8.json)
 uses `ContingentPSR A w` and `ExistenceProjectionAt A tokens w` to give
