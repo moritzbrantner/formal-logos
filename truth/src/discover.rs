@@ -832,8 +832,7 @@ fn rank_direct(
             // A binder shared by name; one of structure type only when the two
             // statements use a common field of it.
             let is_named = |i: usize, b: &String| {
-                goal_binders.contains(b)
-                    && v.binder_types.get(i).is_none_or(|head| agree(head))
+                goal_binders.contains(b) && v.binder_types.get(i).is_none_or(|head| agree(head))
             };
             // A binder not shared by name whose structure has a field of a
             // target binder's type (`m : Profile` with `m.ontic : Ontic`),
@@ -879,7 +878,11 @@ fn rank_direct(
                 heads.iter().any(|h| !agree(h))
             };
             let count = |pred: &dyn Fn(usize, &String) -> bool| {
-                v.binders.iter().enumerate().filter(|(i, b)| pred(*i, b)).count()
+                v.binders
+                    .iter()
+                    .enumerate()
+                    .filter(|(i, b)| pred(*i, b))
+                    .count()
             };
             let named = count(&is_named);
             let projecting = count(&is_projecting);
@@ -938,7 +941,12 @@ fn rank_direct(
                 score += 0.3;
             }
             let names = |pred: &dyn Fn(usize, &String) -> bool| -> Vec<&String> {
-                v.binders.iter().enumerate().filter(|(i, b)| pred(*i, b)).map(|(_, b)| b).collect()
+                v.binders
+                    .iter()
+                    .enumerate()
+                    .filter(|(i, b)| pred(*i, b))
+                    .map(|(_, b)| b)
+                    .collect()
             };
             let explain = json!({
                 "shared_constants": shared_constants,
@@ -2432,7 +2440,10 @@ pub fn discover(
                 &tags,
                 options.candidates,
             );
-            let ids = ranked.iter().map(|candidate| candidate.id.clone()).collect();
+            let ids = ranked
+                .iter()
+                .map(|candidate| candidate.id.clone())
+                .collect();
             if options.explain_retrieval {
                 retrieval.push((target.id.clone(), ranked));
             }

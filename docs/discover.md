@@ -16,6 +16,7 @@ target/release/truth discover --target STATEMENT --premise-pool all --candidates
 target/release/truth discover --target STATEMENT --premise PREMISE_1 --premise PREMISE_2
 target/release/truth --json discover --targets next-tests --zipperposition ~/.cache/agent-work/bin/zipperposition
 target/release/truth discover --target STATEMENT --write-spec specs/discover-causality.toml
+target/release/truth --json discover --target 3273cc64 --premise-pool all --explain-retrieval
 ```
 
 ## Pipeline
@@ -24,7 +25,11 @@ target/release/truth discover --target STATEMENT --write-spec specs/discover-cau
    open premises that reach the root) or `--targets next-tests` (the leaves
    of the frontier's next steps). `--module PREFIX` keeps the targets and
    candidates whose `lean_declaration` starts with the prefix; `--limit N`
-   caps the targets.
+   caps the targets. A `--target` or `--premise` token is a uuid, legacy id
+   or label, or else a unique uuid prefix of at least four hex characters
+   (`3273cc64`, as reports print it). An unknown or ambiguous token, or a
+   statement without a `lean_declaration`, is an error naming the token
+   before anything is built, never a skipped target.
 2. **Premise pool.** `--premise-pool closed` (default: closed or established
    in the frontier), `proved` (also conclusions of verified non-transcription
    results) or `all` (every statement with a Lean declaration: the discoveries
@@ -73,6 +78,36 @@ target/release/truth discover --target STATEMENT --write-spec specs/discover-cau
    field's value: the structure's other fields are no part of it, so their
    vocabulary, which still dilutes the overlap, says nothing against it, and
    it gets the same bonus once more (`binder_uses` in the export, #1845).
+
+   **Shared structures count per field used (#2352).** A bundled signature
+   (`σ : Signature`, with fields `Being`, `IsGod`, `RoseFromTheDead`, …) is
+   shared by statements that say unrelated things of it. The export marks
+   each structure type (`structure`) and each field's projection function
+   (`projection_of`, and `carrier_field` for a field that is a type, such as
+   `Being`), so retrieval reads which fields a statement uses from its
+   closed constants, never from names:
+   - the structure type and its carrier fields are no shared vocabulary: they
+     say that a statement speaks of such a value, as a carrier binder
+     `B : Type` does, not what it says of it. The fields used (`σ.IsGod`)
+     are the vocabulary, each counted once; fields a statement does not use
+     enter neither side, so they neither inflate nor dilute the overlap;
+   - a structure binder joins a target binder, by name or by projection (and
+     earns the projection bonuses), only when the two statements use a common
+     non-carrier field of that structure. `Rose (s : State) :=
+     s.core.RoseFromTheDead s.core.jesus` projects to `σ : Signature` by type
+     but shares no field with `∀ g, σ.IsGod g → God g`, so it no longer
+     enters that goal; `GodExists (s : State)`, which uses `s.core.IsGod`,
+     does. When either side uses no field (the value is passed whole to a
+     binder) the fields cannot decide, and the type match stands; a type the
+     export does not mark as a structure keeps the type match as before;
+   - a carrier-typed field (`jesus : σ.Being`) is no projection fit: it would
+     project to every element binder of the carrier.
+
+   `--explain-retrieval` ranks each target's candidates and prints the
+   components of each score (shared constants and senses, named, projecting,
+   projection-only and refused structure binders, precision, recall, fit)
+   without building a goal or searching; it takes no `--premise`,
+   `--write-spec` or `--bind-by-name`. A rank is no evidence of entailment.
    The best `--candidates N` (default 8) form the goal. When the target
    and a candidate carry different senses of one term (parameter-level sense
    tags, below), the registered bridge statements for those senses join the

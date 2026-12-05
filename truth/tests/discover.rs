@@ -233,7 +233,11 @@ fn invalid_exact_inputs_fail_before_building() {
     let fixture = fixture("invalid");
     for (args, code, message) in [
         (vec!["--premise", "missing"], 3, "no statement has this id"),
-        (vec!["--premise", "aaaaaaaa"], 3, "the prefix names 10 statements"),
+        (
+            vec!["--premise", "aaaaaaaa"],
+            3,
+            "the prefix names 10 statements",
+        ),
         (vec!["--premise", "3333"], 2, "no lean_declaration"),
         (vec!["--premise", ""], 2, "non-empty"),
         (vec!["--premise", "Unbound"], 2, "no lean_declaration"),
@@ -287,7 +291,10 @@ fn a_target_id_prefix_resolves_or_fails_clearly() {
         &fixture.0,
         &["--target", "11111111", "--premise", "STMT-P0"],
     ));
-    assert_eq!(view["findings"][0]["target"]["statement_id"], TARGET, "{view}");
+    assert_eq!(
+        view["findings"][0]["target"]["statement_id"], TARGET,
+        "{view}"
+    );
     assert!(view["skipped"].as_array().unwrap().is_empty());
     let before = calls(&fixture.0).len();
     for (target, code, message) in [
@@ -300,15 +307,25 @@ fn a_target_id_prefix_resolves_or_fails_clearly() {
         let stderr = String::from_utf8_lossy(&output.stderr);
         assert_eq!(output.status.code(), Some(code), "{target}: {stderr}");
         assert!(stderr.contains(message), "{target}: {stderr}");
-        assert!(stderr.contains(&format!("--target {target}")), "{target}: {stderr}");
+        assert!(
+            stderr.contains(&format!("--target {target}")),
+            "{target}: {stderr}"
+        );
     }
-    assert_eq!(calls(&fixture.0).len(), before, "an invalid target reached the build");
+    assert_eq!(
+        calls(&fixture.0).len(),
+        before,
+        "an invalid target reached the build"
+    );
 }
 
 #[test]
 fn explain_retrieval_ranks_and_searches_nothing() {
     let fixture = fixture("explain");
-    let view = report(&truth(&fixture.0, &["--explain-retrieval", "--premise-pool", "all"]));
+    let view = report(&truth(
+        &fixture.0,
+        &["--explain-retrieval", "--premise-pool", "all"],
+    ));
     assert_eq!(view["options"]["explain_retrieval"], true);
     let retrieval = view["retrieval"].as_array().unwrap();
     assert_eq!(retrieval.len(), 1, "{view}");
@@ -317,7 +334,11 @@ fn explain_retrieval_ranks_and_searches_nothing() {
     assert!(retrieval[0]["candidates"].as_array().unwrap().is_empty());
     let calls = calls(&fixture.0);
     assert!(calls.iter().any(|c| c["stage"] == "export"));
-    assert!(!calls.iter().any(|c| c["stage"] == "search" || c["stage"] == "certify"));
+    assert!(
+        !calls
+            .iter()
+            .any(|c| c["stage"] == "search" || c["stage"] == "certify")
+    );
     // Explanation is of ranked retrieval only.
     let output = truth(&fixture.0, &["--explain-retrieval", "--premise", "STMT-P0"]);
     assert_eq!(output.status.code(), Some(2));

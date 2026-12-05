@@ -1857,7 +1857,10 @@ fn unrelated_fields_neither_inflate_nor_dilute_a_field_match() {
         v.binder_types = vec!["C.S".into()];
         v
     };
-    vocabulary.insert("D.Narrow".into(), candidate(&["C.S", "C.S.Being", "C.S.IsGod"]));
+    vocabulary.insert(
+        "D.Narrow".into(),
+        candidate(&["C.S", "C.S.Being", "C.S.IsGod"]),
+    );
     vocabulary.insert("D.Bare".into(), candidate(&["C.S.IsGod"]));
     let target = statement("T", "C.Target", &[]);
     let narrow = statement("N", "D.Narrow", &[]);
@@ -1872,7 +1875,10 @@ fn unrelated_fields_neither_inflate_nor_dilute_a_field_match() {
     );
     assert_eq!(ranked.len(), 2);
     // Mentioning the structure type and its carrier changes nothing.
-    assert!((ranked[0].score - ranked[1].score).abs() < 1e-12, "{ranked:?}");
+    assert!(
+        (ranked[0].score - ranked[1].score).abs() < 1e-12,
+        "{ranked:?}"
+    );
 }
 
 #[test]
@@ -1880,7 +1886,14 @@ fn an_old_export_without_structure_marks_keeps_the_type_match() {
     // Without `structure`/`projection_of` rows the fields cannot be read:
     // the structure type stays shared vocabulary and the projection fits.
     let mut vocabulary = signature_vocabulary();
-    for key in ["C.S", "H.St", "C.S.Being", "C.S.IsGod", "C.S.Rose", "H.St.core"] {
+    for key in [
+        "C.S",
+        "H.St",
+        "C.S.Being",
+        "C.S.IsGod",
+        "C.S.Rose",
+        "H.St.core",
+    ] {
         vocabulary.remove(key);
     }
     vocabulary.insert("H.Rose".into(), through_state(&["C.S.Rose"]));

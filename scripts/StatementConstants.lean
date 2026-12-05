@@ -13,8 +13,12 @@ premise whose structure binder projects to a target binder's type, #1819), for
 each binder used only through field projections the heads of those fields'
 types (a premise that speaks of a structure only through one field, #1845), and
 the sorted TruthCore-local constants that occur syntactically in its type and,
-for a definition, its stored body (the declaration itself included). Nothing
-is unfolded. Shared constants are a ranking signal only: they are not
+for a definition, its stored body (the declaration itself included; the
+projection functions of primitive projections count as constants). Each row
+also says whether the declaration is a local structure type (`structure`) and,
+for a projection function, the structure it projects (`projection_of`) and
+whether its field is a type (`carrier_field`), so that ranking counts a shared
+structure per field used (#2352). Nothing is unfolded. Shared constants are a ranking signal only: they are not
 evidence of entailment, equivalence or a common interpretation.
 -/
 import Lean

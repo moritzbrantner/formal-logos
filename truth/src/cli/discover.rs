@@ -96,19 +96,31 @@ pub fn resolve_discover_statement(
     if corpus.get("statements", &id).is_none() {
         match aliases.ids_with_prefix(token, "statements").as_slice() {
             [one] => id = one.clone(),
-            [] => return Err(super::unknown(&format!("{flag} {token}: no statement has this id, label or id prefix"))),
+            [] => {
+                return Err(super::unknown(&format!(
+                    "{flag} {token}: no statement has this id, label or id prefix"
+                )));
+            }
             many => {
                 return Err(super::unknown(&format!(
                     "{flag} {token}: the prefix names {} statements ({}); pass more of the uuid",
                     many.len(),
-                    many.iter().map(|id| aliases.show(id)).collect::<Vec<_>>().join(", ")
+                    many.iter()
+                        .map(|id| aliases.show(id))
+                        .collect::<Vec<_>>()
+                        .join(", ")
                 )));
             }
         }
     }
     let declared = corpus
         .get("statements", &id)
-        .and_then(|record| record.fields.get("lean_declaration").and_then(Value::as_str))
+        .and_then(|record| {
+            record
+                .fields
+                .get("lean_declaration")
+                .and_then(Value::as_str)
+        })
         .is_some_and(|declaration| !declaration.trim().is_empty());
     if !declared {
         return Err(usage(format!(
@@ -192,7 +204,9 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     let report = frontier::current_frontier(&args.root, &corpus, &frontier_root, false, true);
     let mut targets = Vec::new();
     for token in &bridge.targets {
-        targets.push(resolve_discover_statement(&aliases, &corpus, "--target", token)?);
+        targets.push(resolve_discover_statement(
+            &aliases, &corpus, "--target", token,
+        )?);
     }
     for selector in &given.selectors {
         targets.extend(discover::selected_targets(&report, selector).map_err(usage)?);
@@ -333,7 +347,11 @@ fn run(args: &Args, operands: &[&str]) -> Output {
 
 /// The `--explain-retrieval` report: each target's ranked candidates with the
 /// components of their scores. No goal is built or searched.
-fn explain(options: &Options, outcome: &discover::Run, statements: &BTreeMap<String, Statement>) -> (Value, Option<String>) {
+fn explain(
+    options: &Options,
+    outcome: &discover::Run,
+    statements: &BTreeMap<String, Statement>,
+) -> (Value, Option<String>) {
     let show = |id: &str| {
         statements.get(id).map_or_else(
             || json!({"statement_id": id}),
@@ -370,14 +388,19 @@ fn explain(options: &Options, outcome: &discover::Run, statements: &BTreeMap<Str
     });
     let mut lines = Vec::new();
     for (target, ranked) in &outcome.retrieval {
-        lines.push(format!("target {}", names(std::slice::from_ref(target), statements)));
+        lines.push(format!(
+            "target {}",
+            names(std::slice::from_ref(target), statements)
+        ));
         for (rank, c) in ranked.iter().enumerate() {
             lines.push(format!(
                 "  {:>2}. {:.3} {}{}",
                 rank + 1,
                 c.score,
                 names(std::slice::from_ref(&c.id), statements),
-                c.via.as_ref().map_or_else(String::new, |v| format!(" (via {})", &v[..v.len().min(8)]))
+                c.via
+                    .as_ref()
+                    .map_or_else(String::new, |v| format!(" (via {})", &v[..v.len().min(8)]))
             ));
             lines.push(format!("      {}", c.explain));
         }

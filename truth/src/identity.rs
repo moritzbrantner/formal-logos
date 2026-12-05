@@ -1005,7 +1005,8 @@ mod tests {
             "3273cc64-1739-4319-9fd2-73506ba29e20",
             "3273aaaa-1739-4319-9fd2-73506ba29e20",
         ] {
-            let record: Obj = serde_json::from_value(serde_json::json!({"id": id, "label": id})).unwrap();
+            let record: Obj =
+                serde_json::from_value(serde_json::json!({"id": id, "label": id})).unwrap();
             aliases.add("statements", &record);
         }
         assert_eq!(
