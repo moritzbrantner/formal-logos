@@ -128,6 +128,10 @@ test("naming route exposes one-way applications, witness identity and explicit e
   for (const id of ids) {
     await page.goto(`${base}results/${uid("result", id)}/#bundle-audit`);
     const panel = page.getByRole("region", { name: "Bounded bundle audit", exact: true });
+    if (id === "AQUINAS-ST-I-Q2-A3-MAXIME-ENS-IS-GOD-VIA-FULL-DESCRIPTION") {
+      await expectCount(page.getByText("Superseded result", { exact: true }), 1);
+      await expectCount(page.getByRole("link", { name: "View the proposition and its current arguments" }), 1);
+    }
     expect(await panel.locator("[data-audit-coverage]").innerText()).toContain(`${namingAudit.records.length} record dispositions`);
     expect(await panel.innerText()).toContain("DecidableEq Principle");
     expect(await panel.innerText()).toContain("FirstUnmovedMoverExistsOrNot");
