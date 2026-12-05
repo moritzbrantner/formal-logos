@@ -43,6 +43,7 @@ theorem = "contingentOfCPTDescription"
 premises = ["The selected holder has power for the actual outcome description", "The actual outcome power transports to the MIRROR_2 outcome class", "Initiator presence holds for the MIRROR_2 description class", "The accessible MIRROR_2 description class excludes an actual concrete bearer"]
 conclusion = "c94b5446-e7e7-5b36-9bed-288959725526"
 senses = { MIRROR = "MIRROR_2" }
+disambiguations = ["35fa7162-6cb3-52e1-ac5b-66afc318c74f", "dec35f6f-156a-489e-a542-7681a8ab2530", "e5417243-d6f3-4776-9694-40d85bb34ff4"]
 rule = "Apply covariance and initiator presence to obtain an accessible member of the class, then use the class-wide exclusion on its fixed bearer"
 meaning = "The concrete bearer identified by class exclusion exists at w and is absent at the accessible realization supplied by covariance and initiator presence. This is CONTINGENT_1 on the ground profile of the same shared frame. No particular CPT token or distinct description premise is required for this route."
 
@@ -53,6 +54,7 @@ comparator_theorems = ["notCollapsedOfCPTDescription"]
 premises = []
 conclusion = "Matched MIRROR_2 description controls for world and bearer contingency"
 senses = { MIRROR = "MIRROR_2" }
+disambiguations = ["dec35f6f-156a-489e-a542-7681a8ab2530", "e5417243-d6f3-4776-9694-40d85bb34ff4"]
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Check identical power assignments and accessibility at two existence assignments"
 meaning = "An unchanged structural power table targets the actual and one accessible alternative, making both full description powers realizable with the same holder. The CPT token is inaccessible and lacks the other bearer in both assignments. Varying only that bearer's presence at the accessible alternative leaves full noncollapse invariant while distinguishing class exclusion and concrete contingency. This witnesses the difference of the encoded commitments."
