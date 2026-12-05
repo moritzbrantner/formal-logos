@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.ExerciseBorrowing.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseBorrowing.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.ExerciseBorrowing.sourceBorrowsOfExerciseFullGround"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

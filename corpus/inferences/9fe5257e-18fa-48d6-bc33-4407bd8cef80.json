@@ -1,0 +1,14 @@
+{
+  "id": "9fe5257e-18fa-48d6-bc33-4407bd8cef80",
+  "label": "The selected source borrows via its occurrence and mixed bearer priority (inference)",
+  "input_statement_ids": [
+    "d07314a3-ac99-58df-8fa1-e21f0d53db5d",
+    "0f2d357f-efd7-47f1-965d-89ab3654a72b",
+    "48c208ec-dfa0-43f1-bf1f-fe57f270b7c2"
+  ],
+  "output_statement_id": "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e",
+  "rule": "Select the same exercise, instantiate mixed priority, export and transport along bearer, world and label equalities",
+  "meaning": "The source-coverage premise gives an occurring exercise for the specified self-edge. Use bearer-before-exercise on that act and export the edge through the independently stipulated priority-to-PLG map. Transport the resulting weak ground to the same bearer, world and selected supporting fact. This supplies e25ee66e to 88cd2e74; that consumer separately requires PLG consistency and strict contribution.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

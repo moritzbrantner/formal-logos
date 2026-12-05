@@ -1,0 +1,11 @@
+{
+  "id": "f6c30939-6a27-4818-87cd-57162bafd31d",
+  "label": "Essential-fact source and borrowing exercise control verified",
+  "argument_id": "a21cec48-c005-446e-afd2-3c39dc908531",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseBorrowing.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseBorrowing.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseBorrowing.essentialSourceControl",
+  "comparator_config": "results/f6c30939-6a27-4818-87cd-57162bafd31d/comparator.json",
+  "status": "solution-present",
+  "description": "The selected source is essential (), a label distinct from the exercise label other (). A strict singleton full sequent yields strict contribution. In the same presentation a weak partial sequent from positive () to the exercise validates the priority export. A rank of 0 for the essential fact and 1 for the other two labels excludes the return to essential and certifies consistency. This witnesses the omission of exercise coverage for the selected source."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "e43b8924-6f9c-44b6-8232-369f395aa453",
+  "label": "The selected source borrows via a full ground of its exercise (inference)",
+  "input_statement_ids": [
+    "0f2d357f-efd7-47f1-965d-89ab3654a72b",
+    "04120185-f273-432d-930b-2c74daadf36d"
+  ],
+  "output_statement_id": "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e",
+  "rule": "Select the same exercise, extract the bearer fact's weak partial ground by PLG subsumption, and transport along the witness equalities",
+  "meaning": "The source-coverage premise gives an occurring exercise for the specified self-edge. Some derivable weak full ground of that exercise includes the bearer's positive existence. Subsumption makes that member a weak partial ground of the exercise, which gives the return to the selected source. This route to e25ee66e needs no separate premise on the mixed priority relation.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
