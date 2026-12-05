@@ -1,0 +1,34 @@
+# Deriving the GOD_4 -> GOD_2 identification ClassicalGodIsSummaGod (3273cc64) (#2239 follow-up, owner question (C) on #2368).
+# GOD_2 has content only through the premises that use it, so each derivation uses a premise giving a sufficient
+# condition for GOD_2 (the smaller 957a71fe route is in specs/god-sense-bridges-from-maxime-ens.toml): here the reduced GOD_2 naming
+# e39a4fce, or the weaker fuller GOD_2 naming 30a433e0 with the bridges that supply its extra conditions.
+# The GOD_4 side uses the root-route statements GodIsMaximalInBeing (4c79298d) and GodCausesBeingOfAllOthers
+# (86d02b69), and AtMostOneMaximeEns (5a594b1e). Analyst formulations, attribution deferred.
+
+[batch]
+vocab = "TruthCore.Case.Catholicism"
+results = "TruthCore.Results.Case.Catholicism.ClassicalGodIsSummaGodDerivation"
+
+[[argument]]
+id = "GOD_4 is GOD_2 from the reduced GOD_2 naming"
+theorem = "classicalGodIsSummaGodFromReducedNaming"
+premises = ["4c79298d-ee09-5e99-9ced-1be92c19b4cc", "86d02b69-87eb-5594-9958-ccaa5fe6b685", "5a594b1e-09b6-592c-862d-473874a6c49c", "e39a4fce-ccaf-5862-836e-9317923842f3"]
+conclusion = "3273cc64-1739-4319-9fd2-73506ba29e20"
+axioms = []
+rule = "Instantiate the naming premise at a GOD_4 bearer that meets its description"
+meaning = "A GOD_4 bearer g is maximal in being (4c79298d), causes the being of every other being (86d02b69), and is the only maximum in being (5a594b1e with its own maximality); so it meets the reduced naming description, and the reduced GOD_2 naming premise e39a4fce makes it GOD_2. Derives the identification 3273cc64 from a GOD_2 naming premise and root-route statements about IsGod; it does not remove the need for a premise giving a sufficient condition for GOD_2, and using it on a route that concludes e39a4fce would be circular. The smaller set 957a71fe with 4c79298d also suffices (classicalGodIsSummaGodFromMaximeEns)."
+definitions = ["16cf8319-84c7-5e24-9d18-5942b99c2e67", "211a6432-8b8f-53ed-85e3-75173bb15b24", "23e73af5-a0df-5838-9689-5899c37fdcda", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "205a39c3-915d-5fe4-8076-a9ff91329e08", "4f1d0cf6-88ba-59e3-814d-01450c2bf282"]
+sense_bridges = [{ term = "GOD", from = "52c2ebac-0a71-4dd4-8a21-804c1dd0847a", to = "b11d7317-49bb-4c03-b1aa-fefada6943ff", statement_id = "3273cc64-1739-4319-9fd2-73506ba29e20", role = "conclusion" }]
+
+[[argument]]
+id = "GOD_4 is GOD_2 from the fuller GOD_2 naming"
+theorem = "classicalGodIsSummaGodFromSummaFullNaming"
+premises = ["4c79298d-ee09-5e99-9ced-1be92c19b4cc", "86d02b69-87eb-5594-9958-ccaa5fe6b685", "5a594b1e-09b6-592c-862d-473874a6c49c", "f8ba2429-b4f1-5712-a4d3-798213963d34", "09c6d5f0-d412-5038-85f9-75fffb935727", "eaa4c679-98a3-5e82-95ff-18bd1177ce74", "30a433e0-5ec0-40a1-b75d-2a05ef30774e"]
+conclusion = "3273cc64-1739-4319-9fd2-73506ba29e20"
+axioms = []
+rule = "Instantiate the naming premise at a GOD_4 bearer that meets its description"
+meaning = "As the reduced version, with the weaker fuller GOD_2 naming 30a433e0: a GOD_4 bearer also causes every perfection of every other being (from 86d02b69 and the bridge f8ba2429) and is part of nothing (09c6d5f0 with eaa4c679 at its maximality), so it meets the full description and 30a433e0 makes it GOD_2. Weaker naming premise, two more bridges."
+definitions = ["00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "16cf8319-84c7-5e24-9d18-5942b99c2e67", "18945900-2de0-5040-bdab-26268f257684", "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8", "211a6432-8b8f-53ed-85e3-75173bb15b24", "23e73af5-a0df-5838-9689-5899c37fdcda", "25e19d5a-5cdf-5916-a888-f6a0ce970f11", "53b02c11-a28b-57c2-8d2e-7e013893db7e", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "85f7f569-ab4d-514b-aa2c-cf75171ad105", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1795a62e-f78b-5f5b-94e7-9e7490824811", "205a39c3-915d-5fe4-8076-a9ff91329e08", "4f1d0cf6-88ba-59e3-814d-01450c2bf282"]
+sense_bridges = [{ term = "GOD", from = "52c2ebac-0a71-4dd4-8a21-804c1dd0847a", to = "b11d7317-49bb-4c03-b1aa-fefada6943ff", statement_id = "3273cc64-1739-4319-9fd2-73506ba29e20", role = "conclusion" }, { term = "GOD", from = "295c9096-50b8-4ccd-960e-f833730a0774", to = "b11d7317-49bb-4c03-b1aa-fefada6943ff", statement_id = "30a433e0-5ec0-40a1-b75d-2a05ef30774e" }]

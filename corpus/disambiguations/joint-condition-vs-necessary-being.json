@@ -22,5 +22,22 @@
       "definition_id": "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
       "lean_declaration": "TruthCore.German.Kant.CosmologicalInference.NecessaryAt"
     }
+  ],
+  "neutral_parameters": [
+    {
+      "declaration": "TruthCore.Explanation.JointCondition.JointTrue",
+      "parameter": "S",
+      "reason": "S : Set F is the fixed set of selected member facts (a predicate on facts, not on worlds or beings); in every current binding (S, h.members g) it selects facts and states neither the joint condition at a world (sense 1, which this declaration is, so it is reached rather than written from S) nor necessity of an individual's existence (sense 2, NecessaryAt over Ontic beings)."
+    },
+    {
+      "declaration": "TruthCore.Explanation.JointCondition.JointContingent",
+      "parameter": "S",
+      "reason": "S : Set F is the fixed set of selected member facts (a predicate on facts, not on worlds or beings); in every current binding (S, h.members g) it selects facts and states neither the joint condition at a world (sense 1, which the type reaches only through JointTrue) nor necessity of an individual's existence (sense 2, NecessaryAt over Ontic beings)."
+    },
+    {
+      "declaration": "TruthCore.Explanation.JointCondition.ContingentMember",
+      "parameter": "S",
+      "reason": "S : Set F is the fixed set of selected member facts (a predicate on facts, not on worlds or beings); in every current binding (S, h.members g) it selects facts and states neither the joint condition at a world (sense 1, which the type does not state: it asks for one contingent member fact, ∃ f ∈ S, Contingent A w f) nor necessity of an individual's existence (sense 2, NecessaryAt over Ontic beings)."
+    }
   ]
 }

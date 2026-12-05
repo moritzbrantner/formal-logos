@@ -1,0 +1,11 @@
+{
+  "id": "5615f0d9-4ad6-4f51-af75-cded575ae9ba",
+  "label": "Catholicism from prima via with q11 uniqueness adopted… [adopted universal]",
+  "argument_id": "4edb7a98-9380-4a4b-bcf8-9f0b053ba6e6",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.AdoptedPotencySuccessors.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.AdoptedPotencySuccessors.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.AdoptedPotencySuccessors.FromPrimaViaWithQ11Uniqueness.catholicismFromPrimaViaWithQ11Uniqueness",
+  "comparator_config": "results/5615f0d9-4ad6-4f51-af75-cded575ae9ba/comparator.json",
+  "status": "solution-present",
+  "description": "Successor of ac6c9243-b40b-5902-873c-c74f2f42ec3e (#2350, supersession under decision 2026-12-03-01): the same composition, with the moved premise bound to the adopted universal bc4051e9 (MovedOnlyAsInAdoptedPotency MovedIn InAct CanBe) instead of the generic 4be9a4ac filled with adopted potency. The two hypotheses are definitionally equal; the proof applies the superseded theorem. bc4051e9 is derived from the motion analysis 76e0f716 alone, so this route no longer reaches the Metaphysics IX.6 analysis c85e8ef5 through its moved premise. Superseded argument's meaning: Adopted-potency specialization of CATHOLICISM-FROM-PRIMA-VIA-WITH-Q11-UNIQUENESS: uniformly replace the independent InPotency parameter in EVERY hypothesis by CanBe x r ∧ ¬ InAct x r, including act priority, motion, immutability, eternity and the attribute-sufficiency interface wherever present. Compose the unchanged verified generic theorem with ADOPTED-POTENCY-NONOVERLAP from established F1. This removes the generic non-overlap premise only in this explicitly adopted configuration. The original Challenge/result and rival interpretations are retained. No capacity existence or applicability-to-reality premise is established."
+}

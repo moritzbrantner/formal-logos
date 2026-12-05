@@ -1,0 +1,11 @@
+{
+  "id": "d89d047d-f6b0-445b-9956-609c8b71e649",
+  "label": "Reduced GOD_2 naming strengthens Summa GOD_2 full naming",
+  "subject_kind": "statement",
+  "subject_id": "e39a4fce-ccaf-5862-836e-9317923842f3",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "30a433e0-5ec0-40a1-b75d-2a05ef30774e",
+  "verification_result_id": "700eed64-5a40-439e-a818-5b1b4f84f680",
+  "note": "Within GOD_2: the reduced naming premise asserts that fewer conditions already suffice for the Summa's name to apply, so it entails the fuller naming at the same God. Replaces f2ac92e7, which related the GOD_2 reduced premise to the GOD_4 fuller premise through a single-God schema (#2239, challenge of #2368 P2-3)."
+}

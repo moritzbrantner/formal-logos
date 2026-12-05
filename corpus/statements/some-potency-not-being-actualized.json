@@ -1,15 +1,16 @@
 {
   "id": "5208da50-ad9e-5231-9bda-115ceaf8be5c",
-  "label": "Some POTENCY_1 is not being actualized now",
+  "label": "Some POTENCY_2 is not being actualized now",
   "legacy_id": "STMT-SOME-POTENCY-NOT-BEING-ACTUALIZED",
   "paraphrase": "Open premise, unattributed: some potency is not being actualized now. Some being is in potency in a respect without being moved (reduced to act) in it, in the situation the case's premises describe. It is the contradictory of STMT-EVERY-POTENCY-IS-BEING-ACTUALIZED. Physics III.1, 201b8-9 says only that a potency can be inactive (STMT-POTENCY-CAN-BE-INACTIVE), which does not give an inactive potency in this situation, so no claim attributes it.",
   "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.SomePotencyNotBeingActualizedReading",
   "definition_ids": [
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
   ],
   "disambiguation_ids": [
-    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

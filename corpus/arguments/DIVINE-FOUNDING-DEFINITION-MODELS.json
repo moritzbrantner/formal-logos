@@ -4,6 +4,7 @@
   "legacy_id": "DIVINE-FOUNDING-DEFINITION-MODELS",
   "premise_statement_ids": [],
   "conclusion_statement_id": "285743b6-429e-5fe1-9a83-c166a56197f8",
+  "sense_mixing_control": true,
   "inference_ids": [
     "84691769-61a5-5e4d-946a-9618fff99b18"
   ],

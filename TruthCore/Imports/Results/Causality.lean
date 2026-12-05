@@ -20,6 +20,7 @@ public import TruthCore.Results.Causality.ActualUnderivedEssenceEsse.Solution
 public import TruthCore.Results.Causality.ActualizationConstituency.ControlProofs
 public import TruthCore.Results.Causality.ActualizationConstituency.Restatement
 public import TruthCore.Results.Causality.ActualizationConstituency.Solution
+public import TruthCore.Results.Causality.AdoptedMovedPotency.Solution
 public import TruthCore.Results.Causality.AncestorIndividuation.Solution
 public import TruthCore.Results.Causality.AppetiteStandard.Solution
 public import TruthCore.Results.Causality.ApprehensionOrigin.Solution

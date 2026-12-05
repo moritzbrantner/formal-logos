@@ -23,10 +23,21 @@
 //!   entry over to its successor is a permitted transfer, listed under it;
 //! - `parameters` — the authored parameter-level sense tags (#1784,
 //!   `truth::parameter_tags`), by sense; `--json` lists every tag;
+//! - `neutral` — the `neutral_parameters` markers (#2352: binders that
+//!   express no sense of a term) with their reasons, then the candidates:
+//!   for each unbridged mixing, the untagged, unmarked `Prop`-valued binders
+//!   that alone keep an unreached linked sense used (to tag with the sense
+//!   they express, or to mark neutral after reading; nothing is inferred);
+//!   `--json` lists both;
 //! - `inclusions [--write]` — run `scripts/SenseInclusions.lean` (after
 //!   `lake build`) and regenerate `corpus/sense-inclusions.json`, the sense
 //!   declarations defined from other senses of their disambiguation (#2212),
-//!   or fail when the committed file differs.
+//!   or fail when the committed file differs;
+//! - `triage [--term LABEL] [--argument ID]` — a proposed fix class for
+//!   every allowlist entry (#2352, `truth::senses::triage`): over-link,
+//!   control, compound split, sense bridge, per-sense split or research, with evidence and confidence; proposals only, nothing is
+//!   written. Text prints the summary (and the entries when filtered);
+//!   `--json` prints everything.
 
 use super::{Accepts, Args, Command, Output, corpus_error, load, raw, raw_with_stderr, usage};
 use serde_json::{Value, json};
@@ -39,7 +50,7 @@ pub const COMMAND: Command = Command {
     run,
 };
 
-const USAGE: &str = "usage: truth senses (report [--write | --base REV] | allowlist [--write] | ratchet --base REV | parameters | inclusions [--write])";
+const USAGE: &str = "usage: truth senses (report [--write | --base REV] | allowlist [--write] | ratchet --base REV | parameters | neutral | inclusions [--write] | triage [--term LABEL] [--argument ID])";
 
 fn failure(message: impl Into<String>) -> super::Failure {
     (
@@ -78,6 +89,116 @@ fn parameters(args: &Args, corpus: &truth::Corpus) -> Output {
     text.push_str(&format!(
         "{} parameter tag(s); untagged parameters are unknown\n",
         tags.all().len()
+    ));
+    Err(raw(0, text))
+}
+
+/// `senses neutral`: the neutral markers and the binder candidates (#2352).
+fn neutral(args: &Args, corpus: &truth::Corpus) -> Output {
+    if args.write {
+        return Err(usage("--write does not apply to senses neutral"));
+    }
+    let disambiguations = corpus.entries("disambiguations");
+    let markers = truth::parameter_tags::read_neutral(
+        disambiguations
+            .iter()
+            .map(|record| (record.path.as_str(), &record.fields)),
+    )
+    .map_err(failure)?;
+    let candidates = senses::binder_candidates(&args.root, corpus).map_err(failure)?;
+    // Review prompt (#2378 challenge, P2-b): a binder named like one of the
+    // term's sense declarations or tagged parameters. A name decides
+    // nothing; it only asks the reviewer to read that binder first.
+    let mut names: std::collections::HashMap<String, std::collections::BTreeSet<String>> =
+        std::collections::HashMap::new();
+    for record in &disambiguations {
+        let term = record
+            .fields
+            .get("term_label")
+            .and_then(Value::as_str)
+            .unwrap_or_default();
+        let entry = names.entry(term.to_owned()).or_default();
+        for sense in truth::senses::active_senses(&record.fields) {
+            if let Some(decl) = sense.get("lean_declaration").and_then(Value::as_str) {
+                entry.insert(decl.rsplit('.').next().unwrap_or(decl).to_owned());
+            }
+            for tag in sense
+                .get("lean_parameters")
+                .and_then(Value::as_array)
+                .into_iter()
+                .flatten()
+            {
+                if let Some(parameter) = tag.get("parameter").and_then(Value::as_str) {
+                    entry.insert(parameter.to_owned());
+                }
+            }
+        }
+    }
+    let matches =
+        |term: &str, binder: &str| names.get(term).is_some_and(|known| known.contains(binder));
+    let prompts: Vec<Value> = markers
+        .iter()
+        .filter(|marker| matches(&marker.term, &marker.parameter))
+        .map(|marker| json!({"term": marker.term, "declaration": marker.declaration, "binder": marker.parameter, "marked": true}))
+        .chain(candidates.iter().flat_map(|candidate| {
+            candidate
+                .binders
+                .iter()
+                .filter(|binder| matches(&candidate.term, binder))
+                .map(|binder| json!({"term": candidate.term, "declaration": candidate.declaration, "binder": binder, "marked": false}))
+                .collect::<Vec<_>>()
+        }))
+        .collect();
+    if args.machine {
+        return Ok((
+            json!({"schema_version": 1, "markers": markers, "candidates": candidates,
+                   "name_prompts": prompts}),
+            None,
+        ));
+    }
+    let mut text = String::new();
+    for marker in &markers {
+        text.push_str(&format!(
+            "{}: {} expresses no sense: {}\n",
+            marker.term,
+            marker.display(),
+            marker.reason
+        ));
+        if matches(&marker.term, &marker.parameter) {
+            text.push_str(&format!(
+                "  warning: {} is named like a sense declaration or tagged parameter of {}; read it before keeping the marker\n",
+                marker.parameter, marker.term
+            ));
+        }
+    }
+    text.push_str(&format!("{} neutral marker(s)\n", markers.len()));
+    for candidate in &candidates {
+        text.push_str(&format!(
+            "candidate: {} / {}: {} keep(s) {} used in {} ({})\n",
+            candidate.argument_id,
+            candidate.term,
+            candidate.binders.join(", "),
+            candidate.senses.join(", "),
+            candidate.declaration,
+            candidate.statement_id
+        ));
+        let named: Vec<&String> = candidate
+            .binders
+            .iter()
+            .filter(|binder| matches(&candidate.term, binder))
+            .collect();
+        if !named.is_empty() {
+            text.push_str(&format!(
+                "  warning: {} named like a sense declaration or tagged parameter of {} (a review prompt, not a reading)\n",
+                named.iter().map(|b| b.as_str()).collect::<Vec<_>>().join(", "),
+                candidate.term
+            ));
+        }
+    }
+    text.push_str(&format!(
+        "{} candidate row(s) (argument, term, statement); {} name prompt(s); a binder is tagged with the sense it expresses, or marked neutral only when it expresses no sense of the term under any filling (docs/corpus-model.md)\n",
+        candidates.len(),
+        prompts.len()
     ));
     Err(raw(0, text))
 }
@@ -133,8 +254,56 @@ fn inclusions(args: &Args, corpus: &truth::Corpus) -> Output {
     ))
 }
 
+/// `senses triage`: proposals only (#2352).
+fn triage(args: &Args, corpus: &truth::Corpus) -> Output {
+    use truth::senses::triage::{LeanFacts, triage};
+    if args.write {
+        return Err(usage("--write does not apply to senses triage"));
+    }
+    let configuration = &args.configuration;
+    if configuration.case.is_some()
+        || configuration.seed.is_some()
+        || !configuration.premises.is_empty()
+        || configuration.registered
+        || configuration.check.is_some()
+        || configuration.verify
+        || configuration.max_atoms.is_some()
+    {
+        return Err(usage("senses triage takes only --term and --argument"));
+    }
+    let allowlist = senses::read_allowlist(&args.root).map_err(corpus_error)?;
+    let facts = LeanFacts::load(&args.root, corpus).map_err(failure)?;
+    let argument = match configuration.argument.as_deref() {
+        Some(given) => Some(
+            corpus
+                .aliases()
+                .resolve(given, Some(&["arguments"]))
+                .map_err(|_| usage(format!("unknown or ambiguous argument {given}")))?,
+        ),
+        None => None,
+    };
+    let filtered = args.term.is_some() || argument.is_some();
+    let result =
+        triage(corpus, &allowlist, &facts).filtered(args.term.as_deref(), argument.as_deref());
+    if args.machine {
+        let mut value = serde_json::to_value(&result).unwrap_or(Value::Null);
+        value["schema_version"] = json!(1);
+        return Ok((value, None));
+    }
+    let mut text = result.summary_text(if filtered { usize::MAX } else { 30 });
+    if filtered {
+        text.push_str(&result.entries_text());
+    } else {
+        text.push_str(
+            "filter with --term LABEL or --argument ID for the entries; --json lists all\n",
+        );
+    }
+    Err(raw(0, text))
+}
+
 fn run(args: &Args, operands: &[&str]) -> Output {
     let ratchet = operands.first() == Some(&"ratchet");
+    let triage_command = operands.first() == Some(&"triage");
     let report_base = operands.first() == Some(&"report");
     args.reject_research()?;
     if operands.len() != 1 || args.bridge_flags {
@@ -142,6 +311,8 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     }
     args.check_options(Accepts {
         revisions: ratchet || report_base,
+        term: triage_command,
+        configuration: triage_command,
         ..Accepts::default()
     })?;
     if args.frontier.head.is_some() {
@@ -161,8 +332,14 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     if operands[0] == "parameters" {
         return parameters(args, &corpus);
     }
+    if operands[0] == "neutral" {
+        return neutral(args, &corpus);
+    }
     if operands[0] == "inclusions" {
         return inclusions(args, &corpus);
+    }
+    if triage_command {
+        return triage(args, &corpus);
     }
     let report = senses::report(&args.root, &corpus).map_err(corpus_error)?;
     match operands[0] {
@@ -279,7 +456,9 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                                "repoints": outcome.repoints.repoints,
                                "refused_repoints": refused,
                                "superseded": outcome.superseded,
-                               "transfers": outcome.transfers});
+                               "transfers": outcome.transfers,
+                               "new_neutral": outcome.new_neutral,
+                               "marked_bindings": outcome.marked_bindings});
             // Every retirement since the base is listed: it removes a sense
             // from the mixing rule, so it is reviewed like allowlist growth.
             // A permitted relabel (#2222) is listed under the retirement that
@@ -347,6 +526,42 @@ fn run(args: &Args, operands: &[&str]) -> Output {
                         .iter()
                         .map(|repoint| repoint.line()),
                 );
+            }
+            // Every neutral marker since the base (#2352) is listed with the
+            // entries it clears; it is reviewed like a retirement.
+            for marker in &outcome.new_neutral {
+                stdout.push_str(&format!(
+                    "new neutral marker: {} in {} for {}: {}; clears or narrows: {}\n",
+                    marker.parameter,
+                    marker.declaration,
+                    marker.term,
+                    marker.reason.trim_end_matches('.'),
+                    if marker.clears.is_empty() {
+                        "none".to_owned()
+                    } else {
+                        marker.clears.join(", ")
+                    }
+                ));
+            }
+            // Every result added or changed since the base that binds a
+            // marked declaration is listed with its applications (#2352).
+            for binding in &outcome.marked_bindings {
+                stdout.push_str(&format!(
+                    "binding of a marked declaration: result {} (argument {}) binds {} ({}), marked neutral: {}\n",
+                    binding.result_id,
+                    binding.argument_id,
+                    binding.declaration,
+                    binding.statement_id,
+                    binding.markers.join(", ")
+                ));
+                for line in &binding.applications {
+                    stdout.push_str(&format!("  {line}\n"));
+                }
+                if binding.applications.is_empty() {
+                    stdout.push_str(
+                        "  (no Challenge line names the declaration; read the bound type)\n",
+                    );
+                }
             }
             // Every supersession since the base (#2342) is listed with its
             // premise changes; it removes an argument from every route and

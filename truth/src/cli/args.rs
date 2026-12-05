@@ -284,6 +284,8 @@ pub struct Args {
     pub bottlenecks: BottleneckArgs,
     /// `--list-isolated N` (`connectivity`)
     pub list_isolated: Option<usize>,
+    /// `--term LABEL` (`senses triage`)
+    pub term: Option<String>,
 }
 
 /// The `countermodel` options (`--all` is the shared research flag).
@@ -356,6 +358,8 @@ pub struct Accepts {
     pub issues_from: bool,
     /// The [`ConfigurationArgs`] (each command checks which of them apply)
     pub configuration: bool,
+    /// `--term` (`senses triage`)
+    pub term: bool,
 }
 
 fn number(value: Option<&str>, flag: &str) -> Result<usize, Failure> {
@@ -411,6 +415,7 @@ pub fn parse(args: &[OsString]) -> Result<Args, Failure> {
         workers: WorkerArgs::default(),
         bottlenecks: BottleneckArgs::default(),
         list_isolated: None,
+        term: None,
     };
     let mut args = args.iter();
     while let Some(arg) = args.next() {
@@ -613,6 +618,14 @@ pub fn parse(args: &[OsString]) -> Result<Args, Failure> {
                 parsed.without.push(value.to_owned());
             }
             "--compare-premises" => parsed.compare_premises = true,
+            "--term" => {
+                parsed.term = Some(
+                    args.next()
+                        .and_then(|value| value.to_str())
+                        .ok_or_else(|| usage("--term requires a term label"))?
+                        .to_owned(),
+                );
+            }
             "--gate" => parsed.gate = true,
             "--open" => {
                 parsed.workers.flags = true;
@@ -939,6 +952,9 @@ impl Args {
             return Err(usage(
                 "--issues-from applies only to dossier, brief and novelty",
             ));
+        }
+        if !accepts.term && self.term.is_some() {
+            return Err(usage("--term applies only to senses triage"));
         }
         if !accepts.configuration && self.configuration.flags {
             return Err(usage(

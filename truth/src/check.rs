@@ -3173,6 +3173,14 @@ fn validate(
             .iter()
             .map(|record| (record.path.as_str(), &record.fields)),
     )?;
+    // Neutral markers (#2352) need the fresh binder data loaded above.
+    crate::parameter_tags::validate_neutral(
+        root,
+        disambiguations
+            .iter()
+            .map(|record| (record.path.as_str(), &record.fields)),
+        &senses_index.record_reach,
+    )?;
 
     for claim in &claims {
         let (path, fields) = (claim.path.as_str(), &claim.fields);

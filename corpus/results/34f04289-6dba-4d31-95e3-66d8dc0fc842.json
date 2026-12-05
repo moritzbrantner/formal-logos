@@ -1,0 +1,11 @@
+{
+  "id": "34f04289-6dba-4d31-95e3-66d8dc0fc842",
+  "label": "Maxime ens is GOD_4, via full description at GOD_4",
+  "argument_id": "e5a85253-2117-4ec2-8fe4-a8f0d9853f40",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.GodSenseBridgesFromMaximeEns.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.GodSenseBridgesFromMaximeEns.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.GodSenseBridgesFromMaximeEns.maximeEnsIsClassicalGodViaFullDescription",
+  "comparator_config": "results/34f04289-6dba-4d31-95e3-66d8dc0fc842/comparator.json",
+  "status": "solution-present",
+  "description": "Thin composition, not an independent derivation: the frozen result 3e86eea5's theorem (MaximeEnsIsGodViaFullDescription.maximeEnsIsGodViaFullDescription) applied at Signature.IsGod, where the root's naming premise 1ec205ed is read and filled. A maximum in being causes the being of every other being (genus principle at esse), is the only maximum, causes every perfection of every other being and is part of nothing, so it meets the full description and 1ec205ed makes it GOD_4. One sense throughout at the conclusion (GOD_4); the GOD_1 to GOD_4 passage is 1ec205ed's own, as on the root routes."
+}

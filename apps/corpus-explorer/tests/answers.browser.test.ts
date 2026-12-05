@@ -1,4 +1,5 @@
 import { afterAll, beforeAll, expect, test } from "bun:test";
+import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { chromium, type Browser, type Locator, type Page } from "playwright";
 import { paraphrase, short, uid } from "./corpus-records";
@@ -157,6 +158,12 @@ test("the deck links the answers page, and retired legacy URLs point to current 
   const notice = page.locator("[data-retired-route]");
   await notice.waitFor();
   expect(await notice.getByRole("link").getAttribute("href")).toBe(`${basePath}/statements/${ROOT}/`);
+  // A saved graph focus on an inference junction links the statement that inference outputs.
+  const inferences = path.resolve(import.meta.dir, "../../../corpus/inferences");
+  const inference = JSON.parse(readFileSync(path.join(inferences, readdirSync(inferences).sort()[0]!), "utf8")) as { id: string; output_statement_id: string };
+  await page.goto(new URL(`${basePath}/graph/?view=focus&node=${inference.id}`, origin).toString());
+  await notice.waitFor();
+  expect(await notice.getByRole("link").getAttribute("href")).toBe(`${basePath}/statements/${inference.output_statement_id}/`);
   await page.goto(new URL(`${basePath}/atlas/`, origin).toString());
   await notice.waitFor();
   expect(await notice.getByRole("link").getAttribute("href")).toBe(`${basePath}/`);

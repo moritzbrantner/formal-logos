@@ -175,9 +175,12 @@ q.13 a.8 ad 2 and *et hoc dicimus Deum*, so it is weaker.
 As in the reduced version, the uniqueness clause reads the singular as a
 definite description. The definition fixes what the name signifies (q.2 a.2
 ad 2), so a being that meets it is God in the proper sense of the name, not
-merely called God: it is through this premise that the *Summa*'s God and the
-skeleton's `IsGod` are the same predicate in the stage-1 route
-`CATHOLICISM-STAGE1-VIA-FULL-DESCRIPTION`. -/
+merely called God. Its `God` is read and filled at the skeleton's `IsGod`
+(GOD_4) on the root routes, so the designated stage-1 route
+`CATHOLICISM-STAGE1-VIA-FULL-DESCRIPTION` names `IsGod` directly. Applying it
+to the *Summa*'s God (GOD_2) is a different proposition,
+`SummaGodNamesTheFullyDescribedPrinciple` below; passing from this reading to
+that one needs the open identification `ClassicalGodIsSummaGod` (#2239). -/
 def GodNamesTheFullyDescribedPrinciple {Being : Sort v} {Respect : Sort w}
     (InAct : Being → Respect → Prop)
     (MoreIn : Respect → Being → Being → Prop)
@@ -186,5 +189,22 @@ def GodNamesTheFullyDescribedPrinciple {Being : Sort v} {Respect : Sort w}
   ∀ m, IsMaximumIn InAct MoreIn esse m → CausesAllInGenus InAct CausesIn esse m →
     CausesEveryPerfectionOfOthers InAct CausesIn m → RemoteFromAll ComponentOf m →
     (∀ m', IsMaximumIn InAct MoreIn esse m' → m' = m) → God m
+
+/-- The fuller nominal definition read at the *Summa*'s God (GOD_2, the free
+`God` of the stage-1 maxime ens route, as in `GodNamesTheUniqueMaximeEns`): the
+only being maximal in being that causes the being and every perfection of every
+other being and enters into the composition of nothing is the one the *Summa*
+calls God (*et hoc dicimus Deum*). Open premise (#2239 option b). It is the
+same condition as `GodNamesTheFullyDescribedPrinciple`, applied to the Summa's
+name-bearer instead of the God of classical theism, so it is a distinct
+declaration: `GodNamesTheFullyDescribedPrinciple` at `IsGod` together with
+`ClassicalGodIsSummaGod` entails it, and the reduced `GodNamesTheUniqueMaximeEns`
+at the same `God` entails it; no converse is claimed. -/
+def SummaGodNamesTheFullyDescribedPrinciple {Being : Sort v} {Respect : Sort w}
+    (InAct : Being → Respect → Prop)
+    (MoreIn : Respect → Being → Being → Prop)
+    (CausesIn : Being → Being → Respect → Prop) (esse : Respect)
+    (ComponentOf : Being → Being → Prop) (God : Being → Prop) : Prop :=
+  GodNamesTheFullyDescribedPrinciple InAct MoreIn CausesIn esse ComponentOf God
 
 end TruthCore.Case.Catholicism

@@ -1,0 +1,19 @@
+{
+  "id": "3f2880a7-2f32-4081-b12f-56d556e952ff",
+  "label": "Maxime ens is GOD_2, via full description identity at GOD_4, GOD_4 is GOD_2 (inference)",
+  "input_statement_ids": [
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497",
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "f8ba2429-b4f1-5712-a4d3-798213963d34",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "eaa4c679-98a3-5e82-95ff-18bd1177ce74",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "3273cc64-1739-4319-9fd2-73506ba29e20"
+  ],
+  "output_statement_id": "957a71fe-ba7e-5633-bef2-f5d287362fc5",
+  "rule": "Thin composition: derive the naming premise at the Summa God from its IsGod reading and the identification, then apply the frozen result",
+  "meaning": "Thin composition, not an independent derivation: the fuller naming premise 1ec205ed read at Signature.IsGod (GOD_4), as every root route reads and fills it, and the open identification 3273cc64 (whatever is GOD_4 is GOD_2) give the naming premise at the Summa's God (fullNamingAtSummaGod); the frozen result 'Whatever is maximal in being is GOD_2, in the sense in which ST I…, via full description identity' [7be49bc0] (TruthCore.Results.Aquinas.SummaTheologiae.MaximeEnsIsGodViaFullDescriptionIdentity.maximeEnsIsGodViaFullDescription) then proves the same conclusion at that God. The frozen result applies 1ec205ed at its conclusion's free God parameter (GOD_2) while the statement's record reads it at GOD_4; this result states the GOD_4 to GOD_2 passage as its own premise (#2239). God is a free parameter: with God taken as IsGod the identification holds trivially and the result says what the frozen one says at IsGod, so the gain is an explicit, separately assessable premise, not extra warrant.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

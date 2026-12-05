@@ -1,6 +1,6 @@
 {
   "id": "aa1c3134-b7f0-5cb7-a4c7-8b745f77d962",
-  "label": "Whatever is in POTENCY_1 in no respect lives at some time of the duration frame, from self operation",
+  "label": "Whatever is in POTENCY_2 in no respect lives at some time of the duration frame, from self operation",
   "legacy_id": "PURE-ACT-LIVES-FROM-SELF-OPERATION",
   "premise_statement_ids": [
     "45030701-91da-588f-b602-dca6c15e761a",
@@ -16,7 +16,7 @@
     "a49e4cf1-ca4f-5519-9724-892af257cedb",
     "42635e18-7288-5194-88b7-02dda6aa0477",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
   ],
   "disambiguation_ids": [

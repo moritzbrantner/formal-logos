@@ -1,0 +1,11 @@
+{
+  "id": "535e4eef-7387-492a-9ca8-db76c69fbc98",
+  "label": "GOD_4 is GOD_2 from maxime ens is GOD_2",
+  "argument_id": "3a97ce18-abe4-4fb0-a61b-264f09b7731b",
+  "challenge_module": "TruthCore.Results.Case.Catholicism.GodSenseBridgesFromMaximeEns.Challenge",
+  "solution_module": "TruthCore.Results.Case.Catholicism.GodSenseBridgesFromMaximeEns.Solution",
+  "theorem": "TruthCore.Results.Case.Catholicism.GodSenseBridgesFromMaximeEns.classicalGodIsSummaGodFromMaximeEns",
+  "comparator_config": "results/535e4eef-7387-492a-9ca8-db76c69fbc98/comparator.json",
+  "status": "solution-present",
+  "description": "A GOD_4 bearer is maximal in being (4c79298d), and every maximum in being is GOD_2 (957a71fe), so it is GOD_2. A smaller sufficient set for the identification 3273cc64 than the naming-premise derivations: it needs neither GodCausesBeingOfAllOthers (86d02b69) nor AtMostOneMaximeEns (5a594b1e). 957a71fe gives a sufficient condition for GOD_2; it is itself concluded from GOD_2 naming premises, so on a route that concludes 957a71fe this derivation is circular."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "eb3adc8b-32e5-471b-a068-f9be89af98ab",
+  "label": "Reduced GOD_2 naming strengthens the Summa GOD_2 full naming",
+  "premise_statement_ids": [
+    "e39a4fce-ccaf-5862-836e-9317923842f3"
+  ],
+  "conclusion_statement_id": "30a433e0-5ec0-40a1-b75d-2a05ef30774e",
+  "inference_ids": [
+    "03b3dd2d-28fd-4052-a866-231c1fd63b04"
+  ],
+  "meaning": "Strength registration within GOD_2, and a support option for the GOD_2 full naming: the reduced naming premise e39a4fce entails the fuller one at the same God, because the fuller description only adds antecedents (cause of every perfection; remote from all). Backs the strengthens relation from e39a4fce to the GOD_2 full naming, which replaces the retracted cross-sense relation f2ac92e7 (e39a4fce, GOD_2, strengthens 1ec205ed, GOD_4).",
+  "definition_ids": [
+    "16cf8319-84c7-5e24-9d18-5942b99c2e67",
+    "18945900-2de0-5040-bdab-26268f257684",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "23e73af5-a0df-5838-9689-5899c37fdcda",
+    "53b02c11-a28b-57c2-8d2e-7e013893db7e",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "ad844320-77ce-5786-96d7-4b02f874269d"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08"
+  ],
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "295c9096-50b8-4ccd-960e-f833730a0774",
+      "to": "b11d7317-49bb-4c03-b1aa-fefada6943ff",
+      "statement_id": "30a433e0-5ec0-40a1-b75d-2a05ef30774e",
+      "role": "conclusion"
+    }
+  ]
+}
