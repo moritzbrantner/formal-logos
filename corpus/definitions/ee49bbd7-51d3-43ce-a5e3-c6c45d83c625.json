@@ -1,0 +1,14 @@
+{
+  "id": "ee49bbd7-51d3-43ce-a5e3-c6c45d83c625",
+  "label": "Contingent existence facts have explanations at the selected world",
+  "term": "existence-image restriction of contingent PSR",
+  "definition": "RestrictedPSR A w (ExistenceFacts A), where ExistenceFacts A f means that f is the designated existence proposition A.exist x of some bearer x. Every such proposition true at w and false at an accessible world has an admitted explanation at w. The existence representation fixes the domain independently of explanatory success. No demand is made on other contingent facts or necessary existence facts. This is fact contingency; connecting it to bearer contingency requires the disclosed truth bridge.",
+  "basis": "stipulative",
+  "note": "Analyst formulation for the 2026-12-06 contingent-existence frontier investigation; source attribution deferred. See docs/notes/psr-self-application-756.md#contingent-existence-on-the-current-root-frontier-2026-12-06.",
+  "lean_declaration": "TruthCore.Explanation.ContingentExistenceScope.ContingentExistencePSR",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "fad6a806-713b-5318-8309-488af704d614"
+  ]
+}

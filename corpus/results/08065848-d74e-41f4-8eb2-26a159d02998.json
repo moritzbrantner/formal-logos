@@ -1,0 +1,11 @@
+{
+  "id": "08065848-d74e-41f4-8eb2-26a159d02998",
+  "label": "Check a brute contingent bearer with downstream explanation and local evidence",
+  "argument_id": "75a1a8d0-6be6-45ab-a7c5-2683cc96538a",
+  "challenge_module": "TruthCore.Results.Explanation.ContingentExistenceScope.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ContingentExistenceScope.Solution",
+  "theorem": "TruthCore.Results.Explanation.ContingentExistenceScope.bruteBearerControl",
+  "comparator_config": "results/08065848-d74e-41f4-8eb2-26a159d02998/comparator.json",
+  "status": "solution-present",
+  "description": "The brute bearer's absence at c refutes the narrowed universal, while its ordinary cause and explanation edge to the detector and the reverse epistemic-support edge remain. The detector exists only where the same bearer exists, and the bearer can exist without the detector. This exposes the extra modal or epistemic premise needed to infer causeless duplicate evidence from a brute foundation. The support assignment and world inventory are stipulated; no complete epistemology or metaphysical possibility claim follows."
+}
