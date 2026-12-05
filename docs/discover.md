@@ -79,7 +79,7 @@ target/release/truth --json discover --target 3273cc64 --premise-pool all --expl
    vocabulary, which still dilutes the overlap, says nothing against it, and
    it gets the same bonus once more (`binder_uses` in the export, #1845).
 
-   **Shared structures count per field used (#2352).** A bundled signature
+   **Shared structures count per field used (#1784).** A bundled signature
    (`σ : Signature`, with fields `Being`, `IsGod`, `RoseFromTheDead`, …) is
    shared by statements that say unrelated things of it. The export marks
    each structure type (`structure`) and each field's projection function

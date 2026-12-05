@@ -711,7 +711,7 @@ pub fn rank(
 /// Whether the constant `c` is a structure type or a carrier field of one
 /// (`Signature`, `Signature.Being : Type`): it says that a statement speaks of
 /// such a value, not what it says of it, as a carrier binder `B : Type` does.
-/// Such constants are no shared vocabulary (#2352). Unknown constants are not.
+/// Such constants are no shared vocabulary (#1784). Unknown constants are not.
 fn frame_constant(vocabulary: &BTreeMap<String, Vocabulary>, c: &str) -> bool {
     vocabulary
         .get(c)
@@ -777,7 +777,7 @@ fn fields_agree(
 /// projection fit. A shared structure counts per field both statements use:
 /// the structure type and its carrier fields are no vocabulary, and a
 /// structure binder (by name or projection) fits only when the two use a common
-/// field of it (`fields_agree`, #2352). A ranking only: Lean decides whether
+/// field of it (`fields_agree`, #1784). A ranking only: Lean decides whether
 /// the types compose.
 fn rank_direct(
     target: &Statement,

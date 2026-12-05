@@ -18,7 +18,7 @@ projection functions of primitive projections count as constants). Each row
 also says whether the declaration is a local structure type (`structure`) and,
 for a projection function, the structure it projects (`projection_of`) and
 whether its field is a type (`carrier_field`), so that ranking counts a shared
-structure per field used (#2352). Nothing is unfolded. Shared constants are a ranking signal only: they are not
+structure per field used (#1784). Nothing is unfolded. Shared constants are a ranking signal only: they are not
 evidence of entailment, equivalence or a common interpretation.
 -/
 import Lean

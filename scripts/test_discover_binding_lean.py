@@ -487,6 +487,23 @@ class DiscoverBindingTest(unittest.TestCase):
         self.assertEqual(uses[f"{ns}.FrameAndOther"], [[], []])
         self.assertEqual(uses[f"{ns}.Whole"], [[], []])
 
+    def test_vocabulary_export_marks_structures_and_fields(self):
+        ns = "TruthCore.DiscoverFixtureTarget"
+        rows = {r["declaration"]: r for r in export(
+            [f"{ns}.Sig", f"{ns}.Sig.Being", f"{ns}.Sig.IsGod", f"{ns}.AboutGod"])}
+        self.assertTrue(rows[f"{ns}.Sig"]["structure"])
+        # A field that is a type is a carrier; a relation field is not.
+        self.assertEqual(rows[f"{ns}.Sig.Being"]["projection_of"], f"{ns}.Sig")
+        self.assertTrue(rows[f"{ns}.Sig.Being"]["carrier_field"])
+        self.assertEqual(rows[f"{ns}.Sig.IsGod"]["projection_of"], f"{ns}.Sig")
+        self.assertFalse(rows[f"{ns}.Sig.IsGod"]["carrier_field"])
+        about = rows[f"{ns}.AboutGod"]
+        self.assertFalse(about["structure"])
+        self.assertEqual(about["projection_of"], "")
+        # The fields a statement uses are among its constants; `Rose` is not.
+        self.assertIn(f"{ns}.Sig.IsGod", about["constants"])
+        self.assertNotIn(f"{ns}.Sig.Rose", about["constants"])
+
 
 if __name__ == "__main__":
     unittest.main()

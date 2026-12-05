@@ -1730,7 +1730,7 @@ fn command_line_requests_name_binding_only_in_the_ceiling_measurement() {
     assert!(ceiling.contains(r#"\"bind_by_name\":true"#), "{ceiling}");
 }
 
-// --- structures counted per field (#2352) ------------------------------------------
+// --- structures counted per field (#1784) ------------------------------------------
 
 /// A case signature `S` with a carrier `S.Being`, fields `S.IsGod` and
 /// `S.Rose`, and a state `St` whose `core : S`.
