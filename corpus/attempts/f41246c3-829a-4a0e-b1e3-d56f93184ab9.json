@@ -40,10 +40,10 @@
     "assessment": "A warranted alternative gives a positive reason to ask why a contingent fact obtains. Pruss §2.1 gives a methodological reason for leaving the general explanation of necessary truths outside the initial demand, with alternatives about how those truths are explained still live. The source and comparison leave universal actual explanatory coverage and the relative adequacy of stops open. The conditional route from local propositional coverage to 608a262d needs truth preservation for the existence proposition and a token for the same being at w. The fixed-arena omission control holds fact coverage at every world fixed while the token assignment changes. Bridge applicability, BX1, external-reason availability and BX2 remain open.",
     "next_test": "Compare one fixed initial bearer’s actual existence on matched accounts. Seek a positively warranted explanation of that existential actuality and check whether it yields an admitted token for the same bearer and occurrence or a noncircular complete intrinsic ground. Give personal and impersonal accounts the same standard. Test the scope of any fixed-history restriction for the same bearer separately from downstream explanatory success.",
     "note": "docs/notes/epistemic-reasons-preconditions.md#warrant-for-the-contingent-only-stopping-rule-2315-2026-12-05",
-    "reviewed_revision": "497dc395219ff26271bb8d73dc6a8fb92670c9d4",
+    "reviewed_revision": "2de1bd75ddf54b3b5345fba855d6856dff1e3b59",
     "review": "unreviewed",
     "publication": "unpublished",
-    "evidence": "Pruss §2.1 and §2.3.2 were materialized from the same pinned snapshot and read. Results 71a2f1ba and 232c9b20 passed Lean build, binding, Comparator and NanoDa with no permitted axioms. The working-tree frontier diff from a95a1f3be identified both open premises of the new route. Independent semantic challenge pending.",
+    "evidence": "Pruss §2.1 and §2.3.2 were materialized from the same pinned snapshot and read. Results 71a2f1ba and 232c9b20 passed Lean build, binding, Comparator and NanoDa with no permitted axioms. The working-tree frontier diff from a95a1f3be identified both open premises of the new route. Initial semantic challenge requested clarification of Pruss’s qualifier, supplied here. Final semantic re-review pending.",
     "supersedes": "None. The #2331 arena’s three-rule result and comparative assessment retain their original scope."
   }
 }
