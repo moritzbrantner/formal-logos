@@ -7,11 +7,10 @@ where `n` exists, and the positive fact `E(n)` that this very bearer actually
 exists at `v`. The strongest intrinsic proposal is that a real fact about `n`'s
 proper nature obtains without borrowing `E(n)` and gives a complete, nonproductive
 reason for `E(n)`. Its positive case combines an independently identified actual
-bearer with constitutive content particular to that bearer. An exercised power
-already presupposes an actual bearer. A nature can in principle explain what
-constitutes a fact without supplying that fact by an exercise. An observer can
-identify the bearer through effects while the proposed explanatory direction
-runs from the nature to its actuality.
+bearer with constitutive content particular to that bearer. A nature can in
+principle explain what constitutes a fact without supplying that fact by an
+exercise. An observer can identify the bearer through effects while the
+proposed explanatory direction runs from the nature to its actuality.
 
 ### Evidence for the proposal and its limits
 
@@ -21,16 +20,19 @@ runs from the nature to its actuality.
   the quiddity as the **efficient** cause of its own *esse*, because that would
   make the thing produce itself. Aquinas argues from received *esse* to an
   actual first source whose own actuality is unreceived. The Third Way and
-  *SCG* I.15.5 give an independent formulation of the distinction between
+  *SCG* I.15.5 give separate formulations of the distinction between
   received necessity and necessity through oneself. *SCG* I.15.4's argument
   against bringing oneself from nonbeing into being concerns origination.
-  The warrant for transferring that exclusion to current supply comes from
-  the premise that the supplier must already exercise an actual power in the
-  very respect being supplied. Underivedness and represented essence–*esse*
-  identity leave the further constitutive explanation of `E(n)` open.
+  The proposed rationale for present supply uses the open analyst premise
+  `d07314a3`, which puts the bearer’s actuality prior to its occurring
+  exercise. Applying this premise requires identifying an exercise that
+  supplies that very actuality. Underivedness and represented
+  essence–*esse* identity leave the further constitutive explanation of
+  `E(n)` open.
   [*De ente*](../../corpus/passages/aquinas-de-ente-c3-4.json),
   [Third Way](../../corpus/passages/aquinas-summa-theologiae.json),
-  [*SCG* I.15](../../corpus/passages/aquinas-summa-contra-gentiles-en.json).
+  [*SCG* I.15](../../corpus/passages/aquinas-summa-contra-gentiles-en.json),
+  [Bearer-before-exercise premise](../../corpus/statements/existential-bearer-prior.json).
 - Suárez narrows the proposed nature to the individual. In *DM* XXIX.3 §§11–13,
   an unproduced being has existence in virtue of its essence. Actual *esse*
   belongs to a singular, so the proposed full essential account includes its
@@ -38,10 +40,11 @@ runs from the nature to its actuality.
   abstract common formal intermediary for this being's *esse*. The contrast
   with common natures is informative because a common nature applies equally
   across its possible instances and leaves their individuation to something
-  further. §§9–10 record the strongest reply. Several unproduced individuals
-  could each have a proper intrinsic necessity without sharing one
-  individuating essence. §12 raises the objection that the argument rules
-  out only numerical multiplication within a kind. Suárez argues further
+  further. §9 presents the argument from Aquinas that intrinsic necessity
+  belongs to the singular. A hypothetical interlocutor in §10 replies that
+  several unproduced individuals could each have a proper intrinsic necessity
+  without sharing one individuating essence. §12 raises the objection that the
+  argument rules out only numerical multiplication within a kind. Suárez argues further
   that even essential diversification would add something outside a nature
   already complete for existence, so per-se necessary being cannot be a common
   description with differently constituted instances. The move to numerical
@@ -59,12 +62,13 @@ runs from the nature to its actuality.
   the intelligibility of the conditional constitutive proposal. Its transfer to
   an autonomous concrete root requires obtaining content that does the work of
   the arrangement without assuming `E(n)` or supplying `n` by productive action.
-  Dasgupta's §9 physical candidate is substantival spacetime, with the physical
-  theory furnishing its proposed structure. A theory describing how an actual
-  spacetime constrains its inhabitants explains features of that order, and
-  still owes an answer about the actuality of the spacetime itself. The same
-  test applies to subsistent *esse* and to the physical candidate. §9 also
-  explicitly distinguishes autonomous facts from literal self-explainers.
+  Dasgupta's §9 candidate is a substantival spacetime whose own nature could
+  account for both its existence and its structure. A physical theory can
+  specify a structure and explain how an actual spacetime constrains its
+  inhabitants. The further claim that this nature explains the actual
+  existence of spacetime needs its own warrant. The same test applies to
+  subsistent *esse*. §9 also distinguishes autonomous facts from literal
+  self-explainers.
   [Dasgupta, §§9 and 13, pp. 396–399 and 402–403](../../corpus/passages/dasgupta-metaphysical-rationalism-379-418.json).
 - Leibniz gives a positive reason to pose the existential question about a
   necessary bearer by extending the demand for reasons to truths and facts
@@ -111,7 +115,7 @@ The compiled separation controls (`EssenceReasonSeparation`, including
 existence without the corresponding candidate explanation, even with a token
 PSR. [`7d65e5fe`](../../corpus/results/7d65e5fe-aa7c-4c70-b385-3c72cabc4350.json)
 checks a populated `AutonomousGroundConcrete` record with a necessary concrete
-target and no existential member. [`74090fa3`](../../corpus/results/74090fa3-d351-5793-99c3-20eded4854e8.json)
+target and no existential member. [`74090fa3`](../../corpus/results/AUTONOMOUS-GROUND-NECESSARY-BEING.json)
 derives a necessary being with the five retained `AutonomousGroundNecessity`
 inputs. These records work with fact tokens and modal profiles. Reusing them
 for the intrinsic proposal requires a faithful map from independently obtaining
@@ -138,11 +142,15 @@ same-bearer application would strengthen the intrinsic option. If the selected
 relation also projects nonproductive fact grounds to edges between their
 bearers, an actual autonomous nature ground would yield a self-edge under that
 projection. Extending the diagonal exclusion to that reading requires a premise
-that excludes the autonomous case. On the productive reading, the contribution
-is warrant for keeping this rival compatible with the conditional
-`7ff89ef4 → d9f1e8df → 0bdcf366` route. Neither the application bridge for an
-autonomous actual reason nor one for productive self-edge exclusion is
-discharged by this assessment.
+that excludes the autonomous case. On the productive reading of
+`Profile.grounds`, the single-bearer intrinsic proposal is compatible with
+the diagonal premise `7ff89ef4`. The full `d9f1e8df` inference to `0bdcf366`
+also requires the actual profile exemplar, necessary profile population,
+J1 (`NoContingentConcreteSupport`), `NecessaryIsMostReal` and `MostRealUnique`.
+The identification and uniqueness premises exclude a second distinct necessary
+bearer within that profile. The application bridges for an autonomous actual
+reason and productive self-edge exclusion remain open.
+[Underivedness result](../../corpus/results/d9f1e8df-b6c7-4f7d-80e7-b4a3f9df7449.json).
 
 ## Current reviewed assessment (2026-11-17)
 
