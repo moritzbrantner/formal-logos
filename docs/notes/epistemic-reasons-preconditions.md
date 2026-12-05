@@ -2199,22 +2199,21 @@ the same contingent `q`. The comparison with declining keeps the original
 arena, warranted coverage and independent support assignments. The [Lean
 application](../../TruthCore/Logic/IntrinsicStoppingRule.lean) asks whether
 `np`'s existence has a nonempty strict full ground in a consistent #2316
-presentation, with each input a fact of the candidate's own proper nature
-whose content passes #750's finite independent verification test. The
-presentation identifies `a` with the candidate's existence and the evidence
-test identifies `target` with that same fact. Evidence for the input content,
-the interpretation of that content as proper to the bearer, and the warrant
-for the strict full grounding direction are distinct obligations. The test
-uses the existing nature/existence distinction and keeps the complete
-antecedent. [#2316 controls](../../corpus/results/48541c8f-99f8-4644-9a4e-8312e546e385.json),
+presentation. Each input must carry the candidate's assigned nature tag and
+pass #750's finite evidence-class separation test. The presentation identifies
+`a` with the candidate's existence and the evidence test identifies `target`
+with that same fact. The test uses the existing nature/existence distinction
+and keeps the complete antecedent. Actual application requires evidence for the
+input content, an interpretation of that content as proper to the bearer, and
+warrant for the strict full grounding direction. [#2316 controls](../../corpus/results/48541c8f-99f8-4644-9a4e-8312e546e385.json),
 [#750 verification control](../../corpus/results/ACTUAL-EXISTENCE-ADEQUACY-COMPARISON.json).
 
-| Application | Strict full supply | Provenance of the candidate input | Verification of its content | Foundation dominates declining under all three rules |
+| Application | Strict full supply | Assigned nature tag for the input | #750 evidence-class separation | Foundation dominates declining under all three rules |
 | --- | --- | --- | --- | --- |
-| Independent supply record present | Available | Same bearer's proper nature | Passes | Yes |
-| Only indirect borrowing | Unavailable | Same assignment | Passes | No |
-| Source is the other bearer | Available | Other bearer's nature | Passes | No |
-| Input content copies existence | Available | Same assigned nature tag | Fails | No |
+| Independent supply record present | Available | Candidate bearer | Passes | Yes |
+| Only indirect borrowing | Unavailable | Candidate bearer | Passes | No |
+| Tag points to the other bearer | Available | Other bearer | Passes | No |
+| Input content copies existence | Available | Candidate bearer | Fails | No |
 
 `dominates_iff` reuses the original profiles to locate the change in Rule 2.
 Rule 1 and Rule 3 give the same comparison throughout. In the supply pair,
@@ -2224,35 +2223,49 @@ return from `a` to an antecedent of a strict full ground. A successful strict
 full ground also gives independent entry with the selected input filter
 (`entry_of_strictNatureGround`). The existing `entryOnlyControl` shows why
 entry by itself is insufficient: another required input can remain
-unsupplied. Independently verifying a nature claim leaves the completeness
-and direction of its proposed ground to be shown.
+unsupplied. Evidence-class separation for the proposed input leaves the
+completeness and direction of the ground to be shown.
 
-**Provisional assessment.** Rule 2 can credit a constitutive explanation of
-why the candidate exists even when Rule 1 sees no modal contrast. The matched
-cases also let a necessary posit remain open under Rule 2 without changing
-its truth or necessity. This gives content to the conditional application.
-The ordinary pattern is a constitutive explanation from independently
-specified materials and arrangement, with an account of why that arrangement
-constitutes this item. Transferring that pattern to a fundamental bearer
-requires its own obtaining nature-content in place of independently existing
-materials. The strongest standing rival at this scope is a necessary
-primitive whose theorist demands a reason only where an alternative could
-obtain. Its lack of a modal contrast remains relevant under Rule 1, and its
-actuality may have independent warrant. A positive Rule 2 verdict in that dispute requires independent warrant for
-the constitutive account. An application must also audit whether the proposed
-nature introduces further posits and what independently supports them. The
-checked comparison fixes the old singleton, so an enlarged account needs its
-own assessment.
+**Provisional assessment.** The matched cases show where Rule 2 would credit
+strict constitutive explanation while Rule 1 uses the absence of a modal
+contrast. An ordinary constitutive explanation adduces an independently
+specified arrangement of materials and shows why it constitutes this item.
+Transferring that pattern to a fundamental bearer requires obtaining content
+of its own nature to do the work of the independently identified arrangement.
+That proposal faces a choice about its evidence. If the evidence establishes
+actual exemplification by this bearer, and such exemplification entails the
+bearer's existence, the evidence entails the target. It then fails #750's
+non-entailment test on that interpretation, even if the inquiry established
+the nature without using the target assertion as a premise. If the evidence
+establishes only what the bearer's essence would be, the content can remain
+independently knowable, and a further account must show how it obtains and
+strictly grounds actual existence. This is a reason to compare the
+non-entailment test with an independently justified, noncircular evidential
+route before applying it to an actual nature claim.
 
-Reopen the substantive comparison with a particular actual bearer, evidence
-for its obtaining proper-nature content independent of the target claim, and
-warrant that the selected records together give a strict complete account of
-that same existence fact. The finite propositional verification test checks
-entailment from the specified evidence class. Its applicability to evidence
-about an actual foundation remains open. The original arena treats `q` as a
-generic fact over an empty bearer domain. Connecting the diagnostic to
-`608a262d` requires interpreting `q` as a contingent bearer's existence and
-establishing the #312 reason mapping and scope. Bridge `4ec6dd89` separately needs a reason why these criteria bear on
-comparative epistemic preference at the specified aim and options. The
-conditional comparison changes neither bridge nor root premises.
+The strongest standing rival at this scope is a necessary primitive whose
+theorist asks for a reason where an alternative could obtain. Its lack of a
+modal contrast remains relevant under Rule 1, and its actuality may have
+independent warrant. A proposal that an identity between the bearer's nature
+and existence supplies intrinsic intelligibility likewise calls for a test
+of that identity and its explanatory import. The present Rule 2 application
+selects strict full grounding. Any constitutive application must also audit
+whether the proposed nature introduces further posits and what independently
+supports them. The checked comparison fixes the old singleton.
+
+Reopen with a particular actual bearer, a warranted account of its proper
+nature and how it is known, and a separate argument that this obtaining content
+gives a strict complete ground of that same existence fact. Alternatively,
+reopen with an independently warranted primitive or identity account whose
+explanatory criterion can be assessed at the same scope. The original arena
+treats `q` as a generic fact over an empty bearer domain. Connecting the
+diagnostic to `608a262d` requires interpreting `q` as a contingent bearer's
+existence and establishing the #312 reason mapping and scope. The conditional
+comparison leaves the computed root premises unchanged.
+
+Bridge `4ec6dd89` still requires warrant that these criteria bear on the
+chosen epistemic aim and that the options are available. Under those conditions
+the profile may offer a pro tanto comparative reason. An overall ranking also
+needs to consider omitted criteria. The mapping from comparative preference to
+F6's agent-content reason remains open.
 [Research attempt](../../corpus/attempts/f6d2c154-734b-4943-92cc-0f41aac86ebd.json).

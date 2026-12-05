@@ -15,11 +15,11 @@ as the proposed obtaining ground input. These are stipulated correspondences
 for a structural application over `Foundations.arena`'s empty bearer domain.
 
 The proposed exemption asks for a nonempty strict full ground. Every member
-must be presented as a proper-nature fact of this very bearer and pass #750's
-independent verification test. The nature assignment is an interpretive
-input; its type does not establish that the nature is real or proper. The
-verification test concerns evidence for the inputs in a finite propositional
-language. Fidelity of the grounding presentation requires separate warrant.
+must carry the assigned nature tag of this bearer and pass #750's evidence-class
+separation test. The nature assignment and its interpretation as a real proper
+nature require distinct warrant. The evidence-class test concerns propositional
+entailment in a finite language. Faithful application of that test and the
+strict full-ground presentation requires separate warrant.
 -/
 
 @[expose] public section
@@ -43,8 +43,9 @@ section
 
 variable {Atom Being Feature Structure : Type}
 
-/-- The selected atom represents an obtaining proper-nature fact of the selected
-bearer and its content passes #750's finite independent verification test. -/
+/-- The atom carries the selected bearer's assigned nature tag, and its content
+passes #750's finite evidence-class separation test. The intended application
+would interpret the tag as an obtaining proper-nature fact of that bearer. -/
 def natureInput (describe : Atom → TruthCore.Explanation.IntrinsicReasonBoundary.Item Being Feature Structure) (bearer : Being)
     (content : Atom → Valuation → Prop) (f : Atom) : Prop :=
   (∃ feature, describe f = .inr (.nature bearer feature)) ∧ VerificationIndependent (content f)
@@ -114,8 +115,8 @@ theorem dominates_iff (test : Prop) :
       exact part3.2
     · exact part4.2.2.1
 
-/-- `true` is the candidate bearer. Only `f` represents a nature fact, with
-its bearer explicitly supplied. Other labels cannot pass the nature test. -/
+/-- `true` is the candidate bearer. Only `f` carries a nature tag, with its
+bearer explicitly supplied. The remaining labels carry existence-fact tags. -/
 def ingredient (source : Bool) (fact : Label) :
     TruthCore.Explanation.IntrinsicReasonBoundary.Item Bool Unit Unit :=
   if fact = .f then .inr (.nature source ()) else .inl (.fact true)
@@ -125,11 +126,11 @@ def groundEvidence (S : Set (Sequent Label)) (source : Bool)
   StrictNatureGround S Label.a (ingredient source) true (fun _ => content)
 
 /-- One successful variant and three omission controls. Removing only the
-independent supply record preserves the candidate content and source. Assigning
-`f` to the other bearer preserves the strict full supply and evidence test.
-Using the target assertion as the proposed input content preserves the strict full supply
-and nature assignment. All three omissions leave the necessary posit open under
-Rule 2 and remove dominance over declining across the family. -/
+independent supply record preserves the candidate content and tag. Assigning
+`f` the other bearer's nature tag preserves strict full supply and evidence-class
+separation. Using the target assertion as the proposed input content preserves
+strict full supply and the nature tag. All three omissions leave the necessary
+posit open under Rule 2 and remove dominance over declining across the family. -/
 theorem comparison :
     let dominates := fun S source content =>
       DominatesUnderAll arena 0 anyFact anyFact
