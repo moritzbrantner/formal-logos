@@ -1,0 +1,16 @@
+{
+  "id": "1cd46e06-dbd0-4e84-9b69-a5f08dce62a2",
+  "label": "Propositional explanation projected to existence tokens at one world",
+  "term": "projection to world-relative existence explanations",
+  "definition": "On one existing #755 fact arena and one #312 existence-reason relation on that same ontology, at w: (1) when a being exists at w, its selected existence proposition is true at w, and that proposition is true at a w-accessible world only if the being exists there; (2) for each being contingent at w whose existence proposition has an admitted fact-explanation at w, some token of the supplied relation is admitted for that very being’s existence at w. The first clause is the directional fragment of the existing Coherent condition. The second keeps the world and target and requires existence of a token, without specifying token identity, causal mode or explanatory adequacy.",
+  "basis": "stipulative",
+  "note": "Analyst formulation for #2315’s contingent-only stopping rule. Fact explanations and intrinsic or circumstantial tokens live in different vocabularies. A conventional existential claim with a mapped world-relative truth condition can pass clause (1); a label true even at an accessible world where the being is absent fails it. A token linked only to a law about later effects, a different being or a different world cannot by itself meet clause (2). The written record about an actual contingent existence still needs a reason admitted for that obtaining. Pruss §2.1 gives a difference of propositional scope, not this cross-vocabulary condition. No adequacy or direction theorem for the admitted token is assumed.",
+  "lean_declaration": "TruthCore.Explanation.ContingentPSRProjection.ExistenceProjectionAt",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
+    "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d"
+  ]
+}

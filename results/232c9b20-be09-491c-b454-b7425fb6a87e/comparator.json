@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.ContingentPSRProjection.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ContingentPSRProjection.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.ContingentPSRProjection.tokenTransferControl"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

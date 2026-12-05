@@ -1,0 +1,13 @@
+{
+  "id": "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3",
+  "label": "Contingent-proposition PSR at one world",
+  "term": "actual contingent-proposition PSR",
+  "definition": "In the #755 fact arena at w, every proposition true at w and false at some world accessible from w has a fact admitted as its explanation at w. The proposition and its explanation both use the same arena. The demand here ranges over contingently true propositions, and the witness must explain at w. It leaves explanations of necessary propositions and the principle’s modal status open. Application to an intended reading requires interpreting the supplied relation with the appropriate quality conditions. This definition leaves factivity and independent adequacy open.",
+  "basis": "stipulative",
+  "note": "The existing ContingentPSR declaration is the selected-world formal reading of the scope described in Pruss, Leibnizian Cosmological Arguments §§2.1 and 2.3.2.3. The explanation predicate is interpreted under DEF-PSR-STRENGTH-REASON. The separate WeakPSR permits a reason at an accessible world.",
+  "lean_declaration": "TruthCore.Explanation.PSRStrength.ContingentPSR",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f"
+  ]
+}
