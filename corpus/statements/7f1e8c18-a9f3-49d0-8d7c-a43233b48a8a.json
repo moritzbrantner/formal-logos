@@ -1,0 +1,15 @@
+{
+  "id": "7f1e8c18-a9f3-49d0-8d7c-a43233b48a8a",
+  "label": "The accessible MIRROR_2 description class excludes an actual concrete bearer",
+  "paraphrase": "OPEN analyst formulation. Some concrete bearer exists at w and is absent at every world accessible from w that shares the CPT image's description. The bearer is fixed across all such worlds. This may hold vacuously until the class has an accessible realization. Absence at the named image, even if independently defended, does not imply the class exclusion.",
+  "lean_declaration": "TruthCore.Modal.MirrorPowers.CPTDescriptionExcludesActualBearerAt",
+  "definition_ids": [
+    "8c444e0c-5094-4fb6-9036-8899423a8901",
+    "7147bcb5-56be-414e-8079-46db23329fd9",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87"
+  ],
+  "disambiguation_ids": [
+    "dec35f6f-156a-489e-a542-7681a8ab2530"
+  ]
+}

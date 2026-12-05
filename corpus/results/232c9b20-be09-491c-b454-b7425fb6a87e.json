@@ -1,0 +1,11 @@
+{
+  "id": "232c9b20-be09-491c-b454-b7425fb6a87e",
+  "label": "Check actual existence-token transfer with a fixed contingent-fact PSR model",
+  "argument_id": "9c4b4c87-82f9-48a2-bd8e-43f05088f4a9",
+  "challenge_module": "TruthCore.Results.Explanation.ContingentPSRProjection.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ContingentPSRProjection.Solution",
+  "theorem": "TruthCore.Results.Explanation.ContingentPSRProjection.tokenTransferControl",
+  "comparator_config": "results/232c9b20-be09-491c-b454-b7425fb6a87e/comparator.json",
+  "status": "solution-present",
+  "description": "Reuse the existing arena coverage and coherence. At false, its contingent choice bearer has an explained existence proposition. With empty tokens it has no existence token, so transfer and the local token PSR fail. The specified token for that bearer at false gives transfer there, and the projection result applies. This tests exactly the formal independence of the separate token relation on the fixed fact arena."
+}

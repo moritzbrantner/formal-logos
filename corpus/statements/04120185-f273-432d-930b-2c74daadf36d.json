@@ -1,0 +1,13 @@
+{
+  "id": "04120185-f273-432d-930b-2c74daadf36d",
+  "label": "A full ground of each occurring exercise includes its bearer's existence",
+  "paraphrase": "Open analyst premise. For every occurring exercise whose bearer exists at its assigned world, some weak full ground derivable in that world's PLG presentation has the exercise's other-fact label as consequent and the bearer's positive existence fact among its antecedents. It may have other members, and the bearer fact need not suffice individually.",
+  "lean_declaration": "TruthCore.Causality.ExerciseBorrowing.ExerciseFullGroundWithBearer",
+  "definition_ids": [
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "e21a82a2-5129-554c-947e-597f22a567ab"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ]
+}

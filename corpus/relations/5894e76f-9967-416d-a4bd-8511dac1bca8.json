@@ -1,0 +1,10 @@
+{
+  "id": "5894e76f-9967-416d-a4bd-8511dac1bca8",
+  "label": "The essential-source control tests exercise coverage",
+  "subject_kind": "result",
+  "subject_id": "f6c30939-6a27-4818-87cd-57162bafd31d",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "0f2d357f-efd7-47f1-965d-89ab3654a72b",
+  "note": "The export holds for an actual exercise while the selected supporting fact is an essential fact with a consistent strict full ground of existence and no weak return."
+}

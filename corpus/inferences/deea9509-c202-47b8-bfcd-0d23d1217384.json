@@ -1,0 +1,10 @@
+{
+  "id": "deea9509-c202-47b8-bfcd-0d23d1217384",
+  "label": "Verified matched controls for MIRROR_2 description and token scope (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "07568b78-d3a7-40d7-b083-f5ca69b06a18",
+  "rule": "Check identical power assignments and accessibility at two existence assignments",
+  "meaning": "An unchanged structural power table targets the actual and one accessible alternative, making both full description powers realizable with the same holder. The CPT token is inaccessible and lacks the other bearer in both assignments. Varying only that bearer's presence at the accessible alternative leaves full noncollapse invariant while distinguishing class exclusion and concrete contingency. This witnesses the difference of the encoded commitments.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

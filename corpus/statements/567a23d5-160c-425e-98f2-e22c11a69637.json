@@ -1,0 +1,15 @@
+{
+  "id": "567a23d5-160c-425e-98f2-e22c11a69637",
+  "label": "The actual outcome power transports to the MIRROR_2 outcome class",
+  "paraphrase": "OPEN analyst formulation. At w, if the selected holder g has power for the fixed actual description class, then g has power for the class with the CPT image's description. This is one conditional at the given actual class. The joint description need not be transportable merely because its coordinates separately are.",
+  "lean_declaration": "TruthCore.Modal.MirrorPowers.CPTDescriptionCovarianceAt",
+  "definition_ids": [
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "8c444e0c-5094-4fb6-9036-8899423a8901",
+    "7147bcb5-56be-414e-8079-46db23329fd9"
+  ],
+  "disambiguation_ids": [
+    "e5417243-d6f3-4776-9694-40d85bb34ff4",
+    "dec35f6f-156a-489e-a542-7681a8ab2530"
+  ]
+}

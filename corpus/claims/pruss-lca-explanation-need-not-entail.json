@@ -9,5 +9,6 @@
   "status": "formalized",
   "definition_ids": [
     "ca6cb143-0387-54de-9d94-278bfd767a51"
-  ]
+  ],
+  "attribution": "The passage states that an explaining proposition can explain a proposition it does not entail, which is the premise."
 }

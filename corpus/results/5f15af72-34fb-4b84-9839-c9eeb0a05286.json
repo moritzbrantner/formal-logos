@@ -1,0 +1,11 @@
+{
+  "id": "5f15af72-34fb-4b84-9839-c9eeb0a05286",
+  "label": "Verified matched controls for MIRROR_2 description and token scope",
+  "argument_id": "41749e41-456c-43b8-9fba-fc60b49f0b71",
+  "challenge_module": "TruthCore.Results.Modal.MirrorPowers.Challenge",
+  "solution_module": "TruthCore.Results.Modal.MirrorPowers.Solution",
+  "theorem": "TruthCore.Results.Modal.MirrorPowers.cptDescriptionBoundary",
+  "comparator_config": "results/5f15af72-34fb-4b84-9839-c9eeb0a05286/comparator.json",
+  "status": "solution-present",
+  "description": "An unchanged structural power table targets the actual and one accessible alternative, making both full description powers realizable with the same holder. The CPT token is inaccessible and lacks the other bearer in both assignments. Varying only that bearer's presence at the accessible alternative leaves full noncollapse invariant while distinguishing class exclusion and concrete contingency. This witnesses the difference of the encoded commitments."
+}

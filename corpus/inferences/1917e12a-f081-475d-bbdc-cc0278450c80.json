@@ -1,0 +1,13 @@
+{
+  "id": "1917e12a-f081-475d-bbdc-cc0278450c80",
+  "label": "Apply contingent-proposition PSR to local contingent existence through the token bridge (inference)",
+  "input_statement_ids": [
+    "5a07cebc-9d3a-438c-8a32-940e9f4e2502",
+    "0879cb85-4cc2-4778-982c-e379f665e3f8"
+  ],
+  "output_statement_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+  "rule": "Preserve contingency on the existence fact, apply factual coverage, then use token coverage",
+  "meaning": "Fix a being contingent at w. The truth directions in the projection make its existence proposition true at w and false at the same accessible absence world. The contingent-proposition PSR gives an explanation of that proposition at w. The projection premise transfers existence of an explanation into existence of a token for the same being at w. The token model inherits the arena ontology directly.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
