@@ -25,5 +25,23 @@
       "model": "gpt-6",
       "date": "2026-12-05"
     }
-  ]
+  ],
+  "current_assessment": {
+    "date": "2026-12-05",
+    "scope": "Power transport across one fixed MIRROR_2 outcome description on the shared frame, and the extra exclusion needed for concrete contingency.",
+    "statement_ids": [
+      "c94b5446-e7e7-5b36-9bed-288959725526",
+      "185ce448-0297-51f9-95f6-e272dba93156",
+      "567a23d5-160c-425e-98f2-e22c11a69637",
+      "7f1e8c18-a9f3-49d0-8d7c-a43233b48a8a"
+    ],
+    "assessment": "The power route gives conditional support for concrete contingency and a distinct test of full collapse. The matched control witnesses that a moved accessible description and local absence at the inactive image can coexist with concrete necessitarianism. Warrant for the God-stage application remains underdetermined at the same-source covariance and class-exclusion premises. The resulting evidence applies symmetrically to the personal and impersonal accounts at this grain.",
+    "next_test": "Specify two independently enabled exercises of the same candidate source and show their joint outcomes respect the fixed CPT description. Then establish bearer exclusion across reachable realizations or connect independently warranted power for the exact CPT token to the existing local chirality result.",
+    "note": "docs/notes/simplicity-collapse-555.md#powers-for-a-cpt-outcome-description-2026-12-05-2145-lane-m",
+    "reviewed_revision": "599fa6eb9d7b9b894e77e36215295f97927db229",
+    "review": "unreviewed",
+    "publication": "unpublished",
+    "evidence": "Draft branch research/2145-mirror-powers. See 03f859ed and 5f15af72 with the anti-collapse theorem checked by the diagnostic Comparator config. Semantic challenge pending.",
+    "supersedes": "None. Answers the power-route test deferred in attempt 6637294f, whose essence and relation-of-reason findings are separate."
+  }
 }
