@@ -234,4 +234,14 @@ def CeilCollide (B : Type) (R_2 : B → B → Prop) : Prop := ∀ x, R_2 x x
 /-- Uses `m` whole. -/
 def Whole (W : Type) (m : Prof W) : Prop := m = m
 
+/-- A bundled signature with a carrier field (#1784). -/
+structure Sig where
+  Being : Type
+  IsGod : Being → Prop
+  Rose : Being → Prop
+  Creed : Prop
+
+/-- Uses `σ` through the carrier `Being` and the field `IsGod`. -/
+def AboutGod (σ : Sig) : Prop := ∃ g : σ.Being, σ.IsGod g
+
 end TruthCore.DiscoverFixtureTarget

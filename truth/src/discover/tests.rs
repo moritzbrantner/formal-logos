@@ -1729,3 +1729,198 @@ fn command_line_requests_name_binding_only_in_the_ceiling_measurement() {
     let ceiling = command_line(&trial(&["P"]), &statements, 5000, None, &tags, false, true);
     assert!(ceiling.contains(r#"\"bind_by_name\":true"#), "{ceiling}");
 }
+
+// --- structures counted per field (#1784) ------------------------------------------
+
+/// A case signature `S` with a carrier `S.Being`, fields `S.IsGod` and
+/// `S.Rose`, and a state `St` whose `core : S`.
+fn signature_vocabulary() -> BTreeMap<String, Vocabulary> {
+    let mut vocabulary = BTreeMap::new();
+    let structure = |name: &str| Vocabulary {
+        structure: true,
+        constants: set(&[name]),
+        ..Vocabulary::default()
+    };
+    let field = |of: &str, carrier: bool| Vocabulary {
+        projection_of: of.into(),
+        carrier_field: carrier,
+        ..Vocabulary::default()
+    };
+    vocabulary.insert("C.S".to_owned(), structure("C.S"));
+    vocabulary.insert("H.St".to_owned(), structure("H.St"));
+    vocabulary.insert("C.S.Being".to_owned(), field("C.S", true));
+    vocabulary.insert("C.S.IsGod".to_owned(), field("C.S", false));
+    vocabulary.insert("C.S.Rose".to_owned(), field("C.S", false));
+    vocabulary.insert("H.St.core".to_owned(), field("H.St", false));
+    // `ClassicalGodIsSummaGod (σ : S) (God : σ.Being → Prop)`.
+    let mut goal = vocab("C", &["σ", "God"], &["C.S", "C.S.Being", "C.S.IsGod"]);
+    goal.binder_types = vec!["C.S".into(), "".into()];
+    goal.binder_fields = vec![set(&["C.S.Being"]), set(&[])];
+    vocabulary.insert("C.Target".to_owned(), goal);
+    vocabulary
+}
+
+/// A candidate `(s : St)` used only through `s.core`, reaching `fields` of `S`.
+fn through_state(fields: &[&str]) -> Vocabulary {
+    let mut constants = vec!["H.St", "H.St.core", "C.S", "C.S.Being"];
+    constants.extend_from_slice(fields);
+    let mut v = vocab("H", &["s"], &constants);
+    v.binder_types = vec!["H.St".into()];
+    v.binder_fields = vec![set(&["C.S"])];
+    v.binder_uses = vec![set(&["C.S"])];
+    v
+}
+
+#[test]
+fn a_structure_reached_by_projection_fits_only_through_a_shared_field() {
+    // `Rose (s : St) := s.core.Rose s.core.jesus` against a target about
+    // `σ.IsGod`: the signature type and its carrier are all they share.
+    let mut vocabulary = signature_vocabulary();
+    vocabulary.insert("H.Rose".into(), through_state(&["C.S.Rose"]));
+    vocabulary.insert("H.GodExists".into(), through_state(&["C.S.IsGod"]));
+    let target = statement("T", "C.Target", &[]);
+    let rose = statement("R", "H.Rose", &[]);
+    let god = statement("G", "H.GodExists", &[]);
+    let ranked = rank_direct(
+        &target,
+        &[&rose, &god],
+        &vocabulary,
+        &BTreeMap::new(),
+        &SenseTags::default(),
+        10,
+    );
+    let ids: Vec<&str> = ranked.iter().map(|c| c.id.as_str()).collect();
+    assert_eq!(ids, ["G"], "{ranked:?}");
+    let explain = &ranked[0].explain;
+    assert_eq!(explain["shared_constants"], json!(["C.S.IsGod"]));
+    assert_eq!(explain["projecting_binders"], json!(["s"]));
+    assert_eq!(explain["projection_only_binders"], json!(["s"]));
+}
+
+#[test]
+fn a_same_named_structure_binder_fits_only_through_a_shared_field() {
+    // `(σ : S)` on both sides: the same name and structure type, and fields
+    // that differ (`σ.Rose` against `σ.IsGod`), admit nothing.
+    let mut vocabulary = signature_vocabulary();
+    let mut other = vocab("C", &["σ"], &["C.S", "C.S.Being", "C.S.Rose"]);
+    other.binder_types = vec!["C.S".into()];
+    other.binder_fields = vec![set(&["C.S.Being"])];
+    vocabulary.insert("C.Rose".into(), other.clone());
+    other.constants = set(&["C.S", "C.S.Being", "C.S.IsGod", "C.S.Rose"]);
+    vocabulary.insert("C.Both".into(), other);
+    let target = statement("T", "C.Target", &[]);
+    let rose = statement("R", "C.Rose", &[]);
+    let both = statement("B", "C.Both", &[]);
+    // Direct ranking: the backfill would rightly reach `R` through `B`'s
+    // `σ.Rose`, a second hop.
+    let ranked = rank_direct(
+        &target,
+        &[&rose, &both],
+        &vocabulary,
+        &BTreeMap::new(),
+        &SenseTags::default(),
+        10,
+    );
+    let ids: Vec<&str> = ranked.iter().map(|c| c.id.as_str()).collect();
+    assert_eq!(ids, ["B"], "{ranked:?}");
+    // The structure type and the carrier are no vocabulary: only `IsGod`.
+    assert_eq!(ranked[0].explain["shared_constants"], json!(["C.S.IsGod"]));
+    assert_eq!(ranked[0].explain["named_binders"], json!(["σ"]));
+    // With a shared definition and a shared `God` binder the candidate is
+    // admitted, and the explanation names `σ` as refused, not as fitting.
+    let mut rose_god = vocab("C", &["σ", "God"], &["C.S", "C.S.Being", "C.S.Rose"]);
+    rose_god.binder_types = vec!["C.S".into(), "".into()];
+    vocabulary.insert("C.RoseGod".into(), rose_god);
+    let target = statement("T", "C.Target", &["DEF"]);
+    let rose = statement("R", "C.RoseGod", &["DEF"]);
+    let ranked = rank(
+        &target,
+        &[&rose],
+        &vocabulary,
+        &BTreeMap::new(),
+        &SenseTags::default(),
+        10,
+    );
+    assert_eq!(ranked.len(), 1, "{ranked:?}");
+    assert_eq!(ranked[0].explain["refused_structure_binders"], json!(["σ"]));
+    assert_eq!(ranked[0].explain["named_binders"], json!(["God"]));
+    assert_eq!(ranked[0].explain["fit"], json!(0.5));
+}
+
+#[test]
+fn unrelated_fields_neither_inflate_nor_dilute_a_field_match() {
+    // Two candidates use `σ.IsGod`; one is also about `σ.Rose`. The fields
+    // nobody uses count for neither, and the structure type for neither.
+    let mut vocabulary = signature_vocabulary();
+    let candidate = |constants: &[&str]| {
+        let mut v = vocab("D", &["σ"], constants);
+        v.binder_types = vec!["C.S".into()];
+        v
+    };
+    vocabulary.insert(
+        "D.Narrow".into(),
+        candidate(&["C.S", "C.S.Being", "C.S.IsGod"]),
+    );
+    vocabulary.insert("D.Bare".into(), candidate(&["C.S.IsGod"]));
+    let target = statement("T", "C.Target", &[]);
+    let narrow = statement("N", "D.Narrow", &[]);
+    let bare = statement("B", "D.Bare", &[]);
+    let ranked = rank(
+        &target,
+        &[&narrow, &bare],
+        &vocabulary,
+        &BTreeMap::new(),
+        &SenseTags::default(),
+        10,
+    );
+    assert_eq!(ranked.len(), 2);
+    // Mentioning the structure type and its carrier changes nothing.
+    assert!(
+        (ranked[0].score - ranked[1].score).abs() < 1e-12,
+        "{ranked:?}"
+    );
+}
+
+#[test]
+fn an_old_export_without_structure_marks_keeps_the_type_match() {
+    // Without `structure`/`projection_of` rows the fields cannot be read:
+    // the structure type stays shared vocabulary and the projection fits.
+    let mut vocabulary = signature_vocabulary();
+    for key in [
+        "C.S",
+        "H.St",
+        "C.S.Being",
+        "C.S.IsGod",
+        "C.S.Rose",
+        "H.St.core",
+    ] {
+        vocabulary.remove(key);
+    }
+    vocabulary.insert("H.Rose".into(), through_state(&["C.S.Rose"]));
+    let target = statement("T", "C.Target", &[]);
+    let rose = statement("R", "H.Rose", &[]);
+    let ranked = rank(
+        &target,
+        &[&rose],
+        &vocabulary,
+        &BTreeMap::new(),
+        &SenseTags::default(),
+        10,
+    );
+    assert_eq!(ranked.len(), 1);
+}
+
+#[test]
+fn vocabulary_export_reads_structure_and_field_marks() {
+    let parsed = parse_vocabulary(&json!([
+        {"declaration": "C.S", "module": "C", "binders": [], "constants": ["C.S"], "structure": true},
+        {"declaration": "C.S.Being", "module": "C", "binders": ["self"], "constants": ["C.S"],
+         "projection_of": "C.S", "carrier_field": true},
+        {"declaration": "C.Old", "module": "C", "binders": [], "constants": []}
+    ]))
+    .unwrap();
+    assert!(parsed["C.S"].structure);
+    assert_eq!(parsed["C.S.Being"].projection_of, "C.S");
+    assert!(parsed["C.S.Being"].carrier_field);
+    assert!(!parsed["C.Old"].structure && parsed["C.Old"].projection_of.is_empty());
+}
