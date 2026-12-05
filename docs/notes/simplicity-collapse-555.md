@@ -796,3 +796,68 @@ needs an additional identification of charge-conjugated and time-reversed
 worlds. Option 2 is now split and priced that way in the premise table, fork
 clause 4, the account table, section C and the strongest-rival paragraph, alike
 for every necessitarian account. No Lean type changed.
+
+### Powers for a CPT outcome description (2026-12-05, #2145 lane M)
+
+[The powers handoff on #2145](https://github.com/moritzbrantner/formal-logos/issues/2145#issuecomment-7268580826)
+asks whether the essence-based mirror argument can be recast using the
+existing outcome powers. The [attempt](../../corpus/attempts/e69b12f2-f757-4c9b-8182-492626a10131.json)
+records the exact route and outstanding application. In `MirrorPowers`, the target description class
+comes from the given CPT image (MIRROR_2). The diagnostic companion
+`notCollapsedOfCPTDescription` uses the actual-class power `79c3b80b`,
+local covariance `567a23d5`, initiator presence `e51e5126`, and a moved
+description to derive actual noncollapse `185ce448` on the shared frame. `03f859ed` uses the same first
+three premises with class exclusion `7f1e8c18` to support concrete
+contingency `c94b5446` on that frame's ground profile. The two conclusions
+depend on the same initial bridge and share its evidence. The concrete
+contingency result is substantive at its own node. Its connection to the
+case root passes through existing transcription-closed steps. In either
+application, the bearer with the power is held fixed across the derivation.
+
+The matched control `5f15af72` fixes the four world tokens, a CPT
+involution, accessibility and the holder's two available outcomes. The
+holder exists everywhere in both assignments. The designated CPT image is
+inaccessible and lacks another actual bearer in both assignments. Another
+accessible world has the image's description. The other actual bearer
+persists at that accessible world in the first assignment and fails to
+exist there in the second. Both witness description noncollapse. Only the
+second witnesses concrete contingency, through that bearer. The power
+table and local chirality clauses hold in both. The assignments test
+the encoded implications. Applicability to real productive powers or
+metaphysical possibility remains open.
+
+**Provisional assessment.** Actual production is a reason to consider a
+power for its outcome, where the proposed source and an operation it can
+exercise are independently identified. Covariance has positive warrant if a
+transformation relates two independently enabled exercises of the same
+source and the joint output description transforms with them. Effect-level
+symmetry by itself supplies no reason to think a source can perform the
+transformed exercise. An enabling constraint can rule out a joint outcome
+while preserving each coordinate exercise in isolation, as the handoff's
+bounded example shows. The initiating being's presence at an accessible
+realization still does the modal work. The types describe one selected
+holder and make no claim that it is the first being or uniquely explains
+any outcome.
+
+This test presses a necessary manifestation or a necessarily followed
+unique optimum only on the affected description, once the very same source
+and its whole productive setup warrant both exercises. Objective chance
+and rational free creation can both use a power for either class. Neither
+the powers nor their transport explain which of two jointly available
+outcomes obtains. The personal account's potential explanation by adopted
+reasons still depends on the independent cognition route, and shared
+motivating reasons leave the contrast open. The stronger de re argument
+shares the open covariance and presence commitments and also bears the
+burden of actual-bearer individuation. The molecular example's exclusion
+from a designated CPT token from #2179 gives no class-wide exclusion by
+itself. The modal warrant for the actual God-stage application remains
+underdetermined.
+
+**Next test.** Specify an enabled transformed exercise with independently
+motivated joint output constraints. For the concrete contingency route,
+either justify an output description that preserves the relevant bearer's
+exclusion across its accessible realizations, or justify power for the
+exact CPT token and reuse the local chirality and reversal premises. A
+grain that identifies the actual and opposite descriptions defeats the
+first contrast test. Both scenarios leave the question of an exact
+terminus's sufficient explanation on the separate relation-of-reason route.

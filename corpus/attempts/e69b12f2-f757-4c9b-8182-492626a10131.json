@@ -1,0 +1,29 @@
+{
+  "id": "e69b12f2-f757-4c9b-8182-492626a10131",
+  "label": "Tested power for a MIRROR_2 outcome description against full collapse and concrete contingency",
+  "date": "2026-12-05",
+  "statement_ids": [
+    "c94b5446-e7e7-5b36-9bed-288959725526",
+    "185ce448-0297-51f9-95f6-e272dba93156",
+    "567a23d5-160c-425e-98f2-e22c11a69637",
+    "7f1e8c18-a9f3-49d0-8d7c-a43233b48a8a",
+    "07568b78-d3a7-40d7-b083-f5ca69b06a18"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "#2145 lane M continuation, following the powers test in issue comment 7268580826. Conditional support for concrete contingency on the shared frame’s ground profile from actual outcome power, covariance to the realized CPT class, initiator presence, and fixed-bearer exclusion across accessible realizations of that class. The companion theorem derives noncollapse from the common power premises plus description difference. The matched four-token control keeps the exact image inaccessible, preserves local chirality, and changes only the other bearer’s presence at the accessible representative. This distinguishes the de re conclusion from both accessible description contrast and local exact-image exclusion. The concrete route reaches the root downstream via a transcription-closed route. Scope and remaining grounds in docs/notes/simplicity-collapse-555.md, Powers for a CPT outcome description.",
+  "blocker": "A common-productivity interpretation needs evidence for the same holder’s two jointly enabled operations at the fixed description grain. A real contingent bearer also needs independently justified absence across every accessible realization of the target class, or evidence that the exact image is exercised together with the local exclusion. No application of actual PowerFor or covariance to the first source has been established. The comparison leaves rational free creation and governed chance in parity for exact outcome selection when their standards equally permit the same pair.",
+  "evidence": [
+    "03f859ed-dcae-4a5b-a8d5-7de42c7b4fb0",
+    "5f15af72-34fb-4b84-9839-c9eeb0a05286",
+    "8d5ad56a-8a75-476b-9cf0-c316284a78ad"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-05"
+    }
+  ]
+}

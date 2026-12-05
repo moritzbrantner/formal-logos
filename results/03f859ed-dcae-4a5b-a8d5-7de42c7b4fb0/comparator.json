@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Modal.MirrorPowers.Challenge",
+  "solution_module": "TruthCore.Results.Modal.MirrorPowers.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Modal.MirrorPowers.contingentOfCPTDescription"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}
