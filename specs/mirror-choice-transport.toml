@@ -1,0 +1,67 @@
+[batch]
+vocab = "TruthCore.Modal.MirrorChoiceTransport"
+results = "TruthCore.Results.Modal.MirrorChoiceTransport"
+
+[[statement]]
+id = "A power for the actual description has an available guaranteeing choice"
+lean = "ActualPowerHasGuaranteeingChoice"
+definitions = ["c54f0922-eb5c-4abd-9bde-6586e4127424", "2ffca475-f8ae-5f4c-a952-e80a94e5a281", "8c444e0c-5094-4fb6-9036-8899423a8901", "bf7eddca-8291-4744-8470-379babcd7781"]
+disambiguations = ["a52f7404-8b4e-5c5a-a9a2-60b500c79109", "e5417243-d6f3-4776-9694-40d85bb34ff4"]
+paraphrase = "OPEN analyst formulation. If the selected being has outcome power for the actual description, some choice available to it guarantees that description at every history in the chosen cell. The description is evaluated through the fixed history-to-world map at the world of the base history."
+
+[[statement]]
+id = "An available actual-class guarantee has a covered available target choice"
+lean = "ActualClassHasCoveredTarget"
+definitions = ["c54f0922-eb5c-4abd-9bde-6586e4127424", "2ffca475-f8ae-5f4c-a952-e80a94e5a281", "8c444e0c-5094-4fb6-9036-8899423a8901", "104d3e9a-f6e7-4e00-bee9-17bc70cab6f1"]
+disambiguations = ["a52f7404-8b4e-5c5a-a9a2-60b500c79109"]
+paraphrase = "OPEN analyst formulation. If an available choice guarantees the actual description, at least one such source choice has an available target choice whose every history is the image of a source-cell history under the fixed map. The target representative may differ from the image of the source representative."
+
+[[statement]]
+id = "Transport of histories sends the actual description to the MIRROR_2 description"
+lean = "CPTDescriptionTracksTransport"
+definitions = ["8c444e0c-5094-4fb6-9036-8899423a8901", "7147bcb5-56be-414e-8079-46db23329fd9"]
+disambiguations = ["dec35f6f-156a-489e-a542-7681a8ab2530"]
+paraphrase = "OPEN analyst formulation. The fixed history transport takes each history realizing the actual description to a history whose world has the CPT image's description. The world of the base history fixes both class predicates."
+
+[[statement]]
+id = "An available MIRROR_2 guarantee represents productive power of the same being"
+lean = "CPTGuaranteeingChoiceIsPower"
+definitions = ["c54f0922-eb5c-4abd-9bde-6586e4127424", "2ffca475-f8ae-5f4c-a952-e80a94e5a281", "8c444e0c-5094-4fb6-9036-8899423a8901", "7147bcb5-56be-414e-8079-46db23329fd9", "bf7eddca-8291-4744-8470-379babcd7781"]
+disambiguations = ["a52f7404-8b4e-5c5a-a9a2-60b500c79109", "dec35f6f-156a-489e-a542-7681a8ab2530", "e5417243-d6f3-4776-9694-40d85bb34ff4"]
+paraphrase = "OPEN analyst formulation. If an available choice by the selected being guarantees the CPT-image description at every history in its cell, that same being has productive outcome power for the description at the world of the base history. The bridge treats the guarantee as availability of a productively effective exercise. Whether such an exercise occurs is open."
+
+[[statement]]
+id = "Matched choice transport controls distinguish realizability from guarantee"
+lean = "Control.TransportBoundary"
+definitions = ["c54f0922-eb5c-4abd-9bde-6586e4127424", "2ffca475-f8ae-5f4c-a952-e80a94e5a281", "104d3e9a-f6e7-4e00-bee9-17bc70cab6f1"]
+disambiguations = ["a52f7404-8b4e-5c5a-a9a2-60b500c79109"]
+paraphrase = "Both finite assignments have an available source guarantee, a history involution moving the predicate, local forward coverage and an available target outcome history. The first has a covered target cell and a target guarantee despite failure of coverage at a different pair. Moving one extra history into the target cell gives the second assignment, where no available cell is covered by the source image and no choice guarantees the target."
+
+[[argument]]
+id = "MIRROR_2 outcome power covariance from transport of a guaranteeing choice"
+theorem = "covarianceOfLocalChoices"
+premises = ["A power for the actual description has an available guaranteeing choice", "An available actual-class guarantee has a covered available target choice", "Transport of histories sends the actual description to the MIRROR_2 description", "An available MIRROR_2 guarantee represents productive power of the same being"]
+conclusion = "567a23d5-160c-425e-98f2-e22c11a69637"
+senses = { MIRROR = "MIRROR_2" }
+disambiguations = ["a52f7404-8b4e-5c5a-a9a2-60b500c79109", "dec35f6f-156a-489e-a542-7681a8ab2530", "e5417243-d6f3-4776-9694-40d85bb34ff4"]
+rule = "Use an actual-class guaranteeing choice, then pull each history of an available target cell back to the guaranteeing source cell and apply the productive power interpretation to the resulting target guarantee"
+meaning = "The hypothetical actual-class power supplies an available guaranteeing choice. Pick an available target choice with a source witness for every history in its cell. Every such source witness realizes the actual description, so its image realizes the CPT-class description. The resulting target guarantee supplies the productive power of the same being under the target interpretation. The agent, base-history world, history-to-world map and description remain fixed."
+
+[[argument]]
+id = "Verified matched controls for local choice transport"
+theorem = "transportBoundary"
+premises = []
+conclusion = "Matched choice transport controls distinguish realizability from guarantee"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+disambiguations = ["a52f7404-8b4e-5c5a-a9a2-60b500c79109"]
+rule = "Evaluate the same finite history map and outcome predicates before and after the extra history joins the selected target cell"
+meaning = "Both assignments have one fixed moment and agent with all histories available. The map is an involution, outcomes move with it, every source member lands in the selected target cell, and at least one available history has the target outcome. In the first assignment an entire available target cell is covered and can guarantee the target, while the other pair lacks coverage. In the second the extra member destroys local coverage and no available cell guarantees the target. These assignments distinguish the formal conditions without interpreting the choice map as a productive power."
+
+[[relation]]
+id = "Matched choice transport tests the covered available target premise"
+subject_kind = "result"
+subject_id = "Verified matched controls for local choice transport"
+predicate = "tests"
+object_kind = "statement"
+object_id = "An available actual-class guarantee has a covered available target choice"
+note = "In the fixed history-level source and target predicates of the control, moving one extra history adds a member of the target cell that the source-cell map misses and on which the target predicate is false. Availability, source guarantee, pointwise covariance and forward coverage hold together with failure of an available covering target and loss of guarantee. The positive assignment keeps the local coverage while failing it at a different pair."

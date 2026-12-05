@@ -1,0 +1,15 @@
+{
+  "id": "f243decd-163b-4cab-a78d-827ab973f19f",
+  "label": "An available actual-class guarantee has a covered available target choice",
+  "paraphrase": "OPEN analyst formulation. If an available choice guarantees the actual description, at least one such source choice has an available target choice whose every history is the image of a source-cell history under the fixed map. The target representative may differ from the image of the source representative.",
+  "lean_declaration": "TruthCore.Modal.MirrorChoiceTransport.ActualClassHasCoveredTarget",
+  "definition_ids": [
+    "c54f0922-eb5c-4abd-9bde-6586e4127424",
+    "2ffca475-f8ae-5f4c-a952-e80a94e5a281",
+    "8c444e0c-5094-4fb6-9036-8899423a8901",
+    "104d3e9a-f6e7-4e00-bee9-17bc70cab6f1"
+  ],
+  "disambiguation_ids": [
+    "a52f7404-8b4e-5c5a-a9a2-60b500c79109"
+  ]
+}
