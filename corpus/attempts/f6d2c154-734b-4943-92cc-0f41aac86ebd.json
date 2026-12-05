@@ -20,20 +20,20 @@
     "689c8180-1c0a-558c-84d6-e2aa1e5cdb49"
   ],
   "current_assessment": {
-    "date": "2026-12-02",
+    "date": "2026-12-05",
     "statement_ids": [
       "d8516a89-c0e5-406d-851f-99e2eac385f4",
       "608a262d-08fe-4dfd-9413-67e2ecf35b84"
     ],
-    "scope": "Whether weight-free Pareto dominance, read under each of three declared stopping rules, gives a rule-independent comparative reason to prefer a foundation answering the contingent-only demand of 608a262d over a brute stop or over declining.",
-    "assessment": "It does not separate foundations: necessary over brute holds under the contingent-only rule by construction, under the intrinsic rule only with intrinsic explanation granted (which in the arena coincides with the contingent-only rule), and is parity under each account's own checked criterion. Of the two intrinsic readings computed, only foundation over declining is robust, and only when the foundation is counted intrinsic. Pareto dominance therefore adds no rule-independent comparative support for answering a contingent explanandum by a foundation over a brute stop; the comparison bears on 608a262d by analogy only.",
-    "next_test": "Give rule 2's intrinsic-explanation predicate an independent criterion (for example an essence fact that strictly and fully grounds the existence fact without being grounded by it, as in the #2316 borrowed-region analysis) so it no longer coincides with rule 1 by stipulation; research each rule's warrant and the bridge 4ec6dd89 from sources; add infinite or plural foundations once an arena can represent them.",
-    "note": "docs/notes/epistemic-reasons-preconditions.md#foundations-compared-under-three-stopping-rules-2315-slice-2-2026-12-02",
-    "reviewed_revision": "a486efe9afc8890878d47c008c236dd5fc6796b1",
-    "review": "accepted_qualified",
-    "publication": "published",
-    "evidence": "PR #2331. Independent semantic challenge: first pass REPAIR (2 P1, 6 P2), repaired by re-encoding rule 3 as checked own criteria and narrowing claims; re-check ACCEPT with four P3s, applied in a486efe9a. Qualifications: finite analyst arena; two rule-2 readings only; source-based warrant research open.",
-    "supersedes": "none"
+    "scope": "Whether the same candidate foundation np dominates declining for the same contingent explanandum q when Rule 2 tests strict full supply, assigned own-nature provenance and evidence-class separation, with the original profile inputs held fixed.",
+    "assessment": "In the compiled structural application, the foundation dominates declining across all three rules exactly when the selected Rule 2 test passes. The matched cases distinguish a borrowed ground, a full ground assigned to the other bearer, and target-copy content. The formal application gives a criterion beyond necessity. Applying it to an actual proper nature still requires warrant for its content, evidential access and complete grounding direction. The diagnostic gives a pro tanto comparison only with warrant for the chosen criteria and available options; the F6 reason mapping and root-premise support remain open.",
+    "next_test": "Identify the same actual bearer and propose independently warranted, obtaining proper-nature content. Distinguish evidence for actual exemplification from knowledge of essence content, then test the complete ground and the warrant for using it. Assess a primitive or identity-based stop against its own explicit explanatory criterion at matching scope.",
+    "note": "docs/notes/epistemic-reasons-preconditions.md#a-fixed-foundation-application-of-rule-2",
+    "reviewed_revision": "11d313c6ab53dc57bf385cf57cf353e1ef9e37ce",
+    "review": "unreviewed",
+    "publication": "unpublished",
+    "evidence": "The independent semantic challenge requested scope repairs to the application, the provenance and evidence language, and the comparative-reason boundary. The revised wording is prepared for recheck. The earlier finite comparison was accepted with qualifications at a486efe9a and published through PR #2331.",
+    "supersedes": "The 2026-12-02 next test to give Rule 2 an independently variable criterion is complete for the fixed foundation-versus-declining application. The earlier verdict comparing the distinct foundations remains recorded in the same note."
   },
   "workers": [
     {
