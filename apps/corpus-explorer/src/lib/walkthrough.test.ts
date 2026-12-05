@@ -3,7 +3,7 @@ import { describe, expect, test } from "bun:test";
 import type { ForestTreeModel } from "./argument-forest";
 import { exploreAssumptions } from "./argument-scenarios";
 import {
-  alternativeRoutes, bestStanding, conclusionStatus, EMPTY_REVIEW, guidedQueue, markSkipped, markViewed, matchesQuery, nextPremise,
+  alternativeRoutes, bestStanding, conclusionStatus, EMPTY_REVIEW, guidedQueue, markSkipped, markViewed, matchesQuery, nextPremise, activeConflicts, decodeTrail, encodeTrail,
   personalState, readReviewHistory, reviewCoverage, routeStatus, sharedPremises, statementStanding, supportingRoutes,
   topicOf, writeReviewHistory,
 } from "./walkthrough";
@@ -108,10 +108,39 @@ describe("route status and guided order", () => {
     // Skipping wraps around to earlier open premises, skipped ones included.
     expect(nextPremise(chained, "P", "C", before, markSkipped(EMPTY_REVIEW, "C"))).toBe("A");
   });
+  test("advancing keeps the queue's skipped-last priority (Codex P2)", () => {
+    // Direct premises A, B, C; B was skipped elsewhere; A is now accepted: C comes before B.
+    const three: ForestTreeModel = {
+      defaultGoal: "G",
+      statements: Object.fromEntries(["A", "B", "C", "G"].map((id) => [id, statement(id)])),
+      arguments: { P: argument("P", ["A", "B", "C"], "G") },
+    };
+    const skippedB = markSkipped(EMPTY_REVIEW, "B");
+    const after = exploreAssumptions(three, ["A"], []);
+    expect(guidedQueue(three, "P", after, skippedB)).toEqual(["C", "B"]);
+    expect(nextPremise(three, "P", "A", after, skippedB)).toBe("C");
+    // Once C is answered too, the skipped B is offered again.
+    expect(nextPremise(three, "P", "C", exploreAssumptions(three, ["A", "C"], []), skippedB)).toBe("B");
+  });
+  test("the trail keeps the view and premise to return to (Codex P2)", () => {
+    const trail = [{ argument: "R1", view: "guide" as const, premise: "B" }, { argument: "R2", view: "summary" as const, premise: null }];
+    expect(decodeTrail(encodeTrail(trail))).toEqual(trail);
+    expect(decodeTrail("R1")).toEqual([{ argument: "R1", view: "guide", premise: null }]);
+    expect(decodeTrail(null)).toEqual([]);
+  });
   test("coverage counts review, decisions and implications of direct premises", () => {
     const scenario = exploreAssumptions(model, ["A", "E"], []);
     const history = markSkipped(markViewed(EMPTY_REVIEW, "A"), "C");
     expect(reviewCoverage(model, "R1", scenario, history)).toEqual({ total: 3, reviewed: 2, decided: 1, implied: 2 });
+  });
+});
+
+describe("certified conflicts", () => {
+  test("a completed certified set stays visible until a member is withdrawn, marked kept when retained (Codex P2)", () => {
+    const core = { key: "case:1", caseId: "case", profile: "p", statementIds: ["A", "B"], resultIds: ["R"] };
+    expect(activeConflicts(new Set(["A", "B", "C"]), [core], ["case:1+collision:X"])).toEqual([{ ...core, kept: true }]);
+    expect(activeConflicts(new Set(["A", "B"]), [core], [])).toEqual([{ ...core, kept: false }]);
+    expect(activeConflicts(new Set(["A"]), [core], ["case:1"])).toEqual([]);
   });
 });
 

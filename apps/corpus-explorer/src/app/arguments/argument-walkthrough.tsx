@@ -7,9 +7,9 @@ import type { ForestTreeModel } from "@/lib/argument-forest";
 import { exploreAssumptions } from "@/lib/argument-scenarios";
 import { BELIEF_STORAGE_KEY, EMPTY_BELIEFS, readBeliefProfile, writeBeliefProfile, type BeliefProfile } from "@/lib/belief-profile";
 import {
-  alternativeRoutes, conclusionStatus, guidedQueue, markSkipped, markViewed, matchesQuery, nextPremise, personalLabel, personalState,
+  activeConflicts, alternativeRoutes, conclusionStatus, decodeTrail, encodeTrail, guidedQueue, markSkipped, markViewed, matchesQuery, nextPremise, personalLabel, personalState,
   reviewCoverage, routeStatus, sharedPremises, STANDING_EXPLANATIONS, STANDING_LABELS, supportingRoutes,
-  type PersonalState, type StatementStanding,
+  type PersonalState, type StatementStanding, type TrailStop,
 } from "@/lib/walkthrough";
 import type { WalkthroughArgument, WalkthroughCore } from "@/lib/walkthrough-data";
 import type { DeckStatement } from "@/lib/worldview-deck-data";
@@ -20,9 +20,10 @@ import styles from "./walkthrough.module.css";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const CATALOGUE_PAGE = 25;
+const FILTER_KEY = "formal-logos:walk-catalogue-filters:v1";
 type View = "guide" | "tree" | "summary";
 /** URL state: the selected argument, view, premise, and the trail of arguments the visitor came from. */
-type Place = { argument: string | null; view: View; premise: string | null; trail: string[] };
+type Place = { argument: string | null; view: View; premise: string | null; trail: TrailStop[] };
 
 function readPlace(): Place {
   const params = new URLSearchParams(window.location.search);
@@ -31,7 +32,7 @@ function readPlace(): Place {
     argument: params.get("a"),
     view: view === "tree" || view === "summary" ? view : "guide",
     premise: params.get("p"),
-    trail: (params.get("trail") ?? "").split(",").filter(Boolean),
+    trail: decodeTrail(params.get("trail")),
   };
 }
 
@@ -40,7 +41,7 @@ function placeUrl(place: Place): string {
   if (place.argument) { params.set("a", place.argument); }
   if (place.argument && place.view !== "guide") { params.set("view", place.view); }
   if (place.argument && place.premise) { params.set("p", place.premise); }
-  if (place.argument && place.trail.length) { params.set("trail", place.trail.join(",")); }
+  if (place.argument && place.trail.length) { params.set("trail", encodeTrail(place.trail)); }
   const query = params.toString();
   return `${window.location.pathname}${query ? `?${query}` : ""}`;
 }
@@ -90,6 +91,8 @@ export function ArgumentWalkthrough() {
   const [pending, setPending] = useState<Pending | null>(null);
   const [details, setDetails] = useState<Record<string, DeckStatement>>({});
   const [announcement, setAnnouncement] = useState("");
+  /** Conflict keys the visitor chose to keep (shared with the deck). */
+  const [retained, setRetained] = useState<string[]>([]);
   const returnFocus = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
@@ -124,16 +127,24 @@ export function ArgumentWalkthrough() {
         setProfile(readBeliefProfile(raw, known));
         setForeign(readBeliefProfile(raw, { has: (id: string) => !known.has(id) } as ReadonlySet<string>));
       } catch { /* memory only */ }
+      try {
+        const kept: unknown = JSON.parse(window.localStorage.getItem(RETAINED_KEY) ?? "[]");
+        setRetained(Array.isArray(kept) ? kept.filter((entry): entry is string => typeof entry === "string") : []);
+      } catch { setRetained([]); }
       setPending(null);
       setHydrated(true);
     }
     refresh();
-    const onStorage = (event: StorageEvent) => { if (event.key === BELIEF_STORAGE_KEY || event.key === null) { refresh(); } };
+    const onStorage = (event: StorageEvent) => {
+      if (event.key === BELIEF_STORAGE_KEY || event.key === RETAINED_KEY || event.key === null) { refresh(); }
+    };
     window.addEventListener("storage", onStorage);
     return () => window.removeEventListener("storage", onStorage);
   }, [core, known]);
 
   const scenario = useMemo(() => model ? exploreAssumptions(model, profile.accepted, profile.denied) : null, [model, profile]);
+  const conflicts = useMemo(() => core ? activeConflicts(new Set([...profile.accepted, ...foreign.accepted]), core.certifiedCores, retained) : [],
+    [core, foreign.accepted, profile.accepted, retained]);
   const name = useCallback((id: string) => {
     const position = index.get(id);
     return (position === undefined ? undefined : core?.names[position]) ?? details[id]?.paraphrase ?? id;
@@ -186,7 +197,9 @@ export function ArgumentWalkthrough() {
     if (keepConflict) {
       try {
         const kept = JSON.parse(window.localStorage.getItem(RETAINED_KEY) ?? "[]") as string[];
-        window.localStorage.setItem(RETAINED_KEY, JSON.stringify([...new Set([...kept, keepConflict])]));
+        const next = [...new Set([...kept, keepConflict])];
+        window.localStorage.setItem(RETAINED_KEY, JSON.stringify(next));
+        setRetained(next);
       } catch { /* memory only */ }
     }
     setPending(null);
@@ -262,10 +275,23 @@ export function ArgumentWalkthrough() {
     setPending(null);
     window.setTimeout(() => returnFocus.current?.focus(), 0);
   }, []);
+  /**
+   * After the dialog commits a change that answers the guided screen's premise,
+   * move on exactly as a clean answer would; other repairs stay in place.
+   */
+  const continueAfter = useCallback((id: string, next: BeliefProfile) => {
+    if (placeRef.current.view === "guide" && id === current && (next.accepted.includes(id) || next.denied.includes(id))) {
+      advance(id, next, history);
+    }
+  }, [advance, current, history]);
+  const resolveDialog = useCallback((id: string, next: BeliefProfile) => {
+    if (propose(id, next)) { continueAfter(id, next); }
+  }, [continueAfter, propose]);
   const keepConflicts = useCallback((entry: Pending) => {
     const keys = [...(entry.review?.cores ?? []).map((core) => core.key), ...entry.collisions.map((collision) => `collision:${collision.denied}`)];
     commit(entry.next, keys.join("+"));
-  }, [commit]);
+    continueAfter(entry.id, entry.next);
+  }, [commit, continueAfter]);
 
   if (loadError) {
     return <div className={deck.deck}><p className={styles.wrap} role="alert">The argument catalogue could not be loaded ({loadError}). Reload the page to try again.</p></div>;
@@ -274,12 +300,28 @@ export function ArgumentWalkthrough() {
     return <div className={deck.deck}><p className={styles.wrap} aria-busy="true">Loading the recorded arguments…</p></div>;
   }
 
-  const openArgument = (id: string, trail: string[] = []) => go({ argument: id, view: "guide", premise: null, trail });
+  const openArgument = (id: string, trail: TrailStop[] = []) => go({ argument: id, view: "guide", premise: null, trail });
 
   return (
     <div className={deck.deck}>
       <div className={styles.wrap}>
         <div aria-live="polite" className={styles.live} role="status">{announcement}</div>
+        {conflicts.length ? (
+          <section aria-label="Certified conflicts among your answers" className={deck.warning} role="note">
+            <p>
+              Your accepted answers include every member of {conflicts.length === 1 ? "a verified incompatible set" : `${conflicts.length} verified incompatible sets`}
+              {conflicts.every((entry) => entry.kept) ? ", which you chose to keep" : ""}. Consistency is not certified while it stays.
+            </p>
+            <ul className={styles.plain}>{conflicts.map((entry) => (
+              <li key={entry.key}>
+                <span className={deck.note}>{entry.profile} · certificate {entry.resultIds.map((id) => entry.resultLabels?.[id] ?? id).join(", ")}{entry.kept ? " · kept" : ""}</span>
+                <ul>{entry.statementIds.map((id) => (
+                  <li key={id}>{name(id)} <button className={deck.textButton} onClick={() => decide(id, "clear")} type="button">Withdraw</button></li>))}
+                </ul>
+              </li>))}
+            </ul>
+          </section>
+        ) : null}
         {!selected ? (
           <Catalogue core={core} model={model} onOpen={(id) => openArgument(id)} scenario={scenario} history={history} name={name} />
         ) : (
@@ -290,7 +332,7 @@ export function ArgumentWalkthrough() {
           />
         )}
       </div>
-      {pending ? <ConflictDialog name={name} onCancel={closeDialog} onKeep={keepConflicts} onPropose={propose} pending={pending} /> : null}
+      {pending ? <ConflictDialog name={name} onCancel={closeDialog} onKeep={keepConflicts} onPropose={resolveDialog} pending={pending} /> : null}
     </div>
   );
 }
@@ -312,9 +354,16 @@ type History = ReturnType<typeof useReviewHistory>[0];
 function Catalogue({ core, model, scenario, history, name, onOpen }: {
   core: WalkthroughCore; model: ForestTreeModel; scenario: Scenario; history: History; name: (id: string) => string; onOpen: (id: string) => void;
 }) {
-  const [query, setQuery] = useState("");
-  const [topic, setTopic] = useState("");
-  const [focusOnly, setFocusOnly] = useState(true);
+  // Filters survive opening a route and coming back (kept for the session).
+  const saved = useMemo(() => {
+    try { return JSON.parse(window.sessionStorage.getItem(FILTER_KEY) ?? "{}") as { query?: string; topic?: string; focusOnly?: boolean }; } catch { return {}; }
+  }, []);
+  const [query, setQuery] = useState(saved.query ?? "");
+  const [topic, setTopic] = useState(saved.topic ?? "");
+  const [focusOnly, setFocusOnly] = useState(saved.focusOnly ?? true);
+  useEffect(() => {
+    try { window.sessionStorage.setItem(FILTER_KEY, JSON.stringify({ query, topic, focusOnly })); } catch { /* memory only */ }
+  }, [focusOnly, query, topic]);
   const [shown, setShown] = useState(CATALOGUE_PAGE);
   const topics = useMemo(() => [...new Set(core.arguments.map((argument) => argument.topic))].sort(), [core]);
   const groups = useMemo(() => {
@@ -391,7 +440,7 @@ function ArgumentView(props: {
   argument: WalkthroughArgument; card: DeckStatement | undefined; core: WalkthroughCore; current: string | null;
   decide: (id: string, value: "accept" | "reject" | "clear") => boolean; go: (next: Partial<Place>, mode?: "push" | "replace") => void;
   history: History; model: ForestTreeModel; name: (id: string) => string; onAnswer: (value: "accept" | "reject" | "skip") => void;
-  onOpen: (id: string, trail?: string[]) => void; place: Place; premises: string[]; queue: string[]; scenario: Scenario;
+  onOpen: (id: string, trail?: TrailStop[]) => void; place: Place; premises: string[]; queue: string[]; scenario: Scenario;
   standingOf: (id: string) => StatementStanding; argumentsById: Map<string, WalkthroughArgument>;
 }) {
   const { argument, core, go, history, model, name, place, premises, scenario, standingOf, argumentsById } = props;
@@ -400,14 +449,20 @@ function ArgumentView(props: {
   const coverage = reviewCoverage(model, argument.id, scenario, history);
   const views: Array<[View, string]> = [["guide", "Guided walkthrough"], ["tree", "Premise tree"], ["summary", "Where you stand"]];
   const trailBack = place.trail.length ? place.trail[place.trail.length - 1] : null;
+  /** This place, pushed onto the trail when the visitor opens another route, so returning restores it. */
+  const here: TrailStop = { argument: argument.id, view: place.view, premise: place.view === "guide" ? props.current : place.premise };
+  const back = (position: number) => {
+    const stop = place.trail[position];
+    go({ argument: stop.argument, premise: stop.premise, view: stop.view, trail: place.trail.slice(0, position) });
+  };
 
   return (
     <article aria-labelledby="argument-title">
       <nav aria-label="Breadcrumb" className={styles.breadcrumb}>
         <button className={deck.textButton} onClick={() => go({ argument: null, premise: null, trail: [] })} type="button">Arguments</button>
-        {place.trail.map((id, position) => (
-          <span key={`${id}-${position}`}> › <button className={deck.textButton} type="button"
-            onClick={() => go({ argument: id, premise: null, view: "guide", trail: place.trail.slice(0, position) })}>{argumentsById.get(id)?.label ?? id}</button></span>
+        {place.trail.map((stop, position) => (
+          <span key={`${stop.argument}-${position}`}> › <button className={deck.textButton} type="button"
+            onClick={() => back(position)}>{argumentsById.get(stop.argument)?.label ?? stop.argument}</button></span>
         ))}
         <span aria-current="page"> › {argument.label}</span>
       </nav>
@@ -428,7 +483,7 @@ function ArgumentView(props: {
           <span className={deck.note}> Counts measure your review coverage, never truth or strength.</span>
         </p>
         {conclusion === core.focus ? <p className={deck.note}>The research view of this route, with provisional judgments and withheld-premise comparisons: <Link href="/case/god-exists">God’s existence: current case</Link>.</p> : null}
-        {trailBack ? <p><button className={deck.textButton} onClick={() => go({ argument: trailBack, premise: null, view: "guide", trail: place.trail.slice(0, -1) })} type="button">← Return to {argumentsById.get(trailBack)?.label ?? "the previous argument"}</button></p> : null}
+        {trailBack ? <p><button className={deck.textButton} onClick={() => back(place.trail.length - 1)} type="button">← Return to {argumentsById.get(trailBack.argument)?.label ?? "the previous argument"}</button></p> : null}
       </header>
 
       <div aria-label="Views" className={styles.tabs} role="tablist">
@@ -456,9 +511,9 @@ function ArgumentView(props: {
       <div id="argument-panel" role="tabpanel">
         {place.view === "guide" ? <Guided {...props} /> : null}
         {place.view === "tree" ? <PremiseTree argument={argument} core={core} history={history} model={model} name={name}
-          onOpenArgument={(id) => props.onOpen(id, [...place.trail, argument.id])}
+          onOpenArgument={(id) => props.onOpen(id, [...place.trail, here])}
           onReview={(id, route) => route && route !== argument.id
-            ? go({ argument: route, premise: id, view: "guide", trail: [...place.trail, argument.id] })
+            ? go({ argument: route, premise: id, view: "guide", trail: [...place.trail, here] })
             : go({ premise: id, view: "guide" }, "replace")}
           scenario={scenario} standingOf={standingOf} /> : null}
         {place.view === "summary" ? <Summary {...props} conclusion={conclusion} route={route} /> : null}
@@ -497,7 +552,7 @@ function Guided({ argument, card, current, decide, go, history, model, name, onA
           <div className={styles.supports}>
             <p className={deck.note}>Before answering you can explore {supports.length === 1 ? "the recorded checked route" : `the ${supports.length} recorded checked routes`} to this premise; you return here afterwards.</p>
             <ul>{supports.slice(0, 6).map((id) => (
-              <li key={id}><button className={deck.textButton} onClick={() => onOpen(id, [...place.trail, argument.id])} type="button">{argumentsById.get(id)?.label ?? id}</button>
+              <li key={id}><button className={deck.textButton} onClick={() => onOpen(id, [...place.trail, { argument: argument.id, view: "guide", premise: current }])} type="button">{argumentsById.get(id)?.label ?? id}</button>
                 {" "}<span className={deck.note}>({STANDING_LABELS[argumentsById.get(id)!.standing]})</span></li>))}
             </ul>
           </div>
@@ -594,7 +649,7 @@ function Summary({ argument, conclusion, decide, go, history, model, name, onOpe
           <p className={deck.note}>Recorded alternatives, not claimed to be independent, exhaustive or better supported. “Does not list” is a direct omission only; whether a route depends on a rejected premise through the support of its own premises is not determined here.</p>
           <ul aria-label="Other recorded routes" className={styles.plain}>{alternatives.slice(0, 12).map((entry) => (
             <li key={entry.id} className={styles.alternative}>
-              <button className={deck.textButton} onClick={() => onOpen(entry.id, [...place.trail, argument.id])} type="button">{argumentsById.get(entry.id)?.label ?? entry.id}</button>
+              <button className={deck.textButton} onClick={() => onOpen(entry.id, [...place.trail, { argument: argument.id, view: "summary", premise: null }])} type="button">{argumentsById.get(entry.id)?.label ?? entry.id}</button>
               <span className={deck.note}>
                 {" "}· {entry.status === "supported" ? "supported by your answers" : entry.status === "blocked" ? "blocked by your rejections" : "open"}
                 {entry.omits.length ? ` · does not list ${entry.omits.length === 1 ? "your rejected premise" : `${entry.omits.length} of your rejected premises`}` : ""}

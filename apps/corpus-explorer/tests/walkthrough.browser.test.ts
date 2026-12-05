@@ -176,6 +176,46 @@ test("walkthrough: skip, keyboard and button answers, review vs decision, revisi
   await context.close();
 }, 120000);
 
+test("returning from a support route restores the premise that was on screen (Codex P2)", async () => {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  const page = await context.newPage();
+  const core = await loadCore();
+  // A God-existence route with a non-first premise that a catalogued route concludes.
+  const concluded = new Set(core.arguments.map((entry) => entry.conclusion));
+  const candidates = core.arguments.filter((entry) => core.ids[entry.conclusion] === core.focus &&
+    entry.premises.slice(1).some((premise) => concluded.has(premise)));
+  const route = candidates.sort((a, b) => a.id.localeCompare(b.id))[0];
+  expect(route).toBeDefined();
+  const position = route.premises.findIndex((premise, index) => index > 0 && concluded.has(premise));
+  await page.goto(`${argumentsPage()}?a=${route.id}`);
+  await premiseReady(page);
+  await page.getByRole("list", { name: /Direct premises/ }).first().getByRole("button").nth(position).click();
+  const chosen = await eventually(() => premiseReady(page), (text) => text.length > 0);
+  await page.locator("[data-walk-card] ul button").first().click();
+  await page.getByRole("button", { name: /^← Return to/ }).click();
+  expect(await eventually(() => premiseReady(page), (text) => text === chosen)).toBe(chosen);
+  expect(new URL(page.url()).searchParams.get("a")).toBe(route.id);
+  await context.close();
+}, 90000);
+
+test.skipIf(process.env.TRUTH_CORE_REQUIRE_CONFIGURATION_REPORT !== "true")("certified conflicts stay visible until a member is withdrawn (Codex P2)", async () => {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  const page = await context.newPage();
+  const core = await loadCore();
+  const conflict = core.certifiedCores[0];
+  expect(conflict).toBeDefined();
+  await page.goto(argumentsPage());
+  await page.evaluate((ids) => localStorage.setItem("truth-core:belief-profile:v1", JSON.stringify({ version: 1, accepted: ids, denied: [] })), conflict.statementIds);
+  await page.goto(`${argumentsPage()}?a=${(await pickRoute(core)).id}`);
+  const warning = page.getByRole("note", { name: "Certified conflicts among your answers" });
+  await warning.waitFor({ timeout: 30000 });
+  await page.reload();
+  await warning.waitFor({ timeout: 30000 });
+  await warning.getByRole("button", { name: "Withdraw" }).first().click();
+  await warning.waitFor({ state: "detached" });
+  await context.close();
+}, 90000);
+
 test("premise tree: keyboard expansion, AND/OR structure, shared and cycle marks, open review", async () => {
   const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
   const core = await loadCore();
@@ -205,7 +245,7 @@ test("premise tree: keyboard expansion, AND/OR structure, shared and cycle marks
     await page.locator("#walk-proposition").waitFor({ timeout: 30000 });
     expect((await page.locator("#walk-proposition").textContent())?.startsWith(nestedName.replace(/…$/, ""))).toBe(true);
     expect(new URL(page.url()).searchParams.get("a")).not.toBe(route.id);
-    expect(new URL(page.url()).searchParams.get("trail")).toBe(route.id);
+    expect(new URL(page.url()).searchParams.get("trail")?.startsWith(`${route.id}~tree~`)).toBe(true);
     await page.goBack();
     await tree.waitFor();
   }

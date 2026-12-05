@@ -1,5 +1,6 @@
 import type { ForestTreeModel } from "./argument-forest";
 import type { AssumptionScenario } from "./argument-scenarios";
+import { activeCertifiedCores, type CertifiedBeliefCore } from "./belief-conflicts";
 
 /**
  * The argument walkthrough and premise tree (#2233): navigation and
@@ -246,10 +247,32 @@ export function nextPremise(
   model: ForestTreeModel, argumentId: string, from: string, scenario: AssumptionScenario, history: ReviewHistory,
 ): string | null {
   const premises = [...new Set(model.arguments[argumentId]?.premises ?? [])];
-  const queue = new Set(guidedQueue(model, argumentId, scenario, history));
+  const queue = guidedQueue(model, argumentId, scenario, history);
   const position = premises.indexOf(from);
   const order = [...premises.slice(position + 1), ...premises.slice(0, Math.max(position, 0))];
-  return order.find((id) => id !== from && queue.has(id)) ?? null;
+  // Keep the queue's priority: every unskipped premise before any skipped one; within each, recorded order from `from`.
+  const unskipped = new Set(queue.filter((id) => !history.skipped.includes(id)));
+  const skipped = new Set(queue.filter((id) => history.skipped.includes(id)));
+  return order.find((id) => id !== from && unskipped.has(id)) ?? order.find((id) => id !== from && skipped.has(id)) ?? null;
+}
+
+/**
+ * One step of the walkthrough's trail: where the visitor was when they opened
+ * another route (argument, view and the premise on screen), so returning
+ * restores that place, not only the argument.
+ */
+export type TrailStop = { argument: string; view: "guide" | "tree" | "summary"; premise: string | null };
+
+/** URL form `ARGUMENT~VIEW~PREMISE` (ids are uuids, so `~` and `,` never occur in them). */
+export function encodeTrail(trail: readonly TrailStop[]): string {
+  return trail.map((stop) => [stop.argument, stop.view, stop.premise ?? ""].join("~")).join(",");
+}
+
+export function decodeTrail(raw: string | null): TrailStop[] {
+  return (raw ?? "").split(",").filter(Boolean).map((entry) => {
+    const [argument, view, premise] = entry.split("~");
+    return { argument, view: view === "tree" || view === "summary" ? view : "guide", premise: premise || null };
+  });
 }
 
 /** Review coverage of an argument's direct premises: counts of coverage, never of truth or strength. */
@@ -300,4 +323,17 @@ export function topicOf(solutionModule: string | undefined): string {
   const parts = solutionModule.split(".");
   const index = parts[1] === "Results" ? 2 : 1;
   return parts[index] ?? "Other";
+}
+
+/**
+ * Certified incompatible sets the visitor's explicit accepts currently
+ * complete (all members accepted, on any page), with whether the visitor chose
+ * to keep it here or in the deck (`kept`: its key is among the retained keys).
+ * Shown as a standing warning until a member is withdrawn (Codex P2, #2379).
+ */
+export function activeConflicts(
+  accepted: ReadonlySet<string>, cores: readonly CertifiedBeliefCore[], retained: readonly string[],
+): Array<CertifiedBeliefCore & { kept: boolean }> {
+  const keys = new Set(retained.flatMap((entry) => entry.split("+")));
+  return activeCertifiedCores(accepted, cores).map((core) => ({ ...core, kept: keys.has(core.key) }));
 }
