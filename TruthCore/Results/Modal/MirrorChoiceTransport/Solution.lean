@@ -78,7 +78,12 @@ theorem sameLocalInputs (omits : Bool) :
       ((frame omits).choice () ()).r (here omits .source) k → p k := by
     rintro ⟨k, _⟩ hk
     change 0 = classify omits k at hk
-    cases k <;> cases omits <;> simp_all [classify, p]
+    cases k with
+    | source => rfl
+    | target => cases hk
+    | otherSource => cases hk
+    | otherTarget => cases hk
+    | extra => cases omits <;> cases hk
   refine ⟨?_, ⟨here omits .source, trivial, sourceOnly⟩, ?_, ?_,
     ⟨here omits .target, trivial, rfl⟩⟩
   · rintro ⟨k, _⟩
@@ -94,24 +99,27 @@ theorem sameLocalInputs (omits : Bool) :
 theorem goodLocal : CellBack () (swap false) (here false .source) (here false .target) := by
   rintro ⟨j, _⟩ hj
   change 1 = classify false j at hj
-  cases j <;> simp [classify] at hj
-  exact ⟨here false .source, rfl, rfl⟩
-
-theorem badLocalWhenMoved :
-    ¬ CellBack () (swap true) (here true .source) (here true .target) := by
-  intro back
-  obtain ⟨⟨k, _⟩, hk, hs⟩ := back (here true .extra) rfl
-  change 0 = classify true k at hk
-  cases k <;> simp [classify] at hk
-  cases hs
+  cases j with
+  | source => cases hj
+  | target => exact ⟨here false .source, rfl, rfl⟩
+  | otherSource => cases hj
+  | otherTarget => cases hj
+  | extra => cases hj
 
 theorem goodLocalStillNotGlobal :
     ¬ CellBack () (swap false) (here false .otherSource) (here false .otherTarget) := by
   intro back
   obtain ⟨⟨k, _⟩, hk, hs⟩ := back (here false .extra) rfl
   change 2 = classify false k at hk
-  cases k <;> simp [classify] at hk
-  cases hs
+  cases k with
+  | source => cases hk
+  | target => cases hk
+  | otherSource =>
+    have impossible := congrArg Subtype.val hs
+    change Hist.otherTarget = Hist.extra at impossible
+    cases impossible
+  | otherTarget => cases hk
+  | extra => cases hk
 
 theorem goodGuarantee : CanEnsure (historical (frame false) ()) ()
     (here false .source) q := by
