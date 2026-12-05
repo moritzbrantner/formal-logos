@@ -26,5 +26,24 @@
       "model": "gpt-6",
       "date": "2026-12-05"
     }
-  ]
+  ],
+  "current_assessment": {
+    "date": "2026-12-05",
+    "statement_ids": [
+      "567a23d5-160c-425e-98f2-e22c11a69637",
+      "f243decd-163b-4cab-a78d-827ab973f19f",
+      "cc0a4135-e729-4a79-97de-55eac09d0225",
+      "e137bfa9-c51b-4051-8ba9-15696edf1558",
+      "98435460-20f9-4aae-bee4-fcda2dd6e191"
+    ],
+    "scope": "Transport of an available guaranteeing choice for a fixed MIRROR_2 outcome description and its application to productive outcome power.",
+    "assessment": "Local backward coverage and availability determine uniform preservation of a guarantee under the fixed outcome map. The two matched assignments allow the target outcome and differ on guaranteed choice. The powers route is conditionally supported at the covariance node. Its metaphysical application remains underdetermined at the source guarantee, local coverage and same-source productive interpretation.",
+    "next_test": "Identify a fixed producer and actual history, and justify the availability and full target-cell coverage of a matching alternative operation. Distinguish an operation securing the target description from one that can lead to it. Then establish productive initiation by the same being in those representations.",
+    "note": "docs/notes/simplicity-collapse-555.md#transporting-an-available-choice-2026-12-05-2145-lane-m",
+    "reviewed_revision": "ab252d0e07c1aa6fb0478c25fa9b681f1510271d",
+    "review": "unreviewed",
+    "publication": "unpublished",
+    "evidence": "Draft branch research/2145-mirror-choice-transport. See 3ca0e295 and 5cca0a4d, whose scopes are conditional implication and matched choice assignments.",
+    "supersedes": "None. The comparison answers the guarantee-transport part of 567a23d5. The earlier assessment of real CPT covariance and bearer exclusion remains open."
+  }
 }
