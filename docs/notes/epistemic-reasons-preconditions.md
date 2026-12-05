@@ -2245,8 +2245,9 @@ explanation of each actual contingent truth, including failure of actual
 coverage in `modalGap` despite weak coverage at the same world.
 The root frontier reports `608a262d` as conditionally derived from the bare
 projection `0879cb85` and the stated propositional premise `5a07cebc`.
-Both premises remain open. The separate BX1 and BX2 requirements of the B2
-consumer still apply.
+Both premises remain open. The original B2 route `a8823bd2` still needs BX1
+and BX2. The alternate route `204098e1` still needs external-reason
+availability `6bac95a7` and BX2.
 
 **Comparative warrant.** A fact that obtains and could have failed supplies a
 reason to ask why it obtains. Dasgupta makes this point for the contrapositive

@@ -4,10 +4,9 @@
   "paraphrase": "At the selected world w, every proposition in the #755 arena true at w and false at some accessible world has some proposition admitted at w as its explanation. This is the actual contingent-proposition scope discussed in Pruss, Leibnizian Cosmological Arguments §§2.1 and 2.3.2.3, modeled with a supplied explanation relation. The principle makes no demand on necessary propositions. It does not merely require an explanation at some accessible world, or assert the separate necessity of this coverage. Explanatory adequacy depends on the interpretation of the supplied relation.",
   "lean_declaration": "TruthCore.Explanation.PSRStrength.ContingentPSR",
   "definition_ids": [
+    "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3",
     "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
-    "566c9d5f-0cd9-5c6b-87f2-855956d9d35f",
-    "179d4557-bda1-59c4-938a-b91e9974a27f",
-    "a878fe4c-1350-570d-978a-605fe8bad913"
+    "179d4557-bda1-59c4-938a-b91e9974a27f"
   ],
   "disambiguation_ids": [
     "f9e260b1-c206-5d41-a054-fac13cf68e67",

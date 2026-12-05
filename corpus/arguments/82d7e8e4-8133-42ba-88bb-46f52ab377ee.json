@@ -12,14 +12,13 @@
   "meaning": "Fix a being contingent at w. The truth directions in the projection make its existence proposition true at w and false at the same accessible absence world. The contingent-proposition PSR gives an explanation of that proposition at w. The projection premise transfers existence of an explanation into existence of a token for the same being at w. The token model inherits the arena ontology directly.",
   "definition_ids": [
     "1cd46e06-dbd0-4e84-9b69-a5f08dce62a2",
+    "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3",
     "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
     "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
     "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
-    "a878fe4c-1350-570d-978a-605fe8bad913",
     "179d4557-bda1-59c4-938a-b91e9974a27f",
-    "566c9d5f-0cd9-5c6b-87f2-855956d9d35f",
     "e7302a28-f9fc-4961-811f-bf58bd86c28d"
   ],
   "disambiguation_ids": [

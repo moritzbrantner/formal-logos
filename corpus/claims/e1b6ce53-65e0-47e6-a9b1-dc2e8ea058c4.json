@@ -8,8 +8,8 @@
   "interpretation": "This records the restricted formulation presented in §2.1; the later defense in the already-pinned §2.3.2.3 explicitly adopts contingent-proposition scope without demanding the best kind of explanation. The selected-world formulation instantiates the scope at one world and interprets the arena relation as explanation there. The text does not state the analyst ontology, accessibility relation or existence-token projection. The distinct rationale for restricting scope in §2.1 is limited understanding of what explains necessary truths, illustrated by the need to identify an explanatory proof and appropriate starting axioms. The section considers replies for explanations of necessary truths.",
   "status": "formalized",
   "definition_ids": [
+    "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3",
     "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
-    "566c9d5f-0cd9-5c6b-87f2-855956d9d35f",
     "179d4557-bda1-59c4-938a-b91e9974a27f"
   ],
   "disambiguation_ids": [

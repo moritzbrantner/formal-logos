@@ -7,7 +7,7 @@ results = "TruthCore.Results.Explanation.ContingentPSRProjection"
 id = "Every contingently true proposition at w has an explanation there"
 lean = "TruthCore.Explanation.PSRStrength.ContingentPSR"
 paraphrase = "At the selected world w, every proposition in the #755 arena true at w and false at some accessible world has some proposition admitted at w as its explanation. This is the actual contingent-proposition scope discussed in Pruss, Leibnizian Cosmological Arguments §§2.1 and 2.3.2.3, modeled with a supplied explanation relation. The principle makes no demand on necessary propositions. It does not merely require an explanation at some accessible world, or assert the separate necessity of this coverage. Explanatory adequacy depends on the interpretation of the supplied relation."
-definitions = ["DEF-PSR-STRENGTH-ARENA", "DEF-PSR-STRENGTH-SCOPE", "DEF-PSR-STRENGTH-REASON", "DEF-PSR-STRENGTH-MODAL"]
+definitions = ["2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3", "DEF-PSR-STRENGTH-ARENA", "DEF-PSR-STRENGTH-REASON"]
 disambiguations = ["DISAMB-PSR-REASON-NECESSITATING", "DISAMB-REASON-EPISTEMIC-ONTIC"]
 
 [[statement]]
