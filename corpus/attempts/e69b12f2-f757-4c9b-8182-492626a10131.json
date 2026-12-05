@@ -16,7 +16,9 @@
   "evidence": [
     "03f859ed-dcae-4a5b-a8d5-7de42c7b4fb0",
     "5f15af72-34fb-4b84-9839-c9eeb0a05286",
-    "8d5ad56a-8a75-476b-9cf0-c316284a78ad"
+    "8d5ad56a-8a75-476b-9cf0-c316284a78ad",
+    "PR-2388",
+    "PR-2391"
   ],
   "workers": [
     {
@@ -29,6 +31,13 @@
       "role": "repair",
       "provider": "codex",
       "model": "gpt-6",
+      "date": "2026-12-05"
+    },
+    {
+      "role": "repair",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
       "date": "2026-12-05"
     }
   ],
