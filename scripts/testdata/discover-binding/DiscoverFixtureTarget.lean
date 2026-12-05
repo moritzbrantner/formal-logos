@@ -239,6 +239,7 @@ structure Sig where
   Being : Type
   IsGod : Being → Prop
   Rose : Being → Prop
+  Creed : Prop
 
 /-- Uses `σ` through the carrier `Being` and the field `IsGod`. -/
 def AboutGod (σ : Sig) : Prop := ∃ g : σ.Being, σ.IsGod g

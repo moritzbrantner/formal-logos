@@ -178,14 +178,15 @@ where
     | _ => pure ()
 
 /-- For a projection function of a local structure: the structure, and whether
-the field is a carrier (its type a sort, `Being : Type`). -/
+the field is a carrier (its type a sort of data, `Being : Type`). A
+proposition-valued field (`creed : Prop`) is content, not a carrier. -/
 def projectionOf (env : Environment) (package : Name) (decl : Name) : Option (Name × Bool) := do
   let info ← env.getProjectionFnInfo? decl
   let s := info.ctorName.getPrefix
   guard (isLocal env package s)
   let c ← env.find? decl
   let carrier := match dropForalls (info.numParams + 1) c.type with
-    | .sort _ => true
+    | .sort u => !u.isZero
     | _ => false
   return (s, carrier)
 
