@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Modal.MirrorChoiceTransport.Challenge",
+  "solution_module": "TruthCore.Results.Modal.MirrorChoiceTransport.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Modal.MirrorChoiceTransport.transportBoundary"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

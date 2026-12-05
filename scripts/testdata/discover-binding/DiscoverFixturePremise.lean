@@ -70,4 +70,10 @@ def CeilStep (B : Type) (R : B → B → Prop) (Q : B → Prop) : Prop := ∀ x,
 /-- Whatever is `R` is `Q` (the premise of the conjunctive-bridge fixture). -/
 def ConjRule (B : Type) (R Q : B → Prop) : Prop := ∀ g, R g → Q g
 
+def ReversePremise (R : Bool → Prop) : Prop := R true ∧ R false
+
+def ReverseExtra (R : Bool → Prop) : Prop := ∃ b, R b
+
+def ReverseDependent (R : Bool → Prop) (_h : R true) : Prop := R false
+
 end TruthCore.DiscoverFixturePremise

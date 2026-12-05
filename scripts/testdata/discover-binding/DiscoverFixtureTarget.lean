@@ -244,4 +244,15 @@ structure Sig where
 /-- Uses `σ` through the carrier `Being` and the field `IsGod`. -/
 def AboutGod (σ : Sig) : Prop := ∃ g : σ.Being, σ.IsGod g
 
+structure FixedSig where
+  IsGod : Bool → Prop
+  Rose : Bool → Prop
+  ByMode : Bool → Bool → Prop
+
+def ReverseTarget (σ : FixedSig) : Prop := ∃ b, σ.IsGod b
+
+def ReverseAmbiguous (σ τ : FixedSig) : Prop := (∃ b, σ.IsGod b) ∨ (∃ b, τ.IsGod b)
+
+def ReverseApplied (σ : FixedSig) : Prop := ∃ b, σ.ByMode true b
+
 end TruthCore.DiscoverFixtureTarget
