@@ -1320,8 +1320,11 @@ impl<'a> SenseCheck<'a> {
     /// at `root` (#2212), as `truth check` judges mixing.
     pub fn new(root: &Path, corpus: &'a Corpus) -> Result<Self, String> {
         let disambiguations = corpus.entries("disambiguations");
-        let (index, _) = senses::sense_index(disambiguations.iter().copied())?
-            .with_inclusions(root, &disambiguations)?;
+        let (index, _) = senses::sense_index(disambiguations.iter().copied())?.with_inclusions(
+            root,
+            &disambiguations,
+            &corpus.entries("statements"),
+        )?;
         let statements = corpus
             .records_by_id("statements")
             .map(|(id, r)| (id, &r.fields))

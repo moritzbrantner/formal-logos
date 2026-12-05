@@ -19,8 +19,9 @@
 //! `truth check` reads the file offline ([`load`]). An entry is stale when the
 //! exporter, the toolchain or the Lake manifest changed, or when the source
 //! text of a declaration it unfolded changed; `truth check` then fails and
-//! names it. How the checker uses the data is in
-//! `senses::argument_term_senses`.
+//! names it. Absence from the filtered reach lists is evidence only when the
+//! exported candidates match the current corpus. How the checker uses the
+//! data is in `senses::argument_term_senses`.
 
 use crate::{Record as Entry, sha256::sha256_hex};
 use serde_json::{Value, json};
@@ -61,20 +62,27 @@ pub struct Inclusion {
 
 /// The sense constants a statement declaration states and reaches, among
 /// the sense declarations the statement links.
-#[derive(Clone, Debug, PartialEq)]
+#[derive(Clone, Debug, PartialEq, serde::Deserialize, serde::Serialize)]
 pub struct RecordReach {
+    /// Sorted sense declarations selected by `candidate_records`. Older
+    /// exports do not attest which candidates they looked for.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub candidates: Option<Vec<String>>,
     /// Reached with unfolding stopped at sense constants.
     pub direct: Vec<String>,
     /// The same, outside negative positions.
     pub positive: Vec<String>,
     /// Reached at all: `direct` together with every sense constant the
     /// values of those reach when unfolded transitively (binder types and
-    /// negative positions included). The used-sense rule reads it.
-    pub reached: Vec<String>,
+    /// negative positions included). The used-sense rule reads it. Absent in
+    /// schema 2.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub reached: Option<Vec<String>>,
     /// The explicit binders of the declaration's type whose type ends in
     /// `Prop`: free predicate parameters. Untagged, they keep every linked
-    /// sense used (the reading is unknown).
-    pub binders: Vec<String>,
+    /// sense used (the reading is unknown). Absent in schema 2.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub binders: Option<Vec<String>>,
     pub unfolded: Vec<String>,
 }
 
@@ -461,13 +469,16 @@ pub fn build(
         records.insert(
             name.to_owned(),
             RecordReach {
+                candidates: Some(linked.iter().map(|name| (*name).to_owned()).collect()),
                 direct: keep("direct"),
                 positive: keep("positive"),
-                reached: reached
-                    .into_iter()
-                    .filter(|sense| linked.contains(sense.as_str()))
-                    .collect(),
-                binders: strings(item, "binders"),
+                reached: Some(
+                    reached
+                        .into_iter()
+                        .filter(|sense| linked.contains(sense.as_str()))
+                        .collect(),
+                ),
+                binders: Some(strings(item, "binders")),
                 unfolded: unfolded.into_iter().collect(),
             },
         );
@@ -540,13 +551,7 @@ pub fn render(data: &Data) -> String {
         |i| json!({"reaches": i.reaches, "unfolded": i.unfolded}),
         false,
     );
-    section(
-        &mut out,
-        "records",
-        &data.records,
-        |r| json!({"direct": r.direct, "positive": r.positive, "reached": r.reached, "binders": r.binders, "unfolded": r.unfolded}),
-        false,
-    );
+    section(&mut out, "records", &data.records, |r| json!(r), false);
     section(
         &mut out,
         "spans",
@@ -600,13 +605,8 @@ pub fn parse(source: &str) -> Result<Data, String> {
     for (name, entry) in object("records")? {
         data.records.insert(
             name.clone(),
-            RecordReach {
-                direct: list(name, entry, "direct")?,
-                positive: list(name, entry, "positive")?,
-                reached: list(name, entry, "reached")?,
-                binders: list(name, entry, "binders")?,
-                unfolded: list(name, entry, "unfolded")?,
-            },
+            serde::Deserialize::deserialize(entry)
+                .map_err(|error| format!("{FILE}: {name}: {error}"))?,
         );
     }
     for (name, entry) in object("spans")? {
@@ -669,6 +669,8 @@ impl std::fmt::Display for Stale {
 /// among those it links.
 #[derive(Clone, Debug, Default, PartialEq)]
 pub struct Reach {
+    /// Verified candidates. Empty when coverage is missing or has changed.
+    pub coverage: HashSet<String>,
     pub direct: HashSet<String>,
     pub positive: HashSet<String>,
     pub reached: HashSet<String>,
@@ -752,9 +754,13 @@ pub fn stale(root: &Path, data: &Data) -> Vec<Stale> {
     out
 }
 
-/// The fresh data of the committed file, as sense-uuid edges and record
-/// reaches.
-pub fn load(root: &Path, disambiguations: &[&Entry]) -> Result<Loaded, String> {
+/// The source-fresh data of the committed file, with coverage checked against
+/// the supplied corpus. The inclusion edges do not depend on statement links.
+pub fn load(
+    root: &Path,
+    disambiguations: &[&Entry],
+    statements: &[&Entry],
+) -> Result<Loaded, String> {
     let Some(data) = read(root)? else {
         return Ok(Loaded::default());
     };
@@ -763,19 +769,50 @@ pub fn load(root: &Path, disambiguations: &[&Entry]) -> Result<Loaded, String> {
         ..Loaded::default()
     };
     let stale: HashSet<String> = loaded.stale.iter().map(|s| s.entry.clone()).collect();
+    let candidates = candidate_records(disambiguations, statements);
     for (name, record) in &data.records {
-        if !stale.contains(name) {
-            loaded.records.insert(
-                name.clone(),
-                Reach {
-                    direct: record.direct.iter().cloned().collect(),
-                    positive: record.positive.iter().cloned().collect(),
-                    reached: record.reached.iter().cloned().collect(),
-                    binders: record.binders.iter().cloned().collect(),
-                    unfolded: record.unfolded.iter().cloned().collect(),
-                },
-            );
+        if stale.contains(name) {
+            continue;
         }
+        let coverage = candidates
+            .get(name.as_str())
+            .filter(|current| {
+                record.reached.is_some()
+                    && record.binders.is_some()
+                    && record.candidates.as_ref().is_some_and(|exported| {
+                        current
+                            .iter()
+                            .copied()
+                            .eq(exported.iter().map(String::as_str))
+                    })
+            })
+            .into_iter()
+            .flatten()
+            .map(|&name| name.to_owned())
+            .collect();
+        loaded.records.insert(
+            name.clone(),
+            Reach {
+                coverage,
+                direct: record.direct.iter().cloned().collect(),
+                positive: record.positive.iter().cloned().collect(),
+                reached: record
+                    .reached
+                    .as_deref()
+                    .unwrap_or_default()
+                    .iter()
+                    .cloned()
+                    .collect(),
+                binders: record
+                    .binders
+                    .as_deref()
+                    .unwrap_or_default()
+                    .iter()
+                    .cloned()
+                    .collect(),
+                unfolded: record.unfolded.iter().cloned().collect(),
+            },
+        );
     }
     for disambiguation in disambiguations {
         let entries: Vec<(&str, &str)> = senses(disambiguation)
@@ -851,10 +888,11 @@ mod tests {
         data.records.insert(
             "N.stmt".into(),
             RecordReach {
+                candidates: Some(vec!["N.strong".into(), "N.weak".into()]),
                 direct: vec!["N.strong".into()],
                 positive: vec![],
-                reached: vec!["N.strong".into(), "N.weak".into()],
-                binders: vec!["R".into()],
+                reached: Some(vec!["N.strong".into(), "N.weak".into()]),
+                binders: Some(vec!["R".into()]),
                 unfolded: vec!["N.stmt".into()],
             },
         );

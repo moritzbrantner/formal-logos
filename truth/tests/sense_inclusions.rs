@@ -315,6 +315,82 @@ fn a_stronger_sense_under_a_negation_includes_nothing() {
 }
 
 #[test]
+fn a_newly_linked_sense_stays_used_before_regeneration() {
+    // The type directly states both senses, but the original export only
+    // looked for T_1. Adding T_3 changes the corpus without changing Lean.
+    let fixture = fixture("new-link", ("stmtBoth", WEAKER), ("stmtWeak", WEAKER), true);
+    passes(&fixture.0);
+    let mut statement = read(&fixture.0, STMT_A);
+    statement["definition_ids"] = json!(BOTH);
+    write(&fixture.0, STMT_A, &statement);
+    let checked = run(&fixture.0, &["check"]);
+
+    // Triage reads allowlisted arguments, so register this mixing after
+    // running check without an allowlist exception.
+    let mut allowlist = read(&fixture.0, truth::senses::ALLOWLIST);
+    allowlist["arguments"][ARGUMENT_ID] = json!({"T": [SENSE_1, SENSE_3]});
+    write(&fixture.0, truth::senses::ALLOWLIST, &allowlist);
+    let triaged = run(
+        &fixture.0,
+        &["--json", "senses", "triage", "--argument", ARGUMENT_ID],
+    );
+    let stderr = String::from_utf8_lossy(&checked.stderr);
+    assert!(
+        triaged.status.success(),
+        "{}",
+        String::from_utf8_lossy(&triaged.stderr)
+    );
+    let output: Value = serde_json::from_slice(&triaged.stdout).unwrap();
+    let proposal = &output["entries"][0];
+    assert_eq!(proposal["argument_id"], ARGUMENT_ID);
+    assert!(
+        !checked.status.success()
+            && stderr.contains(MIXING)
+            && proposal["evidence"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .all(|evidence| { !evidence.as_str().unwrap().starts_with("over-link:") }),
+        "check: {stderr}\ntriage: {proposal}"
+    );
+
+    record_inclusions(&fixture.0);
+    let generated = fs::read(fixture.0.join(inclusions::FILE)).unwrap();
+    statement["definition_ids"]
+        .as_array_mut()
+        .unwrap()
+        .reverse();
+    write(&fixture.0, STMT_A, &statement);
+    record_inclusions(&fixture.0);
+    assert_eq!(
+        fs::read(fixture.0.join(inclusions::FILE)).unwrap(),
+        generated
+    );
+}
+
+#[test]
+fn a_legacy_export_keeps_links_and_preserves_inclusion_edges() {
+    let fixture = fixture("legacy-coverage", STRONG, STRONG_D, true);
+    passes(&fixture.0);
+
+    let mut export = read(&fixture.0, inclusions::FILE);
+    for record in export["records"].as_object_mut().unwrap().values_mut() {
+        record.as_object_mut().unwrap().remove("candidates");
+    }
+    write(&fixture.0, inclusions::FILE, &export);
+    fails_with(&fixture.0, MIXING);
+    let corpus = truth::Corpus::load(&fixture.0).unwrap();
+    let loaded = inclusions::load(
+        &fixture.0,
+        &corpus.entries("disambiguations"),
+        &corpus.entries("statements"),
+    )
+    .unwrap();
+    assert!(loaded.stale.is_empty());
+    assert!(loaded.edges.contains(&(SENSE_3.into(), SENSE_1.into())));
+}
+
+#[test]
 fn a_stale_entry_fails_check_and_names_the_fix() {
     let edited = fixture("stale", STRONG, STRONG_D, true);
     let solution = edited.0.join(SOLUTION);
