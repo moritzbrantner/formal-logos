@@ -2199,3 +2199,115 @@ analysis), so that it no longer coincides with rule 1 by stipulation; research
 each rule's warrant from sources; add infinite or plural foundations once an
 arena can represent them.
 [Research attempt](../../corpus/attempts/f6d2c154-734b-4943-92cc-0f41aac86ebd.json).
+
+## Warrant for the contingent-only stopping rule (#2315, 2026-12-05)
+
+The earlier [three-rule comparison](#foundations-compared-under-three-stopping-rules-2315-slice-2-2026-12-02)
+ranked the necessary stops above the brute stop when the rule exempts
+necessary posits. It left the foundations without a rule-independent ranking.
+The robust advantage over declining in the tested arena hinged on granting
+the intrinsic criterion to necessary foundations. This slice addresses
+the contingent-only scope and its connection to the local existence premise
+[`608a262d`](../../corpus/statements/608a262d-08fe-4dfd-9413-67e2ecf35b84.json)
+of the PSR/BX1/BX2 route to B2.
+
+**Pruss's restriction.** The new pinned §2.1, read with the already-pinned
+§2.3.2.2–3, gives the restricted scope as every contingently true proposition.
+Pruss's reason for limiting scope is uncertainty about explaining necessary
+truths. For example, explaining the Pythagorean theorem raises the further
+questions of which proof explains it and which axioms are appropriate.
+He considers necessity itself, self-explanation, and particular kinds of
+explanation of necessary truths as live responses. He notes that both scopes
+lack a general account of how their truths are explained. In §2.3.2.3 his defended
+principle requires an actual explanation of each contingent proposition and
+allows an explanation short of the best kind. In §2.3.2.2 he argues that a
+non-entailing reason can qualify as a good-enough actual explanation. He
+accepts the separate condition in §2.3.2.1 (14) that the explaining proposition
+be true. The projection below uses `ContingentPSR` to check admitted coverage.
+Factivity and independent explanatory adequacy are further conditions on
+interpreting the admitted reasons. The #755 possibility-of-explanation
+formulation allows an explanation at an accessible world and leaves actual
+coverage open. [Pruss passages](../../corpus/passages/pruss-leibnizian-cosmological-arguments.json).
+
+**Formal scope.** Result [`71a2f1ba`](../../corpus/results/71a2f1ba-6c87-489d-b98e-f17b54fc61b8.json)
+uses `ContingentPSR A w` and `ExistenceProjectionAt A tokens w` to give
+`NoBruteContingentExistenceAt ⟨A.ontic, tokens⟩ w`. The projection preserves
+the existence fact's truth at `w` and its falsity at the same accessible absence
+world. It also requires a token for the same being at `w` if its existence
+proposition is explained there. `ofModel` in #755 embeds already-admitted tokens
+as fact reasons in a special arena. It does not interpret the independent token
+relation of an arbitrary arena. In result
+[`232c9b20`](../../corpus/results/232c9b20-be09-491c-b454-b7425fb6a87e.json),
+`ground false` has coherent existence labels and actual explanations of all
+contingents at every world. With the arena, the ontology, the evaluation world
+and the contingent bearer fixed, the empty token assignment fails the bridge
+and `608a262d`. The specified token for that bearer at that world meets both.
+This tests non-entailment with the separate formal relation left free. Neither
+assignment assesses actual explanatory adequacy. #755's `StrengthMap` already
+separates local actual scope, coverage at every accessible world and possible
+explanation of each actual contingent truth, including failure of actual
+coverage in `modalGap` despite weak coverage at the same world.
+The root frontier reports `608a262d` as conditionally derived from the bare
+projection `0879cb85` and the stated propositional premise `5a07cebc`.
+Both premises remain open. The original B2 route `a8823bd2` still needs BX1
+and BX2. The alternate route `204098e1` still needs external-reason
+availability `6bac95a7` and BX2.
+
+**Comparative warrant.** A fact that obtains and could have failed supplies a
+reason to ask why it obtains. Dasgupta makes this point for the contrapositive
+of autonomy implying necessity, in an argument about grounding, and also puts
+an independent necessitation premise to work. Raising the question gives
+defeasible warrant for inquiry. Universal existence of an answer and the claim
+that necessary existence already satisfies the demand need further warrant.
+Leibniz proposes analysis for necessary truths and renewed explanation for
+contingent detail, with a reason outside the series and an intrinsic reason
+for the necessary being. These are positive commitments
+beyond narrowing the demand. Della Rocca presses for a principled boundary when
+one accepts some explicability arguments, while leaving open whether a
+legitimate line can be drawn. [Dasgupta §6, pp.392–393](../../corpus/passages/dasgupta-metaphysical-rationalism.json),
+[Leibniz §§32–45](../../corpus/claims/leibniz-fact-reason-demand.json),
+[Della Rocca pp.11–13](../../corpus/claims/della-rocca-psr-dialectical-warrant.json).
+
+At the common explanandum of a specific foundation's actual existence, compare
+the strength of the explanations on both sides. A brute foundation can offer
+positive downstream explanations with stable initial facts and laws and leave
+its own existential actuality primitive. Oppy's natural causal history and
+fixed-initial-history proposal illustrate how a rival can explain downstream
+occurrences by laws and earlier conditions. His modal proposal puts the relevant
+absence world in question. Sharing initial history leaves open the numerical
+identity of a particular bearer across metaphysical possibilities and the reason
+for its actual existence. In §VII Oppy treats ontological necessities as
+theoretical primitives and limits his comparison of the cost of a necessary
+initial singularity with a necessary god to general causal considerations.
+The simulated brute stop in #2331 is contingent. A proponent of a necessary personal or impersonal bearer still needs
+warrant for that bearer's necessity and for any claimed intrinsic explanation.
+The own-criterion rule checks whether each posit meets its account's
+declared stopping criterion. The criterion that a terminal fact has no admitted reason will accept a brute
+terminal without showing that terminality merits exemption.
+[Oppy §§I–II, VI–VII](../../corpus/passages/oppy-universe-no-cause.json),
+[fixed-history identity analysis](fixed-initial-history-535.md#oppys-modal-readings-in-the-pinned-chapter).
+
+**Provisional judgment.** Contingency gives a defensible, symmetric reason to
+open a contrastive question wherever the relevant alternative has warrant.
+The source comparison strengthens the methodological case for limiting the
+initial demand to contingents. It provides limited warrant for a universal
+actual-explanation requirement and leaves the comparative adequacy of the stops
+open. Pruss's reason for restricting scope and Leibniz's positive claim of
+intrinsic explanation are different supports. Neither establishes that
+`intrinsicOnly` should exempt the required bearer or that the contingent-only
+profile gives a rule-independent advantage. The pro tanto bridge `4ec6dd89`
+still needs relevant criteria, available accounts and a mapping from comparative
+preference to epistemic reason. Overall rankings also depend on how fully the
+comparison covers relevant criteria and whether any countervailing reason
+changes the verdict.
+
+**Next test.** Fix one proposed initial bearer and its existence proposition,
+then seek a warranted fact-explanation of its actual obtaining and check for
+a separately interpreted token or complete intrinsic ground for that same
+occurrence without presupposing it. Apply the same adequacy standard to the
+impersonal and personal candidates. For a law-governed proposal that stops
+at a primitive initial state, keep its downstream successes and test whether
+its fixed-history accessibility has independent warrant for the same bearer.
+A local success calibrates the new projection. The general warrant question
+then turns on what justifies extending the scope to the remaining actual
+contingent bearers. [Research attempt](../../corpus/attempts/f41246c3-829a-4a0e-b1e3-d56f93184ab9.json).

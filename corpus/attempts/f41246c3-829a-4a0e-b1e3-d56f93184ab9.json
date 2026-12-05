@@ -1,0 +1,49 @@
+{
+  "id": "f41246c3-829a-4a0e-b1e3-d56f93184ab9",
+  "label": "Pruss’s restricted PSR and the local existence-token projection (#2315)",
+  "statement_ids": [
+    "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+    "5a07cebc-9d3a-438c-8a32-940e9f4e2502",
+    "0879cb85-4cc2-4778-982c-e379f665e3f8"
+  ],
+  "date": "2026-12-05",
+  "kind": "reading",
+  "outcome": "succeeded",
+  "summary": "Pinned and read Pruss §2.1 with existing §2.3.2. Pruss gives a reason to restrict the principle to contingent truths, namely uncertainty about which explanations of necessary truths are available, and considers replies concerning necessary explanation. The actual propositional coverage reading is distinct from possible explanatory coverage, scope at every accessible world, and explanatory quality. The new conditional result projects actual contingent-fact coverage to the local contingent-existence token PSR through explicit truth and token-transfer conditions, keeping the ontology unchanged. On the existing coherent ground false arena, varying only the token relation separates coverage of contingent fact explanations at every world from the local token PSR, and gives a nonvacuous application of the projection. Comparative warrant for a particular necessary or brute stopping point remains open.",
+  "blocker": "A fixed metaphysical application needs an independently interpreted existence proposition and an explanation of the same being’s actual existence that supplies a token in the intended relation. Contingency motivates a question but supplies neither an actual answer nor a sufficient basis for exempting a purported necessary foundation from every explanatory demand.",
+  "evidence": [
+    "e1b6ce53-65e0-47e6-a9b1-dc2e8ea058c4",
+    "daf2023b-ae36-55a2-a995-b0e1585349cf",
+    "71a2f1ba-6c87-489d-b98e-f17b54fc61b8",
+    "232c9b20-be09-491c-b454-b7425fb6a87e",
+    "931e179d-6008-44f5-bc1b-77b16088aa81",
+    "0e1bffc2-b521-52f0-9926-2c227d94dc57",
+    "c5de6a2a-9b29-56ed-87d2-8160e7fa390e",
+    "b7cc3a90-8449-55ce-b864-73ee700ea35f"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "date": "2026-12-05"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-12-05",
+    "statement_ids": [
+      "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+      "5a07cebc-9d3a-438c-8a32-940e9f4e2502",
+      "0879cb85-4cc2-4778-982c-e379f665e3f8"
+    ],
+    "scope": "Pruss’s warrant for the contingent-only stopping rule and the formal connection from his fact scope to the local existence-token premise 608a262d, with one shared ontology and evaluation world.",
+    "assessment": "A warranted alternative gives a positive reason to ask why a contingent fact obtains. Pruss §2.1 gives a methodological reason for leaving the general explanation of necessary truths outside the initial demand, with alternatives about how those truths are explained still live. The source and comparison leave universal actual explanatory coverage and the relative adequacy of stops open. The conditional route from local propositional coverage to 608a262d needs truth preservation for the existence proposition and a token for the same being at w. The fixed-arena omission control holds fact coverage at every world fixed while the token assignment changes. Bridge applicability, BX1, external-reason availability and BX2 remain open.",
+    "next_test": "Compare one fixed initial bearer’s actual existence on matched accounts. Seek a positively warranted explanation of that existential actuality and check whether it yields an admitted token for the same bearer and occurrence or a noncircular complete intrinsic ground. Give personal and impersonal accounts the same standard. Test the scope of any fixed-history restriction for the same bearer separately from downstream explanatory success.",
+    "note": "docs/notes/epistemic-reasons-preconditions.md#warrant-for-the-contingent-only-stopping-rule-2315-2026-12-05",
+    "reviewed_revision": "38d180e81c29265e42d9dff34df8285ab58fcf7b",
+    "review": "accepted_qualified",
+    "publication": "unpublished",
+    "evidence": "Pruss §2.1 and §2.3.2 were materialized from the same pinned snapshot and read. Results 71a2f1ba and 232c9b20 passed Lean build, binding, Comparator and NanoDa with no permitted axioms. The working-tree frontier diff from a95a1f3be identified both open premises of the new route. The initial semantic challenge requested clarification of Pruss’s qualifier, Oppy’s scope, the own-criterion test and the pro tanto bridge, supplied here. Independent semantic re-review accepted 38d180e81c29265e42d9dff34df8285ab58fcf7b. Acceptance covers the source and premise scope, exact definition links, fixed token comparison, two B2 applications and qualified comparative assessment. It confers no premise establishment or rival defeat.",
+    "supersedes": "None. The #2331 arena’s three-rule result and comparative assessment retain their original scope."
+  }
+}

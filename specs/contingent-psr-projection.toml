@@ -1,0 +1,51 @@
+# #2315 contingent-only stopping rule and the specific route to 608a262d.
+[batch]
+vocab = "TruthCore.Explanation.ContingentPSRProjection"
+results = "TruthCore.Results.Explanation.ContingentPSRProjection"
+
+[[statement]]
+id = "Every contingently true proposition at w has an explanation there"
+lean = "TruthCore.Explanation.PSRStrength.ContingentPSR"
+paraphrase = "At the selected world w, every proposition in the #755 arena true at w and false at some accessible world has some proposition admitted at w as its explanation. This is the actual contingent-proposition scope discussed in Pruss, Leibnizian Cosmological Arguments §§2.1 and 2.3.2.3, modeled with a supplied explanation relation. The principle makes no demand on necessary propositions. It does not merely require an explanation at some accessible world, or assert the separate necessity of this coverage. Explanatory adequacy depends on the interpretation of the supplied relation."
+definitions = ["2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3", "DEF-PSR-STRENGTH-ARENA", "DEF-PSR-STRENGTH-REASON"]
+disambiguations = ["DISAMB-PSR-REASON-NECESSITATING", "DISAMB-REASON-EPISTEMIC-ONTIC"]
+
+[[statement]]
+id = "Existence truth and explanation transfer to existence tokens at w"
+lean = "ExistenceProjectionAt"
+paraphrase = "OPEN analyst bridge. At w, a being’s existence makes its selected existence proposition true at w, and at each world accessible from w the proposition is true only if that being exists there. If a being is contingent at w and its existence proposition has an admitted fact-explanation at w, some #312 token is admitted for that being’s existence fact at w by the supplied token relation. It asserts coverage, with no identity claim about explanans and token contents and no premise about a reason or cause of esse."
+definitions = ["1cd46e06-dbd0-4e84-9b69-a5f08dce62a2", "DEF-PSR-STRENGTH-ARENA", "DEF-PSR-STRENGTH-REASON", "DEF-PSR-REASON", "DEF-PSR-EXISTENCE-FACT", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+disambiguations = ["DISAMB-KANT-CONTINGENCY", "DISAMB-PSR-EXPLANATION-CAUSE", "DISAMB-PSR-REASON-NECESSITATING"]
+
+[[statement]]
+id = "The same contingent-fact PSR model permits and omits the existence-token transfer"
+lean = "TokenTransferControl"
+paraphrase = "In the fixed #755 two-world ground false arena, the contingent-fact PSR holds at every world, the existence labels are coherent, and the choice bearer is contingent at false. For the empty token relation, transfer and the local contingent-existence token PSR fail at false. For the specified token about the ground and targeting the choice at false, the projection and local contingent-existence token PSR hold there. The setup keeps the fact explanation relation and ontology fixed while changing only the #312 token assignment. It witnesses separation and nonvacuity of the encoded commitments."
+definitions = ["1cd46e06-dbd0-4e84-9b69-a5f08dce62a2", "DEF-PSR-STRENGTH-ARENA", "DEF-PSR-STRENGTH-REASON", "DEF-PSR-REASON", "DEF-PSR-EXISTENCE-FACT", "DEF-KANT-MODAL-CONTINGENCY", "e7302a28-f9fc-4961-811f-bf58bd86c28d"]
+disambiguations = ["DISAMB-KANT-CONTINGENCY", "DISAMB-PSR-EXPLANATION-CAUSE", "DISAMB-PSR-REASON-NECESSITATING", "DISAMB-BRUTE-EXISTENCE-AND-GROUNDING"]
+
+[[argument]]
+id = "Apply contingent-proposition PSR to local contingent existence through the token bridge"
+theorem = "localExistenceOfContingentFacts"
+premises = ["Every contingently true proposition at w has an explanation there", "Existence truth and explanation transfer to existence tokens at w"]
+conclusion = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+rule = "Preserve contingency on the existence fact, apply factual coverage, then use token coverage"
+meaning = "Fix a being contingent at w. The truth directions in the projection make its existence proposition true at w and false at the same accessible absence world. The contingent-proposition PSR gives an explanation of that proposition at w. The projection premise transfers existence of an explanation into existence of a token for the same being at w. The token model inherits the arena ontology directly."
+description = "Conditional support option for 608a262d. The proposition and token commitments use different relation types, linked by the explicit projection premise. No reason adequacy, causal bridge, or premise truth is established. The relation is a fixed parameter; an arbitrary constructed token assignment would not vindicate this projection for an intended model."
+
+[[argument]]
+id = "Check actual existence-token transfer with a fixed contingent-fact PSR model"
+theorem = "tokenTransferControl"
+premises = []
+conclusion = "The same contingent-fact PSR model permits and omits the existence-token transfer"
+rule = "Use the existing necessary-ground and contingent-choice fact arena with two token assignments"
+meaning = "Reuse the existing arena coverage and coherence. At false, its contingent choice bearer has an explained existence proposition. With empty tokens it has no existence token, so transfer and the local token PSR fail. The specified token for that bearer at false gives transfer there, and the projection result applies. This tests exactly the formal independence of the separate token relation on the fixed fact arena."
+
+[[relation]]
+id = "Test actual contingent-existence coverage by varying only existence tokens"
+subject_kind = "result"
+subject_id = "Check actual existence-token transfer with a fixed contingent-fact PSR model"
+predicate = "tests"
+object_kind = "statement"
+object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+note = "The same coherent fact arena satisfies the contingent-fact PSR at every world. At the fixed world and contingent bearer, leaving tokens empty yields failure of the local existence PSR. Supplying the specified token yields that PSR. The result tests the projection premise in the formal signatures, with no claim about the bruteness of anything in reality."

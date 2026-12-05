@@ -1,0 +1,21 @@
+{
+  "id": "3675d621-600e-41d4-9772-99cf710a0194",
+  "label": "Matched exercise-borrowing omission controls",
+  "paraphrase": "One world and one present NECESSARY_2 concrete bearer with a selected self-edge, an occurring exercise, a fixed source labelling that exercise and mixed bearer-priority. In one consistent PLG presentation the label strictly grounds the bearer's positive existence, with no priority export and no weak ground in return. In the other consistent presentation, the priority export and the weak ground in return hold and the strict ground fails. These are formal interpretations of the independent parameters.",
+  "lean_declaration": "TruthCore.Causality.ExerciseBorrowing.Control.MatchedControls",
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "c921cc7b-97c0-5726-9a29-34bf248d6f99",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "e21a82a2-5129-554c-947e-597f22a567ab",
+    "5d9a94e0-d64b-53ca-b9cc-504735060e0a"
+  ],
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9",
+    "800029ee-6554-5995-9b23-72ff1e57db2b",
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ]
+}

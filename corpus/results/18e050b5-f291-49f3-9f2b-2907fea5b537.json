@@ -1,0 +1,11 @@
+{
+  "id": "18e050b5-f291-49f3-9f2b-2907fea5b537",
+  "label": "Fixed existence assertion separates representation from sincerity and accuracy",
+  "argument_id": "27baa76d-b4a9-46b2-b3b6-50302f0fe637",
+  "challenge_module": "TruthCore.Results.Causality.DivineVeracitySelectedExistence1732.Challenge",
+  "solution_module": "TruthCore.Results.Causality.DivineVeracitySelectedExistence1732.Solution",
+  "theorem": "TruthCore.Results.Causality.DivineVeracitySelectedExistence1732.matchedAssentControls",
+  "comparator_config": "results/18e050b5-f291-49f3-9f2b-2907fea5b537/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst finite diagnostic, attribution deferred. Keep the bearer, world, effect, exemplar output, existence content, assertion domain and independently specified legacy assertion profile fixed. The same representation and content assertion truth hold for both assent assignments. In the changed profile, actual assent to the false countercontent in the shared domain witnesses the failure of scoped accuracy, and the unchanged true assertion without assent to it witnesses the failure of sincerity. The scope is that of these fixed interfaces and assignments. The causal and cognitive interpretation and any application to the case's selected bearer remain open."
+}

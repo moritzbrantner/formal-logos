@@ -10,6 +10,10 @@ moved (bare -> closed):
 closed via transcription from an open leaf (relabeling, not discharge: rule (d) carries a closure that rests on open premises):
   Frame validity [10000004] (bare -> closed): transcription step 2 [30000002] from K validity [10000003]; rests on open premises: Tautology (stronger bare leaf) [10000002] (bare)
   Theory consequence [10000005] (bare -> closed): transcription step 3 [30000003] from Frame validity [10000004]; rests on open premises: Tautology (stronger bare leaf) [10000002] (bare)
+closure changes for statements still closed:
+  ROOT [10000001]
+    open leaves added: Tautology (stronger bare leaf) [10000002]
+    open leaves removed: Theory consequence [10000005], Control consequence [10000008]
 route dependency changes:
   step 1 [20000001]: verified -> verified
     - Control consequence [10000008]

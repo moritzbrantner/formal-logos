@@ -1,0 +1,9 @@
+{
+  "id": "8c444e0c-5094-4fb6-9036-8899423a8901",
+  "label": "Worlds sharing a selected outcome description",
+  "term": "Worlds sharing a selected outcome description",
+  "definition": "DescribedLike desc u v says that the fixed outcome description function has the same value at v and u. It gives an equivalence class of world tokens at the grain set by desc.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.MirrorPowers.DescribedLike",
+  "note": "The primitive parameter desc specifies which outcomes have the same description. For example, a description could record the chirality of an apparatus output without recording its serial number. Equal descriptions need not imply equal tokens, accessibility, or persistence of a bearer. Equality of description values is reflexive, symmetric and transitive by equality. Metaphysical applicability of a description requires identifying the outcome grain and showing that the actual production power and the transported power both have those class predicates as their targets. A relationalist can choose a grain at which the actual and CPT-image descriptions agree, in which case that grain gives no modal contrast. No causal production or modal admissibility follows from describing a class."
+}

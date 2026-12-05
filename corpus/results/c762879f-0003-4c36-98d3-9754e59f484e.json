@@ -1,0 +1,11 @@
+{
+  "id": "c762879f-0003-4c36-98d3-9754e59f484e",
+  "label": "The selected source borrows via its occurrence and mixed bearer priority",
+  "argument_id": "da7a8369-7f36-44c6-9e8e-1da93801a14b",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseBorrowing.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseBorrowing.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseBorrowing.sourceBorrowsOfExercise",
+  "comparator_config": "results/c762879f-0003-4c36-98d3-9754e59f484e/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional derivation of the borrowing half e25ee66e. It depends jointly on act token coverage, the existing d07314a3 priority premise and a separate export condition. No requirement of global irreflexivity, transitivity or well-foundedness is added."
+}

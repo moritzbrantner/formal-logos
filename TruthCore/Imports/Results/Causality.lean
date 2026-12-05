@@ -163,6 +163,7 @@ public import TruthCore.Results.Causality.DirectEsseRootUniquenessScopeControls.
 public import TruthCore.Results.Causality.DivineVeracity1410.Solution
 public import TruthCore.Results.Causality.DivineVeracityAssembly1732.Solution
 public import TruthCore.Results.Causality.DivineVeracityContent1410.Solution
+public import TruthCore.Results.Causality.DivineVeracitySelectedExistence1732.Solution
 public import TruthCore.Results.Causality.DoxasticVeracity.Solution
 public import TruthCore.Results.Causality.DurationMeasureCandidates.Solution
 public import TruthCore.Results.Causality.EsseCauseEfficiency.Solution
@@ -188,6 +189,7 @@ public import TruthCore.Results.Causality.EternityDefinitions.PrimitiveCompositi
 public import TruthCore.Results.Causality.EternityDefinitions.RecognitionStrength.Solution
 public import TruthCore.Results.Causality.EventIdentityProfiles.AccessibleTransport.Solution
 public import TruthCore.Results.Causality.EventIdentityProfiles.Solution
+public import TruthCore.Results.Causality.ExerciseBorrowing.Solution
 public import TruthCore.Results.Causality.ExerciseContribution.Solution
 public import TruthCore.Results.Causality.ExistenceAccountIntegration.Solution
 public import TruthCore.Results.Causality.ExistenceSenseRoute.Solution

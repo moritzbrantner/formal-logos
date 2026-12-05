@@ -462,3 +462,94 @@ fn transcription_closures_from_an_open_leaf_are_reported_as_relabeling() {
     }
     assert_eq!(text, fs::read_to_string(&golden).expect("golden"), "{text}");
 }
+
+/// #2375: the root's naming premise switches from a proof to a transcription
+/// that rests on a different set of open leaves. Its downstream transcription
+/// changes only leaves. Another premise changes only the rule, and a closure
+/// with the same changes off the root path stays out of the delta.
+#[test]
+fn closed_root_path_statements_report_changes_to_rule_and_open_leaves() {
+    let directory = TempDir::new("closed-changes");
+    let root = directory.0.as_path();
+    const NAMING: &str = FRAME;
+    const DOWNSTREAM: &str = THEORY;
+    const RULE_ONLY: &str = CONTROL;
+    const BRIDGE: &str = WEAK;
+    const OLD_LEAF: &str = STRONG;
+    const NEW_LEAF: &str = RIVAL;
+    const SHARED_LEAF: &str = DEFENDED;
+    const OFF_PATH: &str = REFUTATION;
+    const GUARD: &str = "10000010-0000-4000-8000-000000000000";
+
+    git(root, &["init", "-q"]);
+    for (id, label) in [
+        (ROOT, "Root"),
+        (NAMING, "Naming premise"),
+        (DOWNSTREAM, "Downstream premise"),
+        (RULE_ONLY, "Rule-only premise"),
+        (BRIDGE, "Bridge"),
+        (OLD_LEAF, "Old leaf"),
+        (NEW_LEAF, "New leaf"),
+        (SHARED_LEAF, "Shared leaf"),
+        (OFF_PATH, "Off-path conclusion"),
+        (GUARD, "Open root premise"),
+    ] {
+        statement(root, id, label);
+    }
+    argument(
+        root,
+        1,
+        &[NAMING, DOWNSTREAM, RULE_ONLY, GUARD],
+        ROOT,
+        Some("assembly"),
+    );
+    argument(root, 2, &[OLD_LEAF, SHARED_LEAF], NAMING, None);
+    argument(root, 3, &[NAMING], DOWNSTREAM, Some("instantiation"));
+    argument(root, 4, &[NEW_LEAF, SHARED_LEAF], BRIDGE, None);
+    argument(root, 5, &[BRIDGE], RULE_ONLY, None);
+    argument(root, 6, &[OLD_LEAF], OFF_PATH, None);
+    git(root, &["add", "-A"]);
+    git(root, &["commit", "-qm", "base"]);
+    git(root, &["tag", "BASE"]);
+
+    argument(root, 2, &[BRIDGE], NAMING, Some("single_application"));
+    argument(root, 5, &[BRIDGE], RULE_ONLY, Some("single_application"));
+    argument(root, 6, &[BRIDGE], OFF_PATH, Some("single_application"));
+    git(root, &["add", "-A"]);
+    git(root, &["commit", "-qm", "head"]);
+
+    let args = ["frontier-diff", "--base", "BASE", "--head", "HEAD"];
+    let delta: Value = serde_json::from_str(&truth(root, true, &args)).unwrap();
+    assert_eq!(
+        delta["closure_changes"],
+        json!([
+            {"statement_id": NAMING, "base_closure_reason": "proved",
+             "head_closure_reason": "via_transcription", "added_open_leaf_statement_ids": [NEW_LEAF],
+             "removed_open_leaf_statement_ids": [OLD_LEAF]},
+            {"statement_id": DOWNSTREAM, "base_closure_reason": "via_transcription",
+             "head_closure_reason": "via_transcription", "added_open_leaf_statement_ids": [NEW_LEAF],
+             "removed_open_leaf_statement_ids": [OLD_LEAF]},
+            {"statement_id": RULE_ONLY, "base_closure_reason": "proved",
+             "head_closure_reason": "via_transcription", "added_open_leaf_statement_ids": [],
+             "removed_open_leaf_statement_ids": []},
+        ])
+    );
+    assert_eq!(delta["relabeled_closures"], json!([]));
+
+    let text = truth(root, false, &args);
+    assert!(
+        text.contains(concat!(
+            "closure changes for statements still closed:\n",
+            "  Naming premise [10000004]\n",
+            "    proved (rule a) -> via transcription (rule d)\n",
+            "    open leaves added: New leaf [10000007]\n",
+            "    open leaves removed: Old leaf [10000002]\n",
+            "  Downstream premise [10000005]\n",
+            "    open leaves added: New leaf [10000007]\n",
+            "    open leaves removed: Old leaf [10000002]\n",
+            "  Rule-only premise [10000008]\n",
+            "    proved (rule a) -> via transcription (rule d)\n",
+        )),
+        "{text}"
+    );
+}

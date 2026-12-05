@@ -1,0 +1,31 @@
+{
+  "id": "da7a8369-7f36-44c6-9e8e-1da93801a14b",
+  "label": "The selected source borrows via its occurrence and mixed bearer priority",
+  "premise_statement_ids": [
+    "d07314a3-ac99-58df-8fa1-e21f0d53db5d",
+    "0f2d357f-efd7-47f1-965d-89ab3654a72b",
+    "48c208ec-dfa0-43f1-bf1f-fe57f270b7c2"
+  ],
+  "conclusion_statement_id": "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e",
+  "inference_ids": [
+    "9fe5257e-18fa-48d6-bc33-4407bd8cef80"
+  ],
+  "meaning": "The source-coverage premise gives an occurring exercise for the specified self-edge. Use bearer-before-exercise on that act and export the edge through the independently stipulated priority-to-PLG map. Transport the resulting weak ground to the same bearer, world and selected supporting fact. This supplies e25ee66e to 88cd2e74; that consumer separately requires PLG consistency and strict contribution.",
+  "term_senses": {
+    "NECESSARY": "7af298fb-a2c4-4239-919b-7685f2e1f67a"
+  },
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "e21a82a2-5129-554c-947e-597f22a567ab",
+    "c921cc7b-97c0-5726-9a29-34bf248d6f99",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "800029ee-6554-5995-9b23-72ff1e57db2b",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"
+  ]
+}

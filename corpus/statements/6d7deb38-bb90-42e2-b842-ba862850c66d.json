@@ -1,0 +1,21 @@
+{
+  "id": "6d7deb38-bb90-42e2-b842-ba862850c66d",
+  "label": "The same contingent-fact PSR model permits and omits the existence-token transfer",
+  "paraphrase": "In the fixed #755 two-world ground false arena, the contingent-fact PSR holds at every world, the existence labels are coherent, and the choice bearer is contingent at false. For the empty token relation, transfer and the local contingent-existence token PSR fail at false. For the specified token about the ground and targeting the choice at false, the projection and local contingent-existence token PSR hold there. The setup keeps the fact explanation relation and ontology fixed while changing only the #312 token assignment. It witnesses separation and nonvacuity of the encoded commitments.",
+  "lean_declaration": "TruthCore.Explanation.ContingentPSRProjection.TokenTransferControl",
+  "definition_ids": [
+    "1cd46e06-dbd0-4e84-9b69-a5f08dce62a2",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
+    "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "e7302a28-f9fc-4961-811f-bf58bd86c28d"
+  ],
+  "disambiguation_ids": [
+    "35fa7162-6cb3-52e1-ac5b-66afc318c74f",
+    "f7bae38e-9b21-54fe-8236-2646c230568b",
+    "f9e260b1-c206-5d41-a054-fac13cf68e67",
+    "e63036c5-d9c0-55d3-9704-e23efcbed127"
+  ]
+}

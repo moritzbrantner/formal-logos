@@ -3179,6 +3179,37 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
                 .push(statement);
         }
     }
+    // The closure maps cover the whole corpus, even in a reaching-root report.
+    let base_on_path: BTreeSet<_> = strs(&base["reaching_root_statements"])
+        .into_iter()
+        .collect();
+    let head_on_path: BTreeSet<_> = strs(&head["reaching_root_statements"])
+        .into_iter()
+        .collect();
+    let closure_changes: Vec<Value> = base_on_path
+        .intersection(&head_on_path)
+        .filter_map(|&statement| {
+            let before = base["closed_statements"].get(statement)?.as_str()?;
+            let after = head_reasons.get(statement)?.as_str()?;
+            // An established statement has no entry in `closed_open_leaves`.
+            let before_leaves: BTreeSet<_> = strs(&base["closed_open_leaves"][statement])
+                .into_iter()
+                .collect();
+            let after_leaves: BTreeSet<_> = strs(&head["closed_open_leaves"][statement])
+                .into_iter()
+                .collect();
+            if before == after && before_leaves == after_leaves {
+                return None;
+            }
+            Some(json!({
+                "statement_id": statement,
+                "base_closure_reason": before,
+                "head_closure_reason": after,
+                "added_open_leaf_statement_ids": after_leaves.difference(&before_leaves).collect::<Vec<_>>(),
+                "removed_open_leaf_statement_ids": before_leaves.difference(&after_leaves).collect::<Vec<_>>(),
+            }))
+        })
+        .collect();
     let route_map = |report: &Value| -> BTreeMap<String, Value> {
         report["routes"]["routes"]
             .as_array()
@@ -3344,6 +3375,7 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
         || !removed.is_empty()
         || !moved.is_empty()
         || !relabeled.is_empty()
+        || !closure_changes.is_empty()
         || !route_changes.is_empty()
         || base_cheapest != head_cheapest;
     json!({
@@ -3356,6 +3388,7 @@ pub fn frontier_delta(base: &Value, head: &Value) -> Value {
         "closure_reasons": closure_reasons,
         "closed_from_open_premises": closed_from_open,
         "relabeled_closures": relabeled,
+        "closure_changes": closure_changes,
         "bare_added": bare_added,
         "base_cheapest_route": base_cheapest,
         "head_cheapest_route": head_cheapest,
@@ -3472,6 +3505,37 @@ pub fn format_frontier_delta(delta: &Value) -> String {
             strs(&closure["premise_statement_ids"]).join(", "),
             leaves
         ));
+    }
+    if let Some(closures) = delta["closure_changes"]
+        .as_array()
+        .filter(|rows| !rows.is_empty())
+    {
+        lines.push("closure changes for statements still closed:".into());
+        let label = |reason| match reason {
+            "proved" => "proved (rule a)",
+            "self_evident" => "self-evident (rule b)",
+            "alternatives_refuted" => "alternatives refuted (rule c)",
+            "via_transcription" => "via transcription (rule d)",
+            "via_strength" => "via strength",
+            other => other,
+        };
+        for closure in closures {
+            lines.push(format!("  {}", s(&closure["statement_id"])));
+            let before = s(&closure["base_closure_reason"]);
+            let after = s(&closure["head_closure_reason"]);
+            if before != after {
+                lines.push(format!("    {} -> {}", label(before), label(after)));
+            }
+            for (field, change) in [
+                ("added_open_leaf_statement_ids", "added"),
+                ("removed_open_leaf_statement_ids", "removed"),
+            ] {
+                let leaves = strs(&closure[field]);
+                if !leaves.is_empty() {
+                    lines.push(format!("    open leaves {change}: {}", leaves.join(", ")));
+                }
+            }
+        }
     }
     let changes = delta["route_changes"]
         .as_array()
@@ -4608,5 +4672,28 @@ mod tests {
         let rendered = format_frontier(&head);
         assert!(rendered.starts_with("frontier: root ROOT"));
         assert!(!rendered.contains(" open premises:"));
+    }
+
+    #[test]
+    fn a_closure_change_alone_makes_the_delta_change() {
+        let base = json!({
+            "root": "ROOT",
+            "reaching_root_statements": ["ROOT", "P"],
+            "closed_statements": {"P": "proved"},
+            "closed_open_leaves": {"P": ["A", "B"]},
+            "support_options": {"items": []},
+        });
+        let mut head = base.clone();
+        head["closed_open_leaves"]["P"] = json!(["B", "A"]);
+        assert_eq!(frontier_delta(&base, &head)["changed"], false);
+
+        head["closed_open_leaves"] = json!({});
+        let delta = frontier_delta(&base, &head);
+        assert_eq!(delta["changed"], true);
+        assert_eq!(
+            delta["closure_changes"][0]["removed_open_leaf_statement_ids"],
+            json!(["A", "B"])
+        );
+        assert!(format_frontier_delta(&delta).contains("open leaves removed: A, B"));
     }
 }

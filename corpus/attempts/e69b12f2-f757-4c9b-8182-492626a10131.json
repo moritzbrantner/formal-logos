@@ -1,0 +1,53 @@
+{
+  "id": "e69b12f2-f757-4c9b-8182-492626a10131",
+  "label": "Tested power for a MIRROR_2 outcome description against full collapse and concrete contingency",
+  "date": "2026-12-05",
+  "statement_ids": [
+    "c94b5446-e7e7-5b36-9bed-288959725526",
+    "185ce448-0297-51f9-95f6-e272dba93156",
+    "567a23d5-160c-425e-98f2-e22c11a69637",
+    "7f1e8c18-a9f3-49d0-8d7c-a43233b48a8a",
+    "07568b78-d3a7-40d7-b083-f5ca69b06a18"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "#2145 lane M continuation, following the powers test in issue comment 7268580826. Conditional support for concrete contingency on the shared frame’s ground profile from actual outcome power, covariance to the realized CPT class, initiator presence, and fixed-bearer exclusion across accessible realizations of that class. The companion theorem derives noncollapse from the common power premises plus description difference. The matched four-token control keeps the exact image inaccessible, preserves local chirality, and changes only the other bearer’s presence at the accessible representative. This distinguishes the de re conclusion from both accessible description contrast and local exact-image exclusion. The concrete route reaches the root downstream via a transcription-closed route. The absence assignment witnesses joint satisfiability of the four premises. The S5 control has two equivalence components that CPT exchanges. Restriction to actuality’s component leaves its exact image outside the carrier. Scope and remaining grounds in docs/notes/simplicity-collapse-555.md, Powers for a CPT outcome description.",
+  "blocker": "A common-productivity interpretation needs evidence that the holder exists at w and that its two operations are both enabled at the fixed description grain. A real contingent bearer also needs independently justified absence across every accessible realization of the target class, or exact-token accessibility and the local chirality and reversal premises. Power for the singleton would also require initiator presence at that singleton. No application of actual PowerFor or covariance to the first source has been established. The comparison leaves rational free creation and governed chance in parity for exact outcome selection when their standards equally permit the same pair.",
+  "evidence": [
+    "03f859ed-dcae-4a5b-a8d5-7de42c7b4fb0",
+    "5f15af72-34fb-4b84-9839-c9eeb0a05286",
+    "8d5ad56a-8a75-476b-9cf0-c316284a78ad"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-05"
+    },
+    {
+      "role": "repair",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-05"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-12-05",
+    "scope": "Power transport across one fixed MIRROR_2 outcome description on the shared frame, and the extra exclusion needed for concrete contingency.",
+    "statement_ids": [
+      "c94b5446-e7e7-5b36-9bed-288959725526",
+      "185ce448-0297-51f9-95f6-e272dba93156",
+      "567a23d5-160c-425e-98f2-e22c11a69637",
+      "7f1e8c18-a9f3-49d0-8d7c-a43233b48a8a"
+    ],
+    "assessment": "The power route gives conditional support for concrete contingency and a distinct test of full collapse. The matched control witnesses that a moved accessible description and local absence at the inactive image can coexist with concrete necessitarianism. Warrant for the God-stage application remains underdetermined at the same-source covariance and class-exclusion premises. The resulting evidence applies symmetrically to the personal and impersonal accounts at this grain.",
+    "next_test": "Identify the actual source and two independently enabled exercises whose joint outcomes respect the fixed CPT description. Then establish bearer exclusion across reachable realizations or obtain exact-image accessibility through power for its singleton and initiator presence for that singleton, or through independent modal warrant. Combine exact-image accessibility with local chirality and reversal.",
+    "note": "docs/notes/simplicity-collapse-555.md#powers-for-a-cpt-outcome-description-2026-12-05-2145-lane-m",
+    "reviewed_revision": "43686fc6dde259b52e2c5a357b236b0343f164c4",
+    "review": "accepted_qualified",
+    "publication": "unpublished",
+    "evidence": "Independent semantic re-review accepted the repaired scope at the named revision. It checked the frozen types, proof, model assignments, binding export and the current note. The class-level route and exact-token access have distinct requirements. The PowerFor interpretation requires separate actual-holder and real exercise warrant. The concrete contingency consequence is conditional and its downstream root provenance is transcription_closed.",
+    "supersedes": "None. Answers the power-route test deferred in attempt 6637294f, whose essence and relation-of-reason findings are separate."
+  }
+}

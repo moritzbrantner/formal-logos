@@ -1,0 +1,20 @@
+{
+  "id": "0879cb85-4cc2-4778-982c-e379f665e3f8",
+  "label": "Existence truth and explanation transfer to existence tokens at w",
+  "paraphrase": "OPEN analyst bridge. At w, a being’s existence makes its selected existence proposition true at w, and at each world accessible from w the proposition is true only if that being exists there. If a being is contingent at w and its existence proposition has an admitted fact-explanation at w, some #312 token is admitted for that being’s existence fact at w by the supplied token relation. It asserts coverage, with no identity claim about explanans and token contents and no premise about a reason or cause of esse.",
+  "lean_declaration": "TruthCore.Explanation.ContingentPSRProjection.ExistenceProjectionAt",
+  "definition_ids": [
+    "1cd46e06-dbd0-4e84-9b69-a5f08dce62a2",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
+    "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ],
+  "disambiguation_ids": [
+    "35fa7162-6cb3-52e1-ac5b-66afc318c74f",
+    "f7bae38e-9b21-54fe-8236-2646c230568b",
+    "f9e260b1-c206-5d41-a054-fac13cf68e67"
+  ]
+}

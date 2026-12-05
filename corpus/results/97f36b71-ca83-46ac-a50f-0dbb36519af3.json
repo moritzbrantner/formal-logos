@@ -1,0 +1,11 @@
+{
+  "id": "97f36b71-ca83-46ac-a50f-0dbb36519af3",
+  "label": "The selected source borrows via a full ground of its exercise",
+  "argument_id": "63ad7a3a-1dbf-4922-8589-d25db3fec691",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseBorrowing.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseBorrowing.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseBorrowing.sourceBorrowsOfExerciseFullGround",
+  "comparator_config": "results/97f36b71-ca83-46ac-a50f-0dbb36519af3/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional route to the borrowing half from a separately assumed derivable weak full ground of the selected exercise. Its antecedents may include the exercise label itself or enabling inputs. The return is weak partial ground. The separate strict-contribution premise used by 88cd2e74 remains open."
+}

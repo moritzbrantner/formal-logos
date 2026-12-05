@@ -1,0 +1,11 @@
+{
+  "id": "03f859ed-dcae-4a5b-a8d5-7de42c7b4fb0",
+  "label": "Actual concrete contingency from power and MIRROR_2 description class exclusion",
+  "argument_id": "a7c926ba-d740-431b-8f02-15465355bc60",
+  "challenge_module": "TruthCore.Results.Modal.MirrorPowers.Challenge",
+  "solution_module": "TruthCore.Results.Modal.MirrorPowers.Solution",
+  "theorem": "TruthCore.Results.Modal.MirrorPowers.contingentOfCPTDescription",
+  "comparator_config": "results/03f859ed-dcae-4a5b-a8d5-7de42c7b4fb0/comparator.json",
+  "status": "solution-present",
+  "description": "The concrete bearer identified by class exclusion exists at w and is absent at the accessible realization supplied by covariance and initiator presence. This is CONTINGENT_1 on the ground profile of the same shared frame. No particular CPT token or distinct description premise is required for this route."
+}
