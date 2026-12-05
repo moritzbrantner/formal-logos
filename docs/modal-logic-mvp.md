@@ -10,7 +10,7 @@ The MVP should make three different things visible without conflating them:
 2. **Kripke semantics** — truth is evaluated at a world relative to an accessibility relation and an atomic valuation.
 3. **Frame restrictions** — adding modal axioms restricts the admissible accessibility relations, producing the familiar modal cube.
 
-The frontend is an explorable model of those semantics. Lean is the verification boundary for the generic correspondence direction implemented here and for the concrete S4 example.
+Lean is the verification boundary for the generic correspondence direction implemented here and for the concrete S4 example.
 
 ## Reference and evidence boundary
 
@@ -37,7 +37,7 @@ The SEP map uses **M** for the reflexivity axiom `□A → A`; the code uses the
 - D + B + 4 ⇒ T (seriality, symmetry and transitivity give reflexivity);
 - S5 ⇒ S4, KTB, KB5 and KD45.
 
-`TruthCore/Modal/Examples.lean` supplies the frontend's default three-world S4 frame. The accessibility relation is the order `actual ≤ nearby ≤ remote`; `p` is true only at `remote`. Lean proves:
+`TruthCore/Modal/Examples.lean` supplies a three-world S4 example frame. The accessibility relation is the order `actual ≤ nearby ≤ remote`; `p` is true only at `remote`. Lean proves:
 
 - the frame is reflexive and transitive;
 - the frame is not symmetric;
@@ -46,16 +46,7 @@ The SEP map uses **M** for the reflexivity axiom `□A → A`; the code uses the
 
 ## Frontend
 
-The route-only code lives with the route in `apps/corpus-explorer/src/app/modal/`. `/modal` contains two linked views:
-
-- a bird's-eye modal-cube graph of the fifteen systems;
-- a possible-world graph whose current world can be changed interactively.
-
-Selecting a modal system closes its axiom set under the semantic implications represented by the MVP and constructs a small finite witness frame satisfying the required conditions. The UI also reports conditions that the concrete witness happens to satisfy beyond those required by the selected logic.
-
-Every graph has a keyboard-operable, structured equivalent: a list of system buttons (with each system's immediate extensions) for the cube, and viewpoint buttons plus an accessibility table for the world graph. The selected system, viewpoint world and valuation are encoded in the URL (`?system=KB5&world=nearby&p=actual`), so a view can be linked and survives reloads; defaults are omitted.
-
-The valuation of `p` can be changed independently. This is important: frame structure controls modal accessibility, while the valuation controls which atomic propositions are true in which worlds.
+The interactive `/modal` page (modal cube and possible-world graph) was retired with the legacy explorer frontend (#2236). The Lean library and its examples above are unchanged.
 
 ## Verification boundary
 

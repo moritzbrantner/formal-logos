@@ -3,22 +3,11 @@ import Link from "@/components/link";
 import { ThemeSwitcher } from "@/components/theme-switcher";
 import { DEFAULT_ROOT_STATEMENT_ID } from "@/lib/proposition-graph";
 
+/** The Worldview Explorer's modes (#2220, #2236); follow-up modes add themselves here when they ship. */
 const links = [
-  { href: "/case/god-exists", label: "God’s existence" },
-  { href: "/progress", label: "Progress" },
-  { href: "/", label: "Explore" },
-  { href: "/graph", label: "Frontier" },
-  { href: "/forest", label: "Forest" },
-  { href: "/tree", label: "Tree" },
-  { href: "/guide/classical-god", label: "Guide" },
-  { href: "/atlas", label: "Atlas" },
-  { href: "/state", label: "Case" },
-  { href: "/next", label: "Next steps" },
-  { href: `/statements/${DEFAULT_ROOT_STATEMENT_ID}`, label: "Root proposition" },
-  { href: "/candidates", label: "Research" },
-  { href: "/results", label: "Results" },
-  { href: "/sources", label: "Sources" },
-  { href: "/definitions", label: "Terms" },
+  { href: "/", label: "Propositions" },
+  { href: "/answers", label: "Your answers" },
+  { href: "/lexicon", label: "Lexicon" },
 ];
 
 export function SiteHeader() {
@@ -38,14 +27,13 @@ export function SiteHeader() {
         <details className="site-reference-menu">
           <summary>Reference</summary>
           <div>
+            <Link href={`/statements/${DEFAULT_ROOT_STATEMENT_ID}`}>Root proposition</Link>
+            <Link href="/case/god-exists">God’s existence: current case</Link>
+            <Link href="/results">Results</Link>
             <Link href="/claims">Source readings</Link>
+            <Link href="/sources">Sources</Link>
             <Link href="/definitions">Definitions</Link>
             <Link href="/disambiguations">Disambiguations</Link>
-            <Link href="/lexicon">Lexicon</Link>
-            <Link href="/comparisons">Proposition strength</Link>
-            <Link href="/skeleton">Skeleton details</Link>
-            <Link href="/modal">Modal logic lab</Link>
-            <Link href="/objective-truth">Truth pilot</Link>
           </div>
         </details>
         <ThemeSwitcher />

@@ -638,10 +638,6 @@ export function findResult(corpus: Corpus, resultId: string) {
   return queries(corpus).results.get(resultId);
 }
 
-export function findCandidate(corpus: Corpus, candidateId: string) {
-  return queries(corpus).candidates.get(candidateId);
-}
-
 export function passagesForSource(corpus: Corpus, sourceId: string) {
   return matches(queries(corpus).passagesBySource, sourceId);
 }
@@ -859,7 +855,6 @@ export function recordHref(ref: Pick<CorpusRecordRef, "id" | "kind">): string | 
     case "claim": return `/claims/${ref.id}`;
     case "result": return `/results/${ref.id}`;
     case "source": return `/sources/${ref.id}`;
-    case "candidate": return `/candidates/${ref.id}`;
     case "definition": return `/definitions/${ref.id}`;
     case "disambiguation": return `/disambiguations/${ref.id}`;
     case "attempt": return `/attempts/${ref.id}`;

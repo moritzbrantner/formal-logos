@@ -123,25 +123,6 @@ export function recordSecondaryId(record: RecordIdentity) {
  */
 const CITED_TOKEN = /\b(?:[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|(?:STMT|DEF|DISAMB)-[A-Z0-9]+(?:-[A-Z0-9]+)*)\b/g;
 
-export function citedTokens(text: string): string[] {
-  return text.match(CITED_TOKEN) ?? [];
-}
-
-/** Map from each record's id and legacy alias to its id, for resolving cited tokens. */
-export function aliasMap(records: Iterable<RecordIdentity>) {
-  const aliases = new Map<string, string>();
-  for (const record of records) {
-    aliases.set(record.id, record.id);
-    if (record.legacy_id && !aliases.has(record.legacy_id)) aliases.set(record.legacy_id, record.id);
-  }
-  return aliases;
-}
-
-/** The ids of `records` that `text` cites, by uuid or legacy alias, in order of first citation. */
-export function citedRecordIds(text: string, aliases: Map<string, string>) {
-  return [...new Set(citedTokens(text).flatMap((token) => aliases.get(token) ?? []))];
-}
-
 /** Split prose into text and cited-record segments, for linkification. */
 export function splitCitations(text: string, aliases: Map<string, string>) {
   const segments: Array<{ text: string; id?: string }> = [];

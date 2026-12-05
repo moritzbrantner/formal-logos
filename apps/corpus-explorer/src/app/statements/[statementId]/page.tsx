@@ -1,6 +1,5 @@
 import Link from "@/components/link";
 
-import { treeHref } from "@/lib/argument-tree";
 import { PropositionStructure } from "@/components/proposition-structure";
 import { getStructureReport } from "@/lib/proposition-structure";
 import { StrengthComparisons } from "@/components/strength-comparisons";
@@ -64,8 +63,8 @@ export default async function StatementPage({ params }: StatementPageProps) {
 
   return (
     <article className="max-w-5xl">
-      <Link className="link-quiet text-sm" href="/state">
-        ← State of the case
+      <Link className="link-quiet text-sm" href="/">
+        ← Worldview Explorer
       </Link>
       <div className="mt-10 flex flex-wrap items-center gap-3">
         <StatementStateMark state={state} />
@@ -93,7 +92,6 @@ export default async function StatementPage({ params }: StatementPageProps) {
       </section>
 
       <Link className="link-quiet mt-4 inline-block text-sm" href={`/dossiers/${statement.id}#assessments`}>Research judgments, senses, rivals and attempt log →</Link>
-      <Link className="link-quiet mt-2 block text-sm" href={treeHref(statement.id)}>Argument tree with this proposition as root →</Link>
 
       <StrengthComparisons comparisons={comparisonsForStatement(getStrengthComparisons(), statement.id)} />
 

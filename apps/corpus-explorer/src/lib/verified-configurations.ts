@@ -1,5 +1,6 @@
 import path from "node:path";
 
+import type { CertifiedBeliefCore } from "./belief-conflicts";
 import type { RegisteredConfigurationCase } from "./configuration-cases";
 import { truthText } from "./truth-cli";
 
@@ -142,4 +143,41 @@ export function getVerifiedConfigurations(): VerifiedConfigurationBundle | null 
     }
   }
   return cached;
+}
+
+/**
+ * The distinct producer-certified incompatible cores of one configuration
+ * case, smallest first. Only selections the producer marks "verified
+ * incompatible" contribute; nothing is classified here.
+ */
+export function certifiedCores(configuration: VerifiedConfigurationCase): Array<ConfigurationCore & { key: string }> {
+  const reports = [
+    ...configuration.configurations,
+    ...configuration.assumption_space.nodes.filter((node) => node.kind === "terminal").map((node) => node.report),
+  ];
+  const unique = new Map<string, ConfigurationCore & { key: string }>();
+  for (const selection of reports) {
+    if (selection.status !== "verified incompatible") { continue; }
+    for (const core of selection.incompatible_cores) {
+      const key = `${[...core.statement_ids].sort().join("|")}::${[...core.result_ids].sort().join("|")}`;
+      if (!unique.has(key)) { unique.set(key, { ...core, key }); }
+    }
+  }
+  return [...unique.values()].sort((a, b) => a.statement_ids.length - b.statement_ids.length || a.key.localeCompare(b.key));
+}
+
+/** Every certified core as a belief-conflict input, with its semantic profile spelled out. */
+export function certifiedBeliefCores(
+  bundle: VerifiedConfigurationBundle | null,
+  nameOf: (id: string) => string,
+): CertifiedBeliefCore[] {
+  return (bundle?.cases ?? []).flatMap((configuration) => certifiedCores(configuration).map((core) => ({
+    key: configuration.id + "::" + core.key,
+    caseId: configuration.id,
+    caseLabel: nameOf(configuration.id),
+    resultLabels: Object.fromEntries(core.result_ids.map((resultId) => [resultId, nameOf(resultId)])),
+    profile: `Profile ${configuration.semantics.id} · Logic ${configuration.semantics.logic} · Frame ${configuration.semantics.frame} · Domain ${configuration.semantics.domain} · Identity ${configuration.semantics.identity} · Vocabulary ${configuration.semantics.vocabulary}`,
+    statementIds: core.statement_ids,
+    resultIds: core.result_ids,
+  })));
 }

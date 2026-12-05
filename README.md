@@ -84,7 +84,7 @@ truth/                          Rust corpus validation, navigation, and research
 verifier/                       Rust Comparator implementation
 scripts/verify-result.sh        run Comparator for one result
 scripts/bootstrap-verifier.sh   build pinned verification tools
-apps/corpus-explorer/           static scholarly corpus explorer
+apps/corpus-explorer/           static Worldview Explorer site (GitHub Pages)
 ```
 
 There is intentionally no RDF, graph database, embedding index, identity resolver, or application database in the MVP. Those can be derived later from the verified corpus if a concrete need appears.
@@ -171,9 +171,7 @@ bun run dev
 
 Run `bun run typecheck`, `bun run test`, `bun run lint`, and `bun run build` to validate the web application. The production build writes the static site to `apps/corpus-explorer/out/`.
 
-The `/skeleton/` view follows the designated root route: checked connections and supporting results, open premises, and explicitly recorded next gaps. A conditional connection is distinct from a discharge from established premises; source support alone discharges nothing.
-
-The homepage is the epistemic-frontier graph: connected proposition dots, explicit inference junctions, and research obligations derived from the typed corpus and its authoritative closure report. Disconnected source-only statements remain searchable without cluttering the initial canvas. The graph's deterministic layout is a presentation projection, never a canonical relation or proof record. Claim pages separately expose pinned primary-source witnesses and interpretations, and premise dossiers collect source readings, previous attempts, and remaining blockers without promoting them to verified consequences.
+The homepage is the Worldview Explorer (#2220): one proposition at a time to accept, reject or skip, with what follows and what conflicts kept separate from the corpus's own statuses (`docs/github-pages.md`). Statement, result, definition, lexicon and claim pages expose the canonical records, and premise dossiers collect source readings, previous attempts, and remaining blockers without promoting them to verified consequences.
 
 ## Worker loop
 

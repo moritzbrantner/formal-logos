@@ -398,7 +398,7 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
         <span><b>Worldview Explorer</b> · one proposition at a time</span>
         <span>
           {answered} answered · {checkedCount} follow (checked) · {candidateCount} candidate · saved on this device ·{" "}
-          <Link href="/forest/assumptions">Review answers</Link>{" "}
+          <Link href="/answers">Review answers</Link>{" "}
           · <button className={styles.textButton} onClick={resetProfile} type="button">Start over</button>
         </span>
       </div>
@@ -502,7 +502,7 @@ export function WorldviewDeck({ core }: { core: DeckCore }) {
             <div className={styles.info}>
               <p className={styles.eyebrow}>Deck finished</p>
               <h1 className={styles.proposition}>No open proposition is left on the routes to the main question.</h1>
-              <p className={styles.commit}>Every card shown here is answered, follows from your answers, or conflicts with them. Premises whose recorded text is still a research note are held back until they have visitor summaries (<a href="https://github.com/moritzbrantner/formal-logos/issues/2328">#2328</a>). You can review and revise any answer in the <Link href="/forest/assumptions">assumption explorer</Link>, or start over.</p>
+              <p className={styles.commit}>Every card shown here is answered, follows from your answers, or conflicts with them. Premises whose recorded text is still a research note are held back until they have visitor summaries (<a href="https://github.com/moritzbrantner/formal-logos/issues/2328">#2328</a>). You can review and revise any answer on the <Link href="/answers">answers page</Link>, or start over.</p>
             </div>
           </article>
         )}
