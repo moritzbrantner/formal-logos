@@ -1,0 +1,11 @@
+{
+  "id": "71a2f1ba-6c87-489d-b98e-f17b54fc61b8",
+  "label": "Apply contingent-proposition PSR to local contingent existence through the token bridge",
+  "argument_id": "82d7e8e4-8133-42ba-88bb-46f52ab377ee",
+  "challenge_module": "TruthCore.Results.Explanation.ContingentPSRProjection.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ContingentPSRProjection.Solution",
+  "theorem": "TruthCore.Results.Explanation.ContingentPSRProjection.localExistenceOfContingentFacts",
+  "comparator_config": "results/71a2f1ba-6c87-489d-b98e-f17b54fc61b8/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional support option for 608a262d. The proposition and token commitments use different relation types, linked by the explicit projection premise. No reason adequacy, causal bridge, or premise truth is established. The relation is a fixed parameter; an arbitrary constructed token assignment would not vindicate this projection for an intended model."
+}

@@ -13,6 +13,19 @@
   },
   "passages": [
     {
+      "id": "0f8974b0-6de0-4dbd-a3bb-d8cac993072d",
+      "label": "Alexander R. Pruss, Leibnizian Cosmological Arguments, §2.1",
+      "locator": "Leibnizian Cosmological Arguments, §2.1 (The scope of the PSR)",
+      "claim_locator_prefixes": [
+        "§2.1"
+      ],
+      "html_selector": {
+        "heading": "2.1. The scope of the PSR"
+      },
+      "text_sha256": "sha256:cec16595d7821ca6e615f638d6ce76285217d8ebf25dfaae46189308e76006df",
+      "incipit": "2.1. The scope of the PSR"
+    },
+    {
       "id": "dcd89489-28b6-57a4-bf2e-8f49d24f6ab6",
       "label": "Alexander R. Pruss, Leibnizian Cosmological Arguments, Leibnizian Cosmological Arguments, §2.3.2",
       "legacy_id": "PRUSS-LCA-2-3-2",

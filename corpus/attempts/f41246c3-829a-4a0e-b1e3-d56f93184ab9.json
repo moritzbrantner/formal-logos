@@ -1,0 +1,32 @@
+{
+  "id": "f41246c3-829a-4a0e-b1e3-d56f93184ab9",
+  "label": "Pruss’s restricted PSR and the local existence-token projection (#2315)",
+  "statement_ids": [
+    "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+    "5a07cebc-9d3a-438c-8a32-940e9f4e2502",
+    "0879cb85-4cc2-4778-982c-e379f665e3f8"
+  ],
+  "date": "2026-12-05",
+  "kind": "reading",
+  "outcome": "succeeded",
+  "summary": "Pinned and read Pruss §2.1 with existing §2.3.2. Pruss gives a reason to restrict the principle to contingent truths, namely uncertainty about which explanations of necessary truths are available, and considers replies concerning necessary explanation. The actual propositional coverage reading is distinct from possible explanatory coverage, scope at every accessible world, and explanatory quality. The new conditional result projects actual contingent-fact coverage to the local contingent-existence token PSR through explicit truth and token-transfer conditions, keeping the ontology unchanged. On the existing coherent ground false arena, varying only the token relation separates coverage of contingent fact explanations at every world from the local token PSR, and gives a nonvacuous application of the projection. Comparative warrant for a particular necessary or brute stopping point remains open.",
+  "blocker": "A fixed metaphysical application needs an independently interpreted existence proposition and an explanation of the same being’s actual existence that supplies a token in the intended relation. Contingency motivates a question but supplies neither an actual answer nor a sufficient basis for exempting a purported necessary foundation from every explanatory demand.",
+  "evidence": [
+    "e1b6ce53-65e0-47e6-a9b1-dc2e8ea058c4",
+    "daf2023b-ae36-55a2-a995-b0e1585349cf",
+    "71a2f1ba-6c87-489d-b98e-f17b54fc61b8",
+    "232c9b20-be09-491c-b454-b7425fb6a87e",
+    "931e179d-6008-44f5-bc1b-77b16088aa81",
+    "0e1bffc2-b521-52f0-9926-2c227d94dc57",
+    "c5de6a2a-9b29-56ed-87d2-8160e7fa390e",
+    "b7cc3a90-8449-55ce-b864-73ee700ea35f"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "date": "2026-12-05"
+    }
+  ]
+}
