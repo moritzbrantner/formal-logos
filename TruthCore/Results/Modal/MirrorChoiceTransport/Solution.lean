@@ -89,7 +89,10 @@ theorem sameLocalInputs (omits : Bool) :
   · rintro ⟨k, _⟩
     cases k <;> rfl
   · rintro ⟨k, _⟩
-    cases k <;> simp [p, q, swap, here, mirror]
+    cases k with
+    | source => exact ⟨fun _ => rfl, fun _ => rfl⟩
+    | target | otherSource | otherTarget | extra =>
+      constructor <;> intro impossible <;> cases impossible
   · intro k hk
     have h : k.val = .source := sourceOnly k hk
     change 1 = classify omits (mirror k.val)
