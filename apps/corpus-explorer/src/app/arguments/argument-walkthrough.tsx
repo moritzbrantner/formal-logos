@@ -641,7 +641,7 @@ function Summary({ argument, conclusion, decide, go, history, model, name, onOpe
         {" "}Conclusion: <strong>{conclusionText(status)}</strong>.
       </p>
       <p className={deck.note}>
-        {status === "checked-here"
+        {route.status === "supported"
           ? "Under your answers this route's Lean-checked result applies: the conclusion follows if the premises you accepted are true. That does not establish those premises, is not an endorsement, and you may still accept or reject the conclusion yourself."
           : route.status === "blocked"
             ? "A rejected premise blocks this route only. It does not refute the conclusion, and the theorem stays valid; another recorded route may avoid the rejected premise."
