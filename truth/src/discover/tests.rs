@@ -1082,6 +1082,33 @@ fn a_projection_binding_is_flagged_and_named_in_the_spec() {
 }
 
 #[test]
+fn reverse_projection_reporting_specializes_the_premise() {
+    let mut outcome = closed_outcome();
+    outcome["projection"] = json!({
+        "direction": "premise_to_target",
+        "binder": "M.P.R", "bound_to": "N.T.s.field", "structure_binder": "N.T.s",
+        "projection_declaration": "N.Signature.field", "sense": "sense-id"
+    });
+    let flags = projection_filters(&outcome);
+    assert_eq!(flags[0].0, "projection_binding");
+    assert_eq!(
+        flags[0].1,
+        concat!(
+            "binding of premise binder M.P.R to the target projection N.T.s.field (N.Signature.field) ",
+            "specializes the premise under the shared authored sense sense-id"
+        )
+    );
+    outcome["projection_unused"] = json!(true);
+    let flags = projection_filters(&outcome);
+    assert_eq!(flags[0].0, "projection_unused");
+    assert!(
+        flags[0]
+            .1
+            .contains("dropped the premise whose binder M.P.R was projected")
+    );
+}
+
+#[test]
 fn a_conjunctive_bridge_replaces_single_conjunct_bridges() {
     let conjunctive = json!({
         "from": "M.T.Simple ∧ M.T.Eternal", "to": "M.T.σ.IsGod", "fixed": [],
@@ -1321,7 +1348,7 @@ fn tag(
 fn tagged(tags: Vec<parameter_tags::ParameterTag>) -> SenseTags {
     SenseTags {
         tags,
-        bridges: Vec::new(),
+        ..SenseTags::default()
     }
 }
 
