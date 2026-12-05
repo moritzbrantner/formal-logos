@@ -924,10 +924,10 @@ from what is already settled, as `STIT.necessary_cstit` shows.
 
 `accessibleWorldOfEnsure` reuses `GivingChoice.Admissible` to obtain
 metaphysical accessibility under the history-to-world interpretation.
-`powerOfEnsuredAlternative` can replace the direct productive
-interpretation if the target is nonactual, the Aristotelian grounding
-direction applies, and the actual power holder it supplies is identified
-with the selected actor. The first-source application remains
+`powerOfEnsuredAlternative` uses that same `GivingChoice.Admissible`
+premise. With target nonactuality, Aristotelian grounding and identification
+of the resulting actual holder with the selected actor, it supplies the
+target power through the world interpretation. The first-source application remains
 underdetermined. The next test is a specified pair of available
 operations with a justified map covering the target cell's independently
 varying outcomes, then evidence of productive initiation by the same
