@@ -2179,13 +2179,12 @@ research the owner asked for remains open):
   #746's note itself applies one uniform set of tests to every stop, which is
   closer to rules 1 and 2.
 
-**Bridge `4ec6dd89`.** Dominance gives a pro tanto comparative reason only if
-the criteria are relevant to the epistemic aim, no omitted relevant criterion
-reverses the order, and the options are available. The rule-robust verdict
-here still rests on the contested rule-2 predicate, so robustness across these
-rules does not remove the dependence on a contested premise; omitted criteria
-(reliability, empirical fit, slice 1's eligibility) and practical costs are
-untouched.
+**Bridge `4ec6dd89`.** A pro tanto comparative reason requires warrant for
+the relevance of the chosen criteria to the epistemic aim and for the options'
+availability. The rule-robust verdict here rests on the contested Rule 2
+predicate. An overall ranking also needs to consider omitted criteria such
+as reliability, empirical fit, and slice 1's eligibility, along with practical
+costs when the decision is practical.
 
 The result is placed as a structural `tests` diagnostic of `608a262d` by
 analogy only: rule 1 parallels that premise's contingent-only scope, but the
