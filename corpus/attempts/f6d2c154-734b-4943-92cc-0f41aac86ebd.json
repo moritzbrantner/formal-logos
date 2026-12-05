@@ -29,10 +29,10 @@
     "assessment": "In the compiled structural application, the foundation dominates declining across all three rules exactly when the selected Rule 2 test passes. The matched cases distinguish a borrowed ground, a full ground assigned to the other bearer, and target-copy content. The formal application gives a criterion beyond necessity. Applying it to an actual proper nature still requires warrant for its content, evidential access and complete grounding direction. The diagnostic gives a pro tanto comparison only with warrant for the chosen criteria and available options; the F6 reason mapping and root-premise support remain open.",
     "next_test": "Identify the same actual bearer and propose independently warranted, obtaining proper-nature content. Distinguish evidence for actual exemplification from knowledge of essence content, then test the complete ground and the warrant for using it. Assess a primitive or identity-based stop against its own explicit explanatory criterion at matching scope.",
     "note": "docs/notes/epistemic-reasons-preconditions.md#a-fixed-foundation-application-of-rule-2",
-    "reviewed_revision": "11d313c6ab53dc57bf385cf57cf353e1ef9e37ce",
-    "review": "unreviewed",
+    "reviewed_revision": "d2b8c270cfc18815c5e200f588d37191e9ddd46b",
+    "review": "accepted_qualified",
     "publication": "unpublished",
-    "evidence": "The independent semantic challenge requested scope repairs to the application, the provenance and evidence language, and the comparative-reason boundary. The revised wording is prepared for recheck. The earlier finite comparison was accepted with qualifications at a486efe9a and published through PR #2331.",
+    "evidence": "Independent semantic challenge accepted the repaired scope at d2b8c270c. Qualifications: fixed foundation against declining; assigned nature tags and finite evidence-class separation; actual proper nature, evidence, and complete-ground application remain open. The pro tanto bridge and F6 mapping remain open. The earlier finite comparison was accepted with qualifications at a486efe9a and published through PR #2331.",
     "supersedes": "The 2026-12-02 next test to give Rule 2 an independently variable criterion is complete for the fixed foundation-versus-declining application. The earlier verdict comparing the distinct foundations remains recorded in the same note."
   },
   "workers": [
@@ -53,6 +53,12 @@
     },
     {
       "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-05"
+    },
+    {
+      "role": "review",
       "provider": "codex",
       "model": "gpt-6",
       "date": "2026-12-05"
