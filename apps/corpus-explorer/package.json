@@ -11,8 +11,6 @@
     "test": "bun test src",
     "typecheck": "tsc --noEmit",
     "test:browser": "bun --max-http-header-size=65536 test tests/*.browser.test.ts",
-    "test:stories": "bun --max-http-header-size=65536 test tests/*.stories.test.ts",
-    "stories:coverage": "bun tests/forest-story-model.ts",
     "configuration-inputs": "cd ../.. && cargo build --locked --release --quiet -p truth && target/release/truth configuration-report --build-input",
     "structure-inputs": "cd ../.. && cargo build --locked --release --quiet -p truth && target/release/truth structure-report --build-input",
     "strength-inputs": "cd ../.. && cargo build --locked --release --quiet -p truth && target/release/truth strength-report --build-input"
@@ -21,14 +19,12 @@
     "@fontsource-variable/inter": "latest",
     "@fontsource/jetbrains-mono": "latest",
     "@xyflow/react": "latest",
-    "d3-force": "^3.0.0",
     "next": "latest",
     "react": "latest",
     "react-dom": "latest"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "latest",
-    "@types/d3-force": "3.0.10",
     "@types/node": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",
@@ -36,7 +32,6 @@
     "eslint-config-next": "latest",
     "playwright": "1.65.1",
     "tailwindcss": "latest",
-    "typescript": "6.0.3",
-    "xstate": "5.33.4"
+    "typescript": "6.0.3"
   }
 }

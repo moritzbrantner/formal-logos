@@ -2,7 +2,7 @@ import { afterAll, beforeAll, expect, test } from "bun:test";
 import path from "node:path";
 import { chromium, type Browser } from "playwright";
 import { label, uid } from "./corpus-records";
-import { expectCount, expectCountAtLeast } from "./browser-waits";
+import { expectCount } from "./browser-waits";
 
 let browser: Browser;
 let server: ReturnType<typeof Bun.serve>;
@@ -74,13 +74,6 @@ test("certified comparisons preserve selected backgrounds, all obligations and s
   await page.waitForURL("**/results/**");
   expect(page.url()).toContain("/results/");
   await expectCount(page.getByRole("region", { name: "Certified strength comparisons", exact: true }), 1);
-  await page.goto(`${base}comparisons/`);
-  const all = page.locator("[data-strength-comparison]");
-  await expectCountAtLeast(all, 3);
-  await expectCountAtLeast(page.locator('[data-strength-role="allowed_cases"]'), 1);
-  await expectCountAtLeast(page.locator('[data-strength-role="remainder_identity"]'), 1);
-  expect(await page.locator("main").innerText()).toMatch(/at.?most.?one/i);
-  expect(await page.locator("main").innerText()).toContain("No claim of a unique or minimal");
   expect(errors).toEqual([]);
   await page.close();
 }, 60000);

@@ -1,23 +1,11 @@
-import { readFileSync } from "node:fs";
-import path from "node:path";
-
 import { getCorpus, type Corpus } from "./corpus";
-import { areaOfNamespace, laneOfNamespace, parseAreas } from "./graph-areas";
 import { getFrontierReport } from "./site-state";
 import { buildPropositionGraph, type PropositionGraph } from "./proposition-graph";
 
-let cachedAreas: string[] | undefined;
-
-/** `AREAS` of scripts/root_imports.py, the single list of import areas. */
-export function getImportAreas() {
-  cachedAreas ??= parseAreas(readFileSync(path.resolve(process.cwd(), "../../scripts/root_imports.py"), "utf8"));
-  return cachedAreas;
-}
-
-/** Build-time assembly of the /graph data from the corpus JSON and Lean sources. */
+/** Build-time proposition graph (statements, arguments, results and the frontier report) for the deck and the answers page. */
 export function getPropositionGraph(corpus: Corpus = getCorpus()): PropositionGraph {
   const report = getFrontierReport();
-  const graph = buildPropositionGraph({
+  return buildPropositionGraph({
     statements: corpus.statements,
     claims: corpus.claims.map((claim) => ({
       id: claim.id,
@@ -37,13 +25,4 @@ export function getPropositionGraph(corpus: Corpus = getCorpus()): PropositionGr
     results: corpus.results,
     relations: corpus.relations,
   }, report);
-  const areas = getImportAreas();
-  return {
-    ...graph,
-    statements: graph.statements.map((statement) => ({
-      ...statement,
-      area: areaOfNamespace(statement.namespace, areas),
-      lane: laneOfNamespace(statement.namespace),
-    })),
-  };
 }

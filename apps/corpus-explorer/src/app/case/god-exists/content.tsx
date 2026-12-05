@@ -1,6 +1,5 @@
 import Link from "@/components/link";
 import { JudgmentReader } from "@/components/judgment-reader";
-import { treeHref } from "@/lib/argument-tree";
 import { caseArgumentHref, casePremiseHref, GOD_EXISTS, type currentCase } from "@/lib/current-case";
 import { getBuildInfo, sourceUrl } from "@/lib/site-state";
 
@@ -86,7 +85,7 @@ export function CasePremiseDetail({ view, premise }: { view: Case; premise: Prem
     <p className="mt-3"><StatementLink id={premise.statement.id} names={names} /> · <code>{premise.statement.id}</code></p>
     <Revision revision={view.revision} />
     <p className="mt-3">{premise.established ? "Established" : "Not established"} under the recorded closure rules. <Assumption premise={premise} /> Conditional derivations remain conditional on their premises.</p>
-    <p className="mt-3"><Link className="link-quiet" href={`/dossiers/${premise.statement.id}`}>Full research dossier: sources, findings, objections, blockers and next tests</Link> · <Link className="link-quiet" href={treeHref(premise.statement.id)}>Explore connections</Link></p>
+    <p className="mt-3"><Link className="link-quiet" href={`/dossiers/${premise.statement.id}`}>Full research dossier: sources, findings, objections, blockers and next tests</Link></p>
     <section className="record-section">
       <h2 className="eyebrow">Complete immediate support bundles</h2>
       <Bundles bundles={premise.bundles} names={names} />

@@ -7,8 +7,8 @@ import "@xyflow/react/dist/style.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Truth Core — Epistemic frontier",
-  description: "Explore established propositions, conditional proofs, and the open premises at the epistemic frontier.",
+  title: "Worldview Explorer — Formal Logos",
+  description: "Accept, reject or skip one proposition at a time and see what follows, what conflicts, and what each answer commits you to.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

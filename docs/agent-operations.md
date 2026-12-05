@@ -28,7 +28,7 @@ Shared tables and import lists are generated, never hand-edited (#416). Lean imp
 
 Use this workflow when a sense/rival comparison is the selected question; it is not a prerequisite for every investigation in the systematic loop.
 
-Before research, inspect `/progress` in the corpus explorer and the target's `/dossiers/<statement-uuid>#research-comparison`; use `target/release/truth context <ARGUMENT-OR-RESULT-ID>`, `target/release/truth dossier <STMT-ID>` for every touched premise, `target/release/truth brief <STMT-ID>` for prior rivals and judgments, and `target/release/truth related <STMT-ID>` before introducing vocabulary. These views reuse canonical corpus evidence; they are not a separate status registry.
+Before research, inspect the target's `/dossiers/<statement-uuid>#research-comparison` in the corpus explorer; use `target/release/truth context <ARGUMENT-OR-RESULT-ID>`, `target/release/truth dossier <STMT-ID>` for every touched premise, `target/release/truth brief <STMT-ID>` for prior rivals and judgments, and `target/release/truth related <STMT-ID>` before introducing vocabulary. These views reuse canonical corpus evidence; they are not a separate status registry.
 
 - Pick a bounded root-route target and a named rival/sense question. Use a finite, explicitly scoped set of relevant senses. Do not presume coverage or exclusivity; make either an explicit obligation when an inference uses it. Absent mappings remain unknown or untested.
 - Compare within the same meaning, witness, domain and frame. Each cell records a checked exclusion under listed premises, model-witnessed compatibility of the selected bundle, an unresolved exact gap, or untested. An absent refutation is not compatibility; a finite countermodel is not global incompatibility.

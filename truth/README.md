@@ -800,8 +800,8 @@ so one shared report supplies them (`frontier::ViewReports`); only
 `reaching_root_statements` and the root's routes are recomputed per statement,
 by the same walk and route computation the full report uses. On the real corpus
 this takes about 35 s for all 4,587 statements against about 1.2 s per single
-call. The corpus explorer uses it to prebuild its `/tree` pages
-(`docs/github-pages.md`).
+call. The corpus explorer once used it to prebuild its `/tree` pages, retired
+with the legacy frontend in #2236.
 
 ## `index`
 
@@ -1182,8 +1182,7 @@ Ports of the navigation subcommands of `scripts/corpus.py`
 The frozen goldens `truth/tests/golden/navigation/` (recorded by the retired `scripts/truth_parity/navigation.py`) compare every command with Python on
 the real corpus and on the `check` fixture (byte-identical text and stdout,
 the rewritten files, the same `corpus error:` line and exit code 2 on broken
-variants). `scripts/verify-all.sh` lists results with `truth results`; the
-explorer's next-work browser test reads `truth next-steps`. The Python
+variants). `scripts/verify-all.sh` lists results with `truth results`. The Python
 implementations stay until their retirement (#954, R2).
 
 ## `orphans`

@@ -115,9 +115,8 @@ TOOLING_PATTERNS = (
 
 # What the explorer build and its browser tests run, apart from corpus data: the app, the
 # workspace manifests, the data files the Rust CLI it shells out to reads besides the
-# corpus, the Python it imports or shells out to (bundle_audit.py and its imports, the
-# AREAS text of root_imports.py, the pilot fixture) and the workflows. The CLI itself
-# (truth/*) is tooling, which runs the browser jobs too.
+# corpus, the Python it imports or shells out to (bundle_audit.py and its imports) and the
+# workflows. The CLI itself (truth/*) is tooling, which runs the browser jobs too.
 # test_affected_results.py checks this list against the explorer's sources.
 EXPLORER_INPUT_PATTERNS = (
     "apps/corpus-explorer/*",
@@ -139,10 +138,6 @@ EXPLORER_INPUT_PATTERNS = (
     "scripts/worker_env.py",
     "scripts/PropositionStructure.lean",
     "scripts/CheckStrength.lean",
-    "scripts/root_imports.py",
-    # root_imports.py imports it to detect fully converted areas (#986).
-    "scripts/convert_to_module.py",
-    "scripts/testdata/objective-truth-pilot.json",
     "scripts/testdata/frontier-transcription-closure.json",
     ".github/workflows/*",
     ".github/actions/*",

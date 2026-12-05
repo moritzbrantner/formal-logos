@@ -3,7 +3,6 @@ import path from "node:path";
 
 import type { Corpus } from "./corpus";
 import { truthJson } from "./truth-cli";
-import type { NextStepsReport } from "./next-steps";
 import { DEFAULT_ROOT_STATEMENT_ID } from "./proposition-graph";
 
 /**
@@ -21,8 +20,6 @@ import { DEFAULT_ROOT_STATEMENT_ID } from "./proposition-graph";
  * otherwise "bare". Supported and stated are both undefended.
  */
 export type FrontierDepth = "bare" | "supported" | "stated";
-
-export const FRONTIER_DEPTHS: readonly FrontierDepth[] = ["bare", "supported", "stated"];
 
 /** Plain-language description of each depth, for marks and legends. */
 export const FRONTIER_DEPTH_DESCRIPTIONS: Record<FrontierDepth, string> = {
@@ -148,7 +145,6 @@ export type StrengthOrderEntry = {
 
 export type FrontierReport = {
   /** Produced by Python frontier; clients only display this projection. */
-  next_steps?: NextStepsReport;
   root: string;
   root_known: boolean;
   transcription_flags: TranscriptionFlag[];

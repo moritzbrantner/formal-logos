@@ -7,7 +7,6 @@ import {
   claimsForStatement,
   disambiguationsForDefinition,
   findArgument,
-  findCandidate,
   findClaim,
   findDefinition,
   findInference,
@@ -88,7 +87,7 @@ function expectQueriesToMatchScans(corpus: Corpus, sampleSize = Infinity) {
     [corpus.sources, findSource], [corpus.passages, findPassage],
     [corpus.statements, findStatement], [corpus.claims, findClaim],
     [corpus.inferences, findInference], [corpus.arguments, findArgument],
-    [corpus.results, findResult], [corpus.candidates, findCandidate],
+    [corpus.results, findResult],
     [corpus.definitions, findDefinition],
   ] as const;
   for (const [records, find] of finders) {

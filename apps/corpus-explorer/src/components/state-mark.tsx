@@ -59,7 +59,3 @@ export function ResultKindMark({ kind }: { kind: ResultKind }) {
     <Mark tone="proved">Verified derivation</Mark>
   );
 }
-
-export function DepthMark({ depth }: { depth: FrontierDepth }) {
-  return <Mark tone={depth === "bare" ? "objection" : depth === "supported" ? "transcription" : "open"} title={FRONTIER_DEPTH_DESCRIPTIONS[depth]}>{depth}</Mark>;
-}
