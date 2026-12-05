@@ -28,7 +28,9 @@
     "c762879f-0003-4c36-98d3-9754e59f484e",
     "97f36b71-ca83-46ac-a50f-0dbb36519af3",
     "08febbbd-ef34-4b73-b909-6025e3e99c51",
-    "f6c30939-6a27-4818-87cd-57162bafd31d"
+    "f6c30939-6a27-4818-87cd-57162bafd31d",
+    "PR-2387",
+    "PR-2391"
   ],
   "current_assessment": {
     "date": "2026-12-05",
@@ -65,6 +67,13 @@
       "role": "author",
       "provider": "codex",
       "model": "gpt-6",
+      "date": "2026-12-05"
+    },
+    {
+      "role": "repair",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
       "date": "2026-12-05"
     }
   ],
