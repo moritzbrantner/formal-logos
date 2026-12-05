@@ -812,7 +812,11 @@ contingency `c94b5446` on that frame's ground profile. The two conclusions
 depend on the same initial bridge and share its evidence. The concrete
 contingency result is substantive at its own node. Its connection to the
 case root passes through existing transcription-closed steps. In either
-application, the bearer with the power is held fixed across the derivation.
+application, the bearer with the power is held fixed across the derivation. Applying
+this argument to an actual producer requires identifying that holder as
+existing at w. The theorem assumes a PowerFor instance at w and uses
+initiator presence at an accessible realization. Actual existence of the
+holder is a separate condition in AristotelianGroundingFor.
 
 The matched control `5f15af72` fixes the four world tokens, a CPT
 involution, accessibility and the holder's two available outcomes. The
@@ -856,8 +860,11 @@ underdetermined.
 **Next test.** Specify an enabled transformed exercise with independently
 motivated joint output constraints. For the concrete contingency route,
 either justify an output description that preserves the relevant bearer's
-exclusion across its accessible realizations, or justify power for the
-exact CPT token and reuse the local chirality and reversal premises. A
+exclusion across its accessible realizations, or justify accessibility of the exact CPT token. The latter can use power
+for the singleton together with initiator presence specialized to that
+singleton, or an independent accessibility premise. Once exact-token
+accessibility is available, the local chirality and reversal premises
+supply the designated bearer's absence there. A
 grain that identifies the actual and opposite descriptions defeats the
 first contrast test. Both scenarios leave the question of an exact
 terminus's sufficient explanation on the separate relation-of-reason route.
