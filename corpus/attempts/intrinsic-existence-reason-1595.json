@@ -52,5 +52,23 @@
     "publication": "merged",
     "evidence": "PR-1742; issue #1730 and existing #143; worker b0080a2; independent reviewer 60f54727: no findings; final CI passed. Acceptance covers qualified synthesis only, not premise establishment.",
     "supersedes": "Earlier pending-review and proposed-disposition descriptions of this bounded group delivery only; prior substantive judgments and their qualifications remain as explicitly retained in the note."
-  }
+  },
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "date": "2026-12-05",
+      "pr": "PR-2393"
+    },
+    {
+      "role": "repair",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "date": "2026-12-05",
+      "pr": "PR-2393"
+    }
+  ]
 }
