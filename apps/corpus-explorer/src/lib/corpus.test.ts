@@ -8,6 +8,7 @@ import {
   findResult,
   findStatement,
   getCorpus,
+  recordRef,
   resultsForClaim,
   termsFor,
   usesOfTerm,
@@ -53,6 +54,8 @@ describe("corpus reader", () => {
     expect(successor?.argument.id).toBe("83933a50-4d49-4ef8-9761-6dbd3a1b655e");
     expect(corpus.supersededResults.get("eefabfd5-7e32-5fee-9771-c2e65e3daa65")?.argument.conclusion_statement_id)
       .toBe(successor?.argument.conclusion_statement_id);
+    expect(recordRef(corpus, "15374d2f-4765-51a9-9808-0ff403ddb013")?.kind).toBe("argument");
+    expect(recordRef(corpus, "eefabfd5-7e32-5fee-9771-c2e65e3daa65")?.kind).toBe("result");
   });
 
   test("reuses a production build snapshot but reloads outside production", () => {

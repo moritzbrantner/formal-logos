@@ -797,13 +797,20 @@ function identityOf(record: RecordIdentity, kind: CorpusKind): CorpusRecordRef {
 }
 
 /** Every record by id, with its kind taken from the collection that holds it. */
-export function recordIndex(corpus: Corpus): Map<string, CorpusRecordRef> {
+export function recordIndex(corpus: Corpus | CorpusSnapshot): Map<string, CorpusRecordRef> {
   let index = recordIndexes.get(corpus);
   if (!index) {
     index = new Map();
     for (const [collection, kind] of collectionKinds) {
       for (const record of corpus[collection] as RecordIdentity[]) {
         if (!index.has(record.id)) index.set(record.id, identityOf(record, kind));
+      }
+      // Historical evidence still resolves by id and alias for direct links.
+      if ("supersededResults" in corpus && (kind === "argument" || kind === "result")) {
+        for (const result of corpus.supersededResults.values()) {
+          const record = kind === "argument" ? result.argument : result;
+          if (!index.has(record.id)) index.set(record.id, identityOf(record, kind));
+        }
       }
     }
     for (const [directory, kind] of identityOnlyKinds) {
