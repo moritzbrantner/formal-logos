@@ -584,6 +584,13 @@ closed via transcription from an open leaf (relabeling, not discharge: rule (d) 
   Theory consequence [10000005] (bare -> closed): transcription step 3 [30000003] from Frame validity [10000004]; rests on open premises: Tautology (stronger bare leaf) [10000002] (bare)
 ```
 
+The `closure changes for statements still closed` section (JSON
+`closure_changes`) lists statements that reach the root and are closed in
+both revisions when their closure reason or `closed_open_leaves` set changes
+(#2375). Each JSON row gives the base and head `closed_statements` reasons
+and the added and removed open leaf statement IDs. A grounded proof that
+enters a support cycle uses the ordinary `proved` reason under rule (a).
+
 **Head rules on base data** (owner decision for #954 R3, 2026-11-16): a
 revision is read from its `git archive` extract (its committed corpus and Lean
 sources, in a temporary directory, offline) and judged by this binary's own
