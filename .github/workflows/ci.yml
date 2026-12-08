@@ -480,7 +480,7 @@ jobs:
       # An exact hit restores binaries built from exactly these pins and sources, so the
       # bootstrap (and the Go and Rust toolchains it needs) is skipped; `cargo test` below still
       # needs Rust whenever the library changed.
-      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
         if: steps.verifier.outputs.cache-hit != 'true'
         with:
           go-version: stable
@@ -614,7 +614,7 @@ jobs:
           key: verifier-${{ runner.os }}-${{ steps.lean.outputs.version }}-${{ hashFiles('lean-toolchain', 'scripts/verifier-pins.env', 'scripts/bootstrap-verifier.sh', 'verifier/Cargo.lock', 'verifier/Cargo.toml', 'verifier/src/**') }}
           restore-keys: verifier-${{ runner.os }}-${{ steps.lean.outputs.version }}-
       # Skipped on an exact hit, as in comparator-library.
-      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
         if: steps.verifier.outputs.cache-hit != 'true'
         with:
           go-version: stable
