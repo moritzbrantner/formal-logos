@@ -130,7 +130,7 @@ else:
     for line in Path(args[-1]).read_text().splitlines():
         if line.startswith('#discover '):
             tokens = shlex.split(line)
-            record('search', target=tokens[5], premises=tokens[7:])
+            record('search', target=tokens[5], premises=tokens[7:], config=json.loads(tokens[4]))
             result = json.loads((root / 'solver.json').read_text())
             result['label'] = tokens[1]
             print('DISCOVER-JSON ' + json.dumps(result))
@@ -197,6 +197,51 @@ fn explicit_bundle_is_not_silently_replaced_by_retrieval() {
     );
     let export = calls.iter().find(|c| c["stage"] == "export").unwrap();
     assert_eq!(export["declarations"].as_array().unwrap().len(), 11);
+}
+
+#[test]
+fn exact_bundles_pass_authored_projection_senses_and_their_conflicts_to_lean() {
+    let fixture = fixture("projection-senses");
+    let field = "TruthCore.Target.Sig.P";
+    write(
+        &fixture.0,
+        "corpus/disambiguations/term.json",
+        &json!({"id": "term", "term": "term", "resolution": "distinct senses", "term_label": "TERM", "senses": [
+            {"id": "s1", "label": "TERM_1", "definition_id": "d1", "lean_declaration": field, "lean_parameters": [
+                {"declaration": "TruthCore.Premises.P0", "parameter": "R"}
+            ]},
+            {"id": "s2", "label": "TERM_2", "definition_id": "d2", "lean_declaration": field},
+            {"id": "s3", "label": "TERM_3", "definition_id": "d3", "lean_declaration": field, "retired": {}},
+            {"id": "s4", "label": "TERM_4", "definition_id": "d4", "lean_declaration": "TruthCore.Target.Sig.Other",
+                "lean_parameters": [
+                    {"declaration": "TruthCore.Premises.P0", "parameter": "Q", "arguments": ["x"]}
+                ]}
+        ]})
+        .to_string(),
+    );
+    write(
+        &fixture.0,
+        "corpus/disambiguations/other.json",
+        &json!({"id": "other", "term": "other", "resolution": "common predicate", "term_label": "OTHER", "senses": [
+            {"id": "s5", "label": "OTHER_1", "definition_id": "d1", "lean_declaration": field}
+        ]})
+        .to_string(),
+    );
+    report(&truth(&fixture.0, &["--premise", "STMT-P0"]));
+    report(&truth(
+        &fixture.0,
+        &["--premise", "STMT-P0", "--bind-by-name"],
+    ));
+    let configs: Vec<_> = calls(&fixture.0)
+        .into_iter()
+        .filter(|c| c["stage"] == "search")
+        .map(|c| c["config"].clone())
+        .collect();
+    assert_eq!(
+        configs[0]["projection_senses"],
+        json!([[field, "TERM", "s1"], [field, "TERM", "s2"]])
+    );
+    assert!(configs[1]["projection_senses"].is_null());
 }
 
 #[test]

@@ -32,7 +32,9 @@
     "0f83384c-0661-4134-96da-a1006cd0c7d6",
     "57e958d8-f603-4cfe-aa18-8655a64a453b",
     "PR-1755",
-    "18e050b5-f291-49f3-9f2b-2907fea5b537"
+    "18e050b5-f291-49f3-9f2b-2907fea5b537",
+    "PR-2390",
+    "PR-2391"
   ],
   "blocker": "Assertion: warrant is underdetermined at the moral bridge (beneficial false assertion survives; owners #1439, #1440, #1737) and at divine-cognitive application (the selected existence case gives a finite control; applying it requires an independent account of why the actual exemplar operation takes up this proposition, why that uptake yields actual judgment by the same GOD_4, and why the representation covers the intended assertion domain). Love: the causal-to-recipient-willing application CausalExistenceWilling is the weakest step; natural diffusion / foreseen collateral production survives at fixed effect and target (owner #1459, stopped by owner instruction 2026-11-12). Downstream: no bridge from GodLovesAllExisting to hiddenness love (#1735) and no bearer transport from the same-witness root to the veracity Attitudes bearer.",
   "current_assessment": {
@@ -77,6 +79,13 @@
       "role": "author",
       "provider": "codex",
       "model": "GPT-6",
+      "date": "2026-12-05"
+    },
+    {
+      "role": "repair",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
       "date": "2026-12-05"
     }
   ]
