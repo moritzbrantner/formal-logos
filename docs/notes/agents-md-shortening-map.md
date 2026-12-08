@@ -84,3 +84,30 @@ The two owner statements of 2026-11-25 quoted in #2183 are in A, Lean first and 
 3. **The duplicated premise-reporting rule.** The old file stated it three times: in Worker brief and handoff, Concise reporting item 3 and step 8. It now has one full statement (OPS step 8) and one summary (A, gates). This is not obsolete text, only deduplication; it is listed so the completeness review can check it.
 
 No text was found to be genuinely contradictory once the Lean-first reconciliation above is applied.
+
+## Follow-up: one authoritative statement per rule (#2335)
+
+The owner's Option B on #2335 (2026-12-02) removed the duplication this map left between the three binding documents. Each rule below now has one authoritative statement; the other places cite it by link. No heading or anchor changed, and the invariants keep their numbers.
+
+| Rule | Authority | Now a link or name only |
+| --- | --- | --- |
+| Permanent invariants 1–19 | OPS, Permanent invariants: full wording | A, Permanent invariants (numbers and names) |
+| Atomic work item, verification coverage, self-sweep, draft-PR rule, premise reporting | OPS, steps 1–8 | A, Formalization, verification and review gates (gate names and links) |
+| Generated files; merge `origin/main` before every push | OPS, Generated shared files | A, Lanes and shared files; LOOP, Parallel lanes |
+| Retrieval commands and what they do not certify | OPS, Retrieval before research | A, Premise dossiers and attempts (command names) |
+| Sense/rival comparison procedure | OPS, Systematic sense and rival comparison | A, Argument-first investigation |
+| Naming | OPS, Naming | A, Naming |
+| Head rules on base data | OPS, step 7 | LOOP, Machine-checkable issue acceptance |
+| Reporting, persistence, continuation and stopping | A, Research continuation and stopping | LOOP, steps 4 and 6 and Bounded investigations |
+| Uses and limits of provisional judgments; assent and `owner_approval` | A, Research policy and provisional judgments | LOOP, Provisional judgments and premise warrant |
+| No independent-proof demand; comparative tests and their effect on standing | A, Argument breadth and cumulative warrant | LOOP, Cumulative warrant and support options (elaboration kept) |
+| No aggregate counts as progress | A, Argument breadth and cumulative warrant | A, Connect every library; LOOP, Priority and Progress |
+| Connection plans and idle work | A, Connect every library to the case | LOOP, Progress includes breadth |
+| Support-option progress; no recursive premise defense | A, Worker brief and handoff; Conditional framework exploration | OPS, Systematic sense and rival comparison |
+| When to rerun checks | A, Concise reporting item 6 | OPS, step 7 |
+| Worker ownership, repairs, parallel lanes, no waiting barrier | LOOP, Worker ownership and integration; Parallel lanes | A, Fresh subagents for issue work; LOOP, ownership bullet on waiting |
+| Issue and PR contracts, dispatch and reconciliation | LOOP, GitHub research issue contract; PR completion contract | A, Worker brief and handoff |
+| Semantic grounding questions | LOOP, Semantic grounding of metaphysical relations | A, Semantic grounding (trigger, names, "no relation is causal by its name") |
+| Automated review is not the semantic challenge | LOOP, Independent semantic challenge | A, gates; OPS, step 8 |
+
+Kept on purpose in two places: the claim-vs-type gaps and the Substantive Objection P1 in A, Review guidelines (`@codex review` reads only A), and the Lean-first sentences in LOOP step 2 and Provisional judgments, which the owner asked for in #2183. The review routing of P2s no longer names the closed issue #216.
