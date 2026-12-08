@@ -1,0 +1,55 @@
+{
+  "id": "9728cd34-fb85-44e7-93aa-42e635aed381",
+  "label": "Tested local guarantee transport for the MIRROR_2 outcome power",
+  "date": "2026-12-05",
+  "statement_ids": [
+    "567a23d5-160c-425e-98f2-e22c11a69637",
+    "f243decd-163b-4cab-a78d-827ab973f19f",
+    "cc0a4135-e729-4a79-97de-55eac09d0225",
+    "e137bfa9-c51b-4051-8ba9-15696edf1558",
+    "98435460-20f9-4aae-bee4-fcda2dd6e191",
+    "7cae1111-3537-41c9-8ca8-b22db62689bd"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "#2145 lane M, continuation of #2388. The result composes available source representation, local target coverage, description transport and productive target interpretation to yield covariance 567a23d5 for the same holder on one history-to-world map. A uniform choice-transport guarantee for arbitrary matching outcome predicates characterizes the coverage of one available target cell. The matched assignments support an available target outcome under both choices of an extra history’s cell, but only the assignment without that extra target history admits a guaranteed target choice. This tests the selected-cell condition without grounding any PowerFor claim. The earlier finite control studied accessible descriptions versus exact tokens. This control studies existential versus guaranteed outcomes at a fixed practical decision. The frontier marks covariance derived from the four open premises. Its downstream root connection has transcription_closed provenance.",
+  "blocker": "Application requires a source power that gives a choice guarantee, availability and coverage of some target choice, and productive initiation by the same being under the world interpretation. Modal admissibility and preserving an outcome description do not alone supply productive initiation. The Aristotelian alternative uses GivingChoice.Admissible on the same history-to-world map to obtain metaphysical accessibility and holder presence. It also needs target nonactuality, modal grounding of the accessible outcome in real power, and a reason to identify that power’s actual holder with the original being.",
+  "evidence": [
+    "3ca0e295-256e-4681-9b30-5b3e510bf38a",
+    "5cca0a4d-cdbf-4893-bc8b-a5841672dcfe",
+    "PR-2388"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-05"
+    },
+    {
+      "role": "repair",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-05"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-12-05",
+    "statement_ids": [
+      "567a23d5-160c-425e-98f2-e22c11a69637",
+      "f243decd-163b-4cab-a78d-827ab973f19f",
+      "cc0a4135-e729-4a79-97de-55eac09d0225",
+      "e137bfa9-c51b-4051-8ba9-15696edf1558",
+      "98435460-20f9-4aae-bee4-fcda2dd6e191"
+    ],
+    "scope": "Transport of an available guaranteeing choice for a fixed MIRROR_2 outcome description and its application to productive outcome power.",
+    "assessment": "Local backward coverage and availability determine uniform preservation of a guarantee under the fixed outcome map. The two matched assignments allow the target outcome and differ on guaranteed choice. The powers route is conditionally supported at the covariance node. Its metaphysical application remains underdetermined at the source guarantee cc0a4135, local coverage f243decd, description transport e137bfa9 and same-source productive interpretation 98435460.",
+    "next_test": "Identify a fixed producer and actual history, and justify the availability and full target-cell coverage of a matching alternative operation. Distinguish an operation securing the target description from one that can lead to it. Then establish productive initiation by the same being in those representations.",
+    "note": "docs/notes/simplicity-collapse-555.md#transporting-an-available-choice-2026-12-05-2145-lane-m",
+    "reviewed_revision": "9d3107f7762c3aa36eac5073837ef4bd714dfa71",
+    "review": "accepted_qualified",
+    "publication": "unpublished",
+    "evidence": "Independent semantic re-review accepted the repaired scope at the named revision. The challenge checked the same agent, actual world and description in the typed covariance derivation, the extra history absent from the source image, the limited uniform-transport characterization, and explicit GivingChoice.Admissible in the Aristotelian alternative. The conclusion remains conditional and has transcription_closed downstream root provenance.",
+    "supersedes": "None. The comparison answers the guarantee-transport part of 567a23d5. The earlier assessment of real CPT covariance and bearer exclusion remains open."
+  }
+}

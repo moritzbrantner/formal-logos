@@ -9,8 +9,8 @@
   "date": "2026-11-30",
   "kind": "derivation",
   "outcome": "blocked",
-  "summary": "Continued #2305 at the actual-bearer availability crux. Reused the mixed existence/exercise carrier, JointGroups, FullSupply and the existing trap obstruction. An unregistered candidate lifts a received-bearer region to both kinds of token, including required constitutive/enabling inputs rather than identifying all dependencies with productive contributions. A second candidate traces a mixed full-supply certificate to actual root access or a specific unmapped existence group on an actual ground-ancestor, retaining a genuine constitutive rival without inventing causal edges. The mapped case can feed, by instantiation not checked here, the existing q3a4 sourceOfAccess and world-relative necessary-foundation routes with their distinct bridges. Matched whole controls and 65,536 finite trap-preserving configurations and 24,000 path-audit target comparisons passed in Python; these are structural diagnostics only. See docs/notes/explanatory-closure-745.md, Can a constituted whole remove the bearer-actuality deficit? and the linked scratch candidate. Prior reviewed conditional judgment is retained; no premise established. The scratch elaborated with lake env lean on 2026-12-02 after one repair in rootOrGap; the independent semantic challenge (REPAIR, no P1) was applied.",
-  "blocker": "The candidates are unregistered helpers with no Comparator certificate (scratch in #2317; promoted to the library module TruthCore.Causality.ConstitutiveSupply by #2316, where noFullSupplyInCut now follows from the general entry lemma). The substantive application still needs evidence of the actual required bearer-availability inputs and a justified full productive account with legitimate existence stops, or a positively warranted global existence-conveying explanation on the same scope. The one-recipient result does not discharge universal CCR, contingent dependence, modal support coverage or same-witness attribute bridges.",
+  "summary": "Reused all-borrowed, joint-contribution, global-admission and strict/weak controls against one actual sender and the distinct question of the sender’s own existence. 2026-12-05, base 3b8dd8602816cfc47e5dade5f342c321ebe8b610: reused the actual shared-socket sender trial, rerun with matching fresh payloads and distinct kernel sender PIDs. Compared wholly borrowed supply, genuine joint contribution with a retained input, global admission, and the repaired and entry-only strict/weak controls against the same writer's actuality at its own send. The trace warrants attribution of the transmission, while the writer's existential realization and any PLG reading remain open. See docs/notes/explanatory-closure-745.md#exercise-provenance-and-the-writers-existence-1724-2026-12-05. Scratch/q44-borrowed-supply/MixedEsseApplication.lean composes the existing rootAccessOfMappedFullSupply and sourceOfAccess for one selected x on the fixed esseCauseGraph. Actuality of existence effects comes from mapped ActualEsseCause edges. At stops the cause-to-receipt premise and independently warranted actual presence and non-reception exclude omitted incoming causes in the full relation. The conditional conclusion retains distinct-esse causal coverage and excluded middle. No new corpus proposition, argument or result is registered. The finite-audit result e82069f5 gives a separate universal transfer from particular positive certificates, with applicability open. The scope-specific provisional preference and unrestricted CCR's open status are retained, with independent qualified acceptance of this continuation at 54c37d6637d00b11022cfbd83102bdcf1eff2e56 after a targeted repair of the application premises and audit scope. Earlier checkpoint: Continued #2305 at the actual-bearer availability crux. Reused the mixed existence/exercise carrier, JointGroups, FullSupply and the existing trap obstruction. An unregistered candidate lifts a received-bearer region to both kinds of token, including required constitutive/enabling inputs rather than identifying all dependencies with productive contributions. A second candidate traces a mixed full-supply certificate to actual root access or a specific unmapped existence group on an actual ground-ancestor, retaining a genuine constitutive rival without inventing causal edges. The mapped case can feed, by instantiation not checked here, the existing q3a4 sourceOfAccess and world-relative necessary-foundation routes with their distinct bridges. Matched whole controls and 65,536 finite trap-preserving configurations and 24,000 path-audit target comparisons passed in Python; these are structural diagnostics only. See docs/notes/explanatory-closure-745.md, Can a constituted whole remove the bearer-actuality deficit? and the linked scratch candidate. Prior reviewed conditional judgment is retained; no premise established. The scratch elaborated with lake env lean on 2026-12-02 after one repair in rootOrGap; the independent semantic challenge (REPAIR, no P1) was applied.",
+  "blocker": "In the sender experiment, the credentials and payload identify the second writer's actual send and its operational inputs. The experiment leaves open the same-act, same-recipient and same-respect map to ActualEsseCause, inductive FullSupply of all required inputs, and independently warranted non-reception or a complete empty incoming esse-cause list at a terminal bearer. A positively warranted constitutive realization could answer the same existential question through a different relation. The unregistered selected-recipient composition leaves universal CCR and the remaining contingent-dependence, modal-coverage and same-witness bridges open.",
   "evidence": [
     "PR-2305",
     "PR-2304",
@@ -18,7 +18,14 @@
     "e0907d07-1e34-54cb-b60a-7290cc11f397",
     "4f4fab04-0de2-4481-b2db-52ae972321a3",
     "c6d92415-0a65-4f5d-8d1d-147f1fe55592",
-    "PR-2317"
+    "PR-2317",
+    "PR-2330",
+    "74e00870-e0d4-5467-8c09-a75b2a922ce5",
+    "b217ef67-6837-536f-8f5a-e7780e1f4a82",
+    "48541c8f-99f8-4644-9a4e-8312e546e385",
+    "7ab6efe5-0d11-47b3-8969-4833c109d391",
+    "6ff96324-197b-474a-995b-7f486db605b2",
+    "e82069f5-f287-41f7-a6c0-53f260424a1c"
   ],
   "workers": [
     {
@@ -48,6 +55,39 @@
       "model": "claude-opus-5.5",
       "date": "2026-12-02",
       "pr": "PR-2330"
+    },
+    {
+      "role": "author",
+      "provider": "openai",
+      "model": "gpt-6.2",
+      "date": "2026-12-05"
+    },
+    {
+      "role": "repair",
+      "provider": "openai",
+      "model": "gpt-6.2",
+      "date": "2026-12-05"
+    },
+    {
+      "role": "review",
+      "provider": "openai",
+      "model": "gpt-6.2",
+      "date": "2026-12-05"
     }
-  ]
+  ],
+  "current_assessment": {
+    "date": "2026-12-05",
+    "statement_ids": [
+      "20babef7-6ae7-4b48-b72a-f417e8e63136"
+    ],
+    "scope": "Selected sender and the applicability of mixed productive supply in the fixed actual esse relation",
+    "assessment": "The sender trace identifies the second writer’s exercised transmission and shows how a shared arrangement can support a new exercise after the first writer exits. It leaves the actuality of the second writer and the sufficiency of its proposed existential prerequisites open. The modest prior preference for independent availability at exhaustive productive scope is retained. The existing controls and selected-recipient composition identify the premises of a usable conditional application. The evidence leaves unrestricted closed-collection rootedness open.",
+    "next_test": "Identify a proposed contributor to the writer’s actuality at the send and test the same act, recipient and respect, plus time and mode if claimed. For a warranted productive path, validate the named terminal by independent non-reception with the scoped cause-to-receipt bridge, or by a complete incoming-list audit. Reopen the productive comparison on evidence of a sufficing constitutive account of the same existential explanandum.",
+    "note": "docs/notes/explanatory-closure-745.md#exercise-provenance-and-the-writers-existence-1724-2026-12-05",
+    "reviewed_revision": "54c37d6637d00b11022cfbd83102bdcf1eff2e56",
+    "review": "accepted_qualified",
+    "publication": "unpublished",
+    "evidence": "Independent semantic challenge and targeted acceptance at the reviewed revision. The correction exposes the inductive FullSupply premise, the bearer-to-actual-exercise warrant, the domain and Fourth Way dependency of da72ae93, and the negative certificate scope of 6ff96324. The qualified judgment does not claim an actual esse supply witness.",
+    "supersedes": "The q3a4 selected-recipient instantiation was previously unchecked in this attempt. This does not revise the unrestricted CCR or modal-route assessments."
+  }
 }

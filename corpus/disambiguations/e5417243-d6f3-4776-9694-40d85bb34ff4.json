@@ -50,6 +50,14 @@
     {
      "declaration": "TruthCore.Modal.MirrorPowers.CPTDescriptionInitiatorPresentAt",
      "parameter": "PowerFor"
+    },
+    {
+     "declaration": "TruthCore.Modal.MirrorChoiceTransport.ActualPowerHasGuaranteeingChoice",
+     "parameter": "PowerFor"
+    },
+    {
+     "declaration": "TruthCore.Modal.MirrorChoiceTransport.CPTGuaranteeingChoiceIsPower",
+     "parameter": "PowerFor"
     }
    ]
   },

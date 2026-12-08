@@ -9,29 +9,31 @@
   "date": "2026-12-02",
   "kind": "derivation",
   "outcome": "succeeded",
-  "summary": "Per owner decision #2315.Q1 A, ran the #750/#746 foundation comparison under three declared stopping rules side by side (contingent-only, the slice-1 rule; every posit unless a supplied predicate counts it intrinsically explained; each account's own stated criterion, checked against the arena with #746's NecessaryFact and Terminal tests), claiming dominance only where all agree. Checked: slice 1's profile is the contingent-only profile; the matched extension holds under any rule whose verdict on old posits does not worsen (automatic for the first two rules; a countermodel shows own criteria can fail it). In a finite arena with one contingent explanandum: necessary foundations dominate a brute one under rule 1 and under rule 2 only when counted intrinsic (that reading coincides there with rule 1), and tie with it under rule 3; of the two rule-2 readings computed, a necessary foundation dominates declining under all three rules only when counted intrinsic; brute and declining are incomparable under rules 1 and 2; personal and impersonal foundations are never separated. A first-pass analyst warrant assessment of each rule and of bridge 4ec6dd89 is in docs/notes/epistemic-reasons-preconditions.md, Foundations compared under three stopping rules.",
-  "blocker": "No stopping-rule-independent dominance separates foundations from each other; the robust foundation-over-declining verdict rests on rule 2's supplied intrinsic-explanation predicate (the open #750 question), whose favourable reading coincides with rule 1 in the arena. The separate, source-based warrant research for each rule and for the bridge 4ec6dd89 that the owner asked for remains open (only a first-pass analyst assessment is recorded). Omitted criteria (reliability, empirical fit, eligibility) are untouched; infinite and plural foundations are not represented; unresolved questions are compared by set inclusion.",
+  "summary": "Per owner decision #2315.Q1 A, ran the #750/#746 foundation comparison under three declared stopping rules side by side (contingent-only, the slice-1 rule; every posit unless a supplied predicate counts it intrinsically explained; each account's own stated criterion, checked against the arena with #746's NecessaryFact and Terminal tests), claiming dominance only where all agree. Checked: slice 1's profile is the contingent-only profile; the matched extension holds under any rule whose verdict on old posits does not worsen (automatic for the first two rules; a countermodel shows own criteria can fail it). In a finite arena with one contingent explanandum: necessary foundations dominate a brute one under rule 1 and under rule 2 only when counted intrinsic (that reading coincides there with rule 1), and tie with it under rule 3; of the two rule-2 readings computed, a necessary foundation dominates declining under all three rules only when counted intrinsic; brute and declining are incomparable under rules 1 and 2; personal and impersonal foundations are never separated. A first-pass analyst warrant assessment of each rule and of bridge 4ec6dd89 is in docs/notes/epistemic-reasons-preconditions.md, Foundations compared under three stopping rules. Follow-up in TruthCore.Logic.IntrinsicStoppingRule: at fixed q, np, warrant and support, the foundation dominates declining across all three rules iff the selected Rule 2 test passes. The matched application uses a nonempty strict full ground whose inputs carry the assigned nature tag of the candidate bearer and pass #750's evidence-class separation test. The checked variants remove independent supply, change the input to the other bearer's nature tag, or substitute target-copy content. Each separately removes the all-rule verdict. See the fixed-foundation application in the same note.",
+  "blocker": "No stopping-rule-independent dominance separates foundations from each other; the robust foundation-over-declining verdict rests on rule 2's supplied intrinsic-explanation predicate (the open #750 question), whose favourable reading coincides with rule 1 in the arena. The separate, source-based warrant research for each rule and for the bridge 4ec6dd89 that the owner asked for remains open (only a first-pass analyst assessment is recorded). Omitted criteria (reliability, empirical fit, eligibility) are untouched; infinite and plural foundations are not represented; unresolved questions are compared by set inclusion. The follow-up gives an independently variable criterion in the formal diagnostic. Actual application requires identifying the same bearer, warrant for obtaining nature content genuinely proper to it, and warrant for the direction and completeness of the ground records. If actual exemplification entails the target, successful evidence for exemplification fails #750's non-entailment test on that interpretation. Independently knowable essence content still requires a direction and actuality argument. Primitive and identity-based intrinsic intelligibility remain distinct live readings. The #2331 arena leaves the #312 reason and local-existence scope mappings to 608a262d open. Bridge 4ec6dd89 and the mapping to F6 remain open for the pro tanto use of the chosen profile.",
   "evidence": [
     "931e179d-6008-44f5-bc1b-77b16088aa81",
     "c436bc35-74a8-4e51-b114-40a52a9b90fc",
     "PR-2322",
-    "PR-2331"
+    "PR-2331",
+    "48541c8f-99f8-4644-9a4e-8312e546e385",
+    "689c8180-1c0a-558c-84d6-e2aa1e5cdb49"
   ],
   "current_assessment": {
-    "date": "2026-12-02",
+    "date": "2026-12-05",
     "statement_ids": [
       "d8516a89-c0e5-406d-851f-99e2eac385f4",
       "608a262d-08fe-4dfd-9413-67e2ecf35b84"
     ],
-    "scope": "Whether weight-free Pareto dominance, read under each of three declared stopping rules, gives a rule-independent comparative reason to prefer a foundation answering the contingent-only demand of 608a262d over a brute stop or over declining.",
-    "assessment": "It does not separate foundations: necessary over brute holds under the contingent-only rule by construction, under the intrinsic rule only with intrinsic explanation granted (which in the arena coincides with the contingent-only rule), and is parity under each account's own checked criterion. Of the two intrinsic readings computed, only foundation over declining is robust, and only when the foundation is counted intrinsic. Pareto dominance therefore adds no rule-independent comparative support for answering a contingent explanandum by a foundation over a brute stop; the comparison bears on 608a262d by analogy only.",
-    "next_test": "Give rule 2's intrinsic-explanation predicate an independent criterion (for example an essence fact that strictly and fully grounds the existence fact without being grounded by it, as in the #2316 borrowed-region analysis) so it no longer coincides with rule 1 by stipulation; research each rule's warrant and the bridge 4ec6dd89 from sources; add infinite or plural foundations once an arena can represent them.",
-    "note": "docs/notes/epistemic-reasons-preconditions.md#foundations-compared-under-three-stopping-rules-2315-slice-2-2026-12-02",
-    "reviewed_revision": "a486efe9afc8890878d47c008c236dd5fc6796b1",
+    "scope": "Whether the same candidate foundation np dominates declining for the same contingent explanandum q when Rule 2 tests strict full supply, assigned own-nature provenance and evidence-class separation, with the original profile inputs held fixed.",
+    "assessment": "In the compiled structural application, the foundation dominates declining across all three rules exactly when the selected Rule 2 test passes. The matched cases distinguish a borrowed ground, a full ground assigned to the other bearer, and target-copy content. The formal application gives a criterion beyond necessity. Applying it to an actual proper nature still requires warrant for its content, evidential access and complete grounding direction. The diagnostic gives a pro tanto comparison only with warrant for the chosen criteria and available options; the F6 reason mapping and root-premise support remain open.",
+    "next_test": "Identify the same actual bearer and propose independently warranted, obtaining proper-nature content. Distinguish evidence for actual exemplification from knowledge of essence content, then test the complete ground and the warrant for using it. Assess a primitive or identity-based stop against its own explicit explanatory criterion at matching scope.",
+    "note": "docs/notes/epistemic-reasons-preconditions.md#a-fixed-foundation-application-of-rule-2",
+    "reviewed_revision": "d2b8c270cfc18815c5e200f588d37191e9ddd46b",
     "review": "accepted_qualified",
-    "publication": "published",
-    "evidence": "PR #2331. Independent semantic challenge: first pass REPAIR (2 P1, 6 P2), repaired by re-encoding rule 3 as checked own criteria and narrowing claims; re-check ACCEPT with four P3s, applied in a486efe9a. Qualifications: finite analyst arena; two rule-2 readings only; source-based warrant research open.",
-    "supersedes": "none"
+    "publication": "unpublished",
+    "evidence": "Independent semantic challenge accepted the repaired scope at d2b8c270c. Qualifications: fixed foundation against declining; assigned nature tags and finite evidence-class separation; actual proper nature, evidence, and complete-ground application remain open. The pro tanto bridge and F6 mapping remain open. The earlier finite comparison was accepted with qualifications at a486efe9a and published through PR #2331.",
+    "supersedes": "The 2026-12-02 next test to give Rule 2 an independently variable criterion is complete for the fixed foundation-versus-declining application. The earlier verdict comparing the distinct foundations remains recorded in the same note."
   },
   "workers": [
     {
@@ -48,6 +50,18 @@
       "model": "claude-opus-5-5",
       "date": "2026-12-02",
       "pr": "PR-2331"
+    },
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-05"
+    },
+    {
+      "role": "review",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-05"
     }
   ]
 }
