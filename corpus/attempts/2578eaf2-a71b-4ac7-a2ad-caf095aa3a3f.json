@@ -10,7 +10,8 @@
   "outcome": "blocked",
   "summary": "Proposed exact residual for IsPerfect and reverse dependency of full causal coverage on actuality import under explicit same-world effect existence and ExistingInActAt. Finite Boolean evaluation of 262144 assignments checked both residual equivalences and the calibrated causal equivalence (zero mismatches in retained cases); 39 calibrated controls have possession without import. This supports a scope distinction, not a defeat of the rival or independent proof of the generic target. Lean proof and finite Lean model witnesses drafted but not elaborated. Attribution deferred. No corpus result or closure change.",
   "evidence": [
-    "PR-1918"
+    "PR-1918",
+    "PR-2400"
   ],
   "blocker": "Local Lean and truth CLI, semantic preflight, Comparator, NanoDa and independent review unavailable. Verify scratch declarations and run current frontier/context checks before registering any result; independently warrant selected-world actual-effect calibration and IN_ACT_4 application.",
   "workers": [
@@ -18,7 +19,8 @@
       "role": "author",
       "provider": "chatgpt",
       "model": "gpt-6.2",
-      "date": "2026-12-08"
+      "date": "2026-12-08",
+      "pr": "PR-2400"
     }
   ]
 }
