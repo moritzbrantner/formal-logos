@@ -1,0 +1,24 @@
+{
+  "id": "2578eaf2-a71b-4ac7-a2ad-caf095aa3a3f",
+  "label": "Selected-world causal coverage and actuality import: residual comparison",
+  "date": "2026-12-08",
+  "statement_ids": [
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "630273f8-b7f8-5b6a-895f-5d2ff23e84cc"
+  ],
+  "kind": "derivation",
+  "outcome": "blocked",
+  "summary": "Proposed exact residual for IsPerfect and reverse dependency of full causal coverage on actuality import under explicit same-world effect existence and ExistingInActAt. Finite Boolean evaluation of 262144 assignments checked both residual equivalences and the calibrated causal equivalence (zero mismatches in retained cases); 39 calibrated controls have possession without import. This supports a scope distinction, not a defeat of the rival or independent proof of the generic target. Lean proof and finite Lean model witnesses drafted but not elaborated. Attribution deferred. No corpus result or closure change.",
+  "evidence": [
+    "PR-1918"
+  ],
+  "blocker": "Local Lean and truth CLI, semantic preflight, Comparator, NanoDa and independent review unavailable. Verify scratch declarations and run current frontier/context checks before registering any result; independently warrant selected-world actual-effect calibration and IN_ACT_4 application.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "chatgpt",
+      "model": "gpt-6.2",
+      "date": "2026-12-08"
+    }
+  ]
+}
