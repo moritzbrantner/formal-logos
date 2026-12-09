@@ -231,14 +231,16 @@ Python scripts (`configuration_report/`, `strength/`,
 
 ## `lexicon`
 
-`truth lexicon (show WORD | untraced | coverage | check | bootstrap | allowlist | ratchet --base REV)`
+`truth lexicon (show WORD | untraced | coverage | check [--base REV] | bootstrap | allowlist | ratchet --base REV)`
 traces corpus prose to `corpus/lexicon/` (#1652, `docs/lexicon.md`). It has no Python
 counterpart: `truth check` runs the lexicon check after the ported validation (a
-per-field warning, or an error once `corpus/lexicon-config.json` sets `strict`, for a new
-or changed prose field that is not fully traced; one `warning: lexicon: …`
-summary line, kept out of `warnings` and ignored by the parity test, for the allowlisted
-backlog), and CI runs `lexicon ratchet` so `corpus/lexicon-allowlist.json` only shrinks.
-The library is `truth/src/lexicon/`.
+per-field warning for a prose field outside the allowlist that is not fully traced, an
+error only when `corpus/lexicon-config.json` sets `strict` with `strict_scope` `all`;
+one `warning: lexicon: …` summary line, kept out of `warnings` and ignored by the parity
+test, for the allowlisted backlog). On pull requests CI runs `lexicon check --base` (the
+diff-scoped gate: with `strict` set, a prose field new or changed since the base fails
+unless fully traced) and `lexicon ratchet`, so `corpus/lexicon-allowlist.json` only
+shrinks. The library is `truth/src/lexicon/`.
 
 ## `definitions`
 
@@ -502,6 +504,91 @@ reports. On the real corpus (2026-11-15, 2151 results, same loaded machine)
 Python, and from saved outputs 4.1 s against 11.8 s; `lean-reuse --review`
 from a saved output took 0.75 s against 2.6 s (with Lean, both are dominated
 by the exporter's ~30 s); the outputs were identical.
+
+## `definitional-refutations`
+
+`truth definitional-refutations [--exemptions FILE] [--bind-json FILE
+--usage-json FILE] [--frontier-root STATEMENT]` (`truth/src/definitional_refutations.rs`)
+lists rivals that may be refuted by definition: the coherence defect of
+#2350, where a rival's record linked the adopted potency (POTENCY_1,
+`CanBe ∧ ¬InAct`), under which the Scotist rival is analytically false,
+while its Lean type took the independent potency (POTENCY_2). It is a review
+worklist, not a gate, and always exits 0 on a readable corpus.
+
+- **Effective premises.** A verified, non-superseded argument's premise and
+  commitment statements minus those whose hypothesis no result of the
+  argument uses. By default the unused premises are the strict
+  `unused-premises` gate's exemption file (`--exemptions FILE`): CI fails on
+  an unexempted finding or a stale exemption, so on a green revision these
+  are unused premises, but only a subset of them (the gate skips results it
+  cannot bind, whose premises then count as used). The error is towards
+  fewer hits, never more. Given a saved `bind-check --json` report
+  and a saved `scripts/UnusedPremises.lean` output, it joins them live as
+  `unused-premises` does.
+- **Analytic closure.** The least set of statements containing the
+  conclusion of every verified argument whose effective premises all lie in
+  the set: what the encoding proves from its Lean definitions alone. Laws
+  built into a structure type count as definitions here: a premise-free
+  theorem over `CausalPowerConcreteness.EsseIntendedProfile` uses its
+  `concreteIsEsse` field, which is the CONCRETE_6 calibration.
+- **Definitional refutation** (`premise_free_refutation`,
+  `analytic_premises_refutation`). A `refutes` or `attacks` relation on a
+  statement R whose subject is an argument with effective premises in the
+  closure (none, or only analytic ones), or a statement in the closure. For
+  a statement subject the refuters are the verified arguments concluding it,
+  and it is premise-free when one of them has no effective premise. A claim
+  subject is source evidence and is not examined, for either signal.
+- **Sense displacement** (`sense_displacement`). For every refutation,
+  definitional or not: a sense declaration that R's record links but R's own
+  type neither states nor reaches through a stated sense's definition
+  (`corpus/sense-inclusions.json`: `candidates` minus `reached`), while the
+  refuter's conclusion or an effective premise states it (`direct`); for a
+  statement subject, the statement or an effective premise of an argument
+  concluding it. A missing or unreadable `sense-inclusions.json` leaves this
+  signal unchecked, and the report says so in `warnings`. The
+  refuter fills a binder R leaves free with a sense R's record names. Limits:
+  only disambiguations with at least two declared senses are covered, and a
+  carrier or vocabulary structure declared as a sense of several terms (a
+  `Vocabulary`, a `Frame`) also counts, so many such hits are co-links, not
+  passages.
+
+Each hit carries what a reviewer needs to classify it: R's `alternative_to`
+targets, whether R reaches the frontier root, registered models that satisfy
+or violate R, the refuter's effective premises and whether it is a
+`sense_mixing_control`. A model that satisfies R shows that R's own type is
+consistent in that interpretation, so a premise-free refutation must fix some
+of R's parameters (a countermodel, or a concrete sense). Classify each hit as:
+
+1. **genuine incoherence of the rival:** R's content in its intended sense is
+   self-contradictory or self-undermining, or R is explicitly a logical or
+   formal principle that a countermodel refutes as such (strict
+   self-refutation and epistemic self-undermining are recognized comparative
+   tests, AGENTS.md);
+2. **sense mismatch (strawman encoding):** R is refuted in a sense its
+   proponents do not hold; name the faithful sense, re-link or relabel the
+   record where no frozen Challenge changes, or register a faithful sibling;
+3. **other:** for example a countermodel or conditional result recorded as an
+   attack whose note already scopes it to non-validity, or a co-linked
+   carrier; name what is needed.
+
+The text output lists each refuter's effective premises, marking each as
+`(closed by <argument>)` or `(open)`; only a definitional hit has none open.
+
+Known false-positive shapes of the definitional signal, each a
+classification question rather than a detection error:
+
+- a conditional conclusion whose antecedent is the real extra premise (the
+  refuter is premise-free because the condition sits inside its conclusion);
+- a theorem parameter that hides a side condition, such as a content of a
+  claim type, which makes the type nonempty;
+- a countermodel recorded as an attack on a parametric premise;
+- a structure-field law counted as a definition (above).
+
+A hit settles nothing: a definitional refutation of a genuinely incoherent
+rival is legitimate, and a finite countermodel shows only that a premise is
+needed in one interpretation (Substantive Objection Standard). The first
+corpus run and its triage are recorded in attempt
+`368a365e-cc11-478b-b9f7-609145a5409a`.
 
 ## `thickness`
 

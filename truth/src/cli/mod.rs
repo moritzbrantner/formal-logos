@@ -29,6 +29,7 @@ mod connectivity;
 mod context;
 mod countermodel;
 mod currentness;
+mod definitional_refutations;
 mod definitions;
 mod discover;
 mod dossier;
@@ -96,7 +97,7 @@ pub const HELP: &str = "Usage: truth [--root PATH] [--json] status
              [--without STATEMENT]... [--compare-premises]
        truth [--root PATH] [--json] support-graph [STATEMENT ...]
        truth [--root PATH] [--json] sort-lists
-       truth [--root PATH] [--json] lexicon (show WORD | untraced | coverage | check | bootstrap | allowlist | ratchet --base REV) [--limit N] [--write]
+       truth [--root PATH] [--json] lexicon (show WORD | untraced | coverage | check [--base REV] | bootstrap | allowlist | ratchet --base REV) [--limit N] [--write]
        truth [--root PATH] [--json] definitions (status [--limit N] | refresh [--write] [--lean-json FILE]
              [--print-lean-input] | allowlist [--write] | ratchet --base REV)
        truth [--root PATH] [--json] configurations [--registered] [--case ID] [--seed STATEMENT] [--premise STATEMENT]...
@@ -112,6 +113,8 @@ pub const HELP: &str = "Usage: truth [--root PATH] [--json] status
        truth [--root PATH] [--json] strength-report [--output FILE] [--build-input | --check-input]
        truth [--root PATH] [--json] unused-premises [--strict] [--exemptions FILE] [--frontier-root STATEMENT]
              [--bind-json FILE] [--usage-json FILE]
+       truth [--root PATH] [--json] definitional-refutations [--exemptions FILE] [--bind-json FILE --usage-json FILE]
+             [--frontier-root STATEMENT]
        truth [--root PATH] [--json] type-lints [--base REV]
        truth [--root PATH] [--json] lean-reuse --review [--usage-json FILE]
        truth [--root PATH] [--json] tree STATEMENT [--down N] [--up N] [--budget N]
@@ -203,6 +206,7 @@ pub const COMMANDS: &[Command] = &[
     strength::COMPARISONS,
     strength::REPORT,
     unused_premises::COMMAND,
+    definitional_refutations::COMMAND,
     type_lints::COMMAND,
     lean_reuse::COMMAND,
     attribution_check::COMMAND,
@@ -246,12 +250,18 @@ pub fn run(args: &[OsString]) -> Output {
             }
             Some(command)
                 if !args.proof.given().is_empty()
-                    && !["unused-premises", "lean-reuse", "context", "semantics"]
-                        .contains(&command.name) =>
+                    && ![
+                        "unused-premises",
+                        "lean-reuse",
+                        "context",
+                        "semantics",
+                        "definitional-refutations",
+                    ]
+                    .contains(&command.name) =>
             {
                 Err(usage(
                     "--strict, --exemptions, --bind-json, --usage-json, --review, --proof-use and \
-                     --proof-use-json apply only to unused-premises, lean-reuse, context and semantics (--strict)",
+                     --proof-use-json apply only to unused-premises, definitional-refutations, lean-reuse, context and semantics (--strict)",
                 ))
             }
             Some(command) if args.attribution.flags && command.name != "attribution-check" => Err(
