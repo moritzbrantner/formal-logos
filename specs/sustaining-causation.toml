@@ -128,6 +128,7 @@ senses = {CAUSE_OF_BEING = "CAUSE_OF_BEING_2", CAUSING_AN_EFFECT = "CAUSING_AN_E
 strong_version_needed = { "Every cause of a thing's being is a CAUSE_OF_BEING_2 sustaining cause of it" = "Not needed in substance: the creator conjunct concerns only other beings, so the weak version 'Every CAUSING_AN_EFFECT_3 cause of another thing's being is a CAUSE_OF_BEING_2 sustaining cause of it' suffices. This route keeps the strong version because its Challenge was frozen before the weak version existed; the route through the weak version is immense2PresentToAllOfAnothers (specs/concurrent-actualization.toml)." }
 sense_bridges = [
   { term = "CAUSING_AN_EFFECT", from = "CAUSING_AN_EFFECT_3", to = "CAUSING_AN_EFFECT_5", statement_id = "Every cause of a thing's being is a CAUSE_OF_BEING_2 sustaining cause of it" },
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "23e04ae5-98ed-4464-8f9b-dc0dfbad0caa" },
 ]
 axioms = []
 rule = "Creator conjunct of IMMENSE_2 at each present thing, through presence-in-act; sustaining reading; then the derived sustainer-presence step"
@@ -144,6 +145,7 @@ sense_bridges = [
   { term = "IMMENSE", from = "f9a7bc6c-f847-4f4c-9cf8-9f8d1cdcc5bf", to = "1bf8b401-ddd3-459a-bc15-67083eb8d2f1", statement_id = "Whatever is IMMENSE_2 and present to all whenever they are is IMMENSE_1" },
   { term = "IMMENSE", from = "f9a7bc6c-f847-4f4c-9cf8-9f8d1cdcc5bf", to = "1bf8b401-ddd3-459a-bc15-67083eb8d2f1", statement_id = "Whatever is IMMENSE_2 is IMMENSE_1", role = "conclusion" },
   { term = "CAUSING_AN_EFFECT", from = "CAUSING_AN_EFFECT_3", to = "CAUSING_AN_EFFECT_5", statement_id = "Every cause of a thing's being is a CAUSE_OF_BEING_2 sustaining cause of it" },
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "23e04ae5-98ed-4464-8f9b-dc0dfbad0caa" },
 ]
 axioms = []
 rule = "Derive presence to all from IMMENSE_2 in every history (immense2PresentToAll), then apply the narrowed sense bridge"
