@@ -13342,15 +13342,6 @@
  },
  {
   "kind": "claim",
-  "id": "1527747b-fac7-58dc-95b8-d5b1dfa9d469",
-  "legacy_id": "ARIST-MET-1050B-POTENCY-OF-CONTRADICTION-A",
-  "label": "Aristotle, Metaphysics IX.8, 1050b8-15: Every POTENCY_1 is of the contradictory: whatever is in…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "claim",
   "id": "2911e858-e476-50ab-87aa-55a2a790a1cd",
   "legacy_id": "ARIST-MET-1045A-SEPARATE-FORMS-UNITY",
   "label": "Aristotle, Metaphysics VIII.6, 1045a14–25: Aristotle challenges the customary explanation of a…",
@@ -26852,15 +26843,6 @@
  },
  {
   "kind": "claim",
-  "id": "c69afccc-aa30-5b76-ae58-35a884324e94",
-  "legacy_id": "AQUINAS-IN-METAPH-IX-L9-POTENCY-OF-CONTRADICTION-A",
-  "label": "Thomas Aquinas, Sententia libri…: Every POTENCY_1 is of the contradictory: whatever is in…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "claim",
   "id": "be153747-ced7-5912-aa16-1f0f681ac1c9",
   "legacy_id": "AQUINAS-IN-METAPH-IX-L9-INCORRUPTIBLE-IN-ACT-A",
   "label": "Thomas Aquinas, Sententia libri…: Every simply incorruptible being is in act in substance",
@@ -27974,15 +27956,6 @@
   "id": "b5fc208c-1f71-5d5a-b41f-e440343ac915",
   "legacy_id": "AQUINAS-ST-I-Q2-A3-QUINTA-VIA-LACK-COGNITION-A",
   "label": "Thomas Aquinas, Summa theologiae I q.2 a.3…: Natural bodies lack cognition",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "claim",
-  "id": "5e028436-4f60-536a-a626-11e037977129",
-  "legacy_id": "AQUINAS-ST-I-Q2-A3-MOVED-AS-IN-POTENCY-A",
-  "label": "Thomas Aquinas, Summa theologiae I q.2 a.3…: Nothing is moved except insofar as it is in POTENCY_1…",
   "flags": [
    "truncated"
   ]
@@ -42305,15 +42278,6 @@
  },
  {
   "kind": "inference",
-  "id": "b94ec17f-02d8-5f2d-9474-22fdfdea3415",
-  "legacy_id": "INF-MODAL-B-DISCONNECTED-SCOPE",
-  "label": "A finite reflexive symmetric frame has actual, possible and necessary full MC at…, by Direct-proof",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
   "id": "b98eaa09-117c-5f4b-b37f-01aef7e6f914",
   "legacy_id": "INF-ATOMIC-CAUSAL-SOURCE-CONSISTENCY",
   "label": "A fixed two-object interpretation with identity parthood and…, by Finite-same-profile-consisten…",
@@ -45010,15 +44974,6 @@
   "id": "d2bc5af2-dbe8-52bc-aea1-8f15ce54900c",
   "legacy_id": "INF-OTHERS-ARE-CREATURES-FROM-PARTICIPATION",
   "label": "Everything other than the primary is a creature, by Universal instantiation…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "0b1b7bf6-3d37-51a7-936c-697eb6514a2f",
-  "legacy_id": "INF-NECESSARY-INDIVIDUAL-LAWS",
-  "label": "Exact conditional quantifier laws: a fixed necessary witness implies necessary…, by Direct-proof",
   "flags": [
    "truncated"
   ]
@@ -47730,15 +47685,6 @@
  },
  {
   "kind": "inference",
-  "id": "c342117f-5bb8-5d98-a825-60faeec178a7",
-  "legacy_id": "INF-MODAL-S5-LAWS",
-  "label": "In every S5 frame, full-predicate actual, possible and necessary MC coincide at…, by Direct-proof",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
   "id": "e355b8a2-065b-5237-9c2d-fd88d9c6a3c6",
   "legacy_id": "INF-FINITE-ACTUAL-ACYCLIC-NODES-HAVE-SOURCE-PATHS",
   "label": "In every world with a finite actual carrier, each actual individual has its own…, by Direct-proof",
@@ -49494,15 +49440,6 @@
  },
  {
   "kind": "inference",
-  "id": "0e8d1891-d22a-53d3-bf53-607fd70fb1a9",
-  "legacy_id": "INF-MODAL-S4-LAWS",
-  "label": "On any reflexive frame, actual full-predicate collapse is equivalent to necessary…, by Direct-proof",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
   "id": "d428015b-dfcf-527d-b250-3065b4166b16",
   "legacy_id": "INF-GROUNDING-NECESSITATION-CORE-MODELS",
   "label": "On arbitrary accessibility, actual contingency of p, boxed truth…, by Explicit typed deduction and…",
@@ -49515,15 +49452,6 @@
   "id": "7ec502ca-7c3c-5ecf-b8cd-b6f62ee3803e",
   "legacy_id": "INF-MODAL-K-LAWS",
   "label": "On every arbitrary K frame, full-predicate MC is equivalent both to every…, by Direct-proof",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "74a4a1a2-01ad-59e0-9aa5-95c853f05c41",
-  "legacy_id": "INF-MODAL-B-NECESSARY-SYMMETRY",
-  "label": "On every symmetric frame, actual full-predicate MC is equivalent to necessary…, by Direct-proof",
   "flags": [
    "truncated"
   ]
@@ -52356,15 +52284,6 @@
   "id": "23021a85-d3b7-55a6-bc56-9724494ca304",
   "legacy_id": "INF-MODAL-B-SCOPE-BOUNDARY",
   "label": "The shared duplicate-label B frame has modal-language MC at every label but fails…, by Direct-proof",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "a2298392-f07b-5fb7-8822-83dacbedd34e",
-  "legacy_id": "INF-MODAL-K-SCOPE-BOUNDARY",
-  "label": "The shared duplicate-label model has actual, possible and necessary…, by Direct-proof",
   "flags": [
    "truncated"
   ]
@@ -59214,15 +59133,6 @@
  },
  {
   "kind": "relation",
-  "id": "f2ac92e7-a5ca-5bd8-9393-1ad3f290a593",
-  "legacy_id": "REL-GOD-NAMES-UNIQUE-MAXIME-ENS-STRENGTHENS-FULLY-DESCRIBED",
-  "label": "The reduced nominal description suffices… strengthens Open premise, the fuller nominal profile…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
   "id": "99a14bb8-1876-55c5-88be-96e57378c0d2",
   "legacy_id": "REL-RUSSELL-GROUNDING-SUFFICIENCY-SCOPE",
   "label": "The same fixed singleA extension and common… attacks Additional modern sufficiency bridge: the…",
@@ -60998,15 +60908,6 @@
   "id": "09c6fc52-9f46-5919-aa3c-90244b7fd1c7",
   "legacy_id": "STMT-FINITE-MAGNITUDE-TRAVERSAL-HAS-FINITE-TIME",
   "label": "A finite magnitude traversed as a whole takes a finite time, whether the motion is uniform or…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "f56adff4-3029-5d07-9211-dd445c764c3c",
-  "legacy_id": "STMT-MODAL-B-DISCONNECTED-SCOPE",
-  "label": "A finite reflexive symmetric frame has actual, possible and necessary full MC at an isolated root…",
   "flags": [
    "truncated"
   ]
@@ -63642,15 +63543,6 @@
   "id": "bd1281e6-75b3-5503-8c0a-f97213388c88",
   "legacy_id": "STMT-NECESSARY-IF-EXISTENT",
   "label": "At the named standpoint, every accessible world at which G holds accesses only G-WORLDS_9: □. This…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "c41962ba-9ff9-511a-a837-d5339dc2c690",
-  "legacy_id": "STMT-NECESSARY-IF-FORWARD-VALID-AT",
-  "label": "At the named standpoint, every world predicate G satisfies the forward necessary-if-existent…",
   "flags": [
    "truncated"
   ]
@@ -66799,15 +66691,6 @@
  },
  {
   "kind": "statement",
-  "id": "fc902dc1-83ef-51de-8ddb-66e98c407bec",
-  "legacy_id": "STMT-NECESSARY-INDIVIDUAL-LAWS",
-  "label": "Exact conditional quantifier laws: a fixed necessary witness implies necessary exemplification…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "e7c2696c-4765-5843-9b3e-9415ac47c651",
   "legacy_id": "STMT-FORMAL-PRINCIPLE-INQUIRY-DEFERRED",
   "label": "Exact determination of the formal principle belongs to first philosophy, while natural and…",
@@ -69199,15 +69082,6 @@
   "id": "5a8eef8d-7cb2-581e-9bc5-a871762ac50a",
   "legacy_id": "STMT-NB-A5-POSSIBLE-NONEMPTY-CAUSAL-COVERAGE",
   "label": "From the reported negation of the necessary conditional, the source infers a possible W where that…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "35ea71e7-c17d-5e83-a8d9-3d3dc666ea59",
-  "legacy_id": "STMT-FINITE-HITTING-PACKAGE",
-  "label": "Full #561 conditional cluster: FINITE_HITTING_1 plus subset amalgamation yields a fixed necessary…",
   "flags": [
    "truncated"
   ]
@@ -74389,27 +74263,9 @@
  },
  {
   "kind": "statement",
-  "id": "58fa71d7-159f-5e6c-9d03-0a2ed2e7ddf6",
-  "legacy_id": "STMT-MODAL-S4-LAWS",
-  "label": "On any reflexive frame, actual full-predicate collapse is equivalent to necessary full-predicate…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "0d0b6e3c-6207-5284-bf0b-7dce386ba347",
   "legacy_id": "STMT-MODAL-K-LAWS",
   "label": "On every arbitrary K frame, full-predicate MC is equivalent both to every accessible successor…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "1a8af7dc-5281-5fff-ae7a-e84838f9fc76",
-  "legacy_id": "STMT-MODAL-B-NECESSARY-SYMMETRY",
-  "label": "On every symmetric frame, actual full-predicate MC is equivalent to necessary full-predicate MC at…",
   "flags": [
    "truncated"
   ]
@@ -79964,15 +79820,6 @@
  },
  {
   "kind": "statement",
-  "id": "41242e0c-f950-5d8f-975e-3b473cb91d62",
-  "legacy_id": "STMT-MODAL-K-SCOPE-BOUNDARY",
-  "label": "The shared duplicate-label model has actual, possible and necessary fixed-language collapse and…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "d0bd05b1-42dd-50b6-a2d3-f2daea45f38a",
   "legacy_id": "STMT-MODAL-T-BRANCHING",
   "label": "The shared two-world reflexive branching model has a full- and fixed-language collapsed endpoint…",
@@ -82088,15 +81935,6 @@
  },
  {
   "kind": "statement",
-  "id": "316d5467-b814-5280-a84f-a78e967a9e4f",
-  "legacy_id": "STMT-FINITE-POPULATION-COVER-LAWS",
-  "label": "Universal finite-list omission, full-cover joint absence, incompatibility of necessary population…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "00739e8d-415f-58e9-ba42-82fc86e70212",
   "legacy_id": "STMT-UNIVERSAL-EXPLANATORY-PARTICULAR-SENSIBLE-KNOWABILITY",
   "label": "Universals are more knowable in the order of account, while particulars are more familiar in the…",
@@ -83703,33 +83541,6 @@
   "id": "423a0701-94d8-53d0-a901-bacd1c4e71b5",
   "legacy_id": "GREATEST-DEGREE-ACTUAL-COMMON-ROOT",
   "label": "One actual concrete root at w…, from Some candidate is CONCRETE_6 and exists at… and 6 more (2)",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
-  "id": "604a26f7-26d1-59fc-9c30-b6ecb66ac38a",
-  "legacy_id": "IMMUTABLE-IS-PRIMITIVE-ETERNAL-FROM-TYPED-BOETHIAN",
-  "label": "What is altogether IMMUTABLE_1, in potency in no respect, is ETERNAL_1…, from typed boethian",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
-  "id": "87c6d32e-305a-5c11-b048-9677e4556789",
-  "legacy_id": "LIFE-BOUNDARY-POTENCY-FROM-SOME-MUTABILITY",
-  "label": "MUTABLE_3: a life boundary requires potency, from mutability in some way and a sense bridge",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "result",
-  "id": "8928344c-1e6b-5ee3-8f3a-f9c87ea7e1ac",
-  "legacy_id": "LIFE-BOUNDARY-POTENCY-THROUGH-ANOTHER",
-  "label": "MUTABLE_2: a life boundary requires potency, through another's power and a sense bridge",
   "flags": [
    "untagged-sense"
   ]
