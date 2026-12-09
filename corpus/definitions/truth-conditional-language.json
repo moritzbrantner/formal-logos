@@ -6,5 +6,5 @@
   "definition": "`Language`: sentences true or false at worlds, with negation, conjunction and disjunction obeying their classical truth conditions. `Language.Entails Γ s`: s holds at every world at which every premise in Γ holds. Sentences are not identified with their truth sets. The standard propositional language is the instance whose worlds are valuations, where this is classical logical consequence.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Logic.Verificationism.Language",
-  "note": "Stipulative: the logic within which every verificationist criterion speaks of 'entails' and 'deducible'. No particular atoms, finiteness or decidability are assumed, so each theorem applies to every such language."
+  "note": "Stipulative: the logic within which every verificationist criterion speaks of 'entails' and 'deducible'. No particular atoms, finiteness or decidability are assumed, so each theorem applies to every such language. Sense-level declarations (#2323, declaration-only re-point): RELATIVE_EXPRESSIVE_MEMBERSHIP_PRAGMATIC_ADOPTION_4 points to TruthCore.Logic.Verificationism.Language.holds. This record's lean_declaration stays the structure, which bundles the vocabulary the field or predicate is stated in; the meaning is unchanged."
 }

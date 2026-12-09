@@ -3164,6 +3164,8 @@ fn validate(
         root,
         &disambiguations.iter().collect::<Vec<_>>(),
         &statements.iter().collect::<Vec<_>>(),
+        &arguments.iter().collect::<Vec<_>>(),
+        &results.iter().collect::<Vec<_>>(),
     )?;
     if !stale_inclusions.is_empty() {
         return Err(crate::senses::inclusions::stale_error(&stale_inclusions));
@@ -4795,6 +4797,8 @@ fn sense_mixing_warnings(root: &Path, loaded: &Loaded) -> Vec<String> {
             root,
             &loaded.disambiguations.iter().collect::<Vec<_>>(),
             &loaded.statements.iter().collect::<Vec<_>>(),
+            &loaded.arguments.iter().collect::<Vec<_>>(),
+            &loaded.results.iter().collect::<Vec<_>>(),
         )
     }) else {
         return Vec::new();

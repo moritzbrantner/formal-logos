@@ -167,6 +167,8 @@ impl<'a> Semantics<'a> {
             root,
             &disambiguations,
             &corpus.entries("statements"),
+            &corpus.entries("arguments"),
+            &corpus.entries("results"),
         )?;
         let allowlist = load_sense_allowlist(root)?;
         let undeclared = senses_without_distinct_declaration(disambiguations.iter().copied())

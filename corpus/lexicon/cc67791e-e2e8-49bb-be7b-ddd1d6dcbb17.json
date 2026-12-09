@@ -1,0 +1,19 @@
+{
+  "id": "cc67791e-e2e8-49bb-be7b-ddd1d6dcbb17",
+  "label": "pure (technical)",
+  "lemma": "pure",
+  "class": "technical",
+  "definition_ids": [
+    "4715f744-b8ef-4a82-8cc4-1516a13c5507",
+    "65e38ffa-5a1c-55d0-935c-6538d843b780",
+    "956247e3-ca78-5f54-a8b1-6e725735c754",
+    "a54bf095-fc46-59d8-81a2-f5b3cf2c9cd5",
+    "aa838cfb-95b8-53bb-8828-f2bdab675d20",
+    "b5ac268c-7497-5780-a154-3f84c34ac709",
+    "e5be58d0-feee-56fe-ae52-c5a742dcb417"
+  ],
+  "disambiguation_ids": [
+    "b1640e51-d7d4-5a80-9992-29fa1ded8048"
+  ],
+  "note": "Of a determination: a pure perfection (Pure d, 65e38ffa), an actuality involving no potency, limitation or reception; Pure is a free parameter supplied by each interpretation. Uses built on it: strict pure actuality, every real determination of a first mover pure (PURE_ACT_2); every pure perfection had by a first mover (956247e3); purely determined beings and their indiscernibility (a54bf095, aa838cfb). A different criterion is the respect independently pure of a candidate (IndependentlyPure, e5be58d0): had formally by something other than the candidate that is not composite; no disambiguation relates it to Pure d. Pure act is its own entry (pure act, pure-act). Inclusive pure-perfection coverage (4715f744) is a set built on Pure d. Not these senses: pure sets (724bf396) and Fine's pure logic of ground (df5284cb, 5d9a94e0), which have their own definitions; the everyday 'mere' (a pure cycle) and pure potency (prime matter), which have none; the standard-relative purity criteria of a favouring (PurityCriteria: 53634064, 8e29c4fa, e14aa0f0, b2eab05f), which classify restrictions rather than define Pure d; and the purity of a borrowed-power operator in the contraction controls (276e927c)."
+}

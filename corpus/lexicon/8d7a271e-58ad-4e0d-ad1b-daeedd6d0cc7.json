@@ -1,0 +1,27 @@
+{
+  "id": "8d7a271e-58ad-4e0d-ad1b-daeedd6d0cc7",
+  "label": "uncausedness (technical)",
+  "lemma": "uncausedness",
+  "class": "technical",
+  "definition_ids": [
+    "05dc1385-d245-5137-bf8b-dbdb1d3d9a7a",
+    "0ec36774-a6bd-58cd-80c1-3b3e575cb272",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "278c1d18-9e65-5043-b319-5e11daae4ec5",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "a14899b8-3314-595a-a578-2af9c83af63c",
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
+    "d57222e9-d0f2-5fd4-97c3-b5f0462dd623",
+    "e3a887b3-eed4-5836-a406-359a9fb71b17",
+    "eadff578-bc52-5b16-8aa2-02eda838ce32",
+    "f1f49212-b37b-5ead-8040-96bbeff01a3f",
+    "fefbb205-07a2-595f-80d6-c6975c7cd185"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "117bfae1-68c7-5891-a971-79e24325eb76",
+    "70af59cf-0351-5332-9c89-b80231412529",
+    "a0786cf3-0248-58b6-ad97-12b00af85056"
+  ],
+  "note": "Noun of uncaused (base entry: uncaused): having no cause, in the senses of the uncaused entry."
+}

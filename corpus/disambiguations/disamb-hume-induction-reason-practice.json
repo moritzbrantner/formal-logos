@@ -10,7 +10,7 @@
     "72c8b5b3-fee8-5cd1-9f2d-b8018a7a18d8",
     "b0544a71-cdba-5e5a-a436-4fd7b4dc3b31"
   ],
-  "resolution": "Source denial of reasoning as origin/foundation is not identified with denial of every entitlement. Psychological custom and practical reliance remain possible when the reasoning-based foundation is unsettled. Persistence is conditional on stable nature, not metaphysical necessity. The strong entitlement-denying reconstruction and the critic normative bridge are explicit, unattributed additional assumptions.",
+  "resolution": "Source denial of reasoning as origin/foundation is not identified with denial of every entitlement. Psychological custom and practical reliance remain possible when the reasoning-based foundation is unsettled. Persistence is conditional on stable nature, not metaphysical necessity. The strong entitlement-denying reconstruction and the critic normative bridge are explicit, unattributed additional assumptions. Declaration-only re-point (#2323): sense _4, practical reliance offered as rational, now points to the field Assessment.relies instead of the whole Assessment record, which also holds the reasoning-based foundation and the entitlement verdict (_3, Verdict); RelianceRequiresEntitlement, which states both, is the open bridge between them. The definition and its meaning are unchanged.",
   "term_label": "REASON_CUSTOM_PRACTICAL_RELIANCE_AND_EPISTEMIC",
   "senses": [
     {
@@ -35,7 +35,7 @@
       "id": "9283a35e-9a23-4494-a64a-5273f33de21d",
       "label": "REASON_CUSTOM_PRACTICAL_RELIANCE_AND_EPISTEMIC_4",
       "definition_id": "72c8b5b3-fee8-5cd1-9f2d-b8018a7a18d8",
-      "lean_declaration": "TruthCore.Modern.Hume.Induction.Assessment"
+      "lean_declaration": "TruthCore.Modern.Hume.Induction.Assessment.relies"
     },
     {
       "id": "f3deaa52-5c12-4e49-8abc-5770d64f53d0",
