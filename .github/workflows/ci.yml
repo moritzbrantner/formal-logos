@@ -530,11 +530,12 @@ jobs:
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 7
-      - name: Test Comparator lambda annotation boundary
+      - name: Test Comparator binder annotation boundary
         if: needs.comparator-plan.outputs.library_changed == 'true'
         run: |
           cargo test --locked --manifest-path verifier/Cargo.toml
           python3 verifier/tests/test_lambda_binders.py ~/.cache/truth-core-verifier/rust-target/release/truth-core-comparator
+          python3 verifier/tests/test_binder_info.py ~/.cache/truth-core-verifier/rust-target/release/truth-core-comparator
       # On a PR, check the declarations of the modules whose build output the diff can affect
       # (changed modules and their reverse dependents, scripts/affected_results.py
       # nanoda-modules), each with its full dependency closure; every other module's output is

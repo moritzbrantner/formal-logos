@@ -211,6 +211,49 @@ home the same way (the variable, then the Git setting, then
 prints it). `verify-result.sh` and `verify-library.sh` stop with a message when
 the verifier's `lean4export` was built for a different toolchain.
 
+### What Comparator compares
+
+Comparator (`verifier/src/main.rs`) exports the Challenge and the Solution
+module with the pinned `lean4export` and compares the two exports. For each
+theorem in `theorem_names` it compares the statement (kind, name, universe
+parameters, type), not the proof. For every constant the statements reach,
+transitively through types and values, it compares the whole declaration:
+kind, type, value, recursor rules and every other exported field. The proof is
+checked by the axiom check, Lean and NanoDa.
+
+Expressions are compared **up to `Expr.eqv`**: alpha-equivalence that ignores
+the binder names and the binder annotations (`default`, `implicit`,
+`strictImplicit`, `instImplicit`) of every `fun` and `∀`. An annotation is
+still validated: a malformed one is rejected. Everything else is exact:
+structure, de Bruijn indices, binder domains, constants and their universe
+levels, sorts, literals, `let` and projections. (`lean4export` itself sets
+every `let`'s `nonDep` flag to `false` and drops `mdata`.)
+
+Annotations are not compared because the export does not carry them
+faithfully. `lean4export` interns expressions in a `HashMap Expr Nat`
+(`visitedExprs`, used by `getIdx` and `dumpExprAux` in `Export.lean` of the
+pinned tag; its `removeMData` cache `noMDataExprs` likewise). The map uses
+Lean's `BEq Expr`, which is `Expr.eqv`, and `Hashable Expr`, and both ignore
+binder names and annotations. So an exported binder carries the annotation of
+the first `Expr.eqv`-equal expression in the same export, which depends on
+what else the module exports and in which order. An exact comparison rejected
+declarations that are identical in Lean (#2159: a theorem `{n}` restated from
+a lemma `(n)` that its proof uses; #1948: a definition whose value equals
+`Subrelation`'s up to annotations, in a Solution that also uses
+`Subrelation`), and it equally accepted a statement whose annotations differ
+when the merge happened to hide the difference. The Lean kernel ignores
+annotations, so nothing logical is lost: a Solution statement that differs
+from its Challenge only in annotations states the same proposition and
+passes. Do not reshape binders to satisfy Comparator.
+
+The merge cannot make Comparator accept a different statement or value.
+`lean4export` reuses an index only for an `Expr.eqv`-equal expression, so each
+exported expression is `Expr.eqv`-equal to the one in the environment, and
+Comparator's equality is exactly `Expr.eqv` of the two real declarations.
+`verifier/tests/test_binder_info.py` runs the real exporter on both cases and
+on logical changes that must still be rejected; it also pins the exporter's
+merge, so a changed exporter fails it and this section is reconsidered.
+
 ### Private auxiliary constants in Comparator
 
 Comparator follows every constant a Solution theorem uses and compares it
