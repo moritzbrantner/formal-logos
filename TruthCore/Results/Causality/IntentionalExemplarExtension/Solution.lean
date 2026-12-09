@@ -522,4 +522,27 @@ theorem controls : Control.Controls := by
     Control.hasOwnForm, Control.norms, Control.realConstituent, Control.effectPotency,
     Bool.forall_bool]
 
+/-- The #1892 control source is an `ImpersonalEminentSource` (DEF `ec2ba398`,
+PERSONAL_OR_IMPERSONAL_SOURCE_2) under the control's own assignment: the
+eminence conjunct of `ImpersonalEminence` supplies `IntrinsicExemplarEminence`,
+and `effectOnly true c` is false for every content. This checks that the
+definition covers the #1892 source; it witnesses that eminence and
+non-apprehension are jointly satisfiable only in this finite model. -/
+theorem impersonalEminence_isImpersonalEminentSource
+    (h : Control.ImpersonalEminence) :
+    ImpersonalEminentSource
+      TruthCore.Results.Causality.IntentionalExemplarExtension.ImmanentSelfPresence.Control.own
+      TruthCore.Results.Causality.IntentionalExemplarExtension.ImmanentSelfPresence.Control.ownForm
+      Control.hasOwnForm
+      TruthCore.Results.Causality.IntentionalExemplarExtension.ImmanentSelfPresence.Control.primarySelf
+      Control.norms
+      (fun g x => TruthCore.Causality.IntentionalExemplarExtension.Control.frame.CausesIn g x
+        TruthCore.Causality.IntentionalExemplarExtension.Control.frame.esse)
+      TruthCore.Causality.IntentionalExemplarExtension.Control.about
+      TruthCore.Causality.IntentionalExemplarExtension.Control.correct
+      TruthCore.Causality.IntentionalExemplarExtension.Control.effectOnly
+      TruthCore.Causality.IntentionalExemplarExtension.Control.effectOnly true :=
+  ⟨h.2.1, fun c hc => by
+    simp [TruthCore.Causality.IntentionalExemplarExtension.Control.effectOnly] at hc⟩
+
 end TruthCore.Results.Causality.IntentionalExemplarExtension.ObjectiveEminence

@@ -27,7 +27,9 @@
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
     "956247e3-ca78-5f54-a8b1-6e725735c754",
     "a5452da9-32eb-47d4-98fb-0da507cf4ce5",
-    "c48266c2-ba78-41c2-8860-61273abf0ef8"
+    "c48266c2-ba78-41c2-8860-61273abf0ef8",
+    "90a8df4b-7a8d-4773-b937-65248be628ea",
+    "ec2ba398-e71e-4963-96e4-8996565e3bfc"
   ],
   "disambiguation_ids": [
     "19190b6e-359f-590c-b434-4e6f5803da4f",
@@ -36,7 +38,8 @@
     "dc9c0a1b-1759-5b1c-9ab9-ee7bea8847b7",
     "be54be36-3ce8-53f9-8168-50d1114e6c76",
     "b1640e51-d7d4-5a80-9992-29fa1ded8048",
-    "567c3e74-9514-52d9-b3b6-f5a3af078784"
+    "567c3e74-9514-52d9-b3b6-f5a3af078784",
+    "e3357539-06c0-4b22-a646-f9452848b6a9"
   ],
   "strong_version_needed": {
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `Has r k`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."

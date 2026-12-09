@@ -1,0 +1,10 @@
+{
+  "id": "445c511d-c99a-43aa-ab8b-d6c33dab1df8",
+  "label": "personal stop (technical)",
+  "lemma": "personal stop",
+  "class": "technical",
+  "definition_ids": [
+    "b2204d5e-65d3-53af-8d8a-24ccc793eb5e"
+  ],
+  "note": "The #742 personal stop (PersonalStop, b2204d5e), sense _1 of DISAMB 8568fd5d (PERSONAL_OR_IMPERSONAL_SOURCE). Every use read (b2204d5e, 8568fd5d, attempt c7a8dceb) is that sense. The entry lists only the phrase: the bare words personal and impersonal stay untraced, because most of their uses (the persons of the Trinity, a personal explanation of reason, the hiddenness ultimate of 5fc52e92) fall under no recorded sense and no definition of personhood exists. The disambiguation is not linked here, because its sense _2 is not a sense of this phrase."
+}

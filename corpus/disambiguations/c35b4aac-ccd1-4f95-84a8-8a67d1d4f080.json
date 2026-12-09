@@ -1,0 +1,39 @@
+{
+  "id": "c35b4aac-ccd1-4f95-84a8-8a67d1d4f080",
+  "label": "Determination: DETERMINATION_1 concept mark, _2 contrast test, _3 informational, _4 custom",
+  "term": "determination (a mark in a concept, determining an outcome, custom's determination of the mind)",
+  "sense_definition_ids": [
+    "16c40fbe-8a86-464a-a868-384103e11304",
+    "5a818c39-1ba6-4cce-adf6-246d1d49fd1e",
+    "c8c357e8-33d1-5468-858d-78f8493e353b",
+    "3c4983de-0041-4439-a498-2e055b0f1529"
+  ],
+  "resolution": "Analyst disambiguation (finding 3 of #2419), attribution deferred. Four senses, each a distinct Lean constant. DETERMINATION_1 (16c40fbe, the sense of Kant): a world-proposition is a determination contained in a concept of x (`ConceptContent`, a wrapper over the primitive field `ConceptRelation.contains`). EXISTENCE_IN_ESSENCE_1 is built from it, so the determination contained in a concept, in Kant, has a definition. DETERMINATION_2 (5a818c39): the determination test on choice cells (`ExplainsContrast`): every history that agrees with the history that obtains on the explaining facts of a level has an outcome other than the rival. DETERMINATION_3 (c8c357e8): determination of the whole history by evidence (`HistorySelection.Determines`): the accessible worlds whose whole evidence (`SameEvidence`) matches that of the world considered have its complete supplied extension. DETERMINATION_4 (3c4983de): the felt determination of Hume, the primitive field `determines` of `HumeCauseCarrier`, used in `NaturalCause` (b2aec427). It relates what is present to a thinker, not features of objects. Senses _2 and _3 fix an outcome, _1 is a mark contained in a concept, and _4 is a felt transition in a thinker. No Lean declaration relates any two of them, so no inclusion or independence is proved, and no argument links the definitions of two of them (all arguments checked on 2026-12-09). Not registered, because a new sense needs a Lean declaration and their definitions have none: a real determination of a bearer (`Has x d`, 3aba5f19), which is a free binder `Has` of many declarations with no constant of its own; the A determinations of McTaggart (34386d0f); the full determination by law of Papineau (bdd6a7f4, DISAMB-PRIOR-DETERMINATION-AND-MOVER); and the fixing of what agrees with a rule (d4a9bed5, THE_RULE_FOLLOWING_PARADOX_2). Registering `Has` needs a shared declaration and parameter tags on those binders (#1784). The real-determination sense and senses _2 and _3 all occur in root-route prose, and no argument passes between them: `Has` relates a bearer to a member of its carrier, `ExplainsContrast` is stated on choice cells of histories, and `Determines` on the evidence of worlds. The one root-route record that relates real determinations to the discrimination of a contrast is `MirrorForkCertificate` (59278450, clause 6): a source whose real determinations do not vary over accessible worlds has no fact `IntrinsicTo` it (f8bd9e72) that discriminates the contrast of a world with its reflection. That is a Lean consequence relating two typed notions, not one word read in two senses.",
+  "term_label": "DETERMINATION",
+  "senses": [
+    {
+      "id": "1f465db5-e56e-49de-a1a4-cc1e7f829e5e",
+      "label": "DETERMINATION_1",
+      "definition_id": "16c40fbe-8a86-464a-a868-384103e11304",
+      "lean_declaration": "TruthCore.Ontology.ExistenceInEssence.ConceptContent"
+    },
+    {
+      "id": "dde42dac-d97c-466a-b828-a0ed319fc3bc",
+      "label": "DETERMINATION_2",
+      "definition_id": "5a818c39-1ba6-4cce-adf6-246d1d49fd1e",
+      "lean_declaration": "TruthCore.Causality.SelectionScope.ExplainsContrast"
+    },
+    {
+      "id": "8ffe15ed-a0ae-46e2-818f-62a68c226518",
+      "label": "DETERMINATION_3",
+      "definition_id": "c8c357e8-33d1-5468-858d-78f8493e353b",
+      "lean_declaration": "TruthCore.Explanation.HistorySelection.Determines"
+    },
+    {
+      "id": "63797566-7c8a-4d96-8f8e-b91389927465",
+      "label": "DETERMINATION_4",
+      "definition_id": "3c4983de-0041-4439-a498-2e055b0f1529",
+      "lean_declaration": "TruthCore.Modern.Hume.CauseCarrier.HumeCauseCarrier.determines"
+    }
+  ]
+}

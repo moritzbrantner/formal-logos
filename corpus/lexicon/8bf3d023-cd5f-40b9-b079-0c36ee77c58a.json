@@ -1,0 +1,10 @@
+{
+  "id": "8bf3d023-cd5f-40b9-b079-0c36ee77c58a",
+  "label": "impersonal eminent source (technical)",
+  "lemma": "impersonal eminent source",
+  "class": "technical",
+  "definition_ids": [
+    "ec2ba398-e71e-4963-96e4-8996565e3bfc"
+  ],
+  "note": "The #1892 impersonal eminent source (ImpersonalEminentSource, ec2ba398), sense _2 of DISAMB 8568fd5d (PERSONAL_OR_IMPERSONAL_SOURCE). Every use read (ec2ba398, 07f3fb85, 8568fd5d, attempts 3d6179e4 and 44f1b30b, the last two of the constitutively simple #1892 source) is that sense. The entry lists only the phrase, for the reason given in the personal stop entry; the disambiguation is not linked, because its sense _1 is not a sense of this phrase."
+}
