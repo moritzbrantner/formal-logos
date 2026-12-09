@@ -235,8 +235,7 @@ meaning = "Strength order between MUTABLE_2 and MUTABLE_3 in the boundary use: i
 id = "MUTABILITY-SENSE-FORK-UNCHANGING-LIFE"
 label = "MUTABLE fork summary: immutable in one sense means no beginning, end or succession of life"
 sense_bridges = [
-  { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_1", to = "IN_POTENCY_MUTABLE_2", statement_id = "d6b23648-ef99-5a03-9562-f9a958a38a13" },
-  { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_1", to = "IN_POTENCY_MUTABLE_3", statement_id = "d6b23648-ef99-5a03-9562-f9a958a38a13" },
+  { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_2", to = "IN_POTENCY_MUTABLE_3", statement_id = "d6b23648-ef99-5a03-9562-f9a958a38a13" },
 ]
 disambiguations = ["557d8e44-4350-5031-81e3-ff6be5e30acc", "DISAMB-POTENCY"]
 theorem = "unchangingLifeByMutabilitySenseFork"
