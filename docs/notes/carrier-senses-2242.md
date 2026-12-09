@@ -223,6 +223,11 @@ Each row was read again against its definition, its disambiguation's resolution,
 - marker and mixing counts;
 - follow-ups.
 
+The re-challenge at f5115ba19 returned ACCEPT, with no P1 or P2. It checked that the module compiles and that the lemmas say what the prose claims. Axioms: none for most lemmas; `Quot.sound` for `follows_unique_of_deterministic`; `propext` and `Quot.sound` for `groups_underdetermine_exercise`. None of them is a result. Its three P3 wording fixes are applied:
+- the UNITING_4 fork sentence;
+- the scope of `groups_underdetermine_exercise`;
+- the PR body's claim-vs-type line.
+
 **Prerequisites done.**
 - Argument 87f32a9c: the sense bridge MAXIMAL_5→_4 through `MoreInBeingTracksDegree` (c323e046) is dropped. That premise relates MoreIn to represented degree, so the passage it supports is maximal (_6) to greatest-degree (_4), which the argument already declares through its conclusion bridge. Its spec `specs/term-sense-forks-3.toml` is updated to match.
 - Argument 0e335f77: its four premise-internal bridges X→SAME_ACT_1 through the certificate 1822b59d are now three bridges _2→_4, _3→_4 and _5→_4 through the same premise. _4 is StableActOutput, the conjunct the argument uses. Its spec `specs/nar-grafts.toml` is updated to match.
@@ -291,9 +296,10 @@ Follow-up: relink each residue statement to the sense its type does reach, or re
   - `follows_unique_of_deterministic`: under the conditional-uniqueness reading `Deterministic` (named by the shared definition, LAW_2), at most one trace follows a profile.
 - **`JointGroups.Exercise` (SHARED_GROUP_2)** is a separate structure that contains a `Groups` record as its field `groups`; it is not a field of `Groups`.
   - `exercise_jointlySufficient_iff`: joint sufficiency is stated through the record's members and effect.
-  - `groups_underdetermine_exercise`: two exercises with the same record differ in joint sufficiency. So the bare record could not distinguish the causal-exercise use from sense 1's fact-ground use.
+  - `groups_underdetermine_exercise`: the `Groups` record does not fix the exercise content. Scenario occurrence varies independently of the record, so two exercises over one record differ in joint sufficiency.
+  - A separate reason for the re-point, which the lemma does not show: sense 1's `AutonomousFullGround` is also stated over `Groups`, so the bare record did not distinguish the two uses.
 - **`ExistencePSR.Model.explains` (DEPENDENCE_6, REASON_OR_CAUSE_1)** is a field of `Model`, not of the old declaration `Reason`. Its type relates `Reason` tokens to existence facts at a world.
-  - `explains_free_over_ontic`: the ontology, including `Ontic.Causes`, which the cause sense REASON_OR_CAUSE_2 is stated with, leaves `explains` unconstrained.
+  - `explains_free_over_ontic`: the ontology, including `Ontic.Causes`, which the cause sense REASON_OR_CAUSE_2 is stated with, leaves `explains` unconstrained as a structure. `Sound` constrains it only through `ExistsAt`.
   - The existing certified case of `psr-explanation-cause.json` already separates the two senses.
 
 **Pure projections.** These re-points get no separate lemma:

@@ -35,15 +35,18 @@ result, and no lemma asserts that any interpretation applies to reality.
   structure containing a `Groups` record as its field `groups`, not a field of
   `Groups`. `exercise_jointlySufficient_iff` shows the exercise reading is
   stated through the record's members and effect; `groups_underdetermine_exercise`
-  shows the record alone does not fix joint sufficiency, which is why the bare
-  `Groups` did not distinguish the causal-exercise use from sense 1's
-  fact-ground use.
+  shows the `Groups` record does not fix the exercise content: scenario
+  occurrence varies independently of it, so joint sufficiency can differ over
+  one record. A separate reason for the re-point, which no lemma here shows, is
+  that sense 1's `AutonomousFullGround` is also stated over `Groups`, so the bare
+  record did not distinguish the two uses.
 * `ExistencePSR.Model.explains` (DEPENDENCE_SOURCE_AND_WARRANT_ACROSS_REGRESS_6,
   REASON_OR_CAUSE_OF_EXISTENCE_1) is a field of `Model` whose type relates
   `Reason` tokens (the old declaration) to existence facts at a world.
   `explains_free_over_ontic` shows that the ontology, including its causal
   relation `Ontic.Causes` (the cause sense REASON_OR_CAUSE_OF_EXISTENCE_2 is
-  stated with), leaves `explains` unconstrained.
+  stated with), leaves `explains` unconstrained as a structure; `Sound`
+  constrains it only through `ExistsAt`.
 
 Analyst formulation, attribution deferred.
 -/
