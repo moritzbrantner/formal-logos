@@ -563,8 +563,9 @@ the existing consumers.
 and `CoverageResidual F n` is the same with `CausesIn n x r` as the right
 disjunct: the residuals stated in §5. `ActualCoveredEffectsExistAt F n w` is
 `∀ x r, x ≠ n → InAct x r → CausesIn n x r → ExistsAt w x`, an OPEN
-calibration: every other bearer that `n` causes to be in act in a respect
-exists at `w`. It is the weakest form the theorems use; it says nothing about
+calibration: every other bearer that is in act in a respect `r` and that `n`
+causes to be `r` exists at `w`. It is the form the theorems use, weaker than
+the all-edges version; it says nothing about
 self-edges or edges to a bearer not in act in the caused respect. The
 tenseless `CausesIn` field does not entail it, and a cross-world or merely potential reading of causal credit
 rejects it. Its motivation is actual production of an actuality of the
@@ -663,8 +664,9 @@ Three routes for the consumers remain distinct:
    it would have to come from an account of eminent possession that covers
    characterizing determinations of nonexisting objects. No such warrant is
    established here.
-3. **Full causal coverage.** Under the calibration it is equivalent to the
-   target (`calibratedCoverage_iff_being`). It is independent support only
+3. **Full causal coverage.** Under the calibration with `F.InAct n F.esse`,
+   `ExistingInActAt`, esse-coverage, restricted transfer and excluded middle
+   it is equivalent to the target (`calibratedCoverage_iff_being`). It is independent support only
    if coverage is demonstrated without the target. The perfection-equivalence
    route through `ca84f62d` and `196e6606` is likewise not independent (§2).
 

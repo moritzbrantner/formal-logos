@@ -36,8 +36,8 @@ hypothesis, as in the existing consumers.
   residual, hence (with esse-coverage and preexistence) full perfection.
 * `being_of_actualCoverage`: full causal coverage by a source in act of esse,
   with `ExistingInActAt` and the selected-world calibration
-  `ActualCoveredEffectsExistAt` (every other bearer that `n` causes to be in act
-  in a respect exists at `w`) and excluded middle, entails the target. Adding
+  `ActualCoveredEffectsExistAt` (every other bearer that is in act in a respect
+  `r` and that `n` causes to be `r` exists at `w`) and excluded middle, entails the target. Adding
   esse-coverage and restricted transfer, `calibratedCoverage_iff_being` and
   `calibratedGoodness_iff_being` give equivalences. These are dependency
   results, not support for the target: the calibration and `ExistingInActAt`
@@ -68,8 +68,8 @@ open TruthCore.Logic (ExcludedMiddle)
 
 variable {W B T R : Type} (F : GradesFrame W B T R) (n : B)
 
-/-- OPEN selected-world calibration of `n`'s causal effects, in the weakest form
-the theorems below use: every bearer other than `n` that is in act in `r` and
+/-- OPEN selected-world calibration of `n`'s causal effects, in the form the
+theorems below use, weaker than the all-edges version: every bearer other than `n` that is in act in `r` and
 that `n` causes to be `r` exists at `w`. It covers neither self-edges nor edges
 to a bearer not in act in the caused respect. Not entailed by the tenseless
 `CausesIn` field: a cross-world or merely potential reading of causal credit
