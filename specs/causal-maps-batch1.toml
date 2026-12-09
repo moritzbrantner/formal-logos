@@ -13,7 +13,7 @@ id = "STMT-CAUSE-HAS-WHAT-IT-GIVES"
 lean = "CauseHasWhatItGives"
 paraphrase = "OPEN analyst generalization: nothing gives what it does not have. Whatever causes a perfection r in a thing has r (in act, formally or eminently: the abstract InAct). ST I q.4 a.2 co. says this of the effective cause of a thing's being (STMT-PERFECTIONS-OF-EFFECT-PREEXIST-IN-CAUSE); extending it to every cause of any perfection is the analyst's."
 definitions = ["DEF-CAUSE-OF-PERFECTION", "DEF-ACT"]
-disambiguations = ["DISAMB-IN-ACT", "DISAMB-CAUSE"]
+disambiguations = ["DISAMB-IN-ACT", "DISAMB-CAUSE", "7d5d7291-2bc1-4614-8107-ccdd29ac62fd"]
 
 [[statement]]
 id = "STMT-CAUSED-PERFECTION-IS-HAD-BY-EFFECT"

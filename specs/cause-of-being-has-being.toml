@@ -25,7 +25,7 @@ id = "Whatever has esse in re is CONCRETE_6 in the profile"
 lean = "EsseInReIsConcrete"
 paraphrase = "OPEN interpretation premise, analyst formulation: one direction of the CONCRETE_6 calibration of the profile's free concreteness predicate. Whatever has esse in re (HasEsseInRe InAct esse, InAct x esse: being in the first way of De ente c.1, DEF-CONCRETE-ESSE-IN-RE) satisfies m.concrete. HasEsseInRe reads the shared InAct inclusively (formally or eminently, DISAMB-IN-ACT), here and wherever this batch uses it. It is the left-to-right half of the concreteIsEsse field of CausalPowerConcreteness.EsseIntendedProfile (owner-adopted sense of concrete, #1103), stated for the Profile and InAct of the stage-two composition, where the statements on m.concrete already link CONCRETE_6. The converse (concrete things have esse in re) is not stated or used. With the existence-to-act contract STMT-EXISTING-IN-ACT-AT it commits the profile to reading existence at w as existence in re: nothing non-concrete exists at w. A theorist who counts a Form, set or law as existing at w without esse in re rejects that contract or this calibration, not a causal premise. Under the causal-criterion sense CONCRETE_5 the stage-two concreteness clauses would mean something else; this premise fixes CONCRETE_6. No independent warrant is recorded for it beyond the owner-adopted sense."
 definitions = ["008cb21a-256c-5a90-822c-acd4591d699a", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
-disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "7d5d7291-2bc1-4614-8107-ccdd29ac62fd"]
 
 [[statement]]
 id = "Every existent at the selected world is CONCRETE_6"
@@ -46,14 +46,14 @@ id = "Whatever causes the being of anything is itself in act as to being"
 lean = "CauseOfBeingInActAsToBeing"
 paraphrase = "OPEN analyst premise, attribution deferred: whatever causes the being of anything (CausesIn c x esse, CAUSE_2 at esse) is itself in act as to being (InAct c esse, formally or eminently in the shared InAct of DISAMB-IN-ACT). It is the esse rung of 'nothing gives what it does not have': entailed by the cause-of-being restriction STMT-CAUSE-OF-BEING-HAS-WHAT-IT-GIVES (registered strength order), and derived from agency in act plus the sourced q.4 a.1 ad 3 premise STMT-ACTUALITY-ONLY-INSOFAR-AS-BEING without any transfer principle. It constrains causes of the being of any candidate, actual or not. CausesIn at esse is read for extrinsic (efficient) causes, as for agency in act (the prime-matter lead recorded there applies here too). No independent warrant is recorded for it beyond its derivations from open premises."
 definitions = ["211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
-disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "7d5d7291-2bc1-4614-8107-ccdd29ac62fd"]
 
 [[statement]]
 id = "Nothing gives being that it does not have"
 lean = "CauseOfABeingHasBeing"
 paraphrase = "OPEN analyst premise, attribution deferred: whatever causes the being of something that is in act as to being is itself in act as to being (CausesIn c x esse and InAct x esse imply InAct c esse). The esse instance of q.4 a.2 preexistence (STMT-PERFECTIONS-OF-EFFECT-PREEXIST-IN-CAUSE at r = esse), and the bottom rung of the 'nothing gives what it does not have' ladder: entailed by preexistence and by 'Whatever causes the being of anything is itself in act as to being' (both registered strength orders), strictly weaker than each (controls 12 and 13). 'Has' is the shared InAct, formally or eminently. A giver of being 'beyond being' (the Plotinian One read as lacking esse in every mode) would deny it; no claim on file states that reading for this InAct, so it is an unread lead with no weight; next test: read Enneads V.2.1 and check whether beyond being fails even the inclusive (eminent) InAct. CausesIn at esse is read for extrinsic (efficient) causes (prime-matter lead recorded on agency in act). No independent warrant is recorded for the maxim beyond its derivations from open premises."
 definitions = ["211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
-disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "7d5d7291-2bc1-4614-8107-ccdd29ac62fd"]
 
 [[statement]]
 id = "Controls for the giver of being and the esse-cause bridge"
