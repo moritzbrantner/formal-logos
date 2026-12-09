@@ -31,14 +31,15 @@ the existing vocabulary unfolds to it:
   the 4 schema premise likewise yields the 4 schema for `NecessaryAt`
   (`necessaryAt_4_of_ontic4SchemaValid`); these T and 4 instances, which
   instantiate the one-atom valuation with the existence of the fixed
-  individual, are the passage the 17 → 2 schema bridges carry;
+  individual, are the relations between the two senses under the schemas
+  (no argument passes through them from one sense to the other, #2408);
 * the B and 5 schema premises yield the B and 5 schemas for the frame box of
   possible existence (the frame diamond of the same existence atom):
   `possibleExistence_B_of_onticBSchemaValid`,
   `possibleExistence_5_of_ontic5SchemaValid`. No `NecessaryAt` occurs in
   their conclusions: the outer box is NECESSARY_17 applied to a proposition
-  that is not an existence atom, so they carry no 17 → 2 passage;
-* the 17 → 2 passages of the B and 5 schema premises instantiate the
+  that is not an existence atom, so they relate no two senses;
+* the 17 → 2 relations of the B and 5 schema premises instantiate the
   valuation with the individual's absence instead: an individual absent at
   `w` is `NecessaryAt` at no world accessible from `w`
   (`necessaryAt_B_of_onticBSchemaValid`, the dual B form `◇□p → p`
@@ -93,7 +94,8 @@ theorem onticTSchemaValid_iff {W B : Type}
 
 /-- The T schema premise about the frame box yields the T schema for Kant's
 de re necessity: instantiate the one-atom valuation with the existence of the
-fixed individual. This is the passage the 17 → 2 schema bridges carry. -/
+fixed individual. This is the relation between the two senses under the T
+schema (result `FrameBoxSchemaRelations.tSchemaGivesNecessaryAtT`). -/
 theorem necessaryAt_T_of_onticTSchemaValid {W B : Type}
     (o : TruthCore.German.Kant.CosmologicalInference.Ontic W B)
     (hT : TruthCore.Causality.ModalSenseSupport.OnticTSchemaValid o) (w : W) (x : B) :
@@ -176,14 +178,16 @@ theorem necessaryAt_5_of_ontic5SchemaValid {W B : Type}
 Each statement is the conditional the corresponding lemma above proves: if
 the schema premise holds of the frame box (NECESSARY_17) on `o`'s frame, then
 NECESSARY_2 (`NecessaryAt`) obeys that schema's law. They are registered as
-verified results so that the weaker-form schema bridges of the sense fork
-(`docs/corpus-model.md`, "What a premise bridge must say") cite a verified
-derivation of the relation from the schema premise alone. Each names both
-sense declarations: the antecedent states `FrameNecessaryAt` (through
-`Valid`/`Holds`), the consequent states `NecessaryAt`. None holds by
-definition: each needs the schema instance at an existence (or absence)
+premise-free verified results: the sense fork declares the schema premises as
+17 → 2 sense bridges to satisfy the one-sense rule, with no step passing
+between the senses, and the premises' own types fix nothing about the
+existence atom (`docs/corpus-model.md`, "What a premise bridge must say";
+#2408). Each names both sense declarations: the antecedent states
+`FrameNecessaryAt` (through `Valid`/`Holds`), the consequent states
+`NecessaryAt`. Each proof instantiates the schema at an existence (or absence)
 valuation, and `Control.SchemaRelationsStrict` (below) shows that each
-consequent fails on a frame where the schema fails. -/
+consequent fails on a named finite frame, so it is not derivable without its
+schema antecedent. -/
 
 section SchemaRelations
 
@@ -253,8 +257,9 @@ def forkOntic : Ontic Three Unit where
   ExistsAt := fun v _ => v = .two
   Causes := fun _ _ _ => False
 
-/-- Each NECESSARY_2 law in the consequents above fails on some frame, so none
-holds without its schema premise: T fails on the step frame (box-existent at
+/-- Each NECESSARY_2 law in the consequents above fails on a named finite
+frame, so none is derivable without its schema antecedent (the relations
+themselves are premise-free): T fails on the step frame (box-existent at
 `false`, absent there), 4 on the chain (NECESSARY_2 at `zero`, not at `one`),
 B on the step frame (absent at `false`, NECESSARY_2 at `true`, which `false`
 accesses), and 5 on the three-world fork (NECESSARY_2 at `two`, absent at

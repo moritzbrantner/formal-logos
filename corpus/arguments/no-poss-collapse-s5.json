@@ -11,12 +11,11 @@
   "inference_ids": [
     "3589a785-a4a6-5d21-bb5c-ee8b606e4c2c"
   ],
-  "meaning": "S5 reading of NECESSARY_2. The OPEN T and 5 schemas give a reflexive Euclidean (S5) frame by the T and 5 correspondences; by the verified S5 law (MODAL-S5-LAWS) possible collapse at w leaves no proposition contingent at w (possibly true and possibly false). The existence of the node's witness is such a proposition: true at w, which w accesses, and false at the accessible world lacking it. Without the 5 schema the rival, the node and the T schema hold together (false-le-true frame); without the node the rival holds. Reconciled interface: closed modal laws and correspondence certificates are imported and applied as verified theorems, not retained as assumptions; only the displayed node and frame schemas remain premises. The schema premise states the frame box (NECESSARY_17) of the same Ontic whose individual box-existence is NECESSARY_2 (NecessaryAt is that box of one individual's existence, FrameBox.necessaryAt_iff); this is the registered frame-to-individual semantic bridge, not an equivalence with a different metaphysical necessity.",
+  "meaning": "Frame class S5. The OPEN T and 5 schemas give a reflexive Euclidean (S5) frame by the T and 5 correspondences; by the verified S5 law (MODAL-S5-LAWS) possible collapse at w leaves no proposition contingent at w (possibly true and possibly false). The existence of the node's witness is such a proposition: true at w, which w accesses, and false at the accessible world lacking it. Without the 5 schema the rival, the node and the T schema hold together (false-le-true frame); without the node the rival holds. Reconciled interface: closed modal laws and correspondence certificates are imported and applied as verified theorems, not retained as assumptions; only the displayed node and frame schemas remain premises. Senses of NECESSARY: the schema premises and the collapse conclusion state only the frame box (NECESSARY_17) of the route's frame, and the node states Kant's contingency (CONTINGENT_1); no premise or conclusion states NECESSARY_2, so the argument declares no sense bridge (#2343). The frame class is the one in which the sense fork reads NECESSARY_2 (MODAL-FORK-*), which this argument does not use.",
   "definition_ids": [
     "008cb21a-256c-5a90-822c-acd4591d699a",
     "1b8baf77-84fa-5513-a138-7fa14840dd87",
     "36e7c64a-de89-5871-915e-e06117844a9c",
-    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
     "92b3450c-ba41-5363-b27b-ef0e943dd7c2",
     "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
@@ -32,14 +31,6 @@
     "2d935e8e-a7d0-50db-999d-a5271406a372",
     "3f8a4b51-4608-5404-b17b-822281581a38",
     "83264cf5-01fe-52fc-9a00-eeb024f6496e"
-  ],
-  "sense_bridges": [
-    {
-      "term": "NECESSARY",
-      "from": "0387096e-30de-4315-be9f-dbf84b5ee879",
-      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
-      "statement_id": "cb456382-efd6-554b-8ee4-c8fc193f876a"
-    }
   ],
   "strong_version_needed": {
     "c94b5446-e7e7-5b36-9bed-288959725526": "The proof (directly or through the ContingentBeingNode lemma it calls) uses the witness's contingency: its absence at an accessible world (ContingentAt), which refutes collapse or total necessity. The weak version InhabitedConcreteAt (56f68b40) supplies only an existing concrete individual, which may be necessary, so no absence is available."

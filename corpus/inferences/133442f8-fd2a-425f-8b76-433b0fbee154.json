@@ -4,7 +4,7 @@
   "input_statement_ids": [],
   "output_statement_id": "2a9ea992-973c-4eca-b63b-cc4cdb6f1ba1",
   "rule": "Explicit finite interpretations checked by unfolding",
-  "meaning": "Omission control for the four registered schema relations: on explicit finite frames each NECESSARY_2 law (T, 4, B, 5) fails, so none of the relations holds without its schema premise and none is definitional. Model-witnessed only; no frame is claimed to be the route's.",
+  "meaning": "Omission control for the four registered schema relations: each NECESSARY_2 law (T, 4, B, 5; the consequent of each relation) fails on the named finite frame, so it is not derivable without its schema antecedent (non-triviality, #1376); the relations themselves are premise-free. Model-witnessed only; no frame is claimed to be the route's.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

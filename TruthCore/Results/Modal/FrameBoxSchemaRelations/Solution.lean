@@ -3,14 +3,15 @@ module
 public import TruthCore.Modal.FrameBox
 
 /-! The relations between the frame box (NECESSARY_17) and Kant's de re
-necessity (NECESSARY_2) that the T, 4, B and 5 schema premises of the
-necessary-being sense fork carry (#2343, from #2277). Each theorem is the
+necessity (NECESSARY_2) under the T, 4, B and 5 schema premises of the
+necessary-being sense fork (#2343, from #2277). Each theorem is the
 conditional the corresponding `TruthCore.Modal.FrameBox` lemma proves: if the
 schema premise holds of the frame box on `o`'s frame, NECESSARY_2 obeys that
 schema's law. The lemmas instantiate the one-atom valuation with the
 existence (T, 4) or the absence (B, 5) of one fixed individual. The control
-shows that each NECESSARY_2 law fails on some frame, so none holds without
-its schema premise. Analyst formulation, attribution deferred. -/
+shows that each NECESSARY_2 law (the consequent of each relation) fails on a
+named finite frame, so none is derivable without its schema antecedent; the
+relations themselves are premise-free. Analyst formulation, attribution deferred. -/
 
 @[expose] public section
 

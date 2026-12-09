@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "cb456382-efd6-554b-8ee4-c8fc193f876a",
-  "note": "Diagnostic of the T schema premise in its role as the weaker-form NECESSARY_17 -> NECESSARY_2 bridge of MODAL-FORK-T/S4/KTB/S5 and the collapse arguments: verifies, premise-free, the relation it yields between the two senses (if the premise holds, NECESSARY_2 is factive). It does not test the premise's truth."
+  "note": "Diagnostic of the T schema premise, declared as the NECESSARY_17 -> NECESSARY_2 sense bridge of MODAL-FORK-T/S4/KTB/S5 to satisfy the one-sense rule (no step passes between the senses; it does not meet the weaker form's first clause, #2408): verifies, premise-free, the relation it yields between the two senses (if the premise holds, NECESSARY_2 is factive). It does not test the premise's truth."
 }

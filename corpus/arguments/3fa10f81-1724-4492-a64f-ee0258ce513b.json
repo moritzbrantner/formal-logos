@@ -6,7 +6,7 @@
   "inference_ids": [
     "5348a90d-7056-4dce-a016-8f74eb7b67f5"
   ],
-  "meaning": "Premise-free derivation of the relation the 4 schema premise (STMT-ONTIC-4-SCHEMA) carries as a weaker-form NECESSARY_17 -> NECESSARY_2 bridge: the schema at the valuation 'x exists' says that NECESSARY_2 of x at w gives, at every world v accessible from w, the frame box of x's existence at v, which is NECESSARY_2 of x at v. The conclusion names both sense declarations and is declared as its own conclusion bridge. Not definitional: the 4 law fails on the chain of the strictness control.",
+  "meaning": "Premise-free derivation of the relation between the two senses under the 4 schema premise (STMT-ONTIC-4-SCHEMA), which the sense fork declares as a NECESSARY_17 -> NECESSARY_2 sense bridge with no passage between the senses (#2408): the schema at the valuation 'x exists' says that NECESSARY_2 of x at w gives, at every world v accessible from w, the frame box of x's existence at v, which is NECESSARY_2 of x at v. The conclusion names both sense declarations and is declared as its own conclusion bridge. Non-trivial: the 4 law (the relation's consequent) fails on the chain of the control, so it is not derivable without the schema antecedent (#1376); the relation itself is premise-free.",
   "definition_ids": [
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
     "f8948e28-b13a-5244-95f1-41a05cd4fff2",
