@@ -1,6 +1,6 @@
 {
   "id": "8f86d7cc-293e-4a3e-a414-cc2239afa1ab",
-  "label": "The de re witness is CONCRETE_6 by selected-world calibration",
+  "label": "The de re witness is profile-concrete by selected-world calibration",
   "argument_id": "b6c0c43b-51d0-4d12-a8d4-f6d553475b0c",
   "challenge_module": "TruthCore.Results.Causality.CompositionRoutes.Challenge",
   "solution_module": "TruthCore.Results.Causality.CompositionRoutes.Solution",
