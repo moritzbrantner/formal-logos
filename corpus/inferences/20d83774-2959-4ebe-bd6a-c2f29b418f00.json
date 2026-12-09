@@ -6,7 +6,7 @@
   ],
   "output_statement_id": "d70fc594-eef1-4d47-8bd5-e81bbf1996f8",
   "rule": "Restrict the existing universal quantifier to the supplied existence image",
-  "meaning": "Pure scope restriction with the same arena, world and explanation relation. The narrower principle is already an instance of the premise. Strictness is witnessed by an actual contingent explained bearer and an unrelated brute event, rather than only by an arena with no contingent bearers.",
+  "meaning": "Merely a domain restriction, with the same arena, world and explanation relation. The narrower principle is already an instance of the premise. Strictness is witnessed by an actual contingent explained bearer and an unrelated brute event, rather than only by an arena with no contingent bearers.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

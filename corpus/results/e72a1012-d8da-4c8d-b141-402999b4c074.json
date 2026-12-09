@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Explanation.ContingentExistenceScope.strictScopeControl",
   "comparator_config": "results/e72a1012-d8da-4c8d-b141-402999b4c074/comparator.json",
   "status": "solution-present",
-  "description": "The choice bearer's existence is contingent and explained, so the weak principle's positive instance is nonvacuous. The independent contingent event is unexplained and outside the existence image. The same coherent, factive and contingently irreflexive arena satisfies the weak principle and falsifies universal contingent-fact coverage. This certifies formal strictness, not a real brute event."
+  "description": "The choice bearer's existence is contingent and explained, so the weak principle is instantiated nonvacuously. The independent contingent event is unexplained and outside the existence image. The same coherent, factive and contingently irreflexive arena satisfies the weak principle and falsifies unrestricted contingent-fact coverage. This certifies formal strictness, not a real brute event."
 }

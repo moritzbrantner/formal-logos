@@ -10,8 +10,8 @@
   "date": "2026-12-06",
   "kind": "derivation",
   "outcome": "succeeded",
-  "summary": "Bounded investigation of the current open contingent-fact PSR. Reused the restricted-PSR vocabulary to prove that coverage only of designated contingent existence facts suffices for the existing local token projection. Registered the universal restriction and the all-actual-bearer-plus-coherence alternative as instantiations, without independent warrant. A coherent, factive and contingently irreflexive control contains an actual explained contingent bearer and an unrelated brute event, certifying nonvacuous strict weakness. A second fixed interpretation directly denies the restricted coverage while retaining a downstream explanation, ordinary causal edge, true epistemic support and datum-to-bearer entailment throughout the represented accessible worlds. It does not certify knowledge, empirical reliability, metaphysical possibility or completeness of the alternatives. Read the primary defenses and denial with the earlier assessment: moderate provisional preference for adequate existential explanation E and suspension about universal determining explanation D are retained, not upgraded. The philosophical change is the removal of unrelated contingent-event coverage from this consumer and the localization of the skeptical dispute to independently warranted scope and alternative-selection premises.",
-  "blocker": "Universal coverage by adequate explanations remains unwarranted as a theorem. The supplied fact relation still needs adequacy and domain interpretation; the truth/token bridge, external-reason availability or BX1, BX2 and all later root commitments remain inherited obligations. A brute foundation is not defeated by the restricted premise or by a finite interpretation. The next discriminator is an independently justified account of one fixed bearer’s actuality and of the relevant modal or epistemic alternatives.",
+  "summary": "Bounded investigation of the current open contingent-fact PSR. Reused the restricted-PSR vocabulary to prove that coverage only of designated contingent existence facts suffices for the existing local token projection. Registered the universal restriction and the all-actual-bearer-plus-coherence alternative as instantiations, without independent warrant. A coherent, factive and contingently irreflexive control contains an actual explained contingent bearer and an unrelated brute event, certifying that the restriction is a nonvacuous strict weakening. A second fixed interpretation directly denies the restricted coverage while retaining a downstream explanation, ordinary causal edge, true epistemic support and datum-to-bearer entailment throughout the represented accessible worlds. It does not certify knowledge, empirical reliability, metaphysical possibility or completeness of the alternatives. Read the primary defenses and denial with the earlier assessment: moderate provisional preference for adequate existential explanation E and withheld judgment about universal determining explanation D are retained, not upgraded. The philosophical change is the removal of unrelated contingent-event coverage from this consumer and the localization of the dispute over skepticism to independently warranted scope and alternative-selection premises.",
+  "blocker": "Universal coverage by adequate explanations is still not warranted as a theorem. The supplied fact relation still needs adequacy and domain interpretation; the truth/token bridge, external-reason availability or BX1, BX2 and all later root commitments remain inherited obligations. A brute foundation is not defeated by the restricted premise or by a finite interpretation. The next discriminator is an independently justified account of one fixed bearer’s actuality and of the relevant modal or epistemic alternatives.",
   "evidence": [
     "ae997cb9-7c0d-449e-9a03-c43d3e4092fd",
     "efb19d14-eb90-4059-a82d-3e91a6ff86eb",
@@ -26,6 +26,13 @@
       "provider": "OpenAI",
       "model": "GPT-6 Astra Pro",
       "date": "2026-12-06"
+    },
+    {
+      "role": "repair",
+      "provider": "Anthropic",
+      "model": "Claude Opus 5.5",
+      "date": "2026-12-09",
+      "pr": "PR-2399"
     }
   ]
 }

@@ -7,6 +7,8 @@
   "note": "Analyst formulation for the 2026-12-06 contingent-existence frontier investigation; source attribution deferred. See docs/notes/psr-self-application-756.md#contingent-existence-on-the-current-root-frontier-2026-12-06.",
   "lean_declaration": "TruthCore.Explanation.PSRStrength.Coherent",
   "definition_ids": [
-    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7"
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
   ]
 }

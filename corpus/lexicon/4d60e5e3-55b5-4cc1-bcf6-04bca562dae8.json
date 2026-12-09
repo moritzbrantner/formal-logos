@@ -5,9 +5,11 @@
   "class": "technical",
   "definition_ids": [
     "0716eaf4-795e-562f-b83a-ac8595d93c19",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
     "388c4103-f5a1-5149-9461-942a4b3af6a4",
     "77060332-2129-5e1d-b477-908cbe74080f",
     "7917975f-a920-5ade-99df-11f19231f0a0",
+    "82ff401e-5108-592e-925a-66f6833981d6",
     "c4694c5b-b6a1-5f16-af94-4b63bd62ab05",
     "c9c7c2cc-f7bc-5201-8e7c-872b08754a62",
     "d6064caf-8539-55af-84b5-fcd1161d043b",
@@ -18,6 +20,8 @@
   "disambiguation_ids": [
     "26477066-f7f5-596a-9d5e-bf01695d578b",
     "2766e56a-078f-56e7-93c7-186002114be8",
+    "463466e2-a5cc-556c-bbb0-025eb24e4cf1",
     "a43c7122-d309-5b54-8922-6d459df33f21"
-  ]
+  ],
+  "note": "Noun of explain: the senses of the EXPLANATION disambiguations and, as for explains, those of the EXPLAINS disambiguation (a reason admitted in the PSR comparison arena; strictly sufficing reason)."
 }

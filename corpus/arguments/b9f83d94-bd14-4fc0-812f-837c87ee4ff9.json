@@ -8,9 +8,11 @@
   "inference_ids": [
     "20d83774-2959-4ebe-bd6a-c2f29b418f00"
   ],
-  "meaning": "Pure scope restriction with the same arena, world and explanation relation. The narrower principle is already an instance of the premise. Strictness is witnessed by an actual contingent explained bearer and an unrelated brute event, rather than only by an arena with no contingent bearers.",
+  "meaning": "Merely a domain restriction, with the same arena, world and explanation relation. The narrower principle is already an instance of the premise. Strictness is witnessed by an actual contingent explained bearer and an unrelated brute event, rather than only by an arena with no contingent bearers.",
   "definition_ids": [
     "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "fad6a806-713b-5318-8309-488af704d614",
     "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
     "179d4557-bda1-59c4-938a-b91e9974a27f",

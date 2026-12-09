@@ -2,7 +2,7 @@
   "id": "c21f8d72-79fc-4dc6-9ea9-c4c85c33487b",
   "label": "Nonvacuous contingent existence scope control",
   "term": "nonvacuous scope separation",
-  "definition": "The specified scopeArena over two independent Boolean world coordinates is coherent, factive and contingently irreflexive. At (false,false) its choice bearer is contingent and its existence proposition is explained; a further contingent event is unexplained and is not an existence proposition. Two designated worlds distinguish the event and choice-existence extensions in both directions. Contingent existence-image coverage holds and universal contingent-fact coverage fails. This is a certificate about this interpretation, with no adequacy or metaphysical-possibility conclusion.",
+  "definition": "The specified scopeArena over two independent Boolean world coordinates is coherent, factive and contingently irreflexive. At (false,false) its choice bearer is contingent and its existence proposition is explained; a further contingent event is unexplained and is not an existence proposition. Two designated worlds distinguish the event and choice-existence extensions in both directions. Contingent existence-image coverage holds and unrestricted contingent-fact coverage fails. This is a certificate about this interpretation, with no adequacy or metaphysical-possibility conclusion.",
   "basis": "stipulative",
   "note": "Analyst formulation for the 2026-12-06 contingent-existence frontier investigation; source attribution deferred. See docs/notes/psr-self-application-756.md#contingent-existence-on-the-current-root-frontier-2026-12-06.",
   "lean_declaration": "TruthCore.Explanation.ContingentExistenceScope.StrictScopeControl",

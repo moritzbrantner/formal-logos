@@ -1,12 +1,14 @@
 {
   "id": "4ee6bca4-2714-4109-b18c-6a68710cca70",
   "label": "Every actually existing bearer at w has an explained existence proposition",
-  "paraphrase": "OPEN analyst premise using the existing PSRStrength.ExistencePSR. At w every existing bearer has an admitted explanation of its designated existence proposition, including necessary bearers. It makes no demand on nonexistential facts. Truth calibration and explanatory adequacy are separate. This is a selected-world fact-explanation principle, not the all-world token principle with the same short name in Explanation.ExistencePSR.",
+  "paraphrase": "OPEN analyst premise using the existing PSRStrength.ExistencePSR. At w every existing bearer has an admitted explanation of its designated existence proposition, including necessary bearers. It makes no demand on facts other than existence facts. Truth calibration and explanatory adequacy are separate. This is a selected-world fact-explanation principle, not the all-world token principle with the same short name in Explanation.ExistencePSR.",
   "lean_declaration": "TruthCore.Explanation.PSRStrength.ExistencePSR",
   "definition_ids": [
     "d641879f-e3c5-4a7c-b4fa-d7e5ea3e72e9",
     "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
-    "179d4557-bda1-59c4-938a-b91e9974a27f"
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"
   ],
   "disambiguation_ids": [
     "f9e260b1-c206-5d41-a054-fac13cf68e67",
