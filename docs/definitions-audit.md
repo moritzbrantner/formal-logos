@@ -914,7 +914,10 @@ tag; drop the link where the type does not reach `HasEsseInRe`.**
   the rivals `4c9908ba` and `37d59118`, which the lint had not flagged, and
   `0e02cd69` (a free `concrete` binder filled with `m.concrete`) drop the
   link and are relabelled "profile-concrete"; their argument `c8e578e7` keeps
-  CONCRETE_6 through the calibration premise `2d9807a5`.
+  CONCRETE_6 through the calibration premise `2d9807a5`. The arguments
+  `b6c0c43b` and `3c9ad112`, whose CONCRETE_6 link came only from
+  `0e02cd69`, are relabelled "profile-concrete" with their inference and
+  results.
 
 No Lean type, premise or closure changes, except the new registered argument
 for `STMT-ACTUAL-GROUNDING-ASYMMETRIC` (result `31875bf5`).

@@ -4,7 +4,7 @@ results = "TruthCore.Results.Causality.CompositionRoutes"
 
 [[argument]]
 id = "b6c0c43b-51d0-4d12-a8d4-f6d553475b0c"
-label = "The de re witness is CONCRETE_6 by selected-world calibration"
+label = "The de re witness is profile-concrete by selected-world calibration"
 theorem = "necessaryConcreteOfCalibratedExistence"
 premises = ["STMT-KANT-CONVERSION-NECESSARY-WITNESS", "0e02cd69-8fb0-4859-8287-937440c84b5b"]
 conclusion = "STMT-NECESSARY-CONCRETE-AT"
