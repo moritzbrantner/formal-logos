@@ -25,7 +25,8 @@
   "evidence": [
     "73d18ddd-a492-55db-9796-04906334557a",
     "5651df1e-0da8-415d-aeee-54fe48d3c8fd",
-    "PR-2419"
+    "PR-2419",
+    "PR-2423"
   ],
   "blocker": "The one-level Lean unfolding is a heuristic: a passage hidden more than one definition deep would not be seen, though Lean still requires it to be a hypothesis. The CausalityFrame GivesAt field has no GIVER_OF_BEING tag, so the sense rules do not see the c65f64de passage of 405eaef0 and 15aec982; tagging it would make every GivesTo statement a use of _1 and needs its own review. Next tests: state the existential-inertia rival with INERTIA_2 directly (a statement typed by PersistsWithNoGiver) and relate it to the failure of 40a97664; a definition of creation in the full sense when the Dei Filius phase is selected.",
   "workers": [
@@ -34,7 +35,8 @@
       "provider": "anthropic",
       "model": "claude-opus-5-5",
       "effort": "high",
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "pr": "PR-2423"
     }
   ]
 }
