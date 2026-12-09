@@ -8,7 +8,7 @@
     "9c870b2c-9426-5519-831b-00c4658b116f",
     "ac767549-28c0-5a1a-813d-ee208a664d08"
   ],
-  "resolution": "The Mark 14 statements concern textual speech attribution; the pilot JesusClaims and case signature concern an actual claim of divine authority. Messiah/Son of the Blessed, Son-of-Man exaltation and coming, delegated agency, and identity with God are distinct. The high priest’s blasphemy charge is a character’s judgment, not the narrator’s theological rule. Reuse of the Son-of-Man title token from Mark 2 does not assert cross-passage referential identity. The stronger divine-prerogative and delegated messianic readings, and narrative-development account, are preserved separately in docs/mark-high-priest-answer.md; no inference from report to actual authority, divinity or history is licensed.",
+  "resolution": "The Mark 14 statements concern textual speech attribution; the pilot JesusClaims and case signature concern an actual claim of divine authority. Messiah/Son of the Blessed, Son-of-Man exaltation and coming, delegated agency, and identity with God are distinct. The high priest’s blasphemy charge is a character’s judgment, not the narrator’s theological rule. Reuse of the Son-of-Man title token from Mark 2 does not assert cross-passage referential identity. The stronger divine-prerogative and delegated messianic readings, and narrative-development account, are preserved separately in docs/mark-high-priest-answer.md; no inference from report to actual authority, divinity or history is licensed. Declaration-only re-point (#2323): sense _3, Jesus actually claiming divine authority in the case signature, now points to the primitive field Signature.ClaimedDivineAuthority, one of the exact fields DEF-SKELETON-OPEN-PREDICATES lists, instead of the whole Signature vocabulary container; the definition and its meaning are unchanged.",
   "term_label": "REPORTED_MESSIANIC_EXALTATION_DIVINE_AUTHORITY",
   "senses": [
     {
@@ -27,7 +27,7 @@
       "id": "9388f40f-5020-43a2-929f-f42042534fad",
       "label": "REPORTED_MESSIANIC_EXALTATION_DIVINE_AUTHORITY_3",
       "definition_id": "ac767549-28c0-5a1a-813d-ee208a664d08",
-      "lean_declaration": "TruthCore.Case.Catholicism.Signature"
+      "lean_declaration": "TruthCore.Case.Catholicism.Signature.ClaimedDivineAuthority"
     }
   ]
 }

@@ -151,12 +151,6 @@
         "5252f7f4-95a7-42f3-a420-23770702a0f4"
       ]
     },
-    "0f804637-dafb-5a24-80c8-9250f288322d": {
-      "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE": [
-        "018d4f0a-2276-42a7-b20d-b0fe6c9c3714",
-        "b0629638-0fe1-4da3-af9f-bc28446e53eb"
-      ]
-    },
     "e67e0be2-8ddd-5d2b-8298-2b15daa47dc8": {
       "UNMOVED": [
         "3c1586e5-459a-421a-9b26-c8cba28439b9",
@@ -309,12 +303,6 @@
       "SUM_AND_FUSION": [
         "443a4d2e-4beb-4880-a2c3-100a8f7beb1b",
         "cf3dcfe7-01e1-4c8f-8106-d8b4bb6c4e99"
-      ]
-    },
-    "cf7d1a04-1925-512b-9ad9-720b29a4155c": {
-      "SHARED_GROUP_RECORD_FOR_FACT_GROUNDS": [
-        "47326a15-d7db-499f-a337-700c291bcfe7",
-        "60123b0c-705d-4dce-a8f2-088f03b7aaf4"
       ]
     },
     "6558769c-cc46-52e6-8949-1cdfe75957c4": {
@@ -652,10 +640,6 @@
         "117b06b4-f144-4a47-ac20-772918d7bc4b",
         "26efacca-bae3-4803-817e-fde8b3165e98",
         "7775817c-6cde-4e36-9e37-c301cb55bdca"
-      ],
-      "SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY": [
-        "49b50782-3926-4d99-92ff-24d820b34862",
-        "e4bdefd6-1886-464a-beef-cb63cd6d8cf8"
       ]
     },
     "455f1107-df5d-56d5-86ba-eb231d751ed1": {
@@ -1053,8 +1037,7 @@
     "fcb4b871-a35c-5ff2-ba58-bedba050f7c2": {
       "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE": [
         "018d4f0a-2276-42a7-b20d-b0fe6c9c3714",
-        "a7854292-a7cb-403d-b926-f61af1bb435b",
-        "b0629638-0fe1-4da3-af9f-bc28446e53eb"
+        "a7854292-a7cb-403d-b926-f61af1bb435b"
       ]
     },
     "ce959632-4739-5f8f-8f38-375a25ba291d": {
@@ -1122,12 +1105,6 @@
       "NONNECESSARY_VERSUS_CONTINGENT_ROOT": [
         "9f9108e2-3cc3-45dd-be1d-d8fdaaced708",
         "cf6a8bb9-2a70-4e90-86bd-06f69106da2f"
-      ]
-    },
-    "f74369e3-3874-5652-a51b-322e29e72aaa": {
-      "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST": [
-        "230f0729-018b-48e4-a148-3fe610dc2995",
-        "517baa9d-7981-4e2a-bdae-045467cb29fc"
       ]
     },
     "1dfcea7b-0872-5749-a612-d3aebb213629": {
@@ -1468,7 +1445,6 @@
     },
     "9846490f-b9d5-5137-b4ab-2c189558bac7": {
       "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST": [
-        "230f0729-018b-48e4-a148-3fe610dc2995",
         "517baa9d-7981-4e2a-bdae-045467cb29fc",
         "a833bcdb-8e99-4079-8cb6-fc1295eb690f"
       ]
@@ -1485,7 +1461,6 @@
         "fe68a21f-b444-4e79-aa4d-0bdd6dae1da5"
       ],
       "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST": [
-        "230f0729-018b-48e4-a148-3fe610dc2995",
         "517baa9d-7981-4e2a-bdae-045467cb29fc",
         "a833bcdb-8e99-4079-8cb6-fc1295eb690f"
       ]
@@ -1618,12 +1593,6 @@
         "df9a670d-551a-4a82-943d-653b3e704e3f"
       ]
     },
-    "6a48955d-1062-5ac7-b6f9-786169a6eddd": {
-      "REASON_CUSTOM_PRACTICAL_RELIANCE_AND_EPISTEMIC": [
-        "9283a35e-9a23-4494-a64a-5273f33de21d",
-        "df9a670d-551a-4a82-943d-653b3e704e3f"
-      ]
-    },
     "1a0b668b-5357-50c4-8c98-dba5bc7f0a8b": {
       "REASON_CUSTOM_PRACTICAL_RELIANCE_AND_EPISTEMIC": [
         "805de0fe-9d8a-467d-a690-982908964f68",
@@ -1668,12 +1637,6 @@
         "3414b215-106a-483f-8346-c9ac88c64a8c",
         "a980f3a0-5d3e-4c9d-8072-bf1a293b7311",
         "b31e945d-2c5a-46c3-9a7f-e6157ba02428"
-      ]
-    },
-    "99d3480d-f9f4-5410-986c-a78f6b06c3a0": {
-      "ETERNITY_AND_STABLE_DURATION": [
-        "9403826d-be0d-484a-95f1-047132f8da24",
-        "d1e3190f-07dc-4a66-b638-38dde2cc2de2"
       ]
     },
     "685ebf31-960c-53b0-8b41-e15e58cc9f18": {
@@ -1929,35 +1892,30 @@
         "fe68a21f-b444-4e79-aa4d-0bdd6dae1da5"
       ],
       "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST": [
-        "230f0729-018b-48e4-a148-3fe610dc2995",
         "517baa9d-7981-4e2a-bdae-045467cb29fc",
         "a833bcdb-8e99-4079-8cb6-fc1295eb690f"
       ]
     },
     "963f8e06-b06e-5093-bd89-c89c1c088f40": {
       "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST": [
-        "230f0729-018b-48e4-a148-3fe610dc2995",
         "517baa9d-7981-4e2a-bdae-045467cb29fc",
         "a833bcdb-8e99-4079-8cb6-fc1295eb690f"
       ]
     },
     "9277c8cb-5f59-5ca9-93a3-ef2aab9e1f1d": {
       "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST": [
-        "230f0729-018b-48e4-a148-3fe610dc2995",
         "517baa9d-7981-4e2a-bdae-045467cb29fc",
         "a833bcdb-8e99-4079-8cb6-fc1295eb690f"
       ]
     },
     "b9a89aa5-8e80-5d26-9d57-4e4a63697b6f": {
       "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST": [
-        "230f0729-018b-48e4-a148-3fe610dc2995",
         "517baa9d-7981-4e2a-bdae-045467cb29fc",
         "a833bcdb-8e99-4079-8cb6-fc1295eb690f"
       ]
     },
     "72b49ae6-16d4-5ef5-b786-cb3e64053222": {
       "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST": [
-        "230f0729-018b-48e4-a148-3fe610dc2995",
         "517baa9d-7981-4e2a-bdae-045467cb29fc",
         "a833bcdb-8e99-4079-8cb6-fc1295eb690f"
       ]
@@ -1978,7 +1936,6 @@
         "fe68a21f-b444-4e79-aa4d-0bdd6dae1da5"
       ],
       "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST": [
-        "230f0729-018b-48e4-a148-3fe610dc2995",
         "517baa9d-7981-4e2a-bdae-045467cb29fc",
         "a833bcdb-8e99-4079-8cb6-fc1295eb690f"
       ]
@@ -2097,12 +2054,6 @@
       "BODILY_INVOLVEMENT_IN_AN_INTELLECTUAL_EXERCISE": [
         "59346ca2-af7a-4c83-b06f-64b7438833ed",
         "ea47ee46-0c82-4aac-b9b7-081a32705a06"
-      ]
-    },
-    "40f8187f-6445-5324-8570-9cfa270a6455": {
-      "SHARED_GROUP_RECORD_FOR_FACT_GROUNDS": [
-        "47326a15-d7db-499f-a337-700c291bcfe7",
-        "60123b0c-705d-4dce-a8f2-088f03b7aaf4"
       ]
     },
     "ba2e49db-155e-5362-817a-ba75ee051695": {
@@ -2504,12 +2455,6 @@
         "57356a7a-ed0a-478f-abfc-2d47dd631135"
       ]
     },
-    "c8601f6e-8b3a-5ab4-9723-1bd49e22ba16": {
-      "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY": [
-        "2e064a7b-b29f-4f0b-8978-782674012d86",
-        "57356a7a-ed0a-478f-abfc-2d47dd631135"
-      ]
-    },
     "553d9d51-06e3-5163-b1e1-191dff3c1128": {
       "NECESSARY": [
         "7af298fb-a2c4-4239-919b-7685f2e1f67a",
@@ -2603,12 +2548,6 @@
       "SUPPOSITUM_VERSUS_NATURE_IN_Q11": [
         "4bba06d2-6fd6-4501-ac7d-f739e6845537",
         "6db84f4f-65fb-4837-8a2f-0887875b818e"
-      ]
-    },
-    "8f822ee4-4511-57ac-b899-0790bfd6339c": {
-      "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY": [
-        "2e064a7b-b29f-4f0b-8978-782674012d86",
-        "57356a7a-ed0a-478f-abfc-2d47dd631135"
       ]
     },
     "669ca076-c9b7-54da-9e8b-c012bd37edec": {
@@ -2845,8 +2784,7 @@
         "38164f24-cbfb-49ce-a7a0-ebd6042ab2a0",
         "49b50782-3926-4d99-92ff-24d820b34862",
         "b43392d6-04f5-4ab5-9780-74c4e4a7b08b",
-        "c24717be-74ef-4136-8db2-a3c98336b9c6",
-        "e4bdefd6-1886-464a-beef-cb63cd6d8cf8"
+        "c24717be-74ef-4136-8db2-a3c98336b9c6"
       ]
     },
     "36b61d49-bbb5-53cf-a5e6-28db12226d38": {
@@ -3928,10 +3866,6 @@
       ]
     },
     "8bd1f7cb-33af-561a-b21f-28f216556e1f": {
-      "SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY": [
-        "49b50782-3926-4d99-92ff-24d820b34862",
-        "e4bdefd6-1886-464a-beef-cb63cd6d8cf8"
-      ],
       "THE_CREATIVE_ACT": [
         "2c80c646-b43f-48d4-a7dc-1f9cc130996d",
         "90b6ff6a-7fc1-4bfc-8e04-866a3f13fbe8"
@@ -4244,7 +4178,6 @@
       "ONTIC_GROUNDING_LOCAL_LAW_SATISFACTION_PREDICTIVE": [
         "2f0b1aa0-43b0-4288-aafd-60d118eb0494",
         "9ed19a52-a92a-47f0-be23-81346c1c1952",
-        "ab06c7cc-eb4a-4fb3-ac8c-41ea0a03d21a",
         "d86b9f98-d6a3-4f56-926a-855b2fe3dec9"
       ]
     },
@@ -4265,7 +4198,6 @@
         "2f0b1aa0-43b0-4288-aafd-60d118eb0494",
         "9369a581-2103-43dd-be77-c08ecf6c0347",
         "9ed19a52-a92a-47f0-be23-81346c1c1952",
-        "ab06c7cc-eb4a-4fb3-ac8c-41ea0a03d21a",
         "d288a353-f728-422f-bace-c46ff279b6ff"
       ]
     },
@@ -4273,7 +4205,6 @@
       "ONTIC_GROUNDING_LOCAL_LAW_SATISFACTION_PREDICTIVE": [
         "2f0b1aa0-43b0-4288-aafd-60d118eb0494",
         "9ed19a52-a92a-47f0-be23-81346c1c1952",
-        "ab06c7cc-eb4a-4fb3-ac8c-41ea0a03d21a",
         "d86b9f98-d6a3-4f56-926a-855b2fe3dec9"
       ],
       "SELECTION_OF_A_COMPLETE_HISTORY": [

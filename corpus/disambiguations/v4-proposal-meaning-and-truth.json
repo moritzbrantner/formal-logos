@@ -9,7 +9,7 @@
     "a2ece9ed-cf5b-5bda-abed-3dac1b3e9857",
     "cb0b59e9-7a00-5d8c-ba11-802974a42992"
   ],
-  "resolution": "Relative expressive membership is not pre-theoretic cognitive meaning, Ayer’s V1/V2/V3 verification criterion, or ambient truth. Object-language exclusion returns no evaluation in that language; a richer comparison metalanguage can vary the excluded content’s truth without attributing its meaningfulness to the object language. Adoption minimizes explicit channel cost subject to task adequacy; it is not an assertion that the criterion is universally correct, nor a proof of categorical obligation. The hidden content is an abstract coordinate, not an encoded theological thesis.",
+  "resolution": "Relative expressive membership is not pre-theoretic cognitive meaning, Ayer’s V1/V2/V3 verification criterion, or ambient truth. Object-language exclusion returns no evaluation in that language; a richer comparison metalanguage can vary the excluded content’s truth without attributing its meaningfulness to the object language. Adoption minimizes explicit channel cost subject to task adequacy; it is not an assertion that the criterion is universally correct, nor a proof of categorical obligation. The hidden content is an abstract coordinate, not an encoded theological thesis. Declaration-only re-point (#2323): sense _4, ambient truth in the comparison metalanguage (twoCoordinate.holds), now points to the field Language.holds instead of the whole Language structure; object-language evaluation stays sense _3 (evaluate). The definition and its meaning are unchanged.",
   "term_label": "RELATIVE_EXPRESSIVE_MEMBERSHIP_PRAGMATIC_ADOPTION",
   "senses": [
     {
@@ -34,7 +34,7 @@
       "id": "b7b5512c-3723-44b6-8c68-63f756b8dd88",
       "label": "RELATIVE_EXPRESSIVE_MEMBERSHIP_PRAGMATIC_ADOPTION_4",
       "definition_id": "cb0b59e9-7a00-5d8c-ba11-802974a42992",
-      "lean_declaration": "TruthCore.Logic.Verificationism.Language"
+      "lean_declaration": "TruthCore.Logic.Verificationism.Language.holds"
     }
   ]
 }

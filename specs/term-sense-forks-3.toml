@@ -203,7 +203,6 @@ meaning = "MAXIME_3 branch: some being is STRICTLY greatest in being; such a bei
 id = "GREATEST-IN-BEING-MAXIMAL-FROM-DEGREE-TRACKING"
 sense_bridges = [
   { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_4", statement_id = "c16ec481-ce5b-5a90-b8e4-247a2ebb2155", role = "conclusion" },
-  { term = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST", from = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_5", to = "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_4", statement_id = "c323e046-067c-5228-a4a8-55df7bdeb397" },
 ]
 theorem = "greatestInBeingIsMaximal"
 premises = ["STMT-MORE-IN-BEING-TRACKS-DEGREE"]
