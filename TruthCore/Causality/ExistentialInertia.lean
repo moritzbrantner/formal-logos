@@ -1,6 +1,6 @@
 module
 
-public import TruthCore.Causality.ConcurrentActualization
+public import TruthCore.Causality.FrameAdapters
 
 /-!
 # Existential inertia: the extrinsic and the persistence-power readings
@@ -15,9 +15,13 @@ assessment is in attempt `05bc2722-960f-4ea4-bf1a-f92bb9a77af9`.
 giving it being then. The corpus already separates two variants as rival
 interpretations of the concurrent-actualization premises
 (`ConcurrentActualization.Control.Certificate`, parts 1 and 2), but had no
-predicate for either. This module types them over the existing vocabulary:
-the temporal `History` and the primitive `BeingGiving.GivesAt` (definition
-`158301bc`, strict esse-giving reading). No new primitive is introduced.
+predicate for either. This module types them over the shared causality frame (owner decision
+2026-11-19, #1784): the frame's temporal history (`F.history`) and its
+primitive `F.GivesAt` (definition `158301bc`, GIVER_OF_BEING_1, strict
+esse-giving reading). No new primitive is introduced, and the frame's
+`CausesIn` field is not used. The checks below run on frames built from the
+existing `SustainingCausation` and `ConcurrentActualization` controls and use
+the adapters of `FrameAdapters` (`giving`, `ConcurrentlyActualized`).
 
 * **Extrinsic inertia** (`PersistsWithNoGiver`): `x` is present at `t`, was
   present at an earlier moment, and nothing gives `x` being at `t`.
@@ -46,66 +50,79 @@ concurrent actualization. Applicability to anything real remains OPEN.
 
 namespace TruthCore.Causality.ExistentialInertia
 
-open TruthCore.Modal.TemporalHistory
-open TruthCore.Causality.SustainingCausation
-open TruthCore.Causality.ConcurrentActualization
+open TruthCore.Causality.Frame (CausalityFrame)
 
-/-- `x` persists at `t` in history `v`: it is present at `t` and at some
-earlier moment. -/
-def PersistsAt {W B T : Type} [Preorder T] (h : History W B T) (v : W) (x : B) (t : T) :
+variable {W B T R : Type}
+
+/-- `x` persists at `t` in world `v` of the frame's history: it is present at
+`t` and at some earlier moment. -/
+def PersistsAt [Preorder T] (F : CausalityFrame W B T R) (v : W) (x : B) (t : T) : Prop :=
+  F.history.IsAt v x t ∧ ∃ s, s < t ∧ F.history.IsAt v x s
+
+/-- INERTIA_2, extrinsic reading: `x` persists at `t` and nothing gives `x`
+being at `t`. -/
+def PersistsWithNoGiver [Preorder T] (F : CausalityFrame W B T R) (v : W) (x : B) (t : T) :
     Prop :=
-  h.IsAt v x t ∧ ∃ s, s < t ∧ h.IsAt v x s
+  PersistsAt F v x t ∧ ∀ g, ¬ F.GivesAt v g x t
 
-/-- INERTIA_2, extrinsic reading: `x` persists at `t` and nothing
-gives `x` being at `t`. -/
-def PersistsWithNoGiver {W B T : Type} [Preorder T] (h : History W B T)
-    (G : BeingGiving W B T) (v : W) (x : B) (t : T) : Prop :=
-  PersistsAt h v x t ∧ ∀ g, ¬ G.GivesAt v g x t
-
-/-- INERTIA_3, persistence-power reading: `x` persists at `t`, gives
-itself being at `t`, and whatever gives `x` being at `t` is `x` itself. -/
-def PersistsBySelfGivingAlone {W B T : Type} [Preorder T] (h : History W B T)
-    (G : BeingGiving W B T) (v : W) (x : B) (t : T) : Prop :=
-  PersistsAt h v x t ∧ G.GivesAt v x x t ∧ ∀ g, G.GivesAt v g x t → g = x
+/-- INERTIA_3, persistence-power reading: `x` persists at `t`, gives itself
+being at `t`, and whatever gives `x` being at `t` is `x` itself. -/
+def PersistsBySelfGivingAlone [Preorder T] (F : CausalityFrame W B T R) (v : W) (x : B)
+    (t : T) : Prop :=
+  PersistsAt F v x t ∧ F.GivesAt v x x t ∧ ∀ g, F.GivesAt v g x t → g = x
 
 /-! ## Checked facts about the two readings (not registered results) -/
 
 /-- The readings exclude each other at one moment. -/
-example {W B T : Type} [Preorder T] (h : History W B T) (G : BeingGiving W B T)
-    (v : W) (x : B) (t : T) :
-    ¬ (PersistsWithNoGiver h G v x t ∧ PersistsBySelfGivingAlone h G v x t) :=
+example [Preorder T] (F : CausalityFrame W B T R) (v : W) (x : B) (t : T) :
+    ¬ (PersistsWithNoGiver F v x t ∧ PersistsBySelfGivingAlone F v x t) :=
   fun ⟨⟨_, hNo⟩, ⟨_, hSelf, _⟩⟩ => hNo x hSelf
 
 /-- Extrinsic inertia of a thing with received esse falsifies the weak
-concurrent actualization. -/
-example {W B T P : Type} [Preorder T] (h : History W B T) (G : BeingGiving W B T)
-    (EsseReceivedIn : B → P → Prop) (v : W) (x : B) (t : T) (z : P)
-    (hz : EsseReceivedIn x z) (hI : PersistsWithNoGiver h G v x t) :
-    ¬ ConcurrentlyActualized h G EsseReceivedIn := fun hC =>
+concurrent actualization over the frame. -/
+example {P : Type} [Preorder T] (F : CausalityFrame W B T R) (EsseReceivedIn : B → P → Prop)
+    (v : W) (x : B) (t : T) (z : P) (hz : EsseReceivedIn x z)
+    (hI : PersistsWithNoGiver F v x t) :
+    ¬ FrameAdapters.ConcurrentlyActualized F EsseReceivedIn := fun hC =>
   let ⟨g, hg⟩ := hC v x t z hz hI.1.1
   hI.2 g hg
 
 /-- Persistence-power inertia of a thing with received esse falsifies the
-strong concurrent actualization (a giver other than the thing). -/
-example {W B T P : Type} [Preorder T] (h : History W B T) (G : BeingGiving W B T)
-    (EsseReceivedIn : B → P → Prop) (v : W) (x : B) (t : T) (z : P)
-    (hz : EsseReceivedIn x z) (hI : PersistsBySelfGivingAlone h G v x t) :
-    ¬ ConcurrentlyActualizedByAnother h G EsseReceivedIn := fun hC =>
+strong concurrent actualization (a giver other than the thing) over the frame.
+It does not by itself falsify the weak version: at that moment the thing has
+a giver, itself. -/
+example {P : Type} [Preorder T] (F : CausalityFrame W B T R) (EsseReceivedIn : B → P → Prop)
+    (v : W) (x : B) (t : T) (z : P) (hz : EsseReceivedIn x z)
+    (hI : PersistsBySelfGivingAlone F v x t) :
+    ¬ ConcurrentActualization.ConcurrentlyActualizedByAnother F.history
+      (FrameAdapters.giving F) EsseReceivedIn := fun hC =>
   let ⟨g, hne, hg⟩ := hC v x t z hz hI.1.1
   hne (hI.2.2 g hg)
 
+/-- A frame from a control history and giving, with no causes of being,
+moving, dependence or priority. -/
+def controlFrame {W B T : Type} (h : TruthCore.Modal.TemporalHistory.History W B T)
+    (G : SustainingCausation.BeingGiving W B T) : CausalityFrame W B T Unit where
+  history := h
+  GivesAt := G.GivesAt
+  CausesIn := fun _ _ _ => False
+  MovesIn := fun _ _ _ => False
+  DependsForBeing := fun _ _ => False
+  PriorSimply := fun _ _ => False
+  esse := ()
+
 /-- Satisfiable: in the existing extrinsic-inertia control, `false` persists
 at time `2` with no giver. -/
-example : PersistsWithNoGiver SustainingCausation.Control.inertia
-    SustainingCausation.Control.inertiaGiving () false 2 := by
+example : PersistsWithNoGiver (controlFrame SustainingCausation.Control.inertia
+    SustainingCausation.Control.inertiaGiving) () false 2 := by
   refine ⟨⟨Or.inr ⟨rfl, by decide⟩, 1, by decide, Or.inr ⟨rfl, le_refl 1⟩⟩, ?_⟩
   rintro g ⟨-, -, h2⟩
   exact absurd h2 (by decide)
 
 /-- Satisfiable: in the existing persistence-power control, `false` persists
 at time `2` giving itself being alone. -/
-example : PersistsBySelfGivingAlone SustainingCausation.Control.inertia
-    ConcurrentActualization.Control.selfGiving () false 2 := by
+example : PersistsBySelfGivingAlone (controlFrame SustainingCausation.Control.inertia
+    ConcurrentActualization.Control.selfGiving) () false 2 := by
   refine ⟨⟨Or.inr ⟨rfl, by decide⟩, 1, by decide, Or.inr ⟨rfl, le_refl 1⟩⟩,
     ⟨rfl, Or.inr ⟨rfl, by decide⟩⟩, ?_⟩
   rintro g ⟨-, ⟨-, h2⟩ | ⟨hg, -⟩⟩
