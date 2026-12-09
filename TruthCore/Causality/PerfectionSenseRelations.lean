@@ -144,12 +144,21 @@ theorem apprehendingVirtualCause_not_containsVirtually {B R : Type}
     ¬ ContainsVirtually Virtual Apprehends b r :=
   fun h => h.2 hApprehends
 
-/-- Neither sense includes the other: virtual act of an apprehending cause is not
-CONTAINED_IN_3 when virtual act fills the containment slot, and CONTAINED_IN_3
-with a containment relation other than virtual act holds without virtual act.
-Encoding artifacts: one being and one respect; in the second model virtual act
-is empty and containment is total. -/
-theorem virtualAct_containedIn3_neither_includes :
+/-- With virtual act in its containment slot, CONTAINED_IN_3 is included in
+virtual act. The inclusion is strict by
+`apprehendingVirtualCause_not_containsVirtually`. -/
+theorem containsVirtually_virtualAct_sub {B R : Type} {Virtual Apprehends : B → R → Prop}
+    {b : B} {r : R} (h : ContainsVirtually Virtual Apprehends b r) : Virtual b r :=
+  h.1
+
+/-- The two non-inclusions, each in its own model. Virtual act of an apprehending
+cause is not CONTAINED_IN_3 when virtual act fills the containment slot. With a
+containment relation other than virtual act, CONTAINED_IN_3 holds without
+virtual act. The second conjunct changes the containment relation: on the q.4 a.2
+instantiation CONTAINED_IN_3 is strictly inside virtual act
+(`containsVirtually_virtualAct_sub`). Encoding artifacts: one being and one
+respect; in the second model virtual act is empty and containment is total. -/
+theorem virtualAct_containedIn3_noninclusions :
     (∃ (A : ActFrame Unit Unit) (Apprehends : Unit → Unit → Prop),
       A.InActVirtually () () ∧ ¬ ContainsVirtually A.InActVirtually Apprehends () ()) ∧
     (∃ (A : ActFrame Unit Unit) (Contains Apprehends : Unit → Unit → Prop),
