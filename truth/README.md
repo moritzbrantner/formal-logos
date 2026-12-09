@@ -240,7 +240,11 @@ one `warning: lexicon: …` summary line, kept out of `warnings` and ignored by 
 test, for the allowlisted backlog). On pull requests CI runs `lexicon check --base` (the
 diff-scoped gate: with `strict` set, a prose field new or changed since the base fails
 unless fully traced) and `lexicon ratchet`, so `corpus/lexicon-allowlist.json` only
-shrinks. The library is `truth/src/lexicon/`.
+shrinks. `lexicon check --base` also prints the advisory scout report (AGENTS.md scout's
+rule): for each record with prose new, changed or removed since the base, one
+`scout: lexicon:` line per finding left in its unchanged prose fields (allowlisted or
+not) and a summary count, in JSON `scout`; it never changes the exit code. The library
+is `truth/src/lexicon/`.
 
 ## `definitions`
 

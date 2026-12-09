@@ -337,6 +337,45 @@ that has no honest entry yet is better rephrased than glossed.
 `truth lexicon coverage` prints the token coverage against the threshold.
 The `truth check` summary states the mode.
 
+### No new debt; scout's rule (owner direction, 2026-12-09)
+
+The gate above is the "no new debt" half: new or changed prose passes in
+full, the allowlist only shrinks, and no finding is silenced by an
+allowlist entry, a sense link that does not match the use, or a weakened
+config ([AGENTS.md](../AGENTS.md#no-new-debt-scouts-rule-owner-direction-2026-12-09)).
+The other half refines the backlog bit by bit:
+
+- **The scout report.** For every record with a scanned prose field new,
+  changed or removed since the base, `truth lexicon check --base` lists the
+  findings left in that record's **unchanged** prose fields, allowlisted or
+  not, as `scout: lexicon:` lines, then one `scout (advisory; …)` summary
+  line with the counts. For example:
+
+  ```text
+  scout: lexicon: corpus/claims/<uuid>.json: attribution: 2 untraced words: 'murky', 'wording' (add lexicon entries or forms; docs/lexicon.md)
+  scout (advisory; AGENTS.md scout's rule): 2 records with prose new or changed since BASE; 1 still has findings in unchanged prose fields (1 field, 2 untraced words, 0 unlinked multi-sense words): fix those whose sense is clear; name the rest in the PR body (docs/lexicon.md)
+  ```
+
+  A record whose only change is outside the scanned prose (a link field, a
+  label) is not listed. The report never changes the exit code; the JSON
+  output carries it as `scout` (`records`, `records_with_findings`, `fields`,
+  `untraced`, `unlinked`, `lines`). `scripts/preflight.sh` repeats the lines
+  at its end.
+- **What to do.** Fix each listed finding whose right sense is clear: add
+  or extend a lexicon entry, rephrase with traced words, or link the sense
+  the prose uses on the record itself (rule 2). Where the sense is not
+  clear, leave the field and name it in the PR body; never guess a link.
+  Fixing a field changes its text, so the gate then judges it in full, and
+  `truth lexicon allowlist --write` drops it from the allowlist.
+- **Exempt:** purely mechanical edits (generated-file regeneration, bulk
+  link backfills, renames).
+- **Deliberate cleanup** takes records on root paths first
+  (`truth frontier --reaching-root`) and the most frequent multi-sense
+  terms first (`truth lexicon untraced`, `truth lexicon show WORD`). Never
+  bulk-link a sense without judging each use.
+- **Advisory for now.** The scout report is reported, not blocking; the
+  owner may make it blocking later.
+
 ## Formal status (L3)
 
 A technical entry points at `DEF-…` records, and Lean settles what it can of
@@ -369,7 +408,7 @@ target/release/truth lexicon show WORD [--limit N]     # entries, senses, uses
 target/release/truth lexicon untraced [--limit N]      # worklist by frequency (L2)
 target/release/truth lexicon coverage [--limit N]      # token/type coverage
 target/release/truth lexicon check                     # the lexicon part of check
-target/release/truth lexicon check --base REV          # the PR gate on changed prose
+target/release/truth lexicon check --base REV          # the PR gate on changed prose, scout report
 target/release/truth lexicon bootstrap [--write]       # generated entries
 target/release/truth lexicon allowlist [--write]       # shrink-only regeneration
 target/release/truth lexicon ratchet --base REV        # CI shrink check

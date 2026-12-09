@@ -105,6 +105,15 @@ A verified library answering no question on a root route is not case progress: a
 
 A result of a superseded argument (#2342) has no standing: it is history, neither an orphan nor support (`superseded` in `truth orphans`). Counts are never progress ([progress reports](#argument-breadth-and-cumulative-warrant-owner-direction-2026-11-12)).
 
+## No new debt; scout's rule (owner direction, 2026-12-09)
+
+"We don't introduce new debt, and we refine all this bit by bit, with the scout's rule."
+
+- **No new debt.** New or changed prose, records and Lean pass the current gates in full. Allowlists and ratchets (`corpus/lexicon-allowlist.json`, `corpus/sense-index-allowlist.json`) only shrink. A check is never silenced by an allowlist entry, a sense link that does not match the use, or a weakened gate.
+- **Scout's rule.** A PR that edits a record's prose leaves that record cleaner than it found it: fix the remaining lexicon findings (untraced words, unlinked multi-sense terms) in that record's other prose fields where the right sense is clear; where it is not, leave it and name it in the PR body rather than guess. Purely mechanical edits (generated-file regeneration, bulk link backfills, renames) are exempt.
+- **Deliberate cleanup** takes records on root paths first (`truth frontier --reaching-root`) and the most frequent multi-sense terms first. The backlog is refined bit by bit, never by bulk-linking a sense without judging each use.
+- **Advisory for now:** `truth lexicon check --base` reports the scout findings without failing; the owner may make the rule blocking later ([procedure](docs/lexicon.md#enforcement-strict-on-changed-prose)).
+
 ## Proof-seeking stance
 
 Seek machine-checkable consequence, not prose approval; an LLM may propose readings, formalizations or proof steps, but its agreement is never evidence that a conclusion follows. Think Curry–Howard: propositions are types and proofs terms (implication a function type, conjunction a product, disjunction a sum, quantifiers dependent types). A claim `P1, ..., Pn ⊢ C` makes premises, definitions and rules explicit and reduces to a checkable artifact, in Lean by default. Keep interpretation, extraction, formalization, proof search and verification distinct: Lean's kernel is the authority; tactics, solvers, LLMs and `truth discover` are search helpers, and a discovery is a conditional support option for review, never a record ([discover](docs/discover.md)). Machine-checkable is not automatically discoverable: failed proof search is not a refutation, and verification establishes consequence only inside the encoded system, not premise truth, source fidelity, empirical truth or the logic's completeness.

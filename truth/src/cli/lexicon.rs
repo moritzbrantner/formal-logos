@@ -265,6 +265,14 @@ fn base_gate(args: &Args, base: &str) -> Output {
         "violations": gate.violations,
         "inherited": gate.inherited,
         "earlier_fields": gate.earlier_fields,
+        "scout": {
+            "records": gate.scout.records,
+            "records_with_findings": gate.scout.records_with_findings,
+            "fields": gate.scout.fields,
+            "untraced": gate.scout.untraced,
+            "unlinked": gate.scout.unlinked,
+            "lines": gate.scout.lines,
+        },
     });
     if !gate.failed() {
         return Ok((value, Some(text)));

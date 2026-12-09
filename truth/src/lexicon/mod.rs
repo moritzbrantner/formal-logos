@@ -1328,6 +1328,74 @@ pub struct Gate {
     /// Findings in non-allowlisted fields the base already had with this
     /// text: earlier backlog, never judged here.
     pub earlier_fields: usize,
+    /// The scout's rule report (AGENTS.md, owner direction 2026-12-09):
+    /// advisory, never part of [`Gate::failed`].
+    pub scout: Scout,
+}
+
+/// The scout's rule (owner direction 2026-12-09): a PR that edits a
+/// record's prose leaves that record cleaner than it found it. For every
+/// record with a scanned prose field new, changed or removed since the
+/// base, the findings that remain in its **unchanged** prose fields,
+/// allowlisted or not. Advisory: reported, never blocking.
+#[derive(Debug, Default)]
+pub struct Scout {
+    /// Records with a scanned prose field new, changed or removed since the
+    /// base (a change to link fields alone does not count).
+    pub records: usize,
+    /// Of those, the records with a finding in an unchanged field.
+    pub records_with_findings: usize,
+    /// Unchanged fields of those records with a finding.
+    pub fields: usize,
+    pub untraced: usize,
+    pub unlinked: usize,
+    /// One line per such field and rule ([`finding_lines`]).
+    pub lines: Vec<String>,
+}
+
+/// The record a field key (`kind/id/field`) belongs to: `kind/id`.
+fn record_key(key: &str) -> &str {
+    key.rsplit_once('/').map_or(key, |(record, _)| record)
+}
+
+/// [`Scout`] over `scans` against the base's field hashes.
+fn scout(scans: &[FieldScan], base: &BTreeMap<String, String>) -> Scout {
+    let keys: Vec<String> = scans.iter().map(FieldScan::key).collect();
+    let current: BTreeSet<&str> = keys.iter().map(String::as_str).collect();
+    // Records whose prose changed: a field new or with other text, or a
+    // field the base had that the record no longer has.
+    let mut touched: BTreeSet<&str> = scans
+        .iter()
+        .zip(&keys)
+        .filter(|(scan, key)| base.get(key.as_str()) != Some(&scan.hash))
+        .map(|(_, key)| record_key(key))
+        .collect();
+    touched.extend(
+        base.keys()
+            .filter(|key| !current.contains(key.as_str()))
+            .map(|key| record_key(key)),
+    );
+    let mut report = Scout {
+        records: touched.len(),
+        ..Scout::default()
+    };
+    let mut with_findings = BTreeSet::new();
+    for (scan, key) in scans.iter().zip(&keys) {
+        let record = record_key(key);
+        if !touched.contains(record)
+            || base.get(key.as_str()) != Some(&scan.hash)
+            || !has_findings(scan)
+        {
+            continue;
+        }
+        with_findings.insert(record);
+        report.fields += 1;
+        report.untraced += scan.untraced.len();
+        report.unlinked += scan.unlinked.len();
+        report.lines.extend(finding_lines(scan));
+    }
+    report.records_with_findings = with_findings.len();
+    report
 }
 
 /// The diff-scoped lexicon gate (#1652): a scanned prose field that is new
@@ -1345,6 +1413,7 @@ pub fn gate(
 ) -> Gate {
     let mut gate = Gate {
         enforced: config.strict,
+        scout: scout(scans, base),
         ..Gate::default()
     };
     for scan in scans {
@@ -1411,6 +1480,29 @@ impl Gate {
                 .iter()
                 .map(|line| format!("review: lexicon: {line}")),
         );
+        let scout = &self.scout;
+        lines.extend(
+            scout
+                .lines
+                .iter()
+                .map(|line| format!("scout: lexicon: {line}")),
+        );
+        lines.push(format!(
+            "scout (advisory; AGENTS.md scout's rule): {} record{} with prose new or changed since {base_label}; {} still {} findings in unchanged prose fields ({} field{}, {} untraced words, {} unlinked multi-sense words){}",
+            scout.records,
+            if scout.records == 1 { "" } else { "s" },
+            scout.records_with_findings,
+            if scout.records_with_findings == 1 { "has" } else { "have" },
+            scout.fields,
+            if scout.fields == 1 { "" } else { "s" },
+            scout.untraced,
+            scout.unlinked,
+            if scout.lines.is_empty() {
+                ""
+            } else {
+                ": fix those whose sense is clear; name the rest in the PR body (docs/lexicon.md)"
+            }
+        ));
         lines.push(format!(
             "not judged: {} non-allowlisted prose fields with findings whose text {base_label} already had (backlog; `truth lexicon untraced`)",
             self.earlier_fields

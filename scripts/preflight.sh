@@ -71,8 +71,15 @@ step "connectivity gate (new statements join the root component or record a conn
   target/release/truth connectivity --base "$base"
 step "placement gate (new results reach the root, are placed, or record a connection_plan)" \
   target/release/truth orphans --base "$base" --gate
+# The lexicon gate also prints the advisory scout report (AGENTS.md scout's rule);
+# its `scout:` lines are repeated at the end so they are not lost above.
+lexicon_log=$(mktemp)
+trap 'rm -f "$lexicon_log"' EXIT
+lexicon_gate() {
+  target/release/truth lexicon check --base "$base" | tee "$lexicon_log"
+}
 step "lexicon gate (new or changed prose fields are fully traced and link their senses)" \
-  target/release/truth lexicon check --base "$base"
+  lexicon_gate
 step "type metadata lints (warnings; reads the bind-check cache, never fails)" \
   target/release/truth type-lints --base "$base"
 step "batch specs regenerate their records" python3 scripts/argument_batch.py records --check specs/*.toml
@@ -226,6 +233,14 @@ if [[ -n "$dirty" ]]; then
     echo "preflight FAILED: commit (or remove) these files, e.g. regenerated records, then rerun." >&2
     exit 1
   fi
+fi
+
+if grep -q '^scout: ' "$lexicon_log"; then
+  echo
+  echo "Scout's rule (advisory, AGENTS.md): the records this branch edits still have these"
+  echo "lexicon findings in prose it left unchanged. Fix those whose sense is clear; name the"
+  echo "rest in the PR body (docs/lexicon.md#no-new-debt-scouts-rule-owner-direction-2026-12-09)."
+  grep '^scout' "$lexicon_log"
 fi
 
 echo

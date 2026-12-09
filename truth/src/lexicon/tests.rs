@@ -580,6 +580,106 @@ fn the_gate_warns_when_not_strict_and_spares_allowlisted_text() {
     assert!(gate_now(&fx.0, &legacy).failed());
 }
 
+fn claim(root: &Path, id: &str, interpretation: &str, attribution: &str, definitions: &[&str]) {
+    // No parent statement: nothing is inherited.
+    let mut fields = json!({"id": id, "label": format!("claim {id}"), "statement_id": "s0", "source_id": "src", "locator": "1",
+        "status": "candidate", "interpretation": interpretation, "attribution": attribution});
+    if !definitions.is_empty() {
+        fields["definition_ids"] = json!(definitions);
+    }
+    write(root, &format!("corpus/claims/{id}.json"), fields);
+}
+
+#[test]
+fn the_scout_report_lists_findings_left_in_the_unchanged_fields_of_edited_records() {
+    let fx = fixture("scout");
+    changed_scope(&fx.0, true);
+    statement(&fx.0, "s1", "The cause is prior.", &[D1]);
+    // Base: k1's attribution is untraced and its interpretation fine; k2 is
+    // untraced in both fields; s2 untraced and allowlisted.
+    claim(&fx.0, "k1", "The cause is prior.", "Murky wording.", &[D1]);
+    claim(&fx.0, "k2", "Murky prose.", "Odd wording.", &[]);
+    statement(&fx.0, "s2", "The cause is mysterious.", &[]);
+    seed(&fx.0);
+    let base = base_hashes(&fx.0);
+    let quiet = gate_now(&fx.0, &base);
+    assert_eq!((quiet.scout.records, quiet.scout.fields), (0, 0));
+    assert!(
+        quiet.format("BASE").contains(
+            "scout (advisory; AGENTS.md scout's rule): 0 records with prose new or changed since BASE; 0 still have"
+        ),
+        "{}",
+        quiet.format("BASE")
+    );
+    // A change to link fields alone lists nothing.
+    claim(&fx.0, "k2", "Murky prose.", "Odd wording.", &[D1]);
+    assert_eq!(gate_now(&fx.0, &base).scout.records, 0);
+    // Editing k1's interpretation (traced, passes the gate) lists the
+    // untraced words left in its unchanged attribution, without failing.
+    claim(
+        &fx.0,
+        "k1",
+        "The cause is prior; prior.",
+        "Murky wording.",
+        &[D1],
+    );
+    // Editing s2's allowlisted field: s2 has no other field, nothing listed.
+    statement(&fx.0, "s2", "The cause is prior.", &[D1]);
+    let gate = gate_now(&fx.0, &base);
+    assert!(!gate.failed(), "{}", gate.format("BASE"));
+    assert_eq!(
+        (
+            gate.scout.records,
+            gate.scout.records_with_findings,
+            gate.scout.fields,
+            gate.scout.untraced,
+            gate.scout.unlinked
+        ),
+        (2, 1, 1, 2, 0)
+    );
+    let text = gate.format("BASE");
+    assert!(
+        text.contains(
+            "scout: lexicon: corpus/claims/k1.json: attribution: 2 untraced words: 'murky', 'wording'"
+        ),
+        "{text}"
+    );
+    assert!(!text.contains("k2.json"), "{text}");
+    assert!(
+        text.contains("2 records with prose new or changed since BASE; 1 still has findings in unchanged prose fields (1 field, 2 untraced words, 0 unlinked multi-sense words): fix those"),
+        "{text}"
+    );
+    // An allowlisted unchanged field is listed too, and unlinked senses
+    // count; the scout report never fails the gate.
+    claim(&fx.0, "k2", "Murky prose.", "The cause is prior.", &[]);
+    let gate = gate_now(&fx.0, &base);
+    assert!(gate.failed(), "the new attribution leaves 'cause' unlinked");
+    assert!(
+        gate.scout.lines.iter().any(
+            |line| line.contains("k2.json: interpretation: 2 untraced words: 'murky', 'prose'")
+        ),
+        "{:?}",
+        gate.scout.lines
+    );
+    claim(&fx.0, "k2", "Murky prose.", "The cause is prior.", &[D1]);
+    assert!(!gate_now(&fx.0, &base).failed());
+    // Removing a prose field makes its record edited.
+    claim(&fx.0, "k1", "The cause is prior.", "Murky wording.", &[D1]);
+    write(
+        &fx.0,
+        "corpus/claims/k2.json",
+        json!({"id": "k2", "label": "claim k2", "statement_id": "s0", "source_id": "src",
+               "locator": "1", "status": "candidate", "interpretation": "Murky prose."}),
+    );
+    let removed = gate_now(&fx.0, &base);
+    assert_eq!((removed.scout.records, removed.scout.fields), (2, 1));
+    assert!(
+        removed.scout.lines[0].contains("k2.json: interpretation:"),
+        "{:?}",
+        removed.scout.lines
+    );
+}
+
 fn record(root: &Path, kind: &str, id: &str, fields: Value) {
     let mut fields = fields.as_object().unwrap().clone();
     fields.insert("id".into(), json!(id));
