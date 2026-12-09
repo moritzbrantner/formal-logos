@@ -1542,9 +1542,15 @@ untagged parameter is unknown.
 disambiguations (#2352: a binder that expresses no sense of the record's term,
 with its reason) and, for each unbridged mixing, the untagged and unmarked
 `Prop`-valued binders that alone keep an unreached linked sense used: the
-candidates to read and then tag or mark (never inferred). `truth check` runs
+candidates to read and then tag or mark (never inferred), and whether each
+marker counts under the filling check (#2380: every filling of the binder in
+the results that bind the declaration, recorded under `neutral` in
+`corpus/sense-inclusions.json`, is a theorem variable or reaches no sense
+declaration of the term beyond the declaration's own type; otherwise, or
+without fresh fillings, the binder stays open). `truth check` runs
 `parameter_tags::validate_neutral`; `truth senses ratchet` lists each marker
-added since its base with the allowlist entries it clears.
+added since its base with the allowlist entries it clears, and each new
+binding of a marked declaration for review of what the check cannot see.
 
 `truth senses inclusions [--write]` runs `scripts/SenseInclusions.lean` after
 `lake build` and regenerates `corpus/sense-inclusions.json`: for each sense
