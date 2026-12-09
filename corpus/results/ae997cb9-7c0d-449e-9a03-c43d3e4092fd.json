@@ -1,0 +1,12 @@
+{
+  "id": "ae997cb9-7c0d-449e-9a03-c43d3e4092fd",
+  "label": "Universal contingent-fact PSR restricts to contingent existence facts",
+  "argument_id": "b9f83d94-bd14-4fc0-812f-837c87ee4ff9",
+  "challenge_module": "TruthCore.Results.Explanation.ContingentExistenceScope.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ContingentExistenceScope.Solution",
+  "theorem": "TruthCore.Results.Explanation.ContingentExistenceScope.contingentExistenceOfContingentPSR",
+  "comparator_config": "results/ae997cb9-7c0d-449e-9a03-c43d3e4092fd/comparator.json",
+  "status": "solution-present",
+  "description": "Merely a domain restriction, with the same arena, world and explanation relation. The narrower principle is already an instance of the premise. Strictness is witnessed by an actual contingent explained bearer and an unrelated brute event, rather than only by an arena with no contingent bearers.",
+  "transcription": "instantiation"
+}

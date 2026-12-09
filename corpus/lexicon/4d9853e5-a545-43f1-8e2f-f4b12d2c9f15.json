@@ -6,9 +6,11 @@
   "definition_ids": [
     "5873c837-35ba-5ca2-91a8-07808c67e461",
     "9347232c-7f95-5f24-85de-94d3d49f5027",
-    "9df718d1-8bfb-519b-b9f5-f58f6d2c256f"
+    "9df718d1-8bfb-519b-b9f5-f58f6d2c256f",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
   ],
   "disambiguation_ids": [
     "031a741a-57b4-5a20-b9f3-170876e69a02"
-  ]
+  ],
+  "note": "Noun of exist: the senses of the EXISTENCE disambiguation and, as for exist, the world-relative ExistsAt of the Ontic profile (beb654a7)."
 }

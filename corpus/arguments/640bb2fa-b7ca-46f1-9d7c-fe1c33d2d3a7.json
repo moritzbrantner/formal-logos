@@ -1,0 +1,28 @@
+{
+  "id": "640bb2fa-b7ca-46f1-9d7c-fe1c33d2d3a7",
+  "label": "All-actual-bearer fact PSR and coherence give contingent existence coverage",
+  "premise_statement_ids": [
+    "4ee6bca4-2714-4109-b18c-6a68710cca70",
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6"
+  ],
+  "conclusion_statement_id": "d70fc594-eef1-4d47-8bd5-e81bbf1996f8",
+  "inference_ids": [
+    "950a4a02-a610-4715-bd65-9bf4769f1f6e"
+  ],
+  "meaning": "An alternative sufficient package: coherent labels let a true existence fact identify an actual bearer, and the all-actual-bearer fact PSR supplies its explanation. This merely applies coverage already assumed; it does not explain why any existence fact must have a reason. Coherence is recorded separately and this package is not claimed minimal.",
+  "definition_ids": [
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "d641879f-e3c5-4a7c-b4fa-d7e5ea3e72e9",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "ee49bbd7-51d3-43ce-a5e3-c6c45d83c625"
+  ],
+  "disambiguation_ids": [
+    "f9e260b1-c206-5d41-a054-fac13cf68e67",
+    "a61d3807-50e9-595e-9011-9123fd606a4b"
+  ]
+}

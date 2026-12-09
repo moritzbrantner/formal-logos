@@ -1,0 +1,33 @@
+{
+  "id": "cd271189-0659-446e-bd1f-41350a625c11",
+  "label": "Contingent existence-fact coverage yields local token coverage through the projection",
+  "premise_statement_ids": [
+    "d70fc594-eef1-4d47-8bd5-e81bbf1996f8",
+    "0879cb85-4cc2-4778-982c-e379f665e3f8"
+  ],
+  "conclusion_statement_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+  "inference_ids": [
+    "e71953b4-bfa8-4a6b-83d5-1f6fe00a822a"
+  ],
+  "meaning": "For an arbitrary bearer contingent at w, the existing failure_transport lemma and the directional truth bridge give contingency of its designated existence proposition. Restricted coverage gives an explanation at w, and the retained transfer premise supplies a token for the same bearer and world. This is a genuine conditional support alternative for the root-reaching local token premise. Coverage of facts other than existence facts is unused; truth calibration, intended token coverage, adequacy, BX1, BX2 and the later root commitments remain obligations.",
+  "definition_ids": [
+    "1cd46e06-dbd0-4e84-9b69-a5f08dce62a2",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
+    "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "e7302a28-f9fc-4961-811f-bf58bd86c28d",
+    "ee49bbd7-51d3-43ce-a5e3-c6c45d83c625"
+  ],
+  "disambiguation_ids": [
+    "e63036c5-d9c0-55d3-9704-e23efcbed127",
+    "35fa7162-6cb3-52e1-ac5b-66afc318c74f",
+    "f7bae38e-9b21-54fe-8236-2646c230568b",
+    "f9e260b1-c206-5d41-a054-fac13cf68e67",
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "aeac9815-e863-4c42-b7be-89602a40ef61"
+  ]
+}

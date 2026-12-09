@@ -1,0 +1,23 @@
+{
+  "id": "b3b69029-b6b4-4275-bb94-cce66eca5b0e",
+  "label": "An explained contingent bearer coexists with an unrelated unexplained contingent event",
+  "paraphrase": "Closed finite control. In the specified scopeArena at (false,false), an actual contingent choice bearer has an explained existence proposition and the extra contingent event has no explanation and is outside the existence image. Two selected worlds distinguish the event and choice existence in both directions. The arena is coherent, factive and contingently irreflexive. Contingent existence-image PSR holds while unrestricted contingent-fact PSR fails. No explanatory adequacy or metaphysical realization is asserted.",
+  "lean_declaration": "TruthCore.Explanation.ContingentExistenceScope.StrictScopeControl",
+  "definition_ids": [
+    "c21f8d72-79fc-4dc6-9ea9-c4c85c33487b",
+    "ee49bbd7-51d3-43ce-a5e3-c6c45d83c625",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ],
+  "disambiguation_ids": [
+    "f9e260b1-c206-5d41-a054-fac13cf68e67",
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "35fa7162-6cb3-52e1-ac5b-66afc318c74f",
+    "aeac9815-e863-4c42-b7be-89602a40ef61"
+  ]
+}

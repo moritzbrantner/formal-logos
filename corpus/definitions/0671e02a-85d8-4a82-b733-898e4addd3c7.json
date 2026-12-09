@@ -1,0 +1,15 @@
+{
+  "id": "0671e02a-85d8-4a82-b733-898e4addd3c7",
+  "label": "FACT_VERSUS_BEARER_CONTINGENCY_1: a fact true at w and false at some accessible world",
+  "term": "fact contingency",
+  "definition": "Contingent A w f says that the fact f holds at w and fails at some world accessible from w, with the truth and the accessibility of the supplied arena. It applies to a fact, not to an individual: an individual's contingency over ExistsAt is the separate ContingentAt. Neither follows from the other without a bridge between a bearer and its designated fact.",
+  "basis": "stipulative",
+  "note": "Sense-level definition of the clause of the PSR comparison arena (fe4b7da0) that defines Contingent, so the fact and bearer senses of contingency can be separated without making the whole arena a sense. Analyst formulation, source attribution deferred.",
+  "lean_declaration": "TruthCore.Explanation.PSRStrength.Contingent",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7"
+  ],
+  "disambiguation_ids": [
+    "aeac9815-e863-4c42-b7be-89602a40ef61"
+  ]
+}
