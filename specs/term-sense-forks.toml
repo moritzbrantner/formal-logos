@@ -34,29 +34,29 @@ disambiguations = ["DISAMB-PRIORITY-SIMPLE-OR-IN-TIME"]
 id = "STMT-ACT-PRIOR-TO-POTENCY-IN-ROUTE-SENSE"
 lean = "ActPriorInRouteSense"
 paraphrase = "OPEN analyst premise (attribution deferred): act is prior to potency in the route's sense of 'prior': whatever is in potency in a respect is posterior, in that sense, to some being in act in that respect. Read with simple priority it is STMT-ACT-SIMPLY-PRIOR-TO-POTENCY."
-definitions = ["DEF-ACT", "DEF-POTENCY", "DEF-ROUTE-SENSE-SELECTION"]
-disambiguations = ["DISAMB-PRIORITY-SIMPLE-OR-IN-TIME"]
+definitions = ["DEF-ACT", "DEF-INDEPENDENT-POTENCY", "DEF-ROUTE-SENSE-SELECTION"]
+disambiguations = ["DISAMB-PRIORITY-SIMPLE-OR-IN-TIME", "DISAMB-POTENCY"]
 
 [[statement]]
 id = "STMT-ACT-PRIOR-TO-POTENCY-IN-TIME"
 lean = "ActPriorInTime"
 paraphrase = "Rival temporal reading (attribution deferred): whatever is in potency in a respect has some being in act in that respect that is before it in time."
-definitions = ["DEF-ACT", "DEF-POTENCY", "DEF-PRIORITY-IN-TIME"]
-disambiguations = ["DISAMB-PRIORITY-SIMPLE-OR-IN-TIME"]
+definitions = ["DEF-ACT", "DEF-INDEPENDENT-POTENCY", "DEF-PRIORITY-IN-TIME"]
+disambiguations = ["DISAMB-PRIORITY-SIMPLE-OR-IN-TIME", "DISAMB-POTENCY"]
 
 [[statement]]
 id = "STMT-ACT-NOT-PRIOR-TO-POTENCY-IN-TIME"
 lean = "ActNotPriorInTime"
 paraphrase = "The temporal branch fails: it is not the case that whatever is in potency in a respect has some being in act in that respect before it in time."
-definitions = ["DEF-ACT", "DEF-POTENCY", "DEF-PRIORITY-IN-TIME"]
-disambiguations = ["DISAMB-PRIORITY-SIMPLE-OR-IN-TIME"]
+definitions = ["DEF-ACT", "DEF-INDEPENDENT-POTENCY", "DEF-PRIORITY-IN-TIME"]
+disambiguations = ["DISAMB-PRIORITY-SIMPLE-OR-IN-TIME", "DISAMB-POTENCY"]
 
 [[statement]]
 id = "STMT-ACT-PRIOR-TO-POTENCY-IN-SUBSTANCE"
 lean = "ActPriorInSubstance"
 paraphrase = "OPEN analyst premise (attribution deferred): whatever is in potency in any respect has some being in act in that respect that is prior to it in substance and perfection. Wider than the esse-restricted yield of ActPriorFromIncorruptibleFacts."
-definitions = ["DEF-ACT", "DEF-POTENCY", "DEF-PRIORITY-IN-SUBSTANCE"]
-disambiguations = ["DISAMB-PRIORITY-SIMPLE-OR-IN-TIME"]
+definitions = ["DEF-ACT", "DEF-INDEPENDENT-POTENCY", "DEF-PRIORITY-IN-SUBSTANCE"]
+disambiguations = ["DISAMB-PRIORITY-SIMPLE-OR-IN-TIME", "DISAMB-POTENCY"]
 
 [[statement]]
 id = "STMT-PRIOR-IN-SUBSTANCE-IS-SIMPLE"
@@ -69,8 +69,8 @@ disambiguations = ["DISAMB-PRIORITY-SIMPLE-OR-IN-TIME"]
 id = "STMT-TEMPORALLY-FIRST-BEING-IN-POTENCY"
 lean = "TemporallyFirstBeingInPotency"
 paraphrase = "OPEN analyst premise (attribution deferred): some being before which nothing is in time is in potency in some respect, as in the Night or chaos cosmogonies of Metaphysics XII.6 1071b26-28 or any world whose first being is changeable. Aristotle's Theta.8 claim that act is prior in time in species, though not in number, is a rival to it."
-definitions = ["DEF-POTENCY", "DEF-PRIORITY-IN-TIME"]
-disambiguations = ["DISAMB-PRIORITY-SIMPLE-OR-IN-TIME"]
+definitions = ["DEF-INDEPENDENT-POTENCY", "DEF-PRIORITY-IN-TIME"]
+disambiguations = ["DISAMB-PRIORITY-SIMPLE-OR-IN-TIME", "DISAMB-POTENCY"]
 
 # ---- "cause" ----
 

@@ -13,5 +13,6 @@
   "disambiguation_ids": [
     "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
     "508617ab-cf24-5f3b-a387-64b3991359ec"
-  ]
+  ],
+  "note": "Sense of 'in potency' (#2350): the formal sense is the free InPotency relation of PhysicalMotionRequiresCapacityReading, POTENCY_2 (DEF-INDEPENDENT-POTENCY). The phrase 'capacity toward the terminus' in claim a7d06714 (Physics VIII.1, 251a8-16) glosses that relation; it does not select the capacity sense POTENCY_3 (DEF-CAPACITY-TO-BE), which this type does not use."
 }

@@ -1,12 +1,12 @@
 {
   "id": "91eda620-11a1-5e33-87db-6419631b2ca3",
-  "label": "Formal fact: none of the eight act/POTENCY_1 premises shared by the root routes follows from the…",
+  "label": "Formal fact: none of the eight act/POTENCY_2 premises shared by the root routes follows from the…",
   "legacy_id": "STMT-ACT-POTENCY-PREMISES-INDEPENDENT",
   "paraphrase": "Formal fact: none of the eight act/potency premises shared by the root routes (non-simultaneity, actuality only insofar as being, act simply prior to potency, goodness is actuality with having a perfection read as being in act in it, moves only as in act, reduced only by a mover, moved only as in potency, second movers move only as moved) follows from the other seven, even together with sensible motion and the well-foundedness of the per se series.",
   "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.ActPotencyPremisesIndependent",
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
@@ -16,6 +16,7 @@
   ],
   "disambiguation_ids": [
     "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
-    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

@@ -1,0 +1,18 @@
+{
+  "id": "dac31c75-f5c0-4af3-9712-f912cf0e5393",
+  "label": "Verified matched controls for local choice transport",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "7cae1111-3537-41c9-8ca8-b22db62689bd",
+  "inference_ids": [
+    "64065447-b27a-440e-ab71-44ec81e6b457"
+  ],
+  "meaning": "Both assignments have one fixed moment and agent with all histories available. The map is an involution, outcomes move with it, every source member lands in the selected target cell, and at least one available history has the target outcome. In the first assignment an entire available target cell is covered and can guarantee the target, while the other pair lacks coverage. In the second the extra member destroys local coverage and no available cell guarantees the target. These assignments distinguish the formal conditions without interpreting the choice map as a productive power.",
+  "definition_ids": [
+    "104d3e9a-f6e7-4e00-bee9-17bc70cab6f1",
+    "2ffca475-f8ae-5f4c-a952-e80a94e5a281",
+    "c54f0922-eb5c-4abd-9bde-6586e4127424"
+  ],
+  "disambiguation_ids": [
+    "a52f7404-8b4e-5c5a-a9a2-60b500c79109"
+  ]
+}

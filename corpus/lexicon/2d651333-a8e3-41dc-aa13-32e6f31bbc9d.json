@@ -1,0 +1,19 @@
+{
+  "id": "2d651333-a8e3-41dc-aa13-32e6f31bbc9d",
+  "label": "impure (technical)",
+  "lemma": "impure",
+  "class": "technical",
+  "definition_ids": [
+    "4715f744-b8ef-4a82-8cc4-1516a13c5507",
+    "65e38ffa-5a1c-55d0-935c-6538d843b780",
+    "956247e3-ca78-5f54-a8b1-6e725735c754",
+    "a54bf095-fc46-59d8-81a2-f5b3cf2c9cd5",
+    "aa838cfb-95b8-53bb-8828-f2bdab675d20",
+    "b5ac268c-7497-5780-a154-3f84c34ac709",
+    "e5be58d0-feee-56fe-ae52-c5a742dcb417"
+  ],
+  "disambiguation_ids": [
+    "b1640e51-d7d4-5a80-9992-29fa1ded8048"
+  ],
+  "note": "Negation of pure (base entry: pure): of a determination, not a pure perfection, in the senses of the base entry: a limiting, receiving or individuating principle, a potency or a privation (65e38ffa). Impure sets in set theory are not this sense."
+}

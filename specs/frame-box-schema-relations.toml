@@ -1,0 +1,152 @@
+# The relations between the frame box (NECESSARY_17) and Kant's de re
+# necessity (NECESSARY_2) that the T, 4, B and 5 schema premises of the
+# necessary-being sense fork are declared to carry (#2343 P2-6, from #2277).
+# The sense-fork arguments MODAL-FORK-T/S4/KTB/S5 declare the schema premises
+# (STMT-ONTIC-T/4/B/5-SCHEMA) as NECESSARY_17 -> NECESSARY_2 sense bridges to
+# satisfy the one-sense rule; no step passes between the senses, and the
+# premises do not meet the first clause of the weaker form of 'What a premise
+# bridge must say' (docs/corpus-model.md): their types quantify over every
+# valuation and fix nothing about the existence atom (#2408). Clause 2 and
+# non-triviality are supplied here: each relation is a statement naming both
+# sense declarations, proved premise-free from the TruthCore.Modal.FrameBox
+# lemma, and a control shows that each NECESSARY_2 law (the consequent of each
+# relation) fails on a named finite frame. Analyst formulation, attribution
+# deferred.
+
+[batch]
+vocab = "TruthCore.Modal.FrameBox"
+results = "TruthCore.Results.Modal.FrameBoxSchemaRelations"
+disambiguations = ["DISAMB-NECESSARY"]
+
+[[statement]]
+id = "T schema of the NECESSARY_17 box gives the T law of NECESSARY_2"
+lean = "TSchemaGivesNecessaryAtT"
+paraphrase = "Unattributed conditional law about an arbitrary ontic frame o: if the T schema 'necessarily p implies p' of the frame box (NECESSARY_17) is valid on o's frame, then every individual that is NECESSARY_2 at a world (exists at every world accessible from it) exists at that world. The antecedent ranges over every proposition; the consequent is its instance at the existence of one fixed individual, the clause by which NECESSARY_2 differs from NECESSARY_17 (FrameBox.necessaryAt_iff). It asserts neither the schema nor the law of any frame."
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "DEF-KANT-MODAL-NECESSITY", "DEF-MODAL-STANDARD-T-D-CORRESPONDENCE"]
+disambiguations = ["DISAMB-NECESSARY"]
+
+[[statement]]
+id = "4 schema of the NECESSARY_17 box makes NECESSARY_2 NECESSARY_17-ly NECESSARY_2"
+lean = "FourSchemaGivesNecessaryAt4"
+paraphrase = "Unattributed conditional law about an arbitrary ontic frame o: if the 4 schema 'necessarily p implies necessarily necessarily p' of the frame box (NECESSARY_17, convergence formula 0 1 2 0) is valid on o's frame, then whatever individual is NECESSARY_2 at a world w is NECESSARY_2 at every world accessible from w: the proposition that it is NECESSARY_2 is NECESSARY_17 at w. The consequent is the schema's instance at the existence of one fixed individual. It asserts neither the schema nor the law of any frame."
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "DEF-KANT-MODAL-NECESSITY", "DEF-MODAL-HIJK-CONVERGENCE"]
+disambiguations = ["DISAMB-NECESSARY"]
+
+[[statement]]
+id = "B schema of the NECESSARY_17 box: an absent individual is NECESSARY_2 at no accessible world"
+lean = "BSchemaGivesNecessaryAtB"
+paraphrase = "Unattributed conditional law about an arbitrary ontic frame o: if the B schema 'p implies necessarily possibly p' of the frame box (NECESSARY_17, convergence formula 0 0 1 1) is valid on o's frame, then an individual absent at a world w is NECESSARY_2 at no world accessible from w. This is the dual B form 'possibly necessarily p implies p' for one individual's existence, contraposed so that no excluded middle is used; the schema is instantiated at that individual's absence. It asserts neither the schema nor the law of any frame."
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "DEF-KANT-MODAL-NECESSITY", "DEF-MODAL-HIJK-CONVERGENCE"]
+disambiguations = ["DISAMB-NECESSARY"]
+
+[[statement]]
+id = "5 schema of the NECESSARY_17 box: absence of a possibly NECESSARY_2 individual is excluded"
+lean = "FiveSchemaGivesNecessaryAt5"
+paraphrase = "Unattributed conditional law about an arbitrary ontic frame o: if the 5 schema 'possibly p implies necessarily possibly p' of the frame box (NECESSARY_17, convergence formula 1 0 1 1) is valid on o's frame, then for an individual that is NECESSARY_2 at some world accessible from w, it is NECESSARY_17 at w that its absence is excluded (at every world accessible from w it is not the case that it is absent). This is 'possibly necessarily p implies necessarily p' for one individual's existence, with the conclusion double-negated so that no excluded middle is used; with excluded middle for existence the conclusion is that the individual is NECESSARY_2 at w. The schema is instantiated at the individual's absence. It asserts neither the schema nor the law of any frame."
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "DEF-KANT-MODAL-NECESSITY", "DEF-MODAL-HIJK-CONVERGENCE"]
+disambiguations = ["DISAMB-NECESSARY"]
+
+[[statement]]
+id = "Each NECESSARY_2 schema law fails on an explicit finite frame"
+lean = "Control.SchemaRelationsStrict"
+paraphrase = "Formal controls on three explicit finite ontic frames with one individual: on the two-world step frame (false accesses true only; the individual exists at true only) the individual is NECESSARY_2 at false and absent there (T law fails), and it is absent at false while NECESSARY_2 at the accessible world true (B law fails); on the chain zero -> one -> two (exists at one only) it is NECESSARY_2 at zero but not at the accessible world one (4 law fails); on the fork where zero accesses one and two and two accesses itself (exists at two only) it is NECESSARY_2 at the accessible world two and absent at the accessible world one (5 law fails). So none of the four NECESSARY_2 laws (the consequents of the four relations) is derivable without its schema antecedent; the relations themselves are premise-free. A statement about these interpretations only."
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-KANT-MODAL-NECESSITY"]
+disambiguations = ["DISAMB-NECESSARY"]
+
+[[argument]]
+id = "T schema relation of NECESSARY_17 and NECESSARY_2, checked"
+theorem = "tSchemaGivesNecessaryAtT"
+premises = []
+conclusion = "T schema of the NECESSARY_17 box gives the T law of NECESSARY_2"
+axioms = []
+sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "T schema of the NECESSARY_17 box gives the T law of NECESSARY_2", role = "conclusion" }]
+rule = "Instantiation of the schema's one-atom valuation with the existence of the fixed individual (FrameBox.necessaryAt_T_of_onticTSchemaValid)"
+meaning = "Premise-free derivation of the relation between the two senses under the T schema premise (STMT-ONTIC-T-SCHEMA), which the sense fork declares as a NECESSARY_17 -> NECESSARY_2 sense bridge with no passage between the senses (#2408): given the schema for every valuation, take the valuation 'x exists'; the schema's antecedent at w is then the frame box of x's existence, which is NECESSARY_2 of x at w (necessaryAt_iff, definitional), and its consequent is x's existence at w. The conclusion names both sense declarations (FrameNecessaryAt through Valid and Holds; NecessaryAt) and is declared as its own conclusion bridge (owner decision 2026-11-08). Non-trivial: the T law of NECESSARY_2 (the relation's consequent) fails on the step frame of the control, so it is not derivable without the schema antecedent (#1376); the relation itself is premise-free."
+description = "Premise-free: if the T schema of the frame box is valid on a frame, NECESSARY_2 is factive there. Instantiates the schema at one individual's existence (FrameBox.necessaryAt_T_of_onticTSchemaValid). The verified derivation the T schema bridges of the sense fork cite (#2343). No transcription is declared: the proof instantiates a quantified premise at a chosen valuation."
+
+[[argument]]
+id = "4 schema relation of NECESSARY_17 and NECESSARY_2, checked"
+theorem = "fourSchemaGivesNecessaryAt4"
+premises = []
+conclusion = "4 schema of the NECESSARY_17 box makes NECESSARY_2 NECESSARY_17-ly NECESSARY_2"
+axioms = []
+sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "4 schema of the NECESSARY_17 box makes NECESSARY_2 NECESSARY_17-ly NECESSARY_2", role = "conclusion" }]
+rule = "Instantiation of the schema's one-atom valuation with the existence of the fixed individual (FrameBox.necessaryAt_4_of_ontic4SchemaValid)"
+meaning = "Premise-free derivation of the relation between the two senses under the 4 schema premise (STMT-ONTIC-4-SCHEMA), which the sense fork declares as a NECESSARY_17 -> NECESSARY_2 sense bridge with no passage between the senses (#2408): the schema at the valuation 'x exists' says that NECESSARY_2 of x at w gives, at every world v accessible from w, the frame box of x's existence at v, which is NECESSARY_2 of x at v. The conclusion names both sense declarations and is declared as its own conclusion bridge. Non-trivial: the 4 law (the relation's consequent) fails on the chain of the control, so it is not derivable without the schema antecedent (#1376); the relation itself is premise-free."
+description = "Premise-free: if the 4 schema of the frame box is valid on a frame, NECESSARY_2 at w is NECESSARY_17 at w. Instantiates the schema at one individual's existence (FrameBox.necessaryAt_4_of_ontic4SchemaValid). The verified derivation the 4 schema bridge of the S4 branch cites (#2343). No transcription is declared."
+
+[[argument]]
+id = "B schema relation of NECESSARY_17 and NECESSARY_2, checked"
+theorem = "bSchemaGivesNecessaryAtB"
+premises = []
+conclusion = "B schema of the NECESSARY_17 box: an absent individual is NECESSARY_2 at no accessible world"
+axioms = []
+sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "B schema of the NECESSARY_17 box: an absent individual is NECESSARY_2 at no accessible world", role = "conclusion" }]
+rule = "Instantiation of the schema's one-atom valuation with the absence of the fixed individual (FrameBox.necessaryAt_B_of_onticBSchemaValid)"
+meaning = "Premise-free derivation of the relation between the two senses under the B schema premise (STMT-ONTIC-B-SCHEMA), which the sense fork declares as a NECESSARY_17 -> NECESSARY_2 sense bridge with no passage between the senses (#2408): the schema at the valuation 'x is absent' says that if x is absent at w, every world v accessible from w accesses a world where x is absent, so x is NECESSARY_2 at no such v. No excluded middle. The conclusion names both sense declarations and is declared as its own conclusion bridge. Non-trivial: the B law (the relation's consequent) fails on the step frame of the control, so it is not derivable without the schema antecedent (#1376); the relation itself is premise-free."
+description = "Premise-free: if the B schema of the frame box is valid on a frame, an individual absent at w is NECESSARY_2 at no world accessible from w. Instantiates the schema at one individual's absence (FrameBox.necessaryAt_B_of_onticBSchemaValid). The verified derivation the B schema bridges cite (#2343). No transcription is declared."
+
+[[argument]]
+id = "5 schema relation of NECESSARY_17 and NECESSARY_2, checked"
+theorem = "fiveSchemaGivesNecessaryAt5"
+premises = []
+conclusion = "5 schema of the NECESSARY_17 box: absence of a possibly NECESSARY_2 individual is excluded"
+axioms = []
+sense_bridges = [{ term = "NECESSARY", from = "NECESSARY_17", to = "NECESSARY_2", statement_id = "5 schema of the NECESSARY_17 box: absence of a possibly NECESSARY_2 individual is excluded", role = "conclusion" }]
+rule = "Instantiation of the schema's one-atom valuation with the absence of the fixed individual (FrameBox.necessaryAt_5_of_ontic5SchemaValid)"
+meaning = "Premise-free derivation of the relation between the two senses under the 5 schema premise (STMT-ONTIC-5-SCHEMA), which the sense fork declares as a NECESSARY_17 -> NECESSARY_2 sense bridge with no passage between the senses (#2408): if x is NECESSARY_2 at a world v accessible from w and absent at a world u accessible from w, the schema at the valuation 'x is absent' gives a world accessible from v where x is absent, against NECESSARY_2 at v. No excluded middle; the conclusion is double-negated. The conclusion names both sense declarations and is declared as its own conclusion bridge. Non-trivial: the 5 law (the relation's consequent) fails on the fork of the control, so it is not derivable without the schema antecedent (#1376); the relation itself is premise-free."
+description = "Premise-free: if the 5 schema of the frame box is valid on a frame, an individual NECESSARY_2 at some world accessible from w has its absence excluded at every world accessible from w. Instantiates the schema at one individual's absence (FrameBox.necessaryAt_5_of_ontic5SchemaValid). The verified derivation the 5 schema bridge of the S5 branch cites (#2343). No transcription is declared."
+
+[[argument]]
+id = "NECESSARY_2 schema-law failures on finite frames, checked"
+theorem = "schemaRelationsStrict"
+premises = []
+conclusion = "Each NECESSARY_2 schema law fails on an explicit finite frame"
+axioms = []
+rule = "Explicit finite interpretations checked by unfolding"
+meaning = "Omission control for the four registered schema relations: each NECESSARY_2 law (T, 4, B, 5; the consequent of each relation) fails on the named finite frame, so it is not derivable without its schema antecedent (non-triviality, #1376); the relations themselves are premise-free. Model-witnessed only; no frame is claimed to be the route's."
+
+[[relation]]
+id = "Test of the schema bridge by the T schema relation of NECESSARY_17 and NECESSARY_2"
+subject_kind = "argument"
+subject_id = "T schema relation of NECESSARY_17 and NECESSARY_2, checked"
+predicate = "tests"
+object_kind = "statement"
+object_id = "STMT-ONTIC-T-SCHEMA"
+note = "Diagnostic of the T schema premise, declared as the NECESSARY_17 -> NECESSARY_2 sense bridge of MODAL-FORK-T/S4/KTB/S5 to satisfy the one-sense rule (no step passes between the senses; it does not meet the weaker form's first clause, #2408): verifies, premise-free, the relation it yields between the two senses (if the premise holds, NECESSARY_2 is factive). It does not test the premise's truth."
+
+[[relation]]
+id = "Test of the schema bridge by the 4 schema relation of NECESSARY_17 and NECESSARY_2"
+subject_kind = "argument"
+subject_id = "4 schema relation of NECESSARY_17 and NECESSARY_2, checked"
+predicate = "tests"
+object_kind = "statement"
+object_id = "STMT-ONTIC-4-SCHEMA"
+note = "Diagnostic of the 4 schema premise, declared as the NECESSARY_17 -> NECESSARY_2 sense bridge of MODAL-FORK-S4 to satisfy the one-sense rule (no step passes between the senses; it does not meet the weaker form's first clause, #2408): verifies, premise-free, the relation it yields between the two senses. It does not test the premise's truth."
+
+[[relation]]
+id = "Test of the schema bridge by the B schema relation of NECESSARY_17 and NECESSARY_2"
+subject_kind = "argument"
+subject_id = "B schema relation of NECESSARY_17 and NECESSARY_2, checked"
+predicate = "tests"
+object_kind = "statement"
+object_id = "STMT-ONTIC-B-SCHEMA"
+note = "Diagnostic of the B schema premise, declared as the NECESSARY_17 -> NECESSARY_2 sense bridge of MODAL-FORK-KTB to satisfy the one-sense rule (no step passes between the senses; it does not meet the weaker form's first clause, #2408): verifies, premise-free, the relation it yields between the two senses. It does not test the premise's truth."
+
+[[relation]]
+id = "Test of the schema bridge by the 5 schema relation of NECESSARY_17 and NECESSARY_2"
+subject_kind = "argument"
+subject_id = "5 schema relation of NECESSARY_17 and NECESSARY_2, checked"
+predicate = "tests"
+object_kind = "statement"
+object_id = "STMT-ONTIC-5-SCHEMA"
+note = "Diagnostic of the 5 schema premise, declared as the NECESSARY_17 -> NECESSARY_2 sense bridge of MODAL-FORK-S5 to satisfy the one-sense rule (no step passes between the senses; it does not meet the weaker form's first clause, #2408): verifies, premise-free, the relation it yields between the two senses. It does not test the premise's truth."
+
+[[relation]]
+id = "Test of the schema bridge by the NECESSARY_2 schema-law failures on finite frames"
+subject_kind = "argument"
+subject_id = "NECESSARY_2 schema-law failures on finite frames, checked"
+predicate = "tests"
+object_kind = "statement"
+object_id = "STMT-ONTIC-T-SCHEMA"
+note = "Non-triviality control for the four schema relations (T, 4, B, 5): each NECESSARY_2 law (the consequent of each relation) fails on the named finite frame, so it is not derivable without its schema antecedent (#1376); the relations themselves are premise-free. Listed against the T schema premise, which all four fork branches share."

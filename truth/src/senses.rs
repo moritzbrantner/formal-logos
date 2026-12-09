@@ -284,6 +284,12 @@ pub(crate) struct SenseIndex {
     /// the term in that declaration. It accounts for the binder for that
     /// term only, like a tag of the term, without naming a sense.
     pub(crate) neutral: HashSet<(String, String, String)>,
+    /// Whether each marker counts (#2380): `Ok` only when every filling of
+    /// the binder in the results that bind its declaration is a theorem
+    /// variable or reaches no sense declaration of the term beyond the
+    /// declaration's own type ([`inclusions::judge`]); `Err` gives the
+    /// reason. A marker without an entry does not count.
+    pub(crate) neutral_checks: HashMap<(String, String, String), Result<(), String>>,
 }
 
 impl SenseIndex {
@@ -294,11 +300,15 @@ impl SenseIndex {
         mut self,
         root: &Path,
         disambiguations: &[&Entry],
+        statements: &[&Entry],
+        arguments: &[&Entry],
+        results: &[&Entry],
     ) -> Result<(Self, Vec<inclusions::Stale>), String> {
-        let loaded = inclusions::load(root, disambiguations)?;
+        let loaded = inclusions::load(root, disambiguations, statements, arguments, results)?;
         self.includes = loaded.edges;
         self.declarations = loaded.declarations;
         self.record_reach = loaded.records;
+        self.neutral_checks = loaded.neutral;
         Ok((self, loaded.stale))
     }
 
@@ -307,6 +317,15 @@ impl SenseIndex {
         self.includes = other.includes.clone();
         self.declarations = other.declarations.clone();
         self.record_reach = other.record_reach.clone();
+        self.neutral_checks = other.neutral_checks.clone();
+    }
+
+    /// Whether the neutral marker `(term, declaration, parameter)` accounts
+    /// for its binder: it is authored and its fillings pass the mechanical
+    /// check of the generated file (#2380, [`inclusions::judge`]). Without
+    /// fresh fillings it does not count, and the link stays used.
+    pub(crate) fn neutral_counts(&self, key: &inclusions::MarkerKey) -> bool {
+        self.neutral.contains(key) && matches!(self.neutral_checks.get(key), Some(Ok(())))
     }
 
     /// Whether `sense`, linked by the statement whose Lean declaration is
@@ -321,8 +340,8 @@ impl SenseIndex {
     /// declaration or on a definition its entry unfolded. A binder marked
     /// neutral for the sense's term (`neutral_parameters`, #2352) is
     /// accounted for like a tagged one, for that term only. Without fresh data
-    /// for the statement, or for a sense without a declaration, the link is
-    /// a use (the rule before the decision). No name is read.
+    /// for the statement or a declaration for the sense, the link is a use
+    /// (the rule before the decision). No name is read.
     pub(crate) fn unreached(&self, sense: &str, record: Option<&str>) -> bool {
         let Some(decl) = record else {
             return false;
@@ -333,7 +352,7 @@ impl SenseIndex {
         let Some(own) = self.declarations.get(sense) else {
             return false;
         };
-        if reach.reached.contains(own) {
+        if reach.coverage.is_empty() || reach.reached.contains(own) {
             return false;
         }
         let term = self
@@ -365,7 +384,7 @@ impl SenseIndex {
             .iter()
             .filter(|binder| {
                 let key = (term.to_owned(), decl.to_owned(), (*binder).clone());
-                !self.tagged_parameters.contains(&key) && !self.neutral.contains(&key)
+                !self.tagged_parameters.contains(&key) && !self.neutral_counts(&key)
             })
             .cloned()
             .collect();
@@ -381,7 +400,10 @@ impl SenseIndex {
     /// sense is set aside.
     fn derived(&self, sense: &str, senses: &BTreeSet<String>, record: Option<&str>) -> bool {
         let Some(inclusions::Reach {
-            direct, positive, ..
+            coverage,
+            direct,
+            positive,
+            ..
         }) = record.and_then(|decl| self.record_reach.get(decl))
         else {
             return false;
@@ -389,7 +411,7 @@ impl SenseIndex {
         let Some(own) = self.declarations.get(sense) else {
             return false;
         };
-        if direct.contains(own) {
+        if coverage.is_empty() || direct.contains(own) {
             return false;
         }
         senses.iter().any(|other| {
@@ -897,8 +919,13 @@ fn statements_by_id(corpus: &Corpus) -> HashMap<&str, &Record> {
 /// definitional inclusions committed there (the first part of [`report`]).
 fn mixing_at(root: &Path, corpus: &Corpus) -> Result<Vec<Mixing>, String> {
     let disambiguations = corpus.entries("disambiguations");
-    let (index, _) =
-        sense_index(disambiguations.iter().copied())?.with_inclusions(root, &disambiguations)?;
+    let (index, _) = sense_index(disambiguations.iter().copied())?.with_inclusions(
+        root,
+        &disambiguations,
+        &corpus.entries("statements"),
+        &corpus.entries("arguments"),
+        &corpus.entries("results"),
+    )?;
     let statements = statements_by_id(corpus);
     Ok(mixing_in(corpus.entries("arguments"), &statements, &index))
 }
@@ -908,8 +935,13 @@ fn mixing_at(root: &Path, corpus: &Corpus) -> Result<Vec<Mixing>, String> {
 /// (#2212); fails on an inconsistent sense index.
 pub fn report(root: &Path, corpus: &Corpus) -> Result<Report, String> {
     let disambiguations = corpus.entries("disambiguations");
-    let (index, stale) =
-        sense_index(disambiguations.iter().copied())?.with_inclusions(root, &disambiguations)?;
+    let (index, stale) = sense_index(disambiguations.iter().copied())?.with_inclusions(
+        root,
+        &disambiguations,
+        &corpus.entries("statements"),
+        &corpus.entries("arguments"),
+        &corpus.entries("results"),
+    )?;
     let stale_inclusions: Vec<String> = stale.iter().map(ToString::to_string).collect();
     let statements = statements_by_id(corpus);
     let mixing = mixing_in(corpus.entries("arguments"), &statements, &index);
@@ -1468,11 +1500,32 @@ pub struct BinderCandidate {
     pub binders: Vec<String>,
 }
 
+/// Whether each `neutral_parameters` marker of `corpus` counts under the
+/// mechanical filling check (#2380): `Ok`, or why the binder stays open.
+pub fn neutral_checks(
+    root: &Path,
+    corpus: &Corpus,
+) -> Result<BTreeMap<inclusions::MarkerKey, Result<(), String>>, String> {
+    let loaded = inclusions::load(
+        root,
+        &corpus.entries("disambiguations"),
+        &corpus.entries("statements"),
+        &corpus.entries("arguments"),
+        &corpus.entries("results"),
+    )?;
+    Ok(loaded.neutral.into_iter().collect())
+}
+
 /// The [`BinderCandidate`]s of the current unbridged mixing of `corpus`.
 pub fn binder_candidates(root: &Path, corpus: &Corpus) -> Result<Vec<BinderCandidate>, String> {
     let disambiguations = corpus.entries("disambiguations");
-    let (index, _) =
-        sense_index(disambiguations.iter().copied())?.with_inclusions(root, &disambiguations)?;
+    let (index, _) = sense_index(disambiguations.iter().copied())?.with_inclusions(
+        root,
+        &disambiguations,
+        &corpus.entries("statements"),
+        &corpus.entries("arguments"),
+        &corpus.entries("results"),
+    )?;
     let statements = statements_by_id(corpus);
     let mixing = mixing_in(corpus.entries("arguments"), &statements, &index);
     let arguments: HashMap<&str, &Entry> = corpus
@@ -1493,6 +1546,9 @@ pub fn binder_candidates(root: &Path, corpus: &Corpus) -> Result<Vec<BinderCandi
             let Some(reach) = index.record_reach.get(decl) else {
                 continue;
             };
+            if reach.coverage.is_empty() {
+                continue;
+            }
             let linked = record_term_senses(&definitions, &index);
             let Some(senses) = linked.get(&entry.term) else {
                 continue;
@@ -1621,8 +1677,13 @@ fn neutral_at(root: &Path, base: &str) -> BTreeSet<(String, String, String)> {
 /// that come back when it alone is removed.
 pub fn new_neutral(root: &Path, corpus: &Corpus, base: &str) -> Result<Vec<NewNeutral>, String> {
     let disambiguations = corpus.entries("disambiguations");
-    let (index, _) =
-        sense_index(disambiguations.iter().copied())?.with_inclusions(root, &disambiguations)?;
+    let (index, _) = sense_index(disambiguations.iter().copied())?.with_inclusions(
+        root,
+        &disambiguations,
+        &corpus.entries("statements"),
+        &corpus.entries("arguments"),
+        &corpus.entries("results"),
+    )?;
     let before = neutral_at(root, base);
     let markers = crate::parameter_tags::read_neutral(
         disambiguations
@@ -2148,6 +2209,7 @@ mod tests {
     fn reach(reached: &[&str]) -> inclusions::Reach {
         let set = |names: &[&str]| names.iter().map(|n| (*n).to_owned()).collect();
         inclusions::Reach {
+            coverage: set(&["N.A", "N.B"]),
             direct: set(reached),
             positive: set(reached),
             reached: set(reached),
@@ -2276,10 +2338,14 @@ mod tests {
             {"id": "s1", "label": "T_1", "definition_id": "D1", "lean_declaration": "N.A"},
             {"id": "s2", "label": "T_2", "definition_id": "D2", "lean_declaration": "N.B"}]);
         let neutral = json!([{"declaration": "N.stmt", "parameter": "P", "reason": "data"}]);
+        let key = |term: &str| (term.to_owned(), "N.stmt".to_owned(), "P".to_owned());
         let build = |records: &[&Entry], open: &inclusions::Reach| {
             let mut built = sense_index(records.iter().copied()).unwrap();
             built.declarations = index.declarations.clone();
             built.record_reach.insert("N.stmt".into(), open.clone());
+            // The fillings of both markers passed the check (#2380).
+            built.neutral_checks.insert(key("T"), Ok(()));
+            built.neutral_checks.insert(key("U"), Ok(()));
             built
         };
         // Without the marker the untagged binder keeps s1 used.
@@ -2322,6 +2388,23 @@ mod tests {
         let mut stale = build(&[&marked], &open);
         stale.record_reach.clear();
         assert_eq!(used_of(&stale, &statement, &argument), vec!["s1", "s2"]);
+        // A filling that reaches another sense of T (#2380): the marker does
+        // not count and the binder keeps s1 used.
+        let mut hostile = build(&[&marked], &open);
+        hostile
+            .neutral_checks
+            .insert(key("T"), Err("fills P with a sense".into()));
+        assert_eq!(used_of(&hostile, &statement, &argument), vec!["s1", "s2"]);
+        assert_eq!(hostile.open_binders("T", "N.stmt", &open), vec!["P"]);
+        // No filling data for the marker: the conservative fallback.
+        let mut unchecked = build(&[&marked], &open);
+        unchecked.neutral_checks.clear();
+        assert_eq!(used_of(&unchecked, &statement, &argument), vec!["s1", "s2"]);
+        // A check result without the authored marker accounts for nothing.
+        assert_eq!(
+            used_of(&build(&[&plain], &open), &statement, &argument),
+            vec!["s1", "s2"]
+        );
     }
 
     #[test]

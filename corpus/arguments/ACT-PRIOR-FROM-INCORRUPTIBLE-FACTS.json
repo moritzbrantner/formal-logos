@@ -1,6 +1,6 @@
 {
   "id": "f8cd50e1-26cd-5e79-981e-f7c176b67c19",
-  "label": "Formal fact: if every POTENCY_1 is of the contradictory, a being that…, from incorruptible facts",
+  "label": "Formal fact: if every POTENCY_2 is of the contradictory, a being that…, from incorruptible facts",
   "legacy_id": "ACT-PRIOR-FROM-INCORRUPTIBLE-FACTS",
   "premise_statement_ids": [],
   "conclusion_statement_id": "2484a5b8-9b16-52b1-bbf0-bd066ccf819f",
@@ -10,7 +10,7 @@
   "meaning": "Formal facts (no premises). The three sourced readings STMT-EVERY-POTENCY-IS-OF-CONTRADICTION, STMT-INCORRUPTIBLE-PRIOR-IN-SUBSTANCE-TO-CORRUPTIBLE and STMT-INCORRUPTIBLE-IS-IN-ACT-IN-SUBSTANCE (Met. IX.8, 1050b6-18; In Metaph. IX, lect. 9 n. 1-6), together with two unattributed hypotheses stated inside the facts (some being is incorruptible simply; priority in substance is simple priority), entail act's simple priority over potency in substance, without any premise about motion; each of the five is needed. With non-simultaneity this excludes a first being's potency in substance. It does not reach STMT-ACT-SIMPLY-PRIOR-TO-POTENCY or the root's use of it in ST I q.3 a.1: a model of every prima via premise, the mover-priority bridge, the motion route's priority over potencies being actualized and all five premises has a first mover moved by none, first being and incorruptible simply, in potency in a respect other than substance (a place, in the witness) in which it is not moved. The five readings do not exclude that: lect. 9 n. 6 allows potency secundum quid in simply incorruptible beings (its examples are moved bodies, not a first mover). Not recorded as an argument for STMT-ACT-SIMPLY-PRIOR-TO-POTENCY. Discharges nothing.",
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
     "21788f3f-80d3-5eb6-ad91-86a1a5077799",
     "c8113f31-6208-5992-9ca4-712887a4594b",

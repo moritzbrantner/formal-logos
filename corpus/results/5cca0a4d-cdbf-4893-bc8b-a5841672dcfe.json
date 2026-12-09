@@ -1,0 +1,11 @@
+{
+  "id": "5cca0a4d-cdbf-4893-bc8b-a5841672dcfe",
+  "label": "Verified matched controls for local choice transport",
+  "argument_id": "dac31c75-f5c0-4af3-9712-f912cf0e5393",
+  "challenge_module": "TruthCore.Results.Modal.MirrorChoiceTransport.Challenge",
+  "solution_module": "TruthCore.Results.Modal.MirrorChoiceTransport.Solution",
+  "theorem": "TruthCore.Results.Modal.MirrorChoiceTransport.transportBoundary",
+  "comparator_config": "results/5cca0a4d-cdbf-4893-bc8b-a5841672dcfe/comparator.json",
+  "status": "solution-present",
+  "description": "Both assignments have one fixed moment and agent with all histories available. The map is an involution, outcomes move with it, every source member lands in the selected target cell, and at least one available history has the target outcome. In the first assignment an entire available target cell is covered and can guarantee the target, while the other pair lacks coverage. In the second the extra member destroys local coverage and no available cell guarantees the target. These assignments distinguish the formal conditions without interpreting the choice map as a productive power."
+}

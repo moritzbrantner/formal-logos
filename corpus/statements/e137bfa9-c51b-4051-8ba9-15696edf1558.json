@@ -1,0 +1,13 @@
+{
+  "id": "e137bfa9-c51b-4051-8ba9-15696edf1558",
+  "label": "Transport of histories sends the actual description to the MIRROR_2 description",
+  "paraphrase": "OPEN analyst formulation. The fixed history transport takes each history realizing the actual description to a history whose world has the CPT image's description. The world of the base history fixes both class predicates.",
+  "lean_declaration": "TruthCore.Modal.MirrorChoiceTransport.CPTDescriptionTracksTransport",
+  "definition_ids": [
+    "8c444e0c-5094-4fb6-9036-8899423a8901",
+    "7147bcb5-56be-414e-8079-46db23329fd9"
+  ],
+  "disambiguation_ids": [
+    "dec35f6f-156a-489e-a542-7681a8ab2530"
+  ]
+}

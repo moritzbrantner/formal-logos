@@ -1,6 +1,6 @@
 {
   "id": "2c4677e4-0de2-50aa-81b5-5ec9a9d2a2ed",
-  "label": "At each supplied time, the existing canonical NotActAndPotencyInSameRespectReading holds: no being…",
+  "label": "At each time, nothing is in act and in POTENCY_2 in the same respect (time-sliced lift)",
   "legacy_id": "STMT-TIME-SLICED-NOT-ACT-AND-POTENCY",
   "paraphrase": "At each supplied time, the existing canonical NotActAndPotencyInSameRespectReading holds: no being is both actual and potential in the same respect at that time. It does not prohibit potency earlier than an attained actuality. The temporal lift remains open and unattributed.",
   "lean_declaration": "TruthCore.Causality.TemporalActualization.NotBoth",
@@ -12,12 +12,13 @@
     "ab0d1d6b-b777-51cc-ae11-c033081830e8",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
   ],
   "disambiguation_ids": [
     "b4da30a9-86f7-57cc-a0c9-17b5dd216ccd",
     "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
-    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

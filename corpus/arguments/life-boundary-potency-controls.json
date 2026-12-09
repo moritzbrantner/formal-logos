@@ -1,6 +1,6 @@
 {
   "id": "aefc89e0-b630-58fa-ad1b-8ea8b8431039",
-  "label": "One being with no POTENCY_1 whose life begins: without the q.10 a.1 premise the conclusion fails…",
+  "label": "One being with no POTENCY_2 whose life begins: without the q.10 a.1 premise the conclusion fails…",
   "legacy_id": "LIFE-BOUNDARY-POTENCY-CONTROLS",
   "premise_statement_ids": [],
   "conclusion_statement_id": "5a845af0-90a5-575b-ae8b-f68a9c5089a6",
@@ -10,10 +10,11 @@
   "meaning": "One being with no potency whose life begins: without the q.10 a.1 premise the conclusion fails; in a model where no life begins or ends both hold.",
   "definition_ids": [
     "42635e18-7288-5194-88b7-02dda6aa0477",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "a49e4cf1-ca4f-5519-9724-892af257cedb"
   ],
   "disambiguation_ids": [
-    "557d8e44-4350-5031-81e3-ff6be5e30acc"
+    "557d8e44-4350-5031-81e3-ff6be5e30acc",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

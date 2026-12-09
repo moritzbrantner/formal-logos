@@ -27,12 +27,6 @@
       "to": "517baa9d-7981-4e2a-bdae-045467cb29fc",
       "statement_id": "c16ec481-ce5b-5a90-b8e4-247a2ebb2155",
       "role": "conclusion"
-    },
-    {
-      "term": "MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST",
-      "from": "230f0729-018b-48e4-a148-3fe610dc2995",
-      "to": "517baa9d-7981-4e2a-bdae-045467cb29fc",
-      "statement_id": "c323e046-067c-5228-a4a8-55df7bdeb397"
     }
   ],
   "legacy_id": "GREATEST-IN-BEING-MAXIMAL-FROM-DEGREE-TRACKING"

@@ -1,0 +1,32 @@
+{
+  "snapshot": {
+    "kind": "web_snapshot",
+    "source_id": "3dba6cf4-271a-4cd9-8a18-7ff830520b32",
+    "source_url": "https://homepage.ruhr-uni-bochum.de/michael.renemann/suarez/DM_Disp_29.pdf",
+    "retrieved_at": "2026-12-05T10:33:35Z",
+    "sha256": "sha256:349c139f421e7d6a914989efc2da7ca3dd03a7078303880e4076d5a13a4d035f",
+    "encoding": "utf-8",
+    "language": "lat",
+    "license": "The Latin work is in the public domain. This is Michael Renemann’s AI-assisted digital edition, version 0.9.2 (3 December 2026), prepared with Claude Opus 5.5 and Claude Fable 5.2. The text follows Salamanca 1597, collated with Charles Berton’s Paris: Vivès 1861 edition, with variant apparatus. The starting digitisation of DM XXIX was prepared by Salvador Castellote. No licence for redistribution of the digital edition is asserted. Only metadata, hashes and a short incipit are committed. This web snapshot is fragile, with no archive fallback available."
+  },
+  "passages": [
+    {
+      "id": "eb4f90f6-29ae-459f-98dc-f20ab052a903",
+      "label": "Francisco Suárez, Disputationes metaphysicae XXIX.3 on intrinsic necessity and singularity",
+      "locator": "DM XXIX.3 §§9–13, physical PDF pp. 36–38 (with preceding and following context)",
+      "claim_locator_prefixes": [
+        "DM XXIX.3 §9",
+        "DM XXIX.3 §10",
+        "DM XXIX.3 §11",
+        "DM XXIX.3 §12",
+        "DM XXIX.3 §13"
+      ],
+      "pdf_pages": {
+        "first": 36,
+        "last": 38
+      },
+      "text_sha256": "sha256:bfa059b2f8a46673005622e696e156381f42abdd47ba8cc161f24a04cb238019",
+      "incipit": "DISPUTATIO XXIX · SECTIO III 36 tive manet a primario. Denique, quia, licet ens"
+    }
+  ]
+}

@@ -16,8 +16,8 @@ id = "STMT-MUTABILITY-SENSES-EXHAUSTIVE"
 label = "Each use of 'in potency in some respect' in the eternity step is MUTABLE_1, MUTABLE_2 or MUTABLE_3"
 lean = "MutabilitySensesExhaustive"
 paraphrase = "OPEN frontier premise (coverage, attribution deferred): each of the two uses of 'in potency in some respect' in the root argument IMMUTABLE-IS-PRIMITIVE-ETERNAL-FROM-TYPED-BOETHIAN (what has succession in its life is in potency; what begins or ceases to live is in potency) is read as mutable in itself (MUTABLE_1, MutableInSubject: in potency in some respect), mutable through another (MUTABLE_2, MutableThroughAnother: some other being has power to change it) or mutable in some way (MUTABLE_3, MutableInSomeWay: either), selected by the route's reading, and the use's predicate is exactly that sense's predicate."
-definitions = ["DEF-ROUTE-SENSE-SELECTION", "DEF-POTENCY", "DEF-MUTABLE-THROUGH-ANOTHER", "DEF-MUTABLE-IN-SOME-WAY"]
-disambiguations = ["DISAMB-POTENCY-IN-SUBJECT-VS-IN-ANOTHER"]
+definitions = ["DEF-ROUTE-SENSE-SELECTION", "DEF-INDEPENDENT-POTENCY", "DEF-MUTABLE-THROUGH-ANOTHER", "DEF-MUTABLE-IN-SOME-WAY"]
+disambiguations = ["DISAMB-POTENCY-IN-SUBJECT-VS-IN-ANOTHER", "DISAMB-POTENCY"]
 
 [[statement]]
 id = "STMT-MUTABILITY-SENSE-UNIQUE"
@@ -170,8 +170,8 @@ id = "STMT-TERM-SENSE-FORKS-4-CONTROLS"
 label = "Finite models for the MUTABLE and GOD sense forks (mixed readings, omissions, nonvacuity)"
 lean = "TermSenseForks4Controls"
 paraphrase = "Finite interpretations for the mutability and God forks: per term, a model in which coverage holds, exclusivity fails, the two uses are read in different senses (succession MUTABLE_1 and boundary MUTABLE_2; naming GOD_1 and attributes GOD_4), every other premise of the joint theorem holds and its conclusion fails; a nonvacuity witness per joint theorem; a model in which both the MUTABLE_2 and MUTABLE_3 boundary statements hold, the sense bridge fails and STMT-LIFE-BOUNDARY-REQUIRES-POTENCY fails; a model in which the bridge holds without a boundary premise and the root node fails; a model in which the GOD_1 naming (analytic), the GOD_2 reduced naming and the GOD_3 usage naming hold, something meets the full description, and STMT-GOD-NAMES-THE-FULLY-DESCRIBED-PRINCIPLE fails; a model in which the GOD_3 bridge holds without the usage premise and the root premise fails; and a model in which every premise of GOD-EXISTS-FROM-MAXIME-ENS-CAUSING-ALL except the quarta via conclusion and excluded middle holds and nothing is God. Satisfiability and omission only; no model describes reality."
-definitions = ["DEF-ROUTE-SENSE-SELECTION", "DEF-POTENCY", "DEF-MUTABLE-THROUGH-ANOTHER", "DEF-MUTABLE-IN-SOME-WAY", "DEF-GOD-NOMINAL-Q13", "DEF-GOD-AS-NAMED-IN-THE-SUMMA", "DEF-GOD-WHAT-ALL-UNDERSTAND", "DEF-GOD-OF-CLASSICAL-THEISM"]
-disambiguations = ["DISAMB-POTENCY-IN-SUBJECT-VS-IN-ANOTHER", "DISAMB-GOD"]
+definitions = ["DEF-ROUTE-SENSE-SELECTION", "DEF-INDEPENDENT-POTENCY", "DEF-MUTABLE-THROUGH-ANOTHER", "DEF-MUTABLE-IN-SOME-WAY", "DEF-GOD-NOMINAL-Q13", "DEF-GOD-AS-NAMED-IN-THE-SUMMA", "DEF-GOD-WHAT-ALL-UNDERSTAND", "DEF-GOD-OF-CLASSICAL-THEISM"]
+disambiguations = ["DISAMB-POTENCY-IN-SUBJECT-VS-IN-ANOTHER", "DISAMB-GOD", "DISAMB-POTENCY"]
 
 # ---- Arguments: "mutable" ----
 
@@ -235,9 +235,9 @@ meaning = "Strength order between MUTABLE_2 and MUTABLE_3 in the boundary use: i
 id = "MUTABILITY-SENSE-FORK-UNCHANGING-LIFE"
 label = "MUTABLE fork summary: immutable in one sense means no beginning, end or succession of life"
 sense_bridges = [
-  { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_1", to = "IN_POTENCY_MUTABLE_2", statement_id = "d6b23648-ef99-5a03-9562-f9a958a38a13" },
-  { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_1", to = "IN_POTENCY_MUTABLE_3", statement_id = "d6b23648-ef99-5a03-9562-f9a958a38a13" },
+  { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_2", to = "IN_POTENCY_MUTABLE_3", statement_id = "d6b23648-ef99-5a03-9562-f9a958a38a13" },
 ]
+disambiguations = ["557d8e44-4350-5031-81e3-ff6be5e30acc", "DISAMB-POTENCY"]
 theorem = "unchangingLifeByMutabilitySenseFork"
 premises = ["STMT-MUTABILITY-SENSES-EXHAUSTIVE", "STMT-MUTABILITY-SENSE-UNIQUE", "STMT-ROUTE-SUCCESSION-IS-MUTABILITY", "STMT-ROUTE-BOUNDARY-IS-MUTABILITY"]
 conclusion = "STMT-ROUTE-IMMUTABLE-HAS-UNCHANGING-LIFE"
