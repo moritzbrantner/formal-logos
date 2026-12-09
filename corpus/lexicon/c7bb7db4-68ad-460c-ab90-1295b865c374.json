@@ -1,0 +1,18 @@
+{
+  "id": "c7bb7db4-68ad-460c-ab90-1295b865c374",
+  "label": "virtually (technical)",
+  "lemma": "virtually",
+  "class": "technical",
+  "definition_ids": [
+    "115f23e3-2a19-5dcb-bc7f-96408004f110",
+    "1294c8f3-3eb6-4960-859e-506ccdee6ab8",
+    "41446d47-1c3e-4152-be4f-217d4d2eec1b",
+    "d7e7ae08-0ebe-519d-ba9d-e349998103dc",
+    "f7833666-c764-5624-a766-708949d9feee"
+  ],
+  "disambiguation_ids": [
+    "4c3751a6-6b32-47f2-89c4-d094dabe5613",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ],
+  "note": "Adverb of virtual (base entry: virtual): in the senses of the base entry."
+}

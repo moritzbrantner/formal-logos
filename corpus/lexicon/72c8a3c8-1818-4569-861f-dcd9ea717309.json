@@ -1,0 +1,19 @@
+{
+  "id": "72c8a3c8-1818-4569-861f-dcd9ea717309",
+  "label": "determination (technical)",
+  "lemma": "determination",
+  "class": "technical",
+  "definition_ids": [
+    "34386d0f-ca2c-5645-a45b-fc0b43bade79",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "3c4983de-0041-4439-a498-2e055b0f1529",
+    "5a818c39-1ba6-4cce-adf6-246d1d49fd1e",
+    "bdd6a7f4-e14f-5b04-bd27-1f13b409a500",
+    "c8c357e8-33d1-5468-858d-78f8493e353b",
+    "d4a9bed5-48d8-57fb-bac8-f957777cc4ae"
+  ],
+  "disambiguation_ids": [
+    "a8566ae9-153c-5329-b680-2755193dab9b"
+  ],
+  "note": "Three families. (1) A real determination of a bearer (Has x d, 3aba5f19): an intrinsic constituent or real relation, not a mere description; the carrier D of determinations is a parameter, and named tokens (wisdom, good-generality, favours φ) are members of it. McTaggart's A determinations (past, present, future, 34386d0f) are a separate sense of a property borne by events. (2) Determining or fixing an outcome: the determination test on choice cells (ExplainsContrast, 5a818c39), full determination by law by prior occurrences (Papineau, bdd6a7f4), what accords with a rule being fixed (THE_RULE_FOLLOWING_PARADOX_2, d4a9bed5), and whole-history informational determination (HistorySelection.Determines, c8c357e8). Hume's determination of the mind by custom, the primitive determines of his cause carrier (3c4983de, used in NaturalCause b2aec427), is family (3). No disambiguation relates the families. Kant's determination contained in a concept (a real predicate, EXISTENCE_IN_ESSENCE_1) has no definition of its own."
+}

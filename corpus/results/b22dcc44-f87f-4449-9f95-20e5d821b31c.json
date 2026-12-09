@@ -1,6 +1,6 @@
 {
   "id": "b22dcc44-f87f-4449-9f95-20e5d821b31c",
-  "label": "KTB route frame entails the B schema of the route's NECESSARY_2 box",
+  "label": "KTB route frame entails the B schema of the route frame's NECESSARY_17 box",
   "argument_id": "3158e48d-d4d2-45f1-8429-893a14901d0e",
   "challenge_module": "TruthCore.Results.Causality.NecessarySenseBridges.Challenge",
   "solution_module": "TruthCore.Results.Causality.NecessarySenseBridges.Solution",

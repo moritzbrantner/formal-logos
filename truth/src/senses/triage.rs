@@ -159,6 +159,8 @@ impl LeanFacts {
             root,
             &disambiguations,
             &corpus.entries("statements"),
+            &corpus.entries("arguments"),
+            &corpus.entries("results"),
         )?;
         let covered = index
             .record_reach

@@ -1,0 +1,19 @@
+{
+  "id": "ceb09dfc-e726-4a1b-983e-7d46da8755c9",
+  "label": "subsistence (technical)",
+  "lemma": "subsistence",
+  "class": "technical",
+  "definition_ids": [
+    "1d8890c0-afe2-5cdb-a400-0bbd4b79053d",
+    "5448b824-575c-585d-8121-c69ce226ca9c",
+    "5dc08b95-ca15-52ab-b8cd-2b558e9a13f7",
+    "7c8f91df-84d3-5268-94cf-97e290392dc9",
+    "87f9e331-d75e-41c5-994f-125c4969deb5",
+    "ad76481a-f038-4652-9c6e-0e0441eee7e5"
+  ],
+  "disambiguation_ids": [
+    "1bff3cb4-f73b-42d4-ba2c-ff782e9df39b",
+    "66a0e7ff-292d-5a31-b87c-9f648747fb13"
+  ],
+  "note": "Noun of subsistent (base entry: subsistent): in the senses of the base entry."
+}

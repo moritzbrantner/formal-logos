@@ -7,7 +7,7 @@
     "0a359c54-962d-5355-b472-59001c8a3268",
     "ac767549-28c0-5a1a-813d-ee208a664d08"
   ],
-  "resolution": "The John statements are textual attributions and narrated actions; the signature divine-authority predicate concerns an actual claim and is not defined by an occurrence of I am. Ordinary self-identification at 9.9 and the before-Abraham contrast at 8.58 are contextually distinct uses. Personal preexistence, divine-name echo, ideal priority in God’s purpose, delegated agency and divine identity are not synonyms. The note docs/john-abraham-saying.md preserves their positive accounts and different obligations. Neither an ordinary-use control nor hostile stones settles the contextual reading of 8.58. No equation with the Creed, God predicate, historical utterance or actual divine authority is supplied.",
+  "resolution": "The John statements are textual attributions and narrated actions; the signature divine-authority predicate concerns an actual claim and is not defined by an occurrence of I am. Ordinary self-identification at 9.9 and the before-Abraham contrast at 8.58 are contextually distinct uses. Personal preexistence, divine-name echo, ideal priority in God’s purpose, delegated agency and divine identity are not synonyms. The note docs/john-abraham-saying.md preserves their positive accounts and different obligations. Neither an ordinary-use control nor hostile stones settles the contextual reading of 8.58. No equation with the Creed, God predicate, historical utterance or actual divine authority is supplied. Declaration-only re-point (#2323): sense _2, the signature's actual divine-authority claim, now points to the primitive field Signature.ClaimedDivineAuthority, one of the exact fields DEF-SKELETON-OPEN-PREDICATES lists, instead of the whole Signature vocabulary container; the definition and its meaning are unchanged.",
   "term_label": "I_AM_SPEECH_FORM_CONTEXTUAL_INTERPRETATION",
   "senses": [
     {
@@ -20,7 +20,7 @@
       "id": "a89f3a63-4f36-48d0-a111-7ac231b985f5",
       "label": "I_AM_SPEECH_FORM_CONTEXTUAL_INTERPRETATION_2",
       "definition_id": "ac767549-28c0-5a1a-813d-ee208a664d08",
-      "lean_declaration": "TruthCore.Case.Catholicism.Signature"
+      "lean_declaration": "TruthCore.Case.Catholicism.Signature.ClaimedDivineAuthority"
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "id": "c02bca1a-bb3f-4a71-b105-1d63408db2d4",
+  "label": "subsistent (technical)",
+  "lemma": "subsistent",
+  "class": "technical",
+  "definition_ids": [
+    "1d8890c0-afe2-5cdb-a400-0bbd4b79053d",
+    "5448b824-575c-585d-8121-c69ce226ca9c",
+    "5dc08b95-ca15-52ab-b8cd-2b558e9a13f7",
+    "7c8f91df-84d3-5268-94cf-97e290392dc9",
+    "87f9e331-d75e-41c5-994f-125c4969deb5",
+    "ad76481a-f038-4652-9c6e-0e0441eee7e5"
+  ],
+  "disambiguation_ids": [
+    "1bff3cb4-f73b-42d4-ba2c-ff782e9df39b",
+    "66a0e7ff-292d-5a31-b87c-9f648747fb13"
+  ],
+  "note": "Two families. Subsistent esse or being: what is its own being, the primitive OwnBeing (5dc08b95, SCG I.28), with its readings esse tantum (OWN_BEING_1) and real identity of esse and essence (OWN_BEING_2), and divine infinity as unboundedness of subsistent being not received in anything (INFINITE_1, 1d8890c0). Subsistence of a form or intellectual principle as ST I q.75 distinguishes it: non-inherence, compatible with being an incomplete part (SUBSISTENCE_NON_INHERENCE_VERSUS_COMPLETENESS_1), or subsistence complete in a species (_2). No disambiguation relates the two families; a subsistent created form is not thereby its own being. Subsistent relations (Trinity) have no definition."
+}

@@ -10,3 +10,8 @@ anyhow = "1.0.102"
 serde = { version = "1.0.228", features = ["derive"] }
 serde_json = "1.0.149"
 tempfile = "3.25.0"
+
+# Its own workspace root: the repository workspace excludes it, and a checkout
+# nested inside another clone (a linked worktree under .claude/worktrees)
+# must not resolve to the outer clone's workspace.
+[workspace]

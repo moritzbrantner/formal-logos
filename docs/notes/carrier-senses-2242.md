@@ -16,7 +16,7 @@ When in doubt the class is (i) or (iii). A retirement acts like an exemption fro
 
 ## Results
 
-Counts: 118 senses on 75 declarations: (i) meaning 81, (ii) carrier, retired 7, (iii) unclear 30.
+Counts: 118 senses on 75 declarations: (i) meaning 81, (ii) carrier, retired 7, (iii) unclear 30 (the table lists 29 such rows). Slice 3 (#2323) decided the 29 rows: 15 re-pointed, 3 retired, 10 kept as meanings unchanged, 1 blocked; see "Slice 3 (#2323)" below. The Class and Evidence columns keep the #2242 text with the outcome appended to the class.
 
 The "allowlist entries" column counts the entries of `corpus/sense-index-allowlist.json` at the base (a320ec4bd) that name the sense.
 
@@ -30,35 +30,35 @@ The "allowlist entries" column counts the entries of `corpus/sense-index-allowli
 | DOING_OTHERWISE_LAWFULNESS_AND_ABSENCE_1 | `Modal.ChoiceContext.History` | structure | ii, retired | 2 | DEF: History "separately stores" Boolean law selector, preference and constraint; Alternative, Unconstrained, relationalLaw are the meanings. |
 | AVERAGE_WELFARE_TOTAL_WELFARE_AND_MORALLY_1 | `Ethics.PopulationAggregation.Profile` | structure | ii, retired | 1 | DEF: stipulated population summary (count, mean); TotalRanking and AverageRanking are the compared meanings. |
 | NECESSARY_11 | `Modal.Frame` | structure | ii, retired (slice 2) | 188 | Split first: the box meaning that specs, paraphrases and the schema bridges used is the new sense NECESSARY_17 (`Modal.FrameBox.FrameNecessaryAt`); the four route schema statements and the schema-strictness control link it. The other links are frame vocabulary (worlds and accessibility). |
-| WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1 | `German.Kant.CosmologicalInference.Ontic` | structure | iii | 33 | Resolution names "world-relative candidate existence (DEF-KANT-ONTOLOGICAL-MODEL)" as a sense and flags the live ExistsAt-versus-esse fork; the meaning is the ExistsAt field. Re-point, do not retire. |
-| MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_5 | `Causality.MaximumDefinitionFork.Frame` | structure | iii | 11 | A carrier by its resolution ("bridge vocabulary relating the senses, not a reading"), but its record maxime-ens.json is in a reviewed root-route bundle audit (scripts/bundle_audit.py) and an argument bridges Frame to MAXIME through statement c323e046; retirement needs the audit re-reviewed and that bridge rerouted. Would narrow 11 entries. |
-| POSSIBLE_UNIVERSAL_CAUSATION_ACTUAL_EXERCISE_1 | `German.Kant.CosmologicalInference.Ontic` | structure | iii | 10 | Same Ontic model; its Causes field may be the intended sense of possible causation. |
-| JOINT_CAUSE_VERSUS_MEMBERSHIP_EDGE_EXERCISE_1 | `Causality.JointGroups.Groups` | structure | iii | 8 | A carrier by its DEF ("Groups is a container of contributor and enabling-condition event sets"; its arguments call it the "joint-record dictionary"), but the record has only one other sense (suffices): retiring it would leave a one-sense disambiguation, which truth check rejects, and four arguments declare it in term_senses. The record would have to be dissolved or re-forked, which the retirement governance does not cover. |
-| UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_4 | `Causality.ComposerTemporalDefinitionFork.Frame` | structure | iii | 5 | Frame carries EfficientAt (efficient activity at a time), a candidate reading of efficient cause. |
-| ONTIC_GROUNDING_LOCAL_LAW_SATISFACTION_PREDICTIVE_2 | `Epistemology.UltimateExplanation.Profile` | structure | iii | 4 | Same Profile; the term lists local law satisfaction as a reading. |
-| REASON_CUSTOM_PRACTICAL_RELIANCE_AND_EPISTEMIC_3 | `Modern.Hume.Induction.Verdict` | inductive | iii | 4 | Verdict (entitled, withheld, unsettled): values may be the epistemic readings. |
-| REASON_CUSTOM_PRACTICAL_RELIANCE_AND_EPISTEMIC_4 | `Modern.Hume.Induction.Assessment` | structure | iii | 4 | Same Assessment. |
-| SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY_1 | `Modal.SelectedEffectBridge.OutputProfile` | structure | iii | 4 | DEF reads as a carrier ("act-output overlay"), but argument 0e335f77 routes four sense_bridges (_2.._5 → _1) through it; retirement needs those bridges reworked first. |
-| ONTIC_GROUNDING_LOCAL_LAW_SATISFACTION_PREDICTIVE_6 | `Modern.Hume.Induction.Assessment` | structure | iii | 3 | Assessment records reliance, foundation and verdict: possibly the normative-entitlement reading. |
-| REPORTED_MESSIANIC_EXALTATION_DIVINE_AUTHORITY_3 | `Case.Catholicism.Signature` | structure | iii | 3 | DEF-SKELETON-OPEN-PREDICATES: the meanings are Signature fields; the sense is mis-pointed at the structure (lane B). |
-| DEPENDENCE_SOURCE_AND_WARRANT_ACROSS_REGRESS_1 | `Logic.Regress.Graph` | structure | iii | 2 | Resolution: "Graph dependence records only directed structure", i.e. a structural reading of dependence. |
-| REASON_OR_CAUSE_OF_EXISTENCE_1 | `Explanation.ExistencePSR.Reason` | inductive | iii | 2 | Reason (intrinsic or circumstance) classifies candidate reasons; may be the meaning of "reason". |
-| SHARED_GROUP_RECORD_FOR_FACT_GROUNDS_2 | `Causality.JointGroups.Groups` | structure | iii | 2 | Same container as JOINT_CAUSE_1, but this term names the shared group record itself. |
-| WHY_THIS_COMPLETE_HISTORY_DIAGONAL_RIGID_1 | `Explanation.ActualWorldGap.Case` | structure | iii | 2 | Case defines the rigid total-history fact, one of the readings the term lists. |
-| DEPENDENCE_SOURCE_AND_WARRANT_ACROSS_REGRESS_6 | `Explanation.ExistencePSR.Reason` | inductive | iii | 1 | Same Reason type. |
-| ETERNITY_AND_STABLE_DURATION_5 | `Causality.EternityDefinitionFork.Frame` | structure | iii | 1 | Frame carries an independent primitive Eternal, a candidate meaning of eternity. |
-| FORGIVENESS_AUTHORITY_AS_REPORTED_OR_HISTORICALLY_2 | `Case.Catholicism.Signature` | structure | iii | 1 | As above (Signature fields; lane B). |
-| IF_THE_NORMALLY_NECESSARY_PUBLIC_CONTRIBUTOR_1 | `Modal.CounterpossibleConservativity.State` | inductive | iii | 1 | State distinguishes normal from repair contexts, possibly the counterpossible reading itself. |
-| POWER_IMPLIES_CONCRETE_VERSUS_A_CAPACITY_3 | `Causality.CausalPowerConcreteness.IntendedProfile` | structure | iii | 1 | Profile that builds in the required causal interpretation ("the weaker #1094 contract"): arguably an interpretation, not only a dictionary. |
-| RELATIVE_EXPRESSIVE_MEMBERSHIP_PRAGMATIC_ADOPTION_4 | `Logic.Verificationism.Language` | structure | iii | 1 | Language may carry the ambient-truth reading of the term. |
-| REPEATABLE_FEATURE_ORIGIN_VERSUS_INDIVIDUAL_ACCIDENT_1 | `Causality.AccidentalFeatureOrigin.RoleSchema` | structure | iii | 1 | RoleSchema fixes Feature as a repeatable kind, which is the term's first reading. |
-| SAME_SHIP_1 | `Mereology.TheseusIdentity.Stage` | inductive | iii | 1 | Stage distinguishes occurrence from numerical bearer; may be the reading. |
-| FORM_EQUALITY_EXALTATION_AND_ATTRIBUTION_2 | `Case.Catholicism.Signature` | structure | iii | 0 | As above (Signature fields; lane B). |
-| GROUNDING_COMPLETE_GROUNDS_REASON_PROJECTION_1 | `Explanation.GroundingBaseline.Extension` | structure | iii | 0 | Extension adds independent world-indexed grounds, a candidate meaning of grounding. |
-| I_AM_SPEECH_FORM_CONTEXTUAL_INTERPRETATION_2 | `Case.Catholicism.Signature` | structure | iii | 0 | As above (Signature fields; lane B). |
-| LAW_CONSISTENCY_CONDITIONAL_UNIQUENESS_REPRESENTED_REALIZATION_2 | `Epistemology.UltimateExplanation.Profile` | structure | iii | 0 | Profile is the local law (allowed-successor relation); "local law" readings are listed in the term. |
-| POWER_IMPLIES_CONCRETE_VERSUS_A_CAPACITY_5 | `Causality.CausalPowerConcreteness.EsseIntendedProfile` | structure | iii | 0 | Esse-extended intended profile; same question as _3. |
-| RESPECT_2 | `Causality.NecessarySimplePlurality.Respect` | inductive | iii | 0 | "The respect type of a constructed finite model": carrier-like, but linked by no mixing; nothing to gain. |
+| WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1 | `German.Kant.CosmologicalInference.Ontic` | structure | iii; re-pointed (#2323) | 33 | Resolution names "world-relative candidate existence (DEF-KANT-ONTOLOGICAL-MODEL)" as a sense and flags the live ExistsAt-versus-esse fork; the meaning is the ExistsAt field. Re-point, do not retire. |
+| MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_5 | `Causality.MaximumDefinitionFork.Frame` | structure | iii; retired (#2323) | 11 | A carrier by its resolution ("bridge vocabulary relating the senses, not a reading"), but its record maxime-ens.json is in a reviewed root-route bundle audit (scripts/bundle_audit.py) and an argument bridges Frame to MAXIME through statement c323e046; retirement needs the audit re-reviewed and that bridge rerouted. Would narrow 11 entries. |
+| POSSIBLE_UNIVERSAL_CAUSATION_ACTUAL_EXERCISE_1 | `German.Kant.CosmologicalInference.Ontic` | structure | iii; re-pointed (#2323) | 10 | Same Ontic model; its Causes field may be the intended sense of possible causation. |
+| JOINT_CAUSE_VERSUS_MEMBERSHIP_EDGE_EXERCISE_1 | `Causality.JointGroups.Groups` | structure | iii; blocked (#2323) | 8 | A carrier by its DEF ("Groups is a container of contributor and enabling-condition event sets"; its arguments call it the "joint-record dictionary"), but the record has only one other sense (suffices): retiring it would leave a one-sense disambiguation, which truth check rejects, and four arguments declare it in term_senses. The record would have to be dissolved or re-forked, which the retirement governance does not cover. |
+| UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_4 | `Causality.ComposerTemporalDefinitionFork.Frame` | structure | iii; re-pointed (#2323) | 5 | Frame carries EfficientAt (efficient activity at a time), a candidate reading of efficient cause. |
+| ONTIC_GROUNDING_LOCAL_LAW_SATISFACTION_PREDICTIVE_2 | `Epistemology.UltimateExplanation.Profile` | structure | iii; re-pointed (#2323) | 4 | Same Profile; the term lists local law satisfaction as a reading. |
+| REASON_CUSTOM_PRACTICAL_RELIANCE_AND_EPISTEMIC_3 | `Modern.Hume.Induction.Verdict` | inductive | iii; meaning, kept (#2323) | 4 | Verdict (entitled, withheld, unsettled): values may be the epistemic readings. |
+| REASON_CUSTOM_PRACTICAL_RELIANCE_AND_EPISTEMIC_4 | `Modern.Hume.Induction.Assessment` | structure | iii; re-pointed (#2323) | 4 | Same Assessment. |
+| SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY_1 | `Modal.SelectedEffectBridge.OutputProfile` | structure | iii; retired (#2323) | 4 | DEF reads as a carrier ("act-output overlay"), but argument 0e335f77 routes four sense_bridges (_2.._5 → _1) through it; retirement needs those bridges reworked first. |
+| ONTIC_GROUNDING_LOCAL_LAW_SATISFACTION_PREDICTIVE_6 | `Modern.Hume.Induction.Assessment` | structure | iii; meaning, kept (#2323) | 3 | Assessment records reliance, foundation and verdict: possibly the normative-entitlement reading. |
+| REPORTED_MESSIANIC_EXALTATION_DIVINE_AUTHORITY_3 | `Case.Catholicism.Signature` | structure | iii; re-pointed (#2323) | 3 | DEF-SKELETON-OPEN-PREDICATES: the meanings are Signature fields; the sense is mis-pointed at the structure (lane B). |
+| DEPENDENCE_SOURCE_AND_WARRANT_ACROSS_REGRESS_1 | `Logic.Regress.Graph` | structure | iii; re-pointed (#2323) | 2 | Resolution: "Graph dependence records only directed structure", i.e. a structural reading of dependence. |
+| REASON_OR_CAUSE_OF_EXISTENCE_1 | `Explanation.ExistencePSR.Reason` | inductive | iii; re-pointed (#2323) | 2 | Reason (intrinsic or circumstance) classifies candidate reasons; may be the meaning of "reason". |
+| SHARED_GROUP_RECORD_FOR_FACT_GROUNDS_2 | `Causality.JointGroups.Groups` | structure | iii; re-pointed (#2323) | 2 | Same container as JOINT_CAUSE_1, but this term names the shared group record itself. |
+| WHY_THIS_COMPLETE_HISTORY_DIAGONAL_RIGID_1 | `Explanation.ActualWorldGap.Case` | structure | iii; re-pointed (#2323) | 2 | Case defines the rigid total-history fact, one of the readings the term lists. |
+| DEPENDENCE_SOURCE_AND_WARRANT_ACROSS_REGRESS_6 | `Explanation.ExistencePSR.Reason` | inductive | iii; re-pointed (#2323) | 1 | Same Reason type. |
+| ETERNITY_AND_STABLE_DURATION_5 | `Causality.EternityDefinitionFork.Frame` | structure | iii; retired (#2323) | 1 | Frame carries an independent primitive Eternal, a candidate meaning of eternity. |
+| FORGIVENESS_AUTHORITY_AS_REPORTED_OR_HISTORICALLY_2 | `Case.Catholicism.Signature` | structure | iii; re-pointed (#2323) | 1 | As above (Signature fields; lane B). |
+| IF_THE_NORMALLY_NECESSARY_PUBLIC_CONTRIBUTOR_1 | `Modal.CounterpossibleConservativity.State` | inductive | iii; meaning, kept (#2323) | 1 | State distinguishes normal from repair contexts, possibly the counterpossible reading itself. |
+| POWER_IMPLIES_CONCRETE_VERSUS_A_CAPACITY_3 | `Causality.CausalPowerConcreteness.IntendedProfile` | structure | iii; meaning, kept (#2323) | 1 | Profile that builds in the required causal interpretation ("the weaker #1094 contract"): arguably an interpretation, not only a dictionary. |
+| RELATIVE_EXPRESSIVE_MEMBERSHIP_PRAGMATIC_ADOPTION_4 | `Logic.Verificationism.Language` | structure | iii; re-pointed (#2323) | 1 | Language may carry the ambient-truth reading of the term. |
+| REPEATABLE_FEATURE_ORIGIN_VERSUS_INDIVIDUAL_ACCIDENT_1 | `Causality.AccidentalFeatureOrigin.RoleSchema` | structure | iii; meaning, kept (#2323) | 1 | RoleSchema fixes Feature as a repeatable kind, which is the term's first reading. |
+| SAME_SHIP_1 | `Mereology.TheseusIdentity.Stage` | inductive | iii; meaning, kept (#2323) | 1 | Stage distinguishes occurrence from numerical bearer; may be the reading. |
+| FORM_EQUALITY_EXALTATION_AND_ATTRIBUTION_2 | `Case.Catholicism.Signature` | structure | iii; meaning, kept (#2323) | 0 | As above (Signature fields; lane B). |
+| GROUNDING_COMPLETE_GROUNDS_REASON_PROJECTION_1 | `Explanation.GroundingBaseline.Extension` | structure | iii; re-pointed (#2323) | 0 | Extension adds independent world-indexed grounds, a candidate meaning of grounding. |
+| I_AM_SPEECH_FORM_CONTEXTUAL_INTERPRETATION_2 | `Case.Catholicism.Signature` | structure | iii; re-pointed (#2323) | 0 | As above (Signature fields; lane B). |
+| LAW_CONSISTENCY_CONDITIONAL_UNIQUENESS_REPRESENTED_REALIZATION_2 | `Epistemology.UltimateExplanation.Profile` | structure | iii; meaning, kept (#2323) | 0 | Profile is the local law (allowed-successor relation); "local law" readings are listed in the term. |
+| POWER_IMPLIES_CONCRETE_VERSUS_A_CAPACITY_5 | `Causality.CausalPowerConcreteness.EsseIntendedProfile` | structure | iii; meaning, kept (#2323) | 0 | Esse-extended intended profile; same question as _3. |
+| RESPECT_2 | `Causality.NecessarySimplePlurality.Respect` | inductive | iii; meaning, kept (#2323) | 0 | "The respect type of a constructed finite model": carrier-like, but linked by no mixing; nothing to gain. |
 | INTRINSIC_PRODUCTIVE_CONTRIBUTION_VERSUS_SOURCE_BACKED_1 | `Causality.DerivativeJointPower.Supply` | inductive, Prop | i | 51 | Prop-valued inductive (type_former false): a predicate, a meaning by #2242's rule. |
 | POTENCY_CAPACITY_AND_POWER_ACROSS_ADOPTED_2 | `Latin.Aquinas.SummaTheologiae.MotionModel` | structure | i | 25 | DEF-INDEPENDENT-POTENCY, "independently supplied potency predicate", contrasted with adopted POTENCY_1 in the resolution (field InPotency). |
 | SEPARATION_1 | `Greek.Plato.Forms.Vocabulary` | structure | i | 17 | Meaning carried by a field: the DEF defines the field predicate (Independent), so the sense is a meaning mis-pointed at the structure; re-point to the projection, do not retire. |
@@ -176,10 +176,152 @@ Before, the carrier's allowlist entries were the only marker that these argument
 
 The allowlist shrinks by 127 sense items (54 entries removed outright, 17 narrowed; 821 arguments remain listed, from 861). 40 of those items (NECESSARY, NONNECESSARY_VERSUS_CONTINGENT_ROOT, WELL_FOUNDEDNESS_AND_ANTI_BRUTE_ROOT, WELL_FOUNDEDNESS_OF_THE_SELECTED_RELATION, NECESSITY_OF_ONE_INDIVIDUAL_VERSUS_NECESSARY, INTRINSIC_PRODUCTIVE_CONTRIBUTION_VERSUS_SOURCE_BACKED) were already removable at the base, after #2244's inclusions; the other 87 are cleared by these retirements.
 
+## Slice 3 (#2323): outcomes for the (iii) rows
+
+Each row was read again against its definition, its disambiguation's resolution, the Lean declaration and the statements and argument records that use it. The outcome is one of four:
+
+- **Re-pointed.** The sense is a meaning, but the Type-valued declaration was too wide. A declaration-only re-point (#2292 rule; [decision](../decisions/2026-11-29-01-misregistered-senses.md)) gives the sense the field or predicate that carries the meaning. The id, label, `definition_id` and definition text stay. The definition's own `lean_declaration` stays the structure, which bundles the vocabulary. The definition note and the resolution each gained one sentence citing #2323.
+- **Retired.** The sense is the frame or overlay that other senses are stated over. It is retired as `not_a_meaning` with reference #2323.
+- **Kept.** The Type-valued declaration is the meaning, or no single field carries it. No record changed.
+- **Blocked.** The sense is a carrier, but retiring it needs a prerequisite that this slice did not do.
+
+| Sense | Outcome | New declaration or reason |
+| --- | --- | --- |
+| WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1 | re-pointed | `German.Kant.CosmologicalInference.Ontic.ExistsAt`. The resolution names world-relative candidate existence as the sense; Ontic also carries the frame and Causes. |
+| POSSIBLE_UNIVERSAL_CAUSATION_ACTUAL_EXERCISE_1 | re-pointed | `Ontic.Causes`, the supplied actual causal edge that PossibleCauseAt (_2) selects at an accessible world. |
+| UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_4 | re-pointed | `Causality.ComposerTemporalDefinitionFork.Temporal`, the existential-time efficient relation (activity at some admitted time). Sense 4 is neither the Frame profile (which also bundles Unites, the selected-time Current reading and the uncalibrated Attributed primitive) nor the calibration claim `TemporalDefinition`, which stays OPEN. After review, the resolution and the definition note say so. |
+| ONTIC_GROUNDING_LOCAL_LAW_SATISFACTION_PREDICTIVE_2 | re-pointed | `Epistemology.UltimateExplanation.Follows`. Local law satisfaction is a trace following the profile; Profile is only the supplied rule. |
+| REASON_CUSTOM_PRACTICAL_RELIANCE_AND_EPISTEMIC_4 | re-pointed | `Modern.Hume.Induction.Assessment.relies`. Practical reliance; the record also holds the foundation and the verdict (_3). |
+| REPORTED_MESSIANIC_EXALTATION_DIVINE_AUTHORITY_3 | re-pointed (lane B) | `Case.Catholicism.Signature.ClaimedDivineAuthority`, one of the fields DEF-SKELETON-OPEN-PREDICATES lists. |
+| FORGIVENESS_AUTHORITY_AS_REPORTED_OR_HISTORICALLY_2 | re-pointed (lane B) | `Signature.ClaimedDivineAuthority`, as above. |
+| I_AM_SPEECH_FORM_CONTEXTUAL_INTERPRETATION_2 | re-pointed (lane B) | `Signature.ClaimedDivineAuthority`, as above. |
+| DEPENDENCE_SOURCE_AND_WARRANT_ACROSS_REGRESS_1 | re-pointed | `Logic.Regress.Graph.edge`. "Graph dependence records only directed structure": the edge is that structure. |
+| DEPENDENCE_SOURCE_AND_WARRANT_ACROSS_REGRESS_6 | re-pointed | `Explanation.ExistencePSR.Model.explains`. Reason/existence-fact explanation is the explains relation; the `Reason` inductive only classifies candidate reasons (intrinsic or circumstance). |
+| REASON_OR_CAUSE_OF_EXISTENCE_1 | re-pointed | `ExistencePSR.Model.explains`, as above. |
+| SHARED_GROUP_RECORD_FOR_FACT_GROUNDS_2 | re-pointed | `Causality.JointGroups.Exercise`. The causal-exercise use of the shared record. Sense _1's `AutonomousFullGround` reuses the bare `Groups` as well, so `Groups` did not tell the two uses apart. |
+| WHY_THIS_COMPLETE_HISTORY_DIAGONAL_RIGID_1 | re-pointed | `Explanation.ActualWorldGap.Case.total`, the rigid total-history fact. |
+| RELATIVE_EXPRESSIVE_MEMBERSHIP_PRAGMATIC_ADOPTION_4 | re-pointed | `Logic.Verificationism.Language.holds`, ambient truth in the metalanguage. Object-language evaluation stays _3. |
+| GROUNDING_COMPLETE_GROUNDS_REASON_PROJECTION_1 | re-pointed | `Explanation.GroundingBaseline.Extension.grounds`. Extension also carries the Ontic frame and efficient causes, which are a different interpretation. |
+| MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_5 | retired | `MaximumDefinitionFork.Frame` is the calibration profile the resolution calls "bridge vocabulary relating the senses, not a reading". Its primitive Maxime ranges over the readings (MaximalDefinition, GreatestDefinition, StrictDefinition), and the remainder control shows it may match none. |
+| ETERNITY_AND_STABLE_DURATION_5 | retired | `EternityDefinitionFork.Frame` is the calibration frame of sense _1's primitive Eternal (module doc: "Analyst calibrations of the root's independent primitive Eternal predicate"). |
+| SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY_1 | retired | `SelectedEffectBridge.OutputProfile` is an overlay of an Ontic with one selected source and two stipulated assignments. The meanings are the predicates stated over it (LocallyDeterministic, SameActEverywhere, StableActOutput, RealizedOutputs). |
+| REASON_CUSTOM_PRACTICAL_RELIANCE_AND_EPISTEMIC_3 | kept | `Verdict` (entitled, withheld, unsettled) is the entitlement classification itself. No narrower declaration carries it, and a re-point would change no reach. |
+| ONTIC_GROUNDING_LOCAL_LAW_SATISFACTION_PREDICTIVE_6 | kept | A meaning (normative entitlement) that the `Assessment` record carries. It is open whether its field is `verdict` or `relies` together with `reasonFounded`, so no re-point was made. |
+| IF_THE_NORMALLY_NECESSARY_PUBLIC_CONTRIBUTOR_1 | kept | `CounterpossibleConservativity.State` (normal or repair) is the context distinction the counterpossible reading turns on. |
+| POWER_IMPLIES_CONCRETE_VERSUS_A_CAPACITY_3 | kept | `IntendedProfile` is an interpretation contract (the weaker #1094 contract). The resolution contrasts it with the esse-extended profile _5 and the frame. |
+| POWER_IMPLIES_CONCRETE_VERSUS_A_CAPACITY_5 | kept | `EsseIntendedProfile`: the esse-extended contract, contrasted with _3. |
+| REPEATABLE_FEATURE_ORIGIN_VERSUS_INDIVIDUAL_ACCIDENT_1 | kept | `RoleSchema` fixes Feature as a repeatable kind, which is the term's first reading ("Feature means a repeatable qualitative kind"). The meaning lies in the sort, not one field. No allowlist entries. |
+| SAME_SHIP_1 | kept | The meaning is identity of the numerical bearer as against occurrence (`Stage`). Blocker for a re-point: no declaration states bearer equality by itself; Gradual, Material and Distinct state it inline. |
+| RESPECT_2 | kept | Its definition records it as the contrasting sense to the intended respect carrier RESPECT_1: a finite model's respect type, never read as a claim about real respects. The contrast is the meaning. It has no linking statements. |
+| LAW_CONSISTENCY_CONDITIONAL_UNIQUENESS_REPRESENTED_REALIZATION_2 | kept | Shares DEF `58d12f26` with ONTIC_2. The resolution reads it both as consistency (`Follows`) and as conditional uniqueness (`Deterministic`), so no single declaration was chosen. No allowlist entries. |
+| FORM_EQUALITY_EXALTATION_AND_ATTRIBUTION_2 | kept (lane B) | Blocker for a re-point: the resolution names both "actual self-claims" and "actual divine identity", so it is open which Signature field is meant. No allowlist entries. |
+| JOINT_CAUSE_VERSUS_MEMBERSHIP_EDGE_EXERCISE_1 | blocked | A carrier by its definition. Retirement would leave a one-sense disambiguation, and four arguments name it in `term_senses` (ee32f7af, af279ff2, 32183197, 931b4287). The prerequisite is to register the record's further meanings (the membership edge in `Groups`, actual exercise `Exercise.exercised`) as their own definitions and senses, or to dissolve the record. |
+
+**Independent semantic challenge** of PR #2413 at head 01888e386 (2026-12-09): REPAIR, no P1. It verified the re-points, the three retirements, the rerouted bridges (a valid #1558 premise-internal set for SAME_ACT), the three neutral markers and the kept and blocked rows. Its P2 and P3 findings were repaired:
+- UNITING_4 wording;
+- relating lemmas;
+- marker and mixing counts;
+- follow-ups.
+
+The re-challenge at f5115ba19 returned ACCEPT, with no P1 or P2. It checked that the module compiles and that the lemmas say what the prose claims. Axioms: none for most lemmas; `Quot.sound` for `follows_unique_of_deterministic`; `propext` and `Quot.sound` for `groups_underdetermine_exercise`. None of them is a result. Its three P3 wording fixes are applied:
+- the UNITING_4 fork sentence;
+- the scope of `groups_underdetermine_exercise`;
+- the PR body's claim-vs-type line.
+
+**Prerequisites done.**
+- Argument 87f32a9c: the sense bridge MAXIMAL_5→_4 through `MoreInBeingTracksDegree` (c323e046) is dropped. That premise relates MoreIn to represented degree, so the passage it supports is maximal (_6) to greatest-degree (_4), which the argument already declares through its conclusion bridge. Its spec `specs/term-sense-forks-3.toml` is updated to match.
+- Argument 0e335f77: its four premise-internal bridges X→SAME_ACT_1 through the certificate 1822b59d are now three bridges _2→_4, _3→_4 and _5→_4 through the same premise. _4 is StableActOutput, the conjunct the argument uses. Its spec `specs/nar-grafts.toml` is updated to match.
+- The bundle audits that pin `maxime-ens.json` and `skeleton-open-predicates.json` are re-pinned, with a re-review sentence appended to each finding.
+
+**Neutral markers (consequential: they clear a base allowlist entry).** After SHARED_GROUP_2 moved to `Exercise`, the untagged `autonomous` binder kept the _2 link used, through #2352's explicit-binder rule. Before the re-point, the inclusion `AutonomousFullGround ⊑ Groups` had set it aside.
+
+`mixed-fact-ground-vs-causal-record.json` now marks `autonomous` neutral in three declarations. The binder classifies facts as autonomous. Every current filling is a theorem variable, `mixedAutonomous`, or `autonomous := f = other ()`, and none states either use of the record. Per `truth senses ratchet --base 5ad3e71ba --json`, the three markers clear the following SHARED_GROUP_1/_2 mixing:
+
+| Declaration | Clears |
+| --- | --- |
+| `ExistenceIngredient.AutonomousFullGround` | 1c202ab4, 6558769c (AUTONOMOUS-GROUND-NECESSARY-BEING) and cf7d1a04, which is allowlisted at the base |
+| `ExistenceIngredient.AutonomousExistenceIngredient` | cf7d1a04 |
+| `AutonomousGroundNecessity.AutonomousFactsNecessaryAt` | nothing at this head |
+
+The independent challenge accepted all three: every filling is a fact-autonomy classifier, and the markers hide nothing.
+
+**Mixing.** `truth senses ratchet --base 5ad3e71ba` lists:
+- the 3 retirements, with the arguments each would mix if active:
+  - ETERNITY_5: 99d3480d.
+  - MAXIMAL_5: 72b49ae6, 87f32a9c, 9277c8cb, 963f8e06, 9846490f, 99175796, b9a89aa5, c70736c4, f35f4105, f74369e3.
+  - SAME_ACT_1: 0e335f77, 42ae4ae2, 8bd1f7cb, ba0149c2.
+- the 15 re-points, with the arguments whose mixing each removes:
+  - REASON_CUSTOM_4: 6a48955d.
+  - WORLD_RELATIVE_1: 8f822ee4, c8601f6e.
+  - SHARED_GROUP_2: 40f8187f and cf7d1a04.
+  - ONTIC_2: 26132ce6, 40ec5f77, 830e85d8.
+  - UNITING_4: 0f804637, fcb4b871.
+  - the other re-points: none.
+- the 3 neutral markers.
+
+The allowlist loses 23 entries or items (15 whole entries, 8 narrowed), and gains none. cf7d1a04, allowlisted at the base, is among the whole entries removed.
+
+**Residue.** These statements link a re-pointed sense's definition and disambiguation, but their type does not reach the new declaration (`corpus/sense-inclusions.json`). Each still counts as a use of the sense only where #2352's binder rule applies; none was relinked here.
+- DEPENDENCE_1: 0391e4d0, 469b92a8, 654eead1, 2bc46588, 95fb2244, da3facd6, c638c6f7, 913dbfbc, c0f4a346, 441504f9.
+- UNITING_4: 92f8f0c4, d15ded6f, 1ad18c70.
+- REASON_CUSTOM_4: ce5a4969, 64e90f35, f2b6e95f, dc6f1fd9, 5ac01ada, 7a397053, f273e256. e519065f has no Lean declaration; it is also residue for ONTIC_2.
+- SHARED_GROUP_2: 9e43b06d, 809d95fb, 8edb1aa2, 996d8cb2.
+- REASON_OR_CAUSE_1: 0879cb85.
+- POSSIBLE_1: 3a36ca3e.
+- GROUNDING_1: c331d37f.
+
+Follow-up: relink each residue statement to the sense its type does reach, or record why the link stays.
+
+**Field-level contrasts and split definitions.**
+- Retiring ETERNITY_5 leaves the contrast between `EternityDefinitionFork.Frame.Eternal` and `.EndlessLife` (endless successive life) inside the frame without a registered sense. The same holds for MAXIMAL_5's calibrations: they relate senses _6, _4 and strict supremacy through the primitive Maxime.
+- Several definitions now carry senses that point at different declarations of one structure:
+  - `beb654a7` (Ontic): ExistsAt and Causes.
+  - `58d12f26` (Profile): Follows, and Profile for LAW_2.
+  - `72c8b5b3` (Assessment): relies, and Assessment for ONTIC_6.
+  - `ff8bf1d7` (Groups): Exercise, and Groups for JOINT_CAUSE_1.
+  - `ac767549` (Signature): ClaimedDivineAuthority, and Signature for FORM_EQUALITY_2.
+  - `cb0b59e9` (Language): holds, and Language for MEANINGFUL_3.
+
+  Splitting such a definition into per-field records is a separate correction.
+
+**Relating lemmas.** The re-point rule asks for Lean lemmas relating the new declaration to the old one and to the senses it was confused with. Following the NECESSARY_17 precedent, `TruthCore.Causality.CarrierRepointLinks` states them where the new declaration is not a bare field projection of the old structure. Nothing in it is registered as a result.
+
+- **`Temporal` (UNITING_4)** is a definition over `Frame`.
+  - `temporal_iff` unfolds it.
+  - `current_temporal`: the selected-time `Current` implies it.
+  - `temporal_not_current`: a past-only frame shows the converse can fail. The converse is the separate commitment `GlobalPersistence`, from which the frozen result `PersistenceStrength` derives `UniterPersistence`.
+  - `temporalDefinition_iff`: the OPEN calibration `TemporalDefinition` is a claim about `Attributed`.
+- **`Follows` (ONTIC_2)** is a predicate over `Profile`.
+  - `follows_iff` unfolds it.
+  - `follows_unique_of_deterministic`: under the conditional-uniqueness reading `Deterministic` (named by the shared definition, LAW_2), at most one trace follows a profile.
+- **`JointGroups.Exercise` (SHARED_GROUP_2)** is a separate structure that contains a `Groups` record as its field `groups`; it is not a field of `Groups`.
+  - `exercise_jointlySufficient_iff`: joint sufficiency is stated through the record's members and effect.
+  - `groups_underdetermine_exercise`: the `Groups` record does not fix the exercise content. Scenario occurrence varies independently of the record, so two exercises over one record differ in joint sufficiency.
+  - A separate reason for the re-point, which the lemma does not show: sense 1's `AutonomousFullGround` is also stated over `Groups`, so the bare record did not distinguish the two uses.
+- **`ExistencePSR.Model.explains` (DEPENDENCE_6, REASON_OR_CAUSE_1)** is a field of `Model`, not of the old declaration `Reason`. Its type relates `Reason` tokens to existence facts at a world.
+  - `explains_free_over_ontic`: the ontology, including `Ontic.Causes`, which the cause sense REASON_OR_CAUSE_2 is stated with, leaves `explains` unconstrained as a structure. `Sound` constrains it only through `ExistsAt`.
+  - The existing certified case of `psr-explanation-cause.json` already separates the two senses.
+
+**Pure projections.** These re-points get no separate lemma:
+- `Ontic.ExistsAt`, `Ontic.Causes`
+- `Assessment.relies`
+- `Graph.edge`
+- `Case.total`
+- `Language.holds`
+- `Extension.grounds`
+- `Signature.ClaimedDivineAuthority`
+
+The projection's type is the relation to the old structure, and no non-vacuous lemma relating them exists. For `Assessment.relies` the relation to the confused entitlement sense _3 is the OPEN bridge `RelianceRequiresEntitlement`, which no lemma may assert. Whether the rule needs more for pure projections is the policy question #2414.
+
 ## Next candidates
 
 - **NECESSARY_11** (`Modal.Frame`): done in slice 2 (2026-11-29). The frame box became NECESSARY_17 (`TruthCore.Modal.FrameBox.FrameNecessaryAt`, with `Iff.rfl` links to `Holds`'s box clause, Kant `NecessaryAt` and the T schema premise), the schema bridges were relabelled 11→17, the carrier co-mention bridges 11→2 were dropped, and NECESSARY_11 was retired as `not_a_meaning`. Open: 53 further statements whose Lean bodies use the box, the diamond or possibility over a frame (a text heuristic, with false positives) (modal research laws, `NecessaryIfExistent`, subtraction possibility statements) and still link only the frame vocabulary; linking them to NECESSARY_17 needs a per-argument check for new mixing.
-- **JOINT_CAUSE_VERSUS_MEMBERSHIP_EDGE_EXERCISE_1** (8 entries) is a carrier, but its record has one other sense, so retirement would leave a one-sense disambiguation; the record needs dissolving or a real second meaning first.
-- **MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_5** needs the root-route bundle audit re-reviewed and one bridge rerouted.
-- **SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY_1** needs argument 0e335f77's four bridges rerouted between the remaining senses first.
-- The field-carried meanings (Plato `Forms.Vocabulary`, `ParticipationChallenges`, `MotionModel`, `TruthSemantics`, the case `Signature` predicates, the Kant `Ontic` model) should be re-pointed to their projections; that is a separate correction, not a retirement.
+- **JOINT_CAUSE_VERSUS_MEMBERSHIP_EDGE_EXERCISE_1** (8 entries) is still blocked (slice 3). It is a carrier, but its record has one other sense, so retirement would leave a one-sense disambiguation. The record needs dissolving, or its membership-edge and exercise meanings registered, first.
+- **MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_5** and **SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY_1**: done in slice 3 (#2323).
+- **Slice 3 residue** (#2323):
+  - Relink the residue statements listed above.
+  - Re-point SAME_SHIP_1 once a bearer-equality declaration exists. Re-point FORM_EQUALITY_2, LAW_CONSISTENCY_2 and ONTIC_6 once their field is settled.
+  - Split the structure-versus-field definitions, DEF-HUME-INDUCTION-PRACTICE (`72c8b5b3`) among them, per the decision entry.
+- **ETERNITY_5 / EndlessLife** (#2323): if a root-route argument ever uses `EndlessDefinition`, register `EternityDefinitionFork.Frame.EndlessLife` as a declared surrogate sense of ETERNITY_AND_STABLE_DURATION, so the Eternal-versus-EndlessLife contrast is checked.
+- **MAXIMAL_5 / Maxime** (#2323): the calibrations MaximalDefinition, GreatestDefinition and StrictDefinition relate the primitive `Maxime` to senses _6, _4 and strict supremacy. Register `Maxime` as a sense only if an argument states the superlative through the primitive itself rather than through a calibration.
+- The field-carried meanings (Plato `Forms.Vocabulary`, `ParticipationChallenges`, `MotionModel`, `TruthSemantics`) should be re-pointed to their projections; that is a separate correction, not a retirement. The case `Signature` and Kant `Ontic` rows of the (iii) class were re-pointed in slice 3.

@@ -1,0 +1,15 @@
+{
+  "id": "b7886e6e-eacf-4b48-9946-de21da8db3f4",
+  "label": "4 schema of the NECESSARY_17 box makes NECESSARY_2 NECESSARY_17-ly NECESSARY_2",
+  "paraphrase": "Unattributed conditional law about an arbitrary ontic frame o: if the 4 schema 'necessarily p implies necessarily necessarily p' of the frame box (NECESSARY_17, convergence formula 0 1 2 0) is valid on o's frame, then whatever individual is NECESSARY_2 at a world w is NECESSARY_2 at every world accessible from w: the proposition that it is NECESSARY_2 is NECESSARY_17 at w. The consequent is the schema's instance at the existence of one fixed individual. It asserts neither the schema nor the law of any frame.",
+  "lean_declaration": "TruthCore.Modal.FrameBox.FourSchemaGivesNecessaryAt4",
+  "definition_ids": [
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "36e7c64a-de89-5871-915e-e06117844a9c"
+  ],
+  "disambiguation_ids": [
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e"
+  ]
+}

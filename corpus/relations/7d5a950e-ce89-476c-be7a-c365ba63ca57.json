@@ -1,0 +1,10 @@
+{
+  "id": "7d5a950e-ce89-476c-be7a-c365ba63ca57",
+  "label": "Test of the schema bridge by the 5 schema relation of NECESSARY_17 and NECESSARY_2",
+  "subject_kind": "argument",
+  "subject_id": "8437e127-b9b4-4963-988c-fbb8848046e2",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "6f474aba-fda0-57fa-8330-6246de589f63",
+  "note": "Diagnostic of the 5 schema premise, declared as the NECESSARY_17 -> NECESSARY_2 sense bridge of MODAL-FORK-S5 to satisfy the one-sense rule (no step passes between the senses; it does not meet the weaker form's first clause, #2408): verifies, premise-free, the relation it yields between the two senses. It does not test the premise's truth."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "707c29fb-cc39-41b3-b23f-5286a257d93f",
+  "label": "5 schema relation of NECESSARY_17 and NECESSARY_2, checked (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "078a0519-4fd6-44f0-a55c-f4b7d5153aaa",
+  "rule": "Instantiation of the schema's one-atom valuation with the absence of the fixed individual (FrameBox.necessaryAt_5_of_ontic5SchemaValid)",
+  "meaning": "Premise-free derivation of the relation between the two senses under the 5 schema premise (STMT-ONTIC-5-SCHEMA), which the sense fork declares as a NECESSARY_17 -> NECESSARY_2 sense bridge with no passage between the senses (#2408): if x is NECESSARY_2 at a world v accessible from w and absent at a world u accessible from w, the schema at the valuation 'x is absent' gives a world accessible from v where x is absent, against NECESSARY_2 at v. No excluded middle; the conclusion is double-negated. The conclusion names both sense declarations and is declared as its own conclusion bridge. Non-trivial: the 5 law (the relation's consequent) fails on the fork of the control, so it is not derivable without the schema antecedent (#1376); the relation itself is premise-free.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
