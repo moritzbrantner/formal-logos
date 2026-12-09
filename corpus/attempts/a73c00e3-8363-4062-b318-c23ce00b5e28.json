@@ -1,6 +1,6 @@
 {
  "id": "a73c00e3-8363-4062-b318-c23ce00b5e28",
- "label": "POTENCY link triage: rivals, negations, analyses and readings on free potency binders read in POTENCY_2",
+ "label": "POTENCY link triage: rivals, negations, analyses and readings on free potency binders in POTENCY_2",
  "date": "2026-12-03",
  "statement_ids": [
   "3ea60632-887d-53ff-88a3-b92596d15b8d",
@@ -65,8 +65,7 @@
    "provider": "anthropic",
    "model": "claude-opus-5-5",
    "effort": "high",
-   "date": "2026-12-09",
-   "pr": "PR-pending"
+   "date": "2026-12-09"
   }
  ]
 }
