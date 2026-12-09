@@ -680,6 +680,129 @@ fn the_scout_report_lists_findings_left_in_the_unchanged_fields_of_edited_record
     );
 }
 
+const D5: &str = "66666666-6666-4666-8666-666666666666";
+
+/// The `cause` entry (fixture entry 3) with these definitions and a note.
+fn cause_entry(root: &Path, definitions: &[&str], note: Option<&str>) {
+    let mut fields = json!({"lemma": "cause", "class": "technical", "definition_ids": definitions, "disambiguation_ids": [X]});
+    if let Some(note) = note {
+        fields["note"] = json!(note);
+    }
+    entry(root, 3, fields);
+}
+
+#[test]
+fn widening_a_shared_entry_reports_what_it_clears_and_fails_unreviewed() {
+    let fx = fixture("widen");
+    changed_scope(&fx.0, true);
+    // D5 bundles existence with causal dependence; 22 statements link it
+    // for some other word and say "cause" unlinked.
+    write(
+        &fx.0,
+        &format!("corpus/definitions/{D5}.json"),
+        json!({"id": D5, "label": "existence and causal dependence", "term": "existence and causal dependence", "definition": "That by which.", "basis": "stipulative", "note": "Fixture."}),
+    );
+    for n in 0..22 {
+        statement(&fx.0, &format!("u{n:02}"), "The cause is prior.", &[D5]);
+    }
+    let base = base_hashes(&fx.0);
+    let base_lexicon = load(&fx.0).unwrap().unwrap().lexicon;
+    let changes = |root: &Path| {
+        let loaded = load(root).unwrap().unwrap();
+        let mut gate = gate_now(root, &base);
+        gate.sense_changes = sense_changes(&loaded, &base_lexicon, &base);
+        gate
+    };
+    // Unchanged lexicon: nothing to report.
+    assert!(changes(&fx.0).sense_changes.is_empty());
+    // Adding D5 to `cause` silently clears all 22 findings, 21 of them in
+    // fields the change does not touch (u00 is rewritten): it fails.
+    cause_entry(&fx.0, &[D1, D2, D5], None);
+    statement(&fx.0, "u00", "The cause is prior; prior.", &[D5]);
+    let gate = changes(&fx.0);
+    let [change] = gate.sense_changes.as_slice() else {
+        panic!("{:?}", gate.sense_changes)
+    };
+    assert_eq!(
+        (
+            change.cleared,
+            change.cleared_unchanged,
+            change.added_findings,
+            change.examples.len()
+        ),
+        (22, 21, 0, 5)
+    );
+    assert_eq!(change.added, ["existence and causal dependence [66666666]"]);
+    assert!(change.removed.is_empty() && change.failed());
+    assert!(gate.violations.is_empty() && gate.failed());
+    let text = gate.format("BASE");
+    assert!(
+        text.contains("error: lexicon: corpus/lexicon/00000003-0000-4000-8000-000000000000.json: entry 'cause' [00000003]: an added sense clears unlinked-sense findings in 21 prose fields unchanged since BASE (more than 20) with no recorded review")
+            && text.contains("record \"sense review: 21 unchanged fields\" in the entry's note"),
+        "{text}"
+    );
+    assert!(
+        text.contains("review: lexicon: corpus/lexicon/00000003-0000-4000-8000-000000000000.json: entry 'cause' [00000003]: senses added: existence and causal dependence [66666666]; removed: none; this change alone clears the unlinked-sense finding for 'cause' in 22 fields (21 unchanged since BASE) and adds it in 0; e.g. corpus/statements/u01.json: paraphrase"),
+        "{text}"
+    );
+    // A note with another count does not count as reviewed; the exact count
+    // does, and the review line stays.
+    cause_entry(
+        &fx.0,
+        &[D1, D2, D5],
+        Some("Fixture; sense review: 20 unchanged fields."),
+    );
+    assert!(changes(&fx.0).failed());
+    cause_entry(
+        &fx.0,
+        &[D1, D2, D5],
+        Some("Fixture; sense review: 21 unchanged fields."),
+    );
+    let reviewed = changes(&fx.0);
+    assert!(!reviewed.failed(), "{}", reviewed.format("BASE"));
+    assert!(
+        reviewed
+            .format("BASE")
+            .contains("the note records \"sense review: 21 unchanged fields\"")
+    );
+    // At or below the threshold the change is reported, not failed.
+    for n in 2..22 {
+        statement(
+            &fx.0,
+            &format!("u{n:02}"),
+            "The cause is prior; prior.",
+            &[D5],
+        );
+    }
+    cause_entry(&fx.0, &[D1, D2, D5], None);
+    let small = changes(&fx.0);
+    assert_eq!(small.sense_changes[0].cleared_unchanged, 1);
+    assert!(!small.failed() && small.format("BASE").contains("review: lexicon: "));
+    // Removing a sense reports the findings it adds and never fails.
+    let fx = fixture("narrow");
+    changed_scope(&fx.0, true);
+    statement(&fx.0, "s1", "The cause is prior.", &[D2]);
+    let base = base_hashes(&fx.0);
+    let base_lexicon = load(&fx.0).unwrap().unwrap().lexicon;
+    // `cause` drops D2 and the disambiguation, and takes D5.
+    write(
+        &fx.0,
+        &format!("{DIRECTORY}/00000003-0000-4000-8000-000000000000.json"),
+        json!({"id": "00000003-0000-4000-8000-000000000000", "label": "cause (technical)", "lemma": "cause", "class": "technical", "definition_ids": [D1, D5]}),
+    );
+    write(
+        &fx.0,
+        &format!("corpus/definitions/{D5}.json"),
+        json!({"id": D5, "label": "cause (formal)", "term": "cause (formal)", "definition": "That by which.", "basis": "stipulative", "note": "Fixture."}),
+    );
+    let loaded = load(&fx.0).unwrap().unwrap();
+    let [change] = sense_changes(&loaded, &base_lexicon, &base)
+        .try_into()
+        .unwrap();
+    assert_eq!((change.cleared, change.added_findings), (0, 1));
+    assert!(!change.failed() && change.removed.len() == 2, "{change:?}");
+}
+
 fn record(root: &Path, kind: &str, id: &str, fields: Value) {
     let mut fields = fields.as_object().unwrap().clone();
     fields.insert("id".into(), json!(id));

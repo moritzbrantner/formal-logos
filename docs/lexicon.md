@@ -369,6 +369,43 @@ The other half refines the backlog bit by bit:
   `truth lexicon allowlist --write` drops it from the allowlist.
 - **Exempt:** purely mechanical edits (generated-file regeneration, bulk
   link backfills, renames).
+- **No gate-passing that hides meaning.** Two rewrites pass the gate while
+  losing what rule 2 protects; both are forbidden:
+  - *Adding a sense to a shared entry.* Rule 2 accepts any linked sense of
+    the entry, so a sense added to `cause` makes every record that links it
+    (for any word) pass for *cause*, whatever its prose means. In the #2399
+    challenge one bundled definition (existence and causal dependence)
+    added to `cause` and `causal` cleared 395 findings in 316 unrelated
+    fields. Link the sense the prose uses on the record itself, or name the
+    formal relation (a code span such as `` `Causes` ``).
+  - *An ordinary synonym the entry excludes.* A word that traces only to an
+    ordinary entry whose `technical_separation` excludes the use (*existing*
+    for "exists at a world", #2423 challenge) hides the technical word.
+    Restore the technical word and link its sense.
+
+  Gate-passing rewrites made after an independent semantic challenge get
+  their own short delta review.
+- **Entry sense changes are counted.** For every lexicon entry whose sense
+  list (its definitions, disambiguations and their sense definitions)
+  differs from the base entry with the same id, `truth lexicon check --base`
+  rescans the fields that use the word with the base entry's senses and
+  prints one `review: lexicon:` line: the senses added and removed, how
+  many fields' unlinked-sense findings for the word the change alone clears
+  (how many of them unchanged since the base) and adds, and up to five
+  example fields. JSON: `sense_changes`. Copy each such line into the PR
+  body.
+  - The gate **fails** (while `strict` is set) when the change clears
+    findings in more than 20 unchanged fields (`SENSE_REVIEW_THRESHOLD`)
+    and the entry's `note` does not contain the exact marker the error line
+    prints, `sense review: N unchanged fields`. Write it only after reading
+    those uses (`truth lexicon show WORD`) and judging that each means an
+    added sense; otherwise link senses on the records instead. A merge that
+    changes N makes the gate print the new count; update the note.
+  - The derived-word rule (an inflection or noun lists its base word's
+    senses) is a legitimate widening; it is counted and reviewed the same
+    way.
+  - New entries are not counted here; their uses are judged by the review
+    of the entry (rules above).
 - **Deliberate cleanup** takes records on root paths first
   (`truth frontier --reaching-root`) and the most frequent multi-sense
   terms first (`truth lexicon untraced`, `truth lexicon show WORD`). Never

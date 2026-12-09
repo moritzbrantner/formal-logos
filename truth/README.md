@@ -243,7 +243,12 @@ unless fully traced) and `lexicon ratchet`, so `corpus/lexicon-allowlist.json` o
 shrinks. `lexicon check --base` also prints the advisory scout report (AGENTS.md scout's
 rule): for each record with prose new, changed or removed since the base, one
 `scout: lexicon:` line per finding left in its unchanged prose fields (allowlisted or
-not) and a summary count, in JSON `scout`; it never changes the exit code. The library
+not) and a summary count, in JSON `scout`; it never changes the exit code. For each
+lexicon entry whose sense list changed since the base it prints a `review: lexicon:` line
+with the senses added and removed and the unlinked-sense findings that change alone clears
+and adds (JSON `sense_changes`); with `strict` set it fails when the change clears findings
+in more than 20 unchanged fields and the entry's `note` lacks the printed
+`sense review: N unchanged fields` marker. The library
 is `truth/src/lexicon/`.
 
 ## `definitions`

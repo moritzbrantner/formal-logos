@@ -957,6 +957,23 @@ fn link_label(corpus: &Corpus, id: &str) -> String {
 
 /// Scans every prose field of [`SCANNED`].
 pub fn scan(corpus: &Corpus, senses: &Senses, lexicon: &Lexicon) -> Vec<FieldScan> {
+    scan_fields(corpus, senses, lexicon, None, None)
+}
+
+/// [`scan`] restricted to the field keys in `only` (all when `None`), with
+/// `swap` = (entry index, entry) read in place of that lexicon entry by
+/// rule 2: what the findings would be under another sense list.
+fn scan_fields(
+    corpus: &Corpus,
+    senses: &Senses,
+    lexicon: &Lexicon,
+    only: Option<&BTreeSet<String>>,
+    swap: Option<(usize, &Entry)>,
+) -> Vec<FieldScan> {
+    let entry_at = |i: usize| match swap {
+        Some((j, entry)) if j == i => entry,
+        _ => &lexicon.entries[i],
+    };
     let mut scans = Vec::new();
     for (kind, fields) in SCANNED {
         for record in corpus.entries(kind) {
@@ -965,6 +982,11 @@ pub fn scan(corpus: &Corpus, senses: &Senses, lexicon: &Lexicon) -> Vec<FieldSca
                 let Some(prose) = record.fields.get(*field).and_then(Value::as_str) else {
                     continue;
                 };
+                if let Some(only) = only
+                    && !only.contains(&format!("{kind}/{}/{field}", text(&record.fields, "id")))
+                {
+                    continue;
+                }
                 let occurrences = trace_text(lexicon, senses, prose);
                 let mut untraced = BTreeSet::new();
                 let mut unlinked = BTreeSet::new();
@@ -975,14 +997,13 @@ pub fn scan(corpus: &Corpus, senses: &Senses, lexicon: &Lexicon) -> Vec<FieldSca
                             untraced.insert(word.clone());
                         }
                         Trace::Entries(found) if LINKING_KINDS.contains(kind) => {
-                            let all_technical = found
-                                .iter()
-                                .all(|&i| lexicon.entries[i].class == "technical");
+                            let all_technical =
+                                found.iter().all(|&i| entry_at(i).class == "technical");
                             if !all_technical {
                                 continue;
                             }
                             for &i in found {
-                                let entry = &lexicon.entries[i];
+                                let entry = entry_at(i);
                                 if !entry.multi_sense() {
                                     continue;
                                 }
@@ -1331,6 +1352,197 @@ pub struct Gate {
     /// The scout's rule report (AGENTS.md, owner direction 2026-12-09):
     /// advisory, never part of [`Gate::failed`].
     pub scout: Scout,
+    /// Lexicon entries whose sense list changed since the base, with what
+    /// that change alone does to rule 2 ([`sense_changes`]); filled by
+    /// [`revision_gate`].
+    pub sense_changes: Vec<SenseChange>,
+    /// Why [`Gate::sense_changes`] could not be computed, if it could not.
+    pub sense_changes_skipped: Option<String>,
+}
+
+/// Unchanged prose fields above which an entry change that clears their
+/// rule-2 findings fails the gate, unless the entry's `note` records the
+/// reviewed count ([`SenseChange::marker`]).
+pub const SENSE_REVIEW_THRESHOLD: usize = 20;
+
+/// A lexicon entry whose sense list changed since the base. Adding a sense
+/// to a shared entry makes every record that links that sense pass rule 2
+/// for the word, whatever sense its prose uses (#2399 challenge: a bundled
+/// definition added to `cause` cleared 395 findings in 316 unrelated
+/// fields). The counts compare rule 2 under the base entry's senses with
+/// the head entry's, everything else at the head.
+#[derive(Debug)]
+pub struct SenseChange {
+    pub id: String,
+    pub lemma: String,
+    pub path: String,
+    /// `label [id8]` of senses added and removed.
+    pub added: Vec<String>,
+    pub removed: Vec<String>,
+    /// Fields whose unlinked-sense finding for this word the change alone
+    /// clears, and how many of them are unchanged since the base.
+    pub cleared: usize,
+    pub cleared_unchanged: usize,
+    /// Fields where the change alone adds that finding.
+    pub added_findings: usize,
+    /// Up to five unchanged fields it clears (`path: field`).
+    pub examples: Vec<String>,
+    /// Whether the entry's `note` contains [`SenseChange::marker`].
+    pub recorded: bool,
+}
+
+impl SenseChange {
+    /// What the entry's `note` records once the uses were reviewed.
+    pub fn marker(&self) -> String {
+        format!("sense review: {} unchanged fields", self.cleared_unchanged)
+    }
+
+    /// Whether the change fails the gate: it clears findings in more than
+    /// [`SENSE_REVIEW_THRESHOLD`] unchanged fields without a recorded review.
+    pub fn failed(&self) -> bool {
+        self.cleared_unchanged > SENSE_REVIEW_THRESHOLD && !self.recorded
+    }
+
+    fn review_line(&self, base_label: &str) -> String {
+        let list = |items: &[String]| {
+            if items.is_empty() {
+                "none".to_owned()
+            } else {
+                items.join("; ")
+            }
+        };
+        format!(
+            "{}: entry '{}' [{}]: senses added: {}; removed: {}; this change alone clears the unlinked-sense finding for '{}' in {} field{} ({} unchanged since {base_label}) and adds it in {}{}{}",
+            self.path,
+            self.lemma,
+            short(&self.id),
+            list(&self.added),
+            list(&self.removed),
+            self.lemma,
+            self.cleared,
+            if self.cleared == 1 { "" } else { "s" },
+            self.cleared_unchanged,
+            self.added_findings,
+            if self.examples.is_empty() {
+                String::new()
+            } else {
+                format!("; e.g. {}", self.examples.join(", "))
+            },
+            if self.recorded {
+                format!("; the note records \"{}\"", self.marker())
+            } else {
+                String::new()
+            }
+        )
+    }
+
+    fn error_line(&self, base_label: &str) -> String {
+        format!(
+            "{}: entry '{}' [{}]: an added sense clears unlinked-sense findings in {} prose fields unchanged since {base_label} (more than {SENSE_REVIEW_THRESHOLD}) with no recorded review: check that each use means the added sense (`truth lexicon show {}`) and record \"{}\" in the entry's note, or link the sense on the records whose prose uses it instead of widening a shared entry (docs/lexicon.md)",
+            self.path,
+            self.lemma,
+            short(&self.id),
+            self.cleared_unchanged,
+            self.lemma,
+            self.marker()
+        )
+    }
+}
+
+/// The lexicon entries whose sense list differs from `base`'s entry with
+/// the same id, each with what the change alone does to rule 2: the fields
+/// that use the word are rescanned with the base entry's senses in place
+/// of the head's. `base_hashes` ([`field_hashes`] of the base) says which
+/// fields are unchanged.
+pub fn sense_changes(
+    loaded: &Loaded,
+    base: &Lexicon,
+    base_hashes: &BTreeMap<String, String>,
+) -> Vec<SenseChange> {
+    let previous: HashMap<&str, &Entry> = base
+        .entries
+        .iter()
+        .map(|entry| (entry.id.as_str(), entry))
+        .collect();
+    let mut changes = Vec::new();
+    for (i, entry) in loaded.lexicon.entries.iter().enumerate() {
+        let Some(old) = previous.get(entry.id.as_str()) else {
+            continue;
+        };
+        if old.senses == entry.senses && old.multi_sense() == entry.multi_sense() {
+            continue;
+        }
+        let mut counterfactual = entry.clone();
+        counterfactual.definition_ids = old.definition_ids.clone();
+        counterfactual.disambiguation_ids = old.disambiguation_ids.clone();
+        counterfactual.senses = old.senses.clone();
+        let uses: BTreeSet<String> = loaded
+            .scans
+            .iter()
+            .filter(|scan| {
+                scan.occurrences
+                    .iter()
+                    .any(|(_, trace)| matches!(trace, Trace::Entries(found) if found.contains(&i)))
+            })
+            .map(FieldScan::key)
+            .collect();
+        let before: HashMap<String, bool> = scan_fields(
+            &loaded.corpus,
+            &loaded.senses,
+            &loaded.lexicon,
+            Some(&uses),
+            Some((i, &counterfactual)),
+        )
+        .into_iter()
+        .map(|scan| (scan.key(), scan.unlinked.contains(&entry.lemma)))
+        .collect();
+        let sorted = |ids: Vec<&String>| {
+            let mut ids: Vec<&String> = ids;
+            ids.sort();
+            ids.into_iter()
+                .map(|id| link_label(&loaded.corpus, id))
+                .collect::<Vec<_>>()
+        };
+        let mut change = SenseChange {
+            id: entry.id.clone(),
+            lemma: entry.lemma.clone(),
+            path: entry.path.clone(),
+            added: sorted(entry.senses.difference(&old.senses).collect()),
+            removed: sorted(old.senses.difference(&entry.senses).collect()),
+            cleared: 0,
+            cleared_unchanged: 0,
+            added_findings: 0,
+            examples: Vec::new(),
+            recorded: false,
+        };
+        for scan in &loaded.scans {
+            let key = scan.key();
+            let Some(&was) = before.get(&key) else {
+                continue;
+            };
+            let now = scan.unlinked.contains(&entry.lemma);
+            if was && !now {
+                change.cleared += 1;
+                if base_hashes.get(&key) == Some(&scan.hash) {
+                    change.cleared_unchanged += 1;
+                    if change.examples.len() < 5 {
+                        change
+                            .examples
+                            .push(format!("{}: {}", scan.path, scan.field));
+                    }
+                }
+            } else if !was && now {
+                change.added_findings += 1;
+            }
+        }
+        change.recorded = entry
+            .fields
+            .get("note")
+            .and_then(Value::as_str)
+            .is_some_and(|note| note.contains(&change.marker()));
+        changes.push(change);
+    }
+    changes
 }
 
 /// The scout's rule (owner direction 2026-12-09): a PR that edits a
@@ -1450,7 +1662,13 @@ pub fn gate(
 impl Gate {
     /// Whether the gate fails: an enforced violation.
     pub fn failed(&self) -> bool {
-        self.enforced && !self.violations.is_empty()
+        self.enforced && self.has_violations()
+    }
+
+    /// A finding the gate fails on when enforced: a new or changed field
+    /// with a finding, or an unreviewed widening ([`SenseChange::failed`]).
+    fn has_violations(&self) -> bool {
+        !self.violations.is_empty() || self.sense_changes.iter().any(SenseChange::failed)
     }
 
     /// The text report against `base_label`.
@@ -1462,11 +1680,11 @@ impl Gate {
             self.failing,
             self.untraced,
             self.unlinked,
-            match (self.violations.is_empty(), self.enforced) {
-                (true, _) => "; passed",
-                (false, true) =>
-                    "; FAILED: a new or changed prose field must be fully traced (docs/lexicon.md)",
-                (false, false) => "; warnings only (strict is false in corpus/lexicon-config.json)",
+            match (self.has_violations(), self.enforced) {
+                (false, _) => "; passed",
+                (true, true) =>
+                    "; FAILED: a new or changed prose field must be fully traced, and a widened lexicon entry needs a recorded review (docs/lexicon.md)",
+                (true, false) => "; warnings only (strict is false in corpus/lexicon-config.json)",
             }
         )];
         let prefix = if self.enforced { "error" } else { "warning" };
@@ -1475,6 +1693,22 @@ impl Gate {
                 .iter()
                 .map(|line| format!("{prefix}: lexicon: {line}")),
         );
+        lines.extend(
+            self.sense_changes
+                .iter()
+                .filter(|change| change.failed())
+                .map(|change| format!("{prefix}: lexicon: {}", change.error_line(base_label))),
+        );
+        lines.extend(
+            self.sense_changes
+                .iter()
+                .map(|change| format!("review: lexicon: {}", change.review_line(base_label))),
+        );
+        if let Some(reason) = &self.sense_changes_skipped {
+            lines.push(format!(
+                "lexicon entry sense changes not computed: {reason}"
+            ));
+        }
         lines.extend(
             self.inherited
                 .iter()
@@ -1523,12 +1757,18 @@ pub fn revision_gate(checkout: &Path, loaded: &Loaded, revision: &str) -> Result
             error.path, error.message
         )
     })?;
-    Ok(gate(
-        &loaded.scans,
-        &allowlist,
-        &field_hashes(&base),
-        &config,
-    ))
+    let hashes = field_hashes(&base);
+    let mut result = gate(&loaded.scans, &allowlist, &hashes, &config);
+    let base_senses = Senses::new(&base);
+    match Lexicon::load(tree.path(), &base, &base_senses) {
+        Ok(Some(lexicon)) => result.sense_changes = sense_changes(loaded, &lexicon, &hashes),
+        Ok(None) => {}
+        Err(error) => {
+            result.sense_changes_skipped =
+                Some(format!("the lexicon at {revision} failed: {error}"))
+        }
+    }
+    Ok(result)
 }
 
 /// The check `truth check` runs: `Ok(None)` without a lexicon directory;
