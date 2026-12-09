@@ -359,8 +359,11 @@ def ImpersonalEminentSource {B C Form : Type}
 
 /-- An impersonal eminent source has no intrinsic self-knowledge, while its
 eminence still yields an actual knower distinct from it: the #1892 split
-between source-level excellence and source-level apprehension, derived for
-every interpretation rather than read off one model. -/
+between source-level excellence and source-level apprehension. This is an
+unfolding of the definition (one projection and one contradiction), not a
+substantive derivation. That eminence and non-apprehension are jointly
+satisfiable is witnessed only by the #1892 finite model
+(`impersonalEminence_isImpersonalEminentSource` in the results module). -/
 theorem impersonalEminentSource_split {B C Form : Type}
     {OwnBeing : B → Prop} {ownForm : B → Form}
     {HasOwnForm : B → Form → Prop}
