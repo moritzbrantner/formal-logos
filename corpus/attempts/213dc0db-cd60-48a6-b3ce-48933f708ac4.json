@@ -113,7 +113,8 @@
     "3728c650-960f-4b64-bba0-763b0d98244d",
     "11e3c7a8-ed04-41d9-a718-186ad7b923b1",
     "d262b8b4-4108-40a7-a4d9-44c4fd946cb8",
-    "0bd58b5d-74e0-4d58-8af8-d96876407aa9"
+    "0bd58b5d-74e0-4d58-8af8-d96876407aa9",
+    "PR-2407"
   ],
   "workers": [
     {
@@ -139,6 +140,14 @@
       "effort": "high",
       "date": "2026-12-03",
       "pr": "PR-2347"
+    },
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "low",
+      "date": "2026-12-09",
+      "pr": "PR-2407"
     }
   ]
 }
