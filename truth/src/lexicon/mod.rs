@@ -30,12 +30,38 @@ pub const CONFIG: &str = "corpus/lexicon-config.json";
 /// later"): while `strict` is false, untraced words and unlinked senses in
 /// new or changed prose fields are warnings; once token coverage reaches
 /// `strict_token_coverage`, the owner's plan is to set `strict` and make
-/// them errors. Schema errors and the shrink-only allowlist are enforced
-/// either way. Without the file: warn mode at the default threshold.
+/// them errors. `strict_scope` says what strict enforces: [`Scope::All`]
+/// makes every finding outside the allowlist a `truth check` error;
+/// [`Scope::Changed`] makes it an error only in a prose field new or changed
+/// since a base revision (`truth lexicon check --base REV`, the PR gate),
+/// and `truth check` keeps warning about the rest. Schema errors and the
+/// shrink-only allowlist are enforced either way. Without the file: warn
+/// mode at the default threshold.
 #[derive(Clone, Debug, PartialEq)]
 pub struct Config {
     pub strict: bool,
     pub strict_token_coverage: f64,
+    pub scope: Scope,
+}
+
+/// What `strict` enforces (`strict_scope` in the config).
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub enum Scope {
+    /// Every non-allowlisted field with a finding fails `truth check`.
+    #[default]
+    All,
+    /// Only fields new or changed since the base fail, in
+    /// `truth lexicon check --base REV`; `truth check` warns.
+    Changed,
+}
+
+impl Scope {
+    pub fn name(self) -> &'static str {
+        match self {
+            Scope::All => "all",
+            Scope::Changed => "changed",
+        }
+    }
 }
 
 pub const DEFAULT_THRESHOLD: f64 = 0.95;
@@ -45,7 +71,15 @@ impl Default for Config {
         Self {
             strict: false,
             strict_token_coverage: DEFAULT_THRESHOLD,
+            scope: Scope::All,
         }
+    }
+}
+
+impl Config {
+    /// Whether `truth check` fails on findings outside the allowlist.
+    pub fn strict_everywhere(&self) -> bool {
+        self.strict && self.scope == Scope::All
     }
 }
 
@@ -58,7 +92,14 @@ pub fn read_config(root: &Path) -> Result<Config, String> {
     let value: Obj = serde_json::from_str(&source)
         .map_err(|error| format!("{CONFIG}: invalid JSON object: {error}"))?;
     if let Some(field) = value.keys().find(|field| {
-        !["schema_version", "strict", "strict_token_coverage", "note"].contains(&field.as_str())
+        ![
+            "schema_version",
+            "strict",
+            "strict_token_coverage",
+            "strict_scope",
+            "note",
+        ]
+        .contains(&field.as_str())
     }) {
         return Err(format!("{CONFIG}: unknown field {field}"));
     }
@@ -71,9 +112,22 @@ pub fn read_config(root: &Path) -> Result<Config, String> {
         .and_then(Value::as_f64)
         .filter(|x| *x > 0.0 && *x <= 1.0)
         .ok_or_else(|| format!("{CONFIG}: strict_token_coverage must be a number in (0, 1]"))?;
+    let scope = match value.get("strict_scope") {
+        None => Scope::All,
+        Some(scope) => match scope.as_str() {
+            Some("all") => Scope::All,
+            Some("changed") => Scope::Changed,
+            _ => {
+                return Err(format!(
+                    "{CONFIG}: strict_scope must be \"all\" or \"changed\""
+                ));
+            }
+        },
+    };
     Ok(Config {
         strict,
         strict_token_coverage: threshold,
+        scope,
     })
 }
 
@@ -947,6 +1001,7 @@ pub struct Report {
     /// one line per field and rule: warnings while not strict.
     pub new_violations: Vec<String>,
     pub strict: bool,
+    pub scope: Scope,
     pub threshold: f64,
     pub tokens: usize,
     pub tokens_traced: usize,
@@ -965,8 +1020,13 @@ impl Report {
         );
         if !self.new_violations.is_empty() {
             text.push_str(&format!(
-                "; {} new or changed prose field problems (warnings during the backfill, listed above)",
-                self.new_violations.len()
+                "; {} prose field problems outside the allowlist ({}, listed above)",
+                self.new_violations.len(),
+                if self.strict {
+                    "warnings here; `truth lexicon check --base REV` fails them in fields new or changed since REV"
+                } else {
+                    "warnings during the backfill"
+                }
             ));
         }
         let coverage = ratio(self.tokens_traced, self.tokens);
@@ -974,8 +1034,10 @@ impl Report {
             "; token coverage {:.1}% of the {:.1}% strict threshold ({})",
             100.0 * coverage,
             100.0 * self.threshold,
-            if self.strict {
+            if self.strict && self.scope == Scope::All {
                 "strict: new or changed fields must be fully traced"
+            } else if self.strict {
+                "strict on changed fields: a field new or changed since the base must be fully traced (`truth lexicon check --base`)"
             } else if coverage >= self.threshold {
                 "threshold reached: set strict in corpus/lexicon-config.json"
             } else {
@@ -1026,44 +1088,185 @@ pub fn load(root: &Path) -> Result<Option<Loaded>, String> {
 /// The findings of new or changed fields (not grandfathered by
 /// `allowlist`), one line per field and rule.
 pub fn violations(scans: &[FieldScan], allowlist: &Allowlist) -> Vec<String> {
-    let mut errors = Vec::new();
+    scans
+        .iter()
+        .filter(|scan| !grandfathered(allowlist, scan))
+        .flat_map(finding_lines)
+        .collect()
+}
+
+/// One line per rule a field breaks: its untraced words, its unlinked
+/// multi-sense lemmas.
+fn finding_lines(scan: &FieldScan) -> Vec<String> {
+    let mut lines = Vec::new();
+    let quoted = |items: &BTreeSet<String>| {
+        items
+            .iter()
+            .map(|w| format!("'{w}'"))
+            .collect::<Vec<_>>()
+            .join(", ")
+    };
+    let (words, lemmas) = (scan.untraced.len(), scan.unlinked.len());
+    if words > 0 {
+        lines.push(format!(
+            "{}: {}: {} untraced word{}: {} (add lexicon entries or forms; docs/lexicon.md)",
+            scan.path,
+            scan.field,
+            words,
+            if words == 1 { "" } else { "s" },
+            quoted(&scan.untraced)
+        ));
+    }
+    if lemmas > 0 {
+        lines.push(format!(
+            "{}: {}: {} multi-sense technical word{} with none of {} senses linked: {} (definition_ids, disambiguation_ids or a sense tag such as PRIOR_1)",
+            scan.path,
+            scan.field,
+            lemmas,
+            if lemmas == 1 { "" } else { "s" },
+            if lemmas == 1 { "its" } else { "their" },
+            quoted(&scan.unlinked)
+        ));
+    }
+    lines
+}
+
+// ---------------------------------------------------------------------------
+// The diff-scoped gate.
+
+/// Field key (`kind/id/field`) -> `fnv1a64` hash of its text, for every
+/// scanned prose field of a corpus: what a base revision had.
+pub fn field_hashes(corpus: &Corpus) -> BTreeMap<String, String> {
+    let mut hashes = BTreeMap::new();
+    for (kind, fields) in SCANNED {
+        for record in corpus.entries(kind) {
+            for field in *fields {
+                if let Some(prose) = record.fields.get(*field).and_then(Value::as_str) {
+                    hashes.insert(
+                        format!("{kind}/{}/{field}", text(&record.fields, "id")),
+                        hash(prose),
+                    );
+                }
+            }
+        }
+    }
+    hashes
+}
+
+/// The gate's verdict on the prose fields new or changed since a base.
+#[derive(Debug, Default)]
+pub struct Gate {
+    /// Fields absent at the base or whose text changed.
+    pub changed: usize,
+    /// Of those, the fields with a finding.
+    pub failing: usize,
+    pub untraced: usize,
+    pub unlinked: usize,
+    /// One line per failing field and rule.
+    pub violations: Vec<String>,
+    /// Whether the violations fail: `strict` is set (either scope).
+    pub enforced: bool,
+    /// Findings in non-allowlisted fields the base already had with this
+    /// text: earlier backlog, never judged here.
+    pub earlier_fields: usize,
+}
+
+/// The diff-scoped lexicon gate (#1652): a scanned prose field that is new
+/// since the base or whose text changed must be fully traced, with every
+/// multi-sense technical word's sense linked. A field whose text the base
+/// already had is not judged, nor is one the allowlist grandfathers (a
+/// revert to legacy text). `base` is [`field_hashes`] of the base corpus.
+/// Findings are not attributed to an author: a lexicon or link change can
+/// add findings to unchanged prose, which stays backlog.
+pub fn gate(
+    scans: &[FieldScan],
+    allowlist: &Allowlist,
+    base: &BTreeMap<String, String>,
+    config: &Config,
+) -> Gate {
+    let mut gate = Gate {
+        enforced: config.strict,
+        ..Gate::default()
+    };
     for scan in scans {
+        let changed = base.get(&scan.key()) != Some(&scan.hash);
+        if !changed {
+            if has_findings(scan) && !grandfathered(allowlist, scan) {
+                gate.earlier_fields += 1;
+            }
+            continue;
+        }
+        gate.changed += 1;
         if !has_findings(scan) || grandfathered(allowlist, scan) {
             continue;
         }
-        let words: Vec<&String> = scan.untraced.iter().collect();
-        let lemmas: Vec<&String> = scan.unlinked.iter().collect();
-        if !words.is_empty() {
-            errors.push(format!(
-                "{}: {}: {} untraced word{}: {} (add lexicon entries or forms; docs/lexicon.md)",
-                scan.path,
-                scan.field,
-                words.len(),
-                if words.len() == 1 { "" } else { "s" },
-                words
-                    .iter()
-                    .map(|w| format!("'{w}'"))
-                    .collect::<Vec<_>>()
-                    .join(", ")
-            ));
-        }
-        if !lemmas.is_empty() {
-            errors.push(format!(
-                "{}: {}: {} multi-sense technical word{} with none of {} senses linked: {} (definition_ids, disambiguation_ids or a sense tag such as PRIOR_1)",
-                scan.path,
-                scan.field,
-                lemmas.len(),
-                if lemmas.len() == 1 { "" } else { "s" },
-                if lemmas.len() == 1 { "its" } else { "their" },
-                lemmas.iter().map(|w| format!("'{w}'")).collect::<Vec<_>>().join(", ")
-            ));
-        }
+        gate.failing += 1;
+        gate.untraced += scan.untraced.len();
+        gate.unlinked += scan.unlinked.len();
+        gate.violations.extend(finding_lines(scan));
     }
-    errors
+    gate
+}
+
+impl Gate {
+    /// Whether the gate fails: an enforced violation.
+    pub fn failed(&self) -> bool {
+        self.enforced && !self.violations.is_empty()
+    }
+
+    /// The text report against `base_label`.
+    pub fn format(&self, base_label: &str) -> String {
+        let mut lines = vec![format!(
+            "lexicon gate against {base_label}: {} prose field{} new or changed; {} with findings ({} untraced words, {} unlinked multi-sense words){}",
+            self.changed,
+            if self.changed == 1 { "" } else { "s" },
+            self.failing,
+            self.untraced,
+            self.unlinked,
+            match (self.violations.is_empty(), self.enforced) {
+                (true, _) => "; passed",
+                (false, true) =>
+                    "; FAILED: a new or changed prose field must be fully traced (docs/lexicon.md)",
+                (false, false) => "; warnings only (strict is false in corpus/lexicon-config.json)",
+            }
+        )];
+        let prefix = if self.enforced { "error" } else { "warning" };
+        lines.extend(
+            self.violations
+                .iter()
+                .map(|line| format!("{prefix}: lexicon: {line}")),
+        );
+        lines.push(format!(
+            "not judged: {} non-allowlisted prose fields with findings whose text {base_label} already had (backlog; `truth lexicon untraced`)",
+            self.earlier_fields
+        ));
+        lines.join("\n")
+    }
+}
+
+/// [`gate`] against a Git revision of `checkout`, read from its committed
+/// corpus ([`crate::frontier::base_tree`]) under this binary's rules.
+pub fn revision_gate(checkout: &Path, loaded: &Loaded, revision: &str) -> Result<Gate, String> {
+    let config = read_config(checkout)?;
+    let allowlist = read_allowlist(checkout)?.unwrap_or_default();
+    let tree = crate::frontier::base_tree(checkout, revision)?;
+    let base = Corpus::load(tree.path()).map_err(|error| {
+        format!(
+            "corpus at {revision} failed: {}: {}",
+            error.path, error.message
+        )
+    })?;
+    Ok(gate(
+        &loaded.scans,
+        &allowlist,
+        &field_hashes(&base),
+        &config,
+    ))
 }
 
 /// The check `truth check` runs: `Ok(None)` without a lexicon directory;
-/// an error listing the first new violations; otherwise the backlog report.
+/// with `strict` over scope `all`, an error listing the first new
+/// violations; otherwise the backlog report, the violations as warnings.
 pub fn check(root: &Path) -> Result<Option<Report>, String> {
     let Some(loaded) = load(root)? else {
         return Ok(None);
@@ -1071,7 +1274,7 @@ pub fn check(root: &Path) -> Result<Option<Report>, String> {
     let config = read_config(root)?;
     let allowlist = read_allowlist(root)?.unwrap_or_default();
     let errors = violations(&loaded.scans, &allowlist);
-    if config.strict && !errors.is_empty() {
+    if config.strict_everywhere() && !errors.is_empty() {
         const SHOWN: usize = 20;
         let mut message = format!(
             "lexicon: {} new or changed prose field problem{} (a new or changed prose field must be fully traced; {ALLOWLIST} may only shrink):",
@@ -1099,6 +1302,7 @@ pub fn check(root: &Path) -> Result<Option<Report>, String> {
         warnings: loaded.lexicon.warnings.clone(),
         new_violations: errors,
         strict: config.strict,
+        scope: config.scope,
         threshold: config.strict_token_coverage,
         ..Report::default()
     };
@@ -1170,6 +1374,7 @@ pub fn coverage(loaded: &Loaded, config: &Config, top: usize) -> Value {
         "top_untraced": untraced(loaded, top),
         "entry_warnings": loaded.lexicon.warnings,
         "strict": config.strict,
+        "strict_scope": config.scope.name(),
         "strict_token_coverage": config.strict_token_coverage,
         "token_coverage": ratio(traced, tokens),
         "tokens_to_threshold": ((config.strict_token_coverage * tokens as f64).ceil() as usize).saturating_sub(traced),

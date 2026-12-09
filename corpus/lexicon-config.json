@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "strict": false,
+  "strict": true,
   "strict_token_coverage": 0.95,
-  "note": "Owner decision on #1652: warn now, strict later. While strict is false, untraced words and unlinked multi-sense terms in new or changed prose fields are truth check warnings; the plan is to set strict to true, making them errors, once token coverage (truth lexicon coverage) reaches strict_token_coverage. Schema errors and the shrink-only allowlist are enforced in both modes."
+  "strict_scope": "changed",
+  "note": "Owner decision on #1652: warn now, strict later. Token coverage (truth lexicon coverage) reached strict_token_coverage, so strict is set, with strict_scope changed: on a pull request, `truth lexicon check --base <merge base>` fails when a prose field new or changed since the base has an untraced word or an unlinked multi-sense term; findings in prose the base already had stay truth check warnings. strict_scope all would make every finding outside the allowlist a truth check error (not yet feasible: thousands of fields outside the allowlist have findings). strict false makes the gate warn only. Schema errors and the shrink-only allowlist are enforced in every mode."
 }

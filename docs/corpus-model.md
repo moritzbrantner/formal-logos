@@ -223,10 +223,12 @@ new or changed prose field:
 - a multi-sense technical word is used only in a record that links one of
   its senses.
 
-Violations are warnings while `corpus/lexicon-config.json` has `strict: false`
-("warn now, strict later", #1652). They become errors once the owner sets
-`strict`, which is planned when token coverage reaches `strict_token_coverage`
-(95%).
+"Warn now, strict later" (#1652): `corpus/lexicon-config.json` sets `strict`
+since token coverage reached `strict_token_coverage` (95%), with
+`strict_scope: "changed"`. A violation in a prose field new or changed since
+the base fails the pull-request gate `truth lexicon check --base <BASE>`;
+violations in prose the base already had stay `truth check` warnings
+(docs/lexicon.md, "Enforcement").
 
 The legacy backlog is listed in `corpus/lexicon-allowlist.json`. It is a
 generated, field-level ratchet: each legacy field maps to its text hash, and

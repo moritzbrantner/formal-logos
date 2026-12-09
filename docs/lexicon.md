@@ -237,8 +237,9 @@ its text when it was allowlisted. It lists no words (#1652 L1b).
   with the counts computed live.
 - **A new field, or a changed field whose hash no longer matches, must be fully
   traced.** Each finding is reported per field with its count and words. In
-  warn mode (below) these are `warning: lexicon: …` lines. In strict mode they
-  are a `truth check` error.
+  `truth check` these are `warning: lexicon: …` lines unless `strict_scope` is
+  `all`. The pull-request gate fails them when the field is new or changed
+  since the base (below).
 - **The allowlist may only shrink, field by field.** CI runs
   `truth lexicon ratchet --base HEAD^1` on pull requests. It fails when a field
   is added or listed again with a different hash. Fields only disappear:
@@ -256,30 +257,54 @@ its text when it was allowlisted. It lists no words (#1652 L1b).
 - **Live worklists.** Coverage numbers and the `untraced` worklist are
   computed from the current scan, not from the allowlist.
 
-## Enforcement: warn now, strict later
+## Enforcement: strict on changed prose
 
 The owner's decision on #1652 is "warn now, strict later". The switch is
 `corpus/lexicon-config.json`:
 
 ```json
-{"schema_version": 1, "strict": false, "strict_token_coverage": 0.95, "note": "…"}
+{"schema_version": 1, "strict": true, "strict_token_coverage": 0.95, "strict_scope": "changed", "note": "…"}
 ```
 
-- **`strict: false` (warn mode, the current setting).** Untraced words and
-  unlinked multi-sense terms in new or changed prose fields are warnings,
-  printed per field with counts and words. This holds during the ordinary
-  backfill (L2). Without the file, the lexicon is in warn mode at the default
-  threshold.
-- **`strict: true`.** The same reports are `truth check` errors.
-- **Enforced in both modes.**
+Token coverage passed the 95% threshold (96.3% on 2026-12-09), so `strict`
+is set. It is scoped to the prose a pull request writes, because the rest
+is not yet traced: besides the allowlisted backlog, thousands of fields
+outside the allowlist (written after it was seeded) still have findings,
+and the ratchet forbids allowlisting them. A strict `truth check` over the
+whole corpus would therefore fail on `main`.
+
+- **`strict_scope: "changed"` (the current setting).** The pull-request gate
+  `truth lexicon check --base <BASE>` fails when a scanned prose field is new
+  since the base or its text changed, and it has an untraced word or an
+  unlinked multi-sense term. It lists each such field with its words.
+  - A field whose text the base already had is not judged, whatever its
+    findings. A lexicon or link change can add findings to unchanged prose;
+    those stay backlog.
+  - A field the allowlist grandfathers (a revert to its legacy text) is not
+    judged either.
+  - `truth check` keeps reporting the findings outside the allowlist as
+    warnings; it cannot tell which of them a branch wrote.
+  - CI runs the gate on every pull request against `HEAD^1`, the base of
+    the merge commit. `scripts/preflight.sh` runs it against the merge base
+    with `origin/main`.
+- **`strict_scope: "all"` (the default when the key is absent).** Every
+  finding outside the allowlist is a `truth check` error. This is the
+  global flip. It becomes feasible once the fields outside the allowlist are
+  traced.
+- **`strict: false`.** Every finding is a warning, and the gate passes with
+  its list printed as warnings.
+- **Enforced in every mode.**
   - Schema and config validation errors.
   - The allowlist ratchet: the allowlist may never grow.
-- **The plan.** Set `strict` to true once **token coverage reaches
-  `strict_token_coverage`**, proposed at 95% of the scanned tokens.
-  - `truth lexicon coverage` prints the progress: the current share, the
-    threshold, and the number of tokens still to trace.
-  - The `truth check` summary says when the threshold is reached.
-  - The flip is a deliberate one-line change, not automatic.
+
+To pass the gate, trace every word of the new or changed prose. Add
+lexicon entries or forms under the rules above, or rephrase with traced
+words. Link the sense of every multi-sense technical word (rule 2). The
+gate does not lower the entry rules: a word that has no honest entry yet
+is better rephrased than glossed.
+
+`truth lexicon coverage` prints the token coverage against the threshold.
+The `truth check` summary states the mode.
 
 ## Formal status (L3)
 
@@ -313,6 +338,7 @@ target/release/truth lexicon show WORD [--limit N]     # entries, senses, uses
 target/release/truth lexicon untraced [--limit N]      # worklist by frequency (L2)
 target/release/truth lexicon coverage [--limit N]      # token/type coverage
 target/release/truth lexicon check                     # the lexicon part of check
+target/release/truth lexicon check --base REV          # the PR gate on changed prose
 target/release/truth lexicon bootstrap [--write]       # generated entries
 target/release/truth lexicon allowlist [--write]       # shrink-only regeneration
 target/release/truth lexicon ratchet --base REV        # CI shrink check

@@ -455,6 +455,7 @@ fn warn_mode_reports_without_failing() {
         "{}",
         report.summary()
     );
+    assert_eq!(read_config(&fx.0).unwrap().scope, Scope::All);
     // Without the file: warn mode at the default threshold.
     fs::remove_file(fx.0.join(CONFIG)).unwrap();
     assert_eq!(read_config(&fx.0).unwrap(), Config::default());
@@ -471,8 +472,110 @@ fn config_errors() {
         json!({"strict": "no", "strict_token_coverage": 0.9}),
         json!({"strict": true, "strict_token_coverage": 1.5}),
         json!({"strict": true, "strict_token_coverage": 0.9, "extra": 1}),
+        json!({"strict": true, "strict_token_coverage": 0.9, "strict_scope": "diff"}),
     ] {
         write(&fx.0, CONFIG, bad);
         assert!(super::check(&fx.0).unwrap_err().contains(CONFIG));
     }
+}
+
+/// The scanned field hashes of the fixture as it stands: the base.
+fn base_hashes(root: &Path) -> BTreeMap<String, String> {
+    field_hashes(&Corpus::load(root).unwrap())
+}
+
+fn gate_now(root: &Path, base: &BTreeMap<String, String>) -> Gate {
+    let loaded = load(root).unwrap().unwrap();
+    let allowlist = read_allowlist(root).unwrap().unwrap_or_default();
+    gate(&loaded.scans, &allowlist, base, &read_config(root).unwrap())
+}
+
+fn changed_scope(root: &Path, strict: bool) {
+    write(
+        root,
+        CONFIG,
+        json!({"schema_version": 1, "strict": strict, "strict_token_coverage": 0.95, "strict_scope": "changed"}),
+    );
+}
+
+#[test]
+fn the_gate_judges_only_fields_new_or_changed_since_the_base() {
+    let fx = fixture("gate");
+    changed_scope(&fx.0, true);
+    // Base: s1 untraced and unlinked (not allowlisted), s2 fully traced.
+    statement(&fx.0, "s1", "The cause is mysterious.", &[]);
+    statement(&fx.0, "s2", "The cause is prior.", &[D1]);
+    let base = base_hashes(&fx.0);
+    // Scope `changed`: `truth check` only warns about s1.
+    let report = check_ok(&fx.0);
+    assert_eq!(report.new_violations.len(), 2);
+    assert!(report.summary().contains("strict on changed fields"));
+    let unchanged = gate_now(&fx.0, &base);
+    assert_eq!((unchanged.changed, unchanged.earlier_fields), (0, 1));
+    assert!(!unchanged.failed(), "{}", unchanged.format("BASE"));
+    // A link outside the prose does not make the field changed.
+    statement(&fx.0, "s1", "The cause is mysterious.", &[D2]);
+    assert_eq!(gate_now(&fx.0, &base).changed, 0);
+    // A new field and a changed one with findings fail; their words are
+    // listed per field, as errors.
+    statement(&fx.0, "s2", "The cause is prior indeed.", &[D1]);
+    statement(&fx.0, "s3", "The cause is odd.", &[]);
+    let failing = gate_now(&fx.0, &base);
+    assert_eq!(
+        (
+            failing.changed,
+            failing.failing,
+            failing.untraced,
+            failing.unlinked
+        ),
+        (2, 2, 2, 1)
+    );
+    assert!(failing.failed());
+    let text = failing.format("BASE");
+    assert!(text.contains("FAILED"), "{text}");
+    assert!(
+        text.contains(
+            "error: lexicon: corpus/statements/s2.json: paraphrase: 1 untraced word: 'indeed'"
+        ),
+        "{text}"
+    );
+    assert!(
+        text.contains("s3.json: paraphrase: 1 multi-sense technical word"),
+        "{text}"
+    );
+    // Tracing and linking pass the gate.
+    statement(&fx.0, "s2", "The cause is prior.", &[D1]);
+    statement(&fx.0, "s3", "The cause is CAUSE_1 prior.", &[]);
+    let passing = gate_now(&fx.0, &base);
+    assert_eq!((passing.changed, passing.failing), (1, 0));
+    assert!(!passing.failed() && passing.format("BASE").contains("passed"));
+}
+
+#[test]
+fn the_gate_warns_when_not_strict_and_spares_allowlisted_text() {
+    let fx = fixture("gatewarn");
+    changed_scope(&fx.0, false);
+    statement(&fx.0, "s1", "The cause is mysterious.", &[]);
+    seed(&fx.0);
+    let legacy = base_hashes(&fx.0);
+    statement(&fx.0, "s1", "The cause is mysterious indeed.", &[]);
+    let base = base_hashes(&fx.0);
+    // Reverting to the allowlisted legacy text is not judged.
+    statement(&fx.0, "s1", "The cause is mysterious.", &[]);
+    let revert = gate_now(&fx.0, &base);
+    assert_eq!((revert.changed, revert.failing), (1, 0));
+    // Not strict: the findings of a changed field are warnings.
+    statement(&fx.0, "s1", "The cause is mysterious again.", &[]);
+    let warned = gate_now(&fx.0, &legacy);
+    assert_eq!(warned.failing, 1);
+    assert!(!warned.enforced && !warned.failed());
+    assert!(warned.format("BASE").contains("warning: lexicon:"));
+    // Scope `all` with strict fails `truth check` itself, as before.
+    write(
+        &fx.0,
+        CONFIG,
+        json!({"schema_version": 1, "strict": true, "strict_token_coverage": 0.95, "strict_scope": "all"}),
+    );
+    assert!(super::check(&fx.0).is_err());
+    assert!(gate_now(&fx.0, &legacy).failed());
 }
