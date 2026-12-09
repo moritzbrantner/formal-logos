@@ -294,8 +294,9 @@ impl SenseIndex {
         mut self,
         root: &Path,
         disambiguations: &[&Entry],
+        statements: &[&Entry],
     ) -> Result<(Self, Vec<inclusions::Stale>), String> {
-        let loaded = inclusions::load(root, disambiguations)?;
+        let loaded = inclusions::load(root, disambiguations, statements)?;
         self.includes = loaded.edges;
         self.declarations = loaded.declarations;
         self.record_reach = loaded.records;
@@ -321,8 +322,8 @@ impl SenseIndex {
     /// declaration or on a definition its entry unfolded. A binder marked
     /// neutral for the sense's term (`neutral_parameters`, #2352) is
     /// accounted for like a tagged one, for that term only. Without fresh data
-    /// for the statement, or for a sense without a declaration, the link is
-    /// a use (the rule before the decision). No name is read.
+    /// for the statement or a declaration for the sense, the link is a use
+    /// (the rule before the decision). No name is read.
     pub(crate) fn unreached(&self, sense: &str, record: Option<&str>) -> bool {
         let Some(decl) = record else {
             return false;
@@ -333,7 +334,7 @@ impl SenseIndex {
         let Some(own) = self.declarations.get(sense) else {
             return false;
         };
-        if reach.reached.contains(own) {
+        if reach.coverage.is_empty() || reach.reached.contains(own) {
             return false;
         }
         let term = self
@@ -381,7 +382,10 @@ impl SenseIndex {
     /// sense is set aside.
     fn derived(&self, sense: &str, senses: &BTreeSet<String>, record: Option<&str>) -> bool {
         let Some(inclusions::Reach {
-            direct, positive, ..
+            coverage,
+            direct,
+            positive,
+            ..
         }) = record.and_then(|decl| self.record_reach.get(decl))
         else {
             return false;
@@ -389,7 +393,7 @@ impl SenseIndex {
         let Some(own) = self.declarations.get(sense) else {
             return false;
         };
-        if direct.contains(own) {
+        if coverage.is_empty() || direct.contains(own) {
             return false;
         }
         senses.iter().any(|other| {
@@ -897,8 +901,11 @@ fn statements_by_id(corpus: &Corpus) -> HashMap<&str, &Record> {
 /// definitional inclusions committed there (the first part of [`report`]).
 fn mixing_at(root: &Path, corpus: &Corpus) -> Result<Vec<Mixing>, String> {
     let disambiguations = corpus.entries("disambiguations");
-    let (index, _) =
-        sense_index(disambiguations.iter().copied())?.with_inclusions(root, &disambiguations)?;
+    let (index, _) = sense_index(disambiguations.iter().copied())?.with_inclusions(
+        root,
+        &disambiguations,
+        &corpus.entries("statements"),
+    )?;
     let statements = statements_by_id(corpus);
     Ok(mixing_in(corpus.entries("arguments"), &statements, &index))
 }
@@ -908,8 +915,11 @@ fn mixing_at(root: &Path, corpus: &Corpus) -> Result<Vec<Mixing>, String> {
 /// (#2212); fails on an inconsistent sense index.
 pub fn report(root: &Path, corpus: &Corpus) -> Result<Report, String> {
     let disambiguations = corpus.entries("disambiguations");
-    let (index, stale) =
-        sense_index(disambiguations.iter().copied())?.with_inclusions(root, &disambiguations)?;
+    let (index, stale) = sense_index(disambiguations.iter().copied())?.with_inclusions(
+        root,
+        &disambiguations,
+        &corpus.entries("statements"),
+    )?;
     let stale_inclusions: Vec<String> = stale.iter().map(ToString::to_string).collect();
     let statements = statements_by_id(corpus);
     let mixing = mixing_in(corpus.entries("arguments"), &statements, &index);
@@ -1471,8 +1481,11 @@ pub struct BinderCandidate {
 /// The [`BinderCandidate`]s of the current unbridged mixing of `corpus`.
 pub fn binder_candidates(root: &Path, corpus: &Corpus) -> Result<Vec<BinderCandidate>, String> {
     let disambiguations = corpus.entries("disambiguations");
-    let (index, _) =
-        sense_index(disambiguations.iter().copied())?.with_inclusions(root, &disambiguations)?;
+    let (index, _) = sense_index(disambiguations.iter().copied())?.with_inclusions(
+        root,
+        &disambiguations,
+        &corpus.entries("statements"),
+    )?;
     let statements = statements_by_id(corpus);
     let mixing = mixing_in(corpus.entries("arguments"), &statements, &index);
     let arguments: HashMap<&str, &Entry> = corpus
@@ -1493,6 +1506,9 @@ pub fn binder_candidates(root: &Path, corpus: &Corpus) -> Result<Vec<BinderCandi
             let Some(reach) = index.record_reach.get(decl) else {
                 continue;
             };
+            if reach.coverage.is_empty() {
+                continue;
+            }
             let linked = record_term_senses(&definitions, &index);
             let Some(senses) = linked.get(&entry.term) else {
                 continue;
@@ -1621,8 +1637,11 @@ fn neutral_at(root: &Path, base: &str) -> BTreeSet<(String, String, String)> {
 /// that come back when it alone is removed.
 pub fn new_neutral(root: &Path, corpus: &Corpus, base: &str) -> Result<Vec<NewNeutral>, String> {
     let disambiguations = corpus.entries("disambiguations");
-    let (index, _) =
-        sense_index(disambiguations.iter().copied())?.with_inclusions(root, &disambiguations)?;
+    let (index, _) = sense_index(disambiguations.iter().copied())?.with_inclusions(
+        root,
+        &disambiguations,
+        &corpus.entries("statements"),
+    )?;
     let before = neutral_at(root, base);
     let markers = crate::parameter_tags::read_neutral(
         disambiguations
@@ -2148,6 +2167,7 @@ mod tests {
     fn reach(reached: &[&str]) -> inclusions::Reach {
         let set = |names: &[&str]| names.iter().map(|n| (*n).to_owned()).collect();
         inclusions::Reach {
+            coverage: set(&["N.A", "N.B"]),
             direct: set(reached),
             positive: set(reached),
             reached: set(reached),

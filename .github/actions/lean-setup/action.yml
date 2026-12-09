@@ -25,7 +25,7 @@ runs:
   steps:
     - name: Restore Lake packages and prebuilt Mathlib
       id: packages-restore
-      uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5
+      uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
       with:
         path: .lake/packages
         # The `zp1` part starts fresh entries that also hold lean-auto's zipperposition binary
@@ -60,13 +60,13 @@ runs:
       run: lake build auto/zipperpositionAutoDownload
     - name: Save Lake packages and prebuilt Mathlib
       if: inputs.save == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && steps.packages-restore.outputs.cache-hit != 'true'
-      uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5
+      uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
       with:
         path: .lake/packages
         key: ${{ steps.packages-restore.outputs.cache-primary-key }}
     - name: Restore TruthCore build output from the latest main build
       id: build-restore
-      uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5
+      uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
       with:
         path: .lake/build
         key: lake-build-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('lean-toolchain') }}-${{ hashFiles('lake-manifest.json') }}-${{ hashFiles('lakefile.toml', 'TruthCore.lean', 'TruthCore/**/*.lean') }}
@@ -83,7 +83,7 @@ runs:
         CACHE_KEY: ${{ steps.build-restore.outputs.cache-matched-key }}
     - name: Save TruthCore build output
       if: inputs.build == 'true' && inputs.save == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && steps.build-restore.outputs.cache-hit != 'true'
-      uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5
+      uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
       with:
         path: .lake/build
         key: ${{ steps.build-restore.outputs.cache-primary-key }}
