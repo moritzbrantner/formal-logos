@@ -1,0 +1,15 @@
+{
+  "id": "4e52ac5e-ea05-4634-8895-dc704bd20e87",
+  "label": "inertia (technical)",
+  "lemma": "inertia",
+  "class": "technical",
+  "definition_ids": [
+    "0cdee911-8c9a-5e0d-b146-425a7a9470f1",
+    "8c20c988-31fd-4b59-acf2-db230a6ea32e",
+    "ec74f9fe-e1f4-55b6-ace1-bee14d60ec7d"
+  ],
+  "disambiguation_ids": [
+    "ce9075bd-ebe1-5223-a8f4-cbf00ed84f6d"
+  ],
+  "note": "Two families. Newtonian inertia, a body's perseverance in uniform motion, read as a becoming (being moved, UNIFORM_MOTION_STATE_OR_BECOMING_1) or as a state (_2); this is the inertia bridge of the First Way. Existential inertia (Schmid 2021), a thing's persistence in existence without a sustaining cause, typed as the inertia branch of the origin-or-inertia explanation (originOrInertia, 8c20c988: presence at an earlier moment with no inducer of cessation since). No disambiguation relates the two families; a record uses one of them."
+}

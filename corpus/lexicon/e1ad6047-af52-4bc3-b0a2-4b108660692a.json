@@ -1,0 +1,11 @@
+{
+  "id": "e1ad6047-af52-4bc3-b0a2-4b108660692a",
+  "label": "creator (technical)",
+  "lemma": "creator",
+  "class": "technical",
+  "definition_ids": [
+    "62dfa893-b633-4513-9790-8f9a0a3087e0",
+    "92c03350-6809-497d-b123-2ffb11c0e0c1"
+  ],
+  "note": "Creator of all (IsCreatorOfAll, 92c03350): a being that causes the being of everything else in act (CausesIn at esse); and the creator/conserver reading of the Pruss power premises, a holder that gives being in w to each contingent concretum (GivesTo, 62dfa893). Creation in the full sense, which adds production from no presupposed subject, freedom and (for Dei Filius) a beginning, has no definition. No disambiguation relates the two senses."
+}

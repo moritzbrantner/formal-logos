@@ -1,0 +1,27 @@
+{
+  "id": "33568911-93bf-49c6-9b94-9508e721fdc1",
+  "label": "giver (technical)",
+  "lemma": "giver",
+  "class": "technical",
+  "definition_ids": [
+    "02aa24f8-e6cc-4d47-8b34-d3b7149e7ee8",
+    "158301bc-9585-4145-be60-34f08c9f922c",
+    "220ca6f1-cec0-4e54-aaad-ae9dcc1194f4",
+    "582f44c3-7778-4806-b385-e1eff852ac5e",
+    "62dfa893-b633-4513-9790-8f9a0a3087e0",
+    "6b8ed953-9deb-4272-9e7b-a971be2119c3",
+    "6dea072c-97c4-5ee9-9958-a3da6a2a049c",
+    "7bc1d667-fda2-4744-b055-9ba6cbe7f648",
+    "8c945061-acb2-47e1-9865-d10f8f925757",
+    "bace3032-dfa4-4193-9408-30f584e6fe6d",
+    "bd4c434d-be19-43ca-936b-f33eb6c15a8c",
+    "de24ce2e-84e4-48d8-9cac-5f66ad532015",
+    "e006ddeb-2c88-4835-8558-2f360cc5a3eb"
+  ],
+  "disambiguation_ids": [
+    "5836e1f6-ccce-4ce8-b9d6-c89afc7120bb",
+    "8b3d47bc-7fee-4936-99ad-6561aedc657a",
+    "f5dda05f-ba3c-4fdf-82a3-e4803c24ddb5"
+  ],
+  "note": "Noun of give (base entry: give, 29a13e6a): one that gives being, in the giving senses of the base entry (BeingGiving.GivesAt, GivesTo, GivesBy, willed two-way giving, POWER_OVER_ESSE_2, the giving profiles, Commissioning.Gave), together with the one-way or fixed giver (FixedGiver) and giver-indexed application in the production of esse."
+}

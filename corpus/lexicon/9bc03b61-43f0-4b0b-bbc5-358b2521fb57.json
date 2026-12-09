@@ -1,0 +1,25 @@
+{
+  "id": "9bc03b61-43f0-4b0b-bbc5-358b2521fb57",
+  "label": "receiver (technical)",
+  "lemma": "receiver",
+  "class": "technical",
+  "definition_ids": [
+    "181bb18f-72a4-4cb1-b5c0-9a70f5af2bb5",
+    "2a7f7142-70ae-4209-8266-9e0363cf0cb1",
+    "4433942e-aaf6-55a9-b777-66e55638103d",
+    "479d8b7c-1690-553b-9ad1-7aefcb82927f",
+    "506ea036-c6bf-4e2d-aee3-7b25bfcdfea6",
+    "91414c1b-813a-4b1d-bab5-715394ccd0bc",
+    "a67e6214-624d-54d1-81ff-442c09c5ea9d",
+    "ac8dbcaa-09d9-4f9e-9d19-995b38642f82",
+    "cc5be5e2-5a9d-4831-86c9-32dd91482f5b",
+    "cf4875cb-6baf-5bf5-8590-84a21777c66c",
+    "f7a59b10-d135-473d-ad09-4da23e6e99ec"
+  ],
+  "disambiguation_ids": [
+    "5921354b-51e6-5da3-8d8c-e9041840fd9f",
+    "71d3bdb7-92cc-4023-b0ca-1739914628e4",
+    "8bb31748-e20f-5266-ac39-c442faab6622"
+  ],
+  "note": "Noun of receive (base entries: receive, reception and receipt, 3d52e606): what receives, in the senses of receipt (esse or a perfection received in a principle or recipient, the present-tense receipt of esse and its three readings, the defined receipt models), together with the receiver in receptive potency to its received act (ReceptivePotencyTo, RECEPTIVE_POTENCY_VERSUS_UNACTUALIZED_POTENCY_1) and the recipient of a determination (Recipient, RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_4). Not covered: the receiving position of the relay and survival-mass models (receiver zero, the receiver response), for which no definition names the receiver; such a use needs its own definition."
+}
