@@ -5,6 +5,6 @@
   "term": "ground-free modal reduct and independent grounding extension",
   "definition": "Extension retains one Ontic (accessibility, candidate existence and efficient causes) and adds independent world-indexed grounds. ModalAtom has existence and rigid equality atoms; ModalTruth uses the existing propositional modal Formula/Holds. SameModal requires pointwise equivalent access/existence and literal common carrier identity. No first-order quantifier language is introduced. EndpointSound and LocalFounded are separate policies. The ground relation is not Ontic.Causes.",
   "basis": "stipulative",
-  "note": "Analyst framework for #545, not independently established metaphysical applicability. See docs/notes/grounding-baseline-545.md for examples, exclusions, structural properties and strongest rival replies.",
+  "note": "Analyst framework for #545, not independently established metaphysical applicability. See docs/notes/grounding-baseline-545.md for examples, exclusions, structural properties and strongest rival replies. Sense-level declarations (#2323, declaration-only re-point): GROUNDING_COMPLETE_GROUNDS_REASON_PROJECTION_1 points to TruthCore.Explanation.GroundingBaseline.Extension.grounds. This record's lean_declaration stays the structure, which bundles the vocabulary the field or predicate is stated in; the meaning is unchanged.",
   "lean_declaration": "TruthCore.Explanation.GroundingBaseline.Extension"
 }

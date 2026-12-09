@@ -7,10 +7,9 @@
     "1291944d-a8b2-54eb-899d-66bd5f8b4762",
     "a26cce29-0205-5671-a1b1-8ad3d962c82a",
     "e151093b-664e-555e-9602-d5356b4af202",
-    "19e01de3-b9af-5468-a2dd-3d6fdb902fd3",
-    "b9cac25b-6e7f-57ff-9d74-21d615912a0e"
+    "19e01de3-b9af-5468-a2dd-3d6fdb902fd3"
   ],
-  "resolution": "Proper eternity is not mere endless time or internally stable aevum. Q.10 a.3 permits extended and participated uses; a.4 preserves succession even for endless time; a.5 admits adjunct change in aevum despite its internal tota-simul character. These source distinctions do not redefine primitive Eternal or import an Aristotelian everlasting sense into it. EternityDefinitionFork now exposes operational Boethian versus endless-life calibration of the independent primitive Eternal, explicit named coverage/Other and the weaker one-way recognition actually used to compose the existing typed theorem into ImmutableIsEternalReading. That root statement quantifies all beings, not only God. The three existing typed inputs remain visible, including the open pure-act-lives and boundary-requires-subject-potency premises. Controls separate succession, recognition and calibration; the partial Boethian perfect-possession omission is retained. Owner-selected sense 2 is now the disjunction of never-ceasing duration, contextually long duration, or stable being/operation received from God in the same aspect. These alternatives need not coincide; none supplies proper eternity recognition. Senses 3 and 4 remain unresolved: order-preservation alone does not define a measure of motion, and substantial state constancy alone does not define aevum. The original senses are not bound to these surrogates.",
+  "resolution": "Proper eternity is not mere endless time or internally stable aevum. Q.10 a.3 permits extended and participated uses; a.4 preserves succession even for endless time; a.5 admits adjunct change in aevum despite its internal tota-simul character. These source distinctions do not redefine primitive Eternal or import an Aristotelian everlasting sense into it. EternityDefinitionFork now exposes operational Boethian versus endless-life calibration of the independent primitive Eternal, explicit named coverage/Other and the weaker one-way recognition actually used to compose the existing typed theorem into ImmutableIsEternalReading. That root statement quantifies all beings, not only God. The three existing typed inputs remain visible, including the open pure-act-lives and boundary-requires-subject-potency premises. Controls separate succession, recognition and calibration; the partial Boethian perfect-possession omission is retained. Owner-selected sense 2 is now the disjunction of never-ceasing duration, contextually long duration, or stable being/operation received from God in the same aspect. These alternatives need not coincide; none supplies proper eternity recognition. Senses 3 and 4 remain unresolved: order-preservation alone does not define a measure of motion, and substantial state constancy alone does not define aevum. The original senses are not bound to these surrogates. Sense _5 (the eternity calibration profile, EternityDefinitionFork.Frame) is retired as not_a_meaning (#2323): the frame's Eternal field is sense _1's primitive, so the recognition route into ImmutableIsEternalReading stays in sense _1. The contrast between Eternal and EndlessLife (endless successive life) inside the frame is a field-level contrast that is not registered as a sense; see docs/notes/carrier-senses-2242.md.",
   "term_label": "ETERNITY_AND_STABLE_DURATION",
   "senses": [
     {
@@ -39,7 +38,12 @@
       "id": "9403826d-be0d-484a-95f1-047132f8da24",
       "label": "ETERNITY_AND_STABLE_DURATION_5",
       "definition_id": "b9cac25b-6e7f-57ff-9d74-21d615912a0e",
-      "lean_declaration": "TruthCore.Causality.EternityDefinitionFork.Frame"
+      "lean_declaration": "TruthCore.Causality.EternityDefinitionFork.Frame",
+      "retired": {
+        "category": "not_a_meaning",
+        "reason": "Retired 2026-12-09 (#2323): EternityDefinitionFork.Frame is the shared duration profile in which the root's independent primitive Eternal (sense _1) is calibrated (module doc: 'Analyst calibrations of the root's independent primitive Eternal predicate'); its Eternal field carries sense _1's primitive and BoethianDefinition, EndlessDefinition and BoethianRecognition are calibrations of it, so the frame is no further meaning of eternity. Its uuid and label stay reserved.",
+        "reference": "#2323"
+      }
     }
   ]
 }

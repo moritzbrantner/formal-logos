@@ -12,7 +12,7 @@
     "72c8b5b3-fee8-5cd1-9f2d-b8018a7a18d8",
     "c8c357e8-33d1-5468-858d-78f8493e353b"
   ],
-  "resolution": "GroundedTotality is existence of a supplied explanatory-ground relation, weaker than independent ultimate adequacy. Follows describes conditional local dynamics; it does not certify real mechanism/explanation. Accurate is error-free prediction over a stipulated law-and-prefix cell, not epistemic entitlement. Optimal and Safe are payoff relations, not definitions of rationality. Sourcehood and complete-history selection do not automatically provide law knowledge, justified inductive generalization or access to a ground. Goldman proposes historical process warrant with qualifications, not perfect prediction. Humean practical reliance is not a blanket entitlement denial. The ontic-to-epistemic and performance-to-normativity bridges remain OPEN.",
+  "resolution": "GroundedTotality is existence of a supplied explanatory-ground relation, weaker than independent ultimate adequacy. Follows describes conditional local dynamics; it does not certify real mechanism/explanation. Accurate is error-free prediction over a stipulated law-and-prefix cell, not epistemic entitlement. Optimal and Safe are payoff relations, not definitions of rationality. Sourcehood and complete-history selection do not automatically provide law knowledge, justified inductive generalization or access to a ground. Goldman proposes historical process warrant with qualifications, not perfect prediction. Humean practical reliance is not a blanket entitlement denial. The ontic-to-epistemic and performance-to-normativity bridges remain OPEN. Declaration-only re-point (#2323): sense _2, local law satisfaction, now points to UltimateExplanation.Follows (a trace satisfies the supplied profile's initial value and every local transition) instead of the Profile structure, which is only the supplied rule; the definition and its meaning are unchanged.",
   "term_label": "ONTIC_GROUNDING_LOCAL_LAW_SATISFACTION_PREDICTIVE",
   "senses": [
     {
@@ -25,7 +25,7 @@
       "id": "ab06c7cc-eb4a-4fb3-ac8c-41ea0a03d21a",
       "label": "ONTIC_GROUNDING_LOCAL_LAW_SATISFACTION_PREDICTIVE_2",
       "definition_id": "58d12f26-3402-5f67-b768-3c71f3381894",
-      "lean_declaration": "TruthCore.Epistemology.UltimateExplanation.Profile"
+      "lean_declaration": "TruthCore.Epistemology.UltimateExplanation.Follows"
     },
     {
       "id": "9ed19a52-a92a-47f0-be23-81346c1c1952",

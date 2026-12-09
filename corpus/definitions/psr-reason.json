@@ -5,6 +5,6 @@
   "term": "intrinsic or circumstantial candidate explanation",
   "definition": "Reason distinguishes an intrinsic token from a circumstance token, and Model.explains stipulates which reason tokens explain which world-relative existence facts. Sound only requires that the explained fact be true. A token is neither an external efficient cause, nor a proof that an essence really explains instantiation, nor an independent justification of explanatory sufficiency.",
   "basis": "stipulative",
-  "note": "Analyst-assigned explanation candidates for the finite countermodels in #312; philosophical admissibility of such reasons and the difference between explanatory relations and causes remain separate open questions.",
+  "note": "Analyst-assigned explanation candidates for the finite countermodels in #312; philosophical admissibility of such reasons and the difference between explanatory relations and causes remain separate open questions. Sense-level declarations (#2323, declaration-only re-point): DEPENDENCE_SOURCE_AND_WARRANT_ACROSS_REGRESS_6 points to TruthCore.Explanation.ExistencePSR.Model.explains; REASON_OR_CAUSE_OF_EXISTENCE_1 points to TruthCore.Explanation.ExistencePSR.Model.explains. This record's lean_declaration stays the structure, which bundles the vocabulary the field or predicate is stated in; the meaning is unchanged.",
   "lean_declaration": "TruthCore.Explanation.ExistencePSR.Reason"
 }
