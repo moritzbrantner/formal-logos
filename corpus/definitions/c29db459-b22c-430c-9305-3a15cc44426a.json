@@ -2,7 +2,7 @@
   "id": "c29db459-b22c-430c-9305-3a15cc44426a",
   "label": "Brute contingent bearer with a discriminating datum",
   "term": "brute bearer with local epistemic support",
-  "definition": "In the specified three-world primitiveArena, the representation is coherent, explanations are factive and contingently irreflexive, and an explanation of a contingent fact is not modally equivalent to that target. At a the contingent bearer false has no admitted explanation of its existence, while it explains the contingent detector true and is its ordinary cause. The detector existence datum is admitted as epistemic support for that same bearer; all admitted evidence is true, and at every represented world accessible from a, detector existence entails bearer existence. Contingent existence-image PSR fails. This does not certify knowledge, empirical process reliability or completeness of the represented alternatives.",
+  "definition": "In the specified three-world primitiveArena, the representation is coherent, explanations are factive and contingently irreflexive, and an explanation of a contingent fact is not modally equivalent to that target. At a the contingent bearer false has no admitted explanation of its existence, while it explains the contingent detector true and has a `Causes` edge to it. The detector existence datum is admitted as epistemic support for that same bearer; all admitted evidence is true, and at every represented world accessible from a, detector existence entails bearer existence. Contingent existence-image PSR fails. Its epistemic content is only the stipulated support edge, the truth of admitted evidence and the entailment over the represented worlds; it certifies no further epistemic standing, empirical process reliability or completeness of the represented alternatives.",
   "basis": "stipulative",
   "note": "Analyst formulation for the 2026-12-06 contingent-existence frontier investigation; source attribution deferred. See docs/notes/psr-self-application-756.md#contingent-existence-on-the-current-root-frontier-2026-12-06.",
   "lean_declaration": "TruthCore.Explanation.ContingentExistenceScope.BruteBearerControl",
@@ -15,5 +15,8 @@
     "02c59c61-4cd1-5698-9338-e4a37ebf71f4",
     "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ],
+  "disambiguation_ids": [
+    "aeac9815-e863-4c42-b7be-89602a40ef61"
   ]
 }

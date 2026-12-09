@@ -7,7 +7,7 @@
   ],
   "output_statement_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
   "rule": "Transport the same absence witness, restrict factual coverage, then transfer to an existence token",
-  "meaning": "For an arbitrary bearer contingent at w, the existing failure_transport lemma and the directional truth bridge give contingency of its designated existence proposition. Restricted coverage gives an explanation at w, and the retained transfer premise supplies a token for the same bearer and world. This is a genuine conditional support alternative for the root-reaching local token premise. Coverage of facts other than existence facts is unused; truth calibration, intended token coverage, adequacy and later causal bridges remain obligations.",
+  "meaning": "For an arbitrary bearer contingent at w, the existing failure_transport lemma and the directional truth bridge give contingency of its designated existence proposition. Restricted coverage gives an explanation at w, and the retained transfer premise supplies a token for the same bearer and world. This is a genuine conditional support alternative for the root-reaching local token premise. Coverage of facts other than existence facts is unused; truth calibration, intended token coverage, adequacy, BX1, BX2 and the later root commitments remain obligations.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

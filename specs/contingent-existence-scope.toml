@@ -9,7 +9,7 @@ id = "Every contingently true existence proposition at w has an explanation ther
 lean = "ContingentExistencePSR"
 paraphrase = "OPEN analyst premise. At w, every contingently true fact in the image of the supplied existence representation has an admitted fact explanation there. The image is fixed independently of whether a fact is explained. It covers neither unrelated contingent facts nor existence facts true at w and at every accessible world. Bearer contingency and existence-token coverage still require the explicit projection bridge; explanatory adequacy remains a condition on the intended interpretation."
 definitions = ["ee49bbd7-51d3-43ce-a5e3-c6c45d83c625", "DEF-PSR-RESTRICTED-SCOPE", "DEF-PSR-STRENGTH-ARENA", "DEF-PSR-STRENGTH-REASON", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL"]
-disambiguations = ["DISAMB-PSR-REASON-NECESSITATING", "DISAMB-REASON-EPISTEMIC-ONTIC"]
+disambiguations = ["DISAMB-PSR-REASON-NECESSITATING", "DISAMB-REASON-EPISTEMIC-ONTIC", "aeac9815-e863-4c42-b7be-89602a40ef61"]
 
 [[statement]]
 id = "Every actually existing bearer at w has an explained existence proposition"
@@ -21,7 +21,7 @@ disambiguations = ["DISAMB-PSR-REASON-NECESSITATING", "DISAMB-REASON-EPISTEMIC-O
 [[statement]]
 id = "Existence propositions and the same bearers agree at every world"
 lean = "TruthCore.Explanation.PSRStrength.Coherent"
-paraphrase = "OPEN representation premise: at each world, the designated existence proposition of each bearer is true if and only if that same bearer exists there. It supplies no explanation and does not identify a fact explanation with a token or cause. It is stronger than the two directional truth conditions in ExistenceProjectionAt."
+paraphrase = "OPEN representation premise: at each world, the designated existence proposition of each bearer is true if and only if that same bearer exists there. It supplies no explanation and does not identify a fact explanation with a token or a `Causes` edge. It is stronger than the two directional truth conditions in ExistenceProjectionAt."
 definitions = ["e8523a80-d3e5-4c00-a168-63ad37471b27", "DEF-PSR-STRENGTH-ARENA", "DEF-PSR-STRENGTH-REASON", "DEF-KANT-ONTOLOGICAL-MODEL"]
 
 [[statement]]
@@ -29,14 +29,14 @@ id = "An explained contingent bearer coexists with an unrelated unexplained cont
 lean = "StrictScopeControl"
 paraphrase = "Closed finite control. In the specified scopeArena at (false,false), an actual contingent choice bearer has an explained existence proposition and the extra contingent event has no explanation and is outside the existence image. Two selected worlds distinguish the event and choice existence in both directions. The arena is coherent, factive and contingently irreflexive. Contingent existence-image PSR holds while unrestricted contingent-fact PSR fails. No explanatory adequacy or metaphysical realization is asserted."
 definitions = ["c21f8d72-79fc-4dc6-9ea9-c4c85c33487b", "ee49bbd7-51d3-43ce-a5e3-c6c45d83c625", "e8523a80-d3e5-4c00-a168-63ad37471b27", "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3", "DEF-PSR-STRENGTH-ARENA", "DEF-PSR-STRENGTH-REASON", "DEF-PSR-RESTRICTED-SCOPE", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL"]
-disambiguations = ["DISAMB-PSR-REASON-NECESSITATING", "DISAMB-REASON-EPISTEMIC-ONTIC", "DISAMB-KANT-CONTINGENCY"]
+disambiguations = ["DISAMB-PSR-REASON-NECESSITATING", "DISAMB-REASON-EPISTEMIC-ONTIC", "DISAMB-KANT-CONTINGENCY", "aeac9815-e863-4c42-b7be-89602a40ef61"]
 
 [[statement]]
 id = "A brute contingent bearer permits downstream explanation and a discriminating datum"
 lean = "BruteBearerControl"
-paraphrase = "Closed finite control. In primitiveArena at a, both the bearer and detector exist contingently. The bearer's existence is unexplained; the bearer explains the detector and is its ordinary cause. The detector datum supports belief in that same bearer. The representation is coherent, explanations factive and contingently irreflexive, and contingent explanations modally independent of their targets. All admitted evidence is true; in every represented accessible world, the detector's existence entails the bearer's. Contingent existence-image coverage fails. This is neither knowledge nor empirical reliability nor a demonstration that the represented alternatives exhaust the possibilities of epistemic relevance."
+paraphrase = "Closed finite control. In primitiveArena at a, both the bearer and detector exist contingently. The bearer's existence is unexplained; the bearer explains the detector and has a `Causes` edge to it. The detector datum supports belief in that same bearer. The representation is coherent, explanations factive and contingently irreflexive, and contingent explanations modally independent of their targets. All admitted evidence is true; in every represented accessible world, the detector's existence entails the bearer's. Contingent existence-image coverage fails. Its epistemic content is only the stipulated support edge, the truth of admitted evidence and the entailment over the represented worlds; no further epistemic standing, empirical reliability or exhaustiveness of the represented alternatives is claimed."
 definitions = ["c29db459-b22c-430c-9305-3a15cc44426a", "ee49bbd7-51d3-43ce-a5e3-c6c45d83c625", "e8523a80-d3e5-4c00-a168-63ad37471b27", "DEF-PSR-STRENGTH-ARENA", "DEF-PSR-STRENGTH-REASON", "DEF-PSR-RESTRICTED-SCOPE", "4669119e-8bb3-5586-8ecb-6b3eba599efe", "DEF-EPISTEMIC-SUPPORT", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL"]
-disambiguations = ["DISAMB-PSR-REASON-NECESSITATING", "DISAMB-REASON-EPISTEMIC-ONTIC", "DISAMB-PSR-EXPLANATION-CAUSE", "DISAMB-KANT-CONTINGENCY"]
+disambiguations = ["DISAMB-PSR-REASON-NECESSITATING", "DISAMB-REASON-EPISTEMIC-ONTIC", "DISAMB-PSR-EXPLANATION-CAUSE", "DISAMB-KANT-CONTINGENCY", "aeac9815-e863-4c42-b7be-89602a40ef61"]
 
 [[argument]]
 id = "Universal contingent-fact PSR restricts to contingent existence facts"
@@ -66,8 +66,9 @@ theorem = "localExistenceOfContingentExistence"
 premises = ["Every contingently true existence proposition at w has an explanation there", "0879cb85-4cc2-4778-982c-e379f665e3f8"]
 conclusion = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
 axioms = []
+disambiguations = ["aeac9815-e863-4c42-b7be-89602a40ef61"]
 rule = "Transport the same absence witness, restrict factual coverage, then transfer to an existence token"
-meaning = "For an arbitrary bearer contingent at w, the existing failure_transport lemma and the directional truth bridge give contingency of its designated existence proposition. Restricted coverage gives an explanation at w, and the retained transfer premise supplies a token for the same bearer and world. This is a genuine conditional support alternative for the root-reaching local token premise. Coverage of facts other than existence facts is unused; truth calibration, intended token coverage, adequacy and later causal bridges remain obligations."
+meaning = "For an arbitrary bearer contingent at w, the existing failure_transport lemma and the directional truth bridge give contingency of its designated existence proposition. Restricted coverage gives an explanation at w, and the retained transfer premise supplies a token for the same bearer and world. This is a genuine conditional support alternative for the root-reaching local token premise. Coverage of facts other than existence facts is unused; truth calibration, intended token coverage, adequacy, BX1, BX2 and the later root commitments remain obligations."
 
 [[argument]]
 id = "Check nonvacuous strict weakness of contingent existence-fact coverage"
@@ -86,7 +87,7 @@ conclusion = "A brute contingent bearer permits downstream explanation and a dis
 axioms = []
 sense_mixing_control = true
 rule = "Inspect the three fixed worlds and their separate explanatory, causal and epistemic relations"
-meaning = "The brute bearer's absence at c refutes the restricted coverage principle, while its ordinary cause and explanation edge to the detector and the reverse epistemic-support edge remain. The detector exists only where the same bearer exists, and the bearer can exist without the detector. This exposes the extra modal or epistemic premise needed to infer, from a brute foundation, duplicate evidence that has no cause. The support assignment and world inventory are stipulated; no complete epistemology or metaphysical possibility claim follows."
+meaning = "The brute bearer's absence at c refutes the restricted coverage principle, while its `Causes` and explanation edges to the detector and the reverse epistemic-support edge remain. The detector exists only where the same bearer exists, and the bearer can exist without the detector. This exposes the extra modal or epistemic premise needed to infer, from a brute foundation, duplicate evidence with no incoming `Causes` edge. The support assignment and world inventory are stipulated; no complete epistemology or metaphysical possibility claim follows."
 
 [[relation]]
 id = "Universal contingent-fact PSR strictly strengthens contingent existence-fact coverage"

@@ -1,0 +1,25 @@
+{
+  "id": "aeac9815-e863-4c42-b7be-89602a40ef61",
+  "label": "Fact contingency versus bearer contingency",
+  "term": "contingency (of a fact; of a bearer)",
+  "sense_definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d"
+  ],
+  "resolution": "Fact contingency (FACT_VERSUS_BEARER_CONTINGENCY_1, `PSRStrength.Contingent`) applies to a fact of the arena: it holds at w and fails at some accessible world. Bearer contingency (FACT_VERSUS_BEARER_CONTINGENCY_2, `ContingentAt`) applies to an individual over `ExistsAt`: it is present at w and absent at some accessible world. Neither substitutes for the other. Bearer contingency yields contingency of the bearer's designated fact only through the directional bridge of 1cd46e06 (clause 1, with `failure_transport`); the converse step needs the other direction of `Coherent`.",
+  "term_label": "FACT_VERSUS_BEARER_CONTINGENCY",
+  "senses": [
+    {
+      "id": "7d2b4a54-7211-4345-9297-08af7b731bd9",
+      "label": "FACT_VERSUS_BEARER_CONTINGENCY_1",
+      "definition_id": "0671e02a-85d8-4a82-b733-898e4addd3c7",
+      "lean_declaration": "TruthCore.Explanation.PSRStrength.Contingent"
+    },
+    {
+      "id": "ebe174b1-f28f-4380-9177-a036c0ff49af",
+      "label": "FACT_VERSUS_BEARER_CONTINGENCY_2",
+      "definition_id": "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+      "lean_declaration": "TruthCore.German.Kant.CosmologicalInference.ContingentAt"
+    }
+  ]
+}

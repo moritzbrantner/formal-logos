@@ -1,7 +1,7 @@
 {
   "id": "508be347-d2aa-423a-af4e-0d6535e3b70c",
   "label": "A brute contingent bearer permits downstream explanation and a discriminating datum",
-  "paraphrase": "Closed finite control. In primitiveArena at a, both the bearer and detector exist contingently. The bearer's existence is unexplained; the bearer explains the detector and is its ordinary cause. The detector datum supports belief in that same bearer. The representation is coherent, explanations factive and contingently irreflexive, and contingent explanations modally independent of their targets. All admitted evidence is true; in every represented accessible world, the detector's existence entails the bearer's. Contingent existence-image coverage fails. This is neither knowledge nor empirical reliability nor a demonstration that the represented alternatives exhaust the possibilities of epistemic relevance.",
+  "paraphrase": "Closed finite control. In primitiveArena at a, both the bearer and detector exist contingently. The bearer's existence is unexplained; the bearer explains the detector and has a `Causes` edge to it. The detector datum supports belief in that same bearer. The representation is coherent, explanations factive and contingently irreflexive, and contingent explanations modally independent of their targets. All admitted evidence is true; in every represented accessible world, the detector's existence entails the bearer's. Contingent existence-image coverage fails. Its epistemic content is only the stipulated support edge, the truth of admitted evidence and the entailment over the represented worlds; no further epistemic standing, empirical reliability or exhaustiveness of the represented alternatives is claimed.",
   "lean_declaration": "TruthCore.Explanation.ContingentExistenceScope.BruteBearerControl",
   "definition_ids": [
     "c29db459-b22c-430c-9305-3a15cc44426a",
@@ -19,6 +19,7 @@
     "f9e260b1-c206-5d41-a054-fac13cf68e67",
     "a61d3807-50e9-595e-9011-9123fd606a4b",
     "f7bae38e-9b21-54fe-8236-2646c230568b",
-    "35fa7162-6cb3-52e1-ac5b-66afc318c74f"
+    "35fa7162-6cb3-52e1-ac5b-66afc318c74f",
+    "aeac9815-e863-4c42-b7be-89602a40ef61"
   ]
 }
