@@ -1117,6 +1117,7 @@ pub fn coverage_split(loaded: &lexicon::Loaded, definitions: &[Definition]) -> V
         for (word, trace) in &scan.occurrences {
             let key = match trace {
                 lexicon::Trace::Untraced => "untraced",
+                lexicon::Trace::DefinitionTag(id) => weakest(&mut std::iter::once(id)),
                 lexicon::Trace::Tag(ids) => {
                     let mut senses = ids
                         .iter()
