@@ -1,0 +1,16 @@
+{
+  "id": "a7bb40e8-7191-454e-8fa7-05655bfcc684",
+  "label": "EMINENT_4: objective eminent intellectual containment (IntrinsicExemplarEminence)",
+  "term": "objective eminence of intellect (IntrinsicExemplarEminence)",
+  "definition": "IntrinsicExemplarEminence OwnBeing ownForm HasOwnForm PrimaryAbout Norms CausesEsse About Correct Apprehends Grounded g: g satisfies OwnBeing; g HasOwnForm with ownForm g, which is PrimaryAbout g; g bears the primitive norm-setting relation Norms to each Correct self-directed content that something whose esse g causes (CausesEsse) apprehends; and some x ≠ g whose esse g causes has `IntrinsicSelfKnowledge` (`ProducesActualKnower`). It is an objective reading of the eminence of intellect in #1892: g sets the norm of the correct content of an actual effect that knows itself, and the definition does not say that g itself HAS_INTELLECT_1. Distinguishing conditions: it is stronger than a mere capacity of g to produce such an effect, since it requires an actual one and the norm relation; it is not HAS_INTELLECT_1 or the q.14 act of understanding; it is not substituted for IN_ACT_4 or for virtual act (IN_ACT_2). HasOwnForm, PrimaryAbout and Norms are otherwise unconstrained primitives. OPEN: whether this counts as higher-mode possession of the perfection of understanding, or only as an object of understanding without understanding.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.IntentionalExemplarExtension.ObjectiveEminence.IntrinsicExemplarEminence",
+  "note": "Stipulative analyst notion, attribution deferred; the C4 objective-eminence fork of #1892 (attempt 58750abd), stated in the module IntentionalExemplarExtension and used there only by unregistered helpers and controls. This record gives the #1892 'objective eminence' its definition; it leaves those declarations as they are.",
+  "definition_ids": [
+    "07f3fb85-6036-4e42-8eb8-a18db846719f",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "8ce4f4d6-a221-5db8-aef5-2f0babdfb416",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"
+  ]
+}

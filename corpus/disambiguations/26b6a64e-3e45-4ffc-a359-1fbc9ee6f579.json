@@ -21,5 +21,8 @@
       "definition_id": "859d4d67-1527-4783-95cd-498f9056dfe3",
       "lean_declaration": "TruthCore.Causality.CartesianAdequacy.WholeEffectContainmentInTotalCause"
     }
+  ],
+  "disambiguation_ids": [
+    "7d5d7291-2bc1-4614-8107-ccdd29ac62fd"
   ]
 }

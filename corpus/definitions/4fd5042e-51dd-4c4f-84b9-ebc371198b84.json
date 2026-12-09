@@ -1,0 +1,13 @@
+{
+  "id": "4fd5042e-51dd-4c4f-84b9-ebc371198b84",
+  "label": "EMINENT_2: Cartesian containment of a perfection not had formally but supplied by one that is",
+  "term": "eminent containment, Cartesian (CartesianEminentlyContains)",
+  "definition": "CartesianEminentlyContains Formal SuppliesPlaceOf x r: x does not have the perfection r formally, and x has formally some perfection q that suffices to take the place of r (SuppliesPlaceOf q r). It formalizes the eminent clause of the Second Replies paraphrase in DEF 705f28fe: what is present differs in quality but suffices to take the perfection's place. Formal is a parameter for formal possession; SuppliesPlaceOf is an explicitly primitive relation between perfections. Distinguishing conditions: it excludes formal possession of r (cartesianEminent_not_formal); it is not Aquinas's virtual act (IN_ACT_2, ActFrame.InActVirtually, a power to produce r), with which no definition relates it: the two are independent in the models of cartesianEminence_virtualAct_independent. OPEN semantic obligation: when one perfection suffices to take the place of another; no record specifies SuppliesPlaceOf.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.PerfectionSenseRelations.CartesianEminentlyContains",
+  "note": "Stipulative analyst formalization, attribution deferred: the sourced prose is DEF 705f28fe (Second Replies, Definition IV), whose disjunction formally-or-eminently is CartesianFormallyOrEminentlyContains. Introduced for the EMINENT disambiguation (7d5d7291-2bc1-4614-8107-ccdd29ac62fd).",
+  "definition_ids": [
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "8ce4f4d6-a221-5db8-aef5-2f0babdfb416"
+  ]
+}

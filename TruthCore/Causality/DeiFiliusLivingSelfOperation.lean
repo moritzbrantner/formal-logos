@@ -6,7 +6,7 @@ public import TruthCore.Causality.SelfOperationLife
 /-! *Vivus* at the spine's root through the self-operation route
 
 `DeiFiliusAttributeField` gives the living conjunct of `DeiFiliusAttributes`
-(LIVING_1, the timeless primitive `Primitives.Lives`) at the spine's root only
+(LIVING_1, the tenseless primitive `Primitives.Lives`, with no time index) at the spine's root only
 through the open bridge `IntellectualIsLiving` (whatever has intellect lives).
 The corpus already derives a time-indexed life for pure act:
 `STMT-PURE-ACT-LIVES` (`PureActLivesReading`: whatever is in potency in no
@@ -26,8 +26,10 @@ potency in itself; q.10 a.1 co. supports only the weaker "is not altogether
 immutable", and q.9 a.1 does not cover beginning or ceasing to live) would make
 its life at some time not a temporary episode. That motivation covers only the
 step from some time to every time of the frame; the further step from life at
-every time to the timeless LIVING_1 (sempiternal versus eternal, #979) is not
-motivated by it and is carried by the bridge alone. `Primitives.Lives` stays
+every time to LIVING_1, which drops the time index, is not motivated by it and
+is carried by the bridge alone. That step is not the step from sempiternity to
+timeless eternity (#979): LIVING_1 has no succession clause and holds of animals
+(DEF `f91f5056`), and eternity is the separate conjunct ETERNAL_1. `Primitives.Lives` stays
 primitive. `LivesSomeTime` is a reducible definition, so LIVING_2 is
 distinguished from a raw `∃ t, LivesAt g t` only nominally. The unrestricted
 version `LifeAtSomeTimeIsLiving` is recorded for comparison and is not used.
@@ -43,7 +45,7 @@ open TruthCore.Causality.DeiFiliusAttributeField
 
 /-- Open sense bridge LIVING_2 → LIVING_1, restricted to pure act: whatever is in
 potency in no respect and lives at some time of the duration frame lives
-(timeless `Primitives.Lives`). Partly motivated by the open premise
+(tenseless `Primitives.Lives`, no time index). Partly motivated by the open premise
 `STMT-LIFE-BOUNDARY-REQUIRES-POTENCY` (no beginning or end of life without
 potency), which covers only some time to every time; not derived. -/
 def PureActLifeAtSomeTimeIsLiving {Being Respect Time : Type}
@@ -52,7 +54,7 @@ def PureActLifeAtSomeTimeIsLiving {Being Respect Time : Type}
   ∀ g, PureAct InPotency g → LivesSomeTime LivesAt g → D.Lives g
 
 /-- The unrestricted sense bridge, for comparison only (not used by any
-argument): whatever lives at some time of the frame lives timelessly. It is
+argument): whatever lives at some time of the frame lives, tenselessly. It is
 strictly stronger than `PureActLifeAtSomeTimeIsLiving` (`Control.Controls`
 part 4); a being that lived once and is in potency is the case where the two
 come apart. -/

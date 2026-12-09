@@ -1,6 +1,6 @@
 {
   "id": "c4fb87a6-047d-5f3d-b3e3-8dc0c4bbc946",
-  "label": "Every pure perfection is a perfection of being",
+  "label": "Every PURE_1 perfection is a perfection of being",
   "legacy_id": "STMT-PURE-PERFECTIONS-PERTAIN-TO-BEING",
   "paraphrase": "Every pure perfection is a perfection of being. Restricts ST I q.4 a.2's 'the perfections of all things pertain to the perfection of being' to pure perfections.",
   "lean_declaration": "TruthCore.Causality.WholePowerPerfection.PurePerfectionsPertainToBeing",

@@ -40,7 +40,7 @@ disambiguations = []
 
 [[statement]]
 id = "11437cb4-494a-47c3-b70b-7d66d4a25c78"
-label = "Every pure perfection is had in act by something"
+label = "Every PURE_1 perfection is had in act by something"
 lean = "PurePerfectionsActualSomewhere"
 paraphrase = "OPEN, analyst formulation, attribution deferred: for every pure perfection d some being has d in act (for wisdom and life, the creatures in which they are found). It restricts the inclusion step to perfections that are actual somewhere."
 definitions = ["65e38ffa-5a1c-55d0-935c-6538d843b780", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
@@ -48,7 +48,7 @@ disambiguations = []
 
 [[statement]]
 id = "fdd2213a-90ee-4f7c-86cd-ca4872549bd6"
-label = "A pure perfection actual through esse is a perfection of esse itself"
+label = "A PURE_1 perfection actual through esse is a perfection of esse itself"
 lean = "ActualizedPureIsOfEsse"
 paraphrase = "OPEN, analyst formulation, attribution deferred: for every x and pure perfection d, if d is actual in x through esse (the frame field, intended as ACTUALIZED_THROUGH_2; sense-neutral as above) then d is a perfection of esse itself (PERFECTION_OF_BEING_2, intensive esse). With R-dep, the first 'unde' and the witness premise it is equivalent to R-act2 (254ee26f). The text closest to it is the q.4 a.2 sentence 'omnium autem perfectiones pertinent ad perfectionem essendi' (5c5281dd) read constitutively, the sentence whose ground is under test."
 definitions = ["82ab06d0-5328-4d85-b3a2-4a13532d9524", "0a2bf1a0-bfc5-45d7-966a-a28919b6e847", "65e38ffa-5a1c-55d0-935c-6538d843b780", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"]
