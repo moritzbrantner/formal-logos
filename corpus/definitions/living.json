@@ -3,7 +3,7 @@
   "label": "Living, operating from oneself: Lives x: x lives, i.e. operates from itself and not as moved by…",
   "legacy_id": "DEF-LIVING",
   "term": "living (vivere), operating from oneself",
-  "definition": "`Lives x`: x lives, i.e. operates from itself and not as moved by another (ST I q.18 a.3 co.: vivere dicuntur aliqua secundum quod operantur ex seipsis). A tenseless predicate (no time index), distinct from DEF-LIFE-PRESENT-AT (life present at a time) and from timeless eternity (ETERNAL_1). Example: an animal, a thinker; counterexample: a stone. Nothing fixes degrees of life.",
+  "definition": "`Lives x`: x lives (the content of LIVING_1), i.e. operates from itself and not as moved by another (ST I q.18 a.3 co.: vivere dicuntur aliqua secundum quod operantur ex seipsis). A tenseless predicate (no time index), distinct from DEF-LIFE-PRESENT-AT (present at a time) and from timeless eternity (ETERNAL_1). Example: an animal, a thinker; counterexample: a stone. Nothing fixes degrees of it.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.MotionMapsBatch1.ThinkerLives",
   "note": "Analyst vocabulary. AQUINAS-ST-I-Q18-A3-HIGHEST-LIFE records the q.18 a.3 sense (things live insofar as they act from themselves); a sourced definition would need that claim to state the definition, not only the highest-life thesis."

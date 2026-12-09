@@ -3,5 +3,8 @@
   "label": "nominal (ordinary)",
   "lemma": "nominal",
   "class": "ordinary",
-  "gloss": "In name only, or concerning names."
+  "gloss": "In name only, or concerning names.",
+  "forms": [
+    "nominally"
+  ]
 }
