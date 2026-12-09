@@ -479,3 +479,82 @@ diagnostic (scale, not progress): verified results not reaching the root 2 -> 2
         (Some(2), Some(2))
     );
 }
+
+const GATE: [&str; 4] = ["lexicon", "check", "--base", "BASE"];
+
+/// `truth lexicon check --base BASE`, which must pass.
+fn lexicon_gate(root: &Path) -> Value {
+    let output = run_args(root, &GATE);
+    assert!(
+        output.status.success(),
+        "{}",
+        String::from_utf8_lossy(&output.stdout)
+    );
+    serde_json::from_slice(&output.stdout).unwrap()
+}
+
+/// The diff-scoped lexicon gate (#1652) reads the base from Git like the
+/// other `--base` gates: untraced prose the base already had is not judged;
+/// a statement new since the base fails (exit 1, `lexicon_gate`) until its
+/// words are traced, and only while `strict` is set.
+#[test]
+fn the_lexicon_gate_fails_on_new_untraced_prose_only() {
+    let directory = TempDir::new("lexicon");
+    let root = directory.0.as_path();
+    git(root, &["init", "-q"]);
+    let config = |strict: bool| {
+        format!(
+            r#"{{"schema_version": 1, "strict": {strict}, "strict_token_coverage": 0.95, "strict_scope": "changed"}}"#
+        )
+    };
+    write(root, "corpus/lexicon-config.json", &config(true));
+    const ENTRY: &str = "44444444-4444-4444-8444-444444444444";
+    write(
+        root,
+        &format!("corpus/lexicon/{ENTRY}.json"),
+        &format!(
+            r#"{{"id": "{ENTRY}", "label": "fixture (ordinary)", "lemma": "fixture", "class": "ordinary", "gloss": "A test record."}}"#
+        ),
+    );
+    write(
+        root,
+        "corpus/statements/a.json",
+        &format!(r#"{{"id": "{A}", "label": "A", "paraphrase": "Untraced legacy prose."}}"#),
+    );
+    git(root, &["add", "-A"]);
+    git(root, &["commit", "-qm", "base"]);
+    git(root, &["tag", "BASE"]);
+
+    let passed = lexicon_gate(root);
+    assert_eq!(passed["ok"], true);
+    assert_eq!(passed["changed_fields"], 0);
+    assert_eq!(passed["earlier_fields"], 1);
+
+    let new = format!(r#"{{"id": "{ROOT}", "label": "ROOT", "paraphrase": "Fixture prose."}}"#);
+    write(root, "corpus/statements/root.json", &new);
+    let failed = run_args(root, &GATE);
+    assert_eq!(failed.status.code(), Some(1));
+    let error: Value = serde_json::from_slice(&failed.stderr).unwrap();
+    assert_eq!(error["error"]["code"], "lexicon_gate", "{error}");
+    assert!(
+        error["error"]["message"]
+            .as_str()
+            .unwrap()
+            .contains("root.json: paraphrase: 1 untraced word: 'prose'"),
+        "{error}"
+    );
+    // Not strict: the same finding is a warning and the gate passes.
+    write(root, "corpus/lexicon-config.json", &config(false));
+    let warned = lexicon_gate(root);
+    assert_eq!(
+        (warned["ok"].clone(), warned["failing_fields"].clone()),
+        (true.into(), 1.into())
+    );
+    write(root, "corpus/lexicon-config.json", &config(true));
+    write(
+        root,
+        "corpus/statements/root.json",
+        &format!(r#"{{"id": "{ROOT}", "label": "ROOT", "paraphrase": "Fixture."}}"#),
+    );
+    assert_eq!(lexicon_gate(root)["ok"], true);
+}

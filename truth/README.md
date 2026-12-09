@@ -231,14 +231,16 @@ Python scripts (`configuration_report/`, `strength/`,
 
 ## `lexicon`
 
-`truth lexicon (show WORD | untraced | coverage | check | bootstrap | allowlist | ratchet --base REV)`
+`truth lexicon (show WORD | untraced | coverage | check [--base REV] | bootstrap | allowlist | ratchet --base REV)`
 traces corpus prose to `corpus/lexicon/` (#1652, `docs/lexicon.md`). It has no Python
 counterpart: `truth check` runs the lexicon check after the ported validation (a
-per-field warning, or an error once `corpus/lexicon-config.json` sets `strict`, for a new
-or changed prose field that is not fully traced; one `warning: lexicon: …`
-summary line, kept out of `warnings` and ignored by the parity test, for the allowlisted
-backlog), and CI runs `lexicon ratchet` so `corpus/lexicon-allowlist.json` only shrinks.
-The library is `truth/src/lexicon/`.
+per-field warning for a prose field outside the allowlist that is not fully traced, an
+error only when `corpus/lexicon-config.json` sets `strict` with `strict_scope` `all`;
+one `warning: lexicon: …` summary line, kept out of `warnings` and ignored by the parity
+test, for the allowlisted backlog). On pull requests CI runs `lexicon check --base` (the
+diff-scoped gate: with `strict` set, a prose field new or changed since the base fails
+unless fully traced) and `lexicon ratchet`, so `corpus/lexicon-allowlist.json` only
+shrinks. The library is `truth/src/lexicon/`.
 
 ## `definitions`
 
