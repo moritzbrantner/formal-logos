@@ -1,6 +1,6 @@
 {
   "id": "b1a86380-f0ac-474f-ba54-93369d553d0c",
-  "label": "Selected-world calibration gives an underived CONCRETE_6 witness",
+  "label": "Selected-world calibration gives an underived profile-concrete witness",
   "argument_id": "3c9ad112-5a01-4f54-8e86-7f08d133bb16",
   "challenge_module": "TruthCore.Results.Causality.UnderivedConcreteness.Challenge",
   "solution_module": "TruthCore.Results.Causality.UnderivedConcreteness.Solution",

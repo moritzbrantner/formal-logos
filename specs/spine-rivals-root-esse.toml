@@ -44,10 +44,11 @@ definitions = ["Thin existence: existents of the selected world have no act of b
 disambiguations = ["DISAMB-EXISTENCE-ESSE-SUPPORT", "DISAMB-IN-ACT"]
 
 [[statement]]
-id = "Some actual concretum has a distinct existing cause of its esse that is not CONCRETE_6"
+id = "4c9908ba-d2e6-455a-a3ea-0e0354ca2eed"
+label = "Some actual concretum has a distinct existing cause of its esse that is not profile-concrete"
 lean = "SomeEsseCauseNonConcrete"
 paraphrase = "Rival framework commitment, unattributed (motivated by Platonic Forms or governing laws as causes of being): for some distinct c and x, x is concrete and exists at w, c causes x's esse, c exists at w, and c is not concrete. Whether the selected relation holds between c and x is left open."
-definitions = ["Non-concrete cause of an actual concretum's esse", "DEF-ESSE-CAUSE-IS-ACTUAL-CONCRETE-GROUND", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-CAUSE-OF-PERFECTION", "DEF-CONCRETE-ESSE-IN-RE"]
+definitions = ["Non-concrete cause of an actual concretum's esse", "DEF-ESSE-CAUSE-IS-ACTUAL-CONCRETE-GROUND", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-CAUSE-OF-PERFECTION"]
 disambiguations = ["DISAMB-CAUSE", "DISAMB-EXISTENCE-ESSE-SUPPORT", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]
@@ -65,10 +66,11 @@ definitions = ["Mere conservation: a universal cause of esse leaves a perfection
 disambiguations = ["DISAMB-CAUSE", "DISAMB-IN-ACT"]
 
 [[statement]]
-id = "Something not CONCRETE_6 is SIMPLY_PRIOR_1 to a distinct actual concretum"
+id = "37d59118-248d-4b53-adf9-fe4477e0bd46"
+label = "Something not profile-concrete is SIMPLY_PRIOR_1 to a distinct actual concretum"
 lean = "SomeSimplyPriorNonConcrete"
 paraphrase = "Rival framework commitment, unattributed (motivated by Platonism about priority): for some distinct y and x, y is simply prior to x, x is concrete and exists at w, and y is not concrete. It does not say that y is absent from w, and the priority is not temporal."
-definitions = ["Non-concrete item simply prior to an actual concretum", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-SIMPLE-PRIORITY", "DEF-CONCRETE-ESSE-IN-RE"]
+definitions = ["Non-concrete item simply prior to an actual concretum", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-SIMPLE-PRIORITY"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]
@@ -283,7 +285,7 @@ meaning = "Rival test for the esse-cause bridge against its smallest consumer, R
 
 [[argument.research_comparisons]]
 target_statement_id = "STMT-ESSE-CAUSE-IS-ACTUAL-CONCRETE-GROUND"
-rival_statement_id = "Some actual concretum has a distinct existing cause of its esse that is not CONCRETE_6"
+rival_statement_id = "4c9908ba-d2e6-455a-a3ea-0e0354ca2eed"
 sense_definition_id = "Non-concrete cause of an actual concretum's esse"
 outcome = "model-witnessed"
 conditions = "Control.formCause at world false with formCauses and formParticipates: the rival, ContingentConcretumParticipatesEsse and ParticipatedEsseHasDistinctCause hold; EveryContingentGroundedAt fails. Consumer tested: Round2Grounding.contingentGroundedViaParticipation."
@@ -346,7 +348,7 @@ meaning = "Rival test for the simple-priority bridge against its smallest consum
 
 [[argument.research_comparisons]]
 target_statement_id = "STMT-SIMPLY-PRIOR-IS-ACTUAL-CONCRETE-GROUND"
-rival_statement_id = "Something not CONCRETE_6 is SIMPLY_PRIOR_1 to a distinct actual concretum"
+rival_statement_id = "37d59118-248d-4b53-adf9-fe4477e0bd46"
 sense_definition_id = "Non-concrete item simply prior to an actual concretum"
 outcome = "model-witnessed"
 conditions = "Control.abstractPrior at its one world with abstractPriorTo: the rival, concrete population, WholeRosterNotTrapped, EveryContingentGroundedAt and excluded middle hold; NecessaryActualFirstAt fails. Consumer tested: NecessaryFirstBeing.necessaryFirst."
@@ -469,7 +471,7 @@ note = "Same Ontic model, InAct, esse and world. Stronger than the negation: no 
 [[relation]]
 id = "A non-concrete esse cause is an alternative to the esse-cause bridge"
 subject_kind = "statement"
-subject_id = "Some actual concretum has a distinct existing cause of its esse that is not CONCRETE_6"
+subject_id = "4c9908ba-d2e6-455a-a3ea-0e0354ca2eed"
 predicate = "alternative_to"
 object_kind = "statement"
 object_id = "STMT-ESSE-CAUSE-IS-ACTUAL-CONCRETE-GROUND"
@@ -496,7 +498,7 @@ note = "Same InAct, CausesIn and esse. Stronger than the negation: names the sec
 [[relation]]
 id = "Non-concrete simple priority is an alternative to the simple-priority bridge"
 subject_kind = "statement"
-subject_id = "Something not CONCRETE_6 is SIMPLY_PRIOR_1 to a distinct actual concretum"
+subject_id = "37d59118-248d-4b53-adf9-fe4477e0bd46"
 predicate = "alternative_to"
 object_kind = "statement"
 object_id = "STMT-SIMPLY-PRIOR-IS-ACTUAL-CONCRETE-GROUND"

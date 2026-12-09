@@ -4,6 +4,8 @@
 //! - `untraced [--limit N]` — untraced words by frequency (the L2 worklist);
 //! - `coverage [--limit N]` — token and type coverage, top untraced words;
 //! - `check` — the lexicon part of `truth check` on its own;
+//! - `check --base REV` — the diff-scoped gate: a prose field new or
+//!   changed since REV must be fully traced (fails while `strict` is set);
 //! - `bootstrap [--write]` — function-word and technical entries;
 //! - `allowlist [--write]` — regenerate the shrink-only allowlist (seeds it
 //!   when absent, otherwise only removes what is no longer needed);
@@ -55,13 +57,13 @@ fn run(args: &Args, operands: &[&str]) -> Output {
             "lexicon requires show, untraced, coverage, check, bootstrap, allowlist or ratchet",
         ));
     };
-    let revisions = *sub == "ratchet";
+    let revisions = matches!(*sub, "ratchet" | "check");
     args.check_options(Accepts {
         revisions,
         ..Accepts::default()
     })?;
     if args.frontier.head.is_some() {
-        return Err(usage("lexicon ratchet takes --base only"));
+        return Err(usage("lexicon ratchet and check take --base only"));
     }
     if args.write && !matches!(*sub, "bootstrap" | "allowlist") {
         return Err(usage(
@@ -110,19 +112,22 @@ fn run(args: &Args, operands: &[&str]) -> Output {
         }
         ("check", []) => match lexicon::check(&args.root).map_err(error)? {
             None => Err(error(format!("{} does not exist", lexicon::DIRECTORY))),
-            Some(report) => {
-                let summary = report.summary();
-                let mut text: Vec<String> = report
-                    .new_violations
-                    .iter()
-                    .map(|line| format!("warning: lexicon: {line}"))
-                    .collect();
-                text.push(summary.clone());
-                Ok((
-                    json!({"schema_version": 1, "ok": true, "summary": summary, "strict": report.strict, "new_violations": report.new_violations, "warnings": report.warnings}),
-                    Some(text.join("\n")),
-                ))
-            }
+            Some(report) => match args.frontier.base.as_deref() {
+                Some(base) => base_gate(args, base),
+                None => {
+                    let summary = report.summary();
+                    let mut text: Vec<String> = report
+                        .new_violations
+                        .iter()
+                        .map(|line| format!("warning: lexicon: {line}"))
+                        .collect();
+                    text.push(summary.clone());
+                    Ok((
+                        json!({"schema_version": 1, "ok": true, "summary": summary, "strict": report.strict, "strict_scope": report.scope.name(), "new_violations": report.new_violations, "warnings": report.warnings}),
+                        Some(text.join("\n")),
+                    ))
+                }
+            },
         },
         ("bootstrap", []) => {
             let corpus = truth::Corpus::load(&args.root)
@@ -235,9 +240,43 @@ fn run(args: &Args, operands: &[&str]) -> Output {
             ))
         }
         _ => Err(usage(
-            "usage: truth lexicon (show WORD | untraced | coverage | check | bootstrap [--write] | allowlist [--write] | ratchet --base REV)",
+            "usage: truth lexicon (show WORD | untraced | coverage | check [--base REV] | bootstrap [--write] | allowlist [--write] | ratchet --base REV)",
         )),
     }
+}
+
+/// `check --base REV`: the diff-scoped gate (`lexicon::gate`). It fails
+/// (exit 1) when `strict` is set and a prose field new or changed since REV
+/// has an untraced word or an unlinked multi-sense word.
+fn base_gate(args: &Args, base: &str) -> Output {
+    let loaded = loaded(args)?;
+    let gate = lexicon::revision_gate(&args.root, &loaded, base)
+        .map_err(|message| (1, json!({"code": "revision_error", "message": message})))?;
+    let text = gate.format(base);
+    let value = json!({
+        "schema_version": 1,
+        "ok": !gate.failed(),
+        "base": base,
+        "enforced": gate.enforced,
+        "changed_fields": gate.changed,
+        "failing_fields": gate.failing,
+        "untraced": gate.untraced,
+        "unlinked": gate.unlinked,
+        "violations": gate.violations,
+        "inherited": gate.inherited,
+        "earlier_fields": gate.earlier_fields,
+    });
+    if !gate.failed() {
+        return Ok((value, Some(text)));
+    }
+    Err(if args.machine {
+        let mut value = value;
+        value["code"] = json!("lexicon_gate");
+        value["message"] = json!(text);
+        (1, value)
+    } else {
+        super::raw(1, format!("{text}\n"))
+    })
 }
 
 /// The formal status of every definition (#1652 L3), from the committed
@@ -443,9 +482,18 @@ fn show_text(value: &Value) -> String {
             use_["field"].as_str().unwrap_or_default(),
             use_["label"].as_str().unwrap_or_default(),
             if use_["unlinked"] == json!(true) {
-                "  [links none of its senses]"
+                "  [links none of its senses]".to_owned()
+            } else if let Some(links) = use_["inherited"].as_array() {
+                format!(
+                    "  [linked only through {}]",
+                    links
+                        .iter()
+                        .filter_map(Value::as_str)
+                        .collect::<Vec<_>>()
+                        .join("; ")
+                )
             } else {
-                ""
+                String::new()
             }
         ));
     }
@@ -492,7 +540,9 @@ fn coverage_text(value: &Value) -> String {
                 100.0 * threshold,
                 100.0 * coverage,
                 value["tokens_to_threshold"],
-                if value["strict"] == json!(true) {
+                if value["strict"] == json!(true) && value["strict_scope"] == json!("changed") {
+                    "on for fields new or changed since the base (`lexicon check --base`)"
+                } else if value["strict"] == json!(true) {
                     "on"
                 } else if coverage >= threshold {
                     "off — threshold reached, set strict in corpus/lexicon-config.json"

@@ -71,6 +71,8 @@ step "connectivity gate (new statements join the root component or record a conn
   target/release/truth connectivity --base "$base"
 step "placement gate (new results reach the root, are placed, or record a connection_plan)" \
   target/release/truth orphans --base "$base" --gate
+step "lexicon gate (new or changed prose fields are fully traced and link their senses)" \
+  target/release/truth lexicon check --base "$base"
 step "type metadata lints (warnings; reads the bind-check cache, never fails)" \
   target/release/truth type-lints --base "$base"
 step "batch specs regenerate their records" python3 scripts/argument_batch.py records --check specs/*.toml
