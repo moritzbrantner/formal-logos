@@ -1,15 +1,17 @@
 {
   "id": "b93d51ba-1b2a-5bc2-bc72-4b9497a14c2a",
-  "label": "A potential can be inactive: in some situation some being is in POTENCY_1 in a respect without…",
+  "label": "A potential can be inactive: in some situation some being is in POTENCY_2 in a respect without…",
   "legacy_id": "STMT-POTENCY-CAN-BE-INACTIVE",
   "paraphrase": "A potential can be inactive: in some situation (a time, or a possible state of things) some being is in potency in a respect without being moved in it, as a buildable that is not being built. It does not say that any potency is inactive in the situation the case's premises describe.",
   "lean_declaration": "TruthCore.Greek.Aristotle.Physics.PotencyCanBeInactiveReading",
   "definition_ids": [
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
   ],
   "disambiguation_ids": [
-    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
-  ]
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
+  ],
+  "note": "#2350: its InPotencyAt binder is the case's free potency predicate indexed by situations (the Physics module's reading steps read 'the buildable' with the case's InPotency), so the record links DEF-INDEPENDENT-POTENCY (POTENCY_2), not the adopted DEF-POTENCY, and the binder carries the POTENCY_2 tag. No argument or result uses it; an adopted reading (capable of the respect and not in act in it) would be a separate sibling statement, created only when a route needs it."
 }

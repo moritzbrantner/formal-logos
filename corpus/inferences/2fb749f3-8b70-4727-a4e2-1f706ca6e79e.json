@@ -1,0 +1,10 @@
+{
+  "id": "2fb749f3-8b70-4727-a4e2-1f706ca6e79e",
+  "label": "T schema relation of NECESSARY_17 and NECESSARY_2, checked (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "22007d4d-f9ef-4494-ba3c-5ea1d7a967a4",
+  "rule": "Instantiation of the schema's one-atom valuation with the existence of the fixed individual (FrameBox.necessaryAt_T_of_onticTSchemaValid)",
+  "meaning": "Premise-free derivation of the relation between the two senses under the T schema premise (STMT-ONTIC-T-SCHEMA), which the sense fork declares as a NECESSARY_17 -> NECESSARY_2 sense bridge with no passage between the senses (#2408): given the schema for every valuation, take the valuation 'x exists'; the schema's antecedent at w is then the frame box of x's existence, which is NECESSARY_2 of x at w (necessaryAt_iff, definitional), and its consequent is x's existence at w. The conclusion names both sense declarations (FrameNecessaryAt through Valid and Holds; NecessaryAt) and is declared as its own conclusion bridge (owner decision 2026-11-08). Non-trivial: the T law of NECESSARY_2 (the relation's consequent) fails on the step frame of the control, so it is not derivable without the schema antecedent (#1376); the relation itself is premise-free.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

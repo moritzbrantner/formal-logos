@@ -1,6 +1,6 @@
 {
   "id": "9e152f71-34b4-4c8c-97a2-6b3b6164a4e4",
-  "label": "KTB route frame entails the B schema of the route's NECESSARY_2 box (inference)",
+  "label": "KTB route frame entails the B schema of the route frame's NECESSARY_17 box (inference)",
   "input_statement_ids": [
     "60795e6e-1fe1-5c55-9718-bc2a22867244"
   ],

@@ -8,11 +8,12 @@
   "interpretation": "Aquinas' proof that no sempiternal being is in potency: every potency is at once of the contradictory (omnis potentia simul est contradictionis), said of passive potency, by which a thing is possible to be and not to be, simply or in a respect (n. 2); what is possible to be can also not be in act (n. 3); what can not be is corruptible, simply or in the respect in which it can not be, as a body that can fail to be in a place is corruptible in place (n. 4): 'Relinquitur ergo, quod omne quod est in potentia, inquantum huiusmodi, corruptibile est.' Read per respect in the case's vocabulary: whatever is in potency in r can fail to be r (CanFailToBe x r). The reading does not make potency in an accidental respect a capacity to fail to be in substance, and it encodes 'can' as a primitive, not as quantification over situations.",
   "status": "formalized",
   "definition_ids": [
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "c8113f31-6208-5992-9ca4-712887a4594b",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
   ],
   "disambiguation_ids": [
-    "ed4f1f3f-d0c2-57b7-8ce7-52245db29d79"
+    "ed4f1f3f-d0c2-57b7-8ce7-52245db29d79",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }
