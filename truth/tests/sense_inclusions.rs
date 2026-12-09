@@ -547,6 +547,12 @@ const FIX_AB: &str = "TruthCore.Fix.fixAB";
 /// RES-AB's theorem (ARG-AB lists A). The marker counting is all that keeps
 /// T_3 unused (#2380).
 fn marked_fixture(name: &str, fillings: Option<Value>) -> Fixture {
+    marked_fixture_with(name, fillings, false)
+}
+
+/// [`marked_fixture`]; with `unbound`, RES-AB is first re-pointed at ARG-BC,
+/// so no result binds A and the export scans no theorem.
+fn marked_fixture_with(name: &str, fillings: Option<Value>, unbound: bool) -> Fixture {
     let fixture = fixture(name, ("stmtMarked", BOTH), ("stmtWeak", WEAKER), false);
     let root = &fixture.0;
     // A states T_1 and has a free proposition `P`; in a namespace, so that
@@ -571,10 +577,20 @@ fn marked_fixture(name: &str, fillings: Option<Value>) -> Fixture {
         spans["spans"][name] =
             json!({"module": "TruthCore.Fix.Solution", "start": line, "end": line});
     }
+    if unbound {
+        let mut result = read(root, "corpus/results/00-RES-AB.json");
+        // Re-pointed at ARG-BC, which does not list A.
+        result["argument_id"] = json!("79139f8b-4871-5213-9292-b73e0ee11a7d");
+        write(root, "corpus/results/00-RES-AB.json", &result);
+    }
     if let Some(fillings) = fillings {
+        let theorems = if unbound {
+            json!([])
+        } else {
+            json!([{"theorem": FIX_AB, "found": true, "fillings": fillings}])
+        };
         described.push(json!({"neutral_declaration": STMT_MARKED, "parameter": "P",
-            "index": 0, "own": [FIX_B],
-            "theorems": [{"theorem": FIX_AB, "found": true, "fillings": fillings}],
+            "index": 0, "own": [FIX_B], "theorems": theorems,
             "unfolded": [STMT_MARKED, FIX_AB]}));
     }
     described.push(spans);
@@ -653,5 +669,31 @@ fn a_neutral_marker_counts_only_with_respectful_fillings() {
     assert!(
         checks[&key].as_ref().unwrap_err().contains("changed"),
         "{checks:?}"
+    );
+}
+
+#[test]
+fn a_neutral_marker_on_an_unbound_declaration_does_not_count() {
+    // No result binds A: no binding data, so the marker does not count even
+    // though its (empty) entry is fresh; ARG-AD (no result) would otherwise
+    // hide its mixing.
+    let unbound = marked_fixture_with(
+        "marker-unbound",
+        Some(json!([{"filler": "P", "variable": true}])),
+        true,
+    );
+    let corpus = truth::Corpus::load(&unbound.0).unwrap();
+    let checks = truth::senses::neutral_checks(&unbound.0, &corpus).unwrap();
+    let key = ("T".to_owned(), STMT_MARKED.to_owned(), "P".to_owned());
+    let reason = checks[&key].as_ref().unwrap_err();
+    assert!(reason.contains("no result binds"), "{reason}");
+    let status = neutral_status(&unbound.0);
+    assert_eq!(status["counts"], json!(false));
+    assert!(
+        status["reason"]
+            .as_str()
+            .unwrap()
+            .contains("no result binds"),
+        "{status}"
     );
 }

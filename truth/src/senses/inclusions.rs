@@ -277,7 +277,7 @@ pub fn marker_inputs(
 
 /// Whether a marker counts for the used-sense rule (#2380): `Ok` only when
 /// its fresh entry was exported for the current sense set and result
-/// theorems and every filling is a theorem variable or reaches no sense
+/// theorems, at least one result binds the declaration, and every filling is a theorem variable or reaches no sense
 /// declaration of the term that the declaration's own type does not reach.
 /// `Err` says why the binder stays open (the link stays used).
 pub fn judge(
@@ -303,6 +303,15 @@ pub fn judge(
         return Err(format!(
             "the sense declarations of {} changed since {FILE} was written (run `{REGENERATE}`)",
             entry.term
+        ));
+    }
+    // No bound result: no filling shows the marker holds, and a statement
+    // with the declaration may still sit in an argument without a verified
+    // result, so the marker does not count (the conservative fallback).
+    if entry.theorems.is_empty() {
+        return Err(format!(
+            "no result binds {}, so no filling shows the binder is neutral",
+            entry.declaration
         ));
     }
     if let Some(reason) = &entry.blocked {
@@ -1394,14 +1403,16 @@ mod tests {
         let mut blocked = benign.clone();
         blocked.blocked = Some("unknown theorem R.t".into());
         assert!(judge(Some(&blocked), false, &current()).is_err());
-        // No result binds the declaration: nothing is filled, the marker counts.
+        // No result binds the declaration: no binding data, so the marker
+        // does not count (an unverified argument may still use the statement).
         let mut none = marked(Vec::new());
         none.theorems.clear();
         let idle = MarkerInput {
             theorems: Vec::new(),
             ..current()
         };
-        assert_eq!(judge(Some(&none), false, &idle), Ok(()));
+        let error = judge(Some(&none), false, &idle).unwrap_err();
+        assert!(error.contains("no result binds N.Joint"), "{error}");
     }
 
     fn entry(path: &str, fields: Value) -> Entry {

@@ -1546,8 +1546,9 @@ candidates to read and then tag or mark (never inferred), and whether each
 marker counts under the filling check (#2380: every filling of the binder in
 the results that bind the declaration, recorded under `neutral` in
 `corpus/sense-inclusions.json`, is a theorem variable or reaches no sense
-declaration of the term beyond the declaration's own type; otherwise, or
-without fresh fillings, the binder stays open). `truth check` runs
+declaration of the term beyond the declaration's own type; otherwise, without
+fresh fillings, or when no result binds the declaration, the binder stays
+open). `truth check` runs
 `parameter_tags::validate_neutral`; `truth senses ratchet` lists each marker
 added since its base with the allowlist entries it clears, and each new
 binding of a marked declaration for review of what the check cannot see.
