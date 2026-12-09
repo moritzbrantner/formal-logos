@@ -519,200 +519,163 @@ Parity cuts both ways. A defender of genuinely active secondaries can grant the 
 
 The local certificate checks the ancestry theorem and the three companion theorems against their frozen Challenges. Independent review accepted the conditional application and the distinction between internal productive credit and external causation at `ee76671e93bf4a3a4f0a2f391b4f99235dfa6804`. [Result and verification configuration](../../corpus/results/63dccec0-fe07-4aee-8adf-c35d580bfb54.json)
 
-## 2026-12-08 — Selected-world causal coverage cannot discharge actuality by itself
+## Causal coverage, possession and actuality import at one selected world (2026-12-08)
 
-**Draft, independent semantic review and Lean elaboration pending.** Analyst
-formulations, attribution deferred. [Scratch proofs and finite controls](../../Scratch/actuality-esse/CalibratedCoverage.lean).
-[Attempt](../../corpus/attempts/2578eaf2-a71b-4ac7-a2ad-caf095aa3a3f.json).
+Analyst formulations, attribution deferred. The Lean is the compiled module
+[CalibratedCoverage](../../TruthCore/Causality/CalibratedCoverage.lean)
+(zero axioms, no `sorry`); nothing in it is registered as a corpus result.
+[Attempt `2578eaf2`](../../corpus/attempts/2578eaf2-a71b-4ac7-a2ad-caf095aa3a3f.json).
+The independent semantic challenge of this section is pending.
 
-### Selection and dependency audit
+### Question and scope
 
-Selected proposition: `7067553d-cad9-5d79-b6b2-912e35051530`
-(ActualityOnlyInsofarAsBeingReading), rather than another presentation of
-the contingent-existence PSR. Base: `4b79d31c1f164e63268c5d73422eee34a50670d2`. The
-historical modal-free root-route audit in
-[root-route-modal-load.md](root-route-modal-load.md) found the premise among
-the common dependencies of 25 tested routes. The later
-[spine dependency map](spine-dependency-map.md) and
-[strength-consumer audit](strength-consumer-audit.md) qualify such counts:
-restricted transfer, alternative producers, and changes of direct leaves
-can alter dependence; no new numerical ranking is claimed. This is a
-reasoned priority selection, not a fresh computed maximum of the frontier.
-It concerns the same-bearer existence of a real subject, which can be
-defended independently of God, the causal superiority thesis, and the PSR,
-unlike a global claim that all perfections must be produced by the source.
+Target: `7067553d` (`ActualityOnlyInsofarAsBeingReading`). Its consumers in
+the perfection and causal-goodness proofs (§5: `perfectOfMaximum`,
+`supremelyGoodOfMaximum`) apply it to an arbitrary distinct bearer. The
+question is whether either consumer can use a weaker, independently
+supportable hypothesis in its place, in particular full causal coverage by
+the source under a selected-world reading of its effects. This differs from
+[#2399](https://github.com/moritzbrantner/formal-logos/pull/2399), which tests
+a contingent-existence PSR route; nothing here transfers closure to or from
+it. The selected source `n` is an arbitrary supplied bearer; no God
+predicate, maximality or naming is used, so nothing about God-identification
+follows.
 
-[#2368](https://github.com/moritzbrantner/formal-logos/pull/2368) explicitly
-separated the root GOD_4 from GOD_2 naming, including the open identification
-bridge; a transcription-closed naming statement is not independent evidence
-of the witness. [#2386](https://github.com/moritzbrantner/formal-logos/pull/2386)
-makes changes of closure reason and exact leaves visible even for statements
-closed both before and after. The integrated work in
-[#2391](https://github.com/moritzbrantner/formal-logos/pull/2391) and the open
-continuations #2392–#2398 do not justify identifying an arbitrary
-characterized candidate with a real bearer at the selected world.
-[#2399](https://github.com/moritzbrantner/formal-logos/pull/2399) already tests
-a narrower contingent-existence PSR route; this attempt does not duplicate it
-or transfer its closure to the actuality premise. In particular no new
-claim about God-identification follows from a theorem about an arbitrary
-supplied source.
+Everything is stated over one `GradesFrame` `F`: `F.InAct` is IN_ACT_4 (the
+mode of possession left open, [act senses](../../corpus/disambiguations/in-act.json)),
+`F.CausesIn` CAUSE_2, `F.esse` the esse respect, and existence is
+`F.history.ontic.ExistsAt w` at one selected world `w`. Identity of bearers
+is decided by the explicit `ExcludedMiddle` hypothesis (`ee4ab504`), as in
+the existing consumers.
 
-### Defense, denial, and alternative routes
+### Verified consequences
 
-The strongest defense is that real intrinsic actualization is
-subject-involving. If an actual episode of pain or an actual exercise of
-a power is really the actuality of x, rather than a description of x,
-a real bearer is implicated in the episode. Even an ontology of processes
-or tropes can acknowledge this without postulating an enduring substance.
-This supports existential import of genuine actuality, not an inference
-from grammatical subjects, possible powers, or true intensional
-predications. The real-bearer defense then needs the independent reading of
-actual existence as act in esse (ExistingInActAt, `0436de86`). Aquinas's
-ST I q.4 a.1 ad 3 is the existing source locus; the selected-world
-calibration is not a new attribution to him.
+| Lean theorem | Hypotheses | Conclusion |
+| --- | --- | --- |
+| `perfect_iff_residual` | esse-coverage `CausesAllInGenus F.InAct F.CausesIn F.esse n`; preexistence (`64498e7e`); excluded middle | `IsPerfect F.InAct n ↔ PerfectionResidual F n` |
+| `coverage_iff_residual` | esse-coverage; restricted transfer (`b26c10a0`) | `CausesEveryPerfectionOfOthers F.InAct F.CausesIn n ↔ CoverageResidual F n` |
+| `being_of_actualCoverage` | `F.InAct n F.esse`; `ExistingInActAt` at `w` (`0436de86`); `ActualEffectsExistAt F n w`; excluded middle; full causal coverage by `n` | the target |
+| `calibratedCoverage_iff_being` | `F.InAct n F.esse`; esse-coverage; restricted transfer; `ExistingInActAt` at `w`; `ActualEffectsExistAt F n w`; excluded middle | full causal coverage by `n` ↔ the target |
+| `calibratedGoodness_iff_being` | the same, with any `GoodIn` | `IsSupremelyGood … n ↔ GoodIn n F.esse ∧` the target |
 
-The strongest coherent denial of the unrestricted formula does not
-assert that a nonexistent substance efficiently performs a real operation.
-A Meinongian can accept objective determinations of nonexisting objects
-without existential import, or an abstract realist can count actual
-abstract predication as real while denying that the chosen thick
-existence/esse interface covers those objects. This disputes scope or
-meaning, not elementary logic. If the denial is instead about a genuinely
-real intrinsic actuality with the SAME bearer, SAME existence sense and
-SAME world, it owes an account of what realizes the actuality without the
-bearer. Neither the golden mountain nor its existing representation is
-such a demonstration. The rival `630273f8` remains formally consistent
-when the bridge is not supplied. Its historical application needs the
-two Meinong mappings already identified above; a model of predicates
-alone cannot establish them.
+`PerfectionResidual F n` is `∀ x r, x ≠ n → InAct x r → InAct x esse ∨ InAct n r`
+and `CoverageResidual F n` is the same with `CausesIn n x r` as the right
+disjunct: the residuals stated in §5. `ActualEffectsExistAt F n w` is
+`∀ x r, CausesIn n x r → ExistsAt w x`, an OPEN calibration: whatever `n`
+causes in any respect exists at `w`. The tenseless `CausesIn` field does not
+entail it, and a cross-world or merely potential reading of causal credit
+rejects it. Its motivation is actual production of an actuality of the
+effect at `w`; no definition of `CausesIn`, `ExistsAt` or `InAct` is changed.
+`IsSupremelyGood` is the existing causal predicate (goodness in esse and full
+causal coverage), not moral goodness.
 
-There are three materially distinct ways to support the consumer
-obligations:
+Reading of the table. Possession has a residual that does not require the
+target. Full causal coverage, by contrast, entails the target once the
+calibration and `ExistingInActAt` are added at the same world. Under that
+bundle, proving full causal coverage cannot avoid existential import: it is
+equivalent to the target. Deriving coverage from the target and then using
+`being_of_actualCoverage` backwards is a closed cycle and adds no warrant.
+These equivalences are dependency results; neither side is proved.
 
-1. Direct real-bearer evidence: use the existing
-   ActualityImportControls.beingFromExistentialImport
-   with the real-bearer observation/interpretation and ExistingInActAt.
-   With both directions of esse/existence calibration fixed, this is
-   equivalent to the target, not an additional independent leaf.
-   Independently grounded observations of actual operations can supply
-   particular instances; extrapolation to all IN_ACT_4 uses remains open.
-2. Consumer-local possession: for IsPerfect, do not require esse of an
-   arbitrary bearer whose respect is already possessed by the source.
-   Section 5's residual is exact relative to independent esse-coverage
-   and preexistence. This permits a genuinely weaker hypothesis.
-   Local evidence of the source's possession (formal or eminent, with the
-   existing sense obligations) may support the right disjunct independently.
-   No such evidence for all omitted respects is established here.
-   Similarly the existing first-mover proof needs actual esse of the
-   mover, not universal import from every perfection.
-3. Full causal coverage: the proposed reverse proof below shows that
-   proving every effect's perfection is caused does not evade existential
-   import under the intended actual-effect calibration. A genuinely
-   independent causal demonstration could support that import, but
-   deriving coverage from the original target and using it backwards is
-   circular corroboration. The perfection-equivalence route through
-   ca84f62d and 196e6606 is likewise not independent under its fixed
-   equivalence, as section 2 records.
+### Finite controls
 
-The new positive warrant is intentionally limited: real-bearer import
-is favorable in the genuine same-subject actual-realization reading;
-neither the generic IN_ACT_4 binder nor every eminence/causal-power
-interpretation has been shown to instantiate that reading. No replacement
-of the existing statement, no new floor marking, and no global rival defeat.
+`Controls.model ownP edge` has three bearers: `source` (`n`), an existing
+`effect`, and a `characterized` candidate that does not exist at `w`. It has
+three respects: `esse`, `q`, `p`. Source and effect are in act of esse and
+`q`, and the candidate only of `p`. The source causes the effect's esse
+and `q`. `ownP` toggles the source's possession of `p`, and `edge` the
+source's causal credit for `p` in the candidate. The fields `GivesAt`,
+`MovesIn`, `DependsForBeing`, `PriorSimply` and ontic `Causes` are empty and
+unused. In every row the following hold: both existence/esse directions
+(`existingAct`), esse-coverage with a real edge to an existing effect
+(`esseCoverage`, `realEffect`), preexistence and restricted transfer. The
+target fails at (`characterized`, `p`) in every row (`beingFails`).
 
-### Conditional result and strictness
-
-Use the existing GradesFrame with A = InAct, C = CausesIn, selected source n,
-distinguished respect e = esse, and E(x) = history.ontic.ExistsAt w x.
-Keep the hypothesis E(x) implies A(x,e) explicit. The additional condition
-
-    for every x,r, C(n,x,r) implies E(x)
-
-is a selected-world restriction on the source's actual causal effects.
-It is motivated by actual production of an actuality of that effect
-at that world, not by defining C, E, or A in terms of the desired target.
-It is NOT entailed by the tenseless CausesIn field: cross-world or
-merely potential readings can reject it. Do not register this as a
-universal semantic bridge without a separate scope/warrant investigation.
-
-Given A(n,e) and the two displayed calibrations, full
-CausesEveryPerfectionOfOthers implies 7067553d: for x = n use A(n,e);
-otherwise the causal coverage produces C(n,x,r), hence E(x), hence A(x,e).
-This reverse direction does not depend on esse-coverage, maximality,
-the transfer principle, a God predicate, or the contingent-existence PSR.
-It uses an explicit identity case split (ExcludedMiddle in the scratch proof).
-
-The forward direction follows the existing consumer argument with
-CausesAllInGenus at e and UniversalCauseTransfersPerfections (b26c10a0).
-Together, in that background, full causal coverage is equivalent to the
-target. Consequently the existing IsSupremelyGood is equivalent to
-goodness in esse AND the target under the same assumptions. This is a
-dependency equivalence, not proof of either side; it also does not address
-moral goodness outside the canonical causal endpoint.
-
-By contrast the existing IsPerfect is equivalent, given esse-coverage and
-preexistence, to the pointwise disjunctive residual in section 5.
-The causal residual in that section remains exact without calibration
-but no longer strictly weaker once actual-effect calibration is imposed.
-
-**Discriminating interpretations.** Reuse section 6's three candidates n,
-d, z and respects e, q, p, with n and d real, z not real. A(n,e), A(n,q),
-A(d,e), A(d,q), A(z,p) hold, C(n,d,e) and C(n,d,q) hold. Toggle only
-A(n,p) and C(n,z,p). Both existence/esse directions, nonvacuous
-esse-coverage, restricted transfer and preexistence hold in all four
-assignments. The target fails in every row.
-
-| A(n,p) | C(n,z,p) | Effect existence | IsPerfect | Full causal coverage |
+| `ownP` | `edge` | calibration (`calibrated_iff`) | full possession (`perfect_iff`) | full causal coverage (`coverage_iff`) |
 | --- | --- | --- | --- | --- |
-| false | false | true | false | false |
-| false | true | false | false | true |
-| true | false | true | true | false |
-| true | true | false | true | true |
+| false | false | holds | fails | fails |
+| false | true | fails | fails | holds |
+| true | false | holds | holds | fails |
+| true | true | fails | holds | holds |
 
-The third row is the strict separator for possession even under calibration.
-The second and fourth rows show precisely the price of retaining causal
-coverage while denying actuality import: the causal effect is assigned to
-a nonexisting candidate. They are controls for uncalibrated signatures,
-not models of genuine actual production. The first row shows neither
-esse-coverage nor preexistence forces full perfection absent the residual.
+`perfectWithoutBeing` (third row) shows that full possession is strictly
+weaker than the target relative to this background, calibration included.
+`coverageWithoutBeing` (fourth row) shows that full coverage without the
+target needs a causal edge to a candidate that does not exist at `w`, so the
+calibration fails there. These are facts about one finite interpretation.
+They do not show that such a row is metaphysically possible, and do not
+refute the target or count against it. Whether `p` of the candidate is real
+exemplification or mere characterization is exactly the open question of §4
+and §6.
 
-As an additional finite check, an exhaustive direct Boolean evaluation
-varied 9 act bits, 6 source-to-other cause bits (all other causes false),
-and 3 existence bits, i.e. 262,144 assignments. It retained assignments
-where the source and d exist and have esse, C(n,d,e) holds, both directions
-of the existence/esse calibration hold, and esse-coverage, preexistence
-and restricted transfer hold. For each assignment the predicates were
-evaluated literally by finite quantification over the three candidates
-and respects. 738 satisfy this background; 269 also satisfy actual-effect
-existence. In the 738 there were zero disagreements with either residual
-equivalence; in the 269 there were zero disagreements between full causal
-coverage and the target, and 39 have full possession without the target.
-194 uncalibrated background assignments have full causal coverage without
-the target. This auxiliary evaluation was actually run, not Lean
-verification and not an unrestricted satisfiability proof. The scratch
-module proposes the explicit model witnesses and general proofs.
+The draft's auxiliary Boolean enumeration (18 bits, 262,144 assignments)
+was reproduced at this revision by an independent script, which is not kept
+in the repository: 738 background assignments, 269 of them calibrated, no
+disagreement with either residual equivalence or with the calibrated
+equivalence, 39 calibrated assignments with possession without the target,
+and 194 uncalibrated ones with coverage without the target. The general Lean
+theorems above supersede it.
 
-### Handoff and limits
+### Defense, denial and the remaining routes
 
-The next discriminating step is to choose a current naming/attribute
-producer with a fixed, independently warranted actual-effect interpretation
-and check its coverage of every act-respect, including eminent possession
-and relational respects. An intended interpretation of the grades frame
-must warrant rather than define away these commitments. If the consumer
-needs only intrinsic possession, seek independent evidence of that
-possession instead of replacing it by universal causal credit. If it needs
-full causal coverage, retain the existence-import obligation and seek its
-warrant separately. A verified producer from a non-equivalent premise
-bundle would change the judgment; a new name for the same implication
-would not.
+The strongest defense of the target concerns real intrinsic actualization,
+which involves its subject. If an actual episode or exercise of a power
+is really the actuality of `x`, and not a description of `x`, a real bearer
+is part of what is actualized (§4). This supports existential import for
+real actuality of the same bearer. It does not support an inference from
+grammatical subjects, possible powers or true intensional predications.
+Getting from import to the target still needs `ExistingInActAt` (`0436de86`).
 
-No graph/result registrations or generated files changed. The proposed
-Lean proofs and controls are not elaborated; there is no local Lean,
-truth CLI, preflight, Comparator or NanoDa in this execution environment.
-Consequently current frontier ranking, semantic preflight, exact
-frontier-diff, and independent final semantic challenge remain blocked.
-Expected graph effect: none (no registered edges); this is not a computed
-frontier report. Verification handoff: run the existing repository
-checks and `lake env lean Scratch/actuality-esse/CalibratedCoverage.lean`, inspect proof axioms and compare
-the exact same-sense consumer contexts before any registration.
-The draft does not supersede previously reviewed assessments.
+The strongest coherent denial is a dispute of scope or meaning. A
+Meinongian accepts objective determinations of nonexisting objects without
+existential import. An abstract realist may count abstract predication as
+real while denying that the chosen existence/esse interface covers it.
+Neither is a denial of elementary logic. A denial about real intrinsic
+actuality of the SAME bearer, existence sense and world owes an account of
+what realizes the actuality without the bearer (§7). The rival `630273f8`
+remains formally consistent when the bridge is not supplied.
+
+Three routes for the consumers remain distinct:
+
+1. **Direct real-bearer import**, via `ActualityImportControls.beingFromExistentialImport`
+   and `ExistingInActAt`. With both existence/esse directions fixed it is
+   equivalent to the target (§4), not an additional independent leaf.
+2. **Local possession.** For `IsPerfect`, `perfect_iff_residual` replaces
+   the target by `PerfectionResidual`, and the third control row shows the
+   replacement strictly weaker. Independent evidence that `n` possesses an
+   omitted respect, formally or eminently under the act-sense obligations,
+   could support the right disjunct. No such evidence for all omitted
+   respects is established here.
+3. **Full causal coverage.** Under the calibration it is equivalent to the
+   target (`calibratedCoverage_iff_being`). It is independent support only
+   if coverage is demonstrated without the target. The perfection-equivalence
+   route through `ca84f62d` and `196e6606` is likewise not independent (§2).
+
+### Connection plan and next test
+
+No result is registered from this module. `being_of_actualCoverage` concludes
+the target, but its distinctive premise is full causal coverage, and the
+existing consumer `supremelyGoodOfMaximum` derives that premise from the
+target itself.
+Registering it as support would be a closed cycle that relabels the target
+without independent warrant. The residual lemmas have no premise statement
+with independent warrant. A registered sibling of the perfection producers
+with `PerfectionResidual` in place of the target would be meaningful only
+once the right disjunct has its own evidence.
+
+- **Target statement:** `7067553d` and its consumers `perfectOfMaximum` and
+  `supremelyGoodOfMaximum`
+  ([direct root attributes](../../TruthCore/Causality/DirectEsseRootPerfectionGoodness.lean)).
+- **Missing bridge:** independent warrant for `PerfectionResidual` of the
+  selected maximum (local possession), or for `ActualEffectsExistAt` together
+  with full causal coverage demonstrated without the target.
+- **Blocker:** neither warrant exists in the corpus.
+
+Next test: take a current naming or attribute producer whose actual-effect
+interpretation is fixed and independently warranted. Check whether it covers
+every act-respect, including eminent possession and relational respects. A
+verified producer from a bundle not equivalent to the target would change
+the judgment; another presentation of the same implication would not.
+
+Premise effect: none. No statement, argument or result record changed; see
+the PR's computed frontier-diff.

@@ -44,6 +44,7 @@ public import TruthCore.Causality.BruteFoundationBoundary
 public import TruthCore.Causality.BruteFoundationDoubling
 public import TruthCore.Causality.BruteFoundationExplanations
 public import TruthCore.Causality.BruteFoundationRoutes
+public import TruthCore.Causality.CalibratedCoverage
 public import TruthCore.Causality.CapacityInterface
 public import TruthCore.Causality.CarrierRepointLinks
 public import TruthCore.Causality.CartesianAdequacy
