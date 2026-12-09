@@ -334,6 +334,48 @@ def IntrinsicExemplarEminence {B C Form : Type}
     About c x → Correct c x → Norms g (ownForm g) x c) ∧
   ProducesActualKnower CausesEsse About Correct Apprehends Grounded g
 
+/-- IMPERSONAL (the #1892 sense; equivocation finding 10 of #2419): an
+*impersonal eminent source* has the strong objective eminence of
+`IntrinsicExemplarEminence` and itself apprehends no content. This is the
+source of the #1892 control `ImpersonalEminence`, which "does not itself
+intentionally apprehend any content", and the non-example of DEF `07f3fb85`
+(an exemplar form that norms another knower without being apprehended by its
+bearer). It is a negative condition on the bearer's own `Apprehends` only. It
+says nothing about will, choice, the uninterpreted personal flag of
+`ExplanatorySymmetry.PersonalStop`, or HAS_INTELLECT_1, and it is not a
+definition of personhood. Examples: the #1892 control source. Non-examples: a
+source that apprehends some content (the `SimpleIntentionalEminence` control);
+a producer of knowers with no own intelligible form or norm relation. -/
+def ImpersonalEminentSource {B C Form : Type}
+    (OwnBeing : B → Prop) (ownForm : B → Form)
+    (HasOwnForm : B → Form → Prop)
+    (PrimaryAbout : Form → B → Prop)
+    (Norms : B → Form → B → C → Prop)
+    (CausesEsse : B → B → Prop) (About Correct : C → B → Prop)
+    (Apprehends Grounded : B → C → Prop) (g : B) : Prop :=
+  IntrinsicExemplarEminence OwnBeing ownForm HasOwnForm PrimaryAbout Norms
+      CausesEsse About Correct Apprehends Grounded g ∧
+    ∀ c, ¬ Apprehends g c
+
+/-- An impersonal eminent source has no intrinsic self-knowledge, while its
+eminence still yields an actual knower distinct from it: the #1892 split
+between source-level excellence and source-level apprehension, derived for
+every interpretation rather than read off one model. -/
+theorem impersonalEminentSource_split {B C Form : Type}
+    {OwnBeing : B → Prop} {ownForm : B → Form}
+    {HasOwnForm : B → Form → Prop}
+    {PrimaryAbout : Form → B → Prop}
+    {Norms : B → Form → B → C → Prop}
+    {CausesEsse : B → B → Prop} {About Correct : C → B → Prop}
+    {Apprehends Grounded : B → C → Prop} {g : B}
+    (h : ImpersonalEminentSource OwnBeing ownForm HasOwnForm PrimaryAbout Norms
+      CausesEsse About Correct Apprehends Grounded g) :
+    ¬ IntrinsicSelfKnowledge About Correct Apprehends Grounded g ∧
+      ProducesActualKnower CausesEsse About Correct Apprehends Grounded g := by
+  refine ⟨?_, h.1.2.2.2.2⟩
+  rintro ⟨c, -, -, hc, -⟩
+  exact h.2 c hc
+
 /-- At most one real intrinsic constituent/aspect of the selected source,
 not a denial of multiple descriptions or intentional relata. The real
 constituent carrier Aspect is a separate type parameter, not identified with

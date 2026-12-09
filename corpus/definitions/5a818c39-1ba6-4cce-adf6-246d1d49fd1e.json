@@ -1,6 +1,6 @@
 {
   "id": "5a818c39-1ba6-4cce-adf6-246d1d49fd1e",
-  "label": "Explanans level explains a contrast: its actual choice cell excludes the rival outcome",
+  "label": "DETERMINATION_2: an explanans level's actual choice cell excludes the rival outcome",
   "term": "explains a contrast (determination on choice cells)",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.SelectionScope.ExplainsContrast",

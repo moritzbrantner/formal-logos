@@ -1,0 +1,9 @@
+{
+  "id": "ec2ba398-e71e-4963-96e4-8996565e3bfc",
+  "label": "PERSONAL_OR_IMPERSONAL_SOURCE_2: an eminent exemplar source with no own apprehension",
+  "term": "impersonal eminent source (ImpersonalEminentSource)",
+  "definition": "ImpersonalEminentSource g: g satisfies IntrinsicExemplarEminence, and g itself apprehends no content (for every c, not Apprehends g c). IntrinsicExemplarEminence says that g is an own-being source with its own intelligible form, that this form is primarily about g, that g bears the norm relation to each correct self-directed content that an actual being caused by g apprehends, and that g causes such an actual knower distinct from itself. It is the source of the #1892 control ImpersonalEminence, which does not itself intentionally apprehend any content.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.IntentionalExemplarExtension.ObjectiveEminence.ImpersonalEminentSource",
+  "note": "Analyst formulation of the #1892 sense of 'impersonal' (finding 10 of #2419), attribution deferred. Examples: the source of the #1892 control. Non-examples: the source of SimpleIntentionalEminence, which apprehends its own content; a producer of knowers without its own intelligible form or norm relation. The negative clause concerns only g's own Apprehends. HasOwnForm, PrimaryAbout and Norms stay unconstrained primitives, and Apprehends is the primitive of DEF 07f3fb85, whose separation of the own act from productive power is an open semantic obligation. It is not the denial of HAS_INTELLECT_1, of will, or of the flag of PersonalStop, and it does not define personhood (DISAMB 8568fd5d). impersonalEminentSource_split derives that such a source has no intrinsic self-knowledge (e1c85e81) and yet causes an actual knower."
+}

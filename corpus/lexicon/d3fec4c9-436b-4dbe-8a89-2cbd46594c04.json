@@ -16,5 +16,8 @@
     "a84afabf-d6e6-424d-a792-2fa874c466a5",
     "ee620fc3-118f-4279-89b8-c9bfa70cac34"
   ],
-  "note": "A bearer's own act of grasping a content: the primitive Apprehends x c (07f3fb85) and the capacity CanApprehend (ee620fc3), both distinct from productive power over another's apprehension; the apprehending bearer (Apprehender, a5aead97), defined by actual intrinsic understanding (UNDERSTANDING_1); apprehending something as good in a practical specification (the primitive field ApprehendsAsGood of Plan, a84afabf), whose reading is left intellectual or sensory; the object as apprehended under a sensible or intelligible aspect (13f88c69); and Descartes's positive apprehension of the infinite without comprehension (00b9c1e2). The senses are not related by a disambiguation: the passage from apprehending as good to having intellect is the open bridge ApprehensionNeedsIntellect (3c00f30f), not part of any sense."
+  "note": "A bearer's own act of grasping a content: the primitive Apprehends x c (07f3fb85) and the capacity CanApprehend (ee620fc3), both distinct from productive power over another's apprehension; the apprehending bearer (Apprehender, a5aead97, APPREHENSION_1), defined by actual intrinsic understanding (UNDERSTANDING_1); apprehending something as good in a practical specification (the primitive field ApprehendsAsGood of Plan, a84afabf, APPREHENSION_2), whose reading is left intellectual or sensory; the object as apprehended under a sensible or intelligible aspect (13f88c69); and Descartes's positive apprehension of the infinite (00b9c1e2). DISAMB 834e9e68 (APPREHENSION) relates the first two senses that have Lean declarations; the passage from apprehending as good to having intellect is the open bridge ApprehensionNeedsIntellect (3c00f30f), not part of any sense.",
+  "disambiguation_ids": [
+    "834e9e68-bd87-4022-88c1-8fa2da4ba52c"
+  ]
 }

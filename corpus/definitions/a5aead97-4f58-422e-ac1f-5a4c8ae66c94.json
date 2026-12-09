@@ -1,6 +1,6 @@
 {
   "id": "a5aead97-4f58-422e-ac1f-5a4c8ae66c94",
-  "label": "Apprehending bearer: actual UNDERSTANDING_1 of at least one content",
+  "label": "APPREHENSION_1: actual UNDERSTANDING_1 of at least one content by the bearer itself",
   "term": "apprehending bearer",
   "definition": "Apprehender F x means that some content q satisfies the existing ChineseRoom.UnderstandsIntrinsically F x q: x itself actually grasps q. Actual grasp is the declared UNDERSTANDING_1 primitive, not behavioural competence, semantic determinacy, causal production, interpreter attribution, or the capacity HAS_INTELLECT_1. Contents may differ between bearers. No causal or constitutive underivedness follows from intrinsicness. The world-free understanding predicate must be interpreted at the selected actual world when combined with a world-local grounding Profile. SelectedActualApprehender m w F x conjoins this condition with ActualConcrete m w x, namely m.concrete x and m.ontic.ExistsAt w x; first-person apprehension does not itself discharge this separate concreteness application.",
   "basis": "stipulative",

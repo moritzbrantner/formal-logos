@@ -1,0 +1,25 @@
+{
+  "id": "ef3723c0-2efb-4e2b-833d-7b492aa81a25",
+  "label": "Reception: potency-act RECEPTION_POTENCY_ACT_OR_COGNITIVE_1 versus cognitive _2",
+  "term": "reception (potency-act reception versus cognitive reception)",
+  "sense_definition_ids": [
+    "cf4875cb-6baf-5bf5-8590-84a21777c66c",
+    "a909fd1c-bb6b-54d1-a8f1-1a798c5ed129"
+  ],
+  "resolution": "Analyst disambiguation (finding 13 of #2419), attribution deferred. RECEPTION_POTENCY_ACT_OR_COGNITIVE_1 is potency-act reception: ReceivedIn y r z (cf4875cb), y's having the perfection r is received in z, which stands to it as receiving potency to received act, as heat in the wood it heats or a form in matter. That the received act is limited by its recipient is the separate OPEN premise STMT-RECEIVED-PERFECTION-IS-LIMITED-BY-RECIPIENT; the sense names that premise's declaration because ReceivedIn has no constant of its own, as DISAMB 7938ca3a does. Reception of esse (EsseReceivedIn), the receptive potency of the receiver (ReceptivePotencyTo) and the present-tense receipt of esse are cases or correlates of this sense, already kept apart in DISAMB 5921354b, 8bb31748 and 71d3bdb7. RECEPTION_POTENCY_ACT_OR_COGNITIVE_2 is cognitive reception in the ST I q.14 a.1 interface: ForeignFormCapacity m x (a909fd1c), the aptitude of the receiver x for the form of another thing under a mode. It asserts no actual event of acquisition, and the senses also receive form without matter (DISAMB e557eab8), so it is not by itself intellectual. Its calibrations to the existing intellect predicate and the occurring foreign-form change are senses of COGNITIVE_RECEPTION_AND_KNOWING. No Lean declaration relates ReceivedIn, EsseReceivedIn or ReceptivePotencyTo to ForeignFormCapacity, CanHaveForm or ForeignFormChange, so neither an inclusion nor an independence is proved, and no argument links a definition of each family (all arguments checked on 2026-12-09). Having the form of another thing is therefore not thereby having an act received in a limiting potency. The purity lane is where the two could meet. DEF-PURE-PERFECTION (65e38ffa) says that a pure determination involves no reception; DISAMB 7938ca3a reads that reception as sense _1 here, taken of the determination as such (RECEPTION_EXCLUDED_BY_PURITY_1), and argument 57d42ac6 takes Pure as a free parameter. The objection that reception is constitutive of cognition, which attempt d3a0e98a leaves at parity on the e557eab8 fork, bears on Pure only through an OPEN bridge that no record registers or uses: that the cognitive reception of a form by a finite intellect (sense _2, or its exercise) is a perfection had as act received in a receiving potency (sense _1). A record that argues from cognition by reception to impurity must state that bridge as a premise; showing sense _2 of an intellect does not show sense _1. Inter-act content transfer, one cognitive event informing another, has no Lean declaration and is not registered (7938ca3a). Not covered: the receiver of the relay and survival-mass models, which no definition names.",
+  "term_label": "RECEPTION_POTENCY_ACT_OR_COGNITIVE",
+  "senses": [
+    {
+      "id": "ee5adb8e-6dce-4c2f-8ee7-4de1e7a8ebb6",
+      "label": "RECEPTION_POTENCY_ACT_OR_COGNITIVE_1",
+      "definition_id": "cf4875cb-6baf-5bf5-8590-84a21777c66c",
+      "lean_declaration": "TruthCore.Causality.CausalMapsBatch1.ReceivedPerfectionIsLimitedByRecipient"
+    },
+    {
+      "id": "62caae1f-f7c3-446d-84b1-9dc6e5996260",
+      "label": "RECEPTION_POTENCY_ACT_OR_COGNITIVE_2",
+      "definition_id": "a909fd1c-bb6b-54d1-a8f1-1a798c5ed129",
+      "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.FormReception.ForeignFormCapacity"
+    }
+  ]
+}

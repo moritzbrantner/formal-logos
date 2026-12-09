@@ -1,0 +1,11 @@
+{
+  "id": "b5a2b4b9-4e50-4dcf-aae0-c8971e5c6705",
+  "label": "noesis (technical)",
+  "lemma": "noesis",
+  "class": "technical",
+  "definition_ids": [
+    "90a8df4b-7a8d-4773-b937-65248be628ea",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"
+  ],
+  "note": "Two senses with no disambiguation, because one is a constructor of a finite type and the other a predicate of beings, so no use can be read in both: the pure cognitive token of the #1970 controls (Determination.noesis, 90a8df4b), and a source's actual intrinsic self-knowledge in the #1892 Plotinian sub-reading (IntrinsicSelfKnowledge, e1c85e81). Neither is HAS_INTELLECT_1. Not covered: the noesis of Plotinus's Intellect in the source readings, which has no definition."
+}

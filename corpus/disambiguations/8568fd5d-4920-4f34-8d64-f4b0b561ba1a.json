@@ -1,0 +1,25 @@
+{
+  "id": "8568fd5d-4920-4f34-8d64-f4b0b561ba1a",
+  "label": "Personal or impersonal source: PERSONAL_OR_IMPERSONAL_SOURCE_1 flag versus _2 no own apprehension",
+  "term": "personal or impersonal source",
+  "sense_definition_ids": [
+    "b2204d5e-65d3-53af-8d8a-24ccc793eb5e",
+    "ec2ba398-e71e-4963-96e4-8996565e3bfc"
+  ],
+  "resolution": "Analyst disambiguation (finding 10 of #2419), attribution deferred. The corpus fixes two unrelated senses of the contrast between a personal and an impersonal source, and neither is personhood. PERSONAL_OR_IMPERSONAL_SOURCE_1 is the #742 personal stop (b2204d5e, PersonalStop): some base reason is the existence fact of a bearer that has a supplied flag. The flag is uninterpreted, so the sense names its expected satisfier and serves as a circular control; the marks of a choice do not settle the flag (DISAMB 23106d06). PERSONAL_OR_IMPERSONAL_SOURCE_2 is the #1892 impersonal eminent source (ec2ba398, ImpersonalEminentSource): a source with strong objective exemplary eminence that itself apprehends no content. Lean derives that it lacks intrinsic self-knowledge and still causes an actual knower (impersonalEminentSource_split). The senses are stated over different frames, no declaration relates the flag of _1 to the Apprehends of _2, and no argument links both definitions (all arguments checked on 2026-12-09). The 'personal' of the personal-God bridge, a source with intellect and will, has no definition: the attribute routes state HAS_INTELLECT_1 and HAS_WILL_1 directly, and the divine person of 496721fc is a Trinitarian notion outside the Q11 domain. Until a definition of personhood is recorded, the contrary of _2 (a source that apprehends some content) is not to be read as personal, and a source that satisfies neither _1 nor _2 is not thereby impersonal. Other uses of 'impersonal' stay unregistered because they have no definition of their own: the impersonal good-general rival, whose favouring contains its stand-ins without apprehending them (CONTAINED_IN_3, 1294c8f3); an impersonal propensity (CHANCE_3, a2840d96); and the personal and impersonal rows of the imitability and supply controls.",
+  "term_label": "PERSONAL_OR_IMPERSONAL_SOURCE",
+  "senses": [
+    {
+      "id": "9a7034ed-3206-4368-8316-ff4ebf39024d",
+      "label": "PERSONAL_OR_IMPERSONAL_SOURCE_1",
+      "definition_id": "b2204d5e-65d3-53af-8d8a-24ccc793eb5e",
+      "lean_declaration": "TruthCore.Explanation.ExplanatorySymmetry.PersonalStop"
+    },
+    {
+      "id": "f57ab3b4-ba32-4497-9960-2ecd28655c63",
+      "label": "PERSONAL_OR_IMPERSONAL_SOURCE_2",
+      "definition_id": "ec2ba398-e71e-4963-96e4-8996565e3bfc",
+      "lean_declaration": "TruthCore.Causality.IntentionalExemplarExtension.ObjectiveEminence.ImpersonalEminentSource"
+    }
+  ]
+}
