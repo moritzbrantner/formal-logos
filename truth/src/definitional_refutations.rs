@@ -44,6 +44,9 @@ use serde_json::{Map, Value, json};
 use std::collections::{BTreeMap, BTreeSet, HashMap};
 
 type Record = Map<String, Value>;
+/// The refuting arguments, the statements stating the refutation, whether it
+/// is definitional, and its basis.
+type Refuter<'a> = (Vec<&'a str>, Vec<&'a str>, bool, Value);
 
 /// The record collections the audit reads.
 pub struct Inputs<'a> {
@@ -258,7 +261,7 @@ pub fn report(inputs: &Inputs) -> Value {
         let rival = field(relation, "object_id");
         let subject = field(relation, "subject_id");
         // The refuting arguments and the statements stating the refutation.
-        let (refuters, stating, definitional, basis): (Vec<&str>, Vec<&str>, bool, Value) =
+        let (refuters, stating, definitional, basis): Refuter =
             match field(relation, "subject_kind") {
                 "argument" => {
                     let Some(premises) = graph.effective.get(subject) else {
@@ -489,14 +492,17 @@ mod tests {
         value.as_object().unwrap().clone()
     }
 
-    fn fixture() -> (
+    /// Statements, arguments, results, relations, models and sense inclusions.
+    type Fixture = (
         Vec<Record>,
         Vec<Record>,
         Vec<Record>,
         Vec<Record>,
         Vec<Record>,
         Map<String, Value>,
-    ) {
+    );
+
+    fn fixture() -> Fixture {
         let statements = ["R", "S", "C", "D", "P", "Q", "N"]
             .iter()
             .map(|id| obj(json!({"id": id, "label": format!("label {id}"), "lean_declaration": format!("M.{id}")})))
