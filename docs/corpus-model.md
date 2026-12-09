@@ -221,7 +221,9 @@ new or changed prose field:
 
 - every word is traced;
 - a multi-sense technical word is used only in a record that links one of
-  its senses.
+  its senses, itself or through a parent whose content its prose describes
+  (docs/lexicon.md, "The two rules"; a use that passes only through a parent
+  is listed for review).
 
 "Warn now, strict later" (#1652): `corpus/lexicon-config.json` sets `strict`
 since token coverage reached `strict_token_coverage` (95%), with

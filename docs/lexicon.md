@@ -48,8 +48,14 @@ It skips the following, which are not words of prose:
 
 An upper snake case token with an underscore (`PRIOR_1`, `SIMPLY_PRIOR_1`,
 `WELL_FOUNDEDNESS`) is a sense or term tag. It is traced to the disambiguation
-whose sense label or `term_label` it is. An unknown tag is reported as
-untraced.
+whose sense label or `term_label` it is. Otherwise, when it is the leading
+`TAG:` of exactly one definition's label (`HAS_INTELLECT_1: …`), it is traced
+to that definition, which names itself so. Any other tag is reported as
+untraced, including a short form of a registered label, a tag that two
+definition labels share, and a retired sense label no record still carries.
+The fix is to write a registered label. Never pick a sense from the tag's head
+word: `POTENCY_2` in a motion-model passage is not a sense of the *potency*
+definition.
 
 A dotted abbreviation (`e.g.`, `i.e.`) is one token. A hyphenated compound is
 traced as a whole, or else part by part; a single-letter part other than `a`
@@ -87,13 +93,36 @@ last word may be inflected.
 1. **Untraced word.** Every token resolves to an entry.
 2. **Unlinked sense.** A word that resolves only to technical entries, one of
    which has several senses (two or more definitions, or a disambiguation),
-   needs a link to one of those senses from its record. Any of these counts:
-   - the record's `definition_ids` or `disambiguation_ids`;
-   - those of the statement a claim reads, or the argument a result verifies;
+   needs a link to one of those senses. The record's **own** links are:
+   - its `definition_ids` or `disambiguation_ids`;
    - for a definition or disambiguation, the record itself;
-   - a sense or term tag in the record's label or scanned prose.
+   - a sense or term tag in its label or scanned prose, or a definition-label
+     tag (above).
 
-   Attempts have no link fields and are exempt from this rule.
+   A record also **inherits** the `definition_ids` and `disambiguation_ids` of
+   the records whose content its prose describes (its parents):
+
+   | Kind (field) | Parents |
+   | --- | --- |
+   | claim (`interpretation`, `attribution`) | the statement it reads |
+   | argument (`meaning`) | its conclusion, premise and commitment statements |
+   | inference (`meaning`) | its output, input, assumption and discharged statements |
+   | result (`description`) | its argument, and that argument's conclusion, premise and commitment statements |
+
+   Only a parent's own links are inherited, never what a parent inherits.
+   Statements, definitions and disambiguations have no parents. A parent's link
+   says which sense the parent uses. It is made available to the child's
+   prose, not asserted of it: the parent may use another sense of the word than
+   the child's prose does. So a word that passes **only** through an inherited
+   link is listed for review (`truth lexicon check --base`, `review: lexicon:`
+   lines; `truth lexicon show WORD`, `linked only through …`). If the prose
+   uses another sense, link that sense on the record itself. An own link
+   always wins.
+
+   Every judged kind can carry its own links. `truth check` validates the
+   `definition_ids` and `disambiguation_ids` of statements, claims, arguments,
+   inferences and results. Attempts have no link fields and are exempt from
+   this rule.
 
 A word that also has an `ordinary` or `function` entry is exempt from rule 2.
 That entry must state `technical_separation`, saying how the everyday use
@@ -299,9 +328,11 @@ whole corpus would therefore fail on `main`.
 
 To pass the gate, trace every word of the new or changed prose. Add
 lexicon entries or forms under the rules above, or rephrase with traced
-words. Link the sense of every multi-sense technical word (rule 2). The
-gate does not lower the entry rules: a word that has no honest entry yet
-is better rephrased than glossed.
+words. Link the sense of every multi-sense technical word (rule 2), on the
+record itself or through a parent that links it; the gate lists each use
+that passes only through a parent for review. Replace an unknown sense tag
+with a registered label. The gate does not lower the entry rules: a word
+that has no honest entry yet is better rephrased than glossed.
 
 `truth lexicon coverage` prints the token coverage against the threshold.
 The `truth check` summary states the mode.

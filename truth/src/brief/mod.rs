@@ -72,6 +72,10 @@ fn semantic_discovery(inputs: &Inputs, text: &str) -> Result<Value, String> {
                 for id in &ids { seeds.insert(format!("disambiguations:{id}")); }
                 Some(json!({"token": token, "disambiguation_ids": ids, "comparison": "unknown"}))
             },
+            Trace::DefinitionTag(id) => {
+                seeds.insert(format!("definitions:{id}"));
+                Some(json!({"token": token, "definition_ids": [id], "comparison": "unknown"}))
+            },
             Trace::Untraced => None,
         }
     }).collect();

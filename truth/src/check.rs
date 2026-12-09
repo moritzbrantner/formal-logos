@@ -3253,6 +3253,13 @@ fn validate(
         let inputs = require_string_list(fields, "input_statement_ids", path, true)?;
         let assumptions = require_string_list(fields, "assumption_statement_ids", path, true)?;
         let discharges = require_string_list(fields, "discharged_statement_ids", path, true)?;
+        // Sense links of the inference's own prose (#1652 lexicon rule 2).
+        used_definitions.extend(validate_term_links(
+            path,
+            fields,
+            &definition_ids,
+            &disambiguation_ids,
+        )?);
         for sid in inputs
             .iter()
             .chain(&assumptions)
@@ -3441,6 +3448,13 @@ fn validate(
 
     for result in &results {
         let (path, fields) = (result.path.as_str(), &result.fields);
+        // Sense links of the result's own prose (#1652 lexicon rule 2).
+        used_definitions.extend(validate_term_links(
+            path,
+            fields,
+            &definition_ids,
+            &disambiguation_ids,
+        )?);
         validate_case_split(fields, &statement_ids, &result_ids)
             .map_err(|error| format!("{path}: {error}"))?;
         let argument = argument_index
@@ -5007,6 +5021,45 @@ mod tests {
         assert_eq!(
             repeated_link_messages(&[("arguments", &arguments)], REPEATABLE_LINK_FIELDS),
             ["corpus/arguments/0.json: premise_statement_ids lists p twice"]
+        );
+    }
+
+    /// Inferences and results may link the senses their own prose uses
+    /// (#1652 lexicon rule 2); the links must name known records.
+    #[test]
+    fn inference_and_result_sense_links_must_resolve() {
+        let root = TestDirectory::new();
+        for kind in ["statements", "inferences"] {
+            fs::create_dir_all(root.0.join("corpus").join(kind)).unwrap();
+        }
+        for (id, label) in [
+            ("aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa", "A"),
+            ("bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb", "B"),
+        ] {
+            fs::write(
+                root.0.join(format!("corpus/statements/{id}.json")),
+                format!(r#"{{"id": "{id}", "label": "{label}", "paraphrase": "S"}}"#),
+            )
+            .unwrap();
+        }
+        let inference = |links: &str| {
+            format!(
+                r#"{{"id": "cccccccc-cccc-4ccc-8ccc-cccccccccccc", "label": "b, by mp", "input_statement_ids": ["aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa"],
+                    "assumption_statement_ids": [], "discharged_statement_ids": [],
+                    "output_statement_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb", "rule": "mp", "meaning": "m"{links}}}"#
+            )
+        };
+        let path = root.0.join("corpus/inferences/i.json");
+        fs::write(&path, inference("")).unwrap();
+        check(&root.0).expect("a linkless inference passes");
+        fs::write(
+            &path,
+            inference(r#", "definition_ids": ["dddddddd-dddd-4ddd-8ddd-dddddddddddd"]"#),
+        )
+        .unwrap();
+        assert_eq!(
+            check(&root.0).err().expect("an unknown link must fail"),
+            "corpus/inferences/i.json: unknown definition id dddddddd-dddd-4ddd-8ddd-dddddddddddd"
         );
     }
 

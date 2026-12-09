@@ -579,3 +579,144 @@ fn the_gate_warns_when_not_strict_and_spares_allowlisted_text() {
     assert!(super::check(&fx.0).is_err());
     assert!(gate_now(&fx.0, &legacy).failed());
 }
+
+fn record(root: &Path, kind: &str, id: &str, fields: Value) {
+    let mut fields = fields.as_object().unwrap().clone();
+    fields.insert("id".into(), json!(id));
+    fields.insert("label".into(), json!(format!("{kind} {id}")));
+    write(
+        root,
+        &format!("corpus/{kind}/{id}.json"),
+        Value::Object(fields),
+    );
+}
+
+fn scan_of<'a>(scans: &'a [FieldScan], kind: &str, id: &str) -> &'a FieldScan {
+    scans
+        .iter()
+        .find(|scan| scan.kind == kind && scan.id == id)
+        .unwrap()
+}
+
+#[test]
+fn derivation_prose_inherits_its_statements_links_for_review() {
+    let fx = fixture("inherit");
+    changed_scope(&fx.0, true);
+    statement(&fx.0, "p", "The cause is prior.", &[]);
+    statement(&fx.0, "c", "The cause is prior.", &[D1]);
+    record(
+        &fx.0,
+        "arguments",
+        "a",
+        json!({"inference_ids": ["i"], "premise_statement_ids": ["p"], "conclusion_statement_id": "c", "meaning": "The cause is prior."}),
+    );
+    record(
+        &fx.0,
+        "inferences",
+        "i",
+        json!({"input_statement_ids": ["p"], "output_statement_id": "c", "assumption_statement_ids": [], "discharged_statement_ids": [], "rule": "mp", "meaning": "The cause is prior."}),
+    );
+    record(
+        &fx.0,
+        "results",
+        "r",
+        json!({"argument_id": "a", "challenge_module": "C", "solution_module": "S", "theorem": "t", "comparator_config": "c.json", "status": "verified", "description": "The cause is prior."}),
+    );
+    record(
+        &fx.0,
+        "arguments",
+        "bare",
+        json!({"inference_ids": ["i"], "premise_statement_ids": ["p"], "conclusion_statement_id": "p", "meaning": "The cause is prior."}),
+    );
+    let loaded = load(&fx.0).unwrap().unwrap();
+    // The conclusion's link to CAUSE_1 is available to the argument, the
+    // inference and (through its argument) the result, and listed for review.
+    for (kind, id, from) in [
+        ("arguments", "a", "conclusion statement c"),
+        ("inferences", "i", "output statement c"),
+        ("results", "r", "argument's conclusion statement c"),
+    ] {
+        let scan = scan_of(&loaded.scans, kind, id);
+        assert!(scan.unlinked.is_empty(), "{kind}");
+        let notes: Vec<&String> = scan.inherited["cause"].iter().collect();
+        assert_eq!(notes.len(), 1, "{kind}: {notes:?}");
+        assert!(
+            notes[0].contains("cause (efficient) [11111111]") && notes[0].contains(from),
+            "{notes:?}"
+        );
+    }
+    // No parent links a sense: still unlinked; inheritance asserts nothing.
+    let bare = scan_of(&loaded.scans, "arguments", "bare");
+    assert!(bare.unlinked.contains("cause") && bare.inherited.is_empty());
+    // A statement inherits from nothing.
+    assert!(
+        scan_of(&loaded.scans, "statements", "p")
+            .unlinked
+            .contains("cause")
+    );
+    // The gate passes the new argument and lists the inherited use for review.
+    let gate = gate_now(&fx.0, &BTreeMap::new());
+    assert!(
+        gate.inherited
+            .iter()
+            .any(|line| line.contains("arguments/a.json: meaning: 'cause' is linked only through")),
+        "{:?}",
+        gate.inherited
+    );
+    assert!(
+        gate.format("BASE")
+            .contains("review: lexicon: corpus/arguments/a.json")
+    );
+    // Prose that uses another sense links it itself: its own link wins and
+    // nothing is inherited.
+    record(
+        &fx.0,
+        "arguments",
+        "a",
+        json!({"inference_ids": ["i"], "premise_statement_ids": ["p"], "conclusion_statement_id": "c", "meaning": "The cause is prior.", "definition_ids": [D2]}),
+    );
+    let loaded = load(&fx.0).unwrap().unwrap();
+    let own = scan_of(&loaded.scans, "arguments", "a");
+    assert!(own.unlinked.is_empty() && own.inherited.is_empty());
+}
+
+fn definition(root: &Path, id: &str, label: &str) {
+    write(
+        root,
+        &format!("corpus/definitions/{id}.json"),
+        json!({"id": id, "label": label, "term": "cause", "definition": "That by which.", "basis": "stipulative", "note": "Fixture."}),
+    );
+}
+
+#[test]
+fn a_definition_label_tag_resolves_only_when_unique_and_unregistered() {
+    let fx = fixture("deftag");
+    definition(&fx.0, D1, "EFFICIENT_CAUSING_1: That by which.");
+    statement(&fx.0, "s1", "The cause is EFFICIENT_CAUSING_1 prior.", &[]);
+    // The tag traces to D1 and links its sense of `cause`.
+    check_ok(&fx.0);
+    let loaded = load(&fx.0).unwrap().unwrap();
+    let scan = scan_of(&loaded.scans, "statements", "s1");
+    assert!(scan.occurrences.contains(&(
+        "EFFICIENT_CAUSING_1".into(),
+        Trace::DefinitionTag(D1.into())
+    )));
+    // Two definitions with the same leading tag: no guess, untraced, and the
+    // message says how to fix it.
+    definition(
+        &fx.0,
+        D2,
+        "EFFICIENT_CAUSING_1: That for the sake of which.",
+    );
+    let error = super::check(&fx.0).unwrap_err();
+    assert!(
+        error.contains("'EFFICIENT_CAUSING_1'")
+            && error.contains("unknown sense tag must be replaced by a registered one"),
+        "{error}"
+    );
+    // A registered sense label wins over a definition label.
+    definition(&fx.0, D2, "CAUSE_1: That for the sake of which.");
+    let loaded = load(&fx.0).unwrap().unwrap();
+    assert!(!loaded.senses.definition_tags.contains_key("CAUSE_1"));
+    assert_eq!(loaded.senses.definition_tags["EFFICIENT_CAUSING_1"], D1);
+}

@@ -263,6 +263,7 @@ fn base_gate(args: &Args, base: &str) -> Output {
         "untraced": gate.untraced,
         "unlinked": gate.unlinked,
         "violations": gate.violations,
+        "inherited": gate.inherited,
         "earlier_fields": gate.earlier_fields,
     });
     if !gate.failed() {
@@ -481,9 +482,18 @@ fn show_text(value: &Value) -> String {
             use_["field"].as_str().unwrap_or_default(),
             use_["label"].as_str().unwrap_or_default(),
             if use_["unlinked"] == json!(true) {
-                "  [links none of its senses]"
+                "  [links none of its senses]".to_owned()
+            } else if let Some(links) = use_["inherited"].as_array() {
+                format!(
+                    "  [linked only through {}]",
+                    links
+                        .iter()
+                        .filter_map(Value::as_str)
+                        .collect::<Vec<_>>()
+                        .join("; ")
+                )
             } else {
-                ""
+                String::new()
             }
         ));
     }

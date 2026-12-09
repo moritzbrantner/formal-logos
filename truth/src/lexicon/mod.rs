@@ -240,6 +240,11 @@ pub struct Senses {
     pub definitions: HashMap<String, Vec<String>>,
     /// Sense label (`PRIOR_1`) or term label (`PRIOR`) -> disambiguation ids.
     pub tags: HashMap<String, Vec<String>>,
+    /// A tag that is the leading `TAG:` of exactly one definition's label
+    /// (`HAS_INTELLECT_1: …`) and no registered sense or term label -> that
+    /// definition. The definition names itself so; nothing is guessed from
+    /// the tag's head word.
+    pub definition_tags: HashMap<String, String>,
 }
 
 impl Senses {
@@ -267,7 +272,36 @@ impl Senses {
                 }
             }
         }
-        Self { definitions, tags }
+        let mut labelled: HashMap<String, Vec<String>> = HashMap::new();
+        for record in corpus.records("definitions") {
+            if let Some((head, _)) = text(record, "label").split_once(':')
+                && let [Token::Tag(tag)] = tokenize::tokenize(head).as_slice()
+                && tag == head
+            {
+                labelled
+                    .entry(tag.clone())
+                    .or_default()
+                    .push(text(record, "id").to_owned());
+            }
+        }
+        let definition_tags = labelled
+            .into_iter()
+            .filter(|(tag, ids)| ids.len() == 1 && !tags.contains_key(tag))
+            .map(|(tag, mut ids)| (tag, ids.remove(0)))
+            .collect();
+        Self {
+            definitions,
+            tags,
+            definition_tags,
+        }
+    }
+
+    /// The definitions and disambiguations a sense tag links.
+    pub fn tag_links(&self, tag: &str) -> Vec<String> {
+        match self.tags.get(tag) {
+            Some(ids) => ids.clone(),
+            None => self.definition_tags.get(tag).cloned().into_iter().collect(),
+        }
     }
 }
 
@@ -694,6 +728,9 @@ pub enum Trace {
     Entries(Vec<usize>),
     /// A sense or term tag, traced to these disambiguations.
     Tag(Vec<String>),
+    /// A tag that is the leading `TAG:` of one definition's label, traced to
+    /// that definition ([`Senses::definition_tags`]).
+    DefinitionTag(String),
     /// No entry.
     Untraced,
 }
@@ -711,8 +748,12 @@ pub struct FieldScan {
     /// Untraced tokens (lowercase; a tag as written).
     pub untraced: BTreeSet<String>,
     /// Lemmas of multi-sense technical words whose senses the record links
-    /// none of.
+    /// none of, neither itself nor through a parent ([`parents`]).
     pub unlinked: BTreeSet<String>,
+    /// Lemmas of multi-sense technical words that pass only through links
+    /// inherited from a parent -> `sense label [id8] (from …)` per such link,
+    /// for review: the parent's sense may not be the one this prose uses.
+    pub inherited: BTreeMap<String, BTreeSet<String>>,
 }
 
 impl FieldScan {
@@ -769,9 +810,10 @@ pub fn trace_text(lexicon: &Lexicon, senses: &Senses, text: &str) -> Vec<(String
             }
             Token::Tag(tag) => {
                 flush(&mut words, &mut out);
-                let trace = match senses.tags.get(&tag) {
-                    Some(ids) => Trace::Tag(ids.clone()),
-                    None => Trace::Untraced,
+                let trace = match (senses.tags.get(&tag), senses.definition_tags.get(&tag)) {
+                    (Some(ids), _) => Trace::Tag(ids.clone()),
+                    (None, Some(id)) => Trace::DefinitionTag(id.clone()),
+                    (None, None) => Trace::Untraced,
                 };
                 out.push((tag, trace));
             }
@@ -781,47 +823,136 @@ pub fn trace_text(lexicon: &Lexicon, senses: &Senses, text: &str) -> Vec<(String
     out
 }
 
-/// The definitions and disambiguations a record links, for the multi-sense
-/// rule: its own `definition_ids`/`disambiguation_ids`, the links of the
-/// statement a claim reads or the argument a result verifies, a definition
-/// or disambiguation itself, and the disambiguations of sense tags in its
-/// label.
-fn record_links(corpus: &Corpus, senses: &Senses, kind: &str, record: &Obj) -> HashSet<String> {
-    let mut links: HashSet<String> = HashSet::new();
-    let mut add = |record: &Obj| {
-        links.extend(strings(record, "definition_ids"));
-        links.extend(strings(record, "disambiguation_ids"));
+/// The sense links available to a record's prose for the multi-sense rule.
+#[derive(Debug, Default)]
+struct Links {
+    /// The record's own: its `definition_ids`/`disambiguation_ids`, a
+    /// definition or disambiguation itself (with a disambiguation's senses),
+    /// and the disambiguations of sense tags in its label or scanned prose.
+    own: HashSet<String>,
+    /// Inherited from the records whose content its prose describes, link id
+    /// -> where from (`conclusion statement 1a2b3c4d`). Only the parents' own
+    /// `definition_ids`/`disambiguation_ids` are inherited, never what the
+    /// parents inherit themselves.
+    inherited: BTreeMap<String, BTreeSet<String>>,
+}
+
+/// The records a record's prose inherits sense links from (#1652): a claim
+/// reads its statement; an argument relates its premise, commitment and
+/// conclusion statements; an inference its input, assumption, discharged
+/// and output statements; a result verifies its argument (and so describes
+/// that argument's statements). A parent's link says which sense the parent
+/// uses; it is made available, not asserted of the child's prose, so the gate
+/// lists every use that passes only through an inherited link for review.
+fn parents<'a>(corpus: &'a Corpus, kind: &str, record: &'a Obj) -> Vec<(String, &'a Obj)> {
+    let statements = |record: &'a Obj, fields: &[(&str, &str)]| -> Vec<(String, &'a Obj)> {
+        let mut out = Vec::new();
+        for (field, role) in fields {
+            let ids = match record.get(*field) {
+                Some(Value::String(id)) => vec![id.clone()],
+                _ => strings(record, field),
+            };
+            for id in ids {
+                if let Some(statement) = corpus.get("statements", &id) {
+                    out.push((
+                        format!("{role} statement {}", short(&id)),
+                        &statement.fields,
+                    ));
+                }
+            }
+        }
+        out
     };
-    add(record);
-    let parent = match kind {
-        "claims" => Some(("statements", text(record, "statement_id"))),
-        "results" => Some(("arguments", text(record, "argument_id"))),
-        _ => None,
-    };
-    if let Some((parent_kind, id)) = parent
-        && let Some(parent) = corpus.get(parent_kind, id)
-    {
-        add(&parent.fields);
+    const ARGUMENT: &[(&str, &str)] = &[
+        ("conclusion_statement_id", "conclusion"),
+        ("premise_statement_ids", "premise"),
+        ("commitment_statement_ids", "commitment"),
+    ];
+    match kind {
+        "claims" => statements(record, &[("statement_id", "read")]),
+        "arguments" => statements(record, ARGUMENT),
+        "inferences" => statements(
+            record,
+            &[
+                ("output_statement_id", "output"),
+                ("input_statement_ids", "input"),
+                ("assumption_statement_ids", "assumption"),
+                ("discharged_statement_ids", "discharged"),
+            ],
+        ),
+        "results" => {
+            let id = text(record, "argument_id");
+            let Some(argument) = corpus.get("arguments", id) else {
+                return Vec::new();
+            };
+            let mut out = vec![(format!("argument {}", short(id)), &argument.fields)];
+            out.extend(
+                statements(&argument.fields, ARGUMENT)
+                    .into_iter()
+                    .map(|(from, fields)| (format!("argument's {from}"), fields)),
+            );
+            out
+        }
+        _ => Vec::new(),
     }
+}
+
+fn short(id: &str) -> &str {
+    &id[..8.min(id.len())]
+}
+
+fn record_links(
+    corpus: &Corpus,
+    senses: &Senses,
+    kind: &str,
+    record: &Obj,
+    fields: &[&str],
+) -> Links {
+    let mut links = Links::default();
+    links.own.extend(strings(record, "definition_ids"));
+    links.own.extend(strings(record, "disambiguation_ids"));
     let id = text(record, "id").to_owned();
     match kind {
         "definitions" => {
-            links.insert(id);
+            links.own.insert(id);
         }
         "disambiguations" => {
-            links.extend(strings(record, "sense_definition_ids"));
-            links.insert(id);
+            links.own.extend(strings(record, "sense_definition_ids"));
+            links.own.insert(id);
         }
         _ => {}
     }
-    for token in tokenize::tokenize(text(record, "label")) {
-        if let Token::Tag(tag) = token
-            && let Some(ids) = senses.tags.get(&tag)
+    let prose = std::iter::once("label").chain(fields.iter().copied());
+    for field in prose {
+        for token in tokenize::tokenize(text(record, field)) {
+            if let Token::Tag(tag) = token {
+                links.own.extend(senses.tag_links(&tag));
+            }
+        }
+    }
+    for (from, parent) in parents(corpus, kind, record) {
+        for link in strings(parent, "definition_ids")
+            .into_iter()
+            .chain(strings(parent, "disambiguation_ids"))
         {
-            links.extend(ids.iter().cloned());
+            links
+                .inherited
+                .entry(link)
+                .or_default()
+                .insert(from.clone());
         }
     }
     links
+}
+
+/// `label [id8]` of a definition or disambiguation, for review lines.
+fn link_label(corpus: &Corpus, id: &str) -> String {
+    let label = ["definitions", "disambiguations"]
+        .iter()
+        .find_map(|kind| corpus.get(kind, id))
+        .map(|record| text(&record.fields, "label").to_owned())
+        .unwrap_or_default();
+    format!("{label} [{}]", short(id))
 }
 
 /// Scans every prose field of [`SCANNED`].
@@ -829,7 +960,7 @@ pub fn scan(corpus: &Corpus, senses: &Senses, lexicon: &Lexicon) -> Vec<FieldSca
     let mut scans = Vec::new();
     for (kind, fields) in SCANNED {
         for record in corpus.entries(kind) {
-            let mut links: Option<HashSet<String>> = None;
+            let mut links: Option<Links> = None;
             for field in *fields {
                 let Some(prose) = record.fields.get(*field).and_then(Value::as_str) else {
                     continue;
@@ -837,6 +968,7 @@ pub fn scan(corpus: &Corpus, senses: &Senses, lexicon: &Lexicon) -> Vec<FieldSca
                 let occurrences = trace_text(lexicon, senses, prose);
                 let mut untraced = BTreeSet::new();
                 let mut unlinked = BTreeSet::new();
+                let mut inherited: BTreeMap<String, BTreeSet<String>> = BTreeMap::new();
                 for (word, trace) in &occurrences {
                     match trace {
                         Trace::Untraced => {
@@ -855,22 +987,34 @@ pub fn scan(corpus: &Corpus, senses: &Senses, lexicon: &Lexicon) -> Vec<FieldSca
                                     continue;
                                 }
                                 let links = links.get_or_insert_with(|| {
-                                    let mut links =
-                                        record_links(corpus, senses, kind, &record.fields);
-                                    for field in *fields {
-                                        let prose = text(&record.fields, field);
-                                        for token in tokenize::tokenize(prose) {
-                                            if let Token::Tag(tag) = token
-                                                && let Some(ids) = senses.tags.get(&tag)
-                                            {
-                                                links.extend(ids.iter().cloned());
-                                            }
-                                        }
-                                    }
-                                    links
+                                    record_links(corpus, senses, kind, &record.fields, fields)
                                 });
-                                if entry.senses.is_disjoint(links) {
+                                if !entry.senses.is_disjoint(&links.own)
+                                    || unlinked.contains(&entry.lemma)
+                                    || inherited.contains_key(&entry.lemma)
+                                {
+                                    continue;
+                                }
+                                let through: Vec<&String> = links
+                                    .inherited
+                                    .keys()
+                                    .filter(|link| entry.senses.contains(*link))
+                                    .collect();
+                                if through.is_empty() {
                                     unlinked.insert(entry.lemma.clone());
+                                } else {
+                                    let notes = inherited.entry(entry.lemma.clone()).or_default();
+                                    for link in through {
+                                        let from: Vec<&str> = links.inherited[link]
+                                            .iter()
+                                            .map(String::as_str)
+                                            .collect();
+                                        notes.insert(format!(
+                                            "{} (from {})",
+                                            link_label(corpus, link),
+                                            from.join(", ")
+                                        ));
+                                    }
                                 }
                             }
                         }
@@ -886,6 +1030,7 @@ pub fn scan(corpus: &Corpus, senses: &Senses, lexicon: &Lexicon) -> Vec<FieldSca
                     occurrences,
                     untraced,
                     unlinked,
+                    inherited,
                 });
             }
         }
@@ -1108,13 +1253,23 @@ fn finding_lines(scan: &FieldScan) -> Vec<String> {
     };
     let (words, lemmas) = (scan.untraced.len(), scan.unlinked.len());
     if words > 0 {
+        // A tag is kept as written (`POTENCY_2`); words are lowercase.
+        let tags = scan
+            .untraced
+            .iter()
+            .any(|word| word.contains('_') && !word.chars().any(char::is_lowercase));
         lines.push(format!(
-            "{}: {}: {} untraced word{}: {} (add lexicon entries or forms; docs/lexicon.md)",
+            "{}: {}: {} untraced word{}: {} (add lexicon entries or forms; docs/lexicon.md){}",
             scan.path,
             scan.field,
             words,
             if words == 1 { "" } else { "s" },
-            quoted(&scan.untraced)
+            quoted(&scan.untraced),
+            if tags {
+                "; an unknown sense tag must be replaced by a registered one: a sense label or term_label of a disambiguation, or the leading TAG: of exactly one definition label (`truth lexicon show WORD` lists a word's senses); never guess a sense from the tag's head word"
+            } else {
+                ""
+            }
         ));
     }
     if lemmas > 0 {
@@ -1164,6 +1319,10 @@ pub struct Gate {
     pub unlinked: usize,
     /// One line per failing field and rule.
     pub violations: Vec<String>,
+    /// One line per judged field and multi-sense word that passes only
+    /// through a link inherited from a parent record: the parent's sense
+    /// may not be the one this prose uses, so review reads it.
+    pub inherited: Vec<String>,
     /// Whether the violations fail: `strict` is set (either scope).
     pub enforced: bool,
     /// Findings in non-allowlisted fields the base already had with this
@@ -1197,7 +1356,18 @@ pub fn gate(
             continue;
         }
         gate.changed += 1;
-        if !has_findings(scan) || grandfathered(allowlist, scan) {
+        if grandfathered(allowlist, scan) {
+            continue;
+        }
+        for (lemma, links) in &scan.inherited {
+            gate.inherited.push(format!(
+                "{}: {}: '{lemma}' is linked only through {}; check that the prose uses that sense, or link the sense it uses",
+                scan.path,
+                scan.field,
+                links.iter().cloned().collect::<Vec<_>>().join("; ")
+            ));
+        }
+        if !has_findings(scan) {
             continue;
         }
         gate.failing += 1;
@@ -1235,6 +1405,11 @@ impl Gate {
             self.violations
                 .iter()
                 .map(|line| format!("{prefix}: lexicon: {line}")),
+        );
+        lines.extend(
+            self.inherited
+                .iter()
+                .map(|line| format!("review: lexicon: {line}")),
         );
         lines.push(format!(
             "not judged: {} non-allowlisted prose fields with findings whose text {base_label} already had (backlog; `truth lexicon untraced`)",
@@ -1349,7 +1524,7 @@ pub fn coverage(loaded: &Loaded, config: &Config, top: usize) -> Value {
                         .unwrap_or("technical");
                     *by_class.entry(class).or_default() += 1;
                 }
-                Trace::Tag(_) => tags += 1,
+                Trace::Tag(_) | Trace::DefinitionTag(_) => tags += 1,
                 Trace::Untraced => {}
             }
         }
@@ -1507,6 +1682,7 @@ pub fn show(loaded: &Loaded, word: &str, limit: usize) -> Value {
                     "label": label,
                     "field": scan.field,
                     "unlinked": scan.unlinked.contains(&lemma),
+                    "inherited": scan.inherited.get(&lemma),
                 }));
             }
         }
