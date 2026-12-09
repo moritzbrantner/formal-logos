@@ -1,0 +1,25 @@
+{
+  "id": "947bdeb5-b31c-4b54-ba17-83dc99d3aae4",
+  "label": "Virtual: virtual act of ST I q.4 a.2 versus unapprehended containment CONTAINED_IN_3 (VIRTUAL)",
+  "term": "virtual (virtually)",
+  "sense_definition_ids": [
+    "f7833666-c764-5624-a766-708949d9feee",
+    "1294c8f3-3eb6-4960-859e-506ccdee6ab8"
+  ],
+  "resolution": "VIRTUAL_1 is virtual act in the sense of ST I q.4 a.2 (IN_ACT_2, DEF f7833666): a cause has a perfection as a power to produce it, without having it in the same form; its declaration ActFrame.InActVirtually is primitive. The Virtual row of the physical-ground table (PhysicalGround.Table.Virtual, inside DEF d7e7ae08's InActUnder) states the same content in another frame; no bridge identifies the two declarations. VIRTUAL_2 is CONTAINED_IN_3 (DEF 1294c8f3): an item contained in a bearer that the bearer does not apprehend (ContainsVirtually Contains Apprehends b e := Contains b e ∧ ¬ Apprehends b e), whatever the containment relation. Relation, in Lean (TruthCore.Causality.PerfectionSenseRelations, stated for any relation Virtual, so for both declarations above): with virtual act in the containment slot, VIRTUAL_2 holds exactly when VIRTUAL_1 holds and the bearer does not apprehend the perfection (containsVirtually_virtualAct_iff). A cause that has the perfection virtually and apprehends it is not VIRTUAL_2 (apprehendingVirtualCause_not_containsVirtually), and VIRTUAL_2 with another containment relation holds without VIRTUAL_1 (virtualAct_containedIn3_neither_includes). So neither sense includes the other. The earlier sentence in DEF 1294c8f3 that the wider sense includes the q.4 a.2 sense fails for any cause that knows what it can produce; it is corrected there. DEF c917dda9 (CONTAINED_IN_1) already says the q.4 a.2 containment of a perfection in a cause is related to its containment but distinct. Uses. VIRTUAL_1 is a sense of the in-act fork (DISAMB-IN-ACT), of the eminent comparative (EMINENT_3 strengthens it) and, through IN_ACT_3, of the inclusive coverage set 4715f744. VIRTUAL_2 is only the axiarchic rival's reading of contained stand-ins (DISAMB 4c3751a6, AxiarchicFoundation control row 2). No argument's statements link both definitions, so no step passes between them; a step from 'the source has the candidate's perfection virtually' to 'the candidate's stand-in is contained in the source without apprehension' would need the further premise that the source does not apprehend it, which is exactly what the cognition criterion disputes. Not senses here: the virtual mode of having a perfection (HavingMode, DEF 41446d47), whose relation to IN_ACT_2 no statement fixes, and the scholastic virtual distinction, which has no definition.",
+  "term_label": "VIRTUAL",
+  "senses": [
+    {
+      "id": "9478269a-dcfa-4af6-9a54-46ba63583a4e",
+      "label": "VIRTUAL_1",
+      "definition_id": "f7833666-c764-5624-a766-708949d9feee",
+      "lean_declaration": "TruthCore.Causality.TermSenseForks.ActFrame.InActVirtually"
+    },
+    {
+      "id": "19729a1c-c5b8-4af7-9ca7-55242f36ac33",
+      "label": "VIRTUAL_2",
+      "definition_id": "1294c8f3-3eb6-4960-859e-506ccdee6ab8",
+      "lean_declaration": "TruthCore.Causality.AxiarchicFoundation.ContainsVirtually"
+    }
+  ]
+}

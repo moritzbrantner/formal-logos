@@ -42,7 +42,7 @@ description = "Witness-preserving conditional dependence of formally limited act
 
 [[argument]]
 id = "bc17c420-5276-461f-abdb-8fa1e76e73cc"
-label = "Dependence of the finite supports every pure perfection at an actual root"
+label = "Dependence of the finite supports every PURE_1 perfection at an actual root"
 theorem = "rootPerfectionFromFiniteDependence"
 premises = ["08178314-2ec9-459e-82b1-5ff10b49c383", "be1289df-3c43-5595-99b5-1fb8d38164be", "122b112e-3f19-5cd4-8cd0-a704ab1f2d87"]
 conclusion = "fe67d766-3e9f-57b5-bbff-c3e2c50c56fd"

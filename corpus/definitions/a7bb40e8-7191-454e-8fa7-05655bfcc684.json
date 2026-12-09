@@ -1,0 +1,9 @@
+{
+  "id": "a7bb40e8-7191-454e-8fa7-05655bfcc684",
+  "label": "EMINENT_4: objective eminent intellectual containment (IntrinsicExemplarEminence)",
+  "term": "objective eminence of intellect (IntrinsicExemplarEminence)",
+  "definition": "IntrinsicExemplarEminence OwnBeing ownForm HasOwnForm PrimaryAbout Norms CausesEsse About Correct Apprehends Grounded g: g is its own being, has its own intelligible form, that form is primarily about g, g bears the primitive norm-setting relation Norms to each correct self-directed content that a being whose esse g causes apprehends, and g produces at least one such actual knower. It is an objective reading of eminent containment of intellect: the source is the intelligible exemplar and norm of a real knower's correct content, without the definition saying that g itself understands. Distinguishing conditions: it is stronger than a mere power to produce an intelligent creature (it requires an actual knower and the norm relation); it is not HAS_INTELLECT_1 or the q.14 intentional act; it is not substituted for IN_ACT_4 or for virtual act (IN_ACT_2). HasOwnForm, PrimaryAbout and Norms are otherwise unconstrained primitives. OPEN: whether this counts as genuine higher-mode possession of the perfection of understanding rather than intelligibility without intellection.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.IntentionalExemplarExtension.ObjectiveEminence.IntrinsicExemplarEminence",
+  "note": "Stipulative analyst notion, attribution deferred; the C4 objective-eminence fork of #1892 (attempt 58750abd), stated in TruthCore/Causality/IntentionalExemplarExtension.lean and used there only by unregistered helpers and controls. This record gives the #1892 'objective eminence' its definition; it changes none of those declarations."
+}

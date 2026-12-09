@@ -7,5 +7,7 @@
   "claim_ids": [
     "4bbbf389-5cea-44ee-8862-8df801fb2ba1",
     "fd45fa3c-a13a-4634-a9be-3274eeea7393"
-  ]
+  ],
+  "lean_declaration": "TruthCore.Causality.PerfectionSenseRelations.CartesianFormallyOrEminentlyContains",
+  "note": "Lean: CartesianFormallyOrEminentlyContains Formal SuppliesPlaceOf x r := Formal x r ∨ CartesianEminentlyContains Formal SuppliesPlaceOf x r, with formal possession a parameter and SuppliesPlaceOf explicitly primitive (analyst formalization of this paraphrase; the eminent disjunct alone is EMINENT_2, DEF 4fd5042e-51dd-4c4f-84b9-ebc371198b84). Not Aquinas's formal-or-virtual act (IN_ACT_3): see DISAMB 7d5d7291-2bc1-4614-8107-ccdd29ac62fd."
 }

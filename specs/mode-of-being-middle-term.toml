@@ -32,7 +32,7 @@ disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9
 
 [[statement]]
 id = "The subsistent-esse pair is equivalent to: what is its own being has every pure perfection"
-label = "The subsistent-esse pair is equivalent to: what is its own being has every pure perfection"
+label = "The subsistent-esse pair is equivalent to: what is its own being has every PURE_1 perfection"
 lean = "OwnBeingPairIffEveryPure"
 paraphrase = "Analyst formulation, attribution deferred. For any own-being predicate, real-determination relation and purity predicate: the pair d164b1ff and c4fb87a6, existentially closed over the primitive OfBeing, is equivalent to the composite: what is its own being has every pure perfection. This is an instance of a general logical fact about two-premise decompositions and certifies nothing about warrant by itself. In every registered consumer (7d8bbdcb, 95c04a6d, ff74a7ac) OfBeing occurs only in these two premises, and no fixing of it independent of the intensive reading is on file, so the pair carries the composite's load; which member carries it depends on the reading of perfection of being (thin or intensive). It asserts neither premise."
 definitions = ["5dc08b95-ca15-52ab-b8cd-2b558e9a13f7", "5f851204-5991-5e16-87f1-e8b3ed729708", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "65e38ffa-5a1c-55d0-935c-6538d843b780"]
@@ -160,7 +160,7 @@ disambiguations = []
 
 [[statement]]
 id = "R-act2, intensive esse: every pure perfection is a perfection of esse itself"
-label = "R-act2, intensive esse: every pure perfection is a perfection of esse itself"
+label = "R-act2, intensive esse: every PURE_1 perfection is a perfection of esse itself"
 lean = "IntensiveEsse"
 paraphrase = "Analyst formulation, attribution deferred: every pure perfection is a perfection of esse itself (PERFECTION_OF_BEING_2, IntensiveEsseFrame.OfEsse), so that subsistent esse includes it. It is c4fb87a6 with 'perfection of being' read in the intensive sense. q.4 a.1 ad 3 states the act thesis in two steps ('comparatur enim ad omnia ut actus ... unde ipsum esse est actualitas omnium rerum, et etiam ipsarum formarum'), and q.4 a.2 ad 3 applies it to life and wisdom. On the stated interfaces, reception of esse (R-act1) does not give it: the controls show non-entailment from the vocabulary alone, since R-act1 and the reception and purity interfaces never mention OfEsse. The candidate bridge is the q.7 a.1 family (ReceptionLimitation): unreceived esse is unlimited, so it includes every pure perfection. Purity of life and wisdom is a stipulative classification (DEF-PURE-PERFECTION). Open."
 definitions = ["0a2bf1a0-bfc5-45d7-966a-a28919b6e847", "65e38ffa-5a1c-55d0-935c-6538d843b780"]
