@@ -1,0 +1,11 @@
+{
+  "id": "11e3c7a8-ed04-41d9-a718-186ad7b923b1",
+  "label": "B schema relation of NECESSARY_17 and NECESSARY_2, checked",
+  "argument_id": "b8338024-eb40-45f7-bbf0-8c39fcdb39e3",
+  "challenge_module": "TruthCore.Results.Modal.FrameBoxSchemaRelations.Challenge",
+  "solution_module": "TruthCore.Results.Modal.FrameBoxSchemaRelations.Solution",
+  "theorem": "TruthCore.Results.Modal.FrameBoxSchemaRelations.bSchemaGivesNecessaryAtB",
+  "comparator_config": "results/11e3c7a8-ed04-41d9-a718-186ad7b923b1/comparator.json",
+  "status": "solution-present",
+  "description": "Premise-free: if the B schema of the frame box is valid on a frame, an individual absent at w is NECESSARY_2 at no world accessible from w. Instantiates the schema at one individual's absence (FrameBox.necessaryAt_B_of_onticBSchemaValid). The verified derivation the B schema bridges cite (#2343). No transcription is declared."
+}

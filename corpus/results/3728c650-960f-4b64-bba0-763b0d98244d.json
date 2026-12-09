@@ -1,0 +1,11 @@
+{
+  "id": "3728c650-960f-4b64-bba0-763b0d98244d",
+  "label": "4 schema relation of NECESSARY_17 and NECESSARY_2, checked",
+  "argument_id": "3fa10f81-1724-4492-a64f-ee0258ce513b",
+  "challenge_module": "TruthCore.Results.Modal.FrameBoxSchemaRelations.Challenge",
+  "solution_module": "TruthCore.Results.Modal.FrameBoxSchemaRelations.Solution",
+  "theorem": "TruthCore.Results.Modal.FrameBoxSchemaRelations.fourSchemaGivesNecessaryAt4",
+  "comparator_config": "results/3728c650-960f-4b64-bba0-763b0d98244d/comparator.json",
+  "status": "solution-present",
+  "description": "Premise-free: if the 4 schema of the frame box is valid on a frame, NECESSARY_2 at w is NECESSARY_17 at w. Instantiates the schema at one individual's existence (FrameBox.necessaryAt_4_of_ontic4SchemaValid). The verified derivation the 4 schema bridge of the S4 branch cites (#2343). No transcription is declared."
+}

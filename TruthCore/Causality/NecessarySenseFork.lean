@@ -13,8 +13,12 @@ Analyst formulation, attribution deferred (owner direction on the modal task,
 2026-11-07). The necessary-being route (`NECESSARY-CLASSICAL-GOD-ROOT`) states
 the necessity of its root with `NecessaryAt m.ontic w n`, which is literally
 the Kripke box of `TruthCore.Modal.Kripke` applied to the atom "n exists",
-over the frame `m.ontic.frame` (`necessaryAt_iff_boxExistsAt`, proved by
-`Iff.rfl`: no bridge premise identifies the two).
+over the frame `m.ontic.frame` (`necessaryAt_iff_boxExistsAt` and
+`boxExistsAt_iff_holds`, proved by `Iff.rfl`: no bridge premise identifies
+them). `BoxExistsAt` is stated as `NecessaryAt` (NECESSARY_2), so the
+frame-class nodes below state NECESSARY_2, the necessity of the root being;
+NECESSARY_17, the frame box of a world-proposition, is not what they say of
+the root (#2343).
 
 `Sense` lists the defensible readings of "necessary being" that the corpus
 already defines (`DISAMB-NECESSARY`). `NecessaryIn` unfolds each constructor to
@@ -70,14 +74,24 @@ Atoms are rigid candidate individuals, so `□ atom x` is de re necessity of
 that same individual (`DEF-MODAL-FIXTURE-FRAME`). -/
 def existenceValuation (o : Ontic W B) : Valuation W B := fun v x => o.ExistsAt v x
 
-/-- Box-existence in the Kripke semantics of `TruthCore.Modal.Kripke`:
-`x` exists at every world accessible from `w` in `o.frame`. -/
+/-- Box-existence: `x` exists at every world accessible from `w` in
+`o.frame`. This is the de re necessity of one fixed individual, NECESSARY_2
+(Kant's `NecessaryAt`), and it is stated as that declaration so that the sense
+checks see which sense of "necessary" the root nodes use (#2343). Its value
+is unchanged: it is the Kripke box of the existence atom in the semantics of
+`TruthCore.Modal.Kripke` (`boxExistsAt_iff_holds`, by `Iff.rfl`), whose box
+clause is the frame box NECESSARY_17 of the atom's truth set. -/
 def BoxExistsAt (o : Ontic W B) (w : W) (x : B) : Prop :=
-  Holds o.frame (existenceValuation o) w (.box (.atom x))
+  NecessaryAt o w x
 
-/-- The route's necessity IS the Kripke box: definitional, no bridge. -/
+/-- The route's necessity IS box-existence: definitional, no bridge. -/
 theorem necessaryAt_iff_boxExistsAt (o : Ontic W B) (w : W) (x : B) :
     NecessaryAt o w x ↔ BoxExistsAt o w x := Iff.rfl
+
+/-- Box-existence is the Kripke box of the existence atom: definitional, no
+bridge. (Before #2343 this was the definition of `BoxExistsAt`.) -/
+theorem boxExistsAt_iff_holds (o : Ontic W B) (w : W) (x : B) :
+    BoxExistsAt o w x ↔ Holds o.frame (existenceValuation o) w (.box (.atom x)) := Iff.rfl
 
 /-- Contingency is `atom ∧ ◇¬atom` in the same semantics. -/
 theorem contingentAt_iff_holds (o : Ontic W B) (w : W) (x : B) :

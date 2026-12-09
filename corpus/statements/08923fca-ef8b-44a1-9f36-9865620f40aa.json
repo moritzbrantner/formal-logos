@@ -1,0 +1,15 @@
+{
+  "id": "08923fca-ef8b-44a1-9f36-9865620f40aa",
+  "label": "B schema of the NECESSARY_17 box: an absent individual is NECESSARY_2 at no accessible world",
+  "paraphrase": "Unattributed conditional law about an arbitrary ontic frame o: if the B schema 'p implies necessarily possibly p' of the frame box (NECESSARY_17, convergence formula 0 0 1 1) is valid on o's frame, then an individual absent at a world w is NECESSARY_2 at no world accessible from w. This is the dual B form 'possibly necessarily p implies p' for one individual's existence, contraposed so that no excluded middle is used; the schema is instantiated at that individual's absence. It asserts neither the schema nor the law of any frame.",
+  "lean_declaration": "TruthCore.Modal.FrameBox.BSchemaGivesNecessaryAtB",
+  "definition_ids": [
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "36e7c64a-de89-5871-915e-e06117844a9c"
+  ],
+  "disambiguation_ids": [
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e"
+  ]
+}
