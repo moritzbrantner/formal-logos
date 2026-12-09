@@ -7,5 +7,8 @@
     "90a8df4b-7a8d-4773-b937-65248be628ea",
     "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"
   ],
-  "note": "Two senses with no disambiguation, because one is a constructor of a finite type and the other a predicate of beings, so no use can be read in both: the pure cognitive token of the #1970 controls (Determination.noesis, 90a8df4b), and a source's actual intrinsic self-knowledge in the #1892 Plotinian sub-reading (IntrinsicSelfKnowledge, e1c85e81). Neither is HAS_INTELLECT_1. Not covered: the noesis of Plotinus's Intellect in the source readings, which has no definition."
+  "note": "Two senses, related by DISAMB e3357539 (NOESIS): the pure cognitive token of the #1970 controls (NOESIS_1, Determination.noesis, 90a8df4b), and a source's actual intrinsic self-knowledge in the #1892 Plotinian reading (NOESIS_2, IntrinsicSelfKnowledge, e1c85e81). The disambiguation records which uses take which sense and the one model (StandingRival) that relates the token to Apprehends. Neither is HAS_INTELLECT_1. Not covered: the noesis of Plotinus's Intellect in the source readings, which has no definition.",
+  "disambiguation_ids": [
+    "e3357539-06c0-4b22-a646-f9452848b6a9"
+  ]
 }

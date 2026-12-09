@@ -33,14 +33,14 @@ paraphrase = "OPEN, analyst formulation, attribution deferred: whenever a being 
 
 [[statement]]
 id = "00d02e10-d650-4ef8-a061-1d4b25d15964"
-label = "Every PURE_ACT_1 actual root has intrinsic self-knowledge"
+label = "Every PURE_ACT_1 actual root has NOESIS_2"
 lean = "PureActRootsKnowThemselves"
 definitions = ["52352824-6be9-53c6-83d4-82fed9a08cbb", "a49e4cf1-ca4f-5519-9724-892af257cedb", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"]
 paraphrase = "OPEN, analyst formulation, attribution deferred: every actual concrete root of the selected grounding relation at w that is PURE_ACT_1 (in potency in no respect of the independently supplied potency predicate) has intrinsic self-knowledge: some content about it and correct of it that it itself actually apprehends, with cognitive grounding. It does not say that any root is in pure act, that there is a root, or that the root knows anything other than itself."
 
 [[statement]]
 id = "8ba44d60-7fbf-48e3-b052-26b0ac7688b1"
-label = "Every GOD_4 with intrinsic self-knowledge HAS_INTELLECT_1"
+label = "Every GOD_4 with NOESIS_2 HAS_INTELLECT_1"
 lean = "GodIntrinsicSelfKnowledgeIsIntellect"
 definitions = ["88f9f6e8-997b-5f7d-afa1-c501954c3807", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"]
 paraphrase = "OPEN recognition bridge, analyst formulation, attribution deferred: every g that is GOD_4 and has intrinsic self-knowledge (a true, actually apprehended, cognitively grounded content about itself) satisfies the unary HAS_INTELLECT_1. It reads such self-knowledge as sufficient for intellect; it does not say that intellect requires it. It also carries the intellectual, as against sensory, grade of HAS_INTELLECT_1 (intellectual cognition as distinguished from sense): nothing in intrinsic self-knowledge itself distinguishes the grades."
@@ -156,9 +156,11 @@ definitions = ["3f8e5e3c-e85a-4388-af9c-4da1c8a02069", "22c26860-7e66-4a0c-97db-
 paraphrase = "For every carrier, admissible family and requirement relation: a profile is admissible exactly when exclusion-free if and only if every exclusion-free profile is admissible and every admissible profile is exclusion-free. A premise-free comparison; it asserts none of the three statements."
 
 [[statement]]
-id = "The all-admissible family with self-excluding noesis separates member grounding from sufficiency"
+id = "eeead2f5-d26f-4cb4-9bc2-13b147a15620"
+label = "The all-admissible family with self-excluding NOESIS_1 separates member grounding from sufficiency"
 lean = "Control.StrictSeparates"
 definitions = ["3f8e5e3c-e85a-4388-af9c-4da1c8a02069", "22c26860-7e66-4a0c-97db-6a9ecdc8c941", "88f7c656-f484-4737-a872-b2d78c604322", "90a8df4b-7a8d-4773-b937-65248be628ea"]
+disambiguations = ["e3357539-06c0-4b22-a646-f9452848b6a9"]
 paraphrase = "On the five #1970 determinations, with every profile admissible and noesis requiring its own lack, every exclusion-free profile is admissible while member grounding fails (the profile containing noesis is admissible but not exclusion-free). A structural assignment only."
 
 [[argument]]
@@ -176,7 +178,7 @@ id = "The all-admissible family separates member grounding from sufficiency"
 theorem = "strictSeparates"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 premises = []
-conclusion = "The all-admissible family with self-excluding noesis separates member grounding from sufficiency"
+conclusion = "eeead2f5-d26f-4cb4-9bc2-13b147a15620"
 rule = "Finite check (row 8 of constitutiveControls)"
 meaning = "With every profile admissible and noesis requiring its own lack, the sufficiency direction holds and member grounding fails: the strengthening is strict. A structural interpretation only."
 description = "Strictness control for member grounding over its sufficiency direction. Establishes no premise."
