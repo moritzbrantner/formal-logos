@@ -65,6 +65,9 @@ theorem = "sustainingSiblingOfCoPresence"
 premises = ["c4661518-33cc-4a53-ae55-cb986be9c2b5", "A distinct esse cause present whenever its effect is, in every history, is depended on for being"]
 conclusion = "A distinct cause of a thing's esse giving it being whenever it is present is depended on for being"
 transcription = "single_application"
+sense_bridges = [
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "149ed837-a590-4919-87fb-505d307a2636", role = "conclusion" },
+]
 axioms = []
 rule = "Giving at each moment of presence and contact give presence of the giver then; the co-presence bridge gives dependence"
 meaning = "Transcription (single application, invariant 16): the last step applies the co-presence bridge, whose consequent is the conclusion; the only typed work is the contact step from giving to presence. Let c, distinct from x, cause x's esse and give x being at every moment at which x is present, in every history. For any history v and moment t with x present, c gives x being at t, so c is present at t (contact c4661518): the typed step from giving to presence is the work done here. Hence c is present whenever x is, in every history, and the co-presence bridge gives that x depends for its being on c. Each premise is needed in a checked interpretation: the bridge (Control part 2, dependence empty) and contact (part 3, an absent giver); both hold with the conclusion nonvacuously (part 4). Both premises stay OPEN; the bridge carries the untyped history-coverage condition. No premise is established."
@@ -77,6 +80,7 @@ conclusion = "2068f91c-1eeb-5dbb-a71a-f7b6a12bb495"
 senses = {CAUSE_OF_BEING = "CAUSE_OF_BEING_2", CAUSING_AN_EFFECT = "CAUSING_AN_EFFECT_5"}
 sense_bridges = [
   { term = "CAUSING_AN_EFFECT", from = "CAUSING_AN_EFFECT_3", to = "CAUSING_AN_EFFECT_5", statement_id = "ce55210c-d3b5-4720-bd83-a3f63c5dc884" },
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "ce55210c-d3b5-4720-bd83-a3f63c5dc884" },
 ]
 transcription = "single_application"
 axioms = []
@@ -88,6 +92,9 @@ id = "Esse dependence entails its sustaining sibling"
 theorem = "sustainingSiblingOfEsseDependence"
 premises = ["2068f91c-1eeb-5dbb-a71a-f7b6a12bb495"]
 conclusion = "A distinct cause of a thing's esse giving it being whenever it is present is depended on for being"
+sense_bridges = [
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "149ed837-a590-4919-87fb-505d307a2636", role = "conclusion" },
+]
 axioms = []
 rule = "Instantiate 2068f91c; the giving antecedent is unused"
 meaning = "Strength order registration: 2068f91c (every distinct cause of x's esse is one x depends on for its being) entails its restriction to causes that give x being at every moment at which x is present, in every history. Application only; it establishes neither. Strictness is witnessed by Control part 1."

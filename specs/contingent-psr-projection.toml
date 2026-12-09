@@ -28,6 +28,7 @@ disambiguations = ["DISAMB-KANT-CONTINGENCY", "DISAMB-PSR-EXPLANATION-CAUSE", "D
 id = "Apply contingent-proposition PSR to local contingent existence through the token bridge"
 theorem = "localExistenceOfContingentFacts"
 premises = ["Every contingently true proposition at w has an explanation there", "Existence truth and explanation transfer to existence tokens at w"]
+strong_version_needed = { "Every contingently true proposition at w has an explanation there" = "Not needed for this endpoint: contingent existence-image coverage suffices through the same projection, as registered in contingent-existence-scope.toml. The frozen stronger interface remains an alternative support option; its implementation now composes the scope restriction with that weaker consumer." }
 conclusion = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
 rule = "Preserve contingency on the existence fact, apply factual coverage, then use token coverage"
 meaning = "Fix a being contingent at w. The truth directions in the projection make its existence proposition true at w and false at the same accessible absence world. The contingent-proposition PSR gives an explanation of that proposition at w. The projection premise transfers existence of an explanation into existence of a token for the same being at w. The token model inherits the arena ontology directly."

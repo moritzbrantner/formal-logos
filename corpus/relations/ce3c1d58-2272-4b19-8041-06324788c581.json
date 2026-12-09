@@ -1,0 +1,12 @@
+{
+  "id": "ce3c1d58-2272-4b19-8041-06324788c581",
+  "label": "Universal contingent-fact PSR strictly strengthens contingent existence-fact coverage",
+  "subject_kind": "statement",
+  "subject_id": "5a07cebc-9d3a-438c-8a32-940e9f4e2502",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "d70fc594-eef1-4d47-8bd5-e81bbf1996f8",
+  "verification_result_id": "ae997cb9-7c0d-449e-9a03-c43d3e4092fd",
+  "strictness_result_id": "e72a1012-d8da-4c8d-b141-402999b4c074",
+  "note": "The same arena and explanation relation are held fixed in each comparison. The universal-to-restricted arrow is transcription. A coherent interpretation with an actual contingent explained bearer and an unrelated unexplained contingent event certifies failure of the converse without vacuous contingent-bearer coverage."
+}

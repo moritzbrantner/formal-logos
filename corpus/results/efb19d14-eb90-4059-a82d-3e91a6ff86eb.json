@@ -1,0 +1,12 @@
+{
+  "id": "efb19d14-eb90-4059-a82d-3e91a6ff86eb",
+  "label": "All-actual-bearer fact PSR and coherence give contingent existence coverage",
+  "argument_id": "640bb2fa-b7ca-46f1-9d7c-fe1c33d2d3a7",
+  "challenge_module": "TruthCore.Results.Explanation.ContingentExistenceScope.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ContingentExistenceScope.Solution",
+  "theorem": "TruthCore.Results.Explanation.ContingentExistenceScope.contingentExistenceOfExistencePSR",
+  "comparator_config": "results/efb19d14-eb90-4059-a82d-3e91a6ff86eb/comparator.json",
+  "status": "solution-present",
+  "description": "An alternative sufficient package: coherent labels let a true existence fact identify an actual bearer, and the all-actual-bearer fact PSR supplies its explanation. This merely applies coverage already assumed; it does not explain why any existence fact must have a reason. Coherence is recorded separately and this package is not claimed minimal.",
+  "transcription": "instantiation"
+}

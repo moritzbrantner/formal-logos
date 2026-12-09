@@ -12,6 +12,7 @@
   ],
   "meaning": "The adapter supplies giving at w. The universal-scope premise supplies one power for the same intellectual cause. The earlier result from one power then supplies its owned rational exercise for each giving at w. This composition shares the adapter with the priority route.",
   "definition_ids": [
+    "158301bc-9585-4145-be60-34f08c9f922c",
     "582f44c3-7778-4806-b385-e1eff852ac5e",
     "62dfa893-b633-4513-9790-8f9a0a3087e0",
     "92c03350-6809-497d-b123-2ffb11c0e0c1",
@@ -30,9 +31,23 @@
       "to": "438df309-f7a6-4c68-bd90-c44a960900f9",
       "statement_id": "83d8a0e0-9866-48d3-b582-9082c9cfeac8",
       "role": "conclusion"
+    },
+    {
+      "term": "GIVER_OF_BEING",
+      "from": "8ea83252-7719-4226-acc0-dbd6124248c4",
+      "to": "b1e2677c-b7b2-443d-9eeb-9f0d49f6fe03",
+      "statement_id": "c65f64de-f2b1-46a2-bf8d-c0450f5fc6c6"
+    },
+    {
+      "term": "GIVER_OF_BEING",
+      "from": "8ea83252-7719-4226-acc0-dbd6124248c4",
+      "to": "b1e2677c-b7b2-443d-9eeb-9f0d49f6fe03",
+      "statement_id": "83d8a0e0-9866-48d3-b582-9082c9cfeac8",
+      "role": "conclusion"
     }
   ],
   "disambiguation_ids": [
-    "8b3d47bc-7fee-4936-99ad-6561aedc657a"
+    "8b3d47bc-7fee-4936-99ad-6561aedc657a",
+    "de4fd949-0afd-4829-bc48-b1ac70ddc5d8"
   ]
 }

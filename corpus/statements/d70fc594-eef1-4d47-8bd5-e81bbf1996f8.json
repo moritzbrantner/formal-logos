@@ -1,0 +1,19 @@
+{
+  "id": "d70fc594-eef1-4d47-8bd5-e81bbf1996f8",
+  "label": "Every contingently true existence proposition at w has an explanation there",
+  "paraphrase": "OPEN analyst premise. At w, every contingently true fact in the image of the supplied existence representation has an admitted fact explanation there. The image is fixed independently of whether a fact is explained. It covers neither unrelated contingent facts nor existence facts true at w and at every accessible world. Bearer contingency and existence-token coverage still require the explicit projection bridge; explanatory adequacy remains a condition on the intended interpretation.",
+  "lean_declaration": "TruthCore.Explanation.ContingentExistenceScope.ContingentExistencePSR",
+  "definition_ids": [
+    "ee49bbd7-51d3-43ce-a5e3-c6c45d83c625",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ],
+  "disambiguation_ids": [
+    "f9e260b1-c206-5d41-a054-fac13cf68e67",
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "aeac9815-e863-4c42-b7be-89602a40ef61"
+  ]
+}

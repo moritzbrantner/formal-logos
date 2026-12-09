@@ -22,6 +22,15 @@
   "disambiguation_ids": [
     "88a8fba7-f1a1-4340-8a7f-41dd39bbbe7d",
     "c3c01e92-520e-5358-a58f-0cc7e9c9e6fa",
-    "5921354b-51e6-5da3-8d8c-e9041840fd9f"
+    "5921354b-51e6-5da3-8d8c-e9041840fd9f",
+    "de4fd949-0afd-4829-bc48-b1ac70ddc5d8"
+  ],
+  "sense_bridges": [
+    {
+      "term": "GIVER_OF_BEING",
+      "from": "8ea83252-7719-4226-acc0-dbd6124248c4",
+      "to": "b1e2677c-b7b2-443d-9eeb-9f0d49f6fe03",
+      "statement_id": "7005560a-4542-4d11-a0c8-1d221e74ecc1"
+    }
   ]
 }

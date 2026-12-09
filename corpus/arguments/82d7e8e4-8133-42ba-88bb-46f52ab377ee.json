@@ -27,5 +27,8 @@
     "f7bae38e-9b21-54fe-8236-2646c230568b",
     "f9e260b1-c206-5d41-a054-fac13cf68e67",
     "a61d3807-50e9-595e-9011-9123fd606a4b"
-  ]
+  ],
+  "strong_version_needed": {
+    "5a07cebc-9d3a-438c-8a32-940e9f4e2502": "Not needed for this endpoint: contingent existence-image coverage suffices through the same projection, as registered in contingent-existence-scope.toml. The frozen stronger interface remains an alternative support option; its implementation now composes the scope restriction with that weaker consumer."
+  }
 }

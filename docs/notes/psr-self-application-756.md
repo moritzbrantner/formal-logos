@@ -2426,6 +2426,175 @@ The reviewed local snapshot has the identical Git tree as published revision
 [`d759ab6e`](https://github.com/moritzbrantner/formal-logos/commit/d759ab6e8dc07f2af13169f7468e85075e760a45).
 The findings are published on `agent/source-independence-history`, not merged.
 
+## Contingent existence on the current root frontier (2026-12-06)
+
+**Selected premise and consequence.** On main at `4b79d31c`, the best target
+for this investigation is `5a07cebc`: at the selected world, every true
+proposition false at an accessible world has an admitted explanation there.
+It is a substantive open commitment with direct philosophical motivations,
+unlike a naming convention or a transfer between representations. This is a
+reasoned priority among current opportunities, not a proof that this premise
+is indispensable to every root route. The computed frontier leaves it open
+and unestablished. The current root remains `53964cbe`.
+
+The new #2389 projection makes the consequence concrete: `5a07cebc` and
+the truth/token bridge `0879cb85` support local contingent-existence token
+coverage `608a262d`. With BX1 and BX2, or external-reason availability and
+BX2, that coverage supports B2, `8a8d00e9`. The first-mover route then needs
+its separate witness, actual-existence, firstness, pure-act, causal-priority
+and logical premises to obtain necessity. Concreteness, modal coverage,
+closure, attributes and naming remain additional obligations on paths to
+the classical root. Neither PSR alone nor a change in its scope establishes
+those commitments. Existing conditional intermediates and the pending
+intrinsic-grounding and supply work are not treated as fresh open premises.
+
+**Strongest defense.** The most promising defense is cumulative and
+defeasible. Actual contingent existence presents a contrast between this
+bearer's actuality and its absence. Independently understood production and
+receipt explain such actuality in ordinary cases; merely restating an
+outcome does not. A restriction that exempts a disputed foundation therefore
+needs a relevant reason, rather than its designation as fundamental.
+Intelligibility of contingent actuality is itself a candidate primitive
+commitment, assessed against the cost of exceptions and the success of its
+applications. This supplies positive philosophical warrant for asking for
+an explanation and a provisional preference for adequate existential
+explanation; it does not demonstrate that every legitimate question has
+an answer, or that ordinary production exhausts the possible grounds of a
+simple foundation.
+
+Della Rocca's explanatory arguments put pressure on selective rejection of
+PSR, while explicitly allowing the objector to defend a legitimate boundary
+to the relevant reasoning. They supply a presumptive challenge, not the
+missing universal deduction. See the existing pinned
+[passage `886a57b0`](../../corpus/passages/della-rocca-psr.json)
+and claim `b7cc3a90` (the passage's source locator is authoritative).
+
+The strongest anti-skeptical defense must also be considered on its own
+terms. Koons and Pruss use robust, noncircular explanation of plural basic
+natural facts, not exactly this Lean predicate. Their §4 argues for a
+symmetry/generalization from possible uncaused facts to skeptical
+alternatives. Section 7 conditionally concedes that an adequate neo-Humean
+account could preserve empirical knowledge without PSR, then disputes
+that account's adequacy. Section 9 uses a claim about the proximity of
+future-divergent histories. These are substantive arguments, not a bare
+logical inference from one brute fact. The pinned
+[§§2, 4, 7 and 9](../../corpus/passages/c72508cc-5816-457c-8356-43d682ff364e.json)
+of [their primary paper](https://link.springer.com/article/10.1007/s11098-020-01482-3)
+preserve that scope. No exact attribution of the analyst's `GlobalDefeat`
+or new restricted PSR is made to them.
+
+**Strongest coherent denial.** A principled derivative-only demand can
+accept a primitive contingent foundation while preserving independently
+specified constitutive constraints and local causal explanations. The
+foundation's actuality remains unexplained; its downstream effects need
+not be. Local evidence can support those constraints without providing an
+ontic explanation of why the foundation exists. This position pays a real
+explanatory cost, and a bare declaration of primitiveness gives no warrant
+for its proposed exclusions. Nevertheless, its explanatory incompleteness
+does not by itself make every apparent cause dispensable or every duplicate
+datum epistemically relevant. Kleinschmidt supplies a positive rationale
+for this denial: explanation can be a defeasible theoretical virtue
+balanced against others, so using explanatory reasoning does not itself
+commit an investigator to universal PSR. See the existing pinned
+[chapter, §§1–3](../../corpus/passages/kleinschmidt-reasoning-without-psr-64-79.json).
+Her argument neither proves PSR false nor settles the independent justification
+of explanatory power. Neither it nor a finite model identifies an actual
+brute bearer.
+
+**Strictly weaker sufficient premise.** The new
+[`ContingentExistencePSR`](../../TruthCore/Explanation/ContingentExistenceScope.lean)
+reuses `RestrictedPSR` on the image of the supplied `exist` representation:
+every contingently true designated existence fact has an admitted
+explanation at the selected world. The domain is fixed independently of
+explanatory success. Universal contingent-fact coverage implies this by
+instantiation (`ae997cb9`), explicitly registered as transcription. The
+restricted premise plus the unchanged `0879cb85` yields `608a262d`
+(`c8ee0069`), keeping the same bearer, actual world and accessible absence
+witness. The earlier strong-premise theorem now composes these two steps;
+its frozen interface and independent support option are preserved.
+
+The strictness control (`e72a1012`) extends the existing necessary-ground
+and contingent-choice arena by an independent event coordinate. At the
+actual world the contingent choice bearer has an explained existence fact;
+the added contingent event is unexplained and is not an existence fact.
+Two worlds distinguish their truth extensions in both directions. The
+same arena is coherent, factive and contingently irreflexive, satisfies the
+restricted principle and falsifies universal contingent-fact PSR. Thus the
+weakening is nonvacuous: its positive contingent-bearer instance is present.
+Earlier scope distinctions remain valid; this adds a more discriminating
+control and a connection to the updated projection, not the first discovery
+that existence and arbitrary-fact scopes differ.
+
+**Alternative derivations and limits.** Existing all-actual-bearer
+`PSRStrength.ExistencePSR`, with the separately recorded full `Coherent`
+representation, also supplies the restricted premise (`efb19d14`). This
+is another application of assumed coverage, registered as instantiation,
+not an independent vindication. It additionally covers necessary bearers
+and is not claimed to be a minimal package. The retained projection's
+directional truth bridge is weaker than full coherence and does not license
+every converse transport between bearer and fact contingency.
+
+For subsequent causal use, the existing external-reason-availability route
+already weakens universal BX1; BX2 still has to turn an eligible external
+token into a cause of esse. Existing
+`FoundationalExistenceApplications.necessityFromCauseForFirstMover`
+already localizes the causal premise to actual first movers. These are
+reused alternatives, not new achievements here. Restricting the demand
+further to a selected first mover may merely repackage its necessity under
+the retained causal-priority premises. Choosing an explanation relation
+to make the desired result hold is likewise no warrant for the intended
+relation; the existing unpinned-relation audit remains applicable.
+
+**Discriminating denial control.** The second new control (`08065848`)
+directly denies even the narrowed demand. A primitive bearer exists at
+worlds a and b; its detector exists only at a; both are absent at c.
+At a the bearer's existence is unexplained, but it explains and ordinarily
+causes the detector. The detector datum supports belief in that same
+bearer. Explanations are factive and contingently irreflexive; the bearer
+and detector have different modal extensions, satisfying the existing
+reason-independence condition. All admitted evidence is true, and every
+represented accessible world with that datum also has the bearer.
+
+This establishes a limited compatibility: a brute contingent foundation
+does not, by logic alone, destroy every local explanation or every
+discriminating datum. It proves neither knowledge nor empirical process
+reliability. The epistemic-support edge and the world inventory are
+stipulated, and their completeness and epistemic relevance are not
+established. The philosophically decisive further question is whether
+there is independent warrant for extending these alternatives to include
+causeless copies of the datum, or for treating such copies as sufficiently
+close to undermine knowledge. A model omitting them cannot settle that
+question; asserting unrestricted recombination cannot settle it either.
+
+**Assessment and exact philosophical change.** Retain the earlier moderate
+provisional preference for E, adequate existential explanation of actual
+contingent concrete bearers, and suspension about universal determining
+explanation D. The new formal premise has a supplied admitted-explanation
+relation and an unrestricted bearer type; it is not E without further
+adequacy and domain calibration. No source argument or new theorem closes
+that gap, and no new warrant level is assigned merely because the package
+is weaker or a proof is checked.
+
+What changes is the burden of this particular route. An unrelated brute
+contingent event need not block the existence-token step; a brute
+contingent bearer still does. The anti-skeptical dispute is localized to
+the justification of scope and relevant alternatives, beyond mere
+denial of universal explanation. This sharpens the next philosophical
+test: compare one fixed bearer's actuality under equally specified
+explanatory and brute-foundation accounts, and independently justify the
+proposed restrictions on alternatives. Actual adequate explanation,
+truth/token applicability, externality or availability, causal force,
+firstness and the later root obligations remain open. No root conclusion
+is established, and the denial is not defeated.
+
+The [attempt record](../../corpus/attempts/17395a10-5c74-4f5f-93d5-cc0f2e26922f.json)
+records exact delivery, review and verification evidence. The
+[batch specification](../../specs/contingent-existence-scope.toml) distinguishes
+the two transcriptions, the conditional inference and the two closed
+interpretation certificates. All formulations are analyst statements;
+source-backed philosophical considerations do not silently become Lean
+hypotheses or attributed source theorems.
+
 ## Research attempts citing this note
 
 - [Read backlog756/750 and reused existing first-principles, performed-denial and PSR stance evidence…](../../corpus/attempts/fundamental-principle-entitlement-20261031.json)
