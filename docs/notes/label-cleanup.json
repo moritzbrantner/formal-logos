@@ -4618,16 +4618,6 @@
  },
  {
   "kind": "argument",
-  "id": "5d8b78ad-55da-5018-bb55-d4a9e59a4e44",
-  "legacy_id": "NOT-ACT-AND-POTENCY-FROM-SCOTIST-REFUTATION",
-  "label": "Nothing is simultaneously in act and in POTENCY_1 in the same respect…, from scotist refutation",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "bfe1d4e6-1758-5139-b0c9-325668002838",
   "legacy_id": "NO-SELF-EFFICIENT-CAUSATION-FROM-DEPENDENCE",
   "label": "Nothing is the efficient cause of itself, in any respect, from dependence",
@@ -61418,15 +61408,6 @@
  },
  {
   "kind": "statement",
-  "id": "b93d51ba-1b2a-5bc2-bc72-4b9497a14c2a",
-  "legacy_id": "STMT-POTENCY-CAN-BE-INACTIVE",
-  "label": "A potential can be inactive: in some situation some being is in POTENCY_1 in a respect without…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "dad0a85f-90ce-56de-88cb-1001168772b8",
   "legacy_id": "STMT-UNBOUNDED-ADDITIVE-POTENTIAL-REQUIRES-ACTUAL-INFINITE-BODY",
   "label": "A potential infinity by addition that could exceed every determinate magnitude would require an…",
@@ -74038,15 +74019,6 @@
   "label": "Nothing is in act in some respect without having being: the negation of the Meinongian rival…",
   "flags": [
    "ids-replaced",
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "c6d6379b-6a9b-55b5-a701-3df289dfcca4",
-  "legacy_id": "STMT-NOTHING-IN-ACT-AND-POTENCY-IN-SAME-RESPECT",
-  "label": "Nothing is simultaneously in act and in POTENCY_1 in the same respect, though it may be so in…",
-  "flags": [
    "truncated"
   ]
  },

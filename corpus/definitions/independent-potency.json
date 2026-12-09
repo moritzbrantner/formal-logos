@@ -5,6 +5,23 @@
   "term": "independently supplied potency predicate (generic and rival configurations)",
   "definition": "The generic InPotency x r is an independently supplied relation between a being and a respect. No capacity-without-act equation is built into it. Generic results state their constraints as explicit hypotheses; omission models and Night configurations can therefore test their independence, including simultaneous act and potency. It is not interchangeable with the adopted DEF-POTENCY until a PotencyIsUnactualizedCapacityReading equation is supplied. The original frozen Challenges and their independent countermodels retain this interpretation.",
   "basis": "stipulative",
-  "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.MotionModel",
-  "note": "Preserves the general model vocabulary for comparison after the owner adopted unactualized capacity in #1007. The formal non-overlap theorem for the adopted function does not prove generic non-overlap. Example: the Night self-mover assigns both act and potency to one individual in one respect. Counterexample to identifying the predicates: that assignment cannot be unactualized capacity relative to that same act. The Night residual and no-reduction examples that already satisfy non-overlap may still admit an adopted-capacity interpretation; the definition does not refute their priority or causal theses. Independent applicability remains OPEN; historical attribution of particular models is deferred."
+  "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.MotionModel.InPotency",
+  "note": "Preserves the general model vocabulary for comparison after the owner adopted unactualized capacity in #1007. The formal non-overlap theorem for the adopted function does not prove generic non-overlap. Example: the Night self-mover assigns both act and potency to one individual in one respect. Counterexample to identifying the predicates: that assignment cannot be unactualized capacity relative to that same act. The Night residual and no-reduction examples that already satisfy non-overlap may still admit an adopted-capacity interpretation; the definition does not refute their priority or causal theses. Independent applicability remains OPEN; historical attribution of particular models is deferred.",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "MotionModel.InPotency is the potency field of a prima via model: a relation between a being of the model's carrier and a respect, read as 'x is in potency to r', supplied by the model with nothing in Lean fixing it. Generic statements take the same relation as a free InPotency binder (tagged POTENCY_2 where record and doc comment agree); what they say about it is stated as explicit hypotheses, such as the IX.6 equation PotencyIsUnactualizedCapacityReading or non-overlap with InAct.",
+    "examples": [
+      "In the adopted configuration the relation is filled by AdoptedPotency.InPotency InAct CanBe (DEF-POTENCY), which satisfies the IX.6 equation by definition (AdoptedPotency.analysis).",
+      "In the Night self-mover models one individual is in act and in potency in one respect, so the field there satisfies no capacity-without-act equation."
+    ],
+    "exclusions": [
+      "Adopted potency (DEF-POTENCY): CanBe x r ∧ ¬ InAct x r is one filling of the relation, not part of its meaning; the two coincide only under the IX.6 equation (PotencySenseBridges.IndependentPotencyIsAdopted).",
+      "Capacity (DEF-CAPACITY-TO-BE, CanBe): capacity does not exclude being actually r.",
+      "Receptive potency of a principle to a received act (DEF-RECEPTIVE-POTENCY): a different Lean type."
+    ],
+    "open_obligations": [
+      "No structural property (non-overlap with InAct, the IX.6 equation, a ground in act) is built in; each is an explicit premise where used.",
+      "Which real relation, if any, the field represents in an application remains OPEN."
+    ]
+  }
 }
