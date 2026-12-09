@@ -72,7 +72,10 @@ premises = ["83d8a0e0-9866-48d3-b582-9082c9cfeac8", "Distinct actual giving by W
 conclusion = "123d394b-11ce-449a-a8b6-7fda5a254a6d"
 axioms = []
 transcription = "assembly"
-sense_bridges = [{ term = "WILL_CAPACITY_VERSUS_WILLED_GIVING", from = "WILL_CAPACITY_VERSUS_WILLED_GIVING_1", to = "WILL_CAPACITY_VERSUS_WILLED_GIVING_3", statement_id = "83d8a0e0-9866-48d3-b582-9082c9cfeac8" }]
+sense_bridges = [
+  { term = "WILL_CAPACITY_VERSUS_WILLED_GIVING", from = "WILL_CAPACITY_VERSUS_WILLED_GIVING_1", to = "WILL_CAPACITY_VERSUS_WILLED_GIVING_3", statement_id = "83d8a0e0-9866-48d3-b582-9082c9cfeac8" },
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "83d8a0e0-9866-48d3-b582-9082c9cfeac8" },
+]
 rule = "Supply rational exercise from universal giving and apply the exercise-to-direction result"
 meaning = "Assembly transcription. At the same qualifying universal giver and distinct actual recipient, the first premise supplies the actual rational exercise and the second supplies an end to which the giver directs the effect."
 

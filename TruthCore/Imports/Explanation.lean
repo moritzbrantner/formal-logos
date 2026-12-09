@@ -24,6 +24,7 @@ public import TruthCore.Explanation.CompleteResponseParity
 public import TruthCore.Explanation.CondensationSufficiency
 public import TruthCore.Explanation.ConservativeReasonExpansion
 public import TruthCore.Explanation.ContainedSelection
+public import TruthCore.Explanation.ContingentExistenceScope
 public import TruthCore.Explanation.ContingentPSRProjection
 public import TruthCore.Explanation.DisjunctionGround
 public import TruthCore.Explanation.DispatchControls

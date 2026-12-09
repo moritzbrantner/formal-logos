@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.ContingentExistenceScope.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ContingentExistenceScope.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.ContingentExistenceScope.contingentExistenceOfExistencePSR"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

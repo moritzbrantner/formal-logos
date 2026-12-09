@@ -56,7 +56,7 @@ blocker = "Primitives.Immense is a supplied predicate. Its extension can vary wi
 id = "Whatever is IMMENSE_2 and present to all whenever they are is IMMENSE_1"
 lean = "PresentInfiniteCauseOfAllIsImmense"
 paraphrase = "Open narrowed sense bridge, analyst formulation, unattributed. Whatever is IMMENSE_2 and, in every history of the model, present by giving being to every other thing whenever it is, is IMMENSE_1 (the primitive Primitives.Immense: measured or contained by no place and present to everything that is). After q.8 a.1-3. It carries what the immensity sense bridge 8bf775e9 carries once its presence step is typed: place, containment and measure; presence by power and by knowledge (the other modes of q.8 a.3); immediacy; and the passage from typed presence to the primitive. It no longer carries the contact principle or sustaining causation, which are separate open premises of the route that derives 8bf775e9 from it. Entailed by 8bf775e9 (registered strength order; its antecedent is stronger). Strictness is not checked: with no being other than g, presence to all holds trivially and the two bridges coincide."
-definitions = ["641c767b-4289-4d92-b900-da7ad603d282", "bf2f30d1-609f-4b23-b819-786d877b949c", "1335688a-d3f2-492e-9b71-c8062280fe16", "DEF-INFINITE", "92c03350-6809-497d-b123-2ffb11c0e0c1"]
+definitions = ["641c767b-4289-4d92-b900-da7ad603d282", "bf2f30d1-609f-4b23-b819-786d877b949c", "1335688a-d3f2-492e-9b71-c8062280fe16", "DEF-INFINITE", "92c03350-6809-497d-b123-2ffb11c0e0c1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["3fc3ee02-c3cc-4a61-9724-914d9d07b0dd", "DISAMB-IN-ACT", "DISAMB-INFINITY"]
 
 [[statement]]
@@ -128,6 +128,7 @@ senses = {CAUSE_OF_BEING = "CAUSE_OF_BEING_2", CAUSING_AN_EFFECT = "CAUSING_AN_E
 strong_version_needed = { "Every cause of a thing's being is a CAUSE_OF_BEING_2 sustaining cause of it" = "Not needed in substance: the creator conjunct concerns only other beings, so the weak version 'Every CAUSING_AN_EFFECT_3 cause of another thing's being is a CAUSE_OF_BEING_2 sustaining cause of it' suffices. This route keeps the strong version because its Challenge was frozen before the weak version existed; the route through the weak version is immense2PresentToAllOfAnothers (specs/concurrent-actualization.toml)." }
 sense_bridges = [
   { term = "CAUSING_AN_EFFECT", from = "CAUSING_AN_EFFECT_3", to = "CAUSING_AN_EFFECT_5", statement_id = "Every cause of a thing's being is a CAUSE_OF_BEING_2 sustaining cause of it" },
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "23e04ae5-98ed-4464-8f9b-dc0dfbad0caa" },
 ]
 axioms = []
 rule = "Creator conjunct of IMMENSE_2 at each present thing, through presence-in-act; sustaining reading; then the derived sustainer-presence step"
@@ -144,6 +145,7 @@ sense_bridges = [
   { term = "IMMENSE", from = "f9a7bc6c-f847-4f4c-9cf8-9f8d1cdcc5bf", to = "1bf8b401-ddd3-459a-bc15-67083eb8d2f1", statement_id = "Whatever is IMMENSE_2 and present to all whenever they are is IMMENSE_1" },
   { term = "IMMENSE", from = "f9a7bc6c-f847-4f4c-9cf8-9f8d1cdcc5bf", to = "1bf8b401-ddd3-459a-bc15-67083eb8d2f1", statement_id = "Whatever is IMMENSE_2 is IMMENSE_1", role = "conclusion" },
   { term = "CAUSING_AN_EFFECT", from = "CAUSING_AN_EFFECT_3", to = "CAUSING_AN_EFFECT_5", statement_id = "Every cause of a thing's being is a CAUSE_OF_BEING_2 sustaining cause of it" },
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "23e04ae5-98ed-4464-8f9b-dc0dfbad0caa" },
 ]
 axioms = []
 rule = "Derive presence to all from IMMENSE_2 in every history (immense2PresentToAll), then apply the narrowed sense bridge"
@@ -158,6 +160,7 @@ conclusion = "Whatever is IMMENSE_2 and present to all whenever they are is IMME
 sense_bridges = [
   { term = "IMMENSE", from = "f9a7bc6c-f847-4f4c-9cf8-9f8d1cdcc5bf", to = "1bf8b401-ddd3-459a-bc15-67083eb8d2f1", statement_id = "Whatever is IMMENSE_2 is IMMENSE_1" },
   { term = "IMMENSE", from = "f9a7bc6c-f847-4f4c-9cf8-9f8d1cdcc5bf", to = "1bf8b401-ddd3-459a-bc15-67083eb8d2f1", statement_id = "Whatever is IMMENSE_2 and present to all whenever they are is IMMENSE_1", role = "conclusion" },
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "a3913182-5557-4e8b-80d1-3771a57c3a03", role = "conclusion" },
 ]
 axioms = []
 rule = "Weakening of the antecedent: drop the presence hypothesis"
