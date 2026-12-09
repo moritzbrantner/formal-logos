@@ -518,22 +518,32 @@ worklist, not a gate, and always exits 0 on a readable corpus.
   argument uses. By default the unused premises are the strict
   `unused-premises` gate's exemption file (`--exemptions FILE`): CI fails on
   an unexempted finding or a stale exemption, so on a green revision these
-  are exactly the unused premises. Given a saved `bind-check --json` report
+  are unused premises, but only a subset of them (the gate skips results it
+  cannot bind, whose premises then count as used). The error is towards
+  fewer hits, never more. Given a saved `bind-check --json` report
   and a saved `scripts/UnusedPremises.lean` output, it joins them live as
   `unused-premises` does.
 - **Analytic closure.** The least set of statements containing the
   conclusion of every verified argument whose effective premises all lie in
-  the set: what the encoding proves from its Lean definitions alone.
+  the set: what the encoding proves from its Lean definitions alone. Laws
+  built into a structure type count as definitions here: a premise-free
+  theorem over `CausalPowerConcreteness.EsseIntendedProfile` uses its
+  `concreteIsEsse` field, which is the CONCRETE_6 calibration.
 - **Definitional refutation** (`premise_free_refutation`,
   `analytic_premises_refutation`). A `refutes` or `attacks` relation on a
   statement R whose subject is an argument with effective premises in the
-  closure (none, or only analytic ones), or a statement in the closure. A
-  claim subject is source evidence and is not examined.
+  closure (none, or only analytic ones), or a statement in the closure. For
+  a statement subject the refuters are the verified arguments concluding it,
+  and it is premise-free when one of them has no effective premise. A claim
+  subject is source evidence and is not examined, for either signal.
 - **Sense displacement** (`sense_displacement`). For every refutation,
   definitional or not: a sense declaration that R's record links but R's own
   type neither states nor reaches through a stated sense's definition
   (`corpus/sense-inclusions.json`: `candidates` minus `reached`), while the
-  refuter's conclusion or an effective premise states it (`direct`). The
+  refuter's conclusion or an effective premise states it (`direct`); for a
+  statement subject, the statement or an effective premise of an argument
+  concluding it. A missing or unreadable `sense-inclusions.json` leaves this
+  signal unchecked, and the report says so in `warnings`. The
   refuter fills a binder R leaves free with a sense R's record names. Limits:
   only disambiguations with at least two declared senses are covered, and a
   carrier or vocabulary structure declared as a sense of several terms (a
@@ -558,6 +568,19 @@ of R's parameters (a countermodel, or a concrete sense). Classify each hit as:
 3. **other:** for example a countermodel or conditional result recorded as an
    attack whose note already scopes it to non-validity, or a co-linked
    carrier; name what is needed.
+
+The text output lists each refuter's effective premises, marking each as
+`(closed by <argument>)` or `(open)`; only a definitional hit has none open.
+
+Known false-positive shapes of the definitional signal, each a
+classification question rather than a detection error:
+
+- a conditional conclusion whose antecedent is the real extra premise (the
+  refuter is premise-free because the condition sits inside its conclusion);
+- a theorem parameter that hides a side condition, such as a content of a
+  claim type, which makes the type nonempty;
+- a countermodel recorded as an attack on a parametric premise;
+- a structure-field law counted as a definition (above).
 
 A hit settles nothing: a definitional refutation of a genuinely incoherent
 rival is legitimate, and a finite countermodel shows only that a premise is

@@ -2623,9 +2623,13 @@ non-concrete cause of esse" (`4c9908ba`) is conditionally refuted (the
 registered result concludes that every existent is concrete; the last step to
 the rival's negation is the lake-checked, unregistered lemma
 `notSomeEsseCauseNonConcrete`). The refutation of `4c9908ba` relocates the
-Platonist rival; it does not defeat it. Under CONCRETE_6 (having one's own act
-of existence in reality) a separately existing Form or mind-independent set is
-CONCRETE_6, so `4c9908ba` is not the Platonist's thesis. A Platonist or
+Platonist rival; it does not defeat it. Read with CONCRETE_6 (having one's own
+act of existence in reality), a separately existing Form or mind-independent
+set is CONCRETE_6, so `4c9908ba` so read is not the Platonist's thesis; read
+with a Platonist's criterion (CONCRETE_5 or CONCRETE_7) it is, and the
+refutation then fails at the calibration `2d9807a5` (option ii). The rival's
+type states only the profile's `concrete` field, so its record no longer links
+CONCRETE_6 (#2418). A Platonist or
 Lewisian must (i) deny the contract (the thin-existence row above), (ii) read
 `concrete` other than as CONCRETE_6, or (iii) accept that the Form has esse in
 re and is CONCRETE_6. On (iii) the bridge counts the Form as an actual concrete

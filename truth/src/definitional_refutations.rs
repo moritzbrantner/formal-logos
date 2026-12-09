@@ -15,16 +15,18 @@
 //! *analytic closure* is the least set of statements containing the
 //! conclusion of every verified, non-superseded argument whose effective
 //! premises all lie in the set: what the encoding proves from its Lean
-//! definitions alone. A `refutes` or `attacks` relation on a rival statement R
+//! definitions alone (laws built into a structure type count as definitions).
+//! A `refutes` or `attacks` relation on a rival statement R
 //! is a definitional refutation when its subject is such an argument, or a
 //! statement in the closure. A claim subject is source evidence and is not
 //! examined.
 //!
 //! **Sense displacement.** For every refutation (definitional or not): a sense
-//! declaration that R's record links but R's own Lean type does not state
-//! (`corpus/sense-inclusions.json`, `candidates` minus `direct`), while a
-//! statement of the refuter (the argument's conclusion and effective
-//! premises, or the attacking statement) states it. This is the #2350 shape:
+//! declaration that R's record links but R's own Lean type neither states nor
+//! reaches (`corpus/sense-inclusions.json`, `candidates` minus `reached`),
+//! while a statement of the refuter (the argument's conclusion and effective
+//! premises, or the attacking statement and the effective premises of the
+//! arguments concluding it) states it. This is the #2350 shape:
 //! the refuter fills R's free binder with a sense R's record names.
 //!
 //! A hit is a prompt for review, never a failure: a genuinely
@@ -217,6 +219,25 @@ fn senses(inputs: &Inputs, statement: Option<&Record>) -> (BTreeSet<String>, BTr
     (direct, unstated)
 }
 
+/// Effective premises with the argument that closes each (null when open).
+fn premise_entries<'a>(
+    graph: &Graph<'a>,
+    closure: &BTreeMap<&'a str, &'a str>,
+    premises: impl Iterator<Item = &'a str>,
+) -> Vec<Value> {
+    premises
+        .collect::<BTreeSet<_>>()
+        .into_iter()
+        .map(|p| {
+            json!({
+                "statement_id": p,
+                "label": graph.label("statement", p),
+                "closed_by": closure.get(p),
+            })
+        })
+        .collect()
+}
+
 /// Runs the audit; the report is a worklist, never a verdict.
 pub fn report(inputs: &Inputs) -> Value {
     let graph = Graph::new(inputs);
@@ -261,47 +282,50 @@ pub fn report(inputs: &Inputs) -> Value {
         let rival = field(relation, "object_id");
         let subject = field(relation, "subject_id");
         // The refuting arguments and the statements stating the refutation.
-        let (refuters, stating, definitional, basis): Refuter =
-            match field(relation, "subject_kind") {
-                "argument" => {
-                    let Some(premises) = graph.effective.get(subject) else {
-                        continue; // unverified or superseded: no standing
-                    };
-                    let analytic = premises.iter().all(|p| closure.contains_key(p));
-                    let mut stating = vec![graph.conclusion[subject]];
-                    stating.extend(premises.iter().copied());
-                    let basis = json!({
-                        "effective_premises": premises
-                            .iter()
-                            .map(|p| json!({
-                                "statement_id": p,
-                                "label": graph.label("statement", p),
-                                "closed_by": closure.get(p),
-                            }))
-                            .collect::<Vec<_>>(),
-                    });
-                    (vec![subject], stating, analytic, basis)
+        let (refuters, stating, definitional, basis): Refuter = match field(
+            relation,
+            "subject_kind",
+        ) {
+            "argument" => {
+                let Some(premises) = graph.effective.get(subject) else {
+                    continue; // unverified or superseded: no standing
+                };
+                let analytic = premises.iter().all(|p| closure.contains_key(p));
+                let mut stating = vec![graph.conclusion[subject]];
+                stating.extend(premises.iter().copied());
+                let basis = json!({
+                    "effective_premises": premise_entries(&graph, &closure, premises.iter().copied()),
+                });
+                (vec![subject], stating, analytic, basis)
+            }
+            "statement" => {
+                let concluding: Vec<&str> = graph
+                    .effective
+                    .keys()
+                    .copied()
+                    .filter(|a| graph.conclusion[a] == subject)
+                    .collect();
+                // The statement and the effective premises of every
+                // verified argument concluding it, as for an argument.
+                let mut stating = vec![subject];
+                for argument in &concluding {
+                    stating.extend(graph.effective[argument].iter().copied());
                 }
-                "statement" => {
-                    let concluding: Vec<&str> = graph
-                        .effective
-                        .keys()
-                        .copied()
-                        .filter(|a| graph.conclusion[a] == subject)
-                        .collect();
-                    let basis = json!({"closed_by": closure.get(subject)});
-                    (
-                        concluding,
-                        vec![subject],
-                        closure.contains_key(subject),
-                        basis,
-                    )
-                }
-                _ => {
-                    claims += 1;
-                    continue;
-                }
-            };
+                let basis = json!({
+                    "closed_by": closure.get(subject),
+                    "effective_premises": premise_entries(
+                        &graph,
+                        &closure,
+                        concluding.iter().flat_map(|a| graph.effective[a].iter().copied()),
+                    ),
+                });
+                (concluding, stating, closure.contains_key(subject), basis)
+            }
+            _ => {
+                claims += 1;
+                continue;
+            }
+        };
         examined += 1;
         let (rival_direct, rival_unstated) = senses(inputs, graph.statements.get(rival).copied());
         let mut displaced = BTreeSet::new();
@@ -314,9 +338,10 @@ pub fn report(inputs: &Inputs) -> Value {
         }
         let premise_free = match field(relation, "subject_kind") {
             "argument" => graph.effective[subject].is_empty(),
-            _ => closure
-                .get(subject)
-                .is_some_and(|argument| graph.effective[argument].is_empty()),
+            // Some verified argument concludes the statement from nothing.
+            _ => refuters
+                .iter()
+                .any(|argument| graph.effective[argument].is_empty()),
         };
         let mut signals = Vec::new();
         if definitional {
@@ -382,6 +407,13 @@ pub fn report(inputs: &Inputs) -> Value {
             "sense_displacement": count("sense_displacement"),
         },
         "hits": hits,
+        "warnings": if inputs.sense_inclusions.is_none() {
+            vec![
+                "corpus/sense-inclusions.json is missing or unreadable: sense displacement was not checked",
+            ]
+        } else {
+            vec![]
+        },
     })
 }
 
@@ -410,6 +442,9 @@ pub fn format(report: &Value) -> String {
          a sense mismatch (strawman encoding) or other (docs: truth/README.md)."
             .to_owned(),
     ];
+    for warning in report["warnings"].as_array().into_iter().flatten() {
+        lines.push(format!("  warning: {}", text(warning)));
+    }
     for hit in report["hits"].as_array().into_iter().flatten() {
         let rival = &hit["rival"];
         let refuter = &hit["refuter"];
@@ -442,10 +477,17 @@ pub fn format(report: &Value) -> String {
             .as_array()
             .into_iter()
             .flatten()
-            .map(|p| short(&text(&p["statement_id"])).to_owned())
+            .map(|p| match p["closed_by"].as_str() {
+                Some(argument) => format!(
+                    "{} (closed by {})",
+                    short(&text(&p["statement_id"])),
+                    short(argument)
+                ),
+                None => format!("{} (open)", short(&text(&p["statement_id"]))),
+            })
             .collect();
         if !premises.is_empty() {
-            lines.push(format!("    analytic premises: {}", premises.join(", ")));
+            lines.push(format!("    effective premises: {}", premises.join(", ")));
         }
         let mut notes = Vec::new();
         if rival["reaches_root"] == true {
@@ -503,7 +545,7 @@ mod tests {
     );
 
     fn fixture() -> Fixture {
-        let statements = ["R", "S", "C", "D", "P", "Q", "N"]
+        let statements = ["R", "S", "C", "D", "P", "Q", "N", "E", "U"]
             .iter()
             .map(|id| obj(json!({"id": id, "label": format!("label {id}"), "lean_declaration": format!("M.{id}")})))
             .collect();
@@ -522,8 +564,10 @@ mod tests {
             argument("aS", json!(["Q"]), "S"),
             // An unverified premise-free argument carries no standing.
             argument("aU", json!([]), "S"),
+            // U is concluded from the open premise E, which states Adopted.
+            argument("aE", json!(["E"]), "U"),
         ];
-        let results = ["aD", "aC", "aN", "aS"]
+        let results = ["aD", "aC", "aN", "aS", "aE"]
             .iter()
             .map(|a| {
                 obj(json!({"id": format!("r{a}"), "argument_id": a, "status": "solution-present"}))
@@ -543,6 +587,7 @@ mod tests {
             relation("5", "claim", "k", "attacks", "R"),
             relation("6", "argument", "aU", "refutes", "R"),
             relation("7", "statement", "R", "alternative_to", "T"),
+            relation("8", "statement", "U", "attacks", "R"),
         ];
         let models = vec![obj(
             json!({"id": "m", "evaluations": [{"statement_id": "R", "value": "satisfies"}]}),
@@ -550,6 +595,7 @@ mod tests {
         let inclusions = obj(json!({
             "M.R": {"candidates": ["Adopted", "Free", "Base"], "direct": ["Free"], "reached": ["Free", "Base"]},
             "M.S": {"candidates": ["Adopted", "Base"], "direct": ["Adopted", "Base"]},
+            "M.E": {"candidates": ["Adopted"], "direct": ["Adopted"]},
         }));
         (
             statements, arguments, results, relations, models, inclusions,
@@ -572,7 +618,7 @@ mod tests {
             reaching_root: &reaching,
         };
         let report = report(&inputs);
-        assert_eq!(report["summary"]["refutations_examined"], 4);
+        assert_eq!(report["summary"]["refutations_examined"], 5);
         assert_eq!(report["summary"]["claim_refutations_not_examined"], 1);
         // D, C and N are analytic; S needs Q.
         assert_eq!(report["summary"]["analytic_closure"], 3);
@@ -584,7 +630,7 @@ mod tests {
             .collect();
         assert_eq!(
             by_relation.keys().cloned().collect::<Vec<_>>(),
-            ["1", "2", "3", "4"]
+            ["1", "2", "3", "4", "8"]
         );
         assert_eq!(
             by_relation["1"]["signals"],
@@ -607,16 +653,23 @@ mod tests {
         assert_eq!(rival["reaches_root"], true);
         let text = format(&report);
         assert!(text.contains(
-            "premise-free refutation 2, analytic-premises refutation 1, sense displacement 1"
+            "premise-free refutation 2, analytic-premises refutation 1, sense displacement 2"
         ));
         assert!(
             text.contains("linked by the rival, stated by the refuter, not by the rival: Adopted")
         );
+        // Open premises of a non-definitional hit are never called analytic.
+        assert!(text.contains("effective premises: Q (open)"));
+        assert!(text.contains("effective premises: D (closed by aD)"));
+        assert!(!text.contains("analytic premises"));
+        // A statement subject reads the premises of the argument concluding it.
+        assert_eq!(by_relation["8"]["signals"], json!(["sense_displacement"]));
+        assert_eq!(report["warnings"], json!([]));
     }
 
     #[test]
     fn a_premise_used_by_one_result_stays_effective() {
-        let (statements, mut arguments, mut results, relations, models, inclusions) = fixture();
+        let (statements, mut arguments, mut results, relations, models, _inclusions) = fixture();
         arguments.retain(|a| field(a, "id") != "aU");
         results.push(obj(
             json!({"id": "raN2", "argument_id": "aN", "status": "solution-present"}),
@@ -629,12 +682,15 @@ mod tests {
             results: results.iter().collect(),
             relations: relations.iter().collect(),
             models: models.iter().collect(),
-            sense_inclusions: Some(&inclusions),
+            sense_inclusions: None,
             unused: &unused,
             reaching_root: &reaching,
         };
         let report = report(&inputs);
         assert_eq!(report["summary"]["analytic_closure"], 2);
+        // Without the inclusions file, displacement is reported as unchecked.
+        assert_eq!(report["warnings"].as_array().unwrap().len(), 1);
+        assert!(format(&report).contains("warning: corpus/sense-inclusions.json"));
         assert!(
             !report["hits"]
                 .as_array()

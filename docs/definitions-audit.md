@@ -910,6 +910,11 @@ tag; drop the link where the type does not reach `HasEsseInRe`.**
 - The 36 other `008cb21a` links that the lint flags sit on free `Concrete`
   binders of `History`, `CausalityFrame` or `Ontic` statements. They follow the
   same pattern but are left for a separate pass.
+- Later, by the same rule (#2418, found by `truth definitional-refutations`):
+  the rivals `4c9908ba` and `37d59118`, which the lint had not flagged, and
+  `0e02cd69` (a free `concrete` binder filled with `m.concrete`) drop the
+  link and are relabelled "profile-concrete"; their argument `c8e578e7` keeps
+  CONCRETE_6 through the calibration premise `2d9807a5`.
 
 No Lean type, premise or closure changes, except the new registered argument
 for `STMT-ACTUAL-GROUNDING-ASYMMETRIC` (result `31875bf5`).
