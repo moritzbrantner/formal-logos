@@ -8,10 +8,11 @@
   "interpretation": "The first proof of God's immutability rests on the general principle that whatever is changed in any way is in some way in potency. Formalized only for succession: a living thing whose life-state differs between two times at which it lives is changed quocumque modo (q.10 a.1 co.: in every motion there is succession). 'Aliquo modo in potentia' is read as potency in the subject (the InPotency of PureAct), the sense q.9 a.1's own conclusion uses for God; q.9 a.2's mutability through a power in another is excluded (DISAMB-POTENCY-IN-SUBJECT-VS-IN-ANOTHER). Beginning or ceasing to live is not claimed under this principle, since Aquinas denies that creation is a change properly speaking; that coverage is the separate unattributed premise STMT-LIFE-BOUNDARY-REQUIRES-POTENCY.",
   "status": "formalized",
   "definition_ids": [
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "42635e18-7288-5194-88b7-02dda6aa0477"
   ],
   "disambiguation_ids": [
-    "557d8e44-4350-5031-81e3-ff6be5e30acc"
+    "557d8e44-4350-5031-81e3-ff6be5e30acc",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

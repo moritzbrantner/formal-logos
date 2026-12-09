@@ -1,6 +1,6 @@
 {
   "id": "c19f0770-7898-5103-aa30-c626a245cd5c",
-  "label": "At each supplied time, the existing canonical MovedOnlyAsInPotencyReading holds: whatever is being…",
+  "label": "At each time, whatever is being moved in a respect is in POTENCY_2 in it (time-sliced lift)",
   "legacy_id": "STMT-TIME-SLICED-POTENTIAL-MOTION",
   "paraphrase": "At each supplied time, the existing canonical MovedOnlyAsInPotencyReading holds: whatever is being moved in a respect is in potency in that respect at that time. The temporal lift remains open and unattributed.",
   "lean_declaration": "TruthCore.Causality.TemporalActualization.PotentialMotion",
