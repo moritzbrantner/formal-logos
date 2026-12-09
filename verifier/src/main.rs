@@ -269,9 +269,10 @@ enum NodeKind {
 }
 
 // One immutable export per context makes its ID cache export-specific. The
-// normalization policy is fixed (validated lambda annotations only), and neither
-// expression nor level canonicalization depends on binder scope. Only successful
-// nodes enter completed; active nodes are checked first to reject cycles.
+// normalization policy is fixed (binder names dropped; validated lam and forallE
+// annotations erased, see erased_binder_info), and neither expression nor level
+// canonicalization depends on binder scope. Only successful nodes enter completed;
+// active nodes are checked first to reject cycles.
 struct Canonicalizer<'a> {
     export: &'a Export,
     nodes: &'a std::cell::RefCell<CanonicalNodes>,
@@ -351,6 +352,27 @@ fn level_node(context: &mut Canonicalizer<'_>, index: u64) -> Result<Value> {
     bail!("invalid level index {index}")
 }
 
+/// Comparator compares expressions up to Lean's `Expr.eqv`: binder names and binder
+/// annotations of every `lam` and `forallE` are not compared (docs/axiom-policy.md,
+/// "What Comparator compares"). lean4export interns expressions in a `HashMap Expr Nat`
+/// keyed by `Expr`'s `BEq` (`Expr.eqv`) and `Hashable`, which both ignore binder names
+/// and annotations, so an exported binder can carry the name and annotation of an
+/// earlier `Expr.eqv`-equal expression of the same export (#1948, #2159). Neither is
+/// kernel content. The annotation is still validated, so a malformed export is rejected.
+fn erased_binder_info(tag: &str, data: &Value) -> Result<Value> {
+    match data
+        .get("binderInfo")
+        .context("binder lacks binderInfo")?
+        .as_str()
+    {
+        Some("default" | "implicit" | "strictImplicit" | "instImplicit") => Ok(json!("default")),
+        _ => bail!(
+            "invalid {} binderInfo",
+            if tag == "lam" { "lambda" } else { tag }
+        ),
+    }
+}
+
 fn expression_node(context: &mut Canonicalizer<'_>, index: u64) -> Result<Value> {
     let export = context.export;
     let item = export
@@ -386,19 +408,7 @@ fn expression_node(context: &mut Canonicalizer<'_>, index: u64) -> Result<Value>
     }
     for tag in ["lam", "forallE"] {
         if let Some(data) = item.get(tag) {
-            let binder_info = data.get("binderInfo").context("binder lacks binderInfo")?;
-            let binder_info = if tag == "lam" {
-                // Lambda annotations guide elaboration, not kernel identity. Validate
-                // the export before erasing only this annotation; forallE stays exact.
-                match binder_info.as_str() {
-                    Some("default" | "implicit" | "strictImplicit" | "instImplicit") => {
-                        json!("default")
-                    }
-                    _ => bail!("invalid lambda binderInfo"),
-                }
-            } else {
-                binder_info.clone()
-            };
+            let binder_info = erased_binder_info(tag, data)?;
             return Ok(json!({ tag: {
                 "type": context.expression(data.get("type").and_then(Value::as_u64).context("binder lacks type")?)?,
                 "body": context.expression(data.get("body").and_then(Value::as_u64).context("binder lacks body")?)?,
@@ -494,19 +504,7 @@ fn reference_expression(export: &Export, index: u64) -> Result<Value> {
     }
     for tag in ["lam", "forallE"] {
         if let Some(data) = item.get(tag) {
-            let binder_info = data.get("binderInfo").context("binder lacks binderInfo")?;
-            let binder_info = if tag == "lam" {
-                // Lambda annotations guide elaboration, not kernel identity. Validate
-                // the export before erasing only this annotation; forallE stays exact.
-                match binder_info.as_str() {
-                    Some("default" | "implicit" | "strictImplicit" | "instImplicit") => {
-                        json!("default")
-                    }
-                    _ => bail!("invalid lambda binderInfo"),
-                }
-            } else {
-                binder_info.clone()
-            };
+            let binder_info = erased_binder_info(tag, data)?;
             return Ok(json!({ tag: {
                 "type": reference_expression(export, data.get("type").and_then(Value::as_u64).context("binder lacks type")?)?,
                 "body": reference_expression(export, data.get("body").and_then(Value::as_u64).context("binder lacks body")?)?,
@@ -1447,33 +1445,80 @@ mod tests {
     }
 
     #[test]
-    fn lambda_annotations_are_validated_then_normalized() {
-        let mut export = Export {
+    fn binder_annotations_are_validated_then_normalized() {
+        // lam and forallE alike (#1948, #2159): lean4export merges Expr.eqv-equal
+        // expressions, so an exported annotation is not reliable data.
+        for (tag, label) in [("lam", "lambda"), ("forallE", "forallE")] {
+            let mut export = Export {
+                names: HashMap::new(),
+                levels: HashMap::new(),
+                expressions: HashMap::from([
+                    (0, json!({ "bvar": 0 })),
+                    (
+                        1,
+                        json!({ tag: { "type": 0, "body": 0, "binderInfo": "default" } }),
+                    ),
+                ]),
+                declarations: HashMap::new(),
+            };
+            let expected = canonical_expression(&export, 1).unwrap();
+            for annotation in ["default", "implicit", "strictImplicit", "instImplicit"] {
+                export.expressions.get_mut(&1).unwrap()[tag]["binderInfo"] = json!(annotation);
+                assert_eq!(canonical_expression(&export, 1).unwrap(), expected);
+            }
+            for invalid in [json!("unknown"), Value::Null, json!(42)] {
+                export.expressions.get_mut(&1).unwrap()[tag]["binderInfo"] = invalid;
+                let error = canonical_expression(&export, 1).unwrap_err();
+                assert_eq!(error.to_string(), format!("invalid {label} binderInfo"));
+            }
+            export.expressions.get_mut(&1).unwrap()[tag]
+                .as_object_mut()
+                .unwrap()
+                .remove("binderInfo");
+            assert!(canonical_expression(&export, 1).is_err());
+        }
+    }
+
+    #[test]
+    fn binder_kind_domain_and_body_remain_exact() {
+        // Erasing annotations must not identify a lam with a forallE or change
+        // the domain or body comparison.
+        let export = Export {
             names: HashMap::new(),
-            levels: HashMap::new(),
+            levels: HashMap::from([(0, json!({ "zero": true }))]),
             expressions: HashMap::from([
                 (0, json!({ "bvar": 0 })),
+                (1, json!({ "sort": 0 })),
                 (
-                    1,
-                    json!({ "lam": { "type": 0, "body": 0, "binderInfo": "default" } }),
+                    2,
+                    json!({ "lam": { "type": 1, "body": 0, "binderInfo": "implicit" } }),
+                ),
+                (
+                    3,
+                    json!({ "forallE": { "type": 1, "body": 0, "binderInfo": "implicit" } }),
+                ),
+                (
+                    4,
+                    json!({ "forallE": { "type": 0, "body": 0, "binderInfo": "implicit" } }),
+                ),
+                (
+                    5,
+                    json!({ "forallE": { "type": 1, "body": 1, "binderInfo": "implicit" } }),
+                ),
+                (
+                    6,
+                    json!({ "forallE": { "type": 1, "body": 0, "binderInfo": "default" } }),
                 ),
             ]),
             declarations: HashMap::new(),
         };
-        let expected = canonical_expression(&export, 1).unwrap();
-        for annotation in ["default", "implicit", "strictImplicit", "instImplicit"] {
-            export.expressions.get_mut(&1).unwrap()["lam"]["binderInfo"] = json!(annotation);
-            assert_eq!(canonical_expression(&export, 1).unwrap(), expected);
+        let nodes = std::cell::RefCell::new(CanonicalNodes::default());
+        let mut context = Canonicalizer::new(&export, &nodes);
+        let ids: Vec<_> = (2..=6).map(|i| context.expression(i).unwrap()).collect();
+        assert_eq!(ids[1], ids[4]);
+        for (i, j) in [(0, 1), (1, 2), (1, 3)] {
+            assert_ne!(ids[i], ids[j]);
         }
-        for invalid in [json!("unknown"), Value::Null, json!(42)] {
-            export.expressions.get_mut(&1).unwrap()["lam"]["binderInfo"] = invalid;
-            assert!(canonical_expression(&export, 1).is_err());
-        }
-        export.expressions.get_mut(&1).unwrap()["lam"]
-            .as_object_mut()
-            .unwrap()
-            .remove("binderInfo");
-        assert!(canonical_expression(&export, 1).is_err());
     }
 
     #[test]
