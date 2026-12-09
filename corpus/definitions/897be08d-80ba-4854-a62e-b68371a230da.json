@@ -5,5 +5,21 @@
   "definition": "Frame.Communicates s x e r: in state s, the bearer x (a soul role) communicates the act e to the principle r (a bodily-recipient role). It is a field of the state-indexed EsseReceptionDefinitionFork.Frame, independent of Received (canonical reception, EsseReceivedIn one state at a time) and of Unites. That communication of the soul's own esse to the united body counts as canonical reception is the open interpretive bridge SameSenseTransfer, not part of this meaning.",
   "basis": "stipulative",
   "note": "Analyst reading of the united soul/body reception objection (#2242 slice 1 inventory, #2253): the communication contrasted with reception in the RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE record. Its meaning is distinct from reception in a potency (sense 1) and from an external efficient cause of esse (sense 2); whether a communication of the soul's esse also is such a reception is the open SameSenseTransfer. A sourced reading of Aquinas's 'communicat esse' (cf. SCG II.80, cited in this record's resolution) would replace this stipulation.",
-  "lean_declaration": "TruthCore.Causality.EsseReceptionDefinitionFork.Frame.Communicates"
+  "lean_declaration": "TruthCore.Causality.EsseReceptionDefinitionFork.Frame.Communicates",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "EsseReceptionDefinitionFork.Frame.Communicates s x e r says that in state s the bearer x, in the soul role, communicates the act e to the principle r, in the bodily-recipient role: the communication the united soul/body objection contrasts with reception (RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE). A frame supplies the relation; Lean fixes only its type State → Being → Principle → Principle → Prop, and no field relates it to Received, Unites or Eligible.",
+    "examples": [
+      "The sameSense and differentSense controls: the selected soul communicates its own esse to the united bodily recipient, with UnitedCommunication and CommunicatedActIsSoulEsse true in both."
+    ],
+    "exclusions": [
+      "Canonical reception Received (EsseReceivedIn, one state at a time): differentSense satisfies UnitedCommunication and CommunicatedActIsSoulEsse with SelectedNonReception, so communication of the soul's esse does not by itself amount to reception.",
+      "Union Unites: noCommunication keeps SelectedUnion while UnitedCommunication fails.",
+      "Communication of an act other than the soul's esse: wrongAct communicates a different act, so CommunicatedActIsSoulEsse fails."
+    ],
+    "open_obligations": [
+      "Whether communication of the soul's own esse to the united body is canonical reception is the open interpretive bridge SameSenseTransfer, not part of this meaning.",
+      "A sourced reading of Aquinas's 'communicat esse' (SCG II.80) would replace the stipulative basis."
+    ]
+  }
 }
