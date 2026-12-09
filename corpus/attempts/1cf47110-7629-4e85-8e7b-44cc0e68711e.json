@@ -18,7 +18,8 @@
       "role": "author",
       "provider": "claude",
       "model": "claude-opus-5-5",
-      "date": "2026-12-09"
+      "date": "2026-12-09",
+      "pr": "PR-2421"
     }
   ]
 }
