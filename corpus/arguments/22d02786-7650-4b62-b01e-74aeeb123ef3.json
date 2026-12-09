@@ -1,0 +1,17 @@
+{
+  "id": "22d02786-7650-4b62-b01e-74aeeb123ef3",
+  "label": "NECESSARY_2 schema-law failures on finite frames, checked",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "2a9ea992-973c-4eca-b63b-cc4cdb6f1ba1",
+  "inference_ids": [
+    "133442f8-fd2a-425f-8b76-433b0fbee154"
+  ],
+  "meaning": "Omission control for the four registered schema relations: on explicit finite frames each NECESSARY_2 law (T, 4, B, 5) fails, so none of the relations holds without its schema premise and none is definitional. Model-witnessed only; no frame is claimed to be the route's.",
+  "definition_ids": [
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2"
+  ],
+  "disambiguation_ids": [
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e"
+  ]
+}

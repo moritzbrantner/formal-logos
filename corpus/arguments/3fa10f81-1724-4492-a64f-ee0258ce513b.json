@@ -1,0 +1,28 @@
+{
+  "id": "3fa10f81-1724-4492-a64f-ee0258ce513b",
+  "label": "4 schema relation of NECESSARY_17 and NECESSARY_2, checked",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "b7886e6e-eacf-4b48-9946-de21da8db3f4",
+  "inference_ids": [
+    "5348a90d-7056-4dce-a016-8f74eb7b67f5"
+  ],
+  "meaning": "Premise-free derivation of the relation the 4 schema premise (STMT-ONTIC-4-SCHEMA) carries as a weaker-form NECESSARY_17 -> NECESSARY_2 bridge: the schema at the valuation 'x exists' says that NECESSARY_2 of x at w gives, at every world v accessible from w, the frame box of x's existence at v, which is NECESSARY_2 of x at v. The conclusion names both sense declarations and is declared as its own conclusion bridge. Not definitional: the 4 law fails on the chain of the strictness control.",
+  "definition_ids": [
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "36e7c64a-de89-5871-915e-e06117844a9c",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25"
+  ],
+  "disambiguation_ids": [
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e"
+  ],
+  "sense_bridges": [
+    {
+      "term": "NECESSARY",
+      "from": "0387096e-30de-4315-be9f-dbf84b5ee879",
+      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
+      "statement_id": "b7886e6e-eacf-4b48-9946-de21da8db3f4",
+      "role": "conclusion"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "d262b8b4-4108-40a7-a4d9-44c4fd946cb8",
+  "label": "5 schema relation of NECESSARY_17 and NECESSARY_2, checked",
+  "argument_id": "8437e127-b9b4-4963-988c-fbb8848046e2",
+  "challenge_module": "TruthCore.Results.Modal.FrameBoxSchemaRelations.Challenge",
+  "solution_module": "TruthCore.Results.Modal.FrameBoxSchemaRelations.Solution",
+  "theorem": "TruthCore.Results.Modal.FrameBoxSchemaRelations.fiveSchemaGivesNecessaryAt5",
+  "comparator_config": "results/d262b8b4-4108-40a7-a4d9-44c4fd946cb8/comparator.json",
+  "status": "solution-present",
+  "description": "Premise-free: if the 5 schema of the frame box is valid on a frame, an individual NECESSARY_2 at some world accessible from w has its absence excluded at every world accessible from w. Instantiates the schema at one individual's absence (FrameBox.necessaryAt_5_of_ontic5SchemaValid). The verified derivation the 5 schema bridge of the S5 branch cites (#2343). No transcription is declared."
+}

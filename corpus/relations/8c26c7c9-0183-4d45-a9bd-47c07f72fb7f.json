@@ -1,0 +1,10 @@
+{
+  "id": "8c26c7c9-0183-4d45-a9bd-47c07f72fb7f",
+  "label": "Test of the schema bridge by the NECESSARY_2 schema-law failures on finite frames",
+  "subject_kind": "argument",
+  "subject_id": "22d02786-7650-4b62-b01e-74aeeb123ef3",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "cb456382-efd6-554b-8ee4-c8fc193f876a",
+  "note": "Non-triviality control for the four schema bridges (T, 4, B, 5): each NECESSARY_2 law they yield fails on an explicit finite frame, so the relation each bridge carries needs its schema premise and is not definitional. Listed against the T schema premise, which all four fork branches share."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "07362f25-d8df-4f27-9d0e-f0de88c70e76",
+  "label": "B schema relation of NECESSARY_17 and NECESSARY_2, checked (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "08923fca-ef8b-44a1-9f36-9865620f40aa",
+  "rule": "Instantiation of the schema's one-atom valuation with the absence of the fixed individual (FrameBox.necessaryAt_B_of_onticBSchemaValid)",
+  "meaning": "Premise-free derivation of the relation the B schema premise (STMT-ONTIC-B-SCHEMA) carries as a weaker-form NECESSARY_17 -> NECESSARY_2 bridge: the schema at the valuation 'x is absent' says that if x is absent at w, every world v accessible from w accesses a world where x is absent, so x is NECESSARY_2 at no such v. No excluded middle. The conclusion names both sense declarations and is declared as its own conclusion bridge. Not definitional: the B law fails on the step frame of the strictness control.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

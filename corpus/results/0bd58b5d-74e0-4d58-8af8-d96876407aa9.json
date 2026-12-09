@@ -1,0 +1,11 @@
+{
+  "id": "0bd58b5d-74e0-4d58-8af8-d96876407aa9",
+  "label": "NECESSARY_2 schema-law failures on finite frames, checked",
+  "argument_id": "22d02786-7650-4b62-b01e-74aeeb123ef3",
+  "challenge_module": "TruthCore.Results.Modal.FrameBoxSchemaRelations.Challenge",
+  "solution_module": "TruthCore.Results.Modal.FrameBoxSchemaRelations.Solution",
+  "theorem": "TruthCore.Results.Modal.FrameBoxSchemaRelations.schemaRelationsStrict",
+  "comparator_config": "results/0bd58b5d-74e0-4d58-8af8-d96876407aa9/comparator.json",
+  "status": "solution-present",
+  "description": "Omission control for the four registered schema relations: on explicit finite frames each NECESSARY_2 law (T, 4, B, 5) fails, so none of the relations holds without its schema premise and none is definitional. Model-witnessed only; no frame is claimed to be the route's."
+}

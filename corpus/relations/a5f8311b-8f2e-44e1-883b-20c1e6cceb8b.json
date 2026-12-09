@@ -1,0 +1,10 @@
+{
+  "id": "a5f8311b-8f2e-44e1-883b-20c1e6cceb8b",
+  "label": "Test of the schema bridge by the T schema relation of NECESSARY_17 and NECESSARY_2",
+  "subject_kind": "argument",
+  "subject_id": "c5e81c9e-39ce-4d10-8ac7-bfe5a28df379",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "cb456382-efd6-554b-8ee4-c8fc193f876a",
+  "note": "Diagnostic of the T schema premise in its role as the weaker-form NECESSARY_17 -> NECESSARY_2 bridge of MODAL-FORK-T/S4/KTB/S5 and the collapse arguments: verifies, premise-free, the relation it yields between the two senses (if the premise holds, NECESSARY_2 is factive). It does not test the premise's truth."
+}

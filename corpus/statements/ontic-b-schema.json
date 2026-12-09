@@ -2,7 +2,7 @@
   "id": "98bede5a-c5ff-5c26-9af0-10d526d422e2",
   "label": "B schema: whatever is true is NECESSARY_17-ly possible on the route's frame",
   "legacy_id": "STMT-ONTIC-B-SCHEMA",
-  "paraphrase": "OPEN modal principle, attribution deferred: the B schema 'p implies necessarily possibly p' (convergence formula 0 0 1 1) is valid on the route's modal frame, for every proposition and world. By the B correspondence it is equivalent to symmetry of the frame. Its relation to NECESSARY_2 is derived from this premise alone by instantiating the one-atom valuation with one individual's absence: an individual absent at w is NECESSARY_2 at no world accessible from w (the B schema for NecessaryAt in the dual form, contraposed without excluded middle; FrameBox.necessaryAt_B_of_onticBSchemaValid, a lemma; #2277).",
+  "paraphrase": "OPEN modal principle, attribution deferred: the B schema 'p implies necessarily possibly p' (convergence formula 0 0 1 1) is valid on the route's modal frame, for every proposition and world. By the B correspondence it is equivalent to symmetry of the frame. Its relation to NECESSARY_2 is derived from this premise alone by instantiating the one-atom valuation with one individual's absence: an individual absent at w is NECESSARY_2 at no world accessible from w (the B schema for NecessaryAt in the dual form, contraposed without excluded middle; verified result 11e3c7a8-ed04-41d9-a718-186ad7b923b1, a premise-free derivation through FrameBox.necessaryAt_B_of_onticBSchemaValid; #2277, #2343).",
   "lean_declaration": "TruthCore.Causality.ModalSenseSupport.OnticBSchemaValid",
   "definition_ids": [
     "f8948e28-b13a-5244-95f1-41a05cd4fff2",

@@ -1,0 +1,10 @@
+{
+  "id": "bebc84ed-8483-4b55-b6c9-a87a3ae52b55",
+  "label": "Test of the schema bridge by the 4 schema relation of NECESSARY_17 and NECESSARY_2",
+  "subject_kind": "argument",
+  "subject_id": "3fa10f81-1724-4492-a64f-ee0258ce513b",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "b5fea0e6-a058-512f-bf11-ca740ebd3f06",
+  "note": "Diagnostic of the 4 schema premise in its role as the weaker-form NECESSARY_17 -> NECESSARY_2 bridge of MODAL-FORK-S4: verifies, premise-free, the relation it yields between the two senses. It does not test the premise's truth."
+}

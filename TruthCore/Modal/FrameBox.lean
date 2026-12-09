@@ -171,6 +171,105 @@ theorem necessaryAt_5_of_ontic5SchemaValid {W B : Type}
   obtain ⟨t, hvt, hAbsT⟩ := h5 (fun u _ => ¬ o.ExistsAt u x) w ⟨u, hwu, hAbs⟩ v hwv
   exact hAbsT (hNec t hvt)
 
+/-! ## The four schema relations as statements (#2343)
+
+Each statement is the conditional the corresponding lemma above proves: if
+the schema premise holds of the frame box (NECESSARY_17) on `o`'s frame, then
+NECESSARY_2 (`NecessaryAt`) obeys that schema's law. They are registered as
+verified results so that the weaker-form schema bridges of the sense fork
+(`docs/corpus-model.md`, "What a premise bridge must say") cite a verified
+derivation of the relation from the schema premise alone. Each names both
+sense declarations: the antecedent states `FrameNecessaryAt` (through
+`Valid`/`Holds`), the consequent states `NecessaryAt`. None holds by
+definition: each needs the schema instance at an existence (or absence)
+valuation, and `Control.SchemaRelationsStrict` (below) shows that each
+consequent fails on a frame where the schema fails. -/
+
+section SchemaRelations
+
+open TruthCore.German.Kant.CosmologicalInference (Ontic NecessaryAt)
+open TruthCore.Causality.ModalSenseSupport
+  (OnticTSchemaValid Ontic4SchemaValid OnticBSchemaValid Ontic5SchemaValid)
+
+/-- T: if the T schema of the frame box (NECESSARY_17) is valid on `o`'s
+frame, every individual NECESSARY_2 at a world exists there. -/
+def TSchemaGivesNecessaryAtT {W B : Type} (o : Ontic W B) : Prop :=
+  OnticTSchemaValid o → ∀ (w : W) (x : B), NecessaryAt o w x → o.ExistsAt w x
+
+/-- 4: if the 4 schema of the frame box (NECESSARY_17) is valid on `o`'s
+frame, whatever is NECESSARY_2 at `w` is so at every world accessible from
+`w`: its NECESSARY_2 is NECESSARY_17 at `w`. -/
+def FourSchemaGivesNecessaryAt4 {W B : Type} (o : Ontic W B) : Prop :=
+  Ontic4SchemaValid o → ∀ (w : W) (x : B),
+    NecessaryAt o w x → FrameNecessaryAt o.frame (fun v => NecessaryAt o v x) w
+
+/-- B: if the B schema of the frame box (NECESSARY_17) is valid on `o`'s
+frame, an individual absent at `w` is NECESSARY_2 at no world accessible
+from `w` (the dual B form, contraposed without excluded middle). -/
+def BSchemaGivesNecessaryAtB {W B : Type} (o : Ontic W B) : Prop :=
+  OnticBSchemaValid o → ∀ (w : W) (x : B),
+    ¬ o.ExistsAt w x → ¬ ∃ v, o.frame.access w v ∧ NecessaryAt o v x
+
+/-- 5: if the 5 schema of the frame box (NECESSARY_17) is valid on `o`'s
+frame, an individual NECESSARY_2 at some world accessible from `w` has its
+absence excluded at every world accessible from `w`, as a NECESSARY_17 claim
+at `w` (the 5 form, double-negated without excluded middle). -/
+def FiveSchemaGivesNecessaryAt5 {W B : Type} (o : Ontic W B) : Prop :=
+  Ontic5SchemaValid o → ∀ (w : W) (x : B),
+    (∃ v, o.frame.access w v ∧ NecessaryAt o v x) →
+      FrameNecessaryAt o.frame (fun u => ¬ ¬ o.ExistsAt u x) w
+
+end SchemaRelations
+
+namespace Control
+
+open TruthCore.German.Kant.CosmologicalInference (Ontic NecessaryAt)
+
+/-- Two worlds, `false → true` only; one individual, existing at `true`
+only. Neither reflexive nor symmetric. -/
+def stepOntic : Ontic Bool Unit where
+  frame := ⟨fun a b => a = false ∧ b = true⟩
+  ExistsAt := fun v _ => v = true
+  Causes := fun _ _ _ => False
+
+/-- Three worlds for the chain and fork controls. A dedicated inductive keeps
+the controls free of the `propext` that `Fin` numerals carry. -/
+inductive Three : Type
+  | zero
+  | one
+  | two
+
+/-- Three worlds `zero → one → two` (no other edge); the individual exists at
+`one` only. Not transitive. -/
+def chainOntic : Ontic Three Unit where
+  frame := ⟨fun a b => (a = .zero ∧ b = .one) ∨ (a = .one ∧ b = .two)⟩
+  ExistsAt := fun v _ => v = .one
+  Causes := fun _ _ _ => False
+
+/-- Three worlds: `zero` accesses `one` and `two`, `two` accesses itself; the
+individual exists at `two` only. Not Euclidean (`one` does not access `two`). -/
+def forkOntic : Ontic Three Unit where
+  frame := ⟨fun a b => (a = .zero ∧ (b = .one ∨ b = .two)) ∨ (a = .two ∧ b = .two)⟩
+  ExistsAt := fun v _ => v = .two
+  Causes := fun _ _ _ => False
+
+/-- Each NECESSARY_2 law in the consequents above fails on some frame, so none
+holds without its schema premise: T fails on the step frame (box-existent at
+`false`, absent there), 4 on the chain (NECESSARY_2 at `zero`, not at `one`),
+B on the step frame (absent at `false`, NECESSARY_2 at `true`, which `false`
+accesses), and 5 on the three-world fork (NECESSARY_2 at `two`, absent at
+`one`, both accessible from `zero`). -/
+def SchemaRelationsStrict : Prop :=
+  (NecessaryAt stepOntic false () ∧ ¬ stepOntic.ExistsAt false ()) ∧
+  (NecessaryAt chainOntic .zero () ∧ ¬ NecessaryAt chainOntic .one () ∧
+    chainOntic.frame.access .zero .one) ∧
+  (¬ stepOntic.ExistsAt false () ∧ stepOntic.frame.access false true ∧
+    NecessaryAt stepOntic true ()) ∧
+  (forkOntic.frame.access .zero .two ∧ NecessaryAt forkOntic .two () ∧
+    forkOntic.frame.access .zero .one ∧ ¬ forkOntic.ExistsAt .one ())
+
+end Control
+
 /-- Scott's raw box over a frame has the same value; the senses differ by the
 embedding they are registered for, not by the operator. -/
 theorem goedelBox_iff (frame : Frame World) (P : World → Prop) (w : World) :
