@@ -6,11 +6,12 @@
   "lean_declaration": "TruthCore.Causality.TermSenseForks.MutabilitySensesExhaustive",
   "definition_ids": [
     "52ac2160-9482-5e6a-9cfe-3e6f67482e5a",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "df39ed3e-20d4-5132-b6dd-b782b64f470d",
     "63420c26-d66a-585c-899a-964a997f83eb"
   ],
   "disambiguation_ids": [
-    "557d8e44-4350-5031-81e3-ff6be5e30acc"
+    "557d8e44-4350-5031-81e3-ff6be5e30acc",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

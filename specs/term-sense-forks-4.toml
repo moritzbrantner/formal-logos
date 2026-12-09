@@ -16,8 +16,8 @@ id = "STMT-MUTABILITY-SENSES-EXHAUSTIVE"
 label = "Each use of 'in potency in some respect' in the eternity step is MUTABLE_1, MUTABLE_2 or MUTABLE_3"
 lean = "MutabilitySensesExhaustive"
 paraphrase = "OPEN frontier premise (coverage, attribution deferred): each of the two uses of 'in potency in some respect' in the root argument IMMUTABLE-IS-PRIMITIVE-ETERNAL-FROM-TYPED-BOETHIAN (what has succession in its life is in potency; what begins or ceases to live is in potency) is read as mutable in itself (MUTABLE_1, MutableInSubject: in potency in some respect), mutable through another (MUTABLE_2, MutableThroughAnother: some other being has power to change it) or mutable in some way (MUTABLE_3, MutableInSomeWay: either), selected by the route's reading, and the use's predicate is exactly that sense's predicate."
-definitions = ["DEF-ROUTE-SENSE-SELECTION", "DEF-POTENCY", "DEF-MUTABLE-THROUGH-ANOTHER", "DEF-MUTABLE-IN-SOME-WAY"]
-disambiguations = ["DISAMB-POTENCY-IN-SUBJECT-VS-IN-ANOTHER"]
+definitions = ["DEF-ROUTE-SENSE-SELECTION", "DEF-INDEPENDENT-POTENCY", "DEF-MUTABLE-THROUGH-ANOTHER", "DEF-MUTABLE-IN-SOME-WAY"]
+disambiguations = ["DISAMB-POTENCY-IN-SUBJECT-VS-IN-ANOTHER", "DISAMB-POTENCY"]
 
 [[statement]]
 id = "STMT-MUTABILITY-SENSE-UNIQUE"
@@ -238,6 +238,7 @@ sense_bridges = [
   { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_1", to = "IN_POTENCY_MUTABLE_2", statement_id = "d6b23648-ef99-5a03-9562-f9a958a38a13" },
   { term = "IN_POTENCY_MUTABLE", from = "IN_POTENCY_MUTABLE_1", to = "IN_POTENCY_MUTABLE_3", statement_id = "d6b23648-ef99-5a03-9562-f9a958a38a13" },
 ]
+disambiguations = ["557d8e44-4350-5031-81e3-ff6be5e30acc", "DISAMB-POTENCY"]
 theorem = "unchangingLifeByMutabilitySenseFork"
 premises = ["STMT-MUTABILITY-SENSES-EXHAUSTIVE", "STMT-MUTABILITY-SENSE-UNIQUE", "STMT-ROUTE-SUCCESSION-IS-MUTABILITY", "STMT-ROUTE-BOUNDARY-IS-MUTABILITY"]
 conclusion = "STMT-ROUTE-IMMUTABLE-HAS-UNCHANGING-LIFE"
