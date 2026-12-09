@@ -1,0 +1,14 @@
+{
+  "id": "c1b47615-74ef-4c48-9b4f-d7ec06f72ce6",
+  "label": "unreceived (technical)",
+  "lemma": "unreceived",
+  "class": "technical",
+  "definition_ids": [
+    "4433942e-aaf6-55a9-b777-66e55638103d",
+    "cf4875cb-6baf-5bf5-8590-84a21777c66c"
+  ],
+  "disambiguation_ids": [
+    "5921354b-51e6-5da3-8d8c-e9041840fd9f"
+  ],
+  "note": "Negation of received (base entry: reception, 79d4c8c0): not received in any principle or recipient, in the reception senses of the base entry: esse not received in a principle (EsseReceivedIn, RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_1) and a perfection or form not received in a recipient (ReceivedIn). Whether unreceived esse is the bearer's own being is a separate premise on file (the unreceived-to-own-being interface), not part of this entry."
+}

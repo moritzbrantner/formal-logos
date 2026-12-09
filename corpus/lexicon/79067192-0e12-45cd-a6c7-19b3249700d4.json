@@ -1,0 +1,18 @@
+{
+  "id": "79067192-0e12-45cd-a6c7-19b3249700d4",
+  "label": "virtual (technical)",
+  "lemma": "virtual",
+  "class": "technical",
+  "definition_ids": [
+    "115f23e3-2a19-5dcb-bc7f-96408004f110",
+    "1294c8f3-3eb6-4960-859e-506ccdee6ab8",
+    "41446d47-1c3e-4152-be4f-217d4d2eec1b",
+    "d7e7ae08-0ebe-519d-ba9d-e349998103dc",
+    "f7833666-c764-5624-a766-708949d9feee"
+  ],
+  "disambiguation_ids": [
+    "4c3751a6-6b32-47f2-89c4-d094dabe5613",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ],
+  "note": "Four uses. In act virtually: having a perfection in a cause's power rather than in the same form (IN_ACT_2), and the inclusive formal-or-virtual act (IN_ACT_3). Virtual containment of an effect's perfection in its cause (ST I q.4 a.2, d7e7ae08). The wider virtual containment of any contained, unapprehended item, such as a power, a mode of imitability or a bearer's one undifferentiated nature (CONTAINED_IN_3, 1294c8f3), which its definition says includes the q.4 a.2 sense. The virtual mode of having a perfection (HavingMode, 41446d47), whose relation to IN_ACT_2 no statement fixes. The scholastic virtual distinction, mentioned in the note of 2dfdaa84, has no definition."
+}

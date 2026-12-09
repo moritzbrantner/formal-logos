@@ -9,14 +9,14 @@
     "179d4557-bda1-59c4-938a-b91e9974a27f",
     "cf9bec81-7df3-51fa-8389-04e06302dfb4"
   ],
-  "resolution": "Existential candidate grounding in A, fact-set ground candidates in C, fact-to-fact admitted reasons, efficient causation in Ontic and potential ground/enabler rule links in D remain different interpretations. reasonView is an explicit structural adapter into the existing forced lemma, not an assertion that R is genuine explanatory sufficiency. Only the entire full member set carries JointNecessitation; enablers outside it invalidate an advertised completeness/sufficiency reading. WF is independently stipulated, not hidden in a word. A necessary fact is not a necessary being, and a selected contingent terminus need not be the original target.",
+  "resolution": "Existential candidate grounding in A, fact-set ground candidates in C, fact-to-fact admitted reasons, efficient causation in Ontic and potential ground/enabler rule links in D remain different interpretations. reasonView is an explicit structural adapter into the existing forced lemma, not an assertion that R is genuine explanatory sufficiency. Only the entire full member set carries JointNecessitation; enablers outside it invalidate an advertised completeness/sufficiency reading. WF is independently stipulated, not hidden in a word. A necessary fact is not a necessary being, and a selected contingent terminus need not be the original target. Declaration-only re-point (#2323): sense _1, existential candidate grounding (interpretation A), now points to the field Extension.grounds instead of the whole Extension, which also carries the Ontic frame, existence and efficient causes (a different interpretation, not grounding); the definition and its meaning are unchanged.",
   "term_label": "GROUNDING_COMPLETE_GROUNDS_REASON_PROJECTION",
   "senses": [
     {
       "id": "6b996383-26b7-4fdb-9cfa-b309d780a550",
       "label": "GROUNDING_COMPLETE_GROUNDS_REASON_PROJECTION_1",
       "definition_id": "aed2a89e-2482-5cd3-921f-69524c6c70c5",
-      "lean_declaration": "TruthCore.Explanation.GroundingBaseline.Extension"
+      "lean_declaration": "TruthCore.Explanation.GroundingBaseline.Extension.grounds"
     },
     {
       "id": "c79a5fde-7ba3-4c29-bb52-3ef1e2b4c2af",

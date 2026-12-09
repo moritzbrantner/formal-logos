@@ -1,0 +1,11 @@
+{
+  "id": "c9fd5182-c2a1-4d05-8040-3c5aeea6795b",
+  "label": "T schema relation of NECESSARY_17 and NECESSARY_2, checked",
+  "argument_id": "c5e81c9e-39ce-4d10-8ac7-bfe5a28df379",
+  "challenge_module": "TruthCore.Results.Modal.FrameBoxSchemaRelations.Challenge",
+  "solution_module": "TruthCore.Results.Modal.FrameBoxSchemaRelations.Solution",
+  "theorem": "TruthCore.Results.Modal.FrameBoxSchemaRelations.tSchemaGivesNecessaryAtT",
+  "comparator_config": "results/c9fd5182-c2a1-4d05-8040-3c5aeea6795b/comparator.json",
+  "status": "solution-present",
+  "description": "Premise-free: if the T schema of the frame box is valid on a frame, NECESSARY_2 is factive there. Instantiates the schema at one individual's existence (FrameBox.necessaryAt_T_of_onticTSchemaValid). The verified derivation the T schema bridges of the sense fork cite (#2343). No transcription is declared: the proof instantiates a quantified premise at a chosen valuation."
+}

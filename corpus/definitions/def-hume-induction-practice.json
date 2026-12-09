@@ -6,5 +6,5 @@
   "definition": "Assessment independently records practical reliance offered as rational, a reasoning-based foundation, and epistemic verdict. RelianceRequiresEntitlement is the open normative bridge from reliance to entitlement, including the habit, prediction and intervention topics. CertifiesHabit positively certifies the habit forecast. These do not follow merely from observed habitual action.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Modern.Hume.Induction.Assessment",
-  "note": "Bounded analytical vocabulary for #269. This definition fixes test semantics; source endorsement or normative adequacy is not established by naming it."
+  "note": "Bounded analytical vocabulary for #269. This definition fixes test semantics; source endorsement or normative adequacy is not established by naming it. Sense-level declarations (#2323, declaration-only re-point): REASON_CUSTOM_PRACTICAL_RELIANCE_AND_EPISTEMIC_4 points to TruthCore.Modern.Hume.Induction.Assessment.relies. This record's lean_declaration stays the structure, which bundles the vocabulary the field or predicate is stated in; the meaning is unchanged."
 }

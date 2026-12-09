@@ -117,10 +117,19 @@ esac
                 inner[field] = new_index
                 self.compare(items, "constant does not match between challenge and solution: dependent (value)")
 
-    def test_forall_annotation_stays_exact(self):
-        items = copy.deepcopy(self.exports["Challenge"])
-        self.dependency(items, "frozen", "type")["forallE"]["binderInfo"] = "implicit"
-        self.compare(items, "constant does not match between challenge and solution: frozen (type)")
+    def test_forall_annotations_are_validated_then_normalized(self):
+        # lean4export merges Expr.eqv-equal expressions, so forallE annotations are
+        # not reliable export data either (#1948, #2159; test_binder_info.py).
+        for annotation in ["default", "implicit", "strictImplicit", "instImplicit"]:
+            with self.subTest(annotation=annotation):
+                items = copy.deepcopy(self.exports["Challenge"])
+                self.dependency(items, "frozen", "type")["forallE"]["binderInfo"] = annotation
+                self.compare(items)
+        for annotation in [None, "unknown"]:
+            with self.subTest(annotation=annotation):
+                items = copy.deepcopy(self.exports["Challenge"])
+                self.dependency(items, "frozen", "type")["forallE"]["binderInfo"] = annotation
+                self.compare(items, "invalid forallE binderInfo", challenge=items)
 
     def test_invalid_and_missing_lambda_metadata(self):
         for annotation in [None, 17, "unknown", "MISSING"]:

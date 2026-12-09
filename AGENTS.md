@@ -15,6 +15,8 @@ This repository advances substantial arguments through small verified research s
 | Worker clones; the Lean preview | [Worker startup](docs/worker-startup.md), [agent service](docs/agent-service.md) | Reference |
 | Axioms | [Axiom policy](docs/axiom-policy.md) | Reference |
 
+Each binding rule has one authoritative statement; elsewhere it is cited by link, and the linked text governs (#2335). The next section is the current research focus, which the owner revises; the rest is standing policy (Logic first for its named phase), with historical rationale in the [decision records](docs/decisions/) and Git history.
+
 ## Current research focus (owner direction, 2026-11-17)
 
 Prioritize the existence of God and the explicit bridges to divine attributes. Defer evaluation of historical evidence and specifically Christian or Catholic identification until that phase is selected. The Catholicism root and closure rules stay unchanged; locate current work through its God-existence-stage nodes rather than silently changing the root.
@@ -60,7 +62,7 @@ Full-source verification is not a repository standard. CI, scheduled/manual work
 
 ## Research policy and provisional judgments (owner direction, 2026-11-10)
 
-[The systematic loop](docs/systematic-corpus-loop.md) is the canonical research method. The coordinator issues reasoned **overall provisional judgments** of current support (cumulative evidence, shared dependencies, objections, revision conditions). They may guide priority, qualified conclusions and explicitly provisional downstream premises; they confer no formal verification, frontier establishment or rival defeat. Keep proof validity, interpretation fidelity, premise warrant, objections and work status distinct. Personal assent is not warrant: never ask the owner to pick a metaphysical winner or create new `owner_approval` floor markings (existing ones are legacy runtime behavior). Consequential definitions, bridges, claimed defeats and influential judgment changes need the [independent semantic challenge](docs/systematic-corpus-loop.md#independent-semantic-challenge) of the final findings; the coordinator drafts the complete outcome first and follows the [bounded review-and-repair procedure](docs/systematic-corpus-loop.md#final-outcome-review-and-repair) before publishing. Use scoped assignments, substantive reassessment and explicit reopening conditions; investigate support, rivals, consequences, preconditions and connections as the target warrants. Whole-case maps, exhaustive sense forks, models and source campaigns are selected methods, not prerequisites. This supersedes older route-cost, bare-premise-first and assent-only floor priorities and changes no proof, source, schema or closure rule.
+[The systematic loop](docs/systematic-corpus-loop.md) is the canonical research method. The coordinator issues reasoned **overall provisional judgments** of current support (cumulative evidence, shared dependencies, objections, revision conditions). They may guide priority, qualified conclusions and explicitly provisional downstream premises; they confer no formal verification, frontier establishment or rival defeat. Keep proof validity, interpretation fidelity, premise warrant, objections and work status distinct ([integration contract](docs/systematic-corpus-loop.md#integration-and-revision-contract)). Personal assent is not warrant: never ask the owner to pick a metaphysical winner or create new `owner_approval` floor markings (existing ones are legacy runtime behavior). Consequential definitions, bridges, claimed defeats and influential judgment changes need the [independent semantic challenge](docs/systematic-corpus-loop.md#independent-semantic-challenge) of the final findings; the coordinator drafts the complete outcome first and follows the [bounded review-and-repair procedure](docs/systematic-corpus-loop.md#final-outcome-review-and-repair) before publishing. Use scoped assignments, substantive reassessment and explicit reopening conditions; investigate support, rivals, consequences, preconditions and connections as the target warrants. Whole-case maps, exhaustive sense forks, models and source campaigns are selected methods, not prerequisites. This supersedes older route-cost, bare-premise-first and assent-only floor priorities and changes no proof, source, schema or closure rule.
 
 ## Research hypotheses are not forced owner decisions (owner direction, 2026-11-09)
 
@@ -101,9 +103,7 @@ A verified library answering no question on a root route is not case progress: a
 3. **connected only**: `transcription_closed` carries rule (d) closure to the root but no independent warrant; `transcription_self` and `restates_conclusion` (#2190) contribute at most rule (d) closure; `transcription_open`, `loop_back`, `registration_bare` and `unverified_route` carry no support to the root;
 4. **planned**: placement state `planned` (no key).
 
-A result of a superseded argument (#2342) has no standing: it is history, neither an orphan nor support (`superseded` in `truth orphans`).
-
-Counts are never progress (owner direction, 2026-11-24).
+A result of a superseded argument (#2342) has no standing: it is history, neither an orphan nor support (`superseded` in `truth orphans`). Counts are never progress ([progress reports](#argument-breadth-and-cumulative-warrant-owner-direction-2026-11-12)).
 
 ## Proof-seeking stance
 
@@ -123,7 +123,7 @@ Challenge/Solution boundaries, source fidelity, exact premise reporting, no-smug
 
 ## Semantic grounding of metaphysical relations
 
-Every new or substantially reinterpreted relation of causation, dependence, grounding, contingency, necessity or explanation needs a clear, non-equivocal interpretation; its applicability to reality may stay open as an explicit framework assumption. For significant relations give: the ordinary-language meaning; concrete examples and counterexamples, or why none are available; distinctions from similar relations; explicit structural properties (transitivity, asymmetry, well-foundedness), defended or marked open where real-world applicability is claimed; each generalization from ordinary experience to metaphysics as an explicit bridge, investigating both accepting and rejecting it when consequential; and tests against serious competing accounts ([detailed questions](docs/systematic-corpus-loop.md#semantic-grounding-of-metaphysical-relations)). A verified theorem establishes a conditional consequence, not the truth or applicability of its interpretation; this bounds claims and is no prerequisite for exploration. No mathematical relation is causal or explanatory by its name.
+Every new or substantially reinterpreted relation of causation, dependence, grounding, contingency, necessity or explanation needs a clear, non-equivocal interpretation; its applicability to reality may stay open as an explicit framework assumption. Significant relations answer the six [semantic grounding questions](docs/systematic-corpus-loop.md#semantic-grounding-of-metaphysical-relations) (meaning, phenomena, exclusions, properties, abstraction bridge, rivals), which also bound what a verified relational theorem shows; a consequential bridge from ordinary experience to metaphysics is investigated both accepted and rejected. No mathematical relation is causal or explanatory by its name.
 
 ## Exploration and batch certification (owner direction, 2026-11-07)
 
@@ -133,11 +133,11 @@ Use an exploration map (`explorations/<slug>.toml`, checked by `argument_batch.p
 
 Keep the whole argument's purpose and strongest rivals in view while investigating one bounded uncertainty (implications, incompatibilities, warrant, preconditions, semantic bridges); decompose where useful and reconnect findings to the parent. Open premises do not block conditional work; a failed route does not justify inventing a stronger premise. An exhaustive dilemma needs checked coverage under explicit background assumptions; exclusivity is separate. A contradictory bundle forces rejecting some member, not a preferred one. Prefer meaningful constraints and better-supported judgments to issue/proposition counts. Preserve proof, source, dossier and frontier authorities; neither conditional elimination nor a provisional judgment establishes its background.
 
-Selected configuration comparison follows the [configuration elimination loop](docs/configuration-elimination-loop.md): reuse certified results and models, seek verified contradictory sets and minimality where useful, compose proven implications, persist attempts and countermodels, and compare exact root-frontier premises before and after. Labels are relative to explicit formal semantics; a missing model or proof is unresolved, not impossible; closure rules are unchanged (#477). Use `truth countermodel` for omission countermodels ([countermodels](docs/countermodels.md)) and `truth prove-sweep` before hand-writing a Solution ([prove sweep](docs/prove-sweep.md)); both are advisory, and "unresolved" does not show a premise is needed. A selected sense/rival comparison follows [its procedure](docs/agent-operations.md#systematic-sense-and-rival-comparison): one meaning, witness, domain and frame; absent refutation is not compatibility, a finite countermodel not global incompatibility, and missing mappings stay untested.
+Selected configuration comparison follows the [configuration elimination loop](docs/configuration-elimination-loop.md): reuse certified results and models, seek verified contradictory sets and minimality where useful, compose proven implications, persist attempts and countermodels, and compare exact root-frontier premises before and after. Labels are relative to explicit formal semantics; a missing model or proof is unresolved, not impossible; closure rules are unchanged (#477). Use `truth countermodel` for omission countermodels ([countermodels](docs/countermodels.md)) and `truth prove-sweep` before hand-writing a Solution ([prove sweep](docs/prove-sweep.md)); both are advisory, and "unresolved" does not show a premise is needed. A selected sense/rival comparison follows [its procedure](docs/agent-operations.md#systematic-sense-and-rival-comparison).
 
 ## Fresh subagents for issue work (owner direction, 2026-11-08)
 
-In a workloop the coordinator delegates each issue or bounded investigation to a fresh subagent, splitting broad issues into reviewable slices with explicit file and argument ownership, under the [worker ownership and integration contract](docs/systematic-corpus-loop.md#worker-ownership-and-integration) (scoped context, continuing repairs, review order, validation reuse, coordinator-owned integration). The originating worker keeps its slice through semantic and CI repairs; a phase transition alone needs no new agent. The [parallel-lane policy](docs/systematic-corpus-loop.md#parallel-lanes) governs two distinct propositions in different argument families, reserved review capacity and shared semantic baselines. Research continues while other work awaits review or CI; routine corrections stay in the loop. Workers persist findings in existing records and return a compact delta with evidence to the one current handoff.
+In a workloop the coordinator delegates each issue or bounded investigation to a fresh subagent, splitting broad issues into reviewable slices with explicit file and argument ownership; a phase transition alone needs no new agent, and routine corrections stay in the loop. The [worker ownership and integration contract](docs/systematic-corpus-loop.md#worker-ownership-and-integration) (ownership through semantic and CI repairs, scoped context, review order, validation reuse, coordinator-owned integration) and the [parallel-lane policy](docs/systematic-corpus-loop.md#parallel-lanes) (two distinct targets, reserved review capacity, shared semantic baselines, no waiting barrier) govern; reporting follows [Research continuation and stopping](#research-continuation-and-stopping-owner-direction-2026-11-10).
 
 ## Research continuation and stopping (owner direction, 2026-11-10)
 
@@ -162,7 +162,7 @@ The master gives each worker a compact brief:
 
 A substantial frontier brief states thesis, selected meaning, downstream purpose, serious rivals and evidence; the worker may refine it, and no complete tree or rival list is required. It lives in the one handoff or issue.
 
-Issues follow the [research issue contract](docs/systematic-corpus-loop.md#github-research-issue-contract) (an answerable question, graph destination, existing dependencies and live discriminating uncertainty, not a prescribed conclusion or proof count); new issues state requested delivery and acceptance evidence. An issue assignment or returned handoff starts from the [issue brief](truth/README.md#starting-from-a-github-issue) on current `main`, compares the requested deliverable with the reviewed record and the linked open or merged PRs, reuses delivered findings and assigns the first unmet item. A covered issue is carried through its existing PR. After integration, record delivered evidence and remaining work in the existing issue/handoff and close a completed scope without treating the larger question as settled. PRs follow the [PR completion contract](docs/systematic-corpus-loop.md#pr-completion-contract); the templates prompt for its evidence, and issues and PRs made by CLI or API follow the same contracts. A partial delivery does not close an unfinished scope. A new verified non-transcription argument is **conditional support-option** progress even if it replaces one leaf with several open premises; record the new obligations separately; neither it nor a lower route cost establishes its conclusion.
+Issues follow the [research issue contract](docs/systematic-corpus-loop.md#github-research-issue-contract), including its requested delivery and acceptance evidence and its dispatch and reconciliation rules; an issue assignment or returned handoff starts from the [issue brief](truth/README.md#starting-from-a-github-issue) on current `main`. PRs follow the [PR completion contract](docs/systematic-corpus-loop.md#pr-completion-contract). Both bind issues and PRs made by CLI or API. A new verified non-transcription argument is **conditional support-option** progress even if it replaces one leaf with several open premises; record the new obligations separately; neither it nor a lower route cost establishes its conclusion.
 
 Workers use the coordinator's checked environment and a warm clone ([worker environment](docs/agent-operations.md#worker-environment)); a seeded build is readiness, not verification. Before handoff or retirement, persist verified source findings, rejected interpretations with reasons and gaps in existing passage, claim, definition, disambiguation or candidate records or linked notes, with precise witness locators and sourced readings kept distinct from open commitments. Temporary files are never the only copy; no claim is created merely to record activity.
 
@@ -177,7 +177,7 @@ Workers use the coordinator's checked environment and a warm clone ([worker envi
 
 ## Premise dossiers and attempts
 
-Retrieve before inventing with the [retrieval commands](docs/agent-operations.md#retrieval-before-research): `truth related` (or `index search`) before new vocabulary, `context` for an existing argument or result, `brief` and `novelty` before judging maturity or novelty, `semantics` and its preflight before a derivation, and `dossier` for every premise touched. They are discovery aids: no ranking proves equivalence, implication or incompatibility, and a missing hit is no evidence that no prior work exists.
+Retrieve before inventing with the [retrieval commands](docs/agent-operations.md#retrieval-before-research), which also state what they do not certify: `truth related` (or `index search`) before new vocabulary, `context` for an existing argument or result, `brief` and `novelty` before judging maturity or novelty, `semantics` and its preflight before a derivation, and `dossier` for every premise touched.
 
 Before handoff, update `corpus/attempts/` for failed derivations, rejected readings, source searches and other substantive attempts, including successes; correct an existing attempt rather than duplicate it, and create no philosophical claim merely to log activity. Record exact target statement IDs, outcome, findings, blocker and result/claim/PR evidence. Attempts and computed dossiers change no proof or closure status. Each attempt a worker creates or updates appends itself to `workers` (role, provider, model, effort, date, PR) (owner direction, 2026-11-26). Format: [premise dossiers](docs/premise-dossiers.md).
 
@@ -187,37 +187,37 @@ When the coordinator supplies a [local preview](docs/agent-service.md), it owns 
 
 ## Permanent invariants
 
-The numbers are cited across code and records; the [full wording](docs/agent-operations.md#permanent-invariants-full-wording) governs where this summary is shorter.
+Their one normative wording is the [full wording](docs/agent-operations.md#permanent-invariants-full-wording) in agent operations, which binds like this file; this list keeps the numbers and names that code and records cite ("AGENTS.md invariant 16").
 
-1. **Research before formalization.** A source-derived claim points to a stable source record and precise locator (for a copyrighted work without a pinnable witness, a `bibliographic_span` by edition and page; #378).
-2. **Materialize, do not remember.** Before formalizing a source-derived claim, materialize its `corpus/passages/` witness and read it in context; memory, snippets and plausible citations are never evidence. A `bibliographic_span` is claimed from only after reading the edition, and its claims carry `witness: "bibliographic"`.
-3. **Source integrity is not source fidelity.** Pins fix which text was consulted, not that a reading is right.
-4. **Statements have independent identity,** never dependent on provenance; a claim says a source supports a statement under an interpretation.
-5. **One defensible reading per claim;** two reasonable interpretations make two claims.
-6. **Do not merge by similarity.** Textual, translational, formal, logical, philosophical and historical identity are different relations; never silently merge statement IDs.
-7. **Reuse before invention,** but only on genuinely coinciding meaning; a false identification is worse than a duplicate.
-8. **Weakest faithful formalization.** Never strengthen a source passage to ease later arguments.
-9. **No premise smuggling.** Never silently add an axiom, assumption, definition or stronger reading to an existing argument or frozen Challenge because a proof needs it; register a stronger assumption as a separate labeled configuration or candidate, which closes no root premise.
-10. **Inference is explicit:** inference-application records, never overloaded statement-to-statement edges.
-11. **Global cycles are allowed; circular proof is not.** Each advertised argument is grounded in its premises and checked by Lean/Comparator.
-12. **Challenge is frozen before solution work;** never edit it to make the Solution pass.
-13. **Formal verification is not source verification,** nor proof that a premise is true.
-14. **Mathlib for mathematics; no other dependency without an owner decision** (#337). Mathlib-using results may permit exactly `propext`, `Classical.choice` and `Quot.sound`; others stay zero-axiom ([axiom policy](docs/axiom-policy.md)); Mathlib never dresses up opaque propositions.
-15. **No early identity infrastructure** (graph database, RDF ontology, embedding merger, equivalence resolver) until a concrete need.
-16. **A transcription is not a proof.** A result whose proof only applies a premise whose consequent is the conclusion (`exact hBridge ⟨…⟩`), or whose atoms are unconstrained opaque `Prop`s, must be labelled a transcription; it is not case progress and closes its conclusion exactly when **every** premise is already closed (a fixpoint; owner decision on #143, 2026-10-24). Formalize internal structure with typed vocabulary so the conclusion is derived and could have failed; a hand-rolled substitute for a Mathlib notion needs a stated reason.
-17. **Compose, do not restate.** Import earlier results instead of restating proved conclusions as premises; a new per-file `…Reading` vocabulary for an existing concept needs a stated reason.
-18. **Source kinds are frozen:** after `media_span`, `web_snapshot` and `bibliographic_span` (the last resort), add none without an owner decision. Sourcing must not block reasoning, and reasoning must not fake sourcing: an unsourceable claim stays a candidate and its statement an explicit open premise.
-19. **truth-core is self-sufficient:** no runtime or CI dependency on another repository except for a concrete blocked node, pinned like a source.
+1. Research before formalization.
+2. Materialize, do not remember.
+3. Source integrity is not source fidelity.
+4. Statements have independent identity.
+5. One defensible reading per claim.
+6. Do not merge by similarity.
+7. Reuse before invention.
+8. Weakest faithful formalization.
+9. No premise smuggling.
+10. Inference is explicit.
+11. Global cycles are allowed; circular proof is not.
+12. Challenge is frozen before solution work.
+13. Formal verification is not source verification.
+14. Mathlib for mathematics; no other dependency without an owner decision.
+15. Do not build identity infrastructure early.
+16. A transcription is not a proof.
+17. Compose, do not restate.
+18. Source kinds are frozen.
+19. truth-core is self-sufficient.
 
 For the case for Catholicism (epic #143), its binding owner principles and working method, read [the Catholic case](docs/catholic-case.md) first; entity and verification boundaries are in the [corpus model](docs/corpus-model.md) and [source evidence](docs/source-evidence.md).
 
 ## Formalization, verification and review gates
 
-Each source reading or argument follows the [atomic work item](docs/agent-operations.md#one-atomic-work-item): source evidence for attributed work, reuse check, smallest faithful formalization with linked definitions and disambiguations, fidelity critique, and, only where there is an argument, statement, inference, argument and result records, a frozen `Challenge.lean`, a separate `Solution.lean` Lean module, regenerated aggregators and a Comparator config. An unprovable Solution leaves the Challenge alone: test for a countermodel and register any stronger commitment separately.
+Each source reading or argument follows the [atomic work item](docs/agent-operations.md#one-atomic-work-item) (steps 1–6: source evidence for attributed work, reuse, formalization, fidelity critique, argument records with a frozen Challenge and separate Solution, missing premises). Its gates are stated once there:
 
-- **Verification coverage:** `lake build`, `truth check`, `bundle_audit.py`, `truth bind-check`, `scripts/verify-result.sh <RESULT-ID>` and CI's independent NanoDa no-`sorry` check. An argument is mechanically verified only if its result passes Comparator. This is coverage, not duplicate runs: reuse evidence for unchanged inputs; final CI covers the delivered revision ([commands](docs/agent-operations.md#7-verify-the-three-boundaries)).
-- **Before pushing:** run `scripts/preflight.sh` (including the connectivity, placement and lexicon gates). **Before requesting `@codex review`:** self-review against the [Review guidelines](#review-guidelines) in one pass, work through the [recurring semantic defects checklist](docs/systematic-corpus-loop.md#recurring-semantic-defects-pre-push-checklist) for research PRs, and put the claim-vs-type comparison in the PR body. **Before the first push:** run `truth attribution-check --base <merge-base>` ([self-sweep](docs/agent-operations.md#8-self-sweep-before-requesting-review)). An automated review is not the independent semantic challenge; a research thread leaves no draft PR without that challenge or a handoff naming it as pending.
-- **Premise reporting:** each PR reports intended and actual root-path premise changes, including "no change", from the computed `truth frontier-diff --base <merge-base>` in CI's "Report the premise frontier" job summary, never a hand-built list. Report identities and status changes, not aggregate counts; a new connection is not a discharge, and route cost diagnoses an expanded proof, not progress. Non-proof work says "none" or "no premise change".
+- **Verification coverage** ([step 7](docs/agent-operations.md#7-verify-the-three-boundaries)): build, `truth check`, bundle audit, `bind-check`, Comparator and NanoDa; only a Comparator pass makes an argument mechanically verified.
+- **Self-sweep** ([step 8](docs/agent-operations.md#8-self-sweep-before-requesting-review)): `scripts/preflight.sh` before pushing (it includes the connectivity, placement and lexicon gates); `truth attribution-check` before the first push; the [Review guidelines](#review-guidelines) and the [recurring semantic defects checklist](docs/systematic-corpus-loop.md#recurring-semantic-defects-pre-push-checklist) before requesting `@codex review`; the claim-vs-type comparison in the PR body; no research draft PR without the [independent semantic challenge](docs/systematic-corpus-loop.md#independent-semantic-challenge) or a handoff naming it as pending.
+- **Premise reporting** ([step 8](docs/agent-operations.md#8-self-sweep-before-requesting-review)): intended and actual root-path premise changes from the computed `truth frontier-diff`; non-proof work says "none" or "no premise change".
 
 ## Lanes and shared files
 
@@ -227,7 +227,7 @@ Work runs in parallel lanes (#416); each owns directories and their corpus recor
 - **Lane B — stage 3:** `TruthCore/History/`, `TruthCore/Greek/NewTestament/`, `TruthCore/Case/Catholicism/StageThree/`, `TruthCore/Results/Case/Catholicism/StageThree/`, `TruthCore/Results/Comparison/Resurrection/`, the module `TruthCore/Comparison/Resurrection.lean` (in lane C's `Comparison` area, so a new sibling module there is a cross-lane edit), New Testament and Church sources.
 - **Lane C — everything else, and the single writer of tooling:** CI, `AGENTS.md`, `scripts/`, the explorer and all other `TruthCore/` areas.
 
-Edit outside your lane only where needed (e.g. a shared definition or `DISAMB-MOTION`), minimally, listing every cross-lane file in the PR. Merge `origin/main` right before every push, then rerun the generators and only the checks whose evidence the merge invalidates. Shared tables and import lists are generated, never hand-edited ([generators](docs/agent-operations.md#generated-shared-files)); CI rejects stale output.
+Edit outside your lane only where needed (e.g. a shared definition or `DISAMB-MOTION`), minimally, listing every cross-lane file in the PR. Shared tables and import lists are generated, never hand-edited; merging `origin/main` before every push and regenerating them follow [generated shared files](docs/agent-operations.md#generated-shared-files).
 
 ## Selecting work and source ingestion
 
@@ -248,14 +248,14 @@ Every code review (including `@codex review`) also tries to **understand and acc
    - any proof, prose or record claiming more than its source or theorem supports, including the [claim-vs-type](docs/agent-operations.md#8-self-sweep-before-requesting-review) gaps: a theorem hypothesis not listed as a premise (including nonemptiness or satisfiability side conditions), a property of a particular model or witness presented as following from its existence, a source condition (same-sense cause, restricted domain, species/genus scope) lost from the Lean type, or an added condition attributed to a source that does not state it;
    - an objection presented as evidence that fails the Substantive Objection Standard.
 
-   A missing `definition_ids` link is P2 when the term already has a correct definition, or when covered by the definition-coverage issue #216; report all such links in one finding per review, not one per cycle. Writing "this depends on what is meant by …" means a definition or disambiguation is missing: report P1 instead of guessing. An open or doubtful premise is not a P1: open premises are the frontier. Report only what stops you from understanding and accepting the step.
-5. **Report everything in one pass,** not stopping at the first finding, grouped by kind (overstated or unstated readings, missing definitions, missing disambiguations, Lean/prose gaps, other bugs), re-checking every attributed claim and every `definition_ids` and `disambiguation_ids` link in the diff. P1s that overstate a proof are fixed in the PR; P2s and coverage gaps go to #216 or a follow-up issue.
+   A missing `definition_ids` link is P2 when the term already has a correct definition, or when covered by the (closed) definition-coverage issue #216; report all such links in one finding per review, not one per cycle. Writing "this depends on what is meant by …" means a definition or disambiguation is missing: report P1 instead of guessing. An open or doubtful premise is not a P1: open premises are the frontier. Report only what stops you from understanding and accepting the step.
+5. **Report everything in one pass,** not stopping at the first finding, grouped by kind (overstated or unstated readings, missing definitions, missing disambiguations, Lean/prose gaps, other bugs), re-checking every attributed claim and every `definition_ids` and `disambiguation_ids` link in the diff. P1s that overstate a proof are fixed in the PR; P2s and coverage gaps go to a follow-up issue.
 
 `truth check` enforces the mechanical part (links resolve; sourced definitions have known claims and stipulative ones a note; disambiguations have two known senses; every definition is used; an argument using two senses of a term links its disambiguation; cited `STMT-`, `DEF-` and `DISAMB-` ids exist). Whether a term *should* be linked is this review's judgment. The explorer lists terms per page and at `/definitions`.
 
 ## Naming
 
-Lean namespaces follow the source hierarchy (`TruthCore.Greek.Plato.Timaeus`). Corpus ids are opaque UUIDs (owner decision 2026-11-07): never mint a readable id; every record has a unique human `label` carrying the sense tags of its terms; legacy ids are permanent aliases ([naming](docs/agent-operations.md#naming)).
+Lean namespaces, opaque UUID corpus ids (owner decision 2026-11-07: never mint a readable id), labels with sense tags and legacy aliases follow [naming](docs/agent-operations.md#naming).
 
 <!-- BEGIN:turborepo-agent-rules -->
 

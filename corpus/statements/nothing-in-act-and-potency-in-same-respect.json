@@ -1,6 +1,6 @@
 {
   "id": "c6d6379b-6a9b-55b5-a701-3df289dfcca4",
-  "label": "Nothing is simultaneously in act and in POTENCY_1 in the same respect, though it may be so in…",
+  "label": "Nothing is at once in act and in POTENCY_2 in the same respect, though it may be in different ones",
   "legacy_id": "STMT-NOTHING-IN-ACT-AND-POTENCY-IN-SAME-RESPECT",
   "paraphrase": "Nothing is simultaneously in act and in potency in the same respect, though it may be so in different respects.",
   "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.NotActAndPotencyInSameRespectReading",
@@ -13,5 +13,5 @@
     "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
     "508617ab-cf24-5f3b-a387-64b3991359ec"
   ],
-  "note": "Selected Stage 2 sense audit (#1278): NotActAndPotencyInSameRespectReading independently constrains the supplied InPotency parameter. No capacity-without-act definition occurs in its body. Keeping both generic and adopted potency links misleadingly identifies a hypothesis with a definitional non-overlap theorem. The generic statement and all existing source interpretations remain unchanged; adopted specializations still require their explicit substitution."
+  "note": "Selected Stage 2 sense audit (#1278): NotActAndPotencyInSameRespectReading independently constrains the supplied InPotency parameter. No capacity-without-act definition occurs in its body. Keeping both generic and adopted potency links misleadingly identifies a hypothesis with a definitional non-overlap theorem. The generic statement and all existing source interpretations remain unchanged; adopted specializations still require their explicit substitution. #2350: the label carries POTENCY_2, the sense of its only potency link and of its free InPotency; it is no longer listed as a POTENCY_1 to POTENCY_2 bridge in c10beed2. The InPotency binder stays untagged because the registered adopted non-overlap statement (AdoptedPotency.NonOverlap) unfolds this declaration with AdoptedPotency.InPotency in that binder (attempt a73c00e3)."
 }

@@ -1,12 +1,12 @@
 {
   "id": "2484a5b8-9b16-52b1-bbf0-bd066ccf819f",
-  "label": "Formal fact: if every POTENCY_1 is of the contradictory, a being that cannot fail to be in any…",
+  "label": "Formal fact: if every POTENCY_2 is of the contradictory, a being that cannot fail to be in any…",
   "legacy_id": "STMT-ACT-PRIOR-FROM-INCORRUPTIBLE-FACTS",
   "paraphrase": "Formal fact: (1) if every potency is of the contradictory, a being that cannot fail to be in any respect is pure act. (2) 'Every potency is of the contradictory', 'each simply incorruptible being is prior in substance to each simply corruptible one', 'every simply incorruptible being is in act in substance', 'some being is simply incorruptible' and 'whatever is prior in substance is simply prior' together entail that whatever is in potency in substance is simply posterior to some being in act in substance; (3) each of the five is needed, and (4) all five hold together with non-simultaneity and a potency in substance. (5) With non-simultaneity, that restricted priority excludes that a first being is in potency in substance. (6) There is a model of every prima via premise, of 'whatever is in act in some respect has being', of the mover-priority bridge, of act's simple priority over potencies being actualized and of all five premises of (2), in which act's simple priority over potency fails and a first mover moved by none, to which nothing else is simply prior, is simply incorruptible and in potency in a respect other than substance in which it is not moved.",
   "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.ActPriorFromIncorruptibleFacts",
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
     "21788f3f-80d3-5eb6-ad91-86a1a5077799",
     "c8113f31-6208-5992-9ca4-712887a4594b",
@@ -19,6 +19,7 @@
   "disambiguation_ids": [
     "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
     "be54be36-3ce8-53f9-8168-50d1114e6c76",
-    "ed4f1f3f-d0c2-57b7-8ce7-52245db29d79"
+    "ed4f1f3f-d0c2-57b7-8ce7-52245db29d79",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

@@ -4,20 +4,24 @@
   "legacy_id": "DISAMB-SELECTED-EFFECT-ACT-AND-CONDITIONS",
   "term": "same act, deterministic response and necessary selected effect",
   "sense_definition_ids": [
-    "e36a3cf1-be2c-51a0-bb55-f388c115e11d",
     "d934e836-fdad-5a88-a318-d6e422e22d3d",
     "11b3c2a2-b568-5df5-ae85-99f14f206e75",
     "c033d373-f381-504b-9674-c13fc9a96034",
     "d3b970fa-abdd-553e-baa9-0a337fa24c26"
   ],
-  "resolution": "Acts are rigid overlay tokens; world indices are modal alternatives, not times. LocallyDeterministic means at-most-one output per world; a world-independent function response:C\u2192Being can still give different outputs if the full condition C varies. StableActOutput instead requires recurrence of each selected actual output at accessible performance worlds. Fixed condition identity plus the exact output-function law imply that recurrence. SameActEverywhere is separate from necessary source existence, capacity, agency, and freedom. The existing alternatingEffects ontology keeps all causal relata existent and distinct. Causes is not identified with creation ex nihilo, conservation, temporal event production or a complete sufficient metaphysical explanation. RealizedOutputs adds a causal edge obligation, so an arbitrary output table alone is not called causal production. The theorem for one selected effect does not entail universal propositional modal collapse, a theological conclusion or historical attribution.",
+  "resolution": "Acts are rigid overlay tokens; world indices are modal alternatives, not times. LocallyDeterministic means at-most-one output per world; a world-independent function response:C\u2192Being can still give different outputs if the full condition C varies. StableActOutput instead requires recurrence of each selected actual output at accessible performance worlds. Fixed condition identity plus the exact output-function law imply that recurrence. SameActEverywhere is separate from necessary source existence, capacity, agency, and freedom. The existing alternatingEffects ontology keeps all causal relata existent and distinct. Causes is not identified with creation ex nihilo, conservation, temporal event production or a complete sufficient metaphysical explanation. RealizedOutputs adds a causal edge obligation, so an arbitrary output table alone is not called causal production. The theorem for one selected effect does not entail universal propositional modal collapse, a theological conclusion or historical attribution. Sense _1 (OutputProfile) is retired as not_a_meaning (#2323). Argument 0e335f77 had routed the premise-internal bridges of its certificate 1822b59d through _1; they now connect _2, _3 and _5 to _4 (StableActOutput, the conjunct the argument uses) through the same premise, which is the only record of the argument that uses the term.",
   "term_label": "SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY",
   "senses": [
     {
       "id": "e4bdefd6-1886-464a-beef-cb63cd6d8cf8",
       "label": "SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY_1",
       "definition_id": "e36a3cf1-be2c-51a0-bb55-f388c115e11d",
-      "lean_declaration": "TruthCore.Modal.SelectedEffectBridge.OutputProfile"
+      "lean_declaration": "TruthCore.Modal.SelectedEffectBridge.OutputProfile",
+      "retired": {
+        "category": "not_a_meaning",
+        "reason": "Retired 2026-12-09 (#2323): SelectedEffectBridge.OutputProfile is an analyst overlay of an existing Ontic with one selected source and two stipulated assignments (performs, output); neither is a structure law, and the meanings of the term are the predicates stated over it (LocallyDeterministic, SameActEverywhere, StableActOutput, RealizedOutputs). Sameness of act is rigid token identity, which SameActEverywhere states. Its uuid and label stay reserved.",
+        "reference": "#2323"
+      }
     },
     {
       "id": "38164f24-cbfb-49ce-a7a0-ebd6042ab2a0",

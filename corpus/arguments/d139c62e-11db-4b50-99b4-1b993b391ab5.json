@@ -10,7 +10,6 @@
   ],
   "meaning": "Use the identical global calibration on m.ontic and m.concrete. This packages the parameters for the strength checker.",
   "definition_ids": [
-    "008cb21a-256c-5a90-822c-acd4591d699a",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "c651b2bd-5178-4367-9182-3e235625fde3"
   ],

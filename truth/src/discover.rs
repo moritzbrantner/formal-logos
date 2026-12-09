@@ -1371,6 +1371,8 @@ impl<'a> SenseCheck<'a> {
             root,
             &disambiguations,
             &corpus.entries("statements"),
+            &corpus.entries("arguments"),
+            &corpus.entries("results"),
         )?;
         let statements = corpus
             .records_by_id("statements")

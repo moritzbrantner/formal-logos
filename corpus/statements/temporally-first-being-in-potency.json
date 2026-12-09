@@ -1,14 +1,15 @@
 {
   "id": "42008b33-62b5-564b-875b-ff91957ddd46",
-  "label": "Some being before which nothing is in time is in POTENCY_1 in some respect, as in the Night or…",
+  "label": "Some being before which nothing is in time is in POTENCY_2 in some respect, as in the Night or…",
   "legacy_id": "STMT-TEMPORALLY-FIRST-BEING-IN-POTENCY",
   "paraphrase": "OPEN analyst premise (attribution deferred): some being before which nothing is in time is in potency in some respect, as in the Night or chaos cosmogonies of Metaphysics XII.6 1071b26-28 or any world whose first being is changeable. Aristotle's Theta.8 claim that act is prior in time in species, though not in number, is a rival to it.",
   "lean_declaration": "TruthCore.Causality.TermSenseForks.TemporallyFirstBeingInPotency",
   "definition_ids": [
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "c3af1987-2909-5b84-8950-fe5573c55e04"
   ],
   "disambiguation_ids": [
-    "be54be36-3ce8-53f9-8168-50d1114e6c76"
+    "be54be36-3ce8-53f9-8168-50d1114e6c76",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

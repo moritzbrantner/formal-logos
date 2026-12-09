@@ -1,6 +1,6 @@
 {
   "id": "2f615646-8cbe-5714-a384-20018efecf2a",
-  "label": "Act is SIMPLY_PRIOR_1 to POTENCY_1…, from Every use of 'prior' on the route to act's… and 3 more",
+  "label": "Act is SIMPLY_PRIOR_1 to POTENCY_2…, from Every use of 'prior' on the route to act's… and 3 more",
   "legacy_id": "PRIOR-SENSE-FORK-ACT-SIMPLY-PRIOR",
   "premise_statement_ids": [
     "c3ae2148-fa13-57e9-a233-d6ad67f159a8",
@@ -15,13 +15,14 @@
   "meaning": "Joint sense fork for 'prior'. Coverage reads the route's 'prior' in one of simple priority, priority in time or priority in substance. Simple branch: the route premise is act's simple priority. Substance branch: the open bridge from priority in substance to simple priority gives it. Temporal branch: impossible, since a temporally first being in potency has nothing before it in act. Hence act is simply prior to potency, under the four OPEN premises. Exclusivity is not used here; it is used by PRIOR-ROUTE-USES-AGREE-FROM-UNIQUE-SENSE.",
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "21788f3f-80d3-5eb6-ad91-86a1a5077799",
     "c3af1987-2909-5b84-8950-fe5573c55e04",
     "52ac2160-9482-5e6a-9cfe-3e6f67482e5a",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8"
   ],
   "disambiguation_ids": [
-    "be54be36-3ce8-53f9-8168-50d1114e6c76"
+    "be54be36-3ce8-53f9-8168-50d1114e6c76",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "id": "33568911-93bf-49c6-9b94-9508e721fdc1",
+  "label": "giver (technical)",
+  "lemma": "giver",
+  "class": "technical",
+  "definition_ids": [
+    "02aa24f8-e6cc-4d47-8b34-d3b7149e7ee8",
+    "158301bc-9585-4145-be60-34f08c9f922c",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "220ca6f1-cec0-4e54-aaad-ae9dcc1194f4",
+    "582f44c3-7778-4806-b385-e1eff852ac5e",
+    "62dfa893-b633-4513-9790-8f9a0a3087e0",
+    "6b8ed953-9deb-4272-9e7b-a971be2119c3",
+    "7bc1d667-fda2-4744-b055-9ba6cbe7f648",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "8c945061-acb2-47e1-9865-d10f8f925757",
+    "bace3032-dfa4-4193-9408-30f584e6fe6d",
+    "bd4c434d-be19-43ca-936b-f33eb6c15a8c",
+    "de24ce2e-84e4-48d8-9cac-5f66ad532015",
+    "e006ddeb-2c88-4835-8558-2f360cc5a3eb"
+  ],
+  "disambiguation_ids": [
+    "5836e1f6-ccce-4ce8-b9d6-c89afc7120bb",
+    "8b3d47bc-7fee-4936-99ad-6561aedc657a",
+    "f5dda05f-ba3c-4fdf-82a3-e4803c24ddb5"
+  ],
+  "note": "Noun of give (base entry: give, 29a13e6a), in three uses that no disambiguation relates. (1) A giver as the time-indexed or world-relative exercise of giving being: BeingGiving.GivesAt, GivesTo, GivesBy, willed two-way giving, POWER_OVER_ESSE_2 and the giving profiles of the base entry, with the one-way or fixed giver (FixedGiver) and giver-indexed application in the production of esse. (2) The giver of x's esse in the q.3 a.4, q.44 and esse-root routes: the tenseless cause of esse (CausesIn at esse, CAUSE_2, 211a6432; ActualEsseCause, 8163859b), which GivesTo's own definition contrasts with world-relative exercise. Statement 0e0409d5 names the missing bridge between the tenseless and the timed sense. (3) The holding relation at esse (Holding.ActualizesNow), listed under actualize. Commissioning.Gave, a sense of the base entry, is left out: it is giving a power, and no use of 'giver' takes it. The Creed's 'giver of life' has no definition."
+}
