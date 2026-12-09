@@ -338,6 +338,22 @@ jobs:
             echo '```'
             exit "$status"
           } 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+      # Lexicon (#1652, docs/lexicon.md): while corpus/lexicon-config.json sets strict
+      # (scope "changed"), a prose field new or changed since the base fails unless
+      # every word is traced and every multi-sense technical word links a sense.
+      # Findings in prose the base already had stay truth check warnings.
+      - name: Gate untraced words in new or changed prose
+        if: always() && github.event_name == 'pull_request'
+        run: |
+          set -o pipefail
+          {
+            echo "### Lexicon gate (\`truth lexicon check --base HEAD^1\`)"
+            echo '```text'
+            status=0
+            target/release/truth lexicon check --base HEAD^1 || status=$?
+            echo '```'
+            exit "$status"
+          } 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
       # Attribution self-check (#989, owner decision 2026-11-05): on a PR, every new or
       # changed stating claim (or claim whose statement text or passage changed) must
       # record "The passage states X, which is the premise." CI checks the record
