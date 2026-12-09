@@ -107,7 +107,7 @@ For an explicit structural model, let `n` and `e` have exactly `{esse, q}` initi
 
 Restore the requirement `CausesIn c x r → E(x)` that the effect of a causal edge interpreted at `w` exists there. Since `E(g)` is false, this removes the causal-coverage-only row and the row satisfying both endpoints. The perfection-only row survives. It still counts `(g, p)` as an act in a bearer outside `E`. If `p` merely characterizes `g`, leaving it in a separate description table permits both esse/existence directions and closure for the real-actuality table. Counting it as real exemplification of `g` at `w` instead raises exactly the disputed calibration in §4. The finite assignments settle structural scope under their stated conditions. Whether such a real act without a real bearer is metaphysically possible depends on the interpretation left open here.
 
-The older Lean control `godExistsFromMaximeEnsCausingAllByBeing_omit_hBeing` uses empty causation in an omission test for a different endpoint. The populated model above is an explicit structural test for the residuals and has no new Lean certificate. [Older omission model](../../TruthCore/Case/Catholicism/PreexistenceWithoutTransfer.lean#L393) · [Older omission theorem](../../TruthCore/Results/Case/Catholicism/PreexistenceWithoutTransfer/Solution.lean#L302)
+The older Lean control `godExistsFromMaximeEnsCausingAllByBeing_omit_hBeing` uses empty causation in an omission test for a different endpoint. The populated model above is certified in Lean as `CalibratedCoverage.Controls` ([module](../../TruthCore/Causality/CalibratedCoverage.lean); see the [2026-12-08 section](#causal-coverage-possession-and-actuality-import-at-one-selected-world-2026-12-08)). [Older omission model](../../TruthCore/Case/Catholicism/PreexistenceWithoutTransfer.lean#L393) · [Older omission theorem](../../TruthCore/Results/Case/Catholicism/PreexistenceWithoutTransfer/Solution.lean#L302)
 
 ## 7. Rival comparison and review boundary
 
@@ -525,7 +525,7 @@ Analyst formulations, attribution deferred. The Lean is the compiled module
 [CalibratedCoverage](../../TruthCore/Causality/CalibratedCoverage.lean)
 (zero axioms, no `sorry`); nothing in it is registered as a corpus result.
 [Attempt `2578eaf2`](../../corpus/attempts/2578eaf2-a71b-4ac7-a2ad-caf095aa3a3f.json).
-The independent semantic challenge of this section is pending.
+The independent semantic challenge of this section at `fd697f388` accepted it with qualifications; its nine P2 repairs are applied here.
 
 ### Question and scope
 
@@ -553,17 +553,20 @@ the existing consumers.
 | Lean theorem | Hypotheses | Conclusion |
 | --- | --- | --- |
 | `perfect_iff_residual` | esse-coverage `CausesAllInGenus F.InAct F.CausesIn F.esse n`; preexistence (`64498e7e`); excluded middle | `IsPerfect F.InAct n ↔ PerfectionResidual F n` |
+| `residual_of_being`, `perfect_of_being` | the target (and, for the second, esse-coverage, preexistence and excluded middle) | `PerfectionResidual F n`; `IsPerfect F.InAct n` |
 | `coverage_iff_residual` | esse-coverage; restricted transfer (`b26c10a0`) | `CausesEveryPerfectionOfOthers F.InAct F.CausesIn n ↔ CoverageResidual F n` |
-| `being_of_actualCoverage` | `F.InAct n F.esse`; `ExistingInActAt` at `w` (`0436de86`); `ActualEffectsExistAt F n w`; excluded middle; full causal coverage by `n` | the target |
-| `calibratedCoverage_iff_being` | `F.InAct n F.esse`; esse-coverage; restricted transfer; `ExistingInActAt` at `w`; `ActualEffectsExistAt F n w`; excluded middle | full causal coverage by `n` ↔ the target |
+| `being_of_actualCoverage` | `F.InAct n F.esse`; `ExistingInActAt` at `w` (`0436de86`); `ActualCoveredEffectsExistAt F n w`; excluded middle; full causal coverage by `n` | the target |
+| `calibratedCoverage_iff_being` | `F.InAct n F.esse`; esse-coverage; restricted transfer; `ExistingInActAt` at `w`; `ActualCoveredEffectsExistAt F n w`; excluded middle | full causal coverage by `n` ↔ the target |
 | `calibratedGoodness_iff_being` | the same, with any `GoodIn` | `IsSupremelyGood … n ↔ GoodIn n F.esse ∧` the target |
 
 `PerfectionResidual F n` is `∀ x r, x ≠ n → InAct x r → InAct x esse ∨ InAct n r`
 and `CoverageResidual F n` is the same with `CausesIn n x r` as the right
-disjunct: the residuals stated in §5. `ActualEffectsExistAt F n w` is
-`∀ x r, CausesIn n x r → ExistsAt w x`, an OPEN calibration: whatever `n`
-causes in any respect exists at `w`. The tenseless `CausesIn` field does not
-entail it, and a cross-world or merely potential reading of causal credit
+disjunct: the residuals stated in §5. `ActualCoveredEffectsExistAt F n w` is
+`∀ x r, x ≠ n → InAct x r → CausesIn n x r → ExistsAt w x`, an OPEN
+calibration: every other bearer that `n` causes to be in act in a respect
+exists at `w`. It is the weakest form the theorems use; it says nothing about
+self-edges or edges to a bearer not in act in the caused respect. The
+tenseless `CausesIn` field does not entail it, and a cross-world or merely potential reading of causal credit
 rejects it. Its motivation is actual production of an actuality of the
 effect at `w`; no definition of `CausesIn`, `ExistsAt` or `InAct` is changed.
 `IsSupremelyGood` is the existing causal predicate (goodness in esse and full
@@ -571,9 +574,11 @@ causal coverage), not moral goodness.
 
 Reading of the table. Possession has a residual that does not require the
 target. Full causal coverage, by contrast, entails the target once the
-calibration and `ExistingInActAt` are added at the same world. Under that
-bundle, proving full causal coverage cannot avoid existential import: it is
-equivalent to the target. Deriving coverage from the target and then using
+calibration and `ExistingInActAt` are added at the same world, together with
+`F.InAct n F.esse` and excluded middle (`being_of_actualCoverage`). Adding
+esse-coverage and restricted transfer makes coverage and the target
+equivalent (`calibratedCoverage_iff_being`): under that larger bundle,
+proving full causal coverage cannot avoid existential import. Deriving coverage from the target and then using
 `being_of_actualCoverage` backwards is a closed cycle and adds no warrant.
 These equivalences are dependency results; neither side is proved.
 
@@ -587,9 +592,15 @@ and `q`. `ownP` toggles the source's possession of `p`, and `edge` the
 source's causal credit for `p` in the candidate. The fields `GivesAt`,
 `MovesIn`, `DependsForBeing`, `PriorSimply` and ontic `Causes` are empty and
 unused. In every row the following hold: both existence/esse directions
-(`existingAct`), esse-coverage with a real edge to an existing effect
-(`esseCoverage`, `realEffect`), preexistence and restricted transfer. The
-target fails at (`characterized`, `p`) in every row (`beingFails`).
+(`existingAct`); the consumers' own premises that the source is the maximum
+at esse and that every maximum at esse causes the esse of every other bearer
+(`maximum`, `genus`); esse-coverage with a real edge to an existing effect
+(`esseCoverage`, `realEffect`); preexistence; restricted transfer; and
+goodness as actuality with `GoodIn := InAct` (`goodness`). So every
+hypothesis of `perfectOfMaximum` and `supremelyGoodOfMaximum` except the
+target holds, excluded middle aside, which is a hypothesis over `Prop` rather
+than a fact of the model. The target fails at (`characterized`, `p`) in every
+row (`beingFails`).
 
 | `ownP` | `edge` | calibration (`calibrated_iff`) | full possession (`perfect_iff`) | full causal coverage (`coverage_iff`) |
 | --- | --- | --- | --- | --- |
@@ -598,23 +609,20 @@ target fails at (`characterized`, `p`) in every row (`beingFails`).
 | true | false | holds | holds | fails |
 | true | true | fails | holds | holds |
 
-`perfectWithoutBeing` (third row) shows that full possession is strictly
-weaker than the target relative to this background, calibration included.
-`coverageWithoutBeing` (fourth row) shows that full coverage without the
-target needs a causal edge to a candidate that does not exist at `w`, so the
-calibration fails there. These are facts about one finite interpretation.
+Full possession is formally strictly weaker than the target over this
+background. The entailment half is `perfect_of_being`; the non-entailment
+half is `perfectWithoutBeing` (third row), calibration included. The
+separation is a non-entailment over the IN_ACT_4 parameter, witnessed only by
+a row that counts a bearer absent at `w` as in act, which is the rival's
+reading. By `being_of_actualCoverage` (contrapositive), given
+`F.InAct n F.esse`, `ExistingInActAt` at `w` and excluded middle, coverage
+without the target requires the calibration to fail. `coverageWithoutBeing`
+(fourth row) shows only that this combination is satisfiable with the
+background. These are facts about one finite interpretation.
 They do not show that such a row is metaphysically possible, and do not
 refute the target or count against it. Whether `p` of the candidate is real
 exemplification or mere characterization is exactly the open question of §4
 and §6.
-
-The draft's auxiliary Boolean enumeration (18 bits, 262,144 assignments)
-was reproduced at this revision by an independent script, which is not kept
-in the repository: 738 background assignments, 269 of them calibrated, no
-disagreement with either residual equivalence or with the calibrated
-equivalence, 39 calibrated assignments with possession without the target,
-and 194 uncalibrated ones with coverage without the target. The general Lean
-theorems above supersede it.
 
 ### Defense, denial and the remaining routes
 
@@ -626,7 +634,8 @@ real actuality of the same bearer. It does not support an inference from
 grammatical subjects, possible powers or true intensional predications.
 Getting from import to the target still needs `ExistingInActAt` (`0436de86`).
 
-The strongest coherent denial is a dispute of scope or meaning. A
+The denials with a developed positive account are disputes of scope or
+meaning. A
 Meinongian accepts objective determinations of nonexisting objects without
 existential import. An abstract realist may count abstract predication as
 real while denying that the chosen existence/esse interface covers it.
@@ -641,11 +650,19 @@ Three routes for the consumers remain distinct:
    and `ExistingInActAt`. With both existence/esse directions fixed it is
    equivalent to the target (§4), not an additional independent leaf.
 2. **Local possession.** For `IsPerfect`, `perfect_iff_residual` replaces
-   the target by `PerfectionResidual`, and the third control row shows the
-   replacement strictly weaker. Independent evidence that `n` possesses an
-   omitted respect, formally or eminently under the act-sense obligations,
-   could support the right disjunct. No such evidence for all omitted
-   respects is established here.
+   the target by `PerfectionResidual`, which is formally strictly weaker
+   (`perfect_of_being`, `perfectWithoutBeing`; see the qualification in the
+   controls paragraph). The right disjunct is needed exactly for pairs
+   `(x, r)` with `x ≠ n`, `InAct x r` and not `InAct x esse`; given
+   `ExistingInActAt` at `w`, these bearers do not exist at `w`. The bridge is
+   therefore: `n` is in act, formally or eminently, of every respect in which
+   some bearer lacking esse is in act. If the target holds, the bridge is idle,
+   since the left disjunct always applies. It does work only for someone who
+   withholds the target. On the Meinongian reading of §3 it would include
+   determinations of impossible objects such as the round square. Warrant for
+   it would have to come from an account of eminent possession that covers
+   characterizing determinations of nonexisting objects. No such warrant is
+   established here.
 3. **Full causal coverage.** Under the calibration it is equivalent to the
    target (`calibratedCoverage_iff_being`). It is independent support only
    if coverage is demonstrated without the target. The perfection-equivalence
@@ -667,8 +684,10 @@ once the right disjunct has its own evidence.
   `supremelyGoodOfMaximum`
   ([direct root attributes](../../TruthCore/Causality/DirectEsseRootPerfectionGoodness.lean)).
 - **Missing bridge:** independent warrant for `PerfectionResidual` of the
-  selected maximum (local possession), or for `ActualEffectsExistAt` together
-  with full causal coverage demonstrated without the target.
+  selected maximum, i.e. that it is in act, formally or eminently, of every
+  respect in which some bearer lacking esse is in act (route 2), or for
+  `ActualCoveredEffectsExistAt` together with full causal coverage
+  demonstrated without the target.
 - **Blocker:** neither warrant exists in the corpus.
 
 Next test: take a current naming or attribute producer whose actual-effect
