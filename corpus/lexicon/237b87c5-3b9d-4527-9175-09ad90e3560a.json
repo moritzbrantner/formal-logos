@@ -7,7 +7,8 @@
     "05dc1385-d245-5137-bf8b-dbdb1d3d9a7a",
     "0ec36774-a6bd-58cd-80c1-3b3e575cb272",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
-    "278c1d18-9e65-5043-b319-5e11daae4ec5",
+    "6628457b-ba60-43dd-a991-5480a7e51335",
+    "7c99c726-9cc9-441b-bd2d-250f2b8c6d83",
     "8163859b-95b3-4dd2-8a69-541bd332f32f",
     "a14899b8-3314-595a-a578-2af9c83af63c",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
@@ -23,5 +24,5 @@
     "70af59cf-0351-5332-9c89-b80231412529",
     "a0786cf3-0248-58b6-ad97-12b00af85056"
   ],
-  "note": "Negation of caused (base entry: cause, 3cf1eedf): having no cause, in the cause senses of the base entry (the CAUSE disambiguations), and having no actual cause of being (ActualEsseCause, 8163859b). Also listed: the graph-relative uncaused source (UNCAUSED_SOURCE_VERSUS_FULL_FIRST_CAUSE_1), whose disambiguation brings in Rutten's full first cause, which includes uncausedness; the uncaused cause prior to every caused object (0ec36774); and the scope split for the spacetime whole between having no cause and having no existing cause (278c1d18), two senses of 'uncaused' with no disambiguation. Which cause relation and which effect (esse, motion, coming to be) a record denies is fixed by its own link; being uncaused does not by itself make a thing first, necessary or unique."
+  "note": "Negation of caused (base entry: cause, 3cf1eedf): having no cause, in the cause senses of the base entry (the CAUSE disambiguations), and having no actual cause of being (ActualEsseCause, 8163859b). Also listed: the graph-relative uncaused source (UNCAUSED_SOURCE_VERSUS_FULL_FIRST_CAUSE_1), whose disambiguation brings in Rutten's full first cause, which includes uncausedness; the uncaused cause prior to every caused object (0ec36774); and, for the spacetime whole, the strong sense no causal edge (UniverseUncaused, 6628457b) and the weak sense no existing cause (NoExistingCause, 7c99c726). That pair is a strength order (REL-UNIVERSE-NO-CAUSE-STRENGTHENS-NO-EXISTING-CAUSE, verified), not a disambiguation; the scope comparison 278c1d18 relates them but defines neither and is not listed. Which cause relation and which effect (esse, motion, coming to be) a record denies is fixed by its own link; being uncaused does not by itself make a thing first, necessary or unique."
 }

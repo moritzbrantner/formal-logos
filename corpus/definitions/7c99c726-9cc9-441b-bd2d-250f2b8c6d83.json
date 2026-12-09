@@ -1,0 +1,14 @@
+{
+  "id": "7c99c726-9cc9-441b-bd2d-250f2b8c6d83",
+  "label": "No existing cause: no cause of the spacetime whole exists at w (NoExistingCause)",
+  "term": "no existing cause (of the spacetime whole)",
+  "definition": "NoExistingCause o F w := not UniverseHasExistingCause o F w: there is no c with o.ExistsAt w c that stands in o.Causes to the spacetime whole at w. It is the exact negation of the statement UniverseHasExistingCause (DEF-UNIVERSE-HAS-EXISTING-CAUSE, b5879267) at the same o.Causes, world and whole, and the weak sense of 'uncaused' for the whole: it denies only o.Causes edges from candidates c with o.ExistsAt w c. It does not deny an edge from a candidate c with not o.ExistsAt w c; the generic o.Causes does not exclude such an edge, and the policy WholeCausersExist (definition 278c1d18) is what excludes it. The strong sense, no o.Causes edge at all (definition 6628457b, UniverseUncaused), entails it (verified strength order). Under that policy the converse holds, since every candidate c in o.Causes to the whole has o.ExistsAt w c. The verified fork 3ce5d3ed (excluded middle and WholeCausersExist give a candidate c with o.ExistsAt w c in o.Causes to the whole, or no edge) states it as a disjunction. Without the policy it fails in the absent-candidate control.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Ontology.UniverseCauseScopeBoundary.NoExistingCause",
+  "definition_ids": [
+    "b5879267-0c69-579d-b992-819336a19028",
+    "e9e031af-665e-5888-9328-f7637b5a2677",
+    "278c1d18-9e65-5043-b319-5e11daae4ec5"
+  ],
+  "note": "Analyst definition, attribution deferred. Split from the comparison 278c1d18. Example: the no-edge control (uncaused) and the absent-candidate control (absent). Non-example: the control `actual` (UniverseCauseScopeBoundary), where some c with o.ExistsAt w c stands in o.Causes to the whole. It is the alternative at the same range of candidates (`matching-scope`) to the statement UniverseHasExistingCause (REL-UNIVERSE-NO-EXISTING-CAUSE-EXACT-ALTERNATIVE). Would be sourced by a passage denying that any c with o.ExistsAt w c stands in o.Causes to the universe while leaving aside the other candidates."
+}

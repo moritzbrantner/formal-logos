@@ -65,6 +65,8 @@ senses = {CAUSE_OF_BEING = "CAUSE_OF_BEING_2", CAUSING_AN_EFFECT = "CAUSING_AN_E
 sense_bridges = [
   { term = "CAUSING_AN_EFFECT", from = "CAUSING_AN_EFFECT_3", to = "CAUSING_AN_EFFECT_5", statement_id = "d7f5a528-6e11-44a1-a12a-438c88a46cbf" },
   { term = "CAUSING_AN_EFFECT", from = "CAUSING_AN_EFFECT_3", to = "CAUSING_AN_EFFECT_5", statement_id = "ce55210c-d3b5-4720-bd83-a3f63c5dc884", role = "conclusion" },
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "d7f5a528-6e11-44a1-a12a-438c88a46cbf" },
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "ce55210c-d3b5-4720-bd83-a3f63c5dc884", role = "conclusion" },
 ]
 axioms = []
 rule = "Reception bridge, then concurrent actualization at the moment, then concurrence of causes of being"
@@ -88,6 +90,8 @@ senses = {CAUSE_OF_BEING = "CAUSE_OF_BEING_2", CAUSING_AN_EFFECT = "CAUSING_AN_E
 sense_bridges = [
   { term = "CAUSING_AN_EFFECT", from = "CAUSING_AN_EFFECT_3", to = "CAUSING_AN_EFFECT_5", statement_id = "23e04ae5-98ed-4464-8f9b-dc0dfbad0caa" },
   { term = "CAUSING_AN_EFFECT", from = "CAUSING_AN_EFFECT_3", to = "CAUSING_AN_EFFECT_5", statement_id = "ce55210c-d3b5-4720-bd83-a3f63c5dc884", role = "conclusion" },
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "23e04ae5-98ed-4464-8f9b-dc0dfbad0caa" },
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "ce55210c-d3b5-4720-bd83-a3f63c5dc884", role = "conclusion" },
 ]
 axioms = []
 rule = "Instantiate the sustaining reading; the distinctness hypothesis is unused"
@@ -101,6 +105,7 @@ conclusion = "9469ab62-19a6-4053-9d22-540e5d4152bf"
 senses = {CAUSE_OF_BEING = "CAUSE_OF_BEING_2", CAUSING_AN_EFFECT = "CAUSING_AN_EFFECT_5", IMMENSE = "IMMENSE_2"}
 sense_bridges = [
   { term = "CAUSING_AN_EFFECT", from = "CAUSING_AN_EFFECT_3", to = "CAUSING_AN_EFFECT_5", statement_id = "ce55210c-d3b5-4720-bd83-a3f63c5dc884" },
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "ce55210c-d3b5-4720-bd83-a3f63c5dc884" },
 ]
 axioms = []
 rule = "Creator conjunct of IMMENSE_2 at each other present thing, through presence-in-act; weak sustaining reading; contact"
@@ -116,6 +121,7 @@ sense_bridges = [
   { term = "IMMENSE", from = "f9a7bc6c-f847-4f4c-9cf8-9f8d1cdcc5bf", to = "1bf8b401-ddd3-459a-bc15-67083eb8d2f1", statement_id = "a3913182-5557-4e8b-80d1-3771a57c3a03" },
   { term = "IMMENSE", from = "f9a7bc6c-f847-4f4c-9cf8-9f8d1cdcc5bf", to = "1bf8b401-ddd3-459a-bc15-67083eb8d2f1", statement_id = "8bf775e9-34e0-48e5-bdd8-f48edd1040f7", role = "conclusion" },
   { term = "CAUSING_AN_EFFECT", from = "CAUSING_AN_EFFECT_3", to = "CAUSING_AN_EFFECT_5", statement_id = "ce55210c-d3b5-4720-bd83-a3f63c5dc884" },
+  { term = "GIVER_OF_BEING", from = "GIVER_OF_BEING_2", to = "GIVER_OF_BEING_1", statement_id = "ce55210c-d3b5-4720-bd83-a3f63c5dc884" },
 ]
 axioms = []
 rule = "Derive presence to all from IMMENSE_2 in every history (immense2PresentToAllOfAnothers), then apply the narrowed sense bridge"

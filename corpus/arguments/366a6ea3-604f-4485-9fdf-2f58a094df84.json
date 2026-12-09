@@ -29,7 +29,8 @@
     "88a8fba7-f1a1-4340-8a7f-41dd39bbbe7d",
     "c3c01e92-520e-5358-a58f-0cc7e9c9e6fa",
     "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
-    "5921354b-51e6-5da3-8d8c-e9041840fd9f"
+    "5921354b-51e6-5da3-8d8c-e9041840fd9f",
+    "de4fd949-0afd-4829-bc48-b1ac70ddc5d8"
   ],
   "sense_bridges": [
     {
@@ -42,6 +43,19 @@
       "term": "CAUSING_AN_EFFECT",
       "from": "39f64183-5038-4348-ad9f-5b64674f65f8",
       "to": "871078ad-b041-4030-bb85-7ec2eed5d079",
+      "statement_id": "ce55210c-d3b5-4720-bd83-a3f63c5dc884",
+      "role": "conclusion"
+    },
+    {
+      "term": "GIVER_OF_BEING",
+      "from": "8ea83252-7719-4226-acc0-dbd6124248c4",
+      "to": "b1e2677c-b7b2-443d-9eeb-9f0d49f6fe03",
+      "statement_id": "d7f5a528-6e11-44a1-a12a-438c88a46cbf"
+    },
+    {
+      "term": "GIVER_OF_BEING",
+      "from": "8ea83252-7719-4226-acc0-dbd6124248c4",
+      "to": "b1e2677c-b7b2-443d-9eeb-9f0d49f6fe03",
       "statement_id": "ce55210c-d3b5-4720-bd83-a3f63c5dc884",
       "role": "conclusion"
     }
