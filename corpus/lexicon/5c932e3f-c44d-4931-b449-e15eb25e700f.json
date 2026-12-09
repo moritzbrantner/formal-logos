@@ -1,0 +1,14 @@
+{
+  "id": "5c932e3f-c44d-4931-b449-e15eb25e700f",
+  "label": "unreceivedness (technical)",
+  "lemma": "unreceivedness",
+  "class": "technical",
+  "definition_ids": [
+    "4433942e-aaf6-55a9-b777-66e55638103d",
+    "cf4875cb-6baf-5bf5-8590-84a21777c66c"
+  ],
+  "disambiguation_ids": [
+    "5921354b-51e6-5da3-8d8c-e9041840fd9f"
+  ],
+  "note": "Noun of unreceived (base entry: reception, 79d4c8c0): not being received in any principle or recipient, in the reception senses of the base entry."
+}

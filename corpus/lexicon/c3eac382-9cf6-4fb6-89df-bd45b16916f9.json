@@ -1,0 +1,17 @@
+{
+  "id": "c3eac382-9cf6-4fb6-89df-bd45b16916f9",
+  "label": "eminent (technical)",
+  "lemma": "eminent",
+  "class": "technical",
+  "definition_ids": [
+    "115f23e3-2a19-5dcb-bc7f-96408004f110",
+    "41446d47-1c3e-4152-be4f-217d4d2eec1b",
+    "705f28fe-7a8c-46c2-b0f2-f414ae8e8f73",
+    "b4a7f37e-83d4-4e5f-bb24-b2a72cd85ca6",
+    "f7833666-c764-5624-a766-708949d9feee"
+  ],
+  "disambiguation_ids": [
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ],
+  "note": "Having a perfection in a higher way than its effect: in act eminently, which the corpus reads as in act virtually (IN_ACT_2, ST I q.4 a.2 'univoce vel eminentius'), and the inclusive formal-or-eminent act (IN_ACT_3); the eminent comparative, which adds a primitive surpassing in mode to virtual possession (b4a7f37e); the more perfect mode of having (HavingMode, 41446d47); and Descartes's eminent containment, where what is present differs in quality but suffices to take the perfection's place (Second Replies, 705f28fe). The Cartesian sense is not covered by the IN_ACT disambiguation. The #1892 objective-eminence status of an impersonal source has no definition of its own. The everyday 'eminent' (outstanding, as in Dei Filius's 'eminent holiness') is not these senses."
+}

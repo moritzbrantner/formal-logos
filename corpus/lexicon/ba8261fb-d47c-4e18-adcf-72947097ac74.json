@@ -1,0 +1,17 @@
+{
+  "id": "ba8261fb-d47c-4e18-adcf-72947097ac74",
+  "label": "eminence (technical)",
+  "lemma": "eminence",
+  "class": "technical",
+  "definition_ids": [
+    "115f23e3-2a19-5dcb-bc7f-96408004f110",
+    "41446d47-1c3e-4152-be4f-217d4d2eec1b",
+    "705f28fe-7a8c-46c2-b0f2-f414ae8e8f73",
+    "b4a7f37e-83d4-4e5f-bb24-b2a72cd85ca6",
+    "f7833666-c764-5624-a766-708949d9feee"
+  ],
+  "disambiguation_ids": [
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ],
+  "note": "Noun of eminent (base entry: eminent): in the senses of the base entry."
+}

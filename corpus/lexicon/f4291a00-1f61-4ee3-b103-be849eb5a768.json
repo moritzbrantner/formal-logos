@@ -1,0 +1,16 @@
+{
+  "id": "f4291a00-1f61-4ee3-b103-be849eb5a768",
+  "label": "firstness (technical)",
+  "lemma": "firstness",
+  "class": "technical",
+  "definition_ids": [
+    "1e2e8561-04fe-53c6-a998-eb0b98b66292",
+    "25e19d5a-5cdf-5916-a888-f6a0ce970f11",
+    "cfadc1f4-dd30-5f4f-a336-a0b9c1b1182d",
+    "e3a887b3-eed4-5836-a406-359a9fb71b17"
+  ],
+  "disambiguation_ids": [
+    "70af59cf-0351-5332-9c89-b80231412529"
+  ],
+  "note": "Being first: the first being, which no other being is simply prior to (IsFirstBeing, 25e19d5a); the first mover moved by none (IsFirstUnmovedMover, cfadc1f4); and an uncaused source or a full first cause (UNCAUSED_SOURCE_VERSUS_FULL_FIRST_CAUSE). Which firstness a record uses is fixed by its link; none of them includes uniqueness, necessity or identification with God."
+}
