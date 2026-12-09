@@ -6,20 +6,24 @@
   "definition_ids": [
     "181bb18f-72a4-4cb1-b5c0-9a70f5af2bb5",
     "2a7f7142-70ae-4209-8266-9e0363cf0cb1",
+    "4162125d-92e7-5eb2-8336-d743c6f494c1",
     "4433942e-aaf6-55a9-b777-66e55638103d",
     "479d8b7c-1690-553b-9ad1-7aefcb82927f",
     "506ea036-c6bf-4e2d-aee3-7b25bfcdfea6",
     "91414c1b-813a-4b1d-bab5-715394ccd0bc",
+    "a63b614a-7a1a-5560-b919-10f303b955ff",
     "a67e6214-624d-54d1-81ff-442c09c5ea9d",
+    "a909fd1c-bb6b-54d1-a8f1-1a798c5ed129",
     "ac8dbcaa-09d9-4f9e-9d19-995b38642f82",
-    "cc5be5e2-5a9d-4831-86c9-32dd91482f5b",
     "cf4875cb-6baf-5bf5-8590-84a21777c66c",
+    "f41b761b-7fea-537a-b03a-6a5c99f9b2e3",
     "f7a59b10-d135-473d-ad09-4da23e6e99ec"
   ],
   "disambiguation_ids": [
     "5921354b-51e6-5da3-8d8c-e9041840fd9f",
     "71d3bdb7-92cc-4023-b0ca-1739914628e4",
-    "8bb31748-e20f-5266-ac39-c442faab6622"
+    "8bb31748-e20f-5266-ac39-c442faab6622",
+    "e557eab8-2eed-5b24-ade9-a23b5b26f9b3"
   ],
-  "note": "Noun of receive (base entries: receive, reception and receipt, 3d52e606): what receives, in the senses of receipt (esse or a perfection received in a principle or recipient, the present-tense receipt of esse and its three readings, the defined receipt models), together with the receiver in receptive potency to its received act (ReceptivePotencyTo, RECEPTIVE_POTENCY_VERSUS_UNACTUALIZED_POTENCY_1) and the recipient of a determination (Recipient, RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_4). Not covered: the receiving position of the relay and survival-mass models (receiver zero, the receiver response), for which no definition names the receiver; such a use needs its own definition."
+  "note": "Noun of receive (base entries: receive, reception and receipt, 3d52e606), in two families that no disambiguation relates. (1) Potency-act reception: what receives esse or a perfection in a principle or recipient, the present-tense receipt of esse and its three readings, the receiver in receptive potency to its received act (ReceptivePotencyTo, RECEPTIVE_POTENCY_VERSUS_UNACTUALIZED_POTENCY_1) and the recipient of a determination (Recipient, RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_4), together with the defined receipt models (the source-token channel's receiver map; the illumination circuit's receiver response, f7a59b10). (2) Cognitive reception in the q.14 fork: an admitted receiver with aptitude for the form of another thing (COGNITIVE_RECEPTION_AND_KNOWING_1) and the reception-calibrated intellect proposals (_5, _6, _7). Having another's form without matter is not the limiting reception of family (1). Not covered: the receiving position of the relay and survival-mass models (receiver zero), for which no definition names the receiver. The source allocation window of receipt is left out because it names no receiver."
 }

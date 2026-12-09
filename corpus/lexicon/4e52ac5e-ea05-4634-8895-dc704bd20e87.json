@@ -6,10 +6,12 @@
   "definition_ids": [
     "0cdee911-8c9a-5e0d-b146-425a7a9470f1",
     "8c20c988-31fd-4b59-acf2-db230a6ea32e",
-    "ec74f9fe-e1f4-55b6-ace1-bee14d60ec7d"
+    "ec74f9fe-e1f4-55b6-ace1-bee14d60ec7d",
+    "fc8cc73a-13b4-5694-9270-123389a1b506"
   ],
   "disambiguation_ids": [
+    "90cb2e36-4292-5a78-8217-7aab88ded1b8",
     "ce9075bd-ebe1-5223-a8f4-cbf00ed84f6d"
   ],
-  "note": "Two families. Newtonian inertia, a body's perseverance in uniform motion, read as a becoming (being moved, UNIFORM_MOTION_STATE_OR_BECOMING_1) or as a state (_2); this is the inertia bridge of the First Way. Existential inertia (Schmid 2021), a thing's persistence in existence without a sustaining cause, typed as the inertia branch of the origin-or-inertia explanation (originOrInertia, 8c20c988: presence at an earlier moment with no inducer of cessation since). No disambiguation relates the two families; a record uses one of them."
+  "note": "Two families, which no disambiguation relates and no record passes between. Newtonian inertia: Newton's perseverance of a body in its state and the being by which it perseveres, vis inertiae (fc8cc73a, WHAT_A_BODY_PERSEVERES_1), and the question whether uniform perseverance is a becoming (being moved, UNIFORM_MOTION_STATE_OR_BECOMING_1) or a state (_2), the inertia bridge of the First Way. Existential inertia (Schmid 2021): a thing's persistence in existence without a sustaining cause. One typing is the inertia branch of the origin-or-inertia explanation (originOrInertia, 8c20c988: presence at an earlier moment with no inducer of cessation since). The inertial histories of the concurrent-actualization controls, typed through GivesAt histories, and the persistence-power variant (a thing gives itself being after its originating cause ceases) have no definition of their own."
 }
