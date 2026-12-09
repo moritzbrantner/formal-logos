@@ -1356,8 +1356,221 @@ pub struct Gate {
     /// that change alone does to rule 2 ([`sense_changes`]); filled by
     /// [`revision_gate`].
     pub sense_changes: Vec<SenseChange>,
-    /// Why [`Gate::sense_changes`] could not be computed, if it could not.
+    /// Lexicon entries new since the base, or with a lemma or form added,
+    /// with the unchanged fields they newly trace ([`trace_changes`]);
+    /// filled by [`revision_gate`].
+    pub trace_changes: Vec<TraceChange>,
+    /// Why [`Gate::sense_changes`] and [`Gate::trace_changes`] could not
+    /// be computed, if they could not.
     pub sense_changes_skipped: Option<String>,
+}
+
+/// The note marker that records a reviewed widening of `n` unchanged fields.
+pub fn review_marker(n: usize) -> String {
+    format!("sense review: {n} unchanged fields")
+}
+
+/// Whether `entry`'s `note` carries [`review_marker`]`(n)`.
+fn review_recorded(entry: &Entry, n: usize) -> bool {
+    entry
+        .fields
+        .get("note")
+        .and_then(Value::as_str)
+        .is_some_and(|note| note.contains(&review_marker(n)))
+}
+
+/// A lexicon entry new since the base, or one whose lemma changed or that
+/// gained forms. A new entry or form silently re-traces old prose: in the
+/// #2421 challenge a new `timeless` entry (ETERNAL_1) traced 61 legacy
+/// fields that mean tenseless, a new ordinary `impersonal` 91 fields that
+/// leave the question open, and the form `live` added to *life* 162 fields
+/// of the adjective. The count is of the fields unchanged since the base in
+/// which a word now traces to this entry and did not before: an untraced
+/// word now traced, or a traced word given this entry's reading as well.
+#[derive(Debug)]
+pub struct TraceChange {
+    pub id: String,
+    pub lemma: String,
+    pub path: String,
+    /// What changed: `new technical entry`, `forms added: 'live'`, ….
+    pub what: String,
+    /// Fields in which a word newly traces to the entry, and how many of
+    /// them are unchanged since the base.
+    pub fields: usize,
+    pub unchanged: usize,
+    /// Up to five such unchanged fields with the word (`path: field ('w')`).
+    pub examples: Vec<String>,
+    /// Whether the entry's `note` contains [`TraceChange::marker`].
+    pub recorded: bool,
+}
+
+impl TraceChange {
+    pub fn marker(&self) -> String {
+        review_marker(self.unchanged)
+    }
+
+    /// Whether the change fails the gate: it newly traces words in more
+    /// than [`SENSE_REVIEW_THRESHOLD`] unchanged fields without a recorded
+    /// review.
+    pub fn failed(&self) -> bool {
+        self.unchanged > SENSE_REVIEW_THRESHOLD && !self.recorded
+    }
+
+    fn review_line(&self, base_label: &str) -> String {
+        format!(
+            "{}: entry '{}' [{}]: {}; words newly trace to it in {} field{} ({} unchanged since {base_label}){}{}",
+            self.path,
+            self.lemma,
+            short(&self.id),
+            self.what,
+            self.fields,
+            if self.fields == 1 { "" } else { "s" },
+            self.unchanged,
+            if self.examples.is_empty() {
+                String::new()
+            } else {
+                format!("; e.g. {}", self.examples.join(", "))
+            },
+            if self.recorded {
+                format!("; the note records \"{}\"", self.marker())
+            } else {
+                String::new()
+            }
+        )
+    }
+
+    fn error_line(&self, base_label: &str) -> String {
+        format!(
+            "{}: entry '{}' [{}]: {}; words newly trace to it in {} prose fields unchanged since {base_label} (more than {SENSE_REVIEW_THRESHOLD}) with no recorded review: check that each use means what the entry says (`truth lexicon show {}`) and record \"{}\" in the entry's note, or narrow the entry or its forms (docs/lexicon.md)",
+            self.path,
+            self.lemma,
+            short(&self.id),
+            self.what,
+            self.unchanged,
+            self.lemma,
+            self.marker()
+        )
+    }
+}
+
+/// The lexicon `lexicon` would be with entry `index`'s forms cut to `forms`
+/// (the base's): what the head resolves without the added forms.
+fn without_forms(loaded: &Loaded, index: usize, forms: &[String]) -> Result<Lexicon, String> {
+    let records = loaded
+        .lexicon
+        .entries
+        .iter()
+        .enumerate()
+        .map(|(i, entry)| {
+            let mut fields = entry.fields.clone();
+            if i == index {
+                fields.insert("forms".into(), json!(forms));
+            }
+            let name = entry
+                .path
+                .rsplit_once('/')
+                .map_or(entry.path.as_str(), |(_, name)| name)
+                .to_owned();
+            (entry.path.clone(), name, fields)
+        })
+        .collect();
+    let lexicon = Lexicon::from_records(records, &loaded.corpus, &loaded.senses)?;
+    if lexicon.entries.get(index).map(|entry| &entry.id) != Some(&loaded.lexicon.entries[index].id)
+    {
+        return Err("entry order changed".into());
+    }
+    Ok(lexicon)
+}
+
+/// The lexicon entries new since `base` (by id), or whose lemma changed or
+/// that gained forms, each with the fields in which a word newly traces to
+/// it. For a new entry or lemma every use is new; for added forms a use is
+/// new when the head resolves the word to the entry and the head without
+/// those forms does not. `base_hashes` says which fields are unchanged.
+pub fn trace_changes(
+    loaded: &Loaded,
+    base: &Lexicon,
+    base_hashes: &BTreeMap<String, String>,
+) -> Vec<TraceChange> {
+    let previous: HashMap<&str, &Entry> = base
+        .entries
+        .iter()
+        .map(|entry| (entry.id.as_str(), entry))
+        .collect();
+    let mut changes = Vec::new();
+    for (i, entry) in loaded.lexicon.entries.iter().enumerate() {
+        let (what, without) = match previous.get(entry.id.as_str()) {
+            None => (format!("new {} entry", entry.class), None),
+            Some(old) if old.lemma != entry.lemma => {
+                (format!("lemma changed from '{}'", old.lemma), None)
+            }
+            Some(old) => {
+                let added: Vec<&String> = entry
+                    .forms
+                    .iter()
+                    .filter(|form| !old.forms.contains(form))
+                    .collect();
+                if added.is_empty() {
+                    continue;
+                }
+                let kept: Vec<String> = entry
+                    .forms
+                    .iter()
+                    .filter(|form| old.forms.contains(form))
+                    .cloned()
+                    .collect();
+                let quoted = added
+                    .iter()
+                    .map(|form| format!("'{form}'"))
+                    .collect::<Vec<_>>()
+                    .join(", ");
+                // Should the lexicon without the forms not load, every
+                // use counts: over-reporting, never silence.
+                (
+                    format!("forms added: {quoted}"),
+                    without_forms(loaded, i, &kept).ok(),
+                )
+            }
+        };
+        let resolves = |lexicon: &Lexicon, word: &str| {
+            lexicon
+                .resolve_word(word)
+                .is_some_and(|(_, found)| found.contains(&i))
+        };
+        let mut change = TraceChange {
+            id: entry.id.clone(),
+            lemma: entry.lemma.clone(),
+            path: entry.path.clone(),
+            what,
+            fields: 0,
+            unchanged: 0,
+            examples: Vec::new(),
+            recorded: false,
+        };
+        for scan in &loaded.scans {
+            let newly = scan.occurrences.iter().find(|(word, trace)| {
+                matches!(trace, Trace::Entries(found) if found.contains(&i))
+                    && without.as_ref().is_none_or(|without| {
+                        resolves(&loaded.lexicon, word) && !resolves(without, word)
+                    })
+            });
+            let Some((word, _)) = newly else {
+                continue;
+            };
+            change.fields += 1;
+            if base_hashes.get(&scan.key()) == Some(&scan.hash) {
+                change.unchanged += 1;
+                if change.examples.len() < 5 {
+                    change
+                        .examples
+                        .push(format!("{}: {} ('{word}')", scan.path, scan.field));
+                }
+            }
+        }
+        change.recorded = review_recorded(entry, change.unchanged);
+        changes.push(change);
+    }
+    changes
 }
 
 /// Unchanged prose fields above which an entry change that clears their
@@ -1394,7 +1607,7 @@ pub struct SenseChange {
 impl SenseChange {
     /// What the entry's `note` records once the uses were reviewed.
     pub fn marker(&self) -> String {
-        format!("sense review: {} unchanged fields", self.cleared_unchanged)
+        review_marker(self.cleared_unchanged)
     }
 
     /// Whether the change fails the gate: it clears findings in more than
@@ -1535,11 +1748,7 @@ pub fn sense_changes(
                 change.added_findings += 1;
             }
         }
-        change.recorded = entry
-            .fields
-            .get("note")
-            .and_then(Value::as_str)
-            .is_some_and(|note| note.contains(&change.marker()));
+        change.recorded = review_recorded(entry, change.cleared_unchanged);
         changes.push(change);
     }
     changes
@@ -1668,7 +1877,9 @@ impl Gate {
     /// A finding the gate fails on when enforced: a new or changed field
     /// with a finding, or an unreviewed widening ([`SenseChange::failed`]).
     fn has_violations(&self) -> bool {
-        !self.violations.is_empty() || self.sense_changes.iter().any(SenseChange::failed)
+        !self.violations.is_empty()
+            || self.sense_changes.iter().any(SenseChange::failed)
+            || self.trace_changes.iter().any(TraceChange::failed)
     }
 
     /// The text report against `base_label`.
@@ -1683,7 +1894,7 @@ impl Gate {
             match (self.has_violations(), self.enforced) {
                 (false, _) => "; passed",
                 (true, true) =>
-                    "; FAILED: a new or changed prose field must be fully traced, and a widened lexicon entry needs a recorded review (docs/lexicon.md)",
+                    "; FAILED: a new or changed prose field must be fully traced, and a widened, new or extended lexicon entry needs a recorded review (docs/lexicon.md)",
                 (true, false) => "; warnings only (strict is false in corpus/lexicon-config.json)",
             }
         )];
@@ -1700,7 +1911,18 @@ impl Gate {
                 .map(|change| format!("{prefix}: lexicon: {}", change.error_line(base_label))),
         );
         lines.extend(
+            self.trace_changes
+                .iter()
+                .filter(|change| change.failed())
+                .map(|change| format!("{prefix}: lexicon: {}", change.error_line(base_label))),
+        );
+        lines.extend(
             self.sense_changes
+                .iter()
+                .map(|change| format!("review: lexicon: {}", change.review_line(base_label))),
+        );
+        lines.extend(
+            self.trace_changes
                 .iter()
                 .map(|change| format!("review: lexicon: {}", change.review_line(base_label))),
         );
@@ -1761,7 +1983,10 @@ pub fn revision_gate(checkout: &Path, loaded: &Loaded, revision: &str) -> Result
     let mut result = gate(&loaded.scans, &allowlist, &hashes, &config);
     let base_senses = Senses::new(&base);
     match Lexicon::load(tree.path(), &base, &base_senses) {
-        Ok(Some(lexicon)) => result.sense_changes = sense_changes(loaded, &lexicon, &hashes),
+        Ok(Some(lexicon)) => {
+            result.sense_changes = sense_changes(loaded, &lexicon, &hashes);
+            result.trace_changes = trace_changes(loaded, &lexicon, &hashes);
+        }
         Ok(None) => {}
         Err(error) => {
             result.sense_changes_skipped =

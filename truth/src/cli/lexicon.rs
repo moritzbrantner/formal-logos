@@ -287,6 +287,18 @@ fn base_gate(args: &Args, base: &str) -> Output {
             "marker": change.marker(),
             "failed": change.failed(),
         })).collect::<Vec<_>>(),
+        "trace_changes": gate.trace_changes.iter().map(|change| json!({
+            "id": change.id,
+            "lemma": change.lemma,
+            "path": change.path,
+            "what": change.what,
+            "fields": change.fields,
+            "unchanged": change.unchanged,
+            "examples": change.examples,
+            "recorded": change.recorded,
+            "marker": change.marker(),
+            "failed": change.failed(),
+        })).collect::<Vec<_>>(),
         "sense_changes_skipped": gate.sense_changes_skipped,
     });
     if !gate.failed() {

@@ -404,8 +404,23 @@ The other half refines the backlog bit by bit:
   - The derived-word rule (an inflection or noun lists its base word's
     senses) is a legitimate widening; it is counted and reviewed the same
     way.
-  - New entries are not counted here; their uses are judged by the review
-    of the entry (rules above).
+- **New entries and forms are counted.** A new entry or an added form
+  re-traces old prose just as silently (#2421 challenge: a new `timeless`
+  entry with ETERNAL_1 traced 61 legacy fields that mean *tenseless*; a new
+  ordinary `impersonal` traced 91 fields and settled an open question in
+  its gloss; the form `live` added to *life* traced 162 fields of the
+  adjective). For every entry new since the base (by id), every entry whose
+  lemma changed, and every form added to an existing entry, the gate counts
+  the fields in which a word newly traces to the entry: for a new entry or
+  lemma, every field that uses it; for added forms, every field with a word
+  the head resolves to the entry and the head without those forms does not.
+  It prints one `review: lexicon:` line with the count (how many unchanged
+  since the base) and up to five example fields with the word (JSON
+  `trace_changes`), and fails above the same threshold, with the same
+  `sense review: N unchanged fields` marker in the entry's `note`. Read
+  the uses before recording the count; narrow the entry or drop the form
+  where some uses mean something else. A backfill batch records the marker
+  per entry.
 - **Deliberate cleanup** takes records on root paths first
   (`truth frontier --reaching-root`) and the most frequent multi-sense
   terms first (`truth lexicon untraced`, `truth lexicon show WORD`). Never

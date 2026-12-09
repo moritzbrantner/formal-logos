@@ -530,13 +530,15 @@ fn the_lexicon_gate_fails_on_new_untraced_prose_only() {
     assert_eq!(passed["changed_fields"], 0);
     assert_eq!(passed["earlier_fields"], 1);
     assert_eq!(passed["scout"]["records"], 0);
-    // No lexicon entry changed its senses; the base lexicon loaded.
+    // No lexicon entry is new or changed its senses or forms; the base
+    // lexicon loaded.
     assert_eq!(
         (
             passed["sense_changes"].clone(),
+            passed["trace_changes"].clone(),
             passed["sense_changes_skipped"].clone()
         ),
-        (serde_json::json!([]), Value::Null)
+        (serde_json::json!([]), serde_json::json!([]), Value::Null)
     );
 
     let new = format!(r#"{{"id": "{ROOT}", "label": "ROOT", "paraphrase": "Fixture prose."}}"#);

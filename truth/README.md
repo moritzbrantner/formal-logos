@@ -246,9 +246,10 @@ rule): for each record with prose new, changed or removed since the base, one
 not) and a summary count, in JSON `scout`; it never changes the exit code. For each
 lexicon entry whose sense list changed since the base it prints a `review: lexicon:` line
 with the senses added and removed and the unlinked-sense findings that change alone clears
-and adds (JSON `sense_changes`); with `strict` set it fails when the change clears findings
-in more than 20 unchanged fields and the entry's `note` lacks the printed
-`sense review: N unchanged fields` marker. The library
+and adds (JSON `sense_changes`), and for each entry new since the base, renamed or given
+new forms a line with the fields in which a word newly traces to it (JSON
+`trace_changes`); with `strict` set it fails when either reaches more than 20 unchanged
+fields and the entry's `note` lacks the printed `sense review: N unchanged fields` marker. The library
 is `truth/src/lexicon/`.
 
 ## `definitions`

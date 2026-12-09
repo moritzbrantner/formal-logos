@@ -803,6 +803,130 @@ fn widening_a_shared_entry_reports_what_it_clears_and_fails_unreviewed() {
     assert!(!change.failed() && change.removed.len() == 2, "{change:?}");
 }
 
+/// The gate against the base captured by `base` and `base_lexicon`, with
+/// the entry review filled as [`revision_gate`] does.
+fn reviewed_gate(root: &Path, base: &BTreeMap<String, String>, base_lexicon: &Lexicon) -> Gate {
+    let loaded = load(root).unwrap().unwrap();
+    let mut gate = gate_now(root, base);
+    gate.sense_changes = sense_changes(&loaded, base_lexicon, base);
+    gate.trace_changes = trace_changes(&loaded, base_lexicon, base);
+    gate
+}
+
+#[test]
+fn a_new_entry_reports_the_legacy_fields_it_newly_traces_and_fails_unreviewed() {
+    let fx = fixture("newentry");
+    changed_scope(&fx.0, true);
+    // 22 legacy statements say "timeless", untraced at the base.
+    for n in 0..22 {
+        statement(&fx.0, &format!("t{n:02}"), "The cause is timeless.", &[D1]);
+    }
+    statement(&fx.0, "p", "The cause is prior.", &[D1]);
+    let base = base_hashes(&fx.0);
+    let base_lexicon = load(&fx.0).unwrap().unwrap().lexicon;
+    assert!(
+        reviewed_gate(&fx.0, &base, &base_lexicon)
+            .trace_changes
+            .is_empty()
+    );
+    // A new entry for it traces all 22 at once: reported and failed.
+    let timeless = |note: Option<&str>| {
+        let mut fields =
+            json!({"lemma": "timeless", "class": "ordinary", "gloss": "Without time."});
+        if let Some(note) = note {
+            fields["note"] = json!(note);
+        }
+        entry(&fx.0, 20, fields);
+    };
+    timeless(None);
+    let gate = reviewed_gate(&fx.0, &base, &base_lexicon);
+    let [change] = gate.trace_changes.as_slice() else {
+        panic!("{:?}", gate.trace_changes)
+    };
+    assert_eq!(
+        (change.what.as_str(), change.fields, change.unchanged),
+        ("new ordinary entry", 22, 22)
+    );
+    assert!(change.failed() && gate.failed() && gate.violations.is_empty());
+    let text = gate.format("BASE");
+    assert!(
+        text.contains("error: lexicon: corpus/lexicon/00000014-0000-4000-8000-000000000000.json: entry 'timeless' [00000014]: new ordinary entry; words newly trace to it in 22 prose fields unchanged since BASE (more than 20) with no recorded review")
+            && text.contains("review: lexicon: corpus/lexicon/00000014-0000-4000-8000-000000000000.json: entry 'timeless' [00000014]: new ordinary entry; words newly trace to it in 22 fields (22 unchanged since BASE); e.g. corpus/statements/t00.json: paraphrase ('timeless')"),
+        "{text}"
+    );
+    // The exact reviewed count in the note passes it.
+    timeless(Some("Fixture; sense review: 22 unchanged fields."));
+    assert!(!reviewed_gate(&fx.0, &base, &base_lexicon).failed());
+    // Prose this PR writes is not counted as unchanged.
+    timeless(None);
+    for n in 0..2 {
+        statement(
+            &fx.0,
+            &format!("t{n:02}"),
+            "The cause is timeless; prior.",
+            &[D1],
+        );
+    }
+    let small = reviewed_gate(&fx.0, &base, &base_lexicon);
+    assert_eq!(
+        (
+            small.trace_changes[0].fields,
+            small.trace_changes[0].unchanged
+        ),
+        (22, 20)
+    );
+    assert!(!small.failed(), "{}", small.format("BASE"));
+}
+
+#[test]
+fn an_added_form_reports_only_the_uses_it_newly_traces() {
+    let fx = fixture("newform");
+    changed_scope(&fx.0, true);
+    for n in 0..22 {
+        statement(&fx.0, &format!("e{n:02}"), "The cause is earlier.", &[D1]);
+    }
+    for n in 0..3 {
+        statement(&fx.0, &format!("p{n}"), "The cause is prior.", &[D1]);
+    }
+    let base = base_hashes(&fx.0);
+    let base_lexicon = load(&fx.0).unwrap().unwrap().lexicon;
+    // `prior` (entry 4) gains the form "earlier": the 22 fields that say it
+    // are counted, the three that say "prior" are not.
+    entry(
+        &fx.0,
+        4,
+        json!({"lemma": "prior", "class": "ordinary", "gloss": "Earlier in some order.", "forms": ["earlier"]}),
+    );
+    let gate = reviewed_gate(&fx.0, &base, &base_lexicon);
+    let [change] = gate.trace_changes.as_slice() else {
+        panic!("{:?}", gate.trace_changes)
+    };
+    assert_eq!(
+        (change.what.as_str(), change.fields, change.unchanged),
+        ("forms added: 'earlier'", 22, 22)
+    );
+    assert!(
+        change.examples[0].ends_with("('earlier')"),
+        "{:?}",
+        change.examples
+    );
+    assert!(gate.failed() && gate.sense_changes.is_empty());
+    entry(
+        &fx.0,
+        4,
+        json!({"lemma": "prior", "class": "ordinary", "gloss": "Earlier in some order.", "forms": ["earlier"], "note": "sense review: 22 unchanged fields"}),
+    );
+    assert!(!reviewed_gate(&fx.0, &base, &base_lexicon).failed());
+    // A form that newly traces nothing is reported with zero fields.
+    entry(
+        &fx.0,
+        4,
+        json!({"lemma": "prior", "class": "ordinary", "gloss": "Earlier in some order.", "forms": ["anterior"]}),
+    );
+    let none = reviewed_gate(&fx.0, &base, &base_lexicon);
+    assert_eq!((none.trace_changes[0].fields, none.failed()), (0, false));
+}
+
 fn record(root: &Path, kind: &str, id: &str, fields: Value) {
     let mut fields = fields.as_object().unwrap().clone();
     fields.insert("id".into(), json!(id));
