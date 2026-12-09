@@ -1,0 +1,51 @@
+{
+  "id": "368a365e-cc11-478b-b9f7-609145a5409a",
+  "label": "Definitional refutation audit: triage of rivals refuted by definition or under a displaced sense",
+  "date": "2026-12-09",
+  "statement_ids": [
+    "153a0d80-0907-5e20-9142-99d894ae8ea0",
+    "1cf63d19-c42c-5ef6-bb2d-c2418568d2f6",
+    "2aeed907-013b-5c13-8bfb-c66d25734bc8",
+    "37d59118-248d-4b53-adf9-fe4477e0bd46",
+    "38f44eff-5a6b-5e0d-a332-353af432ba1a",
+    "39a0738c-d20c-571e-9aa2-51635651b5b4",
+    "3e6a8e08-7bac-47f2-b67c-00471dcbcf69",
+    "46d0520b-a32a-51ec-a32e-cff46ea90ef0",
+    "4c9908ba-d2e6-455a-a3ea-0e0354ca2eed",
+    "51e4073d-ac0d-57f1-8bb7-53a604172b04",
+    "738828f3-26d8-5842-a520-1023534349e9",
+    "8983cc06-0d5b-4f78-94f7-e761488cbf6a",
+    "92ad4e06-5b99-529d-9501-5a86917dbfa4",
+    "97f5850f-62bc-5e43-a0c1-dd1033d08fc9",
+    "9f874f21-fed2-5f0e-804d-00a8ac5ee1c3",
+    "b0d59ee5-9360-4021-a6fc-96b1a5307a94",
+    "b43528e2-7188-56e9-941c-0d0cea7c03fb",
+    "bff72296-915a-543f-8903-182edf096dfc",
+    "cddd7a46-1279-5e14-b565-03c3bdb95def",
+    "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d",
+    "e24b5816-5255-5d3b-828c-48c2e4a183c3",
+    "e27489c3-7419-5123-8476-386633e62532",
+    "e5097538-f9b9-5f7e-9060-12a087ca0f65",
+    "eaa4c679-98a3-5e82-95ff-18bd1177ce74",
+    "f0391cf0-3b56-4c31-8b0c-1460054c5151",
+    "f3b1d362-7af3-566a-8a5d-83ef93831e13",
+    "f8d9387a-3e8d-5476-9efd-c3ecd77a700b",
+    "fd01a8b5-1b6b-5c08-a1e6-915528fa12cc"
+  ],
+  "kind": "reading",
+  "outcome": "succeeded",
+  "summary": "First run of `truth definitional-refutations` on main 04c5d8f8b (128 refutes/attacks relations with argument or statement subjects; 15 claim subjects not examined; analytic closure 1147 statements). Definition used: a refutes/attacks relation on a statement R is a definitional refutation when its subject is a verified, non-superseded argument whose effective premises (premise and commitment statements minus the unused ones of the strict unused-premises gate) all lie in the analytic closure, or a statement in that closure; the closure is the least set containing the conclusion of every such argument whose effective premises lie in it. A sense displacement is a refutation whose conclusion or effective premise states a sense declaration that R's record links but R's type neither states nor reaches (sense-inclusions candidates minus reached). Hits: 21 premise-free refutations, 0 with only analytic premises, 11 sense displacements (4 overlap), 28 hit relations on 27 rivals; after the fix below 10 sense displacements remain. Triage by class. (1) Genuine incoherence of the rival, or a rival stated as a logical principle and refuted as such; legitimate, no change: 9f874f21 naive temporal quantifier shift as a logical principle (b1fcbab5, two-time relay countermodel); 39a0738c denial of an excluded-middle instance, ∃ p, ¬(p ∨ ¬p) (0236e896, constructive: the denier holds ¬p and ¬¬p; withholding assent, the intuitionist rival, stays a separate unrefuted statement); f0391cf0 unrestricted characterization (432d9046: the empty description would have a satisfier; the record says it is not Meinong's view, and the nuclear restriction is encoded separately, 7b6ebee0); f8d9387a a necessary act strictly yields a contingent effect (8bd1f7cb: performed at every accessible world plus strict efficacy put the effect at every accessible world, against ContingentAt; scoped to the strict-efficacy reading, so a classical theist who denies strict efficacy is not targeted); fd01a8b5 and 92ad4e06, Ayer's 1946 and 1936 exclusion theses (00ceab1d, Church's 1949 trivialization; c93862da, triviality of the 1936 test), faithful to the stated criteria; 3e6a8e08 no valid inference in the supplied semantics (17a2c392, singleton identity sequent; the note limits it to that profile); 38f44eff global epistemic nihilism (f8e82f70, epistemic self-undermining, recorded as non-counting and not as falsity); b0d59ee5 weak definitional P2 (432d9046 retorsion: contrary sole-God descriptions defined by the same act clash; the note gives free stipulation as the mechanism's justification). (2) Sense mismatch, strawman encoding: 4c9908ba, a non-concrete cause of an actual concretum's esse (Platonic Forms or laws as causes of being). The record linked CONCRETE_AND_ABSTRACT_6 (HasEsseInRe) and its label called the cause not concrete in that sense, while its type states only BruteFoundationBoundary.Profile.concrete. Under CONCRETE_AND_ABSTRACT_6 plus the existence-to-act contract every existing cause is concrete, so the rival as labelled is not the Platonist's thesis, as the refuting argument c8e578e7 already says. Fixed under the definitions-audit rule for Profile.concrete (no CONCRETE_AND_ABSTRACT_6 link where the type does not reach HasEsseInRe; IDs unchanged): link dropped, relabelled 'not profile-concrete'; the same fix for its sibling rival 37d59118 (Platonism about priority). A Platonist's faithful sense is a criterion under which Forms are non-concrete (CONCRETE_AND_ABSTRACT_5 causal or CONCRETE_AND_ABSTRACT_7 spatiotemporal), never CONCRETE_AND_ABSTRACT_6; a route that needs CONCRETE_AND_ABSTRACT_6 uses the open calibration 2d9807a5. No Lean, Challenge, premise or relation change. e5097538, the dialetheic rival to non-contradiction for case predicates: encoded with Lean's classical negation, which a dialetheist reads paraconsistently; the record discloses this and counts the refutation (8a79f1f4) only relative to the F1 floor marking. Faithful sense: a content-level truth predicate with non-exclusive negation, as in TruthNontriviality.GlutModel, with non-contradiction as the explicit premise NegationRespected. Not fixed here. (3) Other: (3a) countermodels or formal facts against a parametric premise whose relation note already limits the attack to non-validity or sensitivity, no change: b43528e2 (312da820), 8983cc06 (7b6ebee0), cddd7a46 (7df72c8b), f3b1d362 (7793184b), 738828f3 (d8593cb5), 46d0520b (e5d55b84), eaa4c679 (statement fc556abf), d5a94eb1 (statement 29133b2b); (3b) 97f5850f, the per se series premise: the notes of d6369ed4 and 4a1c6436 say they challenge an attempted proof from local transmission and do not refute the premise, yet the attacks relation targets the premise; (3c) bff72296, global denial of absolute truth: 4124c437 is premise-free because its antecedents (expressiveness, disquotation, capture) sit inside its conclusion; the note marks it non-counting; its displacement is a co-link of the scope disambiguation; (3d) conditional refutations with open premises whose displacement is an over-link or a carrier, not a definitional defeat: 153a0d80 occasionalist rival (e3874506; the rival links the Second Way reading as a sense its type does not state; the argument names the bridge the occasionalist must deny), e27489c3 owner concreteness commitment (485ea590; free concrete parameter, the CONCRETE_AND_ABSTRACT_6 reading disclosed in the paraphrase), 2aeed907 and 1cf63d19 quasi-realism and the collapse premise (71e1c913, 731d4652; TRUTH_APT_3 minimalism is a commitment quasi-realists accept), e24b5816 (b8290011, Vocabulary carrier), 51e4073d (04c1d763, lane B, the immediate-only calibration is an openly stipulated stronger premise).",
+  "evidence": [
+    "978fc7b1-65dd-4e89-97bc-95fd08d84ab6",
+    "a7ecf1fe-a234-5de6-bb72-bf76309c5ea3"
+  ],
+  "blocker": "Follow-ups, not done here. (i) A faithful sibling of the dialetheic rival e5097538 over a truth predicate with non-exclusive negation, refuted only with NegationRespected (F1) as an explicit premise. (ii) 97f5850f: retarget the attacks of d6369ed4 and 4a1c6436 to the attempted derivation they test, or keep them with their scoped notes; a predicate change moves rival placement and needs the semantic challenge. (iii) The remaining Profile.concrete users that link CONCRETE_AND_ABSTRACT_6 without reaching HasEsseInRe, to check under the same rule: rivals ee1fc469, a68b219e, 93a5b216 and statements 6dd276f0, b3f44675, d2d7cf61, 0c1baf67, 17350d52, 03f548c1, e31b4d08, ad2b3ffc, 11958874; and the free concrete binders of 0e02cd69 and e27489c3 (an authored lean_parameters tag or an unlink). (iv) Over-link of 153a0d80 for the senses triage (class f). (v) A record-level check the detector cannot make: a rival whose record links a defined sense under which its own type would be analytically false, with no refuter that states that sense (the BEING_1 shape of #2405 P2-c). It needs a Lean exporter that instantiates authored parameter tags with their sense declarations and tries the negation with a bounded tactic. Reopen a class 1 verdict if the rival's proponents are shown to hold a different, consistent reading.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "date": "2026-12-09"
+    }
+  ]
+}
