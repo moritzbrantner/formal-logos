@@ -274,25 +274,6 @@
  },
  {
   "kind": "argument",
-  "id": "f4f8458e-0bec-56bf-aa3f-c2c6082769da",
-  "legacy_id": "ACT-SIMPLY-PRIOR-FROM-SUBSTANCE-PRIORITY",
-  "label": "Act is SIMPLY_PRIOR_1 to POTENCY_1: whatever is in POTENCY_1 in a respect…, from substance priority",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "2f615646-8cbe-5714-a384-20018efecf2a",
-  "legacy_id": "PRIOR-SENSE-FORK-ACT-SIMPLY-PRIOR",
-  "label": "Act is SIMPLY_PRIOR_1 to POTENCY_1…, from Every use of 'prior' on the route to act's… and 3 more",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "6394aa4b-1683-5ecc-8e86-2d2dd0c175ad",
   "legacy_id": "ARIST-PHYS-198B-199A-NATURAL-TELEOLOGY",
   "label": "Acting for an end is present among…, from Natural things come to be in the same way… and 2 more",
@@ -3008,29 +2989,9 @@
  },
  {
   "kind": "argument",
-  "id": "b4d4c636-e31a-5571-889b-3bb9673f29fa",
-  "legacy_id": "ACT-PRIOR-FROM-MOTION-FACTS",
-  "label": "Formal fact: 'every POTENCY_1 is being actualized', 'whatever is moved has a…, from MOTION_1 facts",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "c4427e08-df8b-5a07-b7f0-36dfa6a52365",
   "legacy_id": "QUARTA-VIA-ORDER-READINGS-DO-NOT-YIELD-FIRST-BEING",
   "label": "Formal fact: a homogeneous scale of being, an order…, via order readings do not yield first being",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "f8cd50e1-26cd-5e79-981e-f7c176b67c19",
-  "legacy_id": "ACT-PRIOR-FROM-INCORRUPTIBLE-FACTS",
-  "label": "Formal fact: if every POTENCY_1 is of the contradictory, a being that…, from incorruptible facts",
   "flags": [
    "from-legacy-id",
    "truncated"
@@ -4614,16 +4575,6 @@
   "label": "Nothing is prior to itself, from nonmutual dependence",
   "flags": [
    "from-legacy-id"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "5d8b78ad-55da-5018-bb55-d4a9e59a4e44",
-  "legacy_id": "NOT-ACT-AND-POTENCY-FROM-SCOTIST-REFUTATION",
-  "label": "Nothing is simultaneously in act and in POTENCY_1 in the same respect…, from scotist refutation",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
   ]
  },
  {
@@ -6945,16 +6896,6 @@
   "legacy_id": "WITHHOLDING-IMPLIES-NOT-UNIVERSAL-ASSERTION",
   "label": "The supplied stage-indexed assertion policy does…, from Intuitionism: excluded middle is not a law…",
   "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "2212f5d4-450a-58af-ab5e-f01e661eb116",
-  "legacy_id": "ACT-NOT-PRIOR-IN-TIME-FROM-TEMPORALLY-FIRST-POTENCY",
-  "label": "The temporal branch fails: it is not the case that whatever is in…, from temporally first POTENCY_1",
-  "flags": [
-   "from-legacy-id",
    "truncated"
   ]
  },
@@ -46851,15 +46792,6 @@
  },
  {
   "kind": "inference",
-  "id": "07ca14c4-d71e-5cb5-bb5f-e7a979fa4a52",
-  "legacy_id": "INF-ACT-PRIOR-FROM-MOTION-FACTS",
-  "label": "Formal fact: 'every POTENCY_1 is being actualized', 'whatever is…, by Entailment-and-countermodel",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
   "id": "2805b77e-9081-53e2-83e0-9c81c604111f",
   "legacy_id": "INF-AQUINAS-ST-I-Q2-A3-BEING-IN-ACT-READING-FACTS",
   "label": "Formal fact: 'whatever is moved has a mover' together with 'every…, by Entailment-and-countermodel",
@@ -46878,27 +46810,9 @@
  },
  {
   "kind": "inference",
-  "id": "49f1e2ea-1403-556e-a785-911617597943",
-  "legacy_id": "INF-ACT-PRIOR-FROM-INCORRUPTIBLE-FACTS",
-  "label": "Formal fact: if every POTENCY_1 is of the contradictory, a being…, by Entailment-and-countermodel",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
   "id": "85bcb077-abdb-5ab7-af37-e65cbb2fcda8",
   "legacy_id": "INF-AQUINAS-ST-I-Q2-A3-STRONG-READING-YIELDS-UNMOVED-MOVER",
   "label": "Formal fact: in every model, the prima via premises on the strong per…, by Universal-instantiation",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "d4dc7cfd-d4bd-5323-816e-8dee8ad12dc3",
-  "legacy_id": "INF-ACT-POTENCY-PREMISES-INDEPENDENT",
-  "label": "Formal fact: none of the eight act/POTENCY_1 premises shared by the root routes…, by Countermodel",
   "flags": [
    "truncated"
   ]
@@ -46926,15 +46840,6 @@
   "id": "ad6fe113-be8a-5193-9e7d-a7ac71ec7d93",
   "legacy_id": "INF-AQUINAS-ST-I-Q2-A3-IRRELEVANT-RESPECT-OBJECTION-EXPOSES-WEAK-GAP",
   "label": "Formal fact: some model satisfies the weaker-reading premises and the…, by Model-construction",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "9b5ed1f2-1fbc-5c50-a427-847d8844e4d5",
-  "legacy_id": "INF-ACT-POTENCY-DEFINITIONAL-ANALYSES-CONSERVATIVE",
-  "label": "Formal fact: the Metaphysics IX.6 analysis of POTENCY_1 as unactualized…, by Entailment-and-witness",
   "flags": [
    "truncated"
   ]
@@ -49168,24 +49073,6 @@
  },
  {
   "kind": "inference",
-  "id": "014db536-c320-5c7e-be2e-491f85d1370d",
-  "legacy_id": "INF-BRIDGE-ARIST-POTENCY-ANALYSIS-NON-SIMULTANEITY",
-  "label": "Nothing is simultaneously in act and in POTENCY_1 in the same…, by Biconditional-elimination",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "59b2b5fc-cf3e-5967-9b32-e26d60e2498e",
-  "legacy_id": "INF-NOT-ACT-AND-POTENCY-FROM-SCOTIST-REFUTATION",
-  "label": "Nothing is simultaneously in act and in POTENCY_1 in the same…, by Constructive quantifier…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
   "id": "7c790774-e302-518b-a801-b3f7820a8db6",
   "legacy_id": "INF-CAUSE-SENSE-FORK-NO-SELF-EFFICIENT-CAUSE",
   "label": "Nothing is the efficient cause of itself, in any respect, by Proof by cases over the…",
@@ -49715,15 +49602,6 @@
   "id": "76bbd289-9461-5f23-ae9f-f23abf3dd472",
   "legacy_id": "INF-SUCCESSION-POTENCY-CONTROLS",
   "label": "One being living at two ordered times with different life-states, by Explicit finite…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "aed7e1f5-71d8-52f7-838f-e425a985e6f7",
-  "legacy_id": "INF-LIFE-BOUNDARY-POTENCY-CONTROLS",
-  "label": "One being with no POTENCY_1 whose life begins: without the q.10 a.1 premise…, by Explicit finite…",
   "flags": [
    "truncated"
   ]
@@ -52410,15 +52288,6 @@
   "id": "d99a0065-a2b4-5fd5-9f9f-74afb6452f7a",
   "legacy_id": "INF-WITHHOLDING-IMPLIES-NOT-UNIVERSAL-ASSERTION",
   "label": "The supplied stage-indexed assertion policy does not assert every…, by Constructive-proof",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "inference",
-  "id": "67e03a7b-86d1-5f14-9c6c-73f8807437a6",
-  "legacy_id": "INF-ACT-NOT-PRIOR-IN-TIME-FROM-TEMPORALLY-FIRST-POTENCY",
-  "label": "The temporal branch fails: it is not the case that whatever is in POTENCY_1 in a…, by Reductio",
   "flags": [
    "truncated"
   ]
@@ -61319,15 +61188,6 @@
  },
  {
   "kind": "statement",
-  "id": "b93d51ba-1b2a-5bc2-bc72-4b9497a14c2a",
-  "legacy_id": "STMT-POTENCY-CAN-BE-INACTIVE",
-  "label": "A potential can be inactive: in some situation some being is in POTENCY_1 in a respect without…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "dad0a85f-90ce-56de-88cb-1001168772b8",
   "legacy_id": "STMT-UNBOUNDED-ADDITIVE-POTENTIAL-REQUIRES-ACTUAL-INFINITE-BODY",
   "label": "A potential infinity by addition that could exceed every determinate magnitude would require an…",
@@ -62037,16 +61897,6 @@
   "legacy_id": "STMT-NO-INTERMEDIATE-ACROSS-THREE-MOTION-KINDS",
   "label": "Across locomotion, alteration, and quantitative change, nothing lies between the moved subject and…",
   "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "197ac723-487c-5fa2-8800-4b441d322014",
-  "legacy_id": "STMT-ACT-PRIOR-TO-POTENCY-IN-ROUTE-SENSE",
-  "label": "Act is prior to POTENCY_1 in the route's sense of 'prior': whatever is in POTENCY_1 in a respect is…",
-  "flags": [
-   "ids-replaced",
    "truncated"
   ]
  },
@@ -63251,15 +63101,6 @@
  },
  {
   "kind": "statement",
-  "id": "c19f0770-7898-5103-aa30-c626a245cd5c",
-  "legacy_id": "STMT-TIME-SLICED-POTENTIAL-MOTION",
-  "label": "At each supplied time, the existing canonical MovedOnlyAsInPotencyReading holds: whatever is being…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "1692ce06-db84-55ad-9d5a-743c35d427c0",
   "legacy_id": "STMT-TIME-SLICED-ACTUAL-MOVER",
   "label": "At each supplied time, the existing canonical MovesOnlyAsInActReading holds: a mover is actual in…",
@@ -63272,15 +63113,6 @@
   "id": "1a437bde-9abf-5d67-b2bc-8efa49ea0faf",
   "legacy_id": "STMT-TIME-SLICED-LOCATED-MOTION",
   "label": "At each supplied time, the existing canonical MovingIsInTheMovedReading holds for that time slice…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "2c4677e4-0de2-50aa-81b5-5ec9a9d2a2ed",
-  "legacy_id": "STMT-TIME-SLICED-NOT-ACT-AND-POTENCY",
-  "label": "At each supplied time, the existing canonical NotActAndPotencyInSameRespectReading holds: no being…",
   "flags": [
    "truncated"
   ]
@@ -68825,15 +68657,6 @@
  },
  {
   "kind": "statement",
-  "id": "019890ac-08aa-55a8-929d-364cbb33fbcc",
-  "legacy_id": "STMT-ACT-PRIOR-FROM-MOTION-FACTS",
-  "label": "Formal fact: 'every POTENCY_1 is being actualized', 'whatever is moved has a mover', 'every mover…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "9af41802-c3f7-56b2-8e9c-9c2d38f6ef57",
   "legacy_id": "STMT-BEING-IN-ACT-READING-FACTS",
   "label": "Formal fact: 'whatever is moved has a mover' together with 'every mover is in act in the respect'…",
@@ -68852,27 +68675,9 @@
  },
  {
   "kind": "statement",
-  "id": "2484a5b8-9b16-52b1-bbf0-bd066ccf819f",
-  "legacy_id": "STMT-ACT-PRIOR-FROM-INCORRUPTIBLE-FACTS",
-  "label": "Formal fact: if every POTENCY_1 is of the contradictory, a being that cannot fail to be in any…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "60208c6f-0c79-52e4-b23f-3c087c6fe8ee",
   "legacy_id": "STMT-STRONG-PER-SE-READING-YIELDS-UNRESTRICTED-UNMOVED-MOVER",
   "label": "Formal fact: in every model, the prima via premises on the strong per se reading yield a first…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "91eda620-11a1-5e33-87db-6419631b2ca3",
-  "legacy_id": "STMT-ACT-POTENCY-PREMISES-INDEPENDENT",
-  "label": "Formal fact: none of the eight act/POTENCY_1 premises shared by the root routes follows from the…",
   "flags": [
    "truncated"
   ]
@@ -68900,15 +68705,6 @@
   "id": "e67d10ca-f5d8-529b-83e0-25e985a175dc",
   "legacy_id": "STMT-IRRELEVANT-RESPECT-OBJECTION-EXPOSES-WEAK-READING-GAP",
   "label": "Formal fact: some model satisfies the weaker-reading premises and the irrelevant-respect objection…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "88a06a9b-2e9c-59ab-9f7b-608749ead5d7",
-  "legacy_id": "STMT-ACT-POTENCY-DEFINITIONAL-ANALYSES-CONSERVATIVE",
-  "label": "Formal fact: the Metaphysics IX.6 analysis of POTENCY_1 as unactualized ability entails that…",
   "flags": [
    "truncated"
   ]
@@ -73917,15 +73713,6 @@
  },
  {
   "kind": "statement",
-  "id": "c6d6379b-6a9b-55b5-a701-3df289dfcca4",
-  "legacy_id": "STMT-NOTHING-IN-ACT-AND-POTENCY-IN-SAME-RESPECT",
-  "label": "Nothing is simultaneously in act and in POTENCY_1 in the same respect, though it may be so in…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "418bfdb2-94ba-5a25-8b96-7d18d18787b4",
   "legacy_id": "STMT-OBSERVED-CHANCE-DISTRIBUTION-REVERSES-PREDECESSOR",
   "label": "Nothing spontaneous is observed in the heavens, while chance events are observed among terrestrial…",
@@ -74546,15 +74333,6 @@
   "id": "2c886717-4771-5ecd-be8a-65edfd05ddc3",
   "legacy_id": "STMT-ROOT-ESSENCE-IDENTITY",
   "label": "One and the same n is an actual concrete root of the selected grounds relation at w, exists at…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "5a845af0-90a5-575b-ae8b-f68a9c5089a6",
-  "legacy_id": "STMT-LIFE-BOUNDARY-POTENCY-CONTROLS",
-  "label": "One being with no POTENCY_1 whose life begins: without the q.10 a.1 premise the conclusion fails…",
   "flags": [
    "truncated"
   ]
@@ -75928,15 +75706,6 @@
  },
  {
   "kind": "statement",
-  "id": "d818ee13-0133-52c4-aeeb-07661e62d9cf",
-  "legacy_id": "STMT-ACT-PRIOR-TO-POTENCY-IN-TIME",
-  "label": "Rival temporal reading: whatever is in POTENCY_1 in a respect has some being in act in that respect…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "55426224-4a19-50e6-8548-7a6e49f4c946",
   "legacy_id": "STMT-PERPETUAL-SUCCESSION-OF-CONTINGENTS",
   "label": "Rival to collective possibility: every being can not-be, yet it is not possible that nothing is…",
@@ -76654,15 +76423,6 @@
   "id": "136a4bac-7559-56fa-9ce8-dfdbdd3796d6",
   "legacy_id": "STMT-BEARER-OUTCOME-COVERAGE",
   "label": "Some bearer of some occurring thought has one of four outcome forms: its support ancestry is…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "42008b33-62b5-564b-875b-ff91957ddd46",
-  "legacy_id": "STMT-TEMPORALLY-FIRST-BEING-IN-POTENCY",
-  "label": "Some being before which nothing is in time is in POTENCY_1 in some respect, as in the Night or…",
   "flags": [
    "truncated"
   ]
@@ -80127,15 +79887,6 @@
  },
  {
   "kind": "statement",
-  "id": "f3d343f1-581f-5426-a810-138ad6774f42",
-  "legacy_id": "STMT-ACT-NOT-PRIOR-TO-POTENCY-IN-TIME",
-  "label": "The temporal branch fails: it is not the case that whatever is in POTENCY_1 in a respect has some…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "statement",
   "id": "46fc2c95-aa23-5f22-b915-f4667230c8e6",
   "legacy_id": "STMT-TEMPORAL-PROOF-COVERS-NONCONTINUOUS-TERMINI",
   "label": "The temporal proof that completed change was preceded by changing applies even when the termini…",
@@ -82567,15 +82318,6 @@
   "label": "Whatever is being moved in some respect changes, in the general sense of CHANGE_2",
   "flags": [
    "ids-replaced"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "d1258afa-b9f2-56e8-8ed0-7ae3512ac9d8",
-  "legacy_id": "STMT-ACT-PRIOR-TO-POTENCY-IN-SUBSTANCE",
-  "label": "Whatever is in POTENCY_1 in any respect has some being in act in that respect that is prior to it…",
-  "flags": [
-   "truncated"
   ]
  },
  {

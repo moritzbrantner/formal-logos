@@ -1,13 +1,17 @@
 {
   "id": "88a06a9b-2e9c-59ab-9f7b-608749ead5d7",
-  "label": "Formal fact: the Metaphysics IX.6 analysis of POTENCY_1 as unactualized ability entails that…",
+  "label": "Formal fact: the Metaphysics IX.6 analysis of POTENCY_2 as unactualized ability entails that…",
   "legacy_id": "STMT-ACT-POTENCY-DEFINITIONAL-ANALYSES-CONSERVATIVE",
   "paraphrase": "Formal fact: the Metaphysics IX.6 analysis of potency as unactualized ability entails that nothing is in act and in potency in the same respect, and the Physics III.1 analysis of being moved as actualization of a potency entails that nothing is moved except as in potency; and each premise in turn guarantees that some ability or actualization predicate satisfies the analysis, so neither analysis is stronger than the premise it makes analytic.",
   "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.ActPotencyDefinitionalAnalysesConservative",
   "definition_ids": [
     "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "00ab0133-e353-5a2e-a231-b24a5c85107a",
     "04cbb76b-147d-5738-9897-0472fa0e0513",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43"
+  ],
+  "disambiguation_ids": [
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }
