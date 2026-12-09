@@ -96,6 +96,255 @@ pub struct Data {
     pub contexts: BTreeMap<String, String>,
     pub inclusions: BTreeMap<String, Inclusion>,
     pub records: BTreeMap<String, RecordReach>,
+    /// The fillings of every `neutral_parameters` marker (#2380), keyed by
+    /// [`neutral_key`]. Absent before schema 4.
+    pub neutral: BTreeMap<String, NeutralFillings>,
+}
+
+/// One filling of a marked binder in a result theorem's type (#2380).
+#[derive(Clone, Debug, Default, PartialEq, serde::Deserialize, serde::Serialize)]
+pub struct Filling {
+    pub theorem: String,
+    /// The filler as Lean prints it; absent for a partial filling.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub filler: Option<String>,
+    /// The filler is a binder of the theorem itself.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub variable: bool,
+    /// The declaration is applied to too few arguments, or occurs unapplied:
+    /// the filler is not visible.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub partial: bool,
+    /// The sense declarations of the marker's term the filler reaches.
+    #[serde(default)]
+    pub reaches: Vec<String>,
+}
+
+/// The fillings of one `neutral_parameters` marker (#2380): what the
+/// used-sense rule needs to decide whether the marker counts.
+#[derive(Clone, Debug, Default, PartialEq, serde::Deserialize, serde::Serialize)]
+pub struct NeutralFillings {
+    pub term: String,
+    pub declaration: String,
+    pub parameter: String,
+    /// The sense declarations of the term the reaches were filtered by
+    /// (attested: a changed sense set leaves the entry unused).
+    pub senses: Vec<String>,
+    /// The result theorems scanned: those whose argument lists a statement
+    /// with the declaration (attested like `candidates`).
+    pub theorems: Vec<String>,
+    /// Those of `senses` the declaration's own type reaches.
+    pub own: Vec<String>,
+    pub fillings: Vec<Filling>,
+    /// Why the fillings could not be read (unknown declaration or theorem,
+    /// no such binder).
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub blocked: Option<String>,
+    /// The declaration, the theorems and the definitions read.
+    pub unfolded: Vec<String>,
+}
+
+/// The key of a marker's entry in the generated file.
+pub fn neutral_key(term: &str, declaration: &str, parameter: &str) -> String {
+    format!("{declaration} {parameter} {term}")
+}
+
+/// What the current corpus asks of a marker's entry: the term's sense
+/// declarations and the result theorems that bind the declaration.
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct MarkerInput {
+    pub senses: Vec<String>,
+    pub theorems: Vec<String>,
+}
+
+/// `(term, declaration, parameter)` of a `neutral_parameters` marker.
+pub type MarkerKey = (String, String, String);
+
+/// Every `neutral_parameters` marker of the corpus with its [`MarkerInput`]:
+/// the sense declarations of the marker's term (retired senses included, so
+/// that a retirement leaves the entry valid; only more senses can fail a
+/// filling) and the theorems of the results whose argument lists, as
+/// conclusion, premise or commitment, a statement whose `lean_declaration`
+/// is the marked declaration: the theorems bind-check binds such a
+/// statement in. Malformed markers (which `truth check` rejects) are skipped.
+pub fn marker_inputs(
+    disambiguations: &[&Entry],
+    statements: &[&Entry],
+    arguments: &[&Entry],
+    results: &[&Entry],
+) -> BTreeMap<MarkerKey, MarkerInput> {
+    let text = |entry: &Entry, key: &str| -> String {
+        entry
+            .fields
+            .get(key)
+            .and_then(Value::as_str)
+            .unwrap_or_default()
+            .to_owned()
+    };
+    let mut term_senses: HashMap<String, BTreeSet<String>> = HashMap::new();
+    let mut markers: BTreeSet<MarkerKey> = BTreeSet::new();
+    for disambiguation in disambiguations {
+        let term = text(disambiguation, "term_label");
+        term_senses.entry(term.clone()).or_default().extend(
+            senses(disambiguation)
+                .filter_map(declaration)
+                .map(str::to_owned),
+        );
+        for marker in disambiguation
+            .fields
+            .get("neutral_parameters")
+            .and_then(Value::as_array)
+            .into_iter()
+            .flatten()
+        {
+            let field = |key| marker.get(key).and_then(Value::as_str);
+            if let (Some(decl), Some(parameter)) = (field("declaration"), field("parameter")) {
+                markers.insert((term.clone(), decl.to_owned(), parameter.to_owned()));
+            }
+        }
+    }
+    if markers.is_empty() {
+        return BTreeMap::new();
+    }
+    let marked: HashSet<&str> = markers.iter().map(|(_, decl, _)| decl.as_str()).collect();
+    let mut statement_declaration: HashMap<String, String> = HashMap::new();
+    for statement in statements {
+        let decl = text(statement, "lean_declaration");
+        if marked.contains(decl.as_str()) {
+            statement_declaration.insert(text(statement, "id"), decl);
+        }
+    }
+    let mut argument_declarations: HashMap<String, BTreeSet<String>> = HashMap::new();
+    for argument in arguments {
+        let ids = argument
+            .fields
+            .get("conclusion_statement_id")
+            .into_iter()
+            .chain(
+                ["premise_statement_ids", "commitment_statement_ids"]
+                    .iter()
+                    .filter_map(|key| argument.fields.get(*key).and_then(Value::as_array))
+                    .flatten(),
+            )
+            .filter_map(Value::as_str);
+        for id in ids {
+            if let Some(decl) = statement_declaration.get(id) {
+                argument_declarations
+                    .entry(text(argument, "id"))
+                    .or_default()
+                    .insert(decl.clone());
+            }
+        }
+    }
+    let mut theorems: HashMap<String, BTreeSet<String>> = HashMap::new();
+    for result in results {
+        let theorem = text(result, "theorem");
+        if theorem.is_empty() {
+            continue;
+        }
+        for decl in argument_declarations
+            .get(&text(result, "argument_id"))
+            .into_iter()
+            .flatten()
+        {
+            theorems
+                .entry(decl.clone())
+                .or_default()
+                .insert(theorem.clone());
+        }
+    }
+    markers
+        .into_iter()
+        .map(|key| {
+            let input = MarkerInput {
+                senses: term_senses
+                    .get(&key.0)
+                    .into_iter()
+                    .flatten()
+                    .cloned()
+                    .collect(),
+                theorems: theorems
+                    .get(&key.1)
+                    .into_iter()
+                    .flatten()
+                    .cloned()
+                    .collect(),
+            };
+            (key, input)
+        })
+        .collect()
+}
+
+/// Whether a marker counts for the used-sense rule (#2380): `Ok` only when
+/// its fresh entry was exported for the current sense set and result
+/// theorems, at least one result binds the declaration, and every filling is a theorem variable or reaches no sense
+/// declaration of the term that the declaration's own type does not reach.
+/// `Err` says why the binder stays open (the link stays used).
+pub fn judge(
+    entry: Option<&NeutralFillings>,
+    stale: bool,
+    current: &MarkerInput,
+) -> Result<(), String> {
+    let Some(entry) = entry else {
+        return Err(format!(
+            "no fillings recorded in {FILE} (run `{REGENERATE}`)"
+        ));
+    };
+    if stale {
+        return Err(format!("its entry in {FILE} is stale (run `{REGENERATE}`)"));
+    }
+    if entry.theorems != current.theorems {
+        return Err(format!(
+            "the results binding {} changed since {FILE} was written (run `{REGENERATE}`)",
+            entry.declaration
+        ));
+    }
+    if entry.senses != current.senses {
+        return Err(format!(
+            "the sense declarations of {} changed since {FILE} was written (run `{REGENERATE}`)",
+            entry.term
+        ));
+    }
+    // No bound result: no filling shows the marker holds, and a statement
+    // with the declaration may still sit in an argument without a verified
+    // result, so the marker does not count (the conservative fallback).
+    if entry.theorems.is_empty() {
+        return Err(format!(
+            "no result binds {}, so no filling shows the binder is neutral",
+            entry.declaration
+        ));
+    }
+    if let Some(reason) = &entry.blocked {
+        return Err(format!("its fillings could not be read: {reason}"));
+    }
+    let own: HashSet<&str> = entry.own.iter().map(String::as_str).collect();
+    for filling in &entry.fillings {
+        if filling.partial {
+            return Err(format!(
+                "{} applies {} without a visible {} (partial application)",
+                filling.theorem, entry.declaration, entry.parameter
+            ));
+        }
+        if filling.variable {
+            continue;
+        }
+        let beyond: Vec<&str> = filling
+            .reaches
+            .iter()
+            .map(String::as_str)
+            .filter(|sense| !own.contains(sense))
+            .collect();
+        if !beyond.is_empty() {
+            return Err(format!(
+                "{} fills {} with `{}`, which reaches {} beyond the declaration's own type",
+                filling.theorem,
+                entry.parameter,
+                filling.filler.as_deref().unwrap_or_default(),
+                beyond.join(", ")
+            ));
+        }
+    }
+    Ok(())
 }
 
 fn senses(disambiguation: &Entry) -> impl Iterator<Item = &Value> {
@@ -221,13 +470,32 @@ pub(crate) fn candidate_records<'a>(
 }
 
 /// The exporter input.
-pub fn tool_input(disambiguations: &[&Entry], statements: &[&Entry]) -> String {
+pub fn tool_input(
+    disambiguations: &[&Entry],
+    statements: &[&Entry],
+    arguments: &[&Entry],
+    results: &[&Entry],
+) -> String {
     let records: Vec<&str> = candidate_records(disambiguations, statements)
         .into_keys()
         .collect();
+    // One entry per marked binder: the theorems depend on the declaration
+    // only; [`build`] filters the reaches by each marker's term.
+    let neutral: BTreeMap<(String, String), Vec<String>> =
+        marker_inputs(disambiguations, statements, arguments, results)
+            .into_iter()
+            .map(|((_, decl, parameter), input)| ((decl, parameter), input.theorems))
+            .collect();
+    let neutral: Vec<Value> = neutral
+        .into_iter()
+        .map(|((declaration, parameter), theorems)| {
+            json!({"declaration": declaration, "parameter": parameter, "theorems": theorems})
+        })
+        .collect();
     json!({"root_module": ROOT_MODULE,
            "sense_constants": sense_constants(disambiguations.iter().copied()),
-           "records": records})
+           "records": records,
+           "neutral": neutral})
     .to_string()
 }
 
@@ -370,6 +638,8 @@ pub fn build(
     root: &Path,
     disambiguations: &[&Entry],
     statements: &[&Entry],
+    arguments: &[&Entry],
+    results: &[&Entry],
     described: &[Value],
 ) -> Result<Data, String> {
     let mut partners: BTreeMap<&str, BTreeSet<&str>> = BTreeMap::new();
@@ -484,6 +754,10 @@ pub fn build(
         );
     }
     data.records = records;
+    data.neutral = neutral_fillings(
+        &marker_inputs(disambiguations, statements, arguments, results),
+        described,
+    );
     let used: BTreeSet<String> = data
         .inclusions
         .values()
@@ -492,6 +766,11 @@ pub fn build(
             data.records
                 .values()
                 .flat_map(|record| record.unfolded.iter().cloned()),
+        )
+        .chain(
+            data.neutral
+                .values()
+                .flat_map(|entry| entry.unfolded.iter().cloned()),
         )
         .collect();
     for name in used {
@@ -520,6 +799,95 @@ pub fn build(
     Ok(data)
 }
 
+/// The [`NeutralFillings`] of every marker from the exporter's
+/// `neutral_declaration` items, reaches filtered to the marker's term.
+fn neutral_fillings(
+    markers: &BTreeMap<MarkerKey, MarkerInput>,
+    described: &[Value],
+) -> BTreeMap<String, NeutralFillings> {
+    let items: HashMap<(&str, &str), &Value> = described
+        .iter()
+        .filter_map(|item| {
+            Some((
+                (
+                    item.get("neutral_declaration")?.as_str()?,
+                    item.get("parameter")?.as_str()?,
+                ),
+                item,
+            ))
+        })
+        .collect();
+    let mut out = BTreeMap::new();
+    for ((term, decl, parameter), input) in markers {
+        let Some(item) = items.get(&(decl.as_str(), parameter.as_str())) else {
+            continue;
+        };
+        let senses: HashSet<&str> = input.senses.iter().map(String::as_str).collect();
+        let of_term = |value: &Value, key: &str| -> Vec<String> {
+            strings(value, key)
+                .into_iter()
+                .filter(|sense| senses.contains(sense.as_str()))
+                .collect()
+        };
+        let mut blocked = item
+            .get("blocked")
+            .and_then(Value::as_str)
+            .map(str::to_owned);
+        let mut fillings = Vec::new();
+        for theorem in item
+            .get("theorems")
+            .and_then(Value::as_array)
+            .into_iter()
+            .flatten()
+        {
+            let name = theorem
+                .get("theorem")
+                .and_then(Value::as_str)
+                .unwrap_or_default();
+            if theorem.get("found") != Some(&Value::Bool(true)) {
+                blocked.get_or_insert_with(|| format!("unknown theorem {name}"));
+                continue;
+            }
+            for filling in theorem
+                .get("fillings")
+                .and_then(Value::as_array)
+                .into_iter()
+                .flatten()
+            {
+                let flag = |key: &str| filling.get(key) == Some(&Value::Bool(true));
+                let found = Filling {
+                    theorem: name.to_owned(),
+                    filler: filling
+                        .get("filler")
+                        .and_then(Value::as_str)
+                        .map(str::to_owned),
+                    variable: flag("variable"),
+                    partial: flag("partial"),
+                    reaches: of_term(filling, "reaches"),
+                };
+                if !fillings.contains(&found) {
+                    fillings.push(found);
+                }
+            }
+        }
+        out.insert(
+            neutral_key(term, decl, parameter),
+            NeutralFillings {
+                term: term.clone(),
+                declaration: decl.clone(),
+                parameter: parameter.clone(),
+                senses: input.senses.clone(),
+                theorems: input.theorems.clone(),
+                own: of_term(item, "own"),
+                fillings,
+                blocked,
+                unfolded: strings(item, "unfolded"),
+            },
+        );
+    }
+    out
+}
+
 fn section<T>(
     out: &mut String,
     key: &str,
@@ -541,7 +909,7 @@ fn section<T>(
 /// The file as `--write` writes it: one line per entry, sorted.
 pub fn render(data: &Data) -> String {
     let mut out = format!(
-        "{{\n  \"schema_version\": 3,\n  \"note\": \"Generated by `truth senses inclusions --write` from {TOOL} after `lake build`; do not edit (docs/corpus-model.md, Definitional inclusion between senses).\",\n  \"inputs\": {},\n",
+        "{{\n  \"schema_version\": 4,\n  \"note\": \"Generated by `truth senses inclusions --write` from {TOOL} after `lake build`; do not edit (docs/corpus-model.md, Definitional inclusion between senses).\",\n  \"inputs\": {},\n",
         json!(data.inputs)
     );
     section(
@@ -552,6 +920,7 @@ pub fn render(data: &Data) -> String {
         false,
     );
     section(&mut out, "records", &data.records, |r| json!(r), false);
+    section(&mut out, "neutral", &data.neutral, |n| json!(n), false);
     section(
         &mut out,
         "spans",
@@ -608,6 +977,19 @@ pub fn parse(source: &str) -> Result<Data, String> {
             serde::Deserialize::deserialize(entry)
                 .map_err(|error| format!("{FILE}: {name}: {error}"))?,
         );
+    }
+    // Schema 4 (#2380); older files have no fillings, so no marker counts.
+    if let Some(neutral) = value.get("neutral") {
+        let neutral = neutral
+            .as_object()
+            .ok_or_else(|| format!("{FILE}: neutral must be an object"))?;
+        for (name, entry) in neutral {
+            data.neutral.insert(
+                name.clone(),
+                serde::Deserialize::deserialize(entry)
+                    .map_err(|error| format!("{FILE}: {name}: {error}"))?,
+            );
+        }
     }
     for (name, entry) in object("spans")? {
         let text = |key: &str| {
@@ -689,6 +1071,8 @@ pub struct Loaded {
     pub declarations: HashMap<String, String>,
     /// Statement declaration -> its fresh reach.
     pub records: HashMap<String, Reach>,
+    /// Every `neutral_parameters` marker and whether it counts ([`judge`]).
+    pub neutral: HashMap<MarkerKey, Result<(), String>>,
     /// Entries whose sources changed (ignored).
     pub stale: Vec<Stale>,
 }
@@ -707,6 +1091,11 @@ pub fn stale(root: &Path, data: &Data) -> Vec<Stale> {
             data.records
                 .iter()
                 .map(|(name, record)| (name, &record.unfolded)),
+        )
+        .chain(
+            data.neutral
+                .iter()
+                .map(|(name, entry)| (name, &entry.unfolded)),
         );
     for (name, unfolded) in entries {
         if global {
@@ -760,15 +1149,31 @@ pub fn load(
     root: &Path,
     disambiguations: &[&Entry],
     statements: &[&Entry],
+    arguments: &[&Entry],
+    results: &[&Entry],
 ) -> Result<Loaded, String> {
+    let markers = marker_inputs(disambiguations, statements, arguments, results);
     let Some(data) = read(root)? else {
-        return Ok(Loaded::default());
+        return Ok(Loaded {
+            neutral: markers
+                .iter()
+                .map(|(key, input)| (key.clone(), judge(None, false, input)))
+                .collect(),
+            ..Loaded::default()
+        });
     };
     let mut loaded = Loaded {
         stale: stale(root, &data),
         ..Loaded::default()
     };
     let stale: HashSet<String> = loaded.stale.iter().map(|s| s.entry.clone()).collect();
+    for (key, input) in &markers {
+        let name = neutral_key(&key.0, &key.1, &key.2);
+        loaded.neutral.insert(
+            key.clone(),
+            judge(data.neutral.get(&name), stale.contains(&name), input),
+        );
+    }
     let candidates = candidate_records(disambiguations, statements);
     for (name, record) in &data.records {
         if stale.contains(name) {
@@ -906,7 +1311,217 @@ mod tests {
             },
         );
         data.contexts.insert("N.lean".into(), "cd".into());
+        let marker = marked(vec![variable("S"), filler("h.members g", &[])]);
+        data.neutral
+            .insert(neutral_key("T", "N.Joint", "S"), marker);
         assert_eq!(parse(&render(&data)).unwrap(), data);
         assert!(parse("{\"inputs\": \"x\", \"inclusions\": {\"x\": {\"reaches\": 1}}}").is_err());
+    }
+
+    fn variable(name: &str) -> Filling {
+        Filling {
+            theorem: "R.t".into(),
+            filler: Some(name.into()),
+            variable: true,
+            ..Filling::default()
+        }
+    }
+
+    fn filler(text: &str, reaches: &[&str]) -> Filling {
+        Filling {
+            theorem: "R.t".into(),
+            filler: Some(text.into()),
+            reaches: reaches.iter().map(|r| (*r).to_owned()).collect(),
+            ..Filling::default()
+        }
+    }
+
+    fn current() -> MarkerInput {
+        MarkerInput {
+            senses: vec!["N.Joint".into(), "N.NecessaryAt".into()],
+            theorems: vec!["R.t".into()],
+        }
+    }
+
+    /// The marker on `S` of `N.Joint` (itself sense 1 of T, so its own type
+    /// reaches `N.Joint` but not `N.NecessaryAt`).
+    fn marked(fillings: Vec<Filling>) -> NeutralFillings {
+        NeutralFillings {
+            term: "T".into(),
+            declaration: "N.Joint".into(),
+            parameter: "S".into(),
+            senses: current().senses,
+            theorems: current().theorems,
+            own: vec!["N.Joint".into()],
+            fillings,
+            blocked: None,
+            unfolded: vec!["N.Joint".into(), "R.t".into()],
+        }
+    }
+
+    #[test]
+    fn a_marker_counts_only_where_every_filling_is_a_variable_or_free_of_other_senses() {
+        // A theorem variable passes.
+        assert_eq!(
+            judge(Some(&marked(vec![variable("S")])), false, &current()),
+            Ok(())
+        );
+        // So does a filler reaching no sense of T, or only the declaration's own.
+        let benign = marked(vec![
+            variable("S"),
+            filler("h.members g", &[]),
+            filler("{f | JointTrue A T w}", &["N.Joint"]),
+        ]);
+        assert_eq!(judge(Some(&benign), false, &current()), Ok(()));
+        // A hostile filler: `JointTrue A {x | NecessaryAt m w x} w` writes
+        // sense 2 into the marked binder, so the link stays used.
+        let hostile = marked(vec![
+            variable("S"),
+            filler("{x | NecessaryAt m w x}", &["N.NecessaryAt"]),
+        ]);
+        let error = judge(Some(&hostile), false, &current()).unwrap_err();
+        assert!(error.contains("N.NecessaryAt"), "{error}");
+        assert!(error.contains("{x | NecessaryAt m w x}"), "{error}");
+        // A partial application hides the filler.
+        let partial = marked(vec![Filling {
+            theorem: "R.t".into(),
+            partial: true,
+            ..Filling::default()
+        }]);
+        assert!(judge(Some(&partial), false, &current()).is_err());
+        // Missing or stale data falls back.
+        assert!(judge(None, false, &current()).is_err());
+        assert!(judge(Some(&benign), true, &current()).is_err());
+        // Exported for other results or another sense set: falls back.
+        let mut more = current();
+        more.theorems.push("R.u".into());
+        assert!(judge(Some(&benign), false, &more).is_err());
+        let mut senses = current();
+        senses.senses.push("N.Third".into());
+        assert!(judge(Some(&benign), false, &senses).is_err());
+        // Unreadable fillings fall back too.
+        let mut blocked = benign.clone();
+        blocked.blocked = Some("unknown theorem R.t".into());
+        assert!(judge(Some(&blocked), false, &current()).is_err());
+        // No result binds the declaration: no binding data, so the marker
+        // does not count (an unverified argument may still use the statement).
+        let mut none = marked(Vec::new());
+        none.theorems.clear();
+        let idle = MarkerInput {
+            theorems: Vec::new(),
+            ..current()
+        };
+        let error = judge(Some(&none), false, &idle).unwrap_err();
+        assert!(error.contains("no result binds N.Joint"), "{error}");
+    }
+
+    fn entry(path: &str, fields: Value) -> Entry {
+        Entry {
+            path: path.into(),
+            fields: fields.as_object().unwrap().clone(),
+        }
+    }
+
+    /// One disambiguation of T with a marker on `N.Joint`'s `S`, a statement
+    /// with that declaration, an argument concluding it and its result.
+    fn marker_corpus() -> [Entry; 4] {
+        [
+            entry(
+                "corpus/disambiguations/t.json",
+                json!({"id": "d", "term_label": "T", "senses": [
+                    {"id": "s1", "definition_id": "D1", "lean_declaration": "N.Joint"},
+                    {"id": "s2", "definition_id": "D2", "lean_declaration": "N.NecessaryAt"}],
+                    "neutral_parameters": [
+                        {"declaration": "N.Joint", "parameter": "S", "reason": "data"}]}),
+            ),
+            entry(
+                "corpus/statements/s.json",
+                json!({"id": "st", "lean_declaration": "N.Joint"}),
+            ),
+            entry(
+                "corpus/arguments/a.json",
+                json!({"id": "a", "conclusion_statement_id": "other",
+                       "premise_statement_ids": ["st"]}),
+            ),
+            entry(
+                "corpus/results/r.json",
+                json!({"id": "r", "argument_id": "a", "theorem": "R.t"}),
+            ),
+        ]
+    }
+
+    #[test]
+    fn marker_inputs_list_the_theorems_that_bind_the_declaration() {
+        let [disambiguation, statement, argument, result] = marker_corpus();
+        let unrelated = entry(
+            "corpus/results/q.json",
+            json!({"id": "q", "argument_id": "b", "theorem": "R.u"}),
+        );
+        let inputs = marker_inputs(
+            &[&disambiguation],
+            &[&statement],
+            &[&argument],
+            &[&result, &unrelated],
+        );
+        let key = ("T".to_owned(), "N.Joint".to_owned(), "S".to_owned());
+        assert_eq!(inputs.len(), 1);
+        assert_eq!(inputs[&key], current());
+        let input = tool_input(&[&disambiguation], &[&statement], &[&argument], &[&result]);
+        let input: Value = serde_json::from_str(&input).unwrap();
+        assert_eq!(
+            input["neutral"],
+            json!([{"declaration": "N.Joint", "parameter": "S", "theorems": ["R.t"]}])
+        );
+        // The exporter's item becomes the entry, reaches filtered to T.
+        let described = [json!({"neutral_declaration": "N.Joint", "parameter": "S",
+            "index": 4, "own": ["N.Joint", "U.Other"],
+            "theorems": [{"theorem": "R.t", "found": true, "fillings": [
+                {"filler": "S", "variable": true},
+                {"filler": "{x | NecessaryAt m w x}", "reaches": ["N.NecessaryAt", "U.Other"]}]}],
+            "unfolded": ["N.Joint", "R.t"]})];
+        let built = neutral_fillings(&inputs, &described);
+        let found = &built[&neutral_key("T", "N.Joint", "S")];
+        assert_eq!(found.own, ["N.Joint"]);
+        assert_eq!(found.fillings[1].reaches, ["N.NecessaryAt"]);
+        assert!(judge(Some(found), false, &inputs[&key]).is_err());
+    }
+
+    #[test]
+    fn load_judges_each_marker_from_the_committed_file() {
+        let root = std::env::temp_dir().join(format!(
+            "truth-neutral-fillings-{}-{:?}",
+            std::process::id(),
+            std::thread::current().id()
+        ));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("corpus")).unwrap();
+        let [disambiguation, statement, argument, result] = marker_corpus();
+        let key = ("T".to_owned(), "N.Joint".to_owned(), "S".to_owned());
+        let load_here = || {
+            load(
+                &root,
+                &[&disambiguation],
+                &[&statement],
+                &[&argument],
+                &[&result],
+            )
+            .unwrap()
+        };
+        // No file: the marker does not count.
+        assert!(load_here().neutral[&key].is_err());
+        let write = |fillings: Vec<Filling>| {
+            let mut data = Data {
+                inputs: inputs(&root),
+                ..Data::default()
+            };
+            data.neutral
+                .insert(neutral_key("T", "N.Joint", "S"), marked(fillings));
+            fs::write(root.join(FILE), render(&data)).unwrap();
+        };
+        write(vec![variable("S"), filler("h.members g", &[])]);
+        assert_eq!(load_here().neutral[&key], Ok(()));
+        write(vec![filler("{x | NecessaryAt m w x}", &["N.NecessaryAt"])]);
+        assert!(load_here().neutral[&key].is_err());
+        let _ = fs::remove_dir_all(&root);
     }
 }
