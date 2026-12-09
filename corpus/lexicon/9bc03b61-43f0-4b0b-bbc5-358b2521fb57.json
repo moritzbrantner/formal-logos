@@ -5,6 +5,7 @@
   "class": "technical",
   "definition_ids": [
     "181bb18f-72a4-4cb1-b5c0-9a70f5af2bb5",
+    "1eb499b9-3ac6-5cdd-824d-486f91a435ce",
     "2a7f7142-70ae-4209-8266-9e0363cf0cb1",
     "4162125d-92e7-5eb2-8336-d743c6f494c1",
     "4433942e-aaf6-55a9-b777-66e55638103d",
@@ -22,8 +23,7 @@
   "disambiguation_ids": [
     "5921354b-51e6-5da3-8d8c-e9041840fd9f",
     "71d3bdb7-92cc-4023-b0ca-1739914628e4",
-    "8bb31748-e20f-5266-ac39-c442faab6622",
-    "e557eab8-2eed-5b24-ade9-a23b5b26f9b3"
+    "8bb31748-e20f-5266-ac39-c442faab6622"
   ],
-  "note": "Noun of receive (base entries: receive, reception and receipt, 3d52e606), in two families that no disambiguation relates. (1) Potency-act reception: what receives esse or a perfection in a principle or recipient, the present-tense receipt of esse and its three readings, the receiver in receptive potency to its received act (ReceptivePotencyTo, RECEPTIVE_POTENCY_VERSUS_UNACTUALIZED_POTENCY_1) and the recipient of a determination (Recipient, RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_4), together with the defined receipt models (the source-token channel's receiver map; the illumination circuit's receiver response, f7a59b10). (2) Cognitive reception in the q.14 fork: an admitted receiver with aptitude for the form of another thing (COGNITIVE_RECEPTION_AND_KNOWING_1) and the reception-calibrated intellect proposals (_5, _6, _7). Having another's form without matter is not the limiting reception of family (1). Not covered: the receiving position of the relay and survival-mass models (receiver zero), for which no definition names the receiver. The source allocation window of receipt is left out because it names no receiver."
+  "note": "Noun of receive (base entries: receive, reception and receipt, 3d52e606), in two families that no disambiguation relates. (1) Potency-act reception: what receives esse or a perfection in a principle or recipient, the present-tense receipt of esse and its three readings, the receiver in receptive potency to its received act (ReceptivePotencyTo, RECEPTIVE_POTENCY_VERSUS_UNACTUALIZED_POTENCY_1) and the recipient of a determination (Recipient, RECEPTION_OF_ESSE_VERSUS_EXTERNAL_CAUSE_4), together with the defined receipt models (the source-token channel's receiver map; the illumination circuit's receiver response, f7a59b10). (2) Cognitive reception in the q.14 fork: an admitted receiver with aptitude for the form of another thing (COGNITIVE_RECEPTION_AND_KNOWING_1), the reception-calibrated intellect proposals (_5 to _7), and the occurring foreign-form change at that same receiver (_8). The disambiguation itself is not linked, so its sense-cognition, information-acquisition, has-intellect and menu senses are not senses of 'receiver'. Having another's form without matter is not the limiting reception of family (1). Not covered: the receiving position of the relay and survival-mass models (receiver zero), for which no definition names the receiver. The source allocation window of receipt is left out because it names no receiver."
 }
