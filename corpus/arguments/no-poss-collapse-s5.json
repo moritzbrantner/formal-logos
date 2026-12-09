@@ -14,6 +14,7 @@
   "meaning": "Frame class S5. The OPEN T and 5 schemas give a reflexive Euclidean (S5) frame by the T and 5 correspondences; by the verified S5 law (MODAL-S5-LAWS) possible collapse at w leaves no proposition contingent at w (possibly true and possibly false). The existence of the node's witness is such a proposition: true at w, which w accesses, and false at the accessible world lacking it. Without the 5 schema the rival, the node and the T schema hold together (false-le-true frame); without the node the rival holds. Reconciled interface: closed modal laws and correspondence certificates are imported and applied as verified theorems, not retained as assumptions; only the displayed node and frame schemas remain premises. Senses of NECESSARY: the schema premises and the collapse conclusion state only the frame box (NECESSARY_17) of the route's frame, and the node states Kant's contingency (CONTINGENT_1); no premise or conclusion states NECESSARY_2, so the argument declares no sense bridge (#2343). The frame class is the one in which the sense fork reads NECESSARY_2 (MODAL-FORK-*), which this argument does not use.",
   "definition_ids": [
     "008cb21a-256c-5a90-822c-acd4591d699a",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25",
     "1b8baf77-84fa-5513-a138-7fa14840dd87",
     "36e7c64a-de89-5871-915e-e06117844a9c",
     "92b3450c-ba41-5363-b27b-ef0e943dd7c2",
