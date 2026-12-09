@@ -17,6 +17,16 @@
     "6e811e85-b983-5988-b20a-f4f3ee83c50e"
   ],
   "disambiguation_ids": [
-    "00e0d443-eb39-56a3-9179-9c8852ca4a2b"
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "de4fd949-0afd-4829-bc48-b1ac70ddc5d8"
+  ],
+  "sense_bridges": [
+    {
+      "term": "GIVER_OF_BEING",
+      "from": "8ea83252-7719-4226-acc0-dbd6124248c4",
+      "to": "b1e2677c-b7b2-443d-9eeb-9f0d49f6fe03",
+      "statement_id": "149ed837-a590-4919-87fb-505d307a2636",
+      "role": "conclusion"
+    }
   ]
 }

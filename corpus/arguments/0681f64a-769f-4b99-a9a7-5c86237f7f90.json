@@ -34,7 +34,8 @@
     "88a8fba7-f1a1-4340-8a7f-41dd39bbbe7d",
     "c3c01e92-520e-5358-a58f-0cc7e9c9e6fa",
     "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
-    "587c53cf-c2a8-51f6-b8c1-013e67756dc6"
+    "587c53cf-c2a8-51f6-b8c1-013e67756dc6",
+    "de4fd949-0afd-4829-bc48-b1ac70ddc5d8"
   ],
   "sense_bridges": [
     {
@@ -54,6 +55,12 @@
       "term": "CAUSING_AN_EFFECT",
       "from": "39f64183-5038-4348-ad9f-5b64674f65f8",
       "to": "871078ad-b041-4030-bb85-7ec2eed5d079",
+      "statement_id": "23e04ae5-98ed-4464-8f9b-dc0dfbad0caa"
+    },
+    {
+      "term": "GIVER_OF_BEING",
+      "from": "8ea83252-7719-4226-acc0-dbd6124248c4",
+      "to": "b1e2677c-b7b2-443d-9eeb-9f0d49f6fe03",
       "statement_id": "23e04ae5-98ed-4464-8f9b-dc0dfbad0caa"
     }
   ],

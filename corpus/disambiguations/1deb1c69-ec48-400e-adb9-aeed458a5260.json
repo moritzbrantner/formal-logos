@@ -1,0 +1,32 @@
+{
+  "id": "1deb1c69-ec48-400e-adb9-aeed458a5260",
+  "label": "Inertia: INERTIA_1 Newtonian perseverance; INERTIA_2 extrinsic, INERTIA_3 self-giving existential",
+  "term": "inertia",
+  "term_label": "INERTIA",
+  "sense_definition_ids": [
+    "fc8cc73a-13b4-5694-9270-123389a1b506",
+    "12af60e9-a06e-49fd-8ddd-addf432e3d5b",
+    "718d172a-7850-40ef-920d-c77cdab0e95b"
+  ],
+  "resolution": "The corpus uses 'inertia' for two different things, and the second in two variants. INERTIA_1 is Newtonian inertia (definition fc8cc73a): a body's perseverance in its state of rest or of uniform rectilinear motion, and the being by which it perseveres (vis inertiae, Def. III-IV). It concerns a state of local motion, and the First Way's inertial objection and its rival (e97ade2e, the bridge question of disambiguation ce9075bd) take it. INERTIA_2 and INERTIA_3 are existential inertia, a thing's persisting in being with nothing other than itself giving it being then, typed over the time-indexed giving of being (GIVER_OF_BEING_1, definition 158301bc). INERTIA_2 (extrinsic, PersistsWithNoGiver, definition 12af60e9): nothing gives the thing being at the later moment; it is the reading of Schmid 2021 that the concurrent-actualization controls model (part 1) and the explanation originOrInertia (definition 8c20c988) accounts for by earlier presence and no inducer of cessation. INERTIA_3 (persistence power, PersistsBySelfGivingAlone, definition 718d172a): the thing gives itself being then and nothing else does (Control part 2, the case Feser's circularity reply targets). INERTIA_2 and INERTIA_3 exclude each other at one moment and falsify, respectively, the weak and the strong concurrent actualization (40a97664, 76d2cc96) for a thing with received esse (examples checked in TruthCore.Causality.ExistentialInertia). Neither says that the thing has no cause of its being in the untimed sense (GIVER_OF_BEING_2), and neither is a claim about motion. No argument passes between INERTIA_1 and INERTIA_2 or _3: no statement links both families, and the Lean vocabularies share no relation (Newton's perseverance is stated over Perseveres and PerseveresBy; existential inertia over History and BeingGiving). Two OPEN premises name inertial motion and extrinsic inertia side by side as separate objections to a present actualizer (e2f44380, 166dba9d); they record two objections and do not infer one from the other. No argument yet uses INERTIA_2 or INERTIA_3: the existential-inertia rival is still stated through the failure of concurrent actualization in the controls, so arguments that cite it link the giving and reception definitions, not these. The physics 'inertial frame' is none of these senses.",
+  "senses": [
+    {
+      "id": "a47cc8d1-e593-4186-9b4f-b1db3fb1d73f",
+      "label": "INERTIA_1",
+      "definition_id": "fc8cc73a-13b4-5694-9270-123389a1b506",
+      "lean_declaration": "TruthCore.Alternatives.Inertia.PerseveranceByInherentForceAloneReading"
+    },
+    {
+      "id": "a39b67a5-0ccc-457e-ad11-737cc6521b88",
+      "label": "INERTIA_2",
+      "definition_id": "12af60e9-a06e-49fd-8ddd-addf432e3d5b",
+      "lean_declaration": "TruthCore.Causality.ExistentialInertia.PersistsWithNoGiver"
+    },
+    {
+      "id": "7f8711e7-5594-4a29-83a9-cba60724e4b2",
+      "label": "INERTIA_3",
+      "definition_id": "718d172a-7850-40ef-920d-c77cdab0e95b",
+      "lean_declaration": "TruthCore.Causality.ExistentialInertia.PersistsBySelfGivingAlone"
+    }
+  ]
+}

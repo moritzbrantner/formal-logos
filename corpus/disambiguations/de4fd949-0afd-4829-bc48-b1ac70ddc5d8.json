@@ -1,0 +1,171 @@
+{
+  "id": "de4fd949-0afd-4829-bc48-b1ac70ddc5d8",
+  "label": "Giver of being: GIVER_OF_BEING_1 giving at a moment, GIVER_OF_BEING_2 tenseless cause of esse",
+  "term": "giver of being (giving being)",
+  "term_label": "GIVER_OF_BEING",
+  "sense_definition_ids": [
+    "158301bc-9585-4145-be60-34f08c9f922c",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24"
+  ],
+  "resolution": "The corpus calls two relations 'giving being', and a holder of either 'the giver of x's being'. GIVER_OF_BEING_1 (BeingGiving.GivesAt, definition 158301bc) is time-indexed: in history v, c exercises causation of x's being at moment t. The originating and sustaining causes of being (CAUSE_OF_BEING_1 and _2, disambiguation 88a8fba7) are defined from it. GivesTo (definition 62dfa893, giving at some moment of a world, over the CausalityFrame field that carries the same primitive) is its world-level form, and the creator reading of the Pruss premises (9f7b1778) uses that form. GIVER_OF_BEING_2 (CausesIn c x esse, definition 211a6432; CAUSE_2 at esse, CAUSING_AN_EFFECT_3) is untimed (it has no time index) and world-independent: the giver of x's esse in the q.3 a.4, q.44, De ente and esse-root routes. ActualEsseCause (definition 8163859b) restricts it to distinct relata that are, and IsCreatorOfAll (definition 92c03350, 'creator of all') is its instance for everything else. Which sense a use takes is fixed by its relation, not by the word used: a record that says 'gives' or 'giver of x's esse' over CausesIn takes _2; one that says 'gives x being at t' or 'in w' takes _1. Lean keeps the two apart. They are distinct primitives, and the CausalityFrame assumes no relation between its GivesAt and CausesIn fields. Every argument that passes from _2 to _1 does so through a named OPEN premise whose type states both: the sustaining reading 23e04ae5 (CausingBeingIsSustaining; arguments ffef89fd, 0681f64a, 835330d4), its restriction to causes of another's being ce55210c (4418bfa1, 150d634d, 2c3e7898; derived as conclusion in 366a6ea3 and 835330d4), the premise that causes of being act together (CausesOfBeingConcur) d7f5a528 (366a6ea3) and the exercise premise 7005560a (CausesOfBeingAreExercised; e1c74c55). Those arguments list the premise in sense_bridges. Arguments 88e68380 and 908228ea conclude 149ed837, whose antecedent states _2 and _1 as separate conjuncts, and pass from neither sense to the other; they list that conclusion as its own bridge. Two arguments pass from _2 to the world-level form GivesTo through the adapter c65f64de (ActualEsseCausesGiveAt): 405eaef0 and 15aec982. The sense rules do not see that passage, because GivesTo statements reach no declaration of _1 here (the CausalityFrame GivesAt field has no tag); c65f64de is nevertheless an explicit OPEN premise. No statement passes from _1 to _2. An audit (2026-12-09) of every argument whose statements use both senses, by definition links and by the Lean declarations they unfold one level, found no other passage and no crossing. Two related uses are not senses of this record. Present holding at esse (Holding.ActualizesNow, definition 6ab9a832) is a respect-indexed relation that statement 0e0409d5 calls 'gives being'. It reaches _1 only through the present-moment reading dedc431f (PresentMomentHoldingReading; argument 6a596870); the converse passage from holding to timed giving is not formulated (0e0409d5), and no premise relates holding to _2. Its definition covers every respect, so a sense here would not fit its other uses. To create in the full sense (to produce from no presupposed subject, by a free act and, for Dei Filius, with a beginning) is none of these and has no definition.",
+  "senses": [
+    {
+      "id": "b1e2677c-b7b2-443d-9eeb-9f0d49f6fe03",
+      "label": "GIVER_OF_BEING_1",
+      "definition_id": "158301bc-9585-4145-be60-34f08c9f922c",
+      "lean_declaration": "TruthCore.Causality.SustainingCausation.BeingGiving"
+    },
+    {
+      "id": "8ea83252-7719-4226-acc0-dbd6124248c4",
+      "label": "GIVER_OF_BEING_2",
+      "definition_id": "211a6432-8b8f-53ed-85e3-75173bb15b24",
+      "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.CausesAllInGenus",
+      "lean_parameters": [
+        {
+          "declaration": "TruthCore.Causality.SustainingCausation.CausingBeingIsSustaining",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.SustainingCausation.CausingBeingIsOriginating",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.SustainingCausation.Immense2PresentToAll",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.SustainingCausation.PresentInfiniteCauseOfAllIsImmense",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.ConcurrentActualization.CausesOfBeingConcur",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.ConcurrentActualization.CausingAnothersBeingIsSustaining",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.Round2Grounding.EsseCausesExistAt",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.Round2Grounding.EsseCausesAreConcrete",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.Round2Grounding.EsseEffectDependsOnItsCause",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.Round2Grounding.NecessityCauseCausesEsse",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.Round2Grounding.ParticipatedEsseHasDistinctCause",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.CausalMapsBatch1.CauseOfBeingHasWhatItGives",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.EsseCausePriority.ActualEsseCausePriority",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.EsseCausePriority.DistinctEsseCausePriority",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.NecessaryConcreteRouteBridge.EsseCauseIsActualConcreteGround",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        },
+        {
+          "declaration": "TruthCore.Causality.Frame.CausalityFrame",
+          "parameter": "CausesIn",
+          "arguments": [
+            "_",
+            "_",
+            "esse"
+          ]
+        }
+      ]
+    }
+  ]
+}

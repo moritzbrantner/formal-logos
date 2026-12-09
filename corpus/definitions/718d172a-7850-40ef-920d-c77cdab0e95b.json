@@ -1,0 +1,14 @@
+{
+  "id": "718d172a-7850-40ef-920d-c77cdab0e95b",
+  "label": "INERTIA_3, existential, persistence power: a thing persists at a moment giving itself being alone",
+  "term": "existential inertia, persistence-power reading (PersistsBySelfGivingAlone)",
+  "definition": "PersistsBySelfGivingAlone h G v x t: x persists at t in history v (present at t and at some earlier moment), x gives itself being at t (G.GivesAt v x x t, definition 158301bc), and whatever gives x being at t is x itself. Ordinary meaning: a thing that, once produced, keeps itself in being by a power of its own after its originating cause has ceased. Like the extrinsic reading it denies that anything other than x gives x being at t; unlike it, something (x) does give x being then.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ExistentialInertia.PersistsBySelfGivingAlone",
+  "definition_ids": [
+    "158301bc-9585-4145-be60-34f08c9f922c",
+    "6e811e85-b983-5988-b20a-f4f3ee83c50e",
+    "12af60e9-a06e-49fd-8ddd-addf432e3d5b"
+  ],
+  "note": "Analyst definition, attribution deferred. It types the intrinsic persistence-power interpretation of the concurrent-actualization controls (Control.Certificate part 2, selfGiving), the one that Feser's circularity reply targets (passage FESER-INERTIA-REPLY-2021-ARTICLE, attempt 05bc2722 section (b5)). Checked in its module: satisfiable in that control, exclusive with the extrinsic reading (definition 12af60e9), and falsifying the strong concurrent actualization ConcurrentlyActualizedByAnother for a thing with received esse, while it satisfies the weak version. Self-giving is permitted by the type of GivesAt (definition 158301bc says the intended reading excludes it, untyped); whether self-giving of being is coherent is the open question this reading poses, not settled here."
+}
