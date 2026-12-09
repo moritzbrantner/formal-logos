@@ -189,7 +189,7 @@ Each row was read again against its definition, its disambiguation's resolution,
 | --- | --- | --- |
 | WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1 | re-pointed | `German.Kant.CosmologicalInference.Ontic.ExistsAt`. The resolution names world-relative candidate existence as the sense; Ontic also carries the frame and Causes. |
 | POSSIBLE_UNIVERSAL_CAUSATION_ACTUAL_EXERCISE_1 | re-pointed | `Ontic.Causes`, the supplied actual causal edge that PossibleCauseAt (_2) selects at an accessible world. |
-| UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_4 | re-pointed | `Causality.ComposerTemporalDefinitionFork.Temporal` (efficient activity at some admitted time). The Frame also bundles Unites, the selected-time reading and the uncalibrated Attributed primitive. |
+| UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE_4 | re-pointed | `Causality.ComposerTemporalDefinitionFork.Temporal`, the existential-time efficient relation (activity at some admitted time). Sense 4 is neither the Frame profile (which also bundles Unites, the selected-time Current reading and the uncalibrated Attributed primitive) nor the calibration claim `TemporalDefinition`, which stays OPEN. After review, the resolution and the definition note say so. |
 | ONTIC_GROUNDING_LOCAL_LAW_SATISFACTION_PREDICTIVE_2 | re-pointed | `Epistemology.UltimateExplanation.Follows`. Local law satisfaction is a trace following the profile; Profile is only the supplied rule. |
 | REASON_CUSTOM_PRACTICAL_RELIANCE_AND_EPISTEMIC_4 | re-pointed | `Modern.Hume.Induction.Assessment.relies`. Practical reliance; the record also holds the foundation and the verdict (_3). |
 | REPORTED_MESSIANIC_EXALTATION_DIVINE_AUTHORITY_3 | re-pointed (lane B) | `Case.Catholicism.Signature.ClaimedDivineAuthority`, one of the fields DEF-SKELETON-OPEN-PREDICATES lists. |
@@ -217,12 +217,28 @@ Each row was read again against its definition, its disambiguation's resolution,
 | FORM_EQUALITY_EXALTATION_AND_ATTRIBUTION_2 | kept (lane B) | Blocker for a re-point: the resolution names both "actual self-claims" and "actual divine identity", so it is open which Signature field is meant. No allowlist entries. |
 | JOINT_CAUSE_VERSUS_MEMBERSHIP_EDGE_EXERCISE_1 | blocked | A carrier by its definition. Retirement would leave a one-sense disambiguation, and four arguments name it in `term_senses` (ee32f7af, af279ff2, 32183197, 931b4287). The prerequisite is to register the record's further meanings (the membership edge in `Groups`, actual exercise `Exercise.exercised`) as their own definitions and senses, or to dissolve the record. |
 
+**Independent semantic challenge** of PR #2413 at head 01888e386 (2026-12-09): REPAIR, no P1. It verified the re-points, the three retirements, the rerouted bridges (a valid #1558 premise-internal set for SAME_ACT), the three neutral markers and the kept and blocked rows. Its P2 and P3 findings were repaired:
+- UNITING_4 wording;
+- relating lemmas;
+- marker and mixing counts;
+- follow-ups.
+
 **Prerequisites done.**
 - Argument 87f32a9c: the sense bridge MAXIMAL_5→_4 through `MoreInBeingTracksDegree` (c323e046) is dropped. That premise relates MoreIn to represented degree, so the passage it supports is maximal (_6) to greatest-degree (_4), which the argument already declares through its conclusion bridge. Its spec `specs/term-sense-forks-3.toml` is updated to match.
 - Argument 0e335f77: its four premise-internal bridges X→SAME_ACT_1 through the certificate 1822b59d are now three bridges _2→_4, _3→_4 and _5→_4 through the same premise. _4 is StableActOutput, the conjunct the argument uses. Its spec `specs/nar-grafts.toml` is updated to match.
 - The bundle audits that pin `maxime-ens.json` and `skeleton-open-predicates.json` are re-pinned, with a re-review sentence appended to each finding.
 
-**Neutral markers (consequential; independent challenge pending).** After SHARED_GROUP_2 moved to `Exercise`, the untagged `autonomous` binder kept the _2 link of `AUTONOMOUS-GROUND-NECESSARY-BEING` used, through #2352's explicit-binder rule. Before the re-point, the inclusion `AutonomousFullGround ⊑ Groups` had set it aside. `mixed-fact-ground-vs-causal-record.json` now marks `autonomous` neutral in `ExistenceIngredient.AutonomousFullGround`, `ExistenceIngredient.AutonomousExistenceIngredient` and `AutonomousGroundNecessity.AutonomousFactsNecessaryAt`. It classifies facts as autonomous, and every current filling is a theorem variable, `mixedAutonomous`, or `autonomous := f = other ()`; none states either use of the record.
+**Neutral markers (consequential: they clear a base allowlist entry).** After SHARED_GROUP_2 moved to `Exercise`, the untagged `autonomous` binder kept the _2 link used, through #2352's explicit-binder rule. Before the re-point, the inclusion `AutonomousFullGround ⊑ Groups` had set it aside.
+
+`mixed-fact-ground-vs-causal-record.json` now marks `autonomous` neutral in three declarations. The binder classifies facts as autonomous. Every current filling is a theorem variable, `mixedAutonomous`, or `autonomous := f = other ()`, and none states either use of the record. Per `truth senses ratchet --base 5ad3e71ba --json`, the three markers clear the following SHARED_GROUP_1/_2 mixing:
+
+| Declaration | Clears |
+| --- | --- |
+| `ExistenceIngredient.AutonomousFullGround` | 1c202ab4, 6558769c (AUTONOMOUS-GROUND-NECESSARY-BEING) and cf7d1a04, which is allowlisted at the base |
+| `ExistenceIngredient.AutonomousExistenceIngredient` | cf7d1a04 |
+| `AutonomousGroundNecessity.AutonomousFactsNecessaryAt` | nothing at this head |
+
+The independent challenge accepted all three: every filling is a fact-autonomy classifier, and the markers hide nothing.
 
 **Mixing.** `truth senses ratchet --base 5ad3e71ba` lists:
 - the 3 retirements, with the arguments each would mix if active:
@@ -232,13 +248,13 @@ Each row was read again against its definition, its disambiguation's resolution,
 - the 15 re-points, with the arguments whose mixing each removes:
   - REASON_CUSTOM_4: 6a48955d.
   - WORLD_RELATIVE_1: 8f822ee4, c8601f6e.
-  - SHARED_GROUP_2: 40f8187f.
+  - SHARED_GROUP_2: 40f8187f and cf7d1a04.
   - ONTIC_2: 26132ce6, 40ec5f77, 830e85d8.
   - UNITING_4: 0f804637, fcb4b871.
   - the other re-points: none.
 - the 3 neutral markers.
 
-The allowlist loses 23 entries or items (15 whole entries, 8 narrowed), with cf7d1a04 among them.
+The allowlist loses 23 entries or items (15 whole entries, 8 narrowed), and gains none. cf7d1a04, allowlisted at the base, is among the whole entries removed.
 
 **Residue.** These statements link a re-pointed sense's definition and disambiguation, but their type does not reach the new declaration (`corpus/sense-inclusions.json`). Each still counts as a use of the sense only where #2352's binder rule applies; none was relinked here.
 - DEPENDENCE_1: 0391e4d0, 469b92a8, 654eead1, 2bc46588, 95fb2244, da3facd6, c638c6f7, 913dbfbc, c0f4a346, 441504f9.
@@ -263,12 +279,43 @@ Follow-up: relink each residue statement to the sense its type does reach, or re
 
   Splitting such a definition into per-field records is a separate correction.
 
-**Deviation from the re-point rule.** The rule asks for Lean lemmas relating the new declaration to the old one. Here every new declaration is a field of the old structure, or a definition stated over it (`Follows`, `Temporal`), so the relation is definitional. No lemma was added, and no Lean file changed.
+**Relating lemmas.** The re-point rule asks for Lean lemmas relating the new declaration to the old one and to the senses it was confused with. Following the NECESSARY_17 precedent, `TruthCore.Causality.CarrierRepointLinks` states them where the new declaration is not a bare field projection of the old structure. Nothing in it is registered as a result.
+
+- **`Temporal` (UNITING_4)** is a definition over `Frame`.
+  - `temporal_iff` unfolds it.
+  - `current_temporal`: the selected-time `Current` implies it.
+  - `temporal_not_current`: a past-only frame shows the converse can fail. The converse is the separate commitment `GlobalPersistence`, from which the frozen result `PersistenceStrength` derives `UniterPersistence`.
+  - `temporalDefinition_iff`: the OPEN calibration `TemporalDefinition` is a claim about `Attributed`.
+- **`Follows` (ONTIC_2)** is a predicate over `Profile`.
+  - `follows_iff` unfolds it.
+  - `follows_unique_of_deterministic`: under the conditional-uniqueness reading `Deterministic` (named by the shared definition, LAW_2), at most one trace follows a profile.
+- **`JointGroups.Exercise` (SHARED_GROUP_2)** is a separate structure that contains a `Groups` record as its field `groups`; it is not a field of `Groups`.
+  - `exercise_jointlySufficient_iff`: joint sufficiency is stated through the record's members and effect.
+  - `groups_underdetermine_exercise`: two exercises with the same record differ in joint sufficiency. So the bare record could not distinguish the causal-exercise use from sense 1's fact-ground use.
+- **`ExistencePSR.Model.explains` (DEPENDENCE_6, REASON_OR_CAUSE_1)** is a field of `Model`, not of the old declaration `Reason`. Its type relates `Reason` tokens to existence facts at a world.
+  - `explains_free_over_ontic`: the ontology, including `Ontic.Causes`, which the cause sense REASON_OR_CAUSE_2 is stated with, leaves `explains` unconstrained.
+  - The existing certified case of `psr-explanation-cause.json` already separates the two senses.
+
+**Pure projections.** These re-points get no separate lemma:
+- `Ontic.ExistsAt`, `Ontic.Causes`
+- `Assessment.relies`
+- `Graph.edge`
+- `Case.total`
+- `Language.holds`
+- `Extension.grounds`
+- `Signature.ClaimedDivineAuthority`
+
+The projection's type is the relation to the old structure, and no non-vacuous lemma relating them exists. For `Assessment.relies` the relation to the confused entitlement sense _3 is the OPEN bridge `RelianceRequiresEntitlement`, which no lemma may assert. Whether the rule needs more for pure projections is the policy question #2414.
 
 ## Next candidates
 
 - **NECESSARY_11** (`Modal.Frame`): done in slice 2 (2026-11-29). The frame box became NECESSARY_17 (`TruthCore.Modal.FrameBox.FrameNecessaryAt`, with `Iff.rfl` links to `Holds`'s box clause, Kant `NecessaryAt` and the T schema premise), the schema bridges were relabelled 11→17, the carrier co-mention bridges 11→2 were dropped, and NECESSARY_11 was retired as `not_a_meaning`. Open: 53 further statements whose Lean bodies use the box, the diamond or possibility over a frame (a text heuristic, with false positives) (modal research laws, `NecessaryIfExistent`, subtraction possibility statements) and still link only the frame vocabulary; linking them to NECESSARY_17 needs a per-argument check for new mixing.
 - **JOINT_CAUSE_VERSUS_MEMBERSHIP_EDGE_EXERCISE_1** (8 entries) is still blocked (slice 3). It is a carrier, but its record has one other sense, so retirement would leave a one-sense disambiguation. The record needs dissolving, or its membership-edge and exercise meanings registered, first.
 - **MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_5** and **SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY_1**: done in slice 3 (#2323).
-- **Slice 3 residue** (#2323): relink the residue statements listed above. Re-point SAME_SHIP_1 once a bearer-equality declaration exists; re-point FORM_EQUALITY_2 and LAW_CONSISTENCY_2 once their field is settled.
+- **Slice 3 residue** (#2323):
+  - Relink the residue statements listed above.
+  - Re-point SAME_SHIP_1 once a bearer-equality declaration exists. Re-point FORM_EQUALITY_2, LAW_CONSISTENCY_2 and ONTIC_6 once their field is settled.
+  - Split the structure-versus-field definitions, DEF-HUME-INDUCTION-PRACTICE (`72c8b5b3`) among them, per the decision entry.
+- **ETERNITY_5 / EndlessLife** (#2323): if a root-route argument ever uses `EndlessDefinition`, register `EternityDefinitionFork.Frame.EndlessLife` as a declared surrogate sense of ETERNITY_AND_STABLE_DURATION, so the Eternal-versus-EndlessLife contrast is checked.
+- **MAXIMAL_5 / Maxime** (#2323): the calibrations MaximalDefinition, GreatestDefinition and StrictDefinition relate the primitive `Maxime` to senses _6, _4 and strict supremacy. Register `Maxime` as a sense only if an argument states the superlative through the primitive itself rather than through a calibration.
 - The field-carried meanings (Plato `Forms.Vocabulary`, `ParticipationChallenges`, `MotionModel`, `TruthSemantics`) should be re-pointed to their projections; that is a separate correction, not a retirement. The case `Signature` and Kant `Ontic` rows of the (iii) class were re-pointed in slice 3.
