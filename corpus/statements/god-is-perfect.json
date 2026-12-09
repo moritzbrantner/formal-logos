@@ -1,18 +1,1 @@
-{
-  "id": "2639f425-3d52-5ad9-bf03-12dd6d312804",
-  "label": "GOD_4 is PERFECT_2: whatever any being is in act in, GOD_4 is in act in, formally or eminently",
-  "legacy_id": "STMT-GOD-IS-PERFECT",
-  "paraphrase": "God is perfect: whatever any being is in act in, God is in act in, formally or eminently.",
-  "lean_declaration": "TruthCore.Case.Catholicism.GodIsPerfect",
-  "definition_ids": [
-    "5f851204-5991-5e16-87f1-e8b3ed729708",
-    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
-    "a5bda545-3e76-5240-808d-25f897a07be5",
-    "f7833666-c764-5624-a766-708949d9feee"
-  ],
-  "disambiguation_ids": [
-    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
-    "7d5d7291-2bc1-4614-8107-ccdd29ac62fd"
-  ]
-}
+{"id": "2639f425-3d52-5ad9-bf03-12dd6d312804", "label": "GOD_4 is PERFECT_2: whatever any being is in act in, GOD_4 is in act in, formally or eminently", "legacy_id": "STMT-GOD-IS-PERFECT", "paraphrase": "God is perfect: whatever any being is in act in, God is in act in, formally or eminently.", "lean_declaration": "TruthCore.Case.Catholicism.GodIsPerfect", "definition_ids": ["5f851204-5991-5e16-87f1-e8b3ed729708", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "a5bda545-3e76-5240-808d-25f897a07be5", "f7833666-c764-5624-a766-708949d9feee"], "disambiguation_ids": ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]}

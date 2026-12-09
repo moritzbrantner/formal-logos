@@ -1,13 +1,1 @@
-{
-  "id": "50df1fd8-8c2a-5dd5-8f9b-33f7994f51c6",
-  "label": "Thomas Aquinas, Summa theologiae I q.4 a.2…: Every perfection of a thing whose being a cause…",
-  "legacy_id": "AQUINAS-ST-I-Q4-A2-PERFECTION-IN-CAUSE-A",
-  "statement_id": "64498e7e-7f10-54a0-9ec0-c65e6076de1f",
-  "source_id": "c77377cf-501b-56c6-be40-b518e9aad101",
-  "locator": "I q.4 a.2 co., first proof: quidquid perfectionis est in effectu, oportet inveniri in causa effectiva",
-  "interpretation": "Whatever perfection is in the effect is in the effective cause, univocally or more eminently. 'Effect' is read as a thing whose being the cause causes, as in the application that immediately follows ('Cum ergo Deus sit prima causa effectiva rerum, oportet omnium rerum perfectiones praeexistere in Deo'). 'In the cause' is the same abstract InAct (formally or eminently) as in the prima via and q.11 a.3. The second proof (from ipsum esse subsistens) is not formalized; it is what would reach every perfection, not only those found in things.",
-  "status": "formalized",
-  "disambiguation_ids": [
-    "7d5d7291-2bc1-4614-8107-ccdd29ac62fd"
-  ]
-}
+{"id": "50df1fd8-8c2a-5dd5-8f9b-33f7994f51c6", "label": "Thomas Aquinas, Summa theologiae I q.4 a.2…: Every perfection of a thing whose being a cause…", "legacy_id": "AQUINAS-ST-I-Q4-A2-PERFECTION-IN-CAUSE-A", "statement_id": "64498e7e-7f10-54a0-9ec0-c65e6076de1f", "source_id": "c77377cf-501b-56c6-be40-b518e9aad101", "locator": "I q.4 a.2 co., first proof: quidquid perfectionis est in effectu, oportet inveniri in causa effectiva", "interpretation": "Whatever perfection is in the effect is in the effective cause, univocally or more eminently. 'Effect' is read as a thing whose being the cause causes, as in the application that immediately follows ('Cum ergo Deus sit prima causa effectiva rerum, oportet omnium rerum perfectiones praeexistere in Deo'). 'In the cause' is the same abstract InAct (formally or eminently) as in the prima via and q.11 a.3. The second proof (from ipsum esse subsistens) is not formalized; it is what would reach every perfection, not only those found in things.", "status": "formalized", "disambiguation_ids": ["7d5d7291-2bc1-4614-8107-ccdd29ac62fd"]}

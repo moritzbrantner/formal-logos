@@ -1,15 +1,1 @@
-{
-  "id": "d98b5575-9b2b-57d1-bbbf-5cb7a2c9ed55",
-  "label": "Every first mover moved by none has, formally or eminently, every perfection that any being has",
-  "legacy_id": "STMT-FIRST-UNMOVED-MOVER-HAS-EVERY-PERFECTION-OF-THINGS",
-  "paraphrase": "Every first mover moved by none has, formally or eminently, every perfection that any being has.",
-  "lean_declaration": "TruthCore.Case.Catholicism.FirstUnmovedMoverHasEveryPerfectionOfThings",
-  "definition_ids": [
-    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "cfadc1f4-dd30-5f4f-a336-a0b9c1b1182d"
-  ],
-  "disambiguation_ids": [
-    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
-    "7d5d7291-2bc1-4614-8107-ccdd29ac62fd"
-  ]
-}
+{"id": "d98b5575-9b2b-57d1-bbbf-5cb7a2c9ed55", "label": "Every first mover moved by none has, formally or eminently, every perfection that any being has", "legacy_id": "STMT-FIRST-UNMOVED-MOVER-HAS-EVERY-PERFECTION-OF-THINGS", "paraphrase": "Every first mover moved by none has, formally or eminently, every perfection that any being has.", "lean_declaration": "TruthCore.Case.Catholicism.FirstUnmovedMoverHasEveryPerfectionOfThings", "definition_ids": ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "cfadc1f4-dd30-5f4f-a336-a0b9c1b1182d"], "disambiguation_ids": ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "7d5d7291-2bc1-4614-8107-ccdd29ac62fd"]}
