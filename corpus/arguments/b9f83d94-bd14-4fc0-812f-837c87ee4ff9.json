@@ -1,0 +1,29 @@
+{
+  "id": "b9f83d94-bd14-4fc0-812f-837c87ee4ff9",
+  "label": "Universal contingent-fact PSR restricts to contingent existence facts",
+  "premise_statement_ids": [
+    "5a07cebc-9d3a-438c-8a32-940e9f4e2502"
+  ],
+  "conclusion_statement_id": "d70fc594-eef1-4d47-8bd5-e81bbf1996f8",
+  "inference_ids": [
+    "20d83774-2959-4ebe-bd6a-c2f29b418f00"
+  ],
+  "meaning": "Merely a domain restriction, with the same arena, world and explanation relation. The narrower principle is already an instance of the premise. Strictness is witnessed by an actual contingent explained bearer and an unrelated brute event, rather than only by an arena with no contingent bearers.",
+  "definition_ids": [
+    "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "ee49bbd7-51d3-43ce-a5e3-c6c45d83c625"
+  ],
+  "disambiguation_ids": [
+    "f9e260b1-c206-5d41-a054-fac13cf68e67",
+    "a61d3807-50e9-595e-9011-9123fd606a4b"
+  ],
+  "strong_version_needed": {
+    "5a07cebc-9d3a-438c-8a32-940e9f4e2502": "The universal principle is the subject of this strength comparison. Instantiating it only on designated existence facts yields the weak sibling; it gives no independent warrant for either principle."
+  },
+  "weakening": true
+}

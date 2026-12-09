@@ -45,6 +45,23 @@ namespace TruthCore.Causality.CausalMapsBatch1
 
 universe u v
 
+/-- PRIMITIVE: the potency-act reception relation as one shared constant, so
+that a sense of reception can name the relation itself rather than a law about
+it. `ReceivedIn y r z` (DEF-PERFECTION-RECEIVED-IN, `cf4875cb`): `y`'s having
+the perfection `r` is received in `z`, which stands to it as receiving potency to
+received act, as heat is received in the wood it heats. Nothing in Lean fixes
+the field: it is not the giving of `r` by an agent, not the cognitive aptitude
+for another thing's form (`FormReception.ForeignFormCapacity`), and not limited
+by its recipient by definition. Open obligations, each a separate OPEN premise
+over the `ReceivedIn` binder of the declarations below: a perfection caused in
+another is received in it (`CausedPerfectionIsReceivedInEffect`), a received
+perfection is limited by its recipient (`ReceivedPerfectionIsLimitedByRecipient`)
+and limitation comes only through reception
+(`PerfectionLimitedOnlyThroughReception`). Those declarations take `ReceivedIn`
+as a parameter; this structure only names the relation they share. -/
+structure ReceptionRelation (B : Sort u) (R : Sort v) where
+  ReceivedIn : B → R → B → Prop
+
 /-! ## Map 1: the cause of a quality in another is more such -/
 
 /-- Nothing gives what it does not have: whatever causes a perfection `r` in a

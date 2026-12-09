@@ -1,12 +1,33 @@
 {
   "id": "65e38ffa-5a1c-55d0-935c-6538d843b780",
-  "label": "Pure perfection: Pure d: the determination d is an actuality that involves no potency, limitation…",
+  "label": "PURE_1 perfection: Pure d: the determination d is an actuality that involves no potency…",
   "legacy_id": "DEF-PURE-PERFECTION",
   "term": "pure perfection (Pure d)",
-  "definition": "Pure d: the determination d is an actuality that involves no potency, limitation or reception. Determinations that are not pure are limiting, receiving or individuating principles, potencies or privations. The predicate is a parameter Pure : D → Prop.",
+  "definition": "Pure d: the determination d is an actuality that involves no potency, limitation or reception. Determinations that are not pure are principles that limit or receive, principles that make one thing of a kind distinct from another of the same kind, potencies, or absences of a perfection due to the subject. The predicate is a parameter Pure : D → Prop; its declaration is the one field of PurityFrame, as IN_ACT_4 is a field of GradesFrame.",
   "basis": "stipulative",
-  "note": "Stipulative analyst notion (#320), attribution deferred; compare the perfectiones simpliciter of the scholastic tradition (navigation only). Lean has no declaration for it: which determinations are pure is supplied by each interpretation. It is not the existing InAct relation, which says that a being is in act in a respect; everyPerfectionIsAllPureCase relates the two.",
+  "note": "Stipulative analyst notion (#320), attribution deferred; compare the scholastic perfectiones simpliciter (navigation only). Lean fixes only the type: which determinations are pure is supplied by each interpretation, and the routes take Pure as a binder (WisdomIsPure, PurePerfectionsPertainToBeing, the purity-criteria bridges), untagged. It is not the existing InAct relation, which says that x is in act in a respect; everyPerfectionIsAllPureCase relates the two. PURE_1 of DISAMB 08e723b3-6b49-4f35-8884-5a883a1b2190, which separates it from the respect independently pure of a candidate.",
   "disambiguation_ids": [
     "7938ca3a-c43a-4d89-a1a9-b4f418cba327"
+  ],
+  "lean_declaration": "TruthCore.Causality.PerfectionSenseRelations.PurityFrame.Pure",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "PurityFrame.Pure d says that the determination d is a pure perfection: an actuality that involves no potency, limitation or reception. A model supplies the predicate on its type of determinations; Lean fixes only its type.",
+    "examples": [
+      "Wisdom, on the classification the purity premise WisdomIsPure (44e39691) asserts."
+    ],
+    "exclusions": [
+      "A limiting, receiving or individuating principle, a potency or a privation.",
+      "Being independently pure of a candidate (IndependentlyPure, PURE_2), which depends on which simple beings a table has (PerfectionSenseRelations.independentlyPure_not_a_content_classification).",
+      "The standard-relative criteria of PurityCriteria (MissesVerdict, UnbackedVerdict and the two standards), which are premises about when a favouring is not pure, not this predicate."
+    ],
+    "open_obligations": [
+      "Which determinations are pure is supplied by each interpretation; no test from more basic vocabulary is on file.",
+      "Which reception it excludes is the reading choice of DISAMB 7938ca3a (RECEPTION_EXCLUDED_BY_PURITY_1); no Lean declaration relates Pure to ReceivedIn, ReceptivePotencyTo or InPotency."
+    ]
+  },
+  "definition_ids": [
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "cf4875cb-6baf-5bf5-8590-84a21777c66c"
   ]
 }

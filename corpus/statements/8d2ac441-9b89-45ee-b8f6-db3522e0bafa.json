@@ -1,7 +1,7 @@
 {
   "id": "8d2ac441-9b89-45ee-b8f6-db3522e0bafa",
   "label": "Whatever HAS_INTELLECT_1 is LIVING_1",
-  "paraphrase": "Open bridge, analyst formulation, unattributed: whatever has intellect lives (LIVING_1: operates from itself, timelessly). After ST I q.18 a.3, where understanding is the highest grade of life and life is grounded in intellect. Not identified with STMT-PURE-ACT-LIVES or the route SelfOperationLife, which conclude LIVING_2 (life present at some time of a duration frame) from the absence of potency, nor with STMT-THINKER-LIVES (bearers of occurring thoughts).",
+  "paraphrase": "Open bridge, analyst formulation, unattributed: whatever has intellect lives (LIVING_1: operates from itself, tenselessly, with no time index). After ST I q.18 a.3, where understanding is the highest grade of life and life is grounded in intellect. Not identified with STMT-PURE-ACT-LIVES or the route SelfOperationLife, which conclude LIVING_2 (life present at some time of a duration frame) from the absence of potency, nor with STMT-THINKER-LIVES (bearers of occurring thoughts).",
   "lean_declaration": "TruthCore.Causality.DeiFiliusAttributeField.IntellectualIsLiving",
   "definition_ids": [
     "f91f5056-8a32-416b-b234-d0e78cd16ce8",

@@ -4,10 +4,13 @@
   "lemma": "contingency",
   "class": "technical",
   "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
     "7d7a0401-4606-522d-b78c-5c12b799e3cf",
     "97f37f5c-7f82-5077-9bb9-6cfc8673631d"
   ],
   "disambiguation_ids": [
-    "35fa7162-6cb3-52e1-ac5b-66afc318c74f"
-  ]
+    "35fa7162-6cb3-52e1-ac5b-66afc318c74f",
+    "aeac9815-e863-4c42-b7be-89602a40ef61"
+  ],
+  "note": "Modal contingency of an individual (CONTINGENCY_1), Kant's empirical contingency (CONTINGENCY_2), or contingency of a fact in the PSR comparison arena (true at the world and false at some accessible world, FACT_VERSUS_BEARER_CONTINGENCY_1, 0671e02a). FACT_VERSUS_BEARER_CONTINGENCY separates the fact and bearer senses."
 }

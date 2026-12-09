@@ -5,10 +5,12 @@
   "class": "technical",
   "definition_ids": [
     "4433942e-aaf6-55a9-b777-66e55638103d",
+    "a909fd1c-bb6b-54d1-a8f1-1a798c5ed129",
     "cf4875cb-6baf-5bf5-8590-84a21777c66c"
   ],
   "disambiguation_ids": [
-    "5921354b-51e6-5da3-8d8c-e9041840fd9f"
+    "5921354b-51e6-5da3-8d8c-e9041840fd9f",
+    "ef3723c0-2efb-4e2b-833d-7b492aa81a25"
   ],
-  "note": "Reception of esse (EsseReceivedIn) and reception of a perfection (ReceivedIn)."
+  "note": "Reception of esse (EsseReceivedIn) and reception of a perfection (ReceivedIn), against cognitive reception, the aptitude for the form of another thing in the q.14 interface (ForeignFormCapacity, a909fd1c). DISAMB ef3723c0 (RECEPTION_POTENCY_ACT_OR_COGNITIVE) relates ReceivedIn and the cognitive sense; no record passes from one to the other."
 }

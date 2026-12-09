@@ -44,6 +44,7 @@ public import TruthCore.Causality.BruteFoundationBoundary
 public import TruthCore.Causality.BruteFoundationDoubling
 public import TruthCore.Causality.BruteFoundationExplanations
 public import TruthCore.Causality.BruteFoundationRoutes
+public import TruthCore.Causality.CalibratedCoverage
 public import TruthCore.Causality.CapacityInterface
 public import TruthCore.Causality.CarrierRepointLinks
 public import TruthCore.Causality.CartesianAdequacy
@@ -135,6 +136,7 @@ public import TruthCore.Causality.ExerciseEndpointControls
 public import TruthCore.Causality.ExistenceAccountIntegration
 public import TruthCore.Causality.ExistenceActuality
 public import TruthCore.Causality.ExistenceSenseRoute
+public import TruthCore.Causality.ExistentialInertia
 public import TruthCore.Causality.ExistentialPriorityOrder
 public import TruthCore.Causality.ExistentialSelfActualization
 public import TruthCore.Causality.ExistsSenseMeaning
@@ -262,6 +264,7 @@ public import TruthCore.Causality.PerAccidensResponses
 public import TruthCore.Causality.PerSeRegressCardinality
 public import TruthCore.Causality.PerfectionOfBeing
 public import TruthCore.Causality.PerfectionPreexistence
+public import TruthCore.Causality.PerfectionSenseRelations
 public import TruthCore.Causality.PerfectionTransferControls
 public import TruthCore.Causality.PerfectionTransferGrounding
 public import TruthCore.Causality.PhysicalGroundControls

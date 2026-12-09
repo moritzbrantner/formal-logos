@@ -1,0 +1,13 @@
+{
+  "id": "718d172a-7850-40ef-920d-c77cdab0e95b",
+  "label": "INERTIA_3, existential, persistence power: a thing persists at a moment giving itself being alone",
+  "term": "existential inertia, persistence-power reading (PersistsBySelfGivingAlone)",
+  "definition": "PersistsBySelfGivingAlone F v x t, over the shared CausalityFrame F: x persists at t in world v of the frame's history (present at t and at some earlier moment), x gives itself esse at t (F.GivesAt v x x t, GIVER_OF_BEING_1, definition 158301bc, strict esse-giving reading), and whatever gives x esse at t is x itself. Ordinary meaning: a thing that, once produced, goes on persisting (PersistsAt: present now and earlier) by giving itself esse after what first gave it esse has ceased. Like the external reading it denies that anything other than x gives x esse at t; unlike it, something (x) does give x esse then.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ExistentialInertia.PersistsBySelfGivingAlone",
+  "definition_ids": [
+    "158301bc-9585-4145-be60-34f08c9f922c",
+    "6e811e85-b983-5988-b20a-f4f3ee83c50e"
+  ],
+  "note": "Analyst definition, attribution deferred. It types the internal self-giving interpretation of the ConcurrentActualization controls (Control.Certificate part 2, selfGiving), the one that Feser's circularity reply targets (passage FESER-INERTIA-REPLY-2021-ARTICLE, attempt 05bc2722 section (b5)). Checked in its module: satisfiable in that control, exclusive with the external reading (definition 12af60e9), and falsifying the strong version ConcurrentlyActualizedByAnother (76d2cc96) for a thing with received esse. At that moment it meets the weak version's requirement (x has a giver, itself), so it does not by itself falsify the weak version ConcurrentlyActualized; that the self-giving control satisfies the weak version is a fact about that control (ConcurrentActualization.Control.Certificate part 2), not a consequence of the predicate. Self-giving is permitted by the type of GivesAt (definition 158301bc says the intended reading excludes it, untyped); whether self-giving of esse is coherent is the open question this reading poses, not settled here."
+}

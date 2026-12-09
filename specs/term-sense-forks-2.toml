@@ -81,7 +81,7 @@ id = "STMT-MOVES-ONLY-AS-IN-ACT-FORMALLY-OR-VIRTUALLY"
 lean = "MovesOnlyAsInActFormallyOrVirtually"
 paraphrase = "IN-ACT_3, inclusive reading (attribution deferred): whatever moves something in a respect is in act in that respect formally or virtually (univoce vel eminentius, ST I q.4 a.2)."
 definitions = ["DEF-IN-ACT-FORMALLY-OR-VIRTUALLY", "DEF-MOTION-AS-REDUCTION"]
-disambiguations = ["DISAMB-IN-ACT"]
+disambiguations = ["DISAMB-IN-ACT", "7d5d7291-2bc1-4614-8107-ccdd29ac62fd"]
 
 [[statement]]
 id = "STMT-NOTHING-FORMALLY-IN-ACT-AND-IN-POTENCY"
@@ -109,7 +109,7 @@ id = "STMT-MOVES-ONLY-AS-VIRTUALLY-IN-ACT"
 lean = "MovesOnlyAsVirtuallyInAct"
 paraphrase = "IN-ACT_2, virtual reading (attribution deferred): whatever moves something in a respect is virtually (eminently) in act in that respect, having the perfection as a power to produce it."
 definitions = ["DEF-IN-ACT-VIRTUALLY", "DEF-MOTION-AS-REDUCTION"]
-disambiguations = ["DISAMB-IN-ACT"]
+disambiguations = ["DISAMB-IN-ACT", "7d5d7291-2bc1-4614-8107-ccdd29ac62fd"]
 
 [[statement]]
 id = "STMT-NOTHING-VIRTUALLY-IN-ACT-AND-IN-POTENCY"

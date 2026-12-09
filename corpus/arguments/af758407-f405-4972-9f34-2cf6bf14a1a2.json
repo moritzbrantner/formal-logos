@@ -11,15 +11,18 @@
   "meaning": "Strength order registration: the immensity sense bridge 8bf775e9 entails its narrowed form, whose antecedent adds presence to all whenever they are. Application only; it establishes neither.",
   "definition_ids": [
     "1335688a-d3f2-492e-9b71-c8062280fe16",
+    "158301bc-9585-4145-be60-34f08c9f922c",
     "641c767b-4289-4d92-b900-da7ad603d282",
     "92c03350-6809-497d-b123-2ffb11c0e0c1",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "1d8890c0-afe2-5cdb-a400-0bbd4b79053d",
     "bf2f30d1-609f-4b23-b819-786d877b949c"
   ],
   "disambiguation_ids": [
     "3fc3ee02-c3cc-4a61-9724-914d9d07b0dd",
     "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
-    "587c53cf-c2a8-51f6-b8c1-013e67756dc6"
+    "587c53cf-c2a8-51f6-b8c1-013e67756dc6",
+    "de4fd949-0afd-4829-bc48-b1ac70ddc5d8"
   ],
   "sense_bridges": [
     {
@@ -32,6 +35,13 @@
       "term": "IMMENSE",
       "from": "f9a7bc6c-f847-4f4c-9cf8-9f8d1cdcc5bf",
       "to": "1bf8b401-ddd3-459a-bc15-67083eb8d2f1",
+      "statement_id": "a3913182-5557-4e8b-80d1-3771a57c3a03",
+      "role": "conclusion"
+    },
+    {
+      "term": "GIVER_OF_BEING",
+      "from": "8ea83252-7719-4226-acc0-dbd6124248c4",
+      "to": "b1e2677c-b7b2-443d-9eeb-9f0d49f6fe03",
       "statement_id": "a3913182-5557-4e8b-80d1-3771a57c3a03",
       "role": "conclusion"
     }

@@ -1,6 +1,6 @@
 {
   "id": "16c40fbe-8a86-464a-a868-384103e11304",
-  "label": "Conceptual content: a world-proposition is a determination contained in a concept of x, a primitive",
+  "label": "DETERMINATION_1: a world-proposition is a determination contained in a concept of x, a primitive",
   "term": "conceptual content (the ConceptRelation field contains)",
   "definition": "ConceptContent C x φ := C.contains x φ, for a concept relation C (a value of the structure ConceptRelation W B, its own type, so that a concept is never silently an essence relation), a being x and a world-proposition φ over the frame's points: φ is a determination contained in the concept C of x. A wrapper over the primitive field ConceptRelation.contains of TruthCore.Ontology.ExistenceInEssence, constrained only by the premises that use it: Kant's thesis in conceptual form (ExistenceNotConceptual), concept adequacy (ConceptAdequateToEssence, whatever lies in the nature is contained in the concept) and the identity-to-concept bridge (IdentityInConcept). Which concept is meant (one formed from the being's relations to its effects, or one adequate to its nature) is fixed by which of these premises hold of the supplied relation, not by this definition.",
   "basis": "stipulative",

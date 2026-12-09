@@ -1,6 +1,6 @@
 {
   "id": "3c4983de-0041-4439-a498-2e055b0f1529",
-  "label": "Hume's cause carrier: frame relata and history, contiguity, resemblance and felt determination",
+  "label": "DETERMINATION_4 carrier: Hume's relata and history, contiguity, resemblance and felt determination",
   "term": "Hume's cause carrier (typed relata and components)",
   "definition": "HumeCauseCarrier W B T R: a causality frame (CausalityFrame, owner decision #1784) whose beings are Hume's relata and whose temporal history locates them, plus three unconstrained primitives: contiguous v a b (a and b are contiguous in history v), resembles a a' (a' is similar to a) and determines a b (custom determines the mind from the idea of a to the idea of b). Priority is defined, not primitive: Precedes H v a b says that a begins strictly before b begins (BeginsAt at moments s < t). Constant conjunction is defined from resemblance, priority and contiguity.",
   "basis": "stipulative",

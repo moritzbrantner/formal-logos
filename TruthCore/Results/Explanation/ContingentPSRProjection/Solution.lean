@@ -1,6 +1,7 @@
 module
 
 public import TruthCore.Explanation.ContingentPSRProjection
+public import TruthCore.Results.Explanation.ContingentExistenceScope.Solution
 public import TruthCore.Results.Explanation.PSRStrength.Solution
 
 @[expose] public section
@@ -18,13 +19,12 @@ coverage bridge at the same actual world and for the same being. -/
 theorem localExistenceOfContingentFacts {W B F : Type} (A : Arena W B F)
     (tokens : W → Reason B → ExistenceFact B → Prop) (w : W)
     (hPSR : ContingentPSR A w) (hProjection : ExistenceProjectionAt A tokens w) :
-    NoBruteContingentExistenceAt ⟨A.ontic, tokens⟩ w := by
-  intro x hx
-  have hFact : Contingent A w (A.exist x) := by
-    obtain ⟨hActual, v, hAccessible, hAbsent⟩ := hx
-    exact ⟨hProjection.1.1 x hActual, v, hAccessible,
-      fun hTrue => hAbsent (hProjection.1.2 x v hAccessible hTrue)⟩
-  exact hProjection.2 x hx (hPSR (A.exist x) hFact)
+    NoBruteContingentExistenceAt ⟨A.ontic, tokens⟩ w :=
+  TruthCore.Results.Explanation.ContingentExistenceScope.localExistenceOfContingentExistence
+    A tokens w
+    (TruthCore.Results.Explanation.ContingentExistenceScope.contingentExistenceOfContingentPSR
+      A w hPSR)
+    hProjection
 
 /-- Same `ground false` arena on both sides. The reason-token assignment is the
 only change; no claim about metaphysical bruteness follows. -/

@@ -7,5 +7,8 @@
   "interpretation_of": "50df1fd8-8c2a-5dd5-8f9b-33f7994f51c6",
   "interpretation": "Sibling reading of AQUINAS-ST-I-Q4-A2-PERFECTION-IN-CAUSE-A. It keeps that claim's reading of 'effect' as a thing whose being the cause causes. It differs in two ways. (1) Perfection scope: it reads 'quidquid perfectionis est in effectu' as the perfections the effective cause produces in that thing. The passage grounds the principle in 'effectus praeexistit virtute in causa agente', the effect as this agent produces it. The sibling claim instead reads every perfection the thing has, which needs the further premise that the cause of a thing's being produces each of them. (2) Mode: it constrains only the cause's act, 'vel secundum eandem rationem … vel eminentiori modo', with one inclusive InAct on the cause side. The sibling's statement uses one InAct on both sides. The passage states its principle for every effective cause, univocal or equivocal ('ut homo generat hominem'; the sun). This reading restricts it to causes of a thing's being, which is narrower. The 'more perfect mode' sentence that follows, and the application 'omnium rerum perfectiones' to God as first cause, are not part of this reading.",
   "attribution": "The passage states that whatever perfection is in the effect must be found in the effective cause, univocally or more eminently; read with 'effect' as a thing whose being the cause causes and the perfection as one the cause produces in it, it states that whatever causes a thing's being has, formally or eminently, every perfection it causes in that thing, which is the premise.",
-  "status": "formalized"
+  "status": "formalized",
+  "disambiguation_ids": [
+    "7d5d7291-2bc1-4614-8107-ccdd29ac62fd"
+  ]
 }

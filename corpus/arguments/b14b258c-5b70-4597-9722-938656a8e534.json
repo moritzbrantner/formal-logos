@@ -1,6 +1,6 @@
 {
   "id": "b14b258c-5b70-4597-9722-938656a8e534",
-  "label": "Every pure perfection at roots, from own-nature carriage and purity REQUIRES_LACK_2",
+  "label": "Every PURE_1 perfection at roots, from own-nature carriage and purity REQUIRES_LACK_2",
   "premise_statement_ids": [
     "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
     "7f26189b-7def-4a16-84ab-6369065ced51",
@@ -21,6 +21,7 @@
     "34b90f09-77b7-47dd-b576-9fcaf6a0cca7",
     "3f8e5e3c-e85a-4388-af9c-4da1c8a02069",
     "8e1ba83c-04e3-4bd3-8e25-e0c532a703a6",
+    "90a8df4b-7a8d-4773-b937-65248be628ea",
     "52352824-6be9-53c6-83d4-82fed9a08cbb",
     "d8e2ed12-8089-5202-ae51-e807cf611c76",
     "65e38ffa-5a1c-55d0-935c-6538d843b780",
@@ -33,7 +34,8 @@
     "dc9c0a1b-1759-5b1c-9ab9-ee7bea8847b7",
     "b1640e51-d7d4-5a80-9992-29fa1ded8048",
     "567c3e74-9514-52d9-b3b6-f5a3af078784",
-    "ee069ef5-6459-4e92-aeea-ab8c64068c54"
+    "ee069ef5-6459-4e92-aeea-ab8c64068c54",
+    "e3357539-06c0-4b22-a646-f9452848b6a9"
   ],
   "strong_version_needed": {
     "7f26189b-7def-4a16-84ab-6369065ced51": "Carriage in the root constrains only conditions of the root's own nature. With the weaker XN (b2d6ac16) the excluding condition may lie in another being's nature, which carriage in the root does not reach, so the conclusion does not follow.",

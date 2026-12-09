@@ -1,0 +1,66 @@
+{
+  "snapshot": {
+    "kind": "web_snapshot",
+    "source_id": "c72508cc-5816-457c-8356-43d682ff364e",
+    "source_url": "https://link.springer.com/article/10.1007/s11098-020-01482-3",
+    "retrieved_at": "2026-12-05T23:12:05Z",
+    "sha256": "sha256:b4ee44025d2a1c7f70b1175af33700270e099fe5d768bc7a648ba4fbbf6b140f",
+    "encoding": "utf-8",
+    "language": "eng",
+    "license": "CC BY 4.0, as stated by the publisher. Only source metadata, hashes, locators and analytical paraphrases are committed."
+  },
+  "passages": [
+    {
+      "id": "e8963eed-71a3-4b36-90bd-2be7e6892956",
+      "label": "Koons and Pruss, Skepticism and sufficient reason, section 2",
+      "locator": "Skepticism and the principle of sufficient reason, §2",
+      "html_selector": {
+        "heading": "2 Restricting the PSR to natural facts"
+      },
+      "text_sha256": "sha256:cc465b4960c787c75afb12b31163f890088d8c5464a56df41c9206eb35bb374c",
+      "incipit": "2 Restricting the PSR to natural facts\nOne very strong version of the",
+      "claim_locator_prefixes": [
+        "§2"
+      ]
+    },
+    {
+      "id": "82089e79-c0bb-4611-8144-a3d345e56ae1",
+      "label": "Koons and Pruss, Skepticism and sufficient reason, section 4",
+      "locator": "Skepticism and the principle of sufficient reason, §4",
+      "html_selector": {
+        "heading": "4 Symmetry considerations and a priori knowledge"
+      },
+      "text_sha256": "sha256:dc4f9f21890062662396c61b93a7c4c1d63aef984f54228570cba900efd907aa",
+      "incipit": "4 Symmetry considerations and a priori knowledge\nThe skeptical scenarios",
+      "claim_locator_prefixes": [
+        "§4"
+      ]
+    },
+    {
+      "id": "62102a9a-7132-4030-a135-b9a288bf87da",
+      "label": "Koons and Pruss, Skepticism and sufficient reason, section 7",
+      "locator": "Skepticism and the principle of sufficient reason, §7",
+      "html_selector": {
+        "heading": "7 Objection from neo-Humeanism"
+      },
+      "text_sha256": "sha256:a75898eedea036f2da85833b4eff8c8b40db898677ee3ff9c7f1f4c21c884f31",
+      "incipit": "7 Objection from neo-Humeanism\nSuppose that we are Neo-Humeans, like David",
+      "claim_locator_prefixes": [
+        "§7"
+      ]
+    },
+    {
+      "id": "ce2e94dc-c0bd-4532-8455-50b84d5eed01",
+      "label": "Koons and Pruss, Skepticism and sufficient reason, section 9",
+      "locator": "Skepticism and the principle of sufficient reason, §9",
+      "html_selector": {
+        "heading": "9 A more direct argument"
+      },
+      "text_sha256": "sha256:e6baa76debb7287664e7bef1880e0329f51df82e30de4822d7d7ec2a57160778",
+      "incipit": "9 A more direct argument\nHere is a more direct argument from the denial of",
+      "claim_locator_prefixes": [
+        "§9"
+      ]
+    }
+  ]
+}

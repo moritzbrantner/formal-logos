@@ -1,6 +1,6 @@
 {
   "id": "32695660-361c-5a8b-a45d-5681110f3db1",
-  "label": "Every real determination of a nonrecipient is a pure perfection",
+  "label": "Every real determination of a nonrecipient is a PURE_1 perfection",
   "legacy_id": "STMT-NON-RECIPIENT-DETERMINATIONS-ARE-PURE",
   "paraphrase": "OPEN analyst generalization of ST I q.7 a.1 co.: every real determination of a being that is no recipient is a pure perfection. The passage says a form is determined and has its amplitude contracted by the matter that receives it (that reception is the only source of limitation is the analyst's; q.7 a.2 contracts a subsistent created form's esse without matter), and that an undetermined form has the character of the perfect; extending this from form and esse to every real determination, and holding that the other non-pure determinations of DEF-PURE-PERFECTION (individuating principles, potencies, privations) occur only in recipients, is the analyst's.",
   "lean_declaration": "TruthCore.Causality.ReceptionLimitation.NonRecipientDeterminationsArePure",
