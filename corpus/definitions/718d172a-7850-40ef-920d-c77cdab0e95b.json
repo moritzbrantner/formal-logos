@@ -2,7 +2,7 @@
   "id": "718d172a-7850-40ef-920d-c77cdab0e95b",
   "label": "INERTIA_3, existential, persistence power: a thing persists at a moment giving itself being alone",
   "term": "existential inertia, persistence-power reading (PersistsBySelfGivingAlone)",
-  "definition": "PersistsBySelfGivingAlone F v x t, over the shared CausalityFrame F: x persists at t in world v of the frame's history (present at t and at some earlier moment), x gives itself esse at t (F.GivesAt v x x t, GIVER_OF_BEING_1, definition 158301bc), and whatever gives x esse at t is x itself. Ordinary meaning: a thing that, once produced, keeps itself in esse by its own giving after what first gave it esse has ceased. Like the external reading it denies that anything other than x gives x esse at t; unlike it, something (x) does give x esse then.",
+  "definition": "PersistsBySelfGivingAlone F v x t, over the shared CausalityFrame F: x persists at t in world v of the frame's history (present at t and at some earlier moment), x gives itself esse at t (F.GivesAt v x x t, GIVER_OF_BEING_1, definition 158301bc, strict esse-giving reading), and whatever gives x esse at t is x itself. Ordinary meaning: a thing that, once produced, goes on persisting (PersistsAt: present now and earlier) by giving itself esse after what first gave it esse has ceased. Like the external reading it denies that anything other than x gives x esse at t; unlike it, something (x) does give x esse then.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.ExistentialInertia.PersistsBySelfGivingAlone",
   "definition_ids": [
