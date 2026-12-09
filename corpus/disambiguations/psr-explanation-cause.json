@@ -7,14 +7,14 @@
     "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
     "54db094b-3291-573d-ae9c-0f24162af2cf"
   ],
-  "resolution": "A stipulated explanatory reason for a world-relative existence fact (DEF-PSR-REASON) is not interchangeable with a distinct efficient cause of the existing individual (DEF-PSR-EXTERNAL-CAUSE). The first certified case satisfies existence-PSR while not every existent has a distinct existing cause (its concrete witness has no causes at all, but the certified type exposes only the failure of EveryExistentExternallyCaused). Whether an intrinsic reason counts as a genuinely sufficient metaphysical explanation remains open, so this result establishes formal non-entailment rather than metaphysical success.",
+  "resolution": "A stipulated explanatory reason for a world-relative existence fact (DEF-PSR-REASON) is not interchangeable with a distinct efficient cause of the existing individual (DEF-PSR-EXTERNAL-CAUSE). The first certified case satisfies existence-PSR while not every existent has a distinct existing cause (its concrete witness has no causes at all, but the certified type exposes only the failure of EveryExistentExternallyCaused). Whether an intrinsic reason counts as a genuinely sufficient metaphysical explanation remains open, so this result establishes formal non-entailment rather than metaphysical success. Declaration-only re-point (#2323): sense _1, a stipulated explanatory reason for a world-relative existence fact, now points to the field ExistencePSR.Model.explains instead of the Reason token type (intrinsic or circumstance), which only classifies candidate reasons; the definition and its meaning are unchanged.",
   "term_label": "REASON_OR_CAUSE_OF_EXISTENCE",
   "senses": [
     {
       "id": "bdf60904-9e67-475a-be29-f50e6e847c09",
       "label": "REASON_OR_CAUSE_OF_EXISTENCE_1",
       "definition_id": "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
-      "lean_declaration": "TruthCore.Explanation.ExistencePSR.Reason"
+      "lean_declaration": "TruthCore.Explanation.ExistencePSR.Model.explains"
     },
     {
       "id": "0d9d4b38-c687-49ee-9de3-47237170dd29",

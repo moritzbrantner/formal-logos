@@ -209,6 +209,8 @@ fn record_inclusions(root: &Path) {
         root,
         &corpus.entries("disambiguations"),
         &corpus.entries("statements"),
+        &corpus.entries("arguments"),
+        &corpus.entries("results"),
         &exporter(root),
     )
     .unwrap();
@@ -312,6 +314,84 @@ fn a_stronger_sense_under_a_negation_includes_nothing() {
     // A's type is `fixB ∧ ¬ fixD`: it denies T_3 and states T_1.
     let fixture = fixture("negated", ("stmtNeg", BOTH), STRONG_D, true);
     fails_with(&fixture.0, MIXING);
+}
+
+#[test]
+fn a_newly_linked_sense_stays_used_before_regeneration() {
+    // The type directly states both senses, but the original export only
+    // looked for T_1. Adding T_3 changes the corpus without changing Lean.
+    let fixture = fixture("new-link", ("stmtBoth", WEAKER), ("stmtWeak", WEAKER), true);
+    passes(&fixture.0);
+    let mut statement = read(&fixture.0, STMT_A);
+    statement["definition_ids"] = json!(BOTH);
+    write(&fixture.0, STMT_A, &statement);
+    let checked = run(&fixture.0, &["check"]);
+
+    // Triage reads allowlisted arguments, so register this mixing after
+    // running check without an allowlist exception.
+    let mut allowlist = read(&fixture.0, truth::senses::ALLOWLIST);
+    allowlist["arguments"][ARGUMENT_ID] = json!({"T": [SENSE_1, SENSE_3]});
+    write(&fixture.0, truth::senses::ALLOWLIST, &allowlist);
+    let triaged = run(
+        &fixture.0,
+        &["--json", "senses", "triage", "--argument", ARGUMENT_ID],
+    );
+    let stderr = String::from_utf8_lossy(&checked.stderr);
+    assert!(
+        triaged.status.success(),
+        "{}",
+        String::from_utf8_lossy(&triaged.stderr)
+    );
+    let output: Value = serde_json::from_slice(&triaged.stdout).unwrap();
+    let proposal = &output["entries"][0];
+    assert_eq!(proposal["argument_id"], ARGUMENT_ID);
+    assert!(
+        !checked.status.success()
+            && stderr.contains(MIXING)
+            && proposal["evidence"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .all(|evidence| { !evidence.as_str().unwrap().starts_with("over-link:") }),
+        "check: {stderr}\ntriage: {proposal}"
+    );
+
+    record_inclusions(&fixture.0);
+    let generated = fs::read(fixture.0.join(inclusions::FILE)).unwrap();
+    statement["definition_ids"]
+        .as_array_mut()
+        .unwrap()
+        .reverse();
+    write(&fixture.0, STMT_A, &statement);
+    record_inclusions(&fixture.0);
+    assert_eq!(
+        fs::read(fixture.0.join(inclusions::FILE)).unwrap(),
+        generated
+    );
+}
+
+#[test]
+fn a_legacy_export_keeps_links_and_preserves_inclusion_edges() {
+    let fixture = fixture("legacy-coverage", STRONG, STRONG_D, true);
+    passes(&fixture.0);
+
+    let mut export = read(&fixture.0, inclusions::FILE);
+    for record in export["records"].as_object_mut().unwrap().values_mut() {
+        record.as_object_mut().unwrap().remove("candidates");
+    }
+    write(&fixture.0, inclusions::FILE, &export);
+    fails_with(&fixture.0, MIXING);
+    let corpus = truth::Corpus::load(&fixture.0).unwrap();
+    let loaded = inclusions::load(
+        &fixture.0,
+        &corpus.entries("disambiguations"),
+        &corpus.entries("statements"),
+        &corpus.entries("arguments"),
+        &corpus.entries("results"),
+    )
+    .unwrap();
+    assert!(loaded.stale.is_empty());
+    assert!(loaded.edges.contains(&(SENSE_3.into(), SENSE_1.into())));
 }
 
 #[test]
@@ -455,5 +535,165 @@ fn a_retired_sense_would_mix_only_where_it_is_used_on_its_own() {
     assert_eq!(
         report(&unrecorded.0)["retired"][0]["would_mix"],
         json!([ARGUMENT_ID, ARGUMENT_AB_ID])
+    );
+}
+
+const STMT_MARKED: &str = "TruthCore.Fix.stmtMarked";
+const FIX_AB: &str = "TruthCore.Fix.fixAB";
+
+/// The fixture with A (`stmtMarked`, binder `P`) linking T_3 and T_1 and D
+/// in T_1 alone, `P` marked neutral for T, and the file written with A's
+/// binder and, unless `fillings` is `None`, the marker's fillings in
+/// RES-AB's theorem (ARG-AB lists A). The marker counting is all that keeps
+/// T_3 unused (#2380).
+fn marked_fixture(name: &str, fillings: Option<Value>) -> Fixture {
+    marked_fixture_with(name, fillings, false)
+}
+
+/// [`marked_fixture`]; with `unbound`, RES-AB is first re-pointed at ARG-BC,
+/// so no result binds A and the export scans no theorem.
+fn marked_fixture_with(name: &str, fillings: Option<Value>, unbound: bool) -> Fixture {
+    let fixture = fixture(name, ("stmtMarked", BOTH), ("stmtWeak", WEAKER), false);
+    let root = &fixture.0;
+    // A states T_1 and has a free proposition `P`; in a namespace, so that
+    // `truth check` finds its signature.
+    let mut solution = fs::read_to_string(root.join(SOLUTION)).unwrap();
+    solution.push_str(
+        "namespace TruthCore.Fix\ndef stmtMarked (P : Prop) : Prop := fixB ∧ P\nend TruthCore.Fix\n",
+    );
+    fs::write(root.join(SOLUTION), solution).unwrap();
+    let mut disambiguation = read(root, DISAMBIGUATION);
+    disambiguation["neutral_parameters"] = json!([{"declaration": STMT_MARKED,
+        "parameter": "P", "reason": "a free proposition, no sense of T"}]);
+    write(root, DISAMBIGUATION, &disambiguation);
+    let mut described = exporter(root);
+    let mut spans = described.pop().unwrap();
+    described.push(
+        json!({"record": STMT_MARKED, "found": true, "direct": [FIX_B],
+        "positive": [FIX_B], "binders": ["P"], "unfolded": [STMT_MARKED]}),
+    );
+    for (name, prefix) in [(STMT_MARKED, "def stmtMarked"), (FIX_AB, "theorem fixAB")] {
+        let line = line_of(root, prefix);
+        spans["spans"][name] =
+            json!({"module": "TruthCore.Fix.Solution", "start": line, "end": line});
+    }
+    if unbound {
+        let mut result = read(root, "corpus/results/00-RES-AB.json");
+        // Re-pointed at ARG-BC, which does not list A.
+        result["argument_id"] = json!("79139f8b-4871-5213-9292-b73e0ee11a7d");
+        write(root, "corpus/results/00-RES-AB.json", &result);
+    }
+    if let Some(fillings) = fillings {
+        let theorems = if unbound {
+            json!([])
+        } else {
+            json!([{"theorem": FIX_AB, "found": true, "fillings": fillings}])
+        };
+        described.push(json!({"neutral_declaration": STMT_MARKED, "parameter": "P",
+            "index": 0, "own": [FIX_B], "theorems": theorems,
+            "unfolded": [STMT_MARKED, FIX_AB]}));
+    }
+    described.push(spans);
+    let corpus = truth::Corpus::load(root).unwrap();
+    let data = inclusions::build(
+        root,
+        &corpus.entries("disambiguations"),
+        &corpus.entries("statements"),
+        &corpus.entries("arguments"),
+        &corpus.entries("results"),
+        &described,
+    )
+    .unwrap();
+    fs::write(root.join(inclusions::FILE), inclusions::render(&data)).unwrap();
+    fixture
+}
+
+fn neutral_status(root: &Path) -> Value {
+    let output = run(root, &["--json", "senses", "neutral"]);
+    assert!(
+        output.status.success(),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    let value: Value = serde_json::from_slice(&output.stdout).unwrap();
+    value["checks"][0].clone()
+}
+
+#[test]
+fn a_neutral_marker_counts_only_with_respectful_fillings() {
+    // A theorem variable fills P: the marker counts, T_3 is vocabulary.
+    let variable = marked_fixture(
+        "marker-variable",
+        Some(json!([{"filler": "P", "variable": true}])),
+    );
+    passes(&variable.0);
+    assert_eq!(neutral_status(&variable.0)["counts"], json!(true));
+    // A filler reaching T_3's declaration (the hostile filling of #2380):
+    // the binder stays open and the argument mixes.
+    let hostile = marked_fixture(
+        "marker-hostile",
+        Some(json!([{"filler": "P", "variable": true},
+                    {"filler": "fixD", "reaches": [FIX_D]}])),
+    );
+    fails_with(&hostile.0, MIXING);
+    let status = neutral_status(&hostile.0);
+    assert_eq!(status["counts"], json!(false));
+    assert!(
+        status["reason"].as_str().unwrap().contains(FIX_D),
+        "{status}"
+    );
+    // A filler reaching only the declaration's own sense passes.
+    let own = marked_fixture(
+        "marker-own",
+        Some(json!([{"filler": "fixB", "reaches": [FIX_B]}])),
+    );
+    passes(&own.0);
+    // No fillings recorded: the conservative fallback.
+    let missing = marked_fixture("marker-missing", None);
+    fails_with(&missing.0, MIXING);
+    assert_eq!(neutral_status(&missing.0)["counts"], json!(false));
+    // A new result binding A after the export: falls back until regenerated.
+    let grown = marked_fixture(
+        "marker-grown",
+        Some(json!([{"filler": "P", "variable": true}])),
+    );
+    let mut result = read(&grown.0, "corpus/results/00-RES-AB.json");
+    result["id"] = json!("0f0e0d0c-0b0a-4909-8807-060504030201");
+    result["label"] = json!("B, from A (again)");
+    result["legacy_id"] = json!("RES-AB-AGAIN");
+    result["theorem"] = json!("TruthCore.Fix.fixBC");
+    write(&grown.0, "corpus/results/02-RES-AB-AGAIN.json", &result);
+    let corpus = truth::Corpus::load(&grown.0).unwrap();
+    let checks = truth::senses::neutral_checks(&grown.0, &corpus).unwrap();
+    let key = ("T".to_owned(), STMT_MARKED.to_owned(), "P".to_owned());
+    assert!(
+        checks[&key].as_ref().unwrap_err().contains("changed"),
+        "{checks:?}"
+    );
+}
+
+#[test]
+fn a_neutral_marker_on_an_unbound_declaration_does_not_count() {
+    // No result binds A: no binding data, so the marker does not count even
+    // though its (empty) entry is fresh; ARG-AD (no result) would otherwise
+    // hide its mixing.
+    let unbound = marked_fixture_with(
+        "marker-unbound",
+        Some(json!([{"filler": "P", "variable": true}])),
+        true,
+    );
+    let corpus = truth::Corpus::load(&unbound.0).unwrap();
+    let checks = truth::senses::neutral_checks(&unbound.0, &corpus).unwrap();
+    let key = ("T".to_owned(), STMT_MARKED.to_owned(), "P".to_owned());
+    let reason = checks[&key].as_ref().unwrap_err();
+    assert!(reason.contains("no result binds"), "{reason}");
+    let status = neutral_status(&unbound.0);
+    assert_eq!(status["counts"], json!(false));
+    assert!(
+        status["reason"]
+            .as_str()
+            .unwrap()
+            .contains("no result binds"),
+        "{status}"
     );
 }

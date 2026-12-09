@@ -1,0 +1,10 @@
+{
+  "id": "64065447-b27a-440e-ab71-44ec81e6b457",
+  "label": "Verified matched controls for local choice transport (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "7cae1111-3537-41c9-8ca8-b22db62689bd",
+  "rule": "Evaluate the same finite history map and outcome predicates before and after the extra history joins the selected target cell",
+  "meaning": "Both assignments have one fixed moment and agent with all histories available. The map is an involution, outcomes move with it, every source member lands in the selected target cell, and at least one available history has the target outcome. In the first assignment an entire available target cell is covered and can guarantee the target, while the other pair lacks coverage. In the second the extra member destroys local coverage and no available cell guarantees the target. These assignments distinguish the formal conditions without interpreting the choice map as a productive power.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

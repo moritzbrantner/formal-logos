@@ -6,8 +6,11 @@
   "lean_declaration": "TruthCore.Causality.RootWiring.Control.Certificate",
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "ce8ccc1a-4f9a-5904-a10c-548778d79b66",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"
+  ],
+  "disambiguation_ids": [
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

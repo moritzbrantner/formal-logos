@@ -1,6 +1,6 @@
 {
   "id": "11838677-c614-4246-bc0b-387b4c6b4789",
-  "label": "KT route frame entails the T schema of the route's NECESSARY_2 box",
+  "label": "KT route frame entails the T schema of the route frame's NECESSARY_17 box",
   "argument_id": "6799f3f0-d11c-40ee-9432-c8c259c8e448",
   "challenge_module": "TruthCore.Results.Causality.NecessarySenseBridges.Challenge",
   "solution_module": "TruthCore.Results.Causality.NecessarySenseBridges.Solution",

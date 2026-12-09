@@ -1,0 +1,11 @@
+{
+  "id": "3ca0e295-256e-4681-9b30-5b3e510bf38a",
+  "label": "MIRROR_2 outcome power covariance from transport of a guaranteeing choice",
+  "argument_id": "475a6389-248b-4bf7-af91-8b7f4ed79ffc",
+  "challenge_module": "TruthCore.Results.Modal.MirrorChoiceTransport.Challenge",
+  "solution_module": "TruthCore.Results.Modal.MirrorChoiceTransport.Solution",
+  "theorem": "TruthCore.Results.Modal.MirrorChoiceTransport.covarianceOfLocalChoices",
+  "comparator_config": "results/3ca0e295-256e-4681-9b30-5b3e510bf38a/comparator.json",
+  "status": "solution-present",
+  "description": "The hypothetical actual-class power supplies an available guaranteeing choice. Pick an available target choice with a source witness for every history in its cell. Every such source witness realizes the actual description, so its image realizes the CPT-class description. The resulting target guarantee supplies the productive power of the same being under the target interpretation. The agent, base-history world, history-to-world map and description remain fixed."
+}

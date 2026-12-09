@@ -1,0 +1,9 @@
+{
+  "id": "104d3e9a-f6e7-4e00-bee9-17bc70cab6f1",
+  "label": "Coverage of a target choice cell by the image of a source choice cell",
+  "term": "Target choice cell coverage",
+  "definition": "For a fixed agent, moment and history map, CellBack holds when every history in the selected target cell is the image of a history in the selected source cell.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.MirrorChoiceTransport.CellBack",
+  "note": "The relation is local to the selected pair of cells. If a target cell includes both a transported history and an extra history with no source in the original cell, then coverage fails even if the map is an involution on all histories and every source member lands in the target cell. Availability of the target cell has a separate premise. The guarantee after transport also depends on the relevant outcome predicate moving with histories."
+}

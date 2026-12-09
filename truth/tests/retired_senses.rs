@@ -912,8 +912,8 @@ fn the_ratchet_lists_a_new_misregistered_retirement() {
 const REPOINTED: &str = "TruthCore.Fix.FixDictionaryThin";
 const DEF_OTHER: &str = "8e5b0f3c-6a1d-4c7e-9b2a-3f4d5e6a7b8c";
 
-/// Base: T_3 active, ARG-AD allowlisted with T_1 and T_3; head: `edit`
-/// applied to T_3 and to the working tree, committed.
+/// Base: T_3 active, ARG-AD allowlisted with T_1 and T_3, a schema-2
+/// inclusion export; head: `edit` applied to T_3 and the working tree.
 fn repoint_fixture(name: &str, edit: impl FnOnce(&Path, &mut Value)) -> Fixture {
     let fixture = fixture(name);
     git(&fixture.0, &["init", "-q"]);
@@ -924,8 +924,19 @@ fn repoint_fixture(name: &str, edit: impl FnOnce(&Path, &mut Value)) -> Fixture 
         .remove("retired");
     write(&fixture.0, DISAMBIGUATION, &disambiguation);
     write_allowlist(&fixture.0, &[SENSE_1, SENSE_3]);
+    let statement = read(&fixture.0, "corpus/statements/03-STMT-D.json");
+    let declaration = statement["lean_declaration"].as_str().unwrap();
+    let inclusions = truth::senses::inclusions::FILE;
+    write(
+        &fixture.0,
+        inclusions,
+        &json!({"schema_version": 2, "inputs": truth::senses::inclusions::inputs(&fixture.0),
+                "inclusions": {}, "spans": {}, "contexts": {},
+                "records": {declaration: {"direct": [], "positive": [], "unfolded": []}}}),
+    );
     git(&fixture.0, &["add", "-A"]);
     git(&fixture.0, &["commit", "-q", "-m", "base"]);
+    fs::remove_file(fixture.0.join(inclusions)).unwrap();
     edit(&fixture.0, &mut disambiguation["senses"][2]);
     write(&fixture.0, DISAMBIGUATION, &disambiguation);
     git(&fixture.0, &["add", "-A"]);

@@ -80,28 +80,21 @@
     {
       "term": "SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY",
       "from": "38164f24-cbfb-49ce-a7a0-ebd6042ab2a0",
-      "to": "e4bdefd6-1886-464a-beef-cb63cd6d8cf8",
+      "to": "49b50782-3926-4d99-92ff-24d820b34862",
       "statement_id": "1822b59d-1040-57e4-8991-f7862db26355",
       "role": "premise"
     },
     {
       "term": "SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY",
       "from": "c24717be-74ef-4136-8db2-a3c98336b9c6",
-      "to": "e4bdefd6-1886-464a-beef-cb63cd6d8cf8",
-      "statement_id": "1822b59d-1040-57e4-8991-f7862db26355",
-      "role": "premise"
-    },
-    {
-      "term": "SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY",
-      "from": "49b50782-3926-4d99-92ff-24d820b34862",
-      "to": "e4bdefd6-1886-464a-beef-cb63cd6d8cf8",
+      "to": "49b50782-3926-4d99-92ff-24d820b34862",
       "statement_id": "1822b59d-1040-57e4-8991-f7862db26355",
       "role": "premise"
     },
     {
       "term": "SAME_ACT_DETERMINISTIC_RESPONSE_AND_NECESSARY",
       "from": "b43392d6-04f5-4ab5-9780-74c4e4a7b08b",
-      "to": "e4bdefd6-1886-464a-beef-cb63cd6d8cf8",
+      "to": "49b50782-3926-4d99-92ff-24d820b34862",
       "statement_id": "1822b59d-1040-57e4-8991-f7862db26355",
       "role": "premise"
     }

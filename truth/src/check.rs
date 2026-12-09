@@ -3160,8 +3160,13 @@ fn validate(
     // Definitional sense inclusions (#2212): a stale entry would silently
     // drop an inclusion and surface as a misleading mixing error, so it fails
     // here and names the entry and the regeneration command.
-    let (senses_index, stale_inclusions) = sense_index(&disambiguations)?
-        .with_inclusions(root, &disambiguations.iter().collect::<Vec<_>>())?;
+    let (senses_index, stale_inclusions) = sense_index(&disambiguations)?.with_inclusions(
+        root,
+        &disambiguations.iter().collect::<Vec<_>>(),
+        &statements.iter().collect::<Vec<_>>(),
+        &arguments.iter().collect::<Vec<_>>(),
+        &results.iter().collect::<Vec<_>>(),
+    )?;
     if !stale_inclusions.is_empty() {
         return Err(crate::senses::inclusions::stale_error(&stale_inclusions));
     }
@@ -4788,7 +4793,13 @@ fn validate_sense_declarations(disambiguations: &[Record], allowlist: &Allowlist
 /// Python `sense_mixing_warnings`: one summary of allowlisted mixing.
 fn sense_mixing_warnings(root: &Path, loaded: &Loaded) -> Vec<String> {
     let Ok(Ok((index, _))) = sense_index(&loaded.disambiguations).map(|index| {
-        index.with_inclusions(root, &loaded.disambiguations.iter().collect::<Vec<_>>())
+        index.with_inclusions(
+            root,
+            &loaded.disambiguations.iter().collect::<Vec<_>>(),
+            &loaded.statements.iter().collect::<Vec<_>>(),
+            &loaded.arguments.iter().collect::<Vec<_>>(),
+            &loaded.results.iter().collect::<Vec<_>>(),
+        )
     }) else {
         return Vec::new();
     };

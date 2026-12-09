@@ -1,0 +1,31 @@
+{
+  "id": "475a6389-248b-4bf7-af91-8b7f4ed79ffc",
+  "label": "MIRROR_2 outcome power covariance from transport of a guaranteeing choice",
+  "premise_statement_ids": [
+    "cc0a4135-e729-4a79-97de-55eac09d0225",
+    "f243decd-163b-4cab-a78d-827ab973f19f",
+    "e137bfa9-c51b-4051-8ba9-15696edf1558",
+    "98435460-20f9-4aae-bee4-fcda2dd6e191"
+  ],
+  "conclusion_statement_id": "567a23d5-160c-425e-98f2-e22c11a69637",
+  "inference_ids": [
+    "c61fcb63-8ef0-4ba2-a0a2-a1ebe853453f"
+  ],
+  "meaning": "The hypothetical actual-class power supplies an available guaranteeing choice. Pick an available target choice with a source witness for every history in its cell. Every such source witness realizes the actual description, so its image realizes the CPT-class description. The resulting target guarantee supplies the productive power of the same being under the target interpretation. The agent, base-history world, history-to-world map and description remain fixed.",
+  "term_senses": {
+    "MIRROR": "ac9a1a86-4614-4d9a-bb6d-8d28b013354f"
+  },
+  "definition_ids": [
+    "104d3e9a-f6e7-4e00-bee9-17bc70cab6f1",
+    "7147bcb5-56be-414e-8079-46db23329fd9",
+    "8c444e0c-5094-4fb6-9036-8899423a8901",
+    "2ffca475-f8ae-5f4c-a952-e80a94e5a281",
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "c54f0922-eb5c-4abd-9bde-6586e4127424"
+  ],
+  "disambiguation_ids": [
+    "a52f7404-8b4e-5c5a-a9a2-60b500c79109",
+    "dec35f6f-156a-489e-a542-7681a8ab2530",
+    "e5417243-d6f3-4776-9694-40d85bb34ff4"
+  ]
+}

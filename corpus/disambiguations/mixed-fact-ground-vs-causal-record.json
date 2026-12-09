@@ -7,7 +7,7 @@
     "b46db868-0f46-5a62-87b7-b4c9fd555965",
     "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"
   ],
-  "resolution": "The existing polymorphic record structure is reused for joint fact-ground antecedent lists; this does not identify facts with physical events or ground with efficient causation. Both contributor and enabler fields are included in members, avoiding a hidden condition omission. No Exercise, occurs, allowed-scenario sufficiency or graph source predicate is used. The autonomy predicate is a source-motivated open classification, not self-causation, intrinsic productive power or a necessary-bearer definition. Positive and essential labels remain distinct and uninterpreted beyond their tags.",
+  "resolution": "The existing polymorphic record structure is reused for joint fact-ground antecedent lists; this does not identify facts with physical events or ground with efficient causation. Both contributor and enabler fields are included in members, avoiding a hidden condition omission. No Exercise, occurs, allowed-scenario sufficiency or graph source predicate is used. The autonomy predicate is a source-motivated open classification, not self-causation, intrinsic productive power or a necessary-bearer definition. Positive and essential labels remain distinct and uninterpreted beyond their tags. Declaration-only re-point (#2323): sense _2, the causal-exercise use of the shared record, now points to JointGroups.Exercise (the record together with bearers, scenario occurrence, allowed and actual scenarios and exercised records) instead of the bare Groups record, which sense _1's AutonomousFullGround reuses as well and which therefore did not distinguish the two uses; the definition and its meaning are unchanged.",
   "term_label": "SHARED_GROUP_RECORD_FOR_FACT_GROUNDS",
   "senses": [
     {
@@ -20,7 +20,24 @@
       "id": "47326a15-d7db-499f-a337-700c291bcfe7",
       "label": "SHARED_GROUP_RECORD_FOR_FACT_GROUNDS_2",
       "definition_id": "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
-      "lean_declaration": "TruthCore.Causality.JointGroups.Groups"
+      "lean_declaration": "TruthCore.Causality.JointGroups.Exercise"
+    }
+  ],
+  "neutral_parameters": [
+    {
+      "declaration": "TruthCore.Explanation.ExistenceIngredient.AutonomousFullGround",
+      "parameter": "autonomous",
+      "reason": "autonomous : Fact B O → Prop (F → Prop over an Arena's facts) classifies member facts as autonomous, the resolution's 'source-motivated open classification'; in every current filling (a theorem variable in AutonomousGroundNecessity and AutonomousGroundConcrete, mixedAutonomous in ExistenceIngredient.MixedCertificate, autonomous := f = other () in AutonomousGroundConcrete) it selects facts and states neither use of the shared record: not the fact-ground antecedent-list reading (sense 1, whose declaration AutonomousFullGround is reached as such, never written from the binder) nor the causal-exercise record (sense 2, JointGroups.Exercise, which no such declaration reaches) (#2323)."
+    },
+    {
+      "declaration": "TruthCore.Explanation.ExistenceIngredient.AutonomousExistenceIngredient",
+      "parameter": "autonomous",
+      "reason": "autonomous : Fact B O → Prop (F → Prop over an Arena's facts) classifies member facts as autonomous, the resolution's 'source-motivated open classification'; in every current filling (a theorem variable in AutonomousGroundNecessity and AutonomousGroundConcrete, mixedAutonomous in ExistenceIngredient.MixedCertificate, autonomous := f = other () in AutonomousGroundConcrete) it selects facts and states neither use of the shared record: not the fact-ground antecedent-list reading (sense 1, whose declaration AutonomousFullGround is reached as such, never written from the binder) nor the causal-exercise record (sense 2, JointGroups.Exercise, which no such declaration reaches) (#2323)."
+    },
+    {
+      "declaration": "TruthCore.Explanation.AutonomousGroundNecessity.AutonomousFactsNecessaryAt",
+      "parameter": "autonomous",
+      "reason": "autonomous : Fact B O → Prop (F → Prop over an Arena's facts) classifies member facts as autonomous, the resolution's 'source-motivated open classification'; in every current filling (a theorem variable in AutonomousGroundNecessity and AutonomousGroundConcrete, mixedAutonomous in ExistenceIngredient.MixedCertificate, autonomous := f = other () in AutonomousGroundConcrete) it selects facts and states neither use of the shared record: not the fact-ground antecedent-list reading (sense 1, whose declaration AutonomousFullGround is reached as such, never written from the binder) nor the causal-exercise record (sense 2, JointGroups.Exercise, which no such declaration reaches) (#2323)."
     }
   ]
 }

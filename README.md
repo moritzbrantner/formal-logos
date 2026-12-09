@@ -2,12 +2,12 @@
 
 `truth-core` incrementally turns philosophical literature into explicit Lean 4 statements and machine-checked arguments.
 
-The MVP deliberately keeps source evidence, proposition identity, source interpretation, inference, and mechanical verification separate:
+The MVP deliberately keeps source evidence, proposition identity, source interpretation, inference, and mechanical verification separate. A claim attributed to a source takes the whole path; in the current logic-first phase, an analyst formulation of a premise or argument skips the source steps (1, 2 and 4): attribution is deferred and it needs no source, passage or claim record ([Logic first](AGENTS.md#logic-first-attribution-deferred-owner-direction-2026-11-05)):
 
-1. register stable primary works and immutable passage witnesses;
-2. materialize and inspect verified source text before formalization;
+1. for an attributed claim, register stable primary works and immutable passage witnesses;
+2. for an attributed claim, materialize and read the verified source text before formalization;
 3. store statements as independently identified propositions;
-4. link source readings to statements through claims without making provenance part of statement identity;
+4. for an attributed claim, link source readings to statements through claims without making provenance part of statement identity;
 5. represent logical moves as explicit inference applications rather than overloaded graph edges;
 6. compose inference applications into arguments;
 7. state arguments independently in `Challenge.lean` and prove the same statements in `Solution.lean`;
@@ -175,10 +175,10 @@ The homepage is the Worldview Explorer (#2220): one proposition at a time to acc
 
 ## Worker loop
 
-See [`AGENTS.md`](AGENTS.md). The key invariants are:
+See [`AGENTS.md`](AGENTS.md); its [permanent invariants](docs/agent-operations.md#permanent-invariants-full-wording) govern. Two of them, in short:
 
-> A source worker must materialize and read the pinned primary text before formalizing a claim.
+> A source worker must materialize and read the pinned primary text before formalizing a source-derived claim (invariant 2); a logic task's analyst formulation makes no source claim.
 >
-> A proof worker must never smuggle a stronger premise into an existing proof. A missing premise may instead define a separate, explicitly labeled framework branch; investigate its consequences and countermodels, and seek source evidence when making a source-attributed claim.
+> A proof worker must never smuggle a stronger premise into an existing proof (invariant 9). A missing premise may instead define a separate, explicitly labeled framework branch; investigate its consequences and countermodels, and seek source evidence when making a source-attributed claim.
 
 This makes both source uncertainty and failed proof attempts useful: they expose exactly which evidence or philosophical commitment still needs to be reviewed, sourced, and formalized.

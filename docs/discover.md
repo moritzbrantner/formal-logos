@@ -147,8 +147,8 @@ target/release/truth --json discover --target 3273cc64 --premise-pool all --expl
    definitionally equal type, and the goal is searched again with the target
    binder replaced by that projection (at most four choices; each failed choice
    costs one more full search, so a goal with four choices may take up to five
-   times as long). Instances, carriers, predicates and functions are never
-   projected, also behind a definitional alias (`def Pred B := B → Prop`,
+   times as long). A target instance, carrier, predicate or function is
+   skipped, including behind a definitional alias (`def Pred B := B → Prop`,
    Mathlib's `Set B`): binding `R := b.Q` would equate two relations by type
    alone. The binding is explicit and never silent. The choice that closes
    the goal is reported as `projection` and as `bound_to` on the binder, a spec
@@ -167,6 +167,24 @@ target/release/truth --json discover --target 3273cc64 --premise-pool all --expl
    from other premises about the projected field alone) is rejected as
    `projection_unused`, reported only when no other choice succeeds. Rejected
    goals stay out of `--write-spec` drafts.
+
+   **Premise predicate to target field.** If the plain goal and target-binder
+   projections leave the goal open, discovery can specialize a premise's
+   predicate to a direct field used by the target. For example, an authored
+   whole-binder GOD_4 tag on `IsGod` can match the sense's authored
+   `lean_declaration`, `Signature.IsGod`. A field can serve as the authored
+   declaration of senses of several terms. The engine checks for conflicting
+   readings within the premise binder's term. The two predicates must already
+   have definitionally equal types, including their carriers. The engine
+   supplies the structure argument alone and leaves every other binder
+   intact. It refuses to choose between multiple matching fields or to
+   specialize a predicate shared by multiple binders. This uses the same
+   four-choice search budget, minimization, reconstruction and certification.
+   The proof report and spec describe the specialization of the premise
+   under `projection` (`direction: "premise_to_target"`) and its sense ID.
+   An unresolved report lists tried choices and records any type mismatches,
+   dependent binders or ambiguous field choices under
+   `reverse_projections_refused`. The ceiling measurement skips this rule.
 5. **Search.** The hypotheses and the conclusion are delta-expanded through
    every project definition whose type ends in `Prop` (not projections or
    instances), and `duper [*]` runs under `--heartbeats` (thousands, default
@@ -797,7 +815,8 @@ The countermodel probe binds the target and premises as `#discover` binds the
 plain goal and searches the one-point models of `Discover.witness`, of the
 premises alone and of the premises with the negated target. It does not try
 the projection bindings `#discover` tries next (a target binder bound to a
-premise structure's field); it lists them as `projections_untested`, and while
+premise structure's field, or a uniquely tagged premise predicate bound to a
+target field). It lists them as `projections_untested`, and while
 one exists a countermodel leaves (a) possible: a countermodel to
 `∀ o m, H m → T o` does not refute `∀ m, H m → T m.ontic`. A countermodel is
 reported with every outer binder (name, originating declaration and binder,

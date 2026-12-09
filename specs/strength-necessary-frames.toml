@@ -18,18 +18,18 @@ definitions = ["DEF-MODAL-FIXTURE-FRAME"]
 
 [[statement]]
 id = "d3bb2f64-6d45-4d98-8b2a-fb298b664fa8"
-label = "S5 root node of NECESSARY_17 box-existence is exactly the S4 node with symmetric access"
+label = "S5 root node of NECESSARY_2 box-existence is exactly the S4 node with symmetric access"
 lean = "S5OverS4Exact"
 paraphrase = "For every world type, signature, profile, world w and relation CN: the necessary-being node in frame class S5 (reflexive and Euclidean frame) holds if and only if the node in frame class S4 (reflexive and transitive frame) holds and the route's frame is symmetric."
-definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-NECESSARY-IN-SENSE", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-NECESSARY-IN-SENSE", "DEF-KANT-MODAL-NECESSITY"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]
 id = "f7fb2fbe-02f1-46fb-b63f-c1e99ac89ea9"
-label = "KTB root node of NECESSARY_17 box-existence is exactly the T node with symmetric access"
+label = "KTB root node of NECESSARY_2 box-existence is exactly the T node with symmetric access"
 lean = "BOverTExact"
 paraphrase = "For every world type, signature, profile, world w and relation CN: the necessary-being node in frame class KTB (reflexive and symmetric frame) holds if and only if the node in frame class KT (reflexive frame) holds and the route's frame is symmetric."
-definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-NECESSARY-IN-SENSE", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
+definitions = ["DEF-MODAL-FIXTURE-FRAME", "DEF-NECESSARY-IN-SENSE", "DEF-KANT-MODAL-NECESSITY"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[argument]]

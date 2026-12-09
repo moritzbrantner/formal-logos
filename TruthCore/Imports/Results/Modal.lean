@@ -33,6 +33,7 @@ public import TruthCore.Results.Modal.ExistenceDegrees.Solution
 public import TruthCore.Results.Modal.ExistenceDegreesActual.Solution
 public import TruthCore.Results.Modal.FiniteHitting.Solution
 public import TruthCore.Results.Modal.FixedInitial535.Solution
+public import TruthCore.Results.Modal.FrameBoxSchemaRelations.Solution
 public import TruthCore.Results.Modal.GraphBridge.Solution
 public import TruthCore.Results.Modal.GraphBridgeCertificate.Solution
 public import TruthCore.Results.Modal.HistoryContrastive.Solution
@@ -45,6 +46,7 @@ public import TruthCore.Results.Modal.K.ScopeBoundary.Solution
 public import TruthCore.Results.Modal.LimitationPossibility.Control.Solution
 public import TruthCore.Results.Modal.LimitationPossibility.Solution
 public import TruthCore.Results.Modal.LimitationSeparation.Solution
+public import TruthCore.Results.Modal.MirrorChoiceTransport.Solution
 public import TruthCore.Results.Modal.MirrorCollapse.Solution
 public import TruthCore.Results.Modal.MirrorPowers.Solution
 public import TruthCore.Results.Modal.ModalGrounding.Solution

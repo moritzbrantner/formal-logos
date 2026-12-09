@@ -27,8 +27,8 @@ Every carrier is read as `Unit` and every predicate as a constant, as in
 received, so the slot pattern names which binder is `True` and which `False`.
 Such a model is a fact about this plain binding of these declarations only.
 `#discover` also tries *projection bindings* (a target binder bound to a field
-of a premise's structure binder, `Discover.projectionCandidates`): those are
-not tested here and are listed as `projections_untested`; a countermodel to
+of a premise's structure binder, or a uniquely tagged premise predicate bound
+to a target field). Those choices are listed as `projections_untested`. A countermodel to
 `∀ o m, H m → T o` does not refute `∀ m, H m → T m.ontic`. The model refutes no
 premise and excludes no stronger formulation, other binding, sense
 identification or added premise. The binders are reported with their origin,
@@ -63,7 +63,8 @@ def slotMap (xs : Array Expr) : MetaM (Array Json) := do
 
 def countermodel (target : Name) (premises : Array Name) (heartbeats : Nat)
     (tags : Array (Name × Name × String)) (strict : Bool)
-    (byName : IO.Ref (Array Discover.Membership)) : TermElabM Json := do
+    (byName : IO.Ref (Array Discover.Membership)) (projectionSenses : Array (Name × String × String)) :
+    TermElabM Json := do
   let env ← getEnv
   for n in premises.push target do
     unless env.contains n do
@@ -99,13 +100,21 @@ def countermodel (target : Name) (premises : Array Name) (heartbeats : Nat)
     let untested := projections.map fun (i, j, field, _) =>
       Json.str s!"{origins[i]!.decl}.{origins[i]!.binder} := {origins[j]!.decl}.{origins[j]!.binder}.{field}"
     let identified ← byName.get
+    let reverse ← Discover.reverseProjectionCandidates target xs origins
+      (hyps.zipIdx.map fun (h, i) => (i, h))
+      concl u identified tags projectionSenses
+    let reverseUntested ← reverse.filterMapM fun choice => do
+      if choice.typeMatches && !choice.ambiguous reverse &&
+          (← Discover.projectionIndependent xs choice.binder choice.value) then
+        return some (Json.str s!"{choice.binderName origins} := {choice.boundTo origins}")
+      return none
     let names := identified.filterMap fun m =>
       if m.byName then some (m.text m.originDecl m.originBinder) else none
     return Json.mkObj [("binders", Json.arr binders),
       ("premises_model", (premisesModel.map Json.str).getD Json.null),
       ("countermodel", (counter.map Json.str).getD Json.null),
       ("slots", Json.arr slots),
-      ("projections_untested", Json.arr untested),
+      ("projections_untested", Json.arr (untested ++ reverseUntested)),
       ("domain_identified_by_name", toJson names)]
 
 syntax (name := countermodelTry) "#discover_countermodel " str num str ident " from " ident* : command
@@ -118,12 +127,13 @@ syntax (name := countermodelTry) "#discover_countermodel " str num str ident " f
     ((config.getObjValAs? (Array (Array String)) "tags").toOption.getD #[]).filterMap fun t =>
       if t.size == 3 then some (t[0]!.toName, t[1]!.toName, t[2]!) else none
   let strict := (config.getObjValAs? Bool "strict_domains").toOption.getD false
+  let projectionSenses := Discover.readProjectionSenses config
   let byName ← IO.mkRef (#[] : Array Discover.Membership)
   let target := stx[4].getId
   let premises := stx[6].getArgs.map (·.getId)
   let started ← IO.monoMsNow
   let result ← liftTermElabM do
-    try countermodel target premises heartbeats tags strict byName
+    try countermodel target premises heartbeats tags strict byName projectionSenses
     catch e => return Json.mkObj [("error", Json.str (← e.toMessageData.toString))]
   let result := result.setObjVal! "label" (Json.str label)
   let result := result.setObjVal! "ms" (toJson ((← IO.monoMsNow) - started))

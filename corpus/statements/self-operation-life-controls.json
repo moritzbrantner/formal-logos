@@ -1,6 +1,6 @@
 {
   "id": "5f6d1c2f-f037-5d84-8c2d-d224081cbcca",
-  "label": "One being in POTENCY_1 in no respect",
+  "label": "One being in POTENCY_2 in no respect",
   "legacy_id": "STMT-SELF-OPERATION-LIFE-CONTROLS",
   "paraphrase": "One being in potency in no respect. Omitting the operation bridge, the q.18 life premise, or the potency premise (the being is moved without potency) leaves it without life; with all three it lives.",
   "lean_declaration": "TruthCore.Causality.SelfOperationLife.Control.Certificate",
@@ -8,10 +8,11 @@
     "a49e4cf1-ca4f-5519-9724-892af257cedb",
     "42635e18-7288-5194-88b7-02dda6aa0477",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
-    "9f874532-f37e-590b-bec9-a9affb2762ac",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
   ],
   "disambiguation_ids": [
-    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
+    "508617ab-cf24-5f3b-a387-64b3991359ec"
   ]
 }

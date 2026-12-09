@@ -147,12 +147,6 @@ pub struct LeanFacts {
     /// reaches (`direct`, `reached`): the inventory a definition's vocabulary
     /// is matched against.
     pub unfolded: HashMap<String, HashSet<String>>,
-    /// Statement declaration -> the sense declarations the export looked
-    /// for (`candidate_records`: senses of disambiguations with at least
-    /// two declared senses, one of which a statement with this declaration
-    /// links). A linked sense outside
-    /// this coverage is unknown, never absent.
-    pub coverage: HashMap<String, HashSet<String>>,
     /// Stale entries of the export, ignored.
     pub stale: usize,
 }
@@ -161,52 +155,40 @@ impl LeanFacts {
     /// The committed export at `root` and a scan of its Lean sources.
     pub fn load(root: &Path, corpus: &Corpus) -> Result<Self, String> {
         let disambiguations = corpus.entries("disambiguations");
-        let loaded = super::inclusions::load(root, &disambiguations)?;
-        let data = super::inclusions::read(root)?;
-        let unfolded = data
-            .map(|data| {
-                data.records
-                    .into_iter()
-                    .filter(|(name, _)| loaded.records.contains_key(name))
-                    .map(|(name, record)| {
-                        // The export's `unfolded` stops at sense constants:
-                        // the ones the type states or reaches belong to the
-                        // inventory too.
-                        let inventory = record
-                            .unfolded
-                            .into_iter()
-                            .chain(record.direct)
-                            .chain(record.reached)
-                            .collect();
-                        (name, inventory)
-                    })
-                    .collect()
-            })
-            .unwrap_or_default();
-        let statements = corpus.entries("statements");
-        let coverage = super::inclusions::candidate_records(&disambiguations, &statements)
-            .into_iter()
-            .map(|(name, senses)| {
-                (
-                    name.to_owned(),
-                    senses.into_iter().map(str::to_owned).collect(),
-                )
+        let (index, stale) = super::sense_index(disambiguations.iter().copied())?.with_inclusions(
+            root,
+            &disambiguations,
+            &corpus.entries("statements"),
+            &corpus.entries("arguments"),
+            &corpus.entries("results"),
+        )?;
+        let covered = index
+            .record_reach
+            .iter()
+            .filter(|(_, reach)| !reach.coverage.is_empty());
+        let records = covered
+            .clone()
+            .map(|(name, reach)| (name.clone(), (reach.direct.clone(), reach.positive.clone())))
+            .collect();
+        let unfolded = covered
+            .map(|(name, reach)| {
+                // The export's `unfolded` stops at sense constants. The
+                // ones the type states or reaches belong to the inventory too.
+                let inventory = reach
+                    .unfolded
+                    .iter()
+                    .chain(&reach.direct)
+                    .chain(&reach.reached);
+                (name.clone(), inventory.cloned().collect())
             })
             .collect();
-        let (index, _) = super::sense_index(disambiguations.iter().copied())?
-            .with_inclusions(root, &disambiguations)?;
         Ok(Self {
-            records: loaded
-                .records
-                .into_iter()
-                .map(|(name, reach)| (name, (reach.direct, reach.positive)))
-                .collect(),
+            records,
+            includes: index.includes.clone(),
             index,
-            includes: loaded.edges,
             definitional: definitional_declarations(&root.join("TruthCore")),
             unfolded,
-            coverage,
-            stale: loaded.stale.len(),
+            stale: stale.len(),
         })
     }
 }
@@ -932,19 +914,21 @@ impl<'a> Context<'a> {
         let Some((direct, _)) = self.facts.records.get(declaration) else {
             return (linked, false);
         };
-        let covered = self.facts.coverage.get(declaration);
+        let coverage = self
+            .facts
+            .index
+            .record_reach
+            .get(declaration)
+            .map(|reach| &reach.coverage);
         let used = self
             .senses_stated(direct, entry)
             .into_iter()
             .chain(linked.into_iter().filter(|sense| {
-                // Used under the checker's rule (#2362): never an over-link.
-                !self.facts.index.unreached(sense, Some(declaration))
-                    // Unknown, kept: no declaration, or outside what the
-                    // export looked for (its `direct` is no inventory there).
-                    || self.senses[sense]
-                        .declaration
-                        .as_ref()
-                        .is_none_or(|d| !covered.is_some_and(|covered| covered.contains(d)))
+                // An uncovered sense is unknown. A checker use is never an over-link.
+                let covered = coverage
+                    .zip(self.senses[sense].declaration.as_ref())
+                    .is_some_and(|(coverage, own)| coverage.contains(own));
+                !covered || !self.facts.index.unreached(sense, Some(declaration))
             }))
             .collect();
         (used, true)
@@ -2265,6 +2249,7 @@ mod tests {
         let set =
             |names: &[&str]| -> HashSet<String> { names.iter().map(|n| (*n).to_owned()).collect() };
         let mut facts = LeanFacts::default();
+        let mut coverage = HashMap::new();
         facts.records.insert(
             "TruthCore.Fix.over".into(),
             (set(&[T1_DECL]), set(&[T1_DECL])),
@@ -2288,16 +2273,12 @@ mod tests {
             "TruthCore.Fix.uncovered".into(),
             (set(&[T1_DECL]), set(&[T1_DECL])),
         );
-        facts
-            .coverage
-            .insert("TruthCore.Fix.uncovered".into(), set(&[T1_DECL]));
+        coverage.insert("TruthCore.Fix.uncovered".into(), set(&[T1_DECL]));
         for declaration in ["TruthCore.Fix.mixedStmt", "TruthCore.Fix.mixedClear"] {
             facts
                 .records
                 .insert(declaration.into(), (set(&[M1_DECL]), set(&[M1_DECL])));
-            facts
-                .coverage
-                .insert(declaration.into(), set(&[M1_DECL, M2_DECL]));
+            coverage.insert(declaration.into(), set(&[M1_DECL, M2_DECL]));
         }
         facts.unfolded.insert(
             "TruthCore.Fix.mixedStmt".into(),
@@ -2314,9 +2295,7 @@ mod tests {
             "TruthCore.Fix.under",
             LOGICAL_PREMISES[0],
         ] {
-            facts
-                .coverage
-                .insert(declaration.into(), set(&[T1_DECL, T2_DECL]));
+            coverage.insert(declaration.into(), set(&[T1_DECL, T2_DECL]));
         }
         // What the Lean scan reports for `theorem rflBridgeHolds : rflBridge := Iff.rfl`.
         let mut scanned = BTreeMap::new();
@@ -2328,10 +2307,8 @@ mod tests {
         facts
             .records
             .insert("TruthCore.Fix.reached".into(), (set(&[]), set(&[])));
-        facts
-            .coverage
-            .insert("TruthCore.Fix.reached".into(), set(&[T1_DECL, T2_DECL]));
-        index_facts(&mut facts, &corpus);
+        coverage.insert("TruthCore.Fix.reached".into(), set(&[T1_DECL, T2_DECL]));
+        index_facts(&mut facts, &corpus, &coverage);
         facts
             .index
             .record_reach
@@ -2344,7 +2321,11 @@ mod tests {
     /// The checker's index for the fixture: each record reaches exactly what
     /// it states (`direct`), with no binders and no tags, unless a test says
     /// otherwise.
-    fn index_facts(facts: &mut LeanFacts, corpus: &Corpus) {
+    fn index_facts(
+        facts: &mut LeanFacts,
+        corpus: &Corpus,
+        coverage: &HashMap<String, HashSet<String>>,
+    ) {
         let disambiguations = corpus.entries("disambiguations");
         let mut index = crate::senses::sense_index(disambiguations.iter().copied()).unwrap();
         for disambiguation in &disambiguations {
@@ -2365,6 +2346,7 @@ mod tests {
             index.record_reach.insert(
                 declaration.clone(),
                 crate::senses::inclusions::Reach {
+                    coverage: coverage[declaration].clone(),
                     direct: direct.clone(),
                     positive: positive.clone(),
                     reached: direct.clone(),

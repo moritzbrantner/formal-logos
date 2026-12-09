@@ -1029,6 +1029,103 @@ def projectionCandidates (target : Name) (xs : Array Expr) (origins : Array Orig
           out := out.push (i, j, f, ← instantiateMVars t)
   return out
 
+/-- A direct target field with an authored sense matching a premise binder.
+`typeMatches` checks whether it can specialize that binder. -/
+structure ReverseProjection where
+  premise : Nat
+  binder : Nat
+  structureBinder : Nat
+  field : Name
+  declaration : Name
+  sense : String
+  value : Expr
+  typeMatches : Bool
+
+def readProjectionSenses (config : Json) : Array (Name × String × String) :=
+  ((config.getObjValAs? (Array (Array String)) "projection_senses").toOption.getD #[]).filterMap fun t =>
+    if t.size == 3 then some (t[0]!.toName, t[1]!, t[2]!) else none
+
+/-- Use only unambiguous whole-predicate readings authored for both the premise
+binder and the declaration of a direct field used by the target. A matching
+field's type must already fit, including its carrier. Only the structure
+argument is supplied to the projection, so a partially applied field cannot
+stand in for a whole predicate. -/
+def reverseProjectionCandidates (target : Name) (xs : Array Expr) (origins : Array Origin)
+    (hyps : Array (Nat × Expr)) (concl : Expr) (u : Unfolding) (members : Array Membership)
+    (tags : Array (Name × Name × String)) (projectionSenses : Array (Name × String × String)) :
+    MetaM (Array ReverseProjection) := do
+  if projectionSenses.isEmpty then return #[]
+  let env ← getEnv
+  let expanded ← expand u concl
+  let mut out := #[]
+  for j in [0:xs.size] do
+    let y := xs[j]!
+    if origins[j]!.decl != target || (← y.fvarId!.getBinderInfo).isInstImplicit then continue
+    let ty ← whnfR (← inferType y)
+    let .const s _ := ty.getAppFn | continue
+    unless isStructure env s do continue
+    for field in getStructureFields env s do
+      let some proj := getProjFnForField? env s field | continue
+      let readings := projectionSenses.filter (·.1 == proj)
+      if readings.isEmpty then continue
+      let some info := env.getProjectionFnInfo? proj | continue
+      unless (expanded.find? fun e => match e with
+        | .proj structName idx base => structName == s && idx == info.i && base == y
+        | _ => e.isApp && e.getAppFn.isConstOf proj && e.getAppArgs[info.numParams]? == some y).isSome do
+        continue
+      let args := (Array.replicate info.numParams none).push (some y)
+      let some value ← (try some <$> mkAppOptM proj args catch _ => pure none) | continue
+      let value ← instantiateMVars value
+      if value.hasMVar || value.hasLevelMVar || value.getAppNumArgs != info.numParams + 1 then continue
+      let valueType ← inferType value
+      unless ← forallTelescopeReducing valueType fun ys body => pure (!ys.isEmpty && body.isProp) do
+        continue
+      for i in [0:xs.size] do
+        let x := xs[i]!
+        let o := origins[i]!
+        if o.decl == target || (← x.fvarId!.getBinderInfo).isInstImplicit then continue
+        let #[(_, _, binderSense)] := tags.filter fun (d, b, _) =>
+          d == o.decl && b == o.binder.eraseMacroScopes | continue
+        unless wholeBinderTag binderSense do continue
+        let some (_, term, _) := readings.find? (·.2.2 == binderSense) | continue
+        unless (readings.filter (·.2.1 == term)).size == 1 do continue
+        -- Rebind one premise binder only. Reject an outer binder another
+        -- parameter already shares, even when both parameters are in one premise.
+        unless (members.filter fun m => m.originDecl == o.decl && m.originBinder == o.binder).size == 1 do
+          continue
+        let #[(premise, _)] := hyps.filter fun (_, h) => h.containsFVar x.fvarId! | continue
+        let fits ← withoutModifyingState (isDefEq valueType (← inferType x))
+        out := out.push ⟨premise, i, j, field, proj, binderSense, value, fits⟩
+  return out
+
+def ReverseProjection.binderName (p : ReverseProjection) (origins : Array Origin) : String :=
+  let o := origins[p.binder]!
+  s!"{o.decl}.{o.binder}"
+
+def ReverseProjection.structureName (p : ReverseProjection) (origins : Array Origin) : String :=
+  let structureOrigin := origins[p.structureBinder]!
+  s!"{structureOrigin.decl}.{structureOrigin.binder}"
+
+def ReverseProjection.boundTo (p : ReverseProjection) (origins : Array Origin) : String :=
+  s!"{p.structureName origins}.{p.field}"
+
+def ReverseProjection.describe (p : ReverseProjection) (origins : Array Origin) : Json :=
+  Json.mkObj [("direction", "premise_to_target"), ("binder", toJson (p.binderName origins)),
+    ("bound_to", toJson (p.boundTo origins)), ("structure_binder", toJson (p.structureName origins)),
+    ("field", toJson p.field.toString), ("projection_declaration", toJson p.declaration.toString),
+    ("sense", toJson p.sense)]
+
+def ReverseProjection.ambiguous (p : ReverseProjection) (choices : Array ReverseProjection) :
+    Bool :=
+  (choices.filter fun other => other.binder == p.binder && other.typeMatches).size > 1
+
+def projectionIndependent (xs : Array Expr) (i : Nat) (value : Expr) : MetaM Bool := do
+  let x := xs[i]!
+  if value.containsFVar x.fvarId! then return false
+  for y in xs do
+    if y != x && (← instantiateMVars (← inferType y)).containsFVar x.fvarId! then return false
+  return true
+
 /-- The goal with binder `xs[i]` replaced by `value`, reopened over the other
 binders (the original binders erased from the context, so nothing can borrow
 them): `k` receives the binders, the hypotheses and the conclusion. `none` when
@@ -1036,11 +1133,9 @@ another binder's type mentions `xs[i]`. -/
 def withProjection (xs : Array Expr) (hyps : Array (Nat × Expr)) (concl : Expr) (i : Nat)
     (value : Expr) (k : Array Expr → Array (Nat × Expr) → Expr → TermElabM (Option α)) :
     TermElabM (Option α) := do
+  unless ← projectionIndependent xs i value do return none
   let x := xs[i]!
   let rest := xs.filter (· != x)
-  for y in rest do
-    if (← instantiateMVars (← inferType y)).containsFVar x.fvarId! then return none
-  if value.containsFVar x.fvarId! then return none
   let body ← hyps.foldrM (fun (_, h) acc => mkArrow h acc) concl
   let body := (← instantiateMVars body).replaceFVar x value
   let goal ← mkForallFVars rest body
@@ -1062,7 +1157,8 @@ witnesses and the theorem signature. -/
 def finish (target : Name) (premises : Array Name) (heartbeats : Nat)
     (byName : IO.Ref (Array Membership)) (xs : Array Expr) (hyps : Array (Nat × Expr))
     (concl : Expr) (u : Unfolding) (added : Array Json) (full : Proved) (projection : Json)
-    (structureBinder : Option Expr := none) (alternatives : Array (Nat × String) := #[]) :
+    (structureBinder : Option Expr := none) (alternatives : Array (Nat × String) := #[])
+    (projectedPremise : Option Nat := none) :
     TermElabM Json := do
     -- Duper is the authority for the Solution: re-prove an ATP-found goal on its core.
     let start ← if full.prover.startsWith "duper" then pure (some full) else
@@ -1086,10 +1182,9 @@ def finish (target : Name) (premises : Array Name) (heartbeats : Nat)
         |>.setObjVal! "ambiguous" (Json.bool (retained.size > 1))
         |>.setObjVal! "alternatives" (toJson (retained.map (·.2)))
         |>.setObjVal! "dropped_alternatives" (toJson (dropped.map (·.2)))
-    -- Under a projection binding, a minimal premise must still speak of the
-    -- structure binder: otherwise the premise that introduced it was dropped
-    -- and the "derivation" is about the structure alone (`projection_unused`).
-    let projectionUnused := match structureBinder with
+    -- Check that minimization kept the projected premise or, in the forward
+    -- direction, a premise that uses the structure binder.
+    let projectionUnused := projectedPremise.any (!minimal.contains ·) || match structureBinder with
       | some y => !minHyps.any fun (_, h) => h.containsFVar y.fvarId!
       | none => false
     -- An incompatibility is checked over the premises' own binders only (`proveOwn`).
@@ -1099,6 +1194,8 @@ def finish (target : Name) (premises : Array Name) (heartbeats : Nat)
         let (core, _, best) ← minimize xs minHyps (Lean.mkConst ``False) u heartbeats v (own := true)
         pure (toJson core, core, core.filterMap fun i => premises[i]?, some best)
       | none => pure (Json.null, #[], #[], none)
+    let projectionUnused := projectionUnused ||
+      (vacuous.isSome && projectedPremise.any (!core.contains ·))
     -- A core that is a premise and its literal negation (`truth discover`
     -- reports it as filtered `literal_negation`, never as an incompatibility).
     let literal ← if vacuous.isSome then
@@ -1118,6 +1215,7 @@ def finish (target : Name) (premises : Array Name) (heartbeats : Nat)
     -- may come from a dropped premise that a kept one joined (same module, a
     -- tag, or the name fallback).
     let (projection, added) := Id.run do
+      if projectedPremise.isSome then return (projection, added)
       let some sb := (projection.getObjValAs? String "structure_binder").toOption
         | return (projection, added)
       if minNames.any fun n => sb.startsWith s!"{n}." then return (projection, added)
@@ -1194,7 +1292,8 @@ def finish (target : Name) (premises : Array Name) (heartbeats : Nat)
 
 def trial (target : Name) (premises : Array Name) (heartbeats : Nat) (zip : String)
     (tags : Array (Name × Name × String)) (bridges : Bool) (strict : Bool)
-    (ceiling : Option (Array Alignment)) (byName : IO.Ref (Array Membership)) :
+    (ceiling : Option (Array Alignment)) (byName : IO.Ref (Array Membership))
+    (projectionSenses : Array (Name × String × String)) :
     TermElabM Json := do
   let env ← getEnv
   for n in premises.push target do
@@ -1278,14 +1377,48 @@ def trial (target : Name) (premises : Array Name) (heartbeats : Nat) (zip : Stri
         if (json.getObjValAs? Bool "projection_unused").toOption == some true then
           if unused.isNone then unused := some json
         else return json
-    if let some json := unused then return json
     let identified ← byName.get
+    let reverse ← if ceiling.isNone then
+        reverseProjectionCandidates target xs origins hyps concl u identified tags projectionSenses
+      else pure #[]
+    let mut refused := #[]
+    for p in reverse do
+      let choice := p.describe origins
+      if !p.typeMatches then
+        let binderType ← ppExpr (← inferType xs[p.binder]!)
+        let fieldType ← ppExpr (← inferType p.value)
+        refused := refused.push (choice
+          |>.setObjVal! "reason" "type_mismatch"
+          |>.setObjVal! "binder_type" (toJson (toString binderType))
+          |>.setObjVal! "field_type" (toJson (toString fieldType)))
+        continue
+      if p.ambiguous reverse then
+        refused := refused.push (choice.setObjVal! "reason" "ambiguous")
+        continue
+      if tried.size >= maxProjections then continue
+      let added' := added.modify p.binder (·.setObjVal! "bound_to" (toJson (p.boundTo origins)))
+      let opened ← withProjection xs hyps concl p.binder p.value fun ys hs c => do
+        let some full ← prove ys hs c u heartbeats zip | return some none
+        let result ← finish target premises heartbeats byName ys hs c u added' full choice
+          (projectedPremise := some p.premise)
+        return some (some result)
+      let some result := opened |
+        refused := refused.push (choice.setObjVal! "reason" "dependent_binder")
+        continue
+      tried := tried.push choice
+      if let some json := result then
+        if (json.getObjValAs? Bool "projection_unused").toOption == some true then
+          if unused.isNone then unused := some json
+        else return json
+    if let some json := unused then return json
     let domains (used : Array Nat) (extra : Array Name) : Array String :=
       keptIdentifications identified ((used.filterMap fun i => premises[i]?).push target ++ extra)
     let found ← if bridges then missingBridges xs origins target hyps concl u heartbeats domains
       else pure #[]
-    return Json.mkObj [("binders", toJson added), ("alone", Json.null), ("closed", Json.null),
+    let result := Json.mkObj [("binders", toJson added), ("alone", Json.null), ("closed", Json.null),
       ("projections_tried", Json.arr tried), ("bridges", Json.arr found)]
+    return if refused.isEmpty then result else
+      result.setObjVal! "reverse_projections_refused" (Json.arr refused)
 
 syntax (name := discoverTry) "#discover " str num str str ident " from " ident* : command
 
@@ -1300,6 +1433,7 @@ syntax (name := discoverTry) "#discover " str num str str ident " from " ident* 
   let bridges := (config.getObjValAs? Bool "bridges").toOption.getD false
   let strict := (config.getObjValAs? Bool "strict_domains").toOption.getD false
   let ceiling := (config.getObjValAs? Bool "bind_by_name").toOption.getD false
+  let projectionSenses := readProjectionSenses config
   let byName ← IO.mkRef (#[] : Array Membership)
   let target := stx[5].getId
   let premises := stx[7].getArgs.map (·.getId)
@@ -1308,7 +1442,7 @@ syntax (name := discoverTry) "#discover " str num str str ident " from " ident* 
     let aligned ← if ceiling then
         some <$> (try carrierAlignment (target :: premises.toList) catch _ => pure #[])
       else pure none
-    let result ← try trial target premises heartbeats zip tags bridges strict aligned byName
+    let result ← try trial target premises heartbeats zip tags bridges strict aligned byName projectionSenses
       catch e => pure (Json.mkObj [("error", Json.str (← e.toMessageData.toString))])
     return match aligned with
       | some al => result.setObjVal! "ceiling_carrier_alignment" (toJson (al.map Alignment.text))

@@ -11,14 +11,14 @@
     "c9c7c2cc-f7bc-5201-8e7c-872b08754a62",
     "d513fb8a-64ee-5d49-ae56-4d695f93ca71"
   ],
-  "resolution": "Graph dependence records only directed structure. Efficient per se dependence, respect-indexed mover dependence, metaphysical fact grounding, reason/existence-fact explanation, strict parthood, and all-premise inferential warrant remain different typed relations. A relative source means respectively absence of that chosen relation, not one universal absolute foundation. GeneratedWarrant requires every premise of an inference, while FinitelyGroundedPower is used only for structural path/fixed-point mathematics. The cross-domain model stipulates ontological existence and local activity, withholds justified, and derives failure of GeneratedWarrant; none supplies metaphysical possibility or an epistemic-to-causal bridge. Temporal succession is not equated with all-borrowed per se efficient power.",
+  "resolution": "Graph dependence records only directed structure. Efficient per se dependence, respect-indexed mover dependence, metaphysical fact grounding, reason/existence-fact explanation, strict parthood, and all-premise inferential warrant remain different typed relations. A relative source means respectively absence of that chosen relation, not one universal absolute foundation. GeneratedWarrant requires every premise of an inference, while FinitelyGroundedPower is used only for structural path/fixed-point mathematics. The cross-domain model stipulates ontological existence and local activity, withholds justified, and derives failure of GeneratedWarrant; none supplies metaphysical possibility or an epistemic-to-causal bridge. Temporal succession is not equated with all-borrowed per se efficient power. Declaration-only re-point (#2323): sense _1, graph dependence (bare directed structure), now points to the field Graph.edge (upstream y to dependent x) instead of the Graph structure; the definition and its meaning are unchanged. Declaration-only re-point (#2323): sense _6, reason/existence-fact explanation, now points to the field ExistencePSR.Model.explains (a reason token explains a world-relative existence fact) instead of the Reason token type; the definition and its meaning are unchanged.",
   "term_label": "DEPENDENCE_SOURCE_AND_WARRANT_ACROSS_REGRESS",
   "senses": [
     {
       "id": "638661de-9c15-4d9e-9028-9204996ecdfc",
       "label": "DEPENDENCE_SOURCE_AND_WARRANT_ACROSS_REGRESS_1",
       "definition_id": "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
-      "lean_declaration": "TruthCore.Logic.Regress.Graph"
+      "lean_declaration": "TruthCore.Logic.Regress.Graph.edge"
     },
     {
       "id": "2e078e95-3811-48b3-ab80-03f63105e97f",
@@ -47,7 +47,7 @@
       "id": "8ee6b8a0-ca7f-453c-b280-a073ee9416ce",
       "label": "DEPENDENCE_SOURCE_AND_WARRANT_ACROSS_REGRESS_6",
       "definition_id": "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
-      "lean_declaration": "TruthCore.Explanation.ExistencePSR.Reason"
+      "lean_declaration": "TruthCore.Explanation.ExistencePSR.Model.explains"
     }
   ]
 }

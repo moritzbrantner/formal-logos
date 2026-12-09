@@ -106,6 +106,18 @@ fn neutral(args: &Args, corpus: &truth::Corpus) -> Output {
     )
     .map_err(failure)?;
     let candidates = senses::binder_candidates(&args.root, corpus).map_err(failure)?;
+    // The mechanical check of each marker's fillings (#2380).
+    let checks = senses::neutral_checks(&args.root, corpus).map_err(failure)?;
+    let status = |marker: &truth::parameter_tags::NeutralParameter| {
+        checks
+            .get(&(
+                marker.term.clone(),
+                marker.declaration.clone(),
+                marker.parameter.clone(),
+            ))
+            .cloned()
+            .unwrap_or_else(|| Err("not checked".to_owned()))
+    };
     // Review prompt (#2378 challenge, P2-b): a binder named like one of the
     // term's sense declarations or tagged parameters. A name decides
     // nothing; it only asks the reviewer to read that binder first.
@@ -150,9 +162,18 @@ fn neutral(args: &Args, corpus: &truth::Corpus) -> Output {
         }))
         .collect();
     if args.machine {
+        let checked: Vec<Value> = markers
+            .iter()
+            .map(|marker| {
+                let outcome = status(marker);
+                json!({"term": marker.term, "declaration": marker.declaration,
+                       "parameter": marker.parameter, "counts": outcome.is_ok(),
+                       "reason": outcome.err()})
+            })
+            .collect();
         return Ok((
-            json!({"schema_version": 1, "markers": markers, "candidates": candidates,
-                   "name_prompts": prompts}),
+            json!({"schema_version": 1, "markers": markers, "checks": checked,
+                   "candidates": candidates, "name_prompts": prompts}),
             None,
         ));
     }
@@ -164,6 +185,14 @@ fn neutral(args: &Args, corpus: &truth::Corpus) -> Output {
             marker.display(),
             marker.reason
         ));
+        match status(marker) {
+            Ok(()) => text.push_str(
+                "  counts: every filling in the results that bind the declaration is a theorem variable or reaches no sense declaration of the term beyond the declaration's own type\n",
+            ),
+            Err(reason) => text.push_str(&format!(
+                "  does not count (the binder stays open): {reason}\n"
+            )),
+        }
         if matches(&marker.term, &marker.parameter) {
             text.push_str(&format!(
                 "  warning: {} is named like a sense declaration or tagged parameter of {}; read it before keeping the marker\n",
@@ -209,11 +238,20 @@ fn inclusions(args: &Args, corpus: &truth::Corpus) -> Output {
     use truth::senses::inclusions::{self as inc, FILE};
     let disambiguations = corpus.entries("disambiguations");
     let statements = corpus.entries("statements");
+    let arguments = corpus.entries("arguments");
+    let results = corpus.entries("results");
     inc::build_up_to_date(&args.root).map_err(failure)?;
-    let input = inc::tool_input(&disambiguations, &statements);
+    let input = inc::tool_input(&disambiguations, &statements, &arguments, &results);
     let described = inc::run_tool(&args.root, &input).map_err(failure)?;
-    let computed =
-        inc::build(&args.root, &disambiguations, &statements, &described).map_err(failure)?;
+    let computed = inc::build(
+        &args.root,
+        &disambiguations,
+        &statements,
+        &arguments,
+        &results,
+        &described,
+    )
+    .map_err(failure)?;
     let text = inc::render(&computed);
     let target = args.root.join(FILE);
     let stale = fs::read_to_string(&target).ok().as_deref() != Some(text.as_str());
@@ -226,9 +264,10 @@ fn inclusions(args: &Args, corpus: &truth::Corpus) -> Output {
         .map(|inclusion| inclusion.reaches.len())
         .sum();
     let mut summary = format!(
-        "{} sense declaration(s) reach {pairs} other sense declaration(s) of their disambiguation; {} statement declaration(s) recorded",
+        "{} sense declaration(s) reach {pairs} other sense declaration(s) of their disambiguation; {} statement declaration(s) recorded; fillings of {} neutral marker(s)",
         computed.inclusions.len(),
-        computed.records.len()
+        computed.records.len(),
+        computed.neutral.len()
     );
     for (name, inclusion) in &computed.inclusions {
         for reached in &inclusion.reaches {

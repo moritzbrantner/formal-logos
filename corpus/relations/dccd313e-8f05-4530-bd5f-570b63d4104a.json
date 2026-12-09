@@ -1,0 +1,10 @@
+{
+  "id": "dccd313e-8f05-4530-bd5f-570b63d4104a",
+  "label": "Test of the schema bridge by the B schema relation of NECESSARY_17 and NECESSARY_2",
+  "subject_kind": "argument",
+  "subject_id": "b8338024-eb40-45f7-bbf0-8c39fcdb39e3",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "98bede5a-c5ff-5c26-9af0-10d526d422e2",
+  "note": "Diagnostic of the B schema premise, declared as the NECESSARY_17 -> NECESSARY_2 sense bridge of MODAL-FORK-KTB to satisfy the one-sense rule (no step passes between the senses; it does not meet the weaker form's first clause, #2408): verifies, premise-free, the relation it yields between the two senses. It does not test the premise's truth."
+}
