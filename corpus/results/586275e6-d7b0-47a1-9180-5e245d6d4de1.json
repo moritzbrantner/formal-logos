@@ -1,6 +1,6 @@
 {
   "id": "586275e6-d7b0-47a1-9180-5e245d6d4de1",
-  "label": "Dependence of the finite supports every pure perfection at an actual root",
+  "label": "Dependence of the finite supports every PURE_1 perfection at an actual root",
   "argument_id": "bc17c420-5276-461f-abdb-8fa1e76e73cc",
   "challenge_module": "TruthCore.Results.Causality.FiniteEsseDependence.Challenge",
   "solution_module": "TruthCore.Results.Causality.FiniteEsseDependence.Solution",

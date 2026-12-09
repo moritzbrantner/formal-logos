@@ -1,0 +1,44 @@
+{
+  "id": "7d5d7291-2bc1-4614-8107-ccdd29ac62fd",
+  "label": "Eminent: virtual act, Cartesian containment, eminent comparative, objective eminence (EMINENT)",
+  "term": "eminent (eminently, eminence)",
+  "sense_definition_ids": [
+    "f7833666-c764-5624-a766-708949d9feee",
+    "4fd5042e-51dd-4c4f-84b9-ebc371198b84",
+    "b4a7f37e-83d4-4e5f-bb24-b2a72cd85ca6",
+    "a7bb40e8-7191-454e-8fa7-05655bfcc684"
+  ],
+  "resolution": "EMINENT_1 is Aquinas's 'more eminently' of ST I q.4 a.2, which the case reads as virtual act (IN_ACT_2, DEF f7833666: having r as a power to produce it, without having r formally); its declaration ActFrame.InActVirtually is primitive. EMINENT_2 is Descartes's eminent containment (DEF 4fd5042e-51dd-4c4f-84b9-ebc371198b84, the eminent clause of the Second Replies paraphrase in DEF 705f28fe): not having r formally but having formally something that suffices to take r's place; it excludes formal possession of r by definition (PerfectionSenseRelations.cartesianEminent_not_formal). EMINENT_3 is the eminent comparative (MORE_4, DEF b4a7f37e): virtual act plus the primitive `Surpasses` (MORE_4), which no record specifies. EMINENT_4 is the objective eminence of #1892 (DEF a7bb40e8-7191-454e-8fa7-05655bfcc684, IntrinsicExemplarEminence): objective eminence with respect to HAS_INTELLECT_1: a source g that sets the norm of the correct content of some x ≠ g with `CausesEsse g x` and `IntrinsicSelfKnowledge` (`ProducesActualKnower`). Relations, in Lean (TruthCore.Causality.PerfectionSenseRelations): EMINENT_3 strengthens EMINENT_1 (eminentComparative_inActVirtually) and not conversely (inActVirtually_not_eminentComparative). EMINENT_1 and EMINENT_2 are independent: one model has Cartesian eminence without virtual act and another virtual act without Cartesian eminence, even with Cartesian formal possession read as the frame's formal act (cartesianEminence_virtualAct_independent). The Cartesian test is sufficiency to take r's place, the Thomist one a power to produce r; no record relates them. EMINENT_4 is related to the others by no statement; its declaration says it is not substituted for IN_ACT_4 or virtual act. Uses. EMINENT_3 occurs only in the more-such controls (argument 49c048dd, a sense-mixing control; argument ca5583c5, a sense-mixing control; statements 84ba508d and b4521b89). Statement b9143dd2 reads the comparative mode of q.4 a.2 as `ModeAbove` over modes (DEF 41446d47); its eminent mode is EMINENT_1, not EMINENT_3. EMINENT_4 occurs only in unregistered helpers and controls of IntentionalExemplarExtension. EMINENT_2 is the sense of the Second Replies statements 39d67f49 and ec9659ff, which link DEF 705f28fe and belong to no argument. The main use is Thomist: many records gloss the shared InAct as 'formally or eminently', for example 376d6a5a (q.4 a.2), 2c0b9bd7, 4ccb319f, 26632e48, 2d9807a5, 469b92a8, 7abdee27, 9a0a4951, 64498e7e, 2639f425, d98b5575 and claim 1c66ee49. Their 'eminently' is EMINENT_1, taken inside IN_ACT_3's inclusive formal-or-virtual (DEF 115f23e3) or inside IN_ACT_4's open mode. They share the one InAct with the Cartesian premises below, which is where the warrant-level crossing lies. Descartes's argument cb85d0bf (inference e6e0a5a2) states its adequacy premise 3845020d, the premise 4a9ede84 and its conclusion 4c815f13 with IN_ACT_4, whose mode of possession is open: the argument is valid on every reading of it, and no step passes between eminent senses. Its 'formally or eminently' is Descartes's, so the Second Replies support for those premises (relations c5efddb1 and 837da2fb) carries over on the Cartesian reading InAct := CartesianFormallyOrEminentlyContains Formal SuppliesPlaceOf, not on IN_ACT_2 or IN_ACT_3; DISAMB-IN-ACT says the same of the Metaphysics IX.6 support and the formal reading. The IN_ACT_4 definition (5cbd5a0a) glossed eminent as virtual; that gloss now lists both modes and identifies neither. Warrant-level crossing, not a validity defect: result 6de4168f (argument 7aafbc69) composes 4c815f13 with the open bridge 1a289b83 and the genus principle (GENUS_2) at esse da09703b into the quarta via conclusion 0881e859, over the one GradesFrame.InAct. The recorded support for its premises divides between two readings of IN_ACT_4. The Second Replies support for P3 3845020d and P4 4a9ede84 carries over on the Cartesian reading (CartesianFormallyOrEminentlyContains). The only support for da09703b is the strengthens relation 4375f4fe from d9fad785, whose claims (Metaphysics II.1, 993b24-26, and ST I q.3 a.5 ad 2) DISAMB-IN-ACT assigns to the formal reading IN_ACT_1, here at esse. 1a289b83 has no recorded support. A defence in one reading must therefore either defend P3 formally, which is stronger than the Second Replies support, or defend the genus principle on the Cartesian disjunction, which has no recorded support. Otherwise it needs an open bridge relating CartesianFormallyOrEminentlyContains to InActFormally, at INFINITE_3 and at esse. That bridge is not registered, and no definition supplies it. Virtual act (EMINENT_1) is not the other side of this crossing, so a bridge from Cartesian eminence to virtual act would reconcile nothing here. Downstream, root argument 8efe604b composes 0881e859 with 7067553d (q.4 a.1 and q.5 a.1, formal per DISAMB-IN-ACT) and f8ba2429 (q.4 a.2 co., about the effect's own perfections, not virtual act). The sibling argument 54ad0fe3 (result ed8bba54), which is off the root route, composes 4c815f13 with the formal premise 7067553d: the same crossing. The ordinary use of 'eminent' in claim 25b7f5c7 (Dei Filius, of the Church) is none of these senses.",
+  "term_label": "EMINENT",
+  "senses": [
+    {
+      "id": "ae5f33ba-63c2-4c63-a06d-70b3643d43c4",
+      "label": "EMINENT_1",
+      "definition_id": "f7833666-c764-5624-a766-708949d9feee",
+      "lean_declaration": "TruthCore.Causality.TermSenseForks.ActFrame.InActVirtually"
+    },
+    {
+      "id": "377a4a91-6fd9-4b8e-9674-74fa1c093a2a",
+      "label": "EMINENT_2",
+      "definition_id": "4fd5042e-51dd-4c4f-84b9-ebc371198b84",
+      "lean_declaration": "TruthCore.Causality.PerfectionSenseRelations.CartesianEminentlyContains"
+    },
+    {
+      "id": "b6cfa361-a491-4283-b6f9-1dcbecb4b873",
+      "label": "EMINENT_3",
+      "definition_id": "b4a7f37e-83d4-4e5f-bb24-b2a72cd85ca6",
+      "lean_declaration": "TruthCore.Causality.MoreSuchSenseCollapse.EminentComparative"
+    },
+    {
+      "id": "6531844b-da54-42c1-9047-c94f2c3c67e0",
+      "label": "EMINENT_4",
+      "definition_id": "a7bb40e8-7191-454e-8fa7-05655bfcc684",
+      "lean_declaration": "TruthCore.Causality.IntentionalExemplarExtension.ObjectiveEminence.IntrinsicExemplarEminence"
+    }
+  ],
+  "definition_ids": [
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "8ce4f4d6-a221-5db8-aef5-2f0babdfb416",
+    "07f3fb85-6036-4e42-8eb8-a18db846719f"
+  ]
+}

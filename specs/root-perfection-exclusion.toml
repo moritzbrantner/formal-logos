@@ -62,7 +62,7 @@ meaning = "Fix a bearer x whose real-determination profile is admissible, and a 
 
 [[argument]]
 id = "Every actual root has every pure perfection, from no unexplained absence"
-label = "Every actual root has every pure perfection, from no unexplained absence"
+label = "Every actual root has every PURE_1 perfection, from no unexplained absence"
 theorem = "rootPerfectionFromNoUnexplainedAbsence"
 strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `Has r k`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity." }
 comparator_theorems = ["structuralControls", "anchorControl", "standingRival"]
@@ -86,7 +86,7 @@ meaning = "Fix a bearer x whose real-determination profile is admissible, and a 
 
 [[argument]]
 id = "Every actual root has every pure perfection, from no unexplained absence and esse givers"
-label = "Every actual root has every pure perfection, from no unexplained absence and esse givers"
+label = "Every actual root has every PURE_1 perfection, from no unexplained absence and esse givers"
 theorem = "rootPerfectionFromNoUnexplainedAbsenceUnlimited"
 strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `Has r k`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity." }
 comparator_theorems = ["esseControls", "structuralControls", "anchorControl"]

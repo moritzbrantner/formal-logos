@@ -1,6 +1,6 @@
 {
   "id": "8c07547d-832e-4d78-85e8-f33e0149131d",
-  "label": "The subsistent-esse pair is equivalent to: what is its own being has every pure perfection",
+  "label": "The subsistent-esse pair is equivalent to: what is its own being has every PURE_1 perfection",
   "paraphrase": "Analyst formulation, attribution deferred. For any own-being predicate, real-determination relation and purity predicate: the pair d164b1ff and c4fb87a6, existentially closed over the primitive OfBeing, is equivalent to the composite: what is its own being has every pure perfection. This is an instance of a general logical fact about two-premise decompositions and certifies nothing about warrant by itself. In every registered consumer (7d8bbdcb, 95c04a6d, ff74a7ac) OfBeing occurs only in these two premises, and no fixing of it independent of the intensive reading is on file, so the pair carries the composite's load; which member carries it depends on the reading of perfection of being (thin or intensive). It asserts neither premise.",
   "lean_declaration": "TruthCore.Causality.ModeOfBeingMiddleTerm.OwnBeingPairIffEveryPure",
   "definition_ids": [
