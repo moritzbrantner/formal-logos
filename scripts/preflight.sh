@@ -66,6 +66,7 @@ sense_inclusions() {
 # Same invocations as .github/workflows/ci.yml (corpus-and-lean job).
 step "definitional sense inclusions (after lake build)" sense_inclusions
 step "corpus check" target/release/truth check
+step "committed review files (docs/reviews front matter)" target/release/truth reviews check
 step "attribution self-check" target/release/truth attribution-check --base "$base"
 step "connectivity gate (new statements join the root component or record a connection_plan)" \
   target/release/truth connectivity --base "$base"

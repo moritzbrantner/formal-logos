@@ -80,7 +80,8 @@ fn run(args: &Args, operands: &[&str]) -> Output {
             let loaded = loaded(args)?;
             let mut value = lexicon::show(&loaded, word, limit(args, 15)?);
             add_formal_status(args, &loaded, &mut value)?;
-            let text = show_text(&value);
+            let mut text = show_text(&value);
+            text.push_str(&entry_reviews(args, &loaded, &mut value)?);
             Ok((value, Some(text)))
         }
         ("untraced", []) => {
@@ -252,7 +253,60 @@ fn base_gate(args: &Args, base: &str) -> Output {
     let loaded = loaded(args)?;
     let gate = lexicon::revision_gate(&args.root, &loaded, base)
         .map_err(|message| (1, json!({"code": "revision_error", "message": message})))?;
-    let text = gate.format(base);
+    let mut text = gate.format(base);
+    // Earlier review findings on every entry whose senses or traces change.
+    let mut changed: Vec<(&str, &str)> = Vec::new();
+    for (id, path) in gate
+        .sense_changes
+        .iter()
+        .map(|c| (c.id.as_str(), c.path.as_str()))
+        .chain(
+            gate.trace_changes
+                .iter()
+                .map(|c| (c.id.as_str(), c.path.as_str())),
+        )
+    {
+        if !changed.iter().any(|(seen, _)| *seen == id) {
+            changed.push((id, path));
+        }
+    }
+    let pairs: Vec<(&str, &str)> = changed
+        .iter()
+        .map(|(id, _)| (*id, "lexicon entry"))
+        .collect();
+    let earlier =
+        truth::reviews::mentioning(&args.root, &truth::reviews::targets(&loaded.corpus, &pairs))
+            .map_err(error)?;
+    for (id, path) in &changed {
+        let found: Vec<String> = earlier
+            .iter()
+            .filter(|hit| hit["id"] == *id)
+            .map(|hit| {
+                let lines: Vec<String> = hit["lines"]
+                    .as_array()
+                    .into_iter()
+                    .flatten()
+                    .map(|line| line["line"].to_string())
+                    .collect();
+                format!(
+                    "{} (PR #{}{})",
+                    hit["path"].as_str().unwrap_or_default(),
+                    hit["pr"],
+                    if lines.is_empty() {
+                        String::new()
+                    } else {
+                        format!(", lines {}", lines.join(", "))
+                    }
+                )
+            })
+            .collect();
+        if !found.is_empty() {
+            text.push_str(&format!(
+                "\nreview: lexicon: {path}: earlier reviews name this entry; read them before changing its senses: {}",
+                found.join("; ")
+            ));
+        }
+    }
     let value = json!({
         "schema_version": 1,
         "ok": !gate.failed(),
@@ -300,6 +354,7 @@ fn base_gate(args: &Args, base: &str) -> Output {
             "failed": change.failed(),
         })).collect::<Vec<_>>(),
         "sense_changes_skipped": gate.sense_changes_skipped,
+        "review_mentions": earlier,
     });
     if !gate.failed() {
         return Ok((value, Some(text)));
@@ -437,6 +492,47 @@ fn formal_lines(formal: &Value, pad: &str) -> Vec<String> {
         None => {}
     }
     lines
+}
+
+/// The committed reviews (`docs/reviews/`) that name one of the shown
+/// entries: `review_mentions` in the JSON and a trailing text block.
+fn entry_reviews(
+    args: &Args,
+    loaded: &Loaded,
+    value: &mut Value,
+) -> Result<String, super::Failure> {
+    // The entries themselves, then the senses they list.
+    let mut ids: Vec<(String, &str)> = Vec::new();
+    for entry in value["entries"].as_array().into_iter().flatten() {
+        ids.extend(
+            entry["id"]
+                .as_str()
+                .map(|id| (id.to_owned(), "lexicon entry")),
+        );
+    }
+    for entry in value["entries"].as_array().into_iter().flatten() {
+        for (field, role) in [
+            ("definitions", "listed definition"),
+            ("disambiguations", "listed disambiguation"),
+        ] {
+            for listed in entry[field].as_array().into_iter().flatten() {
+                if let Some(id) = listed["id"].as_str()
+                    && !ids.iter().any(|(seen, _)| seen == id)
+                {
+                    ids.push((id.to_owned(), role));
+                }
+            }
+        }
+    }
+    let pairs: Vec<(&str, &str)> = ids.iter().map(|(id, role)| (id.as_str(), *role)).collect();
+    let found =
+        truth::reviews::mentioning(&args.root, &truth::reviews::targets(&loaded.corpus, &pairs))
+            .map_err(error)?;
+    value["review_mentions"] = json!(found);
+    Ok(format!(
+        "\n{}",
+        truth::reviews::format_mentions(&found, 8, truth::reviews::LINES_PER_FILE).trim_end()
+    ))
 }
 
 fn show_text(value: &Value) -> String {

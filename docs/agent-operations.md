@@ -12,6 +12,8 @@ Before judging how mature a premise's research is, or calling a theorem, connect
 
 Before proposing a derivation or reusing a proposition in a new argument, run `target/release/truth semantics <ID>` (definitions, senses, and the sense verdicts of connected arguments) and the preflight `truth semantics --premise … --conclusion …`. Split an unbridged mixing per sense, or bridge it by an explicit `sense_bridges` premise, before formalization; `argument_batch.py records`, `truth check` and `bind-check` then preserve and enforce it ([`semantics`](../truth/README.md#semantics)).
 
+Before changing any record (statement, argument, definition, disambiguation, lexicon entry), run `target/release/truth reviews <ID-OR-WORD>`: it lists the [committed reviews](reviews/README.md) whose findings name the record (by uuid, first eight hex digits or legacy id), with the finding lines and their section headings, and marks the PRs that changed it. `context`, `dossier`, `related`, `brief`, `semantics` and `lexicon show` end with the same block, which also covers the definitions and disambiguations the record links or the lexicon entry lists. Cite those findings in the PR and say how the change builds on or departs from them ([committed reviews](systematic-corpus-loop.md#committed-reviews)).
+
 For every premise touched, inspect `target/release/truth dossier <STMT-ID>` (the explorer links the same generated dossier from the statement page). The dossier is computed from corpus records, not edited separately. Record attempts as [`AGENTS.md`](../AGENTS.md#premise-dossiers-and-attempts) requires, in the [attempt format](premise-dossiers.md).
 
 ## Worker environment

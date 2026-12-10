@@ -202,8 +202,14 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     if kind == "results" {
         view["requested"] = json!({"kind": kind, "id": id});
     }
-    let text = aliases.humanize(&semantics::format(&view));
-    Ok((super::with_identity(&view, &corpus), Some(text)))
+    let mut text = semantics::format(&view);
+    // Earlier review findings on the record and the definitions and
+    // disambiguations it links (docs/reviews).
+    let mut value = super::with_identity(&view, &corpus);
+    let shown = limit.max(1);
+    super::with_review_mentions(args, &corpus, &[&id], &mut value, &mut text, shown)?;
+    text.push('\n');
+    Ok((value, Some(aliases.humanize(&text))))
 }
 
 /// The statements reaching the frontier root, or `None` when the default

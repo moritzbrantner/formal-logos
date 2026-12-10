@@ -342,3 +342,73 @@ fn index_brief_novelty_dossier_context() {
     let known = truth(root, &["frontier", "--frontier-root", "STMT-C"]);
     assert!(known.is_object());
 }
+
+/// A committed review (`docs/reviews/`, owner direction 2026-12-10) that
+/// names STMT-B by its first eight hex digits and ARGUMENT_BC by its full
+/// uuid reaches `reviews`, `dossier`, `context` and `brief`.
+#[test]
+fn committed_reviews_reach_every_research_view() {
+    let scratch = Scratch::new("reviews");
+    let root = &scratch.0;
+    fixture(root);
+    write(
+        root,
+        "docs/reviews/pr-0042.md",
+        &format!(
+            "---\npr: 42\ntitle: Narrow the mover premise\nkind: full\nreviewed: abcdef123 (challenge)\n\
+             reviewer: independent semantic challenger\nverdict: REPAIR (challenge)\nrepairs: none\n\
+             records: {}\n---\n\n# Independent semantic challenge: PR #42\n\n## P1-1. Prose wider than the type\n\n\
+             - Statement {} says \"only insofar\"; the type has no only-if.\n- Argument {ARGUMENT_BC} is fine.\n",
+            &STATEMENT_B[..8],
+            &STATEMENT_B[..8]
+        ),
+    );
+    let check = truth(root, &["reviews", "check"]);
+    assert_eq!(check["ok"], true);
+    assert_eq!(check["files"], 1);
+
+    let direct = truth(root, &["reviews", &STATEMENT_B[..8]]);
+    let found = &direct["review_mentions"][0];
+    assert_eq!(found["path"], "docs/reviews/pr-0042.md");
+    assert_eq!(found["changed_by_pr"], true);
+    assert_eq!(
+        found["lines"][0]["section"],
+        "## P1-1. Prose wider than the type"
+    );
+
+    let dossier = truth(root, &["dossier", STATEMENT_B, "--frontier-root", "STMT-C"]);
+    assert_eq!(dossier["review_mentions"][0]["id"], STATEMENT_B);
+    let context = truth(root, &["context", ARGUMENT_BC, "--frontier-root", "STMT-C"]);
+    let named: Vec<&str> = context["review_mentions"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .filter_map(|hit| hit["id"].as_str())
+        .collect();
+    assert!(named.contains(&ARGUMENT_BC), "{named:?}");
+    let brief = truth(root, &["brief", STATEMENT_B, "--frontier-root", "STMT-C"]);
+    assert_eq!(brief["review_mentions"][0]["pr"], 42);
+
+    // The text views end with the block.
+    let output = Command::new(BINARY)
+        .arg("--root")
+        .arg(root)
+        .args(["dossier", STATEMENT_B, "--frontier-root", "STMT-C"])
+        .output()
+        .expect("run truth");
+    let text = String::from_utf8_lossy(&output.stdout);
+    assert!(
+        text.contains("Reviews mentioning the target records")
+            && text.contains("docs/reviews/pr-0042.md: PR #42 Narrow the mover premise"),
+        "{text}"
+    );
+
+    write(root, "docs/reviews/pr-0043.md", "no front matter\n");
+    let output = Command::new(BINARY)
+        .arg("--root")
+        .arg(root)
+        .args(["reviews", "check"])
+        .output()
+        .expect("run truth");
+    assert_eq!(output.status.code(), Some(1));
+}

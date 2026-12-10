@@ -141,7 +141,8 @@ fn run_brief(args: &Args, operands: &[&str]) -> Output {
         issues: &issues,
         revision,
     };
-    let value = match target {
+    let mut review_ids: Vec<String> = Vec::new();
+    let mut value = match target {
         Some(token) => {
             let kinds = ["statements", "arguments", "results"];
             let mut found = None;
@@ -160,6 +161,23 @@ fn run_brief(args: &Args, operands: &[&str]) -> Output {
                     unknown(&format!("{kind} {id} has no known conclusion statement"))
                 })?;
             let requested = (kind != "statements").then(|| json!({"kind": kind, "id": id}));
+            // The reviews block names the statement, the requested record and
+            // the arguments concluding the statement.
+            review_ids.push(sid.clone());
+            if id != sid {
+                review_ids.push(id.clone());
+            }
+            review_ids.extend(
+                corpus
+                    .records("arguments")
+                    .into_iter()
+                    .filter(|a| {
+                        a.get("conclusion_statement_id").and_then(Value::as_str) == Some(&sid)
+                    })
+                    .filter_map(|a| a.get("id").and_then(Value::as_str))
+                    .filter(|a| *a != id)
+                    .map(str::to_owned),
+            );
             brief::statement_brief(&inputs, &sid, requested).map_err(error)?
         }
         None => {
@@ -171,7 +189,14 @@ fn run_brief(args: &Args, operands: &[&str]) -> Output {
                 .map_err(error)?
         }
     };
-    let text = brief::format_brief(&value, &aliases, limit);
+    let mut text = brief::format_brief(&value, &aliases, limit);
+    if !review_ids.is_empty() {
+        let ids: Vec<&str> = review_ids.iter().map(String::as_str).collect();
+        let mut block = String::new();
+        super::with_review_mentions(args, &corpus, &ids, &mut value, &mut block, limit.max(1))?;
+        text.push_str(&aliases.humanize(&block));
+        text.push('\n');
+    }
     Ok((with_identity(value, &corpus), Some(text)))
 }
 

@@ -49,6 +49,7 @@ mod orphans;
 mod prove_sweep;
 mod related;
 mod research;
+mod reviews;
 mod semantics;
 mod senses;
 mod sort_lists;
@@ -81,6 +82,7 @@ pub const HELP: &str = "Usage: truth [--root PATH] [--json] status
              [--issues-from FILE]
        truth [--root PATH] [--json] context TARGET [--frontier-json FILE] [--limit N] [--related N]
              [--proof-use | --proof-use-json FILE]
+       truth [--root PATH] [--json] reviews (check | TARGET...) [--limit N]
        truth [--root PATH] [--json] evidence TARGET [--issues-from FILE] [--limit N]
        Research retrieval commands accept --full-evidence for complete node content and all edges.
        truth [--root PATH] [--json] issues --from FILE [--for ID]
@@ -182,6 +184,7 @@ pub const COMMANDS: &[Command] = &[
     related::COMMAND,
     dossier::COMMAND,
     context::COMMAND,
+    reviews::COMMAND,
     issues::COMMAND,
     evidence::COMMAND,
     brief::BRIEF,
@@ -498,6 +501,59 @@ pub fn with_note_mentions(
     text.push_str(block.trim_matches('\n'));
     if let Some(object) = value.as_object_mut() {
         object.insert("note_mentions".into(), json!(found));
+    }
+    Ok(())
+}
+
+/// Adds the committed reviews (`docs/reviews/`, owner direction 2026-12-10)
+/// that name one of `ids`, or a definition or disambiguation those records
+/// link, to a research view: `review_mentions` in the JSON and a text block
+/// after the notes block (both Rust only; the parity tests remove them with
+/// the notes block).
+pub fn with_review_mentions(
+    args: &Args,
+    corpus: &Corpus,
+    ids: &[&str],
+    value: &mut Value,
+    text: &mut String,
+    limit: usize,
+) -> Result<(), Failure> {
+    let mut pairs: Vec<(&str, &str)> = ids.iter().map(|id| (*id, "target")).collect();
+    for id in ids {
+        let Some(record) = truth::all_kinds()
+            .iter()
+            .find_map(|kind| corpus.get(kind, id))
+        else {
+            continue;
+        };
+        for (field, role) in [
+            ("definition_ids", "linked definition"),
+            ("disambiguation_ids", "linked disambiguation"),
+        ] {
+            for linked in record
+                .fields
+                .get(field)
+                .and_then(Value::as_array)
+                .into_iter()
+                .flatten()
+                .filter_map(Value::as_str)
+            {
+                if !pairs.iter().any(|(seen, _)| *seen == linked) {
+                    pairs.push((linked, role));
+                }
+            }
+        }
+    }
+    let targets = truth::reviews::targets(corpus, &pairs);
+    let found = truth::reviews::mentioning(&args.root, &targets)
+        .map_err(|message| input_error(truth::reviews::DIRECTORY, message))?;
+    text.push_str("\n\n");
+    text.push_str(
+        truth::reviews::format_mentions(&found, limit, truth::reviews::LINES_PER_FILE)
+            .trim_matches('\n'),
+    );
+    if let Some(object) = value.as_object_mut() {
+        object.insert("review_mentions".into(), json!(found));
     }
     Ok(())
 }
