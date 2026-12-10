@@ -11,5 +11,10 @@
   ],
   "disambiguation_ids": [
     "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
-  ]
+  ],
+  "connection_plan": {
+    "target_statement_id": "c425f0c5-6c3f-5115-ba04-3e61bd049e3b",
+    "missing_bridge": "Readings of F1 and excluded middle in NEGATION_2 for the case predicates and contents, with exclusion (ea573dda) and exhaustiveness (7e5d2b9e) applied to them; the controls show that each reading excludes one rival and that both together reduce NEGATION_2 to NEGATION_1.",
+    "blocker": "Which sense of negation the case uses for the predicates and contents on its root routes is not examined; no record states F1 or excluded middle in NEGATION_2, and the warrant of the two bridges for those contents is open (attempt c2e36b6e)."
+  }
 }

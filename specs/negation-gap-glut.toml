@@ -11,12 +11,22 @@ paraphrase = "Analyst formulation, attribution deferred: the rival to non-contra
 definitions = ["01a0cb2a-26ef-4510-a58a-69c03b887379"]
 disambiguations = ["f71f07d2-95ba-4228-847b-ae0997e1c4bb"]
 
+[statement.connection_plan]
+target_statement_id = "c425f0c5-6c3f-5115-ba04-3e61bd049e3b"
+missing_bridge = "F1 read in NEGATION_2: that the lacking of a case predicate is the expressed negation of a content and that this negation excludes (ea573dda) for the case predicates, so that F1 so read excludes this rival. As formalized F1 uses NEGATION_1 and holds alongside it."
+blocker = "Which sense of negation the case uses for the predicates and contents on its root routes is not examined; no record states F1 or excluded middle in NEGATION_2, and the warrant of the two bridges for those contents is open (attempt c2e36b6e)."
+
 [[statement]]
 id = "Gap rival: some content and its NEGATION_2 both fail under one predicate"
 lean = "SomeContentAndNegationFail"
 paraphrase = "Analyst formulation, attribution deferred: the rival to excluded middle stated in the sense its proponents use, NEGATION_2. For an expressed negation `N`, some content p has neither `N.truth p` nor `N.truth (N.neg p)`. It is not the classical denial 39a0738c, ¬(p ∨ ¬p) for a Lean proposition p, which is stated with NEGATION_1 and refuted from no premises; excluded middle as formalized concerns NEGATION_1 and does not settle this rival. It is excluded exactly by the open bridge that the expressed negation is exhaustive (7e5d2b9e), and it holds in a model in which the negation excludes and some content holds. Its consistency needs a predicate that is not transparent for expressed negation: if the expressed negation of every content holds exactly when the content fails, a gap in a content gives `¬ truth p ∧ ¬ ¬ truth p` (gapGlutControls part 5). So theories that keep the predicate transparent and reject excluded middle do not assert this rival and go with withholding (dd9921a6) instead; gap theories with a predicate that is not transparent assert it."
 definitions = ["01a0cb2a-26ef-4510-a58a-69c03b887379"]
 disambiguations = ["f71f07d2-95ba-4228-847b-ae0997e1c4bb"]
+
+[statement.connection_plan]
+target_statement_id = "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+missing_bridge = "Excluded middle read in NEGATION_2 for the contents of the case: that the expressed negation is exhaustive for them (7e5d2b9e), so that excluded middle so read excludes this rival. As formalized excluded middle uses NEGATION_1 and holds alongside it."
+blocker = "Which sense of negation the case uses for the predicates and contents on its root routes is not examined; no record states F1 or excluded middle in NEGATION_2, and the warrant of the two bridges for those contents is open (attempt c2e36b6e)."
 
 [[statement]]
 id = "Under one predicate on contents, each content or its NEGATION_2 holds"
@@ -25,12 +35,22 @@ paraphrase = "Open bridge, analyst formulation: for a predicate `truth` on conte
 definitions = ["dd384482-d63f-5b76-9084-dd58aaba4f18"]
 disambiguations = ["f71f07d2-95ba-4228-847b-ae0997e1c4bb"]
 
+[statement.connection_plan]
+target_statement_id = "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+missing_bridge = "An application of this bridge to the contents of the case, which would give excluded middle read in NEGATION_2; with exclusion (ea573dda) it would make NEGATION_2 coincide with NEGATION_1 there (GapGlutControls part 4)."
+blocker = "Which sense of negation the case uses for the predicates and contents on its root routes is not examined; no record states F1 or excluded middle in NEGATION_2, and the warrant of the two bridges for those contents is open (attempt c2e36b6e)."
+
 [[statement]]
 id = "Glut and gap controls for NEGATION_2, and the bridge between NEGATION_1 and NEGATION_2"
 lean = "GapGlutControls"
 paraphrase = "Five checked facts about an expressed negation `N` (NEGATION_2). (1) For every content type and `N`: exclusion excludes the rival to non-contradiction, and exhaustiveness excludes the rival to excluded middle. (2) On three contents, one of which is its own negation, a predicate holding of every content except one satisfies the rival to non-contradiction with exhaustive negation that does not exclude. (3) On the same contents, a predicate holding of one content only satisfies the rival to excluded middle with exclusive negation that is not exhaustive. (4) With exclusion and exhaustiveness, the predicate is transparent: `N.truth (N.neg p)` holds exactly when `LogicalNegation (N.truth p)` (NEGATION_1). (5) A transparent predicate excludes both rivals, so the models of (2) and (3) are not transparent. Consistency and consequence of these encodings only: no defense of either rival and no source reading."
 definitions = ["13580a14-a567-446f-a3a9-989964217a1d", "01a0cb2a-26ef-4510-a58a-69c03b887379", "46f9ded9-24d0-50c7-99a2-bed6cfa29986", "dd384482-d63f-5b76-9084-dd58aaba4f18"]
 disambiguations = ["f71f07d2-95ba-4228-847b-ae0997e1c4bb"]
+
+[statement.connection_plan]
+target_statement_id = "c425f0c5-6c3f-5115-ba04-3e61bd049e3b"
+missing_bridge = "Readings of F1 and excluded middle in NEGATION_2 for the case predicates and contents, with exclusion (ea573dda) and exhaustiveness (7e5d2b9e) applied to them; the controls show that each reading excludes one rival and that both together reduce NEGATION_2 to NEGATION_1."
+blocker = "Which sense of negation the case uses for the predicates and contents on its root routes is not examined; no record states F1 or excluded middle in NEGATION_2, and the warrant of the two bridges for those contents is open (attempt c2e36b6e)."
 
 [[argument]]
 id = "Glut and gap controls for NEGATION_2, checked"

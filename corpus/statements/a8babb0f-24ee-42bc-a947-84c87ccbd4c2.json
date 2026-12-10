@@ -8,5 +8,10 @@
   ],
   "disambiguation_ids": [
     "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
-  ]
+  ],
+  "connection_plan": {
+    "target_statement_id": "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "missing_bridge": "Excluded middle read in NEGATION_2 for the contents of the case: that the expressed negation is exhaustive for them (7e5d2b9e), so that excluded middle so read excludes this rival. As formalized excluded middle uses NEGATION_1 and holds alongside it.",
+    "blocker": "Which sense of negation the case uses for the predicates and contents on its root routes is not examined; no record states F1 or excluded middle in NEGATION_2, and the warrant of the two bridges for those contents is open (attempt c2e36b6e)."
+  }
 }

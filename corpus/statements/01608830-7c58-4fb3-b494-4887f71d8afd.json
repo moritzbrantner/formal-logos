@@ -8,5 +8,10 @@
   ],
   "disambiguation_ids": [
     "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
-  ]
+  ],
+  "connection_plan": {
+    "target_statement_id": "c425f0c5-6c3f-5115-ba04-3e61bd049e3b",
+    "missing_bridge": "F1 read in NEGATION_2: that the lacking of a case predicate is the expressed negation of a content and that this negation excludes (ea573dda) for the case predicates, so that F1 so read excludes this rival. As formalized F1 uses NEGATION_1 and holds alongside it.",
+    "blocker": "Which sense of negation the case uses for the predicates and contents on its root routes is not examined; no record states F1 or excluded middle in NEGATION_2, and the warrant of the two bridges for those contents is open (attempt c2e36b6e)."
+  }
 }
