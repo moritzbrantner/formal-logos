@@ -7,14 +7,14 @@ disambiguations = ["f71f07d2-95ba-4228-847b-ae0997e1c4bb"]
 [[statement]]
 id = "Glut rival: some content and its NEGATION_2 both hold under one predicate"
 lean = "SomeContentAndNegationHold"
-paraphrase = "Analyst formulation, attribution deferred: the rival to non-contradiction stated in the sense its proponents use, NEGATION_2. For an expressed negation `N` (a predicate `N.truth` on contents and a map `N.neg`), some content p has both `N.truth p` and `N.truth (N.neg p)`. It is not the classical rival e5097538, which is stated with NEGATION_1 and refuted from no premises; F1 as formalized concerns NEGATION_1 and holds alongside this rival. It is excluded exactly by the open bridge ea573dda, that the expressed negation excludes, and it holds in a model in which the negation is exhaustive and some content fails, so it is not the thesis that every content holds."
+paraphrase = "Analyst formulation, attribution deferred: the rival to non-contradiction stated in the sense its proponents use, NEGATION_2. For an expressed negation `N` (a predicate `N.truth` on contents and a map `N.neg`), some content p has both `N.truth p` and `N.truth (N.neg p)`. It is not the classical rival e5097538, which is stated with NEGATION_1 and refuted from no premises; F1 as formalized concerns NEGATION_1 and holds alongside this rival. It is excluded exactly by the open bridge ea573dda, that the expressed negation excludes, and by a transparent predicate, and it holds in a model in which the negation is exhaustive and some content fails, so it is not the thesis that every content holds."
 definitions = ["01a0cb2a-26ef-4510-a58a-69c03b887379"]
 disambiguations = ["f71f07d2-95ba-4228-847b-ae0997e1c4bb"]
 
 [[statement]]
 id = "Gap rival: some content and its NEGATION_2 both fail under one predicate"
 lean = "SomeContentAndNegationFail"
-paraphrase = "Analyst formulation, attribution deferred: the rival to excluded middle stated in the sense its proponents use, NEGATION_2. For an expressed negation `N`, some content p has neither `N.truth p` nor `N.truth (N.neg p)`. It is not the classical denial 39a0738c, ¬(p ∨ ¬p) for a Lean proposition p, which is stated with NEGATION_1 and refuted from no premises; excluded middle as formalized concerns NEGATION_1 and does not settle this rival. It is excluded exactly by the open bridge that the expressed negation is exhaustive, and it holds in a model in which the negation excludes and some content holds."
+paraphrase = "Analyst formulation, attribution deferred: the rival to excluded middle stated in the sense its proponents use, NEGATION_2. For an expressed negation `N`, some content p has neither `N.truth p` nor `N.truth (N.neg p)`. It is not the classical denial 39a0738c, ¬(p ∨ ¬p) for a Lean proposition p, which is stated with NEGATION_1 and refuted from no premises; excluded middle as formalized concerns NEGATION_1 and does not settle this rival. It is excluded exactly by the open bridge that the expressed negation is exhaustive (7e5d2b9e), and it holds in a model in which the negation excludes and some content holds. Its consistency needs a predicate that is not transparent for expressed negation: if the expressed negation of every content holds exactly when the content fails, a gap in a content gives `¬ truth p ∧ ¬ ¬ truth p` (gapGlutControls part 5). So theories that keep the predicate transparent and reject excluded middle do not assert this rival and go with withholding (dd9921a6) instead; gap theories with a predicate that is not transparent assert it."
 definitions = ["01a0cb2a-26ef-4510-a58a-69c03b887379"]
 disambiguations = ["f71f07d2-95ba-4228-847b-ae0997e1c4bb"]
 
@@ -28,7 +28,7 @@ disambiguations = ["f71f07d2-95ba-4228-847b-ae0997e1c4bb"]
 [[statement]]
 id = "Glut and gap controls for NEGATION_2, and the bridge between NEGATION_1 and NEGATION_2"
 lean = "GapGlutControls"
-paraphrase = "Four checked facts about an expressed negation `N` (NEGATION_2). (1) For every content type and `N`: exclusion excludes the rival to non-contradiction, and exhaustiveness excludes the rival to excluded middle. (2) On three contents, one of which is its own negation, a predicate holding of every content except one satisfies the rival to non-contradiction with exhaustive negation that does not exclude. (3) On the same contents, a predicate holding of one content only satisfies the rival to excluded middle with exclusive negation that is not exhaustive. (4) With exclusion and exhaustiveness, `N.truth (N.neg p)` holds exactly when `LogicalNegation (N.truth p)` (NEGATION_1). Consistency and consequence of these encodings only: no defense of either rival and no source reading."
+paraphrase = "Five checked facts about an expressed negation `N` (NEGATION_2). (1) For every content type and `N`: exclusion excludes the rival to non-contradiction, and exhaustiveness excludes the rival to excluded middle. (2) On three contents, one of which is its own negation, a predicate holding of every content except one satisfies the rival to non-contradiction with exhaustive negation that does not exclude. (3) On the same contents, a predicate holding of one content only satisfies the rival to excluded middle with exclusive negation that is not exhaustive. (4) With exclusion and exhaustiveness, the predicate is transparent: `N.truth (N.neg p)` holds exactly when `LogicalNegation (N.truth p)` (NEGATION_1). (5) A transparent predicate excludes both rivals, so the models of (2) and (3) are not transparent. Consistency and consequence of these encodings only: no defense of either rival and no source reading."
 definitions = ["13580a14-a567-446f-a3a9-989964217a1d", "01a0cb2a-26ef-4510-a58a-69c03b887379", "46f9ded9-24d0-50c7-99a2-bed6cfa29986", "dd384482-d63f-5b76-9084-dd58aaba4f18"]
 disambiguations = ["f71f07d2-95ba-4228-847b-ae0997e1c4bb"]
 
@@ -40,8 +40,8 @@ conclusion = "Glut and gap controls for NEGATION_2, and the bridge between NEGAT
 axioms = []
 sense_mixing_control = true
 rule = "Direct proof of the exclusions and of the bridge; explicit three-content interpretations checked by case analysis"
-meaning = "The exclusions are immediate: a witness of the rival to non-contradiction and exclusion give a content that holds and does not hold, and a witness of the rival to excluded middle and exhaustiveness give one that holds and fails. The models use three contents t, f and g, with a negation that swaps t and f and fixes g. With every content except f holding, g and its negation hold, the negation is exhaustive and does not exclude, and f fails. With only t holding, neither g nor its negation holds, the negation excludes and is not exhaustive, and t holds. The bridge between the senses: exclusion gives one direction and exhaustiveness the other. A control relating NEGATION_1 and NEGATION_2, not a passage between them in an argument. The models witness only these formal interpretations."
-description = "Premise-free, zero-axiom controls for the rivals to non-contradiction and to excluded middle in NEGATION_2: each is excluded by exactly one bridge on the expressed negation, each is satisfiable with the other bridge and without triviality, and both bridges together make NEGATION_2 coincide with NEGATION_1 of the predicate. Consistency and consequence of encodings only."
+meaning = "The exclusions are immediate: a witness of the rival to non-contradiction and exclusion give a content that holds and does not hold, and a witness of the rival to excluded middle and exhaustiveness give one that holds and fails. The models use three contents t, f and g, with a negation that swaps t and f and fixes g. With every content except f holding, g and its negation hold, the negation is exhaustive and does not exclude, and f fails. With only t holding, neither g nor its negation holds, the negation excludes and is not exhaustive, and t holds. The bridge between the senses: exclusion gives one direction of `NegationTransparent` and exhaustiveness the other; a transparent predicate turns a witness of either rival into a content that holds and fails. A control relating NEGATION_1 and NEGATION_2, not a passage between them in an argument. The models witness only these formal interpretations."
+description = "Premise-free, zero-axiom controls for the rivals to non-contradiction and to excluded middle in NEGATION_2: each is excluded by exactly one bridge on the expressed negation, each is satisfiable with the other bridge and without triviality, both bridges together make the predicate transparent, so that NEGATION_2 coincides with NEGATION_1 of the predicate, and a transparent predicate excludes both rivals. Consistency and consequence of encodings only."
 
 [[relation]]
 id = "The glut rival is an alternative to exclusion of NEGATION_2"
@@ -80,19 +80,19 @@ object_id = "Gap rival: some content and its NEGATION_2 both fail under one pred
 note = "Tests satisfiability without emptiness: the gap model satisfies the rival with exclusive negation that is not exhaustive and a holding content; exhaustiveness alone excludes it."
 
 [[relation]]
-id = "Glut and gap controls test the scope of F1, non-contradiction in NEGATION_1"
+id = "Glut and gap controls test exclusion of NEGATION_2"
 subject_kind = "argument"
 subject_id = "Glut and gap controls for NEGATION_2, checked"
 predicate = "tests"
 object_kind = "statement"
-object_id = "c425f0c5-6c3f-5115-ba04-3e61bd049e3b"
-note = "Tests what F1 excludes: as formalized F1 concerns NEGATION_1, Lean's negation, and holds in every model, including the glut model, in which some content and its NEGATION_2 negation both hold. F1 excludes the glut thesis only through the bridge that its 'lacks' is an expressed negation that excludes (ea573dda), the floor relativity its marking records (D-L, #1007). Navigation only; it changes no floor status."
+object_id = "ea573dda-0023-5e8d-9c6f-e870704751a5"
+note = "Tests the bridge at which the dispute over non-contradiction sits: exclusion alone excludes the glut rival, exhaustiveness without exclusion does not (the glut model), and exclusion with exhaustiveness makes the predicate transparent, so that NEGATION_2 coincides with NEGATION_1. F1 (c425f0c5) as formalized concerns NEGATION_1 and holds in every model, including the glut model, so the faithful rival is an alternative to this bridge, not to F1. Navigation only; it changes no floor status."
 
 [[relation]]
-id = "Glut and gap controls test the scope of excluded middle in NEGATION_1"
+id = "Glut and gap controls test exhaustiveness of NEGATION_2"
 subject_kind = "argument"
 subject_id = "Glut and gap controls for NEGATION_2, checked"
 predicate = "tests"
 object_kind = "statement"
-object_id = "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
-note = "Tests what excluded middle settles for a predicate on contents: as formalized it concerns NEGATION_1 and Lean propositions, and in the gap model some content and its NEGATION_2 negation both fail while Lean's logic is unchanged. Bivalence for a content predicate is the separate open bridge of exhaustiveness. Navigation only; it changes no floor status."
+object_id = "Under one predicate on contents, each content or its NEGATION_2 holds"
+note = "Tests the bridge at which the dispute over excluded middle sits: exhaustiveness alone excludes the gap rival, exclusion without exhaustiveness does not (the gap model, whose predicate is not transparent), and both together make the predicate transparent. Excluded middle (ee4ab504) as formalized concerns NEGATION_1 and Lean propositions and does not give this bridge. Navigation only."

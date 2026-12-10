@@ -20,9 +20,12 @@
         "c3184817-ab16-5bb7-9e10-c7251ca8f10f"
       ]
     },
-    "note": "Argued, not proved. Aristotle states the law (Met. IV.7, 1011b23-24) and defends it elenctically, from what the opponent grants by speaking significantly (IV.4, 1006a11-28; IV.7, 1012a17-24), not by demonstration. Lean shows without any axiom that no instance can be denied (¬¬(p ∨ ¬p); no p with ¬(p ∨ ¬p)) and that the law is equivalent to double-negation elimination. Lean does not prove excluded middle itself, and these results do not refute withholding assent (intuitionism, STMT-EXCLUDED-MIDDLE-WITHHELD-INTUITIONISM), which stays a recorded, unrefuted alternative. Scope audit: withholding remains a serious unrefuted proof/assertion-policy position, now linked to the universal assertion target. Exact global logical denial STMT-NOT-EXCLUDED-MIDDLE is separately unrefuted and is not attributed to intuitionism. The legacy floor basis and justification are retained; no-instance-denial does not independently prove global EM."
+    "note": "Argued, not proved. Aristotle states the law (Met. IV.7, 1011b23-24) and defends it elenctically, from what the opponent grants by speaking significantly (IV.4, 1006a11-28; IV.7, 1012a17-24), not by demonstration. Lean shows without any axiom that no instance can be denied (¬¬(p ∨ ¬p); no p with ¬(p ∨ ¬p)) and that the law is equivalent to double-negation elimination. Lean does not prove excluded middle itself, and these results do not refute withholding assent (intuitionism, STMT-EXCLUDED-MIDDLE-WITHHELD-INTUITIONISM), which stays a recorded, unrefuted alternative. Scope audit: withholding remains a serious unrefuted proof/assertion-policy position, now linked to the universal assertion target. Exact global logical denial STMT-NOT-EXCLUDED-MIDDLE is separately unrefuted and is not attributed to intuitionism. The legacy floor basis and justification are retained; no-instance-denial does not independently prove global EM. Senses of negation (disambiguation f71f07d2): as formalized this item and the denial 39a0738c use NEGATION_1, Lean's negation. The rival that some content and its expressed negation both fail, in NEGATION_2, is a8babb0f; it holds alongside this item and is an alternative to the open bridge 7e5d2b9e that the expressed negation is exhaustive, and it is consistent only with a predicate that is not transparent for that negation (controls 21700406). This note changes no basis."
   },
   "definition_ids": [
     "d8e2ed12-8089-5202-ae51-e807cf611c76"
+  ],
+  "disambiguation_ids": [
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
   ]
 }

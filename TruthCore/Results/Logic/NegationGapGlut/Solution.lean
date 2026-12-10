@@ -72,14 +72,21 @@ theorem gapModel :
 /-- With exclusion and exhaustiveness, expressed negation is logical negation
 of the predicate. -/
 theorem senseBridge (Content : Type) (N : ExpressedNegation Content)
-    (hResp : NegationRespected N.truth N.neg) (hExh : NegationExhaustive N.truth N.neg)
-    (p : Content) : N.truth (N.neg p) ↔ LogicalNegation (N.truth p) := by
+    (hResp : NegationRespected N.truth N.neg) (hExh : NegationExhaustive N.truth N.neg) :
+    NegationTransparent N := by
+  intro p
   refine ⟨fun hNeg hp => hResp p hNeg hp, fun hNot => ?_⟩
   cases hExh p with
   | inl h => exact absurd h hNot
   | inr h => exact h
 
+/-- A transparent predicate excludes both rivals. -/
+theorem transparentExcludes (Content : Type) (N : ExpressedNegation Content)
+    (hT : NegationTransparent N) :
+    ¬ SomeContentAndNegationHold N ∧ ¬ SomeContentAndNegationFail N := by
+  refine ⟨fun ⟨p, hp, hnp⟩ => (hT p).1 hnp hp, fun ⟨p, hp, hnp⟩ => hnp ((hT p).2 hp)⟩
+
 theorem gapGlutControls : GapGlutControls :=
-  ⟨bridgesExclude, glutModel, gapModel, senseBridge⟩
+  ⟨bridgesExclude, glutModel, gapModel, senseBridge, transparentExcludes⟩
 
 end TruthCore.Results.Logic.NegationGapGlut

@@ -57,6 +57,14 @@ expressed negation satisfies the predicate. -/
 def SomeContentAndNegationFail {Content : Type} (N : ExpressedNegation Content) : Prop :=
   ∃ p, ¬ N.truth p ∧ ¬ N.truth (N.neg p)
 
+/-- Transparency of the predicate for expressed negation: the expressed negation
+of a content holds exactly when the content fails, in NEGATION_1. Gap theories
+that keep the rival to excluded middle consistent need a predicate that is not
+transparent in this sense; with a transparent predicate a gap in a content
+gives `¬ truth p ∧ ¬ ¬ truth p`. -/
+def NegationTransparent {Content : Type} (N : ExpressedNegation Content) : Prop :=
+  ∀ p, N.truth (N.neg p) ↔ LogicalNegation (N.truth p)
+
 /-- The controls.
 (1) For every expressed negation, exclusion excludes the glut rival and
 exhaustiveness excludes the gap rival.
@@ -65,8 +73,9 @@ exclude, and some content fails, so the predicate is not trivial.
 (3) A gap model: the gap rival holds with exclusive negation that is not
 exhaustive, and some content holds, so the predicate is not empty.
 (4) The bridge between the senses: with exclusion and exhaustiveness, the
-expressed negation of a content holds exactly when the content fails
-(`N.truth (N.neg p) ↔ LogicalNegation (N.truth p)`).
+predicate is transparent for expressed negation (`NegationTransparent`).
+(5) A transparent predicate excludes both rivals, so the models of (2) and (3)
+are not transparent.
 Consistency and consequence of these encodings only; no defense of either
 rival. -/
 def GapGlutControls : Prop :=
@@ -81,6 +90,9 @@ def GapGlutControls : Prop :=
         ¬ NegationExhaustive N.truth N.neg ∧ ∃ q, N.truth q) ∧
   (∀ (Content : Type) (N : ExpressedNegation Content),
       NegationRespected N.truth N.neg → NegationExhaustive N.truth N.neg →
-        ∀ p, N.truth (N.neg p) ↔ LogicalNegation (N.truth p))
+        NegationTransparent N) ∧
+  (∀ (Content : Type) (N : ExpressedNegation Content),
+      NegationTransparent N →
+        ¬ SomeContentAndNegationHold N ∧ ¬ SomeContentAndNegationFail N)
 
 end TruthCore.Logic.NegationGapGlut
