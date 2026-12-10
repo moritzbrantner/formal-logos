@@ -1,1 +1,11 @@
-{"id": "4eedbbe3-0144-5292-8e06-6940b2674320", "label": "No instance of excluded middle can be… refutes Denial of excluded middle: for some…", "legacy_id": "REL-NOT-DENIABLE-REFUTES-EXCLUDED-MIDDLE-DENIAL", "subject_kind": "argument", "subject_id": "0236e896-2141-5a43-a84b-274a143204ae", "predicate": "refutes", "object_kind": "statement", "object_id": "39a0738c-d20c-571e-9aa2-51635651b5b4"}
+{
+  "id": "4eedbbe3-0144-5292-8e06-6940b2674320",
+  "label": "No instance of excluded middle can be… refutes Denial of excluded middle: for some…",
+  "legacy_id": "REL-NOT-DENIABLE-REFUTES-EXCLUDED-MIDDLE-DENIAL",
+  "subject_kind": "argument",
+  "subject_id": "0236e896-2141-5a43-a84b-274a143204ae",
+  "predicate": "refutes",
+  "object_kind": "statement",
+  "object_id": "39a0738c-d20c-571e-9aa2-51635651b5b4",
+  "note": "Refutes the denial only as Lean's connectives state it: a witness of ¬(p ∨ ¬p) gives ¬p and ¬¬p, from no premises. It does not reach a truth-value gap, the thesis that some content is neither true nor false under a truth predicate T with an expressed negation neg (¬T p ∧ ¬T (neg p)): that thesis is consistent (the exclusive, non-exhaustive horn of TruthNontriviality.CollapseHornModels; a gap model in which some content is true is not yet registered) and is excluded only by an explicit premise that neg is exhaustive for T (TruthNontriviality.NegationExhaustive), which gap theorists deny. Withholding assent (STMT-EXCLUDED-MIDDLE-WITHHELD-INTUITIONISM) is a separate, unrefuted alternative. Scope recorded by the definitional-refutations audit (attempts 368a365e, 9de1fa8b)."
+}

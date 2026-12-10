@@ -7,7 +7,7 @@
   "inference_ids": [
     "d5b3e8f1-cbb9-5260-a51f-9cdb8b7d10f4"
   ],
-  "meaning": "Formal fact, from no premises: on the reading by attribution with strict primacy, Aristotle's cause-is-more-such principle holds for the primary and fails in general. So at being the frontier premise STMT-CAUSE-OF-QUALITY-IN-ANOTHER-IS-MORE-SUCH needs re-reading: restricted to the primary as cause it is derivable from the order by approach and strict primacy (an open premise, STMT-NOTHING-ELSE-REACHES-THE-PRIMARY); the unrestricted proposition goes beyond the synonymous reading of Met. II.1. The attribution-order restriction and synonymy are distinct conditions.",
+  "meaning": "Formal fact, from no premises: on the reading by attribution with strict primacy, Aristotle's cause-is-more-such principle holds for the primary and does not follow in general: it fails in a model with three elements. So, read with the respect esse, the frontier premise STMT-CAUSE-OF-QUALITY-IN-ANOTHER-IS-MORE-SUCH needs re-reading: restricted to the primary as cause it is derivable from the order by approach and strict primacy (an open premise, STMT-NOTHING-ELSE-REACHES-THE-PRIMARY); the unrestricted proposition goes beyond the reading of Met. II.1, which requires cause and effect to have the quality under one shared defining account. The attribution-order restriction and that condition are distinct.",
   "definition_ids": [
     "d691dfb5-2df2-5e03-a951-cebcbb138316",
     "7bd0b128-b6df-5ef3-9291-71699b91db38",

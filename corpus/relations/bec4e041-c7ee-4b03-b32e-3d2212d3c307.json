@@ -1,0 +1,10 @@
+{
+  "id": "bec4e041-c7ee-4b03-b32e-3d2212d3c307",
+  "label": "Naturalistic teleonomy attacks the chance-or-INTENTION_1 premise of the quinta via",
+  "subject_kind": "statement",
+  "subject_id": "552054cf-6a9d-56f6-bd5f-7e7f377793c5",
+  "predicate": "attacks",
+  "object_kind": "statement",
+  "object_id": "b43528e2-7188-56e9-941c-0d0cea7c03fb",
+  "note": "Target: the dichotomy that whatever regularly attains what is best for it does so by chance or by tending to it as an end (INTENTION_1, broad tending). Mechanism: a third option, heritable variation filtered by natural selection (and, for nonliving bodies, lawful physical processes), produces regular beneficial outcomes that are not chance in the sense of rare accident and, on this rival, not tending to an end either: a selected function concerns past effects and need not represent a future goal. Independent warrant: evolutionary biology's selected-function explanations and the sourced mechanisms in docs/teleonomy-comparison.md (Darwin, Blount, Dye). Reply on record there: broad immanent tending is compatible with such mechanisms, so whether a selected function already is tending in the INTENTION_1 sense is the open question Q-FINALITY; if it is, the dichotomy survives but its second horn no longer singles out a directing intelligence without the further premises of the quinta via. Selection does not apply to nonreproducing bodies, where the lawful-process extension is an open commitment. An objection with its own warrant, not a refutation; the model 312da820 only tests the dichotomy (relation 7337c3c2)."
+}

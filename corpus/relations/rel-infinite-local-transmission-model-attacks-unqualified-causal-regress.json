@@ -1,11 +1,11 @@
 {
   "id": "4d7ea506-5012-55a9-a16a-8db74dca38c1",
-  "label": "A chain with infinitely many predecessors… attacks A per se ordered series of efficient causes…",
+  "label": "The infinite local-transmission countermodel tests the no-regress premise for efficient causes",
   "legacy_id": "REL-INFINITE-LOCAL-TRANSMISSION-MODEL-ATTACKS-UNQUALIFIED-CAUSAL-REGRESS",
   "subject_kind": "argument",
   "subject_id": "d6369ed4-f04b-57e3-85d5-c64066d7c8df",
-  "predicate": "attacks",
+  "predicate": "tests",
   "object_kind": "statement",
   "object_id": "97f5850f-62bc-5e43-a0c1-dd1033d08fc9",
-  "note": "Challenges an attempted proof of the per se regress premise that assumes only an infinite predecessor order and local agreement of current activity. The countermodel does NOT refute the stronger metaphysical premise; it requires a further defense of why genuine derivative power cannot behave like this model. The contradiction for Grim Reapers additionally depends on their specific no-earlier-action firing law."
+  "note": "Tests whether the per se regress premise follows from an infinite predecessor order plus local agreement of current activity: it does not, since the successor chain on the naturals satisfies local agreement with every node active and has no first member. The model does not attack the premise itself (definitional-refutations audit, attempt 368a365e): it shows only that a proof from local transmission alone needs a further premise saying why derivative power cannot behave like this model. The contradiction for Grim Reapers additionally depends on their specific no-earlier-action firing law. Before 2026-12-10 recorded as attacks; changed because a countermodel to one attempted derivation is no objection to the premise under the Substantive Objection Standard."
 }

@@ -6,5 +6,6 @@
   "subject_id": "8a79f1f4-26fd-56c1-aed5-af197738fed2",
   "predicate": "refutes",
   "object_kind": "statement",
-  "object_id": "e5097538-f9b9-5f7e-9060-12a087ca0f65"
+  "object_id": "e5097538-f9b9-5f7e-9060-12a087ca0f65",
+  "note": "Refutes the rival only as Lean's classical signature states it, with Lean's negation in 'lacks', from no premises; it counts only relative to the F1 floor marking (D-L, #1007). It does not reach the dialetheist's own reading, that some content and its expressed negation are both true under a truth predicate whose negation is not exclusive: that reading is consistent and not trivial (TruthNontriviality.GlutModel, in its truth-predicate form: exhaustive, non-exclusive negation, some content untrue; a case-predicate model comes with the faithful sibling) and is excluded only by the open bridge STMT-PILOT-NEGATION-RESPECTED (ea573dda, TruthPilot.NegationRespected), which the dialetheist denies. Scope recorded by the definitional-refutations audit (attempts 368a365e, 9de1fa8b)."
 }

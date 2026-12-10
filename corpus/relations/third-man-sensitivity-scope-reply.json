@@ -1,11 +1,11 @@
 {
   "id": "39fbf146-a8a8-5578-b437-eda543e06c7a",
-  "label": "Concrete three-entity countermodels negate… attacks Eligible lists remain eligible when any…",
+  "label": "Third Man sensitivity countermodels test the domain-iteration premise",
   "legacy_id": "REL-THIRD-MAN-SENSITIVITY-SCOPE-REPLY",
   "subject_kind": "argument",
   "subject_id": "7793184b-fb58-5d7e-abe8-edfc0e76b9bd",
-  "predicate": "attacks",
+  "predicate": "tests",
   "object_kind": "statement",
   "object_id": "f3b1d362-7af3-566a-8a5d-83ef93831e13",
-  "note": "A scope challenge, not an unconditional refutation: a concrete scoped-one-over-many model retains self-predication, a unique separated explanatory/exemplar Form and no regress while rejecting domain iteration. The other countermodels independently expose the remaining challenged assumptions."
+  "note": "Tests whether the Third Man regress needs domain iteration: a concrete scoped one-over-many model retains self-predication, a unique separated explanatory and exemplar Form and no regress while rejecting iteration, so iteration is an independent open premise of the regress. A countermodel to an omission, not an objection to the premise (definitional-refutations audit, attempt 9de1fa8b); before 2026-12-10 recorded as attacks. The other countermodels of the same result test the remaining assumptions."
 }

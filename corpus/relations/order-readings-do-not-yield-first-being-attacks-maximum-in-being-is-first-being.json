@@ -1,11 +1,11 @@
 {
   "id": "1058fada-0616-504e-a1e8-2b69ec1a0970",
-  "label": "Formal fact: a homogeneous scale of being… attacks Whatever is maximal in being is the first…",
+  "label": "Order readings of the grades of being test the bridge from maximum in being to first being",
   "legacy_id": "REL-ORDER-READINGS-DO-NOT-YIELD-FIRST-BEING-ATTACKS-MAXIMUM-IN-BEING-IS-FIRST-BEING",
-  "subject_kind": "statement",
-  "subject_id": "fc556abf-c949-53fa-9184-c9eccf910223",
-  "predicate": "attacks",
+  "subject_kind": "argument",
+  "subject_id": "c4427e08-df8b-5a07-b7f0-36dfa6a52365",
+  "predicate": "tests",
   "object_kind": "statement",
   "object_id": "eaa4c679-98a3-5e82-95ff-18bd1177ce74",
-  "note": "Not a refutation: neither order reading of the grades of being supports the bridge, even with the causal order to the primary and STMT-SIMPLY-PRIOR-IS-CAUSE-OF-BEING (QUARTA-VIA-ORDER-READINGS-DO-NOT-YIELD-FIRST-BEING). On the attribution order the bridge reduces to: nothing other than the primary is simply prior to it. See DISAMB-ORDER-OF-BEING."
+  "note": "Tests whether the bridge follows from the order readings of the grades of being: neither the homogeneous scale nor the order by approach to a primary with strict primacy yields it, even with the causal order to the primary and STMT-SIMPLY-PRIOR-IS-CAUSE-OF-BEING, since all of these hold together while something other than the maximum in being is simply prior to it (QUARTA-VIA-ORDER-READINGS-DO-NOT-YIELD-FIRST-BEING). On the attribution order the bridge reduces to: nothing other than the primary is simply prior to it. A non-derivation shows that the bridge is an independent premise, not that it is false; before 2026-12-10 this was recorded as an attack by the conclusion statement (definitional-refutations audit, attempt 368a365e). See DISAMB-ORDER-OF-BEING."
 }
