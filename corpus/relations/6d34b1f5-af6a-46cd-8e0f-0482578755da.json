@@ -1,0 +1,10 @@
+{
+  "id": "6d34b1f5-af6a-46cd-8e0f-0482578755da",
+  "label": "Glut and gap controls test the glut rival in NEGATION_2",
+  "subject_kind": "argument",
+  "subject_id": "36a1619c-0e2a-44c7-b516-992443d8cbdf",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "01608830-7c58-4fb3-b494-4887f71d8afd",
+  "note": "Tests satisfiability without triviality: the glut model satisfies the rival with exhaustive negation that does not exclude and a failing content; exclusion alone excludes it."
+}

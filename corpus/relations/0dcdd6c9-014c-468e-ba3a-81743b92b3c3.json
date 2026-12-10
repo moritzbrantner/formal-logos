@@ -1,0 +1,10 @@
+{
+  "id": "0dcdd6c9-014c-468e-ba3a-81743b92b3c3",
+  "label": "The gap rival is an alternative to exhaustiveness of NEGATION_2",
+  "subject_kind": "statement",
+  "subject_id": "a8babb0f-24ee-42bc-a947-84c87ccbd4c2",
+  "predicate": "alternative_to",
+  "object_kind": "statement",
+  "object_id": "7e5d2b9e-4c2d-4057-a8cc-83af64e044f0",
+  "note": "The truth-value-gap thesis in NEGATION_2 is the denial of exhaustiveness for the content predicate: a witness of it refutes exhaustiveness (gapGlutControls part 1), and the gap model satisfies it with exclusive negation and a holding content. Its classical sibling 39a0738c (NEGATION_1) is refuted from no premises; this one is not. Excluded middle as formalized concerns NEGATION_1, so the dispute sits at this bridge."
+}

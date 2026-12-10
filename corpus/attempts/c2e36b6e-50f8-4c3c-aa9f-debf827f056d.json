@@ -1,0 +1,31 @@
+{
+  "id": "c2e36b6e-50f8-4c3c-aa9f-debf827f056d",
+  "label": "Rivals to non-contradiction and excluded middle stated in NEGATION_2, with controls",
+  "date": "2026-12-10",
+  "statement_ids": [
+    "01608830-7c58-4fb3-b494-4887f71d8afd",
+    "39a0738c-d20c-571e-9aa2-51635651b5b4",
+    "7e5d2b9e-4c2d-4057-a8cc-83af64e044f0",
+    "a8babb0f-24ee-42bc-a947-84c87ccbd4c2",
+    "c425f0c5-6c3f-5115-ba04-3e61bd049e3b",
+    "e5097538-f9b9-5f7e-9060-12a087ca0f65",
+    "ea573dda-0023-5e8d-9c6f-e870704751a5",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "Faithful repair of the two class (b) rivals of the definitional-refutations audit (attempt 9de1fa8b, PR-2427), following the owner direction of 2026-12-10 that a rival needing a meaning the corpus lacks gets that sense as its own definition, disambiguation and Lean declaration. The classical rivals e5097538 (some being has and lacks a predicate) and 39a0738c (¬(p ∨ ¬p) for a Lean proposition) are stated with Lean's negation and refuted from no premises; their proponents use a negation of contents that need not exclude, or need not be exhaustive. New sense: the disambiguation f71f07d2 (term NEGATION) with NEGATION_1, Lean's negation (definition 13580a14, `LogicalNegation`), and NEGATION_2, an expressed negation of contents read against a predicate on contents (definition 01a0cb2a, the structure `ExpressedNegation`). The two senses are distinct declarations. New statements in NEGATION_2: the rival to non-contradiction 01608830 (some content and its expressed negation both hold), the rival to excluded middle a8babb0f (both fail), and the open bridge 7e5d2b9e that the expressed negation is exhaustive, the partner bridge of exclusion ea573dda. Checked, premise-free and zero-axiom (result 21700406, statement dec30d70): exclusion alone excludes the first rival and exhaustiveness alone the second; on three contents, one its own negation, the first rival holds with exhaustive negation that does not exclude and a failing content, and the second holds with exclusive negation that is not exhaustive and a holding content; and with both bridges the expressed negation of a content holds exactly when the content fails, which is the passage from NEGATION_2 to NEGATION_1. Relations: each new rival is an alternative to its bridge (ea573dda, 7e5d2b9e), and the controls test both rivals and the scope of F1 (c425f0c5) and of excluded middle (ee4ab504). As formalized F1 and excluded middle concern NEGATION_1 and hold alongside both rivals, so the dispute with the proponents sits at the bridges; no alternative to a floor item is recorded and no floor marking changes (coordinator decision). Outcome: in their own sense neither rival is refuted by definition; each is excluded only by an open bridge its proponents deny. The classical refutations stay, scoped by the notes of PR-2427.",
+  "evidence": [
+    "21700406-be7e-47c8-bb7b-e7e27e77e6ed",
+    "PR-2427"
+  ],
+  "blocker": "Open: the warrant of the two bridges for the case's own contents (whether the negation in the case's prose excludes and is exhaustive) is not investigated; attribution of the two theses to their proponents is deferred; the paraphrase of 39a0738c and its stating claim f24e7a5c (Anaxagoras, Metaphysics IV.7) stay unchanged until that passage is read.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "date": "2026-12-10"
+    }
+  ]
+}

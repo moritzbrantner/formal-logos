@@ -77,6 +77,7 @@ public import TruthCore.Logic.MetaethicsTruthAptRivalBoundary
 public import TruthCore.Logic.MoralAttitudeCalibration
 public import TruthCore.Logic.MoralAttitudeProfiles
 public import TruthCore.Logic.NaturalTheologySemanticScope
+public import TruthCore.Logic.NegationGapGlut
 public import TruthCore.Logic.ObjectiveTruthDefinitionFork
 public import TruthCore.Logic.ParetoDominance
 public import TruthCore.Logic.PerformedDenial

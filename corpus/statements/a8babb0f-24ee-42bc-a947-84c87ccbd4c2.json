@@ -1,0 +1,12 @@
+{
+  "id": "a8babb0f-24ee-42bc-a947-84c87ccbd4c2",
+  "label": "Gap rival: some content and its NEGATION_2 both fail under one predicate",
+  "paraphrase": "Analyst formulation, attribution deferred: the rival to excluded middle stated in the sense its proponents use, NEGATION_2. For an expressed negation `N`, some content p has neither `N.truth p` nor `N.truth (N.neg p)`. It is not the classical denial 39a0738c, ¬(p ∨ ¬p) for a Lean proposition p, which is stated with NEGATION_1 and refuted from no premises; excluded middle as formalized concerns NEGATION_1 and does not settle this rival. It is excluded exactly by the open bridge that the expressed negation is exhaustive, and it holds in a model in which the negation excludes and some content holds.",
+  "lean_declaration": "TruthCore.Logic.NegationGapGlut.SomeContentAndNegationFail",
+  "definition_ids": [
+    "01a0cb2a-26ef-4510-a58a-69c03b887379"
+  ],
+  "disambiguation_ids": [
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
+  ]
+}

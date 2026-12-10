@@ -1,0 +1,12 @@
+{
+  "id": "01608830-7c58-4fb3-b494-4887f71d8afd",
+  "label": "Glut rival: some content and its NEGATION_2 both hold under one predicate",
+  "paraphrase": "Analyst formulation, attribution deferred: the rival to non-contradiction stated in the sense its proponents use, NEGATION_2. For an expressed negation `N` (a predicate `N.truth` on contents and a map `N.neg`), some content p has both `N.truth p` and `N.truth (N.neg p)`. It is not the classical rival e5097538, which is stated with NEGATION_1 and refuted from no premises; F1 as formalized concerns NEGATION_1 and holds alongside this rival. It is excluded exactly by the open bridge ea573dda, that the expressed negation excludes, and it holds in a model in which the negation is exhaustive and some content fails, so it is not the thesis that every content holds.",
+  "lean_declaration": "TruthCore.Logic.NegationGapGlut.SomeContentAndNegationHold",
+  "definition_ids": [
+    "01a0cb2a-26ef-4510-a58a-69c03b887379"
+  ],
+  "disambiguation_ids": [
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
+  ]
+}

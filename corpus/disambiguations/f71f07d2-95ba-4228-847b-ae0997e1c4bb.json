@@ -1,0 +1,25 @@
+{
+  "id": "f71f07d2-95ba-4228-847b-ae0997e1c4bb",
+  "label": "Negation",
+  "term": "negation",
+  "sense_definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
+    "01a0cb2a-26ef-4510-a58a-69c03b887379"
+  ],
+  "resolution": "NEGATION_1 is Lean's negation of a Lean proposition; NEGATION_2 is an expressed negation of contents read against a predicate on contents. The floor items F1 (c425f0c5) and excluded middle (ee4ab504) and the classical rivals e5097538 and 39a0738c use NEGATION_1. The rivals to non-contradiction and to excluded middle stated in NEGATION_2 by the definitional-refutations audit, and the bridges STMT-PILOT-NEGATION-RESPECTED (ea573dda, exclusion) and exhaustiveness, use NEGATION_2. As formalized, F1 and excluded middle concern NEGATION_1 and are compatible with both NEGATION_2 rivals (GapGlutControls, parts 2 and 3), so the dispute with their proponents sits at the bridges, not at the floor theorems. No argument passes between the senses without both bridges: with exclusion and exhaustiveness the expressed negation of a content holds exactly when the content fails (part 4), and each bridge alone fails in one of the two models.",
+  "term_label": "NEGATION",
+  "senses": [
+    {
+      "id": "c7d204b3-252a-4eb8-b986-2147dd3407b0",
+      "label": "NEGATION_1",
+      "definition_id": "13580a14-a567-446f-a3a9-989964217a1d",
+      "lean_declaration": "TruthCore.Logic.NegationGapGlut.LogicalNegation"
+    },
+    {
+      "id": "bb98de61-450b-4711-80c4-28a3f6e92590",
+      "label": "NEGATION_2",
+      "definition_id": "01a0cb2a-26ef-4510-a58a-69c03b887379",
+      "lean_declaration": "TruthCore.Logic.NegationGapGlut.ExpressedNegation"
+    }
+  ]
+}

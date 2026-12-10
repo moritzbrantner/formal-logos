@@ -1,0 +1,10 @@
+{
+  "id": "e3706d67-4398-46df-87cb-c2f082d28c59",
+  "label": "The glut rival is an alternative to exclusion of NEGATION_2",
+  "subject_kind": "statement",
+  "subject_id": "01608830-7c58-4fb3-b494-4887f71d8afd",
+  "predicate": "alternative_to",
+  "object_kind": "statement",
+  "object_id": "ea573dda-0023-5e8d-9c6f-e870704751a5",
+  "note": "The glut thesis in NEGATION_2 is the denial of exclusion for the content predicate: a witness of it refutes exclusion (gapGlutControls part 1), and the glut model satisfies it with exhaustive negation and a failing content. Its classical sibling e5097538 (NEGATION_1) is refuted from no premises; this one is not. F1 as formalized concerns NEGATION_1 and holds alongside it, so the dispute sits at this bridge."
+}

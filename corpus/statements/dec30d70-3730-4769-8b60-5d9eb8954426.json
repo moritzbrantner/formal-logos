@@ -1,0 +1,15 @@
+{
+  "id": "dec30d70-3730-4769-8b60-5d9eb8954426",
+  "label": "Glut and gap controls for NEGATION_2, and the bridge between NEGATION_1 and NEGATION_2",
+  "paraphrase": "Four checked facts about an expressed negation `N` (NEGATION_2). (1) For every content type and `N`: exclusion excludes the rival to non-contradiction, and exhaustiveness excludes the rival to excluded middle. (2) On three contents, one of which is its own negation, a predicate holding of every content except one satisfies the rival to non-contradiction with exhaustive negation that does not exclude. (3) On the same contents, a predicate holding of one content only satisfies the rival to excluded middle with exclusive negation that is not exhaustive. (4) With exclusion and exhaustiveness, `N.truth (N.neg p)` holds exactly when `LogicalNegation (N.truth p)` (NEGATION_1). Consistency and consequence of these encodings only: no defense of either rival and no source reading.",
+  "lean_declaration": "TruthCore.Logic.NegationGapGlut.GapGlutControls",
+  "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
+    "01a0cb2a-26ef-4510-a58a-69c03b887379",
+    "46f9ded9-24d0-50c7-99a2-bed6cfa29986",
+    "dd384482-d63f-5b76-9084-dd58aaba4f18"
+  ],
+  "disambiguation_ids": [
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
+  ]
+}

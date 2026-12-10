@@ -1,0 +1,9 @@
+{
+  "id": "01a0cb2a-26ef-4510-a58a-69c03b887379",
+  "label": "NEGATION_2: expressed denial of a content against a predicate on contents, ExpressedNegation",
+  "term": "negation (expressed, of a content predicate)",
+  "definition": "`ExpressedNegation Content` has a predicate `truth : Content → Prop` on a type of contents and a map `neg : Content → Content` taking a content to its expressed negation. Neither exclusion (`NegationRespected truth neg`: if `truth (neg p)` then not `truth p`) nor exhaustiveness (`NegationExhaustive truth neg`: `truth p` or `truth (neg p)`) is part of the sense; each is a separate bridge, and with both the expressed negation of a content holds exactly when the content fails (`GapGlutControls`, part 4).",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.NegationGapGlut.ExpressedNegation",
+  "note": "Stipulated analyst sense, attribution deferred: the sense in which a theory that some content and its negation both hold, and a theory that some content and its negation both fail, state their theses. A sourced reading would cite a semantics whose negation does not exclude, or one whose negation is not exhaustive. It reuses the vocabulary of DEF-PILOT-OPINION-NEGATION (46f9ded9) and DEF-NEGATION-EXHAUSTIVE (dd384482)."
+}

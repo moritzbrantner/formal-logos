@@ -1,0 +1,12 @@
+{
+  "id": "7e5d2b9e-4c2d-4057-a8cc-83af64e044f0",
+  "label": "Under one predicate on contents, each content or its NEGATION_2 holds",
+  "paraphrase": "Open bridge, analyst formulation: for a predicate `truth` on contents with an expressed negation `neg` (NEGATION_2), every content p has `truth p` or `truth (neg p)`: the expressed negation is exhaustive. It pairs with exclusion (ea573dda); neither includes the other. Excluded middle for Lean propositions does not give it, since `truth` and `neg` are parameters.",
+  "lean_declaration": "TruthCore.Logic.TruthNontriviality.NegationExhaustive",
+  "definition_ids": [
+    "dd384482-d63f-5b76-9084-dd58aaba4f18"
+  ],
+  "disambiguation_ids": [
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
+  ]
+}
