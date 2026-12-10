@@ -53,8 +53,9 @@
 //! - a case's `name` (the subtest description) is tokenized like the rest;
 //! - `normalize` names the Rust-only additions the parity test removes from
 //!   Rust's stdout before comparing (`truth_parity.common`): `note_mentions`
-//!   (the trailing `Notes mentioning the target records` block, or the JSON
-//!   `note_mentions` field), `bind_types` (the `elaborated types:` notice line or
+//!   (the trailing `Notes mentioning the target records` block with the
+//!   reviews block after it, or the JSON `note_mentions` and
+//!   `review_mentions` fields), `bind_types` (the `elaborated types:` notice line or
 //!   the JSON `bind_types` field), `mentioned_by_notes` (that JSON field) and
 //!   `note_hits` (JSON list entries of kind `note`).
 //!
@@ -727,7 +728,13 @@ fn normalize(name: &str, stdout: &str) -> String {
         // Re-serialized only when something was removed, so byte-exact
         // expectations of untouched JSON output keep their formatting.
         let changed = match &mut value {
-            Value::Object(entries) if !json_key.is_empty() => entries.remove(json_key).is_some(),
+            Value::Object(entries) if !json_key.is_empty() => {
+                // The review block (docs/reviews) follows the notes block and
+                // goes with it.
+                let reviews =
+                    name == "note_mentions" && entries.remove("review_mentions").is_some();
+                entries.remove(json_key).is_some() || reviews
+            }
             Value::Array(items) if name == "note_hits" => {
                 let before = items.len();
                 items.retain(|item| item["kind"] != "note");

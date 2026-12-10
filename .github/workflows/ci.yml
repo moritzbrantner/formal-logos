@@ -125,6 +125,8 @@ jobs:
         run: target/release/truth senses inclusions
       - name: Validate corpus metadata and source bindings
         run: target/release/truth check
+      - name: Check the committed review files (docs/reviews)
+        run: target/release/truth reviews check
       - name: Keep research proofs in compiled Lean modules
         run: target/release/truth index formalization check
       - name: Check for repeated research note sections

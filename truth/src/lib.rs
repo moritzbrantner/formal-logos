@@ -37,6 +37,7 @@ pub mod prove_sweep;
 pub mod pyfmt;
 pub mod pyjson;
 pub mod related;
+pub mod reviews;
 pub mod semantics;
 pub mod senses;
 pub(crate) mod sha256;
@@ -75,6 +76,11 @@ const KINDS: &[&str] = &[
     "models",
     "configurations",
 ];
+
+/// Every corpus record kind, in load order.
+pub fn all_kinds() -> &'static [&'static str] {
+    KINDS
+}
 
 #[derive(Debug)]
 pub struct CorpusError {

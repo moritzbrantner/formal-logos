@@ -181,6 +181,8 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     if let Some(reaching) = reaching {
         loaded = loaded.with_reaching_root(reaching);
     }
+    // The records the view shows: the target, and a result's argument.
+    let mut shown_ids = vec![id.clone()];
     let mut view = match kind {
         "statements" => loaded.statement_view(&id, limit),
         _ => {
@@ -195,6 +197,9 @@ fn run(args: &Args, operands: &[&str]) -> Output {
             } else {
                 id.clone()
             };
+            if argument != id {
+                shown_ids.push(argument.clone());
+            }
             loaded.argument_view(&argument, limit)
         }
     };
@@ -202,8 +207,15 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     if kind == "results" {
         view["requested"] = json!({"kind": kind, "id": id});
     }
-    let text = aliases.humanize(&semantics::format(&view));
-    Ok((super::with_identity(&view, &corpus), Some(text)))
+    let mut text = semantics::format(&view);
+    // Earlier review findings on the record (and a result's argument) and
+    // the definitions and disambiguations they link (docs/reviews).
+    let mut value = super::with_identity(&view, &corpus);
+    let shown = limit.max(1);
+    let ids: Vec<&str> = shown_ids.iter().map(String::as_str).collect();
+    super::with_review_mentions(args, &corpus, &ids, &mut value, &mut text, shown)?;
+    text.push('\n');
+    Ok((value, Some(aliases.humanize(&text))))
 }
 
 /// The statements reaching the frontier root, or `None` when the default

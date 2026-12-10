@@ -246,8 +246,10 @@ fn reference_shaped(token: &str) -> bool {
 }
 
 /// Every regular `docs/**/*.md` path, regardless of size, relative to
-/// `root`, sorted part by part. Symlinks are not followed; a missing
-/// directory has no notes.
+/// `root`, sorted part by part, except the committed reviews under
+/// `docs/reviews/` ([`crate::reviews`] retrieves those; as notes their
+/// thousands of record ids doubled the evidence-graph work of `dossier`).
+/// Symlinks are not followed; a missing directory has no notes.
 pub fn inputs(root: &Path) -> Result<Vec<String>, String> {
     fn walk(
         directory: &Path,
@@ -264,7 +266,9 @@ pub fn inputs(root: &Path) -> Result<Vec<String>, String> {
                 .map_err(|name| format!("non-UTF-8 note path {name:?}"))?;
             let kind = entry.file_type().map_err(|error| error.to_string())?;
             parts.push(name);
-            if kind.is_dir() {
+            if kind.is_dir() && parts.join("/") == crate::reviews::DIRECTORY {
+                // Not notes: see above.
+            } else if kind.is_dir() {
                 walk(&entry.path(), parts, out)?;
             } else if kind.is_file() && parts.last().is_some_and(|name| name.ends_with(".md")) {
                 out.push(parts.clone());

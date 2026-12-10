@@ -800,6 +800,44 @@ several `--limit` values, and the error cases, from a saved Python report;
 and, for a subset plus `dossier --all`, that the in-process frontier gives the
 same output.
 
+## `reviews`
+
+`truth reviews (check | TARGET...) [--limit N]` (`truth::reviews`; owner
+direction 2026-12-10) reads the committed reviews in `docs/reviews/pr-NNNN.md`
+([format](../docs/reviews/README.md#format)). `check` validates every file's
+front matter (the required keys, a numeric `pr` matching the file name, `kind`
+`full` or `summary`, `records` as eight-digit hex prefixes) and exits 1 on a
+problem; preflight and CI run it. With targets it lists, newest PR first, each
+review file whose body names a target as a whole token (the full uuid, its
+first eight hex digits or its legacy id, outside code fences) with every such
+line and the heading it sits under, and marks a file whose front matter
+`records` lists the target (the reviewed PR changed the record). A TARGET is a
+record id, legacy id or label, an eight-digit prefix (of a record or a lexicon
+entry) or a lexicon word, which stands for its entries. `--limit` bounds the
+files shown (default 12); `--json` lists everything under `review_mentions`.
+
+`context`, `dossier` and `related` append the same block after the notes block
+(JSON `review_mentions`), at most four lines per file, for the target records,
+the definitions and disambiguations they link, and the definitions those
+linked definitions link (depth 2); `brief TARGET` appends it for the
+statement, the requested record and the arguments concluding the statement;
+`semantics TARGET` appends it for the record and its links to the same depth;
+`lexicon show` appends it for the shown entries and the definitions and
+disambiguations they list; `definitional-refutations` appends it for the
+listed rivals and relations. Files whose finding lines name a target itself
+come first, then those whose PR changed a target, then those reached through
+one link, then through two; within a file the lines naming a target are kept
+under the four-line cap before the others, and within each rank a finding's
+heading that names the record before body lines. `lexicon check --base` adds a
+`review: lexicon:` line naming the review files and lines for each entry whose
+senses or forms the change touches, and for each sense such a change attaches
+(a sense added to an entry, every sense of a new or newly tracing entry), so a
+sibling entry taking a sense a review rejected still meets that review. The golden parity tests
+drop the block with the notes block. A finding is a reviewer's judgment at the
+reviewed revision: the view certifies nothing, and a missing hit is no
+evidence that nobody reviewed the record (the 2026-12-10 backfill kept only
+what merged PR bodies and comments said).
+
 ## `tree`
 
 `truth tree STATEMENT [--down N] [--up N] [--budget N] [--materialize-edge KEY]`
@@ -992,7 +1030,9 @@ unresolved references and absent offline issue history remain visible.
 
 This graph reuses canonical corpus loading and note resolution. It includes
 nested field and object-key references, senses, attempts, claims, passages,
-sources, all `docs/**/*.md` research text, and optional issue/PR snapshots.
+sources, all `docs/**/*.md` research text except the committed reviews in
+`docs/reviews/` (retrieved by `truth reviews` and the review blocks), and
+optional issue/PR snapshots.
 Relative Markdown links and anchored note links are resolved locally. A
 reference is navigation evidence, never entailment or a synonym assertion.
 Foreign issue URLs are not matched by number alone.

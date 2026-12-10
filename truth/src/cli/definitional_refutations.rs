@@ -97,6 +97,24 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     let mut report = audit::report(&inputs);
     report["frontier_root"] = json!(frontier_root);
     report["input_identity"] = json!(corpus.input_identity());
-    let text = aliases.humanize(&audit::format(&report));
+    // Earlier review findings (docs/reviews) on the listed rivals and
+    // relations, so a triage starts from the previous one.
+    let mut ids: Vec<String> = Vec::new();
+    for hit in report["hits"].as_array().into_iter().flatten() {
+        for id in [&hit["rival"]["statement_id"], &hit["relation_id"]] {
+            if let Some(id) = id.as_str().filter(|id| !ids.iter().any(|seen| seen == id)) {
+                ids.push(id.to_owned());
+            }
+        }
+    }
+    let pairs: Vec<(&str, &str)> = ids.iter().map(|id| (id.as_str(), "target")).collect();
+    let found = truth::reviews::mentioning(&args.root, &truth::reviews::targets(&corpus, &pairs))
+        .map_err(corpus_error)?;
+    let mut text = audit::format(&report);
+    text.push_str("\n\n");
+    text.push_str(truth::reviews::format_mentions(&found, 6, 2).trim_matches('\n'));
+    text.push('\n');
+    report["review_mentions"] = json!(found);
+    let text = aliases.humanize(&text);
     Ok((report, Some(text)))
 }

@@ -16,6 +16,8 @@ use std::{
 
 const BINARY: &str = env!("CARGO_BIN_EXE_truth");
 const STATEMENT_B: &str = "3be459bf-458d-516d-84b8-483b47465286";
+const DEFINITION_Y: &str = "c19a7817-3eb9-50cc-a600-ea9e3d725464";
+const RESULT_BC: &str = "42dd2d14-bbc0-51ac-8c6d-84b6c766ce1b";
 const ARGUMENT_BC: &str = "79139f8b-4871-5213-9292-b73e0ee11a7d";
 const PARAPHRASE: &str = "Every mover moves only insofar as it is in act.";
 const NOTE: &str = "docs/notes/mover-act.md";
@@ -341,4 +343,130 @@ fn index_brief_novelty_dossier_context() {
     }
     let known = truth(root, &["frontier", "--frontier-root", "STMT-C"]);
     assert!(known.is_object());
+}
+
+/// A committed review (`docs/reviews/`, owner direction 2026-12-10) that
+/// names STMT-B by its first eight hex digits and ARGUMENT_BC by its full
+/// uuid reaches `reviews`, `dossier`, `context` and `brief`.
+#[test]
+fn committed_reviews_reach_every_research_view() {
+    let scratch = Scratch::new("reviews");
+    let root = &scratch.0;
+    fixture(root);
+    write(
+        root,
+        "docs/reviews/pr-0042.md",
+        &format!(
+            "---\npr: 42\ntitle: Narrow the mover premise\nkind: full\nreviewed: abcdef123 (challenge)\n\
+             reviewer: independent semantic challenger\nverdict: REPAIR (challenge)\nrepairs: none\n\
+             records: {}\n---\n\n# Independent semantic challenge: PR #42\n\n## P1-1. Prose wider than the type\n\n\
+             - Statement {} says \"only insofar\"; the type has no only-if.\n- Argument {ARGUMENT_BC} is fine.\n",
+            &STATEMENT_B[..8],
+            &STATEMENT_B[..8]
+        ),
+    );
+    let check = truth(root, &["reviews", "check"]);
+    assert_eq!(check["ok"], true);
+    assert_eq!(check["files"], 1);
+
+    let direct = truth(root, &["reviews", &STATEMENT_B[..8]]);
+    let found = &direct["review_mentions"][0];
+    assert_eq!(found["path"], "docs/reviews/pr-0042.md");
+    assert_eq!(found["changed_by_pr"], true);
+    assert_eq!(
+        found["lines"][0]["section"],
+        "## P1-1. Prose wider than the type"
+    );
+
+    let dossier = truth(root, &["dossier", STATEMENT_B, "--frontier-root", "STMT-C"]);
+    assert_eq!(dossier["review_mentions"][0]["id"], STATEMENT_B);
+    let context = truth(root, &["context", ARGUMENT_BC, "--frontier-root", "STMT-C"]);
+    let named: Vec<&str> = context["review_mentions"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .filter_map(|hit| hit["id"].as_str())
+        .collect();
+    assert!(named.contains(&ARGUMENT_BC), "{named:?}");
+    // `semantics RESULT` shows the result's argument, so the reviews naming
+    // that argument are listed too.
+    let semantics = truth(root, &["semantics", RESULT_BC, "--frontier-root", "STMT-C"]);
+    let named: Vec<&str> = semantics["review_mentions"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .filter_map(|hit| hit["id"].as_str())
+        .collect();
+    assert!(named.contains(&ARGUMENT_BC), "{named:?}");
+    let brief = truth(root, &["brief", STATEMENT_B, "--frontier-root", "STMT-C"]);
+    assert_eq!(brief["review_mentions"][0]["pr"], 42);
+
+    // The text views end with the block.
+    let output = Command::new(BINARY)
+        .arg("--root")
+        .arg(root)
+        .args(["dossier", STATEMENT_B, "--frontier-root", "STMT-C"])
+        .output()
+        .expect("run truth");
+    let text = String::from_utf8_lossy(&output.stdout);
+    assert!(
+        text.contains("Reviews mentioning the target records")
+            && text.contains("docs/reviews/pr-0042.md: PR #42 Narrow the mover premise"),
+        "{text}"
+    );
+
+    // Depth 2: STMT-B links DEF-X, which links DEF-Y; a later review naming
+    // only DEF-Y reaches the dossier, ranked after the review naming STMT-B.
+    let path = "corpus/definitions/00-DEF-X.json";
+    let mut definition: Value =
+        serde_json::from_str(&fs::read_to_string(root.join(path)).expect("DEF-X")).expect("JSON");
+    definition["definition_ids"] = serde_json::json!([DEFINITION_Y]);
+    write(
+        root,
+        path,
+        &serde_json::to_string_pretty(&definition).expect("JSON"),
+    );
+    write(
+        root,
+        "docs/reviews/pr-0044.md",
+        &format!(
+            "---\npr: 44\ntitle: Second sense\nkind: summary\nreviewed: not stated\nreviewer: not stated\n\
+             verdict: not stated\nrepairs: none\nrecords: none\n---\n\n- {} is too broad.\n",
+            &DEFINITION_Y[..8]
+        ),
+    );
+    let dossier = truth(root, &["dossier", STATEMENT_B, "--frontier-root", "STMT-C"]);
+    let hits: Vec<(&str, &str)> = dossier["review_mentions"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|hit| (hit["path"].as_str().unwrap(), hit["role"].as_str().unwrap()))
+        .collect();
+    assert!(
+        hits.contains(&("docs/reviews/pr-0044.md", "via linked definition")),
+        "{hits:?}"
+    );
+    let output = Command::new(BINARY)
+        .arg("--root")
+        .arg(root)
+        .args(["dossier", STATEMENT_B, "--frontier-root", "STMT-C"])
+        .output()
+        .expect("run truth");
+    let text = String::from_utf8_lossy(&output.stdout);
+    let (direct, linked) = (
+        text.find("- docs/reviews/pr-0042.md")
+            .expect("direct review"),
+        text.find("- docs/reviews/pr-0044.md")
+            .expect("depth-2 review"),
+    );
+    assert!(direct < linked, "{text}");
+
+    write(root, "docs/reviews/pr-0043.md", "no front matter\n");
+    let output = Command::new(BINARY)
+        .arg("--root")
+        .arg(root)
+        .args(["reviews", "check"])
+        .output()
+        .expect("run truth");
+    assert_eq!(output.status.code(), Some(1));
 }
