@@ -2,6 +2,31 @@ module
 
 public import TruthCore.Modal.FrameBoxCore
 
+/-!
+# Kripke semantics for propositional modal logic
+
+Part of the TruthLogic library (Mathlib-free tier: this module imports only
+`TruthCore.Modal.FrameBoxCore`, and its declarations use no axioms apart from the
+constructor `injEq` lemmas Lean generates for `Formula`).
+
+* `Formula Atom`: the language, with `atom`, `falsum`, `imp`, `box` and
+  `diamond` primitive; `Formula.neg` and `Formula.conj` are defined from
+  `imp` and `falsum` (so `Holds (conj φ ψ)` is the classical encoding, not
+  `Holds φ ∧ Holds ψ` constructively).
+* `Valuation`, `Holds` (truth at a world of a `Frame`; the `box` clause is
+  `FrameBox.FrameNecessaryAt`) and `Valid` (truth at every world under every
+  valuation).
+* The frame conditions `Serial`, `Reflexive`, `Symmetric`, `Transitive` and
+  `Euclidean`, the validity of the axioms K, T, D, B, 4 and 5 on the matching
+  frames, and the implications between the conditions.
+
+The frame conditions are stated on `Frame` by hand rather than with Mathlib's
+relation classes: this tier must stay free of Mathlib, so that results built on
+it stay zero-axiom, and Mathlib has no Euclidean or serial relation class.
+Bridges to Mathlib's notions belong in a Mathlib-tier module, as
+`TruthCore.Modal.GraphBridge` does for digraphs, quivers and `Relation`.
+-/
+
 @[expose] public section
 
 universe u v
