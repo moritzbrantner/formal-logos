@@ -8,6 +8,25 @@ relaxedAutoImplicit = false
 [[lean_lib]]
 name = "TruthCore"
 
+# The TruthLogic library (owner decision 2026-12-10,
+# docs/decisions/2026-12-10-03-truthlogic-library.md): the general logic modules,
+# built and gated like Mathlib inside this package. Files stay in place and keep
+# their `TruthCore.*` names; TruthCore still builds them. It must be declared after
+# TruthCore (Lake resolves a module to the last library that claims it). Members
+# import only Mathlib, Init, Std, Batteries and each other
+# (scripts/logic_library.py check). `TruthCore.Modal.Examples` is the test module.
+[[lean_lib]]
+name = "TruthLogic"
+roots = []
+globs = [
+  "TruthCore.Modal.FrameBoxCore",
+  "TruthCore.Modal.Kripke",
+  "TruthCore.Modal.Cube",
+  "TruthCore.Modal.GraphBridge",
+  "TruthCore.Modal.Convergence",
+  "TruthCore.Modal.Examples",
+]
+
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"

@@ -239,6 +239,8 @@ Work runs in parallel lanes (#416); each owns directories and their corpus recor
 - **Lane B — stage 3:** `TruthCore/History/`, `TruthCore/Greek/NewTestament/`, `TruthCore/Case/Catholicism/StageThree/`, `TruthCore/Results/Case/Catholicism/StageThree/`, `TruthCore/Results/Comparison/Resurrection/`, the module `TruthCore/Comparison/Resurrection.lean` (in lane C's `Comparison` area, so a new sibling module there is a cross-lane edit), New Testament and Church sources.
 - **Lane C — everything else, and the single writer of tooling:** CI, `AGENTS.md`, `scripts/`, the explorer and all other `TruthCore/` areas.
 
+- **TruthLogic library (owner decision, 2026-12-10):** a second `lean_lib` in `lakefile.toml` over general logic modules, kept in place under their `TruthCore.*` names (first wave: `Modal.FrameBoxCore`, `Kripke`, `Cube`, `GraphBridge`, `Convergence`; test `Modal.Examples`). It belongs to lane C. `scripts/logic_library.py check` (purity: Mathlib/Init/Std/Batteries and members only; the Mathlib-free tier stays Mathlib-free) and `axioms` (axiom tiers) run in preflight and CI. Standing, stability and review rules: [decision record](docs/decisions/2026-12-10-03-truthlogic-library.md).
+
 Edit outside your lane only where needed (e.g. a shared definition or `DISAMB-MOTION`), minimally, listing every cross-lane file in the PR. Shared tables and import lists are generated, never hand-edited; merging `origin/main` before every push and regenerating them follow [generated shared files](docs/agent-operations.md#generated-shared-files).
 
 ## Selecting work and source ingestion

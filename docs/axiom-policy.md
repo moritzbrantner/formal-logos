@@ -62,6 +62,20 @@ reconstruct the proof. `truth discover` (`docs/discover.md`) collects every
 proof's axioms, refuses any outside the three, and re-elaborates each
 discovered theorem from its text before reporting it.
 
+## TruthLogic axiom tiers
+
+The TruthLogic library (`docs/decisions/2026-12-10-03-truthlogic-library.md`)
+keeps the rule above usable for the results built on it.
+`scripts/logic_library.py check` keeps the Mathlib-free tier
+(`Modal.FrameBoxCore`, `Modal.Kripke`, `Modal.Cube`) importing only Init, Std
+and itself, because the zero-axiom results whose closure is Mathlib-free depend
+on it. `scripts/logic_library.py axioms` runs `collectAxioms` on every member
+declaration:
+
+* a member whose closure has no Mathlib or Duper must be axiom-free (the
+  constructor `…injEq` lemmas Lean generates are exempt);
+* every other member, and the test module, may use at most the three.
+
 ## What CI checks, and where the trust boundary lies
 
 Three checks run in CI (`.github/workflows/ci.yml`):

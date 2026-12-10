@@ -2,6 +2,23 @@ module
 
 public import TruthCore.Modal.Kripke
 
+/-!
+# The modal cube
+
+Part of the TruthLogic library (Mathlib-free tier: this module imports only
+`TruthCore.Modal.Kripke` and uses no axioms).
+
+* `System`: the fifteen normal modal logics of the cube, from K to S5.
+* `FrameSatisfies system frame`: the frame meets the conditions that
+  characterize `system` (built from the frame conditions of
+  `TruthCore.Modal.Kripke`).
+* Inclusion theorems between systems (for example `s5_implies_s4`) and
+  `s5_validates_modal_cube_axioms`.
+
+Frame conditions are hand-rolled for the reason given in
+`TruthCore.Modal.Kripke`: the tier stays free of Mathlib.
+-/
+
 @[expose] public section
 
 universe u v
