@@ -424,4 +424,8 @@ warrant: build on it or say why you depart from it.
 | 2422 | full | REPAIR (re-check of 75222360b: P2-A, P2-B); ACCEPT at fd76252eb | Equivocation repair: apprehension, reception, determination, noesis, impersonal source (#2419 findings 1, 3, 10, 11, 13) |
 | 2423 | full | ACCEPT (re-check of 1f4074fff, the merged head) | Relate the giver, creator, uncaused and inertia senses (equivocation findings 6, 8, 12, 14) |
 | 2425 | summary | not stated | No new debt; scout's rule: contract, advisory scout report and lexicon entry review in the gate |
+| 2427 | full | ACCEPT (re-check of 7c1cabb02); ACCEPT_QUALIFIED at 55bd2493e | Definitional-refutations audit, second pass: countermodels recorded as objections now test; classical refutations scoped |
+| 2428 | full | REPAIR (delta review of f60115671) | Unbundle the Ontic profile and PSR arena into sense-level definitions for exist, actual, cause and true |
+| 2430 | full | ACCEPT_QUALIFIED (re-check of e312ad0a4; was ACCEPT_AFTER_REPAIR at 4e86e3a67) | Rivals to non-contradiction and excluded middle stated in NEGATION_2, with controls |
+| 2431 | full | ACCEPT AFTER ONE REPAIR (re-check of 187bd691e): R1 and R2 done as stated; new P2 RC1, 8 failing fields dropped from corpus/lexicon-allowlist.json, contrary to the 3cf1eedf note and the PR body | Retire the bundled Ontic senses, rebind purity reception, and backfill GIVER_OF_BEING and contingency links on root paths |
 <!-- END GENERATED -->
