@@ -9,6 +9,7 @@
   "meaning": "Check the entire contributor/enabler record, actual truth, strict modal sufficiency, external bearer existence, local coverage and directed actual grounding before comparing the two CAUSE_2 assignments. Evaluate the intrinsic-tag and token-deletion variants on that same ontology. Distinguish CAUSE_2 from world-relative efficient causing and strict giving, keeping the latter relations empty. These jointly proved properties constrain the proposed inference; no genuine metaphysical adequacy or real noncausal explanation follows from the finite interpretation.",
   "definition_ids": [
     "158301bc-9585-4145-be60-34f08c9f922c",
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66",
     "823ed8cf-b0e7-4c16-896f-451654e72be0",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
@@ -17,7 +18,8 @@
     "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
     "70fccbe6-be10-5709-9d73-53a436b97f25",
     "d3a7d5e1-573a-41b7-ab7c-efbe2aff6e3b",
-    "eafd5d52-a404-4fe7-ae0f-c06ecedb208b"
+    "eafd5d52-a404-4fe7-ae0f-c06ecedb208b",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
   "sense_mixing_control": true,
   "disambiguation_ids": [

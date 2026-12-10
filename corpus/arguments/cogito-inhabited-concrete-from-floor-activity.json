@@ -14,6 +14,7 @@
   ],
   "meaning": "Some concrete candidate exists at w, by the existing Round 4 activity derivation (inhabitedFromProduction, imported and applied), with the owner-approved floor commitment STMT-CAUSAL-POWER-AND-ACTIVITY-REQUIRE-CONCRETENESS (capacity and activity clauses at the same w, on the same Causes and concrete) supplying the activity clause that the old argument took as the bare premise STMT-CAUSERS-REQUIRE-CONCRETENESS-AT. The other five premises are unchanged and remain OPEN; the contested production of an inner word (STMT-INTELLECTUAL-EXERCISE-PRODUCES-AT) is still required. It does not establish the floor commitment, which rests on its owner approval, and it says nothing about what concreteness is beyond the supplied predicate.",
   "definition_ids": [
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66",
     "d662ee50-cdd3-517b-bd8a-024dca5929d0",
     "a17326fa-7d9f-5dce-8dc2-ec330eab6bdb",
     "1709a759-7962-5df2-a56f-9bd0e20d3692",
@@ -24,7 +25,8 @@
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "68eae678-8fd7-5c8f-bc98-0641b2ec5e82",
     "ce8ccc1a-4f9a-5904-a10c-548778d79b66",
-    "c0cbef1c-060a-54d4-bb49-8d59da40caf3"
+    "c0cbef1c-060a-54d4-bb49-8d59da40caf3",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
   "disambiguation_ids": [
     "32416dd1-c3ce-5180-bf06-1cabab088be7",

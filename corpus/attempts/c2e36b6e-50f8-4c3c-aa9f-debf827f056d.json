@@ -1,0 +1,33 @@
+{
+  "id": "c2e36b6e-50f8-4c3c-aa9f-debf827f056d",
+  "label": "Rivals to non-contradiction and excluded middle stated in NEGATION_2, with controls",
+  "date": "2026-12-10",
+  "statement_ids": [
+    "01608830-7c58-4fb3-b494-4887f71d8afd",
+    "39a0738c-d20c-571e-9aa2-51635651b5b4",
+    "7e5d2b9e-4c2d-4057-a8cc-83af64e044f0",
+    "a8babb0f-24ee-42bc-a947-84c87ccbd4c2",
+    "c425f0c5-6c3f-5115-ba04-3e61bd049e3b",
+    "e5097538-f9b9-5f7e-9060-12a087ca0f65",
+    "ea573dda-0023-5e8d-9c6f-e870704751a5",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "Faithful repair of the two class (b) rivals of the definitional-refutations audit (attempt 9de1fa8b, PR-2427), following the owner direction of 2026-12-10 that a rival needing a meaning the corpus lacks gets that sense as its own definition, disambiguation and Lean declaration. The classical rivals e5097538 (some being has and lacks a predicate) and 39a0738c (¬(p ∨ ¬p) for a Lean proposition) are stated with Lean's negation and refuted from no premises; their proponents use a negation of contents that need not exclude, or need not be exhaustive. New sense: the disambiguation f71f07d2 (term NEGATION) with NEGATION_1, Lean's negation (definition 13580a14, `LogicalNegation`), and NEGATION_2, an expressed negation of contents with `neg (neg p) = p`, read against a predicate on contents (definition 01a0cb2a, the structure `ExpressedNegation`). The two senses are distinct declarations. NEGATION_2 is a sense in which the two theses are stated and not refuted by definition, weaker than the negations of the usual logics with three or four values: beyond `neg_neg` no law is placed on `neg`, and which further laws make it a negation is open. New statements in NEGATION_2: the rival to non-contradiction 01608830 (some content and its expressed negation both hold), the gap thesis a8babb0f (both fail), which denies exhaustiveness and rivals excluded middle read in NEGATION_2 only for a predicate that satisfies a disjunction only when it satisfies a disjunct; gap theories on which a disjunction can satisfy the predicate when neither disjunct does assert it and can keep excluded middle, and the open bridge 7e5d2b9e that the expressed negation is exhaustive, which pairs with exclusion ea573dda. Checked, premise-free and zero-axiom (result 21700406, statement dec30d70): exclusion alone excludes the first rival and exhaustiveness alone the second; on four contents in two pairs, none its own negation, the first rival holds with exhaustive negation that does not exclude and a failing content, and the second holds with exclusive negation that is not exhaustive and a holding content; with both bridges the predicate is transparent with NEGATION_1: the expressed negation of a content holds exactly when the content fails, the passage from NEGATION_2 to NEGATION_1; and a predicate transparent in that sense, under whose negation a contradiction entails everything, excludes both rivals. Being transparent in a theory's own logic is different: a theory that accepts some contradictions keeps its predicate transparent in a logic in which a contradiction does not entail everything and is not excluded; theories that keep the predicate transparent and reject excluded middle (the object language of Kripke's fixed points; Field) have a negation under which a contradiction entails everything, so a gap gives them a refuted contradiction, and they go with withholding (dd9921a6), while gap theories whose predicate is not transparent assert the gap thesis, as does Kripke's own verdict, stated outside the object language, that a sentence saying it does not satisfy the predicate is in a gap. Relations: each new rival is an alternative to its bridge (ea573dda, 7e5d2b9e), and the controls test both rivals and both bridges. No edge onto F1 (c425f0c5) or excluded middle (ee4ab504): the models satisfy them trivially, so such an edge would test nothing (challenge of PR-2427, F4). Instead F1 links the disambiguation f71f07d2 (excluded middle does not, since three reviewed bundle audits fix its scope; their rows were refreshed for the note change), and both floor notes cite the new rivals and bridges; as formalized they concern NEGATION_1 and hold alongside both rivals, so the dispute with the proponents sits at the bridges. No basis, approval or rival list changes. Since the bridges are not on a root route, the four new statements carry connection plans to F1 and excluded middle that name the missing readings of those items in NEGATION_2, and the controls result is planned, not placed. Outcome: in their own sense neither rival is refuted by definition; each is excluded only by an open bridge its proponents deny. The classical refutations stay, scoped by the notes of PR-2427.",
+  "evidence": [
+    "21700406-be7e-47c8-bb7b-e7e27e77e6ed",
+    "PR-2427",
+    "PR-2430"
+  ],
+  "blocker": "Open: that the predicate satisfies a disjunction only when it satisfies a disjunct, the bridge from the gap thesis to excluded middle read in NEGATION_2, needs a disjunction on contents that the vocabulary lacks; the warrant of the two bridges for the case's own contents (whether the negation in the case's prose excludes and is exhaustive) is not yet examined; a model of the first rival over case predicates of beings in respects is not built; attribution of the two theses to their proponents is deferred; the paraphrase of 39a0738c and its stating claim f24e7a5c (Anaxagoras, Metaphysics IV.7) stay unchanged until that passage is read.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "date": "2026-12-10",
+      "pr": "PR-2430"
+    }
+  ]
+}

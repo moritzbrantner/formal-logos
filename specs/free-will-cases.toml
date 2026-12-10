@@ -27,7 +27,7 @@ id = "An owned power exercised in a governed giving is rational"
 label = "An owned power exercised in a governed giving is rational"
 lean = "GovernedGivingIsRational"
 paraphrase = "OPEN bridge (analyst formulation, unattributed; STRONG version of the restricted bridge the governed route uses): for every world w, beings y and x, standard k and power p, if p is an owned power of y, the giving of x by y at w is governed by k (an apprehended standard actually specifies and is met by that giving), and y gives x at w by p, then p is rational. Near-definitional under the rational-power definition only when the apprehension is intellectual; on a sensory reading it is substantive, and a non-rational sensitive appetite governed by a sensory apprehension of a good falsifies it (the governed-chance model's intended reading). On its near-definitional reading it presupposes intellect at the governed giver. Reading of the apprehension: neutral, as in the governing-plan definition; the governed sensitive appetite with a varying set-up in the controls falsifies it."
-definitions = ["9a5cdca3-d706-4d66-882e-41e567e5b4a6", "b8061228-9131-40f2-83bd-cb7d719bd0a0", "40b44511-f3a8-4bbe-8761-ccb340858f9f", "582f44c3-7778-4806-b385-e1eff852ac5e"]
+definitions = ["9a5cdca3-d706-4d66-882e-41e567e5b4a6", "b8061228-9131-40f2-83bd-cb7d719bd0a0", "40b44511-f3a8-4bbe-8761-ccb340858f9f", "582f44c3-7778-4806-b385-e1eff852ac5e", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["e5417243-d6f3-4776-9694-40d85bb34ff4"]
 
 [[statement]]
@@ -35,7 +35,7 @@ id = "At w, a governed giving by a being with an invariant set-up exercises a ra
 label = "At w, a governed giving by a being with an invariant set-up exercises a rational power"
 lean = "InvariantGovernedGivingIsRational"
 paraphrase = "OPEN bridge (analyst formulation, unattributed; WEAK version, the weakest the governed route uses): for every being y with an invariant set-up at w, being x, standard k and owned power p of y, if k governs y's giving of x at w and y gives x at w by p, then p is rational. Reading of the apprehension in governance: neutral (intellectual or sensory), as in the governing-plan definition. On the intellectual reading it is near-definitional under the rational-power definition. On the neutral reading it is substantive: its denial at an invariant source is the governed-chance rival, an indeterministic sensitive appetite governed by a sensory apprehension of a good. The varying-set-up sensitive appetites that falsify the universal version are outside its scope."
-definitions = ["fd65df2c-eca4-4c05-b5ec-3a7da97afbbf", "b8061228-9131-40f2-83bd-cb7d719bd0a0", "40b44511-f3a8-4bbe-8761-ccb340858f9f", "582f44c3-7778-4806-b385-e1eff852ac5e", "b4bb7bb4-4e2d-437d-825e-79a029340e77"]
+definitions = ["fd65df2c-eca4-4c05-b5ec-3a7da97afbbf", "b8061228-9131-40f2-83bd-cb7d719bd0a0", "40b44511-f3a8-4bbe-8761-ccb340858f9f", "582f44c3-7778-4806-b385-e1eff852ac5e", "b4bb7bb4-4e2d-437d-825e-79a029340e77", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["e5417243-d6f3-4776-9694-40d85bb34ff4"]
 
 [[statement]]
@@ -43,7 +43,7 @@ id = "Every withheld giving at a being with an invariant set-up is governed by a
 label = "Every withheld giving at a being with an invariant set-up is governed by a requiring standard"
 lean = "InvariantWithheldGivingGoverned"
 paraphrase = "OPEN (analyst formulation, unattributed): for every being y with an invariant set-up at w that exists at w, owned power p, being x and accessible world v where y exists, if y gives x being at w by p and does not give x being at v, then some apprehended standard requiring x's being governs y's giving of x at w. The libertarian thesis that an undetermined choice is governed by reasons, applied to an invariant source. Reading of the apprehension in governance: neutral, as in the governing-plan definition; on the intellectual reading it asserts intellectual apprehension at the source. It is the governed route's discriminating premise; no warrant for it independent of DNP_inv or of intellect at the source has been found, and human responsiveness evidence does not transfer to an invariant source (free-will cases controls, law 3)."
-definitions = ["78bc6d85-d2b0-4c1f-920b-008c1af6a7f0", "b4bb7bb4-4e2d-437d-825e-79a029340e77", "40b44511-f3a8-4bbe-8761-ccb340858f9f", "582f44c3-7778-4806-b385-e1eff852ac5e", "62dfa893-b633-4513-9790-8f9a0a3087e0"]
+definitions = ["78bc6d85-d2b0-4c1f-920b-008c1af6a7f0", "b4bb7bb4-4e2d-437d-825e-79a029340e77", "40b44511-f3a8-4bbe-8761-ccb340858f9f", "582f44c3-7778-4806-b385-e1eff852ac5e", "62dfa893-b633-4513-9790-8f9a0a3087e0", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["e5417243-d6f3-4776-9694-40d85bb34ff4"]
 
 # ---------------------------------------------------------------- arguments

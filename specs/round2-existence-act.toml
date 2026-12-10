@@ -13,14 +13,14 @@ results = "TruthCore.Results.Causality.Round2ExistenceAct"
 id = "STMT-EXISTENT-IS-IN-ACT-IN-SOME-RESPECT"
 lean = "ExistentInActInSomeRespectAt"
 paraphrase = "OPEN analyst premise: at the selected world every existent is in act in some respect (to be is to be actual in some way). It does not say in which respect, and does not say esse."
-definitions = ["DEF-ACT", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-ACT", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-IN-ACT"]
 
 [[statement]]
 id = "STMT-EVERY-EXISTENT-HAS-CAUSAL-POWER"
 lean = "EveryExistentHasCausalPowerAt"
 paraphrase = "OPEN Eleatic principle at the selected world: every existent has causal power (a capacity, not a present exercise). Rejected by Platonists about causally inert abstracta and by epiphenomenalists."
-definitions = ["DEF-POWER-CAPACITY-READING", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-POWER-CAPACITY-READING", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[statement]]
 id = "STMT-LACKING-ESSE-IS-MERELY-POSSIBLE"
@@ -33,7 +33,7 @@ disambiguations = ["DISAMB-IN-ACT"]
 id = "STMT-MERELY-POSSIBLE-DOES-NOT-EXIST-AT"
 lean = "MerelyPossibleNotExistentAt"
 paraphrase = "OPEN analyst premise: nothing merely possible exists at the selected world."
-definitions = ["DEF-MERELY-POSSIBLE-CANDIDATE", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-MERELY-POSSIBLE-CANDIDATE", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 # ---- Map 2: intellectual exercise requires act ----
 
@@ -60,13 +60,13 @@ definitions = ["DEF-Q75-OPERATION-ATTRIBUTION", "DEF-POWER-CAPACITY-READING"]
 id = "STMT-INTELLECTUAL-EXERCISE-PRODUCES-AT"
 lean = "IntellectualExerciseProducesAt"
 paraphrase = "OPEN and contested analyst premise: whoever is attributed an intellectual exercise causes something at the selected world (the inner word or concept). Aquinas calls understanding an immanent action, which this premise treats as also a causing of another."
-definitions = ["DEF-Q75-OPERATION-ATTRIBUTION", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-Q75-OPERATION-ATTRIBUTION", "DEF-KANT-ONTOLOGICAL-MODEL", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 
 [[statement]]
 id = "STMT-INTELLECTUAL-EXERCISER-EXISTS-AT"
 lean = "IntellectualExerciserExistsAt"
 paraphrase = "OPEN analyst premise: whoever is attributed an intellectual exercise exists at the selected world."
-definitions = ["DEF-Q75-OPERATION-ATTRIBUTION", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-Q75-OPERATION-ATTRIBUTION", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-OCCURRENCE-VS-CONCRETE-EXISTENCE"]
 
 # ---- Map 3: occurring thought is intellectual exercise ----
@@ -95,7 +95,7 @@ definitions = ["DEF-OPINING", "DEF-THOUGHT-BEARER", "DEF-Q75-OPERATION-ATTRIBUTI
 id = "STMT-ACT-OF-ESSE-SUFFICES-FOR-EXISTENCE-AT"
 lean = "ActOfEsseSufficesForExistenceAt"
 paraphrase = "OPEN converse of STMT-EXISTING-IN-ACT-AT: whatever is in act of esse exists at the selected world. InAct is not world-indexed, so this reads esse relative to the selected world; the esse-profile specialization (TruthCore.Logic.CogitoEsse) does not assert it."
-definitions = ["DEF-ACT", "DEF-ESSE", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-ACT", "DEF-ESSE", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-EXISTENCE-ESSE-SUPPORT", "DISAMB-IN-ACT"]
 
 [[statement]]
@@ -109,7 +109,7 @@ disambiguations = ["DISAMB-OCCURRENCE-VS-CONCRETE-EXISTENCE"]
 id = "STMT-BEARER-EXISTS-WHERE-EPISODE-OCCURS"
 lean = "BearerExistsWhereEpisodeOccurs"
 paraphrase = "OPEN analyst premise: at any world, whoever bears an episode that occurs at that world exists at that world."
-definitions = ["DEF-EPISODE-OCCURS-AT", "DEF-THOUGHT-BEARER", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-EPISODE-OCCURS-AT", "DEF-THOUGHT-BEARER", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-OCCURRENCE-VS-CONCRETE-EXISTENCE"]
 
 # ---- Map 5: the bearer principle ----
@@ -148,14 +148,14 @@ definitions = ["DEF-EPISODE-AGENT", "DEF-THOUGHT-BEARER"]
 id = "STMT-ROUND2-EXISTENCE-ACT-CONTROLS"
 lean = "Control.Certificate"
 paraphrase = "Finite interpretations for the fourteen derivations of round 2 (existence and act): for each premise other than excluded middle, a one-element (or two-respect) model in which the other premises hold and the conclusion fails, and one joint model in which a thought occurs, its bearer exists, exercises intellect, opines, causes and is in act of esse, and every premise and conclusion of the batch holds. Satisfiability and omission only; no model is claimed to describe reality."
-definitions = ["DEF-ACT", "DEF-ESSE", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-Q75-OPERATION-ATTRIBUTION", "DEF-THOUGHT-OCCURRENCE", "DEF-THOUGHT-BEARER", "DEF-MERELY-POSSIBLE-CANDIDATE", "DEF-OPERATING-AGENT", "DEF-INTELLECTIVE-EPISODE", "DEF-EPISODE-OCCURS-AT", "DEF-EPISODE-MODIFICATION", "DEF-EPISODE-AGENT"]
+definitions = ["DEF-ACT", "DEF-ESSE", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-Q75-OPERATION-ATTRIBUTION", "DEF-THOUGHT-OCCURRENCE", "DEF-THOUGHT-BEARER", "DEF-MERELY-POSSIBLE-CANDIDATE", "DEF-OPERATING-AGENT", "DEF-INTELLECTIVE-EPISODE", "DEF-EPISODE-OCCURS-AT", "DEF-EPISODE-MODIFICATION", "DEF-EPISODE-AGENT", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 disambiguations = ["DISAMB-IN-ACT", "DISAMB-OCCURRENCE-VS-CONCRETE-EXISTENCE"]
 
 # ---- Arguments ----
 
 [[argument]]
 id = "EXISTING-IN-ACT-AT-FROM-SOME-ACTUALITY"
-definitions = ["DEF-ACT", "DEF-COGITO-ESSE-PROFILE", "DEF-ESSE", "DEF-EXISTING-IN-ACT-AT", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-ACT", "DEF-COGITO-ESSE-PROFILE", "DEF-ESSE", "DEF-EXISTING-IN-ACT-AT", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 theorem = "existingInActAtFromSomeAct"
 premises = ["STMT-EXISTENT-IS-IN-ACT-IN-SOME-RESPECT", "STMT-ACTUALITY-ONLY-INSOFAR-AS-BEING"]
 conclusion = "STMT-EXISTING-IN-ACT-AT"
@@ -164,7 +164,7 @@ meaning = "Derives the selected-world esse contract (every existent at w is in a
 
 [[argument]]
 id = "EXISTING-IN-ACT-AT-FROM-ELEATIC-POWER"
-definitions = ["DEF-ACT", "DEF-CAUSAL-POWER-CONCRETENESS-PREMISE", "DEF-COGITO-ESSE-PROFILE", "DEF-ESSE", "DEF-EXISTING-IN-ACT-AT", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-POWER-CAPACITY-READING"]
+definitions = ["DEF-ACT", "DEF-CAUSAL-POWER-CONCRETENESS-PREMISE", "DEF-COGITO-ESSE-PROFILE", "DEF-ESSE", "DEF-EXISTING-IN-ACT-AT", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-POWER-CAPACITY-READING", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 theorem = "existingInActAtFromEleaticPower"
 premises = ["STMT-EVERY-EXISTENT-HAS-CAUSAL-POWER", "STMT-AQUINAS-ACTIVE-POWER-ONLY-IN-ACT", "STMT-ACTUALITY-ONLY-INSOFAR-AS-BEING"]
 conclusion = "STMT-EXISTING-IN-ACT-AT"
@@ -173,7 +173,7 @@ meaning = "Derives the esse contract through the OPEN Eleatic principle (every e
 
 [[argument]]
 id = "EXISTING-IN-ACT-AT-FROM-MERE-POSSIBILITY"
-definitions = ["DEF-ACT", "DEF-COGITO-ESSE-PROFILE", "DEF-ESSE", "DEF-EXISTING-IN-ACT-AT", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-MERELY-POSSIBLE-CANDIDATE", "DEF-SELF-EVIDENT-MARKING"]
+definitions = ["DEF-ACT", "DEF-COGITO-ESSE-PROFILE", "DEF-ESSE", "DEF-EXISTING-IN-ACT-AT", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-MERELY-POSSIBLE-CANDIDATE", "DEF-SELF-EVIDENT-MARKING", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 theorem = "existingInActAtFromMerePossibility"
 strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `InAct x esse`. LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity." }
 premises = ["STMT-EXCLUDED-MIDDLE", "STMT-LACKING-ESSE-IS-MERELY-POSSIBLE", "STMT-MERELY-POSSIBLE-DOES-NOT-EXIST-AT"]
@@ -215,7 +215,7 @@ meaning = "From the OPEN and contested premise that whoever exercises intellect 
 
 [[argument]]
 id = "INTELLECTUAL-EXERCISE-REQUIRES-ACT-FROM-EXISTENCE"
-definitions = ["DEF-ACT", "DEF-COGITO-ESSE-PROFILE", "DEF-COGITO-INTELLECTUAL-EXERCISE-IN-ACT", "DEF-ESSE", "DEF-EXISTING-IN-ACT-AT", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-Q75-OPERATION-ATTRIBUTION"]
+definitions = ["DEF-ACT", "DEF-COGITO-ESSE-PROFILE", "DEF-COGITO-INTELLECTUAL-EXERCISE-IN-ACT", "DEF-ESSE", "DEF-EXISTING-IN-ACT-AT", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-Q75-OPERATION-ATTRIBUTION", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 theorem = "intellectualExerciseRequiresActFromExistence"
 premises = ["STMT-INTELLECTUAL-EXERCISER-EXISTS-AT", "STMT-EXISTING-IN-ACT-AT"]
 conclusion = "STMT-INTELLECTUAL-EXERCISE-REQUIRES-ACT"

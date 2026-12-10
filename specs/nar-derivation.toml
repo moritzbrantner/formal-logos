@@ -20,7 +20,7 @@ id = "Every actual root gives being at w to each existing being it grounds"
 label = "Every actual root gives being at w to each being it grounds that exists at w"
 lean = "ActualRootsGiveGroundedHere"
 paraphrase = "OPEN bridge (b1), analyst formulation, unattributed: every actual root n of the selected grounding relation G at w gives being (GivesTo) at w to each being x that n grounds at w and that exists at w. The local G-to-giving bridge at the root (rigor contract 5 of #1926; #1626): grounding by the root read as productive dependence for being (the sustaining cause-of-being sense of 88a8fba7). Restricted to roots and to w, the weakest form arguments N2 and N3 use. Classical theism (conservation) and Avicenna's emanation both accept it; it fails if G is read as non-productive dependence (a singleton on its member)."
-definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]
@@ -28,7 +28,7 @@ id = "Every actual root gives each NECESSARY_2 being it grounds being wherever t
 label = "Every actual root gives each NECESSARY_2 being it grounds being at accessible worlds where it exists"
 lean = "ActualRootsGiveNecessaryGroundedWherever"
 paraphrase = "OPEN bridge (b2), analyst formulation, unattributed: every actual root n of the selected grounding relation G at w gives being (GivesTo) to each NECESSARY_2 being x that n grounds at w, at every world accessible from w where n exists. Rigidity of the root's giving to a necessary grounded being, the weakest form argument N1 uses: only at roots, only for necessary grounded beings, only at worlds where the root exists. It holds only vacuously for the classical theist, who posits no necessary grounded being; only the necessary-through-another rival accepts it in substance (the emanationist First gives the first intelligence being in every world). It says nothing about contingent grounded beings, so a contingent being sustained elsewhere by another source is no counterexample."
-definitions = ["38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["83264cf5-01fe-52fc-9a00-eeb024f6496e", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]
@@ -36,21 +36,21 @@ id = "fbd0a6d3-5ca6-4f17-8651-ed0d6989c747"
 label = "Each actual root withholds (WITHHOLD_2) giving each grounded actual concretum at an accessible world"
 lean = "ActualRootsWithholdEachGrounded"
 paraphrase = "OPEN premise (a), analyst formulation, unattributed: for every actual root n of the selected grounding relation G at w and every actual concretum x that n grounds at w, there is a world accessible from w where n exists and does not give x being. #1897's two-way profile extended from the actual contingents to every being the root grounds, including any putatively NECESSARY_2 one; close to the theist-internal free-creation premise. Under (b2), factive giving, a common root, necessary roots and excluded middle it is equivalent to NAR (43651417): the same commitment in the giving register, not additional evidence. 'Withholds' is WITHHOLD_2, accessible per-effect non-giving with the root present (actualRootsWithholdEachGrounded_iff); no choice, control or agency is part of it. The choice-cell premises 0dd78706 and 46a468b2 re-present it in the STIT register when the branching frame and map are unconstrained and there is at most one actual root (cellsRepresentationIff, #2103)."
-definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL", "0772c968-5bd0-412f-ab83-cfc4f6bcc9c8"]
+definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL", "0772c968-5bd0-412f-ab83-cfc4f6bcc9c8", "f1457903-8e70-48ec-8263-c5d36a0e740d", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "419a65c2-f095-44c9-8459-06e72c77fbcd"]
 
 [[statement]]
 id = "d164f730-95b4-4297-8978-9e5586f0b2ef"
 lean = "ActualRootsNecessary"
 paraphrase = "OPEN (analyst formulation, unattributed): every actual root of the selected grounding relation G at w exists at every world accessible from w (NECESSARY_2, NecessaryAt). Universal over actual roots; with a common root, the necessity of that one root. Its warrant is that of the necessary-root routes; not assessed in this batch."
-definitions = ["38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["83264cf5-01fe-52fc-9a00-eeb024f6496e", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]
 id = "19f2e094-5740-4021-b3b4-13d7ed929355"
 lean = "ActualRootsGiveUniformly"
 paraphrase = "OPEN (analyst formulation, unattributed): every actual root of the selected grounding relation G at w gives in a uniform mode (UniformGivingModeAt): if it is two-way toward some effect at w (gives it being at w and withholds it at an accessible world where the root exists), it is two-way toward every being it gives being at w. Excludes a mixed-mode root, fixed toward one effect and two-way toward another. Not entailed by one power, an invariant set-up and willed exercise (controls, mixed-mode root)."
-definitions = ["1c4078eb-5afd-4684-b67c-b3b4d44c064a", "8c945061-acb2-47e1-9865-d10f8f925757", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87"]
+definitions = ["1c4078eb-5afd-4684-b67c-b3b4d44c064a", "8c945061-acb2-47e1-9865-d10f8f925757", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]
@@ -64,7 +64,7 @@ disambiguations = ["e5417243-d6f3-4776-9694-40d85bb34ff4", "DISAMB-CONCRETE-ABST
 id = "0266eac2-3fad-43eb-a1f1-e784c5356105"
 lean = "RationalFixedGivingIsRequired"
 paraphrase = "OPEN (WN, analyst formulation, unattributed): if y gives x being at w by exercising a rational power and is fixed toward x from w (NECESSITATE_5: gives x being at w and at every accessible world where y exists), then x is required by y's own end (EndRequires y x, the teleological means-to-end relation: x is a means without which y's end cannot be attained; x's necessary existence does not make it required). The pinned ST I q.19 a.3 co. supports the narrower case of willing a means as necessitated by willing its end (claim fa4fa750-39a9-4f00-9c30-8b4b90682fab). The application to fixity of giving across accessible worlds remains open. Rivals on which a perfect will is fixed (NECESSITATE_5) toward effects its own good does not require: the necessary diffusion of the good (Neoplatonic emanation; Avicenna's First as standardly reported), Rowe's argument that a perfectly good creator of the best is not free, and Kretzmann's Dionysian argument (navigation). Leibniz's moral necessity of choosing the best is not metaphysical necessity, so it is not a fixity in this sense."
-definitions = ["02aa24f8-e6cc-4d47-8b34-d3b7149e7ee8", "90719cb5-43c2-4677-8ad7-20e077e28ac9", "b8061228-9131-40f2-83bd-cb7d719bd0a0", "582f44c3-7778-4806-b385-e1eff852ac5e", "62dfa893-b633-4513-9790-8f9a0a3087e0"]
+definitions = ["02aa24f8-e6cc-4d47-8b34-d3b7149e7ee8", "90719cb5-43c2-4677-8ad7-20e077e28ac9", "b8061228-9131-40f2-83bd-cb7d719bd0a0", "582f44c3-7778-4806-b385-e1eff852ac5e", "62dfa893-b633-4513-9790-8f9a0a3087e0", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["5836e1f6-ccce-4ce8-b9d6-c89afc7120bb", "e5417243-d6f3-4776-9694-40d85bb34ff4"]
 
 [[statement]]

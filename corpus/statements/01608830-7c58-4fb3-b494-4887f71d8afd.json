@@ -1,0 +1,17 @@
+{
+  "id": "01608830-7c58-4fb3-b494-4887f71d8afd",
+  "label": "Glut rival: some content and its NEGATION_2 both hold under one predicate",
+  "paraphrase": "Analyst formulation, attribution deferred: the rival to non-contradiction stated in NEGATION_2, a sense in which the thesis is stated and not refuted by definition. For an expressed negation `N` (a predicate `N.truth` on contents and a map `N.neg` with `N.neg (N.neg p) = p`), some content p has both `N.truth p` and `N.truth (N.neg p)`. It is not the classical rival e5097538, which is stated with NEGATION_1 and refuted from no premises; F1 as formalized concerns NEGATION_1 and is jointly satisfiable with this rival (both hold in the first model of the controls). It is the classical contradictory of the open bridge ea573dda, that the expressed negation excludes (part 1 proves that the bridge excludes it), and it is excluded by a predicate transparent with NEGATION_1 (`NegationTransparent`: the expressed negation holds exactly when the content fails, with Lean's negation, under which a contradiction entails everything). A theory that accepts some contradictions and keeps its predicate transparent in its own logic, in which a contradiction does not entail everything, is not transparent in this sense and is not excluded. The rival holds in a model in which the negation is exhaustive and some content fails, so it is not the thesis that every content holds.",
+  "lean_declaration": "TruthCore.Logic.NegationGapGlut.SomeContentAndNegationHold",
+  "definition_ids": [
+    "01a0cb2a-26ef-4510-a58a-69c03b887379"
+  ],
+  "disambiguation_ids": [
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
+  ],
+  "connection_plan": {
+    "target_statement_id": "c425f0c5-6c3f-5115-ba04-3e61bd049e3b",
+    "missing_bridge": "F1 read in NEGATION_2: that the lacking of a case predicate is the expressed negation of a content and that this negation excludes (ea573dda) for the case predicates, so that F1 so read excludes this rival. As formalized F1 uses NEGATION_1 and is jointly satisfiable with this rival.",
+    "blocker": "Which sense of negation the case uses for the predicates and contents on its root routes is not examined; no record states F1 or excluded middle in NEGATION_2, and the warrant of the two bridges for those contents is open (attempt c2e36b6e)."
+  }
+}

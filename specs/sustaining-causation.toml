@@ -70,7 +70,7 @@ disambiguations = ["88a8fba7-f1a1-4340-8a7f-41dd39bbbe7d", "623ddbf6-9683-5361-b
 id = "Every CAUSE_OF_BEING_2 sustaining cause of a thing is a ground of it"
 lean = "SustainersAreGrounds"
 paraphrase = "OPEN analyst bridge, attribution deferred: in every history of the model, whatever sustains a thing's being (CAUSE_OF_BEING_2) is a ground of it under the supplied grounding relation of the lasting-ground premise A2ab. That relation's intended reading is the proximate ground of a thing's coming to be, per se or per accidens (DISAMB-CAUSAL-SERIES); a sustaining cause of being is a per se cause of being, so counting it among the grounds of a coming to be widens or reads that relation. Holds by definition if the grounding relation is taken to include sustaining causation. Composed with the A2 derivation (inertOfGroundedBeginnings), the post-absence well-foundedness premise A2c (bf18a0d0) must then hold for the widened relation, sustainer links included."
-definitions = ["ed47a5a7-fa84-43cb-950b-2552b33b99ff", "Beginnings have a concrete ground present at the absence or later"]
+definitions = ["ed47a5a7-fa84-43cb-950b-2552b33b99ff", "Beginnings have a concrete ground present at the absence or later", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["88a8fba7-f1a1-4340-8a7f-41dd39bbbe7d", "DISAMB-CAUSAL-SERIES"]
 
 [[statement]]
@@ -84,7 +84,7 @@ disambiguations = ["88a8fba7-f1a1-4340-8a7f-41dd39bbbe7d", "623ddbf6-9683-5361-b
 id = "Every CAUSE_OF_BEING_1 originating cause of a thing is a ground of it"
 lean = "OriginatorsAreGrounds"
 paraphrase = "OPEN analyst bridge, attribution deferred: in every history of the model, whatever originates a thing's being (CAUSE_OF_BEING_1) is a ground of it under the supplied grounding relation of the lasting-ground premise A2ab. Close to that relation's intended reading (the proximate ground of a thing's coming to be, DISAMB-CAUSAL-SERIES), but not identical: an originating cause gives being at a first moment, a proximate ground of coming to be need not. On the strict esse-giving reading it mildly widens the relation; composed with the A2 derivation, A2c (bf18a0d0) must then hold for the widened relation."
-definitions = ["142e451d-a24f-4aa1-b38b-344e5f235e72", "Beginnings have a concrete ground present at the absence or later"]
+definitions = ["142e451d-a24f-4aa1-b38b-344e5f235e72", "Beginnings have a concrete ground present at the absence or later", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["88a8fba7-f1a1-4340-8a7f-41dd39bbbe7d", "DISAMB-CAUSAL-SERIES"]
 
 [[statement]]

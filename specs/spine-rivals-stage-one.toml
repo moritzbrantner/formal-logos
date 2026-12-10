@@ -19,19 +19,19 @@ disambiguations = ["7181df76-d6ed-5226-a34b-08910ddbe6a0"]
 id = "Existence is presence now, and something was present at another time but is not present now"
 lean = "PresentistGap"
 paraphrase = "Rival framework commitment, unattributed: an individual exists in a history exactly when it is present at that history's designated now, and some individual is present at a time of a history without being present at its now. Replacement account: presentism about existence, on which what was present earlier and is no longer present does not exist. Stronger than the negation of presence-to-existence."
-definitions = ["DEF-TEMPORAL-HISTORY-NOW-SLICE", "DEF-COUNT-TEMPORAL-HISTORY-PRESENCE", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["DEF-TEMPORAL-HISTORY-NOW-SLICE", "DEF-COUNT-TEMPORAL-HISTORY-PRESENCE", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[statement]]
 id = "Contingent concrete things exist and no possible history is one in which they begin"
 lean = "EternalContingencyAt"
 paraphrase = "Rival framework commitment, unattributed: some concrete individual is contingent at the selected world, and no history accessible from it satisfies the supplied beginning predicate. Replacement account: contingent concrete reality is beginningless in every possible history, as on eternal-world and steady-state views. Stronger than the negation of the possible beginning by the first conjunct."
-definitions = ["6343c7e8-8c65-5f32-8765-e52c0579fdbb", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["6343c7e8-8c65-5f32-8765-e52c0579fdbb", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[statement]]
 id = "A beginning of contingent reality is possible and no possible beginning has an external cause"
 lean = "BruteBeginningsOnlyAt"
 paraphrase = "Rival framework commitment, unattributed: some accessible history satisfies the supplied beginning predicate with a contingent concrete individual, and no accessible history has such a beginning together with an existing concrete cause of the contingent totality outside all contingent concrete individuals. Replacement account: beginnings of contingent reality are brute; nothing outside it could have produced it. Classically the exact negation of the causal-opportunity premise."
-definitions = ["6343c7e8-8c65-5f32-8765-e52c0579fdbb", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["6343c7e8-8c65-5f32-8765-e52c0579fdbb", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[statement]]
 id = "Survival models of the rivals of five stage-one premises of the modal spine"

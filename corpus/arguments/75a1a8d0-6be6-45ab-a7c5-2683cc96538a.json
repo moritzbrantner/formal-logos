@@ -8,6 +8,8 @@
   ],
   "meaning": "The brute bearer's absence at c refutes the restricted coverage principle, while its `Causes` and explanation edges to the detector and the reverse epistemic-support edge remain. The detector exists only where the same bearer exists, and the bearer can exist without the detector. This exposes the extra modal or epistemic premise needed to infer, from a brute foundation, duplicate evidence with no incoming `Causes` edge. The support assignment and world inventory are stipulated; no complete epistemology or metaphysical possibility claim follows.",
   "definition_ids": [
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66",
     "02c59c61-4cd1-5698-9338-e4a37ebf71f4",
     "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
@@ -17,7 +19,8 @@
     "179d4557-bda1-59c4-938a-b91e9974a27f",
     "c29db459-b22c-430c-9305-3a15cc44426a",
     "e8523a80-d3e5-4c00-a168-63ad37471b27",
-    "ee49bbd7-51d3-43ce-a5e3-c6c45d83c625"
+    "ee49bbd7-51d3-43ce-a5e3-c6c45d83c625",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
   "disambiguation_ids": [
     "f7bae38e-9b21-54fe-8236-2646c230568b",

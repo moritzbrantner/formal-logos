@@ -19,6 +19,9 @@
       "decision": "https://github.com/moritzbrantner/truth-core/issues/1007#issuecomment-6661146758",
       "date": "2026-11-05"
     },
-    "note": "Floor item F1 (#1007), approved by the owner on the retorsion basis. Aristotle defends the principle elenctically, from what an opponent grants by speaking significantly (Metaphysics IV.4, 1006a11-28; claim ARIST-MET-1006A-PNC-ELENCTIC-A). Lean refutes the denial without axioms (LOGIC-CASE-NON-CONTRADICTION-NOT-DENIABLE), so inside the encoded logic the principle is no assumption. The marking records the floor relativity of D-L: a dialetheist (Hegel on motion, Priest) rejects that Lean's negation represents their position, so a classical refutation of a dialetheic rival counts only relative to this marking."
-  }
+    "note": "Floor item F1 (#1007), approved by the owner on the retorsion basis. Aristotle defends the principle elenctically, from what an opponent grants by speaking significantly (Metaphysics IV.4, 1006a11-28; claim ARIST-MET-1006A-PNC-ELENCTIC-A). Lean refutes the denial without axioms (LOGIC-CASE-NON-CONTRADICTION-NOT-DENIABLE), so inside the encoded logic the principle is no assumption. The marking records the floor relativity of D-L: a dialetheist (Hegel on motion, Priest) rejects that Lean's negation represents their position, so a classical refutation of a dialetheic rival counts only relative to this marking. Senses of negation (disambiguation f71f07d2): as formalized this item and its denial e5097538 use NEGATION_1, Lean's negation. The rival in the sense a dialetheist uses, NEGATION_2, is 01608830; it is jointly satisfiable with this item (both hold in the glut model) and is an alternative to the open bridge ea573dda that the expressed negation excludes, so the dispute sits at that bridge (controls 21700406). This note changes no basis and no approval."
+  },
+  "disambiguation_ids": [
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
+  ]
 }

@@ -4,9 +4,9 @@
   "legacy_id": "DISAMB-MODAL-CAUSE-POSSIBILITY-AND-EXERCISE",
   "term": "possible universal causation, actual exercise and source/target/world-witness scope",
   "sense_definition_ids": [
-    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "6618da47-faca-59e2-be67-8ec920a2d51b",
-    "10d78687-87cb-5601-8fe0-07a73863ecfd"
+    "10d78687-87cb-5601-8fe0-07a73863ecfd",
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66"
   ],
   "resolution": "m.Causes u x y is the supplied causal edge at u; PossibleCauseAt at v existentially selects an accessible u and does not imply an edge or ExercisesCausation at v. WeakCauseDegreeBound compares currently existent relata at v, not their grades at u. The theorem uses only the explicit single-rigid-individual, other-directed, pointwise profile OtherDirectedPotentialCause. Source6 instead permits a being OR plurality and says all existing things; plural-to-singular selection, excluding the selected cause as a target, and replacing a joint possible causal role by individually witnessed possibilities are not presented as equivalent to that sentence. Collective possibility may imply pointwise consequences under an additional specified reading, but the converse and a common witness world are not inferred. Plural, collective and literal-all/self alternatives remain unformalized in the existing candidate. No contradiction manufactured from self-causation is attributed to the author, and no actual exercise, efficient-cause or CausesIn identification is silently imported. Declaration-only re-point (#2323): sense _1 (the supplied actual causal edge m.Causes u x y of DEF-KANT-ONTOLOGICAL-MODEL, which PossibleCauseAt (_2) only existentially selects at an accessible world) now points to the field Ontic.Causes instead of the whole Ontic structure, which also carries the frame and ExistsAt; the definition and its meaning are unchanged.",
   "term_label": "POSSIBLE_UNIVERSAL_CAUSATION_ACTUAL_EXERCISE",
@@ -15,7 +15,13 @@
       "id": "82bd4c59-d9ea-4b3a-9d44-d7e65e4b1179",
       "label": "POSSIBLE_UNIVERSAL_CAUSATION_ACTUAL_EXERCISE_1",
       "definition_id": "beb654a7-e204-5f4c-a7b4-45e886ba7109",
-      "lean_declaration": "TruthCore.German.Kant.CosmologicalInference.Ontic.Causes"
+      "lean_declaration": "TruthCore.German.Kant.CosmologicalInference.Ontic.Causes",
+      "retired": {
+        "category": "duplicate_of",
+        "duplicate_of": "17f65ace-b2c8-4fc6-9565-6eed3e736831",
+        "reason": "Retired 2026-12-10: the sense meant the supplied actual causal edge, the Causes field, but its definition record DEF-KANT-ONTOLOGICAL-MODEL (beb654a7) bundles the whole Ontic profile: the frame, ExistsAt and Causes. A sense identity is never given another definition record (decision 2026-11-29-01), so _1 is retired as a duplicate of _4, which states the same meaning with the field-level definition 56bb5286. Its identity and label stay reserved.",
+        "reference": "docs/decisions/2026-11-29-01-misregistered-senses.md"
+      }
     },
     {
       "id": "80fdb7f5-4e82-4805-badb-fb0359348087",
@@ -28,6 +34,12 @@
       "label": "POSSIBLE_UNIVERSAL_CAUSATION_ACTUAL_EXERCISE_3",
       "definition_id": "10d78687-87cb-5601-8fe0-07a73863ecfd",
       "lean_declaration": "TruthCore.Modal.ExistenceDegrees.OtherDirectedPotentialCause"
+    },
+    {
+      "id": "17f65ace-b2c8-4fc6-9565-6eed3e736831",
+      "label": "POSSIBLE_UNIVERSAL_CAUSATION_ACTUAL_EXERCISE_4",
+      "definition_id": "56bb5286-2c61-4963-9724-7a2c2adf5f66",
+      "lean_declaration": "TruthCore.German.Kant.CosmologicalInference.Ontic.Causes"
     }
   ]
 }

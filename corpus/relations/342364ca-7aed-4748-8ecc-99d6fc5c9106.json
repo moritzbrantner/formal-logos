@@ -1,0 +1,10 @@
+{
+  "id": "342364ca-7aed-4748-8ecc-99d6fc5c9106",
+  "label": "Metaphysics II.1 synonymy reading attacks the unrestricted cause-more-such premise",
+  "subject_kind": "claim",
+  "subject_id": "f0677636-f91e-5545-8df8-d1946d8ef449",
+  "predicate": "attacks",
+  "object_kind": "statement",
+  "object_id": "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d",
+  "note": "Warrant undercutter, not evidence that the premise is false. Target: the warrant of the unrestricted principle in its use at being. Mechanism: the source the quarta via cites (Metaphysics II.1, 993b24-26) states the principle only for a quality cause and effect share under one defining account; on Aquinas' attribution order of being (analogy of being, ST I q.13 a.5, claim AQUINAS-ST-I-Q13-A5-NAMES-ANALOGICAL-A) cause and effect are not synonymous, and on that order the principle follows in general only with the primary as cause (QUARTA-VIA-ATTRIBUTION-RESTRICTS-CAUSE-MORE-SUCH), while a use with the primary as effect, or between creatures, has no derivation from the order (the attribution model tests it, relation 7582f9c1). Independent justification: the Met. II.1 text and Aquinas' own distinction of analogical from univocal agency. Reply: Posterior Analytics I.2, 72a29-30 (claim ARIST-APOST-72A-CAUSE-MORE-SUCH) states the principle without the synonymy condition, but of the credence owed to principles, so it supports the unrestricted reading only partially."
+}

@@ -15,7 +15,7 @@ results = "TruthCore.Results.Causality.NonlimitingConcreteExistenceBridged"
 id = "Failure of the NECESSARY_17 boxed inclusion yields a NECESSARY_2 concrete individual"
 lean = "BoxedInclusionFailureGivesNecessaryAt"
 paraphrase = "For a profile and a world w: if it is not NECESSARY_17 at w (it does not hold at every world accessible from w) that every concrete individual present at a world is possibly absent from there, then at some world v accessible from w some concrete individual is NECESSARY_2 there, existing at every world accessible from v. Its presence at v is not added: the route does not use it, so this is the weakest form that suffices. The bridge carries the passage from the frame box of a proposition (NECESSARY_17) to the necessity of one individual (NECESSARY_2) in the direction the nonlimitation route makes it; it is derived from excluded middle (both duality steps are classical) and is not definitional."
-definitions = ["cf6fd9e6-5370-5f93-bb1b-d94f8f3402fe", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["cf6fd9e6-5370-5f93-bb1b-d94f8f3402fe", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["83264cf5-01fe-52fc-9a00-eeb024f6496e", "7507d645-874d-5434-add8-2f49c2801d36"]
 
 [[argument]]

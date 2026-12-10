@@ -1,0 +1,9 @@
+{
+  "id": "13580a14-a567-446f-a3a9-989964217a1d",
+  "label": "NEGATION_1: Lean's ¬ p for a Lean proposition p, LogicalNegation",
+  "term": "negation (logical)",
+  "definition": "`LogicalNegation p` is `¬ p`, that is `p → False`, for a Lean proposition `p`. It excludes by its type: `p` and `¬ p` never both hold. Its exhaustiveness, `p ∨ ¬ p`, is excluded middle. Statements written with `¬` use this sense; the declaration `LogicalNegation` gives the sense its own Lean declaration.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.NegationGapGlut.LogicalNegation",
+  "note": "Stipulated: the negation of the Lean logic in which the corpus is written. The floor items F1 (c425f0c5) and excluded middle (ee4ab504), and the rivals e5097538 and 39a0738c, are stated in this sense."
+}

@@ -11,13 +11,15 @@
   ],
   "meaning": "Compose the existing presentSupportWF with the library WellFounded.transGen theorem. Each all-world union edge between necessary concrete endpoints maps to a NONEMPTY actual guarded path with those SAME endpoints. Subrelation well-foundedness then yields the existing union-WF premise. No worldwise-to-union inference, frame reflexivity, J1, EM or necessary-source supply is inserted.",
   "definition_ids": [
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66",
     "58fee8ed-9b44-5399-95c8-5d239bea898d",
     "bb3af92a-7060-5e08-a82a-59a1337f8492",
     "9146789d-5b36-572f-baa1-7eef28967793",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "b242943a-34cc-582d-8c38-c1203b9d2c91",
-    "e09302b5-83af-4c1c-b4c6-fad1c29804d8"
+    "e09302b5-83af-4c1c-b4c6-fad1c29804d8",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
   "disambiguation_ids": [
     "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
@@ -35,7 +37,7 @@
   "sense_bridges": [
     {
       "term": "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY",
-      "from": "2e064a7b-b29f-4f0b-8978-782674012d86",
+      "from": "056aa4f2-c920-4262-92b8-0c6e47298ea4",
       "to": "57356a7a-ed0a-478f-abfc-2d47dd631135",
       "statement_id": "d0718714-87b2-4f2e-9c8d-87081a7a2d41"
     }

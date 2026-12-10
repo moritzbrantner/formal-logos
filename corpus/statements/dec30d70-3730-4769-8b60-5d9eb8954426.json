@@ -1,0 +1,20 @@
+{
+  "id": "dec30d70-3730-4769-8b60-5d9eb8954426",
+  "label": "Glut and gap controls for NEGATION_2, and the bridge between NEGATION_1 and NEGATION_2",
+  "paraphrase": "Five checked facts about an expressed negation `N` (NEGATION_2). (1) For every content type and `N`: exclusion excludes the rival to non-contradiction, and exhaustiveness excludes the gap thesis. (2) On four contents in two pairs, each the negation of the other, a predicate holding of every content except one satisfies the rival to non-contradiction with exhaustive negation that does not exclude. (3) On the same contents, a predicate holding of one content only satisfies the gap thesis with exclusive negation that is not exhaustive. (4) With exclusion and exhaustiveness, the predicate is transparent with NEGATION_1: `N.truth (N.neg p)` holds exactly when `LogicalNegation (N.truth p)`. (5) A predicate transparent in that sense excludes both rivals, so the models of (2) and (3) are not transparent in it; a predicate transparent in a theory's own logic, where a contradiction need not entail everything or excluded middle need not hold, need not be transparent in this sense. Consistency and consequence of these encodings only: no defense of either rival and no source reading.",
+  "lean_declaration": "TruthCore.Logic.NegationGapGlut.GapGlutControls",
+  "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
+    "01a0cb2a-26ef-4510-a58a-69c03b887379",
+    "46f9ded9-24d0-50c7-99a2-bed6cfa29986",
+    "dd384482-d63f-5b76-9084-dd58aaba4f18"
+  ],
+  "disambiguation_ids": [
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
+  ],
+  "connection_plan": {
+    "target_statement_id": "c425f0c5-6c3f-5115-ba04-3e61bd049e3b",
+    "missing_bridge": "Readings of F1 and excluded middle in NEGATION_2 for the case predicates and contents, with exclusion (ea573dda) and exhaustiveness (7e5d2b9e) applied to them; the controls show that each reading excludes one rival and that both together reduce NEGATION_2 to NEGATION_1.",
+    "blocker": "Which sense of negation the case uses for the predicates and contents on its root routes is not examined; no record states F1 or excluded middle in NEGATION_2, and the warrant of the two bridges for those contents is open (attempt c2e36b6e)."
+  }
+}

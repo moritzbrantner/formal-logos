@@ -1,11 +1,11 @@
 {
   "id": "2eeb6e51-3393-5bd8-8819-b6720db2c469",
-  "label": "An endless predecessor chain satisfies a… attacks A per se ordered series of efficient causes…",
+  "label": "The essential-power countermodel tests the no-regress premise for efficient causes",
   "legacy_id": "REL-ESSENTIAL-POWER-UNDERDETERMINATION-ATTACKS-REGRESS",
   "subject_kind": "argument",
   "subject_id": "4a1c6436-2c96-5ab4-ad06-ca66a39378d9",
-  "predicate": "attacks",
+  "predicate": "tests",
   "object_kind": "statement",
   "object_id": "97f5850f-62bc-5e43-a0c1-dd1033d08fc9",
-  "note": "A stronger challenge to proving causal well-foundedness from local transmission: even cutting one necessary causal link can extinguish all downstream power in a coherent infinite model, while the uncut global activity remains underdetermined. It does not establish the metaphysical possibility of genuinely per se infinite efficient causes; the inductive-grounding bridge is still open."
+  "note": "Tests whether causal well-foundedness follows from local power transmission with counterfactual dependence on current upstream causes: it does not, since an endless predecessor chain satisfies the local rule both when every node acts and when none acts, and cutting one link can extinguish all downstream power while the uncut global activity stays underdetermined. It does not establish the metaphysical possibility of genuinely per se infinite efficient causes, and it is no objection to the premise itself (definitional-refutations audit, attempt 368a365e); the inductive-grounding bridge is still open. Before 2026-12-10 recorded as attacks; changed for the same reason as the infinite local-transmission model."
 }

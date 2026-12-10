@@ -1,0 +1,17 @@
+{
+  "id": "7e5d2b9e-4c2d-4057-a8cc-83af64e044f0",
+  "label": "Under one predicate on contents, each content or its NEGATION_2 holds",
+  "paraphrase": "Open bridge, analyst formulation: for a predicate `truth` on contents with an expressed negation `neg` (NEGATION_2), every content p has `truth p` or `truth (neg p)`: the expressed negation is exhaustive. It pairs with exclusion (ea573dda); neither includes the other. Excluded middle for Lean propositions does not give it, since `truth` and `neg` are parameters.",
+  "lean_declaration": "TruthCore.Logic.TruthNontriviality.NegationExhaustive",
+  "definition_ids": [
+    "dd384482-d63f-5b76-9084-dd58aaba4f18"
+  ],
+  "disambiguation_ids": [
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
+  ],
+  "connection_plan": {
+    "target_statement_id": "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "missing_bridge": "An application of this bridge to the contents of the case. With a disjunction on contents and truth closed under its introduction it would give excluded middle read in NEGATION_2; the converse needs primeness of the predicate for disjunction. With exclusion (ea573dda) it would make NEGATION_2 coincide with NEGATION_1 there (GapGlutControls part 4).",
+    "blocker": "Which sense of negation the case uses for the predicates and contents on its root routes is not examined; no record states F1 or excluded middle in NEGATION_2, and the warrant of the two bridges for those contents is open (attempt c2e36b6e)."
+  }
+}

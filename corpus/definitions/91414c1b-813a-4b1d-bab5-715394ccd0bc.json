@@ -7,7 +7,9 @@
   "lean_declaration": "TruthCore.Epistemology.SourceEvidenceAdequacy.Channel",
   "definition_ids": [
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
-    "dd7b91ea-5284-4558-bac5-7a0759843b0c"
+    "dd7b91ea-5284-4558-bac5-7a0759843b0c",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66"
   ],
   "note": "Analyst channel interface; the maps are independent primitives. A conceptual example is a source making an inscribed token, a receiver reading it and an interpreter recovering the asserted content. A copied, altered or independently made token can fail the same-source premise. An ordinary causal trace need not be an assertion. No immediacy, deterministic causal law or epistemic identification is inferred from Causes. Actual historical content, causal provenance, admissible history class and access to the token remain OPEN. See docs/notes/fixed-initial-history-535.md#source-veracity-to-observed-evidence-2026-11-24."
 }

@@ -4,17 +4,17 @@
   "lemma": "true",
   "class": "technical",
   "definition_ids": [
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
     "295c5c65-7654-5a9f-8f01-cd9071dd31f1",
     "543c2ef3-ff28-55bd-8442-1906661502bc",
     "b412016a-43c1-5c4a-abb0-4e53d343d508",
     "bfb442ed-de24-5be7-92fa-838b93157c91",
     "c137a1e2-6b0f-5413-b6c9-e13918c61b6b",
-    "cbb0ffe9-46e6-5bc4-aa8b-e705635ce0e7",
-    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7"
+    "cbb0ffe9-46e6-5bc4-aa8b-e705635ce0e7"
   ],
   "disambiguation_ids": [
     "80b5fc49-ed55-5c61-b14b-3621d2aa1520",
     "d62cd674-9ae4-564a-8016-13d11ba0c407"
   ],
-  "note": "The senses of the TRUE disambiguations (truth of things, robust, minimal, holding in Lean, absolute, for an agent) and the world-relative truth (holds) of facts in the PSR comparison arena (fe4b7da0)."
+  "note": "The senses of the TRUE disambiguations (truth of things, robust, minimal, holding in Lean, absolute, for an agent) and the world-relative truth (holds) of facts in the PSR comparison arena (sense-level definition 070437c5; the arena fe4b7da0 is not listed, since it also defines existence, causes, explanation and contingency)."
 }

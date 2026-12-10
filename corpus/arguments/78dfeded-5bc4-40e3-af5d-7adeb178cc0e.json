@@ -24,7 +24,8 @@
     "baddf770-36bf-542f-bb3c-2297342d5452",
     "5a5b976e-36e1-53f5-a1b1-a723cacd0206",
     "b242943a-34cc-582d-8c38-c1203b9d2c91",
-    "6af245c0-b443-51b1-a98e-4e8f8fc7bf3e"
+    "6af245c0-b443-51b1-a98e-4e8f8fc7bf3e",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
   "disambiguation_ids": [
     "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
@@ -37,7 +38,7 @@
   "sense_bridges": [
     {
       "term": "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY",
-      "from": "2e064a7b-b29f-4f0b-8978-782674012d86",
+      "from": "056aa4f2-c920-4262-92b8-0c6e47298ea4",
       "to": "57356a7a-ed0a-478f-abfc-2d47dd631135",
       "statement_id": "2a9378b4-3dad-591b-a88e-1907a79f1fa5"
     },

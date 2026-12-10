@@ -115,7 +115,7 @@ definitions = ["DEF-ALTOGETHER-IMMATERIAL", "DEF-GRADE-OF-IMMATERIALITY", "DEF-C
 id = "STMT-CAUSERS-REQUIRE-CONCRETENESS-AT"
 lean = "TruthCore.Causality.CausalPowerConcreteness.CausersRequireConcreteAt"
 paraphrase = "OPEN activity clause alone (the weaker half of STMT-CAUSAL-POWER-AND-ACTIVITY-REQUIRE-CONCRETENESS): at the selected world, whatever causes something is concrete. It does not infer capacity from exercise and does not define concreteness; under the adopted esse sense it says every cause at w has esse in re."
-definitions = ["DEF-CAUSAL-POWER-CONCRETENESS-PREMISE", "DEF-CONCRETE-CAUSAL-CRITERION", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-CAUSAL-POWER-CONCRETENESS-PREMISE", "DEF-CONCRETE-CAUSAL-CRITERION", "DEF-KANT-ONTOLOGICAL-MODEL", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]

@@ -1,0 +1,11 @@
+{
+  "id": "21700406-be7e-47c8-bb7b-e7e27e77e6ed",
+  "label": "Glut and gap controls for NEGATION_2, checked",
+  "argument_id": "36a1619c-0e2a-44c7-b516-992443d8cbdf",
+  "challenge_module": "TruthCore.Results.Logic.NegationGapGlut.Challenge",
+  "solution_module": "TruthCore.Results.Logic.NegationGapGlut.Solution",
+  "theorem": "TruthCore.Results.Logic.NegationGapGlut.gapGlutControls",
+  "comparator_config": "results/21700406-be7e-47c8-bb7b-e7e27e77e6ed/comparator.json",
+  "status": "solution-present",
+  "description": "Premise-free, zero-axiom controls for the rival to non-contradiction and the gap thesis in NEGATION_2: each is excluded by one bridge on the expressed negation, each is satisfiable with the other bridge and without triviality, both bridges together make the predicate transparent with NEGATION_1, so that NEGATION_2 coincides with NEGATION_1 of the predicate, and a predicate transparent in that sense excludes both rivals. Consistency and consequence of encodings only."
+}

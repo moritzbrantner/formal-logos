@@ -5,7 +5,9 @@
   "lean_declaration": "TruthCore.Modal.NecessaryContingentActivity.SoundDistinctCauses",
   "paraphrase": "Every modeled causal relation at a world connects two distinct candidate individuals that both exist at that world. This is a stipulated minimal coherence constraint on causation, not a full causal theory.",
   "definition_ids": [
-    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66"
   ],
   "disambiguation_ids": [
     "00e0d443-eb39-56a3-9179-9c8852ca4a2b"

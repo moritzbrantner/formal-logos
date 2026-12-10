@@ -1,0 +1,31 @@
+{
+  "id": "f1457903-8e70-48ec-8263-c5d36a0e740d",
+  "label": "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_7: x exists at world w (Ontic.ExistsAt)",
+  "term": "world-relative existence (Ontic.ExistsAt)",
+  "definition": "`Ontic.ExistsAt w x` says that the candidate x exists at the world w. It is the existence field of the `Ontic` profile (beb654a7): a candidate of the profile's constant domain need not exist at a given world, and existence at one world fixes nothing about existence at another world; defined notions such as `NecessaryAt` and `ContingentAt` relate worlds through the frame's accessibility. It is not the `Causes` field of the same profile. It is related to the holding of a designated fact `A.exist x` in the PSR comparison arena (`Arena.holds`, 070437c5) only by explicit premises such as `Coherent` or the directional bridge of 1cd46e06. No reading of it as esse or as act is built in; those are separate relations.",
+  "basis": "stipulative",
+  "note": "Sense-level definition of the `ExistsAt` field of the `Ontic` profile (beb654a7), split off so that a record can link world-relative existence without also linking the `Causes` field (56bb5286); precedent 0671e02a. beb654a7 stays the model definition. It is the definition record of sense WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_7 of 6f1d1395, appended in place of _1, which had the same declaration with beb654a7 as its record and is retired as a duplicate of _7 (decision 2026-11-29-01: a registered sense is never given another definition record). Analyst formulation, attribution deferred.",
+  "lean_declaration": "TruthCore.German.Kant.CosmologicalInference.Ontic.ExistsAt",
+  "definition_ids": [
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ],
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6"
+  ],
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "Ontic.ExistsAt w x says that the candidate x exists at the world w. A model supplies the relation; Lean fixes only its type World → Entity → Prop.",
+    "examples": [
+      "In the absent-candidate control of UniverseCauseScopeBoundary, a candidate of the domain that does not exist at the selected world.",
+      "ContingentAt m w x: x exists at w and fails to exist at some world accessible from w."
+    ],
+    "exclusions": [
+      "Membership of the constant candidate domain: every candidate is in the domain at every world.",
+      "The holding of a designated existence fact (Arena.holds w (exist x)), related to it only by Coherent or the bridge of 1cd46e06.",
+      "The Causes field of the same profile (56bb5286)."
+    ],
+    "open_obligations": [
+      "Which concrete relation (actual existence, esse, presence) a model supplies for ExistsAt, and any bridge from it to those relations."
+    ]
+  }
+}

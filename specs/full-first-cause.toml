@@ -6,7 +6,7 @@ results = "TruthCore.Results.Causality.FullFirstCause"
 id = "Actual complete production dictionary"
 lean = "ActualProductionDictionary"
 paraphrase = "OPEN: complete production on the actual-node carrier agrees in both directions with the same Ontic causation at the selected world. Reverse agreement transports sourcehood; forward agreement transports outgoing causal exercise."
-definitions = ["974180e2-5483-50af-b946-044088d6f8b7", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["974180e2-5483-50af-b946-044088d6f8b7", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 
 [[statement]]
 id = "Full effect first cause comparison certificate"

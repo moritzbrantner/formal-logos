@@ -6,7 +6,9 @@
   "lean_declaration": "TruthCore.Causality.Round2Grounding.ExistingCauseOfActualConcretumIsConcreteGround",
   "definition_ids": [
     "8800599c-13a4-57df-8f69-cb69425fc43c",
-    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66"
   ],
   "disambiguation_ids": [
     "4b02d34a-9226-5009-9ac2-3b52f4222b21"

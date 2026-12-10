@@ -20,20 +20,20 @@ results = "TruthCore.Results.Causality.DependenceGroundingPriority"
 id = "A different actual concrete being that one depends on for its being is SIMPLY_PRIOR_1 to it"
 lean = "ActualDistinctDependencePriority"
 paraphrase = "At the selected world w, for any c and x, if c is distinct from x, both are concrete and exist at w, and x depends for its being on c (DEF-DEPENDS-FOR-BEING), then c is simply prior to x (SIMPLY_PRIOR_1). The actual-concrete, distinct-relata counterpart of STMT-NONMUTUAL-DEPENDENCE-SUFFICES-FOR-PRIORITY: it needs no nonmutuality antecedent and no possible-separation premise, and it says nothing of D(x,x), of non-actual or non-concrete relata, or of whole-existence priority beyond the primitive SIMPLY_PRIOR_1. It does not give the unscoped premise. Derived, not assumed, by composing the distinct-relata dependence-to-grounding bridge with STMT-ACTUAL-GROUNDING-IS-SIMPLE-PRIORITY."
-definitions = ["DEF-DEPENDS-FOR-BEING", "DEF-SIMPLE-PRIORITY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-DEPENDS-FOR-BEING", "DEF-SIMPLE-PRIORITY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
 
 [[statement]]
 id = "No actual concrete individual exists at the selected world"
 lean = "NoActualConcretumAt"
 paraphrase = "Nothing is both concrete and existing at the selected world w. Recorded as the conclusion of a checked incompatibility: reflexive dependence for being, the unrestricted dependence-to-grounding bridge, actual grounding as simple priority and priority requiring nonmutual dependence jointly yield it, so with any actual concretum at w (H, STMT-NECESSARY-CLASSICAL-GOD-ROOT, asserts one; G alone does not) at least one of those four must be rejected. It is not asserted."
-definitions = ["DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[statement]]
 id = "Dependence-to-priority controls: reflexive compatibility, unrestricted failure and bridge omissions"
 lean = "Control.Certificate"
 paraphrase = "Closed controls over Bool worlds and beings (the reading world is true; every being exists and is concrete). (1) With D x y iff x = y or (x = false and y = true), D is reflexive, and the distinct-relata dependence-to-grounding bridge, actual grounding as simple priority and priority requiring nonmutual dependence hold jointly while false depends on true and true is simply prior to false. (2) On the same profile and D, the unrestricted dependence-to-grounding bridge fails (true depends on itself and does not ground itself). (3) Omitting the distinct-relata bridge: grounding-to-priority holds vacuously and the scoped priority fails. (4) Omitting grounding-to-priority: the distinct-relata bridge holds and the scoped priority fails. Statements about these interpretations only."
-definitions = ["DEF-DEPENDS-FOR-BEING", "DEF-SIMPLE-PRIORITY", "008cb21a-256c-5a90-822c-acd4591d699a", "DEF-KANT-ONTOLOGICAL-MODEL", "a1b2e330-388f-4120-bc5c-969642317792"]
+definitions = ["DEF-DEPENDS-FOR-BEING", "DEF-SIMPLE-PRIORITY", "008cb21a-256c-5a90-822c-acd4591d699a", "DEF-KANT-ONTOLOGICAL-MODEL", "a1b2e330-388f-4120-bc5c-969642317792", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["23dd6f32-b456-4963-adb3-7befbf0dc4fb", "623ddbf6-9683-5361-bae4-e348a00ec680"]
 
 # ---------------------------------------------------------------- arguments

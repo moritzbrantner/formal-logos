@@ -79,6 +79,7 @@ public import TruthCore.Results.Logic.MoralAttitudeCalibration.Solution
 public import TruthCore.Results.Logic.MoralAttitudeProfiles.Solution
 public import TruthCore.Results.Logic.NaturalTheologySemanticScope.Controls.Solution
 public import TruthCore.Results.Logic.NaturalTheologySemanticScope.Projection.Solution
+public import TruthCore.Results.Logic.NegationGapGlut.Solution
 public import TruthCore.Results.Logic.ObjectiveTruthDefinitionFork.BridgeOmission.Solution
 public import TruthCore.Results.Logic.ObjectiveTruthDefinitionFork.Controls.Solution
 public import TruthCore.Results.Logic.ObjectiveTruthDefinitionFork.Coverage.Solution

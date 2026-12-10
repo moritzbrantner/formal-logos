@@ -13,21 +13,21 @@ disambiguations = ["b2722186-d111-59aa-964f-443a173943d9"]
 id = "One world is possible relative to another iff every shared individual has near origins in them"
 lean = "OriginDeterminesAccess"
 paraphrase = "Rival framework commitment, unattributed (analyst reconstruction of the origin-tolerance account; attribution deferred): for all worlds w and v, v is accessible from w exactly when every individual existing at both w and v has near origins at w and at v. The only-if half is origin essentialism with tolerance (no accessible world gives an existing individual a far origin); the if half says origin closeness is the only constraint on access. Identity across worlds is rigid identity of the individual carrier; no counterpart relation."
-definitions = ["e55472fe-cc19-44ea-b6f4-3aca2da49660", "622524e2-e7f3-4b27-a644-bf9a4235121b", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f8948e28-b13a-5244-95f1-41a05cd4fff2"]
+definitions = ["e55472fe-cc19-44ea-b6f4-3aca2da49660", "622524e2-e7f3-4b27-a644-bf9a4235121b", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["17f39c0f-1fda-56c8-ae1e-ba1a91a0848d"]
 
 [[statement]]
 id = "Every near variation of a concrete individual's origin is realised in an accessible world"
 lean = "OriginPlenitude"
 paraphrase = "Rival framework commitment, unattributed (origin-tolerance account; attribution deferred): for every world w, every concrete individual x existing at w and every origin o near the origin of x at w, some world accessible from w contains x with origin o."
-definitions = ["7850cc2c-1e53-469a-ac21-87bbf1354b83", "622524e2-e7f3-4b27-a644-bf9a4235121b", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f8948e28-b13a-5244-95f1-41a05cd4fff2"]
+definitions = ["7850cc2c-1e53-469a-ac21-87bbf1354b83", "622524e2-e7f3-4b27-a644-bf9a4235121b", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["17f39c0f-1fda-56c8-ae1e-ba1a91a0848d"]
 
 [[statement]]
 id = "Some actual concrete individual has two possible origins that are not near each other"
 lean = "VariedOriginAt"
 paraphrase = "Rival framework commitment, unattributed (analyst origin-tolerance reconstruction; attribution deferred): some concrete individual existing at the selected world w also exists at two worlds accessible from w whose origins for that same individual are not near each other. The proof uses the separate OriginDeterminesAccess premise to conclude their access failure."
-definitions = ["55f1e519-2cc8-4f56-ab4b-8a373e23276b", "622524e2-e7f3-4b27-a644-bf9a4235121b", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f8948e28-b13a-5244-95f1-41a05cd4fff2"]
+definitions = ["55f1e519-2cc8-4f56-ab4b-8a373e23276b", "622524e2-e7f3-4b27-a644-bf9a4235121b", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["17f39c0f-1fda-56c8-ae1e-ba1a91a0848d"]
 
 [[statement]]

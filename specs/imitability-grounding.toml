@@ -56,14 +56,14 @@ paraphrase = "OPEN existing WorldImmanent A M: whenever M w b f, that SAME beare
 id = "2115e8d8-4dd6-45f0-99e5-11f89b5552f8"
 label = "A maker necessitates its fact at accessible worlds where that maker exists"
 lean = "TruthCore.Explanation.TruthmakerTheories.MakerNecessitation"
-definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "aab6fdee-e29d-58d1-b7d7-baee6d81f73e"]
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "aab6fdee-e29d-58d1-b7d7-baee6d81f73e", "070437c5-bd65-46e9-958a-c6a2be5c0a0d"]
 paraphrase = "OPEN existing MakerNecessitation A M: M w b f entails that f holds at every world accessible from w in which that SAME b exists. It does not require b to be necessary or the fact to be true without b. It supplies no relevance condition on its own."
 
 [[statement]]
 id = "41350b46-3212-441b-8f89-ea7c27ab8604"
 label = "Every maker of the selected contingent fact is individually contingent"
 lean = "EveryMakerContingentAt"
-definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "aab6fdee-e29d-58d1-b7d7-baee6d81f73e", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "0b881c57-d091-4c65-9a45-244f696ae29a"]
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "aab6fdee-e29d-58d1-b7d7-baee6d81f73e", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "0b881c57-d091-4c65-9a45-244f696ae29a", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 paraphrase = "Every M-maker of fact at w exists at w and is absent at an accessible world in the SAME Arena. The theorem assumes WorldImmanent, MakerNecessitation and fact-level Contingent. It neither asserts a maker nor identifies a mode with a produced being. The converse for necessary facts fails under these weak truthmaking conditions."
 
 [statement.connection_plan]
@@ -74,7 +74,7 @@ blocker = "Mode-specification facts need not be contingent, and makerControls sh
 id = "39fa3e04-1e9d-4668-b812-cda597ade170"
 label = "Modes and a ranking persist at an effect-absent world with populated productive grounding"
 lean = "AvailabilityControl.Certificate"
-definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "158301bc-9585-4145-be60-34f08c9f922c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "fe123142-31a9-49b5-840b-716bd6a0a98f", "aa0323d7-985c-40d3-b377-8fd00eacaebf", "96f1dfe9-ff9f-41a1-aeec-37746dde1256"]
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "158301bc-9585-4145-be60-34f08c9f922c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "fe123142-31a9-49b5-840b-716bd6a0a98f", "aa0323d7-985c-40d3-b377-8fd00eacaebf", "96f1dfe9-ff9f-41a1-aeec-37746dde1256", "f1457903-8e70-48ec-8263-c5d36a0e740d", "070437c5-bd65-46e9-958a-c6a2be5c0a0d"]
 paraphrase = "Finite analyst interpretation: the same source exists at both accessible worlds; both rigid possible recipients are absent at false and actual at true. Distinct mode facts and their necessary ranking hold at both worlds with positive possibility-basis explanation edges. At true, ranking explains productive exercise, exercise explains the effects, and giving is populated. The strict-priority premises and their no-effect-grounding conclusion hold. Explanation is factive and coherent but not necessitating; exercise and effects are contingent. The existing outweighed-reason guidance test is met on its separate analytical scenario carrier. This supplies a positive formal alternative to grounding modes in actual effects; it is not a full model of either A4 or divine intellect, or a certificate of metaphysical possibility."
 
 [[argument]]
