@@ -296,16 +296,12 @@ fn earlier_reviews(
         add(&change.path, &change.id, senses);
     }
     for change in &gate.trace_changes {
-        let senses = entry(&change.id)
-            .map(|entry| {
-                entry
-                    .definition_ids
-                    .iter()
-                    .chain(&entry.disambiguation_ids)
-                    .cloned()
-                    .collect()
-            })
+        // Every sense the entry admits: its definitions, its disambiguations
+        // and their sense definitions (`Entry::senses`).
+        let mut senses: Vec<String> = entry(&change.id)
+            .map(|entry| entry.senses.iter().cloned().collect())
             .unwrap_or_default();
+        senses.sort();
         add(&change.path, &change.id, senses);
     }
     let mut pairs: Vec<(&str, &str)> = Vec::new();

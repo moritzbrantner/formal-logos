@@ -644,6 +644,27 @@ fn the_lexicon_gate_names_reviews_of_attached_senses() {
     review(root);
     entry(ENTRY, "cause", &format!("\"{FIRST}\", \"{SENSE}\""));
     entry(SIBLING, "causation", &format!("\"{SENSE}\""));
+    // A new entry reaching the sense only through a listed disambiguation's
+    // sense definitions.
+    const VIA: &str = "88888888-8888-4888-8888-888888888888";
+    const DISAMBIGUATION: &str = "99999999-9999-4999-8999-999999999999";
+    write(
+        root,
+        &format!("corpus/disambiguations/{DISAMBIGUATION}.json"),
+        &format!(
+            r#"{{"id": "{DISAMBIGUATION}", "label": "CAUSE", "term": "cause", "term_label": "CAUSE",
+                "resolution": "fixture", "sense_definition_ids": ["{FIRST}", "{SENSE}"],
+                "senses": [{{"id": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa", "label": "CAUSE_1", "definition_id": "{FIRST}"}},
+                           {{"id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb", "label": "CAUSE_9", "definition_id": "{SENSE}"}}]}}"#
+        ),
+    );
+    write(
+        root,
+        &format!("corpus/lexicon/{VIA}.json"),
+        &format!(
+            r#"{{"id": "{VIA}", "label": "causal (technical)", "lemma": "causal", "class": "technical", "definition_ids": ["{FIRST}"], "disambiguation_ids": ["{DISAMBIGUATION}"]}}"#
+        ),
+    );
     let output = Command::new(BINARY)
         .arg("--root")
         .arg(root)
@@ -659,6 +680,7 @@ fn the_lexicon_gate_names_reviews_of_attached_senses() {
     for path in [
         format!("corpus/lexicon/{ENTRY}.json"),
         format!("corpus/lexicon/{SIBLING}.json"),
+        format!("corpus/lexicon/{VIA}.json"),
     ] {
         assert!(
             text.contains(&format!(

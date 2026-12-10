@@ -17,6 +17,7 @@ use std::{
 const BINARY: &str = env!("CARGO_BIN_EXE_truth");
 const STATEMENT_B: &str = "3be459bf-458d-516d-84b8-483b47465286";
 const DEFINITION_Y: &str = "c19a7817-3eb9-50cc-a600-ea9e3d725464";
+const RESULT_BC: &str = "42dd2d14-bbc0-51ac-8c6d-84b6c766ce1b";
 const ARGUMENT_BC: &str = "79139f8b-4871-5213-9292-b73e0ee11a7d";
 const PARAPHRASE: &str = "Every mover moves only insofar as it is in act.";
 const NOTE: &str = "docs/notes/mover-act.md";
@@ -381,6 +382,16 @@ fn committed_reviews_reach_every_research_view() {
     assert_eq!(dossier["review_mentions"][0]["id"], STATEMENT_B);
     let context = truth(root, &["context", ARGUMENT_BC, "--frontier-root", "STMT-C"]);
     let named: Vec<&str> = context["review_mentions"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .filter_map(|hit| hit["id"].as_str())
+        .collect();
+    assert!(named.contains(&ARGUMENT_BC), "{named:?}");
+    // `semantics RESULT` shows the result's argument, so the reviews naming
+    // that argument are listed too.
+    let semantics = truth(root, &["semantics", RESULT_BC, "--frontier-root", "STMT-C"]);
+    let named: Vec<&str> = semantics["review_mentions"]
         .as_array()
         .unwrap()
         .iter()
