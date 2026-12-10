@@ -511,15 +511,6 @@
  },
  {
   "kind": "argument",
-  "id": "6ac62cc4-b984-5367-8915-5923bfca1893",
-  "legacy_id": "PURE-INDISCERNIBILITY-STRENGTHENS-PERFECT-BEINGS",
-  "label": "Any two beings, each having every pure perfection…, from Any two beings, first movers or not, that…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "a1d01544-214a-5a3e-a7f4-4b57814902be",
   "legacy_id": "REAL-INDIVIDUATION-STRENGTHENS-PURE-INDISCERNIBILITY",
   "label": "Any two beings, first movers or not, that have…, from Any two beings, first movers or not, that…",
@@ -1884,26 +1875,6 @@
  },
  {
   "kind": "argument",
-  "id": "8cd65c20-21b6-56f0-b936-85dc7888d19e",
-  "legacy_id": "FIRST-MOVER-PERFECTION-FROM-INFINITY",
-  "label": "Every first mover moved by none really has every pure perfection among the supplied…, from infinity",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "ff74a7ac-7c21-5525-958a-9079b9a6d78e",
-  "legacy_id": "FIRST-MOVER-PERFECTION-FROM-WHOLE-POWER",
-  "label": "Every first mover moved by none really has every pure perfection among the…, from whole power",
-  "flags": [
-   "from-legacy-id",
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
   "id": "08e939d6-d6ff-5a02-9112-c1578c53ffd7",
   "legacy_id": "STRENGTH-CAUSE-DELTA-FORWARD",
   "label": "Every generated thing that causes itself has a…, from Anything that comes to be has some distinct…",
@@ -2011,16 +1982,6 @@
   "legacy_id": "FIDEISM-GRAMMAR-CASES-PARTITION",
   "label": "Every practice lies in one of three cells: its…, from Excluded middle as a general principle…",
   "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "argument",
-  "id": "a52001cd-0082-5a79-b6ef-a49989155d56",
-  "legacy_id": "FIRST-MOVER-PURITY-FROM-NO-LIMITATION",
-  "label": "Every real determination of a first mover moved by none is a pure perfection…, from no limitation",
-  "flags": [
-   "from-legacy-id",
    "truncated"
   ]
  },
@@ -55592,15 +55553,6 @@
  },
  {
   "kind": "relation",
-  "id": "4d7ea506-5012-55a9-a16a-8db74dca38c1",
-  "legacy_id": "REL-INFINITE-LOCAL-TRANSMISSION-MODEL-ATTACKS-UNQUALIFIED-CAUSAL-REGRESS",
-  "label": "A chain with infinitely many predecessors… attacks A per se ordered series of efficient causes…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
   "id": "bf0982ee-6d52-5a75-a4e3-dae2f4001eeb",
   "legacy_id": "REL-PRAGMATIC-INCOHERENCE-OBJECTION-ATTACKS-BLACKBURN-ATTITUDE-CLASH",
   "label": "A clash of attitudes is mere pragmatic… attacks Blackburn's logic of attitudes: a moral…",
@@ -55739,15 +55691,6 @@
   "id": "0f80c836-7db3-5efd-a9ee-e6b6ab8ddc80",
   "legacy_id": "REL-GOODNESS-FURTHER-DEFINITION-ALTERNATIVE-TO-NAMED-COVERAGE",
   "label": "An admissible candidate object outside… alternative to Every admissible proposal is identical…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
-  "id": "2eeb6e51-3393-5bd8-8819-b6720db2c469",
-  "legacy_id": "REL-ESSENTIAL-POWER-UNDERDETERMINATION-ATTACKS-REGRESS",
-  "label": "An endless predecessor chain satisfies a… attacks A per se ordered series of efficient causes…",
   "flags": [
    "truncated"
   ]
@@ -57111,24 +57054,6 @@
  },
  {
   "kind": "relation",
-  "id": "1058fada-0616-504e-a1e8-2b69ec1a0970",
-  "legacy_id": "REL-ORDER-READINGS-DO-NOT-YIELD-FIRST-BEING-ATTACKS-MAXIMUM-IN-BEING-IS-FIRST-BEING",
-  "label": "Formal fact: a homogeneous scale of being… attacks Whatever is maximal in being is the first…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
-  "id": "7582f9c1-1120-528d-bfa3-b818285dbdcf",
-  "legacy_id": "REL-ATTRIBUTION-ORDER-RESTRICTS-CAUSE-MORE-SUCH-ATTACKS-CAUSE-OF-QUALITY-IN-ANOTHER-IS-MORE-SUCH",
-  "label": "Formal fact: on an order of being by… attacks Whatever causes a quality in another thing…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
   "id": "c4166f1c-8f3b-57ea-8ce0-0990cfcd1c5f",
   "legacy_id": "REL-NOT-EXCLUDED-MIDDLE-ALTERNATIVE-TO-EXCLUDED-MIDDLE",
   "label": "General excluded middle fails: not every… alternative to Excluded middle as a general principle…",
@@ -58105,15 +58030,6 @@
   "id": "cfa19ee3-961d-5be1-ade0-9ed7f1cee2b2",
   "legacy_id": "REL-SCHROEDER-B-TYPE-ATTACKS-BLACKBURN-ATTITUDE-CLASH",
   "label": "On a logic of attitudes built like Hare's… attacks Blackburn's logic of attitudes: a moral…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
-  "id": "da0f03e3-f409-5988-87dd-b25e265ec6de",
-  "legacy_id": "REL-PARTICIPATION-GROUNDING-INDEPENDENT-ATTACK",
-  "label": "One finite assignment satisfying the… attacks The base feature grounds a candidate…",
   "flags": [
    "truncated"
   ]
@@ -59113,15 +59029,6 @@
   "id": "ac78e931-5bb2-53eb-ab79-7c5cbd4c8df7",
   "legacy_id": "REL-COMMUNICATION-COUNTERTUPLE-DEFEATS-RECEPTION-TRANSFER-CONDITIONAL-REFUTATION",
   "label": "The universal same-act… refutes In a supplied union, communicating that…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
-  "id": "e4c231fd-bd11-5a15-8bab-e668790e190d",
-  "legacy_id": "REL-PARTICIPATION-UNDERDETERMINED-ATTACK",
-  "label": "There exist two four-entity, one-quality… attacks Two interpretations have coextension…",
   "flags": [
    "truncated"
   ]
@@ -65242,15 +65149,6 @@
   "id": "2541318c-0e5a-5e1a-a732-a9ec1768690e",
   "legacy_id": "STMT-GOD-SENSES-EXHAUSTIVE",
   "label": "Each use of 'God' on the designated root route is GOD_1, GOD_2, GOD_3 or GOD_4",
-  "flags": [
-   "untagged-sense"
-  ]
- },
- {
-  "kind": "statement",
-  "id": "d6b23648-ef99-5a03-9562-f9a958a38a13",
-  "legacy_id": "STMT-MUTABILITY-SENSES-EXHAUSTIVE",
-  "label": "Each use of 'in potency in some respect' in the eternity step is MUTABLE_1, MUTABLE_2 or MUTABLE_3",
   "flags": [
    "untagged-sense"
   ]
