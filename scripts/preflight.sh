@@ -170,6 +170,19 @@ step "bundle-audit tests (when corpus records or audited bundles changed)" audit
 step "generated docs tables" python3 scripts/docs_index.py
 step "generated import aggregators" scripts/root-imports.sh
 
+# TruthLogic library gates (docs/decisions/2026-12-10-03-truthlogic-library.md): members
+# import only Mathlib/Init/Std/Batteries and each other, and the Mathlib-free tier stays
+# Mathlib-free. The axiom audit needs the built library; without it CI runs it.
+step "TruthLogic purity and Mathlib-free tier gate" python3 scripts/logic_library.py check
+logic_axioms() {
+  if ! lake build --no-build TruthLogic >/dev/null 2>&1; then
+    echo "TruthLogic is not built here (run 'lake build TruthLogic'); CI runs the axiom audit"
+    return 0
+  fi
+  python3 scripts/logic_library.py axioms
+}
+step "TruthLogic axiom tiers (after lake build TruthLogic)" logic_axioms
+
 lint() {
   CHANGED="$changed" python3 - <<'PY'
 import datetime, json, os, re, sys
