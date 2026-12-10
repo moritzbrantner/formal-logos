@@ -580,6 +580,353 @@ fn the_gate_warns_when_not_strict_and_spares_allowlisted_text() {
     assert!(gate_now(&fx.0, &legacy).failed());
 }
 
+fn claim(root: &Path, id: &str, interpretation: &str, attribution: &str, definitions: &[&str]) {
+    // No parent statement: nothing is inherited.
+    let mut fields = json!({"id": id, "label": format!("claim {id}"), "statement_id": "s0", "source_id": "src", "locator": "1",
+        "status": "candidate", "interpretation": interpretation, "attribution": attribution});
+    if !definitions.is_empty() {
+        fields["definition_ids"] = json!(definitions);
+    }
+    write(root, &format!("corpus/claims/{id}.json"), fields);
+}
+
+#[test]
+fn the_scout_report_lists_findings_left_in_the_unchanged_fields_of_edited_records() {
+    let fx = fixture("scout");
+    changed_scope(&fx.0, true);
+    statement(&fx.0, "s1", "The cause is prior.", &[D1]);
+    // Base: k1's attribution is untraced and its interpretation fine; k2 is
+    // untraced in both fields; s2 untraced and allowlisted.
+    claim(&fx.0, "k1", "The cause is prior.", "Murky wording.", &[D1]);
+    claim(&fx.0, "k2", "Murky prose.", "Odd wording.", &[]);
+    statement(&fx.0, "s2", "The cause is mysterious.", &[]);
+    seed(&fx.0);
+    let base = base_hashes(&fx.0);
+    let quiet = gate_now(&fx.0, &base);
+    assert_eq!((quiet.scout.records, quiet.scout.fields), (0, 0));
+    assert!(
+        quiet.format("BASE").contains(
+            "scout (advisory; AGENTS.md scout's rule): 0 records with prose new or changed since BASE; 0 still have"
+        ),
+        "{}",
+        quiet.format("BASE")
+    );
+    // A change to link fields alone lists nothing.
+    claim(&fx.0, "k2", "Murky prose.", "Odd wording.", &[D1]);
+    assert_eq!(gate_now(&fx.0, &base).scout.records, 0);
+    // Editing k1's interpretation (traced, passes the gate) lists the
+    // untraced words left in its unchanged attribution, without failing.
+    claim(
+        &fx.0,
+        "k1",
+        "The cause is prior; prior.",
+        "Murky wording.",
+        &[D1],
+    );
+    // Editing s2's allowlisted field: s2 has no other field, nothing listed.
+    statement(&fx.0, "s2", "The cause is prior.", &[D1]);
+    let gate = gate_now(&fx.0, &base);
+    assert!(!gate.failed(), "{}", gate.format("BASE"));
+    assert_eq!(
+        (
+            gate.scout.records,
+            gate.scout.records_with_findings,
+            gate.scout.fields,
+            gate.scout.untraced,
+            gate.scout.unlinked
+        ),
+        (2, 1, 1, 2, 0)
+    );
+    let text = gate.format("BASE");
+    assert!(
+        text.contains(
+            "scout: lexicon: corpus/claims/k1.json: attribution: 2 untraced words: 'murky', 'wording'"
+        ),
+        "{text}"
+    );
+    assert!(!text.contains("k2.json"), "{text}");
+    assert!(
+        text.contains("2 records with prose new or changed since BASE; 1 still has findings in unchanged prose fields (1 field, 2 untraced words, 0 unlinked multi-sense words): fix those"),
+        "{text}"
+    );
+    // An allowlisted unchanged field is listed too, and unlinked senses
+    // count; the scout report never fails the gate.
+    claim(&fx.0, "k2", "Murky prose.", "The cause is prior.", &[]);
+    let gate = gate_now(&fx.0, &base);
+    assert!(gate.failed(), "the new attribution leaves 'cause' unlinked");
+    assert!(
+        gate.scout.lines.iter().any(
+            |line| line.contains("k2.json: interpretation: 2 untraced words: 'murky', 'prose'")
+        ),
+        "{:?}",
+        gate.scout.lines
+    );
+    claim(&fx.0, "k2", "Murky prose.", "The cause is prior.", &[D1]);
+    assert!(!gate_now(&fx.0, &base).failed());
+    // Removing a prose field makes its record edited.
+    claim(&fx.0, "k1", "The cause is prior.", "Murky wording.", &[D1]);
+    write(
+        &fx.0,
+        "corpus/claims/k2.json",
+        json!({"id": "k2", "label": "claim k2", "statement_id": "s0", "source_id": "src",
+               "locator": "1", "status": "candidate", "interpretation": "Murky prose."}),
+    );
+    let removed = gate_now(&fx.0, &base);
+    assert_eq!((removed.scout.records, removed.scout.fields), (2, 1));
+    assert!(
+        removed.scout.lines[0].contains("k2.json: interpretation:"),
+        "{:?}",
+        removed.scout.lines
+    );
+}
+
+const D5: &str = "66666666-6666-4666-8666-666666666666";
+
+/// The `cause` entry (fixture entry 3) with these definitions and a note.
+fn cause_entry(root: &Path, definitions: &[&str], note: Option<&str>) {
+    let mut fields = json!({"lemma": "cause", "class": "technical", "definition_ids": definitions, "disambiguation_ids": [X]});
+    if let Some(note) = note {
+        fields["note"] = json!(note);
+    }
+    entry(root, 3, fields);
+}
+
+#[test]
+fn widening_a_shared_entry_reports_what_it_clears_and_fails_unreviewed() {
+    let fx = fixture("widen");
+    changed_scope(&fx.0, true);
+    // D5 bundles existence with causal dependence; 22 statements link it
+    // for some other word and say "cause" unlinked.
+    write(
+        &fx.0,
+        &format!("corpus/definitions/{D5}.json"),
+        json!({"id": D5, "label": "existence and causal dependence", "term": "existence and causal dependence", "definition": "That by which.", "basis": "stipulative", "note": "Fixture."}),
+    );
+    for n in 0..22 {
+        statement(&fx.0, &format!("u{n:02}"), "The cause is prior.", &[D5]);
+    }
+    let base = base_hashes(&fx.0);
+    let base_lexicon = load(&fx.0).unwrap().unwrap().lexicon;
+    let changes = |root: &Path| {
+        let loaded = load(root).unwrap().unwrap();
+        let mut gate = gate_now(root, &base);
+        gate.sense_changes = sense_changes(&loaded, &base_lexicon, &base);
+        gate
+    };
+    // Unchanged lexicon: nothing to report.
+    assert!(changes(&fx.0).sense_changes.is_empty());
+    // Adding D5 to `cause` silently clears all 22 findings, 21 of them in
+    // fields the change does not touch (u00 is rewritten): it fails.
+    cause_entry(&fx.0, &[D1, D2, D5], None);
+    statement(&fx.0, "u00", "The cause is prior; prior.", &[D5]);
+    let gate = changes(&fx.0);
+    let [change] = gate.sense_changes.as_slice() else {
+        panic!("{:?}", gate.sense_changes)
+    };
+    assert_eq!(
+        (
+            change.cleared,
+            change.cleared_unchanged,
+            change.added_findings,
+            change.examples.len()
+        ),
+        (22, 21, 0, 5)
+    );
+    assert_eq!(change.added, ["existence and causal dependence [66666666]"]);
+    assert!(change.removed.is_empty() && change.failed());
+    assert!(gate.violations.is_empty() && gate.failed());
+    let text = gate.format("BASE");
+    assert!(
+        text.contains("error: lexicon: corpus/lexicon/00000003-0000-4000-8000-000000000000.json: entry 'cause' [00000003]: an added sense clears unlinked-sense findings in 21 prose fields unchanged since BASE (more than 20) with no recorded review")
+            && text.contains("record \"sense review: 21 unchanged fields\" in the entry's note"),
+        "{text}"
+    );
+    assert!(
+        text.contains("review: lexicon: corpus/lexicon/00000003-0000-4000-8000-000000000000.json: entry 'cause' [00000003]: senses added: existence and causal dependence [66666666]; removed: none; this change alone clears the unlinked-sense finding for 'cause' in 22 fields (21 unchanged since BASE) and adds it in 0; e.g. corpus/statements/u01.json: paraphrase"),
+        "{text}"
+    );
+    // A note with another count does not count as reviewed; the exact count
+    // does, and the review line stays.
+    cause_entry(
+        &fx.0,
+        &[D1, D2, D5],
+        Some("Fixture; sense review: 20 unchanged fields."),
+    );
+    assert!(changes(&fx.0).failed());
+    cause_entry(
+        &fx.0,
+        &[D1, D2, D5],
+        Some("Fixture; sense review: 21 unchanged fields."),
+    );
+    let reviewed = changes(&fx.0);
+    assert!(!reviewed.failed(), "{}", reviewed.format("BASE"));
+    assert!(
+        reviewed
+            .format("BASE")
+            .contains("the note records \"sense review: 21 unchanged fields\"")
+    );
+    // At or below the threshold the change is reported, not failed.
+    for n in 2..22 {
+        statement(
+            &fx.0,
+            &format!("u{n:02}"),
+            "The cause is prior; prior.",
+            &[D5],
+        );
+    }
+    cause_entry(&fx.0, &[D1, D2, D5], None);
+    let small = changes(&fx.0);
+    assert_eq!(small.sense_changes[0].cleared_unchanged, 1);
+    assert!(!small.failed() && small.format("BASE").contains("review: lexicon: "));
+    // Removing a sense reports the findings it adds and never fails.
+    let fx = fixture("narrow");
+    changed_scope(&fx.0, true);
+    statement(&fx.0, "s1", "The cause is prior.", &[D2]);
+    let base = base_hashes(&fx.0);
+    let base_lexicon = load(&fx.0).unwrap().unwrap().lexicon;
+    // `cause` drops D2 and the disambiguation, and takes D5.
+    write(
+        &fx.0,
+        &format!("{DIRECTORY}/00000003-0000-4000-8000-000000000000.json"),
+        json!({"id": "00000003-0000-4000-8000-000000000000", "label": "cause (technical)", "lemma": "cause", "class": "technical", "definition_ids": [D1, D5]}),
+    );
+    write(
+        &fx.0,
+        &format!("corpus/definitions/{D5}.json"),
+        json!({"id": D5, "label": "cause (formal)", "term": "cause (formal)", "definition": "That by which.", "basis": "stipulative", "note": "Fixture."}),
+    );
+    let loaded = load(&fx.0).unwrap().unwrap();
+    let [change] = sense_changes(&loaded, &base_lexicon, &base)
+        .try_into()
+        .unwrap();
+    assert_eq!((change.cleared, change.added_findings), (0, 1));
+    assert!(!change.failed() && change.removed.len() == 2, "{change:?}");
+}
+
+/// The gate against the base captured by `base` and `base_lexicon`, with
+/// the entry review filled as [`revision_gate`] does.
+fn reviewed_gate(root: &Path, base: &BTreeMap<String, String>, base_lexicon: &Lexicon) -> Gate {
+    let loaded = load(root).unwrap().unwrap();
+    let mut gate = gate_now(root, base);
+    gate.sense_changes = sense_changes(&loaded, base_lexicon, base);
+    gate.trace_changes = trace_changes(&loaded, base_lexicon, base);
+    gate
+}
+
+#[test]
+fn a_new_entry_reports_the_legacy_fields_it_newly_traces_and_fails_unreviewed() {
+    let fx = fixture("newentry");
+    changed_scope(&fx.0, true);
+    // 22 legacy statements say "timeless", untraced at the base.
+    for n in 0..22 {
+        statement(&fx.0, &format!("t{n:02}"), "The cause is timeless.", &[D1]);
+    }
+    statement(&fx.0, "p", "The cause is prior.", &[D1]);
+    let base = base_hashes(&fx.0);
+    let base_lexicon = load(&fx.0).unwrap().unwrap().lexicon;
+    assert!(
+        reviewed_gate(&fx.0, &base, &base_lexicon)
+            .trace_changes
+            .is_empty()
+    );
+    // A new entry for it traces all 22 at once: reported and failed.
+    let timeless = |note: Option<&str>| {
+        let mut fields =
+            json!({"lemma": "timeless", "class": "ordinary", "gloss": "Without time."});
+        if let Some(note) = note {
+            fields["note"] = json!(note);
+        }
+        entry(&fx.0, 20, fields);
+    };
+    timeless(None);
+    let gate = reviewed_gate(&fx.0, &base, &base_lexicon);
+    let [change] = gate.trace_changes.as_slice() else {
+        panic!("{:?}", gate.trace_changes)
+    };
+    assert_eq!(
+        (change.what.as_str(), change.fields, change.unchanged),
+        ("new ordinary entry", 22, 22)
+    );
+    assert!(change.failed() && gate.failed() && gate.violations.is_empty());
+    let text = gate.format("BASE");
+    assert!(
+        text.contains("error: lexicon: corpus/lexicon/00000014-0000-4000-8000-000000000000.json: entry 'timeless' [00000014]: new ordinary entry; words newly trace to it in 22 prose fields unchanged since BASE (more than 20) with no recorded review")
+            && text.contains("review: lexicon: corpus/lexicon/00000014-0000-4000-8000-000000000000.json: entry 'timeless' [00000014]: new ordinary entry; words newly trace to it in 22 fields (22 unchanged since BASE); e.g. corpus/statements/t00.json: paraphrase ('timeless')"),
+        "{text}"
+    );
+    // The exact reviewed count in the note passes it.
+    timeless(Some("Fixture; sense review: 22 unchanged fields."));
+    assert!(!reviewed_gate(&fx.0, &base, &base_lexicon).failed());
+    // Prose this PR writes is not counted as unchanged.
+    timeless(None);
+    for n in 0..2 {
+        statement(
+            &fx.0,
+            &format!("t{n:02}"),
+            "The cause is timeless; prior.",
+            &[D1],
+        );
+    }
+    let small = reviewed_gate(&fx.0, &base, &base_lexicon);
+    assert_eq!(
+        (
+            small.trace_changes[0].fields,
+            small.trace_changes[0].unchanged
+        ),
+        (22, 20)
+    );
+    assert!(!small.failed(), "{}", small.format("BASE"));
+}
+
+#[test]
+fn an_added_form_reports_only_the_uses_it_newly_traces() {
+    let fx = fixture("newform");
+    changed_scope(&fx.0, true);
+    for n in 0..22 {
+        statement(&fx.0, &format!("e{n:02}"), "The cause is earlier.", &[D1]);
+    }
+    for n in 0..3 {
+        statement(&fx.0, &format!("p{n}"), "The cause is prior.", &[D1]);
+    }
+    let base = base_hashes(&fx.0);
+    let base_lexicon = load(&fx.0).unwrap().unwrap().lexicon;
+    // `prior` (entry 4) gains the form "earlier": the 22 fields that say it
+    // are counted, the three that say "prior" are not.
+    entry(
+        &fx.0,
+        4,
+        json!({"lemma": "prior", "class": "ordinary", "gloss": "Earlier in some order.", "forms": ["earlier"]}),
+    );
+    let gate = reviewed_gate(&fx.0, &base, &base_lexicon);
+    let [change] = gate.trace_changes.as_slice() else {
+        panic!("{:?}", gate.trace_changes)
+    };
+    assert_eq!(
+        (change.what.as_str(), change.fields, change.unchanged),
+        ("forms added: 'earlier'", 22, 22)
+    );
+    assert!(
+        change.examples[0].ends_with("('earlier')"),
+        "{:?}",
+        change.examples
+    );
+    assert!(gate.failed() && gate.sense_changes.is_empty());
+    entry(
+        &fx.0,
+        4,
+        json!({"lemma": "prior", "class": "ordinary", "gloss": "Earlier in some order.", "forms": ["earlier"], "note": "sense review: 22 unchanged fields"}),
+    );
+    assert!(!reviewed_gate(&fx.0, &base, &base_lexicon).failed());
+    // A form that newly traces nothing is reported with zero fields.
+    entry(
+        &fx.0,
+        4,
+        json!({"lemma": "prior", "class": "ordinary", "gloss": "Earlier in some order.", "forms": ["anterior"]}),
+    );
+    let none = reviewed_gate(&fx.0, &base, &base_lexicon);
+    assert_eq!((none.trace_changes[0].fields, none.failed()), (0, false));
+}
+
 fn record(root: &Path, kind: &str, id: &str, fields: Value) {
     let mut fields = fields.as_object().unwrap().clone();
     fields.insert("id".into(), json!(id));

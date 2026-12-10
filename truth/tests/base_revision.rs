@@ -529,6 +529,17 @@ fn the_lexicon_gate_fails_on_new_untraced_prose_only() {
     assert_eq!(passed["ok"], true);
     assert_eq!(passed["changed_fields"], 0);
     assert_eq!(passed["earlier_fields"], 1);
+    assert_eq!(passed["scout"]["records"], 0);
+    // No lexicon entry is new or changed its senses or forms; the base
+    // lexicon loaded.
+    assert_eq!(
+        (
+            passed["sense_changes"].clone(),
+            passed["trace_changes"].clone(),
+            passed["sense_changes_skipped"].clone()
+        ),
+        (serde_json::json!([]), serde_json::json!([]), Value::Null)
+    );
 
     let new = format!(r#"{{"id": "{ROOT}", "label": "ROOT", "paraphrase": "Fixture prose."}}"#);
     write(root, "corpus/statements/root.json", &new);
@@ -557,4 +568,21 @@ fn the_lexicon_gate_fails_on_new_untraced_prose_only() {
         &format!(r#"{{"id": "{ROOT}", "label": "ROOT", "paraphrase": "Fixture."}}"#),
     );
     assert_eq!(lexicon_gate(root)["ok"], true);
+    // The scout report (advisory) lists what an edited record leaves in its
+    // unchanged prose; a statement has one prose field, so it lists nothing,
+    // and the report never changes the exit code.
+    write(
+        root,
+        "corpus/statements/a.json",
+        &format!(r#"{{"id": "{A}", "label": "A", "paraphrase": "Fixture."}}"#),
+    );
+    let scout = lexicon_gate(root);
+    assert_eq!(
+        (
+            scout["scout"]["records"].clone(),
+            scout["scout"]["fields"].clone()
+        ),
+        (2.into(), 0.into())
+    );
+    assert_eq!(scout["scout"]["lines"], serde_json::json!([]));
 }

@@ -337,6 +337,97 @@ that has no honest entry yet is better rephrased than glossed.
 `truth lexicon coverage` prints the token coverage against the threshold.
 The `truth check` summary states the mode.
 
+### No new debt; scout's rule (owner direction, 2026-12-09)
+
+The gate above is the "no new debt" half: new or changed prose passes in
+full, the allowlist only shrinks, and no finding is silenced by an
+allowlist entry, a sense link that does not match the use, or a weakened
+config ([AGENTS.md](../AGENTS.md#no-new-debt-scouts-rule-owner-direction-2026-12-09)).
+The other half refines the backlog bit by bit:
+
+- **The scout report.** For every record with a scanned prose field new,
+  changed or removed since the base, `truth lexicon check --base` lists the
+  findings left in that record's **unchanged** prose fields, allowlisted or
+  not, as `scout: lexicon:` lines, then one `scout (advisory; …)` summary
+  line with the counts. For example:
+
+  ```text
+  scout: lexicon: corpus/claims/<uuid>.json: attribution: 2 untraced words: 'murky', 'wording' (add lexicon entries or forms; docs/lexicon.md)
+  scout (advisory; AGENTS.md scout's rule): 2 records with prose new or changed since BASE; 1 still has findings in unchanged prose fields (1 field, 2 untraced words, 0 unlinked multi-sense words): fix those whose sense is clear; name the rest in the PR body (docs/lexicon.md)
+  ```
+
+  A record whose only change is outside the scanned prose (a link field, a
+  label) is not listed. The report never changes the exit code; the JSON
+  output carries it as `scout` (`records`, `records_with_findings`, `fields`,
+  `untraced`, `unlinked`, `lines`). `scripts/preflight.sh` repeats the lines
+  at its end.
+- **What to do.** Fix each listed finding whose right sense is clear: add
+  or extend a lexicon entry, rephrase with traced words, or link the sense
+  the prose uses on the record itself (rule 2). Where the sense is not
+  clear, leave the field and name it in the PR body; never guess a link.
+  Fixing a field changes its text, so the gate then judges it in full, and
+  `truth lexicon allowlist --write` drops it from the allowlist.
+- **Exempt:** purely mechanical edits (generated-file regeneration, bulk
+  link backfills, renames).
+- **No gate-passing that hides meaning.** Two rewrites pass the gate while
+  losing what rule 2 protects; both are forbidden:
+  - *Adding a sense to a shared entry.* Rule 2 accepts any linked sense of
+    the entry, so a sense added to `cause` makes every record that links it
+    (for any word) pass for *cause*, whatever its prose means. In the #2399
+    challenge one bundled definition (existence and causal dependence)
+    added to `cause` and `causal` cleared 395 findings in 316 unrelated
+    fields. Link the sense the prose uses on the record itself, or name the
+    formal relation (a code span such as `` `Causes` ``).
+  - *An ordinary synonym the entry excludes.* A word that traces only to an
+    ordinary entry whose `technical_separation` excludes the use (*existing*
+    for "exists at a world", #2423 challenge) hides the technical word.
+    Restore the technical word and link its sense.
+
+  Gate-passing rewrites made after an independent semantic challenge get
+  their own short delta review.
+- **Entry sense changes are counted.** For every lexicon entry whose sense
+  list (its definitions, disambiguations and their sense definitions)
+  differs from the base entry with the same id, `truth lexicon check --base`
+  rescans the fields that use the word with the base entry's senses and
+  prints one `review: lexicon:` line: the senses added and removed, how
+  many fields' unlinked-sense findings for the word the change alone clears
+  (how many of them unchanged since the base) and adds, and up to five
+  example fields. JSON: `sense_changes`. Copy each such line into the PR
+  body.
+  - The gate **fails** (while `strict` is set) when the change clears
+    findings in more than 20 unchanged fields (`SENSE_REVIEW_THRESHOLD`)
+    and the entry's `note` does not contain the exact marker the error line
+    prints, `sense review: N unchanged fields`. Write it only after reading
+    those uses (`truth lexicon show WORD`) and judging that each means an
+    added sense; otherwise link senses on the records instead. A merge that
+    changes N makes the gate print the new count; update the note.
+  - The derived-word rule (an inflection or noun lists its base word's
+    senses) is a legitimate widening; it is counted and reviewed the same
+    way.
+- **New entries and forms are counted.** A new entry or an added form
+  re-traces old prose just as silently (#2421 challenge: a new `timeless`
+  entry with ETERNAL_1 traced 61 legacy fields that mean *tenseless*; a new
+  ordinary `impersonal` traced 91 fields and settled an open question in
+  its gloss; the form `live` added to *life* traced 162 fields of the
+  adjective). For every entry new since the base (by id), every entry whose
+  lemma changed, and every form added to an existing entry, the gate counts
+  the fields in which a word newly traces to the entry: for a new entry or
+  lemma, every field that uses it; for added forms, every field with a word
+  the head resolves to the entry and the head without those forms does not.
+  It prints one `review: lexicon:` line with the count (how many unchanged
+  since the base) and up to five example fields with the word (JSON
+  `trace_changes`), and fails above the same threshold, with the same
+  `sense review: N unchanged fields` marker in the entry's `note`. Read
+  the uses before recording the count; narrow the entry or drop the form
+  where some uses mean something else. A backfill batch records the marker
+  per entry.
+- **Deliberate cleanup** takes records on root paths first
+  (`truth frontier --reaching-root`) and the most frequent multi-sense
+  terms first (`truth lexicon untraced`, `truth lexicon show WORD`). Never
+  bulk-link a sense without judging each use.
+- **Advisory for now.** The scout report is reported, not blocking; the
+  owner may make it blocking later.
+
 ## Formal status (L3)
 
 A technical entry points at `DEF-…` records, and Lean settles what it can of
@@ -369,7 +460,7 @@ target/release/truth lexicon show WORD [--limit N]     # entries, senses, uses
 target/release/truth lexicon untraced [--limit N]      # worklist by frequency (L2)
 target/release/truth lexicon coverage [--limit N]      # token/type coverage
 target/release/truth lexicon check                     # the lexicon part of check
-target/release/truth lexicon check --base REV          # the PR gate on changed prose
+target/release/truth lexicon check --base REV          # the PR gate on changed prose, scout report
 target/release/truth lexicon bootstrap [--write]       # generated entries
 target/release/truth lexicon allowlist [--write]       # shrink-only regeneration
 target/release/truth lexicon ratchet --base REV        # CI shrink check
