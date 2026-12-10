@@ -1,0 +1,10 @@
+{
+  "id": "738aaaa5-5023-4bad-9a53-3ebe50873c70",
+  "label": "Glut and gap controls test exclusion of NEGATION_2",
+  "subject_kind": "argument",
+  "subject_id": "36a1619c-0e2a-44c7-b516-992443d8cbdf",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "ea573dda-0023-5e8d-9c6f-e870704751a5",
+  "note": "Tests the bridge at which the dispute over non-contradiction sits: exclusion alone excludes the glut rival, exhaustiveness without exclusion does not (the glut model), and exclusion with exhaustiveness makes the predicate transparent with NEGATION_1, so that NEGATION_2 coincides with NEGATION_1. F1 (c425f0c5) as formalized concerns NEGATION_1 and holds in every model, including the glut model, so the rival in NEGATION_2 is an alternative to this bridge, not to F1. Navigation only; it changes no floor status."
+}

@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Logic.NegationGapGlut.Challenge",
+  "solution_module": "TruthCore.Results.Logic.NegationGapGlut.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Logic.NegationGapGlut.gapGlutControls"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

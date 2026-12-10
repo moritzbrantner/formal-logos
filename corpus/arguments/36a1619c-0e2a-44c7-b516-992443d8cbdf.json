@@ -1,0 +1,20 @@
+{
+  "id": "36a1619c-0e2a-44c7-b516-992443d8cbdf",
+  "label": "Glut and gap controls for NEGATION_2, checked",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "dec30d70-3730-4769-8b60-5d9eb8954426",
+  "inference_ids": [
+    "102d4a8e-8788-4c85-9f9c-37a7fe0e507a"
+  ],
+  "meaning": "The exclusions are immediate: a witness of the rival to non-contradiction and exclusion give a content that holds and does not hold, and a witness of the gap thesis and exhaustiveness give one that holds and fails. The models use four contents `t`, `f`, `l` and `nl`, with a negation that swaps `t` with `f` and `l` with `nl`, so the negation of a negation is the content itself and no content is its own negation. With every content except `f` holding, `l` and its negation hold, the negation is exhaustive and does not exclude, and `f` fails. With only `t` holding, neither `l` nor its negation holds, the negation excludes and is not exhaustive, and `t` holds. The bridge between the senses: exclusion gives one direction of `NegationTransparent` and exhaustiveness the other; a predicate transparent with NEGATION_1, under whose negation a contradiction entails everything, turns a witness of either rival into a content that holds and fails. A control relating NEGATION_1 and NEGATION_2, not a passage between them in an argument. The models witness only these formal interpretations.",
+  "definition_ids": [
+    "01a0cb2a-26ef-4510-a58a-69c03b887379",
+    "13580a14-a567-446f-a3a9-989964217a1d",
+    "dd384482-d63f-5b76-9084-dd58aaba4f18",
+    "46f9ded9-24d0-50c7-99a2-bed6cfa29986"
+  ],
+  "disambiguation_ids": [
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
+  ],
+  "sense_mixing_control": true
+}
