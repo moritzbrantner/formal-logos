@@ -56197,15 +56197,6 @@
  },
  {
   "kind": "relation",
-  "id": "39fbf146-a8a8-5578-b437-eda543e06c7a",
-  "legacy_id": "REL-THIRD-MAN-SENSITIVITY-SCOPE-REPLY",
-  "label": "Concrete three-entity countermodels negate… attacks Eligible lists remain eligible when any…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
   "id": "96256fe8-1f64-53b1-9164-a4c82201fe9f",
   "legacy_id": "REL-CDF-CREED-CATEGORY-SUPPORTS-CATHOLIC-CREED-PROPOSAL",
   "label": "Congregation for the Doctrine of the……: The… supports The Catholic Church definitively proposes…",
@@ -58363,15 +58354,6 @@
   "id": "095fedca-bc4c-59a0-899f-d4461275e1ca",
   "legacy_id": "REL-COMMISSION-BUNDLE-STRENGTHENS-MATTHEW28-HISTORICAL-WITNESS",
   "label": "Report-to-event premise: the commission… strengthens The substance of the Matthew 28…",
-  "flags": [
-   "truncated"
-  ]
- },
- {
-  "kind": "relation",
-  "id": "7337c3c2-4a2b-5fc9-bf31-21c6c1427b3a",
-  "legacy_id": "REL-TELEONOMY-DICHOTOMY-ATTACKS-REGULAR-BEST-BY-CHANCE-OR-INTENTION",
-  "label": "Reuses #179’s necessityModel: regular… attacks Whatever regularly attains what is best for…",
   "flags": [
    "truncated"
   ]
