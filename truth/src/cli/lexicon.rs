@@ -567,7 +567,7 @@ fn entry_reviews(
     loaded: &Loaded,
     value: &mut Value,
 ) -> Result<String, super::Failure> {
-    // The entries themselves, then the senses they list.
+    // The entries themselves, then the senses they list or admit.
     let mut ids: Vec<(String, &str)> = Vec::new();
     for entry in value["entries"].as_array().into_iter().flatten() {
         ids.extend(
@@ -587,6 +587,21 @@ fn entry_reviews(
                 {
                     ids.push((id.to_owned(), role));
                 }
+            }
+        }
+        // The sense definitions admitted through a listed disambiguation
+        // (`Entry::senses`), which the entry does not list itself.
+        let Some(admitted) = entry["id"]
+            .as_str()
+            .and_then(|id| loaded.lexicon.entries.iter().find(|known| known.id == id))
+        else {
+            continue;
+        };
+        let mut senses: Vec<&String> = admitted.senses.iter().collect();
+        senses.sort();
+        for id in senses {
+            if !ids.iter().any(|(seen, _)| seen == id) {
+                ids.push((id.clone(), "sense through a listed disambiguation"));
             }
         }
     }

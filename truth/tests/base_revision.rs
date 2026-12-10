@@ -697,4 +697,14 @@ fn the_lexicon_gate_names_reviews_of_attached_senses() {
         (mentions[0]["id"].clone(), mentions[0]["role"].clone()),
         (SENSE.into(), "attached sense".into())
     );
+    // `lexicon show` reaches the same review through the disambiguation.
+    let shown = run_args(root, &["lexicon", "show", "causal"]);
+    let shown: Value = serde_json::from_slice(&shown.stdout).unwrap();
+    let hit = shown["review_mentions"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .find(|hit| hit["id"] == SENSE)
+        .expect("review of the admitted sense");
+    assert_eq!(hit["role"], "sense through a listed disambiguation");
 }
