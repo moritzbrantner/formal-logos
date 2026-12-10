@@ -1030,7 +1030,9 @@ unresolved references and absent offline issue history remain visible.
 
 This graph reuses canonical corpus loading and note resolution. It includes
 nested field and object-key references, senses, attempts, claims, passages,
-sources, all `docs/**/*.md` research text, and optional issue/PR snapshots.
+sources, all `docs/**/*.md` research text except the committed reviews in
+`docs/reviews/` (retrieved by `truth reviews` and the review blocks), and
+optional issue/PR snapshots.
 Relative Markdown links and anchored note links are resolved locally. A
 reference is navigation evidence, never entailment or a synonym assertion.
 Foreign issue URLs are not matched by number alone.
