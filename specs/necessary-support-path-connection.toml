@@ -33,7 +33,7 @@ premises = ["Every concrete source of a NECESSARY_2 concretum has a nonempty act
 conclusion = "Every NECESSARY_2 concrete source of a NECESSARY_2 concretum has a nonempty actual grounding path"
 rule = "Actual guarded support paths, explicit source scope and existing transitive-closure well-foundedness"
 meaning = "Structural scope weakening on the same Profile and actual world, not additional premise warrant. The stronger property omits the source-necessity antecedent and therefore covers each necessary source. Strictness: the existing offWorldContingent interpretation in scopeControls. See the proposed support comparison in docs/notes/conceptual-existence-boundary.md."
-sense_bridges = [{"term" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", "from" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1", "to" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", "statement_id" = "Every concrete source of a NECESSARY_2 concretum has a nonempty actual grounding path", "role" = "premise"}]
+sense_bridges = [{"term" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", "from" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_7", "to" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", "statement_id" = "Every concrete source of a NECESSARY_2 concretum has a nonempty actual grounding path", "role" = "premise"}]
 
 [[argument]]
 id = "Same-supporter direct presence gives all-source actual paths"
@@ -42,7 +42,7 @@ premises = ["1f61f12c-2b5c-5871-bf56-03c65844ae30"]
 conclusion = "Every concrete source of a NECESSARY_2 concretum has a nonempty actual grounding path"
 rule = "Actual guarded support paths, explicit source scope and existing transitive-closure well-foundedness"
 meaning = "Replace each stipulated actual direct support edge by its one-edge nonempty path, on the concrete subtype. This is a representation weakening of the existing stronger presence input, not a defense of standing ancestry. Direct presence constrains even non-concrete candidates; no such extension is inferred in the reverse direction. The shortcut control witnesses failure of direct presence despite all-source paths."
-sense_bridges = [{"term" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", "from" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1", "to" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", "statement_id" = "1f61f12c-2b5c-5871-bf56-03c65844ae30", "role" = "premise"}]
+sense_bridges = [{"term" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", "from" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_7", "to" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", "statement_id" = "1f61f12c-2b5c-5871-bf56-03c65844ae30", "role" = "premise"}]
 
 [[argument]]
 id = "Actual paths give support coverage via their last edge"
@@ -51,7 +51,7 @@ premises = ["Every concrete source of a NECESSARY_2 concretum has a nonempty act
 conclusion = "df42581f-5fff-4b5f-8b40-6e16d2b890f2"
 rule = "Actual guarded support paths, explicit source scope and existing transitive-closure well-foundedness"
 meaning = "Eliminate the NONEMPTY actual path: its last edge supplies some concrete existing actual supporter of the SAME target. That supporter may differ from the original off-world source. Zero-length reachability would not suffice. No J1, reflexivity, WF, source population or God identification is assumed."
-sense_bridges = [{"term" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", "from" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1", "to" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", "statement_id" = "Every concrete source of a NECESSARY_2 concretum has a nonempty actual grounding path", "role" = "premise"}]
+sense_bridges = [{"term" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", "from" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_7", "to" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", "statement_id" = "Every concrete source of a NECESSARY_2 concretum has a nonempty actual grounding path", "role" = "premise"}]
 
 [[argument]]
 id = "Necessary-support union WF from actual WF and necessary-source path transport"
@@ -60,7 +60,7 @@ premises = ["82cfaf26-fc86-54ab-8328-9a7b2bdbbe21", "Every NECESSARY_2 concrete 
 conclusion = "d149d238-2eeb-5c8b-a136-f95d7aa5c721"
 rule = "Actual guarded support paths, explicit source scope and existing transitive-closure well-foundedness"
 meaning = "Compose the existing presentSupportWF with the library WellFounded.transGen theorem. Each all-world union edge between necessary concrete endpoints maps to a NONEMPTY actual guarded path with those SAME endpoints. Subrelation well-foundedness then yields the existing union-WF premise. No worldwise-to-union inference, frame reflexivity, J1, EM or necessary-source supply is inserted."
-sense_bridges = [{"term" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", "from" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1", "to" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", "statement_id" = "d0718714-87b2-4f2e-9c8d-87081a7a2d41"}]
+sense_bridges = [{"term" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", "from" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_7", "to" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", "statement_id" = "d0718714-87b2-4f2e-9c8d-87081a7a2d41"}]
 strong_version_needed = {"82cfaf26-fc86-54ab-8328-9a7b2bdbbe21" = "The existing closed-collection weakening does not suffice for this union-WF output = ClosedGroundingRoots.Control.limitGrounder satisfies it and even direct support presence, hence both path scopes, but has an endless necessary-support chain and fails union WF (existing result 66b54b88-8c2f-4d4b-8efe-ed67ed9b1e8c). Actual WF is used to make the nonempty actual path relation WF; no CCR replacement is claimed."}
 
 [[argument]]
@@ -71,7 +71,7 @@ premises = ["dd41c165-129a-59d3-84ce-bd13c0944901", "Every NECESSARY_2 concrete 
 conclusion = "Every concrete source of a NECESSARY_2 concretum has a nonempty actual grounding path"
 rule = "Actual guarded support paths, explicit source scope and existing transitive-closure well-foundedness"
 meaning = "For each off-world existing concrete source of a necessary concrete target, full J1 makes that SAME source necessary, so the necessary-source path property applies. This maps the two path scopes under an explicit additional assumption; it does not supply J1 or a source witness."
-sense_bridges = [{"term" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", "from" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1", "to" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", "statement_id" = "Every concrete source of a NECESSARY_2 concretum has a nonempty actual grounding path", "role" = "conclusion"}]
+sense_bridges = [{"term" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", "from" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_7", "to" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", "statement_id" = "Every concrete source of a NECESSARY_2 concretum has a nonempty actual grounding path", "role" = "conclusion"}]
 
 [[argument]]
 id = "All-source actual paths propagate actual J1 to full J1"
@@ -81,7 +81,7 @@ premises = ["84751fc2-0179-49ce-b96a-04d95781d8bc", "Every concrete source of a 
 conclusion = "dd41c165-129a-59d3-84ce-bd13c0944901"
 rule = "Actual guarded support paths, explicit source scope and existing transitive-closure well-foundedness"
 meaning = "Propagate necessity backwards along each actual guarded path using only the selected-world J1 instance at each edge. All-source transport then makes every admitted-world existing supporter of a necessary concretum necessary. This new scope bridge does not hold from necessary-source paths with actual J1 alone: the offWorldContingent scope control retains those while full J1 fails. No reflexivity, source supply, WF or EM is used."
-sense_bridges = [{"term" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", "from" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1", "to" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", "statement_id" = "Every concrete source of a NECESSARY_2 concretum has a nonempty actual grounding path", "role" = "premise"}]
+sense_bridges = [{"term" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", "from" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_7", "to" = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", "statement_id" = "Every concrete source of a NECESSARY_2 concretum has a nonempty actual grounding path", "role" = "premise"}]
 
 [[argument]]
 id = "Changing-direct-support actual-path application certificate"

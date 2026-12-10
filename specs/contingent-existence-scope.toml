@@ -45,6 +45,7 @@ premises = ["5a07cebc-9d3a-438c-8a32-940e9f4e2502"]
 conclusion = "Every contingently true existence proposition at w has an explanation there"
 axioms = []
 weakening = true
+disambiguations = ["aeac9815-e863-4c42-b7be-89602a40ef61"]
 transcription = "instantiation"
 strong_version_needed = { "5a07cebc-9d3a-438c-8a32-940e9f4e2502" = "The universal principle is the subject of this strength comparison. Instantiating it only on designated existence facts yields the weak sibling; it gives no independent warrant for either principle." }
 rule = "Restrict the existing universal quantifier to the supplied existence image"

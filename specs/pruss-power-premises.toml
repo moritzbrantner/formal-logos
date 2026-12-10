@@ -28,7 +28,7 @@ id = "A power for the actual contingent concreta's joint absence issues where it
 label = "A power for the actual contingents' joint absence issues where its holder exists and gives otherwise"
 lean = "ActualAbsenceExerciseDiffers"
 paraphrase = "OPEN (P2-delta, analyst formulation): whatever has at w a power for the joint absence of the concrete beings contingent at w (one world lacking them all; PowerFor) can exercise it so that, at some world accessible from w, every such being is absent, the holder exists, and the holder gives being (GivesTo) to not exactly the same beings as at w. It strengthens P2-prime (906f5c39) by requiring the exercise of a power for an outcome about existence to show in what the holder gives. It does not say whether the difference is giving something new (replacement) or withholding. Its added clause (the holder exists at v and does not give being as at w) is the denial of fixed (one-way) giving restricted to one world: it carries exactly the anti-fixed-exercise content, and controls law 1 and the varying-giving conjunct of the route through it are its direct instantiation, not a test of it. Its warrant is either the creator reading (9f7b1778, from which law 5 derives it with factive giving; a dependency shared with the PGP link) or the prima facie principle that exercise over existence shows in giving, which excludes exercise mediated through other frame fields (prevention, motion) and preventive powers for an absence."
-definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-KANT-CONTINGENCY"]
 
 [[statement]]
@@ -36,7 +36,7 @@ id = "Whatever has a power for the actual contingent concreta's joint absence gi
 label = "Whatever has power for the actual contingent concreta's joint absence gives each of them being at w"
 lean = "ActualAbsenceHoldersGiveEach"
 paraphrase = "OPEN (the creator/conserver reading of the holder; analyst formulation, attribution deferred): whatever has at w a power for the joint absence of the concrete beings contingent at w gives being, in w (GivesTo: at some moment of w), to every concrete being contingent at w. Not sole giving, not immediacy, not freedom. Motivation, navigation only: ST I q.104 a.3 co., God preserves things 'by continually pouring out existence into them'."
-definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-KANT-CONTINGENCY"]
 
 [[statement]]
@@ -50,7 +50,7 @@ disambiguations = ["f5dda05f-ba3c-4fdf-82a3-e4803c24ddb5", "197f0097-f2ae-4a47-8
 id = "A being that gives x being at w and withholds it at an accessible world has POWER_OVER_ESSE_1 over x"
 lean = "WithheldGivingIsPowerOverEsse"
 paraphrase = "OPEN (withholdable giving is power over esse; analyst formulation, attribution deferred): if y gives x being in w (GivesTo) and, existing at some world accessible from w, does not give x being there, then y has POWER_OVER_ESSE_1 over x (it can unmake x's being by withholding). It covers only a giver with an actual withholding world, not a necessitated giver. Motivation, navigation only: ST I q.104 a.3 co., 'just as before things existed, God was free not to give them existence ..., so after they are made, He is free not to continue their existence', stated here without freedom."
-definitions = ["62dfa893-b633-4513-9790-8f9a0a3087e0", "3fd6bddb-f10c-4df4-8694-3eb5e7c28617", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+definitions = ["62dfa893-b633-4513-9790-8f9a0a3087e0", "3fd6bddb-f10c-4df4-8694-3eb5e7c28617", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["f5dda05f-ba3c-4fdf-82a3-e4803c24ddb5"]
 
 [[statement]]
@@ -90,7 +90,7 @@ id = "Some necessary concrete holder of a power for the actual contingent concre
 label = "Some necessary concrete holder of power for the actual contingents' joint absence varies its giving"
 lean = "NecessaryVaryingGiverWithActualAbsencePower"
 paraphrase = "Some concrete being exists at w, exists at every world accessible from w (NECESSARY_2 de re), has at w a power for the joint absence of the concrete beings contingent at w, and at some accessible world where it exists gives being (GivesTo) to not exactly the same beings as at w (GivingVariesAt). It is therefore not a one-way (fixed) giver. It asserts nothing about what decides the variation (choice, chance or an external condition), nor uniqueness, simplicity, firstness, intellect or God."
-definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "bd4c434d-be19-43ca-936b-f33eb6c15a8c", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "bd4c434d-be19-43ca-936b-f33eb6c15a8c", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-KANT-CONTINGENCY"]
 
 [[statement]]
@@ -98,7 +98,7 @@ id = "The actual contingent concreta's joint absence is realized by a holder's w
 label = "The actual contingents' joint absence is realized by a holder's withholding being from each"
 lean = "ActualAbsenceByWithholding"
 paraphrase = "Some being exists at w, has at w a power for the joint absence of the concrete beings contingent at w, and exists at an accessible world where they are all absent, while it gives being (GivesTo) at w to every concrete being contingent at w and gives none of them being at that world. With some such being, the holder is a two-way giver in the withholding form (TwoWayGiverAt; controls, law 6). Nothing is said about what decides the withholding."
-definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "62dfa893-b633-4513-9790-8f9a0a3087e0", "e006ddeb-2c88-4835-8558-2f360cc5a3eb", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "62dfa893-b633-4513-9790-8f9a0a3087e0", "e006ddeb-2c88-4835-8558-2f360cc5a3eb", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-KANT-CONTINGENCY"]
 
 [[statement]]

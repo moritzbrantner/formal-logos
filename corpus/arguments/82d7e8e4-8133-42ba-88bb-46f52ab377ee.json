@@ -11,6 +11,7 @@
   ],
   "meaning": "Fix a being contingent at w. The truth directions in the projection make its existence proposition true at w and false at the same accessible absence world. The contingent-proposition PSR gives an explanation of that proposition at w. The projection premise transfers existence of an explanation into existence of a token for the same being at w. The token model inherits the arena ontology directly.",
   "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
     "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
     "1cd46e06-dbd0-4e84-9b69-a5f08dce62a2",
     "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3",
@@ -28,9 +29,18 @@
     "35fa7162-6cb3-52e1-ac5b-66afc318c74f",
     "f7bae38e-9b21-54fe-8236-2646c230568b",
     "f9e260b1-c206-5d41-a054-fac13cf68e67",
-    "a61d3807-50e9-595e-9011-9123fd606a4b"
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "aeac9815-e863-4c42-b7be-89602a40ef61"
   ],
   "strong_version_needed": {
     "5a07cebc-9d3a-438c-8a32-940e9f4e2502": "Not needed for this endpoint: contingent existence-image coverage suffices through the same projection, as registered in contingent-existence-scope.toml. The frozen stronger interface remains an alternative support option; its implementation now composes the scope restriction with that weaker consumer."
-  }
+  },
+  "sense_bridges": [
+    {
+      "term": "FACT_VERSUS_BEARER_CONTINGENCY",
+      "from": "ebe174b1-f28f-4380-9177-a036c0ff49af",
+      "to": "7d2b4a54-7211-4345-9297-08af7b731bd9",
+      "statement_id": "0879cb85-4cc2-4778-982c-e379f665e3f8"
+    }
+  ]
 }

@@ -7,7 +7,7 @@ results = "TruthCore.Results.Explanation.ContingentPSRProjection"
 id = "Every contingently true proposition at w has an explanation there"
 lean = "TruthCore.Explanation.PSRStrength.ContingentPSR"
 paraphrase = "At the selected world w, every proposition in the #755 arena true at w and false at some accessible world has some proposition admitted at w as its explanation. This is the actual contingent-proposition scope discussed in Pruss, Leibnizian Cosmological Arguments §§2.1 and 2.3.2.3, modeled with a supplied explanation relation. The principle makes no demand on necessary propositions. It does not merely require an explanation at some accessible world, or assert the separate necessity of this coverage. Explanatory adequacy depends on the interpretation of the supplied relation."
-definitions = ["2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3", "DEF-PSR-STRENGTH-ARENA", "DEF-PSR-STRENGTH-REASON", "070437c5-bd65-46e9-958a-c6a2be5c0a0d"]
+definitions = ["2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3", "DEF-PSR-STRENGTH-ARENA", "DEF-PSR-STRENGTH-REASON", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7"]
 disambiguations = ["DISAMB-PSR-REASON-NECESSITATING", "DISAMB-REASON-EPISTEMIC-ONTIC"]
 
 [[statement]]
@@ -30,6 +30,8 @@ theorem = "localExistenceOfContingentFacts"
 premises = ["Every contingently true proposition at w has an explanation there", "Existence truth and explanation transfer to existence tokens at w"]
 strong_version_needed = { "Every contingently true proposition at w has an explanation there" = "Not needed for this endpoint: contingent existence-image coverage suffices through the same projection, as registered in contingent-existence-scope.toml. The frozen stronger interface remains an alternative support option; its implementation now composes the scope restriction with that weaker consumer." }
 conclusion = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+disambiguations = ["aeac9815-e863-4c42-b7be-89602a40ef61"]
+sense_bridges = [{term = "FACT_VERSUS_BEARER_CONTINGENCY", from = "FACT_VERSUS_BEARER_CONTINGENCY_2", to = "FACT_VERSUS_BEARER_CONTINGENCY_1", statement_id = "Existence truth and explanation transfer to existence tokens at w"}]
 rule = "Preserve contingency on the existence fact, apply factual coverage, then use token coverage"
 meaning = "Fix a being contingent at w. The truth directions in the projection make its existence proposition true at w and false at the same accessible absence world. The contingent-proposition PSR gives an explanation of that proposition at w. The projection premise transfers existence of an explanation into existence of a token for the same being at w. The token model inherits the arena ontology directly."
 description = "Conditional support option for 608a262d. The proposition and token commitments use different relation types, linked by the explicit projection premise. No reason adequacy, causal bridge, or premise truth is established. The relation is a fixed parameter; an arbitrary constructed token assignment would not vindicate this projection for an intended model."

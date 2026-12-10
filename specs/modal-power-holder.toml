@@ -29,7 +29,7 @@ disambiguations = ["DISAMB-KANT-CONTINGENCY", "DISAMB-CONCRETE-ABSTRACT-CRITERIA
 id = "Every holder of actual-roster absence power gives some member of that roster being at w"
 lean = "ActualAbsenceHoldersGiveSome"
 paraphrase = "Open analyst premise. Each holder at w of a power for the joint absence of the actual contingent concrete roster gives being at w to at least one member of that roster. Giving at a world means giving at some time in that world. The recipient can depend on the holder."
-definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "62dfa893-b633-4513-9790-8f9a0a3087e0", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "62dfa893-b633-4513-9790-8f9a0a3087e0", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["DISAMB-KANT-CONTINGENCY", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]

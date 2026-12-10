@@ -34,7 +34,7 @@ meaning = "Conditional cross-family adapter: at each accessible world choose its
 [[argument]]
 id = "Same profile witness underived from necessary-support transport and Kant identification"
 theorem = "sameWitnessUnderived"
-sense_bridges = [{term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1", to = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", statement_id = "2a9378b4-3dad-591b-a88e-1907a79f1fa5"}, {term = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL", from = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL_1", to = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL_2", role = "conclusion", statement_id = "Same actual concrete reality-profile bearer is necessarily underived"}]
+sense_bridges = [{term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_7", to = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", statement_id = "2a9378b4-3dad-591b-a88e-1907a79f1fa5"}, {term = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL", from = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL_1", to = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL_2", role = "conclusion", statement_id = "Same actual concrete reality-profile bearer is necessarily underived"}]
 senses = { NECESSARY = "NECESSARY_2" }
 premises = ["Actual concrete exemplar of rigid reality profile", "Actualist necessary exemplification of rigid reality profile", "84ae3700-f0a9-5d49-9c8c-0ccc9cb40e8a", "2107b9df-b7bc-5f62-af64-9c23f6819c08", "47a97912-335f-52f7-a715-63592368f0fe", "2a9378b4-3dad-591b-a88e-1907a79f1fa5"]
 conclusion = "Same actual concrete reality-profile bearer is necessarily underived"
@@ -62,7 +62,7 @@ sense_mixing_control = true
 id = "Underived reality-profile witness feeds concrete grounding consumer"
 theorem = "groundingConsumer"
 transcription = "assembly"
-sense_bridges = [{term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", to = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_1", role = "conclusion", statement_id = "0bdcf366-29c7-5d45-b603-5c929dcad976"}, {term = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL", from = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL_2", to = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL_1", role = "conclusion", statement_id = "0bdcf366-29c7-5d45-b603-5c929dcad976"}]
+sense_bridges = [{term = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY", from = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_3", to = "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_7", role = "conclusion", statement_id = "0bdcf366-29c7-5d45-b603-5c929dcad976"}, {term = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL", from = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL_2", to = "DE_RE_NECESSARY_EXISTENCE_ABSENT_EXISTENTIAL_1", role = "conclusion", statement_id = "0bdcf366-29c7-5d45-b603-5c929dcad976"}]
 premises = ["Same actual concrete reality-profile bearer is necessarily underived"]
 conclusion = "0bdcf366-29c7-5d45-b603-5c929dcad976"
 rule = "Explicit selected-relation specialization and same-witness restriction"

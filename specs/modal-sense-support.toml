@@ -79,7 +79,7 @@ id = "STMT-MODAL-DITHEISM"
 label = "Rival: two distinct NECESSARY_2 beings, each a possible cause of every other being"
 lean = "DistinctNecessaryPotentialCausers"
 paraphrase = "Rival (modal ditheism), analyst formulation: there are two distinct beings a and b, each necessary at w (exists at every accessible world, NECESSARY_2) and each, at every world accessible from w, a possible cause of every other being existing there (OtherDirectedPotentialCause). It is the exact negation of STMT-NO-DISTINCT-NECESSARY-POTENTIAL-CAUSERS (RivalNegations in the batch controls)."
-definitions = ["DEF-KANT-ONTOLOGICAL-MODEL", "DEF-KANT-MODAL-NECESSITY", "DEF-MODAL-POINTWISE-OTHER-POTENTIAL", "DEF-MODAL-POSSIBLE-EXISTENCE-CAUSE", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+definitions = ["DEF-KANT-ONTOLOGICAL-MODEL", "DEF-KANT-MODAL-NECESSITY", "DEF-MODAL-POINTWISE-OTHER-POTENTIAL", "DEF-MODAL-POSSIBLE-EXISTENCE-CAUSE", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]

@@ -13,7 +13,13 @@
       "id": "dd26fac3-1da1-4240-a264-99384478eba2",
       "label": "RECEPTION_EXCLUDED_BY_PURITY_1",
       "definition_id": "cf4875cb-6baf-5bf5-8590-84a21777c66c",
-      "lean_declaration": "TruthCore.Causality.CausalMapsBatch1.ReceivedPerfectionIsLimitedByRecipient"
+      "lean_declaration": "TruthCore.Causality.CausalMapsBatch1.ReceptionRelation.ReceivedIn",
+      "lean_parameters": [
+        {
+          "declaration": "TruthCore.Causality.CausalMapsBatch1.ReceivedPerfectionIsLimitedByRecipient",
+          "parameter": "ReceivedIn"
+        }
+      ]
     },
     {
       "id": "6eda18b4-167b-403e-b771-909f3aea7e4f",
