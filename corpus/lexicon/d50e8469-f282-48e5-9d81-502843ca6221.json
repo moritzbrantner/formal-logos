@@ -22,5 +22,5 @@
     "117bfae1-68c7-5891-a971-79e24325eb76",
     "a0786cf3-0248-58b6-ad97-12b00af85056"
   ],
-  "note": "Adjective of cause: the senses of the CAUSE disambiguations and world-relative causation, the Causes field of the Ontic profile (56bb5286), as in the cause entry, whose note gives the review of the added sense. sense review: 106 unchanged fields."
+  "note": "Adjective of cause: the senses of the CAUSE disambiguations and world-relative causation, the Causes field of the Ontic profile (56bb5286), as in the cause entry, whose note gives the review of the added sense, including the three fields (e5351fc0, 344e8b8f, 64695b08) whose only causal use is the negated 'causal capability' and which pass by inheritance only. sense review: 106 unchanged fields."
 }
