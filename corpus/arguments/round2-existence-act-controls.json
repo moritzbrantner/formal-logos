@@ -9,6 +9,7 @@
   ],
   "meaning": "Finite interpretations for the fourteen derivations of round 2: for each premise other than excluded middle, a hand-written Unit (or two-respect Bool) model, checked by decide without axioms, in which the other premises hold and the conclusion fails; and one joint model in which a thought occurs and its bearer exists, exercises intellect, opines, causes and is in act of esse, with every premise and conclusion of the batch holding. Satisfiability and omission only; no model is claimed to describe reality.",
   "definition_ids": [
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "a07c30f9-e0fc-5f16-b181-6f70d374de79",
     "41f956bd-5430-5c0d-801e-a661ffe28e05",
@@ -20,7 +21,8 @@
     "1c062aa6-0d5c-5b13-a8ae-90a5f2d2a690",
     "68eae678-8fd7-5c8f-bc98-0641b2ec5e82",
     "ce8ccc1a-4f9a-5904-a10c-548778d79b66",
-    "c0cbef1c-060a-54d4-bb49-8d59da40caf3"
+    "c0cbef1c-060a-54d4-bb49-8d59da40caf3",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
   "disambiguation_ids": [
     "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",

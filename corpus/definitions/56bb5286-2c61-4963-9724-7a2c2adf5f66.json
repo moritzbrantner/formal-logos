@@ -1,0 +1,31 @@
+{
+  "id": "56bb5286-2c61-4963-9724-7a2c2adf5f66",
+  "label": "World-relative causation: y causes x at world w (Ontic.Causes)",
+  "term": "world-relative causation (Ontic.Causes)",
+  "definition": "`Ontic.Causes w y x` says that at the world w the candidate y causes x. It is the second field of the `Ontic` profile (beb654a7), left uninterpreted until a model supplies it: nothing about warrant, order in a series, or act and potency follows from its name, and it is not assumed transitive, asymmetric, irreflexive or well-founded. It does not require that y or x exist at w (`ExistsAt`, f1457903); a policy such as `WholeCausersExist` (278c1d18) or a principle that states `ExistsAt` explicitly adds that. It is a different declaration from `CausesIn` (211a6432), `GivesAt` and the fields of `CausalityFrame`; identifying it with any of them needs an explicit bridge.",
+  "basis": "stipulative",
+  "note": "Sense-level definition of the `Causes` field of the `Ontic` profile (beb654a7), split off so that a record can link this relation without also linking world-relative existence (f1457903); precedent 0671e02a. beb654a7 stays the model definition. Sense POSSIBLE_UNIVERSAL_CAUSATION_ACTUAL_EXERCISE_1 of 06fc8d78 has this declaration and keeps beb654a7 as its definition record, because a registered sense is never given another definition record (decision 2026-11-29-01). Analyst formulation, attribution deferred.",
+  "lean_declaration": "TruthCore.German.Kant.CosmologicalInference.Ontic.Causes",
+  "definition_ids": [
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "06fc8d78-0723-5daa-9186-7a016125bb0b"
+  ],
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "Ontic.Causes w y x says that at the world w the candidate y causes x. A model supplies the relation; Lean fixes only its type World → Entity → Entity → Prop.",
+    "examples": [
+      "LocalCausalPrinciple: every candidate contingent at w has a distinct cause y with ExistsAt w y and Causes w y x.",
+      "The control `actual` of UniverseCauseScopeBoundary, where some c with ExistsAt w c stands in Causes to the spacetime whole."
+    ],
+    "exclusions": [
+      "CausesIn c x r (CAUSE_2, 211a6432) and GivesAt, which are separate declarations.",
+      "An admitted explanation in the PSR comparison arena (Arena.explains), which is a relation between facts."
+    ],
+    "open_obligations": [
+      "Which concrete relation (efficient causation, conservation, dependence) a model supplies, and its structural properties."
+    ]
+  }
+}

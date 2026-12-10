@@ -10,10 +10,12 @@
   ],
   "meaning": "Apply global part existence to the actual sum in the first case and the actual causal bearer in the second case, using the same order.",
   "definition_ids": [
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66",
     "84b1dc2c-48e6-5465-af21-48015fbf3cbe",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "a5dc3398-60e8-4748-8967-6169fcf94eaf",
-    "d7c8fc33-25df-4667-9e11-a9b2074a617e"
+    "d7c8fc33-25df-4667-9e11-a9b2074a617e",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
   "disambiguation_ids": [
     "6ded9b1f-94fc-5f81-8e71-24ce27962165",

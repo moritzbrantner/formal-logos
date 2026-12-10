@@ -20,7 +20,7 @@ results = "TruthCore.Results.Causality.EsseCausePriority"
 id = "A distinct esse CAUSE_2 of an actual concrete being at w is SIMPLY_PRIOR_1 to it"
 lean = "ActualEsseCausePriority"
 paraphrase = "At the selected world w, for any c and x, if c is distinct from x, x is concrete and exists at w, and c causes x's esse (CausesIn c x esse, the cause-of-perfection relation at esse), then c is simply prior to x. Scoped to actual concreta at one world and to the respect esse; nothing is said of self-causes, of respects other than esse, or of non-actual effects. Derived, not assumed, by composing STMT-ESSE-CAUSE-IS-ACTUAL-CONCRETE-GROUND with STMT-ACTUAL-GROUNDING-IS-SIMPLE-PRIORITY."
-definitions = ["DEF-CAUSE-OF-PERFECTION", "DEF-ESSE", "DEF-SIMPLE-PRIORITY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-CAUSE-OF-PERFECTION", "DEF-ESSE", "DEF-SIMPLE-PRIORITY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[statement]]
 id = "A distinct esse CAUSE_2 of a thing is SIMPLY_PRIOR_1 to it"
@@ -32,7 +32,7 @@ definitions = ["DEF-CAUSE-OF-PERFECTION", "DEF-ESSE", "DEF-SIMPLE-PRIORITY"]
 id = "Esse-cause priority controls: joint witness, bridge omissions and strictness"
 lean = "Control.Certificate"
 paraphrase = "Closed controls over Bool worlds, beings and respects (the reading world and esse are true). (1) Both priority bridges hold with an actual concretum false whose esse true causes, and true is simply prior to false. (2) Omitting the esse-cause-is-ground bridge: grounding-to-priority holds vacuously, an actual concretum has a distinct esse cause, and the scoped priority fails. (3) Omitting the grounding-to-priority bridge: the esse cause grounds its actual effect, nothing is simply prior, and the scoped priority fails. (4) The three antecedent-supplying statements (caused esse is had, act of esse suffices for existence at w, esse in re is concrete) and both priority bridges hold jointly for the relation causes, under which true causes the esse of false (the certified proposition does not itself state that instance). (5) Omitting caused-esse-is-had: nothing exists or is in act, the scoped priority and the other two scope statements hold, and the distinct-cause priority fails. (6) The distinct-cause version holds while efficient-cause priority on the same relation fails, for a self-cause of esse that is not prior to itself. Statements about these interpretations only."
-definitions = ["DEF-CAUSE-OF-PERFECTION", "DEF-ESSE", "DEF-SIMPLE-PRIORITY", "DEF-CONCRETE-ESSE-IN-RE", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ACT"]
+definitions = ["DEF-CAUSE-OF-PERFECTION", "DEF-ESSE", "DEF-SIMPLE-PRIORITY", "DEF-CONCRETE-ESSE-IN-RE", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ACT", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 # ---------------------------------------------------------------- arguments
 

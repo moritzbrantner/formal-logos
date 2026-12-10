@@ -5,25 +5,25 @@ results = "TruthCore.Results.Causality.NecessarySupportPathConnection"
 [[statement]]
 id = "Every concrete source of a NECESSARY_2 concretum has a nonempty actual grounding path"
 lean = "ConcreteSupportActualPaths"
-definitions = ["189efe37-3e78-45f9-83e7-bed94bbfd4b3", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b242943a-34cc-582d-8c38-c1203b9d2c91", "9146789d-5b36-572f-baa1-7eef28967793"]
+definitions = ["189efe37-3e78-45f9-83e7-bed94bbfd4b3", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b242943a-34cc-582d-8c38-c1203b9d2c91", "9146789d-5b36-572f-baa1-7eef28967793", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 paraphrase = "OPEN analyst all-source standing-ancestry commitment: any concrete source existing at any admitted world that supports a necessary concrete target there has a NONEMPTY actual guarded grounding path to that SAME target, through concrete intermediaries in the SAME Profile.grounds interpretation. Source necessity is not required. No population, transitivity of grounding or GOD_4 is supplied."
 
 [[statement]]
 id = "Every NECESSARY_2 concrete source of a NECESSARY_2 concretum has a nonempty actual grounding path"
 lean = "NecessarySupportActualPaths"
-definitions = ["e09302b5-83af-4c1c-b4c6-fad1c29804d8", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b242943a-34cc-582d-8c38-c1203b9d2c91", "9146789d-5b36-572f-baa1-7eef28967793"]
+definitions = ["e09302b5-83af-4c1c-b4c6-fad1c29804d8", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b242943a-34cc-582d-8c38-c1203b9d2c91", "9146789d-5b36-572f-baa1-7eef28967793", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 paraphrase = "OPEN weaker analyst standing-ancestry commitment: the same nonempty actual guarded path requirement only when the concrete source AND target are necessary from the selected world. Contingent off-world sources are unconstrained. No actual necessary-source supply is inferred."
 
 [[statement]]
 id = "Changing direct support preserves actual ancestry with a different underived root"
 lean = "Control.ShortcutControl"
-definitions = ["189efe37-3e78-45f9-83e7-bed94bbfd4b3", "e09302b5-83af-4c1c-b4c6-fad1c29804d8", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b242943a-34cc-582d-8c38-c1203b9d2c91", "9146789d-5b36-572f-baa1-7eef28967793"]
+definitions = ["189efe37-3e78-45f9-83e7-bed94bbfd4b3", "e09302b5-83af-4c1c-b4c6-fad1c29804d8", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b242943a-34cc-582d-8c38-c1203b9d2c91", "9146789d-5b36-572f-baa1-7eef28967793", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 paraphrase = "Explicit two-world, three-candidate interpretation: all are concrete and exist at both worlds; actual support t0\u2192t1\u2192t2, alternative support t0\u2192t2. Both path scopes, actual WF, both J1 scopes, coverage and union WF hold, but same-supporter direct presence fails. Necessary t2 is actually supported; a different actual necessary t0 has no existing supporter at any admitted world. Model assignment only."
 
 [[statement]]
 id = "Actual path source scopes and coverage separation controls"
 lean = "Control.ScopeControls"
-definitions = ["189efe37-3e78-45f9-83e7-bed94bbfd4b3", "e09302b5-83af-4c1c-b4c6-fad1c29804d8", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b242943a-34cc-582d-8c38-c1203b9d2c91", "9146789d-5b36-572f-baa1-7eef28967793"]
+definitions = ["189efe37-3e78-45f9-83e7-bed94bbfd4b3", "e09302b5-83af-4c1c-b4c6-fad1c29804d8", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b242943a-34cc-582d-8c38-c1203b9d2c91", "9146789d-5b36-572f-baa1-7eef28967793", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 paraphrase = "Reuse of two existing populated interpretations at the SAME grounding dictionary: offWorldContingent has necessary-source paths but lacks all-source paths, with J1 at the actual world, coverage, union WF and underived existence holding while full J1 fails; rootedPair has coverage, actual WF, full J1 and underived existence but no necessary-source path transport. No real-possibility or premise-falsity inference."
 
 [[argument]]

@@ -6,7 +6,7 @@ results = "TruthCore.Results.Explanation.AutonomousGroundConcrete"
 id = "Autonomous ground concrete nonexistential joint certificate"
 lean = "Certificate"
 paraphrase = "One fixed two-world, two-candidate interpretation simultaneously satisfies all five selected-target autonomous-ground inputs, NecessaryConcreteAt on the same Profile, and failure of IngredientAt. The admitted full ground is nonempty and contains only other (). A second concrete individual actually exists and is contingent, and every world is populated. Analyst finite satisfiability witness, not metaphysical possibility, essence explanation or real applicability."
-definitions = ["6a9ff802-ad29-5905-9373-9a23bd887f51", "1545bb1e-f00a-5574-a3a9-ac7718c6fafb", "6704e44d-bbf9-5943-96d5-2224a0008296", "e91c64b9-3975-5924-9e9b-7d3f49995e18", "e21a82a2-5129-554c-947e-597f22a567ab", "b46db868-0f46-5a62-87b7-b4c9fd555965", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "baddf770-36bf-542f-bb3c-2297342d5452"]
+definitions = ["6a9ff802-ad29-5905-9373-9a23bd887f51", "1545bb1e-f00a-5574-a3a9-ac7718c6fafb", "6704e44d-bbf9-5943-96d5-2224a0008296", "e91c64b9-3975-5924-9e9b-7d3f49995e18", "e21a82a2-5129-554c-947e-597f22a567ab", "b46db868-0f46-5a62-87b7-b4c9fd555965", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "baddf770-36bf-542f-bb3c-2297342d5452", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[argument]]
 id = "Full autonomous modal ground without an existential ingredient, checked"

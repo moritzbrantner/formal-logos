@@ -20,7 +20,7 @@ id = "Every actual root gives being at w to each existing being it grounds"
 label = "Every actual root gives being at w to each being it grounds that exists at w"
 lean = "ActualRootsGiveGroundedHere"
 paraphrase = "OPEN bridge (b1), analyst formulation, unattributed: every actual root n of the selected grounding relation G at w gives being (GivesTo) at w to each being x that n grounds at w and that exists at w. The local G-to-giving bridge at the root (rigor contract 5 of #1926; #1626): grounding by the root read as productive dependence for being (the sustaining cause-of-being sense of 88a8fba7). Restricted to roots and to w, the weakest form arguments N2 and N3 use. Classical theism (conservation) and Avicenna's emanation both accept it; it fails if G is read as non-productive dependence (a singleton on its member)."
-definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]
@@ -28,7 +28,7 @@ id = "Every actual root gives each NECESSARY_2 being it grounds being wherever t
 label = "Every actual root gives each NECESSARY_2 being it grounds being at accessible worlds where it exists"
 lean = "ActualRootsGiveNecessaryGroundedWherever"
 paraphrase = "OPEN bridge (b2), analyst formulation, unattributed: every actual root n of the selected grounding relation G at w gives being (GivesTo) to each NECESSARY_2 being x that n grounds at w, at every world accessible from w where n exists. Rigidity of the root's giving to a necessary grounded being, the weakest form argument N1 uses: only at roots, only for necessary grounded beings, only at worlds where the root exists. It holds only vacuously for the classical theist, who posits no necessary grounded being; only the necessary-through-another rival accepts it in substance (the emanationist First gives the first intelligence being in every world). It says nothing about contingent grounded beings, so a contingent being sustained elsewhere by another source is no counterexample."
-definitions = ["38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["83264cf5-01fe-52fc-9a00-eeb024f6496e", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]
@@ -36,14 +36,14 @@ id = "fbd0a6d3-5ca6-4f17-8651-ed0d6989c747"
 label = "Each actual root withholds (WITHHOLD_2) giving each grounded actual concretum at an accessible world"
 lean = "ActualRootsWithholdEachGrounded"
 paraphrase = "OPEN premise (a), analyst formulation, unattributed: for every actual root n of the selected grounding relation G at w and every actual concretum x that n grounds at w, there is a world accessible from w where n exists and does not give x being. #1897's two-way profile extended from the actual contingents to every being the root grounds, including any putatively NECESSARY_2 one; close to the theist-internal free-creation premise. Under (b2), factive giving, a common root, necessary roots and excluded middle it is equivalent to NAR (43651417): the same commitment in the giving register, not additional evidence. 'Withholds' is WITHHOLD_2, accessible per-effect non-giving with the root present (actualRootsWithholdEachGrounded_iff); no choice, control or agency is part of it. The choice-cell premises 0dd78706 and 46a468b2 re-present it in the STIT register when the branching frame and map are unconstrained and there is at most one actual root (cellsRepresentationIff, #2103)."
-definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL", "0772c968-5bd0-412f-ab83-cfc4f6bcc9c8"]
+definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "62dfa893-b633-4513-9790-8f9a0a3087e0", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL", "0772c968-5bd0-412f-ab83-cfc4f6bcc9c8", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "419a65c2-f095-44c9-8459-06e72c77fbcd"]
 
 [[statement]]
 id = "d164f730-95b4-4297-8978-9e5586f0b2ef"
 lean = "ActualRootsNecessary"
 paraphrase = "OPEN (analyst formulation, unattributed): every actual root of the selected grounding relation G at w exists at every world accessible from w (NECESSARY_2, NecessaryAt). Universal over actual roots; with a common root, the necessity of that one root. Its warrant is that of the necessary-root routes; not assessed in this batch."
-definitions = ["38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["83264cf5-01fe-52fc-9a00-eeb024f6496e", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]

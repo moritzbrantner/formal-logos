@@ -12,12 +12,14 @@
   "meaning": "For each off-world existing concrete source of a necessary concrete target, full J1 makes that SAME source necessary, so the necessary-source path property applies. This maps the two path scopes under an explicit additional assumption; it does not supply J1 or a source witness.",
   "definition_ids": [
     "189efe37-3e78-45f9-83e7-bed94bbfd4b3",
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66",
     "9146789d-5b36-572f-baa1-7eef28967793",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "47033c70-0aca-565d-9473-8399577fea54",
     "b242943a-34cc-582d-8c38-c1203b9d2c91",
-    "e09302b5-83af-4c1c-b4c6-fad1c29804d8"
+    "e09302b5-83af-4c1c-b4c6-fad1c29804d8",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
   "disambiguation_ids": [
     "6f1d1395-7c1d-5bd5-a45d-03380857aed6",

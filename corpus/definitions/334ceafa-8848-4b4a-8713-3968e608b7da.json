@@ -7,7 +7,8 @@
   "lean_declaration": "TruthCore.Epistemology.InitialHistoryAuthenticity.EssentialOrigin",
   "definition_ids": [
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
-    "dd7b91ea-5284-4558-bac5-7a0759843b0c"
+    "dd7b91ea-5284-4558-bac5-7a0759843b0c",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
   "note": "Analyst conditional for the #1904 essential-history question, with attribution deferred. Equality fixes the SAME bearer; the existence antecedents do not assert that it exists in every alternative. Epistemic identification is a separate strong bridge, not supplied by essential origin. A genuine fossil and an observationally matching replica illustrate the distinction only conditionally on the reality of their differing origins and possibility; the theorem establishes neither. The finite control retains both Boolean bearers in every history and at every supplied time, assigns each a rigid origin marker, and changes which is the designated record bearer while preserving the visible bit. Empty ordinary causation and primitive marker assignment are explicit structural limitations. Applicability to actual historical origin, numerical identity and observable identification remains OPEN. See docs/notes/fixed-initial-history-535.md#initial-conditions-and-authentic-historical-evidence-2026-11-24."
 }

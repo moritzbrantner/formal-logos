@@ -18,7 +18,7 @@ definitions = ["dcbd9590-2c87-5550-a69c-b4af6e272fa4"]
 id = "Subjects with available epistemic reasons are represented as present at the selected world"
 lean = "ReasonBearerPresentAt"
 paraphrase = "OPEN same-standpoint application. For each subject with an epistemic reason for a content, the ontic representative of that subject exists in re at the selected world. An evaluation of reasons for hypothetical subjects need not describe who exists here."
-definitions = ["dcbd9590-2c87-5550-a69c-b4af6e272fa4", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["dcbd9590-2c87-5550-a69c-b4af6e272fa4", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[argument]]
 id = "Thin epistemic reasons from warranted acceptance and surviving evidential support"

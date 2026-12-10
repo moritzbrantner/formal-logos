@@ -19,7 +19,7 @@ id = "e8724436-0c5a-4685-be68-0c99b520b622"
 label = "Restated-premise controls: three equivalences by Iff.rfl"
 lean = "RestatedPremisesControls"
 paraphrase = "Closed controls. (1) For all parameters, ParticipatedHasOtherCause (2b25a78c, q.44 a.1 ad 1) and ParticipatedEsseHasDistinctCause (732302a1, q.44 a.1 co.) are the same proposition (Iff.rfl). (2) For every idea frame I, MeditatorThinks I (22954087) is SelectedBearsOccurringThought (b0fd6cc1) at I's occurrence, bearing and meditator fields (Iff.rfl). (3) For every causality frame F, concreteness predicate, grounding relation and world w, SomeContingentConcreteAt F concrete w (c76b6e2c) is SomeActualContingentAt (c94b5446) on the ground profile of F with the same concreteness predicate (Iff.rfl). Only these conjuncts are certified; each is a comparison of encodings and asserts none of the compared premises."
-definitions = ["DEF-KANT-ONTOLOGICAL-MODEL", "DEF-KANT-MODAL-CONTINGENCY", "DEF-THOUGHT-OCCURRENCE", "DEF-THOUGHT-BEARER", "14d30c53-51c2-502d-b009-247dac0421e0", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "211a6432-8b8f-53ed-85e3-75173bb15b24"]
+definitions = ["DEF-KANT-ONTOLOGICAL-MODEL", "DEF-KANT-MODAL-CONTINGENCY", "DEF-THOUGHT-OCCURRENCE", "DEF-THOUGHT-BEARER", "14d30c53-51c2-502d-b009-247dac0421e0", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "211a6432-8b8f-53ed-85e3-75173bb15b24", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-KANT-CONTINGENCY"]
 
 [[argument]]

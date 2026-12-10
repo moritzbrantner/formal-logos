@@ -43,7 +43,7 @@ note = "The sole-premise transportWeakens argument certifies the direction. No w
 id = "Truthful same-source assertions reach records through explicit production and transport"
 lean = "SourceGuarantee"
 paraphrase = "For every shared History, channel, intentions, history-indexed individuated Attitudes and Semantics, fixed source g, admitted class, observation map, positive-record selection and content domain: if g has the existing GOD_4 and classical-attribute classifications, its assertions are true at each admitted history, selected plans genuinely assert the same content, all its selected causal tokens effectively encode plans in the domain, every positive observation is received from a token caused by that same existing source, and RECORD_TRANSPORT_2 preserves true content, then all selected admitted records have true decoded content. This is a conditional channel assembly. Source truth at one actual history alone is not the uniformly quantified premise; no actual channel, source classification or epistemic identification is supplied."
-definitions = ["91414c1b-813a-4b1d-bab5-715394ccd0bc", "dd7b91ea-5284-4558-bac5-7a0759843b0c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b31ee595-dc6e-47a4-88a9-1910a0092199", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "9fcefb90-0cc3-4c0a-b964-cbf3585bc9c9", "fa09d1dc-e38e-42ec-ac95-c510e8a87716", "16daa03a-e1d0-4e07-89ad-3ac67db8c66c"]
+definitions = ["91414c1b-813a-4b1d-bab5-715394ccd0bc", "dd7b91ea-5284-4558-bac5-7a0759843b0c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b31ee595-dc6e-47a4-88a9-1910a0092199", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "9fcefb90-0cc3-4c0a-b964-cbf3585bc9c9", "fa09d1dc-e38e-42ec-ac95-c510e8a87716", "16daa03a-e1d0-4e07-89ad-3ac67db8c66c", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 
 [[argument]]
 id = "Source veracity with causal coverage realization and transport guarantees decoded truth"
@@ -59,7 +59,7 @@ meaning = "Conditional assembly of the existing ContentAssertionTruth target wit
 id = "Actual target-copying production and exact transport guarantee exact-value records"
 lean = "CopyGuarantee"
 paraphrase = "For any shared History, channel, source, admitted class, observation map, positive-record selection, independently supplied target value and message domain: if every source-caused token encodes that target, admitted target values lie in the domain, RECORD_TRANSPORT_1 recovers domain messages and selected records actually come from that same existing source, each selected decoded record equals its target. No intention, assent, assertion or God classification is a premise. No absence of mind, actual historical access or epistemic warrant follows from the schema."
-definitions = ["91414c1b-813a-4b1d-bab5-715394ccd0bc", "dd7b91ea-5284-4558-bac5-7a0759843b0c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "4abacd6f-e9f3-4790-b4d9-8e8368c95fdd", "e37c56c6-ac07-40d9-93df-6688593784e9"]
+definitions = ["91414c1b-813a-4b1d-bab5-715394ccd0bc", "dd7b91ea-5284-4558-bac5-7a0759843b0c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "4abacd6f-e9f3-4790-b4d9-8e8368c95fdd", "e37c56c6-ac07-40d9-93df-6688593784e9", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 
 [[argument]]
 id = "Actual copying and complete record provenance yield exact target recovery"
@@ -74,7 +74,7 @@ meaning = "A nonmental sufficient process bundle with the same causal coverage a
 id = "An informed truthful source has actual sound varying records on a populated channel"
 lean = "Control.PositiveControl"
 paraphrase = "The explicit tagged-Boolean control has one fixed source, necessarily present in its universal frame, and an actual caused record token in each of two histories. The source genuinely asserts, is sincere, fully accurate and complete on represented contents, never asserts a counter-belief, and has true assertions. Assertoric plans, realization, same-source record coverage and RECORD_TRANSPORT_1 all hold; decoded records are true and the two observations differ. Primitive GOD_4/attribute classifications are only skeleton labels, not a model of all classical perfections or divine cognition."
-definitions = ["91414c1b-813a-4b1d-bab5-715394ccd0bc", "dd7b91ea-5284-4558-bac5-7a0759843b0c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b31ee595-dc6e-47a4-88a9-1910a0092199", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "9fcefb90-0cc3-4c0a-b964-cbf3585bc9c9", "fa09d1dc-e38e-42ec-ac95-c510e8a87716", "e37c56c6-ac07-40d9-93df-6688593784e9"]
+definitions = ["91414c1b-813a-4b1d-bab5-715394ccd0bc", "dd7b91ea-5284-4558-bac5-7a0759843b0c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b31ee595-dc6e-47a4-88a9-1910a0092199", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "9fcefb90-0cc3-4c0a-b964-cbf3585bc9c9", "fa09d1dc-e38e-42ec-ac95-c510e8a87716", "e37c56c6-ac07-40d9-93df-6688593784e9", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 
 [[argument]]
 id = "Populated truthful-production positive control"
@@ -89,7 +89,7 @@ meaning = "Restores the full source-to-record bundle without empty source popula
 id = "Source truth survives while four distinct record application conditions fail"
 lean = "Control.OmissionControls"
 paraphrase = "Four explicit same-carrier controls retain the informed genuinely asserting truthful source. First, planned false signs are effectively produced and transmitted but the plans are not assertions. Second, true assertoric plans fail to describe the actually caused false tokens. Third, true coded tokens are actually received through a corrupting channel that violates RECORD_TRANSPORT_2. Fourth, a correctly decoded false token comes from another source while the proposed truthful source still causes its correct token. Each corresponding record family is unsound; the other displayed bundle conditions hold. These are omissions in the selected structural interpretation, not evidence that a perfect source actually deceives or that global fabrication is metaphysically possible."
-definitions = ["91414c1b-813a-4b1d-bab5-715394ccd0bc", "dd7b91ea-5284-4558-bac5-7a0759843b0c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b31ee595-dc6e-47a4-88a9-1910a0092199", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "9fcefb90-0cc3-4c0a-b964-cbf3585bc9c9", "fa09d1dc-e38e-42ec-ac95-c510e8a87716", "16daa03a-e1d0-4e07-89ad-3ac67db8c66c"]
+definitions = ["91414c1b-813a-4b1d-bab5-715394ccd0bc", "dd7b91ea-5284-4558-bac5-7a0759843b0c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b31ee595-dc6e-47a4-88a9-1910a0092199", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "9fcefb90-0cc3-4c0a-b964-cbf3585bc9c9", "fa09d1dc-e38e-42ec-ac95-c510e8a87716", "16daa03a-e1d0-4e07-89ad-3ac67db8c66c", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 
 [[argument]]
 id = "8930d16c-12f7-4b44-9003-ff503e72ddf5"
@@ -105,7 +105,7 @@ meaning = "Tests the source-to-record inference beyond sincerity and accurate co
 id = "Truth-preserving retagging changes content identity while records stay true"
 lean = "Control.SemanticTransportControl"
 paraphrase = "On the same tagged-Boolean semantics and actual source tokens, the retagging channel satisfies RECORD_TRANSPORT_2 but fails RECORD_TRANSPORT_1. Every original content differs from its retagged content while their truth at that history agrees; causal record coverage and true decoded records persist. The tag is a structural content-identity surrogate, not a complete account of psychological content."
-definitions = ["91414c1b-813a-4b1d-bab5-715394ccd0bc", "dd7b91ea-5284-4558-bac5-7a0759843b0c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "e37c56c6-ac07-40d9-93df-6688593784e9", "16daa03a-e1d0-4e07-89ad-3ac67db8c66c", "9fcefb90-0cc3-4c0a-b964-cbf3585bc9c9"]
+definitions = ["91414c1b-813a-4b1d-bab5-715394ccd0bc", "dd7b91ea-5284-4558-bac5-7a0759843b0c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "e37c56c6-ac07-40d9-93df-6688593784e9", "16daa03a-e1d0-4e07-89ad-3ac67db8c66c", "9fcefb90-0cc3-4c0a-b964-cbf3585bc9c9", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[argument]]
 id = "Semantic preservation is strictly weaker than identical decoded content"
@@ -121,7 +121,7 @@ meaning = "Explicit failure of the converse of transportWeakens, retaining actua
 id = "The same necessary source and copying channel work without represented plans or attitudes"
 lean = "Control.NonmentalControl"
 paraphrase = "On the same populated two-history causal model, the same fixed source is necessarily present and actually causes its target-coded token in each history. All represented plans, assertions and assents are absent in the separate no-mental profile; actual copying, same-source coverage, RECORD_TRANSPORT_1 and exact target recovery hold, and the decoded historical-bit contents are true. This is functional parity for the specified predicates, not a proof of complete mindlessness, a defended necessary impersonal ontology or a source's actual existence."
-definitions = ["91414c1b-813a-4b1d-bab5-715394ccd0bc", "dd7b91ea-5284-4558-bac5-7a0759843b0c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b31ee595-dc6e-47a4-88a9-1910a0092199", "4abacd6f-e9f3-4790-b4d9-8e8368c95fdd", "e37c56c6-ac07-40d9-93df-6688593784e9", "9fcefb90-0cc3-4c0a-b964-cbf3585bc9c9", "fa09d1dc-e38e-42ec-ac95-c510e8a87716"]
+definitions = ["91414c1b-813a-4b1d-bab5-715394ccd0bc", "dd7b91ea-5284-4558-bac5-7a0759843b0c", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "b31ee595-dc6e-47a4-88a9-1910a0092199", "4abacd6f-e9f3-4790-b4d9-8e8368c95fdd", "e37c56c6-ac07-40d9-93df-6688593784e9", "9fcefb90-0cc3-4c0a-b964-cbf3585bc9c9", "fa09d1dc-e38e-42ec-ac95-c510e8a87716", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 
 [[argument]]
 id = "The unchanged causal copying mechanism admits an attitude-free control"

@@ -19,21 +19,21 @@ paraphrase = "OPEN analyst formulation. At w, if the selected holder g has power
 [[statement]]
 id = "Initiator presence holds for the MIRROR_2 description class"
 lean = "CPTDescriptionInitiatorPresentAt"
-definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "8c444e0c-5094-4fb6-9036-8899423a8901", "7147bcb5-56be-414e-8079-46db23329fd9", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "8c444e0c-5094-4fb6-9036-8899423a8901", "7147bcb5-56be-414e-8079-46db23329fd9", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["e5417243-d6f3-4776-9694-40d85bb34ff4", "dec35f6f-156a-489e-a542-7681a8ab2530"]
 paraphrase = "OPEN analyst formulation. Applied to the CPT-image description, existing InitiatorPresentFor says that any holder who has power for that description class at w exists at some accessible world with that description."
 
 [[statement]]
 id = "The accessible MIRROR_2 description class excludes an actual concrete bearer"
 lean = "CPTDescriptionExcludesActualBearerAt"
-definitions = ["8c444e0c-5094-4fb6-9036-8899423a8901", "7147bcb5-56be-414e-8079-46db23329fd9", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87"]
+definitions = ["8c444e0c-5094-4fb6-9036-8899423a8901", "7147bcb5-56be-414e-8079-46db23329fd9", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["dec35f6f-156a-489e-a542-7681a8ab2530"]
 paraphrase = "OPEN analyst formulation. Some concrete bearer exists at w and is absent at every world accessible from w that shares the CPT image's description. The bearer is fixed across all such worlds. This may hold vacuously until the class has an accessible realization. Absence at the named image, even if independently defended, does not imply the class exclusion."
 
 [[statement]]
 id = "Matched MIRROR_2 description controls for world and bearer contingency"
 lean = "Control.CPTDescriptionBoundary"
-definitions = ["8c444e0c-5094-4fb6-9036-8899423a8901", "7147bcb5-56be-414e-8079-46db23329fd9", "bf7eddca-8291-4744-8470-379babcd7781", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "f9a77a01-4dcf-5a1d-9bf7-a45a466ce504"]
+definitions = ["8c444e0c-5094-4fb6-9036-8899423a8901", "7147bcb5-56be-414e-8079-46db23329fd9", "bf7eddca-8291-4744-8470-379babcd7781", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "f9a77a01-4dcf-5a1d-9bf7-a45a466ce504", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["e5417243-d6f3-4776-9694-40d85bb34ff4", "dec35f6f-156a-489e-a542-7681a8ab2530"]
 paraphrase = "Both assignments have the same selected actual world, CPT map, differing descriptions, access, power table, initiator presence, reversal and local chirality. Both exhibit noncollapse with the exact image inaccessible. In the first assignment there is neither class exclusion nor any actual concrete contingent bearer. In the second assignment the bearer absent at the exact image is absent also at the accessible representative, so the class exclusion and concrete contingency hold. These are formal assignments, with no assertion of metaphysical admissibility."
 

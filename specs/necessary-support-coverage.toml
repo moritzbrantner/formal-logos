@@ -14,7 +14,7 @@ results = "TruthCore.Results.Causality.NecessarySupportCoverage"
 id = "A NECESSARY_2 concretum supported anywhere is supported by an actual concretum"
 lean = "NecessarySupportActuallyCovered"
 paraphrase = "Open premise, analyst formulation, unattributed: for every admitted world v and concrete candidates a and b, if b exists at every world accessible from w, a exists at v and a stands to b in the selected relation at v, then some concrete candidate existing at w stands to b in the selected relation at w. The supporter at w may differ from the one at v and need not be necessary; no support edge need persist between worlds. v ranges over every carrier world, including worlds inaccessible from w, so this is not the modal claim that whatever is possibly supported is actually supported; the target b need not exist at v."
-definitions = ["Actual coverage of support of a necessary concretum", "DEF-CONCRETE-SUPPORT-RESTRICTION", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["Actual coverage of support of a necessary concretum", "DEF-CONCRETE-SUPPORT-RESTRICTION", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-EXISTENCE-ESSE-SUPPORT", "DISAMB-NECESSARY-EXISTENCE-VS-UNDERIVED"]
 
 [[statement]]

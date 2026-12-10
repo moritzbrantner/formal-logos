@@ -6,7 +6,7 @@ results = "TruthCore.Results.Causality.SurveySourceEndpointControls"
 id = "A2 actual source endpoint obstruction"
 lean = "TruthCore.Causality.SurveySourceEndpointControls.EndpointObstruction"
 paraphrase = "A one-world one-individual interpretation jointly satisfies the four nonlogical inputs of the existing possible causal source necessity argument and has the same actual necessary graph source, while no outgoing actual causal edge exists and its supplied Profile has no necessary concrete individual because that Profile's concrete predicate is empty. Concreteness is a separate Profile field unconstrained by Ontic, so the necessary-concrete clause fails for any empty concrete predicate whatever the A2 inputs. This is an exact endpoint obstruction, not a source capability definition or a metaphysical possibility claim."
-definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
+definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 disambiguations = ["7507d645-874d-5434-add8-2f49c2801d36"]
 
 [[argument]]

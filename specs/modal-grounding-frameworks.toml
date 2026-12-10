@@ -18,21 +18,21 @@ results = "TruthCore.Results.Modal.ModalGrounding"
 id = "Every being foundational at w exists at every world accessible from w"
 lean = "FoundationalBeingsNecessaryAt"
 paraphrase = "Verdict 'necessary' at the foundational case, analyst formulation: every being that is foundational at w (exists at w; represented esse equal to represented essence; not composed of matter and form; esse received in no principle; first in SIMPLY_PRIOR_1; no CAUSE_2 of its esse; incorruptible simply, that is, no in-subject potency to non-being; under no being's POWER_OVER_ESSE_1) exists at every world accessible from w (NECESSARY_2 de re, relative to the frame's accessibility). A universal conditional: it does not assert that any being is foundational."
-definitions = ["7fcf846e-d0ef-400e-89c0-7c82b94edde7", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-ESSE-RECEIVED-IN", "DEF-SIMPLE-PRIORITY", "DEF-CAUSE-OF-PERFECTION"]
+definitions = ["7fcf846e-d0ef-400e-89c0-7c82b94edde7", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-ESSE-RECEIVED-IN", "DEF-SIMPLE-PRIORITY", "DEF-CAUSE-OF-PERFECTION", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-ESSE-RECEPTION", "DISAMB-CAUSE", "DISAMB-PRIORITY-SIMPLE-OR-IN-TIME"]
 
 [[statement]]
 id = "Every being foundational at w is CONTINGENCY_1 at w"
 lean = "FoundationalBeingsContingentAt"
 paraphrase = "Verdict 'possibly absent' at the foundational case, analyst formulation: every being foundational at w (as in the necessity verdict's profile) exists at w and is absent at some world accessible from w (MODAL_CONTINGENCY_1). With some foundational being it contradicts the necessity verdict."
-definitions = ["7fcf846e-d0ef-400e-89c0-7c82b94edde7", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-ESSE-RECEIVED-IN", "DEF-SIMPLE-PRIORITY", "DEF-CAUSE-OF-PERFECTION"]
+definitions = ["7fcf846e-d0ef-400e-89c0-7c82b94edde7", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-ESSE-RECEIVED-IN", "DEF-SIMPLE-PRIORITY", "DEF-CAUSE-OF-PERFECTION", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-KANT-CONTINGENCY", "DISAMB-ESSE-RECEPTION", "DISAMB-CAUSE", "DISAMB-PRIORITY-SIMPLE-OR-IN-TIME"]
 
 [[statement]]
 id = "Some concrete being is foundational at w"
 lean = "SomeConcreteFoundationalAt"
 paraphrase = "OPEN, analyst formulation: some concrete candidate is foundational at w: it exists at w, its represented esse equals its represented essence, it has no matter and form, its esse is received in no principle, it is first in SIMPLY_PRIOR_1, nothing is a CAUSE_2 of its esse, it is incorruptible simply and no being has POWER_OVER_ESSE_1 over it. Non-modal: it says nothing about the being at other worlds. Admissible on both classical theism and the brute-first rival (controls: theist; bruteFoundational, a contingent such being); the models show admissibility only; a pure Humean who rejects simplicity or act need not accept it."
-definitions = ["7fcf846e-d0ef-400e-89c0-7c82b94edde7", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-ESSE-RECEIVED-IN", "DEF-SIMPLE-PRIORITY", "DEF-CAUSE-OF-PERFECTION"]
+definitions = ["7fcf846e-d0ef-400e-89c0-7c82b94edde7", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-ESSE-RECEIVED-IN", "DEF-SIMPLE-PRIORITY", "DEF-CAUSE-OF-PERFECTION", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-ESSE-RECEPTION", "DISAMB-CAUSE", "DISAMB-PRIORITY-SIMPLE-OR-IN-TIME"]
 
 [[statement]]
@@ -45,20 +45,20 @@ definitions = ["7cf63236-9c12-41bc-bf20-6fbce7a121db", "DEF-KANT-ONTOLOGICAL-MOD
 id = "Whatever has represented esse equal to its essence has its own existence in its nature"
 lean = "EsseEssenceIsEssentialExistence"
 paraphrase = "OPEN (unconditional essentialism's reading of esse = essence), analyst formulation: for every being x whose represented esse equals its represented essence (the q.3 a.4 essenceOf/esseOf maps), it lies in the nature of x (Essential) that x exists, unconditionally: the proposition true exactly at the points where x exists. The bridge from the essence-esse identity to an essential truth; existence-conditional essentialism rejects it for any such being whose absence is representable (controls, law 3)."
-definitions = ["7cf63236-9c12-41bc-bf20-6fbce7a121db", "DEF-ESSE", "183b48d2-1753-583d-aef9-4199cff86231", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["7cf63236-9c12-41bc-bf20-6fbce7a121db", "DEF-ESSE", "183b48d2-1753-583d-aef9-4199cff86231", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-ESSENCE"]
 
 [[statement]]
 id = "Every essential truth about a being holds at every point where it is absent"
 lean = "ExistenceConditionalEssences"
 paraphrase = "OPEN (existence-conditional essentialism, Fine/Lowe reading; analyst formulation): for every being x and world-proposition phi, if it lies in the nature of x that phi, then phi holds at every point of the frame's world type at which x does not exist: x's essential truths have the form 'if x exists, ...'."
-definitions = ["7cf63236-9c12-41bc-bf20-6fbce7a121db", "54bdb2f0-aa66-489f-ae06-174dd668d424", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["7cf63236-9c12-41bc-bf20-6fbce7a121db", "54bdb2f0-aa66-489f-ae06-174dd668d424", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[statement]]
 id = "A being at w whose existence no essential truth entails is absent at some accessible world"
 lean = "EssentialExclusionAccount"
 paraphrase = "OPEN (essentialist account of possibility of absence, the non-power ground of de re possibility, ACT-06; analyst formulation): every being x existing at w such that no essential truth of any being entails x's existence (holds only at points where x exists) is absent at some world accessible from w. Possibility of absence is the absence of an essential exclusion."
-definitions = ["7cf63236-9c12-41bc-bf20-6fbce7a121db", "54bdb2f0-aa66-489f-ae06-174dd668d424", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["7cf63236-9c12-41bc-bf20-6fbce7a121db", "54bdb2f0-aa66-489f-ae06-174dd668d424", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[statement]]
 id = "No other being's essential truth entails the existence of a being foundational at w"
@@ -71,7 +71,7 @@ disambiguations = ["DISAMB-ESSE-RECEPTION", "DISAMB-CAUSE", "DISAMB-PRIORITY-SIM
 id = "Some point of the world type lacks each being foundational at w"
 lean = "FoundationalAbsenceRepresentable"
 paraphrase = "OPEN, analyst formulation: for every being foundational at w some point of the frame's world type (accessible or not) lacks it: its absence is representable in the logical space. Says nothing about accessibility, so it does not by itself make the being contingent."
-definitions = ["7fcf846e-d0ef-400e-89c0-7c82b94edde7", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-ESSE-RECEIVED-IN", "DEF-SIMPLE-PRIORITY", "DEF-CAUSE-OF-PERFECTION"]
+definitions = ["7fcf846e-d0ef-400e-89c0-7c82b94edde7", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-ESSE-RECEIVED-IN", "DEF-SIMPLE-PRIORITY", "DEF-CAUSE-OF-PERFECTION", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-ESSE-RECEPTION", "DISAMB-CAUSE", "DISAMB-PRIORITY-SIMPLE-OR-IN-TIME"]
 
 [[statement]]
@@ -79,14 +79,14 @@ id = "94393b5b-8950-4a52-aef1-50cd09232e64"
 label = "If the absence of every contingent concretum is possible but not actual, a being has a power for it"
 lean = "GlobalAbsenceGrounded"
 paraphrase = "OPEN (P1, Aristotelian grounding of the global possibility; analyst variant, attribution deferred): if some world accessible from w has no contingent concrete being and w itself has one, then some being existing at w has, at w, a power whose exercise would initiate a causal chain issuing in there being no contingent concrete being (PowerFor). An instance of Aristotelian modality (a non-actual possibility is grounded in an actual being's power) for one global proposition only; it is not PGP and does not mention any individual's absence. Pruss's own argument grounds the weaker possibility that every actual contingent is absent (specs/modal-grounding-actual-absence.toml)."
-definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "6ecf24d5-5001-4571-937c-2632ac8c2c66", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "6ecf24d5-5001-4571-937c-2632ac8c2c66", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-KANT-CONTINGENCY"]
 
 [[statement]]
 id = "A power for there being no contingent concretum issues in a world where its holder exists"
 lean = "GlobalAbsenceInitiatorPresent"
 paraphrase = "OPEN (P2, initiator presence; analyst reconstruction): whatever has at w a power for there being no contingent concrete being can exercise it so that, at some world accessible from w, there is no contingent concrete being and the holder exists there. With the frame's tenseless world-relative existence, the initiator of a chain exists in the world of that chain. Close to the premise of Pruss's sketch that x cannot start any chain of causes that can lead to actuality's not including x (navigation only, not attributed), with two differences: his principle is universal over chains while this is existential and builds in that the power's outcome is an accessible world; and his direction is mirrored (his holder is in the non-actual world, with a power for the actual world's being actual, and he uses S5 for that world to reach the actual one). Under a tensed reading (absence at the end of a history) a self-annihilating holder falsifies it (controls, Pruss omission 2)."
-definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "6ecf24d5-5001-4571-937c-2632ac8c2c66", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "6ecf24d5-5001-4571-937c-2632ac8c2c66", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-KANT-CONTINGENCY"]
 
 [[statement]]
@@ -101,28 +101,28 @@ id = "0dc833c1-3b2f-4769-a09e-531f0da12455"
 label = "Possibly no concrete being is CONTINGENCY_1 (global variant, stronger than Pruss's premise)"
 lean = "PossiblyNoContingentConcrete"
 paraphrase = "OPEN (P4, the global possibility premise; a stronger analyst variant that Pruss declines, attribution deferred): some world v accessible from w has no concrete being that is contingent at v (exists at v and is absent at a world accessible from v). With tenseless world-relative existence: possibly no contingent concretum ever exists. Pruss (navigation only) calls this possibility controversial and uses instead the possibility that the actual contingents are absent, others perhaps in their stead (statement in specs/modal-grounding-actual-absence.toml); with Euclidean access this premise implies his, not conversely. The subtraction conclusion (possibly no concrete being) implies it (controls, law 8); the theist accepts it (theist model); a Lowe-style view on which some contingent being necessarily exists, if that being is concrete, denies it. It does not follow from the contingency of each actual concretum (actual-absence controls, Van Cleve model)."
-definitions = ["6ecf24d5-5001-4571-937c-2632ac8c2c66", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["6ecf24d5-5001-4571-937c-2632ac8c2c66", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-KANT-CONTINGENCY"]
 
 [[statement]]
 id = "Some concrete being is CONTINGENCY_1 at w"
 lean = "SomeContingentConcreteAt"
 paraphrase = "OPEN (P5; analyst reconstruction): some concrete candidate exists at w and is absent at some world accessible from w (MODAL_CONTINGENCY_1). Accepted by the theist and by the rivals considered here."
-definitions = ["1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-KANT-CONTINGENCY"]
 
 [[statement]]
 id = "Some necessary concrete being at w has a power for there being no contingent concretum"
 lean = "NecessaryConcreteGlobalAbsencePowerAt"
 paraphrase = "Conclusion of the Pruss reconstruction: some concrete candidate exists at w, exists at every world accessible from w (NECESSARY_2 de re) and has at w a power for there being no contingent concrete being. It asserts no uniqueness, simplicity, firstness, intellect or God, and nothing about the power's exercise."
-definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "6ecf24d5-5001-4571-937c-2632ac8c2c66", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "6ecf24d5-5001-4571-937c-2632ac8c2c66", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-KANT-CONTINGENCY"]
 
 [[statement]]
 id = "Modal grounding frameworks at the foundational case: laws, framework models and omission models"
 lean = "Model.Controls"
 paraphrase = "Premise-free laws and finite models (structural surrogates, not metaphysical possibility). Laws: (1) correlation with an uncaused esse and simple incorruptibility excludes any power over a being's esse; (2) PGP with unrestricted recombination and companions excludes any concrete foundational being; (3) existence-conditional essences exclude unconditional essentialism's reading of esse = essence for a being with esse = essence whose absence is representable; (4) under existence-conditional essences no essential truth of x entails x's existence once x's absence is representable; (5) Pruss's grounding P1 and possibility P4 with Euclidean access and a transfer bridge (a power for the global possibility is a power over the esse of each concretum it excludes) put every concrete contingent being under some power over its esse; (6) with excluded middle this makes every concrete foundational being necessary; (7) Aristotelian grounding of 'nothing concrete', initiator presence and concrete holders exclude the subtraction conclusion wherever something concrete exists; (8) the subtraction conclusion gives the global possibility premise P4 (a stronger analyst variant, not Pruss's own premise); (9) on a Euclidean frame the unrestricted conceivability bridge of #248 cannot take both a conceived necessary existence and a conceived absence of one being; (10) unreceivedness, firstness, correlation, passive-to-receptive, no self-esse-cause and B3 make the first unmoved mover incorruptible simply and under no power over its esse, and with PGP and excluded middle necessary if it exists at w; (11) with excluded middle PGP is exactly its half for existentially receptive beings and its half for subjectless beings. Models: theist (nonvacuity of every argument), prussWithoutPGP (Pruss premises and conclusion with PGP, C2 and the transfer bridge failing), bruteFoundational (a contingent foundational being: PGP, B6 and the necessity verdict fail; omission models of the two essentialist premises), conditionalEssence and its four omission models, primitivistSilence (the same foundational profile with the being necessary in one frame and contingent in another), hybridFirstWay (the First Way's act and potency premises, ST I q.2 a.3, unrestricted recombination, a corruptible composite under PGP's subject half and a contingent foundational first mover), six Pruss omission models (the fourth a replacement case: the one actual concretum possibly absent while a non-actual being is contingent elsewhere; the sixth, Euclidean, an artefact of the global P4), and two one-sided conceivability models."
-definitions = ["7fcf846e-d0ef-400e-89c0-7c82b94edde7", "7cf63236-9c12-41bc-bf20-6fbce7a121db", "54bdb2f0-aa66-489f-ae06-174dd668d424", "bf7eddca-8291-4744-8470-379babcd7781", "6ecf24d5-5001-4571-937c-2632ac8c2c66", "f9f58df7-d3be-4d66-b1f1-204d7049c450", "13c0abe7-25f7-4921-b52e-9f732edd6f2c", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-CAN-FAIL-TO-BE", "3fd6bddb-f10c-4df4-8694-3eb5e7c28617", "DEF-INDEPENDENT-POTENCY", "DEF-PURE-ACT", "DEF-FIRST-UNMOVED-MOVER", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
+definitions = ["7fcf846e-d0ef-400e-89c0-7c82b94edde7", "7cf63236-9c12-41bc-bf20-6fbce7a121db", "54bdb2f0-aa66-489f-ae06-174dd668d424", "bf7eddca-8291-4744-8470-379babcd7781", "6ecf24d5-5001-4571-937c-2632ac8c2c66", "f9f58df7-d3be-4d66-b1f1-204d7049c450", "13c0abe7-25f7-4921-b52e-9f732edd6f2c", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-NECESSITY", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-CAN-FAIL-TO-BE", "3fd6bddb-f10c-4df4-8694-3eb5e7c28617", "DEF-INDEPENDENT-POTENCY", "DEF-PURE-ACT", "DEF-FIRST-UNMOVED-MOVER", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-KANT-CONTINGENCY", "DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-ESSE-RECEPTION", "DISAMB-CAUSE", "DISAMB-PRIORITY-SIMPLE-OR-IN-TIME", "DISAMB-CORRUPTIBLE-SIMPLY-OR-IN-A-RESPECT", "DISAMB-POTENCY", "DISAMB-ESSENCE", "f5dda05f-ba3c-4fdf-82a3-e4803c24ddb5", "d25cee67-1d5c-4a4c-bda5-8571b731ddf3"]
 
 [[argument]]

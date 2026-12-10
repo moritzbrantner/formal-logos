@@ -21,13 +21,13 @@ paraphrase = "OPEN analyst application premise. Sum over all directed transfers 
 id = "Every actually grounded bearer covers its exports from receipts in the selected ledger"
 lean = "GroundedExportCovered"
 paraphrase = "OPEN analyst application bridge. At the selected world, for every actual concretum which has an actual concrete ground, exports in the same ledger total at most receipts. Building this ledger requires a common unit, a warranted accounting boundary and a substantive connection between being grounded and forwarding the selected quantity. A grounded battery can deliver electrical energy without receiving charging energy during discharge. An electrical-energy ledger that omits its opening chemical store can therefore violate the bridge."
-definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109", "a1b2e330-388f-4120-bc5c-969642317792"]
+definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109", "a1b2e330-388f-4120-bc5c-969642317792", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[statement]]
 id = "An unrestricted fitting ledger exists exactly for a root with another actual bearer"
 lean = "LedgerExistenceCriterion"
 paraphrase = "In each profile at its selected world, some ledger with finite throughput, a positive one-way edge and covered exports for all actually grounded bearers exists exactly when there is an actual root and a distinct actual concretum. The reverse direction builds one unit transfer from the root to the other bearer. Choosing the ledger retrospectively carries no independent warrant for root existence."
-definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[argument]]
 id = "Compare exports and receipts over the full ancestry of a positive transfer"

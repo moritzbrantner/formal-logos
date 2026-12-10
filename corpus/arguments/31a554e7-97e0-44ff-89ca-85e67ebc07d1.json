@@ -9,11 +9,13 @@
   "meaning": "Reuses the prior offWorldContingent and rootedPair certificates; verifies the new path properties or their failure without duplicating those model proofs. An absent-actual contingent source defeats all-source path transport while necessary-source transport survives; a reversed cross-world pair defeats necessary-source transport despite coverage and actual WF. All interpretations and scopes are explicit, not objections to premise warrant.",
   "definition_ids": [
     "189efe37-3e78-45f9-83e7-bed94bbfd4b3",
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66",
     "9146789d-5b36-572f-baa1-7eef28967793",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "b242943a-34cc-582d-8c38-c1203b9d2c91",
-    "e09302b5-83af-4c1c-b4c6-fad1c29804d8"
+    "e09302b5-83af-4c1c-b4c6-fad1c29804d8",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
   "sense_mixing_control": true,
   "disambiguation_ids": [
