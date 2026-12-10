@@ -8,6 +8,7 @@
   ],
   "meaning": "The order laws, the pointwise characterization, the ranking consequence and the dominated-choice conflict are one-step Mathlib transcriptions. The substantive content is a matched-extension inclusion argument over the #755 arena, two finite-sum identities for acceptance policies, the reused squared-error regret identity, and explicit finite and infinite controls decided by computation. The criteria, the warrant and support predicates and the probabilities are supplied inputs; no weights, best option or Pareto frontier is assumed. The result establishes no epistemic reason, no rival defeat and no premise of a root route; the dominance-to-reason bridge stays open.",
   "definition_ids": [
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
     "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f",
     "4ec6dd89-d6a0-4464-876f-2c659ab2860f",
     "92bfafb7-b7c7-4998-8ec7-5eb397725b03",

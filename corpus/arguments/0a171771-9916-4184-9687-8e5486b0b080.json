@@ -12,12 +12,14 @@
   "meaning": "Propagate necessity backwards along each actual guarded path using only the selected-world J1 instance at each edge. All-source transport then makes every admitted-world existing supporter of a necessary concretum necessary. This new scope bridge does not hold from necessary-source paths with actual J1 alone: the offWorldContingent scope control retains those while full J1 fails. No reflexivity, source supply, WF or EM is used.",
   "definition_ids": [
     "189efe37-3e78-45f9-83e7-bed94bbfd4b3",
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66",
     "9146789d-5b36-572f-baa1-7eef28967793",
     "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "47033c70-0aca-565d-9473-8399577fea54",
     "b242943a-34cc-582d-8c38-c1203b9d2c91",
-    "bfe1f490-ad43-4edb-b9c2-6b64e4b6d1f5"
+    "bfe1f490-ad43-4edb-b9c2-6b64e4b6d1f5",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
   "disambiguation_ids": [
     "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
@@ -26,7 +28,7 @@
   "sense_bridges": [
     {
       "term": "WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY",
-      "from": "2e064a7b-b29f-4f0b-8978-782674012d86",
+      "from": "056aa4f2-c920-4262-92b8-0c6e47298ea4",
       "to": "57356a7a-ed0a-478f-abfc-2d47dd631135",
       "statement_id": "c36b509c-3057-40f5-ac0b-60751fb0cf27",
       "role": "premise"

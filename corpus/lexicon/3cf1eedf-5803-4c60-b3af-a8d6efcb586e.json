@@ -6,6 +6,7 @@
   "definition_ids": [
     "05dc1385-d245-5137-bf8b-dbdb1d3d9a7a",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66",
     "a14899b8-3314-595a-a578-2af9c83af63c",
     "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "d57222e9-d0f2-5fd4-97c3-b5f0462dd623",
@@ -17,5 +18,6 @@
     "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
     "117bfae1-68c7-5891-a971-79e24325eb76",
     "a0786cf3-0248-58b6-ad97-12b00af85056"
-  ]
+  ],
+  "note": "The senses of the CAUSE disambiguations and world-relative causation, the Causes field of the Ontic profile (56bb5286, POSSIBLE_UNIVERSAL_CAUSATION_ACTUAL_EXERCISE_4). The bundled profile beb654a7 is not listed: it also defines ExistsAt, so listing it let every record that links it for existence pass for cause. 56bb5286 is linked on the records whose Lean uses Ontic.Causes, the reach the sense rules count. The beb654a7 split (#2428) first left out 53 such records whose prose also speaks of potential or possible causation, causal power or other notions; its follow-up links 49 of them by Lean reach, so that their sense mixing stays visible, and reads the 37 cause/causal fields this clears. Each uses the word for a Causes edge (a possible cause is a Causes edge at an accessible world, PossibleCauseAt; a causal record is a Causes edge to the record's bearer), apart from negated mentions of other notions. sense review: 114 unchanged fields (100 read for the beb654a7 split, 14 more read when 56bb5286 was linked by Lean reach). Residual, by inheritance: in the fields of arguments 10a47b38, 1a621d09, f651a8e3 and 2a630f72 and of their inferences and results, a negated mention of another notion (Rutten's full first cause, an author's first cause, a causal-regress reply, a member-to-whole causal law) sits next to a use of the word for Causes. The negated 'causal capability' of argument e5351fc0, inference 344e8b8f and result 64695b08 now names the capability of the survey's A2 domain by its own senses, SOURCE_CONCRETE_COVERAGE_AND_CAUSAL_HEAD, CONCRETE_IN_A2C_2 and CONCRETE_IN_A2P1_2 (#2428), so no word there passes through 56bb5286 for a power notion. Two statements and their arguments keep no link to 56bb5286 although their Lean uses Causes, because their only causal words mean another notion and the link would pass them: statement 83741405 and argument 4e35adc2 ('causal availability', `WeakActualConcreteCausalAvailabilityAt` over `CauseFact`, a relation of an individual to a fact that is not Causes), and statement 804d14e7 and argument 22ff5cb9 ('causal-power interpretation', `IntendedProfile`, whose power clause is `hasCausalPower`). Their fields, with inferences a338fc69 and f087cd6f and results 6010e9b6 and bc404bba, stay in the allowlist until they are traced."
 }

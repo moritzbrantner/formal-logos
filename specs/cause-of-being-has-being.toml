@@ -32,7 +32,7 @@ id = "0e02cd69-8fb0-4859-8287-937440c84b5b"
 label = "Every existent at the selected world is profile-concrete"
 lean = "TruthCore.Logic.CogitoEsse.EveryExistentConcreteAt"
 paraphrase = "At the selected world w, every candidate that exists at w satisfies the profile's concreteness predicate (CogitoEsse.EveryExistentConcreteAt on the profile's Ontic and concrete). It does not classify candidates absent from w and does not exclude abstract candidates from the carrier; it says that none of them exists at w in the profile's sense of existence, which the existence-to-act contract reads as existence in re. It contradicts the recorded rival 4c9908ba ('Some actual concretum has a distinct existing cause of its esse that is not profile-concrete'), whose cause exists at w and is not concrete. The concreteness predicate is the profile's supplied field; its CONCRETE_6 reading is the open calibration 2d9807a5, so this statement does not link CONCRETE_6. Since only esse-in-re to concrete is assumed, the conclusion also holds for a trivially broad concrete predicate; excluding abstracta from m.concrete needs the unstated converse."
-definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6f1d1395-7c1d-5bd5-a45d-03380857aed6"]
 
 [[statement]]
@@ -60,7 +60,7 @@ disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9
 id = "Controls for the giver of being and the esse-cause bridge"
 lean = "Control.Controls"
 paraphrase = "Closed controls on one-world interpretations over Bool (respect false is esse); statements about these interpretations only. (1) Without the existence-to-act contract, the calibration holds and an existent is not concrete. (2) Without the calibration, the contract holds and an existent is not concrete. (3) Without the maxim 'nothing gives being that it does not have', the contract and act-to-existence hold and the cause of the being of an actual concretum is absent. (4) Without the contract, the maxim and act-to-existence hold and that cause is absent. (5) Without act-to-existence, the maxim and contract hold and that cause is absent. (6)-(9) The esse-cause bridge fails when exactly one of cause existence, existent concreteness, effect dependence and dependence-to-grounding fails and the other three hold. (10) Agency holds without act-only-insofar-as-being and the cause lacks being; (11) the converse case. (12) The maxim holds where q.4 a.2 preexistence fails; (13) the maxim holds where its unscoped version fails; (14) the unscoped version holds where the cause-of-being restriction of 'nothing gives what it does not have' fails; (15) that restriction holds where the unrestricted principle fails. (16) Every premise of the batch and the esse-cause bridge hold together with an actual esse edge between distinct actual concreta."
-definitions = ["211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "008cb21a-256c-5a90-822c-acd4591d699a", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "008cb21a-256c-5a90-822c-acd4591d699a", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "623ddbf6-9683-5361-bae4-e348a00ec680"]
 
 # ---------------------------------------------------------------- arguments

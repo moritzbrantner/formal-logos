@@ -12,21 +12,21 @@ results = "TruthCore.Results.Causality.SpineRivalsRootEsse"
 id = "Something exists at the selected world and nothing existing there is CONCRETE_6"
 lean = "OnlyNonConcreteExistAt"
 paraphrase = "Rival framework commitment, unattributed (motivated by abstract-only ontologies such as mathematical-structure monism): some candidate exists at the selected world w, and no candidate existing at w is concrete. It is not the empty world and does not say that concrete things are impossible."
-definitions = ["Abstract-only population of the selected world", "DEF-INHABITED-CONCRETE-WORLD", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-CONCRETE-ESSE-IN-RE"]
+definitions = ["Abstract-only population of the selected world", "DEF-INHABITED-CONCRETE-WORLD", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-CONCRETE-ESSE-IN-RE", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]
 id = "The actual CONCRETE_6 roster is inhabited and every member has an actual CONCRETE_6 ground"
 lean = "BottomlessActualGroundingAt"
 paraphrase = "Rival framework commitment, unattributed (motivated by metaphysical infinitism and coherentism about dependence): some concrete candidate exists at w, and every concrete candidate existing at w has a concrete ground existing at w under the selected relation at w. It does not say whether the grounding descends without end or runs in a circle, and says nothing about non-concrete or absent grounds."
-definitions = ["Bottomless actual concrete grounding at the selected world", "DEF-WHOLE-ROSTER-NOT-TRAPPED", "a1b2e330-388f-4120-bc5c-969642317792", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-CONCRETE-ESSE-IN-RE"]
+definitions = ["Bottomless actual concrete grounding at the selected world", "DEF-WHOLE-ROSTER-NOT-TRAPPED", "a1b2e330-388f-4120-bc5c-969642317792", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-CONCRETE-ESSE-IN-RE", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-ACTUAL-VS-WHOLE-CARRIER-WF", "DISAMB-REGRESS-DOMAINS", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]
 id = "Some actual CONCRETE_6 individual is contingent and has no actual CONCRETE_6 ground"
 lean = "TruthCore.Causality.NecessaryRootFork.ContingentRootAt"
 paraphrase = "Rival framework commitment, unattributed (motivated by brute-fact views of contingent reality; existential inertia, as Schmid states it, denies concurrent sustenance and may not be this rival; whether earlier existence counts as a ground under the selected relation is open): some concrete candidate exists at w, has no concrete ground existing at w under the selected relation at w, and is absent from some world accessible from w. An abstract, absent or unmodelled explanation is not excluded."
-definitions = ["Contingent actual root: a brute contingent foundation", "DEF-BRUTE-ROOT-RELATIVE-GROUNDING", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-CONCRETE-ESSE-IN-RE"]
+definitions = ["Contingent actual root: a brute contingent foundation", "DEF-BRUTE-ROOT-RELATIVE-GROUNDING", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-CONCRETE-ESSE-IN-RE", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-NECESSARY-INDIVIDUAL-SCOPE", "DISAMB-NONNECESSARY-VS-CONTINGENT-ROOT", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]
@@ -40,7 +40,7 @@ disambiguations = ["DISAMB-CAUSE"]
 id = "Something exists at the selected world and no existent there is in act in esse"
 lean = "ExistenceWithoutActOfBeingAt"
 paraphrase = "Rival framework commitment, unattributed (motivated by the thin, quantificational conception of existence): something exists at the selected world w, and nothing existing at w is in act in the supplied esse respect. It does not deny that things exist and says nothing about act in other respects."
-definitions = ["Thin existence: existents of the selected world have no act of being", "DEF-EXISTING-IN-ACT-AT", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ACT", "DEF-ESSE"]
+definitions = ["Thin existence: existents of the selected world have no act of being", "DEF-EXISTING-IN-ACT-AT", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ACT", "DEF-ESSE", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-EXISTENCE-ESSE-SUPPORT", "DISAMB-IN-ACT"]
 
 [[statement]]
@@ -48,7 +48,7 @@ id = "4c9908ba-d2e6-455a-a3ea-0e0354ca2eed"
 label = "Some actual concretum has a distinct existing cause of its esse that is not profile-concrete"
 lean = "SomeEsseCauseNonConcrete"
 paraphrase = "Rival framework commitment, unattributed (motivated by Platonic Forms or governing laws as causes of being): for some distinct c and x, x is concrete and exists at w, c causes x's esse, c exists at w, and c is not concrete. Whether the selected relation holds between c and x is left open."
-definitions = ["Non-concrete cause of an actual concretum's esse", "DEF-ESSE-CAUSE-IS-ACTUAL-CONCRETE-GROUND", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-CAUSE-OF-PERFECTION"]
+definitions = ["Non-concrete cause of an actual concretum's esse", "DEF-ESSE-CAUSE-IS-ACTUAL-CONCRETE-GROUND", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-ESSE", "DEF-CAUSE-OF-PERFECTION", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CAUSE", "DISAMB-EXISTENCE-ESSE-SUPPORT", "DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]
@@ -70,7 +70,7 @@ id = "37d59118-248d-4b53-adf9-fe4477e0bd46"
 label = "Something not profile-concrete is SIMPLY_PRIOR_1 to a distinct actual concretum"
 lean = "SomeSimplyPriorNonConcrete"
 paraphrase = "Rival framework commitment, unattributed (motivated by Platonism about priority): for some distinct y and x, y is simply prior to x, x is concrete and exists at w, and y is not concrete. It does not say that y is absent from w, and the priority is not temporal."
-definitions = ["Non-concrete item simply prior to an actual concretum", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-SIMPLE-PRIORITY"]
+definitions = ["Non-concrete item simply prior to an actual concretum", "DEF-KANT-ONTOLOGICAL-MODEL", "DEF-SIMPLE-PRIORITY", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA"]
 
 [[statement]]

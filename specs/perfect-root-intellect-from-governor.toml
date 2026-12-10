@@ -35,14 +35,14 @@ meaning = "Analyst horizontal support option for the existing positive-root endp
 id = "An actual concrete root exists at the selected world"
 lean = "ActualRootExistsAt"
 paraphrase = "Analyst structural input, attribution deferred: Some being n is an actual concretum at the selected world w and has no incoming selected actual-concrete ground. No common coverage, global well-foundedness, modal necessity, intellectual capacity or God naming follows from root existence alone. Equivalent to the actual-concrete supply application in ConcreteExistentialSupply only under its explicitly recorded graph interpretation; the occurrence of a cognitive episode is not this root-existence premise."
-definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6"]
 
 [[statement]]
 id = "One actual common GOD_4 root has HAS_INTELLECT_1 capacity"
 lean = "IntellectualGodCommonRootAt"
 paraphrase = "Analyst fixed-world same-witness endpoint: ONE n is an actual concrete root in the selected ground relation at world w, directly grounds every other actual concretum in that same world and relation, is named GOD_4 under the retained naming premise, and possesses HAS_INTELLECT_1 (intellectual capacity). Identity, direct coverage, name and capacity all refer to n. No necessity at other worlds, complete metaphysical explanation, current thought occurrence, omniscience, exercised will or true God identification follows without further premises and warranted applications."
-definitions = ["1620ba7e-edb9-56c4-bd02-3ece55903b1c", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4"]
+definitions = ["1620ba7e-edb9-56c4-bd02-3ece55903b1c", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "205a39c3-915d-5fe4-8076-a9ff91329e08"]
 
 [[argument]]

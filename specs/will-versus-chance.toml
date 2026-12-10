@@ -22,7 +22,7 @@ results = "TruthCore.Results.Causality.WillVersusChance"
 id = "Whenever a being gives another being, the giving exercises a power of the giver"
 lean = "GivingExercisesOwnPower"
 paraphrase = "OPEN (analyst formulation, unattributed): whenever, in a world v, y gives x being (GivesTo), there is an active power p of y (PowerOf) such that y's giving x being in v is an exercise of p (Exercises). Giving is an operation of the giver from one of its own principles. Omitting it lets a model give being while exercising nothing (an encoding artifact, controls)."
-definitions = ["582f44c3-7778-4806-b385-e1eff852ac5e", "62dfa893-b633-4513-9790-8f9a0a3087e0"]
+definitions = ["582f44c3-7778-4806-b385-e1eff852ac5e", "62dfa893-b633-4513-9790-8f9a0a3087e0", "158301bc-9585-4145-be60-34f08c9f922c"]
 
 [[statement]]
 id = "Whatever HAS_WILL_1 has a rational power"
@@ -43,14 +43,14 @@ id = "A power exercised in a giving withheld under the same set-up is rational"
 label = "A power exercised in a giving withheld under the same set-up is rational (strong version)"
 lean = "SameSetupVariationIsRational"
 paraphrase = "OPEN (DNP-prime, analyst formulation; STRONG version): for every being y at w, if y gives x being at w by its power p and, at an accessible world where y exists with the same set-up, does not give x being, then p is rational. Met. Theta 5's rule that a non-rational potency, agent and patient meeting, must act, applied to every being (navigation). With excluded middle it is exactly the denial of CHANCE_3 (an indeterministic non-rational propensity) at w (controls, law 11). Its universal scope is challenged by indeterministic physical propensities on stochastic readings of quantum mechanics (note, section 5); the weak version below suffices for the will route."
-definitions = ["b8061228-9131-40f2-83bd-cb7d719bd0a0", "69d8aef9-b0d4-461d-9a48-ef0bb4fbd56f", "582f44c3-7778-4806-b385-e1eff852ac5e", "62dfa893-b633-4513-9790-8f9a0a3087e0", "a2840d96-8bdc-4e6a-a9a3-376a9505ec7c"]
+definitions = ["b8061228-9131-40f2-83bd-cb7d719bd0a0", "69d8aef9-b0d4-461d-9a48-ef0bb4fbd56f", "582f44c3-7778-4806-b385-e1eff852ac5e", "62dfa893-b633-4513-9790-8f9a0a3087e0", "a2840d96-8bdc-4e6a-a9a3-376a9505ec7c", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["c18f084e-bb0a-4edd-84d6-fdd1bb2ede87"]
 
 [[statement]]
 id = "At a source with an invariant set-up, a power exercised in a withheld giving is rational"
 lean = "InvariantSetupVariationIsRational"
 paraphrase = "OPEN (DNP_inv, analyst formulation; WEAK version of DNP-prime): for every being y at w whose set-up is invariant at w (the same intrinsic states and external conditions at every accessible world where it exists: the surrogate of a simple, patientless source), if y gives x being at w by its power p and does not give x being at an accessible world where it exists, then p is rational. With excluded middle it is exactly the denial of CHANCE_3 at beings with an invariant set-up (controls, law 11): it restates the chance rival's denial at such sources and adds no discriminating information against that rival beyond its own warrant (note, section 5). Physical propensities are not counterexamples to it on the assumption that their bearers' set-ups differ at some accessible world."
-definitions = ["b8061228-9131-40f2-83bd-cb7d719bd0a0", "b4bb7bb4-4e2d-437d-825e-79a029340e77", "582f44c3-7778-4806-b385-e1eff852ac5e", "62dfa893-b633-4513-9790-8f9a0a3087e0", "a2840d96-8bdc-4e6a-a9a3-376a9505ec7c"]
+definitions = ["b8061228-9131-40f2-83bd-cb7d719bd0a0", "b4bb7bb4-4e2d-437d-825e-79a029340e77", "582f44c3-7778-4806-b385-e1eff852ac5e", "62dfa893-b633-4513-9790-8f9a0a3087e0", "a2840d96-8bdc-4e6a-a9a3-376a9505ec7c", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["c18f084e-bb0a-4edd-84d6-fdd1bb2ede87"]
 
 [[statement]]
@@ -85,21 +85,21 @@ disambiguations = ["DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-KANT-CONTINGENCY
 id = "Every giving by a one-power being with HAS_INTELLECT_1 exercises a rational power of it"
 lean = "OnePowerIntellectualGivingWilled"
 paraphrase = "For every being y with intellect (HAS_INTELLECT_1) and one power, and every world v and being x: if y gives x being in v, then that giving is the exercise of a rational power of y. Nothing about which worlds y gives in, or about God."
-definitions = ["88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "fdeb7757-10db-4fa7-91a4-6c15ee5100d2", "b8061228-9131-40f2-83bd-cb7d719bd0a0", "582f44c3-7778-4806-b385-e1eff852ac5e", "62dfa893-b633-4513-9790-8f9a0a3087e0"]
+definitions = ["88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "fdeb7757-10db-4fa7-91a4-6c15ee5100d2", "b8061228-9131-40f2-83bd-cb7d719bd0a0", "582f44c3-7778-4806-b385-e1eff852ac5e", "62dfa893-b633-4513-9790-8f9a0a3087e0", "158301bc-9585-4145-be60-34f08c9f922c"]
 
 [[statement]]
 id = "Some holder of power for the actual contingents' joint absence gives by will"
 label = "Some holder of power for the actual contingents' joint absence is a willed two-way giver"
 lean = "ActualAbsenceHolderGivesByWill"
 paraphrase = "Some being has at w a power for the joint absence of the concrete beings contingent at w and is, at w, a willed two-way giver: it exists at w, gives some being x being at w by a rational power of it, and at an accessible world where it exists with the same set-up does not give x being. It is not a CHANCE_3 giver given one power (controls, law 12). 'Willed' is the exercise-level sense WILL_CAPACITY_VERSUS_WILLED_GIVING_2, unbridged to HAS_WILL_1 and to the Wills relation of a94c5dfc. It does not say that the choice is contrastively explained, nor that the holder is GOD_4 or unique."
-definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "de24ce2e-84e4-48d8-9cac-5f66ad532015", "b8061228-9131-40f2-83bd-cb7d719bd0a0", "69d8aef9-b0d4-461d-9a48-ef0bb4fbd56f", "582f44c3-7778-4806-b385-e1eff852ac5e", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY"]
+definitions = ["bf7eddca-8291-4744-8470-379babcd7781", "de24ce2e-84e4-48d8-9cac-5f66ad532015", "b8061228-9131-40f2-83bd-cb7d719bd0a0", "69d8aef9-b0d4-461d-9a48-ef0bb4fbd56f", "582f44c3-7778-4806-b385-e1eff852ac5e", "1b8baf77-84fa-5513-a138-7fa14840dd87", "DEF-KANT-MODAL-CONTINGENCY", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["e5417243-d6f3-4776-9694-40d85bb34ff4", "c18f084e-bb0a-4edd-84d6-fdd1bb2ede87", "8b3d47bc-7fee-4936-99ad-6561aedc657a", "DISAMB-CONCRETE-ABSTRACT-CRITERIA", "DISAMB-KANT-CONTINGENCY"]
 
 [[statement]]
 id = "Every two-way giver at w with an invariant set-up HAS_WILL_1"
 lean = "InvariantSetupTwoWayGiversWill"
 paraphrase = "For every being y: if y's set-up is invariant at w and y is a two-way giver at w (it gives some x being at w and does not give x being at an accessible world where it exists; TwoWayGiverAt), then y has will (HAS_WILL_1, the capacity). Nothing about the will's exercise or about God."
-definitions = ["7c64b499-6dba-5e03-bdf3-5acea95d8836", "b4bb7bb4-4e2d-437d-825e-79a029340e77", "e006ddeb-2c88-4835-8558-2f360cc5a3eb"]
+definitions = ["7c64b499-6dba-5e03-bdf3-5acea95d8836", "b4bb7bb4-4e2d-437d-825e-79a029340e77", "e006ddeb-2c88-4835-8558-2f360cc5a3eb", "158301bc-9585-4145-be60-34f08c9f922c"]
 disambiguations = ["941efd70-d56f-53f9-b5f9-8acd36711a54"]
 
 [[statement]]

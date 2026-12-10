@@ -9,11 +9,13 @@
   "meaning": "Explicit failure of the converse of transportWeakens, retaining actual causal tokens, positive observations and truth. No exact content identification is required by SourceGuarantee. This does not license arbitrary translation or infer epistemic access from semantic truth.",
   "definition_ids": [
     "16daa03a-e1d0-4e07-89ad-3ac67db8c66c",
+    "56bb5286-2c61-4963-9724-7a2c2adf5f66",
     "91414c1b-813a-4b1d-bab5-715394ccd0bc",
     "9fcefb90-0cc3-4c0a-b964-cbf3585bc9c9",
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "dd7b91ea-5284-4558-bac5-7a0759843b0c",
-    "e37c56c6-ac07-40d9-93df-6688593784e9"
+    "e37c56c6-ac07-40d9-93df-6688593784e9",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
   "sense_mixing_control": true,
   "disambiguation_ids": [

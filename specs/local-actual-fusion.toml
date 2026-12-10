@@ -6,19 +6,19 @@ results = "TruthCore.Results.Causality.LocalActualFusion"
 id = "Selected fusion parts exist at the actual world"
 lean = "SelectedFusionPartsExistAt"
 paraphrase = "Open actual-part policy: if the selected sum exists at w, its parts and the parts of each of its actual causes exist at w, on the one supplied partial order and ontology."
-definitions = ["a5dc3398-60e8-4748-8967-6169fcf94eaf", "d7c8fc33-25df-4667-9e11-a9b2074a617e", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["a5dc3398-60e8-4748-8967-6169fcf94eaf", "d7c8fc33-25df-4667-9e11-a9b2074a617e", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 
 [[statement]]
 id = "Actual parts in the selected fusion scope are concrete"
 lean = "SelectedActualFusionPartsConcreteAt"
 paraphrase = "Open concreteness calibration: each part of the selected sum or of any of that sum's actual causes satisfies the profile's supplied concreteness predicate if that part exists at w. It classifies only the specified parts, including reflexive parts."
-definitions = ["04ecf669-22fb-43a1-97c6-c54556d5cd5f", "d7c8fc33-25df-4667-9e11-a9b2074a617e", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["04ecf669-22fb-43a1-97c6-c54556d5cd5f", "d7c8fc33-25df-4667-9e11-a9b2074a617e", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 
 [[statement]]
 id = "The selected fusion calibration can hold without all-actual concreteness"
 lean = "Control.CalibrationStrictness"
 paraphrase = "In the fixed two-world Bool profile, local calibration holds for the selected sum false. That sum is itself actual and concrete in the profile. There are no causal edges. An unrelated actual nonconcrete individual true is absent in the accessible world and fails all-actual concreteness."
-definitions = ["04ecf669-22fb-43a1-97c6-c54556d5cd5f", "d7c8fc33-25df-4667-9e11-a9b2074a617e", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["04ecf669-22fb-43a1-97c6-c54556d5cd5f", "d7c8fc33-25df-4667-9e11-a9b2074a617e", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 
 [[argument]]
 id = "A necessary CONCRETE_6 individual from the locally calibrated fusion"
@@ -86,13 +86,13 @@ note = "The same profile satisfies the local policy while its actual abstract ca
 id = "Actual existents on the supplied profile are concrete"
 lean = "ProfileExistentConcreteAt"
 paraphrase = "On the supplied profile, every individual existing at the selected world satisfies the profile's supplied concreteness predicate. This is the original global calibration applied to the profile's existing Ontic and concreteness predicate."
-definitions = ["c651b2bd-5178-4367-9182-3e235625fde3", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["c651b2bd-5178-4367-9182-3e235625fde3", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[statement]]
 id = "Actual individuals outside the selected fusion scope are CONCRETE_6"
 lean = "OutsideFusionActualConcreteAt"
 paraphrase = "At w every actual individual outside SelectedFusionPart for this sum is CONCRETE_6. The scope excludes the parts of the selected sum and the parts of every actual cause of that sum, in the same order."
-definitions = ["4295a4ac-0a5a-4ea7-88b3-8a3551415dd5", "d7c8fc33-25df-4667-9e11-a9b2074a617e", "008cb21a-256c-5a90-822c-acd4591d699a", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["4295a4ac-0a5a-4ea7-88b3-8a3551415dd5", "d7c8fc33-25df-4667-9e11-a9b2074a617e", "008cb21a-256c-5a90-822c-acd4591d699a", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
 connection_plan = { target_statement_id = "0e02cd69-8fb0-4859-8287-937440c84b5b", missing_bridge = "An application with independently warranted concreteness for both the local and outside classes.", blocker = "The outside calibration by itself classifies no in-scope actual individual. Its role here is the exact difference in the strength comparison." }
 

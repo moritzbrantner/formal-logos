@@ -74,7 +74,7 @@ definitions = ["8163859b-95b3-4dd2-8a69-541bd332f32f", "183b48d2-1753-583d-aef9-
 id = "Any two actual CONCRETE_6 roots of the selected grounding relation at w are the same"
 lean = "AtMostOneActualRootAt"
 paraphrase = "For any x and y: if each is an actual concrete root of the selected grounding relation at w (concrete, existing at w, with no actual concrete ground at w; NecessaryRootFork.ActualRoot), then x and y are the same. Only 'at most one': no root is said to exist, and nothing is said about necessity, uniqueness among necessary beings or God identification."
-definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 
 [[statement]]
 id = "De ente esse-source controls: regress, uncaused, two-source and nonvacuity interpretations"

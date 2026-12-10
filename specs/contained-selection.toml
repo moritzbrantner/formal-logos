@@ -5,13 +5,13 @@ results = "TruthCore.Results.Explanation.ContainedSelection"
 [[statement]]
 id = "Necessary restrictions cannot determine a genuinely contingent represented fact"
 lean = "RestrictionBoundary"
-definitions = ["ef77f135-336d-420d-a6f2-6072e78a9f08", "66da8cf2-2e22-4107-b642-fc7ea657c7ed", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7"]
+definitions = ["ef77f135-336d-420d-a6f2-6072e78a9f08", "66da8cf2-2e22-4107-b642-fc7ea657c7ed", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "070437c5-bd65-46e9-958a-c6a2be5c0a0d"]
 paraphrase = "For every PSR arena, selected world and necessary basis, any condition depending only on the entire basis truth vector that actually obtains and entails a fact at every accessible world excludes that fact's contingency. If every accessible represented truth agrees with actuality, no represented fact is contingent. Determination is informational and truth-entailing, not causal or explanatory adequacy. The basis may be infinite; represented completeness, actual metaphysical accessibility and an explanatory interpretation are not supplied."
 
 [[statement]]
 id = "Existential coverage survives removing the explanation of the same contingent act"
 lean = "ExerciseComparison"
-definitions = ["c1ae0b54-f6f2-4f93-afdc-5d948c36c0d8", "9e6cdf50-baaa-46a2-917c-cc079bce38b3", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "e7302a28-f9fc-4961-811f-bf58bd86c28d", "DEF-PSR-REASON", "DEF-PSR-EXISTENCE-FACT", "DEF-KANT-MODAL-CONTINGENCY"]
+definitions = ["c1ae0b54-f6f2-4f93-afdc-5d948c36c0d8", "9e6cdf50-baaa-46a2-917c-cc079bce38b3", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "e7302a28-f9fc-4961-811f-bf58bd86c28d", "DEF-PSR-REASON", "DEF-PSR-EXISTENCE-FACT", "DEF-KANT-MODAL-CONTINGENCY", "070437c5-bd65-46e9-958a-c6a2be5c0a0d"]
 disambiguations = ["DISAMB-KANT-CONTINGENCY", "DISAMB-BRUTE-EXISTENCE-AND-GROUNDING"]
 paraphrase = "The fixed ExplanatorySymmetry.acting arena and its unexplainedAct variant have identical ontology, truth and existence-fact map. At world 0 the act member 0 and distinct target are contingent; both retain the act-to-target reason and the variant retains the direct source-to-target reason. Only the original has a reason for member 0 and contingent-fact PSR. Both satisfy the exact NoBruteContingentExistenceAt predicate through the explicitly restricted existenceView adapter. Neither explanation relation necessitates its outcomes. The inherited two necessary sources, assigned reason edges and nonexistential act distinguish formal scopes; they establish no personal agency, causal productivity, single divine source, explanatory adequacy or metaphysical possibility."
 

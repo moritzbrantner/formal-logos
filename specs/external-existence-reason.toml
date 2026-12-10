@@ -6,7 +6,7 @@ results = "TruthCore.Results.Explanation.ExternalExistenceReason"
 id = "An explained contingent bearer has an external existence reason at w"
 lean = "SomeExternalReasonAvailable"
 paraphrase = "Open analyst premise. For a bearer x that exists here and is absent in some accessible world (MODAL_CONTINGENCY_1), if any reason token explains x's existence here, at least one such token is about a bearer other than x. An additional token about x itself is permitted. The premise supplies neither unconditional reason coverage nor a causal reading of a token."
-definitions = ["7cff4318-201a-430d-9680-10f5148a3b01", "DEF-PSR-REASON", "DEF-PSR-EXISTENCE-FACT", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["7cff4318-201a-430d-9680-10f5148a3b01", "DEF-PSR-REASON", "DEF-PSR-EXISTENCE-FACT", "DEF-KANT-MODAL-CONTINGENCY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-KANT-CONTINGENCY"]
 
 [[argument]]

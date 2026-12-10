@@ -6,19 +6,19 @@ results = "TruthCore.Results.Causality.SurveyProductiveSource"
 id = "Accessible source productivity"
 lean = "ProductiveSources"
 paraphrase = "Every existing uncaused candidate at each accessible world has an outgoing actual causal edge there. No source existence, concreteness, effect existence or sourcehood at the standpoint is asserted."
-definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 
 [[statement]]
 id = "Accessible direct exercise calibration"
 lean = "AccessibleCausersConcrete"
 paraphrase = "At every accessible world every actual outgoing cause is concrete under the same fixed predicate; this is an open calibration, not a definition of concrete."
-definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109", "d662ee50-cdd3-517b-bd8a-024dca5929d0"]
+definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109", "d662ee50-cdd3-517b-bd8a-024dca5929d0", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 
 [[statement]]
 id = "Productive source calibration omission controls"
 lean = "Controls"
 paraphrase = "Two finite omissions separately remove source productivity and causal concreteness calibration while the necessary-concrete conclusion fails; a joint populated witness satisfies both and the conclusion. All four original nonlogical source inputs hold by controlBackground, which is checked separately."
-definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109", "d662ee50-cdd3-517b-bd8a-024dca5929d0"]
+definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109", "d662ee50-cdd3-517b-bd8a-024dca5929d0", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 
 [[argument]]
 id = "Necessary concrete witness from productive accessible source"
@@ -30,7 +30,7 @@ rule = "Same-witness composition or explicit finite witness"
 meaning = "Reuse sameSource without changing its five inputs, world, Ontic or candidate. Productivity supplies an actual outgoing edge for that same source at v; the existing direct-exercise concreteness dictionary at v classifies it. The same candidate already exists actually and necessarily at w. Seven open inputs, no establishment or original capability completion; no own-nature necessity bridge."
 
 
-definitions = ["735d59a6-61de-5e43-bcf6-4ff64bceb90d", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "d8e2ed12-8089-5202-ae51-e807cf611c76", "712e2f2b-4984-5a0d-bf5b-e47f356e0905", "125597c9-6387-5f13-af97-4b364f0673e3", "8800599c-13a4-57df-8f69-cb69425fc43c", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "6f7a4ccc-10de-52fb-af44-41dcb793d8c9", "e1ff44df-ed97-5990-8424-1abd720f23ea", "baddf770-36bf-542f-bb3c-2297342d5452", "e2fb1299-2435-5678-9109-c9b98d87c54e", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "7439c292-82a4-530d-8144-a61a6c21f502"]
+definitions = ["735d59a6-61de-5e43-bcf6-4ff64bceb90d", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "d8e2ed12-8089-5202-ae51-e807cf611c76", "712e2f2b-4984-5a0d-bf5b-e47f356e0905", "125597c9-6387-5f13-af97-4b364f0673e3", "8800599c-13a4-57df-8f69-cb69425fc43c", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "6f7a4ccc-10de-52fb-af44-41dcb793d8c9", "e1ff44df-ed97-5990-8424-1abd720f23ea", "baddf770-36bf-542f-bb3c-2297342d5452", "e2fb1299-2435-5678-9109-c9b98d87c54e", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "7439c292-82a4-530d-8144-a61a6c21f502", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 disambiguations = ["4b02d34a-9226-5009-9ac2-3b52f4222b21", "7181df76-d6ed-5226-a34b-08910ddbe6a0", "7507d645-874d-5434-add8-2f49c2801d36", "aee7e4c7-819b-5905-b363-813c06b7e92c", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
 sense_bridges = []
 [[argument]]
@@ -41,7 +41,7 @@ conclusion = "Productive source calibration omission controls"
 rule = "Same-witness composition or explicit finite witness"
 meaning = "Explicit finite omissions and joint witness; Bool and Unit are control carriers only, not models advertised as the original senses."
 
-definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109", "d662ee50-cdd3-517b-bd8a-024dca5929d0"]
+definitions = ["beb654a7-e204-5f4c-a7b4-45e886ba7109", "d662ee50-cdd3-517b-bd8a-024dca5929d0", "f1457903-8e70-48ec-8263-c5d36a0e740d", "56bb5286-2c61-4963-9724-7a2c2adf5f66"]
 disambiguations = ["aee7e4c7-819b-5905-b363-813c06b7e92c"]
 
 [[relation]]

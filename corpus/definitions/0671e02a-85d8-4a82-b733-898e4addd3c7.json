@@ -7,7 +7,8 @@
   "note": "Sense-level definition of the clause of the PSR comparison arena (fe4b7da0) that defines Contingent, so the fact and bearer senses of contingency can be separated without making the whole arena a sense. Analyst formulation, source attribution deferred.",
   "lean_declaration": "TruthCore.Explanation.PSRStrength.Contingent",
   "definition_ids": [
-    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7"
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d"
   ],
   "disambiguation_ids": [
     "aeac9815-e863-4c42-b7be-89602a40ef61"

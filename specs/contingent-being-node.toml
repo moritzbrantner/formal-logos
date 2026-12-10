@@ -13,7 +13,7 @@ id = "STMT-SOME-ACTUAL-CONTINGENT"
 label = "Some actual concrete being is CONTINGENT_1"
 lean = "SomeActualContingentAt"
 paraphrase = "OPEN premise, analyst formulation, attribution deferred: on the route's profile, some concrete individual exists at the selected world w and is absent at some world accessible from w (CONTINGENT_1, ContingentAt: accessible non-existence, not empirical change, CONTINGENT_2). It does not say which being is contingent, that the Cogito bearer is, that it is caused, or that every being other than the root is contingent. It implies STMT-COGITO-INHABITED-CONCRETE-WORLD and excludes concrete necessitarianism (STMT-ALL-ACTUAL-CONCRETE-NECESSARY) on the same frame; the converse of that exclusion needs excluded middle."
-definitions = ["DEF-KANT-ONTOLOGICAL-MODEL", "DEF-KANT-MODAL-CONTINGENCY", "DEF-INHABITED-CONCRETE-WORLD"]
+definitions = ["DEF-KANT-ONTOLOGICAL-MODEL", "DEF-KANT-MODAL-CONTINGENCY", "DEF-INHABITED-CONCRETE-WORLD", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-KANT-CONTINGENCY"]
 
 [[statement]]
@@ -21,7 +21,7 @@ id = "STMT-ALL-ACTUAL-CONCRETE-NECESSARY"
 label = "Rival: every actual concrete being is NECESSARY_2 (concrete necessitarianism)"
 lean = "EveryActualConcreteNecessaryAt"
 paraphrase = "Rival (concrete necessitarianism, the modal-collapse family #462/#555), analyst formulation: every concrete individual existing at w exists at every world accessible from w (NECESSARY_2, NecessaryAt, the route frame's box of existence). It makes the route's grounding premise STMT-EVERY-CONTINGENT-GROUNDED-AT vacuously true (CONTINGENT-NODE-CONTROLS, Scope), so it is a rival of the contingency node, not of that premise."
-definitions = ["DEF-KANT-ONTOLOGICAL-MODEL", "DEF-KANT-MODAL-NECESSITY"]
+definitions = ["DEF-KANT-ONTOLOGICAL-MODEL", "DEF-KANT-MODAL-NECESSITY", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]
@@ -53,7 +53,7 @@ id = "STMT-NECESSARY-ACT-YIELDS-ALL"
 label = "Rival: an act done at every accessible world strictly yields every actual concrete being"
 lean = "NecessaryActStrictlyYieldsAllAt"
 paraphrase = "Rival (a necessary sufficient cause necessitates everything; the collapse objection to a simple necessary creator, #462/#555), analyst formulation: some act token of some output profile on the route's own Ontic is performed at every world accessible from w and is strictly efficacious for every concrete individual existing at w (each exists at every accessible world where the token is performed). It does not say the token is God's or that the profile's source is the route's root."
-definitions = ["DEF-SELECTED-EFFECT-OUTPUT-PROFILE", "DEF-RIGID-ACT-STRICT-EFFICACY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-SELECTED-EFFECT-OUTPUT-PROFILE", "DEF-RIGID-ACT-STRICT-EFFICACY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CREATIVE-ACT-IDENTITY", "DISAMB-SELECTED-EFFECT-ACT-AND-CONDITIONS"]
 
 [[statement]]
@@ -61,7 +61,7 @@ id = "STMT-NOT-ALL-ACTUAL-NECESSARY"
 label = "Not every actual concrete being is NECESSARY_2"
 lean = "NotEveryActualConcreteNecessaryAt"
 paraphrase = "Negation of STMT-ALL-ACTUAL-CONCRETE-NECESSARY: it is not the case that every concrete individual existing at w exists at every world accessible from w. It does not exhibit the being or the world (that needs excluded middle)."
-definitions = ["DEF-KANT-ONTOLOGICAL-MODEL", "DEF-KANT-MODAL-NECESSITY"]
+definitions = ["DEF-KANT-ONTOLOGICAL-MODEL", "DEF-KANT-MODAL-NECESSITY", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-NECESSARY"]
 
 [[statement]]
@@ -93,7 +93,7 @@ id = "STMT-NO-NECESSARY-ACT-YIELDS-ALL"
 label = "No act done at every accessible world strictly yields every actual concrete being"
 lean = "NoNecessaryActStrictlyYieldsAllAt"
 paraphrase = "Negation of STMT-NECESSARY-ACT-YIELDS-ALL: no act token of any output profile on the route's Ontic is both performed at every world accessible from w and strictly efficacious for every concrete individual existing at w."
-definitions = ["DEF-SELECTED-EFFECT-OUTPUT-PROFILE", "DEF-RIGID-ACT-STRICT-EFFICACY", "DEF-KANT-ONTOLOGICAL-MODEL"]
+definitions = ["DEF-SELECTED-EFFECT-OUTPUT-PROFILE", "DEF-RIGID-ACT-STRICT-EFFICACY", "DEF-KANT-ONTOLOGICAL-MODEL", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["DISAMB-CREATIVE-ACT-IDENTITY", "DISAMB-SELECTED-EFFECT-ACT-AND-CONDITIONS"]
 
 [[statement]]
