@@ -6,5 +6,5 @@
   "predicate": "alternative_to",
   "object_kind": "statement",
   "object_id": "7e5d2b9e-4c2d-4057-a8cc-83af64e044f0",
-  "note": "The truth-value-gap thesis in NEGATION_2 is the denial of exhaustiveness for the content predicate: a witness of it refutes exhaustiveness (gapGlutControls part 1), and the gap model satisfies it with exclusive negation and a holding content. Its classical sibling 39a0738c (NEGATION_1) is refuted from no premises; this one is not. Excluded middle as formalized concerns NEGATION_1, so the dispute sits at this bridge."
+  "note": "The truth-value-gap thesis in NEGATION_2 is the classical contradictory of exhaustiveness (bivalence) for the content predicate: a witness of it refutes exhaustiveness (gapGlutControls part 1), and the gap model satisfies it with exclusive negation and a holding content. Its classical sibling 39a0738c (NEGATION_1) is refuted from no premises; this one is not. Excluded middle as formalized concerns NEGATION_1 and is jointly satisfiable with it; read in NEGATION_2 it rivals the thesis only for a predicate under which a true disjunction has a true disjunct, so the dispute sits at this bridge."
 }

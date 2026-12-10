@@ -13,16 +13,19 @@ recording this module).
 `TruthCore.Logic.CaseNonContradiction.SomeCasePredicateContradictionTrue` and
 `TruthCore.Logic.SomeExcludedMiddleInstanceFails` state their rivals with Lean's
 logical negation (NEGATION_1, `LogicalNegation`), under which each is refuted
-from no premises. Their proponents use another sense: a negation of contents
-read against a predicate on contents (NEGATION_2, `ExpressedNegation`), which
-need not exclude (the glut, or dialetheic, thesis) and need not be exhaustive
-(the truth-value-gap thesis). Attribution deferred: analyst formulations.
+from no premises. This module states them in another sense, in which they are
+not refuted by definition: an involutive negation of contents read against a
+predicate on contents (NEGATION_2, `ExpressedNegation`), which need not exclude
+(the glut, or dialetheic, thesis) and need not be exhaustive (the
+truth-value-gap thesis, the denial of bivalence for the predicate; it rivals
+excluded middle only for a predicate under which a true disjunction has a true
+disjunct). Attribution deferred: analyst formulations.
 
 The two senses are distinct declarations, so a statement in one sense is not a
 statement in the other. `GapGlutControls` gives the exact passage between them
 (part 4): exclusion and exhaustiveness together make the expressed negation of
 a content hold exactly when the content fails. F1 and excluded middle, as
-formalized, concern NEGATION_1 and are compatible with both rivals; the dispute
+formalized, concern NEGATION_1 and are jointly satisfiable with both rivals; the dispute
 sits at the bridges `TruthPilot.NegationRespected` (exclusion) and
 `TruthNontriviality.NegationExhaustive` (exhaustiveness).
 -/
@@ -40,28 +43,34 @@ def LogicalNegation (p : Prop) : Prop := ¬ p
 
 /-- NEGATION_2, expressed negation of a content predicate: a type of contents,
 a predicate `truth` on them and a map `neg` taking a content to its expressed
-negation. Neither exclusion (`NegationRespected truth neg`) nor exhaustiveness
+negation, which is involutive (`neg_neg`). Neither exclusion
+(`NegationRespected truth neg`) nor exhaustiveness
 (`NegationExhaustive truth neg`) is part of the sense; each is a separate
-bridge. -/
+bridge. Involution is the only law placed on `neg`; De Morgan laws need
+conjunction and disjunction on contents, which this sense lacks, so which
+further laws make `neg` a negation stays open. -/
 structure ExpressedNegation (Content : Type) where
   truth : Content → Prop
   neg : Content → Content
+  neg_neg : ∀ p, neg (neg p) = p
 
-/-- The glut rival in NEGATION_2: some content and its expressed negation both
+/-- The rival to non-contradiction in NEGATION_2: some content and its expressed negation both
 satisfy the predicate. -/
 def SomeContentAndNegationHold {Content : Type} (N : ExpressedNegation Content) : Prop :=
   ∃ p, N.truth p ∧ N.truth (N.neg p)
 
-/-- The gap rival in NEGATION_2: some content such that neither it nor its
+/-- The gap thesis in NEGATION_2: some content such that neither it nor its
 expressed negation satisfies the predicate. -/
 def SomeContentAndNegationFail {Content : Type} (N : ExpressedNegation Content) : Prop :=
   ∃ p, ¬ N.truth p ∧ ¬ N.truth (N.neg p)
 
-/-- Transparency of the predicate for expressed negation: the expressed negation
-of a content holds exactly when the content fails, in NEGATION_1. Gap theories
-that keep the rival to excluded middle consistent need a predicate that is not
-transparent in this sense; with a transparent predicate a gap in a content
-gives `¬ truth p ∧ ¬ ¬ truth p`. -/
+/-- Transparency of the predicate for expressed negation with NEGATION_1: the
+expressed negation of a content holds exactly when the content fails, where
+"fails" is Lean's explosive negation. With such a predicate a gap in a content
+gives `¬ truth p ∧ ¬ ¬ truth p`, and a glut gives `truth p ∧ ¬ truth p`. This is
+not transparency in a theory's own logic: a naive truth predicate in a
+paraconsistent logic is transparent there without being transparent in this
+sense. -/
 def NegationTransparent {Content : Type} (N : ExpressedNegation Content) : Prop :=
   ∀ p, N.truth (N.neg p) ↔ LogicalNegation (N.truth p)
 
@@ -74,8 +83,8 @@ exclude, and some content fails, so the predicate is not trivial.
 exhaustive, and some content holds, so the predicate is not empty.
 (4) The bridge between the senses: with exclusion and exhaustiveness, the
 predicate is transparent for expressed negation (`NegationTransparent`).
-(5) A transparent predicate excludes both rivals, so the models of (2) and (3)
-are not transparent.
+(5) A predicate transparent with NEGATION_1 excludes both rivals, so the
+models of (2) and (3) are not transparent in that sense.
 Consistency and consequence of these encodings only; no defense of either
 rival. -/
 def GapGlutControls : Prop :=

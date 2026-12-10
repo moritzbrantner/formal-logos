@@ -11,7 +11,7 @@
   ],
   "connection_plan": {
     "target_statement_id": "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
-    "missing_bridge": "An application of this bridge to the contents of the case, which would give excluded middle read in NEGATION_2; with exclusion (ea573dda) it would make NEGATION_2 coincide with NEGATION_1 there (GapGlutControls part 4).",
+    "missing_bridge": "An application of this bridge to the contents of the case. With a disjunction on contents and truth closed under its introduction it would give excluded middle read in NEGATION_2; the converse needs primeness of the predicate for disjunction. With exclusion (ea573dda) it would make NEGATION_2 coincide with NEGATION_1 there (GapGlutControls part 4).",
     "blocker": "Which sense of negation the case uses for the predicates and contents on its root routes is not examined; no record states F1 or excluded middle in NEGATION_2, and the warrant of the two bridges for those contents is open (attempt c2e36b6e)."
   }
 }

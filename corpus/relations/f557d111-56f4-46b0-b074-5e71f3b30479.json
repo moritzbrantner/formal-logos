@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "7e5d2b9e-4c2d-4057-a8cc-83af64e044f0",
-  "note": "Tests the bridge at which the dispute over excluded middle sits: exhaustiveness alone excludes the gap rival, exclusion without exhaustiveness does not (the gap model, whose predicate is not transparent), and both together make the predicate transparent. Excluded middle (ee4ab504) as formalized concerns NEGATION_1 and Lean propositions and does not give this bridge. Navigation only."
+  "note": "Tests the bridge at which the dispute over bivalence for the predicate sits: exhaustiveness alone excludes the gap thesis, exclusion without exhaustiveness does not (the gap model, whose predicate is not transparent with NEGATION_1), and both together make the predicate transparent in that sense. Excluded middle (ee4ab504) as formalized concerns NEGATION_1 and Lean propositions and does not give this bridge. Navigation only."
 }

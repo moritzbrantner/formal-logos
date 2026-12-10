@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "a8babb0f-24ee-42bc-a947-84c87ccbd4c2",
-  "note": "Tests satisfiability without emptiness: the gap model satisfies the rival with exclusive negation that is not exhaustive and a holding content; exhaustiveness alone excludes it."
+  "note": "Tests satisfiability without emptiness: the gap model satisfies the gap thesis with exclusive negation that is not exhaustive and a holding content; exhaustiveness alone excludes it."
 }

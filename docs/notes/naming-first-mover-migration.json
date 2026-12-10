@@ -525,12 +525,12 @@
       "path": "corpus/statements/excluded-middle.json",
       "status": "repaired",
       "classification": "reused_unchanged_audit",
-      "finding": "Reviewed scope metadata correction: object-level ExcludedMiddle declaration and legacy floor basis/justification remain unchanged. The serious withholding position targets universal assertion; exact analyst global negation remains an unrefuted logical rival. Disagreement metadata includes that complement. Focused actual-record regression prevents floor-removal from turning instance-denial refutation into proof of global EM. 2026-11-08 type audit: excluded-middle statement links the existing p ∨ ¬p definition instead of administrative self-evident marking; its proposition, binding and self_evident status are unchanged. 2026-12-10 definitional-refutations audit (attempt c2e36b6e): the floor note now also cites the rival a8babb0f stated in NEGATION_2 and the open exhaustiveness bridge 7e5d2b9e; proposition, binding, basis, justification and rival list unchanged.",
+      "finding": "Reviewed scope metadata correction: object-level ExcludedMiddle declaration and legacy floor basis/justification remain unchanged. The serious withholding position targets universal assertion; exact analyst global negation remains an unrefuted logical rival. Disagreement metadata includes that complement. Focused actual-record regression prevents floor-removal from turning instance-denial refutation into proof of global EM. 2026-11-08 type audit: excluded-middle statement links the existing p ∨ ¬p definition instead of administrative self-evident marking; its proposition, binding and self_evident status are unchanged. 2026-12-10 definitional-refutations audit (attempt c2e36b6e, PR-2430 after its challenge): the floor note now also cites the gap thesis a8babb0f stated in NEGATION_2, its scope relative to excluded middle (primeness), and the open exhaustiveness bridge 7e5d2b9e; proposition, binding, basis, justification, disambiguation links and rival list unchanged.",
       "before": {
         "sha256": "279edc03ac8141e2a580cefd9c9998f4dd260565e154c5856b4735abdda3eaa8",
         "lean_declaration": "TruthCore.Logic.ExcludedMiddle"
       },
-      "reviewed_sha256": "76c3667a227602840e9413f640ff0a98365a665c6f397866240534f45d990f2b"
+      "reviewed_sha256": "34fb0ae1925b9540b55e5afd2f45396664914d2afacf3902016463014974ab08"
     },
     {
       "kind": "statements",

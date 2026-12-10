@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Logic.NegationGapGlut.gapGlutControls",
   "comparator_config": "results/21700406-be7e-47c8-bb7b-e7e27e77e6ed/comparator.json",
   "status": "solution-present",
-  "description": "Premise-free, zero-axiom controls for the rivals to non-contradiction and to excluded middle in NEGATION_2: each is excluded by exactly one bridge on the expressed negation, each is satisfiable with the other bridge and without triviality, both bridges together make the predicate transparent, so that NEGATION_2 coincides with NEGATION_1 of the predicate, and a transparent predicate excludes both rivals. Consistency and consequence of encodings only."
+  "description": "Premise-free, zero-axiom controls for the rival to non-contradiction and the gap thesis in NEGATION_2: each is excluded by one bridge on the expressed negation, each is satisfiable with the other bridge and without triviality, both bridges together make the predicate transparent with NEGATION_1, so that NEGATION_2 coincides with NEGATION_1 of the predicate, and a predicate transparent in that sense excludes both rivals. Consistency and consequence of encodings only."
 }
