@@ -586,3 +586,93 @@ fn the_lexicon_gate_fails_on_new_untraced_prose_only() {
     );
     assert_eq!(scout["scout"]["lines"], serde_json::json!([]));
 }
+
+/// The lexicon gate names the committed reviews (docs/reviews) of every
+/// sense a change attaches, not only of the changed entry: a sense added to
+/// an existing entry, and the senses of a new entry, so a sibling entry
+/// taking a sense a review rejected for another word still meets that
+/// review.
+#[test]
+fn the_lexicon_gate_names_reviews_of_attached_senses() {
+    let directory = TempDir::new("lexicon-reviews");
+    let root = directory.0.as_path();
+    git(root, &["init", "-q"]);
+    write(
+        root,
+        "corpus/lexicon-config.json",
+        r#"{"schema_version": 1, "strict": false, "strict_token_coverage": 0.95, "strict_scope": "changed"}"#,
+    );
+    const ENTRY: &str = "44444444-4444-4444-8444-444444444444";
+    const SIBLING: &str = "55555555-5555-4555-8555-555555555555";
+    const FIRST: &str = "77777777-7777-4777-8777-777777777777";
+    const SENSE: &str = "beb654a7-6666-4666-8666-666666666666";
+    for (id, label) in [
+        (FIRST, "CAUSE_1: first sense"),
+        (SENSE, "CAUSE_9: bundled sense"),
+    ] {
+        write(
+            root,
+            &format!("corpus/definitions/{id}.json"),
+            &format!(
+                r#"{{"id": "{id}", "label": "{label}", "term": "cause", "definition": "A sense.", "basis": "stipulative", "note": "fixture"}}"#
+            ),
+        );
+    }
+    let entry = |id: &str, lemma: &str, senses: &str| {
+        write(
+            root,
+            &format!("corpus/lexicon/{id}.json"),
+            &format!(
+                r#"{{"id": "{id}", "label": "{lemma} (technical)", "lemma": "{lemma}", "class": "technical", "definition_ids": [{senses}]}}"#
+            ),
+        );
+    };
+    entry(ENTRY, "cause", &format!("\"{FIRST}\""));
+    git(root, &["add", "-A"]);
+    git(root, &["commit", "-qm", "base"]);
+    git(root, &["tag", "BASE"]);
+
+    let review = |root: &Path| {
+        write(
+            root,
+            "docs/reviews/pr-0007.md",
+            "---\npr: 7\ntitle: Fixture\nkind: full\nreviewed: 2026-12-09\nreviewer: fixture\n\
+             verdict: repair\nrepairs: none\nrecords: none\n---\n\n## P1-1\n\n\
+             - beb654a7 bundles two senses; do not attach it to cause.\n",
+        );
+    };
+    review(root);
+    entry(ENTRY, "cause", &format!("\"{FIRST}\", \"{SENSE}\""));
+    entry(SIBLING, "causation", &format!("\"{SENSE}\""));
+    let output = Command::new(BINARY)
+        .arg("--root")
+        .arg(root)
+        .args(["lexicon", "check", "--base", "BASE"])
+        .output()
+        .unwrap();
+    assert!(
+        output.status.success(),
+        "{}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    let text = String::from_utf8(output.stdout).unwrap();
+    for path in [
+        format!("corpus/lexicon/{ENTRY}.json"),
+        format!("corpus/lexicon/{SIBLING}.json"),
+    ] {
+        assert!(
+            text.contains(&format!(
+                "review: lexicon: {path}: earlier reviews name the sense beb654a7 this change \
+                 attaches; read them before attaching it: docs/reviews/pr-0007.md (PR #7, lines 14)"
+            )),
+            "{text}"
+        );
+    }
+    let report = lexicon_gate(root);
+    let mentions = report["review_mentions"].as_array().unwrap();
+    assert_eq!(mentions.len(), 1, "{report}");
+    assert_eq!(
+        (mentions[0]["id"].clone(), mentions[0]["role"].clone()),
+        (SENSE.into(), "attached sense".into())
+    );
+}

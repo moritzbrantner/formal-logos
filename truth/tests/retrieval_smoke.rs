@@ -16,6 +16,7 @@ use std::{
 
 const BINARY: &str = env!("CARGO_BIN_EXE_truth");
 const STATEMENT_B: &str = "3be459bf-458d-516d-84b8-483b47465286";
+const DEFINITION_Y: &str = "c19a7817-3eb9-50cc-a600-ea9e3d725464";
 const ARGUMENT_BC: &str = "79139f8b-4871-5213-9292-b73e0ee11a7d";
 const PARAPHRASE: &str = "Every mover moves only insofar as it is in act.";
 const NOTE: &str = "docs/notes/mover-act.md";
@@ -402,6 +403,52 @@ fn committed_reviews_reach_every_research_view() {
             && text.contains("docs/reviews/pr-0042.md: PR #42 Narrow the mover premise"),
         "{text}"
     );
+
+    // Depth 2: STMT-B links DEF-X, which links DEF-Y; a later review naming
+    // only DEF-Y reaches the dossier, ranked after the review naming STMT-B.
+    let path = "corpus/definitions/00-DEF-X.json";
+    let mut definition: Value =
+        serde_json::from_str(&fs::read_to_string(root.join(path)).expect("DEF-X")).expect("JSON");
+    definition["definition_ids"] = serde_json::json!([DEFINITION_Y]);
+    write(
+        root,
+        path,
+        &serde_json::to_string_pretty(&definition).expect("JSON"),
+    );
+    write(
+        root,
+        "docs/reviews/pr-0044.md",
+        &format!(
+            "---\npr: 44\ntitle: Second sense\nkind: summary\nreviewed: not stated\nreviewer: not stated\n\
+             verdict: not stated\nrepairs: none\nrecords: none\n---\n\n- {} is too broad.\n",
+            &DEFINITION_Y[..8]
+        ),
+    );
+    let dossier = truth(root, &["dossier", STATEMENT_B, "--frontier-root", "STMT-C"]);
+    let hits: Vec<(&str, &str)> = dossier["review_mentions"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|hit| (hit["path"].as_str().unwrap(), hit["role"].as_str().unwrap()))
+        .collect();
+    assert!(
+        hits.contains(&("docs/reviews/pr-0044.md", "via linked definition")),
+        "{hits:?}"
+    );
+    let output = Command::new(BINARY)
+        .arg("--root")
+        .arg(root)
+        .args(["dossier", STATEMENT_B, "--frontier-root", "STMT-C"])
+        .output()
+        .expect("run truth");
+    let text = String::from_utf8_lossy(&output.stdout);
+    let (direct, linked) = (
+        text.find("- docs/reviews/pr-0042.md")
+            .expect("direct review"),
+        text.find("- docs/reviews/pr-0044.md")
+            .expect("depth-2 review"),
+    );
+    assert!(direct < linked, "{text}");
 
     write(root, "docs/reviews/pr-0043.md", "no front matter\n");
     let output = Command::new(BINARY)

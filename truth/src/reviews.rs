@@ -344,6 +344,19 @@ pub fn mentioning(root: &Path, targets: &[Target]) -> Result<Vec<Value>, String>
     Ok(out)
 }
 
+/// 0 for a record the view was asked about (a target or a shown lexicon
+/// entry), 1 for a record one link away, 2 for one two links away.
+fn rank(entry: &Value) -> usize {
+    let role = entry["role"].as_str().unwrap_or_default();
+    if role == "target" || role.starts_with("lexicon entry") {
+        0
+    } else if role.starts_with("via ") {
+        2
+    } else {
+        1
+    }
+}
+
 fn clip(text: &str) -> String {
     if text.chars().count() <= LINE_CHARS {
         return text.to_owned();
@@ -366,28 +379,18 @@ pub fn format_mentions(found: &[Value], limit: usize, lines_per_file: usize) -> 
         }
     }
     // Files whose findings name a target itself come first, then files whose
-    // PR changed a target, then files reached only through a linked record;
-    // newest PR first within each group (the order of `found`).
+    // PR changed a target, then the same for records reached through one
+    // link and through two; newest PR first within each group (the order of
+    // `found`).
     files.sort_by_key(|(_, entries)| {
-        let target = |entry: &&&Value| {
-            let role = entry["role"].as_str().unwrap_or_default();
-            role == "target" || role.starts_with("lexicon entry")
-        };
-        if entries.iter().filter(target).any(|entry| {
-            entry["lines"]
-                .as_array()
-                .is_some_and(|lines| !lines.is_empty())
-        }) {
-            0
-        } else if entries
+        entries
             .iter()
-            .filter(target)
-            .any(|entry| entry["changed_by_pr"] == true)
-        {
-            1
-        } else {
-            2
-        }
+            .map(|entry| {
+                let silent = entry["lines"].as_array().is_none_or(Vec::is_empty);
+                2 * rank(entry) + usize::from(silent)
+            })
+            .min()
+            .unwrap_or(usize::MAX)
     });
     let mut text = format!("\n{HEADER} ({BOUNDARY}):\n");
     if files.is_empty() {
@@ -420,14 +423,36 @@ pub fn format_mentions(found: &[Value], limit: usize, lines_per_file: usize) -> 
             first["verdict"].as_str().unwrap_or_default(),
             named.join(", ")
         ));
-        let mut lines: Vec<&Value> = entries
+        // Each line with the best rank of the records it names; the lines
+        // naming a direct target are kept under the cap before the others,
+        // and within a rank a heading naming the record (a finding's title,
+        // `### P2-6: the a7bb40e8 rewording …`) before body lines; the kept
+        // lines are shown in file order.
+        let mut lines: Vec<(usize, &Value)> = entries
             .iter()
-            .flat_map(|entry| entry["lines"].as_array().into_iter().flatten())
+            .flat_map(|entry| {
+                let rank = rank(entry);
+                entry["lines"]
+                    .as_array()
+                    .into_iter()
+                    .flatten()
+                    .map(move |line| (rank, line))
+            })
             .collect();
-        lines.sort_by_key(|line| line["line"].as_u64());
-        lines.dedup_by_key(|line| line["line"].as_u64());
+        lines.sort_by_key(|(rank, line)| (line["line"].as_u64(), *rank));
+        lines.dedup_by_key(|(_, line)| line["line"].as_u64());
+        lines.sort_by_key(|(rank, line)| {
+            let heading = line["text"]
+                .as_str()
+                .is_some_and(|text| text.starts_with('#'));
+            (*rank, !heading, line["line"].as_u64())
+        });
+        let total = lines.len();
+        lines.truncate(lines_per_file);
+        lines.sort_by_key(|(_, line)| line["line"].as_u64());
+        let lines: Vec<&Value> = lines.into_iter().map(|(_, line)| line).collect();
         let mut section = "";
-        for line in lines.iter().take(lines_per_file) {
+        for line in &lines {
             let here = line["section"].as_str().unwrap_or_default();
             if here != section && !here.is_empty() {
                 text.push_str(&format!("  under {}\n", clip(here)));
@@ -439,10 +464,10 @@ pub fn format_mentions(found: &[Value], limit: usize, lines_per_file: usize) -> 
                 clip(line["text"].as_str().unwrap_or_default())
             ));
         }
-        if lines.len() > lines_per_file {
+        if total > lines.len() {
             text.push_str(&format!(
                 "    … {} more lines (truth reviews ID, or --json)\n",
-                lines.len() - lines_per_file
+                total - lines.len()
             ));
         }
     }
@@ -568,6 +593,72 @@ mod tests {
         );
         assert!(format_mentions(&[], 5, 1).contains("- none"));
         fs::remove_dir_all(root).unwrap();
+    }
+
+    fn hit(path: &str, pr: u64, id: &str, role: &str, lines: &[u64]) -> Value {
+        let lines: Vec<Value> = lines
+            .iter()
+            .map(|line| serde_json::json!({"line": line, "section": "", "text": format!("finding {line} on {id}")}))
+            .collect();
+        serde_json::json!({"path": path, "pr": pr, "title": "T", "kind": "full", "verdict": "v",
+            "id": id, "role": role, "changed_by_pr": false, "lines": lines})
+    }
+
+    /// A file's lines naming the target itself are kept under the line cap
+    /// before lines naming only a linked record (so a finding late in a long
+    /// review is not cut), and files reached two links away come last.
+    #[test]
+    fn lines_and_files_naming_the_target_come_first() {
+        let found = [
+            hit(
+                "docs/reviews/pr-0009.md",
+                9,
+                "aaaaaaaa",
+                "via linked definition",
+                &[3],
+            ),
+            hit(
+                "docs/reviews/pr-0008.md",
+                8,
+                "bbbbbbbb",
+                "linked definition",
+                &[3, 4, 5],
+            ),
+            hit("docs/reviews/pr-0008.md", 8, "cccccccc", "target", &[90]),
+            hit(
+                "docs/reviews/pr-0007.md",
+                7,
+                "dddddddd",
+                "linked definition",
+                &[1],
+            ),
+        ];
+        // Within a rank a finding's heading naming the record outranks
+        // earlier body lines.
+        let mut titled = hit(
+            "docs/reviews/pr-0006.md",
+            6,
+            "eeeeeeee",
+            "linked definition",
+            &[2, 3, 40],
+        );
+        titled["lines"][2]["text"] = "### P2-6: the eeeeeeee rewording".into();
+        let text6 = format_mentions(&[titled], 5, 2);
+        assert!(
+            text6.contains("    line 2: finding 2 on eeeeeeee\n    line 40: ### P2-6"),
+            "{text6}"
+        );
+        let text = format_mentions(&found, 5, 2);
+        let order: Vec<&str> = text
+            .lines()
+            .filter_map(|line| line.strip_prefix("- docs/reviews/"))
+            .map(|line| &line[..7])
+            .collect();
+        assert_eq!(order, ["pr-0008", "pr-0007", "pr-0009"], "{text}");
+        assert!(
+            text.contains("    line 3: finding 3 on bbbbbbbb\n    line 90: finding 90 on cccccccc\n    … 2 more lines"),
+            "{text}"
+        );
     }
 
     #[test]

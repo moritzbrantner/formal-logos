@@ -817,13 +817,22 @@ entry) or a lexicon word, which stands for its entries. `--limit` bounds the
 files shown (default 12); `--json` lists everything under `review_mentions`.
 
 `context`, `dossier` and `related` append the same block after the notes block
-(JSON `review_mentions`), at most four lines per file, for the target records
-and the definitions and disambiguations they link; `brief TARGET` appends it
-for the statement, the requested record and the arguments concluding the
-statement; `semantics TARGET` appends it for the record and the definitions and disambiguations it links; `lexicon show` appends it for the shown entries and the definitions and disambiguations they list; `definitional-refutations`
-appends it for the listed rivals and relations; `lexicon check
---base` adds a `review: lexicon:` line naming the review files and lines for
-each entry whose senses or forms the change touches. The golden parity tests
+(JSON `review_mentions`), at most four lines per file, for the target records,
+the definitions and disambiguations they link, and the definitions those
+linked definitions link (depth 2); `brief TARGET` appends it for the
+statement, the requested record and the arguments concluding the statement;
+`semantics TARGET` appends it for the record and its links to the same depth;
+`lexicon show` appends it for the shown entries and the definitions and
+disambiguations they list; `definitional-refutations` appends it for the
+listed rivals and relations. Files whose finding lines name a target itself
+come first, then those whose PR changed a target, then those reached through
+one link, then through two; within a file the lines naming a target are kept
+under the four-line cap before the others, and within each rank a finding's
+heading that names the record before body lines. `lexicon check --base` adds a
+`review: lexicon:` line naming the review files and lines for each entry whose
+senses or forms the change touches, and for each sense such a change attaches
+(a sense added to an entry, every sense of a new or newly tracing entry), so a
+sibling entry taking a sense a review rejected still meets that review. The golden parity tests
 drop the block with the notes block. A finding is a reviewer's judgment at the
 reviewed revision: the view certifies nothing, and a missing hit is no
 evidence that nobody reviewed the record (the 2026-12-10 backfill kept only

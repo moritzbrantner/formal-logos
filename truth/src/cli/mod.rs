@@ -506,8 +506,9 @@ pub fn with_note_mentions(
 }
 
 /// Adds the committed reviews (`docs/reviews/`, owner direction 2026-12-10)
-/// that name one of `ids`, or a definition or disambiguation those records
-/// link, to a research view: `review_mentions` in the JSON and a text block
+/// that name one of `ids`, a definition or disambiguation those records
+/// link, or a definition those definitions link, to a research view (ranked
+/// in that order): `review_mentions` in the JSON and a text block
 /// after the notes block (both Rust only; the parity tests remove them with
 /// the notes block).
 pub fn with_review_mentions(
@@ -519,28 +520,39 @@ pub fn with_review_mentions(
     limit: usize,
 ) -> Result<(), Failure> {
     let mut pairs: Vec<(&str, &str)> = ids.iter().map(|id| (*id, "target")).collect();
-    for id in ids {
-        let Some(record) = truth::all_kinds()
+    let linked = |id: &str, field: &str| -> Vec<&str> {
+        truth::all_kinds()
             .iter()
             .find_map(|kind| corpus.get(kind, id))
-        else {
-            continue;
-        };
+            .and_then(|record| record.fields.get(field))
+            .and_then(Value::as_array)
+            .into_iter()
+            .flatten()
+            .filter_map(Value::as_str)
+            .collect()
+    };
+    // Depth 1: what the targets link; depth 2: the definitions those linked
+    // definitions link (a definition used only through another one).
+    let mut first: Vec<&str> = Vec::new();
+    for id in ids {
         for (field, role) in [
             ("definition_ids", "linked definition"),
             ("disambiguation_ids", "linked disambiguation"),
         ] {
-            for linked in record
-                .fields
-                .get(field)
-                .and_then(Value::as_array)
-                .into_iter()
-                .flatten()
-                .filter_map(Value::as_str)
-            {
-                if !pairs.iter().any(|(seen, _)| *seen == linked) {
-                    pairs.push((linked, role));
+            for id in linked(id, field) {
+                if !pairs.iter().any(|(seen, _)| *seen == id) {
+                    pairs.push((id, role));
+                    if field == "definition_ids" {
+                        first.push(id);
+                    }
                 }
+            }
+        }
+    }
+    for id in first {
+        for id in linked(id, "definition_ids") {
+            if !pairs.iter().any(|(seen, _)| *seen == id) {
+                pairs.push((id, "via linked definition"));
             }
         }
     }

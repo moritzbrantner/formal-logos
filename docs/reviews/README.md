@@ -47,8 +47,11 @@ records: <eight-digit id prefixes of the corpus records the PR changed, comma-se
 eight-digit prefix or legacy id) with the matching finding lines and their
 section headings, and marks the files whose PR changed the record. The same
 block ends `truth context`, `truth dossier` and `truth related`; `truth brief`,
-`truth semantics` and `truth lexicon show` include it too, and `truth lexicon check --base` names
-the reviews of every entry whose senses or forms a change touches. A finding
+`truth semantics` and `truth lexicon show` include it too, reaching the
+definitions and disambiguations a target links and the definitions those link
+(ranked after direct hits), and `truth lexicon check --base` names the reviews
+of every entry whose senses or forms a change touches and of every sense such a
+change attaches. A finding
 is a reviewer's judgment at the reviewed revision, not a proof, status or
 warrant: build on it or say why you depart from it.
 

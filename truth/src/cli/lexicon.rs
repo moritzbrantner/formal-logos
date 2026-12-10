@@ -246,41 +246,84 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     }
 }
 
-/// `check --base REV`: the diff-scoped gate (`lexicon::gate`). It fails
-/// (exit 1) when `strict` is set and a prose field new or changed since REV
-/// has an untraced word or an unlinked multi-sense word.
-fn base_gate(args: &Args, base: &str) -> Output {
-    let loaded = loaded(args)?;
-    let gate = lexicon::revision_gate(&args.root, &loaded, base)
-        .map_err(|message| (1, json!({"code": "revision_error", "message": message})))?;
-    let mut text = gate.format(base);
-    // Earlier review findings on every entry whose senses or traces change.
-    let mut changed: Vec<(&str, &str)> = Vec::new();
-    for (id, path) in gate
-        .sense_changes
-        .iter()
-        .map(|c| (c.id.as_str(), c.path.as_str()))
-        .chain(
-            gate.trace_changes
-                .iter()
-                .map(|c| (c.id.as_str(), c.path.as_str())),
-        )
+/// Earlier review findings (docs/reviews) on every entry whose senses or
+/// traces change, and on every sense such a change attaches: the senses a
+/// sense change adds, and all senses of an entry that is new or newly
+/// traces words. So a new or sibling entry taking a sense that a review
+/// rejected for another word still names that review.
+fn earlier_reviews(
+    args: &Args,
+    loaded: &Loaded,
+    gate: &lexicon::Gate,
+) -> Result<(String, Value), super::Failure> {
+    // (entry path, entry id, attached sense ids)
+    let mut changes: Vec<(String, String, Vec<String>)> = Vec::new();
+    let mut add = |path: &str, id: &str, senses: Vec<String>| match changes
+        .iter_mut()
+        .find(|(_, seen, _)| seen == id)
     {
-        if !changed.iter().any(|(seen, _)| *seen == id) {
-            changed.push((id, path));
+        Some((_, _, known)) => {
+            for sense in senses {
+                if !known.contains(&sense) {
+                    known.push(sense);
+                }
+            }
+        }
+        None => changes.push((path.to_owned(), id.to_owned(), senses)),
+    };
+    let entry = |id: &str| loaded.lexicon.entries.iter().find(|entry| entry.id == id);
+    for change in &gate.sense_changes {
+        // `added` holds `label [id8]`; the entry's current senses hold the
+        // full ids.
+        let mut senses: Vec<String> = entry(&change.id)
+            .map(|entry| {
+                entry
+                    .senses
+                    .iter()
+                    .filter(|sense| {
+                        change.added.iter().any(|added| {
+                            added
+                                .rsplit_once('[')
+                                .and_then(|(_, short)| short.strip_suffix(']'))
+                                .is_some_and(|short| sense.starts_with(short))
+                        })
+                    })
+                    .cloned()
+                    .collect()
+            })
+            .unwrap_or_default();
+        senses.sort();
+        add(&change.path, &change.id, senses);
+    }
+    for change in &gate.trace_changes {
+        let senses = entry(&change.id)
+            .map(|entry| {
+                entry
+                    .definition_ids
+                    .iter()
+                    .chain(&entry.disambiguation_ids)
+                    .cloned()
+                    .collect()
+            })
+            .unwrap_or_default();
+        add(&change.path, &change.id, senses);
+    }
+    let mut pairs: Vec<(&str, &str)> = Vec::new();
+    for (_, id, senses) in &changes {
+        pairs.push((id.as_str(), "lexicon entry"));
+        for sense in senses {
+            if !pairs.iter().any(|(seen, _)| seen == sense) {
+                pairs.push((sense.as_str(), "attached sense"));
+            }
         }
     }
-    let pairs: Vec<(&str, &str)> = changed
-        .iter()
-        .map(|(id, _)| (*id, "lexicon entry"))
-        .collect();
     let earlier =
         truth::reviews::mentioning(&args.root, &truth::reviews::targets(&loaded.corpus, &pairs))
             .map_err(error)?;
-    for (id, path) in &changed {
-        let found: Vec<String> = earlier
+    let cite = |id: &str| -> Vec<String> {
+        earlier
             .iter()
-            .filter(|hit| hit["id"] == *id)
+            .filter(|hit| hit["id"] == id)
             .map(|hit| {
                 let lines: Vec<String> = hit["lines"]
                     .as_array()
@@ -299,14 +342,41 @@ fn base_gate(args: &Args, base: &str) -> Output {
                     }
                 )
             })
-            .collect();
+            .collect()
+    };
+    let mut text = String::new();
+    for (path, id, senses) in &changes {
+        let found = cite(id);
         if !found.is_empty() {
             text.push_str(&format!(
                 "\nreview: lexicon: {path}: earlier reviews name this entry; read them before changing its senses: {}",
                 found.join("; ")
             ));
         }
+        for sense in senses {
+            let found = cite(sense);
+            if !found.is_empty() {
+                text.push_str(&format!(
+                    "\nreview: lexicon: {path}: earlier reviews name the sense {} this change attaches; read them before attaching it: {}",
+                    &sense[..8.min(sense.len())],
+                    found.join("; ")
+                ));
+            }
+        }
     }
+    Ok((text, json!(earlier)))
+}
+
+/// `check --base REV`: the diff-scoped gate (`lexicon::gate`). It fails
+/// (exit 1) when `strict` is set and a prose field new or changed since REV
+/// has an untraced word or an unlinked multi-sense word.
+fn base_gate(args: &Args, base: &str) -> Output {
+    let loaded = loaded(args)?;
+    let gate = lexicon::revision_gate(&args.root, &loaded, base)
+        .map_err(|message| (1, json!({"code": "revision_error", "message": message})))?;
+    let mut text = gate.format(base);
+    let (review_text, earlier) = earlier_reviews(args, &loaded, &gate)?;
+    text.push_str(&review_text);
     let value = json!({
         "schema_version": 1,
         "ok": !gate.failed(),
