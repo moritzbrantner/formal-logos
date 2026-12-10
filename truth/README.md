@@ -838,6 +838,58 @@ reviewed revision: the view certifies nothing, and a missing hit is no
 evidence that nobody reviewed the record (the 2026-12-10 backfill kept only
 what merged PR bodies and comments said).
 
+## `reuse-claims`
+
+`truth reuse-claims --base REV [--head REV]` (`truth::reuse_claims`; reuse
+audit, [`docs/notes/reuse-audit-2026-12-10.md`](../docs/notes/reuse-audit-2026-12-10.md))
+checks prose reuse claims against the Lean of the same diff, from REV to the
+working tree or to `--head`. Advisory: it always exits 0. `scripts/preflight.sh`
+and CI print it, and the preflight repeats its `scout: reuse:` lines at the end.
+
+- **Prose:** `docs/notes/**/*.md` and the string fields of
+  `corpus/<kind>/*.json` records that are new or changed since REV. A
+  sentence counts when the base version of the same note or field does not
+  contain it (whitespace collapsed).
+- **Claims:** a reuse verb ("reuses", "reused", "builds on", "imports",
+  "composes" and their forms). These do not count:
+  - the bare noun "import", "composed of", and a verb followed by a pronoun;
+  - a negated or hedged verb ("does not reuse", "should reuse", "claims to
+    reuse").
+
+  The claim's objects are the record ids (uuid, or eight hex digits with a
+  letter) and the backticked Lean names after the verb, up to the end of its
+  clause. For a passive ("X and Y are reused") they are the ids and names
+  before it.
+- **Targets:** a result (its `theorem` and Solution module), statement or
+  definition (its `lean_declaration`) that existed at REV, or a backticked
+  name whose last component REV's `TruthCore` declares. Records the diff adds
+  are its own work and are skipped.
+- **Backing:** a changed Lean file (any `.lean` except `TruthCore/Imports/`
+  aggregators) that names the declaration:
+  - fully qualified;
+  - by its last namespace segment (`ImitabilityPlurality.identityAndRankingLaws`);
+  - or by its short name, when that name is unique at REV, the file opens its
+    namespace, or the file imports a module whose name prefixes the
+    declaration.
+
+  For a result, an `import` of its Solution module also counts.
+- **Reuser:** when the record cited nearest before an active verb is a result
+  that existed at REV ("result X composes Y"), the claim is about that result.
+  It is checked in X's Solution module. When that record is another earlier
+  record, the claim is skipped.
+
+The text prints one summary line, a `backed:` line per backed claim and a
+`scout: reuse:` line per unbacked claim. With no changed Lean file, the
+remaining claims are counted as unchecked. `--json` lists every claim with
+`status` (`backed`, `unbacked` or `unchecked`), `target`, `reuser` and
+`backed_by`.
+
+The check reads text only. It does not find duplication that no prose claims
+to be reuse, reuse of a sense rather than a declaration, or claims made only
+in PR bodies; the [reuse review](../docs/systematic-corpus-loop.md#reuse-review)
+covers those. Validation on the audit's cases and a replay over 200 merged PRs
+are in the audit note, §4.
+
 ## `tree`
 
 `truth tree STATEMENT [--down N] [--up N] [--budget N] [--materialize-edge KEY]`

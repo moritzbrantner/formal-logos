@@ -37,6 +37,7 @@ pub mod prove_sweep;
 pub mod pyfmt;
 pub mod pyjson;
 pub mod related;
+pub mod reuse_claims;
 pub mod reviews;
 pub mod semantics;
 pub mod senses;
