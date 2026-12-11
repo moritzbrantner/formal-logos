@@ -456,3 +456,126 @@ weak partial grounding, distinguish the initial full-ground records and
 retain the constitutive rival. Its assessment records the earlier review
 at the right revision. No Lean declaration, premise or conclusion changed.
 No consequential finding remains for this scope.
+---
+pr: pending
+title: Equal lower sets and the exclusion of contingent existence
+kind: full
+reviewed: 5a0f1a809 challenge against 085dbf23c, d8974a1d6 re-check
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check)
+repairs: d8974a1d6 clarified the matched population and scope, and added a re-checked application to the producer input
+records: 642587c8, be8273b5, 571e8353, ceda2436, 0857a6c8, e1a964af, 62095162, d4f32fad, 2a2ba3d3, 78808cbd, c38e3d06, c5c584d0
+---
+
+# Independent semantic challenge of the Maxima continuation
+
+I reviewed `085dbf23c..5a0f1a809` with the earlier ValueSelection results held
+fixed. I read the Lean definitions, Challenge, Solution, spec, records and added
+note section. I did not rebuild the code or review later work here.
+
+## Scope repairs
+
+1. **P1, model carriers.** Lines 148–149 of the note say the first model
+   leaves the individual roster and world domain distinct. Both carriers are
+   literally Bool. What the model distinguishes is the roster from its
+   population at the selected world. The individual true is never present
+   under constantC. In the spec and 642587c8/e1a964af qualify the last
+   sentence correspondingly. Every individual **present somewhere** exists
+   at every world. No input makes every roster member present.
+
+2. **P1, which premises are incompatible.** At lines 174–177 the wording can
+   attribute the incompatibility with a contingent individual to the necessary
+   individual itself. The earlier rooted control in af35091a has both a
+   necessary and a contingent individual. It is the full equal-lower-sets,
+   permissive, exclusive, invariant and existence-through-realization bundle
+   that excludes contingency. Make the match with c94b5446 in line 141 and
+   62095162 explicit. Using the same Ontic fixes ExistsAt as well as access.
+   Sharing the Kripke frame alone permits the changing and constant worlds
+   of bc9351ac to differ over which individual exists.
+
+3. **Scope clarifications.** At lines 134–135 the proof of 78808cbd constructs
+   a comparison-preserving exchange inside the private uniqueMaximum proof
+   for a realized candidate and another undominated candidate. It does not
+   export a separate general exchange theorem. Attribute this to the proof
+   step. Read the single-scale claim in c38e3d06 and 571e8353 with exactly
+   the note's criterion. The codomain is linearly ordered and strict
+   comparison is equivalent to strict inequality of scores. An arbitrary
+   partially ordered scale does not suffice.
+
+These are interpretation and description repairs. The conditional implications
+stand without changing the existing proofs.
+
+## Positive case and competing account
+
+The operative order assumption c5c584d0 compares only the sets of candidates
+outranked by undominated candidates. Negative transitivity in the displayed
+positive disjunctive form suffices, and so does the exact score criterion.
+The proof of 78808cbd checks both sufficient conditions. For the realized
+candidate, variant exchanges preserve incoming comparisons because all
+are false, and outgoing comparisons by c5c584d0. The earlier selection
+result forces the realized candidate to be fixed by that exchange. It is
+therefore identical to any undominated candidate. When a world is supplied,
+REALIZATION_LAW_2 ensures the realized candidate exists. If there are no
+worlds, the universal persistence claim is vacuous. Existence through
+realization gives persistence, hence no ContingentAt witness. This defeats
+8828e960 for every supplied classification under the stated assumptions.
+No rule about variation of all facts or acts is licensed.
+
+The changing isolatedD control has two fixed maxima disagreeing on z and
+satisfies the other premises with bare X1. Candidate c outranks z, d does
+not. Conversely, in the earlier two-score example exchanging c and d
+preserves the comparison and moves either possible realized candidate.
+An eligibility rule may permit either even though selection of just one
+fails outcome invariance. A personal interpretation has the same options
+on these assumptions. Nothing supplies an agent, an intention, or a reason
+to demand invariance from just one side.
+
+The positive control under `better .cBetter` satisfies the five selection
+conditions and exhibits one present individual and another absent. The
+certificate leaves the concrete predicate unspecified in that control.
+The separate theorem 2a2ba3d3 uses 56f68b40 with CONCRETE_AND_ABSTRACT_6
+explicitly instantiated by HasEsseInRe, namely InAct at esse. It keeps the
+same individual through membership, giving 3853f342. Application to
+7fd2415a requires that same account and predicate throughout. This gives
+conditional support for b19ffd92 with the selection dependencies shared,
+without establishing that actual populations meet those requirements.
+
+## Reuse review
+
+I ran `truth related c5c584d0` and searched for matching order, swap and
+maximality laws. The nearest prior result bc9351ac fixes realized candidates
+under supplied relation automorphisms. Here ceda2436 gives a comparison
+condition from which the required exchange automorphism can be built.
+The Solution invokes selectionCertificate both for fixation and for the
+changing control. The earlier af35091a categorical law also excludes
+contingent existence but posits realization exactly at strict bests.
+Here the permissive law is used throughout. Its conclusion about a member
+of all undominated candidates underlies 7fd2415a, while be8273b5
+derives membership at every fixed maximum from the populated witness.
+The earlier GoodFavouring table da0125fd supplies the ranking definition
+through the imports. The model tests realization and population under that
+ranking. No new attribution, formal premise acceptance or independent
+metaphysical evidence follows from these examples.
+
+---
+
+# Re-check of d8974a1d6 against 5a0f1a809
+
+**ACCEPT at this scope.** I checked the seven-file delta including the
+worked application. The comparison now distinguishes the roster from its
+population, preserves both access and existence across the relevant uses,
+and states the exact score criterion. The persistence implication is
+qualified by existence somewhere. The stated conflict is with the full
+selection bundle, and the exchange is correctly identified as a proof step.
+
+The added `excludesProducerInput` in the same Solution instantiates the
+earlier persistence result with `m.ontic`. The arena `arenaOn` uses that
+same Ontic. A witness to ef6ba28b gives an existence fact at w and its
+failure at some accessible v. Coherence dfee0762 gives existence at w,
+persistence gives existence at v, and coherence in the other direction gives
+the same existence fact at v. The displayed hypotheses suffice without
+factivity, producer or well-foundedness requirements. This use does not
+assert an incompatibility merely from the presence of a necessary
+individual or eliminate a permissive account that declines invariance.
+The note identifies this as a worked Lean application beyond the unchanged
+certificate statement. No unresolved consequential finding remains here.
