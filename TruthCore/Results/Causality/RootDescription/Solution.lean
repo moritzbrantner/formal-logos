@@ -1,6 +1,7 @@
 module
 
 public import TruthCore.Causality.RootDescription
+public import TruthCore.Results.Causality.PerfectRootIntellectFromGovernor.Solution
 public import TruthCore.Results.Aquinas.SummaTheologiae.FirstBeingNoPotency.Solution
 public import TruthCore.Results.Causality.NecessaryClassicalGodRootControl.Solution
 
@@ -94,12 +95,9 @@ theorem identify {W Principle Respect : Type} (σ : Signature)
       Composite MatterForm Infinite Eternal HasIntellect HasWill := by
   obtain ⟨n, ⟨hp, hg, hi, hs, hf, hm, hr, hinf, himm, het, hint, hw⟩, _⟩ := hDesc
   have hmax := hp.2.2.2.1
-  have unique : ∀ x, IsMaximumIn p.InAct MoreIn p.esse x → x = n := by
-    intro x hx
-    rcases hEM (x = n) with he | hne
-    · exact he
-    · have hcause := hGenus x hx n (Ne.symm hne) hmax.1
-      exact (hp.1.2 x (hEsse x n hne hp.1.1 hcause)).elim
+  have unique :=
+    TruthCore.Results.Causality.PerfectRootIntellectFromGovernor.maximumEqualsActualRootAtBeing
+      m w p.InAct MoreIn p.CausesIn p.esse n hp.1 hmax.1 hEM hGenus hEsse
   have named := hNaming n hmax (hGenus n hmax) hg.2 hr unique
   have one : IsTheOneGod σ.IsGod n := fun x h => unique x (hGodMaximal x h)
   exact ⟨n, hp, hi, hf, hm, hr, named,
