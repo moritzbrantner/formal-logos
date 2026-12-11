@@ -1,0 +1,30 @@
+{
+  "id": "43334300-b926-427b-8501-68df46ddd0c8",
+  "label": "What must change when a rule selects one of two tied populations?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "8828e960-a161-497d-b5ae-3e6d8608687e",
+    "ac744eb8-e561-4443-87aa-43435558a7af",
+    "ee77f0af-4426-4018-af11-3e3b1fca0901",
+    "ed2c626a-7710-4c28-b6b0-544400e1570a",
+    "3db8c255-66b5-4f09-8f36-bcbe0673a81f",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Analyst comparison. Under equal lower sets and REALIZATION_LAW_2 a maximal candidate selected at a fixed input under FixedInput gives both exclusivity and invariance of realization. An invariant distribution over inputs fails to give this result. In the model the same comparison applies to both profiles. At each pair of inputs, each input alone leaves the two tied candidates open and both together determine which is realized. See docs/notes/selection-inputs.md.",
+  "blocker": "The data may be described independently of the outcome in the table. Which data are supplied in reality and why they explain this population remain open for both profiles. A choice between tied candidates need not rank either higher in value.",
+  "evidence": [
+    "88e84bd7-eb53-476d-b654-08a9d9bf71eb",
+    "616e08bb-27ef-482c-91de-e05219f7a278",
+    "e9897534-45b8-4f7d-a14f-ff918e66f040"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

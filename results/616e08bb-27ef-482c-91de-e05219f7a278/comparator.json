@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.ValueSelection.Inputs.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueSelection.Inputs.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.ValueSelection.Inputs.exclusiveOfFixedInput"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

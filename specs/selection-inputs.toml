@@ -1,0 +1,78 @@
+# X1 (#2145), analyst formulations with attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.ValueSelection.Inputs"
+results = "TruthCore.Results.Explanation.ValueSelection.Inputs"
+
+[[statement]]
+id = "ed2c626a-7710-4c28-b6b0-544400e1570a"
+label = "An equivariant selector gives a maximal candidate at some fixed input"
+lean = "FixedInput"
+definitions = ["92659621-336e-4c5a-86f7-e79198a2dd06", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "af3c27e5-bc8d-4451-91ea-f38d3d55959b", "578df098-de9e-4e44-86f9-0299825fa7c6"]
+paraphrase = "OPEN analyst premise. For every symmetry of the ranking, a one-to-one map of the inputs onto themselves is supplied. Selection after this map gives the image of the original selection under the symmetry. At least one input giving a maximal candidate is fixed by all these maps."
+
+[[statement]]
+id = "3db8c255-66b5-4f09-8f36-bcbe0673a81f"
+label = "A symmetric distribution and the selection of one population"
+lean = "InputCertificate"
+definitions = ["92659621-336e-4c5a-86f7-e79198a2dd06", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "af3c27e5-bc8d-4451-91ea-f38d3d55959b", "ceda2436-55df-4e00-9cd2-2f1b19188c80", "2dc3724c-be79-4811-bd7a-3dd559ea4d44", "f1457903-8e70-48ec-8263-c5d36a0e740d", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "49d330b6-ffef-4e18-b170-3eb1cb0a0191", "20cb08ea-64f1-4536-b8d4-6df9fb131052", "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c", "5a818c39-1ba6-4cce-adf6-246d1d49fd1e", "9e9af2c4-5938-4204-859b-fcf78d485e20", "0a465487-4d9a-4b41-80d7-687e71ff9b31"]
+paraphrase = "Analyst certificate. Take a one-to-one map of inputs onto themselves preserving their probability mass and a one-to-one map of outputs onto themselves. If selection respects these maps, the distribution of outputs gives equal mass to an output and its image. Under equal lower sets and the bare value foundation, if selection respects every symmetry of the ranking, then for every input giving a maximal candidate some symmetry sends that candidate to a different candidate and the corresponding map sends the input to a different input. One model has a fixed input giving a maximal candidate. In a different model the distribution of outcomes is invariant and the realization is not. Each of two inputs alone leaves both maximal candidates open. Together they fix the outcome, and different pairs can give that same outcome."
+
+[[argument]]
+id = "Invariant realization from selection at one fixed input"
+theorem = "invariantOfFixedInput"
+premises = ["c5c584d0-e312-45ec-82cc-c27121c92237", "72b709be-c320-4a86-8279-78b4b2235890", "ed2c626a-7710-4c28-b6b0-544400e1570a"]
+conclusion = "ac744eb8-e561-4443-87aa-43435558a7af"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Identify each realized candidate with the fixed maximum"
+meaning = "Selection at the fixed input gives a maximal candidate fixed by every symmetry. With equal lower sets, every maximal candidate is that candidate. By REALIZATION_LAW_2 each realized candidate is therefore fixed."
+description = "Conditional on equal lower sets, REALIZATION_LAW_2 and selection of a maximal candidate from a fixed input as in FixedInput. At each world every symmetry of the value order preserves realization."
+
+[[argument]]
+id = "Exclusive realization from selection at one fixed input"
+theorem = "exclusiveOfFixedInput"
+premises = ["c5c584d0-e312-45ec-82cc-c27121c92237", "72b709be-c320-4a86-8279-78b4b2235890", "ed2c626a-7710-4c28-b6b0-544400e1570a"]
+conclusion = "ee77f0af-4426-4018-af11-3e3b1fca0901"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Identify both realized candidates with the same fixed maximum"
+meaning = "Selection at the fixed input gives a maximal candidate fixed by every symmetry. Equal lower sets make it the only maximal candidate. Any two realized candidates at one world both equal it by REALIZATION_LAW_2."
+description = "Conditional on equal lower sets, REALIZATION_LAW_2 and selection of a maximal candidate from a fixed input as in FixedInput. At each world at most one candidate is realized."
+
+[[argument]]
+id = "Selection under a symmetry of the ranking with a further input"
+theorem = "inputCertificate"
+premises = []
+conclusion = "3db8c255-66b5-4f09-8f36-bcbe0673a81f"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare probability mass, fixed candidates and the outcomes left open by each input"
+meaning = "Sum over the inputs for each output. A one-to-one map onto the inputs preserving their mass preserves the sum at the corresponding output under the condition `Equivariant`. With equal lower sets a fixed maximal candidate would be the only maximal candidate. By existence through realization every individual present at the selected world would then exist everywhere, contrary to the bare value foundation. Test a single input with one highest candidate, then two inputs with two tied candidates."
+description = "The distribution of selected candidates can respect every symmetry and give mass greater than zero to exactly the maximal candidates while exclusive realization fails invariance. In the model with the bare value foundation the same ranking applies to both profiles. Neither input alone selects a population under DETERMINATION_2. Both together select it. No invariant level fixes the pair."
+
+[[argument.research_comparisons]]
+target_statement_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+rival_statement_id = "8828e960-a161-497d-b5ae-3e6d8608687e"
+sense_definition_id = "2dc3724c-be79-4811-bd7a-3dd559ea4d44"
+outcome = "model-witnessed"
+conditions = "Equal lower sets, exclusive realization, realization by an equivariant selector and a uniform distribution on the input pairs. The distribution of realized candidates respects the ranking symmetries."
+scope = "Four worlds with universal access. The two individuals count as concrete by stipulation. The two maximal candidates have disjoint populations."
+coverage = "The complete input table of the finite model. No claim about every value account."
+exclusivity = "The two populations are alternative outcomes in this model."
+witness = "Pair.table satisfies BareValueFoundationAt at the pair of false inputs. Membership at that pair fails at a world with different inputs."
+next_step = "Find a reason to admit or reject the supplied inputs for both interpretations of the selection."
+
+[[relation]]
+id = "The selection input tests invariance of realization"
+subject_kind = "argument"
+subject_id = "Selection under a symmetry of the ranking with a further input"
+predicate = "tests"
+object_kind = "statement"
+object_id = "ac744eb8-e561-4443-87aa-43435558a7af"
+note = "In the table the distribution is invariant but the selected population is not."
+
+[[relation]]
+id = "The selection input tests bare X1 under equal lower sets"
+subject_kind = "argument"
+subject_id = "Selection under a symmetry of the ranking with a further input"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8828e960-a161-497d-b5ae-3e6d8608687e"
+note = "The bare account here requires a change to the input under some symmetry for every selection of a maximal candidate."

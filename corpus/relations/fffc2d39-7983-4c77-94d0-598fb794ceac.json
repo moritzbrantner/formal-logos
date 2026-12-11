@@ -1,0 +1,10 @@
+{
+  "id": "fffc2d39-7983-4c77-94d0-598fb794ceac",
+  "label": "The selection input tests invariance of realization",
+  "subject_kind": "argument",
+  "subject_id": "88312197-0d0d-49da-bd01-c88a341011a3",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "ac744eb8-e561-4443-87aa-43435558a7af",
+  "note": "In the table the distribution is invariant but the selected population is not."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "92659621-336e-4c5a-86f7-e79198a2dd06",
+  "label": "Selection of a maximal candidate from a fixed input",
+  "term": "selection from a fixed input (FixedInput)",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.ValueSelection.Inputs.FixedInput",
+  "definition": "A function selects one candidate for each input. For each symmetry of the value order a one-to-one map of the inputs onto themselves is given. Selection after this map gives the image of the original selection under that symmetry. At least one input stays fixed under all these maps and gives a maximal candidate. This input need not be supplied at any world.",
+  "note": "Analyst formulation for #2145. A constant function giving a fixed maximal candidate on a single input meets the condition. A rule with a fixed distribution over inputs need not meet it. The maps and the function are supplied. Whether they describe how a population is realized remains open. See docs/notes/selection-inputs.md.",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "af3c27e5-bc8d-4451-91ea-f38d3d55959b",
+    "578df098-de9e-4e44-86f9-0299825fa7c6"
+  ]
+}
