@@ -1,0 +1,19 @@
+{
+  "id": "33d355de-746d-4c9c-a129-1b1ab5dc1a07",
+  "label": "Local descent from factivity and well-founded reasons",
+  "premise_statement_ids": [
+    "b0a92232-c0e9-4436-a4ed-86b76b131f83"
+  ],
+  "conclusion_statement_id": "9429cd6e-f55c-4acf-98a7-b6606d3584cb",
+  "inference_ids": [
+    "238e30e8-a80b-4e97-a239-a3458ba962b8"
+  ],
+  "meaning": "Well-foundedness of reasons at w gives accessibility under nonempty paths between existence facts at each individual. Factivity on the first step of a path gives truth at w of its first fact.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

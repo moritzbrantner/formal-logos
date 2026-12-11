@@ -1,0 +1,16 @@
+{
+  "id": "a28b00db-dc09-4f6a-b91d-418a3b2c4f92",
+  "label": "A necessary actual root by local descent (inference)",
+  "input_statement_ids": [
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "9429cd6e-f55c-4acf-98a7-b6606d3584cb",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "ef6ba28b-9f42-4798-b939-69429cb34216",
+    "2aa97789-8e53-4662-9e37-3690fbfe19db"
+  ],
+  "output_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "rule": "Apply the support path premise at the minimal eligible existence fact.",
+  "meaning": "Local descent and ancestry give a minimal existence fact of a concrete individual present at w and throughout its accessible worlds. If it had any actual concrete ground, some such ground would supply an earlier existence fact of a concrete individual, contrary to minimality.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

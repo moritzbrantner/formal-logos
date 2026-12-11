@@ -1,0 +1,15 @@
+{
+  "id": "b870eaa5-fe3e-4e0e-b61f-ce237b666840",
+  "label": "Necessary concrete existence by local descent (inference)",
+  "input_statement_ids": [
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "9429cd6e-f55c-4acf-98a7-b6606d3584cb",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "ef6ba28b-9f42-4798-b939-69429cb34216"
+  ],
+  "output_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "rule": "Choose a minimal eligible existence fact at or earlier than the selected one.",
+  "meaning": "Among the selected fact and earlier existence facts, take those that are contingent or concern concrete individuals. A minimal one is true here and cannot be contingent by the ancestry premise. Coherence and classical logic give the same concrete individual at w and all accessible worlds.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

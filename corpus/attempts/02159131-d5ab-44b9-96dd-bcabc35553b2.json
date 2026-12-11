@@ -1,0 +1,32 @@
+{
+  "id": "02159131-d5ab-44b9-96dd-bcabc35553b2",
+  "label": "How far must descent among existence facts extend?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "b0a92232-c0e9-4436-a4ed-86b76b131f83",
+    "9429cd6e-f55c-4acf-98a7-b6606d3584cb",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "26e31bb4-2ed7-4886-97db-8c6cf8194f94",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "2aa97789-8e53-4662-9e37-3690fbfe19db"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "The global premise implies local descent. With coherence, ancestry and a contingent existence fact, local descent gives necessary concrete existence. The support path premise gives a necessary actual root. The mixed model satisfies those premises even with an infinite chain of other reasons for the selected fact and a separate regress among existence facts. The omission search could not represent the arena truth field. Explicit models separate failure of descent from a false earlier fact. See docs/notes/local-descent.md.",
+  "evidence": [
+    "7dbdabbe-f624-46a1-9694-8020ca44a9cb",
+    "993c5fb1-9741-4ae8-9e7f-bd470be60485",
+    "04f1fcc5-43ff-4066-b3b6-2d569704a01b",
+    "cc4fc7f8-6d1f-479c-b62e-51247f5f600b"
+  ],
+  "blocker": "The regress gives each existence fact a true reason that guarantees it at accessible worlds. Whether explaining a particular instance demands any further source remains open. Test a proposed restriction on the earlier individuals against cases with independent contributions by each and against purely inherited contributions.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}
