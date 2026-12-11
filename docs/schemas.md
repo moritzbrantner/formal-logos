@@ -190,7 +190,7 @@ no new source attribution, and no premise discharge. The attribution transfer
 needs universal possession beyond the approach reading; strict primacy,
 creature coverage and the primary's causal clause are omitted because this
 conclusion differs from #386's genus-principle derivation, not because those
-conditions were refuted. See [maximum-order-schema.md](maximum-order-schema.md)
+conditions were refuted. See [maximum-order-schema.md](notes/maximum-order-schema.md)
 for the exact proof composition, controls, premise comparison and source limits.
 
 ## Retorsion for global underminers (#515)

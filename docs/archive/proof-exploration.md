@@ -1,5 +1,7 @@
 # Proof exploration
 
+> **Historical record.** This page describes finished or retired work and is kept as evidence. It gives no current instructions; start from the [docs map](../README.md).
+
 The explorer's interactive bidirectional proof search over the `/graph` network
 was retired with the legacy frontend (#2236). Exact-ID compositions remain
 proposals until recorded: a proposed meeting of recorded arguments is not a new
@@ -89,21 +91,21 @@ paradox was known and the route was new.)
 ### What we already do
 
 - **Countermodels per step.** Omission countermodels (for example
-  `premisesNeeded` in [act-potency-theory.md](act-potency-theory.md)) and the
+  `premisesNeeded` in [act-potency-theory.md](../act-potency-theory.md)) and the
   registered finite models with `truth models --check/--argument`
-  ([finite-models.md](finite-models.md)) play Nitpick's role, but certified in
+  ([finite-models.md](../finite-models.md)) play Nitpick's role, but certified in
   Lean instead of found by a model finder.
 - **Hidden premises become explicit.** Where [AFP-Lowe] adds "abstractness is
   essential" or axiom B to make C10 valid, invariant 9 forbids adding it silently.
   It becomes an explicit, unattributed open premise or a candidate, and the
   frontier counts it.
 - **Inconsistency as a result.** The configuration elimination loop
-  ([configuration-elimination-loop.md](configuration-elimination-loop.md)) and
+  ([configuration-elimination-loop.md](../configuration-elimination-loop.md)) and
   theory verdict hygiene (#471) certify minimal inconsistent cores and
   satisfiable omissions, and report unknown otherwise.
 - **No artifactual theorems.** Frozen Challenges, bind-check and the rule
   "existence of a witness versus properties of the particular witness"
-  ([agent operations](agent-operations.md#8-self-sweep-before-requesting-review),
+  ([agent operations](../agent-operations.md#8-self-sweep-before-requesting-review),
   step 8) keep facts about one model from passing as theorems of the theory.
 
 What we do **not** adopt is charity as a proof rule. [FB19] discards
@@ -115,7 +117,7 @@ argument with its own statements, not a revision of the old claim.
 ### How rounds fit argument-first work
 
 Reformalization rounds answer the **decisive fork** of an end-to-end case
-([argument-first method](systematic-corpus-loop.md#bounded-investigations-and-integration),
+([argument-first method](../systematic-corpus-loop.md#bounded-investigations-and-integration),
 #565). They do not split every sentence. [AFP-Lowe] works the same way: the
 whole argument is formalized first, and each round changes only the hypothesis
 that the current countermodel to the *main* conclusion points at. A round here:

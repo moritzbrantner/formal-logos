@@ -1,5 +1,7 @@
 # S4 collapse pockets
 
+> **Historical record.** This page describes finished or retired work and is kept as evidence. It gives no current instructions; start from the [docs map](../README.md).
+
 This is a stipulated mathematical experiment for #265 over the shared modal
 fixture. It does not identify metaphysical possibility, attribute a modal system
 to Hume, establish real-world contingency or prove a cosmological conclusion.

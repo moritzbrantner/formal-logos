@@ -594,7 +594,7 @@ that the patient lacks must differ numerically from the patient in that
 inference. The [new argument](../../corpus/arguments/11fff6b8-4613-4cf7-9026-85a5476736d8.json)
 uses one mover in act (`6b9fedc2`) and the moved patient's lack of the completed
 actuality (`811fe80c`), yielding `5588083c`. The existing full
-[`primaViaFromBeingInAct` result](../../corpus/results/d337ab29-f593-5b30-b830-ebbc093d6e33.json)
+[`primaViaFromBeingInAct` result](../../corpus/results/AQUINAS-ST-I-Q2-A3-PRIMA-VIA-FROM-BEING-IN-ACT.json)
 already bypasses the universal mover-actuality derivations via a different
 bundle. The assignment of `InAct` must remain fixed across each chosen bundle.
 An organism's active motor and its undergoing displacement have different

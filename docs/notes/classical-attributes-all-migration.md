@@ -192,7 +192,7 @@ Next coherent scope: full-description naming and first-mover/maximal-being
 identity (`MaximeEnsIsGodViaFullDescription`, `FirstMoverIsMaximeEns`), then their
 immediate root compositions. Audit those witness transports and separately
 check equality-decision interfaces while preserving the First Way's distinct
-existence-disjunction premise. The [current handoff](../proposition-structure.md#current-handoff-bounded-corpus-migration)
+existence-disjunction premise. The [current handoff](../proposition-structure.md)
 remains the one delivery handoff.
 
 ## Root-to-attribute configurations (#826, 2026-10-31)

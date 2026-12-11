@@ -1,6 +1,6 @@
 ---
 date: 2026-12-10
-where: "owner direction, 2026-12-10 (AGENTS.md, [committed reviews](docs/systematic-corpus-loop.md#committed-reviews))"
+where: "owner direction, 2026-12-10 (AGENTS.md, committed reviews in `docs/systematic-corpus-loop.md`)"
 ---
 **Review Findings Are Committed, Retrievable And Cited.** Every independent
 semantic challenge, re-check and delta review is committed to

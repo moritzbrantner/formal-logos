@@ -15,6 +15,8 @@ The MVP deliberately keeps source evidence, proposition identity, source interpr
 
 The public Palomar registry currently targets research mathematics. This repository therefore uses Palomar's mechanical architecture without pretending that its philosophical entries are public Palomar registrations.
 
+The repository is `formal-logos`; `truth-core` is its former name and survives in package and tool names. Agents and contributors start from [AGENTS.md](AGENTS.md) and the [docs map](docs/README.md).
+
 ## Read the current findings
 
 The [current case for God’s existence](https://moritzbrantner.github.io/formal-logos/case/god-exists/) brings together recorded judgments and the arguments that use them. From the repository root, build the CLI with `cargo build --locked --release -p truth`. Then try any of these commands.

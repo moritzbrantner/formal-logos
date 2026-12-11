@@ -73,7 +73,7 @@ The two owner statements of 2026-11-25 quoted in #2183 are in A, Lean first and 
 - A, opening table: the standing of each cited document, as the old text gave it ("Follow the systematic research loop", "follow the configuration elimination loop", "read docs/catholic-case.md first", "See …" for the references).
 - A, Review guidelines, item 4: the existing Substantive Objection Standard P1 is listed beside the other P1s, and the claim-vs-type gaps of old step 8 are named under the existing "claims more than its source or theorem supports" P1, so `@codex review` sees them. Old step 8 already called them "most review P1s".
 - OPS: the analyst-formulation sentence before step 1 (from Logic first), the batch-generator pointer after step 5 (from Exploration and batch certification) and "(including the connectivity and placement gates)" in step 8 (true of `scripts/preflight.sh`).
-- Pointers outside the moved text now name OPS: `.github/pull_request_template.md`, `docs/proof-exploration.md` (step 8) and the `scripts/convert_to_module.py check` hint (step 5).
+- Pointers outside the moved text now name OPS: `.github/pull_request_template.md`, `docs/archive/proof-exploration.md` (step 8) and the `scripts/convert_to_module.py check` hint (step 5).
 - A, Permanent invariants: the condensed list states that the full wording in OPS governs.
 - `scripts/agent_service.py` docstring: a stale pointer to a nonexistent AGENTS.md section, "Local server experiment for the next workloop", now names "Local Lean preview service".
 
