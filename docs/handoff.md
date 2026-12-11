@@ -118,10 +118,12 @@ Evidence through `029358b68`, baseline `77c3aafe0`. Analyst formulations.
 - [Compact ancestry](notes/compact-ancestry.md) gives finite paths from
   roots despite possible infinite chains. Compactness, closed ancestry
   and acyclicity remain assumptions. Coverage of located occupants then
-  excludes occupant N2 in an inhabited population. If every contingent
-  concretum is located, the unlocated root is necessary. A located
-  fundamental field can instead accept the path argument through root
-  access and contingent grounding while denying coverage of all occupants.
+  excludes occupant N2 in an inhabited population. With excluded middle,
+  requiring every contingent concretum here to be located makes that
+  unlocated root exist at every accessible world. Roothood is local to
+  the selected world. A located fundamental field can accept the argument
+  through root access and contingent grounding while denying coverage of
+  all occupants.
 - [Selection inputs](notes/selection-inputs.md) sharpen the X1 comparison.
   Under equal lower sets for maxima and permissive realization, an
   equivariant selector with a fixed input giving a maximal population
@@ -133,9 +135,12 @@ I provisionally favor local descent over global termination for the
 existence argument because it tolerates unrelated regresses and keeps
 the same witness. This preference concerns the scope sufficient for
 the inference. Adequacy of an explanation by a prior individual's
-existence remains a separate question. A concrete earlier individual
-or a further contingent existence fact must actually occur in the
-reason paths for the ancestry premise. The ranking alone cannot meet
+existence remains a separate question. For each contingent existence
+fact, `a96fb7a4` requires some nonempty reason path to it starting at
+a contingent existence fact or the existence fact of a concrete individual.
+That premise alone does not ensure distinctness or truth of every earlier
+fact. Local descent supplies truth for the existence facts earlier than
+the selected starting fact. The ranking alone cannot meet
 that demand merely by specifying which outcomes are maximal.
 The two tests of independent inputs and received contributions above
 would bear on whether to accept it. No unconditional verdict on God
