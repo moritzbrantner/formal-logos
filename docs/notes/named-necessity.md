@@ -14,10 +14,16 @@ the supplied GOD_4 predicate. The proof never assumes a named individual.
 
 1. [Local descent](local-descent.md) uses agreement of existence facts
    with existence, one contingent existence fact, the local condition
-   `9429cd6e` and an earlier concrete existence fact for each contingent one.
-   It reaches a concrete individual with no earlier such fact and whose
-   absence at an accessible world would contradict that minimality.
-   If a concrete ground of a necessary individual supplies a reason path
+   `9429cd6e` and the ancestry premise `a96fb7a4`. For each contingent
+   existence fact, some earlier existence fact must concern a concrete
+   individual **or** itself be contingent. Start at the fact supplied by
+   local descent and minimize among it and its predecessors meeting this
+   disjunction. The minimum cannot be contingent, since ancestry would
+   then give an earlier eligible fact. It therefore concerns a concrete
+   individual. Truth here and agreement at each world exclude its absence
+   anywhere accessible. No earlier existence fact concerns a concrete
+   individual. If any supported necessary actual concretum has some
+   actual concrete ground whose existence supplies a reason path
    (`2aa97789`), this individual is also a root here.
 2. Distinct simple priority would supply a ground, so the root is first.
    Present existence gives actuality in being. The grade rule gives a
@@ -98,5 +104,5 @@ source. It cannot grant the full descent argument, which independently
 of naming excludes the absence of the selected root. The formal comparison
 does not establish the metaphysical possibility of the alternative world.
 A substantive reason why its actual causal role precludes the source's
-absence, or a defense of the earlier concrete existence requirement against
+absence, or a defense of the ancestry disjunction against
 a law with independently grounded inputs, would change this assessment.
