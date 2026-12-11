@@ -285,9 +285,8 @@ lines in Python's order, byte for byte; on failure stderr is Python's
 
 The port is complete, and `truth check` is the corpus gate: CI's corpus job
 and the worker contract (`AGENTS.md`, `docs/worker-startup.md`) run it, as
-they run `truth frontier` and `truth frontier-diff` for the premise report,
-and `scripts/merge_queue.py` runs it after merging main. `scripts/corpus.py
-check` was retired in #954 R3.
+they run `truth frontier` and `truth frontier-diff` for the premise report.
+`scripts/corpus.py check` was retired in #954 R3.
 
 Ported: record loading and ID indexes; the per-kind passage manifest schema
 (`source_evidence.validate_manifest`: text witness, media span, web snapshot,
