@@ -18,7 +18,7 @@ index cannot retrieve the answers:
 * candidate: the single `truth brief` or `truth novelty` call of the case.
 
 A reference counts as surfaced when its token appears in the workflow's
-combined output (a lexical proxy, as in `context_benchmark.py`); this measures
+combined output (a lexical proxy); this measures
 retrieval, not understanding. Distinction patterns test whether the output
 itself states a boundary (conditional consequence, unknown issue data, stale
 snapshot, open rival). Nothing here changes a premise, frontier or status.
