@@ -12,7 +12,7 @@
   "inference_ids": [
     "a28b00db-dc09-4f6a-b91d-418a3b2c4f92"
   ],
-  "meaning": "Local descent and ancestry give a minimal existence fact of a concrete individual present at w and throughout its accessible worlds. If it had any actual concrete ground, some such ground would supply an earlier existence fact of a concrete individual, contrary to minimality.",
+  "meaning": "With coherence, a contingent existence fact, local descent and ancestry, some concrete individual x exists at w and every accessible world. No existence fact of a concrete individual is earlier than the existence fact of x. If x had any actual concrete ground, the support path premise would give just such an earlier fact from some such ground.",
   "definition_ids": [
     "0671e02a-85d8-4a82-b733-898e4addd3c7",
     "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
