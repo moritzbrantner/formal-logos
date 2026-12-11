@@ -22,6 +22,7 @@ public import TruthCore.Results.Explanation.ConservativeReasonExpansion.Solution
 public import TruthCore.Results.Explanation.ContainedSelection.Solution
 public import TruthCore.Results.Explanation.ContingentExistenceScope.Solution
 public import TruthCore.Results.Explanation.ContingentPSRProjection.Solution
+public import TruthCore.Results.Explanation.ContributionDescent.Solution
 public import TruthCore.Results.Explanation.DisjunctionGround.Solution
 public import TruthCore.Results.Explanation.EmptyHistoryCausalAvailability.Solution
 public import TruthCore.Results.Explanation.EmptyHistoryCountControl.Solution
@@ -95,6 +96,7 @@ public import TruthCore.Results.Explanation.TruthmakerTheories.TruthSets.Solutio
 public import TruthCore.Results.Explanation.UltimateAdequacy.Solution
 public import TruthCore.Results.Explanation.ValueSelection.Inputs.Solution
 public import TruthCore.Results.Explanation.ValueSelection.Maxima.Solution
+public import TruthCore.Results.Explanation.ValueSelection.Signal.Solution
 public import TruthCore.Results.Explanation.ValueSelection.Solution
 public import TruthCore.Results.Explanation.WeakAccountNecessaryBeing.Solution
 public import TruthCore.Results.Explanation.WellFoundedSource.Solution

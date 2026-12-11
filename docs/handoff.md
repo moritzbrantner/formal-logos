@@ -27,12 +27,13 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-Test whether either a personal decision or an impersonal draw has
-independently specified inputs that explain this population under the
-same ranking. Trace any needed concrete bearer through the
-[ancestry disjunction](notes/existence-ancestry.md). Test whether a
-stage can contribute something of its own while receiving other inputs.
-Keep #2145 lanes 2–5 deferred.
+Test the move from one contribution to joint sufficiency. Compare the
+source path in [contribution descent](notes/contribution-descent.md)
+with the existing joint derivation results in ExplanatoryClosure.
+For the [description before naming](notes/root-description.md), test
+whether a root's possession of perfection can warrant intellect on the
+existing self-apprehension route without generalizing to all immaterial
+individuals. Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -145,3 +146,49 @@ that demand merely by specifying which outcomes are maximal.
 The two tests of independent inputs and received contributions above
 would bear on whether to accept it. No unconditional verdict on God
 or on whole rival worldviews follows.
+
+## Description and rival tests on 2026-12-12
+
+Analyst formulations through `6f47b5b30`, baseline `707b08352`.
+
+- [Description before naming](notes/root-description.md) derives
+  `f70d202f` without either theological field. The
+  [application](../TruthCore/Results/Causality/RootDescription/Applications.lean)
+  starts from local descent, a contingent existence fact and the other
+  assumptions laid out there. One and the same individual exists here
+  and at every accessible world, is the unique actual root here and has
+  the eight represented attributes. Under this description, `1230877b`
+  proves that `da3facd6` holds exactly when GOD_4 applies to that root
+  alone and the signature's attribute field holds there. The naming,
+  converse and attribute rules with causal premises and excluded middle
+  suffice via `d04c0d70`.
+- [Contribution descent](notes/contribution-descent.md) can supply
+  `d516423a` with `e3912d37` in place of local descent. Keep agreement
+  of existence facts, ancestry, a contingent starting fact and the
+  support path premise. Truth of earlier existence facts at one such
+  start and a single finite path from an eligible graph source to it
+  suffice even with endless branches. The source-free model permits a
+  new input at each stage. For transmission with inputs only at sources,
+  its rules permit both universal presence and universal absence.
+- [Selection and evidence](notes/selection-signal.md) tests two rules
+  for realizing tied maxima. With uniform inputs in both tables, the
+  public code and population together leave the rules underdetermined.
+  A separately recorded signal on a common scale distinguishes them at
+  code 1. Neither rule identifies agency. Under existence through
+  realization, matching every accessible realization at the selected
+  signal in the sense of `8ccc1d31` and sharing an actual concrete
+  individual there as in `edafca99` suffice for necessary concrete
+  existence. The tables separate these two demands.
+
+I prefer the finite path over termination when tracing a single
+contribution. The equivalence with transmission in every solution
+supplies no fresh warrant for a source. The regress account can accept
+the pattern as primitive. Likewise a primitive impersonal draw and a
+personal decision can each implement either selection rule. Evidence
+of one bearer across signals of the same value would matter where the
+same signal permits the required matches. Neither table establishes
+such evidence for the world. The personal interpretation gains its
+force from combining priority, necessity and cognitive capacities in
+one witness. Its decisive remaining burden here is why a source with
+that causal role should understand anything. The earlier capacity
+models keep this question open even with a recipient who understands.
