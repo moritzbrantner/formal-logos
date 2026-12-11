@@ -28,3 +28,16 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 ## Next step
 
 Land the open curation PRs; integrate lane 1 after its independent semantic challenge.
+
+## Local investigations on 2026-12-11
+
+The working branch `research/foundation-comparison` carries lane 1 at `4d11610a9` on
+`ca2ae0d42` for independent challenge. Two questions can proceed independently.
+
+- For #2145, does a fixed value ordering determine which population exists under
+  exclusive permissive realization? Test `8828e960` against `b19ffd92`, using
+  the same standard for any chooser restricted to that information.
+- For #2316, when does the exercise depend constitutively on the very existence
+  it supplies? Test `7ff89ef4` upstream of `0bdcf366` at the main baseline.
+  This concerns actual productive dependence and uses no value ordering.
+  Conversely the first question needs no ban on self-support.
