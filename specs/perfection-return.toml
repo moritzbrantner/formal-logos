@@ -1,0 +1,80 @@
+# Analyst comparison on one grades frame. Attribution deferred.
+[batch]
+vocab = "TruthCore.Causality.PerfectionReturn"
+results = "TruthCore.Results.Causality.PerfectionReturn"
+
+[[statement]]
+id = "8aa21d70-1e89-445e-b8c5-7ed093f7adf9"
+label = "No recipient gives a perfection it has back to the universal CAUSE_2 of its esse"
+lean = "NoReturn"
+definitions = ["211a6432-8b8f-53ed-85e3-75173bb15b24", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "5cbd5a0a-9055-4b69-af39-bd0bff1279fd", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "00e0d443-eb39-56a3-9179-9c8852ca4a2b"]
+paraphrase = "Open analyst premise. Suppose c causes the esse of every other bearer of esse. For any distinct x whose esse c causes and any respect r in which x is in act, x does not cause c to be in act in r. The respect may be esse. This uses CAUSE_2 throughout. It says nothing about a pair lacking such a c, and asserts no instance of such a source."
+
+[[statement]]
+id = "8b935c1d-9af6-453f-a9bf-e9134bdcb094"
+label = "Transfer of perfections under three tests of the limits of the maximum argument"
+lean = "Control.Checks"
+definitions = ["211a6432-8b8f-53ed-85e3-75173bb15b24", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "5cbd5a0a-9055-4b69-af39-bd0bff1279fd", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "16f8a1e0-056e-4b3f-9915-931ea436323a", "5766de66-8a37-5b04-aa65-9eec53319f50", "ad844320-77ce-5786-96d7-4b02f874269d", "486bb45e-c4a2-5ba5-8b12-498a24eb1678", "a2a8de58-42e0-5481-b7fb-848ae8602036", "365e2a20-269f-5f0b-ac67-913e8ff5662a"]
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "4822a4f5-a93b-52dc-855a-00b7d57928d5", "1795a62e-f78b-5f5b-94e7-9e7490824811", "3b0d67c5-59e4-5556-a728-26bd567f0fb1"]
+paraphrase = "Analyst controls. Both four-role tables satisfy the transfer background of their table, preexistence at a cause of the esse of all others, actuality implying being, strict causal ascent with asymmetric comparison, attainment given a comparison and the genus rule. In the concurrent table the source receives no return from its recipients and transfers perfections. In the other table the source causes the esse of the producer and receives skill from it. The three-level model and the model on natural numbers retain the common premises about the grades, actuality, causation and preexistence, except for the genus rule outside esse and attainment outside esse, in that order. Both satisfy the restriction on returns. In each of the three negative cases a secondary cause gives a perfection which the source of all others in esse does not give, and transfer fails."
+
+[[argument]]
+id = "6b897a4e-5f09-48f4-bff7-8526187ba975"
+label = "Transfer from preexistence, the grade and GENUS_2 rules and no return"
+theorem = "transfer"
+premises = ["60176223-d091-4002-a09d-024677fc948c", "7067553d-cad9-5d79-b6b2-912e35051530", "6c27657f-a2bf-5c1d-963c-c154b66bfa85", "d9fad785-40ab-555a-a1c1-5e39c9d50497", "8aa21d70-1e89-445e-b8c5-7ed093f7adf9"]
+conclusion = "b26c10a0-983d-5a88-aa03-cc601bc1ddc6"
+strong_version_needed = { "6c27657f-a2bf-5c1d-963c-c154b66bfa85" = "A comparison in an arbitrary perfection must yield a maximal bearer in that respect. Grades at esse alone leave the unbounded skill example in Control.Checks.", "d9fad785-40ab-555a-a1c1-5e39c9d50497" = "The maximal bearer must give the relevant perfection to others. The rule at esse alone leaves the tier example in Control.Checks." }
+axioms = []
+rule = "Exclude any bearer ranked above the source and apply the genus rule"
+meaning = "The source has the perfection of its distinct effect by preexistence at a cause of the esse of all others. If anything ranked above the source in that respect, attainment would give a maximal bearer distinct from the source. It would have esse by actuality, receive esse from the source and give the perfection to the source by the genus rule, violating no return. So the source is maximal and gives that perfection to the effect."
+description = "Conditional support for the transfer premise used in 123c8c5d. The assumptions about attainment and causality concern every respect. No excluded middle is used. See docs/notes/perfection-return.md."
+
+[[argument]]
+id = "523bd181-9de3-4412-ac3e-a105bb13c5f1"
+label = "Transfer excludes a return under strict causal ascent and asymmetry"
+theorem = "noReturn"
+premises = ["b26c10a0-983d-5a88-aa03-cc601bc1ddc6", "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d", "a4814f25-84b0-560e-870a-eb3a23a6a35b"]
+conclusion = "8aa21d70-1e89-445e-b8c5-7ed093f7adf9"
+strong_version_needed = { "d5a94eb1-72d2-53e0-9a52-9787b5b61a8d" = "The two opposing causes concern the same arbitrary perfection. The weaker rule cffad050 gives a comparison only at esse." }
+axioms = []
+rule = "Derive opposing strict comparisons in one respect"
+meaning = "Suppose an effect gives the cause of its esse and of all others in esse a perfection the effect has. Transfer gives causation back in that same respect. Strict causal ascent in each direction contradicts asymmetry."
+description = "A converse on further assumptions. This derivation cannot support transfer by feeding its own conclusion back through the forward proof."
+
+[[argument]]
+id = "b5231256-78ef-48cf-9a2c-cc3d5872e8f7"
+label = "No return from the bridge to efficient causes and a ban on mutual causation"
+theorem = "fromEfficiency"
+premises = ["e0088de9-28eb-533c-a1e7-662f780cc0e2", "0566122f-9b0c-5325-9d4c-335bcd7124e0"]
+conclusion = "8aa21d70-1e89-445e-b8c5-7ed093f7adf9"
+sense_bridges = [
+  { term = "UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE", from = "2478812d-d2cd-4182-8ad0-d27a4bdb9ff2", to = "018d4f0a-2276-42a7-b20d-b0fe6c9c3714", statement_id = "e0088de9-28eb-533c-a1e7-662f780cc0e2" },
+]
+disambiguations = ["57f80020-fa6f-5b69-be58-b4cf95b7226f", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "00e0d443-eb39-56a3-9179-9c8852ca4a2b"]
+axioms = []
+rule = "Apply the efficiency bridge to both causal claims"
+meaning = "The distinct cause of esse and any cause of a perfection going back to it would be efficient causes of each other. The prohibition covers even two different respects."
+description = "Conditional entry to no return without transfer. The two premises also concern other causes and remain open."
+
+[[argument]]
+id = "107b41e6-e821-41ea-a228-6fa257e2c229"
+label = "Secondary causes with and without a return to the source of esse"
+theorem = "checks"
+premises = []
+conclusion = "8b935c1d-9af6-453f-a9bf-e9134bdcb094"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Verify the two transfer tables, the conservation example with tiers and the unbounded skill model"
+meaning = "Compare the concurrent and secondary-only tables. Extend the conservation model with three individuals with the same ranking in both respects. Then use zero as the source of esse and give each natural number above zero its skill through its successor. In all three cases of failed transfer there is a specific secondary cause."
+description = "These tests concern the specified models only. See docs/notes/perfection-return.md."
+
+[[relation]]
+id = "64acf520-68b1-4136-926e-189e7d038f07"
+label = "The return and maximum controls test transfer from a universal source"
+subject_kind = "argument"
+subject_id = "107b41e6-e821-41ea-a228-6fa257e2c229"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b26c10a0-983d-5a88-aa03-cc601bc1ddc6"
+note = "Check how transfer and its rival behave when the prohibition on returns or one of the two rules about maxima is relaxed."

@@ -1,0 +1,11 @@
+{
+  "id": "b79fcf0f-8e8c-4766-b434-1ef6cec39274",
+  "label": "Transfer from preexistence, the grade and GENUS_2 rules and no return",
+  "argument_id": "6b897a4e-5f09-48f4-bff7-8526187ba975",
+  "challenge_module": "TruthCore.Results.Causality.PerfectionReturn.Challenge",
+  "solution_module": "TruthCore.Results.Causality.PerfectionReturn.Solution",
+  "theorem": "TruthCore.Results.Causality.PerfectionReturn.transfer",
+  "comparator_config": "results/b79fcf0f-8e8c-4766-b434-1ef6cec39274/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional support for the transfer premise used in 123c8c5d. The assumptions about attainment and causality concern every respect. No excluded middle is used. See docs/notes/perfection-return.md."
+}

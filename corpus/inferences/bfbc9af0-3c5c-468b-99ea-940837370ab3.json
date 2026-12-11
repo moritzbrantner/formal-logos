@@ -1,0 +1,16 @@
+{
+  "id": "bfbc9af0-3c5c-468b-99ea-940837370ab3",
+  "label": "Transfer from preexistence, the grade and GENUS_2 rules and no return (inference)",
+  "input_statement_ids": [
+    "60176223-d091-4002-a09d-024677fc948c",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "6c27657f-a2bf-5c1d-963c-c154b66bfa85",
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497",
+    "8aa21d70-1e89-445e-b8c5-7ed093f7adf9"
+  ],
+  "output_statement_id": "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+  "rule": "Exclude any bearer ranked above the source and apply the genus rule",
+  "meaning": "The source has the perfection of its distinct effect by preexistence at a cause of the esse of all others. If anything ranked above the source in that respect, attainment would give a maximal bearer distinct from the source. It would have esse by actuality, receive esse from the source and give the perfection to the source by the genus rule, violating no return. So the source is maximal and gives that perfection to the effect.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

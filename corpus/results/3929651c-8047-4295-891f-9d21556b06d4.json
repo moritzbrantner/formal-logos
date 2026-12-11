@@ -1,0 +1,11 @@
+{
+  "id": "3929651c-8047-4295-891f-9d21556b06d4",
+  "label": "Transfer excludes a return under strict causal ascent and asymmetry",
+  "argument_id": "523bd181-9de3-4412-ac3e-a105bb13c5f1",
+  "challenge_module": "TruthCore.Results.Causality.PerfectionReturn.Challenge",
+  "solution_module": "TruthCore.Results.Causality.PerfectionReturn.Solution",
+  "theorem": "TruthCore.Results.Causality.PerfectionReturn.noReturn",
+  "comparator_config": "results/3929651c-8047-4295-891f-9d21556b06d4/comparator.json",
+  "status": "solution-present",
+  "description": "A converse on further assumptions. This derivation cannot support transfer by feeding its own conclusion back through the forward proof."
+}

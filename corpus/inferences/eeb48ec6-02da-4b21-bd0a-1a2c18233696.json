@@ -1,0 +1,10 @@
+{
+  "id": "eeb48ec6-02da-4b21-bd0a-1a2c18233696",
+  "label": "Secondary causes with and without a return to the source of esse (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "8b935c1d-9af6-453f-a9bf-e9134bdcb094",
+  "rule": "Verify the two transfer tables, the conservation example with tiers and the unbounded skill model",
+  "meaning": "Compare the concurrent and secondary-only tables. Extend the conservation model with three individuals with the same ranking in both respects. Then use zero as the source of esse and give each natural number above zero its skill through its successor. In all three cases of failed transfer there is a specific secondary cause.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
