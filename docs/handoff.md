@@ -54,3 +54,11 @@ the classical attribute package `da3facd6`. Test whether a necessary
 concrete individual with actual concrete support has some supporter whose
 existence helps explain its existence. Keep that bridge separate from
 the claim that a universal cause of esse also causes every perfection.
+
+Two follow-up questions use the same definitions at `ef3e21c0a`.
+The first tests whether excluding returns of causal influence to a source
+across respects can support transfer `b26c10a0` on the way to `8626f8a5`.
+The second asks whether the initial producer premise can be restricted
+to the reasons that settle contingent existence on the way to `b19ffd92`
+and `d516423a`. The latter concerns explanatory descent and needs no
+ranking of perfections. The former needs no descent among reasons.
