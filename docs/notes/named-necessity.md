@@ -18,16 +18,17 @@ the supplied GOD_4 predicate. The proof never assumes a named individual.
    existence fact, some earlier existence fact must concern a concrete
    individual **or** itself be contingent. Start at the fact supplied by
    local descent and minimize among it and its predecessors meeting this
-   disjunction. The minimum cannot be contingent, since ancestry would
+   disjunction. A minimal fact cannot be contingent, since ancestry would
    then give an earlier eligible fact. It therefore concerns a concrete
    individual. Truth here and agreement at each world exclude its absence
-   anywhere accessible. No earlier existence fact concerns a concrete
+   anywhere accessible. No earlier existence fact on a path to it concerns a concrete
    individual. If any supported necessary actual concretum has some
    actual concrete ground whose existence supplies a reason path
    (`2aa97789`), this individual is also a root here.
 2. Distinct simple priority would supply a ground, so the root is first.
    Present existence gives actuality in being. The grade rule gives a
-   maximum in that respect if any comparison holds. Without comparisons
+   maximum in that respect if any comparison holds. This means actual
+   in that respect with no one higher. Comparability remains open. Without comparisons
    the root itself qualifies. A different maximum would cause the root's
    being and hence ground it. This identifies the root as the sole maximum.
 3. [Transfer of perfections](perfection-return.md) uses actuality through
