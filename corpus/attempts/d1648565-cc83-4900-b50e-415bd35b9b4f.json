@@ -11,13 +11,16 @@
     "d07314a3-ac99-58df-8fa1-e21f0d53db5d",
     "0f2d357f-efd7-47f1-965d-89ab3654a72b",
     "48c208ec-dfa0-43f1-bf1f-fe57f270b7c2",
-    "04120185-f273-432d-930b-2c74daadf36d"
+    "04120185-f273-432d-930b-2c74daadf36d",
+    "2799c3f0-7281-495b-8cda-1b59c313ae9d",
+    "644408d9-1f74-44f1-bdd4-9f30d4b1e797",
+    "bbd2b2b9-5a00-41e7-bdbe-d606f29718e9"
   ],
   "date": "2026-12-02",
   "kind": "derivation",
   "outcome": "succeeded",
-  "summary": "#2316 on the #2304/#1553 route 7ff89ef4 -> d9f1e8df -> 0bdcf366. Checked in Lean: for a PLG-consistent presentation, derivable strict full grounds of a fact from admissible inputs correspond exactly to FullSupply through the initial full sequents from the admissible strict grounds (strictFull_iff_fullSupply; weak case both ways), which replaces the issue's singleton target-retention proposal; a general first-entry lemma for the joint Supply calculus (supplyOrEntry), with no-entry strictly weaker than the trap condition for a fixed region (NoEntryControl) and an exact decomposition of forward-closed regions (supply_iff_cutSeeded); the #2317 helpers promoted to TruthCore.Causality.ConstitutiveSupply with noFullSupplyInCut derived from the entry lemma and the trap-free mixedEntryOfFullSupply. The borrowed region of an existence fact (facts it weakly grounds) has an independent entry weakly equivalent to it whenever the fact has a strict full ground (entryOfStrictFull). Two non-transcription conditional routes reach 7ff89ef4 (consistency carries PLG Non-Circularity and mixed transitivity): borrowed strict source (88cd2e74: consistency, SelfEdgeSourceStrict, SelfEdgeSourceBorrows; zero axioms) and unentered borrowed region, a diagnostic whose no-entry bridge is strictly stronger than excluding every admissible strict full ground (ec12120e: consistency, SelfEdgeStrictFullGround, SelfEdgeNoIndependentEntry), with matched controls 48541c8f (mixed self-enabling record, its repair, indirect borrowing and its repair, entry-only). See docs/notes/contractive-borrowed-power-1378.md, Can the necessary bearer's self-support be a complete ground of its own existence? The 2026-12-05 continuation connects two typed derivations of the weak return e25ee66e to 88cd2e74. They share source-exercise coverage. One uses d07314a3 and an explicit priority-to-weak-ground export, while the other extracts weak partial ground from the bearer's existence by subsumption from a weak full ground of the exercise. The rank controls separate strict contribution from the weak return and allow a borrower's exercise to coexist with a distinct essential-fact source.",
-  "blocker": "The four self-edge bridges are OPEN. The borrowing bridges have a positive rationale only on the productive reading of the selected relation (sense 3 of existence-esse-support; narrowing it to strict receipt from an actual source would itself carry much of the ban), where the supporting fact is an exercised mode of the bearer; mere predication, necessary co-presence or material implication do not supply them. The strongest standing rival, an autonomous essential fact that strictly and fully grounds the bearer's existence without being grounded by it, falsifies the no-entry bridge if the essential fact is admissible under I (any admissible strict full ground does) and the route-1 pair only when the selected source is that fact; it is unrefuted. The bearer-before-exercise rationale d07314a3 has a recorded activity-first/constitution rival; whether Profile.grounds admits such non-productive intrinsic reasons is the remaining interpretive crux. The production adapter of the #1553 handoff (coverage of a self-edge by an occurring self-productive exercise plus the existing noSelf result) was not registered here. Scope is now explicit in 0f2d357f, 48c208ec and 04120185. The selected self-edges still need a faithful exercise match and either a justified ground export or a faithful full account of the matched exercise containing the bearer's existence. Priority and presence alone do not supply those bridges.",
+  "summary": "#2316 on the #2304/#1553 route 7ff89ef4 -> d9f1e8df -> 0bdcf366. Checked in Lean: for a PLG-consistent presentation, derivable strict full grounds of a fact from admissible inputs correspond exactly to FullSupply through the initial full sequents from the admissible strict grounds (strictFull_iff_fullSupply; weak case both ways), which replaces the issue's singleton target-retention proposal; a general first-entry lemma for the joint Supply calculus (supplyOrEntry), with no-entry strictly weaker than the trap condition for a fixed region (NoEntryControl) and an exact decomposition of forward-closed regions (supply_iff_cutSeeded); the #2317 helpers promoted to TruthCore.Causality.ConstitutiveSupply with noFullSupplyInCut derived from the entry lemma and the trap-free mixedEntryOfFullSupply. The borrowed region of an existence fact (facts it weakly grounds) has an independent entry weakly equivalent to it whenever the fact has a strict full ground (entryOfStrictFull). Two non-transcription conditional routes reach 7ff89ef4 (consistency carries PLG Non-Circularity and mixed transitivity): borrowed strict source (88cd2e74: consistency, SelfEdgeSourceStrict, SelfEdgeSourceBorrows; zero axioms) and unentered borrowed region, a diagnostic whose no-entry bridge is strictly stronger than excluding every admissible strict full ground (ec12120e: consistency, SelfEdgeStrictFullGround, SelfEdgeNoIndependentEntry), with matched controls 48541c8f (mixed self-enabling record, its repair, indirect borrowing and its repair, entry-only). See docs/notes/contractive-borrowed-power-1378.md, Can the necessary bearer's self-support be a complete ground of its own existence? The 2026-12-05 continuation connects two typed derivations of the weak return e25ee66e to 88cd2e74. They share source-exercise coverage. One uses d07314a3 and an explicit priority-to-weak-ground export, while the other extracts weak partial ground from the bearer's existence by subsumption from a weak full ground of the exercise. The rank controls separate strict contribution from the weak return and allow a borrower's exercise to coexist with a distinct essential-fact source. 2026-12-11. The contributor deletion argument 12e18fcc gives e25ee66e from the shared exercise match, contributor loss and export of supplied contributor steps to weak partial ground. In 802dca78 the same all-member loss occurs even where the exercise strictly grounds existence and the return fails. The presentations differ. This is a test of record roles, with attribution deferred.",
+  "blocker": "The four self-edge bridges are OPEN. The borrowing bridges have a positive rationale only on the productive reading of the selected relation (sense 3 of existence-esse-support; narrowing it to strict receipt from an actual source would itself carry much of the ban), where the supporting fact is an exercised mode of the bearer; mere predication, necessary co-presence or material implication do not supply them. The strongest standing rival, an autonomous essential fact that strictly and fully grounds the bearer's existence without being grounded by it, falsifies the no-entry bridge if the essential fact is admissible under I (any admissible strict full ground does) and the route-1 pair only when the selected source is that fact; it is unrefuted. The bearer-before-exercise rationale d07314a3 has a recorded activity-first/constitution rival; whether Profile.grounds admits such non-productive intrinsic reasons is the remaining interpretive crux. The production adapter of the #1553 handoff (coverage of a self-edge by an occurring self-productive exercise plus the existing noSelf result) was not registered here. Scope is now explicit in 0f2d357f, 48c208ec and 04120185. The selected self-edges still need a faithful exercise match and either a justified ground export or a faithful full account of the matched exercise containing the bearer's existence. Priority and presence alone do not supply those bridges. The contributor route additionally requires warrant for classifying bearer existence as contributing to the selected exercise, for the deletion loss on the actual records and for their interpretation as grounds in the very existential respect under discussion. All-member deletion cannot establish these.",
   "evidence": [
     "88cd2e74-1330-4a01-a00f-abece46cec60",
     "ec12120e-1495-4100-b723-03f65385efc2",
@@ -30,22 +33,25 @@
     "08febbbd-ef34-4b73-b909-6025e3e99c51",
     "f6c30939-6a27-4818-87cd-57162bafd31d",
     "PR-2387",
-    "PR-2391"
+    "PR-2391",
+    "12e18fcc-4cbb-402d-9268-600a3724391c",
+    "802dca78-c778-46ae-92b4-7c970ddd80de"
   ],
   "current_assessment": {
-    "date": "2026-12-05",
+    "date": "2026-12-11",
     "statement_ids": [
-      "7ff89ef4-13db-462b-b387-822ed02a2eab"
+      "7ff89ef4-13db-462b-b387-822ed02a2eab",
+      "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e"
     ],
-    "scope": "Whether the ban on self-support of a NECESSARY_2 concretum (7ff89ef4) follows from existential non-borrowing at the selected relation, without well-foundedness or a general loop ban.",
-    "assessment": "The borrowing half of 88cd2e74 admits two conditional support options on the exercise reading of present support. Matching the source to the same actual exercise is shared. Mixed bearer-priority needs an independent weak-ground export. A separately assumed weak full ground of the exercise containing bearer existence gives the same return by PLG subsumption, with no mixed priority premise. The input set may contain the exercise fact or enabling members. Neither result gives semantic warrant for those premises, discharges the strict contribution or consistency premises, or excludes an essential-fact source. The matched essential-source control shows the export for an occurring exercise can hold while the distinct selected source has no weak return. The no-entry analysis still diagnoses indirect and joint borrowing and permits independent entry.",
-    "next_test": "Identify, on one present existential-support case, whether the bearer existence in a proposed full ground contributes constitutively to the matched exercise or only enables it. The application requires an actual exercise that serves as the selected source and supplies that same bearer's existence in the relevant respect. Compare against process-first constitution and the essential-fact reading in the same scope.",
-    "note": "docs/notes/contractive-borrowed-power-1378.md#does-bearer-priority-give-the-weak-return-2316-2026-12-05",
-    "reviewed_revision": "eb7280d7743076eb15b664abfb30eab4f77c3a5e",
-    "review": "accepted_qualified",
+    "scope": "Under what conditions the loss of an exercise upon deletion of records gives the borrowing premise e25ee66e for the NECESSARY_2 self-support ban 7ff89ef4.",
+    "assessment": "Three conditional routes now use the same exercise match. The contributor route licenses indirect dependence via supplied steps under the explicit PLG export. Its loss test can distinguish two record classifications only after those roles have been independently assigned. All-member loss leaves both roles available. The operation of a preidentified counter supports a requirement of presence but does not settle the constitutive role. Process-first individuation and the distinct essential source remain live. Consistency and strict contribution are still needed by 88cd2e74.",
+    "next_test": "Identify an exercise that actually supplies its bearer's very existence. Test for evidence of constitutive contribution by the bearer to that exercise apart from ordinary availability or disappearance under an all-member cut. Check the rival reading on which the exercise individuates the bearer.",
+    "note": "docs/notes/contractive-borrowed-power-1378.md#does-loss-of-the-exercise-identify-the-role-of-existence-2316-2026-12-11",
+    "reviewed_revision": "3dbe5cd22ffd8ac46bf1d8da6e45e77c5973293d",
+    "review": "unreviewed",
     "publication": "unpublished",
-    "evidence": "Independent semantic challenge of the #2316 draft at 561ee0c03, with scope repairs confirmed at eb7280d7743076eb15b664abfb30eab4f77c3a5e. Scope: c762879f and 97f36b71 give a conditional return feeding existing result 88cd2e74. Controls 08febbbd and f6c30939 witness only their presented PLG interpretations. Source matching and the appropriate ground reading remain open, and the full-ground route gives only a weak partial return.",
-    "supersedes": "Revises the #2330 2026-12-02 next test that asked for an explicit derivation of SelfEdgeSourceBorrows from bearer-before-exercise. Preserves its conditional standing and the remaining interpretation and warrant burdens."
+    "evidence": "Results 12e18fcc and 802dca78 supply the conditional argument and matched formal controls. No real instance of existential supply is inferred.",
+    "supersedes": "Refines the 2026-12-05 next test on constitutive versus enabling dependence. Preserves its earlier routes and open application to present existential support."
   },
   "workers": [
     {
@@ -75,6 +81,12 @@
       "model": "gpt-6.2-sol",
       "effort": "high",
       "date": "2026-12-05"
+    },
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-11"
     }
   ],
   "assessment_history": [
@@ -92,6 +104,21 @@
       "publication": "published",
       "evidence": "PR #2330. Independent semantic challenge of the draft: REPAIR (2 P1, 4 P2, P3s), all applied; re-check at c7a4b685c confirmed all fixed with one remaining P2 (route-2 record wording) and one P3 (blocker gloss), applied verbatim in 58af10e0d. Qualifications: conditional routes only; the four self-edge bridges and consistency stay OPEN; route 2 is a diagnostic.",
       "supersedes": "none"
+    },
+    {
+      "date": "2026-12-05",
+      "statement_ids": [
+        "7ff89ef4-13db-462b-b387-822ed02a2eab"
+      ],
+      "scope": "Whether the ban on self-support of a NECESSARY_2 concretum (7ff89ef4) follows from existential non-borrowing at the selected relation, without well-foundedness or a general loop ban.",
+      "assessment": "The borrowing half of 88cd2e74 admits two conditional support options on the exercise reading of present support. Matching the source to the same actual exercise is shared. Mixed bearer-priority needs an independent weak-ground export. A separately assumed weak full ground of the exercise containing bearer existence gives the same return by PLG subsumption, with no mixed priority premise. The input set may contain the exercise fact or enabling members. Neither result gives semantic warrant for those premises, discharges the strict contribution or consistency premises, or excludes an essential-fact source. The matched essential-source control shows the export for an occurring exercise can hold while the distinct selected source has no weak return. The no-entry analysis still diagnoses indirect and joint borrowing and permits independent entry.",
+      "next_test": "Identify, on one present existential-support case, whether the bearer existence in a proposed full ground contributes constitutively to the matched exercise or only enables it. The application requires an actual exercise that serves as the selected source and supplies that same bearer's existence in the relevant respect. Compare against process-first constitution and the essential-fact reading in the same scope.",
+      "note": "docs/notes/contractive-borrowed-power-1378.md#does-bearer-priority-give-the-weak-return-2316-2026-12-05",
+      "reviewed_revision": "eb7280d7743076eb15b664abfb30eab4f77c3a5e",
+      "review": "accepted_qualified",
+      "publication": "unpublished",
+      "evidence": "Independent semantic challenge of the #2316 draft at 561ee0c03, with scope repairs confirmed at eb7280d7743076eb15b664abfb30eab4f77c3a5e. Scope: c762879f and 97f36b71 give a conditional return feeding existing result 88cd2e74. Controls 08febbbd and f6c30939 witness only their presented PLG interpretations. Source matching and the appropriate ground reading remain open, and the full-ground route gives only a weak partial return.",
+      "supersedes": "Revises the #2330 2026-12-02 next test that asked for an explicit derivation of SelfEdgeSourceBorrows from bearer-before-exercise. Preserves its conditional standing and the remaining interpretation and warrant burdens."
     }
   ]
 }
