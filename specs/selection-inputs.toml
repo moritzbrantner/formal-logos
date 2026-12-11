@@ -56,7 +56,7 @@ conditions = "Equal lower sets, exclusive realization, realization by an equivar
 scope = "Four worlds with universal access. The two individuals count as concrete by stipulation. The two maximal candidates have disjoint populations."
 coverage = "The complete input table of the finite model. No claim about every value account."
 exclusivity = "The two populations are alternative outcomes in this model."
-witness = "Pair.table satisfies BareValueFoundationAt at the pair of false inputs. Membership at that pair fails at a world with different inputs."
+witness = "Pair.table satisfies BareValueFoundationAt at (false, false). The individual present there is absent at (false, true) because the realized candidate changes from c to d. Each candidate has the same members at every world."
 next_step = "Find a reason to admit or reject the supplied inputs for both interpretations of the selection."
 
 [[relation]]
@@ -75,4 +75,4 @@ subject_id = "Selection under a symmetry of the ranking with a further input"
 predicate = "tests"
 object_kind = "statement"
 object_id = "8828e960-a161-497d-b5ae-3e6d8608687e"
-note = "The bare account here requires a change to the input under some symmetry for every selection of a maximal candidate."
+note = "Assume bare X1, equal lower sets and a selector equivariant under every ranking symmetry with its supplied input permutation. For each input giving a maximal candidate, some symmetry sends the candidate to a different candidate and its permutation sends the input to a different input."

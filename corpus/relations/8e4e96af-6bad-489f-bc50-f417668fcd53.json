@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "8828e960-a161-497d-b5ae-3e6d8608687e",
-  "note": "The bare account here requires a change to the input under some symmetry for every selection of a maximal candidate."
+  "note": "Assume bare X1, equal lower sets and a selector equivariant under every ranking symmetry with its supplied input permutation. For each input giving a maximal candidate, some symmetry sends the candidate to a different candidate and its permutation sends the input to a different input."
 }

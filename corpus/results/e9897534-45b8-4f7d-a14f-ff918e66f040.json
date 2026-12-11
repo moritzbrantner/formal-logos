@@ -18,7 +18,7 @@
       "scope": "Four worlds with universal access. The two individuals count as concrete by stipulation. The two maximal candidates have disjoint populations.",
       "coverage": "The complete input table of the finite model. No claim about every value account.",
       "exclusivity": "The two populations are alternative outcomes in this model.",
-      "witness": "Pair.table satisfies BareValueFoundationAt at the pair of false inputs. Membership at that pair fails at a world with different inputs.",
+      "witness": "Pair.table satisfies BareValueFoundationAt at (false, false). The individual present there is absent at (false, true) because the realized candidate changes from c to d. Each candidate has the same members at every world.",
       "next_step": "Find a reason to admit or reject the supplied inputs for both interpretations of the selection."
     }
   ]

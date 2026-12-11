@@ -99,10 +99,11 @@ parameter. The finite interpretation supplies the test directly.
 
 ## Provisional judgment on 2026-12-12
 
-An invariant rule earns credit for excluding inferior outcomes, and
-an invariant distribution can give precise predictions across trials
-if it applies. Neither distinguishes these equally ranked populations
-in this table. The strongest impersonal reply takes an actual draw as
+The permissive law excludes inferior outcomes by requiring maximality.
+Symmetry alone would allow uniform mass over all four candidates.
+The distribution in this table could predict frequencies given a suitable
+model of repeated trials. Neither the law nor the distribution singles out
+one of the two equally ranked populations. The strongest impersonal reply takes an actual draw as
 a primitive event governed by a law. An intentional account can appeal
 to an actual decision made for goods shared by the alternatives. Such
 goods can justify pursuing either option. They give no preference between
