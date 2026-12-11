@@ -91,5 +91,7 @@ tests `beede613` on the same causal table. The existence of a recipient
 with intellect and will leaves both attributes of the source undecided
 without further bridges. The [classical application](notes/producer-transfer.md#one-application-through-the-full-attribute-package)
 retains one witness for `da3facd6` without requiring absence of support
-in all worlds. The naming and cognitive premises remain open. No result
-establishes the case root.
+in all worlds. The [naming test](notes/producer-transfer.md#what-does-the-naming-premise-contribute)
+shows exactly what the rule demands of a proposed name in each table.
+The naming and cognitive premises remain open. No result establishes the
+case root.

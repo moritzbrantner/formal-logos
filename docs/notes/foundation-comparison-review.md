@@ -1469,3 +1469,36 @@ descent requirement, given its broader application and the evidence
 that would change the assessment. The regress example supplies no
 warrant for requiring termination by itself. No consequential finding
 remains for this synthesis at the stated conditional scope.
+
+
+### Independent delta review of namingScope at cdff6250d
+
+**ACCEPT at the stated analytical scope.** I reviewed this commit alone
+against its parent, including the new paragraph on the naming premise.
+I inspected the Lean declarations and witness assignments without
+repeating builds or proof checks. There are no new corpus records.
+
+The free predicate G ranges over the same four roles on each table.
+GodNamesTheFullyDescribedPrinciple (1ec205ed) concludes G of each bearer
+satisfying the full antecedent. It gives no converse. The application
+uses the actual maximum and cause witnesses in separator (66aab41c)
+and the actual maximum in rival (b0e72763). The source outranks each
+other role in esse under both assignments. The only component edge
+runs from the supporter to the producer, leaving the source remote.
+
+On the concurrent table the source gives every other role both esse
+and skill. It therefore witnesses the full antecedent. Conversely,
+if G includes the source, every candidate for the antecedent belongs
+to G by uniqueness of the maximum. This allows other members of G.
+A separate requirement that every named individual be maximal would
+exclude those extra members. No such requirement occurs in this test.
+
+On the secondary-only table any witness of the full antecedent would
+equal the source by the uniqueness clause. The recipient has skill
+and the source does not cause it. This falsifies the antecedent for
+every role. Thus even the empty predicate satisfies the naming rule
+there, while GodExists for that predicate fails. This shows why the
+rule alone cannot deliver existence. The conclusion depends on the
+other descriptive premises of the existence argument. No judgment
+about actual atheism, classical naming fidelity or the earlier
+assigned signature follows. No repairs requested.
