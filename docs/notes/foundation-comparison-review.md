@@ -579,3 +579,311 @@ assert an incompatibility merely from the presence of a necessary
 individual or eliminate a permissive account that declines invariance.
 The note identifies this as a worked Lean application beyond the unchanged
 certificate statement. No unresolved consequential finding remains here.
+
+---
+pr: pending
+title: From the producer premises to a necessary actual root and GOD_4
+kind: full
+reviewed: 903898a7c challenge against 25c54bbb5, f0f6ac082 re-check
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check at f0f6ac082)
+repairs: Scope of rootness, calibration, maximality, naming and prior helper clarified and re-checked at f0f6ac082
+records: 11ee2bdc, 123c8c5d, 3bc87b92, ce62fd68, eda1c6b5, a7fcbc49, 604cae1c, 6379eac7, 74755715, 769d36b7, ee6f542d, f2e216ed, 3b822b5a, 632bda00, 869d5a7a, 8e80f525, bf674f5f, 2aa97789, 8978549c, d516423a
+---
+
+# Independent semantic challenge of ProducerRoot
+
+I reviewed `TruthCore/Explanation/ProducerRoot.lean`, the corresponding
+Challenge and Solution, the argument spec, changed records, linked
+definitions, attempt a7fcbc49 and `docs/notes/producer-root.md`. This was a
+read-only semantic review. I did not rebuild the proofs or certify the
+Comparator runs. Attribution is deferred.
+
+## Consequences I accept under the stated inputs
+
+1. **869d5a7a, actualRoot.** In 11ee2bdc, 74755715, d516423a the witness
+   belongs to a constant candidate domain (beb654a7). The proof selects a
+   minimal fact in a class of true existence facts, starting from ef6ba28b.
+   Eligibility requires contingency or a concrete bearer. Factivity in
+   b0a92232 is global. Well-foundedness there is local to w and is used
+   through the positive transitive closure. The reason chosen by 769f6038
+   for a contingent existence fact must itself be contingent by
+   `failure_transport`. If it is an existence fact, it is eligible. Otherwise
+   9fbbce8d and 82eeeb3c give an eligible fact two steps down. Either case
+   contradicts minimality. Coherence dfee0762 and classical reasoning turn
+   stability of this true fact into de re NECESSARY_2 (38b92bb6) for the
+   selected bearer. Its existence at w (f1457903) also follows. The
+   producer can enter this proof at an intermediate step. There is no
+   assertion that it produces every later individual.
+
+   The open bridge 2aa97789 quantifies over each necessary actual concrete
+   target with an actual concrete ground (a1b2e330). It requires a path of
+   reasons at w from the existence fact of *some* such ground to the target's
+   existence fact. It requires neither the same path for each ground nor
+   explanatory transitivity. Even one path would contradict minimality.
+   This yields actual rootness (52352824) at w alone. It leaves room for
+   explanations by facts outside the eligible class.
+
+2. **3b822b5a, pathControls.** I accept ce62fd68, ee6f542d and the test
+   f2e216ed of 2aa97789. Both rows of 8978549c have universal access, t0
+   and t2 everywhere, t1 only at false, and all candidates designated
+   concrete. The four facts in increasing reason rank at false are the
+   existence of t0, the extra fact, the existence of t1 and that of t2.
+   The middle two coincide extensionally across worlds, although only one
+   is an existence fact. This makes the extra fact a necessitating reason
+   for t1's existence and lets t0 supply the exercise condition. The
+   reasons at true and the Ontic cause relation throughout are empty.
+   The separate CAUSE_2 relation is t0 to t1 at esse. In each row t1
+   grounds t2 at false, so even the local contingent-support ban fails.
+   The stronger ban 47033c70 explicitly fails in the certificate. Actual
+   grounding remains well-founded (58fee8ed), and coverage 7266f604 holds
+   since all the ground edges are at false. Adding t1 to t0 as a second
+   ground edge removes the remaining necessary actual root. A path from
+   t1's existence back to t0's existence would close a cycle. Thus the
+   extra correspondence does work relative to the other producer inputs.
+
+   The two rows are structural surrogates. Neither includes t0 grounding t1,
+   as cb1cdea9 would require. Restoring that edge in the second row would
+   break actual grounding well-foundedness by a two-cycle. The comparison
+   therefore gives no nonvacuity certificate for the combined naming route,
+   and no reason on its own to discount the sustaining interpretation.
+
+3. **632bda00, underived.** In eda1c6b5 and 6379eac7, admit support
+   anywhere from an existing concrete supplier. Coverage df42581f gives
+   some actual concrete supplier here, impossible for the very witness
+   selected from d516423a. The supplier can change. Coverage includes
+   inaccessible worlds and does not require the target's existence there.
+   I accept 0bdcf366 (75c193e1). Nonconcrete support remains open.
+
+4. **8e80f525, uniqueRoot.** In 3bc87b92 and 769d36b7, ee4ab504 decides
+   existential and identity questions, 0436de86 places the root in act
+   at esse, and e4e6b0cd gives a maximal being if there is any comparison.
+   Without a comparison the root is itself maximal. By da09703b and
+   cb1cdea9 a different maximal being would ground the root. The root
+   then grounds every other actual concretum. This proves 91b085c4
+   (f1a17ff8) with uniqueness among actual roots. Other necessary
+   individuals can remain. The registered weaker b17a8954 asks for
+   actuality and concreteness of the cause which are unavailable at the
+   point of identification. LocalLogic does not decide the existential
+   cases in `actualFork`.
+
+5. **bf674f5f, godExists.** In 123c8c5d and 604cae1c, add 86efed1a to
+   the preceding bundle to exclude a distinct simply prior being
+   (1d9aa4d9, 25e19d5a). Together with identification of every maximum,
+   7067553d and b26c10a0 yield causation of the actual perfections of
+   distinct others. By 09c6d5f0 the root is no component of another
+   object or itself (53b02c11). These are the remaining conditions of
+   GOD_1 (18945900). The explicit premise 1ec205ed applies this description
+   to the case predicate GOD_4 (88f9f6e8, disambiguation 205a39c3). The
+   proof supplies this root as witness. I accept 8626f8a5, which retains
+   only existential predication. There is no converse, uniqueness of the
+   God predicate, independent vindication of the naming rule, agency or
+   historical identification here.
+
+## Requested clarifications
+
+No P1 proof or witness defect. The following qualifications matter when
+summarizing the route.
+
+- **P2, d516423a label.** “An actual concrete root exists at w and every
+  world accessible from w” can be read as rootness throughout. Put “at w”
+  with “root” and restrict “throughout” to existence. The paraphrase has
+  the correct scope. In the naming discussion mention that
+  `obtain ⟨n, hr, _⟩` drops necessity. The output of 11ee2bdc is a convenient
+  common input. The naming step itself only uses the actual-root part
+  already expressible as dc397705.
+- **Calibration and maximality.** In the note qualify 2d9807a5 as one
+  direction of the calibration in 623ddbf6. From `InAct x esse` it gives
+  the predicate m.concrete. This direction alone cannot read a concrete
+  predicate back into esse. The separate 0436de86 (fc6f0e12) supplies
+  actuality from existence at w. Spell out maximality here as being in
+  act with no greater individual (a2a8de58, ad844320, 5766de66). A
+  primitive `MoreIn` can leave pairs incomparable. It also helps to state
+  why the older naming helper needs a stronger genus premise.
+
+## Reuse and inherited boundaries
+
+I inspected the saved `truth related` outputs for 91b085c4 and 0bdcf366,
+the premise dossiers and semantics, and searched matching Lean declarations.
+
+- 4610af54 uses the same producer inputs but returns b19ffd92 without a
+  minimality property. Here `RootDescent.acc_exists_minimal` and
+  `failure_transport` are applied directly. Earlier grounding paths in
+  `NecessarySupportPathConnection` (a51362dc, d14cad49, 9d1d6f89)
+  relate concrete individuals by selected grounding. Here paths are of
+  facts joined by the separate reasons relation. The test reuses
+  `NecessarySupportCoverage.Control.Tri`, the X1 `arenaOn` and
+  `Control.wf_of_rank`. It changes contingent presence and supplies
+  actual reason chains absent in the earlier path controls.
+- 40905d28 and 1a2669d8 obtain rootness from stronger background bundles.
+  bb9fdc32 (36c6b111) requires actual well-founded grounding and no local
+  contingent support in addition to necessity, coverage and excluded
+  middle. The new coverage lemma isolates an already supplied root.
+- 91ca7230, 49414f25 start from roster conditions. The new uniqueness
+  proof calls `necessaryRootCommonGround` on the single esse respect.
+  The naming proofs 7dbb9a2b and 1684273d use the unregistered helper
+  `GradesAtBeingRoutes.godOfRootAtBeing`, which still assumes the genus
+  law for **all** respects. The new proof restricts that law to esse by
+  using `maximumEqualsRoot` on a one-point type, invokes
+  `maximumExistsOfExistingRootAtBeing`, and uses 15af2b49 on the original
+  full type of respects. This retains the general transfer and naming
+  conditions. The proof does not redefine the nominal description.
+- As in the X1 challenge accepted at 25c54bbb5, 5cf6b4b5 gives just an
+  existence reason and CAUSE_2 (211a6432). Ownership of the exercise
+  remains open. Being an enabling condition need not be explanatory
+  relevance. The note correctly concedes that insufficiency alone does
+  not defeat a reason in the bare sense (179d4557). As in reviews
+  pr-2399, pr-2428 and pr-2431 the arena (fe4b7da0), fact truth
+  (070437c5), fact contingency (0671e02a), candidate existence and cause
+  are separate. The profile's free predicate alone supplies neither a
+  capacity calibration nor a full esse calibration. Consistent with
+  pr-2430, excluded middle is used in Lean's propositional sense
+  (d8e2ed12). No claim against a rival assertion policy follows.
+
+The strongest dispute remains whether a supplier's existence contributes
+a reason, directly or mediately, for the supported existence. Neither the
+exercise premise nor the control establishes this correspondence in reality.
+I accept the note's provisional parity on this test. The next suggested
+application would need independent evidence identifying both explanatory
+roles. This comparison licenses no general defeat of an impersonal account.
+
+---
+
+# Re-check of f0f6ac082 against 903898a7c
+
+**ACCEPT at the conditional scope.** The updated d516423a label places
+rootness at w and necessity on existence. Its spec agrees. The note
+separates the one-way calibration from 0436de86 and the weak maximal
+condition from a ranking above all others. It explicitly locates the
+actual-root part used by the naming calculation, the stronger common
+interface, and the difference from the earlier all-respects genus helper.
+These were the only affected assertions. No consequential finding
+remains. The five Lean results are unchanged. This review does not
+establish the premises, extend the controls to the full naming bundle
+or validate a later synthesis.
+
+---
+pr: pending
+title: A contingent recipient and the transfer of perfections
+kind: full
+reviewed: 57b410b6a challenge against df5f33e99, ef3e21c0a delta
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (delta at ef3e21c0a)
+repairs: Re-checked exercise conditional and secondary skill edge at ef3e21c0a.
+records: 3175448a, a15b2db9, e760260e, 3c6efa50, b6870c22, 440220ff
+---
+
+# Independent semantic challenge of ProducerTransfer
+
+I inspected the Lean modules, imports, Challenge, Solution, spec, records,
+Comparator configuration and assessment in this delta. I checked the imported
+signatures and the concrete assignments. The earlier X1 and Maxima findings
+in [the comparison review](../notes/foundation-comparison-review.md) apply
+here. A fact label does not demonstrate ownership of an exercise. The same
+world frame alone does not ensure the same populations. The present comparison
+fixes the full scene and the reason relation across both tables. This is a
+semantic review. I did not repeat builds or proof checking.
+
+## Scope of the assessment
+
+- In the note's discussion of the exercise, qualify “guarantees it at every
+  accessible world” with “where the exercise holds”. NecessitatesAt quantifies
+  the implication at each accessible world. The exercise and the recipient
+  both fail at true. The note already gives that population correctly.
+- In the comparison about skill, state the cost visible in the whole table.
+  The secondary producer gives skill even to the source that gives it esse.
+  As [the earlier comparison](../notes/causal-perfection-transfer.md) explains,
+  the ordering forbids a cycle in one respect but permits this return across
+  respects. The ordinary distinction between sustaining and teaching gives
+  reason to distinguish contributions. It does not warrant that return or
+  the ranking of every individual. No causal link from teacher to source is
+  required of every position that disputes transfer.
+
+## Conditional consequence and reuse
+
+The worked application godExistsOfProducerInputs calls actualRoot (869d5a7a,
+argument 11ee2bdc), then godExists (bf674f5f, argument 123c8c5d). The
+coherence, factivity and local well-foundedness, necessitating reason,
+exercise, concreteness, contingent existence and path hypotheses all use
+the same arena, selected world and profile. CausesIn and esse are preserved
+into the second call. The ontic Causes field, grounds and CausesIn need
+not coincide generally. Separate hypotheses turn distinct priority edges
+and distinct causes of esse of actual concrete targets into actual concrete
+grounds. Classical reasoning enters the first theorem as well.
+
+Existing individuals are actual in esse. The grades premise handles the
+case of a strict comparison. In its absence the actual root is undominated.
+The genus rule and the ground bridge identify any maximum with this root.
+Firstness and exclusion from composition give remoteness. Actuality in
+a respect entails actuality in esse, and restricted transfer (b26c10a0)
+supplies causal responsibility for each other's actual perfections. Only
+then does hFull name this witness. The endpoint 8626f8a5 is existential
+for the supplied predicate. No necessity of the predication or general
+uniqueness of necessary beings follows from its type. The worked application
+is outside the frozen jointTest signature. Its two underlying arguments
+already supply the path in the corpus.
+
+The nearest controls are af35091a and 3b822b5a for the existence and
+explanation layer, and 1e197d14 and c9a9a1fe for the attributes. Neither
+the earlier small arenas nor the all-present population witness this new
+combination. The Solution uses wf_of_rank on the new reason edges,
+separator (66aab41c) and rival (b0e72763) for both backgrounds, and checks
+from c9a9a1fe for the population-independent inputs. It rechecks priority,
+actuality and the ground bridge on the changed population. It calls
+underived (632bda00) with coverage and the underlying derive of 57213a13
+with the remaining attribute hypotheses. The new missingSkill check goes
+beyond the negative transfer clause of b0e72763 by testing every possible
+bearer. I found no unbacked reuse or new general law duplicating these
+controls.
+
+## The joint witness
+
+The closed diagnostic b6870c22 checks 440220ff. Everyone is concrete by
+assignment and present at false. At true precisely the recipient is absent.
+The old modal cause and ground tables are restricted to present targets.
+The present source has no incoming support and supports both necessary
+effects. A source existence fact explains each of those two existence facts
+and the additional fact. The additional fact explains recipient existence.
+The source is the exercise witness in the sense of
+CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_6 (5cf6b4b5), by an explanation edge
+and an esse edge. This role is distinct from the skill producer. Demanding
+that reason and effect differ in truth at some world would destroy this
+particular exercise witness. The path requirement applies nonvacuously
+to both supported necessary effects. Coverage quantifies all worlds and
+allows a different actual supporter, though this example uses the same one.
+
+The two settings keep the population, accessibility, reasons, grounding,
+act, esse order and esse causes. Both changeable fields, skill order and
+skill causes, vary together. The world-free respect tables are read at false.
+The concurrent application keeps the prior control's assignment of GOD_4
+to the source, empty potency, assigned intellect and will, and the nine
+predicates as the signature attribute field. The package da3facd6 places
+all its clauses on one individual. The accessible recipient-free world
+does not impose a new test of those world-free predicates.
+
+In the other table the source fails at recipient skill and every other
+individual fails at causing the source's esse. Hence no bearer meets the
+full causal description. This leaves the assigned name untouched. The
+secondary setting only tests the displayed shared conditions, with no
+claim to preserve the entire attribute route. For a stronger test, if one
+forbids returns across respects, a skill maximum distinct from the source
+would violate that condition by the genus rule, since the source has skill
+and causes that maximum's esse. Extending this reasoning beyond the finite
+example would require attention to the availability of maxima and to
+which perfections the source has. No warrant for imposing this prohibition
+is supplied here. I accept the diagnostic placement through 3c6efa50 and
+the provisional suspension of judgment on which account applies.
+
+---
+
+# Delta review of ef3e21c0a against 57b410b6a
+
+**ACCEPT at the qualified scope.** The only change is to the linked note.
+The new wording restricts the guarantee to accessible worlds where the
+exercise holds. It agrees with NecessitatesAt and with both facts failing
+at true. In the secondary-only column, transferCause false gives the source
+skill from the producer and the producer esse from the source. The note
+now distinguishes that assignment from what ordinary teaching supports.
+Strict descent in each respect permits those two edges. A rule prohibiting
+such returns would exclude the displayed table. The note leaves its wider
+consequences and warrant open. Both clarifications are resolved.

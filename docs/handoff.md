@@ -1,6 +1,6 @@
 # Current handoff
 
-Updated 2026-12-11. It describes `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
+Updated 2026-12-11. It includes local work relative to `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
 
 This file is the one current handoff ([AGENTS.md](../AGENTS.md#concise-reporting-and-persistence)). The coordinator alone edits it: in the PR that changes the state it describes, or in a short PR of its own at the end of a session. Workers return a delta to the coordinator and do not edit it. It links to the evidence and does not copy it. For the state of one statement, run `truth synthesis`, `truth brief` and `truth reviews`; this file does not track statements. A worker's target comes from the coordinator's brief. Work on a statement outside the programs below is in scope when the brief assigns it or when it is chosen under [Selecting work](../AGENTS.md#selecting-work-and-source-ingestion).
 
@@ -12,7 +12,7 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Research programs
 
-- **Can a simple necessary foundation be impersonal? ([#2145](https://github.com/moritzbrantner/formal-logos/issues/2145))** The detailed state per destination (divine intellect, will, pure perfections) is the [coordinator handoff of 2026-12-10](https://github.com/moritzbrantner/formal-logos/issues/2145#issuecomment-7591682337), baseline `64012e770`. No program PR is open. Vertical work on the cognition family is paused there after about ten angles that did not discriminate. The next lanes are ranked in that comment. **Lane 1 (X1, an abstract value principle as sole foundation) was selected by the owner on 2026-12-11 and is in progress** on branch `research/x1-abstract-value-foundation`, not yet pushed. Lanes 2–5 wait for the owner; do not start one unasked: (2) bare possibility without value ranking, (3) the Plotinian root as object of desire, (4) a will-recognition bridge, (5) purity consolidation.
+- **Can a simple necessary foundation be impersonal? ([#2145](https://github.com/moritzbrantner/formal-logos/issues/2145))** The detailed state per destination (divine intellect, will, pure perfections) is the [coordinator handoff of 2026-12-10](https://github.com/moritzbrantner/formal-logos/issues/2145#issuecomment-7591682337), baseline `64012e770`. No program PR is open. Vertical work on the cognition family is paused there after about ten angles that did not discriminate. The next lanes are ranked in that comment. **Lane 1 (X1, an abstract value principle as sole foundation) was selected by the owner on 2026-12-11 and is in progress** with its original draft now incorporated and qualified on `research/foundation-comparison` (see below). Lanes 2–5 wait for the owner; do not start one unasked: (2) bare possibility without value ranking, (3) the Plotinian root as object of desire, (4) a will-recognition bridge, (5) purity consolidation.
 - **God-existence checkpoints (epic [#143](https://github.com/moritzbrantner/formal-logos/issues/143)).** The [handoff of 2026-12-05](https://github.com/moritzbrantner/formal-logos/issues/143#issuecomment-7436193963), baseline `4b79d31c1`, names the open discriminators for the borrowing premise (#2316), the contingent-proposition PSR (#2315), the mixed-supply route (#1724) and the assent test (#1732). The follow-ups it lists as pending (#2392–#2398) have since merged through #2397 and #2402. No newer handoff exists for these questions.
 
 ## Coherence and tooling
@@ -27,7 +27,7 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-Land the open curation PRs; integrate lane 1 after its independent semantic challenge.
+Complete the two checks below on the route from contingency to the divine attributes. Keep the separately scoped curation work independent.
 
 ## Local investigations on 2026-12-11
 
@@ -42,18 +42,22 @@ findings. This is a local checkpoint. The original X1 checkout is unchanged.
 - [Selection by value](notes/value-selection.md) can require a necessary
   concretum under the shared membership condition. Ranking symmetries
   alone leave room for differing populations. Apply the same restriction
-  to a personal chooser relying only on those comparisons.
+  to a personal chooser relying only on those comparisons. On a single
+  scale, requiring exclusive, invariant and permissive realization with
+  existence through realization excludes contingent individuals, conflicting
+  with the producer argument under coherence.
 - For #2316, [the contributor test](notes/contractive-borrowed-power-1378.md)
   advances `e25ee66e` upstream of `7ff89ef4`. Losing a derivation after
   removing an input does not by itself distinguish constitution from
   enablement. This concerns actual productive dependence independently
   of how value is ranked.
-
-The next joint test connects a necessary actual root to `8626f8a5` and
-the classical attribute package `da3facd6`. Test whether a necessary
-concrete individual with actual concrete support has some supporter whose
-existence helps explain its existence. Keep that bridge separate from
-the claim that a universal cause of esse also causes every perfection.
+- The [descent proof](notes/producer-root.md) reaches `d516423a` with
+  the additional ground-to-reason condition `2aa97789`. The [combined
+  application](notes/producer-transfer.md) reaches `8626f8a5` via grades,
+  causal scope, priority, component exclusion and the open naming rule.
+  The stronger `da3facd6` is compatible with the starting assumptions
+  in one stipulated interpretation. In the other, a necessary actual
+  root remains while no individual causes every perfection of the others.
 
 Two follow-up questions use the same definitions at `ef3e21c0a`.
 The first tests whether excluding returns of causal influence to a source
