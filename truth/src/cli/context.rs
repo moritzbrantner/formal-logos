@@ -30,7 +30,15 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     let target = research::resolve_target(&aliases, target, kinds)?.unwrap_or_default();
     let argument = context::resolve_target(&corpus, &target).map_err(|error| match error {
         context::TargetError::Unknown(message) => unknown(&message),
-        context::TargetError::Ambiguous(message) => invalid_target(&message),
+        context::TargetError::Ambiguous {
+            message,
+            candidates,
+        } => {
+            // Exit 2 as before: callers and truth-mcp read it as "choose one".
+            let (code, mut failure) = invalid_target(&aliases.humanize(&message));
+            failure["candidates"] = serde_json::json!(candidates);
+            (code, failure)
+        }
     })?;
     let view = research::frontier_view(args, &corpus, &frontier_root)?;
     let count = args.research.related.unwrap_or(context::DEFAULT_RELATED);
@@ -79,6 +87,12 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     let limit = args.research.limit.unwrap_or(context::DEFAULT_LIMIT);
     let mut text = context::format_context(&pack, limit);
     let mut value = with_identity(&pack, &corpus);
+    // The argument record's repository path, once, under the title line.
+    if let Some(record) = corpus.get("arguments", &argument) {
+        value["path"] = serde_json::json!(record.path);
+        let at = text.find('\n').unwrap_or(text.len());
+        text.insert_str(at, &format!("\n  Record: {}", record.path));
+    }
     // Notes naming the argument, one of its results or its conclusion.
     let conclusion = corpus
         .get("arguments", &argument)

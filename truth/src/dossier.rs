@@ -42,6 +42,10 @@ pub struct FrontierView {
     pub closed_statements: BTreeMap<String, String>,
     #[serde(default)]
     pub established_statements: BTreeSet<String>,
+    /// For each closed statement that is not established, the open
+    /// statements its closure rests on (absent in older saved reports).
+    #[serde(default)]
+    pub closed_open_leaves: BTreeMap<String, Vec<String>>,
     #[serde(default)]
     pub reaching_root_statements: BTreeSet<String>,
     #[serde(default)]
@@ -144,17 +148,31 @@ pub struct RouteContribution {
 #[derive(Debug, Clone, Serialize)]
 pub struct Dossier {
     pub statement: Record,
+    /// The statement record's repository path.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub path: Option<String>,
     pub root: Option<String>,
     pub closure: Option<String>,
     pub floor: Option<Value>,
     pub established: bool,
+    /// The open statements a closure that is not establishment rests on
+    /// (the frontier's `closed_open_leaves`); absent when there are none.
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    pub closure_open_leaf_ids: Vec<String>,
     pub frontier: Option<Value>,
     pub claim_ids: Vec<String>,
     pub supporting_claim_ids: Vec<String>,
     pub bibliographic_claim_ids: Vec<String>,
     pub unavailable_claim_ids: Vec<String>,
+    /// Every definition reachable from the statement: its own links, those
+    /// of its claims and of every argument touching it, and the senses of the
+    /// disambiguations these reach.
     pub definition_ids: Vec<String>,
     pub disambiguation_ids: Vec<String>,
+    /// The subset the statement record itself links (`definition_ids`,
+    /// `disambiguation_ids`): the meanings fixed for this statement.
+    pub linked_definition_ids: Vec<String>,
+    pub linked_disambiguation_ids: Vec<String>,
     pub argument_ids: Vec<String>,
     pub result_ids: Vec<String>,
     pub transcription_result_ids: Vec<String>,
@@ -222,6 +240,7 @@ pub fn configuration_statements(case: &Record) -> Vec<&str> {
 /// every statement's projection.
 pub struct DossierIndex<'a> {
     statements: HashMap<&'a str, &'a Record>,
+    paths: HashMap<&'a str, &'a str>,
     claims: HashMap<&'a str, Vec<&'a Record>>,
     claim_position: HashMap<&'a str, (usize, &'a Record)>,
     relations: HashMap<&'a str, Vec<&'a Record>>,
@@ -336,6 +355,11 @@ impl<'a> DossierIndex<'a> {
         }
         Self {
             senses: SenseLabels::new(corpus),
+            paths: corpus
+                .entries("statements")
+                .into_iter()
+                .map(|record| (text(&record.fields, "id"), record.path.as_str()))
+                .collect(),
             statements: corpus
                 .records("statements")
                 .into_iter()
@@ -461,8 +485,28 @@ impl<'a> DossierIndex<'a> {
                 .filter(|r| text(r, "predicate") == predicate)
                 .collect::<Vec<_>>())
         };
+        let own = |field: &str, known: &dyn Fn(&str) -> bool| -> Vec<String> {
+            let mut ids: Vec<String> = list(statement, field)
+                .into_iter()
+                .filter(|id| known(id))
+                .map(str::to_owned)
+                .collect();
+            ids.sort();
+            ids.dedup();
+            ids
+        };
         Some(Dossier {
             statement: statement.clone(),
+            path: self.paths.get(sid).map(|path| (*path).to_owned()),
+            closure_open_leaf_ids: report
+                .closed_open_leaves
+                .get(sid)
+                .cloned()
+                .unwrap_or_default(),
+            linked_definition_ids: own("definition_ids", &|id| self.definitions.contains(id)),
+            linked_disambiguation_ids: own("disambiguation_ids", &|id| {
+                disambiguation_ids.contains(id)
+            }),
             root: report.root.clone(),
             closure: report.closed_statements.get(sid).cloned(),
             floor: report.floor_entry(sid).cloned(),
@@ -562,8 +606,110 @@ impl<'a> DossierIndex<'a> {
     }
 }
 
+/// What the status line's terms mean for this statement, and what its
+/// closure and its root routes rest on: one line each.
+pub fn status_reading(dossier: &Dossier, limit: Option<usize>) -> Vec<String> {
+    let shown = limit.unwrap_or(usize::MAX);
+    let listed = |ids: &[String]| {
+        let mut text = ids
+            .iter()
+            .take(shown)
+            .cloned()
+            .collect::<Vec<_>>()
+            .join(", ");
+        if ids.len() > shown {
+            text.push_str(&format!(", … {} more", ids.len() - shown));
+        }
+        text
+    };
+    let closure = match (dossier.closure.as_deref(), &dossier.frontier) {
+        (Some("proved"), _) => {
+            "proved = closed because a verified result that is not a transcription concludes it, \
+             from premises that may themselves still be open"
+        }
+        (Some("self_evident"), _) => "self_evident = closed by its recorded floor basis",
+        (Some("alternatives_refuted"), _) => {
+            "alternatives_refuted = closed because each recorded alternative is refuted from \
+             established premises"
+        }
+        (Some("via_strength"), _) => {
+            "via_strength = closed because an established stronger version entails it"
+        }
+        (Some("via_transcription"), _) => {
+            "via_transcription = closed only by a transcription result whose premises are all \
+             closed (no independent warrant)"
+        }
+        (Some(_), _) => "closed by the named frontier rule",
+        (None, Some(_)) => {
+            "open = an argument premise no closing rule covers; the word in brackets is its \
+             source depth (bare: no claim or supports relation; supported; stated: a source \
+             claim states it)"
+        }
+        (None, None) => "not on the frontier = neither closed nor an open premise of any argument",
+    };
+    let established = if dossier.established {
+        "established = it rests on no open premise (self-evident, defended, or verified from \
+         established premises throughout)"
+            .to_owned()
+    } else if dossier.closure.as_deref().is_none_or(str::is_empty) {
+        "established is false for every statement that is not closed".to_owned()
+    } else if dossier.closure_open_leaf_ids.is_empty() {
+        "not established = some premise beneath its closure is still open (closed_open_leaves \
+         in truth frontier --json names them)"
+            .to_owned()
+    } else {
+        format!(
+            "not established = its closure still rests on {} open statement{}: {}",
+            dossier.closure_open_leaf_ids.len(),
+            if dossier.closure_open_leaf_ids.len() == 1 {
+                ""
+            } else {
+                "s"
+            },
+            listed(&dossier.closure_open_leaf_ids)
+        )
+    };
+    let mut lines = vec![format!("  Reading: {closure}; {established}.")];
+    let routes = &dossier.route_contributions;
+    if !routes.is_empty() {
+        let open: Vec<String> = routes
+            .iter()
+            .filter(|route| route.open_leaf)
+            .map(|route| pyfmt::text(&route.argument_id))
+            .collect();
+        lines.push(if open.is_empty() {
+            format!(
+                "  Root routes: an open leaf on 0 of {} routes to the root (truth frontier --routes).",
+                routes.len()
+            )
+        } else {
+            format!(
+                "  Root routes: an open leaf on {} of {} routes to the root ({}). An open leaf \
+                 is one counted assumption of a route: a statement that a claim states, a supports \
+                 relation backs or no usable proof concludes is not expanded into the premises of \
+                 its proofs (truth frontier --routes lists each route's leaves).",
+                open.len(),
+                routes.len(),
+                listed(&open)
+            )
+        });
+    }
+    lines
+}
+
 /// Python `format_dossier`: `limit` caps each section (`None` shows all).
 pub fn format_dossier(dossier: &Dossier, index: &DossierIndex, limit: Option<usize>) -> String {
+    format_dossier_with(dossier, index, limit, &[])
+}
+
+/// [`format_dossier`] with the `assessments` block (the recorded current
+/// assessments, already formatted) placed before the historical attempts.
+pub fn format_dossier_with(
+    dossier: &Dossier,
+    index: &DossierIndex,
+    limit: Option<usize>,
+    assessments: &[String],
+) -> String {
     let shown = |len: usize| limit.map_or(len, |limit| limit.min(len));
     let clip = |text: String| -> String {
         let Some(_) = limit else { return text };
@@ -601,9 +747,21 @@ pub fn format_dossier(dossier: &Dossier, index: &DossierIndex, limit: Option<usi
             if dossier.established { "true" } else { "false" }
         ),
     ];
+    lines.extend(status_reading(dossier, limit));
     let senses = index.senses.labels(statement);
     if !senses.is_empty() {
         lines.insert(2, format!("Senses: {}", format_labels(&senses)));
+    }
+    if let Some(path) = &dossier.path {
+        let legacy = text(statement, "legacy_id");
+        lines.insert(
+            1,
+            if legacy.is_empty() {
+                format!("Record: {path}")
+            } else {
+                format!("Record: {path} (legacy id {legacy})")
+            },
+        );
     }
     if let Some(targets) = &dossier.targeting_issues {
         let listed: Vec<String> = targets
@@ -665,38 +823,138 @@ pub fn format_dossier(dossier: &Dossier, index: &DossierIndex, limit: Option<usi
         };
         lines.push(format!("Floor disagreement (#378): {disagreement}"));
     }
-    let sections: [(&str, &Vec<String>, &str); 8] = [
-        ("claims", &dossier.claim_ids, "Source readings"),
+    // The statement's own links are the meanings fixed for it and are listed
+    // in full; what is reachable only through its claims, the arguments
+    // touching it and their disambiguations is counted, and listed by
+    // `--limit 0`.
+    let reachable_only = |all: &[String], linked: &[String]| -> Vec<String> {
+        all.iter()
+            .filter(|id| !linked.contains(id))
+            .cloned()
+            .collect()
+    };
+    let other_definitions = reachable_only(&dossier.definition_ids, &dossier.linked_definition_ids);
+    let other_disambiguations = reachable_only(
+        &dossier.disambiguation_ids,
+        &dossier.linked_disambiguation_ids,
+    );
+    // The arguments concluding the statement first, then those using it.
+    let role = |argument: &str| -> (u8, &'static str) {
+        let sid = text(statement, "id");
+        match index.argument_records.get(argument) {
+            Some(record) if text(record, "conclusion_statement_id") == sid => (0, "concludes it"),
+            Some(record) if list(record, "premise_statement_ids").contains(&sid) => {
+                (1, "uses it as a premise")
+            }
+            Some(record) if list(record, "commitment_statement_ids").contains(&sid) => {
+                (2, "commitment")
+            }
+            _ => (3, "inference step"),
+        }
+    };
+    let mut arguments = dossier.argument_ids.clone();
+    arguments.sort_by_key(|id| role(id).0);
+    const REACHABLE: &str = "reachable only through its claims, the arguments touching it and \
+                             their disambiguations; not linked by the statement";
+    // (directory, entries, label, capped by `limit`, entries counted after it)
+    let mut sections: Vec<(&str, &Vec<String>, String, bool, usize)> = vec![
+        (
+            "claims",
+            &dossier.claim_ids,
+            "Source readings".into(),
+            true,
+            0,
+        ),
         (
             "claims",
             &dossier.supporting_claim_ids,
-            "Supporting source readings",
+            "Supporting source readings".into(),
+            true,
+            0,
         ),
-        ("definitions", &dossier.definition_ids, "Definitions"),
         (
-            "disambiguations",
-            &dossier.disambiguation_ids,
-            "Disambiguations",
+            "definitions",
+            &dossier.linked_definition_ids,
+            "Definitions linked by the statement".into(),
+            false,
+            if limit.is_some() {
+                other_definitions.len()
+            } else {
+                0
+            },
         ),
+    ];
+    if limit.is_none() && !other_definitions.is_empty() {
+        sections.push((
+            "definitions",
+            &other_definitions,
+            format!("Definitions {REACHABLE}"),
+            false,
+            0,
+        ));
+    }
+    sections.push((
+        "disambiguations",
+        &dossier.linked_disambiguation_ids,
+        "Disambiguations linked by the statement".into(),
+        false,
+        if limit.is_some() {
+            other_disambiguations.len()
+        } else {
+            0
+        },
+    ));
+    if limit.is_none() && !other_disambiguations.is_empty() {
+        sections.push((
+            "disambiguations",
+            &other_disambiguations,
+            format!("Disambiguations {REACHABLE}"),
+            false,
+            0,
+        ));
+    }
+    sections.extend([
         (
             "relations",
             &dossier.alternative_relation_ids,
-            "Alternatives",
+            "Alternatives".to_owned(),
+            true,
+            0,
         ),
-        ("relations", &dossier.objection_relation_ids, "Objections"),
+        (
+            "relations",
+            &dossier.objection_relation_ids,
+            "Objections".to_owned(),
+            true,
+            0,
+        ),
         (
             "arguments",
-            &dossier.argument_ids,
-            "Arguments (premise, conclusion, commitment or inference)",
+            &arguments,
+            "Arguments (concluding it first, then premise, commitment or inference uses)"
+                .to_owned(),
+            true,
+            0,
         ),
-        ("results", &dossier.result_ids, "Results"),
-    ];
+        (
+            "results",
+            &dossier.result_ids,
+            "Results".to_owned(),
+            true,
+            0,
+        ),
+    ]);
     let value_text =
         |record: &Record, field: &str| record.get(field).map_or_else(String::new, pyfmt::text);
-    for (directory, entries, label) in sections {
+    for (directory, entries, label, capped, reachable) in sections {
         lines.push(format!("\n{label}:"));
         let records = &index.index[directory];
-        for record_id in &entries[..shown(entries.len())] {
+        let end = if capped {
+            shown(entries.len())
+        } else {
+            entries.len()
+        };
+        for record_id in &entries[..end] {
             let Some(record) = records.get(record_id.as_str()) else {
                 continue;
             };
@@ -754,11 +1012,21 @@ pub fn format_dossier(dossier: &Dossier, index: &DossierIndex, limit: Option<usi
                     description = format!("[{}] {description}", format_labels(&senses));
                 }
             }
+            if directory == "arguments" {
+                description = format!("({}) {description}", role(record_id).1);
+            }
             lines.push(format!("  {record_id}: {}", clip(description)));
         }
-        more(entries.len(), &mut lines);
+        if capped {
+            more(entries.len(), &mut lines);
+        }
         if entries.is_empty() {
             lines.push("  none recorded".into());
+        }
+        if reachable > 0 {
+            lines.push(format!(
+                "  … {reachable} more {REACHABLE} (--limit 0 or --json lists them)"
+            ));
         }
     }
     if !dossier.restating_result_ids.is_empty() {
@@ -792,6 +1060,10 @@ pub fn format_dossier(dossier: &Dossier, index: &DossierIndex, limit: Option<usi
             pyfmt::text(&case.semantics_id),
             case.href
         ));
+    }
+    if let Some((first, rest)) = assessments.split_first() {
+        lines.push(format!("\n{first}"));
+        lines.extend(rest.iter().cloned());
     }
     lines.push("\nAttempts (outcomes do not establish truth or close premises):".into());
     let attempts = &dossier.attempts;

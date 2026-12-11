@@ -241,6 +241,9 @@ pub struct BottleneckArgs {
 pub struct Args {
     pub machine: bool,
     pub full_evidence: bool,
+    /// `dossier`/`brief --downstream`: list every downstream-reassessment
+    /// consumer instead of the first few per declared revision.
+    pub downstream: bool,
     pub root: PathBuf,
     pub positional: Vec<String>,
     pub bridge: BridgeArgs,
@@ -383,6 +386,7 @@ pub fn parse(args: &[OsString]) -> Result<Args, Failure> {
     let mut parsed = Args {
         machine: args.iter().any(|arg| arg == "--json"),
         full_evidence: false,
+        downstream: false,
         root: PathBuf::from("."),
         positional: Vec::new(),
         bridge: BridgeArgs::default(),
@@ -554,6 +558,7 @@ pub fn parse(args: &[OsString]) -> Result<Args, Failure> {
                 }
             }
             "--full-evidence" => parsed.full_evidence = true,
+            "--downstream" => parsed.downstream = true,
             "--question" | "--statement" | "--assessments-for" => {
                 parsed.brief.flags = true;
                 let value = args

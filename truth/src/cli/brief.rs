@@ -189,7 +189,7 @@ fn run_brief(args: &Args, operands: &[&str]) -> Output {
                 .map_err(error)?
         }
     };
-    let mut text = brief::format_brief(&value, &aliases, limit);
+    let mut text = brief::format_brief_with(&value, &aliases, limit, args.downstream);
     if !review_ids.is_empty() {
         let ids: Vec<&str> = review_ids.iter().map(String::as_str).collect();
         let mut block = String::new();

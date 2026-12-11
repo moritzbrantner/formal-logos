@@ -34,7 +34,7 @@
      "evidence_graph",
      "note_mentions"
     ],
-    "stdout": "STMT-Q\nSTMT-Q\nLean: none\nStatus: not on the frontier; established: false\nIssue targets (offline acceptance snapshot): #4 [delivered], #7 [missing], #9 [delivered], #12 [delivered]\n\nSource readings:\n  CLAIM-Q: SOURCE-1 section 1: Reading\n\nSupporting source readings:\n  none recorded\n\nDefinitions:\n  none recorded\n\nDisambiguations:\n  none recorded\n\nAlternatives:\n  none recorded\n\nObjections:\n  none recorded\n\nArguments (premise, conclusion, commitment or inference):\n  none recorded\n\nResults:\n  none recorded\n\nTranscriptions: none recorded\n\nDeclared/recognized instantiations (not a mode-5 schema registry): none recorded\n\nConfiguration cases (registration only; run configurations for live verification):\n\nAttempts (outcomes do not establish truth or close premises):\n  none recorded\n\nCountermodel attempts: none recorded\nRegistered finite evaluations (formal interpretations only; no premise closure):\n  none registered; no conclusion about consistency or derivability\nExplicit instance_of_schema registrations are recorded in corpus/relations/ (see docs/schemas.md); this dossier does not project them. No links are inferred from prose.\n\nRoutes to STMT-P (one counted leaf when open_leaf=true, not a counterfactual cost reduction):\n  ARG-P: cost=0, open_leaf=false, direct_premise=false\n"
+    "stdout": "STMT-Q\nRecord: corpus/statements/STMT-Q.json\nSTMT-Q\nLean: none\nStatus: not on the frontier; established: false\n  Reading: not on the frontier = neither closed nor an open premise of any argument; established is false for every statement that is not closed.\n  Root routes: an open leaf on 0 of 1 routes to the root (truth frontier --routes).\nIssue targets (offline acceptance snapshot): #4 [delivered], #7 [missing], #9 [delivered], #12 [delivered]\n\nSource readings:\n  CLAIM-Q: SOURCE-1 section 1: Reading\n\nSupporting source readings:\n  none recorded\n\nDefinitions linked by the statement:\n  none recorded\n\nDisambiguations linked by the statement:\n  none recorded\n\nAlternatives:\n  none recorded\n\nObjections:\n  none recorded\n\nArguments (concluding it first, then premise, commitment or inference uses):\n  none recorded\n\nResults:\n  none recorded\n\nTranscriptions: none recorded\n\nDeclared/recognized instantiations (not a mode-5 schema registry): none recorded\n\nConfiguration cases (registration only; run configurations for live verification):\n\nAttempts (outcomes do not establish truth or close premises):\n  none recorded\n\nCountermodel attempts: none recorded\nRegistered finite evaluations (formal interpretations only; no premise closure):\n  none registered; no conclusion about consistency or derivability\nExplicit instance_of_schema registrations are recorded in corpus/relations/ (see docs/schemas.md); this dossier does not project them. No links are inferred from prose.\n\nRoutes to STMT-P (one counted leaf when open_leaf=true, not a counterfactual cost reduction):\n  ARG-P: cost=0, open_leaf=false, direct_premise=false\n"
    },
    "externals": [],
    "name": "",
@@ -84,8 +84,11 @@
      "floor": null,
      "frontier": null,
      "instantiation_result_ids": [],
+     "linked_definition_ids": [],
+     "linked_disambiguation_ids": [],
      "model_evaluations": [],
      "objection_relation_ids": [],
+     "path": "corpus/statements/STMT-Q.json",
      "result_ids": [],
      "root": "STMT-P",
      "route_contributions": [
@@ -150,7 +153,7 @@
      "evidence_graph",
      "note_mentions"
     ],
-    "stdout": "STMT-P\nSTMT-P\nLean: none\nStatus: proved; established: true\nIssue targets (offline acceptance snapshot): #7 [missing], #9 [delivered]\n\nSource readings:\n  none recorded\n\nSupporting source readings:\n  none recorded\n\nDefinitions:\n  none recorded\n\nDisambiguations:\n  none recorded\n\nAlternatives:\n  none recorded\n\nObjections:\n  none recorded\n\nArguments (premise, conclusion, commitment or inference):\n  ARG-P: m\n\nResults:\n  RESULT-1: TruthCore.Demo.proof;\n  RESULT-NOSTATUS: TruthCore.Demo.other;\n  RESULT-PENDING: TruthCore.Demo.pending;\n\nTranscriptions: none recorded\n\nDeclared/recognized instantiations (not a mode-5 schema registry): none recorded\n\nConfiguration cases (registration only; run configurations for live verification):\n\nAttempts (outcomes do not establish truth or close premises):\n  ATTEMPT-1 [2026-11-15; derivation; failed]: s\n    evidence: none recorded\n    blocker: b\n\nCountermodel attempts: none recorded\nRegistered finite evaluations (formal interpretations only; no premise closure):\n  none registered; no conclusion about consistency or derivability\nExplicit instance_of_schema registrations are recorded in corpus/relations/ (see docs/schemas.md); this dossier does not project them. No links are inferred from prose.\n\nRoutes to STMT-P (one counted leaf when open_leaf=true, not a counterfactual cost reduction):\n  ARG-P: cost=0, open_leaf=false, direct_premise=false\n"
+    "stdout": "STMT-P\nRecord: corpus/statements/STMT-P.json\nSTMT-P\nLean: none\nStatus: proved; established: true\n  Reading: proved = closed because a verified result that is not a transcription concludes it, from premises that may themselves still be open; established = it rests on no open premise (self-evident, defended, or verified from established premises throughout).\n  Root routes: an open leaf on 0 of 1 routes to the root (truth frontier --routes).\nIssue targets (offline acceptance snapshot): #7 [missing], #9 [delivered]\n\nSource readings:\n  none recorded\n\nSupporting source readings:\n  none recorded\n\nDefinitions linked by the statement:\n  none recorded\n\nDisambiguations linked by the statement:\n  none recorded\n\nAlternatives:\n  none recorded\n\nObjections:\n  none recorded\n\nArguments (concluding it first, then premise, commitment or inference uses):\n  ARG-P: (concludes it) m\n\nResults:\n  RESULT-1: TruthCore.Demo.proof;\n  RESULT-NOSTATUS: TruthCore.Demo.other;\n  RESULT-PENDING: TruthCore.Demo.pending;\n\nTranscriptions: none recorded\n\nDeclared/recognized instantiations (not a mode-5 schema registry): none recorded\n\nConfiguration cases (registration only; run configurations for live verification):\n\nAttempts (outcomes do not establish truth or close premises):\n  ATTEMPT-1 [2026-11-15; derivation; failed]: s\n    evidence: none recorded\n    blocker: b\n\nCountermodel attempts: none recorded\nRegistered finite evaluations (formal interpretations only; no premise closure):\n  none registered; no conclusion about consistency or derivability\nExplicit instance_of_schema registrations are recorded in corpus/relations/ (see docs/schemas.md); this dossier does not project them. No links are inferred from prose.\n\nRoutes to STMT-P (one counted leaf when open_leaf=true, not a counterfactual cost reduction):\n  ARG-P: cost=0, open_leaf=false, direct_premise=false\n"
    },
    "externals": [],
    "name": "",
@@ -213,8 +216,11 @@
      "floor": null,
      "frontier": null,
      "instantiation_result_ids": [],
+     "linked_definition_ids": [],
+     "linked_disambiguation_ids": [],
      "model_evaluations": [],
      "objection_relation_ids": [],
+     "path": "corpus/statements/STMT-P.json",
      "result_ids": [
       "RESULT-1",
       "RESULT-NOSTATUS",
@@ -275,7 +281,7 @@
      "evidence_graph",
      "note_mentions"
     ],
-    "stdout": "STMT-SE\nSE\nLean: none\nStatus: self_evident; established: true\nIssue targets (offline acceptance snapshot): #7 [missing]\nFloor basis: legacy (met); justification: \nFloor disagreement (#378): not recorded\n\nSource readings:\n  none recorded\n\nSupporting source readings:\n  none recorded\n\nDefinitions:\n  none recorded\n\nDisambiguations:\n  none recorded\n\nAlternatives:\n  none recorded\n\nObjections:\n  none recorded\n\nArguments (premise, conclusion, commitment or inference):\n  none recorded\n\nResults:\n  none recorded\n\nTranscriptions: none recorded\n\nDeclared/recognized instantiations (not a mode-5 schema registry): none recorded\n\nConfiguration cases (registration only; run configurations for live verification):\n\nAttempts (outcomes do not establish truth or close premises):\n  none recorded\n\nCountermodel attempts: none recorded\nRegistered finite evaluations (formal interpretations only; no premise closure):\n  none registered; no conclusion about consistency or derivability\nExplicit instance_of_schema registrations are recorded in corpus/relations/ (see docs/schemas.md); this dossier does not project them. No links are inferred from prose.\n\nRoutes to STMT-P (one counted leaf when open_leaf=true, not a counterfactual cost reduction):\n  ARG-P: cost=0, open_leaf=false, direct_premise=false\n"
+    "stdout": "STMT-SE\nRecord: corpus/statements/STMT-SE.json\nSE\nLean: none\nStatus: self_evident; established: true\n  Reading: self_evident = closed by its recorded floor basis; established = it rests on no open premise (self-evident, defended, or verified from established premises throughout).\n  Root routes: an open leaf on 0 of 1 routes to the root (truth frontier --routes).\nIssue targets (offline acceptance snapshot): #7 [missing]\nFloor basis: legacy (met); justification: \nFloor disagreement (#378): not recorded\n\nSource readings:\n  none recorded\n\nSupporting source readings:\n  none recorded\n\nDefinitions linked by the statement:\n  none recorded\n\nDisambiguations linked by the statement:\n  none recorded\n\nAlternatives:\n  none recorded\n\nObjections:\n  none recorded\n\nArguments (concluding it first, then premise, commitment or inference uses):\n  none recorded\n\nResults:\n  none recorded\n\nTranscriptions: none recorded\n\nDeclared/recognized instantiations (not a mode-5 schema registry): none recorded\n\nConfiguration cases (registration only; run configurations for live verification):\n\nAttempts (outcomes do not establish truth or close premises):\n  none recorded\n\nCountermodel attempts: none recorded\nRegistered finite evaluations (formal interpretations only; no premise closure):\n  none registered; no conclusion about consistency or derivability\nExplicit instance_of_schema registrations are recorded in corpus/relations/ (see docs/schemas.md); this dossier does not project them. No links are inferred from prose.\n\nRoutes to STMT-P (one counted leaf when open_leaf=true, not a counterfactual cost reduction):\n  ARG-P: cost=0, open_leaf=false, direct_premise=false\n"
    },
    "externals": [],
    "name": "",
@@ -333,8 +339,11 @@
      },
      "frontier": null,
      "instantiation_result_ids": [],
+     "linked_definition_ids": [],
+     "linked_disambiguation_ids": [],
      "model_evaluations": [],
      "objection_relation_ids": [],
+     "path": "corpus/statements/STMT-SE.json",
      "result_ids": [],
      "root": "STMT-P",
      "route_contributions": [

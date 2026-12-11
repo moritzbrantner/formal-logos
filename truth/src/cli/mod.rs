@@ -9,7 +9,7 @@
 //! module plus one [`COMMANDS`] line (see `truth/README.md`).
 
 use serde_json::{Value, json};
-use std::{ffi::OsString, path::Path, process::ExitCode};
+use std::{collections::BTreeSet, ffi::OsString, path::Path, process::ExitCode};
 use truth::{
     Corpus,
     identity::{Aliases, Unresolved},
@@ -80,16 +80,17 @@ pub const HELP: &str = "Usage: truth [--root PATH] [--json] status
              [--targets N] [--top K] [--pool M]
        truth [--root PATH] [--json] related STATEMENT [--limit N]
        truth [--root PATH] [--json] dossier (STATEMENT | --all) [--frontier-json FILE] [--limit N]
-             [--issues-from FILE]
+             [--issues-from FILE] [--downstream]
        truth [--root PATH] [--json] context TARGET [--frontier-json FILE] [--limit N] [--related N]
              [--proof-use | --proof-use-json FILE]
        truth [--root PATH] [--json] reviews (check | TARGET...) [--limit N]
        truth [--root PATH] [--json] reuse-claims --base REV [--head REV]
        truth [--root PATH] [--json] evidence TARGET [--issues-from FILE] [--limit N]
        Research retrieval commands accept --full-evidence for complete node content and all edges.
+       A record target is a uuid, an unambiguous prefix of one (8 or more hex digits), a legacy id or a label.
        truth [--root PATH] [--json] issues --from FILE [--for ID]
        truth [--root PATH] [--json] brief (TARGET | '#ISSUE' | --question TEXT | --assessments-for ID,ID,...) [--issues-from FILE] [--limit N]
-             [--frontier-json FILE] [--frontier-root STATEMENT]
+             [--frontier-json FILE] [--frontier-root STATEMENT] [--downstream]
        truth [--root PATH] [--json] novelty (TEXT | --statement STATEMENT) [--issues-from FILE] [--limit N]
              [--frontier-json FILE] [--frontier-root STATEMENT]
        truth [--root PATH] [--json] currentness [--frontier-root STATEMENT] [--limit N]
@@ -355,6 +356,9 @@ pub fn run(args: &[OsString]) -> Output {
                     "--full-evidence applies only to research retrieval commands",
                 ))
             }
+            Some(command) if args.downstream && !["brief", "dossier"].contains(&command.name) => {
+                Err(usage("--downstream applies only to dossier and brief"))
+            }
             Some(command) => (command.run)(&args, operands),
             None => Err(args.shape_error()),
         },
@@ -367,6 +371,15 @@ pub fn run(args: &[OsString]) -> Output {
 pub fn main(args: &[OsString]) -> ExitCode {
     if matches!(args, [arg] if arg == "--help" || arg == "-h") {
         println!("{HELP}");
+        return ExitCode::SUCCESS;
+    }
+    // `truth COMMAND --help`: the usage lines of that command.
+    if args.iter().any(|arg| arg == "--help") {
+        let command = args
+            .iter()
+            .filter_map(|arg| arg.to_str())
+            .find(|arg| COMMANDS.iter().any(|command| command.name == *arg));
+        println!("{}", command.map_or_else(|| HELP.to_owned(), command_help));
         return ExitCode::SUCCESS;
     }
     let machine = args.iter().any(|arg| arg == "--json");
@@ -415,6 +428,30 @@ pub fn main(args: &[OsString]) -> ExitCode {
             }
             ExitCode::from(code)
         }
+    }
+}
+
+/// The [`HELP`] entries of one command (each with its continuation lines),
+/// or all of [`HELP`] when none names it.
+fn command_help(name: &str) -> String {
+    let mut out: Vec<String> = Vec::new();
+    let mut keep = false;
+    for line in HELP.lines() {
+        let body = line.trim_start();
+        if body.starts_with("truth ") || body.starts_with("Usage: truth ") {
+            keep = body.contains(&format!("[--json] {name} "))
+                || body.ends_with(&format!("[--json] {name}"));
+            if keep {
+                out.push(format!("Usage: {}", body.trim_start_matches("Usage: ")));
+            }
+        } else if keep && line.starts_with("             ") {
+            out.push(line.to_owned());
+        }
+    }
+    if out.is_empty() {
+        HELP.to_owned()
+    } else {
+        out.join("\n")
     }
 }
 
@@ -573,9 +610,23 @@ pub fn with_review_mentions(
     Ok(())
 }
 
-/// The uuid `token` names (uuid, legacy id, label, case-insensitive label),
-/// `None` when it names no record; naming several records is an error.
+/// The uuid `token` names (uuid, legacy id, label, case-insensitive label,
+/// or an unambiguous uuid prefix of eight or more hex digits), `None` when
+/// it names no record; naming several records is an error that lists them.
 pub fn resolve(
+    aliases: &Aliases,
+    token: &str,
+    kinds: Option<&[&str]>,
+) -> Result<Option<String>, Failure> {
+    match resolve_exact(aliases, token, kinds)? {
+        Some(id) => Ok(Some(id)),
+        None => resolve_prefix(aliases, token, kinds),
+    }
+}
+
+/// [`resolve`] without the uuid-prefix rule, for a command that gives a
+/// prefix its own meaning (`reviews` takes every record it matches).
+pub fn resolve_exact(
     aliases: &Aliases,
     token: &str,
     kinds: Option<&[&str]>,
@@ -583,28 +634,59 @@ pub fn resolve(
     match aliases.resolve(token, kinds) {
         Ok(id) => Ok(Some(id)),
         Err(Unresolved::Unknown) => Ok(None),
-        Err(Unresolved::Ambiguous(candidates)) => Err((
-            3,
-            json!({"code": "unknown_id", "id": token,
-                   "message": format!("{token:?} names several records: {}; pass a uuid",
-                                      aliases.describe(&candidates)),
-                   "candidates": candidates.iter()
-                       .map(|(kind, id)| json!({"kind": kind, "id": id, "label": aliases.label(id)}))
-                       .collect::<Vec<_>>()}),
+        Err(Unresolved::Ambiguous(candidates)) => {
+            Err(ambiguous(aliases, token, &candidates, "pass a uuid"))
+        }
+    }
+}
+
+/// The one record of `kinds` whose uuid starts with `token`.
+fn resolve_prefix(
+    aliases: &Aliases,
+    token: &str,
+    kinds: Option<&[&str]>,
+) -> Result<Option<String>, Failure> {
+    let candidates = aliases.prefix_candidates(token, kinds);
+    let ids: BTreeSet<&String> = candidates.iter().map(|(_, id)| id).collect();
+    match ids.len() {
+        0 => Ok(None),
+        1 => Ok(ids.into_iter().next().cloned()),
+        _ => Err(ambiguous(
+            aliases,
+            token,
+            &candidates,
+            "pass more of the uuid",
         )),
     }
 }
 
+fn ambiguous(
+    aliases: &Aliases,
+    token: &str,
+    candidates: &[(String, String)],
+    advice: &str,
+) -> Failure {
+    (
+        3,
+        json!({"code": "unknown_id", "id": token,
+               "message": format!("{token:?} names several records: {}; {advice}",
+                                  aliases.describe(candidates)),
+               "candidates": candidates.iter()
+                   .map(|(kind, id)| json!({"kind": kind, "id": id, "label": aliases.label(id)}))
+                   .collect::<Vec<_>>()}),
+    )
+}
+
 /// A command-line token as the uuid it names, trying `kinds` in order
-/// (Python `resolve_id`); an unknown token stays as given so the command
-/// reports it.
+/// (Python `resolve_id`) and then, over all of them, as a uuid prefix; an
+/// unknown token stays as given so the command reports it.
 pub fn resolve_in(aliases: &Aliases, token: &str, kinds: &[&str]) -> Result<String, Failure> {
     for kind in kinds {
-        if let Some(id) = resolve(aliases, token, Some(&[kind]))? {
+        if let Some(id) = resolve_exact(aliases, token, Some(&[kind]))? {
             return Ok(id);
         }
     }
-    Ok(token.to_owned())
+    Ok(resolve_prefix(aliases, token, Some(kinds))?.unwrap_or_else(|| token.to_owned()))
 }
 
 /// A statement token as its uuid; an unknown token stays as given.
@@ -623,9 +705,10 @@ pub fn load(args: &Args) -> Result<(Corpus, Aliases, String), Failure> {
     })?;
     let aliases = corpus.aliases();
     // An explicit root must name a statement: an unknown one would otherwise
-    // report an empty frontier that reads as "no change" (#1765).
+    // report an empty frontier that reads as "no change" (#1765). A root is
+    // named exactly: the uuid-prefix rule is for retrieval targets only.
     let frontier_root = if args.frontier_root_set() {
-        resolve(&aliases, &args.frontier_root, Some(&["statements"]))?.ok_or_else(|| {
+        resolve_exact(&aliases, &args.frontier_root, Some(&["statements"]))?.ok_or_else(|| {
             (
                 3,
                 json!({"code": "unknown_id", "id": args.frontier_root,

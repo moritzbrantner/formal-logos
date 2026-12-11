@@ -13,6 +13,16 @@ most `--limit` entries per section (default 8; the newest attempts) and shortens
 long prose, saying how many entries `--json` adds. `--limit 0` gives the full
 text. `--json` is always complete (#958).
 
+The text leads with the statement itself: label, record path, paraphrase,
+senses, Lean declaration and status, with one line reading the status terms
+(what the closure rests on) and one naming the root routes on which it is an
+open leaf. Only the definitions and disambiguations the statement record links
+are listed; those reachable through touching arguments are counted. The
+current assessments precede the attempts and name the attempt each belongs
+to. The downstream reassessment lists come last, bounded to five consumers
+per declared revision unless `--downstream` is given
+([layout](../truth/README.md#related-dossier-context)).
+
 The explorer links `/dossiers/<STMT-ID>/` from every statement page. CLI and
 explorer consume the same Python projection and authoritative frontier rules.
 Closure classification and *established* are separate: a conditional proof can
@@ -132,8 +142,8 @@ not assert completed review. Keep an unresolved philosophical `outcome` and
 `blocker` even when its bounded synthesis has been reviewed and merged.
 
 `truth brief TARGET` and single-target `truth dossier TARGET` print these
-assessments, exact revision, disposition and next test before historical
-retrieval. Their JSON exposes `current_assessments`; batch
+assessments, each labelled with its attempt, file and scope size, with exact
+revision, disposition and next test, before the historical attempts. Their JSON exposes `current_assessments`; batch
 `brief --assessments-for ID,...` exposes the same entries. Question briefs
 include them for the statements named in their matched evidence. Legacy attempts
 remain unmarked; absence is unknown currentness, not unfinished integration.
