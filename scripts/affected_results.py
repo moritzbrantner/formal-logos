@@ -166,8 +166,10 @@ def input_kind(path: str) -> str:
     Markdown inside an app, verifier, result or script can be a build/test input;
     it deliberately does not inherit the documentation exemption.
     """
+    # Agent skill files (.agents/**/*.md) are instructions for agents: no build, test or
+    # CLI reads them, so they are documentation like AGENTS.md.
     if path in {"AGENTS.md", "CLAUDE.md", "README.md", "CONTEXT.md"} or (
-        path.startswith("docs/") and path.endswith(".md")
+        path.startswith(("docs/", ".agents/")) and path.endswith(".md")
     ):
         return "docs"
     if any(fnmatch.fnmatchcase(path, pattern) for pattern in TOOLING_PATTERNS):
