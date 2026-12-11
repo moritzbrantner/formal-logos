@@ -94,4 +94,3 @@ predicate = "tests"
 object_kind = "statement"
 object_id = "a9a13d38-2b4e-4a0b-9549-875e5af10e20"
 note = "Keep each condition on the topology separately and test the route to a root."
-

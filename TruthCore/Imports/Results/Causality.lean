@@ -77,6 +77,8 @@ public import TruthCore.Results.Causality.CogitoNecessaryConcrete.Solution
 public import TruthCore.Results.Causality.ComingToBeHorns.Solution
 public import TruthCore.Results.Causality.CommonPriority.ContingentGround.Solution
 public import TruthCore.Results.Causality.CommonPriority.Solution
+public import TruthCore.Results.Causality.CompactAncestry.Applications
+public import TruthCore.Results.Causality.CompactAncestry.Solution
 public import TruthCore.Results.Causality.CompactOperationCount.Solution
 public import TruthCore.Results.Causality.ComparativeFoundation.Solution
 public import TruthCore.Results.Causality.ComparativePerfectionScale.Solution
@@ -292,6 +294,8 @@ public import TruthCore.Results.Causality.MoreSuchSenseCollapse.Solution
 public import TruthCore.Results.Causality.MotionMapsBatch1.Solution
 public import TruthCore.Results.Causality.MotionMoverFork.Solution
 public import TruthCore.Results.Causality.MutualSupportAsymmetry.Solution
+public import TruthCore.Results.Causality.NamedNecessity.Applications
+public import TruthCore.Results.Causality.NamedNecessity.Solution
 public import TruthCore.Results.Causality.NamedRootStructuralAttributes.Solution
 public import TruthCore.Results.Causality.NamingVeracityBatch1.Solution
 public import TruthCore.Results.Causality.NarDerivation.Solution

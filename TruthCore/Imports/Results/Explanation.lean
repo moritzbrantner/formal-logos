@@ -51,6 +51,7 @@ public import TruthCore.Results.Explanation.JointCooperation.Solution
 public import TruthCore.Results.Explanation.JointGroundEffectContingency.Solution
 public import TruthCore.Results.Explanation.LawActuality.Solution
 public import TruthCore.Results.Explanation.LimitPersistenceLaw.Solution
+public import TruthCore.Results.Explanation.LocalDescent.Solution
 public import TruthCore.Results.Explanation.LocationPersistence.Solution
 public import TruthCore.Results.Explanation.MechanismInterventionParity.Solution
 public import TruthCore.Results.Explanation.NecessaryFactBoundary.Solution
@@ -92,6 +93,7 @@ public import TruthCore.Results.Explanation.TruthmakerTheories.Restricted.Soluti
 public import TruthCore.Results.Explanation.TruthmakerTheories.Solution
 public import TruthCore.Results.Explanation.TruthmakerTheories.TruthSets.Solution
 public import TruthCore.Results.Explanation.UltimateAdequacy.Solution
+public import TruthCore.Results.Explanation.ValueSelection.Inputs.Solution
 public import TruthCore.Results.Explanation.ValueSelection.Maxima.Solution
 public import TruthCore.Results.Explanation.ValueSelection.Solution
 public import TruthCore.Results.Explanation.WeakAccountNecessaryBeing.Solution

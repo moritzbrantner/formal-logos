@@ -62,6 +62,7 @@ public import TruthCore.Causality.CogitoCapacityInterface
 public import TruthCore.Causality.CogitoNecessaryConcrete
 public import TruthCore.Causality.ComingToBeHorns
 public import TruthCore.Causality.CommonPriority
+public import TruthCore.Causality.CompactAncestry
 public import TruthCore.Causality.ComparativeFoundation
 public import TruthCore.Causality.ComparativePerfectionScale
 public import TruthCore.Causality.CompleteCauseContributorCover
@@ -221,6 +222,7 @@ public import TruthCore.Causality.MoreSuchSenseCollapse
 public import TruthCore.Causality.MotionMapsBatch1
 public import TruthCore.Causality.MotionMoverFork
 public import TruthCore.Causality.MutualSupportAsymmetry
+public import TruthCore.Causality.NamedNecessity
 public import TruthCore.Causality.NamedPotentialCauser
 public import TruthCore.Causality.NamedRootStructuralAttributes
 public import TruthCore.Causality.NamingVeracityBatch1
