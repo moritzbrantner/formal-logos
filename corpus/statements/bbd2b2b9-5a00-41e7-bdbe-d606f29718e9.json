@@ -1,0 +1,24 @@
+{
+  "id": "bbd2b2b9-5a00-41e7-bdbe-d606f29718e9",
+  "label": "All-member loss with either role for the existence of the bearer",
+  "paraphrase": "One present NECESSARY_2 bearer satisfying `profile.concrete` with a selected self-edge and a matched occurring token. The two record systems have identical member sets and both lose all-member supply of the token's fact label on removing records with `positive ()` among their members. The contributor cut loses that label in one and leaves it supplied in the other. Each system has a consistent presentation exporting supplied contributor steps. The first gives a weak return, the second strict contribution and no weak return.",
+  "lean_declaration": "TruthCore.Causality.ExerciseContributionGround.Test.Controls",
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "aa8a8cd7-3ad0-5ddc-b8ff-6433bfcaa9c6",
+    "e21a82a2-5129-554c-947e-597f22a567ab",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "5d9a94e0-d64b-53ca-b9cc-504735060e0a"
+  ],
+  "disambiguation_ids": [
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7",
+    "a51b25cd-9e92-5531-a7bc-94c6d5e4f6b9",
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ]
+}

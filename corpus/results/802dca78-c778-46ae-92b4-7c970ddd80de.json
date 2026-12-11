@@ -1,0 +1,11 @@
+{
+  "id": "802dca78-c778-46ae-92b4-7c970ddd80de",
+  "label": "Compare contributor and enabler roles at the same exercise",
+  "argument_id": "274d507b-4c89-4837-bd71-1dea9165143a",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseContributionGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseContributionGround.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseContributionGround.roleControls",
+  "comparator_config": "results/802dca78-c778-46ae-92b4-7c970ddd80de/comparator.json",
+  "status": "solution-present",
+  "description": "Keep the essential label as the sole stop. It supplies `positive ()` and is a contributor to the token's fact label in both rows. Counting `positive ()` as enabler preserves the record for the token under contributor deletion. A consistent presentation can then permit strict contribution of the token's label to `positive ()` without weak return. The two PLG presentations differ. The comparison concerns formal records and leaves their application open."
+}

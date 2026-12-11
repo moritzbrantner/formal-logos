@@ -1,0 +1,33 @@
+{
+  "id": "274d507b-4c89-4837-bd71-1dea9165143a",
+  "label": "Compare contributor and enabler roles at the same exercise",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "bbd2b2b9-5a00-41e7-bdbe-d606f29718e9",
+  "inference_ids": [
+    "3a00d57f-4603-4f92-b61d-53dc045e26f7"
+  ],
+  "meaning": "Keep the essential label as the sole stop. It supplies `positive ()` and is a contributor to the token's fact label in both rows. Counting `positive ()` as enabler preserves the record for the token under contributor deletion. A consistent presentation can then permit strict contribution of the token's label to `positive ()` without weak return. The two PLG presentations differ. The comparison concerns formal records and leaves their application open.",
+  "term_senses": {
+    "CLOSURE": "3b0cb064-0bec-4d2b-969c-e4b737a646f4",
+    "NECESSARY": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
+    "PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL": "fa2bb415-f5c5-4643-b81d-56d72e133b97"
+  },
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "e21a82a2-5129-554c-947e-597f22a567ab",
+    "aa8a8cd7-3ad0-5ddc-b8ff-6433bfcaa9c6",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "5d9a94e0-d64b-53ca-b9cc-504735060e0a",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "a51b25cd-9e92-5531-a7bc-94c6d5e4f6b9",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"
+  ]
+}

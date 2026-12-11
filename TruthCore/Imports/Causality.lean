@@ -132,6 +132,7 @@ public import TruthCore.Causality.EventIdentityProfiles
 public import TruthCore.Causality.EventStatePreservation
 public import TruthCore.Causality.ExerciseBorrowing
 public import TruthCore.Causality.ExerciseContribution
+public import TruthCore.Causality.ExerciseContributionGround
 public import TruthCore.Causality.ExerciseEndpointControls
 public import TruthCore.Causality.ExistenceAccountIntegration
 public import TruthCore.Causality.ExistenceActuality
