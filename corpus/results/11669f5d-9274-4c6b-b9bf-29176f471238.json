@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Explanation.ExistenceAncestry.bareGap",
   "comparator_config": "results/11669f5d-9274-4c6b-b9bf-29176f471238/comparator.json",
   "status": "solution-present",
-  "description": "The bare value premise supplies its population and contingency clauses. No feature of the value ranking supplies the restriction. The selected individual need not itself be concrete."
+  "description": "The bare value premise supplies its population and contingency clauses. No feature of the value ranking supplies the restriction. The conclusion does not state that the selected individual is concrete."
 }

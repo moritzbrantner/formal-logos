@@ -49,8 +49,8 @@ its calibration to existence in reality still needs a bridge.
 with the same coherence and factive well-founded background. Some
 contingent existence fact can have only the existence facts of
 nonconcrete individuals existing here and at every accessible world
-among its earlier existence facts, if any (`3a46fb5e`). The selected
-individual need not itself be concrete. There might be reasons of many
+among its earlier existence facts, if any (`3a46fb5e`). The conclusion
+does not specify that the selected individual is concrete. There might be reasons of many
 other kinds. Every concrete individual present is contingent, so any
 earlier existence fact of a concrete individual would contradict
 minimality among contingent existence facts. The premise `dfee0762`

@@ -71,7 +71,7 @@ conclusion = "3a46fb5e-6fb6-4d10-907f-c6bc0237bfd6"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Select a minimal contingent existence fact under nonempty paths of reasons."
 meaning = "Bare X1 gives a contingent concretum. Coherence gives a contingent existence fact. By minimality, every existence fact earlier than the selected one fails to be contingent. It is true here by factivity. By coherence and classical reasoning its individual exists here and throughout the accessible worlds, so cannot be concrete under bare X1."
-description = "The bare value premise supplies its population and contingency clauses. No feature of the value ranking supplies the restriction. The selected individual need not itself be concrete."
+description = "The bare value premise supplies its population and contingency clauses. No feature of the value ranking supplies the restriction. The conclusion does not state that the selected individual is concrete."
 
 [[argument]]
 id = "53586066-978a-436c-bbdc-8d5a82a48d4e"
