@@ -1,0 +1,26 @@
+{
+  "id": "63c0043d-43e7-49cf-a47c-f483b48a7786",
+  "label": "Reach an unlocated root even when other paths continue forever",
+  "premise_statement_ids": [
+    "a9a13d38-2b4e-4a0b-9549-875e5af10e20",
+    "b4f5403f-aaf8-4b9e-97fc-b32f7abac9ee"
+  ],
+  "conclusion_statement_id": "d5770df2-5877-4d04-a3d9-faf0ae525649",
+  "inference_ids": [
+    "26b7863b-7941-4bcf-a4b1-ef6e85221720"
+  ],
+  "meaning": "The initial root cannot occupy a region because coverage would give it a ground. Extend the path from this same root to each next recipient.",
+  "definition_ids": [
+    "38b9012a-472b-4544-a271-16d22b25c9ac",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "822c9912-2313-584b-b2b7-77031da20107",
+    "e9e031af-665e-5888-9328-f7637b5a2677",
+    "ddde7152-b698-5a85-8060-b8c6c9905758",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "ea94e8dd-6f08-4099-9032-d302dd799a4e"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "1ea8b036-7a66-540a-be38-301a8db9077c"
+  ]
+}

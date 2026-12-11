@@ -1,0 +1,10 @@
+{
+  "id": "ea54208b-9ebc-4158-afe6-3201b54d226e",
+  "label": "Test both conditions on the topology with the same located regress (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "5f61cabc-96e5-40c4-898c-6facdca93845",
+  "rule": "Compare the discrete and indiscrete topologies on one chain",
+  "meaning": "Access with coverage would give an unlocated root, contradicting occupation by every member. Acyclicity therefore rules out the conjunction for every topology. Each condition alone holds in one of the displayed topologies.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,97 @@
+[batch]
+vocab = "TruthCore.Causality.CompactAncestry"
+results = "TruthCore.Results.Causality.CompactAncestry"
+
+[[statement]]
+id = "37553aef-0c29-47f0-869a-465fa90b9f71"
+label = "The actual concrete population is compact in the supplied topology"
+lean = "CompactPopulation"
+definitions = ["b1d43ba2-1cb5-42f3-bd9a-8bbabb2301ed"]
+paraphrase = "Analyst premise. Every open cover of the actual concreta at this world admits a finite subcover in the topology on candidates."
+
+[[statement]]
+id = "e16b847f-53f0-4d78-a238-bdf631722584"
+label = "The actual concrete ancestors of each actual concretum form a closed set"
+lean = "ClosedCones"
+definitions = ["65650aa3-608f-423f-a7ec-97958f557cd8"]
+paraphrase = "Analyst premise. For each actual concrete recipient at this world every candidate outside its complete actual concrete ancestry belongs to an open set disjoint from that ancestry. The recipient belongs to its own ancestry."
+
+[[statement]]
+id = "94797e40-627d-49ee-a9a0-1619bcd3f1fa"
+label = "A common root and an infinite chain with compact population and closed ancestry"
+lean = "LimitTest"
+definitions = ["b1d43ba2-1cb5-42f3-bd9a-8bbabb2301ed", "65650aa3-608f-423f-a7ec-97958f557cd8", "ea94e8dd-6f08-4099-9032-d302dd799a4e", "38b9012a-472b-4544-a271-16d22b25c9ac", "a1b2e330-388f-4120-bc5c-969642317792", "1dff2d68-1348-5e7e-8ee7-248af63c8c53"]
+paraphrase = "Analyst model. In the successor chain with one additional direct ground of every member, the topology of the one point compactification gives a compact actual population and closed ancestry. Actual grounding is acyclic and every member has a finite path from a root. The full limit grounder control holds, including failure of well-foundedness."
+
+[[statement]]
+id = "5f61cabc-96e5-40c4-898c-6facdca93845"
+label = "Neither condition on the topology alone excludes the located successor chain"
+lean = "SuccessorTest"
+definitions = ["b1d43ba2-1cb5-42f3-bd9a-8bbabb2301ed", "65650aa3-608f-423f-a7ec-97958f557cd8", "ea94e8dd-6f08-4099-9032-d302dd799a4e", "38b9012a-472b-4544-a271-16d22b25c9ac", "a1b2e330-388f-4120-bc5c-969642317792", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "e9e031af-665e-5888-9328-f7637b5a2677", "ddde7152-b698-5a85-8060-b8c6c9905758"]
+disambiguations = ["1ea8b036-7a66-540a-be38-301a8db9077c"]
+paraphrase = "Analyst model. The same located chain satisfies the successor control with coverage, acyclicity and an infinite regress. Universal root access fails. The discrete topology gives closed ancestry and the indiscrete topology gives compactness. No single topology on the candidates gives both."
+
+[[argument]]
+id = "d1fea022-8635-4621-a8f6-533d46a036e4"
+label = "Derive finite root access from compactness, closed ancestry and acyclicity"
+theorem = "access"
+premises = ["37553aef-0c29-47f0-869a-465fa90b9f71", "e16b847f-53f0-4d78-a238-bdf631722584", "5e002319-3828-4de8-96bc-98ebf34072d7"]
+conclusion = "a9a13d38-2b4e-4a0b-9549-875e5af10e20"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Take a minimal set of ancestors under inclusion"
+meaning = "Every nonempty chain of these sets has a common member by compactness. Its ancestors form a lower bound. Apply the lemma of Zorn below each recipient. A ground of the minimal representative would have the same set of ancestors and give a cycle."
+description = "No requirement that every path stop. The topology in both premises is the same. See docs/notes/compact-ancestry.md."
+
+[[argument]]
+id = "63c0043d-43e7-49cf-a47c-f483b48a7786"
+label = "Reach an unlocated root even when other paths continue forever"
+theorem = "unlocated"
+premises = ["a9a13d38-2b4e-4a0b-9549-875e5af10e20", "b4f5403f-aaf8-4b9e-97fc-b32f7abac9ee"]
+conclusion = "d5770df2-5877-4d04-a3d9-faf0ae525649"
+axioms = []
+rule = "Induction on finite access from a root"
+meaning = "The initial root cannot occupy a region because coverage would give it a ground. Extend the path from this same root to each next recipient."
+description = "The selected actual concrete individual supplies existence. The conclusion concerns the supplied frame. See docs/notes/compact-ancestry.md."
+
+[[argument]]
+id = "4c65b009-ba4f-4d5e-8034-1640367bf638"
+label = "Test compactness and closed ancestry alongside an infinite regress"
+theorem = "limitTest"
+premises = []
+conclusion = "94797e40-627d-49ee-a9a0-1619bcd3f1fa"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Check the point added to the discrete natural numbers"
+meaning = "The extra point directly grounds every ordinary member. All sets of ancestors contain the extra point, hence are closed. Strict increase upstream excludes cycles. Apply the access theorem and the existing control."
+description = "The interpretation explicitly adds a root. It tests compatibility only. See docs/notes/compact-ancestry.md."
+
+[[argument]]
+id = "008e433e-208a-4760-b0b7-e3b2887fd009"
+label = "Test both conditions on the topology with the same located regress"
+theorem = "successorTest"
+premises = []
+conclusion = "5f61cabc-96e5-40c4-898c-6facdca93845"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare the discrete and indiscrete topologies on one chain"
+meaning = "Access with coverage would give an unlocated root, contradicting occupation by every member. Acyclicity therefore rules out the conjunction for every topology. Each condition alone holds in one of the displayed topologies."
+description = "This tests the two omissions against a rival that retains coverage. See docs/notes/compact-ancestry.md."
+
+[[relation]]
+id = "0031f7f0-6127-4dba-be7c-5137916d5c5f"
+label = "Test finite root access alongside an infinite chain"
+subject_kind = "argument"
+subject_id = "4c65b009-ba4f-4d5e-8034-1640367bf638"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a9a13d38-2b4e-4a0b-9549-875e5af10e20"
+note = "A path to a root can coexist with a path that never reaches it."
+
+[[relation]]
+id = "fa2c837c-bd59-4ac1-ae67-71b2b623b881"
+label = "Test finite root access on a chain of located beings"
+subject_kind = "argument"
+subject_id = "008e433e-208a-4760-b0b7-e3b2887fd009"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a9a13d38-2b4e-4a0b-9549-875e5af10e20"
+note = "Keep each condition on the topology separately and test the route to a root."
+

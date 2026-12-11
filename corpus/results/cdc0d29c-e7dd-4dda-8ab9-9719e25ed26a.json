@@ -1,0 +1,11 @@
+{
+  "id": "cdc0d29c-e7dd-4dda-8ab9-9719e25ed26a",
+  "label": "Reach an unlocated root even when other paths continue forever",
+  "argument_id": "63c0043d-43e7-49cf-a47c-f483b48a7786",
+  "challenge_module": "TruthCore.Results.Causality.CompactAncestry.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactAncestry.Solution",
+  "theorem": "TruthCore.Results.Causality.CompactAncestry.unlocated",
+  "comparator_config": "results/cdc0d29c-e7dd-4dda-8ab9-9719e25ed26a/comparator.json",
+  "status": "solution-present",
+  "description": "The selected actual concrete individual supplies existence. The conclusion concerns the supplied frame. See docs/notes/compact-ancestry.md."
+}

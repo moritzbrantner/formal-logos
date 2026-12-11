@@ -1,0 +1,10 @@
+{
+  "id": "fa2c837c-bd59-4ac1-ae67-71b2b623b881",
+  "label": "Test finite root access on a chain of located beings",
+  "subject_kind": "argument",
+  "subject_id": "008e433e-208a-4760-b0b7-e3b2887fd009",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a9a13d38-2b4e-4a0b-9549-875e5af10e20",
+  "note": "Keep each condition on the topology separately and test the route to a root."
+}

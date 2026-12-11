@@ -1,0 +1,13 @@
+{
+  "id": "b1d43ba2-1cb5-42f3-bd9a-8bbabb2301ed",
+  "label": "Compactness of the actual concrete population",
+  "term": "compact actual concrete population",
+  "definition": "Every cover of the set of actual concrete beings at the selected world by open sets in the supplied topology T on candidates has a finite subcover. This is the Mathlib predicate IsCompact.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.CompactAncestry.CompactPopulation",
+  "definition_ids": [
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "note": "Analyst formulation. The topology is a parameter. Its application and the condition at the selected world remain open. See docs/notes/compact-ancestry.md."
+}
