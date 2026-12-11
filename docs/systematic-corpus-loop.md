@@ -169,7 +169,17 @@ Owner direction, 2026-12-10, from the [reuse audit](notes/reuse-audit-2026-12-10
    - a recorded difference in the note.
 
    A re-proof by `rfl` or congruence of a clause that an existing result states is cited, not repeated.
-3. **Check every prose reuse claim against the Lean.** "Reuses", "imports", "composes" or "builds on" in a note, record or PR body must correspond to a Lean reference: the result's theorem, the declaration, or an import of its Solution. `truth reuse-claims --base <merge-base>` (also in `scripts/preflight.sh` and CI) lists the claims in notes and records that the diff's Lean does not back. An unbacked claim is prose claiming more than the Lean (P1). Repair it by composing the declaration, or by rewording the claim as a pattern analogy with the difference named.
+3. **Check every prose reuse claim against the Lean.** "Reuses", "imports", "composes" or "builds on" in a note, record or PR body must correspond to a Lean reference: the result's theorem, the declaration, or an import of its Solution. An unbacked claim is prose claiming more than the Lean (P1).
+
+   **The reuse-claims gate** (owner decision, 2026-12-11; this is its one rule statement). `truth reuse-claims --base <merge-base>` runs in `scripts/preflight.sh` and in CI on every PR and fails on a `fail: reuse:` line:
+   - **what fails:** a sentence of a note (`docs/notes/`) or of a record prose field that is new or changed since the base, claims reuse of a result or of a backticked Lean declaration that existed at the base, and is backed by no Lean file the diff changes;
+   - **what never fails:** a sentence the base already has, also when its note or record was renamed or the sentence moved between changed files; a claim in a diff that changes no Lean file (counted as unchecked); an unbacked claim on a statement or definition, which prints as an advisory `scout: reuse:` line because such a record stands for a sense and its one `lean_declaration` need not be the declaration a faithful reuse names ([measured](notes/reuse-audit-2026-12-10.md#8-the-gate-is-blocking-2026-12-11));
+   - **three ways to resolve a failure,** none of which is an allowlist or a marker (the gate has neither):
+     1. back the claim in Lean: name the cited theorem or declaration, or import the result's Solution module, in a Lean file of the diff;
+     2. correct the prose to what was done: where the diff restates, re-proves or only resembles the earlier work, say so ("restates", "is analogous to") with the id and name the difference;
+     3. where earlier work does the reuse, name it as the subject ("result X composes Y"): the claim is then checked against X's Solution.
+
+   Rewording a true reuse into a vaguer verb to get past the gate is the gate-passing that [AGENTS.md](../AGENTS.md#no-new-debt-scouts-rule) forbids. The gate reads text; this review still checks the claims it cannot see ([command](../truth/README.md#reuse-claims)).
 
 A pattern analog, meaning the same mathematical shape over a different carrier or meaning, is not a duplicate. It is recorded as such, so that a later reader does not take it for an independent finding. The check and this review certify nothing about warrant. They keep the corpus from presenting one law as two findings.
 

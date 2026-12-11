@@ -18,7 +18,7 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 ## Coherence and tooling
 
 - Merged since 2026-12-09: the lexicon gate on changed prose (#2417), no new debt and the scout's rule (#2425), committed reviews and `truth reviews` (#2429), the definitional-refutations audit (#2418, #2427), rivals in the corpus's own senses (#2430).
-- Open: the reuse check ([#2436](https://github.com/moritzbrantner/formal-logos/pull/2436); the owner decided on 2026-12-11 that it becomes blocking) and the TruthLogic library target ([#2437](https://github.com/moritzbrantner/formal-logos/pull/2437)).
+- The reuse check is a blocking gate as of the PR that adds it (it supersedes [#2436](https://github.com/moritzbrantner/formal-logos/pull/2436); [rule](systematic-corpus-loop.md#reuse-review), [decision](decisions/2026-12-11-04-reuse-check-blocking.md)). Open: the TruthLogic library target ([#2437](https://github.com/moritzbrantner/formal-logos/pull/2437)).
 - Repository curation, 2026-12-11: the docs map (#2439) is merged. Open: logic first as the standing default ([#2440](https://github.com/moritzbrantner/formal-logos/pull/2440)), script cleanup and preflight gates ([#2441](https://github.com/moritzbrantner/formal-logos/pull/2441)), `AGENTS.md` ordered by topic ([#2442](https://github.com/moritzbrantner/formal-logos/pull/2442)). In progress: shorter, statement-first output for `truth dossier`, `brief` and `context` with one id resolver; classing agent skill files as documentation for the CI impact plan. Shelved: moving the remaining top-level research notes out of `docs/` (blocked by the lexicon, attribution and bundle-audit gates and by Lean comments that cite the paths; an unmerged gate change exists on a local branch).
 
 ## Waiting for the owner
@@ -27,4 +27,4 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-Land the open curation PRs; integrate lane 1 after its independent semantic challenge; make the reuse check blocking.
+Land the open curation PRs; integrate lane 1 after its independent semantic challenge.

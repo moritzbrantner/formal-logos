@@ -74,7 +74,7 @@ The full tables are in [`dup-check.md`](reuse-audit-2026-12-10/dup-check.md). Su
 
 `truth reuse-claims --base REV [--head REV]` (`truth/src/reuse_claims.rs`; [README](../../truth/README.md#reuse-claims)) reads the notes and record prose fields that are new or changed since REV. It finds sentences that claim to reuse, import, compose or build on an earlier result, statement, definition or backticked Lean declaration. For each claim it checks whether the Lean the same diff changes names that declaration (for a result, its theorem or an import of its Solution). When the record cited just before an active verb is an earlier result ("result X composes Y"), the claim is checked in X's own Solution instead.
 
-Unbacked claims print as `scout: reuse:` lines. The check is advisory: it exits 0, and preflight and CI print it without failing.
+Unbacked claims print as `scout: reuse:` lines. In #2436 the check was advisory: it exited 0, and preflight and CI printed it without failing. It is a gate since 2026-12-11 (§8).
 
 Validation on the audit's cases, each PR against the merge-base of its head with its merge commit's first parent:
 
@@ -167,4 +167,33 @@ None of the three modules is a wholesale rediscovery. The concrete gaps are one 
 - #2434: compare FunctionHistory's unencoded essential-function bridge with `AppetiteStandard.NaturalState` / `NaturalAppetite`.
 - #2435: in SuppliedInference, cite `RevisionUptake.Screening` instead of the `rfl` re-proofs, and compare `SourceCovers` with `DerivativeJointPower.Supply` and `Explanation.ActualExerciseExplanation`.
 - The retrieval improvement of §5, when selected.
-- Making `truth reuse-claims` blocking is an owner decision, as for the scout's rule. The replay in §4 is the evidence for it.
+- Making `truth reuse-claims` blocking is an owner decision, as for the scout's rule. The replay in §4 is the evidence for it. Decided on 2026-12-11; see §8.
+
+## 8. The gate is blocking (2026-12-11)
+
+Owner decision, 2026-12-11 ([decision record](../decisions/2026-12-11-04-reuse-check-blocking.md)). The rule is stated once, in the [reuse review](../systematic-corpus-loop.md#reuse-review), item 3. This section records the scope chosen and the measurement behind it.
+
+**Scope.** The §4 replay left two kinds of unbacked claim. The three findings on a result or a backticked declaration (#2250, and one sentence met in #2301 and its train #2312) were true: no Lean of the diff used the cited theorem or declaration. The three findings on a definition (one sentence in #2288 and its train #2311, one in #2192) were not: both definition notes describe a faithful use of a sense whose one `lean_declaration` the new Lean does not name.
+
+- Definition `dd58c571` says it uses the frame primitive GivesAt (`158301bc`). Its Lean uses the field `CausalityFrame.GivesAt`, which carries that sense by a `lean_parameters` tag; the record's `lean_declaration` is `SustainingCausation.BeingGiving`.
+- Definition `127126f2` says it uses the role/realizer distinction `75d4dd78`. Its Lean imports `ImitabilityPlurality` and uses `ImitabilityPlurality.Control.realizer`; the record's `lean_declaration` is `Control.OneActApprehendsModes`.
+
+So the gate fails only on result and declaration targets. An unbacked claim on a statement or definition stays an advisory `scout: reuse:` line. No allowlist or marker was added: with that scope the replay shows no residual false-positive class that would need one.
+
+A second change guards unchanged text. A sentence that the base holds in any note or record the diff changes or deletes is not read, so renaming a note or moving a sentence between files cannot fail the gate.
+
+**Replay of the gate.** `truth reuse-claims --base M^1 --head M` on the merge commit M of each of the 229 merged PRs #2138–#2439 (one of the 230 listed was not in the clone); 142 of them change a Lean file:
+
+| | Claims | PRs | Reading |
+|---|---|---|---|
+| Backed | 93 | | |
+| Failing (`fail: reuse:`) | 3 (2 sentences) | #2250; #2301 and #2312 | All true: `28f1b4f2` "is reused" with no Lean reference; "the reused `DerivedIntentionality`", which only `Alternatives/ChineseRoom.lean` names |
+| Advisory (`scout: reuse:`) | 3 (2 sentences) | #2288 and #2311; #2192 | Sense claims, described above |
+
+The 8 most recent research PRs (#2389, #2390, #2392, #2393, #2394, #2396, #2399, #2400) have no finding of either kind and 3 backed claims. The curation train of 2026-12-11 against `main` has no claim.
+
+**Limits of this evidence.** Two distinct failing sentences in 229 PRs are a small sample: they show that the gate fires rarely and fired correctly, not a measured false-positive rate. Three cases are known and stay with the review rule:
+
+- a sentence about Lean that an earlier PR merged, written in a diff that changes other Lean, fails although the repository backs it. The replay has no such case. Its resolution is to name the earlier result as the subject, which is then checked in that result's Solution;
+- a diff that changes no Lean file is not checked at all;
+- a claim reworded into a verb the detector does not read passes. That is gate-passing, and the review rule (an unbacked claim is a P1) covers it.
