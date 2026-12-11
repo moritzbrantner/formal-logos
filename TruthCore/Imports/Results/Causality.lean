@@ -191,6 +191,7 @@ public import TruthCore.Results.Causality.EventIdentityProfiles.AccessibleTransp
 public import TruthCore.Results.Causality.EventIdentityProfiles.Solution
 public import TruthCore.Results.Causality.ExerciseBorrowing.Solution
 public import TruthCore.Results.Causality.ExerciseContribution.Solution
+public import TruthCore.Results.Causality.ExerciseContributionGround.Solution
 public import TruthCore.Results.Causality.ExistenceAccountIntegration.Solution
 public import TruthCore.Results.Causality.ExistenceSenseRoute.Solution
 public import TruthCore.Results.Causality.ExistentialPriorityOrder.Solution
