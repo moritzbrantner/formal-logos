@@ -1,0 +1,11 @@
+{
+  "id": "5797c524-4a2b-45ed-a68e-239faf097679",
+  "label": "A necessary actual root from two requirements on paths of reasons",
+  "argument_id": "a1c77aeb-76f3-4629-bbc2-73ea1cb24142",
+  "challenge_module": "TruthCore.Results.Explanation.ExistenceAncestry.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ExistenceAncestry.Solution",
+  "theorem": "TruthCore.Results.Explanation.ExistenceAncestry.actualRoot",
+  "comparator_config": "results/5797c524-4a2b-45ed-a68e-239faf097679/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional on both path requirements in the given profile. Nothing follows here about grounds elsewhere."
+}

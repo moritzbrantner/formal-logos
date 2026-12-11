@@ -1,0 +1,11 @@
+{
+  "id": "c6d4c3e3-0c5e-4b05-ae1b-4c12a414b44a",
+  "label": "Necessary concrete existence from paths among existence facts",
+  "argument_id": "e1b7babb-43bb-48ba-8e93-e189a17c7943",
+  "challenge_module": "TruthCore.Results.Explanation.ExistenceAncestry.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ExistenceAncestry.Solution",
+  "theorem": "TruthCore.Results.Explanation.ExistenceAncestry.necessaryConcrete",
+  "comparator_config": "results/c6d4c3e3-0c5e-4b05-ae1b-4c12a414b44a/comparator.json",
+  "status": "solution-present",
+  "description": "A conditional route without a producer or a requirement that reasons guarantee what they explain."
+}

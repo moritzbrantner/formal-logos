@@ -1,0 +1,31 @@
+{
+  "id": "a1c77aeb-76f3-4629-bbc2-73ea1cb24142",
+  "label": "A necessary actual root from two requirements on paths of reasons",
+  "premise_statement_ids": [
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "b0a92232-c0e9-4436-a4ed-86b76b131f83",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "ef6ba28b-9f42-4798-b939-69429cb34216",
+    "2aa97789-8e53-4662-9e37-3690fbfe19db"
+  ],
+  "conclusion_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "inference_ids": [
+    "baa92042-9568-4dbe-bc0f-a12bfbdf7cc4"
+  ],
+  "meaning": "The same minimality argument supplies a concrete individual at w and every accessible world. Any actual concrete ground would give a path from the existence fact of some actual concrete ground to this minimal fact. This contradicts minimality.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}
