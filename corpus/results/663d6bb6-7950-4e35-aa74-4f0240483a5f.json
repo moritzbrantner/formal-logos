@@ -1,0 +1,11 @@
+{
+  "id": "663d6bb6-7950-4e35-aa74-4f0240483a5f",
+  "label": "Compare contributions from individual stages with transmission from sources",
+  "argument_id": "07f15636-a30f-4de4-9bec-3d708324c474",
+  "challenge_module": "TruthCore.Results.Explanation.ContributionDescent.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ContributionDescent.Solution",
+  "theorem": "TruthCore.Results.Explanation.ContributionDescent.checks",
+  "comparator_config": "results/663d6bb6-7950-4e35-aa74-4f0240483a5f/comparator.json",
+  "status": "solution-present",
+  "description": "Use the least fixed point and induction on paths for the equivalence. Give one profile where local descent fails despite a path from a source. In the other, vary the inputs on the same graph and test the solutions at each individual. See docs/notes/contribution-descent.md."
+}

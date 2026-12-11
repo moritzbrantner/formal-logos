@@ -1,0 +1,18 @@
+{
+  "id": "e3912d37-19c6-435e-a352-c7c638da4168",
+  "label": "If any existence fact is contingent, one has true earlier facts and inclusion in every solution",
+  "paraphrase": "OPEN analyst premise. There is an arrow from y to x exactly when a nonempty path of reasons at w goes from the existence fact of y to that of x and either y is concrete or the existence fact of y is contingent. A source has no incoming arrow. A set of individuals is a solution if and only if it contains exactly the sources and those individuals with an incoming arrow from a member of the set. If any existence fact is contingent at w, then for some such fact every earlier existence fact is true at w and the individual belongs to every solution. Earlier means linked by a nonempty path of reasons to that fact, without the restriction on arrows.",
+  "lean_declaration": "TruthCore.Explanation.ContributionDescent.DeterminationAt",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

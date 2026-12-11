@@ -1,0 +1,11 @@
+{
+  "id": "b647e4b1-d2a0-49b6-9870-5bffa16af839",
+  "label": "A necessary actual root by transmission from sources",
+  "argument_id": "ecd8ed55-cddf-4ee1-9b96-f87915f3497a",
+  "challenge_module": "TruthCore.Results.Explanation.ContributionDescent.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ContributionDescent.Solution",
+  "theorem": "TruthCore.Results.Explanation.ContributionDescent.actualRoot",
+  "comparator_config": "results/b647e4b1-d2a0-49b6-9870-5bffa16af839/comparator.json",
+  "status": "solution-present",
+  "description": "Ancestry excludes a contingent existence fact at the source found through the least solution. Its path to the selected contingent existence fact gives concreteness and truth here. Coherence gives existence here and throughout the accessible worlds. By the support path premise an actual concrete ground would give an incoming arrow at the source."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "02ea5861-a15a-4c7a-9d8c-ae7855623812",
+  "label": "Necessary concrete existence by transmission from sources",
+  "argument_id": "5b395918-fddf-498a-a63f-2af0011f03f9",
+  "challenge_module": "TruthCore.Results.Explanation.ContributionDescent.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ContributionDescent.Solution",
+  "theorem": "TruthCore.Results.Explanation.ContributionDescent.necessaryConcrete",
+  "comparator_config": "results/02ea5861-a15a-4c7a-9d8c-ae7855623812/comparator.json",
+  "status": "solution-present",
+  "description": "At a contingent starting fact the least solution gives a source. By ancestry a source cannot have a contingent existence fact. Thus the path has at least one step and the source is concrete. Its existence fact is true here and fails at no accessible world, so coherence gives the same individual at all these worlds."
+}
