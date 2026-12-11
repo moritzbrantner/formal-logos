@@ -120,3 +120,100 @@ one applies to real teaching, or whether the underlying notion of cause
 extends to the dependence of existence itself. Reassess upon a warranted
 link between these two kinds of dependence, or evidence that either
 causal table fails an independently supported condition.
+
+## What can be derived before assigning a name?
+
+The [structural inference](../../TruthCore/Results/Explanation/ProducerCapacities/Solution.lean)
+`b87817dd` connects `d516423a` to `6c37be2d`.
+No grade order, coverage at other worlds, transfer to other perfections
+or divine name appears in this inference. It uses no excluded middle.
+
+- Suppose a composite has a distinct cause of its esse (`ca07cae9`).
+  If such a cause of an actual concretum supplies actual concrete support
+  (`cb1cdea9`), then the selected root cannot be composite.
+- By `d7741cdc`, a difference between the two supplied maps for essence
+  and esse would give composition. This step only excludes inequality.
+  The same premise also rules out matter-form composition of the root.
+- A distinct predecessor in simple priority would supply actual concrete
+  support by `86efed1a`. Roothood excludes that predecessor.
+
+Compare `ec3f725b`, which uses priority of components. The present
+inference uses the cause of the composite. It applies even to the
+concurrent table above, where the supporter is a component of the
+producer yet lacks priority over it. In this example the supporter
+causes the recipient's esse. The source gives the producer esse. The
+test does not equate giving esse with uniting parts.
+
+The next inference `8d3ae3df` uses excluded middle and the matter-form
+clause. It assumes that a first being cannot be a component, that a
+being free of both matter-form composition and component status has
+intellectual capacity, and that intellect implies will. This reaches
+`beede613` on the same profile. The result says nothing about an act of
+choosing the recipient or about knowing every truth.
+
+### Keeping the causal assignments fixed
+
+[CapacityTest](../../TruthCore/Explanation/ProducerCapacities.lean)
+(`d55ec000`, [attempt](../../corpus/attempts/36d173c9-7a2a-4efb-b4f6-9f21a7f1c83d.json))
+holds the concurrent table and the producer inputs fixed.
+Both capacities remain at the recipient. The supporter and producer have
+neither in this test. Only the source varies. The test does not apply the
+earlier signature, whose attribute field uses a fixed assignment.
+
+| Intellect at source | Will at source | Immateriality implies intellect | Intellect implies will | A necessary actual root with both capacities |
+| --- | --- | --- | --- | --- |
+| No | No | Fails | Holds | No |
+| No | Yes | Fails | Holds | No |
+| Yes | No | Holds | Fails | No |
+| Yes | Yes | Holds | Holds | Yes |
+
+The second row tests the direction of an implication between two
+predicates. The sense HAS_WILL_1 describes an intellectual appetite.
+Assigning it without intellect does not supply a coherent interpretation
+of that description. Neither negative result needs this row. The first
+and third rows isolate the failures separately. The source grounds each
+other individual, so none of those individuals can rescue the existential
+claim when the source lacks either capacity.
+
+**Provisional assessment.** The first row is the strongest impersonal
+reply on this test. Even a cause of every represented perfection of the
+others may lack intellect in this interpretation. The respects in the
+causal table are esse and skill. The recipient's intellectual capacity
+is a separate predicate. Indeed the certificate rules out representing either
+capacity assignment by actuality in a single respect of that table.
+The supporter is in act in both respects and lacks the capacity. Likewise, a cause of an individual's skill need not
+exercise that skill in the same manner as the recipient. The [case for preserving the content of cognition](supplied-inference-and-intellect.md#the-strongest-affirmative-preservation-argument)
+starts with the recipient's apprehension of an object. Its content can
+be distinguished from limitations such as error and acquisition over
+time. If the source preserves that content in giving the whole actuality
+of the recipient, the source could possess it without those limitations.
+What still needs support is the step from giving the conditions for
+cognition to possessing the capacity to know. The
+structural exclusions give no operation of knowing on their own.
+
+The will premise has a different rationale. Grasping a good makes it
+available as an end. The missing step is why this carries an inclination
+toward it. Representation specifies an object, while inclination
+specifies the subject's orientation toward that object. The third row
+shows the formal distinction alone. It supplies no evidence of an actual
+intellect with no appetite. Reassess upon a warranted link from the
+specified kind of immateriality to intentional cognition, and separately
+from cognition of a good to appetite. Neither a ranking nor the bare
+predicate assignments settle those questions.
+
+The automated omission search could not handle the profile’s essence
+map. The [Lean proof](../../TruthCore/Results/Explanation/ProducerCapacities/Solution.lean)
+checks the four assignments directly.
+
+### One application through the full attribute package
+
+[The Lean application](../../TruthCore/Results/Explanation/ProducerTransfer/Applications.lean)
+`classicalOfProducerInputs` uses `869d5a7a` and `8e80f525` to obtain
+a necessary root unique among actual roots. Results `d8f8398f`,
+`fa9d868b` and `6d5e7fdc` then give the full endpoint `da3facd6`.
+This path through uniqueness avoids the earlier detour through exclusion
+of support at every world. It is a composition of those results and
+adds no independent evidence for them. The conclusion includes a single
+witness for simplicity, perfection, causal supreme goodness, unity under
+the supplied God predicate, infinity, immutability, eternity, intellect
+and will. Its naming and attribution assumptions remain explicit.

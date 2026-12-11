@@ -72,7 +72,9 @@ public import TruthCore.Results.Explanation.PSRStrength.Solution
 public import TruthCore.Results.Explanation.PairedInterventions.Solution
 public import TruthCore.Results.Explanation.PathRelocation.Solution
 public import TruthCore.Results.Explanation.PopulationEntry.Solution
+public import TruthCore.Results.Explanation.ProducerCapacities.Solution
 public import TruthCore.Results.Explanation.ProducerRoot.Solution
+public import TruthCore.Results.Explanation.ProducerTransfer.Applications
 public import TruthCore.Results.Explanation.ProducerTransfer.Solution
 public import TruthCore.Results.Explanation.RepresentedOccurrence.Solution
 public import TruthCore.Results.Explanation.RestrictedBruteness.Solution

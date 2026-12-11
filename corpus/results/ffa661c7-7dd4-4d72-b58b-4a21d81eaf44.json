@@ -1,0 +1,11 @@
+{
+  "id": "ffa661c7-7dd4-4d72-b58b-4a21d81eaf44",
+  "label": "Vary intellect and will at the same source with the producer premises fixed",
+  "argument_id": "58850c8b-6318-40c7-86b2-5f059bb6ad95",
+  "challenge_module": "TruthCore.Results.Explanation.ProducerCapacities.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ProducerCapacities.Solution",
+  "theorem": "TruthCore.Results.Explanation.ProducerCapacities.capacities",
+  "comparator_config": "results/ffa661c7-7dd4-4d72-b58b-4a21d81eaf44/comparator.json",
+  "status": "solution-present",
+  "description": "The assignment of will without intellectual capacity tests only the formal direction of the implication. It is not proposed as a reading of HAS_WILL_1. Both cognitive bridges remain open."
+}

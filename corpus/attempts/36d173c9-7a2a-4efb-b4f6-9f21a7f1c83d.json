@@ -1,0 +1,28 @@
+{
+  "id": "36d173c9-7a2a-4efb-b4f6-9f21a7f1c83d",
+  "label": "A necessary root with a recipient who has intellectual capacity and will",
+  "date": "2026-12-11",
+  "statement_ids": [
+    "d55ec000-f0e7-4886-a7e8-c10c6408434e",
+    "6c37be2d-578b-5248-93b3-80fa32585e62",
+    "beede613-2c17-5fe1-829e-16829d781cfd",
+    "180f5ad2-a421-541a-85c9-9bca578b4a43",
+    "090be689-b77f-51a1-9d5d-caf339169e4b"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "Keep the producer premises, the contingent recipient and causes in esse and skill. The source is the only actual root. Vary intellectual capacity and will at the source. Absence of both defeats the premise 180f5ad2 on intellectual capacity. Intellectual capacity without will defeats the will premise 090be689. See docs/notes/producer-transfer.md.",
+  "evidence": [
+    "5be01722-5617-49a4-be3c-ae5d98f350da",
+    "ffa661c7-7dd4-4d72-b58b-4a21d81eaf44"
+  ],
+  "blocker": "The two respects in the comparison cannot represent either assignment of capacities. Showing that the source has intellectual capacity through giving esse to a subject requires a further bridge to the cognition of that subject.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-11"
+    }
+  ]
+}
