@@ -72,6 +72,7 @@ public import TruthCore.Explanation.PairedInterventions
 public import TruthCore.Explanation.PathRelocation
 public import TruthCore.Explanation.PopulationEntry
 public import TruthCore.Explanation.PriorityOmission
+public import TruthCore.Explanation.ProducerRoot
 public import TruthCore.Explanation.RestrictedBruteness
 public import TruthCore.Explanation.SelectionCoverageBoundary
 public import TruthCore.Explanation.StoppingPoints
