@@ -152,4 +152,34 @@ theorem contingentRootAlongsideNecessary :
   · exact ⟨Or.inr rfl, true, trivial, fun h => by
       rcases h with h | h <;> cases h⟩
 
+open TruthCore.Causality.RootPositiveIntellectWillControl (component)
+open TruthCore.Results.Aquinas.SummaTheologiae.CausalPerfectionTransfer (separator rival)
+
+/-- Apply the open naming rule to an arbitrary extension on each table.
+The rule is vacuous on the secondary-only table. On the concurrent table
+its content is exactly inclusion of the source, without exclusivity. -/
+theorem namingScope (G : TransferRole → Prop) :
+    (GodNamesTheFullyDescribedPrinciple transferAct (transferMore true)
+      (transferCause true) false component G ↔ G .source) ∧
+    GodNamesTheFullyDescribedPrinciple transferAct (transferMore false)
+      (transferCause false) false component G := by
+  obtain ⟨_, _, _, _, hMax, hAll, _⟩ := separator.1
+  have unique : ∀ x, IsMaximumIn transferAct (transferMore true) false x → x = .source := by
+    intro x hx
+    cases x with
+    | source => rfl
+    | supporter | producer | recipient => exact (hx.2 .source (by decide)).elim
+  refine ⟨⟨?_, ?_⟩, ?_⟩
+  · intro name
+    refine name .source hMax hAll ?_ (fun _ h => by cases h.1) unique
+    intro x r hne _
+    cases r <;> exact Or.inl ⟨rfl, hne⟩
+  · intro hs x hx _ _ _ _
+    exact (unique x hx).symm ▸ hs
+  · intro x _ _ hEvery _ hUnique
+    have eq := hUnique .source rival.1.2.2.2.2.1
+    subst x
+    have bad : ¬ transferCause false .source .recipient true := by decide
+    exact (bad (hEvery .recipient true (by decide) trivial)).elim
+
 end TruthCore.Results.Explanation.ProducerTransfer

@@ -219,6 +219,28 @@ witness for simplicity, perfection, causal supreme goodness, unity under
 the supplied God predicate, infinity, immutability, eternity, intellect
 and will. Its naming and attribution assumptions remain explicit.
 
+### What does the naming premise contribute?
+
+The Lean application `namingScope` tests `1ec205ed` for **every** proposed
+extension of the name on the four roles. It uses the two causal tables
+without the previously assigned name or attribute field.
+
+In the concurrent table the naming rule holds if and only if the
+extension includes the source. It allows other individuals to have
+the name as well. The reason is that the source alone is maximal in
+esse and satisfies the remainder of the description. In the
+secondary-only table the rule holds for every extension, even the empty
+one. The only possible maximum in esse would have to cause the
+recipient's skill and does not. This use of an empty extension tests
+logical consequence for a free predicate. It supplies no evidence for
+atheism.
+
+Thus the rule by itself cannot establish existence. Once the full
+description has a witness, the rule does substantive work identifying
+that witness. An opponent accepting the description can still ask why
+the name in the classical sense applies. The cognitive comparison above
+gives one precise reason for asking.
+
 ## Which alternatives does the combined proof exclude?
 
 [Three applications](../../TruthCore/Results/Explanation/ProducerTransfer/Applications.lean)
