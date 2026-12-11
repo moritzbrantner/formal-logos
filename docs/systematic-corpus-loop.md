@@ -117,7 +117,7 @@ An automated pass, such as an `@codex review` returning "no major issues", is a 
 
 #### Recurring semantic defects (pre-push checklist)
 
-These are the defects that independent challenges found most often (owner direction, 2026-11-23; items 8–14 from the reviews of 2026-12-09, owner direction 2026-12-10). Check each before the first push, and include the list in every research worker brief. Each item gives the defect and the test that catches it.
+These are the defects that independent challenges found most often (owner direction, 2026-11-23; items 8–14 from the reviews of 2026-12-09, owner direction 2026-12-10; item 15 from the [reuse audit](notes/reuse-audit-2026-12-10.md) of 2026-12-10). Check each before the first push, and include the list in every research worker brief. Each item gives the defect and the test that catches it.
 
 1. **Model over-reading.** A finite model proves satisfiability or a non-entailment in one encoding. It does not refute, exclude, "capture" or "represent" a position, and it is not "admissible on" a metaphysics unless the entities and relations that metaphysics needs are present. Check: for each model sentence, name the conjuncts that carry it. Words such as "false", "fails" and "excludes" apply only to what a model's own conjuncts falsify.
 2. **Asymmetric burden.** If a ground is ruled non-discriminating for one side (for example, ordinary cases fit both views), the same kind of ground cannot count as support for the other side. Check: score every candidate account on the same criterion in one table before writing a ranking. A ranking needs a discriminating reason, and parity is an acceptable verdict.
@@ -139,6 +139,8 @@ These are the defects that independent challenges found most often (owner direct
 13. **Rewording to pass a gate that narrows, widens or misquotes the corpus's own phrases.** Example: "the phrase 'subsistent created form' occurs only in …" became a false sentence about "subsistent created principles" and misquoted q.7 a.2 ([pr-2421](reviews/pr-2421.md), delta P2-7); "actual knower" became "thinking thing", saying less than `ProducesActualKnower` ([pr-2422](reviews/pr-2422.md), delta P2-1); de4fd949 stopped quoting the corpus's `gives being` and narrowed GIVER_OF_BEING_1 to its strict reading ([pr-2423](reviews/pr-2423.md), delta F2). Check: compare each reworded sentence with the Lean and the old text; write mentioned phrases as code spans.
 14. **Strawman: a rival squeezed into an existing sense, or kept only in its proponent's terms** (owner direction, 2026-12-10). Rivals are stated in the corpus's sense-labelled vocabulary; when a rival needs a meaning the corpus lacks, add the sense (DEF record, disambiguation, Lean declaration) first. Example: the verdict on 39a0738c (excluded middle fails) does not reach the truth-value-gap thesis, which the corpus has no sense for; b0d59ee5 was classed as incoherent although its type is consistent ([pr-2418](reviews/pr-2418.md), class (a) table and P1-2). Check: name the sense each rival statement uses and why it is the rival's own.
 
+15. **A reuse claimed in prose but not made in Lean, or an existing law re-encoded under new names.** Example: the #2250 note says the identity/ranking result `28f1b4f2` "is reused", but no Lean declaration of the PR references it. Its role laws (`IndexedRoleAccount` … `RoleIndexAuditLaw`) re-prove, by congruence, the "simple bearer, shared realizer, so a difference needs an extra discriminator" collapse that `ImitabilityPlurality.IdentityAndRankingLaws` and `IntentionalUnity.LocalOperationUnityLaws` already state ([reuse audit](notes/reuse-audit-2026-12-10.md), §3; follow-up #2433). Check: every `scout: reuse:` line of `truth reuse-claims --base <merge-base>` is resolved by composing the cited declaration or rewording the claim. For each new structure, primitive or law, name the closest existing declarations and why the new one differs ([reuse review](#reuse-review)).
+
 Retain disagreements rather than treating reviewer agreement as proof. A stronger assumption bundle becoming inconsistent does not invalidate a model of the original bundle. A local or reachable-world result does not establish its global counterpart, and a bounded unsuccessful rival search does not exclude unexamined rivals.
 
 ### Committed reviews
@@ -150,6 +152,36 @@ Owner direction, 2026-12-10: review findings are never thrown away. Reviews kept
 3. **Read before building.** Before changing a record, run `truth reviews ID` (the same block ends `context`, `dossier`, `related`, `brief`, `semantics` and `lexicon show`; `lexicon check --base` names the reviews of each entry whose senses or forms change and of each sense the change attaches). Each challenger brief includes the earlier findings on the records under review.
 4. **Cite and reconcile.** A PR that touches records with earlier findings cites the files and says how it builds on or departs from them. Repeating a reading, sense attachment or approach that a review rejected needs a stated reason. A finding is a judgment at the reviewed revision, not a proof or a status: departing from it with a reason is allowed, ignoring it is not.
 5. **Summary-only files** (`kind: summary`, backfilled from merged PR bodies and comments) keep what survived of a lost report; read the PR they name before relying on them.
+
+### Reuse review
+
+Owner direction, 2026-12-10, from the [reuse audit](notes/reuse-audit-2026-12-10.md). Workers found earlier research when they planned. Duplication entered when they built Lean: a module re-encoded a law that an earlier module of the same program had proved, while its note claimed a reuse that no Lean backed. No review asked about it. Every review of a PR that adds Lean vocabulary or laws (the [Review guidelines](../AGENTS.md#review-guidelines), item 5, and the independent semantic challenge) therefore also does the following:
+
+1. **Name the nearest existing declarations.** For each new structure, primitive (an opaque or parameter relation) or law (a `Prop` structure of clauses, or a theorem schema), find the closest existing declarations. Sources:
+   - `truth related` on the statements the new declaration's statement links or sits beside;
+   - a grep of `TruthCore/` for the head constants and the shape: `Function.FactorsThrough`, `Subsingleton`, `Injective`, a fixed-control dependence, a realizer factorization;
+   - the modules of the same research program, including parallel lanes merged in the same train.
+
+   Name them in the review with their result ids.
+2. **Say why the new one is not one of them.** Accept a different carrier, a different quantifier scope or a different sense, each named. Otherwise ask for one of these repairs:
+   - import and compose the existing declaration;
+   - a relating lemma (the new law as an instance of the old, or the reverse);
+   - a recorded difference in the note.
+
+   A re-proof by `rfl` or congruence of a clause that an existing result states is cited, not repeated.
+3. **Check every prose reuse claim against the Lean.** "Reuses", "imports", "composes" or "builds on" in a note, record or PR body must correspond to a Lean reference: the result's theorem, the declaration, or an import of its Solution. An unbacked claim is prose claiming more than the Lean (P1).
+
+   **The reuse-claims gate** (owner decision, 2026-12-11; this is its one rule statement). `truth reuse-claims --base <merge-base>` runs in `scripts/preflight.sh` and in CI on every PR and fails on a `fail: reuse:` line:
+   - **what fails:** a sentence that is new or changed since the base, in a note (`docs/notes/`) or record prose field that is about the diff's Lean, which claims reuse of a result or of a backticked Lean declaration that existed at the base and is backed by no Lean file the diff changes. Prose is about the diff's Lean when the diff adds the record, or when the note or record names a Lean module the diff changes or a record the diff adds;
+   - **what never fails:** a sentence the base already has, also when its note or record was renamed or the sentence moved between changed files; a claim in a diff that changes no Lean file, and a claim in prose that is not about the diff's Lean, such as an audit, a plan or a memo on earlier work (both counted as unchecked); a claim quoted in quotation marks; an unbacked claim on a statement or definition, which prints as an advisory `scout: reuse:` line because such a record stands for a sense and its one `lean_declaration` need not be the declaration a faithful reuse names ([measured](notes/reuse-audit-2026-12-10.md#8-the-gate-is-blocking-2026-12-11));
+   - **three ways to resolve a failure,** none of which is an allowlist or a marker (the gate has neither):
+     1. back the claim in Lean: name the cited theorem or declaration, or import the result's Solution module, in a Lean file of the diff;
+     2. correct the prose to what was done: where the diff restates, re-proves or only resembles the earlier work, say so ("restates", "is analogous to") with the id and name the difference;
+     3. where earlier work does the reuse, name it as the subject ("result X composes Y"): the claim is then checked against X's Solution.
+
+   Rewording a true reuse into a vaguer verb to get past the gate is the gate-passing that [AGENTS.md](../AGENTS.md#no-new-debt-scouts-rule) forbids. The gate reads text; this review still checks the claims it cannot see ([command](../truth/README.md#reuse-claims)).
+
+A pattern analog, meaning the same mathematical shape over a different carrier or meaning, is not a duplicate. It is recorded as such, so that a later reader does not take it for an independent finding. The check and this review certify nothing about warrant. They keep the corpus from presenting one law as two findings.
 
 ### Revision boundaries
 
@@ -475,6 +507,8 @@ execution defaults neither presume a philosophical answer nor waive that review.
   [integration contract](https://github.com/moritzbrantner/dotfiles/blob/main/skills/work-loop/references/integration.md).
   Every check on Truth Core's head must be green before merging, enqueueing or
   arming auto-merge; required reviews and branch protection remain in force.
+  A train that merges parallel lanes of one program ends with the
+  [reconciliation pass](#reconciling-parallel-lanes-of-one-program).
   Use one runtime-owned wait: the T3 PR watch, or the supported `workctl` wait/land
   outside T3, never both or a parallel local merge queue. Independent research
   continues meanwhile ([parallel lanes](#parallel-lanes)).
@@ -577,6 +611,19 @@ Freeze a shared semantic baseline in the briefs: revision, selected definitions/
 Review and integrate findings as they return. Keep other independent investigations running while one result awaits review or CI; there is no whole-batch barrier. Serialize heavy builds and mutations of shared checkouts or Lean-service state under the existing locks, while allowing independent reading, reasoning and isolated edits to proceed. Reuse the existing CLI, service, checks and one handoff; this policy adds no scheduler or schema.
 
 Shared Lean imports and documentation tables follow [generated shared files](agent-operations.md#generated-shared-files).
+
+### Reconciling parallel lanes of one program
+
+Owner direction, 2026-12-10, from the [reuse audit](notes/reuse-audit-2026-12-10.md). Lanes of one research program (for example the #2145 lanes) often run in parallel and cannot import each other's unmerged modules. When a train merges two or more such lanes, the coordinator runs **one reconciliation pass** after the merge:
+
+1. For each pair of sibling modules from the train, and for each new module against the program's earlier modules, list the new structures, primitives and laws that share a shape or a sense, using the [reuse review](#reuse-review) step 1.
+2. For each such pair, do one of the following:
+   - connect them: one module imports and composes the other, or a relating lemma states the one as an instance of the other or relates their senses;
+   - or record, in the program's one handoff (the program issue or its current checkpoint), why they stay separate: a different carrier, scope or sense, named.
+3. Open a follow-up issue for each connection that needs research rather than a lemma, and link it from the handoff.
+
+The pass is one bounded step, not a new review round. It reuses the merged evidence and adds no gate. Example: #2249, #2250 and #2258 merged in one train on 2026-11-29. #2250's role laws and the earlier `ImitabilityPlurality` and `IntentionalUnity` laws were left with no relating lemma and no recorded difference (#2433). #2261 read the train's modules "without importing or reconciling" them (#2434).
+
 
 ## Completion and coverage
 
