@@ -1,0 +1,97 @@
+[batch]
+vocab = "TruthCore.Causality.CompactGrades"
+results = "TruthCore.Results.Causality.CompactGrades"
+
+[[statement]]
+id = "4390e7fd-bf1a-4eb1-b3cd-6f2eb646b6b2"
+label = "Compact set of bearers of esse"
+lean = "CompactBearers"
+definitions = ["0108a094-8b0e-470a-a600-10f7e81da346", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"]
+disambiguations = ["d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst premise. Every cover of the set of bearers of esse by members of the supplied family of open sets contains a finite cover of the same set."
+
+[[statement]]
+id = "baa75abd-d17a-4627-9707-e4beefa024be"
+label = "Open sets of individuals below a fixed individual in esse"
+lean = "OpenBelow"
+definitions = ["9f9a1da2-931f-4ca5-a11e-6b067d53d90f", "5766de66-8a37-5b04-aa65-9eec53319f50", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"]
+disambiguations = ["d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst premise. For every individual y the set of all x such that y is more in esse than x belongs to the supplied family of open sets."
+
+[[statement]]
+id = "3c98ad98-5931-45e5-903c-35ef49935c39"
+label = "Absence of cycles in grades at esse"
+lean = "NoCycle"
+definitions = ["fc7c6830-9b66-4fde-9453-31617ca9f209", "5766de66-8a37-5b04-aa65-9eec53319f50", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"]
+disambiguations = ["d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst premise. There is no nonempty finite path from an individual to itself by the strict comparison at esse."
+
+[[statement]]
+id = "47082626-e04b-49f0-8933-d5e194a6fd81"
+label = "Infinite ascent with a maximal individual in a compact set of bearers"
+lean = "LimitTest"
+definitions = ["0108a094-8b0e-470a-a600-10f7e81da346", "9f9a1da2-931f-4ca5-a11e-6b067d53d90f", "fc7c6830-9b66-4fde-9453-31617ca9f209", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "5766de66-8a37-5b04-aa65-9eec53319f50", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "365e2a20-269f-5f0b-ac67-913e8ff5662a", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "2100cf9a-27ed-57e9-9daa-4b94b6780fe7"]
+disambiguations = ["d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst model. The natural numbers and one additional point satisfy all four premises and the maximum condition at esse. There is a sequence of strict increases without end. The relation CausesIn is empty."
+
+[[statement]]
+id = "1906a8d4-c575-435f-be74-adb1998a74e8"
+label = "Failure of the maximum at esse on omission of each condition"
+lean = "Failures"
+definitions = ["0108a094-8b0e-470a-a600-10f7e81da346", "9f9a1da2-931f-4ca5-a11e-6b067d53d90f", "fc7c6830-9b66-4fde-9453-31617ca9f209", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "5766de66-8a37-5b04-aa65-9eec53319f50", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "365e2a20-269f-5f0b-ac67-913e8ff5662a", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "2100cf9a-27ed-57e9-9daa-4b94b6780fe7"]
+disambiguations = ["d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst models. On the natural numbers the same strict order has no maximum and separates the two conditions on open sets. A cycle and a higher individual without esse give the other two omissions. Each model retains the other three premises."
+
+[[argument]]
+id = "215321f9-f216-468b-8ab3-6d93224b2af2"
+label = "Derive a maximum at esse from compactness and open lower sets"
+theorem = "maximal"
+premises = ["4390e7fd-bf1a-4eb1-b3cd-6f2eb646b6b2", "baa75abd-d17a-4627-9707-e4beefa024be", "3c98ad98-5931-45e5-903c-35ef49935c39", "c11369aa-7c3d-5dea-8421-535d5b4b3104"]
+conclusion = "e4e6b0cd-f61a-5605-a302-573c67cf063a"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Reduce an open cover to a finite set and exclude a cycle"
+meaning = "If each bearer is exceeded the open sets below individuals cover all bearers. Select a finite cover from these sets and take the indices with nonempty sets. Each such index is a bearer and is exceeded by another such index. This contradicts the absence of cycles."
+description = "Applies at esse alone. The higher individual is in act by the comparison premise. See docs/notes/compact-grades.md."
+
+[[argument]]
+id = "7b3f6698-aa53-4005-86fa-ce9abf9f08e6"
+label = "Test the maximum despite endless ascent and no cause"
+theorem = "limitTest"
+premises = []
+conclusion = "47082626-e04b-49f0-8933-d5e194a6fd81"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Extend the order of the natural numbers by one point"
+meaning = "The extra point has nothing above it. The sets below each individual exclude that point and are open. The natural numbers still give a sequence of strict increases without end."
+description = "The model leaves CausesIn empty. See docs/notes/compact-grades.md."
+
+[[argument]]
+id = "9eaeda33-4a25-40df-9471-c26dc4f5d7d6"
+label = "Test four omissions from the compactness argument for a maximum"
+theorem = "failures"
+premises = []
+conclusion = "1906a8d4-c575-435f-be74-adb1998a74e8"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare two topologies and two finite models"
+meaning = "The natural numbers with the usual strict order have no maximum. With all sets open the lower sets are open. With only the empty and full sets open the set of bearers is compact. In the finite models the comparison has a cycle or the higher individual lacks esse."
+description = "The models test logical sufficiency only. See docs/notes/compact-grades.md."
+
+[[relation]]
+id = "6b6ab9f2-98f9-46fb-a518-75a531f41e6e"
+label = "Test the maximum at esse alongside endless ascent"
+subject_kind = "argument"
+subject_id = "7b3f6698-aa53-4005-86fa-ce9abf9f08e6"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e4e6b0cd-f61a-5605-a302-573c67cf063a"
+note = "A sequence of strict increases without end is compatible with this conclusion."
+
+[[relation]]
+id = "6adc5e96-6b7b-4b7f-97de-ac6428a21670"
+label = "Test four omissions for the maximum at esse"
+subject_kind = "argument"
+subject_id = "9eaeda33-4a25-40df-9471-c26dc4f5d7d6"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e4e6b0cd-f61a-5605-a302-573c67cf063a"
+note = "Each model omits one premise and has no maximum."
+

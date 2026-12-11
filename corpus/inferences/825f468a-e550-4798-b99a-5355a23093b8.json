@@ -1,0 +1,15 @@
+{
+  "id": "825f468a-e550-4798-b99a-5355a23093b8",
+  "label": "Derive a maximum at esse from compactness and open lower sets (inference)",
+  "input_statement_ids": [
+    "4390e7fd-bf1a-4eb1-b3cd-6f2eb646b6b2",
+    "baa75abd-d17a-4627-9707-e4beefa024be",
+    "3c98ad98-5931-45e5-903c-35ef49935c39",
+    "c11369aa-7c3d-5dea-8421-535d5b4b3104"
+  ],
+  "output_statement_id": "e4e6b0cd-f61a-5605-a302-573c67cf063a",
+  "rule": "Reduce an open cover to a finite set and exclude a cycle",
+  "meaning": "If each bearer is exceeded the open sets below individuals cover all bearers. Select a finite cover from these sets and take the indices with nonempty sets. Each such index is a bearer and is exceeded by another such index. This contradicts the absence of cycles.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

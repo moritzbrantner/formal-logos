@@ -1,0 +1,13 @@
+{
+  "id": "fc7c6830-9b66-4fde-9453-31617ca9f209",
+  "label": "Absence of cycles in grades at esse",
+  "term": "Absence of cycles in grades at esse",
+  "definition": "There is no nonempty finite path from an individual to itself by the strict comparison at esse.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.CompactGrades.NoCycle",
+  "definition_ids": [
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"
+  ],
+  "note": "Analyst formulation. See docs/notes/compact-grades.md."
+}

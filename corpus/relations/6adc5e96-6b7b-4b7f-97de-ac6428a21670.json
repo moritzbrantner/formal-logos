@@ -1,0 +1,10 @@
+{
+  "id": "6adc5e96-6b7b-4b7f-97de-ac6428a21670",
+  "label": "Test four omissions for the maximum at esse",
+  "subject_kind": "argument",
+  "subject_id": "9eaeda33-4a25-40df-9471-c26dc4f5d7d6",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "e4e6b0cd-f61a-5605-a302-573c67cf063a",
+  "note": "Each model omits one premise and has no maximum."
+}

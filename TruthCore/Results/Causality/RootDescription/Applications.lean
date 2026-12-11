@@ -28,6 +28,49 @@ open TruthCore.Latin.Aquinas.SummaTheologiae
 open TruthCore.Case.Catholicism
 open TruthCore.Logic (ExcludedMiddle)
 
+/-- The attribute argument takes any producer of the necessary actual root. -/
+theorem ofRoot {W B Principle Respect : Type}
+    (m : Profile W B) (w : W)
+    (p : PrimaPars.Question3.Article4.Profile B Principle Respect)
+    (GoodIn InPotency : B → Respect → Prop) (MoreIn : Respect → B → B → Prop)
+    (PriorSimply ComponentOf : B → B → Prop)
+    (Composite MatterForm Infinite Eternal HasIntellect HasWill : B → Prop)
+    (root : NecessaryActualRootAt m w)
+    (hEM : ExcludedMiddle)
+    (hGenus : MaximumInBeingCausesAllBeingsReading p.InAct MoreIn p.CausesIn p.esse)
+    (hExisting : ExistingInActAt m.ontic p.InAct p.esse w)
+    (hEsse : EsseCauseIsActualConcreteGround m w p.CausesIn p.esse)
+    (hApproach : GradesToMaximumAtBeing p.InAct MoreIn p.esse)
+    (hBeing : ActualityOnlyInsofarAsBeingReading p.InAct p.esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading p.InAct p.CausesIn p.esse)
+    (hGoodness : GoodnessIsActualityReading GoodIn p.InAct)
+    (hTransfer : UniversalCauseTransfersPerfections p.InAct p.CausesIn p.esse)
+    (hUniting : CompositeHasAUnitingCauseReading Composite p.CausesIn p.esse)
+    (hKinds : MatterFormAndEsseEssenceAreCompositionsReading MatterForm Composite p.essenceOf p.esseOf)
+    (hPrior : SimplyPriorIsActualConcreteGround m w PriorSimply)
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hIntellect : ImmaterialIsIntellectualReading MatterForm HasIntellect ComponentOf)
+    (hWill : WillFollowsIntellectReading HasIntellect HasWill)
+    (hActPrior : ActSimplyPriorToPotencyReading p.InAct InPotency PriorSimply)
+    (hNotBoth : NotActAndPotencyInSameRespectReading p.InAct InPotency)
+    (hInfinity : SubsistentBeingIsInfiniteReading p.essenceOf p.esseOf Infinite)
+    (hEternity : ImmutableIsEternalReading InPotency Eternal) :
+    UniqueDescription m w p GoodIn InPotency MoreIn PriorSimply ComponentOf
+      Composite MatterForm Infinite Eternal HasIntellect HasWill := by
+  have unique := ProducerRoot.uniqueRoot m w p.InAct MoreIn p.CausesIn p.esse
+    root hEM hGenus hExisting hEsse hApproach
+  have hPerfect :=
+    TruthCore.Results.Causality.UniqueRootPerfection.derive
+      m w p.InAct MoreIn p.CausesIn p.esse unique hEM hGenus hExisting hEsse
+      hApproach hBeing hPreexist
+  have hPositive :=
+    TruthCore.Results.Causality.PerfectRootPositiveIntellectWill.derive
+      m w p GoodIn MoreIn PriorSimply ComponentOf Composite MatterForm HasIntellect HasWill
+      hPerfect hEM hGenus hEsse hBeing hGoodness hTransfer hUniting hKinds hPrior
+      hNoComponent hIntellect hWill
+  exact describe m w p GoodIn InPotency MoreIn PriorSimply ComponentOf Composite MatterForm
+    Infinite Eternal HasIntellect HasWill hPositive hActPrior hNotBoth hInfinity hEternity
+
 /-- A witness to the description, before supplying either theological field.
 The root is necessary relative to the frame. Its grounding priority is actual. -/
 theorem fromLocalDescent {W B Principle Respect F : Type}
@@ -64,19 +107,10 @@ theorem fromLocalDescent {W B Principle Respect F : Type}
     UniqueDescription m w p GoodIn InPotency MoreIn PriorSimply ComponentOf
       Composite MatterForm Infinite Eternal HasIntellect HasWill := by
   have root := LocalDescent.actualRoot m holds exist explains w hCoh hLocal hEarlier hSome hPath
-  have unique := ProducerRoot.uniqueRoot m w p.InAct MoreIn p.CausesIn p.esse
-    root hEM hGenus hExisting hEsse hApproach
-  have hPerfect :=
-    TruthCore.Results.Causality.UniqueRootPerfection.derive
-      m w p.InAct MoreIn p.CausesIn p.esse unique hEM hGenus hExisting hEsse
-      hApproach hBeing hPreexist
-  have hPositive :=
-    TruthCore.Results.Causality.PerfectRootPositiveIntellectWill.derive
-      m w p GoodIn MoreIn PriorSimply ComponentOf Composite MatterForm HasIntellect HasWill
-      hPerfect hEM hGenus hEsse hBeing hGoodness hTransfer hUniting hKinds hPrior
-      hNoComponent hIntellect hWill
-  exact describe m w p GoodIn InPotency MoreIn PriorSimply ComponentOf Composite MatterForm
-    Infinite Eternal HasIntellect HasWill hPositive hActPrior hNotBoth hInfinity hEternity
+  exact ofRoot m w p GoodIn InPotency MoreIn PriorSimply ComponentOf
+    Composite MatterForm Infinite Eternal HasIntellect HasWill root
+    hEM hGenus hExisting hEsse hApproach hBeing hPreexist hGoodness hTransfer hUniting
+    hKinds hPrior hNoComponent hIntellect hWill hActPrior hNotBoth hInfinity hEternity
 
 open TruthCore.Causality.NecessaryClassicalGodRootControl (potency infinite eternal)
 open TruthCore.Causality.RootPositiveIntellectWillControl

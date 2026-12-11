@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.CompactGrades.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactGrades.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.CompactGrades.limitTest"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

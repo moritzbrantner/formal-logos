@@ -1,0 +1,26 @@
+{
+  "id": "9eaeda33-4a25-40df-9471-c26dc4f5d7d6",
+  "label": "Test four omissions from the compactness argument for a maximum",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "1906a8d4-c575-435f-be74-adb1998a74e8",
+  "inference_ids": [
+    "30530a5b-8c82-494b-985a-55640d503561"
+  ],
+  "meaning": "The natural numbers with the usual strict order have no maximum. With all sets open the lower sets are open. With only the empty and full sets open the set of bearers is compact. In the finite models the comparison has a cycle or the higher individual lacks esse.",
+  "definition_ids": [
+    "0108a094-8b0e-470a-a600-10f7e81da346",
+    "9f9a1da2-931f-4ca5-a11e-6b067d53d90f",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "365e2a20-269f-5f0b-ac67-913e8ff5662a",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "ad844320-77ce-5786-96d7-4b02f874269d",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "2100cf9a-27ed-57e9-9daa-4b94b6780fe7",
+    "fc7c6830-9b66-4fde-9453-31617ca9f209"
+  ],
+  "disambiguation_ids": [
+    "d16b94fa-886f-54f3-85a3-7fc0c43d2b58",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ]
+}
