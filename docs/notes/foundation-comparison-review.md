@@ -2199,3 +2199,241 @@ here and excludes the inconsistent use of full occupant N2. All findings
 are resolved. No definitions, proofs, models, records or configurations
 changed in these repairs. The acceptance covers this evidence and the
 qualified synthesis. It adds no premise warrant or certification.
+
+---
+pr: pending
+title: Trace one contribution through existence reasons despite an endless branch
+kind: full
+reviewed: challenge 1a2e65c8b11ed2497a7e548602becad665c03e06 against 707b0835273cfab19682197cdd81c5c958d67c12
+reviewer: independent semantic challenger, Codex GPT-6
+verdict: ACCEPT (challenge 1a2e65c8b)
+repairs: None requested. Local review before integration.
+records: 07f15636, 5b395918, cf694179, ecd8ed55, 1b134b04, 0da59876, 52b9b9bd, a7f9dcc9, d306a164, 17bd2b79, 4a8e0b9b, 02ea5861, 663d6bb6, b512fc73, b647e4b1, 3e8f021c, e3912d37
+---
+
+# Independent semantic challenge of contribution descent
+
+I accept the conditional results, the strict weakening and the provisional judgment within its stated scope. No blocking or follow-up defect found. I reviewed the Lean vocabulary, Challenge and Solution in `ContributionDescent`, the spec, corpus delta, comparator settings, attempt and `docs/notes/contribution-descent.md`. This was a reading of the proofs and records. I did not run builds or certify a delivered head. The formulations are analyst proposals with attribution deferred.
+
+## What changes in the argument
+
+- `ofLocal` (cf694179, b512fc73) takes only 9429cd6e. It restricts accessibility to eligible incoming paths, calls `sourcePath_of_acc` and keeps truth for **every** earlier existence fact of the selected contingent fact. The implication holds for any supplied concrete predicate. Both conditions remain conditional on there being a contingent existence fact. Relation 4a8e0b9b has its converse separation in 663d6bb6.
+- `necessaryConcrete` (5b395918, 02ea5861) replaces 9429cd6e in 993c5fb1 by e3912d37. It keeps dfee0762, a96fb7a4 and ef6ba28b. In `sourceOnPath`, ancestry excludes contingency at the source. It therefore differs from the selected contingent individual. The nonempty path gives eligibility at the source and a path of reasons to that same fact. Eliminating the contingent alternative gives concreteness. Earlier truth and coherence give actual existence. Classically, absence of the same bearer at any accessible world would make its existence fact contingent. This yields b19ffd92.
+- `actualRoot` (ecd8ed55, b647e4b1) makes the same replacement in 04f1fcc5 and retains 2aa97789. If the witness had any actual concrete ground, some such ground would give a reason path into the source. It need not be the originally proposed ground. The contradiction gives d516423a for this witness at the selected world. No uniqueness, universal production, attributes or naming follows. Expanding via b512fc73 restores the stronger premise. No assumption is established by this change.
+
+## Interpretation and reuse
+
+I checked the linked definitions and disambiguations. In fe4b7da0, 179d4557, 070437c5 and 0671e02a, reasons use the bare `Explained` reading, and FACT_VERSUS_BEARER_CONTINGENCY_1 concerns fact truth. The models add factivity. The second model tests a necessitating reason for each contingent existence fact separately. The general derivations impose neither condition. Existence in beb654a7 and f1457903 is related to fact truth by e8523a80. The fixed individual in 38b92bb6, e1ff44df, baddf770 and 7507d645 cannot vary with the world. The concrete predicate remains supplied (1b8baf77, 623ddbf6). Actual grounding and roothood use a1b2e330 and 52352824.
+
+The graph uses `LocalDescent.Earlier` and the predecessor restriction of a96fb7a4. It does not import causal force from a path type. For 1dff2d68 and ea2b66f0, `Forced` quantifies over solutions at one node. `forced_iff_path` actually uses `Graph.grounded_eq_lfp` (RegressSchema 74e00870) and `finiteGroundingHasSource` (cf09d227), then induction for the converse. It needs no uniqueness of the solution. `WorldSourceRegress` (ce67d8c1, c9f2dea0) already allows overlap of source paths and regress. The new comparison puts this overlap inside a coherent existence arena with ancestry and support. Unlike the selected grounding cone in a18f7922, it requires no joining of forks. The proof cannot simply invoke the local descent conclusions since the new input allows inaccessible starts.
+
+## Controls and rival
+
+In `checks` (07f15636, 663d6bb6, 3e8f021c), the population and grounding come from `mixed` (cc4fc7f8). The altered reasons admit 0 → 1 → 2 and a successor above every contingent individual from 2 onward. Hence no contingent start is accessible, yet 2 is forced. The support premise has a real instance at 1. This witnesses strictness even with the remaining route assumptions.
+
+The second profile reuses `ExistenceAncestry.checks` (b6632b24). The absent population at true makes the modal implication vacuous there. Grounding is empty. The initial segment through k solves the equation with input k, and induction forces the segment in every solution. This leaves membership above k undecided by that test. With inputs restricted to sources there are none, and both empty and full solutions persist. This supports 17bd2b79. Requiring determination from sources would remove this control. Requiring only that every contingent existence fact have a modally sufficient reason leaves it intact.
+
+I accept the preference for tracing a specified contribution in the judgment linked from 1b134b04. A regress can take the full pattern as primitive while explaining each occurrence locally. Its cost is leaving that pattern given. The copyist example illustrates a distinct input at a recipient. It offers no warrant for treating every reason path as preserving existence, requiring inputs exclusively at sources, or taking a single contribution to explain a joint effect. The equivalence to a source path gives no extra evidence. Reopen applicability on independent grounds for preservation and determination, or evidence that a recipient can originate the same contribution. This leaves both personal and impersonal proposals open.
+
+---
+pr: pending
+title: Test selection by a recorded signal and derive necessary existence from shared presence
+kind: full
+reviewed: challenge 1f5a316111b927930134f8a933e52a0faa511984 against 707b0835273cfab19682197cdd81c5c958d67c12, re-check ace3791bbc1072a37d5025f1d254c8d07e8db16e
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check ace3791bb)
+repairs: Both P2 qualifications in selection-signal.md re-checked at ace3791bb. Local review before publication.
+records: 4347871d, e1d93995, 6e864ed1, 07908337, 1e92b56e, a3dddfab, 0820d62b, 98e710ef, 32ea9a3c, 42649b9d, 54bfe76c, d1e7539e, 5b667776, 8ccc1d31, edafca99
+---
+
+# Independent semantic challenge of the selection signal
+
+**REPAIR** at `1f5a31611` for two P2 qualifications. No P1. I examined the
+Signal vocabulary, Challenge, Solution, configurations, batch spec, corpus
+delta and `docs/notes/selection-signal.md` against the earlier X1 evidence.
+This is a semantic and proof review. Both records say solution-present.
+I did not run builds, binding or external verification.
+
+## The same witness through the argument
+
+I accept the implication in `necessaryConcreteOfSignal` (54bfe76c).
+Argument e1d93995 and inference 0820d62b retain precisely these premises.
+
+- b29544e1 (fb2e89e1) equates existence with membership in some realized
+  candidate at each world, for every individual.
+- 8ccc1d31 (07908337) supplies a match u for each accessible v. It may
+  be w itself even without reflexivity. It has the signal at w and its
+  realized candidates form a subset of those at v. An empty subset is
+  allowed by this premise alone.
+- edafca99 (1e92b56e) supplies one concrete individual present at w and
+  at every accessible world with the signal at w.
+
+At u the witness exists by the actual or the accessible clause. The
+forward implication of b29544e1 then supplies a realized candidate
+containing it, excluding an empty realization there. Coverage transfers
+that candidate to v. Membership has no world argument in `ValueAccount`
+(af6cdca4), so the reverse implication gives existence at v. This proves
+b19ffd92 with the original witness, for arbitrary grounds. No premise
+asserts a maximum, a cause, a unique population or a role of the witness
+in producing a signal. With no accessible v the actual conjunct remains.
+
+The frame is WORLDS_9 (f8948e28). The existence field f1457903 follows
+the separation from the profile in [review 2431](pr-2431.md). Necessity
+is NECESSARY_2 (38b92bb6), with actual existence separately required.
+The concrete predicate is supplied as in 1b8baf77. Its intended reading
+CONCRETE_AND_ABSTRACT_6 (623ddbf6) needs calibration. Assigning True to
+both individuals stipulates that predicate. The dossier offers no proof
+that a signal requires a bearer with esse in re.
+
+## Predictions and controls
+
+I accept `signalCertificate` (d1e7539e, statement 5b667776). Argument
+4347871d and inference 98e710ef have no external hypotheses. The two
+distributions and report functions are universally quantified inside
+the certificate. The observation a3dddfab includes the code as well as
+population and report. Code and population recover the full pair under
+each specified rule. Matching those public coordinates therefore forces
+the involution that flips the second coordinate exactly at code 1.
+
+The proof of `mass` uses that injectivity to isolate each input. Testing
+each of the two proposed report values forces equality of the masses
+and, where positive, agreement of reports. At unmatched reports both
+masses must vanish. Conversely the involution reindexes the sum and
+zero masses contribute nothing. A common report computed from public
+coordinates therefore works with uniform masses. Reading the signal
+on both sides fails at (1,0) with positive uniform mass. No inference
+about physical chance follows from the mathematical PMF (8507f07d).
+If all mass lies at code 0 the signal need not discriminate. If the
+same law gives unequal masses to the two code 1 pairs the code and
+population already discriminate. Both checks accord with the biconditional.
+
+I independently enumerated the four worlds and cross-checked the
+biconditional on all Boolean reports with both laws ranging over masses
+in thirds. This finite check includes zero masses and supplements the
+general proof. At (0,0), all four worlds accessible, the first two
+models satisfy 8828e960, including REALIZATION_LAW_2 (2dc3724c),
+existence through realization and MODAL_CONTINGENCY_1 (97f37f5c)
+for every actual concrete individual.
+
+- Following the code covers each outcome at signal 0. Individuals at
+  (0,0) and (1,0) differ, defeating shared presence (42649b9d).
+- Direct selection keeps the first individual at signal 0. The d at
+  (0,1) cannot be matched there, defeating coverage (32ea9a3c).
+- The mismatch combines the first realization and direct existence.
+  At (1,0) the first individual exists while only d is realized and
+  excludes that individual. Both other premises hold.
+- The overlap changes membership and existence together. It preserves
+  permissive realization and gives the first individual at every world.
+
+Each omission loses the conclusion while retaining the other two
+premises. The positive row checks joint satisfaction. This warrants
+the distinction for the stated bundle, with no global minimality claim.
+Empty causes and grounds play no role in the test.
+
+## Reuse and warrant
+
+I checked `truth context 54bfe76c`, `truth related 3db8c255`, nearby
+Lean declarations and the earlier selection-input review in
+`docs/notes/foundation-comparison-review.md`. The Signal solution
+projects the bare table from `Inputs.inputCertificate` (e9897534).
+It takes `Pair.read`, `Pair.table` and their membership and ranking
+from the existing controls. The direct rule fixes the code used for
+reading while leaving the observed code intact. The implementation
+of `change` differs from `flipSecond` in the 44d5916b development at
+code 0. The earlier probability law in e9897534 gives invariance for
+a single equivariant selector. Comparing two laws and selectors with
+auxiliary reports requires the converse and support condition here.
+The cell test in that certificate compares availability under masks.
+Coverage now asks for realization inclusion along accessibility.
+
+`SharedMember` in 7fd2415a ranges over fixed maxima. The shared
+presence test ranges over matching worlds, with no ranking condition.
+The earlier `valueNecessitated` in the af35091a development assumes
+membership in every undominated candidate and permissive realization.
+The new proof can use different candidates for different matches.
+No unbacked reuse claim or bypassed registered weak sibling surfaced.
+
+I accept the limited parity judgment in attempt 6e864ed1 and the note.
+A decision can honor a code or settle directly between tied goods. An
+impersonal draw can be routed by the same code or passed through. The
+models test the rules and give no evidence identifying the source.
+Reconstructing inputs from public outcomes can exactly preserve the
+observations under recoding. Independent calibration matters equally
+for either forecast. Neither a primitive decision nor a primitive draw
+has been excluded. An independently identified bearer, coverage of
+the relevant alternatives and the further ancestry demand a96fb7a4
+for a contingent source remain separate questions.
+
+## Requested qualifications
+
+1. **P2, constant signal.** In the section on the individual supplying
+   the signal, disclose that if all accessible worlds share the signal
+   at w, u may be v and edafca99 already requires b19ffd92. This case
+   gives no independent warrant.
+2. **P2, overlap.** In the final row `Example.members` already includes
+   both individuals in z. Adding the first to d makes d and z coextensive
+   while `better .actual` still ranks d above z. State the freedom to
+   distinguish these candidates beyond membership. Identifying them by
+   roster would invalidate this particular control.
+
+---
+
+# Re-check of ace3791bb
+
+I compared the complete delta from `1f5a31611`. Only
+`docs/notes/selection-signal.md` changed. The note now identifies
+u = v for a constant signal and explicitly withholds independent
+warrant in that case. It also names the equal membership of d and z
+and their unequal ranks in the positive control. Both qualifications
+match the definitions. No premise, theorem, model, record or
+configuration changed.
+
+**ACCEPT** at `ace3791bbc1072a37d5025f1d254c8d07e8db16e` for the
+conditional existence result, finite comparisons and provisional parity
+judgment. Both findings are resolved. Neither source identification nor
+the applicability of the existence premises is established.
+
+---
+pr: pending
+title: Separate the necessary root with eight attributes from its identification as GOD_4
+kind: full
+reviewed: challenge 60c1f148682d9ed493135e60e6f70ea6280ad190 against 707b0835273cfab19682197cdd81c5c958d67c12 and handoff 5b96f5102ff8e14be2c73547dd34bf95237065ea, re-check of handoff 0fe9c5469a220a283f44c27aa71b26f6b4ed0784 and proof 8afebdcb0f707b48250683f5462f4d30fd55e850
+reviewer: independent semantic challenger, Codex GPT-6
+verdict: ACCEPT (re-check of 8afebdcb0)
+repairs: Re-checked capacity wording at 0fe9c5469 and reuse of the maximum identity proof at 8afebdcb0. Local review before integration.
+records: 09e9ec1d, 3f7416fc, 74c10133, a44288b3, 2f9f99eb, f13e8473, 39b4b380, 3e0a256f, c1eef119, c3f0888d, 3e30ef78, 987cf86f, 1230877b, 77424256, a9d5f7f0, d04c0d70, 92b39bbf, f70d202f
+---
+
+# Independent semantic challenge of the description before naming
+
+I examined the RootDescription vocabulary, Challenge, Solution and Applications, the spec, records, comparator settings, linked note and proposed handoff. The scope includes the synthesis of this finding with the parallel work. The separate reviews cover the individual contribution and selection results. These are analyst formulations. This review reads the proof terms and assignments. I ran no builds and leave mechanical validation of the revised Solution to the coordinator.
+
+## Initial verdict at 60c1f1486 and 5b96f5102
+
+REPAIR on two points.
+
+1. The end of the handoff says the recipient understands. In `ProducerCapacities.capacity` and `CapacityTest` (d55ec000) the recipient has HAS_INTELLECT_1 even in the row where the source lacks it. There is no event or object of understanding. Keep both sides of that comparison at the level of capacity.
+2. In `RootDescription.identify`, the local proof of `unique` repeats `PerfectRootIntellectFromGovernor.maximumEqualsActualRootAtBeing` (helper in the Solution for b5bbf266). Its actual root, actuality in esse, excluded middle, maximum causality and direct grounding inputs are available exactly. Import and apply that helper. Its type needs no governor premise.
+
+## Claim, witnesses and dependencies
+
+- In f13e8473 and f70d202f, `Described` extends the body of 017befa2 with infinity, immutability and eternity at the same individual. `UniqueDescription` binds it with unique existence. The first conjunct `PerfectRootAt` supplies actual concrete roothood at the selected world, NECESSARY_2 for the same individual, uniqueness among actual roots, maximality in esse and PERFECT_2. Maximality excludes a higher grade and leaves comparisons with other individuals open. Roothood elsewhere and uniqueness among all necessary individuals do not follow. `RemoteFromAll` includes self-exclusion. Supreme goodness includes causing every represented perfection of others. Moral perfection and omniscience remain open.
+- In 09e9ec1d and 77424256, `describe` uses 017befa2 plus a4d3261a, c6d6379b, 75a37a91 and 0659227c. The proof calls `firstBeingNoPotency` (5dbed592) for the supplied potency predicate. A prior actuality in the same respect would have to belong to the first being itself. The infinity rule consumes represented identity and eternity consumes immutability. The witness already has intellect and will. No name or field enters.
+- In `fromLocalDescent`, the premises of 04f1fcc5 include coherent existence facts, local descent, ancestry, contingent existence and the support path rule. The application actually calls 04f1fcc5, 8e80f525, d8f8398f, fa9d868b and `describe`. It retains the esse grade and cause rules, existence to act, actual concrete grounding, actuality through being, preexistence, goodness, causal transfer, uniting cause, composition kinds, priority, component exclusion, immateriality to intellect, intellect to will, excluded middle and the four final rules. This worked proof does not attach fresh warrant to 017befa2.
+- In a44288b3 and d04c0d70, `identify` adds ee4ab504, da09703b, cb1cdea9, 1ec205ed, 4c79298d and 818a73cc to f70d202f. The distinct putative maximum has yet to be shown actual and concrete as required by b17a8954. The restricted logic of ca432e24 needs the name ahead of the identity test. These explain the stronger inputs for this proof. The GOD_1 to GOD_4 premise examines maximality, causal scope, remoteness and uniqueness. GOD_4 implies maximality by the separate rule 4c79298d. The nine predicates then yield the primitive field by the one-way rule 818a73cc. Earlier 6d5e7fdc requires the general act, potency, infinity and eternity rules at this point. Here the witness carries their consequences. Splitting the derivation supplies no additional evidence. The reported frontier classifies both 77424256 and d04c0d70 as `transcription_closed` and a9d5f7f0 as `loop_back`.
+
+## Strength and controls
+
+In 3f7416fc, 1230877b and 92b39bbf the first conjunct quantifies over signatures and profiles. Under da3facd6, uniqueness among gods and actual roots plus membership of the witness in both classes give equality of extensions. In reverse, that equality recovers unity, and the attribute field is required at the root. The field eb96d3f9 remains primitive even though the original fixture assigns the nine predicates e86ef332. The test removes that fixture assignment. There is no global definition of GOD_4 by roothood or of the field by the nine predicates.
+
+The projection 74c10133 and a9d5f7f0 supplies the forward direction of 987cf86f. For strictness, the all-present model in c9a9a1fe has all four roles at both worlds, universal access, universal actuality in the two respects and empty potency. The source remains described under every reassignment. The empty name falsifies the required equivalence at the source. An extra named role violates unity. Even with the source alone named, a false field there defeats the conclusion. Restoring both conditions restores it however the field varies elsewhere. This warrants 2f9f99eb and the diagnostic placement 3e30ef78. Holding all the naming and sufficiency premises of d04c0d70 fixed would rule out these failing assignments.
+
+The separate `contingentRecipient` example calls b6870c22, 64b4d442, 7dbdabbe and c9a9a1fe. It uses the scene where the recipient is absent at true. The assignment to the two fields in the earlier controls supplies no premise to the general descriptive argument.
+
+## Judgment and strongest rival
+
+The personal reading has the attraction of one bearer combining modal existence, causal priority and both capacities under explicit assumptions. The strongest impersonal comparison in d55ec000 keeps both capacities at the recipient and neither at the source. Its cost is the failure of the immateriality bridge. The represented respects are esse and skill. The supporter has both actualities while lacking the cognitive capacity, so preservation within that table alone cannot supply the needed link. This structural test leaves the actuality of an impersonal source unresolved. Evidence that giving the recipient its full actuality preserves intentional cognition, and a reason connecting apprehending a good with inclination to it, would bear on distinct open steps. Reassigning a name or observing a selection pattern by itself settles neither. The handoff leaves the new X1 and joint explanation tests as questions. No cross-route warrant, defeat or closure follows.
+
+# Re-check of 0fe9c5469 and 8afebdcb0
+
+ACCEPT. At 0fe9c5469 the handoff compares the capacity to understand on both sides. At 8afebdcb0 the Solution imports the governor module and supplies exactly the existing root and actuality projections and three rules to its identity helper. No governor hypothesis, new law, model or premise entered the proof. The reviewed Challenge and records are unchanged. Both findings are resolved at 8afebdcb0f707b48250683f5462f4d30fd55e850.
