@@ -65,6 +65,11 @@ realized at v, so the very same individual exists there. This uses no
 assumption about the ranking, uniqueness of the realization or causes.
 A necessary concretum at w gives no identification of God by itself.
 
+If the signal is constant at w and all worlds accessible from w, each
+v serves as its own match u. Coverage is automatic and shared presence
+already requires the conclusion. In that case the argument adds no
+independent warrant for a necessary individual.
+
 The controls in `d1e7539e` take every pair as accessible and count both
 individuals as concrete by stipulation. Both rules satisfy bare X1
 (`8828e960`) at (0,0), using `inputCertificate` for the first table.
@@ -82,6 +87,9 @@ are disjoint. In the second row, 0 always selects c. The third row tests
 the membership premise by assigning the wrong individual at (1,0).
 The last row changes both membership and existence, keeping the ranking
 and selection fixed. It assumes the overlap that makes success possible.
+In that row d and z have exactly the same members. Their labels still
+denote distinct candidates and d outranks z. The control allows both
+candidate identity and ranking to depend on more than membership.
 
 ## Provisional judgment on 2026-12-12
 
