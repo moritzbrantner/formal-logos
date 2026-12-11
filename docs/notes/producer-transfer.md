@@ -53,7 +53,8 @@ In both tables everyone exists at world `false`. Only the recipient is
 absent at `true`. Every world is accessible. At the selected world the
 existence of the source explains the existence of the supporter and the
 producer, and a further fact. This last fact explains the recipient's
-existence and guarantees it at every accessible world. Calling it an
+existence and guarantees it at every accessible world where the exercise
+holds. Both fail at world `true`. Calling it an
 exercise uses CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_6. The exercise and
 the existence of the recipient have the same truth conditions here.
 The model distinguishes their labels and explanatory roles. It supplies
@@ -75,6 +76,13 @@ undetected support of the resulting necessary root elsewhere.
 | Who causes the recipient's skill? | Source and producer | Producer |
 | Who ranks highest in skill? | Source | Producer |
 | Does any individual cause every perfection in every other individual? | Yes | No |
+
+The secondary producer also gives skill to the source, which in turn
+gives the producer esse. The shared premises allow this pair of edges
+in different respects. The teaching example below gives no independent
+reason for that return to the source. A rule excluding such returns
+would exclude this table. It needs a justification that applies across
+respects, since each ranking separately permits only strict descent.
 
 These are the existing `transferCause` and `transferMore` tables. Both
 the skill ranking and responsibility for skill change together. Both
