@@ -72,7 +72,17 @@ is a much wider prohibition than the one the proof needs. We can
 consider both premises separately from the grade argument. In the
 concurrent table we even take efficient causation to have the same
 extension as CAUSE_2 and check both premises. This assignment supplies
-no general justification for moving between senses.
+no general justification for moving between senses. CAUSE_2 here
+carries no time index. The efficient cause in `69c0b23e` acts here
+and now. A teacher's earlier contribution to a lasting skill does
+not by itself justify applying the bridge in both directions at one time.
+
+The recorded route to `0566122f` through `47b151ca` and `c0d99549`
+raises a further difficulty. The latter requires dependence for
+being on an efficient cause in *any* respect. Dependence on a teacher
+for a particular skill would have to involve dependence on the
+teacher for existence. The distinction between teaching and sustaining
+a person is precisely what this route must address.
 
 ## Where the proposal fails
 
@@ -81,7 +91,10 @@ actuality implying being, strict causal ascent within each respect,
 and asymmetry. Both respects are actual in every role. Each negative
 case instantiates the recorded rival `e3da0672` by giving a specific
 secondary cause responsibility for a perfection the source does not give.
-This is more informative than a failure to prove transfer.
+The rival requires a giver distinct from the source. It allows that
+giver to be the recipient and does not require uniqueness. The examples
+exhibit a separate teacher. The general exclusion works even for the
+weaker condition in `e3da0672`.
 
 | Interpretation | No return | Attainment given comparison | Genus rule | Transfer |
 | --- | --- | --- | --- | --- |
