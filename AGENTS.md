@@ -4,7 +4,7 @@ This repository advances substantial arguments through small verified research s
 
 | Task | Document | Standing |
 | --- | --- | --- |
-| Where to start; what each document under `docs/` is and whether it binds | [Docs map](docs/README.md) | Read first |
+| Where to start, with the read order; what each document under `docs/` is and whether it binds | [Docs map](docs/README.md) | Read first, before the rows below |
 | What is in progress, what waits for the owner, the next step | [Current handoff](docs/handoff.md) | Read first; the coordinator keeps it current |
 | Research selection, judgment, challenge, integration; worker ownership; lanes; issues and PRs; source ingestion | [Systematic corpus loop](docs/systematic-corpus-loop.md) | Follow (the canonical method) |
 | Retrieval, worker environment, generated shared files, formalization steps, verification commands, self-sweep, sense/rival comparison, naming, full invariant wording | [Agent operations](docs/agent-operations.md) | Binding (moved from this file, #2183) |
@@ -271,11 +271,11 @@ Every code review (including `@codex review`) also tries to **understand and acc
 
 Lean namespaces, opaque UUID corpus ids (owner decision 2026-11-07: never mint a readable id), labels with sense tags and legacy aliases follow [naming](docs/agent-operations.md#naming).
 
-<!-- BEGIN:turborepo-agent-rules -->
-
 ## Provenance of sections
 
 Section headings carry no dates, so links to them stay stable. The owner directions behind them: Current research focus (2026-11-17); Lean first and encode first (2026-11-25 and 2026-11-03); Logic first; attribution when selected (2026-11-05 and 2026-12-11); Conditional framework exploration (2026-10-31); Exploration and batch certification (2026-11-07); Research policy and provisional judgments (2026-11-10); Research hypotheses are not forced owner decisions (2026-11-09); Argument breadth and cumulative warrant (2026-11-12); Substantive Objection Standard (2026-11-12); Connect every library to the case (2026-11-07); Fresh subagents for issue work (2026-11-08); Research continuation and stopping (2026-11-10); No new debt; scout's rule (2026-12-09); Source checks stay offline (2026-11-11). The dated records are in [decisions](docs/decisions/); where an older record differs from this file, this file governs.
+
+<!-- BEGIN:turborepo-agent-rules -->
 
 # This is NOT the Turborepo you know
 

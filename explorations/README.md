@@ -27,5 +27,5 @@ note = "why this step holds or what it needs"
 ```
 
 `explorations/conjectures/*.toml` are not exploration maps: they are candidate
-lists for the target-free conjecture pilot (`scripts/discover_conjecture.py`,
-docs/discover.md, "Target-free conjecture pilot").
+lists of the target-free conjecture pilot, kept as evidence for its attempt; the
+script that ran them was removed (docs/discover.md, "Target-free conjecture pilot").
