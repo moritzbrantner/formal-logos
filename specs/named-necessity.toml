@@ -1,6 +1,7 @@
 [batch]
 vocab = "TruthCore.Causality.NamedNecessity"
 results = "TruthCore.Results.Causality.NamedNecessity"
+definitions = ["2665e6cb-6cec-4185-a290-ee7f37f662b3"]
 
 [[statement]]
 id = "6ff7aeda-82ad-4f80-958a-9f4400463f92"
@@ -14,7 +15,7 @@ paraphrase = "Analyst formulation. One individual satisfies the supplied God pre
 id = "b622e7a3-935d-4fef-8414-da5cf1302e5e"
 label = "Vary presence at the other world while keeping the same named actual root"
 lean = "Variation"
-definitions = ["88f9f6e8-997b-5f7d-afa1-c501954c3807", "1b8baf77-84fa-5513-a138-7fa14840dd87", "baddf770-36bf-542f-bb3c-2297342d5452", "e1ff44df-ed97-5990-8424-1abd720f23ea", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "822c9912-2313-584b-b2b7-77031da20107", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "f830795a-b5d8-5f9f-800d-2f3d1f443a0a", "ba85645e-b933-5a7f-a648-b527dea115fa"]
+definitions = ["88f9f6e8-997b-5f7d-afa1-c501954c3807", "1b8baf77-84fa-5513-a138-7fa14840dd87", "baddf770-36bf-542f-bb3c-2297342d5452", "e1ff44df-ed97-5990-8424-1abd720f23ea", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "822c9912-2313-584b-b2b7-77031da20107", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "f830795a-b5d8-5f9f-800d-2f3d1f443a0a", "ba85645e-b933-5a7f-a648-b527dea115fa", "2665e6cb-6cec-4185-a290-ee7f37f662b3", "d980bbd2-1a96-564c-bc0d-4065d7786715", "eb96d3f9-3c9a-45b5-9fd3-62a5f5ccafbd", "e86ef332-e32e-4714-b34e-2295d3cc4a21"]
 disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08", "7507d645-874d-5434-add8-2f49c2801d36", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
 paraphrase = "Analyst control. Keep the four roles and the actual grounding edges. For every choice of who exists at the other world the same source is a root, is the one God and has the assigned classical attributes. It reaches every actual concretum. Three claims each hold exactly when the source exists at the other world. They are grounding of each contingent concretum, existence of one concrete God at both worlds and existence at both worlds of an actual root with the stated God predicate, uniqueness and classical attributes."
 
