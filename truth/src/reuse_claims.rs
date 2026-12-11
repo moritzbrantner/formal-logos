@@ -1,5 +1,6 @@
-//! Prose reuse claims checked against the diff's Lean (advisory; reuse
-//! audit 2026-12-10, `docs/notes/reuse-audit-2026-12-10.md`).
+//! Prose reuse claims checked against the diff's Lean: a blocking gate
+//! (owner decision 2026-12-11) from the reuse audit of 2026-12-10
+//! (`docs/notes/reuse-audit-2026-12-10.md`).
 //!
 //! A research note or record that says it "reuses", "imports", "composes" or
 //! "builds on" an earlier result, statement, definition or Lean declaration
@@ -31,6 +32,17 @@
 //! - reuser: when the record cited nearest before an active verb existed at
 //!   the base ("result X composes Y"), the claim is about that earlier work: for a result it is checked against the result's own Solution
 //!   module, for another record it is skipped.
+//!
+//! Gate ([`Claim::blocking`], [`failing`]): an unbacked claim fails when its
+//! target is a result or a backticked declaration, the two kinds whose
+//! unbacked claims were all true in the audit's replay. An unbacked claim on
+//! a statement or definition stays an advisory `scout: reuse:` line: such a
+//! record stands for a sense, and its one `lean_declaration` need not be the
+//! declaration a faithful reuse of the sense names (both replay findings of
+//! this kind were of that sort). Only sentences new or changed since the
+//! base are read: one the base already has, in the same note or field or in
+//! any prose file the diff changes or deletes (a moved or renamed note),
+//! never fails.
 //!
 //! Without a changed Lean file the remaining claims are counted as
 //! unchecked. The check reads text only. It certifies no reuse and
@@ -150,6 +162,47 @@ pub fn changed_paths(
     Ok(paths.into_iter().collect())
 }
 
+/// The base text (whitespace collapsed; for a record, its string fields) of
+/// every note or record the diff changes or deletes.
+pub fn base_prose(checkout: &Path, base: &str, head: Option<&str>) -> Result<Vec<String>, String> {
+    let mut args = vec![
+        "diff",
+        "--name-only",
+        "--no-renames",
+        "--diff-filter=DM",
+        base,
+    ];
+    if let Some(head) = head {
+        args.push(head);
+    }
+    args.push("--");
+    let tree = Tree::Revision {
+        checkout: checkout.to_owned(),
+        revision: base.to_owned(),
+    };
+    Ok(git(checkout, &args)?
+        .lines()
+        .filter(|path| is_prose(path))
+        .filter_map(|path| Some(prose_text(path, &tree.read(path)?)))
+        .collect())
+}
+
+/// A prose file's text with whitespace collapsed: a note as it is, a record
+/// as its string fields.
+fn prose_text(path: &str, text: &str) -> String {
+    if path.ends_with(".md") {
+        return collapse(text);
+    }
+    let strings = serde_json::from_str::<Value>(text)
+        .map(|record| changed_strings(None, &record))
+        .unwrap_or_default();
+    strings
+        .iter()
+        .map(|(_, text, _)| collapse(text))
+        .collect::<Vec<_>>()
+        .join("\n")
+}
+
 /// How often the base's `TruthCore` declares each short (last-component)
 /// name.
 pub fn base_declarations(checkout: &Path, base: &str) -> Result<BTreeMap<String, usize>, String> {
@@ -243,6 +296,10 @@ pub struct Evidence<'a> {
     pub record: &'a dyn Fn(&str) -> Resolved,
     /// Classifies a uuid or prefix cited before an active verb.
     pub subject: &'a dyn Fn(&str) -> Subject,
+    /// The base prose (whitespace collapsed) of every note or record the
+    /// diff changes or deletes ([`base_prose`]): a sentence found there was
+    /// moved, not written.
+    pub elsewhere: &'a [String],
 }
 
 /// One reuse claim found in changed prose.
@@ -258,6 +315,15 @@ pub struct Claim {
     pub reuser: Option<String>,
     /// `Some(path: how)` when that Lean backs it.
     pub backed_by: Option<String>,
+}
+
+impl Claim {
+    /// Whether an unbacked claim fails the gate: its target is a result or
+    /// a named declaration. Statement and definition targets stay advisory
+    /// (module comment).
+    pub fn blocking(&self) -> bool {
+        matches!(self.target.kind.as_str(), "result" | "declaration")
+    }
 }
 
 fn short_name(name: &str) -> &str {
@@ -534,7 +600,9 @@ pub fn claims(prose: &[Prose], evidence: &Evidence) -> (Vec<Claim>, usize) {
         for (start, end) in sentences(&unit.text) {
             let sentence = &unit.text[start..end];
             let flat = collapse(sentence);
-            if base.as_deref().is_some_and(|base| base.contains(&flat)) {
+            if base.as_deref().is_some_and(|base| base.contains(&flat))
+                || evidence.elsewhere.iter().any(|base| base.contains(&flat))
+            {
                 continue;
             }
             let mut seen = BTreeSet::new();
@@ -826,8 +894,34 @@ pub fn collect(
     (prose, lean)
 }
 
-/// The report: JSON value and text (unbacked claims as `scout: reuse:`
-/// lines).
+/// The three honest ways to resolve a failing claim, printed once after the
+/// `fail: reuse:` lines.
+pub const RESOLUTIONS: &str = "\
+Resolve each `fail: reuse:` line in one of three ways:
+  1. back the claim in Lean: name the cited theorem or declaration (for a result, or import its Solution module) in a Lean file of this diff;
+  2. correct the prose to what was done: if the diff restates, re-proves or only resembles the earlier work, say so (\"restates\", \"is analogous to\") with the id and name the difference;
+  3. if earlier work does the reuse, name it as the subject (\"result <id> composes <id>\"): the claim is then checked against that result's Solution.
+Sentences the base already has never fail. Rule: docs/systematic-corpus-loop.md#reuse-review";
+
+/// Whether `claim` can be checked: a claim naming an earlier result as its
+/// reuser is checked against that result's Solution; the others need a
+/// changed Lean file.
+fn checkable(claim: &Claim, lean: &BTreeMap<String, String>) -> bool {
+    claim.reuser.is_some() || !lean.is_empty()
+}
+
+/// The claims that fail the gate: checkable, unbacked and
+/// [blocking](Claim::blocking).
+pub fn failing<'a>(claims: &'a [Claim], lean: &BTreeMap<String, String>) -> Vec<&'a Claim> {
+    claims
+        .iter()
+        .filter(|claim| checkable(claim, lean) && claim.backed_by.is_none() && claim.blocking())
+        .collect()
+}
+
+/// The report: JSON value and text. An unbacked claim prints as a
+/// `fail: reuse:` line when it fails the gate and as a `scout: reuse:` line
+/// when it is advisory.
 pub fn report(
     claims: &[Claim],
     skipped: usize,
@@ -836,14 +930,13 @@ pub fn report(
     base: &str,
     head: &str,
 ) -> (Value, String) {
-    // A claim naming an earlier result as its reuser is checked against
-    // that result's Solution; the others need a changed Lean file.
-    let checkable = |claim: &Claim| claim.reuser.is_some() || !lean.is_empty();
+    let checkable = |claim: &Claim| checkable(claim, lean);
     let unchecked = claims.iter().filter(|claim| !checkable(claim)).count();
     let unbacked: Vec<&Claim> = claims
         .iter()
         .filter(|claim| checkable(claim) && claim.backed_by.is_none())
         .collect();
+    let failing = failing(claims, lean);
     let entries: Vec<Value> = claims
         .iter()
         .map(|claim| {
@@ -855,25 +948,27 @@ pub fn report(
                            "lean": claim.target.lean, "module": claim.target.module},
                 "sentence": claim.sentence,
                 "status": if !checkable(claim) { "unchecked" } else if claim.backed_by.is_some() { "backed" } else { "unbacked" },
+                "blocking": claim.blocking(),
                 "reuser": claim.reuser,
                 "backed_by": claim.backed_by,
             })
         })
         .collect();
     let value = json!({
-        "schema_version": 1,
+        "schema_version": 2,
+        "ok": failing.is_empty(),
         "base": base,
         "head": head,
-        "advisory": true,
         "changed_lean": lean.keys().collect::<Vec<_>>(),
         "prose_units": prose_units,
         "claims": entries,
         "unbacked": unbacked.len(),
+        "failing": failing.len(),
         "unchecked": unchecked,
         "skipped_references": skipped,
     });
     let mut lines = vec![format!(
-        "reuse-claims (advisory; reuse audit 2026-12-10): {} reuse claim{} on earlier records or declarations in {} changed prose unit{} since {base}; {} changed Lean file{}{}",
+        "reuse-claims (gate; reuse audit 2026-12-10): {} reuse claim{} on earlier records or declarations in {} changed prose unit{} since {base}; {} changed Lean file{}{}",
         claims.len(),
         if claims.len() == 1 { "" } else { "s" },
         prose_units,
@@ -904,7 +999,7 @@ pub fn report(
             claim.backed_by.as_deref().unwrap_or_default()
         ));
     }
-    for claim in &unbacked {
+    let line = |prefix: &str, claim: &Claim| {
         let module = claim
             .target
             .module
@@ -915,15 +1010,34 @@ pub fn report(
             Some(id) => format!("the Solution of result {id} does not name it"),
             None => "no changed Lean file names it".to_owned(),
         };
-        lines.push(format!(
-            "scout: reuse: {}: \"{}\" claims reuse ({}) of {} {} ({}); {scope}{module}",
+        format!(
+            "{prefix}: reuse: {}: \"{}\" claims reuse ({}) of {} {} ({}); {scope}{module}",
             claim.location,
             claim.sentence,
             claim.verb,
             claim.target.kind,
             claim.reference,
             claim.target.lean
+        )
+    };
+    for claim in unbacked.iter().filter(|claim| !claim.blocking()) {
+        lines.push(format!(
+            "{} (advisory: a {} stands for a sense; cite the declaration the Lean uses, or reword)",
+            line("scout", claim),
+            claim.target.kind
         ));
+    }
+    for claim in &failing {
+        lines.push(line("fail", claim));
+    }
+    if !failing.is_empty() {
+        lines.push(format!(
+            "reuse-claims: FAILED: {} reuse claim{} in new or changed prose {} not backed by Lean.",
+            failing.len(),
+            if failing.len() == 1 { "" } else { "s" },
+            if failing.len() == 1 { "is" } else { "are" },
+        ));
+        lines.push(RESOLUTIONS.to_owned());
     }
     (value, lines.join("\n"))
 }
@@ -1006,6 +1120,7 @@ mod tests {
             declared: &declared,
             record: &resolver,
             subject: &subjects,
+            elsewhere: &[],
         };
         claims(prose, &evidence).0
     }
@@ -1183,21 +1298,126 @@ mod tests {
     }
 
     #[test]
-    fn report_prints_scout_lines_only_for_checkable_claims() {
-        let found = run(&[note("The result 28f1b4f2 is reused.")], &[]);
-        let (value, printed) = report(&found, 0, &BTreeMap::new(), 1, "B", "working tree");
-        assert_eq!(value["claims"][0]["status"], "unchecked");
-        assert!(!printed.contains("scout: reuse:"));
+    fn the_gate_fails_only_on_checkable_unbacked_result_and_declaration_claims() {
+        let none = BTreeMap::new();
         let lean = BTreeMap::from([("TruthCore/X.lean".to_owned(), String::new())]);
+        // No changed Lean: unchecked, never failing.
+        let found = run(&[note("The result 28f1b4f2 is reused.")], &[]);
+        let (value, printed) = report(&found, 0, &none, 1, "B", "working tree");
+        assert_eq!(value["claims"][0]["status"], "unchecked");
+        assert_eq!(value["ok"], true);
+        assert!(failing(&found, &none).is_empty());
+        assert!(!printed.contains("fail: reuse:"));
+        // A changed Lean file that does not name the result: the gate fails.
         let found = run(
             &[note("The result 28f1b4f2 is reused.")],
             &[("TruthCore/X.lean", "")],
         );
         let (value, printed) = report(&found, 0, &lean, 1, "B", "working tree");
         assert_eq!(value["unbacked"], 1);
-        assert!(printed.contains("scout: reuse: docs/notes/x.md:1:"));
+        assert_eq!(value["failing"], 1);
+        assert_eq!(value["ok"], false);
+        assert_eq!(failing(&found, &lean).len(), 1);
+        assert!(printed.contains(
+            "fail: reuse: docs/notes/x.md:1: \"The result 28f1b4f2 is reused.\" claims reuse (reused) of result 28f1b4f2 (TruthCore.Results.Causality.ImitabilityPlurality.identityAndRankingLaws); no changed Lean file names it or imports TruthCore.Results.Causality.ImitabilityPlurality.Solution"
+        ));
+        assert!(printed.contains(
+            "reuse-claims: FAILED: 1 reuse claim in new or changed prose is not backed by Lean."
+        ));
+        assert!(printed.ends_with(RESOLUTIONS));
+        // A named declaration fails too.
+        let found = run(
+            &[note("It builds on `RevisionUptake.Screening`.")],
+            &[("TruthCore/X.lean", "")],
+        );
+        assert_eq!(failing(&found, &lean).len(), 1);
+        // An earlier reuser is checked without changed Lean.
         let found = run(&[note("Result cccc0001 composes 28f1b4f2.")], &[]);
-        let (_, printed) = report(&found, 0, &BTreeMap::new(), 1, "B", "working tree");
+        let (_, printed) = report(&found, 0, &none, 1, "B", "working tree");
+        assert!(printed.contains("fail: reuse:"));
         assert!(printed.contains("the Solution of result cccc0001 does not name it"));
+        // A backed claim passes.
+        let found = run(
+            &[note("The result 697e2177 is reused.")],
+            &[("TruthCore/X.lean", SOLUTION)],
+        );
+        let solution = BTreeMap::from([("TruthCore/X.lean".to_owned(), SOLUTION.to_owned())]);
+        let (value, printed) = report(&found, 0, &solution, 1, "B", "working tree");
+        assert_eq!(value["ok"], true);
+        assert!(printed.contains("backed: docs/notes/x.md:1:"));
+        assert!(!printed.contains("FAILED"));
+    }
+
+    #[test]
+    fn an_unbacked_claim_on_a_definition_is_advisory() {
+        let resolve = |_: &str| {
+            Resolved::Target(Target {
+                kind: "definition".into(),
+                id: "75d4dd78-c070-4961-8130-6b0d248863c3".into(),
+                lean: "TruthCore.Causality.ImitabilityPlurality.Control.OneActApprehendsModes"
+                    .into(),
+                module: None,
+            })
+        };
+        let lean = BTreeMap::from([("TruthCore/X.lean".to_owned(), String::new())]);
+        let declared = declared();
+        let evidence = Evidence {
+            lean: &lean,
+            declared: &declared,
+            record: &resolve,
+            subject: &subjects,
+            elsewhere: &[],
+        };
+        let (found, _) = claims(
+            &[note("Reuses the role/realizer distinction 75d4dd78.")],
+            &evidence,
+        );
+        assert_eq!(found.len(), 1);
+        assert!(!found[0].blocking());
+        let (value, printed) = report(&found, 0, &lean, 1, "B", "working tree");
+        assert_eq!(value["unbacked"], 1);
+        assert_eq!(value["failing"], 0);
+        assert_eq!(value["ok"], true);
+        assert!(printed.contains("scout: reuse: docs/notes/x.md:1:"));
+        assert!(!printed.contains("fail: reuse:"));
+    }
+
+    #[test]
+    fn only_new_or_changed_sentences_can_fail() {
+        let lean = BTreeMap::from([("TruthCore/X.lean".to_owned(), String::new())]);
+        let declared = declared();
+        let check = |unit: Prose, elsewhere: &[String]| {
+            let evidence = Evidence {
+                lean: &lean,
+                declared: &declared,
+                record: &resolver,
+                subject: &subjects,
+                elsewhere,
+            };
+            let (found, _) = claims(&[unit], &evidence);
+            failing(&found, &lean).len()
+        };
+        let sentence = "The result 28f1b4f2 is reused.";
+        // New note: fails.
+        assert_eq!(check(note(sentence), &[]), 1);
+        // The same note had the sentence at the base (rewrapped): backlog.
+        let mut unchanged = note("Intro.\n\nThe result 28f1b4f2\nis reused.\n\nA new paragraph.\n");
+        unchanged.base = Some(format!("Intro.\n\n{sentence}\n"));
+        assert_eq!(check(unchanged, &[]), 0);
+        // The sentence is reworded: it is read again.
+        let mut reworded = note("The identity result 28f1b4f2 is reused.");
+        reworded.base = Some(sentence.into());
+        assert_eq!(check(reworded, &[]), 1);
+        // A new note that took the sentence from a note the diff deletes or
+        // changes (a rename or a move): backlog.
+        let moved = [prose_text(
+            "docs/notes/old.md",
+            &format!("Old.\n{sentence}\n"),
+        )];
+        assert_eq!(check(note(sentence), &moved), 0);
+        // A record field moved to another record.
+        let record = json!({"note": sentence}).to_string();
+        let moved = [prose_text("corpus/definitions/a.json", &record)];
+        assert_eq!(check(note(sentence), &moved), 0);
     }
 }

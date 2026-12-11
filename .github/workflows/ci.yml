@@ -356,19 +356,23 @@ jobs:
             echo '```'
             exit "$status"
           } 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
-      # Prose reuse claims (reuse audit 2026-12-10, docs/notes/reuse-audit-2026-12-10.md):
-      # a note or record that says it reuses, imports, composes or builds on an earlier
-      # result or declaration should be backed by the diff's Lean. Advisory: it prints
-      # unbacked claims as `scout: reuse:` lines and never fails the job.
-      - name: Report prose reuse claims
+      # Reuse claims (owner decision 2026-12-11, docs/systematic-corpus-loop.md#reuse-review):
+      # a sentence new or changed since the base that says it reuses, imports, composes or
+      # builds on an earlier result or named Lean declaration fails unless the diff's Lean
+      # backs it. Sentences the base already has never fail; claims on statements and
+      # definitions print as advisory `scout: reuse:` lines.
+      - name: Gate unbacked reuse claims in new or changed prose
         if: always() && github.event_name == 'pull_request'
         run: |
+          set -o pipefail
           {
-            echo "### Reuse claims (\`truth reuse-claims --base HEAD^1\`, advisory)"
+            echo "### Reuse-claims gate (\`truth reuse-claims --base HEAD^1\`)"
             echo '```text'
-            target/release/truth reuse-claims --base HEAD^1 2>&1 || true
+            status=0
+            target/release/truth reuse-claims --base HEAD^1 || status=$?
             echo '```'
-          } | tee -a "$GITHUB_STEP_SUMMARY"
+            exit "$status"
+          } 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
       # Attribution self-check (#989, owner decision 2026-11-05): on a PR, every new or
       # changed stating claim (or claim whose statement text or passage changed) must
       # record "The passage states X, which is the premise." CI checks the record
