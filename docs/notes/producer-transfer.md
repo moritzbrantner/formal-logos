@@ -257,23 +257,21 @@ and definitions directly. They add no further premises to the graph.
 **Overall assessment.** Explanatory descent gives the clearest positive
 case here for a necessary individual. If a contingent individual's
 existence is explained through another's, the question can be repeated
-for that individual. An endless sequence of contingent individuals would
-leave this method without an answer as to why any of them exists. That
-is a reason to consider a stopping requirement. The regress model in
-the ancestry test shows that local answers can coexist with the absence
-of such a stop. A demand for an answer about the entire sequence goes
-beyond checking each of those answers. The proof assumes well-foundedness
+for that individual. The regress model in the ancestry test supplies
+a local answer at each step. It gives no terminating answer. Requiring
+an explanation of the entire sequence would be a further demand, whose
+force depends on whether the sequence itself calls for explanation. The proof assumes well-foundedness
 and leaves its justification open.
 
 I give the weaker ancestry requirement priority for this inference. It
-admits explanations that fall short of production. The bare value
-account can instead explain realization by a rule or fact without an
-earlier concrete individual's existence. Its cost under the shared
-background is the specific gap `3a46fb5e`. A ranking by itself also
-leaves a choice among tied alternatives under the conditions in
-[the selection test](value-selection.md). This is a problem for any
-claim that the ranking alone explains a particular outcome, including
-a personal account making that claim. I would revise the comparison if
+admits explanations that fall short of production. In row 12 the bare value
+account assigns a law and a realization fact as reasons, leaving their
+adequacy open. The cost under the shared background is the specific
+gap `3a46fb5e`. In [the tied example](value-selection.md) the permissive
+law allows different selections. If the result must also be exclusive
+and invariant under exchange of the only two maximal candidates, no
+selection is possible. The same test applies to a personal account that
+claims the ranking alone settles the outcome. I would revise the comparison if
 a proposed law explained the particular outcome while meeting the same
 contingency test, or if there were independent support for the stronger
 producer requirement.
