@@ -9,7 +9,7 @@ label = "Intellect and will at the source with a contingent recipient"
 lean = "CapacityTest"
 definitions = ["c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "183b48d2-1753-583d-aef9-4199cff86231", "85f7f569-ab4d-514b-aa2c-cf75171ad105", "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8", "25e19d5a-5cdf-5916-a888-f6a0ce970f11", "15399dcf-49c1-5054-9e71-4a192dfa3453", "53b02c11-a28b-57c2-8d2e-7e013893db7e", "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4", "7c64b499-6dba-5e03-bdf3-5acea95d8836", "24693bb9-472f-440b-829d-1ebc3ac009b6", "f1457903-8e70-48ec-8263-c5d36a0e740d", "6eb6b132-923a-5f08-9022-feddaba929b9", "a919ce52-6c8b-5e0f-9aaa-5b570bded78b", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "47346214-8a38-5ec0-b6df-ed48024c4cfb", "dace8e73-8b5b-5378-8e62-17d534413168", "9969dfc2-1f2e-50be-b5e6-1f9cd402c7a6"]
 disambiguations = ["be54be36-3ce8-53f9-8168-50d1114e6c76", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "1aef8986-ed29-564f-9803-d812d2ff63e1", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "06fb4f51-ff5f-5c5e-b947-844f20de4174", "623ddbf6-9683-5361-bae4-e348a00ec680", "1da63c28-4572-5787-82a0-51425c0f4b6a", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "d363fdf2-9945-59b3-8efb-ff8614bfc475", "941efd70-d56f-53f9-b5f9-8acd36711a54", "1d765cae-eca9-558f-9542-8291df359058"]
-paraphrase = "Analyst control. Keep the producer inputs, path condition, concurrent causes including transfer to perfections and the structural premises at world false. The root has none of the three represented limitations. Vary intellectual capacity and will at the source while the recipient has both. Neither assignment is exactly actuality in one of the two respects. The premise 180f5ad2 on intellectual capacity holds exactly when the source has intellectual capacity. The will premise holds exactly when that capacity at the source implies will there. A necessary actual root with the structural properties, intellectual capacity and will exists exactly when the source has both."
+paraphrase = "Analyst control. Keep the producer inputs, path condition, concurrent causes including transfer to perfections and the structural premises at world false. The root has none of the three represented limitations. Vary intellect and will at the source while the recipient has both. Neither assignment is exactly actuality in one of the two respects. The premise 180f5ad2 on intellect holds exactly when the source has intellect. The will premise holds exactly when intellect at the source implies will there. A necessary actual root with the structural properties, intellect and will exists exactly when the source has both."
 
 [[argument]]
 id = "b87817dd-34df-47c6-bdd3-d6087c7c405a"
@@ -31,12 +31,12 @@ premises = []
 conclusion = "d55ec000-f0e7-4886-a7e8-c10c6408434e"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Check both predicates at the four roles and identify every actual root with the source"
-meaning = "Apply the structural inference to the concurrent model. Check the two bridges for each assignment of capacities to the source. Derive the endpoint when both hold. A different witness cannot give the endpoint in the other cases because the source grounds every other individual."
-description = "The assignment of will without intellectual capacity tests only the formal direction of the implication. It is not proposed as a reading of HAS_WILL_1. Both cognitive bridges remain open."
+meaning = "Apply the structural inference to the concurrent model. Check the two bridges for each assignment of intellect and will to the source. Derive the endpoint when both hold. A different witness cannot give the endpoint in the other cases because the source grounds every other individual."
+description = "The assignment of will without intellect tests only the formal direction of the implication. It is not proposed as a reading of HAS_WILL_1. Both cognitive bridges remain open."
 
 [[relation]]
 id = "c193b929-a19b-4e23-bd33-1a17ffff7d7b"
-label = "Capacity assignments test the structural route to intellect and will"
+label = "Assignments of intellect and will test the structural route"
 subject_kind = "argument"
 subject_id = "58850c8b-6318-40c7-86b2-5f059bb6ad95"
 predicate = "tests"

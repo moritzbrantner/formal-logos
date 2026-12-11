@@ -4,7 +4,7 @@
   "input_statement_ids": [],
   "output_statement_id": "d55ec000-f0e7-4886-a7e8-c10c6408434e",
   "rule": "Check both predicates at the four roles and identify every actual root with the source",
-  "meaning": "Apply the structural inference to the concurrent model. Check the two bridges for each assignment of capacities to the source. Derive the endpoint when both hold. A different witness cannot give the endpoint in the other cases because the source grounds every other individual.",
+  "meaning": "Apply the structural inference to the concurrent model. Check the two bridges for each assignment of intellect and will to the source. Derive the endpoint when both hold. A different witness cannot give the endpoint in the other cases because the source grounds every other individual.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }
