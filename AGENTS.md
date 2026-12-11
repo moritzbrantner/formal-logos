@@ -16,7 +16,7 @@ This repository advances substantial arguments through small verified research s
 | Worker clones; the Lean preview | [Worker startup](docs/worker-startup.md), [agent service](docs/agent-service.md) | Reference |
 | Axioms | [Axiom policy](docs/axiom-policy.md) | Reference |
 
-Each binding rule has one authoritative statement; elsewhere it is cited by link, and the linked text governs (#2335). The next section is the current research focus, which the owner revises; the rest is standing policy (Logic first for its named phase), with historical rationale in the [decision records](docs/decisions/) and Git history.
+Each binding rule has one authoritative statement; elsewhere it is cited by link, and the linked text governs (#2335). The next section is the current research focus, which the owner revises; the rest is standing policy, with historical rationale in the [decision records](docs/decisions/) and Git history.
 
 ## Current research focus (owner direction, 2026-11-17)
 
@@ -45,18 +45,18 @@ Develop coherent end-to-end support routes with fixed meanings, witnesses and as
 - **Shared frames for new work (owner decision, 2026-11-19, #1784).** New modules in a concept family take its shared frame (for causality `TruthCore.Causality.Frame.CausalityFrame`) instead of fresh parameters for its relations; senses stay distinct declarations. Each field is a stated primitive, sense-tagged (`senses[].lean_parameters`) where a sense record matches, with no assumed relation between fields; bridges stay explicit premises. Older modules get adapters gradually (`TruthCore.Causality.FrameAdapters`), not a rewrite. Tags are authored, never inferred from names; an untagged parameter is unknown.
 - **Prose keeps its evidence boundary:** fidelity review, provisional judgments, rejected readings and reasons, and what cannot yet be typed, naming the vocabulary, sources or bridges that block formalization. Never disguise a defeasible judgment as a verified proposition.
 
-## Logic first; attribution deferred (owner direction, 2026-11-05)
+## Logic first; attribution when selected (owner directions, 2026-11-05 and 2026-12-11)
 
-For the **Carneades.org** campaign and other assigned logic tasks, formalization and consequence come first; source acquisition and exegesis must not displace them. The loop governs selection between logic, interpretation and warrant questions.
+Formalization and consequence come first in all work; source acquisition and exegesis must not displace them. This is the standing default (owner decision, 2026-12-11), not a phase or a campaign rule. The full source path (invariants 1–3 and the source steps of the [atomic work item](docs/agent-operations.md#one-atomic-work-item)) applies to a claim attributed to a source, and only to such a claim. The loop governs selection between logic, interpretation and warrant questions.
 
 - Work from available summaries, transcripts, existing propositions and explicit reconstructions: formalize premises and conclusions, compose results, find incompatible bundles, build countermodels. Uncertain premises and readings are openly stipulated inputs, with variants as needed; neither attribution nor a defense of each premise is a prerequisite.
 - **Keep PDF downloads, transcript authentication, passage pinning, extraction portability and exact authorial intention off the critical path,** and build no source infrastructure to unblock a logic task. Defer attribution unless selected for a live source or warrant question in scope.
-- New formalizations need no source, passage or claim records: label them analyst formulations with attribution deferred, keep available titles/URLs/locators as navigation only, and preserve completed source findings in existing notes, candidates or attempts without further certification effort.
+- New formalizations need no source, passage or claim records: label them analyst formulations with attribution deferred (a statement or result named after an author stays so labelled, and is never presented as that author's argument, until its attribution is recorded), keep available titles/URLs/locators as navigation only, and preserve completed source findings in existing notes, candidates or attempts without further certification effort.
 - Source-integrity rules still govern deliberately published source claims; never bypass them or invent attribution. If a new attribution blocks a logic PR, defer it and its witness records and keep the checked logic.
 - Lean, binding, Comparator/NanoDa, frozen Challenges, exact premise reporting and countermodel boundaries stay; a conditional consequence establishes neither its premises nor the root.
 - Parallel workers own distinct argument clusters and files, preferably unrelated topics, in isolated clones, serializing shared heavy operations, without manufactured overlapping source tasks.
 
-This overrides source-first and source-coverage priorities elsewhere here and in existing issue briefs for the logic-first phase. Attribution returns when selected and supportable; it never blocks unrelated logic work.
+Source-first and source-coverage priorities in older issue briefs, notes and decision records are superseded by this section. Attribution is done when selected and supportable; it never blocks unrelated logic work.
 
 ## Source checks stay offline (owner direction, 2026-11-11)
 
@@ -237,7 +237,7 @@ Each source reading or argument follows the [atomic work item](docs/agent-operat
 Work runs in parallel lanes (#416); each owns directories and their corpus records:
 
 - **Lane A — Fourth Way and attributes:** `TruthCore/Latin/`, `TruthCore/Case/` (stages 1–2), `TruthCore/Results/Aquinas/`, `TruthCore/Results/Case/` (stages 1–2).
-- **Lane B — stage 3:** `TruthCore/History/`, `TruthCore/Greek/NewTestament/`, `TruthCore/Case/Catholicism/StageThree/`, `TruthCore/Results/Case/Catholicism/StageThree/`, `TruthCore/Results/Comparison/Resurrection/`, the module `TruthCore/Comparison/Resurrection.lean` (in lane C's `Comparison` area, so a new sibling module there is a cross-lane edit), New Testament and Church sources.
+- **Lane B — stage 3 (paused, owner decision 2026-12-11: the [current research focus](#current-research-focus-owner-direction-2026-11-17) defers its subject; ownership below is unchanged and no new lane B work starts until that phase is selected):** `TruthCore/History/`, `TruthCore/Greek/NewTestament/`, `TruthCore/Case/Catholicism/StageThree/`, `TruthCore/Results/Case/Catholicism/StageThree/`, `TruthCore/Results/Comparison/Resurrection/`, the module `TruthCore/Comparison/Resurrection.lean` (in lane C's `Comparison` area, so a new sibling module there is a cross-lane edit), New Testament and Church sources.
 - **Lane C — everything else, and the single writer of tooling:** CI, `AGENTS.md`, `scripts/`, the explorer and all other `TruthCore/` areas.
 
 Edit outside your lane only where needed (e.g. a shared definition or `DISAMB-MOTION`), minimally, listing every cross-lane file in the PR. Shared tables and import lists are generated, never hand-edited; merging `origin/main` before every push and regenerating them follow [generated shared files](docs/agent-operations.md#generated-shared-files).

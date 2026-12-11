@@ -9,8 +9,8 @@ Use the [systematic corpus loop](../../../docs/systematic-corpus-loop.md) as the
 
 Follow [Research continuation and stopping](../../../AGENTS.md#research-continuation-and-stopping-owner-direction-2026-11-10). A bounded assignment fixes question and ownership, not a token, time or depth budget. Continue relevant research across PR checkpoints. A surviving rival prompts investigation of its further commitments and subarguments. Report resolved or stalled branches with persisted evidence and precise obstacles; the master owns reassessment and allocation. Do not invent a result to avoid an honest dead-end report. Broader scope changes belong to the coordinator.
 
-For assigned logic tasks, including the Carneades.org campaign, apply **logic
-first, attribution deferred** (owner direction, 2026-11-05). The canonical loop
+Apply **logic first, attribution when selected** as the standing default
+([AGENTS.md](../../../AGENTS.md#logic-first-attribution-when-selected-owner-directions-2026-11-05-and-2026-12-11), which governs). The canonical loop
 selects between logic, interpretation and warrant questions. Work from available
 summaries, transcripts and explicit analyst propositions; source acquisition and exact author
 intentions must not block formalization. Use declared assumptions, interpretation

@@ -40,7 +40,7 @@ Before research, inspect the target's `/dossiers/<statement-uuid>#research-compa
 
 ## One atomic work item
 
-Perform this loop for each philosophically substantive reading or argument encountered inside the current candidate range. For an assigned logic task under [Logic first](../AGENTS.md#logic-first-attribution-deferred-owner-direction-2026-11-05), new formalizations need no new source, passage or claim records; label them as analyst formulations with attribution deferred.
+Perform this loop for each philosophically substantive reading or argument encountered inside the current candidate range. Under [Logic first](../AGENTS.md#logic-first-attribution-when-selected-owner-directions-2026-11-05-and-2026-12-11), a new formalization that is not attributed to a source needs no source, passage or claim records; label it an analyst formulation with attribution deferred.
 
 ### 1. Research from verified source evidence
 
