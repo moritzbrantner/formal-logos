@@ -118,8 +118,11 @@ both fail. This switches the alternative population without an empty world.
 
 My assessment on 2026-12-12 is that a reason to require location of all
 contingent individuals would have to explain why an unlocated concrete
-individual cannot be absent elsewhere. With excluded middle that is
-already the content of the restriction, by contraposition. Examples of
+individual present here cannot be absent at an accessible world. With
+excluded middle that is already the content of the restriction, by
+contraposition. Using full occupant N2 to supply it would contradict
+the path premise by `76c39b25`. The viable route takes the restriction
+directly or supports it on separate grounds. Examples of
 contingent occupants do not test it at the very individuals in question.
 The restricted claim allows a necessary unlocated individual, so it leaves
 room for the conclusion. It is an open assumption. A reason connecting
