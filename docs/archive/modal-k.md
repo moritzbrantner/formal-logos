@@ -1,5 +1,7 @@
 # K: collapse, sinks and branching
 
+> **Historical record.** This page describes finished or retired work and is kept as evidence. It gives no current instructions; start from the [docs map](../README.md).
+
 Issue #262 investigates the **stipulated mathematical semantics** of
 `ResearchFixture`; K supplies an arbitrary accessibility relation. Nothing here
 identifies a formal state with a genuine metaphysical possibility, establishes

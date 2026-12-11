@@ -1,5 +1,7 @@
 # Argument projection
 
+> **Historical record.** This page describes finished or retired work and is kept as evidence. It gives no current instructions; start from the [docs map](../README.md).
+
 The corpus model is not a DAG. The React Flow view is a derived projection of selected verified arguments.
 
 - Statements keep independent identity in the corpus.

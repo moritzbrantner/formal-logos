@@ -317,7 +317,7 @@ argument substituting one identity principle for another.
 
 The inference to “at most one simple ultimate ground” consequently needs
 additional content specifying what differentiates ultimate candidates and why
-that difference is impossible. Reuse [the q11 connection](q11-uniqueness-connection.md)
+that difference is impossible. Reuse [the q11 connection](notes/q11-uniqueness-connection.md)
 and `NecessarySimplePlurality` rather than creating another two-root model.
 The latter already jointly studies two represented simple necessary roots,
 with explicit limits on its respects, component predicate and PSR assignments.

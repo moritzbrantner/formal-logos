@@ -114,4 +114,4 @@ originating-cause premise. The latter requires a concrete beginning with a first
 moment and a giver there. A metaphysical counterexample needs a bridge from the
 describable case to an admissible history without that giver.
 
-[David Hume reading attempt](../corpus/attempts/138eabc0-b26e-4f8f-b80a-b984632a6d95.json).
+[David Hume reading attempt](../../corpus/attempts/138eabc0-b26e-4f8f-b80a-b984632a6d95.json).

@@ -578,7 +578,7 @@ burden identified in the existing assessment, not an invented contradiction
 or a demand for an endless prior proof. These new conditional adapters add
 no independent warrant to that population premise. They show what it would
 permit, and exactly which further witness/support commitments are needed.
-See [the Scott audit](../scott-necessary-existence-audit.md) and
+See [the Scott audit](scott-necessary-existence-audit.md) and
 [the intrinsic-existence possibility assessment](../kant-cosmological-inference.md).
 
 **Proposed overall judgment.** Quantification and an account of existential

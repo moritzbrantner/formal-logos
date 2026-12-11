@@ -64,7 +64,7 @@ discharges them.
 
 **Weakest sufficient foundation premise (repair, 2026-11-30).** The frozen
 result `0c25cf5b` assumes selected-cone well-foundedness
-[`1b1e3f09`](../../corpus/statements/1b1e3f09-f2e9-5949-9c3b-8f7fce26a403.json),
+[`1b1e3f09`](../../corpus/statements/selected-cone-well-founded.json),
 but its minimal descent uses only apprehending ground predecessors. The
 [weaker sibling batch](../../specs/apprehension-origin-accessible.toml) states
 that weaker premise as

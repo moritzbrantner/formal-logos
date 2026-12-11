@@ -2,7 +2,7 @@
 
 `truth-core` incrementally turns philosophical literature into explicit Lean 4 statements and machine-checked arguments.
 
-The MVP deliberately keeps source evidence, proposition identity, source interpretation, inference, and mechanical verification separate. A claim attributed to a source takes the whole path; in the current logic-first phase, an analyst formulation of a premise or argument skips the source steps (1, 2 and 4): attribution is deferred and it needs no source, passage or claim record ([Logic first](AGENTS.md#logic-first-attribution-deferred-owner-direction-2026-11-05)):
+The MVP deliberately keeps source evidence, proposition identity, source interpretation, inference, and mechanical verification separate. A claim attributed to a source takes the whole path; an analyst formulation of a premise or argument, which is the default for new work, skips the source steps (1, 2 and 4): attribution is deferred and it needs no source, passage or claim record ([Logic first](AGENTS.md#logic-first-attribution-when-selected)):
 
 1. for an attributed claim, register stable primary works and immutable passage witnesses;
 2. for an attributed claim, materialize and read the verified source text before formalization;
@@ -14,6 +14,8 @@ The MVP deliberately keeps source evidence, proposition identity, source interpr
 8. verify the statement/proof boundary with the repository's Rust Comparator.
 
 The public Palomar registry currently targets research mathematics. This repository therefore uses Palomar's mechanical architecture without pretending that its philosophical entries are public Palomar registrations.
+
+The repository is `formal-logos`; `truth-core` is its former name and survives in package and tool names. Agents and contributors start from [AGENTS.md](AGENTS.md) and the [docs map](docs/README.md).
 
 ## Read the current findings
 
@@ -33,7 +35,7 @@ The overarching goal remains a rigorous investigation of the case for Catholicis
 
 For each declared framework and semantic profile, reuse verified arguments to derive consequences; seek weaker sufficient assumption sets and other routes to the same target; identify inconsistent combinations; witness coherent alternatives with models; and preserve unresolved branches. Explore the effect of accepting, rejecting or changing a consequential low-level commitment. Formal models and Lean theorems certify only the encoded consequences, not that the framework accurately describes reality.
 
-Conditional derivations, minimized premise sets, countermodels and discriminating forks count as progress even when no assumption becomes established. Report those discoveries separately from root-frontier closure. The existing standards for sourcing attributed claims, preventing premise smuggling, checking proofs and claiming an established root conclusion remain unchanged. See [the agent research contract](AGENTS.md#conditional-framework-exploration-owner-direction-2026-10-31) and [configuration elimination](docs/configuration-elimination-loop.md).
+Conditional derivations, minimized premise sets, countermodels and discriminating forks count as progress even when no assumption becomes established. Report those discoveries separately from root-frontier closure. The existing standards for sourcing attributed claims, preventing premise smuggling, checking proofs and claiming an established root conclusion remain unchanged. See [the agent research contract](AGENTS.md#conditional-framework-exploration) and [configuration elimination](docs/configuration-elimination-loop.md).
 
 ## Corpus model
 

@@ -180,7 +180,7 @@ The record checker enforces inventory and review freshness; it does not prove
 that a reviewer interpreted a term correctly.
 
 The current handoff and next migration scope remain in
-[proposition-structure.md](../proposition-structure.md#current-handoff-bounded-corpus-migration).
+[proposition-structure.md](../proposition-structure.md).
 
 Browser acceptance: the production export passed the bounded-audit and existing
 structure browser tests, including desktop inspection, touch expansion and

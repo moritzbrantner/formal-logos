@@ -1,5 +1,7 @@
 # B: collapse propagation needs symmetry, not S5
 
+> **Historical record.** This page describes finished or retired work and is kept as evidence. It gives no current instructions; start from the [docs map](../README.md).
+
 These are stipulated mathematical experiments for #266, the B slice of the
 modal-system family in #248 under Hume campaign #247. `Frame`, `MC`, `Dia`,
 `Box`, domains and the finite evaluator are the shared #261 semantics. K's
