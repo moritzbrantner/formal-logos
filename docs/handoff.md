@@ -31,13 +31,26 @@ Land the open curation PRs; integrate lane 1 after its independent semantic chal
 
 ## Local investigations on 2026-12-11
 
-The working branch `research/foundation-comparison` carries lane 1 at `4d11610a9` on
-`ca2ae0d42` for independent challenge. Two questions can proceed independently.
+On `research/foundation-comparison`, based on `ca2ae0d42`, the local
+[challenge reports](notes/foundation-comparison-review.md) cover the following
+findings. This is a local checkpoint. The original X1 checkout is unchanged.
 
-- For #2145, does a fixed value ordering determine which population exists under
-  exclusive permissive realization? Test `8828e960` against `b19ffd92`, using
-  the same standard for any chooser restricted to that information.
-- For #2316, when does the exercise depend constitutively on the very existence
-  it supplies? Test `7ff89ef4` upstream of `0bdcf366` at the main baseline.
-  This concerns actual productive dependence and uses no value ordering.
-  Conversely the first question needs no ban on self-support.
+- The [producer argument](notes/abstract-value-foundation.md) reaches
+  `b19ffd92` from the six listed premises. Row 12 satisfies all except
+  the producer premise `9fbbce8d` while the conclusion fails. Its assigned
+  reason leaves the adequacy of the value explanation open.
+- [Selection by value](notes/value-selection.md) can require a necessary
+  concretum under the shared membership condition. Ranking symmetries
+  alone leave room for differing populations. Apply the same restriction
+  to a personal chooser relying only on those comparisons.
+- For #2316, [the contributor test](notes/contractive-borrowed-power-1378.md)
+  advances `e25ee66e` upstream of `7ff89ef4`. Losing a derivation after
+  removing an input does not by itself distinguish constitution from
+  enablement. This concerns actual productive dependence independently
+  of how value is ranked.
+
+The next joint test connects a necessary actual root to `8626f8a5` and
+the classical attribute package `da3facd6`. Test whether a necessary
+concrete individual with actual concrete support has some supporter whose
+existence helps explain its existence. Keep that bridge separate from
+the claim that a universal cause of esse also causes every perfection.
