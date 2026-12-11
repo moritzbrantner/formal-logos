@@ -1,0 +1,15 @@
+{
+  "id": "f2d93138-06db-4584-b8a4-4e9123e070d7",
+  "label": "Exclude independent stand-ins from underived existence with transfer of reasons (inference)",
+  "input_statement_ids": [
+    "4896e084-a966-41cb-8a5d-55fdd3c0135c",
+    "ae195465-fa18-4e47-9ab4-bdb91ca41bbb",
+    "ce0d4ffa-5dd0-491b-9de6-b5dee72c4121",
+    "91fec1d2-0c7b-4ce6-932e-e1fe63875d29"
+  ],
+  "output_statement_id": "65805e5a-818a-49a0-ae3c-eba95724500f",
+  "rule": "Apply law 7 to a reason transferred from the favouring of the selected bearer",
+  "meaning": "The restriction to one bearer identifies any bearer of a favouring with a. For an independent stand-in of a candidate that is no present input, take the distinct reason for the favouring and transfer it to existence at the same world. This contradicts inclusive underivedness.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

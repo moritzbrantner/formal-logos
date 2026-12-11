@@ -14,10 +14,5 @@
   ],
   "disambiguation_ids": [
     "623ddbf6-9683-5361-bae4-e348a00ec680"
-  ],
-  "connection_plan": {
-    "target_statement_id": "65805e5a-818a-49a0-ae3c-eba95724500f",
-    "missing_bridge": "From a root whose existence fact has no reason but itself to a root none of whose favourings has a stand-in independent of it for a candidate that is not a present input. The step needs a premise that an independent item which guides the root's favouring would be a reason for something about the root that the root's own existence does not explain, and a premise that carries inclusive underivedness from the root's existence fact to the facts about its favouring.",
-    "blocker": "No record states either premise. Inclusive underivedness as typed here concerns the existence fact only, and the own-favouring bridge concerns determinations of the root; lane C recorded the inclusive reading as unregistered (attempt 421caba9) and no result uses it."
-  }
+  ]
 }

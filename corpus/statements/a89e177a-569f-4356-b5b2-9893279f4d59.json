@@ -1,0 +1,41 @@
+{
+  "id": "a89e177a-569f-4356-b5b2-9893279f4d59",
+  "label": "REALIZATION_LAW_2 as a reason for existence or for favouring at a concrete root",
+  "paraphrase": "Analyst control. Two worlds each accessible from both, exclusive realization under REALIZATION_LAW_2 and existence through realization. The individual true belongs to each maximal candidate, exists necessarily, is the unique actual concrete root at false and is the only bearer of favouring. It has a good-general favouring. Favouring is irreflexive and realized on items for both assignments. Inner items satisfy the exclusion of independent stand-ins and realm items violate it. For each of four assignments of reasons, existence facts agree with existence everywhere, reasons are factive everywhere and well-founded at false. At false every contingent fact has a reason, some existence fact is contingent, and the conditions 769f6038 and 9fbbce8d of the producer argument hold. The favouring and existence facts of true agree in truth at each world. At false the only possible reason in the table for either is the permissive law, admitted for existence exactly when e is true and for favouring exactly when f is true. Inclusive underivedness holds exactly when e is false. Transfer holds exactly when f implies e. The independent item premise holds for inner items and holds for realm items exactly when f is true.",
+  "lean_declaration": "TruthCore.Explanation.ValueIndependence.Control.ValueIndependenceControls",
+  "definition_ids": [
+    "abd8cfa4-1887-47d5-86cc-e0f6092e4ded",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "fae7bbb8-931c-4a95-9f44-1d59921d1c83",
+    "b28d7e04-694b-442b-a42b-65f39190956f",
+    "c917dda9-f382-48fa-8cc1-a0b9e609c164",
+    "b71adcba-9430-4c3b-a87e-60471247d2dd",
+    "fcfb7a8b-1373-4437-89c3-b7893d850031",
+    "3f8a0007-dc0a-4d9f-af1b-1fd9d1d7a17a",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c",
+    "20cb08ea-64f1-4536-b8d4-6df9fb131052",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "071b24f0-ef72-4012-8c7d-ab3be3335961",
+    "da7e9520-18d1-4514-8490-186e7b29a56d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3",
+    "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"
+  ],
+  "disambiguation_ids": [
+    "4c3751a6-6b32-47f2-89c4-d094dabe5613",
+    "b6a61884-3383-40e7-8d54-7dfabd680e2f",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "1da63c28-4572-5787-82a0-51425c0f4b6a",
+    "8430c7dc-2972-4f47-87a9-ce4676533cdf"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.ValueIndependence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueIndependence.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.ValueIndependence.noIndependentStandInOfUnderived",
+    "TruthCore.Results.Explanation.ValueIndependence.atSelectedBearer",
+    "TruthCore.Results.Explanation.ValueIndependence.transferOfIdentity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

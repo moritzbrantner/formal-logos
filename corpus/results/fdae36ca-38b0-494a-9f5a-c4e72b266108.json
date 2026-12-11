@@ -1,0 +1,25 @@
+{
+  "id": "fdae36ca-38b0-494a-9f5a-c4e72b266108",
+  "label": "Vary the reasons and the location of items at the same necessary concrete root",
+  "argument_id": "ee2384a9-7281-4bbe-9830-7b6747e778a7",
+  "challenge_module": "TruthCore.Results.Explanation.ValueIndependence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueIndependence.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueIndependence.valueIndependenceControls",
+  "comparator_config": "results/fdae36ca-38b0-494a-9f5a-c4e72b266108/comparator.json",
+  "status": "solution-present",
+  "description": "A distinct law can explain the existence of the necessary member while its favouring has no reason and the member contains every stand-in. Conversely its existence can be underived while the same law explains its favouring and the stand-ins are independent. These are formal assignments of reasons. Explanatory adequacy remains open.",
+  "research_comparisons": [
+    {
+      "target_statement_id": "65805e5a-818a-49a0-ae3c-eba95724500f",
+      "rival_statement_id": "72b709be-c320-4a86-8279-78b4b2235890",
+      "sense_definition_id": "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+      "outcome": "model-witnessed",
+      "conditions": "Exclusive realization through two maximal populations sharing a necessary individual. Its existence has the permissive law as a reason and its favouring has no reason.",
+      "scope": "World false, actual concrete root true, with the same ranking for the value account and the actual scenario of the favouring.",
+      "coverage": "The inner and realm assignments and the four settings for admission of the law as a reason. No exhaustive account of possible items or explanations.",
+      "exclusivity": "The assigned items are internal in one interpretation and independent in the other. The laws of realization alone leave both interpretations open.",
+      "witness": "In arena true false with inner items the sole favouring bearer satisfies the exclusion of independent stand-ins. With realm items the exclusion fails on the same arena.",
+      "next_step": "Does the reason why that individual has its ranking also explain why the individual exists?"
+    }
+  ]
+}

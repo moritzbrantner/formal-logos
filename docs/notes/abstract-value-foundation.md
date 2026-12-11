@@ -62,8 +62,8 @@ four finite controls.
   gives its existence at every world, hence `NecessaryConcreteAt` and
   incompatibility with the bare form. Whether it has a reason remains open.
   Law 7 defeats inclusive underivedness (`4896e084`) given a distinct
-  explanatory fact on the same bearer. The proposed bridge to `65805e5a`
-  still needs an argument from underived existence to independence in favouring.
+  explanatory fact on the same bearer. The [test of `65805e5a`](#what-would-exclude-independent-items)
+  makes the additional premises explicit.
 - **Tokens.** Under the same permissive law and existence through realization,
   law 5 satisfies the formula of `608a262d` in `valueModel` and violates
   the exclusion `6c6191dc` wherever a contingent individual exists. The
@@ -166,7 +166,8 @@ Both are interpretations of the same row, which lacks any predicate for choice.
 - `docs/reviews/pr-2421.md` flagged the "formally or eminently" gloss of `4ccb319f`.
   No result here uses `4ccb319f`; it is cited as a neighbour of N2 and of `82eeeb3c`.
 - Lane C attempt `421caba9` recorded the inclusive reading of "underived" as
-  unregistered; `4896e084` registers it as an open statement with a connection plan.
+  unregistered. `4896e084` registers it as an open statement. Result
+  `1d4a98cf` now connects it to `65805e5a`.
 
 ## Approaches rejected
 
@@ -181,10 +182,121 @@ Both are interpretations of the same row, which lacks any predicate for choice.
 - Test a reason for requiring productive realization that applies independently
   to both the source's act and X1's realization. A bridge from a contingent
   reason to a cause of esse would still need the existence-reason clause of N2.
-- A distinct explanatory law fact for a necessary member would permit the
-  law 7 test. Investigate whether such an explanation bears on `65805e5a`.
 - A comparison of choice and impersonal production requires evidence of choice
   beyond the existence-reason relation.
 - Deletion of coherence, factivity, well-foundedness or the contingent
   existence premise remains untested here. Attribution and truthmaking
   for the ranking (#555) remain open.
+
+## Can a law explain the bearer without guiding its favouring?
+
+Analyst comparison, 2026-12-12. [Attempt 5e007fdc](../../corpus/attempts/5e007fdc-b7b9-4a7d-ad49-dc5e7e3702e6.json).
+The [Lean results](../../TruthCore/Results/Explanation/ValueIndependence/Solution.lean)
+separate reasons for two facts from the location of items. A bearer uses a
+stand-in for a candidate when that item is what figures in its favouring of
+the candidate. An independent item is one the bearer neither contains
+(CONTAINED_IN_1) nor produces. `65805e5a` excludes every such stand-in for
+a candidate that is no present input. It says nothing about reasons for
+the favouring.
+
+### One bearer and two populations
+
+In `fdae36ca` the candidate c includes a source and a companion. The
+candidate d includes the source alone. They tie above z and omission
+on the actual comparison of `better`. World false realizes c, world true
+realizes d. Both worlds are accessible. `valueNecessitated` gives the
+source's necessity from common membership, REALIZATION_LAW_2 and existence
+through realization. The source is also the unique actual concrete root
+at false by the assigned grounding relation. Both individuals count as
+concrete by stipulation.
+
+The same source favours according to `better`. Variation scenarios used to
+test that profile are distinct from the worlds in which the populations
+are realized. As in the inner and realm rows of `axiarchicControls`, the
+favouring is irreflexive, realized on items and sensitive to value with
+end content fixed (BECAUSE_OF_GOODNESS_2). No candidate is a present
+input. With inner items `65805e5a` holds. With realm items it fails.
+Neither assignment changes which facts explain which.
+
+The law fact holds exactly under REALIZATION_LAW_2. The favouring fact
+holds exactly when the source has this profile. Both agree in truth with
+the existence fact of the source at every world. Vary admission of the
+law as a reason at false. For these two targets it is the only candidate
+reason admitted anywhere in the table.
+
+| Law explains | Existence underived (`4896e084`) | Transfer (`91fec1d2`) | Independent item premise (`ce0d4ffa`) with realm items |
+| --- | --- | --- | --- |
+| Neither fact | yes | yes | no |
+| Existence alone | no | yes | no |
+| Favouring alone | yes | no | yes |
+| Both | no | yes | yes |
+
+At false in every row the existence of the source explains the exercise
+(realization of c), which explains the companion's existence. The conditions on reasons
+in the producer argument survive, including N1 and N2. Each contingent fact
+at false has a reason. The model extends the pattern of row 9 with the
+value law and a separate fact for the favouring. It does not derive the
+explanatory force of the law. This addresses [the earlier challenge,
+finding 7](foundation-comparison-review.md#p1-findings) about using law 4
+as if it supplied a reason.
+
+### What would exclude independent items?
+
+Result `1d4a98cf` applies law 7. Suppose the selected individual is
+inclusively underived (`4896e084`). Two open assumptions then exclude
+independent stand-ins for candidates that are no present input to its
+favouring.
+
+- `ce0d4ffa` requires some reason for the favouring distinct from the
+  bearer's existence whenever a candidate that is no present input has
+  an independent stand-in. The item need not be that reason. The supplied
+  fact map identifies the fact that the bearer has the profile. Fidelity
+  of that assignment is open in applications.
+- `91fec1d2` transfers any such reason for a favouring of the selected
+  individual to its existence. This would contradict underivedness.
+  `transferOfIdentity` shows that identity of the two facts suffices for
+  transfer. Agreement in truth at every world still permits the third row.
+
+The companion `atSelectedBearer` limits the conclusion to that individual.
+The full `65805e5a` ranges over every favouring bearer. For that step
+`ae195465` restricts every bearer with a favouring to the selected one.
+Uniqueness of a concrete root concerns grounds, leaving this scope premise
+open. With realm items, rows one, three and four each drop just one of
+the independent item premise, transfer and underivedness respectively.
+With inner items the independent item premise holds vacuously in every
+row. The first row then satisfies the entire bundle.
+
+### Provisional assessment
+
+I give the value account its strongest reading for existence. If the
+law settles that some maximal population is realized, common membership
+settles the source's presence even when the choice between c and d is
+unexplained. This gives a specific rationale for admitting a reason for
+existence against that background. Yet the same law can leave the source's
+ranking primitive. In particular it only constrains realization given the
+ranking. Citing it to explain why the source favours in line with that
+ranking leaves the correspondence unexplained. An external standard could
+supply the terms of a comparison while an intrinsic capacity supplies
+the ordering. That rival owes an account of why the capacity tracks
+value across the relevant variations. A personal source that consults
+an independent standard faces the same question.
+
+I would accept transfer given a single fact of existence and favouring.
+Identifying the bearer of both does less. A rule requiring a particular
+judge on every eligible panel can settle that judge's membership while
+the judge's training explains the ranking of submissions. The example
+illustrates different explanatory roles. It gives no evidence that a
+necessary source has acquired dispositions. At that source the issue is
+whether a particular ranking belongs to what makes this very individual
+exist. Likewise, an external standard genuinely settling a comparison
+motivates `ce0d4ffa`, but location alone gives little reason to accept it
+for every candidate, even one outside all favoured pairs.
+
+I therefore leave the location of the items open even if the law
+explains existence. To revise this
+assessment, show that the alleged external item helps settle the actual
+profile and that what explains this determination also explains existence.
+Alternatively justify identity of the facts independently of their shared
+truth pattern. Even successful exclusion would leave the
+[recognition question](../reviews/pr-2175.md) open. Contained items could
+be powers. The result gives no preference for awareness over that account.

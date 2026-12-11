@@ -1,0 +1,31 @@
+{
+  "id": "5e007fdc-b7b9-4a7d-ad49-dc5e7e3702e6",
+  "label": "Reasons for existence and for favouring at the same necessary concrete root",
+  "statement_ids": [
+    "65805e5a-818a-49a0-ae3c-eba95724500f",
+    "4896e084-a966-41cb-8a5d-55fdd3c0135c",
+    "ae195465-fa18-4e47-9ab4-bdb91ca41bbb",
+    "ce0d4ffa-5dd0-491b-9de6-b5dee72c4121",
+    "91fec1d2-0c7b-4ce6-932e-e1fe63875d29",
+    "a89e177a-569f-4356-b5b2-9893279f4d59"
+  ],
+  "date": "2026-12-12",
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "Analyst comparison, attribution deferred. See docs/notes/abstract-value-foundation.md#one-bearer-and-two-populations. The permissive law may explain why the necessary individual exists while its favouring has no admitted reason and all stand-ins are contained. With independent items the law may explain the favouring alone. The existence and favouring facts agree in truth at both worlds, so agreement fails to supply transfer. Law 7 excludes independent stand-ins at the underived individual if an independent item for an absent input requires a distinct reason for the favouring and those reasons transfer to existence. Reaching every bearer additionally assumes that only the selected individual has favourings. The omission search could not handle the existence fact map in the arena. The Lean model checks omissions of transfer, underivedness and the independent item premise.",
+  "blocker": "The ranking constrains eligibility but gives no account of why a bearer has a matching favouring. Reopen with evidence for a distinct reason for this profile and for its transfer to existence, or for identity of the two facts. Recognition of contained items remains open.",
+  "evidence": [
+    "1d4a98cf-c163-41e3-8a9d-ca6b41229636",
+    "fdae36ca-38b0-494a-9f5a-c4e72b266108",
+    "af35091a-38ff-416d-8501-5f1c861bde05",
+    "1895c9f3-8099-4117-aa9e-c1c7fd4b7f87"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

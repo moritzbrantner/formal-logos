@@ -1,0 +1,35 @@
+{
+  "id": "62664997-aa67-4d0b-98b1-c34b57a7cd3c",
+  "label": "Exclude independent stand-ins from underived existence with transfer of reasons",
+  "premise_statement_ids": [
+    "4896e084-a966-41cb-8a5d-55fdd3c0135c",
+    "ae195465-fa18-4e47-9ab4-bdb91ca41bbb",
+    "ce0d4ffa-5dd0-491b-9de6-b5dee72c4121",
+    "91fec1d2-0c7b-4ce6-932e-e1fe63875d29"
+  ],
+  "conclusion_statement_id": "65805e5a-818a-49a0-ae3c-eba95724500f",
+  "inference_ids": [
+    "f2d93138-06db-4584-b8a4-4e9123e070d7"
+  ],
+  "meaning": "The restriction to one bearer identifies any bearer of a favouring with a. For an independent stand-in of a candidate that is no present input, take the distinct reason for the favouring and transfer it to existence at the same world. This contradicts inclusive underivedness.",
+  "definition_ids": [
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "3f8a0007-dc0a-4d9f-af1b-1fd9d1d7a17a",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "abd8cfa4-1887-47d5-86cc-e0f6092e4ded",
+    "b28d7e04-694b-442b-a42b-65f39190956f",
+    "b71adcba-9430-4c3b-a87e-60471247d2dd",
+    "c917dda9-f382-48fa-8cc1-a0b9e609c164",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "fae7bbb8-931c-4a95-9f44-1d59921d1c83",
+    "fcfb7a8b-1373-4437-89c3-b7893d850031"
+  ],
+  "disambiguation_ids": [
+    "4c3751a6-6b32-47f2-89c4-d094dabe5613",
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

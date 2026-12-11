@@ -1,0 +1,10 @@
+{
+  "id": "ae195465-fa18-4e47-9ab4-bdb91ca41bbb",
+  "label": "Every bearer of a favouring in the supplied domain is the selected individual",
+  "paraphrase": "OPEN restriction to one bearer. Every individual with any favouring profile is the selected individual a. This permits several favourings or none. It is suitable for a comparison restricted to one source.",
+  "lean_declaration": "TruthCore.Explanation.ValueIndependence.SoleFavouringBearer",
+  "definition_ids": [
+    "abd8cfa4-1887-47d5-86cc-e0f6092e4ded",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845"
+  ]
+}
