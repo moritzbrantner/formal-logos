@@ -1,6 +1,6 @@
 # Current handoff
 
-Updated 2026-12-11. It includes local work relative to `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
+Updated 2026-12-12. It includes local work relative to `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
 
 This file is the one current handoff ([AGENTS.md](../AGENTS.md#concise-reporting-and-persistence)). The coordinator alone edits it: in the PR that changes the state it describes, or in a short PR of its own at the end of a session. Workers return a delta to the coordinator and do not edit it. It links to the evidence and does not copy it. For the state of one statement, run `truth synthesis`, `truth brief` and `truth reviews`; this file does not track statements. A worker's target comes from the coordinator's brief. Work on a statement outside the programs below is in scope when the brief assigns it or when it is chosen under [Selecting work](../AGENTS.md#selecting-work-and-source-ingestion).
 

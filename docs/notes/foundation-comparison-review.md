@@ -1351,3 +1351,121 @@ results and bounded provisional assessment at b81888eec.
 The wording in 53586066 and 79370cd8 now uses “in the regress”.
 The reference is still specific to the natural-number model. The change
 preserves the reviewed reading, and I accept this revision.
+
+---
+pr: pending
+title: Explanatory ancestry, transfer of perfections and two rivals concerning actual roots
+kind: full
+reviewed: 5ca01da4c challenge against 71f45ea31, baf1ec499 assessment and label recheck
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT conditional synthesis at baf1ec499
+repairs: Rechecked the local reasons, realization and symmetric selection qualifications and the shortened ancestry label.
+records: 445bc3a1, 0f8c23b9, 11669f5d
+---
+
+## Independent challenge of the final synthesis
+
+I reviewed the three new applications in ProducerTransfer/Applications,
+the two import additions and the closing comparison in the producer-transfer
+note. I examined the definitions, premises, applications and witnesses
+directly. The earlier classical attribute application and the component
+investigations retain their separate reviews. I did not repeat builds or
+kernel, binding or corpus checks. The synthesis adds worked Lean applications
+of registered arguments and definitions. It does not claim separate
+Comparator certification for each application or independently establish
+any metaphysical premise.
+
+### Carrier and dependence
+
+The application godExistsViaAncestry uses ExistenceAncestry.actualRoot
+(result 5797c524), PerfectionReturn.transfer (b79fcf0f) and
+ProducerRoot.godExists (bf674f5f). Its first step uses coherence, global
+factivity, well-foundedness of reasons at the selected world, a contingent
+existence fact, ancestry a96fb7a4 and the correspondence 2aa97789.
+The latter requires an explanatory path from the existence of some actual
+concrete supporter of a supported necessary actual concretum. It does not
+identify every supporter with an explanatory ancestor. Agreement of facts
+and individuals across worlds and the supplied concreteness predicate are
+substantive inputs. Ancestry permits an indirect path whose starting fact
+is contingent or about a concretum. Result 64b4d442 derives this from
+the joint producer premises with factivity. The two rooted assignments
+in b6632b24 show why recovering production or necessitation from the
+weaker condition alone would fail. No individual producer premise has
+thereby been shown false.
+
+The same carrier of individuals, act, comparison, CAUSE_2 relation and
+esse respect pass to both later steps. CartesianAdequacy.gradesOf sets
+a unit history and empty priority field. UniversalSourcePreexistence
+and NoReturn use neither of those fields. They concern a universal
+source of esse, a distinct recipient whose esse it gives and a perfection
+the recipient has. The selected world's support and separate priority
+relation remain those of the naming argument. The transfer proof uses
+actuality implying being and the maximum principles at all respects.
+This matters because 3fcbe642 exhibits failures when the grade or
+genus premise is retained only at esse. The implication from transfer
+back to no return, 3929651c, would require more-such and asymmetry.
+It contributes no new evidence for the forward implication.
+
+The naming step uses the two grade laws at esse, existence to act, the
+two links to actual concrete support, excluded middle, actuality to
+being, transfer, first-being exclusion from component status and the
+full naming premise. It reaches 8626f8a5 in the supplied predicate.
+The proof consumes the selected root's actual roothood. It does not
+deduce the truth of the naming rule, an act of choice, all nine attributes
+or the Catholicism root from this predicate. Only the descent component
+was weakened. The combined application imposes stronger grade requirements
+than the direct route. The two routes share several commitments, as the
+note acknowledges.
+
+### Rival tests and omitted commitments
+
+For rootExclusions, 93a5b216 quantifies over every actual concretum of
+the same world and grounding relation. Instantiating that universal
+with the root in d516423a contradicts its absence of an actual concrete
+ground. Actual roothood suffices for this step. Nothing forces all
+other grounding chains to terminate. The second implication needs the
+uniqueness among actual roots in 91b085c4. Its equality identifies the
+individual in ee1fc469 with the necessary one, whose presence at the
+very world witnessing absence contradicts that absence. The proof
+does not identify every necessary individual with the root. Result
+8e80f525 gives one sufficient route to the required uniqueness.
+
+In contingentRootAlongsideNecessary, rooted has two concrete individuals,
+universal accessibility and empty grounding. Both exist at false. Only
+the individual true exists at true. In the direct variant the existence
+of true is a reason for the existence of false. With no grounds, the
+path requirement for supported individuals is vacuous. This is exactly
+a model of both kinds of actual root under the stated descent premises.
+It would fail if each such explanatory link had to supply an actual
+concrete ground or if the additional uniqueness premises all held.
+The note gives the empty grounding and the relevant restoration by
+uniqueness. This is a structural test, with no inference against every
+naturalistic, infinitist or impersonal explanation. I read the final
+impersonal case as the variation of intellect and will in ffa661c7.
+The two represented respects in that comparison omit cognition as a
+respect, so this survival does not answer the stronger question about
+a source that must preserve intellectual content.
+
+### Findings and recheck
+
+At 5ca01da4c I requested three scope repairs in the assessment. The
+successor chain in b6632b24 gives a local reason at every step despite
+the lack of a terminating reason. The law and realization in row 12
+of af35091a are assigned reasons whose adequacy is still in question.
+The symmetric ranking in bc9351ac admits different selections under
+permissive realization but cannot meet exclusivity and outcome invariance
+together. The changing and fixed selections under the different isolated
+ranking cannot be used to evade the obstruction on the symmetric one.
+
+I rechecked all three at baf1ec499. The revision distinguishes an answer
+for each individual from a further demand for the entire sequence,
+retains the open interpretation of row 12 and separates the two sets of
+selection requirements for either kind of chooser. The revised label
+of 445bc3a1, 0f8c23b9 and 11669f5d leaves the conclusion 3a46fb5e
+unchanged. Its restriction concerns only existence facts among earlier
+reasons, possibly none. Coherence, factivity and well-foundedness remain
+explicit. I accept the provisional preference for testing the weaker
+descent requirement, given its broader application and the evidence
+that would change the assessment. The regress example supplies no
+warrant for requiring termination by itself. No consequential finding
+remains for this synthesis at the stated conditional scope.
