@@ -389,7 +389,7 @@ to these typed premises is not built. This supersedes the near-transcription
 `ReaperAssembly`.
 
 Each objection or non-generalization claim in the Reaper records, checked
-against the [Substantive Objection Standard](../AGENTS.md#substantive-objection-standard-owner-direction-2026-11-12):
+against the [Substantive Objection Standard](../AGENTS.md#substantive-objection-standard):
 
 | Claim | Where | Verdict |
 |---|---|---|

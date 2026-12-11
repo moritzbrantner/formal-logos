@@ -342,7 +342,7 @@ The `truth check` summary states the mode.
 The gate above is the "no new debt" half: new or changed prose passes in
 full, the allowlist only shrinks, and no finding is silenced by an
 allowlist entry, a sense link that does not match the use, or a weakened
-config ([AGENTS.md](../AGENTS.md#no-new-debt-scouts-rule-owner-direction-2026-12-09)).
+config ([AGENTS.md](../AGENTS.md#no-new-debt-scouts-rule)).
 The other half refines the backlog bit by bit:
 
 - **The scout report.** For every record with a scanned prose field new,

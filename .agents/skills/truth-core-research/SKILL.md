@@ -7,10 +7,10 @@ Paths below are relative to the repository root. Work from the coordinator's tar
 
 Use the [systematic corpus loop](../../../docs/systematic-corpus-loop.md) as the canonical research method. Follow its [worker ownership and integration contract](../../../docs/systematic-corpus-loop.md#worker-ownership-and-integration) for scoped policy/setup context, repairs, review order and validation reuse. Retain ownership through semantic and CI repairs to this slice; the coordinator owns synthesis, integration and waiting. This skill supplies the worker entry point, not another execution loop.
 
-Follow [Research continuation and stopping](../../../AGENTS.md#research-continuation-and-stopping-owner-direction-2026-11-10). A bounded assignment fixes question and ownership, not a token, time or depth budget. Continue relevant research across PR checkpoints. A surviving rival prompts investigation of its further commitments and subarguments. Report resolved or stalled branches with persisted evidence and precise obstacles; the master owns reassessment and allocation. Do not invent a result to avoid an honest dead-end report. Broader scope changes belong to the coordinator.
+Follow [Research continuation and stopping](../../../AGENTS.md#research-continuation-and-stopping). A bounded assignment fixes question and ownership, not a token, time or depth budget. Continue relevant research across PR checkpoints. A surviving rival prompts investigation of its further commitments and subarguments. Report resolved or stalled branches with persisted evidence and precise obstacles; the master owns reassessment and allocation. Do not invent a result to avoid an honest dead-end report. Broader scope changes belong to the coordinator.
 
 Apply **logic first, attribution when selected** as the standing default
-([AGENTS.md](../../../AGENTS.md#logic-first-attribution-when-selected-owner-directions-2026-11-05-and-2026-12-11), which governs). The canonical loop
+([AGENTS.md](../../../AGENTS.md#logic-first-attribution-when-selected), which governs). The canonical loop
 selects between logic, interpretation and warrant questions. Work from available
 summaries, transcripts and explicit analyst propositions; source acquisition and exact author
 intentions must not block formalization. Use declared assumptions, interpretation
