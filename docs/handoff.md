@@ -27,7 +27,12 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-Complete the two checks below on the route from contingency to the divine attributes. Keep the separately scoped curation work independent.
+The [current comparison](notes/producer-transfer.md#which-alternatives-does-the-combined-proof-exclude)
+is conditional. The most useful further test is whether a realization
+rule can explain this outcome when the same ranking permits others, under
+the same requirement for an explanation of a personal choice. An earlier
+individual's existence need not settle the outcome either. Keep #2145
+lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -59,10 +64,32 @@ findings. This is a local checkpoint. The original X1 checkout is unchanged.
   in one stipulated interpretation. In the other, a necessary actual
   root remains while no individual causes every perfection of the others.
 
-Two follow-up questions use the same definitions at `ef3e21c0a`.
-The first tests whether excluding returns of causal influence to a source
-across respects can support transfer `b26c10a0` on the way to `8626f8a5`.
-The second asks whether the initial producer premise can be restricted
-to the reasons that settle contingent existence on the way to `b19ffd92`
-and `d516423a`. The latter concerns explanatory descent and needs no
-ranking of perfections. The former needs no descent among reasons.
+### Joint conclusion
+
+The [weaker ancestry premise](notes/existence-ancestry.md) can replace
+necessitation, the producer premise and concreteness of causes in the
+descent to `b19ffd92`. It allows a chain with no necessary individual
+when well-foundedness is dropped. It reaches `d516423a` with `2aa97789`.
+Bare X1 implies the [gap](notes/existence-ancestry.md#what-bare-x1-must-do)
+under coherence, factivity and well-foundedness. The gap conflicts with
+ancestry under coherence. It is an alternative, without a verdict about
+which explanations are adequate.
+
+[Excluding causal returns](notes/perfection-return.md) can supply
+transfer `b26c10a0` with preexistence at a universal source and the
+stronger rules for grading and causation in every respect. The converse
+`3929651c` is a comparison only. One independent conditional entry via
+`48574af3` requires the bridge to efficient causes and a prohibition on
+mutual efficient causation even across respects. The tier and unbounded
+models explain the stakes of the stronger grade rules.
+
+[The applications](../TruthCore/Results/Explanation/ProducerTransfer/Applications.lean)
+combine the arguments in Lean. Bottomless grounding is excluded already
+at `d516423a`. A contingent root can coexist with that witness until
+uniqueness is supplied. The [capacity comparison](notes/producer-transfer.md#keeping-the-causal-assignments-fixed)
+tests `beede613` on the same causal table. The existence of a recipient
+with intellect and will leaves both attributes of the source undecided
+without further bridges. The [classical application](notes/producer-transfer.md#one-application-through-the-full-attribute-package)
+retains one witness for `da3facd6` without requiring absence of support
+in all worlds. The naming and cognitive premises remain open. No result
+establishes the case root.

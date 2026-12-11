@@ -887,3 +887,467 @@ now distinguishes that assignment from what ordinary teaching supports.
 Strict descent in each respect permits those two edges. A rule prohibiting
 such returns would exclude the displayed table. The note leaves its wider
 consequences and warrant open. Both clarifications are resolved.
+
+---
+pr: pending
+title: Three limitations and the two cognitive bridges on the producer route
+kind: full
+reviewed: 02f54c69d challenge against 061d37f91, 76e80a6f1 link and analogy recheck, 184ce0589 wording delta
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT conditional conclusions at 184ce0589
+repairs: Rechecked the links and scope of the analogy at 76e80a6f1 and the cognitive terminology at 184ce0589.
+records: b87817dd, 58850c8b, 36d173c9, 5571ed0e, 646af0ef, c193b929, 5be01722, ffa661c7, d55ec000
+---
+
+# Independent semantic challenge of the structural and cognitive applications
+
+This review covers ProducerCapacities, the initial
+`classicalOfProducerInputs` application in ProducerTransfer/Applications,
+the corresponding imports, challenges, solutions, records, spec and
+producer-transfer note delta at 02f54c69d. It excludes later applications
+of the ancestry and causal return arguments. I inspected the source and
+the records directly. I used the coordinator's already available binding,
+axiom and verifier outputs. I performed no builds. No new historical
+attribution is at issue.
+
+## From roothood to the three exclusions
+
+The five premises of b87817dd and 646af0ef match the challenge for
+5be01722. The existential d516423a supplies an actual concrete root at w
+which exists at every world accessible from w. Roothood in this reading
+precludes actual concrete support from any y, including the root itself.
+Necessity says nothing about a ground at a different world.
+
+If this root were composite, ca07cae9 would give a distinct cause of
+its esse. Under cb1cdea9 this would be an actual concrete ground of the
+root, contradicting roothood. The weaker b17a8954 requires actuality and
+concreteness on the cause side as inputs. Neither follows from a
+distinct cause in the composition rule alone. The stronger premise has a
+specific job here. No claim of global minimality follows.
+
+The second half of d7741cdc takes distinct represented esse and essence
+to composition. This suffices to exclude inequality. The first half
+also excludes a matter-form composite given noncomposition. Finally,
+86efed1a sends any distinct simple predecessor to an actual concrete
+ground. These are precisely the three disjuncts of
+`RootMultiplication.HasLimitingPrinciple` under negation in 6c37be2d.
+The proof carries the original witness, with the existential closing over
+it again. It does not derive unlimitedness in every sense, establish
+identity by eliminating double negation, or infer unique roothood. No
+excluded middle is hidden in this structural inference. The upstream
+producer proof uses classical logic separately.
+
+The closest existing proof is the local reasoning in fa9d868b. That
+theorem starts with a perfect root and goes on to a different endpoint.
+Result 98852977, argument ec3f725b, reaches 6c37be2d with a different
+route through priority of components. In the concurrent example
+`component .supporter .producer` holds while the corresponding priority
+fails. Both directions of comparison matter. The new proof does assume
+a distinct cause of esse for a composite. It cannot be credited as
+dropping the priority premise for free or as proving that such a cause
+unites the parts.
+
+## Testing the cognitive bridges at a single root
+
+The earlier 1e197d14 and c9a9a1fe keep a fixed cognitive assignment and
+have an all-present population. Result b6870c22 gives a contingent
+recipient on the same four roles. The new control takes actual roothood,
+producer inputs, the concurrent causal table and transfer from the latter.
+It takes composition, composition kinds and component exclusion from
+the former controls where the relevant predicates have not changed.
+The premise relating priority to actual support is checked on the new
+scene. Every role is concrete by stipulation. The recipient exists at
+false and is absent at true. No world-indexed change of intellect or will
+is inferred. The assignments are different interpretations of the same
+roles, not states of a person in time. No naming premise is applied to
+those assignments.
+
+The two Boolean slots of `capacity` independently vary intellect and
+will at the source. They preserve both at the recipient and neither at
+the other two roles. With both slots true they recover the extensions
+of the old predicates. The unrelated `RootPerfectionIntellect` control
+called `capacity` tests wisdom and self-apprehension on a different
+profile. It cannot substitute for these two role assignments.
+
+Only the source and recipient satisfy the antecedent of 180f5ad2. The
+supporter is a component and the producer is a matter-form composite.
+Thus that law holds exactly with intellect at the source. The implication
+090be689 holds at the recipient and has a false antecedent at the two
+other roles. Its remaining test is precisely intellect implying will
+at the source. In the row lacking both, the latter implication is
+vacuous at the source but has a nonvacuous instance at the recipient.
+In the row with intellect alone it fails at the source. Adding the
+intended condition that intellectual appetite requires intellect would
+remove the will-only row without removing either of these two tests.
+
+Every nonsource at false has the source as an actual concrete ground.
+Consequently no different witness can rescue the existential beede613.
+For the positive row the proof uses 39427676, argument 8d3ae3df, with
+excluded middle, the matter-form clause of d7741cdc, 09c6d5f0 and the
+two cognitive laws. This projects the same clause as b14bb21a. The iff
+of d55ec000 and inference 5571ed0e concern this family of assignments.
+They make no universal necessity claim about the two laws outside it.
+The diagnostic placement c193b929 and the boundary of attempt 36d173c9
+are appropriate.
+
+The specific limit of the impersonal model matters. Actuality in either
+of its two respects holds everywhere on the roles. The supporter has
+neither cognitive predicate. Consequently no existing respect exactly
+represents either Boolean assignment. Adding a requirement that cognition
+be so represented would exclude even the positive assignment on this
+table. Enlarging the respects to include cognition would require checking
+the causal and preexistence laws again. The controls give no result for
+that enlarged interpretation. Requiring 180f5ad2 rules out the
+intellectless source here, and adding 090be689 also rules out the
+intellect-only source. The application of those laws is exactly the
+issue under discussion.
+
+I accept the qualified assessment of the first row as the impersonal
+reply on this test. The power to produce a knower and the subject's own
+possession of cognitive content are different commitments. The note
+states a positive rationale for preserving the content of cognition and
+distinguishes representation of a good from inclination toward that good.
+The model supplies no evidence that beings actually split those features
+or that the source has any occurrent thought. An independently grounded
+preservation or appetite principle would change the comparison.
+
+## The full attribute application
+
+I traced 869d5a7a through 8e80f525, d8f8398f, fa9d868b and 6d5e7fdc.
+One profile, actual world, body of facts, cause relation, respect of esse
+and property assignments are retained. The unique root step concerns
+actual roots of the selected relation. It allows other necessary beings.
+The later positive-root argument uses that uniqueness to identify the
+witness returned by the structural and cognitive inference. The final
+application gives a single witness for da3facd6, with the explicit
+infinity and eternity bridges, nominal identification, maximality of
+any bearer of the God predicate and attribution of the nine predicates
+to the signature field. Causal goodness is the represented goodness.
+This supplies no independent argument for moral perfection, free choice
+or omniscience.
+
+Unlike the earlier application through 57213a13 and 632bda00, the new
+composition requires no coverage of supports in other worlds. This is a
+statement about its inputs. The example in b6870c22 itself still satisfies
+coverage. It cannot witness that coverage fails. The application adds no
+independent support for the component results. Neither the name nor the
+attribute premises have thereby been established.
+
+## Findings and recheck
+
+No P1. One grouped P2 concerned missing explicit links to the intellectual
+antecedent, the actual concrete cause law, and the distinctions between
+incorporeality and total immateriality and between having and exercising
+will. I checked the definition and disambiguation records attached to
+both arguments. At 76e80a6f1, d55ec000, 58850c8b and the spec carry
+dace8e73, 9969dfc2, d363fdf2, 941efd70 and 1d765cae. The analogy about
+teaching now explicitly leaves exercising the skill outside the causal
+table. These repairs resolve the scope and link findings without
+changing Lean.
+
+The advisory lexicon report attached the word "capacity" in some
+descriptions only to a sense of causal exercise via 5cf6b4b5. This
+sense belongs to the underlying producer inputs. The intended cognitive
+terms here are 88bc0655 and 7c64b499. I recommended using "intellect"
+and "will" in the affected descriptions to avoid that misleading index
+entry and retaining the distinction from occurrent thought. The theorem
+types themselves use the intended predicates.
+
+I rechecked all seven changed files at 184ce0589. They now say
+intellect and will directly, and preserve the formal direction of the
+will premise and the restriction to this example. The revision resolves
+the remaining metadata concern. I accept the conditional results and
+provisional comparison at that revision. No issue remains in this scope.
+
+---
+pr: pending
+title: Causal return and the transfer of perfections
+kind: full
+reviewed: 1ab8c6b4f against ef3e21c0a, cf13ead30 delta
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (delta at cf13ead30)
+repairs: Rechecked temporal scope, secondary giver and dependence claims at cf13ead30.
+records: 107b41e6, 523bd181, 6b897a4e, b5231256, df4cd282, 5e498589, a78a5b21, bfbc9af0, eeb48ec6, 64acf520, 3929651c, 3fcbe642, 48574af3, b79fcf0f, 8aa21d70, 8b935c1d
+---
+
+## Independent challenge of PerfectionReturn
+
+I checked the changed records, specification, note, Lean vocabulary,
+Challenge and Solution, Comparator targets, earlier declarations, and
+the concrete interpretations. This was an independent reading of the
+analyst argument. I did not run builds or proof checks. The review
+covers the local transfer question upstream of `123c8c5d`. It grants
+neither source attribution nor the application of any premise to reality.
+
+### Premises and inferential scope
+
+The new rule `8aa21d70` excludes one direction of CAUSE_2 under the
+same antecedents as `b26c10a0`. The latter requires a cause of all the
+others in act in esse to cause the particular perfection in its
+distinct effect. The former prohibits this effect from causing that
+perfection in the source. Being in act in the particular respect is
+required of the effect. The source does not have to be in act in
+that respect for the prohibition to apply. Neither rule provides a
+source. Neither restricts pairs outside this scope.
+
+In `6b897a4e` (`b79fcf0f`), preexistence `60176223` supplies the source's
+actuality in that respect. Assume a comparison above the source.
+Attainment `6c27657f` gives a maximal bearer. It must differ from the
+source, because the comparison excludes the source from maximality.
+The bearer has esse by `7067553d`, hence receives it from the universal
+source. The genus rule `d9fad785` would give a return to the source,
+contrary to `8aa21d70`. Thus the source is maximal and the same genus
+rule gives transfer to the effect. No linear order, uniqueness of the
+maximum, decision of equality, excluded middle, or actual nonempty
+population is a hidden premise. Both maximum rules need to reach the
+particular respect under discussion. The assertion of sufficiency does
+not claim a minimal bundle.
+
+The reverse proof `523bd181` (`3929651c`) invokes `d5a94eb1` twice on
+distinct individuals in the same respect, then `a4814f25`. An esse-only
+rule `cffad050` would not produce the two comparisons in an arbitrary
+respect. The common extended background permits both implications.
+It would be circular to support transfer by this way of obtaining
+no return. Its `loop_back` classification is accurate.
+
+The distinct proof `b5231256` (`48574af3`) sends both edges through
+`e0088de9`. Its explicit UNITING_CAUSE_VERSUS_EFFICIENT_CAUSE bridge
+matches this direction. `0566122f` then prohibits the return even if
+the respective perfections differ. Its quantifiers encompass more
+pairs and include self-causation. The proof does not identify the two
+relations. It gives an alternative conditional route to the prohibition.
+
+### Witness and reuse checks
+
+I compared the attached definitions and disambiguations for CAUSE_2,
+esse, universal scope, IN_ACT_4, MORE_1, GENUS_2, weak maximality and
+efficient causation. The grades frame keeps the possession mode open.
+`NoReturn` differs both from universal transfer and from the wider
+efficient prohibition. I found no duplicated primitive. The total-cause
+and modes argument `dae70d8a` supplies the same transfer conclusion
+with different premises. `efb48248` specializes full preexistence to
+the scope used here. `916fe2ae`, which uses transfer to justify that
+premise, cannot add independent warrant on this route.
+
+Result `3fcbe642` checks `8b935c1d`. Relation `64acf520` places it as
+a diagnostic. I checked the imports and concrete assignments.
+
+- The four-role witnesses in `66aab41c` and `b0e72763` are used directly.
+  The source causes the producer's esse in both. The second table
+  changes both skill rank and skill causation, with the producer giving
+  skill even to the source. The first table has no mutual efficient
+  causes on the stipulated coextensive assignment, used inside the
+  proof. The public certificate does not quantify over efficient
+  relations or certify a general identification of senses.
+- `cf59b546` provides the tier conservation witness. The new comparison
+  adds the same tier order in both respects. The top gives esse. The
+  maker alone gives skill to the made. Thus assent to the genus rule
+  only at esse leaves a counterexample even with attainment and no
+  return. The unbounded example on natural numbers instead retains the
+  full genus rule. Every positive number receives skill from its
+  successor. No one supplies skill to zero, and no maximum of skill
+  exists. The corresponding genus implication holds vacuously.
+- Both negative alternatives preserve comparison asymmetry and ascent.
+  The four-role negative table tests removal of no return. These are
+  structural surrogates. `gradesOf` uses a one-world, one-time history,
+  with the unused causal fields empty. Its tables agree with the
+  relevant grade and CAUSE_2 assignments of `b6870c22`. They do not
+  import the contingent population as a theorem of this certificate.
+- The worked `excludesSecondaryOnly` calls `mereConservation_excludes`
+  with the derived transfer claim. This excludes `e3da0672` under the
+  forward premises alone. The examples actually provide its extra
+  positive causal witness. The implication does not show that the
+  absence of this rival suffices for transfer.
+
+### Findings and recheck
+
+I requested two scope clarifications on the initial note. The sense
+`69c0b23e` is here-and-now efficient causation, whereas `211a6432`
+has no time index. Earlier teaching followed by a lasting skill
+does not by itself warrant simultaneous efficiency in both directions.
+Also, `e3da0672` requires a giver different from the source. It neither
+requires that giver to differ from the effect nor that it be unique.
+The three negative witnesses provide distinct givers in particular
+instances.
+
+The delta at `cf13ead30` addresses both points in the note without
+changing the proof inputs or conclusions. I also checked the added
+discussion of `0eec14cf`. Applying `c0d99549` to an efficient cause of
+skill would entail dependence for being, which `47b151ca` excludes
+in the reverse direction. This is a substantive extra burden. The
+provisional judgment fairly distinguishes receiving a skill from
+receiving existence and comparing proficiency from exercising causal
+power. The teaching example illustrates the distinction without
+establishing a metaphysical counterexample. An account of why the
+relevant ordering tracks actual participation, or why a root cannot
+receive an actuality from its effect, would warrant re-examination.
+I accept the qualified comparison. No consequential finding remains
+open in this delta.
+
+---
+pr: pending
+title: A weaker ancestry condition for necessary concrete existence and an actual root
+kind: full
+reviewed: 6847c003a challenge against ef3e21c0a, 85762aa77 and b81888eec re-check, acabb866e delta
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT at acabb866e after delta
+repairs: Fact and bearer scope, rival placement and control descriptions clarified, checked through acabb866e
+records: 0f8c23b9, 11669f5d, 2e4745a5, 3a46fb5e, 445bc3a1, 53586066, 5797c524, 5e98aed1, 64b4d442, 79370cd8, 9583c98a, a1c77aeb, a96fb7a4, b6262de4, b6632b24, baa92042, c35645cc, c6d4c3e3, d9aac450, e1b7babb, e70d8e8f
+---
+
+# Independent semantic challenge of the ancestry condition
+
+I reviewed the proposed vocabulary, Challenge, Solution, spec, records,
+attempt 2e4745a5 and assessment in docs/notes/existence-ancestry.md.
+I read the earlier producer and selection models, the cited theorem
+interfaces and the worker's retrieval and binding reports. This was an
+independent semantic review. I did not rebuild the proofs or run Comparator.
+The findings are analyst formulations with attribution deferred.
+
+## Initial challenge at 6847c003a
+
+I requested precision repairs before acceptance.
+
+1. The ancestry premise a96fb7a4 admits a concrete bearer or a contingent
+   existence **fact**. Its initial label suggested that the individual
+   was contingent in the second clause. That reading needs coherence.
+   A nonempty path can also return to its starting fact until a separate
+   assumption rules this out. The note's word “another” suggested
+   distinctness already. The gap label 3a46fb5e should identify the
+   guaranteed necessity of bearers at the start of those paths, keeping
+   this apart from the status of their existence facts.
+2. The label of 445bc3a1 should restrict upstream existence facts. Other
+   facts in the explanation may concern different individuals. The selected
+   individual's concreteness is unspecified by 3a46fb5e. The stronger
+   reading that a nonconcrete witness has been shown possible would need
+   its own evidence. The note and result should state the scope of the
+   conclusion. In 53586066 identify the switch from the realization row
+   to the infinite successor example. The extra contingent realization
+   fact belongs to the row 12 assignment. The bare account 8828e960
+   itself has no field requiring this fact.
+3. The original tests edge d9aac450 left result 11669f5d unplaced.
+   The gap is a substantive rival to the ancestry rule in a coherent
+   arena. The implication excludesAncestry shows exactly what licenses
+   this comparison. I requested recording that alternative with the
+   coherence condition explicit.
+
+## Consequences, assumptions and reuse
+
+In 9583c98a, result 64b4d442, the reason supplied by 769f6038 is
+contingent by factivity and failure_transport. If represented by any
+existence fact, it supplies the required one-edge path. Otherwise
+9fbbce8d supplies an individual whose existence fact is a reason for
+that reason and who causes esse. Premise 82eeeb3c makes the individual
+concrete. The second path has two edges. The recorded b0a92232 includes
+well-foundedness although only its factivity conjunct is used at this
+step. The sufficient antecedent is a joint bundle. No comparison to an
+isolated producer premise follows. These steps reuse the same exercise
+and fact senses as the producer argument b843d79e, result 4610af54.
+
+For e1b7babb and a1c77aeb, results c6d4c3e3 and 5797c524,
+dfee0762 makes each individual's existence fact agree with that
+individual's existence at every world. Factivity in b0a92232 is global,
+while well-foundedness concerns the selected world's reasons. The
+existence of at least one contingent existence fact ef6ba28b gives an
+eligible start. RootDescent.acc_of_map and acc_exists_minimal transfer
+accessibility along the supplied existence map and then choose a
+minimal eligible individual using classical reasoning. This method
+requires no injectivity of that map. The path's first edge gives the
+truth needed at the earlier end. Applying a96fb7a4 would contradict
+minimality if the chosen fact were contingent. Its bearer therefore
+is concrete and exists here and at each accessible world. The proof
+does not rely on treating explanation or grounding as transitive.
+
+The extra 2aa97789 in a1c77aeb would provide some actual concrete
+supporter's existence fact on a nonempty path to the selected fact if
+a supporter existed. The resulting minimality contradiction proves
+actual roothood at the selected world. Neither the bare path law nor
+the conclusion imposes roothood elsewhere. The prior 11ee2bdc, result
+869d5a7a, uses the producer bundle for the contingent step. Its
+NecessarySupportHasReasonPath concerns supported **necessary** actual
+concreta. ContingentAncestry.necessaryAncestor concerns a selected
+grounding cone. Neither premise specifies this new requirement on
+contingent existence facts. The new comparison does not duplicate
+their domains. It preserves the direct option of taking a96fb7a4 and
+the option of deriving it from the joint premises.
+
+For 445bc3a1, result 11669f5d, 8828e960 supplies at least one actual
+concretum and contingency of every actual concretum. The other
+premises dfee0762 and b0a92232 transport this to a minimal contingent
+existence fact and constrain the earlier facts by factivity. Coherence
+bridges FACT_VERSUS_BEARER_CONTINGENCY_2 and
+FACT_VERSUS_BEARER_CONTINGENCY_1. It also lets excludesAncestry use
+necessity of an earlier bearer to rule out contingency of that
+bearer's existence fact. The gap allows there to be no earlier
+existence facts. The proof does not choose among value rankings,
+invoke a condition on agency or eliminate a value account allowing
+a necessary concretum. The diagnostic b6262de4 and the argument's
+explicit mixing control preserve the two readings in the models.
+
+## Witnesses and provisional comparison
+
+In 53586066, result b6632b24, both rooted assignments have every
+individual classified as concrete. They share the necessary individual
+true and the individual false absent at the other accessible world.
+They have empty grounds, so 2aa97789 holds vacuously. Restoring a ground
+of the necessary individual would require a separate explanatory path
+to retain that premise. Neither test establishes uniqueness. With
+noCauses the two-step assignment fails the exercise rule. The direct
+assignment has only an existence reason, giving vacuous exercise
+coverage while the source of the reason persists when the outcome fails.
+Together with 64b4d442 these controls justify weakening the combined
+requirement in the shared background. They do not prove that the two
+components are independently warranted.
+
+The bare test imports the changing isolatedD population via
+ValueSelection.Maxima.maximaCertificate, result 78808cbd, and the
+realizationReasons row of the X1 comparison af35091a. Both use the
+same underlying ontic table. The law holds everywhere, the intermediate
+fact holds only at false, and the selected individual fails to exist at
+true. No earlier existence fact enters that explanation. Restoring a
+path from a concrete existence fact would clash with the ancestry gap
+if the requirement were restored for every contingent existence fact
+on this unchanged coherent bare background. Whether the supplied law
+actually explains the realization remains an interpretation question.
+
+The regress retains causeOnly's population and truth conditions and
+supplies a new reason relation. At false, each successor's existence
+explains its predecessor's and guarantees it. At true no individual
+exists. The assignment preserves factivity and violates well-foundedness,
+so it witnesses the effect of removing that condition in this proof.
+It supplies no positive evidence that real explanatory dependencies
+have this form.
+
+The manuscript example motivates an upstream individual's explanatory
+contribution independently of necessitation. Production of an item
+presupposes existing participants, while deciding which total population
+obtains is precisely where their availability is at stake. The suggested
+generalization therefore remains open. Both impersonal realization and
+personal choice face the question why the outcome obtains. I accept
+the preference for the weaker condition for purposes of descent,
+with the note's revision conditions. It confers no independent warrant
+for universal ancestry, concrete calibration, well-foundedness,
+ground-to-reason correspondence or the additional naming premises.
+
+---
+
+## Re-check at 85762aa77 and b81888eec
+
+The labels and note now preserve the difference between fact and
+individual contingency, permit a path without antecedently asserting
+distinctness, and delimit the assignment of the realization fact. The
+modified inference language distinguishes the infinite regress. Relation
+d9aac450 now records the alternative from 3a46fb5e to a96fb7a4 with
+coherence explicit. The worker's placement output records the rival.
+The last revision aligns the description of 11669f5d and the note with
+what the existential conclusion actually specifies. No Lean definition,
+theorem or witness changed in either repair. I accept the conditional
+results and bounded provisional assessment at b81888eec.
+
+---
+
+## Delta at acabb866e
+
+The wording in 53586066 and 79370cd8 now uses “in the regress”.
+The reference is still specific to the natural-number model. The change
+preserves the reviewed reading, and I accept this revision.
