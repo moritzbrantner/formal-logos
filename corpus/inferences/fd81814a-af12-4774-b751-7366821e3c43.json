@@ -1,0 +1,10 @@
+{
+  "id": "fd81814a-af12-4774-b751-7366821e3c43",
+  "label": "Test actual naming and classical attributes against variation in presence (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "b622e7a3-935d-4fef-8414-da5cf1302e5e",
+  "rule": "Keep the actual profile fixed and evaluate presence at the other world",
+  "meaning": "Check the naming argument at the selected world and identify every God with the source in the supplied signature. Whether that source exists at the other world decides the two modal claims. Apply both directions of the grounding comparison.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

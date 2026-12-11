@@ -1,0 +1,65 @@
+[batch]
+vocab = "TruthCore.Causality.NamedNecessity"
+results = "TruthCore.Results.Causality.NamedNecessity"
+
+[[statement]]
+id = "6ff7aeda-82ad-4f80-958a-9f4400463f92"
+label = "One actual concrete GOD_4 exists at every accessible world"
+lean = "TruthCore.Modal.ModalOntologicalCase.NecessaryGodConcreteAt"
+definitions = ["88f9f6e8-997b-5f7d-afa1-c501954c3807", "1b8baf77-84fa-5513-a138-7fa14840dd87", "baddf770-36bf-542f-bb3c-2297342d5452", "e1ff44df-ed97-5990-8424-1abd720f23ea", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "ba85645e-b933-5a7f-a648-b527dea115fa"]
+disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08", "7507d645-874d-5434-add8-2f49c2801d36"]
+paraphrase = "Analyst formulation. One individual satisfies the supplied God predicate, is concrete in the profile and exists at this world and every world accessible from here. The same individual witnesses all these claims. The statement alone requires neither a root nor uniqueness."
+
+[[statement]]
+id = "b622e7a3-935d-4fef-8414-da5cf1302e5e"
+label = "Vary presence at the other world while keeping the same named actual root"
+lean = "Variation"
+definitions = ["88f9f6e8-997b-5f7d-afa1-c501954c3807", "1b8baf77-84fa-5513-a138-7fa14840dd87", "baddf770-36bf-542f-bb3c-2297342d5452", "e1ff44df-ed97-5990-8424-1abd720f23ea", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "822c9912-2313-584b-b2b7-77031da20107", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "f830795a-b5d8-5f9f-800d-2f3d1f443a0a", "ba85645e-b933-5a7f-a648-b527dea115fa"]
+disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08", "7507d645-874d-5434-add8-2f49c2801d36", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst control. Keep the four roles and the actual grounding edges. For every choice of who exists at the other world the same source is a root, is the one God and has the assigned classical attributes. It reaches every actual concretum. Three claims each hold exactly when the source exists at the other world. They are grounding of each contingent concretum, existence of one concrete God at both worlds and existence at both worlds of an actual root with the stated God predicate, uniqueness and classical attributes."
+
+[[argument]]
+id = "fc015918-5988-4c88-9666-28b0e07851fd"
+label = "Locate the named individual at a root and exclude its absence elsewhere"
+theorem = "necessary"
+premises = ["8626f8a5-9531-5da7-9ebd-f901e74b1129", "75974d26-9483-4e1b-81a9-693a90ee9d0f", "dc397705-d727-419e-92f9-65d44e1ff15d", "c71c068c-bbae-5ed5-a99d-70b155c8d239", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"]
+conclusion = "6ff7aeda-82ad-4f80-958a-9f4400463f92"
+rule = "Identify by ancestry and exclude a contingent root"
+meaning = "A path to an actual root has no last edge. Hence the named individual equals that root. At any accessible world its absence would make it contingent and so give it a ground. Apply excluded middle to its existence there."
+description = "The premise of a named individual remains explicit. This result gives existence at accessible worlds of that same individual. See docs/notes/named-necessity.md."
+axioms = []
+
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The proof decides presence of an individual at an arbitrary accessible world. The weaker rule for identity does not decide this." }
+
+[[argument]]
+id = "52c61e3e-a554-45ec-bef7-8e0ea3431038"
+label = "Obtain a ground for each contingent individual by the last edge"
+theorem = "dependence"
+premises = ["6ff7aeda-82ad-4f80-958a-9f4400463f92", "75974d26-9483-4e1b-81a9-693a90ee9d0f"]
+conclusion = "c71c068c-bbae-5ed5-a99d-70b155c8d239"
+rule = "Inspect the path to the contingent individual"
+meaning = "A path from a necessary God to an actual contingent concretum cannot have length zero. The same individual cannot both exist and fail to exist at the witness world. The last edge gives the required ground."
+description = "This direction needs no assumption of a root. It cannot supply fresh support for its own premise through the converse. See docs/notes/named-necessity.md."
+axioms = []
+
+[[argument]]
+id = "30c97134-3338-4ea8-83b4-f21270e59ffd"
+label = "Test actual naming and classical attributes against variation in presence"
+theorem = "variation"
+premises = []
+conclusion = "b622e7a3-935d-4fef-8414-da5cf1302e5e"
+rule = "Keep the actual profile fixed and evaluate presence at the other world"
+meaning = "Check the naming argument at the selected world and identify every God with the source in the supplied signature. Whether that source exists at the other world decides the two modal claims. Apply both directions of the grounding comparison."
+description = "The extra world may keep every individual except the source. The assigned attributes alone do not ensure existence at both worlds. See docs/notes/named-necessity.md."
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+
+[[relation]]
+id = "16a23d24-8be9-4cef-b6f5-064f5306f140"
+label = "Test the move from one named actual root to its necessary existence"
+subject_kind = "argument"
+subject_id = "30c97134-3338-4ea8-83b4-f21270e59ffd"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+note = "Hold the actual naming inference fixed and vary the existence of the individual at the other world."
+
