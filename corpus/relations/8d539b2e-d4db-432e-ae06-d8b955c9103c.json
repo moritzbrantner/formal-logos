@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
-  "note": "Law 5: under a permissive realization law, with a value reason typed as the token indexed by the being itself, every contingent being has a reason for its existence. So the principle, which asks only for some reason, does not exclude the abstract value foundation. Rows 11 and 12 show the same at the level of facts: every contingent truth has a reason while no necessary concretum exists."
+  "note": "Law 5 assumes REALIZATION_LAW_2 and existence through realization. Admitting the token indexed by the individual itself under the stated membership condition gives a reason for every contingent individual at every world. Rows 11 and 12 separately test reasons for facts at world false. No transfer between the two reason relations is asserted."
 }

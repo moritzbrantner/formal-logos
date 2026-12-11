@@ -3,7 +3,7 @@
   "label": "Underived inclusively: a being's existence fact has no reason other than itself",
   "term": "underived inclusively (UnderivedInclusivelyAt)",
   "basis": "stipulative",
-  "definition": "`UnderivedInclusivelyAt A w x`: the existence fact of x is true at w and every reason for it at w is that fact itself (the terminal fact of definition 6c7d2b21-8446-5e8c-bb10-ef1a58a8d735, at an existence fact). It excludes a reason of every kind, a law or a principle of value included. Example: an individual that exists of itself with no further reason. Non-example: an individual with no concrete ground whose existence has a principle of value as a reason; such an individual may still be a root in the encoded sense, which excludes only an existing concrete ground.",
+  "definition": "`UnderivedInclusivelyAt A w x`: the existence fact of x is true at w and every reason for it at w is that fact itself (the terminal fact of definition 6c7d2b21-8446-5e8c-bb10-ef1a58a8d735, at an existence fact). It excludes every distinct reason, including a distinct law fact. Example: an individual that exists of itself with no further reason. Non-example: an individual with no concrete ground whose existence has a principle of value as a reason; such an individual may still be a root in the encoded sense, which excludes only an existing concrete ground.",
   "note": "Stipulative analyst notion (#2145, rival X1), attribution deferred. See docs/notes/abstract-value-foundation.md. It is the inclusive reading of the commitment (b) of #2145, which lane C left unregistered (docs/notes/causal-perfection-transfer.md, section B, horn 1).",
   "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.UnderivedInclusivelyAt",
   "definition_ids": [

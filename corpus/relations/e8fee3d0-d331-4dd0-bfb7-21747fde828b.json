@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "6c6191dc-082d-4417-b675-b32d4fab4573",
-  "note": "Law 5: on the typing of a value reason as the token indexed by the being itself, the bridge fails wherever a contingent being exists under a permissive realization law. The typing is a choice, since that vocabulary has only tokens indexed by beings; on the other typing a value reason is no token of it and the local existence principle fails instead."
+  "note": "Law 5 assumes REALIZATION_LAW_2 and existence through realization. In the specified model the token for a contingent individual is indexed by that individual, so the bridge fails wherever there is such an individual. Whether this token represents a reason from value remains open."
 }

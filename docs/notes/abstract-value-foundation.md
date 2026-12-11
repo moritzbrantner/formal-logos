@@ -10,13 +10,11 @@ Spec: `specs/abstract-value-foundation.toml`. Attempt: [`05917a51`](../../corpus
 
 ## Question
 
-X1 says that an abstract value principle is the sole foundation and that there is
-no concrete root. It stands against the concrete-root premises `82eeeb3c`
-(whatever causes esse is concrete), `4ccb319f` and `608a262d`, upstream of
-`29818edd` and `66aecdd7`. A permissive X1 has no bearer. Is the contingency it
-leaves a primitive exercise, on a par with the stop of a personal source, or brute
-obtaining? The same test, at matching scope and with fixed senses, is applied to the
-personal source and to the impersonal concrete root X3.
+Can value explain concrete existence without any concrete foundation?
+X1 proposes that a value principle alone explains what exists. The tests
+separate a value ranking, a relation of explanation and a cause of esse.
+The target is `b19ffd92`, a necessary concretum. The competing proposals
+include a personal source and an impersonal concrete source (X3).
 
 ## X1 in the corpus vocabulary
 
@@ -40,174 +38,123 @@ The exercise sense was appended to the shared `1da63c28`
 (`power-capacity-exercise.json`) as sense 6; its relation to sense 2 is stated in the
 definition's note, and the shared resolution prose was left unchanged.
 
-The typing splits X1 into three forms. They are different theses, not three readings
-of one sentence.
+## What follows from value
 
-1. **Abstract bearer** (`ceeaa4a7`, `AbstractEsseSourceAt`). The principle is an
-   item of the carrier that is not concrete and causes the esse of every existing
-   concretum. It contradicts `82eeeb3c` outright (law 6).
-2. **Bare** (`8828e960`, `BareValueFoundationAt`). Under REALIZATION_LAW_2 with
-   existence through realization, a concretum exists and every existing concretum is
-   contingent. It contradicts `b19ffd92` (a necessary concretum).
-3. **Derived root** (`DerivedRootValueFoundation`, not registered as a statement).
-   Some concretum is a member of every maximal candidate. It then exists at every
-   world (law 4), so this form has a necessary concretum and is incompatible with
-   the bare form.
+The premise-free certificate `valueFoundationProfile` (result `af35091a`,
+argument `2fca7f7c`, statement `262d3eda`) has eight general clauses and
+four finite controls.
 
-## Checked results
+- **Categorical realization.** Given existence through realization, law 1
+  precludes contingent existence of any individual. Membership and the ranking
+  are fixed across worlds. The contingency of other facts remains open.
+- **Every candidate surpassed.** `NoBest` means every candidate has one above
+  it. With asymmetry, law 2 gives empty categorical realization and makes
+  permissive realization impossible on a nonempty frame. A tie for first
+  place can instead leave several maximal candidates. Under `NoBest`,
+  asymmetry and exclusive realization, law 3 gives a better unrealized
+  candidate for every realized one. It applies regardless of any threshold
+  and composes `noBestSelectionAgainstFavouring`. A threshold can depend
+  on the order itself.
+- **Bare and derived forms.** Both require permissive realization and
+  existence through realization. In the bare form (`8828e960`), at least
+  one concretum exists at w and every concretum existing there is contingent.
+  In the derived form a concretum belongs to every maximal candidate. Law 4
+  gives its existence at every world, hence `NecessaryConcreteAt` and
+  incompatibility with the bare form. Whether it has a reason remains open.
+  Law 7 defeats inclusive underivedness (`4896e084`) given a distinct
+  explanatory fact on the same bearer. The proposed bridge to `65805e5a`
+  still needs an argument from underived existence to independence in favouring.
+- **Tokens.** Under the same permissive law and existence through realization,
+  law 5 satisfies the formula of `608a262d` in `valueModel` and violates
+  the exclusion `6c6191dc` wherever a contingent individual exists. The
+  model admits `.intrinsic x` for membership in a realized maximal candidate.
+  This stipulates both tag and index. The vocabulary requires an index but
+  leaves those choices open. The own-nature interpretation of that tag in
+  #312 needs its own justification. Omitting value tokens defeats coverage
+  only if some contingent individual then lacks every token.
+- **Abstract cause.** `ceeaa4a7` posits an actual concretum and one
+  nonconcrete candidate causing the esse of every actual concretum.
+  Law 6 contradicts `82eeeb3c` on the same predicate. The converse would
+  require a common cause. The statement says nothing about that candidate's
+  existence at w, necessity, value or agency. Reading it as the value
+  principle is an extra step. CONCRETE_AND_ABSTRACT_5 needs a bridge from
+  causing to causal capacity. CONCRETE_AND_ABSTRACT_6 needs calibration
+  to esse in re (`2d9807a5`). Moving from `4ccb319f` requires connecting
+  being in act to that predicate.
 
-Both are registered with a frozen Challenge and a separate Solution. Axioms:
-`propext`, `Classical.choice`, `Quot.sound`.
+## How the producer argument reaches the case
 
-**`valueFoundationProfile`** (result `af35091a`, argument `2fca7f7c`, statement
-`262d3eda`). No premises. Eight laws and four control rows:
+`necessaryConcreteOfExercises` (result `4610af54`, argument `b843d79e`)
+reaches `b19ffd92` from the following premises, all left open.
 
-1. REALIZATION_LAW_1 with existence through realization leaves no contingent being.
-2. With no best candidate and an asymmetric order, REALIZATION_LAW_1 realizes
-   nothing and REALIZATION_LAW_2 is unsatisfiable on a nonempty frame.
-3. Under the same conditions with exclusive realization, whatever is realized is
-   ranked below an unrealized candidate (composes `noBestSelectionAgainstFavouring`).
-4. A being in every maximal candidate is necessary; the derived-root form yields
-   `NecessaryConcreteAt`; bare and derived-root forms exclude each other.
-5. Under REALIZATION_LAW_2 the #312 reason model `valueModel` satisfies `608a262d`
-   (the local existence PSR for contingents) and falsifies BX1 `6c6191dc` wherever a
-   contingent being exists. This holds on one typing choice: a value reason is
-   typed as the token indexed by the being itself, because that vocabulary has only
-   being-indexed tokens. On the other typing a value reason is no token, and
-   `608a262d` fails instead.
-6. `AbstractEsseSourceAt` contradicts `82eeeb3c`.
-7. A reason other than the existence fact itself defeats inclusive underivedness.
-8. Every arena with factive, well-founded reasons and a contingent truth has a
-   NON_NECESSITATED_STOP_1.
-9. to 12. Four two-world rows, below.
+| Input | Requirement |
+| --- | --- |
+| `dfee0762` | Each existence fact agrees with existence of its bearer at each world |
+| N0 `b0a92232` | Reasons are factive everywhere and well-founded at w |
+| N1 `769f6038` | Each contingent existence fact at w has a reason there that entails it at every accessible world |
+| N2 `9fbbce8d` | Each contingent reason for existence at w that is no existence fact satisfies the two clauses of `ExerciseOf` for some producer |
+| `82eeeb3c` | Every cause of esse is concrete in the supplied profile |
+| `ef6ba28b` | Some existence fact is contingent at w |
 
-**`necessaryConcreteOfExercises`** (result `4610af54`, argument `b843d79e`).
-Premises: existence coherence `dfee0762`; N0 `b0a92232` (reasons factive and
-well-founded at w); N1 `769f6038` (every contingent existence fact has a reason whose
-truth carries its truth to every accessible world); N2 `9fbbce8d` (a contingent truth
-that is no existence fact and is a reason for a being's existence is an exercise by
-a being that causes that being's esse); `82eeeb3c`; `ef6ba28b` (some existence fact is
-contingent). Conclusion: `b19ffd92`, a necessary concretum at w.
+Start with the contingent existence fact. Its reason from N1 must itself be
+contingent, since it is true here and fails wherever the existence fact fails
+within reach. If it is an existence fact, repeat. Otherwise N2 gives a producer
+whose existence explains that reason. Repeat if its existence is contingent.
+Well-foundedness forces this descent to stop. The proof obtains a producer
+of the individual at that step. No transitivity premise carries the causal
+relation back to the original individual. Factivity and coherence give actual
+existence and the absence of contingency gives existence throughout the
+accessible worlds. Both certificates allow the standard classical axioms
+`propext`, `Classical.choice` and `Quot.sound`.
 
-## The same test applied to all three
+## Matched comparison
 
-The neutral test asks two things of an account's arena: does every contingent truth
-have a reason (`ContingentPSR`), and where does the chain of necessitating reasons
-stop (`NonNecessitatedStop`). Neither clause mentions beings or value.
+Law 8 finds a contingent fact for which no reason necessitates it, given a
+contingent truth, factivity everywhere and well-founded reasons at w.
+A fact without reasons also meets this test. The additional test asks whether
+every contingent fact has a reason (`ContingentPSR` in #755).
 
 | Row | Account | Premises of the derivation | Stop | Every contingent truth has a reason |
 | --- | --- | --- | --- | --- |
-| 9 | Rooted, all concrete: personal source and X3 | all hold; conclusion holds | `act`, NON_NECESSITATED_STOP_2 | yes |
-| 10 | X1, abstract bearer | only `82eeeb3c` fails | `act`, NON_NECESSITATED_STOP_2 | not stated |
-| 11 | X1 bare, direct | only N1 fails | the existence fact, NON_NECESSITATED_STOP_3 | yes |
-| 12 | X1 bare, with a realization fact | only N2 fails | `act`, NON_NECESSITATED_STOP_3 | yes |
+| 9 | Rooted, all concrete, choice unspecified | all hold; conclusion holds | `act`, NON_NECESSITATED_STOP_2 | yes |
+| 10 | Rooted, nonconcrete producer | only `82eeeb3c` fails | `act`, NON_NECESSITATED_STOP_2 | not stated |
+| 11 | Bare, direct | only N1 fails | the existence fact, NON_NECESSITATED_STOP_3 | yes |
+| 12 | Bare, with a realization fact | only N2 fails | `act`, NON_NECESSITATED_STOP_3 | yes |
 
-Findings:
+The table evaluates the tests at world `false`. Each row with a failed
+premise also lacks the conclusion. This shows why each of those premises
+matters given the others in this signature. The controls do not establish
+metaphysical possibility or minimality of the whole bundle. They assign a
+concrete predicate without calibrating it. Rows 11 and 12 assign a reason
+called `law`. Neither asserts a realization law or proves that it explains
+the outcome. Row 11's direct explanation satisfies N2 vacuously. Row 12
+introduces a separate fact with the same truth pattern as the existing
+individual's existence fact. At world `true` in row 12, `.ex true` is
+contingent and the reason relation is empty there by construction.
 
-- **Parity under the neutral standard.** Every account stops at a contingent truth
-  that its reasons do not necessitate (law 8 makes this unavoidable wherever reasons
-  are factive and well-founded and something is contingent). The personal source's
-  free choice and X1's realization of one maximal candidate are both such stops, and
-  in rows 9, 11 and 12 every contingent truth has a reason.
-- **X1's stop is neither an exercise nor brute.** It is not BRUTE_1, since the law is
-  among its reasons. It is not an exercise in sense 6, since no being's existence is
-  among its reasons. It is a third kind: NON_NECESSITATED_STOP_3.
-- **The difference is exactly the bearer, and it is located, not adjudicated.** What
-  separates the rooted row from the bare rows is N1 and N2. N2 says that a contingent
-  non-existence truth which explains a being's existence is something a being does.
-  That is close to the denial of bare X1. The derivation therefore names the exact
-  premises at which X1 parts from the concrete-root accounts and adds no independent
-  warrant against a proponent who denies N2.
-- **The personal source and X3 are not separated at all.** They share row 9. The
-  arena has no predicate for choice, intellect or will, so this test cannot favour a
-  personal over an impersonal concrete root.
-- **`608a262d` does not exclude X1.** It asks only for some reason, and a value law
-  supplies one (law 5, rows 11 and 12). The stronger N1 is what a bare direct X1
-  fails.
+## Provisional judgment, 2026-12-11
 
-## Strongest standing form of X1, and its price
+The strongest surviving alternative here is the explanation pattern in
+row 12. It lets the law explain a realization without requiring a prior
+concretum and lets that realization guarantee the existence of its members.
+A ranking can rule out dominated populations while leaving a residual choice
+among the others. Mere eligibility gives no explanation of why this
+population obtains. Registering a law as a reason assumes its explanatory
+adequacy. The same objection applies if the mere existence of a personal
+source is offered as the whole explanation of its particular free choice.
 
-The strongest form is the **bare permissive X1 with a realization fact** (row 12):
-it keeps existence coherence, factive well-founded reasons, a reason for every
-contingent truth, the necessitating existence principle N1 and `82eeeb3c` (vacuously,
-since nothing causes esse in it). Its positive replacement account: the reason why
-there are concreta at all cannot be one more concretum without presupposing what it
-explains, and a value order with a permissive law is a reason that presupposes none;
-the residual choice among maximal candidates is no worse than a free choice among
-equally eligible options.
-
-Its price, stated only where it meets an accepted item or its own commitments:
-
-- It must deny N2. N2 is an open premise with no recorded independent warrant, so this
-  is not yet a conflict with an accepted floor item. The neighbouring `4ccb319f`
-  concerns causes of esse, not reasons; the row has no cause of esse at all, which is
-  itself a commitment: contingent beings exist with a reason and without a cause.
-- Against its own commitment that value alone is the foundation: with no best
-  candidate, REALIZATION_LAW_1 and REALIZATION_LAW_2 realize nothing (law 2). X1 then
-  needs maximal candidates to exist, or REALIZATION_LAW_3, whose standard is a
-  parameter the value order does not fix. A threshold not fixed by value is a second
-  foundation beside the value order.
-- REALIZATION_LAW_1 removes all contingency (law 1). This is not counted as an
-  advantage of the personal source: a source that necessarily chooses the best has
-  the same consequence.
-
-The other two forms:
-
-- **Abstract bearer.** Its price depends on the reading of "concrete". The
-  paraphrase of `82eeeb3c` reads it as causal capacity (CONCRETE_AND_ABSTRACT_5); on
-  that reading the form is false by meaning and collapses into X3. On the adopted
-  reading CONCRETE_AND_ABSTRACT_6 (esse in re) it is consistent and must deny
-  `82eeeb3c` and `4ccb319f`. This sharpens the gloss mismatch recorded in
-  `esse-root-leaves.md` (e) item 1.
-- **Derived root.** It is compatible with every encoded concrete-root premise. It
-  differs only at the inclusive reading of "underived" (`4896e084`), which no result
-  uses. Its connection plan targets `65805e5a`; the missing bridge is from "no reason
-  for the root's existence but itself" to "no independent stand-in guides the root's
-  favouring".
-
-## Provisional judgment
-
-This is a judgment about the present state of the evidence, not a Lean result.
-
-The question "primitive exercise or brute obtaining?" has a false dichotomy in it.
-X1's residual contingency is a law-anchored, bearerless non-necessitated stop. Under
-any standard that does not already mention a bearer, it is on a par with the personal
-source's stop: both have a reason, neither is necessitated, and neither account
-leaves a contingent truth without a reason. The personal source's advantage exists
-only under N2, and N2 is not independently supported in the corpus. I therefore rate
-the stopping comparison as **parity**, with the bearer difference exactly located.
-X1 is not defeated on this route and the personal source is not shown superior to X3
-by it.
-
-What Lean verified is narrower: the two theorems above, in the encoded arena. The
-rows are finite surrogates. They show that N1, N2 and `82eeeb3c` are each needed for
-the derivation in that interpretation. They do not show that any premise is false or
-that any row is metaphysically possible. No deletion row is given for coherence,
-factivity, well-foundedness or the contingent existent, so minimality is not claimed.
-
-Revision conditions:
-
-1. An independent warrant for N2, for instance a registered bridge from "contingent
-   reason for a being's existence" to "cause of esse" that then meets `4ccb319f`,
-   would turn the located difference into a discriminator against bare X1.
-2. A registered argument that the foundation is underived in the inclusive sense
-   would cut the derived-root form.
-3. A predicate for choice in the arena, with a law connecting it to the stop, could
-   separate the personal source from X3; at present nothing does.
-4. A defence of maximal candidates under a value order with no best element, or of a
-   value-fixed threshold, would remove the no-best price.
-
-## Formal gaps
-
-- `ExerciseOf` has two clauses (b's existence is a reason for s; b causes x's esse).
-  It does not say that s is b's act in any further sense.
-- The `intrinsic` typing of value reasons in `valueModel` is a choice forced by the
-  #312 vocabulary.
-- `BareValueFoundationAt` says nothing about reasons; the stop classification of the
-  bare form is shown in rows 11 and 12 only.
-- The derived-root form is not a registered statement; it appears inside the
-  certificate.
-- Truthmaking (#555) for the value order itself is not addressed.
+I judge rows 9, 11 and 12 tied on local contingent-fact coverage and the
+presence of a non-necessitated stop. All three displayed stops have a reason.
+Only row 9 among them has an existence fact as a reason for that stop.
+N1 is motivated by the contrast between a reason that allows the individual's
+absence and one that settles its presence. It excludes the direct pattern.
+N2 would exclude row 12. Its strongest motivation is that a rule specifying
+what may exist appears to require something to make one outcome actual.
+This supports asking for an account of realization. It does not show that
+every contingent reason of the specified kind must involve a producer.
+Even the two clauses of `ExerciseOf` leave ownership of an act open.
+The argument supplies no preference between a choosing source and X3.
+Both are interpretations of the same row, which lacks any predicate for choice.
 
 ## Earlier findings used
 
@@ -228,14 +175,15 @@ Revision conditions:
 - Counting the collapse under REALIZATION_LAW_1 as a personal advantage.
 - Citing Leslie as a proponent of a noncognitive X1 without reading him.
 
-## Next tests
+## Revision conditions and next tests
 
-1. Seek a warrant for N2 that does not presuppose a concrete producer, or record
-   that none is found after a named search.
-2. Add a choice predicate to the arena and test whether any law separates the
-   personal row from X3.
-3. Register the derived-root form as a statement if a consumer appears, and test the
-   bridge to `65805e5a`.
-4. Deletion rows for coherence, factivity and well-foundedness.
-5. Attribution, when selected: whether Leslie's or Rescher's account is form 1, 2 or
-   3, and which realization law each holds.
+- Test a reason for requiring productive realization that applies independently
+  to both the source's act and X1's realization. A bridge from a contingent
+  reason to a cause of esse would still need the existence-reason clause of N2.
+- A distinct explanatory law fact for a necessary member would permit the
+  law 7 test. Investigate whether such an explanation bears on `65805e5a`.
+- A comparison of choice and impersonal production requires evidence of choice
+  beyond the existence-reason relation.
+- Deletion of coherence, factivity, well-foundedness or the contingent
+  existence premise remains untested here. Attribution and truthmaking
+  for the ranking (#555) remain open.

@@ -3,7 +3,7 @@
   "label": "NON_NECESSITATED_STOP_2, anchored: a being's existence is among the reasons of the stop",
   "term": "primitive exercise stop (PrimitiveExerciseStop)",
   "basis": "stipulative",
-  "definition": "`PrimitiveExerciseStop A w s`: s is a NON_NECESSITATED_STOP_1 at w and the existence fact of some individual is a reason for s at w (`BearerAnchored`). Example: the contingent giving of esse by a necessary individual, whose existence is a reason for the giving and does not suffice for it. Non-example: the realization of a candidate whose only reason is a law.",
+  "definition": "`PrimitiveExerciseStop A w s`: s is a NON_NECESSITATED_STOP_1 at w and the existence fact of some individual is a reason for s at w (`BearerAnchored`). The act in row 9 satisfies this condition. The act in row 12 fails this test because its sole reason is distinct from every existence fact.",
   "note": "Stipulative analyst notion (#2145, rival X1), attribution deferred. See docs/notes/abstract-value-foundation.md. The second clause asks only that the existence fact of some individual be among the reasons. It says nothing further about that individual, and it does not say that the truth is something the individual does (formal gap).",
   "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.PrimitiveExerciseStop",
   "definition_ids": [

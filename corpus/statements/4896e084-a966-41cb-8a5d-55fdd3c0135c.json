@@ -1,7 +1,7 @@
 {
   "id": "4896e084-a966-41cb-8a5d-55fdd3c0135c",
   "label": "The individual x is underived inclusively at w: its existence has no reason but itself",
-  "paraphrase": "OPEN analyst formulation, attribution deferred: the inclusive reading of the commitment that the foundation is underived. The existence fact of x is true at w, and every fact that is a reason for it at w is that existence fact itself. It excludes a reason of any kind, a law or a principle of value included, where the encoded notion of a root excludes only an existing concrete ground. A value foundation with a derived root denies it of its root: there a necessary concretum exists because it is a member of every maximal candidate, and its existence has the law as a reason (laws 4 and 7 of the value foundation profile). Nothing in that account gives the concretum a concrete ground, so it may still be a root in the encoded sense.",
+  "paraphrase": "OPEN analyst formulation, attribution deferred: the inclusive reading of the commitment that the foundation is underived. The existence fact of x is true at w, and every fact that is a reason for it at w is that existence fact itself. A distinct law fact admitted as a reason for that existence would defeat the condition by law 7. Membership in every maximal candidate under REALIZATION_LAW_2 with existence through realization yields existence at every world by law 4. It does not supply that reason or decide whether the individual has a concrete ground.",
   "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.UnderivedInclusivelyAt",
   "definition_ids": [
     "3f8a0007-dc0a-4d9f-af1b-1fd9d1d7a17a",
