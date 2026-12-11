@@ -55,6 +55,7 @@ public import TruthCore.Explanation.IntrinsicReasonBoundary
 public import TruthCore.Explanation.JointCondition
 public import TruthCore.Explanation.JointContingencyLocalization
 public import TruthCore.Explanation.JointCooperation
+public import TruthCore.Explanation.JointExistence
 public import TruthCore.Explanation.JointGroundEffectContingency
 public import TruthCore.Explanation.LawActuality
 public import TruthCore.Explanation.LimitPersistenceLaw
@@ -85,6 +86,7 @@ public import TruthCore.Explanation.TargetCopyExpansion
 public import TruthCore.Explanation.TruthmakerSourceScopes
 public import TruthCore.Explanation.TruthmakerTheories
 public import TruthCore.Explanation.UltimateAdequacy
+public import TruthCore.Explanation.ValueIndependence
 public import TruthCore.Explanation.ValueSelection
 public import TruthCore.Explanation.ValueSelection.Inputs
 public import TruthCore.Explanation.ValueSelection.Maxima

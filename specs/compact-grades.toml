@@ -94,4 +94,3 @@ predicate = "tests"
 object_kind = "statement"
 object_id = "e4e6b0cd-f61a-5605-a302-573c67cf063a"
 note = "Each model omits one premise and has no maximum."
-

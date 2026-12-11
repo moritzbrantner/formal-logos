@@ -79,6 +79,8 @@ public import TruthCore.Results.Causality.CommonPriority.ContingentGround.Soluti
 public import TruthCore.Results.Causality.CommonPriority.Solution
 public import TruthCore.Results.Causality.CompactAncestry.Applications
 public import TruthCore.Results.Causality.CompactAncestry.Solution
+public import TruthCore.Results.Causality.CompactGrades.Applications
+public import TruthCore.Results.Causality.CompactGrades.Solution
 public import TruthCore.Results.Causality.CompactOperationCount.Solution
 public import TruthCore.Results.Causality.ComparativeFoundation.Solution
 public import TruthCore.Results.Causality.ComparativePerfectionScale.Solution
