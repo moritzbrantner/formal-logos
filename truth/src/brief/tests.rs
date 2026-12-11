@@ -989,7 +989,13 @@ fn current_scope_precedes_historical_text_without_promoting_it_to_proof() {
     });
     assert_eq!(brief["current_assessments"], json!(entries));
     let formatted = super::format_brief(&brief, &corpus.aliases(), 3);
-    assert!(formatted.starts_with("Current recorded assessment [accepted_qualified; merged]"));
+    // The statement leads; its current assessment, labelled with its attempt,
+    // comes before the historical attempts.
+    assert!(formatted.starts_with("Research brief: "));
+    let current = formatted
+        .find("Current recorded assessment [accepted_qualified; merged] of attempt ")
+        .unwrap();
+    assert!(current < formatted.find("Attempts (").unwrap());
     assert!(formatted.contains("Obtain same-bearer evidence."));
     assert!(formatted.contains("1234567890123456789012345678901234567890"));
     assert_eq!(

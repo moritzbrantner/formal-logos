@@ -10,7 +10,7 @@
 //! `--explain-retrieval` ranks each target's candidates, prints the score
 //! components and searches nothing.
 
-use super::{Args, Command, Failure, Output, input_error, load, resolve_statement, usage};
+use super::{Args, Command, Failure, Output, input_error, load, resolve_exact, usage};
 use serde_json::{Value, json};
 use std::{
     collections::{BTreeMap, BTreeSet},
@@ -92,7 +92,9 @@ pub fn resolve_discover_statement(
     flag: &str,
     token: &str,
 ) -> Result<String, Failure> {
-    let mut id = resolve_statement(aliases, token)?;
+    // Exact first: the prefix rule below keeps its own, flag-naming messages.
+    let mut id =
+        resolve_exact(aliases, token, Some(&["statements"]))?.unwrap_or_else(|| token.to_owned());
     if corpus.get("statements", &id).is_none() {
         match aliases.ids_with_prefix(token, "statements").as_slice() {
             [one] => id = one.clone(),

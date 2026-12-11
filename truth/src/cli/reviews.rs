@@ -5,7 +5,7 @@
 //! of a uuid (also of a lexicon entry), or a lexicon word, whose entries are
 //! then the targets. `check` validates the review files' front matter.
 
-use super::{Args, Command, Output, input_error, resolve, unknown, usage};
+use super::{Args, Command, Output, input_error, resolve_exact, unknown, usage};
 use serde_json::json;
 use truth::{Corpus, reviews};
 
@@ -82,13 +82,19 @@ fn resolve_token(
     aliases: &truth::identity::Aliases,
     token: &str,
 ) -> Result<Vec<(String, String)>, super::Failure> {
-    if let Some(id) = resolve(aliases, token, None)? {
+    if let Some(id) = resolve_exact(aliases, token, None)? {
         return Ok(vec![(id, "target".to_owned())]);
     }
     let lower = token.to_lowercase();
-    let hex = lower.len() == 8 && lower.bytes().all(|b| b.is_ascii_hexdigit());
+    let hex = lower.len() >= 8 && lower.bytes().all(|b| b.is_ascii_hexdigit() || b == b'-');
     if hex || truth::identity::is_uuid(&lower) {
-        let prefix = &lower[..8];
+        // A full uuid matches by its first eight digits (what reviews cite);
+        // a shorter prefix matches every id that starts with it.
+        let prefix = if truth::identity::is_uuid(&lower) {
+            &lower[..8]
+        } else {
+            lower.as_str()
+        };
         let mut matches: Vec<String> = corpus_ids(corpus)
             .into_iter()
             .filter(|id| id.starts_with(prefix))
