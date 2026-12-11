@@ -1,5 +1,7 @@
 # Connecting stages 1 and 2 to the Catholic skeleton
 
+> **Historical record.** This page describes finished or retired work and is kept as evidence. It gives no current instructions; start from the [docs map](../README.md).
+
 The designated root proof is now
 `CATHOLICISM-FROM-EFFICIENT-REGRESS-WITH-CLASSICAL-ATTRIBUTES`. Its Lean theorem derives
 `STMT-CATHOLICISM-TRUE` from the existing philosophical and historical premises;

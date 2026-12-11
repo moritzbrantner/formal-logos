@@ -1,6 +1,6 @@
 ---
 date: 2026-12-10
-where: "owner direction, 2026-12-10 (AGENTS.md encode-first rules; [recurring defects item 14](docs/systematic-corpus-loop.md#recurring-semantic-defects-pre-push-checklist))"
+where: "owner direction, 2026-12-10 (AGENTS.md encode-first rules; recurring defects item 14 in `docs/systematic-corpus-loop.md`)"
 ---
 **One Common Language For Rivals.** Rivals are stated in the corpus's own
 sense-labelled vocabulary. When a rival needs a meaning the corpus lacks, add

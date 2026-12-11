@@ -4,6 +4,7 @@ This repository advances substantial arguments through small verified research s
 
 | Task | Document | Standing |
 | --- | --- | --- |
+| Where to start; what each document under `docs/` is and whether it binds; where the live handoff is | [Docs map](docs/README.md) | Read first |
 | Research selection, judgment, challenge, integration; worker ownership; lanes; issues and PRs; source ingestion | [Systematic corpus loop](docs/systematic-corpus-loop.md) | Follow (the canonical method) |
 | Retrieval, worker environment, generated shared files, formalization steps, verification commands, self-sweep, sense/rival comparison, naming, full invariant wording | [Agent operations](docs/agent-operations.md) | Binding (moved from this file, #2183) |
 | Selected configuration comparison | [Configuration elimination loop](docs/configuration-elimination-loop.md) | Follow when selected |

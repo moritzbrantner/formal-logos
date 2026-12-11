@@ -1,5 +1,7 @@
 # Modal research fixture
 
+> **Historical record.** This page describes finished or retired work and is kept as evidence. It gives no current instructions; start from the [docs map](../README.md).
+
 Issue #261 supplies shared mathematical infrastructure for the modal-system
 experiments indexed by #248. It introduces no metaphysical axiom, source reading,
 new modal logic, ontology, or solver service. The K/D/T/S4/B/S5 experiments remain

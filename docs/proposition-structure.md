@@ -261,7 +261,9 @@ formal/eminent interpretation remain open. Do not expand this audit into a
 claim of whole-corpus migration or renewed source fidelity.
 
 
-## Current handoff: causal perfection transfer
+## Prior delivery: causal perfection transfer
+
+This section is a delivery record from November 2026, not the current handoff. The live handoff is the latest "Handoff" comment on [#143](https://github.com/moritzbrantner/formal-logos/issues/143); see the [docs map](README.md).
 
 The acquired-quality and real-relation follow-up to merged #1931 was independently reviewed at `45f329f3238a6fbfd5ae99f6fc3abe471b2c88b2` on `research/acquired-and-relational-actuality`, based on `e66eb9969`. A productive history through a later acquisition can earn the same giver mediated credit. A change at one relatum can cause a comparison to obtain at the other. The history route to `b26c10a0` still needs a credited realization for each eligible bearer at each actual non-esse respect, together with a warranted reading of that credit as efficient causation. The next test is whether the giver currently helps preserve a standing determination after its maker ceases to act. [§13, tests and current judgment](notes/actuality-esse-research.md#13-who-causes-an-acquired-quality-or-a-relation-to-obtain) · [§12, Durand and Suárez](notes/actuality-esse-research.md#12-what-the-conservationist-grants-about-this-effect)
 

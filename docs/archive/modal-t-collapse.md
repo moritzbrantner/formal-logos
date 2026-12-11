@@ -1,5 +1,7 @@
 # T: possible collapse can leave the root contingent
 
+> **Historical record.** This page describes finished or retired work and is kept as evidence. It gives no current instructions; start from the [docs map](../README.md).
+
 Issue #264 uses the existing modal fixture and the merged K results. Every model
 and atomic valuation here is stipulated mathematics. There is no source claim
 about Hume, no conceivability premise, and no claim that one of these models is

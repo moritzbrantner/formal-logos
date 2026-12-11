@@ -1,5 +1,7 @@
 # S5: possible collapse and its exact scope
 
+> **Historical record.** This page describes finished or retired work and is kept as evidence. It gives no current instructions; start from the [docs map](../README.md).
+
 Issue #267 studies the shared **stipulated mathematical semantics**, not Hume's
 historical position or a proof that the represented states are metaphysical
 possibilities. The modal operators are the existing Gödel/Scott embedding's
