@@ -1,0 +1,11 @@
+{
+  "id": "2a2ba3d3-6ee4-4943-97c1-dd46e50da48f",
+  "label": "A common member from agreement on lower sets and a populated world",
+  "argument_id": "be8273b5-6753-4bbf-a03b-ce1891a3439d",
+  "challenge_module": "TruthCore.Results.Explanation.ValueSelection.Maxima.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueSelection.Maxima.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueSelection.Maxima.sharedMemberOfEqualLowerSets",
+  "comparator_config": "results/2a2ba3d3-6ee4-4943-97c1-dd46e50da48f/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional on the agreement of maximal candidates, REALIZATION_LAW_2, exclusive invariant realization, existence through realization and a concrete individual at the selected world. The individual is concrete in the sense CONCRETE_AND_ABSTRACT_6. It is a common member of the fixed maximal candidates."
+}

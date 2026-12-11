@@ -1,0 +1,24 @@
+{
+  "id": "78808cbd-5949-4749-8a4e-9b834295db4b",
+  "label": "When equal lower sets exclude variation in existence",
+  "argument_id": "642587c8-3b55-48ad-9b9a-918fc89238f5",
+  "challenge_module": "TruthCore.Results.Explanation.ValueSelection.Maxima.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueSelection.Maxima.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueSelection.Maxima.maximaCertificate",
+  "comparator_config": "results/78808cbd-5949-4749-8a4e-9b834295db4b/comparator.json",
+  "status": "solution-present",
+  "description": "In the stated conditions no individual is contingent. This excludes the bare value foundation. A model with a single highest candidate satisfies the conditions. Without agreement about the lower candidates, the bare value foundation can hold even under exclusive invariant realization.",
+  "research_comparisons": [
+    {
+      "target_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+      "rival_statement_id": "8828e960-a161-497d-b5ae-3e6d8608687e",
+      "sense_definition_id": "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+      "outcome": "excluded",
+      "conditions": "EqualLowerSets, PermissiveLaw, ExclusiveRealization, InvariantRealization and ExistenceThroughRealization on the same account. Only exclusion of the bare version follows here. A concrete population is an additional premise for a necessary concretum.",
+      "scope": "Every world and every supplied concreteness predicate on that account.",
+      "coverage": "Every individual in the fixed roster of that account. No claim of exhaustive coverage of value accounts.",
+      "exclusivity": "At most one realized candidate per world by assumption.",
+      "next_step": "Determine whether the comparison relation among candidate populations gives equal lower sets, and whether the outcome itself must respect the symmetries."
+    }
+  ]
+}

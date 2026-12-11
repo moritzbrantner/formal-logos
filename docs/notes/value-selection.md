@@ -112,3 +112,71 @@ without first assuming a necessary individual, or if a proposed rule identifies
 additional features that settle one of the displayed choices. The models test
 formal interpretations. They supply no evidence that those populations are
 metaphysically possible.
+
+## When the maximal candidates have the same lower set
+
+[Attempt 571e8353](../../corpus/attempts/571e8353-95c6-4149-a1e8-0a0329d78c30.json)
+tests a restriction on the ranking that rules out the second row above.
+[Definitions](../../TruthCore/Explanation/ValueSelection/Maxima.lean) and
+[proofs](../../TruthCore/Results/Explanation/ValueSelection/Maxima/Solution.lean)
+remain analyst formulations.
+
+The lower set of x consists of the candidates x outranks. Premise `c5c584d0`
+asks every pair of maximal candidates to agree on their lower sets. It makes
+no comparison between their populations. A reason to expect agreement is a
+common scale on which a candidate ranks higher exactly when its score is
+greater. More generally, suppose that whenever x outranks z, then for every y,
+either x outranks y or y outranks z. If y is maximal the first alternative
+is impossible. That proves agreement by applying the condition in both
+directions. The score and general condition are each sufficient. Only
+agreement enters the selection proof.
+
+Result `78808cbd` proves that exchanging two such maxima preserves every
+comparison. No candidate outranks either, and they outrank the same candidates.
+Under the earlier `72b709be`, `ee77f0af` and `ac744eb8`, the realized candidate
+is maximal and fixed by every such exchange. Thus at any world with those
+conditions it coincides with every maximal candidate. Given `b29544e1`, any
+individual present anywhere is present everywhere. The conclusion excludes
+`8828e960` for **every** supplied concreteness predicate. It also rules out
+a witness to `c94b5446` on this same ontic frame. This concerns variation in
+individual existence. No result forbids variation of all other facts.
+
+The constant c assignment under `better .cBetter` satisfies the premises, with
+one individual present and another absent at the selected world. The changing
+assignment under `isolatedD` satisfies the other conditions with bare X1, since
+c outranks z and d does not. These structural controls show the role of the
+order premise. The first leaves the individual roster and the world domain
+distinct, and neither control interprets an agent or establishes a possible
+population in reality.
+
+Result `2a2ba3d3` supplies the common member `3853f342` from the same
+conditions and the population premise `56f68b40`. It instantiates the
+concreteness predicate by `HasEsseInRe InAct esse` (CONCRETE_AND_ABSTRACT_6).
+Which individuals meet this condition is a separate application. Membership
+of the witness in the realized candidate now gives membership in every
+fixed maximal candidate. On that same predicate and account, this feeds
+`7fd2415a`. The selection conditions are shared throughout. Neither the
+existence of a concrete individual nor the existence of a necessary
+individual results from a comparison of value alone.
+
+**Revised assessment, 2026-12-11.** For a proponent using one scale for
+the whole population, the changing model with `isolatedD` is unavailable.
+The alternative of an invariant rule of eligibility with an outcome that
+need not be invariant survives even on one scale. In the first ranking above,
+assign c and d the higher score and z and omission the lower score. The
+changing assignment still realizes only maximal candidates. The further claim
+that the ranking alone picks one outcome now needs an account of how to break
+this symmetry. Incomparability is a different escape when distinct goods
+lack a common measure. It is effective in the checked `isolatedD` example
+because the two maximal candidates differ in their comparisons with z.
+
+A personal choice subject to the same constraints also excludes **every**
+contingent individual. The necessary individual gained on this route cannot
+be combined on that frame with a route requiring such an individual to be
+contingent, even if a different individual was intended as the contingent
+witness. A proposal that an exercise selects freely among tied candidates
+can deny invariance of the outcome, just as a permissive value law can.
+No comparative preference between the accounts follows. Reassess upon a
+defence of the common scale or of equal lower sets without a common scale,
+and upon a reason for demanding invariance of outcomes from one account
+that respects the other's proposed extra inputs.
