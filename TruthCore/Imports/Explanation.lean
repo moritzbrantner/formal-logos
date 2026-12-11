@@ -73,6 +73,7 @@ public import TruthCore.Explanation.PathRelocation
 public import TruthCore.Explanation.PopulationEntry
 public import TruthCore.Explanation.PriorityOmission
 public import TruthCore.Explanation.ProducerRoot
+public import TruthCore.Explanation.ProducerTransfer
 public import TruthCore.Explanation.RestrictedBruteness
 public import TruthCore.Explanation.SelectionCoverageBoundary
 public import TruthCore.Explanation.StoppingPoints
@@ -81,6 +82,7 @@ public import TruthCore.Explanation.TruthmakerSourceScopes
 public import TruthCore.Explanation.TruthmakerTheories
 public import TruthCore.Explanation.UltimateAdequacy
 public import TruthCore.Explanation.ValueSelection
+public import TruthCore.Explanation.ValueSelection.Maxima
 public import TruthCore.Explanation.WeakAccountNecessaryBeing
 public import TruthCore.Explanation.WellFoundedSource
 public import TruthCore.Explanation.WholeSeriesChoicePolicies
