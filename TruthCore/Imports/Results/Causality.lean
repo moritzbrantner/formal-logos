@@ -362,6 +362,7 @@ public import TruthCore.Results.Causality.PerfectRootIntellectFromGovernor.Solut
 public import TruthCore.Results.Causality.PerfectRootPositiveIntellectWill.Solution
 public import TruthCore.Results.Causality.PerfectionOfBeing.Solution
 public import TruthCore.Results.Causality.PerfectionPreexistence.Solution
+public import TruthCore.Results.Causality.PerfectionReturn.Solution
 public import TruthCore.Results.Causality.PerfectionTransferGrounding.Solution
 public import TruthCore.Results.Causality.PluralRootConfluence.Solution
 public import TruthCore.Results.Causality.PossessionSensitiveAppetite.Solution
