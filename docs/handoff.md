@@ -95,3 +95,14 @@ in all worlds. The [naming test](notes/producer-transfer.md#what-does-the-naming
 shows exactly what the rule demands of a proposed name in each table.
 The naming and cognitive premises remain open. No result establishes the
 case root.
+
+## Continuation from 77c3aafe0
+
+The realization test concerns `8828e960` and the symmetry demand
+`ac744eb8`. It asks whether a ranking and a rule can account for a
+specific result, applying the same test to a personal chooser. The
+separate descent question concerns `b0a92232` on the way to `d516423a`.
+Can a condition on only the relevant explanation paths suffice in the
+presence of infinite chains? The first test needs no descent premise.
+The second concerns reasons for existence independently of any ranking.
+The shared semantic baseline is `77c3aafe0`.
