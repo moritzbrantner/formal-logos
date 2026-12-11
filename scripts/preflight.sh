@@ -107,6 +107,18 @@ lexicon_gate() {
 }
 step "lexicon gate (new or changed prose fields are fully traced and link their senses)" \
   lexicon_gate
+# Reuse-claims gate (owner decision 2026-12-11; docs/systematic-corpus-loop.md#reuse-review):
+# a new or changed sentence of a note or record that claims to reuse, import, compose or
+# build on an earlier result or named declaration fails unless the diff's Lean backs it.
+# Claims on statements and definitions are advisory `scout: reuse:` lines, repeated at
+# the end.
+reuse_log=$(mktemp)
+trap 'rm -f "$lexicon_log" "$reuse_log"' EXIT
+reuse_gate() {
+  target/release/truth reuse-claims --base "$base" | tee "$reuse_log"
+}
+step "reuse-claims gate (new or changed prose reuse claims are backed by the changed Lean)" \
+  reuse_gate
 step "type metadata lints (warnings; reads the bind-check cache, never fails)" \
   target/release/truth type-lints --base "$base"
 step "batch specs regenerate their records" python3 scripts/argument_batch.py records --check specs/*.toml
@@ -268,6 +280,14 @@ if grep -q '^scout: ' "$lexicon_log"; then
   echo "lexicon findings in prose it left unchanged. Fix those whose sense is clear; name the"
   echo "rest in the PR body (docs/lexicon.md#no-new-debt-scouts-rule-owner-direction-2026-12-09)."
   grep '^scout' "$lexicon_log"
+fi
+
+if grep -q '^scout: reuse: ' "$reuse_log"; then
+  echo
+  echo "Reuse claims (advisory): these notes or records claim reuse of a statement or"
+  echo "definition whose Lean declaration no changed Lean file names. Cite the declaration"
+  echo "the Lean uses, or reword the claim (docs/systematic-corpus-loop.md#reuse-review)."
+  grep '^scout: reuse: ' "$reuse_log"
 fi
 
 echo

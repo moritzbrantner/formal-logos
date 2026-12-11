@@ -867,6 +867,83 @@ reviewed revision: the view certifies nothing, and a missing hit is no
 evidence that nobody reviewed the record (the 2026-12-10 backfill kept only
 what merged PR bodies and comments said).
 
+## `reuse-claims`
+
+`truth reuse-claims --base REV [--head REV]` (`truth::reuse_claims`; reuse
+audit, [`docs/notes/reuse-audit-2026-12-10.md`](../docs/notes/reuse-audit-2026-12-10.md))
+checks prose reuse claims against the Lean of the same diff, from REV to the
+working tree or to `--head`. It is a gate in `scripts/preflight.sh` and CI
+(owner decision 2026-12-11): it exits 1 when a new or changed sentence makes
+an unbacked claim on a result or a named declaration. The rule, its scope and
+the three ways to resolve a failure are stated once, in the
+[reuse review](../docs/systematic-corpus-loop.md#reuse-review), item 3.
+
+- **Prose:** `docs/notes/**/*.md` and the string fields of
+  `corpus/<kind>/*.json` records that are new or changed since REV. A
+  sentence counts when the base version of the same note or field does not
+  contain it (whitespace collapsed), and neither does the base version of any
+  other note or record the diff changes or deletes (a renamed note, a moved
+  sentence).
+- **Claims:** a reuse verb ("reuses", "reused", "builds on", "imports",
+  "composes" and their forms). These do not count:
+  - the bare noun "import", "composed of", and a verb followed by a pronoun;
+  - a negated or hedged verb ("does not reuse", "should reuse", "claims to
+    reuse");
+  - a verb inside quotation marks (a claim that is quoted, not made).
+
+  The claim's objects are the record ids (uuid, or eight hex digits with a
+  letter) and the backticked Lean names after the verb, up to the end of its
+  clause. For a passive ("X and Y are reused") they are the ids and names
+  before it.
+- **Targets:** a result (its `theorem` and Solution module), statement or
+  definition (its `lean_declaration`) that existed at REV, or a backticked
+  name whose last component REV's `TruthCore` declares. Records the diff adds
+  are its own work and are skipped.
+- **Backing:** a changed Lean file (any `.lean` except `TruthCore/Imports/`
+  aggregators) that names the declaration:
+  - fully qualified;
+  - by its last namespace segment (`ImitabilityPlurality.identityAndRankingLaws`);
+  - or by its short name, when that name is unique at REV, the file opens its
+    namespace, or the file imports a module whose name prefixes the
+    declaration.
+
+  For a result, an `import` of its Solution module also counts.
+- **Reuser:** when the record cited nearest before an active verb is a result
+  that existed at REV ("result X composes Y"), the claim is about that result.
+  It is checked in X's Solution module. When that record is another earlier
+  record, the claim is skipped.
+
+- **Anchor:** a claim is checked only in prose that is about the diff's Lean:
+  a record the diff adds, or a note or record whose text names a Lean module
+  the diff changes (its path, its dotted name with or without `TruthCore.`,
+  or its last path segment other than `Solution`, `Challenge`, `Control` and
+  the like) or a record the diff adds (uuid or eight-digit prefix). Claims in
+  other prose (an audit, a plan, a memo on earlier work) are counted as
+  unchecked: in a diff that happens to change Lean, such as a train, each of
+  them would otherwise fail.
+- **Gate:** an unbacked claim fails when its target is a result or a named
+  declaration. An unbacked claim on a statement or definition is advisory.
+  With no changed Lean file, the claims without a reuser are counted as
+  unchecked and do not fail.
+
+The text prints one summary line, a `backed:` line per backed claim, a
+`scout: reuse:` line per advisory unbacked claim and, for each failing claim:
+
+```text
+fail: reuse: <file>:<line or #/field>: "<sentence>" claims reuse (<verb>) of <result|declaration> <id or name> (<Lean declaration>); no changed Lean file names it[ or imports <Solution module>]
+```
+
+followed by a count and the three resolutions. `--json` lists every claim with
+`status` (`backed`, `unbacked` or `unchecked`), `blocking`, `anchored`,
+`target`, `reuser` and `backed_by`, and `ok`, `unbacked`, `failing` and `unchecked` (schema
+version 2); a failure is a `reuse_gate` error object on stderr.
+
+The check reads text only. It does not find duplication that no prose claims
+to be reuse, reuse of a sense rather than a declaration, or claims made only
+in PR bodies; the [reuse review](../docs/systematic-corpus-loop.md#reuse-review)
+covers those. Validation on the audit's cases and the replays over merged PRs
+are in the audit note, §4 and §6.
+
 ## `tree`
 
 `truth tree STATEMENT [--down N] [--up N] [--budget N] [--materialize-edge KEY]`

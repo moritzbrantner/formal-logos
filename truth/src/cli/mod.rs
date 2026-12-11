@@ -49,6 +49,7 @@ mod orphans;
 mod prove_sweep;
 mod related;
 mod research;
+mod reuse_claims;
 mod reviews;
 mod semantics;
 mod senses;
@@ -83,6 +84,7 @@ pub const HELP: &str = "Usage: truth [--root PATH] [--json] status
        truth [--root PATH] [--json] context TARGET [--frontier-json FILE] [--limit N] [--related N]
              [--proof-use | --proof-use-json FILE]
        truth [--root PATH] [--json] reviews (check | TARGET...) [--limit N]
+       truth [--root PATH] [--json] reuse-claims --base REV [--head REV]
        truth [--root PATH] [--json] evidence TARGET [--issues-from FILE] [--limit N]
        Research retrieval commands accept --full-evidence for complete node content and all edges.
        A record target is a uuid, an unambiguous prefix of one (8 or more hex digits), a legacy id or a label.
@@ -186,6 +188,7 @@ pub const COMMANDS: &[Command] = &[
     dossier::COMMAND,
     context::COMMAND,
     reviews::COMMAND,
+    reuse_claims::COMMAND,
     issues::COMMAND,
     evidence::COMMAND,
     brief::BRIEF,
