@@ -2,12 +2,14 @@
   "id": "65650aa3-608f-423f-a7ec-97958f557cd8",
   "label": "Closed sets of actual concrete ancestors",
   "term": "closed actual concrete ancestry",
-  "definition": "For every actual concrete being at the selected world the set of all its actual concrete ancestors under finite paths, including itself, is closed in the supplied topology T on candidates. Its complement is open. This uses the Mathlib predicate IsClosed.",
+  "definition": "For every actual concrete individual at the selected world the set of all its actual concrete ancestors under finite paths, including itself, is closed for the supplied family T of open sets on candidates. Its complement is open. This uses the Mathlib predicate IsClosed.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.CompactAncestry.ClosedCones",
   "definition_ids": [
     "9c6e4314-2e35-52ff-951e-db752a3c8ce2",
-    "a1b2e330-388f-4120-bc5c-969642317792"
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
-  "note": "Analyst formulation. The topology is a parameter. Its application and the condition at the selected world remain open. See docs/notes/compact-ancestry.md."
+  "note": "Analyst formulation. The family of open sets is a parameter. Its application and the condition at the selected world remain open. See docs/notes/compact-ancestry.md. The criterion is the supplied classifier of the profile at all worlds."
 }

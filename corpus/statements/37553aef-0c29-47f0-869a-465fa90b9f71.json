@@ -1,9 +1,11 @@
 {
   "id": "37553aef-0c29-47f0-869a-465fa90b9f71",
   "label": "The actual concrete population is compact in the supplied topology",
-  "paraphrase": "Analyst premise. Every open cover of the actual concreta at this world admits a finite subcover in the topology on candidates.",
+  "paraphrase": "Analyst premise. Every open cover of the actual concreta at this world contains a finite cover of the same population.",
   "lean_declaration": "TruthCore.Causality.CompactAncestry.CompactPopulation",
   "definition_ids": [
-    "b1d43ba2-1cb5-42f3-bd9a-8bbabb2301ed"
+    "b1d43ba2-1cb5-42f3-bd9a-8bbabb2301ed",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ]
 }

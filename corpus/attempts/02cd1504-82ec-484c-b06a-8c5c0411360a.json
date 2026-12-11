@@ -14,14 +14,14 @@
   ],
   "kind": "countermodel",
   "outcome": "succeeded",
-  "summary": "A common direct ground permits an infinite chain with closed ancestry on a compact population. Without that ground, the located successor chain meets either condition separately. The automated search could not handle the topology parameter. The Lean proofs check the two models directly. See docs/notes/compact-ancestry.md.",
+  "summary": "A common direct ground permits an infinite chain with closed ancestry on a compact population. Without that ground, the located successor chain meets either condition separately. The search could not handle a parameter for the family of open sets. The Lean proofs check the two models directly. See docs/notes/compact-ancestry.md.",
   "evidence": [
     "247bdc55-8aaa-4856-a69a-729ab271fa38",
     "cdc0d29c-e7dd-4dda-8ab9-9719e25ed26a",
     "4ecf9f49-e93a-462a-b669-4cfe5158bb31",
     "9e91fcee-b9bc-4229-acb3-8b3fd3881ced"
   ],
-  "blocker": "A limit of a chain in a larger space need not be an actual concrete ancestor. Identify a topology supported apart from root access and test whether its limits belong to the actual population.",
+  "blocker": "A limit of a chain in a larger space need not be an actual concrete ancestor. Identify open sets supported apart from root access and test whether its limits belong to the actual population.",
   "workers": [
     {
       "role": "author",

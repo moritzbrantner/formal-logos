@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Causality.CompactAncestry.access",
   "comparator_config": "results/247bdc55-8aaa-4856-a69a-729ab271fa38/comparator.json",
   "status": "solution-present",
-  "description": "No requirement that every path stop. The topology in both premises is the same. See docs/notes/compact-ancestry.md."
+  "description": "No requirement that every path stop. Both premises use the same open sets. See docs/notes/compact-ancestry.md."
 }

@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Causality.CompactAncestry.unlocated",
   "comparator_config": "results/cdc0d29c-e7dd-4dda-8ab9-9719e25ed26a/comparator.json",
   "status": "solution-present",
-  "description": "The selected actual concrete individual supplies existence. The conclusion concerns the supplied frame. See docs/notes/compact-ancestry.md."
+  "description": "A selected recipient is supplied. The conclusion concerns the supplied frame. See docs/notes/compact-ancestry.md."
 }

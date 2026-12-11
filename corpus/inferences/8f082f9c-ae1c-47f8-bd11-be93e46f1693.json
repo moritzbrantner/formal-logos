@@ -8,7 +8,7 @@
   ],
   "output_statement_id": "a9a13d38-2b4e-4a0b-9549-875e5af10e20",
   "rule": "Take a minimal set of ancestors under inclusion",
-  "meaning": "Every nonempty chain of these sets has a common member by compactness. Its ancestors form a lower bound. Apply the lemma of Zorn below each recipient. A ground of the minimal representative would have the same set of ancestors and give a cycle.",
+  "meaning": "Every nonempty chain of these sets has a common member since all are closed in a compact population. Its ancestors give a lower bound. Apply the chain condition to obtain a minimal set below each recipient. A ground of the minimal representative would have the same set of ancestors and give a cycle.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }
