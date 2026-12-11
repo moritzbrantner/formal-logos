@@ -1,0 +1,12 @@
+{
+  "id": "49d330b6-ffef-4e18-b170-3eb1cb0a0191",
+  "label": "Invariance of realization under the value order",
+  "term": "Invariance of realization under the value order (InvariantRealization)",
+  "basis": "stipulative",
+  "definition": "At each world, for each one-to-one map of candidates onto themselves that preserves every comparison of value in both directions, the image of each realized candidate is realized there. Such a map need not preserve which individuals belong to which candidates. Selection of just one of two candidates exchanged by such a map fails this test.",
+  "note": "Analyst formulation for #2145. See docs/notes/value-selection.md. Application to populations in reality is open.",
+  "lean_declaration": "TruthCore.Explanation.ValueSelection.InvariantRealization",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

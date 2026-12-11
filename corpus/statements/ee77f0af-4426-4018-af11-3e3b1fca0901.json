@@ -1,0 +1,10 @@
+{
+  "id": "ee77f0af-4426-4018-af11-3e3b1fca0901",
+  "label": "Realization is exclusive",
+  "paraphrase": "OPEN analyst premise. At each world at most one candidate is realized. This is appropriate for complete alternatives.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.ExclusiveRealization",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "20cb08ea-64f1-4536-b8d4-6df9fb131052"
+  ]
+}

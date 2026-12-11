@@ -1,0 +1,10 @@
+{
+  "id": "72b709be-c320-4a86-8279-78b4b2235890",
+  "label": "Realization follows REALIZATION_LAW_2",
+  "paraphrase": "OPEN analyst premise. At each world some candidate is realized and no candidate ranks above any realized candidate.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.PermissiveLaw",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44"
+  ]
+}

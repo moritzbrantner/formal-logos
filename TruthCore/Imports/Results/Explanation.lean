@@ -87,6 +87,7 @@ public import TruthCore.Results.Explanation.TruthmakerTheories.Restricted.Soluti
 public import TruthCore.Results.Explanation.TruthmakerTheories.Solution
 public import TruthCore.Results.Explanation.TruthmakerTheories.TruthSets.Solution
 public import TruthCore.Results.Explanation.UltimateAdequacy.Solution
+public import TruthCore.Results.Explanation.ValueSelection.Solution
 public import TruthCore.Results.Explanation.WeakAccountNecessaryBeing.Solution
 public import TruthCore.Results.Explanation.WellFoundedSource.Solution
 public import TruthCore.Results.Explanation.WholeSeriesChoicePolicies.Solution

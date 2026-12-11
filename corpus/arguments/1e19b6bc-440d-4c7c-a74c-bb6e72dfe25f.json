@@ -1,0 +1,34 @@
+{
+  "id": "1e19b6bc-440d-4c7c-a74c-bb6e72dfe25f",
+  "label": "A necessary concretum from a common member of the fixed maximal candidates",
+  "premise_statement_ids": [
+    "72b709be-c320-4a86-8279-78b4b2235890",
+    "ee77f0af-4426-4018-af11-3e3b1fca0901",
+    "b29544e1-1e73-4830-990c-ff9c0b2a9145",
+    "ac744eb8-e561-4443-87aa-43435558a7af",
+    "3853f342-d041-4c38-8870-3db3077b1ba4"
+  ],
+  "conclusion_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "inference_ids": [
+    "c49d983e-891d-41a2-bbb1-bfa4a5ce3ddf"
+  ],
+  "meaning": "The image under a symmetry of the value order of a realized candidate is realized and hence is the same candidate by exclusivity. Restrict the candidates to the fixed maximal ones. This preserves realization and existence through realization. The concrete member common to this restricted domain exists at every world.",
+  "definition_ids": [
+    "20cb08ea-64f1-4536-b8d4-6df9fb131052",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "49d330b6-ffef-4e18-b170-3eb1cb0a0191",
+    "578df098-de9e-4e44-86f9-0299825fa7c6",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}
