@@ -84,3 +84,44 @@ causal premises matter separately. Once the maximal-being assumptions of
 `bf55a409` are granted, asymmetry at maximal targets suffices there with
 inhabitedness, contingent dependence and excluded middle. Counting compactness
 as additional support for that inference would overstate the case.
+
+## If only contingent individuals must occupy a region
+
+[Stipulations](../../TruthCore/Causality/ContingentLocation.lean) ·
+[Proofs](../../TruthCore/Results/Causality/ContingentLocation/Solution.lean) ·
+[Records](../../specs/contingent-location.toml).
+
+One can reject the demand that **every** actual concretum occupy a
+region of the supplied frame but keep the demand for contingent ones
+(`6d526736` with `Located F`). A contingent individual here exists at the
+selected world and is absent at some accessible world. The restriction
+theorem `9d65331c` works for any thesis predicate. In the N2 comparison
+use CONCRETE_6 for the same classifier throughout. The models stipulate
+that both individuals have esse in re here. Neither occupancy nor
+grounding defines that classifier.
+
+Given a path to an unlocated root (`d5770df2`), this restriction suffices
+with excluded middle for a necessary actual root (`b8994f9e` to
+`d516423a`). The absence of that very root at an accessible world would
+make it contingent and therefore located. There is also a shorter inference
+when the path came from coverage of all occupants. Coverage and the
+restriction already entail contingent grounding (`ec8bc28b` to
+`c71c068c`). They cannot provide independent confirmation of that same
+condition merely by using a path.
+
+In `switchTest` (`0064b5fb`), an unlocated root grounds the sole
+occupant. Only one of the two exists at the other world. If the root
+remains, the occupant is contingent and the restriction holds even though
+N2 fails. If the occupant remains, the root is contingent. The path and
+coverage still hold while the restriction and the necessary-root conclusion
+both fail. This switches the alternative population without an empty world.
+
+My assessment on 2026-12-12 is that a reason to require location of all
+contingent individuals would have to explain why an unlocated concrete
+individual cannot be absent elsewhere. With excluded middle that is
+already the content of the restriction, by contraposition. Examples of
+contingent occupants do not test it at the very individuals in question.
+The restricted claim allows a necessary unlocated individual, so it leaves
+room for the conclusion. It is an open assumption. A reason connecting
+possible absence to occupation that also applies to a proposed fundamental
+supplier would merit reassessment.

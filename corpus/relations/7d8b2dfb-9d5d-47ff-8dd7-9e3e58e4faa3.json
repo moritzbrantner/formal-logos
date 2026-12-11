@@ -1,0 +1,12 @@
+{
+  "id": "7d8b2dfb-9d5d-47ff-8dd7-9e3e58e4faa3",
+  "label": "N2 strengthens its restriction to contingent individuals",
+  "subject_kind": "statement",
+  "subject_id": "41ae1d27-391f-530e-a65c-4e2b2ef4b08e",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "6d526736-79b0-4331-b798-ee4d20b38325",
+  "verification_result_id": "9d65331c-24fb-47e3-9478-6e486d56fbad",
+  "strictness_result_id": "0064b5fb-2ca1-47c6-b8b7-060f47b43dde",
+  "note": "Use the same profile classifier, world and thesis predicate throughout. When the root exists at both worlds, only the occupant is contingent. The other individual violates N2."
+}

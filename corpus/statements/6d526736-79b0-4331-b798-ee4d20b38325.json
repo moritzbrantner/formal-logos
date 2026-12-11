@@ -1,0 +1,17 @@
+{
+  "id": "6d526736-79b0-4331-b798-ee4d20b38325",
+  "label": "The thesis predicate holds of each contingent CONCRETE_6 individual here",
+  "paraphrase": "Analyst restriction. At the selected world every CONCRETE_6 individual that exists here but is absent from some accessible world satisfies the supplied predicate. The application takes this predicate to be occupying a region in the SPATIOTEMPORAL_2 sense in one frame. It makes no demand on the remaining individuals.",
+  "lean_declaration": "TruthCore.Causality.ContingentLocation.Restricted",
+  "definition_ids": [
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "008cb21a-256c-5a90-822c-acd4591d699a"
+  ],
+  "disambiguation_ids": [
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

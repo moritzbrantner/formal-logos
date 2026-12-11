@@ -1,0 +1,10 @@
+{
+  "id": "55f8f770-44d0-4297-a9da-1780eed87e08",
+  "label": "Test the inference to a necessary actual root from a path outside the frame",
+  "subject_kind": "argument",
+  "subject_id": "4afc5e51-6c1e-472a-9f39-810d4ae6a968",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "note": "Hold coverage and the path fixed while reversing which individual exists at the other world."
+}

@@ -123,6 +123,7 @@ public import TruthCore.Results.Causality.ContingentBeingNode.Solution
 public import TruthCore.Results.Causality.ContingentBeingNodeReconciled.Solution
 public import TruthCore.Results.Causality.ContingentComingToBe.Solution
 public import TruthCore.Results.Causality.ContingentConeRoot.Solution
+public import TruthCore.Results.Causality.ContingentLocation.Solution
 public import TruthCore.Results.Causality.ContingentRecipients.Solution
 public import TruthCore.Results.Causality.ContingentTotalityCause.Solution
 public import TruthCore.Results.Causality.ContractiveBorrowedPower.Solution

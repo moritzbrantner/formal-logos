@@ -1,0 +1,11 @@
+{
+  "id": "9d65331c-24fb-47e3-9478-6e486d56fbad",
+  "label": "Restrict the thesis predicate of N2 to contingent individuals",
+  "argument_id": "6374510c-7084-496d-bc51-5dd77e4e0a83",
+  "challenge_module": "TruthCore.Results.Causality.ContingentLocation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ContingentLocation.Solution",
+  "theorem": "TruthCore.Results.Causality.ContingentLocation.restrict",
+  "comparator_config": "results/9d65331c-24fb-47e3-9478-6e486d56fbad/comparator.json",
+  "status": "solution-present",
+  "description": "This direction holds for any supplied predicate. See docs/notes/compact-ancestry.md."
+}
