@@ -46,9 +46,12 @@ would entail the existence of a lower fact in the same class. The conclusion
 The same supplied predicate is used throughout. The older paraphrase of
 `82eeeb3c` appeals to causal capacity (CONCRETE_AND_ABSTRACT_5), which
 would require a bridge from causing to having the capacity. The intended
-interpretation here is CONCRETE_AND_ABSTRACT_6, existence in re. Using
-that interpretation still requires calibration (`2d9807a5`). The proof
-assumes the cause condition on the supplied predicate directly.
+interpretation here is CONCRETE_AND_ABSTRACT_6, existence in re. The proof
+assumes the cause condition on the supplied predicate directly. A full
+calibration still needs both directions. The open `2d9807a5` gives only
+`InAct x esse → m.concrete x`. That direction alone cannot infer esse in re
+from the concrete predicate. The later maximum argument obtains act at esse
+from existence at w via `0436de86`.
 
 ## What changes if a contingent supporter is allowed?
 
@@ -87,6 +90,11 @@ to be globally weaker.
 
 ## Paths onward
 
+Throughout this argument a maximum at esse is an individual in act at
+esse with none greater there. This weak sense of maximality allows
+incomparable individuals. It does not assert that the maximum outranks
+every other individual.
+
 - `underived` (`eda1c6b5`) extends the same root's exclusion of existing
   concrete supporters to every carrier world (`0bdcf366`) by coverage
   `df42581f`. Coverage can substitute a different actual supporter.
@@ -104,8 +112,16 @@ to be globally weaker.
   `b26c10a0` and component exclusion `09c6d5f0` yield the remaining naming
   conditions via `reducedDescription`. The open full naming rule `1ec205ed`
   bridges GOD_1 to GOD_4. The proof applies it to that same individual.
-  Its conclusion `8626f8a5` states existence alone. None of these steps
-  derives agency or the rule that identifies this description with God.
+  The naming calculation uses only its actual roothood, as supplied by
+  `dc397705` for some witness. Starting from `d516423a` allows the same
+  necessary witness to be used for uniqueness, coverage and naming.
+  The conclusion `8626f8a5` states only `∃ x, IsGod x`. It retains neither
+  existence at w nor NECESSARY_2 as a separate conjunct.
+  The earlier helper `GradesAtBeingRoutes.godOfRootAtBeing` takes the
+  genus cause principle in every respect. Here that principle and the
+  grade premise are each restricted to esse. Universal transfer still
+  concerns all perfections. None of these steps derives agency or the
+  rule that identifies this description with God.
 
 ## Provisional assessment
 
