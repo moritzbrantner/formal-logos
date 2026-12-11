@@ -4,7 +4,8 @@ This repository advances substantial arguments through small verified research s
 
 | Task | Document | Standing |
 | --- | --- | --- |
-| Where to start; what each document under `docs/` is and whether it binds; where the live handoff is | [Docs map](docs/README.md) | Read first |
+| Where to start; what each document under `docs/` is and whether it binds | [Docs map](docs/README.md) | Read first |
+| What is in progress, what waits for the owner, the next step | [Current handoff](docs/handoff.md) | Read first; the coordinator keeps it current |
 | Research selection, judgment, challenge, integration; worker ownership; lanes; issues and PRs; source ingestion | [Systematic corpus loop](docs/systematic-corpus-loop.md) | Follow (the canonical method) |
 | Retrieval, worker environment, generated shared files, formalization steps, verification commands, self-sweep, sense/rival comparison, naming, full invariant wording | [Agent operations](docs/agent-operations.md) | Binding (moved from this file, #2183) |
 | Selected configuration comparison | [Configuration elimination loop](docs/configuration-elimination-loop.md) | Follow when selected |
@@ -173,7 +174,7 @@ Workers use the coordinator's checked environment and a warm clone ([worker envi
 1. **Report changes** (a finding, decision, failure, merge or blocker), not unchanged plans, status or check inventories; one short verified-wait update during a long wait.
 2. **Timings only when relevant** (requested performance work, an unexpectedly slow run); omit routine startup/build histories and unavailable-metric disclaimers, which stay in CI or command logs.
 3. **Focused PRs:** problem, change, premise effects, essential validation, remaining gaps, with the claim/type self-sweep and computed `frontier-diff`; link check evidence instead of narrating runs, adding a reproduction command if needed.
-4. **One current handoff,** kept by the coordinator (for epic #143 it is the latest "Handoff" comment on that issue; no file in the repository is the handoff): exact head/branch, open work, verified and unverified scope, next step. Workers return a delta and references; the handoff links rather than copies.
+4. **One current handoff,** the file [docs/handoff.md](docs/handoff.md), edited by the coordinator alone in the PR that changes the state it describes or at the end of a session (owner decision, 2026-12-11; a handoff comment on an issue is detail the file links to, never the handoff itself): exact head/branch, open work, verified and unverified scope, next step. Workers return a delta and references; the handoff links rather than copies.
 5. **Preserve research substance** (sources and locators, interpretations, rejected approaches and reasons, counterexamples, proof boundaries, gaps) in existing records or linked notes; shorter reporting must not remove it or replace it with chat history, temporary logs or duplicated progress narratives.
 6. **Trust completed work** (owner instruction, 2026-10-28): reuse reports and check evidence for unchanged inputs and dependencies; focused diagnostics in development, final CI for the delivered revision; no repeated full builds, binding, Comparator, NanoDa, test suites or review rounds at each handoff. Rerun affected checks for relevant changes, concrete failures or unresolved findings. Self-sweep a batch before its first push; combine related findings into one PR where practical.
 

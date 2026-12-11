@@ -1,6 +1,6 @@
 # The Catholic case: program, decisions, and working method
 
-This document records the program of the campaign tracked in epic #143: what the owner decided and how the work is run, so that a new session on any machine can continue without the previous session's local notes. It is not the handoff. The current snapshot of open work lives in the latest "Handoff" comment on #143. GitHub issues and PRs remain the work state. [Original PR #177](https://github.com/moritzbrantner/formal-logos/pull/177)
+This document records the program of the campaign tracked in epic #143: what the owner decided and how the work is run, so that a new session on any machine can continue without the previous session's local notes. It is not the handoff; the current state of open work is in [handoff.md](handoff.md). GitHub issues and PRs remain the work state. [Original PR #177](https://github.com/moritzbrantner/formal-logos/pull/177)
 
 ## Goal
 
@@ -87,6 +87,7 @@ Each row is one file in [`decisions/`](decisions/) (`<date>-<NN>-<slug>.md`: fro
 | 2026-12-10 | **One Common Language For Rivals.** Rivals are stated in the corpus's own sense-labelled vocabulary. When a rival needs a meaning the corpus lacks, add that sense (DEF record, a disambiguation relating it to the existing senses, and its own Lean declaration), then state the rival with it; never squeeze a rival into an existing sense (a strawman) or keep it only in the proponent's terminology (their wording stays as claim evidence). | "owner direction, 2026-12-10 (AGENTS.md encode-first rules; recurring defects item 14 in `docs/systematic-corpus-loop.md`)" |
 | 2026-12-11 | **Logic first is the standing default.** Formalization and consequence come first in all work, not only in the Carneades.org campaign or a named phase: a new formalization may be an analyst formulation with attribution deferred, and the full source path applies only to a claim attributed to a source. A statement or result named after an author stays labelled an analyst formulation until its attribution is recorded. Supersedes the campaign and phase scoping of the 2026-11-05 logic-first direction and source-first priorities in older briefs. | "owner decision, 2026-12-11 (AGENTS.md, Logic first)" |
 | 2026-12-11 | **The God-existence focus stays active; lane B is paused.** The 2026-11-17 research focus (the existence of God and the explicit bridges to divine attributes) continues. Lane B (stage 3: history and the New Testament) starts no new work until that phase is selected; its directory ownership is unchanged. | "owner decision, 2026-12-11 (AGENTS.md, Current research focus; Lanes)" |
+| 2026-12-11 | **The current handoff is a committed file.** `docs/handoff.md` replaces handoff comments on GitHub issues as the one current handoff. The coordinator alone edits it, in the PR that changes the state it describes or at the end of a session; it links to evidence and to detailed issue comments instead of copying them. Reason: two cold-start tests showed that a new session could find the rules but not the current state, because the newest handoffs were comments on different issues. | "owner decision, 2026-12-11 (AGENTS.md, Concise reporting and persistence; `docs/handoff.md`)" |
 <!-- END GENERATED -->
 
 ## Modeling decisions worth knowing
@@ -156,8 +157,8 @@ Existing statements, definitions, results, attempts, sources and linked subject
 notes retain their own evidence status. The closed issue remains a permanent
 link to its full original brief, witness references and earlier findings.
 Resume a direction by checking its current dossier and evidence first, then
-opening or reopening **one bounded investigation** in the [current #143
-handoff](https://github.com/moritzbrantner/formal-logos/issues/143). This
+opening or reopening **one bounded investigation** through the [current
+handoff](handoff.md). This
 paragraph is research context in the existing case note, **not a second task
 registry**. Existing active issues #345 (Fourth Way) and #349 (ground logic)
 remain open despite their historical connection to the deferred prior-art survey.
