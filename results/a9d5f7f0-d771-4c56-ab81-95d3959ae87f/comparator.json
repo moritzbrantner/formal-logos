@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.RootDescription.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootDescription.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.RootDescription.forgetName"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

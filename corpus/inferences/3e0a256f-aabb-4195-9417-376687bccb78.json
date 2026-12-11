@@ -1,0 +1,12 @@
+{
+  "id": "3e0a256f-aabb-4195-9417-376687bccb78",
+  "label": "Remove the name and the attribute field from the classical root conclusion (inference)",
+  "input_statement_ids": [
+    "da3facd6-008e-5e76-92fa-677350c2dfdb"
+  ],
+  "output_statement_id": "f70d202f-d440-4ac0-ad83-4fe475c419c0",
+  "rule": "Restrict the conclusion to the description",
+  "meaning": "Retain the same individual and eight attributes. Any second witness would be another actual root. The uniqueness already given for roots excludes it.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

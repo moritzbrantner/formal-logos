@@ -1,0 +1,11 @@
+{
+  "id": "1230877b-e764-4cef-8e4a-f91a9b794354",
+  "label": "Test every assignment of the name and the attribute field",
+  "argument_id": "3f7416fc-5954-4cb5-8eac-18cdee03ae30",
+  "challenge_module": "TruthCore.Results.Causality.RootDescription.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootDescription.Solution",
+  "theorem": "TruthCore.Results.Causality.RootDescription.checks",
+  "comparator_config": "results/1230877b-e764-4cef-8e4a-f91a9b794354/comparator.json",
+  "status": "solution-present",
+  "description": "The field for classical attributes is unconstrained away from the source in this test. The model tests the description and its relation to the two fields. See docs/notes/root-description.md."
+}

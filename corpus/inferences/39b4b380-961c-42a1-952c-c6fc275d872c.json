@@ -1,0 +1,10 @@
+{
+  "id": "39b4b380-961c-42a1-952c-c6fc275d872c",
+  "label": "Test every assignment of the name and the attribute field (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "92b39bbf-84e6-4c24-a6c3-581a1c0f0550",
+  "rule": "Compare the extension of each field with the actual roots",
+  "meaning": "Use uniqueness among roots and uniqueness among those named God to identify the two extensions. Recover the ninth attribute in the reverse direction. Apply the comparison to all assignments of the two fields with the same four roles.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

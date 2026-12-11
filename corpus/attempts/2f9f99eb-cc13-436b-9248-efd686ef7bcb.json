@@ -1,0 +1,29 @@
+{
+  "id": "2f9f99eb-cc13-436b-9248-efd686ef7bcb",
+  "label": "Hold the description fixed and vary the name and attribute field",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "f70d202f-d440-4ac0-ad83-4fe475c419c0",
+    "92b39bbf-84e6-4c24-a6c3-581a1c0f0550",
+    "017befa2-6ac0-52d2-b49c-d1d10507c2cf",
+    "da3facd6-008e-5e76-92fa-677350c2dfdb"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "The projection from the named classical conclusion is strict. On the fixed populated model arbitrary assignments yield that conclusion exactly when the name applies to the source alone and the attribute field holds there. Changing either requirement can preserve the entire description while defeating the identification. The naming route separately supplies both under its rules. See docs/notes/root-description.md.",
+  "evidence": [
+    "77424256-59cc-49b8-82a5-06b135a65a9a",
+    "d04c0d70-0bbc-4a20-89e3-e1ef98e455fd",
+    "1230877b-e764-4cef-8e4a-f91a9b794354",
+    "a9d5f7f0-d771-4c56-ab81-95d3959ae87f"
+  ],
+  "blocker": "The model leaves open which signature fits reality. The move to both capacities still needs the cognitive premises or independent support.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

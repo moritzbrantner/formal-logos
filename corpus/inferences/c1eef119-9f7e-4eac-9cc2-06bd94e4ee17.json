@@ -1,0 +1,18 @@
+{
+  "id": "c1eef119-9f7e-4eac-9cc2-06bd94e4ee17",
+  "label": "Identify the described root with the one GOD_4 under the naming premises (inference)",
+  "input_statement_ids": [
+    "f70d202f-d440-4ac0-ad83-4fe475c419c0",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "4c79298d-ee09-5e99-9ced-1be92c19b4cc",
+    "818a73cc-249d-5f9b-9c34-aee1f2cbf333"
+  ],
+  "output_statement_id": "da3facd6-008e-5e76-92fa-677350c2dfdb",
+  "rule": "Exclude a second maximum before applying the two rules about the name",
+  "meaning": "A distinct maximum would cause the being of the root and thereby ground it. Apply the naming rule to the sole maximum with the required causation and exclusion of component status. Every God must be maximal and therefore identical with it. The rule for all nine attributes supplies the field of the signature.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
