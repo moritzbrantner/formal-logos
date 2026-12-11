@@ -27,12 +27,12 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-The [current comparison](notes/producer-transfer.md#which-alternatives-does-the-combined-proof-exclude)
-is conditional. The most useful further test is whether a realization
-rule can explain this outcome when the same ranking permits others, under
-the same requirement for an explanation of a personal choice. An earlier
-individual's existence need not settle the outcome either. Keep #2145
-lanes 2–5 deferred.
+Test whether either a personal decision or an impersonal draw has
+independently specified inputs that explain this population under the
+same ranking. Trace any needed concrete bearer through the
+[ancestry disjunction](notes/existence-ancestry.md). Test whether a
+stage can contribute something of its own while receiving other inputs.
+Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -96,13 +96,47 @@ shows exactly what the rule demands of a proposed name in each table.
 The naming and cognitive premises remain open. No result establishes the
 case root.
 
-## Continuation from 77c3aafe0
+## Local continuation on 2026-12-12
 
-The realization test concerns `8828e960` and the symmetry demand
-`ac744eb8`. It asks whether a ranking and a rule can account for a
-specific result, applying the same test to a personal chooser. The
-separate descent question concerns `b0a92232` on the way to `d516423a`.
-Can a condition on only the relevant explanation paths suffice in the
-presence of infinite chains? The first test needs no descent premise.
-The second concerns reasons for existence independently of any ranking.
-The shared semantic baseline is `77c3aafe0`.
+Evidence through `029358b68`, baseline `77c3aafe0`. Analyst formulations.
+
+- [Local descent](notes/local-descent.md) can replace global factivity and
+  well-foundedness in the ancestry proof. It requires truth of all earlier
+  existence facts and accessibility among them at one contingent starting
+  fact. The [worked proof](../TruthCore/Results/Causality/NamedNecessity/Applications.lean)
+  keeps one individual from this descent through causal transfer and
+  naming to `6ff7aeda`. It also checks a joint model. The step from a
+  maximum to a universal cause and the naming rule remain open.
+- [Named necessity](notes/named-necessity.md) separates the actual
+  description from existence elsewhere. Grant a named individual,
+  an actual concrete root, finite grounding reach from every named
+  individual to all actual concreta and excluded middle. Then grounding
+  of every contingent actual concretum and necessary existence of a
+  concrete GOD_4 imply each other. The return through `42be3799` adds
+  no warrant for contingent dependence. Even the nine predicates in the
+  control permit the source to be absent elsewhere.
+- [Compact ancestry](notes/compact-ancestry.md) gives finite paths from
+  roots despite possible infinite chains. Compactness, closed ancestry
+  and acyclicity remain assumptions. Coverage of located occupants then
+  excludes occupant N2 in an inhabited population. If every contingent
+  concretum is located, the unlocated root is necessary. A located
+  fundamental field can instead accept the path argument through root
+  access and contingent grounding while denying coverage of all occupants.
+- [Selection inputs](notes/selection-inputs.md) sharpen the X1 comparison.
+  Under equal lower sets for maxima and permissive realization, an
+  equivariant selector with a fixed input giving a maximal population
+  forces exclusive, invariant realization. A symmetric distribution
+  can still allow different outcomes. Neither a primitive draw nor a
+  primitive decision earns preference from the table alone.
+
+I provisionally favor local descent over global termination for the
+existence argument because it tolerates unrelated regresses and keeps
+the same witness. This preference concerns the scope sufficient for
+the inference. Adequacy of an explanation by a prior individual's
+existence remains a separate question. A concrete earlier individual
+or a further contingent existence fact must actually occur in the
+reason paths for the ancestry premise. The ranking alone cannot meet
+that demand merely by specifying which outcomes are maximal.
+The two tests of independent inputs and received contributions above
+would bear on whether to accept it. No unconditional verdict on God
+or on whole rival worldviews follows.
