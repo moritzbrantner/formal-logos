@@ -131,22 +131,24 @@ is impossible. That proves agreement by applying the condition in both
 directions. The score and general condition are each sufficient. Only
 agreement enters the selection proof.
 
-Result `78808cbd` proves that exchanging two such maxima preserves every
-comparison. No candidate outranks either, and they outrank the same candidates.
+In the proof of `78808cbd`, `uniqueMaximum` exchanges the realized maximum
+and another maximal candidate while preserving every comparison. No candidate outranks either, and they outrank the same candidates.
 Under the earlier `72b709be`, `ee77f0af` and `ac744eb8`, the realized candidate
 is maximal and fixed by every such exchange. Thus at any world with those
 conditions it coincides with every maximal candidate. Given `b29544e1`, any
 individual present anywhere is present everywhere. The conclusion excludes
 `8828e960` for **every** supplied concreteness predicate. It also rules out
-a witness to `c94b5446` on this same ontic frame. This concerns variation in
+a witness to `c94b5446` on the same roster with the same `ExistsAt` and
+accessibility relation. This concerns variation in
 individual existence. No result forbids variation of all other facts.
 
 The constant c assignment under `better .cBetter` satisfies the premises, with
 one individual present and another absent at the selected world. The changing
 assignment under `isolatedD` satisfies the other conditions with bare X1, since
 c outranks z and d does not. These structural controls show the role of the
-order premise. The first leaves the individual roster and the world domain
-distinct, and neither control interprets an agent or establishes a possible
+order premise. In the first, the fixed roster includes an individual absent
+from the population at world false. Both the roster and the domain of worlds
+are `Bool`. Neither control interprets an agent or establishes a possible
 population in reality.
 
 Result `2a2ba3d3` supplies the common member `3853f342` from the same
@@ -171,12 +173,23 @@ lack a common measure. It is effective in the checked `isolatedD` example
 because the two maximal candidates differ in their comparisons with z.
 
 A personal choice subject to the same constraints also excludes **every**
-contingent individual. The necessary individual gained on this route cannot
-be combined on that frame with a route requiring such an individual to be
-contingent, even if a different individual was intended as the contingent
-witness. A proposal that an exercise selects freely among tied candidates
+contingent individual. It is the full selection argument's premises that
+conflict with the existence of even one contingent individual on the same
+roster, existence and accessibility data. A necessary individual by itself
+can coexist with other individuals that are contingent. A proposal that an exercise selects freely among tied candidates
 can deny invariance of the outcome, just as a permissive value law can.
 No comparative preference between the accounts follows. Reassess upon a
 defence of the common scale or of equal lower sets without a common scale,
 and upon a reason for demanding invariance of outcomes from one account
 that respects the other's proposed extra inputs.
+
+**Application to the producer derivation.** The worked Lean lemma
+`excludesProducerInput` in the same Solution applies `78808cbd` to a
+`ValueAccount` and `arenaOn` built on the identical profile. Under
+`c5c584d0`, `72b709be`, `ee77f0af`, `ac744eb8`, `b29544e1` and coherence
+`dfee0762`, it excludes `ef6ba28b`. Coherence carries truth of the
+individual's existence fact to its presence at the selected world, then
+carries presence at the alternative world back to truth there. No reason
+or producer principle is needed. This is a Lean application of the
+certificate outside its frozen type. The producer derivation `b843d79e`
+and this route cannot be counted as jointly applicable with those inputs.

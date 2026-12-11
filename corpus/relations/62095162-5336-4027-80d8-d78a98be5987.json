@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "c94b5446-e7e7-5b36-9bed-288959725526",
-  "note": "When the profile uses this same ontic frame, the conclusion excluding ContingentAt rules out any witness for SomeActualContingentAt. The extra order and realization premises remain open."
+  "note": "When the profile has this same roster, ExistsAt and accessibility relation, the conclusion excluding ContingentAt rules out any witness for SomeActualContingentAt. The extra order and realization premises remain open."
 }

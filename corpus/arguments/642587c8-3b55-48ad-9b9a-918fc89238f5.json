@@ -6,7 +6,7 @@
   "inference_ids": [
     "e1a964af-7302-45b1-b437-aba5009ba741"
   ],
-  "meaning": "Maximal candidates agree about all lower candidates when value is given by a single scale with a linear order. Given this agreement and exclusive invariant realization under REALIZATION_LAW_2, the candidate realized at one world must be identical to any candidate realized at another. Existence through realization then carries the existence of each individual to every world.",
+  "meaning": "Maximal candidates agree about all lower candidates when value is given by a single scale with a linear order. Given this agreement and exclusive invariant realization under REALIZATION_LAW_2, the candidate realized at one world must be identical to any candidate realized at another. Given existence through realization, each individual that exists at any world exists at every world.",
   "definition_ids": [
     "20cb08ea-64f1-4536-b8d4-6df9fb131052",
     "2dc3724c-be79-4811-bd7a-3dd559ea4d44",

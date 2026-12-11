@@ -111,4 +111,20 @@ theorem maximaCertificate : MaximaCertificate := by
       exact unique _ (fun y hy => hc (σ.symm y) (σ.symm_apply_rel.mpr hy))
     · exact fun _ _ => ⟨fun h => ⟨.c, rfl, h⟩, by rintro ⟨_, rfl, h⟩; exact h⟩
 
+/-- Worked application to the producer route. The value account and the
+fact arena use the original profile's very same existence and access data. -/
+theorem excludesProducerInput {W B X F : Type}
+    (m : TruthCore.Causality.BruteFoundationBoundary.Profile W B)
+    (rank : X → X → Prop) (realized : W → X → Prop) (members : X → B → Prop)
+    (holds : W → F → Prop) (exist : B → F) (explains : W → F → F → Prop) (w : W) :
+    let V : ValueAccount W B X := ⟨m.ontic, rank, realized, members⟩
+    EqualLowerSets V → PermissiveLaw V → ExclusiveRealization V →
+    InvariantRealization V → ExistenceThroughRealization V →
+    TruthCore.Explanation.PSRStrength.Coherent (arenaOn m holds exist explains) →
+    ¬ SomeContingentExistenceAt (arenaOn m holds exist explains) w := by
+  intro V hL hP hX hI hT coherent contingent
+  obtain ⟨b, hb, v, _, absent⟩ := contingent
+  have persist := ((maximaCertificate.2.2.1 W B X V hL hP hX hI).2 hT).1
+  exact absent ((coherent v b).mpr (persist w v b ((coherent w b).mp hb)))
+
 end TruthCore.Results.Explanation.ValueSelection.Maxima

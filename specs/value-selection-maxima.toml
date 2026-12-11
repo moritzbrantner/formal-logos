@@ -13,7 +13,7 @@ paraphrase = "OPEN analyst premise. For any two maximal candidates, each ranks a
 id = "Agreement of maximal candidates and the exclusion of contingent existence"
 lean = "MaximaCertificate"
 definitions = ["af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "ceda2436-55df-4e00-9cd2-2f1b19188c80", "2dc3724c-be79-4811-bd7a-3dd559ea4d44", "f1457903-8e70-48ec-8263-c5d36a0e740d", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "49d330b6-ffef-4e18-b170-3eb1cb0a0191", "578df098-de9e-4e44-86f9-0299825fa7c6", "20cb08ea-64f1-4536-b8d4-6df9fb131052", "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"]
-paraphrase = "Analyst certificate. A ranking by a single scale implies that maximal candidates rank above exactly the same candidates. Under this agreement, REALIZATION_LAW_2, exclusivity and invariance, every realized candidate is identical to every maximal candidate. With existence through realization, an individual that exists at one world exists at every world, so no individual is contingent. A finite model satisfies the conditions with a realized population. A second model without the agreement admits the bare value foundation."
+paraphrase = "Analyst certificate. If one candidate ranks above another exactly when its value is greater on a single scale with a linear order, then maximal candidates rank above exactly the same candidates. Under this agreement, REALIZATION_LAW_2, exclusivity and invariance, every realized candidate is identical to every maximal candidate. With existence through realization, an individual that exists at one world exists at every world, so no individual is contingent. A finite model satisfies the conditions with a realized population. A second model without the agreement admits the bare value foundation."
 
 [[argument]]
 id = "be8273b5-6753-4bbf-a03b-ce1891a3439d"
@@ -34,7 +34,7 @@ premises = []
 conclusion = "c38e3d06-20f8-4441-a158-863648358e71"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Exchange the maximal candidates, derive the same membership at every world, and check models with and without agreement"
-meaning = "Maximal candidates agree about all lower candidates when value is given by a single scale with a linear order. Given this agreement and exclusive invariant realization under REALIZATION_LAW_2, the candidate realized at one world must be identical to any candidate realized at another. Existence through realization then carries the existence of each individual to every world."
+meaning = "Maximal candidates agree about all lower candidates when value is given by a single scale with a linear order. Given this agreement and exclusive invariant realization under REALIZATION_LAW_2, the candidate realized at one world must be identical to any candidate realized at another. Given existence through realization, each individual that exists at any world exists at every world."
 description = "In the stated conditions no individual is contingent. This excludes the bare value foundation. A model with a single highest candidate satisfies the conditions. Without agreement about the lower candidates, the bare value foundation can hold even under exclusive invariant realization."
 
 [[argument.research_comparisons]]
@@ -55,7 +55,7 @@ subject_id = "642587c8-3b55-48ad-9b9a-918fc89238f5"
 predicate = "tests"
 object_kind = "statement"
 object_id = "c94b5446-e7e7-5b36-9bed-288959725526"
-note = "When the profile uses this same ontic frame, the conclusion excluding ContingentAt rules out any witness for SomeActualContingentAt. The extra order and realization premises remain open."
+note = "When the profile has this same roster, ExistsAt and accessibility relation, the conclusion excluding ContingentAt rules out any witness for SomeActualContingentAt. The extra order and realization premises remain open."
 
 [[relation]]
 id = "Agreement of maximal candidates tests the bare value foundation"
