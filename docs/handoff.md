@@ -30,10 +30,9 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 Test the move from one contribution to joint sufficiency. Compare the
 source path in [contribution descent](notes/contribution-descent.md)
 with the existing joint derivation results in ExplanatoryClosure.
-For the [description before naming](notes/root-description.md), test
-whether a root's possession of perfection can warrant intellect on the
-existing self-apprehension route without generalizing to all immaterial
-individuals. Keep #2145 lanes 2–5 deferred.
+For X1, test whether an explanation of the existence
+of a necessary individual by a distinct value fact would also show
+dependence in favouring, keeping the bearer fixed. Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -190,5 +189,5 @@ same signal permits the required matches. Neither table establishes
 such evidence for the world. The personal interpretation gains its
 force from combining priority, necessity and cognitive capacities in
 one witness. Its decisive remaining burden here is why a source with
-that causal role should understand anything. The earlier capacity
-models keep this question open even with a recipient who understands.
+that causal role should have the capacity to understand. The earlier
+capacity models keep this open even when the recipient has that capacity.
