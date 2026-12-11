@@ -1502,3 +1502,700 @@ rule alone cannot deliver existence. The conclusion depends on the
 other descriptive premises of the existence argument. No judgment
 about actual atheism, classical naming fidelity or the earlier
 assigned signature follows. No repairs requested.
+
+---
+pr: pending
+title: Restrict existence descent to one contingent starting point and test two kinds of regress
+kind: full
+reviewed: challenge c982fb9fe04743356b164f4d10918bbab32d0e2c against 77c3aafe0826451f01cf84e9604b19f24e6392ed, re-check 32a3bfbd0e91a1df8772e81afdfa7d05673b441a
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT at 32a3bfbd0 after re-check
+repairs: P1 on the premises and scope of minimality in 04f1fcc5, d06d58c5, a28b00db and the spec resolved at 32a3bfbd0, re-checked before integration
+records: 22816e09, 33d355de, 51d00079, d06d58c5, 02159131, 238e30e8, a28b00db, b870eaa5, cec67d97, 4067c2c1, 53eb4b5f, 04f1fcc5, 7dbdabbe, 993c5fb1, cc4fc7f8, 26e31bb4, 9429cd6e
+---
+
+# Independent semantic challenge of local descent at c982fb9fe
+
+**REPAIR.** I reviewed the local descent definitions, Challenge, Solution,
+Comparator configurations, spec, records, attempt 02159131 and
+[assessment](../notes/local-descent.md). All are analyst formulations.
+I inspected the upstream definitions and proofs and the supplied successful
+Comparator and NanoDa logs for the four results. I did not run builds.
+This review covers the branch's proposed findings. It leaves integrated
+verification and any later synthesis to their own checks.
+
+## P1. State the scope of minimality and the whole starting bundle
+
+The first sentence of the description of 04f1fcc5 and the matching
+meanings of d06d58c5 and a28b00db said that local descent and ancestry
+give a minimal existence fact of a concrete individual present at w and
+throughout its accessible worlds. Both premises can hold vacuously in
+the absence of contingent existence facts. Agreement with existence
+is also a separate premise. The typed lists were correct.
+
+Even with all the premises, minimality is restricted. Consider two
+mutually accessible worlds with a necessary nonconcrete individual a,
+a necessary concrete b and a concrete c present only here. Use coherent
+designated facts, reasons a → b → c between their existence facts here,
+no other reasons and no grounds. This illustrative assignment permits
+the required ancestry for c and finite descent. The necessary concrete b
+has an earlier existence fact, that of a. The proof's predicate excludes
+a because its fact is neither contingent nor that of a concrete individual.
+The wording should name the starting assumptions and exclude earlier
+existence facts of concrete individuals, then invoke the support path
+premise. No formal addition is needed.
+
+## Evidence and comparison
+
+- **9429cd6e and 7dbdabbe.** The antecedent is existential. The witness
+  selected in the consequent may be any contingent existence fact
+  satisfying both requirements. It need not be a previously specified
+  individual's fact. The positive-length path in `Earlier` runs between
+  designated facts at w, possibly through other facts. No injectivity,
+  transitivity of explanation, temporal ordering or production is assumed.
+  The pullback along the fact map uses `RootDescent.acc_of_map` and
+  well-foundedness of the transitive closure. The first edge supplies
+  truth of its input by factivity. Thus b0a92232 suffices, with factivity
+  at every world and well-foundedness at w. The first control proves the
+  failed converse at the same arena and world for 53eb4b5f.
+- **993c5fb1 and 04f1fcc5.** The common inputs are dfee0762, 9429cd6e,
+  a96fb7a4 and ef6ba28b. In `minimalConcrete` the predicate passed to
+  `RootDescent.acc_exists_minimal` retains the path to the selected fact
+  and the concrete-or-contingent restriction. Concatenation keeps the
+  predecessor demanded by ancestry within that predicate. The selected
+  fact is true by contingency and earlier existence facts are true by
+  the local premise. Coherence and classical reasoning then yield the
+  same concrete individual at w and every accessible world, b19ffd92.
+  The proof of d516423a adds 2aa97789. If grounded, this individual
+  would have some actual concrete ground with a path into its existence
+  fact. There is no requirement that every ground furnish a path.
+  Roothood concerns actual concrete grounds at w alone. Neither the
+  uniqueness of the witness nor the attribute and naming bridges follow.
+- The linked definitions distinguish FACT_VERSUS_BEARER_CONTINGENCY_1
+  (0671e02a), bare admitted reasons (179d4557), fact truth (070437c5),
+  existence at a world (f1457903) and NECESSARY_2 (38b92bb6). This
+  preserves the distinction of sense from arena in the reviews of
+  [#2399](pr-2399.md) and [#2431](pr-2431.md). Concreteness is a fixed
+  predicate. The profile does not make it an account of materiality.
+  The actual grounding edge a1b2e330 and root 52352824 are independent
+  of the reason relation until an explicit premise connects them.
+
+## Reuse and controls
+
+The closest derivations are `ExistenceAncestry.necessaryConcrete`
+(c6d4c3e3) and `actualRoot` (5797c524). Both and their private
+minimality argument require b0a92232. They cannot supply the restricted
+proof in the mixed example. The path expression in a96fb7a4 is precisely
+the one named `Earlier`. The new work keeps that relation and changes
+which starts must be accessible and where truth is available. The
+global route remains available. Deriving ancestry from the producer
+bundle through 64b4d442 retains that bundle's stronger premises.
+`SelectedAccountAccessible` (ebae7bbe, result 314ac1cd) orders direct
+reasons between contingent members of an account. `SelectedAncestry.Cone`
+(result ef1815c4) tracks actual concrete grounding ancestry. Neither
+orders the same endpoints by arbitrary nonempty reason paths.
+
+I checked 26e31bb4 against the actual assignments in `DescentControls`
+and proof cc4fc7f8. The tests edge 4067c2c1 is appropriate.
+
+- In the mixed example, left-summand predecessors of 2 decrease in
+  level. The right-summand chain enters 2 and admits no left-summand
+  predecessor. Thus full reason accessibility fails there even though
+  restricted accessibility holds. The successor chain above 3 defeats
+  restricted accessibility at 3. Individuals 0 and 1 exist in both
+  worlds. Grounding 1 by 0 exercises the support premise, with a direct
+  reason path. This tests a live case in addition to strictness.
+- The successor regress imports `ExistenceAncestry.checks` (b6632b24).
+  Every existence fact here has a true reason and the reason guarantees
+  the target whenever true across accessible worlds. The other world is
+  empty, making that implication vacuous there. This is a structural
+  test of formal sufficiency, with no conclusion about adequate explanation
+  or a requirement that every world be populated.
+- The last profile combines `bareE` with `links false`. Its one edge
+  starts at the false existence fact of individual `true`. The
+  well-founded relation comes from b6632b24 and absence of a necessary
+  concrete individual from `Control.bare_no_necessary`. Restoring
+  factivity would eliminate this assignment. Both negative examples
+  have empty grounding and satisfy the support path premise vacuously.
+  They test omission in the stated bundle, without a claim about all
+  routes. The reported failure to encode the truth projection in the
+  omission search carries no evidential weight.
+
+## Assessment
+
+The scribe example motivates truth for reports of actual contributions.
+The manuscript comparison distinguishes originating a reading from
+transmitting other material. It supplies no general inference to
+termination of every relevant path, even for one selected individual.
+The preference for the local premise is defensible for this inference
+because the proof tolerates the mixed case. Its application remains
+open. The strongest regress considered can offer each member a true,
+modally sufficient reason while treating an explanation of the whole
+as a separate demand. Whether a stage can contribute independently
+while receiving other inputs is a relevant revision test for personal
+and impersonal sources alike. No rival defeat or root closure follows.
+
+---
+
+# Re-check of 32a3bfbd0
+
+**ACCEPT.** I compared the complete delta from c982fb9fe. The spec
+and the three affected fields now state coherence, a contingent existence
+fact, local descent and ancestry. They exclude an earlier existence fact
+of a concrete individual and apply the support path premise separately.
+The example with a nonconcrete predecessor is compatible with that
+claim. P1 is resolved. No proof, premise list, control, judgment or
+other record changed in this repair.
+
+---
+pr: pending
+title: Test what selects a population under a symmetric ranking (#2145)
+kind: full
+reviewed: 9a0232a69644f0c1cf6370bceab8236546979cc8 challenge against 77c3aafe0826451f01cf84e9604b19f24e6392ed, 67f1acdf867371c22b14fc5eb9efd9ede477bfff re-check
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check of 67f1acdf8)
+repairs: 67f1acdf8 restored equivariance, distinguished presence from membership and assigned exclusion to maximality. All re-checked.
+records: 4ad7d53c, 74fc7340, 88312197, 43334300, 92659621, 6216d987, 9aae2e9e, b31470aa, 8e4e96af, fffc2d39, 616e08bb, 88e84bd7, e9897534, 3db8c255, ed2c626a
+---
+
+# Independent semantic challenge of 9a0232a69
+
+I compared the statements, definitions, arguments, inferences, results, relations,
+attempt, spec, note, Lean modules and Comparator configurations to 77c3aafe0.
+I inspected the supplied verification logs for 88e84bd7, 616e08bb and e9897534,
+which record successful builds and NanoDa acceptance. I did no builds. This
+review concerns semantic scope. The local ValueSelection and Maxima reviews
+in `docs/notes/foundation-comparison-review.md` distinguish changing the
+realized population from changing identities. That distinction matters again
+here. The committed review search returned no earlier findings on the queried
+selection records.
+
+## Repairs requested
+
+1. **P1, missing condition.** Relation 8e4e96af says bare X1 requires input
+   movement for every selection of a maximal candidate. The second conjunct
+   of `InputCertificate` in 3db8c255 requires equivariance under every ranking
+   symmetry as well as equality of lower sets. Take the same `Pair.table`,
+   choose c constantly and let every recoding be the identity. Bare X1 and
+   equality of the lower sets remain true, the output is maximal, and the
+   input never moves. This selector violates equivariance at the exchange
+   of c and d. Restore the conditions in the relation and spec.
+2. **P1, witness scope.** Result e9897534 describes membership as failing at
+   another world. The field `inhabits` in af6cdca4 has no world argument.
+   The first individual remains a member of c. At (false,true) the realized
+   candidate is d and that individual is absent. State the existence change
+   with the realized candidate in the comparison witness and spec.
+3. **Judgment clarification.** In the provisional assessment credit the
+   permissive requirement to select only maximal candidates for the exclusion
+   of inferior candidates. A uniform law on all candidates would respect every
+   permutation while giving z and omission positive mass. Symmetry alone
+   cannot earn that credit.
+
+All three findings concern wording. I accept the Lean consequences as scoped.
+
+## Premises, strength and downstream identity
+
+Definition 92659621 and premise ed2c626a quantify over ranking symmetries
+with a supplied family of input permutations and a single total selector.
+Equivariance af3c27e5 holds everywhere. One datum is fixed by all the
+permutations at once and selects an undominated candidate. No group law,
+actual supply of that datum or agreement with realization is required.
+
+For 4ad7d53c and 74fc7340 the frozen signatures and inferences 9aae2e9e
+and b31470aa preserve ed2c626a, c5c584d0 (equal lower sets, ceda2436)
+and 72b709be (REALIZATION_LAW_2, 2dc3724c). The fixed datum gives a
+fixed maximum 578df098. The auxiliary account realizes it alone everywhere.
+That assignment is permissive, exclusive and invariant, so 78808cbd
+identifies this maximum with each undominated candidate at any supplied
+world. The ranking is unchanged and no auxiliary existence assumption
+enters. Each original realization is undominated, so it is fixed (49d330b6,
+88e84bd7, `invariantOfFixedInput`) and any two coincide (20cb08ea,
+616e08bb, `exclusiveOfFixedInput`). Both conclusions are universal over
+worlds and vacuous on an empty world type. A world is supplied in the
+bare-X1 argument and the downstream application.
+
+These are two uses of the same uniqueness argument. On the singleton
+input domain the fixed-input requirement already entails a fixed maximum.
+The `constantC` control under `better .cBetter` witnesses consistency.
+The premise carries substantial content and need not be independently
+credible for tied populations. No claim of minimality is licensed.
+
+The application to 2a2ba3d3 retains b29544e1 (existence through realization,
+fb2e89e1) and 56f68b40 on `HasEsseInRe InAct esse`, CONCRETE_AND_ABSTRACT_6
+under 623ddbf6. Then 7fd2415a takes 3853f342 with the same account and
+predicate, permissive law, exclusivity, existence through realization and
+invariance. This preserves the same individual in b19ffd92. The table's
+stipulated classification of both individuals gives no calibration of that
+predicate. Frontier relabeling of ac744eb8 or ee77f0af cannot discharge
+ed2c626a or establish the case.
+
+## Certificate, controls and rival
+
+Argument 88312197 and inference 6216d987 have no external hypotheses.
+The implications are inside `inputCertificate` (e9897534). Its general
+probability law reindexes the mass over each fiber by a supplied
+mass-preserving permutation, using equivariance and injectivity of the
+output permutation. It makes no frequency or physical chance claim.
+For any datum selecting a maximal candidate, failure of the joint movement
+conclusion would fix that candidate under every symmetry. Under c5c584d0
+it would then be unique. For 8828e960 an actual concrete witness belongs
+to a realized maximal candidate and would thus belong to every maximum.
+The permissive law and existence through realization propagate existence
+(f1457903) everywhere, contrary to its accessible absence (97f37f5c).
+The symmetry may depend on the datum. Exclusivity is unnecessary here.
+
+In `Pair.table` the ranking and membership are fixed. The four worlds
+have universal access. The two diagonal pairs realize c with the first
+individual, the other pairs d with the second. The exchange of winners
+flips the signal. Flipping both coordinates preserves the chosen population
+while changing the pair. The uniform input distribution and its image
+respect the corresponding symmetries (0a465487). The image has exactly
+the two maxima as support. At (false,false) the exchange violates
+realization invariance, as tested by fffc2d39. The choice cells use
+DETERMINATION_2 (5a818c39). Every incomplete mask leaves precisely c and d
+possible, the full mask fixes the outcome, and an invariant level (9e9af2c4)
+cannot fix that full cell. This uses all four available histories.
+
+The structural surrogate supplies neither a draw mechanism nor a chooser.
+An actual draw governed by a law can be taken as primitive. A particular
+exercise justified by goods common to both outcomes can likewise be taken
+as primitive. In this example completing either input with the other
+determines the population, but one can reconstruct a matching signal from
+the code and observed outcome. That concrete reversal supports the limit
+in 43334300 on inferring explanatory direction. Requiring independent
+identification and efficacy of the input on each account is a fair next
+test. Neither account gains a discriminating advantage here.
+
+## Reuse
+
+I inspected `truth context 88e84bd7`, `truth related ac744eb8`, the linked
+definitions and nearby Lean declarations. The generic `fixed_output` is
+called in both `fixed` and `moves`. The selection law of Fission1397
+(d03376f9) supplies `Equivariant`. The induction recoding in 6cf4fc73
+is another application on evidence and hypotheses. The added condition
+ranges over every ranking automorphism and requires a common fixed datum
+yielding a maximal candidate. The Solution invokes `maximaCertificate`
+(78808cbd), `selectionCertificate` (bc9351ac) for the shared comparison,
+and `valueNecessitated` from the af35091a development.
+
+The probability control uses `uniform_invariant` from the 44d5916b
+development and `flipSecond`. The additional law carries mass across an
+equivariant selector to its output distribution. The older cf8e0adc
+examines a law adoption cell and a sample. Here both coordinates affect
+the same readout and every incomplete mask is tested. The cell conclusion
+uses `SelectionScope.relocation` from 54e1279c directly. I found no
+unbacked reuse claim.
+
+---
+
+# Re-check of 67f1acdf8
+
+I compared the complete delta from 9a0232a69. Relation 8e4e96af now requires
+the equal lower sets and equivariance hypotheses on bare X1 and states joint
+movement under one symmetry for each eligible input. The e9897534 witness
+keeps membership fixed and identifies the precise world where the first
+individual is absent. Both corrections match the spec. The note now
+attributes exclusion to maximality and explicitly conditions any frequency
+prediction on a model of repeated trials. No Lean declarations, premises,
+bindings or Comparator configurations changed.
+
+**ACCEPT** at `67f1acdf867371c22b14fc5eb9efd9ede477bfff` for the
+conditional results and the stated provisional parity judgment. All three
+findings are resolved. The explanatory status of either input remains open.
+
+---
+pr: pending
+title: Derive finite root access from compactness and test a located successor regress
+kind: full
+reviewed: challenge a136e69dd14c9e3074018c31d87c4ba9c75b3942 against c05325338bd6fa3d04cd0c4f4e9c1ba9accbf7c2, re-check 3ac00fc95116671982a14d9be37bb38d4dad7a50
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT at 3ac00fc95 after re-check
+repairs: P1 resolved at 3ac00fc95 by a scoped assessment and two worked Lean applications, re-checked before integration
+records: 008e433e, 4c65b009, 63c0043d, d1fea022, 02cd1504, 65650aa3, b1d43ba2, 0833c80a, 26b7863b, 8f082f9c, ea54208b, 0031f7f0, fa2c837c, 247bdc55, 4ecf9f49, 9e91fcee, cdc0d29c, 37553aef, 5f61cabc, 94797e40, e16b847f
+---
+
+# Independent semantic challenge of compact ancestry at a136e69dd
+
+**REPAIR** on one comparative judgment. I reviewed the [assessment](../notes/compact-ancestry.md),
+the spec, records and attempt 02cd1504, the CompactAncestry vocabulary,
+Challenge, Solution, comparator configurations and the prior declarations
+used for their interpretation. I inspected successful Comparator and
+NanoDa logs for 247bdc55, cdc0d29c, 4ecf9f49 and 9e91fcee. I did not
+build or rerun certification. This review covers the specified changes
+only. Attribution is deferred throughout.
+
+## P1. Use a discriminating comparison for the field account
+
+The last paragraph under “Provisional judgment” calls the field account
+the stronger surviving answer and credits one rule explaining differences
+among modes. The successor control also gives every dependent a ground
+by one uniform rule. The field control at world false of
+`NecessaryConcreteUnderived.witnessProfile` has just one mode and one
+edge, from false to true. It checks neither differences among modes nor
+a physical theory. The field interpretation can motivate a reply to
+coverage, but uniformity gives no advantage over the successor chain.
+
+Either suspend the ranking or state a criterion that distinguishes
+the replies and why it matters here. For instance, if one grants finite
+root access to isolate the location step, the field still has a reply
+to coverage. The field is a root and directly grounds the only mode.
+By 9e91fcee the successor chain cannot grant that same premise.
+Conversely, if one grants coverage instead, the successor chain retains
+it and the field fails it. Keep the two-bearer example a structural
+interpretation. Date the assessment and identify its evidence revision.
+
+## Consequence and scope
+
+- 247bdc55 (d1fea022, 8f082f9c) takes 37553aef, e16b847f and
+  5e002319 together. The topology on candidates is identical in both
+  premises. Mathlib's `isCompact_iff_finite_subcover` supports the
+  open-cover definition b1d43ba2. The closure in 65650aa3 is ambient.
+  Every actual concrete recipient belongs to its own `SelectedAncestry.Cone`
+  (9c6e4314). Each cone consists of actual concreta at that world by
+  `ActualConcrete`, with the profile's fixed classifier and world-relative
+  existence (ba85645e, f1457903). Although a1b2e330 guards only the
+  supplying endpoint, each target here is either the actual recipient
+  or a supplier in the next step.
+- For each recipient, the nonempty nested families of cones have a
+  common member by compactness, closedness and directedness. Finite path
+  composition makes that member's cone a lower bound. Zorn's lemma gives
+  an inclusion-minimal cone inside the given cone. A ground of its
+  representative would have the same cone. A return path followed by
+  the incoming edge would then violate 5e002319, including in the case
+  of a self-edge. The proof uses the classical Mathlib background.
+  The result is a9a13d38, allowing zero steps and an empty population.
+  As a scope check, the two distinct isolated roots of
+  `PureActRoot.Control.twoRoots` with discrete topology give a compact
+  finite population and closed singletons. Uniqueness cannot be inferred.
+  This last check is by inspection.
+- cdc0d29c (63c0043d, 26b7863b) starts with a supplied actual concrete
+  recipient and takes a9a13d38 and b4f5403f. The induction preserves one
+  root along the finite path. Coverage would give any located root an
+  incoming ground. Thus d5770df2 holds without excluded middle. No
+  inhabitant is manufactured from the universal premise. With that
+  recipient, 76c39b25 gives c7122d59 only for NATURALISM_2 interpreted
+  through SPATIOTEMPORAL_2 at the same profile, world and frame.
+- For d516423a, the note correctly cites a separate path. 4f4fab04
+  gives aca3baa1 from a9a13d38. The helper
+  `necessaryActualRootOfClosedRooted` additionally takes inhabitedness,
+  grounding for each actual contingent concretum and excluded middle.
+  The resulting necessary individual has actual root status only. The
+  separate bf55a409 requires maximum causation, existence in act, the
+  bridge from esse causation to actual concrete grounding, grades to a
+  maximum, maximal-target asymmetry, inhabitedness, contingent dependence
+  and excluded middle. Its uniqueness claim concerns actual roots.
+  These applications are prior theorem consequences. Neither application
+  appears as an additional certified result of this batch.
+
+## Controls, strength and warrant
+
+4ecf9f49 (4c65b009, 0833c80a, 94797e40) adds a point **and** direct
+grounding edges to every natural number. Every cone contains that point
+and the remaining subspace is discrete. The grade increases upstream,
+while the successor edges still witness the endless chain. On this
+one-world profile all candidates exist, so the contingent-dependence
+clause of the imported control holds vacuously. This control supports
+compatibility only. Compactification alone supplies no actual bearer.
+
+9e91fcee (008e433e, ea54208b, 5f61cabc) keeps the entire all-located
+successor interpretation fixed. The sole region is occupied by every
+candidate, efficient causes are empty and the existential grounding
+edges are successors. The control retains acyclicity, coverage and
+an injective regress from zero. Discrete and indiscrete topologies
+separate the two premises. The universal exclusion for this profile
+uses `access`, `unlocated` and 76c39b25. Neither this test nor the
+unsupported automated search over topologies gives a universal
+minimality claim. Relations 0031f7f0 and fa2c837c are diagnostics.
+
+No strict ordering against global well-foundedness is asserted. The
+two topological conditions concern all actual concreta at a world.
+The infinite regress shows that every finite list may have a common
+ancestor while the full family has none. This is a genuine burden on
+the proposed application. The note properly leaves the topology,
+realization by an actual candidate and strict priority for mutual
+contributors open. No premise or case root is established by this
+comparison.
+
+## Reuse
+
+The earlier summaries for [1575](pr-1575.md) and [2193](pr-2193.md)
+mention a9a13d38. The present argument keeps finite ancestry distinct
+from sufficient supply and from partial contribution. In particular
+the equivalence e95cc1a9 cannot supply independent warrant in reverse.
+I compared the prior declarations and neighboring results.
+
+- 7637c090 already gives access from rooted ground-closed collections
+  and excluded middle. 02697d48 reaches that collection condition via
+  well-foundedness. The new `CompactPopulation` and `ClosedCones`
+  impose a topological condition on the actual population and the
+  complete finite cones respectively. These differ from closure under
+  suppliers and from `SelectedAncestry.ConeWellFounded`. No new primitive
+  grounding relation is introduced.
+- 0dcb0397 and a53edd5b use a common unique source. The local induction
+  inside 0269173b is analogous to `extendAccess`, but is internal to
+  the proof about a named source. Here the root can vary with the
+  recipient. 1ccd1c7c obtains a disjunction, and b31ec5f0 removes a
+  regress by hypothesis. cdc0d29c does not require that exclusion.
+- `LimitTest` uses the prior `limitGrounder` and calls
+  `ClosedGroundingRoots.limitGrounderControl`, part of 66b54b88.
+  `SuccessorTest` calls `GroundedOccupantRegress.successorControl`
+  and 76c39b25. The new work concerns the topology and root access
+  in those same models. The field example is a separate comparison
+  with `fundamentalFieldControl`. I found no unsupported claim of
+  direct Lean reuse.
+
+---
+
+# Re-check of 3ac00fc95
+
+**ACCEPT** for the compact ancestry changes through
+`3ac00fc95116671982a14d9be37bb38d4dad7a50`. I reviewed the changes to the
+dated judgment and the two new worked proofs in
+[Applications.lean](../../TruthCore/Results/Causality/CompactAncestry/Applications.lean).
+The intervening selector change is outside this review. The previous
+findings on the unchanged registered results and controls stand.
+
+P1 is resolved. The note compares the replies specifically on granting
+finite root access. It identifies the field and the sole mode as a
+structural interpretation and makes no ranking from the shared uniformity
+of a rule. The successor interpretation keeps coverage but loses access.
+The field interpretation keeps access but loses coverage even while
+granting contingent dependence.
+
+- `consequences` now explicitly composes 247bdc55 with the two
+  applications above. Inhabitedness supplies an actual recipient. One
+  projection uses 4f4fab04, the prior necessary-root helper, contingent
+  dependence and classical logic. The other uses cdc0d29c, 76c39b25
+  and coverage for the same frame. The two projections do not identify
+  a single witness.
+- `fieldAndMode` uses the existing `fundamentalFieldControl`. At false
+  the two actual concrete bearers form a finite discrete population.
+  The field false exists in both accessible worlds. The mode true is
+  absent at true and has the field as its actual ground at false.
+  Thus contingent dependence has a real instance and leaves the field
+  untouched. The field has no incoming edge and occupies the sole
+  region. It blocks coverage while preserving both topological
+  conditions, acyclicity and the actual necessary-root conclusion.
+  Restoring coverage would contradict this interpretation directly.
+
+The coordinator reports compilation of the worked applications. They
+are additional Lean proofs outside the four Comparator results. This
+review supplies no new certification or judgment about physical fields.
+
+---
+pr: pending
+title: Separate necessary existence of the named root from its actual description
+kind: full
+reviewed: challenge 7a9b1f20c1025183ee02dd5154a653b1a14d3c30 against 3ac00fc95116671982a14d9be37bb38d4dad7a50, re-check e2d43166f36f4570e9c3571d97fbe49cab047339 and 7e2f0470b50a167c31b7936be4f395d32ca0108c, link delta 4d134089d6ccf3da43bf377c90ab452358aa89e7
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT at 4d134089d after re-check
+repairs: Ancestry disjunction, support quantifier, minimality and maximality clarified and re-checked. P2 definition links repaired and re-checked at 4d134089d.
+records: 30c97134, 52c61e3e, fc015918, 08d1b8b0, 60a9c1b2, 94881356, fd81814a, 16a23d24, 42be3799, e064e773, fe070e2c, 6ff7aeda, b622e7a3
+---
+
+# Independent semantic challenge of NamedNecessity
+
+I reviewed the vocabulary, Challenge, Solution, worked applications, three comparator configurations, spec, records and [assessment](../notes/named-necessity.md). The scope excludes later synthesis and handoff. This is analyst work with attribution deferred. I inspected the supplied successful binding and Comparator/NanoDa evidence for the three registered results and the build log including Applications. I ran no builds. The worked examples are compiled applications. Neither has a separate result record.
+
+## Findings at 7a9b1f20c
+
+**P1. Preserve the alternatives in the ancestry premise.** Item 1 and the closing revision condition require an earlier concrete existence fact for every contingent one. In `ExistenceAncestry.ContingentExistenceHasAncestor` (a96fb7a4) a nonempty finite reason path can also begin at a contingent existence fact of a nonconcrete individual. This matters because `LocalDescent.minimalConcrete` minimizes over that disjunction. Local descent only gives accessibility and truth of earlier existence facts for a selected starting point. Extending that argument to all the other contingent facts would need more. Restore both options in the argument and in the test for revision. Clarify that 2aa97789 requires some suitable ground to yield a path when a necessary actual concretum has any actual concrete ground.
+
+**P2. Link exact existing definitions.** In b622e7a3 and 30c97134 the assigned field and numerical uniqueness are clear in the control. Their links omit d980bbd2 (`IsTheOneGod`), eb96d3f9 (the primitive attributes field) and e86ef332 (the exact nine-attribute assignment in this signature). For b622e7a3 and the three arguments, finite paths 822c9912 with edge a1b2e330 carry the reading inherited from 75974d26. The exact reflexive-transitive closure record 2665e6cb is available. Link these on follow-up. The current meanings can be recovered without a new interpretation.
+
+## Proofs, senses and controls
+
+- I accept 42be3799, argument fc015918, inference 60a9c1b2. The individual in 8626f8a5 satisfies the supplied GOD_4 predicate. The path in 75974d26 from this individual to the root in dc397705 cannot have a last edge. `ActualAncestralSource.namedRootOfReach` therefore identifies the witnesses. For each accessible world, ee4ab504 decides presence there. Absence would make the actual concrete root contingent, so c71c068c would give it a ground. This proves 6ff7aeda with a fixed individual. Deciding equality alone does not perform that case split. No assertion of minimal logical requirements is needed.
+- I accept fe070e2c, argument 52c61e3e, inference 94881356. From 6ff7aeda and 75974d26, a path to any actual contingent concretum cannot be reflexive because the named witness exists at that very world of absence. Its last edge gives a concrete existing ground under the selected relation. This proves c71c068c without a root premise or excluded middle. No distinctness or explanatory sufficiency condition is smuggled into the edge. Feeding these two arguments into one another adds no warrant.
+- I accept e064e773, argument 30c97134, inference fd81814a. For every other-world population, b622e7a3 keeps all four roles here and fixes exactly the actual esse edges from source to the others and supporter to recipient. Elsewhere both endpoints must remain. The source is the unique God by assignment. The nine attributes use the old control, including empty potency and universal eternity. With all roles except the source retained elsewhere, every other role is necessary and the source lacks a ground here. Each of c71c068c, 6ff7aeda and cdf897a8 then fails. Restoring the source suffices even if all the others disappear. The unused necessity-cause parameter is arbitrary in box K. This conditional test of 8626f8a5 justifies relation 16a23d24 and attempt 08d1b8b0. It is independent of the automated search that could not represent the signature.
+
+The definition and disambiguation checks locate GOD_4 at 88f9f6e8 and 205a39c3, rigid roster and scope at e1ff44df, baddf770 and 7507d645, concrete presence at 1b8baf77 and ba85645e, world-relative existence at beb654a7, f1457903 and 6f1d1395, and modal scope at f8948e28, 38b92bb6, 97f37f5c, f830795a and 83264cf5. The frame supplies accessibility. Actual presence is separate from NECESSARY_2. The root c57e2682 excludes actual concrete incoming edges. Neither global well-foundedness nor a thinker restriction is required (6e92c6e3, c529e8d3). Excluded middle d8e2ed12 is explicit in the forward direction. The two implications permit no axioms in their comparator configurations. The control allows propext, Classical.choice and Quot.sound.
+
+## Reuse and the worked argument
+
+`ModalOntologicalCase.NecessaryGodConcreteAt` is used directly. Its older box and persistence helper and 0149a95b start from modal assumptions and the latter concludes unnamed necessary concrete existence. The modal controls bc8eea6a vary witnesses on a different signature. The grounding route cc957087 assumes well-foundedness and yields an unnamed witness. The new implications compare named existence and contingent grounding via actual reach, with the same path vocabulary as 0269173b. No stronger direct causing premise from acc12ba2 is assumed. The variable population in `scene` differs from the fixed control c9a9a1fe. The proof uses that control's signature and checks plus 1684273d, 1dbcca44 and 66aab41c to rerun actual naming. I found no unbacked reuse claim.
+
+`viaLocalDescent` preserves the witness from 04f1fcc5 under coherence, local descent, ancestry, a contingent existence fact and 2aa97789. Excluded middle and the bridge from distinct simple priority to actual concrete grounding yield firstness. Existing actuality in being, grounding of causes of esse, maximal causation and the grade law allow `GradesAtBeingRoutes.godOfRootAtBeing` to identify a maximum with the root. The grade and causation laws apply in every respect for b79fcf0f, alongside actuality through being, preexistence at a universal source and exclusion of causal returns. Component exclusion and the explicit naming premise 1ec205ed remain. These inputs differ from 42be3799. The application does not presuppose a named being, reach or c71c068c. `exampleOfLocalDescent` combines b6870c22, 64b4d442, 7dbdabbe, 3fcbe642 and c9a9a1fe in the concurrent scene where the recipient alone is absent elsewhere. This checks joint satisfaction under a stipulated name.
+
+## Rival and scope
+
+The contingent source retains the actual description, with a precise cost at c71c068c. Its absence cannot survive the full descent and naming argument in this signature. Assigning eternity provides no persistence principle. An independently warranted bridge from the actual role or eternity to necessary presence would change the comparison. The input controls show how additional data distinguish outcomes. They supply neither independent evidence for the data nor a reason to require a concrete supplier. Personal choice faces the same demand for a particular outcome. This supports the limited provisional assessment. No metaphysical possibility claim, attribute derivation from GOD_4 alone or root closure follows.
+
+## Re-checks
+
+At e2d43166f the note states both ancestry options, confines the minimization to the relevant predecessors, restores the existential support condition and revises the closing discriminator. At 7e2f0470b it explicitly uses a minimal fact along a path and spells out the weak maximum as actual with nobody higher, leaving comparability open. These match `acc_exists_minimal` and `IsMaximumIn`. P1 is resolved. No new formal content entered the repairs.
+
+At 4d134089d the spec and all three argument records link the exact ancestry definition. The control statement and argument now link all four definitions requested above. CLASSICAL_FIELD_1 (2cbf40b4) is the nine-attribute assignment in this control only. No entailment from the primitive field to its nine predicates in an arbitrary signature is assumed. The proofs, premises and verdict on the philosophical comparison are unchanged. P2 is resolved. **ACCEPT** in the stated scope.
+
+---
+pr: pending
+title: Contingent location, existence of an actual root at accessible worlds and the integrated handoff
+kind: full
+reviewed: challenge d66b4ee7a37759daf64abee2c857fb260e25628b including 029358b6808b7c9deb1448290cf769c8570da477 against 4d134089d6ccf3da43bf377c90ab452358aa89e7, re-check 10e2c8d39df45f533d43992f52781cce1e120cd7 and def41b4cf6c3571f4249bbc331f6e1f409a0cd7e
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT at def41b4cf after re-check
+repairs: Modal scope, ancestry quantifiers and the incompatible expansion through occupant N2 clarified and re-checked. No formal changes or merge.
+records: 20b5ba3f, 4afc5e51, 6374510c, e3547694, c2de1fe5, 0defffce, 51fe4aca, 9adddb85, 9f852d74, 55f8f770, 7d8b2dfb, 0064b5fb, 9d65331c, b8994f9e, ec8bc28b, 39d82128, 6d526736
+---
+
+# Independent challenge at d66b4ee7a
+
+**REPAIR** on scope in the assessment and handoff. I compared the
+ContingentLocation vocabulary, Challenge, Solution, configurations, spec,
+records, generated inclusions, linked definitions and assessment. For the
+handoff I inspected the associated applications, relevant definitions,
+proofs and controls alongside the earlier local descent, named necessity,
+compact ancestry and selection reviews. Earlier accepted results retain
+their original scopes. These are analyst formulations. No attribution
+or physical interpretation is certified.
+
+## Findings
+
+1. **P1. Modal scope.** The compact paragraph of the handoff omits
+   ee4ab504 from the step from location to necessity. The contradiction
+   rules out absence. In b8994f9e excluded middle decides presence of
+   this very root at each accessible world. Roothood itself concerns
+   only the selected world. The assessment in compact-ancestry.md also
+   needs to restrict its contraposition to concrete individuals present
+   here and to accessible worlds. A candidate absent here cannot meet
+   the first clause of 97f37f5c. An inaccessible world can change its
+   population without affecting that clause or its modal test.
+2. **P1. Ancestry scope.** The closing sentence on an earlier individual
+   or a further fact blurs quantification and the distinction between
+   occurrence of a fact in a reason path and truth here. For each
+   contingent existence fact, a96fb7a4 requires some nonempty reason
+   path from a contingent existence fact or the existence fact of a
+   concrete individual. This alone allows a return to the same fact.
+   The truth requirement of 9429cd6e covers the earlier existence facts
+   of a selected start. Preserve these limits in the summary, as in
+   the re-checked NamedNecessity assessment.
+3. **Expansion caution.** Mark explicitly that applying 9d65331c to
+   full occupant N2 to supply the restriction for b8994f9e would retain
+   a premise inconsistent with d5770df2 by 76c39b25. The restriction
+   may be taken directly. Its consistency with the path has a witness.
+
+## Consequences, strength and controls
+
+- 9d65331c (6374510c, 51fe4aca) takes only 41ae1d27 to 6d526736.
+  The first projection of ContingentAt supplies present existence.
+  The predicate is arbitrary but identical on both sides. CONCRETE_6
+  (008cb21a) interprets the profile's supplied classifier in this
+  comparison. The general theorem does not derive that interpretation.
+  The application uses SPATIOTEMPORAL_2 (ddde7152) in one supplied
+  frame e9e031af. It neither equates occupying a region with concreteness
+  nor requires that occupants be contingent.
+- b8994f9e (e3547694, 0defffce) takes d5770df2 for a supplied actual
+  concrete recipient, 6d526736 at Located F and ee4ab504 to d516423a.
+  The subtype guards both endpoints. The proof uses the unlocated
+  actual root of the path, without requiring positive length. Its
+  existence here together with absence at an accessible world would
+  force it to occupy a region in that same frame. The proof returns
+  that root. The conclusion quantifies existentially and promises
+  neither uniqueness nor an enduring absence of grounds. Deciding
+  identity alone would not decide world-relative existence f1457903.
+- ec8bc28b (20b5ba3f, 9f852d74) takes 6d526736 for that location
+  predicate and b4f5403f directly to c71c068c. Each contingent actual
+  concretum falls under coverage. The ground is actual and concrete
+  in this world (a1b2e330). A distinct ground is not required.
+  No path, acyclicity, compactness or excluded middle enters. This
+  route shares its inputs with a path argument built from coverage.
+- 0064b5fb (4afc5e51, 9adddb85) checks 39d82128 with no premises.
+  The two Booleans exist at false. Both have esse in re by stipulation.
+  Only true occupies the Unit region. Only false grounds true, at
+  false. Accessibility is universal and just the designated survivor
+  exists at true. In each case coverage holds, a one-edge path leads
+  to the unlocated root and full occupant N2 fails. When false survives,
+  true is contingent and located. This supplies strictness for 7d8b2dfb
+  together with 9d65331c. When true survives, false is contingent and
+  unlocated. No necessary actual root remains because true has an
+  incoming ground. Thus restoring the restriction blocks this second
+  case. Relation 55f8f770 is a diagnostic on d516423a. The search in
+  c2de1fe5 could not handle the region field. The checked cases supply
+  the evidence.
+- The model holds the frame fixed. Location is world-independent,
+  causes are empty and both individuals are stipulated concrete.
+  This tests actual occupation and separate assignments of existence,
+  without supplying geometry or an account of physical causation.
+  Neither model supplies grounds for judging the restriction true.
+  Examples of contingent occupants do not test what prevents a
+  nonoccupant present here from failing to exist at an accessible world.
+
+I inspected the successful Comparator and NanoDa logs for all four
+results, the binding report and the matching frontier alternatives.
+Only 0064b5fb permits the standard classical Mathlib axioms. The other
+three configurations permit none. I ran no builds or certification.
+The conditional alternatives to d516423a and c71c068c and the restriction
+of 41ae1d27 leave applicability and the case root open.
+
+## Classifier and thesis predicate
+
+I checked the reported CONCRETE_7 reachability warning. Located F
+unfolds to SpatiotemporalCriterionConcrete F.locatedAt in
+Spatiotemporal.lean. It occupies the thesis predicate slot P.
+The independent classifier slot m.concrete stays fixed. The same
+distinction is explicit in ddde7152 and in the note. In scene the
+classifier is HasEsseInRe with InAct constantly true, whereas the
+root false occupies no region. Thus the assignments even differ
+extensionally on an individual present here. Reading the classifier
+itself as occupation would eliminate this test. I found no such
+substitution. The generic schema allows a variable classifier and
+leaves its CONCRETE_6 reading an explicit interpretation condition.
+No general identity of the two senses has been proved or assumed.
+
+## Reuse and integrated judgment
+
+The stored related, brief and review queries on d5770df2, neighboring
+Lean declarations and the earlier reviews give these comparisons.
+
+- d55672da restricts existence naturalism to concrete individuals.
+  Restricted instead retains the concrete classifier and adds the
+  actual and accessible-absence test. The step from N2 to this
+  restriction is a direct weakening. No new location sense is needed.
+- b31ec5f0 and cdc0d29c obtain the unlocated path from different
+  premises. 76c39b25 refutes occupant N2 from that path and is called
+  directly in switchTest. ef1815c4 obtains a necessary ancestor via
+  well-foundedness and contingent grounding in the selected cone.
+  e1005ea2 turns a nonnecessary root into a contingent-root claim.
+  Neither uses contingent occupation to exclude absence at the
+  given unlocated root. 014b2509 uses dependence and a separate
+  grounding bridge in place of the occupant coverage of ec8bc28b.
+- The control updates NecessaryConcreteUnderived.witnessProfile
+  and GroundedOccupantRegress.allLocatedFrame. The earlier
+  fundamentalFieldControl and CompactAncestry.fieldAndMode keep
+  the field located. That structural rival can grant root access,
+  contingent grounding and even a necessary root while denying
+  coverage at the field. The all-located successor model 9e91fcee
+  retains coverage but fails finite root access. The comparison
+  depends on which premises one grants. No physical verdict follows.
+- Local descent is preferred for the scope of the inference.
+  7dbdabbe and cc4fc7f8 support the weakening even with unrelated
+  regresses. NamedNecessity.viaLocalDescent preserves the root from
+  04f1fcc5 through transfer and naming to 6ff7aeda. It retains
+  2aa97789, excluded middle, the grade, causal and component rules
+  and naming, among the inputs detailed in the linked application.
+  exampleOfLocalDescent supplies a joint assignment. The nine
+  world-independent predicates in variation alone do not ensure
+  presence elsewhere. The reverse route 42be3799 uses the same
+  finite reach condition and gives no independent warrant in a cycle.
+- 88e84bd7 and 616e08bb use a common datum fixed by every supplied
+  symmetry, selecting a maximum, together with equivariance, equal
+  lower sets and permissive realization. An invariant distribution
+  can still have multiple outcomes without that fixed-input premise.
+  Equal demands for independent input identification on a draw and
+  a decision are appropriate. The table supplies no mechanism or
+  personal agent. The contribution test and the ranking test remain
+  questions of application.
+
+---
+
+# Targeted re-check through def41b4cf
+
+**ACCEPT** at `def41b4cf6c3571f4249bbc331f6e1f409a0cd7e`. I compared
+both changed passages of the handoff and the revised assessment against
+the cited premises. They now preserve excluded middle, actual roothood,
+accessible-world existence, the two endpoints allowed by ancestry and
+the local scope of truth. The note conditions contraposition on presence
+here and excludes the inconsistent use of full occupant N2. All findings
+are resolved. No definitions, proofs, models, records or configurations
+changed in these repairs. The acceptance covers this evidence and the
+qualified synthesis. It adds no premise warrant or certification.
