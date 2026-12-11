@@ -7,7 +7,7 @@ Start here. This page says which documents bind you, which are reference, and wh
 1. [AGENTS.md](../AGENTS.md): the contract every agent follows. Its "Current research focus" section says what work is in scope now.
 2. [Agent operations](agent-operations.md) and the [systematic corpus loop](systematic-corpus-loop.md) for the task at hand. Both bind like `AGENTS.md` for what they cover.
 3. [The Catholic case](catholic-case.md) for the program, root and stages of epic #143.
-4. The live handoff: the latest "Handoff" comment on [#143](https://github.com/moritzbrantner/formal-logos/issues/143). No file in this repository is the current handoff. A note that calls itself or another page "the current handoff" was written at its own date and is a record of that date.
+4. The [current handoff](handoff.md): what is in progress, what waits for the owner and the next step. It is the only handoff. A note that calls itself or another page "the current handoff" was written at its own date and is a record of that date.
 
 Then retrieve before reading further: `truth related`, `truth context`, `truth dossier`, `truth brief` and `truth reviews` find the records, notes and earlier review findings for a statement or argument ([retrieval commands](agent-operations.md#retrieval-before-research)). Do not read research notes front to back to find your starting point.
 
@@ -19,6 +19,7 @@ The repository is `formal-logos`. It was called `truth-core`, and that name rema
 
 | Document | Standing | Covers |
 | --- | --- | --- |
+| [handoff](handoff.md) | Current state | The one current handoff, kept by the coordinator. |
 | [agent-operations](agent-operations.md) | Binding | Procedures moved out of `AGENTS.md`: retrieval, worker environment, generated files, formalization steps, verification commands, self-sweep, naming, full invariant wording. |
 | [systematic-corpus-loop](systematic-corpus-loop.md) | Binding (the research method) | Selection, judgment, challenge, integration, worker ownership, lanes, issue and PR contracts, committed reviews. |
 | [configuration-elimination-loop](configuration-elimination-loop.md) | Follow when selected | Configuration comparison and certified forks. |

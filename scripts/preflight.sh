@@ -53,20 +53,46 @@ step() {
 }
 
 # Definitional sense inclusions (#2212): Lean facts the offline check reads.
-# Needs the Lean build; skipped (and left to CI) without one. Run it after
-# `lake build` so the exporter reads current .olean files.
+# Needs a current Lean build; skipped (and left to CI) without one, and equally
+# when the local build is stale: `truth check` below still fails offline on a
+# stale entry of corpus/sense-inclusions.json, and CI recomputes the file. Run it
+# after `lake build` so the exporter reads current .olean files.
 sense_inclusions() {
   if [[ ! -f .lake/build/lib/lean/TruthCore.olean ]]; then
     echo "no TruthCore build here; CI recomputes corpus/sense-inclusions.json"
     return 0
   fi
-  target/release/truth senses inclusions > /dev/null
+  local log status=0
+  log=$(mktemp)
+  target/release/truth senses inclusions > /dev/null 2> "$log" || status=$?
+  if (( status != 0 )) && grep -q 'the Lean build is not up to date' "$log"; then
+    rm -f "$log"
+    echo "SKIPPED: the TruthCore build here is stale, so the inclusions were not recomputed."
+    echo "  After a Lean change run: lake build && target/release/truth senses inclusions --write"
+    echo "  CI recomputes corpus/sense-inclusions.json."
+    return 0
+  fi
+  cat "$log" >&2
+  rm -f "$log"
+  return "$status"
 }
 
-# Same invocations as .github/workflows/ci.yml (corpus-and-lean job).
+# Same invocations as .github/workflows/ci.yml (corpus-and-lean job), with the
+# branch's base in place of CI's HEAD^1. Not run here because they need the Lean
+# build: bind-check, definitions refresh, unused-premises --strict, countermodel
+# rediscovery, the Duper audit and discover smoke test, Comparator and NanoDa.
 step "definitional sense inclusions (after lake build)" sense_inclusions
+step "library files are Lean modules" python3 scripts/convert_to_module.py check
+step "changed batch specs and exploration maps" \
+  python3 scripts/affected_results.py check-research-metadata --base "$base" --head HEAD
 step "corpus check" target/release/truth check
 step "committed review files (docs/reviews front matter)" target/release/truth reviews check
+step "research proofs stay in compiled Lean modules" target/release/truth index formalization check
+step "no repeated research note sections" target/release/truth index duplicates notes check
+step "label clean-up list only shrinks" python3 scripts/label_cleanup.py check --base "$base"
+step "sense-index allowlists only shrink" target/release/truth senses ratchet --base "$base"
+step "lexicon allowlist only shrinks" target/release/truth lexicon ratchet --base "$base"
+step "definition prose allowlist only shrinks" target/release/truth definitions ratchet --base "$base"
 step "attribution self-check" target/release/truth attribution-check --base "$base"
 step "connectivity gate (new statements join the root component or record a connection_plan)" \
   target/release/truth connectivity --base "$base"

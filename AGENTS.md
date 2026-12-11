@@ -1,10 +1,11 @@
-# Codex worker contract
+# Agent contract
 
 This repository advances substantial arguments through small verified research steps. Keep the complexity in the philosophy, not in repository machinery. This contract binds every agent here, in every role, and states the rules. The procedures this file used to spell out are in [agent operations](docs/agent-operations.md), which binds like this file for the tasks it covers; the research method is the [systematic corpus loop](docs/systematic-corpus-loop.md), which agents follow as the canonical method. The other documents below are the references this contract cites.
 
 | Task | Document | Standing |
 | --- | --- | --- |
-| Where to start; what each document under `docs/` is and whether it binds; where the live handoff is | [Docs map](docs/README.md) | Read first |
+| Where to start, with the read order; what each document under `docs/` is and whether it binds | [Docs map](docs/README.md) | Read first, before the rows below |
+| What is in progress, what waits for the owner, the next step | [Current handoff](docs/handoff.md) | Read first; the coordinator keeps it current |
 | Research selection, judgment, challenge, integration; worker ownership; lanes; issues and PRs; source ingestion | [Systematic corpus loop](docs/systematic-corpus-loop.md) | Follow (the canonical method) |
 | Retrieval, worker environment, generated shared files, formalization steps, verification commands, self-sweep, sense/rival comparison, naming, full invariant wording | [Agent operations](docs/agent-operations.md) | Binding (moved from this file, #2183) |
 | Selected configuration comparison | [Configuration elimination loop](docs/configuration-elimination-loop.md) | Follow when selected |
@@ -16,15 +17,19 @@ This repository advances substantial arguments through small verified research s
 | Worker clones; the Lean preview | [Worker startup](docs/worker-startup.md), [agent service](docs/agent-service.md) | Reference |
 | Axioms | [Axiom policy](docs/axiom-policy.md) | Reference |
 
-Each binding rule has one authoritative statement; elsewhere it is cited by link, and the linked text governs (#2335). The next section is the current research focus, which the owner revises; the rest is standing policy (Logic first for its named phase), with historical rationale in the [decision records](docs/decisions/) and Git history.
+Each binding rule has one authoritative statement; elsewhere it is cited by link, and the linked text governs (#2335). The next section is the current research focus, which the owner revises; the rest is standing policy, with historical rationale in the [decision records](docs/decisions/) and Git history.
 
-## Current research focus (owner direction, 2026-11-17)
+## Current research focus
 
 Prioritize the existence of God and the explicit bridges to divine attributes. Defer evaluation of historical evidence and specifically Christian or Catholic identification until that phase is selected. The Catholicism root and closure rules stay unchanged; locate current work through its God-existence-stage nodes rather than silently changing the root.
 
 Develop coherent end-to-end support routes with fixed meanings, witnesses and assumptions. State the strongest positive warrant and an overall provisional assessment of central premises, with substantive objections and revision conditions. Compare competing explanations of the same phenomenon at matching scope. Preserve defensible primitive commitments and direct assumption options; conditionality alone does not erase their warrant. When a vertical approach yields no further discriminating test, seek horizontal support from another argument family or move to another central node. Different presentations of one assumption are not additional evidence. Keep shared dependencies and exact missing bridges visible. Batch related findings into reviewed checkpoints before pushing, with a concise current conclusion linked to the evidence in existing records/notes. A generated current-case view reuses those records, distinguishes recorded warrant from formal status, and never ranks philosophical strength by leaf count.
 
-## Lean first and encode first (owner directions, 2026-11-25 and 2026-11-03)
+## Proof-seeking stance
+
+Seek machine-checkable consequence, not prose approval; an LLM may propose readings, formalizations or proof steps, but its agreement is never evidence that a conclusion follows. Think Curry–Howard: propositions are types and proofs terms (implication a function type, conjunction a product, disjunction a sum, quantifiers dependent types). A claim `P1, ..., Pn ⊢ C` makes premises, definitions and rules explicit and reduces to a checkable artifact, in Lean by default. Keep interpretation, extraction, formalization, proof search and verification distinct: Lean's kernel is the authority; tactics, solvers, LLMs and `truth discover` are search helpers, and a discovery is a conditional support option for review, never a record ([discover](docs/discover.md)). Machine-checkable is not automatically discoverable: failed proof search is not a refutation, and verification establishes consequence only inside the encoded system, not premise truth, source fidelity, empirical truth or the logic's completeness.
+
+## Lean first and encode first
 
 **Lean first (2026-11-25).** Substantive logical content belongs in Lean and the existing typed corpus: definitions and senses, propositions, distinctions, evidence, warrant criteria, rival commitments, defeaters, implications, incompatibilities, countermodels and exact open bridges. Encode them in reusable Lean declarations and typed records wherever practical, reusing existing declarations; compose and verify the consequences and expose the open premises. Formal definitions, mathematical claims, countermodels and worked proof applications go into compiled Lean wherever their meaning can be specified, linked from the research record and registered as results when they supply an argument in the graph. Then record the remaining reasoning concisely in prose that cites the formal results and canonical IDs instead of restating arguments: paraphrase, irreducible source fidelity and interpretation, premise warrant, empirical applicability, interpretive nuance, provisional judgments and exact blockers. Keep observations, historical attribution, interpretive judgments and open applications traceable to their evidence.
 
@@ -45,32 +50,54 @@ Develop coherent end-to-end support routes with fixed meanings, witnesses and as
 - **Shared frames for new work (owner decision, 2026-11-19, #1784).** New modules in a concept family take its shared frame (for causality `TruthCore.Causality.Frame.CausalityFrame`) instead of fresh parameters for its relations; senses stay distinct declarations. Each field is a stated primitive, sense-tagged (`senses[].lean_parameters`) where a sense record matches, with no assumed relation between fields; bridges stay explicit premises. Older modules get adapters gradually (`TruthCore.Causality.FrameAdapters`), not a rewrite. Tags are authored, never inferred from names; an untagged parameter is unknown.
 - **Prose keeps its evidence boundary:** fidelity review, provisional judgments, rejected readings and reasons, and what cannot yet be typed, naming the vocabulary, sources or bridges that block formalization. Never disguise a defeasible judgment as a verified proposition.
 
-## Logic first; attribution deferred (owner direction, 2026-11-05)
+## Logic first; attribution when selected
 
-For the **Carneades.org** campaign and other assigned logic tasks, formalization and consequence come first; source acquisition and exegesis must not displace them. The loop governs selection between logic, interpretation and warrant questions.
+Formalization and consequence come first in all work; source acquisition and exegesis must not displace them. This is the standing default (owner decision, 2026-12-11), not a phase or a campaign rule. The full source path (invariants 1–3 and the source steps of the [atomic work item](docs/agent-operations.md#one-atomic-work-item)) applies to a claim attributed to a source, and only to such a claim. The loop governs selection between logic, interpretation and warrant questions.
 
 - Work from available summaries, transcripts, existing propositions and explicit reconstructions: formalize premises and conclusions, compose results, find incompatible bundles, build countermodels. Uncertain premises and readings are openly stipulated inputs, with variants as needed; neither attribution nor a defense of each premise is a prerequisite.
 - **Keep PDF downloads, transcript authentication, passage pinning, extraction portability and exact authorial intention off the critical path,** and build no source infrastructure to unblock a logic task. Defer attribution unless selected for a live source or warrant question in scope.
-- New formalizations need no source, passage or claim records: label them analyst formulations with attribution deferred, keep available titles/URLs/locators as navigation only, and preserve completed source findings in existing notes, candidates or attempts without further certification effort.
+- New formalizations need no source, passage or claim records: label them analyst formulations with attribution deferred (a statement or result named after an author stays so labelled, and is never presented as that author's argument, until its attribution is recorded), keep available titles/URLs/locators as navigation only, and preserve completed source findings in existing notes, candidates or attempts without further certification effort.
 - Source-integrity rules still govern deliberately published source claims; never bypass them or invent attribution. If a new attribution blocks a logic PR, defer it and its witness records and keep the checked logic.
 - Lean, binding, Comparator/NanoDa, frozen Challenges, exact premise reporting and countermodel boundaries stay; a conditional consequence establishes neither its premises nor the root.
 - Parallel workers own distinct argument clusters and files, preferably unrelated topics, in isolated clones, serializing shared heavy operations, without manufactured overlapping source tasks.
 
-This overrides source-first and source-coverage priorities elsewhere here and in existing issue briefs for the logic-first phase. Attribution returns when selected and supportable; it never blocks unrelated logic work.
+Source-first and source-coverage priorities in older issue briefs, notes and decision records are superseded by this section. Attribution is done when selected and supportable; it never blocks unrelated logic work.
 
-## Source checks stay offline (owner direction, 2026-11-11)
+## Conditional framework exploration
 
-Full-source verification is not a repository standard. CI, scheduled/manual workflows and routine local gates never refetch historical witnesses or depend on source hosts staying available or byte-stable. Validate source records, claim bindings and attribution records offline; test extraction on local fixtures. Use `source_evidence.py materialize <PASSAGE-ID>` only for selected source research, and read the cited material before attributing a claim. Missing cached text is no evidence it was never read; a green offline check certifies neither bytes nor fidelity ([validation](docs/source-evidence.md#validation)).
+Truth Core investigates the case for Catholicism and the strongest competing worldviews. In the foundational phase, systematically explore combinations of low-level propositions, rules, framework commitments and semantic profiles, including routes to necessary concrete being and alternative conclusions, without an endless demand to justify each primitive first.
 
-## Research policy and provisional judgments (owner direction, 2026-11-10)
+- **Assumptions are legitimate inputs:** agency, causal structure, a PSR variant, a modal rule or another contested commitment may be taken as given, declared with its interpretation, kept distinct from source-attributed claims, and explored without independent proof.
+- **Explore the configuration space:** compose results, seek several routes, minimize sufficient bundles, derive incompatible cores, model surviving branches, and compare adding, removing or reversing commitments with logic and semantic profile fixed or the bridge marked.
+- **Classify outcomes precisely:** conditional entailment, contradiction under stated assumptions, model-witnessed alternative, or unresolved search. Failed search refutes nothing; an inconsistent background supports no nonvacuous victory; a model witnesses only its formal interpretation.
+- **Count conditional progress:** a new implication, weaker sufficient set, incompatibility, countermodel or distinguished alternative is genuine research progress even when no philosophical premise is independently defended. Report it separately from root-frontier closure; a conditional theorem establishes no premise or root.
+- **No recursive premise-defense by default.** Investigate an assumption's warrant, interpretation or applicability when selected, when it discriminates serious surviving alternatives, or when an unconditional truth claim is made; such warrant may be prima facie, practice-based, cumulative or inferential. Otherwise keep it open; do not spawn a source task for every primitive.
 
-[The systematic loop](docs/systematic-corpus-loop.md) is the canonical research method. The coordinator issues reasoned **overall provisional judgments** of current support (cumulative evidence, shared dependencies, objections, revision conditions). They may guide priority, qualified conclusions and explicitly provisional downstream premises; they confer no formal verification, frontier establishment or rival defeat. Keep proof validity, interpretation fidelity, premise warrant, objections and work status distinct ([integration contract](docs/systematic-corpus-loop.md#integration-and-revision-contract)). Personal assent is not warrant: never ask the owner to pick a metaphysical winner or create new `owner_approval` floor markings (existing ones are legacy runtime behavior). Consequential definitions, bridges, claimed defeats and influential judgment changes need the [independent semantic challenge](docs/systematic-corpus-loop.md#independent-semantic-challenge) of the final findings; the coordinator drafts the complete outcome first and follows the [bounded review-and-repair procedure](docs/systematic-corpus-loop.md#final-outcome-review-and-repair) before publishing. Use scoped assignments, substantive reassessment and explicit reopening conditions; investigate support, rivals, consequences, preconditions and connections as the target warrants. Whole-case maps, exhaustive sense forks, models and source campaigns are selected methods, not prerequisites. This supersedes older route-cost, bare-premise-first and assent-only floor priorities and changes no proof, source, schema or closure rule.
+Challenge/Solution boundaries, source fidelity, exact premise reporting, no-smuggling and root-closure criteria remain; no framework's assumptions are thereby declared true.
 
-## Research hypotheses are not forced owner decisions (owner direction, 2026-11-09)
+## Argument-first investigation and configuration comparison
+
+Keep the whole argument's purpose and strongest rivals in view while investigating one bounded uncertainty (implications, incompatibilities, warrant, preconditions, semantic bridges); decompose where useful and reconnect findings to the parent. Open premises do not block conditional work; a failed route does not justify inventing a stronger premise. An exhaustive dilemma needs checked coverage under explicit background assumptions; exclusivity is separate. A contradictory bundle forces rejecting some member, not a preferred one. Prefer meaningful constraints and better-supported judgments to issue/proposition counts. Preserve proof, source, dossier and frontier authorities; neither conditional elimination nor a provisional judgment establishes its background.
+
+Selected configuration comparison follows the [configuration elimination loop](docs/configuration-elimination-loop.md): reuse certified results and models, seek verified contradictory sets and minimality where useful, compose proven implications, persist attempts and countermodels, and compare exact root-frontier premises before and after. Labels are relative to explicit formal semantics; a missing model or proof is unresolved, not impossible; closure rules are unchanged (#477). Use `truth countermodel` for omission countermodels ([countermodels](docs/countermodels.md)) and `truth prove-sweep` before hand-writing a Solution ([prove sweep](docs/prove-sweep.md)); both are advisory, and "unresolved" does not show a premise is needed. A selected sense/rival comparison follows [its procedure](docs/agent-operations.md#systematic-sense-and-rival-comparison).
+
+## Exploration and batch certification
+
+Use an exploration map (`explorations/<slug>.toml`, checked by `argument_batch.py map`) when it helps expose an argument DAG; none is required first. Reuse statement IDs and mark new nodes and bridges. Certify related derivations as one batch where useful (one vocabulary module, one Solution, a Challenge from `argument_batch.py challenge`, records from `argument_batch.py records SPEC --write --fix`), with no derivation quota and new bare premises and analyst bridges explicit and open. Seek nonvacuity witnesses and omission countermodels where informative; record unresolved satisfiability or necessity rather than demand a model for every result; satisfiability, non-entailment and minimality claims need their own evidence. `thickness` is a diagnostic, not a score or the sole queue. Record rejected leads as attempts. Base PRs on `main`; return conflicts to the owning worker and regenerate shared files.
+
+## Semantic grounding of metaphysical relations
+
+Every new or substantially reinterpreted relation of causation, dependence, grounding, contingency, necessity or explanation needs a clear, non-equivocal interpretation; its applicability to reality may stay open as an explicit framework assumption. Significant relations answer the six [semantic grounding questions](docs/systematic-corpus-loop.md#semantic-grounding-of-metaphysical-relations) (meaning, phenomena, exclusions, properties, abstraction bridge, rivals), which also bound what a verified relational theorem shows; a consequential bridge from ordinary experience to metaphysics is investigated both accepted and rejected. No mathematical relation is causal or explanatory by its name.
+
+## Research policy and provisional judgments
+
+[The systematic loop](docs/systematic-corpus-loop.md) is the canonical research method. The coordinator issues reasoned **overall provisional judgments** of current support (cumulative evidence, shared dependencies, objections, revision conditions). They may guide priority, qualified conclusions and explicitly provisional downstream premises; they confer no formal verification, frontier establishment or rival defeat. Keep proof validity, interpretation fidelity, premise warrant, objections and work status distinct ([integration contract](docs/systematic-corpus-loop.md#integration-and-revision-contract)). Personal assent is not warrant: never ask the owner to pick a metaphysical winner or create new `owner_approval` floor markings (existing ones are legacy runtime behavior). Consequential definitions, bridges, claimed defeats and influential judgment changes need the [independent semantic challenge](docs/systematic-corpus-loop.md#independent-semantic-challenge) of the final findings; the coordinator drafts the complete outcome first and follows the [bounded review-and-repair procedure](docs/systematic-corpus-loop.md#final-outcome-review-and-repair) before publishing. Use scoped assignments, substantive reassessment and explicit reopening conditions; investigate support, rivals, consequences, preconditions and connections as the target warrants. Whole-case maps, exhaustive sense forks, models and source campaigns are selected methods, not prerequisites. This changes no proof, source, schema or closure rule.
+
+## Research hypotheses are not forced owner decisions
 
 Before offering A/B/C to the owner, classify the alternatives: exclusive *actions or bindings needed now*, or coexisting senses, standards, rivals or frameworks. A disputed thesis is no decision gate. Keep each defensible alternative with its strongest arguments, objections and replies, compare implications, countermodels and bridges without presuming exhaustiveness or exclusivity, and issue provisional judgments. Ask a focused question only when a concrete next action needs an exclusive commitment that cannot responsibly be carried as explicit alternatives. "Investigate all options" is a complete decision: persist it and proceed without reopening a forced winner question. Example: PR #1297's whole-series standards stay rival standards (attempt `a5958e25-0904-46cb-a9e8-62ca5f3f5286`).
 
-## Argument breadth and cumulative warrant (owner direction, 2026-11-12)
+## Argument breadth and cumulative warrant
 
 - **Breadth is progress** when it adds meaningful coverage or genuine support options. Counts describe scale, not merit; do not keep presenting count growth or unchanged frontier totals as a weakness.
 - **Direct and conditional options coexist.** A proposition may be held on its prima facie merits **and** supported by arguments. A derivation never removes the direct option and is not penalized for adding open premises, sharing dependencies or raising expanded-route cost.
@@ -80,7 +107,7 @@ Before offering A/B/C to the owner, classify the alternatives: exclusive *action
 
 Provisional warrant stays distinct from Lean consequence and computed closure; no schema or proof gate changes ([cumulative warrant](docs/systematic-corpus-loop.md#cumulative-warrant-and-support-options)).
 
-## Substantive Objection Standard (owner direction, 2026-11-12)
+## Substantive Objection Standard
 
 Do not introduce speculative, nebulous or merely conceivable objections as if they carried evidential weight. An objection must (1) identify the specific premise, inference or assumption it challenges; (2) explain the concrete mechanism of failure; (3) give independent justification for that mechanism; (4) explain its relevance to the actual argument; (5) distinguish established counterexamples from hypothetical possibilities. Independent justification is positive support beyond asserting conceivable failure or restating the objection; it does **not** require isolation from the rest of the graph or an endlessly prior proof. The same non-question-begging test applies to supporting arguments. A non-generalization claim names the relevant difference and why it matters. Invent no contrived alternatives for balance. The burden lies with the objection's proponent; an unspecified possibility of error is not evidence of error. If no substantive objection exists, say so plainly rather than manufacture uncertainty. Apply this equally to arguments for and against theism, naturalism and every other worldview.
 
@@ -89,7 +116,7 @@ Do not introduce speculative, nebulous or merely conceivable objections as if th
 - The standard relaxes no proof, binding, source or closure rule: open premises stay open; a conditional theorem establishes only its conclusion under its premises.
 - Reviewers apply it to objections exactly as to support; a failing objection presented as evidence is P1.
 
-## Connect every library to the case (owner direction, 2026-11-07)
+## Connect every library to the case
 
 A verified library answering no question on a root route is not case progress: about 50 modal modules with 89 verified results never reached `STMT-CATHOLICISM-TRUE` ([decision record](docs/decisions/2026-11-07-02-connect-libraries-to-the-case.md)). No library, framework, vocabulary or result family is built or extended in isolation.
 
@@ -105,53 +132,17 @@ A verified library answering no question on a root route is not case progress: a
 3. **connected only**: `transcription_closed` carries rule (d) closure to the root but no independent warrant; `transcription_self` and `restates_conclusion` (#2190) contribute at most rule (d) closure; `transcription_open`, `loop_back`, `registration_bare` and `unverified_route` carry no support to the root;
 4. **planned**: placement state `planned` (no key).
 
-A result of a superseded argument (#2342) has no standing: it is history, neither an orphan nor support (`superseded` in `truth orphans`). Counts are never progress ([progress reports](#argument-breadth-and-cumulative-warrant-owner-direction-2026-11-12)).
+A result of a superseded argument (#2342) has no standing: it is history, neither an orphan nor support (`superseded` in `truth orphans`). Counts are never progress ([progress reports](#argument-breadth-and-cumulative-warrant)).
 
-## No new debt; scout's rule (owner direction, 2026-12-09)
+## Selecting work and source ingestion
 
-"we don't introduce new debt, and we refine all this bit by bit, with the scout's rule."
+Select work from the owner-scoped investigation and its current handoff/issue under the loop's priority, exploration and synthesis rules; frontier reports and source candidates inform it. Without a named slice, choose a consequential unresolved question on a current #143 root route or a named bridge to one. Respect real dependencies; neither a favored conclusion nor cheap formal work may monopolize the queue. A useful finding alone does not end available research. Source ingestion for a frontier obligation follows the [candidate procedure](docs/systematic-corpus-loop.md#2-candidate-the-next-contiguous-source-range); keep the issue/handoff on the end-to-end argument and the source and failed-attempt evidence in corpus records.
 
-- **No new debt.** New or changed prose, records and Lean pass the current gates in full. Allowlists and ratchets (`corpus/lexicon-allowlist.json`, `corpus/sense-index-allowlist.json`) only shrink. A check is never silenced by an allowlist entry, a sense link that does not match the use, or a weakened gate.
-- **No gate-passing that hides meaning.** Never pass the lexicon gate by adding a sense to a shared lexicon entry (every record linking that sense then passes for the word, whatever its prose means), by a new entry or form that re-traces old prose it does not fit, or by an ordinary synonym whose entry's `technical_separation` excludes the use; link the sense the prose uses on the record, name the formal relation, or leave the finding. `truth lexicon check --base` prints, for each entry sense change, new entry and added form, the unchanged fields it alone clears or newly traces, and fails one that reaches more than 20 unless the entry's `note` records the reviewed count. Gate-passing rewrites made after an independent semantic challenge get their own short delta review.
-- **Scout's rule.** A PR that edits a record's prose leaves that record cleaner than it found it: fix the remaining lexicon findings (untraced words, unlinked multi-sense terms) in that record's other prose fields where the right sense is clear; where it is not, leave it and name it in the PR body rather than guess. Purely mechanical edits (generated-file regeneration, bulk link backfills, renames) are exempt.
-- **Deliberate cleanup** takes records on root paths first (`truth frontier --reaching-root`) and the most frequent multi-sense terms first. The backlog is refined bit by bit, never by bulk-linking a sense without judging each use.
-- **Advisory for now:** `truth lexicon check --base` reports the scout findings without failing; the owner may make the rule blocking later ([procedure](docs/lexicon.md#no-new-debt-scouts-rule-owner-direction-2026-12-09)).
+## Fresh subagents for issue work
 
-## Proof-seeking stance
+In a workloop the coordinator delegates each issue or bounded investigation to a fresh subagent, splitting broad issues into reviewable slices with explicit file and argument ownership; a phase transition alone needs no new agent, and routine corrections stay in the loop. The [worker ownership and integration contract](docs/systematic-corpus-loop.md#worker-ownership-and-integration) (ownership through semantic and CI repairs, scoped context, review order, validation reuse, coordinator-owned integration) and the [parallel-lane policy](docs/systematic-corpus-loop.md#parallel-lanes) (two distinct targets, reserved review capacity, shared semantic baselines, no waiting barrier) govern; reporting follows [Research continuation and stopping](#research-continuation-and-stopping).
 
-Seek machine-checkable consequence, not prose approval; an LLM may propose readings, formalizations or proof steps, but its agreement is never evidence that a conclusion follows. Think Curry–Howard: propositions are types and proofs terms (implication a function type, conjunction a product, disjunction a sum, quantifiers dependent types). A claim `P1, ..., Pn ⊢ C` makes premises, definitions and rules explicit and reduces to a checkable artifact, in Lean by default. Keep interpretation, extraction, formalization, proof search and verification distinct: Lean's kernel is the authority; tactics, solvers, LLMs and `truth discover` are search helpers, and a discovery is a conditional support option for review, never a record ([discover](docs/discover.md)). Machine-checkable is not automatically discoverable: failed proof search is not a refutation, and verification establishes consequence only inside the encoded system, not premise truth, source fidelity, empirical truth or the logic's completeness.
-
-## Conditional framework exploration (owner direction, 2026-10-31)
-
-Truth Core investigates the case for Catholicism and the strongest competing worldviews. In the foundational phase, systematically explore combinations of low-level propositions, rules, framework commitments and semantic profiles, including routes to necessary concrete being and alternative conclusions, without an endless demand to justify each primitive first.
-
-- **Assumptions are legitimate inputs:** agency, causal structure, a PSR variant, a modal rule or another contested commitment may be taken as given, declared with its interpretation, kept distinct from source-attributed claims, and explored without independent proof.
-- **Explore the configuration space:** compose results, seek several routes, minimize sufficient bundles, derive incompatible cores, model surviving branches, and compare adding, removing or reversing commitments with logic and semantic profile fixed or the bridge marked.
-- **Classify outcomes precisely:** conditional entailment, contradiction under stated assumptions, model-witnessed alternative, or unresolved search. Failed search refutes nothing; an inconsistent background supports no nonvacuous victory; a model witnesses only its formal interpretation.
-- **Count conditional progress:** a new implication, weaker sufficient set, incompatibility, countermodel or distinguished alternative is genuine research progress even when no philosophical premise is independently defended. Report it separately from root-frontier closure; a conditional theorem establishes no premise or root.
-- **No recursive premise-defense by default.** Investigate an assumption's warrant, interpretation or applicability when selected, when it discriminates serious surviving alternatives, or when an unconditional truth claim is made; such warrant may be prima facie, practice-based, cumulative or inferential. Otherwise keep it open; do not spawn a source task for every primitive.
-
-Challenge/Solution boundaries, source fidelity, exact premise reporting, no-smuggling and root-closure criteria remain; no framework's assumptions are thereby declared true.
-
-## Semantic grounding of metaphysical relations
-
-Every new or substantially reinterpreted relation of causation, dependence, grounding, contingency, necessity or explanation needs a clear, non-equivocal interpretation; its applicability to reality may stay open as an explicit framework assumption. Significant relations answer the six [semantic grounding questions](docs/systematic-corpus-loop.md#semantic-grounding-of-metaphysical-relations) (meaning, phenomena, exclusions, properties, abstraction bridge, rivals), which also bound what a verified relational theorem shows; a consequential bridge from ordinary experience to metaphysics is investigated both accepted and rejected. No mathematical relation is causal or explanatory by its name.
-
-## Exploration and batch certification (owner direction, 2026-11-07)
-
-Use an exploration map (`explorations/<slug>.toml`, checked by `argument_batch.py map`) when it helps expose an argument DAG; none is required first. Reuse statement IDs and mark new nodes and bridges. Certify related derivations as one batch where useful (one vocabulary module, one Solution, a Challenge from `argument_batch.py challenge`, records from `argument_batch.py records SPEC --write --fix`), with no derivation quota and new bare premises and analyst bridges explicit and open. Seek nonvacuity witnesses and omission countermodels where informative; record unresolved satisfiability or necessity rather than demand a model for every result; satisfiability, non-entailment and minimality claims need their own evidence. `thickness` is a diagnostic, not a score or the sole queue. Record rejected leads as attempts. Base PRs on `main`; return conflicts to the owning worker and regenerate shared files.
-
-## Argument-first investigation and configuration comparison
-
-Keep the whole argument's purpose and strongest rivals in view while investigating one bounded uncertainty (implications, incompatibilities, warrant, preconditions, semantic bridges); decompose where useful and reconnect findings to the parent. Open premises do not block conditional work; a failed route does not justify inventing a stronger premise. An exhaustive dilemma needs checked coverage under explicit background assumptions; exclusivity is separate. A contradictory bundle forces rejecting some member, not a preferred one. Prefer meaningful constraints and better-supported judgments to issue/proposition counts. Preserve proof, source, dossier and frontier authorities; neither conditional elimination nor a provisional judgment establishes its background.
-
-Selected configuration comparison follows the [configuration elimination loop](docs/configuration-elimination-loop.md): reuse certified results and models, seek verified contradictory sets and minimality where useful, compose proven implications, persist attempts and countermodels, and compare exact root-frontier premises before and after. Labels are relative to explicit formal semantics; a missing model or proof is unresolved, not impossible; closure rules are unchanged (#477). Use `truth countermodel` for omission countermodels ([countermodels](docs/countermodels.md)) and `truth prove-sweep` before hand-writing a Solution ([prove sweep](docs/prove-sweep.md)); both are advisory, and "unresolved" does not show a premise is needed. A selected sense/rival comparison follows [its procedure](docs/agent-operations.md#systematic-sense-and-rival-comparison).
-
-## Fresh subagents for issue work (owner direction, 2026-11-08)
-
-In a workloop the coordinator delegates each issue or bounded investigation to a fresh subagent, splitting broad issues into reviewable slices with explicit file and argument ownership; a phase transition alone needs no new agent, and routine corrections stay in the loop. The [worker ownership and integration contract](docs/systematic-corpus-loop.md#worker-ownership-and-integration) (ownership through semantic and CI repairs, scoped context, review order, validation reuse, coordinator-owned integration) and the [parallel-lane policy](docs/systematic-corpus-loop.md#parallel-lanes) (two distinct targets, reserved review capacity, shared semantic baselines, no waiting barrier) govern; reporting follows [Research continuation and stopping](#research-continuation-and-stopping-owner-direction-2026-11-10).
-
-## Research continuation and stopping (owner direction, 2026-11-10)
+## Research continuation and stopping
 
 Research has no default token, time, depth, batch or PR budget; an assignment fixes question and ownership, not depth. Continue while a concrete relevant next step exists, within explicit owner limits and runtime constraints.
 
@@ -183,15 +174,25 @@ Workers use the coordinator's checked environment and a warm clone ([worker envi
 1. **Report changes** (a finding, decision, failure, merge or blocker), not unchanged plans, status or check inventories; one short verified-wait update during a long wait.
 2. **Timings only when relevant** (requested performance work, an unexpectedly slow run); omit routine startup/build histories and unavailable-metric disclaimers, which stay in CI or command logs.
 3. **Focused PRs:** problem, change, premise effects, essential validation, remaining gaps, with the claim/type self-sweep and computed `frontier-diff`; link check evidence instead of narrating runs, adding a reproduction command if needed.
-4. **One current handoff,** kept by the coordinator: exact head/branch, open work, verified and unverified scope, next step. Workers return a delta and references; the handoff links rather than copies.
+4. **One current handoff,** the file [docs/handoff.md](docs/handoff.md), edited by the coordinator alone in the PR that changes the state it describes or at the end of a session (owner decision, 2026-12-11; a handoff comment on an issue is detail the file links to, never the handoff itself): exact head/branch, open work, verified and unverified scope, next step. Workers return a delta and references; the handoff links rather than copies.
 5. **Preserve research substance** (sources and locators, interpretations, rejected approaches and reasons, counterexamples, proof boundaries, gaps) in existing records or linked notes; shorter reporting must not remove it or replace it with chat history, temporary logs or duplicated progress narratives.
 6. **Trust completed work** (owner instruction, 2026-10-28): reuse reports and check evidence for unchanged inputs and dependencies; focused diagnostics in development, final CI for the delivered revision; no repeated full builds, binding, Comparator, NanoDa, test suites or review rounds at each handoff. Rerun affected checks for relevant changes, concrete failures or unresolved findings. Self-sweep a batch before its first push; combine related findings into one PR where practical.
 
 ## Premise dossiers and attempts
 
-Retrieve before inventing with the [retrieval commands](docs/agent-operations.md#retrieval-before-research), which also state what they do not certify: `truth related` (or `index search`) before new vocabulary, `context` for an existing argument or result, `brief` and `novelty` before judging maturity or novelty, `semantics` and its preflight before a derivation, `dossier` for every premise touched, and `reviews` for the earlier review findings on every record touched.
+Retrieve before inventing with the [retrieval commands](docs/agent-operations.md#retrieval-before-research), which also state what they do not certify: `truth related` (or `index search`) before new vocabulary, `context` for an existing argument or result, `synthesis` for a statement's recorded assessment and the arguments that use it, `brief` and `novelty` before judging maturity or novelty, `semantics` and its preflight before a derivation, `dossier` for every premise touched, and `reviews` for the earlier review findings on every record touched.
 
 Before handoff, update `corpus/attempts/` for failed derivations, rejected readings, source searches and other substantive attempts, including successes; correct an existing attempt rather than duplicate it, and create no philosophical claim merely to log activity. Record exact target statement IDs, outcome, findings, blocker and result/claim/PR evidence. Attempts and computed dossiers change no proof or closure status. Each attempt a worker creates or updates appends itself to `workers` (role, provider, model, effort, date, PR) (owner direction, 2026-11-26). Format: [premise dossiers](docs/premise-dossiers.md).
+
+## Lanes and shared files
+
+Work runs in parallel lanes (#416); each owns directories and their corpus records:
+
+- **Lane A — Fourth Way and attributes:** `TruthCore/Latin/`, `TruthCore/Case/` (stages 1–2), `TruthCore/Results/Aquinas/`, `TruthCore/Results/Case/` (stages 1–2).
+- **Lane B — stage 3 (paused, owner decision 2026-12-11: the [current research focus](#current-research-focus) defers its subject; ownership below is unchanged and no new lane B work starts until that phase is selected):** `TruthCore/History/`, `TruthCore/Greek/NewTestament/`, `TruthCore/Case/Catholicism/StageThree/`, `TruthCore/Results/Case/Catholicism/StageThree/`, `TruthCore/Results/Comparison/Resurrection/`, the module `TruthCore/Comparison/Resurrection.lean` (in lane C's `Comparison` area, so a new sibling module there is a cross-lane edit), New Testament and Church sources.
+- **Lane C — everything else, and the single writer of tooling:** CI, `AGENTS.md`, `scripts/`, the explorer and all other `TruthCore/` areas.
+
+Edit outside your lane only where needed (e.g. a shared definition or `DISAMB-MOTION`), minimally, listing every cross-lane file in the PR. Shared tables and import lists are generated, never hand-edited; merging `origin/main` before every push and regenerating them follow [generated shared files](docs/agent-operations.md#generated-shared-files).
 
 ## Local Lean preview service
 
@@ -223,6 +224,16 @@ Their one normative wording is the [full wording](docs/agent-operations.md#perma
 
 For the case for Catholicism (epic #143), its binding owner principles and working method, read [the Catholic case](docs/catholic-case.md) first; entity and verification boundaries are in the [corpus model](docs/corpus-model.md) and [source evidence](docs/source-evidence.md).
 
+## No new debt; scout's rule
+
+"we don't introduce new debt, and we refine all this bit by bit, with the scout's rule."
+
+- **No new debt.** New or changed prose, records and Lean pass the current gates in full. Allowlists and ratchets (`corpus/lexicon-allowlist.json`, `corpus/sense-index-allowlist.json`) only shrink. A check is never silenced by an allowlist entry, a sense link that does not match the use, or a weakened gate.
+- **No gate-passing that hides meaning.** Never pass the lexicon gate by adding a sense to a shared lexicon entry (every record linking that sense then passes for the word, whatever its prose means), by a new entry or form that re-traces old prose it does not fit, or by an ordinary synonym whose entry's `technical_separation` excludes the use; link the sense the prose uses on the record, name the formal relation, or leave the finding. `truth lexicon check --base` prints, for each entry sense change, new entry and added form, the unchanged fields it alone clears or newly traces, and fails one that reaches more than 20 unless the entry's `note` records the reviewed count. Gate-passing rewrites made after an independent semantic challenge get their own short delta review.
+- **Scout's rule.** A PR that edits a record's prose leaves that record cleaner than it found it: fix the remaining lexicon findings (untraced words, unlinked multi-sense terms) in that record's other prose fields where the right sense is clear; where it is not, leave it and name it in the PR body rather than guess. Purely mechanical edits (generated-file regeneration, bulk link backfills, renames) are exempt.
+- **Deliberate cleanup** takes records on root paths first (`truth frontier --reaching-root`) and the most frequent multi-sense terms first. The backlog is refined bit by bit, never by bulk-linking a sense without judging each use.
+- **Advisory for now:** `truth lexicon check --base` reports the scout findings without failing; the owner may make the rule blocking later ([procedure](docs/lexicon.md#no-new-debt-scouts-rule-owner-direction-2026-12-09)).
+
 ## Formalization, verification and review gates
 
 Each source reading or argument follows the [atomic work item](docs/agent-operations.md#one-atomic-work-item) (steps 1–6: source evidence for attributed work, reuse, formalization, fidelity critique, argument records with a frozen Challenge and separate Solution, missing premises). Its gates are stated once there:
@@ -232,19 +243,9 @@ Each source reading or argument follows the [atomic work item](docs/agent-operat
 - **Committed reviews (owner direction, 2026-12-10).** Every independent semantic challenge, re-check and delta review is committed to `docs/reviews/pr-NNNN.md` in the PR it reviews before that PR merges (the coordinator commits the reviewer's file to the branch), or in a follow-up PR when it happened after the merge; never only in scratch, chat or a PR comment. A PR that touches records with earlier review findings (`truth reviews ID`, also shown by `context`, `dossier`, `brief`, `semantics` and `lexicon show`) cites them and says how it builds on or departs from them; repeating a rejected reading or approach needs a stated reason ([procedure](docs/systematic-corpus-loop.md#committed-reviews)).
 - **Premise reporting** ([step 8](docs/agent-operations.md#8-self-sweep-before-requesting-review)): intended and actual root-path premise changes from the computed `truth frontier-diff`; non-proof work says "none" or "no premise change".
 
-## Lanes and shared files
+## Source checks stay offline
 
-Work runs in parallel lanes (#416); each owns directories and their corpus records:
-
-- **Lane A — Fourth Way and attributes:** `TruthCore/Latin/`, `TruthCore/Case/` (stages 1–2), `TruthCore/Results/Aquinas/`, `TruthCore/Results/Case/` (stages 1–2).
-- **Lane B — stage 3:** `TruthCore/History/`, `TruthCore/Greek/NewTestament/`, `TruthCore/Case/Catholicism/StageThree/`, `TruthCore/Results/Case/Catholicism/StageThree/`, `TruthCore/Results/Comparison/Resurrection/`, the module `TruthCore/Comparison/Resurrection.lean` (in lane C's `Comparison` area, so a new sibling module there is a cross-lane edit), New Testament and Church sources.
-- **Lane C — everything else, and the single writer of tooling:** CI, `AGENTS.md`, `scripts/`, the explorer and all other `TruthCore/` areas.
-
-Edit outside your lane only where needed (e.g. a shared definition or `DISAMB-MOTION`), minimally, listing every cross-lane file in the PR. Shared tables and import lists are generated, never hand-edited; merging `origin/main` before every push and regenerating them follow [generated shared files](docs/agent-operations.md#generated-shared-files).
-
-## Selecting work and source ingestion
-
-Select work from the owner-scoped investigation and its current handoff/issue under the loop's priority, exploration and synthesis rules; frontier reports and source candidates inform it. Without a named slice, choose a consequential unresolved question on a current #143 root route or a named bridge to one. Respect real dependencies; neither a favored conclusion nor cheap formal work may monopolize the queue. A useful finding alone does not end available research. Source ingestion for a frontier obligation follows the [candidate procedure](docs/systematic-corpus-loop.md#2-candidate-the-next-contiguous-source-range); keep the issue/handoff on the end-to-end argument and the source and failed-attempt evidence in corpus records.
+Full-source verification is not a repository standard. CI, scheduled/manual workflows and routine local gates never refetch historical witnesses or depend on source hosts staying available or byte-stable. Validate source records, claim bindings and attribution records offline; test extraction on local fixtures. Use `source_evidence.py materialize <PASSAGE-ID>` only for selected source research, and read the cited material before attributing a claim. Missing cached text is no evidence it was never read; a green offline check certifies neither bytes nor fidelity ([validation](docs/source-evidence.md#validation)).
 
 ## Review guidelines
 
@@ -269,6 +270,10 @@ Every code review (including `@codex review`) also tries to **understand and acc
 ## Naming
 
 Lean namespaces, opaque UUID corpus ids (owner decision 2026-11-07: never mint a readable id), labels with sense tags and legacy aliases follow [naming](docs/agent-operations.md#naming).
+
+## Provenance of sections
+
+Section headings carry no dates, so links to them stay stable. The owner directions behind them: Current research focus (2026-11-17); Lean first and encode first (2026-11-25 and 2026-11-03); Logic first; attribution when selected (2026-11-05 and 2026-12-11); Conditional framework exploration (2026-10-31); Exploration and batch certification (2026-11-07); Research policy and provisional judgments (2026-11-10); Research hypotheses are not forced owner decisions (2026-11-09); Argument breadth and cumulative warrant (2026-11-12); Substantive Objection Standard (2026-11-12); Connect every library to the case (2026-11-07); Fresh subagents for issue work (2026-11-08); Research continuation and stopping (2026-11-10); No new debt; scout's rule (2026-12-09); Source checks stay offline (2026-11-11). The dated records are in [decisions](docs/decisions/); where an older record differs from this file, this file governs.
 
 <!-- BEGIN:turborepo-agent-rules -->
 

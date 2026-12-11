@@ -9,4 +9,4 @@ where: owner decision in session ("we just cannot afford any ambiguity anymore";
 - Labels made mechanically by the migration that needed a compromise are listed in docs/notes/label-cleanup.md; the list may only shrink (CI ratchet, `scripts/label_cleanup.py`).
 - Tools accept a uuid, legacy id or label and print `label [uuid8]`; JSON carries uuids. Record file names, Comparator directories of migrated results, and Lean declaration names are unchanged.
 
-Migration: `scripts/migrate_uuid.py --write` (deterministic and idempotent); losslessness: `scripts/verify_uuid_migration.py --base <pre-migration> --outputs`; branch conversion: docs/notes/uuid-migration.md.
+Migration: `scripts/migrate_uuid.py --write` (deterministic and idempotent); losslessness was proved at the time by a verifier script retired since (Git history); branch conversion: docs/notes/uuid-migration.md.
