@@ -182,6 +182,8 @@ So the gate fails only on result and declaration targets. An unbacked claim on a
 
 A second change guards unchanged text. A sentence that the base holds in any note or record the diff changes or deletes is not read, so renaming a note or moving a sentence between files cannot fail the gate.
 
+A third change came from running the gate on this note. The note and its memos describe and quote the reuse claims of other PRs (`28f1b4f2` "is reused"; table rows that classify a module as "built on" another). #2436 changes no Lean file, so the claims of these notes (63 when the probe ran) were counted as unchecked. In a diff that also changed one unrelated Lean file, 62 of them were reported unbacked, 52 of those on a result or declaration: a train that merged this note with a research PR would have failed on every one, and none is a claim about that diff. So a claim is now checked only in prose that is about the diff's Lean: a record the diff adds, or a note or record that names a Lean module the diff changes or a record the diff adds. A verb inside quotation marks is read as a quoted claim. With both, the same probe reports 56 claims, all unchecked, and the replay below is unchanged: each of its 99 checked claims is in prose that names its diff's Lean.
+
 **Replay of the gate.** `truth reuse-claims --base M^1 --head M` on the merge commit M of each of the 229 merged PRs #2138–#2439 (one of the 230 listed was not in the clone); 142 of them change a Lean file:
 
 | | Claims | PRs | Reading |
@@ -195,5 +197,6 @@ The 8 most recent research PRs (#2389, #2390, #2392, #2393, #2394, #2396, #2399,
 **Limits of this evidence.** Two distinct failing sentences in 229 PRs are a small sample: they show that the gate fires rarely and fired correctly, not a measured false-positive rate. Three cases are known and stay with the review rule:
 
 - a sentence about Lean that an earlier PR merged, written in a diff that changes other Lean, fails although the repository backs it. The replay has no such case. Its resolution is to name the earlier result as the subject, which is then checked in that result's Solution;
-- a diff that changes no Lean file is not checked at all;
+- a diff that changes no Lean file is not checked at all, and neither is a note that names no Lean module or new record of its diff;
+- an audit or memo that names a module which the same diff changes is read as being about that diff, and its descriptions of earlier work can then fail. The replay has no such case;
 - a claim reworded into a verb the detector does not read passes. That is gate-passing, and the review rule (an unbacked claim is a P1) covers it.

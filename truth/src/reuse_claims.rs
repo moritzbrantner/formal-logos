@@ -44,8 +44,14 @@
 //! any prose file the diff changes or deletes (a moved or renamed note),
 //! never fails.
 //!
-//! Without a changed Lean file the remaining claims are counted as
-//! unchecked. The check reads text only. It certifies no reuse and
+//! A claim is checked only in prose that is about the diff's Lean
+//! ([`Prose::anchored`]): a record the diff adds, or a note or record whose
+//! text names a Lean module the diff changes or a record the diff adds. An
+//! audit, a plan or a memo about earlier work names neither; in a diff that
+//! happens to change Lean (a train) every claim it describes would otherwise
+//! fail. Such claims, and all claims without a reuser when no Lean file
+//! changed, are counted as unchecked. A verb inside quotation marks is a
+//! mention of a claim, not a claim. The check reads text only. It certifies no reuse and
 //! finds no unclaimed duplication (that stays a review question).
 
 use fancy_regex::Regex;
@@ -247,6 +253,10 @@ pub struct Prose {
     /// The same note or field at the base, `None` when it is new. A sentence
     /// counts when the base (whitespace collapsed) does not contain it.
     pub base: Option<String>,
+    /// Whether the note or record is about the diff's Lean: the diff adds
+    /// the record, or the file names a changed Lean module or a record the
+    /// diff adds ([`anchors`]). Claims in other prose are not checked.
+    pub anchored: bool,
 }
 
 /// A resolved claim target.
@@ -315,6 +325,8 @@ pub struct Claim {
     pub reuser: Option<String>,
     /// `Some(path: how)` when that Lean backs it.
     pub backed_by: Option<String>,
+    /// [`Prose::anchored`] of the note or record the claim is in.
+    pub anchored: bool,
 }
 
 impl Claim {
@@ -496,6 +508,13 @@ fn line_of(text: &str, at: usize) -> usize {
     text[..at].matches('\n').count() + 1
 }
 
+/// Whether the text after `before` lies inside quotation marks: a quoted
+/// claim is mentioned, not made.
+fn quoted(before: &str) -> bool {
+    before.matches('"').count() % 2 == 1
+        || before.matches('\u{201c}').count() > before.matches('\u{201d}').count()
+}
+
 /// A reuse verb in a sentence: its text and the byte range to search for
 /// references (after it, or before it for a passive form).
 fn verbs(sentence: &str) -> Vec<(String, bool, (usize, usize))> {
@@ -522,7 +541,7 @@ fn verbs(sentence: &str) -> Vec<(String, bool, (usize, usize))> {
     let mut found = Vec::new();
     for matched in verb.find_iter(sentence).filter_map(Result::ok) {
         let before = &sentence[..matched.start()];
-        if hedge.is_match(before).unwrap_or(false) {
+        if hedge.is_match(before).unwrap_or(false) || quoted(before) {
             continue;
         }
         let word = matched.as_str().to_lowercase();
@@ -679,6 +698,7 @@ pub fn claims(prose: &[Prose], evidence: &Evidence) -> (Vec<Claim>, usize) {
                         sentence: snippet,
                         reuser: reuser.as_ref().map(|(id, _)| id.clone()),
                         backed_by,
+                        anchored: unit.anchored,
                     });
                 }
             }
@@ -846,6 +866,56 @@ fn is_lean(path: &str) -> bool {
         && !path.split('/').any(|part| part == ".lake")
 }
 
+/// Module path segments too generic to identify a module in prose.
+const GENERIC_SEGMENTS: &[&str] = &[
+    "Solution",
+    "Challenge",
+    "Control",
+    "Controls",
+    "ControlProofs",
+    "Proofs",
+    "Basic",
+    "Restatement",
+];
+
+/// The names by which prose can refer to the diff's Lean work: for each
+/// changed Lean file its path, its dotted module name (with and without the
+/// root namespace) and its last distinctive path segment; for each record
+/// the diff adds, its uuid and eight-digit prefix.
+pub fn anchors(changed: &[String], base: &Tree) -> Vec<String> {
+    let mut names = BTreeSet::new();
+    for path in changed {
+        if is_lean(path) {
+            let stem = path.strip_suffix(".lean").unwrap_or(path);
+            let module = stem.replace('/', ".");
+            if let Some((_, rest)) = module.split_once('.') {
+                names.insert(rest.to_owned());
+            }
+            if let Some(segment) = stem
+                .rsplit('/')
+                .find(|segment| !GENERIC_SEGMENTS.contains(segment) && !stem.starts_with(segment))
+            {
+                names.insert(segment.to_owned());
+            }
+            names.insert(module);
+            names.insert(path.clone());
+        } else if let Some(stem) = new_record(path, base) {
+            if let Some(prefix) = stem.get(..8) {
+                names.insert(prefix.to_owned());
+            }
+            names.insert(stem.to_owned());
+        }
+    }
+    names.into_iter().collect()
+}
+
+/// The file stem of `path` when it is a record the base lacks.
+fn new_record<'a>(path: &'a str, base: &Tree) -> Option<&'a str> {
+    let stem = path.strip_prefix("corpus/")?.strip_suffix(".json")?;
+    let (_, stem) = stem.split_once('/')?;
+    (!stem.contains('/') && base.read(path).is_none()).then_some(stem)
+}
+
 /// The changed prose units and Lean files between `base` and `head`.
 pub fn collect(
     changed: &[String],
@@ -854,6 +924,7 @@ pub fn collect(
 ) -> (Vec<Prose>, BTreeMap<String, String>) {
     let mut prose = Vec::new();
     let mut lean = BTreeMap::new();
+    let anchors = anchors(changed, base);
     for path in changed {
         if is_lean(path) {
             if let Some(text) = head.read(path) {
@@ -868,14 +939,17 @@ pub fn collect(
             continue;
         };
         let before = base.read(path);
+        let named = anchors.iter().any(|name| mentions(&text, name));
         if path.ends_with(".md") {
             prose.push(Prose {
                 path: path.clone(),
                 field: None,
                 text,
                 base: before,
+                anchored: named,
             });
         } else if let Ok(record) = serde_json::from_str::<Value>(&text) {
+            let anchored = named || before.is_none();
             let base_record = before.and_then(|before| serde_json::from_str::<Value>(&before).ok());
             for (pointer, field_text, base_text) in changed_strings(base_record.as_ref(), &record) {
                 // Ids, labels without spaces and other tokens carry no claim.
@@ -887,6 +961,7 @@ pub fn collect(
                     field: Some(pointer),
                     text: field_text,
                     base: base_text,
+                    anchored,
                 });
             }
         }
@@ -903,11 +978,11 @@ Resolve each `fail: reuse:` line in one of three ways:
   3. if earlier work does the reuse, name it as the subject (\"result <id> composes <id>\"): the claim is then checked against that result's Solution.
 Sentences the base already has never fail. Rule: docs/systematic-corpus-loop.md#reuse-review";
 
-/// Whether `claim` can be checked: a claim naming an earlier result as its
-/// reuser is checked against that result's Solution; the others need a
-/// changed Lean file.
+/// Whether `claim` can be checked: its note or record is about the diff's
+/// Lean ([`Prose::anchored`]), and it names an earlier result as its reuser
+/// (checked against that result's Solution) or the diff changes a Lean file.
 fn checkable(claim: &Claim, lean: &BTreeMap<String, String>) -> bool {
-    claim.reuser.is_some() || !lean.is_empty()
+    claim.anchored && (claim.reuser.is_some() || !lean.is_empty())
 }
 
 /// The claims that fail the gate: checkable, unbacked and
@@ -949,6 +1024,7 @@ pub fn report(
                 "sentence": claim.sentence,
                 "status": if !checkable(claim) { "unchecked" } else if claim.backed_by.is_some() { "backed" } else { "unbacked" },
                 "blocking": claim.blocking(),
+                "anchored": claim.anchored,
                 "reuser": claim.reuser,
                 "backed_by": claim.backed_by,
             })
@@ -977,7 +1053,7 @@ pub fn report(
         if lean.len() == 1 { "" } else { "s" },
         if unchecked > 0 {
             format!(
-                "; {} backed, {} unbacked, {unchecked} unchecked (no changed Lean to check them against)",
+                "; {} backed, {} unbacked, {unchecked} unchecked (no changed Lean, or prose that names no changed Lean module or new record)",
                 claims.len() - unbacked.len() - unchecked,
                 unbacked.len()
             )
@@ -1106,6 +1182,7 @@ mod tests {
             field: None,
             text: text.into(),
             base: None,
+            anchored: true,
         }
     }
 
@@ -1380,6 +1457,70 @@ mod tests {
         assert_eq!(value["ok"], true);
         assert!(printed.contains("scout: reuse: docs/notes/x.md:1:"));
         assert!(!printed.contains("fail: reuse:"));
+    }
+
+    #[test]
+    fn prose_that_is_not_about_the_diff_and_quoted_claims_are_not_checked() {
+        let lean = BTreeMap::from([("TruthCore/X.lean".to_owned(), String::new())]);
+        // An audit note in a diff that changes unrelated Lean.
+        let mut audit = note("The result 28f1b4f2 is reused. Result cccc0001 composes 28f1b4f2.");
+        audit.anchored = false;
+        let declared = declared();
+        let evidence = Evidence {
+            lean: &lean,
+            declared: &declared,
+            record: &resolver,
+            subject: &subjects,
+            elsewhere: &[],
+        };
+        let (found, _) = claims(&[audit], &evidence);
+        assert_eq!(found.len(), 2);
+        assert!(failing(&found, &lean).is_empty());
+        let (value, printed) = report(&found, 0, &lean, 1, "B", "working tree");
+        assert_eq!(value["unchecked"], 2);
+        assert_eq!(value["ok"], true);
+        assert!(!printed.contains("fail: reuse:"));
+        // A quoted claim is a mention.
+        let quoting = "The note says result 28f1b4f2 \"is reused\", and \u{201c}the reused `RevisionUptake.Screening`\u{201d} too.";
+        assert!(run(&[note(quoting)], &[("TruthCore/X.lean", "")]).is_empty());
+    }
+
+    #[test]
+    fn anchors_name_changed_lean_modules_and_new_records() {
+        let directory =
+            std::env::temp_dir().join(format!("truth-reuse-anchors-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&directory);
+        std::fs::create_dir_all(directory.join("corpus/results")).unwrap();
+        std::fs::write(directory.join("corpus/results/old00000-1.json"), "{}").unwrap();
+        let base = Tree::Worktree(directory.clone());
+        let changed = [
+            "TruthCore/Results/Causality/ApprehensionOrigin/Solution.lean".to_owned(),
+            "corpus/results/old00000-1.json".to_owned(),
+            "corpus/results/new00000-2.json".to_owned(),
+            "corpus/sense-inclusions.json".to_owned(),
+        ];
+        let found = anchors(&changed, &base);
+        let _ = std::fs::remove_dir_all(&directory);
+        for name in [
+            "TruthCore/Results/Causality/ApprehensionOrigin/Solution.lean",
+            "TruthCore.Results.Causality.ApprehensionOrigin.Solution",
+            "Results.Causality.ApprehensionOrigin.Solution",
+            "ApprehensionOrigin",
+            "new00000-2",
+            "new00000",
+        ] {
+            assert!(found.iter().any(|anchor| anchor == name), "{name}");
+        }
+        assert!(!found.iter().any(|anchor| anchor == "Solution"));
+        assert!(!found.iter().any(|anchor| anchor.starts_with("old00000")));
+        assert!(mentions(
+            "See `ApprehensionOrigin.lean`.",
+            "ApprehensionOrigin"
+        ));
+        assert!(!mentions(
+            "See `ApprehensionOriginAccessible`.",
+            "ApprehensionOrigin"
+        ));
     }
 
     #[test]

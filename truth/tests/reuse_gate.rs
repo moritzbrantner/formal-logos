@@ -1,8 +1,8 @@
 //! `truth reuse-claims --base REV` as a gate (owner decision 2026-12-11): it
 //! exits 1 when a sentence new or changed since REV claims reuse of an
 //! earlier result that no changed Lean file backs, and 0 for backlog text,
-//! moved text, a backed claim, a corrected sentence and an advisory
-//! definition claim.
+//! moved text, a backed claim, a corrected sentence, an advisory definition
+//! claim and a note that is not about the diff's Lean.
 
 use serde_json::Value;
 use std::{
@@ -84,7 +84,11 @@ fn fixture(name: &str) -> TempDir {
         "namespace TruthCore.Old\ndef RoleRealizer : Prop := True\n",
     );
     write(root, "TruthCore/New.lean", "namespace TruthCore.New\n");
-    write(root, "docs/notes/old.md", &format!("# Old\n\n{CLAIM}\n"));
+    write(
+        root,
+        "docs/notes/old.md",
+        &format!("# Old (`TruthCore.New`)\n\n{CLAIM}\n"),
+    );
     git(root, &["add", "-A"]);
     git(root, &["commit", "-q", "-m", "base"]);
     directory
@@ -116,7 +120,18 @@ fn a_new_unbacked_claim_fails_and_each_honest_resolution_passes() {
         "TruthCore/New.lean",
         "namespace TruthCore.New\ntheorem again : True := trivial\n",
     );
-    write(root, "docs/notes/new.md", &format!("# New\n\n{CLAIM}\n"));
+    // A note that does not name the changed module is not about this diff
+    // (an audit, a plan): its claim is counted, not checked.
+    write(root, "docs/notes/new.md", &format!("# Audit\n\n{CLAIM}\n"));
+    let output = run(root, false);
+    assert_eq!(output.status.code(), Some(0), "{}", stdout(&output));
+    assert!(stdout(&output).contains("0 unbacked, 1 unchecked"));
+    // The research note of the module: the claim is checked and fails.
+    write(
+        root,
+        "docs/notes/new.md",
+        &format!("# New (`TruthCore.New`)\n\n{CLAIM}\n"),
+    );
     let output = run(root, false);
     assert_eq!(output.status.code(), Some(1));
     let text = stdout(&output);
@@ -160,7 +175,7 @@ fn a_new_unbacked_claim_fails_and_each_honest_resolution_passes() {
     write(
         root,
         "docs/notes/new.md",
-        "# New\n\n`again` restates the identity result 28f1b4f2 for the new carrier; it does not reuse it.\n",
+        "# New (`TruthCore.New`)\n\n`again` restates the identity result 28f1b4f2 for the new carrier; it does not reuse it.\n",
     );
     let output = run(root, false);
     assert_eq!(output.status.code(), Some(0), "{}", stdout(&output));
@@ -170,7 +185,7 @@ fn a_new_unbacked_claim_fails_and_each_honest_resolution_passes() {
     write(
         root,
         "docs/notes/new.md",
-        &format!("# New\n\nResult {RESULT} composes `identityLaws`.\n"),
+        &format!("# New (`TruthCore.New`)\n\nResult {RESULT} composes `identityLaws`.\n"),
     );
     let output = run(root, false);
     assert_eq!(output.status.code(), Some(0), "{}", stdout(&output));
@@ -190,7 +205,7 @@ fn backlog_moved_text_and_definition_claims_do_not_fail() {
     write(
         root,
         "docs/notes/old.md",
-        &format!("# Old\n\n{CLAIM}\n\nA new paragraph about something else.\n"),
+        &format!("# Old (`TruthCore.New`)\n\n{CLAIM}\n\nA new paragraph about something else.\n"),
     );
     let output = run(root, false);
     assert_eq!(output.status.code(), Some(0), "{}", stdout(&output));
@@ -209,20 +224,20 @@ fn backlog_moved_text_and_definition_claims_do_not_fail() {
     write(
         root,
         "docs/notes/renamed.md",
-        "# Old\n\nThe identity result 28f1b4f2 is reused here as well.\n",
+        "# Old (`TruthCore.New`)\n\nThe identity result 28f1b4f2 is reused here as well.\n",
     );
     assert_eq!(run(root, false).status.code(), Some(1));
     write(
         root,
         "docs/notes/renamed.md",
-        &format!("# Old\n\n{CLAIM}\n"),
+        &format!("# Old (`TruthCore.New`)\n\n{CLAIM}\n"),
     );
 
     // An unbacked claim on a definition (a sense) is advisory.
     write(
         root,
         "docs/notes/sense.md",
-        "# Sense\n\nIt reuses the role/realizer distinction 75d4dd78.\n",
+        "# Sense (`TruthCore.New`)\n\nIt reuses the role/realizer distinction 75d4dd78.\n",
     );
     let output = run(root, false);
     assert_eq!(output.status.code(), Some(0), "{}", stdout(&output));
@@ -238,7 +253,11 @@ fn backlog_moved_text_and_definition_claims_do_not_fail() {
 fn without_changed_lean_claims_are_unchecked_and_pass() {
     let directory = fixture("unchecked");
     let root = &directory.0;
-    write(root, "docs/notes/new.md", &format!("# New\n\n{CLAIM}\n"));
+    write(
+        root,
+        "docs/notes/new.md",
+        &format!("# New (`TruthCore.New`)\n\n{CLAIM}\n"),
+    );
     let output = run(root, false);
     assert_eq!(output.status.code(), Some(0), "{}", stdout(&output));
     assert!(stdout(&output).contains("1 unchecked"));

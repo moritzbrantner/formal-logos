@@ -888,7 +888,8 @@ the three ways to resolve a failure are stated once, in the
   "composes" and their forms). These do not count:
   - the bare noun "import", "composed of", and a verb followed by a pronoun;
   - a negated or hedged verb ("does not reuse", "should reuse", "claims to
-    reuse").
+    reuse");
+  - a verb inside quotation marks (a claim that is quoted, not made).
 
   The claim's objects are the record ids (uuid, or eight hex digits with a
   letter) and the backticked Lean names after the verb, up to the end of its
@@ -912,6 +913,14 @@ the three ways to resolve a failure are stated once, in the
   It is checked in X's Solution module. When that record is another earlier
   record, the claim is skipped.
 
+- **Anchor:** a claim is checked only in prose that is about the diff's Lean:
+  a record the diff adds, or a note or record whose text names a Lean module
+  the diff changes (its path, its dotted name with or without `TruthCore.`,
+  or its last path segment other than `Solution`, `Challenge`, `Control` and
+  the like) or a record the diff adds (uuid or eight-digit prefix). Claims in
+  other prose (an audit, a plan, a memo on earlier work) are counted as
+  unchecked: in a diff that happens to change Lean, such as a train, each of
+  them would otherwise fail.
 - **Gate:** an unbacked claim fails when its target is a result or a named
   declaration. An unbacked claim on a statement or definition is advisory.
   With no changed Lean file, the claims without a reuser are counted as
@@ -925,8 +934,8 @@ fail: reuse: <file>:<line or #/field>: "<sentence>" claims reuse (<verb>) of <re
 ```
 
 followed by a count and the three resolutions. `--json` lists every claim with
-`status` (`backed`, `unbacked` or `unchecked`), `blocking`, `target`, `reuser`
-and `backed_by`, and `ok`, `unbacked`, `failing` and `unchecked` (schema
+`status` (`backed`, `unbacked` or `unchecked`), `blocking`, `anchored`,
+`target`, `reuser` and `backed_by`, and `ok`, `unbacked`, `failing` and `unchecked` (schema
 version 2); a failure is a `reuse_gate` error object on stderr.
 
 The check reads text only. It does not find duplication that no prose claims
