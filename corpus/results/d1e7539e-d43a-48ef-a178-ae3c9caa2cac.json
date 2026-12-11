@@ -1,0 +1,25 @@
+{
+  "id": "d1e7539e-d43a-48ef-a178-ae3c9caa2cac",
+  "label": "Compare a selection using the code with one using only the signal",
+  "argument_id": "4347871d-6a88-4ccf-982d-a3c7293a81ab",
+  "challenge_module": "TruthCore.Results.Explanation.ValueSelection.Signal.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueSelection.Signal.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueSelection.Signal.signalCertificate",
+  "comparator_config": "results/d1e7539e-d43a-48ef-a178-ae3c9caa2cac/comparator.json",
+  "status": "solution-present",
+  "description": "An exact comparison of distributions in two finite models of the bare value foundation. Reporting the signal with uniform inputs gives distinct distributions of observations. The controls separate the premises for a necessary concretum. No process producing the signal is assumed.",
+  "research_comparisons": [
+    {
+      "target_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+      "rival_statement_id": "8828e960-a161-497d-b5ae-3e6d8608687e",
+      "sense_definition_id": "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+      "outcome": "model-witnessed",
+      "conditions": "The same value comparisons, membership, universal accessibility and selected world. The two selectors agree there on c.",
+      "scope": "Four pairs of code and signal. Each of the two individuals counts as concrete by stipulation.",
+      "coverage": "The two specified tables of selection only.",
+      "exclusivity": "One population per input in each table.",
+      "witness": "Both table and directTable satisfy the bare value foundation at (false, false). Only the former has coverage there and only the latter has shared presence there.",
+      "next_step": "Find a reason to identify the same bearer at the selected signal independently of which population is realized."
+    }
+  ]
+}

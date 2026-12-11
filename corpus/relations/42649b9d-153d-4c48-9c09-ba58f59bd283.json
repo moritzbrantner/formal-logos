@@ -1,0 +1,10 @@
+{
+  "id": "42649b9d-153d-4c48-9c09-ba58f59bd283",
+  "label": "A varying bearer at a fixed signal tests shared presence",
+  "subject_kind": "argument",
+  "subject_id": "4347871d-6a88-4ccf-982d-a3c7293a81ab",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "edafca99-b82d-46f6-a1bb-129f8ab7ce9a",
+  "note": "With the first selector, each world has an individual but none exists everywhere at the selected signal."
+}

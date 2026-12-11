@@ -1,0 +1,77 @@
+# X1 (#2145), analyst formulations with attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.ValueSelection.Signal"
+results = "TruthCore.Results.Explanation.ValueSelection.Signal"
+
+[[statement]]
+id = "8ccc1d31-507c-4e99-8974-697f04efad49"
+label = "The selected signal covers accessible realizations"
+lean = "SignalCoverageAt"
+definitions = ["07908337-d9a4-4176-82ee-71b09384d80e", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "f8948e28-b13a-5244-95f1-41a05cd4fff2"]
+paraphrase = "OPEN analyst premise. For each world v accessible from w there is a world u, either w or accessible from w, with the signal value at w. Every candidate realized at u is realized at v."
+
+[[statement]]
+id = "edafca99-b82d-46f6-a1bb-129f8ab7ce9a"
+label = "The same concrete individual is present at the selected signal"
+lean = "SharedPresenceAt"
+definitions = ["1e92b56e-b136-4398-8df9-680cbe39460b", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "OPEN analyst premise. One concrete individual exists at w and at every world accessible from w with the signal value at w. Its role in selection is unspecified."
+
+[[statement]]
+id = "5b667776-d813-4bc2-ad36-173c55f24ca0"
+label = "When two selectors give the same distribution of observations"
+lean = "SignalCertificate"
+definitions = ["07908337-d9a4-4176-82ee-71b09384d80e", "1e92b56e-b136-4398-8df9-680cbe39460b", "a3dddfab-621e-4b50-b2f5-aaa2ba080810", "8507f07d-6f40-4614-bb26-66e7f912f5de", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "2dc3724c-be79-4811-bd7a-3dd559ea4d44", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "b6a61884-3383-40e7-8d54-7dfabd680e2f"]
+paraphrase = "Analyst certificate. The first rule selects c when code and signal agree, the second when the signal is 0. Otherwise each selects d. Distributions of code, population and report agree exactly when the map that reverses the signal at code 1 matches the input masses and matches the reports at every input with mass greater than zero. With uniform inputs any common report from code and outcome gives agreement. Reporting the signal gives disagreement. In the first model coverage holds without `SharedPresenceAt`. In the second `SharedPresenceAt` holds without coverage. Both satisfy the bare value foundation. Combining the first realization with the second existence table gives both conditions without existence through realization. Each of these models lacks a necessary concretum at the selected world. Including the first individual in both populations of the first model gives all three conditions with REALIZATION_LAW_2 and a necessary concretum there."
+
+[[argument]]
+id = "A necessary concretum from coverage and shared presence at one signal"
+theorem = "necessaryConcreteOfSignal"
+premises = ["b29544e1-1e73-4830-990c-ff9c0b2a9145", "8ccc1d31-507c-4e99-8974-697f04efad49", "edafca99-b82d-46f6-a1bb-129f8ab7ce9a"]
+conclusion = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Transfer membership from a world with the selected signal"
+meaning = "For each accessible world v choose the matching world u given by coverage. The same concrete individual exists at w and at u. It belongs to some candidate realized at u. This candidate is realized at v as well, so the individual exists there."
+description = "Conditional on coverage, `SharedPresenceAt` and existence through realization. The same concrete individual exists at w and at every accessible world. Its role in selection remains open."
+
+[[argument]]
+id = "Compare a selection using the code with one using only the signal"
+theorem = "signalCertificate"
+premises = []
+conclusion = "5b667776-d813-4bc2-ad36-173c55f24ca0"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Match the unique inputs for each code and selected population"
+meaning = "For each selector, the code and selected population single out the input. Matching these pairs of observations requires reversing the signal at code 1. Compare the mass and the report on each matched pair. Check `SharedPresenceAt` and coverage with each rule, then vary existence and membership."
+description = "An exact comparison of distributions in two finite models of the bare value foundation. Reporting the signal with uniform inputs gives distinct distributions of observations. The controls separate the premises for a necessary concretum. No process producing the signal is assumed."
+
+[[argument.research_comparisons]]
+target_statement_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+rival_statement_id = "8828e960-a161-497d-b5ae-3e6d8608687e"
+sense_definition_id = "2dc3724c-be79-4811-bd7a-3dd559ea4d44"
+outcome = "model-witnessed"
+conditions = "The same value comparisons, membership, universal accessibility and selected world. The two selectors agree there on c."
+scope = "Four pairs of code and signal. Each of the two individuals counts as concrete by stipulation."
+coverage = "The two specified tables of selection only."
+exclusivity = "One population per input in each table."
+witness = "Both table and directTable satisfy the bare value foundation at (false, false). Only the former has coverage there and only the latter has shared presence there."
+next_step = "Find a reason to identify the same bearer at the selected signal independently of which population is realized."
+
+[[relation]]
+id = "A varying bearer at a fixed signal tests shared presence"
+subject_kind = "argument"
+subject_id = "Compare a selection using the code with one using only the signal"
+predicate = "tests"
+object_kind = "statement"
+object_id = "edafca99-b82d-46f6-a1bb-129f8ab7ce9a"
+note = "With the first selector, each world has an individual but none exists everywhere at the selected signal."
+
+[[relation]]
+id = "Direct selection tests coverage at the selected signal"
+subject_kind = "argument"
+subject_id = "Compare a selection using the code with one using only the signal"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8ccc1d31-507c-4e99-8974-697f04efad49"
+note = "Direct selection realizes only c at the selected signal. A world realizing only d is accessible."

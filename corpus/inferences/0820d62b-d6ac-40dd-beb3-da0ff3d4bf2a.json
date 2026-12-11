@@ -1,0 +1,14 @@
+{
+  "id": "0820d62b-d6ac-40dd-beb3-da0ff3d4bf2a",
+  "label": "A necessary concretum from coverage and shared presence at one signal (inference)",
+  "input_statement_ids": [
+    "b29544e1-1e73-4830-990c-ff9c0b2a9145",
+    "8ccc1d31-507c-4e99-8974-697f04efad49",
+    "edafca99-b82d-46f6-a1bb-129f8ab7ce9a"
+  ],
+  "output_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "rule": "Transfer membership from a world with the selected signal",
+  "meaning": "For each accessible world v choose the matching world u given by coverage. The same concrete individual exists at w and at u. It belongs to some candidate realized at u. This candidate is realized at v as well, so the individual exists there.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

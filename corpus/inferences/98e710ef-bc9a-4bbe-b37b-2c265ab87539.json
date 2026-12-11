@@ -1,0 +1,10 @@
+{
+  "id": "98e710ef-bc9a-4bbe-b37b-2c265ab87539",
+  "label": "Compare a selection using the code with one using only the signal (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "5b667776-d813-4bc2-ad36-173c55f24ca0",
+  "rule": "Match the unique inputs for each code and selected population",
+  "meaning": "For each selector, the code and selected population single out the input. Matching these pairs of observations requires reversing the signal at code 1. Compare the mass and the report on each matched pair. Check `SharedPresenceAt` and coverage with each rule, then vary existence and membership.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
