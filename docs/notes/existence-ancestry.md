@@ -15,7 +15,7 @@ the right kind. This can be tested even if no cause has been identified.
 
 The proposed premise `a96fb7a4` says that for each contingent existence
 fact there is a path of one or more reasons from an existence fact of a
-concrete individual or from another contingent existence fact. Earlier
+concrete individual or from a contingent existence fact. Earlier
 means upstream in this path at the selected world. The reasons may pass
 through facts of any kind. One path suffices. The stipulation alone
 allows cycles and leaves the truth of reasons open.
@@ -57,7 +57,7 @@ minimality among contingent existence facts. The premise `dfee0762`
 connects the contingency of each individual to that of its existence
 fact. The worked application `excludesAncestry` checks the resulting
 conflict between the gap and the proposed ancestry requirement on
-any coherent profile.
+any coherent profile. Relation `d9aac450` records this alternative.
 
 This constraint comes from the population and contingency clauses.
 The ranking and realization law make no contribution to that step.
@@ -114,8 +114,9 @@ makes the first concrete population obtain. Recorded production starts
 with individuals already present. At the level of a whole population,
 a rule governing which configurations can obtain can distinguish
 outcomes by their properties without taking any member as already given.
-Bare X1 uses that distinction and treats realization as a contingent fact.
-Row 12 specifies how the explanation could then proceed without an
+The row 12 assignment for bare X1 uses that distinction and treats
+realization as a contingent fact. Bare X1 alone leaves the representation
+of realization open. This row specifies how the explanation could then proceed without an
 earlier individual. Its law allows different realizations, leaving open
 why this one obtains. The direct rooted profile faces the corresponding
 problem because the same individual exists in the absence of the outcome.

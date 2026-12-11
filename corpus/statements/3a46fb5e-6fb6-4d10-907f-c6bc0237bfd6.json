@@ -1,6 +1,6 @@
 {
   "id": "3a46fb5e-6fb6-4d10-907f-c6bc0237bfd6",
-  "label": "A contingent existence fact with no earlier contingent or concrete existence in the order of reasons",
+  "label": "Earlier existence facts for some contingent existence fact concern only necessary nonconcreta",
   "paraphrase": "Analyst consequence. Some individual has an existence fact true at w and false at an accessible world. For every path of one or more reasons at w to this fact that starts with an existence fact, the individual at its start is outside the class of concrete individuals and exists at w and at every world accessible from w. There may be no such path. The order is that of reasons.",
   "lean_declaration": "TruthCore.Explanation.ExistenceAncestry.AncestryGap",
   "definition_ids": [

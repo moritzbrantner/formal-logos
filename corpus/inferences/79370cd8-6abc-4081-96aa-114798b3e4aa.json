@@ -4,7 +4,7 @@
   "input_statement_ids": [],
   "output_statement_id": "c35645cc-c5ab-4543-9a9e-218bd3e6e6ff",
   "rule": "Compare explicit reasons in the two rooted variants, the realization row and an infinite regress.",
-  "meaning": "Check both rooted variants with the same population and no causes of esse. In the bare account take the population that differs across worlds and the realization reasons. Give each existence fact at false the next existence fact as its reason. Check all four cases against the relevant conditions on reasons and populations.",
+  "meaning": "Check both rooted variants with the same population and no causes of esse. In the bare account take the population that differs across worlds and the realization reasons. In the infinite regress, give each existence fact at false the next existence fact as its reason. Check all four cases against the relevant conditions on reasons and populations.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }
