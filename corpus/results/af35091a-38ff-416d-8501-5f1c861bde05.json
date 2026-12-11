@@ -1,0 +1,11 @@
+{
+  "id": "af35091a-38ff-416d-8501-5f1c861bde05",
+  "label": "Value foundation profile, checked",
+  "argument_id": "2fca7f7c-2b25-4ea1-bf1b-e01f43016aed",
+  "challenge_module": "TruthCore.Results.Explanation.AbstractValueFoundation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AbstractValueFoundation.Solution",
+  "theorem": "TruthCore.Results.Explanation.AbstractValueFoundation.valueFoundationProfile",
+  "comparator_config": "results/af35091a-38ff-416d-8501-5f1c861bde05/comparator.json",
+  "status": "solution-present",
+  "description": "Diagnostic certificate for the value foundation with no concrete root (#2145, rival X1). It types the rival from a value order and a realization law and shows what those fix: REALIZATION_LAW_1 leaves no contingent individual; with no best candidate REALIZATION_LAW_1 and REALIZATION_LAW_2 realize nothing; an individual in every maximal candidate is necessary, so the rival splits into a bare version with no necessary concretum and a version with a derived root; under REALIZATION_LAW_2 it satisfies the local existence principle for contingents on one typing of its reasons. Four rows evaluate the premises of the producer derivation b843d79e-e5e6-4b29-b55c-a1bbd2b6b8b3: all hold in the rooted row that a root that chooses and a concrete root that does not choose share, and each rival row fails exactly one of the existence principle with necessitation, the producer premise and the premise that whatever causes esse is concrete. Under the neutral test every row has a NON_NECESSITATED_STOP_1 and every contingent truth has a reason; the rows differ in whether an existence fact is among the reasons of the stop. The rows are structural surrogates: they show that the premises are needed in that formal interpretation, and give no evidence that a premise is false and no evidence that a row is possible in reality."
+}

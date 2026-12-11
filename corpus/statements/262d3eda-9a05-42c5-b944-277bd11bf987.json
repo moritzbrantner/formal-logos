@@ -1,0 +1,33 @@
+{
+  "id": "262d3eda-9a05-42c5-b944-277bd11bf987",
+  "label": "Value foundation profile: laws of REALIZATION_LAW_1 to REALIZATION_LAW_3 and four stop rows",
+  "paraphrase": "A certificate without premises, with eight laws and four rows. Laws, for every value account (a value order over candidates, which candidates are realized at which world, and which individuals are members of which candidate). (1) Under REALIZATION_LAW_1 with existence through realization (an individual exists at a world exactly when it is a member of a candidate realized there), no individual is contingent at any world (MODAL_CONTINGENCY_1). (2) If every candidate is ranked below some candidate and the order is asymmetric, REALIZATION_LAW_1 realizes nothing, and REALIZATION_LAW_2 fails if there is a world. (3) Under the same two conditions and at most one realized candidate at a world, every realized candidate is ranked below a candidate that is not realized at that world. (4) Under REALIZATION_LAW_2 with existence through realization, an individual that is a member of every maximal candidate (one with no candidate ranked above it) exists at every world; so an account with such a concretum has a necessary concretum at every world, and no account has both such a concretum and, at some world, an existing concretum with every existing concretum contingent there. (5) Under REALIZATION_LAW_2 with existence through realization, the reason model that admits, for each individual in a maximal realized candidate, the token indexed by that individual itself satisfies the local existence principle for contingents at every world, and wherever a contingent individual exists it fails the bridge that no reason for the existence of a contingent individual is about that individual itself. The token is the one indexed by an individual because that reason vocabulary has only tokens indexed by individuals; its content here is the clause about value, not existence of itself. (6) If some concretum exists at a world and something that is not concrete causes the esse of every concretum existing there, then not everything that causes esse is concrete. (7) If the existence fact of an individual has, at a world, a reason that is another fact, that individual is not underived in the inclusive reading there. (8) In every arena whose reasons are factive and well-founded at w, a contingent truth at w gives a NON_NECESSITATED_STOP_1 at w. Rows, each a control with two worlds evaluated at one world and listing, in order, existence coherence, factive well-founded reasons, the existence principle with necessitation, the producer premise, the premise that whatever causes esse is concrete, a contingent existence fact, and a necessary concretum. (9) Rooted, with every individual concrete: a necessary individual whose contingent truth `act` has the existence fact of that individual as its only reason and carries the existence of a contingent individual. All seven hold; `act` is a NON_NECESSITATED_STOP_2; every contingent truth has a reason. A root that chooses and a concrete root that does not choose share this row, since the arena has no predicate that separates them. (10) The same arena with the necessary individual not concrete: only the premise that whatever causes esse is concrete and the necessary concretum fail; `act` is the same NON_NECESSITATED_STOP_2. (11) Bare, direct: two individuals, each existing at one world only, each with a law that is true at every world as the only reason for its existence fact. Only the existence principle with necessitation and the necessary concretum fail; the existence fact is a NON_NECESSITATED_STOP_3; every contingent truth has a reason. (12) Bare, with a realization fact: the law is the only reason for a contingent truth `act`, which carries the existence of the one individual. Only the producer premise and the necessary concretum fail; `act` is a NON_NECESSITATED_STOP_3; every contingent truth has a reason. The rows are finite structural surrogates. They show that each of the three premises is needed for the derivation in that formal interpretation, not that any premise is false or doubtful, and not that any row is possible in reality. Rows that delete existence coherence, factivity, well-foundedness or the contingent existence fact are not given, so minimality of the whole premise set is not claimed. Concrete is the supplied predicate of the profile; its adopted reading is CONCRETE_AND_ABSTRACT_6.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.ValueFoundationProfile",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "cf524323-3c08-4ff3-8c3b-a1bab658e14a",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "179769fa-452f-408d-a514-67d814ca736d",
+    "1e0b0b3c-c76e-4003-b63f-7f2f8c6bce85",
+    "63f186bf-e138-4ee4-9c65-11e9e4515833",
+    "d47ef17a-e36c-4edc-a505-adbece0c4ce3",
+    "3f8a0007-dc0a-4d9f-af1b-1fd9d1d7a17a",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "3055e6f1-5de7-5c32-9b6f-d023d0c82025",
+    "e7302a28-f9fc-4961-811f-bf58bd86c28d",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "b6a61884-3383-40e7-8d54-7dfabd680e2f",
+    "a3f9e943-f2b9-4b9f-b06d-0c9b58e71a9d",
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

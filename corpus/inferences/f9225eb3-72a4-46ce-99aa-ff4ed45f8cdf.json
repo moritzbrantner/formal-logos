@@ -1,0 +1,10 @@
+{
+  "id": "f9225eb3-72a4-46ce-99aa-ff4ed45f8cdf",
+  "label": "Value foundation profile, checked (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "262d3eda-9a05-42c5-b944-277bd11bf987",
+  "rule": "Prove each law from the definitions of the value order and the realization laws; evaluate the premises of the producer derivation and the stop on four two-world controls",
+  "meaning": "Laws 1 to 4 unfold the realization laws over an arbitrary value account. Law 1 carries a realized strictly best candidate to every world. Law 2 uses asymmetry against a candidate ranked above the realized one. Law 3 composes the earlier control with no best candidate and adds that the better candidate is not realized, by exclusive realization and asymmetry. Law 4 takes at each world the realized candidate, which is maximal, and its member. Law 5 builds the reason model from the value account. Laws 6 and 7 are immediate from the definitions. Law 8 goes down along reasons with necessitation, which are contingent when their target is, until a contingent truth has none; it uses excluded middle. Each row is checked clause by clause on its control with two worlds. Every REALIZATION_LAW sense and every NON_NECESSITATED_STOP sense occurs, each in its own clause, so the argument is a control across senses and passes from none to another.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

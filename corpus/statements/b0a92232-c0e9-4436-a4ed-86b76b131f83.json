@@ -1,0 +1,11 @@
+{
+  "id": "b0a92232-c0e9-4436-a4ed-86b76b131f83",
+  "label": "Reasons are factive, and the reason relation at w is well-founded",
+  "paraphrase": "OPEN analyst premise, attribution deferred: in the supplied arena, whenever a fact r is admitted as a reason for a fact f at a world, both r and f are true at that world; and the reason relation at the selected world w is well-founded, so at w there is no circle of reasons and no endless descent of reasons. The first clause holds at every world, the second at w only. A reason is taken in the bare sense: it need not produce anything, and its truth need not carry the truth of what it is a reason for.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.FactiveWellFoundedAt",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d"
+  ]
+}

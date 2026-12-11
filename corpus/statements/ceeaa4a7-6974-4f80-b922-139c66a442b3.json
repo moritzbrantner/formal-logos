@@ -1,0 +1,18 @@
+{
+  "id": "ceeaa4a7-6974-4f80-b922-139c66a442b3",
+  "label": "At w something not concrete causes the esse of every concretum existing at w",
+  "paraphrase": "RIVAL, analyst formulation, attribution deferred: the value foundation with an abstract bearer. At w some concretum exists, and some candidate p that is not concrete causes the esse of every concretum that exists at w (CAUSE_2 at esse). It is the version of the rival on which the principle of value itself is what gives esse: an item of the carrier that is not concrete and yet a cause. With an existing concretum it contradicts the premise that whatever causes the esse of anything is concrete (law 6 of the value foundation profile). Account offered for it: only what is not itself one existing individual among others can be a reason that there are existing individuals at all without presupposing one, and a requirement of value is of that kind (the lead is the axiarchic account; navigation only, not read here). Its price depends on the reading of concrete. On CONCRETE_AND_ABSTRACT_5, the reading that the paraphrase of that premise records, whatever causes is concrete by causing; this statement is then false by meaning, and the rival is a necessary concrete root that does not choose, not an abstract foundation. On the adopted reading CONCRETE_AND_ABSTRACT_6 (having esse in re) the statement is consistent and the premise is a substantive claim; the price is then the denial of that premise and of the premise 4ccb319f-9b7e-41fd-a560-d4affa25816b, from which it follows on that reading.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.AbstractEsseSourceAt",
+  "definition_ids": [
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "179d4557-bda1-59c4-938a-b91e9974a27f"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

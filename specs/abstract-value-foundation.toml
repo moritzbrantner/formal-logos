@@ -1,0 +1,160 @@
+# #2145 lane 1: the rival X1, an abstract value principle as the sole foundation.
+# X1 is typed from a value order and a realization law (three senses of
+# REALIZATION_LAW). One neutral stopping test (NON_NECESSITATED_STOP) is applied
+# to a personal source, an impersonal concrete root and X1. A producer derivation
+# to a necessary concretum names the exact premises that separate the accounts.
+# Analyst formulations, attribution deferred. See
+# docs/notes/abstract-value-foundation.md.
+
+[batch]
+vocab = "TruthCore.Explanation.AbstractValueFoundation"
+results = "TruthCore.Results.Explanation.AbstractValueFoundation"
+
+[[statement]]
+id = "b0a92232-c0e9-4436-a4ed-86b76b131f83"
+label = "Reasons are factive, and the reason relation at w is well-founded"
+lean = "FactiveWellFoundedAt"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d"]
+paraphrase = "OPEN analyst premise, attribution deferred: in the supplied arena, whenever a fact r is admitted as a reason for a fact f at a world, both r and f are true at that world; and the reason relation at the selected world w is well-founded, so at w there is no circle of reasons and no endless descent of reasons. The first clause holds at every world, the second at w only. A reason is taken in the bare sense: it need not produce anything, and its truth need not carry the truth of what it is a reason for."
+
+[[statement]]
+id = "769f6038-fcfa-481b-9262-c32582aba90b"
+label = "Every contingent existence fact at w has a reason at w whose truth carries its truth"
+lean = "ContingentExistenceNecessitatedAt"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "e8523a80-d3e5-4c00-a168-63ad37471b27", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+paraphrase = "OPEN analyst premise, attribution deferred: the existence principle for contingents with necessitation. For every individual x whose existence fact is true at w and false at some accessible world (FACT_VERSUS_BEARER_CONTINGENCY_1), some fact r is a reason for that existence fact at w, and the truth of r at any accessible world carries the truth of the existence fact there. The second clause is necessitation asked of this one reason (`NecessitatesAt`). The condition on every reason of the arena (definition 3055e6f1-5de7-5c32-9b6f-d023d0c82025) is not assumed. The premise demands nothing for a contingent truth that is not an existence fact, such as a choice or the realization of a candidate, and nothing for an individual whose existence fact is not contingent. It is stronger than a principle that asks only for some reason: a law that is true at every world cannot be such a reason for a contingent existence fact."
+
+[[statement]]
+id = "9fbbce8d-452b-4321-851c-166f1d21dceb"
+label = "A contingent truth, no existence fact, that is a reason an individual exists is an exercise"
+lean = "ContingentExistenceReasonsAreExercisesAt"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "e8523a80-d3e5-4c00-a168-63ad37471b27", "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["1da63c28-4572-5787-82a0-51425c0f4b6a"]
+paraphrase = "OPEN producer premise, analyst formulation, attribution deferred: for every fact s and individual x, if s is true at w and false at some accessible world, s is not the existence fact of any individual, and s is a reason at w for the existence fact of x, then for some individual b the existence fact of b is a reason for s at w and b causes the esse of x (CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_6: s is an exercise by b of causing the esse of x). It says that a contingent truth which is a reason that an individual exists, and is not itself an existence fact, is something an individual does. A bare value foundation denies it: there the realization of a candidate is a reason for the existence of its members and has no existence fact among its reasons. It is not derived here. No warrant for it is recorded apart from the warrant of the premise 4ccb319f-9b7e-41fd-a560-d4affa25816b, which is about causes of esse and not about reasons."
+
+[[statement]]
+id = "ef6ba28b-9f42-4798-b939-69429cb34216"
+label = "The existence fact of some individual is a contingent truth at w"
+lean = "SomeContingentExistenceAt"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "e8523a80-d3e5-4c00-a168-63ad37471b27", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+paraphrase = "Analyst premise, attribution deferred: for some individual x, the existence fact of x is true at w and false at some world accessible from w (FACT_VERSUS_BEARER_CONTINGENCY_1). With existence facts that agree with existence in the frame, this says that some individual contingent at w exists at w."
+
+[[statement]]
+id = "262d3eda-9a05-42c5-b944-277bd11bf987"
+label = "Value foundation profile: laws of REALIZATION_LAW_1 to REALIZATION_LAW_3 and four stop rows"
+lean = "ValueFoundationProfile"
+definitions = ["af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "cf524323-3c08-4ff3-8c3b-a1bab658e14a", "2dc3724c-be79-4811-bd7a-3dd559ea4d44", "179769fa-452f-408d-a514-67d814ca736d", "1e0b0b3c-c76e-4003-b63f-7f2f8c6bce85", "63f186bf-e138-4ee4-9c65-11e9e4515833", "d47ef17a-e36c-4edc-a505-adbece0c4ce3", "3f8a0007-dc0a-4d9f-af1b-1fd9d1d7a17a", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "3055e6f1-5de7-5c32-9b6f-d023d0c82025", "e7302a28-f9fc-4961-811f-bf58bd86c28d", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["b6a61884-3383-40e7-8d54-7dfabd680e2f", "a3f9e943-f2b9-4b9f-b06d-0c9b58e71a9d", "623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "A certificate without premises, with eight laws and four rows. Laws, for every value account (a value order over candidates, which candidates are realized at which world, and which individuals are members of which candidate). (1) Under REALIZATION_LAW_1 with existence through realization (an individual exists at a world exactly when it is a member of a candidate realized there), no individual is contingent at any world (MODAL_CONTINGENCY_1). (2) If every candidate is ranked below some candidate and the order is asymmetric, REALIZATION_LAW_1 realizes nothing, and REALIZATION_LAW_2 fails if there is a world. (3) Under the same two conditions and at most one realized candidate at a world, every realized candidate is ranked below a candidate that is not realized at that world. (4) Under REALIZATION_LAW_2 with existence through realization, an individual that is a member of every maximal candidate (one with no candidate ranked above it) exists at every world; so an account with such a concretum has a necessary concretum at every world, and no account has both such a concretum and, at some world, an existing concretum with every existing concretum contingent there. (5) Under REALIZATION_LAW_2 with existence through realization, the reason model that admits, for each individual in a maximal realized candidate, the token indexed by that individual itself satisfies the local existence principle for contingents at every world, and wherever a contingent individual exists it fails the bridge that no reason for the existence of a contingent individual is about that individual itself. The token is the one indexed by an individual because that reason vocabulary has only tokens indexed by individuals; its content here is the clause about value, not existence of itself. (6) If some concretum exists at a world and something that is not concrete causes the esse of every concretum existing there, then not everything that causes esse is concrete. (7) If the existence fact of an individual has, at a world, a reason that is another fact, that individual is not underived in the inclusive reading there. (8) In every arena whose reasons are factive and well-founded at w, a contingent truth at w gives a NON_NECESSITATED_STOP_1 at w. Rows, each a control with two worlds evaluated at one world and listing, in order, existence coherence, factive well-founded reasons, the existence principle with necessitation, the producer premise, the premise that whatever causes esse is concrete, a contingent existence fact, and a necessary concretum. (9) Rooted, with every individual concrete: a necessary individual whose contingent truth `act` has the existence fact of that individual as its only reason and carries the existence of a contingent individual. All seven hold; `act` is a NON_NECESSITATED_STOP_2; every contingent truth has a reason. A root that chooses and a concrete root that does not choose share this row, since the arena has no predicate that separates them. (10) The same arena with the necessary individual not concrete: only the premise that whatever causes esse is concrete and the necessary concretum fail; `act` is the same NON_NECESSITATED_STOP_2. (11) Bare, direct: two individuals, each existing at one world only, each with a law that is true at every world as the only reason for its existence fact. Only the existence principle with necessitation and the necessary concretum fail; the existence fact is a NON_NECESSITATED_STOP_3; every contingent truth has a reason. (12) Bare, with a realization fact: the law is the only reason for a contingent truth `act`, which carries the existence of the one individual. Only the producer premise and the necessary concretum fail; `act` is a NON_NECESSITATED_STOP_3; every contingent truth has a reason. The rows are finite structural surrogates. They show that each of the three premises is needed for the derivation in that formal interpretation, not that any premise is false or doubtful, and not that any row is possible in reality. Rows that delete existence coherence, factivity, well-foundedness or the contingent existence fact are not given, so minimality of the whole premise set is not claimed. Concrete is the supplied predicate of the profile; its adopted reading is CONCRETE_AND_ABSTRACT_6."
+
+[[statement]]
+id = "ceeaa4a7-6974-4f80-b922-139c66a442b3"
+label = "At w something not concrete causes the esse of every concretum existing at w"
+lean = "AbstractEsseSourceAt"
+definitions = ["211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "179d4557-bda1-59c4-938a-b91e9974a27f"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "RIVAL, analyst formulation, attribution deferred: the value foundation with an abstract bearer. At w some concretum exists, and some candidate p that is not concrete causes the esse of every concretum that exists at w (CAUSE_2 at esse). It is the version of the rival on which the principle of value itself is what gives esse: an item of the carrier that is not concrete and yet a cause. With an existing concretum it contradicts the premise that whatever causes the esse of anything is concrete (law 6 of the value foundation profile). Account offered for it: only what is not itself one existing individual among others can be a reason that there are existing individuals at all without presupposing one, and a requirement of value is of that kind (the lead is the axiarchic account; navigation only, not read here). Its price depends on the reading of concrete. On CONCRETE_AND_ABSTRACT_5, the reading that the paraphrase of that premise records, whatever causes is concrete by causing; this statement is then false by meaning, and the rival is a necessary concrete root that does not choose, not an abstract foundation. On the adopted reading CONCRETE_AND_ABSTRACT_6 (having esse in re) the statement is consistent and the premise is a substantive claim; the price is then the denial of that premise and of the premise 4ccb319f-9b7e-41fd-a560-d4affa25816b, from which it follows on that reading."
+
+[[statement]]
+id = "8828e960-a161-497d-b5ae-3e6d8608687e"
+label = "Under REALIZATION_LAW_2 every concretum existing at w is contingent"
+lean = "BareValueFoundationAt"
+definitions = ["af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "2dc3724c-be79-4811-bd7a-3dd559ea4d44", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "211a6432-8b8f-53ed-85e3-75173bb15b24"]
+disambiguations = ["b6a61884-3383-40e7-8d54-7dfabd680e2f", "623ddbf6-9683-5361-bae4-e348a00ec680", "a3f9e943-f2b9-4b9f-b06d-0c9b58e71a9d"]
+paraphrase = "RIVAL, analyst formulation, attribution deferred: the bare value foundation, with no necessary concretum. In a value account, REALIZATION_LAW_2 holds (at every world some candidate is realized and whatever is realized is maximal: no candidate ranks above it); an individual exists at a world exactly when it is a member of a candidate realized there; some concretum exists at w; and every concretum that exists at w is absent from some accessible world (MODAL_CONTINGENCY_1). No concretum is the foundation: the value order with the law is. It contradicts the statement that some concretum exists at w and at every accessible world. The Lean body says nothing about reasons. In rows 11 and 12 of the value foundation profile, what such an account leaves contingent, that this candidate is realized and not another, is a NON_NECESSITATED_STOP_3: a law that is true at every world is among its reasons and no existence fact is. Its price under the registered premises is exact. It must deny the existence principle with necessitation (769f6038-fcfa-481b-9262-c32582aba90b) or the producer premise (9fbbce8d-452b-4321-851c-166f1d21dceb); or deny existence coherence, or that reasons are factive and well-founded; or deny that whatever causes esse is concrete, and then it passes into the version with an abstract bearer (ceeaa4a7-6974-4f80-b922-139c66a442b3). It need not deny the local existence principle for contingents, which asks only for some reason."
+
+[[statement]]
+id = "4896e084-a966-41cb-8a5d-55fdd3c0135c"
+label = "The individual x is underived inclusively at w: its existence has no reason but itself"
+lean = "UnderivedInclusivelyAt"
+definitions = ["3f8a0007-dc0a-4d9f-af1b-1fd9d1d7a17a", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "e8523a80-d3e5-4c00-a168-63ad37471b27", "f1457903-8e70-48ec-8263-c5d36a0e740d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "OPEN analyst formulation, attribution deferred: the inclusive reading of the commitment that the foundation is underived. The existence fact of x is true at w, and every fact that is a reason for it at w is that existence fact itself. It excludes a reason of any kind, a law or a principle of value included, where the encoded notion of a root excludes only an existing concrete ground. A value foundation with a derived root denies it of its root: there a necessary concretum exists because it is a member of every maximal candidate, and its existence has the law as a reason (laws 4 and 7 of the value foundation profile). Nothing in that account gives the concretum a concrete ground, so it may still be a root in the encoded sense."
+[statement.connection_plan]
+target_statement_id = "65805e5a-818a-49a0-ae3c-eba95724500f"
+missing_bridge = "From a root whose existence fact has no reason but itself to a root none of whose favourings has a stand-in independent of it for a candidate that is not a present input. The step needs a premise that an independent item which guides the root's favouring would be a reason for something about the root that the root's own existence does not explain, and a premise that carries inclusive underivedness from the root's existence fact to the facts about its favouring."
+blocker = "No record states either premise. Inclusive underivedness as typed here concerns the existence fact only, and the own-favouring bridge concerns determinations of the root; lane C recorded the inclusive reading as unregistered (attempt 421caba9) and no result uses it."
+
+[[argument]]
+id = "2fca7f7c-2b25-4ea1-bf1b-e01f43016aed"
+label = "Value foundation profile, checked"
+theorem = "valueFoundationProfile"
+premises = []
+conclusion = "262d3eda-9a05-42c5-b944-277bd11bf987"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+sense_mixing_control = true
+rule = "Prove each law from the definitions of the value order and the realization laws; evaluate the premises of the producer derivation and the stop on four two-world controls"
+meaning = "Laws 1 to 4 unfold the realization laws over an arbitrary value account. Law 1 carries a realized strictly best candidate to every world. Law 2 uses asymmetry against a candidate ranked above the realized one. Law 3 composes the earlier control with no best candidate and adds that the better candidate is not realized, by exclusive realization and asymmetry. Law 4 takes at each world the realized candidate, which is maximal, and its member. Law 5 builds the reason model from the value account. Laws 6 and 7 are immediate from the definitions. Law 8 goes down along reasons with necessitation, which are contingent when their target is, until a contingent truth has none; it uses excluded middle. Each row is checked clause by clause on its control with two worlds. Every REALIZATION_LAW sense and every NON_NECESSITATED_STOP sense occurs, each in its own clause, so the argument is a control across senses and passes from none to another."
+description = "Diagnostic certificate for the value foundation with no concrete root (#2145, rival X1). It types the rival from a value order and a realization law and shows what those fix: REALIZATION_LAW_1 leaves no contingent individual; with no best candidate REALIZATION_LAW_1 and REALIZATION_LAW_2 realize nothing; an individual in every maximal candidate is necessary, so the rival splits into a bare version with no necessary concretum and a version with a derived root; under REALIZATION_LAW_2 it satisfies the local existence principle for contingents on one typing of its reasons. Four rows evaluate the premises of the producer derivation b843d79e-e5e6-4b29-b55c-a1bbd2b6b8b3: all hold in the rooted row that a root that chooses and a concrete root that does not choose share, and each rival row fails exactly one of the existence principle with necessitation, the producer premise and the premise that whatever causes esse is concrete. Under the neutral test every row has a NON_NECESSITATED_STOP_1 and every contingent truth has a reason; the rows differ in whether an existence fact is among the reasons of the stop. The rows are structural surrogates: they show that the premises are needed in that formal interpretation, and give no evidence that a premise is false and no evidence that a row is possible in reality."
+
+[[argument]]
+id = "b843d79e-e5e6-4b29-b55c-a1bbd2b6b8b3"
+label = "A necessary concretum, from exercises that explain contingent existence"
+theorem = "necessaryConcreteOfExercises"
+premises = ["dfee0762-9fc0-401b-bdec-11e74a3763d6", "b0a92232-c0e9-4436-a4ed-86b76b131f83", "769f6038-fcfa-481b-9262-c32582aba90b", "9fbbce8d-452b-4321-851c-166f1d21dceb", "82eeeb3c-b96d-5483-b1ac-f6059ff02211", "ef6ba28b-9f42-4798-b939-69429cb34216"]
+conclusion = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+rule = "Descend along the reasons at w from a contingent existence fact: its necessitating reason is contingent; if that reason is no existence fact it is an exercise by a being whose existence is a reason for it; well-foundedness ends the descent at a being whose existence is not contingent; whatever causes esse is concrete"
+meaning = "Take an individual whose existence fact is contingent at w. By the existence principle with necessitation that fact has a reason r at w whose truth carries its truth at every accessible world; r is true at w by factivity, and it is false where the existence fact is false, so r is contingent at w. If r is itself an existence fact, repeat with r. Otherwise the producer premise gives an individual b such that the existence fact of b is a reason for r at w and b causes the esse of the first individual. If the existence fact of b is contingent at w, repeat with it. The reason relation at w is well-founded, so the relation of chains of reasons is too, and the repetition ends: some individual b has an existence fact that is true and not contingent at w, and b causes the esse of some individual. By the premise that whatever causes esse is concrete, b is concrete (the supplied predicate of the profile, whose adopted reading is CONCRETE_AND_ABSTRACT_6). By existence coherence b exists at w and, since its existence fact is true at w and not contingent, at every accessible world; this last step and the case splits use excluded middle. The derivation is the version at the level of facts of an argument from contingent existence to a necessary cause. Its conclusion is only that a necessary concretum exists; no further attribute follows. The exercise sense is CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_6, used only in the producer premise."
+description = "Conditional support option for a necessary concretum (concrete is the supplied predicate of the profile, whose adopted reading is CONCRETE_AND_ABSTRACT_6), built to locate where the value foundation with no concrete root parts from the accounts with a concrete root (#2145, rival X1). The Lean proof first shows `producerOfExercises` (an individual whose existence fact is not contingent, an exercise of it, and an individual whose esse it causes) and then applies existence coherence and the premise that whatever causes esse is concrete. A root that chooses and a concrete root that does not choose satisfy every premise in one control row; the bare version of the rival must deny the existence principle with necessitation or the producer premise, and the version with an abstract bearer must deny that whatever causes esse is concrete (rows 9 to 12 of the certificate 2fca7f7c-2b25-4ea1-bf1b-e01f43016aed). The producer premise is close to the denial of the bare rival, so the derivation locates the dispute and adds no warrant against a rival who denies that premise. It is another presentation of the causal principle for contingent existence, not independent evidence for it."
+
+[[relation]]
+id = "ed25e83f-aa60-44ca-9ae5-2bac853dc304"
+label = "The value foundation profile tests the premise that causes of esse are concrete"
+subject_kind = "argument"
+subject_id = "2fca7f7c-2b25-4ea1-bf1b-e01f43016aed"
+predicate = "tests"
+object_kind = "statement"
+object_id = "82eeeb3c-b96d-5483-b1ac-f6059ff02211"
+note = "Law 6 shows that an abstract esse source contradicts the premise, and row 10 gives a formal interpretation in which the premise alone fails among the premises of the producer derivation while its conclusion fails. This shows that the premise is needed there, not that it is false; the rival's justification for an abstract cause is recorded on statement ceeaa4a7-6974-4f80-b922-139c66a442b3."
+
+[[relation]]
+id = "8d539b2e-d4db-432e-ae06-d8b955c9103c"
+label = "The value foundation profile tests the local existence principle for contingents"
+subject_kind = "argument"
+subject_id = "2fca7f7c-2b25-4ea1-bf1b-e01f43016aed"
+predicate = "tests"
+object_kind = "statement"
+object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+note = "Law 5: under a permissive realization law, with a value reason typed as the token indexed by the being itself, every contingent being has a reason for its existence. So the principle, which asks only for some reason, does not exclude the abstract value foundation. Rows 11 and 12 show the same at the level of facts: every contingent truth has a reason while no necessary concretum exists."
+
+[[relation]]
+id = "e8fee3d0-d331-4dd0-bfb7-21747fde828b"
+label = "The value foundation profile tests the bridge that no existence reason is about the being itself"
+subject_kind = "argument"
+subject_id = "2fca7f7c-2b25-4ea1-bf1b-e01f43016aed"
+predicate = "tests"
+object_kind = "statement"
+object_id = "6c6191dc-082d-4417-b675-b32d4fab4573"
+note = "Law 5: on the typing of a value reason as the token indexed by the being itself, the bridge fails wherever a contingent being exists under a permissive realization law. The typing is a choice, since that vocabulary has only tokens indexed by beings; on the other typing a value reason is no token of it and the local existence principle fails instead."
+
+[[relation]]
+id = "218cba9a-9e5d-4b99-9260-adc935cfdb82"
+label = "The value foundation profile tests the producer derivation by deleting three premises"
+subject_kind = "argument"
+subject_id = "2fca7f7c-2b25-4ea1-bf1b-e01f43016aed"
+predicate = "tests"
+object_kind = "argument"
+object_id = "b843d79e-e5e6-4b29-b55c-a1bbd2b6b8b3"
+note = "Row 9 satisfies every premise and the conclusion (nonvacuity). Rows 10, 11 and 12 each fail exactly one of the concreteness of whatever causes esse, the necessitating existence principle and the producer premise, and fail the conclusion. Deletions of existence coherence, factivity, well-foundedness and the contingent existent are not given."
+
+[[relation]]
+id = "57d40527-c813-4e7e-8a70-cfca7d632553"
+label = "An abstract esse source is an alternative to the concreteness of causes of esse"
+subject_kind = "statement"
+subject_id = "ceeaa4a7-6974-4f80-b922-139c66a442b3"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "82eeeb3c-b96d-5483-b1ac-f6059ff02211"
+note = "The rival X1 with an abstract bearer (#2145). It contradicts the premise outright (law 6 of the value foundation profile). Not refuted: the producer derivation uses the premise and so cannot count against it. Earlier classification: docs/notes/esse-root-leaves.md (f) row 6 recorded no abstract cause of esse on file; this statement is that record, with its positive account and its price."
+
+[[relation]]
+id = "1a37a72a-dfa6-4453-a393-de324fafc18b"
+label = "A bare value foundation is an alternative to a necessary concretum"
+subject_kind = "statement"
+subject_id = "8828e960-a161-497d-b5ae-3e6d8608687e"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+note = "The rival X1 without a necessary concretum (#2145). It says that every concretum existing at w is contingent, the contradictory of a necessary concretum at w given the same frame. Not refuted: the producer derivation b843d79e-e5e6-4b29-b55c-a1bbd2b6b8b3 excludes it only from the necessitating existence principle and the producer premise, both open, and the second is close to its denial."

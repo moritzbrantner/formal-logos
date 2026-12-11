@@ -1,0 +1,17 @@
+{
+  "id": "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323",
+  "label": "CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_6: a truth that is a being's exercise of causing being",
+  "term": "exercise by a being of causing another's being (ExerciseOf)",
+  "basis": "stipulative",
+  "definition": "`ExerciseOf A CausesIn esse w s b x`: at w, the existence fact of the individual b is a reason for the fact s, and b causes the esse of x (`CausesIn` at `esse`). It reads, at the level of facts and reasons, the sentence that s is an exercise by b of causing the esse of x. Example: the fact that a necessary individual gives esse to a contingent individual, with the existence of the first among its reasons. Non-examples: the realization of a candidate under a law with no existence fact among its reasons; an ability that is had and not exercised.",
+  "note": "Stipulative analyst notion (#2145, rival X1), attribution deferred. See docs/notes/abstract-value-foundation.md. It is a sense at the level of facts: CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_2 (definition 5aef0b49-016a-5716-9bd9-423d957b28ab) is a primitive relation between a source and a target, and no bridge between the two is asserted. Formal gap: the two clauses do not say that the exercise is something b does, beyond this: the existence fact of b is a reason for it, and b causes the esse.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.ExerciseOf",
+  "definition_ids": [
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d"
+  ]
+}
