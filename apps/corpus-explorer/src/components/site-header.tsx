@@ -7,6 +7,7 @@ import { DEFAULT_ROOT_STATEMENT_ID } from "@/lib/proposition-graph";
 const links = [
   { href: "/", label: "Propositions" },
   { href: "/arguments", label: "Arguments" },
+  { href: "/cruxes", label: "Cruxes" },
   { href: "/answers", label: "Your answers" },
   { href: "/lexicon", label: "Lexicon" },
 ];
