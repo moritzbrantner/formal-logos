@@ -6,7 +6,7 @@
   "inference_ids": [
     "1a11d24e-60e3-40ad-9eca-91c11995b1f7"
   ],
-  "meaning": "Under REALIZATION_LAW_2 with exclusivity and invariance, the unique realized candidate is maximal and fixed by every symmetry of value. An exchange of the only two maximal candidates therefore rules out those conditions together. On another order with two fixed maximal candidates, realization can vary across worlds or remain constant. Both assignments respect every symmetry and agree on the population at the selected world.",
+  "meaning": "Under REALIZATION_LAW_2 with exclusivity and invariance, the unique realized candidate is maximal and fixed by every symmetry of value. On a nonempty world domain, a symmetry that exchanges the only two maximal candidates therefore rules out those conditions together. On another order with two fixed maximal candidates, realization can vary across worlds or remain constant. Both assignments respect every symmetry and agree on the population at the selected world.",
   "definition_ids": [
     "20cb08ea-64f1-4536-b8d4-6df9fb131052",
     "2dc3724c-be79-4811-bd7a-3dd559ea4d44",

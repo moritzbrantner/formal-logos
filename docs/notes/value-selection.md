@@ -18,9 +18,10 @@ specify only which alternatives qualify. Even when eligibility survives the
 exchange, an individual draw or exercise need not. No premise about reasons implies
 this test here.
 
-The symmetry group comes from the binary ranking alone. A symmetry can change
-membership, individual identities and other qualitative features. A further
-condition that appeals to any of these can distinguish outcomes tied in the
+The symmetry group comes from the binary ranking alone. Its action is on
+candidates (`X`). It can send a candidate to one with different members.
+The membership table and individual identities (`B`) stay fixed. A further
+condition that appeals to the members can distinguish outcomes tied in the
 ranking. Its warrant would have to be assessed with the further information
 specified. Conversely, invariance at each world permits a change of decision
 between worlds even when the ranking stays fixed.
@@ -40,6 +41,8 @@ the realized population is the question. In the
 candidate is therefore an undominated one fixed by every symmetry. If each
 undominated candidate moves under some symmetry, the combination fails on
 every nonempty world domain. The symmetry can depend on the candidate.
+With no worlds the universal requirements hold vacuously. With worlds but
+no realizations, exclusivity and invariance hold but REALIZATION_LAW_2 fails.
 
 `necessaryConcreteOfInvariantMaxima` adds a conditional route to `b19ffd92`.
 
@@ -60,7 +63,9 @@ The proof leaves the profile's grounding relation arbitrary.
 ## How the models discriminate
 
 `selectionCertificate` uses two worlds, each accessible from both, with two
-concrete individuals. Outcome c contains the first alone, d the second alone,
+individuals. Concreteness is a supplied predicate. It holds of the whole
+roster in these examples. No link to CONCRETE_AND_ABSTRACT_6 is proved.
+Outcome c contains the first alone, d the second alone,
 z both and omission neither. The imported `GoodFavouring` table in scenario
 `actual` supplies the first ranking. The other rankings are stipulated strict
 comparisons. No ranking is derived from the size or worth of a population.

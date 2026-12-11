@@ -68,7 +68,7 @@ premises = []
 conclusion = "2bdbb30e-1661-49e8-867d-99e2b97e6f3f"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Derive a fixed point under each symmetry and evaluate the finite models"
-meaning = "Under REALIZATION_LAW_2 with exclusivity and invariance, the unique realized candidate is maximal and fixed by every symmetry of value. An exchange of the only two maximal candidates therefore rules out those conditions together. On another order with two fixed maximal candidates, realization can vary across worlds or remain constant. Both assignments respect every symmetry and agree on the population at the selected world."
+meaning = "Under REALIZATION_LAW_2 with exclusivity and invariance, the unique realized candidate is maximal and fixed by every symmetry of value. On a nonempty world domain, a symmetry that exchanges the only two maximal candidates therefore rules out those conditions together. On another order with two fixed maximal candidates, realization can vary across worlds or remain constant. Both assignments respect every symmetry and agree on the population at the selected world."
 description = "A test of the bare value foundation. At fixed value, membership and realization at the selected world, even invariance under the value order can leave the existence of a necessary concretum open. A different order with one fixed maximal candidate shows how a common member of the fixed maximal candidates can exist at every world while absent from some maximal candidate. These are models of the stated conditions only."
 
 [[argument.research_comparisons]]

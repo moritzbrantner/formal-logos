@@ -14,7 +14,7 @@
   ],
   "kind": "countermodel",
   "outcome": "succeeded",
-  "summary": "Analyst test of the bare value foundation. Under REALIZATION_LAW_2 with exclusivity and invariance, the realized candidate is fixed by every symmetry of value. Given existence through realization, a common concrete member of the fixed maximal candidates yields a necessary concretum. Invariance alone does not settle this question. Two fixed maximal candidates can have no member in common. Keeping their ranking, membership, frame and selection at the chosen world fixed, the same candidate can be realized at both worlds or a different candidate at each. Only the first assignment has a necessary concretum. A ranking with a symmetry that exchanges the only two maximal candidates instead rules out exclusive invariant realization, for either an account with choice or one without it when each uses that ranking alone. See docs/notes/value-selection.md.",
+  "summary": "Analyst test of the bare value foundation. Under REALIZATION_LAW_2 with exclusivity and invariance, the realized candidate is fixed by every symmetry of value. Given existence through realization, a common concrete member of the fixed maximal candidates yields a necessary concretum. Invariance alone does not settle this question. Two fixed maximal candidates can have no member in common. Keeping their ranking, membership, frame and selection at the chosen world fixed, the same candidate can be realized at both worlds or a different candidate at each. Only the first assignment has a necessary concretum. On a nonempty world domain, a symmetry that exchanges the only two maximal candidates rules out REALIZATION_LAW_2 together with exclusivity and invariance. Without the law, realizing nothing satisfies both exclusivity and invariance. The same test applies to accounts with and without choice. See docs/notes/value-selection.md.",
   "evidence": [
     "7fd2415a-965c-44dd-9091-b23cd2b57df1",
     "bc9351ac-4b93-4ddc-8b0b-a3595ebab3ae"
@@ -23,6 +23,12 @@
   "workers": [
     {
       "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-11"
+    },
+    {
+      "role": "repair",
       "provider": "codex",
       "model": "gpt-6",
       "date": "2026-12-11"
