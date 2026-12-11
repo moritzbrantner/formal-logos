@@ -878,7 +878,26 @@ pub fn statement_brief(
          `established` is true; nothing in this brief changes either"
     );
     formal["floor"] = json!(dossier.floor);
-    formal["routes"] = json!({"root_routes": routes, "open_leaf_on": open_leaf});
+    formal["routes"] = json!({
+        "root_routes": routes,
+        "open_leaf_on": open_leaf,
+        "open_leaf_argument_ids": dossier
+            .route_contributions
+            .iter()
+            .filter(|route| route.open_leaf)
+            .map(|route| route.argument_id.clone())
+            .collect::<Vec<_>>(),
+    });
+    formal["closure_open_leaf_ids"] = json!(dossier.closure_open_leaf_ids);
+    formal["reading"] = json!(crate::dossier::status_reading(
+        &dossier,
+        Some(crate::dossier::DEFAULT_LIMIT as usize)
+    ));
+    let linked = |kind: &str, ids: &[String]| -> Vec<Value> {
+        ids.iter().map(|id| inputs.reference(kind, id)).collect()
+    };
+    let linked_definitions = linked("definitions", &dossier.linked_definition_ids);
+    let linked_disambiguations = linked("disambiguations", &dossier.linked_disambiguation_ids);
     let claims = json!({
         "stating": dossier.claim_ids,
         "supporting": dossier.supporting_claim_ids,
@@ -935,6 +954,8 @@ pub fn statement_brief(
         "senses": senses,
         "definitions": definitions,
         "disambiguations": disambiguations,
+        "linked_definitions": linked_definitions,
+        "linked_disambiguations": linked_disambiguations,
         "formal_status": formal,
         "claims": claims,
         "arguments": {"concluding": concluding, "premise_of": premise_of},
@@ -1634,6 +1655,22 @@ fn graph_lines(lines: &mut Vec<String>, graph: &Value, limit: usize) {
 /// The text view of a brief: every entry with its record, note or issue
 /// reference, at most `limit` per section.
 pub fn format_brief(brief: &Value, aliases: &Aliases, limit: usize) -> String {
+    format_brief_with(brief, aliases, limit, false)
+}
+
+/// [`format_brief`]; `downstream` lists every downstream-reassessment
+/// consumer of a statement brief instead of the first few per revision.
+pub fn format_brief_with(
+    brief: &Value,
+    aliases: &Aliases,
+    limit: usize,
+    downstream: bool,
+) -> String {
+    let focus: BTreeSet<String> = brief["statement"]["id"]
+        .as_str()
+        .map(str::to_owned)
+        .into_iter()
+        .collect();
     let mut lines = Vec::new();
     if brief["mode"] == "question" {
         let matches = brief["matching_assessments"]
@@ -1651,24 +1688,8 @@ pub fn format_brief(brief: &Value, aliases: &Aliases, limit: usize) -> String {
         {
             lines.push("The full brief includes revision impacts for statements referenced by the retrieved notes (--json).".to_owned());
         }
-    } else {
-        lines.extend(crate::lifecycle::lines(
-            brief["current_assessments"]
-                .as_array()
-                .map(Vec::as_slice)
-                .unwrap_or_default(),
-            brief["revision_impacts"]
-                .as_array()
-                .map(Vec::as_slice)
-                .unwrap_or_default(),
-        ));
-        if let Some(id) = brief["statement"]["id"].as_str() {
-            lines.push(format!(
-                "Compare the support routes and their shared premises: truth synthesis {id}"
-            ));
-        }
+        graph_lines(&mut lines, &brief["evidence_graph"], limit);
     }
-    graph_lines(&mut lines, &brief["evidence_graph"], limit);
     let absent = brief["absent"].as_array().cloned().unwrap_or_default();
     if brief["mode"] == "question" {
         lines.push(format!(
@@ -1866,6 +1887,9 @@ pub fn format_brief(brief: &Value, aliases: &Aliases, limit: usize) -> String {
                 )
             ));
         }
+        if let Some(path) = statement["path"].as_str() {
+            lines.push(format!("Record: {path}"));
+        }
         lines.push(clip(&statement["paraphrase"], 400));
         lines.push(format!(
             "Lean: {}",
@@ -1884,6 +1908,9 @@ pub fn format_brief(brief: &Value, aliases: &Aliases, limit: usize) -> String {
             formal["routes"]["open_leaf_on"],
             formal["routes"]["root_routes"]
         ));
+        for reading in formal["reading"].as_array().into_iter().flatten() {
+            lines.push(aliases.humanize(reading.as_str().unwrap_or_default()));
+        }
         let senses: Vec<String> = brief["senses"]
             .as_array()
             .into_iter()
@@ -1899,31 +1926,44 @@ pub fn format_brief(brief: &Value, aliases: &Aliases, limit: usize) -> String {
         if !senses.is_empty() {
             lines.push(format!("Senses: {}", senses.join("; ")));
         }
-        let definitions: Vec<String> = brief["definitions"]
-            .as_array()
-            .into_iter()
-            .flatten()
-            .map(|d| show(aliases, d))
-            .collect();
-        lines.push(format!(
-            "Definitions ({}): {}{}",
-            definitions.len(),
-            if definitions.is_empty() {
-                "none linked".into()
-            } else {
-                definitions
-                    .iter()
-                    .take(limit)
-                    .cloned()
-                    .collect::<Vec<_>>()
-                    .join(", ")
-            },
-            if definitions.len() > limit {
-                " …"
-            } else {
-                ""
-            }
-        ));
+        // The statement's own links in full; what is reachable only through
+        // its claims, arguments and disambiguations is counted (--json).
+        for (name, linked, all) in [
+            ("Definitions", "linked_definitions", "definitions"),
+            (
+                "Disambiguations",
+                "linked_disambiguations",
+                "disambiguations",
+            ),
+        ] {
+            let own: Vec<String> = brief[linked]
+                .as_array()
+                .into_iter()
+                .flatten()
+                .map(|d| show(aliases, d))
+                .collect();
+            let reachable = brief[all]
+                .as_array()
+                .map_or(0, Vec::len)
+                .saturating_sub(own.len());
+            lines.push(format!(
+                "{name} linked by the statement ({}): {}{}",
+                own.len(),
+                if own.is_empty() {
+                    "none".into()
+                } else {
+                    own.join(", ")
+                },
+                if reachable > 0 {
+                    format!(
+                        "; {reachable} more reachable only through its claims, arguments and \
+                         disambiguations (--json)"
+                    )
+                } else {
+                    String::new()
+                }
+            ));
+        }
         let concluding = brief["arguments"]["concluding"]
             .as_array()
             .cloned()
@@ -2044,6 +2084,21 @@ pub fn format_brief(brief: &Value, aliases: &Aliases, limit: usize) -> String {
             ));
         }
         more(&mut lines, strength.len(), limit);
+        let current = brief["current_assessments"]
+            .as_array()
+            .map(Vec::as_slice)
+            .unwrap_or_default();
+        if !current.is_empty() {
+            lines.push(format!(
+                "Current recorded assessments ({}; each belongs to the attempt it names):",
+                current.len()
+            ));
+            lines.extend(
+                crate::lifecycle::assessment_lines(current, &focus)
+                    .iter()
+                    .map(|line| aliases.humanize(line)),
+            );
+        }
         let attempts = brief["attempts"].as_array().cloned().unwrap_or_default();
         lines.push(format!("Attempts ({}, newest first):", attempts.len()));
         for attempt in attempts.iter().take(limit) {
@@ -2111,6 +2166,33 @@ pub fn format_brief(brief: &Value, aliases: &Aliases, limit: usize) -> String {
     ));
     for entry in &absent {
         lines.push(format!("  - {}", entry.as_str().unwrap_or_default()));
+    }
+    if brief["mode"] != "question" {
+        if let Some(id) = brief["statement"]["id"].as_str() {
+            lines.push(format!(
+                "Compare the support routes and their shared premises: truth synthesis {id}"
+            ));
+        }
+        graph_lines(&mut lines, &brief["evidence_graph"], limit);
+        let impacts = brief["revision_impacts"]
+            .as_array()
+            .map(Vec::as_slice)
+            .unwrap_or_default();
+        if !impacts.is_empty() {
+            lines.push(format!(
+                "Downstream reassessment ({} declared revisions reach this statement; consumers are potential uses, not invalidations):",
+                impacts.len()
+            ));
+            lines.extend(
+                crate::lifecycle::impact_lines(
+                    impacts,
+                    &focus,
+                    (!downstream).then_some(crate::lifecycle::DOWNSTREAM_SHOWN),
+                )
+                .iter()
+                .map(|line| aliases.humanize(line)),
+            );
+        }
     }
     lines.join("\n")
 }

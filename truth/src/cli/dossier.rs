@@ -94,11 +94,28 @@ fn run(args: &Args, operands: &[&str]) -> Output {
     let current = truth::lifecycle::current(&corpus, &scope);
     let impacts = truth::lifecycle::impacts(&args.root, &corpus, &scope)
         .map_err(|message| (1, json!({"code":"lifecycle_error","message":message})))?;
-    let mut text = truth::lifecycle::lines(&current, &impacts).join("\n");
-    if !text.is_empty() {
-        text.push('\n');
+    // The statement first; the assessments recorded for it and the bounded
+    // downstream reassessment lists follow its own sections.
+    let mut assessments = truth::lifecycle::assessment_lines(&current, &scope);
+    if !assessments.is_empty() {
+        assessments.insert(
+            0,
+            format!(
+                "Current recorded assessments ({}; each belongs to the attempt it names):",
+                current.len()
+            ),
+        );
     }
-    text.push_str(&dossier::format_dossier(&found, &index, limit));
+    let mut text = dossier::format_dossier_with(&found, &index, limit, &assessments);
+    if !impacts.is_empty() {
+        let bound =
+            (!args.downstream && limit.is_some()).then_some(truth::lifecycle::DOWNSTREAM_SHOWN);
+        text.push_str(&format!(
+            "\n\nDownstream reassessment ({} declared revisions reach this statement; consumers are potential uses, not invalidations):\n",
+            impacts.len()
+        ));
+        text.push_str(&truth::lifecycle::impact_lines(&impacts, &scope, bound).join("\n"));
+    }
     let mut value = with_identity(&found, &corpus);
     if !current.is_empty() {
         value["current_assessments"] = json!(current);
