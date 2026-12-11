@@ -218,3 +218,69 @@ adds no independent evidence for them. The conclusion includes a single
 witness for simplicity, perfection, causal supreme goodness, unity under
 the supplied God predicate, infinity, immutability, eternity, intellect
 and will. Its naming and attribution assumptions remain explicit.
+
+## Which alternatives does the combined proof exclude?
+
+[Three applications](../../TruthCore/Results/Explanation/ProducerTransfer/Applications.lean)
+separate the scope of the conclusions. They apply the registered results
+and definitions directly. They add no further premises to the graph.
+
+1. `rootExclusions` applies as soon as the [ancestry proof](existence-ancestry.md)
+   reaches `d516423a`. In a populated domain where every actual concretum
+   has an actual concrete ground (`93a5b216`), its witness would have
+   such a ground. That contradicts roothood. This excludes neither
+   an infinite chain elsewhere in the domain nor all forms of naturalism.
+2. `contingentRootAlongsideNecessary` checks the other rival `ee1fc469`.
+   In the direct variant of the ancestry controls, both individuals exist
+   at the selected world and neither is grounded. The existence of one
+   gives a reason for the existence of the other. Only one survives at
+   the other world. Thus a contingent root survives the first argument.
+   With uniqueness among actual roots (`91b085c4`), the second part of
+   `rootExclusions` identifies that root with the necessary one and
+   contradicts its absence. The inference to uniqueness uses the
+   additional grade, actuality and cause assumptions in
+   [the root proof](producer-root.md#paths-onward).
+3. `godExistsViaAncestry` replaces the producer assumptions with
+   `a96fb7a4` while keeping coherence, factivity, well-foundedness,
+   contingent existence and the path premise `2aa97789`. It also obtains
+   transfer from [the no-return proof](perfection-return.md). Here the
+   premises on attainment and on what maxima cause apply to **every**
+   respect. The source must have the recipient's perfection, and the
+   recipient must not cause it in the source. These assumptions replace
+   the direct transfer premise. The proof uses the same act, grade,
+   cause and esse fields in both inferences. The auxiliary `gradesOf`
+   frame's unused history and priority fields play no role. The actual
+   world, support and priority premises are those of the original profile
+   and the separately supplied priority relation. The God naming rule
+   still has to be supplied.
+
+**Overall assessment.** Explanatory descent gives the clearest positive
+case here for a necessary individual. If a contingent individual's
+existence is explained through another's, the question can be repeated
+for that individual. An endless sequence of contingent individuals would
+leave this method without an answer as to why any of them exists. That
+is a reason to consider a stopping requirement. The regress model in
+the ancestry test shows that local answers can coexist with the absence
+of such a stop. A demand for an answer about the entire sequence goes
+beyond checking each of those answers. The proof assumes well-foundedness
+and leaves its justification open.
+
+I give the weaker ancestry requirement priority for this inference. It
+admits explanations that fall short of production. The bare value
+account can instead explain realization by a rule or fact without an
+earlier concrete individual's existence. Its cost under the shared
+background is the specific gap `3a46fb5e`. A ranking by itself also
+leaves a choice among tied alternatives under the conditions in
+[the selection test](value-selection.md). This is a problem for any
+claim that the ranking alone explains a particular outcome, including
+a personal account making that claim. I would revise the comparison if
+a proposed law explained the particular outcome while meeting the same
+contingency test, or if there were independent support for the stronger
+producer requirement.
+
+The two existence proofs share the path premise and several later
+bridges. They cannot count twice as evidence for those commitments.
+In particular, an impersonal concrete source survives the causal tests
+without the intellect bridge. The present case supports a conditional
+conclusion about God and leaves the application of those bridges to
+reality unresolved.

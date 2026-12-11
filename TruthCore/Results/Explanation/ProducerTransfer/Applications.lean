@@ -1,5 +1,7 @@
 module
 
+public import TruthCore.Results.Explanation.ExistenceAncestry.Solution
+public import TruthCore.Results.Causality.PerfectionReturn.Solution
 public import TruthCore.Results.Explanation.ProducerRoot.Solution
 public import TruthCore.Results.Causality.UniqueRootPerfection.Solution
 public import TruthCore.Results.Causality.PerfectRootPositiveIntellectWill.Solution
@@ -83,5 +85,71 @@ theorem classicalOfProducerInputs {W Principle Respect F : Type} (σ : Signature
     σ m w p GoodIn InPotency MoreIn PriorSimply ComponentOf Composite MatterForm
     Infinite Eternal HasIntellect HasWill hPositive hEM hGenus hEsse hActPrior hNotBoth
     hInfinity hEternity hNaming hGodMaximal hSuffice
+
+open TruthCore.Causality.CartesianAdequacy (gradesOf)
+open TruthCore.Causality.UniversalPreexistence (UniversalSourcePreexistence)
+open TruthCore.Causality.PerfectionReturn (NoReturn)
+open TruthCore.Explanation.ExistenceAncestry (ContingentExistenceHasAncestor)
+
+/-- A second application to the existence question. No producer or
+necessitation premise. Causal scope now uses preexistence at a universal
+source, exclusion of returns and the stronger, all-respects grade laws.
+Only the four supplied grade fields of gradesOf occur in these premises. -/
+theorem godExistsViaAncestry {W B R F : Type} (m : Profile W B) (w : W)
+    (holds : W → F → Prop) (exist : B → F) (explains : W → F → F → Prop)
+    (InAct : B → R → Prop) (MoreIn : R → B → B → Prop)
+    (CausesIn : B → B → R → Prop) (esse : R)
+    (PriorSimply ComponentOf : B → B → Prop) (IsGod : B → Prop)
+    (hCoh : Coherent (arenaOn m holds exist explains))
+    (hSound : FactiveWellFoundedAt (arenaOn m holds exist explains) w)
+    (hEarlier : ContingentExistenceHasAncestor m holds exist explains w)
+    (hSome : SomeContingentExistenceAt (arenaOn m holds exist explains) w)
+    (hPath : NecessarySupportHasReasonPath m w exist explains)
+    (hEM : ExcludedMiddle)
+    (hPrior : SimplyPriorIsActualConcreteGround m w PriorSimply)
+    (hGenus : MaximumInGenusCausesAllInGenusReading InAct MoreIn CausesIn)
+    (hExisting : ExistingInActAt m.ontic InAct esse w)
+    (hEsse : EsseCauseIsActualConcreteGround m w CausesIn esse)
+    (hGrades : GradesByApproachToAMaximumReading InAct MoreIn)
+    (hBeing : ActualityOnlyInsofarAsBeingReading InAct esse)
+    (hPre : UniversalSourcePreexistence (gradesOf InAct MoreIn CausesIn esse))
+    (hNo : NoReturn (gradesOf InAct MoreIn CausesIn esse))
+    (hNoComponent : NoComponentIsFirstBeingReading ComponentOf PriorSimply)
+    (hFull : GodNamesTheFullyDescribedPrinciple InAct MoreIn CausesIn esse ComponentOf IsGod) :
+    GodExists IsGod := by
+  have root := ExistenceAncestry.actualRoot m holds exist explains w
+    hCoh hSound hEarlier hSome hPath
+  have transfer := TruthCore.Results.Causality.PerfectionReturn.transfer
+    (gradesOf InAct MoreIn CausesIn esse) hPre hBeing hGrades hGenus hNo
+  exact ProducerRoot.godExists m w InAct MoreIn CausesIn esse PriorSimply ComponentOf IsGod
+    root hEM hPrior (hGenus esse) hExisting hEsse (hGrades esse) hBeing transfer hNoComponent hFull
+
+open TruthCore.Causality.NecessaryRootFork (ContingentRootAt)
+open TruthCore.Causality.NecessaryRootUniqueness (UniqueNecessaryActualRootAt)
+open TruthCore.Causality.SpineRivalsRootEsse (BottomlessActualGroundingAt)
+
+/-- Two rival checks at different points of the proof. Only the second
+uses uniqueness. Neither rules out infinite chains above other individuals. -/
+theorem rootExclusions {W B : Type} (m : Profile W B) (w : W) :
+    (NecessaryActualRootAt m w → ¬ BottomlessActualGroundingAt m w) ∧
+    (UniqueNecessaryActualRootAt m w → ¬ ContingentRootAt m w) := by
+  constructor
+  · rintro ⟨x, hx, _⟩ ⟨_, hAll⟩
+    obtain ⟨y, hy⟩ := hAll x hx.1
+    exact hx.2 y hy
+  · rintro ⟨x, _, hn, hUnique⟩ ⟨y, hy, _, v, hv, hAbsent⟩
+    exact hAbsent ((hUnique y hy).symm ▸ hn v hv)
+
+open TruthCore.Explanation.ExistenceAncestry
+open TruthCore.Explanation.ExistenceAncestry.Control
+
+/-- The gap between the two checks is realized in the ancestry controls. -/
+theorem contingentRootAlongsideNecessary :
+    AncestryControls ∧ NecessaryActualRootAt rooted false ∧ ContingentRootAt rooted false := by
+  have controls := ExistenceAncestry.checks
+  refine ⟨controls, (controls.1 false).2.2.2.2.2.2, false, ?_, ?_⟩
+  · exact ⟨⟨trivial, Or.inr rfl⟩, fun _ h => h.2.2⟩
+  · exact ⟨Or.inr rfl, true, trivial, fun h => by
+      rcases h with h | h <;> cases h⟩
 
 end TruthCore.Results.Explanation.ProducerTransfer

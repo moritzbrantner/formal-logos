@@ -29,6 +29,7 @@ public import TruthCore.Results.Explanation.EmptyTruthmaker.Concrete.Solution
 public import TruthCore.Results.Explanation.EmptyTruthmaker.Core.Solution
 public import TruthCore.Results.Explanation.EmptyTruthmaker.Replies.Solution
 public import TruthCore.Results.Explanation.EssenceReasonSeparation.Solution
+public import TruthCore.Results.Explanation.ExistenceAncestry.Solution
 public import TruthCore.Results.Explanation.ExistenceIngredient.Solution
 public import TruthCore.Results.Explanation.ExistentialInheritance.Solution
 public import TruthCore.Results.Explanation.ExplanatoryAdequacy.Solution
