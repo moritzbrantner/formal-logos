@@ -137,8 +137,8 @@ checked-out PR merge commit against its first parent, or a `main` push against
 its previous tip (#568). Nightly and manual runs always request full coverage.
 The Actions summary records the reason and each run/bypass decision.
 
-For recognized prose-only changes (`docs/**/*.md` and root `AGENTS.md`,
-`CLAUDE.md`, `README.md`, `CONTEXT.md`), `corpus-and-lean` retains import/doc
+For recognized prose-only changes (`docs/**/*.md`, agent skill files
+`.agents/**/*.md`, and root `AGENTS.md`, `CLAUDE.md`, `README.md`, `CONTEXT.md`), `corpus-and-lean` retains import/doc
 index checks, corpus validation, offline tests and the frontier report. It
 bypasses Lean setup/build and binding;
 the explorer and Comparator library jobs are skipped. A skip records unaffected

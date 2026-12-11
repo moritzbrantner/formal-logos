@@ -303,7 +303,8 @@ class ImpactPlanTest(unittest.TestCase):
 
     def test_docs_only_bypasses_heavy_work_but_keeps_fast_checks(self):
         for paths in [("AGENTS.md",), ("docs/catholic-case.md", "docs/decisions/x.md"),
-                      ("README.md", "CONTEXT.md", "CLAUDE.md"), ()]:
+                      ("README.md", "CONTEXT.md", "CLAUDE.md"),
+                      (".agents/skills/truth-core-research/SKILL.md", "AGENTS.md"), ()]:
             with self.subTest(paths=paths):
                 for main in (False, True):
                     plan = self.plan(*paths, main=main)
