@@ -111,7 +111,7 @@ accessible worlds. Both certificates allow the standard classical axioms
 
 Law 8 finds a contingent fact for which no reason necessitates it, given a
 contingent truth, factivity everywhere and well-founded reasons at w.
-A fact without reasons also meets this test. The additional test asks whether
+A contingent truth without reasons also meets this test. The additional test asks whether
 every contingent fact has a reason (`ContingentPSR` in #755).
 
 | Row | Account | Premises of the derivation | Stop | Every contingent truth has a reason |
@@ -160,8 +160,9 @@ Both are interpretations of the same row, which lacks any predicate for choice.
 
 - `esse-root-leaves.md` (f) row 6 recorded no abstract cause of esse on file;
   `ceeaa4a7` is now that record.
-- `docs/reviews/pr-2331.md` found a link of `608a262d` overstated. This note uses
-  `608a262d` only as the weak "some reason" principle and shows that X1 satisfies it.
+- `docs/reviews/pr-2331.md` found a link of `608a262d` overstated. Law 5 tests
+  its formula in the stipulated `valueModel` under permissive realization
+  and existence through realization.
 - `docs/reviews/pr-2421.md` flagged the "formally or eminently" gloss of `4ccb319f`.
   No result here uses `4ccb319f`; it is cited as a neighbour of N2 and of `82eeeb3c`.
 - Lane C attempt `421caba9` recorded the inclusive reading of "underived" as
@@ -170,7 +171,7 @@ Both are interpretations of the same row, which lacks any predicate for choice.
 ## Approaches rejected
 
 - Objecting that an abstract principle is causally inert: it restates `82eeeb3c` and
-  begs the question against form 1.
+  begs the question against the abstract cause proposal.
 - An opaque "requiredness" predicate: it could not fail (invariant 16).
 - Counting the collapse under REALIZATION_LAW_1 as a personal advantage.
 - Citing Leslie as a proponent of a noncognitive X1 without reading him.
