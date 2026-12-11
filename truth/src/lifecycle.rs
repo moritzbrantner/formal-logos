@@ -689,13 +689,38 @@ pub fn impacts(root: &Path, corpus: &Corpus, ids: &BTreeSet<String>) -> Result<V
     Ok(out)
 }
 
+/// Consumers listed under each revision impact when the text is bounded.
+pub const DOWNSTREAM_SHOWN: usize = 5;
+
+/// Every assessment and every listed consumer, unbounded: the assessment
+/// blocks, then the impact blocks.
 pub fn lines(current: &[Value], impacts: &[Value]) -> Vec<String> {
+    let mut lines = assessment_lines(current, &BTreeSet::new());
+    lines.extend(impact_lines(impacts, &BTreeSet::new(), None));
+    lines
+}
+
+/// The recorded assessments whose scope names a target. Each block says which
+/// attempt it belongs to and how wide its scope is: an assessment recorded
+/// for a batch of statements is about the batch, not about `focus` alone.
+pub fn assessment_lines(current: &[Value], focus: &BTreeSet<String>) -> Vec<String> {
     let mut lines = Vec::new();
     for c in current {
+        let scope = c["statement_ids"].as_array().map_or(0, Vec::len);
+        let scoped = if focus.is_empty() {
+            String::new()
+        } else if scope == 1 {
+            "; its scope is this statement alone".to_owned()
+        } else {
+            format!("; its scope names {scope} statements, this one among them")
+        };
         lines.push(format!(
-            "Current recorded assessment [{}; {}]: {}",
+            "Current recorded assessment [{}; {}] of attempt {} ({}; {}{scoped}): {}",
             text(c, "review"),
             text(c, "publication"),
+            text(c, "attempt_id"),
+            text(c, "path"),
+            text(c, "date"),
             text(c, "assessment")
         ));
         lines.push(format!(
@@ -711,17 +736,61 @@ pub fn lines(current: &[Value], impacts: &[Value]) -> Vec<String> {
         lines.push(format!("  supersedes: {}", text(c, "supersedes")));
         lines.push(format!("  next test: {}", text(c, "next_test")));
     }
+    lines
+}
+
+/// The declared revisions that reach a target, with their consumers. Each
+/// block first says how `focus` (the target statements) stands in it. `shown`
+/// bounds the consumer lines per revision (`None` lists them all): the
+/// registered premise uses and the individually reassessed consumers, the
+/// groupable tiers staying summarized in the `tiers` line.
+pub fn impact_lines(
+    impacts: &[Value],
+    focus: &BTreeSet<String>,
+    shown: Option<usize>,
+) -> Vec<String> {
+    let mut lines = Vec::new();
+    let line = |consumer: &Value| {
+        format!(
+            "[{}] {}: {}{}",
+            text(consumer, "tier"),
+            text(consumer, "consumer"),
+            text(consumer, "disposition"),
+            consumer["reason"]
+                .as_str()
+                .map(|s| format!(" — {s}"))
+                .unwrap_or_default()
+        )
+    };
     for impact in impacts {
         lines.push(format!(
-            "Declared {} revision {} — downstream reassessment (formal validity unchanged):",
+            "Declared {} revision {} of attempt {} — downstream reassessment (formal validity unchanged):",
             text(&impact["change"], "kind"),
-            text(&impact["change"], "revision")
+            text(&impact["change"], "revision"),
+            text(impact, "attempt_id")
         ));
         lines.push(format!(
             "  change: {}; prior evidence: {}",
             text(&impact["change"], "reason"),
             text(&impact["change"], "previous")
         ));
+        let consumers = impact["consumers"]
+            .as_array()
+            .map_or(&[][..], Vec::as_slice);
+        let mut own = BTreeSet::new();
+        for id in focus {
+            let key = format!("statements:{id}");
+            if impact["change"]["statement_ids"]
+                .as_array()
+                .is_some_and(|ids| ids.iter().any(|changed| changed == id.as_str()))
+            {
+                lines.push(format!("  this statement: revised by the change ({key})"));
+            } else if let Some(consumer) = consumers.iter().find(|c| c["consumer"] == key.as_str())
+            {
+                lines.push(format!("  this statement: {}", line(consumer)));
+                own.insert(key);
+            }
+        }
         let tiers = &impact["tiers"];
         lines.push(format!(
             "  tiers (consumers/pending/screened): {}; transitive mentions not listed: {}",
@@ -741,19 +810,22 @@ pub fn lines(current: &[Value], impacts: &[Value]) -> Vec<String> {
         ));
         // List registered premise use and individually reassessed consumers;
         // the groupable tiers are summarized here and listed in full in --json.
-        for consumer in impact["consumers"].as_array().into_iter().flatten() {
-            let tier = text(consumer, "tier");
-            if tier != "premise_use" && consumer["disposition_by"] != "consumer" {
-                continue;
-            }
+        let listed: Vec<&Value> = consumers
+            .iter()
+            .filter(|consumer| {
+                (text(consumer, "tier") == "premise_use"
+                    || consumer["disposition_by"] == "consumer")
+                    && !own.contains(text(consumer, "consumer"))
+            })
+            .collect();
+        let end = shown.map_or(listed.len(), |shown| shown.min(listed.len()));
+        for consumer in &listed[..end] {
+            lines.push(format!("  {}", line(consumer)));
+        }
+        if listed.len() > end {
             lines.push(format!(
-                "  [{tier}] {}: {}{}",
-                text(consumer, "consumer"),
-                text(consumer, "disposition"),
-                consumer["reason"]
-                    .as_str()
-                    .map(|s| format!(" — {s}"))
-                    .unwrap_or_default()
+                "  … {} more consumers of this revision (--downstream lists them; --json has every tier)",
+                listed.len() - end
             ));
         }
     }

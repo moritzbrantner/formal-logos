@@ -547,13 +547,18 @@ pub struct ContextPack {
 #[derive(Debug, PartialEq, Eq)]
 pub enum TargetError {
     Unknown(String),
-    Ambiguous(String),
+    /// A statement several arguments conclude: the message lists them, one
+    /// per line, and `candidates` carries the same list for `--json`.
+    Ambiguous {
+        message: String,
+        candidates: Vec<Value>,
+    },
 }
 
 impl TargetError {
     pub fn message(&self) -> &str {
         match self {
-            Self::Unknown(message) | Self::Ambiguous(message) => message,
+            Self::Unknown(message) | Self::Ambiguous { message, .. } => message,
         }
     }
 }
@@ -566,20 +571,73 @@ pub fn resolve_target(corpus: &Corpus, target: &str) -> Result<String, TargetErr
     if let Some(result) = corpus.get("results", target) {
         return Ok(text(&result.fields, "argument_id").to_owned());
     }
-    let concluding: Vec<&str> = corpus
+    let concluding: Vec<(&str, &crate::Record)> = corpus
         .records_by_id("arguments")
         .filter(|(_, record)| text(&record.fields, "conclusion_statement_id") == target)
-        .map(|(id, _)| id)
         .collect();
     match concluding.as_slice() {
-        [one] => Ok((*one).to_owned()),
+        [(one, _)] => Ok((*one).to_owned()),
         [] => Err(TargetError::Unknown(format!(
             "unknown argument, result or concluded statement: {target}"
         ))),
-        several => Err(TargetError::Ambiguous(format!(
-            "{target} is concluded by several arguments; choose one: {}",
-            several.join(", ")
-        ))),
+        several => {
+            // Enough to choose by: label, premise count, verified results and
+            // whether the argument is superseded (#2342), current ones first.
+            let mut candidates: Vec<Value> = several
+                .iter()
+                .map(|(id, record)| {
+                    let results: Vec<&str> = corpus
+                        .records("results")
+                        .into_iter()
+                        .filter(|result| text(result, "argument_id") == *id)
+                        .map(|result| text(result, "id"))
+                        .collect();
+                    json!({
+                        "id": id,
+                        "label": text(&record.fields, "label"),
+                        "path": record.path,
+                        "premises": list(&record.fields, "premise_statement_ids").len(),
+                        "result_ids": results,
+                        "superseded_by": crate::supersession::superseded_by(&record.fields),
+                    })
+                })
+                .collect();
+            candidates.sort_by_key(|entry| !entry["superseded_by"].is_null());
+            let mut message = format!(
+                "{target} is concluded by several arguments; choose one (truth context ID, the \
+                 8-digit prefix suffices; truth brief {} compares them):",
+                target.get(..8).unwrap_or(target)
+            );
+            for entry in &candidates {
+                let id = entry["id"].as_str().unwrap_or_default();
+                let count = |n: usize, one: &str, many: &str| {
+                    format!("{n} {}", if n == 1 { one } else { many })
+                };
+                message.push_str(&format!(
+                    "\n  {}  {} ({}; {}{})",
+                    id.get(..8).unwrap_or(id),
+                    entry["label"].as_str().unwrap_or_default(),
+                    count(
+                        entry["premises"].as_u64().unwrap_or(0) as usize,
+                        "premise",
+                        "premises"
+                    ),
+                    count(
+                        entry["result_ids"].as_array().map_or(0, Vec::len),
+                        "result",
+                        "results"
+                    ),
+                    entry["superseded_by"]
+                        .as_str()
+                        .map(|by| format!("; superseded by {}", by.get(..8).unwrap_or(by)))
+                        .unwrap_or_default()
+                ));
+            }
+            Err(TargetError::Ambiguous {
+                message,
+                candidates,
+            })
+        }
     }
 }
 

@@ -903,6 +903,30 @@ impl Aliases {
         ids
     }
 
+    /// (kind, uuid) pairs whose uuid starts with `token`, sorted: the short
+    /// form reports print (`0881e859`). Only a lowercase hex prefix (dashes
+    /// allowed) of at least eight characters that is not itself a full uuid
+    /// is looked up, so a word or a label never matches by accident.
+    pub fn prefix_candidates(&self, token: &str, kinds: Option<&[&str]>) -> Vec<(String, String)> {
+        if token.len() < 8
+            || is_uuid(token)
+            || !token
+                .chars()
+                .all(|c| c.is_ascii_digit() || ('a'..='f').contains(&c) || c == '-')
+        {
+            return Vec::new();
+        }
+        let mut found: Vec<(String, String)> = self
+            .kinds_of
+            .iter()
+            .filter(|(id, _)| id.starts_with(token))
+            .flat_map(|(id, found)| found.iter().map(move |kind| (kind.clone(), id.clone())))
+            .filter(|(kind, _)| kinds.is_none_or(|kinds| kinds.contains(&kind.as_str())))
+            .collect();
+        found.sort();
+        found
+    }
+
     /// The uuid `token` names.
     pub fn resolve(&self, token: &str, kinds: Option<&[&str]>) -> Result<String, Unresolved> {
         let found = self.candidates(token, kinds);
@@ -932,7 +956,8 @@ impl Aliases {
     }
 
     /// `corpus.humanize`: every uuid in `text` as `label [uuid8]`, except a
-    /// uuid that is a command argument (`materialize <uuid>`) or part of a
+    /// uuid that is a command argument (`materialize <uuid>`), the stem of a
+    /// record file name (`<uuid>.json`) or part of a
     /// `truth tree` edge key (`contrapositive:<uuid>:<uuid>`); unknown uuids
     /// stay as they are.
     pub fn humanize(&self, text: &str) -> String {
@@ -954,7 +979,9 @@ impl Aliases {
                 .rsplit(char::is_whitespace)
                 .next()
                 .unwrap_or_default();
+            // A record path (`corpus/statements/<uuid>.json`) stays a path.
             if before.ends_with("materialize ")
+                || text[found.end()..].starts_with(".json")
                 || token.starts_with("contrapositive:")
                 || token.starts_with("inverse_conditional:")
             {
@@ -981,6 +1008,54 @@ impl Aliases {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_uuid_prefix_names_its_records_only_from_eight_hex_digits() {
+        let mut aliases = Aliases::default();
+        let record = |id: &str, label: &str| {
+            serde_json::json!({"id": id, "label": label})
+                .as_object()
+                .unwrap()
+                .clone()
+        };
+        let first = "0881e859-c4c3-53ff-9bec-b61294e12d51";
+        let second = "0881e859-0000-4000-8000-000000000002";
+        aliases.add("statements", &record(first, "cafebabe"));
+        aliases.add("arguments", &record(second, "An argument"));
+        let pairs = |token: &str, kinds: Option<&[&str]>| aliases.prefix_candidates(token, kinds);
+        // Both records, sorted by kind; a kind filter or a longer prefix picks one.
+        assert_eq!(
+            pairs("0881e859", None),
+            [
+                ("arguments".to_owned(), second.to_owned()),
+                ("statements".to_owned(), first.to_owned())
+            ]
+        );
+        assert_eq!(
+            pairs("0881e859", Some(&["statements"])),
+            [("statements".to_owned(), first.to_owned())]
+        );
+        assert_eq!(
+            pairs("0881e859-c", None),
+            [("statements".to_owned(), first.to_owned())]
+        );
+        // Too short, not lowercase hex, or already a full uuid: no prefix lookup.
+        for token in ["0881e85", "0881E859", "0881e85z", first, ""] {
+            assert!(pairs(token, None).is_empty(), "{token}");
+        }
+        // The exact rules are unchanged: a prefix is not a stored reference,
+        // and a label that looks like one still resolves as a label.
+        assert!(matches!(
+            aliases.resolve("0881e859", None),
+            Err(Unresolved::Unknown)
+        ));
+        assert_eq!(aliases.resolve("cafebabe", None).unwrap(), first);
+        // A record path keeps its uuid file stem; other uuids are humanized.
+        assert_eq!(
+            aliases.humanize(&format!("corpus/statements/{first}.json names {first}")),
+            format!("corpus/statements/{first}.json names cafebabe [0881e859]")
+        );
+    }
 
     #[test]
     fn uuid5_matches_python() {

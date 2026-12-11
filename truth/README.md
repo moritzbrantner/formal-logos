@@ -740,11 +740,31 @@ nothing here closes a statement, changes a route cost or certifies anything.
   The paraphrase-overlap score sums word weights in sorted word order, so
   candidates whose scores differ only in the last floating-point bit may
   order differently from Python (none in the sampled corpus).
-- `truth dossier (STATEMENT-ID | --all) [--frontier-json FILE] [--limit N]`
-  (default 8, 0 = all).
+- `truth dossier (STATEMENT-ID | --all) [--frontier-json FILE] [--limit N]
+  [--downstream]` (default 8, 0 = all). The text leads with the statement:
+  label and short id, `Record:` (its repository path and legacy id),
+  paraphrase, senses, Lean declaration and the status line, followed by a
+  `Reading:` line (what the closure label and `established` mean here and the
+  open statements the closure rests on, `closure_open_leaf_ids`) and a
+  `Root routes:` line (the routes on which it is an open leaf, and what that
+  means). The definitions and disambiguations the statement record links
+  are listed in full (`linked_definition_ids`, `linked_disambiguation_ids`);
+  those reachable only through its claims, touching arguments and their
+  disambiguations are counted (`--limit 0` or `--json` lists them;
+  `definition_ids` and `disambiguation_ids` are unchanged). Arguments are
+  listed concluding ones first, each with its role. The current assessments
+  come before the historical attempts, each naming the attempt it belongs to,
+  its file and how many statements its scope names. The downstream
+  reassessment lists come last (after the routes) with the target's own
+  disposition first and five consumers per declared revision; `--downstream`
+  (or `--limit 0`) lists them all.
 - `truth context TARGET [--frontier-json FILE] [--limit N] [--related N]`
   (defaults 6 and 8; `--related 0` skips the ranking). TARGET is an argument
-  ID, a result ID or a statement concluded by exactly one argument. The frozen
+  ID, a result ID or a statement concluded by exactly one argument; for a
+  statement several arguments conclude it exits 2 and lists them (short id,
+  label, premise and result counts, superseded ones last; `candidates` in the
+  `--json` error) so one can be chosen. The second line is the argument's
+  `Record:` path (`path` in JSON). The frozen
   Lean statement and companion theorems are read from each result's Challenge
   module, imports from the Solution modules and permitted axioms from the
   Comparator config, as Python does. Rust adds the elaborated types below.
@@ -784,6 +804,16 @@ FILE` they read a saved `truth frontier --json [--frontier-root
 STATEMENT-ID]` report instead (Rust cannot check that it is current), and
 `--frontier-root` only checks that report's root. Either way Rust reads only
 the fields these views consume (`truth::dossier::FrontierView`).
+
+Targets: every command that takes a record (`related`, `dossier`, `context`,
+`brief`, `novelty --statement`, `semantics`, `synthesis`, `tree`, `inspect`
+and the other `STATEMENT`/`RESULT` operands and options) accepts a uuid, a
+legacy id, a label (exact, then case-insensitive) or, failing those, an
+unambiguous uuid prefix of at least eight hex digits, the short form reports
+print (`0881e859`). An ambiguous prefix exits 3 and lists its candidates.
+`reviews` keeps its own rule (a prefix names every record it matches) and
+`--frontier-root` takes no prefix (#1765). `truth COMMAND --help` prints that
+command's usage lines.
 
 Errors: an unknown ID exits 3 (`unknown_id`); a non-statement `related`
 target or an ambiguous `context` target exits 2;
@@ -1048,8 +1078,19 @@ fidelity and assumption agreement require comparison beyond retrieval.
 
 ## `brief` and `novelty`
 
-Scoped `current_assessment` entries from existing attempts appear first, with
-reviewed revision, publication disposition and next test. Historical heading
+A statement brief leads with the statement (title, `Record:` path, paraphrase,
+Lean declaration, revision, formal status with the same `Reading:` and
+`Root routes:` lines as `dossier`, senses, and the definitions and
+disambiguations the statement links, with a count of those only reachable).
+Scoped `current_assessment` entries from existing attempts come before the
+historical attempts, each naming its attempt, with
+reviewed revision, publication disposition and next test. The synthesis
+pointer, the evidence-graph summary and the downstream reassessment lists
+close the brief; the lists show five consumers per declared revision unless
+`--downstream` is given (`--json` is always complete; it adds
+`linked_definitions`, `linked_disambiguations`, `formal_status.reading`,
+`formal_status.closure_open_leaf_ids` and
+`formal_status.routes.open_leaf_argument_ids`). Historical heading
 dates do not imply supersession. Declared meaning/warrant/judgment `revisions`
 expose potential downstream uses and unresolved reassessments without changing
 formal validity, in consumer tiers (`premise_use`, `import`, `reference`,
