@@ -181,8 +181,9 @@ others may lack intellect in this interpretation. The respects in the
 causal table are esse and skill. The recipient's intellectual capacity
 is a separate predicate. Indeed the certificate rules out representing either
 capacity assignment by actuality in a single respect of that table.
-The supporter is in act in both respects and lacks the capacity. Likewise, a cause of an individual's skill need not
-exercise that skill in the same manner as the recipient. The [case for preserving the content of cognition](supplied-inference-and-intellect.md#the-strongest-affirmative-preservation-argument)
+The supporter is in act in both respects and lacks the capacity. In the teaching analogy, causing another to learn a skill need not involve
+exercising it in the same manner. The table leaves exercise of skill
+unrepresented. The [case for preserving the content of cognition](supplied-inference-and-intellect.md#the-strongest-affirmative-preservation-argument)
 starts with the recipient's apprehension of an object. Its content can
 be distinguished from limitations such as error and acquisition over
 time. If the source preserves that content in giving the whole actuality
