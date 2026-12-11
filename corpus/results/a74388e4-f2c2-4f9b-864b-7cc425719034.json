@@ -1,0 +1,11 @@
+{
+  "id": "a74388e4-f2c2-4f9b-864b-7cc425719034",
+  "label": "Trace an accessible failure through a derivation including enablers",
+  "argument_id": "5b3f21db-26eb-4fec-a3e9-eeb573ae8dff",
+  "challenge_module": "TruthCore.Results.Explanation.JointExistence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.JointExistence.Solution",
+  "theorem": "TruthCore.Results.Explanation.JointExistence.missingInput",
+  "comparator_config": "results/a74388e4-f2c2-4f9b-864b-7cc425719034/comparator.json",
+  "status": "solution-present",
+  "description": "The rule for all accessible worlds gives a failing member and the requirement on members at w gives its truth here. Induction reaches a permitted input. If it were an existence fact, ancestry would give an incoming arrow at a source."
+}

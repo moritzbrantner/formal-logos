@@ -1,0 +1,111 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.JointExistence"
+results = "TruthCore.Results.Explanation.JointExistence"
+
+[[statement]]
+id = "If any existence fact is contingent, one has true earlier facts and a derivation including enablers"
+lean = "JointAt"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "c9d479bb-308a-5a2b-9755-ddc0170d4e35", "aa8a8cd7-3ad0-5ddc-b8ff-6433bfcaa9c6"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "a51b25cd-9e92-5531-a7bc-94c6d5e4f6b9"]
+paraphrase = "OPEN analyst premise. If any existence fact is contingent at w, some such fact has a derivation from permitted inputs using admitted records. Every contributor and enabler of each chosen record must itself have a derivation. Every existence fact earlier than the selected fact along a nonempty path of reasons at w is true there. The records concern facts. Whether the records preserve truth across worlds is a separate question."
+
+[[statement]]
+id = "If any existence fact is contingent, one has true earlier facts and a contributor derivation"
+lean = "ContributorsAt"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "c9d479bb-308a-5a2b-9755-ddc0170d4e35"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "79644a0a-db5b-5497-bb47-9f96d14cdae7"]
+paraphrase = "OPEN analyst premise. If any existence fact is contingent at w, some such fact has a derivation from permitted inputs using admitted records. Each chosen record requires derivations of all its contributors. Enablers need no derivation. Every existence fact earlier than the selected fact along a nonempty path of reasons at w is true there. The records concern facts."
+
+[[statement]]
+id = "Each admitted record for existence has an earlier eligible existence fact as a contributor"
+lean = "EligibleContributor"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "OPEN analyst premise. Whenever an admitted record has as effect the designated existence fact of x, some contributor is the existence fact of y with a nonempty path of reasons at w to the existence fact of x. Either y is concrete or the existence fact of y is contingent at w. Membership as an enabler alone does not count."
+
+[[statement]]
+id = "An existence fact may be a permitted input only at a source"
+lean = "SourceStops"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "OPEN analyst premise. For each x whose existence fact is a permitted input, no earlier existence fact concerns a concrete individual or is itself contingent. Earlier means linked to the existence fact of x by a nonempty path of reasons at w. This leaves inputs of other kinds unrestricted."
+
+[[statement]]
+id = "Each failure of a derived fact true here traces to an input outside the designated existence facts"
+lean = "MissingInput"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "aa8a8cd7-3ad0-5ddc-b8ff-6433bfcaa9c6", "9cf0d91a-6cd2-41cf-900c-0b01a4307540", "29aabc0d-9921-4105-9fa9-d0024b5e650a"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "a51b25cd-9e92-5531-a7bc-94c6d5e4f6b9"]
+paraphrase = "Analyst test for any arena on a profile. Assume that admitted records have true effects and members at w and preserve truth of the whole set of members to the effect at every accessible world. Assume the restriction on permitted existence inputs to sources and an eligible earlier existence fact for every contingent existence fact. For any fact true at w with a derivation including enablers, at each accessible world where it fails, some permitted input outside the designated existence facts holds at w and fails there. A finite path of membership in admitted records leads from that input to the fact, allowing zero steps. Every fact on this path fails at the same accessible world."
+
+[[statement]]
+id = "One contribution with an endless chain behind its enabling condition"
+lean = "Comparison"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "c9d479bb-308a-5a2b-9755-ddc0170d4e35", "aa8a8cd7-3ad0-5ddc-b8ff-6433bfcaa9c6", "9cf0d91a-6cd2-41cf-900c-0b01a4307540", "29aabc0d-9921-4105-9fa9-d0024b5e650a", "23c2e2a9-25c4-50ec-9386-ec2132601f44"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "a51b25cd-9e92-5531-a7bc-94c6d5e4f6b9"]
+paraphrase = "Analyst test in the mixed profile at false. All admitted records have true members and effects, preserve truth across accessible worlds and list only reasons for their effects. Ancestry and the eligible contributor premise hold. Both policies permit existence inputs only at sources. The existence fact of 2 is contingent. With only the existence fact of 0 as input, that of 2 has a closed account and a contributor derivation. Each right input has its successor as a member of its record. The contributor premise and inclusion with earlier truths hold. The existence fact of 2 lacks a derivation including enablers and the corresponding premise fails. Adding right input 0 gives such a derivation at 2 and satisfies the premise. That input and the existence fact of 2 agree at every world. At true the existence fact of 1 holds and that of 2 fails."
+
+[[argument]]
+id = "Keep only the contributors in a derivation for existence"
+theorem = "ofJoint"
+premises = ["If any existence fact is contingent, one has true earlier facts and a derivation including enablers"]
+conclusion = "If any existence fact is contingent, one has true earlier facts and a contributor derivation"
+rule = "Use the same selected fact and inputs."
+meaning = "Apply full_supply to the derivation that includes enablers. Keep the truth of earlier existence facts."
+
+[[argument]]
+id = "Transmission from sources by tracing eligible contributors through a derivation"
+theorem = "ofContributors"
+premises = ["If any existence fact is contingent, one has true earlier facts and a contributor derivation", "Each admitted record for existence has an earlier eligible existence fact as a contributor", "An existence fact may be a permitted input only at a source"]
+conclusion = "e3912d37-19c6-435e-a352-c7c638da4168"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Trace one contributor at each step from the same selected target."
+meaning = "Keep the admitted records for existence and their eligible earlier contributors. The contributor derivation projects to these records. Each has a contributor, so a finite path leads back to an input. It is at a source and the path gives inclusion in every solution. Keep the truth of all earlier existence facts."
+
+[[argument]]
+id = "Trace an accessible failure through a derivation including enablers"
+theorem = "missingInput"
+premises = []
+conclusion = "Each failure of a derived fact true here traces to an input outside the designated existence facts"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Follow a failing member of each chosen record at one world."
+meaning = "The rule for all accessible worlds gives a failing member and the requirement on members at w gives its truth here. Induction reaches a permitted input. If it were an existence fact, ancestry would give an incoming arrow at a source."
+
+[[argument]]
+id = "Compare two input policies on the same records for existence"
+theorem = "comparison"
+premises = []
+conclusion = "One contribution with an endless chain behind its enabling condition"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Keep the reasons and the records fixed and vary the permitted inputs."
+meaning = "Check a closed account and contributor derivation for 2 with left input 0 alone. The requirement on missing inputs excludes a derivation including enablers at every contingent existence fact. With right input 0 also permitted, construct the derivation at 2. See docs/notes/joint-existence.md."
+sense_mixing_control = true
+
+[[relation]]
+id = "Requiring derivations of enablers strengthens the contributor premise"
+subject_kind = "statement"
+subject_id = "If any existence fact is contingent, one has true earlier facts and a derivation including enablers"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "If any existence fact is contingent, one has true earlier facts and a contributor derivation"
+verification_result_id = "Keep only the contributors in a derivation for existence"
+strictness_result_id = "Compare two input policies on the same records for existence"
+note = "The mixed profile with only left input 0 separates the converse on the same records."
+
+[[relation]]
+id = "Test the need for an input beyond existence facts under truth preservation"
+subject_kind = "argument"
+subject_id = "Trace an accessible failure through a derivation including enablers"
+predicate = "tests"
+object_kind = "statement"
+object_id = "If any existence fact is contingent, one has true earlier facts and a derivation including enablers"
+note = "The test concerns a derivation including all enablers on the supplied records."
+
+[[relation]]
+id = "Test the contributor premise against a regress of enabling conditions"
+subject_kind = "argument"
+subject_id = "Compare two input policies on the same records for existence"
+predicate = "tests"
+object_kind = "statement"
+object_id = "If any existence fact is contingent, one has true earlier facts and a derivation including enablers"
+note = "The test concerns a derivation including all enablers on the supplied records."

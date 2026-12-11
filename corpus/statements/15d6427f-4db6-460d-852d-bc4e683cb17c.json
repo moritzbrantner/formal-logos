@@ -1,0 +1,18 @@
+{
+  "id": "15d6427f-4db6-460d-852d-bc4e683cb17c",
+  "label": "An existence fact may be a permitted input only at a source",
+  "paraphrase": "OPEN analyst premise. For each x whose existence fact is a permitted input, no earlier existence fact concerns a concrete individual or is itself contingent. Earlier means linked to the existence fact of x by a nonempty path of reasons at w. This leaves inputs of other kinds unrestricted.",
+  "lean_declaration": "TruthCore.Explanation.JointExistence.SourceStops",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

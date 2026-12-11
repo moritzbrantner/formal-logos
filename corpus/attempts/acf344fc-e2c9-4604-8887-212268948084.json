@@ -1,0 +1,35 @@
+{
+  "id": "acf344fc-e2c9-4604-8887-212268948084",
+  "label": "What must vary in a joint account of contingent existence?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "6a7cefe9-70b9-4022-b278-42da15ff82b0",
+    "4723f093-12a1-4df6-86da-592ab61644fa",
+    "9ec0def4-96d3-4d6a-ae56-78650f15008b",
+    "15d6427f-4db6-460d-852d-bc4e683cb17c",
+    "e3912d37-19c6-435e-a352-c7c638da4168",
+    "b93609da-29c0-4091-906e-7b78b3dd2dd0",
+    "2ce1f92e-269b-401b-ba57-768eb21e742b",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "d516423a-662c-4d37-b3b6-92d4635b787c"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "A derivation of the contributors at one contingent existence fact with true earlier existence facts gives inclusion in every solution with inputs at sources. This assumes an eligible earlier contributor for each admitted record for existence and the restriction on existence inputs to sources. Requiring derivations of the enablers too is strictly stronger. With ancestry, the same restriction on existence inputs, true records here and rules that preserve truth across accessible worlds, each failure of a true fact with a full derivation traces to a permitted input outside the designated existence facts that fails at that world. In the mixed profile the regress admits local accounts. Permitting an enabling fact as input restores full supply. The omission search could not represent the existence map of the arena. See docs/notes/joint-existence.md.",
+  "evidence": [
+    "b403a345-814b-46ec-b935-93d0a3eab21d",
+    "ef796578-ea22-4215-b619-43223a0bbd03",
+    "a74388e4-f2c2-4f9b-864b-7cc425719034",
+    "4db75e7e-f4ae-4121-b892-919968301212"
+  ],
+  "blocker": "The varying input alone agrees with the effect at every world in the example. Test whether the source has independent explanatory work and what warrants taking the varying input as given. The source path alone cannot settle this.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

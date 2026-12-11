@@ -1,0 +1,11 @@
+{
+  "id": "ef796578-ea22-4215-b619-43223a0bbd03",
+  "label": "Transmission from sources by tracing eligible contributors through a derivation",
+  "argument_id": "f7a8991b-f689-4c38-a3cd-26eeb76fd267",
+  "challenge_module": "TruthCore.Results.Explanation.JointExistence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.JointExistence.Solution",
+  "theorem": "TruthCore.Results.Explanation.JointExistence.ofContributors",
+  "comparator_config": "results/ef796578-ea22-4215-b619-43223a0bbd03/comparator.json",
+  "status": "solution-present",
+  "description": "Keep the admitted records for existence and their eligible earlier contributors. The contributor derivation projects to these records. Each has a contributor, so a finite path leads back to an input. It is at a source and the path gives inclusion in every solution. Keep the truth of all earlier existence facts."
+}

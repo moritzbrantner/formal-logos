@@ -1,0 +1,10 @@
+{
+  "id": "98c6e178-291f-4347-821c-a77632ae0386",
+  "label": "Test the contributor premise against a regress of enabling conditions",
+  "subject_kind": "argument",
+  "subject_id": "67b858a6-181f-406a-817f-2256c37bee65",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "6a7cefe9-70b9-4022-b278-42da15ff82b0",
+  "note": "The test concerns a derivation including all enablers on the supplied records."
+}

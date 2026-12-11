@@ -1,0 +1,10 @@
+{
+  "id": "c96646f1-0082-4625-9f7b-1016c4c46b89",
+  "label": "Test the need for an input beyond existence facts under truth preservation",
+  "subject_kind": "argument",
+  "subject_id": "5b3f21db-26eb-4fec-a3e9-eeb573ae8dff",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "6a7cefe9-70b9-4022-b278-42da15ff82b0",
+  "note": "The test concerns a derivation including all enablers on the supplied records."
+}

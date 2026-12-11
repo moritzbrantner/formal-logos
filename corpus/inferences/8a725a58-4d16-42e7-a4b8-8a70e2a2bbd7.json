@@ -1,0 +1,10 @@
+{
+  "id": "8a725a58-4d16-42e7-a4b8-8a70e2a2bbd7",
+  "label": "Trace an accessible failure through a derivation including enablers (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "b93609da-29c0-4091-906e-7b78b3dd2dd0",
+  "rule": "Follow a failing member of each chosen record at one world.",
+  "meaning": "The rule for all accessible worlds gives a failing member and the requirement on members at w gives its truth here. Induction reaches a permitted input. If it were an existence fact, ancestry would give an incoming arrow at a source.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

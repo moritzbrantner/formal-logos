@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.JointExistence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.JointExistence.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.JointExistence.ofContributors"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,27 @@
+{
+  "id": "5b3f21db-26eb-4fec-a3e9-eeb573ae8dff",
+  "label": "Trace an accessible failure through a derivation including enablers",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "b93609da-29c0-4091-906e-7b78b3dd2dd0",
+  "inference_ids": [
+    "8a725a58-4d16-42e7-a4b8-8a70e2a2bbd7"
+  ],
+  "meaning": "The rule for all accessible worlds gives a failing member and the requirement on members at w gives its truth here. Induction reaches a permitted input. If it were an existence fact, ancestry would give an incoming arrow at a source.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "29aabc0d-9921-4105-9fa9-d0024b5e650a",
+    "9cf0d91a-6cd2-41cf-900c-0b01a4307540",
+    "aa8a8cd7-3ad0-5ddc-b8ff-6433bfcaa9c6",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "a51b25cd-9e92-5531-a7bc-94c6d5e4f6b9"
+  ]
+}
