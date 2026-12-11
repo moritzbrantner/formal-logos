@@ -48,7 +48,9 @@ NATURALISM_2 with location in the SPATIOTEMPORAL_2 sense.
 | All-located successor chain (`9e91fcee`) | Each member has a ground by the same uniform rule. Closed ancestry holds in the discrete topology and compactness in the indiscrete topology. No topology gives both. The regress preserves coverage and acyclicity. |
 | [Located field and mode](../../TruthCore/Results/Causality/GroundedOccupantRegress/Solution.lean) (`fundamentalFieldControl`) | A mode can depend on a located field while the field itself is fundamental. Occupation and acyclicity hold. Coverage fails at the field. |
 
-## Provisional judgment
+## Provisional judgment on 2026-12-12
+
+Based on `a136e69dd` and the [worked applications](../../TruthCore/Results/Causality/CompactAncestry/Applications.lean).
 
 Acyclicity has a direct rationale for strict explanatory priority. Returning
 to the same dependent would make it prior to itself. For partial contributors
@@ -69,10 +71,14 @@ independent support. I see no such general support for the actual population.
 A derivation of actual realization from the constraints, or a physically
 motivated space with verified closed ancestry, would change that judgment.
 
-The field account is the stronger surviving answer to the location argument.
-A field can explain differences among its modes using a single dependence
-rule. The same rule supplies no ground for the field, and being located
-alone gives no reason it should. A separate derivation of coverage for
+If we grant finite root access, the field account survives where the pure
+regress fails. In `fieldAndMode` the field is itself a root and directly
+grounds the sole mode. Both are located. The model even grants compactness,
+closed ancestry, contingent dependence and a necessary actual root. The
+reading as field and mode is structural. It supplies no physical evidence.
+The model separates two claims that a general demand for grounding could
+blur. Every contingent occupant has a ground here. The field exists in
+both worlds, so grounding every contingent occupant leaves it untouched. A separate derivation of coverage for
 fundamental occupants would address this reply. Even then the ranking and
 causal premises matter separately. Once the maximal-being assumptions of
 `bf55a409` are granted, asymmetry at maximal targets suffices there with
