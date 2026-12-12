@@ -327,8 +327,13 @@ at `39c2713c5` tests assent, denial and suspension with changing witnesses.
 No premise was established. The [reuse audit](notes/reuse-audit-2026-12-10.md#9-what-to-carry-into-the-parent-argument-trial-2026-12-12)
 explains which earlier work to retrieve first.
 
-If continuing this comparison, test whether the same domain can
-include episodes and still satisfy the later universal premises.
+The [episode comparison](notes/direct-root-supply.md#grounding-an-episode-and-causing-its-exercise)
+now gives a joint instance of all thirteen inputs and an existing
+episode. A weaker correspondence also suffices for the same conclusion
+(`867097e2`). The [decision](notes/direct-root-supply.md#what-changes-the-investigators-answer)
+turns on credit for the exercise. Next test the four inputs of
+`58f4f6e0` on the stimulus-only assignment before seeking further
+support for transfer. This is local conditional work.
 Do not count the occurrence route again as an independent discovery.
 The particular brute foundation study stays paused. The programs
 and lane choices below remain in force.

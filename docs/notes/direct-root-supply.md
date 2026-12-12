@@ -137,3 +137,149 @@ that the source only sustains the agent would favor the restricted
 account. Evidence that its contribution enters every available exercise
 supplying this recipient would support mediation in that case, leaving
 the scope of the maximum and the naming rule open.
+
+## Grounding an episode and causing its exercise
+
+Analyst comparison for #143, 2026-12-12. Attribution deferred.
+[Conditions and examples](../../TruthCore/Causality/EpisodeGround.lean) ·
+[Proofs](../../TruthCore/Results/Causality/EpisodeGround/Solution.lean) ·
+[Decision](../../TruthCore/Results/Causality/EpisodeDecision/Solution.lean) ·
+[Records](../../specs/episode-ground.toml) · [Decision records](../../specs/episode-decision.toml).
+
+**Yes, one domain can do both jobs.** The
+[worked application](../../TruthCore/Results/Causality/EpisodeGround/Applications.lean)
+checks all thirteen premises of `fc46b7f9` together with the representation
+of a thought by an existing episode, then applies the original argument.
+It includes every supply of being here among the grounds. The source,
+subject, stimulus and episode all exist here. Only the source exists at
+the other accessible world. The episode counts as a component of the
+subject taken with its activity. These are stipulated assignments. The
+[earlier occurrence argument](inquiry-presence.md#does-losing-belief-reasons-cost-the-argument-its-first-witness)
+already supplies population on its reading. What happens to the rest of
+the argument if we grant that much?
+
+### Which assumption about grounds does the inference need?
+
+| Rule at the selected world | What follows |
+| --- | --- |
+| The very cause of an actual concretum's being grounds it (`cb1cdea9`, distinct cause throughout). | A path of positive length from that cause (`ba3f021c`, by `8b0977d2`). |
+| There is such a path. | The effect has some actual concrete ground (`66697f2b`, last edge, `58242285`). |
+| The effect has such a ground. | An actual concrete root present at every accessible world has no distinct CAUSE_2 at esse (`aeeacbf7`, by `e1e06c36`). |
+
+The middle condition `66697f2b` leaves the ground's identity open.
+It requires neither actuality of the cause nor distinctness of the
+ground from the effect. The final rule suffices. A different maximum
+would cause the root's being by `da09703b` and `0436de86`. Ascent to
+a maximum at being therefore gives the root itself as unique maximum.
+The priority rule excludes a distinct predecessor. Transfer and the
+component exclusion still do work in obtaining the full description.
+
+* Result `0832c191` replaces the path in `3072e9df` with `aeeacbf7`,
+  keeping the necessary actual root and the other inputs.
+* Result `867097e2` replaces direct correspondence in `fc46b7f9` with
+  `66697f2b`, keeping the other twelve inputs including the stronger
+  causal rule across genera. Here `underDependence` makes `66697f2b`
+  and `aeeacbf7` equivalent given contingent grounding and excluded
+  middle. Count this as one assumption.
+
+Both conclude `8626f8a5` via the same naming rule `1ec205ed`.
+This requires a bearer of the predicate GOD_4. Uniqueness of the
+maximum does not establish uniqueness of all bearers of that name.
+No evidence for the naming rule or the divine intellect has been added.
+
+In `3e67ec08` only the subject grounds the episode. The source causes
+the being of every other item. Subject and stimulus also cause the
+episode's being. When the source grounds subject and stimulus, every
+effect has a ground, yet the stimulus grounds nothing and cannot reach
+the episode. The source itself still reaches it via the subject.
+Remove the two source grounds and the necessary root stays uncaused
+while the subject has a cause and no ground. This second separation
+costs contingent grounding. Neither example satisfies the separate
+claim that every such cause has simple priority. Grant that claim and
+the priority rule recovers direct correspondence (`directOfPriority`).
+
+**Omitting the protection altogether fails.** In `54f3961f` two
+always present roots tie as maxima and each causes the other's being.
+The remaining assumptions of both new routes hold. The empty predicate
+satisfies the naming rule because uniqueness fails. An asymmetry
+requirement on causes would exclude this example. This checks a gap in
+the inference and supplies no reason to believe in mutual supply.
+
+I favor the weaker demand when grounding records what locally bears
+an actuality. A stimulus can initiate an activity while its subject
+sustains it. Requiring a ground for the episode accommodates that
+division of work without requiring the initiator to be its bearer or
+an ancestor in that order. This consideration reaches the example.
+Extending it to all effects of esse requires that the grounding relation
+capture some concrete basis for each. A restricted inventory of bearers
+can miss a dependence on an external agent even when the recipient
+exists necessarily. Modal persistence alone says nothing about who
+supplies that persistence. I leave the universal application open.
+
+### Does causing the episode's existence settle who causes the act?
+
+The same index can denote the episode under its existence description
+and the subject under its exercise description. Unlike the contributor
+test `4609290d` or the history route `1975c7ec`, this proposal asks about
+credit across descriptions of one effect. It needs no path of productive
+inputs. The index itself imposes no law on CAUSE_2.
+
+* Coverage `ae24fe9a` supplies a token in act at esse distinct from
+  bearer and universal cause for each other bearer's actual non-esse
+  respect. It includes standing features. Representing one thought
+  does not supply these tokens.
+* Credit `879803d9` carries a cause's responsibility for the token's
+  existence to the bearer's corresponding actuality under the stated
+  distinctions. With coverage and excluded middle this yields transfer
+  `b26c10a0` by `1a018c5c`. Restrict credit to universal causes and,
+  with coverage, excluded middle and `7067553d`, it is **equivalent**
+  to transfer (`attribution`). Invoking that restricted rule to justify
+  transfer would return us to the starting question.
+
+If the two descriptions pick out the very same particular effect and
+causation credits production of that effect irrespective of description,
+a change of description gives no reason to withdraw credit. The
+strongest alternative distinguishes sustaining an occurrence from
+determining what its subject does. A continuing supply can leave the
+content of the response variable with the stimulus. That matters if
+the second question asks what determines that response. It gives no
+counterexample to shared production of one fixed effect. Conversely,
+coincidence on one event index cannot settle which question CAUSE_2
+answers. I grant the inference on the first reading and withhold the
+general extension, especially to standing features.
+
+### What changes the investigator's answer?
+
+`c62ad3cd` applies `f962ea85`. Avoid error and give a correct answer.
+Exclude an answer when another does at least as well throughout the
+admitted cases on both aims and better somewhere. Both comparisons
+vary whether the source grounds the participants. The first credits
+the source for the exercise and allows either verdict on the stimulus.
+The second also admits credit to the stimulus alone. The episode's
+causes at esse stay fixed.
+
+| Question | Source credited | Stimulus alone also admitted |
+| --- | --- | --- |
+| Is the necessary root protected? | Assent required | Assent required |
+| Does every caused effect at issue have a ground? | All answers permitted | |
+| Does credit extend for every eligible cause? | All answers permitted | |
+| Does transfer hold for universal causes? | Assent required | All answers permitted |
+| Must every predicate satisfying the naming rule have a bearer? | Assent required | All answers permitted |
+
+Blank cells are outside the reported decision theorem. All answers
+means assent, denial and suspension each survive. In particular,
+with the source alone credited transfer holds despite failure of
+general credit. With the stimulus alone credited even the empty
+predicate satisfies the naming rule because the source fails to cause
+the exercise. The specific predicate “is the source” still has a bearer
+by construction. This test concerns sufficiency of the rule. It cannot
+establish rational assent to God's existence. The tied maxima lie
+outside both sets. No decision test here justifies excluding them.
+
+**Next test.** Apply [maximum causation](maximum-causation.md)
+(`58f4f6e0`) to the stimulus-only case. Check whether exclusion at
+the maximum, composition, connectivity and common ancestry of
+co-suppliers all survive. If they do, this route can establish universal
+scope at esse while leaving exercise credit undecided. Then seek a
+reason to identify the two causal targets independently of transfer.
+Do not rerun the population test or infer credit from a shared index.

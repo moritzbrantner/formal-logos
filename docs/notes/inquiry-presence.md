@@ -243,3 +243,8 @@ The parent argument uses that universal premise separately. Before
 carrying the event reading further, test its remaining universal claims
 in a domain that includes episodes. This comparison settles neither
 those claims nor the conclusion about God.
+
+The [joint test](direct-root-supply.md#grounding-an-episode-and-causing-its-exercise)
+now answers the compatibility question affirmatively for one explicit
+assignment. The live dispute there concerns attribution of the exercise
+even when every party admits the episode.
