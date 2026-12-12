@@ -1,0 +1,30 @@
+{
+  "id": "571e8353-95c6-4149-a1e8-0a0329d78c30",
+  "label": "Which value orders exclude the bare value foundation under invariant realization?",
+  "date": "2026-12-11",
+  "statement_ids": [
+    "3853f342-d041-4c38-8870-3db3077b1ba4",
+    "56f68b40-9737-59a0-8cac-5610980a1547",
+    "8828e960-a161-497d-b5ae-3e6d8608687e",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "c38e3d06-20f8-4441-a158-863648358e71",
+    "c5c584d0-e312-45ec-82cc-c27121c92237",
+    "c94b5446-e7e7-5b36-9bed-288959725526"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Analyst comparison. If all maximal candidates rank above the same candidates, exchanging any two maximal candidates preserves the ranking. With REALIZATION_LAW_2, exclusivity and invariance, the realized candidate at any world is therefore the only maximal candidate. Existence through realization then excludes any contingent individual. Given a concrete individual at the selected world, a concrete member common to the fixed maximal candidates follows. The order condition holds for a single scale with a linear order. A ranking with two maximal candidates that differ on which candidates are lower admits the bare value foundation under the other assumptions. See docs/notes/value-selection.md.",
+  "blocker": "A law that settles only eligibility can fail to fix realization. Whether the value order has the stated agreement and whether the outcome itself must respect the symmetries remain open. The result also excludes any contingent individual when a choice meets all the same conditions.",
+  "evidence": [
+    "2a2ba3d3-6ee4-4943-97c1-dd46e50da48f",
+    "78808cbd-5949-4749-8a4e-9b834295db4b"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-11"
+    }
+  ]
+}

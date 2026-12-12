@@ -1,0 +1,33 @@
+{
+  "id": "c35645cc-c5ab-4543-9a9e-218bd3e6e6ff",
+  "label": "Two rooted profiles, a bare value account and a regress of reasons for existence",
+  "paraphrase": "Analyst tests at world false. In both rooted variants coherence, factivity, well-foundedness of reasons there, a contingent existence fact, reasons for every contingent fact, the ancestry requirement, the support path premise and a necessary actual root hold. With no causes of esse, the exercise premise fails in the first variant. Each contingent existence fact has a reason that guarantees it. The second variant reverses those answers. Bare X1 with the realization reason has coherent factive well-founded reasons, a contingent existence fact, reasons for every contingent fact and for each contingent existence fact a reason that guarantees it. It has the ancestry gap and fails the ancestry requirement and necessary concrete existence. The regress has coherent factive reasons, a contingent existence fact, reasons that guarantee all such facts and the ancestry requirement, but lacks both well-foundedness of reasons and a necessary concretum.",
+  "lean_declaration": "TruthCore.Explanation.ExistenceAncestry.AncestryControls",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "1da63c28-4572-5787-82a0-51425c0f4b6a",
+    "b6a61884-3383-40e7-8d54-7dfabd680e2f",
+    "a3f9e943-f2b9-4b9f-b06d-0c9b58e71a9d",
+    "f9e260b1-c206-5d41-a054-fac13cf68e67",
+    "a61d3807-50e9-595e-9011-9123fd606a4b"
+  ]
+}

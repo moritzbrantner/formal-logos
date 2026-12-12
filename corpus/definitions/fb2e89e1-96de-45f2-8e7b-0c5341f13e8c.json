@@ -1,0 +1,13 @@
+{
+  "id": "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c",
+  "label": "Existence through realization of candidates",
+  "term": "Existence through realization of candidates (ExistenceThroughRealization)",
+  "basis": "stipulative",
+  "definition": "At each world, an individual exists there if and only if it belongs to a candidate realized there. This rules out an individual that exists there outside every realized candidate. The condition concerns membership and existence.",
+  "note": "Analyst formulation for #2145. See docs/notes/value-selection.md. Application to populations in reality is open.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.ExistenceThroughRealization",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

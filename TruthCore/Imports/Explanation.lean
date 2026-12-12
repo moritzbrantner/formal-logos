@@ -34,6 +34,7 @@ public import TruthCore.Explanation.EmptyHistoryCountControl
 public import TruthCore.Explanation.EmptyTruthmaker
 public import TruthCore.Explanation.EmptyTruthmakerReplies
 public import TruthCore.Explanation.EssenceReasonSeparation
+public import TruthCore.Explanation.ExistenceAncestry
 public import TruthCore.Explanation.ExistenceIngredient
 public import TruthCore.Explanation.ExistencePSR
 public import TruthCore.Explanation.ExistentialInheritance
@@ -80,6 +81,8 @@ public import TruthCore.Explanation.TargetCopyExpansion
 public import TruthCore.Explanation.TruthmakerSourceScopes
 public import TruthCore.Explanation.TruthmakerTheories
 public import TruthCore.Explanation.UltimateAdequacy
+public import TruthCore.Explanation.ValueSelection
+public import TruthCore.Explanation.ValueSelection.Maxima
 public import TruthCore.Explanation.WeakAccountNecessaryBeing
 public import TruthCore.Explanation.WellFoundedSource
 public import TruthCore.Explanation.WholeSeriesChoicePolicies

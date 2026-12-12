@@ -1,0 +1,32 @@
+{
+  "id": "9583c98a-0d08-4650-97f0-8028b4005d83",
+  "label": "Produce a path of reasons to each contingent existence fact",
+  "premise_statement_ids": [
+    "b0a92232-c0e9-4436-a4ed-86b76b131f83",
+    "769f6038-fcfa-481b-9262-c32582aba90b",
+    "9fbbce8d-452b-4321-851c-166f1d21dceb",
+    "82eeeb3c-b96d-5483-b1ac-f6059ff02211"
+  ],
+  "conclusion_statement_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "inference_ids": [
+    "5e98aed1-aea7-4992-bf31-ff7aa686b0be"
+  ],
+  "meaning": "A reason guaranteeing a contingent existence fact must itself be contingent by factivity and failure at an accessible world. If it is an existence fact it gives the path directly. Otherwise the producer premise and concreteness of causes of esse provide a concrete individual whose existence fact is a reason for that reason.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "1da63c28-4572-5787-82a0-51425c0f4b6a"
+  ]
+}

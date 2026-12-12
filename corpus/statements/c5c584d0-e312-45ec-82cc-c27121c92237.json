@@ -1,0 +1,10 @@
+{
+  "id": "c5c584d0-e312-45ec-82cc-c27121c92237",
+  "label": "Maximal candidates rank above exactly the same candidates",
+  "paraphrase": "OPEN analyst premise. For any two maximal candidates, each ranks above a given candidate exactly when the other does. This asks for agreement about the ranking alone.",
+  "lean_declaration": "TruthCore.Explanation.ValueSelection.Maxima.EqualLowerSets",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "ceda2436-55df-4e00-9cd2-2f1b19188c80"
+  ]
+}

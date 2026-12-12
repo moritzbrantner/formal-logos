@@ -1,0 +1,21 @@
+{
+  "id": "2bdbb30e-1661-49e8-867d-99e2b97e6f3f",
+  "label": "Value order, exclusive realization and the existence of a necessary concretum",
+  "paraphrase": "Analyst certificate. Under REALIZATION_LAW_2 with exclusive and invariant realization every realized candidate is a fixed maximal candidate. These premises cannot hold on a nonempty frame if each maximal candidate has a distinct image under some symmetry of the order. The same test applies to the `rational` and `goodGeneral` profiles with the same ranking. Two interpretations on the same frame agree on ranking, membership and realization at the selected world but differ on whether any concrete individual is necessary. A further interpretation satisfies the premises for a necessary concretum even though the maximal candidates have no concrete member in common.",
+  "lean_declaration": "TruthCore.Explanation.ValueSelection.SelectionCertificate",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "49d330b6-ffef-4e18-b170-3eb1cb0a0191",
+    "578df098-de9e-4e44-86f9-0299825fa7c6",
+    "20cb08ea-64f1-4536-b8d4-6df9fb131052",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

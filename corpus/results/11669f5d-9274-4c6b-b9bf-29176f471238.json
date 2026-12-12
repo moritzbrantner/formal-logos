@@ -1,0 +1,11 @@
+{
+  "id": "11669f5d-9274-4c6b-b9bf-29176f471238",
+  "label": "Bare X1 restricts earlier existence facts for some contingent existence fact",
+  "argument_id": "445bc3a1-b0fa-472c-a97a-1dd5707c9fb1",
+  "challenge_module": "TruthCore.Results.Explanation.ExistenceAncestry.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ExistenceAncestry.Solution",
+  "theorem": "TruthCore.Results.Explanation.ExistenceAncestry.bareGap",
+  "comparator_config": "results/11669f5d-9274-4c6b-b9bf-29176f471238/comparator.json",
+  "status": "solution-present",
+  "description": "The bare value premise supplies its population and contingency clauses. No feature of the value ranking supplies the restriction. The conclusion does not state that the selected individual is concrete."
+}

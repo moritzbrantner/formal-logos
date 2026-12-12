@@ -1,0 +1,15 @@
+{
+  "id": "5e98aed1-aea7-4992-bf31-ff7aa686b0be",
+  "label": "Produce a path of reasons to each contingent existence fact (inference)",
+  "input_statement_ids": [
+    "b0a92232-c0e9-4436-a4ed-86b76b131f83",
+    "769f6038-fcfa-481b-9262-c32582aba90b",
+    "9fbbce8d-452b-4321-851c-166f1d21dceb",
+    "82eeeb3c-b96d-5483-b1ac-f6059ff02211"
+  ],
+  "output_statement_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "rule": "Consider whether the reason guaranteeing existence is an existence fact.",
+  "meaning": "A reason guaranteeing a contingent existence fact must itself be contingent by factivity and failure at an accessible world. If it is an existence fact it gives the path directly. Otherwise the producer premise and concreteness of causes of esse provide a concrete individual whose existence fact is a reason for that reason.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

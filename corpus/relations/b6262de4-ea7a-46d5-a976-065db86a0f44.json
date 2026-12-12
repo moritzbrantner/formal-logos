@@ -1,0 +1,10 @@
+{
+  "id": "b6262de4-ea7a-46d5-a976-065db86a0f44",
+  "label": "Two separations and two boundaries for the ancestry premise",
+  "subject_kind": "argument",
+  "subject_id": "53586066-978a-436c-bbdc-8d5a82a48d4e",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "note": "The rooted variants separate the ancestry requirement from the producer premises. The bare account and regress show where the inference to a necessary concretum can fail."
+}

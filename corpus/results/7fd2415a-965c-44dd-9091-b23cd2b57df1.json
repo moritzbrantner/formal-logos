@@ -1,0 +1,11 @@
+{
+  "id": "7fd2415a-965c-44dd-9091-b23cd2b57df1",
+  "label": "A necessary concretum from a common member of the fixed maximal candidates",
+  "argument_id": "1e19b6bc-440d-4c7c-a74c-bb6e72dfe25f",
+  "challenge_module": "TruthCore.Results.Explanation.ValueSelection.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueSelection.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueSelection.necessaryConcreteOfInvariantMaxima",
+  "comparator_config": "results/7fd2415a-965c-44dd-9091-b23cd2b57df1/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional on REALIZATION_LAW_2, exclusive realization, existence through realization, invariance under the value order and a common concrete member of the fixed maximal candidates. The same concrete individual exists at the selected world and at every accessible world. This leaves its further attributes open."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "d4f32fad-03a7-48f2-a520-ceac613fa9f5",
+  "label": "Agreement of maximal candidates tests the bare value foundation",
+  "subject_kind": "argument",
+  "subject_id": "642587c8-3b55-48ad-9b9a-918fc89238f5",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8828e960-a161-497d-b5ae-3e6d8608687e",
+  "note": "The bare form fails under the displayed conditions and holds in the model without equal lower sets."
+}

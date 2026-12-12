@@ -29,6 +29,7 @@ public import TruthCore.Results.Explanation.EmptyTruthmaker.Concrete.Solution
 public import TruthCore.Results.Explanation.EmptyTruthmaker.Core.Solution
 public import TruthCore.Results.Explanation.EmptyTruthmaker.Replies.Solution
 public import TruthCore.Results.Explanation.EssenceReasonSeparation.Solution
+public import TruthCore.Results.Explanation.ExistenceAncestry.Solution
 public import TruthCore.Results.Explanation.ExistenceIngredient.Solution
 public import TruthCore.Results.Explanation.ExistentialInheritance.Solution
 public import TruthCore.Results.Explanation.ExplanatoryAdequacy.Solution
@@ -88,6 +89,8 @@ public import TruthCore.Results.Explanation.TruthmakerTheories.Restricted.Soluti
 public import TruthCore.Results.Explanation.TruthmakerTheories.Solution
 public import TruthCore.Results.Explanation.TruthmakerTheories.TruthSets.Solution
 public import TruthCore.Results.Explanation.UltimateAdequacy.Solution
+public import TruthCore.Results.Explanation.ValueSelection.Maxima.Solution
+public import TruthCore.Results.Explanation.ValueSelection.Solution
 public import TruthCore.Results.Explanation.WeakAccountNecessaryBeing.Solution
 public import TruthCore.Results.Explanation.WellFoundedSource.Solution
 public import TruthCore.Results.Explanation.WholeSeriesChoicePolicies.Solution

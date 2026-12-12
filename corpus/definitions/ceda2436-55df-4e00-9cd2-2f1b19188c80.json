@@ -1,0 +1,12 @@
+{
+  "id": "ceda2436-55df-4e00-9cd2-2f1b19188c80",
+  "label": "Equality of the lower sets of maximal candidates",
+  "term": "equal lower sets of maximal candidates (EqualLowerSets)",
+  "basis": "stipulative",
+  "definition": "Any two maximal candidates rank above exactly the same candidates. This fails when one maximal candidate ranks above a third candidate and another maximal candidate does not. It does not say that the maximal candidates have the same members.",
+  "note": "Analyst formulation for #2145. Application to the ranking of populations is open. See docs/notes/value-selection.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueSelection.Maxima.EqualLowerSets",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

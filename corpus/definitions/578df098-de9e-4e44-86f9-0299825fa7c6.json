@@ -1,0 +1,12 @@
+{
+  "id": "578df098-de9e-4e44-86f9-0299825fa7c6",
+  "label": "Maximal candidate fixed by the value order",
+  "term": "Maximal candidate fixed by the value order (FixedMaximum)",
+  "basis": "stipulative",
+  "definition": "No candidate ranks above this one and every one-to-one map of candidates onto themselves that preserves the value order in both directions carries this one to itself. Two maximal candidates exchanged by such a map both fail the second condition. The definition makes no reference to which candidates are realized.",
+  "note": "Analyst formulation for #2145. See docs/notes/value-selection.md. Application to populations in reality is open.",
+  "lean_declaration": "TruthCore.Explanation.ValueSelection.FixedMaximum",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

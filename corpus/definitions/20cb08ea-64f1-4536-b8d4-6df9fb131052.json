@@ -1,0 +1,12 @@
+{
+  "id": "20cb08ea-64f1-4536-b8d4-6df9fb131052",
+  "label": "Exclusive realization of candidates",
+  "term": "Exclusive realization of candidates (ExclusiveRealization)",
+  "basis": "stipulative",
+  "definition": "At each world at most one candidate is realized. A world with two distinct realized candidates fails the condition. A world with none satisfies the local condition.",
+  "note": "Analyst formulation for #2145. See docs/notes/value-selection.md. Application to populations in reality is open.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.ExclusiveRealization",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

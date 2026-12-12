@@ -1,0 +1,10 @@
+{
+  "id": "d9aac450-552d-48f1-91c9-4428a77310e2",
+  "label": "The gap under bare X1 is an alternative to the ancestry requirement",
+  "subject_kind": "statement",
+  "subject_id": "3a46fb5e-6fb6-4d10-907f-c6bc0237bfd6",
+  "predicate": "alternative_to",
+  "object_kind": "statement",
+  "object_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "note": "Where existence facts agree with existence at all worlds, the gap excludes the ancestry premise. Bare X1 yields this alternative under coherence, factivity and well-foundedness. The realization profile meets these conditions."
+}

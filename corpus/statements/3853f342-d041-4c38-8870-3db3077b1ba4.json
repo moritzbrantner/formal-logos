@@ -1,0 +1,15 @@
+{
+  "id": "3853f342-d041-4c38-8870-3db3077b1ba4",
+  "label": "The fixed maximal candidates have a concrete member in common",
+  "paraphrase": "OPEN analyst premise. Some concrete individual belongs to each maximal candidate fixed by every symmetry of the value order. This does not say that the individual exists at any world. The membership condition is vacuous if no maximal candidate is fixed.",
+  "lean_declaration": "TruthCore.Explanation.ValueSelection.SharedMember",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "578df098-de9e-4e44-86f9-0299825fa7c6",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

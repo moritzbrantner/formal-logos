@@ -1,0 +1,17 @@
+{
+  "id": "0857a6c8-d658-4068-af29-fc66aa84c382",
+  "label": "A common member from agreement on lower sets and a populated world (inference)",
+  "input_statement_ids": [
+    "c5c584d0-e312-45ec-82cc-c27121c92237",
+    "72b709be-c320-4a86-8279-78b4b2235890",
+    "ee77f0af-4426-4018-af11-3e3b1fca0901",
+    "ac744eb8-e561-4443-87aa-43435558a7af",
+    "b29544e1-1e73-4830-990c-ff9c0b2a9145",
+    "56f68b40-9737-59a0-8cac-5610980a1547"
+  ],
+  "output_statement_id": "3853f342-d041-4c38-8870-3db3077b1ba4",
+  "rule": "Exchange maximal candidates and retain the same populated witness",
+  "meaning": "An exchange of two maximal candidates preserves all comparisons when their lower sets agree. Exclusive invariant realization fixes the realized candidate under that exchange. Under REALIZATION_LAW_2 it is therefore the only maximal candidate. The same concrete individual that exists at the selected world belongs to that candidate by existence through realization.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
