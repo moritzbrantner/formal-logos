@@ -292,11 +292,15 @@ exist. Likewise, an external standard genuinely settling a comparison
 motivates `ce0d4ffa`, but location alone gives little reason to accept it
 for every candidate, even one outside all favoured pairs.
 
-I therefore leave the location of the items open even if the law
-explains existence. To revise this
-assessment, show that the alleged external item helps settle the actual
-profile and that what explains this determination also explains existence.
-Alternatively justify identity of the facts independently of their shared
-truth pattern. Even successful exclusion would leave the
+If the distinct law explains existence, I leave the location of the items
+open. In the fourth row both bridges hold even with independent items.
+To change that assessment we need separate evidence of where the candidates
+figure in the comparison, for example that the bearer itself contains
+whatever distinguishes them.
+
+If the bearer is instead inclusively underived (`4896e084`), I would
+exclude independent stand-ins for its non-present candidates given both
+`ce0d4ffa` and `91fec1d2`. Identity of the two facts can supply the latter
+alone. Even successful exclusion would leave the
 [recognition question](../reviews/pr-2175.md) open. Contained items could
 be powers. The result gives no preference for awareness over that account.
