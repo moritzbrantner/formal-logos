@@ -1,7 +1,7 @@
 {
   "id": "1e6cdd95-60a1-4d2f-bcaf-8422c2b1471a",
   "label": "An investigator can believe the existential claim while withholding on each candidate",
-  "paraphrase": "The same existential claim about GOD_4 holds at both alternatives. The investigator withholds on the presence of the second candidate and on each separate claim that a given candidate satisfies the full description.",
+  "paraphrase": "The same existential claim about GOD_4 holds at both alternatives. The investigator withholds on whether the second candidate belongs to the population and on each separate claim that a given candidate satisfies the full description.",
   "lean_declaration": "TruthCore.Causality.RootStage.Selective",
   "definition_ids": [
     "eb1125b6-816b-4e58-bc27-e810399be48d",
