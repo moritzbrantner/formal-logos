@@ -1,0 +1,32 @@
+{
+  "id": "8cd45f59-5c92-45de-acb9-cc79860f98e5",
+  "label": "Can loss of one individual identify a path of reasons to another?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "bd3110ca-091e-4f60-9181-49ecb8f45e6c",
+    "e08c31c5-f0fb-46d7-bd78-2b02ed698ac1",
+    "b4ebffdb-677c-4567-82b7-f76f62b73eec",
+    "330b36bd-3905-4fa5-90e8-2ddc85ff3cf1"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Given some fitting relation, the inductive test from a selected fact to a distinct one succeeds exactly when every fitting relation gives a path. Apply this to candidate inputs lost with a tested output. Actual records preserving truth can justify the test with explicit assumptions about explanatory roles and stable enablers. A shared loss also admits a value explanation. Without the condition on actual reasons the same readings admit a brute target. Even success for one target can leave another existence fact without ancestry. See docs/notes/endpoint-loss.md.",
+  "blocker": "Test whether the candidate list covers the actual inputs, the comparison preserves the active rule and its enablers, and each tag refers to the same individual. A comparison by accessible absence cannot identify a necessary source. That step needs evidence about actual contributions that can persist throughout the comparisons.",
+  "evidence": [
+    "dad6babb-6cc3-4471-ad2f-082e9c321aef",
+    "25813ab3-aad5-4b97-b654-c16dc61370f7",
+    "20d12ae7-f63a-4a29-b4a1-0c66f865e398",
+    "2a40d548-9d80-4654-b0bf-7ad477b45f84",
+    "b647e4b1-d2a0-49b6-9870-5bffa16af839"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "fdeebf35-c043-4724-98df-fe4fc17f223c",
+  "label": "Test the same lost outputs under a path, a brute target and a value explanation in ancestry",
+  "subject_kind": "argument",
+  "subject_id": "84d1b734-2602-416f-98d5-3156d010eeb8",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "note": "The two rival assignments with no coverage for the target can retain the same truths."
+}

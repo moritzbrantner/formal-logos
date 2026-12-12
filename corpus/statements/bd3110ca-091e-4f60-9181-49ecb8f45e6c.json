@@ -1,0 +1,14 @@
+{
+  "id": "bd3110ca-091e-4f60-9181-49ecb8f45e6c",
+  "label": "When the records force a path between distinct facts",
+  "paraphrase": "A relation fits a table if each admitted record has some contributor related to its effect. Some relation fits exactly if every admitted record has a contributor. Assume some relation fits. For distinct facts u and t, start with u and add an effect by any admitted record once all its contributors are included. This inductive rule gives t exactly when every fitting relation has a nonempty path from u to t.",
+  "lean_declaration": "TruthCore.Explanation.EndpointLoss.Identification",
+  "definition_ids": [
+    "8601e320-77e3-4768-8e2b-c5a07133e285",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35"
+  ],
+  "disambiguation_ids": [
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "dfe6a1d3-fcc9-426a-9165-04e27098e4f0",
+  "label": "Test the same lost outputs under a path, a brute target and a value explanation (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "330b36bd-3905-4fa5-90e8-2ddc85ff3cf1",
+  "rule": "Compare the reasons for each lost output.",
+  "meaning": "When the shared condition also fails it can stand in for the donor as a reason for realization. When it remains, only the donor is left among the lost candidates for realization. See docs/notes/endpoint-loss.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

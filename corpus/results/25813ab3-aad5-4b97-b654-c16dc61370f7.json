@@ -1,0 +1,11 @@
+{
+  "id": "25813ab3-aad5-4b97-b654-c16dc61370f7",
+  "label": "Find a missing contributor by testing the effect of an actual record",
+  "argument_id": "83f67277-7101-480e-8b94-bb9add1c1189",
+  "challenge_module": "TruthCore.Results.Explanation.EndpointLoss.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.EndpointLoss.Solution",
+  "theorem": "TruthCore.Results.Explanation.EndpointLoss.fromRecords",
+  "comparator_config": "results/25813ab3-aad5-4b97-b654-c16dc61370f7/comparator.json",
+  "status": "solution-present",
+  "description": "If all contributors were present there, all members would be present by the condition on enablers. The effect would then be true. See docs/notes/endpoint-loss.md."
+}

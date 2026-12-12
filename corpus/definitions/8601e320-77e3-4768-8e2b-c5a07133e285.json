@@ -1,0 +1,13 @@
+{
+  "id": "8601e320-77e3-4768-8e2b-c5a07133e285",
+  "label": "Agreement of a relation with the candidate records",
+  "term": "agreement of a relation with the candidate records",
+  "definition": "Every admitted record has some contributor related by the proposed relation to its effect. In a loss test this requires a reason here among the lost candidates for each tested loss. No link is required for an output with no such loss.",
+  "basis": "stipulative",
+  "note": "Analyst test for docs/notes/endpoint-loss.md, attribution deferred. The candidate list and the selection of comparisons are inputs. Agreement of reasons here with the records needs separate support.",
+  "lean_declaration": "TruthCore.Explanation.EndpointLoss.Fits",
+  "definition_ids": [
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "179d4557-bda1-59c4-938a-b91e9974a27f"
+  ]
+}

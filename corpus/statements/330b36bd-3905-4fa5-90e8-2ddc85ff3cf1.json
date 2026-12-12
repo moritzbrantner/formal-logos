@@ -1,0 +1,35 @@
+{
+  "id": "330b36bd-3905-4fa5-90e8-2ddc85ff3cf1",
+  "label": "A shared loss and a controlled loss on the same population under three reason assignments",
+  "paraphrase": "The bare value account satisfies REALIZATION_LAW_2 with exclusive realization. Every reason assignment in the table has agreement of existence tags, the same truths, the contingent target and the same loss records. The assignment through the donor has true records preserving truth, coverage for the target and none for the donor. The assignment with just the target existence fact brute among contingent existence facts fails both tests. The selection assignment lacks coverage for the target and fits exactly the test that loses the other condition. The assignment through the donor fits both tests. The inductive test from the donor gives the target exactly when the other condition remains.",
+  "lean_declaration": "TruthCore.Explanation.EndpointLoss.Example.Controls",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "e97e0325-d2be-457a-b502-7361c0aa390e",
+    "8601e320-77e3-4768-8e2b-c5a07133e285",
+    "9cf0d91a-6cd2-41cf-900c-0b01a4307540",
+    "29aabc0d-9921-4105-9fa9-d0024b5e650a",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "151b2faf-3d2e-4127-a88b-d199756bfdb6",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "20cb08ea-64f1-4536-b8d4-6df9fb131052",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7",
+    "b6a61884-3383-40e7-8d54-7dfabd680e2f"
+  ]
+}

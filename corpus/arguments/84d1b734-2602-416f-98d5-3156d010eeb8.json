@@ -1,0 +1,41 @@
+{
+  "id": "84d1b734-2602-416f-98d5-3156d010eeb8",
+  "label": "Test the same lost outputs under a path, a brute target and a value explanation",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "330b36bd-3905-4fa5-90e8-2ddc85ff3cf1",
+  "inference_ids": [
+    "dfe6a1d3-fcc9-426a-9165-04e27098e4f0"
+  ],
+  "meaning": "When the shared condition also fails it can stand in for the donor as a reason for realization. When it remains, only the donor is left among the lost candidates for realization. See docs/notes/endpoint-loss.md.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "151b2faf-3d2e-4127-a88b-d199756bfdb6",
+    "20cb08ea-64f1-4536-b8d4-6df9fb131052",
+    "29aabc0d-9921-4105-9fa9-d0024b5e650a",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "8601e320-77e3-4768-8e2b-c5a07133e285",
+    "9cf0d91a-6cd2-41cf-900c-0b01a4307540",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "e97e0325-d2be-457a-b502-7361c0aa390e",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7",
+    "b6a61884-3383-40e7-8d54-7dfabd680e2f",
+    "aeac9815-e863-4c42-b7be-89602a40ef61"
+  ],
+  "sense_mixing_control": true
+}
