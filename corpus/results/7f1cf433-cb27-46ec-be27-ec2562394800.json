@@ -1,0 +1,11 @@
+{
+  "id": "7f1cf433-cb27-46ec-be27-ec2562394800",
+  "label": "Trace the first productive inputs under excluded middle",
+  "argument_id": "7b94d7a4-80d0-43b2-9bdc-7122ec566003",
+  "challenge_module": "TruthCore.Results.Causality.LearningOrigin.Challenge",
+  "solution_module": "TruthCore.Results.Causality.LearningOrigin.Solution",
+  "theorem": "TruthCore.Results.Causality.LearningOrigin.origin",
+  "comparator_config": "results/7f1cf433-cb27-46ec-be27-ec2562394800/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/learning-origin.md."
+}

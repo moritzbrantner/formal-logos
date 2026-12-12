@@ -10,6 +10,16 @@ If the date above is more than a few days behind `git log`, treat every item as 
 
 The existence of God and the explicit bridges to divine attributes ([AGENTS.md, Current research focus](../AGENTS.md#current-research-focus)). Lane B (history, New Testament) is paused.
 
+### What turns dependence for being into productive credit?
+
+[Decision and paired teaching histories](notes/learning-origin.md#decision)
+for transfer `b26c10a0` on `5cfae543`, formal revision `b1b20d5f4`.
+Trace the giver's operative input where possible. Dependence of every
+initial teacher for being remains compatible with a missed history.
+Reopen for evidence about actual transmission through native power.
+Next examine the one-way naming condition `1ec205ed` for the same
+bearer. Failure to supply the full description leaves the name open.
+
 ### When does ruling out denial give reason to believe?
 
 [Decision and tests](notes/root-judgment.md#decision) for `5cfae543`,

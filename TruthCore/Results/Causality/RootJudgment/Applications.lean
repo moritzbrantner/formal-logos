@@ -1,5 +1,7 @@
 module
 
+public import TruthCore.Causality.LearningPractice
+
 public import TruthCore.Results.Causality.RootJudgment.Solution
 public import TruthCore.Results.Causality.PerfectionReturn.Solution
 public import TruthCore.Results.Explanation.ProducerTransfer.Applications
@@ -39,10 +41,7 @@ def trial (repair : Bool) : GradesFrame Unit TransferRole Unit Bool :=
         (c = .source ∧ (x = .supporter ∨ x = .recipient) ∧ r = true) }
   else table false
 
-def scene : Profile Unit TransferRole where
-  ontic := ⟨⟨fun _ _ => True⟩, fun _ _ => True, fun _ c x => transferCause false c x false⟩
-  concrete := fun _ => True
-  grounds := fun _ c x => transferCause false c x false
+abbrev scene := TruthCore.Causality.LearningPractice.scene
 
 -- Every attribution respecting this skill order faces the same obstacle.
 theorem producer (C : TransferRole → TransferRole → Bool → Prop)
