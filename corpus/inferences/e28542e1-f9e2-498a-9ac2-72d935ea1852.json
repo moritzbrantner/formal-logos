@@ -1,0 +1,12 @@
+{
+  "id": "e28542e1-f9e2-498a-9ac2-72d935ea1852",
+  "label": "Compare productive work and an enabling condition on the same history of occurrences (inference)",
+  "input_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "output_statement_id": "810394ed-0afe-4e52-892d-8f46ed77efe8",
+  "rule": "Trace the contribution through each record and test the same naming rule",
+  "meaning": "Use the path from the source in one case and show where it ends in the other. The producer gives the second perfection back to the source in both histories. With excluded middle, apply the rule for the two aims to both sets of answers.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
