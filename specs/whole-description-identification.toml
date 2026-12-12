@@ -10,19 +10,8 @@ theorem = "necessary"
 premises = ["9939c857-1e7a-43bc-934d-434ad582d5ca", "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"]
 conclusion = "6ff7aeda-82ad-4f80-958a-9f4400463f92"
 axioms = []
+comparator_theorems = ["simple"]
 rule = "Identify the named witness with the root"
-meaning = "The naming rule includes the necessary actual root in GOD_4. Keep that individual, its concreteness, its presence here and its existence at every accessible world."
+meaning = "The naming rule includes the necessary actual root in GOD_4. Keep that individual, its concreteness and its existence here and at every accessible world."
 description = "Conditional on the description result and the open naming rule. See docs/notes/whole-description.md."
-sense_bridges = [{term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"}]
-
-[[argument]]
-id = "8304abd7-868c-40f6-9303-ec80206b991a"
-label = "GOD_4 is SIMPLE_4 from naming, uniqueness and a distinct cause for every composite"
-theorem = "simple"
-premises = ["9939c857-1e7a-43bc-934d-434ad582d5ca", "1ec205ed-b2a6-5384-bb5f-2565a9d325bf", "ca07cae9-6102-564e-a7fd-efb013744b3d", "33b18ae7-4578-54bc-a2b5-edce99b21fc2"]
-conclusion = "9f4e5f17-e808-5c58-9eac-faacbb5c3a56"
-axioms = []
-rule = "Transfer the exclusion of composition by identity"
-meaning = "The distinct cause rule excludes the root from the composites. Naming gives GOD_4 at this root. Uniqueness of GOD_4 makes any other candidate satisfying the predicate identical to it."
-description = "The classification of composites and the uniqueness premise remain explicit. See docs/notes/whole-description.md."
 sense_bridges = [{term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"}]

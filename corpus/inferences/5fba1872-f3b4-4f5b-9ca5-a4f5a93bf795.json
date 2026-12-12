@@ -7,7 +7,7 @@
   ],
   "output_statement_id": "6ff7aeda-82ad-4f80-958a-9f4400463f92",
   "rule": "Identify the named witness with the root",
-  "meaning": "The naming rule includes the necessary actual root in GOD_4. Keep that individual, its concreteness, its presence here and its existence at every accessible world.",
+  "meaning": "The naming rule includes the necessary actual root in GOD_4. Keep that individual, its concreteness and its existence here and at every accessible world.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

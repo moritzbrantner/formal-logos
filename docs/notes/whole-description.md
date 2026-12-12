@@ -53,7 +53,7 @@ use the same description result `9939c857` and the open bridge `1ec205ed`.
   starts with existence of a named individual and uses its reach and
   contingent dependence to establish necessity. Here necessity comes
   from the description result.
-* `simple` (`ddeb1831`) adds `ca07cae9` and `33b18ae7`. The first
+* The companion theorem `simple` adds `ca07cae9` and `33b18ae7`. The first
   excludes composition at the described root. The second says any two
   bearers of GOD_4 coincide. Naming therefore transfers the exclusion
   to every bearer (`9f4e5f17`). For SIMPLE_4, the composite predicate
