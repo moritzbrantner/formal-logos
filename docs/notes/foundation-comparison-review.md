@@ -1575,7 +1575,7 @@ premise. No formal addition is needed.
   (0671e02a), bare admitted reasons (179d4557), fact truth (070437c5),
   existence at a world (f1457903) and NECESSARY_2 (38b92bb6). This
   preserves the distinction of sense from arena in the reviews of
-  [#2399](pr-2399.md) and [#2431](pr-2431.md). Concreteness is a fixed
+  [#2399](../reviews/pr-2399.md) and [#2431](../reviews/pr-2431.md). Concreteness is a fixed
   predicate. The profile does not make it an account of materiality.
   The actual grounding edge a1b2e330 and root 52352824 are independent
   of the reason relation until an explicit premise connects them.
@@ -1918,7 +1918,7 @@ comparison.
 
 ## Reuse
 
-The earlier summaries for [1575](pr-1575.md) and [2193](pr-2193.md)
+The earlier summaries for [1575](../reviews/pr-1575.md) and [2193](../reviews/pr-2193.md)
 mention a9a13d38. The present argument keeps finite ancestry distinct
 from sufficient supply and from partial contribution. In particular
 the equivalence e95cc1a9 cannot supply independent warrant in reverse.
@@ -2278,7 +2278,7 @@ asserts a maximum, a cause, a unique population or a role of the witness
 in producing a signal. With no accessible v the actual conjunct remains.
 
 The frame is WORLDS_9 (f8948e28). The existence field f1457903 follows
-the separation from the profile in [review 2431](pr-2431.md). Necessity
+the separation from the profile in [review 2431](../reviews/pr-2431.md). Necessity
 is NECESSARY_2 (38b92bb6), with actual existence separately required.
 The concrete predicate is supplied as in 1b8baf77. Its intended reading
 CONCRETE_AND_ABSTRACT_6 (623ddbf6) needs calibration. Assigning True to
@@ -2614,7 +2614,7 @@ I read the vocabulary, spec, records, Challenge, Solution, worked applications, 
 
 ## Premises, scope and reuse
 
-In 14c91430 the roster in `DeDicto` is instantiated by `ConcretePresence`. The world-independent classifier and the same individual domain are used at every world. The world-relative field is WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_7. Definition 3591a7cf applies the local rule 0436de86 at each successor with the same `G.InAct` and `G.esse`. It adds that uniform scope to the local comparisons in the module of 7ebb0ab0. The return through 546975ef is only at the selected world, consistent with the distinction recorded in [pr-1614](pr-1614.md). Together they give `NoNewcomer` from the vocabulary of 7c5984f9. The reversed premises make every individual present here necessary. The local rule alone provides neither transfer.
+In 14c91430 the roster in `DeDicto` is instantiated by `ConcretePresence`. The world-independent classifier and the same individual domain are used at every world. The world-relative field is WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_7. Definition 3591a7cf applies the local rule 0436de86 at each successor with the same `G.InAct` and `G.esse`. It adds that uniform scope to the local comparisons in the module of 7ebb0ab0. The return through 546975ef is only at the selected world, consistent with the distinction recorded in [pr-1614](../reviews/pr-1614.md). Together they give `NoNewcomer` from the vocabulary of 7c5984f9. The reversed premises make every individual present here necessary. The local rule alone provides neither transfer.
 
 The earlier de dicto tests 514112f2 and fdd6ca66 separate alternating membership from one witness and test a fixed person in every populated successor. Here 97307656 permits a different actual witness per successor. The start in 29b4b04f uses `Acc` for the actual concrete graph. Result 13e6ce94 obtains it from WELL_FOUNDEDNESS_OF_THE_SELECTED_RELATION_1 by specialization. The selected-cone result f958b090 lacks the modal selection. The support premise in 8337b13f asks for support here given support elsewhere for a necessary individual. Retention ab37eef3 starts with an actual dependent and requires only existence elsewhere of some actual ground when the dependent exists there. It includes contingent dependents and requires no edge elsewhere.
 
@@ -2681,7 +2681,7 @@ I compared the maximum-causation spec, statements, arguments, inference steps, r
 
 ## Scope and dependencies
 
-The maximum in a2a8de58 is MAXIME_ENS_1. It is in act at esse and has no strictly higher competitor under MORE_1. Totality, strict superiority and uniqueness are absent from this definition. As in the corrected reading of da09703b in [pr-2421](pr-2421.md), actual possession at esse is required for the maximum and for the other bearers. This argument makes no Cartesian or virtual-possession substitution.
+The maximum in a2a8de58 is MAXIME_ENS_1. It is in act at esse and has no strictly higher competitor under MORE_1. Totality, strict superiority and uniqueness are absent from this definition. As in the corrected reading of da09703b in [pr-2421](../reviews/pr-2421.md), actual possession at esse is required for the maximum and for the other bearers. This argument makes no Cartesian or virtual-possession substitution.
 
 The graph restricts CAUSE_2 at esse to distinct actual endpoints via 8163859b. The generic `WeaklyConnected` in eb88842a links to 7439c292 in the earlier corpus. Despite that world-local example, its Lean parameter is an arbitrary graph. Both new arguments supply exactly `graph p`, using ATEMPORAL_CAUSE_IN_ESSE_1 throughout. There is no inference from ATEMPORAL_CAUSE_IN_ESSE_2, world-indexed existence or a cause of becoming. A real application would have to justify the graph premises for these very bearers.
 
@@ -3373,3 +3373,22 @@ In Example.joint the start is 1 and its only actual concrete ground is 0. Only 0
 ## Re-check of 880b4c225
 
 I accept the revision and the updated handoff. Step 3 restricts both strict excess and the source's maximality to esse. Step 1 names excluded middle. The Lean application and dependencies are unchanged. The four exclusions retain their separate conditional scope. No outstanding findings.
+
+---
+pr: pending
+title: Material restriction on the same causal table
+kind: full
+reviewed: delta 641be67adfcc040ca337047e78a67aa642de2ad4 against ddff1b3cdd46fdebfc34029eac399fcebbc48d9a
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT
+repairs: none required
+records: 5b8f638c, 5c7d409b, da3facd6
+---
+
+# Delta review of 641be67ad
+
+I accept Example.contrast, the added note and the proposed handoff. No P1 or P2 findings. I inspected the diff and its definitions and ran no builds.
+
+With both capacities absent at zero, HAS_INTELLECT_1 holds exactly at the positive numbers, all assigned matter-form composition. Zero witnesses ALTOGETHER_IMMATERIAL_2 since it lacks that composition and parts is empty. This satisfies both clauses of 5b8f638c. With both capacities present, zero itself violates the universal clause, as Example.joint proves. The restriction tests intellect alone.
+
+Both assignments preserve cause, inclusive act and the referent of the name. Example.application separates the bare name from da3facd6. The controls in 5c7d409b show how the negative assignment loses visibility under free admission and feasibility under restricted admission. Neither supplies both premises there. The contrast tests the encoded restriction at fixed outputs and leaves the realization of cognition open.

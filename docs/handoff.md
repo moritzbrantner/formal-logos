@@ -348,7 +348,10 @@ bottomless actual grounding, a contingent actual root, universal
 excess at esse and intellect restricted to matter-form composites.
 Each exclusion is conditional on its stage. A one-world model shows
 the inputs can hold together. The name alone still fails to settle
-the attributes.
+the attributes. On the same causal table the material restriction
+itself (`5b8f638c`) holds with neither capacity in the source and
+fails with both (`Example.contrast`). That restriction tests
+intellect alone.
 
 * [Grades](notes/capacity-grades.md). With degree at esse calibrated
   to realized pure levels, the possession and grade rules yield a
