@@ -1,14 +1,12 @@
 {
   "id": "c18901d3-6d21-4dd0-a573-100a7425970f",
   "label": "Compare productive work and an enabling condition on the same history of occurrences",
-  "premise_statement_ids": [
-    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
-  ],
+  "premise_statement_ids": [],
   "conclusion_statement_id": "810394ed-0afe-4e52-892d-8f46ed77efe8",
   "inference_ids": [
     "e28542e1-f9e2-498a-9ac2-72d935ea1852"
   ],
-  "meaning": "Use the path from the source in one case and show where it ends in the other. The producer gives the second perfection back to the source in both histories. With excluded middle, apply the rule for the two aims to both sets of answers.",
+  "meaning": "Use the path from the source in one case and show where it ends in the other. The producer gives the second perfection back to the source in both histories. Apply the rule for the two aims to both sets of answers.",
   "definition_ids": [
     "295d85a1-fb5c-4304-ab9e-7a0cf269c503",
     "3fb54561-9ed3-4b67-ade8-eedd644f25f5",
@@ -24,7 +22,6 @@
     "008cb21a-256c-5a90-822c-acd4591d699a",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
     "9969dfc2-1f2e-50be-b5e6-1f9cd402c7a6",
-    "d8e2ed12-8089-5202-ae51-e807cf611c76",
     "fc6f0e12-470f-5717-8c5b-ece7a450fe59",
     "bd53bfc6-708a-50ce-9307-1d6662f4ce2f",
     "486bb45e-c4a2-5ba5-8b12-498a24eb1678",

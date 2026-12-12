@@ -7,7 +7,7 @@ namespace TruthCore.Results.Causality.LearningPractice
 open TruthCore.Causality.LearningPractice
 open TruthCore.Logic (ExcludedMiddle)
 
-theorem comparison (em : ExcludedMiddle) : Comparison := by
+theorem comparison : Comparison := by
   sorry
 
 end TruthCore.Results.Causality.LearningPractice
