@@ -138,7 +138,7 @@ theorem stages {Ω E W B V T R F : Type}
 open TruthCore.Explanation.AncestryEvidence.Example (comparison)
 open TruthCore.Logic.EpistemicAccuracy (error)
 
-/-- Holding the cost of suspension fixed, vary the observable panel
+/-- Holding the cost of suspension fixed, vary the sampling design
 then the prior. These are three tests of the rule, not empirical odds. -/
 theorem threeAnswers :
     let narrow : ℝ := posteriorW (comparison false)
