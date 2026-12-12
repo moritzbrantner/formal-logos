@@ -1,0 +1,15 @@
+{
+  "id": "eddb255b-e6a6-4387-925f-7a9660a6aef5",
+  "label": "A credential of an active reason has reasons but none prior to that instance",
+  "paraphrase": "For some subject an attributed consideration for belief has a certifying content that the subject believes with warrant. The subject has at least one attributed consideration for believing that content and none of these instances is earlier in the given order than the original instance.",
+  "lean_declaration": "TruthCore.Logic.CredentialPriority.CredentialWithoutPriorReason",
+  "definition_ids": [
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "15160f9d-a231-4a9f-834f-cc78a7523dc3",
+    "70ab36ea-a14c-413b-8f51-adfad1f01b3c",
+    "dcbd9590-2c87-5550-a69c-b4af6e272fa4"
+  ],
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ]
+}

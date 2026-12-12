@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Logic.CredentialPriority.controls",
   "comparator_config": "results/cb9fe0e9-6220-4058-9d4c-ed72ebcda28c/comparator.json",
   "status": "solution-present",
-  "description": "The first profile fails for any basis data since one warranted belief has no reason. The second has a single consideration and grants every content warrant. The credential itself certifies the reason for its own content. This supplies a formal example only."
+  "description": "The first profile fails for any basis data since one warranted belief has no support in the given attribution. The second has a single consideration and grants every content warrant. The certifying content itself certifies the support for belief in it. This supplies a formal example only."
 }

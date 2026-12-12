@@ -1,0 +1,18 @@
+{
+  "id": "7642a476-e605-4b62-9c18-ac71f0ca5476",
+  "label": "Locate the failure of priority on the same belief and warrant data (inference)",
+  "input_statement_ids": [
+    "6280fbf0-551a-46f5-8e0a-a65410c86a64",
+    "0e2bbd59-2b4c-438d-b792-0ca401eaf862",
+    "6b4e3331-01ca-484b-bda1-460ebff1df35",
+    "1b74e22c-3e2e-5328-b587-6dc2517f5e3f",
+    "ffb08b22-4304-472d-b9e7-a49d8d34fbd3",
+    "89607c0b-af1e-4dbd-ad30-a32bf0303261",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "output_statement_id": "eddb255b-e6a6-4387-925f-7a9660a6aef5",
+  "rule": "Apply well-founded induction to the denial of the witness and use double negation elimination",
+  "meaning": "The subject, content, belief and warrant data are shared. Denying the witness excludes every active instance by induction. At each step the certifying content has an attributed consideration by the two support conditions and presentation. Every earlier active instance is already excluded. Warranted acceptance supplies an active instance by b3ddb7c4 and presentation, giving a contradiction. The final passage to a witness uses e2d8d9a4 with excluded middle.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
