@@ -4,6 +4,7 @@
   "paraphrase": "On the bare plurality interpretation of 1a0e16f7 the two first movers have the same real determinations. Identity is stable on this domain. The conditional description inference holds for the domain.",
   "lean_declaration": "TruthCore.Causality.DeterminationIdentity.Plurality",
   "definition_ids": [
+    "a7904c82-eef8-58e4-ac7c-0bb93374cb43",
     "74dd6a88-d5fe-469f-bb74-5e4582bb6eff",
     "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
     "16cf8319-84c7-5e24-9d18-5942b99c2e67",
@@ -40,6 +41,7 @@
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"
   ],
   "disambiguation_ids": [
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7",
     "002f42cb-3015-5644-80b3-d408538394e6",
     "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
     "1795a62e-f78b-5f5b-94e7-9e7490824811",

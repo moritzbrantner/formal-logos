@@ -7,7 +7,7 @@
   ],
   "output_statement_id": "aede33f4-7c3e-4bd4-a0c9-87bee7576651",
   "rule": "Transport each determination in both directions",
-  "meaning": "Given the double negation of equality, each determination of one individual holds of the other under double negation. Stability gives the same real determinations in both directions. Use the individuation premise.",
+  "meaning": "Given the double negation of equality, each determination of one individual holds of the other under double negation. Stability gives the same real determinations in both directions. Apply identity of real indiscernibles.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }
