@@ -194,8 +194,9 @@ outside the registered results. Do not assign a worker merely to show
 that the source helped cause this recipient's skill and expect that to
 restore `0b0d4c5e`.
 
-Start from the [four-role rival](perfection-return.md) `b0e72763`.
-`PerfectionReturn.checks` supplies the old background, and
+Start from the [four-role rival](causal-perfection-transfer.md#shared-background-tests-and-surviving-rival)
+`b0e72763`. `PerfectionReturn.checks` (result `3fcbe642`, [statement
+`8b935c1d`](perfection-return.md)) supplies the old background, and
 `ProducerTransfer.namingScope` already gives the naming rule on that
 table for any predicate. The old positive table changes the skill
 ranking. Try a more favorable attribution **at the rival's ranking**.
