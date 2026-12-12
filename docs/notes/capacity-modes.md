@@ -172,3 +172,12 @@ the inputs, including the theological interpretations. It supplies
 no independent warrant for the scale or for applying these premises
 to reality. The contradictions apply to the stated formal theses,
 which a general naturalist or impersonal account need not adopt.
+
+`Example.contrast` checks the rival itself (`5b8f638c`) on the same
+causal table. With neither capacity at zero, every intellect belongs
+to a matter-form composite and zero is immaterial and enters nothing
+as a component. The source remains perfect on the inclusive reading.
+The name still has a referent and the full conclusion fails. With
+both capacities at zero, the restriction fails. This isolates what
+the productive comparison leaves undecided. The examples assign
+capacities directly and offer no theory of their realization.

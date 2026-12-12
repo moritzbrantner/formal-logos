@@ -183,5 +183,24 @@ theorem joint :
   · rintro _ _ ⟨y, hy⟩ _ _ _
     exact ⟨y, hy, trivial⟩
 
+/-- Compare the two assignments with both capacities absent or both
+present at zero. In the first assignment compare two admissible
+families. The material restriction itself holds in that assignment. -/
+theorem contrast : ActualRoot world () 0 ∧ IsPerfect act 0 ∧
+    IntellectOnlyInMaterialCompositesReading derived (capacity False) parts ∧
+    ¬ IntellectOnlyInMaterialCompositesReading derived (capacity True) parts ∧
+    GodExists (named False False).IsGod ∧
+    ¬ NecessaryClassicalGodRootAt (named False False) world () p act potency above prior parts
+      derived derived extra eternal (capacity False) (capacity False) ∧
+    includeBoth False False freely ∧ ¬ visible False False freely ∧
+    visible False False restricted ∧ ¬ includeBoth False False restricted := by
+  obtain ⟨negName, neg⟩ := application False False
+  obtain ⟨root, full, _, _, varies, both⟩ := tests
+  obtain ⟨_, _, feasible, see⟩ := varies False False
+  exact ⟨root, full, ⟨fun _ h => h.elim id False.elim,
+    0, fun h => h rfl, fun _ h => h⟩,
+    joint.2.2.2.2.2, negName, fun h => (neg.mp h).1,
+    feasible, fun h => (see.mp h).1, both⟩
+
 end Example
 end TruthCore.Results.Causality.CapacityModes
