@@ -1,0 +1,10 @@
+{
+  "id": "fbcc84bd-0c39-4f34-8508-8dce90c8f502",
+  "label": "Compare two interpretations of the detector and initial bearer (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "b0503268-1a2c-410e-a4fc-029530b39970",
+  "rule": "Retain the detector evidence and token assignment and vary presence at the third world.",
+  "meaning": "This control distinguishes admission of a fact as an explanation, evidence for the bearer and a token for the detector. It keeps the terminal condition distinct from contingency without explanation. Neither interpretation supplies a token for the initial bearer. Only in the contingent interpretation does this violate local token coverage. Application outside this interpretation remains open.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

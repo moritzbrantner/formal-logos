@@ -1,0 +1,13 @@
+{
+  "id": "2c95ab60-8603-4fdf-81a9-618decb036bc",
+  "label": "When profile gains give an investigator a reason for belief",
+  "paraphrase": "For any finite partial order of profiles and any nonempty family of ranking maps into one preorder satisfying Survey, a strict gain between available profiles gives a comparative consideration for believing the better account and a thin `Frame.Reason` to believe its content. The reverse comparison supplies no such consideration. Equal profiles give no comparative consideration from this test.",
+  "lean_declaration": "TruthCore.Logic.FoundationPreference.Licensed",
+  "definition_ids": [
+    "6f51a154-a15e-44a1-88aa-ea19890fe219",
+    "191a97d5-7d18-4a8c-b624-6cd386d3ecf9",
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "4ec6dd89-d6a0-4464-876f-2c659ab2860f"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "c313ffc2-e791-4ec4-a7cd-6012cf865eb6",
+  "label": "Test the dependence of the original ranking on a restriction to contingents",
+  "subject_kind": "result",
+  "subject_id": "0d5bd704-e229-45fa-92b5-260c2d000a6a",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+  "note": "Test the dependence of the original ranking on a restriction to contingents."
+}

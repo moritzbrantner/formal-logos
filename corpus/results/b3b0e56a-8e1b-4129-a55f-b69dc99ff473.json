@@ -1,0 +1,12 @@
+{
+  "id": "b3b0e56a-8e1b-4129-a55f-b69dc99ff473",
+  "label": "Extract a thin belief witness from the original application",
+  "argument_id": "31dd23b2-07b0-4f68-9613-ce0a7b5ac798",
+  "challenge_module": "TruthCore.Results.Logic.FoundationPreference.Challenge",
+  "solution_module": "TruthCore.Results.Logic.FoundationPreference.Solution",
+  "theorem": "TruthCore.Results.Logic.FoundationPreference.originalWitness",
+  "comparator_config": "results/b3b0e56a-8e1b-4129-a55f-b69dc99ff473/comparator.json",
+  "status": "solution-present",
+  "description": "Transcription. With the three options available under the specified survey, the ordinary comparison gives a thin attribution for the content of `np`. The same comparison supplies one for `ni`. The witness adds no independent support for the criterion or the example.",
+  "transcription": "instantiation"
+}

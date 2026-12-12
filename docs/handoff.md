@@ -31,6 +31,33 @@ leave the constitutive role undecided. The ban on self-support still
 needs consistency and strict contribution. Next, test whether another
 route supplying the same exercise masks an actual borrowing path.
 
+### Preference for a necessary foundation
+
+[Comparison #2453](https://github.com/moritzbrantner/formal-logos/pull/2453) · [Independent review](reviews/pr-2453.md)
+
+Under the [contrastive standard](notes/foundation-preference.md)
+`cea9f80e` and `cd3e56a1` connect a strict explanatory advantage
+to a defeasible reason to prefer belief in the better account.
+Require comparable meanings, an available pair and at least one admitted ranking. Every admitted
+ranking must respect each elementary improvement in warranted
+coverage, unresolved questions and unsupported posits. Count the
+comparison as favoring belief when no admitted ranking leaves the
+rival maximal in that pair. The relevance of this rule to belief
+and the ordinary analysis and presentation of reasons are explicit
+commitments.
+
+In the existence comparison `34ae8b91`, the initial bearer explains
+the detector on both accounts. Holding support equal and asking for
+further explanations of contingent posits favors the necessary
+foundation. The detector itself cannot justify equal support for the
+two modal claims. Under their respective stopping rules the accounts
+can tie. The sensitivity test `8fca5db0` shows why a cost for the
+necessity claim matters. I see a reason to ask why a contingent
+bearer exists, while claiming necessity merely to remove the question
+provides no evidence. I would withhold an overall preference on the
+detector evidence alone. Independent evidence bearing on that very
+individual's possible absence could change the decision.
+
 ## Coherence and tooling
 
 - Merged since 2026-12-09: the lexicon gate on changed prose (#2417), no new debt and the scout's rule (#2425), committed reviews and `truth reviews` (#2429), the definitional-refutations audit (#2418, #2427), rivals in the corpus's own senses (#2430).
