@@ -165,6 +165,7 @@ public import TruthCore.Causality.FullnessCandidates
 public import TruthCore.Causality.FunctionHistory
 public import TruthCore.Causality.FunctionHistoryControls
 public import TruthCore.Causality.GivenPower
+public import TruthCore.Causality.GiverAccess
 public import TruthCore.Causality.GiverIndexedApplication
 public import TruthCore.Causality.GiverPerfectionControls
 public import TruthCore.Causality.GivingChoice
@@ -345,6 +346,7 @@ public import TruthCore.Causality.RootPositiveIntellectWill
 public import TruthCore.Causality.RootPositiveIntellectWillControl
 public import TruthCore.Causality.RootPurity
 public import TruthCore.Causality.RootRange
+public import TruthCore.Causality.RootReplacement
 public import TruthCore.Causality.RootSupplyInterface
 public import TruthCore.Causality.RootWiring
 public import TruthCore.Causality.RootWithoutLimitingPrinciple
@@ -380,6 +382,7 @@ public import TruthCore.Causality.SourceWitness
 public import TruthCore.Causality.SpineRivalsAttributes
 public import TruthCore.Causality.SpineRivalsRootEsse
 public import TruthCore.Causality.SpineRivalsStageOne
+public import TruthCore.Causality.StableExercise
 public import TruthCore.Causality.StrictEsseScale
 public import TruthCore.Causality.StrictGroundInfiniteCauseSeries
 public import TruthCore.Causality.StrictGroundRepresentation
@@ -406,6 +409,7 @@ public import TruthCore.Causality.SurveyCapabilityProfiles
 public import TruthCore.Causality.SurveyExternalCause
 public import TruthCore.Causality.SurveyProductiveSource
 public import TruthCore.Causality.SurveySourceEndpointControls
+public import TruthCore.Causality.SustainedAttention
 public import TruthCore.Causality.SustainingCausation
 public import TruthCore.Causality.SustainingDependence
 public import TruthCore.Causality.TeleologyFirstMover

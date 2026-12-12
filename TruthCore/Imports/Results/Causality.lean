@@ -233,6 +233,8 @@ public import TruthCore.Results.Causality.FunctionHistory.ControlProofs
 public import TruthCore.Results.Causality.FunctionHistory.Solution
 public import TruthCore.Results.Causality.GivenPower.Applications
 public import TruthCore.Results.Causality.GivenPower.Solution
+public import TruthCore.Results.Causality.GiverAccess.Applications
+public import TruthCore.Results.Causality.GiverAccess.Solution
 public import TruthCore.Results.Causality.GiverIndexedApplication.Solution
 public import TruthCore.Results.Causality.GivingChoice.Solution
 public import TruthCore.Results.Causality.GivingChoiceNar.Solution
@@ -457,6 +459,8 @@ public import TruthCore.Results.Causality.RootPositiveIntellectWillControl.Solut
 public import TruthCore.Results.Causality.RootPurity.Solution
 public import TruthCore.Results.Causality.RootRange.Applications
 public import TruthCore.Results.Causality.RootRange.Solution
+public import TruthCore.Results.Causality.RootReplacement.Applications
+public import TruthCore.Results.Causality.RootReplacement.Solution
 public import TruthCore.Results.Causality.RootSupplyInterface.Solution
 public import TruthCore.Results.Causality.RootWiring.Solution
 public import TruthCore.Results.Causality.RootWithoutLimitingPrinciple.Solution
@@ -502,6 +506,8 @@ public import TruthCore.Results.Causality.SourceWitness.Solution
 public import TruthCore.Results.Causality.SpineRivalsAttributes.Solution
 public import TruthCore.Results.Causality.SpineRivalsRootEsse.Solution
 public import TruthCore.Results.Causality.SpineRivalsStageOne.Solution
+public import TruthCore.Results.Causality.StableExercise.Applications
+public import TruthCore.Results.Causality.StableExercise.Solution
 public import TruthCore.Results.Causality.StrictEsseScale.Solution
 public import TruthCore.Results.Causality.StrictGroundInfiniteCauseSeries.Solution
 public import TruthCore.Results.Causality.StrictGroundRepresentation.Solution
@@ -526,6 +532,8 @@ public import TruthCore.Results.Causality.SupplierPanelLikelihood.Solution
 public import TruthCore.Results.Causality.SurveyCapabilityProfiles.Solution
 public import TruthCore.Results.Causality.SurveyProductiveSource.Solution
 public import TruthCore.Results.Causality.SurveySourceEndpointControls.Solution
+public import TruthCore.Results.Causality.SustainedAttention.Applications
+public import TruthCore.Results.Causality.SustainedAttention.Solution
 public import TruthCore.Results.Causality.SustainingCausation.Solution
 public import TruthCore.Results.Causality.SustainingDependence.Solution
 public import TruthCore.Results.Causality.TeleologyFirstMover.Solution
