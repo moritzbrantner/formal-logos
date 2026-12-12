@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.ComponentDependence.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ComponentDependence.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.ComponentDependence.repair"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

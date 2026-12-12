@@ -83,6 +83,7 @@ public import TruthCore.Results.Causality.ComparativePerfectionScale.Solution
 public import TruthCore.Results.Causality.CompleteCauseContributorCover.Solution
 public import TruthCore.Results.Causality.CompleteCauseSourceUniqueness.Solution
 public import TruthCore.Results.Causality.CompleteCauseUnderivedSource.Solution
+public import TruthCore.Results.Causality.ComponentDependence.Solution
 public import TruthCore.Results.Causality.ComponentFirstness.Solution
 public import TruthCore.Results.Causality.ComposerTemporalDefinitions.Boundaries.Bound.Solution
 public import TruthCore.Results.Causality.ComposerTemporalDefinitions.Boundaries.Solution

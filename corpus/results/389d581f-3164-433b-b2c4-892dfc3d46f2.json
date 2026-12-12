@@ -1,0 +1,11 @@
+{
+  "id": "389d581f-3164-433b-b2c4-892dfc3d46f2",
+  "label": "Dependence of actual components from potency or participation",
+  "argument_id": "5cf40395-fe06-4c57-983a-03a354632ec5",
+  "challenge_module": "TruthCore.Results.Causality.ComponentDependence.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ComponentDependence.Solution",
+  "theorem": "TruthCore.Results.Causality.ComponentDependence.components",
+  "comparator_config": "results/389d581f-3164-433b-b2c4-892dfc3d46f2/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/component-dependence.md."
+}

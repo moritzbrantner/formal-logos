@@ -1,0 +1,89 @@
+{
+  "id": "5cfae543-2b48-4e22-b0e4-9bed38017a23",
+  "label": "GOD_4 exists from the actual root and dependence of actual components",
+  "premise_statement_ids": [
+    "56f68b40-9737-59a0-8cac-5610980a1547",
+    "5c898d24-d1f7-5087-b09e-3287a723e787",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae",
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+    "e4e6b0cd-f61a-5605-a302-573c67cf063a",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "cb140912-a6dc-4e7a-a21c-be1d5a6e5804",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+  ],
+  "conclusion_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "inference_ids": [
+    "a5b45927-203f-44e4-ba2b-48065a2709ba"
+  ],
+  "meaning": "Variant of 3367bf93. The actual root is the unique maximum in being. A distinct CAUSE_2 of its being would ground it. Dependence therefore excludes its entry into composition. Use the same perfection transfer and full naming premise. No necessity is inferred.",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "f825624c-78af-5df8-ba76-c9ef691eb9af",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "008cb21a-256c-5a90-822c-acd4591d699a",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "9969dfc2-1f2e-50be-b5e6-1f9cd402c7a6",
+    "d8e2ed12-8089-5202-ae51-e807cf611c76",
+    "fc6f0e12-470f-5717-8c5b-ece7a450fe59",
+    "486bb45e-c4a2-5ba5-8b12-498a24eb1678",
+    "18945900-2de0-5040-bdab-26268f257684",
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "365e2a20-269f-5f0b-ac67-913e8ff5662a",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "ad844320-77ce-5786-96d7-4b02f874269d",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "16cf8319-84c7-5e24-9d18-5942b99c2e67",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "53b02c11-a28b-57c2-8d2e-7e013893db7e",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "c19faf56-0908-5e6e-8c39-ccba40dce5d1",
+    "c2c8b139-fb8a-5ce2-8add-ec55a60d8b0b",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "a8172538-204c-45f5-9ee0-9e9d7b437660",
+    "d634b5ce-4e32-4e9e-8add-464fd0d07fea",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1",
+    "d16b94fa-886f-54f3-85a3-7fc0c43d2b58",
+    "4b02d34a-9226-5009-9ac2-3b52f4222b21",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "9403807f-f7d4-5ce8-a8ba-ca53ed932959",
+    "4822a4f5-a93b-52dc-855a-00b7d57928d5",
+    "205a39c3-915d-5fe4-8076-a9ff91329e08",
+    "42948082-5c8f-5dfb-b762-5feb8e6a6fb4",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "b9adce48-6b86-5f58-b2ea-b25f51c70cbd",
+    "1795a62e-f78b-5f5b-94e7-9e7490824811",
+    "002f42cb-3015-5644-80b3-d408538394e6",
+    "be54be36-3ce8-53f9-8168-50d1114e6c76",
+    "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
+    "92df85d7-aae7-57ac-b84e-3780ade842f1",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ],
+  "strong_version_needed": {
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3": "The premise is applied to a cause whose actual concreteness is not otherwise available: a maximum in esse (maximumEqualsRoot, actualRootMaximum), the uniting or external cause of a supposed composite or distinct-esse root, or an arbitrary given cause or prior. The proof relies on the premise's output that this cause is concrete and exists at w (ActualConcreteGround c x), either to contradict rootness or as part of the conclusion. The weak version ActualEsseCauseIsActualGround (b17a8954) assumes ActualConcrete c and yields only grounds w c x.",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The proof applies excluded middle to propositions outside LocalLogic's scope, e.g. `∃ y, (fun x y x_1 => MoreIn esse y x_1) () y x` (in actualFork); `∃ source, (TruthCore.Causality.ConcreteExistentialSupply.graph m w).Source source` (in actualRootExists). LocalLogic (ca432e24) decides only whether an actual bearer is identical with a GOD_4 candidate, and gives double-negation elimination for that candidate's esse–essence identity."
+  },
+  "sense_bridges": [
+    {
+      "term": "GOD",
+      "from": "295c9096-50b8-4ccd-960e-f833730a0774",
+      "to": "52c2ebac-0a71-4dd4-8a21-804c1dd0847a",
+      "statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+    }
+  ]
+}

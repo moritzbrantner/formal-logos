@@ -1,0 +1,21 @@
+{
+  "id": "cb140912-a6dc-4e7a-a21c-be1d5a6e5804",
+  "label": "Each component actual in being has a distinct CAUSE_2 of its being",
+  "paraphrase": "Open analyst premise. For any component of any whole, if the component is in act in being then some numerically distinct individual causes its being. No actuality test on the whole and no ordering of individuals is assumed.",
+  "lean_declaration": "TruthCore.Causality.ComponentDependence.DependentComponents",
+  "definition_ids": [
+    "d634b5ce-4e32-4e9e-8add-464fd0d07fea",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "fc6f0e12-470f-5717-8c5b-ece7a450fe59",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ]
+}
