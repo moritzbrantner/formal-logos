@@ -1,0 +1,14 @@
+{
+  "id": "8b7a7509-586a-4106-8d74-d01d3ba1519f",
+  "label": "Compatibility with a power for one fixed outcome",
+  "term": "compatibility with initiator presence",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.DetectorReturn.Fits",
+  "definition": "One assignment of PowerFor meets both conditions at every world in the selected domain. When the outcome is absent but accessible, some individual present here has PowerFor for the outcome. Every such holder here exists in some accessible world with that outcome.",
+  "definition_ids": [
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "note": "Analyst test. A common occupant allows a formal assignment via possibilityPower. It does not show that the occupant can produce the outcome. See docs/notes/detector-return.md."
+}

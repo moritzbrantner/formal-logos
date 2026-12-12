@@ -1,0 +1,114 @@
+# Analyst diagnostics for #143 and #2315. Attribution deferred.
+[batch]
+vocab = "TruthCore.Logic.DetectorReturn"
+results = "TruthCore.Results.Logic.DetectorReturn"
+
+[[statement]]
+id = "b20d6e99-be59-4704-9f41-53aa4a7327da"
+label = "Exactly when an assignment of PowerFor can accommodate a fixed outcome"
+lean = "Criterion"
+definitions = ["8b7a7509-586a-4106-8d74-d01d3ba1519f", "bf7eddca-8291-4744-8470-379babcd7781", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+paraphrase = "For any frame, selected domain of worlds and fixed outcome, an assignment of PowerFor meeting both conditions exists exactly when every selected world where the outcome is absent but accessible shares an individual with some accessible world where it obtains."
+
+[[argument]]
+id = "c40b0275-3c05-49e1-8c00-d2984a0bfdbe"
+label = "Eliminate the power assignment by testing for a shared individual"
+theorem = "criterion"
+premises = []
+conclusion = "b20d6e99-be59-4704-9f41-53aa4a7327da"
+rule = "Follow a holder to a world with the outcome. Conversely assign possibilityPower."
+meaning = "The holder must exist in an accessible world with the outcome. The converse uses only co-occurrence and gives no evidence that the holder can produce the outcome."
+description = "Analyst diagnostic. Attribution deferred. See docs/notes/detector-return.md."
+axioms = []
+
+[[relation]]
+id = "11575fb3-1c47-49cf-a27c-ea8f5e84a4f4"
+label = "Test what a power requirement could add to the matched support comparison"
+subject_kind = "argument"
+subject_id = "c40b0275-3c05-49e1-8c00-d2984a0bfdbe"
+predicate = "tests"
+object_kind = "statement"
+object_id = "39a625e4-7838-485f-880d-1d7b4e93443f"
+note = "Test what a power requirement could add to the matched support comparison."
+
+[[statement]]
+id = "26b62e87-9c25-4fb4-9b63-40dbfbe75c48"
+label = "Power for this detector and persistence of the same bearer"
+lean = "Tests"
+definitions = ["8b7a7509-586a-4106-8d74-d01d3ba1519f", "bf7eddca-8291-4744-8470-379babcd7781", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "e7302a28-f9fc-4961-811f-bf58bd86c28d", "d513fb8a-64ee-5d49-ae56-4d695f93ca71", "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae", "97f37f5c-7f82-5077-9bb9-6cfc8673631d"]
+paraphrase = "In the matched pair, persistence agrees with the account index and with local token coverage. The persistence account always admits an assignment of PowerFor for the detector. The alternative admits one exactly when the test excludes the empty roster. In the expanded model every detector world contains the original bearer. The bearer is absent at the third world. An assignment of PowerFor for the detector is compatible everywhere, while an assignment for the first world itself fails."
+
+[[argument]]
+id = "9b5f7909-7d35-40a8-b0ec-6b38db377dba"
+label = "Compare powers for the detector and for the first world"
+theorem = "tests"
+premises = []
+conclusion = "26b62e87-9c25-4fb4-9b63-40dbfbe75c48"
+rule = "Apply the shared individual test and the original token comparison."
+meaning = "The empty roster contains no holder. Adding a third individual at the third world and a fourth world containing all three permits overlap with a detector world but none with the first world. The expansion tests only which individuals exist together."
+description = "Analyst diagnostic. Attribution deferred. See docs/notes/detector-return.md."
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+
+[[relation]]
+id = "cf3592db-1f03-477d-9b9c-b9908a94a6c9"
+label = "Test the local token verdict by varying the scope of the power condition"
+subject_kind = "argument"
+subject_id = "9b5f7909-7d35-40a8-b0ec-6b38db377dba"
+predicate = "tests"
+object_kind = "statement"
+object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+note = "Test the local token verdict by varying the scope of the power condition."
+
+[[statement]]
+id = "63ee0795-8871-4b48-971d-3cf622db482b"
+label = "Belief or suspension about persistence and local token coverage"
+lean = "Decisions"
+definitions = ["8b7a7509-586a-4106-8d74-d01d3ba1519f", "bf7eddca-8291-4744-8470-379babcd7781", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "e7302a28-f9fc-4961-811f-bf58bd86c28d", "d513fb8a-64ee-5d49-ae56-4d695f93ca71", "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "e1073f27-16ca-4976-9e2c-115fed953b19", "eb1125b6-816b-4e58-bc27-e810399be48d", "191a97d5-7d18-4a8c-b624-6cd386d3ecf9", "d13c0241-320a-5d56-8927-341e46063e05"]
+paraphrase = "Either account can be actual in a model of the earlier comparative consideration for persistence. For every common roster rule, including the empty roster makes affirmation strictly best by maximum loss and the subject believes persistence and local token coverage. Excluding that roster makes giving no answer strictly best and the subject believes neither answer to either question. When the subject believes persistence, it holds at the actual account exactly when that account survives."
+
+[[argument]]
+id = "930db51a-a833-45d7-b7e4-9d4fcae65942"
+label = "Check the belief of a subject retaining the compatible accounts"
+theorem = "decisions"
+premises = []
+conclusion = "63ee0795-8871-4b48-971d-3cf622db482b"
+rule = "Compare the maximum losses of all three responses on the surviving accounts."
+meaning = "The subject admits exactly the compatible accounts as belief alternatives. In the fixed pair the persistence account always survives. When both survive, each categorical answer is wrong on one of them. A favorable consideration can remain when the subject believes neither answer."
+description = "Analyst diagnostic. Attribution deferred. See docs/notes/detector-return.md."
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+
+[[relation]]
+id = "7a7b42ac-2a4e-455f-8e4e-ec38d4a9a8a4"
+label = "Test whether the favorable consideration alone settles belief in persistence"
+subject_kind = "argument"
+subject_id = "930db51a-a833-45d7-b7e4-9d4fcae65942"
+predicate = "tests"
+object_kind = "statement"
+object_id = "39a625e4-7838-485f-880d-1d7b4e93443f"
+note = "Test whether the favorable consideration alone settles belief in persistence."
+
+
+[[statement]]
+id = "A common assignment for all outcomes preserved under additions to the roster"
+lean = "Extensions"
+definitions = ["8b7a7509-586a-4106-8d74-d01d3ba1519f", "bf7eddca-8291-4744-8470-379babcd7781", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+paraphrase = "One assignment of PowerFor works everywhere for all roster conditions preserved by adding individuals exactly when each roster accessible from any world and adding anyone new has an extension accessible from that same world with an individual from it. The extension can be the roster itself. The expanded example admits such an assignment but fails the test for the detector without the third individual."
+
+[[argument]]
+id = "Test all roster conditions preserved by adding individuals"
+theorem = "extensions"
+premises = []
+conclusion = "A common assignment for all outcomes preserved under additions to the roster"
+rule = "Test inclusion of each accessible roster and then use the same assignment for all such outcomes."
+meaning = "An extension must include every member of the accessible roster and someone from the starting world. The fourth world meets this demand. It cannot witness the detector without the additional individual."
+description = "Analyst diagnostic. Attribution deferred. See docs/notes/detector-return.md."
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+
+[[relation]]
+id = "Test whether more positive conditions on the roster can support persistence"
+subject_kind = "argument"
+subject_id = "Test all roster conditions preserved by adding individuals"
+predicate = "tests"
+object_kind = "statement"
+object_id = "39a625e4-7838-485f-880d-1d7b4e93443f"
+note = "Test the warrant for identifying a unique holder in the detector comparison."

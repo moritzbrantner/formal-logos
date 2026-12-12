@@ -1,0 +1,25 @@
+{
+  "id": "930db51a-a833-45d7-b7e4-9d4fcae65942",
+  "label": "Check the belief of a subject retaining the compatible accounts",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "63ee0795-8871-4b48-971d-3cf622db482b",
+  "inference_ids": [
+    "1cbb6c2c-d219-42a7-81cb-ae2091991b1e"
+  ],
+  "meaning": "The subject admits exactly the compatible accounts as belief alternatives. In the fixed pair the persistence account always survives. When both survive, each categorical answer is wrong on one of them. A favorable consideration can remain when the subject believes neither answer.",
+  "definition_ids": [
+    "191a97d5-7d18-4a8c-b624-6cd386d3ecf9",
+    "8b7a7509-586a-4106-8d74-d01d3ba1519f",
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
+    "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "e1073f27-16ca-4976-9e2c-115fed953b19",
+    "e7302a28-f9fc-4961-811f-bf58bd86c28d",
+    "eb1125b6-816b-4e58-bc27-e810399be48d",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

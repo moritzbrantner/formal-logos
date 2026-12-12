@@ -1,0 +1,10 @@
+{
+  "id": "fbfc3b5c-6818-4bb8-b488-5ab04f4d32ae",
+  "label": "Eliminate the power assignment by testing for a shared individual (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "b20d6e99-be59-4704-9f41-53aa4a7327da",
+  "rule": "Follow a holder to a world with the outcome. Conversely assign possibilityPower.",
+  "meaning": "The holder must exist in an accessible world with the outcome. The converse uses only co-occurrence and gives no evidence that the holder can produce the outcome.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

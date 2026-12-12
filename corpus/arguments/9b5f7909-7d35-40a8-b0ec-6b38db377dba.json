@@ -1,0 +1,21 @@
+{
+  "id": "9b5f7909-7d35-40a8-b0ec-6b38db377dba",
+  "label": "Compare powers for the detector and for the first world",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "26b62e87-9c25-4fb4-9b63-40dbfbe75c48",
+  "inference_ids": [
+    "581e19f5-fa1a-4a1f-b8ec-173b647e8719"
+  ],
+  "meaning": "The empty roster contains no holder. Adding a third individual at the third world and a fourth world containing all three permits overlap with a detector world but none with the first world. The expansion tests only which individuals exist together.",
+  "definition_ids": [
+    "8b7a7509-586a-4106-8d74-d01d3ba1519f",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae",
+    "d513fb8a-64ee-5d49-ae56-4d695f93ca71",
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "e7302a28-f9fc-4961-811f-bf58bd86c28d",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}
