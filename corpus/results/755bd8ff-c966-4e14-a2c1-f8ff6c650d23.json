@@ -1,0 +1,11 @@
+{
+  "id": "755bd8ff-c966-4e14-a2c1-f8ff6c650d23",
+  "label": "Test the belief comparison with and without access to the bearer",
+  "argument_id": "4107fac9-7cd7-4f28-b7af-3f1048e967ba",
+  "challenge_module": "TruthCore.Results.Causality.RootAccess.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootAccess.Solution",
+  "theorem": "TruthCore.Results.Causality.RootAccess.control",
+  "comparator_config": "results/755bd8ff-c966-4e14-a2c1-f8ff6c650d23/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

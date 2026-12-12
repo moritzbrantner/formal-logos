@@ -1,0 +1,23 @@
+{
+  "id": "6c2df823-be2b-405a-af76-1476eb09a44e",
+  "label": "Compare assent with suspension when the existence claim holds",
+  "premise_statement_ids": [
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+  ],
+  "conclusion_statement_id": "ab5182f4-53fd-43a3-97cc-ab0fdf679bc8",
+  "inference_ids": [
+    "98718282-1a43-47d7-86f4-5d8f76856154"
+  ],
+  "meaning": "A witness supplies the correct affirmative answer. It adds a correct answer to the avoidance of error that withholding also achieves.",
+  "definition_ids": [
+    "3fb54561-9ed3-4b67-ade8-eedd644f25f5",
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08"
+  ],
+  "strong_version_needed": {
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129": "The strict comparison with suspension requires the affirmative content. The general upgrade from double negation over the two candidate family implies excluded middle."
+  }
+}

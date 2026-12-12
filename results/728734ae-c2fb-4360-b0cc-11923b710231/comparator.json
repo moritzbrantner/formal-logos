@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.RootAccuracy.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootAccuracy.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.RootAccuracy.affirmative"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

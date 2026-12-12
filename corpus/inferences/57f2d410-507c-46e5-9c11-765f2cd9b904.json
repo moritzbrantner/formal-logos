@@ -1,0 +1,13 @@
+{
+  "id": "57f2d410-507c-46e5-9c11-765f2cd9b904",
+  "label": "The full description has a witness so the GOD_4 naming premise has a bearer (inference)",
+  "input_statement_ids": [
+    "0b0d4c5e-0a9e-5eab-9f7d-6f2d5c3cc82f",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+  ],
+  "output_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "rule": "Apply the full naming premise to the witness",
+  "meaning": "Use all five properties of the same individual in 0b0d4c5e to apply 1ec205ed. No premise about reference in a practice is used.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

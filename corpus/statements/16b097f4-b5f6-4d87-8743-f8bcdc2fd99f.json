@@ -1,0 +1,10 @@
+{
+  "id": "16b097f4-b5f6-4d87-8743-f8bcdc2fd99f",
+  "label": "Each attribution of a real determination is stable under double negation",
+  "paraphrase": "Open analyst premise. For each individual and real determination, double negation of the attribution implies the attribution.",
+  "lean_declaration": "TruthCore.Causality.DeterminationIdentity.StableFacts",
+  "definition_ids": [
+    "74dd6a88-d5fe-469f-bb74-5e4582bb6eff",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845"
+  ]
+}

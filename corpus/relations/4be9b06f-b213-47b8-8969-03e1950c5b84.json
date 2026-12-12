@@ -1,0 +1,10 @@
+{
+  "id": "4be9b06f-b213-47b8-8969-03e1950c5b84",
+  "label": "Test the step from permission to an affirmative answer",
+  "subject_kind": "argument",
+  "subject_id": "7e47d989-1d92-4571-946d-2665f72e1573",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "note": "Comparison on GOD_4 under stated criteria. This result gives no new ground for its inputs."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "4991364a-c832-4dec-93ae-0a4372db0942",
+  "label": "The populated roster route with stable identity rules out denial of GOD_4 existence",
+  "argument_id": "fb9f84ed-412b-44c7-ab17-e24c8edd8bc2",
+  "challenge_module": "TruthCore.Results.Causality.RootJudgment.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootJudgment.Solution",
+  "theorem": "TruthCore.Results.Causality.RootJudgment.irrefutable",
+  "comparator_config": "results/4991364a-c832-4dec-93ae-0a4372db0942/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

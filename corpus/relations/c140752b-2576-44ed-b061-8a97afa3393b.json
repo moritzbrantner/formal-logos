@@ -1,0 +1,10 @@
+{
+  "id": "c140752b-2576-44ed-b061-8a97afa3393b",
+  "label": "Test stable identity against the uniform inference",
+  "subject_kind": "argument",
+  "subject_id": "bd8a4ad7-ea05-45ed-a2f7-a21e5386245c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "aede33f4-7c3e-4bd4-a0c9-87bee7576651",
+  "note": "On each fixed domain the description inference for all one world and one respect interpretations with the seven other premises holds exactly when identity is stable. Test with actuality defined by double negation of equality."
+}

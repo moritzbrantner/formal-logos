@@ -163,6 +163,7 @@ public import TruthCore.Results.Causality.DependenceStrictGroundMap.Solution
 public import TruthCore.Results.Causality.DependenceStrictGroundMapStrength.Solution
 public import TruthCore.Results.Causality.DependenceToActOfBeing.Solution
 public import TruthCore.Results.Causality.DerivativeJointPower.Solution
+public import TruthCore.Results.Causality.DeterminationIdentity.Solution
 public import TruthCore.Results.Causality.DirectEsseGenusOmissionControl.Solution
 public import TruthCore.Results.Causality.DirectEsseRootGodExistence.ExistenceOnly.Solution
 public import TruthCore.Results.Causality.DirectEsseRootGodExistence.Solution
@@ -453,6 +454,9 @@ public import TruthCore.Results.Causality.RestatedPremises.Solution
 public import TruthCore.Results.Causality.RetainedGround.Applications
 public import TruthCore.Results.Causality.RetainedGround.Solution
 public import TruthCore.Results.Causality.RivalRefutationsRound2.Solution
+public import TruthCore.Results.Causality.RootAccess.Applications
+public import TruthCore.Results.Causality.RootAccess.Solution
+public import TruthCore.Results.Causality.RootAccuracy.Solution
 public import TruthCore.Results.Causality.RootClosure.Solution
 public import TruthCore.Results.Causality.RootCoexistence.Applications
 public import TruthCore.Results.Causality.RootCoexistence.Solution
@@ -468,6 +472,7 @@ public import TruthCore.Results.Causality.RootIntellectWillPureAct.Solution
 public import TruthCore.Results.Causality.RootIntellectWillPureActPlurality.Solution
 public import TruthCore.Results.Causality.RootIntellectWillReduced.Solution
 public import TruthCore.Results.Causality.RootIntellectWillStrictPureAct.Solution
+public import TruthCore.Results.Causality.RootJudgment.Solution
 public import TruthCore.Results.Causality.RootMultiplication.Solution
 public import TruthCore.Results.Causality.RootNonlimitationFromCompositionKinds.Solution
 public import TruthCore.Results.Causality.RootPanel.Solution
@@ -482,6 +487,7 @@ public import TruthCore.Results.Causality.RootReplacement.Applications
 public import TruthCore.Results.Causality.RootReplacement.Solution
 public import TruthCore.Results.Causality.RootRequirements.Applications
 public import TruthCore.Results.Causality.RootRequirements.Solution
+public import TruthCore.Results.Causality.RootStage.Solution
 public import TruthCore.Results.Causality.RootSupplyInterface.Solution
 public import TruthCore.Results.Causality.RootWiring.Solution
 public import TruthCore.Results.Causality.RootWithoutLimitingPrinciple.Solution

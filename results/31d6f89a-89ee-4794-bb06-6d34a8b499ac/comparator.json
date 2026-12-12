@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.RootJudgment.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootJudgment.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.RootJudgment.positive"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

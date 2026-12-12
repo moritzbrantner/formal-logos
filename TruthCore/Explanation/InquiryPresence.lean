@@ -5,7 +5,7 @@ public import TruthCore.Explanation.ContributionDescent
 public import TruthCore.Causality.GroundedOccupantRegress
 public import TruthCore.Logic.InquiryPresuppositions
 public import TruthCore.Logic.CogitoEsse
-public import TruthCore.Logic.ParetoDominance
+public import TruthCore.Explanation.InquiryAccuracy
 
 /-! Analyst comparison for #143. An assessment of the evidence can itself
 contain many accessible worlds. See docs/notes/inquiry-presence.md. -/
@@ -31,22 +31,6 @@ open TruthCore.Logic.CogitoConcrete (InhabitedConcreteAt)
 open TruthCore.Logic.CogitoEsse (profile)
 open TruthCore.Logic.CogitoSubject (ThoughtOccurs)
 open TruthCore.Logic.ParetoDominance (CertifiedDominated)
-
-/-- Two aims on one question. At false, avoid error. At true, give a
-correct answer. Suspension satisfies just the first aim. For a definite
-answer the aims coincide, with ordinary classical truth conditions. -/
-def accuracy (p : Prop) : Option Bool → Bool → Prop
-  | none => fun i => i = false
-  | some true => fun _ => p
-  | some false => fun _ => ¬ p
-
-/-- All three answers are available. Reject an answer if some fixed
-alternative strictly dominates it at every assessment left live. -/
-def Permitted {S : Type} (live : Set S) (p : S → Prop) (a : Option Bool) : Prop :=
-  ¬ CertifiedDominated live (fun s => accuracy (p s)) Set.univ a
-
-def AssentRequired {S : Type} (live : Set S) (p : S → Prop) : Prop :=
-  ∀ a, Permitted live p a ↔ a = some true
 
 /-- Restrict alternatives to those with a performance. A mere report can
 leave both truth values open. The ontic and modal steps have separate inputs. -/

@@ -1,0 +1,10 @@
+{
+  "id": "513450c0-92e2-47cd-9bce-35ce2c0cd56f",
+  "label": "Test the cost of denial",
+  "subject_kind": "argument",
+  "subject_id": "47d7af60-a323-4639-a385-6f3bad2f2dbf",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "note": "Comparison on GOD_4 under stated criteria. This result gives no new ground for its inputs."
+}

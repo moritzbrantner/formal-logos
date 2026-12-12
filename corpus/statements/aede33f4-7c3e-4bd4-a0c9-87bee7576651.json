@@ -1,0 +1,9 @@
+{
+  "id": "aede33f4-7c3e-4bd4-a0c9-87bee7576651",
+  "label": "Identity follows from the negation of difference in this domain",
+  "paraphrase": "Open analyst premise. For each pair of candidates the double negation of their equality implies their equality.",
+  "lean_declaration": "TruthCore.Causality.RootJudgment.StableIdentity",
+  "definition_ids": [
+    "5b414b22-7114-4bda-a66f-6233bcd900b9"
+  ]
+}

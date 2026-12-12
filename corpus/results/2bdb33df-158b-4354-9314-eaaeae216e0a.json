@@ -1,0 +1,11 @@
+{
+  "id": "2bdb33df-158b-4354-9314-eaaeae216e0a",
+  "label": "Test selective absence of proof in the undecided stage reading",
+  "argument_id": "f96ec3bc-3f07-4591-807f-2eca61f1674d",
+  "challenge_module": "TruthCore.Results.Causality.RootStage.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootStage.Solution",
+  "theorem": "TruthCore.Results.Causality.RootStage.markers",
+  "comparator_config": "results/2bdb33df-158b-4354-9314-eaaeae216e0a/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

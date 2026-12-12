@@ -1,0 +1,83 @@
+{
+  "id": "9e495f27-835f-477a-8c19-bc53598d0696",
+  "label": "Does ruling out denial on the component route give a reason to believe?",
+  "date": "2026-12-12",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "0b0d4c5e-0a9e-5eab-9f7d-6f2d5c3cc82f",
+    "aede33f4-7c3e-4bd4-a0c9-87bee7576651",
+    "a78d12ca-b0d6-4cea-809e-7aaa748c6559",
+    "e9ab6862-b8db-4ca8-a3f1-73d9646f05a4",
+    "f3bcec37-4bb3-4cc6-8d87-1b64b4b841f0",
+    "1bd98cda-fec3-5ecc-ad0c-b8b11c2b6462",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "68280fdc-c83c-441f-97da-2f7026132e02",
+    "dc397705-d727-419e-92f9-65d44e1ff15d",
+    "6e678f60-fffc-4e2b-b15a-6c5a3e45512d",
+    "7de452c3-c3b4-4927-b2fe-d3c52e25dbea",
+    "40c4e4c2-59de-4aaa-86a1-cf99c2f281ee",
+    "84323098-2591-4e86-9655-f2585a7c04c9",
+    "ab5182f4-53fd-43a3-97cc-ab0fdf679bc8"
+  ],
+  "summary": "The supplied root yields the full description with stable identity and seven further conditions. Two candidate labels do not settle actual membership. The uniform inference from the weaker roster under the original remaining inputs is equivalent to excluded middle. With stable identity the route still excludes denial. Failure to show a strict gain does not show that withholding passes. On both accuracy aims, unique permission amounts to double negation and strict gain over withholding to the positive answer. Only definite answers enter the survey. Countermodel search could not handle the history field. The checked controls are explicit.",
+  "blocker": "No actual calibrated survey follows from the accuracy comparison alone. One sample leaves out the sole bearer. The extensional proof markers at an undecided stage are all empty. No bridge from withholding to failure of excluded middle is supplied.",
+  "evidence": [
+    "8ce9dedf-8213-4a89-aefd-e4f7ad5a93cc",
+    "aaaa576b-676a-43e2-b804-24b1a085e872",
+    "e2e7dbcd-cb8b-4575-a1b2-2a69c38ecd88",
+    "7d5f0ad2-c31f-414b-9454-ae699eb62232",
+    "4991364a-c832-4dec-93ae-0a4372db0942",
+    "31d6f89a-89ee-4794-bb06-6d34a8b499ac",
+    "02bf5359-ce01-4523-9062-13cd17ef9c62",
+    "4bc9d559-1fa3-4405-b6f5-ebf92794fccd",
+    "b692a4db-fd8d-442d-a650-43de337b8fa0",
+    "c453bc22-2d86-40d3-8b2e-56149408aff8",
+    "621035d6-1322-4dc1-8bce-04421a9bd8da",
+    "1b1d7f5d-2cf2-4da6-8e8c-b6daf413d353",
+    "728734ae-c2fb-4360-b0cc-11923b710231",
+    "5073f423-a789-40d8-8ee7-4548e2559c9b",
+    "79b582ef-d602-4c5e-9829-2d432231049b",
+    "f8262d33-38f4-45cf-950d-83fd88261cce",
+    "755bd8ff-c966-4e14-a2c1-f8ff6c650d23",
+    "2bdb33df-158b-4354-9314-eaaeae216e0a",
+    "505928b2-9eb8-420c-b56c-5dee4b103044"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-12"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-12-12",
+    "statement_ids": [
+      "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+      "0b0d4c5e-0a9e-5eab-9f7d-6f2d5c3cc82f",
+      "aede33f4-7c3e-4bd4-a0c9-87bee7576651",
+      "a78d12ca-b0d6-4cea-809e-7aaa748c6559",
+      "e9ab6862-b8db-4ca8-a3f1-73d9646f05a4",
+      "f3bcec37-4bb3-4cc6-8d87-1b64b4b841f0",
+      "1bd98cda-fec3-5ecc-ad0c-b8b11c2b6462"
+    ],
+    "scope": "Excluded middle, witness supply and the choice between assent, denial and suspension on the component route 5cfae543",
+    "assessment": "Retain excluded middle for determinate truth conditions. Prefer assent to denial under the stated metaphysics and a calibrated accuracy comparison. Prefer assent to suspension on both aims when warranted inputs yield the positive answer. Withhold an unconditional recommendation. A policy requiring accessible evidence guards against a lucky guess. No support comes from returning the reason through the population argument.",
+    "next_test": "Reopen for evidence of calibration independent of assuming a successful answer, or a bridge from assertibility to truth. Test transfer to the perfections of the same effect next.",
+    "note": "docs/notes/root-judgment.md#decision",
+    "reviewed_revision": "2680bb61ee42d07dd70e68b8af34dfba1369e75d",
+    "review": "unreviewed",
+    "publication": "unpublished",
+    "evidence": "Formal revision 2680bb61e. Uniform equivalences, two samples and the application using represented population. Actual application of the comparison stays open.",
+    "supersedes": "None. The earlier assessment of passive receptivity concerns a different use of excluded middle. The original assertion comparison survives with a limitation on selective proof markers."
+  }
+}

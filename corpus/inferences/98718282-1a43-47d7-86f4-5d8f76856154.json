@@ -1,0 +1,12 @@
+{
+  "id": "98718282-1a43-47d7-86f4-5d8f76856154",
+  "label": "Compare assent with suspension when the existence claim holds (inference)",
+  "input_statement_ids": [
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+  ],
+  "output_statement_id": "ab5182f4-53fd-43a3-97cc-ab0fdf679bc8",
+  "rule": "Compare both aims and then retain only avoidance of error",
+  "meaning": "A witness supplies the correct affirmative answer. It adds a correct answer to the avoidance of error that withholding also achieves.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

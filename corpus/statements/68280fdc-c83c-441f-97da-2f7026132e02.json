@@ -1,0 +1,12 @@
+{
+  "id": "68280fdc-c83c-441f-97da-2f7026132e02",
+  "label": "No candidate satisfies the GOD_4 predicate",
+  "paraphrase": "Analyst rival. Negation of 8626f8a5 with the same predicate. No attribution to an investigator who withholds assent.",
+  "lean_declaration": "TruthCore.Causality.RootJudgment.Denial",
+  "definition_ids": [
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08"
+  ]
+}
