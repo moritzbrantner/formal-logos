@@ -88,6 +88,7 @@ public import TruthCore.Results.Causality.CompactGrades.Applications
 public import TruthCore.Results.Causality.CompactGrades.Solution
 public import TruthCore.Results.Causality.CompactOperationCount.Solution
 public import TruthCore.Results.Causality.CompactSuppliers.Applications
+public import TruthCore.Results.Causality.CompactSuppliers.Joint
 public import TruthCore.Results.Causality.CompactSuppliers.Solution
 public import TruthCore.Results.Causality.ComparativeFoundation.Solution
 public import TruthCore.Results.Causality.ComparativePerfectionScale.Solution
