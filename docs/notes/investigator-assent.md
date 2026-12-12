@@ -250,8 +250,8 @@ Conflating these tests would reverse the lesson of the example.
   of accessible losses can trace that target from this source.
 * In `againstLimit`, suppose two distinct regional sources are each
   identified through such tests, with each starting fact distinct
-  from its tested output. Each source fact must be contingent.
-  Neither source has an eligible predecessor. That contradicts the
+  from its tested output. Each of the two individuals has a contingent
+  existence fact and no incoming arrow. That contradicts the
   restriction to one regional gap. Even different trials at different
   worlds suffice. Other individuals could still be necessary.
 
