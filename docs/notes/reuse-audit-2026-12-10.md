@@ -863,3 +863,74 @@ independently motivated structure beyond the order and causal
 assignments in the existing model. Merely changing the
 extension of `ComponentOf` cannot answer that question. A finding only
 about fusion or the observed history should retire that proposal.
+
+## 15. Did the assignment change the decision?
+
+The test in §14 led to a [different consequence](uniform-portion.md)
+for `cb140912` in the same existence argument. The proposed tests
+of connected extent and of joint activity both stalled. The [atomic
+interpretation](../../TruthCore/Causality/UniformPortion.lean) keeps
+the first component of `df97b5c9` and gives it the requested extent.
+In the activity proposal, one part could set the schedule for both.
+Neither proposal earned a new reason to exclude the source.
+
+One change mattered. The middle unit inside a two-unit whole has the
+same length as either half. Does it also count as an actual part?
+Requiring equal treatment of all such bounds and common material
+in the overlap forces composition of the left half. In the case
+where the left half supplies everything else, this costs the premise
+that every composite has a distinct cause. The ordinary units account
+avoids this implication by counting the two constituents alone.
+The reason to count across their joint remains disputed.
+
+### A decision that can come out either way
+
+The local [worked application](../../TruthCore/Results/Causality/UniformPortion/Applications.lean)
+at `17e3e2148` tests the same comparison with the existing
+[accuracy rule](inquiry-presence.md). A definite answer to a true
+proposition both avoids error and gives a correct answer. Suspension
+avoids error alone. Exclude an answer when a fixed alternative strictly
+beats it at every assessment still under consideration. This is a
+specified decision standard. A more cautious rule could favor
+suspension in a mixed case.
+
+`Decisions.samples` exhibits two studies meeting the same list of
+background premises. Their domains differ. `Decisions.investigation`
+gives the following verdicts for **that pair**. “Open” means that
+assent, denial and suspension each survive the dominance test.
+
+| Question | Both studies | Actual middle component | No such component |
+| --- | --- | --- | --- |
+| Do actual components have distinct causes of their being? | Open | Yes | No |
+| Does every predicate satisfying the full naming rule have a bearer? | Open | Yes | No |
+| Is every existent a part of spacetime? | Open | No | Yes |
+
+Both studies give every existent a location, so the rule requires
+assent to that claim across the pair. In the units study the empty
+predicate satisfies the naming rule because the description has
+no bearer. Failure of sufficiency leaves particular nonempty
+interpretations possible. This is no verdict on God's existence
+across the two studies.
+
+The proof that generalizes is `Decisions.coveredInquiry`. For **any
+nonempty indexed family** of the specified one-world studies satisfying
+`Study.background` and `Coverage`, the answers in the middle-component
+column are required. The proof uses the existing root, grades,
+composition, spacetime and naming results. One middle component
+cannot license that generalization. Its presence selects the first
+study only in this pair. No observation here establishes which
+studies describe reality.
+
+### What to take into the next assignment
+
+Starting again from `truth synthesis cb140912-a6dc-4e7a-a21c-be1d5a6e5804`
+at `14966ee57` returned the older potency route first. The new route
+appeared as an alternative and the new assessment appeared alongside
+the old one. A first-hit reading could send another worker back to
+the activity proposal. Read the scopes and replay the rival at the
+**parent inference** before choosing. Here that means testing both
+the assembled units and the actual crossing case. A proof that the
+units are adjacent or that the crossing case is coherent would
+rediscover a result in the table. The next useful evidence would
+explain why the disputed material instantiates one of those accounts
+or supports a third. If it is unavailable, choose another premise.
