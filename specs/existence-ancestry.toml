@@ -62,7 +62,7 @@ description = "Conditional on both path requirements in the given profile. Nothi
 
 [[argument]]
 id = "445bc3a1-b0fa-472c-a97a-1dd5707c9fb1"
-label = "Bare X1 restricts the ancestors of some contingent existence fact"
+label = "Bare X1 restricts earlier existence facts for some contingent existence fact"
 theorem = "bareGap"
 sense_bridges = [{term = "FACT_VERSUS_BEARER_CONTINGENCY", from = "FACT_VERSUS_BEARER_CONTINGENCY_2", to = "FACT_VERSUS_BEARER_CONTINGENCY_1", statement_id = "dfee0762-9fc0-401b-bdec-11e74a3763d6"}]
 disambiguations = ["aeac9815-e863-4c42-b7be-89602a40ef61"]

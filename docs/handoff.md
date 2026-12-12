@@ -94,16 +94,20 @@ from a contingent existence fact or a concrete individual's existence
 fact (`a96fb7a4`). The path need not identify a producer.
 Add `2aa97789` for a necessary actual root (`d516423a`).
 
-Under the same agreement and conditions on reasons, a populated
-account in which every actual concrete individual could be absent
-must have a gap in that ancestry. A rule for realizing a whole
+Under the same agreement and conditions on reasons, there must be
+a gap in that ancestry if some concrete individual exists here and
+each concrete individual present here is absent at some accessible
+world. A rule for realizing a whole
 population can give reasons of a different kind. But [selection by
-value](notes/value-selection.md) has a limit. Suppose a single scale
-ranks the candidates, each world realizes exactly one undominated
-candidate and no other, every symmetry of the ranking preserves the
-outcome at each world, and existence tracks membership in that outcome.
-Then no individual is contingent. With agreement this conflicts with
-the contingent existence fact on the first route. The test applies
+value](notes/value-selection.md) has a limit. Suppose one fixed score in a linear
+order gives the ranking exactly by strict inequality. Require each
+world to realize exactly one undominated candidate and no other, with
+every symmetry of the ranking preserving the outcome at that world.
+Fix each candidate’s membership across worlds. An individual exists
+at a world exactly when it belongs to the realized candidate there.
+Then no individual is contingent. On the same existence and
+accessibility data, agreement of existence facts now excludes the
+contingent existence fact required for the first route. The test applies
 equally to personal choice confined to those comparisons.
 
 I would keep ancestry open for a first population. A rule can specify
