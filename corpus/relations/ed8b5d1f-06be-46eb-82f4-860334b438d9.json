@@ -1,0 +1,10 @@
+{
+  "id": "ed8b5d1f-06be-46eb-82f4-860334b438d9",
+  "label": "Separate suppliers of one effect conflict with joining at esse",
+  "subject_kind": "statement",
+  "subject_id": "30f355a4-f4c4-4972-a788-022278442d13",
+  "predicate": "attacks",
+  "object_kind": "statement",
+  "object_id": "9cd1588d-4416-439e-ac0c-190d46e6b753",
+  "note": "Apply LocalForksJoin only to MaximumCausation.graph p for the same profile p as SeparateSuppliers p MoreIn. The two edges into the same bearer require a common upstream node, which the conclusion of sharedEffect excludes for that pair under its premises. No other graph is at issue."
+}
