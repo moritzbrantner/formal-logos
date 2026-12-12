@@ -1,0 +1,20 @@
+{
+  "id": "ae3725a7-4adf-4f89-a7dc-4a47fbb720bc",
+  "label": "Knowing the boundary and the policy in three accounts of the same output",
+  "paraphrase": "Analyst comparison at false. A feed sends one unit to a second account with one unit of separate output. The cases have a source, an outside input on an endless chain, or an input at a recipient on that chain. Mapping and coverage hold throughout. The restriction on permitted inputs fails exactly in the third case. Only the second fails to show total output above the bound on other receipts and stock with the target conditions. Only the first satisfies e3912d37. The epistemic frame compares internal transfers and output by role. It can also compare the bounds on other receipts and stock and whether the restriction holds. Each frame is reflexive. In the first case e3912d37 holds at all alternatives exactly when both further comparisons are made.",
+  "lean_declaration": "TruthCore.Explanation.BoundaryEvidence.Model.Tests",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "9fa5bdc9-ca1b-4b4d-b5a6-96ad6df62802",
+    "05a2afda-c654-5f6b-a0f7-796c5dc1be2e"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

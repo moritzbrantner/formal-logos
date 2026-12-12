@@ -1,0 +1,11 @@
+{
+  "id": "9c702dab-b99a-4a12-bd7e-703041678ee6",
+  "label": "Inclusion in every solution by summing the accounts outside it",
+  "argument_id": "195a6215-c139-4b6c-b6c5-3de02f75a4b2",
+  "challenge_module": "TruthCore.Results.Explanation.BoundaryEvidence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.BoundaryEvidence.Solution",
+  "theorem": "TruthCore.Results.Explanation.BoundaryEvidence.determination",
+  "comparator_config": "results/9c702dab-b99a-4a12-bd7e-703041678ee6/comparator.json",
+  "status": "solution-present",
+  "description": "Consider those accounts whose bearers lack inclusion in every solution. They have no permitted inputs. They receive no units from an account whose bearer belongs to every solution. Internal transfers cancel. Total separate output there is bounded by the total for other receipts and stock. Hence some account with output above zero has a bearer included in every solution. Its existence fact meets the target conditions."
+}

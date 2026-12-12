@@ -1,0 +1,10 @@
+{
+  "id": "67bf6f8f-1ee4-440a-ab59-6d6d8098a368",
+  "label": "Test panel evidence against a free choice of the panel in the existence argument",
+  "subject_kind": "argument",
+  "subject_id": "c1c52ec2-5bb0-4856-8def-e2d5a0676b59",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "e3912d37-19c6-435e-a352-c7c638da4168",
+  "note": "The test identifies the force of the panel premises for inclusion in every solution and the risk of choosing assignments after accepting that conclusion."
+}
