@@ -38,7 +38,7 @@ paraphrase = "Analyst model. The natural numbers and one additional point satisf
 id = "1906a8d4-c575-435f-be74-adb1998a74e8"
 label = "Failure of the maximum at esse on omission of each condition"
 lean = "Failures"
-definitions = ["0108a094-8b0e-470a-a600-10f7e81da346", "9f9a1da2-931f-4ca5-a11e-6b067d53d90f", "fc7c6830-9b66-4fde-9453-31617ca9f209", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "5766de66-8a37-5b04-aa65-9eec53319f50", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "365e2a20-269f-5f0b-ac67-913e8ff5662a", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "2100cf9a-27ed-57e9-9daa-4b94b6780fe7"]
+definitions = ["0108a094-8b0e-470a-a600-10f7e81da346", "9f9a1da2-931f-4ca5-a11e-6b067d53d90f", "fc7c6830-9b66-4fde-9453-31617ca9f209", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "5766de66-8a37-5b04-aa65-9eec53319f50", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "365e2a20-269f-5f0b-ac67-913e8ff5662a", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d"]
 disambiguations = ["d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
 paraphrase = "Analyst models. On the natural numbers the same strict order has no maximum and separates the two conditions on open sets. A cycle and a higher individual without esse give the other two omissions. Each model retains the other three premises."
 
@@ -50,7 +50,7 @@ premises = ["4390e7fd-bf1a-4eb1-b3cd-6f2eb646b6b2", "baa75abd-d17a-4627-9707-e4b
 conclusion = "e4e6b0cd-f61a-5605-a302-573c67cf063a"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Reduce an open cover to a finite set and exclude a cycle"
-meaning = "If each bearer is exceeded the open sets below individuals cover all bearers. Select a finite cover from these sets and take the indices with nonempty sets. Each such index is a bearer and is exceeded by another such index. This contradicts the absence of cycles."
+meaning = "The initial comparison supplies a bearer since the higher individual has esse. If each bearer is exceeded the open sets below individuals cover all bearers. Select a finite cover from these sets and take the indices with nonempty sets. Each such index is a bearer and is exceeded by another such index. This contradicts the absence of cycles."
 description = "Applies at esse alone. The higher individual is in act by the comparison premise. See docs/notes/compact-grades.md."
 
 [[argument]]
