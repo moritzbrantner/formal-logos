@@ -1,0 +1,13 @@
+{
+  "id": "a5361118-d8f6-4236-bf62-598e4bff163a",
+  "label": "A matching assessment gives a witness to an epistemic reason for belief (inference)",
+  "input_statement_ids": [
+    "6e678f60-fffc-4e2b-b15a-6c5a3e45512d",
+    "f3bcec37-4bb3-4cc6-8d87-1b64b4b841f0"
+  ],
+  "output_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+  "rule": "Apply the comparative result to the specified contents and investigator",
+  "meaning": "The matching assessment gives support for belief in the affirmative content. That investigator and content supply the two witnesses of F6. This gives no new support for an input obtained from F6.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
