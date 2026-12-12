@@ -1,10 +1,10 @@
 {
   "id": "ed51b175-a2cb-424a-92fd-dc4f555b114b",
-  "label": "Compare a source with a boundary input and an addition by a recipient (inference)",
+  "label": "Compare a source with a boundary allowance and a permitted input at a recipient (inference)",
   "input_statement_ids": [],
   "output_statement_id": "ae3725a7-4adf-4f89-a7dc-4a47fbb720bc",
   "rule": "Compare the alternatives left by each choice of observations.",
-  "meaning": "Use the mixed profile and the chain of reasons in the test of contribution descent. Check the two accounts in each case. An outside input matches the internal transfers and output. An input at a recipient also matches the bound on other receipts and stock. See docs/notes/boundary-evidence.md.",
+  "meaning": "Use the mixed profile and the chain of reasons in the test of contribution descent. Check the two accounts in each case. The chain with an allowance for outside receipts or stock matches the internal transfers and output. The chain with a permitted input at a recipient also matches the bound on other receipts and stock. See docs/notes/boundary-evidence.md.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

@@ -66,15 +66,16 @@ identities behind the roles are hidden. The meter always belongs to 2.
 | Interpretation at false | Feed | Outside receipts and stock allowed at feed | Permitted existence input | `e3912d37` |
 | --- | --- | --- | --- | --- |
 | Source alongside a regress | 0 | 0 | 0 | Yes |
-| Regress with a positive boundary | 3 | 1 | None | No |
-| Regress with a local addition | 3 | 0 | 3 | No |
+| Regress with a boundary allowance | 3 | 1 | None | No |
+| Regress with a permitted input at a recipient | 3 | 0 | 3 | No |
 
 In the first arena the two reason links through 1 give an arrow from 0 to
-2. In the other arena every n has n + 1 as a reason. The second account of
-the feed can treat the full assignment as primitive, passing on one unit
-from 4. Coverage only requires an allowance for it. In the third case 3
-can supply a contribution of its own while receiving from 4 in another
-respect. It fails the input restriction. Neither interpretation needs to
+2. In the other arena every n has n + 1 as a reason. The second case allows one unit
+for outside receipts or stock. A regress can treat the full assignment
+as primitive and pass on one unit from 4. The same allowance fits zero
+outside receipts and one unit already in stock. In the third case the
+policy permits an input at 3 even though 4 gives a reason for 3. This
+fails the input restriction. Neither interpretation needs to
 deny what happens at the meter.
 
 `Knows` means truth at every admitted alternative. The epistemic alternatives

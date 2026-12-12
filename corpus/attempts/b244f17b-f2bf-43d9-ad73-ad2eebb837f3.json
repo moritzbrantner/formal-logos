@@ -14,7 +14,7 @@
   ],
   "kind": "derivation",
   "outcome": "succeeded",
-  "summary": "Sum the accounts whose bearers lack inclusion in every solution. No units enter this set from other panel accounts. Under coverage and the restriction to sources, the total separate output there cannot exceed the bound on other receipts and stock. Output above the bound for the whole panel therefore gives a target with inclusion in every solution. At fixed internal transfers and output, an outside input and an input at a recipient each leave a rival when one of the additional tests is missing. See docs/notes/boundary-evidence.md.",
+  "summary": "Sum the accounts whose bearers lack inclusion in every solution. No units enter this set from other panel accounts. Under coverage and the restriction to sources, the total separate output there cannot exceed the bound on other receipts and stock. Output above the bound for the whole panel therefore gives a target with inclusion in every solution. At fixed internal transfers and output, an allowance for outside receipts or stock and a permitted input at a recipient each leave a rival when one of the additional tests is missing. See docs/notes/boundary-evidence.md.",
   "evidence": [
     "9c702dab-b99a-4a12-bd7e-703041678ee6",
     "c9b9b55b-91e6-42d0-bab3-f7679394270a",
