@@ -222,6 +222,7 @@ public import TruthCore.Causality.LocalTeleologyGodIntellect
 public import TruthCore.Causality.LocalTransmission
 public import TruthCore.Causality.LogicalNecessityContrast
 public import TruthCore.Causality.LogicalNecessityProfiles
+public import TruthCore.Causality.MatchedExercise
 public import TruthCore.Causality.MathlibBridges
 public import TruthCore.Causality.MaximalGroundingAsymmetry
 public import TruthCore.Causality.MaximumCausation

@@ -63,6 +63,7 @@ public import TruthCore.Results.Logic.IntuitionisticKnowability.Solution
 public import TruthCore.Results.Logic.Inversions.DivineVeracity1410AssertionTruthAContra2.Solution
 public import TruthCore.Results.Logic.InvestigatorAssent.Applications
 public import TruthCore.Results.Logic.InvestigatorAssent.Solution
+public import TruthCore.Results.Logic.JointAssent.Solution
 public import TruthCore.Results.Logic.JointRouteFailure.Solution
 public import TruthCore.Results.Logic.JustificationIntrospection.Solution
 public import TruthCore.Results.Logic.JustificationLogic.Solution
@@ -84,6 +85,8 @@ public import TruthCore.Results.Logic.MetaethicsTruthAptRivalBoundary.Controls.S
 public import TruthCore.Results.Logic.MetaethicsTruthAptRivalBoundary.ExactRival.Solution
 public import TruthCore.Results.Logic.MoralAttitudeCalibration.Solution
 public import TruthCore.Results.Logic.MoralAttitudeProfiles.Solution
+public import TruthCore.Results.Logic.NamingAssent.Applications
+public import TruthCore.Results.Logic.NamingAssent.Solution
 public import TruthCore.Results.Logic.NaturalTheologySemanticScope.Controls.Solution
 public import TruthCore.Results.Logic.NaturalTheologySemanticScope.Projection.Solution
 public import TruthCore.Results.Logic.NegationGapGlut.Solution

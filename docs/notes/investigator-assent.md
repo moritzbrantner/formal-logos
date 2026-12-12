@@ -365,6 +365,100 @@ exactly when the share on the ancestry side is higher. I would withhold on
 this evidence until there is independent support for that difference and
 enough total support to cross a justified threshold.
 
+### When does a contribution through an intermediary count?
+
+[The matched exercise](matched-exercise.md) tests input 3 of
+`4fa57ac9`. Hold both agents present and restore the known enabling
+condition with the drive still off. Continued failure of a stroke
+can distinguish a working drive from one known release. Inferring a
+productive input needs adequate records of enablers, the remaining
+initial inputs and joint sufficiency. A second release can duplicate
+every observed response. A final step from that stroke to the output
+is stipulated in these tests. The output itself never disappears.
+
+There is a positive result for transmitted work. Count interchangeable
+units and balance the stock and all receipts against useful output,
+losses and remaining stock. With the gate open, two units initially
+available, two from the drive, none from elsewhere and one unit lost,
+a useful output of two leaves open whether the drive merely released
+a store. An output of three requires a contribution from the drive.
+Assuming a positive allocation to this stroke tracks exactly a productive
+step and some reading fits, I would affirm contribution over denial
+and suspension in the latter case. This supports credit through the
+intermediary for the work it transmits.
+
+I would suspend on `da09703b` from these comparisons.
+Even with the productive path fixed, the immediate and mediated
+policies differ. The control `work` also allows mediation in one
+respect without credit at esse. We still need to identify the effect
+as the very being of the recipient, defend counting that contribution
+through the intermediary and justify the scope over all maxima and
+other bearers. The [ancestry calculation](ancestry-transfer.md)
+carries this distinction through to belief only under its own
+attribution, weighting and naming assumptions.
+
+### Does the cause of an intellectual being itself understand?
+
+[The identification test](naming-assent.md) holds inputs 0 through
+9 of `4fa57ac9` fixed in truth. The same source causes the being of a
+material thinker in both interpretations. Only one credits intellect
+and will to the source too. The other restricts intellect to material
+composites (`5b8f638c`). The nominal conditions GOD_1 hold of the
+source on both interpretations.
+
+The richer [description](root-description.md) includes intellect
+and will. If it is realized and we count a bearer of that description
+as GOD_4, the original naming rule follows. The uniqueness clause in
+GOD_1 identifies the two candidates. In this example, requiring a God
+to be maximal in being and intellectual as well forces every admissible
+assignment of the name to agree on each interpretation. With both cases given positive weight,
+the full verdict holds exactly when the weight
+of the intellectual-source interpretation exceeds one minus the price
+of withholding under the stated loss and reason rules. This gives
+no evidence for assigning such a weight.
+
+I would accept the nominal description under the common assumptions
+and withhold on the classical identification from those assumptions
+and the existence of the thinker alone. If the likelihood of the report
+depends by the same rule only on the first ten truth values and who
+understands apart from the source, the odds stay unchanged. Agreement
+on the observation alone would not ensure equal likelihoods. I would
+revisit the comparison if the observed material thinker's performance
+were more likely on one account, or if there were independent evidence
+about the source's own understanding.
+
+### Can I accept each premise and still withhold on the conclusion?
+
+[The joint test](joint-assent.md) uses the eleven inputs of
+`4fa57ac9` on the same interpretations. Input 3 says that each bearer
+maximal in being causes the being of every other bearer in act at
+esse. A counterexample to input 10 requires a unique such maximum
+with that causal reach, among other attributes, to which the name
+fails to apply. Hence the
+two failures cannot coincide. Their probabilities add exactly.
+
+For the whole argument, add only the risk of other failures where
+both rules hold. Under the loss and reason assumptions the full verdict
+holds exactly when this total is below the cost of withholding. For
+GOD_4 existence alone, subtract the weight of interpretations in which
+the conclusion holds despite the failure of some premise.
+
+In one worked example, each disputed input fails on a different 5%
+of the probability mass. The other nine inputs hold throughout.
+At a suspension cost of 7.5% of an error, each input individually
+merits assent, but the conjunction fails in 10% of the mass and the
+conclusion fails there too. I would suspend on that conclusion under
+those assumptions. At a cost of 12.5%, assent wins instead. Assigning
+the name to the source in the immediate account can change the answer
+on GOD_4 without changing the truth of any input. The example tests
+the rule. It supplies no measurements of the probabilities.
+
+The earlier [exercise](matched-exercise.md) and [intellect](naming-assent.md)
+tests use different carriers. Combining their numbers would require a
+joint account of which interpretations remain live. A live history of
+productive contribution would still leave the separate question of
+the source's own understanding.
+
 ## What would justify assent
 
 Take an investigator trying both to get this question right and to

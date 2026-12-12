@@ -67,6 +67,7 @@ public import TruthCore.Logic.IntuitionisticKnowability
 public import TruthCore.Logic.Inversion
 public import TruthCore.Logic.Inversions.DivineVeracity1410AssertionTruthAContra2
 public import TruthCore.Logic.InvestigatorAssent
+public import TruthCore.Logic.JointAssent
 public import TruthCore.Logic.JointRouteFailure
 public import TruthCore.Logic.JustificationIntrospection
 public import TruthCore.Logic.JustificationLogic
@@ -81,6 +82,7 @@ public import TruthCore.Logic.MeaningDefinitionFork
 public import TruthCore.Logic.MetaethicsTruthAptRivalBoundary
 public import TruthCore.Logic.MoralAttitudeCalibration
 public import TruthCore.Logic.MoralAttitudeProfiles
+public import TruthCore.Logic.NamingAssent
 public import TruthCore.Logic.NaturalTheologySemanticScope
 public import TruthCore.Logic.NegationGapGlut
 public import TruthCore.Logic.ObjectiveTruthDefinitionFork

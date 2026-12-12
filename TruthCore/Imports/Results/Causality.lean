@@ -294,6 +294,8 @@ public import TruthCore.Results.Causality.LocalObservationSelectsSolution.Soluti
 public import TruthCore.Results.Causality.LocalSourceConfluence.Solution
 public import TruthCore.Results.Causality.LocalTeleologyGodIntellect.Solution
 public import TruthCore.Results.Causality.LogicalNecessityProfiles.Solution
+public import TruthCore.Results.Causality.MatchedExercise.Applications
+public import TruthCore.Results.Causality.MatchedExercise.Solution
 public import TruthCore.Results.Causality.MaximalFromEsseSource.Solution
 public import TruthCore.Results.Causality.MaximalGroundingAsymmetry.Control.Solution
 public import TruthCore.Results.Causality.MaximalGroundingAsymmetry.GodRoot.Solution

@@ -4717,3 +4717,183 @@ I inspected the Lean declarations, Challenge, Solution, spec, records, Comparato
 **P2, repaired.** The original handoff called the combined route weaker. Consider `ExistenceAncestry.Control.test false` in b6632b24. The sole arrow runs from the necessary individual to the contingent one. Ordinary determination and universal ancestry hold, yet withholding the only source leaves no mark. Conversely, the first fork in 5fd9b8e5 passes the regional test on the whole roster despite a gap. The text at 7deb0cff9 correctly distinguishes weaker ancestry from stronger transmission. It assigns no ordering to the bundles.
 
 I checked the supplied output for b64eecdd. It reports verified exact factorization and an unresolved converse in that comparison. The separate strictness example remains distinct from those checker fields. The two corollaries are worked applications outside the registered Challenge. I ran no builds or certification commands.
+
+---
+pr: pending
+title: Test productive exercise against enabling and immediate attribution at esse
+kind: full
+reviewed: ba36773c1b953a2ed2bb86f359dd619f2f45648e challenge against 8d9f2a503, including the proposed investigator-assent section, d9f1d3dd8e918df88cbb2a7a263e53cad98a5df9 re-check
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check of d9f1d3dd8)
+repairs: P1-1 corrected in attempt 919a74cb and re-checked at d9f1d3dd8
+records: 51553cc8, a70871da, 919a74cb, 7b158d6c, e1786d53, 31e00f7e, 957e5b54, 1bc63b07, c180a31c, 0d0d7d9b, 7e263213, cc23e417, d71b5b60
+---
+
+# Independent semantic challenge of the contribution test for #143
+
+## P1-1. The uncertainty must leave opposite answers live
+
+The summary of attempt 919a74cb, line 14, allows suspension “if either the policy or the second enabling role is unsettled in these comparisons.” This omits which other condition stays fixed. In `Test.Controls` (7e263213), fix immediate attribution and leave the drive's role open between `relay` and `doubleLatch`. Both live sets are `{false}`. Or fix `doubleLatch` and admit both policies. Again the union is `{false}`. In either case input 3 is false throughout. Denial beats suspension on giving a correct answer while matching it on avoiding error (4585408e).
+
+Please narrow the last substantive sentence in the attempt to the two unions in cc23e417. “The two accuracy aims permit all three answers with both policies open for the relay, or with the relay and second release both open under the path policy.” The linked note already has the restriction. No change to a theorem, statement, judgment or premise is needed.
+
+## Proof and meaning
+
+I accept the remaining conditional claims and the draft “When does a contribution through an intermediary count?” I inspected the diff, spec, records, linked definitions and disambiguations, both Challenge and Solution declarations, the worked applications and the prior results below. This is a semantic review. I did not run builds, binding, Comparator or NanoDa. The two registered results have status `solution-present`. The applications are separate from their frozen conclusions. These analyst tests make no new attribution.
+
+* **0d0d7d9b** binds `criterion` to d71b5b60 via a70871da and 31e00f7e. The empty external premise list fits a universally quantified conditional. `Matched` (e1786d53) requires a coherent table, an allowed comparison, distinct input and stroke, actual input occurrence, both absences, original inductive supply, persistence of every other seed and persistence of every exercised group's enablers with joint sufficiency. The outgoing `Step` is separate and fixes the actual stroke and result. The surviving derivation induction exempts the selected input itself, which can still be a seed. Every contributor of a surviving record satisfies the required inequality. Joint sufficiency would therefore realize the missing stroke. The resulting cut supplies `ProductiveDeletion.ancestryFromLosses` (63dccec0) with a singleton selection. `ThroughAt` (99ce5669) keeps the stroke and result fixed. `ExerciseContribution.jointCredit` (9dfa0bbc) extends the path to that result before `Credit` (7b20df90) forgets token identity. The conclusion promises a path from the specified bearer, with no distinctness of bearers or guarantee of their persistence. Changing the tag cannot establish that it designates esse.
+* The bridges on a70871da use scenario sufficiency (800637b5) to derive a consequence about exercised groups (ff8bf1d7) and inductive supply (c9d479bb) under those additional inputs. This respects a375e21b, JOINT_CAUSE_VERSUS_MEMBERSHIP_EDGE_EXERCISE_2 to _1, and 79644a0a, PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL_3 to _1. The distinction in #2452 survives. A group can require an enabler without inductively deriving it as a contribution. The earlier `JointGroups.certificate` (d242b717) and `ExerciseComposition.compose` (e8e45f52) do not infer this loss of derivability from an occurrence comparison.
+* **7e263213** binds `controls` to cc23e417 via 51553cc8 and 957e5b54. It is a closed control over fixed assignments. Unlike `ExerciseContribution.Press` (b49d3550) and `ExerciseComposition.tests` (efbcd241), this table varies a known gate and a drive with two different roles that give identical responses. It uses `RetainedGround.Model.Role` and the fork (f7951d0f). The source owns the drive, one middle bearer owns the stroke and local power, the other owns the reserve and the recipient owns the result. Presence in the switch test records the origin and agent events. No switch setting removes either. The world index is separate. Both middle bearers are present at the base, and the recipient exists at every world.
+* With the gate restored the one-latch stroke returns. On the other two rows it still fails. The drive is a missing enabler in the second-release row, so reinstating the requirement that every enabler remain rules out this witness for `Matched`. Every switch response still agrees with the relay. The terminal group has two contributors by assignment. Its effect occurs unconditionally, so its sufficiency gives no evidence that these contributors make the effect happen. The note expressly preserves this limitation.
+
+## Attribution and assent
+
+`Fits` (7b158d6c) constrains CAUSE_2 (211a6432, 00e0d443) at a single recipient and respect by an exact one-step or nonempty-path test. Both cover both intermediaries. Only mediated attribution in the relay adds the source. These are rival restrictions on effective responsibility, each excluding a mere enabler, consistent with #2400. The assignment in `work` gives the extra link at the other respect while missing it at esse. This tests identification of the effect. It supplies no general transfer between respects.
+
+In `DirectRootSupply.Control.frame` (7479bde1), everyone has being and only the source is maximal. The scope of da09703b remains every merely maximal bearer and every other bearer in act at esse (a2a8de58, ad844320, c19faf56, ff1ba8f4, 5c308c8c). The indexed existence field f1457903 stays separate under 6f1d1395, as in #2431. The Boolean assignment also changes causal scope at the other respect. Input 3 tests only esse. The conclusion varies by `InvestigatorAssent.tests` (c426cd19), and `InquiryPresence.inquiry` (f962ea85) supplies the common rule for the singleton and mixed cases. On the two specified mixed sets suspension is permitted alongside both categorical answers. A preference for suspension needs further grounds.
+
+## Worked applications and judgment
+
+`Load.readings` matches the positive named and pooled uses of `ReceiptAllocation.exercise` to the corresponding productive steps for this stroke. Actual positive allocation in a fitting window gives the required occurrences. The ever-present productive local input excludes allocations with zero pooled use from the calibrated rows. `Load.preference` requires a nonempty calibrated set. Its inference uses the named direction of calibration and the shortfall in `sharpRange` (18548e6e, 4b73eb6b). Stock left and loss form one diverted outlet. Unlike the split-output example in 7331bf4a, the accounting boundary is this very stroke.
+
+At output two, named and pooled useful quantities can be (1,1) or (0,2). At output three even all two pooled units leave one unit to come from the drive. The latter assignment also fits, so the positive verdict has a witness. Release expense alone cannot discriminate the lower case. The note gives a concrete test for actual transfer, counts no hypothetical mechanism as empirical evidence and disclaims measurement and extension to unconsumed powers. In the draft the constantly present terminal result must be distinguished from the useful stroke output measured by this second test.
+
+`bothPolicies` applies `scopeTest` to strictly positive weights with suspension cost below both masses. `atInput` uses `threeWay` (d0fc0d2b). The brute assignment drops the cause of the first middle bearer. Only the extended ancestry assignment meets input 3. Its identity of extension with 8626f8a5 depends on the stipulated names. Under the given likelihood order, interior share t and 0 < k ≤ 1/2, assent wins above 1 − k, denial below k, and suspension strictly between those bounds for posterior mass q t. Boundary ties supply no strict winner there. No weights for the mechanisms follow.
+
+I accept the coordinator's provisional preference for contribution in the calibrated high-load case and suspension on da09703b from these tests. The grounds for revisiting that judgment are identifying a production of the recipient's being itself, tracing its actual inputs, defending mediated attribution there and extending coverage beyond the single maximum and recipient comparison. The `tests` relations 1bc63b07 and c180a31c leave input 3 of 4fa57ac9 and every other premise of 3072e9df in place, including the path and naming commitments. No root establishment follows.
+
+---
+
+# Re-check of d9f1d3dd8
+
+**ACCEPT.** The diff from ba36773c1 changes only attempt 919a74cb. Its revised summary states the two unions in `Test.Controls` (7e263213) exactly. Fix the relay and admit both policies, or fix mediated attribution and admit the relay and the second-release mechanism. Each leaves both truth values for input 3 live and permits all three answers, including suspension (`none`). The singleton verdicts agree with cc23e417. P1-1 is resolved.
+
+The revised blocker asks for an accounting check on that stroke. It asks to distinguish loss and remaining stock in the data. The proof uses their sum for the diverted outlet in `Window.balanced`. The open application conditions remain. The earlier assessment of the unchanged proofs and synthesis stands. No builds or certification checks were run in this re-check.
+
+---
+pr: pending
+title: Test recognition of a described root and assent with a material thinker
+kind: full
+reviewed: challenge at 6cc7d63817a10ebc0cf0f367f5d327f0754577bb against 8d9f2a503 and investigator-assent synthesis ea382c388eb2, synthesis re-check at 7e5dc3573e8f (SHA-256 prefixes), link re-check at 55b009060f80264b7260fb355c5d6aa2f4eacee3
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (synthesis and link re-checks)
+repairs: Scope of evidence and definition links corrected and re-checked
+records: 09908895, f9314037, fc6604a7, 875a9028, 283999d0, 9771c4c7, f7f18405, fe07f79f, fe5bf12a, 0ee750ef, e3e5f9da, f5949cc0, 384a3048, 5d922417, 602f76ef
+---
+
+# Independent semantic challenge of the identification and assent test
+
+I accept the three conditional or model-specific results and the scoped judgment in `docs/notes/naming-assent.md`. The synthesis needs one qualification. I found one group of definition links to correct. Neither finding requires changing a theorem.
+
+## Findings
+
+**P1. The last sentence of the proposed addition to investigator-assent.md, lines 27–29, imposes an unsupported necessary condition on evidence.** It says a finding about what a material recipient requires for thought bears on the source's understanding only if the requirement also applies to the source. `commonReport` in `TruthCore/Results/Logic/NamingAssent/Applications.lean` proves invariance when the two likelihoods come from one function of the shared inputs. It does not impose that restriction on other evidence. For example, a requirement on a material thinker could discriminate between competing accounts of how the source supplies that thinker if the accounts predicted different probabilities for the report. The supplier need not itself have the recipient's material requirements for this likelihood comparison. The strict gain clause of `ContrastiveWorldview.updateConstraints` (82e41e84) makes this distinction precise. There is no evidence here of such a difference in the actual case. Delete the final sentence or limit it to the shared reporting law. The thinker is `.producer` in the table. The distinct role `.recipient` is immaterial and lacks intellect.
+
+**P2. Calibration and budget links in specs/naming-assent.toml and the corresponding records.** The standard in 384a3048 and fc6604a7 is `InvestigatorAssent.Standard` (a949c202). Add its existing definition to 384a3048. The link to 31e705db (`Budget`) on 602f76ef and hence f9314037 belongs with the proof of the answers in fc6604a7. The test only fixes the events. Move the link to the answer side and regenerate the affected records. The budget is proved in the high-weight branch and remains absent from the premise list.
+
+## Recognition and witness identity
+
+In 09908895, inference 9771c4c7, `naming` (0ee750ef) takes exactly f70d202f and the open rule 5d922417. The latter recognizes every bearer of `Described` (f13e8473) at the same world and with the same profile and predicates. The former supplies such a bearer x, hence a maximum at esse (a2a8de58, actuality and no superior in that respect). For any nominal candidate n, the uniqueness clause of GOD_1 (18945900) gives x = n. Transport yields GOD_4 (88f9f6e8) of n. The inference requires neither uniqueness of all GOD_4 bearers nor an assumption that all maxima are actual roots. Without a nominal candidate the conclusion 1ec205ed is vacuous. The richer premise already has a witness, and together with recognition it also suffices for existence directly. Going through the nominal argument supplies no second piece of evidence.
+
+This respects 205a39c3 and review #2368. GOD_2 never enters. The nominal bridge in 3de2ab0e and 0672644a relates the naming rule to the nominal implication. Here the antecedent of recognition instead includes the actual root, necessary existence of that individual, perfection, supreme goodness, essence and esse identity, simplicity, firstness, absence of matter-form composition, remoteness, infinity, immutability, eternity, intellect and will. `conditional` correctly requires a populated nominal description for its converse. With a rich witness, recognition then carries the old naming burden. Without one it holds vacuously. The independent description route 77424256 and a circular extraction via a9d5f7f0 have different warrant. `viaRecognition` calls d04c0d70 with excluded middle, maximal causation at esse, direct grounding for distinct causes of actual concreta, GOD_4 maximality and the one-way attribute rule still explicit. A path alone does not grant that direct grounding.
+
+## The paired interpretations
+
+For f9314037, inference f7f18405, `test` (f5949cc0) proves 602f76ef on the four roles of 1e197d14. It takes the causal and noncognitive facts from that model, builds `grades` from `gradesOf` with the existing priority, and uses 8b0977d2 and 8852e70b to obtain the nominal witness and the naming equivalence. Actual root uniqueness identifies it with `.source`. Neither the old cognition assignment nor its immateriality rule is transferred to `mind`. The two epistemic alternatives retain the same internal worlds with universal existence and concreteness, two universally instantiated respects, no potency and stipulated eternity. Those fields give no theory of intellectual exercise.
+
+| Test | Intellectual source | Impersonal source |
+| --- | --- | --- |
+| Source causes the material producer's esse and meets GOD_1 | Yes | Yes |
+| Restriction 5b8f638c plus an immaterial witness | Fails at source | Holds with source as witness |
+| Immateriality suffices for intellect | Fails at recipient | Fails at recipient |
+| Rich description at source under the paired assignments | Yes | No |
+| GOD_4 under all three tests | Source alone | Empty |
+
+HAS_INTELLECT_1 (88bc0655), HAS_WILL_1 (7c64b499) and ALTOGETHER_IMMATERIAL_2 (dace8e73 with 53b02c11) retain the earlier senses. CAUSE_2 at esse (211a6432, 5c308c8c) concerns the producer's being. The exercise of a particular inference by its cause is a further question. The material restriction is realized without treating the absence of an exercise theory as evidence for physicalism.
+
+For arbitrary I and D satisfying I → D pointwise, `rich` specializes f70d202f. The proof uses 77424256 in the forward construction and actual root uniqueness in the extraction. The table admits an extension for each assignment. Every extension satisfying `admissible` contains exactly the source when it has intellect and otherwise is empty. The upper bound comes from 4c79298d and 29818edd. The lower bound needs recognition. Dropping recognition admits the empty extension even on the intellectual side. The selected pair sets D = I. The fixed designation in `CapacityModes.Example.contrast` is a different carrier. `fixedName` demonstrates the failure of the intellect constraint at zero there. These are substantive controls on which conditions force agreement.
+
+## Thresholds, evidence and placement
+
+In fc6604a7, inference 283999d0, `answers` (e3e5f9da) assumes 602f76ef. The inherited `inputs` of 3072e9df retain the scope recorded in the earlier foundation comparison review of 92412215. Unlike c426cd19, where input 3 varied, `events` fixes inputs 0–9 and puts both input 10 and 8626f8a5 at {true}. All-price advantage applies exactly to the first ten. Input 10 can win at a particular price. For positive masses q and 1 − q, the three losses are 1 − q, q and k. Below both masses withholding strictly wins. At 0 < k ≤ 1/2 the full verdict requires and suffices for q > 1 − k under calibration, ordinary reason and goal-relative force. Force for denial from the same consideration requires and suffices for q < k. Equality gives a tie. Neither force settles overriding considerations.
+
+The proof directly uses `stableAnswer`, `cheapSuspension`, `wins`, `reason` and 92412215 with the sole residual error at input 10. The loss d7b307ff uses c89d6b19. The reason 0223a25a uses d13c0241, 58ca78b4 and e85e9d25. The application `trial` uses 2e5b3dae and c426cd19. At 19/20 and k = 1/10 the favorable verdict survives a false actual conclusion. `commonReport` uses the positive rational likelihoods of 82e41e84 and matches the measure's true mass to the posterior. Off the source, only the producer has intellect. The shared reporting law preserves the prior even if the prior already favors one side. No evidential weights follow from this construction.
+
+I accept withholding on this evidence alone as a provisional assessment. The positive argument from perfection still needs a reason why producing understanding requires possessing it intrinsically or in a relevant higher mode. The rival locating grasp in the organized thinker still owes an account of that realization. The comparisons fe07f79f and fe5bf12a test 1ec205ed and 8626f8a5. The connection plan and attempt 875a9028 leave the application open. Assent does not discharge naming.
+
+I inspected the Lean declarations, Challenges, Solutions, applications, records, spec and Comparator configurations at the cited revision. This semantic review ran no build or certification and assigns no new proof or frontier status. Attribution is deferred.
+
+---
+
+# Re-check of the investigator-assent synthesis
+
+**ACCEPT the P1 repair** at SHA-256 prefix 7e5dc3573e8f. Lines 26–29 allow a difference in the likelihood of the thinker's performance or independent evidence about the source's own understanding to reopen the judgment. The invariance claim remains conditional on a common likelihood function of the shared data. No claim of an actual likelihood difference has been added. This resolves the only P1. The P2 links concern the separate corpus records.
+
+---
+
+# Re-check of the definition links at 55b009060
+
+**ACCEPT. Both findings resolved.** The spec and records now link a949c202 to 384a3048 and fc6604a7. The budget definition 31e705db stays with the proof of fc6604a7 and is absent from 602f76ef and f9314037. No Lean declaration, premise, claim or interpretation changed in this delta. I retain the initial assessment of those unchanged inputs and the acceptance of the revised synthesis.
+
+---
+pr: pending
+title: Joint loss for assent to the mediated argument
+kind: full
+reviewed: challenge aabae9ac831ecc40bfbf594e51431e3dce5722cd against 8d9f2a503 and revised investigator-assent synthesis, re-check 98388dd06a30b6a69e6ea3b813853a5ffd6a274c
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT on re-check at 98388dd06
+repairs: Coordinator clarified the domain in the synthesis during review. P2 definition links repaired and re-checked at 98388dd06.
+records: 61bd681f, bc94a248, fc89a19b, 399a21b8, a7ac078f, 04d8900e, 60bc85d6, 958b93ad, a026eed8, a0f92be3, 198fa23d, 738792eb, 0f003ce7, dbafc298
+---
+
+# Independent semantic challenge of joint assent
+
+I accept both consequences and the provisional suspension in the revised “Can I accept each premise and still withhold on the conclusion?” at the stated scope. No P1. One P2 concerns retrieval. This is a semantic review of the diff, the inherited declarations and the coordinator's proposed text. It makes no new certification claim.
+
+## P2 · Definition links
+
+`TruthCore/Logic/JointAssent.lean` lines 39 and 82 use `InvestigatorAssent.Standard` as a hypothesis in `Criterion` and as part of the demonstrated example in `Trials`. Its existing definition a949c202 is missing from 0f003ce7, dbafc298 and the corresponding arguments bc94a248 and 61bd681f. The note already points to f756d4b6. Add a949c202 to both definition lists in `specs/joint-assent.toml` and regenerate the records. The other linked definitions of expected loss and force alone would leave out how the consideration is calibrated for every event. No new premise or Lean change is needed.
+
+## 198fa23d · What adds exactly
+
+I matched `InvestigatorAssent.inputs` to 4fa57ac9 and `DirectRootSupply.godExists` (3072e9df). The point selects its own profile, base, grades, component relation and name together. Its accessible worlds are internal to that profile.
+
+* Inputs 0–2 are the same necessary actual root d516423a, excluded middle ee4ab504 and priority correspondence 86efed1a. The same concrete root has the required accessible existence (52352824, 38b92bb6, f1457903). Priority 1d9aa4d9 gives an actual concrete ground a1b2e330 under its stated restrictions.
+* Inputs 3–6 are da09703b, 0436de86, ba3f021c and e4e6b0cd. Maximality a2a8de58 means being in act at esse with nothing above it in MORE_1. CAUSE_2 at esse (211a6432, c19faf56) ranges over every **other** bearer in act at esse. This agrees with the distinction in review #2421. The selected existence bridge fc6f0e12, positive grounding path bc19e81e and conditional ascent 365e2a20 retain their separate scopes.
+* Inputs 7–10 are 7067553d, b26c10a0, 09c6d5f0 and 1ec205ed. These keep actuality implying being, transfer from the universal cause, the exclusion of first beings from components, and the full naming conditional. Remoteness 53b02c11 excludes the candidate's entry into another composition without requiring that it have no parts. The GOD_1 description 18945900 and GOD_4 extension 88f9f6e8 remain distinct under 205a39c3. There is no move to GOD_2 of the kind at issue in review #2368.
+
+In `Solution.lean`, `criterion` takes any candidate satisfying the antecedent of input 10. Its universal causal reach transfers by equality to each maximum. Hence failure of G (input 3) makes N (input 10) vacuous. Dropping uniqueness would break that step. Two incomparable maximal bearers could differ in their causal reach. No assumption of existence of a maximum is needed for the disjunction. This is disjointness of **failures**, and both rules can hold.
+
+The proof applies 3072e9df to all eleven hypotheses at the same point to get J ⊆ C, where C is existential 8626f8a5. In a finite probability space with measurable singletons the two failure probabilities add. Counting (G ∩ N) ∖ J once gives L = 1 − P(J). Subtracting P(C ∖ J) gives M = 1 − P(C). This counts overlaps correctly without assuming independence. The restored-name control below explicitly defeats the converse inclusion.
+
+For 0 < k ≤ 1/2 the proof uses 92412215 with shared event J. All internal residuals then vanish. Conversely the full 2b155dfb includes a reason for J, which under f756d4b6 requires L < k. Thus this exact test covers the full verdict without making the earlier bound for arbitrary shared events necessary. The same favoring rule and `wins` and `reason` give pro tanto force for C at M < k and its complement at 1 − M < k. Suspension strictly wins just below both losses. Equality to a competitor's loss gives a tie with that competitor.
+
+The role eaee221f and preference-relative force 0c1a5185 apply to one consideration (d13c0241, 58ca78b4, e85e9d25, 0223a25a). The error function c89d6b19 and strict comparisons d7b307ff license no general closure from separate preferences to their conjunction (a6f612f9). The standard checks the code at the chosen point. Its intended meaning across alternatives, its calibration and any countervailing reasons remain application questions, as in the earlier foundation comparison review.
+
+## 738792eb · Control and thresholds
+
+`table` uses `DirectRootSupply.tests` (7479bde1). All three rows retain `RetainedGround.Model.fork` at base `none`. The source and recipient persist, both intermediaries are present at base, and the two side worlds keep different intermediaries. The priority edges are immediate. The fixed component is `middle false` in the recipient. The grades use causal scope in `CausesIn`, separately from the empty ontic cause relation. They grant the source and recipient the additional represented perfection. The source alone is maximal. The epistemic row `none` keeps the mediated causes and all grounds, unlike the brute row of d0fc0d2b.
+
+| Row | G | N | J | C | C with name restored | Mass |
+| --- | --- | --- | --- | --- | --- | --- |
+| some true | yes | yes | yes | yes | yes | 18/20 |
+| some false | no | yes | no | no | yes | 1/20 |
+| none | yes | no | no | no | no | 1/20 |
+
+The other inputs hold throughout, including classical excluded middle. N is vacuous in the immediate row because the source fails to cause the recipient at esse. In the unnamed mediated row the other ten inputs would produce a named bearer via 3072e9df if N held, contradicting the empty extension. In the original assignment J and C are identical events, each of mass 9/10. At 3/40 all individual errors are at most 1/20. Suspension beats 1/10 and 9/10 for C. At 1/8 the full verdict holds even though C fails at the selected `some false`. Restoring the name only there preserves every input and makes C coincide with N. At the original cost this favors C while leaving J without force. Requiring every GOD_4 bearer to have the universal causal reach would remove that control. The note recognizes the limitation.
+
+With p = P(G) and the original mediated weights constrained by the 18 multiple, P(C) = 18p/19 and P(N) = 1 − p/19, even in the zero-mass limit. Solving 18p/19 > 37/40 gives p > 703/720. The remaining error is at least 1/19, so even equality of the price to 1/19 cannot secure a strict win. The rival two-aim test (4585408e) uses the same live rows. Each varying event has both a positive and a negative witness, so all three responses are permitted. With full support only the constant true inputs win at every allowed price.
+
+## Reuse, records and judgment
+
+The nearest controls are `InvestigatorAssent.tests` (c426cd19), where only input 3 varies, and `AncestryTransfer.threeWay` (d0fc0d2b), where the third row changes the grounds. The present `grades`, `names`, `events` and `question` keep those grounds and vary the name at fixed mediation, then at fixed immediacy. `sample` and `data` transport the old weights, event masses and investigator without taking over the old likelihood interpretation. `stableAnswer` and `InquiryPresence.inquiry` (f962ea85) are used directly. The threshold algebra also occurs in the private `AncestryTransfer.forceIff` beside bf264e9f. The public implications used here are already in `InvestigatorAssent`. The additional result concerns the disjoint failures, residual and correction for these eleven events. No second source of warrant arises from the repeated arithmetic.
+
+I checked the Challenge and Solution names, both Comparator configurations, inferences a7ac078f and 399a21b8, the statement and argument links, the five diagnostic relations and attempt fc89a19b. Empty external premise lists fit these closed propositions. Their internal hypotheses and examples give no grounds for treating the eleven inputs as established. The two arguments test 8626f8a5 and the relevant verdict or inputs. They supply no new proof of existence. Attribution is deferred.
+
+The revised synthesis specifies other bearers **in act at esse**. I accept the scope and the decision to withhold under the illustrated assumptions. Costs and weights are stipulated. Neither the empty name nor its restoration settles cognition, and neither represents a positive rival metaphysics. The exercise and intellect comparisons at 31610d995 use different carriers. The draft properly leaves open their joint interpretation and evidence concerning understanding by this same source. Evidence that fixes the source's contribution, independently discriminates its identification and bounds residual failures could change the assessment. No other substantive objection identified.
+
+---
+
+# Re-check of 98388dd06
+
+**ACCEPT.** The only changes from aabae9ac8 add a949c202 to both specification lists and to 0f003ce7, dbafc298, bc94a248 and 61bd681f. It is the exact definition of the event calibration in both Lean statements. These links resolve the P2. The proofs, control, hypotheses, scope of assent and diagnostic placement are unchanged. No outstanding findings.
