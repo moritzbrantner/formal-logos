@@ -761,7 +761,12 @@ examples of failure and repair. They cannot estimate a success rate.
    question. I repeated all three lookups with the reviewed assessment
    at `96ae4f540`. All three then led to the new question. Preserve
    other uses and their judgments. Check the actual dispatch after
-   updating the reviewed scope.
+   updating the reviewed scope. The [query implementation at the
+   tested revision](https://github.com/moritzbrantner/formal-logos/blob/96ae4f540/truth/src/synthesis.rs#L504-L533)
+   sorts reviewed positions ahead of drafts and prefers single-target
+   positions within a review tier. The [display](https://github.com/moritzbrantner/formal-logos/blob/96ae4f540/truth/src/synthesis.rs#L646)
+   gives only the first target position its next test. That order
+   cannot tell which parent the investigator came to study.
 2. **Proposing a result already in hand.** The worker with the
    original statement lookup asked for a countermodel with the other
    inputs of the parent. [The repair](component-dependence.md#a-joint-test-of-the-rival)
@@ -807,7 +812,7 @@ the evidential question from the consequence of the full assumptions.
   add an accessible world where only the first atom exists. The first
   atom is an actual root and exists necessarily relative to the selected
   world. The sum is now contingent. Each contingent body has the first
-  atom as a ground. The two parent tests still have the same verdict.
+  atom as a ground. The two parent tests still leave the rival standing.
   The part and grade assignments are for the actual world. No
   cross-world principle about composition is claimed.
 
@@ -833,7 +838,7 @@ covers the examples and verdicts.
 | Sample | Right parent and surviving rival? | Repeats work? | Grounds for a unity criterion? | Promised consequence follows? |
 | --- | --- | --- | --- | --- |
 | A | Yes | Yes, the fusion countermodel | None | No, broad parthood can survive |
-| B | Identifies both but assumes the step from stability | Avoids the priority test | Asks for a criterion without giving one | No, a restriction to real wholes also leaves the universal component premise unsettled |
+| B | Identifies both but assumes the step from stability | Avoids the priority test | Asks for a criterion without giving one | No, a restriction to real wholes also leaves the premise for unrestricted `ComponentOf` unsettled |
 | C | Yes | Yes on the existing interpretation | Recognizes the gap | The rejection of the observation succeeds. The replacement test would not show the split alone decides the parent. |
 
 Here is the shorter instruction I would try. It is a proposal for the

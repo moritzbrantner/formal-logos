@@ -360,7 +360,7 @@ argument. The [component trial](notes/reuse-audit-2026-12-10.md#14-could-a-worke
 also checks `df97b5c9` against the remaining inputs of `fc46b7f9` and
 `b4b6c780` in [Lean](../Scratch/ResearchReview/StablePart.lean).
 The contingent grounding premise holds vacuously in the original
-model. It has a real instance in a second exercise where the sum
+model. It has a non-vacuous instance in a second exercise where the sum
 is absent at an accessible world. Use these cases when evaluating
 proposals about `09c6d5f0`. Keep `8361dfab`
 distinct. The next comparison needs an independent criterion of

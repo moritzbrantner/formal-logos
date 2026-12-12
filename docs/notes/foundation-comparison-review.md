@@ -5175,3 +5175,40 @@ unchanged. Confirmed the heading “A joint test of the rival” and the
 premises of the existence-only argument 3367bf93. Its component ban
 is the one omitted in the model. The extra local checks of fc46b7f9
 and b4b6c780 are exercises only.
+
+### Scope check on the two-world exercise
+
+Independent delta review by Claude Opus 5.5 at high effort.
+
+ACCEPT WITH QUALIFICATIONS
+
+Reviewed: 8704367a02704b37eff6c675e3045fcbda830e75, the supplied diff and Lean. Compilation is as reported. Nothing was rerun. Not certified.
+
+Two-world case: Remainder is the union of both parent lists. It includes EveryContingentGroundedAt, EffectGrounded and EsseCauseIsActualConcreteGround, with the component ban negated and GodExists false. At alternate true:
+
+- Every world is accessible.
+- Causes and grounds match withParts.
+- Atom false is an actual root and NecessaryAt.
+- Whole is ContingentAt.
+- Every contingent body is grounded by atom false through supports.
+
+Contingent grounding is now non-vacuous. The note describes this accurately.
+
+Scope: The grades frame is world-free, and only world true is evaluated. The disclaimer covers this. Removing "no actually contingent member" is correct.
+
+Prior items 1 to 4 are repaired. Exercise 1 is separated from 3d99779b. The next step names real passive potency. The table answers the four questions.
+
+Qualifications:
+
+1. Smallest repair: in handoff.md, change "a real instance" to "a non-vacuous instance". "Real" invites the metaphysical reading the exercises disclaim.
+2. Change "still have the same verdict" to "still leave the rival standing".
+3. Item 5 is still unconfirmed. Neither the old anchor nor 3367bf93 appears in the delta. The new anchor foundation-comparison-review.md#component-planning-trial is also unchecked.
+4. B's cell should name unrestricted ComponentOf instead of "universal component premise".
+### Disposition of the delta
+
+Made the wording corrections. Checked both the heading and link for
+“A joint test of the rival” and “Component planning trial” in the full
+files. Checked the ordered statement IDs of 3367bf93 against the
+existence-only route. The modal exercise keeps the additional inputs
+of the other two routes separate. The distinction between the two
+potency readings stands.
