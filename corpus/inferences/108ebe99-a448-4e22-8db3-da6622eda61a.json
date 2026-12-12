@@ -9,7 +9,7 @@
   ],
   "output_statement_id": "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
   "rule": "Compose paths between distinct endpoints and join their suppliers",
-  "meaning": "The nodes are all bearers of esse. An edge runs from a distinct bearer causing the esse of another to that other bearer. Composition reduces each path between distinct endpoints to an edge. A pair of upstream paths can therefore be extended to meet by the joining rule. Every maximum lacks an incoming edge. Connectivity then gives a path from that maximum to each other bearer, hence causation by composition.",
+  "meaning": "The nodes are all bearers of esse. An edge runs from a distinct bearer causing the esse of another to that other bearer. Composition reduces each path between distinct endpoints to an edge. A pair of upstream paths from the same node can therefore be extended to meet by the joining rule. Every maximum lacks an incoming edge. Connectivity then gives a path from that maximum to each other bearer, hence causation by composition.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

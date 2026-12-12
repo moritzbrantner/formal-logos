@@ -18,7 +18,7 @@ premises = ["18561596-1269-53ff-8505-c56e4348e335", "b4987085-f7b0-4031-a795-364
 conclusion = "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Compose paths between distinct endpoints and join their suppliers"
-meaning = "The nodes are all bearers of esse. An edge runs from a distinct bearer causing the esse of another to that other bearer. Composition reduces each path between distinct endpoints to an edge. A pair of upstream paths can therefore be extended to meet by the joining rule. Every maximum lacks an incoming edge. Connectivity then gives a path from that maximum to each other bearer, hence causation by composition."
+meaning = "The nodes are all bearers of esse. An edge runs from a distinct bearer causing the esse of another to that other bearer. Composition reduces each path between distinct endpoints to an edge. A pair of upstream paths from the same node can therefore be extended to meet by the joining rule. Every maximum lacks an incoming edge. Connectivity then gives a path from that maximum to each other bearer, hence causation by composition."
 description = "Conditional on the four premises for one profile, using classical logic for equality. See docs/notes/maximum-causation.md."
 [argument.strong_version_needed]
 "b4987085-f7b0-4031-a795-364873d3c216" = "The paths in the graph contain all actual causes of esse between distinct bearers. PerSeComposition requires a further classification of the downstream link. No such classification is supplied by connectivity or joining."
@@ -57,7 +57,7 @@ conclusion = "A maximum shares an effect with a supplier without common ancestry
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Trace the boundary of the bearers supplied by the maximum"
 meaning = "The maximum is connected to a bearer whose esse it does not cause. Composition prevents a forward edge out of the set consisting of the maximum and those it supplies. Connectivity forces an edge into the set. Its target differs from the maximum by exclusion. The two suppliers cannot have a common ancestor because the maximum has no incoming edge and composition would put the other supplier in the set."
-description = "Requires a common effect of the maximum and another supplier. The shared effect differs from the original bearer outside the set. See docs/notes/maximum-causation.md."
+description = "For the chosen maximum the proof finds a shared effect distinct from the bearer outside its set. The conclusion says only that some maximum shares an effect with a supplier with no common ancestor. See docs/notes/maximum-causation.md."
 [argument.strong_version_needed]
 "b4987085-f7b0-4031-a795-364873d3c216" = "The boundary argument uses arbitrary links between bearers. PerSeComposition requires a further classification of the downstream link."
 

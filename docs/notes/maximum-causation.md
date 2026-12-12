@@ -10,7 +10,7 @@ A maximum has esse and nothing exceeds it in esse. Even a unique
 highest individual can have a limited causal role. The strongest
 connected rival here grants that the maximum causes something. It
 pays a precise price for denying the maximum universal scope while
-retaining exclusion and composition. **The maximum has to share an
+retaining exclusion and composition. **Some maximum has to share an
 effect with a supplier whose ancestry is disjoint from its own.**
 
 ## From one component to one source
@@ -75,6 +75,11 @@ entering it. By exclusion this edge ends at a recipient. The maximum
 and the incoming supplier therefore cause that same recipient's esse.
 If their upstream paths met, they would meet at the maximum, which has
 no incoming edge. Composition would put the supplier inside the set.
+
+For the maximum chosen in this proof the shared effect is inside its
+set, so it differs from the bearer outside. The conclusion `30f355a4`
+quantifies anew over a maximum, a supplier and an effect. It states
+no identity or difference with the witnesses of `2f9fb010`.
 
 Here are all edges at esse in the tests `eee96668`. The standing
 [profile](../../TruthCore/Causality/RootPositiveIntellectWillControl.lean)
