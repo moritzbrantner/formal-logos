@@ -1,0 +1,30 @@
+{
+  "id": "7b94d7a4-80d0-43b2-9bdc-7122ec566003",
+  "label": "Trace the first productive inputs under excluded middle",
+  "premise_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "4ed2c117-2fd5-4b62-be5b-8a4a3b06ff0e",
+    "f936bf83-64ba-4bb1-874d-881bfcc7a32a"
+  ],
+  "conclusion_statement_id": "6e766710-8994-410f-abac-4a387903128b",
+  "inference_ids": [
+    "dccda6e1-8fc7-4567-bc58-7a5982e6306f"
+  ],
+  "meaning": "In the absence of a nonempty path from the source take a minimal event in the history. No initial event can belong to the source since the last event has a distinct bearer. Each initial bearer has esse so the source causes its esse.",
+  "definition_ids": [
+    "661fd5c4-27ce-44ea-939f-685d9fffdb78",
+    "6df295d5-42f8-4fbc-bb4a-c2a531381893",
+    "7b20df90-a3d9-41c7-be8b-1d2beb5b995a",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "d8e2ed12-8089-5202-ae51-e807cf611c76",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "c19faf56-0908-5e6e-8c39-ccba40dce5d1",
+    "c4b6b69f-f9d7-4540-b29b-3d213133cbb4"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ]
+}

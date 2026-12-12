@@ -436,4 +436,5 @@ warrant: build on it or say why you depart from it.
 | 2457 | full | ACCEPT WITH QUALIFICATIONS (re-check) | Test whether a first source can be part of its effects (#143) |
 | 2458 | full | ACCEPT WITH QUALIFICATIONS (re-check) | Test whether a gapless whole can include the first source (#143) |
 | 2460 | full | ACCEPT WITH QUALIFICATIONS (re-check) | When does excluding denial give reason to believe GOD_4 exists? (#143) |
+| 2461 | full | ACCEPT WITH QUALIFICATIONS (re-check), ACCEPT (final delta) | Does the source of a teacher's existence contribute to the pupil's skill? (#143) |
 <!-- END GENERATED -->

@@ -1,0 +1,11 @@
+{
+  "id": "a968447f-bad6-4473-a23a-9dd7eadf9b32",
+  "label": "Compare productive work and an enabling condition on the same history of occurrences",
+  "argument_id": "c18901d3-6d21-4dd0-a573-100a7425970f",
+  "challenge_module": "TruthCore.Results.Causality.LearningPractice.Challenge",
+  "solution_module": "TruthCore.Results.Causality.LearningPractice.Solution",
+  "theorem": "TruthCore.Results.Causality.LearningPractice.comparison",
+  "comparator_config": "results/a968447f-bad6-4473-a23a-9dd7eadf9b32/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/learning-origin.md."
+}

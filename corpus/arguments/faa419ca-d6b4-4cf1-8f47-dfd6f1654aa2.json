@@ -1,0 +1,27 @@
+{
+  "id": "faa419ca-d6b4-4cf1-8f47-dfd6f1654aa2",
+  "label": "Trace each selected event to the source by the independence of initial bearers",
+  "premise_statement_ids": [
+    "6e766710-8994-410f-abac-4a387903128b",
+    "33a2e818-e766-40cb-bc52-61ab827b270a"
+  ],
+  "conclusion_statement_id": "f481eab0-155e-44e2-94ab-3513a9293b01",
+  "inference_ids": [
+    "f5f07448-61a7-4564-a289-fc8af4d0292c"
+  ],
+  "meaning": "A selected event without a source path has an initial event whose bearer has a distinct cause of its esse. The independence premise excludes this case.",
+  "definition_ids": [
+    "295d85a1-fb5c-4304-ab9e-7a0cf269c503",
+    "6df295d5-42f8-4fbc-bb4a-c2a531381893",
+    "7b20df90-a3d9-41c7-be8b-1d2beb5b995a",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "c19faf56-0908-5e6e-8c39-ccba40dce5d1"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ]
+}
