@@ -235,6 +235,39 @@ no evidence for applying the name. The test isolates dependence on the
 chosen alternatives as well as on the investigator's tradeoff. It does
 not settle which alternatives deserve weight.
 
+### What if both sources can be traced through their disappearance?
+
+The [combined proof](../../TruthCore/Results/Explanation/AncestryExceptions/Applications.lean)
+applies the [loss test](endpoint-loss.md) to the
+[restriction on exceptions](ancestry-exceptions.md). Withholding a
+starting mark only changes the transmission calculation. Losing an
+existence fact requires a circumstance in which that fact fails.
+Conflating these tests would reverse the lesson of the example.
+
+* In `missedStart`, assume limited gaps, survival of transmission
+  and a contingent existence fact. Some source on a path to the
+  selected target has a noncontingent existence fact. No fitting test
+  of accessible losses can trace that target from this source.
+* In `againstLimit`, suppose two distinct regional sources are each
+  identified through such tests, with each starting fact distinct
+  from its tested output. Each source fact must be contingent.
+  Neither source has an eligible predecessor. That contradicts the
+  restriction to one regional gap. Even different trials at different
+  worlds suffice. Other individuals could still be necessary.
+
+For `forkTest` label the two sources a and b and the target c.
+The two assignments have the very same reasons here. Both comparisons
+lose c. Either a survives both times or a and b take turns surviving.
+Only in the second assignment can the investigator trace c separately
+from each starting point by this method. After retaining just the cases
+passing both tests, affirmation of the **negation** of the bound and
+of the absence of a necessary concrete individual is required under
+the two accuracy aims. The latter inference depends on the restricted
+roster. I would reject the bound on independently established evidence
+of two such sources. Ordinary losses leave open whether the individuals
+are sources at all, whether the comparisons are accessible and whether
+the lost candidates really explain the outputs.
+
 ## What would justify assent
 
 Take an investigator trying both to get this question right and to
