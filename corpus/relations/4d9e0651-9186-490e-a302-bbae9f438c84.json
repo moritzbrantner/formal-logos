@@ -1,0 +1,10 @@
+{
+  "id": "4d9e0651-9186-490e-a302-bbae9f438c84",
+  "label": "Test whether the appraisal of a possessed good supplies a preference",
+  "subject_kind": "result",
+  "subject_id": "1ffc8404-7556-4de4-b1e8-396e9aa8cb83",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "69bbed47-72f4-4ca0-a925-05f7969cfa03",
+  "note": "The comparison tests the move to preference for rest at a form presenting a possessed good."
+}

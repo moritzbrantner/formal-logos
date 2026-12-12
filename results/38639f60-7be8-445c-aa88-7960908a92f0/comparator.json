@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.AppraisalInclination.Challenge",
+  "solution_module": "TruthCore.Results.Causality.AppraisalInclination.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.AppraisalInclination.willFromResponse"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

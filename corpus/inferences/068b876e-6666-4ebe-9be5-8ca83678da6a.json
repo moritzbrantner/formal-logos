@@ -1,0 +1,12 @@
+{
+  "id": "068b876e-6666-4ebe-9be5-8ca83678da6a",
+  "label": "Project the appraisal from the selected form (inference)",
+  "input_statement_ids": [
+    "63d70dc0-bf7b-41ad-9ac6-ed058616060d"
+  ],
+  "output_statement_id": "700215cd-e9b9-465c-9075-fd6583f197eb",
+  "rule": "Supply the selected form as witness",
+  "meaning": "Keep the appraisal and drop the conditions on responses.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

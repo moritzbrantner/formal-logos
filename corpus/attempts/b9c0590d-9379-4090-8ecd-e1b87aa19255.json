@@ -1,0 +1,22 @@
+{
+  "id": "b9c0590d-9379-4090-8ecd-e1b87aa19255",
+  "label": "Can the same intellect judge a response better without any preference?",
+  "date": "2026-12-12",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "statement_ids": [
+    "090be689-b77f-51a1-9d5d-caf339169e4b",
+    "66aecdd7-ea4e-55c6-9377-10db08893854",
+    "69bbed47-72f4-4ca0-a925-05f7969cfa03",
+    "b4351980-4d62-4fdb-bbc0-3f22a65049c2",
+    "2537adb1-fca8-4a76-93a7-18a688cb4507"
+  ],
+  "summary": "At fixed possession, every matched assessment admits equal preference. With the inclusion rule, a strict preference somewhere in the comparison is equivalent to preference for rest. This yields GOD_4 HAS_WILL_1 under the appraisal, intellect, inclusion, preference and recognition premises. The second case leaves another response without preference. See docs/notes/appraisal-inclination.md.",
+  "blocker": "Does the bearer prefer any response to another under the aspect it apprehends? The same judgments and available responses leave this open. Test whether the bearer prefers the response itself when the result stays fixed.",
+  "evidence": [
+    "1ffc8404-7556-4de4-b1e8-396e9aa8cb83",
+    "38639f60-7be8-445c-aa88-7960908a92f0",
+    "b62483ef-5e74-4014-8fb0-7f93cb3caa90",
+    "b9f5b28a-ce04-4ceb-9f9a-76f0a3406b33"
+  ]
+}

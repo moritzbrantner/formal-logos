@@ -1,0 +1,11 @@
+{
+  "id": "b62483ef-5e74-4014-8fb0-7f93cb3caa90",
+  "label": "Test the rule for appraised forms at two forms",
+  "argument_id": "26c0dfeb-27cb-467f-ac39-12d459622afd",
+  "challenge_module": "TruthCore.Results.Causality.AppraisalInclination.Challenge",
+  "solution_module": "TruthCore.Results.Causality.AppraisalInclination.Solution",
+  "theorem": "TruthCore.Results.Causality.AppraisalInclination.tests",
+  "comparator_config": "results/b62483ef-5e74-4014-8fb0-7f93cb3caa90/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/appraisal-inclination.md."
+}
