@@ -1,0 +1,18 @@
+{
+  "id": "d71b5b60-486f-4cf2-ab40-54f3d614b815",
+  "label": "A loss of exercise that reveals the contribution of the selected bearer",
+  "paraphrase": "For any exercise table and respect assignment, suppose the matched loss test holds for an input and a stroke that is a productive contributor to a result in one step. Removing exercised records that use the input as a contributor leaves no supply of that stroke from the same basis for `Supply`. The input bearer acts through this stroke. Both bearers have `Credit` for the result in its assigned respect.",
+  "lean_declaration": "TruthCore.Causality.MatchedExercise.Criterion",
+  "definition_ids": [
+    "e1786d53-ea43-41c7-a965-445ce0d537b8",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "800637b5-8f4b-54ea-865d-c4fd444d1632",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "99ce5669-b1db-4613-9d17-2b57251129e4",
+    "7b20df90-a3d9-41c7-be8b-1d2beb5b995a"
+  ],
+  "disambiguation_ids": [
+    "a375e21b-420a-5ee5-9e64-c816eacd74d4",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7"
+  ]
+}

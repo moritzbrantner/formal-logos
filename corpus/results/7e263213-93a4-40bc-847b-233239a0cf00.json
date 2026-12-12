@@ -1,0 +1,11 @@
+{
+  "id": "7e263213-93a4-40bc-847b-233239a0cf00",
+  "label": "Test the same lost exercise under immediate and mediated attribution",
+  "argument_id": "51553cc8-5987-42d0-8adc-b6577a02212f",
+  "challenge_module": "TruthCore.Results.Causality.MatchedExercise.Challenge",
+  "solution_module": "TruthCore.Results.Causality.MatchedExercise.Solution",
+  "theorem": "TruthCore.Results.Causality.MatchedExercise.controls",
+  "comparator_config": "results/7e263213-93a4-40bc-847b-233239a0cf00/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst controls. The choice of attribution and the identification of the result with esse remain open. See docs/notes/matched-exercise.md."
+}

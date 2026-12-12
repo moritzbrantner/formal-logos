@@ -1,0 +1,14 @@
+{
+  "id": "e1786d53-ea43-41c7-a965-445ce0d537b8",
+  "label": "Loss of a supplied exercise with the recorded enablers held fixed",
+  "term": "matched loss of exercise",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.MatchedExercise.Matched",
+  "definition": "In a coherent table `m : Exercise` the selected input u occurs in `m.actual`. A different event t has inductive supply in the exercised records. In an allowed comparison both u and t are absent. Every input in the initial set `I` other than u remains present. Each exercised group is jointly sufficient throughout the allowed scenarios and retains every enabler in this comparison.",
+  "note": "Analyst test with attribution deferred. An additional outgoing step certifies occurrence of t in `m.actual`. The input need not belong to `I`. Selection of the records, the seed set, the admissibility of the comparison and the inventory of enablers need independent warrant. See docs/notes/matched-exercise.md.",
+  "definition_ids": [
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "800637b5-8f4b-54ea-865d-c4fd444d1632",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35"
+  ]
+}

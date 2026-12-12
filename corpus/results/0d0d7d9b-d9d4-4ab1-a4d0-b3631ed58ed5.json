@@ -1,0 +1,11 @@
+{
+  "id": "0d0d7d9b-d9d4-4ab1-a4d0-b3631ed58ed5",
+  "label": "Trace loss in an allowed scenario to a productive input of the very stroke",
+  "argument_id": "a70871da-4557-472f-9fe3-d85239d1d6eb",
+  "challenge_module": "TruthCore.Results.Causality.MatchedExercise.Challenge",
+  "solution_module": "TruthCore.Results.Causality.MatchedExercise.Solution",
+  "theorem": "TruthCore.Results.Causality.MatchedExercise.criterion",
+  "comparator_config": "results/0d0d7d9b-d9d4-4ab1-a4d0-b3631ed58ed5/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional analyst criterion. No identification of the result with esse. See docs/notes/matched-exercise.md."
+}

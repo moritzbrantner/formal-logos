@@ -1,0 +1,58 @@
+# Analyst tests of input 3 of 4fa57ac9. Attribution deferred.
+[batch]
+vocab = "TruthCore.Causality.MatchedExercise"
+results = "TruthCore.Results.Causality.MatchedExercise"
+
+[[statement]]
+id = "A loss of exercise that reveals the contribution of the selected bearer"
+lean = "Criterion"
+disambiguations = ["a375e21b-420a-5ee5-9e64-c816eacd74d4", "79644a0a-db5b-5497-bb47-9f96d14cdae7"]
+definitions = ["e1786d53-ea43-41c7-a965-445ce0d537b8", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "800637b5-8f4b-54ea-865d-c4fd444d1632", "c9d479bb-308a-5a2b-9755-ddc0170d4e35", "99ce5669-b1db-4613-9d17-2b57251129e4", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a"]
+paraphrase = "For any exercise table and respect assignment, suppose the matched loss test holds for an input and a stroke that is a productive contributor to a result in one step. Removing exercised records that use the input as a contributor leaves no supply of that stroke from the same basis for `Supply`. The input bearer acts through this stroke. Both bearers have `Credit` for the result in its assigned respect."
+
+[[statement]]
+id = "When loss of a stroke favors attributing the being of a recipient to a maximum"
+lean = "Test.Controls"
+definitions = ["e1786d53-ea43-41c7-a965-445ce0d537b8", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "800637b5-8f4b-54ea-865d-c4fd444d1632", "c9d479bb-308a-5a2b-9755-ddc0170d4e35", "99ce5669-b1db-4613-9d17-2b57251129e4", "7b158d6c-7549-47f5-92f0-51d648a1d24a", "4585408e-9bf5-4452-969d-ee9028ca9f90", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "a375e21b-420a-5ee5-9e64-c816eacd74d4", "79644a0a-db5b-5497-bb47-9f96d14cdae7"]
+paraphrase = "In the three coherent rows of `trial` the records are jointly sufficient, the supplied stroke is a contributor to the result and the stroke disappears with both switches off. The source and agent stay present and the result persists. With the gate restored only `latch` recovers the stroke. Only `relay` meets the matched test and carries the contribution through the stroke. `doubleLatch` matches every occurrence in `relay`. The recipient exists at every world in the fork. Attribution through intermediaries outside esse can leave input 3 false. At esse the two accuracy aims select assent to input 3 with `relay` and attribution through intermediaries. They select its negation with immediate attribution in every row and with attribution through intermediaries in `doubleLatch`. Keeping both policies for `relay` or both mechanisms matching on all occurrences with attribution through intermediaries permits all three answers."
+
+[[argument]]
+id = "Trace loss in an allowed scenario to a productive input of the very stroke"
+theorem = "criterion"
+sense_bridges = [{term = "JOINT_CAUSE_VERSUS_MEMBERSHIP_EDGE_EXERCISE", from = "JOINT_CAUSE_VERSUS_MEMBERSHIP_EDGE_EXERCISE_2", to = "JOINT_CAUSE_VERSUS_MEMBERSHIP_EDGE_EXERCISE_1", statement_id = "A loss of exercise that reveals the contribution of the selected bearer", role = "conclusion"}, {term = "PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL", from = "PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL_3", to = "PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL_1", statement_id = "A loss of exercise that reveals the contribution of the selected bearer", role = "conclusion"}]
+premises = []
+conclusion = "A loss of exercise that reveals the contribution of the selected bearer"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Transport surviving derivations to the comparison and trace the resulting loss"
+meaning = "An independent derivation would still realize the stroke by joint sufficiency and the retained enablers. The deletion result locates a productive path from the selected bearer. Follow the outgoing step to the same result."
+description = "Conditional analyst criterion. No identification of the result with esse. See docs/notes/matched-exercise.md."
+
+[[argument]]
+id = "Test the same lost exercise under immediate and mediated attribution"
+theorem = "controls"
+sense_mixing_control = true
+premises = []
+conclusion = "When loss of a stroke favors attributing the being of a recipient to a maximum"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare licensed assignments of causes and apply the two aims of accuracy"
+meaning = "Immediate attribution retains just the assignment without the source as a cause of the recipient. Attribution through intermediaries retains just the other assignment for `relay` and just the immediate assignment for `latch` and `doubleLatch`. The causal premise varies with the assignment."
+description = "Analyst controls. The choice of attribution and the identification of the result with esse remain open. See docs/notes/matched-exercise.md."
+
+[[relation]]
+id = "Test the productive role a maximum could play through an intermediary"
+subject_kind = "argument"
+subject_id = "Trace loss in an allowed scenario to a productive input of the very stroke"
+predicate = "tests"
+object_kind = "statement"
+object_id = "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7"
+note = "In the mediated account a contribution to the exercise reaches its result. The test leaves causal attribution and the respect of that result open."
+
+[[relation]]
+id = "Test assent to causation by a maximum at esse on the two assignments of causes"
+subject_kind = "argument"
+subject_id = "Test the same lost exercise under immediate and mediated attribution"
+predicate = "tests"
+object_kind = "statement"
+object_id = "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7"
+note = "The policies differ over the one further link from the maximum to the recipient."
