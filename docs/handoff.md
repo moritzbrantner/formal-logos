@@ -17,7 +17,7 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ### What shows that an exercise borrows the existence it supplies?
 
-The 2026-12-12 checkpoint on `research/esse-borrowing` at `09686c9ea`
+The [reviewed](reviews/pr-2452.md) checkpoint in [#2452](https://github.com/moritzbrantner/formal-logos/pull/2452)
 for [#2316](https://github.com/moritzbrantner/formal-logos/issues/2316)
 includes a [contributor test](notes/contractive-borrowed-power-1378.md#does-loss-of-the-exercise-identify-the-role-of-existence-2316-2026-12-11)
 that supports `e25ee66e` given an exercise matching the selected source.
