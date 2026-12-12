@@ -4666,3 +4666,54 @@ I inspected the vocabulary, Challenge, Solution, spec, graph records, Comparator
 # Delta review of c97bd3265
 
 **ACCEPT. No new P1 or P2.** I checked the connection plan added to 3b9e0cd1 since 7f00809cd. The spec and generated statement agree. The plan targets 8626f8a5 through `DirectRootSupply.godExists` (3072e9df). The cited result still requires the maximum causal rule and the full naming conditional along with its other inputs. A defense about one actual source would have to cover the universal scope of those inputs to use that theorem. The plan leaves this work open. Equal success rates in the ancestry rows preserve their relative weights. No inference from a reason to assent to the truth of the conclusion is claimed. This is planned work for 2dabeac8. The delta changes no proof or support edge.
+
+---
+pr: pending
+title: Identify the extra source paths and ancestry coverage required by the two stronger premises
+kind: full
+reviewed: challenge at 1c58220df5d06fa5e88701eb384c5598b0a7ee72 against 91ea600d8bd72c0df65e2f7d51787de30b258652, scoped delta at f9f697b75 against bf0fbd1cd and handoff re-check at 7deb0cff9
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (handoff re-check)
+repairs: P2 on the relative strength of the two bundles corrected and re-checked at 7deb0cff9
+records: 103a7413, 642db1d5, b87a1eba, e494dae1, e770c8f3, ec231264, 49210ea4, 6262dcc2, ac085175, b64eecdd, 1f84f9dd, 3251c1f7, a244cec6, 7bf8443b, 8520c654, ca38bdd3, d5f9c97a
+---
+
+# Independent semantic challenge of the two differences
+
+**ACCEPT. No P1 or P2 findings.** The comparisons identify where stronger premises enter the earlier routes. They do not establish that the investigator has evidence for those premises.
+
+## Transmission
+
+In 1f84f9dd the graph, earlier truth requirement, world and family are fixed. If a contingent existence fact occurs, 8520c654 selects one such eligible target before considering any nonempty removal. The escaping source may depend on the removal. The proof uses `AncestryExceptions.trace` from the proof of 3b5b575e with zero-length paths included and `ordinary` (755e77f3). A source reaching the target need have no nonempty path if it is the target itself.
+
+If there is any permitted nonempty removal, a path escaping it also works for the empty test. The additional condition alone then implies 38751201. The proof never combines incompatible choices of target. If the family is empty or contains only the empty set, the extra condition still asks for an eligible target given contingency. It can allow a target reached by no sources. Ordinary determination e3912d37 supplies a target that passes the empty test. Without contingency all three requirements hold vacuously.
+
+The successor control a244cec6 uses `ContributionDescent.checks` (663d6bb6) and the existing regress assignment. Every x has an incoming arrow from x+1. Ordinary and stronger determination fail for both families. The extra condition holds for the empty family and fails for the family containing just {0}. Thus it differs both from the stronger proposition and from the implication from ordinary to stronger determination. The previous single-origin counterexample in 5fd9b8e5 supplies the separate failure of the converse when ordinary determination holds. The difference is genuine across the stated domain. It gives no independent second piece of evidence in the nonempty-removal case.
+
+## Ancestry
+
+In 3251c1f7, `ofUniversal` (2eeec085) gives limited ancestry. `AncestryEvidence.Covered` supplies the exact incoming-arrow test. Conversely, split on membership in the one set witnessing 336f7f4b. Any member belongs to the union, even with no closure assumption on the family. The extra empty option contributes no members. Individuals outside that witness retain coverage from the limited premise.
+
+The union can exceed every allowed set. For `single region` every singleton is allowed, so coverage on the union already asks for universal ancestry. Transmission tests each individual removal separately. The fork of 5fd9b8e5 survives each permitted removal for the whole region but would lose both inputs if their union were withheld. No common surviving source is inferred.
+
+## Registration and scope
+
+The ordered arguments of b64eecdd include the three implicit types, arena, world and concrete predicate for all fields, and the family for the stronger and additional conditions. The implication reuses 755e77f3. The biconditional has no background. For 38bb8bf4, `CheckStrength.fieldBinding` compares the ordered applications with parameters from the shared telescope. The constructed arena and projected concrete predicate in the weaker field cannot be substituted as independent parameters while preserving this comparison without extra assumptions. The specialized equivalence remains a registered result with the diagnostic link 6262dcc2. I agree with the note and draft on the scope of the generic certificate.
+
+I checked the cited earlier uses of a96fb7a4. `firstConcrete` and `minimalConcrete` use ancestry to rule out contingency at the selected minimum. `sourceOnPath` uses it at the source, including via the temporary population in `ExistenceDesignation.source` and on the contingent branch of 67e29238. The old premises give no protection against exempting that very individual. The new comparison explains why merely changing coverage would lose the inference to the necessary individual or root.
+
+I inspected the Lean declarations, Challenge, Solution, spec, records, Comparator configurations, checker, note and handoff draft. This scoped semantic review adds no build, binding, certificate execution, attribution or frontier evidence.
+
+---
+
+# Delta review of f9f697b75 and handoff re-check at 7deb0cff9
+
+**ACCEPT after one P2 repair. No P1 findings.**
+
+`everyCandidate` holds for any region R. For each x the intersection of {x} with R has at most one member. Hence x lies in the union of permitted exceptions, even outside R. The additional coverage test in 3251c1f7 therefore checks every contingent existence fact for this family. The reverse implication simply restricts universal ancestry. Allowing each singleton separately does not authorize withholding all marks together.
+
+`nonemptyRemoval` assumes the family contains a set with a member. A family containing just the empty set would not suffice, as the successor control illustrates. The proof uses 1f84f9dd and keeps the eligible target provided by 8520c654. For one permitted nonempty removal it takes an escaping source and uses `trace` to obtain the ordinary mark from that same source. The remaining removals are covered by 8520c654 itself. This establishes equivalence to the additional path condition under the stated restriction. It gives no converse from ordinary determination alone.
+
+**P2, repaired.** The original handoff called the combined route weaker. Consider `ExistenceAncestry.Control.test false` in b6632b24. The sole arrow runs from the necessary individual to the contingent one. Ordinary determination and universal ancestry hold, yet withholding the only source leaves no mark. Conversely, the first fork in 5fd9b8e5 passes the regional test on the whole roster despite a gap. The text at 7deb0cff9 correctly distinguishes weaker ancestry from stronger transmission. It assigns no ordering to the bundles.
+
+I checked the supplied output for b64eecdd. It reports verified exact factorization and an unresolved converse in that comparison. The separate strictness example remains distinct from those checker fields. The two corollaries are worked applications outside the registered Challenge. I ran no builds or certification commands.
