@@ -41,7 +41,10 @@ teachers warrants that preference here. The bridge
 [startsAtSource](../../TruthCore/Results/Causality/LearningPractice/Applications.lean)
 proves that it is equivalent to requiring **at each start** that the
 bearer is the giver and that this giver has no distinct cause of its
-being. Where there is no start this says nothing. The strongest case
+being. The equivalence alone says nothing where there is no start.
+On the route, accessibility `4ed2c117` with excluded middle gives a
+start for each selected event by the minimum argument in `origin`.
+The strongest case
 for it would trace every line to an exercise of the independent giver,
 for instance through powers received and put to work. A dependent
 teacher's exercise must then have an earlier productive input. Merely
@@ -131,8 +134,8 @@ separate three questions.
    gives no reason by itself to choose any particular answer.
    `oneBranch` restricts the enabling case to the coach's improvement.
    The source reaches it even though an initial contributor depends
-   on the source for being. The equivalence above is specific to the
-   selections tested.
+   on the source for being. The `required` equivalence is specific to the
+   two histories tested.
 2. `route` applies the actual general proofs and the remaining inputs
    of `5cfae543` to the same structure. Given the start condition,
    excluded middle and naming `1ec205ed`, it reaches GOD_4 `8626f8a5`
