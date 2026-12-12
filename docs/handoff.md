@@ -56,8 +56,9 @@ findings. This is a local checkpoint. The original X1 checkout is unchanged.
   scale, requiring exclusive, invariant and permissive realization with
   existence through realization excludes contingent individuals, conflicting
   with the producer argument under coherence.
-- For #2316, [the contributor test](notes/contractive-borrowed-power-1378.md)
-  advances `e25ee66e` upstream of `7ff89ef4`. Losing a derivation after
+- For #2316, [PR #2452](https://github.com/moritzbrantner/formal-logos/pull/2452)
+  gives [the contributor test](notes/contractive-borrowed-power-1378.md)
+  supporting `e25ee66e` upstream of `7ff89ef4`. Losing a derivation after
   removing an input does not by itself distinguish constitution from
   enablement. This concerns actual productive dependence independently
   of how value is ranked.
