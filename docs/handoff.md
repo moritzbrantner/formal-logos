@@ -22,7 +22,8 @@ Check for independent evidence that the source supplies the operative
 power when a secondary specifies this effect.
 
 The [local assignment check](notes/root-judgment.md#local-assignment-check-on-transfer)
-at `5b5e80fc1` keeps the producer's skill rank. Adding source credit
+at `5b5e80fc1`, [reviewed through `f66f82935`](notes/foundation-comparison-review.md#the-producers-skill),
+keeps the producer's skill rank. Adding source credit
 at the supporter and recipient, both below the source in skill, still
 leaves the producer's own skill outside transfer. Check this case
 before assigning further work on the recipient. At `8cc1e255a`,

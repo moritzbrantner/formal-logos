@@ -5389,3 +5389,64 @@ between marks remains a separate choice. Local build and the three
 axiom checks passed. The two sentences on naming distinguish the
 conditional premise from the existence claim. No new registered result
 or claim about physical application.
+
+## The producer's skill
+
+Local assignment check for `5cfae543` and `b26c10a0`, [decision](root-judgment.md#local-assignment-check-on-transfer).
+Independent challenge and fresh re-check by Claude Opus 5.5 high.
+These reports cover the local exercise outside PR #2460.
+
+### Challenge of 87818e31a
+
+ACCEPT WITH QUALIFICATIONS
+
+Scope: revision 87818e31a, the handoff change, the new note section "Local assignment check on transfer" and RootJudgment/Applications.lean as shown. I relied on the reported build and axiom output (propext only). I did not run defended().
+
+Positive case. The delta keeps the parent's senses and models. It uses the same TransferRole roles, the same one-world scene, the same esse grounds, the same skill order and the same component. application supplies exactly the ten non-transfer premises of 5cfae543 in both trials. Excluded middle enters only as a hypothesis. Root, dependence and naming are checked rather than assumed. The claim that "only the producer's skill is missing" matches the universally quantified conjunct over x and r. The producer theorem shows that no attribution respecting d5a94eb1 at this ranking can repair that gap. The note correctly marks d5a94eb1 as extra to 5cfae543.
+
+The empty-predicate result is correctly limited to sufficiency. It is explicitly denied as evidence that GOD_4 is empty. 5cfae543, 8626f8a5 and the conditional assessment stay unchanged. The local check is not registered as a result.
+
+Strongest rival and worth. The decisive point holds without d5a94eb1. Universal transfer needs every bearer, so credit at the recipient alone can never restore 0b0d4c5e. d5a94eb1 only blocks the further repair at the producer under the rival's ranking. That obstacle is analytic from the stipulated order. The note concedes this: repeating the implication adds nothing. The redirected investigation is still worth doing. It asks for an independent reason for source responsibility for the producer's own skill, and whether d5a94eb1 fits CAUSE_2. That is the live question. A recipient-only assignment is not.
+
+Findings, with the smallest repair for each:
+
+1. Handoff regression of prior Finding 2. The old line named the owner (InquiryAccuracy), the import direction and the three duplicates to delete. The new line, "Local integration shares the three accuracy declarations through InquiryAccuracy", reports the outcome without a commit or the removal. If the PR and research/foundation-comparison land separately, the redeclaration failure can return.
+   Repair, if the consolidation is done: "At 5b5e80fc1 InquiryPresence imports InquiryAccuracy and no longer declares accuracy, Permitted or AssentRequired; namespace unchanged."
+   Repair, if it is not done: restore the old instruction.
+
+2. Provenance. The section cites "[four-role rival](perfection-return.md) b0e72763". Earlier in the same note, b0e72763 links to causal-perfection-transfer.md#shared-background-tests-and-surviving-rival. perfection-return.md records its controls as 8b935c1d, and the Lean draws its background from PerfectionReturn.checks.
+   Repair: cite "b0e72763 (causal-perfection-transfer.md#shared-background-tests-and-surviving-rival), background via 8b935c1d (perfection-return.md)".
+
+3. Precision, not blocking. The handoff phrase "at both lower ranks" leaves open which ranks are meant.
+   Repair: write "at the supporter and recipient, both below the source in skill".
+
+Claim types:
+- application and producer: local formal checks, sufficiency only.
+- The next-assignment decision: provisional methodological judgment.
+- No change to the 0b0d4c5e, 4991364a or f56b2ee7 types.
+
+The local integration status is unverified from the material shown. The prior verdict in pr-2460.md is unaffected. There is no blocker once Finding 1 is confirmed.
+
+### Re-check of f66f82935
+
+ACCEPT WITH QUALIFICATIONS
+
+Scope: f66f8293 handoff and note hunks, commit 8cc1e255a, the registry entries and grep output as shown. I relied on the reported build output.
+
+1. Resolved. The handoff now names 8cc1e255a. The diff shows that commit creating InquiryAccuracy.lean in namespace TruthCore.Explanation.InquiryPresence. It also deletes accuracy, Permitted and AssentRequired from InquiryPresence, which now imports InquiryAccuracy. Citing 8cc1e255a rather than my suggested 5b5e80fc1 (the assignment check) is correct. Qualification: nothing shown confirms that 8cc1e255a is in both the PR and research/foundation-comparison.
+
+2. Resolved. The anchor matches the heading at line 128. b0e72763 is the secondary-only rival and cites causal-perfection-transfer.md. 3fcbe642 records theorem PerfectionReturn.checks and argument 107b41e6, which concludes 8b935c1d. Qualification: the grep output for line 89 omits its file name.
+
+3. Resolved. At skill the ranks are source 4, supporter 3 and recipient 1. The Lean comment still says "both lower ranks". This does not block, since the Lean is unchanged.
+
+The decision and claim types are unchanged.
+
+### Disposition
+
+Accepted with qualifications. The published branch introduced
+`InquiryAccuracy` in `c52f6db6e`. Only the local integration needed
+`8cc1e255a` to replace the other declarations with that import.
+Line 89 belongs to [the return comparison](perfection-return.md).
+The local application compiled at `5b5e80fc1`. Its only reported
+axiom was propositional extensionality, with excluded middle an
+explicit input. The separate producer lemma used no axioms.
