@@ -83,6 +83,36 @@ and grade principles at esse, transfer to perfections, component
 exclusion and the full naming rule, among its
 [explicit inputs](../specs/producer-root.toml).
 
+### Can a value rule replace an earlier individual?
+
+The [ancestry comparison](notes/existence-ancestry.md) isolates the
+commitment needed for one route to a necessary concrete individual
+(`b19ffd92`). Under agreement of existence facts, factivity at every
+world, well-foundedness of reasons here and a contingent existence
+fact, it suffices to have a path to each contingent existence fact
+from a contingent existence fact or a concrete individual's existence
+fact (`a96fb7a4`). The path need not identify a producer.
+Add `2aa97789` for a necessary actual root (`d516423a`).
+
+Under the same agreement and conditions on reasons, a populated
+account in which every actual concrete individual could be absent
+must have a gap in that ancestry. A rule for realizing a whole
+population can give reasons of a different kind. But [selection by
+value](notes/value-selection.md) has a limit. Suppose a single scale
+ranks the candidates, each world realizes exactly one undominated
+candidate and no other, every symmetry of the ranking preserves the
+outcome at each world, and existence tracks membership in that outcome.
+Then no individual is contingent. With agreement this conflicts with
+the contingent existence fact on the first route. The test applies
+equally to personal choice confined to those comparisons.
+
+I would keep ancestry open for a first population. A rule can specify
+eligible outcomes and leave the choice among ties to a further act
+or draw. This preserves a question about which outcome occurs. The
+next test compares a necessary beginning, a brute beginning and a
+regress on the same evidence of later production. It should identify
+what can discriminate the alternatives at the proposed beginning.
+
 ## Coherence and tooling
 
 - Merged since 2026-12-09: the lexicon gate on changed prose (#2417), no new debt and the scout's rule (#2425), committed reviews and `truth reviews` (#2429), the definitional-refutations audit (#2418, #2427), rivals in the corpus's own senses (#2430).
@@ -93,7 +123,7 @@ exclusion and the full naming rule, among its
 
 - Which #2145 lane follows lane 1.
 
-## X1 checkpoint and next step
+## Earlier X1 checkpoint
 
 On `research/x1-stopping` at `25c54bbb5` against `ca2ae0d42`, the
 [matched comparison](notes/abstract-value-foundation.md#matched-comparison)
@@ -105,9 +135,8 @@ bare accounts tied. The law may explain a realization which settles who
 exists. Requiring a producer for such a reason would exclude this pattern.
 Its warrant and the agency of a concrete source remain open.
 
-Next, test whether fixed value rankings determine a population under
-exclusive permissive realization. Apply the same standard to a chooser
-restricted to that information. Further local work on
+The [selection test](notes/value-selection.md) above now addresses
+fixed rankings under exclusive permissive realization. Further local work on
 `research/foundation-comparison` is outside this checkpoint. The planned
 connection from `4896e084` to `65805e5a` needs a reason to carry independence
 from existence to favouring. Keep #2145 lanes 2–5 deferred.
