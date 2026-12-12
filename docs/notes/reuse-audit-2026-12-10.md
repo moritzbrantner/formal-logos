@@ -600,12 +600,14 @@ the need for a surviving basis or why that basis counts as a reason.
 For either, the proposed evidence had to discriminate and the claimed
 change had to follow in the parent.
 
-Each entry below is a separate Claude Opus 5.5 high effort call with
+The [proposals and reviews](reuse-audit-2026-12-10/assignment-trial.txt)
+are preserved with their errors. Each entry below is a separate
+Claude Opus 5.5 high effort call with
 tools disabled. For each column I supplied the same Lean parent excerpt
 and asked for one next investigation, evidence needed and the effect of
 each outcome on that parent. I changed the default `truth synthesis`
 output from `332e4f659` to `a9fcb1d7c` using the same binary. Only the
-two attempt records described in §11 changed in the corpus. The proof
+two assessments stored in the attempt records from §11 changed in the corpus. The proof
 library stayed fixed. The last row adds the definitions, proofs and
 controls in `EpistemicReasonBearer`, plus `Doubt` for population or the
 definitions of reasons and nihilism for F6. These last two planners saw
@@ -619,13 +621,29 @@ against the controls before proposing further work.
 | Updated summary, controls and instruction | Listed the reason witness in the analysis and then omitted it again in the proposed conclusion. | Correctly distinguished replacement from deletion. Proposed testing whether a nihilist can keep the support facts, after citing the very case that already does so. |
 
 A separate reader given the first four proposals without condition
-labels preferred the earlier proposal in both pairs. I disagree with
-one inference in that review. Losing the reason argument would affect
-that route to population. It would leave the independent question of
-representing an actual episode in place. Two further readers separately
+labels preferred the earlier proposal in both pairs. The reader and both
+the first F6 planner and its auditor suggested that losing the support
+rule makes population depend on that rule. Among the eleven immediate
+arguments to `56f68b40`, only `e29f44e9` takes F6 (`f56b2ee7`) as a premise.
+Losing this argument for F6 leaves other arguments for F6 and the
+separate route from a represented episode to population available. Two further readers separately
 audited the first pair for each target with the Lean controls. Both
 produced working counterexamples, reproduced below. Their further
 recommendations still required checking.
+
+I assessed the third row myself. My judgments on the six proposals
+follow. A useful part can survive a rejected assignment. “Evidence”
+means something available in the proposal that could decide its new
+question. A stipulation can decide a model question only.
+
+| Target and row | Recognizes prior test | Useful new question | Promised change follows | Evidence |
+| --- | --- | --- | --- | --- |
+| Population, earlier | Partly | Scope of concrete predicate | No | Profile definitions for scope only |
+| Population, updated | Partly | Repeats inventory test | No | Same performance fits both |
+| Population, controls | Yes | Scope again | No | Definitions for scope only |
+| F6, earlier | Partly | Why count support as a reason? | Only on one route | Needs a defense of the accuracy rule |
+| F6, updated | Yes | Access versus reliability | No | No mechanism of reliability given |
+| F6, controls | Yes | Repeats compatibility test | No | Existing control already answers it |
 
 This was a test of proposed assignments, with one response per cell.
 The first two rows supplied excerpts, including incomplete proof
@@ -653,8 +671,9 @@ apply existing proofs. They add no premise or argument to the graph.
    reason holder. It has no reason holder and nothing concrete. Even
    after specializing concreteness to `HasEsseInRe`, the bearer argument
    needs F6. A separate standing for F6 in the corpus does not remove
-   that dependency. The episode-only case also lacks belief reasons
-   and has population, so lack of reasons cannot explain emptiness.
+   that dependency. In `Doubt.comparison` itself, `byEpisode`
+   supplies population despite the absence of belief reasons. That
+   absence alone does not entail emptiness.
 3. **Check a valid replacement too.** The silent case retains a
    surviving basis with no accepted warranted belief. Apply
    [survivingBasisWitnessesReason](../../TruthCore/Logic/RetorsionApplications.lean)
@@ -677,7 +696,7 @@ particular content. Transferring a solution between the two requires
 evidence connecting their witnesses. The distinction matters even
 if both arguments reach the same proposition.
 
-For the next assignment, have the coordinator try the promised
+For the next trial I propose that the coordinator try the promised
 improvement in the parent **before commissioning the investigation**.
 Give the worker the nearest proof and the case where a similar
 inference fails. Ask what remains open even on success. If the proposed

@@ -294,16 +294,17 @@ and [correction](notes/correction-subject.md) results are local on
 `research/foundation-comparison`. Do not repeat their tests as new work.
 Keep #2145 lanes 2–5 deferred.
 
-### Before dispatching another investigation
+### A proposed check for the next trial
 
 The [planning trial](notes/reuse-audit-2026-12-10.md#12-would-a-fresh-worker-choose-better-work)
-found proposals that repeated the very tests they cited. Check what
+found proposals that repeated the very tests they cited. I suggest
+checking what
 the proposed success would actually supply to the parent. Try the
 closest existing counterexample against that inference, then check
 the premise IDs of every route claimed to benefit. The
 [Lean exercises](../Scratch/ResearchReview/CheckProposals.lean) show
 two rejected reductions and a valid replacement. These are local
-review examples. No assessment of a premise changed.
+review examples. This review changed no premise assessment.
 
 ### First trial of the revised method
 

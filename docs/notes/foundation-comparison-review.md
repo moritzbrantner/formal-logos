@@ -4902,3 +4902,51 @@ You are right: the earlier reviewer's remark was incorrect.
 ## Remaining substantive problems
 
 None.
+
+
+---
+pr: pending
+title: Planning trial and the three checks of proposed reductions
+kind: full
+reviewed: bcb649f2e
+reviewer: independent methods reviewer, Claude Opus 5.5 high
+verdict: Draft corrections requested, Lean examples confirmed
+repairs: Named the F6 scope error and compared the six proposals on the planned criteria. Clarified attribution, the changed assessments, the advisory scope and the source of the episode-only result.
+records: none
+---
+
+## Planning trial on two propositions
+
+The [planner and reviewer reports](reuse-audit-2026-12-10/assignment-trial.txt)
+are trial data. The following report checks the interpretation of those data.
+
+**Corrections**
+
+1. **Name the disputed inference** (§12, "I disagree with one inference"). As written it is unidentified. The inference is that F6 failing makes the existence premise conditional. Three sources made it:
+   - the judge (Proposal 3, iii)
+   - planner F6 A
+   - the F6 C review
+
+   The premise lists show that only `e29f44e9`, one of eleven routes to `56f68b40`, uses `f56b2ee7`. Losing F6 removes that route only. Cite those IDs here.
+
+2. **Policy scope.** The plan says "No adoption of new policy." The handoff's imperative checklist reads as a standing dispatch rule, as does "have the coordinator try … before commissioning." That rule rests on one response per cell. Recast both as a proposal for the next trial.
+
+3. **Terminology.** §12 first says "attempt records" changed, then "updated assessments." The handoff says "No assessment of a premise changed," yet two assessment files did change between rows. Use one term throughout, and write "This review changed no premise assessment."
+
+4. **Unblinded third row.** The judge never saw the third-row proposals, so those cells are the author's verdicts. Say so. The plan also asked for four separate marks per proposal:
+   - whether the prior test distinguished
+   - whether the open question could change the reasoning
+   - return to parent
+   - whether evidence is available
+
+   The draft gives prose instead. Either report the marks or note the departure.
+
+5. **Minor.** Exercise 2's final claim (episode-only population without reasons) comes from `comparison` (`byEpisode` and the nihilism conjunct), not from the exercise. Attribute it there.
+
+**Checked, no issue**
+- The A/B/D row assignment matches the outputs.
+- The judge's preference for the earlier proposal is correct in both pairs (2 > 1, 3 > 4).
+- Exercise 1 is `warrantControls` conjunct 3. It refutes B's narrowing to `6280fbf0` plus `6b4e3331`.
+- Exercise 2 at `s = none` refutes A's "ada25623 alone."
+- Exercise 3 takes a, p and b from the silent conjunct, where no justified belief holds, and passes them in `survivingBasisWitnessesReason`'s order. So it uses the claimed witness.
+- Replacement versus deletion, the eight `c821487b` routes, the nine calls and the scope caveats are all accurate.
