@@ -161,6 +161,7 @@ public import TruthCore.Causality.FullFirstCause
 public import TruthCore.Causality.FullnessCandidates
 public import TruthCore.Causality.FunctionHistory
 public import TruthCore.Causality.FunctionHistoryControls
+public import TruthCore.Causality.GivenPower
 public import TruthCore.Causality.GiverIndexedApplication
 public import TruthCore.Causality.GiverPerfectionControls
 public import TruthCore.Causality.GivingChoice
@@ -327,6 +328,7 @@ public import TruthCore.Causality.RootCoexistence
 public import TruthCore.Causality.RootDescription
 public import TruthCore.Causality.RootEssenceIdentity
 public import TruthCore.Causality.RootGroundComposition
+public import TruthCore.Causality.RootIndividuation
 public import TruthCore.Causality.RootIntellectWill
 public import TruthCore.Causality.RootIntellectWillOmission
 public import TruthCore.Causality.RootIntellectWillPureAct
@@ -364,6 +366,7 @@ public import TruthCore.Causality.SemanticGrounding
 public import TruthCore.Causality.SimpleUnityCarriage
 public import TruthCore.Causality.SoleEsseGiver
 public import TruthCore.Causality.SourceForest
+public import TruthCore.Causality.SourceGrades
 public import TruthCore.Causality.SourceIntellectControls
 public import TruthCore.Causality.SourceScopedAscent
 public import TruthCore.Causality.SourceWitness

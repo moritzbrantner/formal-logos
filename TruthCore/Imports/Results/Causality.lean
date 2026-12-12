@@ -226,6 +226,8 @@ public import TruthCore.Results.Causality.FullFirstCause.Solution
 public import TruthCore.Results.Causality.FullnessCandidates.Solution
 public import TruthCore.Results.Causality.FunctionHistory.ControlProofs
 public import TruthCore.Results.Causality.FunctionHistory.Solution
+public import TruthCore.Results.Causality.GivenPower.Applications
+public import TruthCore.Results.Causality.GivenPower.Solution
 public import TruthCore.Results.Causality.GiverIndexedApplication.Solution
 public import TruthCore.Results.Causality.GivingChoice.Solution
 public import TruthCore.Results.Causality.GivingChoiceNar.Solution
@@ -429,6 +431,8 @@ public import TruthCore.Results.Causality.RootDescription.Applications
 public import TruthCore.Results.Causality.RootDescription.Solution
 public import TruthCore.Results.Causality.RootEssenceIdentity.Solution
 public import TruthCore.Results.Causality.RootGroundComposition.Solution
+public import TruthCore.Results.Causality.RootIndividuation.Applications
+public import TruthCore.Results.Causality.RootIndividuation.Solution
 public import TruthCore.Results.Causality.RootIntellectWill.Solution
 public import TruthCore.Results.Causality.RootIntellectWillOmission.Solution
 public import TruthCore.Results.Causality.RootIntellectWillPureAct.Solution
@@ -477,6 +481,8 @@ public import TruthCore.Results.Causality.SoleEsseGiver.Solution
 public import TruthCore.Results.Causality.SourceForest.Solution
 public import TruthCore.Results.Causality.SourceForestInterop.Solution
 public import TruthCore.Results.Causality.SourceFunctionalityWellFounded.Solution
+public import TruthCore.Results.Causality.SourceGrades.Applications
+public import TruthCore.Results.Causality.SourceGrades.Solution
 public import TruthCore.Results.Causality.SourceScopedAscent.Solution
 public import TruthCore.Results.Causality.SourceWitness.Solution
 public import TruthCore.Results.Causality.SpineRivalsAttributes.Solution

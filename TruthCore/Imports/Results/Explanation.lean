@@ -89,6 +89,7 @@ public import TruthCore.Results.Explanation.SelectionCoverageBoundary.FalseSelec
 public import TruthCore.Results.Explanation.SelectionCoverageBoundary.GuardedCoverage.Solution
 public import TruthCore.Results.Explanation.SelectionCoverageBoundary.RivalSelectionFailure.Solution
 public import TruthCore.Results.Explanation.SelectionCoverageBoundary.SelectionStrength.Solution
+public import TruthCore.Results.Explanation.SignalGuidance.Solution
 public import TruthCore.Results.Explanation.SignalReason.Solution
 public import TruthCore.Results.Explanation.StoppingPoints.Solution
 public import TruthCore.Results.Explanation.TargetCopyExpansion.Solution
