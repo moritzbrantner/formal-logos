@@ -141,6 +141,7 @@ public import TruthCore.Causality.EventIdentityProfiles
 public import TruthCore.Causality.EventStatePreservation
 public import TruthCore.Causality.ExerciseAlternatives
 public import TruthCore.Causality.ExerciseBorrowing
+public import TruthCore.Causality.ExerciseComposition
 public import TruthCore.Causality.ExerciseContribution
 public import TruthCore.Causality.ExerciseContributionGround
 public import TruthCore.Causality.ExerciseEndpointControls
@@ -447,6 +448,7 @@ public import TruthCore.Causality.UnityHandoff
 public import TruthCore.Causality.UniversalPreexistence
 public import TruthCore.Causality.UnlocatedRootNecessity
 public import TruthCore.Causality.UnmovedAtNoTime
+public import TruthCore.Causality.WholeDescription
 public import TruthCore.Causality.WholePowerClassification
 public import TruthCore.Causality.WholePowerPerfection
 public import TruthCore.Causality.WholeRosterFoundation

@@ -207,6 +207,7 @@ public import TruthCore.Results.Causality.EventIdentityProfiles.AccessibleTransp
 public import TruthCore.Results.Causality.EventIdentityProfiles.Solution
 public import TruthCore.Results.Causality.ExerciseAlternatives.Solution
 public import TruthCore.Results.Causality.ExerciseBorrowing.Solution
+public import TruthCore.Results.Causality.ExerciseComposition.Solution
 public import TruthCore.Results.Causality.ExerciseContribution.Solution
 public import TruthCore.Results.Causality.ExerciseContributionGround.Solution
 public import TruthCore.Results.Causality.ExistenceAccountIntegration.Solution
@@ -586,6 +587,8 @@ public import TruthCore.Results.Causality.UniqueRootQuarta.Solution
 public import TruthCore.Results.Causality.UniversalGivingPriority.Solution
 public import TruthCore.Results.Causality.UniversalPreexistence.Solution
 public import TruthCore.Results.Causality.UnlocatedRootNecessity.Solution
+public import TruthCore.Results.Causality.WholeDescription.Applications
+public import TruthCore.Results.Causality.WholeDescription.Solution
 public import TruthCore.Results.Causality.WholePowerClassification.Solution
 public import TruthCore.Results.Causality.WholePowerPerfection.Solution
 public import TruthCore.Results.Causality.WholeRosterFoundation.Solution

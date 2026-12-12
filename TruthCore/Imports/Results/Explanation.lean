@@ -100,6 +100,8 @@ public import TruthCore.Results.Explanation.TruthmakerTheories.Restricted.Soluti
 public import TruthCore.Results.Explanation.TruthmakerTheories.Solution
 public import TruthCore.Results.Explanation.TruthmakerTheories.TruthSets.Solution
 public import TruthCore.Results.Explanation.UltimateAdequacy.Solution
+public import TruthCore.Results.Explanation.ValueCapacity.Applications
+public import TruthCore.Results.Explanation.ValueCapacity.Solution
 public import TruthCore.Results.Explanation.ValueCompanion.Solution
 public import TruthCore.Results.Explanation.ValueIndependence.Solution
 public import TruthCore.Results.Explanation.ValueOverlap.Solution
