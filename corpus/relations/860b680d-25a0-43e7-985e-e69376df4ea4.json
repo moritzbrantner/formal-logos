@@ -1,0 +1,10 @@
+{
+  "id": "860b680d-25a0-43e7-985e-e69376df4ea4",
+  "label": "A possible difference in the response rules out actual modal collapse",
+  "subject_kind": "argument",
+  "subject_id": "ca4754b8-c3ce-45df-8706-b5b6eac3a37f",
+  "predicate": "refutes",
+  "object_kind": "statement",
+  "object_id": "65d98476-da20-551b-ba5b-eb15f9279de1",
+  "note": "Conditional on the modal alternative for the response. No absence of an individual is assumed."
+}

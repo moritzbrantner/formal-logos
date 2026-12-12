@@ -1,7 +1,7 @@
 {
   "id": "93971abf-ab83-495d-b29f-606f2992b59e",
   "label": "Each distinct CAUSE_2 of the token passes the test of removal",
-  "paraphrase": "Open analyst premise. For each indexed token of an actual respect other than esse and each cause in the test, if that cause gives the token being, the token is present with all inputs and absent when just the input of that cause is removed.",
+  "paraphrase": "Open analyst premise. For each indexed token of an actual respect other than esse and each cause in the test, if that cause causes the esse of the token, the token is present with all inputs and absent when just the input of that cause is removed.",
   "lean_declaration": "TruthCore.Causality.ResponseVariation.TokenLoss",
   "definition_ids": [
     "a33c401c-8e70-4ace-9b44-41be8a662815",

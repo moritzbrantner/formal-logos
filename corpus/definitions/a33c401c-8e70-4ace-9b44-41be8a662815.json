@@ -2,7 +2,7 @@
   "id": "a33c401c-8e70-4ace-9b44-41be8a662815",
   "label": "Each distinct CAUSE_2 of the token passes the test of removal",
   "term": "Loss of the indexed token on removal of one input",
-  "definition": "For each indexed token of an actual respect other than esse and each cause in the test, if that cause gives the token being, the token is present with all inputs and absent when just the input of that cause is removed.",
+  "definition": "For each indexed token of an actual respect other than esse and each cause in the test, if that cause causes the esse of the token, the token is present with all inputs and absent when just the input of that cause is removed.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.ResponseVariation.TokenLoss",
   "definition_ids": [

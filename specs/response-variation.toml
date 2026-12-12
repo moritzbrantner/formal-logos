@@ -17,7 +17,7 @@ label = "Every tested realization of the response requires the indexed token"
 lean = "RequiresToken"
 definitions = ["c3e60b68-8297-43f7-88a5-d31e4dd73299", "b6a80a5f-db61-4b95-a3e0-9d60e43cc666", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
 disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
-paraphrase = "Open analyst premise. For each bearer and distinct cause with a token of an actual respect other than esse, every test with the response also has the token in being."
+paraphrase = "Open analyst premise. For each bearer and distinct cause with a token of an actual respect other than esse, every test with the response also has the token at esse."
 
 [[statement]]
 id = "93971abf-ab83-495d-b29f-606f2992b59e"
@@ -25,7 +25,7 @@ label = "Each distinct CAUSE_2 of the token passes the test of removal"
 lean = "TokenLoss"
 definitions = ["a33c401c-8e70-4ace-9b44-41be8a662815", "b6a80a5f-db61-4b95-a3e0-9d60e43cc666", "485e0f57-b72e-489b-8131-48a7b167630d", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
 disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
-paraphrase = "Open analyst premise. For each indexed token of an actual respect other than esse and each cause in the test, if that cause gives the token being, the token is present with all inputs and absent when just the input of that cause is removed."
+paraphrase = "Open analyst premise. For each indexed token of an actual respect other than esse and each cause in the test, if that cause causes the esse of the token, the token is present with all inputs and absent when just the input of that cause is removed."
 
 [[statement]]
 id = "a34cc00d-0a61-4d37-9b93-ccce4a08f0c8"
@@ -33,7 +33,7 @@ label = "An actual response can fail at an accessible world with its subject pre
 lean = "Varies"
 definitions = ["7ecddce7-2657-452b-8322-d89dd3292cca", "1b8baf77-84fa-5513-a138-7fa14840dd87", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["35fa7162-6cb3-52e1-ac5b-66afc318c74f", "7507d645-874d-5434-add8-2f49c2801d36"]
-paraphrase = "Open analyst premise. The subject is concrete and exists at the selected world where the response holds. At some accessible world this subject exists but the response fails."
+paraphrase = "Open analyst premise. The subject is CONCRETE_AND_ABSTRACT_6 and exists at the selected world where the response holds. At some accessible world this subject exists but the response fails."
 
 [[statement]]
 id = "1121aacf-a578-4bfd-8bf4-8ee817af3161"
@@ -84,7 +84,7 @@ label = "Test production and concrete contingency for one response"
 lean = "Control.Cases"
 definitions = ["485e0f57-b72e-489b-8131-48a7b167630d", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "01b44013-2db5-546c-a22e-06104e8e724c", "1b8baf77-84fa-5513-a138-7fa14840dd87", "2088950f-802c-4961-8891-969ad60855bf", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "b6a80a5f-db61-4b95-a3e0-9d60e43cc666", "b98fe1b9-c842-4808-9b96-703d2bfc1a32", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "e36a3cf1-be2c-51a0-bb55-f388c115e11d", "f1457903-8e70-48ec-8263-c5d36a0e740d", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "f9a77a01-4dcf-5a1d-9bf7-a45a466ce504", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "a33c401c-8e70-4ace-9b44-41be8a662815", "ac209caa-3a52-42f7-b805-7d921ea98ac1", "c3e60b68-8297-43f7-88a5-d31e4dd73299", "34bcedd0-2bb5-4997-8e8e-b1f8970223ab", "7ecddce7-2657-452b-8322-d89dd3292cca"]
 disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "2d935e8e-a7d0-50db-999d-a5271406a372", "303c2298-fd1b-55f3-9754-398816a78514", "35fa7162-6cb3-52e1-ac5b-66afc318c74f", "441c08cd-8b78-5ff6-82cf-18efad3d88f7", "7507d645-874d-5434-add8-2f49c2801d36", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
-paraphrase = "Hold the actual response fixed and compare two ways to identify its token. The change in response rules out an act strictly giving all actual concrete beings at every accessible world only in the case with fixed content. The account with only a secondary cause must include the first source among the additional input conditions."
+paraphrase = "Hold the actual response fixed and compare two ways to identify its token. Only the case with fixed content rules out one act performed at every accessible world that requires every actual individual there. The account with only a secondary cause must include the first source among the additional input conditions."
 
 [[argument]]
 id = "a5ac821e-5c85-4b2a-a6e7-01578a654c76"
@@ -94,7 +94,7 @@ premises = []
 conclusion = "124f9e6d-3184-4d8e-a32e-df4337a406e5"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Compare assignments with the same response"
-meaning = "Test loss of the token and the exercise when one input changes. Interpret a change with power retained at a second world. Apply the result about a necessary act to the case with fixed content."
+meaning = "Test loss of the token and the response when one input is removed. Retain the first input at the second world. Apply the result about a necessary act to the case with fixed content."
 description = "Analyst formulation. Attribution deferred. See docs/notes/response-variation.md."
 sense_mixing_control = true
 
@@ -127,3 +127,12 @@ predicate = "tests"
 object_kind = "statement"
 object_id = "c94b5446-e7e7-5b36-9bed-288959725526"
 note = "Test concrete contingency with the subject present throughout."
+
+[[relation]]
+id = "A possible difference in the response rules out actual modal collapse"
+subject_kind = "argument"
+subject_id = "ca4754b8-c3ce-45df-8706-b5b6eac3a37f"
+predicate = "refutes"
+object_kind = "statement"
+object_id = "65d98476-da20-551b-ba5b-eb15f9279de1"
+note = "Conditional on the modal alternative for the response. No absence of an individual is assumed."

@@ -2,7 +2,7 @@
   "id": "7ecddce7-2657-452b-8322-d89dd3292cca",
   "label": "An actual response can fail at an accessible world with its subject present",
   "term": "Change in a response across accessible worlds",
-  "definition": "The subject is concrete and exists at the selected world where the response holds. At some accessible world this subject exists but the response fails.",
+  "definition": "The subject is CONCRETE_AND_ABSTRACT_6 and exists at the selected world where the response holds. At some accessible world this subject exists but the response fails.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.ResponseVariation.Varies",
   "definition_ids": [

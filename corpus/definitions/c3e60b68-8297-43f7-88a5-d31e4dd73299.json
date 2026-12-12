@@ -2,7 +2,7 @@
   "id": "c3e60b68-8297-43f7-88a5-d31e4dd73299",
   "label": "Every tested realization of the response requires the indexed token",
   "term": "One way requirement of a token in exercise tests",
-  "definition": "For each bearer and distinct cause with a token of an actual respect other than esse, every test with the response also has the token in being.",
+  "definition": "For each bearer and distinct cause with a token of an actual respect other than esse, every test with the response also has the token at esse.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.ResponseVariation.RequiresToken",
   "definition_ids": [
