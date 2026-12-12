@@ -1,6 +1,6 @@
 {
   "id": "11669f5d-9274-4c6b-b9bf-29176f471238",
-  "label": "Bare X1 restricts the ancestors of some contingent existence fact",
+  "label": "Bare X1 restricts earlier existence facts for some contingent existence fact",
   "argument_id": "445bc3a1-b0fa-472c-a97a-1dd5707c9fb1",
   "challenge_module": "TruthCore.Results.Explanation.ExistenceAncestry.Challenge",
   "solution_module": "TruthCore.Results.Explanation.ExistenceAncestry.Solution",
