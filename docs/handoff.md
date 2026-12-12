@@ -32,17 +32,14 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-Test whether complementary goods force a common member across tied
-optimal populations (#2145 X1), whether alternate derivations can
-conceal an actual contribution to the exercise supplying the same
-bearer's existence (#2316), and whether shared origins can identify
-a single root across incomparable populations (#143). Compare the
-last test with a composite whole whose proper parts all vary. For
-the path example below, test whether the move to `bf674f5f` can
-use a chain of grounds in place of a direct ground. The direct
-[common ground proof](../TruthCore/Causality/DirectEsseRootRoute.lean)
-puts pressure on the example where neither intermediary persists.
-Keep #2145 lanes 2–5 deferred.
+Test the source's role in the very exercise by which an intermediary
+supplies a recipient. Hold the intermediary's existence fixed and
+compare sustaining the agent with supplying its exercise. Reuse
+[the earlier giver analysis](../TruthCore/Causality/GiverIndexedApplication.lean)
+and the [tests of causal scope](notes/maximum-causation.md) at
+`b4987085` and `da09703b`. For X1, test when the separate value of
+two individuals warrants a strict gain from having both given limited
+resources and interactions. Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -693,3 +690,91 @@ The local checkpoint on `research/foundation-comparison` at
 Lean build, affected bindings, Comparator and NanoDa passed for
 these results. The worked example `alternatingPaths` was checked
 in the Lean build. It has no separate result record.
+
+## Can a necessary source act through intermediaries?
+
+Analyst comparisons on `research/foundation-comparison` from
+`fedf57593` through `8b69b409c`. [Independent reviews](notes/foundation-comparison-review.md).
+
+The [argument through intermediaries](notes/direct-root-supply.md)
+reaches `GodExists` (`3072e9df`). For each distinct cause of an
+actual concrete individual's existence it requires a nonempty finite
+path of actual concrete grounds from that cause to that individual
+(`ba3f021c`). This replaces the single edge `cb1cdea9` in `bf674f5f`.
+Taking paths as edges preserves exactly the roots. Keep a necessary
+actual root, excluded middle, the direct rule for simple priority,
+existence to actuality, ascent to a maximum, the maximum's causal
+scope, actuality through being, transfer of perfections, exclusion
+of component status and the naming rule.
+
+Under the direct package each necessary actual concrete individual
+with an actual concrete ground has one that exists throughout the
+accessible worlds (`fd70e443`, by `f24293d0`).
+It cannot hold in the [alternating example](notes/population-paths.md#a-necessary-root-with-changing-suppliers).
+In that same example the source can supply the recipient through the
+two intermediaries. The path argument then works (`7479bde1`).
+This assignment names the source and has nontransitive simple priority.
+Requiring each distinct existential cause to be simply prior
+(`b50fb858`) would restore the direct rule given `86efed1a`.
+The second assignment lets both correspondences use paths.
+Restrict causal credit to immediate suppliers instead and the maximum
+fails to cause the recipient. The naming conditional can then hold
+with nobody named. No assignment establishes that the name applies.
+
+I favor the mediated reading when the source supplies the very power
+exercised in this effect. A source could also sustain an agent whose
+contribution varies while the agent continues to exist. The second
+account gives a concrete reason to resist extending causal credit
+along every chain. The path premise goes from cause to chain. To infer
+causation from a chain would require a further premise.
+
+[Contribution amid alternatives](notes/exercise-alternatives.md)
+extends [#2452](https://github.com/moritzbrantner/formal-logos/pull/2452).
+Tracing a mark from the bearer's existence through supplied contributors
+can detect a contribution in an exercised record even when deleting
+it leaves another derivation intact. For each pair of labels, forced
+transmission is equivalent to weak partial ground in every consistent
+presentation exporting all such steps (`2322a02b`). For `e25ee66e`,
+`c6c32d21` replaces loss with `40a50663` and keeps the match and
+export assumptions. Feedback can prevent isolation by deletion.
+This test traces contributions between facts in the selected records.
+It cannot by itself identify who exercised a power or assign causal
+credit to a bearer. The argument against self-support still takes
+consistency and strict contribution.
+
+## What can the rivals retain?
+
+- [Shared origins](notes/shared-origins.md) reach `d516423a` with
+  actual reflexivity, local existence and uniqueness of a root and
+  paths through shared dependents (`8b3de198`). Each step starts
+  with a common recipient grounded on both sides admitting descent
+  on the first. Each shared individual grounded on either side must
+  have some first-side ground present on the second. Its activity
+  there can change. Direct coverage at **both** worlds and the
+  starting condition make either pair test equivalent to sharing a
+  root. The original two-world composite of #1097 lacks a shared
+  dependent. With intermediate populations the same whole can meet
+  even the active test while every proper part can be absent.
+  The local order is relabeled. The explicit fusion and supplementation
+  certificate covers the original example. The identity of a recipient
+  across changes in its very source of existence remains a premise.
+- [Tied populations](notes/value-overlap.md) can have a common
+  concrete member (`c6e6b789`) if existence tracks permissive
+  realization, maxima dominate all beaten candidates, intersections
+  are feasible, strict gains persist, each maximum has a concrete
+  member and one has finitely many. Under monotone binary ranking
+  on all subsets with a finite success and empty failure, preserving
+  gains already means that success consists in including a specific
+  nonempty finite set (`08a7f9d8`). I give this little independent
+  weight where either of two substitutes achieves the full good.
+  A case for the further worth of the second individual and feasible
+  combinations could change that judgment. Personal and impersonal
+  accounts using these same comparisons face the same burden.
+
+The reaching results give substantive conditional support except
+`61a5f0fd` and `eb1bfb64`, which register strength comparisons
+(`registration_bare`), and `f24293d0` (`loop_back`). The latter
+uses the necessary root, so returning through `fd70e443` cannot
+support that root independently. The controls are diagnostics.
+The integrated build, affected bindings, Comparator and NanoDa
+passed. Neither the premises nor the case root are established.
