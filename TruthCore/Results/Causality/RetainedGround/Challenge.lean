@@ -22,6 +22,10 @@ theorem start {W B : Type} (m : Profile W B) (w : W)
     (hShared : Shared m w) (hWF : ActualGroundingWF m w) : SharedStart m w := by
   sorry
 
+theorem overlap {W B : Type} (m : Profile W B) (w : W)
+    (hStart : SharedStart m w) : Shared m w := by
+  sorry
+
 theorem necessary {W B : Type} (m : Profile W B) (w : W)
     (hUnique : UniqueActualRootAt m w) (hStart : SharedStart m w)
     (hKeep : Retention m w) : NecessaryActualRootAt m w := by

@@ -67,7 +67,7 @@ conclusion = "0c641ea9-1513-49d3-92fa-d5a6ef198a35"
 axioms = []
 rule = "Apply both directions at their selected worlds"
 meaning = "Take a concrete individual present at the accessible world. Its act in esse implies its existence here."
-description = "The same comparison does not imply that every actual individual remains. See docs/notes/retained-ground.md."
+description = "The conclusion gives a witness for each accessible world. The model in actTest allows the recipient to be absent. See docs/notes/retained-ground.md."
 
 [[argument]]
 id = "4331ee9b-c45c-4a87-9479-ae27553f6717"
@@ -81,9 +81,32 @@ meaning = "The individual present at both worlds admits descent because all actu
 description = "The selected start may differ across worlds. See docs/notes/retained-ground.md."
 
 [[argument]]
+id = "Forget the condition of descent on the shared individual"
+theorem = "overlap"
+premises = ["25dc7fac-d98a-47b5-81b6-4b51977c4ba6"]
+conclusion = "0c641ea9-1513-49d3-92fa-d5a6ef198a35"
+axioms = []
+strong_version_needed = { "25dc7fac-d98a-47b5-81b6-4b51977c4ba6" = "This is the implication from the strong version to the weak version." }
+rule = "Keep the same witness"
+meaning = "The start for descent is an actual concrete individual present at the given accessible world."
+description = "The fourth model in 4174d592 separates the two conditions. See docs/notes/retained-ground.md."
+
+[[relation]]
+id = "A shared start for descent implies a shared individual"
+subject_kind = "statement"
+subject_id = "25dc7fac-d98a-47b5-81b6-4b51977c4ba6"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "0c641ea9-1513-49d3-92fa-d5a6ef198a35"
+verification_result_id = "Forget the condition of descent on the shared individual"
+strictness_result_id = "4174d592-ba5f-424e-8ee6-433d077f4b97"
+note = "The stronger version requires that at each accessible world some shared individual admit descent through actual concrete grounds. In the chain model all shared individuals at the other world have an infinite chain of grounds."
+
+[[argument]]
 id = "da39dc47-428f-497d-b8a1-b231c6043686"
 label = "Derive one actual root present throughout by descent among shared individuals"
 theorem = "necessary"
+strong_version_needed = { "25dc7fac-d98a-47b5-81b6-4b51977c4ba6" = "The chain in 4174d592 has a unique actual root and retains a ground for each surviving dependent. Overlap alone permits a chain without end among those present there and the root can be absent." }
 premises = ["7ab0ddcb-cf48-5457-bee7-b6ea9c13b6b1", "25dc7fac-d98a-47b5-81b6-4b51977c4ba6", "2c8359f1-85c0-42ab-8685-747bab24f0f0"]
 conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
 axioms = ["propext", "Classical.choice", "Quot.sound"]

@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Causality.RetainedGround.shared",
   "comparator_config": "results/2ce46b30-60fa-49b3-b8eb-08faea91ba79/comparator.json",
   "status": "solution-present",
-  "description": "The same comparison does not imply that every actual individual remains. See docs/notes/retained-ground.md."
+  "description": "The conclusion gives a witness for each accessible world. The model in actTest allows the recipient to be absent. See docs/notes/retained-ground.md."
 }

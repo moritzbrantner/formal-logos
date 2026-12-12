@@ -1,0 +1,12 @@
+{
+  "id": "3137e7b3-e180-4858-8368-24c7b48218b2",
+  "label": "Forget the condition of descent on the shared individual (inference)",
+  "input_statement_ids": [
+    "25dc7fac-d98a-47b5-81b6-4b51977c4ba6"
+  ],
+  "output_statement_id": "0c641ea9-1513-49d3-92fa-d5a6ef198a35",
+  "rule": "Keep the same witness",
+  "meaning": "The start for descent is an actual concrete individual present at the given accessible world.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

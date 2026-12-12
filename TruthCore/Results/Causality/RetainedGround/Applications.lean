@@ -91,19 +91,48 @@ theorem classicalSource {W V T P R : Type} (σ : Signature)
     G.MoreIn G.PriorSimply ComponentOf Composite MatterForm Infinite Eternal HasIntellect
     HasWill named⟩
 
-open TruthCore.Causality.CartesianAdequacy (gradesOf)
 open TruthCore.Causality.NecessaryClassicalGodRootControl (signature potency infinite eternal)
 open TruthCore.Causality.RootPositiveIntellectWillControl
   (prior component profile composite matterForm intellect will)
 open TruthCore.Explanation.ProducerTransfer (scene)
+
+open TruthCore.Causality.Round2ExistenceAct (ActOfEsseSufficesForExistenceAt)
+open TruthCore.Causality.SubtractionArgument (ConcretePresence)
+open TruthCore.Case.Catholicism.StageOne.NecessaryIndividual (DeDicto)
+
+/-- One fixed assignment relates existence to act at every successor.
+The reverse implication is assumed only at false. -/
+def sceneGrades : GradesFrame Bool TransferRole Unit Bool where
+  history := {ontic := scene.ontic, IsAt := fun _ _ _ => True, now := ()}
+  GivesAt := fun _ _ _ _ => False
+  CausesIn := transferCause true
+  MovesIn := fun _ _ _ => False
+  DependsForBeing := fun _ _ => False
+  PriorSimply := prior
+  esse := false
+  InAct := transferAct
+  MoreIn := transferMore true
+
+theorem actTest :
+    DeDicto scene.ontic.frame (ConcretePresence scene) false ∧
+    Across scene false sceneGrades ∧
+    ActOfEsseSufficesForExistenceAt scene.ontic sceneGrades.InAct sceneGrades.esse false ∧
+    Shared scene false ∧ scene.ontic.ExistsAt false .recipient ∧
+    scene.ontic.frame.access false true ∧ ¬ scene.ontic.ExistsAt true .recipient := by
+  have pop : DeDicto scene.ontic.frame (ConcretePresence scene) false :=
+    fun _ _ => ⟨.source, trivial, Or.inr (by decide)⟩
+  have act : Across scene false sceneGrades := fun _ _ _ _ => trivial
+  have here : ActOfEsseSufficesForExistenceAt scene.ontic sceneGrades.InAct sceneGrades.esse
+      false := fun _ _ => Or.inl rfl
+  exact ⟨pop, act, here, shared scene false sceneGrades pop act here, Or.inl rfl, trivial,
+    fun h => h.elim (Ne.symm Bool.false_ne_true) (fun ne => ne rfl)⟩
 
 /-- The standing contingent-recipient model satisfies the combined hypotheses. -/
 theorem application :
     NecessaryClassicalGodRootAt signature scene false profile transferAct potency
       (transferMore true) prior component composite matterForm infinite eternal intellect will ∧
     GodExists signature.IsGod := by
-  let G := {gradesOf transferAct (transferMore true) (transferCause true) false with
-    PriorSimply := prior}
+  let G := sceneGrades
   let : TopologicalSpace TransferRole := ⊥
   have compact : CompactBearers G ⊥ := by
     exact (CompactGrades.transferFinite.subset (Set.subset_univ _)).isCompact

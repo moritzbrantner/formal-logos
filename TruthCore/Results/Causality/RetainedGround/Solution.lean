@@ -45,6 +45,12 @@ theorem start {W B : Type} (m : Profile W B) (w : W)
   obtain ⟨x, hx, h⟩ := hShared v hv
   exact ⟨⟨x, hx⟩, h, hWF.apply _⟩
 
+theorem overlap {W B : Type} (m : Profile W B) (w : W)
+    (hStart : SharedStart m w) : Shared m w := by
+  intro v hv
+  obtain ⟨x, hx, _⟩ := hStart v hv
+  exact ⟨x.val, x.property, hx⟩
+
 theorem necessary {W B : Type} (m : Profile W B) (w : W)
     (hUnique : UniqueActualRootAt m w) (hStart : SharedStart m w)
     (hKeep : Retention m w) : NecessaryActualRootAt m w := by

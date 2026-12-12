@@ -13,7 +13,10 @@ Suppose there is a unique actual root (`7ab0ddcb`). Each accessible
 world retains some actual concrete individual (`0c641ea9`). If actual
 grounding is well-founded (`82cfaf26`), this gives a retained individual
 from which descent is possible (`25dc7fac`, result `13e6ce94`).
-It suffices to have such a starting point for each world.
+It suffices to have such a starting point for each world. Forgetting
+descent gives overlap (`3137c415`). The infinite chain below separates
+the two. Deriving one from the other using well-foundedness and then
+projecting back adds no warrant.
 
 Now assume that whenever an actual concrete dependent survives, so
 does at least one of its actual concrete grounds (`2c8359f1`). Descend
@@ -43,7 +46,9 @@ to vary. Result `2ce46b30` supplies overlap if existence everywhere implies
 act in a single fixed assignment (`844b8d0b`) and that act implies existence
 here (`546975ef`). Result `c464fee9` exposes the cost. These conditions
 exclude every concrete newcomer. Reversing the directions would preserve
-everyone actual. The local existence-to-act rule alone licenses neither move.
+everyone actual. In [actTest](../../TruthCore/Results/Causality/RetainedGround/Applications.lean)
+the original directions hold and the recipient is absent at the other
+world. The local existence-to-act rule alone licenses neither move.
 
 The best reason to expect retention is that the identity of a particular
 dependent can involve its origin. Even then, the origin must be among
@@ -80,7 +85,11 @@ for every member. The [grade argument](compact-grades.md) and the
 and universal causation for the same bearers. Local existence implies act
 in esse. The premise relating esse causation to concrete grounding at
 the actual world is still required. Uniqueness and retention give the
-necessary actual root. The [attribute and naming rules](root-description.md)
+necessary actual root. The inputs to actual uniqueness (`49414f25`)
+also yield direct common coverage (`4789c548`). Thus the equivalence in
+`c464fee9` matters here too, with the qualification that this application
+uses a shared start already to get the initial population and a terminating
+descent. The [attribute and naming rules](root-description.md)
 apply to that very individual, yielding `da3facd6` and `GodExists σ.IsGod`.
 The conclusion includes intellect and will under the corresponding
 bridges. No extra world-to-world assignment of act is assumed.
