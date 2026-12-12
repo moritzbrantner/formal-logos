@@ -571,6 +571,58 @@ in play. The one with a contingent source now fails input 10.
 Dropping the stronger first input has moved the disputed commitment
 into identification. It supplies no further evidence of persistence.
 
+### Who understands a correction?
+
+In the [correction test](correction-subject.md), the person who
+receives a skill is the material producer of the naming test. The
+role called `recipient` there is a different individual.
+A report of pain
+has hidden an earlier report of relief. Withdrawing the later report
+reveals the break between two episodes. In the worked case, the older
+reading is accurate and the producer revises its verdict. Grant the
+source a productive role in that inference. It can supply the means of
+correction while the producer performs the comparison. The source's
+own grasp of the reason is still at issue.
+
+A computational proposal can make a positive case. Suppose both
+bearers actually run procedures for the same task. Compare the whole
+program each bearer runs on that interface. A shared subroutine
+would leave the rest of the computation open. Every internal
+state is reachable, and some continuation distinguishes any two
+different states of a procedure. If the verdicts agree on every
+possible input sequence, the procedures agree up to renaming states.
+If that organization fixes intrinsic understanding of each content,
+the producer's grasp of the reason carries over to the source.
+
+The [finite test](../../TruthCore/Logic/CorrectionSubject/Evidence.lean)
+makes the evidence burden precise. If both procedures can reach
+every state within d inputs and can distinguish each pair within k
+further inputs, agreement through length d + 1 + k suffices. The example has
+bounds 2 and 1. If both procedures have those bounds, tests through
+length four suffice. Without a bound on the other procedure, every
+finite length of testing allows a different finite procedure. Even granting intellect to the source
+and accepting the computational criterion, the source can understand
+something else while missing this particular reason.
+
+The [identification comparison](naming-assent.md) holds the material
+thinker fixed. On the two assignments in the correction test, suppose
+both bearers run the same procedure. Requiring its organization to
+fix understanding favors assent. Requiring the specified brain-like
+causal powers for intellect, with the supplied assignment of powers,
+favors denial. Agreement of understanding for identical powers alone
+would allow both cases. These verdicts about GOD_4 are conditional
+on the restricted pair, where will varies with intellect, and the
+recognition, maximality and intellect requirements on the name.
+With both accounts live, withholding wins under worst-case loss.
+The accuracy aims alone allow all three answers.
+
+I would withhold on this evidence alone. The transfer argument
+needs evidence that the source itself runs the procedure and
+that its organization suffices for grasping this reason. The
+contrary test needs a defense of the power requirement and the
+exclusion of the source from it. Neither conclusion follows from
+watching the producer revise its judgment.
+
 ## What would justify assent
 
 Take an investigator trying both to get this question right and to
