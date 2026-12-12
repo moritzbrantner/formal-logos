@@ -1,0 +1,11 @@
+{
+  "id": "62db2853-5d02-435f-86fc-b324c012a397",
+  "label": "Compare assent to the arguments for GOD_4 with and without a modal root premise",
+  "argument_id": "8548214e-8df7-4292-925e-f37a366a98ff",
+  "challenge_module": "TruthCore.Results.Logic.ActualAssent.Challenge",
+  "solution_module": "TruthCore.Results.Logic.ActualAssent.Solution",
+  "theorem": "TruthCore.Results.Logic.ActualAssent.comparison",
+  "comparator_config": "results/62db2853-5d02-435f-86fc-b324c012a397/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst diagnostic for #143. Attribution deferred. See docs/notes/actual-assent.md."
+}

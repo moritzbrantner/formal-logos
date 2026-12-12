@@ -1,0 +1,10 @@
+{
+  "id": "272bbcf2-34d9-441f-a967-e6bcdf0a0d90",
+  "label": "Compare assent to the arguments for GOD_4 with and without a modal root premise (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "49358b95-edf9-4616-b890-d96cdd0edf45",
+  "rule": "Identify the named root and compare the probabilities of nested events",
+  "meaning": "Keep the ten other inputs fixed. The naming argument applies to the actual root itself. If every GOD_4 exists throughout the accessible worlds, so does that root. In the converse direction uniqueness suffices to identify any GOD_4 with the named necessary root. Compare the losses on the same interpretations and apply the joint criterion to both lists of inputs.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

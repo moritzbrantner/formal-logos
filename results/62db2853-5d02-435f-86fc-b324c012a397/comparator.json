@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Logic.ActualAssent.Challenge",
+  "solution_module": "TruthCore.Results.Logic.ActualAssent.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Logic.ActualAssent.comparison"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
