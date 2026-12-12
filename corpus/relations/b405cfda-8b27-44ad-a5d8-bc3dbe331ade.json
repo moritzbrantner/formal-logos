@@ -1,0 +1,10 @@
+{
+  "id": "b405cfda-8b27-44ad-a5d8-bc3dbe331ade",
+  "label": "Test the selected causal powers requirement on the very same pair",
+  "subject_kind": "argument",
+  "subject_id": "404b0183-5b51-4fe2-a637-c6948c732de7",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "3e5af6c3-dfd3-446f-bc8a-697d4a24338c",
+  "note": "Both assignments satisfy the rule about equal powers. Apply the exclusion with the power profiles fixed."
+}

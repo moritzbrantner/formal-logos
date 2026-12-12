@@ -1,0 +1,34 @@
+{
+  "id": "7215548c-feae-4dea-9991-935e8a8de9a2",
+  "label": "A supplied correction and the intellect of its source",
+  "statement_ids": [
+    "f70d202f-d440-4ac0-ad83-4fe475c419c0",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "602f76ef-97d3-4956-9333-a77f35915181",
+    "33505359-306b-4208-b686-8c388a23d482",
+    "d1aba851-6b4c-4ed7-8c9e-130abdfc3c09",
+    "cea49ebd-3baa-4c15-98d0-5abc7162cad7",
+    "24aaa79c-a965-450d-850c-b2f4bac5789a",
+    "081bdf00-2127-443d-a859-15f3a4f53881"
+  ],
+  "date": "2026-12-12",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "The producer can correct the same mistaken judgment with or without understanding in the source. When both run the same reduced procedure, the rule from SAME_FORMAL_STRUCTURE_1 to equal UNDERSTANDING_1 selects the affirmative account. The selected account with `CausalPowerExclusion` selects the negative one. A finite test for the common procedure works under explicit bounds. Without them a different reduced procedure can match through any given length. With both accounts retained I would give no answer on GOD_4 on this evidence. That answer has the least maximum loss. The two aims of accuracy permit all three answers. See docs/notes/correction-subject.md.",
+  "blocker": "The correction by the producer supplies no evidence here of the whole procedure of the source. Identify what the source itself retains and uses independently of the producer. Test the scope of the criterion for understanding and whether either account makes the report more likely. The actual identification and the case for belief remain separate.",
+  "evidence": [
+    "f280b814-ff5a-4183-b5b0-eb3abbd6cea3",
+    "75b272c6-8617-4f76-9788-8b0e5208965b",
+    "c17c7d7e-06b8-4b16-8a80-95b99f7b1cd6",
+    "eb43365c-ec12-47ba-8c41-d2de9265a149"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

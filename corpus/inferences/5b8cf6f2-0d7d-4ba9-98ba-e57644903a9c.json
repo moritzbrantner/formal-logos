@@ -1,0 +1,10 @@
+{
+  "id": "5b8cf6f2-0d7d-4ba9-98ba-e57644903a9c",
+  "label": "Test finite sequences against bounds on the states of the whole program (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "081bdf00-2127-443d-a859-15f3a4f53881",
+  "rule": "Compare continuations after each reachable state and one further input",
+  "meaning": "Replace any history by a short one reaching the same states in both procedures. Without the bounds take the procedure of the language restricted to the tested lengths. A later withdrawal can give a different answer.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

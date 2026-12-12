@@ -1,0 +1,11 @@
+{
+  "id": "eb43365c-ec12-47ba-8c41-d2de9265a149",
+  "label": "Assess GOD_4 under each criterion and with both accounts retained",
+  "argument_id": "ee8051af-d427-49ef-a95f-479a6e5d6e74",
+  "challenge_module": "TruthCore.Results.Logic.CorrectionSubject.Challenge",
+  "solution_module": "TruthCore.Results.Logic.CorrectionSubject.Solution",
+  "theorem": "TruthCore.Results.Logic.CorrectionSubject.decisions",
+  "comparator_config": "results/eb43365c-ec12-47ba-8c41-d2de9265a149/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst diagnostic. Attribution deferred. See docs/notes/correction-subject.md."
+}

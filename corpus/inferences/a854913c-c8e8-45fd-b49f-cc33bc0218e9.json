@@ -1,0 +1,10 @@
+{
+  "id": "a854913c-c8e8-45fd-b49f-cc33bc0218e9",
+  "label": "Recover the same reduced program and apply the computational rule (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "d1aba851-6b4c-4ed7-8c9e-130abdfc3c09",
+  "rule": "Identify states by the continuations they accept",
+  "meaning": "Matching responses on all sequences match the sets of continuations after each sequence. These sets identify all states of each reduced procedure and determine the start, transitions and acceptance. Apply the rule about understanding under the resulting correspondence.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

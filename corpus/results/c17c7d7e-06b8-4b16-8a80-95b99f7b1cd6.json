@@ -1,0 +1,11 @@
+{
+  "id": "c17c7d7e-06b8-4b16-8a80-95b99f7b1cd6",
+  "label": "Locate a correction by the producer and test two criteria at the source",
+  "argument_id": "404b0183-5b51-4fe2-a637-c6948c732de7",
+  "challenge_module": "TruthCore.Results.Logic.CorrectionSubject.Challenge",
+  "solution_module": "TruthCore.Results.Logic.CorrectionSubject.Solution",
+  "theorem": "TruthCore.Results.Logic.CorrectionSubject.checks",
+  "comparator_config": "results/c17c7d7e-06b8-4b16-8a80-95b99f7b1cd6/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst diagnostic. Attribution deferred. See docs/notes/correction-subject.md."
+}

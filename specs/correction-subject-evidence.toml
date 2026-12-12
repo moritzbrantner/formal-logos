@@ -1,0 +1,43 @@
+# Analyst test of the evidence for matching programs. Attribution deferred.
+[batch]
+vocab = "TruthCore.Logic.CorrectionSubject.Evidence"
+results = "TruthCore.Results.Logic.CorrectionSubject.Evidence"
+
+[[statement]]
+id = "081bdf00-2127-443d-a859-15f3a4f53881"
+label = "Which finite tests give SAME_FORMAL_STRUCTURE_1 for the correction procedure?"
+lean = "Boundary"
+definitions = ["996a16e5-253c-4953-aa7b-0561fd71b707", "2d12e637-4a2b-44a9-8178-52272554eaf4", "ec66dff1-81d6-4fbd-beaa-de1845a871ec", "19deb631-a8e0-48e1-ac5e-c755c94762b7"]
+disambiguations = ["0dfbd449-6bba-4263-b6d4-3fd5891562a5"]
+paraphrase = "The procedure reaches every state within two inputs and distinguishes any two states within one further input. For two procedures with common bounds d and k on these lengths, matching acceptance on every sequence up to length d + 1 + k gives SAME_FORMAL_STRUCTURE_1. For every finite length there is a reduced procedure with finitely many states matching the given one through that length but differing on some sequence and lacking SAME_FORMAL_STRUCTURE_1 with it."
+
+[[argument]]
+id = "35ab59a6-f3a0-4bc2-9444-79908d8f4e5c"
+label = "Test finite sequences against bounds on the states of the whole program"
+theorem = "boundary"
+premises = []
+conclusion = "081bdf00-2127-443d-a859-15f3a4f53881"
+rule = "Compare continuations after each reachable state and one further input"
+meaning = "Replace any history by a short one reaching the same states in both procedures. Without the bounds take the procedure of the language restricted to the tested lengths. A later withdrawal can give a different answer."
+description = "Analyst diagnostic. Attribution deferred. See docs/notes/correction-subject.md."
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+sense_mixing_control = true
+
+[[relation]]
+id = "8050d8ec-2b79-46c3-8667-33ac83feea96"
+label = "Test what finite evidence can support the proposed criterion at the source"
+subject_kind = "argument"
+subject_id = "35ab59a6-f3a0-4bc2-9444-79908d8f4e5c"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f70d202f-d440-4ac0-ad83-4fe475c419c0"
+note = "A claim about the full program could count toward intellect under the rule examined in d1aba851."
+
+[[relation]]
+id = "Check access to the whole program comparison through finite responses"
+subject_kind = "argument"
+subject_id = "35ab59a6-f3a0-4bc2-9444-79908d8f4e5c"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d1aba851-6b4c-4ed7-8c9e-130abdfc3c09"
+note = "Test the scope of the match needed to transfer a content under the computational criterion."

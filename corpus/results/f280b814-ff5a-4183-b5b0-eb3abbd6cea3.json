@@ -1,0 +1,11 @@
+{
+  "id": "f280b814-ff5a-4183-b5b0-eb3abbd6cea3",
+  "label": "Recover the same reduced program and apply the computational rule",
+  "argument_id": "1335f191-f24a-4eeb-9e5e-ac4b50d5846d",
+  "challenge_module": "TruthCore.Results.Logic.CorrectionSubject.Challenge",
+  "solution_module": "TruthCore.Results.Logic.CorrectionSubject.Solution",
+  "theorem": "TruthCore.Results.Logic.CorrectionSubject.transfer",
+  "comparator_config": "results/f280b814-ff5a-4183-b5b0-eb3abbd6cea3/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst diagnostic. Attribution deferred. See docs/notes/correction-subject.md."
+}

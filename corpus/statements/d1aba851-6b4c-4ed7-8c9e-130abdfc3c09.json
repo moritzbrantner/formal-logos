@@ -1,0 +1,19 @@
+{
+  "id": "d1aba851-6b4c-4ed7-8c9e-130abdfc3c09",
+  "label": "When SAME_FORMAL_STRUCTURE_2 gives SAME_FORMAL_STRUCTURE_1 and transfers UNDERSTANDING_1",
+  "paraphrase": "For any two bearers, if each has a reduced procedure and they accept the same sequences, they have SAME_FORMAL_STRUCTURE_1. Under `ProgramFixesUnderstanding`, each content with UNDERSTANDING_1 in the second has UNDERSTANDING_1 in the first.",
+  "lean_declaration": "TruthCore.Logic.CorrectionSubject.Transfer",
+  "definition_ids": [
+    "996a16e5-253c-4953-aa7b-0561fd71b707",
+    "782834c1-4ddf-4fec-bef2-9380af4c914f",
+    "2d12e637-4a2b-44a9-8178-52272554eaf4",
+    "60cf069c-9263-431d-a343-f299b4146499",
+    "73eb4475-e00d-41bb-80d6-6656823d5b16",
+    "ec66dff1-81d6-4fbd-beaa-de1845a871ec",
+    "19deb631-a8e0-48e1-ac5e-c755c94762b7"
+  ],
+  "disambiguation_ids": [
+    "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0",
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5"
+  ]
+}
