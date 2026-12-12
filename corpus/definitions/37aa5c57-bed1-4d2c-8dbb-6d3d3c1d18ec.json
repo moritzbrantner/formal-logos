@@ -1,0 +1,16 @@
+{
+  "id": "37aa5c57-bed1-4d2c-8dbb-6d3d3c1d18ec",
+  "label": "Each maximal candidate has a concrete member",
+  "term": "each maximal candidate has a concrete member (Populated)",
+  "basis": "stipulative",
+  "definition": "Every maximal candidate has at least one member satisfying the supplied concrete predicate. The member may vary by candidate. This includes maximal candidates that are never realized.",
+  "note": "Analyst formulation for #2145. Application to the ranking of populations remains open. See docs/notes/value-overlap.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueOverlap.Populated",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

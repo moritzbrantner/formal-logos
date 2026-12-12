@@ -1,0 +1,15 @@
+{
+  "id": "33995fe6-ad6e-4847-8748-c392c6f73303",
+  "label": "A maximal candidate has a finite set of concrete members",
+  "paraphrase": "OPEN analyst premise. Some maximal candidate has a finite set of members satisfying the supplied concrete predicate. The set may be empty. There is no bound on the other candidates.",
+  "lean_declaration": "TruthCore.Explanation.ValueOverlap.FiniteTop",
+  "definition_ids": [
+    "8188f6f8-1291-4c9a-a2db-3d53d9889b87",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "6f1b9a55-01d5-5894-95fc-f067077e2bda"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

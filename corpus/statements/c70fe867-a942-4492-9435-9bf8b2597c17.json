@@ -1,0 +1,28 @@
+{
+  "id": "c70fe867-a942-4492-9435-9bf8b2597c17",
+  "label": "Strict improvement, common members and the bare value account",
+  "paraphrase": "The integer values and conditions of `Supermodular` imply `TopDominance`, `Intersections` and `Gains`. On all subsets, suppose success is preserved by adding members, some finite set succeeds and the empty set fails. Ranking success above failure satisfies `Gains` exactly when success amounts to containing a particular nonempty finite set. The examples compare a common concrete member with different populations under REALIZATION_LAW_2. In the latter examples there can be no common member when a second contribution adds no value, when the empty set is maximal or unavailable, or when no maximum is finite.",
+  "lean_declaration": "TruthCore.Explanation.ValueOverlap.Certificate",
+  "definition_ids": [
+    "2d72396d-f558-4f84-a4aa-b24f913fbe42",
+    "549fd6f1-45ea-42e9-9b5a-84317d619adf",
+    "6625723c-a433-4c5d-a746-ec001370b1ab",
+    "37aa5c57-bed1-4d2c-8dbb-6d3d3c1d18ec",
+    "8188f6f8-1291-4c9a-a2db-3d53d9889b87",
+    "b5bfc2eb-98a6-4519-8063-37ac84ca7b14",
+    "380d2935-c69b-4b59-a036-5a7a494c987a",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "96b756de-1ba1-594b-ba05-ac63da55f63f",
+    "6f1b9a55-01d5-5894-95fc-f067077e2bda",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "49d330b6-ffef-4e18-b170-3eb1cb0a0191",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

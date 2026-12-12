@@ -1,0 +1,10 @@
+{
+  "id": "cc3a7e49-82df-4dd0-aa3c-37e23f1ae7fb",
+  "label": "Common membership under value comparisons tests bare value realization",
+  "subject_kind": "argument",
+  "subject_id": "2a34eff3-2b1d-4352-be7a-3866811bd8f1",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8828e960-a161-497d-b5ae-3e6d8608687e",
+  "note": "The changing singletons satisfy the bare account on a fixed ranking."
+}

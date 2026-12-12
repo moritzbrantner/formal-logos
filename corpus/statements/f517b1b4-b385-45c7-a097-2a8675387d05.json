@@ -1,0 +1,10 @@
+{
+  "id": "f517b1b4-b385-45c7-a097-2a8675387d05",
+  "label": "Maximal candidates rank above all dominated candidates",
+  "paraphrase": "OPEN analyst premise. Each maximal candidate ranks above every candidate that has some candidate ranked above it. This can fail when two maximal candidates differ about a third.",
+  "lean_declaration": "TruthCore.Explanation.ValueOverlap.TopDominance",
+  "definition_ids": [
+    "2d72396d-f558-4f84-a4aa-b24f913fbe42",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

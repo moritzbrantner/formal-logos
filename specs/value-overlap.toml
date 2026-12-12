@@ -1,0 +1,99 @@
+# Analyst formulations for #2145 X1, attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.ValueOverlap"
+results = "TruthCore.Results.Explanation.ValueOverlap"
+
+[[statement]]
+id = "f517b1b4-b385-45c7-a097-2a8675387d05"
+label = "Maximal candidates rank above all dominated candidates"
+lean = "TopDominance"
+definitions = ["2d72396d-f558-4f84-a4aa-b24f913fbe42", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"]
+paraphrase = "OPEN analyst premise. Each maximal candidate ranks above every candidate that has some candidate ranked above it. This can fail when two maximal candidates differ about a third."
+
+[[statement]]
+id = "634a578f-e804-4cba-b3b4-0355f1cb2ac0"
+label = "The intersection of any two populations is available"
+lean = "Intersections"
+definitions = ["549fd6f1-45ea-42e9-9b5a-84317d619adf", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "96b756de-1ba1-594b-ba05-ac63da55f63f"]
+paraphrase = "OPEN analyst premise. For each pair of candidates some candidate has exactly the members common to both. This applies to every candidate, even one that is never realized. It permits an empty intersection."
+
+[[statement]]
+id = "5669c89a-bd97-4d65-8ed5-d6831d7baab4"
+label = "A strict improvement over the intersection can be made over the other population"
+lean = "Gains"
+definitions = ["6625723c-a433-4c5d-a746-ec001370b1ab", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"]
+paraphrase = "OPEN analyst premise. Take any candidates x and y and any candidate i whose members are exactly those common to x and y. If x ranks above i then some candidate with exactly the members of x or y or both ranks above y. This can fail if the combined population is unavailable or if one member is as good as both together."
+
+[[statement]]
+id = "a8872155-3c1a-4713-800b-90d7834feedd"
+label = "Each maximal candidate has a concrete member"
+lean = "Populated"
+definitions = ["37aa5c57-bed1-4d2c-8dbb-6d3d3c1d18ec", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "1b8baf77-84fa-5513-a138-7fa14840dd87"]
+paraphrase = "OPEN analyst premise. Every maximal candidate has at least one member satisfying the supplied concrete predicate. The member may vary by candidate. This includes maximal candidates that are never realized."
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+
+[[statement]]
+id = "33995fe6-ad6e-4847-8748-c392c6f73303"
+label = "A maximal candidate has a finite set of concrete members"
+lean = "FiniteTop"
+definitions = ["8188f6f8-1291-4c9a-a2db-3d53d9889b87", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "1b8baf77-84fa-5513-a138-7fa14840dd87", "6f1b9a55-01d5-5894-95fc-f067077e2bda"]
+paraphrase = "OPEN analyst premise. Some maximal candidate has a finite set of members satisfying the supplied concrete predicate. The set may be empty. There is no bound on the other candidates."
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+
+[[statement]]
+id = "c70fe867-a942-4492-9435-9bf8b2597c17"
+label = "Strict improvement, common members and the bare value account"
+lean = "Certificate"
+definitions = ["2d72396d-f558-4f84-a4aa-b24f913fbe42", "549fd6f1-45ea-42e9-9b5a-84317d619adf", "6625723c-a433-4c5d-a746-ec001370b1ab", "37aa5c57-bed1-4d2c-8dbb-6d3d3c1d18ec", "8188f6f8-1291-4c9a-a2db-3d53d9889b87", "b5bfc2eb-98a6-4519-8063-37ac84ca7b14", "380d2935-c69b-4b59-a036-5a7a494c987a", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "1b8baf77-84fa-5513-a138-7fa14840dd87", "96b756de-1ba1-594b-ba05-ac63da55f63f", "6f1b9a55-01d5-5894-95fc-f067077e2bda", "2dc3724c-be79-4811-bd7a-3dd559ea4d44", "f1457903-8e70-48ec-8263-c5d36a0e740d", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "49d330b6-ffef-4e18-b170-3eb1cb0a0191", "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "The integer values and conditions of `Supermodular` imply `TopDominance`, `Intersections` and `Gains`. On all subsets, suppose success is preserved by adding members, some finite set succeeds and the empty set fails. Ranking success above failure satisfies `Gains` exactly when success amounts to containing a particular nonempty finite set. The examples compare a common concrete member with different populations under REALIZATION_LAW_2. In the latter examples there can be no common member when a second contribution adds no value, when the empty set is maximal or unavailable, or when no maximum is finite."
+
+[[argument]]
+id = "A NECESSARY_2 actual concrete individual from strict improvements and tied populations"
+theorem = "necessary"
+premises = ["72b709be-c320-4a86-8279-78b4b2235890", "b29544e1-1e73-4830-990c-ff9c0b2a9145", "f517b1b4-b385-45c7-a097-2a8675387d05", "634a578f-e804-4cba-b3b4-0355f1cb2ac0", "5669c89a-bd97-4d65-8ed5-d6831d7baab4", "a8872155-3c1a-4713-800b-90d7834feedd", "33995fe6-ad6e-4847-8748-c392c6f73303"]
+conclusion = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Find a common member among maximal candidates and apply existence through realization"
+meaning = "The intersection of two maximal populations must be maximal. Otherwise the first would rank above the intersection and a combined population would rank above the second. Every maximal candidate has a concrete member and one has a finite set of them. The finite population argument gives a common concrete member. REALIZATION_LAW_2 and existence through realization give its existence at every world."
+description = "Conditional support for one actual concrete individual existing throughout the accessible worlds. The proof puts no further restriction on which maximal candidate is realized. See docs/notes/value-overlap.md."
+
+[[argument]]
+id = "Compare a shared member with changing populations at the same value"
+theorem = "certificate"
+premises = []
+conclusion = "c70fe867-a942-4492-9435-9bf8b2597c17"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare strict improvements with a score and with success on sets of individuals"
+meaning = "The inequality between sums of integer values gives a higher rank to the union when the first population ranks above the intersection. With success above failure, take a minimal successful subset of a finite successful population. Its intersection with any successful population must succeed under `Gains`. The minimal subset must therefore be contained in every successful population. Conversely success by inclusion of a fixed set gives `Gains`."
+description = "Analyst tests of the population assumptions. In one account a common member and a contingent companion coexist. The bare account can survive when one member is as good as both, when the empty population is maximal, when it is unavailable or when no maximal population is finite. See docs/notes/value-overlap.md."
+
+[[argument.research_comparisons]]
+target_statement_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+rival_statement_id = "8828e960-a161-497d-b5ae-3e6d8608687e"
+sense_definition_id = "2dc3724c-be79-4811-bd7a-3dd559ea4d44"
+outcome = "model-witnessed"
+conditions = "REALIZATION_LAW_2 and existence through realization with a higher rank for any nonempty population than for the empty population."
+scope = "All sets of two concrete individuals. Every world is accessible."
+coverage = "The substitution example alone. No claim that it covers all rankings."
+exclusivity = "A single population is realized at each world."
+witness = "In table Set.Nonempty each world realizes a different singleton and neither member is necessary. A strict improvement from no member to one fails to give an improvement from one to both."
+next_step = "Test whether the value of the second contribution persists when the first already supplies the good."
+
+[[relation]]
+id = "Common membership under value comparisons tests the need for a necessary individual"
+subject_kind = "argument"
+subject_id = "Compare a shared member with changing populations at the same value"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+note = "The examples separate common membership from eligibility under the same law."
+
+[[relation]]
+id = "Common membership under value comparisons tests bare value realization"
+subject_kind = "argument"
+subject_id = "Compare a shared member with changing populations at the same value"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8828e960-a161-497d-b5ae-3e6d8608687e"
+note = "The changing singletons satisfy the bare account on a fixed ranking."
