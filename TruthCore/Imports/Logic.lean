@@ -25,6 +25,8 @@ public import TruthCore.Logic.Configuration
 public import TruthCore.Logic.ContentInterpretation
 public import TruthCore.Logic.ContrastiveWorldview
 public import TruthCore.Logic.CorrectionCriterion
+public import TruthCore.Logic.CorrectionSubject
+public import TruthCore.Logic.CorrectionSubject.Evidence
 public import TruthCore.Logic.CorrelatedTestimony1396
 public import TruthCore.Logic.DarwinianEpistemicDebunking
 public import TruthCore.Logic.DarwinianEpistemicDebunking.BasisDefeat

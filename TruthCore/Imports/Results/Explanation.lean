@@ -13,6 +13,7 @@ public import TruthCore.Results.Explanation.AncestryEvidence.Applications
 public import TruthCore.Results.Explanation.AncestryEvidence.Solution
 public import TruthCore.Results.Explanation.AncestryExceptions.Applications
 public import TruthCore.Results.Explanation.AncestryExceptions.Solution
+public import TruthCore.Results.Explanation.AncestrySearch.Solution
 public import TruthCore.Results.Explanation.AnselmCommonSourceAudit.Solution
 public import TruthCore.Results.Explanation.AnselmUltimateSource.Solution
 public import TruthCore.Results.Explanation.AutonomousGroundConcrete.Solution
