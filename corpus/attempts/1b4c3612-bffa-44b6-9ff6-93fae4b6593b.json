@@ -58,10 +58,10 @@
     "assessment": "Include the source in explaining whether a reading occurs given the controlled loss. The signal alone distinguishes values in the powered rows. Across all rows the source can remain a condition of production without being credited for the response. Under the two accuracy aims the source must be accounted for. Assent to transfer is optional across the compared assignments.",
     "next_test": "Reopen with a criterion for distinguishing production from enabling independently of the observed loss, and grounds for applying it to existential supply. The same switch table cannot settle that distinction.",
     "note": "docs/notes/response-variation.md",
-    "reviewed_revision": "d1e60b3d88ec2b510fb65a7969197d6285d62d55",
+    "reviewed_revision": "935785bbfd372dae64fa23f16b83187c451f0981",
     "review": "accepted_qualified",
     "publication": "unpublished",
-    "evidence": "Local challenge in docs/notes/foundation-comparison-review.md#response-variation. Lean checked parentInBoth, device, investigation and restriction. The four registered results passed Comparator and NanoDa. The trials and the modal alternatives are stipulated separately.",
+    "evidence": "Local challenge in docs/notes/foundation-comparison-review.md#response-variation. Lean checked parentInBoth, device, investigation, sourceInBoth and restriction. The four registered results passed Comparator and NanoDa. The trials and the modal alternatives are stipulated separately.",
     "supersedes": "Answers the proposed response test in ed91d91a. The earlier conditional assessment of transfer remains available."
   }
 }
