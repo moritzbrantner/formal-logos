@@ -1,0 +1,131 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Causality.RootAccuracy"
+results = "TruthCore.Results.Causality.RootAccuracy"
+
+[[statement]]
+id = "e9ab6862-b8db-4ca8-a3f1-73d9646f05a4"
+label = "On the two aims both other answers are better than denial and only assent passes"
+lean = "AgainstDenial"
+definitions = ["3fb54561-9ed3-4b67-ade8-eedd644f25f5", "8f677b55-ed28-46e6-9bdf-b0f356639a0f", "e9e8ab9c-1f48-4845-a271-c7ddc528d9e9", "39641055-a39d-43d5-b7c3-0ea8ee6da489", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "88f9f6e8-997b-5f7d-afa1-c501954c3807"]
+disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08"]
+paraphrase = "On whether the GOD_4 predicate has a witness, assent and withholding are each strictly better than denial. Only assent passes the negative test at this one assessment."
+
+[[statement]]
+id = "ab5182f4-53fd-43a3-97cc-ab0fdf679bc8"
+label = "Assent improves on suspension for two aims and ties for avoiding error alone"
+lean = "OverSuspension"
+definitions = ["3fb54561-9ed3-4b67-ade8-eedd644f25f5", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "88f9f6e8-997b-5f7d-afa1-c501954c3807"]
+disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08"]
+paraphrase = "On whether the GOD_4 predicate has a witness, assent is strictly better than withholding under the two aims and matches it on avoiding error."
+
+[[statement]]
+id = "40c4e4c2-59de-4aaa-86a1-cf99c2f281ee"
+label = "Upgrading unique permission to a strict gain over suspension costs excluded middle"
+lean = "Boundary"
+definitions = ["3fb54561-9ed3-4b67-ade8-eedd644f25f5", "8f677b55-ed28-46e6-9bdf-b0f356639a0f", "e9e8ab9c-1f48-4845-a271-c7ddc528d9e9", "39641055-a39d-43d5-b7c3-0ea8ee6da489", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "d8e2ed12-8089-5202-ae51-e807cf611c76"]
+disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08"]
+paraphrase = "Only assent passes exactly in case of double negation. A strict gain over withholding for two aims amounts to the proposition itself. That strict gain never holds on avoiding error alone. The upgrade on every instance of the two candidate test is equivalent to general excluded middle."
+
+[[statement]]
+id = "6e678f60-fffc-4e2b-b15a-6c5a3e45512d"
+label = "A comparative reason to affirm GOD_4 existence against denial in each matching survey"
+lean = "BeliefComparison"
+definitions = ["3fb54561-9ed3-4b67-ade8-eedd644f25f5", "191a97d5-7d18-4a8c-b624-6cd386d3ecf9", "4ec6dd89-d6a0-4464-876f-2c659ab2860f", "6f51a154-a15e-44a1-88aa-ea19890fe219", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "d13c0241-320a-5d56-8927-341e46063e05"]
+disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08"]
+paraphrase = "In every specified comparison of two contents with the stated conditions on what holds, the affirmative content has support for belief in the thin sense of the supplied relation and no reverse comparison from this test. The negative content is false and the affirmative one cannot be false. The application to an investigator remains open."
+
+[[argument]]
+id = "47d7af60-a323-4639-a385-6f3bad2f2dbf"
+label = "Test denial and permission under the two aims"
+theorem = "againstDenial"
+premises = ["a78d12ca-b0d6-4cea-809e-7aaa748c6559"]
+conclusion = "e9ab6862-b8db-4ca8-a3f1-73d9646f05a4"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare three answers"
+meaning = "A denial leads to contradiction. Passing the test by withholding would rule out every witness, giving that same denial. Assent passes because a witness rules out any strictly better answer."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+
+[[argument]]
+id = "6c2df823-be2b-405a-af76-1476eb09a44e"
+label = "Compare assent with suspension when the existence claim holds"
+theorem = "affirmative"
+premises = ["8626f8a5-9531-5da7-9ebd-f901e74b1129"]
+conclusion = "ab5182f4-53fd-43a3-97cc-ab0fdf679bc8"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare both aims and then retain only avoidance of error"
+meaning = "A witness supplies the correct affirmative answer. It adds a correct answer to the avoidance of error that withholding also achieves."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+strong_version_needed = { "8626f8a5-9531-5da7-9ebd-f901e74b1129" = "The strict comparison with suspension requires the affirmative content. The general upgrade from double negation over the two candidate family implies excluded middle." }
+
+[[argument]]
+id = "7e47d989-1d92-4571-946d-2665f72e1573"
+label = "Test the cost of the general upgrade in the two candidate family"
+theorem = "boundary"
+premises = []
+conclusion = "40c4e4c2-59de-4aaa-86a1-cf99c2f281ee"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Use both directions of the permission test and the earlier two candidate result"
+meaning = "Each member of the test family rules out denial. Upgrading to a strict gain would give a witness and hence settle an arbitrary proposition or its negation. Excluded middle suffices in return."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+
+[[argument]]
+id = "c094a29c-54bd-4c70-b7f9-1ca8181b7aff"
+label = "Carry the comparison against denial into a reason for belief"
+theorem = "comparative"
+premises = ["e9ab6862-b8db-4ca8-a3f1-73d9646f05a4", "2c95ab60-8603-4fdf-81a9-618decb036bc"]
+conclusion = "6e678f60-fffc-4e2b-b15a-6c5a3e45512d"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Apply the license for profiles to the two definite answers"
+meaning = "Use the strict gain to obtain the comparative consideration and support for belief in the thin sense. The two conditions on what holds connect the contents to the impossibility of denial. The result requires a matching survey for its application."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+
+[[relation]]
+id = "513450c0-92e2-47cd-9bce-35ce2c0cd56f"
+label = "Test the cost of denial"
+subject_kind = "argument"
+subject_id = "47d7af60-a323-4639-a385-6f3bad2f2dbf"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+note = "Comparison on GOD_4 under stated criteria. This result gives no new ground for its inputs."
+
+[[relation]]
+id = "044801c1-9326-4253-8719-9a9bcb9396d2"
+label = "Test the gain over suspension"
+subject_kind = "argument"
+subject_id = "6c2df823-be2b-405a-af76-1476eb09a44e"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+note = "Comparison on GOD_4 under stated criteria. This result gives no new ground for its inputs."
+
+[[relation]]
+id = "4be9b06f-b213-47b8-8969-03e1950c5b84"
+label = "Test the step from permission to an affirmative answer"
+subject_kind = "argument"
+subject_id = "7e47d989-1d92-4571-946d-2665f72e1573"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+note = "Comparison on GOD_4 under stated criteria. This result gives no new ground for its inputs."
+
+[[relation]]
+id = "f50d221e-0b93-41ba-a825-0cba46ab5d8a"
+label = "Test comparative reasons for belief against denial"
+subject_kind = "argument"
+subject_id = "c094a29c-54bd-4c70-b7f9-1ca8181b7aff"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+note = "Comparison on GOD_4 under stated criteria. This result gives no new ground for its inputs."
+
+[[relation]]
+id = "eb1fc155-bfc2-446a-b17b-240f9a834bf1"
+label = "Test excluded middle in upgrading the answer"
+subject_kind = "argument"
+subject_id = "7e47d989-1d92-4571-946d-2665f72e1573"
+predicate = "tests"
+object_kind = "statement"
+object_id = "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+note = "The scope is the full two candidate test family."

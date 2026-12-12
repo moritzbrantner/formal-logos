@@ -1,0 +1,10 @@
+{
+  "id": "044801c1-9326-4253-8719-9a9bcb9396d2",
+  "label": "Test the gain over suspension",
+  "subject_kind": "argument",
+  "subject_id": "6c2df823-be2b-405a-af76-1476eb09a44e",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "note": "Comparison on GOD_4 under stated criteria. This result gives no new ground for its inputs."
+}

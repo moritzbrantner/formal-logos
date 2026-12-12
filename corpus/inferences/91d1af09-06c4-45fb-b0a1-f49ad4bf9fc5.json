@@ -1,0 +1,10 @@
+{
+  "id": "91d1af09-06c4-45fb-b0a1-f49ad4bf9fc5",
+  "label": "Test the cost of the general upgrade in the two candidate family (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "40c4e4c2-59de-4aaa-86a1-cf99c2f281ee",
+  "rule": "Use both directions of the permission test and the earlier two candidate result",
+  "meaning": "Each member of the test family rules out denial. Upgrading to a strict gain would give a witness and hence settle an arbitrary proposition or its negation. Excluded middle suffices in return.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

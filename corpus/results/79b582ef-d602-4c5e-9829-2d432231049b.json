@@ -1,0 +1,11 @@
+{
+  "id": "79b582ef-d602-4c5e-9829-2d432231049b",
+  "label": "Carry the comparison against denial into a reason for belief",
+  "argument_id": "c094a29c-54bd-4c70-b7f9-1ca8181b7aff",
+  "challenge_module": "TruthCore.Results.Causality.RootAccuracy.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootAccuracy.Solution",
+  "theorem": "TruthCore.Results.Causality.RootAccuracy.comparative",
+  "comparator_config": "results/79b582ef-d602-4c5e-9829-2d432231049b/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

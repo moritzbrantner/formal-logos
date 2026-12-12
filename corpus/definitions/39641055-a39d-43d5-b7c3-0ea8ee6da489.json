@@ -1,0 +1,12 @@
+{
+  "id": "39641055-a39d-43d5-b7c3-0ea8ee6da489",
+  "label": "Only assent passes on a single assessment",
+  "term": "unique permission at one assessment",
+  "definition": "Exactly the affirmative answer passes the test of absence of a strictly better answer at the given single assessment.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootAccuracy.sole",
+  "definition_ids": [
+    "e9e8ab9c-1f48-4845-a271-c7ddc528d9e9"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-judgment.md for the open application and limits."
+}
