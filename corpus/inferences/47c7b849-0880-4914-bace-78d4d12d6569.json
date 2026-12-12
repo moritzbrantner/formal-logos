@@ -11,7 +11,7 @@
   ],
   "output_statement_id": "cb140912-a6dc-4e7a-a21c-be1d5a6e5804",
   "rule": "Use the overlap of two equal lengths or the original split",
-  "meaning": "A small shift in either available direction yields an overlapping component which misses some of the first interval. A shared piece must differ from the first portion, which is therefore composite and has a distinct CAUSE_2 of its being. Other components use potency with act in being or participation.",
+  "meaning": "A small shift in either available direction yields an overlapping component which leaves out some of the first interval. A shared piece must differ from the first part, which is therefore composite and has a distinct CAUSE_2 of its esse. Other components use potency with act in esse or participation.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

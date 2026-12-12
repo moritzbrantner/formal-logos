@@ -1,7 +1,7 @@
 {
   "id": "af95cf28-faaa-4aac-9d4c-0c41f10389f7",
   "label": "Overlapping material portions of one host share an actual piece",
-  "paraphrase": "Open analyst premise. When two components of a host overlap over a positive interval, some piece equal to or a component of each has a positive interval within both. This assumes one material chart and goes beyond coincidence in position.",
+  "paraphrase": "Open analyst premise. When two components of a host overlap over an interval of nonzero length, some piece equal to or a component of each has an interval of nonzero length within both. This assumes one material chart and goes beyond coincidence in position.",
   "lean_declaration": "TruthCore.Causality.UniformPortion.CommonMaterial",
   "definition_ids": [
     "cd7ffba5-ac67-481b-94c4-70de180ecc2a",

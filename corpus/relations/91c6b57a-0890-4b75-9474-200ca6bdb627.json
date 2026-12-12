@@ -5,6 +5,6 @@
   "subject_id": "54352c33-56de-4411-ac5e-7704aacf6dfe",
   "predicate": "refutes",
   "object_kind": "statement",
-  "object_id": "f54cc1ad-8913-52ec-abf1-be30f76a03bc",
+  "object_id": "3bbeaccd-a0a9-4876-ae34-78346b3a278d",
   "note": "Only the parthood instance of the generic predicate. Requires an existing simple remote individual, both composition bridges and two existents. Occupation survives."
 }

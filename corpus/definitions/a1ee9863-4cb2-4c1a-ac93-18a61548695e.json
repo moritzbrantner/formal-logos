@@ -2,7 +2,7 @@
   "id": "a1ee9863-4cb2-4c1a-ac93-18a61548695e",
   "label": "Every placement of one length has an actual representative",
   "term": "uniform placement of a portion",
-  "definition": "The portion has a positive interval properly inside the host in the sense of unequal intervals with inclusion. At every placement of this same length inside that host there is a component of the host with exactly that span. No motion is required.",
+  "definition": "The part has an interval of nonzero length properly inside the host in the sense of unequal intervals with inclusion. At every position of this same length inside that host there is a component of the host with exactly that interval.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.UniformPortion.Uniform",
   "definition_ids": [

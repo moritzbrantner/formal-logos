@@ -10,7 +10,7 @@
   ],
   "output_statement_id": "1f0be6be-200b-58a0-a26e-cd5078bffcf3",
   "rule": "Exclude two sources of an incoming ground",
-  "meaning": "The same existing root could neither be composite nor a component. Either would give it a distinct CAUSE_2 in being, hence an actual concrete ground.",
+  "meaning": "The same existing root could neither be composite nor a component. Either would give it a distinct CAUSE_2 in being, hence a ground under cb1cdea9.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

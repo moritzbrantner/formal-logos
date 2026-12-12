@@ -1,7 +1,7 @@
 {
   "id": "bbed5ca9-c9d5-4e30-994a-309003d9e82d",
   "label": "Every component is in POTENCY_2, has ESSE_BY_PARTICIPATION_1 or has uniform placement",
-  "paraphrase": "Open analyst premise. For each component in each host, the component is in real passive potency in some respect, has being by participation, or has uniform placement in that host. Application beyond measured portions requires a defense of the other alternatives.",
+  "paraphrase": "Open analyst premise. For each component in each host, the component is in real potency in some respect, has ESSE_BY_PARTICIPATION_1, or is matched at every position of its own length in that host under the uniformity condition. Application beyond measured parts requires a defense of the other alternatives.",
   "lean_declaration": "TruthCore.Causality.UniformPortion.Coverage",
   "definition_ids": [
     "758f084f-f7e0-4538-a39c-c2fbd4e378d5",

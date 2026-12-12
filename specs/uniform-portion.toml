@@ -9,7 +9,7 @@ label = "Every component is in POTENCY_2, has ESSE_BY_PARTICIPATION_1 or has uni
 lean = "Coverage"
 definitions = ["758f084f-f7e0-4538-a39c-c2fbd4e378d5", "a1ee9863-4cb2-4c1a-ac93-18a61548695e", "98ac7aa1-54cb-553c-826b-2a69257f6cbe", "14d30c53-51c2-502d-b009-247dac0421e0", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "85f7f569-ab4d-514b-aa2c-cf75171ad105"]
 disambiguations = ["508617ab-cf24-5f3b-a387-64b3991359ec", "54f33165-05df-5205-807a-04154b5fd6ad"]
-paraphrase = "Open analyst premise. For each component in each host, the component is in real passive potency in some respect, has being by participation, or has uniform placement in that host. Application beyond measured portions requires a defense of the other alternatives."
+paraphrase = "Open analyst premise. For each component in each host, the component is in real potency in some respect, has ESSE_BY_PARTICIPATION_1, or is matched at every position of its own length in that host under the uniformity condition. Application beyond measured parts requires a defense of the other alternatives."
 
 [[statement]]
 id = "af95cf28-faaa-4aac-9d4c-0c41f10389f7"
@@ -17,7 +17,7 @@ label = "Overlapping material portions of one host share an actual piece"
 lean = "CommonMaterial"
 definitions = ["cd7ffba5-ac67-481b-94c4-70de180ecc2a", "1c65d608-347e-42d8-9799-c7533a5bd4aa", "98ac7aa1-54cb-553c-826b-2a69257f6cbe"]
 disambiguations = []
-paraphrase = "Open analyst premise. When two components of a host overlap over a positive interval, some piece equal to or a component of each has a positive interval within both. This assumes one material chart and goes beyond coincidence in position."
+paraphrase = "Open analyst premise. When two components of a host overlap over an interval of nonzero length, some piece equal to or a component of each has an interval of nonzero length within both. This assumes one material chart and goes beyond coincidence in position."
 
 [[statement]]
 id = "8f3ea3a5-5c25-42c7-a482-e47e550c9dcf"
@@ -35,7 +35,7 @@ premises = ["bbed5ca9-c9d5-4e30-994a-309003d9e82d", "af95cf28-faaa-4aac-9d4c-0c4
 conclusion = "cb140912-a6dc-4e7a-a21c-be1d5a6e5804"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Use the overlap of two equal lengths or the original split"
-meaning = "A small shift in either available direction yields an overlapping component which misses some of the first interval. A shared piece must differ from the first portion, which is therefore composite and has a distinct CAUSE_2 of its being. Other components use potency with act in being or participation."
+meaning = "A small shift in either available direction yields an overlapping component which leaves out some of the first interval. A shared piece must differ from the first part, which is therefore composite and has a distinct CAUSE_2 of its esse. Other components use potency with act in esse or participation."
 description = "Analyst formulation. Attribution deferred. See docs/notes/uniform-portion.md."
 comparator_theorems = ["crossing"]
 
@@ -48,7 +48,7 @@ premises = ["dc397705-d727-419e-92f9-65d44e1ff15d", "0436de86-6579-53f2-9ff5-211
 conclusion = "1f0be6be-200b-58a0-a26e-cd5078bffcf3"
 axioms = []
 rule = "Exclude two sources of an incoming ground"
-meaning = "The same existing root could neither be composite nor a component. Either would give it a distinct CAUSE_2 in being, hence an actual concrete ground."
+meaning = "The same existing root could neither be composite nor a component. Either would give it a distinct CAUSE_2 in being, hence a ground under cb1cdea9."
 description = "Analyst formulation. Attribution deferred. See docs/notes/uniform-portion.md."
 strong_version_needed = { "cb1cdea9-eb6c-578c-8008-84e0d4107fd3" = "The causes supplied by composition and component dependence have no prior actuality premise. The weaker rule needs that input." }
 
@@ -62,7 +62,7 @@ premises = ["1f0be6be-200b-58a0-a26e-cd5078bffcf3", "d677b0c4-ce93-5d51-a157-171
 conclusion = "849086f4-532e-50a1-9590-eec583a4873c"
 axioms = []
 rule = "Apply the exclusion proved in b2fab9b4"
-meaning = "Specialize N1 to parthood in the selected spacetime whole. The remote individual cannot be a proper part. If identical to the whole, another existent would make it composite. No conclusion about location follows."
+meaning = "Specialize N1 to parthood in the selected spacetime whole. The individual outside all composition cannot be a proper part. If identical to the whole, another existent would make it composite. No conclusion about location follows."
 description = "Analyst formulation. Attribution deferred. See docs/notes/uniform-portion.md."
 
 [[relation]]
@@ -72,7 +72,7 @@ subject_kind = "argument"
 subject_id = "54352c33-56de-4411-ac5e-7704aacf6dfe"
 predicate = "refutes"
 object_kind = "statement"
-object_id = "f54cc1ad-8913-52ec-abf1-be30f76a03bc"
+object_id = "3bbeaccd-a0a9-4876-ae34-78346b3a278d"
 note = "Only the parthood instance of the generic predicate. Requires an existing simple remote individual, both composition bridges and two existents. Occupation survives."
 
 [[statement]]
@@ -81,7 +81,7 @@ label = "Uniform portions with empty potency and participation"
 lean = "Control.ContinuousCase"
 definitions = ["cd7ffba5-ac67-481b-94c4-70de180ecc2a", "03fa87df-4ec4-47e9-b1f1-5fac0efa08f1", "758f084f-f7e0-4538-a39c-c2fbd4e378d5", "a1ee9863-4cb2-4c1a-ac93-18a61548695e", "1c65d608-347e-42d8-9799-c7533a5bd4aa", "14596727-f94a-5087-8c66-058abe03cdd6", "14d30c53-51c2-502d-b009-247dac0421e0", "1d25373b-7781-5177-add3-337874b8670b", "211a6432-8b8f-53ed-85e3-75173bb15b24", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "53b02c11-a28b-57c2-8d2e-7e013893db7e", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "85f7f569-ab4d-514b-aa2c-cf75171ad105", "98ac7aa1-54cb-553c-826b-2a69257f6cbe", "9969dfc2-1f2e-50be-b5e6-1f9cd402c7a6", "a1b2e330-388f-4120-bc5c-969642317792", "bae75d6b-4bf8-5ef2-b3e0-facbfd03da1e", "bcdff4ce-baf7-5142-a56a-6d03c075da77", "bd53bfc6-708a-50ce-9307-1d6662f4ce2f", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "cc2b5981-93cb-5ba7-9731-1512cd0f69e7", "d438a89b-9dee-5db2-9d39-60dea5049396", "d634b5ce-4e32-4e9e-8add-464fd0d07fea", "ddde7152-b698-5a85-8060-b8c6c9905758", "e9e031af-665e-5888-9328-f7637b5a2677", "f1457903-8e70-48ec-8263-c5d36a0e740d", "fc6f0e12-470f-5717-8c5b-ece7a450fe59", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
 disambiguations = ["002f42cb-3015-5644-80b3-d408538394e6", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1795a62e-f78b-5f5b-94e7-9e7490824811", "1ea8b036-7a66-540a-be38-301a8db9077c", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "42948082-5c8f-5dfb-b762-5feb8e6a6fb4", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "508617ab-cf24-5f3b-a387-64b3991359ec", "54f33165-05df-5205-807a-04154b5fd6ad", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "726527df-c7a8-5be7-9f30-2bc23b115982", "7507d645-874d-5434-add8-2f49c2801d36", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "92df85d7-aae7-57ac-b84e-3780ade842f1", "9403807f-f7d4-5ce8-a8ba-ca53ed932959", "a536a633-ff4c-5497-bea4-6954ddd58808", "b9adce48-6b86-5f58-b2ea-b25f51c70cbd", "be54be36-3ce8-53f9-8168-50d1114e6c76", "c529e8d3-43e3-53a8-a82f-3955e9815265", "d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
-paraphrase = "Positive intervals in a common span are actual portions. A separate supplier is located at the region of the whole. N1 holds for occupation and fails for parthood. Dependence holds despite failure of the original disjunction."
+paraphrase = "Intervals of nonzero length inside a common interval are actual parts. A separate supplier is located at the region of the whole. N1 holds for location and fails for parthood. Each actual component has a distinct CAUSE_2 in esse despite failure of the original disjunction."
 
 [[argument]]
 id = "c300bcbb-168f-4781-99ea-a0aabe30876b"
@@ -91,7 +91,7 @@ premises = []
 conclusion = "976bbc3e-0d6f-4770-89ce-09b2fdf8ab34"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Exhibit a joint interpretation"
-meaning = "Positive intervals in a common span are actual portions. A separate supplier is located at the region of the whole. N1 holds for occupation and fails for parthood. Dependence holds despite failure of the original disjunction."
+meaning = "Intervals of nonzero length inside a common interval are actual parts. A separate supplier is located at the region of the whole. N1 holds for location and fails for parthood. Each actual component has a distinct CAUSE_2 in esse despite failure of the original disjunction."
 description = "Analyst formulation. Attribution deferred. See docs/notes/uniform-portion.md."
 sense_mixing_control = true
 
@@ -154,3 +154,21 @@ predicate = "tests"
 object_kind = "statement"
 object_id = "08087a25-43bd-53f2-9103-f3644c171324"
 note = "Test transmission from whole to parts with a first component."
+
+[[statement]]
+id = "3bbeaccd-a0a9-4876-ae34-78346b3a278d"
+label = "Parthood instance of EXISTENCE_NATURALISM_1"
+lean = "PartNaturalism"
+definitions = ["1d25373b-7781-5177-add3-337874b8670b", "e9e031af-665e-5888-9328-f7637b5a2677", "cc2b5981-93cb-5ba7-9731-1512cd0f69e7", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["1ea8b036-7a66-540a-be38-301a8db9077c", "a536a633-ff4c-5497-bea4-6954ddd58808"]
+paraphrase = "Specialize f54cc1ad to parthood. Everything existing at the selected world is a part of the selected spacetime whole. This allows the whole to be a part of itself."
+
+[[relation]]
+id = "76b4eaf9-781d-4dd2-b995-d7bbf0af65fd"
+label = "All existents as spacetime parts compete with dependence of actual components"
+subject_kind = "statement"
+subject_id = "3bbeaccd-a0a9-4876-ae34-78346b3a278d"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "cb140912-a6dc-4e7a-a21c-be1d5a6e5804"
+note = "Conditional rivalry under dc397705, 0436de86, cb1cdea9, ca07cae9, d677b0c4, c4e3fb4f and 705934a4. Compose 33624bdb and 54352c33. The adjacent units model realizes the parthood option with that background. No unconditional opposition or exhaustive choice."

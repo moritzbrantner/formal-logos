@@ -2,7 +2,7 @@
   "id": "1c65d608-347e-42d8-9799-c7533a5bd4aa",
   "label": "Positive interval inclusion",
   "term": "material interval inclusion",
-  "definition": "A span is a pair of real endpoints in one material coordinate, read as a half-open interval. Its left endpoint must be strictly below its right and both bounds must lie within the outer bounds. Endpoint contact alone supplies no common interval.",
+  "definition": "The interval is given by a pair of real endpoints in one material coordinate, read as a half-open interval. Its left endpoint must be strictly below its right and both bounds must lie within the outer bounds. Endpoint contact alone supplies no common interval.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.UniformPortion.Within",
   "definition_ids": [],

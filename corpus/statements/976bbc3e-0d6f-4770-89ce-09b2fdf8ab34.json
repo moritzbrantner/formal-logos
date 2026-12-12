@@ -1,7 +1,7 @@
 {
   "id": "976bbc3e-0d6f-4770-89ce-09b2fdf8ab34",
   "label": "Uniform portions with empty potency and participation",
-  "paraphrase": "Positive intervals in a common span are actual portions. A separate supplier is located at the region of the whole. N1 holds for occupation and fails for parthood. Dependence holds despite failure of the original disjunction.",
+  "paraphrase": "Intervals of nonzero length inside a common interval are actual parts. A separate supplier is located at the region of the whole. N1 holds for location and fails for parthood. Each actual component has a distinct CAUSE_2 in esse despite failure of the original disjunction.",
   "lean_declaration": "TruthCore.Causality.UniformPortion.Control.ContinuousCase",
   "definition_ids": [
     "cd7ffba5-ac67-481b-94c4-70de180ecc2a",
