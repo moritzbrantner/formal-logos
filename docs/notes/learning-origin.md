@@ -17,7 +17,9 @@ learner's own work explains how the instruction took effect. Another
 instructor could have taught the same test. Replaceability does little
 to challenge that actual history. This favors mediated credit over a
 policy crediting only the last exercise, even if the learner becomes
-the better performer.
+the better performer. This preference is a judgment about
+explanation. The two formal records both grant mediated credit and
+do not compare that policy with last-step credit.
 
 The best rival accepts such transmission. It distinguishes sustaining
 an agent capable of action from producing what the agent does. The
@@ -34,9 +36,16 @@ through the native power itself, even if the giver never selected a test.
 On those grounds retain productive ancestry where the provenance is
 known. Withhold a universal preference for `b26c10a0` over **one** genuine
 exception. Neither dependence for existence nor an ordered history of
-teachers warrants that preference here. The positive case for
-`33a2e818` is strongest if the source gives the agent its effective
-power and that gift continues to do work in every first exercise.
+teachers warrants that preference here. The bridge
+`33a2e818` makes a stronger demand. Under `f936bf83` and excluded middle,
+[startsAtSource](../../TruthCore/Results/Causality/LearningPractice/Applications.lean)
+proves that it is equivalent to requiring **at each start** that the
+bearer is the giver and that this giver has no distinct cause of its
+being. Where there is no start this says nothing. The strongest case
+for it would trace every line to an exercise of the independent giver,
+for instance through powers received and put to work. A dependent
+teacher's exercise must then have an earlier productive input. Merely
+receiving a power falls short of showing this.
 A start in a partial record can instead reflect missing history.
 Even a complete record may have an independent line of teaching
 alongside a contribution from the giver. Requiring every line to reach
@@ -68,9 +77,14 @@ enabler may be required for the activity. That alone gives no step.
   a distinct cause of its being. This supplies `f481eab0`. Then
   `69bb5e0b` needs target coverage `abceb0a7` and the move from
   productive credit to CAUSE_2 `4c32ba60` for transfer `b26c10a0`.
-  Denial of transfer with these latter inputs retained thus requires
-  a missed history. Someone denying target coverage or the credit
-  rule need not accept this diagnosis.
+  Under excluded middle, denial of transfer with these latter inputs
+  retained thus requires a missed history. Someone denying target
+  coverage or the credit rule need not accept this diagnosis. Without
+  accessibility a missed history could lack a start. Incomplete
+  recording or failure of `f936bf83` also limits the application.
+  Both routes depend on actual productive provenance. Count it once.
+  No general implication to the ranked-input premise is claimed,
+  which also requires selected intermediate events or a direct input.
 
 ## Same participants, different origins
 

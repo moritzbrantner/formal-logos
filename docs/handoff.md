@@ -13,8 +13,8 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 ### What turns dependence for being into productive credit?
 
 [Decision and paired teaching histories](notes/learning-origin.md#decision)
-for transfer `b26c10a0` on `5cfae543`, formal revision `cac6bd991`.
-Trace the giver's operative input where possible. Dependency of every
+for transfer `b26c10a0` on `5cfae543`, formal revision `b1b20d5f4`.
+Trace the giver's operative input where possible. Dependence of every
 initial teacher for being remains compatible with a missed history.
 Reopen for evidence about actual transmission through native power.
 Next examine the one-way naming condition `1ec205ed` for the same
