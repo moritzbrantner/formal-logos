@@ -85,6 +85,8 @@ exclusion and the full naming rule, among its
 
 ### Can a value rule replace an earlier individual?
 
+[Comparison #2455](https://github.com/moritzbrantner/formal-logos/pull/2455) · [Independent review](reviews/pr-2455.md)
+
 The [ancestry comparison](notes/existence-ancestry.md) isolates the
 commitment needed for one route to a necessary concrete individual
 (`b19ffd92`). Under agreement of existence facts, factivity at every
