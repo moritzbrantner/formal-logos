@@ -1,7 +1,7 @@
 {
   "id": "b2083b5e-1ae3-4d81-9e5d-762c9fd51d89",
   "label": "Test grounding and causal credit for an episode and its subject",
-  "paraphrase": "Analyst controls. The episode has its subject as ground. A further cause of the esse of the episode has no path to it. Vary grounding of the subject and the other cause and attribution of the exercise. The two grounding rules separate, as do credit for all causes and transfer for the cause of the esse of all others. When the source lacks credit the naming rule also admits an empty name.",
+  "paraphrase": "Analyst controls. The episode has its subject as ground. A further cause of the esse of the episode has no path to it. Vary grounding of the subject and the other cause and attribution of the exercise. The two grounding rules separate, as do attribution for all causes and transfer for the cause of the esse of all others. When the source does not cause the exercise the naming rule also admits an empty name.",
   "lean_declaration": "TruthCore.Causality.EpisodeGround.Control.Tests",
   "definition_ids": [
     "b6a80a5f-db61-4b95-a3e0-9d60e43cc666",
