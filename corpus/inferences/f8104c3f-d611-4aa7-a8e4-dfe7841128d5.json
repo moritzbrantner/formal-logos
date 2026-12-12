@@ -1,0 +1,10 @@
+{
+  "id": "f8104c3f-d611-4aa7-a8e4-dfe7841128d5",
+  "label": "Test the choice of initial probabilities on the same sequence of checks (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "c81af26e-0f9a-4b83-b4b1-1353f3347898",
+  "rule": "Vary support for matching at every length.",
+  "meaning": "Apply the conditional comparison to the two readings, with the distribution `skew`. Under `geometricMeasure` each finite report still includes a point of probability above zero. The condition `DeterminationAt` at every point rules out the joint answer. See docs/notes/ancestry-search.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

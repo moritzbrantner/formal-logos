@@ -1,0 +1,10 @@
+{
+  "id": "615d42eb-631d-4196-9ba8-c6b890a9ea53",
+  "label": "The final empty list and the case for a necessary actual root",
+  "subject_kind": "argument",
+  "subject_id": "d233b798-cb86-4485-b930-e6344a88caf7",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "note": "In this family a terminal existence fact is contingent if its individual is missing at b. Otherwise that individual persists. Vary other sources and the actual grounds to test which answers still differ."
+}

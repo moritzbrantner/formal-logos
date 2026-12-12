@@ -1,0 +1,36 @@
+{
+  "id": "9b431b4e-08ed-414e-b527-004ff06f2c1f",
+  "label": "Evidence for a reason at every individual or an end at x under reporting errors",
+  "paraphrase": "Consider two claims C about a reading. In the first each existence fact has some immediate reason. This gives ancestry and excludes `DeterminationAt`. In the second the existence of each i below x has that of i + 1 as a reason and x has none. For x at least 2 this gives `DeterminationAt` and absence of x at b would exclude ancestry. In a probability space with measurable reports and measurable individual tests, let k be the cost of giving no answer, above zero and at most half an error. For any report of probability above zero, assent to C has lower expected loss than denial and giving no answer exactly when (1-k) times the probability of reporting without C is less than k times the probability of reporting with C. Suppose each report implies the previous one and their intersection has probability above zero. For each individual suppose the probability of reporting when its test fails can be made arbitrarily small along this sequence. Beyond some stage every report has probability above zero, and conditional on that report assent has lower expected loss for C and each measurable consequence. On a finite space representing such a consequence with that conditional probability the accuracy standard, ordinary role and goal relative force give a reason for believing it with no reverse force from that consideration. Its content holds exactly when the selected interpretation belongs to the event.",
+  "lean_declaration": "TruthCore.Explanation.AncestrySearch.ReportTest",
+  "definition_ids": [
+    "f7d841cf-9014-4651-803a-86144669a33c",
+    "5b19527d-9418-441e-820c-3c659ba7cb12",
+    "7aefc429-5425-44d6-8757-ec8bf55f17fb",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "d7b307ff-4935-44b8-b70c-fda8a1eba458",
+    "a949c202-f7ab-42b9-8dd8-31eddf4cea10",
+    "0223a25a-e2b4-4c4e-82da-50463d0c6570",
+    "c89d6b19-0d84-5124-8289-99f130113c74",
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
+    "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "a6f612f9-4953-5637-9597-315c19cbb07c"
+  ]
+}

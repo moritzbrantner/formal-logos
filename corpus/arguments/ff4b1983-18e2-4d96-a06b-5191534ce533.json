@@ -1,0 +1,44 @@
+{
+  "id": "ff4b1983-18e2-4d96-a06b-5191534ce533",
+  "label": "Test three accounts on the same finite search for earlier existence facts",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "815fdd79-9989-45aa-bc71-27382d005c24",
+  "inference_ids": [
+    "cd33bd2a-0c10-4383-82f0-8562f0ce0d21"
+  ],
+  "meaning": "The two accounts ending at x agree on every reported link with the endless account. In both, a source reaches individual 0. Only one ending keeps that source throughout. Apply the two aims of accuracy and compare losses on the same readings. See docs/notes/ancestry-search.md.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "191a97d5-7d18-4a8c-b624-6cd386d3ecf9",
+    "425ae4bc-d5f0-4ebc-99b7-2645c947f497",
+    "4585408e-9bf5-4452-969d-ee9028ca9f90",
+    "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f",
+    "5b19527d-9418-441e-820c-3c659ba7cb12",
+    "6f51a154-a15e-44a1-88aa-ea19890fe219",
+    "7aefc429-5425-44d6-8757-ec8bf55f17fb",
+    "8b7a7509-586a-4106-8d74-d01d3ba1519f",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "ec032589-8b71-4e5d-93b9-19812dc8579d",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "f7d841cf-9014-4651-803a-86144669a33c"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

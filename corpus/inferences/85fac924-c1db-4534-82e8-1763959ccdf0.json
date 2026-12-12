@@ -1,0 +1,10 @@
+{
+  "id": "85fac924-c1db-4534-82e8-1763959ccdf0",
+  "label": "Compare correct and incorrect reports of an end or a reason at every individual (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "9b431b4e-08ed-414e-b527-004ff06f2c1f",
+  "rule": "Split the report by the claim being tested.",
+  "meaning": "The correct and incorrect parts give the exact comparison of losses. For each individual the part with a failed test in the intersection of reports has probability zero. The same holds for their countable union. Apply the limit of the probabilities of these reports and the rule for assent. See docs/notes/ancestry-search.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

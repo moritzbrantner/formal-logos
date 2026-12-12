@@ -1,0 +1,11 @@
+{
+  "id": "cb661417-25db-4b6b-90e4-bcc97a3d0d9c",
+  "label": "Test the evidence at the end of one chain against all compatible readings",
+  "argument_id": "d233b798-cb86-4485-b930-e6344a88caf7",
+  "challenge_module": "TruthCore.Results.Explanation.AncestrySearch.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestrySearch.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestrySearch.terminal",
+  "comparator_config": "results/cb661417-25db-4b6b-90e4-bcc97a3d0d9c/comparator.json",
+  "status": "solution-present",
+  "description": "In this family a terminal existence fact is contingent if its individual is missing at b. Otherwise that individual persists. Vary other sources and the actual grounds to test which answers still differ. See docs/notes/ancestry-search.md."
+}

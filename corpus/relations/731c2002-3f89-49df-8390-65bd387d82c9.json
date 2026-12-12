@@ -1,0 +1,10 @@
+{
+  "id": "731c2002-3f89-49df-8390-65bd387d82c9",
+  "label": "The final empty list and the case for necessary concrete existence",
+  "subject_kind": "argument",
+  "subject_id": "d233b798-cb86-4485-b930-e6344a88caf7",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "note": "In this family a terminal existence fact is contingent if its individual is missing at b. Otherwise that individual persists. Vary other sources and the actual grounds to test which answers still differ."
+}

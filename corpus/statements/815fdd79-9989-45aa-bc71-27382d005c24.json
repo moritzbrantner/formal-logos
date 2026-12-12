@@ -1,0 +1,40 @@
+{
+  "id": "815fdd79-9989-45aa-bc71-27382d005c24",
+  "label": "What any finite list of successive explanations leaves undecided",
+  "paraphrase": "In every reading the existence facts agree with the bearers, reasons are factive and a common assignment of `PowerFor` works for all conditions on populations preserved by additions. At b the existence of 1 explains that of 0 with no reason for the existence of 1. Any finite set of checks with just the next individual giving a reason at each step, with or without the further reports of contingency, admits an endless chain and two accounts ending at the same x beyond every check with x at least 2. In the endless chain ancestry holds but `DeterminationAt`, necessary concrete existence and a necessary actual root all fail. Both accounts ending at x give `DeterminationAt`. In one x persists and the other three claims hold. In the other x is the single brute exception to ancestry and all three fail. In both accounts ending at x the earlier investigator has a comparative reason for persistence with its content true exactly when a necessary actual root is present. For each of these four claims and persistence of x, giving no answer has lower maximum loss than either answer. The two aims of accuracy permit all three.",
+  "lean_declaration": "TruthCore.Explanation.AncestrySearch.FiniteTest",
+  "definition_ids": [
+    "f7d841cf-9014-4651-803a-86144669a33c",
+    "5b19527d-9418-441e-820c-3c659ba7cb12",
+    "7aefc429-5425-44d6-8757-ec8bf55f17fb",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "ec032589-8b71-4e5d-93b9-19812dc8579d",
+    "4585408e-9bf5-4452-969d-ee9028ca9f90",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f",
+    "425ae4bc-d5f0-4ebc-99b7-2645c947f497",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "8b7a7509-586a-4106-8d74-d01d3ba1519f",
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "6f51a154-a15e-44a1-88aa-ea19890fe219",
+    "191a97d5-7d18-4a8c-b624-6cd386d3ecf9",
+    "d13c0241-320a-5d56-8927-341e46063e05"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

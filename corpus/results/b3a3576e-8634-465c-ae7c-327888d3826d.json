@@ -1,0 +1,11 @@
+{
+  "id": "b3a3576e-8634-465c-ae7c-327888d3826d",
+  "label": "Compare correct and incorrect reports of an end or a reason at every individual",
+  "argument_id": "80352d04-c04d-4330-8bc4-2d56ce544b79",
+  "challenge_module": "TruthCore.Results.Explanation.AncestrySearch.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestrySearch.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestrySearch.reports",
+  "comparator_config": "results/b3a3576e-8634-465c-ae7c-327888d3826d/comparator.json",
+  "status": "solution-present",
+  "description": "The correct and incorrect parts give the exact comparison of losses. For each individual the part with a failed test in the intersection of reports has probability zero. The same holds for their countable union. Apply the limit of the probabilities of these reports and the rule for assent. See docs/notes/ancestry-search.md."
+}
