@@ -1,0 +1,18 @@
+{
+  "id": "4e9b4461-3b9b-4e48-969f-e7a3a5772d2d",
+  "label": "The individuating basis of each root coincides with its nature",
+  "term": "The individuating basis of each root coincides with its nature",
+  "definition": "At w and each world accessible from w the basis of individual identity of each root equals its represented essence. Both assignments are fixed on the candidate domain.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootIndividuation.Basis",
+  "definition_ids": [
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "3f482cce-c9bc-5eab-9809-deed61c3ccee",
+    "183b48d2-1753-583d-aef9-4199cff86231"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-individuation.md."
+}

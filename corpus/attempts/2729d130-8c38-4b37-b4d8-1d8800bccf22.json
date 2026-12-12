@@ -1,0 +1,34 @@
+{
+  "id": "2729d130-8c38-4b37-b4d8-1d8800bccf22",
+  "label": "Which contents can distinguish roots in disjoint worlds?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "2344542e-8036-5cbe-9dfc-af5e7907cde5",
+    "fb3315ca-9f34-528f-87f4-e591d8cdb28f",
+    "48d5af1b-7c48-4b7c-89b0-5c5bca0f26ba",
+    "c85f8d26-2eeb-4333-acc3-c119f2084e8b",
+    "f7ba225e-3f5c-47df-ab15-63daaf16438e",
+    "092aaf44-e052-4a7c-8740-f5f4e46ef48a",
+    "d707ab70-ca7b-4817-95b0-2713975fce48",
+    "0c817f02-51ce-4f45-af08-03242638d22c"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "A matching root in each accessible world gives the same individual under identification of essence by content and two premises about individual identity. A shared essence for all individuals without limiting principles gives another route. Each root can instead have its own essence equal to its own esse. With the same individuals, adding a private item blocks the match and removing it can leave different essence values under the same content. See docs/notes/root-individuation.md.",
+  "blocker": "Test whether a difference of whole essence values forces composition, distinct esse or another individual prior to one of the two. A difference of labels supplies no such reason.",
+  "evidence": [
+    "7e5407b7-6280-49b9-b367-a2f88e6e9ec2",
+    "78b6ba59-d06a-4a28-90a5-e99d1fe570aa",
+    "a9e4458e-bcaf-45db-9966-918181dc002c",
+    "285978d9-c8a0-4b02-b91e-3eae8cb6cfa7"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

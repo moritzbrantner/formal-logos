@@ -1,0 +1,18 @@
+{
+  "id": "02893366-5126-4150-bafa-444bb9451901",
+  "label": "Agreement on content identifies the natures of the roots compared",
+  "term": "Agreement on content identifies the natures of the roots compared",
+  "definition": "For each root here and each root of a world accessible from here, agreement on all proposed items of constitutive content entails equality of the represented essence values.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootIndividuation.Separates",
+  "definition_ids": [
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "183b48d2-1753-583d-aef9-4199cff86231",
+    "86b6b285-4fc6-530b-80e6-16e41aeaf4d6"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-individuation.md."
+}
