@@ -4777,3 +4777,51 @@ Bare EXPLAINS_1 and modal covariance do not settle whether a reverse reason supp
 - The draft correctly limits the substitution in `9f41becb` to fixed remaining inputs. Under the same assessment the original conjunction implies the revised one pointwise, so probability monotonicity preserves a lower bound. This supplies no calibrated probability or new assent verdict.
 
 The only Lean change is a comment. I reused the rest of the original review and performed no build or certification.
+
+---
+pr: pending
+title: Compare assent to the actual and necessary root arguments for GOD_4
+kind: full
+reviewed: challenge at 393ebabc4d38be3e9fb71625b9f04ef92309846a against 2bae29b68 and investigator-assent synthesis ebde68507761 (SHA-256 prefix)
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT
+repairs: None requested in this challenge
+records: 8548214e, fc95a1f2, 272bbcf2, 715b48dc, d3cd4b9c, 62db2853, 49358b95
+---
+
+# Independent semantic challenge of the actual root comparison
+
+I accept the diagnostic and the proposed section “Does the easier starting point improve the case for belief?” at their stated scope. I found no P1 or P2. The saving concerns the conjunction an investigator accepts. For a fixed interpretation of GOD_4, fixed weights and the same calibrated consideration, the change in proof leaves the reason for believing 8626f8a5 unchanged. A new observation, a new weight assignment or a different standard could change that judgment.
+
+## What stays fixed
+
+I compared the ordered records for 6f171628 and 4fa57ac9 with `InvestigatorAssent.inputs`, `ActualAssent.actualInputs`, 49358b95 and the proof of 62db2853. At index zero dc397705 requires an actual concretum without an incoming actual concrete ground (52352824, a1b2e330). In d516423a that same witness also exists at every accessible world (38b92bb6, f1457903). Its root status is local. Different witnesses in different worlds would fail to supply this condition. No reflexivity or access to every world is assumed.
+
+Indices 1 through 10 agree, including excluded middle, simple priority, maximum causation, the step to actuality at esse, the CAUSE_2 path condition bc19e81e, grades, actuality, transfer, component exclusion and the open GOD_1 to GOD_4 bridge 1ec205ed. The linked definitions and disambiguations preserve those readings, especially 205a39c3. The 8548214e and 272bbcf2 comparison quantifies over complete alternatives. Its conditional claims can therefore have an empty external premise list. Relations 715b48dc and d3cd4b9c test 8626f8a5 and 2b155dfb without supplying either.
+
+The auxiliary `localOnly` changes accessibility only for the second invocation of `JointAssent.criterion` (198fa23d). The lemma `adapt` proves equality of the event lists. At index zero the actual witness already exists at the selected world, and the other ten clauses reduce unchanged. The modal premise and D both use the original relation. This builds on the joint risk review in `docs/notes/foundation-comparison-review.md`. The criterion calls `InvestigatorAssent.assent` (92412215). The comparison also uses `Naming.godExists` (9f41becb) and `Naming.named` directly. I found no duplicate law. The closest persistence rule, `ModalOntologicalCase.GodPresencePersistsAt`, conditions persistence of an actual concrete GOD_4 on concrete divine presence at the destination. D requires accessible existence of every named bearer even without that condition. Neither a world-varying description nor rigidity of reference alone gives D.
+
+## Restoring the modal commitment
+
+With J the actual bundle and K the modal one, K equals J intersected with the original input zero. On J, `named` gives GOD_4 of the very root supplied, stronger than the existential C. Applying D to this individual puts J intersected with D inside K. The reverse inclusion with D follows by weakening. To drop D from the K side, 33b18ae7 on K suffices because every named bearer must then equal the necessary root. The proof makes no general uniqueness claim. D by itself can hold with an empty extension or vacuously on a frame without successors.
+
+In the finite measurable setting the extra error for K is exactly the probability mass of J outside K. Hence the draft's strict improvement has both directions. That region lies outside D. Probability one for D suffices for identical full verdicts, including when a violating point has weight zero. This condition is stronger than merely favoring D. The error for C subtracts the mass of C outside J from J's error. In particular a smaller conjunction error gives no additional probability to C.
+
+The strict comparisons require f756d4b6, eaee221f and 0c1a5185 with one consideration and a common cost strictly above zero and at most one half. Equality to the cost fails the strict test. `Verdict` includes the joint and individual reasons, whereas `ForBelief` concerns one event and the same consideration's contrary force. Neither settles overriding reasons. The rival that weighs true and false answers separately in the parent note leaves further room for withholding. The judgment to suspend on this route is provisional in the absence of warranted weights and a price for withholding.
+
+## The paired test and attempt fc95a1f2
+
+I inspected `ActualAssent.Application.rows`, the older `producers`, `both`, `contrast` and the grades control 7479bde1. At the base the source reaches the recipient through the middle individuals and receives causal credit under the mediated reading. In the return profile the recipient's existence explains the source's existence. Both go missing at accessible alternatives while the middle individuals persist. In the other profile only the recipient goes missing. The common actual table supplies no independent evidence for choosing either modal profile.
+
+| Assignment | Return | J | K | D | C | Input 10 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Source | absent | yes | yes | yes | yes | yes |
+| Source | present | yes | no | no | yes | yes |
+| Restricted | absent | yes | yes | yes | yes | yes |
+| Restricted | present | no | no | yes | no | no |
+
+The restriction changes the predicate in a second test on the same roster. In the last row it empties the extension and the antecedent of the naming rule still has a witness. D holds vacuously while input 10 fails. The illustrative mass 19/20 on return gives K that error in either test and gives J and C that error only after restriction. These rows test assignments of the predicate. They give no warrant for identifying a contingent producer with the God of classical theism.
+
+The rival local account answers who supplies the actual recipients. Explaining a population in which the source is absent demands something further. An explanatory path from the source's existence to the recipient's would conflict with the return under the supplied well-founded explanation relation. The causal path alone supplies no such implication. This justifies the proposed discriminating test in fc95a1f2 while keeping both the bridge and its application open.
+
+I reviewed the source, typed records, attempt, note and draft. Attribution is deferred. This challenge made no build or certification run. The Comparator configuration names `comparison`. The worked rows are a separate Lean application.

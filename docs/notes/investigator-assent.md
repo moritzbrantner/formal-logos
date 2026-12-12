@@ -546,6 +546,31 @@ including the reverse explanation, and changes persistence. Even a
 return can pass this restriction when the source persists. Evidence
 for the restriction must reach beyond the actual arrows.
 
+### Does the easier starting point improve the case for belief?
+
+[The comparison](actual-assent.md) keeps the investigator, the weights
+and the interpretation of the conclusion fixed. Accepting all eleven
+inputs with an actual root has a lower risk of error precisely when
+positive weight goes to cases that meet all these inputs but lack a
+necessary actual root. The risk of believing the conclusion itself
+stays fixed. Changing the proof does not change which interpretations
+make the conclusion true.
+
+There is a substantive limit to the saving. Require every bearer of
+the name to exist throughout the accessible worlds. Wherever this
+requirement holds the two bundles agree. The naming rule applies to
+the actual root itself, so that very individual must persist. Under
+the stated reason and loss rules, assigning probability one to this
+requirement makes the full verdicts agree.
+
+I would keep the requirement explicit when testing classical theism.
+A source able to go missing has yet to meet the intended demand
+for necessary existence. In the [paired test](../../TruthCore/Results/Logic/ActualAssent/Applications.lean),
+restricting the name to persistent bearers leaves both interpretations
+in play. The one with a contingent source now fails input 10.
+Dropping the stronger first input has moved the disputed commitment
+into identification. It supplies no further evidence of persistence.
+
 ## What would justify assent
 
 Take an investigator trying both to get this question right and to
