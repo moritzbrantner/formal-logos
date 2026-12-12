@@ -22,7 +22,7 @@
     "976bbc3e-0d6f-4770-89ce-09b2fdf8ab34",
     "77c9964c-98a8-4409-b972-7a5904c5b383"
   ],
-  "summary": "The first source can be an extended atom in the whole with no gap. The middle unit need have no actual representative. The uniformity condition and common material instead give a distinct component by shifting the bounds. Under the remaining premises of 9bfe6d05 this supplies cb140912 to 5cfae543. The root then serves as the witness in 33624bdb, excluding N1 for parthood under 54352c33. Location survives in both controls. The countermodel search could not handle the history field. The checked interpretations are explicit.",
+  "summary": "The first source can be an extended atom in the whole with no gap. The middle unit need have no actual representative. The uniformity condition and common material instead give a distinct component by shifting the bounds. Under the remaining premises of 9bfe6d05 this supplies cb140912 to 5cfae543. The root then serves as the witness in 33624bdb, excluding N1 for parthood under 54352c33. Location is assigned in both controls. The countermodel search could not handle the history field. The checked interpretations are explicit.",
   "blocker": "The absence of gaps does not decide which intervals are actual parts. Covariation can result from control in one direction. Neither test establishes real potency in each part.",
   "evidence": [
     "1044419a-c9e3-4cca-8c42-fbca2c7662c4",
@@ -53,8 +53,8 @@
       "3bbeaccd-a0a9-4876-ae34-78346b3a278d",
       "bbed5ca9-c9d5-4e30-994a-309003d9e82d"
     ],
-    "scope": "Component dependence on the 5cfae543 route and the parthood instance of N1 under 76b4eaf9",
-    "assessment": "Prefer source exclusion for interchangeable portions of one material under the composition and distinct-cause assumptions. Withhold general component dependence on gapless extent alone. The units account retains the first component and parthood N1 by denying that an equal length across a joint must be a part. The occupation reading survives either way.",
+    "scope": "Component dependence on the 5cfae543 route and the parthood instance of N1 under 76b4eaf9, testing portions actual by their bounds with common material af95cf28",
+    "assessment": "Prefer source exclusion for portions actual by their bounds with common material in each positive overlap under the composition and distinct-cause assumptions. Withhold general component dependence on gapless extent alone. The units account retains the first component and parthood N1 by denying that an equal length across a joint must be a part. The interval model assigns dimensive location to an extended simple occupant by construction. Presence by power would not suffice.",
     "next_test": "Reopen for evidence distinguishing an actual cross-boundary part from a measure before cutting. Without that evidence move to another premise.",
     "note": "docs/notes/uniform-portion.md#investigators-decision",
     "reviewed_revision": "67de5931539b8c273eb02d6d556a8de1ed539021",

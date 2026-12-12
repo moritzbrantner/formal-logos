@@ -2,7 +2,7 @@
   "id": "03fa87df-4ec4-47e9-b1f1-5fac0efa08f1",
   "label": "A distinct component makes its host composite",
   "term": "composition by a distinct component",
-  "definition": "Any bearer of a numerically distinct component is composite. This has no restriction to the spacetime whole or to existing components.",
+  "definition": "The condition that any bearer of a numerically distinct component is composite. This has no restriction to the spacetime whole or to existing components.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.UniformPortion.PartMakesComposite",
   "definition_ids": [
