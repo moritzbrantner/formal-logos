@@ -21,8 +21,9 @@ An actual root is a concrete individual present here with no actual concrete
 ground in the selected relation. Its grounds elsewhere are left open.
 `NECESSARY_2` requires this very individual's presence at each accessible
 world. The base need not access itself. We retain the
-[producer argument's](producer-root.md) intended `CONCRETE_6` reading, being
-in re. The supplied predicate requires interpretation. In particular,
+[producer argument's](producer-root.md) intended reading of
+`CONCRETE_AND_ABSTRACT_6` (`623ddbf6`), being in re. The supplied
+predicate requires interpretation. In particular,
 `82eeeb3c` on this reading is an assumption. Its earlier appeal to causal
 capacity does not establish this application.
 
@@ -31,8 +32,8 @@ capacity does not establish this application.
   (`ee4ab504`), actuality in esse for everyone present (`0436de86`),
   ascent given comparison at esse (`e4e6b0cd`), every maximum causing
   the esse of each other bearer of esse (`da09703b`), and a positive
-  grounding path for every distinct cause of an actual concretum's esse
-  (`ba3f021c`). `ActualCommonRoot.commonRoot` applies to
+  path of actual concrete grounds for every distinct cause of the esse
+  of an actual concretum (`ba3f021c`). `ActualCommonRoot.commonRoot` applies to
   `DirectRootSupply.paths`. Each path into the root would have a last
   ground, so `rootIff` preserves precisely the roots. This gives
   common ancestry `8269797e` back on the original relation. Results
@@ -65,10 +66,12 @@ capacity does not establish this application.
 [The joint application](../../TruthCore/Results/Explanation/RootAlternation/Coverage/Naming/Applications.lean)
 uses the six coverage inputs and four producer inputs. Existence facts
 agree with their bearers at every world (`dfee0762`). Reasons are factive
-and well-founded here (`b0a92232`). A contingent existence fact here has
-some reason entailing it throughout the accessible worlds (`769f6038`).
-A contingent reason for existence other than an existence fact is an
-exercise in the two-clause sense of `9fbbce8d`.
+at every world and the reason relation is well-founded at the selected
+world (`b0a92232`). A contingent existence fact here has some reason
+entailing it throughout the accessible worlds (`769f6038`). If a fact is
+contingent here, explains an existence fact here and is itself no
+individual's existence fact, it is an exercise in the two-clause sense
+of `9fbbce8d`.
 
 1. In `reasonAtRoot`, absence of this root somewhere accessible makes
    its existence fact contingent. Take the entailing reason. It fails
@@ -135,18 +138,19 @@ Mere presence may be insufficient. That leaves open
 whether presence contributes any reason.
 
 [The alternative](../../specs/root-alternation.toml) uses `a9eed088`.
-An arrow between actual roots follows zero or more actual ground steps
-to an actual concretum and then one or more reasons from that same
-individual's existence to the next root's existence. Intermediate
-reasons can concern other facts. `EXPLAINS_1` supplies the arena relation,
-with no built-in production or entailment. This graph records a possible
-return of dependence through an effect. It imposes no order and inserts
-no reason for a ground.
+An arrow between actual roots follows zero or more steps of actual
+concrete grounding to an actual concretum and then one or more reasons
+from that same individual's existence to the next root's existence.
+Intermediate reasons can concern other facts. `EXPLAINS_1` supplies the
+arena relation, with no built-in production or entailment. This graph
+records a possible return of dependence through an effect. It imposes
+no order and inserts no reason for a ground.
 
-- `b3e2a09e` derives `c23fc3f5` from agreement, factivity with descent
-  and `a96fb7a4`. Starting at a contingent existence fact of a root,
-  descend through earlier existence facts until one has a concrete
-  bearer. Factivity and agreement give presence here.
+- `b3e2a09e` derives `c23fc3f5` from agreement, factivity at every
+  world with descent here (`b0a92232`) and `a96fb7a4`. Starting at a
+  contingent existence fact of a root, descend through earlier existence
+  facts until one has a concrete bearer. Factivity and agreement give
+  presence here.
 - `1d5904e5` uses that condition, agreement, a present concrete witness
   (`56f68b40`), universal root access (`a9a13d38`), no cycle of the
   arrows (`ef53fb5e`) and finitely many distinct roots upstream of

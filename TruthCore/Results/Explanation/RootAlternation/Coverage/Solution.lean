@@ -23,8 +23,8 @@ open TruthCore.Latin.Aquinas.SummaTheologiae
 open TruthCore.Logic (ExcludedMiddle)
 open TruthCore.Results.Causality
 
-/-- A cause in the selected respect gives a direct edge only in the
-profile whose ground relation already records positive paths. -/
+/-- A positive path for a distinct cause of an actual concretum's esse
+gives a direct edge in the profile of paths. -/
 theorem onPaths {W B V T R : Type} (m : Profile W B) (w : W) (G : GradesFrame V B T R)
     (h : EsseCauseHasPath m w G) :
     EsseCauseIsActualConcreteGround (paths m) w G.CausesIn G.esse := by
