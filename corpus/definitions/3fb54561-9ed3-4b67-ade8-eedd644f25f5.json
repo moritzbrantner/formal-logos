@@ -1,0 +1,10 @@
+{
+  "id": "3fb54561-9ed3-4b67-ade8-eedd644f25f5",
+  "label": "Avoid error and give a correct answer",
+  "term": "two aims of an answer",
+  "definition": "A definite answer meets both aims exactly when correct. Withholding meets only the aim of avoiding error.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.InquiryPresence.accuracy",
+  "definition_ids": [],
+  "note": "Analyst formulation. See docs/notes/root-judgment.md for the open application and limits."
+}

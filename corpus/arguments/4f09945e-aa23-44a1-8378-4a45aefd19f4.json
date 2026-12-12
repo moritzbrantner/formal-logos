@@ -1,0 +1,19 @@
+{
+  "id": "4f09945e-aa23-44a1-8378-4a45aefd19f4",
+  "label": "General excluded middle implies stable identity on the selected domain",
+  "premise_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+  ],
+  "conclusion_statement_id": "aede33f4-7c3e-4bd4-a0c9-87bee7576651",
+  "inference_ids": [
+    "ae32a295-6b3d-48d7-bc49-9685c7f75023"
+  ],
+  "meaning": "Apply excluded middle to the equality of the two supplied individuals and eliminate the negative case.",
+  "definition_ids": [
+    "5b414b22-7114-4bda-a66f-6233bcd900b9",
+    "d8e2ed12-8089-5202-ae51-e807cf611c76"
+  ],
+  "strong_version_needed": {
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "Projection from the general rule. LocalLogic only compares individuals to an already named God under actuality conditions. This projection has neither guard."
+  }
+}

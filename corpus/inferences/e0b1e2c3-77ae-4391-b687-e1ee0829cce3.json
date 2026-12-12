@@ -1,0 +1,20 @@
+{
+  "id": "e0b1e2c3-77ae-4391-b687-e1ee0829cce3",
+  "label": "An actual root meets every antecedent of the full nominal description (inference)",
+  "input_statement_ids": [
+    "dc397705-d727-419e-92f9-65d44e1ff15d",
+    "aede33f4-7c3e-4bd4-a0c9-87bee7576651",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae",
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+    "e4e6b0cd-f61a-5605-a302-573c67cf063a",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "cb140912-a6dc-4e7a-a21c-be1d5a6e5804"
+  ],
+  "output_statement_id": "0b0d4c5e-0a9e-5eab-9f7d-6f2d5c3cc82f",
+  "rule": "Identify each maximum and exclude any strict advantage over the root",
+  "meaning": "A maximum distinct from the root would ground it. Stability gives identity. Any comparison placing another above the root would supply a maximum, now known to be that root. The root must therefore cause the being of every other bearer in act in being. Apply transfer and exclusion from composition.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "a78d12ca-b0d6-4cea-809e-7aaa748c6559",
+  "label": "Denial of GOD_4 existence leads to contradiction",
+  "paraphrase": "The negation of denial for the same predicate as 8626f8a5. This is the double negation of the existential claim.",
+  "lean_declaration": "TruthCore.Causality.RootJudgment.NoDenial",
+  "definition_ids": [
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08"
+  ]
+}

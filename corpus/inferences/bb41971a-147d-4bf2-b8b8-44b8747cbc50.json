@@ -1,0 +1,22 @@
+{
+  "id": "bb41971a-147d-4bf2-b8b8-44b8747cbc50",
+  "label": "The populated roster route with stable identity rules out denial of GOD_4 existence (inference)",
+  "input_statement_ids": [
+    "56f68b40-9737-59a0-8cac-5610980a1547",
+    "5c898d24-d1f7-5087-b09e-3287a723e787",
+    "aede33f4-7c3e-4bd4-a0c9-87bee7576651",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae",
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+    "e4e6b0cd-f61a-5605-a302-573c67cf063a",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "cb140912-a6dc-4e7a-a21c-be1d5a6e5804",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+  ],
+  "output_statement_id": "a78d12ca-b0d6-4cea-809e-7aaa748c6559",
+  "rule": "Apply the description argument under double negation",
+  "meaning": "Denial would exclude every actual root by the full description and naming proofs. This contradicts the populated roster condition.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

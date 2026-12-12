@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.DeterminationIdentity.Challenge",
+  "solution_module": "TruthCore.Results.Causality.DeterminationIdentity.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.DeterminationIdentity.byDeterminations"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

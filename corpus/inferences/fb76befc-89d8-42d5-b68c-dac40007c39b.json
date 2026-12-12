@@ -1,0 +1,10 @@
+{
+  "id": "fb76befc-89d8-42d5-b68c-dac40007c39b",
+  "label": "Derive excluded middle from a uniform inference and conversely (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "6bb86c20-d4d1-4300-bc2e-e197417c2c24",
+  "rule": "Check the uniform implication or its test family",
+  "meaning": "The ten other inputs of 5cfae543 imply the existence conclusion uniformly on all two candidate interpretations with one world and one respect if and only if general excluded middle holds.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -10,6 +10,29 @@ If the date above is more than a few days behind `git log`, treat every item as 
 
 The existence of God and the explicit bridges to divine attributes ([AGENTS.md, Current research focus](../AGENTS.md#current-research-focus)). Lane B (history, New Testament) is paused.
 
+### When does ruling out denial give reason to believe?
+
+[Decision and tests](notes/root-judgment.md#decision) for `5cfae543`,
+formal revision `2680bb61e`. With a supplied root, stable identity and
+the seven conditions give the description before naming. Under the
+stated comparison, rejection of denial leaves a separate question of
+evidential access. Keep the survey open and avoid returning its F6
+output through population. For `b26c10a0` start at `b0e72763`.
+Check for independent evidence that the source supplies the operative
+power when a secondary specifies this effect.
+
+For local integration on `research/foundation-comparison`, import
+`TruthCore.Explanation.InquiryAccuracy` from `InquiryPresence` and
+remove the latter’s duplicate definitions of `accuracy`, `Permitted`
+and `AssentRequired`. The namespace stays the same.
+
+Two connections remain planned. For `ab5182f4` → `f56b2ee7`, show how
+a gain over suspension gives an applicable consideration without
+assigning a belief content to silence. For `7de452c3` → `ee4ab504`,
+supply a bridge from assertibility to truth if a selective proof model
+warrants it. The extensional proof markers allow only an empty
+undecided stage.
+
 ### Can a first source enter the composition of a whole?
 
 The [parent comparison](notes/component-dependence.md) on

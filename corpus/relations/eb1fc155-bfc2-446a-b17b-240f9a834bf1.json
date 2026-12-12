@@ -1,0 +1,10 @@
+{
+  "id": "eb1fc155-bfc2-446a-b17b-240f9a834bf1",
+  "label": "Test excluded middle in upgrading the answer",
+  "subject_kind": "argument",
+  "subject_id": "7e47d989-1d92-4571-946d-2665f72e1573",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+  "note": "The scope is the full two candidate test family."
+}

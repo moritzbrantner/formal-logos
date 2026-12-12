@@ -1,0 +1,11 @@
+{
+  "id": "621035d6-1322-4dc1-8bce-04421a9bd8da",
+  "label": "Test stable identity in the bare plurality interpretation",
+  "argument_id": "9cccae82-ad7b-4460-bc05-a3d69c35a418",
+  "challenge_module": "TruthCore.Results.Causality.DeterminationIdentity.Challenge",
+  "solution_module": "TruthCore.Results.Causality.DeterminationIdentity.Solution",
+  "theorem": "TruthCore.Results.Causality.DeterminationIdentity.plurality",
+  "comparator_config": "results/621035d6-1322-4dc1-8bce-04421a9bd8da/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

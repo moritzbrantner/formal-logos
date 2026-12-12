@@ -1,0 +1,10 @@
+{
+  "id": "e84ed6aa-1de0-4a3f-aaa7-32b91a4a2fed",
+  "label": "Test the existence claim on two candidates with one membership left open in Lean (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "eee5946d-957d-4cc4-8ab5-a46856d274cd",
+  "rule": "Check the uniform implication or its test family",
+  "meaning": "One individual always exists. The other exists just when P and then grounds the first. The ten other inputs of 5cfae543 hold. Inspection, root existence and the full description naming conclusion each hold exactly when P or its negation holds.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

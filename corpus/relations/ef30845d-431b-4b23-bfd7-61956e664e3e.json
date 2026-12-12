@@ -1,0 +1,10 @@
+{
+  "id": "ef30845d-431b-4b23-bfd7-61956e664e3e",
+  "label": "The weak roster route conditionally excludes denial",
+  "subject_kind": "argument",
+  "subject_id": "fb9f84ed-412b-44c7-ab17-e24c8edd8bc2",
+  "predicate": "refutes",
+  "object_kind": "statement",
+  "object_id": "68280fdc-c83c-441f-97da-2f7026132e02",
+  "note": "This exclusion relies on the stated metaphysical inputs, stable identity and naming. It does not itself produce a witness."
+}

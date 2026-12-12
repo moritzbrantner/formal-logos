@@ -1,0 +1,13 @@
+{
+  "id": "66f1c25b-64fa-4dae-8957-8ebd13c75ead",
+  "label": "Stable real determinations that individuate give stable identity (inference)",
+  "input_statement_ids": [
+    "abe615df-25ae-5aa9-8611-140ca98ae522",
+    "16b097f4-b5f6-4d87-8743-f8bcdc2fd99f"
+  ],
+  "output_statement_id": "aede33f4-7c3e-4bd4-a0c9-87bee7576651",
+  "rule": "Transport each determination in both directions",
+  "meaning": "Given the double negation of equality, each determination of one individual holds of the other under double negation. Stability gives the same real determinations in both directions. Apply identity of real indiscernibles.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

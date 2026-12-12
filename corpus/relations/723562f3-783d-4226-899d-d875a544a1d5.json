@@ -1,0 +1,10 @@
+{
+  "id": "723562f3-783d-4226-899d-d875a544a1d5",
+  "label": "Test belief in the existential claim across two alternatives",
+  "subject_kind": "argument",
+  "subject_id": "c61e48a2-6960-4a19-9f31-85cd4ae801dd",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "note": "Belief across the supplied alternatives does not identify a common witness."
+}

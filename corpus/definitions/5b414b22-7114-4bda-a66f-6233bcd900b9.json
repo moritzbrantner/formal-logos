@@ -1,0 +1,10 @@
+{
+  "id": "5b414b22-7114-4bda-a66f-6233bcd900b9",
+  "label": "Stability of identity in one candidate domain",
+  "term": "stability of identity",
+  "definition": "The condition that any two candidates are identical if their numerical difference is impossible, expressed by elimination of double negation on equality. This gives no general test for equality.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootJudgment.StableIdentity",
+  "definition_ids": [],
+  "note": "Analyst formulation. See docs/notes/root-judgment.md for the open application and limits."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "965d1fc1-3333-4a6d-a8aa-30fb96398c28",
+  "label": "Test the belief comparison with and without access to the bearer (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "84323098-2591-4e86-9655-f2585a7c04c9",
+  "rule": "Change only which candidate is examined",
+  "meaning": "Given that denial leads to contradiction, the sample meets the survey standard exactly when it contains a witness. In one two candidate case the same affirmative content holds for both samples. One investigator finds a witness and the other does not. Only the first has support for belief under this rule.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

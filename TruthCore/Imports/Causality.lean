@@ -108,6 +108,7 @@ public import TruthCore.Causality.DependenceStrictGroundMap
 public import TruthCore.Causality.DependenceStrictGroundMapStrength
 public import TruthCore.Causality.DependenceToActOfBeing
 public import TruthCore.Causality.DerivativeJointPower
+public import TruthCore.Causality.DeterminationIdentity
 public import TruthCore.Causality.DirectEsseGenusOmissionControl
 public import TruthCore.Causality.DirectEsseRootGoodnessOmission
 public import TruthCore.Causality.DirectEsseRootPerfectionGoodness
@@ -315,6 +316,8 @@ public import TruthCore.Causality.RelayFeedInventory
 public import TruthCore.Causality.RelaySourceRecognition
 public import TruthCore.Causality.RestatedPremises
 public import TruthCore.Causality.RivalRefutationsRound2
+public import TruthCore.Causality.RootAccess
+public import TruthCore.Causality.RootAccuracy
 public import TruthCore.Causality.RootClosure
 public import TruthCore.Causality.RootEssenceIdentity
 public import TruthCore.Causality.RootGroundComposition
@@ -322,12 +325,14 @@ public import TruthCore.Causality.RootIntellectWill
 public import TruthCore.Causality.RootIntellectWillOmission
 public import TruthCore.Causality.RootIntellectWillPureAct
 public import TruthCore.Causality.RootIntellectWillPureActPlurality
+public import TruthCore.Causality.RootJudgment
 public import TruthCore.Causality.RootMultiplication
 public import TruthCore.Causality.RootPerfectionExclusion
 public import TruthCore.Causality.RootPerfectionIntellect
 public import TruthCore.Causality.RootPositiveIntellectWill
 public import TruthCore.Causality.RootPositiveIntellectWillControl
 public import TruthCore.Causality.RootPurity
+public import TruthCore.Causality.RootStage
 public import TruthCore.Causality.RootSupplyInterface
 public import TruthCore.Causality.RootWiring
 public import TruthCore.Causality.RootWithoutLimitingPrinciple

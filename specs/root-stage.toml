@@ -1,0 +1,64 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Causality.RootStage"
+results = "TruthCore.Results.Causality.RootStage"
+
+[[statement]]
+id = "7de452c3-c3b4-4927-b2fe-d3c52e25dbea"
+label = "An undecided question in the proof model requires an empty stage"
+lean = "MarkerBoundary"
+definitions = []
+disambiguations = []
+paraphrase = "At a stage with neither a proof of a proposition nor a proof of its negation there is no proof of any proposition in this interpretation. Conversely an empty stage suffices. This concerns the proof predicate on Lean propositions."
+connection_plan = { target_statement_id = "ee4ab504-c8fe-59bc-bc96-7cbeefed6410", missing_bridge = "Test the objection to general excluded middle from a question left undecided in a stage of inquiry with other proofs. Show which requirement on the assertion of a disjunction would be a condition of its holding.", blocker = "In the present interpretation the undecided stage has no proofs at all. The alternative belief frame distinguishes questions but gives no rule from the absence of an assertion to the failure of a disjunction." }
+
+
+[[argument]]
+id = "f96ec3bc-3f07-4591-807f-2eca61f1674d"
+label = "Test selective absence of proof in the undecided stage reading"
+theorem = "markers"
+premises = []
+conclusion = "7de452c3-c3b4-4927-b2fe-d3c52e25dbea"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Transport the proof predicate along equality of propositions"
+meaning = "If any proof were present, splitting on both contents in a proof of contradiction would give a proof of one side. Equal propositions cannot differ in proof status at the same stage."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+
+[[relation]]
+id = "2c6d099c-3010-48c2-b675-ab01f220c6a1"
+label = "Test the open question interpretation"
+subject_kind = "argument"
+subject_id = "f96ec3bc-3f07-4591-807f-2eca61f1674d"
+predicate = "tests"
+object_kind = "statement"
+object_id = "1bd98cda-fec3-5ecc-ad0c-b8b11c2b6462"
+note = "The test uses equality of equivalent propositions. It applies to the present formal reading."
+
+[[statement]]
+id = "1e6cdd95-60a1-4d2f-bcaf-8422c2b1471a"
+label = "An investigator can believe the existential claim while withholding on each candidate"
+lean = "Selective"
+definitions = ["eb1125b6-816b-4e58-bc27-e810399be48d", "c5f9b291-d4a7-4dbf-92d7-23bef3c495c5", "88f9f6e8-997b-5f7d-afa1-c501954c3807"]
+disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08"]
+paraphrase = "The same existential claim about GOD_4 holds at both alternatives. The investigator withholds on whether the second candidate belongs to the population and on each separate claim that a given candidate satisfies the full description."
+
+[[argument]]
+id = "c61e48a2-6960-4a19-9f31-85cd4ae801dd"
+label = "Test the two possible populations under the same belief relation"
+theorem = "selective"
+premises = []
+conclusion = "1e6cdd95-60a1-4d2f-bcaf-8422c2b1471a"
+axioms = []
+rule = "Apply the earlier two candidate result at each alternative"
+meaning = "Each alternative supplies a witness. Each candidate fails the description in one alternative and satisfies it in the other."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+
+[[relation]]
+id = "723562f3-783d-4226-899d-d875a544a1d5"
+label = "Test belief in the existential claim across two alternatives"
+subject_kind = "argument"
+subject_id = "c61e48a2-6960-4a19-9f31-85cd4ae801dd"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+note = "Belief across the supplied alternatives does not identify a common witness."

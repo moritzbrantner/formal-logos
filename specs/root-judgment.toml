@@ -1,0 +1,259 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Causality.RootJudgment"
+results = "TruthCore.Results.Causality.RootJudgment"
+
+[[statement]]
+id = "aede33f4-7c3e-4bd4-a0c9-87bee7576651"
+label = "Identity follows from the negation of difference in this domain"
+lean = "StableIdentity"
+definitions = ["5b414b22-7114-4bda-a66f-6233bcd900b9"]
+disambiguations = []
+paraphrase = "Open analyst premise. For each pair of candidates the double negation of their equality implies their equality."
+
+[[statement]]
+id = "b0c852b2-c07d-4419-a340-f3fcff9885f9"
+label = "The actual roster has a complete finite list with each internal ground edge settled"
+lean = "Inspected"
+definitions = ["a86f57ac-b363-48f3-b379-1d1f1efa095a", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "c529e8d3-43e3-53a8-a82f-3955e9815265"]
+paraphrase = "Open analyst premise. At the selected world a list contains just the existing individuals satisfying the supplied classifier and includes every such individual. Each ground edge within it holds or its negation holds."
+
+[[statement]]
+id = "68280fdc-c83c-441f-97da-2f7026132e02"
+label = "No candidate satisfies the GOD_4 predicate"
+lean = "Denial"
+definitions = ["88f9f6e8-997b-5f7d-afa1-c501954c3807"]
+disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08"]
+paraphrase = "Analyst rival. Negation of 8626f8a5 with the same predicate. No attribution to an investigator who withholds assent."
+
+[[statement]]
+id = "a78d12ca-b0d6-4cea-809e-7aaa748c6559"
+label = "Denial of GOD_4 existence leads to contradiction"
+lean = "NoDenial"
+definitions = ["88f9f6e8-997b-5f7d-afa1-c501954c3807"]
+disambiguations = ["205a39c3-915d-5fe4-8076-a9ff91329e08"]
+paraphrase = "The negation of denial for the same predicate as 8626f8a5. This is the double negation of the existential claim."
+
+[[argument]]
+id = "4f09945e-aa23-44a1-8378-4a45aefd19f4"
+label = "General excluded middle implies stable identity on the selected domain"
+theorem = "specialize"
+premises = ["ee4ab504-c8fe-59bc-bc96-7cbeefed6410"]
+conclusion = "aede33f4-7c3e-4bd4-a0c9-87bee7576651"
+axioms = []
+rule = "Specialize to equality"
+meaning = "Apply excluded middle to the equality of the two supplied individuals and eliminate the negative case."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "Projection from the general rule. LocalLogic only compares individuals to an already named God under actuality conditions. This projection has neither guard." }
+
+[[relation]]
+id = "4ac8406f-bcc8-4069-9be0-b2b0f89b633e"
+label = "General excluded middle gives stability of identity on the selected domain"
+subject_kind = "statement"
+subject_id = "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "aede33f4-7c3e-4bd4-a0c9-87bee7576651"
+note = "Projection to the supplied carrier, without a strictness claim."
+verification_result_id = "4f09945e-aa23-44a1-8378-4a45aefd19f4"
+
+[[argument]]
+id = "637e1937-2ee7-41d3-99ca-7481da4a160f"
+label = "An inspected populated roster without a borrowing trap supplies an actual root"
+theorem = "checkedRoot"
+premises = ["56f68b40-9737-59a0-8cac-5610980a1547", "5c898d24-d1f7-5087-b09e-3287a723e787", "b0c852b2-c07d-4419-a340-f3fcff9885f9"]
+conclusion = "dc397705-d727-419e-92f9-65d44e1ff15d"
+axioms = []
+rule = "Search twice in the supplied finite list"
+meaning = "For each listed individual find an incoming ground or exclude every such ground. Search the same list for a root. Failure would contradict the absence of a trap for the populated roster."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+
+[[argument]]
+id = "a958753c-7f03-445f-a1d4-7ba5a1cf83f5"
+label = "An actual root meets every antecedent of the full nominal description"
+theorem = "description"
+premises = ["dc397705-d727-419e-92f9-65d44e1ff15d", "aede33f4-7c3e-4bd4-a0c9-87bee7576651", "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7", "0436de86-6579-53f2-9ff5-2111ba44ebae", "cb1cdea9-eb6c-578c-8008-84e0d4107fd3", "e4e6b0cd-f61a-5605-a302-573c67cf063a", "7067553d-cad9-5d79-b6b2-912e35051530", "b26c10a0-983d-5a88-aa03-cc601bc1ddc6", "cb140912-a6dc-4e7a-a21c-be1d5a6e5804"]
+conclusion = "0b0d4c5e-0a9e-5eab-9f7d-6f2d5c3cc82f"
+axioms = []
+rule = "Identify each maximum and exclude any strict advantage over the root"
+meaning = "A maximum distinct from the root would ground it. Stability gives identity. Any comparison placing another above the root would supply a maximum, now known to be that root. The root must therefore cause the being of every other bearer in act in being. Apply transfer and exclusion from composition."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+strong_version_needed = { "cb1cdea9-eb6c-578c-8008-84e0d4107fd3" = "The proof excludes any distinct cause of the actual root without an antecedent supplying the actuality of that cause. The weaker rule needs that input." }
+
+[[argument]]
+id = "e7583adf-3e87-4cb6-accd-0c2629a58a7e"
+label = "The full description has a witness so the GOD_4 naming premise has a bearer"
+theorem = "named"
+premises = ["0b0d4c5e-0a9e-5eab-9f7d-6f2d5c3cc82f", "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"]
+conclusion = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+axioms = []
+rule = "Apply the full naming premise to the witness"
+meaning = "Use all five properties of the same individual in 0b0d4c5e to apply 1ec205ed. No premise about reference in a practice is used."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+sense_bridges = [{ "term" = "GOD", "from" = "295c9096-50b8-4ccd-960e-f833730a0774", "to" = "52c2ebac-0a71-4dd4-8a21-804c1dd0847a", "statement_id" = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf" }]
+
+[[argument]]
+id = "fb9f84ed-412b-44c7-ab17-e24c8edd8bc2"
+label = "The populated roster route with stable identity rules out denial of GOD_4 existence"
+theorem = "irrefutable"
+premises = ["56f68b40-9737-59a0-8cac-5610980a1547", "5c898d24-d1f7-5087-b09e-3287a723e787", "aede33f4-7c3e-4bd4-a0c9-87bee7576651", "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7", "0436de86-6579-53f2-9ff5-2111ba44ebae", "cb1cdea9-eb6c-578c-8008-84e0d4107fd3", "e4e6b0cd-f61a-5605-a302-573c67cf063a", "7067553d-cad9-5d79-b6b2-912e35051530", "b26c10a0-983d-5a88-aa03-cc601bc1ddc6", "cb140912-a6dc-4e7a-a21c-be1d5a6e5804", "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"]
+conclusion = "a78d12ca-b0d6-4cea-809e-7aaa748c6559"
+axioms = []
+rule = "Apply the description argument under double negation"
+meaning = "Denial would exclude every actual root by the full description and naming proofs. This contradicts the populated roster condition."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+strong_version_needed = { "cb1cdea9-eb6c-578c-8008-84e0d4107fd3" = "The proof excludes any distinct cause of the actual root without an antecedent supplying the actuality of that cause. The weaker rule needs that input." }
+sense_bridges = [{ "term" = "GOD", "from" = "295c9096-50b8-4ccd-960e-f833730a0774", "to" = "52c2ebac-0a71-4dd4-8a21-804c1dd0847a", "statement_id" = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf" }]
+
+[[argument]]
+id = "870d74e2-dc5f-4755-9edb-a313ca4752cd"
+label = "A GOD_4 witness excludes denial"
+theorem = "positive"
+premises = ["8626f8a5-9531-5da7-9ebd-f901e74b1129"]
+conclusion = "a78d12ca-b0d6-4cea-809e-7aaa748c6559"
+axioms = []
+rule = "Introduce double negation"
+meaning = "An existential witness contradicts its denial."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+strong_version_needed = { "8626f8a5-9531-5da7-9ebd-f901e74b1129" = "This is the projection from a witness to the weaker conclusion. Assuming only the weaker version would restate the conclusion." }
+
+[[relation]]
+id = "fde202c9-1571-4ec2-ab53-12f4bed12f9c"
+label = "GOD_4 existence entails the impossibility of its denial"
+subject_kind = "statement"
+subject_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "a78d12ca-b0d6-4cea-809e-7aaa748c6559"
+note = "Constructive projection only. The reverse requires its own argument."
+verification_result_id = "870d74e2-dc5f-4755-9edb-a313ca4752cd"
+
+[[relation]]
+id = "835949f9-a2b3-43ac-8bd9-667992074507"
+label = "Denial competes with the existence of GOD_4"
+subject_kind = "statement"
+subject_id = "68280fdc-c83c-441f-97da-2f7026132e02"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+note = "Exact negation for a fixed predicate. Separate from withholding assent."
+
+[[relation]]
+id = "ef30845d-431b-4b23-bfd7-61956e664e3e"
+label = "The weak roster route conditionally excludes denial"
+subject_kind = "argument"
+subject_id = "fb9f84ed-412b-44c7-ab17-e24c8edd8bc2"
+predicate = "refutes"
+object_kind = "statement"
+object_id = "68280fdc-c83c-441f-97da-2f7026132e02"
+note = "This exclusion relies on the stated metaphysical inputs, stable identity and naming. It does not itself produce a witness."
+
+[[statement]]
+id = "aba24471-3218-4f49-8f61-80d733083412"
+label = "Exact identity condition for a uniform description inference from an actual root"
+lean = "Test.IdentityBoundary"
+definitions = ["5b414b22-7114-4bda-a66f-6233bcd900b9", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "16cf8319-84c7-5e24-9d18-5942b99c2e67", "18945900-2de0-5040-bdab-26268f257684", "211a6432-8b8f-53ed-85e3-75173bb15b24", "365e2a20-269f-5f0b-ac67-913e8ff5662a", "486bb45e-c4a2-5ba5-8b12-498a24eb1678", "53b02c11-a28b-57c2-8d2e-7e013893db7e", "5766de66-8a37-5b04-aa65-9eec53319f50", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "98ac7aa1-54cb-553c-826b-2a69257f6cbe", "9969dfc2-1f2e-50be-b5e6-1f9cd402c7a6", "a1b2e330-388f-4120-bc5c-969642317792", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "bd53bfc6-708a-50ce-9307-1d6662f4ce2f", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "d634b5ce-4e32-4e9e-8add-464fd0d07fea", "f1457903-8e70-48ec-8263-c5d36a0e740d", "fc6f0e12-470f-5717-8c5b-ece7a450fe59", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["002f42cb-3015-5644-80b3-d408538394e6", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1795a62e-f78b-5f5b-94e7-9e7490824811", "205a39c3-915d-5fe4-8076-a9ff91329e08", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "3b0d67c5-59e4-5556-a728-26bd567f0fb1", "42948082-5c8f-5dfb-b762-5feb8e6a6fb4", "4822a4f5-a93b-52dc-855a-00b7d57928d5", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "7507d645-874d-5434-add8-2f49c2801d36", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "89e123bb-17d4-5c95-917f-8b1196e38b96", "92df85d7-aae7-57ac-b84e-3780ade842f1", "9403807f-f7d4-5ce8-a8ba-ca53ed932959", "b9adce48-6b86-5f58-b2ea-b25f51c70cbd", "be54be36-3ce8-53f9-8168-50d1114e6c76", "c529e8d3-43e3-53a8-a82f-3955e9815265", "d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "On each fixed domain the description inference for all one world and one respect interpretations with the seven other premises holds exactly when identity is stable. Test with actuality defined by double negation of equality."
+
+[[argument]]
+id = "bd8a4ad7-ea05-45ed-a2f7-a21e5386245c"
+label = "Exact identity condition for a uniform description inference from an actual root in Lean"
+theorem = "identityBoundary"
+premises = []
+conclusion = "aba24471-3218-4f49-8f61-80d733083412"
+axioms = []
+rule = "Check the uniform implication or its test family"
+meaning = "On each fixed domain the description inference for all one world and one respect interpretations with the seven other premises holds exactly when identity is stable. Test with actuality defined by double negation of equality."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+
+[[relation]]
+id = "c140752b-2576-44ed-b061-8a97afa3393b"
+label = "Test stable identity against the uniform inference"
+subject_kind = "argument"
+subject_id = "bd8a4ad7-ea05-45ed-a2f7-a21e5386245c"
+predicate = "tests"
+object_kind = "statement"
+object_id = "aede33f4-7c3e-4bd4-a0c9-87bee7576651"
+note = "On each fixed domain the description inference for all one world and one respect interpretations with the seven other premises holds exactly when identity is stable. Test with actuality defined by double negation of equality."
+
+[[relation]]
+id = "ee2f6f96-10a7-426a-905f-5fbbe0a4fe46"
+label = "Test the description with stable identity"
+subject_kind = "argument"
+subject_id = "bd8a4ad7-ea05-45ed-a2f7-a21e5386245c"
+predicate = "tests"
+object_kind = "statement"
+object_id = "0b0d4c5e-0a9e-5eab-9f7d-6f2d5c3cc82f"
+note = "On each fixed domain the description inference for all one world and one respect interpretations with the seven other premises holds exactly when identity is stable. Test with actuality defined by double negation of equality."
+
+[[statement]]
+id = "eee5946d-957d-4cc4-8ab5-a46856d274cd"
+label = "Test the existence claim on two candidates with one membership left open"
+lean = "Test.Cases"
+definitions = ["a86f57ac-b363-48f3-b379-1d1f1efa095a", "008cb21a-256c-5a90-822c-acd4591d699a", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "16cf8319-84c7-5e24-9d18-5942b99c2e67", "18945900-2de0-5040-bdab-26268f257684", "1b8baf77-84fa-5513-a138-7fa14840dd87", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "211a6432-8b8f-53ed-85e3-75173bb15b24", "365e2a20-269f-5f0b-ac67-913e8ff5662a", "486bb45e-c4a2-5ba5-8b12-498a24eb1678", "53b02c11-a28b-57c2-8d2e-7e013893db7e", "5766de66-8a37-5b04-aa65-9eec53319f50", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "98ac7aa1-54cb-553c-826b-2a69257f6cbe", "9969dfc2-1f2e-50be-b5e6-1f9cd402c7a6", "a1b2e330-388f-4120-bc5c-969642317792", "a2a8de58-42e0-5481-b7fb-848ae8602036", "a8172538-204c-45f5-9ee0-9e9d7b437660", "ad844320-77ce-5786-96d7-4b02f874269d", "bd53bfc6-708a-50ce-9307-1d6662f4ce2f", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "c2c8b139-fb8a-5ce2-8add-ec55a60d8b0b", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "d634b5ce-4e32-4e9e-8add-464fd0d07fea", "d8e2ed12-8089-5202-ae51-e807cf611c76", "f1457903-8e70-48ec-8263-c5d36a0e740d", "f825624c-78af-5df8-ba76-c9ef691eb9af", "fc6f0e12-470f-5717-8c5b-ece7a450fe59", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"]
+disambiguations = ["002f42cb-3015-5644-80b3-d408538394e6", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1795a62e-f78b-5f5b-94e7-9e7490824811", "205a39c3-915d-5fe4-8076-a9ff91329e08", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "3b0d67c5-59e4-5556-a728-26bd567f0fb1", "42948082-5c8f-5dfb-b762-5feb8e6a6fb4", "4822a4f5-a93b-52dc-855a-00b7d57928d5", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "7507d645-874d-5434-add8-2f49c2801d36", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "92df85d7-aae7-57ac-b84e-3780ade842f1", "9403807f-f7d4-5ce8-a8ba-ca53ed932959", "b9adce48-6b86-5f58-b2ea-b25f51c70cbd", "be54be36-3ce8-53f9-8168-50d1114e6c76", "c529e8d3-43e3-53a8-a82f-3955e9815265", "d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "One individual always exists. The other exists just when P and then grounds the first. The ten other inputs of 5cfae543 hold. Inspection, root existence and the full description naming conclusion each hold exactly when P or its negation holds."
+
+[[argument]]
+id = "0b8a1ae4-60c6-4943-b0eb-aaab7ea60f49"
+label = "Test the existence claim on two candidates with one membership left open in Lean"
+theorem = "casesAtTwo"
+premises = []
+conclusion = "eee5946d-957d-4cc4-8ab5-a46856d274cd"
+axioms = []
+rule = "Check the uniform implication or its test family"
+meaning = "One individual always exists. The other exists just when P and then grounds the first. The ten other inputs of 5cfae543 hold. Inspection, root existence and the full description naming conclusion each hold exactly when P or its negation holds."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+sense_mixing_control = true
+
+[[relation]]
+id = "34ee9eb2-fa97-47d3-8a24-073c0522a0b5"
+label = "Test whole roster nontrapping with variable membership"
+subject_kind = "argument"
+subject_id = "0b8a1ae4-60c6-4943-b0eb-aaab7ea60f49"
+predicate = "tests"
+object_kind = "statement"
+object_id = "5c898d24-d1f7-5087-b09e-3287a723e787"
+note = "One individual always exists. The other exists just when P and then grounds the first. The ten other inputs of 5cfae543 hold. Inspection, root existence and the full description naming conclusion each hold exactly when P or its negation holds."
+
+[[relation]]
+id = "5ad62b3f-1fb1-4827-946d-cbb25c3510e7"
+label = "Test inspection with variable membership"
+subject_kind = "argument"
+subject_id = "0b8a1ae4-60c6-4943-b0eb-aaab7ea60f49"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b0c852b2-c07d-4419-a340-f3fcff9885f9"
+note = "One individual always exists. The other exists just when P and then grounds the first. The ten other inputs of 5cfae543 hold. Inspection, root existence and the full description naming conclusion each hold exactly when P or its negation holds."
+
+[[statement]]
+id = "6bb86c20-d4d1-4300-bc2e-e197417c2c24"
+label = "The uniform positive inference on two candidates is equivalent to excluded middle"
+lean = "Test.RosterBoundary"
+definitions = ["008cb21a-256c-5a90-822c-acd4591d699a", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "16cf8319-84c7-5e24-9d18-5942b99c2e67", "18945900-2de0-5040-bdab-26268f257684", "1b8baf77-84fa-5513-a138-7fa14840dd87", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "211a6432-8b8f-53ed-85e3-75173bb15b24", "365e2a20-269f-5f0b-ac67-913e8ff5662a", "486bb45e-c4a2-5ba5-8b12-498a24eb1678", "53b02c11-a28b-57c2-8d2e-7e013893db7e", "5766de66-8a37-5b04-aa65-9eec53319f50", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "98ac7aa1-54cb-553c-826b-2a69257f6cbe", "9969dfc2-1f2e-50be-b5e6-1f9cd402c7a6", "a1b2e330-388f-4120-bc5c-969642317792", "a2a8de58-42e0-5481-b7fb-848ae8602036", "a8172538-204c-45f5-9ee0-9e9d7b437660", "ad844320-77ce-5786-96d7-4b02f874269d", "bd53bfc6-708a-50ce-9307-1d6662f4ce2f", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "c2c8b139-fb8a-5ce2-8add-ec55a60d8b0b", "d634b5ce-4e32-4e9e-8add-464fd0d07fea", "d8e2ed12-8089-5202-ae51-e807cf611c76", "f1457903-8e70-48ec-8263-c5d36a0e740d", "f825624c-78af-5df8-ba76-c9ef691eb9af", "fc6f0e12-470f-5717-8c5b-ece7a450fe59", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"]
+disambiguations = ["002f42cb-3015-5644-80b3-d408538394e6", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1795a62e-f78b-5f5b-94e7-9e7490824811", "205a39c3-915d-5fe4-8076-a9ff91329e08", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "3b0d67c5-59e4-5556-a728-26bd567f0fb1", "42948082-5c8f-5dfb-b762-5feb8e6a6fb4", "4822a4f5-a93b-52dc-855a-00b7d57928d5", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "7507d645-874d-5434-add8-2f49c2801d36", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "92df85d7-aae7-57ac-b84e-3780ade842f1", "9403807f-f7d4-5ce8-a8ba-ca53ed932959", "b9adce48-6b86-5f58-b2ea-b25f51c70cbd", "be54be36-3ce8-53f9-8168-50d1114e6c76", "c529e8d3-43e3-53a8-a82f-3955e9815265", "d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "The ten other inputs of 5cfae543 imply the existence conclusion uniformly on all two candidate interpretations with one world and one respect if and only if general excluded middle holds."
+
+[[argument]]
+id = "6f475e74-ac31-415a-88ec-20a62b0b5f59"
+label = "Derive excluded middle from a uniform inference and conversely"
+theorem = "rosterBoundary"
+premises = []
+conclusion = "6bb86c20-d4d1-4300-bc2e-e197417c2c24"
+axioms = []
+rule = "Check the uniform implication or its test family"
+meaning = "The ten other inputs of 5cfae543 imply the existence conclusion uniformly on all two candidate interpretations with one world and one respect if and only if general excluded middle holds."
+description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+sense_mixing_control = true
+
+[[relation]]
+id = "53d80172-cc0f-4972-87e9-c65cac8d115b"
+label = "Test excluded middle via the uniform existence inference"
+subject_kind = "argument"
+subject_id = "6f475e74-ac31-415a-88ec-20a62b0b5f59"
+predicate = "tests"
+object_kind = "statement"
+object_id = "ee4ab504-c8fe-59bc-bc96-7cbeefed6410"
+note = "The ten other inputs of 5cfae543 imply the existence conclusion uniformly on all two candidate interpretations with one world and one respect if and only if general excluded middle holds."

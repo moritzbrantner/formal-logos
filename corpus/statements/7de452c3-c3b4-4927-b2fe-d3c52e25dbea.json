@@ -1,0 +1,11 @@
+{
+  "id": "7de452c3-c3b4-4927-b2fe-d3c52e25dbea",
+  "label": "An undecided question in the proof model requires an empty stage",
+  "paraphrase": "At a stage with neither a proof of a proposition nor a proof of its negation there is no proof of any proposition in this interpretation. Conversely an empty stage suffices. This concerns the proof predicate on Lean propositions.",
+  "lean_declaration": "TruthCore.Causality.RootStage.MarkerBoundary",
+  "connection_plan": {
+    "target_statement_id": "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "missing_bridge": "Test the objection to general excluded middle from a question left undecided in a stage of inquiry with other proofs. Show which requirement on the assertion of a disjunction would be a condition of its holding.",
+    "blocker": "In the present interpretation the undecided stage has no proofs at all. The alternative belief frame distinguishes questions but gives no rule from the absence of an assertion to the failure of a disjunction."
+  }
+}

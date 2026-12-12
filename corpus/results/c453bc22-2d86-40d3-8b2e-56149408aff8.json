@@ -1,0 +1,11 @@
+{
+  "id": "c453bc22-2d86-40d3-8b2e-56149408aff8",
+  "label": "Stable real determinations that individuate give stable identity",
+  "argument_id": "0edc273e-4014-4144-b47e-464293b5103e",
+  "challenge_module": "TruthCore.Results.Causality.DeterminationIdentity.Challenge",
+  "solution_module": "TruthCore.Results.Causality.DeterminationIdentity.Solution",
+  "theorem": "TruthCore.Results.Causality.DeterminationIdentity.byDeterminations",
+  "comparator_config": "results/c453bc22-2d86-40d3-8b2e-56149408aff8/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}
