@@ -1,0 +1,27 @@
+{
+  "id": "644b17f4-4848-417d-ac5b-1b2ac40abb11",
+  "label": "Can the record of success in finding explanations support universal ancestry?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "5a8942cf-7d27-4a43-81ad-a3cc00bf8341",
+    "5c5fe6ad-2559-408b-81cf-dfca344e1051"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Compare the report that every search found a path from an eligible earlier existence fact under two accounts. One leaves the existence of a single individual brute and allows ancestry for every other contingent existence fact. Under common sampling with each panel at least as likely to give this report with coverage as without it, an increase in confidence with lower expected squared error requires and follows from a positive chance of reaching the exception on a panel that can distinguish the cases. A forced choice also depends on the initial probability. Arbitrarily many shared downstream successes leave confidence unchanged in the example. The separate applications test a finite distribution over accounts that deny ancestry, including gaps with reasons, and compare both answers with giving no answer. At equal initial probability the wider search gives a lower expected error for ancestry than both alternatives exactly when giving no answer costs more than 1/5 in the stated range. See docs/notes/ancestry-evidence.md.",
+  "blocker": "A reason to search gives no probability of discovery at a foundation. Test whether a method selected before seeing successes could reach the disputed case and distinguish a genuine path from a favorable report. The theorem supplies no actual probabilities.",
+  "evidence": [
+    "e62cae52-2cf6-4e35-a8d7-3c14fcf32af6",
+    "0fa66168-be12-46b9-b518-26e0d3e3af2f"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}
