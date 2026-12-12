@@ -5041,3 +5041,99 @@ Both routes reach 8626f8a5 only through 1ec205ed, with the GOD_1→GOD_4 bridge.
 - d9af37de evidence: "Lean checked the joint instance" → "Lean checked `original` and `localBearing`."
 
 The ID 7067553d remains unresolved.
+
+# Response variation
+
+---
+pr: pending
+title: Which causal and modal conclusions survive variation of a response?
+kind: full
+reviewed: d1e60b3d8 initial, 935785bbf revised findings, 8a968ba00 with scoped retrieval records
+reviewer: independent semantic challengers, Claude Opus 5.5 high
+verdict: ACCEPT with the scope and qualifications below
+repairs: Clarified alternative uses, pinned the generated relation ID, applied the positive registration test and checked both input lists. Reviewed at 8a968ba00.
+records: 879803d9, ae220eb1, c4daa577, 93971abf, a34cc00d, 1121aacf, 124f9e6d, 67be9255, 053c5e28, a46ba0fd, b41a96d9, 860b680d, 1b4c3612, cf43e197, ed91d91a
+---
+
+[Outcome](response-variation.md). The new attempts cite the repaired
+note at `935785bbf`. The recheck includes those attempts at `8a968ba00`.
+The review date remains 2026-12-12 for both investigations. The
+`ed91d91a` pointer now records both revisions. The selection application
+has no separate result ID. The handoff qualifies the declaration names.
+
+Two clarifications on the reports. The first spec used a valid local
+handle for the generated UUID. Both versions generate the same relation.
+And `sourceInBoth` uses the specific-case proof via `investigation` and
+the equality of eligible sets. It requires no loss test on the loose
+reading. The specific-case proof still uses its own loss test.
+
+# Review: #143 response-variation (d1e60b3d)
+
+**Verdict.** I sign off with qualifications once R1 is fixed and R2–R4 are applied. The proofs establish what the note claims. The note keeps masks and possibilities apart: trial tables and accessible worlds stay distinct, and `a34cc00d` is explicitly separate from any mask. The modal steps (`b41a96d9`, `053c5e28` → `4fa5cf30`) are sound. Reusing `BearerEvidence.present` is honest, because the note disclaims that set membership encoded as `ExistsAt` carries any metaphysical weight. The rival is treated fairly. `restriction` is correctly given no independent weight.
+
+## Objections
+
+**R1 (blocking, records).**
+- *Mismatch:* The `refutes` relation has `id = "A possible difference in the response rules out actual modal collapse"` and no `label`.
+- *Reason:* IDs must be UUIDs. The bind-check covered results, not relations.
+- *Repair:* Assign a UUID and move the text to `label`. Also confirm that `185ce448`, the conclusion of `ca4754b8`, is the registered negation of `65d98476`. If it is, check that the edge does not duplicate an existing negation link.
+
+**R2 (parent use overstated).**
+- *Mismatch:* The note says the specific case "uses the test for credit and the contingent token for population". The `parentInBoth` docstring says the same.
+- *Reason:* `G = frame true true true` does not depend on `b`. `Transfer G` is already in `3e67ec08`. `⟨episode, here true episode⟩` gives population in both rosters. Neither new route is needed.
+- *What is new:* The parent argument goes through in both rosters, including the loose one where `EveryActualConcreteNecessaryAt` holds.
+- *Repair:* Say this directly, and label the credit and contingency routes as illustrative.
+
+**R3 (`direct-root-supply.md` replacement).**
+- *Mismatch:* The deleted "Next test" asked for an individuation criterion that applies to both descriptions without assuming credit. The response note supplies stipulated individuations ("the specified individuation… gives the correspondence its meaning"), not a criterion. The deletion also drops the warning that proving `da09703b` settles nothing.
+- *Repair:*
+  - Restore the warning.
+  - State that the criterion remains open.
+  - Scope "identifies a required input" to the content-specific reading under `c4daa577` and `93971abf`.
+
+**R4 (handoff, new assertion).**
+- *Mismatch:* The ComponentFirstness pointer names no declaration or ID and does not follow from the findings.
+- *Repair:* Cite `NoComponentIsFirstBeingReading`, which is the `parts` premise of `867097e2`, and the ComponentFirstness ID, with the reason it is next. Otherwise mark it as a weightless suggestion.
+
+**R5 (under-claim).**
+- *Mismatch:* `TokenLoss` quantifies over all causes. The loose reading fails it only for the stimulus; withholding the source still removes the episode there.
+- *Reason:* With a per-cause loss premise, the conclusion "source must enter the input list" would plausibly hold on both readings. Formally it is currently shown only for the specific reading.
+- *Repair:* Either add `TokenLossAt c`, or have the handoff say "content-specific reading" instead of "specified conditions".
+
+## Minor
+
+- **`device`:** The last conjunct proves `¬ DependsOn reading {stimulus}`, but the prose claims this for *positive* registration. The same witness proves `¬ DependsOn (· = some true ∘ reading) {stimulus}`. Add that statement.
+- **Token wording:** "Token exists in that test" should be "token's esse is reported in that test", matching the header's statement that trials vary exercises, not existence.
+- **Transfer wording:** "now supplies the transfer premise" should be "conditionally supplies, under three open premises".
+- **Citations:**
+  - Cite `63dccec0` (`ancestryFromLosses`) for productive deletion.
+  - Cite the EpisodeDecision source-credit selection that `restriction` re-describes.
+  - No unjustified duplication found. `causeOrBackground` is an instantiation of `present`, and `credit` is its corollary with an empty extra set.
+
+## No substantive objection identified
+
+- The `investigation` permissions follow by construction from the admitted cases, and the note presents them that way, not as evidence.
+- The non-generalization claim about existential givers names its difference: masks hold bearers fixed. Optionally, state that withholding a giver's contribution cannot hold the bearer fixed.
+
+# Verification: #143 repairs (8a968ba0)
+
+**Verdict.** I sign off on the scoped repairs. The nits below do not block.
+
+**R1. Resolved.** The relation now has the UUID `860b680d` and carries the text as its `label`. Spec and record agree. `185ce448` is `RouteNotCollapsedAt`, which is defined as `¬ RouteCollapsedAt` (`65d98476`). `7f718123` refutes the same object from a different argument (`65880bb6`), so the new relation does not duplicate it. I withdraw "registered records" from R1. The defect was in the spec text only.
+
+**R2. Resolved.** The note and the `parentInBoth` docstring now say that the episode and `3e67ec08` suffice in both rosters. The credit and contingency routes are labeled as alternatives. `cf43e197` matches.
+
+**R3. Resolved.** The `da09703b` warning is restored. The note says individuation remains open. The source obligation is now scoped to the expanded condition, where `sourceInBoth` supports it.
+
+**R4. Resolved.** The handoff cites `09c6d5f0` as the `parts` premise of `867097e2`, gives a reason to test it next, and marks the item as proposed.
+
+**R5. Resolved.** `sourceInBoth` proves the source obligation on both readings without `TokenLoss`. The unchanged handoff sentence is therefore accurate. The docstring correctly declines to extend loss to the loose reading.
+
+**Minors. Applied.** The `device` conjunct, the esse-report wording, "conditionally supplies", `63dccec0` and the giver remark are all in.
+
+## Nits (non-blocking)
+
+- Qualify `noComponentFirstOfWeak` as `ActPriorityAtFirst.…`, because it is not in ComponentFirstness.
+- The "earlier selection test" links `EpisodeGround/Applications.lean`. Name the declaration and its ID there, and confirm that this is the source-credit selection R-minor meant.
+- `ed91d91a` changed its `next_test` but kept its old date and `reviewed_revision`. Refresh both.
+- The new attempts give `935785bb` as `reviewed_revision`. Confirm that it contains these repairs.

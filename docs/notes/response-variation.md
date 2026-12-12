@@ -92,8 +92,9 @@ under its assumptions (`63dccec0`). Repeating that proof would leave the classif
 in dispute. Here both sides get the same input changes and reports.
 For the source and stimulus pair, `restriction` shows that assuming
 producer sufficiency with no extra inputs selects exactly the transfer
-cases. The [earlier selection test](../../TruthCore/Results/Causality/EpisodeGround/Applications.lean)
-did this by requiring source credit outright. This time the criterion
+cases. The earlier [`EpisodeGround.selection`](../../TruthCore/Results/Causality/EpisodeGround/Applications.lean)
+did this by requiring source credit outright. That worked application
+of `3e67ec08` and `f962ea85` at `c1b52dabe` has no separate result ID. This time the criterion
 is whether agreement on the producer inputs fixes the report. I give
 this selection no independent weight for transfer.
 
