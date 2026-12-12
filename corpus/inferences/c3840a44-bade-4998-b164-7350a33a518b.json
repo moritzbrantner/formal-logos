@@ -1,0 +1,12 @@
+{
+  "id": "c3840a44-bade-4998-b164-7350a33a518b",
+  "label": "A single actual concrete ground gives a path at esse (inference)",
+  "input_statement_ids": [
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3"
+  ],
+  "output_statement_id": "ba3f021c-9089-4d2c-8d90-841fdf60b4d5",
+  "rule": "Introduce a path of length one",
+  "meaning": "Apply the direct correspondence and take its one edge as the whole path.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

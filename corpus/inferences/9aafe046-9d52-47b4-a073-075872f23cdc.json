@@ -1,0 +1,10 @@
+{
+  "id": "9aafe046-9d52-47b4-a073-075872f23cdc",
+  "label": "Test the path argument with two alternative intermediaries (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "5b33150c-c39a-4f7e-8e68-a0e52cb33c70",
+  "rule": "Evaluate three assignments on the fork",
+  "meaning": "Keep the grounds, grades and perfections fixed. Vary whether the source causes the esse of the recipient, whether it is simply prior to the recipient and whether the name applies.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

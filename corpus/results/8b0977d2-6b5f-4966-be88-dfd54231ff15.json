@@ -1,0 +1,11 @@
+{
+  "id": "8b0977d2-6b5f-4966-be88-dfd54231ff15",
+  "label": "A single actual concrete ground gives a path at esse",
+  "argument_id": "96c5ac89-48ab-43a3-a99e-d1dd15b62688",
+  "challenge_module": "TruthCore.Results.Causality.DirectRootSupply.Challenge",
+  "solution_module": "TruthCore.Results.Causality.DirectRootSupply.Solution",
+  "theorem": "TruthCore.Results.Causality.DirectRootSupply.path",
+  "comparator_config": "results/8b0977d2-6b5f-4966-be88-dfd54231ff15/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+}

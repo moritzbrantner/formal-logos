@@ -1,0 +1,12 @@
+{
+  "id": "9d8e8a35-5d50-4220-a8cc-3a7384ab4ee8",
+  "label": "Direct grounding at esse implies a positive path",
+  "subject_kind": "statement",
+  "subject_id": "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "ba3f021c-9089-4d2c-8d90-841fdf60b4d5",
+  "verification_result_id": "8b0977d2-6b5f-4966-be88-dfd54231ff15",
+  "strictness_result_id": "7479bde1-ad94-4fb0-9768-bbe9bc52f1fa",
+  "note": "In the fork the source reaches the recipient through either intermediary without a direct edge."
+}
