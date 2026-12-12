@@ -86,4 +86,28 @@ theorem oneBranch :
     exact h source improvement ⟨rfl,rfl⟩ coach first
       ⟨source,by decide,all supporter (by decide) trivial⟩
 
+open TruthCore.Causality.JointGroups (Exercise)
+open TruthCore.Causality.Grades (GradesFrame)
+open TruthCore.Mereology.UniversalFusionBoundary (DistinctCause)
+
+/-- Cost of the proposed bridge. The conclusion about the source is
+indexed by starts, so it adds nothing when there is no such event. -/
+theorem startsAtSource {W B T R E I S : Type} (m : Exercise B E I S)
+    (sel : B → E → Prop) (F : GradesFrame W B T R)
+    (em : ExcludedMiddle) (sit : Situated m sel F) :
+    IndependentStarts m sel F ↔
+      ∀ a v, sel a v → ∀ u, FirstInput m v u →
+        m.bearer u = a ∧ ¬ DistinctCause (fun c x => F.CausesIn c x F.esse) a := by
+  constructor
+  · intro h a v hv u first
+    have free := h a v hv u first
+    obtain ⟨all, _, actual⟩ := sit a v hv
+    rcases em (m.bearer u = a) with eq | ne
+    · exact ⟨eq, eq ▸ free⟩
+    · exact (free ⟨a,Ne.symm ne,all _ ne (actual u first.1)⟩).elim
+  · intro h a v hv u first
+    obtain ⟨eq,free⟩ := h a v hv u first
+    rw [eq]
+    exact free
+
 end TruthCore.Results.Causality.LearningPractice.Applications
