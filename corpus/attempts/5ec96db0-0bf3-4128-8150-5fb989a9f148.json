@@ -22,19 +22,30 @@
     "9ba56a92-ada2-4a4e-bbf7-bc90793cf852",
     "363a528c-a22c-5a46-b1ef-64e39f8dba45",
     "58445bd6-264b-53cf-8951-d052022f8e47",
-    "fbee7f15-f54b-5a67-9773-3c09ca7015f4"
+    "fbee7f15-f54b-5a67-9773-3c09ca7015f4",
+    "6ff7aeda-82ad-4f80-958a-9f4400463f92",
+    "33b18ae7-4578-54bc-a2b5-edce99b21fc2",
+    "9f4e5f17-e808-5c58-9eac-faacbb5c3a56"
   ],
   "kind": "derivation",
   "outcome": "succeeded",
-  "summary": "Before naming, the path argument yields a necessary actual root meeting GOD_1. The distinct cause rule for composites then amounts to excluding composition at that root and retaining the rule for composites lacking esse in act. In the mixed profile the whole has two proper parts at each world, meets GOD_1 and cannot meet the longer description if these parts count as components making it composite. See docs/notes/whole-description.md.",
+  "summary": "Before naming, the path argument yields a necessary actual root meeting GOD_1. The distinct cause rule for composites then amounts to excluding composition at that root and retaining the rule for composites lacking esse in act. In the mixed profile the whole has two proper parts at each world, meets GOD_1 and cannot meet the longer description if these parts count as components making it composite. Adding the naming rule gives a concrete GOD_4 here and at every accessible world. Adding the distinct cause rule and uniqueness of GOD_4 as well gives SIMPLE_4 for every bearer. See docs/notes/whole-description.md.",
   "evidence": [
     "8852e70b-6796-4999-a0dd-1541f7220c26",
-    "b137d243-46c7-48f5-9730-ee301a378bc2"
+    "b137d243-46c7-48f5-9730-ee301a378bc2",
+    "e947aeb2-bce3-42d7-9e39-49e6d2c73503",
+    "ddeb1831-ebfa-41eb-a4e6-38505d579a2b"
   ],
   "blocker": "The model assigns priority and causal scope. Whether a whole with derivative parts needs a distinct cause of its esse remains open, as does the identification with GOD_4.",
   "workers": [
     {
       "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "repair",
       "provider": "codex",
       "model": "gpt-6",
       "date": "2026-12-12"

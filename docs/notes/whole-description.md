@@ -40,6 +40,29 @@ this very root meets the description.
   classification. This equivalence supplies no independent warrant in
   either direction.
 
+## Applying the naming rule
+
+[Two consequences](../../TruthCore/Results/Causality/WholeDescription/Identification/Solution.lean)
+use the same description result `9939c857` and the open bridge `1ec205ed`.
+
+* `necessary` (`e947aeb2`) yields `6ff7aeda`. The proof exhibits the
+  actual root itself as a concrete GOD_4 existing here and throughout the
+  accessible worlds. This implies existence `8626f8a5` and preserves the
+  witness across worlds. The conclusion alone leaves uniqueness and
+  rootedness open. The [earlier route](named-necessity.md) `42be3799`
+  starts with existence of a named individual and uses its reach and
+  contingent dependence to establish necessity. Here necessity comes
+  from the description result.
+* `simple` (`ddeb1831`) adds `ca07cae9` and `33b18ae7`. The first
+  excludes composition at the described root. The second says any two
+  bearers of GOD_4 coincide. Naming therefore transfers the exclusion
+  to every bearer (`9f4e5f17`). For SIMPLE_4, the composite predicate
+  must cover every relevant kind of composition. The earlier argument
+  `1d004d70` instead compares the grade of a cause with its effect.
+  That comparison may also enter a defense of uniqueness such as
+  `cc78b86c`. These conditional routes supply no independent evidence
+  for a shared premise.
+
 ## One witness across alternatives
 
 `tests` (`b137d243`) uses `mixedPower` and `mixedWhole` from
@@ -108,4 +131,4 @@ that even derivative parts require a distinct present supplier of the
 whole's esse would change that assessment. Conversely, an account deriving
 both the unity and the part distribution from an independently specified
 whole would strengthen the rival. Repeating the formal naming test cannot
-decide between them. Both results are diagnostics. No root premise changes.
+decide between them. The model is a diagnostic. The two applications give conditional routes without establishing any disputed premise.
