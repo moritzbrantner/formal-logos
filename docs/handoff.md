@@ -10,6 +10,19 @@ If the date above is more than a few days behind `git log`, treat every item as 
 
 The existence of God and the explicit bridges to divine attributes ([AGENTS.md, Current research focus](../AGENTS.md#current-research-focus)). Lane B (history, New Testament) is paused.
 
+### Next investigation under the revised method
+
+The owner selected a trial of the [parent argument comparison](systematic-corpus-loop.md#from-a-disputed-premise-to-a-conclusion)
+on 2026-12-12. Keep the particular brute foundation study paused.
+Start from one live parent argument within the selected scope.
+Draft the best answer available from its existing records. Identify
+the strongest rival and the first missing joint test before opening
+another subproblem. Reuse earlier proofs, models and failed attempts.
+After the test, [return to the parent](systematic-corpus-loop.md#when-the-parent-question-has-been-answered)
+and challenge the rival's best repair. At that checkpoint say what
+the method changed in the decision, what it missed and which work
+remains unfinished. The program and lane choices below remain in force.
+
 ## Research programs
 
 - **Can a simple necessary foundation be impersonal? ([#2145](https://github.com/moritzbrantner/formal-logos/issues/2145))** The detailed state per destination (divine intellect, will, pure perfections) is the [coordinator handoff of 2026-12-10](https://github.com/moritzbrantner/formal-logos/issues/2145#issuecomment-7591682337), baseline `64012e770`. Vertical work on the cognition family is paused there after about ten angles that did not discriminate. The next lanes are ranked in that comment. **Lane 1 (X1, an abstract value principle as sole foundation) was selected by the owner on 2026-12-11 and is in progress** with its first comparison in [#2450](https://github.com/moritzbrantner/formal-logos/pull/2450). Lanes 2–5 wait for the owner; do not start one unasked: (2) bare possibility without value ranking, (3) the Plotinian root as object of desire, (4) a will-recognition bridge, (5) purity consolidation.
