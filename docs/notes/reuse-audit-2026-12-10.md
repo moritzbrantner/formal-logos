@@ -897,8 +897,9 @@ specified decision standard. A more cautious rule could favor
 suspension in a mixed case.
 
 `Decisions.samples` exhibits two studies meeting the same list of
-background premises, some vacuously. Neither study has real passive
-potency and the intervals also lack participation. Their domains differ. `Decisions.investigation`
+background premises, some vacuously. Both assign empty potency
+predicates. The interval study also assigns an empty participation
+predicate. Their domains differ. `Decisions.investigation`
 gives the following verdicts for **that pair**. “Open” means that
 assent, denial and suspension each survive the dominance test.
 
@@ -909,11 +910,12 @@ assent, denial and suspension each survive the dominance test.
 | Is every existent a part of spacetime? | Open | No | Yes |
 
 These are joint interpretations. The columns vary the domain, source,
-component and location relations and coverage together. They cannot
+grades frame, component and location relations, participation and
+coverage together. They cannot
 isolate the effect of one observation. Both give every existent a
 location, so the rule requires assent to that claim across the pair.
-The interval model assigns the supplier dimensive occupation of the
-whole region by construction. In the units study the empty
+The interval model assigns the supplier a location at the whole
+region by stipulation. Lean does not explain that location. In the units study the empty
 predicate satisfies the naming rule because the description has
 no bearer. This is no verdict on God's existence across the two studies.
 
@@ -932,7 +934,17 @@ Starting again from `truth synthesis cb140912-a6dc-4e7a-a21c-be1d5a6e5804`
 at `14966ee57` returned the older potency route first. The new route
 appeared as an alternative and the new assessment appeared alongside
 the old one. A first-hit reading could send another worker back to
-the activity proposal. Read the scopes and replay the rival at the
+the activity proposal.
+
+The exact same query on the reviewed PR head `7aff29744` and the
+local integration `745f47a94` still illustrated the potency route
+first. But **the first recommended test changed**. Both now ask for
+evidence of an actual cross-boundary part and direct the investigator
+to move on if no such evidence is available. The older scoped
+assessment remains visible. This checks what a worker sees. Whether
+a worker follows it is a separate question.
+
+Read the scopes and replay the rival at the
 **parent inference** before choosing. Here that means testing both
 the assembled units and the actual crossing case. A proof that the
 units are adjacent or that the crossing case is coherent would
