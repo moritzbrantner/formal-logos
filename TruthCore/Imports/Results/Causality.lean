@@ -544,6 +544,8 @@ public import TruthCore.Results.Causality.SuppliedInference.Solution
 public import TruthCore.Results.Causality.SupplierAuditCertificates.Solution
 public import TruthCore.Results.Causality.SupplierAuditLikelihood.Solution
 public import TruthCore.Results.Causality.SupplierAuditVisibility.Solution
+public import TruthCore.Results.Causality.SupplierEvidence.Applications
+public import TruthCore.Results.Causality.SupplierEvidence.Solution
 public import TruthCore.Results.Causality.SupplierPairAudit.Solution
 public import TruthCore.Results.Causality.SupplierPanelLikelihood.Solution
 public import TruthCore.Results.Causality.SupplierRecords.Applications

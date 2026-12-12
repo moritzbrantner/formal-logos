@@ -8,6 +8,8 @@ public import TruthCore.Results.Explanation.ActualExistenceAdequacy.Realization.
 public import TruthCore.Results.Explanation.ActualExistenceAdequacy.Solution
 public import TruthCore.Results.Explanation.ActualWorldGap.Solution
 public import TruthCore.Results.Explanation.AdjacentPairContainment.Solution
+public import TruthCore.Results.Explanation.AncestryEvidence.Applications
+public import TruthCore.Results.Explanation.AncestryEvidence.Solution
 public import TruthCore.Results.Explanation.AnselmCommonSourceAudit.Solution
 public import TruthCore.Results.Explanation.AnselmUltimateSource.Solution
 public import TruthCore.Results.Explanation.AutonomousGroundConcrete.Solution
@@ -15,6 +17,8 @@ public import TruthCore.Results.Explanation.AutonomousGroundNecessity.Solution
 public import TruthCore.Results.Explanation.B2IndependentWarrant.Solution
 public import TruthCore.Results.Explanation.BCCFDerivative.Solution
 public import TruthCore.Results.Explanation.BorrowedExercise.Solution
+public import TruthCore.Results.Explanation.BoundaryEvidence.Applications
+public import TruthCore.Results.Explanation.BoundaryEvidence.Solution
 public import TruthCore.Results.Explanation.BruteContingencyParity.Solution
 public import TruthCore.Results.Explanation.CompleteResponseParity.Solution
 public import TruthCore.Results.Explanation.CondensationSufficiency.Solution
@@ -33,6 +37,8 @@ public import TruthCore.Results.Explanation.EpisodeCorrection.Examples
 public import TruthCore.Results.Explanation.EpisodeCorrection.Solution
 public import TruthCore.Results.Explanation.EssenceReasonSeparation.Solution
 public import TruthCore.Results.Explanation.ExistenceAncestry.Solution
+public import TruthCore.Results.Explanation.ExistenceDesignation.Applications
+public import TruthCore.Results.Explanation.ExistenceDesignation.Solution
 public import TruthCore.Results.Explanation.ExistenceIngredient.Solution
 public import TruthCore.Results.Explanation.ExistentialInheritance.Solution
 public import TruthCore.Results.Explanation.ExplanatoryAdequacy.Solution
@@ -48,6 +54,8 @@ public import TruthCore.Results.Explanation.InducerFreePersistence.Solution
 public import TruthCore.Results.Explanation.InertialActuality.Solution
 public import TruthCore.Results.Explanation.InertialReceiverNature.Solution
 public import TruthCore.Results.Explanation.InquiryClosure.Solution
+public import TruthCore.Results.Explanation.InquiryPresence.Applications
+public import TruthCore.Results.Explanation.InquiryPresence.Solution
 public import TruthCore.Results.Explanation.JointCondition.Solution
 public import TruthCore.Results.Explanation.JointContingencyLocalization.Solution
 public import TruthCore.Results.Explanation.JointCooperation.Solution

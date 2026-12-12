@@ -10,6 +10,7 @@ public import TruthCore.Explanation.ActualPopulationCensus
 public import TruthCore.Explanation.ActualWorldGap
 public import TruthCore.Explanation.AdequacyFiniteControls
 public import TruthCore.Explanation.AdjacentPairContainment
+public import TruthCore.Explanation.AncestryEvidence
 public import TruthCore.Explanation.AnselmCommonSourceAudit
 public import TruthCore.Explanation.AnselmUltimateSource
 public import TruthCore.Explanation.AutonomousGroundConcrete
@@ -20,6 +21,7 @@ public import TruthCore.Explanation.B2ReasonRelationUnpinned
 public import TruthCore.Explanation.BCCFDerivative
 public import TruthCore.Explanation.BinaryLaw
 public import TruthCore.Explanation.BorrowedExercise
+public import TruthCore.Explanation.BoundaryEvidence
 public import TruthCore.Explanation.BruteContingencyParity
 public import TruthCore.Explanation.CompleteResponseParity
 public import TruthCore.Explanation.CondensationSufficiency
@@ -37,6 +39,7 @@ public import TruthCore.Explanation.EmptyTruthmakerReplies
 public import TruthCore.Explanation.EpisodeCorrection
 public import TruthCore.Explanation.EssenceReasonSeparation
 public import TruthCore.Explanation.ExistenceAncestry
+public import TruthCore.Explanation.ExistenceDesignation
 public import TruthCore.Explanation.ExistenceIngredient
 public import TruthCore.Explanation.ExistencePSR
 public import TruthCore.Explanation.ExistentialInheritance
@@ -52,6 +55,7 @@ public import TruthCore.Explanation.InducerFreePersistence
 public import TruthCore.Explanation.InertialActuality
 public import TruthCore.Explanation.InertialReceiverNature
 public import TruthCore.Explanation.InquiryClosure
+public import TruthCore.Explanation.InquiryPresence
 public import TruthCore.Explanation.IntrinsicReasonBoundary
 public import TruthCore.Explanation.JointCondition
 public import TruthCore.Explanation.JointContingencyLocalization
