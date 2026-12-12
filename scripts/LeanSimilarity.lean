@@ -61,7 +61,7 @@ def expression (c : ConstantInfo) : Expr :=
 
 /-- Only candidates in the scope module and its same-package imports.
 A separately imported draft contributes no candidates. -/
-def candidates (env : Environment) (scope query : Name) : Array ConstantInfo := Id.run do
+def candidates (env : Environment) (scope query compared : Name) : Array ConstantInfo := Id.run do
   let mut needed : NameSet := {scope}
   let mut result := #[]
   for i in [:env.header.modules.size] do
@@ -73,7 +73,7 @@ def candidates (env : Environment) (scope query : Name) : Array ConstantInfo := 
       needed := needed.insert imp.module
     if mod.getRoot != scope.getRoot then continue
     for c in data.constants do
-      if c.name == query || c.name.isInternal || isPrivateName c.name then continue
+      if c.name == query || c.name == compared || c.name.isInternal || isPrivateName c.name then continue
       match c with
       | .defnInfo .. | .thmInfo .. | .opaqueInfo .. | .axiomInfo .. | .ctorInfo .. =>
         result := result.push c
@@ -151,7 +151,6 @@ def describe (name : Name) : MetaM (List (String × Json)) := do
 def search (scope query : Name) (limit : Nat) : MetaM Json := do
   let env ← getEnv
   let some decl := env.find? query | throwError "unknown declaration {query} in imported modules"
-  let cs := candidates env scope query
   -- Search the statement behind a theorem declared as just a named proposition.
   let statement := match decl, decl.type with
     | .thmInfo _, .const n _ =>
@@ -159,6 +158,7 @@ def search (scope query : Name) (limit : Nat) : MetaM Json := do
       | some (.defnInfo d) => if d.type.isProp then ConstantInfo.defnInfo d else decl
       | _ => decl
     | _, _ => decl
+  let cs := candidates env scope query statement.name
   let e := expression statement
   let q := shape e
   let ws := weights e cs

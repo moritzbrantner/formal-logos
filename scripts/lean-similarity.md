@@ -45,7 +45,8 @@ definitions returning `Prop`, `predicate` also shows the stored body with
 fully qualified names. `component` is empty for a whole match. Each `L` or
 `R` follows a left or right branch of the candidate's outer conjunction.
 For a theorem declared as just a named proposition, `compared` identifies
-the statement the query expanded. `direct_theorems` identifies in-scope
+the statement the query expanded. The search excludes both the input and
+its expansion before calculating weights. `direct_theorems` identifies in-scope
 theorems whose complete type is the hit itself, without assumptions or
 instantiation outside that proposition.
 Read **all** premises and check the sense, quantifier scope and witnesses
