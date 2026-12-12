@@ -17,6 +17,11 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Coherence and tooling
 
+- [Structural search for earlier Lean laws](../scripts/lean-similarity.md)
+  is in [#2451](https://github.com/moritzbrantner/formal-logos/pull/2451).
+  The historical `UniformRoleLaw` query surfaced both target laws.
+  `IndexedRoleAccount` alone missed both. Check each candidate in Lean.
+
 - Merged since 2026-12-09: the lexicon gate on changed prose (#2417), no new debt and the scout's rule (#2425), committed reviews and `truth reviews` (#2429), the definitional-refutations audit (#2418, #2427), rivals in the corpus's own senses (#2430).
 - The reuse check is a blocking gate as of the PR that adds it (it supersedes [#2436](https://github.com/moritzbrantner/formal-logos/pull/2436); [rule](systematic-corpus-loop.md#reuse-review), [decision](decisions/2026-12-11-04-reuse-check-blocking.md)). Open: the TruthLogic library target ([#2437](https://github.com/moritzbrantner/formal-logos/pull/2437)).
 - Repository curation, 2026-12-11: the docs map (#2439) is merged. Open: logic first as the standing default ([#2440](https://github.com/moritzbrantner/formal-logos/pull/2440)), script cleanup and preflight gates ([#2441](https://github.com/moritzbrantner/formal-logos/pull/2441)), `AGENTS.md` ordered by topic ([#2442](https://github.com/moritzbrantner/formal-logos/pull/2442)). In progress: shorter, statement-first output for `truth dossier`, `brief` and `context` with one id resolver; classing agent skill files as documentation for the CI impact plan. Shelved: moving the remaining top-level research notes out of `docs/` (blocked by the lexicon, attribution and bundle-audit gates and by Lean comments that cite the paths; an unmerged gate change exists on a local branch).
@@ -27,10 +32,12 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-Test whether combining possible absences supplies subtraction and
-whether a finite set of alternative roots could suffice without
-uniqueness. For cognition, distinguish who sets an end from who
-executes it with the same effects. Keep #2145 lanes 2–5 deferred.
+Investigate when a direct existential ground remains a ground under
+limits of candidates and whether a substantive account of dependence
+justifies combining possible absences. Compare both tests with the
+account allowing different occupants of a required role. For cognition
+test what permits a bearer to identify itself among subjects with the
+same descriptions. Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -499,3 +506,93 @@ which a source identifies its own contribution when it must distinguish
 it from substitutes. Explaining receipt alone leaves that distinction
 open. Valuing the good possessed remains a further question even for
 a source that knows itself.
+
+## Can actual roots take turns?
+
+[Finite coverage](notes/root-panel.md) supplies a route to `d516423a`
+that does not require uniqueness. Assume actuality is accessible
+(`2b20b5af`) and that each pair of accessible concrete populations
+contains a common accessible population (`09e9333a`). This already
+supplies subtraction (`82f2ced3`). Under those assumptions a finite
+list of actual roots meeting every accessible population with no
+newcomer is equivalent to some actual root existing throughout
+(`8bb2e3f6`, `bbb1099d`). It can acquire a ground elsewhere.
+
+With root supply and reflection in populations with no newcomers,
+one accessible world retaining only finitely many actual roots
+suffices for the list (`adca4b2c`). Under the same supply and
+reflection, reflexivity and amalgamation, denying a necessary actual
+root has a precise consequence. At each accessible world infinitely
+many of the actual roots exist. For each finite list of actual roots
+some accessible world omits them all. No accessible world omits all
+actual roots. The populations of natural
+numbers from n onward realize this alternative (`18e7495b`).
+An actual bound on roles would still need a limit on their bearers
+and a reason the others could be absent together.
+
+## Does directing an operation identify the giver?
+
+[End setting](notes/end-setting.md) distinguishes authority from
+matching a verdict. The verdict matches each giver across assignments
+and executors (`298dc2a1`). Two trials distinguish each giver from
+every other candidate (`90e29bce`). Together these premises already
+imply uniqueness wherever there is a giver. Grounded apprehension
+of the true restrictions for an executor (`c2019cb2`) then supplies
+`721c403d` (`a7cba7fd`). With the recipient, preservation, purity,
+integration and reference premises of the giver argument, the
+selected descriptions suffice for `00d02e10` (`0e160dca`). This
+avoids general fidelity. The example allowing a false restriction
+elsewhere tests the primitive predicates. It would be unavailable
+if cognitive grounding implied truth.
+
+For any fixed rule taking only executor and verdict as inputs, the
+coarse trials in `e9467abd` give the same records with different
+setters while holding the giver fixed. No direct channel from the
+setter to the effect exists here. The richer trials allow identification
+by description. A subject may still lack an answer to “Am I that
+source?” An account based on following instructions remains viable.
+I would give the identification argument more weight if the giver's
+own understanding had to correct a misattribution of authority even
+when downstream performance stayed fixed.
+
+## A necessary ground when some suppliers can disappear
+
+The [compactness argument](notes/compact-suppliers.md) puts a topology
+on the individuals. It shares the premise about combining absences
+with the finite list argument. It needs an accessible world and
+closed accessible concrete populations. Each compact set meeting
+every such population then contains a member present throughout
+(`ef46e1a4`). Use this first with the actual population under overlap
+and compactness, then with the actual concrete grounds of a necessary
+actual dependent under retention and compactness of those grounds.
+This gives a necessary actual concrete individual (`4f407f13`) and a
+necessary supplier for each such dependent (`e874f6d2`). Excluded
+middle and well-foundedness restricted to the specified necessary
+endpoints give a necessary actual root (`ab94af43`).
+
+In `e2ff6c87` the limit of the suppliers can be the recipient.
+The whole population is compact yet each supplier can be absent.
+When the recipient is zero and the extra point supplies it, a
+necessary supplier coexists with contingent ones. Requiring every
+supplier to be necessary (`84751fc2`) is strictly stronger
+(`f9285315`, `4f082617`). I favor the weaker demand where identity
+depends on one particular origin. A replaceable service gives no
+such reason. Applying either route generally still needs grounds for
+combining absences. A reason that limits of actual direct suppliers
+remain suppliers would specifically help the second route.
+
+The [worked application](../TruthCore/Results/Causality/CompactSuppliers/Applications.lean)
+`named` reaches `GodExists` through `bf674f5f`. It keeps the
+additional premises of `123c8c5d` on act and existence, grades,
+priority, causation and grounding, transfer of perfections, exclusion
+of components and naming. The paired models test the reasoning to
+a root. They leave this further identification open.
+
+On `research/foundation-comparison` through `2b3a31e0e`, these
+[reviewed comparisons](notes/foundation-comparison-review.md) have
+passed binding, Comparator and NanoDa. The new reaching results
+provide substantive conditional support except `f9285315`, which
+registers a strength relation (`registration_bare`). The controls are
+diagnostics. The two routes to a necessary actual root share the
+amalgamation premise. Their agreement adds no separate reason for it.
+No claim of establishment follows.

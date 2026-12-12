@@ -3630,3 +3630,46 @@ The verdict lacks the evaluative plan of `PracticalSpecification` (785a4e63). Th
 A shared upstream instruction can explain agreement and coordination. Delegation can separate adequate production from authority over the end. Correcting a mistaken assignment of authority gives a reason to track whose instruction matters, but still leaves the universal claim about all givers open. The controls support this distinction structurally. They grant cognition and leave the impersonal challenge to transfer untouched. Reopen on grounds for requiring the source to correct that mistake even with delivery fixed.
 
 I inspected the Lean declarations, proofs, Challenge, comparator configurations and linked records and reused the supplied build, axiom, regeneration and frontier evidence. The application lemmas and `recordCriterion` have no separate comparator entries. This review adds no certification or attribution.
+
+---
+pr: pending
+title: When a compact set of actual grounds supplies a necessary individual
+kind: full
+reviewed: cd7cb78167cbf223dba22f55b7a3ee9c6274c855 against 39c1561fdddad71e272f71750cf8f9dfb6f6be56
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT
+repairs: none
+records: 0c033301, 2de5adb5, 33c0f6a5, 739a757b, 8e63dcef, ae515bbc, e6da8dcd, faa5dec2, 9c6d1ff9, 98f76e6b, 9d3fabb3, abdf7cf4, b8fb270e, db4dd05a, 03f1aae1, 2ecad2dd, 525f9d9f, 6b3cf59b, 6fd926b0, 7ea3afa5, ea00ac8e, f2434ac8, 2fcc2647, 7aeb9d3d, c9f6f091, d43f8616, 4f082617, 4f407f13, 671f72c7, ab94af43, e2ff6c87, e874f6d2, ef46e1a4, f9285315, 4eac680c, 9cb198a1, b9d111a7, c137c07b, d2c61b91, e58f1e13, fd70e443
+---
+
+# Independent semantic challenge of cd7cb7816
+
+**ACCEPT. No P1 or P2 findings.** I accept the conditional conclusion to d516423a, the limits on the naming application, the assessment in `compact-suppliers.md` and attempt 9c6d1ff9. The decisive extra condition for the proposed use of retention is compactness of the direct suppliers in a topology that also makes each accessible population closed. The actual population can be compact while the suppliers of its sole necessary member all fail to persist.
+
+## From occupancy to a fixed individual
+
+In `CompactSuppliers/Solution.lean`, ef46e1a4 uses 390ac3ab to ensure a nonempty family of accessible populations. The family is directed downwards by inclusion under 09e9333a. Each pair contains an accessible population in common, which may be smaller than their intersection. By 9cb198a1 (abdf7cf4) each is closed in one space of candidates. If a compact set missed the total intersection, `IsCompact.elim_directed_family_closed` would give a single population missing that set. Occupancy at each successor contradicts this. The result d2c61b91 (98f76e6b) takes NECESSARY_17 occupancy to one concrete candidate existing at all successors (NECESSARY_2). Its actual existence still needs a reason. No reflexivity is assumed.
+
+In 4f407f13 the reason is membership in the actual population, compact under 37553aef and meeting each accessible population by 0c641ea9. This gives b19ffd92. In e874f6d2 fix any necessary actual concrete individual with an actual concrete ground. Its set of actual concrete grounds is compact by c137c07b (9d3fabb3). Retention 2c8359f1 supplies occupancy because this recipient persists. The ground selected in fd70e443 (db4dd05a) may depend on the recipient. Only its existence is required at other worlds.
+
+`ConcretePresence` uses the fixed classifier with world-relative existence. Review #2450's calibration to CONCRETE_AND_ABSTRACT_6 remains open. The edge a1b2e330 uses the supplied grounding relation at the base and a present concrete supplier. Compact ancestry 247bdc55 closes reflexive ancestral sets that include the target. A set of direct suppliers can omit the target even when it contains every other ancestor. `FiniteHitting.compact_deRe` (package b5ca40ab) works with compact sets of population profiles and `RootReplacement.subtract` (bee6a6e8) uses sets of worlds. Neither supplies compactness of a set of individual grounds.
+
+## Descent and strength
+
+In 671f72c7, `presentSupportWF` from the work on fbf122f6 takes 82cfaf26 to descent with the supplier present. Restricting to necessary endpoints gives 4eac680c (b8fb270e). The recipient of an edge in this restriction may be absent here. In ab94af43 the proof applies `actual_source_not_not` from the work on 0ebcf70f to the relation requiring supplier necessity. That requirement makes its local support hypothesis immediate. Excluded middle ee4ab504 decides existence of a necessary actual root. Under denial, the double negation suffices since any actual concrete ground of the selected actual necessary individual would yield a necessary one by fd70e443. This excludes every incoming actual concrete ground here. Roothood elsewhere and uniqueness remain outside d516423a. The earlier a5b6f609 uses uniqueness to identify the same root after separate descents.
+
+The strict comparison 7aeb9d3d holds. Result f9285315 instantiates 84751fc2 on one actual supplier. The stronger rule covers every actual concrete supplier and does not require the necessary recipient to be present here. Result 4f082617 defeats the converse even with a present recipient. This ordering concerns the supplier conditions alone.
+
+## Controls and application
+
+In e2ff6c87, `RetainedGround.Model.table` and `finiteCoverTailPresent` give universal access, all candidates concrete, no generic causes and direct edges from every other present individual to the designated recipient. Taking the maximum index combines losses. A larger natural supplies the recipient at every index. Rank zero for suppliers and one for the recipient gives actual well-foundedness. The extra point lies in every closed population. As recipient it is the only persistent individual and cannot supply itself. No topology can then satisfy both 9cb198a1 and c137c07b, since the supplier proof would apply. In `Applications.indiscrete` making all sets compact loses closed presence.
+
+Switching the recipient to zero also makes zero persist. Now the extra point is a necessary actual root and the suppliers form a compact set. Index one supplies zero here and is absent at world two. This explains the strictness witness and the change in compactness without treating the two models as holding all populations fixed.
+
+`Applications.named` supplies the resulting root to bf674f5f. Argument 123c8c5d still needs excluded middle, priority, maximum causation at esse, existence to act, cause to ground, grades, actuality, transfer, component exclusion and GOD_4 naming. The maximum argument identifies any maximum with the actual root. The many actual roots in the controls therefore matter when considering those additional premises. Neither control supplies a joint witness through naming.
+
+## Warrant and revision
+
+A service specification can leave its provider unspecified. This explains how continuity of supply can fail to identify a provider even when each alternative retains some actual supplier. An identity tied to a particular origin would limit the analogy if that origin is a direct existential ground. Neither assumption about identity follows from the model. I accept withholding a preference on those examples alone. Independent evidence that exclusions from direct supply persist in an open neighbourhood would give a concrete test. With compact actual population, `Applications.ofClosedSupplies` then yields c137c07b. The interpretation of the topology, overlap, joint loss, retention and restricted descent still need warrant.
+
+I inspected the vocabulary, Challenge, Solution, applications, spec, records and Comparator configurations. I consulted the existing build, axiom and binding reports. The applications are separate Lean examples outside the registered results. This read-only review adds no certification, attribution or frontier establishment.
