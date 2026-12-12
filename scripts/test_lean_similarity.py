@@ -47,6 +47,7 @@ end Example
         rows = {r["name"]: r for r in report["matches"]}
         self.assertTrue(report["advisory"])
         self.assertNotIn("Example.draft", rows)
+        self.assertNotIn("Example.query", rows)
         self.assertEqual(report["compared"], "Example.query")
         same = rows["Example.renamed"]
         self.assertEqual((same["file"], same["line"], same["column"]), ("Example.lean", 5, 5))
