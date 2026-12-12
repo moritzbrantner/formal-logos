@@ -5,8 +5,8 @@ Analyst tests for #2145, X1, on 2026-12-12. Attribution deferred.
 [proofs](../../TruthCore/Results/Explanation/ValueCompanion/Solution.lean)
 and [attempt](../../corpus/attempts/590d9ede-04da-4173-9925-c0bf4de5030a.json).
 
-The common member and the law can supply a contribution to the
-companion's existence. They cannot guarantee it in the
+Crediting the common member's existence as a contribution still leaves
+the companion's existence unsettled, even given the law. Compare the
 [two populations](abstract-value-foundation.md#one-bearer-and-two-populations).
 In c the companion exists. In d it does not. Both are maximal, both
 include the common member and both occur under REALIZATION_LAW_2.
@@ -92,8 +92,9 @@ code and the source of the signal had independent support.
 A person could decide which signal to send under a prior convention.
 An impersonal process could apply the same convention to a draw. Either
 could also select directly. The same records test both interpretations.
-There is no agency predicate in the test. The case for crediting a
-personal source would gain force from evidence that the convention
+The inherited favouring fact holds throughout. No condition links it
+to production of the signal. The case for crediting a personal
+source would gain force from evidence that the convention
 is understood and guides its exercise. Predicting the result from
 the reports cannot supply that evidence, since the second record gives
 the same guarantee without crediting any bearer. Conversely, omitting
