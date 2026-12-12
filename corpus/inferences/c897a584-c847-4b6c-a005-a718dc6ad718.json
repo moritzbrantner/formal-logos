@@ -1,0 +1,10 @@
+{
+  "id": "c897a584-c847-4b6c-a005-a718dc6ad718",
+  "label": "Apply the rule for assent to actual and NECESSARY_2 CONCRETE_6 existence (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "4ec74685-0713-4f30-ab69-30a435ad713f",
+  "rule": "Apply the condition for assent to each question on the same set.",
+  "meaning": "Recover existence throughout the admitted assessments. Apply the local contract to each witness. Apply the modal argument from actual concrete population in each assessment under the added premises.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

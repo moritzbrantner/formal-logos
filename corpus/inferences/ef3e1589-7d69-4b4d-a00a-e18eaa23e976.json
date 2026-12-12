@@ -1,0 +1,10 @@
+{
+  "id": "ef3e1589-7d69-4b4d-a00a-e18eaa23e976",
+  "label": "Compare all three answers across cases with a performance (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "f551e27d-1040-4d72-ba42-91c92683ae7e",
+  "rule": "Compare correct judgment and avoidance of error in each case.",
+  "meaning": "A correct answer does better than withholding judgment and better than the wrong answer. Where the claim holds in one case and fails in another no fixed answer does better than another in both cases. Apply the rule to the thought supplied by the performance and, given the representation premise, to the claim that the supplied predicate has a member.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

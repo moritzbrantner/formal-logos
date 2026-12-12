@@ -1,0 +1,9 @@
+{
+  "id": "4585408e-9bf5-4452-969d-ee9028ca9f90",
+  "label": "A rule for assent, denial and suspension under uncertainty",
+  "term": "assent required by the two aims of accuracy",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.InquiryPresence.AssentRequired",
+  "definition": "For one question p keep the same set of admitted assessments for each answer. In each assessment accuracy asks whether the answer avoids error and whether it gives a correct judgment. An affirmative answer meets both aims if p holds there and neither otherwise. A negative answer does the reverse. Withholding judgment meets just the first aim. Permitted excludes an answer exactly when a fixed alternative among these three is at least as good on both aims and better on at least one in every admitted assessment. AssentRequired means only the affirmative answer is permitted and that answer is permitted.",
+  "note": "Analyst rule for a question under active consideration. A admitted assessment is a case retained given the evidence. Neither the evidence nor an unconditional obligation to adopt these aims follows from the rule. See docs/notes/inquiry-presence.md."
+}

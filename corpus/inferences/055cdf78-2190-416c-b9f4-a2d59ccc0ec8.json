@@ -1,0 +1,10 @@
+{
+  "id": "055cdf78-2190-416c-b9f4-a2d59ccc0ec8",
+  "label": "Test the need for a ground premise when all actual concreta are NECESSARY_2 (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "cec64c38-298a-4b7a-9acc-d30242863d53",
+  "rule": "Separate the case of no contingent existence facts and test the successor interpretation.",
+  "meaning": "With a contingent existence fact the support path premise excludes a ground at the source found by ancestry and inclusion in every solution. Otherwise every actual concrete individual is necessary. Supply gives a root and a root gives supply. In an acyclic graph without roots every actual concrete recipient starts a regress. The successor profile meets this description.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

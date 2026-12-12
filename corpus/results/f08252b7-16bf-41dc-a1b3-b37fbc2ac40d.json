@@ -1,0 +1,11 @@
+{
+  "id": "f08252b7-16bf-41dc-a1b3-b37fbc2ac40d",
+  "label": "Apply the rule for assent to actual and NECESSARY_2 CONCRETE_6 existence",
+  "argument_id": "fd733e45-bddd-4fce-864d-fab73829df4c",
+  "challenge_module": "TruthCore.Results.Explanation.InquiryPresence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.InquiryPresence.Solution",
+  "theorem": "TruthCore.Results.Explanation.InquiryPresence.population",
+  "comparator_config": "results/f08252b7-16bf-41dc-a1b3-b37fbc2ac40d/comparator.json",
+  "status": "solution-present",
+  "description": "Recover existence throughout the admitted assessments. Apply the local contract to each witness. Apply the modal argument from actual concrete population in each assessment under the added premises."
+}

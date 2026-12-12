@@ -1,0 +1,10 @@
+{
+  "id": "06a3e62a-d926-432a-9070-be242f29369b",
+  "label": "Test assent to necessary existence under the additional premises",
+  "subject_kind": "argument",
+  "subject_id": "fd733e45-bddd-4fce-864d-fab73829df4c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "note": "Test assent to necessary existence under the additional premises."
+}

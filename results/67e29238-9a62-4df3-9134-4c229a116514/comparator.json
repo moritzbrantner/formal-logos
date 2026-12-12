@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.InquiryPresence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.InquiryPresence.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.InquiryPresence.fromPresence"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,16 @@
+{
+  "id": "7138fd54-2a1c-4323-80eb-4dcc050f1f2c",
+  "label": "NECESSARY_2 CONCRETE_6 existence from presence, ancestry and determination (inference)",
+  "input_statement_ids": [
+    "56f68b40-9737-59a0-8cac-5610980a1547",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "e3912d37-19c6-435e-a352-c7c638da4168",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+  ],
+  "output_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "rule": "Split on necessity or contingency of an actual witness.",
+  "meaning": "Take an actual concrete individual. If it exists throughout the accessible worlds it already suffices. Otherwise agreement transfers the accessible failure to its existence fact. Apply the result from ancestry and inclusion in every solution, which can select a different individual.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

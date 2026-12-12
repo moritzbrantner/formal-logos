@@ -1,0 +1,17 @@
+{
+  "id": "d9c9463a-4f04-4ada-9a80-0eb59b4167b3",
+  "label": "Compare all three answers across cases with a performance",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "f551e27d-1040-4d72-ba42-91c92683ae7e",
+  "inference_ids": [
+    "ef3e1589-7d69-4b4d-a00a-e18eaa23e976"
+  ],
+  "meaning": "A correct answer does better than withholding judgment and better than the wrong answer. Where the claim holds in one case and fails in another no fixed answer does better than another in both cases. Apply the rule to the thought supplied by the performance and, given the representation premise, to the claim that the supplied predicate has a member.",
+  "definition_ids": [
+    "4585408e-9bf5-4452-969d-ee9028ca9f90",
+    "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f",
+    "c0cbef1c-060a-54d4-bb49-8d59da40caf3",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "e9d86382-0aa2-4b87-b721-461ec85ed0f1"
+  ]
+}
