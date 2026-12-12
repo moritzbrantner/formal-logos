@@ -20,6 +20,9 @@ open TruthCore.Causality.RootJudgment.Test
 open TruthCore.Results.Causality.RootSupplyInterface
   (wholeRosterIsInhabitedRootNotAbsent wholeRosterOfActualRootExists)
 
+theorem specialize (B : Type) (em : ExcludedMiddle) : StableIdentity B := by
+  sorry
+
 theorem checkedRoot {W B : Type} (m : Profile W B) (w : W)
     (pop : InhabitedConcreteAt m.ontic m.concrete w) (weak : WholeRosterNotTrapped m w)
     (check : Inspected m w) : ActualRootExistsAt m w := by
