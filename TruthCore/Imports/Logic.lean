@@ -54,6 +54,7 @@ public import TruthCore.Logic.FitchKnowability
 public import TruthCore.Logic.FixedPointSelection
 public import TruthCore.Logic.ForeknowledgeDiscrimination
 public import TruthCore.Logic.FormSelection
+public import TruthCore.Logic.FoundationPreference
 public import TruthCore.Logic.GlobalThesisBoundaries
 public import TruthCore.Logic.InformationInvariance
 public import TruthCore.Logic.InquiryPresuppositions
