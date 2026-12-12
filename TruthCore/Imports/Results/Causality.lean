@@ -472,6 +472,7 @@ public import TruthCore.Results.Causality.RootIntellectWillPureAct.Solution
 public import TruthCore.Results.Causality.RootIntellectWillPureActPlurality.Solution
 public import TruthCore.Results.Causality.RootIntellectWillReduced.Solution
 public import TruthCore.Results.Causality.RootIntellectWillStrictPureAct.Solution
+public import TruthCore.Results.Causality.RootJudgment.Applications
 public import TruthCore.Results.Causality.RootJudgment.Solution
 public import TruthCore.Results.Causality.RootMultiplication.Solution
 public import TruthCore.Results.Causality.RootNonlimitationFromCompositionKinds.Solution
