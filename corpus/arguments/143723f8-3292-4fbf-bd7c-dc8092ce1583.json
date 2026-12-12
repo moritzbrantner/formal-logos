@@ -19,8 +19,6 @@
     "fc6f0e12-470f-5717-8c5b-ece7a450fe59",
     "25e19d5a-5cdf-5916-a888-f6a0ce970f11",
     "bd53bfc6-708a-50ce-9307-1d6662f4ce2f",
-    "6179f6e9-4b70-51cc-8717-6d876a6418c3",
-    "46f6e845-7a48-504d-b253-754e0563a7c5",
     "486bb45e-c4a2-5ba5-8b12-498a24eb1678",
     "18945900-2de0-5040-bdab-26268f257684",
     "88f9f6e8-997b-5f7d-afa1-c501954c3807",
@@ -38,7 +36,6 @@
     "85f7f569-ab4d-514b-aa2c-cf75171ad105",
     "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
     "c19faf56-0908-5e6e-8c39-ccba40dce5d1",
-    "094da9ef-9edb-5e88-8b7b-2eb87488e90d",
     "9ec56dce-572e-5230-8247-6b3e994cb98a",
     "c2c8b139-fb8a-5ce2-8add-ec55a60d8b0b",
     "a1b2e330-388f-4120-bc5c-969642317792",
@@ -70,5 +67,6 @@
     "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
     "92df85d7-aae7-57ac-b84e-3780ade842f1",
     "c529e8d3-43e3-53a8-a82f-3955e9815265"
-  ]
+  ],
+  "sense_mixing_control": true
 }

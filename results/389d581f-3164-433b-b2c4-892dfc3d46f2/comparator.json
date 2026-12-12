@@ -2,7 +2,7 @@
   "challenge_module": "TruthCore.Results.Causality.ComponentDependence.Challenge",
   "solution_module": "TruthCore.Results.Causality.ComponentDependence.Solution",
   "theorem_names": [
-    "TruthCore.Results.Causality.ComponentDependence.components",
+    "TruthCore.Results.Causality.ComponentDependence.componentsAtBeing",
     "TruthCore.Results.Causality.ComponentDependence.exactScope"
   ],
   "permitted_axioms": [],

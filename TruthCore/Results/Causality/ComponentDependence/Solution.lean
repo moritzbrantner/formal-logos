@@ -25,10 +25,10 @@ open TruthCore.Causality.ComponentDependence
 open TruthCore.Causality.ComponentFirstness
 open TruthCore.Causality.ActPriorityAtFirst
 
-theorem components {W B T R : Type} (G : GradesFrame W B T R) (part : B → B → Prop)
+theorem componentsAtBeing {W B T R : Type} (G : GradesFrame W B T R) (part : B → B → Prop)
     (pot : B → R → Prop) (participated composite : B → Prop)
     (split : ComponentIsPotentialOrParticipated part pot participated)
-    (receive : ParticipatedHasOtherCause participated G.CausesIn G.esse)
+    (receive : TruthCore.Causality.Round2Grounding.ParticipatedEsseHasDistinctCause participated G.CausesIn G.esse)
     (mixed : ActAndPotencyMakeComposite G.InAct pot composite)
     (unite : CompositeHasAUnitingCauseReading composite G.CausesIn G.esse) :
     DependentComponents G part := by
