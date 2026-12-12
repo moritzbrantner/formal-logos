@@ -137,8 +137,9 @@ content without sameness of form also remains open.
 combines the existing results. Read `fromGrounding` in stages.
 
 1. At the reflexive base, `SharedStart` gives an individual from
-   which descent to actual concrete grounds is accessible. A minimal
-   predecessor (possibly the start itself) is an actual root. This
+   which descent to actual concrete grounds is accessible. Excluded
+   middle lets us select a minimal bearer, possibly the start
+   itself. That bearer is an actual root. This
    already rules out a populated concrete domain in which every member
    has another actual concrete ground.
 2. With the existence and esse bridges, connected causal graph,
@@ -149,8 +150,8 @@ combines the existing results. Read `fromGrounding` in stages.
    in existence as specified by the premise.
 3. Actuality through being and preexistence give the source all
    represented acts. The [realized levels route](capacity-grades.md)
-   (`1e2f29d6`) makes every strict excess require a distinguishing
-   act. Thus no bearer exceeds the source. The encoded claim that
+   (`1e2f29d6`) makes every strict excess at esse require a
+   distinguishing act. Thus no bearer exceeds the source at esse. The encoded claim that
    there is a comparison and every bearer of esse is exceeded fails.
 4. Excluding a distinct cause of a maximum and using the causal graph
    gives the policy that every maximum causes the others in esse.
