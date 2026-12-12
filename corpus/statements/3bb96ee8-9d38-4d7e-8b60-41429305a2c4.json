@@ -1,0 +1,11 @@
+{
+  "id": "3bb96ee8-9d38-4d7e-8b60-41429305a2c4",
+  "label": "Adding an individual improves any population with room",
+  "paraphrase": "OPEN analyst premise. In a population of fewer than k members, adding any individual outside that population strictly improves the population.",
+  "lean_declaration": "TruthCore.Explanation.ValueCapacity.Positive",
+  "definition_ids": [
+    "ede1759e-06c4-40ef-8223-672f9bbf6ab1",
+    "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

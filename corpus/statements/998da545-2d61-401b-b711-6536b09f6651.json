@@ -1,0 +1,30 @@
+{
+  "id": "998da545-2d61-401b-b711-6536b09f6651",
+  "label": "Which individuals belong to every maximal population under a size bound?",
+  "paraphrase": "Under REALIZATION_LAW_2, accurate membership, `Positive` and `Priority`, the bound in `Fits` characterizes membership in every maximum if exchanging equals preserves which candidates rank above the population. It characterizes existence here and throughout the accessible worlds given exclusive realization, existence through realization and accessible exchanges of equals from here. The ranking by `total` gives both ranking rules and the condition on equals. With accurate membership, `Positive` and k above zero, `Gains` puts everyone in each maximum. The examples test substitutions and a joint contribution.",
+  "lean_declaration": "TruthCore.Explanation.ValueCapacity.Certificate",
+  "definition_ids": [
+    "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4",
+    "bf4bfc58-ecd0-4131-a48e-b7894531159d",
+    "ede1759e-06c4-40ef-8223-672f9bbf6ab1",
+    "69aee219-9fbc-41af-946d-ac182188c6d3",
+    "ba251c8d-e67d-4b5c-af02-9a3e240a82c0",
+    "9b63ae81-c0e4-440f-bd35-146c86e6be54",
+    "5b276f2c-1b16-4ef4-addd-b13aa50036be",
+    "4a7f5edf-559f-413c-998b-c85c315c8c42",
+    "27c91ccd-ada8-4c42-b5be-66425aabe8ac",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "6625723c-a433-4c5d-a746-ec001370b1ab",
+    "20cb08ea-64f1-4536-b8d4-6df9fb131052",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "49d330b6-ffef-4e18-b170-3eb1cb0a0191",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "69aee219-9fbc-41af-946d-ac182188c6d3",
+  "label": "Replacing one member by a higher ranked individual improves the population",
+  "term": "Replacing one member by a higher ranked individual improves the population (Priority)",
+  "basis": "stipulative",
+  "definition": "Each individual has a fixed natural number rank. Replacing a member by an individual of strictly higher rank from outside the population gives a population ranked strictly above the original. This holds with every choice of the other members. The ranking of populations is supplied separately.",
+  "note": "Analyst test for #2145 X1, attribution deferred. Its application to whole populations remains open. See docs/notes/value-capacity.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueCapacity.Priority",
+  "definition_ids": [
+    "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

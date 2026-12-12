@@ -1,0 +1,13 @@
+{
+  "id": "bf4bfc58-ecd0-4131-a48e-b7894531159d",
+  "label": "The members are exactly the individuals in the displayed set",
+  "term": "The members are exactly the individuals in the displayed set (Members)",
+  "basis": "stipulative",
+  "definition": "For each candidate x and individual b, x has b as a member exactly when b belongs to the finite set of x. This ties the membership table to the available populations.",
+  "note": "Analyst test for #2145 X1, attribution deferred. Its application to whole populations remains open. See docs/notes/value-capacity.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueCapacity.Members",
+  "definition_ids": [
+    "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

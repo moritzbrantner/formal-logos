@@ -1,0 +1,12 @@
+{
+  "id": "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4",
+  "label": "Available populations of at most k members",
+  "term": "Available populations of at most k members (Population)",
+  "basis": "stipulative",
+  "definition": "Each finite subset of the roster with at most k members is a candidate, including the empty set. There are no other candidates. The bound constrains membership in a single candidate. The roster need not be finite.",
+  "note": "Analyst test for #2145 X1, attribution deferred. Its application to whole populations remains open. See docs/notes/value-capacity.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueCapacity.Population",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}
