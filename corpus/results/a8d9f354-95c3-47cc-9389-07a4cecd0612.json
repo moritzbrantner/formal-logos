@@ -1,0 +1,11 @@
+{
+  "id": "a8d9f354-95c3-47cc-9389-07a4cecd0612",
+  "label": "A maximum at esse from actual grounding and differences of act",
+  "argument_id": "adc14910-1a94-4e45-aec4-4147cec12953",
+  "challenge_module": "TruthCore.Results.Causality.SourceGrades.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SourceGrades.Solution",
+  "theorem": "TruthCore.Results.Causality.SourceGrades.maximal",
+  "comparator_config": "results/a8d9f354-95c3-47cc-9389-07a4cecd0612/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/source-grades.md."
+}

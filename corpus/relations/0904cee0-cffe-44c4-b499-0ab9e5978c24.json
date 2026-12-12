@@ -1,0 +1,10 @@
+{
+  "id": "0904cee0-cffe-44c4-b499-0ab9e5978c24",
+  "label": "Compare rising grades and a maximal source on the same causal structure",
+  "subject_kind": "argument",
+  "subject_id": "160f1970-ca36-4d7f-9bb5-1b09810a9f9c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8d73ef90-8260-4c45-b2ed-577630c760a7",
+  "note": "Test the condition that excess in being requires a distinguishing actuality while retaining exclusion of distinct causes of a maximum."
+}

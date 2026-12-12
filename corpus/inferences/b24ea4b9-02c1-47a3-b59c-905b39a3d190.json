@@ -1,0 +1,10 @@
+{
+  "id": "b24ea4b9-02c1-47a3-b59c-905b39a3d190",
+  "label": "Determine when grades can respect both differences in act and causal exclusion (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "6be835d7-2ac9-4cbf-beee-b59dda9d18b0",
+  "rule": "Compare a perfect bearer to the source",
+  "meaning": "No bearer with every represented actuality can be exceeded under the proposed constraint. Conversely if only the source has them all, rank it above all the others.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

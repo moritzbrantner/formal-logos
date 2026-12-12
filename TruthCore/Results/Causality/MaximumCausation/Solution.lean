@@ -19,7 +19,7 @@ open TruthCore.Causality.Q44SourceSupply (ActualEsseCauseComposes)
 
 /-- Composition reduces any upstream path with unequal endpoints to one
 edge, even if some intermediate points repeat. -/
-private theorem collapse {B P R : Type} (p : Profile B P R)
+theorem collapse {B P R : Type} (p : Profile B P R)
     (hCompose : ActualEsseCauseComposes p)
     {x y : {x // p.InAct x p.esse}}
     (path : Relation.ReflTransGen (fun u v => (graph p).edge v u) x y)

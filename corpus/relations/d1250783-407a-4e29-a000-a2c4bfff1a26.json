@@ -1,0 +1,10 @@
+{
+  "id": "d1250783-407a-4e29-a000-a2c4bfff1a26",
+  "label": "Determine when grades can respect both differences in act and causal exclusion",
+  "subject_kind": "argument",
+  "subject_id": "3afbe28b-0017-43a3-8b9b-664a4fb22e12",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8d73ef90-8260-4c45-b2ed-577630c760a7",
+  "note": "Test the condition that excess in being requires a distinguishing actuality while retaining exclusion of distinct causes of a maximum."
+}

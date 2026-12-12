@@ -1,0 +1,17 @@
+{
+  "id": "49644fb5-c3fa-4d92-90b1-254b23266971",
+  "label": "A common ground from a source among connected causes (inference)",
+  "input_statement_ids": [
+    "dc397705-d727-419e-92f9-65d44e1ff15d",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae",
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+    "b4987085-f7b0-4031-a795-364873d3c216",
+    "eb88842a-1dc7-5632-a0e0-556eec39864a",
+    "9cd1588d-4416-439e-ac0c-190d46e6b753"
+  ],
+  "output_statement_id": "a6b46d2e-fb76-5123-8fbd-aca4cdc8ebd9",
+  "rule": "Compose paths from a root before any comparison of grades",
+  "meaning": "An ungrounded actual bearer has no incoming edge from another bearer of esse. Connectivity and confluence extend every upstream search to this source. Composition then gives direct causation and the ground bridge gives the conclusion.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

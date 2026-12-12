@@ -1,0 +1,32 @@
+{
+  "id": "f98e4c61-98d4-44fe-9d75-c14eecac92b0",
+  "label": "A common ground before ranking and the price of excess in act",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "a6b46d2e-fb76-5123-8fbd-aca4cdc8ebd9",
+    "e4e6b0cd-f61a-5605-a302-573c67cf063a",
+    "8d73ef90-8260-4c45-b2ed-577630c760a7",
+    "18561596-1269-53ff-8505-c56e4348e335",
+    "dc397705-d727-419e-92f9-65d44e1ff15d",
+    "6be835d7-2ac9-4cbf-beee-b59dda9d18b0",
+    "db02e09d-a7c1-425a-b19f-ef510125b5d0"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "A concrete root directly grounds all other actual concrete individuals given the act and grounding bridges, connected causal graph, joining and composition. Preexistence and actuality through being give it all represented actualities. A distinguishing act for every excess makes this root maximal. The old four roles cannot combine this demand with exclusion. The new star models test a distinguishing act and a rival with indefinitely rising grades. See docs/notes/source-grades.md.",
+  "evidence": [
+    "b2110fd9-8cff-4db0-a55c-0583e4f06896",
+    "a8d9f354-95c3-47cc-9389-07a4cecd0612",
+    "89d07e6a-cb7d-4fd2-a8d3-ff7b1dc7b260",
+    "4f787b12-2a13-4028-bb65-6c6067b76161"
+  ],
+  "blocker": "The automatic omission search could not represent p.essenceOf. Direct Lean checks supply the models. The source might produce intellectual activity without possessing it in the relevant sense. Test whether a grade advantage within one capacity identifies an act transferable to the source under preexistence.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}
