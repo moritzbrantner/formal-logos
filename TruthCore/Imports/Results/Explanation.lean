@@ -29,6 +29,8 @@ public import TruthCore.Results.Explanation.EmptyHistoryCountControl.Solution
 public import TruthCore.Results.Explanation.EmptyTruthmaker.Concrete.Solution
 public import TruthCore.Results.Explanation.EmptyTruthmaker.Core.Solution
 public import TruthCore.Results.Explanation.EmptyTruthmaker.Replies.Solution
+public import TruthCore.Results.Explanation.EpisodeCorrection.Examples
+public import TruthCore.Results.Explanation.EpisodeCorrection.Solution
 public import TruthCore.Results.Explanation.EssenceReasonSeparation.Solution
 public import TruthCore.Results.Explanation.ExistenceAncestry.Solution
 public import TruthCore.Results.Explanation.ExistenceIngredient.Solution

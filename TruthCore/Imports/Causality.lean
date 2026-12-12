@@ -24,6 +24,7 @@ public import TruthCore.Causality.AncestorIndividuation
 public import TruthCore.Causality.AppetiteAppraisal
 public import TruthCore.Causality.AppetitePowerExercise
 public import TruthCore.Causality.AppetiteStandard
+public import TruthCore.Causality.AppraisalInclination
 public import TruthCore.Causality.ApprehensionOrigin
 public import TruthCore.Causality.AristotelianCauseModes
 public import TruthCore.Causality.AristotelianRivalRefutations
@@ -198,6 +199,7 @@ public import TruthCore.Causality.ImpersonalFoundationJoint
 public import TruthCore.Causality.IndexedSignalProvenance
 public import TruthCore.Causality.IndexedSignalReaper
 public import TruthCore.Causality.InertEmptiness
+public import TruthCore.Causality.InnerIndividuation
 public import TruthCore.Causality.IntellectualAppetite
 public import TruthCore.Causality.IntellectualInclination
 public import TruthCore.Causality.IntentionalExemplarExtension
@@ -366,6 +368,7 @@ public import TruthCore.Causality.SelectionScope
 public import TruthCore.Causality.SelfCausationPriority
 public import TruthCore.Causality.SelfMotionSeparation
 public import TruthCore.Causality.SelfOperationLife
+public import TruthCore.Causality.SelfQuestion
 public import TruthCore.Causality.SemanticGrounding
 public import TruthCore.Causality.SimpleUnityCarriage
 public import TruthCore.Causality.SoleEsseGiver

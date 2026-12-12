@@ -23,6 +23,7 @@ public import TruthCore.Results.Causality.ActualizationConstituency.Solution
 public import TruthCore.Results.Causality.AdoptedMovedPotency.Solution
 public import TruthCore.Results.Causality.AncestorIndividuation.Solution
 public import TruthCore.Results.Causality.AppetiteStandard.Solution
+public import TruthCore.Results.Causality.AppraisalInclination.Solution
 public import TruthCore.Results.Causality.ApprehensionOrigin.Solution
 public import TruthCore.Results.Causality.ApprehensionOriginAccessible.Solution
 public import TruthCore.Results.Causality.AristotelianRivalRefutations.Solution
@@ -265,6 +266,8 @@ public import TruthCore.Results.Causality.IndexedSignalProvenance.Solution
 public import TruthCore.Results.Causality.IndexedSignalReaper.Solution
 public import TruthCore.Results.Causality.InertEmptiness.Solution
 public import TruthCore.Results.Causality.InfiniteLocalTransmission.Solution
+public import TruthCore.Results.Causality.InnerIndividuation.Applications
+public import TruthCore.Results.Causality.InnerIndividuation.Solution
 public import TruthCore.Results.Causality.IntellectualAppetite.Solution
 public import TruthCore.Results.Causality.IntellectualInclination.Solution
 public import TruthCore.Results.Causality.IntentionalExemplarExtension.Solution
@@ -482,6 +485,9 @@ public import TruthCore.Results.Causality.SelectionScope.Solution
 public import TruthCore.Results.Causality.SelfCausationPriority.Solution
 public import TruthCore.Results.Causality.SelfMotionSeparation.Solution
 public import TruthCore.Results.Causality.SelfOperationLife.Solution
+public import TruthCore.Results.Causality.SelfQuestion.Applications
+public import TruthCore.Results.Causality.SelfQuestion.FromGrounding
+public import TruthCore.Results.Causality.SelfQuestion.Solution
 public import TruthCore.Results.Causality.SelfSupportDiagonal.Solution
 public import TruthCore.Results.Causality.SemanticGrounding.Solution
 public import TruthCore.Results.Causality.SimpleUnityCarriage.Solution
