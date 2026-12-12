@@ -77,6 +77,26 @@ these [comparisons](notes/investigator-assent.md#testing-the-remaining-steps).
   support for the disputed causal role and associated naming in that
   example. I would suspend on this evidence alone.
 
+**Graph standing against `5d6bd5768`.** The placement gate treats
+`2eeec085`, `301437b2`, `cc16bc55` and `fed44164` as substantive conditional
+derivations. The first weakens universal ancestry. It adds no evidence
+for that premise. The route from survival to ordinary determination
+(`755e77f3`) registers a strength relation from an open premise.
+The other comparisons are diagnostics apart from `2dabeac8`, whose
+[connection plan](../corpus/statements/3b9e0cd1-7d85-4586-9a59-be49db259fde.json)
+keeps the gap between assent and actual truth explicit.
+
+The [weaker ancestry option](notes/ancestry-exceptions.md) uses `336f7f4b`
+and `38751201` together. For `b19ffd92` keep `56f68b40`, `dfee0762` and
+`ee4ab504`. For `d516423a` keep `4db4ef5c`, `ef6ba28b` and `2aa97789`.
+For `7067553d` retain `0436de86` and `ee4ab504` and supply the
+[report conditions](notes/bearer-evidence.md) `db9b0a0a` and `98ab4acd`.
+The original routes remain available.
+
+The full Lean build, binding checks, placement, Comparator and NanoDa
+passed. The worked applications also compiled and passed axiom inspection.
+Clean preflight passed at `2e43195f5` against `2f6bd0324`.
+
 ## Next step
 
 Test the further causal role in `da09703b`. Keep the initial source
