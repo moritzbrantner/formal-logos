@@ -10,6 +10,23 @@ If the date above is more than a few days behind `git log`, treat every item as 
 
 The existence of God and the explicit bridges to divine attributes ([AGENTS.md, Current research focus](../AGENTS.md#current-research-focus)). Lane B (history, New Testament) is paused.
 
+### Can a first source enter the composition of a whole?
+
+The [parent comparison](notes/component-dependence.md) on
+`research/part-and-principle` (formal revision `9f36af0a4`) returned
+to `3367bf93`. The dependence route reaches GOD_4 conditionally.
+Its key premise amounts to the desired exclusion under the source
+assumptions. In the two-atom fusion model the first-component rival and priority
+of all proper parts hold with every other input of `3367bf93`
+(`repair`, result `df97b5c9`). The cause of the sum is numerically
+distinct from it and a part of it. Retrieve this use with
+`truth synthesis cb140912-a6dc-4e7a-a21c-be1d5a6e5804` and
+`truth context 3367bf93-3e4c-43c0-b31b-06375e7c4685`.
+The [next test](notes/component-dependence.md#investigators-decision)
+is whether real quantitative unity requires a capacity or received
+being in each part. Keep the particular brute foundation study paused.
+The program and lane choices below remain in force.
+
 ## Research programs
 
 - **Can a simple necessary foundation be impersonal? ([#2145](https://github.com/moritzbrantner/formal-logos/issues/2145))** The detailed state per destination (divine intellect, will, pure perfections) is the [coordinator handoff of 2026-12-10](https://github.com/moritzbrantner/formal-logos/issues/2145#issuecomment-7591682337), baseline `64012e770`. Vertical work on the cognition family is paused there after about ten angles that did not discriminate. The next lanes are ranked in that comment. **Lane 1 (X1, an abstract value principle as sole foundation) was selected by the owner on 2026-12-11 and is in progress** with its first comparison merged in [#2450](https://github.com/moritzbrantner/formal-logos/pull/2450) on `research/x1-stopping` and further work on `research/foundation-comparison` (see below). Lanes 2–5 wait for the owner; do not start one unasked: (2) bare possibility without value ranking, (3) the Plotinian root as object of desire, (4) a will-recognition bridge, (5) purity consolidation.

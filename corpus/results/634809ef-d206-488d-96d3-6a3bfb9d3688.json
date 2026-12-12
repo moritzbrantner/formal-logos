@@ -1,0 +1,11 @@
+{
+  "id": "634809ef-d206-488d-96d3-6a3bfb9d3688",
+  "label": "GOD_4 exists from the actual root and dependence of actual components",
+  "argument_id": "5cfae543-2b48-4e22-b0e4-9bed38017a23",
+  "challenge_module": "TruthCore.Results.Causality.ComponentDependence.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ComponentDependence.Solution",
+  "theorem": "TruthCore.Results.Causality.ComponentDependence.godExists",
+  "comparator_config": "results/634809ef-d206-488d-96d3-6a3bfb9d3688/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/component-dependence.md."
+}
