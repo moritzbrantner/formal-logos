@@ -8,6 +8,14 @@ Analyst formulation for #143, 2026-12-12. Attribution deferred.
 
 ## Three premise decisions
 
+[Interactive map of the three premise tests and their conclusions](../visuals/investigator-assent.html) ·
+[Map screenshot](../visuals/investigator-assent.png) ·
+[Side-by-side comparison](../visuals/premise-comparison.png)
+
+Open the HTML file locally to change the evidence and inspect each proof.
+The map shows the mediated route at `8d9f2a503`. Its example probabilities
+illustrate decision rules under stated assumptions.
+
 The
 [worked proof](../../TruthCore/Results/Logic/InvestigatorAssent/Applications.lean)
 uses the same existence facts and individuals at each step of the argument.
