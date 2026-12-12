@@ -24,6 +24,10 @@ open TruthCore.Causality.RootJudgment.Test
 open TruthCore.Results.Causality.RootSupplyInterface
   (wholeRosterIsInhabitedRootNotAbsent wholeRosterOfActualRootExists)
 
+theorem specialize (B : Type) (em : ExcludedMiddle) : StableIdentity B := by
+  intro x y nn
+  exact (em (x = y)).resolve_right nn
+
 /-- A finite disjunction of settled instances is settled. List membership
 is used via its constructors, with no global decision principle. -/
 private theorem search {B : Type} (l : List B) (p : B → Prop)
