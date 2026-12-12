@@ -57,4 +57,33 @@ theorem required (live : Set Bool) (hne : live.Nonempty) :
   exact ⟨⟨fun h b hb => (same b).1.mp (h b hb), fun h b hb => (same b).1.mpr (h b hb)⟩,
     ⟨fun h b hb => (same b).2.mp (h b hb), fun h b hb => (same b).2.mpr (h b hb)⟩⟩
 
+open TruthCore.Causality.AcquiredHistoryTransfer (CoveredAncestry)
+open TruthCore.Causality.ExerciseContribution (Step)
+open TruthCore.Causality.LearningPractice.Event
+
+/-- Restrict attention to the coach's later improvement. One productive
+branch comes from the source and another starts in the dependent coach. -/
+theorem oneBranch :
+    let sel := fun (a : TransferRole) (v : Event) => a = source ∧ v = improvement
+    CoveredAncestry (run false) sel ∧ ¬ IndependentStarts (run false) sel (frame false) := by
+  have edge {u v : Event} (ne : v ≠ drive) (h : contributes false u v) : Step (run false) u v :=
+    ⟨rfl,rfl,v,⟨ne,ne⟩,rfl,h⟩
+  have a : Step (run false) coach practice := edge (by decide) rfl
+  have b : Step (run false) practice mastery := edge (by decide) rfl
+  have c : Step (run false) mastery improvement := edge (by decide) (.inl rfl)
+  have first : FirstInput (run false) improvement coach := by
+    refine ⟨((Relation.ReflTransGen.single a).tail b).tail c, ?_⟩
+    rintro z ⟨_,_,g,_,eq,h⟩
+    change g = coach at eq
+    subst g
+    exact Bool.noConfusion (show false = true from h.2)
+  obtain ⟨_,_,_,sit,_⟩ := comparison.2.2.2 false
+  have all := (sit source improvement ⟨rfl,.inr (.inl rfl)⟩).1
+  constructor
+  · rintro a v ⟨rfl,rfl⟩
+    exact ⟨drive,rfl,.single (edge (by decide) (.inr rfl))⟩
+  · intro h
+    exact h source improvement ⟨rfl,rfl⟩ coach first
+      ⟨source,by decide,all supporter (by decide) trivial⟩
+
 end TruthCore.Results.Causality.LearningPractice.Applications

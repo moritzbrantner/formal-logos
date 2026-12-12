@@ -264,6 +264,7 @@ public import TruthCore.Results.Causality.InteractiveErrorLocus.Solution
 public import TruthCore.Results.Causality.InterventionTransitivity.Solution
 public import TruthCore.Results.Causality.JointGroups.Solution
 public import TruthCore.Results.Causality.LearningOrigin.Solution
+public import TruthCore.Results.Causality.LearningPractice.Applications
 public import TruthCore.Results.Causality.LearningPractice.Solution
 public import TruthCore.Results.Causality.LifeBoundaryPotency.Solution
 public import TruthCore.Results.Causality.LiftingStrength.Solution
