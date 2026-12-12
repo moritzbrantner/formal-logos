@@ -150,7 +150,10 @@ Analyst comparison for #143, 2026-12-12. Attribution deferred.
 [worked application](../../TruthCore/Results/Causality/EpisodeGround/Applications.lean)
 checks all thirteen premises of `fc46b7f9` together with the representation
 of a thought by an existing episode, then applies the original argument.
-It includes every supply of being here among the grounds. The source,
+Here every supply of being counts as grounding. In the same file,
+`localBearing` restricts the episode's grounds to the subject. It
+checks that the other twelve inputs still hold together with
+`66697f2b` and that the original direct correspondence fails. The source,
 subject, stimulus and episode all exist here. Only the source exists at
 the other accessible world. The episode counts as a component of the
 subject taken with its activity. These are stipulated assignments. The
@@ -211,10 +214,11 @@ sustains it. Requiring a ground for the episode accommodates that
 division of work without requiring the initiator to be its bearer or
 an ancestor in that order. This consideration reaches the example.
 Extending it to all effects of esse requires that the grounding relation
-capture some concrete basis for each. A restricted inventory of bearers
-can miss a dependence on an external agent even when the recipient
-exists necessarily. Modal persistence alone says nothing about who
-supplies that persistence. I leave the universal application open.
+capture some concrete basis for each. The path and direct rules each give this much wherever
+they have support. But a necessary root has no such ground by
+definition. The example of a locally sustained episode gives no reason
+to exclude an external cause at just that point. The tied case shows
+why persistence alone cannot settle it. I leave the universal application open.
 
 ### Does causing the episode's existence settle who causes the act?
 
@@ -245,8 +249,9 @@ content of the response variable with the stimulus. That matters if
 the second question asks what determines that response. It gives no
 counterexample to shared production of one fixed effect. Conversely,
 coincidence on one event index cannot settle which question CAUSE_2
-answers. I grant the inference on the first reading and withhold the
-general extension, especially to standing features.
+answers. Granting the first reading already grants the credit
+rule in that case. Its conditional defense adds no independent support
+for general credit, especially for standing features.
 
 ### What changes the investigator's answer?
 
@@ -266,6 +271,12 @@ causes at esse stay fixed.
 | Does transfer hold for universal causes? | Assent required | All answers permitted |
 | Must every predicate satisfying the naming rule have a bearer? | Assent required | All answers permitted |
 
+The first assent to root protection follows in the worked application
+`selection`. The same proof checks that among these cases **crediting
+the source selects exactly the cases where transfer holds**. Thus the
+first column assumes the transfer verdict. Its consequence for the
+naming rule adds no independent reason to prefer that column.
+
 Blank cells are outside the reported decision theorem. All answers
 means assent, denial and suspension each survive. In particular,
 with the source alone credited transfer holds despite failure of
@@ -276,10 +287,11 @@ by construction. This test concerns sufficiency of the rule. It cannot
 establish rational assent to God's existence. The tied maxima lie
 outside both sets. No decision test here justifies excluding them.
 
-**Next test.** Apply [maximum causation](maximum-causation.md)
-(`58f4f6e0`) to the stimulus-only case. Check whether exclusion at
-the maximum, composition, connectivity and common ancestry of
-co-suppliers all survive. If they do, this route can establish universal
-scope at esse while leaving exercise credit undecided. Then seek a
-reason to identify the two causal targets independently of transfer.
-Do not rerun the population test or infer credit from a shared index.
+**Next test.** What individuates the causal target? Test a proposed
+criterion for sameness of effect against a change in what determines
+the response with sustaining conditions fixed. Require a reason why
+the criterion applies to both descriptions without assuming credit or
+transfer. The episode index alone cannot do this. Returning to
+[maximum causation](maximum-causation.md) to prove `da09703b` would
+settle nothing between these cases. Even the stimulus-only assignment
+already grants it through the genus rule.

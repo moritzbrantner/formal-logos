@@ -331,9 +331,11 @@ The [episode comparison](notes/direct-root-supply.md#grounding-an-episode-and-ca
 now gives a joint instance of all thirteen inputs and an existing
 episode. A weaker correspondence also suffices for the same conclusion
 (`867097e2`). The [decision](notes/direct-root-supply.md#what-changes-the-investigators-answer)
-turns on credit for the exercise. Next test the four inputs of
-`58f4f6e0` on the stimulus-only assignment before seeking further
-support for transfer. This is local conditional work.
+turns on credit for the exercise. In this example, requiring source
+credit selects exactly the transfer cases. Next seek an independent
+criterion for the identity of the causal target under the two
+descriptions. Both sides already grant universal scope at esse.
+This is local conditional work.
 Do not count the occurrence route again as an independent discovery.
 The particular brute foundation study stays paused. The programs
 and lane choices below remain in force.
