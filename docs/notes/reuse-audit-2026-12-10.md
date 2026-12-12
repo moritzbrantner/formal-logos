@@ -578,3 +578,117 @@ assessment for a consequential reviewed decision, then retrieve the
 proposition as a fresh worker would. If that worker could still
 reasonably repeat the completed test, repair the handoff before
 dispatching another round.
+
+## 12. Would a fresh worker choose better work?
+
+**The improved summary was insufficient.** Both workers who received
+the updated assessments noticed the recent findings. Both proposed
+work that would have repeated an existing test, and each promised a
+consequence its proposed evidence could not deliver. I would have
+rejected both assignments. The earlier conclusion that reuse works at
+planning time (§1) needs qualification. Those planners had the program
+notes and could search. Here we tested the much smaller information
+set a person sees when starting from one proposition.
+
+### Planning trial on 2026-12-12
+
+I fixed the parent use, target and success conditions before requesting
+proposals. For population the investigation had to test a downstream
+condition on the chosen domain or give a new reason to admit or exclude
+an inventory. For F6 it had to bear on an actual warranted acceptance,
+the need for a surviving basis or why that basis counts as a reason.
+For either, the proposed evidence had to discriminate and the claimed
+change had to follow in the parent.
+
+Each entry below is a separate Claude Opus 5.5 high effort call with
+tools disabled. For each column I supplied the same Lean parent excerpt
+and asked for one next investigation, evidence needed and the effect of
+each outcome on that parent. I changed the default `truth synthesis`
+output from `332e4f659` to `a9fcb1d7c` using the same binary. Only the
+two attempt records described in §11 changed in the corpus. The proof
+library stayed fixed. The last row adds the definitions, proofs and
+controls in `EpistemicReasonBearer`, plus `Doubt` for population or the
+definitions of reasons and nihilism for F6. These last two planners saw
+no earlier proposals. I asked them to test the promised consequence
+against the controls before proposing further work.
+
+| Information supplied | Something concrete exists here, `56f68b40` in `fc46b7f9` | Someone has a reason for belief, `f56b2ee7` from `2c352e1f` |
+| --- | --- | --- |
+| Earlier summary | Check the concrete predicate, then reduce population to bearer presence alone. The predicate matters. The reason witness was lost. | Asked why accuracy makes surviving support count as a reason. Worth asking, though its preliminary model was already available. |
+| Updated summary | Use performance versus replay to distinguish inventories. The summary itself says both readings can distinguish these. Claimed success across eight arguments. | Proposed dropping the need for a basis while using a different argument that assumes a basis. |
+| Updated summary, controls and instruction | Listed the reason witness in the analysis and then omitted it again in the proposed conclusion. | Correctly distinguished replacement from deletion. Proposed testing whether a nihilist can keep the support facts, after citing the very case that already does so. |
+
+A separate reader given the first four proposals without condition
+labels preferred the earlier proposal in both pairs. I disagree with
+one inference in that review. Losing the reason argument would affect
+that route to population. It would leave the independent question of
+representing an actual episode in place. Two further readers separately
+audited the first pair for each target with the Lean controls. Both
+produced working counterexamples, reproduced below. Their further
+recommendations still required checking.
+
+This was a test of proposed assignments, with one response per cell.
+The first two rows supplied excerpts, including incomplete proof
+bodies. The last row changed evidence and instructions together. There
+was no comparison of completed research campaigns or estimate of a
+general success rate. The nine calls took 13–44 seconds each and
+reported about USD 1.12 in total.
+
+### What decides whether to dispatch
+
+Run the [three Lean exercises](../../Scratch/ResearchReview/CheckProposals.lean)
+with `lake env lean Scratch/ResearchReview/CheckProposals.lean`. These
+apply existing proofs. They add no premise or argument to the graph.
+
+1. **Check the proposed deletion.** The third case of
+   [warrantControls](../../TruthCore/Logic/EpistemicReasonBearer.lean)
+   admits a warranted acceptance. No basis supports anything. The rule
+   that every surviving basis gives a reason therefore holds even if
+   there are no reasons. This refutes the proposed reduction to
+   `6280fbf0` and `6b4e3331`. The control stipulates warrant. It gives
+   no account of a reliable process that would explain it.
+2. **Check the required witness.** In
+   [Doubt.comparison](../../TruthCore/Results/Explanation/InquiryPresence/Doubt.lean)
+   the empty inventory satisfies classification and presence of every
+   reason holder. It has no reason holder and nothing concrete. Even
+   after specializing concreteness to `HasEsseInRe`, the bearer argument
+   needs F6. A separate standing for F6 in the corpus does not remove
+   that dependency. The episode-only case also lacks belief reasons
+   and has population, so lack of reasons cannot explain emptiness.
+3. **Check a valid replacement too.** The silent case retains a
+   surviving basis with no accepted warranted belief. Apply
+   [survivingBasisWitnessesReason](../../TruthCore/Logic/RetorsionApplications.lean)
+   and then [populationFromReasons](../../TruthCore/Results/Logic/EpistemicReasonBearer/Solution.lean).
+   The example checks the three remaining conditions jointly in the
+   subject-only inventory and shows what they yield for any of the
+   example inventories when supplied. A surviving basis replaces
+   warranted acceptance plus the rule that yields support from it.
+   We still need attribution of a reason, presence here and classification.
+   Interpreting a reason as undefeated support supplies an example
+   by construction. It cannot persuade someone who denies that reading.
+
+**Check the destination separately.** Even the reviewer who produced
+the correct empty case assigned `ada25623` to eight other arguments.
+Read the immediate premise IDs of every argument concluding
+`56f68b40`. Only [e29f44e9](../../corpus/arguments/e29f44e9-b32c-4816-8f47-ebe1a39ef6b2.json)
+uses that reason-holder premise. Eight use `c821487b`, about bearers
+of occurring thoughts. A thought need not be a reason to believe a
+particular content. Transferring a solution between the two requires
+evidence connecting their witnesses. The distinction matters even
+if both arguments reach the same proposition.
+
+For the next assignment, have the coordinator try the promised
+improvement in the parent **before commissioning the investigation**.
+Give the worker the nearest proof and the case where a similar
+inference fails. Ask what remains open even on success. If the proposed
+test already has an answer, use it immediately. If success requires a
+new assumption, state it and identify the reason to accept it. Check
+the actual proposal again after the worker's analysis. In this sample
+a correct analysis and an incorrect final assignment occurred together.
+
+Here I would keep the question about episodes in §11 and decline
+another performance versus replay comparison. For F6 the formal
+compatibility of support facts with an empty reason relation is already
+witnessed. A further investigation must give grounds for or against
+attributing a reason in the particular case, or test a different
+premise. Neither selection amounts to evidence favoring theism.
