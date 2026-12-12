@@ -1,0 +1,25 @@
+{
+  "id": "b137d243-46c7-48f5-9730-ee301a378bc2",
+  "label": "Test the full nominal description with a composite whole prior to its parts",
+  "argument_id": "9f684eef-f337-4303-881e-2c676b9cadb4",
+  "challenge_module": "TruthCore.Results.Causality.WholeDescription.Challenge",
+  "solution_module": "TruthCore.Results.Causality.WholeDescription.Solution",
+  "theorem": "TruthCore.Results.Causality.WholeDescription.tests",
+  "comparator_config": "results/b137d243-46c7-48f5-9730-ee301a378bc2/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/whole-description.md.",
+  "research_comparisons": [
+    {
+      "target_statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+      "rival_statement_id": "fdc6236c-74f1-407f-953c-98556b6fcae9",
+      "sense_definition_id": "18945900-2de0-5040-bdab-26268f257684",
+      "outcome": "model-witnessed",
+      "conditions": "All the path argument inputs before naming hold in this interpretation. The test uses classical logic.",
+      "scope": "The same whole and mixed profile throughout, with the grades and components assigned at each selected world.",
+      "coverage": "Every world of Bool × Bool and every candidate of Body.",
+      "exclusivity": "One stipulated component interpretation. No exhaustive division of metaphysical accounts.",
+      "witness": "The whole satisfies GOD_1 at each world and has two distinct actual proper parts. The naming rule holds for precisely the predicates including the whole.",
+      "next_step": "Assess whether actual proper parts require a distinct cause of the esse of their whole."
+    }
+  ]
+}

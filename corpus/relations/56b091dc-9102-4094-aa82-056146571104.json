@@ -1,0 +1,10 @@
+{
+  "id": "56b091dc-9102-4094-aa82-056146571104",
+  "label": "Test the naming premise with a necessary composite whole",
+  "subject_kind": "argument",
+  "subject_id": "9f684eef-f337-4303-881e-2c676b9cadb4",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+  "note": "The nominal description admits the whole, even though the longer description excludes it."
+}

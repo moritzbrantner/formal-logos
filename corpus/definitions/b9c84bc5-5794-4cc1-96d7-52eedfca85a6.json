@@ -1,0 +1,14 @@
+{
+  "id": "b9c84bc5-5794-4cc1-96d7-52eedfca85a6",
+  "label": "Components in the model with changing parts",
+  "term": "Component assignment for the mixed profile",
+  "definition": "At each world of the mixed profile, apply `localBody` to both individuals and use actual proper parthood in the original order at false. Both endpoints must be present. The test treats these parts as components of the whole.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.WholeDescription.Control.component",
+  "definition_ids": [
+    "ddf1f9bf-4459-50c3-a5ac-0a8d68361c0c",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "note": "Analyst test of the composition premise. The identification with components is local to this interpretation. See docs/notes/whole-description.md."
+}
