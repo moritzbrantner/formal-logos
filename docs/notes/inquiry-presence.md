@@ -186,11 +186,16 @@ belief. Require a surviving basis for each warranted acceptance and
 let every surviving supporting basis give its subject a reason to
 believe its content. Then `b3ddb7c4` yields at least one belief reason
 (F6). The reason holder must be present here (`ada25623`) and
-classification must hold (`0436de86`) to use `b50727e1`. Universal
-credentialing alone cannot block this argument. With presentation of
-reasons, a requirement of a prior supporting reason for every credential
-and well-founded priority, the strict package rules out all belief
-reasons and hence warranted belief under the two basis rules
+classification must hold (`0436de86`) to use `b50727e1`. The
+[credential comparison](credential-repair.md) gives a joint model
+of warranted acceptance and both basis rules with universal
+credentialing, presentation
+and well-founded priority (`cb9fe0e9`). With excluded middle, `5945b928`
+locates a credential with reasons but none prior to the certified
+instance. The population step in `withPopulation` needs no credential
+policy. Universal credentialing, presentation and well-founded priority
+together with a prior reason for every credential of an active instance
+rule out all belief reasons and hence warranted belief under the two basis rules
 (`134bb9d9`, `25e0c5b2`). Someone who accepts warrant from a reliable
 process without a basis available to the subject can contest the
 first rule. The omission controls in `warrantControls` leave the
@@ -207,7 +212,8 @@ episode, so the existing representation rule suffices.
 The worked example `Doubt.comparison` applies `f962ea85` to **different
 witnesses**. It holds a performed and realized doubt fixed. The
 candidates are the subject and the episode. Each row specifies its
-entire local inventory. The assignments are stipulated.
+entire local inventory. The assignments are stipulated. Classification holds by construction.
+Reason-holder presence is vacuous in rows two and three.
 
 | Admitted here | A reason to believe some content | Episode represented here | Something concrete here |
 | --- | --- | --- | --- |
@@ -224,11 +230,11 @@ suspend is outside that predicate.
 
 The last row accepts an occurrence while admitting nothing at the
 world where it occurs. One can index occurrences as primitive truths
-without quantifying over the tokens in the inventory. This distinguishes
-successive performances. The model supplies no evidence that the actual
-inventory excludes them. For the question of what exists at all, I see
-no independent reason here to exclude the very episode that distinguishes
-performing from replaying. I would reopen this assessment if the
+without quantifying over the tokens in the inventory. Both readings can distinguish performing from
+replaying. That distinction alone cannot settle which inventory to use.
+For the unrestricted question of what exists, I count actual processes
+among the candidates. I see no independent ground here for excluding
+them. The model supplies no evidence for that exclusion. I would reopen this assessment if the
 performance were in doubt, if an account of the target domain excluded
 both that episode and its subject, or if the relevant instances failed
 classification. A counterexample elsewhere defeats the universal

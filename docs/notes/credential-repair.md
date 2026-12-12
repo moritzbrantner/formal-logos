@@ -37,12 +37,14 @@ assumed.
   applies `e2d8d9a4` and obtains the credential. Only the instance of
   double negation elimination at this existential claim is used.
   The proof does not establish that the general principle is needed.
+  The credential's reason may be the very instance it certifies.
+  Nothing here establishes independence.
 * `withPopulation` applies `b50727e1` to the same reason relation.
   The subject's presence (`ada25623`) and classification (`0436de86`)
   give concrete population with the three warrant premises alone.
   Neither excluded middle nor credentialing does the work of providing
   that witness.
-* `cb9fe0e9` tests survival. The flat example in `1583ce3d` grants
+* `cb9fe0e9` tests whether the omission model survives both basis rules. The flat example in `1583ce3d` grants
   warrant to a belief about rain without giving it any reason. It
   cannot meet both support requirements. Its original omission test
   stands. A replacement with empty priority satisfies all six epistemic
@@ -74,9 +76,7 @@ The second mostly recombined the known occurrence route. We retained
 its question about changing witnesses in the worked comparison.
 Neither establishes the other inputs to the parent argument.
 
-The implementation worker replaced a frozen existential target
-(`16cd96dc8`) with its double negation (`565e040bf`). Those drafts
-remain outside this delivery. We declined the substitution and froze
-a separate challenge at `4278a5ba8` specifying both claims and the
-logical assumption for the stronger one. The diagnostic targets the
-warrant argument `2c352e1f`. It confers no additional warrant on F6.
+The [challenge](../../TruthCore/Results/Logic/CredentialPriority/Challenge.lean)
+distinguishes irrefutability from existence. Both forms have their own
+proof. The diagnostic targets the warrant argument `2c352e1f`.
+It confers no additional warrant on F6.

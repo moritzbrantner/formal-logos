@@ -4,7 +4,7 @@
   "input_statement_ids": [],
   "output_statement_id": "647c4c0d-dbc7-4e79-8ff5-b17355190bdc",
   "rule": "Check a warranted belief without a reason in the first profile and exhibit the second profile",
-  "meaning": "The first profile fails for any basis data since one warranted belief has no support in the given attribution. The second has a single consideration and grants every content warrant. The certifying content itself certifies the support for belief in it. This supplies a formal example only.",
+  "meaning": "The first profile fails for any basis data since one warranted belief has no attributed consideration for believing it. The second has a single consideration and grants every content warrant. The certifying content itself certifies the attributed consideration for believing it. This supplies a formal example only.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

@@ -14,7 +14,7 @@
   "date": "2026-12-12",
   "kind": "derivation",
   "outcome": "succeeded",
-  "summary": "The two support requirements together with presentation ensure that a believed and warranted certifying content has an attributed reason. With some warranted acceptance, certification of every active instance and well-founded priority, the denial of a certifying content with reasons but none prior to the instance leads to contradiction by induction. With excluded middle we obtain the witness. The earlier omission model cannot meet both support requirements. A model with empty priority and a certifying content that certifies its own reason meets them. The revised draft with only double negation was rejected as a replacement for the first target. The separate challenge for both forms and the return to concrete existence are in docs/notes/credential-repair.md.",
+  "summary": "The two support requirements together with presentation ensure that a believed and warranted certifying content has an attributed reason. With some warranted acceptance, certification of every active instance and well-founded priority, the denial of a certifying content with reasons but none prior to the instance leads to contradiction by induction. With excluded middle we obtain the witness. The earlier omission model cannot meet both support requirements. A model with empty priority and a certifying content that certifies its own reason meets them. The worker changed the first target at 16cd96dc8 to double negation at 565e040bf. We rejected that change and fixed the separate challenge for both claims at 4278a5ba8. The separate challenge for both forms and the return to concrete existence are in docs/notes/credential-repair.md.",
   "evidence": [
     "5945b928-03a6-46fd-97e7-19a3a273e614",
     "cb9fe0e9-6220-4058-9d4c-ed72ebcda28c"
@@ -38,6 +38,13 @@
       "role": "repair",
       "provider": "codex",
       "model": "gpt-6",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "review",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
       "date": "2026-12-12"
     }
   ],
