@@ -3553,3 +3553,80 @@ Distinguishing an initiator's contribution from a relay's can require tracking w
 Hold delivery and execution fixed and ask whether understanding who directs the operation requires tracking who sets its end. Check separately whether any distinction this requires identifies the bearer in the subject's own thought. A rule distinguishing roles alone leaves the substitution problem intact.
 
 I reused the supplied binding and Comparator/NanoDa evidence for 5ded0875 and 2e5be333 and the corpus and regeneration checks for the repair. The two applications are Lean lemmas outside those registered results. This review adds no certification or source attribution.
+
+---
+pr: pending
+title: Can different actual roots take turns?
+kind: full
+reviewed: 910a9e085ac976034b3491b260ecc5a8a2311fa4 against ec75c06620cbabedee75cbc7d76f2c44278f8a5f
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT
+repairs: No findings requiring repair.
+records: 2a4ba830, 6703ec21, ca0e2b9c, d4514a78, f1003882, 8e1b0966, 5722df5d, 84199f30, faeb48dd, 2f437c63, 6364165f, 6e34158f, 79948d73, f5d3618b, e8d71a53, f7363229, 18e7495b, 82f2ced3, 8bb2e3f6, adca4b2c, bbb1099d, 3762c19d, 7f8e5816, 875f183b, e6d2a383
+---
+
+# Independent semantic challenge of 910a9e085
+
+**ACCEPT the conditional findings. No P1 or P2 findings.** I reviewed the changes from `ec75c06620cbabedee75cbc7d76f2c44278f8a5f` to `910a9e085ac976034b3491b260ecc5a8a2311fa4`, including the proposed handoff, `root-panel.md`, attempt 8e1b0966 and `specs/root-panel.toml`. No repairs required.
+
+## Scope of the claim
+
+Keep the quantifiers in this order in the handoff. **At each accessible world infinitely many of the actual roots exist. For each finite list of actual roots some accessible world omits every member.** This is the consequence of denying d516423a under all four background assumptions. The infinite sets can vary. In 7f8e5816 I read “no finite list” with the stated restriction to actual roots. The proof leaves open whether a dependent exists everywhere. Absence of an empty population of actual roots says nothing about a topology on the space of histories.
+
+The rigid roster e1ff44df, frame f8948e28 and world-relative existence f1457903 fix the identity test. Concreteness is a fixed parameter. An actual root 52352824 lacks a ground a1b2e330 among the present concrete individuals at the base. Presence 5722df5d tests the same individual's existence elsewhere. NECESSARY_2 (38b92bb6) fixes this individual across successors. Neither continued root status nor existence through its own nature follows. Any identification of the chosen relation with causation, or of a necessary actual root with a common giver, remains open.
+
+## Arguments and reuse
+
+* ca0e2b9c / f5d3618b / 82f2ced3, `subtract`. With 2b20b5af the base is eligible for 09e9333a. Combine it with a witness of absence. Inclusion in the base gives `NoNewcomer` and inclusion in the witness preserves absence, giving 022a9a8e at that base. No finite bound, exact intersection or nonempty amalgam enters. Prior ff98100c now gives c456e691. The converse bee6a6e8 uses compactness of the sets of absence and openness of arrivals. These earlier results are downstream applications or comparisons. The new proof does not invoke them. Prior 68b83e12 also needs excluded middle, uniqueness, supply and reflection.
+* f1003882 / 79948d73 / 8bb2e3f6, `necessary`. The finite list 3762c19d (faeb48dd) ranges over actual roots and initially hits only successors with no newcomer. Combining each successor with the base lifts this to all successors. `project` uses each root's concreteness to preserve both inclusions. The universal frame of #561 ranges over the subtype of successors of this base. No pair of successors needs to be mutually accessible. The proof calls `hitting_deRe` to obtain d516423a.
+* 2a4ba830 / 2f437c63 / adca4b2c, `panel`. Supply a2f4b6f0 gives a local root on the smaller population. Reflection bba0b10d makes it an actual root. Inclusion puts it in the original successor. This gives the occupancy premise of `oneFinite_hitting`. The bound 875f183b (84199f30) concerns actual roots present at one successor, which can contain newcomers and infinitely many dependents. The resulting list suffices on the restricted successors.
+* 6703ec21 / 6e34158f / bbb1099d, `comparison`. The converse uses the singleton of the necessary actual root and needs no supply or reflection. The second conjunct adds both and applies `survivor` to the same projection. It also forces infinitely many accessible worlds. The hypotheses are inside 7f8e5816. Relation e8d71a53 correctly treats this as a test of d516423a.
+
+These are applications of #561 (b5ca40ab, definition 6f1b9a55). Its imported Solution supplies all three lemmas. The work here is transferring the restricted coverage and occupancy assumptions and indexing the old laws by actual roots at successors. The finite recipient sets in `FiniteGiverPanels.universalGiver` (83352ac5) test a giver's reach to recipients. They supply no such transfer.
+
+## Witnesses and warrant
+
+d4514a78 / 6364165f / 18e7495b, `tests`, establishes e6d2a383 with f7363229 testing d516423a. The selected ground relation is empty in three cases and the cause field in all four. The tail construction uses `tail_control` (a243e1b6). At world n the tail starts at n. The larger of two indices gives their intersection and passing any finite list gives joint omission. Each tail still has a member. This realizes the rival under the whole background. Adding the one-world bound defeats it. Admitting the empty tail as a successor instead defeats supply.
+
+In `pair false`, the earlier `RootReplacement.omissions` uses 4174d592. Each singleton can occur, so subtraction and the list survive. Amalgamation would require an empty population, which violates supply. In `remote` the only successor introduces a newcomer. The empty list passes vacuously. Restoring base reflexivity while keeping both disjoint singletons would again require an empty amalgam. In `family` left zero grounds all right-hand individuals at both worlds. The other left roots disappear at the second, so the bound is compatible with actual plurality and infinite concrete populations.
+
+Removing extras while keeping a sufficient basis gives a reason for joint omission in those cases. A required role with interchangeable occupants explains separate omissions equally well. Joint omission would remove every occupant, so the same reason cannot extend to them without further evidence. A task count alone supplies neither a finite bound on its bearers nor a world omitting all other actual roots. I agree with withholding additional weight from the equivalent list condition and with keeping the tail rival live. Reopen on independent reasons to admit a realization with only finitely many actual roots, to admit the empty limit, or to exclude replacements. The structural controls assign occupancy and grounding. They provide no independent support for the modal policies.
+
+I compared the Challenge, Solution, spec, records and Comparator configurations and read the supplied build and axiom output and the successful Comparator and NanoDa logs for all five results. The subtraction proof uses no axioms. The other four use the listed classical allowances. This semantic review adds no independent kernel run, attribution or premise establishment.
+
+---
+pr: pending
+title: Which instructions identify a giver of esse
+kind: full
+reviewed: 89f21d0105369b030f2be235ef59a63268df91fe against ec75c06620cbabedee75cbc7d76f2c44278f8a5f, including attempt wording at 354a0eea558c0468fa97bcb3aa01d1bf182de3b4
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT
+repairs: No findings requiring repair. Checked the author's clarification of 256825a6 at 354a0eea5.
+records: 132fbd1b, 6ed28284, 99f9ac5a, 256825a6, 208d25d0, 22a13481, 6bd37cb6, b9a7a730, c427bc51, fa0a9d82, 09a42242, c63aed90, eeb96286, 862c7bbf, 0e160dca, a7cba7fd, e9467abd, 298dc2a1, 90e29bce, c2019cb2, f898dfac
+---
+
+# Independent semantic challenge of 89f21d010 and 354a0eea5
+
+**ACCEPT. No P1 or P2 findings.** I accept the conditional synthesis, `end-setting.md`, the spec and records. In 256825a6 the revised blocker correctly requires a cognitive basis and confines uniqueness to the same recipient in act at esse with ESSE_BY_PARTICIPATION_1. In the comparison the setter changes between source and supporter. The efficient total giver remains source throughout.
+
+## What the two tests do
+
+For each such recipient, 298dc2a1 requires every efficient total giver (a2c88ad4) to agree with the verdict for every admitted assignment and every candidate executor. It gives no causal explanation of that agreement. In 90e29bce two assignments, possibly identical, distinguish each giver across the whole carrier. This meets the earlier challenge of 821bc92cb. Even someone outside the role must differ if distinct from this giver. By `uniqueBeforeUptake` any other giver would agree twice for the same executor. Thus there is at most one, without any cognitive premise. By comparison `GiverAccess.oneGiver` uses a wise PURE_ACT_1 giver, access and fidelity.
+
+In c2019cb2 one executor suffices for the qualifying giver and recipient. Uptake covers every admitted trial on which all givers match. It includes apprehension with a basis of existence and universal membership. The proof of a7cba7fd uses that rule on the distinguishing pair. Each matching set contains all givers and their intersection admits at most one candidate. This supplies 721c403d. No minimality of two or need for access to all trials follows.
+
+In 0e160dca the actual root gives to a distinct actual concrete participant with wisdom by 8bc0c8d1. Preservation 191395d0 and purity 44e39691 supply wisdom in that root. For the application of `GiverAccess.roots` (5ded0875), the auxiliary basis on recipient and set requires the original basis plus a nonempty giver set included in the restriction. Uptake provides the original basis and direction supplies inclusion. Integration 67e8878d preserves grounded uptake at the intersection and inclusion survives intersection. Reference bbc437f6 still carries the burden of aboutness and correctness. Projection preserves the original acts even if several indices share a content. The resulting 00d02e10 concerns PURE_ACT_1 actual roots at the given world. It supplies no root, first-person presentation or recognition bridge. Argument 01a7d598 still requires 593d7307, 75974d26 and 8ba44d60.
+
+In `outsidePair` the source also has a basis for the false restriction to supporter alone. Its intersection with the true restriction to source alone is empty. Allowing every subset of the supporter singleton handles even this case. All eight premises hold and d3d9cd29 fails. This separates the bundles at the level of primitive predicates. Reading cognitive grounding as grounding the truth of every such apprehension (e1c85e81) rules out that extension. The proof remains usable on that reading.
+
+## Records, models and rival
+
+For e9467abd, `GiverAccess.tests` (2e5be333) supplies the coarse, separate and joint cognitive cases. Coarse trials omit discrimination. Under the two trials and coarse apprehension the supporter policy fails direction, while the source policy fails uptake. In the former the second trial never triggers uptake because the sole giver disagrees. The first still does. Separate observations restore access while integration and NOESIS_2 fail. Joint observation restores both. Even then the grounded descriptions are identical for all subjects by construction. Adding their own two classifications permits exact identification of source. This confers no first-person awareness.
+
+`recordCriterion` applies `CorrectionCriterion.characterization` (0590fe21) to the complete verdict and effect record. An exact classifier for being source exists just when agreement with source on every admitted assignment singles it out. The coarse family leaves source and supporter indistinguishable for every fixed rule taking only executor and verdict as inputs. With the two named trials, `fixedEffects` holds delivery constant per executor across setters and trials. The verdict on the right trial differs, so the complete record can identify source even though the effects cannot. Success and an independent path from setter to delivery lie outside this comparison.
+
+The verdict lacks the evaluative plan of `PracticalSpecification` (785a4e63). The record varies instructions with causal edges fixed, unlike the supplier interventions of 4546bf9c. `SourceIntellectControls.subjectGroundedApprehensionPreserved` supplies some content under a realization rule and leaves the specific trial restrictions open.
+
+A shared upstream instruction can explain agreement and coordination. Delegation can separate adequate production from authority over the end. Correcting a mistaken assignment of authority gives a reason to track whose instruction matters, but still leaves the universal claim about all givers open. The controls support this distinction structurally. They grant cognition and leave the impersonal challenge to transfer untouched. Reopen on grounds for requiring the source to correct that mistake even with delivery fixed.
+
+I inspected the Lean declarations, proofs, Challenge, comparator configurations and linked records and reused the supplied build, axiom, regeneration and frontier evidence. The application lemmas and `recordCriterion` have no separate comparator entries. This review adds no certification or attribution.
