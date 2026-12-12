@@ -2,7 +2,7 @@
   "id": "34e1c2d3-2e71-4ad3-8e21-72b84d44ecfd",
   "label": "Compatibility of grade and cause constraints",
   "term": "compatible comparison at esse",
-  "definition": "For the given acts, causes and esse respect there is a comparison under which every strict superiority in esse has a distinguishing act and no maximum has a distinct cause of its esse. No order laws are assumed.",
+  "definition": "For the given acts, causes and esse respect there is a comparison under which each higher grade in esse requires a distinguishing act and no maximum has a distinct cause of its esse. No order laws are assumed.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.SourceGrades.Compatible",
   "definition_ids": [

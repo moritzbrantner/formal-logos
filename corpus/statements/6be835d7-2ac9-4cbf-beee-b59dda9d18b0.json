@@ -1,7 +1,7 @@
 {
   "id": "6be835d7-2ac9-4cbf-beee-b59dda9d18b0",
   "label": "When can differences in act justify the ranking of a universal source?",
-  "paraphrase": "Analyst test. Fix a bearer with every represented actuality, uncaused by others and causing the esse of each other bearer. A comparison meeting the excess and exclusion constraints exists exactly when this bearer alone has every represented actuality.",
+  "paraphrase": "Analyst test. Fix a bearer with every represented actuality, uncaused by others and causing the esse of each other bearer. A comparison meeting both the distinguishing act and causal exclusion conditions is possible exactly when this bearer alone has every represented actuality.",
   "lean_declaration": "TruthCore.Causality.SourceGrades.Criterion",
   "definition_ids": [
     "34e1c2d3-2e71-4ad3-8e21-72b84d44ecfd",

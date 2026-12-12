@@ -14,7 +14,7 @@
   ],
   "output_statement_id": "e4e6b0cd-f61a-5605-a302-573c67cf063a",
   "rule": "Trace every actuality to the ungrounded bearer",
-  "meaning": "A concrete root has no incoming edge from another bearer of esse. Joining and composition give confluence. Connectivity then gives paths from that root to all bearers. Composition and preexistence give it every represented actuality. Strict excess over it would require an actuality that it lacks.",
+  "meaning": "An actual root has no incoming edge from another bearer of esse. Joining and composition give confluence. Connectivity then gives paths from that root to all bearers. Composition and preexistence give it every represented actuality. To be higher than this bearer would require an actuality that it lacks.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

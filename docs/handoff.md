@@ -27,13 +27,14 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-Test whether anything distinguishes two candidates whose essence and
-esse coincide in separate worlds. Can an account of individuation
-exclude [disjoint copies](notes/root-coexistence.md) without assuming
-that the root is necessary? On the causal side, distinguish applying
-another supplier's power to an effect from causing that supplier's own
-esse. For X1 compare evidence of guidance by a reason with merely
-tracking the preferred outcome. Keep #2145 lanes 2–5 deferred.
+Compare what powers belong to the source with what it can produce in
+a recipient. Hold the recipient and enabling conditions fixed. Would
+a difference in the source's power always require a limit in the
+source? Does distinctness of two complete natures require any such
+difference? Also test whether grades within a single capacity can be
+represented by distinct acts that transfer to a cause of esse. For
+X1 distinguish assessing a recipient's good from following a supplied
+priority. Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -283,3 +284,48 @@ on the report. Full
   supply in this example does not guarantee success across worlds.
   The common bearer is already present in both populations. A person
   and a process responsive to the code can meet the same test.
+
+## Common ground, grades and personal agency
+
+[SourceGrades](notes/source-grades.md) gives a route to one actual
+ground before any ranking. Given a root, the act and grounding
+bridges, composition, connectivity and joining, it grounds every
+other actual concrete individual (`b2110fd9`). I would keep this
+inference distinct from both the modal and the attribute arguments.
+The [new application](../TruthCore/Results/Causality/SourceGrades/Applications.lean)
+takes the retention route above to necessary existence. Its modal
+conditions still carry the force of that claim under common coverage.
+
+Preexistence and actuality through being give the source every
+represented actuality. As a bearer of esse it is maximal if any
+strict advantage in being requires a distinguishing actuality
+(`a8d9f354`). With no distinct cause of the source and universal
+supply, some comparison can meet that rule and exclusion of distinct
+causes of maxima exactly when only the source has all the actualities
+(`89d07e6a`). The earlier four-role example fails this test. The new
+model checks the full argument including the cognitive and naming
+premises, using the positive table in `4f787b12`. I give the grade
+argument weight for differences in range. An intensity difference
+need not appear in a list of capacities.
+
+- [Individuation](notes/root-individuation.md) supplies two alternatives
+  to a meeting world. One requires matched constitutive features that
+  separate natures. The other requires a common nature for individuals
+  without the represented limits. Both need an injective basis of
+  identity coinciding with nature at roots. Copies of one complete
+  nature description can still differ primitively in these models.
+- [Lending](notes/given-power.md) leaves a serious plural rival.
+  A supplier's loan can be necessary for a second supplier's power to
+  contribute even while the first does not cause the second's esse.
+  Under stability of power, the proposed withdrawal rule is equivalent
+  to the disputed premise about causes of the holder's esse.
+- [Revising a recommendation](notes/signal-reason.md) distinguishes
+  programs that track a single bit from programs that must retain
+  enough information to distinguish every pair of settings. An
+  impersonal program can pass either test. Neither test establishes
+  that the source itself assesses the recipient's good.
+
+These are conditional findings. I find no overall priority for a
+personal source over the surviving alternatives on these tests alone.
+The [independent reviews](notes/foundation-comparison-review.md)
+include the exact revisions and objections.
