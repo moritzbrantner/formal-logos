@@ -1,0 +1,10 @@
+{
+  "id": "34080dde-2fc7-466b-a524-012a403c17d4",
+  "label": "Test the first component against the remaining existence route",
+  "subject_kind": "argument",
+  "subject_id": "d5e3d3f9-c352-48ef-9c72-df3cea4bed75",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "09c6d5f0-d412-5038-85f9-75fffb935727",
+  "note": "Test the first component against the remaining existence route."
+}

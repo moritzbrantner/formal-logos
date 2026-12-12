@@ -1,0 +1,35 @@
+{
+  "id": "5cf40395-fe06-4c57-983a-03a354632ec5",
+  "label": "Dependence of actual components from potency or participation",
+  "premise_statement_ids": [
+    "86f10ec3-3068-5066-8ba1-3c85baeb1a22",
+    "732302a1-f7bf-594d-9a8a-cb4bd00687a7",
+    "3d99779b-b44a-4daa-a873-8ccdd3c034ae",
+    "ca07cae9-6102-564e-a7fd-efb013744b3d"
+  ],
+  "conclusion_statement_id": "cb140912-a6dc-4e7a-a21c-be1d5a6e5804",
+  "inference_ids": [
+    "7c62abaa-8ad8-4b93-bc8e-d9d27bcac15b"
+  ],
+  "meaning": "An actual component in potency is composite under the mixed act and potency premise, so has a distinct cause. A component with esse by participation already has such a cause under the participation premise.",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "bd53bfc6-708a-50ce-9307-1d6662f4ce2f",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
+    "14d30c53-51c2-502d-b009-247dac0421e0",
+    "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "d634b5ce-4e32-4e9e-8add-464fd0d07fea"
+  ],
+  "disambiguation_ids": [
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "508617ab-cf24-5f3b-a387-64b3991359ec",
+    "54f33165-05df-5205-807a-04154b5fd6ad",
+    "c3c01e92-520e-5358-a58f-0cc7e9c9e6fa"
+  ]
+}

@@ -10,18 +10,22 @@ If the date above is more than a few days behind `git log`, treat every item as 
 
 The existence of God and the explicit bridges to divine attributes ([AGENTS.md, Current research focus](../AGENTS.md#current-research-focus)). Lane B (history, New Testament) is paused.
 
-### Next investigation under the revised method
+### Can a first source enter the composition of a whole?
 
-The owner selected a trial of the [parent argument comparison](systematic-corpus-loop.md#from-a-disputed-premise-to-a-conclusion)
-on 2026-12-12. Keep the particular brute foundation study paused.
-Start from one live parent argument within the selected scope.
-Draft the best answer available from its existing records. Identify
-the strongest rival and the first missing joint test before opening
-another subproblem. Reuse earlier proofs, models and failed attempts.
-After the test, [return to the parent](systematic-corpus-loop.md#when-the-parent-question-has-been-answered)
-and challenge the rival's best repair. At that checkpoint say what
-the method changed in the decision, what it missed and which work
-remains unfinished. The program and lane choices below remain in force.
+The [parent comparison](notes/component-dependence.md) on
+`research/part-and-principle` (formal revision `9f36af0a4`) returned
+to `3367bf93`. The dependence route reaches GOD_4 conditionally.
+Its key premise amounts to the desired exclusion under the source
+assumptions. In the two-atom fusion model the first-component rival and priority
+of all proper parts hold with every other input of `3367bf93`
+(`repair`, result `df97b5c9`). The cause of the sum is numerically
+distinct from it and a part of it. Retrieve this use with
+`truth synthesis cb140912-a6dc-4e7a-a21c-be1d5a6e5804` and
+`truth context 3367bf93-3e4c-43c0-b31b-06375e7c4685`.
+The [next test](notes/component-dependence.md#investigators-decision)
+is whether real quantitative unity requires a capacity or received
+being in each part. Keep the particular brute foundation study paused.
+The program and lane choices below remain in force.
 
 ## Research programs
 

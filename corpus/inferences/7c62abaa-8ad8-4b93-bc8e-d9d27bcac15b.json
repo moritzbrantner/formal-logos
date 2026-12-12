@@ -1,0 +1,15 @@
+{
+  "id": "7c62abaa-8ad8-4b93-bc8e-d9d27bcac15b",
+  "label": "Dependence of actual components from potency or participation (inference)",
+  "input_statement_ids": [
+    "86f10ec3-3068-5066-8ba1-3c85baeb1a22",
+    "732302a1-f7bf-594d-9a8a-cb4bd00687a7",
+    "3d99779b-b44a-4daa-a873-8ccdd3c034ae",
+    "ca07cae9-6102-564e-a7fd-efb013744b3d"
+  ],
+  "output_statement_id": "cb140912-a6dc-4e7a-a21c-be1d5a6e5804",
+  "rule": "Separate potential and participated components",
+  "meaning": "An actual component in potency is composite under the mixed act and potency premise, so has a distinct cause. A component with esse by participation already has such a cause under the participation premise.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

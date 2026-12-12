@@ -1,0 +1,16 @@
+{
+  "id": "d634b5ce-4e32-4e9e-8add-464fd0d07fea",
+  "label": "Each component actual in being has a distinct CAUSE_2 of its being",
+  "term": "Dependence of a component actual in being",
+  "definition": "For any component of any whole, if the component is actual in the respect of esse then it has some numerically distinct CAUSE_2 of its esse. No actuality test on the whole and no ordering of individuals is assumed.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ComponentDependence.DependentComponents",
+  "definition_ids": [
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe",
+    "bd53bfc6-708a-50ce-9307-1d6662f4ce2f",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"
+  ],
+  "note": "Analyst formulation. See docs/notes/component-dependence.md for the open application and limits."
+}

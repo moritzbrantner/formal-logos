@@ -1,0 +1,10 @@
+{
+  "id": "cb622715-08d1-4db6-b0f9-426fe04e6200",
+  "label": "Test entry of the first source into composition",
+  "subject_kind": "argument",
+  "subject_id": "143723f8-3292-4fbf-bd7c-dc8092ce1583",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "09c6d5f0-d412-5038-85f9-75fffb935727",
+  "note": "Test entry of the first source into composition."
+}
