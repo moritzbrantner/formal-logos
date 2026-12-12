@@ -1,0 +1,11 @@
+{
+  "id": "8d06ff89-39a6-4d44-9790-8c2b39e276c6",
+  "label": "Test what the population rules already imply",
+  "argument_id": "5a7e39f9-9cde-48e3-bda2-f48cd58a90f0",
+  "challenge_module": "TruthCore.Results.Modal.PopulationRequirements.Challenge",
+  "solution_module": "TruthCore.Results.Modal.PopulationRequirements.Solution",
+  "theorem": "TruthCore.Results.Modal.PopulationRequirements.audit",
+  "comparator_config": "results/8d06ff89-39a6-4d44-9790-8c2b39e276c6/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/population-requirements.md."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "89a54574-1c20-4ebe-a79d-1b623be6a740",
+  "label": "Keep witnesses by following singleton requirements",
+  "premise_statement_ids": [
+    "6501b38c-d8a4-465f-adb0-836d81568813",
+    "a6e4771c-f4c7-4906-bd81-f2fa916fba3c"
+  ],
+  "conclusion_statement_id": "90b8898b-051a-456b-9a3c-e2e2892dae74",
+  "inference_ids": [
+    "3eaf9556-473b-4aae-8923-0ddf2dcdcc07"
+  ],
+  "meaning": "For each relevant menu met on both sides, follow chains of singleton requirements to a common member in that menu. The family includes each further menu triggered by these members, so the restricted intersection satisfies `Viable`.",
+  "definition_ids": [
+    "01edb61f-9ce7-4fef-80da-b533090ea737",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "f8ca1285-2747-42b6-82c8-a8d9f6d29ab6"
+  ]
+}

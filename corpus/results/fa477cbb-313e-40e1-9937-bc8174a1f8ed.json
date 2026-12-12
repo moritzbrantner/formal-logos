@@ -1,0 +1,11 @@
+{
+  "id": "fa477cbb-313e-40e1-9937-bc8174a1f8ed",
+  "label": "Combine absences by retaining the greatest viable subset",
+  "argument_id": "8a347f6b-b865-4fa5-9fce-76831402e313",
+  "challenge_module": "TruthCore.Results.Modal.PopulationRequirements.Challenge",
+  "solution_module": "TruthCore.Results.Modal.PopulationRequirements.Solution",
+  "theorem": "TruthCore.Results.Modal.PopulationRequirements.amalgamate",
+  "comparator_config": "results/fa477cbb-313e-40e1-9937-bc8174a1f8ed/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/population-requirements.md."
+}

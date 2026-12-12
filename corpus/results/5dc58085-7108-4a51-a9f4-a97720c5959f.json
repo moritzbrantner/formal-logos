@@ -1,0 +1,11 @@
+{
+  "id": "5dc58085-7108-4a51-a9f4-a97720c5959f",
+  "label": "Test the loss of a shared individual and the case of infinite menus",
+  "argument_id": "395fc235-84c1-4f5a-a0dc-6d3082787c2c",
+  "challenge_module": "TruthCore.Results.Modal.PopulationRequirements.Challenge",
+  "solution_module": "TruthCore.Results.Modal.PopulationRequirements.Solution",
+  "theorem": "TruthCore.Results.Modal.PopulationRequirements.tests",
+  "comparator_config": "results/5dc58085-7108-4a51-a9f4-a97720c5959f/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/population-requirements.md."
+}

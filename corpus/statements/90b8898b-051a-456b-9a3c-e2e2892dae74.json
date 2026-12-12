@@ -1,0 +1,11 @@
+{
+  "id": "90b8898b-051a-456b-9a3c-e2e2892dae74",
+  "label": "Separate viable witnesses for unconditional menus within each intersection",
+  "paraphrase": "Analyst formulation. For each pair of accessible worlds and each unconditional menu there is a subset satisfying `Viable` of their population intersection meeting that menu. The subset can vary with the menu.",
+  "lean_declaration": "TruthCore.Modal.PopulationRequirements.Survival",
+  "definition_ids": [
+    "f8ca1285-2747-42b6-82c8-a8d9f6d29ab6",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "0b56cc42-4029-4a20-9305-a7478f095c27",
+  "label": "Menus for overlap with actuality and retention of actual grounds",
+  "term": "Menus for overlap with actuality and retention of actual grounds",
+  "definition": "Require at least one actual concrete individual. Each actual concrete individual with an actual concrete ground triggers the menu of all its actual concrete grounds. An individual outside this class triggers no menu. The test asks whether the members are present, leaving their grounding roles elsewhere open.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootRequirements.actual",
+  "definition_ids": [
+    "f8ca1285-2747-42b6-82c8-a8d9f6d29ab6",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87"
+  ],
+  "note": "Analyst formulation. See docs/notes/population-requirements.md. The concrete classifier stays fixed throughout."
+}

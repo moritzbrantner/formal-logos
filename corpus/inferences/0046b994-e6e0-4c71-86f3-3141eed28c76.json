@@ -1,0 +1,13 @@
+{
+  "id": "0046b994-e6e0-4c71-86f3-3141eed28c76",
+  "label": "Combine absences by retaining the greatest viable subset (inference)",
+  "input_statement_ids": [
+    "e2e0bca9-f5fa-459e-9bf9-528093e14c6d",
+    "90b8898b-051a-456b-9a3c-e2e2892dae74"
+  ],
+  "output_statement_id": "09e9333a-d596-5ee1-99ce-80f1bad4a0ba",
+  "rule": "Use a greatest fixed subset and apply thinning",
+  "meaning": "Increasing the input preserves each witness to a triggered requirement. The greatest subset of the intersection satisfying `Viable` contains each separate witness and hence meets every unconditional menu. Apply thinning within the first accessible population.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
