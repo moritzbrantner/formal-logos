@@ -1,0 +1,23 @@
+{
+  "id": "0edc273e-4014-4144-b47e-464293b5103e",
+  "label": "Stable real determinations that individuate give stable identity",
+  "premise_statement_ids": [
+    "abe615df-25ae-5aa9-8611-140ca98ae522",
+    "16b097f4-b5f6-4d87-8743-f8bcdc2fd99f"
+  ],
+  "conclusion_statement_id": "aede33f4-7c3e-4bd4-a0c9-87bee7576651",
+  "inference_ids": [
+    "66f1c25b-64fa-4dae-8957-8ebd13c75ead"
+  ],
+  "meaning": "Given the double negation of equality, each determination of one individual holds of the other under double negation. Stability gives the same real determinations in both directions. Use the individuation premise.",
+  "definition_ids": [
+    "5b414b22-7114-4bda-a66f-6233bcd900b9",
+    "74dd6a88-d5fe-469f-bb74-5e4582bb6eff",
+    "9fc4d899-6e47-5537-902d-65606751da68",
+    "65e38ffa-5a1c-55d0-935c-6538d843b780",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845"
+  ],
+  "disambiguation_ids": [
+    "567c3e74-9514-52d9-b3b6-f5a3af078784"
+  ]
+}

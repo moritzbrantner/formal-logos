@@ -108,6 +108,7 @@ public import TruthCore.Causality.DependenceStrictGroundMap
 public import TruthCore.Causality.DependenceStrictGroundMapStrength
 public import TruthCore.Causality.DependenceToActOfBeing
 public import TruthCore.Causality.DerivativeJointPower
+public import TruthCore.Causality.DeterminationIdentity
 public import TruthCore.Causality.DirectEsseGenusOmissionControl
 public import TruthCore.Causality.DirectEsseRootGoodnessOmission
 public import TruthCore.Causality.DirectEsseRootPerfectionGoodness

@@ -1,0 +1,12 @@
+{
+  "id": "74dd6a88-d5fe-469f-bb74-5e4582bb6eff",
+  "label": "Stability of each real determination",
+  "term": "stability of the real determinations",
+  "definition": "The condition that for each individual and real determination the double negation that the individual has that determination implies that it has it.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.DeterminationIdentity.StableFacts",
+  "definition_ids": [
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-judgment.md for the open application and limits."
+}

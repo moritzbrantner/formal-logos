@@ -150,6 +150,7 @@ public import TruthCore.Results.Causality.DependenceStrictGroundMap.Solution
 public import TruthCore.Results.Causality.DependenceStrictGroundMapStrength.Solution
 public import TruthCore.Results.Causality.DependenceToActOfBeing.Solution
 public import TruthCore.Results.Causality.DerivativeJointPower.Solution
+public import TruthCore.Results.Causality.DeterminationIdentity.Solution
 public import TruthCore.Results.Causality.DirectEsseGenusOmissionControl.Solution
 public import TruthCore.Results.Causality.DirectEsseRootGodExistence.ExistenceOnly.Solution
 public import TruthCore.Results.Causality.DirectEsseRootGodExistence.Solution
