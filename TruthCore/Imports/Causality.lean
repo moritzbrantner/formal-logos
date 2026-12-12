@@ -212,6 +212,7 @@ public import TruthCore.Causality.LogicalNecessityContrast
 public import TruthCore.Causality.LogicalNecessityProfiles
 public import TruthCore.Causality.MathlibBridges
 public import TruthCore.Causality.MaximalGroundingAsymmetry
+public import TruthCore.Causality.MaximumCausation
 public import TruthCore.Causality.MaximumDefinitionFork
 public import TruthCore.Causality.MeinongianActuality
 public import TruthCore.Causality.MetricBeginningArrival
@@ -318,6 +319,7 @@ public import TruthCore.Causality.RelayCutSensitivity
 public import TruthCore.Causality.RelayFeedInventory
 public import TruthCore.Causality.RelaySourceRecognition
 public import TruthCore.Causality.RestatedPremises
+public import TruthCore.Causality.RetainedGround
 public import TruthCore.Causality.RivalRefutationsRound2
 public import TruthCore.Causality.RootClosure
 public import TruthCore.Causality.RootDescription

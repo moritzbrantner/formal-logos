@@ -27,13 +27,12 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-Test whether the law and the common member of the
-[value comparison](notes/abstract-value-foundation.md#one-bearer-and-two-populations)
-can provide a joint derivation of the companion's existence. Identify
-the exact additional input when populations tie. Compare a decision and
-an impersonal selection on the same records. Check what warrants the
-move from a maximal bearer to a universal cause independently of the
-[compactness argument](notes/compact-grades.md). Keep #2145 lanes 2–5 deferred.
+Test whether independent suppliers of one effect can be excluded for
+**existence itself**. Distinguish sufficient contributions from jointly
+required partial contributions. Compare that restriction with the
+[actual-ground retention test](notes/retained-ground.md). For X1, test
+whether a variable signal can be explained without requiring its production
+to be guaranteed by invariant reasons. Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -233,3 +232,27 @@ act or draw can reject that guarantee. Evidence that one account can
 explain the varying input under a shared standard would change this
 assessment. The combined application does not decide the truth of its
 metaphysical premises or identify a historical religion.
+
+## From survival to a necessary root
+
+The [retention argument](notes/retained-ground.md) replaces appeal to
+a reason for every contingent existence with conditions on which
+individuals can survive together. I find it strongest for restricted
+variations preserving some actual individuals. Extending it to every
+possibility still needs a reason to exclude total replacement and
+complete substitution of a dependent's actual grounds. Under direct
+common coverage the pair of modal conditions is equivalent to necessity
+of the actual root. The [combined application](../TruthCore/Results/Causality/RetainedGround/Applications.lean)
+derives the named classical conclusion under explicit additional premises.
+
+- [Causal scope](notes/maximum-causation.md) follows given exclusion,
+  composition, connectivity and joining. The connected rival that keeps
+  the first two must allow suppliers with disjoint ancestry to share an
+  effect. Joint contributions make this a serious option. A ranking
+  alone does not settle whether the condition holds for esse.
+- [The companion in a tied population](notes/value-companion.md) needs
+  realization as an input under the specified restriction in the first
+  table. In the larger comparison a varying signal can distinguish
+  outcomes under either a personal or an impersonal interpretation.
+  Neither gets a comparative advantage from the guarantee alone.
+  Evidence about who or what supplies the signal could discriminate.

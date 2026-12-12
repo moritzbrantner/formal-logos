@@ -87,6 +87,13 @@ open TruthCore.Causality.RootPositiveIntellectWillControl
   (prior component profile composite matterForm intellect will)
 open TruthCore.Explanation.ProducerTransfer (scene holds reasons arena)
 
+theorem transferFinite : Set.Finite (Set.univ : Set TransferRole) := by
+    have hf := (((Set.finite_singleton TransferRole.recipient).insert .supporter).insert
+      .producer).insert .source
+    apply hf.subset
+    intro x _
+    cases x <;> simp
+
 /-- The standing contingent-recipient model satisfies the combined hypotheses. -/
 theorem application :
     NecessaryClassicalGodRootAt signature scene false profile transferAct potency
@@ -95,13 +102,7 @@ theorem application :
     PriorSimply := prior}
   let : TopologicalSpace TransferRole := ⊥
   have compact : CompactBearers G ⊥ := by
-    have h : Set.Finite (Set.univ : Set TransferRole) := by
-      have hf := (((Set.finite_singleton TransferRole.recipient).insert .supporter).insert
-        .producer).insert .source
-      apply hf.subset
-      intro x _
-      cases x <;> simp
-    exact (h.subset (Set.subset_univ _)).isCompact
+    exact (transferFinite.subset (Set.subset_univ _)).isCompact
   have ac : NoCycle G :=
     acyclic (E := transferMore true false) (fun _ => Nat.lt_irrefl _)
       (fun h k => Nat.lt_trans k h)

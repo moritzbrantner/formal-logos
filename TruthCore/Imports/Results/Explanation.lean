@@ -95,6 +95,7 @@ public import TruthCore.Results.Explanation.TruthmakerTheories.Restricted.Soluti
 public import TruthCore.Results.Explanation.TruthmakerTheories.Solution
 public import TruthCore.Results.Explanation.TruthmakerTheories.TruthSets.Solution
 public import TruthCore.Results.Explanation.UltimateAdequacy.Solution
+public import TruthCore.Results.Explanation.ValueCompanion.Solution
 public import TruthCore.Results.Explanation.ValueIndependence.Solution
 public import TruthCore.Results.Explanation.ValueSelection.Inputs.Solution
 public import TruthCore.Results.Explanation.ValueSelection.Maxima.Solution

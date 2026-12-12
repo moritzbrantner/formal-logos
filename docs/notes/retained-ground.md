@@ -63,3 +63,29 @@ independently tying each survivor to some actual ground, or evidence that
 one and the same recipient can lose all such grounds, would change my
 assessment. The [route through reasons](compact-grades.md) remains
 available under different assumptions.
+
+## Joint application
+
+[The worked proofs](../../TruthCore/Results/Causality/RetainedGround/Applications.lean)
+separate two scopes. In `extensionTest` every positive index and the
+limit are present here. Another world adds index zero. A chain of
+successors runs forever among the positive indices, yet the limit is
+a retained start. This tests the modal conditions alone.
+
+In `classicalSource`, accessibility of the actual world to itself and
+`25dc7fac` give an actual population with a starting point for descent.
+Even that one point prevents the whole population from having a predecessor
+for every member. The [grade argument](compact-grades.md) and the
+[causal argument](maximum-causation.md) then supply the maximum rule
+and universal causation for the same bearers. Local existence implies act
+in esse. The premise relating esse causation to concrete grounding at
+the actual world is still required. Uniqueness and retention give the
+necessary actual root. The [attribute and naming rules](root-description.md)
+apply to that very individual, yielding `da3facd6` and `GodExists σ.IsGod`.
+The conclusion includes intellect and will under the corresponding
+bridges. No extra world-to-world assignment of act is assumed.
+
+The theorem `application` checks all of these conditions together on the
+existing four roles with a contingent recipient. In that interpretation
+the source itself supplies overlap and retention. The example establishes
+joint satisfiability. It gives no independent warrant for either condition.

@@ -86,6 +86,7 @@ public import TruthCore.Explanation.TargetCopyExpansion
 public import TruthCore.Explanation.TruthmakerSourceScopes
 public import TruthCore.Explanation.TruthmakerTheories
 public import TruthCore.Explanation.UltimateAdequacy
+public import TruthCore.Explanation.ValueCompanion
 public import TruthCore.Explanation.ValueIndependence
 public import TruthCore.Explanation.ValueSelection
 public import TruthCore.Explanation.ValueSelection.Inputs

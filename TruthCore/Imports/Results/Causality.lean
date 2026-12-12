@@ -280,6 +280,7 @@ public import TruthCore.Results.Causality.MaximalGroundingAsymmetry.GodRoot.Solu
 public import TruthCore.Results.Causality.MaximalGroundingAsymmetry.Strength.Solution
 public import TruthCore.Results.Causality.MaximalGroundingAsymmetry.UniqueRoot.Solution
 public import TruthCore.Results.Causality.MaximalGroundingAsymmetry.WholeRoster.Solution
+public import TruthCore.Results.Causality.MaximumCausation.Solution
 public import TruthCore.Results.Causality.MaximumDefinitions.CalibrationsToBridge.Solution
 public import TruthCore.Results.Causality.MaximumDefinitions.CausalTransport.Solution
 public import TruthCore.Results.Causality.MaximumDefinitions.Controls.Solution
@@ -417,6 +418,8 @@ public import TruthCore.Results.Causality.RelayCutSensitivity.Solution
 public import TruthCore.Results.Causality.RelayFeedInventory.Solution
 public import TruthCore.Results.Causality.RelaySourceRecognition.Solution
 public import TruthCore.Results.Causality.RestatedPremises.Solution
+public import TruthCore.Results.Causality.RetainedGround.Applications
+public import TruthCore.Results.Causality.RetainedGround.Solution
 public import TruthCore.Results.Causality.RivalRefutationsRound2.Solution
 public import TruthCore.Results.Causality.RootClosure.Solution
 public import TruthCore.Results.Causality.RootDescription.Applications
