@@ -1,0 +1,11 @@
+{
+  "id": "dceb6ff2-1fa9-4634-84ca-e1adb7b2bfdb",
+  "label": "An existing SIMPLE_4 remote individual excludes universal parthood in spacetime",
+  "argument_id": "54352c33-56de-4411-ac5e-7704aacf6dfe",
+  "challenge_module": "TruthCore.Results.Causality.UniformPortion.Challenge",
+  "solution_module": "TruthCore.Results.Causality.UniformPortion.Solution",
+  "theorem": "TruthCore.Results.Causality.UniformPortion.againstPart",
+  "comparator_config": "results/dceb6ff2-1fa9-4634-84ca-e1adb7b2bfdb/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/uniform-portion.md."
+}

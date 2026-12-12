@@ -1,0 +1,11 @@
+{
+  "id": "1044419a-c9e3-4cca-8c42-fbca2c7662c4",
+  "label": "Dependence of actual components allowing uniform portions",
+  "argument_id": "9bfe6d05-e347-4451-8059-2cbd90fe627e",
+  "challenge_module": "TruthCore.Results.Causality.UniformPortion.Challenge",
+  "solution_module": "TruthCore.Results.Causality.UniformPortion.Solution",
+  "theorem": "TruthCore.Results.Causality.UniformPortion.dependence",
+  "comparator_config": "results/1044419a-c9e3-4cca-8c42-fbca2c7662c4/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/uniform-portion.md."
+}

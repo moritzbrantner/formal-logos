@@ -1,0 +1,10 @@
+{
+  "id": "e6f32b99-6879-481c-835a-d8a5c3eaa45c",
+  "label": "Test transmission from whole to parts with a first component",
+  "subject_kind": "argument",
+  "subject_id": "72293b8c-7f89-44be-813f-f7a5112289e8",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "08087a25-43bd-53f2-9103-f3644c171324",
+  "note": "Test transmission from whole to parts with a first component."
+}

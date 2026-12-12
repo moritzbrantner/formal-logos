@@ -1,0 +1,17 @@
+{
+  "id": "47c7b849-0880-4914-bace-78d4d12d6569",
+  "label": "Dependence of actual components allowing uniform portions (inference)",
+  "input_statement_ids": [
+    "bbed5ca9-c9d5-4e30-994a-309003d9e82d",
+    "af95cf28-faaa-4aac-9d4c-0c41f10389f7",
+    "8f3ea3a5-5c25-42c7-a482-e47e550c9dcf",
+    "732302a1-f7bf-594d-9a8a-cb4bd00687a7",
+    "d8024a38-5d93-4c1d-8c21-fdbfa87a5cde",
+    "ca07cae9-6102-564e-a7fd-efb013744b3d"
+  ],
+  "output_statement_id": "cb140912-a6dc-4e7a-a21c-be1d5a6e5804",
+  "rule": "Use the overlap of two equal lengths or the original split",
+  "meaning": "A small shift in either available direction yields an overlapping component which leaves out some of the first interval. A shared piece must differ from the first part, which is therefore composite and has a distinct CAUSE_2 of its esse. Other components use potency with act in esse or participation.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

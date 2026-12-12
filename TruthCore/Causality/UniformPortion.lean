@@ -65,6 +65,12 @@ def Coverage (part : B → B → Prop) (atSpan : B → Span) (pot : B → R → 
     (received : B → Prop) : Prop :=
   ∀ p x, part p x → ((∃ r, pot p r) ∨ received p) ∨ Uniform part atSpan p x
 
+/-- Fix the parthood instance of N1 when recording the rival of
+component dependence under the remaining witness and exclusion premises. -/
+def PartNaturalism {W : Type} (o : TruthCore.German.Kant.CosmologicalInference.Ontic W B)
+    (F : Frame B) (w : W) : Prop :=
+  ExistenceNaturalism o (PartOfSpacetime F) w
+
 namespace Control
 open scoped Classical
 

@@ -1,0 +1,13 @@
+{
+  "id": "03fa87df-4ec4-47e9-b1f1-5fac0efa08f1",
+  "label": "A distinct component makes its host composite",
+  "term": "composition by a distinct component",
+  "definition": "Any bearer of a numerically distinct component is composite. This has no restriction to the spacetime whole or to existing components.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.UniformPortion.PartMakesComposite",
+  "definition_ids": [
+    "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe"
+  ],
+  "note": "Analyst formulation. See docs/notes/uniform-portion.md for the open application and limits."
+}
