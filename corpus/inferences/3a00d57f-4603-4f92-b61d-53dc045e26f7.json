@@ -1,0 +1,10 @@
+{
+  "id": "3a00d57f-4603-4f92-b61d-53dc045e26f7",
+  "label": "Compare contributor and enabler roles at the same exercise (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "bbd2b2b9-5a00-41e7-bdbe-d606f29718e9",
+  "rule": "Matched supply derivations and cuts, PLG transitivity and a rank obstruction",
+  "meaning": "Keep the essential label as the sole stop. It supplies `positive ()` and is a contributor to the token's fact label in both rows. Counting `positive ()` as enabler preserves the record for the token under contributor deletion. A consistent presentation can then permit strict contribution of the token's label to `positive ()` without weak return. The two PLG presentations differ. The comparison concerns formal records and leaves their application open.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

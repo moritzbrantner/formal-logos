@@ -1027,3 +1027,76 @@ contribution. Reassess when a case discriminates constitutive
 involvement of the same bearer actuality from enabling or process-first
 constitution, then test its applicability to present existential supply.
 [Research attempt](../../corpus/attempts/d1648565-cc83-4900-b50e-415bd35b9b4f.json).
+
+### Does loss of the exercise identify the role of existence? (#2316, 2026-12-11)
+
+The running counter illustrates a problem with the availability test.
+Deleting every record that uses the current counter removes a transition
+even if the counter's presence only enables the trigger to operate. We
+can ask a narrower question about the proposed explanation. Does the
+transition still have a derivation after deleting just the records in
+which the counter contributes? The classification must be justified
+before the test. An example concerning a transition between states leaves
+a further gap to the supply of the counter's own existence.
+
+[Result 12e18fcc](../../corpus/results/12e18fcc-4cbb-402d-9268-600a3724391c.json)
+gives an analyst route to `e25ee66e`. Fix the same exercise, bearer and
+world by `0f2d357f`. The two additional commitments are open.
+
+- `2799c3f0` requires inductive supply of the exercise fact and its loss
+  under the contributor cut at fixed stops. It ranges over occurring
+  exercises whose bearer exists at their assigned world. Deletion affects
+  records, leaving even a necessary bearer's existence untouched.
+- `644408d9` treats each supplied contributor step as constitutive in the
+  respect of the ground claim. The precise consequence is derivability
+  of weak partial ground. Taken alone, a causal record gives no such
+  consequence. `Groups` here carries fact labels, without scenario
+  sufficiency, a physical production claim or an assumption that all
+  members jointly form a full PLG ground.
+
+`pathOfLoss` traces a path of supplied contributions. Applying the second
+premise along that path can handle indirect dependence. The first premise
+can fail even for a genuine contributor if an alternative derivation
+survives. The test seeks sufficient evidence only. The earlier priority
+route asks about a mixed priority edge instead. The full-ground route
+already assumes the PLG status of a whole set of antecedents.
+
+[Control 802dca78](../../corpus/results/802dca78-c778-46ae-92b4-7c970ddd80de.json)
+keeps the existing necessary bearer, self-edge and exercise fixed. The
+essential label alone is a stop. It supplies positive existence and
+contributes to the exercise. The exercise record has the same two
+members in each row. The role of positive existence varies.
+
+| Role in the exercise record | Cut records with existence as any member | Cut records with existence as contributor | PLG presentation with contributor export |
+| --- | --- | --- | --- |
+| Contributor | Exercise lost | Exercise lost | Weak return to the exercise |
+| Enabler | Exercise lost | Exercise supplied | Exercise strictly grounds existence, no weak return |
+
+The PLG presentations differ. In the first, the essential label strictly
+grounds existence and existence weakly grounds the exercise. In the second,
+the essential label weakly grounds the exercise and the exercise strictly
+grounds existence. Assign rank one to existence and zero to the other
+labels in the second row. Derivable weak grounds respect nondecreasing
+rank, excluding the return. The rows witness how little all-member loss
+decides, even with contributor export and a strict source in the second
+row. The labels leave truth and real production open.
+
+**Provisional judgment.** The contributor route has a rationale for a
+preidentified operation if a decomposition of what constitutes that
+operation traces its performance to the actuality of this bearer. The
+counter example supports availability only. The same loss of the
+operation fits an enabling role. A process account can instead individuate
+the bearer by its organized activity, so that using a prior bearer as a
+constituent input would assume the disputed order. Neither interpretation
+gets support over the other from loss alone. The autonomous essential
+source in `f6c30939` still challenges the shared exercise match itself.
+
+For the self-support ban `7ff89ef4`, result `88cd2e74` still needs consistency
+and strict contribution (`53e14bb5`, `f5d8fdb2`). The underivedness route
+`d9f1e8df` retains `86badf93`, `93804e57`, `84ae3700`, `2107b9df` and
+`dd41c165`. Reassess upon independent evidence of constitutive input in
+an exercise that supplies the same bearer's existence in that very
+respect. A further structural test is whether a surviving alternative
+derivation can mask an actual borrowing path even when every supplied
+contributor step exports to PLG.
+[Research attempt](../../corpus/attempts/d1648565-cc83-4900-b50e-415bd35b9b4f.json).

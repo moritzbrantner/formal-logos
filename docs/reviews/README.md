@@ -429,4 +429,5 @@ warrant: build on it or say why you depart from it.
 | 2430 | full | ACCEPT_QUALIFIED (re-check of e312ad0a4; was ACCEPT_AFTER_REPAIR at 4e86e3a67) | Rivals to non-contradiction and excluded middle stated in NEGATION_2, with controls |
 | 2431 | full | ACCEPT AFTER ONE REPAIR (re-check of 187bd691e): R1 and R2 done as stated; new P2 RC1, 8 failing fields dropped from corpus/lexicon-allowlist.json, contrary to the 3cf1eedf note and the PR body | Retire the bundled Ontic senses, rebind purity reception, and backfill GIVER_OF_BEING and contingency links on root paths |
 | 2450 | full | ACCEPT (delta) | Test whether explaining contingent existence requires a concrete producer |
+| 2452 | full | ACCEPT (qualified, delta at 09686c9ea) | Test when an exercise depends on its bearer’s existence |
 <!-- END GENERATED -->

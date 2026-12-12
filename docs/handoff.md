@@ -15,6 +15,22 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 - **Can a simple necessary foundation be impersonal? ([#2145](https://github.com/moritzbrantner/formal-logos/issues/2145))** The detailed state per destination (divine intellect, will, pure perfections) is the [coordinator handoff of 2026-12-10](https://github.com/moritzbrantner/formal-logos/issues/2145#issuecomment-7591682337), baseline `64012e770`. Vertical work on the cognition family is paused there after about ten angles that did not discriminate. The next lanes are ranked in that comment. **Lane 1 (X1, an abstract value principle as sole foundation) was selected by the owner on 2026-12-11 and is in progress** with its first comparison in [#2450](https://github.com/moritzbrantner/formal-logos/pull/2450). Lanes 2–5 wait for the owner; do not start one unasked: (2) bare possibility without value ranking, (3) the Plotinian root as object of desire, (4) a will-recognition bridge, (5) purity consolidation.
 - **God-existence checkpoints (epic [#143](https://github.com/moritzbrantner/formal-logos/issues/143)).** The [handoff of 2026-12-05](https://github.com/moritzbrantner/formal-logos/issues/143#issuecomment-7436193963), baseline `4b79d31c1`, names the open discriminators for the borrowing premise (#2316), the contingent-proposition PSR (#2315), the mixed-supply route (#1724) and the assent test (#1732). The follow-ups it lists as pending (#2392–#2398) have since merged through #2397 and #2402. No newer handoff exists for these questions.
 
+### What shows that an exercise borrows the existence it supplies?
+
+The [reviewed](reviews/pr-2452.md) checkpoint in [#2452](https://github.com/moritzbrantner/formal-logos/pull/2452)
+for [#2316](https://github.com/moritzbrantner/formal-logos/issues/2316)
+includes a [contributor test](notes/contractive-borrowed-power-1378.md#does-loss-of-the-exercise-identify-the-role-of-existence-2316-2026-12-11)
+that supports `e25ee66e` given an exercise matching the selected source.
+If a supplied exercise loses supply when records using the existence
+fact as a contributor are removed, there is a path of supplied
+contributions from that fact to the exercise. Treating
+each supplied contribution as a weak partial ground is an open premise.
+Removing every record mentioning the fact can also disable an exercise
+that merely requires an available bearer. The matched cases therefore
+leave the constitutive role undecided. The ban on self-support still
+needs consistency and strict contribution. Next, test whether another
+route supplying the same exercise masks an actual borrowing path.
+
 ## Coherence and tooling
 
 - Merged since 2026-12-09: the lexicon gate on changed prose (#2417), no new debt and the scout's rule (#2425), committed reviews and `truth reviews` (#2429), the definitional-refutations audit (#2418, #2427), rivals in the corpus's own senses (#2430).

@@ -1,0 +1,14 @@
+{
+  "id": "e2be983e-84c8-45eb-bd0b-4baedd56cef7",
+  "label": "The selected source borrows via loss of contributor supply (inference)",
+  "input_statement_ids": [
+    "0f2d357f-efd7-47f1-965d-89ab3654a72b",
+    "2799c3f0-7281-495b-8cda-1b59c313ae9d",
+    "644408d9-1f74-44f1-bdd4-9f30d4b1e797"
+  ],
+  "output_statement_id": "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e",
+  "rule": "Select the exercise, extract a path by deletion and compose weak partial grounds",
+  "meaning": "Bearer a at world v is matched to an occurring token whose fact label is the selected source. By pathOfLoss the cut gives a path of supplied steps from `positive a` to that token's fact label. The export premise and weak transitivity give the return to the selected source. The strict contribution and consistency required by 88cd2e74 remain open.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
