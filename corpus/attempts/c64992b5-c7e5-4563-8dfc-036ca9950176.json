@@ -1,6 +1,6 @@
 {
   "id": "c64992b5-c7e5-4563-8dfc-036ca9950176",
-  "label": "Can repeated reports test a response to the recipient's good at fixed priority?",
+  "label": "Can reports test a response to the companion's good with a fixed presumption for inclusion?",
   "date": "2026-12-12",
   "statement_ids": [
     "f3c4f5e2-8c99-4cae-9b3d-3c6171db9db1",
@@ -12,7 +12,7 @@
   ],
   "kind": "derivation",
   "outcome": "succeeded",
-  "summary": "At fixed code and priority, a second distinct episode of suffering can reverse the recommendation. Repeating the first leaves it unchanged. Totals alone cannot determine all later responses. Any matching `Program` distinguishes both sets of reported episodes, yet the formal realization of the profile requires only two distinct items for the signals. Any finite history has extensions favouring opposite signals. With descriptions as inputs, the recommendations show which descriptions of suffering concern the same episode. When the reports can cover only one episode of suffering, they can leave the identity of episodes of pleasure open. See docs/notes/signal-reason.md.",
+  "summary": "With code 0 and one fixed unit of weight for inclusion, a second distinct episode of suffering can reverse the recommendation. Repeating the first leaves it unchanged. Totals alone cannot determine all later responses. Any matching `Program` distinguishes both sets of reported episodes, yet the formal realization of the profile requires only two distinct items for the signals. Any finite history has extensions favouring opposite signals. With descriptions as inputs, the recommendations show which descriptions of suffering concern the same episode. When the reports can cover only one episode of suffering, they can leave the identity of episodes of pleasure open. See docs/notes/signal-reason.md.",
   "evidence": [
     "323d082f-65df-4307-8672-e99d5c1ad4a6",
     "357244ff-ce2e-43cd-91e4-e6cd8386a604",

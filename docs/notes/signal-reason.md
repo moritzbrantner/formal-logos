@@ -340,8 +340,11 @@ to distinguish reports in successive updates gives no corresponding
 bound on parts of a timeless source.
 
 My provisional judgment is that the repetition test would favour
-assessment over following the supplied priority alone. It leaves
-personal and impersonal assessment even. A personal source could count
+assessment over following a fixed presumption for inclusion alone.
+A respondent relaying the changing priority computed by another
+assessor would match every recommendation. The test leaves open
+who assesses the reports and gives neither personal nor impersonal
+assessment an advantage. A personal source could count
 each harm once for the same recipient, however often described.
 An impersonal law could compare the two sets directly. Its price is a
 determinate account of which descriptions pick out one episode, why

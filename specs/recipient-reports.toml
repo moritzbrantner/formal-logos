@@ -4,7 +4,7 @@ vocab = "TruthCore.Explanation.RecipientReports"
 results = "TruthCore.Results.Explanation.RecipientReports"
 
 [[statement]]
-id = "A reason to avoid harm can reverse a recommendation at fixed priority"
+id = "A reason to avoid harm can reverse a recommendation with a fixed presumption for inclusion"
 lean = "Assessment"
 definitions = ["af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "aaaad7b2-fd1c-49ad-ac0b-666763ef96df", "45541b02-ec42-4bae-9d45-4c67d2902004", "da7e9520-18d1-4514-8490-186e7b29a56d", "071b24f0-ef72-4012-8c7d-ab3be3335961", "b28d7e04-694b-442b-a42b-65f39190956f", "35ab5a34-4c6a-4327-97a2-a739a4263257", "96f1dfe9-ff9f-41a1-aeec-37746dde1256", "abd8cfa4-1887-47d5-86cc-e0f6092e4ded", "fae7bbb8-931c-4a95-9f44-1d59921d1c83"]
 disambiguations = ["8430c7dc-2972-4f47-87a9-ce4676533cdf"]
@@ -21,7 +21,7 @@ paraphrase = "Analyst test. A `Program` keeps the two sets of reported episodes 
 id = "Compare the reasons for both signals as reports of harm change"
 theorem = "assessment"
 premises = []
-conclusion = "A reason to avoid harm can reverse a recommendation at fixed priority"
+conclusion = "A reason to avoid harm can reverse a recommendation with a fixed presumption for inclusion"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Increase the reason against inclusion alone and test continuations of any history."
 meaning = "At one episode of pleasure the second distinct episode of suffering reverses the order. Apply `guidanceOfTracking` and `favouredIndividuated`. To test incomplete evidence, fill both sets to equality and then add a fresh episode of suffering. See docs/notes/signal-reason.md."
@@ -36,7 +36,7 @@ rule = "Compare the sets of accepting continuations."
 meaning = "Choose a finite set covering all numbers in both histories and the number under test. Report an episode of each kind for every number in that set except the episode under test. When testing an episode of suffering also report one fresh episode of suffering. The resulting comparison shows whether the episode was already reported. See docs/notes/signal-reason.md."
 
 [[relation]]
-id = "Test whether guidance at fixed priority requires more than two items for the signals"
+id = "Test whether two signal items suffice for guidance with a fixed presumption for inclusion"
 subject_kind = "argument"
 subject_id = "Compare the reasons for both signals as reports of harm change"
 predicate = "tests"
