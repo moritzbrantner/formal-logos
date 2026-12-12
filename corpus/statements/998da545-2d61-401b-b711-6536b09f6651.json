@@ -1,7 +1,7 @@
 {
   "id": "998da545-2d61-401b-b711-6536b09f6651",
   "label": "Which individuals belong to every maximal population under a size bound?",
-  "paraphrase": "Under REALIZATION_LAW_2, accurate membership, `Positive` and `Priority`, the bound in `Fits` characterizes membership in every maximum if exchanging equals preserves which candidates rank above the population. It characterizes existence here and throughout the accessible worlds given exclusive realization, existence through realization and accessible exchanges of equals from here. The ranking by `total` gives both ranking rules and the condition on equals. With accurate membership, `Positive` and k above zero, `Gains` puts everyone in each maximum. The examples test substitutions and a joint contribution.",
+  "paraphrase": "At a designated world, under REALIZATION_LAW_2, accurate membership, `Positive` and `Priority`, the bound in `Fits` characterizes membership in every maximum if exchanging equals preserves which candidates rank above the population. It characterizes existence here and throughout the accessible worlds given exclusive realization, existence through realization and accessible exchanges of equals from here. The ranking by `total` gives both ranking rules and the condition on equals. With accurate membership, `Positive` and k above zero, `Gains` puts everyone in each maximum. The examples test substitutions and a joint contribution.",
   "lean_declaration": "TruthCore.Explanation.ValueCapacity.Certificate",
   "definition_ids": [
     "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4",
