@@ -1,0 +1,11 @@
+{
+  "id": "e2e7dbcd-cb8b-4575-a1b2-2a69c38ecd88",
+  "label": "An actual root meets every antecedent of the full nominal description",
+  "argument_id": "a958753c-7f03-445f-a1d4-7ba5a1cf83f5",
+  "challenge_module": "TruthCore.Results.Causality.RootJudgment.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootJudgment.Solution",
+  "theorem": "TruthCore.Results.Causality.RootJudgment.description",
+  "comparator_config": "results/e2e7dbcd-cb8b-4575-a1b2-2a69c38ecd88/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

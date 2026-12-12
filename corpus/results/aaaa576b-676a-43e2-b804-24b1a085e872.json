@@ -1,0 +1,11 @@
+{
+  "id": "aaaa576b-676a-43e2-b804-24b1a085e872",
+  "label": "An inspected populated roster without a borrowing trap supplies an actual root",
+  "argument_id": "637e1937-2ee7-41d3-99ca-7481da4a160f",
+  "challenge_module": "TruthCore.Results.Causality.RootJudgment.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootJudgment.Solution",
+  "theorem": "TruthCore.Results.Causality.RootJudgment.checkedRoot",
+  "comparator_config": "results/aaaa576b-676a-43e2-b804-24b1a085e872/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

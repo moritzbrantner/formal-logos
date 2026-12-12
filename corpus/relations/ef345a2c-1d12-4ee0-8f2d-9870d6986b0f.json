@@ -1,0 +1,10 @@
+{
+  "id": "ef345a2c-1d12-4ee0-8f2d-9870d6986b0f",
+  "label": "A positive witness is inconsistent with denial",
+  "subject_kind": "argument",
+  "subject_id": "870d74e2-dc5f-4755-9edb-a313ca4752cd",
+  "predicate": "refutes",
+  "object_kind": "statement",
+  "object_id": "68280fdc-c83c-441f-97da-2f7026132e02",
+  "note": "Direct incompatibility. Using existence itself cannot independently defend it."
+}

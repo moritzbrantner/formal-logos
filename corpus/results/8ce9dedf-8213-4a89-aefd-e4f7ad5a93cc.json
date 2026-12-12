@@ -1,0 +1,11 @@
+{
+  "id": "8ce9dedf-8213-4a89-aefd-e4f7ad5a93cc",
+  "label": "General excluded middle implies stable identity on the selected domain",
+  "argument_id": "4f09945e-aa23-44a1-8378-4a45aefd19f4",
+  "challenge_module": "TruthCore.Results.Causality.RootJudgment.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootJudgment.Solution",
+  "theorem": "TruthCore.Results.Causality.RootJudgment.specialize",
+  "comparator_config": "results/8ce9dedf-8213-4a89-aefd-e4f7ad5a93cc/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

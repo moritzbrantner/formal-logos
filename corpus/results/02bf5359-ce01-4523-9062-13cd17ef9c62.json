@@ -1,0 +1,11 @@
+{
+  "id": "02bf5359-ce01-4523-9062-13cd17ef9c62",
+  "label": "Test the existence claim on two candidates with one membership left open in Lean",
+  "argument_id": "0b8a1ae4-60c6-4943-b0eb-aaab7ea60f49",
+  "challenge_module": "TruthCore.Results.Causality.RootJudgment.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootJudgment.Solution",
+  "theorem": "TruthCore.Results.Causality.RootJudgment.casesAtTwo",
+  "comparator_config": "results/02bf5359-ce01-4523-9062-13cd17ef9c62/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}

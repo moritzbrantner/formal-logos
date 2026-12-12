@@ -322,6 +322,7 @@ public import TruthCore.Causality.RootIntellectWill
 public import TruthCore.Causality.RootIntellectWillOmission
 public import TruthCore.Causality.RootIntellectWillPureAct
 public import TruthCore.Causality.RootIntellectWillPureActPlurality
+public import TruthCore.Causality.RootJudgment
 public import TruthCore.Causality.RootMultiplication
 public import TruthCore.Causality.RootPerfectionExclusion
 public import TruthCore.Causality.RootPerfectionIntellect

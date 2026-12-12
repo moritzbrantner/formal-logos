@@ -1,0 +1,11 @@
+{
+  "id": "4ac8406f-bcc8-4069-9be0-b2b0f89b633e",
+  "label": "General excluded middle gives stability of identity on the selected domain",
+  "subject_kind": "statement",
+  "subject_id": "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "aede33f4-7c3e-4bd4-a0c9-87bee7576651",
+  "verification_result_id": "8ce9dedf-8213-4a89-aefd-e4f7ad5a93cc",
+  "note": "Projection to the supplied carrier, without a strictness claim."
+}

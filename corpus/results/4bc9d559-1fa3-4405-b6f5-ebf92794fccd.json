@@ -1,0 +1,11 @@
+{
+  "id": "4bc9d559-1fa3-4405-b6f5-ebf92794fccd",
+  "label": "Exact identity condition for a uniform description inference from an actual root in Lean",
+  "argument_id": "bd8a4ad7-ea05-45ed-a2f7-a21e5386245c",
+  "challenge_module": "TruthCore.Results.Causality.RootJudgment.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootJudgment.Solution",
+  "theorem": "TruthCore.Results.Causality.RootJudgment.identityBoundary",
+  "comparator_config": "results/4bc9d559-1fa3-4405-b6f5-ebf92794fccd/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
+}
