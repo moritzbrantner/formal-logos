@@ -48,9 +48,14 @@ atoms model intact. Under the shared premises of `76b4eaf9`, dependence
 conflicts with all existents being spacetime parts. Both tests assign locations by construction. The
 interval case assumes an extended simple occupant. Presence by power
 would not suffice. Replay `truth context 54352c33-56de-4411-ac5e-7704aacf6dfe`.
-Reopen for evidence that distinguishes actual cross-boundary parts
-from measurements made before cutting. Otherwise select another
-premise. Keep the particular brute foundation study paused.
+
+The [local follow-up](notes/reuse-audit-2026-12-10.md#16-would-the-proposed-observation-actually-settle-the-issue)
+at `d09c8ecf2` grants the proposed middle component and both halves.
+The first quarter can still supply all others. A crossing tests a
+particular candidate. For general dependence, reopen for a reason
+to count parts at every relevant scale or an independent dependence
+argument for the remaining components. Otherwise move on. Keep the
+particular brute foundation study paused.
 The program and lane choices below remain in force.
 
 ## Research programs

@@ -952,3 +952,52 @@ units are adjacent or that the crossing case is coherent would
 rediscover a result in the table. The next useful evidence would
 explain why the disputed material instantiates one of those accounts
 or supports a third. If it is unavailable, choose another premise.
+
+## 16. Would the proposed observation actually settle the issue?
+
+**It can eliminate a candidate without eliminating the rival.** In
+§15 the two answers to the question about the middle unit selected
+different interpretations. A better test of the proposed observation
+holds the **answer** fixed and tries to recover the rival. The
+[local exercise](../../TruthCore/Results/Causality/UniformPortion/Quarters.lean)
+at `d09c8ecf2` does that. All entries use the same material coordinate
+and the conditions in `Study.background`. Each includes a root and
+assigns every individual a location.
+
+| What is admitted? | Intervals | Quarters |
+| --- | --- | --- |
+| The whole [0,2), both halves and [½,1½) as an actual middle component | Yes | Yes |
+| A common piece for positive overlap in a host | Yes | Yes |
+| An uncaused first source entering composition | No | Yes, the first quarter |
+| Coverage `bbed5ca9` | Yes | No |
+| Universal spacetime parthood `3bbeaccd` | No | Yes |
+
+In `Quarter.control`, the allowed boundaries are 0, ½, 1, 1½ and 2.
+Every positive interval between two such boundaries is an individual.
+A positive intersection again has allowed boundaries. The left half
+is composite. Its first quarter has no smaller component and supplies
+every other individual. This includes the whole. The model satisfies
+the distinct-cause principle for composites. Its cost is a privileged
+scale for actual parts. It owes a reason why measurements within a
+quarter do not mark actual constituents. Assuming an arbitrary grid
+as fact would give it no advantage over assuming all cuts as fact.
+
+`beyondThePair` puts these two studies under the accuracy rule of §15.
+Even granting the three actual parts of the specified whole, **all
+three answers remain permitted** on each disputed question in the
+earlier table. The overlapping portion still excludes an uncaused
+left half under the shared assumptions. It does not settle whether
+there is an uncaused component somewhere else. This leaves the general
+consequence under coverage intact. The interpretations differ in
+other respects too. The coordinates here specify a common report
+about actual parts, without implying a method for observing them.
+
+The stopping rule for this inference is now sharper. Before assigning
+work to establish a test, grant its desired outcome to the strongest
+rival and try to preserve the rival's explanation. Distinguish an
+argument about a particular candidate from one covering every
+candidate. Do not send a worker to find the next smaller crossing.
+For the general conclusion, reopen for a reason why the criterion
+for actual parts holds at every relevant scale or a different reason
+why each remaining component depends on another. Otherwise change
+premises. No claim about the physical structure of matter follows.

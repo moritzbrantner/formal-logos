@@ -1,0 +1,42 @@
+{
+  "id": "95e1cce1-654c-46c0-aac6-dff43ef48f77",
+  "label": "Does an actual middle unit exclude every first component?",
+  "date": "2026-12-12",
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "statement_ids": [
+    "bbed5ca9-c9d5-4e30-994a-309003d9e82d",
+    "cb140912-a6dc-4e7a-a21c-be1d5a6e5804",
+    "3bbeaccd-a0a9-4876-ae34-78346b3a278d",
+    "af95cf28-faaa-4aac-9d4c-0c41f10389f7",
+    "8f3ea3a5-5c25-42c7-a482-e47e550c9dcf",
+    "ca07cae9-6102-564e-a7fd-efb013744b3d"
+  ],
+  "summary": "The first quarter can supply all others even when the middle unit and both halves are actual components. The same report of those parts also holds with coverage and a source outside composition. Local Lean exercise at d09c8ecf2 in Quarters.lean.",
+  "evidence": [],
+  "blocker": "A single shared piece rules out the left half as a first source under the given assumptions. A general rule for every component remains open.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-12-12",
+    "statement_ids": [
+      "bbed5ca9-c9d5-4e30-994a-309003d9e82d",
+      "cb140912-a6dc-4e7a-a21c-be1d5a6e5804"
+    ],
+    "scope": "Testing a proposed observation for coverage and general dependence under Study.background",
+    "assessment": "Granting the middle unit as an actual component excludes the uncaused left half under the shared assumptions. Withhold general exclusion on that evidence. The first quarter model preserves the same observation and a first component. On the accuracy rule all three answers remain permitted for dependence across those two studies.",
+    "next_test": "For general dependence seek grounds applying at every relevant scale or an independent reason for the remaining components. Another isolated crossing would only test a particular candidate.",
+    "note": "docs/notes/reuse-audit-2026-12-10.md#16-would-the-proposed-observation-actually-settle-the-issue",
+    "reviewed_revision": "d09c8ecf2f02af141d2239a82e4e7555432f1e57",
+    "review": "unreviewed",
+    "publication": "unpublished",
+    "evidence": "Local applications Quarter.control and beyondThePair. No registered result or new claim of physical applicability.",
+    "supersedes": "None. Extends 2532c551 by granting the actual middle unit in both studies. That test still matters for the left half. Coverage is a separate premise."
+  }
+}
