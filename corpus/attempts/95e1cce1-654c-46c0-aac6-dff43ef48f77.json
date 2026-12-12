@@ -30,7 +30,7 @@
       "cb140912-a6dc-4e7a-a21c-be1d5a6e5804"
     ],
     "scope": "Testing a proposed observation for coverage and general dependence under Study.background",
-    "assessment": "Granting the middle unit as an actual component excludes the uncaused left half under the shared assumptions. Withhold general exclusion on that evidence. The first quarter model preserves the same observation and a first component. On the accuracy rule all three answers remain permitted for dependence across those two studies.",
+    "assessment": "Granting the middle unit as an actual component excludes an ungrounded actual left half under the shared assumptions. Withhold general exclusion on that evidence. The observation holds with coverage in the interval study and without it in the quarters study, so it does not establish bbed5ca9. The quarters study has a first component. On the accuracy rule all three answers remain permitted for dependence across those two studies.",
     "next_test": "For general dependence seek grounds applying at every relevant scale or an independent reason for the remaining components. Another isolated crossing would only test a particular candidate.",
     "note": "docs/notes/reuse-audit-2026-12-10.md#16-would-the-proposed-observation-actually-settle-the-issue",
     "reviewed_revision": "376cbceba2a467acab29351873faad676b0c1167",

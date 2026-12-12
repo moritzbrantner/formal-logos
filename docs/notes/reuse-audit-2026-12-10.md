@@ -979,8 +979,13 @@ is composite. Its first quarter has no smaller component and supplies
 every other individual. This includes the whole. The model satisfies
 the distinct-cause principle for composites. Its cost is a privileged
 scale for actual parts. It owes a reason why measurements within a
-quarter do not mark actual constituents. Assuming an arbitrary grid
-as fact would give it no advantage over assuming all cuts as fact.
+quarter do not mark actual constituents. The model keeps the rival
+verdicts on dependence and universal parthood while abandoning the
+original explanation by two indivisible units. Its allowed boundaries
+are exactly the reported endpoints. Treating every interval between
+them as an individual and allowing no other endpoints are both
+model choices. A further report with a new endpoint would require
+changing that grid.
 
 `beyondThePair` puts these two studies under the accuracy rule of §15.
 Even granting the three actual parts of the specified whole, **all
@@ -988,8 +993,8 @@ three answers remain permitted** on each disputed question in the
 earlier table. `excludeLeft` rules out an ungrounded actual
 left half in every study under the shared assumptions and that
 observation, without requiring coverage. This leaves open whether
-there is an uncaused component somewhere else. This leaves the general
-consequence under coverage intact. The interpretations differ in
+there is an uncaused component somewhere else. The general
+consequence under coverage remains intact. The interpretations differ in
 other respects too. The coordinates here specify a common report
 about actual parts, without implying a method for observing them.
 
@@ -1001,4 +1006,8 @@ candidate. Do not send a worker to find the next smaller crossing.
 For the general conclusion, reopen for a reason why the criterion
 for actual parts holds at every relevant scale or a different reason
 why each remaining component depends on another. Otherwise change
-premises. No claim about the physical structure of matter follows.
+premises. In the quarters study the maximum supplier enters
+composition and fails the remoteness clause of the full description.
+The empty name predicate can satisfy the naming rule. No conclusion
+about the physical structure of matter or God's existence across
+the pair follows.
