@@ -44,6 +44,7 @@ public import TruthCore.Results.Causality.BruteRootDisjunction.Solution
 public import TruthCore.Results.Causality.CapacityGrades.Solution
 public import TruthCore.Results.Causality.CapacityInterface.Solution
 public import TruthCore.Results.Causality.CapacityModes.Applications
+public import TruthCore.Results.Causality.CapacityModes.FromGrounding
 public import TruthCore.Results.Causality.CapacityModes.Solution
 public import TruthCore.Results.Causality.CartesianAdequacy.Solution
 public import TruthCore.Results.Causality.CartesianIdeaOfInfinite.Solution

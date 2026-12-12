@@ -130,3 +130,44 @@ the argument for fullness. Simply adding a new respect meaning
 personal understanding to the dictionary makes its transfer under
 preexistence the very issue. A higher mode preserving the cognitive
 content without sameness of form also remains open.
+
+## From grounding to the named root
+
+[One worked application](../../TruthCore/Results/Causality/CapacityModes/FromGrounding.lean)
+combines the existing results. Read `fromGrounding` in stages.
+
+1. At the reflexive base, `SharedStart` gives an individual from
+   which descent to actual concrete grounds is accessible. A minimal
+   predecessor (possibly the start itself) is an actual root. This
+   already rules out a populated concrete domain in which every member
+   has another actual concrete ground.
+2. With the existence and esse bridges, connected causal graph,
+   joining of forks and composition, `b2110fd9` gives a common root.
+   Uniqueness among actual roots and retention with shared starts
+   give necessary existence (`d516423a`). This excludes a contingent
+   actual root even before ranking. Grounds need only be retained
+   in existence as specified by the premise.
+3. Actuality through being and preexistence give the source all
+   represented acts. The [realized levels route](capacity-grades.md)
+   (`1e2f29d6`) makes every strict excess require a distinguishing
+   act. Thus no bearer exceeds the source. The encoded claim that
+   there is a comparison and every bearer of esse is exceeded fails.
+4. Excluding a distinct cause of a maximum and using the causal graph
+   gives the policy that every maximum causes the others in esse.
+   Together with the remaining attribute and interpretation inputs,
+   `identify` supplies the named root. It has intellect and is free
+   of matter-form composition. This contradicts the material restriction
+   in `IntellectOnlyInMaterialCompositesReading` directly. No uniform
+   inference from immateriality to mind is used.
+
+`Example.joint` runs the whole chain. It starts descent at 1 in the
+one-world example. The chosen scale gives level zero to esse and
+level one to the source's distinctive respect. Treating those as
+the selected pure determinations is stipulated. Only the source
+reaches level one. Both formal capacities are present, so the two
+virtual-case tests for them have no work to do here. Their separate
+force is tested in `5c7d409b`. This model checks compatibility of
+the inputs, including the theological interpretations. It supplies
+no independent warrant for the scale or for applying these premises
+to reality. The contradictions apply to the stated formal theses,
+which a general naturalist or impersonal account need not adopt.
