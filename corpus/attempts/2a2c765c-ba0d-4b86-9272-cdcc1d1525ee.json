@@ -1,0 +1,38 @@
+{
+  "id": "2a2c765c-ba0d-4b86-9272-cdcc1d1525ee",
+  "label": "When do existence facts answer the question about the same individual?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "4db4ef5c-d0ea-4ada-b3f1-3285f43f5785",
+    "88493ec8-3f08-489c-9e96-b37e84aa5f51",
+    "dc56aae5-072d-4881-9fd7-284e717e85d9",
+    "e3912d37-19c6-435e-a352-c7c638da4168",
+    "ef6ba28b-9f42-4798-b939-69429cb34216",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "2aa97789-8e53-4662-9e37-3690fbfe19db"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Distinct tags evaluated on the population give agreement under any assignment of reasons. Identification with inherited labels preserves truth in both directions exactly under agreement. Keeping the old arrows alone gives no path between tags. Copying arrows instead preserves paths in both directions even when agreement fails. In the transmission argument, correct positive answers here and throughout the accessible worlds suffice. The omission model separates agreement from this condition. The false positive model preserves every answer here and all remaining premises without a necessary concrete individual. Changing the designation repairs agreement but loses the requirement on solutions and earlier truths. See docs/notes/existence-designation.md.",
+  "evidence": [
+    "05fa2ed1-66c6-4535-b1a9-35da36f7fc5c",
+    "1777ea96-815d-4bc4-bc9d-14b9b7b814b9",
+    "6c890575-38eb-47df-b164-fbb9e5db8c7c",
+    "f0766ee7-a7d2-4531-8096-c0cbe7a90a6e",
+    "bb2e729e-ab08-4705-829e-96a65a0ea3ef",
+    "b647e4b1-d2a0-49b6-9870-5bffa16af839",
+    "02ea5861-a15a-4c7a-9d8c-ae7855623812"
+  ],
+  "blocker": "For a supplied account, establish why its designated facts agree with the presence of these individuals throughout the relevant worlds. Give reasons that apply to their existence or show that the particular paths keep their explanatory role under the replacement. Agreement in truth alone leaves this open.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

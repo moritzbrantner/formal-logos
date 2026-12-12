@@ -1,0 +1,15 @@
+{
+  "id": "d59aa95d-7353-44b1-ba9a-614a1d5157eb",
+  "label": "A necessary concrete individual from transmission allowing omissions (inference)",
+  "input_statement_ids": [
+    "4db4ef5c-d0ea-4ada-b3f1-3285f43f5785",
+    "e3912d37-19c6-435e-a352-c7c638da4168",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "ef6ba28b-9f42-4798-b939-69429cb34216"
+  ],
+  "output_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "rule": "Read the source in the fact table and transfer its positive answers.",
+  "meaning": "Use the source path theorem with the existence field set to the truth of the designated facts. The graph and reason premises are unchanged. The source is concrete. Its existence fact holds here and at every accessible world. The one direction of agreement gives the same individual at these worlds.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

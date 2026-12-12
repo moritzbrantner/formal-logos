@@ -1,0 +1,98 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.ExistenceDesignation"
+results = "TruthCore.Results.Explanation.ExistenceDesignation"
+
+[[statement]]
+id = "Here and at accessible worlds each true existence fact has its bearer"
+lean = "SoundAt"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+paraphrase = "OPEN analyst premise. At w and at every world accessible from w, for every individual x, if the designated existence fact of x is true there, x exists there. It allows omissions. No reflexivity is assumed."
+
+[[statement]]
+id = "When identifying tagged existence facts with old designations preserves truth"
+lean = "TagTest"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "e8523a80-d3e5-4c00-a168-63ad37471b27", "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae"]
+paraphrase = "Analyst test on any profile with a supplied fact table, designations and reasons. Give each individual a distinct new tag read directly from the population. Agreement with existence holds for any choice of reasons on the enlarged domain. Keeping only old links preserves the old truths and old links but leaves no paths of reasons between tags. Ancestry then fails given a contingent tag. Identifying tags with old designations preserves truth of all facts at all worlds exactly under dfee0762. Copying links along this identification preserves paths between designated facts in both directions. Classically failure of dfee0762 is equivalent to a true designation of an absent individual or a false designation of an existing one at some world."
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+
+[[statement]]
+id = "All answers here correct with a false positive elsewhere, and an omission preserving a root"
+lean = "Example.Controls"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "e8523a80-d3e5-4c00-a168-63ad37471b27", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "1b8baf77-84fa-5513-a138-7fa14840dd87", "e1ff44df-ed97-5990-8424-1abd720f23ea", "baddf770-36bf-542f-bb3c-2297342d5452", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "ea2b66f0-516d-53f5-99fa-098ee4a7138a"]
+paraphrase = "Analyst tests at false. In a profile with no necessary concrete individual and no necessary actual root, the identity designation gives correct answers here and gives a true designation for 0 at the accessible empty world. Factivity, the requirement on solutions and earlier truths, ancestry, a contingent existence fact and the support path premise hold. Using the index plus two as the designation instead restores agreement everywhere, keeps ancestry and a contingent existence fact and loses the requirement on solutions and earlier truths. In a separate profile with every individual necessary, true designations have existing bearers here and throughout the accessible worlds but agreement fails. The requirement on solutions and earlier truths, ancestry, a contingent existence fact, the support path premise and a necessary actual root coexist."
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "7507d645-874d-5434-add8-2f49c2801d36"]
+
+[[argument]]
+id = "Agreement gives correct positive answers here and at accessible worlds"
+theorem = "sound"
+premises = ["dfee0762-9fc0-401b-bdec-11e74a3763d6"]
+conclusion = "Here and at accessible worlds each true existence fact has its bearer"
+axioms = []
+rule = "Restrict the worlds and take the forward direction."
+meaning = "Full agreement gives existence of the individual whenever its designated fact holds at the selected world or one accessible from it."
+
+[[argument]]
+id = "A necessary concrete individual from transmission allowing omissions"
+theorem = "necessaryConcrete"
+premises = ["Here and at accessible worlds each true existence fact has its bearer", "e3912d37-19c6-435e-a352-c7c638da4168", "a96fb7a4-e612-4e87-9df9-aee60b13bb3d", "ef6ba28b-9f42-4798-b939-69429cb34216"]
+conclusion = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Read the source in the fact table and transfer its positive answers."
+meaning = "Use the source path theorem with the existence field set to the truth of the designated facts. The graph and reason premises are unchanged. The source is concrete. Its existence fact holds here and at every accessible world. The one direction of agreement gives the same individual at these worlds."
+
+[[argument]]
+id = "A necessary actual root from transmission allowing omissions"
+theorem = "actualRoot"
+premises = ["Here and at accessible worlds each true existence fact has its bearer", "e3912d37-19c6-435e-a352-c7c638da4168", "a96fb7a4-e612-4e87-9df9-aee60b13bb3d", "ef6ba28b-9f42-4798-b939-69429cb34216", "2aa97789-8e53-4662-9e37-3690fbfe19db"]
+conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Check support in the original profile after transferring positive answers."
+meaning = "The same source is concrete and exists here and throughout the accessible worlds by the one direction of agreement. A concrete ground existing here would give a path of reasons from some such ground by the support path premise. This would give an incoming arrow at the source."
+
+[[argument]]
+id = "Test the identification of fresh tags with supplied existence facts"
+theorem = "designation"
+premises = []
+conclusion = "When identifying tagged existence facts with old designations preserves truth"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare evaluations and lift paths."
+meaning = "Check old facts and new tags separately. Without new arrows no path can end at a tag. Under the separate convention of copying arrows along the identification, project a path or lift it through old intermediate facts. Test failure by classical cases. See docs/notes/existence-designation.md."
+
+[[argument]]
+id = "Compare two designations at the same population and test an omission"
+theorem = "checks"
+premises = []
+conclusion = "All answers here correct with a false positive elsewhere, and an omission preserving a root"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Hold the fact table fixed and test the source inference."
+meaning = "The original answers here survive the shift by two. With the new designation every existence fact has an eligible earlier fact, so the conditions for the root inference cannot all persist. In a second profile the omission still allows every true designation to have an existing bearer. Apply the weaker root theorem there. See docs/notes/existence-designation.md."
+
+[[relation]]
+id = "Full agreement strengthens correctness of positive existence answers"
+subject_kind = "statement"
+subject_id = "dfee0762-9fc0-401b-bdec-11e74a3763d6"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "Here and at accessible worlds each true existence fact has its bearer"
+verification_result_id = "Agreement gives correct positive answers here and at accessible worlds"
+strictness_result_id = "Compare two designations at the same population and test an omission"
+note = "At any chosen world. The profile with every individual necessary separates the converse."
+
+[[relation]]
+id = "Test the identification of fresh tags with supplied existence facts in the root inference"
+subject_kind = "argument"
+subject_id = "Test the identification of fresh tags with supplied existence facts"
+predicate = "tests"
+object_kind = "statement"
+object_id = "dfee0762-9fc0-401b-bdec-11e74a3763d6"
+note = "The tag test isolates truth preservation from the additional choice to copy reasons."
+
+[[relation]]
+id = "Compare two designations at the same population and test an omission in the root inference"
+subject_kind = "argument"
+subject_id = "Compare two designations at the same population and test an omission"
+predicate = "tests"
+object_kind = "statement"
+object_id = "dfee0762-9fc0-401b-bdec-11e74a3763d6"
+note = "Correct answers here can conceal a false positive at an accessible world even when all other premises for the root hold."

@@ -1,0 +1,10 @@
+{
+  "id": "c42905f9-5d32-47cb-bde8-fe9a0a476dad",
+  "label": "Test the identification of fresh tags with supplied existence facts (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "88493ec8-3f08-489c-9e96-b37e84aa5f51",
+  "rule": "Compare evaluations and lift paths.",
+  "meaning": "Check old facts and new tags separately. Without new arrows no path can end at a tag. Under the separate convention of copying arrows along the identification, project a path or lift it through old intermediate facts. Test failure by classical cases. See docs/notes/existence-designation.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

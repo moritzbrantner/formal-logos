@@ -1,0 +1,11 @@
+{
+  "id": "6c890575-38eb-47df-b164-fbb9e5db8c7c",
+  "label": "A necessary actual root from transmission allowing omissions",
+  "argument_id": "3888f2e1-3266-4eca-8e58-da71cdbe4065",
+  "challenge_module": "TruthCore.Results.Explanation.ExistenceDesignation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ExistenceDesignation.Solution",
+  "theorem": "TruthCore.Results.Explanation.ExistenceDesignation.actualRoot",
+  "comparator_config": "results/6c890575-38eb-47df-b164-fbb9e5db8c7c/comparator.json",
+  "status": "solution-present",
+  "description": "The same source is concrete and exists here and throughout the accessible worlds by the one direction of agreement. A concrete ground existing here would give a path of reasons from some such ground by the support path premise. This would give an incoming arrow at the source."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "bb2e729e-ab08-4705-829e-96a65a0ea3ef",
+  "label": "Compare two designations at the same population and test an omission",
+  "argument_id": "c1e69d65-cae7-4923-b105-26a87f168e84",
+  "challenge_module": "TruthCore.Results.Explanation.ExistenceDesignation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ExistenceDesignation.Solution",
+  "theorem": "TruthCore.Results.Explanation.ExistenceDesignation.checks",
+  "comparator_config": "results/bb2e729e-ab08-4705-829e-96a65a0ea3ef/comparator.json",
+  "status": "solution-present",
+  "description": "The original answers here survive the shift by two. With the new designation every existence fact has an eligible earlier fact, so the conditions for the root inference cannot all persist. In a second profile the omission still allows every true designation to have an existing bearer. Apply the weaker root theorem there. See docs/notes/existence-designation.md."
+}
