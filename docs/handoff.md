@@ -318,7 +318,11 @@ cover the local outcome through `c3c961da9`. Lean checked the worked
 application. The two registered diagnostics and their companion
 proofs passed Comparator and NanoDa. The strategy alone went into
 [PR #2456](https://github.com/moritzbrantner/formal-logos/pull/2456).
-The trial findings have no hosted verification.
+The trial findings have no hosted verification. The model test
+`cb9fe0e9` is placed. The conditional result `5945b928` is **planned**.
+Its [connection plan](../corpus/statements/eddb255b-e6a6-4387-925f-7a9660a6aef5.json)
+targets F6. Check actual access and defeat for a basis that lacks a
+prior credential before using this as additional warrant.
 
 ## Previous comparison of assent and suspension
 

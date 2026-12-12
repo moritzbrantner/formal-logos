@@ -11,5 +11,10 @@
   ],
   "disambiguation_ids": [
     "339c6bf8-37f1-5d5e-9f26-3258957443cc"
-  ]
+  ],
+  "connection_plan": {
+    "target_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+    "missing_bridge": "Defend F6 against the prior transfer objection by showing that in a case of actual inquiry the located consideration has a ground for belief that survives the absence of earlier certification. Show why the subject may rely on that ground without assuming the disputed attribution.",
+    "blocker": "The proof already uses the two warrant rules that give F6. Reading F6 back from the witness adds no warrant. The model grants every content warrant and permits the same instance to certify itself. There is no independent check of actual access to the basis or of defeat."
+  }
 }
