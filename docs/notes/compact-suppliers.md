@@ -67,9 +67,25 @@ universal causation, existence and act, the move from causation to
 grounding, grades, actuality at esse, transfer of perfections, component
 exclusion and the naming rule. Their exact IDs are the additional
 premises of [argument `123c8c5d`](../../corpus/arguments/123c8c5d-85e3-44b0-a1be-f4e0dddf3dea.json).
-Those steps impose further restrictions. The models below test the
-argument to the actual root alone. They give no joint witness to the
-additional premises or to `GodExists`.
+
+[`Joint.application`](../../TruthCore/Results/Causality/CompactSuppliers/Joint.lean)
+satisfies every premise of `named` together and applies it to derive
+`GodExists`. All four roles count as concrete and exist at the base.
+Only the source and recipient exist at the other world. Both worlds
+are accessible. The finite inventory has the discrete topology. Grounding
+takes the concurrent table's esse edges between present individuals.
+The source grounds everyone else here, securing overlap and retention.
+The necessary recipient also has the contingent supporter as a ground,
+so `84751fc2` fails even with the additional premises.
+
+The base uses the old grades, causes by respect and component assignment,
+with every role in act in both respects. Generic causes are empty and
+unused. By [`namingScope`](../../TruthCore/Results/Explanation/ProducerTransfer/Applications.lean)
+the naming rule here requires exactly that the predicate include the
+source. The example assigns it to the source alone. This checks joint
+satisfaction. It supplies no independent warrant for the assignment or
+the other premises. The type of `named` promises existence alone.
+The following infinite models test the route to an actual root alone.
 
 ## Changing the recipient
 
