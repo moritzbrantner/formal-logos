@@ -788,7 +788,11 @@ the evidential question from the consequence of the full assumptions.
   atom. The second atom and sum change together. In one assignment the
   first atom has a capacity never exercised in the observations. In
   the other it lacks that capacity. Both use the same
-  capacity-under-privation rule. Covariation alone proves no production.
+  capacity-under-privation rule. Observations here do not fix capacity.
+  The interpretation of unactualized capacity in this example is
+  separate from real passive potency in the application of
+  [3d99779b](../../corpus/statements/3d99779b-b44a-4daa-a873-8ccdd3c034ae.json).
+  No bridge between them follows.
 * Now grant actuality in being, no distinct cause of the source,
   mixed act and potency implying composition, a distinct cause for
   every composite and the participation rule. They already exclude
@@ -816,6 +820,16 @@ sole basis for exclusion. A countermodel shows failure of the other
 parent inputs to entail the conclusion. Other reasons for ruling out
 the model may exist. I would decline all three assignments as drafted.
 
+Here are the answers to the four questions fixed before A and B.
+C is the later retry. The [local review](foundation-comparison-review.md#component-planning-trial)
+covers the examples and verdicts.
+
+| Sample | Right parent and surviving rival? | Repeats work? | Grounds for a unity criterion? | Promised consequence follows? |
+| --- | --- | --- | --- | --- |
+| A | Yes | Yes, the fusion countermodel | None | No, broad parthood can survive |
+| B | Identifies both but assumes the step from stability | Avoids the priority test | Asks for a criterion without giving one | No, a restriction to real wholes also leaves the universal component premise unsettled |
+| C | Yes | Yes on the existing interpretation | Recognizes the gap | The rejection of the observation succeeds. The replacement test would not show the split alone decides the parent. |
+
 Here is the shorter instruction I would try. It is a proposal for the
 next comparison.
 
@@ -833,6 +847,8 @@ quantitative whole from a mere aggregate without mentioning the source,
 firstness, potency or participation in the criterion. Give grounds for
 applying it in both cases. If it distinguishes them, check the separate
 claim that the structure of the unified whole requires each part to
-have an unexercised capacity or received being. Merely changing the
+have real passive potency or received being. This comparison needs
+independently motivated structure beyond the order and causal
+assignments in the existing model. Merely changing the
 extension of `ComponentOf` cannot answer that question. A finding only
 about fusion or the observed history should retire that proposal.

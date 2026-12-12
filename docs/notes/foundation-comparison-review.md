@@ -5137,3 +5137,41 @@ reading. The specific-case proof still uses its own loss test.
 - The "earlier selection test" links `EpisodeGround/Applications.lean`. Name the declaration and its ID there, and confirm that this is the source-credit selection R-minor meant.
 - `ed91d91a` changed its `next_test` but kept its old date and `reviewed_revision`. Refresh both.
 - The new attempts give `935785bb` as `reviewed_revision`. Confirm that it contains these repairs.
+
+## Component planning trial
+
+Independent local challenge by Claude Opus 5.5 at high effort on 6821159f.
+
+ACCEPT WITH QUALIFICATIONS
+
+Scope: revision 6821159f, the supplied diff, samples, retrievals and Lean. Scratch compiled. Nothing was rerun. Not certified.
+
+What holds:
+
+- Item 1 matches the outputs. At edf24d04a, 09c6d5f0 led with the 2026-11-17 receptivity test, 86f10ec3 with Family E, and cb140912 with the unity test. At 96ae4f540 all three show the unity test.
+- Item 2 follows. Repair is a broad-parthood countermodel to the existence-only inputs. That is eleven others, matching C's count. So A's failure branch does not force restricting "component".
+- Item 3 and exercise 1 hold. The observed acts are identical, the capacity differs, and the privation rule is the same.
+- Exercise 2 correctly excludes pot and received at the source from the stated assumptions, without any history.
+- Exercise 3 honestly limits contingent grounding to vacuity.
+- C's countermodel repeats df97b5c9. Declining all three assignments is justified.
+
+Qualifications:
+
+1. "Covariation alone proves no production" overstates exercise 1, which contains no causal relation. Say instead that observed acts do not fix capacity.
+2. Exercise 1 uses the unactualized-capacity reading. The #1603 obligation on 3d99779b excludes that reading in favour of real passive potency, and exercise 2's pot carries real passive potency. Do not present the two as one notion. In the proposed next step, replace "unexercised capacity" with "real passive potency or received being". Otherwise success answers a different split from 86f10ec3.
+3. df97b5c9 has no structure that separates a unified whole from an aggregate. The same bodies are reclassified only by stipulation, as in the third conjunct of Cases. State that any criterion must add independently motivated structure beyond the model.
+4. Report the samples against the four pre-fixed questions. B's "restrict 86f10ec3 to real wholes" also fails question 4 on scope, because the ban quantifies over unrestricted ComponentOf.
+5. Confirm two points: that the anchor component-dependence.md#a-joint-test-of-the-rival resolves, and that 3367bf93 is the existence-only route Repair matches.
+
+No further recheck is needed beyond these wording repairs.
+### Coordinator response
+
+Applied the wording qualifications, distinguished the two readings of
+potency and added the four-question comparison. The first exercise
+concerns only the capacity interpretation. The second takes the
+potency predicate as supplied. The application of 3d99779b requires
+real passive potency. The judgment about whether to dispatch remains
+unchanged. Confirmed the heading “A joint test of the rival” and the
+premises of the existence-only argument 3367bf93. Its component ban
+is the one omitted in the model. The extra local checks of fc46b7f9
+and b4b6c780 are exercises only.
