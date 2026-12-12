@@ -1,0 +1,12 @@
+{
+  "id": "661fd5c4-27ce-44ea-939f-685d9fffdb78",
+  "label": "Each selected event is accessible under productive steps",
+  "term": "termination of selected productive histories",
+  "definition": "For each source and selected event the event is accessible under exercised contributor steps. This allows different lengths of paths and leaves other events unrestricted.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.LearningOrigin.Terminating",
+  "definition_ids": [
+    "7b20df90-a3d9-41c7-be8b-1d2beb5b995a"
+  ],
+  "note": "Analyst formulation. See docs/notes/learning-origin.md for the open application and limits."
+}

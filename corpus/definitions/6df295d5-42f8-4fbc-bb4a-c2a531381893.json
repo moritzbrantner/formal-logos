@@ -1,0 +1,12 @@
+{
+  "id": "6df295d5-42f8-4fbc-bb4a-c2a531381893",
+  "label": "An initial event of a productive history",
+  "term": "initial event in a productive history",
+  "definition": "An event that reaches the selected event by zero or more exercised contributor steps and has no exercised contributor step into it. The selected event itself can qualify. This is relative to the supplied record.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.LearningOrigin.FirstInput",
+  "definition_ids": [
+    "7b20df90-a3d9-41c7-be8b-1d2beb5b995a"
+  ],
+  "note": "Analyst formulation. See docs/notes/learning-origin.md for the open application and limits."
+}
