@@ -88,7 +88,9 @@ public import TruthCore.Explanation.ProducerCapacities
 public import TruthCore.Explanation.ProducerRoot
 public import TruthCore.Explanation.ProducerTransfer
 public import TruthCore.Explanation.RecipientReports
+public import TruthCore.Explanation.RecipientReturn
 public import TruthCore.Explanation.RestrictedBruteness
+public import TruthCore.Explanation.RootAlternation
 public import TruthCore.Explanation.SelectionCoverageBoundary
 public import TruthCore.Explanation.SignalGuidance
 public import TruthCore.Explanation.SignalReason

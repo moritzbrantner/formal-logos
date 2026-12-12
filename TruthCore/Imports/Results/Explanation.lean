@@ -96,8 +96,13 @@ public import TruthCore.Results.Explanation.ProducerRoot.Solution
 public import TruthCore.Results.Explanation.ProducerTransfer.Applications
 public import TruthCore.Results.Explanation.ProducerTransfer.Solution
 public import TruthCore.Results.Explanation.RecipientReports.Solution
+public import TruthCore.Results.Explanation.RecipientReturn.Solution
 public import TruthCore.Results.Explanation.RepresentedOccurrence.Solution
 public import TruthCore.Results.Explanation.RestrictedBruteness.Solution
+public import TruthCore.Results.Explanation.RootAlternation.Coverage.Naming.Applications
+public import TruthCore.Results.Explanation.RootAlternation.Coverage.Naming.Solution
+public import TruthCore.Results.Explanation.RootAlternation.Coverage.Solution
+public import TruthCore.Results.Explanation.RootAlternation.Solution
 public import TruthCore.Results.Explanation.SelectionCoverageBoundary.Controls.Solution
 public import TruthCore.Results.Explanation.SelectionCoverageBoundary.Coverage.Solution
 public import TruthCore.Results.Explanation.SelectionCoverageBoundary.FalseFactivityFailure.Solution
