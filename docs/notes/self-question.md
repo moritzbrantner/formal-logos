@@ -9,8 +9,9 @@ Analyst reconstruction for #143 and #2145, attribution deferred.
 ## The route to intellect
 
 Take the question “Does this bearer have an actual concrete ground?”
-The recipient and the source face the same question about themselves.
-They have opposite correct answers. Transmitting an ability to grasp
+In the two-bearer control the recipient and the source have opposite
+correct answers. The recipient premise alone says nothing about an
+edge in the actual grounding relation. Transmitting an ability to grasp
 truth cannot work here by copying the recipient's affirmative answer.
 
 * `9f67ce0b` supplies `00d02e10`. Every actual root must efficiently and
@@ -43,8 +44,9 @@ truth cannot work here by copying the recipient's affirmative answer.
 `59689722` tests every source range of apprehension and every assignment
 of its own answer in a two-bearer interpretation. The source alone
 has no ground. The subject matter and grounding relation fix correctness.
-The range of answers entertained cannot classify which bearer has a ground,
-since both can entertain both answers. The recipient always has evidence
+When the source entertains all four contents, observing just which
+answers each bearer entertains about itself cannot classify which has
+a ground. Both can consider either sign. The full ranges still differ. The recipient always has evidence
 for its dependence. Either subject apprehending that answer about the
 recipient has a basis for it. For the source's own correct answer a
 corresponding basis must be supplied separately.
@@ -75,13 +77,15 @@ frame a yes-or-no question, entertaining a denial preserves the subject
 and the issue. This supports reversal for such thinkers. It leaves access
 to that subject a substantive condition.
 
-An impersonal producer can account for the occurrence of understanding
-through powers realized in an organized effect. Knowing depends on the
-organization of information within the recipient, whereas making such
-organization possible need involve no use of that information by the
-producer. This distinction between what is produced and what the source
-itself does puts pressure on the extension of `191395d0` to wisdom.
-It leaves open whether total giving of esse demands more than production.
+The impersonal rival proposes that a producer supplies the means
+for understanding and that the organized recipient exercises the
+capacity. A producer can supply information to a recipient that uses it
+to distinguish two conditions without making that distinction itself.
+This separates the functions of providing information and using it.
+The rival still owes an account of why the recipient genuinely
+apprehends anything. The distinction gives a reason to challenge the
+extension of `191395d0` to wisdom on productive evidence alone.
+Whether total giving of esse demands more remains open.
 See [capacity modes](capacity-modes.md) and
 [self-apprehension and reception](self-apprehension-and-reception.md).
 
@@ -95,5 +99,6 @@ evidence concerns. I provisionally favor the inference to a capacity for
 a correct answer once genuine self-directed questioning is admitted.
 I find the inference from understanding an effect alone to grounded
 self-knowledge insufficient. Reconsider if understanding the giving itself
-requires representing oneself as its agent and supplies evidence excluding
-a further ground. Test those two requirements separately.
+supplies grounded apprehension of oneself as its agent. That could
+already witness the existential conclusion `NOESIS_2`. Evidence against
+a further ground is a separate demand of the particular question here.
