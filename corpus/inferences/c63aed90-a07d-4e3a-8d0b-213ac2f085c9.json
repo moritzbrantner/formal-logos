@@ -1,0 +1,10 @@
+{
+  "id": "c63aed90-a07d-4e3a-8d0b-213ac2f085c9",
+  "label": "Compare the instructions of the source and the supporter (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "f898dfac-f1e6-49c8-bf61-cf13ef24bdf5",
+  "rule": "Compare the same tests under a change of bearer",
+  "meaning": "Check which restrictions are apprehended in each model. Compare the records for all admitted tests and use the criterion for equal evidence to test identification of the source.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

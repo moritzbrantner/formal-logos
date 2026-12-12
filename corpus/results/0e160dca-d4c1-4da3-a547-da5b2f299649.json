@@ -1,0 +1,11 @@
+{
+  "id": "0e160dca-d4c1-4da3-a547-da5b2f299649",
+  "label": "NOESIS_2 from the instructions that set the end",
+  "argument_id": "6ed28284-3020-472f-b44f-c40059dcf547",
+  "challenge_module": "TruthCore.Results.Causality.EndSetting.Challenge",
+  "solution_module": "TruthCore.Results.Causality.EndSetting.Solution",
+  "theorem": "TruthCore.Results.Causality.EndSetting.rootsByDirection",
+  "comparator_config": "results/0e160dca-d4c1-4da3-a547-da5b2f299649/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/end-setting.md."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "09a42242-0a7f-430c-801a-89827debf6da",
+  "label": "Access to who gives esse by testing which instruction sets the end (inference)",
+  "input_statement_ids": [
+    "298dc2a1-2b8f-4ca0-a24e-10911dd6ccd0",
+    "90e29bce-e5b6-4f98-9b98-e2befe7f8d43",
+    "c2019cb2-540d-4053-9efb-e6ed840ca41a"
+  ],
+  "output_statement_id": "721c403d-0f4a-46c1-83da-6ce4c402127d",
+  "rule": "Test for agreement with the governing end",
+  "meaning": "Each bearer of the role matches the governing end in both tests. Any candidate matching in both therefore agrees with this bearer in both and is that bearer. The subject has grounded apprehension of each restriction.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

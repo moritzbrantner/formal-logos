@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.EndSetting.Challenge",
+  "solution_module": "TruthCore.Results.Causality.EndSetting.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.EndSetting.accessFromDirection"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

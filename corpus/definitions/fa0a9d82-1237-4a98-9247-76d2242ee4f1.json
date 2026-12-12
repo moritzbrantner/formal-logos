@@ -1,0 +1,10 @@
+{
+  "id": "fa0a9d82-1237-4a98-9247-76d2242ee4f1",
+  "label": "Candidates who give the instruction that matches the governing end",
+  "term": "Candidates who give the instruction that matches the governing end",
+  "definition": "Each test assigns one of two ends to each candidate by membership in a set. A candidate matches when it belongs to that set if and only if the first end governs. Which end governs for that recipient and the one carrying out the instruction is given. This says nothing about success in reaching the end.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.EndSetting.matchesEnd",
+  "definition_ids": [],
+  "note": "Analyst formulation. See docs/notes/end-setting.md."
+}
