@@ -29,6 +29,7 @@ public import TruthCore.Results.Logic.CorrectionSubject.Applications
 public import TruthCore.Results.Logic.CorrectionSubject.Evidence.Solution
 public import TruthCore.Results.Logic.CorrectionSubject.Solution
 public import TruthCore.Results.Logic.CorrelatedTestimony1396.Solution
+public import TruthCore.Results.Logic.CredentialPriority.Solution
 public import TruthCore.Results.Logic.DarwinianEpistemicDebunking.BasisDefeat.Solution
 public import TruthCore.Results.Logic.DarwinianEpistemicDebunking.CrossHistory.Solution
 public import TruthCore.Results.Logic.DarwinianEpistemicDebunking.Solution

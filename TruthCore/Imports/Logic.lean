@@ -28,6 +28,7 @@ public import TruthCore.Logic.CorrectionCriterion
 public import TruthCore.Logic.CorrectionSubject
 public import TruthCore.Logic.CorrectionSubject.Evidence
 public import TruthCore.Logic.CorrelatedTestimony1396
+public import TruthCore.Logic.CredentialPriority
 public import TruthCore.Logic.DarwinianEpistemicDebunking
 public import TruthCore.Logic.DarwinianEpistemicDebunking.BasisDefeat
 public import TruthCore.Logic.DetectorReturn
