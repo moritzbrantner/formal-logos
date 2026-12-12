@@ -117,11 +117,17 @@ about a change to the existence of the thing changed. See the
 [distinction of effects](actuality-esse-research.md#10-can-a-producer-withhold-being-from-the-very-actuality-it-produces).
 
 The strongest case for the entry restriction concerns a cause whose
-productive actuality is precisely its received act of being. If each
-further exercise draws productively on some actuality of that bearer,
-a record with all inputs elsewhere cannot fully supply that exercise.
-A native operative principle taken as primitive would also need to be
-excluded. The ordinary contrast between an uncharged and a charged
+productive actuality is precisely its received act of being. For each
+event of B outside esse on a productive path to C's esse, the proponent
+must rule out both intrinsic supply and every complete derivation from
+records that use no B event as a contributor. Finding B's contribution
+in one record leaves other records open. [Result 84b8b55f](exercise-alternatives.md#which-records-were-exercised)
+illustrates this with a cut at the bearer's existence. Here, if two
+exercised records supplied the same power, one from B's being and the
+other from A's independently supplied drive, the latter would
+survive the cut even though B's being contributed through the former.
+
+The ordinary contrast between an uncharged and a charged
 device supports investigating this origin. It gives little reason to
 exclude every distinct operative principle. Even the separate gift
 row lets A supply the operative power while violating the restriction.
