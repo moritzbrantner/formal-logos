@@ -9,9 +9,9 @@ open TruthCore.Explanation.ValueCapacity
 open TruthCore.Explanation.AbstractValueFoundation
 open TruthCore.Causality.BruteFoundationBoundary (NecessaryConcreteAt)
 
-section
+section Bounds
 variable {W B : Type} [DecidableEq B] {k : Nat}
-  (V : ValueAccount W B (Population B k)) (rank : B → Nat)
+variable (V : ValueAccount W B (Population B k)) (rank : B → Nat)
 
 theorem required (members : Members V) (positive : Positive V)
     (priority : Priority V rank) (b : B) (fits : Fits k rank b)
@@ -84,7 +84,7 @@ theorem allOfGains (members : Members V) (positive : Positive V) (hk : 0 < k)
     exact (members x a).not.mp absent) step
   exact hx y hy
 
-end
+end Bounds
 
 theorem criteria : Criteria := by
   intro W B inst k V rank
