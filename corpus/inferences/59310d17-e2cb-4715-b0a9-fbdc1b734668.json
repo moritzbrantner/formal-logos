@@ -4,7 +4,7 @@
   "input_statement_ids": [],
   "output_statement_id": "defbf7a7-62b8-45d1-a4ab-6b741c0c6224",
   "rule": "Exhibit a joint interpretation",
-  "meaning": "Keep the atom as source and count both supply and proper parthood as grounds and as simple priority. The component disjunction fails with every other input of the dependence derivation true. All inputs of 3367bf93 except the component ban hold with the name predicate empty.",
+  "meaning": "Keep the atom as source and count both supply and proper parthood as grounds and as simple priority. The component disjunction fails while every other input of the derivation of cb140912 holds. All inputs of 3367bf93 except the component ban hold with the name predicate empty.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

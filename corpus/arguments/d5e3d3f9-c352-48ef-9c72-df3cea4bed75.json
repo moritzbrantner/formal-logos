@@ -6,7 +6,7 @@
   "inference_ids": [
     "59310d17-e2cb-4715-b0a9-fbdc1b734668"
   ],
-  "meaning": "Keep the atom as source and count both supply and proper parthood as grounds and as simple priority. The component disjunction fails with every other input of the dependence derivation true. All inputs of 3367bf93 except the component ban hold with the name predicate empty.",
+  "meaning": "Keep the atom as source and count both supply and proper parthood as grounds and as simple priority. The component disjunction fails while every other input of the derivation of cb140912 holds. All inputs of 3367bf93 except the component ban hold with the name predicate empty.",
   "definition_ids": [
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "f825624c-78af-5df8-ba76-c9ef691eb9af",

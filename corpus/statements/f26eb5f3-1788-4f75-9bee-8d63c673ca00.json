@@ -1,7 +1,7 @@
 {
   "id": "f26eb5f3-1788-4f75-9bee-8d63c673ca00",
   "label": "Compare a source below the sum with a source identical to it",
-  "paraphrase": "On nonempty subsets of two atoms with unrestricted fusion, an atom can give being to all others and enter composition. The sum as source can meet component dependence while lacking a distinct cause. Also test a mere aggregate with no composition edges.",
+  "paraphrase": "On nonempty subsets of two atoms with unrestricted fusion, an atom can give being to all others and enter composition. The sum as source can give esse to all proper parts while lacking a distinct cause. Also test a mere aggregate with no composition edges.",
   "lean_declaration": "TruthCore.Causality.ComponentDependence.Control.Cases",
   "definition_ids": [
     "d634b5ce-4e32-4e9e-8add-464fd0d07fea",

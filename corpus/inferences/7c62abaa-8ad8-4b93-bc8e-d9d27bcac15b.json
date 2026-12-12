@@ -9,7 +9,7 @@
   ],
   "output_statement_id": "cb140912-a6dc-4e7a-a21c-be1d5a6e5804",
   "rule": "Separate potential and participated components",
-  "meaning": "An actual component in potency is composite under the mixed act and potency premise, so has a distinct cause. A participated component already has such a cause under the participation premise.",
+  "meaning": "An actual component in potency is composite under the mixed act and potency premise, so has a distinct cause. A component with esse by participation already has such a cause under the participation premise.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }
