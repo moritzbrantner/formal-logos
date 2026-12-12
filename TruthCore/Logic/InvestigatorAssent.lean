@@ -30,7 +30,7 @@ def inputs {Ω W B V T R : Type} (m : Ω → Profile W B) (w : Ω → W)
     (G : Ω → GradesFrame V B T R) (part : Ω → B → B → Prop) (name : Ω → B → Prop) :
     Fin 11 → Set Ω :=
   ![{s | NecessaryActualRootAt (m s) (w s)},
-    {s | ExcludedMiddle},
+    {_s | ExcludedMiddle},
     {s | SimplyPriorIsActualConcreteGround (m s) (w s) (G s).PriorSimply},
     {s | MaximumInBeingCausesAllBeingsReading
       (G s).InAct (G s).MoreIn (G s).CausesIn (G s).esse},
