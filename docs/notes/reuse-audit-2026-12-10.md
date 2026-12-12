@@ -293,3 +293,155 @@ new theorem's `proof_theorems`. For the import comparison run
 export. Keep rows whose `source_result_id` and `result_id` are both
 current. Count each ordered pair once. The wider library of unregistered
 lemmas, sources, research notes and attempts has no such denominator.
+
+## 10. Did the trial strengthen the case for God?
+
+**It improved the defense of one inference. It left the comparison
+between theism and its strongest alternatives where it started.**
+I would keep the [method](../systematic-corpus-loop.md#from-a-disputed-premise-to-a-conclusion)
+and change the way the coordinator picks and evaluates assignments.
+The changes proposed below are recommendations for the next trial.
+
+### What we actually tested
+
+The coordinator chose a question about `56f68b40`. Could a challenge
+to reasons for belief undermine the premise that something concrete
+exists? Two Claude Opus 5.5 workers at high effort investigated the
+credential objection and the occurrence of doubt separately. They saw
+the same main-line evidence and method at `672b0066e`. Their exploratory
+proofs compiled. The comparison with earlier work includes local
+results at `53e65c0a4` beyond their checkouts. In particular,
+[the existing assent test](investigator-assent.md#is-anything-concrete-present)
+already favored affirmation on the inclusive reading. I should have given
+the workers the relevant local proofs alongside the main-line baseline.
+
+The question tested the ability to combine old results, challenge a
+repair and return to an earlier decision. It was a poor test of whether
+we can distinguish theism from an account that grants real thinking
+and explains it physically. The [earlier assessment of this very
+route](esse-root-leaves.md#g-overall-provisional-judgment-route-level-judgment-revision-conditions-and-next-test)
+already judged the population premise strongly supported locally and
+identified a different obstacle. That selection was the coordinator's
+responsibility.
+
+| Comparison | Before | What survived review |
+| --- | --- | --- |
+| Can a warrant theorist require a prior reason for every credential? | `97736a08` excluded the whole bundle. A model dropped prior transfer. | [The joint test](credential-repair.md) rules out extending that model under both warrant rules. Its replacement works but allows self-certification. With the rules retained, the problem is priority even though the credential has reasons. |
+| Must the investigator identify the same bearer in every interpretation? | Earlier work already allowed an episode to supply the witness. | The second worker mostly recovered that option. The [integrated example](inquiry-presence.md#does-losing-belief-reasons-cost-the-argument-its-first-witness) tests changing witnesses under one standard. Assent alone survives in the pair. All answers survive if the empty inventory is admitted too. |
+| Which answer about God should the investigator prefer? | The first premise had local support. Causal reach and identification remained in dispute. | Same judgment. Neither agent supplied a reason to change the comparison between accounts that grant the first premise. |
+
+The implementation worker weakened a frozen existential target to
+double negation. The coordinator rejected that change and retained
+the constructive proof as a separate result within the new challenge.
+The stronger proof takes excluded middle explicitly, just as the
+parent already does. The [review record](foundation-comparison-review.md#credential-priority-and-assent-in-performed-doubt)
+also distinguishes a permission to answer under an external standard
+from an attributed reason to believe. The integrated comparison
+and these corrections are coordinator work. This was one deliberately
+small experiment without a control team. It cannot establish that the
+new instructions outperform the old ones.
+
+### Follow the effect to the conclusion
+
+The first step in [the parent argument](../../TruthCore/Results/Causality/GradesAtBeingRoutes/Solution.lean#L91)
+uses population together with non-trapping, grounding of contingent
+individuals, excluded middle and the priority correspondence to
+obtain a necessary first root. The remaining proof has to identify
+that root with the relevant maximum, secure causal reach, transfer
+perfections and justify applying the name. The present trial changes
+no input after population. Both proposed witnesses use the same
+classification commitment. The occurrence argument uses the
+in-act interpretation of concreteness. Carrying it forward requires
+keeping that interpretation on the same domain. Neither an episode
+nor its thinker is thereby identified with the root.
+
+There is a useful check further downstream. In the
+[earlier comparison with a necessary root](investigator-assent.md#tests-and-present-assessment)
+both assignments grant that root. One credits the source with the
+recipient's being through an intermediary. The other gives credit
+only to the immediate cause. The answers about God differ by
+construction. Of the premises in that test only the rule about a
+maximum causing the being of each other bearer varies. This is a
+**sibling** argument (`3072e9df`). It accepts a grounding path where
+the selected parent requires a direct ground. It illustrates the
+remaining disagreement. It is neither a countermodel to the full
+parent bundle nor evidence for which causal reading to choose.
+
+If the trial disappeared, the prior answer on population and the
+outstanding disagreement would both remain. What we would lose is
+the ability to diagnose a specific failed repair and to demonstrate
+the mixed-witness decision. Keep those findings. The
+[connection plan](../../corpus/statements/eddb255b-e6a6-4387-925f-7a9660a6aef5.json)
+explains why deriving F6 again from a witness obtained using its own
+warrant assumptions would add no support.
+
+A cumulative case can improve without defeating a worldview in a
+single step. For example, an account can explain two phenomena
+separately yet require incompatible commitments to explain them
+together. Conversely, if its same underlying commitment explains
+both, that success belongs in its favor. The
+[existing assent proof](investigator-assent.md#what-would-justify-assent)
+already distinguishes the risk of a shared error from the remaining
+risks conditional on the common ground. The trial supplies no new
+evidence for the weights in that test.
+
+### Proposed instructions for the next assignment
+
+The existing method already asks workers to return to the parent.
+Change what the coordinator must show **before** dispatch and what
+counts as a reason to stay on the question.
+
+1. **Give the rival the proposed result in advance.** Start from the
+   best current account on each side, including local checked work.
+   If both can grant the target, name the further commitment that
+   makes the conjunction matter. A shared premise can still supply a
+   needed witness, resolve a real objection, or join another argument
+   to force a new consequence. If none applies, move to the first
+   consequential difference. Explain why this assignment takes
+   precedence over the existing obstacle.
+2. **Ask for contrasting predictions on the same case.** Give the
+   workers the same individuals, evidence, definitions, prior results
+   and parent theorem. Have one derive the best positive case and one
+   construct the strongest surviving account with its own positive
+   explanation. Each should try to break its own argument. If a
+   meaning must change, test the bridge explicitly.
+3. **Require a reason to choose.** Identify the disputed assumption
+   that produces the difference. Seek support from outside the
+   inference in dispute, including ordinary grounds or a commitment
+   the rival already defends. Apply the same standard to the reversal.
+   Check the consequence in Lean and test suspension separately.
+   Preserve the original target when proof search fails. Give a
+   weaker result a separate statement and test whether it still
+   suffices.
+4. **Compare the case with and without the finding.** Which rival
+   survives, what additional commitment does it require, and what
+   reason is there to resist that commitment? Which conclusion is now
+   preferable, under which assumptions? Identify any premise the
+   alternative derivations share. Trace the effect both to the
+   immediate parent and to the case for God. Record whether a gap
+   was closed, relocated, or only described more precisely. A credible objection can lose force or one
+   account can gain a comparative advantage even while outright
+   assent remains premature. If neither the reasons nor the judgment
+   changes, retain the diagnostic and move to another question unless
+   a specific further test could change the comparison.
+
+### A better next brief
+
+Grant an actual source, a real intermediary and a recipient. Hold
+fixed what the source supplies. Can the intermediary make an
+independent contribution to the recipient's **being**, or does the
+source's contribution extend through it? Start from the
+[existing exercise comparison](exercise-composition.md#provisional-judgment)
+and the [alternative supply test](exercise-alternatives.md#which-records-were-exercised).
+They already distinguish an exercised contribution from one held in
+reserve. Repeating that distinction earns no further support.
+
+Seek a reason why, in the chosen case, credit should extend or stop.
+Test the strongest account that grants dependence of the intermediary
+but denies dependence of this exercise. Show separately what follows
+for `da09703b` in the path argument and for `d9fad785` together with
+`cb1cdea9` in the direct argument. A case of transmitting work does
+not establish transmission of being. A favorable instance cannot
+establish a universal. A supported obstacle to either direction
+would change what we should pursue next. This is a proposed test,
+not a new selection of a research lane.
