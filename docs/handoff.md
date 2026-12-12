@@ -38,9 +38,11 @@ With coverage and the shared background, it requires assent on the
 first two and rejection of universal spacetime parthood. The added
 exercise depends on local work and is outside the registered results.
 
-The [middle unit comparison](notes/uniform-portion.md)
-([qualified review](reviews/pr-2458.md) at `7872082f5`, Lean unchanged since `67de59315`)
-adds a different support option for `cb140912` via actual overlapping
+The [middle unit comparison](notes/uniform-portion.md) merged in
+[PR #2458](https://github.com/moritzbrantner/formal-logos/pull/2458)
+as `b3745f44c` after the [checks](https://github.com/moritzbrantner/formal-logos/actions/runs/48992203792)
+on `7aff29744` and [qualified review](reviews/pr-2458.md) at `7872082f5`.
+It adds a different support option for `cb140912` via actual overlapping
 portions. If bounds suffice for actual portions and overlap supplies
 common material, the distinct-cause and composition premises exclude a
 first source of that kind. Gapless extent alone leaves the adjacent

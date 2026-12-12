@@ -59,8 +59,8 @@
     "note": "docs/notes/uniform-portion.md#investigators-decision",
     "reviewed_revision": "7872082f5337abb3c5b0bc85ceb1155ce64b1acb",
     "review": "accepted_qualified",
-    "publication": "published",
-    "evidence": "PR-2458 and docs/reviews/pr-2458.md, qualified re-check of 7872082f5. Lean unchanged since 67de59315. Local Lean, Comparator, NanoDa, binding and unused-premise checks passed. The interval supplier has an assigned location. Physical application and the seven shared premises remain open here. Local next-test link to the separately reviewed exercise 95e1cce1, unchanged PR judgment.",
+    "publication": "merged",
+    "evidence": "PR-2458 and docs/reviews/pr-2458.md, qualified re-check of 7872082f5. Lean unchanged since 67de59315. Local Lean, Comparator, NanoDa, binding and unused-premise checks passed. The interval supplier has an assigned location. Physical application and the seven shared premises remain open here. Local next-test link to the separately reviewed exercise 95e1cce1, unchanged PR judgment. PR #2458 merged as b3745f44c after CI run 48992203792 on 7aff29744. The merge tree matches that head. The follow-up exercise remains local.",
     "supersedes": "None. Extends the fusion comparison of 257a232b to a material coordinate and tests the additional uniformity assumption. Its priority and mere fusion assessments retain their scopes."
   }
 }
