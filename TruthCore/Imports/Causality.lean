@@ -67,6 +67,7 @@ public import TruthCore.Causality.ComingToBeHorns
 public import TruthCore.Causality.CommonPriority
 public import TruthCore.Causality.CompactAncestry
 public import TruthCore.Causality.CompactGrades
+public import TruthCore.Causality.CompactSuppliers
 public import TruthCore.Causality.ComparativeFoundation
 public import TruthCore.Causality.ComparativePerfectionScale
 public import TruthCore.Causality.CompleteCauseContributorCover
