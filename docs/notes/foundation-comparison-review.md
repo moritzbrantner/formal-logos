@@ -4723,3 +4723,57 @@ The revised synthesis specifies other bearers **in act at esse**. I accept the s
 # Delta review of the joint assent illustration at dc6d8caca
 
 **ACCEPT.** I ran `combinedRisk` in all three modes in `docs/visuals/investigator-assent.html` and matched all ten `steps.risk` excerpts to the cited Lean files and lines at accf70d79. The display agrees with 738792eb and 198fa23d. The squares represent probability mass. Inputs 3 and 10 fail on separate 5% portions because the full description requires the same unique maximum to have universal causal reach at esse. With the other nine inputs true throughout, the conjunction and the original conclusion each risk 10% error. Suspension wins at 7.5% and assent at 12.5%. Extending the name in the immediate case leaves every input unchanged and lowers only the conclusion's risk to 5%, so at 7.5% the two judgments diverge. The illustration identifies the weights as illustrative and the extension as a test of the naming predicate. No further findings.
+
+---
+pr: pending
+title: Necessary actual roots through grounds and reasons, actual-root naming and the recipient test
+kind: full
+reviewed: fd38117c1 and bd3a0182f challenge against 8d9f2a503, 7eaf69f05 re-check with revised investigator-assent sections
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check at 7eaf69f05)
+repairs: Premise scopes, path comment, sense label, naming and joint assent wording re-checked at 7eaf69f05.
+records: 3324f1d5, 6da23578, 6f171628, 71837540, 78d03cfa, 94bd374d, c84a2597, e8643799, a9eed088, 01ac3a32, 3eb9b762, 93c6a467, b21bfb60, b2b861ff, b85da180, c5af230f, d09640c8, 1d5904e5, 3be1ef64, 9d9c4917, 9f41becb, b3e2a09e, c7422f53, d4bbdb09, 08658caa, 33891bcc, 579534a2, c23fc3f5, ef53fb5e
+---
+
+# Independent semantic challenge of the mixed priority comparison
+
+I read both vocabularies, the Challenges, Solutions and Applications, the four specs and their records, attempt `e8643799`, `docs/notes/root-alternation.md` and the proposed sections of `docs/notes/investigator-assent.md`. This was a read-only semantic review. I did not rebuild, bind or certify the results. Attribution is deferred.
+
+## Repairs
+
+**P1 · Preserve the scope of the registered premises.** In `root-alternation.md` lines 67–71 and the draft “Can the recipient explain the source?” lines 55–59, “factive and well-founded here” leaves out part of `b0a92232`. The bound `FactiveWellFoundedAt` requires factivity at **every** world and well-foundedness at the selected world. A false reason elsewhere can violate the former while passing both local tests. Use that distinction explicitly in both places. The proof uses local instances, but no weakening of the registered premise was certified.
+
+In that draft and the common ancestry paragraph (lines 26–29), restrict `ba3f021c` to a positive path of actual concrete grounds for a distinct cause **of the esse of an actual concretum**. Also restrict `9fbbce8d` to contingent non-existence-fact reasons **for an existence fact here**. A reason for a choice need satisfy no such producer condition. This matters because the target of the incoming path in `reasonAtRoot` is the concrete root, while the recipient identified in `recipientReason` need only be present. The latter gets actuality in esse by `0436de86`. There is no general grounding-path requirement for nonconcrete recipients. Preserve the explicit distinct-fact qualification of `33891bcc` when summarizing the rule outside this application.
+
+**P2 · Remove an exclusivity implication.** The doc comment of `Coverage.onPaths` (lines 26–27) says “only in the profile” recording positive paths. The theorem establishes direct correspondence on `paths m`. It allows direct edges in the original profile as well. In the worked fork, source to middle is already direct and source to recipient is mediated. Say “A positive path for a distinct cause of an actual concretum gives a direct edge in the profile of paths.” Leave the theorem unchanged.
+
+**P2 · Make the synthesis independently legible and keep the assent claim conditional.** Spell out A, B and C at first use with `56f68b40`, `dfee0762`, `a96fb7a4`. The prose headings of the current note do not assign these letters. In lines 11–12 the intermediate individual must be actual and concrete and every grounding step must use an actual concrete ground. In lines 33–41 replace “only needs actual roothood” with “actual roothood suffices in place of necessary roothood with the other inputs fixed”. For the joint test, a sufficient bound on joint success works. High enough confidence in the original conjunction already supplies a lower bound for the weaker one, since a necessary actual root is an actual root. The threshold comparison gives no universal requirement to assess frequencies for every reason to assent. Say that the joint test used the original inputs and that the weaker conjunction can also be assessed under that standard. In `root-alternation.md` line 24 use the indexed label `CONCRETE_AND_ABSTRACT_6` from `623ddbf6` and `producer-root.md` in place of the older shorthand `CONCRETE_6`. The calibration caveat is correct.
+
+## Consequences, placement and reuse
+
+- `b3e2a09e` uses agreement, `b0a92232` and `a96fb7a4` to reach an actual concrete existence fact by a positive path for **each** contingent root. The descent can stop at a contingent concrete bearer. `LocalDescent.actualRoot` (`04f1fcc5`) and `ContributionDescent.actualRoot` (`b647e4b1`) instead select a source and use `2aa97789`. The new `links` (`a9eed088`) composes reflexive ground ancestry and positive reason ancestry at one bearer, on the subtype of actual roots. Neither leg licenses inserting edges in the other relation.
+- `1d5904e5` takes population, agreement, `c23fc3f5`, access, `ef53fb5e` and `579534a2`. It instantiates finite ancestry (`a4558f9c`) on those arrows and calls `WorldSourceRegress.sourcePath_of_acc`. An incoming arrow is forced if the selected source fails to persist. `regress` uses `source_or_regress` and can be vacuous on an empty root roster. `fromProducers` calls `ExistenceAncestry.ofProducers` (`64b4d442`) and `ContributionDescent.sourceOnPath` for the start. It never equates that source with the root. `9d9c4917` gives finite ancestry from uniqueness alone, allowing self-return.
+- `d4bbdb09` uses an actual root, excluded middle, `da09703b`, `0436de86`, `ba3f021c` and `e4e6b0cd`. It applies `ActualCommonRoot.commonRoot` (`4789c548`) on paths, preserves roots by `DirectRootSupply.rootIff` and returns to the original graph via `0dcb0397`. The projections `273fb2d3` and `a53edd5b` concern this same grounding relation.
+- `9f41becb` changes the first premise of `3072e9df` alone. `1684273d` has direct correspondence and a broader maximum rule. The new proof uses `maximumEqualsActualRootAtBeing`, `maximumExistsOfExistingRootAtBeing` and `reducedDescription` (`15af2b49`). `named` identifies the very supplied witness. `8626f8a5` records only existential GOD_4 via the open GOD_1 bridge `1ec205ed`. The distinct stronger route `8852e70b` and `e947aeb2` retains NECESSARY_2 at that witness.
+- `3be1ef64` adds agreement, `b0a92232`, `769f6038`, `9fbbce8d` and `33891bcc` to the coverage inputs. A necessitating direct reason fails at the very world lacking the root. A non-existence-fact exercise gives either a reason cycle or a positive path into the root. In the remaining branch well-foundedness distinguishes the facts, hence also the bearers. The root causes the recipient's esse in CAUSE_2. Agreement gives absence of that recipient at every accessible absence of the root. The new rule ranges over eligible pairs, beyond roots, and prohibits this direct conjunction. `NoReturn` instead tests composite paths between roots with no entailment or joint absence requirement.
+- The placement gate passed against `8d9f2a503`. The derivations target `d516423a`, `8626f8a5` and their premises. `c7422f53` is a diagnostic via `d09640c8`. Nothing here warrants closing a premise. The reuse gate found no unbacked claims. I checked the actual calls above independently. No new lexicon forms, primitive senses or source attributions enter. The joint-assent link is present on the coordinator branch at `19fcca50a`.
+
+## Controls and rival accounts
+
+`3b822b5a` supplies the old cyclic profile. In the two countable controls, stable i+1 explains the extra fact for changing i. The i-th changing root can have the next root upstream even when each relation separately admits descent. In the positive profile stable zero reaches all, yet the descending sequence of grounds persists. Its contingent-root obligation is vacuous. These assignments distinguish structural assumptions without supporting their metaphysical application.
+
+The application adapts `7479bde1`. The name is assigned to the source, grades are world-free, the separate ontic cause is empty and the exercise and recipient's existence match in truth. The two comparisons must stay distinct. `contrast` varies the reverse reason and persistence together. `Test.comparison` fixes the actual arrows, including the reverse reason, and varies persistence. Joint absence disappears when the source persists, so the pair restriction holds there even with a return. Requiring a common strict order on both kinds of steps would remove that example too.
+
+Bare EXPLAINS_1 and modal covariance do not settle whether a reverse reason supplies existence or gives evidence of its source. Inferring an indispensable source from a dependent exercise already relies on that dependence. Counting the inference as a further contribution would beg the supply question. This supports the stated conditional preference and leaves the separate-direction account and primitive plural account live. Suspension on these data is a provisional judgment. No rival defeat, exhaustive partition or extra assent result follows.
+
+---
+
+# Re-check of 7eaf69f05 and the revised investigator-assent sections
+
+**ACCEPT.** I reviewed the changes since `bd3a0182f` and the revised draft (SHA-256 prefix `27faab7482487044`). The original challenge requested wording repairs. All are resolved.
+
+- The note and draft preserve global factivity and local well-foundedness in `b0a92232`, the target and reason restrictions of `9fbbce8d`, and the positive path for a distinct cause of an actual concretum's esse in `ba3f021c`. The draft explicitly distinguishes the individuals and their existence facts and retains joint possible absence for `33891bcc`.
+- The `onPaths` comment now states the positive implication. The note uses `CONCRETE_AND_ABSTRACT_6` and leaves calibration open. The draft identifies A, B and C, the actual concrete steps and the shared intermediate bearer.
+- The draft correctly limits the substitution in `9f41becb` to fixed remaining inputs. Under the same assessment the original conjunction implies the revised one pointwise, so probability monotonicity preserves a lower bound. This supplies no calibrated probability or new assent verdict.
+
+The only Lean change is a comment. I reused the rest of the original review and performed no build or certification.

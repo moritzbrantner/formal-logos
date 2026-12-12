@@ -460,6 +460,92 @@ joint account of which interpretations remain live. A live history of
 productive contribution would still leave the separate question of
 the source's own understanding.
 
+### Can a necessary root survive the loss of the support path?
+
+[The alternative route](root-alternation.md) retains concrete presence A
+(`56f68b40`) and agreement of existence facts B (`dfee0762`). It
+requires a grounding path from some actual root to each actual
+concrete individual, allowing a path of length zero. Require also
+that each actual root with a contingent existence fact have among
+its earlier reasons the existence of some actual concrete individual.
+Ancestry C (`a96fb7a4`), factivity in every world, well-foundedness
+of reasons here and B can supply this last condition.
+
+Compare roots by following a path of actual concrete grounds to an
+actual concrete individual and then a nonempty path of reasons from its existence to that of a root.
+If these transitions never return to their starting root and only
+finitely many distinct roots precede each root, at least one actual
+root must have necessary existence. This argument leaves open whether
+an individual selected by the earlier reason descent is itself a root.
+
+This gives a way to reject `2aa97789` and keep the result. It also
+shows why checking the two orders separately can miss an infinite
+alternation. I would accept the exclusion of a return if both steps
+transmit the same strict priority. Neither that interpretation nor
+finiteness follows from the mere distinction between a ground and a
+reason. The comparison leaves open which form of transmission obtains.
+
+[Common ancestry](root-alternation.md) provides a second way to
+meet the restrictions on roots. Given an actual concrete root,
+excluded middle, actuality at esse for existents, the grade and
+cause rules at esse and positive paths of actual concrete
+grounds for distinct causes of the being of actual concrete individuals,
+`d4bbdb09` supplies common grounding ancestry. This gives both access
+and uniqueness. A unique root has only finitely many distinct roots
+preceding it. Excluding a return still matters.
+
+For the bare existential conclusion `8626f8a5`, actual roothood suffices
+in place of necessary roothood with the other inputs fixed.
+`9f41becb` replaces `d516423a` with `dc397705` and keeps the remaining
+inputs of `3072e9df` including `1ec205ed`. The two deductions differ in
+what is known about the witness. I would retain the necessity test for
+the stronger claim that this very source exists in every accessible
+world. The [eleven-input comparison](joint-assent.md) evaluates the
+original bundle. The weaker bundle can also be assessed under
+that standard. Any lower bound on the probability of the original
+conjunction applies to the weaker one.
+
+In the [worked comparison](../../TruthCore/Results/Explanation/RootAlternation/Coverage/Naming/Applications.lean)
+the same actual source qualifies for the name in both assignments.
+One also lets the recipient's existence enter the explanation of the
+source's existence and lets the source be absent at an accessible
+world. The other removes the return and retains the source. Both keep
+the producer premises and both fail the original support path condition.
+The exercise shows how dependence and persistence come apart in the
+formal interpretation. Anyone requiring God to exist necessarily
+must also assess whether to accept the naming rule on that domain.
+
+### Can the recipient explain the source?
+
+There is a sharper test of the necessary root. Start with an actual
+root and B. Require factivity at every world, well-foundedness of
+reasons here and a necessitating reason for each contingent existence
+fact here. Apply `9fbbce8d` to contingent reasons for an existence fact
+here when those reasons are not themselves existence facts. Require
+positive paths of actual concrete grounds from distinct causes of the
+being of actual concrete individuals (`ba3f021c`). If this root could
+be absent, its immediate necessitating reason would have to be the
+existence of someone or something else. A distinct producer would
+give a grounding path into the root. With excluded middle, actuality
+in being for existents and the maximum and causation principles at
+being, that other individual receives its being from this very root.
+It must be absent wherever the root is absent within the accessible
+worlds. See [recipientReason](../../TruthCore/Results/Explanation/RootAlternation/Coverage/Naming/Applications.lean).
+
+[Result `3be1ef64`](../../TruthCore/Results/Explanation/RecipientReturn/Solution.lean)
+therefore obtains `d516423a` with the restriction `33891bcc`
+against such a direct necessitating reason when the individuals
+and their existence facts are distinct and the individuals can be
+absent together. I favor this exclusion where a recipient owes its very
+existence to the source and explanation tracks the same strict
+priority. Inferring the presence of the source from that of a
+recipient would only show how we know it is there. Neither
+necessitation alone nor the form of the two relations decides that
+they track a single priority. The paired test fixes the actual arrows,
+including the reverse explanation, and changes persistence. Even a
+return can pass this restriction when the source persists. Evidence
+for the restriction must reach beyond the actual arrows.
+
 ## What would justify assent
 
 Take an investigator trying both to get this question right and to
