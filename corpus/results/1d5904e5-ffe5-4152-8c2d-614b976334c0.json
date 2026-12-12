@@ -1,0 +1,11 @@
+{
+  "id": "1d5904e5-ffe5-4152-8c2d-614b976334c0",
+  "label": "A necessary actual root by descent between roots through grounds and reasons",
+  "argument_id": "3324f1d5-73c8-4282-8dcf-f55b2bb8a936",
+  "challenge_module": "TruthCore.Results.Explanation.RootAlternation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RootAlternation.Solution",
+  "theorem": "TruthCore.Results.Explanation.RootAlternation.actualRoot",
+  "comparator_config": "results/1d5904e5-ffe5-4152-8c2d-614b976334c0/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation, attribution deferred. See docs/notes/root-alternation.md."
+}

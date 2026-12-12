@@ -1,0 +1,31 @@
+{
+  "id": "78d03cfa-e434-4dad-b967-61eb2c9fb5d4",
+  "label": "Uniqueness of the actual root bounds the distinct roots on paths to each root",
+  "premise_statement_ids": [
+    "7ab0ddcb-cf48-5457-bee7-b6ea9c13b6b1"
+  ],
+  "conclusion_statement_id": "579534a2-2cfd-4a18-b0f8-738c06d98d2e",
+  "inference_ids": [
+    "c5af230f-3eae-4aaa-a1e8-0209f6939ec7"
+  ],
+  "meaning": "All members of this type are equal. Every set of such individuals is finite, including those reaching a fixed root through grounds and reasons.",
+  "definition_ids": [
+    "2665e6cb-6cec-4185-a290-ee7f37f662b3",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "a9eed088-7f37-401f-8b50-44dc5315a554",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ]
+}

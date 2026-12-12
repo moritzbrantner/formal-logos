@@ -1,0 +1,11 @@
+{
+  "id": "d4bbdb09-d468-432e-ac33-2ddffeb645b0",
+  "label": "A single actual root reaches all actual concreta by paths at esse",
+  "argument_id": "94bd374d-cdb2-47b2-adca-0a7ed8ac6e4d",
+  "challenge_module": "TruthCore.Results.Explanation.RootAlternation.Coverage.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RootAlternation.Coverage.Solution",
+  "theorem": "TruthCore.Results.Explanation.RootAlternation.Coverage.reach",
+  "comparator_config": "results/d4bbdb09-d468-432e-ac33-2ddffeb645b0/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation, attribution deferred. Existence of an actual root remains a premise. See docs/notes/root-alternation.md."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "b21bfb60-203a-4252-9102-c1915c849e45",
+  "label": "Reach the existence fact of an actual concretum by descent from a contingent root (inference)",
+  "input_statement_ids": [
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "b0a92232-c0e9-4436-a4ed-86b76b131f83",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+  ],
+  "output_statement_id": "c23fc3f5-c327-4c68-9d64-f10bd096a412",
+  "rule": "Descend on paths of reasons from a contingent existence fact.",
+  "meaning": "A contingent existence fact has an earlier one that is either contingent or concerns a concrete individual. Well-foundedness yields a concrete individual on such a path. Factivity and agreement give its existence at w.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

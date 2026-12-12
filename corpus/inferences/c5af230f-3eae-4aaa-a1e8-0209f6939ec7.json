@@ -1,0 +1,12 @@
+{
+  "id": "c5af230f-3eae-4aaa-a1e8-0209f6939ec7",
+  "label": "Uniqueness of the actual root bounds the distinct roots on paths to each root (inference)",
+  "input_statement_ids": [
+    "7ab0ddcb-cf48-5457-bee7-b6ea9c13b6b1"
+  ],
+  "output_statement_id": "579534a2-2cfd-4a18-b0f8-738c06d98d2e",
+  "rule": "Restrict to the actual roots at w.",
+  "meaning": "All members of this type are equal. Every set of such individuals is finite, including those reaching a fixed root through grounds and reasons.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

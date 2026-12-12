@@ -1,0 +1,17 @@
+{
+  "id": "01ac3a32-e711-4be2-bf14-55bcdb9b7172",
+  "label": "A necessary actual root by descent between roots through grounds and reasons (inference)",
+  "input_statement_ids": [
+    "56f68b40-9737-59a0-8cac-5610980a1547",
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "c23fc3f5-c327-4c68-9d64-f10bd096a412",
+    "a9a13d38-2b4e-4a0b-9549-875e5af10e20",
+    "ef53fb5e-5185-4a5f-a3a4-92cbe7b77bff",
+    "579534a2-2cfd-4a18-b0f8-738c06d98d2e"
+  ],
+  "output_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "rule": "Descend among actual roots with finitely many distinct predecessors along paths and no cycle.",
+  "meaning": "An actual concretum has a path of grounds from an actual root. Among the roots there is one with no incoming arrow. If absent at an accessible world its existence fact would be contingent by agreement. An earlier existence fact of an actual concretum would then supply an incoming arrow from a root reaching that individual. Thus the same root exists at every accessible world.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
