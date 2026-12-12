@@ -43,9 +43,9 @@ a source.
   Distinctness allows a cause internal to a whole. Coverage
   (`bbed5ca9`) permits uniform placement as an alternative to the
   [previous split](component-dependence.md#where-the-case-turns)
-  (`86f10ec3`). For the other cases it retains real passive potency
-  with act in being (`d8024a38`, the restricted composition premise)
-  or participation (`732302a1`, CAUSE_2). The old split entails the
+  (`86f10ec3`). For real passive potency the new proof
+  replaces `3d99779b` with its instance at being, `d8024a38`. For
+  participation it retains `732302a1` (CAUSE_2). The old split entails the
   new disjunction pointwise. The extra material and composition
   premises prevent a claim that the entire argument is weaker.
 * The resulting `cb140912` feeds `5cfae543` (result `634809ef`) at
@@ -94,14 +94,16 @@ twice.
 | Does a distinct component make its host composite? | Yes | Yes |
 | Can the uncaused source enter composition? | No, only positive intervals enter it | Yes, even with proper parts grounding their whole |
 | Does every existing thing count as a part of spacetime? | No | Yes |
-| Does every existing thing have a location? | Yes | Yes |
+| Is a location assigned to every existing thing? | Yes, including an extended simple occupant | Yes, to each unit and the sum |
 
 In the first interpretation the potency and participation predicates
 are empty. `ContinuousCase` shows their disjunction fails while the
 alternative succeeds. The supplier's degenerate coordinate is a code
-outside the material intervals. Its assigned location is the region
-of the whole. Nothing here explains how such occupation works in
-physics. In the second, `AtomicCase` includes the earlier repair with
+outside the material intervals. Here “nonmaterial” only marks the supplier as outside this
+family of material parts. The separate location relation assigns it
+dimensive occupation of the whole region by construction. This tests
+an extended simple occupant. Presence by power would not satisfy that
+reading. Nothing here establishes that such an occupant is real. In the second, `AtomicCase` includes the earlier repair with
 all other inputs of `3367bf93` and an empty name extension. Its
 source has neither potency nor received being and lacks uniform
 placement. It causes the whole without causing itself. This pinpoints
@@ -113,9 +115,11 @@ a single variable.
 
 ## Investigator's decision
 
-**Prefer exclusion for genuinely interchangeable material portions.**
+**Prefer exclusion if material within the bounds suffices for an
+actual portion and overlaps share actual material (`af95cf28`).**
 The standard is to treat equal cases alike with respect to the
-features that make something a component. If a portion is actual
+features that make something a component. This standard alone
+allows both accounts. If a portion is actual
 because it consists of the material within its bounds, and this
 criterion applies throughout a homogeneous body, translating those
 bounds preserves the reason for counting it. Common material then
