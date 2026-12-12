@@ -1,6 +1,6 @@
 {
   "id": "98c6e178-291f-4347-821c-a77632ae0386",
-  "label": "Test the contributor premise against a regress of enabling conditions",
+  "label": "Test the requirement to derive both contributors and enablers on an infinite chain",
   "subject_kind": "argument",
   "subject_id": "67b858a6-181f-406a-817f-2256c37bee65",
   "predicate": "tests",

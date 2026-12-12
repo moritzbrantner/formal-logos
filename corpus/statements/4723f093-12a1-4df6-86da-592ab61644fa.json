@@ -1,7 +1,7 @@
 {
   "id": "4723f093-12a1-4df6-86da-592ab61644fa",
   "label": "If any existence fact is contingent, one has true earlier facts and a contributor derivation",
-  "paraphrase": "OPEN analyst premise. If any existence fact is contingent at w, some such fact has a derivation from permitted inputs using admitted records. Each chosen record requires derivations of all its contributors. Enablers need no derivation. Every existence fact earlier than the selected fact along a nonempty path of reasons at w is true there. The records concern facts.",
+  "paraphrase": "OPEN analyst premise. If any existence fact is contingent at w, some such fact has a derivation from permitted inputs using admitted records. Each chosen record requires derivations of all its contributors. Membership as an enabler alone does not require a derivation. Every existence fact earlier than the selected fact along a nonempty path of reasons at w is true there. The records concern facts.",
   "lean_declaration": "TruthCore.Explanation.JointExistence.ContributorsAt",
   "definition_ids": [
     "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
