@@ -118,6 +118,53 @@ theorem sharedInquiry (hEM : ExcludedMiddle) :
     exact ⟨y, hy, .single hy.2.2⟩
   · exact inquiry.2.1 Bool live _ ⟨true, both true, yes⟩ ⟨false, both false, no⟩
 
+/-- Keep the same occurrence but compare two inventories. In the first
+use the omitted-representation control. In the second admit the sole
+candidate. The fact premises stay fixed in status. -/
+def inventory (P : Unit → Prop) (s : Bool) :=
+  let here := s = true ∨ P ()
+  profile (TruthCore.Logic.CogitoConcrete.unitOntic here) (fun _ _ _ => False)
+    (fun _ _ : Unit => here) ()
+
+theorem representationTest :
+    ∃ (Occurs P : Unit → Prop) (rep : Unit → Unit),
+      let m := inventory P
+      AssentRequired (Set.univ : Set Bool) (fun _ => ThoughtOccurs Occurs) ∧
+      (∀ s, OccurringThoughtIsRepresentedAsExisting Occurs ((m s).ontic.ExistsAt ()) rep ↔
+        s = true) ∧
+      (∀ s, ExistingInActAt (m s).ontic (fun _ _ : Unit => s = true ∨ P ()) () () ∧
+        Coherent (arenaOn (m s) (m s).ontic.ExistsAt id (m s).grounds) ∧
+        DeterminationAt (arenaOn (m s) (m s).ontic.ExistsAt id (m s).grounds) () (m s).concrete ∧
+        ContingentExistenceHasAncestor (m s) (m s).ontic.ExistsAt id (m s).grounds ()) ∧
+      (∀ a, Permitted Set.univ (fun s => InhabitedConcreteAt (m s).ontic (m s).concrete ()) a) ∧
+      (∀ a, Permitted Set.univ (fun s => NecessaryConcreteAt (m s) ()) a) := by
+  obtain ⟨_, _, _, _, ⟨Occurs, P, rep, occurs, empty, _⟩⟩ :=
+    TruthCore.Results.Logic.AssertionRetorsion.controls
+  refine ⟨Occurs, P, rep, ?_⟩
+  intro m
+  have absent (x : Unit) : ¬ (m false).ontic.ExistsAt () x :=
+    fun h => empty ⟨(), h.resolve_left (by decide)⟩
+  refine ⟨(inquiry.1 Bool Set.univ _ Set.univ_nonempty).mpr (fun _ _ => occurs),
+    ?_, ?_, ?_, ?_⟩
+  · intro s
+    constructor
+    · intro h
+      obtain ⟨e, he⟩ := occurs
+      exact (h e he).resolve_right (fun hp => empty ⟨(), hp⟩)
+    · exact fun hs _ _ => Or.inl hs
+  · intro s
+    have noFact :
+        ¬ SomeContingentExistenceAt (arenaOn (m s) (m s).ontic.ExistsAt id (m s).grounds) () := by
+      rintro ⟨_, h, ⟨⟩, _, hn⟩
+      exact hn h
+    exact ⟨fun _ h => h, fun _ _ => Iff.rfl, fun h => (noFact h).elim,
+      fun x h => (noFact ⟨x, h⟩).elim⟩
+  · exact inquiry.2.1 Bool Set.univ _ ⟨true, trivial, (), Or.inl rfl, Or.inl rfl⟩
+      ⟨false, trivial, fun ⟨x, _, h⟩ => absent x h⟩
+  · exact inquiry.2.1 Bool Set.univ _
+      ⟨true, trivial, (), Or.inl rfl, Or.inl rfl, fun _ _ => Or.inl rfl⟩
+      ⟨false, trivial, fun ⟨x, _, h, _⟩ => absent x h⟩
+
 end Example
 
 end TruthCore.Results.Explanation.InquiryPresence

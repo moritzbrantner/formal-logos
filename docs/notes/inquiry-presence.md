@@ -96,6 +96,18 @@ yes does better than answering no and better than suspending in
 every assessment that retains the performance. The second comparison
 does not assign a probability to the first conclusion.
 
+The omission search for `56f68b40` could not translate fact truth
+in `arenaOn`. The [worked test `Example.representationTest`](../../TruthCore/Results/Explanation/InquiryPresence/Applications.lean)
+starts from the existing `AssertionRetorsion.controls` case with
+an occurring thought but an empty existence extension. Keep that
+occurrence and add the representative in the second assessment.
+Both satisfy the local contract, agreement of existence facts,
+ancestry and determination. The latter two have no contingent
+instance. Assent to occurrence alone survives on its question.
+All three answers survive for population and for necessary
+existence. This comparison shows what omitting representation
+allows formally. It leaves the intended inventory open.
+
 I favor the agreement premise for facts chosen precisely to say
 that this same individual exists. That rationale fails for a
 description whose satisfier changes between worlds. I see no
