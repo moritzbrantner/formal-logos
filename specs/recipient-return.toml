@@ -1,0 +1,22 @@
+# Analyst formulation for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.RecipientReturn"
+results = "TruthCore.Results.Explanation.RecipientReturn"
+
+[[statement]]
+id = "No direct reason from the recipient to its cause at esse with joint absence and entailment"
+lean = "NoReverseReason"
+definitions = ["a1b2e330-388f-4120-bc5c-969642317792", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "211a6432-8b8f-53ed-85e3-75173bb15b24", "f1457903-8e70-48ec-8263-c5d36a0e740d", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "Open analyst premise. Consider distinct x and y present at w with distinct existence facts. Let x be concrete and cause the esse of y. Suppose both are absent at some one world accessible from w. The existence fact of y does not both give a direct reason at w for the existence fact of x and entail that fact throughout the worlds accessible from w."
+
+[[argument]]
+id = "Necessity of an actual root by excluding a direct reason from a recipient"
+theorem = "necessary"
+premises = ["dc397705-d727-419e-92f9-65d44e1ff15d", "dfee0762-9fc0-401b-bdec-11e74a3763d6", "b0a92232-c0e9-4436-a4ed-86b76b131f83", "769f6038-fcfa-481b-9262-c32582aba90b", "9fbbce8d-452b-4321-851c-166f1d21dceb", "ba3f021c-9089-4d2c-8d90-841fdf60b4d5", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7", "0436de86-6579-53f2-9ff5-2111ba44ebae", "e4e6b0cd-f61a-5605-a302-573c67cf063a", "No direct reason from the recipient to its cause at esse with joint absence and entailment"]
+conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Examine the reason for the existence of an actual root absent at an accessible world."
+meaning = "The reason that carries the truth of the existence fact must fail at that same world. If it is no existence fact, an exercise gives a distinct cause at esse and thus a path of grounds into the root. A cause identical to the root would violate well-foundedness of reasons. Otherwise a distinct individual supplies the reason by its existence. The maximum at esse is the root and causes the esse of that individual, contrary to the rule about recipients."
+description = "Analyst formulation, attribution deferred. The restriction on an explanation by the existence of a recipient remains open. See docs/notes/root-alternation.md."
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The argument for a maximum at esse decides the existence of a higher individual. LocalLogic does not supply this." }

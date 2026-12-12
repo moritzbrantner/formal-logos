@@ -1,0 +1,11 @@
+{
+  "id": "3be1ef64-ec77-4102-a09f-27c1fdefceb9",
+  "label": "Necessity of an actual root by excluding a direct reason from a recipient",
+  "argument_id": "6da23578-842d-4900-9cbc-2c8a2a06895e",
+  "challenge_module": "TruthCore.Results.Explanation.RecipientReturn.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RecipientReturn.Solution",
+  "theorem": "TruthCore.Results.Explanation.RecipientReturn.necessary",
+  "comparator_config": "results/3be1ef64-ec77-4102-a09f-27c1fdefceb9/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation, attribution deferred. The restriction on an explanation by the existence of a recipient remains open. See docs/notes/root-alternation.md."
+}
