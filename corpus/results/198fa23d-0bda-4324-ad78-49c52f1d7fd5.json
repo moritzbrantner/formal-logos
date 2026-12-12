@@ -1,0 +1,11 @@
+{
+  "id": "198fa23d-0bda-4324-ad78-49c52f1d7fd5",
+  "label": "Calculate the joint risk of the causal and naming rules for the mediated argument",
+  "argument_id": "bc94a248-743c-4571-8376-15346219a604",
+  "challenge_module": "TruthCore.Results.Logic.JointAssent.Challenge",
+  "solution_module": "TruthCore.Results.Logic.JointAssent.Solution",
+  "theorem": "TruthCore.Results.Logic.JointAssent.criterion",
+  "comparator_config": "results/198fa23d-0bda-4324-ad78-49c52f1d7fd5/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst diagnostic for #143. Attribution deferred. See docs/notes/joint-assent.md."
+}

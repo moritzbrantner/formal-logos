@@ -1,0 +1,10 @@
+{
+  "id": "958b93ad-9472-4ed2-855f-f07d9bf43ed8",
+  "label": "Test assent to the full naming rule under mediation",
+  "subject_kind": "argument",
+  "subject_id": "61bd681f-c0b6-4225-939f-832ad1687e02",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+  "note": "One assignment keeps the whole description but leaves the name empty."
+}

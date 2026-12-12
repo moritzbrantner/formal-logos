@@ -1,0 +1,11 @@
+{
+  "id": "738792eb-d3b7-4232-8bc9-2ab663e1c712",
+  "label": "Test the agreement of separate reasons with the verdict for all inputs",
+  "argument_id": "61bd681f-c0b6-4225-939f-832ad1687e02",
+  "challenge_module": "TruthCore.Results.Logic.JointAssent.Challenge",
+  "solution_module": "TruthCore.Results.Logic.JointAssent.Solution",
+  "theorem": "TruthCore.Results.Logic.JointAssent.trials",
+  "comparator_config": "results/738792eb-d3b7-4232-8bc9-2ab663e1c712/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst diagnostic for #143. Attribution deferred. See docs/notes/joint-assent.md."
+}

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Logic.JointAssent.Challenge",
+  "solution_module": "TruthCore.Results.Logic.JointAssent.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Logic.JointAssent.criterion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
