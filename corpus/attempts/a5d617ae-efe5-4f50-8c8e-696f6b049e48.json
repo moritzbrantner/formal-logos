@@ -48,5 +48,20 @@
       "date": "2026-12-12"
     }
   ],
-  "blocker": "The example assigns warrant to every content. It does not show that the subject should accept such certification. Warrant without an available basis would challenge the first support condition."
+  "blocker": "The example assigns warrant to every content. It does not show that the subject should accept such certification. Warrant without an available basis would challenge the first support condition.",
+  "current_assessment": {
+    "date": "2026-12-12",
+    "statement_ids": [
+      "f56b2ee7-c69e-5e3b-85b0-e671d907ba58"
+    ],
+    "scope": "The challenge to belief reasons from a demand for earlier certification under the warrant rules of 2c352e1f",
+    "assessment": "The demand for certification alone does not undermine the warrant argument. With both basis rules and presentation a believed and warranted certifying content has a reason. With some warranted acceptance, certification for every active instance and well-founded priority, denial of a witness with reasons but none earlier gives a contradiction. Excluded middle gives the witness. The replacement model lets the content certify the reason for itself. This adds no independent support for the warrant rules.",
+    "next_test": "Test actual access to an undefeated basis against warrant from a reliable process without an available basis. Distinguish a need to check access under a specific warning from a need for a prior check at every step.",
+    "note": "docs/notes/credential-repair.md#what-changes-in-the-combined-argument",
+    "reviewed_revision": "c3c961da92bfcd75260524ee25d9c93c7bd5d01c",
+    "review": "accepted_qualified",
+    "publication": "unpublished",
+    "evidence": "Local challenge and delta review in docs/notes/foundation-comparison-review.md#credential-priority-and-assent-in-performed-doubt at c3c961da9. Results 5945b928 and cb9fe0e9 test priority on shared data. No actual warrant or independence of the certifying reason is established.",
+    "supersedes": "None. This assessment applies only to the stated comparison."
+  }
 }
