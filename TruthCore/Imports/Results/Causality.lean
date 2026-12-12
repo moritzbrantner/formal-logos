@@ -412,6 +412,7 @@ public import TruthCore.Results.Causality.RelayFeedInventory.Solution
 public import TruthCore.Results.Causality.RelaySourceRecognition.Solution
 public import TruthCore.Results.Causality.RestatedPremises.Solution
 public import TruthCore.Results.Causality.RivalRefutationsRound2.Solution
+public import TruthCore.Results.Causality.RootAccess.Applications
 public import TruthCore.Results.Causality.RootAccess.Solution
 public import TruthCore.Results.Causality.RootAccuracy.Solution
 public import TruthCore.Results.Causality.RootClosure.Solution
