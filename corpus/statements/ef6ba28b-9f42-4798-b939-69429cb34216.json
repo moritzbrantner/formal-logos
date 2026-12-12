@@ -1,0 +1,13 @@
+{
+  "id": "ef6ba28b-9f42-4798-b939-69429cb34216",
+  "label": "The existence fact of some individual is a contingent truth at w",
+  "paraphrase": "Analyst premise, attribution deferred: for some individual x, the existence fact of x is true at w and false at some world accessible from w (FACT_VERSUS_BEARER_CONTINGENCY_1). With existence facts that agree with existence in the frame, this says that some individual contingent at w exists at w.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.SomeContingentExistenceAt",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

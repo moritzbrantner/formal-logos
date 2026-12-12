@@ -1,0 +1,23 @@
+{
+  "id": "4896e084-a966-41cb-8a5d-55fdd3c0135c",
+  "label": "The individual x is underived inclusively at w: its existence has no reason but itself",
+  "paraphrase": "OPEN analyst formulation, attribution deferred: the inclusive reading of the commitment that the foundation is underived. The existence fact of x is true at w, and every fact that is a reason for it at w is that existence fact itself. A distinct law fact admitted as a reason for that existence would defeat the condition by law 7. Membership in every maximal candidate under REALIZATION_LAW_2 with existence through realization yields existence at every world by law 4. It does not supply that reason or decide whether the individual has a concrete ground.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.UnderivedInclusivelyAt",
+  "definition_ids": [
+    "3f8a0007-dc0a-4d9f-af1b-1fd9d1d7a17a",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ],
+  "connection_plan": {
+    "target_statement_id": "65805e5a-818a-49a0-ae3c-eba95724500f",
+    "missing_bridge": "From a root whose existence fact has no reason but itself to a root none of whose favourings has a stand-in independent of it for a candidate that is not a present input. The step needs a premise that an independent item which guides the root's favouring would be a reason for something about the root that the root's own existence does not explain, and a premise that carries inclusive underivedness from the root's existence fact to the facts about its favouring.",
+    "blocker": "No record states either premise. Inclusive underivedness as typed here concerns the existence fact only, and the own-favouring bridge concerns determinations of the root; lane C recorded the inclusive reading as unregistered (attempt 421caba9) and no result uses it."
+  }
+}

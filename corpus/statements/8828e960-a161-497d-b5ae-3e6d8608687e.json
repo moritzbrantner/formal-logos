@@ -1,0 +1,22 @@
+{
+  "id": "8828e960-a161-497d-b5ae-3e6d8608687e",
+  "label": "Under REALIZATION_LAW_2 every concretum existing at w is contingent",
+  "paraphrase": "RIVAL, analyst formulation, attribution deferred: the bare value foundation, with no necessary concretum. In a value account, REALIZATION_LAW_2 holds (at every world some candidate is realized and whatever is realized is maximal: no candidate ranks above it); an individual exists at a world exactly when it is a member of a candidate realized there; some concretum exists at w; and every concretum that exists at w is absent from some accessible world (MODAL_CONTINGENCY_1). This excludes a necessary concretum at w on the same frame and predicate. Taking value as the sole explanation adds an interpretation. The formula mentions no reasons or causes. On a common profile with coherent existence facts, factive reasons well-founded at w, and concrete causes of esse, the contingent concretum provides the contingent existence premise. The producer derivation then rules out holding both 769f6038-fcfa-481b-9262-c32582aba90b and 9fbbce8d-452b-4321-851c-166f1d21dceb. The reason patterns in rows 11 and 12 illustrate different ways to deny one premise. They do not follow from the value law.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.BareValueFoundationAt",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24"
+  ],
+  "disambiguation_ids": [
+    "b6a61884-3383-40e7-8d54-7dfabd680e2f",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "a3f9e943-f2b9-4b9f-b06d-0c9b58e71a9d"
+  ]
+}

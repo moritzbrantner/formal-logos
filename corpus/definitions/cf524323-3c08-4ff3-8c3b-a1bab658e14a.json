@@ -1,0 +1,14 @@
+{
+  "id": "cf524323-3c08-4ff3-8c3b-a1bab658e14a",
+  "label": "REALIZATION_LAW_1, categorical: exactly the strictly best candidates are realized",
+  "term": "realization law (CategoricalLaw)",
+  "basis": "stipulative",
+  "definition": "`CategoricalLaw V`: at every world w and for every candidate x, x is realized at w if and only if x is strictly best, that is, x ranks above every other candidate (`StrictlyBest`). Example: an account on which the one best possible world is realized at every world of the frame. A counterexample realizes one of two incomparable candidates with neither ranked above the other.",
+  "note": "Stipulative analyst notion (#2145, rival X1), attribution deferred. See docs/notes/abstract-value-foundation.md. When an individual exists at a world exactly when it is a member of a candidate realized there, this law leaves no individual contingent (MODAL_CONTINGENCY_1; law 1 of `ValueFoundationProfile`).",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.CategoricalLaw",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

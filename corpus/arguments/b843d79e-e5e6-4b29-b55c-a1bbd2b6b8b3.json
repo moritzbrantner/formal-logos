@@ -1,0 +1,39 @@
+{
+  "id": "b843d79e-e5e6-4b29-b55c-a1bbd2b6b8b3",
+  "label": "A necessary concretum, from exercises that explain contingent existence",
+  "premise_statement_ids": [
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "b0a92232-c0e9-4436-a4ed-86b76b131f83",
+    "769f6038-fcfa-481b-9262-c32582aba90b",
+    "9fbbce8d-452b-4321-851c-166f1d21dceb",
+    "82eeeb3c-b96d-5483-b1ac-f6059ff02211",
+    "ef6ba28b-9f42-4798-b939-69429cb34216"
+  ],
+  "conclusion_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "inference_ids": [
+    "b738f3a4-50ce-451e-aeb4-159be19848c7"
+  ],
+  "meaning": "Take an individual whose existence fact is contingent at w. By the existence principle with necessitation that fact has a reason r at w whose truth carries its truth at every accessible world; r is true at w by factivity, and it is false where the existence fact is false, so r is contingent at w. If r is itself an existence fact, repeat with r. Otherwise the producer premise gives an individual b such that the existence fact of b is a reason for r at w and b causes the esse of the individual at this step. If the existence fact of b is contingent at w, repeat with it. The reason relation at w is well-founded, so the relation of chains of reasons is too, and the repetition ends: some individual b has an existence fact that is true and not contingent at w, and b causes the esse of some individual. By the premise that whatever causes esse is concrete, b is concrete (the supplied predicate of the profile, whose intended reading CONCRETE_AND_ABSTRACT_6 needs separate calibration). By existence coherence b exists at w and, since its existence fact is true at w and not contingent, at every accessible world; this last step and the case splits use excluded middle. The derivation is the version at the level of facts of an argument from contingent existence to a necessary cause. Its conclusion is only that a necessary concretum exists; it states no further attribute. The exercise sense is CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_6, used only in the producer premise.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "1da63c28-4572-5787-82a0-51425c0f4b6a",
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "218cba9a-9e5d-4b99-9260-adc935cfdb82",
+  "label": "The value foundation profile tests the producer derivation by deleting three premises",
+  "subject_kind": "argument",
+  "subject_id": "2fca7f7c-2b25-4ea1-bf1b-e01f43016aed",
+  "predicate": "tests",
+  "object_kind": "argument",
+  "object_id": "b843d79e-e5e6-4b29-b55c-a1bbd2b6b8b3",
+  "note": "Row 9 satisfies every premise and the conclusion (nonvacuity). Rows 10, 11 and 12 each fail exactly one of the concreteness of whatever causes esse, the necessitating existence principle and the producer premise, and fail the conclusion. Deletions of existence coherence, factivity, well-foundedness and the contingent existent are not given."
+}
