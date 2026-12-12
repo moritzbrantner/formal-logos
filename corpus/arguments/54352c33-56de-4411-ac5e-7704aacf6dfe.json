@@ -1,0 +1,41 @@
+{
+  "id": "54352c33-56de-4411-ac5e-7704aacf6dfe",
+  "label": "An existing SIMPLE_4 remote individual excludes universal parthood in spacetime",
+  "premise_statement_ids": [
+    "1f0be6be-200b-58a0-a26e-cd5078bffcf3",
+    "d677b0c4-ce93-5d51-a157-17105d546228",
+    "c4e3fb4f-6efc-5389-ad00-8fd11e807d1b",
+    "705934a4-2f65-52bd-8628-e85da04ec78d"
+  ],
+  "conclusion_statement_id": "849086f4-532e-50a1-9590-eec583a4873c",
+  "inference_ids": [
+    "08d9f60b-768f-47b0-b4cb-608d4a519265"
+  ],
+  "meaning": "Specialize N1 to parthood in the selected spacetime whole. The remote individual cannot be a proper part. If identical to the whole, another existent would make it composite. No conclusion about location follows.",
+  "definition_ids": [
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe",
+    "bcdff4ce-baf7-5142-a56a-6d03c075da77",
+    "bae75d6b-4bf8-5ef2-b3e0-facbfd03da1e",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1d25373b-7781-5177-add3-337874b8670b",
+    "14596727-f94a-5087-8c66-058abe03cdd6",
+    "cc2b5981-93cb-5ba7-9731-1512cd0f69e7",
+    "53b02c11-a28b-57c2-8d2e-7e013893db7e",
+    "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "e9e031af-665e-5888-9328-f7637b5a2677",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "726527df-c7a8-5be7-9f30-2bc23b115982",
+    "a536a633-ff4c-5497-bea4-6954ddd58808",
+    "1ea8b036-7a66-540a-be38-301a8db9077c"
+  ],
+  "sense_bridges": [
+    {
+      "term": "PART_OF_SPACETIME_AND_COMPOSITION_COMPONENT",
+      "from": "3db0b897-e962-4ac5-ab70-8453738e49e9",
+      "to": "9e162733-067c-4369-adbc-89f2922e77e8",
+      "statement_id": "d677b0c4-ce93-5d51-a157-17105d546228"
+    }
+  ]
+}

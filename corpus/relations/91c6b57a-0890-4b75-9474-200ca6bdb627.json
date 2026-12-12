@@ -1,0 +1,10 @@
+{
+  "id": "91c6b57a-0890-4b75-9474-200ca6bdb627",
+  "label": "Conditional exclusion of N1 under spacetime parthood",
+  "subject_kind": "argument",
+  "subject_id": "54352c33-56de-4411-ac5e-7704aacf6dfe",
+  "predicate": "refutes",
+  "object_kind": "statement",
+  "object_id": "f54cc1ad-8913-52ec-abf1-be30f76a03bc",
+  "note": "Only the parthood instance of the generic predicate. Requires an existing simple remote individual, both composition bridges and two existents. Occupation survives."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "08d9f60b-768f-47b0-b4cb-608d4a519265",
+  "label": "An existing SIMPLE_4 remote individual excludes universal parthood in spacetime (inference)",
+  "input_statement_ids": [
+    "1f0be6be-200b-58a0-a26e-cd5078bffcf3",
+    "d677b0c4-ce93-5d51-a157-17105d546228",
+    "c4e3fb4f-6efc-5389-ad00-8fd11e807d1b",
+    "705934a4-2f65-52bd-8628-e85da04ec78d"
+  ],
+  "output_statement_id": "849086f4-532e-50a1-9590-eec583a4873c",
+  "rule": "Apply the exclusion proved in b2fab9b4",
+  "meaning": "Specialize N1 to parthood in the selected spacetime whole. The remote individual cannot be a proper part. If identical to the whole, another existent would make it composite. No conclusion about location follows.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,10 @@
+{
+  "id": "a3975e50-d97b-4c38-b964-84b9af37e940",
+  "label": "Exhibit uniform portions with empty potency and participation (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "976bbc3e-0d6f-4770-89ce-09b2fdf8ab34",
+  "rule": "Exhibit a joint interpretation",
+  "meaning": "Positive intervals in a common span are actual portions. A separate supplier is located at the region of the whole. N1 holds for occupation and fails for parthood. Dependence holds despite failure of the original disjunction.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

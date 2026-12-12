@@ -1,0 +1,11 @@
+{
+  "id": "8f3ea3a5-5c25-42c7-a482-e47e550c9dcf",
+  "label": "A distinct component makes its host composite",
+  "paraphrase": "Open analyst premise. Any bearer of a numerically distinct component is composite. This has no restriction to the spacetime whole or to existing components.",
+  "lean_declaration": "TruthCore.Causality.UniformPortion.PartMakesComposite",
+  "definition_ids": [
+    "03fa87df-4ec4-47e9-b1f1-5fac0efa08f1",
+    "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe"
+  ]
+}

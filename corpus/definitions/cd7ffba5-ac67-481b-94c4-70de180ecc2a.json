@@ -1,0 +1,13 @@
+{
+  "id": "cd7ffba5-ac67-481b-94c4-70de180ecc2a",
+  "label": "Overlapping material portions of one host share an actual piece",
+  "term": "common material in positive overlap",
+  "definition": "When two components of a host overlap over a positive interval, some piece equal to or a component of each has a positive interval within both. This assumes one material chart and goes beyond coincidence in position.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.UniformPortion.CommonMaterial",
+  "definition_ids": [
+    "1c65d608-347e-42d8-9799-c7533a5bd4aa",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe"
+  ],
+  "note": "Analyst formulation. See docs/notes/uniform-portion.md for the open application and limits."
+}

@@ -408,6 +408,7 @@ public import TruthCore.Causality.UnderivedCommonSource
 public import TruthCore.Causality.UnderivedEssenceEsse
 public import TruthCore.Causality.UnderivedNonComposite
 public import TruthCore.Causality.UnderivedRootRoute
+public import TruthCore.Causality.UniformPortion
 public import TruthCore.Causality.UniqueFeedback
 public import TruthCore.Causality.UniqueRootQuartaControl
 public import TruthCore.Causality.UnityHandoff
