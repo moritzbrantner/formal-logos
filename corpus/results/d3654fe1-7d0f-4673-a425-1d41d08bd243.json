@@ -1,0 +1,11 @@
+{
+  "id": "d3654fe1-7d0f-4673-a425-1d41d08bd243",
+  "label": "Derive a necessary actual root along population paths",
+  "argument_id": "59d3a2a5-4faa-4d3e-9275-2eca98e130f7",
+  "challenge_module": "TruthCore.Results.Causality.PopulationPaths.Challenge",
+  "solution_module": "TruthCore.Results.Causality.PopulationPaths.Solution",
+  "theorem": "TruthCore.Results.Causality.PopulationPaths.necessary",
+  "comparator_config": "results/d3654fe1-7d0f-4673-a425-1d41d08bd243/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/population-paths.md."
+}

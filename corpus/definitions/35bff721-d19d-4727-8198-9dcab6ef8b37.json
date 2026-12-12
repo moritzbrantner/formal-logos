@@ -1,0 +1,13 @@
+{
+  "id": "35bff721-d19d-4727-8198-9dcab6ef8b37",
+  "label": "Accessible populations are connected by steps of inclusion",
+  "term": "Accessible populations are connected by steps of inclusion",
+  "definition": "For any two worlds accessible from the base, some finite sequence of accessible worlds joins them with the population at each step included in the next or conversely. Inclusion allows equality. The sequence may have length zero in edges. The supplied `ExistsAt` predicate selects a population at each world from a fixed roster. The graph in `WeaklyConnected` has those accessible worlds as nodes and pointwise inclusion as its edge relation.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.PopulationPaths.Linked",
+  "definition_ids": [
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2"
+  ],
+  "note": "Analyst formulation. Attribution deferred. See docs/notes/population-paths.md."
+}

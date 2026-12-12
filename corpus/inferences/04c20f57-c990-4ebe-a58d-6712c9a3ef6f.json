@@ -1,0 +1,10 @@
+{
+  "id": "04c20f57-c990-4ebe-a58d-6712c9a3ef6f",
+  "label": "Separate population paths, overlap and joint absence (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "4821b856-b820-42f4-b81e-308222755b23",
+  "rule": "Vary populations and grounding",
+  "meaning": "Check a common extension, three assignments of grounds on two incomparable populations, two singleton populations and their union, and a base outside the accessible range.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

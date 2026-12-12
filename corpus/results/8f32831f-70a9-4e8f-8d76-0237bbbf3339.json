@@ -1,0 +1,11 @@
+{
+  "id": "8f32831f-70a9-4e8f-8d76-0237bbbf3339",
+  "label": "Restrict root stability to population inclusions",
+  "argument_id": "1e20d3cc-25fb-4cdc-99be-bad7cc50c1c2",
+  "challenge_module": "TruthCore.Results.Causality.PopulationPaths.Challenge",
+  "solution_module": "TruthCore.Results.Causality.PopulationPaths.Solution",
+  "theorem": "TruthCore.Results.Causality.PopulationPaths.upward",
+  "comparator_config": "results/8f32831f-70a9-4e8f-8d76-0237bbbf3339/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/population-paths.md."
+}
