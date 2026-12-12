@@ -1,0 +1,10 @@
+{
+  "id": "cb24ced6-63c1-490c-8b9a-59e970c94055",
+  "label": "Exhibit adjacent atoms with a missing middle unit (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "77c9964c-98a8-4409-b972-7a5904c5b383",
+  "rule": "Exhibit a joint interpretation",
+  "meaning": "Two adjacent units cover the whole but no body represents the middle unit. Both readings of N1 survive with an existing cause of the whole. Transmission of causation to every part fails.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

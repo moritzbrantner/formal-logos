@@ -1,0 +1,66 @@
+{
+  "id": "2532c551-4dc9-45b0-b343-36a3c1419f53",
+  "label": "Can a gapless whole include the first source as one of its units?",
+  "date": "2026-12-12",
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "statement_ids": [
+    "cb140912-a6dc-4e7a-a21c-be1d5a6e5804",
+    "3bbeaccd-a0a9-4876-ae34-78346b3a278d",
+    "bbed5ca9-c9d5-4e30-994a-309003d9e82d",
+    "86f10ec3-3068-5066-8ba1-3c85baeb1a22",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "af95cf28-faaa-4aac-9d4c-0c41f10389f7",
+    "8f3ea3a5-5c25-42c7-a482-e47e550c9dcf",
+    "732302a1-f7bf-594d-9a8a-cb4bd00687a7",
+    "d8024a38-5d93-4c1d-8c21-fdbfa87a5cde",
+    "ca07cae9-6102-564e-a7fd-efb013744b3d",
+    "1f0be6be-200b-58a0-a26e-cd5078bffcf3",
+    "849086f4-532e-50a1-9590-eec583a4873c",
+    "08087a25-43bd-53f2-9103-f3644c171324",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "976bbc3e-0d6f-4770-89ce-09b2fdf8ab34",
+    "77c9964c-98a8-4409-b972-7a5904c5b383"
+  ],
+  "summary": "The first source can be an extended atom in the whole with no gap. The middle unit need have no actual representative. The uniformity condition and common material instead give a distinct component by shifting the bounds. Under the remaining premises of 9bfe6d05 this supplies cb140912 to 5cfae543. The root then serves as the witness in 33624bdb, excluding N1 for parthood under 54352c33. Location is assigned in both controls. The countermodel search could not handle the history field. The checked interpretations are explicit.",
+  "blocker": "The absence of gaps does not decide which intervals are actual parts. Covariation can result from control in one direction. Neither test establishes real potency in each part.",
+  "evidence": [
+    "1044419a-c9e3-4cca-8c42-fbca2c7662c4",
+    "06629d7f-c72c-405f-a063-5c8f6d7c6546",
+    "dceb6ff2-1fa9-4634-84ca-e1adb7b2bfdb",
+    "6820bf8a-af70-413d-8ffa-3e76d6567297",
+    "9d0cca2e-19dc-403b-8664-850b96e5992d"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "author",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-12"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-12-12",
+    "statement_ids": [
+      "cb140912-a6dc-4e7a-a21c-be1d5a6e5804",
+      "3bbeaccd-a0a9-4876-ae34-78346b3a278d",
+      "bbed5ca9-c9d5-4e30-994a-309003d9e82d"
+    ],
+    "scope": "Component dependence on the 5cfae543 route and the parthood instance of N1 under 76b4eaf9, testing portions actual by their bounds with common material af95cf28",
+    "assessment": "Prefer source exclusion for portions actual by their bounds with common material in each positive overlap under the composition and distinct-cause assumptions. Withhold general component dependence on gapless extent alone. The units account retains the first component and parthood N1 by denying that an equal length across a joint must be a part. The interval model assigns dimensive location to an extended simple occupant by construction. Presence by power would not suffice.",
+    "next_test": "Reopen for evidence distinguishing an actual cross-boundary part from a measure before cutting. Without that evidence move to another premise.",
+    "note": "docs/notes/uniform-portion.md#investigators-decision",
+    "reviewed_revision": "7872082f5337abb3c5b0bc85ceb1155ce64b1acb",
+    "review": "accepted_qualified",
+    "publication": "published",
+    "evidence": "PR-2458 and docs/reviews/pr-2458.md, qualified re-check of 7872082f5. Lean unchanged since 67de59315. Local Lean, Comparator, NanoDa, binding and unused-premise checks passed. The interval supplier has an assigned location. Physical application and the seven shared premises remain open here.",
+    "supersedes": "None. Extends the fusion comparison of 257a232b to a material coordinate and tests the additional uniformity assumption. Its priority and mere fusion assessments retain their scopes."
+  }
+}

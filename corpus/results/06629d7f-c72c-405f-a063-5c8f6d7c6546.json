@@ -1,0 +1,11 @@
+{
+  "id": "06629d7f-c72c-405f-a063-5c8f6d7c6546",
+  "label": "The actual root supplies a SIMPLE_4 candidate remote from composition",
+  "argument_id": "33624bdb-4c2f-4d14-897c-2e2490ccf9e6",
+  "challenge_module": "TruthCore.Results.Causality.UniformPortion.Challenge",
+  "solution_module": "TruthCore.Results.Causality.UniformPortion.Solution",
+  "theorem": "TruthCore.Results.Causality.UniformPortion.witness",
+  "comparator_config": "results/06629d7f-c72c-405f-a063-5c8f6d7c6546/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/uniform-portion.md."
+}

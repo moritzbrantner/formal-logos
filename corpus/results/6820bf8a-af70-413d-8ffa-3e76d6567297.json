@@ -1,0 +1,11 @@
+{
+  "id": "6820bf8a-af70-413d-8ffa-3e76d6567297",
+  "label": "Exhibit uniform portions with empty potency and participation",
+  "argument_id": "c300bcbb-168f-4781-99ea-a0aabe30876b",
+  "challenge_module": "TruthCore.Results.Causality.UniformPortion.Challenge",
+  "solution_module": "TruthCore.Results.Causality.UniformPortion.Solution",
+  "theorem": "TruthCore.Results.Causality.UniformPortion.continuousCase",
+  "comparator_config": "results/6820bf8a-af70-413d-8ffa-3e76d6567297/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/uniform-portion.md."
+}

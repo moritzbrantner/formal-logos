@@ -1,0 +1,13 @@
+{
+  "id": "a1ee9863-4cb2-4c1a-ac93-18a61548695e",
+  "label": "Every placement of one length has an actual representative",
+  "term": "uniform placement of a portion",
+  "definition": "The part has an interval of nonzero length properly inside the host in the sense of unequal intervals with inclusion. At every position of this same length inside that host there is a component of the host with exactly that interval.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.UniformPortion.Uniform",
+  "definition_ids": [
+    "1c65d608-347e-42d8-9799-c7533a5bd4aa",
+    "98ac7aa1-54cb-553c-826b-2a69257f6cbe"
+  ],
+  "note": "Analyst formulation. See docs/notes/uniform-portion.md for the open application and limits."
+}

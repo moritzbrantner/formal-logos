@@ -1,0 +1,17 @@
+{
+  "id": "3bbeaccd-a0a9-4876-ae34-78346b3a278d",
+  "label": "Parthood instance of EXISTENCE_NATURALISM_1",
+  "paraphrase": "Specialize f54cc1ad to parthood. Everything existing at the selected world is a part of the selected spacetime whole. This allows the whole to be a part of itself.",
+  "lean_declaration": "TruthCore.Causality.UniformPortion.PartNaturalism",
+  "definition_ids": [
+    "1d25373b-7781-5177-add3-337874b8670b",
+    "e9e031af-665e-5888-9328-f7637b5a2677",
+    "cc2b5981-93cb-5ba7-9731-1512cd0f69e7",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "1ea8b036-7a66-540a-be38-301a8db9077c",
+    "a536a633-ff4c-5497-bea4-6954ddd58808"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "d94f5dc0-929d-44f8-ad0f-bae0524aa5e3",
+  "label": "The actual root supplies a SIMPLE_4 candidate remote from composition (inference)",
+  "input_statement_ids": [
+    "dc397705-d727-419e-92f9-65d44e1ff15d",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae",
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+    "ca07cae9-6102-564e-a7fd-efb013744b3d",
+    "cb140912-a6dc-4e7a-a21c-be1d5a6e5804"
+  ],
+  "output_statement_id": "1f0be6be-200b-58a0-a26e-cd5078bffcf3",
+  "rule": "Exclude two sources of an incoming ground",
+  "meaning": "The same existing root could neither be composite nor a component. Either would give it a distinct CAUSE_2 in being, hence a ground under cb1cdea9.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

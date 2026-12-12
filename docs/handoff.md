@@ -22,9 +22,20 @@ of all proper parts hold with every other input of `3367bf93`
 distinct from it and a part of it. Retrieve this use with
 `truth synthesis cb140912-a6dc-4e7a-a21c-be1d5a6e5804` and
 `truth context 3367bf93-3e4c-43c0-b31b-06375e7c4685`.
-The [next test](notes/component-dependence.md#investigators-decision)
-is whether real quantitative unity requires a capacity or received
-being in each part. Keep the particular brute foundation study paused.
+
+The [middle unit comparison](notes/uniform-portion.md)
+([qualified review](reviews/pr-2458.md) at `7872082f5`, Lean unchanged since `67de59315`)
+adds a different support option for `cb140912` via actual overlapping
+portions. If bounds suffice for actual portions and overlap supplies
+common material, the distinct-cause and composition premises exclude a
+first source of that kind. Gapless extent alone leaves the adjacent
+atoms model intact. Under the shared premises of `76b4eaf9`, dependence
+conflicts with all existents being spacetime parts. Both tests assign locations by construction. The
+interval case assumes an extended simple occupant. Presence by power
+would not suffice. Replay `truth context 54352c33-56de-4411-ac5e-7704aacf6dfe`.
+Reopen for evidence that distinguishes actual cross-boundary parts
+from measurements made before cutting. Otherwise select another
+premise. Keep the particular brute foundation study paused.
 The program and lane choices below remain in force.
 
 ## Research programs

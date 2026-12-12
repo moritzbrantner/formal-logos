@@ -1,0 +1,11 @@
+{
+  "id": "9d0cca2e-19dc-403b-8664-850b96e5992d",
+  "label": "Exhibit adjacent atoms with a missing middle unit",
+  "argument_id": "72293b8c-7f89-44be-813f-f7a5112289e8",
+  "challenge_module": "TruthCore.Results.Causality.UniformPortion.Challenge",
+  "solution_module": "TruthCore.Results.Causality.UniformPortion.Solution",
+  "theorem": "TruthCore.Results.Causality.UniformPortion.atomicCase",
+  "comparator_config": "results/9d0cca2e-19dc-403b-8664-850b96e5992d/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/uniform-portion.md."
+}
