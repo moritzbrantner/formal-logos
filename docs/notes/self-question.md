@@ -102,3 +102,45 @@ self-knowledge insufficient. Reconsider if understanding the giving itself
 supplies grounded apprehension of oneself as its agent. That could
 already witness the existential conclusion `NOESIS_2`. Evidence against
 a further ground is a separate demand of the particular question here.
+
+## From grounding to the same bearer
+
+[The worked composition](../../TruthCore/Results/Causality/SelfQuestion/FromGrounding.lean)
+combines the preceding results with [the assessment of one good](appraisal-inclination.md).
+`SelfQuestion.fromGrounding` shares the structural assumptions of the
+[route through formal possession](capacity-modes.md#from-grounding-to-the-named-root).
+It replaces the extension argument for both psychological attributes.
+The routes share the need to identify the relevant kind of possession.
+
+1. An accessible starting point for descent, actual connection,
+   composition, convergence and retention give a unique actual root
+   that exists at each accessible world. The grade and preexistence
+   premises supply maximality and perfection. The structural premises
+   give simplicity, priority, remoteness from composition and identity
+   of essence and esse. The projection from `PerfectRootPositiveIntellectWill`
+   discards both placeholder predicates.
+2. The naming assumption applies to the unique maximum that causes
+   being and the perfections of others and is no component. This already
+   gives the existential claim about the name. The proof then uses
+   priority of act, exclusion of potency in the same respect, subsistence,
+   transfer and the self-question premises to obtain grounded self-knowledge.
+   Recognition and maximality of any bearer of the name give
+   `GodHasIntellect`. The ranking and recognition premises of `38639f60`
+   then give `GodHasWill`. Infinity, eternity and the attribution rule
+   remain explicit inputs to the full description.
+3. The same derivation excludes bottomless actual grounding, a contingent
+   actual root, universal excess at esse and restriction of intellect to
+   matter-form composites under the stated readings. The will inference
+   quantifies only over bearers of the name.
+
+`Example.application` realizes the combined inputs in one accessible
+world with natural numbers as bearers and zero as source. Each subject
+can consider both answers about itself. Evidence is stipulated for the
+correct one. The example grants intellect to every bearer and uses the
+same ranking table at every form. These assignments test consistency.
+`Example.contrast` retains the name, intellect, intrinsic self-knowledge
+and the judgments about the good. Flattening the ranking removes the
+strict difference and, under the example's assignment of will at zero
+by preference for rest, removes will and the full description. The
+classical attribute field tracks that assignment. The changed ranking
+alone forces no general conclusion about a primitive will predicate.
