@@ -37,9 +37,9 @@ Invoking a necessary source to warrant coexistence would beg the question.
 
 In `byIdentity` the local argument uses a population and the exclusion
 of universal dependence within the whole local roster, with excluded
-middle. Existence implies act in esse. A bearer with distinct represented
+middle. Existence implies act in esse. A bearer in act at esse with distinct represented
 essence and esse has another actual cause of its esse, and such a cause
-of a concretum grounds it. So a root has identical values. At most one
+of a present concretum grounds it. So a root has identical values. At most one
 bearer in act has this identity (`a576300f`). This uses the
 [existing uniqueness proof](../../TruthCore/Results/Aquinas/DeEnte/RootInterface/Solution.lean)
 separately at each world.
@@ -62,7 +62,13 @@ interpretation with the four causal roles and a contingent recipient.
 At the other world the recipient is absent. Only the source has matching
 values. All other roles count as composite. These assignments differ from
 the earlier [retention example](retained-ground.md). The same profile
-at the actual world is used throughout the new application. The attribute
+at the actual world is used throughout the new application. In particular
+the [exercise tests](joint-suppliers.md) give joining for its unchanged
+causal graph. Exclusion, composition and connectivity then give the
+[universal cause rule](maximum-causation.md). The standing exercise
+example proves intersection for rows on a graph already known to
+satisfy joining. This reapplication checks compatibility of the
+assignments and gives no independent reason to accept joining. The attribute
 field is assigned the nine predicates, potency is empty and the God
 predicate selects the source. Everyone is present together here. This
 checks joint satisfiability and supplies no independent evidence for

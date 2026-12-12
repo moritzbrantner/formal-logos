@@ -4,6 +4,7 @@ public import TruthCore.Results.Causality.RootCoexistence.Solution
 public import TruthCore.Results.Aquinas.DeEnte.RootInterface.Solution
 public import TruthCore.Causality.BruteFoundationDoubling
 public import TruthCore.Results.Causality.RootSupplyInterface.Solution
+public import TruthCore.Results.Causality.JointSuppliers.Solution
 public import TruthCore.Results.Causality.RetainedGround.Applications
 
 @[expose] public section
@@ -152,6 +153,7 @@ theorem disjointIdentity (m : Profile W B) (w : W)
       (hOne _ _ hy.2 hz.2 (congrArg Prod.snd ey) (congrArg Prod.snd ez))
 
 namespace Example
+open TruthCore.Causality.JointSuppliers (upstream one)
 open TruthCore.Case.Catholicism
 open TruthCore.Causality.NecessaryClassicalGodRoot (NecessaryClassicalGodRootAt)
 open TruthCore.Causality.NecessaryClassicalGodRootControl (signature potency eternal god)
@@ -239,8 +241,16 @@ theorem application :
     (fun _ _ _ _ _ _ _ h => h) meeting
   obtain ⟨old, actPrior, notBoth, _, etern, naming, converse, _⟩ :=
     (NecessaryClassicalGodRootControl.checks Classical.em).2.1
-  obtain ⟨_, _, _, genus, _, _, grades, being, preexist, good, transfer, _, _, _,
+  obtain ⟨_, _, _, _, _, _, grades, being, preexist, good, transfer, _, _, _,
     noComponent, cognition, volition⟩ := old
+  -- Exercise rows and composition use only the unchanged actual fields
+  -- InAct, CausesIn and esse. Check them against the new profile directly.
+  obtain ⟨isolate, _, retain, inter, _⟩ := JointSuppliers.tests.1
+  have join := JointSuppliers.joining (roles false) (upstream (roles false))
+    (one (roles false)) isolate (fun _ y hy _ _ h => ⟨y, hy, h (some y) rfl⟩) retain inter
+  obtain ⟨exclude, compose, connect, _⟩ := MaximumCausation.tests.1
+  have genus := MaximumCausation.universal (roles false) (transferMore true)
+    exclude compose connect join
   have desc := RootDescription.ofRoot scene false (roles false) transferAct potency
     (transferMore true) prior component composite matterForm infinite eternal intellect will
     ident.2.2 Classical.em genus (actual false) (cause false) grades being preexist good transfer
