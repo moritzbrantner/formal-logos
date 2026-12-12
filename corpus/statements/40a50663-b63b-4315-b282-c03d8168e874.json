@@ -1,7 +1,7 @@
 {
   "id": "40a50663-b63b-4315-b282-c03d8168e874",
   "label": "The mark of the bearer's existence reaches its exercise in every solution",
-  "paraphrase": "Open analyst premise. For each occurring token e whose bearer a exists at its assigned world, mark the positive existence label of a there. A label is marked exactly when it is this input or receives a mark along a supplied contributor step. Each step uses an admitted record with inductive supply of every contributor at the fixed stops. Every solution of this equation marks the exercise label of e. Applicability to actual contribution needs records of exercised contributions.",
+  "paraphrase": "Open analyst premise. For each occurring token e whose bearer a exists at its assigned world, mark the existence label `positive a` there. A label is marked exactly when it is this input or receives a mark along a supplied contributor step. Each step uses an admitted record with inductive supply of every contributor at the fixed stops. Every solution of this equation marks the exercise label of e. Applicability to actual contribution needs records of exercised contributions.",
   "lean_declaration": "TruthCore.Causality.ExerciseAlternatives.BearerContribution",
   "definition_ids": [
     "c9d479bb-308a-5a2b-9755-ddc0170d4e35",

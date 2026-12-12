@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Causality.ExerciseAlternatives.boundary",
   "comparator_config": "results/2322a02b-e69a-4e06-bfdb-58085e7959a6/comparator.json",
   "status": "solution-present",
-  "description": "The reachable labels solve the transmission equation. Weak transitivity exports paths. A solution omitting the target gives ranks zero outside it and one inside it, allowing strict full ground in reverse for that pair."
+  "description": "The set of reachable labels is a solution of the transmission equation. Weak transitivity exports paths. A solution omitting the target gives ranks zero outside it and one inside it, allowing strict full ground in reverse for that pair."
 }

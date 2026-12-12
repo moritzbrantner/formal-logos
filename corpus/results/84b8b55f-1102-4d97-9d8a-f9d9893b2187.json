@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Causality.ExerciseAlternatives.comparison",
   "comparator_config": "results/84b8b55f-1102-4d97-9d8a-f9d9893b2187/comparator.json",
   "status": "solution-present",
-  "description": "The record with existence as enabler remains exercised in both rows and supplies the exercise after the cut. In one row only, the second record for that exercise contributes through existence and is exercised as well. The comparison uses distinct PLG presentations and leaves the interpretation of the records open."
+  "description": "The record with existence as enabler remains exercised in both rows and supplies the exercise after the cut. In one row only, the second record for that exercise uses existence as contributor and is exercised as well. The comparison uses distinct PLG presentations and leaves the interpretation of the records open."
 }

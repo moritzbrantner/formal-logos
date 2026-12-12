@@ -6,7 +6,7 @@
   "inference_ids": [
     "035dfb83-62ff-4612-a021-427112acba58"
   ],
-  "meaning": "Removing records that produce stops preserves supply. For the converse retain a chosen record at each path effect. Acyclicity protects its joint inputs, so each restriction preserves all supplied labels before the cut.",
+  "meaning": "Removing records that produce stops preserves supply. For the converse retain a chosen record at each path effect. Acyclicity preserves supply of its joint inputs, so each restriction preserves all supplied labels before the cut.",
   "definition_ids": [
     "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
     "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",

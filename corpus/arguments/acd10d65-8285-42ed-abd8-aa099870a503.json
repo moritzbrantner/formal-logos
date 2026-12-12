@@ -6,7 +6,7 @@
   "inference_ids": [
     "e6c4a163-8ef0-4569-a723-d369dea484e3"
   ],
-  "meaning": "The reachable labels solve the transmission equation. Weak transitivity exports paths. A solution omitting the target gives ranks zero outside it and one inside it, allowing strict full ground in reverse for that pair.",
+  "meaning": "The set of reachable labels is a solution of the transmission equation. Weak transitivity exports paths. A solution omitting the target gives ranks zero outside it and one inside it, allowing strict full ground in reverse for that pair.",
   "definition_ids": [
     "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
     "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",

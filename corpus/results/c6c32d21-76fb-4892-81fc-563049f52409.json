@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Causality.ExerciseAlternatives.borrowsOfContribution",
   "comparator_config": "results/c6c32d21-76fb-4892-81fc-563049f52409/comparator.json",
   "status": "solution-present",
-  "description": "Each matched occurring exercise has its bearer's positive existence among the origins of a supplied contributor path in its assigned world. Export each step to PLG there. The conclusion requires neither loss under deletion nor consistency. Consistency and strict contribution remain premises for applying 88cd2e74."
+  "description": "For each matched occurring exercise of a, a supplied contributor path leads from `positive a` to the exercise label at its assigned world. Export each step to PLG there. The conclusion requires neither loss under deletion nor consistency. Consistency and strict contribution remain premises for applying 88cd2e74."
 }

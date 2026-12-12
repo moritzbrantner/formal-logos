@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Causality.ExerciseAlternatives.isolation",
   "comparator_config": "results/a61da81a-ce4a-4f0a-9e84-29702e1904f9/comparator.json",
   "status": "solution-present",
-  "description": "Removing records that produce stops preserves supply. For the converse retain a chosen record at each path effect. Acyclicity protects its joint inputs, so each restriction preserves all supplied labels before the cut."
+  "description": "Removing records that produce stops preserves supply. For the converse retain a chosen record at each path effect. Acyclicity preserves supply of its joint inputs, so each restriction preserves all supplied labels before the cut."
 }

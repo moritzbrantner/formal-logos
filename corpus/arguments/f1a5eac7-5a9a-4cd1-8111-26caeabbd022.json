@@ -6,7 +6,7 @@
   "inference_ids": [
     "6bb1bed6-44ca-4550-9d03-dc5e313bf924"
   ],
-  "meaning": "The record with existence as enabler remains exercised in both rows and supplies the exercise after the cut. In one row only, the second record for that exercise contributes through existence and is exercised as well. The comparison uses distinct PLG presentations and leaves the interpretation of the records open.",
+  "meaning": "The record with existence as enabler remains exercised in both rows and supplies the exercise after the cut. In one row only, the second record for that exercise uses existence as contributor and is exercised as well. The comparison uses distinct PLG presentations and leaves the interpretation of the records open.",
   "term_senses": {
     "NECESSARY": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
     "PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL": "fa2bb415-f5c5-4643-b81d-56d72e133b97"
