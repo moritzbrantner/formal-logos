@@ -182,6 +182,7 @@ public import TruthCore.Results.Causality.DoxasticVeracity.Solution
 public import TruthCore.Results.Causality.DurationMeasureCandidates.Solution
 public import TruthCore.Results.Causality.EndSetting.Applications
 public import TruthCore.Results.Causality.EndSetting.Solution
+public import TruthCore.Results.Causality.EpisodeGround.Solution
 public import TruthCore.Results.Causality.EsseCauseEfficiency.Solution
 public import TruthCore.Results.Causality.EsseCauseEfficiencyPriority.Solution
 public import TruthCore.Results.Causality.EsseCausePriority.Solution

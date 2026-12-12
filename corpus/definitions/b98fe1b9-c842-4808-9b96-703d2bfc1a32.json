@@ -1,0 +1,18 @@
+{
+  "id": "b98fe1b9-c842-4808-9b96-703d2bfc1a32",
+  "label": "Credit for causing a token extends to its bearer in the indexed respect",
+  "term": "Attribution across descriptions for all causes",
+  "definition": "For every candidate cause c and every distinct bearer x in act in a respect r other than esse, if c causes the esse of any token of that actuality, c causes x to have r. Applies to secondary causes too.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.EpisodeGround.GeneralCredit",
+  "definition_ids": [
+    "2088950f-802c-4961-8891-969ad60855bf",
+    "b6a80a5f-db61-4b95-a3e0-9d60e43cc666",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "c19faf56-0908-5e6e-8c39-ccba40dce5d1",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"
+  ],
+  "note": "Analyst formulation. See docs/notes/direct-root-supply.md for the open application and limits."
+}

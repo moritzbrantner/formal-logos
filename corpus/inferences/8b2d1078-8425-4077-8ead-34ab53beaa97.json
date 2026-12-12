@@ -1,0 +1,14 @@
+{
+  "id": "8b2d1078-8425-4077-8ead-34ab53beaa97",
+  "label": "Transfer from causal credit for distinct tokens of actual respects (inference)",
+  "input_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "ae24fe9a-123e-4b5c-8ae2-09b520a928e1",
+    "879803d9-3f9b-4c14-a76c-2c3c82823a52"
+  ],
+  "output_statement_id": "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+  "rule": "Apply universal causation at esse to the token",
+  "meaning": "For esse retain the given edge. For any other actual respect choose its token. The universal cause gives the token esse. Apply the credit rule for that cause and bearer.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

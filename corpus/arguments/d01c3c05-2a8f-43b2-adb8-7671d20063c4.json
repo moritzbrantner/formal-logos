@@ -1,0 +1,33 @@
+{
+  "id": "d01c3c05-2a8f-43b2-adb8-7671d20063c4",
+  "label": "Transfer from causal credit for distinct tokens of actual respects",
+  "premise_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "ae24fe9a-123e-4b5c-8ae2-09b520a928e1",
+    "879803d9-3f9b-4c14-a76c-2c3c82823a52"
+  ],
+  "conclusion_statement_id": "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+  "inference_ids": [
+    "8b2d1078-8425-4077-8ead-34ab53beaa97"
+  ],
+  "meaning": "For esse retain the given edge. For any other actual respect choose its token. The universal cause gives the token esse. Apply the credit rule for that cause and bearer.",
+  "definition_ids": [
+    "09f329d5-2553-4e90-a64b-aacdc1af2b62",
+    "2088950f-802c-4961-8891-969ad60855bf",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "d8e2ed12-8089-5202-ae51-e807cf611c76",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "c19faf56-0908-5e6e-8c39-ccba40dce5d1",
+    "b6a80a5f-db61-4b95-a3e0-9d60e43cc666",
+    "b98fe1b9-c842-4808-9b96-703d2bfc1a32"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ],
+  "strong_version_needed": {
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "Decide equality of an arbitrary respect with esse."
+  }
+}

@@ -1,0 +1,164 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Causality.EpisodeGround"
+results = "TruthCore.Results.Causality.EpisodeGround"
+
+[[statement]]
+id = "41960a1d-d0fa-4f4b-9c8e-312b6e4226f2"
+label = "An actual concrete effect of a distinct CAUSE_2 at esse has some actual concrete ground"
+lean = "EffectGrounded"
+definitions = ["20bc87d5-89c3-448b-9f92-5e290b9cd6a2", "1b8baf77-84fa-5513-a138-7fa14840dd87", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "a1b2e330-388f-4120-bc5c-969642317792", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["002f42cb-3015-5644-80b3-d408538394e6", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1795a62e-f78b-5f5b-94e7-9e7490824811", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "42948082-5c8f-5dfb-b762-5feb8e6a6fb4", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "7507d645-874d-5434-add8-2f49c2801d36", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "92df85d7-aae7-57ac-b84e-3780ade842f1", "9403807f-f7d4-5ce8-a8ba-ca53ed932959", "b9adce48-6b86-5f58-b2ea-b25f51c70cbd", "be54be36-3ce8-53f9-8168-50d1114e6c76", "c529e8d3-43e3-53a8-a82f-3955e9815265", "d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Open analyst premise. At w, if a distinct c causes the esse of an actual concretum x, some concrete y present at w grounds x there. The rule leaves the identity of y open."
+
+[[statement]]
+id = "72a18ea5-2d34-4032-ba6a-044999a36b55"
+label = "A NECESSARY_2 actual root has no distinct CAUSE_2 at esse"
+lean = "NecessaryRootUncaused"
+definitions = ["8f3e11a1-c225-4a43-99ff-ece1faa6e609", "1b8baf77-84fa-5513-a138-7fa14840dd87", "211a6432-8b8f-53ed-85e3-75173bb15b24", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "52352824-6be9-53c6-83d4-82fed9a08cbb", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "a1b2e330-388f-4120-bc5c-969642317792", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["002f42cb-3015-5644-80b3-d408538394e6", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1795a62e-f78b-5f5b-94e7-9e7490824811", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "42948082-5c8f-5dfb-b762-5feb8e6a6fb4", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "7507d645-874d-5434-add8-2f49c2801d36", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "92df85d7-aae7-57ac-b84e-3780ade842f1", "9403807f-f7d4-5ce8-a8ba-ca53ed932959", "b9adce48-6b86-5f58-b2ea-b25f51c70cbd", "be54be36-3ce8-53f9-8168-50d1114e6c76", "c529e8d3-43e3-53a8-a82f-3955e9815265", "d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Open analyst premise. At w, no actual concrete root present at every accessible world has a distinct cause of its esse. Root status concerns actual concrete grounds at w alone."
+
+[[statement]]
+id = "d984f382-0844-4f70-be19-983538050af1"
+label = "Distinct tokens cover the actual respects of others for each universal CAUSE_2 at esse"
+lean = "Covered"
+definitions = ["09f329d5-2553-4e90-a64b-aacdc1af2b62", "b6a80a5f-db61-4b95-a3e0-9d60e43cc666", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Open analyst premise. For each universal cause of esse and every other bearer, each actual respect other than esse has at least one such token for that cause and bearer. This includes standing determinations."
+
+[[statement]]
+id = "9bed0a9c-1042-4ba6-a4fb-af0967b84889"
+label = "Credit for causing a token extends to its bearer in the indexed respect"
+lean = "GeneralCredit"
+definitions = ["b98fe1b9-c842-4808-9b96-703d2bfc1a32", "2088950f-802c-4961-8891-969ad60855bf", "b6a80a5f-db61-4b95-a3e0-9d60e43cc666", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Open analyst premise. For every candidate cause c and every distinct bearer x in act in a respect r other than esse, if c causes the esse of any token of that actuality, c causes x to have r. Applies to secondary causes too."
+
+[[statement]]
+id = "3c9bdba9-ec22-4e57-89c9-9284969a469f"
+label = "Test grounding and causal credit for a concrete episode and its subject"
+lean = "Control.Tests"
+definitions = ["b6a80a5f-db61-4b95-a3e0-9d60e43cc666", "2088950f-802c-4961-8891-969ad60855bf", "bc19e81e-4434-4c86-8abd-dcb2e23c42ea", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "52352824-6be9-53c6-83d4-82fed9a08cbb", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "9969dfc2-1f2e-50be-b5e6-1f9cd402c7a6", "d8e2ed12-8089-5202-ae51-e807cf611c76", "fc6f0e12-470f-5717-8c5b-ece7a450fe59", "25e19d5a-5cdf-5916-a888-f6a0ce970f11", "18945900-2de0-5040-bdab-26268f257684", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "365e2a20-269f-5f0b-ac67-913e8ff5662a", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "5766de66-8a37-5b04-aa65-9eec53319f50", "16cf8319-84c7-5e24-9d18-5942b99c2e67", "53b02c11-a28b-57c2-8d2e-7e013893db7e", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "85f7f569-ab4d-514b-aa2c-cf75171ad105", "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "a1b2e330-388f-4120-bc5c-969642317792", "f1457903-8e70-48ec-8263-c5d36a0e740d", "db4dd05a-9190-485f-8691-43811e6eeddc", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "1b8baf77-84fa-5513-a138-7fa14840dd87", "008cb21a-256c-5a90-822c-acd4591d699a", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "a8172538-204c-45f5-9ee0-9e9d7b437660", "c0cbef1c-060a-54d4-bb49-8d59da40caf3", "c2c8b139-fb8a-5ce2-8add-ec55a60d8b0b", "e1ff44df-ed97-5990-8424-1abd720f23ea", "e9d86382-0aa2-4b87-b721-461ec85ed0f1", "f825624c-78af-5df8-ba76-c9ef691eb9af", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"]
+disambiguations = ["002f42cb-3015-5644-80b3-d408538394e6", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1795a62e-f78b-5f5b-94e7-9e7490824811", "205a39c3-915d-5fe4-8076-a9ff91329e08", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "3b0d67c5-59e4-5556-a728-26bd567f0fb1", "42948082-5c8f-5dfb-b762-5feb8e6a6fb4", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "7507d645-874d-5434-add8-2f49c2801d36", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "92df85d7-aae7-57ac-b84e-3780ade842f1", "9403807f-f7d4-5ce8-a8ba-ca53ed932959", "b9adce48-6b86-5f58-b2ea-b25f51c70cbd", "be54be36-3ce8-53f9-8168-50d1114e6c76", "c529e8d3-43e3-53a8-a82f-3955e9815265", "d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst controls. The episode has its subject as ground. A stimulus causes the esse of the episode without a path to it. Vary grounding of the participants and credit for the exercise. The two grounding rules separate, as do credit for all causes and transfer for the universal cause. When the source lacks credit the naming rule also admits an empty name."
+
+[[argument]]
+id = "e1f7de5d-cba6-4c8d-9e3e-d55b71169824"
+label = "A grounding path at esse supplies a ground of the effect"
+theorem = "grounded"
+premises = ["ba3f021c-9089-4d2c-8d90-841fdf60b4d5"]
+conclusion = "41960a1d-d0fa-4f4b-9c8e-312b6e4226f2"
+axioms = []
+rule = "Take the last edge of the path"
+meaning = "The last edge supplies a concrete ground present at the selected world."
+description = "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+strong_version_needed = { "ba3f021c-9089-4d2c-8d90-841fdf60b4d5" = "Test the implication from the path condition to the weaker effect condition." }
+
+[[argument]]
+id = "18e26fd8-0539-45ec-a9f9-40e84db116d8"
+label = "Excluding distinct causes at a NECESSARY_2 actual root by grounding their effects"
+theorem = "protectedRoot"
+premises = ["41960a1d-d0fa-4f4b-9c8e-312b6e4226f2"]
+conclusion = "72a18ea5-2d34-4032-ba6a-044999a36b55"
+axioms = []
+rule = "Apply the condition at the root"
+meaning = "A distinct cause of the esse of this root would give it an actual concrete ground."
+description = "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+strong_version_needed = { "41960a1d-d0fa-4f4b-9c8e-312b6e4226f2" = "Test the implication from the rule for all actual concrete effects to the rule at necessary roots." }
+comparator_theorems = ["underDependence"]
+
+[[argument]]
+id = "b97c3f3a-f919-4a5c-b7a0-e464b5393109"
+label = "Transfer from causal credit for distinct tokens of actual respects"
+theorem = "transfer"
+premises = ["ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "d984f382-0844-4f70-be19-983538050af1", "9bed0a9c-1042-4ba6-a4fb-af0967b84889"]
+conclusion = "b26c10a0-983d-5a88-aa03-cc601bc1ddc6"
+axioms = []
+rule = "Apply universal causation at esse to the token"
+meaning = "For esse retain the given edge. For any other actual respect choose its token. The universal cause gives the token esse. Apply the credit rule for that cause and bearer."
+description = "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "Decide equality of an arbitrary respect with esse." }
+comparator_theorems = ["attribution"]
+
+[[argument]]
+id = "aef4bb3a-6149-4486-bbf0-c975cffd7145"
+label = "GOD_4 exists from a NECESSARY_2 actual root without a distinct CAUSE_2 at esse"
+theorem = "godExists"
+premises = ["d516423a-662c-4d37-b3b6-92d4635b787c", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "86efed1a-f353-5b5d-9431-df7fc643ace1", "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7", "0436de86-6579-53f2-9ff5-2111ba44ebae", "72a18ea5-2d34-4032-ba6a-044999a36b55", "e4e6b0cd-f61a-5605-a302-573c67cf063a", "7067553d-cad9-5d79-b6b2-912e35051530", "b26c10a0-983d-5a88-aa03-cc601bc1ddc6", "09c6d5f0-d412-5038-85f9-75fffb935727", "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"]
+conclusion = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+axioms = []
+rule = "Identify the maximum by excluding a cause of the necessary root"
+meaning = "Each distinct maximum would cause the esse of the root. The root is therefore the unique maximum. Use simple priority to exclude predecessors and apply the full description and naming rules."
+description = "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The maximum argument decides the existence of a higher individual at esse. LocalLogic does not supply this." }
+sense_bridges = [{ "term" = "GOD", "from" = "GOD_1", "to" = "GOD_4", "statement_id" = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf" }]
+
+[[argument]]
+id = "9393e50e-263d-4735-8e67-bb6304dc7455"
+label = "GOD_4 exists from concrete population with some ground of each caused concretum"
+theorem = "parent"
+premises = ["56f68b40-9737-59a0-8cac-5610980a1547", "5c898d24-d1f7-5087-b09e-3287a723e787", "c71c068c-bbae-5ed5-a99d-70b155c8d239", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "86efed1a-f353-5b5d-9431-df7fc643ace1", "d9fad785-40ab-555a-a1c1-5e39c9d50497", "0436de86-6579-53f2-9ff5-2111ba44ebae", "41960a1d-d0fa-4f4b-9c8e-312b6e4226f2", "e4e6b0cd-f61a-5605-a302-573c67cf063a", "7067553d-cad9-5d79-b6b2-912e35051530", "b26c10a0-983d-5a88-aa03-cc601bc1ddc6", "09c6d5f0-d412-5038-85f9-75fffb935727", "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"]
+conclusion = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+axioms = []
+rule = "Derive a necessary actual root and exclude a distinct cause there"
+meaning = "Use population, the roster condition, contingent grounding and excluded middle to obtain the root. Apply the effect condition there and restrict the genus principle to esse. The other description and naming requirements remain."
+description = "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The root and maximum arguments decide arbitrary propositions.", "41960a1d-d0fa-4f4b-9c8e-312b6e4226f2" = "Compare the condition at the effect with the direct correspondence under the original contingent grounding rule. With excluded middle they need only exclusion of a cause at a necessary root.", "d9fad785-40ab-555a-a1c1-5e39c9d50497" = "Hold the original rule for every genus fixed to test the change in the cause correspondence. The sibling uses only its instance at esse." }
+sense_bridges = [{ "term" = "GOD", "from" = "GOD_1", "to" = "GOD_4", "statement_id" = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf" }]
+
+[[argument]]
+id = "63620a42-3fa7-4b8e-876a-6dc86cba82cb"
+label = "Vary grounds and credit for an episode while holding its causes at esse fixed"
+theorem = "tests"
+premises = []
+conclusion = "3c9bdba9-ec22-4e57-89c9-9284969a469f"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare finite assignments on the same carrier"
+meaning = "Only the subject grounds the episode. In the fuller order the source grounds each participant. In the sparse order the participants have no ground. The two credit switches control attribution to the source and stimulus."
+description = "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+sense_mixing_control = true
+
+[[relation]]
+id = "68d8315a-22cc-4025-a5cb-4eceed998593"
+label = "Grounding paths imply a ground at each actual concrete effect"
+subject_kind = "statement"
+subject_id = "ba3f021c-9089-4d2c-8d90-841fdf60b4d5"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "41960a1d-d0fa-4f4b-9c8e-312b6e4226f2"
+verification_result_id = "e1f7de5d-cba6-4c8d-9e3e-d55b71169824"
+strictness_result_id = "63620a42-3fa7-4b8e-876a-6dc86cba82cb"
+note = "The stimulus has no outgoing grounding edge. The subject grounds the episode."
+
+[[relation]]
+id = "9bd71794-7f22-4ceb-a76a-88e66e493bc2"
+label = "Grounding actual concrete effects excludes a cause at a NECESSARY_2 actual root"
+subject_kind = "statement"
+subject_id = "41960a1d-d0fa-4f4b-9c8e-312b6e4226f2"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "72a18ea5-2d34-4032-ba6a-044999a36b55"
+verification_result_id = "18e26fd8-0539-45ec-a9f9-40e84db116d8"
+strictness_result_id = "63620a42-3fa7-4b8e-876a-6dc86cba82cb"
+note = "In the sparse order the subject is a contingent root with a distinct cause of its esse."
+
+[[relation]]
+id = "c4ce931f-3ce7-4e72-9be0-f740a968bd12"
+label = "Test path correspondence for an episode"
+subject_kind = "argument"
+subject_id = "63620a42-3fa7-4b8e-876a-6dc86cba82cb"
+predicate = "tests"
+object_kind = "statement"
+object_id = "ba3f021c-9089-4d2c-8d90-841fdf60b4d5"
+note = "The subject grounds the episode. The stimulus has no path to it."
+
+[[relation]]
+id = "5ecc177b-3b12-43a4-be8c-6edbdfe51758"
+label = "Test transfer under matching descriptions of an episode"
+subject_kind = "argument"
+subject_id = "63620a42-3fa7-4b8e-876a-6dc86cba82cb"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b26c10a0-983d-5a88-aa03-cc601bc1ddc6"
+note = "The universal source can have credit for the exercise while a secondary cause of the token lacks it."

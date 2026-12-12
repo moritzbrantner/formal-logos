@@ -129,6 +129,7 @@ public import TruthCore.Causality.DurationMeasureCandidates
 public import TruthCore.Causality.EndSetting
 public import TruthCore.Causality.EndlessTemporalDuration
 public import TruthCore.Causality.EntireChainHead
+public import TruthCore.Causality.EpisodeGround
 public import TruthCore.Causality.EsseCauseEfficiency
 public import TruthCore.Causality.EsseCauseEfficiencyPriority
 public import TruthCore.Causality.EsseCausePriority

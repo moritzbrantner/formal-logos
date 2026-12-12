@@ -1,0 +1,10 @@
+{
+  "id": "d4f922c2-1aca-4c20-a448-3815a2b46e17",
+  "label": "Test transfer under matching descriptions of an episode",
+  "subject_kind": "argument",
+  "subject_id": "864cdd56-7b41-44c8-964b-823a577a7f88",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+  "note": "The universal source can have credit for the exercise while a secondary cause of the token lacks it."
+}
