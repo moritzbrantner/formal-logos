@@ -27,14 +27,13 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-Compare what powers belong to the source with what it can produce in
-a recipient. Hold the recipient and enabling conditions fixed. Would
-a difference in the source's power always require a limit in the
-source? Does distinctness of two complete natures require any such
-difference? Also test whether grades within a single capacity can be
-represented by distinct acts that transfer to a cause of esse. For
-X1 distinguish assessing a recipient's good from following a supplied
-priority. Keep #2145 lanes 2–5 deferred.
+Hold the outward powers fixed. Test whether a feature constitutive
+of a recipient's understanding must also belong to the giver's own
+operation. Would a difference in that operation distinguish two
+natures without using their numerical identity as the test? Check
+purity, compatibility and the sense of possession under transfer.
+For X1 compare corrections of a mistaken identification of two
+episodes using the same evidence. Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -337,3 +336,56 @@ the same range of realized respects gives matching roots (`72f779fc`).
 The reverse proof assumes perfection at the matched roots. The disjoint models
 separate matching from identity. Whether an unexercised power counts
 as possessing the relevant actuality matters for both arguments.
+
+## Giving a capacity and possessing it
+
+[From grounding to the named root](notes/capacity-modes.md#from-grounding-to-the-named-root)
+links the [worked Lean application](../TruthCore/Results/Causality/CapacityModes/FromGrounding.lean)
+to the inputs. Descent, common grounding, retention, realized levels
+and formal extensions lead through the interpretation premises to a
+necessary root with the nine attributes. The application excludes
+bottomless actual grounding, a contingent actual root, universal
+excess at esse and intellect restricted to matter-form composites.
+Each exclusion is conditional on its stage. A one-world model shows
+the inputs can hold together. The name alone still fails to settle
+the attributes.
+
+* [Grades](notes/capacity-grades.md). With degree at esse calibrated
+  to realized pure levels, the possession and grade rules yield a
+  distinguishing actuality (`1e2f29d6` for `8d73ef90`). This could
+  be esse itself. Equal peak grades can hide a missing skill.
+* [Formal possession](notes/capacity-modes.md). At a perfect actual
+  root with an inclusive dictionary (`9df31f3a`) and formal examples
+  with recognition rules (`126ca0f5`), compatibility (`6dea36a9`)
+  and visibility of gains (`cd05525e`) deliver intellect and will
+  (`67763536` for `017befa2`). Holding causal outputs fixed leaves
+  both capacities underdetermined without those further requirements.
+  Virtual possession excludes formal possession. At perfect roots
+  visibility amounts to excluding unexplained absences on the bounded
+  family (`aa8b1e11`). I give it no additional weight as a second
+  reason for that exclusion.
+* [Identity](notes/power-individuation.md). Assume every root here
+  lacks the represented limits and each accessible world has such
+  a root. With excluded middle, maximality (`ebef6801`), purity
+  and the exclusion rule in one admissible family then give each
+  root here a match at every successor (`5959f51e` for `c85f8d26`).
+  Distinct natures can agree on tested powers. Opposite channels at
+  the same trial receiver also fit absence of the represented limits.
+* [Reports and the recipient's good](notes/signal-reason.md#when-a-report-repeats-has-the-harm-increased).
+  With one fixed unit of weight for inclusion, a repeated report and
+  a second episode of suffering can elicit different recommendations.
+  A rule using supplied episode identities and weights can match them.
+  A relay given the varying priority can also match.
+
+The placement report marks `1e2f29d6` and `5959f51e` substantive
+conditional support. The route from `67763536` to the final target
+passes through a closed transcription (`transcription_closed`).
+It is connected there only and adds no independent warrant for the
+final target. The remaining comparisons test the indicated premises.
+
+I retain the conditional argument for a common source. I find no
+reason from these tests to move from the ability to produce a thinker
+to the source's own understanding without an account of what counts
+as the same positive content. The impersonal alternative still owes
+an account of genuine apprehension in the recipient. See the
+[independent reviews](notes/foundation-comparison-review.md).

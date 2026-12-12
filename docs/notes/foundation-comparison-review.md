@@ -3166,3 +3166,210 @@ Pass. The P2 is resolved. The search resolves the named statement before collect
 Pass. No new findings. The forward pass excludes the input module and its direct and transitive importers. The reverse scope walk follows imports before skipping an excluded module's declarations. This preserves independent branches reachable only through an excluded importer. Ranking, reference weights and direct theorem links all use the same filtered set. The fixture checks the same-module declaration, both downstream levels, an earlier import, a separate sibling module and the downstream proof link.
 
 In the saved current-library `UniformRoleLaw` results, three same-module matches and a controls-module match disappear under `--prior`. The two audit targets appear second and third with their Solution links. This establishes behavior on the supplied import graph only. I reviewed the delta from `3a724d20a`, compared the saved JSON outputs and ran `git diff --check`. I did not rerun Lean tests.
+
+---
+pr: pending
+title: Distinguishing grades of esse and transferring the same capacity
+kind: full
+reviewed: challenge ffd44109df778d1f75a5fee392f86e3a526549c1 against 597494af8a132ecd96fbb46152be4ac82334d28d
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (initial challenge ffd44109d)
+repairs: none required
+records: 8d73ef90, 64498e7e, 6ab848a8, c11369aa, 98755509, 65e38ffa, 2618b636, 9ef2d877, 9bab8116, 54c9095b, 1e2f29d6, 19d6449b, 0eda081e, e8eca0b5, e6c33c8e, f2fa6cf9, e44551b3, 4dce41ef, a8d9f354, b2110fd9
+---
+
+# Independent semantic challenge of ffd44109d
+
+I accept the conditional argument, the diagnostics and the provisional judgment in their stated scope. No P1 or P2 findings. I read the CapacityGrades definitions, Challenge, Solution, spec, records, attempt 4dce41ef, note and proposed handoff against the prior scale, causal and grade rules. I inspected the supplied build, axiom, search, regeneration, corpus and frontier evidence. The build reports the three standard Lean axioms for each solution. The advisory omission search could not handle the preorder parameter. I ran no builds or heavy checks. Comparator, binding and final integration checks remain separate.
+
+## A difference in act
+
+Result 1e2f29d6 derives 8d73ef90 on the same profile. The higher bearer has esse by c11369aa. If the lesser lacks esse, that respect already distinguishes them. Otherwise inclusion of the higher bearer's actualities in the other's would imply inclusion of realized levels. The least upper bounds in 6ab848a8 would then contradict the strict inequality from 98755509. This classical argument uses the two general rules at esse alone. The comparison need never occur and there need be no highest realized level. The conclusion can be a difference of respects without a second act token or any performance.
+
+The older ParticipatedEsseScale.boundFromRealizedLevels uses preservation by a sole essential giver under participation, efficiency and totality assumptions. The new comparison needs no giving relation. Its calibration specializes the determinations to respects and possession to this very InAct. The frontier evidence adds a conditional option for 8d73ef90. On the existing route through c11369aa, ac72bbfe and ed766869 also remain open. Direct acceptance is still available. Preexistence 64498e7e remains an input to a8d9f354. Common grounding b2110fd9 remains independent of the grade argument.
+
+## Transfer and the controls
+
+Result 19d6449b gives an equivalence under actuality through esse, calibration and MeetsThresholds. Forward transfer of each act already yields the degree bound by inclusion. In reverse, the constantly true filter covers even partial causes of an actual bearer's esse. Actuality of the cause and the threshold rule turn the bound into possession of each selected respect. Transfer outside that inventory remains explicit. Adequacy on a single restricted class of total causes would leave other edges uncovered.
+
+In e8eca0b5 both individuals have esse, and `false` causes `true`'s esse. Each has only its own skill at level one. The cause lacks `some true`, the recipient's skill, despite equal degrees. The only unselected respect is esse and it transfers. Restoring MeetsThresholds would force both skills on both bearers and destroy this witness. The example establishes insufficiency of grade alone in this interpretation. Other sufficient conditions remain possible.
+
+In 0eda081e the same edge with the higher recipient survives coarse and fine inventories. Both pass the unit test. Only the recipient passes level two. Adding that test restores excess and breaks transfer. Reversing the distribution preserves both rules. With the higher recipient and edge held fixed, Conflict rules out satisfying both by any change of the shared act predicate. The ports witness distributions and the earlier channelControl witnesses conservation. No agency, exercise or metaphysical account of reception is encoded.
+
+## Warrant and handoff
+
+The best reason to expect transfer here is a restriction on how the recipient realizes the same feature. Straight routing preserves each input quantity separately. An impersonal supplier could supply the whole while the recipient's arrangement concentrates it locally. Conservation permits that difference. Applying either analogy to esse requires an independent account of what fixes the grade. PURE_1 excludes potency, limitation and reception. Assigning the selection predicate proves none of these exclusions. In particular a threshold without an upper limit could still specify a power involving potency.
+
+I read the handoff's “further act” as a respect in which the higher bearer is in act and the lesser is not. Equal peak grades can hide a missing skill. The live test is whether the source itself has the relevant capacity or can only produce a bearer of it. Actual possession need never involve exercise. An eminent reading owes an independent account of how the source realizes the same content. The controls decide neither that question nor personal agency. Attribution remains deferred.
+
+---
+pr: pending
+title: Compare powers of roots by maximal admissible sets and fixed trials
+kind: full
+reviewed: challenge e77a0a87c7e696fb69d63430c0fa10557f41d48d against 597494af8a132ecd96fbb46152be4ac82334d28d
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (initial challenge e77a0a87c)
+repairs: none required in the reviewed revision
+records: 43b075ca, e4bfe5b9, 1d75b35d, cfb58aed, 5d68b3f7, c2a0013d, 9ea51702, ea282a45, 5959f51e, d846d2a4, 14947233, ebef6801
+---
+
+# Independent semantic challenge of e77a0a87c
+
+**ACCEPT. No P1 or P2 findings in this revision.** I accept the conditional result and the provisional judgment in `power-individuation.md` and attempt 1d75b35d. The handoff should keep the scope of matching explicit. Assume each root here lacks the represented limits and each accessible world has some such root. With excluded middle, maximality, purity and the exclusion rule in one admissible family then give each root here a match at every successor. Removing the coverage premise would permit an empty successor even with the remaining rules true.
+
+## What the proof uses
+
+**5959f51e.** Argument e4bfe5b9 and inference c2a0013d conclude c85f8d26 via `PowerIndividuation.matching`. An actual root (52352824, c57e2682) is actual and concrete with no incoming actual concrete ground (a1b2e330). LIMITING_PRINCIPLE_2 (a919ce52, 19190b6e) tests composition, unequal represented esse and essence, or a distinct simply prior bearer (1d9aa4d9). The functions giving those values are fixed across worlds. Neither absence of a ground nor the shape of the frame supplies absence of these limits. That comes from a30c5963 here and 092aaf44 for a chosen witness there.
+
+The content assignment on natures (183b48d2) supplies the real determinations (3aba5f19). One stipulated family (3f8e5e3c) tests joint possession. Maximality under inclusion (cfb58aed, ebef6801) gives admissibility and rules out any admissible proper enlargement. In `gapLimit` the first bearer has a determination pure by c78c77da (PURE_1, 65e38ffa). Its own admissible set witnesses that the item occurs somewhere. If the second lacks the item, maximality of the second rules out a compatible enlargement. Then 4ff76ab8 puts a limit on the second. `agree` uses ee4ab504 to split on possession in each direction and the two no-limit hypotheses defeat the negative cases. `Matches` (d1d83d53) permits additional dissimilar roots. It imposes no existence condition here.
+
+The supplied frontier comparison adds this route to c85f8d26 with ebef6801 open. `fromOmissions` uses `RootPerfectionExclusion.noUnexplainedAbsenceIffMaximal` with admissibility and no unexplained omissions at all relevant roots, and `positiveExclusionLimits` (7f5da225) with purity and the insertion rule. In contrast, 8914ec51 seeks every pure determination and assumes each is admissible somewhere. `RootRange.matching` (72f779fc) uses perfection, reflection and invariance of realized acts. These are different sufficient packages.
+
+`RootIndividuation.necessary` (7e5407b7) still requires a root here, an injective basis, its coincidence with nature at the relevant roots, and separation (02893366, f7ba225e) to reach d516423a, existence of one actual root at all accessible worlds. `sharedNature` extends the comparison to all unlimited individuals with completeness on all principle values (86b6b285) to supply fb3315ca, a premise of 78b6ba59. Neither application establishes its inputs or divine identity.
+
+## What the receiver tests
+
+**d846d2a4.** Argument 43b075ca and inference 5d68b3f7 prove 14947233 via `PowerIndividuation.tests`. The proof uses `RootIndividuation.tests` (285978d9) and `RootRange.tests` (0b70f0e0) for prior controls. The new trial instantiates `SurveyCapabilityProfiles.Process` and `Disposition` (0d2eb15b, see c742da32) with a channel readout. A stimulated, unmasked, unfinked trial exists. Its response is specified using channel possession, so recovering that possession checks the readout rule. It supplies no independent evidence of productive power. The shared receiver is a trial role outside `swap`. Requiring the two senders to be present together would destroy this witness. The world populations alternate, grounding, priority and composition are empty, essence and esse equal the index, and purity is stipulated throughout.
+
+- Both senders possessing both channels makes every readout agree. Their essence values still differ and the actual root fails to persist. This tests separation (ea282a45). Adding separation rules out this pair.
+- Opposite singleton sets are maximal under `Set.Subsingleton`. Neither accepts the other channel. Both pass the any-signal test and only the first passes the first-channel test. The exclusion rule fails (9ea51702). Exclusivity comes from the chosen family. The response law alone permits the first row.
+- Allowing all sets while the second sender lacks a compatible channel defeats maximality. The universal set makes the exclusion rule vacuous here and in the first row.
+
+## Warrant and next test
+
+Two unconditional guarantees for incompatible final states conflict by specification. A capacity to choose between them can survive that conflict. The trials settle neither the purity of either guarantee nor applicability to a voluntary source. Maximality has a rationale if the family preserves everything in the source that could explain an omission. The absence of an incoming ground cannot by itself justify that completeness.
+
+The surviving rival treats distinct whole natures as primitive while accepting complete agreement on the tested capacities. Its cost is an identity difference with no discrimination by these operations. The two indices show formal room for this position. They supply no positive metaphysical case for it. Under the additional uniqueness, stability, basis and matching conditions in `RootIndividuation.cost` (a9e4458e), separation already has the force of necessary existence. I would test an independently motivated difference of internal operation with outward powers held fixed. Check whether it counts as a real determination, survives the same purity and compatibility requirements and discriminates without encoding bearer identity in the test.
+
+I inspected the Lean declarations, Challenge, Solution, applications, prior results, spec, changed records and links, comparator configurations, note and supplied retrieval, build, axiom, regeneration, corpus, lexicon, reuse and frontier evidence. The later lexicon run passed after the attempt wording changed. The matching proof reports no axioms and the trial proof reports the permitted standard three. No attribution is claimed. This read-only semantic review ran no builds or certification. Delivered-head binding, Comparator, NanoDa and CI remain integration checks.
+
+---
+pr: pending
+title: Repeated reports, assessment and the recipient’s good
+kind: full
+reviewed: challenge e41f34fc320f1ca2f93b5662a082c001e884b26f against 597494af8a132ecd96fbb46152be4ac82334d28d, recheck 260b7e0a761eefe5e28147d0e071925bc07b38cf
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (initial REPAIR at e41f34fc3, resolved at 260b7e0a7)
+repairs: 260b7e0a7 distinguishes the fixed presumption from the changing priority and limits the inference to assessment
+records: 584d4dbe, b5435a45, dcb16206, c64992b5, 4b94871f, 4e400105, a3405a12, 3891c028, 46cad00c, d2ba1a6f, 323d082f, 357244ff, 9fac4d1b, 38013155, ad486861, f3c4f5e2
+---
+
+# Independent semantic challenge of e41f34fc3
+
+## P1 · What is held fixed and who assesses the reports
+
+The draft handoff says “with the same priority”. The labels of f3c4f5e2, 3891c028 and c64992b5 and the attempt summary repeat that claim. The previous section of signal-reason.md gives priority 0 to inclusion and priority 1 to omission. In RecipientReports.Assessment the argument to SignalGuidance.priority is preferOmission w. At initial it is false. After adding a distinct harm it is true. At code 0 the earlier comparison 0a5ac515 actually precludes a reversal with that priority fixed.
+
+The constant is the one-unit presumption for inclusion. Name it in those records, the spec and the handoff. In the new note’s provisional judgment restrict the defeated response to following that presumption alone. A respondent receiving the varying priority from another assessor can relay it at code 0 and pass every recommendation test. The tests locate no assessment in a particular bearer. The bound for successive reports applies to the whole matching program with the report alphabet. A relay receiving an extra verdict has a different input. No new formal content is needed.
+
+I would accept this synthesis. “With code 0 and the same presumption for inclusion, repeating a report can leave the recommendation unchanged while a second distinct harm reverses it. A rule using supplied episode identities and weights can match both responses. The responses leave open who assesses the reports and what fixes the identities and weights for the recipient.”
+
+No additional P1 or P2 findings.
+
+## Accepted results and reuse
+
+I checked the vocabulary, Challenge, Solution, spec, records and note against the earlier definitions and proof bodies. Each theorem proves a closed analyst test with its conditions inside the statement. The supplied logs show a successful Solution build, unresolved advisory sweeps, corpus success, regeneration and the lexicon and reuse checks. I ran no builds or proof checks. Comparator, binding and final integration checks remain separate.
+
+- **323d082f** gives f3c4f5e2 through 584d4dbe and 4e400105. With one benefit and one harm the comparison is 3 against 2. A repeated report leaves the set unchanged. A second distinct harm gives 3 against 4. Only the weight against inclusion rises. Agreement for all histories licenses guidanceOfTracking from the module of 1587c760. The proof uses SignalGuidance.comparison at load of code 0 and the resulting preference to recover FavouringSelects. The original population ranking af6cdca4 stays tied. This additional order satisfies GoodGeneral under the constant control and absence stipulations. The proof uses controlled variation, BECAUSE_OF_GOODNESS_2 in 8430c7dc, with 071b24f0, 45541b02, da7e9520, b28d7e04, aaaad7b2, 35ab5a34 and 96f1dfe9. It leaves the interpretation as value and adequacy of the control open.
+- **357244ff** gives 38013155 through b5435a45 and a3405a12. The two continuations from probes test membership in each finite set by filling all other positions, with a fresh harm in the second test. The left quotient determines both sets and the converse follows from the reachable state. Equality of states in any matching Program then implies equality of both sets. Singleton harms force infinitely many states. SignalGuidance.readBack tests two overwritten bits. Here arbitrary finite sets and common continuations require new probes. This uses ec66dff1 and SAME_FORMAL_STRUCTURE_2 (19deb631, 0dfbd449), with no isomorphism, introspection or physical memory claim.
+- **9fac4d1b** gives ad486861 through dcb16206 and 4b94871f. The same behavioural criterion now applies after DFA.comap of two supplied description maps. Testing one benefit against a pair of harms detects equality of the harm images. Two distinguishable harms permit the corresponding test on benefits. With one possible harm only emptiness of the benefit set matters. The proof checks both directions and both contrasting examples. The earlier finite register and ChineseRoom examples have no such classification of map pairs. Recovery is confined to this family over all finite inputs with fixed weights. Episode names, correctness of co-reference, actual suffering and a method of finding the maps stay open.
+
+## Warrant and connection to the case
+
+Counting a true repeat as additional suffering would miscount occurrences. This gives a reason to preserve the distinction even while the additive weights and presumption remain stipulated. Completing both sets to equality and then adding a fresh harm exhibits opposite possible extensions for any finite history in the unrestricted alphabet. This says nothing about which extensions are true of a fixed alternative. The note properly distinguishes complete variation of the facts from revising an estimate. With the actual ranking fixed, the no-variation clause of b5fe7a87 rules out the relevant dependence on that ranking.
+
+The two signals suffice as items by realizationAllowsSeveralFavourings. Irreflexivity and the initial strict preference force distinct items by favouredIndividuated from the module of 1895c9f3. The relation still has access to the whole history. The formal witness for abd8cfa4 and fae7bbb8 gives no real locus or recognition of an item. The three tests 3891c028, 46cad00c and d2ba1a6f bear on 3b40009e under these limits. They do not establish it or d1fb6414. The route through 30c6f4c5 and fad1a1ac stays conditional.
+
+An impersonal law can operate directly on the two sets. A personal assessor could use the same comparison. Both owe an account of episode identity, relevance to this recipient, weighting and the transition to production. Parity on these tests is warranted. Correcting a mistaken identification from shared grounds would address the outstanding question more directly than another memory bound. Supplying the corrected map would repeat the gap. Attribution remains deferred.
+
+## Targeted recheck of 260b7e0a761eefe5e28147d0e071925bc07b38cf
+
+**ACCEPT.** The P1 is resolved. No remaining P1 or P2. I checked the delta against e41f34fc320f1ca2f93b5662a082c001e884b26f and the revised handoff. The labels of f3c4f5e2, 3891c028 and c64992b5, the attempt summary and the spec now identify the fixed presumption for inclusion. The note confines the comparison to a response following that presumption alone. It explicitly allows a relay of the varying priority and leaves the assessor unidentified. This agrees with the code 0 application of 0a5ac515 in 323d082f. The handoff preserves both qualifications and presents correction of mistaken identities as a further test. Lean declarations and proof bodies are unchanged. The earlier evidence and limits stand.
+
+---
+pr: pending
+title: Formal capacities of the productive source
+kind: full
+reviewed: challenge b90828b765e49e91780b4968425db6d8e8cec127 against 597494af8a132ecd96fbb46152be4ac82334d28d and repair fe4d1444f304951cf12d60bbb7f3cfc5024f0263 against 4910c814b766544190c73637eaa5df916f90d062
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check of fe4d1444f)
+repairs: P1-1, P2-1 and P3 resolved in fe4d1444f
+records: 017befa2, 7abdee27, 9df31f3a, 126ca0f5, cd05525e, 6dea36a9, 51ba54a2, 4d2e4595, 67763536, aa8b1e11, 5c7d409b, 5a1ff18f, f7833666, 9281317d, 7c64b499
+---
+
+# Independent semantic challenge of b90828b76
+
+I read the CapacityModes definitions, Challenge, Solution and applications, the batch spec, records, attempt, note and proposed handoff against the linked meanings and earlier proofs. The supplied build, sense preflight, corpus check and regeneration report success. All three Comparator logs report NanoDa acceptance. The axiom report gives none for derive and the standard three for comparison and tests. The application is a worked proof with a separate empty diagnostics log. I ran no builds or proof checks. Integration and final CI remain separate.
+
+## Findings
+
+**P1-1. The control violates the recorded exclusion for virtual act.** The note lines 31–36, 86–88 and 111–113, 9df31f3a and aaef086f permit overlap under IN_ACT_2. DEF f7833666 explicitly excludes having the same respect formally and requires a higher mode of possession. See also 7d5d7291 on EMINENT_1. The primitive Lean field leaves this condition unenforced. In Control.modes zero has esse formally and causes it in one, hence also has it virtually on every assignment. The positive assignment duplicates the problem for both capacities. Even the agreement of all three proofs with their types leaves this interpretation unsupported.
+
+Keep production fixed. For the existing sense, assign the higher productive mode in the fixture only for given respects absent formally, mark that interpretation as stipulated, and check the resulting control and application. Distinguish the fixed causal output from the varying exclusive mode in the records and note. A genuinely overlapping sense would need separate vocabulary and a fresh assessment of its use in 7abdee27. Inclusive can remain a general disjunction. An inclusive disjunction imposes no requirement of overlap. The derivation by cases does not depend on overlap.
+
+**P2-1. Scope of the will-only control.** The universal switch test and Example.application include i false and v true. DEF 7c64b499 describes an inclination of an intellectual nature toward an intelligibly apprehended good. Mark this assignment as a structural test of the primitive predicates only. The cases with both present and both absent suffice for the motivating comparison.
+
+**P3.** In the Examples comment replace “Only formal possession licenses” with “Formal possession suffices for”. The recognition implications run one way. The prose of 126ca0f5 gets this right.
+
+## Conditional result and reuse
+
+The closest structural match in prior.json is PerfectRootPositiveIntellectWill.derive (fa9d868b). The new proof 67763536 actually applies it to implications conditional on roothood. Uniqueness among actual roots lets it use what it has already proved for the selected individual. Actual roothood discharges the implications. It retains the perfect root and structural and goodness inputs while replacing the universal psychological laws. The other close option PerfectRootIntellectFromGovernor.derive (b5bbf266) needs an intelligent governor.
+
+TermSenseForks2.movesAsInActInclusiveFromFormal (258710b0) concerns movers. Here 9df31f3a identifies an otherwise free predicate with the disjunction in ActFrame. Its uses introduce the disjunction from formal examples and split the inclusive act at the root. Neither bridge label warrants projection to an individual disjunct. The examples include separate sufficient recognition rules. The two respects and their bearers need not be distinct. Each virtual case gets its own compatible extension via 6dea36a9. Every member occurs in some bearer so perfection covers it. Visibility cd05525e then supplies formal possession. No common enlarged profile is assumed.
+
+Bounded restricts the old family. CanInclude uses SourceIntellectControls.HasCompatibleExtension and RootPerfectionExclusion.ActualProfile directly. The old rootPerfectionFromNoUnexplainedAbsence (8914ec51) works with pure determinations and limitation premises. Here aa8b1e11 compares visibility with 9281317d for formal possession in the restricted family. Every actual root must be perfect for the stated equivalence. In the converse direction the root itself witnesses representation, and the proof uses classical reasoning. This supplies no independent warrant for the earlier exclusion. The family alone cannot express what fixes productive abilities. Its interpretation remains open.
+
+The source is zero in SourceGrades.Control.world (4f787b12 uses that world for a different grade comparison). All nonzero recipients have both formal capacities by assignment. Restricting profiles to exclude combining either capacity with the source-only respect still admits its actual profile when both are absent. It blocks the extensions, giving no evidence of real incompatibility. Restoring both rules together precludes that negative case. RootDescription.describe and identify (77424256 and d04c0d70) and 0e932825 carry the positive result forward with the further purity, infinity, eternity, naming, maximality and field premises. The fixed name picks zero even when the nine attributes fail.
+
+## Judgment and handoff
+
+For the handoff specify a perfect actual root, formal examples **with recognition rules**, inclusive act, feasibility and visibility. Keep the comparison about fixed productive outputs in the model. SuppliedInference.constitution (03ef1cfa) supplies a reason to separate furnishing the process from performing it. Genuine apprehension remains an interpretive burden on the recipient account. First-person experience can motivate examples without settling transfer to the giver. Testing whether the giver's own operation must share a constitutive feature of understanding is a reasonable next inquiry. Its relevance to fullness under the same act predicate also needs a defense. No premise, attribution, rival defeat or root closure follows.
+
+## Bounded re-check of fe4d1444f304951cf12d60bbb7f3cfc5024f0263
+
+**ACCEPT.** I reviewed the repair relative to 4910c814b766544190c73637eaa5df916f90d062. All initial findings are resolved. No additional finding.
+
+- **P1-1.** Control.modes now requires the source marker, production and absence of the formal respect. The new helper exclusive projects the last conjunct. At zero, esse is always formal and never virtual. Each selected capacity is formal when present and otherwise assigned the higher mode. The causal outputs, inclusive act and recipients stay fixed. In the restricted negative case understanding is still virtual and no admissible extension can add it. The revised records and note explicitly leave the higher interpretation stipulated and the abstract proof independent of exclusivity.
+- **P2-1 and P3.** The note limits the will-only assignment to the predicate test. The Examples comment now states sufficiency.
+- **Evidence.** The refreshed build covers the changed vocabulary and Solution. Regeneration is stable. Axiom reports are unchanged and all three refreshed Comparator logs show NanoDa acceptance. Applications uses the same theorem statements. Its final integrated check remains with the coordinator.
+
+I accept the revised handoff within the stated model and intended senses. The requirements are sufficient at the perfect actual root given recognition and the inclusive dictionary. Underdetermination concerns the fixed outputs under those controls. Exclusivity belongs to the intended reading and is enforced in this model. The equivalence applies when every actual root is perfect, with the bounded family. The proposed test concerns the source's own operation and remains open.
+
+---
+pr: pending
+title: From grounding to the named root
+kind: full
+reviewed: challenge 77219a6ef15604d345c5393649a909e3fca533dc against 675d9ab927644ca304859ceffbb6f6fc67f71e38 and repair 880b4c22527cef2fd28215cf23104e44db83b6d0
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check of 880b4c225)
+repairs: P1-1 and P3 resolved in 880b4c225
+records: b2110fd9, a5b6f609, d516423a, 1e2f29d6, 8d73ef90, 58f4f6e0, 67763536, 017befa2, 5c7d409b, da3facd6
+---
+
+# Independent semantic challenge of 77219a6ef
+
+I accept the Lean application and proposed handoff in their conditional scope. I reviewed CapacityModes/FromGrounding.lean and the new final section of the note against the imported definitions, results and control assignments. The supplied build log shows the module built successfully. The axiom log gives propext, Classical.choice and Quot.sound for fromGrounding and Example.joint, and propext for calibration. I ran no builds or heavy checks. The application adds no corpus result or change to formal standing.
+
+## Findings
+
+**P1-1. Restrict step 3 to esse.** Lines 152–153 say “every strict excess” requires a distinguishing act and “no bearer exceeds the source”. Result 1e2f29d6 gives 8d73ef90 only at esse. MoreInExceedsDegree ranges over all respects, but OwnDegreeFromRealizedLevels constrains only degree at esse. For example, take the joint assignment and add a single comparison at understanding ranking 1 above 0, with degree one there for 1 and zero there for 0. Both possess understanding. The two general comparison premises still hold, the esse calibration is untouched and 0 still possesses every act of 1. This is a scope check by inspection. Restrict both sentences to excess in esse. The draft handoff already does this.
+
+**P3.** Mention excluded middle in the first step. The extraction of an actual root uses hEM at acc_exists_minimal. No further findings.
+
+## Dependence and reuse
+
+At the reflexive base SharedStart supplies an accessible actual concretum. Descent with the constantly true predicate yields an actual root, sufficient to contradict universal actual concrete grounding. The application passes the stronger necessary witness to ProducerTransfer.rootExclusions. No global well-foundedness or denial of other infinite chains follows.
+
+SourceGrades.common (b2110fd9) uses the existence and esse bridges, composition, weak connectivity and joining of forks. ActualCommonRoot.uniqueRoot then gives uniqueness among actual roots. RetainedGround.necessary (a5b6f609) yields d516423a by retaining some actual ground of a retained grounded individual. Existence at accessible worlds need not preserve its grounding role. The second exclusion uses uniqueness. ProducerTransfer.contingentRootAlongsideNecessary shows the danger of dropping it.
+
+SourceGrades.perfectAt uses actuality through being and preexistence. With CapacityGrades.excess and maximalOfPerfect this supplies an unexceeded bearer in esse and hence contradicts EveryActualGradeExceededAtBeing. MaximumCausation.universal (58f4f6e0) also requires exclusion of a distinct cause of a maximum in esse. The result concerns the other bearers of esse.
+
+CapacityModes.identify reuses 67763536 for 017befa2. Inclusive possession IN_ACT_3 reaches formal possession IN_ACT_1 through the examples, compatible extensions and gain visibility. Recognition, transfer of causation, structural, infinity, eternity, naming and attribute premises remain explicit. The same witness at da3facd6 has intellect and lacks matter-form composition. It contradicts the first conjunct of the material restriction directly. This gives no general inference to mind from immateriality.
+
+## Joint interpretation
+
+In Example.joint the start is 1 and its only actual concrete ground is 0. Only 0 realizes the selected level one. Both formal capacities are supplied and the virtual cases cannot occur there. Result 5c7d409b varies the assignments with the outputs held fixed. The example uses MaximumCausation.converse from a stipulated causal table and fixes the name to 0. It demonstrates compatibility only. Neither purity, the interpretation of admissible profiles nor the source's own operations follow from this model. Checking those operations at fixed outputs is an appropriate next test.
+
+## Re-check of 880b4c225
+
+I accept the revision and the updated handoff. Step 3 restricts both strict excess and the source's maximality to esse. Step 1 names excluded middle. The Lean application and dependencies are unchanged. The four exclusions retain their separate conditional scope. No outstanding findings.
