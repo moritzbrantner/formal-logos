@@ -1,0 +1,10 @@
+{
+  "id": "e53761ab-cf0c-45c3-8f03-697f03d55707",
+  "label": "Compare common ancestry and plural supply at esse by reported outputs (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "81e695d7-9039-4efc-838c-2ac1ad583b2a",
+  "rule": "Test recombination in the identified set",
+  "meaning": "The standing and plural tables differ on joining. For any nonempty report within the filter, one shared input can give every reported pair in the standing table. Separate inputs in the plural table give a fit exactly when all pairs of reported outputs retained by the filter are present. A fixed value on either side suffices for a plural fit.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

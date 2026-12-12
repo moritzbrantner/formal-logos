@@ -1,0 +1,20 @@
+{
+  "id": "c90b1f43-e561-4ee7-9ae6-392bde9a162f",
+  "label": "Tables compatible with a report of paired outputs",
+  "term": "compatible supplier tables",
+  "definition": "For the two suppliers of the recipient in the standing and plural tables, retain a table if some input type and two local output functions give exactly the report under the specified filter. The Boolean value `true` selects the standing table and `false` selects the plural table.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SupplierEvidence.Control.possible",
+  "note": "Analyst definition for this comparison. The identified set gives the available alternatives in this class. Neither table has a probability here.",
+  "definition_ids": [
+    "6067f961-a2ad-4918-8ffa-feaddb829447",
+    "bf049b7c-fbc6-402a-9c97-26020282dea1",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "f64856c0-6d2c-5c5d-97ef-9895039d8c27",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "822c9912-2313-584b-b2b7-77031da20107",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "31f09440-4b97-451c-a6dd-cfa089d8b290",
+  "label": "Compare common ancestry and plural supply at esse by reported outputs",
+  "argument_id": "24727aa0-d0c1-4a36-9c17-2c3b3211e4d8",
+  "challenge_module": "TruthCore.Results.Causality.SupplierEvidence.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SupplierEvidence.Solution",
+  "theorem": "TruthCore.Results.Causality.SupplierEvidence.comparison",
+  "comparator_config": "results/31f09440-4b97-451c-a6dd-cfa089d8b290/comparator.json",
+  "status": "solution-present",
+  "description": "The standing and plural tables differ on joining. For any nonempty report within the filter, one shared input can give every reported pair in the standing table. Separate inputs in the plural table give a fit exactly when all pairs of reported outputs retained by the filter are present. A fixed value on either side suffices for a plural fit. See docs/notes/supplier-evidence.md.",
+  "research_comparisons": [
+    {
+      "target_statement_id": "9cd1588d-4416-439e-ac0c-190d46e6b753",
+      "rival_statement_id": "30f355a4-f4c4-4972-a788-022278442d13",
+      "sense_definition_id": "8163859b-95b3-4dd2-8a69-541bd332f32f",
+      "outcome": "model-witnessed",
+      "conditions": "Local outputs with all assignments of inputs and a specified filter. The report is nonempty and within the filter.",
+      "scope": "The two named suppliers of the same recipient at esse in the standing and plural profiles.",
+      "coverage": "All such reports on those two profiles only.",
+      "exclusivity": "The graphs disagree on joining. A report can fit both.",
+      "witness": "Control.Comparison with the standing and plural profiles and input values drawn from the reported pairs.",
+      "next_step": "Justify locality at esse and coverage of the full range after selection."
+    }
+  ]
+}

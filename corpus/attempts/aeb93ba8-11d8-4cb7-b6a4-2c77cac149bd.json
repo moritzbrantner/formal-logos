@@ -1,0 +1,32 @@
+{
+  "id": "aeb93ba8-11d8-4cb7-b6a4-2c77cac149bd",
+  "label": "Can the outputs of two suppliers reveal common ancestry at esse?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "9cd1588d-4416-439e-ac0c-190d46e6b753",
+    "30f355a4-f4c4-4972-a788-022278442d13",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "28e23375-ff79-4557-b90c-e9c934fd8678",
+    "62459bbe-fa9f-47c0-b504-a71d393e4316",
+    "1c40d1c2-6abd-4295-be75-73412b196a08",
+    "81e695d7-9039-4efc-838c-2ac1ad583b2a",
+    "74635291-5abd-4024-8175-2339141957a4"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Missing pairs of reported outputs imply joining given local outputs and exact reports over all assignments. In the comparison the plural table fits exactly when every pair of reported outputs that passes the filter appears. This includes the case of one fixed output. See docs/notes/supplier-evidence.md.",
+  "evidence": [
+    "8b048965-4094-4552-8abf-13bee379849a",
+    "31f09440-4b97-451c-a6dd-cfa089d8b290",
+    "66222f1b-8033-47bb-937e-5caf2a17f324"
+  ],
+  "blocker": "Selection for matches alone can lose evidence of variation by separate suppliers. A shared control of their outputs need not supply their own esse. Test whether any shared control supplies that esse and whether a missing pair would have been reported.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

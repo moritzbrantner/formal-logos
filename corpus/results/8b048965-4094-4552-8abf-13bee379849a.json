@@ -1,0 +1,11 @@
+{
+  "id": "8b048965-4094-4552-8abf-13bee379849a",
+  "label": "Joining of suppliers at esse from missing combinations",
+  "argument_id": "b6dda308-9035-44fa-badf-60c7f259c367",
+  "challenge_module": "TruthCore.Results.Causality.SupplierEvidence.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SupplierEvidence.Solution",
+  "theorem": "TruthCore.Results.Causality.SupplierEvidence.joining",
+  "comparator_config": "results/8b048965-4094-4552-8abf-13bee379849a/comparator.json",
+  "status": "solution-present",
+  "description": "For a distinct pair supplying the same bearer, disjoint ancestry permits retaining the inputs of the first supplier and its ancestors from one assignment and the rest from another. Local outputs then realize the missing pair. The filter would retain it, contrary to the exact report. Equal suppliers already join. See docs/notes/supplier-evidence.md."
+}

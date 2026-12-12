@@ -1,0 +1,12 @@
+{
+  "id": "4758a11d-2daf-446e-89d5-cf2053928cbb",
+  "label": "Missing combination of reported outputs",
+  "term": "missing combination",
+  "definition": "Take two pairs in the report. Combine the first output of the first pair and the second output of the second pair. There is a gap if some such pair belongs to the filter but is absent from the report.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SupplierEvidence.Gap",
+  "note": "Analyst definition. The gap requires that the protocol would report it.",
+  "definition_ids": [
+    "bf049b7c-fbc6-402a-9c97-26020282dea1"
+  ]
+}

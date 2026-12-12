@@ -1,0 +1,11 @@
+{
+  "id": "66222f1b-8033-47bb-937e-5caf2a17f324",
+  "label": "Compare reporting all pairs with reporting matches alone",
+  "argument_id": "8523328b-2ea8-4425-901a-bf7512f51e75",
+  "challenge_module": "TruthCore.Results.Causality.SupplierEvidence.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SupplierEvidence.Solution",
+  "theorem": "TruthCore.Results.Causality.SupplierEvidence.shift",
+  "comparator_config": "results/66222f1b-8033-47bb-937e-5caf2a17f324/comparator.json",
+  "status": "solution-present",
+  "description": "Both tables fit the two equal Boolean pairs under selection for equality. The standing table alone fits the same report when every pair would be retained. See docs/notes/supplier-evidence.md."
+}
