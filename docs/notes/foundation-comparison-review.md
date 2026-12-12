@@ -3958,3 +3958,186 @@ The worked applications lie outside the frozen certificate. In `withoutDominance
 A task valued solely for reaching its destination gives a positive rationale for substitution. A second reliable delivery adds nothing on that measure. Separate worth of each contribution or complementarity can favor preservation if contributions remain valuable in combination and the combination is feasible. A requirement that somebody perform the task can independently rule out the intersection of alternative singleton populations. Neither rationale settles the worth or feasibility of entire populations. I accept retaining both branches pending reasons about marginal contribution and joint availability. The identity of the two stipulated comparison profiles supplies no discriminator for agency.
 
 I inspected the vocabulary, Challenge, Solution, spec, records, Comparator configurations and linked evidence. I consulted the existing build and sense preflight reports. This read-only semantic review supplies no new certification, source attribution or frontier establishment.
+
+---
+pr: pending
+title: Can the first principle have parts?
+kind: full
+reviewed: 9c7a13be45c5b88d7fa17d2028bfc0d1df8e087f against 4175ae277208701e924916e9f231a2b3eda9cdb1, re-checked at 5e7427f9906d6b43a01545fa93b7a43b4243f07e and 1b93a5dc78c7ff7f890426ddd144b2a4c14d3e9f
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check)
+repairs: Added e947aeb2 as a downstream use of 9939c857 and retained simple as a companion theorem with its own hypotheses
+records: 28cc75d3, 9f684eef, cbd920cb, 5ec96db0, b9c84bc5, 313c6f55, 56d8528b, 5fba1872, 56b091dc, 8852e70b, b137d243, e947aeb2, 9939c857, fdc6236c
+---
+
+# Independent semantic challenge of 9c7a13be4
+
+**REPAIR for placement. No P1 or P2 semantic findings.** I accept the conditional argument and model in `WholeDescription`, attempt 5ec96db0, the comparative judgment in `whole-description.md` and the substantive conclusion of the proposed first section of #143. This assessment concerns the two registered results and the two worked applications at this revision.
+
+**Blocking integration finding.** The placement report against 4175ae277 lists 8852e70b as unplaced. Relation a64af399 genuinely tests ca07cae9, but the result has premises. Only the premise-free b137d243 qualifies as a placed diagnostic here. Give 9939c857 a real downstream use or an explicit connection plan and update the last line of the note if the route changes. A downstream use of the naming equivalence must retain a separate premise identifying the nominal witness as GOD_4. On that route check what the conclusion adds to 3072e9df and whether it preserves the same witness.
+
+**Editorial clarification.** In the synthesis I recommend “the only bearer of esse with none higher” for “the unique maximum at esse.” The repository's `IsMaximumIn` (a2a8de58) means maximal. The general result requires no total comparison or greatest element. The stronger comparisons with each present atom hold in the particular table.
+
+## The nominal witness and the two equivalences
+
+I compared the frozen signatures, Solution, spec, record links and Comparator configurations. The hypotheses of 8852e70b are d516423a, ee4ab504, 86efed1a, da09703b, 0436de86, ba3f021c, e4e6b0cd, 7067553d, b26c10a0 and 09c6d5f0. These match `DirectRootSupply.godExists` (3072e9df) before full naming. 07fbf440 provides the rule for the predicate `NominalGod` (18945900, GOD_1). The result requires an actual concrete root at the selected world and existence of that individual at every accessible world (52352824, 38b92bb6). Roothood elsewhere is absent from the general assumptions.
+
+If the nominal witness differed from that root, the root's existence would supply actuality at esse and the witness would cause its esse. By ba3f021c there would be a nonempty finite path of actual concrete grounds into the root, contrary to `DirectRootSupply.rootIff`. Each source is concrete and exists there. The final target is already an actual concretum. No transitivity of immediate grounding is needed. The same argument excludes every distinct cause of the root's esse. It alone leaves self-causation open.
+
+Uniqueness of the maximal bearer gives the reverse naming implication for every extension containing this witness. Other named individuals need not be maximal. 3de2ab0e and 0672644a relate the universal classical naming rule to the nominal-to-classical bridge. Neither supplies a witness. `ProducerTransfer.namingScope` alongside b6870c22 gives the test on a specific table, including a vacuous rival. Here the path assumptions ensure a witness, so the empty predicate fails. Applying 1ec205ed to the signature predicate (88f9f6e8, GOD_4) remains a substantive assumption.
+
+For arbitrary composite classifications, ca07cae9 excludes the root. Conversely, if the root is outside the classification (85f7f569), it causes every other individual's esse wherever that individual has esse in act. The remaining cases are exactly the composites without esse in act. Dropping this extra condition would require a bridge from composition to actuality or coverage of those remaining cases. 2c4a865e uses a direct ground correspondence in a larger argument for attributes. a61f4cee requires presence and actual causation in its source graph. Neither gives the converse with the residual class here. No presence, nonparthood, efficient activity or continuing union is implicit in ca07cae9 itself.
+
+## The same whole in four alternatives
+
+I traced b137d243 through `SharedOrigins.mixedWhole` and `mixedPower` to the actual proper-part order of e167d4d4 (#1097). The latter has two worlds. The four-world profile varies the two slots independently. The involution `localBody` keeps the whole fixed and transports each pair to the original false world for local comparisons. Equality across worlds is equality of the original individuals. Given the actual endpoint guards and the nonempty subset order, atoms have no proper parts. Two different present atoms are proper parts of the whole in each world. Universal accessibility and the disjoint endpoint cohorts exclude necessity for every such atom. 09f39a68 holds at the base by the mixed-world construction. The original two-world example alone would not justify this transport of active sharing.
+
+The component reading b9c84bc5 is stipulated locally. The profile assigns causal power only to the whole. Support from it to each present atom gives well-founded grounding, the contingent coverage rule and the sole actual root in each world. The grades frame adds an explicit asymmetry. Only one active slot has the further perfection that the whole causes. This is an assignment, with no derivation from slot symmetry. The nominal principle never enters a composition (53b02c11), although the whole itself has parts. Restoring component priority (363a528c) conflicts with the root and the priority correspondence here. Excluding first beings from components alone does not.
+
+Any classification retaining this composite excludes `RootDescription.UniqueDescription` (f70d202f, compare 77424256 and d04c0d70). The underlying profile, world, comparison, priority and components stay fixed. Even varying the article 4 profile and other attribute predicates cannot find another actual root. The assignment making every composite actual is the original one. Arbitrary enlargements need not have this feature. In `Applications.lean`, `incompatible` separately excludes full naming together with simplicity of everyone named. 9ba56a92 holds because even the whole itself has no incoming cause of esse. The conclusion concerns the formal rival, with no commitment to necessarily coexisting constituents.
+
+## Union and comparative warrant
+
+The composite in `PhysicalGround.ladder` (30c7c477) and the rival controls of 120dd28f already separate absence of a cause from simplicity. The contribution here is the test on the very parts of the nominal witness. The earlier union derivation 9fa5708e uses efficiency and a prohibition on efficient self-causation for distinctness. In `noJointUniter`, applying 58445bd6 to the exhibited pair would already yield a cause of the whole's esse by fbee7f15 alone, contradicting the table. Relaxing efficiency or allowing the whole as uniter leaves this conflict. Both applications are separate from the frozen result pair.
+
+An assembler explains why independently available pieces become united. Its past activity by itself gives no current path of actual grounds. A whole-first account instead makes the constituents depend on the whole and owes an explanation of the unity and distribution assigned in this interpretation. This gives a reason to retain the direct causal premise and withhold automatic generalization from assembly. A justified dependence of the whole on a distinct present cause in the relevant sense would change that judgment. Neither direction is established by the table. The analyst comparison defers attribution. I consulted the available retrieval, build, sense and placement evidence. This review supplies no new certification or frontier establishment.
+
+## Re-check at 5e7427f99
+
+**REPAIR for placement of the added simplicity result only. No P1 or P2 semantic findings.** I reviewed 5e7427f9906d6b43a01545fa93b7a43b4243f07e against 9c7a13be4. This removes a64af399, updates 5ec96db0 and the note, and adds arguments 28cc75d3 and 8304abd7, inferences 5fba1872 and a52dcdab, results e947aeb2 and ddeb1831, their spec, Comparator configurations and the `Identification` Challenge and Solution. I consulted the existing focused build and placement reports. The route through 6ff7aeda resolves the original placement finding for 8852e70b. The application to 9f4e5f17 lies outside the root route. The placement report flags ddeb1831. Retaining the latter as a worked application is appropriate.
+
+In `necessary`, 9939c857 gives the actual concrete root and its accessible-world existence. The open GOD_1 to GOD_4 bridge 1ec205ed supplies the signature predicate of that very root by the forward naming implication. All four clauses in `NecessaryGodConcreteAt` (6ff7aeda) have the same witness. This preserves more content than 3072e9df, whose conclusion only requires a bearer. The underlying premises can be exactly those of 3072e9df. This adds no independent support for them. The conclusion alone leaves open both uniqueness and roothood. The earlier 42be3799 starts with an existing bearer and uses reach, an actual root, contingent dependence and excluded middle. The worked `NamedNecessity.viaLocalDescent` uses direct grounding and a further descent argument. Neither supplies the new application of the path-based result.
+
+In `simple`, keeping both premises and adding ca07cae9 yields simplicity of the described root. The further premise 33b18ae7 identifies any bearer with that root. Unique maximality alone would leave other names possible. The conclusion applies to the selected classification. Reading it as unrestricted SIMPLE_4 requires coverage of every relevant kind of composition. The earlier 1d004d70 uses maximality of all bearers and a comparison between causes and effects. The new proof can still share this comparison through a defense of uniqueness such as cc78b86c. The updated note distinguishes these dependencies accurately.
+
+I accept the coordinator's proposed synthesis with “uniquely maximal” and explicit separation of the general argument from the mixed interpretation. That interpretation is incompatible with ca07cae9. The added conditional simplicity argument supplies no way to satisfy all its premises there.
+
+## Re-check at 1b93a5dc7
+
+**ACCEPT. Both placement findings addressed. No remaining P1 or P2 findings.** Against 5e7427f99 the Lean types and proofs are unchanged. Argument 8304abd7, inference a52dcdab and result ddeb1831 have been withdrawn. The revised spec and Comparator configuration for e947aeb2 list the separately stated `simple` alongside `necessary`. The two additional hypotheses belong only to `simple`. The revised 28cc75d3 and 5fba1872 retain just 9939c857 and 1ec205ed as premises for 6ff7aeda. The note and attempt 5ec96db0 clearly mark the companion and separate the general argument from the mixed model.
+
+I accept the qualified #143 synthesis. The necessary concrete individual is conditional on the naming rule together with the pre-naming premises. Simplicity of all bearers additionally assumes the distinct cause rule and uniqueness of GOD_4. The table keeps the nominal description and contradicts the distinct cause rule. The retained root route is substantive conditional support. This review reuses the earlier evidence and makes no claim to a new run of the placement gate or of certification.
+
+---
+pr: pending
+title: Which contributions let responsibility for esse pass through an intermediary?
+kind: full
+reviewed: 6fb1739325743939e64ae0e610c719bf86834d3c against 4175ae277208701e924916e9f231a2b3eda9cdb1, re-check at f0dc2562db19adf184fd1b56e25d3ed63ab4b2fd, delta at 5b20f07a692b46c70498b953a2efd0627c15c8d7
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check and delta)
+repairs: Re-checked P1 at f0dc2562d on alternative derivations of the same input. Reviewed the further support route at 5b20f07a6.
+records: 1a00e7e4, 30689905, b009c465, 5b445eb7, 1e889025, d9aa3415, 830e9f01, a552e666, b7a6c154, 2476204f, 4750e1d0, dc389548, e8e45f52, efbcd241, 923d881e, a0d65f72, c1040ea9, ea97ee75, eeee8e40, 57e7a90d, 58837fbd, f3b09868, 0bd553dc, 88c5235b, ce4a746f, 07efce21, d8909005, 009ccdb6, 53cfa3ea, b5933d24, 347c9db5, 66233964
+---
+
+# Independent semantic challenge of 6fb173932
+
+**REPAIR. One P1 in the warrant discussion. No P2 findings.** I accept the conditional results, controls, attempt 5b445eb7 and proposed #143 synthesis with the scope below. The problem concerns the argument offered for an open input. It leaves the proof of composition intact.
+
+## P1. One productive contribution leaves other derivations open
+
+In `exercise-composition.md` lines 119–124, “If each further exercise draws productively on some actuality of that bearer” lets B make a productive contribution in one exercised record. The next clause rules out full supply by a record with all inputs elsewhere. That inference needs a condition on every way of supplying the same exercise. The first sentence about productive actuality does not specify such a condition.
+
+In 84b8b55f, `ExerciseAlternatives.comparison`, the bearer’s existence productively contributes in the row with both records exercised. Supply survives deletion of records consuming that existence. That test cuts a single label. To see the issue even with the present cut, consider two distinct exercised records for B’s same power, one consuming B’s being as in viaBeing and one consuming A’s drive as in separateGift. Keep power to stroke and stroke to result. The first record gives B a productive contribution. The second still supplies power from an intrinsic drive after the cut of all B contributors. The power is outside esse and reaches C’s result. This is a review example combining records, outside the five certified rows.
+
+State the additional burden explicitly. For each relevant event of B outside esse the proponent must exclude intrinsic supply and any complete supply derivation avoiding B’s contributions. A contribution from B in one record leaves alternative records open. This clarification needs no new theorem.
+
+## Which paths compose
+
+Result e8e45f52 uses CAUSE_2 in one q.3 profile, with ATEMPORAL_CAUSE_IN_ESSE_1 and the actual distinct links of 8163859b. The first link in b4987085 may be reflexive. In that case the second link gives the conclusion immediately. Otherwise the actuality of B comes from the second link. A and C need not differ. The equality split uses classical reasoning.
+
+For the B to C link, 923d881e supplies one B exercise x and a nonempty actual contributor path to an esse event v of C. In `ExerciseComposition/Solution.lean`, `trace` applies `BorrowedRegionEntry.entryOfSupply` to the events of B. Entry d9aa3415 keeps the intrinsic inputs and removes records consuming a B contributor. B’s role as enabler survives. The resulting entry e has a possibly empty path of supplied steps to x. All co-contributors on those steps have inductive supply. Coherence gives actual occurrence and turns each into a `Step`. The outgoing path from x to v requires actual steps alone. Its nonemptiness also guarantees occurrence of e when e equals x.
+
+Now eeee8e40 puts e at esse and c1040ea9 gives a productive path from A to that very e. Concatenation reaches the same v. Premise 4c32ba60 exports `Credit` to `CausesIn` for all respects. Only the instance at esse enters. This reasoning identifies no single source event common to all exercises.
+
+In dc389548, the missing link means A does not cause C’s esse in the external profile. A productive path from A to e would violate that denial by export. Uniform receipt thus excludes esse at e. The mark 1e889025 reaches x in every solution by the first equivalence in 2322a02b, `ExerciseAlternatives.boundary`. Equality counts. This claims neither loss on deleting e nor any grounding judgment. If e is nonintrinsic the last record in its cut derivation excludes B contributors by construction and A contributors by the denial. Every contributor there earns its bearer CAUSE_2 credit for C’s esse, including C if self-causation is allowed. No nonempty list or separate actuality at esse for each such bearer follows. B alone having causal responsibility and nonempty lists together force the intrinsic option. Earlier history and enabling by A remain open.
+
+## Prior evidence and controls
+
+The prior `GiverIndexedApplication` results 63aa606d and ba74a9b5 run through PER_SE_5 and explicit application rules. Control a587f218 keeps attribution of the effect separate from application. Here `SuppliedExercises` adds supply at the start of the actual outgoing path. Unlike `ThroughAt` in 9dfa0bbc (statement 91b81949), the proof obtains the path into the exercise and allows multiple outgoing steps. `UniformReceipt` specializes the shape of `CoveredAncestry` in a03d8c18 and 1975c7ec to occurring recipient events at esse. Compared with `BackwardActualEsseExerciseLifting` in f3e730b2 it restricts the target to such events while allowing the starting event any respect. The ranked ancestry and acyclicity arguments are not repeated. The mode regions in 724e9fd0 yield inheritance of cuts for a designated bearer event. Here eeee8e40 constrains entries on productive paths to a downstream bearer and permits multiple esse events. The uses of the entry and marking lemmas are present in Lean.
+
+In efbcd241 all six events occur. The lending record for the stroke takes B’s own power as contributor. No distinct lender individual is required. There is only one scenario, so a retained power requiring a lender-free scenario cannot be illustrated here. The test uses actual `Lent` and inductive `Supply` separately. The earlier press b49d3550 compares application with cooperation over an imprint. Here the result realizes esse by stipulation, with B’s being enabling the stroke throughout and the power supplying it.
+
+ViaBeing supplies all four premises. LocalPower preserves uniform receipt while the independent power defeats the entry restriction. Split labels the power as a second esse event of B, restoring the restriction and losing uniform receipt. Both fail composition. SeparateGift and joint both fail the restriction yet satisfy composition. A’s drive reaches the stroke only in the former of that pair. The latter reaches the same result alongside the stroke. The models assign the roles and identify causation with path credit. Their variation supplies no evidence that a physical change confers esse.
+
+## Judgment and route
+
+The spring comparison motivates tracing operative power. A bearer maintained in place could still work by a charge with a different productive history. The rival owes an account of B conferring C’s very being, while the proponent owes a reason to exclude alternative supply of operative efficacy. I accept withholding general warrant for attributing every exercise. Reopen on evidence distinguishing productive provenance from enabling in an actual effect at esse.
+
+The saved frontier comparison adds this route to b4987085. The earlier route through 7648194d and e74de400 with excluded middle remains. Restriction f35f333b carries conditional closure back to 7648194d and adds no warrant. Result 58f4f6e0 uses b4987085 alongside exclusion, connectivity and joining to reach da09703b. Application requires a maximum. No further bridge to 8626f8a5 is discharged.
+
+I inspected the vocabulary, Challenge, Solution, spec, records, linked definitions and disambiguations, note and Comparator configurations. I consulted the saved sense, frontier, axiom and successful NanoDa reports for this slice. This read-only semantic review supplies no fresh certification, source attribution or frontier establishment.
+
+## Re-check of f0dc2562db19adf184fd1b56e25d3ed63ab4b2fd against 6fb1739325743939e64ae0e610c719bf86834d3c
+
+**ACCEPT. P1 resolved. No further P1 or P2 findings.** The sole change is the warrant discussion in `exercise-composition.md`. The revised text now excludes intrinsic supply and every complete supply derivation avoiding B contributors for each relevant B event outside esse. That is exactly the obligation imposed by eeee8e40 on such events. It identifies the narrower cut in 84b8b55f and gives the two-record example conditionally. The second record can survive the cut even when B contributes through the first. The revised assessment keeps the empirical and metaphysical interpretation open.
+
+I also accept the exercise paragraph under “Two checks on earlier premises” in the proposed #143 checkpoint. Supplied exercises include coherence. Receipt concerns every occurring esse event of each recipient of an actual distinct cause in the selected scenario. With transfer of credit, dc389548 gives the stated independent input if A does not cause C’s esse. The restriction on entries rules this out in e8e45f52. In the joint row of efbcd241 the drive contributes directly to the result while only B’s power supplies its stroke. This supports the stated distinction within the assigned interpretation. I reuse unchanged proof and record evidence. This review covers the exercise paragraph only.
+
+## Delta review of 5b20f07a692b46c70498b953a2efd0627c15c8d7 against f0dc2562db19adf184fd1b56e25d3ed63ab4b2fd
+
+**ACCEPT. No new P1 or P2 findings.** I accept the additional route to b4987085, the strict strength comparison of the two entry conditions, the revised attempt 5b445eb7, the judgment and the proposed #143 synthesis. The strict comparison concerns the entry conditions themselves. The new proof also takes excluded middle.
+
+### From the missing link to composition
+
+In `ExerciseComposition.fromOtherEntries` (009ccdb6), ee4ab504 supplies the instance for A causing C’s esse. This uses logical holding and NEGATION_1 as distinguished in review #2430. In the negative branch A differs from B because B already causes C’s esse. The other assumptions now make A an actual distinct cause of B’s esse. Statement ea97ee75 gives an entry e outside esse with a productive path to C’s esse event v and no productive path from A to e. Statement 66233964 applied to those same e and v supplies the contradictory path. The proof needs neither a uniform starting event of A nor a decision procedure for the entries. It says nothing about alternative negations or whether the inference needs the full general principle of excluded middle.
+
+Here `MissedCredit` is an explicit premise. Its separate proof dc389548 uses 923d881e, c1040ea9 and 4c32ba60. The two routes therefore share substantive assumptions when that premise is expanded. The placement is genuine. The earlier diagnostic relation 2476204f drops out and dc389548 reaches the route through 009ccdb6. The saved frontier comparison lists both derivations of b4987085 while retaining the four inputs of e8e45f52 as the displayed dependency change.
+
+### Strength, witnesses and warrant
+
+`OtherEntriesReached` has the path form of `CoveredAncestry` used in 1975c7ec. Its targets depend on the pair of actual cause links, survival of the B contributor cut and a downstream path to C’s esse. Its inputs lie outside esse, whereas `UniformReceipt` concerns every occurring esse event of a recipient. The original eeee8e40 eliminates the new targets entirely. The axiom-free implication 53cfa3ea registers d8909005 by that contradiction. Its placement label is `registration_bare`. It gives no independent warrant for 66233964.
+
+Result b5933d24 reuses `tests` (efbcd241) and its path and edge tables. In separateGift the only possible intermediary is the agent. Its non-esse events are power and stroke, and the drive reaches both. The power is an entry supplied entirely through the drive, so the former restriction fails while 66233964 holds. This supplies the strictness witness. In joint the intrinsic power reaches the result through the stroke, yet the table excludes any incoming path to that power. A’s drive contributes to the result directly. Both rows satisfy composition and the same remaining exercise premises. Thus even the weaker condition can fail with composition. The comparisons remain placed diagnostics at 66233964 and b4987085.
+
+I accept the preference for investigating a known giver of power through this weaker requirement. The universal demand on each distinct giver survives. The older a587f218 varies application among givers at the bearer level. It motivates that caution without identifying application with an event path to a particular power. The cases assign productive roles and leave their real applicability open.
+
+I reviewed the changed declarations, Challenge, Solution, spec, records, Comparator configurations and prose, and consulted the saved placement, frontier and axiom reports. No new build or certification was run in this review.
+
+---
+pr: pending
+title: Which individuals occur in all maximal populations under a size bound?
+kind: full
+reviewed: b30188d507595b37cffd60d0d19c3aadc8b2e729 against 4175ae277208701e924916e9f231a2b3eda9cdb1, section change at 3103e7e09b14e80704ef557b502474f71ab6b60a, re-check at f8618fba0fb2e741418f4f18f1bcf4d75bd5c758
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check)
+repairs: Re-checked P1 at f8618fba0 on the designated world in the ranking converse
+records: 8a2e78ac, abd45553, 82a49931, 27c91ccd, 4a7f5edf, 5b276f2c, 69aee219, 9b63ae81, ba251c8d, bf4bfc58, ede1759e, f465dde2, 7c5aa4fc, fdf52bc1, 49efae75, f947eb04, 4fa72fe6, 5b9b5a78, 3bb96ee8, 7bd74f56, 83d86830, 998da545, 9f8b41e8
+---
+
+# Independent semantic challenge of b30188d50
+
+**REPAIR.** I accept the Lean results, attempt 82a49931 and the judgment in `value-capacity.md`. The #2145 X1 synthesis at #143 needs the membership and realization assumptions below. One P1 in the statement paraphrase. No P2 findings.
+
+## P1. The converse about maxima needs a world
+
+The first sentence of 998da545 and its copy in `specs/value-capacity.toml` omit the designated world. In `criteria`, even the ranking equivalence is under `∀ w : W`. The proof obtains a maximum from `(law w).1` and `(law w).2`. The frame f8948e28 allows an empty W. Consider natural numbers ranked by themselves with k = 1, accurate membership and the additive score. The empty set loses to a singleton and every singleton loses to its successor. The realization law holds vacuously. Every individual belongs to every maximum vacuously, but each has at least two individuals at or above its rank. The ranking converse would fail. State the designated world at the outset of the paraphrase as in the note. No theorem change needed.
+
+## Conditional support and reuse
+
+In 4fa72fe6, `necessary` uses all finite subsets of size at most k including empty (f465dde2), with rigid members as in 83d86830. The fixed individual rank and the population comparison are separate inputs. In `required`, if an undominated set omitted b, 3bb96ee8 forces fullness and 7bd74f56 prevents any member ranking below b. Inserting b then exceeds the bound of 9f8b41e8. This last finite set is used only for counting. The count includes b, peers and those outside the concrete class. At k = 0 the singleton already defeats the bound.
+
+The same concrete witness belongs to every maximum. Through 72b709be and b29544e1, `AbstractValueFoundation.valueNecessitated` gives actual and accessible existence (b19ffd92, NECESSARY_2) at any supplied world. This uses no reflexivity or exclusivity. The classifier of 1b8baf77 needs calibration for esse in re as in review #2450. Neither grounding nor a producer is obtained.
+
+In c6e6b789, `ValueOverlap.common` uses `Gains` (5669c89a) on intersections. Here `allOfGains` shows why this changes the problem. For k positive, the gain from empty to any omitted singleton would require a candidate strictly above the maximum omitting it. In contrast, the bound argument can force just one individual. The new `total` tracks identities under insertion and exchange in a bounded finite set. The earlier `Ethics.PopulationScoring.total` sums a list of real welfare levels without that identity or availability structure.
+
+## Two converses in 5b9b5a78
+
+For a member b of a maximum, if the bound fails then some outsider ranks at least as high. Strictly higher contradicts priority. `substitute` thus gives an equal outsider and a replacement omitting b. `Neutral` preserves the challengers of the exchanged set, so that set is also maximal. `EqualLowerSets` compares what maxima outrank and does not provide this law. The additive comparison gives both improvements and neutrality by summing rank plus one.
+
+For the converse from actual and accessible existence, take a realized set here containing b. `Exchanges` supplies an accessible realization of the replacement. Exclusivity prevents a second realization there from restoring b through b29544e1. This requires neither neutrality nor realization of every maximum. Invariance under all order automorphisms at the same world is a different demand. In all four tables the score gives equal lower sets and a distinct second maximum contradicts invariance under exclusive realization via `maximaCertificate`.
+
+## Models, the companion and warrant
+
+All four tables use universal access, exact membership and one pair per world. In `fixed`, 0 persists while 1 is absent at world 1 and 2 at world 2. In `varying`, world i omits i. This gives bare X1 (8828e960) despite positive additions. In `repeatPair`, comparisons and the actual pair at 2 agree with `varying`, but every world omits 2. Accessible exchange fails and 0 persists despite the lack of a common member across maxima. In `synergy`, the singleton scores of `fixed` remain intact. A joint bonus raises {1,2} to 3, tying {0,2}. This defeats strict replacement while retaining positive additions and allows the varying pairs. The empty causal relation supplies no account of production.
+
+In the separate application `companion`, the first coordinate in `STITControls.decision false false` fixes the actual pair {0,1} at the actual choice cell. The history (false,true) gives {0,2}. Both are realized in `fixed`. Since each scores 3, `GoodFavouring.tie` behind 652f9917 defeats strict selection over the realized range for every good-bounded assignment, including history-dependent content. This leaves both personal choice and an impersonal distinguishing input open. The cell condition supplies no origin for that input.
+
+Independent deliveries give a reason for separability within interchangeable places. A joint task lost under substitution directly challenges that rationale. Neither example justifies limiting whole populations, the distribution of ranks or the modal availability of exchanges. Independent evidence about coexistence across tasks and the stability of advantages across companions would change the assessment.
+
+I inspected the vocabulary, Challenge, Solution, application, spec, changed records and links, Comparator configurations and prior evidence. I consulted the existing build and sense preflight reports. The application is outside the frozen results. This read-only semantic review supplies no new certification, attribution or frontier establishment.
+
+## Re-check at f8618fba0
+
+**ACCEPT. P1 resolved. No remaining P1 or P2 findings.** Against 3103e7e09, only the first sentence of 998da545 and the corresponding spec paraphrase changed. Both now fix a designated world before the two equivalences. REALIZATION_LAW_2 supplies a realization there and ensures its maximality. This excludes the empty-frame example and matches the scope of `criteria`. The intervening change at 3103e7e09 named the local `Bounds` section and split the variable declarations. The theorem statements and proofs remain the same.
+
+I accept the #2145 X1 synthesis at #143 with the designated world, accurate membership, both improvements, the inclusive count for a concrete witness, REALIZATION_LAW_2 and existence through realization. The converse about all maxima adds neutrality. The converse about existence here and throughout accessible worlds uses accessible exchanges and exclusivity. Presence throughout a selected set of realizations can exceed common membership across all maxima. The examples distinguish these conditions without establishing a limit on creative power or a preferred explanation of the companion. This targeted re-check reuses the initial semantic review and adds no verification run.

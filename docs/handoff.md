@@ -12,7 +12,7 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Research programs
 
-- **Can a simple necessary foundation be impersonal? ([#2145](https://github.com/moritzbrantner/formal-logos/issues/2145))** The detailed state per destination (divine intellect, will, pure perfections) is the [coordinator handoff of 2026-12-10](https://github.com/moritzbrantner/formal-logos/issues/2145#issuecomment-7591682337), baseline `64012e770`. Vertical work on the cognition family is paused there after about ten angles that did not discriminate. The next lanes are ranked in that comment. **Lane 1 (X1, an abstract value principle as sole foundation) was selected by the owner on 2026-12-11 and is in progress** with its first comparison in [#2450](https://github.com/moritzbrantner/formal-logos/pull/2450) on `research/x1-stopping` and further work on `research/foundation-comparison` (see below). Lanes 2–5 wait for the owner; do not start one unasked: (2) bare possibility without value ranking, (3) the Plotinian root as object of desire, (4) a will-recognition bridge, (5) purity consolidation.
+- **Can a simple necessary foundation be impersonal? ([#2145](https://github.com/moritzbrantner/formal-logos/issues/2145))** The detailed state per destination (divine intellect, will, pure perfections) is the [coordinator handoff of 2026-12-10](https://github.com/moritzbrantner/formal-logos/issues/2145#issuecomment-7591682337), baseline `64012e770`. Vertical work on the cognition family is paused there after about ten angles that did not discriminate. The next lanes are ranked in that comment. **Lane 1 (X1, an abstract value principle as sole foundation) was selected by the owner on 2026-12-11 and is in progress** with its first comparison merged in [#2450](https://github.com/moritzbrantner/formal-logos/pull/2450) on `research/x1-stopping` and further work on `research/foundation-comparison` (see below). Lanes 2–5 wait for the owner; do not start one unasked: (2) bare possibility without value ranking, (3) the Plotinian root as object of desire, (4) a will-recognition bridge, (5) purity consolidation.
 - **God-existence checkpoints (epic [#143](https://github.com/moritzbrantner/formal-logos/issues/143)).** The [handoff of 2026-12-05](https://github.com/moritzbrantner/formal-logos/issues/143#issuecomment-7436193963), baseline `4b79d31c1`, names the open discriminators for the borrowing premise (#2316), the contingent-proposition PSR (#2315), the mixed-supply route (#1724) and the assent test (#1732). The follow-ups it lists as pending (#2392–#2398) have since merged through #2397 and #2402. No newer handoff exists for these questions.
 
 ## Coherence and tooling
@@ -30,16 +30,98 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 - Which #2145 lane follows lane 1.
 
+## Current conclusion on the existence argument
+
+On `research/foundation-comparison` from `4175ae277` through `a3eff6ca1`.
+[Independent reviews](notes/foundation-comparison-review.md) cover
+these analyst formulations.
+
+**A necessary root can meet the full description used for naming
+and still have parts.** The [mediated argument](notes/direct-root-supply.md)
+proves `GodExists` (`3072e9df`) with the named assumptions. Keep
+every premise **before** naming. The [description test](notes/whole-description.md)
+(`8852e70b`) obtains a necessary actual root satisfying GOD_1.
+It is uniquely maximal at esse, causes the being and the represented
+perfections the others have and is a component of nothing. For any proposed
+predicate the full naming rule now holds exactly when it includes
+that individual. It does not exclude other bearers of the name.
+Applying GOD_4 remains an additional interpretive commitment.
+In the [general argument](../TruthCore/Results/Causality/WholeDescription/Identification/Solution.lean),
+adding the naming rule yields a necessary actual concrete GOD_4
+(`e947aeb2`). The companion theorem `simple` adds a distinct cause
+for each composite and uniqueness of the named individual. It
+concludes that everyone so named is simple in that sense.
+
+In the [composite interpretation](notes/shared-origins.md)
+(`b137d243`), count local proper parts as components. The same
+whole has two components at each world, each replaceable. None is
+necessary. Any classification retaining these instances of
+composition precludes both the longer description with simplicity and the
+combination of full naming with simplicity of everyone so named.
+The [worked incompatibility](../TruthCore/Results/Causality/WholeDescription/Applications.lean)
+keeps the component assignment fixed. This is a result about an
+interpretation with stipulated priority and causal roles.
+
+Under the pre-naming premises, the rule giving each composite a
+distinct cause of its being (`ca07cae9`) is equivalent to excluding
+the root from the chosen composites **and** satisfying the rule on
+composites lacking actuality at esse. In the illustrated assignment
+all the composites have that actuality. Using this rule to exclude
+the whole needs a reason why its unity requires a distinct cause.
+The position that parts receive their being from the whole can
+accept the description while rejecting that requirement.
+I give the nominal description little weight for simplicity on its
+own. A reason why the parts must be prior to the whole in the
+relevant sense would change this assessment.
+
+### Two checks on earlier premises
+
+- [The intermediary's exercise](notes/exercise-composition.md)
+  supplies a route to causal composition at esse (`e8e45f52`).
+  Assume supplied exercises, productive receipt from each giver at
+  every relevant occurrence of esse and transfer of productive
+  credit to causation. If A gives B being and B gives C being but
+  A does not cause C's being, some input to B's contribution lies
+  outside esse and receives no productive path from A (`dc389548`).
+  It has a derivation using no B contributors. Requiring all such
+  inputs on those paths to be at esse rules this out. I see little
+  general warrant for that restriction. With excluded middle, it
+  suffices for A to reach every such input outside esse by a productive
+  path (`009ccdb6`). This allows a separate gift of power from A.
+  Even this weaker condition can fail while joint production gives
+  A credit without acting through B. The cases assign the roles and
+  leave their application to existence open.
+- [Value with limited combinations](notes/value-capacity.md)
+  supplies `b19ffd92` via `4fa72fe6`. Allow all populations of at most
+  k. Keep accurate membership, permissive realization and existence
+  through realization. If adding a member when room remains and
+  substituting a higher ranked member both improve the outcome, a
+  concrete individual with at most k individuals ranked at least as
+  high exists throughout. At a designated world, neutrality of equal
+  substitutions gives the converse for membership in all maxima.
+  Exclusive realization and accessible exchanges of equals give it
+  for actual and necessary existence. A joint benefit can overturn
+  the substitution test even with the same individual scores.
+  Neither a size bound on all possible populations nor agency in
+  resolving a tie follows.
+
+The integrated Lean build, affected bindings, Comparator and NanoDa
+passed. The reaching results give substantive conditional support
+except `53cfa3ea`, which registers a strength comparison
+(`registration_bare`). The controls are diagnostics. No premise or whole worldview is
+established by these results.
+
 ## Next step
 
-Test the source's role in the very exercise by which an intermediary
-supplies a recipient. Hold the intermediary's existence fixed and
-compare sustaining the agent with supplying its exercise. Reuse
-[the earlier giver analysis](../TruthCore/Causality/GiverIndexedApplication.lean)
-and the [tests of causal scope](notes/maximum-causation.md) at
-`b4987085` and `da09703b`. For X1, test when the separate value of
-two individuals warrants a strict gain from having both given limited
-resources and interactions. Keep #2145 lanes 2–5 deferred.
+The owner asks why a rational investigator should accept the premises
+leading to God over the strongest rival accounts. Compare what can be
+learned from actual inquiry, successful searches for reasons and finite
+observations of dependence. Identify the positive case, concessions
+available to each rival and the assumptions needed to prefer one at
+the disputed step. Distinguish having reason to inquire from having
+reason to assent. Carry both answers through to the same existence
+argument. Revisit unity and X1 where these considerations discriminate.
+Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
