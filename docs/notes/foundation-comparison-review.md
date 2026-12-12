@@ -4669,9 +4669,9 @@ I inspected the Lean vocabulary, Challenge, Solution, spec, records, Comparator 
 pr: pending
 title: Test when evidence for ancestry warrants belief that GOD_4 exists
 kind: full
-reviewed: challenge at 09fa8aede5542bd6ff3ae3b129875cf57a04a386 against 5d6bd576813c4488d268d394e34d96aabdbd9344, re-check at 7f00809cd8751926f9fb88504ff36c0ea7633e22
+reviewed: challenge at 09fa8aede5542bd6ff3ae3b129875cf57a04a386 against 5d6bd576813c4488d268d394e34d96aabdbd9344, re-check at 7f00809cd8751926f9fb88504ff36c0ea7633e22, delta at c97bd3265d5a569aada47647055bb4f9a54b7327
 reviewer: independent semantic challenger, GPT-6
-verdict: ACCEPT (re-check)
+verdict: ACCEPT (delta)
 repairs: P2 on reporting chances clarified in the comment on update, re-checked at 7f00809cd
 records: 4598c959, aa8818ec, c24a0904, cb2dbcd2, 349d62d2, 7c604ff4, 9b147c44, 9ed54588, b108188e, 47842b3a, 627be538, 6d54a023, c70ef042, d4414da2, d649562a, ff715bb2, 2dabeac8, 52a8093d, bf264e9f, d0fc0d2b, 3198fca0, 3b9e0cd1, bdc54b16, e6afb670
 ---
@@ -4709,3 +4709,9 @@ I inspected the vocabulary, Challenge, Solution, spec, graph records, Comparator
 # Re-check of 7f00809cd
 
 **ACCEPT. No outstanding P1 or P2.** The only change narrows the comment on `update` to independence of ancestry and GOD_4 existence. It explicitly states that the ancestry rows share reporting chances by construction. This matches `report`, `likelihoods` and the note. The reviewed conclusions and their limits are unchanged.
+
+---
+
+# Delta review of c97bd3265
+
+**ACCEPT. No new P1 or P2.** I checked the connection plan added to 3b9e0cd1 since 7f00809cd. The spec and generated statement agree. The plan targets 8626f8a5 through `DirectRootSupply.godExists` (3072e9df). The cited result still requires the maximum causal rule and the full naming conditional along with its other inputs. A defense about one actual source would have to cover the universal scope of those inputs to use that theorem. The plan leaves this work open. Equal success rates in the ancestry rows preserve their relative weights. No inference from a reason to assent to the truth of the conclusion is claimed. This is planned work for 2dabeac8. The delta changes no proof or support edge.
