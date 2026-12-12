@@ -1,0 +1,22 @@
+{
+  "id": "9e93f3be-e5f1-4821-b0a6-60d8a78019e1",
+  "label": "Intrinsic realization of the operations of the compared roots",
+  "paraphrase": "Analyst formulation. For every root here or at an accessible world each of its selected actual operations there has a complete immediate realization that is a real constituent of that root.",
+  "lean_declaration": "TruthCore.Causality.InnerIndividuation.IntrinsicAtRoots",
+  "definition_ids": [
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "9f2678f7-6b80-40b5-b4b3-3d808ee90852",
+    "127126f2-a1e6-4789-8fe0-e3d04898b78a",
+    "d6912ecb-aed2-411a-913e-0dab9106d910"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6"
+  ]
+}
