@@ -41,6 +41,76 @@ open TruthCore.Logic.EpistemicReasonDefinitionFork
 open TruthCore.Logic.InvestigatorAssent
 open TruthCore.Results.Explanation
 
+/-- For any given full-support assessment, the rule with two unweighted
+accuracy aims selects assent alone exactly when assent wins for every
+allowed cost of suspension. A single live counterexample blocks this
+robust conclusion, even if it is too unlikely to change today's answer. -/
+theorem stableAnswer {Ω : Type} [Fintype Ω] [MeasurableSpace Ω]
+    [MeasurableSingletonClass Ω] (μ : Measure Ω) [IsProbabilityMeasure μ]
+    (weight : ∀ s, 0 < μ.real {s}) (actual : Ω) (p : Ω → Prop) :
+    AssentRequired univ p ↔ ∀ k : ℝ, 0 < k → k ≤ 1/2 → Wins (μ.real {s | p s}) k := by
+  rw [InquiryPresence.inquiry.1 Ω univ p ⟨actual, mem_univ _⟩]
+  constructor
+  · intro yes k hk cap
+    apply wins cap
+    rw [eq_univ_of_forall (fun s => show s ∈ {s | p s} from yes s (mem_univ _)),
+      probReal_univ, sub_self]
+    exact hk
+  · intro all s _
+    let k : ℝ := min (μ.real {s} / 2) (1/2)
+    have small : k < μ.real {s} :=
+      lt_of_le_of_lt (min_le_left _ _) (half_lt_self (weight s))
+    have win := (all k (lt_min (half_pos (weight s)) (by norm_num)) (min_le_right _ _)).2
+    have core : s ∈ TruthCore.Logic.ThresholdBelief.HeavyCore μ (1-k) := by
+      change 1 - (1-k) < μ.real {s}
+      linarith
+    apply (ThresholdBelief.coreMembership μ (1-k) s).mp core {s | p s}
+    unfold TruthCore.Logic.ThresholdBelief.Accepted
+    norm_num [TruthCore.Logic.EpistemicAccuracy.error] at win
+    linarith
+
+/-- If both answers have a live witness, an investigator can strictly
+prefer suspension, even at the same weights that justified answering at
+a higher cost. No independence or symmetry of those weights is needed. -/
+theorem cheapSuspension {Ω : Type} [Fintype Ω] [MeasurableSpace Ω]
+    [MeasurableSingletonClass Ω] (μ : Measure Ω) [IsProbabilityMeasure μ]
+    (p : Ω → Prop) (x y : Ω) (yes : p x) (no : ¬ p y)
+    (hx : 0 < μ.real {x}) (hy : 0 < μ.real {y}) :
+    0 < min (μ.real {x}) (μ.real {y}) ∧ ∀ k : ℝ, 0 < k → k < min (μ.real {x}) (μ.real {y}) →
+      let q := μ.real {s | p s}
+      k < TruthCore.Logic.EpistemicAccuracy.error q 1 ∧
+        k < TruthCore.Logic.EpistemicAccuracy.error q 0 := by
+  refine ⟨lt_min hx hy, ?_⟩
+  intro k _ h q
+  have a : μ.real {x} ≤ q := measureReal_mono (singleton_subset_iff.mpr yes)
+  have b := measureReal_mono (μ := μ)
+    (show {y} ⊆ {s | p s}ᶜ from singleton_subset_iff.mpr no)
+  rw [measureReal_compl (Set.toFinite _).measurableSet, probReal_univ] at b
+  norm_num [TruthCore.Logic.EpistemicAccuracy.error]
+  exact ⟨lt_of_lt_of_le (lt_min_iff.mp h).2 b, lt_of_lt_of_le (lt_min_iff.mp h).1 a⟩
+
+open TruthCore.Logic.InvestigatorAssent.Control (events question)
+
+/-- Two assignments with a common root. The full causal premise is
+precisely the one whose favorable verdict cannot withstand every price
+under any positive weights. The conclusion varies with it in this test. -/
+theorem scopeTest (μ : Measure Bool) [IsProbabilityMeasure μ]
+    (weight : ∀ b, 0 < μ.real {b}) :
+    (∀ i, (∀ k : ℝ, 0 < k → k ≤ 1/2 → Wins (μ.real (events i)) k) ↔ i ≠ 3) ∧
+    (∀ k : ℝ, 0 < k → k < min (μ.real {true}) (μ.real {false}) →
+      k < TruthCore.Logic.EpistemicAccuracy.error (μ.real question) 1 ∧
+      k < TruthCore.Logic.EpistemicAccuracy.error (μ.real question) 0) := by
+  obtain ⟨single, inputs, _⟩ := tests
+  constructor
+  · intro i
+    have result := stableAnswer μ weight true (fun s => s ∈ events i)
+    rw [InquiryPresence.inquiry.1 Bool univ _ Set.univ_nonempty] at result
+    simp only [ofPred_mem_eq] at result
+    rw [← result, inputs i, single]
+    by_cases h : i = 3 <;> simp [h]
+  · exact (cheapSuspension μ (fun b => b ∈ question) true false
+      (by rw [single]; simp) (by rw [single]; simp) (weight true) (weight false)).2
+
 /-- All the surviving interpretations retain the performance. Coherence
 concerns the proposed tags, not an arbitrary pre-existing fact table.
 The later conclusions each state the extra evidence or bridges they use.

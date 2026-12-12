@@ -201,6 +201,40 @@ the question provides no evidence. I would withhold an overall preference on
 the detector evidence alone. Independent evidence bearing on that very
 individual's possible absence could change the decision.
 
+### How much depends on the price of suspension?
+
+A truth-directed investigator who can get the answer right without
+risking any additional error has a reason to answer. I favor this
+minimal tradeoff for a question being decided now. It rules out treating
+permanent silence as just as successful as an error-free answer.
+The first two decisions above survive every positive price of silence
+up to half the cost of error, including prices arbitrarily close to zero.
+This assumes a performed inquiry, representation and the existence
+contract for the first, and the proposed designation for the second.
+
+The [worked proof](../../TruthCore/Results/Logic/InvestigatorAssent/Applications.lean)
+makes the connection in both directions. Fix any finite set of live
+interpretations with positive weight for each. In `stableAnswer`,
+affirmation is the sole answer left by the two accuracy aims exactly
+when it beats denial and suspension at every such price. The reverse
+direction uses `ThresholdBelief.coreMembership`. If one interpretation
+falsifies the claim, set the price below its weight. An error there
+alone costs more in expectation than withholding. Where each side has
+a witness, `cheapSuspension` gives a positive range of prices at which
+suspension beats both. A counterexample assigned weight zero loses
+this protection.
+
+Consider the immediate and mediated assignments in `c426cd19`.
+By `scopeTest`, for any positive weights on both, the only premise of
+`3072e9df` that fails the test across prices is `da09703b`, the full
+causal reach of the maximum at esse. Suspension on GOD_4's existence
+wins below the smaller weight. In the immediate assignment the initial
+cause lacks the further causal role and the name has an empty extension.
+The naming conditional is then vacuously true. Its survival here gives
+no evidence for applying the name. The test isolates dependence on the
+chosen alternatives as well as on the investigator's tradeoff. It does
+not settle which alternatives deserve weight.
+
 ## What would justify assent
 
 Take an investigator trying both to get this question right and to
