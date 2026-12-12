@@ -1,0 +1,10 @@
+{
+  "id": "d08dfbb0-193d-4a65-a177-8eaabe852b82",
+  "label": "Compare necessary existence and continued absence of concrete grounds (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "f829bfda-9f0e-4663-9d93-8a74cd8453a3",
+  "rule": "Apply local uniqueness at each accessible world",
+  "meaning": "Use the same root for both witnesses in one direction. For the other direction apply stability to the individual present throughout.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

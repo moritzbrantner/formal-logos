@@ -1,0 +1,11 @@
+{
+  "id": "2841d32b-cd57-4692-b58f-523c9e62afb6",
+  "label": "Test replacement and changes of root in the same vocabulary",
+  "argument_id": "5e12138a-1429-44db-9595-d5405256af6c",
+  "challenge_module": "TruthCore.Results.Causality.RootCoexistence.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootCoexistence.Solution",
+  "theorem": "TruthCore.Results.Causality.RootCoexistence.tests",
+  "comparator_config": "results/2841d32b-cd57-4692-b58f-523c9e62afb6/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-coexistence.md."
+}

@@ -266,6 +266,7 @@ public import TruthCore.Results.Causality.IntentionalUnity.Solution
 public import TruthCore.Results.Causality.InteractiveErrorLocus.Solution
 public import TruthCore.Results.Causality.InterventionTransitivity.Solution
 public import TruthCore.Results.Causality.JointGroups.Solution
+public import TruthCore.Results.Causality.JointSuppliers.Solution
 public import TruthCore.Results.Causality.LifeBoundaryPotency.Solution
 public import TruthCore.Results.Causality.LiftingStrength.Solution
 public import TruthCore.Results.Causality.LocalActualFusion.Solution
@@ -422,6 +423,8 @@ public import TruthCore.Results.Causality.RetainedGround.Applications
 public import TruthCore.Results.Causality.RetainedGround.Solution
 public import TruthCore.Results.Causality.RivalRefutationsRound2.Solution
 public import TruthCore.Results.Causality.RootClosure.Solution
+public import TruthCore.Results.Causality.RootCoexistence.Applications
+public import TruthCore.Results.Causality.RootCoexistence.Solution
 public import TruthCore.Results.Causality.RootDescription.Applications
 public import TruthCore.Results.Causality.RootDescription.Solution
 public import TruthCore.Results.Causality.RootEssenceIdentity.Solution

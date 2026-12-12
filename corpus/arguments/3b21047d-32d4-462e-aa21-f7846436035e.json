@@ -1,0 +1,33 @@
+{
+  "id": "3b21047d-32d4-462e-aa21-f7846436035e",
+  "label": "Derive necessary existence of an actual root through possible joint existence",
+  "premise_statement_ids": [
+    "dc397705-d727-419e-92f9-65d44e1ff15d",
+    "26d6b671-9886-4dd8-8de2-8b88c0531828",
+    "3325b2bb-5021-4bb1-8a8e-2bfb2acb75a3",
+    "78da0e12-97ab-4965-b0e7-21a777fd2719"
+  ],
+  "conclusion_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "inference_ids": [
+    "b57b75e3-b88d-4996-9cca-a906e61a3140"
+  ],
+  "meaning": "At a world where both exist they remain roots. Uniqueness there identifies them, so the actual root exists at each accessible world.",
+  "definition_ids": [
+    "216b85b7-a406-48c4-93af-da75caa05421",
+    "33c7ff2a-d838-4bc0-ae8f-92d6b7a4e43a",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "bbdf3dc3-d4ed-43d5-91ea-f1032c525e3c",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ]
+}

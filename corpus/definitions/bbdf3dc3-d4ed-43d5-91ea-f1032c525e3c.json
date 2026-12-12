@@ -1,0 +1,16 @@
+{
+  "id": "bbdf3dc3-d4ed-43d5-91ea-f1032c525e3c",
+  "label": "A root here and a root at an accessible world can exist together",
+  "term": "A root here and a root at an accessible world can exist together",
+  "definition": "For an individual satisfying ActualRoot at w and one satisfying ActualRoot at a world accessible from w, some world accessible from w contains both. The world may depend on the pair. Neither individual is required to remain a root there.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootCoexistence.Together",
+  "definition_ids": [
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-coexistence.md."
+}

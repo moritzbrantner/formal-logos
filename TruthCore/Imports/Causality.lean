@@ -202,6 +202,7 @@ public import TruthCore.Causality.IntentionalUnity
 public import TruthCore.Causality.InteractiveErrorLocus
 public import TruthCore.Causality.InterventionTransitivity
 public import TruthCore.Causality.JointGroups
+public import TruthCore.Causality.JointSuppliers
 public import TruthCore.Causality.LifeBoundaryPotency
 public import TruthCore.Causality.LocalActualFusion
 public import TruthCore.Causality.LocalFramePossibleExternalCause
@@ -322,6 +323,7 @@ public import TruthCore.Causality.RestatedPremises
 public import TruthCore.Causality.RetainedGround
 public import TruthCore.Causality.RivalRefutationsRound2
 public import TruthCore.Causality.RootClosure
+public import TruthCore.Causality.RootCoexistence
 public import TruthCore.Causality.RootDescription
 public import TruthCore.Causality.RootEssenceIdentity
 public import TruthCore.Causality.RootGroundComposition

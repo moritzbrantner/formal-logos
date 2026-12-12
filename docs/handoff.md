@@ -27,12 +27,13 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-Test whether independent suppliers of one effect can be excluded for
-**existence itself**. Distinguish sufficient contributions from jointly
-required partial contributions. Compare that restriction with the
-[actual-ground retention test](notes/retained-ground.md). For X1, test
-whether a variable signal can be explained without requiring its production
-to be guaranteed by invariant reasons. Keep #2145 lanes 2–5 deferred.
+Test whether anything distinguishes two candidates whose essence and
+esse coincide in separate worlds. Can an account of individuation
+exclude [disjoint copies](notes/root-coexistence.md) without assuming
+that the root is necessary? On the causal side, distinguish applying
+another supplier's power to an effect from causing that supplier's own
+esse. For X1 compare evidence of guidance by a reason with merely
+tracking the preferred outcome. Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -256,3 +257,29 @@ derives the named classical conclusion under explicit additional premises.
   outcomes under either a personal or an impersonal interpretation.
   Neither gets a comparative advantage from the guarantee alone.
   Evidence about who or what supplies the signal could discriminate.
+
+## Coexistence, cooperation and a reason for selection
+
+[Comparing roots across worlds](notes/root-coexistence.md) supplies a
+conditional route to `d516423a` and an application through the classical
+attributes. The identity of essence and esse can explain stability of
+root status if this identity transfers with the bearer and just one
+bearer in act can have it locally. Even then the copied profiles show
+that joint possibility is a substantive gap. Local evidence alone
+cannot settle the identity of individuals across worlds.
+
+- [Two suppliers](notes/joint-suppliers.md) can each be indispensable
+  to delivery of one effect. The argument for joining needs specific
+  conditions on which exercises can be isolated, which suffice and
+  what remains when two successful sets of exercises are intersected.
+  I would keep the joint requirement as a serious alternative until
+  there is evidence that each contribution can suffice on its own
+  within the permitted variations.
+- [A reason for a signal](notes/signal-reason.md) can favour the same
+  end while recommending opposite signals as the code changes. The
+  preference for including the companion goes beyond the tie. Counting
+  it as a reason for the signal requires an extra assignment conditional
+on the report. Full
+  supply in this example does not guarantee success across worlds.
+  The common bearer is already present in both populations. A person
+  and a process responsive to the code can meet the same test.

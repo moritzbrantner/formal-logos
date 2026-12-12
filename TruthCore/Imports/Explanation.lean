@@ -81,6 +81,7 @@ public import TruthCore.Explanation.ProducerRoot
 public import TruthCore.Explanation.ProducerTransfer
 public import TruthCore.Explanation.RestrictedBruteness
 public import TruthCore.Explanation.SelectionCoverageBoundary
+public import TruthCore.Explanation.SignalReason
 public import TruthCore.Explanation.StoppingPoints
 public import TruthCore.Explanation.TargetCopyExpansion
 public import TruthCore.Explanation.TruthmakerSourceScopes

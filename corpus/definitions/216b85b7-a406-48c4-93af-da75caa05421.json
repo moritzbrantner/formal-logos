@@ -1,0 +1,17 @@
+{
+  "id": "216b85b7-a406-48c4-93af-da75caa05421",
+  "label": "Exactly one concrete root at each accessible world",
+  "term": "Exactly one concrete root at each accessible world",
+  "definition": "For each world v accessible from w there is exactly one individual satisfying ActualRoot at v. Different worlds may have different roots.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootCoexistence.Local",
+  "definition_ids": [
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-coexistence.md."
+}

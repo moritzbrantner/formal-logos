@@ -1,0 +1,11 @@
+{
+  "id": "5106ed8f-f4f9-4d17-be39-666335028420",
+  "label": "Compare necessary existence and continued absence of concrete grounds",
+  "argument_id": "55de7c37-c8a1-4340-ac66-04456366f334",
+  "challenge_module": "TruthCore.Results.Causality.RootCoexistence.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootCoexistence.Solution",
+  "theorem": "TruthCore.Results.Causality.RootCoexistence.comparison",
+  "comparator_config": "results/5106ed8f-f4f9-4d17-be39-666335028420/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-coexistence.md."
+}
