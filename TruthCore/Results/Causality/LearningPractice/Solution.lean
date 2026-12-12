@@ -18,7 +18,6 @@ open TruthCore.Causality.NecessaryConcreteRouteBridge (EsseCauseIsActualConcrete
 open TruthCore.Causality.WholeRosterFoundation (WholeRosterNotTrapped)
 open TruthCore.Causality.ExistenceActuality (ExistingInActAt)
 open TruthCore.Causality.DirectEsseRootUniquenessAtBeing (GradesToMaximumAtBeing)
-open TruthCore.Logic (ExcludedMiddle)
 open TruthCore.Logic.CogitoConcrete (InhabitedConcreteAt)
 open TruthCore.Latin.Aquinas.SummaTheologiae
 open TruthCore.Case.Catholicism
@@ -115,21 +114,45 @@ private theorem missing : ¬ (frame false).CausesIn source producer true := by
   rintro ⟨u,v,hu,hv,_,h⟩
   rcases fromSource h hu with rfl | rfl <;> cases hv
 
-private theorem useHistory (em : ExcludedMiddle) (b : Bool)
+private theorem localSplit (b : Bool) : OriginAlternative (run b) selected (frame b) := by
+  rintro a v ⟨rfl, h⟩
+  rcases h with rfl | rfl | rfl
+  · cases b
+    · have co : FirstInput (run false) mastery coach := by
+        refine ⟨(Relation.ReflTransGen.single (edge.mpr
+          (show contributes false coach practice from rfl))).tail (edge.mpr rfl), ?_⟩
+        intro z h
+        exact Bool.noConfusion (show false = true from (edge.mp h).2)
+      refine Or.inr ⟨⟨coach,co⟩, ?_⟩
+      intro t ht
+      have noPath (u v : Event) (src : bearer u = source) (dest : bearer v = producer)
+          (p : Relation.ReflTransGen (Step (run false)) u v) : False := by
+        cases p with
+        | refl => exact (by decide : source ≠ producer) (src.symm.trans dest)
+        | tail h s => exact missing ⟨u,_,src,dest,rfl,.tail' h s⟩
+      have ne : (run false).bearer t ≠ source := fun eq => noPath t mastery eq rfl ht.1
+      exact ⟨ne, allEsse false _ ne trivial⟩
+    · have a : Step (run true) drive coach := edge.mpr ⟨rfl,rfl⟩
+      have c : Step (run true) coach practice := edge.mpr rfl
+      exact Or.inl ⟨drive,rfl, ((Relation.TransGen.single a).tail c).tail (edge.mpr rfl)⟩
+  · exact Or.inl ⟨drive,rfl,.single (edge.mpr (.inr rfl))⟩
+  · exact Or.inl ⟨drive,rfl,.single (edge.mpr (.inr rfl))⟩
+
+private theorem useHistory (b : Bool)
     (h : IndependentStarts (run b) selected (frame b)) : transfer b :=
   AcquiredHistoryTransfer.transferFromCoveredHistories (run b) selected skill
     transferAct (frame b).CausesIn false
-    (LearningOrigin.ancestry _ _ _ (LearningOrigin.origin _ _ _ em (ends b) (sit b)) h)
+    (LearningOrigin.ancestry _ _ _ (localSplit b) h)
     (targets b) (warrant b)
 
-private theorem outputs (em : ExcludedMiddle) (b : Bool) :
+private theorem outputs (b : Bool) :
     (IndependentStarts (run b) selected (frame b) ↔ b = true) ∧
     ((frame b).CausesIn source producer true ↔ b = true) ∧
     (transfer b ↔ b = true) ∧ (description b ↔ b = true) ∧
     (∀ n, names b n ↔ (b = true → n source)) ∧ (sufficient b ↔ b = true) := by
   have initial : b = true → IndependentStarts (run b) selected (frame b) :=
     fun e => e.symm ▸ starts
-  have get : b = true → transfer b := fun e => useHistory em _ (initial e)
+  have get : b = true → transfer b := fun e => useHistory _ (initial e)
   have link : (frame b).CausesIn source producer true ↔ b = true := by
     refine ⟨?_, fun e => get e source (allEsse b) producer true (by decide)
       (allEsse b producer (by decide) trivial) trivial⟩
@@ -159,7 +182,7 @@ private theorem outputs (em : ExcludedMiddle) (b : Bool) :
     refine ⟨fun h e => h source top (allEsse b) (supply e) apart uniq, ?_⟩
     intro h x t a p r u
     exact (uniq x t).symm ▸ h (desc.mp ⟨x,t,a,p,r,u⟩)
-  refine ⟨⟨fun h => tr.mp (useHistory em b h), initial⟩, link, tr, desc, name, ?_⟩
+  refine ⟨⟨fun h => tr.mp (useHistory b h), initial⟩, link, tr, desc, name, ?_⟩
   refine ⟨?_, fun e n h => ⟨source,(name n).mp h e⟩⟩
   intro every
   obtain ⟨_,h⟩ := every (fun _ => b = true) ((name _).mpr id)
@@ -179,12 +202,12 @@ private theorem fromProducer (b : Bool) :
   | recipient => exact ⟨mastery,pupil,rfl,rfl,rfl,.single (edge.mpr (.inl rfl))⟩
   | producer => exact (ne rfl).elim
 
-theorem comparison (em : ExcludedMiddle) : Comparison := by
+theorem comparison : Comparison := by
   have both (p : Bool → Prop) (h : ∀ b, p b ↔ b = true) :=
     mixed Bool Set.univ p ⟨true,trivial,(h true).mpr rfl⟩
       ⟨false,trivial,fun e => Bool.noConfusion ((h false).mp e)⟩
-  refine ⟨fun a => ⟨both transfer (fun b => (outputs em b).2.2.1) a,
-    both sufficient (fun b => (outputs em b).2.2.2.2.2) a⟩, ?_, fun _ _ => Iff.rfl, ?_⟩
+  refine ⟨fun a => ⟨both transfer (fun b => (outputs b).2.2.1) a,
+    both sufficient (fun b => (outputs b).2.2.2.2.2) a⟩, ?_, fun _ _ => Iff.rfl, ?_⟩
   · intro v u
     change (contributes false u v ∨ (v = coach ∧ u = drive ∧ false = false)) ↔
       (contributes true u v ∨ (v = coach ∧ u = drive ∧ true = false))
@@ -203,7 +226,7 @@ theorem comparison (em : ExcludedMiddle) : Comparison := by
     toProducer b, p _ (by decide) trivial, p _ (by decide) trivial,
     ⟨drive,pupil,rfl,rfl,rfl,.single (edge.mpr (.inr rfl))⟩,
     ⟨drive,improvement,rfl,rfl,rfl,.single (edge.mpr (.inr rfl))⟩,
-    ?_, outputs em b⟩
+    ?_, outputs b⟩
   · intro r x h
     cases r
     · exact rival.1.1 false x h
