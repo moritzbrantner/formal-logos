@@ -4950,3 +4950,94 @@ are trial data. The following report checks the interpretation of those data.
 - Exercise 2 at `s = none` refutes A's "ada25623 alone."
 - Exercise 3 takes a, p and b from the silent conjunct, where no justified belief holds, and passes them in `survivingBasisWitnessesReason`'s order. So it uses the claimed witness.
 - Replacement versus deletion, the eight `c821487b` routes, the nine calls and the scope caveats are all accurate.
+
+# Episode grounding and credit
+
+---
+pr: pending
+title: Which assumptions carry a represented episode to the description argument?
+kind: full
+reviewed: 88570fab7 initial, c1b52dabe repairs and 487388c25 retrieval records
+reviewer: independent semantic challengers, Claude Opus 5.5 high
+verdict: ACCEPT with the stated scope after targeted review
+repairs: Paired joint applications, selection check, removed redundant proposed test and qualified support. Optional clarifications applied.
+records: 66697f2b, aeeacbf7, ae24fe9a, 879803d9, b2083b5e, 0832c191, 1a018c5c, 3e67ec08, 54f3961f, 58242285, 867097e2, c62ad3cd, e1e06c36, d9af37de, ed91d91a, f035ec0e
+---
+
+The coordinator checked the remaining ID against the
+[actuality record](../../corpus/statements/actuality-only-insofar-as-being.json).
+`7067553d` names `ActualityOnlyInsofarAsBeingReading`, the premise
+of `attribution`. The two worked examples and the selection check in
+`Applications.lean` passed Lean. The Comparator and NanoDa checks
+apply to the eight registered results. See the [outcome](direct-root-supply.md#grounding-an-episode-and-causing-its-exercise).
+
+# #143 episode comparison: challenger assessment
+
+**Verdict: no P1 found. Sign-off is conditional on three P2 wording repairs. All findings are open applicability or wording, not proof error.**
+
+## Verified fidelity
+- **Result IDs match their arguments:** 58242285↔`grounded`, e1e06c36↔`protectedRoot`, 1a018c5c↔`transfer`, 0832c191↔`godExists`, 867097e2↔`parent`.
+- **Premise lists match the hypotheses:** the 11 premises of 0832c191 and the 13 of 867097e2 match. `parent` mirrors `directEsseRootGodExistsAtBeing`, with `hEsse` replaced by 66697f2b.
+- **No double counting:** `underDependence` collapses 66697f2b and aeeacbf7 under contingent grounding and excluded middle, and the note counts them once.
+- **Circularity flagged correctly:** `attribution` makes `UniversalCredit` a restatement of transfer, and the note warns against using it as support.
+- **Example claims check out:** every claim about 3e67ec08 and the omission example 54f3961f matches `shared`, `tests` and `omission`. The omission case is correctly framed as a gap check, not as evidence.
+- **Decision table matches `Decision`:** all non-blank cells agree, except the minor point in P3.
+
+IDs not resolvable from the supplied files: fc46b7f9, cb1cdea9, 3072e9df, 8b0977d2, f962ea85, 4609290d, 1975c7ec. Each is consistent with the declarations it is cited for, but unchecked.
+
+## Issues and smallest repairs
+
+**P2-a. Case selection fixes the transfer verdict.**
+- Within `eitherSource`, `Transfer (grades s)` holds exactly when `s.2.1` holds (`firstCredit`, `missing`).
+- So the "Source credited" column's assent on transfer, and on naming via `godExists`, restates how the set was selected. It adds no independent finding.
+- Repair: add one sentence: "On this carrier, crediting the source with the exercise *is* transfer, so the first column assumes its transfer row."
+
+**P2-b. The proposed next test cannot fail.**
+- `Shared full (frame full a b)` already contains `MaximumInGenusCausesAllInGenusReading` for every frame, including stimulus-only. So da09703b already holds there.
+- 58f4f6e0's four inputs (exclusion, composition, connectivity, common ancestry) visibly hold on the four-node carrier: the source supplies every item, and source→episode closes both chains.
+- Repair, in both the note and handoff: drop this test. Promote "seek a reason to identify the two causal targets independently of transfer" to the next test.
+
+**P2-c. The joint instance uses the grounding reading the note does not favor.**
+- `original` uses `enlarged`, where every supply counts as grounding, so the stimulus and source ground the episode.
+- Under local bearing (`scene true`), direct correspondence fails: `¬EsseCauseHasPath` holds, and `path` shows that direct correspondence implies a path.
+- The 867097e2 premises do all hold in `scene true` (from `inventory`, `shared`, `tests` and `firstCredit`), but this is not packaged as a theorem.
+- Repair: add one sentence: "The thirteen-input instance reads grounds as supply. Under local bearing, the twelve with 66697f2b hold jointly." Optionally package that as a theorem.
+
+**P3-a. The objection sentence lacks a mechanism.** "A restricted inventory of bearers can miss a dependence on an external agent" states a possibility without justification. Replace it with the named difference: necessary roots lack concrete grounds by definition, so the local-bearer rationale gives 66697f2b no support there. Add the symmetric positive point: 66697f2b is strictly weaker than ba3f021c and cb1cdea9 (`grounded`, `path`), so it inherits whatever support fc46b7f9's correspondence had.
+
+**P3-b. The support offered for Credit is conditional, not positive.** The conditional "if causation credits production irrespective of description…" depends on two things:
+- the effect being the same particular under both descriptions, and
+- causal credit being independent of description.
+
+Granting that conditional "on the first reading" grants 879803d9 itself. Say that it is not support. Naming a candidate independent ground for the second point, such as the extensionality of singular causal relations, would leave only the identity claim open.
+
+**P3-c. One table cell goes beyond the theorem.** The cell "Necessary root protected / Source credited" is not in `Decision`. It follows from InquiryTest clause 1 because `credited ⊆ eitherSource`. Mark it as derived.
+
+## Nearest declarations (no duplication found)
+- **`EffectGrounded` (66697f2b):** a last-edge weakening of `EsseCauseHasPath`. Strictness holds via `tests`.
+- **`NecessaryRootUncaused` (aeeacbf7):** closest to the maximum exclusion 18561596. It applies at necessary roots rather than maxima. Given the remaining `godExists` premises it implies exclusion at the maximum, not conversely.
+- **`Covered` (ae24fe9a):** compare `TargetCoverage`, which allows `r = esse`, requires `CausesIn a x esse`, and asks for an occurring covered event rather than a distinct indexed token.
+- **`Credit` (879803d9):** compare `CreditWarrantsCause`, which needs productive credit, and `ModeUsesBearer` / `InheritsEsseCuts`, which are supply-based and add no `CausesIn` edge.
+
+## Tie to GodExists
+Both routes reach 8626f8a5 only through 1ec205ed, with the GOD_1→GOD_4 bridge. The note's limits are accurate: naming adds no evidence, uniqueness of the maximum does not make the bearer of the name unique, the decision does not establish rational assent, and the tied maxima are left unexcluded. The #2145 EpisodeCorrection batch is outside this scope and was not assessed.
+
+# #143 targeted re-check (487388c2)
+
+**Verdict: P2-a, P2-b, P2-c and P3-a, P3-b, P3-c are resolved. No new P1 or P2. Sign-off granted.**
+
+**Scope:** the repairs, `localBearing`, `selection`, the handoff synthesis, d9af37de, ed91d91a and the f035ec0e pointer. I took Lean compilation as given and checked each statement against its proof term by reading. I did not check whether either new theorem is registered or passes Comparator or NanoDa.
+
+- **P2-a, resolved.** In `selection` part 1, the cases on `a`/`b` use `facts`.2.2.2.1, .2.2.1.1 and .2.1 correctly. The note, handoff and ed91d91a now state that requiring source credit selects exactly the transfer cases.
+- **P2-b, resolved.** The 58f4f6e0 test is gone. The new next test can fail because it demands a criterion that does not assume credit or transfer. The note, handoff and ed91d91a are consistent.
+- **P2-c, resolved.** The note says `original` reads grounds as supply. `localBearing` packages twelve inputs plus 66697f2b on `scene true`, with ¬direct via `path`/`noPath` and `GodExists` via `parent`. The `Shared` destructuring has 11 slots and is correct.
+- **P3-a, resolved.** The mechanism is now stated: a necessary root has no ground by definition. The inheritance point is compressed but present.
+- **P3-b, resolved.** The note now says the conditional defense is not independent support.
+- **P3-c, resolved.** The table cell is backed by `selection` part 2, which uses slot 9 of `Shared` (`NecessaryRootUncaused`).
+
+**Records (P3, optional wording):**
+- ed91d91a assessment, first sentence: append "with grounds read as supply. Under local bearing, 66697f2b replaces direct correspondence (`localBearing`)." The same qualifier fits handoff line 331.
+- ed91d91a assessment: append "This grant is not independent support." to the credit sentence.
+- d9af37de evidence: "Lean checked the joint instance" → "Lean checked `original` and `localBearing`."
+
+The ID 7067553d remains unresolved.

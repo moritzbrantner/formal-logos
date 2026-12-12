@@ -329,8 +329,9 @@ explains which earlier work to retrieve first.
 
 The [episode comparison](notes/direct-root-supply.md#grounding-an-episode-and-causing-its-exercise)
 now gives a joint instance of all thirteen inputs and an existing
-episode. A weaker correspondence also suffices for the same conclusion
-(`867097e2`). The [decision](notes/direct-root-supply.md#what-changes-the-investigators-answer)
+episode when supply counts as grounding. Under local bearing,
+`localBearing` checks the other twelve inputs jointly with `66697f2b`
+and applies `867097e2`. The [decision](notes/direct-root-supply.md#what-changes-the-investigators-answer)
 turns on credit for the exercise. In this example, requiring source
 credit selects exactly the transfer cases. Next seek an independent
 criterion for the identity of the causal target under the two

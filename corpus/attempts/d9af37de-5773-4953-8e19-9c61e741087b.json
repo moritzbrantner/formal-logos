@@ -65,7 +65,7 @@
     "reviewed_revision": "c1b52dabece24bdac48816dd526526b12910d61a",
     "review": "accepted_qualified",
     "publication": "unpublished",
-    "evidence": "See docs/notes/foundation-comparison-review.md#episode-grounding-and-credit for the local challenge. Lean checked the joint instance. Registered results passed Comparator and NanoDa. Model assignments are stipulated.",
+    "evidence": "See docs/notes/foundation-comparison-review.md#episode-grounding-and-credit for the local challenge. Lean checked original and localBearing. Registered results passed Comparator and NanoDa. Model assignments are stipulated.",
     "supersedes": "Extends the path comparison of 60dd080a. Its direct and mediated alternatives remain available."
   }
 }
