@@ -34,7 +34,7 @@ an alternative route masks an actual borrowing path.
 ## Coherence and tooling
 
 - [Structural search for earlier Lean laws](../scripts/lean-similarity.md)
-  is in [#2451](https://github.com/moritzbrantner/formal-logos/pull/2451).
+  merged in [#2451](https://github.com/moritzbrantner/formal-logos/pull/2451).
   The historical `UniformRoleLaw` query surfaced both target laws.
   `IndexedRoleAccount` alone missed both. Check each candidate in Lean.
 
@@ -92,6 +92,12 @@ The example gives no evidence that one causal scope deserves higher
 weight. The naming premise also needs support. I would suspend on
 this route alone until there is an evidential case for the joint bound
 or another adequate justification for assent.
+
+The full Lean build, affected binding check, Comparator and NanoDa
+passed for the registered results. The combined application was built
+and checked for axioms separately. Preflight passed on the same tree
+as `63149cfd8` against the tree merged in #2451. The investigation
+remains local on `research/foundation-comparison`.
 
 **Graph standing.** In the placement comparison with `78aa263f1`,
 `67e29238`, `1777ea96`, `6c890575`, `9c702dab` and `8b048965` provide
