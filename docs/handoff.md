@@ -50,7 +50,7 @@ interval case assumes an extended simple occupant. Presence by power
 would not suffice. Replay `truth context 54352c33-56de-4411-ac5e-7704aacf6dfe`.
 
 The [local follow-up](notes/reuse-audit-2026-12-10.md#16-would-the-proposed-observation-actually-settle-the-issue)
-at `d09c8ecf2` grants the proposed middle component and both halves.
+at `376cbceba` grants the proposed middle component and both halves.
 The first quarter can still supply all others. A crossing tests a
 particular candidate. For general dependence, reopen for a reason
 to count parts at every relevant scale or an independent dependence

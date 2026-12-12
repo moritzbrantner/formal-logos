@@ -12,7 +12,7 @@
     "8f3ea3a5-5c25-42c7-a482-e47e550c9dcf",
     "ca07cae9-6102-564e-a7fd-efb013744b3d"
   ],
-  "summary": "The first quarter can supply all others even when the middle unit and both halves are actual components. The same report of those parts also holds with coverage and a source outside composition. Local Lean exercise at d09c8ecf2 in Quarters.lean.",
+  "summary": "The first of four equal parts can supply all others even when the middle unit and both halves are actual components. The same report of those parts also holds with coverage and a source outside composition. Local Lean exercise at 376cbceba in Quarters.lean.",
   "evidence": [],
   "blocker": "A single shared piece rules out the left half as a first source under the given assumptions. A general rule for every component remains open.",
   "workers": [
@@ -33,10 +33,10 @@
     "assessment": "Granting the middle unit as an actual component excludes the uncaused left half under the shared assumptions. Withhold general exclusion on that evidence. The first quarter model preserves the same observation and a first component. On the accuracy rule all three answers remain permitted for dependence across those two studies.",
     "next_test": "For general dependence seek grounds applying at every relevant scale or an independent reason for the remaining components. Another isolated crossing would only test a particular candidate.",
     "note": "docs/notes/reuse-audit-2026-12-10.md#16-would-the-proposed-observation-actually-settle-the-issue",
-    "reviewed_revision": "d09c8ecf2f02af141d2239a82e4e7555432f1e57",
+    "reviewed_revision": "376cbceba2a467acab29351873faad676b0c1167",
     "review": "unreviewed",
     "publication": "unpublished",
-    "evidence": "Local applications Quarter.control and beyondThePair. No registered result or new claim of physical applicability.",
+    "evidence": "Local applications excludeLeft, Quarter.control and beyondThePair. No registered result or new claim of physical applicability.",
     "supersedes": "None. Extends 2532c551 by granting the actual middle unit in both studies. That test still matters for the left half. Coverage is a separate premise."
   }
 }

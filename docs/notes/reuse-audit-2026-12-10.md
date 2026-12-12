@@ -960,7 +960,7 @@ or supports a third. If it is unavailable, choose another premise.
 different interpretations. A better test of the proposed observation
 holds the **answer** fixed and tries to recover the rival. The
 [local exercise](../../TruthCore/Results/Causality/UniformPortion/Quarters.lean)
-at `d09c8ecf2` does that. All entries use the same material coordinate
+at `376cbceba` does that. All entries use the same material coordinate
 and the conditions in `Study.background`. Each includes a root and
 assigns every individual a location.
 
@@ -985,8 +985,9 @@ as fact would give it no advantage over assuming all cuts as fact.
 `beyondThePair` puts these two studies under the accuracy rule of §15.
 Even granting the three actual parts of the specified whole, **all
 three answers remain permitted** on each disputed question in the
-earlier table. The overlapping portion still excludes an uncaused
-left half under the shared assumptions. It does not settle whether
+earlier table. `excludeLeft` rules out an ungrounded actual
+left half in every study under the shared assumptions and that
+observation, without requiring coverage. This leaves open whether
 there is an uncaused component somewhere else. This leaves the general
 consequence under coverage intact. The interpretations differ in
 other respects too. The coordinates here specify a common report
