@@ -82,25 +82,26 @@ open TruthCore.Case.Catholicism
 -- Does restoring the additional input of fc46b7f9, or the changed
 -- ground premise of b4b6c780, exclude the rival in df97b5c9?
 -- Both conditionals are tested with the very same corrected priority.
--- Every body exists at the only world. Contingent grounding is vacuous.
-example :
-    let m := withParts
+private def Remainder {W : Type} (m : Profile W Body) (w : W) : Prop :=
     let G := { grades (atom false) with PriorSimply := supports }
     let part : Body → Body → Prop := (· < ·)
     let name : Body → Prop := fun _ => False
-    InhabitedConcreteAt m.ontic m.concrete () ∧ WholeRosterNotTrapped m () ∧
-    EveryContingentGroundedAt m () ∧ TruthCore.Logic.ExcludedMiddle ∧
-    SimplyPriorIsActualConcreteGround m () G.PriorSimply ∧
+    InhabitedConcreteAt m.ontic m.concrete w ∧ WholeRosterNotTrapped m w ∧
+    EveryContingentGroundedAt m w ∧ TruthCore.Logic.ExcludedMiddle ∧
+    SimplyPriorIsActualConcreteGround m w G.PriorSimply ∧
     MaximumInGenusCausesAllInGenusReading G.InAct G.MoreIn G.CausesIn ∧
-    ExistingInActAt m.ontic G.InAct G.esse () ∧
-    EsseCauseIsActualConcreteGround m () G.CausesIn G.esse ∧
-    EpisodeGround.EffectGrounded m () G ∧
+    ExistingInActAt m.ontic G.InAct G.esse w ∧
+    EsseCauseIsActualConcreteGround m w G.CausesIn G.esse ∧
+    EpisodeGround.EffectGrounded m w G ∧
     GradesToMaximumAtBeing G.InAct G.MoreIn G.esse ∧
     ActualityOnlyInsofarAsBeingReading G.InAct G.esse ∧
     UniversalCauseTransfersPerfections G.InAct G.CausesIn G.esse ∧
     ¬ NoComponentIsFirstBeingReading part G.PriorSimply ∧
     GodNamesTheFullyDescribedPrinciple G.InAct G.MoreIn G.CausesIn G.esse part name ∧
-    ¬ GodExists name := by
+    ¬ GodExists name
+
+-- Every body exists at the only world. Contingent grounding is vacuous.
+example : Remainder withParts () := by
   obtain ⟨bg, _, pop, roster, act, prior, ground, _, _, ban, _, _, _, _, none⟩ :=
     TruthCore.Results.Causality.ComponentDependence.repair
   obtain ⟨_, _, em, _, genus, _, _, approach, being, transfer, naming⟩ := bg
@@ -109,5 +110,43 @@ example :
   · rintro _ _ _ ⟨_, _, _, h⟩
     exact (h trivial).elim
   · exact fun c x ne hx h => ⟨c, ground c x ne hx h⟩
+
+-- Keep the actual scene. At the second world only the source exists.
+-- The orders and grades in Remainder describe the actual world only.
+private def alternate : Profile Bool Body where
+  ontic := ⟨⟨fun _ _ => True⟩,
+    fun w x => if w then True else x = atom false,
+    fun w c x => w = true ∧ (withParts.ontic.Causes () c x)⟩
+  concrete := withParts.concrete
+  grounds := fun w c x => if w then supports c x else False
+
+open TruthCore.German.Kant.CosmologicalInference
+open TruthCore.Causality.NecessaryRootFork
+
+example : Remainder alternate true ∧ ActualRoot alternate true (atom false) ∧
+    NecessaryAt alternate.ontic true (atom false) ∧ ContingentAt alternate.ontic true whole := by
+  obtain ⟨bg, root, _, _, act, prior, ground, _, _, ban, _, _, _, _, none⟩ :=
+    TruthCore.Results.Causality.ComponentDependence.repair
+  obtain ⟨_, _, em, _, genus, _, _, approach, being, transfer, naming⟩ := bg
+  have necessary : NecessaryAt alternate.ontic true (atom false) := by
+    intro w _
+    cases w
+    · exact rfl
+    · trivial
+  have here : ActualRoot alternate true (atom false) :=
+    ⟨root.1, fun p h => root.2 p h⟩
+  have roster := TruthCore.Results.Causality.RootSupplyInterface.wholeRosterOfActualRootExists
+    alternate true ⟨atom false, here⟩
+  have ne := ne_of_lt TruthCore.Results.Causality.ComponentDependence.comparison.2.1
+  refine ⟨⟨?_, roster, ?_, em, ?_, genus, ?_, ?_, ?_, approach, being, transfer, ban,
+    naming, none⟩, here, necessary, trivial, false, trivial, fun eq => ne (Eq.symm eq)⟩
+  · exact ⟨atom false, trivial, trivial⟩
+  · rintro x _ _ ⟨_, v, hv, absent⟩
+    have other : x ≠ atom false := fun eq => absent (eq.symm ▸ necessary v hv)
+    exact ⟨atom false, trivial, trivial, Or.inl ⟨rfl, other⟩⟩
+  · exact fun y x h hp => prior y x h hp
+  · exact fun x h => act x h
+  · exact fun c x h hx hc => ground c x h hx hc
+  · exact fun c x h hx hc => ⟨c, ground c x h hx hc⟩
 
 end ResearchReview.StablePart

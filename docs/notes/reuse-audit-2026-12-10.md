@@ -803,9 +803,15 @@ the evidential question from the consequence of the full assumptions.
 * The same model `df97b5c9` satisfies the other inputs of `fc46b7f9`
   and `b4b6c780` jointly. Every individual exists at the only world,
   so contingent grounding holds vacuously. Both grounding rules hold.
-  This checks the transfer of the counterexample to the two uses in
-  the local investigation. It gives no case of an actually contingent
-  member. These are review exercises outside the registered corpus.
+* To test whether vacuity matters, keep the same actual scene and
+  add an accessible world where only the first atom exists. The first
+  atom is an actual root and exists necessarily relative to the selected
+  world. The sum is now contingent. Each contingent body has the first
+  atom as a ground. The two parent tests still have the same verdict.
+  The part and grade assignments are for the actual world. No
+  cross-world principle about composition is claimed.
+
+These are review exercises outside the registered corpus.
 
 ### What I would assign
 
