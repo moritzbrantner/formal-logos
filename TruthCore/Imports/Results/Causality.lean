@@ -390,6 +390,8 @@ public import TruthCore.Results.Causality.PerfectionPreexistence.Solution
 public import TruthCore.Results.Causality.PerfectionReturn.Solution
 public import TruthCore.Results.Causality.PerfectionTransferGrounding.Solution
 public import TruthCore.Results.Causality.PluralRootConfluence.Solution
+public import TruthCore.Results.Causality.PopulationPaths.Applications
+public import TruthCore.Results.Causality.PopulationPaths.Solution
 public import TruthCore.Results.Causality.PossessionSensitiveAppetite.Solution
 public import TruthCore.Results.Causality.PossibiliaContent.Solution
 public import TruthCore.Results.Causality.PossibleCausalSourceNecessity.Solution
@@ -467,6 +469,8 @@ public import TruthCore.Results.Causality.RootRange.Applications
 public import TruthCore.Results.Causality.RootRange.Solution
 public import TruthCore.Results.Causality.RootReplacement.Applications
 public import TruthCore.Results.Causality.RootReplacement.Solution
+public import TruthCore.Results.Causality.RootRequirements.Applications
+public import TruthCore.Results.Causality.RootRequirements.Solution
 public import TruthCore.Results.Causality.RootSupplyInterface.Solution
 public import TruthCore.Results.Causality.RootWiring.Solution
 public import TruthCore.Results.Causality.RootWithoutLimitingPrinciple.Solution
@@ -493,6 +497,8 @@ public import TruthCore.Results.Causality.SelectedPlgTheory.Solution
 public import TruthCore.Results.Causality.SelectedSourcePath.Solution
 public import TruthCore.Results.Causality.SelectionScope.Solution
 public import TruthCore.Results.Causality.SelfCausationPriority.Solution
+public import TruthCore.Results.Causality.SelfLocation.Applications
+public import TruthCore.Results.Causality.SelfLocation.Solution
 public import TruthCore.Results.Causality.SelfMotionSeparation.Solution
 public import TruthCore.Results.Causality.SelfOperationLife.Solution
 public import TruthCore.Results.Causality.SelfQuestion.Applications
@@ -535,6 +541,8 @@ public import TruthCore.Results.Causality.SupplierAuditLikelihood.Solution
 public import TruthCore.Results.Causality.SupplierAuditVisibility.Solution
 public import TruthCore.Results.Causality.SupplierPairAudit.Solution
 public import TruthCore.Results.Causality.SupplierPanelLikelihood.Solution
+public import TruthCore.Results.Causality.SupplierRecords.Applications
+public import TruthCore.Results.Causality.SupplierRecords.Solution
 public import TruthCore.Results.Causality.SurveyCapabilityProfiles.Solution
 public import TruthCore.Results.Causality.SurveyProductiveSource.Solution
 public import TruthCore.Results.Causality.SurveySourceEndpointControls.Solution

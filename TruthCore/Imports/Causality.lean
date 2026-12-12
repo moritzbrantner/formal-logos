@@ -285,6 +285,7 @@ public import TruthCore.Causality.PerfectionTransferControls
 public import TruthCore.Causality.PerfectionTransferGrounding
 public import TruthCore.Causality.PhysicalGroundControls
 public import TruthCore.Causality.PluralRootConfluence
+public import TruthCore.Causality.PopulationPaths
 public import TruthCore.Causality.PossessionSensitiveAppetite
 public import TruthCore.Causality.PossibiliaContent
 public import TruthCore.Causality.PossibleCausalSourceNecessity
@@ -350,6 +351,7 @@ public import TruthCore.Causality.RootPositiveIntellectWillControl
 public import TruthCore.Causality.RootPurity
 public import TruthCore.Causality.RootRange
 public import TruthCore.Causality.RootReplacement
+public import TruthCore.Causality.RootRequirements
 public import TruthCore.Causality.RootSupplyInterface
 public import TruthCore.Causality.RootWiring
 public import TruthCore.Causality.RootWithoutLimitingPrinciple
@@ -371,6 +373,7 @@ public import TruthCore.Causality.SelectedRelationWF
 public import TruthCore.Causality.SelectedSourcePath
 public import TruthCore.Causality.SelectionScope
 public import TruthCore.Causality.SelfCausationPriority
+public import TruthCore.Causality.SelfLocation
 public import TruthCore.Causality.SelfMotionSeparation
 public import TruthCore.Causality.SelfOperationLife
 public import TruthCore.Causality.SelfQuestion
@@ -407,6 +410,7 @@ public import TruthCore.Causality.SupplierAuditLikelihood
 public import TruthCore.Causality.SupplierAuditVisibility
 public import TruthCore.Causality.SupplierPairAudit
 public import TruthCore.Causality.SupplierPanelLikelihood
+public import TruthCore.Causality.SupplierRecords
 public import TruthCore.Causality.SurveyCapabilityControls
 public import TruthCore.Causality.SurveyCapabilityProfiles
 public import TruthCore.Causality.SurveyExternalCause
