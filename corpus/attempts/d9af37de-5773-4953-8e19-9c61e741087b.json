@@ -1,0 +1,71 @@
+{
+  "id": "d9af37de-5773-4953-8e19-9c61e741087b",
+  "label": "Does a distinct cause have to reach its effect by grounds to obtain the description?",
+  "date": "2026-12-12",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "statement_ids": [
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+    "ba3f021c-9089-4d2c-8d90-841fdf60b4d5",
+    "66697f2b-a1df-4b4c-8a8a-9fee29b59df4",
+    "aeeacbf7-4059-4d0a-96e2-7a6cfd0c2ff9",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "b2083b5e-1ae3-4d81-9e5d-762c9fd51d89"
+  ],
+  "summary": "The last edge of a grounding path suffices to exclude a distinct cause of a necessary actual root. Apply that exclusion instead of path correspondence in 3072e9df or use the existence of some ground instead of direct correspondence in fc46b7f9. A secondary cause can supply an episode without grounding anything. The earlier DirectRootSupply controls separated direct grounding from paths but left paths intact when the path had two steps. Analyst comparison, attribution deferred.",
+  "blocker": "The tied maxima countermodel tests omission while allowing mutual supply. It gives no reason for accepting mutual supply. The episode comparison separating some ground from a path fails simple priority of each distinct cause. The remaining premises, including transfer and naming, stay open.",
+  "evidence": [
+    "7dbb9a2b-8df0-405d-8203-666bde89962b",
+    "3072e9df-6872-4cd0-ab4e-55f8f03043a0",
+    "8b0977d2-6b5f-4966-be88-dfd54231ff15",
+    "58242285-add2-448f-af0f-7a2ad2928b30",
+    "e1e06c36-b6e4-4348-a73c-b8eaed77af45",
+    "0832c191-db35-4d2d-bedb-6b2186e2672b",
+    "867097e2-d82f-4506-9faa-6fc684fbde53",
+    "3e67ec08-085f-4467-b36e-d99df41e28f1",
+    "54f3961f-b81a-43c6-b5e7-4e548f22f2ef",
+    "c62ad3cd-4b23-4e2f-8a03-3b9ee2f66f6b"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "review",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-12"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-12-12",
+    "statement_ids": [
+      "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+      "ba3f021c-9089-4d2c-8d90-841fdf60b4d5",
+      "66697f2b-a1df-4b4c-8a8a-9fee29b59df4",
+      "aeeacbf7-4059-4d0a-96e2-7a6cfd0c2ff9"
+    ],
+    "scope": "Cause correspondence at the identification of root and maximum",
+    "assessment": "I favor the weaker demand when grounding tracks the local bearer. The initiator can differ from what sustains an activity. The stimulus example preserves some ground despite failed reach. Under the contingent grounding and excluded middle of the parent, requiring some ground for the effect is equivalent to excluding distinct causes of the necessary actual root. Neither follows from modal persistence alone.",
+    "next_test": "Reopen the stronger demand on independent support for simple priority of every distinct cause. The local bearer rationale for the weaker demand would need a reason to exclude a distinct cause at a necessary root, where there is no such bearer among the grounds. Do not count the two conditions as independent under the parent assumptions.",
+    "note": "docs/notes/direct-root-supply.md#grounding-an-episode-and-causing-its-exercise",
+    "reviewed_revision": "c1b52dabece24bdac48816dd526526b12910d61a",
+    "review": "accepted_qualified",
+    "publication": "unpublished",
+    "evidence": "See docs/notes/foundation-comparison-review.md#episode-grounding-and-credit for the local challenge. Lean checked the joint instance. Registered results passed Comparator and NanoDa. Model assignments are stipulated.",
+    "supersedes": "Extends the path comparison of 60dd080a. Its direct and mediated alternatives remain available."
+  }
+}
