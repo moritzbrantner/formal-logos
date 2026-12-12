@@ -1,0 +1,11 @@
+{
+  "id": "bee6a6e8-5e54-4104-a82a-f986c322ce7d",
+  "label": "From finite avoidance to subtraction at the selected world",
+  "argument_id": "218f7a21-349d-4090-8feb-3363e959237e",
+  "challenge_module": "TruthCore.Results.Causality.RootReplacement.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootReplacement.Solution",
+  "theorem": "TruthCore.Results.Causality.RootReplacement.subtract",
+  "comparator_config": "results/bee6a6e8-5e54-4104-a82a-f986c322ce7d/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-replacement.md."
+}

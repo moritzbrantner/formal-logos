@@ -1,0 +1,36 @@
+{
+  "id": "a5846e8d-979b-4e78-b7ac-16d58951126f",
+  "label": "Local uniqueness with existence supplies a root in populations with no newcomer",
+  "premise_statement_ids": [
+    "26d6b671-9886-4dd8-8de2-8b88c0531828"
+  ],
+  "conclusion_statement_id": "a2f4b6f0-3d86-45f4-845d-1aa4b1808f7d",
+  "inference_ids": [
+    "0a63517d-d3d6-4d88-9779-b7a9f5b969e1"
+  ],
+  "meaning": "Use the unique local root at each accessible world where no concrete individual is new.",
+  "definition_ids": [
+    "216b85b7-a406-48c4-93af-da75caa05421",
+    "97f4cd1b-254e-4592-9e25-cdbc2040fad4",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ],
+  "strong_version_needed": {
+    "26d6b671-9886-4dd8-8de2-8b88c0531828": "This is the implication from the strong version to the weak version."
+  }
+}

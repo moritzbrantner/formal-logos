@@ -1,0 +1,11 @@
+{
+  "id": "68b83e12-c850-4991-bb30-9baf11b2589d",
+  "label": "Necessity of the actual root from subtraction at the base",
+  "argument_id": "8fa45040-2833-4fcf-af97-ee24fb040333",
+  "challenge_module": "TruthCore.Results.Causality.RootReplacement.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootReplacement.Solution",
+  "theorem": "TruthCore.Results.Causality.RootReplacement.necessary",
+  "comparator_config": "results/68b83e12-c850-4991-bb30-9baf11b2589d/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-replacement.md."
+}

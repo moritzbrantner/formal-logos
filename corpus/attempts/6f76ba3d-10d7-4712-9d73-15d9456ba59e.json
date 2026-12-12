@@ -1,0 +1,36 @@
+{
+  "id": "6f76ba3d-10d7-4712-9d73-15d9456ba59e",
+  "label": "A root lost under variation of the population",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "a2f4b6f0-3d86-45f4-845d-1aa4b1808f7d",
+    "bba0b10d-2b87-40f5-94f4-2d02aa1f9a08",
+    "c456e691-22ba-47ef-ab41-d4b70eebe761",
+    "f3ad3a92-44d2-4f65-a75c-5e5bf3695a0a",
+    "676be138-7ef8-4850-a624-8fd6677fe835",
+    "022a9a8e-8ff9-49c1-9002-0b3f742dc31d",
+    "9aefcf52-18c7-4eab-a546-d3370d7abcab",
+    "eb40e1f2-0bd7-43b3-88f5-dc3d767a5001"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "A unique actual root must remain if possible absence can be realized without new concrete individuals and every such population has a root with any such root already a root here. Compact sets and open sets can convert finite avoidance into the required joint absence. See docs/notes/root-replacement.md.",
+  "evidence": [
+    "68b83e12-c850-4991-bb30-9baf11b2589d",
+    "bee6a6e8-5e54-4104-a82a-f986c322ce7d",
+    "ff98100c-17ff-487d-95ba-a86af6a5fda1",
+    "add685e2-bd51-4ed6-9d1f-256ca927008c",
+    "7d139bae-a397-4a1a-849f-8d7cca59e7ef",
+    "a2d34789-3209-43f7-b08e-b7e5ac5f554c"
+  ],
+  "blocker": "The model over the natural numbers allows every finite exclusion without allowing all of them together. Test what independently warrants a finite cover of the accessible worlds of absence.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

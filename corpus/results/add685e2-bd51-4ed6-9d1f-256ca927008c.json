@@ -1,0 +1,11 @@
+{
+  "id": "add685e2-bd51-4ed6-9d1f-256ca927008c",
+  "label": "Local uniqueness with existence supplies a root in populations with no newcomer",
+  "argument_id": "a5846e8d-979b-4e78-b7ac-16d58951126f",
+  "challenge_module": "TruthCore.Results.Causality.RootReplacement.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootReplacement.Solution",
+  "theorem": "TruthCore.Results.Causality.RootReplacement.supply",
+  "comparator_config": "results/add685e2-bd51-4ed6-9d1f-256ca927008c/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-replacement.md."
+}

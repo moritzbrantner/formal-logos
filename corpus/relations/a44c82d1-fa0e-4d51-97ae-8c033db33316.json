@@ -1,0 +1,10 @@
+{
+  "id": "a44c82d1-fa0e-4d51-97ae-8c033db33316",
+  "label": "A finite cost of losing the root",
+  "subject_kind": "argument",
+  "subject_id": "0a8717bd-1f6f-4e33-9181-c4c57cecc21c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "note": "Test a requirement of the route from possible absence to a necessary actual root."
+}
