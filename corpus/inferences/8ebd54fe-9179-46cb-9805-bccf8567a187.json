@@ -1,0 +1,10 @@
+{
+  "id": "8ebd54fe-9179-46cb-9805-bccf8567a187",
+  "label": "Compare assent, denial and suspension across the episode cases (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "ed8d1c04-35a7-46ff-b892-6fa409e93ef9",
+  "rule": "Apply the two accuracy aims to matched cases",
+  "meaning": "The root argument applies to every name that meets the rule when the source causes the exercise. If only the other cause does so the rule admits an empty name. Use the same rule for all answers.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
