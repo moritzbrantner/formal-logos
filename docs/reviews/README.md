@@ -435,4 +435,5 @@ warrant: build on it or say why you depart from it.
 | 2455 | full | ACCEPT (consolidation recheck at 6c8b45729) | Compare explanatory ancestry with selection of whole populations by value |
 | 2457 | full | ACCEPT WITH QUALIFICATIONS (re-check) | Test whether a first source can be part of its effects (#143) |
 | 2458 | full | ACCEPT WITH QUALIFICATIONS (re-check) | Test whether a gapless whole can include the first source (#143) |
+| 2460 | full | ACCEPT WITH QUALIFICATIONS (re-check) | When does excluding denial give reason to believe GOD_4 exists? (#143) |
 <!-- END GENERATED -->
