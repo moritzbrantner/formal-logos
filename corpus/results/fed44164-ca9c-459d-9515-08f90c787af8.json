@@ -1,0 +1,11 @@
+{
+  "id": "fed44164-ca9c-459d-9515-08f90c787af8",
+  "label": "A necessary actual root from transmission with exceptions to ancestry",
+  "argument_id": "eb3c0762-57c0-44c6-bf6d-36129651c1cd",
+  "challenge_module": "TruthCore.Results.Explanation.AncestryExceptions.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestryExceptions.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestryExceptions.root",
+  "comparator_config": "results/fed44164-ca9c-459d-9515-08f90c787af8/comparator.json",
+  "status": "solution-present",
+  "description": "Use an allowed set covering the exceptions. Every solution after adding loops there includes the target since it includes every input outside the set and respects the old arrows. Every concrete ground giving a path as in the support premise still gives a path. Apply the root result allowing omissions with the same existence and grounding relations."
+}

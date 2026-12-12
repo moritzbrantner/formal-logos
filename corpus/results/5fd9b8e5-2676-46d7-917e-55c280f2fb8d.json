@@ -1,0 +1,11 @@
+{
+  "id": "5fd9b8e5-2676-46d7-917e-55c280f2fb8d",
+  "label": "Hold the fork fixed and test the single origin and successor profiles",
+  "argument_id": "91c058a4-cee9-43a6-bb1a-ca9349a7f1e8",
+  "challenge_module": "TruthCore.Results.Explanation.AncestryExceptions.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestryExceptions.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestryExceptions.controls",
+  "comparator_config": "results/5fd9b8e5-2676-46d7-917e-55c280f2fb8d/comparator.json",
+  "status": "solution-present",
+  "description": "All three individuals exist at the selected world. At the two other worlds only a exists in the first case. In the second case the individual varies between a and b. Test the bound separately from the paths. The earlier profiles with no necessary concrete individual fail the stronger transmission test."
+}

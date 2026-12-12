@@ -1,0 +1,11 @@
+{
+  "id": "3b5b575e-3be2-4507-aa68-0d7c509cebe2",
+  "label": "Test the exception bound and the paths surviving each exclusion",
+  "argument_id": "f7e8c108-ba5b-478b-aab9-a5dcb3a9f2e8",
+  "challenge_module": "TruthCore.Results.Explanation.AncestryExceptions.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestryExceptions.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestryExceptions.regional",
+  "comparator_config": "results/3b5b575e-3be2-4507-aa68-0d7c509cebe2/comparator.json",
+  "status": "solution-present",
+  "description": "The least solutions yield distinct sources. Conversely at least one of the two sources remains an input and gives a path in each test. Each gap in the region is a source in the restricted graph. Apply the result on connected graphs with upstream confluence."
+}

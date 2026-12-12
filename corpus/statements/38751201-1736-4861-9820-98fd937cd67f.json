@@ -1,0 +1,18 @@
+{
+  "id": "38751201-1736-4861-9820-98fd937cd67f",
+  "label": "One contingent target marked even after withholding each allowed set of starting marks",
+  "paraphrase": "OPEN analyst premise. An arrow from y to x means that a nonempty path of reasons at w links their existence facts and y is concrete or its fact is contingent. A source has no incoming arrow. If any existence fact is contingent at w, choose one such target with all earlier existence facts true there. For each set in the given family and also the empty set, start with the sources outside that set. A solution contains exactly these inputs and the individuals with an arrow from a member of the solution. The same chosen target must belong to every solution for every such set.",
+  "lean_declaration": "TruthCore.Explanation.AncestryExceptions.Resilient",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

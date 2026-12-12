@@ -1,0 +1,16 @@
+{
+  "id": "53942529-59e7-4042-aecb-57e7eb6f1c52",
+  "label": "A NECESSARY_2 CONCRETE_6 individual from presence with exceptions to ancestry (inference)",
+  "input_statement_ids": [
+    "56f68b40-9737-59a0-8cac-5610980a1547",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "336f7f4b-3bc0-4274-8288-b0995bd76b21",
+    "38751201-1736-4861-9820-98fd937cd67f"
+  ],
+  "output_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "rule": "Apply the presence argument to an auxiliary graph.",
+  "meaning": "In the auxiliary graph add a loop at each exception to give ancestry there. A source outside the exception set stays a source. The target still belongs to every solution. Existence facts retain their truth at every world. Apply the argument from actual concrete existence. The loops have no explanatory role in the original profile.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

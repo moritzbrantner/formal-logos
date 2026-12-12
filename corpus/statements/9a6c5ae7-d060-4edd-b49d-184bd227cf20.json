@@ -1,0 +1,24 @@
+{
+  "id": "9a6c5ae7-d060-4edd-b49d-184bd227cf20",
+  "label": "The same two contributions with one or two exceptions and the limits of a single origin",
+  "paraphrase": "In two profiles at the selected world, the existence of a and that of b each give a reason for the contingent existence of c. These are all the arrows. Each of the two other worlds has exactly one individual. The graph restricted to individuals with contingent existence facts is connected by paths taking arrows in either direction. Upstream confluence on it holds exactly when the bound holds. The facts agree with existence, reasons are factive and the support path premise holds. The target test allowing at most one exception in the whole domain holds and ancestry fails at some contingent existence fact. In the first profile the existence of b is the only contingent existence fact with no reason, the exception bound holds and there is a necessary actual root. In the second the bound fails and no necessary concrete individual exists here. In the earlier profile with one origin without a reason the bound and the test with no marks withheld hold but the target test fails. On the chain of successor reasons the bound holds and the target test fails for every family. Neither of the latter profiles has a necessary concrete individual here.",
+  "lean_declaration": "TruthCore.Explanation.AncestryExceptions.Controls",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "7afa1576-0569-5a72-8567-b7c582f957ad",
+    "f64856c0-6d2c-5c5d-97ef-9895039d8c27"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

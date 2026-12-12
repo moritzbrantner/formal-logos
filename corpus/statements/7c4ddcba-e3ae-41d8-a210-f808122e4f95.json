@@ -1,0 +1,20 @@
+{
+  "id": "7c4ddcba-e3ae-41d8-a210-f808122e4f95",
+  "label": "Two paths to the same target and an exception bound within a region",
+  "paraphrase": "Allow any set with at most one member in the region. For any graph, the target belongs to every solution for every such test exactly when two distinct sources in the region each have a finite path to it. In the graph on existence facts the bound on exceptions follows if one contingent existence fact has no reason and every other contingent existence fact has ancestry. It also follows if the graph restricted to individuals in the region with contingent existence facts is connected by paths taking arrows in either direction and any two paths upstream from the same individual can be extended upstream to a common individual. Paths for these graph tests allow length zero.",
+  "lean_declaration": "TruthCore.Explanation.AncestryExceptions.RegionalTest",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f64856c0-6d2c-5c5d-97ef-9895039d8c27",
+    "822c9912-2313-584b-b2b7-77031da20107"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

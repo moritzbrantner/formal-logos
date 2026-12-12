@@ -1,0 +1,10 @@
+{
+  "id": "73a60a11-90a5-4ced-9e26-7229246f51b3",
+  "label": "Compare one origin and two under the exception test",
+  "subject_kind": "argument",
+  "subject_id": "91c058a4-cee9-43a6-bb1a-ca9349a7f1e8",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "38751201-1736-4861-9820-98fd937cd67f",
+  "note": "Test determination with and without withholding marks."
+}

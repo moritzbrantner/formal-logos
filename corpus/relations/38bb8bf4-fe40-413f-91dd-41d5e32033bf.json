@@ -1,0 +1,12 @@
+{
+  "id": "38bb8bf4-fe40-413f-91dd-41d5e32033bf",
+  "label": "Allow exceptions to ancestry",
+  "subject_kind": "statement",
+  "subject_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "336f7f4b-3bc0-4274-8288-b0995bd76b21",
+  "verification_result_id": "2eeec085-486b-4065-ab7d-e97d57f7afd8",
+  "strictness_result_id": "5fd9b8e5-2676-46d7-917e-55c280f2fb8d",
+  "note": "The fork with one brute fact separates the converse for the family allowing any single exception."
+}

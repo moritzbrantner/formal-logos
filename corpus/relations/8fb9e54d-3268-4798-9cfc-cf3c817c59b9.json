@@ -1,0 +1,10 @@
+{
+  "id": "8fb9e54d-3268-4798-9cfc-cf3c817c59b9",
+  "label": "Test assent to a root with exceptions to ancestry",
+  "subject_kind": "argument",
+  "subject_id": "b9407324-12b5-4fc5-8a42-abeba58ada82",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "note": "Follow the same evidence to the root question."
+}
