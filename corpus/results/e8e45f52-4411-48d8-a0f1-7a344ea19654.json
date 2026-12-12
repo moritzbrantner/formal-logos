@@ -1,0 +1,11 @@
+{
+  "id": "e8e45f52-4411-48d8-a0f1-7a344ea19654",
+  "label": "Composition from the origin of inputs to a supplied exercise",
+  "argument_id": "b009c465-92bb-4bfb-9a1a-df6fd8bcbfea",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseComposition.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseComposition.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseComposition.compose",
+  "comparator_config": "results/e8e45f52-4411-48d8-a0f1-7a344ea19654/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional on the interpretation and supply of exercises, receipt, the restriction on entries and the export of `Credit`. See docs/notes/exercise-composition.md."
+}

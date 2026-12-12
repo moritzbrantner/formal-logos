@@ -1,0 +1,10 @@
+{
+  "id": "1e889025-e0d0-4ebc-9c3d-9aef371a0509",
+  "label": "Transmission of a mark in every solution on supplied contributor steps",
+  "term": "mark from a selected input",
+  "definition": "Every solution of the following equation marks the target. An item is marked exactly if it is the selected input or an admitted record for it has a marked contributor and all contributors to that record have inductive supply.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ExerciseAlternatives.Marked",
+  "definition_ids": ["c9d479bb-308a-5a2b-9755-ddc0170d4e35", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "1dff2d68-1348-5e7e-8ee7-248af63c8c53"],
+  "note": "Analyst definition. The input marks itself. No occurrence follows from the mark alone. See docs/notes/exercise-alternatives.md."
+}

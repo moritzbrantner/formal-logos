@@ -1,0 +1,11 @@
+{
+  "id": "efbcd241-e2a7-4073-81cb-67a68e024dea",
+  "label": "Compare power supplied through esse with an independent power and joint production",
+  "argument_id": "1a00e7e4-aaaf-4443-bc82-eb617098c055",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseComposition.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseComposition.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseComposition.tests",
+  "comparator_config": "results/efbcd241-e2a7-4073-81cb-67a68e024dea/comparator.json",
+  "status": "solution-present",
+  "description": "The result at esse is stipulated. No production of a quality establishes this interpretation. See docs/notes/exercise-composition.md."
+}

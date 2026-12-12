@@ -1,0 +1,28 @@
+{
+  "id": "1a00e7e4-aaaf-4443-bc82-eb617098c055",
+  "label": "Compare power supplied through esse with an independent power and joint production",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "a0d65f72-2ce2-45dc-94a0-944230d2f665",
+  "inference_ids": [
+    "b7a6c154-9837-4543-a987-987b0aa387e2"
+  ],
+  "meaning": "The giver supplies the agent at esse. The stroke has a lender at `m.actual` and inductive supply in each row. Neither the test for a retained power nor the test for a power present only under a lender enters. The productive origin of the power, its respect and a separate contribution to the result distinguish the rows.",
+  "definition_ids": [
+    "7b20df90-a3d9-41c7-be8b-1d2beb5b995a",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "99ce5669-b1db-4613-9d17-2b57251129e4",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "df1369a5-8710-57be-97ca-08ccb49f3314",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "a0a9e610-979f-476d-834e-7616343d4863",
+    "d9aa3415-506e-40ef-bb8b-5e6d1c6ad892"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "e16b26b1-32ed-500a-a5d6-ff88540d8da2"
+  ],
+  "sense_mixing_control": true
+}
