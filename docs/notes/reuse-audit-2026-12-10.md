@@ -1012,3 +1012,19 @@ Thus the naming implication holds vacuously even for the empty
 predicate. It has no bearer, so sufficiency fails. No conclusion
 about the physical structure of matter or God's existence across
 the pair follows.
+
+### Check the recommendation from both ends
+
+At local revision `c7378e889`, the default summary of `cb140912`
+showed two judgments and directed readers to JSON for another.
+The omitted judgment was this very exercise, `95e1cce1`. The
+coverage summary led with it. Both `truth brief` and the JSON
+summary of the parent included it. Local revision `7642e953a` added a
+cross-reference to the existing next test in `2532c551`. On replay
+the first recommendation at the parent now names the exercise too.
+The order of judgments and their verdicts did not change.
+
+```sh
+truth synthesis cb140912-a6dc-4e7a-a21c-be1d5a6e5804
+truth synthesis bbed5ca9-c9d5-4e30-994a-309003d9e82d
+```
