@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Logic.FoundationPreference.Challenge",
+  "solution_module": "TruthCore.Results.Logic.FoundationPreference.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Logic.FoundationPreference.reasonWitness"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

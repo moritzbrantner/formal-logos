@@ -1,0 +1,13 @@
+{
+  "id": "b60ff5ec-4fbd-4566-a83a-29191e53eddb",
+  "label": "Extract a thin belief witness from the original application (inference)",
+  "input_statement_ids": [
+    "0456f4d8-0aab-4dff-9dd3-50590f450785",
+    "bb616a4c-d338-4f13-9062-0c55f708e9c9"
+  ],
+  "output_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+  "rule": "Use the comparison under the contingent-only rule to exhibit the subject and content.",
+  "meaning": "Transcription. With the three options available under the specified survey, the ordinary comparison gives a thin attribution for the content of `np`. The same comparison supplies one for `ni`. The witness adds no independent support for the criterion or the example.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -12,7 +12,9 @@
     "d8516a89-c0e5-406d-851f-99e2eac385f4",
     "ac426bfc-8e6d-47cd-a5ba-6524c4aca38a",
     "eaee221f-3b1c-57c6-8817-789c12e71867",
-    "1b74e22c-3e2e-5328-b587-6dc2517f5e3f"
+    "1b74e22c-3e2e-5328-b587-6dc2517f5e3f",
+    "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+    "bb616a4c-d338-4f13-9062-0c55f708e9c9"
   ],
   "date": "2026-12-12",
   "kind": "derivation",
@@ -26,7 +28,9 @@
     "aa41ed35-6202-4806-b6d7-98a3dc116f0b",
     "c3c4b45b-8367-4ab9-8f9f-9cb80d059b3c",
     "cd3e56a1-9443-43c8-a528-e0d7969a9374",
-    "cea9f80e-fdb8-42ba-8e66-be77a3cfe936"
+    "cea9f80e-fdb8-42ba-8e66-be77a3cfe936",
+    "500c664b-11a9-45f0-875f-75ec770bcdd6",
+    "b3b0e56a-8e1b-4129-a55f-b69dc99ff473"
   ],
   "workers": [
     {

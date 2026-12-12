@@ -87,7 +87,7 @@ premises = []
 conclusion = "Existence coverage with and without persistence of the same initial bearer"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Retain the detector evidence and token assignment and vary presence at the third world."
-meaning = "This control distinguishes admission of a fact as an explanation, evidence for the bearer and a token for the detector. It keeps the terminal condition distinct from contingency without explanation. The common token assignment leaves the initial bearer uncovered precisely where it is contingent. Application outside this interpretation remains open."
+meaning = "This control distinguishes admission of a fact as an explanation, evidence for the bearer and a token for the detector. It keeps the terminal condition distinct from contingency without explanation. Neither interpretation supplies a token for the initial bearer. Only in the contingent interpretation does this violate local token coverage. Application outside this interpretation remains open."
 sense_mixing_control = true
 
 [[argument]]
@@ -118,23 +118,31 @@ rule = "Check strict increase of lexicographic rankings and the independent attr
 meaning = "The two orders give opposite answers to a gain in settled questions with a loss of support. Both retain the entire profile for ties. The second application varies the support input, admitted orders and attribution table together. The representations demonstrate consistency and sensitivity, with no endorsement of either order."
 sense_mixing_control = true
 
-[[relation]]
-id = "Test how a comparison can supply a reason for a particular subject and content"
-subject_kind = "result"
-subject_id = "Derive the comparative bridge for belief from ordinary attribution and presentation"
-predicate = "tests"
-object_kind = "statement"
-object_id = "f56b2ee7-c69e-5e3b-85b0-e671d907ba58"
-note = "Test how a comparison can supply a reason for a particular subject and content."
+[[statement]]
+id = "The investigator assesses the original three stopping proposals"
+lean = "OriginalApplication"
+definitions = ["6f51a154-a15e-44a1-88aa-ea19890fe219", "191a97d5-7d18-4a8c-b624-6cd386d3ecf9", "d13c0241-320a-5d56-8927-341e46063e05", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "f0fb4822-e1a2-4ecb-9c85-29f4486f4492", "0d1a9e8f-9c28-4228-ac42-727c9e9251c3", "92bfafb7-b7c7-4998-8ec7-5eb397725b03", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "4669119e-8bb3-5586-8ecb-6b3eba599efe", "0c3c8234-269b-55f6-8c96-34522dda62bf", "fad6a806-713b-5318-8309-488af704d614", "0671e02a-85d8-4a82-b733-898e4addd3c7"]
+paraphrase = "Open input for the original example. The proposals `np`, `ni` and `b` are all available to the investigator. The account contents, comparisons and ranking maps meet Survey under the contingent-only rule."
 
-[[relation]]
-id = "Test the scope of the initial demand by analogy in the original arena with no bearers"
-subject_kind = "result"
-subject_id = "Apply the licensed comparison to the original three options"
-predicate = "tests"
-object_kind = "statement"
-object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
-note = "Test the scope of the initial demand by analogy in the original arena with no bearers."
+[[argument]]
+id = "Extract a thin belief witness from the verdict on the initial bearer"
+theorem = "reasonWitness"
+premises = ["A comparative reason to believe in a necessary foundation"]
+conclusion = "f56b2ee7-c69e-5e3b-85b0-e671d907ba58"
+axioms = []
+transcription = "assembly"
+rule = "Exhibit the same investigator and the content of the persistence account."
+meaning = "Transcription. The verdict includes a thin attribution to this subject. Its existential consequence adds no independent support and keeps the supplied interpretation."
+
+[[argument]]
+id = "Extract a thin belief witness from the original application"
+theorem = "originalWitness"
+premises = ["The ordinary belief comparison on the original three proposals", "The investigator assesses the original three stopping proposals"]
+conclusion = "f56b2ee7-c69e-5e3b-85b0-e671d907ba58"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+transcription = "instantiation"
+rule = "Use the comparison under the contingent-only rule to exhibit the subject and content."
+meaning = "Transcription. With the three options available under the specified survey, the ordinary comparison gives a thin attribution for the content of `np`. The same comparison supplies one for `ni`. The witness adds no independent support for the criterion or the example."
 
 [[relation]]
 id = "Test the dependence of the original ranking on a restriction to contingents"
@@ -162,15 +170,6 @@ predicate = "tests"
 object_kind = "statement"
 object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
 note = "Isolate the profile difference between the two tested token coverage cases."
-
-[[relation]]
-id = "Test an epistemic reason to prefer the interpretation satisfying local token coverage"
-subject_kind = "result"
-subject_id = "Derive the comparative belief reason for the initial bearer"
-predicate = "tests"
-object_kind = "statement"
-object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
-note = "Test an epistemic reason to prefer the interpretation satisfying local token coverage."
 
 [[relation]]
 id = "Test whether support for the interpretation satisfying token coverage survives unequal evidence"

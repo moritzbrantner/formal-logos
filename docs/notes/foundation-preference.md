@@ -46,7 +46,12 @@ role premise gives an attributed consideration. `reasonAtBelief` gives
 the thin reason at this content. The reverse comparison supplies no
 consideration by this test. Reasons from other comparisons remain possible.
 There is no inference from the mere existence of epistemic reasons (F6)
-to any particular instance.
+to any particular instance. In the other direction,
+[the verdict](../../corpus/results/500c664b-11a9-45f0-875f-75ec770bcdd6.json)
+and [the original comparison with its own open application](../../corpus/results/b3b0e56a-8e1b-4129-a55f-b69dc99ff473.json)
+each supply an F6 witness. Both steps are transcriptions. They extract
+the same investigator and one belief content already covered by the
+respective conclusion. They supply no independent warrant for F6.
 
 The rationale is that a proposed explanation should withstand the very
 questions it prompts. Gaining an answer without losing coverage or adding
@@ -88,7 +93,7 @@ to the detector in its own interpretation in the `Foundation` sense.
 | Local token coverage for contingent beings | Holds | Fails at initial bearer |
 
 The third stopping comparison follows from the absence of an explanation
-for the initial bearer on either side. The token for the detector is the
+for the initial bearer on either side. Neither account gives the initial bearer a token. The token for the detector is the
 same in both. The projection preserves contingency and transfers explained
 existence facts to tokens. `localExistenceOfContingentFacts` gives the
 positive case of [608a262d](../../corpus/statements/608a262d-08fe-4dfd-9413-67e2ecf35b84.json).

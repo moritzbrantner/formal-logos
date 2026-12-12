@@ -1,0 +1,12 @@
+{
+  "id": "500c664b-11a9-45f0-875f-75ec770bcdd6",
+  "label": "Extract a thin belief witness from the verdict on the initial bearer",
+  "argument_id": "0c2963ce-2683-442e-afb4-916129fe67b4",
+  "challenge_module": "TruthCore.Results.Logic.FoundationPreference.Challenge",
+  "solution_module": "TruthCore.Results.Logic.FoundationPreference.Solution",
+  "theorem": "TruthCore.Results.Logic.FoundationPreference.reasonWitness",
+  "comparator_config": "results/500c664b-11a9-45f0-875f-75ec770bcdd6/comparator.json",
+  "status": "solution-present",
+  "description": "Transcription. The verdict includes a thin attribution to this subject. Its existential consequence adds no independent support and keeps the supplied interpretation.",
+  "transcription": "assembly"
+}

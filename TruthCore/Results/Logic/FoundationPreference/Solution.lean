@@ -274,4 +274,23 @@ theorem sensitivity : Sensitivity := by
     exact ⟨role, link, tableSurvey false actual false (fun _ : Unit => true) (fun _ => lower),
       ⟨rfl, Bool.noConfusion⟩, Bool.noConfusion⟩
 
+open TruthCore.Logic.EpistemicReasons
+
+/-- Transcription to the thin existential. The witness comes from the
+verdict and carries no claim of independent warrant. -/
+theorem reasonWitness (f : Frame) (a : f.Agent) (content : Bool ↪ f.Content)
+    (against : Bool ↪ f.Consideration) (h : Verdict f a content against) :
+    ThereAreEpistemicReasons f.Reason := by
+  exact ⟨a, content true, h.2.1⟩
+
+/-- The original comparison also has a witness when its own input is supplied. -/
+theorem originalWitness {I R : Type} [Preorder R] (f : Frame) (a : f.Agent)
+    (content : Set Item ↪ f.Content) (against : Set Item ↪ f.Consideration)
+    (available : Set (Set Item)) (rank : I → Profile Item → R) (h : Original f)
+    (hs : OriginalApplication f a content against available rank) :
+    ThereAreEpistemicReasons f.Reason := by
+  obtain ⟨hp, hi, hb, survey⟩ := hs
+  have result := (h I R a content against rank available hp hi hb).1 survey
+  exact ⟨a, content {np}, result.2.2.1⟩
+
 end TruthCore.Results.Logic.FoundationPreference
