@@ -135,6 +135,10 @@ li+li{margin-top:6px}
 @media(max-width:1050px){.layout,.compare{grid-template-columns:1fr}.back{display:block;margin:15px auto 0}.map{scroll-margin-top:12px}.compare .action{margin-top:5px}.intro{gap:14px}.three b{font-size:18px}.inspector{padding:24px}.inspector .panelText{font-size:17px}.intro p{font-size:15px}.brand small{display:none}.node{min-height:48px}}
 @media(max-width:650px){main,header>div{padding-inline:12px}header>div{gap:6px;min-height:58px}.brand{gap:6px;font-size:15px}.brand svg{width:22px}nav button{padding:7px;font-size:13px}.intro{padding:19px 2px}.intro .action{padding:7px 10px}.map{padding:14px 10px}.inspector{padding:17px}.map>.row{margin-bottom:14px}.hint{font-size:12px}.three,.two{gap:7px}.three .node,.mid .node,.ends .node{padding:10px 5px;text-align:center;align-items:center;gap:8px}.three .row{flex-direction:column}.three b,.node b,.joint b,.full b{font-size:14px;letter-spacing:0}.node .sub{font-size:12px}.three .sub{display:none}.status,.kind{font-size:10px;letter-spacing:.45px}.joint,.full{padding:10px 8px;gap:7px;flex-wrap:wrap}.and{font-size:11px}.ends .node b{font-size:19px}.legend{gap:8px 15px}.tabs button{min-height:44px}.compare article{padding:17px}#details{padding:14px}.dialogTop{padding:10px 14px}.dialogTop h2{font-size:20px}pre{padding:10px;font-size:12px}.kicker{font-size:10.5px}.three .node{overflow-wrap:anywhere}.map .hint{max-width:55%;text-align:right}}
 @media(max-width:390px){.brand svg{display:none}.map{padding-inline:7px}.three b{font-size:13px}.three .node{padding-inline:2px}.status{letter-spacing:0}.three .node[aria-pressed=true]{box-shadow:0 0 0 1px var(--yes)}}
+.risk{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;margin:6px 0 12px}
+.risk span{height:20px;background:var(--mint);border-radius:3px;text-align:center;line-height:20px;font-size:12px}
+.risk .fault{background:#ffdfd6;color:#702410;font-weight:bold}
+.experiment{margin:14px auto 0;display:block}
 </style>
 </head>
 <body>
@@ -170,11 +174,12 @@ li+li{margin-top:6px}
 </div>
 <p id="effect" role="status"></p>
 <div class="legend"><span><i class="key"></i>Logical dependency</span><span><i class="key dashed"></i>Additional warrant test</span></div>
+<button class="link experiment" data-go="risk">If each input wins separately, should I believe the conclusion? →</button>
 </div>
 <aside id="inspector" class="inspector" aria-label="Selected step"></aside>
 </section>
 <section id="comparison" class="compare" aria-label="Three premise tests" hidden></section>
-<footer><span>God-existence stage · The later identification with Catholicism lies outside this route.</span><span>Lean 4 · Snapshot <code>8d9f2a503</code></span></footer>
+<footer><span>God-existence stage · The later identification with Catholicism lies outside this route.</span><span>Lean 4 · Snapshot <code>accf70d79</code></span></footer>
 </main>
 <dialog id="dialog" aria-labelledby="modalTitle">
 <div class="row dialogTop"><h2 id="modalTitle"></h2><button aria-label="Close" onclick="this.closest('dialog').close()">×</button></div>
@@ -239,6 +244,46 @@ li+li{margin-top:6px}
   ]
  ],
  "lean": {
+  "criterion": [
+   "TruthCore/Results/Logic/JointAssent/Solution.lean",
+   20,
+   "theorem criterion : Criterion := by\n  intro Ω W B V T R _ _ _ m w G part name μ prob A J C pair loss missed\n  have cover : A 3 ∪ A 10 = univ := by\n    apply eq_univ_of_forall\n    intro s\n    by_cases h : s ∈ A 3\n    · exact Or.inl h\n    right\n    intro x _ all _ _ unique\n    apply False.elim\n    apply h\n    intro y hy\n    exact (unique y hy).symm ▸ all\n  have reach : J ⊆ C := by\n    intro s hs\n    have a := mem_iInter.mp hs\n    exact TruthCore.Results.Causality.DirectRootSupply.godExists (m s) (w s) (G s)\n      (part s) (name s) (a 0) (a 1) (a 2) (a 3) (a 4) (a 5) (a 6) (a 7) (a 8) (a 9) (a 10)\n  have both : 1 - μ.real (A 3 ∩ A 10) = pair := by\n    have add := measureReal_union_add_inter (μ := μ) (s := A 3) (Set.toFinite (A 10)).measurableSet\n    rw [cover, probReal_univ] at add\n    unfold pair\n    linarith only [add]\n  have sub : J ⊆ A 3 ∩ A 10 := subset_inter (iInter_subset A 3) (iInter_subset A 10)\n  have joint : 1 - μ.real J = loss := by\n    unfold loss\n    rw [measureReal_sdiff sub (Set.toFinite J).measurableSet, ← both]\n    ring\n  have result : 1 - μ.real C = missed := by\n    unfold missed\n    rw [measureReal_sdiff reach (Set.toFinite J).measurableSet, ← joint]\n    ring\n  refine ⟨cover, reach, both, joint, result, ?_⟩\n  intro k f a r aims code here hk cap std ord goal\n  have need (E : Set Ω) (h : ForBelief f a r code E) : 1 - μ.real E \u003c k := by\n    have e := ((std.2 E).2.2.2.mp h.1.2.2.2).2\n    simpa [error] using e\n  have enough (h : loss \u003c k) : Verdict μ k f a r code here A C := by\n    apply InvestigatorAssent.assent m w G part name μ k J f a r aims code here _ std ord goal\n    refine ⟨prob, hk, cap, ?_⟩\n    have zero (i) : 1 - μ.real (A i ∪ Jᶜ) = 0 := by\n      have full : A i ∪ Jᶜ = univ := by\n        apply eq_univ_of_forall\n        intro s\n        exact or_iff_not_imp_right.mpr fun hn => iInter_subset A i (not_not.mp hn)\n      rw [full, probReal_univ, sub_self]\n    change 1 - μ.real J + ∑ i, (1 - μ.real (A i ∪ Jᶜ)) \u003c k\n    simpa only [zero, Finset.sum_const_zero, add_zero, joint] using h\n  have negative : 1 - μ.real Cᶜ = 1 - missed := by\n    rw [measureReal_compl (Set.toFinite C).measurableSet, probReal_univ, result]\n  refine ⟨⟨fun h => joint ▸ need J h.2.1, enough⟩,\n    ⟨fun h => joint ▸ need J h, fun h => (enough h).2.1⟩,\n    ⟨fun h => result ▸ need C h, fun h =>\n      InvestigatorAssent.reason std ord goal C (InvestigatorAssent.wins cap (result.symm ▸ h))⟩,\n    ⟨fun h => negative ▸ need Cᶜ h, fun h =>\n      InvestigatorAssent.reason std ord goal Cᶜ (InvestigatorAssent.wins cap (negative.symm ▸ h))⟩, ?_⟩\n  rw [← result]\n  simp [error]"
+  ],
+  "trials": [
+   "TruthCore/Results/Logic/JointAssent/Solution.lean",
+   175,
+   "theorem trials : Trials := by\n  unfold Trials\n  intro A C J k f\n  obtain ⟨gen, naming, rest, same, first, second⟩ := table\n  change A 3 = _ at gen\n  change A 10 = _ at naming\n  change ∀ i, i ≠ 3 → i ≠ 10 → A i = univ at rest\n  change C = _ at first\n  have pair : A 3 ∩ A 10 = C := by\n    rw [gen, naming, first]\n    ext s\n    rcases s with _ | (_ | _) \u003c;> decide\n  have joint : J = C := by\n    rw [← pair]\n    apply Subset.antisymm (subset_inter (iInter_subset A 3) (iInter_subset A 10))\n    intro s h\n    apply mem_iInter.mpr\n    intro i\n    by_cases hi : i = 3\n    · exact hi.symm ▸ h.1\n    by_cases hn : i = 10\n    · exact hn.symm ▸ h.2\n    exact (rest i hi hn).symm ▸ mem_univ s\n  have hk : 0 \u003c k := by norm_num [k]\n  have cap : k ≤ 1/2 := by norm_num [k]\n  obtain ⟨prob, pos, a, b, std, ord, goal⟩ := data k hk cap\n  let := prob\n  have a10 : sample.real (A 10) = 19/20 := by rw [naming, a]\n  have c : sample.real C = 9/10 := by rw [first, b]\n  obtain ⟨_, _, two, risk, miss, rule⟩ := criterion Row _ _ _ _ _ (fun _ => fork)\n    (fun _ => none) grades (fun _ => part) (names false) sample\n  change 1 - sample.real (A 3 ∩ A 10) = 1 - sample.real (A 3) + (1 - sample.real (A 10)) at two\n  rw [pair, c, a10] at two\n  have a3 : sample.real (A 3) = 19/20 := by linarith only [two]\n  have every (i : Fin 11) : ForBelief f () () id (A i) ∧ Wins (sample.real (A i)) k := by\n    suffices h : Wins (sample.real (A i)) k from ⟨InvestigatorAssent.reason std ord goal _ h, h⟩\n    apply InvestigatorAssent.wins cap\n    by_cases hi : i = 3\n    · norm_num [hi, a3, k]\n    by_cases hn : i = 10\n    · norm_num [hn, a10, k]\n    have full : A i = univ := rest i hi hn\n    rw [full, probReal_univ, sub_self]\n    exact hk\n  have sum : 1 - sample.real J = 1/10 := by rw [joint, c]; norm_num\n  have total : 1 - sample.real C = 1/10 := by rw [c]; norm_num\n  have allK := risk.symm.trans sum\n  have endK := miss.symm.trans total\n  obtain ⟨v, _, y, n, s⟩ := rule k f () () accuracyAim id (some false) hk cap std ord goal\n  have low : ¬ ForBelief f () () id C := y.not.mpr (by rw [endK]; norm_num [k])\n  have noJoint : ¬ ForBelief f () () id J := by rw [joint]; exact low\n  have restore : question true = A 10 := second.trans naming.symm\n  refine ⟨prob, pos, gen, naming, rest, joint, first, a3, a10, c, std, ord, goal, every,\n    s.mpr (by rw [endK]; norm_num [k]), noJoint, low, n.not.mpr (by rw [endK]; norm_num [k]),\n    v.not.mpr (by rw [allK]; norm_num [k]), ?_, ?_,\n    ⟨same, restore, by rw [restore]; exact (every 10).1, ?_⟩,\n    ?_, by rw [first]; decide, ?_⟩\n  · intro i\n    have result := InvestigatorAssent.stableAnswer sample pos (some false) (fun s => s ∈ A i)\n    rw [TruthCore.Results.Explanation.InquiryPresence.inquiry.1 Row univ _ Set.univ_nonempty] at result\n    simp only [ofPred_mem_eq] at result\n    rw [← result]\n    constructor\n    · intro h\n      constructor\n      · rintro rfl\n        have m := h (some false) (mem_univ _)\n        rw [gen] at m\n        exact m rfl\n      · rintro rfl\n        have m := h none (mem_univ _)\n        rw [naming] at m\n        exact m rfl\n    · rintro ⟨h, g⟩ s hs\n      exact (rest i h g).symm ▸ hs\n  · intro E he\n    apply TruthCore.Results.Explanation.InquiryPresence.inquiry.2.1\n    · refine ⟨some true, mem_univ _, ?_⟩\n      rw [gen, naming, first] at he\n      rcases he with rfl | rfl | rfl \u003c;> decide\n    · rw [gen, naming, first] at he\n      rcases he with rfl | rfl | rfl\n      · exact ⟨some false, mem_univ _, by decide⟩\n      · exact ⟨none, mem_univ _, by decide⟩\n      · exact ⟨none, mem_univ _, by decide⟩\n  · rw [same]\n    exact fun h => noJoint h.2.1\n  · obtain ⟨_, _, _, _, newStd, newOrd, newGoal⟩ := data (1/8) (by norm_num) (by norm_num)\n    exact (rule (1/8) (subject sample (1/8)) () () accuracyAim id (some false) (by norm_num) (by norm_num)\n      newStd newOrd newGoal).1.mpr (by rw [allK]; norm_num)\n  · intro ν p ratio\n    have add := (criterion Row _ _ _ _ _ (fun _ => fork)\n      (fun _ => none) grades (fun _ => part) (names false) ν).2.2.1\n    change 1 - ν.real (A 3 ∩ A 10) = 1 - ν.real (A 3) + (1 - ν.real (A 10)) at add\n    rw [pair] at add\n    have ratio' : ν.real C = 18 * (1 - ν.real (A 10)) := by\n      rw [first, naming, measureReal_compl (measurableSet_singleton _), probReal_univ]\n      simpa using ratio\n    refine ⟨by linarith only [add, ratio'], ?_, ?_⟩\n    · norm_num [k, Wins, error]\n      constructor\n      · rintro ⟨_, h⟩\n        linarith only [h, ratio', add]\n      · intro h\n        constructor \u003c;> linarith only [h, ratio', add]\n    · intro t price win\n      have upper := measureReal_mono (μ := ν) (subset_univ (A 3))\n      rw [probReal_univ] at upper\n      have small := win.2\n      norm_num [error] at small\n      linarith only [small, price, upper, add, ratio']"
+  ],
+  "Trials": [
+   "TruthCore/Logic/JointAssent.lean",
+   72,
+   "def Trials : Prop :=\n  let A := events false\n  let C := question false\n  let J := ⋂ i, A i\n  let k : ℝ := 3/40\n  let f := subject sample k\n  IsProbabilityMeasure sample ∧ (∀ s, 0 \u003c sample.real {s}) ∧\n  A 3 = {some false}ᶜ ∧ A 10 = {none}ᶜ ∧\n  (∀ i, i ≠ 3 → i ≠ 10 → A i = univ) ∧ J = C ∧ C = {some true} ∧\n  sample.real (A 3) = 19/20 ∧ sample.real (A 10) = 19/20 ∧ sample.real C = 9/10 ∧\n  Standard sample k f () () accuracyAim id (some false) ∧\n  OrdinaryDefinition f ∧ GoalRelativeForce f accuracyAim ∧\n  (∀ i, ForBelief f () () id (A i) ∧ Wins (sample.real (A i)) k) ∧\n  (k \u003c error (sample.real C) 1 ∧ k \u003c error (sample.real C) 0) ∧\n  ¬ ForBelief f () () id J ∧ ¬ ForBelief f () () id C ∧ ¬ ForBelief f () () id Cᶜ ∧\n  ¬ Verdict sample k f () () id (some false) A C ∧\n  (∀ i, (∀ t : ℝ, 0 \u003c t → t ≤ 1/2 → Wins (sample.real (A i)) t) ↔ i ≠ 3 ∧ i ≠ 10) ∧\n  (∀ E ∈ ({A 3, A 10, C} : Set (Set Row)), ∀ b, Permitted univ (fun s => s ∈ E) b) ∧\n  (events true = A ∧ question true = A 10 ∧ ForBelief f () () id (question true) ∧\n    ¬ Verdict sample k f () () id (some false) (events true) (question true)) ∧\n  Verdict sample (1/8) (subject sample (1/8)) () () id (some false) A C ∧\n  some false ∉ C ∧\n  ∀ (ν : Measure Row) [IsProbabilityMeasure ν],\n    ν.real {some true} = 18 * ν.real {none} →\n    ν.real (A 10) = 1 - ν.real (A 3) / 19 ∧\n    (Wins (ν.real C) k ↔ 703/720 \u003c ν.real (A 3)) ∧\n    ∀ t : ℝ, t ≤ 1/19 → ¬ Wins (ν.real C) t"
+  ],
+  "Criterion": [
+   "TruthCore/Logic/JointAssent.lean",
+   24,
+   "def Criterion : Prop :=\n  ∀ (Ω W B V T R : Type) [Fintype Ω] [MeasurableSpace Ω] [MeasurableSingletonClass Ω]\n    (m : Ω → Profile W B) (w : Ω → W) (G : Ω → GradesFrame V B T R)\n    (part : Ω → B → B → Prop) (name : Ω → B → Prop)\n    (μ : Measure Ω) [IsProbabilityMeasure μ],\n    let A := inputs m w G part name\n    let J := ⋂ i, A i\n    let C := {s | GodExists (name s)}\n    let pair := (1 - μ.real (A 3)) + (1 - μ.real (A 10))\n    let loss := pair + μ.real ((A 3 ∩ A 10) \\ J)\n    let missed := loss - μ.real (C \\ J)\n    A 3 ∪ A 10 = univ ∧ J ⊆ C ∧\n    1 - μ.real (A 3 ∩ A 10) = pair ∧ 1 - μ.real J = loss ∧ 1 - μ.real C = missed ∧\n    ∀ (k : ℝ) (f : Frame) (a : f.Agent) (r : f.Consideration)\n      (aims : f.Preference → Prop) (code : Set Ω → f.Content) (here : Ω),\n      0 \u003c k → k ≤ 1/2 → Standard μ k f a r aims code here →\n      OrdinaryDefinition f → GoalRelativeForce f aims →\n      (Verdict μ k f a r code here A C ↔ loss \u003c k) ∧\n      (ForBelief f a r code J ↔ loss \u003c k) ∧\n      (ForBelief f a r code C ↔ missed \u003c k) ∧\n      (ForBelief f a r code Cᶜ ↔ 1 - missed \u003c k) ∧\n      ((k \u003c error (μ.real C) 1 ∧ k \u003c error (μ.real C) 0) ↔\n        k \u003c missed ∧ k \u003c 1 - missed)"
+  ],
+  "sample": [
+   "TruthCore/Logic/JointAssent.lean",
+   70,
+   "noncomputable def sample : Measure Row := weights (19/20) (18/19)"
+  ],
+  "names": [
+   "TruthCore/Logic/JointAssent.lean",
+   59,
+   "def names (restore : Bool) : Row → Role → Prop\n  | none => emptyName\n  | some b => if b || restore then named else emptyName"
+  ],
+  "events": [
+   "TruthCore/Logic/JointAssent.lean",
+   63,
+   "def events (restore : Bool) :=\n  inputs (fun _ => fork) (fun _ => none) grades (fun _ => part) (names restore)"
+  ],
+  "question": [
+   "TruthCore/Logic/JointAssent.lean",
+   66,
+   "def question (restore : Bool) : Set Row := {s | GodExists (names restore s)}"
+  ],
   "stages": [
    "TruthCore/Results/Logic/InvestigatorAssent/Applications.lean",
    118,
@@ -572,7 +617,20 @@ const steps={
  call:['A reason can be outweighed','This consideration favors belief under the stated assumptions. It does not settle all other reasons or guarantee truth.'],
  proofs:'assent Standard Budget ForBelief Verdict reason stages TrialAnswers trialAnswers ThreeWay threeWay AcrossProfiles acrossProfiles'}
 }
-const mode={A:0,B:0,C:0,belief:0}
+steps.risk={title:'When each premise wins separately',kind:'Joint verdict',id:'738792eb',proofs:'Trials trials Criterion criterion sample names events question Standard Verdict'}
+const mode={A:0,B:0,C:0,belief:0,risk:0}
+function combinedRisk(){
+ const costly=mode.risk===1, restored=mode.risk===2
+ const bar=(label,failures)=>`<div class="row"><strong>${label}</strong><span>${20-failures.length}/20</span></div><div class="risk" aria-hidden="true">${Array.from({length:20},(_,i)=>failures.includes(i)?'<span class="fault">×</span>':'<span></span>').join('')}</div>`
+ return `<div class="panelText">
+ <p>This separate example assumes the other nine inputs always hold. Each square represents 5% of an illustrative probability assignment. Crosses mark failures.</p>
+ <div class="divider">${bar('3 · Causal reach',[18])}${bar('10 · Naming rule',[19])}${bar('All eleven together',[18,19])}${bar('God exists',restored?[19]:[18,19])}</div>
+ <p>In the first failure, only immediate causes count. In the second, the source causes through intermediaries but the name “God” applies to no one. For input 10 to fail, one source must fit the full description yet lack the name. That description already entails input 3 because the unique maximum causes the being of all others.</p>
+ ${options('risk',['Baseline','Higher cost','Extend name'])}
+ <p>${restored?'Apply the name to the source even in the immediate case. Every input keeps its truth value. This tests the freedom of the naming predicate.':'Compare expected losses. An error costs 1. A correct answer costs 0.'} Suspension costs ${costly?'0.125':'0.075'}.</p>
+ ${table(['Claim','Affirm','Deny','Best'],[['3, 10 each','0.05','0.95','Affirm'],['All eleven','0.10','0.90',costly?'Affirm':'Suspend'],['God exists',restored?'0.05':'0.10',restored?'0.95':'0.90',costly||restored?'Affirm':'Suspend']],-1)}
+ </div>`+call(...(costly?['Affirm both','The combined risk is lower than the new cost of suspension. The evidence stayed fixed.']:restored?['Affirm the conclusion alone','It now holds even in one case where the argument loses a premise. The whole bundle still favors suspension.']:['Suspend on the conclusion','Each disputed premise wins at 5% risk. Their errors occur in different cases, so the joint risk is 10%. In this example the conclusion fails in those same cases.','wait']))+listButton
+}
 let active='A'
 const pair=k=>`<div class="pair"><b>${k}</b><span>${cases[k].yes}</span><b>¬${k}</b><span>${cases[k].no}</span></div>`
 const options=(k,labels)=>`<div class="tabs" role="group" aria-label="Comparison conditions">${labels.map((v,i)=>`<button data-index="${i}" aria-pressed="${mode[k]===i}">${v}</button>`).join('')}</div>`
@@ -632,15 +690,19 @@ function render(){
   html+=pair(k)+options(k,t.options)+'<div class="panelText">'+scenario(k)+'</div>'+call(...verdicts[k][mode[k]])
   if(k==='C')html+='<p class="sub divider">Illustrative inputs only. C allows cycles. An actual investigation needs justified prior odds and detection rates.</p>'
   html+=proofButton(k,'Inspect the Lean comparison')
+ }else if(k==='risk'){
+  html+=combinedRisk()+proofButton(k,'Inspect the joint Lean test')
  }else{
   html+='<div class="panelText">'+t.body+'</div>'+call(...t.call,'wait')
   if(['god','full','belief'].includes(k))html+=listButton
   if(k==='belief')html+=trial()
   html+=proofButton(k,'Inspect the Lean proof')
  }
- const next={A:'B',B:'C',C:'joint',joint:'necessary',necessary:'root',root:'full',full:'god',god:'belief',belief:'A'}[k]
+ const next={A:'B',B:'C',C:'joint',joint:'necessary',necessary:'root',root:'full',full:'god',god:'belief',belief:'risk',risk:'A'}[k]
  const labels={A:'Return to A',B:'Next premise · B',C:'Next premise · C',joint:'Use all three premises',necessary:'See the necessary individual',root:'See the extra root conditions',full:'Inspect the remaining inputs',god:'See the conclusion',belief:'Test the reason to believe'}
+ labels.risk='Test separate and joint assent'
  $('inspector').innerHTML=html+'<div class="divider">'+link(next,labels[next])+'</div><button class="link back" data-back>↑ Back to the map</button>'
+ document.querySelector('.experiment').setAttribute('aria-pressed',k==='risk')
  for(const el of document.querySelectorAll('.node')){
   el.setAttribute('aria-pressed',el.id===k)
   if(cases[el.id]){
@@ -696,7 +758,7 @@ function proofs(k){
   const [file,line,src]=data.lean[name]
   return `<details ${i===0?'open':''}><summary><code>${name}</code></summary><div class="sub">${file} · line ${line}</div><pre>${esc(src)}</pre></details>`
  }).join('')
- modal(all?'One proof across the stages':t.title,`<p>${all?'In <code>stages</code>, pop is A, coherence of the tagged facts is B, and H is the set of interpretations satisfying C. The final <code>Verdict</code> concerns reasons for belief. <code>godExists</code> proves the separate implication from the eleven inputs.':'Selected declarations for this step. Expand a name to read its source.'}</p><p class="sub divider">Lean 4 · 8d9f2a503 · Source excerpts use the imports and context of the files shown.</p>${html}`)
+ modal(all?'One proof across the stages':t.title,`<p>${all?'In <code>stages</code>, pop is A, coherence of the tagged facts is B, and H is the set of interpretations satisfying C. The final <code>Verdict</code> concerns reasons for belief. <code>godExists</code> proves the separate implication from the eleven inputs.':'Selected declarations for this step. Expand a name to read its source.'}</p><p class="sub divider">Lean 4 · accf70d79 · Source excerpts use the imports and context of the files shown.</p>${html}`)
 }
 function inputs(){
  const names=['A necessary actual root exists','Excluded middle','Simple priority gives actual concrete grounding','Each maximum causes the being of every other being','Each existent here is in act in being','A distinct cause of being provides a grounding path','Comparison in being implies a maximum','Actuality in any respect implies actuality in being','Universal causation extends to actual perfections','No component is first','The fully described source qualifies as God']
@@ -731,7 +793,7 @@ document.addEventListener('click',e=>{
   $('inspector').querySelectorAll('[data-index]')[mode[active]].focus({preventScroll:true})
  }else if('proof' in d)proofs(d.proof)
  else if('inputs' in d)inputs()
- else if('back' in d){$('map').scrollIntoView();$(active).focus({preventScroll:true})}
+ else if('back' in d){$('map').scrollIntoView();(active==='risk'?document.querySelector('.experiment'):$(active)).focus({preventScroll:true})}
 })
 $('dialog').addEventListener('click',e=>{if(e.target===$('dialog'))$('dialog').close()})
 compare()

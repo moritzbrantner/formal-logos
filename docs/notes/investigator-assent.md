@@ -13,7 +13,8 @@ Analyst formulation for #143, 2026-12-12. Attribution deferred.
 [Side-by-side comparison](../visuals/premise-comparison.png)
 
 Open the HTML file locally to change the evidence and inspect each proof.
-The map shows the mediated route at `8d9f2a503`. Its example probabilities
+The map shows the mediated route at `accf70d79`. The link below the graph
+opens the [joint decision](joint-assent.md). The example probabilities
 illustrate decision rules under stated assumptions.
 
 The
