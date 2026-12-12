@@ -37,8 +37,12 @@ optimal populations (#2145 X1), whether alternate derivations can
 conceal an actual contribution to the exercise supplying the same
 bearer's existence (#2316), and whether shared origins can identify
 a single root across incomparable populations (#143). Compare the
-last test with a composite whole whose proper parts all vary. Keep
-#2145 lanes 2–5 deferred.
+last test with a composite whole whose proper parts all vary. For
+the path example below, test whether the move to `bf674f5f` can
+use a chain of grounds in place of a direct ground. The direct
+[common ground proof](../TruthCore/Causality/DirectEsseRootRoute.lean)
+puts pressure on the example where neither intermediary persists.
+Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -683,3 +687,9 @@ substantive conditional derivations except `8f32831f`. That restriction
 of stability is a single application (`transcription_self`). It adds
 no warrant for upward persistence. The controls are diagnostics.
 No establishment follows.
+
+The local checkpoint on `research/foundation-comparison` at
+`fedf57593` passed preflight against `ca2ae0d42`. The integrated
+Lean build, affected bindings, Comparator and NanoDa passed for
+these results. The worked example `alternatingPaths` was checked
+in the Lean build. It has no separate result record.
