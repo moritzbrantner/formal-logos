@@ -1,0 +1,10 @@
+{
+  "id": "e8fee3d0-d331-4dd0-bfb7-21747fde828b",
+  "label": "The value foundation profile tests the bridge that no existence reason is about the being itself",
+  "subject_kind": "argument",
+  "subject_id": "2fca7f7c-2b25-4ea1-bf1b-e01f43016aed",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "6c6191dc-082d-4417-b675-b32d4fab4573",
+  "note": "Law 5 assumes REALIZATION_LAW_2 and existence through realization. In the specified model the token for a contingent individual is indexed by that individual, so the bridge fails wherever there is such an individual. Whether this token represents a reason from value remains open."
+}

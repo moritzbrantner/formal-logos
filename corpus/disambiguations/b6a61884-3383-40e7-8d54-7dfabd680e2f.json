@@ -1,0 +1,32 @@
+{
+  "id": "b6a61884-3383-40e7-8d54-7dfabd680e2f",
+  "label": "Realization law: categorical, permissive and threshold",
+  "term": "realization law",
+  "sense_definition_ids": [
+    "cf524323-3c08-4ff3-8c3b-a1bab658e14a",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "179769fa-452f-408d-a514-67d814ca736d"
+  ],
+  "resolution": "REALIZATION_LAW_1 (categorical) realizes exactly the strictly best candidates; REALIZATION_LAW_2 (permissive) requires that something be realized and that whatever is realized be maximal, with no candidate ranked above it; REALIZATION_LAW_3 (threshold) requires that something be realized and that whatever is realized meet a supplied standard. The three are distinct Lean declarations over one value account. REALIZATION_LAW_2 has the same Lean body as REALIZATION_LAW_3 when the standard is that the candidate is maximal. No implication between REALIZATION_LAW_1 and REALIZATION_LAW_2 is registered. The rival statement 8828e960-a161-497d-b5ae-3e6d8608687e uses REALIZATION_LAW_2; the certificate 262d3eda-9a05-42c5-b944-277bd11bf987 uses the first two senses. Its third law about exclusive realization applies independently of any threshold.",
+  "term_label": "REALIZATION_LAW",
+  "senses": [
+    {
+      "id": "78d598eb-bb53-431e-9c70-ca18686edba6",
+      "label": "REALIZATION_LAW_1",
+      "definition_id": "cf524323-3c08-4ff3-8c3b-a1bab658e14a",
+      "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.CategoricalLaw"
+    },
+    {
+      "id": "0031ab27-56c1-44e9-8649-56d8eabb6d65",
+      "label": "REALIZATION_LAW_2",
+      "definition_id": "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+      "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.PermissiveLaw"
+    },
+    {
+      "id": "9c48999e-0f66-4036-8f60-5af9a159eff7",
+      "label": "REALIZATION_LAW_3",
+      "definition_id": "179769fa-452f-408d-a514-67d814ca736d",
+      "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.ThresholdLaw"
+    }
+  ]
+}

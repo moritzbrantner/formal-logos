@@ -1,0 +1,11 @@
+{
+  "id": "12e18fcc-4cbb-402d-9268-600a3724391c",
+  "label": "The selected source borrows via loss of contributor supply",
+  "argument_id": "f8290c6f-ffa5-42be-9420-4c0b0336d8a7",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseContributionGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseContributionGround.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseContributionGround.borrowsOfContributorLoss",
+  "comparator_config": "results/12e18fcc-4cbb-402d-9268-600a3724391c/comparator.json",
+  "status": "solution-present",
+  "description": "Bearer a at world v is matched to an occurring token whose fact label is the selected source. By pathOfLoss the cut gives a path of supplied steps from `positive a` to that token's fact label. The export premise and weak transitivity give the return to the selected source. The strict contribution and consistency required by 88cd2e74 remain open."
+}

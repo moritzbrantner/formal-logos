@@ -8,7 +8,8 @@
     "5aef0b49-016a-5716-9bd9-423d957b28ab",
     "7059cad2-e5b6-5003-8871-a85c8f1924f5",
     "febac82d-1ca3-5773-89ec-0401f1bac7a0",
-    "a49e4cf1-ca4f-5519-9724-892af257cedb"
+    "a49e4cf1-ca4f-5519-9724-892af257cedb",
+    "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323"
   ],
   "resolution": "CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_1 is primitive indexed possession in CapacityInterface.Capacity.possesses. Its adapters require explicit correspondence and agreement on identified situation, bearer and respect indices; arbitrary event profiles need not factor through those indices. The old consumers keep their supplied parameters; the adapter certificate preserves their formulas without establishing their premises. CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_2 is the actual transmission field of #319, with endpoint existence and causation required separately by Coherent. Boundary requires an actual source-to-effect edge, lack of intrinsic power at the effect and finite grounding. CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_3 adds existence, intrinsic source status and no incoming transmission in the selected channel; it does not exclude enabling conditions or existential support. CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_4 is inductively finite power grounding, not a definition of every causal dependence. CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_5 is PureAct, absence of potency in the supplied respects, not present transmission. #741 reuses DEF-BORROWED-POWER-PROFILE: cap records capacity, occurs records event occurrence, and exercised records group exercise at the actual scenario. Retained is not underived; SelfExercising excludes a lender in those records, not every cause. The event and bearer domains, and the group predicate and binary transmission relation, are not interchangeable. These are overlapping distinctions, not a five-way exhaustive or exclusive classification. The exact consumer audit and remaining interpretation maps are in docs/power-existence-scope-boundary.md.",
   "term_label": "CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE",
@@ -42,6 +43,12 @@
       "label": "CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_5",
       "definition_id": "a49e4cf1-ca4f-5519-9724-892af257cedb",
       "lean_declaration": "TruthCore.Latin.Aquinas.SummaTheologiae.PureAct"
+    },
+    {
+      "id": "767c3c96-8f3c-4f3d-a6bc-1633cff885b6",
+      "label": "CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_6",
+      "definition_id": "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323",
+      "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.ExerciseOf"
     }
   ]
 }

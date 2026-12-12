@@ -1,0 +1,12 @@
+{
+  "id": "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+  "label": "REALIZATION_LAW_2, permissive: something is realized and whatever is realized is undominated",
+  "term": "realization law (PermissiveLaw)",
+  "basis": "stipulative",
+  "definition": "`PermissiveLaw V`: at every world w some candidate is realized, and every candidate realized at w is maximal (no candidate ranks above it, `Undominated`). The law does not say which maximal candidate is realized. Example: several incomparable candidates, a different one realized at each world. An account that always realizes the same maximal candidate also satisfies this condition. A counterexample realizes a candidate with another ranked above it.",
+  "note": "Stipulative analyst notion (#2145, rival X1), attribution deferred. See docs/notes/abstract-value-foundation.md. It fails at every world when every candidate is ranked below another (law 2 of `ValueFoundationProfile`).",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.PermissiveLaw",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "af35091a-38ff-416d-8501-5f1c861bde05",
+  "label": "Value foundation profile, checked",
+  "argument_id": "2fca7f7c-2b25-4ea1-bf1b-e01f43016aed",
+  "challenge_module": "TruthCore.Results.Explanation.AbstractValueFoundation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AbstractValueFoundation.Solution",
+  "theorem": "TruthCore.Results.Explanation.AbstractValueFoundation.valueFoundationProfile",
+  "comparator_config": "results/af35091a-38ff-416d-8501-5f1c861bde05/comparator.json",
+  "status": "solution-present",
+  "description": "Diagnostic for #2145. The first laws test whether value and realization fix existence. Law 5 uses a token indexed by the individual under REALIZATION_LAW_2 and existence through realization. Law 8 gives a contingent stop from global factivity, well-founded reasons at w and a contingent fact there. At world false the finite controls test the producer derivation. Rows 9, 11 and 12 each have a reason for every contingent truth there, and a contingent truth for which no reason carries its truth to every accessible world. Only row 9 among these three has an existence fact among the reasons for the displayed stop. The rows leave the value law and choice interpretation open."
+}
