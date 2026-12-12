@@ -588,6 +588,7 @@ public import TruthCore.Results.Causality.UniversalGivingPriority.Solution
 public import TruthCore.Results.Causality.UniversalPreexistence.Solution
 public import TruthCore.Results.Causality.UnlocatedRootNecessity.Solution
 public import TruthCore.Results.Causality.WholeDescription.Applications
+public import TruthCore.Results.Causality.WholeDescription.Identification.Solution
 public import TruthCore.Results.Causality.WholeDescription.Solution
 public import TruthCore.Results.Causality.WholePowerClassification.Solution
 public import TruthCore.Results.Causality.WholePowerPerfection.Solution
