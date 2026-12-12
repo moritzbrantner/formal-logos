@@ -126,6 +126,31 @@ The full Lean build, binding checks, placement, Comparator and NanoDa
 passed. The worked applications also compiled and passed axiom inspection.
 Clean preflight passed at `2e43195f5` against `2f6bd0324`.
 
+### What the stronger ancestry premises add
+
+[Results](notes/ancestry-exceptions.md#what-each-stronger-premise-adds)
+`1f84f9dd`, `a244cec6` and `3251c1f7` are diagnostics on these routes.
+The comparison checker confirmed the exact factorization in `b64eecdd`.
+
+If a contingent existence fact occurs, the further requirement concerns
+the sources that reach a target. Some eligible target must have a set
+of sources that no permitted nonempty removal contains in full.
+Ordinary determination covers the case without removals. Conversely,
+restoring universal ancestry from the limited rule requires coverage
+of the contingent cases in the union of the allowed exception sets.
+Both differences are proved in Lean. Only the transmission pair uses
+the generic comparison certificate. The other theorem specializes the
+arena and the concrete predicate to the same profile.
+
+Two [worked applications](../TruthCore/Results/Explanation/AncestryExceptions/Applications.lean)
+limit what the decomposition buys. With even one permitted nonempty
+removal, the escaping path already supplies the ordinary mark
+(`nonemptyRemoval`). In the one-exception test, any individual can be
+the exception. Checking coverage of every possible exception is exactly
+as demanding as universal ancestry (`everyCandidate`). The weaker
+route instead requires that there be at most one regional exception
+and that two sources in the region reach a suitable target.
+
 ## Next step
 
 Test the further causal role in `da09703b`. Keep the initial source

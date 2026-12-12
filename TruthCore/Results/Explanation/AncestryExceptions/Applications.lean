@@ -1,6 +1,7 @@
 module
 
 public import TruthCore.Results.Explanation.AncestryExceptions.Solution
+public import TruthCore.Results.Explanation.AncestryDifference.Solution
 public import TruthCore.Results.Explanation.EndpointLoss.Applications
 
 /-!
@@ -125,5 +126,42 @@ theorem forkTest :
   rintro (_ | _) hu
   · exact controls.2.2.2.1
   · exact (missing hu).elim
+
+open TruthCore.Causality.BruteFoundationBoundary (Profile)
+open TruthCore.Explanation.AbstractValueFoundation (arenaOn)
+open TruthCore.Explanation.AncestryDifference (SourcesOutside)
+open TruthCore.Explanation.AncestryEvidence (Covered)
+open TruthCore.Explanation.ExistenceAncestry (ContingentExistenceHasAncestor)
+
+/-- With one permitted exception anywhere in the region, each individual
+can be exempted separately. Checking the union of possible exemptions is
+therefore as demanding as universal ancestry itself. -/
+theorem everyCandidate {W B F : Type} (m : Profile W B) (w : W)
+    (h : W → F → Prop) (e : B → F) (r : W → F → F → Prop) (R : Set B) :
+    let A := arenaOn m h e r
+    Covered A w m.concrete {x | x ∈ ⋃₀ single R ∧ Contingent A w (e x)} ↔
+      ContingentExistenceHasAncestor m h e r w := by
+  intro A
+  constructor
+  · intro cover x hx
+    have allowed : {x} ∈ single R :=
+      fun _ ha _ hb => (Set.mem_singleton_iff.mp ha.1).trans (Set.mem_singleton_iff.mp hb.1).symm
+    exact cover x ⟨⟨{x}, allowed, rfl⟩, hx⟩
+  · exact fun all x hx => all x hx.2
+
+/-- If any nonempty removal is allowed, an escaping path for that
+removal also supplies the target before removal. -/
+theorem nonemptyRemoval {W B F : Type} (A : Arena W B F) (w : W) (c : B → Prop)
+    (P : Set (Set B)) (some : ∃ E ∈ P, E.Nonempty) :
+    Resilient A w c P ↔ SourcesOutside A w c P := by
+  rw [AncestryDifference.transmission]
+  refine ⟨And.right, fun paths => ⟨?_, paths⟩⟩
+  intro start
+  obtain ⟨E, hE, inhabited⟩ := some
+  obtain ⟨z, hz, earlier, escape⟩ := paths start
+  obtain ⟨x, ⟨path, source⟩, _⟩ := Set.not_subset.mp (escape E hE inhabited)
+  refine ⟨z, hz, earlier, ?_⟩
+  have full := (trace (graph A w c) ∅ z).mpr ⟨x, path, source, Set.notMem_empty _⟩
+  simpa [survives] using full
 
 end TruthCore.Results.Explanation.AncestryExceptions
