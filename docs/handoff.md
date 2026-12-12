@@ -89,7 +89,8 @@ The [ancestry comparison](notes/existence-ancestry.md) isolates the
 commitment needed for one route to a necessary concrete individual
 (`b19ffd92`). Under agreement of existence facts, factivity at every
 world, well-foundedness of reasons here and a contingent existence
-fact, it suffices to have a path to each contingent existence fact
+fact, it suffices to have a path of one or more reasons here
+to each contingent existence fact
 from a contingent existence fact or a concrete individual's existence
 fact (`a96fb7a4`). The path need not identify a producer.
 Add `2aa97789` for a necessary actual root (`d516423a`).
