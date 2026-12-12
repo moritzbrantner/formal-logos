@@ -2590,3 +2590,178 @@ The strongest impersonal account here lets a law and common membership settle ex
 # Re-check of f0ae8c9b85e7b479d829af841bc1b59384d12ad5
 
 **ACCEPT.** Only the closing assessment changed. It now retains row four as a counterexample to exclusion when the distinct law explains existence, asks for separate evidence of the locus there, and conditions exclusion at the selected bearer on 4896e084 and both bridges. Identity can supply transfer alone. The broader scope restriction remains explicit above. The finding is resolved. No proof, configuration or record changed. This acceptance concerns the reviewed semantic claims and leaves final verification and integration to their respective checks.
+
+---
+pr: pending
+title: Persistence of a unique actual root and the joint application to the classical conclusion
+kind: full
+reviewed: challenge b49055157a4e01bf30b7203994a1e47b15eea47d and integration d99c6622514498645d4283b849637ded9a624ce4 against ccfd0be2395cee37e5553eef32efc2468e20f5b6, delta eb279c31c041c9e35ad633ba0f0675bc10a3f9a1, re-check 5c7f63925fba96dc3678ed7d763d9cdc58cd5e32
+reviewer: independent semantic challenger, Codex GPT-6
+verdict: ACCEPT at re-check
+repairs: re-checked the strength registration, actTest and the common coverage qualification
+records: 0aebf118, 14c91430, 4331ee9b, 65395d61, 9b00a95e, da39dc47, 9fad1ded, 29b4b04f, 3591a7cf, 97307656, ab37eef3, 3f3b0566, 55418340, 6c9f3c5f, 90b2b9c1, b5e51341, c3d51ebc, 5c08cc80, b1092fad, ee20d6fc, 13e6ce94, 2ce46b30, 4174d592, a5b6f609, c464fee9, f7951d0f, 0c641ea9, 25dc7fac, 2c8359f1, 3ea59d70, 7e3d43f3, 844b8d0b, c8359f92, 77f392c1, 3137e7b3, de1aa0ec, 3137c415
+---
+
+# Independent semantic challenge of the retained ground argument and its application
+
+I read the vocabulary, spec, records, Challenge, Solution, worked applications, assessment and handoff. I checked the integration claims for maximum causation and the value companion against their supplied reviews. Those reviews cover the individual branches. The argument here is an analyst formulation with attribution deferred.
+
+## Findings
+
+**R1.** Register the strength comparison between 25dc7fac and 0c641ea9. Both quantify over the same successors of the same selected world and require a shared individual. The former adds accessibility for descent to the very same witness. Result 13e6ce94 runs from overlap plus 82cfaf26 to a shared start. The single-premise projection in the other direction is missing. Give that projection a verified result backing a `strengthens` relation and explain the stronger premise in da39dc47. The last conjunct of 4174d592 already separates the two even with direct common coverage and retention.
+
+**R2.** The description of 2ce46b30 asserts that the comparison does not imply preservation of everyone actual. The theorem proves overlap. The reverse-direction clause of c464fee9 changes the premises, and none of the four controls in 4174d592 supplies the two act premises. Narrow the description or give a model satisfying 7570cdf8 in the concrete instance, 844b8d0b and 546975ef with a present individual absent at a successor.
+
+## Premises, scope and reuse
+
+In 14c91430 the roster in `DeDicto` is instantiated by `ConcretePresence`. The world-independent classifier and the same individual domain are used at every world. The world-relative field is WORLD_RELATIVE_EXISTENCE_METAPHYSICAL_ESSE_NECESSITY_7. Definition 3591a7cf applies the local rule 0436de86 at each successor with the same `G.InAct` and `G.esse`. It adds that uniform scope to the local comparisons in the module of 7ebb0ab0. The return through 546975ef is only at the selected world, consistent with the distinction recorded in [pr-1614](pr-1614.md). Together they give `NoNewcomer` from the vocabulary of 7c5984f9. The reversed premises make every individual present here necessary. The local rule alone provides neither transfer.
+
+The earlier de dicto tests 514112f2 and fdd6ca66 separate alternating membership from one witness and test a fixed person in every populated successor. Here 97307656 permits a different actual witness per successor. The start in 29b4b04f uses `Acc` for the actual concrete graph. Result 13e6ce94 obtains it from WELL_FOUNDEDNESS_OF_THE_SELECTED_RELATION_1 by specialization. The selected-cone result f958b090 lacks the modal selection. The support premise in 8337b13f asks for support here given support elsewhere for a necessary individual. Retention ab37eef3 starts with an actual dependent and requires only existence elsewhere of some actual ground when the dependent exists there. It includes contingent dependents and requires no edge elsewhere.
+
+For a5b6f609 the hypotheses are exactly 7ab0ddcb, 25dc7fac and 2c8359f1. For each accessible world, `RootDescent.acc_exists_minimal` uses classical excluded middle and the start to produce a survivor with no surviving predecessor. Retention makes this an actual root. Uniqueness identifies it with the original root. Thus d516423a asserts NECESSARY_2 of one fixed actual concrete root. Its being ungrounded elsewhere is open. If there are no successors, the modal clauses are vacuous and uniqueness still supplies an actual root. Unlike 597c82a2, this step takes no premise that every contingent individual has a ground.
+
+The closed comparison c464fee9 uses 1cc6015e to get uniqueness from a6b46d2e. Conversely a necessary actual root must equal that common root. It admits descent trivially and covers every other actual concrete individual directly. This proves the equivalence with the conjunction in that setting. The three diagnostics have no external premises. The relations ee20d6fc, b1092fad and 5c08cc80 test d516423a. The attempt 9fad1ded keeps the application gaps visible.
+
+## Controls
+
+All tables use universal access, a constant concrete classifier, an empty ontic cause relation and ground edges restricted to coexisting endpoints. They test the stipulated grounding relation alone.
+
+- In f7951d0f both intermediaries are actual, only the matching one remains at each tagged world, and the recipient and source persist. Every ground of the recipient fails to exist somewhere. A single fixed intermediary is unnecessary for retention. The model gives no reason for taking its link assignments to hold in reality.
+- In 4174d592 the disjoint singleton populations have no edge. Each is inhabited. The unlinked pair has both roots actual and only one present per tagged world. Retention in both controls is vacuous. Linking true to false makes true the unique actual root and leaves false alone at one world. This shows a surviving recipient losing its only ground without modeling a replacement supplier.
+- The chain adapts `limitGrounder` from the module of 66b54b88. Every finite index retains its successor when the limit is lost. No surviving start admits descent in the actual relation. The worked `extensionTest` instead keeps the limit and adds index zero at the other world. All positive indices have predecessors in that set, so global well-foundedness fails even with a shared start. It uses the equivalence from c464fee9, with rank and predecessor helpers from the module of 38963a9d. It tests the modal conditions alone.
+
+## Integrated argument and warrant
+
+In `classicalSource`, actual reflexivity and the start at that world give actual population and rule out the whole roster being trapped. The induction is the local step inside df25c141. The earlier theorem requires global well-foundedness, whereas here only one witness supplies `Acc`. Compactness, openness of the specified lower sets, acyclicity and possession feed 5a24d3ea. Exclusion, composition, connectivity and joining feed 58f4f6e0 for the same act, comparison and cause fields. The local existence rule and the bridge from esse causes to actual concrete grounds remain explicit. Result 49414f25 gives uniqueness. The same inputs also suffice for direct common coverage by 4789c548 once population and nontrapping are available. The conditional equivalence therefore matters to this application.
+
+The new modal step replaces the explanation and contingent-fact assumptions of the application using b647e4b1. The proof then invokes `RootDescription.ofRoot`, which uses 8e80f525, d8f8398f, fa9d868b and 77424256. Its same-bearer conclusion still needs the perfection, composition, priority, intellect, will, potency, infinity and eternity bridges. Identification d04c0d70 retains naming, maximality of any GOD_4 bearer and sufficiency of the attributes. Result 0e932825 gives the existential from da3facd6. These are worked compositions. They supply no separate evidence for cognition, the naming rule or the historical root.
+
+In `application` the recipient alone disappears. The cause assignments from eee96668, actual grounding from b6870c22 and the selected attributes from c9a9a1fe agree on the same roles. The source supplies retention directly. The assignment makes will coincide with intellect, and the signature takes the nine attributes as its attribute field. The model checks joint satisfiability on those assignments. The extracted `transferFinite` helper preserves the earlier proof.
+
+The rationale from identity through origin would need the origin to be an actual existential ground in the chosen sense. Replacement of a supplier for present operation challenges the inference from generic dependence. Its transfer to grounds of existence remains open. Overlap has a clear basis for variations that preserve some subjects by construction. Unrestricted exclusion of total replacement requires more. The judgment appropriately treats the conditional equivalence as a circularity check on proposed defenses. The strongest connected causal rival in 7430abf2 allows distinct contributions to one effect without common ancestry. The companion comparison 55d63cfa restricts inputs and c5bf903c leaves production of the variable signal unsettled on either interpretation. Neither comparison supplies independent grounds for dismissing the impersonal alternative.
+
+I inspected the supplied comparison logs for the six results, the axiom report and the successful application build. I ran no builds or proof verifiers. Semantic review leaves the delivered revision's binding and verification gates intact.
+
+---
+
+# Delta at eb279c31c041c9e35ad633ba0f0675bc10a3f9a1
+
+The generated sense inclusions add candidate matches and source entries. They change no authored meaning, statement or premise. Both findings remained for repair.
+
+---
+
+# Re-check at 5c7f63925fba96dc3678ed7d763d9cdc58cd5e32
+
+**ACCEPT.** Both findings are resolved.
+
+- **R1.** Result 3137c415 projects exactly the same survivor and its actual membership from the shared start. Argument 77f392c1 and inference 3137e7b3 use only 25dc7fac to reach 0c641ea9. Relation de1aa0ec registers the direction and cites the chain in 4174d592 for strictness. The explanation in da39dc47 keeps uniqueness and retention in that control. The spec and Challenge agree with the records and Solution. I inspected the supplied successful comparison log for 3137c415. The note correctly discounts cycling through 13e6ce94 and the projection.
+- **R2.** The revised 2ce46b30 distinguishes the overlap proof from the worked counterexample. In `actTest`, the source witnesses concrete presence throughout. The assignment `transferAct` is everywhere true and every role exists at false, so both act hypotheses hold. The proof invokes `shared`. True is accessible and lacks the actual recipient. This verifies the asserted separation within this interpretation. The revised `sceneGrades` uses the ontic fields of `scene` in its history and retains the same tenseless fields used by the joint application.
+
+The new paragraph correctly applies the comparison to the inputs of 49414f25 via 4789c548 and preserves the earlier use of a shared start for population and termination. This acceptance concerns the conditional consequences, model interpretations and provisional judgments in scope. It establishes no open premise.
+
+---
+pr: pending
+title: Derive causal scope at esse from joining and test independent suppliers
+kind: full
+reviewed: challenge f904c0c7c8a2db6e56a63a82ecc308aa8947b95f against ccfd0be2395cee37e5553eef32efc2468e20f5b6, re-check 34b8d21071ac6e32559c58551a41bd8f88960133, placement delta 7e03ac5e6599e86f158df1c5aebb1bc5417c64f2
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (placement delta 7e03ac5e6)
+repairs: both scope corrections re-checked at 34b8d2107, rival placement re-checked at 7e03ac5e6
+records: 44fd95f1, d903d06b, ee9e6a62, a98a98de, 108ebe99, 62d4c560, ffdec661, 763c4700, 9aee8e93, 58f4f6e0, 7430abf2, eee96668, 30f355a4, bdc1a050, ed8b5d1f
+---
+
+# Independent semantic challenge of f904c0c7c
+
+I compared the maximum-causation spec, statements, arguments, inference steps, results, relations, attempt and note with the declarations, the frozen Challenge, the Solution and each Comparator configuration. I inspected the prior proofs and the assigned causal tables. This is a semantic review. I did not run builds or certify the delivered head. The three result records say `solution-present`.
+
+## Findings requiring prose repair
+
+1. **Witness scope in 7430abf2.** “The shared effect differs from the original bearer outside the set” holds for the proof's construction at the chosen maximum. The exported `SeparateSuppliers` in 30f355a4 binds a fresh existential triple. It does not expose a comparison with the witnesses of 2f9fb010. For a scope check, take five actual bearers A, B, C, R, X with A and B tied at the top, then C, then R and X. Give A and B edges to R, and B and C edges to X, with no others. The graph is connected, neither maximum is caused, and composition holds because no two edges concatenate. A misses X, which C supplies. Yet B, C, X also satisfy the conclusion. Thus an arbitrary witness extracted from the conclusion need not differ at the effect position from a previously selected missed bearer. Describe the inequality as a feature of the argument with its chosen maximum, and delimit the result as existential.
+2. **Starting point in 44fd95f1 and 108ebe99.** The claim that a pair of upstream paths can be extended to meet by the joining rule needs “from the same node”. Composition and joining alone yield `UpstreamConfluent` for one start. In the separate table both premises hold, yet zero-length paths at S and B cannot meet. Connectivity enters later. Keep the spec in sync with both repairs. No proof changes are needed.
+
+## Scope and dependencies
+
+The maximum in a2a8de58 is MAXIME_ENS_1. It is in act at esse and has no strictly higher competitor under MORE_1. Totality, strict superiority and uniqueness are absent from this definition. As in the corrected reading of da09703b in [pr-2421](pr-2421.md), actual possession at esse is required for the maximum and for the other bearers. This argument makes no Cartesian or virtual-possession substitution.
+
+The graph restricts CAUSE_2 at esse to distinct actual endpoints via 8163859b. The generic `WeaklyConnected` in eb88842a links to 7439c292 in the earlier corpus. Despite that world-local example, its Lean parameter is an arbitrary graph. Both new arguments supply exactly `graph p`, using ATEMPORAL_CAUSE_IN_ESSE_1 throughout. There is no inference from ATEMPORAL_CAUSE_IN_ESSE_2, world-indexed existence or a cause of becoming. A real application would have to justify the graph premises for these very bearers.
+
+- **58f4f6e0.** The four inputs to `universal` match 44fd95f1 and 108ebe99. Exclusion 18561596 is even stronger than the source property used, since it also excludes distinct causes outside the graph. The proof retains the recorded premise. Composition b4987085 applies to every actual downstream link and lacks the per se classification needed for the restricted 7648194d. The strength explanations in both consuming arguments are justified. Via path collapse and local joining 9cd1588d, connectivity eb88842a yields a path to that very maximum from each bearer. Distinct endpoints give the required causal responsibility. Empty populations or an absent maximum leave the universal conditional vacuous. The converse helper uses an actual maximum and da09703b to recover both graph conditions. The equivalence in the note retains the forward background, and supplies no independent warrant for either condition.
+- **7430abf2.** The antecedent in ee9e6a62 and ffdec661 keeps exclusion, composition and connectivity and replaces joining by 2f9fb010. This rival supplies a third cause, though its actuality is absent from that premise and the proof does not need its identity. The missed bearer lies outside the chosen maximum and its recipients. Composition prevents a directed exit. An entering edge cannot end at the maximum. Its supplier cannot trace upstream to the maximum because collapse would then put it inside. A path from the maximum upstream is trivial by exclusion, so there is no common ancestor. This is independence in the specified graph only. The proof uses classical reasoning, including contradiction to obtain the existential.
+- **eee96668.** The closed tests in d903d06b and 62d4c560 fix all four actual roles and the S, B, P, R rank order. Only causes at esse vary. The standing row has direct S edges to all others and B to R. It checks universal scope independently before using the converse. The plural row has S and B to R and B to P. The separate row removes B to R. Both have vacuous composition, and the separate row has unique immediate suppliers where there are any. The relay has S to B and P, B to R, and no S to R. The inverted row makes B supply every other role, including S. Thus the four omissions respectively fail joining, connectivity, composition and exclusion, while preserving the other inputs and giving the missed bearer a third cause. The last two graphs also join by unique immediate supply. No table purports to model all the metaphysical commitments of a joint exercise or an entire classical route.
+
+## Reuse and case relevance
+
+`collapse` directly invokes `Q44SourceSupply.causeOfChain` (helper in the module of 9bbfe378) after transporting paths from the subtype. `universal` invokes `SourceWitness.path_to_source` (helper for 8ac4f805). The omission proofs invoke `SpineRivalsRootEsse.idleMaximum_excludes` (module of 37ad5dfc) on the literal rival. The tables adapt the profile of 1e197d14. Their private uniqueness argument is the local special case of the pattern in f532348a, with raw table uniqueness as input. It supplies no additional warrant.
+
+The nearest local-fork result 02d310f0 assumes well-founded edges. Its companion obstruction assumes two sources and finds a fork somewhere. Here composition replaces well-foundedness for the confluence step, and the obstruction locates a fork involving a maximum without assuming a second source. The earlier routes 82fb68e4 and 47efe91a take common identity ancestry and ascent, with the latter limiting ascent to identity bearers. The new route takes exclusion, retains composition, and changes the ancestry inputs. Full ascent cffad050 can supply exclusion via 05324f28. The restriction to 8176a284 has the separate strength proof 30c1203b. No ascent premise is silently attributed to the tables.
+
+The worker's frontier comparison adds the displayed four-premise support option for da09703b. The diagnostics 763c4700 and 9aee8e93 test that same statement. `CompactGrades.classicalSource` accepts this conclusion at `hGenus` on the matching `profileOf` fields. The note claims type compatibility. The new Solution does not run that downstream application or prove da3facd6 unconditionally.
+
+## Rival and warrant
+
+The plural table grants a highest bearer with a real effect, downward comparisons for every link and a connected population. The note gives a positive rival account in which the joint requirement explains how each contribution can matter without either supplier conferring the other's power. The table encodes incidence alone. The comparison with joint derivations concerns the pattern of required contributions and leaves application to esse open. Conversely, application of derivative efficacy in the very exercise would give a reason for joining and composition. Merely causing an intermediary to be does not establish such application. The provisional parity judgment is proportionate. Neither single-world observation nor an assumed common giver independently warrants universal connectivity. Attempt a98a98de preserves the additional evidence that would reopen the question.
+
+---
+
+# Re-check of 34b8d21071ac6e32559c58551a41bd8f88960133
+
+**ACCEPT.** Both requested scope repairs hold. The result description 7430abf2 and the note now distinguish the construction with a chosen maximum from the existential statement 30f355a4. The opening claim says “some maximum”. The explanation in 44fd95f1 and 108ebe99 pairs paths from the same node. The spec matches these records. The delta changes no Lean, comparator, premise, conclusion or table. The acceptance covers the conditional results, diagnostic controls and provisional assessment above. It leaves the applicability of the premises and the delivered-head verification gates open.
+
+---
+
+# Placement re-check of 7e03ac5e6599e86f158df1c5aebb1bc5417c64f2
+
+**ACCEPT.** The delta from 34b8d2107 adds only ed8b5d1f and its matching spec entry. It records a genuine objection to local joining on the selected graph. Take the witnesses m, c, x in 30f355a4. Applying 9cd1588d at x to the edges from m and c gives exactly the upstream join that the last conjunct of 30f355a4 denies. Both sides use the same actual bearers, edge orientation, profile and reflexive transitive closure. The relation explicitly limits the objection to this instance. Its motivation is the joint contribution account assessed above.
+
+The existing 763c4700 remains a navigation link. The four premises of 7430abf2 preclude placement as a premise-free diagnostic. The new statement-to-statement `attacks` relation targets an input to 58f4f6e0 and supports placement as a rival, with connected-only standing. It gives no unconditional refutation, formal closure or support for the root. The coordinator retains the integrated placement check.
+
+---
+pr: pending
+title: Which inputs account for the companion in tied populations?
+kind: full
+reviewed: challenge 6b8211a42669c50fbbe6eb8a105f2ffa262677d1 against ccfd0be2395cee37e5553eef32efc2468e20f5b6, delta a1a370b85903e446c3f54a7f1a92c9f837394c4d, re-check e1f6c87b9f48ec69b946c32af812dc2b570bb4b0
+reviewer: independent semantic challenger, Codex GPT-6
+verdict: ACCEPT at re-check
+repairs: clarified listing the common existence fact and law and deriving from the permitted inputs, re-checked
+records: 9afb9864, e83e60b0, 590d9ede, 9bf7a5de, f71cc406, 42b90a5e, a87f9c6c, 55d63cfa, c5bf903c, 8627fe12, b627c74e
+---
+
+# Independent semantic challenge of the companion tests
+
+I reviewed the spec, corpus additions, note, Lean vocabulary, Challenge, Solution and comparator configurations against the earlier definitions and proof applications. Both consequences follow as analyst controls on the supplied tables. Attribution is deferred.
+
+**P2, scope of the record label.** The phrase “with and without the common member” in 9afb9864, 9bf7a5de and c5bf903c could mean removing the bearer. In `reports coded false` the contributor is the signal report. The bearer still exists and `allowed` permits its existence fact and the law in both cases. The statement b627c74e and note make this clear. Specify omission from the record list in the labels and spec. Describe construction from the permitted inputs since the retained record also uses the law and the existence fact.
+
+## Original populations
+
+Result 55d63cfa binds `ValueCompanion.original : Original` for 8627fe12 via e83e60b0 and f71cc406. At false, for each setting of the law as a reason for existence and for favouring, existence of true explains realization of c, which explains existence of false. The two steps give a positive length path from a concrete bearer. Even when the law explains the first fact, the law has no incoming reason and lies outside the existence facts. The bearer remains a source in the eligible graph. Sourcehood does not imply absence of every reason.
+
+The selected record derives its contributor from the permitted inputs. With the earlier truths this gives 4723f093. The proof applies `JointExistence.ofContributors` (ef796578) with eligibility and the source restriction to obtain e3912d37. It uses `ValueIndependence.valueIndependenceControls` (fdae36ca) and `ExistenceAncestry.ofProducers` (64b4d442) with factivity and well-foundedness, necessitation of contingent existence, the exercise premise and concreteness of causes of esse. The last condition holds by construction. The separate `rootCauses` assignment supplies the producer relation even though the ontic cause field is empty. Coherence, determination, ancestry, a contingent existence fact and the vacuous path premise then give an actual necessary root via `ContributionDescent.actualRoot` (b647e4b1). The ground at false targets only the contingent companion. This table already supplies a necessary bearer.
+
+For arbitrary records, actual resources and preservation across accessible worlds together with source stops and that ancestry allow `JointExistence.missingInput` (a74388e4) at true. Among facts outside the designated existence facts, law and favouring persist. Realization of c alone fails. Therefore every such full supply requires permission for realization. The base omits it, and the sole contingent existence fact lacks full supply, so 6a7cefe9 fails. Adding realization yields a full derivation for the selected row by `ExplanatoryClosure.full_joint` (helper in the module of f85ac952). Its truth pattern already selects exactly the desired outcome. The earlier `JointExistence.comparison` (4db75e7e) concerns a different carrier with an infinite chain of enablers and a fixed record family. Here the lower bound ranges over arbitrary records on the specified facts.
+
+## Refined populations
+
+Result c5bf903c binds `ValueCompanion.refinedInputs : RefinedInputs` for b627c74e via 9afb9864 and 9bf7a5de. The `world` map agrees on all pairs with `Pair.read` and `Signal.direct` from the comparisons e9897534 and d1e7539e. The construction uses those selectors with the population and grounds of fdae36ca and both reason switches off. It introduces separate truth reports for code 0 and signal 0 and no reason edges for the reports. The earlier distribution comparison supplies no explanatory premise here.
+
+Existence agrees with designated fact truth at all four pairs. The companion is present at (0,0) and absent at (0,1). For each mask the source restriction holds. Ancestry follows from the inherited two steps. The proof applies a74388e4 separately at (0,1) under both selectors and (1,0) under the coded selector. Only signal 0 can fail among the permitted inputs at the first pair and only code 0 at the second. This proves necessary permissions for arbitrary actual, truth-preserving records within that input policy. The two displayed records for each selector prove sufficiency in exactly those cases by deriving all members. Only the retained record has an eligible earlier existence contributor. This comparison removes two items from the list together and changes the contributor. It does not isolate a causal effect of either omission. Permitting an outcome report or dropping truth preservation would change the test.
+
+## Meaning, warrant and placement
+
+I checked fact truth and contingency (fe4b7da0, 070437c5, 0671e02a), world-relative existence (beb654a7, f1457903), coherence (e8523a80) and bare explanation (179d4557). Graph sources (1dff2d68), de re necessity (38b92bb6), actual concrete grounds and roots (a1b2e330, 52352824, 623ddbf6) retain distinct roles. Fact records ff8bf1d7, contributor supply c9d479bb and full supply aa8a8cd7 are distinguished under 79644a0a and a51b25cd. Actual resources 9cf0d91a and worldwise sufficiency 29aabc0d are separate. The value account af6cdca4 uses REALIZATION_LAW_2 (2dc3724c, b6a61884). The favouring abd8cfa4 is held throughout. This respects the earlier challenges of joint supply and favouring in `docs/notes/foundation-comparison-review.md`.
+
+The law gives a positive account of common presence conditional on explanation of realization, common membership at every maximum and the existence bridge. A personal choice under a convention and an impersonal draw following it face the same test. A primitive or nonnecessitating source of variation remains available to each. Neither the signal reports nor the stipulation of favouring shows understanding, production of the signal or an independently warranted link between them. The provisional parity judgment and its reopening conditions are proportionate. The tables leave accounts with disjoint populations open.
+
+The Challenges have no external hypotheses. Empty premise lists are accurate for these closed model propositions. The restrictions on arbitrary records occur inside each proposition. Relations a87f9c6c and 42b90a5e test e3912d37 and 6a7cefe9 respectively. The supplied placement and frontier reports show diagnostics and no change to root premises. Attempt 590d9ede retains the qualifications and open question. The comparator configurations select the respective theorems with NanoDa enabled and the standard three permitted axioms. I inspected the supplied successful Solution build and corpus check. I ran no builds or proof verifiers. Acceptance here concerns semantic fit and leaves integrated binding and verification checks separate.
+
+---
+
+# Delta at a1a370b85903e446c3f54a7f1a92c9f837394c4d
+
+The note now credits the common existence fact, distinguishes inherited favouring from signal production and keeps the open interpretation explicit. Statement and attempt revisions clarify permission and listing. The same Lean types support them. The P2 finding remains for the shared label and now also applies to “permitted reports” in the revised descriptions.
+
+---
+
+# Re-check at e1f6c87b9f48ec69b946c32af812dc2b570bb4b0
+
+**ACCEPT.** The revised labels of 9afb9864, 9bf7a5de and c5bf903c distinguish listing the common existence fact and law from their truth in the model. The revised descriptions say “from the permitted inputs,” covering both record variants. The spec and its relation reference agree. No other change since the delta. The P2 finding is resolved with unchanged proofs and dependencies.
