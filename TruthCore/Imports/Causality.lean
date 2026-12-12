@@ -124,6 +124,7 @@ public import TruthCore.Causality.DivineVeracityContent1410
 public import TruthCore.Causality.DivineVeracitySelectedExistence1732
 public import TruthCore.Causality.DoxasticVeracity
 public import TruthCore.Causality.DurationMeasureCandidates
+public import TruthCore.Causality.EndSetting
 public import TruthCore.Causality.EndlessTemporalDuration
 public import TruthCore.Causality.EntireChainHead
 public import TruthCore.Causality.EsseCauseEfficiency
@@ -340,6 +341,7 @@ public import TruthCore.Causality.RootIntellectWillOmission
 public import TruthCore.Causality.RootIntellectWillPureAct
 public import TruthCore.Causality.RootIntellectWillPureActPlurality
 public import TruthCore.Causality.RootMultiplication
+public import TruthCore.Causality.RootPanel
 public import TruthCore.Causality.RootPerfectionExclusion
 public import TruthCore.Causality.RootPerfectionIntellect
 public import TruthCore.Causality.RootPositiveIntellectWill

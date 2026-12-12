@@ -176,6 +176,8 @@ public import TruthCore.Results.Causality.DivineVeracityContent1410.Solution
 public import TruthCore.Results.Causality.DivineVeracitySelectedExistence1732.Solution
 public import TruthCore.Results.Causality.DoxasticVeracity.Solution
 public import TruthCore.Results.Causality.DurationMeasureCandidates.Solution
+public import TruthCore.Results.Causality.EndSetting.Applications
+public import TruthCore.Results.Causality.EndSetting.Solution
 public import TruthCore.Results.Causality.EsseCauseEfficiency.Solution
 public import TruthCore.Results.Causality.EsseCauseEfficiencyPriority.Solution
 public import TruthCore.Results.Causality.EsseCausePriority.Solution
@@ -452,6 +454,7 @@ public import TruthCore.Results.Causality.RootIntellectWillReduced.Solution
 public import TruthCore.Results.Causality.RootIntellectWillStrictPureAct.Solution
 public import TruthCore.Results.Causality.RootMultiplication.Solution
 public import TruthCore.Results.Causality.RootNonlimitationFromCompositionKinds.Solution
+public import TruthCore.Results.Causality.RootPanel.Solution
 public import TruthCore.Results.Causality.RootPerfectionExclusion.Solution
 public import TruthCore.Results.Causality.RootPerfectionIntellect.Solution
 public import TruthCore.Results.Causality.RootPositiveIntellectWill.Solution
