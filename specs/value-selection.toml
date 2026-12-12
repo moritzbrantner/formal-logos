@@ -1,0 +1,102 @@
+# X1 (#2145), analyst formulations with attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.ValueSelection"
+results = "TruthCore.Results.Explanation.ValueSelection"
+
+[[statement]]
+id = "72b709be-c320-4a86-8279-78b4b2235890"
+label = "Realization follows REALIZATION_LAW_2"
+lean = "TruthCore.Explanation.AbstractValueFoundation.PermissiveLaw"
+definitions = ["af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "2dc3724c-be79-4811-bd7a-3dd559ea4d44"]
+paraphrase = "OPEN analyst premise. At each world some candidate is realized and no candidate ranks above any realized candidate."
+
+
+[[statement]]
+id = "ee77f0af-4426-4018-af11-3e3b1fca0901"
+label = "Realization is exclusive"
+lean = "TruthCore.Explanation.AbstractValueFoundation.ExclusiveRealization"
+definitions = ["af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "20cb08ea-64f1-4536-b8d4-6df9fb131052"]
+paraphrase = "OPEN analyst premise. At each world at most one candidate is realized. This is appropriate for complete alternatives."
+
+
+[[statement]]
+id = "b29544e1-1e73-4830-990c-ff9c0b2a9145"
+label = "Existence follows membership in a realized candidate"
+lean = "TruthCore.Explanation.AbstractValueFoundation.ExistenceThroughRealization"
+definitions = ["af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "f1457903-8e70-48ec-8263-c5d36a0e740d", "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"]
+paraphrase = "OPEN analyst premise. An individual exists at a world exactly when it belongs to some candidate realized there."
+
+
+[[statement]]
+id = "ac744eb8-e561-4443-87aa-43435558a7af"
+label = "Realization respects every symmetry of the value order"
+lean = "InvariantRealization"
+definitions = ["af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "49d330b6-ffef-4e18-b170-3eb1cb0a0191"]
+paraphrase = "OPEN analyst premise. At a fixed world every symmetry of the value order carries each realized candidate to a realized candidate. It constrains the outcome itself. A law admitting several alternatives need not make the realized outcome satisfy this condition."
+
+
+[[statement]]
+id = "3853f342-d041-4c38-8870-3db3077b1ba4"
+label = "The fixed maximal candidates have a concrete member in common"
+lean = "SharedMember"
+definitions = ["af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "578df098-de9e-4e44-86f9-0299825fa7c6", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+paraphrase = "OPEN analyst premise. Some concrete individual belongs to each maximal candidate fixed by every symmetry of the value order. This does not say that the individual exists at any world. The membership condition is vacuous if no maximal candidate is fixed."
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+
+[[statement]]
+id = "2bdbb30e-1661-49e8-867d-99e2b97e6f3f"
+label = "Value order, exclusive realization and the existence of a necessary concretum"
+lean = "SelectionCertificate"
+definitions = ["af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "2dc3724c-be79-4811-bd7a-3dd559ea4d44", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1b8baf77-84fa-5513-a138-7fa14840dd87", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "49d330b6-ffef-4e18-b170-3eb1cb0a0191", "578df098-de9e-4e44-86f9-0299825fa7c6", "20cb08ea-64f1-4536-b8d4-6df9fb131052", "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"]
+paraphrase = "Analyst certificate. Under REALIZATION_LAW_2 with exclusive and invariant realization every realized candidate is a fixed maximal candidate. These premises cannot hold on a nonempty frame if each maximal candidate has a distinct image under some symmetry of the order. The same test applies to the `rational` and `goodGeneral` profiles with the same ranking. Two interpretations on the same frame agree on ranking, membership and realization at the selected world but differ on whether any concrete individual is necessary. A further interpretation satisfies the premises for a necessary concretum even though the maximal candidates have no concrete member in common."
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+
+[[argument]]
+id = "A necessary concretum from a common member of the fixed maximal candidates"
+theorem = "necessaryConcreteOfInvariantMaxima"
+premises = ["72b709be-c320-4a86-8279-78b4b2235890", "ee77f0af-4426-4018-af11-3e3b1fca0901", "b29544e1-1e73-4830-990c-ff9c0b2a9145", "ac744eb8-e561-4443-87aa-43435558a7af", "3853f342-d041-4c38-8870-3db3077b1ba4"]
+conclusion = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Restrict realization to the fixed maximal candidates and apply existence through realization"
+meaning = "The image under a symmetry of the value order of a realized candidate is realized and hence is the same candidate by exclusivity. Restrict the candidates to the fixed maximal ones. This preserves realization and existence through realization. The concrete member common to this restricted domain exists at every world."
+description = "Conditional on REALIZATION_LAW_2, exclusive realization, existence through realization, invariance under the value order and a common concrete member of the fixed maximal candidates. The same concrete individual exists at the selected world and at every accessible world. This leaves its further attributes open."
+
+[[argument]]
+id = "Symmetries of value and two populations at the same actual world"
+theorem = "selectionCertificate"
+premises = []
+conclusion = "2bdbb30e-1661-49e8-867d-99e2b97e6f3f"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Derive a fixed point under each symmetry and evaluate the finite models"
+meaning = "Under REALIZATION_LAW_2 with exclusivity and invariance, the unique realized candidate is maximal and fixed by every symmetry of value. On a nonempty world domain, a symmetry that exchanges the only two maximal candidates therefore rules out those conditions together. On another order with two fixed maximal candidates, realization can vary across worlds or remain constant. Both assignments respect every symmetry and agree on the population at the selected world."
+description = "A test of the bare value foundation. At fixed value, membership and realization at the selected world, even invariance under the value order can leave the existence of a necessary concretum open. A different order with one fixed maximal candidate shows how a common member of the fixed maximal candidates can exist at every world while absent from some maximal candidate. These are models of the stated conditions only."
+
+[[argument.research_comparisons]]
+target_statement_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+rival_statement_id = "8828e960-a161-497d-b5ae-3e6d8608687e"
+sense_definition_id = "2dc3724c-be79-4811-bd7a-3dd559ea4d44"
+outcome = "model-witnessed"
+conditions = "REALIZATION_LAW_2 with exclusivity, existence through realization and invariance under every permutation preserving and reflecting value comparisons. No common member of the fixed maxima in the varying model."
+scope = "Outcome candidates with the isolatedD relation. Both worlds accessible from false. Same ranking, membership and realization at the selected world in both accounts."
+coverage = "Two Boolean worlds and two concrete individuals. No exhaustiveness claim beyond the given models."
+exclusivity = "Exactly one candidate at every world in each account."
+witness = "The changing isolatedD control satisfies BareValueFoundationAt at false and lacks a necessary concretum. The constantC isolatedD control has a necessary concretum there."
+next_step = "Find an independent motivation for common membership of the fixed maximal candidates."
+
+[[relation]]
+id = "Selection under a value order tests whether there is a necessary concretum"
+subject_kind = "argument"
+subject_id = "Symmetries of value and two populations at the same actual world"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+note = "Matching accounts on the same frame and value order differ on the actual necessity of a concrete individual."
+
+[[relation]]
+id = "Realized populations test the bare value foundation"
+subject_kind = "argument"
+subject_id = "Symmetries of value and two populations at the same actual world"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8828e960-a161-497d-b5ae-3e6d8608687e"
+note = "Changing populations show how every actual concrete individual can be absent at an accessible world under the permissive law."

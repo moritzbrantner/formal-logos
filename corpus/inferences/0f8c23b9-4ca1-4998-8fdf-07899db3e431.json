@@ -1,0 +1,14 @@
+{
+  "id": "0f8c23b9-4ca1-4998-8fdf-07899db3e431",
+  "label": "Bare X1 restricts the ancestors of some contingent existence fact (inference)",
+  "input_statement_ids": [
+    "8828e960-a161-497d-b5ae-3e6d8608687e",
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "b0a92232-c0e9-4436-a4ed-86b76b131f83"
+  ],
+  "output_statement_id": "3a46fb5e-6fb6-4d10-907f-c6bc0237bfd6",
+  "rule": "Select a minimal contingent existence fact under nonempty paths of reasons.",
+  "meaning": "Bare X1 gives a contingent concretum. Coherence gives a contingent existence fact. By minimality, every existence fact earlier than the selected one fails to be contingent. It is true here by factivity. By coherence and classical reasoning its individual exists here and throughout the accessible worlds, so cannot be concrete under bare X1.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

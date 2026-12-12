@@ -1,0 +1,10 @@
+{
+  "id": "2fbecff1-53e0-429b-b99c-de8a8c1fc43b",
+  "label": "Selection under a value order tests whether there is a necessary concretum",
+  "subject_kind": "argument",
+  "subject_id": "14cebbe4-3916-457e-ae3f-26ba1d614877",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "note": "Matching accounts on the same frame and value order differ on the actual necessity of a concrete individual."
+}

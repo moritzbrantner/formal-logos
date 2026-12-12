@@ -1,0 +1,16 @@
+{
+  "id": "baa92042-9568-4dbe-bc0f-a12bfbdf7cc4",
+  "label": "A necessary actual root from two requirements on paths of reasons (inference)",
+  "input_statement_ids": [
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "b0a92232-c0e9-4436-a4ed-86b76b131f83",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "ef6ba28b-9f42-4798-b939-69429cb34216",
+    "2aa97789-8e53-4662-9e37-3690fbfe19db"
+  ],
+  "output_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "rule": "Apply the path requirement for supported necessary concrete individuals to the minimal existence fact.",
+  "meaning": "The same minimality argument supplies a concrete individual at w and every accessible world. Any actual concrete ground would give a path from the existence fact of some actual concrete ground to this minimal fact. This contradicts minimality.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

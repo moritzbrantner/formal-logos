@@ -1,0 +1,42 @@
+{
+  "id": "445bc3a1-b0fa-472c-a97a-1dd5707c9fb1",
+  "label": "Bare X1 restricts the ancestors of some contingent existence fact",
+  "premise_statement_ids": [
+    "8828e960-a161-497d-b5ae-3e6d8608687e",
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "b0a92232-c0e9-4436-a4ed-86b76b131f83"
+  ],
+  "conclusion_statement_id": "3a46fb5e-6fb6-4d10-907f-c6bc0237bfd6",
+  "inference_ids": [
+    "0f8c23b9-4ca1-4998-8fdf-07899db3e431"
+  ],
+  "meaning": "Bare X1 gives a contingent concretum. Coherence gives a contingent existence fact. By minimality, every existence fact earlier than the selected one fails to be contingent. It is true here by factivity. By coherence and classical reasoning its individual exists here and throughout the accessible worlds, so cannot be concrete under bare X1.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "a3f9e943-f2b9-4b9f-b06d-0c9b58e71a9d",
+    "b6a61884-3383-40e7-8d54-7dfabd680e2f",
+    "aeac9815-e863-4c42-b7be-89602a40ef61"
+  ],
+  "sense_bridges": [
+    {
+      "term": "FACT_VERSUS_BEARER_CONTINGENCY",
+      "from": "ebe174b1-f28f-4380-9177-a036c0ff49af",
+      "to": "7d2b4a54-7211-4345-9297-08af7b731bd9",
+      "statement_id": "dfee0762-9fc0-401b-bdec-11e74a3763d6"
+    }
+  ]
+}

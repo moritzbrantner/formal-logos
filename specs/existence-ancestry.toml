@@ -1,0 +1,107 @@
+# Analyst comparison for #2145. No source attribution.
+[batch]
+vocab = "TruthCore.Explanation.ExistenceAncestry"
+results = "TruthCore.Results.Explanation.ExistenceAncestry"
+
+[[statement]]
+id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+label = "An earlier contingent existence fact or a concrete bearer’s existence fact for each contingent one"
+lean = "ContingentExistenceHasAncestor"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "OPEN analyst premise. For each individual x whose existence fact holds at w and fails at some accessible world, some path of one or more reasons at w leads from the existence fact of an individual y to that of x. Either y is concrete or the existence fact of y holds at w and fails at some accessible world. The premises about truth of reasons, agreement with existence and well-foundedness are separate. No guarantee of the outcome is required."
+
+[[statement]]
+id = "3a46fb5e-6fb6-4d10-907f-c6bc0237bfd6"
+label = "Earlier existence facts for some contingent existence fact concern only necessary nonconcreta"
+lean = "AncestryGap"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "Analyst consequence. Some individual has an existence fact true at w and false at an accessible world. For every path of one or more reasons at w to this fact that starts with an existence fact, the individual at its start is outside the class of concrete individuals and exists at w and at every world accessible from w. There may be no such path. The order is that of reasons."
+
+[[statement]]
+id = "c35645cc-c5ab-4543-9a9e-218bd3e6e6ff"
+label = "Two rooted profiles, a bare value account and a regress of reasons for existence"
+lean = "AncestryControls"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "e8523a80-d3e5-4c00-a168-63ad37471b27", "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "2dc3724c-be79-4811-bd7a-3dd559ea4d44", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "1da63c28-4572-5787-82a0-51425c0f4b6a", "b6a61884-3383-40e7-8d54-7dfabd680e2f", "a3f9e943-f2b9-4b9f-b06d-0c9b58e71a9d", "f9e260b1-c206-5d41-a054-fac13cf68e67", "a61d3807-50e9-595e-9011-9123fd606a4b"]
+paraphrase = "Analyst tests at world false. In both rooted variants coherence, factivity, well-foundedness of reasons there, a contingent existence fact, reasons for every contingent fact, the ancestry requirement, the support path premise and a necessary actual root hold. With no causes of esse, the exercise premise fails in the first variant. Each contingent existence fact has a reason that guarantees it. The second variant reverses those answers. Bare X1 with the realization reason has coherent factive well-founded reasons, a contingent existence fact, reasons for every contingent fact and for each contingent existence fact a reason that guarantees it. It has the ancestry gap and fails the ancestry requirement and necessary concrete existence. The regress has coherent factive reasons, a contingent existence fact, reasons that guarantee all such facts and the ancestry requirement, but lacks both well-foundedness of reasons and a necessary concretum."
+
+[[argument]]
+id = "9583c98a-0d08-4650-97f0-8028b4005d83"
+label = "Produce a path of reasons to each contingent existence fact"
+theorem = "ofProducers"
+premises = ["b0a92232-c0e9-4436-a4ed-86b76b131f83", "769f6038-fcfa-481b-9262-c32582aba90b", "9fbbce8d-452b-4321-851c-166f1d21dceb", "82eeeb3c-b96d-5483-b1ac-f6059ff02211"]
+conclusion = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Consider whether the reason guaranteeing existence is an existence fact."
+meaning = "A reason guaranteeing a contingent existence fact must itself be contingent by factivity and failure at an accessible world. If it is an existence fact it gives the path directly. Otherwise the producer premise and concreteness of causes of esse provide a concrete individual whose existence fact is a reason for that reason."
+description = "This implication uses the factivity clause of the shared background. Well-foundedness is needed in the subsequent descent. The implication concerns the joint premises."
+
+[[argument]]
+id = "e1b7babb-43bb-48ba-8e93-e189a17c7943"
+label = "Necessary concrete existence from paths among existence facts"
+theorem = "necessaryConcrete"
+premises = ["dfee0762-9fc0-401b-bdec-11e74a3763d6", "b0a92232-c0e9-4436-a4ed-86b76b131f83", "a96fb7a4-e612-4e87-9df9-aee60b13bb3d", "ef6ba28b-9f42-4798-b939-69429cb34216"]
+conclusion = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Choose a minimal eligible existence fact under nonempty paths of reasons."
+meaning = "Consider true existence facts that are contingent or are of concrete individuals. A contingent one exists. A minimal one cannot be contingent since the ancestry requirement and factivity would then supply an earlier eligible fact. Coherence and classical logic give the same concrete individual at w and all accessible worlds."
+description = "A conditional route without a producer or a requirement that reasons guarantee what they explain."
+
+[[argument]]
+id = "a1c77aeb-76f3-4629-bbc2-73ea1cb24142"
+label = "A necessary actual root from two requirements on paths of reasons"
+theorem = "actualRoot"
+premises = ["dfee0762-9fc0-401b-bdec-11e74a3763d6", "b0a92232-c0e9-4436-a4ed-86b76b131f83", "a96fb7a4-e612-4e87-9df9-aee60b13bb3d", "ef6ba28b-9f42-4798-b939-69429cb34216", "2aa97789-8e53-4662-9e37-3690fbfe19db"]
+conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Apply the path requirement for supported necessary concrete individuals to the minimal existence fact."
+meaning = "The same minimality argument supplies a concrete individual at w and every accessible world. Any actual concrete ground would give a path from the existence fact of some actual concrete ground to this minimal fact. This contradicts minimality."
+description = "Conditional on both path requirements in the given profile. Nothing follows here about grounds elsewhere."
+
+[[argument]]
+id = "445bc3a1-b0fa-472c-a97a-1dd5707c9fb1"
+label = "Bare X1 restricts the ancestors of some contingent existence fact"
+theorem = "bareGap"
+sense_bridges = [{term = "FACT_VERSUS_BEARER_CONTINGENCY", from = "FACT_VERSUS_BEARER_CONTINGENCY_2", to = "FACT_VERSUS_BEARER_CONTINGENCY_1", statement_id = "dfee0762-9fc0-401b-bdec-11e74a3763d6"}]
+disambiguations = ["aeac9815-e863-4c42-b7be-89602a40ef61"]
+premises = ["8828e960-a161-497d-b5ae-3e6d8608687e", "dfee0762-9fc0-401b-bdec-11e74a3763d6", "b0a92232-c0e9-4436-a4ed-86b76b131f83"]
+conclusion = "3a46fb5e-6fb6-4d10-907f-c6bc0237bfd6"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Select a minimal contingent existence fact under nonempty paths of reasons."
+meaning = "Bare X1 gives a contingent concretum. Coherence gives a contingent existence fact. By minimality, every existence fact earlier than the selected one fails to be contingent. It is true here by factivity. By coherence and classical reasoning its individual exists here and throughout the accessible worlds, so cannot be concrete under bare X1."
+description = "The bare value premise supplies its population and contingency clauses. No feature of the value ranking supplies the restriction. The conclusion does not state that the selected individual is concrete."
+
+[[argument]]
+id = "53586066-978a-436c-bbdc-8d5a82a48d4e"
+label = "Test ancestry separately from necessitation, exercises and well-foundedness"
+theorem = "checks"
+sense_mixing_control = true
+disambiguations = ["aeac9815-e863-4c42-b7be-89602a40ef61"]
+premises = []
+conclusion = "c35645cc-c5ab-4543-9a9e-218bd3e6e6ff"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare explicit reasons in the two rooted variants, the realization row and an infinite regress."
+meaning = "Check both rooted variants with the same population and no causes of esse. In the bare account take the population that differs across worlds and the realization reasons. In the regress, give each existence fact at false the next existence fact as its reason. Check all four cases against the relevant conditions on reasons and populations."
+description = "The models distinguish formal consequences and do not establish which assignments explain anything in reality. See docs/notes/existence-ancestry.md."
+
+[[relation]]
+id = "d9aac450-552d-48f1-91c9-4428a77310e2"
+label = "The gap under bare X1 is an alternative to the ancestry requirement"
+subject_kind = "statement"
+subject_id = "3a46fb5e-6fb6-4d10-907f-c6bc0237bfd6"
+predicate = "alternative_to"
+object_kind = "statement"
+object_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+note = "Where existence facts agree with existence at all worlds, the gap excludes the ancestry premise. Bare X1 yields this alternative under coherence, factivity and well-foundedness. The realization profile meets these conditions."
+
+[[relation]]
+id = "b6262de4-ea7a-46d5-a976-065db86a0f44"
+label = "Two separations and two boundaries for the ancestry premise"
+subject_kind = "argument"
+subject_id = "53586066-978a-436c-bbdc-8d5a82a48d4e"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+note = "The rooted variants separate the ancestry requirement from the producer premises. The bare account and regress show where the inference to a necessary concretum can fail."

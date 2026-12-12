@@ -1,0 +1,11 @@
+{
+  "id": "b6632b24-dc35-4d5b-9d30-6b639f36fb1b",
+  "label": "Test ancestry separately from necessitation, exercises and well-foundedness",
+  "argument_id": "53586066-978a-436c-bbdc-8d5a82a48d4e",
+  "challenge_module": "TruthCore.Results.Explanation.ExistenceAncestry.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ExistenceAncestry.Solution",
+  "theorem": "TruthCore.Results.Explanation.ExistenceAncestry.checks",
+  "comparator_config": "results/b6632b24-dc35-4d5b-9d30-6b639f36fb1b/comparator.json",
+  "status": "solution-present",
+  "description": "The models distinguish formal consequences and do not establish which assignments explain anything in reality. See docs/notes/existence-ancestry.md."
+}

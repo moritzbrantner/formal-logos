@@ -1,0 +1,17 @@
+{
+  "id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "label": "An earlier contingent existence fact or a concrete bearer’s existence fact for each contingent one",
+  "paraphrase": "OPEN analyst premise. For each individual x whose existence fact holds at w and fails at some accessible world, some path of one or more reasons at w leads from the existence fact of an individual y to that of x. Either y is concrete or the existence fact of y holds at w and fails at some accessible world. The premises about truth of reasons, agreement with existence and well-foundedness are separate. No guarantee of the outcome is required.",
+  "lean_declaration": "TruthCore.Explanation.ExistenceAncestry.ContingentExistenceHasAncestor",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ac744eb8-e561-4443-87aa-43435558a7af",
+  "label": "Realization respects every symmetry of the value order",
+  "paraphrase": "OPEN analyst premise. At a fixed world every symmetry of the value order carries each realized candidate to a realized candidate. It constrains the outcome itself. A law admitting several alternatives need not make the realized outcome satisfy this condition.",
+  "lean_declaration": "TruthCore.Explanation.ValueSelection.InvariantRealization",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "49d330b6-ffef-4e18-b170-3eb1cb0a0191"
+  ]
+}

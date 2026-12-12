@@ -1,0 +1,25 @@
+{
+  "id": "bc9351ac-4b93-4ddc-8b0b-a3595ebab3ae",
+  "label": "Symmetries of value and two populations at the same actual world",
+  "argument_id": "14cebbe4-3916-457e-ae3f-26ba1d614877",
+  "challenge_module": "TruthCore.Results.Explanation.ValueSelection.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueSelection.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueSelection.selectionCertificate",
+  "comparator_config": "results/bc9351ac-4b93-4ddc-8b0b-a3595ebab3ae/comparator.json",
+  "status": "solution-present",
+  "description": "A test of the bare value foundation. At fixed value, membership and realization at the selected world, even invariance under the value order can leave the existence of a necessary concretum open. A different order with one fixed maximal candidate shows how a common member of the fixed maximal candidates can exist at every world while absent from some maximal candidate. These are models of the stated conditions only.",
+  "research_comparisons": [
+    {
+      "target_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+      "rival_statement_id": "8828e960-a161-497d-b5ae-3e6d8608687e",
+      "sense_definition_id": "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+      "outcome": "model-witnessed",
+      "conditions": "REALIZATION_LAW_2 with exclusivity, existence through realization and invariance under every permutation preserving and reflecting value comparisons. No common member of the fixed maxima in the varying model.",
+      "scope": "Outcome candidates with the isolatedD relation. Both worlds accessible from false. Same ranking, membership and realization at the selected world in both accounts.",
+      "coverage": "Two Boolean worlds and two concrete individuals. No exhaustiveness claim beyond the given models.",
+      "exclusivity": "Exactly one candidate at every world in each account.",
+      "witness": "The changing isolatedD control satisfies BareValueFoundationAt at false and lacks a necessary concretum. The constantC isolatedD control has a necessary concretum there.",
+      "next_step": "Find an independent motivation for common membership of the fixed maximal candidates."
+    }
+  ]
+}
