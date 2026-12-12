@@ -286,22 +286,22 @@ regional exception and two regional sources reaching a suitable target.
 
 ## Next step
 
-Consolidate the reviewed work in dependency order. Start with the
-[ancestry comparison](notes/existence-ancestry.md) behind premise C.
-Keep one candidate individual, the same possibilities and the same
-successes in later explanations. Compare a brute beginning, a
-necessary beginning and a regress. For each proposed reason, ask
-which of these can retain it and why. Give priority to a reason
-bearing on the beginning itself, including whether another individual
-could take its role. A test that all three pass gives no basis for
-preferring one of them on that test.
+The owner paused the particular foundation question on 2026-12-12 to
+redesign the investigation method. Keep that study paused. The
+unfinished WhyPreference draft in the separate `research/why-preference`
+checkout has no standing. The earlier [search](notes/ancestry-search.md)
+and [correction](notes/correction-subject.md) results are local on
+`research/foundation-comparison`. Do not repeat their tests as new work.
+Keep #2145 lanes 2–5 deferred.
 
-If the [persistence test](notes/detector-return.md) still requires
-assuming the disputed roster of possible producers, turn to the
-[source's own operation](notes/naming-assent.md). Hold the recipient's
-reasoning fixed and test who has to understand a correction. Feed any
-discrimination back into the same [argument](notes/investigator-assent.md)
-and include suspension as a rival answer. Keep #2145 lanes 2–5 deferred.
+On resuming argument research, first [reconstruct one parent decision](systematic-corpus-loop.md#from-a-disputed-premise-to-a-conclusion)
+from existing records. Choose a consequential argument with available
+results on opposing sides. Try to write its [verdict](systematic-corpus-loop.md#when-the-parent-question-has-been-answered)
+before dispatch. Locate the first missing comparison, especially a
+combination of existing commitments that nobody has tested together.
+Record what each outcome would change. After the test, return to that
+same decision and challenge the strongest repair. Carry unfinished
+comparisons forward even when an individual proof has merged.
 
 ## Previous comparison of assent and suspension
 

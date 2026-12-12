@@ -31,6 +31,10 @@ change, with the CI delta when available. Pending evidence stays pending. -->
 supersedes scope where used; otherwise explain why none is needed. Reconcile the
 existing note, issue and handoff. Preserve historical findings. Link revisions
 and consumer dispositions only for changed meaning/warrant/influential judgment.
+For argument research, link the parent assessment or mark it unfinished.
+Which combination did we test? What survives the strongest repair? What
+should an investigator now believe about the premise and the parent, and why?
+See docs/systematic-corpus-loop.md#when-the-parent-question-has-been-answered.
 Name the next unresolved test or reopening condition. After landing, update
 publication dispositions and issue completion; do not claim merged beforehand. -->
 
