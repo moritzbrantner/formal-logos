@@ -163,7 +163,7 @@ The master gives each worker a compact brief:
 
 1. **Target:** proposition, parent question/argument family and root obligation advanced: a root-route node, or a named bridge, connection plan and blocker; and why it is independent of the other active target. An unbuilt bridge is not an existing route; a target serving no root route is rejected.
 2. **Starting result:** baseline revision and the exact theorem, reviewed finding or attempt to build on, with scope and assumptions; for formal reuse, statement IDs, selected definitions and senses, and the Lean declaration. Without one, the closest evidence and what the search left open.
-3. **Question that could change the judgment:** the first unanswered question and the finding that would change the current assessment; at a shared bottleneck, the [negated-premise test](docs/systematic-corpus-loop.md#when-several-arguments-stop-at-the-same-premise) to identify what would discriminate between the strongest rival and the proposed premise.
+3. **Question that could change the judgment.** Use the [parent argument and rival comparison](docs/systematic-corpus-loop.md#from-a-disputed-premise-to-a-conclusion) even for a single route. Identify which part of the comparison the worker owns and what each answer would change. The coordinator owns the [return to the parent](docs/systematic-corpus-loop.md#when-the-parent-question-has-been-answered).
 4. **Expected value:** the useful change sought, with expected premise effects where relevant; a finding may clarify without discharging.
 5. **Ownership and reassessment:** file/argument ownership and the conditions for reporting a resolved or stalled branch. No work cap; an honest no-result report names approaches, obstacle and next test or reopening condition.
 
