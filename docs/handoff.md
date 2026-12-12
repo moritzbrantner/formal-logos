@@ -103,6 +103,45 @@ exclusion and the full naming rule, among its
 
 ## Current conclusion on rational assent
 
+For #143 I would affirm the occurrence of present inquiry, count
+the episode as real and use faithful designations for questions
+about the same individual. I would suspend on the strength of the
+present case alone about whether a necessary foundation exists and
+whether that source understands. These are separate questions. The
+[interactive map](visuals/investigator-assent.html) and
+[three decisions](notes/investigator-assent.md#three-premise-decisions)
+show why the first answers survive changes in the cost of withholding
+while success in tracing ordinary products can leave a brute starting
+condition untouched.
+
+The [foundation comparison](notes/foundation-preference.md) gives
+a reason to favor necessity at equal support under the contrastive
+standard. The [producer proof](notes/producer-root.md) identifies
+where a reason for existence must lead. The former needs warrant for
+the modal claim and the latter needs substantive principles about
+explanation. Combining them as if the first supplied all the premises
+of the second would overstate the case.
+
+The local [joint comparison](notes/joint-assent.md) shows why even
+favorable answers on each input need a further test. Under its loss
+rule separate failures of causal reach and naming add. A conclusion
+can also hold outside the argument's premises. One assessment of
+the same possibilities must account for both effects. The illustrative
+weights give no estimate of the strength of the case.
+
+The best comparison beyond necessity grants the root and a thinking
+recipient to both sides. The [source of an exercise](notes/matched-exercise.md)
+can supply work through an intermediary. The test leaves open
+transmission of being itself. The [intellect comparison](notes/naming-assent.md)
+separates producing the thinker from understanding a reason.
+Identifying the source with the subject of understanding still needs
+support. See the [independent reviews](notes/foundation-comparison-review.md).
+The map and these newer comparisons are local on
+`research/foundation-comparison`. The two merged checkpoints above
+are available on `main`.
+
+## Earlier conclusion on rational assent
+
 On `research/foundation-comparison`, from `5d6bd5768` through `4ffefe04a`.
 [Independent reviews](notes/foundation-comparison-review.md) cover
 these [comparisons](notes/investigator-assent.md#testing-the-remaining-steps).
@@ -179,11 +218,22 @@ regional exception and two regional sources reaching a suitable target.
 
 ## Next step
 
-Test the further causal role in `da09703b`. Keep the initial source
-and intermediary present and vary the contribution to the exercise
-at issue. Seek evidence distinguishing a contributor from an enabler
-on both the immediate and mediated interpretations. Explain when the
-test also bears on existence itself. Keep #2145 lanes 2–5 deferred.
+Consolidate the reviewed work in dependency order. Start with the
+[ancestry comparison](notes/existence-ancestry.md) behind premise C.
+Keep one candidate individual, the same possibilities and the same
+successes in later explanations. Compare a brute beginning, a
+necessary beginning and a regress. For each proposed reason, ask
+which of these can retain it and why. Give priority to a reason
+bearing on the beginning itself, including whether another individual
+could take its role. A test that all three pass gives no basis for
+preferring one of them on that test.
+
+If the [persistence test](notes/detector-return.md) still requires
+assuming the disputed roster of possible producers, turn to the
+[source's own operation](notes/naming-assent.md). Hold the recipient's
+reasoning fixed and test who has to understand a correction. Feed any
+discrimination back into the same [argument](notes/investigator-assent.md)
+and include suspension as a rival answer. Keep #2145 lanes 2–5 deferred.
 
 ## Previous comparison of assent and suspension
 
