@@ -1,0 +1,11 @@
+{
+  "id": "3b822b5a-9f66-4780-85fc-560c004b9bc6",
+  "label": "Test the path premise while holding the facts and reasons fixed",
+  "argument_id": "ce62fd68-4ea8-418c-99b7-78ff4ddb286f",
+  "challenge_module": "TruthCore.Results.Explanation.ProducerRoot.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ProducerRoot.Solution",
+  "theorem": "TruthCore.Results.Explanation.ProducerRoot.pathControls",
+  "comparator_config": "results/3b822b5a-9f66-4780-85fc-560c004b9bc6/comparator.json",
+  "status": "solution-present",
+  "description": "A test in two profiles of the path requirement and the separate ban on contingent support. It establishes no judgment about actual support."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "f2e216ed-3084-4f58-b442-68a5690d6671",
+  "label": "The two profiles test the path from an actual ground to a necessary concretum",
+  "subject_kind": "argument",
+  "subject_id": "ce62fd68-4ea8-418c-99b7-78ff4ddb286f",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "2aa97789-8e53-4662-9e37-3690fbfe19db",
+  "note": "The producer premises hold in both profiles. Dropping the path requirement permits failure of the necessary actual root conclusion."
+}

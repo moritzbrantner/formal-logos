@@ -72,6 +72,7 @@ public import TruthCore.Results.Explanation.PSRStrength.Solution
 public import TruthCore.Results.Explanation.PairedInterventions.Solution
 public import TruthCore.Results.Explanation.PathRelocation.Solution
 public import TruthCore.Results.Explanation.PopulationEntry.Solution
+public import TruthCore.Results.Explanation.ProducerRoot.Solution
 public import TruthCore.Results.Explanation.RepresentedOccurrence.Solution
 public import TruthCore.Results.Explanation.RestrictedBruteness.Solution
 public import TruthCore.Results.Explanation.SelectionCoverageBoundary.Controls.Solution

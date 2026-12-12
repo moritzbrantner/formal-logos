@@ -1,0 +1,32 @@
+{
+  "id": "a7fcbc49-59cb-4a63-9fa6-1756045faed9",
+  "label": "From the producer premises to a necessary actual root and GOD_4",
+  "date": "2026-12-11",
+  "statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "0bdcf366-29c7-5d45-b603-5c929dcad976",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "2aa97789-8e53-4662-9e37-3690fbfe19db",
+    "91b085c4-f1c7-5ada-9848-8e7dc753313a",
+    "8978549c-8a8b-4ca5-821a-a16a71ece10f"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "The six producer premises and a path of reasons for some actual ground of each supported actual necessary concretum give a necessary actual root. The prior conclusion of a necessary concretum alone supplies no control of incoming grounds. The proof selects a minimal existence fact instead. Two profiles allow contingent support of a necessary concretum. Adding one support edge defeats the path premise and the necessary root while preserving the producer inputs and well-founded actual grounding. Coverage extends exclusion of existing concrete grounds to all worlds. The separate route to GOD_4 uses the same root with the fixed esse grades and cause principles, and keeps the remaining premises of the full naming argument. See docs/notes/producer-root.md.",
+  "evidence": [
+    "bf674f5f-33f0-45fa-b369-8083bbacf465",
+    "3b822b5a-9f66-4780-85fc-560c004b9bc6",
+    "8e80f525-aca8-44e0-aef6-f627e9fd0ef5",
+    "632bda00-b211-4c0a-b8e1-24fd52af6bed",
+    "869d5a7a-a90b-4e64-ac16-2577195ec6d2"
+  ],
+  "blocker": "The path premise needs an existence fact of a selected supplier among the reasons, if needed through other reasons. Test whether the same supplier gives such a reason to a given exercise or only enables it. The producer premise and the passage to GOD_4 by the full description remain open.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-11"
+    }
+  ]
+}

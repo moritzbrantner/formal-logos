@@ -1,0 +1,11 @@
+{
+  "id": "8e80f525-aca8-44e0-aef6-f627e9fd0ef5",
+  "label": "Uniqueness of the actual root from a necessary actual root and the maximum at esse",
+  "argument_id": "3bc87b92-15bc-4106-bcb8-58ea43b97f92",
+  "challenge_module": "TruthCore.Results.Explanation.ProducerRoot.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ProducerRoot.Solution",
+  "theorem": "TruthCore.Results.Explanation.ProducerRoot.uniqueRoot",
+  "comparator_config": "results/8e80f525-aca8-44e0-aef6-f627e9fd0ef5/comparator.json",
+  "status": "solution-present",
+  "description": "Only actual concrete roots of the selected relation at w are compared. The grade and cause premises concern esse."
+}

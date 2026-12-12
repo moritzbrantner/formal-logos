@@ -1,0 +1,17 @@
+{
+  "id": "769d36b7-01b6-43b3-ac69-04ffd51d787d",
+  "label": "Uniqueness of the actual root from a necessary actual root and the maximum at esse (inference)",
+  "input_statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae",
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+    "e4e6b0cd-f61a-5605-a302-573c67cf063a"
+  ],
+  "output_statement_id": "91b085c4-f1c7-5ada-9848-8e7dc753313a",
+  "rule": "Use a maximum at esse to identify all actual roots.",
+  "meaning": "Use the root to obtain a maximum at esse. Under the premise about causes at the maximum and the premise that a distinct cause of esse supplies an actual concrete ground, the maximum equals every actual root. Retain the necessary witness from the premise.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

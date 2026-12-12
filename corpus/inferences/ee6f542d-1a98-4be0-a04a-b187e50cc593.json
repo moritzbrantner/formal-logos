@@ -1,0 +1,10 @@
+{
+  "id": "ee6f542d-1a98-4be0-a04a-b187e50cc593",
+  "label": "Test the path premise while holding the facts and reasons fixed (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "8978549c-8a8b-4ca5-821a-a16a71ece10f",
+  "rule": "Compare the selected relations at false.",
+  "meaning": "The middle individual supports one necessary individual in the first profile and both necessary individuals in the second. Its existence explains that of the first target. The path premise holds in the first profile. In the second there is no necessary actual root, which also excludes the path premise given the other inputs.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
