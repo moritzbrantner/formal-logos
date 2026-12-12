@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Logic.AncestryTransfer.Challenge",
+  "solution_module": "TruthCore.Results.Logic.AncestryTransfer.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Logic.AncestryTransfer.trialAnswers"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "52a8093d-f534-493e-96ac-466aa51fe7c4",
+  "label": "Derive the whole verdict in the pair despite error at the selected point",
+  "argument_id": "c24a0904-c2d2-4332-a3a6-140decb544eb",
+  "challenge_module": "TruthCore.Results.Logic.AncestryTransfer.Challenge",
+  "solution_module": "TruthCore.Results.Logic.AncestryTransfer.Solution",
+  "theorem": "TruthCore.Results.Logic.AncestryTransfer.pairTest",
+  "comparator_config": "results/52a8093d-f534-493e-96ac-466aa51fe7c4/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst comparison for #143. Attribution deferred. See docs/notes/ancestry-transfer.md."
+}

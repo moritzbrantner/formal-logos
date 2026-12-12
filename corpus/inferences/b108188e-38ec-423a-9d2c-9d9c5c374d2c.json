@@ -1,0 +1,10 @@
+{
+  "id": "b108188e-38ec-423a-9d2c-9d9c5c374d2c",
+  "label": "Derive the whole verdict in the pair despite error at the selected point (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "bdc54b16-69bc-44a9-8555-72383bc968d2",
+  "rule": "Apply each stage to the same tagged profiles and the calibrated skew measure",
+  "meaning": "The existence fact of the target is contingent in both accounts. Compute the report likelihoods. Show that a path from the source puts the target in every solution of the transmission equation with sources as inputs. Retain reasons for the grounds and apply the remaining inputs on the ancestry side. Check failure at the other point.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

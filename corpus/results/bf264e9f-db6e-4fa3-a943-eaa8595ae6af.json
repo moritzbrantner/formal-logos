@@ -1,0 +1,11 @@
+{
+  "id": "bf264e9f-db6e-4fa3-a943-eaa8595ae6af",
+  "label": "Compare the two shares of interpretations satisfying GOD_4 existence",
+  "argument_id": "4598c959-e1b3-46bb-85db-431b9a29b598",
+  "challenge_module": "TruthCore.Results.Logic.AncestryTransfer.Challenge",
+  "solution_module": "TruthCore.Results.Logic.AncestryTransfer.Solution",
+  "theorem": "TruthCore.Results.Logic.AncestryTransfer.acrossProfiles",
+  "comparator_config": "results/bf264e9f-db6e-4fa3-a943-eaa8595ae6af/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst comparison for #143. Attribution deferred. See docs/notes/ancestry-transfer.md."
+}

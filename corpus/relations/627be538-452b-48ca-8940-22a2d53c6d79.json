@@ -1,0 +1,10 @@
+{
+  "id": "627be538-452b-48ca-8940-22a2d53c6d79",
+  "label": "Test the joint verdict under a residual risk of failure of maximum causation",
+  "subject_kind": "argument",
+  "subject_id": "cb2dbcd2-91b2-4030-9c3f-ec2e868f43a2",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "2b155dfb-03f1-4617-a722-6594cd1498dd",
+  "note": "The same posterior gives a reason for every premise and the conclusion exactly under the stated inequality."
+}

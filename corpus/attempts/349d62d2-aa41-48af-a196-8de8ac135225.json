@@ -1,0 +1,39 @@
+{
+  "id": "349d62d2-aa41-48af-a196-8de8ac135225",
+  "label": "Can a successful ancestry check give a reason to believe that GOD_4 exists?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "2b155dfb-03f1-4617-a722-6594cd1498dd",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "f48fe996-10ac-4559-bed0-378346134a87",
+    "bdc54b16-69bc-44a9-8555-72383bc968d2",
+    "3198fca0-e341-4c54-9c86-b93931f05c91",
+    "e6afb670-76a2-419f-9879-dfa24d66de40",
+    "3b9e0cd1-7d85-4586-9a59-be49db259fde"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "The original stages give a fallible reason for the whole argument in a calibrated pair. With an immediate cause rival, ancestry no longer guarantees every other premise. The same report increases confidence in GOD_4 existence and leaves each of assent, denial and giving no answer possible as the share of interpretations with causes through intermediaries varies. With stable shares in a wider comparison, a gain for ancestry increases confidence in GOD_4 existence exactly when the share satisfying it is higher among the interpretations granting ancestry. See docs/notes/ancestry-transfer.md.",
+  "evidence": [
+    "52a8093d-f534-493e-96ac-466aa51fe7c4",
+    "d0fc0d2b-6ee8-429e-bd85-e829a0dd1534",
+    "bf264e9f-db6e-4fa3-a943-eaa8595ae6af",
+    "2dabeac8-c352-4ac0-9510-5df3ae4f9e9e",
+    "92412215-98c9-4143-9015-285fb7bc597e",
+    "c426cd19-a73f-4b57-bb0f-074b32814011",
+    "e62cae52-2cf6-4e35-a8d7-3c14fcf32af6",
+    "7479bde1-ad94-4fb0-9768-bbe9bc52f1fa"
+  ],
+  "blocker": "The weights and reporting probabilities are controls. Check the reporting chances at a disputed target and whether the source supplies the exercise through the intermediary. The naming bridge, the real shares on both sides of ancestry and the cost of withholding remain open.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

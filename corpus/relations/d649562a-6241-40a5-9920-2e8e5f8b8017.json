@@ -1,0 +1,10 @@
+{
+  "id": "d649562a-6241-40a5-9920-2e8e5f8b8017",
+  "label": "Realize the joint verdict for a single investigator with calibrated ancestry evidence",
+  "subject_kind": "argument",
+  "subject_id": "c24a0904-c2d2-4332-a3a6-140decb544eb",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "2b155dfb-03f1-4617-a722-6594cd1498dd",
+  "note": "Check the same eleven inputs after a report about the tagged individual."
+}
