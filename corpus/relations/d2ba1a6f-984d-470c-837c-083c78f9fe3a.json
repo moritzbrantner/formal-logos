@@ -1,0 +1,10 @@
+{
+  "id": "d2ba1a6f-984d-470c-837c-083c78f9fe3a",
+  "label": "Test which distinctions in value judgments can be inferred from signal recommendations",
+  "subject_kind": "argument",
+  "subject_id": "dcb16206-9877-4289-a267-33b5d24e22d3",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+  "note": "When the recommendation depends on suffering, it can still conceal whether two descriptions of pleasure concern one episode. This limits the inference from a response to value to the content the source apprehends."
+}

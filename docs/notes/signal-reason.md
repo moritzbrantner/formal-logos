@@ -213,3 +213,150 @@ argument (1895c9f3) needs recognition of the contained item. Distinct states
 for settings establish neither containment of a candidate nor recognition.
 This comparison supplies no additional warrant for the step to intellect
 through 30c6f4c5 and fad1a1ac.
+
+## When a report repeats, has the harm increased?
+
+Analyst [test](../../corpus/attempts/c64992b5-c7e5-4563-8dfc-036ca9950176.json)
+for #2145, X1, on 2026-12-12. Attribution deferred.
+[Definitions](../../TruthCore/Explanation/RecipientReports.lean)
+and [proofs](../../TruthCore/Results/Explanation/RecipientReports/Solution.lean).
+
+Keep code 0 and a presumption favouring inclusion throughout. The
+presumption counts for one unit. Each distinct benefit the companion
+would receive, here an episode of pleasure, counts for two units
+in favour of inclusion. Each distinct harm the companion would suffer
+counts for two against. These weights model equal increments with
+the presumption deciding a balance. No welfare level is assigned to
+someone who never exists. The original ranking of populations still
+ties them. This comparison concerns the additional reason alone.
+
+Consider two histories. Both report the same benefit. One reports pain
+A, the other pain B. The next report concerns pain A in both.
+
+| Earlier pain | Earlier recommendation | What the next report adds | Revised recommendation |
+| --- | --- | --- | --- |
+| A | Include | Nothing | Include |
+| B | Include | One more harm | Omit |
+
+The example assumes the reports identify episodes correctly. Repeating
+a report of A gives no additional suffering to count. Distinct episodes
+of equal severity can each matter to the recipient. This gives a reason
+to preserve their identity even for someone who doubts that benefits
+can compensate for harms at the rate stipulated here.
+
+**Assessment.** In `323d082f` the recommendation tracks the weighted
+comparison. The reason to avoid harm passes `GuidedByOutweighed` at
+one benefit and one harm. Raising this reason alone can reverse the
+recommendation. The proof applies `guidanceOfTracking` from the module
+of `1587c760`. The original presumption stays fixed. The output of
+this assessment supplies the resulting preference (the argument of
+`SignalGuidance.priority`) for `SignalGuidance.comparison` (`0a5ac515`)
+at code 0. Only the recommended signal passes the earlier favouring
+test. Reading the unchanged presumption alone cannot do this.
+
+**Retention.** In `357244ff` two histories give the same recommendations
+under every common continuation exactly when they report the same set
+of benefits and the same set of harms. For the difficult direction,
+take any episode number and a finite set covering that number and
+both histories. Report every benefit and harm in that set, leaving
+out just the episode under test. If testing a benefit, inclusion now
+indicates that it was already reported. If testing a harm, add a fresh
+harm as well. Omission now indicates that the tested harm was already
+reported. The proof uses Mathlib's `Language.leftQuotient_accepts_apply`
+to relate possible continuations to a program state.
+
+Thus every deterministic program matching the recommendations on all
+finite strings distinguishes both sets. Even single reports of harm
+reach distinct states for distinct numbers. Storing totals alone fails.
+The earlier four settings sufficed when a priority was supplied anew.
+Here a procedure storing sets and comparing their sizes suffices for
+an unbounded range of episodes. No specific internal storage layout
+or ability to describe its own states follows.
+
+### Which descriptions refer to one episode?
+
+Now let numbers in the reports stand for descriptions. Two maps supply
+the identity of the episode each description picks out, one map for
+pleasure and one for suffering. The respondent still counts each episode
+once. Result `9fac4d1b` asks what we can recover about the maps from
+recommendations on all finite inputs, holding the weights fixed.
+
+* One report of pleasure and two of suffering give omission exactly
+  when the latter describe different episodes. This tests any pair of
+  descriptions of suffering.
+* If two distinct episodes of suffering can be reported, hold them fixed.
+  Two descriptions of pleasure now give inclusion exactly when they
+  describe different episodes.
+* If only one episode of suffering can be reported, a single episode
+  of pleasure already outweighs it. Treating every description of
+  pleasure as a different episode gives exactly the same recommendations
+  as treating them all as descriptions of one. This agreement disappears
+  when every description of suffering also picks out a different episode.
+
+Thus two pairs of maps agree on every recommendation exactly when
+they agree on identity for suffering and, if at least two episodes of
+suffering can be reported, also on identity for pleasure.
+Agreement on which descriptions pick out the same episode fixes the
+number of distinct episodes in any finite list. In the last case even
+the number of pleasures can be dropped once we know whether there are
+any. This explains the asymmetry. The presumption inclines the decision
+toward inclusion when the two counts are equal.
+
+The tests recover distinctions within this family of rules. They cannot
+recover the names of the episodes, certify that the maps are correct or
+tell us how a respondent arrived at them. Two independent descriptions
+can pick out the same pain even if their wording differs. Evidence
+linking them to one occurrence would test a rule restricted to counting
+different wordings. The formal maps already supply a verdict about
+identity.
+
+### What changes in the case for a personal source?
+
+If the reports give the complete facts of each alternative, the comparison
+tests variation in those facts. If they give partial evidence, the very
+same test measures revision of an estimate. Every finite history admits
+extensions favouring either signal (`323d082f`). Even truthful reports
+need a reason to take the list as complete or to bound what is missing.
+And when only the reports change while the recipient's actual good stays
+fixed, the no-variation clause of `b5fe7a87` already excludes dependence
+on that fixed ranking. This distinction matters especially for a source
+proposed to know the complete alternatives without learning by reports.
+
+The profile meets `GoodGeneral` for the stipulated ranking. Here the
+control is constant because the code and presumption never change.
+We stipulate that neither candidate signal is a present input. This
+requires a distinction between the reports and the candidate actions.
+Whether this exhausts what must be fixed about the end is open.
+
+Does the need to distinguish episodes increase what must be
+apprehended? The individuation argument
+`1895c9f3` concerns the candidates being favoured. Applying its module's
+`favouredIndividuated` and `realizationAllowsSeveralFavourings` gives
+an exact contrast. Under item realization the two items must differ. The two
+signals themselves already suffice as items in the formal realization
+because the relation between them can vary with the entire history.
+This assignment supplies no locus for real items in a source. The need
+to distinguish reports in successive updates gives no corresponding
+bound on parts of a timeless source.
+
+My provisional judgment is that the repetition test would favour
+assessment over following the supplied priority alone. It leaves
+personal and impersonal assessment even. A personal source could count
+each harm once for the same recipient, however often described.
+An impersonal law could compare the two sets directly. Its price is a
+determinate account of which descriptions pick out one episode, why
+each counts for this recipient and why this balance guides production.
+A personal account also needs those first two judgments and a link
+from judgment to action. Neither account gets them from matching the
+recommendations. Bare X1 lacks even the additional comparison. No
+source is shown to face these inputs or to implement this procedure.
+
+A further test of memory alone would repeat the obstacle. What would
+change the judgment at `d1fb6414` is a reason why determining that two
+descriptions concern one occurrence from the circumstances requires
+the same bearer's apprehension. A useful next test would compare how
+each account corrects a mistaken identification when one report is
+withdrawn, allowing both access to the grounds for the correction. A
+new map supplied with the verdict would leave the question untouched.
+The route from `3b40009e` through `30c6f4c5` and `fad1a1ac` remains
+conditional.

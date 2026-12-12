@@ -1,0 +1,33 @@
+{
+  "id": "c64992b5-c7e5-4563-8dfc-036ca9950176",
+  "label": "Can repeated reports test a response to the recipient's good at fixed priority?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "f3c4f5e2-8c99-4cae-9b3d-3c6171db9db1",
+    "38013155-e06b-443d-8354-8f2f4065238e",
+    "ad486861-5352-4b85-a775-61f34aa1a566",
+    "b68179ff-7040-48d2-9137-60c487a62f78",
+    "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+    "d1fb6414-976e-4833-908d-17787cca2502"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "At fixed code and priority, a second distinct episode of suffering can reverse the recommendation. Repeating the first leaves it unchanged. Totals alone cannot determine all later responses. Any matching `Program` distinguishes both sets of reported episodes, yet the formal realization of the profile requires only two distinct items for the signals. Any finite history has extensions favouring opposite signals. With descriptions as inputs, the recommendations show which descriptions of suffering concern the same episode. When the reports can cover only one episode of suffering, they can leave the identity of episodes of pleasure open. See docs/notes/signal-reason.md.",
+  "evidence": [
+    "323d082f-65df-4307-8672-e99d5c1ad4a6",
+    "357244ff-ce2e-43cd-91e4-e6cd8386a604",
+    "9fac4d1b-3449-4d05-8baa-f7a1530d2844",
+    "0a5ac515-4005-410a-9cb1-3921d788b95c",
+    "1587c760-beab-4eba-8699-6a23b402335b",
+    "1895c9f3-8099-4117-aa9e-c1c7fd4b7f87"
+  ],
+  "blocker": "A rule can count each episode once given the identity and weight of the episodes. What determines which reports describe the same episode and how it bears on the companion? No test here establishes apprehension by the source.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

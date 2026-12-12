@@ -1,0 +1,13 @@
+{
+  "id": "38013155-e06b-443d-8354-8f2f4065238e",
+  "label": "To handle repeated reports a program must distinguish which episodes have been reported",
+  "paraphrase": "Analyst test. A `Program` keeps the two sets of reported episodes for and against inclusion and accepts when the second set is larger. Two histories have the same accepting continuations exactly when both sets agree. In any `Program` with `SameBehaviour`, histories reaching the same state agree on both sets. Distinct single reports of suffering reach distinct states.",
+  "lean_declaration": "TruthCore.Explanation.RecipientReports.Retention",
+  "definition_ids": [
+    "ec66dff1-81d6-4fbd-beaa-de1845a871ec",
+    "19deb631-a8e0-48e1-ac5e-c755c94762b7"
+  ],
+  "disambiguation_ids": [
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5"
+  ]
+}

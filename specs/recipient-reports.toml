@@ -1,0 +1,79 @@
+# Analyst tests for #2145, X1. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.RecipientReports"
+results = "TruthCore.Results.Explanation.RecipientReports"
+
+[[statement]]
+id = "A reason to avoid harm can reverse a recommendation at fixed priority"
+lean = "Assessment"
+definitions = ["af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "aaaad7b2-fd1c-49ad-ac0b-666763ef96df", "45541b02-ec42-4bae-9d45-4c67d2902004", "da7e9520-18d1-4514-8490-186e7b29a56d", "071b24f0-ef72-4012-8c7d-ab3be3335961", "b28d7e04-694b-442b-a42b-65f39190956f", "35ab5a34-4c6a-4327-97a2-a739a4263257", "96f1dfe9-ff9f-41a1-aeec-37746dde1256", "abd8cfa4-1887-47d5-86cc-e0f6092e4ded", "fae7bbb8-931c-4a95-9f44-1d59921d1c83"]
+disambiguations = ["8430c7dc-2972-4f47-87a9-ce4676533cdf"]
+paraphrase = "Analyst test at code 0. Start with one unit for inclusion. Each distinct episode of pleasure for the companion adds two units for inclusion and each distinct episode of suffering two for omission. The recommendation is omission exactly when the second set is larger. It agrees with the resulting order and gives the unique signal passing `FavouringSelects` under that preference. With one report of each kind the recommendation meets `GuidedByOutweighed` for the weight against inclusion. Treating neither signal as a present input, the profile meets `GoodGeneral`. The two signals themselves suffice as items in the formal realization for a bearer with this profile alone. Every realization by a relation on items at each history must distinguish the signals. Any finite history can be extended so that either signal ranks higher."
+
+[[statement]]
+id = "To handle repeated reports a program must distinguish which episodes have been reported"
+lean = "Retention"
+definitions = ["ec66dff1-81d6-4fbd-beaa-de1845a871ec", "19deb631-a8e0-48e1-ac5e-c755c94762b7"]
+disambiguations = ["0dfbd449-6bba-4263-b6d4-3fd5891562a5"]
+paraphrase = "Analyst test. A `Program` keeps the two sets of reported episodes for and against inclusion and accepts when the second set is larger. Two histories have the same accepting continuations exactly when both sets agree. In any `Program` with `SameBehaviour`, histories reaching the same state agree on both sets. Distinct single reports of suffering reach distinct states."
+
+[[argument]]
+id = "Compare the reasons for both signals as reports of harm change"
+theorem = "assessment"
+premises = []
+conclusion = "A reason to avoid harm can reverse a recommendation at fixed priority"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Increase the reason against inclusion alone and test continuations of any history."
+meaning = "At one episode of pleasure the second distinct episode of suffering reverses the order. Apply `guidanceOfTracking` and `favouredIndividuated`. To test incomplete evidence, fill both sets to equality and then add a fresh episode of suffering. See docs/notes/signal-reason.md."
+
+[[argument]]
+id = "Distinguish reported episodes by a common continuation"
+theorem = "retention"
+premises = []
+conclusion = "To handle repeated reports a program must distinguish which episodes have been reported"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare the sets of accepting continuations."
+meaning = "Choose a finite set covering all numbers in both histories and the number under test. Report an episode of each kind for every number in that set except the episode under test. When testing an episode of suffering also report one fresh episode of suffering. The resulting comparison shows whether the episode was already reported. See docs/notes/signal-reason.md."
+
+[[relation]]
+id = "Test whether guidance at fixed priority requires more than two items for the signals"
+subject_kind = "argument"
+subject_id = "Compare the reasons for both signals as reports of harm change"
+predicate = "tests"
+object_kind = "statement"
+object_id = "3b40009e-1c56-4cce-86ba-1980fd2cb9a7"
+note = "The profile satisfies the condition on favouring in the cognition criterion under the stated interpretation. Two items suffice for formal realization. Apprehension and the value of the proposed order remain open."
+
+[[relation]]
+id = "Test the distinction between states for evidence and items for signals"
+subject_kind = "argument"
+subject_id = "Distinguish reported episodes by a common continuation"
+predicate = "tests"
+object_kind = "statement"
+object_id = "3b40009e-1c56-4cce-86ba-1980fd2cb9a7"
+note = "The profile in the companion test meets the formal condition on favouring in the cognition criterion. Revising it requires distinguishing episodes even though two items suffice for the signals. No apprehension follows from the test."
+
+[[statement]]
+id = "When does the recommendation show that two descriptions concern the same episode?"
+lean = "IdentityTest"
+definitions = ["ec66dff1-81d6-4fbd-beaa-de1845a871ec", "19deb631-a8e0-48e1-ac5e-c755c94762b7"]
+disambiguations = ["0dfbd449-6bba-4263-b6d4-3fd5891562a5"]
+paraphrase = "Analyst test. Two maps assign numbers to descriptions of episodes, one for pleasure and one for suffering. Two such pairs of maps give the same recommendations under `SameBehaviour` exactly when they agree on which descriptions of suffering concern the same episode and, if the first pair distinguishes at least two episodes of suffering, agree also for pleasure. Compare assigning each description of pleasure its own number with assigning 0 to all of them. These give the same recommendations when all descriptions of suffering receive 0 and different recommendations on some inputs when each receives its own number."
+
+[[argument]]
+id = "Test the identity of episodes by comparing one or two of each kind"
+theorem = "identityTest"
+premises = []
+conclusion = "When does the recommendation show that two descriptions concern the same episode?"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Test pairs of descriptions and count distinct values in each image."
+meaning = "With one episode of pleasure, two reports of suffering give omission exactly when they describe distinct episodes. With two distinct episodes of suffering, two reports of pleasure give omission exactly when they describe the same episode. When at most one episode of suffering is available, the test for pleasure only needs to know whether any is reported. See docs/notes/signal-reason.md."
+
+[[relation]]
+id = "Test which distinctions in value judgments can be inferred from signal recommendations"
+subject_kind = "argument"
+subject_id = "Test the identity of episodes by comparing one or two of each kind"
+predicate = "tests"
+object_kind = "statement"
+object_id = "3b40009e-1c56-4cce-86ba-1980fd2cb9a7"
+note = "When the recommendation depends on suffering, it can still conceal whether two descriptions of pleasure concern one episode. This limits the inference from a response to value to the content the source apprehends."

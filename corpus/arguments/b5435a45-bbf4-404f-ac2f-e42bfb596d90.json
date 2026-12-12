@@ -1,0 +1,17 @@
+{
+  "id": "b5435a45-bbf4-404f-ac2f-e42bfb596d90",
+  "label": "Distinguish reported episodes by a common continuation",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "38013155-e06b-443d-8354-8f2f4065238e",
+  "inference_ids": [
+    "a3405a12-4f16-4ca5-aba3-c8ad39b182fa"
+  ],
+  "meaning": "Choose a finite set covering all numbers in both histories and the number under test. Report an episode of each kind for every number in that set except the episode under test. When testing an episode of suffering also report one fresh episode of suffering. The resulting comparison shows whether the episode was already reported. See docs/notes/signal-reason.md.",
+  "definition_ids": [
+    "19deb631-a8e0-48e1-ac5e-c755c94762b7",
+    "ec66dff1-81d6-4fbd-beaa-de1845a871ec"
+  ],
+  "disambiguation_ids": [
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5"
+  ]
+}
