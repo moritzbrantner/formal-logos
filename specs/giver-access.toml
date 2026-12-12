@@ -8,7 +8,7 @@ label = "Two restrictions on the giver of esse"
 lean = "Access"
 definitions = ["c751f318-12df-4590-8aca-d5080b3e4cfc", "a2c88ad4-fb87-484b-97c7-b7e9ae635953", "8934912c-7997-4af7-9520-ec94ff221043", "33ebf451-eb02-48f5-b420-24a34da9b865", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "07f3fb85-6036-4e42-8eb8-a18db846719f", "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5", "14d30c53-51c2-502d-b009-247dac0421e0", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "04d7652c-25df-46b0-8bef-2b619664855b", "a49e4cf1-ca4f-5519-9724-892af257cedb", "3ea2762f-1a85-5059-b4e7-d29f192b16b6"]
 disambiguations = ["e3357539-06c0-4b22-a646-f9452848b6a9"]
-paraphrase = "Analyst formulation. Consider efficient total giving of esse to an actual recipient with ESSE_BY_PARTICIPATION_1. If the bearer of that role is in PURE_ACT_1 and has the selected determination, it has grounded apprehension of two contents. Each says the role has at least one bearer and all bearers are in a given set. At most one bearer belongs to both sets. The sets may coincide."
+paraphrase = "Analyst formulation. Consider efficient total giving of esse to an actual recipient with ESSE_BY_PARTICIPATION_1. If the bearer of that role is in PURE_ACT_1 and has the selected determination, it has grounded apprehension of two contents. Each says the role has at least one bearer and all bearers are in a given set. The intersection of the two sets has at most one member. The sets may coincide."
 
 [[statement]]
 id = "d3d9cd29-00ae-4c69-ae40-14b15d454bbf"
@@ -16,7 +16,7 @@ label = "Truth of grounded restrictions on the givers"
 lean = "Fidelity"
 definitions = ["a5081e66-7432-442f-9fb3-0bb4f67fadfa", "a2c88ad4-fb87-484b-97c7-b7e9ae635953", "8934912c-7997-4af7-9520-ec94ff221043", "33ebf451-eb02-48f5-b420-24a34da9b865", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "07f3fb85-6036-4e42-8eb8-a18db846719f", "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"]
 disambiguations = ["e3357539-06c0-4b22-a646-f9452848b6a9"]
-paraphrase = "Analyst formulation. Whenever a subject apprehends with a cognitive basis the restriction to a set of those in the role of efficient total giving of the esse of a recipient, the role has at least one bearer and all its bearers belong to that set."
+paraphrase = "Analyst formulation. Whenever a subject apprehends with a cognitive basis that the role of efficient total giving of a recipient’s esse has a bearer and all its bearers lie in a given set of candidates, the role has a bearer and all its bearers lie in that set."
 
 [[statement]]
 id = "67e8878d-5f00-4934-bb22-a013f709cb90"
@@ -50,7 +50,7 @@ premises = ["8bc0c8d1-9fb3-4947-b066-1db84689c3b4", "191395d0-e3ac-4aea-bff5-77d
 conclusion = "00d02e10-d650-4ef8-a061-1d4b25d15964"
 axioms = []
 rule = "Identify the giver by both restrictions"
-meaning = "Transfer supplies the selected determination in the source. By fidelity the source meets both restrictions. Their intersection admits at most one bearer. Integration supplies grounded apprehension and reference identifies the object."
+meaning = "Transfer supplies the selected determination in the source. By fidelity the source meets both restrictions. Their intersection admits at most one candidate. Integration supplies grounded apprehension and reference identifies the object."
 description = "Analyst formulation. See docs/notes/giver-access.md."
 
 [[argument]]

@@ -2,7 +2,7 @@
   "id": "c751f318-12df-4590-8aca-d5080b3e4cfc",
   "label": "Two restrictions on the giver of esse",
   "term": "Two restrictions on the giver of esse",
-  "definition": "Consider efficient total giving of esse to an actual recipient with ESSE_BY_PARTICIPATION_1. If the bearer of that role is in PURE_ACT_1 and has the selected determination, it has grounded apprehension of two contents. Each says the role has at least one bearer and all bearers are in a given set. At most one bearer belongs to both sets. The sets may coincide.",
+  "definition": "Consider efficient total giving of esse to an actual recipient with ESSE_BY_PARTICIPATION_1. If the bearer of that role is in PURE_ACT_1 and has the selected determination, it has grounded apprehension of two contents. Each says the role has at least one bearer and all bearers are in a given set. The intersection of the two sets has at most one member. The sets may coincide.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.GiverAccess.Access",
   "definition_ids": [

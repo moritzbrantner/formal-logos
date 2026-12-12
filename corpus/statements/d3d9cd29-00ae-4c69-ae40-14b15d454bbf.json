@@ -1,7 +1,7 @@
 {
   "id": "d3d9cd29-00ae-4c69-ae40-14b15d454bbf",
   "label": "Truth of grounded restrictions on the givers",
-  "paraphrase": "Analyst formulation. Whenever a subject apprehends with a cognitive basis the restriction to a set of those in the role of efficient total giving of the esse of a recipient, the role has at least one bearer and all its bearers belong to that set.",
+  "paraphrase": "Analyst formulation. Whenever a subject apprehends with a cognitive basis that the role of efficient total giving of a recipient’s esse has a bearer and all its bearers lie in a given set of candidates, the role has a bearer and all its bearers lie in that set.",
   "lean_declaration": "TruthCore.Causality.GiverAccess.Fidelity",
   "definition_ids": [
     "a5081e66-7432-442f-9fb3-0bb4f67fadfa",
