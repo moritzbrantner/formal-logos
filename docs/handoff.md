@@ -1,6 +1,6 @@
 # Current handoff
 
-Updated 2026-12-11. It describes `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
+Updated 2026-12-12. It includes local work relative to `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
 
 This file is the one current handoff ([AGENTS.md](../AGENTS.md#concise-reporting-and-persistence)). The coordinator alone edits it: in the PR that changes the state it describes, or in a short PR of its own at the end of a session. Workers return a delta to the coordinator and do not edit it. It links to the evidence and does not copy it. For the state of one statement, run `truth synthesis`, `truth brief` and `truth reviews`; this file does not track statements. A worker's target comes from the coordinator's brief. Work on a statement outside the programs below is in scope when the brief assigns it or when it is chosen under [Selecting work](../AGENTS.md#selecting-work-and-source-ingestion).
 
@@ -12,7 +12,7 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Research programs
 
-- **Can a simple necessary foundation be impersonal? ([#2145](https://github.com/moritzbrantner/formal-logos/issues/2145))** The detailed state per destination (divine intellect, will, pure perfections) is the [coordinator handoff of 2026-12-10](https://github.com/moritzbrantner/formal-logos/issues/2145#issuecomment-7591682337), baseline `64012e770`. No program PR is open. Vertical work on the cognition family is paused there after about ten angles that did not discriminate. The next lanes are ranked in that comment. **Lane 1 (X1, an abstract value principle as sole foundation) was selected by the owner on 2026-12-11 and is in progress** on branch `research/x1-abstract-value-foundation`, not yet pushed. Lanes 2–5 wait for the owner; do not start one unasked: (2) bare possibility without value ranking, (3) the Plotinian root as object of desire, (4) a will-recognition bridge, (5) purity consolidation.
+- **Can a simple necessary foundation be impersonal? ([#2145](https://github.com/moritzbrantner/formal-logos/issues/2145))** The detailed state per destination (divine intellect, will, pure perfections) is the [coordinator handoff of 2026-12-10](https://github.com/moritzbrantner/formal-logos/issues/2145#issuecomment-7591682337), baseline `64012e770`. Vertical work on the cognition family is paused there after about ten angles that did not discriminate. The next lanes are ranked in that comment. **Lane 1 (X1, an abstract value principle as sole foundation) was selected by the owner on 2026-12-11 and is in progress** with its first comparison in [#2450](https://github.com/moritzbrantner/formal-logos/pull/2450). Lanes 2–5 wait for the owner; do not start one unasked: (2) bare possibility without value ranking, (3) the Plotinian root as object of desire, (4) a will-recognition bridge, (5) purity consolidation.
 - **God-existence checkpoints (epic [#143](https://github.com/moritzbrantner/formal-logos/issues/143)).** The [handoff of 2026-12-05](https://github.com/moritzbrantner/formal-logos/issues/143#issuecomment-7436193963), baseline `4b79d31c1`, names the open discriminators for the borrowing premise (#2316), the contingent-proposition PSR (#2315), the mixed-supply route (#1724) and the assent test (#1732). The follow-ups it lists as pending (#2392–#2398) have since merged through #2397 and #2402. No newer handoff exists for these questions.
 
 ## Coherence and tooling
@@ -25,6 +25,21 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 - Which #2145 lane follows lane 1.
 
-## Next step
+## X1 checkpoint and next step
 
-Land the open curation PRs; integrate lane 1 after its independent semantic challenge.
+On `research/x1-stopping` at `25c54bbb5` against `ca2ae0d42`, the
+[matched comparison](notes/abstract-value-foundation.md#matched-comparison)
+gives a conditional route to a necessary concrete individual (`4610af54`).
+The [independent challenge](reviews/pr-2450.md)
+prompted qualifications through `25c54bbb5`. Local coverage of contingent
+truths and the presence of a non-necessitated stop leave the rooted and
+bare accounts tied. The law may explain a realization which settles who
+exists. Requiring a producer for such a reason would exclude this pattern.
+Its warrant and the agency of a concrete source remain open.
+
+Next, test whether fixed value rankings determine a population under
+exclusive permissive realization. Apply the same standard to a chooser
+restricted to that information. Further local work on
+`research/foundation-comparison` is outside this checkpoint. The planned
+connection from `4896e084` to `65805e5a` needs a reason to carry independence
+from existence to favouring. Keep #2145 lanes 2–5 deferred.

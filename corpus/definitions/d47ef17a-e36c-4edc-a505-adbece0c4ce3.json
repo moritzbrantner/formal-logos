@@ -1,0 +1,16 @@
+{
+  "id": "d47ef17a-e36c-4edc-a505-adbece0c4ce3",
+  "label": "NON_NECESSITATED_STOP_3, bearerless: no being's existence is among the reasons of the stop",
+  "term": "bearerless stop (BearerlessStop)",
+  "basis": "stipulative",
+  "definition": "`BearerlessStop A w s`: s is a NON_NECESSITATED_STOP_1 at w and no existence fact of an individual is a reason for s at w. For example, the contingent act in row 12 has as its only reason a law distinct from all existence facts. Any stop with an existence fact among its reasons fails this test.",
+  "note": "Stipulative analyst notion (#2145, rival X1), attribution deferred. See docs/notes/abstract-value-foundation.md. It need not be BRUTE_1 (definition fad6a806-713b-5318-8309-488af704d614, a contingent truth with no reason at all): a law may be among its reasons.",
+  "lean_declaration": "TruthCore.Explanation.AbstractValueFoundation.BearerlessStop",
+  "definition_ids": [
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"
+  ]
+}
