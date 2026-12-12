@@ -13,7 +13,10 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 ### When does ruling out denial give reason to believe?
 
 [Decision and tests](notes/root-judgment.md#decision) for `5cfae543`,
-formal revision `2680bb61e`. With a supplied root, stable identity and
+formal revision `2680bb61e`. [PR #2460](https://github.com/moritzbrantner/formal-logos/pull/2460)
+merged as `d819f2de4` after the [checks](https://github.com/moritzbrantner/formal-logos/actions/runs/49014151394)
+and [qualified review](reviews/pr-2460.md).
+With a supplied root, stable identity and
 the seven conditions give the description before naming. Under the
 stated comparison, rejection of denial leaves a separate question of
 evidential access. Keep the survey open and avoid returning its F6
