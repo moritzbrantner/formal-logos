@@ -1,0 +1,30 @@
+{
+  "id": "7d2e429f-235b-4bd1-b837-ce43fd6e7436",
+  "label": "Test the limit of restriction when existence draws on the exercise",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "96a7f072-efc5-4f89-8f4a-ccca38c68fdb",
+  "inference_ids": [
+    "7b3a6a07-baa3-4806-8eb6-7166d21e9331"
+  ],
+  "meaning": "The target survives removal of records using it. In this example positive existence does not survive the same cut. A separate input starts supply of the exercise. Equal ranks allow weak partial ground both ways.",
+  "term_senses": {
+    "NECESSARY": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
+    "PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL": "fa2bb415-f5c5-4643-b81d-56d72e133b97"
+  },
+  "definition_ids": [
+    "053c614b-0faf-4be6-92a6-cf86d888fed9",
+    "9146789d-5b36-572f-baa1-7eef28967793",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "e21a82a2-5129-554c-947e-597f22a567ab",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7",
+    "5d15d8f2-1080-53c9-886f-cee2a4ff23a9"
+  ]
+}

@@ -1,0 +1,146 @@
+# Analyst formulations for #2316. Attribution deferred.
+[batch]
+vocab = "TruthCore.Causality.ExerciseAlternatives"
+results = "TruthCore.Results.Causality.ExerciseAlternatives"
+
+[[statement]]
+id = "40a50663-b63b-4315-b282-c03d8168e874"
+label = "The mark of the bearer's existence reaches its exercise in every solution"
+lean = "BearerContribution"
+paraphrase = "Open analyst premise. For each occurring token e whose bearer a exists at its assigned world, mark the positive existence label of a there. A label is marked exactly when it is this input or receives a mark along a supplied contributor step. Each step uses an admitted record with inductive supply of every contributor at the fixed stops. Every solution of this equation marks the exercise label of e. Applicability to actual contribution needs records of exercised contributions."
+definitions = ["c9d479bb-308a-5a2b-9755-ddc0170d4e35", "e21a82a2-5129-554c-947e-597f22a567ab", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53"]
+disambiguations = ["79644a0a-db5b-5497-bb47-9f96d14cdae7", "6f1d1395-7c1d-5bd5-a45d-03380857aed6"]
+
+[[statement]]
+id = "The weak partial grounds forced by supplied contributor steps"
+lean = "Boundary"
+paraphrase = "For any records, stops and labels u and t, mark only u directly and transmit a mark along any supplied contributor step. Every solution marks t exactly when a finite path of such steps leads from u to t, including equality. Equivalently, every consistent PLG presentation exporting every such step to weak partial ground derives weak partial ground from u to t. Failure of the mark test is equivalent to existence of a consistent presentation exporting all steps and deriving strict full ground of u from the singleton t without the weak return."
+definitions = ["c9d479bb-308a-5a2b-9755-ddc0170d4e35", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "df5284cb-8f1f-5b61-9b1c-ee4c1544b469", "1dff2d68-1348-5e7e-8ee7-248af63c8c53"]
+disambiguations = ["79644a0a-db5b-5497-bb47-9f96d14cdae7", "23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
+
+[[statement]]
+id = "Which supplied paths can be exposed by restricting records before deletion"
+lean = "IsolationTest"
+paraphrase = "For any records, stops and labels u and t, suppose t has inductive supply and some restriction of records preserves all original supply but then loses t on removing records with contributor u. Then a nonempty path of originally supplied contributor steps leads from u to t with no effect along the path among the stops. The converse holds if the supplied steps have no nonempty finite cycle."
+definitions = ["c9d479bb-308a-5a2b-9755-ddc0170d4e35", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "1dff2d68-1348-5e7e-8ee7-248af63c8c53"]
+disambiguations = ["79644a0a-db5b-5497-bb47-9f96d14cdae7"]
+
+[[statement]]
+id = "Both records exercised versus an unexercised alternative at the same occurrence"
+lean = "Example.Comparison"
+paraphrase = "One present concrete NECESSARY_2 bearer with a selected self-edge and matched exercise. The same groups and occurrences admit two coherent assignments. In both, supply of the exercise survives the contributor cut at bearer existence, and a consistent PLG presentation exports all supplied steps. When both records for the exercise are exercised there is an actual contributor step from existence to the exercise, a restriction preserving supply exposes loss, the mark reaches the exercise in every solution and the weak return holds. When the contributor record is in reserve, that step and the mark requirement fail and another presentation allows strict contribution in the reverse direction without the weak return."
+definitions = ["053c614b-0faf-4be6-92a6-cf86d888fed9", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "9146789d-5b36-572f-baa1-7eef28967793", "c9d479bb-308a-5a2b-9755-ddc0170d4e35", "e21a82a2-5129-554c-947e-597f22a567ab", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "df5284cb-8f1f-5b61-9b1c-ee4c1544b469", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a"]
+disambiguations = ["6f1d1395-7c1d-5bd5-a45d-03380857aed6", "5d15d8f2-1080-53c9-886f-cee2a4ff23a9", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
+
+[[argument]]
+id = "Loss of contributor supply gives transmission in every solution"
+theorem = "contributionOfLoss"
+premises = ["2799c3f0-7281-495b-8cda-1b59c313ae9d"]
+conclusion = "40a50663-b63b-4315-b282-c03d8168e874"
+senses = { PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL = "PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL_1" }
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Trace a lost derivation and transmit the input mark along the resulting path"
+meaning = "With the same bearer and exercise labels, a contributor cut that removes supply gives a nonempty path by pathOfLoss. Every solution marks the endpoint."
+strong_version_needed = { "2799c3f0-7281-495b-8cda-1b59c313ae9d" = "This is the strength implication from loss itself." }
+
+[[argument]]
+id = "The selected source borrows via a contribution surviving alternatives"
+theorem = "borrowsOfContribution"
+premises = ["0f2d357f-efd7-47f1-965d-89ab3654a72b", "40a50663-b63b-4315-b282-c03d8168e874", "644408d9-1f74-44f1-bdd4-9f30d4b1e797"]
+conclusion = "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e"
+senses = { NECESSARY = "NECESSARY_2", PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL = "PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL_1" }
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Match the exercise, use reachability as a solution and compose weak partial grounds"
+meaning = "Each matched occurring exercise has its bearer's positive existence among the origins of a supplied contributor path in its assigned world. Export each step to PLG there. The conclusion requires neither loss under deletion nor consistency. Consistency and strict contribution remain premises for applying 88cd2e74."
+
+[[argument]]
+id = "Characterize the weak return forced by contributor export"
+theorem = "boundary"
+premises = []
+conclusion = "The weak partial grounds forced by supplied contributor steps"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare path closure with every solution and separate a missing endpoint by rank"
+meaning = "The reachable labels solve the transmission equation. Weak transitivity exports paths. A solution omitting the target gives ranks zero outside it and one inside it, allowing strict full ground in reverse for that pair."
+
+[[argument]]
+id = "Expose a contribution without changing the original supply of any label"
+theorem = "isolation"
+premises = []
+conclusion = "Which supplied paths can be exposed by restricting records before deletion"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Trace loss through effects outside the stops and restrict records along an acyclic path"
+meaning = "Removing records that produce stops preserves supply. For the converse retain a chosen record at each path effect. Acyclicity protects its joint inputs, so each restriction preserves all supplied labels before the cut."
+
+[[argument]]
+id = "Compare an exercised contributor with the same record in reserve"
+theorem = "comparison"
+premises = []
+conclusion = "Both records exercised versus an unexercised alternative at the same occurrence"
+senses = { NECESSARY = "NECESSARY_2", PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL = "PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL_1" }
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Keep the groups and occurrences fixed and compare two assignments of exercise"
+meaning = "The record with existence as enabler remains exercised in both rows and supplies the exercise after the cut. In one row only, the second record for that exercise contributes through existence and is exercised as well. The comparison uses distinct PLG presentations and leaves the interpretation of the records open."
+
+[[relation]]
+id = "Loss of supply strengthens transmission of the mark of bearer existence"
+subject_kind = "statement"
+subject_id = "2799c3f0-7281-495b-8cda-1b59c313ae9d"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "40a50663-b63b-4315-b282-c03d8168e874"
+verification_result_id = "Loss of contributor supply gives transmission in every solution"
+strictness_result_id = "Compare an exercised contributor with the same record in reserve"
+note = "Same labels, records, stops, token occurrences and world assignment. Both exercise records active separate the converse."
+
+[[relation]]
+id = "The boundary of export tests borrowing at the selected source"
+subject_kind = "result"
+subject_id = "Characterize the weak return forced by contributor export"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e"
+note = "For one pair of labels, this identifies what export alone requires in every consistent presentation."
+
+[[relation]]
+id = "Restrictions test transmission from bearer existence"
+subject_kind = "result"
+subject_id = "Expose a contribution without changing the original supply of any label"
+predicate = "tests"
+object_kind = "statement"
+object_id = "40a50663-b63b-4315-b282-c03d8168e874"
+note = "The label of existence is distinct from the label of the exercise. Exposure by a restriction requires a path whose effects are outside the stops."
+
+[[relation]]
+id = "Alternative exercise records test borrowing at a selected source"
+subject_kind = "result"
+subject_id = "Compare an exercised contributor with the same record in reserve"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e"
+note = "Occurrence and survival are compatible with different assignments of exercise and opposite verdicts on the weak return."
+
+[[statement]]
+id = "A return hidden from every restriction by dependence in the opposite direction"
+lean = "Example.FeedbackBoundary"
+paraphrase = "If a restriction preserving all original supply exposes loss of a supplied t on cutting records with contributor u, then u has supply without records using t as a contributor. In one record system the exercise label is outside the stops and has supplied steps to and from the label of positive existence. The latter loses supply on cutting records using the exercise, so no such restriction exposes the return. One consistent PLG presentation exports all supplied steps, the selected source borrows and weak partial ground runs in both directions. The strict contribution requirement fails."
+definitions = ["053c614b-0faf-4be6-92a6-cf86d888fed9", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "9146789d-5b36-572f-baa1-7eef28967793", "c9d479bb-308a-5a2b-9755-ddc0170d4e35", "e21a82a2-5129-554c-947e-597f22a567ab", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "df5284cb-8f1f-5b61-9b1c-ee4c1544b469", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["6f1d1395-7c1d-5bd5-a45d-03380857aed6", "5d15d8f2-1080-53c9-886f-cee2a4ff23a9", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "23dd6f32-b456-4963-adb3-7befbf0dc4fb"]
+
+[[argument]]
+id = "Test the limit of restriction when existence draws on the exercise"
+theorem = "feedbackTest"
+premises = []
+conclusion = "A return hidden from every restriction by dependence in the opposite direction"
+senses = { NECESSARY = "NECESSARY_2", PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL = "PRODUCTIVE_CONTRIBUTION_VERSUS_ENABLING_OCCURRENCE_EXISTENTIAL_1" }
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Trace loss after cutting the target's own uses and check weak export on a loop"
+meaning = "The target survives removal of records using it. In this example positive existence does not survive the same cut. A separate input starts supply of the exercise. Equal ranks allow weak partial ground both ways."
+
+[[relation]]
+id = "Feedback tests the limit of exposing the weak return"
+subject_kind = "result"
+subject_id = "Test the limit of restriction when existence draws on the exercise"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e"
+note = "Even a direct supplied contribution can escape every such deletion test in a system with feedback."

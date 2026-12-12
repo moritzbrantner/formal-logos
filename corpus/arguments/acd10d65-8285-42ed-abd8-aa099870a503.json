@@ -1,0 +1,20 @@
+{
+  "id": "acd10d65-8285-42ed-abd8-aa099870a503",
+  "label": "Characterize the weak return forced by contributor export",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "2c42e47d-ee2d-4e7d-941e-247f6d0974ac",
+  "inference_ids": [
+    "e6c4a163-8ef0-4569-a723-d369dea484e3"
+  ],
+  "meaning": "The reachable labels solve the transmission equation. Weak transitivity exports paths. A solution omitting the target gives ranks zero outside it and one inside it, allowing strict full ground in reverse for that pair.",
+  "definition_ids": [
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53"
+  ],
+  "disambiguation_ids": [
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7"
+  ]
+}

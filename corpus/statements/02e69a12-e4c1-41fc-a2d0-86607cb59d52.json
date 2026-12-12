@@ -1,0 +1,14 @@
+{
+  "id": "02e69a12-e4c1-41fc-a2d0-86607cb59d52",
+  "label": "Which supplied paths can be exposed by restricting records before deletion",
+  "paraphrase": "For any records, stops and labels u and t, suppose t has inductive supply and some restriction of records preserves all original supply but then loses t on removing records with contributor u. Then a nonempty path of originally supplied contributor steps leads from u to t with no effect along the path among the stops. The converse holds if the supplied steps have no nonempty finite cycle.",
+  "lean_declaration": "TruthCore.Causality.ExerciseAlternatives.IsolationTest",
+  "definition_ids": [
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53"
+  ],
+  "disambiguation_ids": [
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7"
+  ]
+}

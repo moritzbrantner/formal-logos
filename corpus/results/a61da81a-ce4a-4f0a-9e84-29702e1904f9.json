@@ -1,0 +1,11 @@
+{
+  "id": "a61da81a-ce4a-4f0a-9e84-29702e1904f9",
+  "label": "Expose a contribution without changing the original supply of any label",
+  "argument_id": "ca91b8b6-5f2c-4efe-813d-9eae4eac70df",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseAlternatives.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseAlternatives.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseAlternatives.isolation",
+  "comparator_config": "results/a61da81a-ce4a-4f0a-9e84-29702e1904f9/comparator.json",
+  "status": "solution-present",
+  "description": "Removing records that produce stops preserves supply. For the converse retain a chosen record at each path effect. Acyclicity protects its joint inputs, so each restriction preserves all supplied labels before the cut."
+}

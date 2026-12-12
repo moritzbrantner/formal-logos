@@ -1,0 +1,14 @@
+{
+  "id": "6044811b-bf0d-4ffa-b790-535c7312d7df",
+  "label": "The selected source borrows via a contribution surviving alternatives (inference)",
+  "input_statement_ids": [
+    "0f2d357f-efd7-47f1-965d-89ab3654a72b",
+    "40a50663-b63b-4315-b282-c03d8168e874",
+    "644408d9-1f74-44f1-bdd4-9f30d4b1e797"
+  ],
+  "output_statement_id": "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e",
+  "rule": "Match the exercise, use reachability as a solution and compose weak partial grounds",
+  "meaning": "Each matched occurring exercise has its bearer's positive existence among the origins of a supplied contributor path in its assigned world. Export each step to PLG there. The conclusion requires neither loss under deletion nor consistency. Consistency and strict contribution remain premises for applying 88cd2e74.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

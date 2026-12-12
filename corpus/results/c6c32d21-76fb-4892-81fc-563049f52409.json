@@ -1,0 +1,11 @@
+{
+  "id": "c6c32d21-76fb-4892-81fc-563049f52409",
+  "label": "The selected source borrows via a contribution surviving alternatives",
+  "argument_id": "eefe557c-9e00-4fac-ad39-1f5f5a2b8d5e",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseAlternatives.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseAlternatives.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseAlternatives.borrowsOfContribution",
+  "comparator_config": "results/c6c32d21-76fb-4892-81fc-563049f52409/comparator.json",
+  "status": "solution-present",
+  "description": "Each matched occurring exercise has its bearer's positive existence among the origins of a supplied contributor path in its assigned world. Export each step to PLG there. The conclusion requires neither loss under deletion nor consistency. Consistency and strict contribution remain premises for applying 88cd2e74."
+}

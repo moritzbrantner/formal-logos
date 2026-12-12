@@ -1,0 +1,10 @@
+{
+  "id": "e6c4a163-8ef0-4569-a723-d369dea484e3",
+  "label": "Characterize the weak return forced by contributor export (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "2c42e47d-ee2d-4e7d-941e-247f6d0974ac",
+  "rule": "Compare path closure with every solution and separate a missing endpoint by rank",
+  "meaning": "The reachable labels solve the transmission equation. Weak transitivity exports paths. A solution omitting the target gives ranks zero outside it and one inside it, allowing strict full ground in reverse for that pair.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

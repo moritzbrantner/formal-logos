@@ -1,0 +1,35 @@
+{
+  "id": "03e0d15a-7652-4312-ad7a-de89079f8f37",
+  "label": "Contributions hidden by alternative records for the same exercise",
+  "statement_ids": [
+    "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e",
+    "7ff89ef4-13db-462b-b387-822ed02a2eab",
+    "0f2d357f-efd7-47f1-965d-89ab3654a72b",
+    "2799c3f0-7281-495b-8cda-1b59c313ae9d",
+    "40a50663-b63b-4315-b282-c03d8168e874",
+    "644408d9-1f74-44f1-bdd4-9f30d4b1e797"
+  ],
+  "date": "2026-12-12",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Analyst continuation of d1648565 for #2316. Transmission from the existence label in every solution (40a50663) can replace loss under contributor deletion (2799c3f0) with the same exercise match and PLG export. Both exercised records together separate the converse. For one pair, a supplied path including equality characterizes exactly the weak partial grounds forced by export in every consistent PLG presentation. If the mark fails, another consistent presentation can include strict full ground in reverse. Restriction before the cut can expose a path while preserving all supplied labels. The acyclic criterion excludes stops along path effects. Feedback through the exercise itself can defeat all such restrictions while weak grounds run both ways. See docs/notes/exercise-alternatives.md.",
+  "blocker": "A record permitted but in reserve may have the same occurring members and effect as an exercised record. The comparison varies the assignment of exercise and the PLG presentation. Identifying actual contribution requires an independent account of what realizes this performance, the same existential respect and a reason to export that contribution to ground. A process account may take the activity to individuate the bearer and a separate essential fact could instead be selected. Reopen on evidence of the bearer constitutively contributing to an exercise supplying its own existence. Strict contribution and PLG consistency remain separate for 88cd2e74.",
+  "evidence": [
+    "12e18fcc-4cbb-402d-9268-600a3724391c",
+    "802dca78-c778-46ae-92b4-7c970ddd80de",
+    "2322a02b-e69a-4e06-bfdb-58085e7959a6",
+    "a61da81a-ce4a-4f0a-9e84-29702e1904f9",
+    "eb1bfb64-4edd-459e-81c1-cb0306a935ab",
+    "c6c32d21-76fb-4892-81fc-563049f52409",
+    "84b8b55f-1102-4d97-9d8a-f9d9893b2187",
+    "e9cbd2e7-dfdc-46cb-8f7e-ab4073a72ed1"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

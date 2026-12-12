@@ -1,0 +1,16 @@
+{
+  "id": "2c42e47d-ee2d-4e7d-941e-247f6d0974ac",
+  "label": "The weak partial grounds forced by supplied contributor steps",
+  "paraphrase": "For any records, stops and labels u and t, mark only u directly and transmit a mark along any supplied contributor step. Every solution marks t exactly when a finite path of such steps leads from u to t, including equality. Equivalently, every consistent PLG presentation exporting every such step to weak partial ground derives weak partial ground from u to t. Failure of the mark test is equivalent to existence of a consistent presentation exporting all steps and deriving strict full ground of u from the singleton t without the weak return.",
+  "lean_declaration": "TruthCore.Causality.ExerciseAlternatives.Boundary",
+  "definition_ids": [
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "df5284cb-8f1f-5b61-9b1c-ee4c1544b469",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53"
+  ],
+  "disambiguation_ids": [
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7",
+    "23dd6f32-b456-4963-adb3-7befbf0dc4fb"
+  ]
+}
