@@ -41,7 +41,10 @@ public import TruthCore.Results.Causality.BenefitPlanWitness.Solution
 public import TruthCore.Results.Causality.BorrowedFullGround.Solution
 public import TruthCore.Results.Causality.BoundedPastResource.Solution
 public import TruthCore.Results.Causality.BruteRootDisjunction.Solution
+public import TruthCore.Results.Causality.CapacityGrades.Solution
 public import TruthCore.Results.Causality.CapacityInterface.Solution
+public import TruthCore.Results.Causality.CapacityModes.Applications
+public import TruthCore.Results.Causality.CapacityModes.Solution
 public import TruthCore.Results.Causality.CartesianAdequacy.Solution
 public import TruthCore.Results.Causality.CartesianIdeaOfInfinite.Solution
 public import TruthCore.Results.Causality.CausalConcreteRivals.Controls.Solution
@@ -386,6 +389,8 @@ public import TruthCore.Results.Causality.PotencySenseBridges.Solution
 public import TruthCore.Results.Causality.Power1392.Solution
 public import TruthCore.Results.Causality.Power1392Exercise.Solution
 public import TruthCore.Results.Causality.PowerExistenceBoundary.Solution
+public import TruthCore.Results.Causality.PowerIndividuation.Applications
+public import TruthCore.Results.Causality.PowerIndividuation.Solution
 public import TruthCore.Results.Causality.PracticalSpecification.Solution
 public import TruthCore.Results.Causality.PresentReceipt.Solution
 public import TruthCore.Results.Causality.PreservationMeaning.Solution

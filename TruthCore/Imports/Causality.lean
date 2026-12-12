@@ -45,7 +45,9 @@ public import TruthCore.Causality.BruteFoundationDoubling
 public import TruthCore.Causality.BruteFoundationExplanations
 public import TruthCore.Causality.BruteFoundationRoutes
 public import TruthCore.Causality.CalibratedCoverage
+public import TruthCore.Causality.CapacityGrades
 public import TruthCore.Causality.CapacityInterface
+public import TruthCore.Causality.CapacityModes
 public import TruthCore.Causality.CarrierRepointLinks
 public import TruthCore.Causality.CartesianAdequacy
 public import TruthCore.Causality.CartesianIdeaOfInfinite
@@ -287,6 +289,7 @@ public import TruthCore.Causality.PotencySenseBridges
 public import TruthCore.Causality.Power1392
 public import TruthCore.Causality.Power1392Exercise
 public import TruthCore.Causality.PowerExistenceBoundary
+public import TruthCore.Causality.PowerIndividuation
 public import TruthCore.Causality.PracticalSpecification
 public import TruthCore.Causality.PresentReceipt
 public import TruthCore.Causality.PreservationCandidates
