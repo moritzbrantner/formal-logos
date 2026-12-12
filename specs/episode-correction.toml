@@ -1,0 +1,77 @@
+# Analyst tests for #2145, X1. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.EpisodeCorrection"
+results = "TruthCore.Results.Explanation.EpisodeCorrection"
+
+[[statement]]
+id = "A verdict on the two pains agrees with every completion exactly when the test returns it"
+lean = "EvidenceTest"
+paraphrase = "Analyst test. The recipient suffers at both endpoints. The episodes are distinct exactly when there is relief during at least one intervening slot. For any finite number of slots with readings of pain, relief or no observation, the test returns an answer exactly when every compatible trace gives that answer. It suspends exactly when two compatible traces give opposite answers."
+
+[[statement]]
+id = "When does withdrawing a report of pain give CORRECTION_3 about two episodes?"
+lean = "Withdrawal"
+definitions = ["0b5f78ee-7f72-4717-ada4-55d9dd87300c"]
+disambiguations = ["ba252369-e99e-5c09-b776-5cbc5dd33147"]
+paraphrase = "Analyst test. Suppose a report of pain takes precedence at one intervening slot and the test then counts the two endpoint pains as one episode. On withdrawal the test distinguishes them for an older reading of relief, keeps them together for pain and suspends for a missing reading. If one subject endorses exactly the test answers on each occasion, revision from one to distinct episodes meets CORRECTION_3 exactly when the older reading there was relief and relief actually occurred somewhere in the interval."
+
+[[statement]]
+id = "The recommendation can depend on which reading a withdrawn report had displaced"
+lean = "DecisionTest"
+definitions = ["a6e1ef95-8138-5cfc-8fe2-1202ba3b9a5c", "ec66dff1-81d6-4fbd-beaa-de1845a871ec", "19deb631-a8e0-48e1-ac5e-c755c94762b7"]
+disambiguations = ["0dfbd449-6bba-4263-b6d4-3fd5891562a5"]
+paraphrase = "Analyst test with a fixed presumption for inclusion, one pleasure and two descriptions of suffering. Omission, inclusion and suspension correspond respectively to distinct episodes, one episode and no verdict. For any selected intervening slot, full accurate readings give the correct decision. No predicate on the readings visible under a priority report of pain at that slot classifies actual separation on all traces. With each pleasure description numbered separately and descriptions of suffering either all identified or all distinguished, two programs have SAME_FORMAL_STRUCTURE_2 exactly when the two choices of numbering for suffering agree."
+
+[[argument]]
+id = "Check both answers about the episode against all ways to fill missing readings"
+theorem = "evidenceTest"
+premises = []
+conclusion = "A verdict on the two pains agrees with every completion exactly when the test returns it"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Fill missing slots with pain or with relief."
+meaning = "An observed break suffices for separation and unbroken positive readings force continuity. With neither, the two fillings disagree. See docs/notes/episode-correction.md."
+
+[[argument]]
+id = "Compare a withdrawal with actual endorsement and the facts of the interval"
+theorem = "withdrawal"
+premises = []
+conclusion = "When does withdrawing a report of pain give CORRECTION_3 about two episodes?"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Recover the other readings from the initial answer and inspect the displaced reading."
+meaning = "Every other slot already reports pain. Check the three cases at this slot and apply the endorsement, withdrawal and correctness conditions of CORRECTION_3 to the same subject and question. See docs/notes/episode-correction.md."
+
+[[argument]]
+id = "Test the decision about the recipient with and without the displaced reading"
+theorem = "decisionTest"
+premises = []
+conclusion = "The recommendation can depend on which reading a withdrawn report had displaced"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare two traces that differ only at the selected slot."
+meaning = "Evaluate the sample under each verdict. Full observations determine the separation of the episodes. Hiding one reading can erase the sole break. Compare the programs with the test of episode identity on all descriptions. See docs/notes/episode-correction.md."
+
+[[relation]]
+id = "Test what grounds can settle an episode distinction used in favouring"
+subject_kind = "argument"
+subject_id = "Check both answers about the episode against all ways to fill missing readings"
+predicate = "tests"
+object_kind = "statement"
+object_id = "3b40009e-1c56-4cce-86ba-1980fd2cb9a7"
+note = "For the recipient comparison, agreement on the episode distinction can follow from partial reports alone under a continuity rule. This tests the inference from handling those distinctions to apprehending a candidate."
+
+[[relation]]
+id = "Test whether the reversal of a recommendation supplies the subject of revision"
+subject_kind = "argument"
+subject_id = "Compare a withdrawal with actual endorsement and the facts of the interval"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d1fb6414-976e-4833-908d-17787cca2502"
+note = "An argument from revision to apprehension by the bearer needs to locate the endorsements in that bearer. Here endorsement enters as an extra assumption even for judgments about the recipient. The further passage to apprehending candidate signals stays open."
+
+[[relation]]
+id = "Test the inference from sensitivity to corrected harms to apprehension"
+subject_kind = "argument"
+subject_id = "Test the decision about the recipient with and without the displaced reading"
+predicate = "tests"
+object_kind = "statement"
+object_id = "3b40009e-1c56-4cce-86ba-1980fd2cb9a7"
+note = "A rule acting on the underlying readings can recommend inclusion or omission at fixed weights. A rule restricted to the visible priority reports loses that ability across the test cases. The difference concerns access to the grounds and leaves the cognition criterion open."

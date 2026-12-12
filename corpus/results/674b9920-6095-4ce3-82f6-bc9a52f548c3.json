@@ -1,0 +1,11 @@
+{
+  "id": "674b9920-6095-4ce3-82f6-bc9a52f548c3",
+  "label": "Compare a withdrawal with actual endorsement and the facts of the interval",
+  "argument_id": "0d460c45-1cdf-40df-b78d-3d64016e6826",
+  "challenge_module": "TruthCore.Results.Explanation.EpisodeCorrection.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.EpisodeCorrection.Solution",
+  "theorem": "TruthCore.Results.Explanation.EpisodeCorrection.withdrawal",
+  "comparator_config": "results/674b9920-6095-4ce3-82f6-bc9a52f548c3/comparator.json",
+  "status": "solution-present",
+  "description": "Every other slot already reports pain. Check the three cases at this slot and apply the endorsement, withdrawal and correctness conditions of CORRECTION_3 to the same subject and question. See docs/notes/episode-correction.md."
+}

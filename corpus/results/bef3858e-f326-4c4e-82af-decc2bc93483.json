@@ -1,0 +1,11 @@
+{
+  "id": "bef3858e-f326-4c4e-82af-decc2bc93483",
+  "label": "Test the decision about the recipient with and without the displaced reading",
+  "argument_id": "b5688cc2-e6aa-4d68-97f4-a2b50f3bd917",
+  "challenge_module": "TruthCore.Results.Explanation.EpisodeCorrection.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.EpisodeCorrection.Solution",
+  "theorem": "TruthCore.Results.Explanation.EpisodeCorrection.decisionTest",
+  "comparator_config": "results/bef3858e-f326-4c4e-82af-decc2bc93483/comparator.json",
+  "status": "solution-present",
+  "description": "Evaluate the sample under each verdict. Full observations determine the separation of the episodes. Hiding one reading can erase the sole break. Compare the programs with the test of episode identity on all descriptions. See docs/notes/episode-correction.md."
+}
