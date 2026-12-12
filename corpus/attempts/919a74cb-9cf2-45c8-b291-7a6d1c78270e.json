@@ -11,7 +11,7 @@
   ],
   "kind": "derivation",
   "outcome": "succeeded",
-  "summary": "Under joint sufficiency and the retained inputs in `Matched`, loss of a supplied stroke forces loss of its derivation on removing uses of the selected input. An exercised step from the stroke to the result gives a productive path from the source. Holding the gate open distinguishes one local account. A second enabling role for the drive fits every occurrence while denying the productive path. The worked load test supports contribution through the stroke when useful output exceeds the opening stock and other receipts together under the stated accounting assumptions. A deficit only after including losses permits both mechanisms in the lower-load example. In the two assignments at esse, attribution through intermediaries selects the universal law for the relay. Immediate attribution selects its negation. The two accuracy aims allow suspension if either the policy or the second enabling role is unsettled in these comparisons. See docs/notes/matched-exercise.md.",
+  "summary": "Under joint sufficiency and the retained inputs in `Matched`, loss of a supplied stroke forces loss of its derivation on removing uses of the selected input. An exercised step from the stroke to the result gives a productive path from the source. Holding the gate open distinguishes one local account. A second enabling role for the drive fits every occurrence while denying the productive path. The worked load test supports contribution through the stroke when useful output exceeds the opening stock and other receipts together under the stated accounting assumptions. A deficit only after including losses permits both mechanisms in the lower-load example. At esse the two accuracy aims select assent to the universal law for `relay` under attribution through intermediaries. They select its negation under immediate attribution in every row and under attribution through intermediaries for `doubleLatch`. They permit assent, denial and no answer (`none`) in two comparisons. One retains both attribution policies for `relay`. The other retains `relay` and `doubleLatch` under attribution through intermediaries. See docs/notes/matched-exercise.md.",
   "evidence": [
     "0d0d7d9b-d9d4-4ab1-a4d0-b3631ed58ed5",
     "7e263213-93a4-40bc-847b-233239a0cf00",
@@ -20,10 +20,16 @@
     "3072e9df-6872-4cd0-ab4e-55f8f03043a0",
     "18548e6e-ac9e-4fad-87cd-64feef80384a"
   ],
-  "blocker": "Obtain a balance for that stroke, separating loss and storage. This test has no automatic application to a power not consumed in use. Identify an effect as the recipient's esse and defend the attribution policy and coverage of the terminal record for that effect. In the fork that recipient cannot be absent at any world. The existing weights and rule for naming remain open.",
+  "blocker": "Check `Window.balanced` for that stroke, separating loss from remaining stock. This test has no automatic application to a power not consumed in use. Identify an effect as the recipient's esse and defend the attribution policy and coverage of the terminal record for that effect. In the fork that recipient cannot be absent at any world. The existing weights and rule for naming remain open.",
   "workers": [
     {
       "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "repair",
       "provider": "codex",
       "model": "gpt-6",
       "date": "2026-12-12"
