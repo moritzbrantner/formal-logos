@@ -61,6 +61,7 @@ public import TruthCore.Results.Explanation.InertialActuality.Solution
 public import TruthCore.Results.Explanation.InertialReceiverNature.Solution
 public import TruthCore.Results.Explanation.InquiryClosure.Solution
 public import TruthCore.Results.Explanation.InquiryPresence.Applications
+public import TruthCore.Results.Explanation.InquiryPresence.Doubt
 public import TruthCore.Results.Explanation.InquiryPresence.Solution
 public import TruthCore.Results.Explanation.JointCondition.Solution
 public import TruthCore.Results.Explanation.JointContingencyLocalization.Solution

@@ -163,3 +163,77 @@ order, at least one recipient cannot have an endless chain of
 distinct grounds. With acyclicity that would exclude the entire
 rootless case. Necessity of an individual by itself settles neither
 that question nor the identification of any root with God.
+
+## Does losing belief reasons cost the argument its first witness?
+
+[Worked comparison](../../TruthCore/Results/Explanation/InquiryPresence/Doubt.lean) ·
+[Attempt](../../corpus/attempts/f035ec0e-6947-4e27-ba25-6e91669235a0.json) ·
+[Earlier warrant assessment](actual-inquiry-presuppositions.md#4-a-direct-ground-is-not-an-arbitrary-stopping-point)
+
+**For someone actually doubting, I favor assent to the existence of
+something concrete** in the sense of `56f68b40`, given a domain that
+admits actual instances of thinking and counts real existents as in
+act with respect to existence. This is the first premise of
+[`fc46b7f9`](../../corpus/arguments/fc46b7f9-32d0-416d-8f72-5bc908992f30.json).
+I give greater weight to the actual episode than to any theory about
+how one checks reasons. Trying to doubt again supplies a further
+instance. A recording of the same words does not. This makes an
+actual occurrence a candidate for what exists here even if we cannot
+identify a continuing subject.
+
+**What the credential challenge changes.** Retain some warranted
+belief. Require a surviving basis for each warranted acceptance and
+let every surviving supporting basis give its subject a reason to
+believe its content. Then `b3ddb7c4` yields at least one belief reason
+(F6). The reason holder must be present here (`ada25623`) and
+classification must hold (`0436de86`) to use `b50727e1`. Universal
+credentialing alone cannot block this argument. With presentation of
+reasons, a requirement of a prior supporting reason for every credential
+and well-founded priority, the strict package rules out all belief
+reasons and hence warranted belief under the two basis rules
+(`134bb9d9`, `25e0c5b2`). Someone who accepts warrant from a reliable
+process without a basis available to the subject can contest the
+first rule. The omission controls in `warrantControls` leave the
+reliability question open.
+
+**If that route fails**, the bearer-free route from occurrence
+(`46c875b1`, `a4c8b0ce`, `5a8cda5c`) remains available given
+representation (`13b5b929`) and classification. The second trial worker
+restricted representation to realizers of this doubt and combined it
+with the existing `populationFromDoubt` route. We do not infer strict
+weakening or exhaustive coverage. The inventories below use one
+episode, so the existing representation rule suffices.
+
+The worked example `Doubt.comparison` applies `f962ea85` to **different
+witnesses**. It holds a performed and realized doubt fixed. The
+candidates are the subject and the episode. Each row specifies its
+entire local inventory. The assignments are stipulated.
+
+| Admitted here | A reason to believe some content | Episode represented here | Something concrete here |
+| --- | --- | --- | --- |
+| Subject only | Yes | No | Yes |
+| Episode only | No | Yes | Yes |
+| Neither | No | No | No |
+
+Across the first two interpretations alone, **assent is the only
+permitted answer** under the two accuracy aims. No one candidate exists
+in both. Adding the last row permits assent, denial and suspension.
+This compares answers from outside the interpretations. It supplies
+no internal reason to an agent with no belief reasons. A reason to
+suspend is outside that predicate.
+
+The last row accepts an occurrence while admitting nothing at the
+world where it occurs. One can index occurrences as primitive truths
+without quantifying over the tokens in the inventory. This distinguishes
+successive performances. The model supplies no evidence that the actual
+inventory excludes them. For the question of what exists at all, I see
+no independent reason here to exclude the very episode that distinguishes
+performing from replaying. I would reopen this assessment if the
+performance were in doubt, if an account of the target domain excluded
+both that episode and its subject, or if the relevant instances failed
+classification. A counterexample elsewhere defeats the universal
+classification premise but can leave both specific witnesses intact.
+The parent argument uses that universal premise separately. Before
+carrying the event reading further, test its remaining universal claims
+in a domain that includes episodes. This comparison settles neither
+those claims nor the conclusion about God.

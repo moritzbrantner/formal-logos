@@ -1,0 +1,44 @@
+{
+  "id": "f035ec0e-6947-4e27-ba25-6e91669235a0",
+  "label": "Can different witnesses justify the same answer about concrete existence?",
+  "date": "2026-12-12",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "statement_ids": [
+    "56f68b40-9737-59a0-8cac-5610980a1547",
+    "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+    "ada25623-e1a6-4ec8-9fba-3368dddcd0a0",
+    "13b5b929-dfc0-4ce0-8b3b-f00430024030",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae"
+  ],
+  "summary": "Doubt.comparison in TruthCore/Results/Explanation/InquiryPresence/Doubt.lean applies the existing two-aim test to a fixed performed doubt. In one interpretation a reason holder alone exists here. In another the episode alone exists and there are no reasons for belief. Assent to concrete population alone survives the comparison despite no common witness. Admitting the empty inventory with the same performance permits all answers. The earlier bearer-free route already suffices with one episode. We dropped a redundant restriction to episodes realizing the doubt and a proposed strictness claim with no converse test. See docs/notes/inquiry-presence.md. Analyst example, attribution deferred.",
+  "blocker": "The inventories do not establish which cases to admit. Test any independently motivated exclusion of actual episodes and bearers and check that the other premises of fc46b7f9 retain their intended scope. Permission to withhold judgment under the stated standard is distinct from attribution of a reason to withhold judgment.",
+  "evidence": [
+    "b50727e1-04de-488c-819f-2d5b9993c485",
+    "46c875b1-286f-4bfb-a1c9-cd66acbfc7f6",
+    "5a8cda5c-fb8d-4ca1-9e8c-c6d7c01ce03e",
+    "f962ea85-a8a8-4e91-b36e-9a80164c7712"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "review",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-12"
+    }
+  ]
+}
