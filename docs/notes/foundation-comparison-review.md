@@ -3158,3 +3158,11 @@ The fixture separates binder renaming from argument swapping and checks constant
 # Re-check of 3a724d20acf781b3c9f4972aa7ae895e23a45f3b
 
 Pass. The P2 is resolved. The search resolves the named statement before collecting candidates and excludes both names from weighting and ranking. The fixture checks both exclusions and the documentation matches the code. For each historical draft query the two names coincide, so this repair leaves the prior replay applicable. I checked the delta from `77c471157` and ran `git diff --check`. The author reports both tests passed. I did not run builds or tests.
+
+---
+
+# Delta review of 676cc667928946655a5d98abb6bba97a7be42e23
+
+Pass. No new findings. The forward pass excludes the input module and its direct and transitive importers. The reverse scope walk follows imports before skipping an excluded module's declarations. This preserves independent branches reachable only through an excluded importer. Ranking, reference weights and direct theorem links all use the same filtered set. The fixture checks the same-module declaration, both downstream levels, an earlier import, a separate sibling module and the downstream proof link.
+
+In the saved current-library `UniformRoleLaw` results, three same-module matches and a controls-module match disappear under `--prior`. The two audit targets appear second and third with their Solution links. This establishes behavior on the supplied import graph only. I reviewed the delta from `3a724d20a`, compared the saved JSON outputs and ran `git diff --check`. I did not rerun Lean tests.
