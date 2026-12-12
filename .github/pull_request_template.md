@@ -35,6 +35,9 @@ For argument research, link the parent assessment or mark it unfinished.
 Which combination did we test? What survives the strongest repair? What
 should an investigator now believe about the premise and the parent, and why?
 See docs/systematic-corpus-loop.md#when-the-parent-question-has-been-answered.
+Compare the change promised by the assignment with what the parent gained.
+Grant the result to the rival. Link the replay of the starting lookup and
+the parent comparison (docs/systematic-corpus-loop.md#check-the-assignment-before-starting).
 Name the next unresolved test or reopening condition. After landing, update
 publication dispositions and issue completion; do not claim merged beforehand. -->
 
