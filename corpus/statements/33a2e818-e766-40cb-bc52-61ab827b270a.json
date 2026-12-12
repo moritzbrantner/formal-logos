@@ -1,7 +1,7 @@
 {
   "id": "33a2e818-e766-40cb-bc52-61ab827b270a",
   "label": "No first productive input has a bearer whose being has a distinct cause",
-  "paraphrase": "Open analyst premise. For every selected pair each initial event in its productive history belongs to a bearer with no distinct CAUSE_2 of its being. This includes each branch even if another branch already carries an input from the source.",
+  "paraphrase": "Open analyst premise. For every selected pair each initial event in its productive history belongs to a bearer with no distinct CAUSE_2 of its esse. This includes each branch even if another branch already carries an input from the source.",
   "lean_declaration": "TruthCore.Causality.LearningOrigin.IndependentStarts",
   "definition_ids": [
     "295d85a1-fb5c-4304-ab9e-7a0cf269c503",

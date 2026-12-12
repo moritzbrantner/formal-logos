@@ -2,7 +2,7 @@
   "id": "c4b6b69f-f9d7-4540-b29b-3d213133cbb4",
   "label": "The selection concerns other bearers and their productive histories",
   "term": "scope of the selected productive histories",
-  "definition": "For every selected pair the source causes the esse of every other bearer of esse. The event belongs to another bearer. Each bearer in the productive history including the last is in act in esse.",
+  "definition": "For every selected pair the source causes the esse of every other bearer of esse. The event belongs to another bearer. Each bearer in the productive history including the last has esse in the selected respect.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.LearningOrigin.Situated",
   "definition_ids": [

@@ -2,7 +2,7 @@
   "id": "6df295d5-42f8-4fbc-bb4a-c2a531381893",
   "label": "An initial event of a productive history",
   "term": "initial event in a productive history",
-  "definition": "An event that reaches the selected event by zero or more exercised contributor steps and has no exercised contributor step into it. The selected event itself can qualify. This is relative to the supplied record.",
+  "definition": "An event that reaches the selected event by zero or more productive contributor steps and has no productive contributor step into it. The selected event itself can be first. This is relative to the supplied record.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.LearningOrigin.FirstInput",
   "definition_ids": [

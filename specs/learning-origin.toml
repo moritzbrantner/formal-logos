@@ -9,7 +9,7 @@ label = "Each selected event is accessible under productive steps"
 lean = "Terminating"
 definitions = ["661fd5c4-27ce-44ea-939f-685d9fffdb78", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a"]
 disambiguations = []
-paraphrase = "Open analyst premise. For each source and selected event the event is accessible under exercised contributor steps. This allows different lengths of paths and leaves other events unrestricted."
+paraphrase = "Open analyst premise. For each source and selected event the event is accessible under productive contributor steps. This allows different lengths of paths and leaves other events unrestricted."
 
 [[statement]]
 id = "214fe361-12eb-455e-afaa-56d535956dd2"
@@ -17,11 +17,11 @@ label = "The selection concerns other bearers and their productive histories"
 lean = "Situated"
 definitions = ["c4b6b69f-f9d7-4540-b29b-3d213133cbb4", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"]
 disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
-paraphrase = "Open analyst premise. For every selected pair the source causes the esse of every other bearer of esse. The event belongs to another bearer. Each bearer in the productive history including the last is in act in esse."
+paraphrase = "Open analyst premise. For every selected pair the source causes the esse of every other bearer of esse. The event belongs to another bearer. Each bearer in the productive history including the last has esse in the selected respect."
 
 [[statement]]
 id = "2a750623-48a3-4790-bb15-b203d9204edd"
-label = "No first productive input has a bearer whose esse has a distinct cause"
+label = "No first productive input has a bearer whose being has a distinct cause"
 lean = "IndependentStarts"
 definitions = ["295d85a1-fb5c-4304-ab9e-7a0cf269c503", "6df295d5-42f8-4fbc-bb4a-c2a531381893", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "7b20df90-a3d9-41c7-be8b-1d2beb5b995a", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"]
 disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]

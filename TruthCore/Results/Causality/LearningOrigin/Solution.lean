@@ -27,9 +27,9 @@ theorem origin {W B T R E I S : Type} (m : Exercise B E I S) (sel : B → E → 
   intro t ht
   have ne : m.bearer t ≠ a := by
     intro eq
-    rcases ht.1.cases_head with rfl | ⟨w, step, rest⟩
-    · exact other eq
-    · exact no ⟨t, eq, .head' step rest⟩
+    cases ht.1 with
+    | refl => exact other eq
+    | tail before last => exact no ⟨t, eq, .tail' before last⟩
   exact ⟨ne, all _ ne (actual t ht.1)⟩
 
 theorem ancestry {W B T R E I S : Type} (m : Exercise B E I S) (sel : B → E → Prop)
