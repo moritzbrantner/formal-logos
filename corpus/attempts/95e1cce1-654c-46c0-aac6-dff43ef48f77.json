@@ -33,10 +33,10 @@
     "assessment": "Granting the middle unit as an actual component excludes an ungrounded actual left half under the shared assumptions. Withhold general exclusion on that evidence. The observation holds with coverage in the interval study and without it in the quarters study, so it does not establish bbed5ca9. The quarters study has a first component. On the accuracy rule all three answers remain permitted for dependence across those two studies.",
     "next_test": "For general dependence seek grounds applying at every relevant scale or an independent reason for the remaining components. Another isolated crossing would only test a particular candidate.",
     "note": "docs/notes/reuse-audit-2026-12-10.md#16-would-the-proposed-observation-actually-settle-the-issue",
-    "reviewed_revision": "376cbceba2a467acab29351873faad676b0c1167",
-    "review": "unreviewed",
+    "reviewed_revision": "f8dd426dbdd320c11fa4d7efc94434b49970b195",
+    "review": "accepted_qualified",
     "publication": "unpublished",
-    "evidence": "Local applications excludeLeft, Quarter.control and beyondThePair. No registered result or new claim of physical applicability.",
+    "evidence": "Local applications excludeLeft, Quarter.control and beyondThePair unchanged since 376cbceba. Qualified recheck through f8dd426db in docs/notes/foundation-comparison-review.md#preserving-the-reported-parts. Build and axiom checks passed. No registered result or new claim of physical applicability.",
     "supersedes": "None. Extends 2532c551 by granting the actual middle unit in both studies. That test still matters for the left half. Coverage is a separate premise."
   }
 }
