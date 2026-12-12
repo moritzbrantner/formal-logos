@@ -1,0 +1,24 @@
+{
+  "id": "f3b09868-b61a-45ac-a3b4-f2190fbd647c",
+  "label": "Compare the independent inputs in the separate gift and joint rows",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "347c9db5-280a-417c-8bfa-8b829caf7209",
+  "inference_ids": [
+    "ce4a746f-3362-42eb-959c-4a1a0e8d1498"
+  ],
+  "meaning": "The separate gift supplies an input outside esse by a productive path from the giver. In the joint row that input has supply on its own and the giver reaches the result without reaching the input.",
+  "definition_ids": [
+    "7b20df90-a3d9-41c7-be8b-1d2beb5b995a",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "a0a9e610-979f-476d-834e-7616343d4863",
+    "d9aa3415-506e-40ef-bb8b-5e6d1c6ad892"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b"
+  ]
+}

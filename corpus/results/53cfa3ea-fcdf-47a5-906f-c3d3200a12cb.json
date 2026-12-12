@@ -1,0 +1,12 @@
+{
+  "id": "53cfa3ea-fcdf-47a5-906f-c3d3200a12cb",
+  "label": "Restriction to esse leaves no further independent input to reach",
+  "argument_id": "58837fbd-36a2-40b1-b538-16fa8e3a2c34",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseComposition.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseComposition.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseComposition.restrictEntries",
+  "comparator_config": "results/53cfa3ea-fcdf-47a5-906f-c3d3200a12cb/comparator.json",
+  "status": "solution-present",
+  "description": "The entry would have to be at esse and outside esse. The demand on the giver therefore holds with no such inputs.",
+  "transcription": "single_application"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "0bd553dc-dcf1-4d1d-9389-8ad3ea3eeb97",
+  "label": "Restriction to esse leaves no further independent input to reach (inference)",
+  "input_statement_ids": [
+    "eeee8e40-1cd6-4ac9-ba39-e6164215a78d"
+  ],
+  "output_statement_id": "66233964-3bab-4b1d-92fc-eb8b98bdc92c",
+  "rule": "Apply the restriction to an entry outside esse",
+  "meaning": "The entry would have to be at esse and outside esse. The demand on the giver therefore holds with no such inputs.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

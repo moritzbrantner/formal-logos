@@ -104,6 +104,34 @@ distinct occasions would have to justify carrying attribution across
 them. The automated omission search could not represent `essenceOf`.
 The table follows from the Lean records directly.
 
+## What if A supplies a separate power?
+
+Replace the restriction to entries at esse with `66233964`. For each
+pair of links A to B and B to C, require that A reach every independent
+input of B outside esse on a productive path to C's esse. The path
+from A must end at this very input. This permits an independently
+supplied power because independence here excludes B's contributions
+from one derivation and leaves A's contributions available.
+
+Result `009ccdb6` applies excluded middle (`ee4ab504`) to A causing
+C's esse. If the link is missing, A differs from B since B has that
+link. Then `ea97ee75` gives a particular input outside esse which A
+does not reach. The replacement requires a path from A to precisely
+that input. The missing link is impossible. The negation here is
+Lean's ordinary negation (`NEGATION_1`, as in [the earlier scope
+review](../reviews/pr-2430.md)). The argument says nothing about
+a semantics with gaps. Expanding `ea97ee75` via `dc389548` retains
+supplied exercises, uniform receipt and the export of credit.
+
+The replacement is **strictly weaker**. If all relevant entries are
+at esse, no inputs remain for the new condition to test (`53cfa3ea`).
+In the separate gift row `b5933d24` checks the new condition while
+the old one fails. It also checks the joint row, where composition
+holds even though A never reaches the independently supplied power.
+So the new condition is sufficient with the other premises and is
+still unnecessary for composition. The two routes share their
+assumptions about productive transmission.
+
 ## Provisional judgment
 
 I favor mediated credit where the working power can be traced to the
@@ -133,7 +161,14 @@ exclude every distinct operative principle. Even the separate gift
 row lets A supply the operative power while violating the restriction.
 
 I therefore retain composition as a conditional route and give the
-entry restriction little general warrant. The strongest rival assigns
+restriction to entries at esse little general warrant. I prefer the
+weaker condition for investigating cases with a known giver of the
+power. Its demand on **each** prior giver remains open. Even where
+one supplier equips B to act, a second could supply B's being without
+equipping B for that act, as in the
+[giver comparison](../../TruthCore/Causality/GiverIndexedApplication.lean).
+
+The strongest rival assigns
 B a determinate efficacy of its own. Dependence on A for there being
 an agent supplies a condition for acting. To extend this to production
 one must identify what A supplies in the realization of that efficacy
@@ -147,8 +182,8 @@ from a mere condition of its use.
 Composition enters [the maximum argument](maximum-causation.md)
 at `58f4f6e0` for `da09703b`. Exclusion, connectivity, joining, a
 maximum and the further bridges to `8626f8a5` retain their own burdens.
-Against `4175ae277`, the computed support for `b4987085` now rests on
-the four inputs above in place of `7648194d` and `e74de400`. The latter
+Against `4175ae277`, the displayed support for `b4987085` now rests on
+the four inputs of `e8e45f52` in place of `7648194d` and `e74de400`. The latter
 route remains available. The restricted composition rule `7648194d`
 inherits conditional closure from `b4987085` by transcription. Going
 back through that restriction provides no independent support.

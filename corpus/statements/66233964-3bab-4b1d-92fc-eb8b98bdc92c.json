@@ -1,0 +1,19 @@
+{
+  "id": "66233964-3bab-4b1d-92fc-eb8b98bdc92c",
+  "label": "A giver reaches the independent inputs outside esse",
+  "paraphrase": "Open analyst premise. Given actual cause links from a to b and from b to c at esse, consider an event of b outside esse with a nonempty productive path to an event of c at esse. If it has supply after removing records with any contributor borne by b, some event of a has a nonempty productive path to that input of b.",
+  "lean_declaration": "TruthCore.Causality.ExerciseComposition.OtherEntriesReached",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "7b20df90-a3d9-41c7-be8b-1d2beb5b995a",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "d9aa3415-506e-40ef-bb8b-5e6d1c6ad892"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b"
+  ]
+}

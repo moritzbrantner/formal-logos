@@ -35,4 +35,18 @@ open TruthCore.Causality.ExerciseContribution.Press (Role Respect)
 theorem tests : Tests := by
   sorry
 
+theorem fromOtherEntries {B P R E G S : Type} (p : Profile B P R) (m : Exercise B E G S)
+    (tag : E → R) (I : E → Prop)
+    (hEM : TruthCore.Logic.ExcludedMiddle) (cost : MissedCredit p m tag I)
+    (other : OtherEntriesReached p m tag I) : ActualEsseCauseComposes p := by
+  sorry
+
+theorem restrictEntries {B P R E G S : Type} (p : Profile B P R) (m : Exercise B E G S)
+    (tag : E → R) (I : E → Prop)
+    (entries : EntriesAtEsse p m tag I) : OtherEntriesReached p m tag I := by
+  sorry
+
+theorem entryComparison : EntryComparison := by
+  sorry
+
 end TruthCore.Results.Causality.ExerciseComposition

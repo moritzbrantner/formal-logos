@@ -27,5 +27,8 @@
     "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
     "1aef8986-ed29-564f-9803-d812d2ff63e1",
     "54f33165-05df-5205-807a-04154b5fd6ad"
-  ]
+  ],
+  "strong_version_needed": {
+    "eeee8e40-1cd6-4ac9-ba39-e6164215a78d": "This proof identifies an entry at esse to invoke uniform receipt directly. The alternative route tests paths from the giver to entries outside esse."
+  }
 }

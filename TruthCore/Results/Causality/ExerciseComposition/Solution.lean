@@ -278,4 +278,48 @@ theorem tests : Tests := by
       rw [eqs.1, eqs.2]
       exact final
 
+theorem fromOtherEntries {B P R E G S : Type} (p : Profile B P R) (m : Exercise B E G S)
+    (tag : E → R) (I : E → Prop)
+    (hEM : TruthCore.Logic.ExcludedMiddle) (cost : MissedCredit p m tag I)
+    (other : OtherEntriesReached p m tag I) : ActualEsseCauseComposes p := by
+  intro a b c ha hab bc
+  rcases hEM (p.CausesIn a c p.esse) with yes | no
+  · exact yes
+  have ab : ActualEsseCause p a b :=
+    ⟨fun eq => no (eq.symm ▸ bc.2.2.2), ha, bc.2.1, hab⟩
+  obtain ⟨e, _, v, _, hv, tv, _, _, entry, outside, _, path, missing, _⟩ :=
+    cost a b c ab bc no
+  obtain ⟨u, hu, route⟩ := other a b c ab bc e v entry hv tv path outside
+  exact (missing u hu route).elim
+
+theorem restrictEntries {B P R E G S : Type} (p : Profile B P R) (m : Exercise B E G S)
+    (tag : E → R) (I : E → Prop)
+    (entries : EntriesAtEsse p m tag I) : OtherEntriesReached p m tag I := by
+  intro a b c ab bc e v entry hv tv path outside
+  exact (outside (entries a b c ab bc e v entry hv tv path)).elim
+
+theorem entryComparison : EntryComparison := by
+  obtain ⟨_, _, _, _, _, _, _, _, _, entry, _, cause, comp⟩ := tests .separateGift
+  obtain ⟨ab, bc, _, _, _, _, _, _, _, _, _, joint, compJoint⟩ := tests .joint
+  refine ⟨⟨?_, fun h => ?_, comp.mpr (cause.mpr (.inr (.inl rfl)))⟩,
+    ⟨?_, compJoint.mpr (joint.mpr (.inr (.inr rfl)))⟩⟩
+  · intro a b c first last e v member _ _ _ outside
+    have hab := (edges ..).mp first.2.2.2
+    have hbc := (edges ..).mp last.2.2.2
+    have only : a = .giver ∧ b = .agent := by unfold edge at *; grind
+    have ownerE : owner e = .agent := Eq.trans member.1 only.2
+    refine ⟨.drive, only.1.symm, (table ..).mpr ?_⟩
+    change respect .separateGift e ≠ .esse at outside
+    cases e <;> simp_all [owner, respect, pairs, input]
+  · have := entry.mp h
+    contradiction
+  · intro other
+    have power : Entry (trial .joint).exercisedGroups (seed .joint)
+        {u | (trial .joint).bearer u = .agent} .power :=
+      ⟨rfl, .intrinsic _ (by simp [seed, active])⟩
+    obtain ⟨u, _, path⟩ := other _ _ _ ab bc .power .result power rfl rfl
+      ((table ..).mpr (.inr (.inl ⟨rfl, rfl⟩))) (by decide)
+    have := (table ..).mp path
+    simp [pairs, input] at this
+
 end TruthCore.Results.Causality.ExerciseComposition

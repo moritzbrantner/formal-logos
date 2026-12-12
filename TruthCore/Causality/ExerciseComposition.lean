@@ -59,6 +59,15 @@ def MissedCredit : Prop :=
         ∀ d ∈ m.groups.contributors g, m.bearer d ≠ a ∧ m.bearer d ≠ b ∧
           Step m d e ∧ p.CausesIn (m.bearer d) c p.esse)
 
+/-- For each distinct actual giver, productive paths also reach the
+intermediary's independent inputs outside esse that contribute to
+the recipient's esse. No uniformity over unrelated inputs. -/
+def OtherEntriesReached : Prop :=
+  ∀ a b c, ActualEsseCause p a b → ActualEsseCause p b c →
+    ∀ e v, Entry m.exercisedGroups I {u | m.bearer u = b} e →
+      m.bearer v = c → tag v = p.esse → Relation.TransGen (Step m) e v →
+      tag e ≠ p.esse → ∃ u, m.bearer u = a ∧ Relation.TransGen (Step m) u e
+
 namespace Test
 open TruthCore.Causality.ExerciseContribution.Press (Role Respect)
 open TruthCore.Explanation.BorrowedExercise (Lent)
@@ -129,6 +138,17 @@ def Tests : Prop :=
        (p.CausesIn .giver .patient p.esse ↔
          r = .viaBeing ∨ r = .separateGift ∨ r = .joint) ∧
        (ActualEsseCauseComposes p ↔ p.CausesIn .giver .patient p.esse)
+
+/-- The extra contribution to the power suffices for the weaker
+condition. A contribution only at the result can miss the power. -/
+def EntryComparison : Prop :=
+  (let r := Row.separateGift
+   OtherEntriesReached (profile r) (trial r) (respect r) (seed r) ∧
+   ¬ EntriesAtEsse (profile r) (trial r) (respect r) (seed r) ∧
+   ActualEsseCauseComposes (profile r)) ∧
+  (let r := Row.joint
+   ¬ OtherEntriesReached (profile r) (trial r) (respect r) (seed r) ∧
+   ActualEsseCauseComposes (profile r))
 
 end Test
 end TruthCore.Causality.ExerciseComposition

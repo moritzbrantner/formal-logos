@@ -1,0 +1,11 @@
+{
+  "id": "b5933d24-dd31-4e84-b590-b5ffbf703a44",
+  "label": "Compare the independent inputs in the separate gift and joint rows",
+  "argument_id": "f3b09868-b61a-45ac-a3b4-f2190fbd647c",
+  "challenge_module": "TruthCore.Results.Causality.ExerciseComposition.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ExerciseComposition.Solution",
+  "theorem": "TruthCore.Results.Causality.ExerciseComposition.entryComparison",
+  "comparator_config": "results/b5933d24-dd31-4e84-b590-b5ffbf703a44/comparator.json",
+  "status": "solution-present",
+  "description": "The weaker condition is sufficient with the other premises and is absent in one row with composition. See docs/notes/exercise-composition.md."
+}

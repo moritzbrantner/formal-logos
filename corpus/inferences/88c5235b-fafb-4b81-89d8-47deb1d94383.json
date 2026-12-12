@@ -1,0 +1,14 @@
+{
+  "id": "88c5235b-fafb-4b81-89d8-47deb1d94383",
+  "label": "Composition from the consequence of a missing cause and the supply of other entries (inference)",
+  "input_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "ea97ee75-4506-41ff-87f3-862c31a77c44",
+    "66233964-3bab-4b1d-92fc-eb8b98bdc92c"
+  ],
+  "output_statement_id": "b4987085-f7b0-4031-a795-364873d3c216",
+  "rule": "Exclude the missing link by tracing the giver to the independent input",
+  "meaning": "Split on the composed link. Its absence makes the first cause distinct from the intermediary and gives an entry outside esse with no productive path from the giver. The premise for those entries gives such a path to this very input.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
