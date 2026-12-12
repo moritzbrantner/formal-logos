@@ -191,7 +191,8 @@ private theorem masses (q t : ℝ) (hq : 0 < q) (hq' : q < 1) (ht : 0 < t) (ht' 
   rw [ancestry, measureReal_compl (measurableSet_singleton _), probReal_univ, n]
   ring
 
-/-- No independence assumption. Check the posterior at each point against
+/-- No independence of ancestry and GOD_4 existence is assumed. The two
+ancestry rows share reporting chances by construction. Check each posterior against
 the prior times the panel likelihood divided by the common normalizer. -/
 private theorem update (c : Comparison) (t : ℝ) (ht : 0 < t) (ht' : t < 1) :
     let q : ℝ := posteriorW c
