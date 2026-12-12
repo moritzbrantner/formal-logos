@@ -1,0 +1,115 @@
+[batch]
+vocab = "TruthCore.Causality.SelfQuestion"
+results = "TruthCore.Results.Causality.SelfQuestion"
+
+[[statement]]
+id = "8c9ea4d9-031f-471d-b821-08016d10a03d"
+label = "A question about the bearer with two opposed answers"
+lean = "Alternatives"
+definitions = ["6ac2a56c-3bdc-4060-bbe4-a81d8246ca95", "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"]
+disambiguations = ["e3357539-06c0-4b22-a646-f9452848b6a9"]
+paraphrase = "Analyst formulation. Both contents are about the bearer. For either answer the opposite is correct of that bearer exactly when the first is not correct of that bearer."
+
+[[statement]]
+id = "a9b90704-f3fb-4a9d-a297-d632fc9845be"
+label = "One side of a question about the bearer is within its grasp"
+lean = "Access"
+definitions = ["0e16a4b7-aa3b-4884-81b4-b38cfb6316c2", "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5", "ee620fc3-118f-4279-89b8-c9bfa70cac34", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "04d7652c-25df-46b0-8bef-2b619664855b", "5dc08b95-ca15-52ab-b8cd-2b558e9a13f7"]
+disambiguations = ["e3357539-06c0-4b22-a646-f9452848b6a9"]
+paraphrase = "Analyst formulation. A bearer that is its own esse and has the selected determination can itself apprehend at least one of the two answers to the question about itself. That answer need not be correct."
+
+[[statement]]
+id = "20153515-7487-427b-8a58-80013d393ed7"
+label = "The bearer can consider the opposite answer"
+lean = "Reversal"
+definitions = ["af55c2fd-c7b6-49a7-988f-1b04bf06a974", "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5", "ee620fc3-118f-4279-89b8-c9bfa70cac34", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "04d7652c-25df-46b0-8bef-2b619664855b", "5dc08b95-ca15-52ab-b8cd-2b558e9a13f7"]
+disambiguations = ["e3357539-06c0-4b22-a646-f9452848b6a9"]
+paraphrase = "Analyst formulation. If a bearer that is its own esse can itself apprehend either answer it can also apprehend the opposite answer. This concerns apprehension of a content without requiring assent."
+
+[[statement]]
+id = "68e0499f-6ff5-4b9a-81cd-3b3f500865b0"
+label = "Every actual root gives esse to a participant with wisdom"
+lean = "Recipient"
+definitions = ["7959846d-3075-4383-bb31-de170956e7b3", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "14d30c53-51c2-502d-b009-247dac0421e0", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8934912c-7997-4af7-9520-ec94ff221043", "33ebf451-eb02-48f5-b420-24a34da9b865", "65e38ffa-5a1c-55d0-935c-6538d843b780", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "04d7652c-25df-46b0-8bef-2b619664855b"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "1aef8986-ed29-564f-9803-d812d2ff63e1", "2eef7e66-376a-57e0-81de-9757a1ae1e14", "e3357539-06c0-4b22-a646-f9452848b6a9", "7938ca3a-c43a-4d89-a1a9-b4f418cba327"]
+paraphrase = "Analyst formulation. Each actual root gives esse efficiently to a distinct actual recipient with the selected determination. This giving is total. The recipient actually has ESSE_BY_PARTICIPATION_1. The witness may vary with the root."
+
+[[statement]]
+id = "c0d6306e-238b-4d7f-827b-debb6980bd73"
+label = "Grasp of both answers excludes a requirement of truth for each"
+lean = "Cost"
+definitions = ["6ac2a56c-3bdc-4060-bbe4-a81d8246ca95", "0e16a4b7-aa3b-4884-81b4-b38cfb6316c2", "af55c2fd-c7b6-49a7-988f-1b04bf06a974", "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5", "ee620fc3-118f-4279-89b8-c9bfa70cac34", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "04d7652c-25df-46b0-8bef-2b619664855b", "5dc08b95-ca15-52ab-b8cd-2b558e9a13f7"]
+disambiguations = ["e3357539-06c0-4b22-a646-f9452848b6a9"]
+paraphrase = "Analyst formulation. Given two opposed answers about the bearer, access to one and access to its opposite, a bearer that is its own esse and has the selected determination cannot be restricted to apprehending only correct contents about itself."
+
+[[statement]]
+id = "1ba7cc36-816c-41b0-9100-acccd5834aa6"
+label = "The giver can know about the effect without knowing itself"
+lean = "Control.Tests"
+definitions = ["6ac2a56c-3bdc-4060-bbe4-a81d8246ca95", "0e16a4b7-aa3b-4884-81b4-b38cfb6316c2", "af55c2fd-c7b6-49a7-988f-1b04bf06a974", "7959846d-3075-4383-bb31-de170956e7b3", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5", "ee620fc3-118f-4279-89b8-c9bfa70cac34", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "04d7652c-25df-46b0-8bef-2b619664855b", "5dc08b95-ca15-52ab-b8cd-2b558e9a13f7", "14d30c53-51c2-502d-b009-247dac0421e0", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8934912c-7997-4af7-9520-ec94ff221043", "33ebf451-eb02-48f5-b420-24a34da9b865", "65e38ffa-5a1c-55d0-935c-6538d843b780", "a49e4cf1-ca4f-5519-9724-892af257cedb", "3ea2762f-1a85-5059-b4e7-d29f192b16b6", "a6e1ef95-8138-5cfc-8fe2-1202ba3b9a5c"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "1aef8986-ed29-564f-9803-d812d2ff63e1", "2eef7e66-376a-57e0-81de-9757a1ae1e14", "e3357539-06c0-4b22-a646-f9452848b6a9", "7938ca3a-c43a-4d89-a1a9-b4f418cba327"]
+paraphrase = "Analyst formulation. In the model the answer that there is a ground is correct of a bearer exactly when it has an actual ground. The source retains the determination exactly when it apprehends the correct answer about the recipient or has a grounded apprehension of its own negative answer. Only the second condition gives NOESIS_2. Availability of both answers for each bearer does not identify which answer is correct."
+
+[[argument]]
+id = "a9a33276-c672-4107-9af5-c782ee2b9809"
+label = "From a self question to grasp of a true content"
+theorem = "capacity"
+premises = ["ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "8c9ea4d9-031f-471d-b821-08016d10a03d", "a9b90704-f3fb-4a9d-a297-d632fc9845be", "20153515-7487-427b-8a58-80013d393ed7"]
+conclusion = "d41af47e-4252-4843-875c-f4a3cfc6d260"
+axioms = []
+rule = "Consider the truth of the available answer"
+meaning = "If the answer within reach is correct then use it. Otherwise its opposite is correct and is also within reach."
+description = "Analyst formulation. See docs/notes/self-question.md."
+
+[[argument]]
+id = "ce5856ce-ecd7-47a7-94a3-f37d622269dc"
+label = "Self knowledge from giving esse to a participant with wisdom"
+theorem = "roots"
+premises = ["a30c5963-cb81-5366-aab0-2454363e18f7", "26e8e6ed-964e-55ef-a9fd-756164aad6a7", "68e0499f-6ff5-4b9a-81cd-3b3f500865b0", "191395d0-e3ac-4aea-bff5-77dd437993b9", "44e39691-9c30-4d4e-8a7d-254f18a3ec97", "d41af47e-4252-4843-875c-f4a3cfc6d260", "d73266a0-6ae2-40b7-ae1f-dc03d56e41a1", "03a5e479-2bad-400f-83cd-7781a6625f12"]
+conclusion = "00d02e10-d650-4ef8-a061-1d4b25d15964"
+axioms = []
+rule = "Apply preservation to wisdom at a recipient of each actual root"
+meaning = "The selected determination at the recipient is also present at the root by the rule for giving esse. Restrict the earlier proof to this single determination."
+description = "Analyst formulation. See docs/notes/self-question.md."
+
+[[argument]]
+id = "aecc78ec-39f8-44f0-bfd9-181e7ce772d2"
+label = "Test whether grasp of an answer requires its truth"
+theorem = "cost"
+premises = []
+conclusion = "c0d6306e-238b-4d7f-827b-debb6980bd73"
+axioms = []
+rule = "Compare the truth values of the answers"
+meaning = "An answer within reach and its opposite cannot both be correct of the same bearer."
+description = "Analyst formulation. See docs/notes/self-question.md."
+
+[[relation]]
+id = "81c6e2fa-a331-4212-975b-b00b4831d8c4"
+label = "Test whether grasp of an answer requires its truth"
+subject_kind = "argument"
+subject_id = "aecc78ec-39f8-44f0-bfd9-181e7ce772d2"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d41af47e-4252-4843-875c-f4a3cfc6d260"
+note = "Test the step from grasp of some content to correct grasp about the same bearer."
+
+[[argument]]
+id = "2149463f-cf4e-49c7-ae0c-f60adb03d9e6"
+label = "Compare preservation of wisdom with actual self knowledge"
+theorem = "tests"
+premises = []
+conclusion = "1ba7cc36-816c-41b0-9100-acccd5834aa6"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Vary which contents the giver grasps"
+meaning = "Compare the content about a recipient with the content about the source. Test each answer against grounding. Use the criterion for equal evidence to test the common range of answers."
+description = "Analyst formulation. See docs/notes/self-question.md."
+
+[[relation]]
+id = "014cab85-d7c1-4c01-badd-426327db056e"
+label = "Compare preservation of wisdom with actual self knowledge"
+subject_kind = "argument"
+subject_id = "2149463f-cf4e-49c7-ae0c-f60adb03d9e6"
+predicate = "tests"
+object_kind = "statement"
+object_id = "00d02e10-d650-4ef8-a061-1d4b25d15964"
+note = "Test the step from grasp of some content to correct grasp about the same bearer."

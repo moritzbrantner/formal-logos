@@ -1,0 +1,23 @@
+{
+  "id": "b06ed7ab-1353-405b-935e-4e972369f445",
+  "label": "Test whether grasp of an answer requires its truth",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "1e40fc44-ea0d-40f2-82e4-43498cb9baa7",
+  "inference_ids": [
+    "8ebff8a1-c09d-4ffb-b081-0099aae1b57a"
+  ],
+  "meaning": "An answer within reach and its opposite cannot both be correct of the same bearer.",
+  "definition_ids": [
+    "04d7652c-25df-46b0-8bef-2b619664855b",
+    "0e16a4b7-aa3b-4884-81b4-b38cfb6316c2",
+    "6ac2a56c-3bdc-4060-bbe4-a81d8246ca95",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "5dc08b95-ca15-52ab-b8cd-2b558e9a13f7",
+    "af55c2fd-c7b6-49a7-988f-1b04bf06a974",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5",
+    "ee620fc3-118f-4279-89b8-c9bfa70cac34"
+  ],
+  "disambiguation_ids": [
+    "e3357539-06c0-4b22-a646-f9452848b6a9"
+  ]
+}

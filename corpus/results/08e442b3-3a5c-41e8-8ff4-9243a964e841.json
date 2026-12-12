@@ -1,0 +1,11 @@
+{
+  "id": "08e442b3-3a5c-41e8-8ff4-9243a964e841",
+  "label": "Test whether grasp of an answer requires its truth",
+  "argument_id": "b06ed7ab-1353-405b-935e-4e972369f445",
+  "challenge_module": "TruthCore.Results.Causality.SelfQuestion.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SelfQuestion.Solution",
+  "theorem": "TruthCore.Results.Causality.SelfQuestion.cost",
+  "comparator_config": "results/08e442b3-3a5c-41e8-8ff4-9243a964e841/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/self-question.md."
+}

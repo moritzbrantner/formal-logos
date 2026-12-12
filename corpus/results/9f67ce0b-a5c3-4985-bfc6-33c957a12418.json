@@ -1,0 +1,11 @@
+{
+  "id": "9f67ce0b-a5c3-4985-bfc6-33c957a12418",
+  "label": "Self knowledge from giving esse to a participant with wisdom",
+  "argument_id": "2cd6e695-ff61-4768-9a1f-bfe32c399337",
+  "challenge_module": "TruthCore.Results.Causality.SelfQuestion.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SelfQuestion.Solution",
+  "theorem": "TruthCore.Results.Causality.SelfQuestion.roots",
+  "comparator_config": "results/9f67ce0b-a5c3-4985-bfc6-33c957a12418/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/self-question.md."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "d94d7dbf-0947-4b3e-99d3-51bdc426e084",
+  "label": "From a self question to grasp of a true content (inference)",
+  "input_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "96fd4594-8d6b-4e23-970c-e4a07035488b",
+    "f59b4c5c-cdf2-4965-929c-b56f26db9f06",
+    "f2245181-b0ff-4132-8571-01bdd1425c49"
+  ],
+  "output_statement_id": "d41af47e-4252-4843-875c-f4a3cfc6d260",
+  "rule": "Consider the truth of the available answer",
+  "meaning": "If the answer within reach is correct then use it. Otherwise its opposite is correct and is also within reach.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
