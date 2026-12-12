@@ -592,6 +592,7 @@ public import TruthCore.Results.Causality.UnderivedNonComposite.Solution
 public import TruthCore.Results.Causality.UnderivedRootPerfection.Solution
 public import TruthCore.Results.Causality.UnderivedRootRoute.Solution
 public import TruthCore.Results.Causality.UniformPortion.Applications
+public import TruthCore.Results.Causality.UniformPortion.Quarters
 public import TruthCore.Results.Causality.UniformPortion.Solution
 public import TruthCore.Results.Causality.UniqueFeedback.Solution
 public import TruthCore.Results.Causality.UniqueRootPerfection.Solution
