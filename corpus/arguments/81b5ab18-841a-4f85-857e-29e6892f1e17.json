@@ -32,5 +32,8 @@
   "disambiguation_ids": [
     "623ddbf6-9683-5361-bae4-e348a00ec680",
     "7507d645-874d-5434-add8-2f49c2801d36"
-  ]
+  ],
+  "strong_version_needed": {
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The split in necessaryOrContingentFromActual concerns absence at some accessible world and existence at each accessible world. The local equality rules of ca432e24 do not cover those propositions. No claim of minimality."
+  }
 }
