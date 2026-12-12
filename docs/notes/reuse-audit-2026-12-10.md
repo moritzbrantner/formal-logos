@@ -711,3 +711,32 @@ compatibility of support facts with an empty reason relation is already
 witnessed. A further investigation must give grounds for or against
 attributing a reason in the particular case, or test a different
 premise. Neither selection amounts to evidence favoring theism.
+
+## 13. Did the assignment change the parent argument?
+
+On 2026-12-12 we took the next test from `f035ec0e` on population
+(`56f68b40`). Two independent workers proposed tests for separate uses
+in `fc46b7f9`. The coordinator checked their proposals on the same
+[episode and bearer](direct-root-supply.md#grounding-an-episode-and-causing-its-exercise).
+The [Lean applications](../../TruthCore/Results/Causality/EpisodeGround/Applications.lean)
+include the original and modified argument on matching individuals.
+
+| Question at dispatch | Return after checking | What to keep |
+| --- | --- | --- |
+| Can the population include the episode? | The original thirteen inputs hold jointly with the episode in one interpretation. | Retire this compatibility question. Applicability remains open. |
+| Must the cause reach the effect through grounds? | The stimulus has no such path. The weaker rule still delivers the parent conclusion (`867097e2`). | Keep the weaker route and its counterexample to the converse. |
+| Does including the episode justify transfer? | Two assignments agree at esse and differ on transfer. With the stated background the restricted credit rule gives back the disputed premise. | Keep the distinction. Give the reformulation no additional weight. |
+
+Two ways to repeat the work survived the initial check. The proposed
+follow-up sought a route to universal causation at esse. Both sides
+already granted it. The [challenger](foundation-comparison-review.md#episode-grounding-and-credit)
+caught this. And after adding `ed91d91a`, the default text of
+`truth synthesis 56f68b40-9737-59a0-8cac-5610980a1547` still proposed
+the joint test from the more narrowly scoped record. Updating the
+next test there made the completed check visible on a second lookup.
+
+For another assignment I would ask the worker to grant the proposed
+finding to the strongest surviving rival before starting. If the rival
+already grants it, name the additional consequence the work could
+decide. At return, repeat the original lookup and read the instruction
+a new worker will actually see. This is one trial of that procedure.
