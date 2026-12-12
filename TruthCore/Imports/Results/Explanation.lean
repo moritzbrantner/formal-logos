@@ -8,6 +8,7 @@ public import TruthCore.Results.Explanation.ActualExistenceAdequacy.Realization.
 public import TruthCore.Results.Explanation.ActualExistenceAdequacy.Solution
 public import TruthCore.Results.Explanation.ActualWorldGap.Solution
 public import TruthCore.Results.Explanation.AdjacentPairContainment.Solution
+public import TruthCore.Results.Explanation.AncestryDifference.Solution
 public import TruthCore.Results.Explanation.AncestryEvidence.Applications
 public import TruthCore.Results.Explanation.AncestryEvidence.Solution
 public import TruthCore.Results.Explanation.AncestryExceptions.Applications

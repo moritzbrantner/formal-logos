@@ -10,6 +10,7 @@ public import TruthCore.Explanation.ActualPopulationCensus
 public import TruthCore.Explanation.ActualWorldGap
 public import TruthCore.Explanation.AdequacyFiniteControls
 public import TruthCore.Explanation.AdjacentPairContainment
+public import TruthCore.Explanation.AncestryDifference
 public import TruthCore.Explanation.AncestryEvidence
 public import TruthCore.Explanation.AncestryExceptions
 public import TruthCore.Explanation.AnselmCommonSourceAudit
