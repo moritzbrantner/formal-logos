@@ -89,6 +89,13 @@ experience.
   worlds. Excluded middle concerns truth in a fixed interpretation.
   The investigator need not know which branch applies.
 
+The [application `fromInquiry`](../../TruthCore/Results/Explanation/InquiryPresence/Applications.lean)
+makes the preference explicit. For each of these questions about
+population and necessity, under its respective premises, answering
+yes does better than answering no and better than suspending in
+every assessment that retains the performance. The second comparison
+does not assign a probability to the first conclusion.
+
 I favor the agreement premise for facts chosen precisely to say
 that this same individual exists. That rationale fails for a
 description whose satisfier changes between worlds. I see no
@@ -120,6 +127,17 @@ dependence. This gives an answer for each member conditional on
 its successor. It does not derive the actuality of the order from
 independent inputs. The example establishes formal compatibility.
 It gives no positive evidence that actual grounds are arranged this way.
+
+The worked application `Example.sharedInquiry` varies just one
+edge, used for both grounding and reasons. Both cases have the same
+episode represented by 0, with no bearer assigned. Removing the
+edge from 1 to 0 leaves 0 a necessary root. Keeping it gives the
+successor regress. In both cases the investigator's evidence for
+occurrence and population is the same. Assent to necessary concrete
+existence survives as the sole answer. On the question of a
+necessary root **all three answers survive**, including suspension.
+The two assignments neither identify the episode with the root by
+argument nor give evidence for these particular grounds.
 
 The exact extra condition is that **if** every actual concrete
 individual is necessary, then some actual concrete individual has

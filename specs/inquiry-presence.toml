@@ -7,7 +7,7 @@ results = "TruthCore.Results.Explanation.InquiryPresence"
 id = "What to affirm when considering whether any thought occurs"
 lean = "InquiryTest"
 definitions = ["4585408e-9bf5-4452-969d-ee9028ca9f90", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f", "c0cbef1c-060a-54d4-bb49-8d59da40caf3", "e9d86382-0aa2-4b87-b721-461ec85ed0f1"]
-paraphrase = "On any nonempty set of admitted assessments the two aims require assent exactly when the answer is yes throughout. Where the claim holds in one case and fails in another, all three answers are permitted. Suppose someone performs an inquiry in the selected assessment and every such performance is an occurring thought. Some thought occurs there. Keeping all assessments with a performance requires assent to the occurrence of some thought. If every occurring thought has an existing representative in each such assessment, the rule also requires assent to the claim that the supplied predicate has a member."
+paraphrase = "On any nonempty set of admitted assessments the two aims require assent exactly when the answer is yes throughout. Where the claim holds in one case and fails in another, all three answers are permitted. Suppose the selected assessment includes a performance of inquiry and every such performance is an occurring thought. Some thought occurs there. Keeping all assessments with a performance requires assent to the occurrence of some thought. If every occurring thought has an existing representative in each such assessment, the rule also requires assent to the claim that the supplied predicate has a member."
 
 [[statement]]
 id = "Assent to actual and NECESSARY_2 CONCRETE_6 existence"
