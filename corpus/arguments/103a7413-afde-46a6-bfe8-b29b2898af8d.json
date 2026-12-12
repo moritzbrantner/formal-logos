@@ -1,0 +1,22 @@
+{
+  "id": "103a7413-afde-46a6-bfe8-b29b2898af8d",
+  "label": "Separate nonempty removals from the test with all starts present",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "d5f9c97a-850f-48b2-84f7-7c4e43a72196",
+  "inference_ids": [
+    "ec231264-4b1d-4823-884f-b26310d5643e"
+  ],
+  "meaning": "If any permitted removal is nonempty, use the paths escaping it also for the empty test. Otherwise take the target supplied by the test with no marks withheld.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

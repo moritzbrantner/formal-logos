@@ -79,6 +79,44 @@ Here a gap can be on a path of reasons to the very target at issue.
 Both changes of strength matter. Each converse fails in `5fd9b8e5`.
 That gives no ordering of the combined burdens for a fixed family.
 
+## What each stronger premise adds
+
+The [comparisons](../../specs/ancestry-difference.toml) use the
+[same meanings](../../TruthCore/Explanation/AncestryDifference.lean)
+in [both directions](../../TruthCore/Results/Explanation/AncestryDifference/Solution.lean).
+
+* For transmission, result `1f84f9dd` separates ordinary determination
+  from the extra path condition `8520c654`. Given contingency, choose
+  an eligible target. No nonempty permitted removal may contain **all**
+  sources reaching that target. If any nonempty removal is allowed, the path
+  escaping it works with no removal too. Otherwise use the target
+  supplied by ordinary determination. The two choices need not agree.
+  On the successor chain ordinary determination always fails. The
+  extra condition holds for the empty family and fails if the singleton
+  containing zero can be removed, because there are no sources at all
+  (`a244cec6`). Thus even where the implication from ordinary to stronger
+  transmission holds vacuously, the extra condition can fail.
+* For ancestry, result `3251c1f7` adds coverage on contingent existence
+  facts inside the **union** of all permitted sets. Whichever set
+  witnesses limited ancestry, this covers its members too. The generic
+  difference certificate for `38bb8bf4` remains unavailable.
+  [CheckStrength.fieldBinding](../../scripts/CheckStrength.lean) requires
+  each argument to be a parameter in the shared list. Applying
+  `Limited` here takes the constructed arena `arenaOn m h e r` and the
+  projection `m.concrete`. Independent arena and predicate parameters
+  would lose the required agreement with the profile.
+
+The earlier arguments using `a96fb7a4` have no guarantee excluding the
+selected start from the exceptions. The well-founded and local descent
+arguments (`e1b7babb`, `a1c77aeb`, `51d00079`, `d06d58c5`) apply
+ancestry at a minimal individual if its existence fact is contingent.
+The transmission arguments (`5b395918`, `ecd8ed55`, `ac9ebb9b`,
+`3888f2e1`) apply it at the source of an ordinary path. The presence
+argument `81b5ab18` uses that same step on its contingent branch.
+Simply exempting that individual would leave the inference to
+noncontingency unsupported. The new routes replace this use by
+ensuring a path from outside the exceptions.
+
 ## One unknown exception in a region
 
 Permit any set containing at most one individual **inside** a chosen
