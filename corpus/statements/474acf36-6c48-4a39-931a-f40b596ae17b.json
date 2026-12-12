@@ -1,0 +1,23 @@
+{
+  "id": "474acf36-6c48-4a39-931a-f40b596ae17b",
+  "label": "Successful exercise rows at esse are closed under intersection",
+  "paraphrase": "For each bearer with an incoming edge at esse, the intersection of two allowed rows that each deliver its esse gives an allowed row that also delivers it. Exactly the bearers active in both remain active.",
+  "lean_declaration": "TruthCore.Causality.JointSuppliers.Intersection",
+  "definition_ids": [
+    "d8b19b8f-08eb-4161-80ad-2349813d19a1",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "f64856c0-6d2c-5c5d-97ef-9895039d8c27",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "822c9912-2313-584b-b2b7-77031da20107",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"
+  ],
+  "disambiguation_ids": [
+    "1aef8986-ed29-564f-9803-d812d2ff63e1",
+    "54f33165-05df-5205-807a-04154b5fd6ad",
+    "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
+    "4b02d34a-9226-5009-9ac2-3b52f4222b21",
+    "a375e21b-420a-5ee5-9e64-c816eacd74d4"
+  ]
+}

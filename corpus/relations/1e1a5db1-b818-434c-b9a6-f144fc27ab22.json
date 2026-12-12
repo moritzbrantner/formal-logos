@@ -1,0 +1,10 @@
+{
+  "id": "1e1a5db1-b818-434c-b9a6-f144fc27ab22",
+  "label": "Test joining by Omitting one rule at a time for two suppliers of one esse",
+  "subject_kind": "argument",
+  "subject_id": "a1e53dc6-e5e1-4938-b91c-a73afefc86e2",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "9cd1588d-4416-439e-ac0c-190d46e6b753",
+  "note": "The four omissions keep the shared effect without common ancestry on the same graph."
+}

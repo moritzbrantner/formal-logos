@@ -1,0 +1,11 @@
+{
+  "id": "a285f6c3-795a-4dc3-ae77-0f6fd0883fcc",
+  "label": "Realizing exercise rows from joining and composition at esse",
+  "argument_id": "0c24d529-f6be-4bb0-98ff-2fc8c79deac1",
+  "challenge_module": "TruthCore.Results.Causality.JointSuppliers.Challenge",
+  "solution_module": "TruthCore.Results.Causality.JointSuppliers.Solution",
+  "theorem": "TruthCore.Results.Causality.JointSuppliers.realization",
+  "comparator_config": "results/a285f6c3-795a-4dc3-ae77-0f6fd0883fcc/comparator.json",
+  "status": "solution-present",
+  "description": "Under composition, local joining permits a coherent jointly sufficient interpretation satisfying all four rules. Use rows closed under ancestry and let any active supplier suffice. The reverse implication uses the four rules alone. See docs/notes/joint-suppliers.md."
+}

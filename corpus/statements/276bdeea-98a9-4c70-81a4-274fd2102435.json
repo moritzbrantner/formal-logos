@@ -1,0 +1,30 @@
+{
+  "id": "276bdeea-98a9-4c70-81a4-274fd2102435",
+  "label": "Joint and individual sufficiency on the same plural graph at esse",
+  "paraphrase": "The standing profile realizes all four rules with joining. The plural profile keeps exclusion, composition and connectivity while a maximum shares an effect with a supplier without common ancestry and leaves a bearer to another supplier. Each of four tables of active inputs violates just one rule while retaining coherent, jointly sufficient records for recipients with suppliers. In the table requiring all inputs the two contributors to the recipient are each indispensable and neither suffices individually.",
+  "lean_declaration": "TruthCore.Causality.JointSuppliers.Control.Tests",
+  "definition_ids": [
+    "d8b19b8f-08eb-4161-80ad-2349813d19a1",
+    "800637b5-8f4b-54ea-865d-c4fd444d1632",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "ad844320-77ce-5786-96d7-4b02f874269d",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "a0a9e610-979f-476d-834e-7616343d4863",
+    "f64856c0-6d2c-5c5d-97ef-9895039d8c27",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "822c9912-2313-584b-b2b7-77031da20107",
+    "6a2a5507-835e-455e-a239-bdc97de69f96",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "1aef8986-ed29-564f-9803-d812d2ff63e1",
+    "54f33165-05df-5205-807a-04154b5fd6ad",
+    "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
+    "4b02d34a-9226-5009-9ac2-3b52f4222b21",
+    "a375e21b-420a-5ee5-9e64-c816eacd74d4"
+  ]
+}

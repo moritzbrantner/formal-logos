@@ -1,0 +1,10 @@
+{
+  "id": "e6e0fc7a-2570-4007-9c22-634e40fa162f",
+  "label": "Test joining by Realizing exercise rows from joining and composition at esse",
+  "subject_kind": "argument",
+  "subject_id": "0c24d529-f6be-4bb0-98ff-2fc8c79deac1",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "9cd1588d-4416-439e-ac0c-190d46e6b753",
+  "note": "Choosing the rows from joining would return the same premise."
+}
