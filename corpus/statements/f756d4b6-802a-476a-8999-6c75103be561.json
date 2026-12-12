@@ -1,0 +1,12 @@
+{
+  "id": "f756d4b6-802a-476a-8999-6c75103be561",
+  "label": "An investigator with an accuracy aim uses the same loss comparison on every event",
+  "paraphrase": "Open analyst bridge. At the current preference the investigator has the accuracy aim. Each event has content open to assessment that holds exactly when the selected point belongs to the event. The consideration applies to belief in that content and has favorable bearing on it exactly when assent has lower expected loss than either denial or giving no answer.",
+  "lean_declaration": "TruthCore.Logic.InvestigatorAssent.Standard",
+  "definition_ids": [
+    "d7b307ff-4935-44b8-b70c-fda8a1eba458",
+    "a949c202-f7ab-42b9-8dd8-31eddf4cea10",
+    "c89d6b19-0d84-5124-8289-99f130113c74",
+    "d13c0241-320a-5d56-8927-341e46063e05"
+  ]
+}

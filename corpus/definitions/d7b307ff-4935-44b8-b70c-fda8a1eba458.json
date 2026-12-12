@@ -1,0 +1,9 @@
+{
+  "id": "d7b307ff-4935-44b8-b70c-fda8a1eba458",
+  "term": "strict advantage of assent over denial and giving no answer",
+  "label": "Least expected loss among three answers",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.InvestigatorAssent.Wins",
+  "definition": "For an event with probability q, assent has expected loss error(q,1), denial error(q,0) and giving no answer costs k. The first must be strictly lower than each of the others. A correct answer costs zero and an incorrect one costs one.",
+  "note": "Analyst standard for a single question. The loss of giving no answer measures the value placed on giving a correct answer relative to avoiding error. See docs/notes/investigator-assent.md."
+}

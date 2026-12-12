@@ -1,0 +1,11 @@
+{
+  "id": "c426cd19-a73f-4b57-bb0f-074b32814011",
+  "label": "Test reasons for assent against immediate causation and suspension",
+  "argument_id": "ad608fc6-a7d1-47ba-b407-e1201c9e64af",
+  "challenge_module": "TruthCore.Results.Logic.InvestigatorAssent.Challenge",
+  "solution_module": "TruthCore.Results.Logic.InvestigatorAssent.Solution",
+  "theorem": "TruthCore.Results.Logic.InvestigatorAssent.tests",
+  "comparator_config": "results/c426cd19-a73f-4b57-bb0f-074b32814011/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/investigator-assent.md."
+}
