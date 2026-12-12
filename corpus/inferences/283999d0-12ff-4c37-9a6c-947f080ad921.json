@@ -1,0 +1,12 @@
+{
+  "id": "283999d0-12ff-4c37-9a6c-947f080ad921",
+  "label": "Compare belief with denial and suspension after holding the first ten inputs fixed (inference)",
+  "input_statement_ids": [
+    "602f76ef-97d3-4956-9333-a77f35915181"
+  ],
+  "output_statement_id": "384a3048-53ad-46cd-be32-72c03389df44",
+  "rule": "Charge the entire risk to the naming event and compare the costs",
+  "meaning": "The naming input and the conclusion of 4fa57ac9 have the same event. Its complement gives the entire error budget at the threshold for belief. Evaluate the complement under the same standard for denial and compare both with giving no answer at low cost.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

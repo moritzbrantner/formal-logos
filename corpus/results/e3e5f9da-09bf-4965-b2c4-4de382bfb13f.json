@@ -1,0 +1,11 @@
+{
+  "id": "e3e5f9da-09bf-4965-b2c4-4de382bfb13f",
+  "label": "Compare belief with denial and suspension after holding the first ten inputs fixed",
+  "argument_id": "fc6604a7-603d-4028-96df-8cceb56a3f72",
+  "challenge_module": "TruthCore.Results.Logic.NamingAssent.Challenge",
+  "solution_module": "TruthCore.Results.Logic.NamingAssent.Solution",
+  "theorem": "TruthCore.Results.Logic.NamingAssent.answers",
+  "comparator_config": "results/e3e5f9da-09bf-4965-b2c4-4de382bfb13f/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst comparison, attribution deferred. See docs/notes/naming-assent.md."
+}

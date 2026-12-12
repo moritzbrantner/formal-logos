@@ -1,0 +1,10 @@
+{
+  "id": "f7f18405-e5a6-4f49-b17b-d8979b3eb166",
+  "label": "Compare the material restriction with an intellectual source of the same producer (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "602f76ef-97d3-4956-9333-a77f35915181",
+  "rule": "Hold the causal interpretation fixed and constrain every proposed name",
+  "meaning": "The unique maximum is the source. Hold the other conditions fixed. Vary intellect and will, show that the recognition rule can apply exactly when the source has intellect given that will follows, and test the same maximum and intellect constraints on each proposed name.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
