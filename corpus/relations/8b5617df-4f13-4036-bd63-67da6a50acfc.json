@@ -1,0 +1,12 @@
+{
+  "id": "8b5617df-4f13-4036-bd63-67da6a50acfc",
+  "label": "Keeping a concrete ground active implies retaining it",
+  "subject_kind": "statement",
+  "subject_id": "09f39a68-81c8-45e4-8cb3-3206e3fed9d7",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "140d8257-3e16-4eae-8575-36e3e480f3c7",
+  "verification_result_id": "61a5f0fd-c5d5-4dfe-a78e-3a9100f4177e",
+  "strictness_result_id": "28c4ca89-e7b9-49f6-a9ff-fabe846b010a",
+  "note": "In the fixed population the active intermediary changes, and no path can keep a shared ground for the recipient."
+}

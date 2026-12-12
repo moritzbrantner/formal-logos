@@ -1,0 +1,11 @@
+{
+  "id": "28c4ca89-e7b9-49f6-a9ff-fabe846b010a",
+  "label": "Separate paths through shared suppliers from overlap at one recipient",
+  "argument_id": "668ac47f-b3c4-4b9b-8426-3c95530eb0eb",
+  "challenge_module": "TruthCore.Results.Causality.SharedOrigins.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SharedOrigins.Solution",
+  "theorem": "TruthCore.Results.Causality.SharedOrigins.tests",
+  "comparator_config": "results/28c4ca89-e7b9-49f6-a9ff-fabe846b010a/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/shared-origins.md."
+}

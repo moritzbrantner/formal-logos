@@ -1,0 +1,11 @@
+{
+  "id": "61a5f0fd-c5d5-4dfe-a78e-3a9100f4177e",
+  "label": "Pass from shared concrete grounds to retained individuals",
+  "argument_id": "95f1bb39-2359-4636-9c11-765485bdb306",
+  "challenge_module": "TruthCore.Results.Causality.SharedOrigins.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SharedOrigins.Solution",
+  "theorem": "TruthCore.Results.Causality.SharedOrigins.available",
+  "comparator_config": "results/61a5f0fd-c5d5-4dfe-a78e-3a9100f4177e/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/shared-origins.md."
+}
