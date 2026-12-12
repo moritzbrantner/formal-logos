@@ -121,26 +121,16 @@ mismatch and its effect on the verdict.
 
 One route to the parent conclusion `C` uses `P`. Two rivals to `P`,
 `R` and `S`, each imply `X` by results from different arguments.
-Try two different compositions. These are schematic Lean examples
-for testing the method. They create no research records.
+Try two compositions in the [Lean rehearsal](../scripts/testdata/ArgumentComparison.lean).
+Run it with `lean scripts/testdata/ArgumentComparison.lean`. These
+abstract tests create no research records.
 
-```lean
-variable {P R S X C : Prop}
-variable (cover : ¬P → R ∨ S) (left : R → X) (right : S → X)
-include cover left right
-
--- If the critic also holds ¬X, denying P creates a conflict.
-example (exclude : ¬X) : P := by
-  apply Classical.byContradiction
-  intro denial
-  exact exclude ((cover denial).elim left right)
-
--- Without ¬X, two routes can still settle the parent C.
-example (viaP : P → C) (viaX : X → C) : C := by
-  by_cases h : P
-  · exact viaP h
-  · exact viaX ((cover h).elim left right)
-```
+1. Establish coverage (`¬P → R ∨ S`). With `R → X` and `S → X`,
+   denial of `P` yields `X`. A further commitment `¬X` (`exclude`)
+   gives a contradiction. Classical reasoning then yields `P`.
+2. Drop `exclude`. Keep coverage and both implications to `X`.
+   Given `P → C` (`viaP`) and `X → C` (`viaX`), use cases on `P`
+   to conclude `C` even if the critic can maintain `¬P`.
 
 Now challenge the result. Who accepts `exclude` and why? If only our
 side accepts it, the first proof identifies a disagreement. If the
