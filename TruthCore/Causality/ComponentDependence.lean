@@ -2,6 +2,7 @@ module
 
 public import TruthCore.Causality.ActPriorityAtFirst
 public import TruthCore.Causality.ComponentFirstness
+public import TruthCore.Causality.Round2Grounding
 public import TruthCore.Causality.SpineRivalsAttributes
 public import TruthCore.Causality.CartesianAdequacy
 public import TruthCore.Results.Causality.GradesAtBeingRoutes.Solution
@@ -112,7 +113,7 @@ def Repair : Prop :=
   EsseCauseIsActualConcreteGround withParts () G.CausesIn G.esse ∧
   CompositePosteriorToComponentsReading part supports ∧
   FirstBeingIsAComponentReading part supports ∧ ¬ NoComponentIsFirstBeingReading part supports ∧
-  ComponentFirstness.ParticipatedHasOtherCause received G.CausesIn G.esse ∧
+  Round2Grounding.ParticipatedEsseHasDistinctCause received G.CausesIn G.esse ∧
   ActPriorityAtFirst.ActAndPotencyMakeComposite G.InAct pot Composite ∧ unionLaw a ∧
   ¬ ComponentFirstness.ComponentIsPotentialOrParticipated part pot received ∧
   ¬ GodExists empty
