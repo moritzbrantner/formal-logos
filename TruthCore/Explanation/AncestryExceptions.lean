@@ -88,7 +88,7 @@ def profile (u : Bool) : Profile (Option Bool) ForkNode where
                | none => True
                | some i => x = occupant u i
              Causes := fun _ _ _ => False }
-  concrete := fun _ => True
+  concrete := fun _ => True  -- category-constant: intended (hold eligibility fixed as the sole occupant varies)
   grounds := fun _ _ _ => False
 
 def reason (v : Option Bool) (x y : ForkNode) := v = none ∧ fork.edge x y
