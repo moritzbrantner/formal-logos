@@ -1,0 +1,10 @@
+{
+  "id": "5d68b3f7-53b2-4612-b382-c828aa7b1f60",
+  "label": "Compare the signals of two roots at one receiver (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "14947233-9499-463b-bf01-93ebf03b3d31",
+  "rule": "Vary the assigned channels and the admissible sets",
+  "meaning": "Keep the same target and input in every test. Check for any signal and then for a signal on each channel. Compare the sets of channels while holding the two roots and their essence values fixed.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

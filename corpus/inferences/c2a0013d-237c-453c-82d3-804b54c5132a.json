@@ -1,0 +1,17 @@
+{
+  "id": "c2a0013d-237c-453c-82d3-804b54c5132a",
+  "label": "Match roots by the maximal sets of determinations they have (inference)",
+  "input_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "a30c5963-cb81-5366-aab0-2454363e18f7",
+    "092aaf44-e052-4a7c-8740-f5f4e46ef48a",
+    "ebef6801-177f-4e8c-a322-ad42b8b05e9c",
+    "c78c77da-91b0-5928-bd5f-ba670a6f3660",
+    "4ff76ab8-bd4e-4a22-9cff-5f2d854697d6"
+  ],
+  "output_statement_id": "c85f8d26-2eeb-4333-acc3-c119f2084e8b",
+  "rule": "Compare two maximal sets in one admissible family",
+  "meaning": "Take any root here and a root without a limiting principle there. If either lacks an item of the other, maximality excludes its addition. The item is pure and occurs in an admissible set, so this exclusion entails a limiting principle. Both lack one.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "43b075ca-1619-4947-8256-03f2719f1f97",
+  "label": "Compare the signals of two roots at one receiver",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "14947233-9499-463b-bf01-93ebf03b3d31",
+  "inference_ids": [
+    "5d68b3f7-53b2-4612-b382-c828aa7b1f60"
+  ],
+  "meaning": "Keep the same target and input in every test. Check for any signal and then for a signal on each channel. Compare the sets of channels while holding the two roots and their essence values fixed.",
+  "definition_ids": [
+    "02893366-5126-4150-bafa-444bb9451901",
+    "0d2eb15b-b7df-42dd-baa2-e855f6476315",
+    "3f8e5e3c-e85a-4388-af9c-4da1c8a02069",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "86b6b285-4fc6-530b-80e6-16e41aeaf4d6",
+    "183b48d2-1753-583d-aef9-4199cff86231",
+    "25e19d5a-5cdf-5916-a888-f6a0ce970f11",
+    "a919ce52-6c8b-5e0f-9aaa-5b570bded78b",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "65e38ffa-5a1c-55d0-935c-6538d843b780",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "85f7f569-ab4d-514b-aa2c-cf75171ad105",
+    "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "a5452da9-32eb-47d4-98fb-0da507cf4ce5",
+    "c48266c2-ba78-41c2-8860-61273abf0ef8",
+    "cfb58aed-0121-4108-9a19-551fe6e6b9a7",
+    "d1d83d53-3fa9-4445-9ec4-acc82fb7c84e",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "19190b6e-359f-590c-b434-4e6f5803da4f",
+    "1aef8986-ed29-564f-9803-d812d2ff63e1",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "2eef7e66-376a-57e0-81de-9757a1ae1e14",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "bb604f7b-9e16-4168-b433-be76bd3995a9"
+  ]
+}

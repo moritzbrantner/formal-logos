@@ -1,0 +1,33 @@
+{
+  "id": "1d75b35d-9b8e-4905-9173-7d8688c277bd",
+  "label": "Do different powers require a limiting principle in a root?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "c85f8d26-2eeb-4333-acc3-c119f2084e8b",
+    "ebef6801-177f-4e8c-a322-ad42b8b05e9c",
+    "a30c5963-cb81-5366-aab0-2454363e18f7",
+    "092aaf44-e052-4a7c-8740-f5f4e46ef48a",
+    "c78c77da-91b0-5928-bd5f-ba670a6f3660",
+    "4ff76ab8-bd4e-4a22-9cff-5f2d854697d6",
+    "14947233-9499-463b-bf01-93ebf03b3d31",
+    "f7ba225e-3f5c-47df-ab15-63daaf16438e",
+    "fb3315ca-9f34-528f-87f4-e591d8cdb28f",
+    "d516423a-662c-4d37-b3b6-92d4635b787c"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Compare the maximal admissible sets of two roots. A determination of either occurs in an admissible set. With purity and the exclusion premise, missing it would require a represented limit in the other. The matching proof also assumes excluded middle and the roots specified in the note. With the target and input fixed, opposite channels can exclude each other while neither sender has a represented limit. If both channels are shared, the signals leave the essence values unresolved. See docs/notes/power-individuation.md.",
+  "blocker": "A restriction on joint outputs gives no component or prior individual in the sender. Distinct whole acts can agree on the tested channels. Test whether a difference in internal operation can meet the purity and compatibility requirements with the same powers to produce external effects.",
+  "evidence": [
+    "5959f51e-e401-4a04-b7b1-f018f170c7b8",
+    "d846d2a4-9ac6-42d9-9afb-1336adab0f14"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}
