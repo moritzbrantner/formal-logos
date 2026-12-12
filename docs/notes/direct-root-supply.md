@@ -287,11 +287,7 @@ by construction. This test concerns sufficiency of the rule. It cannot
 establish rational assent to God's existence. The tied maxima lie
 outside both sets. No decision test here justifies excluding them.
 
-**Next test.** What individuates the causal target? Test a proposed
-criterion for sameness of effect against a change in what determines
-the response with sustaining conditions fixed. Require a reason why
-the criterion applies to both descriptions without assuming credit or
-transfer. The episode index alone cannot do this. Returning to
-[maximum causation](maximum-causation.md) to prove `da09703b` would
-settle nothing between these cases. Even the stimulus-only assignment
-already grants it through the genus rule.
+The [response test](response-variation.md) now distinguishes a
+positive registration from registering some value. The comparison
+identifies a required input even when its productive role is disputed.
+Both sides already grant universal scope at esse.

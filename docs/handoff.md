@@ -333,9 +333,16 @@ episode when supply counts as grounding. Under local bearing,
 `localBearing` checks the other twelve inputs jointly with `66697f2b`
 and applies `867097e2`. The [decision](notes/direct-root-supply.md#what-changes-the-investigators-answer)
 turns on credit for the exercise. In this example, requiring source
-credit selects exactly the transfer cases. Next seek an independent
-criterion for the identity of the causal target under the two
-descriptions. Both sides already grant universal scope at esse.
+credit selects exactly the transfer cases. The [response test](notes/response-variation.md)
+now shows why a change of value with power retained matters. The
+source has to enter the adequate input list under the specified
+conditions. The alternative with an enabling role survives. Retire
+the input comparison unless independent evidence can distinguish
+production from enabling. Both rosters still admit the parent
+argument. For a different use of this same root, check the component
+exclusion in `867097e2` against the existing ComponentFirstness work.
+Test whether the priority of every component is needed to exclude
+this root from the constitution of its effects.
 This is local conditional work.
 Do not count the occurrence route again as an independent discovery.
 The particular brute foundation study stays paused. The programs
