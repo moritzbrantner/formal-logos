@@ -58,6 +58,31 @@ provides no evidence. I would withhold an overall preference on the
 detector evidence alone. Independent evidence bearing on that very
 individual's possible absence could change the decision.
 
+### How can a necessary individual be an actual root?
+
+[Comparison #2454](https://github.com/moritzbrantner/formal-logos/pull/2454) · [Independent review](reviews/pr-2454.md)
+
+The [producer argument](notes/producer-root.md) selects an existence
+fact minimal among true ones that are contingent or concern concrete
+individuals. Under the six premises of `4610af54` it identifies a
+necessary concrete individual. Add `2aa97789`. If an actual necessary
+concrete individual has actual concrete grounds, some such ground's
+existence must explain its existence along a nonempty path. Minimality
+then excludes any such ground for the selected individual (`11ee2bdc`).
+Its existence is necessary relative to accessibility. Its lack of a
+ground is at the selected world.
+
+I would keep this path premise open. The
+[matched models](notes/producer-root.md#what-changes-if-a-contingent-supporter-is-allowed)
+preserve the producer premises while disagreeing over a necessary root.
+Evidence that a supplier must exist to exercise a power leaves open
+whether its existence helps explain the effect. The next test seeks
+evidence for a contribution while keeping that supplier present.
+The conditional route to GOD_4 (`123c8c5d`) also needs the causal
+and grade principles at esse, transfer to perfections, component
+exclusion and the full naming rule, among its
+[explicit inputs](../specs/producer-root.toml).
+
 ## Coherence and tooling
 
 - Merged since 2026-12-09: the lexicon gate on changed prose (#2417), no new debt and the scout's rule (#2425), committed reviews and `truth reviews` (#2429), the definitional-refutations audit (#2418, #2427), rivals in the corpus's own senses (#2430).

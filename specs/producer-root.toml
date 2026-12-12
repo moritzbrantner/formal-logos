@@ -1,0 +1,96 @@
+# Analyst formulations for the producer argument and the direct route to GOD_4.
+[batch]
+vocab = "TruthCore.Explanation.ProducerRoot"
+results = "TruthCore.Results.Explanation.ProducerRoot"
+
+[[statement]]
+id = "2aa97789-8e53-4662-9e37-3690fbfe19db"
+label = "Some actual concrete ground of each supported actual necessary concretum enters a path of reasons"
+lean = "NecessarySupportHasReasonPath"
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+definitions = ["a1b2e330-388f-4120-bc5c-969642317792", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f"]
+paraphrase = "OPEN analyst premise. For every concrete individual x existing at w and at every world accessible from w, if any concrete individual existing at w grounds x there, some such ground y has a path of one or more reasons at w from the existence fact of y to that of x. The ground y need not exist at all accessible worlds. The path need not be a direct reason. The premise relates the selected grounding relation to the supplied reasons and does not identify them."
+
+[[statement]]
+id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+label = "Some actual concrete root at w exists throughout the worlds accessible from w"
+lean = "TruthCore.Causality.NecessaryConcreteRouteBridge.NecessaryActualRootAt"
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+definitions = ["a1b2e330-388f-4120-bc5c-969642317792", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+paraphrase = "Some concrete individual exists at w and every world accessible from w, and no concrete individual existing at w grounds it at w. This leaves open its uniqueness and any grounds at other worlds."
+
+[[statement]]
+id = "8978549c-8a8b-4ca5-821a-a16a71ece10f"
+label = "A contingent ground of a necessary concretum with and without a necessary actual root"
+lean = "PathControls"
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+definitions = ["a1b2e330-388f-4120-bc5c-969642317792", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "52352824-6be9-53c6-83d4-82fed9a08cbb", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "7266f604-f0bc-4aac-89b9-0f4cc7be5f33", "58fee8ed-9b44-5399-95c8-5d239bea898d", "47033c70-0aca-565d-9473-8399577fea54", "9146789d-5b36-572f-baa1-7eef28967793"]
+paraphrase = "Analyst controls. Both profiles satisfy the six premises of the producer argument at world false, including existence coherence and factivity throughout. Actual concrete grounding at false is well-founded. Support for necessary concreta is actually covered, yet a contingent concretum supports a necessary one. In the first profile the path premise and the necessary actual root conclusion hold. In the second one extra ground defeats both. Only the formal interpretations are tested."
+
+[[argument]]
+id = "11ee2bdc-b8a0-4b4e-a2b5-693b333ef28b"
+label = "A necessary actual root from reasons for existence and the path premise"
+theorem = "actualRoot"
+premises = ["dfee0762-9fc0-401b-bdec-11e74a3763d6", "b0a92232-c0e9-4436-a4ed-86b76b131f83", "769f6038-fcfa-481b-9262-c32582aba90b", "9fbbce8d-452b-4321-851c-166f1d21dceb", "82eeeb3c-b96d-5483-b1ac-f6059ff02211", "ef6ba28b-9f42-4798-b939-69429cb34216", "2aa97789-8e53-4662-9e37-3690fbfe19db"]
+conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Select a minimal existence fact under paths of reasons and exclude its contingency and any actual concrete ground."
+meaning = "Among the existence facts true at w that are contingent or are of concrete individuals, choose a minimal fact under paths of reasons of length at least one. The set contains the supplied contingent existence fact. If the chosen fact is contingent, its reason that carries its truth must be contingent too. An existence fact as reason contradicts minimality. Otherwise the producer premise gives a cause of esse whose existence fact is a reason for that reason. The cause is concrete, and factivity supplies the lower true existence fact. So the selected individual is concrete and exists throughout the accessible worlds by coherence and classical reasoning. Any actual concrete ground would give a lower existence fact by the path premise."
+description = "Conditional support at w. This uses all six premises of the producer argument and the open path premise. Well-foundedness concerns reasons at w. No ban on contingent supporters is used."
+
+[[argument]]
+id = "3bc87b92-15bc-4106-bcb8-58ea43b97f92"
+label = "Uniqueness of the actual root from a necessary actual root and the maximum at esse"
+theorem = "uniqueRoot"
+strong_version_needed = { "cb1cdea9-eb6c-578c-8008-84e0d4107fd3" = "The maximum is not known to be an actual concretum. The weaker rule b17a8954 requires this as an input when the proof of identification needs it as an output.", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The maximum argument must decide the existence of a higher individual at esse. LocalLogic only concerns identity with a given candidate and the identity of essence and esse." }
+premises = ["d516423a-662c-4d37-b3b6-92d4635b787c", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7", "0436de86-6579-53f2-9ff5-2111ba44ebae", "cb1cdea9-eb6c-578c-8008-84e0d4107fd3", "e4e6b0cd-f61a-5605-a302-573c67cf063a"]
+conclusion = "91b085c4-f1c7-5ada-9848-8e7dc753313a"
+axioms = []
+rule = "Use a maximum at esse to identify all actual roots."
+meaning = "Use the root to obtain a maximum at esse. Under the premise about causes at the maximum and the premise that a distinct cause of esse supplies an actual concrete ground, the maximum equals every actual root. Retain the necessary witness from the premise."
+description = "Only actual concrete roots of the selected relation at w are compared. The grade and cause premises concern esse."
+
+[[argument]]
+id = "eda1c6b5-5c27-41a6-8773-09388ab437a2"
+label = "Concrete support excluded at every world by actual coverage and a necessary actual root"
+theorem = "underived"
+premises = ["d516423a-662c-4d37-b3b6-92d4635b787c", "df42581f-5fff-4b5f-8b40-6e16d2b890f2"]
+conclusion = "0bdcf366-29c7-5d45-b603-5c929dcad976"
+axioms = []
+rule = "Apply coverage to the necessary actual root."
+meaning = "If an existing concretum supports the necessary actual root at any world, coverage supplies an actual concrete ground at w. This contradicts the root condition at w."
+description = "Coverage concerns all worlds. The result excludes existing concrete supporters only."
+
+[[argument]]
+id = "123c8c5d-85e3-44b0-a1be-f4e0dddf3dea"
+label = "GOD_4 exists from a necessary actual root and the full description at esse"
+theorem = "godExists"
+strong_version_needed = { "cb1cdea9-eb6c-578c-8008-84e0d4107fd3" = "The maximum is not known to be an actual concretum. The weaker rule b17a8954 requires this as an input when the proof of identification needs it as an output.", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The maximum argument must decide the existence of a higher individual at esse. LocalLogic only concerns identity with a given candidate and the identity of essence and esse." }
+sense_bridges = [{term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"}]
+premises = ["d516423a-662c-4d37-b3b6-92d4635b787c", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "86efed1a-f353-5b5d-9431-df7fc643ace1", "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7", "0436de86-6579-53f2-9ff5-2111ba44ebae", "cb1cdea9-eb6c-578c-8008-84e0d4107fd3", "e4e6b0cd-f61a-5605-a302-573c67cf063a", "7067553d-cad9-5d79-b6b2-912e35051530", "b26c10a0-983d-5a88-aa03-cc601bc1ddc6", "09c6d5f0-d412-5038-85f9-75fffb935727", "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"]
+conclusion = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+axioms = []
+rule = "Derive firstness at the actual root, identify every maximum at esse with it and apply the full naming premise."
+meaning = "Whatever is simply prior and distinct would be an actual concrete ground. Thus the root is first. The grades premise at esse and the passage from existence to act yield a maximum there. A distinct maximum would supply an actual concrete ground by the cause premise at esse and the passage from a distinct cause to a ground. Hence the root is the maximum and every maximum is first. Apply the reduced description result with the actuality, transfer, component and naming premises."
+description = "Conditional support for GOD_4. The proof applies the naming premise to the same root. The conclusion asserts only existence. The full naming premise and the metaphysical bridges remain explicit."
+
+[[argument]]
+id = "ce62fd68-4ea8-418c-99b7-78ff4ddb286f"
+label = "Test the path premise while holding the facts and reasons fixed"
+theorem = "pathControls"
+premises = []
+conclusion = "8978549c-8a8b-4ca5-821a-a16a71ece10f"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare the selected relations at false."
+meaning = "The middle individual supports one necessary individual in the first profile and both necessary individuals in the second. Its existence explains that of the first target. The path premise holds in the first profile. In the second there is no necessary actual root, which also excludes the path premise given the other inputs."
+description = "A test in two profiles of the path requirement and the separate ban on contingent support. It establishes no judgment about actual support."
+
+[[relation]]
+id = "f2e216ed-3084-4f58-b442-68a5690d6671"
+label = "The two profiles test the path from an actual ground to a necessary concretum"
+subject_kind = "argument"
+subject_id = "ce62fd68-4ea8-418c-99b7-78ff4ddb286f"
+predicate = "tests"
+object_kind = "statement"
+object_id = "2aa97789-8e53-4662-9e37-3690fbfe19db"
+note = "The producer premises hold in both profiles. Dropping the path requirement permits failure of the necessary actual root conclusion."

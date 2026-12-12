@@ -1,0 +1,11 @@
+{
+  "id": "632bda00-b211-4c0a-b8e1-24fd52af6bed",
+  "label": "Concrete support excluded at every world by actual coverage and a necessary actual root",
+  "argument_id": "eda1c6b5-5c27-41a6-8773-09388ab437a2",
+  "challenge_module": "TruthCore.Results.Explanation.ProducerRoot.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ProducerRoot.Solution",
+  "theorem": "TruthCore.Results.Explanation.ProducerRoot.underived",
+  "comparator_config": "results/632bda00-b211-4c0a-b8e1-24fd52af6bed/comparator.json",
+  "status": "solution-present",
+  "description": "Coverage concerns all worlds. The result excludes existing concrete supporters only."
+}
