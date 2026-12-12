@@ -10,8 +10,8 @@
     "e4e6b0cd-f61a-5605-a302-573c67cf063a"
   ],
   "output_statement_id": "fd70e443-69e0-4ee5-aa12-79c255ec2c23",
-  "rule": "Apply common grounding to each necessary concrete recipient",
-  "meaning": "Use the grades and causal rules at esse to obtain direct coverage from the necessary root. Any concrete recipient with an actual concrete ground differs from that root, which supplies the required ground.",
+  "rule": "Apply common grounding to each necessary actual concrete recipient with an actual concrete ground",
+  "meaning": "Use the grades and causal rules at esse to obtain direct coverage from the necessary root. Any actual concrete recipient with an actual concrete ground differs from that root, which supplies the required ground.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

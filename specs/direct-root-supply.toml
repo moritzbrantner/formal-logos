@@ -38,8 +38,8 @@ theorem = "supply"
 premises = ["d516423a-662c-4d37-b3b6-92d4635b787c", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7", "0436de86-6579-53f2-9ff5-2111ba44ebae", "cb1cdea9-eb6c-578c-8008-84e0d4107fd3", "e4e6b0cd-f61a-5605-a302-573c67cf063a"]
 conclusion = "fd70e443-69e0-4ee5-aa12-79c255ec2c23"
 axioms = []
-rule = "Apply common grounding to each necessary concrete recipient"
-meaning = "Use the grades and causal rules at esse to obtain direct coverage from the necessary root. Any concrete recipient with an actual concrete ground differs from that root, which supplies the required ground."
+rule = "Apply common grounding to each necessary actual concrete recipient with an actual concrete ground"
+meaning = "Use the grades and causal rules at esse to obtain direct coverage from the necessary root. Any actual concrete recipient with an actual concrete ground differs from that root, which supplies the required ground."
 description = "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
 strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The maximum argument decides the existence of a higher individual at esse. LocalLogic does not supply this.", "cb1cdea9-eb6c-578c-8008-84e0d4107fd3" = "The direct rule supplies an edge from the root to each other actual concretum. A path can end in a contingent intermediary. The weaker rule b17a8954 also assumes the cause is an actual concretum before the identification of the maximum." }
 

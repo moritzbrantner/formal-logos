@@ -8,8 +8,9 @@ Analyst comparison for #143. Attribution deferred.
 
 ## Conditional answer
 
-It suffices that every distinct cause of an actual concretum's esse
-reaches it by a nonempty finite path of actual concrete grounds.
+For the cause correspondence in the description argument, it suffices
+that every distinct cause of an actual concretum's esse reaches it by
+a nonempty finite path of actual concrete grounds.
 In `3072e9df` the sole change to `bf674f5f` is from one actual concrete
 grounding edge (`cb1cdea9`) to one or more (`ba3f021c`). Both rules start
 at the very cause and end at its actual concrete recipient. Each step
@@ -20,7 +21,7 @@ each edge is a path (`8b0977d2`). Thus `rootIff` preserves exactly the
 roots when we temporarily take paths as edges. The original profile
 keeps its edges unchanged. The source check uses `actualOfPositiveGroundPath`.
 The earlier `ConcreteSupportActualPaths` concerns support at another
-world for a necessary target. Here even a contingent actual recipient
+world for a necessary target. Here even a contingent actual concrete recipient
 qualifies and no edge between worlds is transported.
 
 Apply `ProducerRoot.godExists` in this auxiliary profile. The same
@@ -44,9 +45,13 @@ With excluded middle and the direct rule, the remaining grades,
 actuality and causal premises at a necessary actual root already force
 `fd70e443` before naming (`f24293d0`). The root grounds every other
 actual concretum by `necessaryRootCommonGround` restricted to esse.
-Any necessary recipient which has a ground differs from this root, so
-has a necessary ground. Necessity here concerns that individual's
-existence in accessible worlds. Its grounding role there is left open.
+Any necessary actual concrete recipient with an actual concrete ground
+differs from this root. The root therefore supplies a necessary actual
+concrete ground. Its grounding role in accessible worlds is left open.
+The recipient's presence at the base is a separate hypothesis.
+`ActualConcreteGround` checks the source's presence, and `NecessaryAt`
+checks existence only at accessible worlds. The base need not access
+itself.
 
 In [the fork](population-paths.md), `alternatingPaths` identifies a
 necessary root yet rules out this conclusion. At the base the source
