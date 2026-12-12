@@ -23,7 +23,8 @@ distinct from it and a part of it. Retrieve this use with
 `truth synthesis cb140912-a6dc-4e7a-a21c-be1d5a6e5804` and
 `truth context 3367bf93-3e4c-43c0-b31b-06375e7c4685`.
 
-The [middle unit comparison](notes/uniform-portion.md) at `67de59315`
+The [middle unit comparison](notes/uniform-portion.md)
+([qualified review](reviews/pr-2458.md) at `7872082f5`, Lean unchanged since `67de59315`)
 adds a different support option for `cb140912` via actual overlapping
 portions. If bounds suffice for actual portions and overlap supplies
 common material, the distinct-cause and composition premises exclude a

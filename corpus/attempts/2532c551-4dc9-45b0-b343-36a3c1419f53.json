@@ -57,10 +57,10 @@
     "assessment": "Prefer source exclusion for portions actual by their bounds with common material in each positive overlap under the composition and distinct-cause assumptions. Withhold general component dependence on gapless extent alone. The units account retains the first component and parthood N1 by denying that an equal length across a joint must be a part. The interval model assigns dimensive location to an extended simple occupant by construction. Presence by power would not suffice.",
     "next_test": "Reopen for evidence distinguishing an actual cross-boundary part from a measure before cutting. Without that evidence move to another premise.",
     "note": "docs/notes/uniform-portion.md#investigators-decision",
-    "reviewed_revision": "67de5931539b8c273eb02d6d556a8de1ed539021",
-    "review": "unreviewed",
-    "publication": "unpublished",
-    "evidence": "Formal revision 67de59315. Two joint interpretations and the proof via an overlapping portion. Physical application and the seven shared premises remain open here.",
+    "reviewed_revision": "7872082f5337abb3c5b0bc85ceb1155ce64b1acb",
+    "review": "accepted_qualified",
+    "publication": "published",
+    "evidence": "PR-2458 and docs/reviews/pr-2458.md, qualified re-check of 7872082f5. Lean unchanged since 67de59315. Local Lean, Comparator, NanoDa, binding and unused-premise checks passed. The interval supplier has an assigned location. Physical application and the seven shared premises remain open here.",
     "supersedes": "None. Extends the fusion comparison of 257a232b to a material coordinate and tests the additional uniformity assumption. Its priority and mere fusion assessments retain their scopes."
   }
 }
