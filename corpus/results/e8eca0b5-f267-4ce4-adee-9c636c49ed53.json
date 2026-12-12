@@ -1,0 +1,11 @@
+{
+  "id": "e8eca0b5-f267-4ce4-adee-9c636c49ed53",
+  "label": "Separate equal grades from possession of the same skill",
+  "argument_id": "54c9095b-7457-41fa-a383-2ebb0b46c339",
+  "challenge_module": "TruthCore.Results.Causality.CapacityGrades.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CapacityGrades.Solution",
+  "theorem": "TruthCore.Results.Causality.CapacityGrades.tasks",
+  "comparator_config": "results/e8eca0b5-f267-4ce4-adee-9c636c49ed53/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst control with attribution deferred. See docs/notes/capacity-grades.md."
+}

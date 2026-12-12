@@ -1,0 +1,11 @@
+{
+  "id": "1e2f29d6-bfa8-4002-9377-a92eb1f21bf9",
+  "label": "A difference in act from the scale of realized levels",
+  "argument_id": "2618b636-0391-48e5-bab4-df164cc86a6d",
+  "challenge_module": "TruthCore.Results.Causality.CapacityGrades.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CapacityGrades.Solution",
+  "theorem": "TruthCore.Results.Causality.CapacityGrades.excess",
+  "comparator_config": "results/1e2f29d6-bfa8-4002-9377-a92eb1f21bf9/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst argument with attribution deferred. See docs/notes/capacity-grades.md."
+}

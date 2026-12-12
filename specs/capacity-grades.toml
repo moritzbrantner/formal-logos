@@ -1,0 +1,103 @@
+[batch]
+vocab = "TruthCore.Causality.CapacityGrades"
+results = "TruthCore.Results.Causality.CapacityGrades"
+definitions = ["ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"]
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+
+[[statement]]
+id = "e6c33c8e-7766-476b-a268-2f28dcf87d97"
+label = "When does preexistence on a scale of thresholds require and follow from degree comparisons?"
+lean = "TransferCriterion"
+definitions = ["211a6432-8b8f-53ed-85e3-75173bb15b24", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "8323604a-2e7a-554c-9b32-d82e5201271d", "33ebf451-eb02-48f5-b420-24a34da9b865", "65e38ffa-5a1c-55d0-935c-6538d843b780", "3aba5f19-f48d-50db-bc57-93ba2e99f845"]
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "00e0d443-eb39-56a3-9179-9c8852ca4a2b"]
+paraphrase = "Assume actuality through esse, degree calibrated as the least upper bound of selected realized levels and possession of each selected respect up to that degree by each actual bearer. Preexistence then holds exactly when each cause of an actual bearer's esse has esse, has at least that degree of esse, and has every actuality of its effect outside the selection. The degree test ranges over every totality filter so it covers partial causes too."
+
+[[statement]]
+id = "f2fa6cf9-200e-4f70-aae6-ba8e2e05eb15"
+label = "Coarse and refined tests of a single capacity with the same cause of esse"
+lean = "Control.Checks"
+definitions = ["211a6432-8b8f-53ed-85e3-75173bb15b24", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "8323604a-2e7a-554c-9b32-d82e5201271d", "5766de66-8a37-5b04-aa65-9eec53319f50"]
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "cdb0de59-5015-4fa6-986c-4cd1527dd2b3"]
+paraphrase = "On every grades frame if an effect is higher than its cause in esse, the condition that each strict comparison requires a difference in act conflicts with preexistence. In the model, testing just esse and a unit threshold allows preexistence but loses the higher grade of the recipient as a difference in act. Testing every threshold recovers the difference. Preexistence holds when the source has the higher local degree and fails when the recipient does. The assignment of grades of esse and the choice of acts are illustrative."
+
+[[argument]]
+id = "2618b636-0391-48e5-bab4-df164cc86a6d"
+label = "A difference in act from the scale of realized levels"
+theorem = "excess"
+premises = ["c11369aa-7c3d-5dea-8421-535d5b4b3104", "98755509-18d3-5282-bd66-47202d916266", "6ab848a8-9dc0-4b5e-a8f2-82dce793fd1a"]
+conclusion = "8d73ef90-8260-4c45-b2ed-577630c760a7"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare least upper bounds under inclusion of realized levels"
+meaning = "The higher bearer has esse. If the other lacks esse it already differs. Otherwise sharing every actuality of the higher bearer would put its realized levels inside the other's. Their least upper bounds would then contradict the strict degree comparison. In the calibration the selected real determinations are respects and possession is the same act relation used for the difference in act."
+description = "Analyst argument with attribution deferred. See docs/notes/capacity-grades.md."
+
+[[argument]]
+id = "9ef2d877-d020-4c2c-80ab-8de27c170991"
+label = "Determine the cost of preexistence for threshold acts"
+theorem = "transfer"
+premises = []
+conclusion = "e6c33c8e-7766-476b-a268-2f28dcf87d97"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Transport the bound on levels in one direction and apply the threshold condition in the other"
+meaning = "Preexistence transfers esse and each selected level to the giver. Their least upper bounds compare accordingly. Conversely the degree bound places each realized level within the actual giver's reach, and the threshold premise gives possession. Transfer outside that inventory is required separately."
+description = "Analyst test with attribution deferred. See docs/notes/capacity-grades.md."
+
+[[relation]]
+id = "44dac1b8-2b67-4785-a730-00cbfdca7e67"
+label = "Test preexistence on the same scale used to distinguish acts"
+subject_kind = "argument"
+subject_id = "9ef2d877-d020-4c2c-80ab-8de27c170991"
+predicate = "tests"
+object_kind = "statement"
+object_id = "64498e7e-7f10-54a0-9ec0-c65e6076de1f"
+note = "Determine exactly what preexistence requires where all selected respects are thresholds."
+
+[[argument]]
+id = "9bab8116-e439-4311-8d4d-95348480c619"
+label = "Compare grades of local intensity with the same cause of esse"
+theorem = "checks"
+premises = []
+conclusion = "f2fa6cf9-200e-4f70-aae6-ba8e2e05eb15"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Vary concentration and the set of thresholds"
+meaning = "Compare the unit threshold with the full set of thresholds. A recipient can have the higher local degree in this model. Any act that separates it from the cause then violates preexistence. Reverse the distribution to witness both rules together."
+description = "Analyst control with attribution deferred. See docs/notes/capacity-grades.md."
+
+[[relation]]
+id = "ea507e6b-c81d-4a29-994b-f98f6801f2ee"
+label = "Test distinguishing acts on a scale of peak intensity"
+subject_kind = "argument"
+subject_id = "9bab8116-e439-4311-8d4d-95348480c619"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8d73ef90-8260-4c45-b2ed-577630c760a7"
+note = "A comparison between two bearers of the basic capacity needs finer distinctions."
+
+[[statement]]
+id = "e44551b3-dac9-46bf-9fb9-bcd2df08da1f"
+label = "Degree adequacy without transfer between equally rated skills"
+lean = "Control.TaskTest"
+definitions = ["211a6432-8b8f-53ed-85e3-75173bb15b24", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "8323604a-2e7a-554c-9b32-d82e5201271d", "33ebf451-eb02-48f5-b420-24a34da9b865"]
+disambiguations = ["dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "00e0d443-eb39-56a3-9179-9c8852ca4a2b"]
+paraphrase = "An analyst model gives each bearer a different skill at the same level. Actuality through esse, the least upper bound calibration, actuality of the cause, degree adequacy for all causes at esse of actual bearers and transfer outside the chosen inventory all hold. The threshold condition and preexistence both fail."
+
+[[argument]]
+id = "54c9095b-7457-41fa-a383-2ebb0b46c339"
+label = "Separate equal grades from possession of the same skill"
+theorem = "tasks"
+premises = []
+conclusion = "e44551b3-dac9-46bf-9fb9-bcd2df08da1f"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Hold the level fixed and vary the task"
+meaning = "The two bearers both realize the one selected level. Each lacks the other's skill. The recipient's skill therefore fails to transfer, although the cause has the same grade."
+description = "Analyst control with attribution deferred. See docs/notes/capacity-grades.md."
+
+[[relation]]
+id = "38af0e0a-e93f-4acd-a167-21fecb5e5ad2"
+label = "Test preexistence by keeping degree adequacy and varying tasks"
+subject_kind = "argument"
+subject_id = "54c9095b-7457-41fa-a383-2ebb0b46c339"
+predicate = "tests"
+object_kind = "statement"
+object_id = "64498e7e-7f10-54a0-9ec0-c65e6076de1f"
+note = "Check whether a bound on represented degree alone can replace possession of each selected skill."

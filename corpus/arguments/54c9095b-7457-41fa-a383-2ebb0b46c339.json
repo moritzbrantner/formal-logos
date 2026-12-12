@@ -1,0 +1,22 @@
+{
+  "id": "54c9095b-7457-41fa-a383-2ebb0b46c339",
+  "label": "Separate equal grades from possession of the same skill",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "e44551b3-dac9-46bf-9fb9-bcd2df08da1f",
+  "inference_ids": [
+    "5f59dfdf-3fd0-4aa2-bb4b-8b524f92ce21"
+  ],
+  "meaning": "The two bearers both realize the one selected level. Each lacks the other's skill. The recipient's skill therefore fails to transfer, although the cause has the same grade.",
+  "definition_ids": [
+    "33ebf451-eb02-48f5-b420-24a34da9b865",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "8323604a-2e7a-554c-9b32-d82e5201271d",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ]
+}

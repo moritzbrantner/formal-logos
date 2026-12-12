@@ -1,0 +1,10 @@
+{
+  "id": "5f59dfdf-3fd0-4aa2-bb4b-8b524f92ce21",
+  "label": "Separate equal grades from possession of the same skill (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "e44551b3-dac9-46bf-9fb9-bcd2df08da1f",
+  "rule": "Hold the level fixed and vary the task",
+  "meaning": "The two bearers both realize the one selected level. Each lacks the other's skill. The recipient's skill therefore fails to transfer, although the cause has the same grade.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
