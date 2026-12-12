@@ -18,7 +18,7 @@ open TruthCore.Logic.EpistemicAuthority
 open TruthCore.Logic.ThresholdBelief
 open TruthCore.Logic.InvestigatorAssent
 
-private theorem wins {q k : ℝ} (upper : k ≤ 1/2) (small : 1 - q < k) : Wins q k := by
+theorem wins {q k : ℝ} (upper : k ≤ 1/2) (small : 1 - q < k) : Wins q k := by
   norm_num [Wins, error]
   constructor <;> linarith
 
@@ -42,7 +42,7 @@ private theorem joint {Ω I : Type} [Fintype Ω] [MeasurableSpace Ω]
   rw [probReal_univ] at cap
   linarith only [bound, residual, mass, split, cap]
 
-private theorem reason {Ω : Type} [Fintype Ω] [MeasurableSpace Ω] [MeasurableSingletonClass Ω]
+theorem reason {Ω : Type} [Fintype Ω] [MeasurableSpace Ω] [MeasurableSingletonClass Ω]
     {μ : Measure Ω} [IsProbabilityMeasure μ] {k : ℝ}
     {f : Frame} {a : f.Agent} {r : f.Consideration} {aims : f.Preference → Prop}
     {code : Set Ω → f.Content} {actual : Ω}
