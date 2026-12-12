@@ -2,7 +2,7 @@
   "id": "1307aa6b-0c00-4921-87a1-11eba7572ca6",
   "label": "An investigator tests for a witness among the candidates examined",
   "term": "positive evidence from an examined sample",
-  "definition": "Finding a witness among the candidates examined favors the affirmative content against denial. Only that comparison supplies support for belief in this interpretation. Missing a witness gives no support for denial.",
+  "definition": "Finding a witness among the candidates examined supports the affirmative content against denial. Only that comparison supplies support for belief in this interpretation. Missing a witness gives no support for denial.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.RootAccess.TestAccess.sample",
   "definition_ids": [
