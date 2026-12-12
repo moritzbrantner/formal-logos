@@ -939,7 +939,8 @@ the activity proposal.
 The exact same query on the reviewed PR head `7aff29744` and the
 local integration `745f47a94` still illustrated the potency route
 first. But **the first recommended test changed**. Both now ask for
-evidence of an actual cross-boundary part and direct the investigator
+evidence distinguishing an actual cross-boundary part from a measure
+before cutting and direct the investigator
 to move on if no such evidence is available. The older scoped
 assessment remains visible. This checks what a worker sees. Whether
 a worker follows it is a separate question.

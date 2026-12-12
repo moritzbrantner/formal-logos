@@ -29,6 +29,15 @@ distinct from it and a part of it. Retrieve this use with
 `truth synthesis cb140912-a6dc-4e7a-a21c-be1d5a6e5804` and
 `truth context 3367bf93-3e4c-43c0-b31b-06375e7c4685`.
 
+The new local [decision exercise](notes/reuse-audit-2026-12-10.md#15-did-the-assignment-change-the-decision)
+at `17e3e2148` passed Lean and the [qualified challenge](notes/foundation-comparison-review.md#uniform-portions-and-the-accuracy-rule)
+through `2a0686885`. It applies the existing accuracy rule to two
+interpretations. Across both, the rule permits all three answers on
+component dependence, sufficiency of naming and spacetime parthood.
+With coverage and the shared background, it requires assent on the
+first two and rejection of universal spacetime parthood. The added
+exercise depends on local work and is outside the registered results.
+
 The [middle unit comparison](notes/uniform-portion.md)
 ([qualified review](reviews/pr-2458.md) at `7872082f5`, Lean unchanged since `67de59315`)
 adds a different support option for `cb140912` via actual overlapping

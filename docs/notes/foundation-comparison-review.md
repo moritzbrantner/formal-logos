@@ -5212,3 +5212,101 @@ files. Checked the ordered statement IDs of 3367bf93 against the
 existence-only route. The modal exercise keeps the additional inputs
 of the other two routes separate. The distinction between the two
 potency readings stands.
+
+## Uniform portions and the accuracy rule
+
+Independent challenges by fresh Claude Opus 5.5 high reviewers,
+2026-12-12. Local exercises in
+[Applications](../../TruthCore/Results/Causality/UniformPortion/Applications.lean)
+and [audit §15](reuse-audit-2026-12-10.md#15-did-the-assignment-change-the-decision).
+The [separate PR review](../reviews/pr-2458.md) covers the registered
+results and the assessment of the rival.
+
+### Challenge of 96e94c2b7
+
+ACCEPT WITH QUALIFICATIONS
+
+Scope: §15 "Did the assignment change the decision?" and `Decisions` in `TruthCore/Results/Causality/UniformPortion/Applications.lean`, at 96e94c2b73d3ef618919df97a1a3e4ca02e44163. Local Lean for Applications is taken as reported. The status is formal only relative to the imported Solution. The UniformPortion statements shown to me end in `sorry`, so `#print axioms Decisions.investigation` must exclude sorryAx before §15 claims checked status.
+
+Positive case. The table matches `investigation` exactly. "Open" matches `Permitted` for all answers. The accuracy description matches `accuracy`. The `coveredInquiry` prose ("any nonempty indexed family", `Study.background` and `Coverage`) matches the signature. §15 correctly refuses to generalize from one middle component and gives no verdict on God's existence. `consequences` returns to the parent route through `godExists` (5cfae543) at the same G and part relation, and through `againstPart` at the parthood predicate only. The verdicts follow on the named standard. Under `InquiryTest` they reduce to truth across the live set, so all their weight rests on choosing the live studies, which §15 acknowledges. The strongest rival, the units account, remains disputed and is not dismissed.
+
+Findings, ranked, each with the smallest repair:
+
+1. The table and "Its presence selects the first study only in this pair" invite a single-variable reading. The studies also differ in source (nonmaterial `outside` versus `atom false`), carrier, part relation, `Located` and coverage. No background-satisfying study combines a middle component with the left half as source. Repair: after the table, add "Joint interpretations; the columns do not isolate the middle component."
+
+2. In "One change mattered", composition of the left half also needs `PartMakesComposite` (8f3ea3a5). The cost to ca07cae9 also needs the left half to be an uncaused actual root. Repair: name both premises.
+
+3. "Both studies give every existent a location" depends on the supplier's location being stipulated in `world`. §15 drops the uniform-portion.md caveat. Repair: add "the supplier's location is assigned, not explained". The proposed judgment's "occupation reading survives" must not be read beyond this.
+
+4. In the opening, the activity proposal appears beside a certified result without a status label. Repair: label it "unformalized, rejected proposal".
+
+5. The phrase "Same list of background premises" overstates what the studies share. `take` and `mixed` hold vacuously in intervals, and `mixed` holds vacuously in units. Repair: add "some vacuously".
+
+6. "Failure of sufficiency leaves particular nonempty interpretations possible" has no cited support. Repair: delete it or cite a witness.
+
+7. The locator `17e3e2148` differs from the reviewed revision. Repair: cite 96e94c2b, or state that the file is unchanged since `17e3e2148`.
+
+Claim type: these are conditional analyst results under a specified decision rule, with attribution deferred. Reuse: the seven 76b4eaf9 premises are carried unchanged in `background`, with no double counting. No demonstrated error invalidates the table.
+
+### Recheck of 745f47a94
+
+ACCEPT WITH QUALIFICATIONS
+
+Rechecked revision 745f47a94b0c4b306a2c25c164680d038febf485. The scope is §15 and Decisions. Lean status is taken as reported.
+
+Axiom check: passed. samples, Study.consequences, investigation and coveredInquiry depend only on propext, Classical.choice and Quot.sound. No sorryAx appears, so §15 may claim checked status relative to the imported Solution.
+
+Findings:
+
+1. Resolved. The joint-interpretation caveat now follows the table.
+
+2. Resolved. 8f3ea3a5 and the uncaused-actual-root condition are named. Common material at an overlap of (0,1) and (1/2,3/2) yields z with z ≠ a, as the spans differ, so PartMakesComposite applies.
+
+3. Partly resolved, with a new overclaim. "assigns the supplier dimensive occupation of the whole region" goes beyond `world`. That definition stipulates only locatedAt at u.val. The Lean docstring keeps occupation and constituency as separate inputs, and nothing models dimensive quantity for the nonmaterial supplier. Repair: "The interval model assigns the supplier a location at the whole region by stipulation, without explaining it."
+
+4. Resolved. The proposal is labelled rejected before formalization.
+
+5. Resolved and accurate. pot is False in both studies, so `mixed` is vacuous in both. received is False only in the intervals, so `take` is vacuous there. In the units study it is nonvacuous: received = (· ≠ atom false).
+
+6. Resolved. The sentence is deleted.
+
+7. Unverified. "(unchanged since 17e3e2148)" can't be confirmed from the material supplied. Repair: confirm that git diff 17e3e2148 745f47a9 is empty for Applications.lean, or cite 745f47a9.
+
+New §15 claims:
+
+- "Neither study has real passive potency" matches pot = False. "real" is a gloss with no formal counterpart; "has passive potency" is safer.
+- The list of varied parameters omits the grades frame and received. That omission is harmless given "together".
+
+No change affects the table, the "Open" verdicts or the coveredInquiry claim.
+
+### Final delta at 2a0686885
+
+ACCEPT WITH QUALIFICATIONS
+
+Rechecked commit 2a06868857048dcbda5029d66f8addb2f17de173 against 745f47a94.
+
+F3: Resolved. `world` gives `outside` locatedAt u.val by definition, so "a location at the whole region by stipulation" is exact. "Lean does not explain that location" is accurate.
+
+F7: Resolved. The Applications blob is deb080d5 at 17e3e2148, 745f47a94 and HEAD, so "unchanged since 17e3e2148" holds.
+
+Changed §15 claims:
+
+- "Both assign empty potency predicates" matches pot = False. "The interval study also assigns an empty participation predicate" matches received = False there and (· ≠ atom false) in units. Accurate.
+- The varied-parameter list now includes source, grades frame and participation. Accurate.
+- "Still illustrated the potency route first" matches replay-final and replay-local.
+- "The first recommended test changed" is accurate. Draft 14966ee57 asked about change through other parts. Both later outputs say "Reopen for evidence distinguishing an actual cross-boundary part from a measure before cutting."
+- Qualification: "ask for evidence of an actual cross-boundary part" drops the discriminating clause. Repair: "ask for evidence distinguishing an actual cross-boundary part from a measure before cutting".
+- "The older scoped assessment remains visible" holds for 3367bf93, which has lost its Next test. Accurate.
+
+Outside scope, not blocking: the uniform-portion assessment still says "dimensive location … by construction".
+
+### Disposition
+
+Accepted with qualifications. The final recommendation now spells
+out the comparison with a measure before cutting. The assigned
+location is formal input. Its dimensive reading in the PR is an
+interpretation, with no theory of quantity for the supplier. The
+worked examples do not identify the actual world or explain the
+source's location. Local build, binding and strict premise checks
+passed. The axiom output for the four applications lists only
+`propext`, `Classical.choice` and `Quot.sound`.
