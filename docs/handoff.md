@@ -137,8 +137,38 @@ separates producing the thinker from understanding a reason.
 Identifying the source with the subject of understanding still needs
 support. See the [independent reviews](notes/foundation-comparison-review.md).
 The map and these newer comparisons are local on
-`research/foundation-comparison`. The two merged checkpoints above
-are available on `main`.
+`research/foundation-comparison`.
+
+### What changes when the argument starts with an actual root?
+
+The [weaker argument](notes/actual-assent.md) reaches `8626f8a5`
+with `dc397705` in place of `d516423a` and the same ten further
+inputs. Requiring every bearer of the name to persist makes the
+two bundles agree wherever that requirement holds. On a fixed
+probability assignment to the same interpretations a change of proof
+leaves the conclusion's risk unchanged. I would retain the stronger
+test for a source that is meant to exist necessarily.
+
+[The comparison of explanations](notes/root-alternation.md)
+gives two further ways to reach `d516423a`. One rules out a cycle of
+grounds and reasons between roots (`ef53fb5e`) under the other
+[conditions on paths](notes/investigator-assent.md#can-a-necessary-root-survive-the-loss-of-the-support-path).
+The other excludes a [direct necessitating reason](notes/investigator-assent.md#can-the-recipient-explain-the-source)
+from the existence of a recipient to its cause under the pair
+restriction `33891bcc`. Separate descent of reasons and grounds
+still allows an infinite alternation.
+
+**Graph standing from `8d9f2a503` through `ce178fd2e`.** The placement
+check reports substantive conditional derivations for `0ee750ef`,
+`1d5904e5`, `3be1ef64`, `9d9c4917`, `9f41becb`, `b3e2a09e` and
+`d4bbdb09`. The new inference to `1ec205ed` needs the description
+`f70d202f` and recognition rule `5d922417`. Its change from
+transcription to proof in the graph leaves those requirements in
+place. The comparison `e3e5f9da` has a [connection plan](../corpus/statements/384a3048-53ad-46cd-be32-72c03389df44.json)
+because a reason to assent can be present even when the source
+lacks intellect. The remaining comparisons are diagnostics. The
+Lean build, premise binding, Comparator, NanoDa, application axiom
+inspection and clean preflight passed for this work.
 
 ## Earlier conclusion on rational assent
 
