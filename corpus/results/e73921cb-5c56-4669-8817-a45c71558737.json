@@ -1,0 +1,11 @@
+{
+  "id": "e73921cb-5c56-4669-8817-a45c71558737",
+  "label": "Compact sets of direct grounds from finite coverage by exercised records",
+  "argument_id": "918f3a57-cd0b-4da3-bbf8-0f4be98fe458",
+  "challenge_module": "TruthCore.Results.Causality.SupplierRecords.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SupplierRecords.Solution",
+  "theorem": "TruthCore.Results.Causality.SupplierRecords.compact",
+  "comparator_config": "results/e73921cb-5c56-4669-8817-a45c71558737/comparator.json",
+  "status": "solution-present",
+  "description": "A finite selection of records may include infinitely many individuals. See docs/notes/supplier-records.md."
+}

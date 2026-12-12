@@ -1,0 +1,15 @@
+{
+  "id": "2ee7870e-e079-4921-ab1b-6b31fa78ea6d",
+  "label": "Compact sets of direct grounds from finite coverage by exercised records (inference)",
+  "input_statement_ids": [
+    "37553aef-0c29-47f0-869a-465fa90b9f71",
+    "3a0df423-9658-4093-af9c-37bfb526bf81",
+    "16322f8f-1953-4543-83ed-1274f10ca2e9",
+    "563b7445-5633-4354-af64-d9316a306e64"
+  ],
+  "output_statement_id": "c137c07b-0da4-4dda-af9d-97f50ce1ddca",
+  "rule": "Intersect a compact population with a finite union of closed sets",
+  "meaning": "For a necessary actual concrete individual, agreement with the records makes its actual concrete grounds exactly the actual concrete contributors. Take the closed sets for a finite selection covering those contributors. The intersection of their union with the actual concrete population is compact.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

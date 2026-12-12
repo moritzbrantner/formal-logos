@@ -1,0 +1,68 @@
+[batch]
+vocab = "TruthCore.Causality.SupplierRecords"
+results = "TruthCore.Results.Causality.SupplierRecords"
+
+[[statement]]
+id = "3a0df423-9658-4093-af9c-37bfb526bf81"
+label = "Direct grounds correspond to exercised contributions to existence"
+lean = "Matches"
+definitions = ["46f32278-ea4f-4c2b-b9b9-deaf599b7031", "2ab8af42-2413-4806-b949-e9717a8ba303", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1b8baf77-84fa-5513-a138-7fa14840dd87", "ba85645e-b933-5a7f-a648-b527dea115fa", "a1b2e330-388f-4120-bc5c-969642317792", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "a375e21b-420a-5ee5-9e64-c816eacd74d4", "6bfbf069-4e30-59c5-a265-fa87d4463b33"]
+paraphrase = "Analyst premise. For every necessary actual concrete individual and each actual concrete candidate, the candidate is an actual concrete ground of that individual if and only if it bears a contributor event in one exercised record whose effect is an event marked as the existence of that individual. Both events occur and the record is admitted."
+
+[[statement]]
+id = "16322f8f-1953-4543-83ed-1274f10ca2e9"
+label = "Closed contributor sets per record for NECESSARY_2 actual concrete recipients"
+lean = "ClosedRows"
+definitions = ["63f58915-9b9b-4807-a2ec-8163a9eb6f94", "2ab8af42-2413-4806-b949-e9717a8ba303", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1b8baf77-84fa-5513-a138-7fa14840dd87", "ba85645e-b933-5a7f-a648-b527dea115fa", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "a375e21b-420a-5ee5-9e64-c816eacd74d4", "6bfbf069-4e30-59c5-a265-fa87d4463b33"]
+paraphrase = "Analyst premise. For every necessary actual concrete individual, the set of contributors in each exercised record for its existence is closed relative to the actual concrete population."
+
+[[statement]]
+id = "563b7445-5633-4354-af64-d9316a306e64"
+label = "Finite coverage by records for NECESSARY_2 actual concrete recipients"
+lean = "FiniteCover"
+definitions = ["2f2c1da6-c696-43b1-804a-92d03b94875f", "2ab8af42-2413-4806-b949-e9717a8ba303", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1b8baf77-84fa-5513-a138-7fa14840dd87", "ba85645e-b933-5a7f-a648-b527dea115fa", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "a375e21b-420a-5ee5-9e64-c816eacd74d4", "6bfbf069-4e30-59c5-a265-fa87d4463b33"]
+paraphrase = "Analyst premise. For each necessary actual concrete individual, a finite selection of records covers all actual concrete contributors in the exercised records for its existence. The selection can vary with the individual."
+
+[[statement]]
+id = "64a21961-086a-4462-a1f8-d2828a8dbe18"
+label = "Exercise of one record changes the test for compact sets of direct grounds"
+lean = "Test.Comparison"
+definitions = ["2ab8af42-2413-4806-b949-e9717a8ba303", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "46f32278-ea4f-4c2b-b9b9-deaf599b7031", "63f58915-9b9b-4807-a2ec-8163a9eb6f94", "2f2c1da6-c696-43b1-804a-92d03b94875f", "5212d60c-944e-42ca-b7f2-23fd4085a692", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1b8baf77-84fa-5513-a138-7fa14840dd87", "ba85645e-b933-5a7f-a648-b527dea115fa", "a1b2e330-388f-4120-bc5c-969642317792", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "b1d43ba2-1cb5-42f3-bd9a-8bbabb2301ed", "abdf7cf4-9c2b-4c65-a12b-c5d4465f65f7", "ab37eef3-2d52-4be1-b0dc-aa3540563903", "9d3fabb3-4909-4f8a-b0fe-34a157848290", "db4dd05a-9190-485f-8691-43811e6eeddc"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "a375e21b-420a-5ee5-9e64-c816eacd74d4", "6bfbf069-4e30-59c5-a265-fa87d4463b33"]
+paraphrase = "Analyst formulation. In both models zero is necessary and every index above zero grounds zero here. The actual concrete population is compact, each accessible population is closed and retention holds. The coherent exercise records match direct grounds, with each contributor set both open and closed relative to the actual population. Closed contributor sets fail in the family of open sets generated by absence alone. With the extra record exercised, finite coverage by records, compact supplier sets and necessary supply hold. Without that exercise all three fail. The table counting the extra record as exercised fails to match the latter grounding profile."
+
+[[argument]]
+id = "918f3a57-cd0b-4da3-bbf8-0f4be98fe458"
+label = "Compact sets of direct grounds from finite coverage by exercised records"
+theorem = "compact"
+comparator_theorems = ["finite", "obstruction"]
+premises = ["37553aef-0c29-47f0-869a-465fa90b9f71", "3a0df423-9658-4093-af9c-37bfb526bf81", "16322f8f-1953-4543-83ed-1274f10ca2e9", "563b7445-5633-4354-af64-d9316a306e64"]
+conclusion = "c137c07b-0da4-4dda-af9d-97f50ce1ddca"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Intersect a compact population with a finite union of closed sets"
+meaning = "For a necessary actual concrete individual, agreement with the records makes its actual concrete grounds exactly the actual concrete contributors. Take the closed sets for a finite selection covering those contributors. The intersection of their union with the actual concrete population is compact."
+description = "A finite selection of records may include infinitely many individuals. See docs/notes/supplier-records.md."
+
+[[argument]]
+id = "22666d30-6e08-4a16-919f-f1719a36f513"
+label = "Hold population and recipient fixed while varying exercise and direct grounds"
+theorem = "comparison"
+premises = []
+conclusion = "64a21961-086a-4462-a1f8-d2828a8dbe18"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare two assignments of direct grounds on the same candidates"
+meaning = "Singleton records cover the indices above zero separately. The extra record includes the limit and all indices above one. With exercise of this record the limit supplies zero. Without it each supplier of zero is absent somewhere."
+description = "A comparison on one stipulated space of candidates with the same admitted records. See docs/notes/supplier-records.md."
+
+[[relation]]
+id = "15e227d1-b1f6-4f30-b3fc-55318e23b1dc"
+label = "Exercise and finite coverage test compact sets of direct grounds"
+subject_kind = "argument"
+subject_id = "22666d30-6e08-4a16-919f-f1719a36f513"
+predicate = "tests"
+object_kind = "statement"
+object_id = "c137c07b-0da4-4dda-af9d-97f50ce1ddca"
+note = "The recipient stays fixed when the extra point stops supplying it."
