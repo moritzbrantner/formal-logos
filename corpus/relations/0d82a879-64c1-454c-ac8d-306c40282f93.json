@@ -6,5 +6,5 @@
   "predicate": "tests",
   "object_kind": "statement",
   "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
-  "note": "Every reading matching at all lengths supplies an earlier fact at each individual. No source remains for `DeterminationAt`. The additional reports exclude each possible witness to necessity. The conditional share matching at all lengths approaches one, giving a lower bound for the joint answer."
+  "note": "Every reading matching at all lengths supplies an earlier fact at each individual. No source remains for `DeterminationAt`. The additional reports exclude each possible witness to necessity. The conditional share matching at all lengths approaches one. It gives a lower bound for each measurable consequence of the joint answer and for the joint answer itself if measurable."
 }

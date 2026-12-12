@@ -6,7 +6,7 @@
   "inference_ids": [
     "1c90cd54-3b4c-4c74-b433-d8aab01a68d8"
   ],
-  "meaning": "Every reading matching at all lengths supplies an earlier fact at each individual. No source remains for `DeterminationAt`. The additional reports exclude each possible witness to necessity. The conditional share matching at all lengths approaches one, giving a lower bound for the joint answer. See docs/notes/ancestry-search.md.",
+  "meaning": "Every reading matching at all lengths supplies an earlier fact at each individual. No source remains for `DeterminationAt`. The additional reports exclude each possible witness to necessity. The conditional share matching at all lengths approaches one. It gives a lower bound for each measurable consequence of the joint answer and for the joint answer itself if measurable. See docs/notes/ancestry-search.md.",
   "definition_ids": [
     "0223a25a-e2b4-4c4e-82da-50463d0c6570",
     "0671e02a-85d8-4a82-b733-898e4addd3c7",

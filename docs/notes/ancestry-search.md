@@ -10,9 +10,10 @@ Analyst comparison for #143, 2026-12-12, from `3c56c6663`. Attribution deferred.
 alone.** The most informative positive finding here would be a verified
 end of the chain. That would license a conclusion about transmission from
 a source. It would leave the source's necessity a separate question. There
-is also a serious case in the opposite direction. Continued disclosures
-can favor explanations for all contingent existences while counting
-against the very descent premise used to reach a necessary individual.
+is also a serious case in the opposite direction. Given suitable
+probabilities on measurable claims, continued disclosures can favor
+explanations for all contingent existences while counting against the
+descent premise used to reach a necessary individual.
 
 ## Same checks, different answers
 
@@ -132,10 +133,17 @@ linking those relations would require a further premise.
 
 Use loss 0 for truth, 1 for error and k for suspension with 0 < k ≤ 1/2.
 This gives positive value to answering correctly while keeping suspension
-at least as good as an even gamble. Beyond some finite depth assent to
-the **joint** answer and each measurable consequence beats both rivals
-in conditional expected loss. This avoids stacking separate high
-probabilities. The [investigator argument](investigator-assent.md)
+at least as good as an even gamble. Let B be the set of alternatives
+where the joint answer holds, using A and denial of D, with denials of
+N and R added in the version with contingency checks. Beyond some finite
+depth assent to **every measurable event containing B** beats both rivals
+in conditional expected loss. This covers B itself if B is measurable.
+Measurability of the reports ensures measurability of E∞. It leaves open
+whether B is measurable because other readings can give the same answer
+without matching every report. The common lower bound comes from E∞,
+so no combination of separate high probabilities is needed.
+
+For such a measurable consequence, the [investigator argument](investigator-assent.md)
 `InvestigatorAssent.reason` supplies force for believing that content
 and none for the opposite from that same consideration, given its
 accuracy standard, ordinary role and goal-relative force. The finite
@@ -154,15 +162,19 @@ R each win. There is no common finite cutoff across these examples.
 Instead draw d from a geometric distribution with parameter strictly
 between zero and one and use a persistent beginning at d + 2. Every
 finite report still has positive probability. Every reading satisfies
-D and R and the conditional probability of the joint continuing answer
-is always zero. Thus dropping the positive limiting mass assumption
-can destroy the guarantee. The example gives no necessity theorem
+D and R. The joint continuing answer holds nowhere. Its event is empty,
+measurable and has conditional probability zero after each finite report.
+Thus dropping the positive limiting mass assumption can destroy the
+guarantee. The example gives no necessity theorem
 for other ways of supporting the joint answer. Neither distribution
 is offered as an estimate.
 
 ## What if reports can be wrong?
 
 `reports` (`b3a3576e`) tests either claim C on the same readings.
+The [individual test](../../corpus/definitions/e59028cf-6265-4a13-805f-ff49683ff319.json)
+`item` allows additional immediate reasons wherever it asks for one.
+Only the end calls for a complete negative finding.
 
 1. Every individual has some earlier immediate reason. Even cycles can
    satisfy this test. It gives A and denial of D in this population.
@@ -170,7 +182,9 @@ is offered as an estimate.
    and x has none. For x at least 2 this gives D. If x is absent at b
    it also gives denial of A.
 
-For any report E with positive probability let J = μ(E ∩ C) and
+Assume measurable reports and measurable individual tests. Now C is
+measurable as a countable intersection. For any report E with positive
+probability let J = μ(E ∩ C) and
 F = μ(E ∩ ¬C). These include the prior weights. **Assent to C beats
 denial and suspension exactly when (1 − k)F < kJ.** For positive
 priors on both sides and positive true-report likelihood, the ratio
@@ -187,7 +201,10 @@ wrong about that item can be made arbitrarily small. Then each failure
 in the intersection has probability zero. The population is countable,
 so the union still has probability zero. The eventual loss comparison
 and conditional reason for belief apply to C and its measurable
-consequences. No independence of inspections is assumed.
+consequences. No independence of inspections is assumed. A positive
+mass of cases with an input at x hidden through every report of an end
+there blocks this sufficient limit argument. Even then a particular
+report can meet the loss bound if F is small enough relative to J.
 
 **Application remains open.** A closed register with independently
 verified coverage could justify an empty list within its scope. Test a

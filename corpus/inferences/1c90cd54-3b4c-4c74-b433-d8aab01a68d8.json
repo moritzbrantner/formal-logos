@@ -4,7 +4,7 @@
   "input_statement_ids": [],
   "output_statement_id": "3d7b0439-45fe-41f9-a6d9-96f503d42957",
   "rule": "Use continuity of probability for decreasing events.",
-  "meaning": "Every reading matching at all lengths supplies an earlier fact at each individual. No source remains for `DeterminationAt`. The additional reports exclude each possible witness to necessity. The conditional share matching at all lengths approaches one, giving a lower bound for the joint answer. See docs/notes/ancestry-search.md.",
+  "meaning": "Every reading matching at all lengths supplies an earlier fact at each individual. No source remains for `DeterminationAt`. The additional reports exclude each possible witness to necessity. The conditional share matching at all lengths approaches one. It gives a lower bound for each measurable consequence of the joint answer and for the joint answer itself if measurable. See docs/notes/ancestry-search.md.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

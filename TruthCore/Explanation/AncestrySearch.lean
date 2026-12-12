@@ -10,9 +10,11 @@ public import TruthCore.Logic.InvestigatorAssent
 /-!
 # Looking for the end of one chain of existence facts
 
-Analyst comparison for #143. Attribution deferred. The reports below give
-complete incoming lists, including negative answers about omitted links.
-The modal check is an additional report. See docs/notes/ancestry-search.md.
+Analyst comparison for #143. Attribution deferred. `compatible` and
+`TerminalMatches` use complete incoming lists, including negative answers
+about omitted links. The modal check is an additional report. `ReportTest`
+distinguishes receiving a report from satisfying `item`, which allows
+additional reasons wherever it asks for one. See docs/notes/ancestry-search.md.
 -/
 
 @[expose] public section
@@ -146,8 +148,9 @@ def Force {Ω : Type} (P : Set Ω) (q k : ℝ) : Prop :=
     ForBelief f a r code A ∧ (f.Holds (code A) ↔ actual ∈ P)
 
 /-- Any fixed probability with positive mass on matching indefinitely.
-A single cutoff works for the joint answer and all its measurable
-consequences. No such mass or observation method is asserted here. -/
+A single cutoff works for every measurable consequence of the joint
+answer, including the answer itself if measurable. No such mass or
+observation method is asserted here. -/
 def LearningTest : Prop :=
   (Unsettled (⋂ n : ℕ, compatible false (Iio n)) necessary ∧
    Unsettled (⋂ n : ℕ, compatible false (Iio n)) root) ∧

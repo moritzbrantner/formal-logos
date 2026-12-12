@@ -6,13 +6,11 @@
   "inference_ids": [
     "85fac924-c1db-4534-82e8-1763959ccdf0"
   ],
-  "meaning": "The correct and incorrect parts give the exact comparison of losses. For each individual the part with a failed test in the intersection of reports has probability zero. The same holds for their countable union. Apply the limit of the probabilities of these reports and the rule for assent. See docs/notes/ancestry-search.md.",
+  "meaning": "The conditions in `item` concern the existence of a reason or the absence of all reasons at the end. The correct and incorrect parts of the report give the exact comparison of losses. For each individual the part with a failed test in the intersection of reports has probability zero. The same holds for their countable union. Apply the limit of the probabilities of these reports and the rule for assent. See docs/notes/ancestry-search.md.",
   "definition_ids": [
     "0223a25a-e2b4-4c4e-82da-50463d0c6570",
     "0671e02a-85d8-4a82-b733-898e4addd3c7",
     "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
-    "5b19527d-9418-441e-820c-3c659ba7cb12",
-    "7aefc429-5425-44d6-8757-ec8bf55f17fb",
     "52352824-6be9-53c6-83d4-82fed9a08cbb",
     "c89d6b19-0d84-5124-8289-99f130113c74",
     "d13c0241-320a-5d56-8927-341e46063e05",
@@ -28,9 +26,9 @@
     "a1b2e330-388f-4120-bc5c-969642317792",
     "a949c202-f7ab-42b9-8dd8-31eddf4cea10",
     "d7b307ff-4935-44b8-b70c-fda8a1eba458",
+    "e59028cf-6265-4a13-805f-ff49683ff319",
     "e85e9d25-0d45-4a95-a580-d3c2f7ad1f88",
-    "f1457903-8e70-48ec-8263-c5d36a0e740d",
-    "f7d841cf-9014-4651-803a-86144669a33c"
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
   "disambiguation_ids": [
     "623ddbf6-9683-5361-bae4-e348a00ec680",
