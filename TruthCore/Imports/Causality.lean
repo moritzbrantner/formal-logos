@@ -201,6 +201,8 @@ public import TruthCore.Causality.IntentionalUnity
 public import TruthCore.Causality.InteractiveErrorLocus
 public import TruthCore.Causality.InterventionTransitivity
 public import TruthCore.Causality.JointGroups
+public import TruthCore.Causality.LearningOrigin
+public import TruthCore.Causality.LearningPractice
 public import TruthCore.Causality.LifeBoundaryPotency
 public import TruthCore.Causality.LocalActualFusion
 public import TruthCore.Causality.LocalFramePossibleExternalCause
