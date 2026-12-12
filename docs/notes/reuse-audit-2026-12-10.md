@@ -1008,6 +1008,7 @@ for actual parts holds at every relevant scale or a different reason
 why each remaining component depends on another. Otherwise change
 premises. In the quarters study the maximum supplier enters
 composition and fails the remoteness clause of the full description.
-The empty name predicate can satisfy the naming rule. No conclusion
+Thus the naming implication holds vacuously even for the empty
+predicate. It has no bearer, so sufficiency fails. No conclusion
 about the physical structure of matter or God's existence across
 the pair follows.
