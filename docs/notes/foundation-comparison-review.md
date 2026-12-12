@@ -3568,3 +3568,193 @@ The grounding table restricts the concurrent esse edges of 66aab41c to present e
 The proof takes the grade, causation, actuality, transfer and component clauses independent of the modal profile from 1e197d14. It checks priority, grounding and existence at the base in the new profile. Generic causes are empty. Act and cause by respect have no world index. No inference to presence of all four at the other world follows.
 
 On this table `ProducerTransfer.namingScope` requires exactly inclusion of source in GOD_4. The predicate `god` from the control behind c9a9a1fe assigns it to source alone. That assignment already gives an instance of the existential 8626f8a5. The proof also derives it through `named` and bf674f5f. The example supplies no independent warrant for the assignment, historical identification or metaphysical possibility. This is a read-only semantic review of a worked Lean example outside the registered results. I ran no builds or certification.
+
+---
+pr: pending
+title: Which absences can we combine under population requirements?
+kind: full
+reviewed: 66d7416147780a45cf3251242af24824ffa642b8 against c2d2ab0d38468a105d996b6dad21f18647a525c7
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT with one P2
+repairs: none at initial review
+records: 395fc235, 5a7e39f9, 89a54574, 8a347f6b, a4226356, fd9f6886, 67ac9bd8, 01edb61f, 087f5439, 0b56cc42, f8ca1285, 0046b994, 0227947c, 3eaf9556, 87a034cf, c2271b1a, f974dd57, 22bcefdc, 2c5c960c, 3d7a5e21, 5b30d78f, 44435c11, 4ea30f2f, 5dc58085, 8d06ff89, 9cdf554b, fa477cbb, 6501b38c, 6d6de686, 8861d474, 90b8898b, a6e4771c, c3df8d6a, d404e9c3, e2e0bca9
+---
+
+# Independent semantic challenge of 66d741614
+
+**ACCEPT the conditional findings and provisional judgment. No P1. One P2 on definition links.** I reviewed both vocabulary modules, Challenges, Solutions, the worked application, both specs, the records, Comparator configurations, attempt 67ac9bd8, `population-requirements.md` and the proposed #143 synthesis. I used the supplied retrieval, build, regeneration, sense, reuse and frontier reports. This read-only review supplies no new proof certification.
+
+## P2 on the modal diagnostics
+
+Statements 8861d474 and 6d6de686 link the fixed-roster quantifier definitions baddf770 but omit d4647944 (NECESSARY_17). In `Quantifiers.lean`, `HornCost`'s `DeDicto` and the tails' `DeDicto` and `DeRe` use `FrameNecessaryAt`. Link d4647944 on both statements through `specs/population-requirements.toml`, following 316d5467 and d846e44f with disambiguations 7507d645 and 83264cf5. The definitions and quantifier scopes already exist and the note distinguishes the readings. No theorem change is needed.
+
+## Survival and its price
+
+Roster e1ff44df fixes literal identity. Frame f8948e28 supplies access from one base. The menus in f8ca1285 concern membership alone. For each member of a viable set, each menu it triggers must meet the set. Admissibility adds the unconditional menus. Soundness 6501b38c applies to all accessible populations. Thinning e2e0bca9 permits additional losses from an admissible restriction of one of them.
+
+In `PopulationRequirements.survive` (9cdf554b), a family as in a6e4771c includes all compulsory menus and is closed under the triggers of its members. Each singleton path 01edb61f from a present individual stays present by soundness. A menu in the family met on both sides therefore has a common representative by directedness. Restricting the intersection to the union of that family yields a viable set hitting every unconditional menu. This supplies 90b8898b, which allows the witness to vary by menu.
+
+In `amalgamate` (fa477cbb), `greatest` calls the earlier `ClosedSupplierCone.greatestFixedSubstate` on a monotone deletion rule. Every viable subset of the intersection is postfixed, so their representatives all survive in one admissible subset. Thinning on the first side yields 09e9333a. Soundness is unnecessary in this direction. Conversely `audit` (8d06ff89) uses soundness to make the common accessible population itself a witness. Without successors the pair tests are vacuous. The result requires only inclusion as in 96b756de. The older 88822bfa starts with exact meet closure.
+
+The finite clause of 8d06ff89 needs soundness, directed requirements and a successor. These give a nonempty finite compulsory menu a common endpoint reached by every member and therefore present at every successor. This proof assumes neither thinning nor amalgamation. In contrast, dd025239 uses a finite population cover and 2cc72623 a finite hitting set with amalgamation. The definite Horn test 087f5439 uses a different closure rule. Absent an empty-body clause, the empty set is closed. Thinning there would give an empty accessible population, contradicting boxed occupancy. The proof uses classical reasoning.
+
+In `tests` (5dc58085), the populations from 27d37db9 retain b while losing c from the intersection bc. Requiring c and removing the b world leaves no viable witness for c, since neither a nor d survives. Making c optional again on the restricted frame restores survival while b alone still contains no accessible population. The natural number case takes its populations and `tail_control` from the work on a243e1b6. The maximum supplies directedness, and any inhabited successor-closed subset contains a tail. This infinite compulsory menu has no fixed occupant.
+
+## Actual grounding and the rival
+
+In `RootRequirements.calibration` (4ea30f2f), assignment 0b56cc42 makes the one compulsory menu the actual concrete population. Each actual concrete recipient with grounds triggers one menu of all its actual concrete grounds a1b2e330. This demands some such individual if the recipient remains. In comparison, `GroundClosedActual` in the work on 1a2669d8 retains every actual ground of each member. The shared profile uses a fixed concrete classifier and f1457903 existence. Interpreting that classifier as having esse in re (CONCRETE_AND_ABSTRACT_6) remains open. The use of “actual” in 87a034cf is relative to the designated world. No IN_ACT determination enters.
+
+Soundness is exactly overlap 0c641ea9 and retention 2c8359f1. An actual root n (52352824) triggers nothing. Directedness paired with n forces every actual concrete individual along a finite singleton path to n, the only endpoint from n. Any other root would itself be terminal. From every other actual concrete individual the first step identifies its entire set of actual concrete grounds with one singleton. The selected ground can vary by recipient. With overlap and retention, following the path from a retained member gives n at each successor. The earlier a5b6f609 starts from uniqueness, descent at shared individuals and retention. It permits several grounds of a single recipient.
+
+Separately, with an actual root, actual reflexivity 735d59a6, overlap and thinning, each actual root can occur as the sole concrete individual. Amalgamation with this population forces it to persist. Conversely a necessary actual root supplies a viable singleton inside each intersection, hence survival, and thinning gives amalgamation. Isolating any actual root also shows uniqueness when a necessary one exists. This scope matters. The family of 18e7495b has amalgamation, a necessary actual root and other actual roots. Every accessible population there contains the right-hand individuals, so thinning to an isolated root fails. The conclusion d516423a asserts roothood here and NECESSARY_2 existence of that same individual throughout access. Roothood elsewhere stays open.
+
+In `alternationTest` (44435c11), `RetainedGround.alternation` (f7951d0f) retains the source and recipient throughout. The two middle individuals coexist here. Each can be absent, and the recipient always has a ground. Every accessible population contains a middle individual while the two reduced populations have none in common. This defeats amalgamation and, given survival, thinning. Having both actual grounds defeats directedness. Actual well-foundedness 58fee8ed and uniqueness 9aa95dab survive. All candidates count as concrete, generic causes are empty and the stipulated grounding edges require present endpoints. No causal theory follows.
+
+## Case connection and warrant
+
+The frontier report adds the support option for 09e9333a through e2e0bca9 and 90b8898b, with 6501b38c and a6e4771c sufficient for the latter. The diagnostics test that option. The separate Lean application `byRules` permits other rule assignments. Reflexivity gives a successor and allows subtraction 022a9a8e through 82f2ced3. Closed accessible populations in one topology then give compact selection d2c61b91 through ef46e1a4. Results 4f407f13, e874f6d2 and ab94af43 still need compact actual population, overlap, compact sets of actual grounds for necessary actual concrete recipients, retention, restricted descent and excluded middle to reach d516423a. No premise, divine attribute or naming bridge is established.
+
+I accept the limited weight assigned to the actual grounding menus. Realizing a smaller system of optional devices can support a local omission. Continued service from a specified recipient can instead require some supplier even where either supplier can be replaced individually. Both policies permit switching. A service requirement alone gives no existential requirement on that individual or reason to restrict the options to actual suppliers. The fork shows that such replacement can coexist with a necessary actual root. A discriminating test would justify either retaining that very recipient or omitting it with all its suppliers while independently required individuals can still exist together.
+
+---
+
+## Re-check of 84aaafc8be1cdbedec29096a420290a6abca25fc against 66d7416147780a45cf3251242af24824ffa642b8
+
+**ACCEPT. P2 resolved. No outstanding findings.** The amended `specs/population-requirements.toml`, statements 8861d474 and 6d6de686 and arguments 5a7e39f9 and 395fc235 now carry the relevant links. Definition d4647944 (NECESSARY_17) matches the frame box inside `DeDicto` and `DeRe`. Disambiguations 7507d645 and 83264cf5 preserve the difference between occupancy with a varying witness and presence of one fixed individual. The repair changes no Lean, premises, model assignments or substantive claims. I inspected the complete delta and ran no builds.
+
+---
+pr: pending
+title: When limits of actual suppliers preserve direct grounding
+kind: full
+reviewed: 6cb054c5219a56f30148f59d018caa3e68e8d3ee against c2d2ab0d38468a105d996b6dad21f18647a525c7
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT
+repairs: none
+records: 22666d30, 918f3a57, e0909c77, 2ab8af42, 2f2c1da6, 46f32278, 5212d60c, 63f58915, 2ee7870e, b14d9731, 15e227d1, 16bf8be6, e73921cb, 16322f8f, 3a0df423, 563b7445, 64a21961
+---
+
+# Independent semantic challenge of 6cb054c52
+
+**ACCEPT. No P1 or P2 findings.** I accept the conditional route to c137c07b, the comparison, the assessment in `supplier-records.md` and e0909c77, and the proposed #143 synthesis with the distinct modal premises below. The choice of topology can encode the desired conclusion. An independently motivated topology and evidence connecting actual exercise to existential grounding would change the warrant assessment.
+
+## The two equivalences
+
+In `SupplierRecords/Applications.lean`, both forward directions apply `CompactSuppliers.witness` (ef46e1a4) with an accessible successor 390ac3ab, downward directed accessible concrete populations 09e9333a and closed presence 9cb198a1. The populations may overlap more than the common accessible population requires. With 0c641ea9 and compact actual population 37553aef, `individual` (4f407f13) yields b19ffd92. With retention 2c8359f1 and compact supplier sets c137c07b, `supply` (e874f6d2) yields fd70e443. The latter can hold vacuously. It requires a persisting supplier for each NECESSARY_2 actual concretum with an actual concrete ground. Which supplier persists can depend on the recipient. Its grounding role elsewhere is open.
+
+The converse proofs dispense with those modal premises. In `byAbsence` the complements of accessible populations generate opens on rigid candidates. No generator contains a necessary actual concrete individual. Induction on generated opens gives only the whole space as its open neighbourhood. A cover of any set containing that point thus has a one-member subcover. Empty supplier sets present no problem. The same topology works for all recipients. `RootReplacement.unlimited` (a2d34789) uses the indiscrete topology on worlds.
+
+This construction also explains `obstruction`. Any relatively closed row containing an actual ground must contain the necessary actual concrete recipient. Under matching, this forces self-grounding. A grounded recipient that does not ground itself suffices for failure, with no finite coverage premise. This leaves finer topologies available.
+
+## Exercise and compactness
+
+`recorded` relates the indexed row 2ab8af42 to `ExerciseContribution.Step` through 3a0df423. The agreement ranges over actual concrete candidates for necessary actual concrete recipients. Both events occur, the group is admitted and exercised, and the effect bears the stipulated existence marker. A mere enabler cannot qualify by that role. The general derivation needs no global coherence of other inputs. The marker alone says nothing about world-relative existence.
+
+Result 9dfa0bbc allows paths for productive credit. Result 802dca78 addresses export to weak partial ground on facts. `JointSuppliers.trial` (070afa0d) takes its contributor list from a given graph and varies active subsets for a joining test. None supplies the two directions of agreement with a1b2e330.
+
+In e73921cb, 563b7445 selects finitely many records per recipient, potentially with infinite membership. By 16322f8f the union agrees on the actual population with a closed set. Intersecting with that compact population gives c137c07b. The earlier `CompactSuppliers.ofClosedSupplies` assumes absolute closedness. Here `limit` already works before compactness for a nontrivial filter, eventual suppliers and an actual concrete limit. Conversely, `finite` takes a finite subcover of each compact supplier set using relative openness 5212d60c and matching. The related subcover in `CompactGrades.maximal` (5a24d3ea) concerns lower sets at esse.
+
+## Controls and warrant
+
+Result e2ff6c87 changed the recipient. Result 16bf8be6 keeps zero and all populations fixed. The positive indices supply zero here, converge to the extra point and individually disappear. At world n the index n+1 still exists. Exercising the extra record and adding the extra point as a ground allows two records to cover every supplier. In the idle assignment every active row for zero is a singleton. Retention and relatively open and closed rows survive. Necessary supply fails, while `sequence` still gives a necessary actual root in both assignments. Pairing the active table with the idle grounding profile defeats agreement. The comparison varies both exercise and grounding and establishes no causal effect of toggling one independently.
+
+Separate inputs explain how local tests of participation can coexist with replaceable suppliers. A finite arrangement of identifiable active channels motivates looking for a cover. Neither example settles whether the operation constitutes the recipient's existence. I agree with withholding preference. `JointGroups.OmissionControls` (d242b717) already permits coherent sufficiency without exercise. A useful next test would identify actual participation independently of the exercise flag with admission and outcome fixed.
+
+The supplied frontier comparison adds 918f3a57 for c137c07b. Its closed label depends on the open premises above. Descent to d516423a via ab94af43 still requires b19ffd92, fd70e443, 4eac680c and ee4ab504. No bridge to divine identity follows here.
+
+I inspected the Lean files, Challenge, comparator configurations, spec, records and note, and consulted the saved build, regeneration and frontier outputs. The configurations select `compact`, `finite`, `obstruction` and `comparison`. The applications have no separate comparator entries. This review adds no certification or source attribution.
+
+---
+pr: pending
+title: Can the same root survive additions and removals?
+kind: full
+reviewed: efda8d643dcf9b231fc5769c453146269ba1c43b against c2d2ab0d38468a105d996b6dad21f18647a525c7
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT
+repairs: none
+records: 09e7497b, 1e20d3cc, 59d3a2a5, 5febec1c, 93961028, ad0b69ce, b6a7416a, 35bff721, c775ef81, 04c20f57, 12247dd6, 19f948d6, a1bfa0b2, d56f71cd, f10ee9a6, afc10bc8, d1351ac2, f22592fb, 087af5bd, 3e2fd212, 601e27e7, 7b076d9f, 8f32831f, d3654fe1, 10e44618, 3fe4673c, 4821b856
+---
+
+# Independent semantic challenge of efda8d643
+
+**ACCEPT. No P1 or P2 findings.** I accept the conditional route to d516423a, the two strict comparisons, the assessment in `population-paths.md` and b6a7416a, and the proposed #143 synthesis. Taking connectivity directly removes the need to justify amalgamation on this path. The choice between a common root and incompatible occupants of a required role remains open on the local evidence. The full path assumptions exclude different occupants.
+
+## The path proof
+
+The roster e1ff44df fixes literal identity. Frame f8948e28 supplies access from one base. Definition 35bff721 applies `SourceForest.WeaklyConnected` to accessible worlds with population inclusion as the edge. In 10e44618 the membership predicate is arbitrary. In the applications it is `ConcretePresence` from cdbbae1a. The graph permits both directions of traversal, including steps between equal populations. Its edges carry no causal meaning. Result f3e28be5 concerns sources of the graph itself under upstream confluence. Here the graph has self-edges and the individuals whose identities are compared belong to another carrier. `RootPanel.present` in 8bb2e3f6 tracks existence of actual roots in accessible worlds and allows their status to change.
+
+For c775ef81 the direction of inclusion from u to v is `NoNewcomer m v u`. The concreteness predicate 1b8baf77 stays fixed. A root 52352824 is present and concrete, with no present concrete supplier under the selected world-relative edge a1b2e330. The separate cause field of beb654a7 plays no part. In `along` a root passes upward by 3fe4673c. In reverse, existence below gives a candidate that also passes upward. Uniqueness above identifies it with the given root. The exact local condition 26d6b671 gives both clauses at every accessible world. Supply restricted to worlds with no newcomers in 68b83e12 lacks those guarantees.
+
+Base reflexivity 2b20b5af now gives an actual unique root and puts it on the graph. Every accessible world has that same root by the path induction. The reverse implication of the first equivalence in 5106ed8f yields stability 3325b2bb and possible coexistence 78da0e12. Results 087af5bd and 601e27e7 project them. Result d3654fe1 applies 9cef874e to these consequences, local uniqueness with existence and actual existence. Its conclusion d516423a requires root status here and existence of the very same individual throughout (38b92bb6). Persistence as root throughout is proved along the way. These consequences share their support.
+
+## Strength and attempts to break the proof
+
+In 3e2fd212 an accessible common subpopulation gives a two-step path. In 7b076d9f `growth` connects the smaller populations through their union. Omitting the actual dependent requires a newcomer, violating 022a9a8e and hence, by reflexivity and 82f2ced3, 09e9333a. This establishes strictness for f22592fb. Unlike `spare` in a2d34789, the world with neither dependent is unavailable. The infinite `bySteps` application connects the worlds by adjoining the next positive integer and dropping its predecessor. No allowed population fits inside both {0,1} and {0,3} or contains both. The claim concerns accessible bounds. Zero itself is common and stipulated to ground the positive members.
+
+Result 8f32831f restricts stability to inclusions. In `change` the same individual acquires a ground at the incomparable alternative. Upward persistence holds and stability fails, establishing strictness for afc10bc8. Under the other path premises 087af5bd recovers stability, so cycling through 8f32831f adds no warrant. The older base reflection bba0b10d follows from upward persistence with reflexivity. In `pair true` a singleton root loses its status at the union even though reflection to the selected singleton holds. Removing the edge in `pair false` leaves multiple roots at the union. In `emptyHere` the only accessible world supplies no actual witness at the empty base. The last two controls draw directly on 2841d32b.
+
+## Rival and scope
+
+The same incomparable populations support `fixed` and `exchange`. Both have local uniqueness and stability. The first has a common root despite disconnection. The second keeps the recipient throughout while replacing its sole supplier. In `recipient` overlap survives and retention fails because the actual supplier disappears. Restoring retention blocks this example even if the supplier need never exercise its role elsewhere. Restoring a connecting path while keeping local existence, uniqueness and upward persistence rules out distinct roots already by `along`. The live question in b6a7416a is which populations and identity conditions to admit. An indispensable service can explain why some occupant is needed without fixing which one. Ordinary service replacement leaves the recipient's existence independent of the service, so it supplies no comparable evidence for replacing an existential ground. A principle fixing origin to the recipient would bear on this exchange but leave complete replacement open.
+
+I reviewed the vocabulary, Challenge, Solution, applications, spec, records and Comparator configurations. I consulted the existing retrieval, similarity, build, axiom, search and frontier reports. The route uses no axioms. The registered controls use the three permitted classical Lean axioms. The two applications are separate worked proofs. The frontier report includes the direct four-premise option and expands 10e44618 through joint absence when following 3e2fd212. The direct option keeps connectivity open. This read-only review adds no certification, source attribution, identification with God or frontier establishment.
+
+---
+
+## Population paths through the fork at 1ef458af2df8b61d2cf3933e36bb5dd9dc543e79 against fbecdd00aa54b3318c6bb62e3ff6841a3f67c46f
+
+**ACCEPT. No P1 or P2 findings.** I reviewed `alternatingPaths`, the changed passage in `population-paths.md`, the spec and the only changed record 8f32831f. I accept the path summary and the proposed fork and standing claims below for the #143 checkpoint.
+
+The source and recipient of f7951d0f are present throughout. Both intermediaries are present at the base. Each is absent in one of the two smaller populations. `pairLinked` gives a path through their union, which remains a path on adjoining source and recipient everywhere. The source has no incoming edge, grounds each present intermediary and reaches the recipient through an intermediary. Only the intermediaries directly ground the recipient. The proof checks a unique source everywhere and upward persistence, then invokes d3654fe1. The source's identity across worlds already enters these checks.
+
+The recipient is necessary and supplied at every world. No actual direct ground of this recipient exists throughout. Applying fd70e443 to that recipient would contradict the contingency clause of f7951d0f. The same model satisfies soundness and survival for the rules of actual grounds by 44435c11. In the intersection of the smaller populations the source alone meets the sole unconditional requirement and triggers none. No accessible population fits inside that singleton. Thinning, directedness of the requirements and joint absence all fail. This explains how the path argument can apply outside the scope of the compactness argument. The intermediaries coexist at the base. The separate rival of incompatible root occupants belongs to `exchange`.
+
+Result 8f32831f applies stability once with the inclusion supplying existence. Its declared `single_application` kind agrees with the `transcription_self` placement. The strength comparison stands, with no independent warrant from this restriction. The path argument still requires upward persistence directly to avoid circular support. The fork application is a worked Lean example outside separate result registration. I ran no builds or certification in this delta review.
+
+---
+pr: pending
+title: Locating oneself as the giver of esse
+kind: full
+reviewed: accd2e234b34141a6410cdfaa472aa06550ceb0c against c2d2ab0d38468a105d996b6dad21f18647a525c7, re-check at ba08c732b5bd3512f82da44720c5498155505742
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check)
+repairs: Re-checked P1 and P2 at ba08c732b, including ownSwitchers and repeatedWithComparison
+records: 52a46c84, 83d25e26, f69cd4b1, 07d2e7cf, 04e0107c, 2b24fc69, 59848670, 61425443, 97f4fe1e, b909b018, 34aa9b9f, 85821f6e, c82ce5cf, d455151c, ec2441d3, 3a73b930, 603c9040, f6f4bdd6, 253d59dc, 27459598, 81780eaf, 8b7162f6, 9687af07
+---
+
+# Independent semantic challenge of accd2e234
+
+**REPAIR.** I accept the Lean results and the synthesis limited to common descriptions and the two centered verdicts. I found two scope issues in the prose.
+
+## P1. The opening grants information that defeats the control
+
+In `self-location.md`, “Suppose I know which instructions change together when I vary mine” gives a subject access to the switchers in its own comparisons. In 603c9040 with repetition, source's second comparison switches source and recipient. Supporter's second switches source and supporter. Even knowing whether my two sets of switchers coincide would distinguish them here. More generally, if a subject's two switcher sets equal the giver's, 253d59dc puts that subject in both of the giver's sets. Then 27459598 identifies it with the giver. The ambiguity concerns the two yes/no verdicts plus shared descriptions. The schedule can be public without a subject knowing which rows are its own. Narrow the opening and identify the richer information that would defeat the example. No change to the control is required.
+
+## P2. Scope the blocker in 07d2e7cf
+
+“The comparisons require ... actual grounded apprehension” fits the route to access via 3a73b930. The protocol does not require this, and exact classification in f6f4bdd6 can hold without anyone apprehending a response. Specify which route takes those inputs. Keep the question of actual uptake open.
+
+## Access, reuse and the route to intellect
+
+I checked the declarations and proofs, Challenge, applications, spec, corpus diff, Comparator configurations and proposed #143 synthesis. The prior 89f21d010 review distinguishes original assignments from an executor's success. Here `Plan` indexes pairs of assignments by recipient, subject and test number. The same executor is used throughout each comparison. Protocol covers all candidates for every recipient in act at esse with ESSE_BY_PARTICIPATION_1. It allows repetition. Direction 298dc2a1 relates every giver to the verdict under every admitted assignment and executor. The equivalence in `track` follows by applying it twice. It implies no causation of one instruction by another.
+
+For the giver's own comparisons both responses are positive. Applying the same equivalence to any other giver puts it in both switcher sets. Isolation covers all candidates, satisfying the earlier challenge of 821bc92cb. In 3a73b930 the switcher sets serve as derived assignments with constant positive verdict. This supplies direction and 90e29bce on that derived domain. `EndSetting.uniqueBeforeUptake` gives uniqueness for that recipient before cognition. Thus 9687af07 suffices for c2019cb2 on the derived domain. For a PURE_ACT_1 giver with the selected determination the same executor works for both tests. Reading grants grounded descriptive apprehension of existence and universal restriction, a substantial assumption. The structural search hit `subjectGroundedApprehensionPreserved` supplies only some content under its realization and transfer assumptions. The proof actually applies `EndSetting.accessFromDirection` (a7cba7fd). The comparison supplies a route to 721c403d even where the original assignments lack a distinguishing pair. No general strength order follows.
+
+Via 5ded0875 the route still takes 8bc0c8d1, 191395d0, 44e39691, d3d9cd29, 67e8878d and bbc437f6. Fidelity belongs to that proof. The separate 0e160dca shows why it would be unsafe to claim a universal need for fidelity, using direction, discrimination and uptake together on one trial domain. The recognition step 01a7d598 (c256d381) still takes 593d7307, 75974d26 and 8ba44d60 alongside 00d02e10. The diagnostic relations d455151c and ec2441d3 discharge none of these. The existing preflight notes that PARTICIPATION_4 lacks a distinct Lean declaration. Its application remains interpretive.
+
+## What the centered results test
+
+In f6f4bdd6 the giver is fixed. The subject varies, selecting the comparisons evaluated. `EndSetting.recordCriterion` behind e9467abd instead varies the setter for a fixed range of assignments. `CorrectionCriterion.characterization` (0590fe21) is applied to passive information paired with both responses. Since both are positive at the giver, classification of identity with it amounts to uniqueness among subjects with the same passive information giving both positive answers. Neither isolation nor sole giving is assumed. The second equivalence restricts the comparisons to those with apprehension and basis at the giver. It does not compare the mental states of all candidates. Passive information alone could identify a subject. Neither criterion entails computation, assent or a judgment of identity.
+
+In 603c9040 the joint case of 2e5be333 supplies the common background, integration and descriptive NOESIS_2. The source really is an actual root here and the stipulated total giver to the producer. The role named recipient is the executor. Any two admitted assignments leave at least one of the three other candidates matching source. The switcher sets of the source's comparisons are nevertheless the earlier left and right restrictions. Only supporter's second comparison varies. Repetition adds supporter to the second positive response while leaving the first fixed. Source then shares both verdicts with supporter. With distinct comparisons, supporter passes only the first and recipient only the second. The first grounded answer alone leaves supporter possible. Both together single out source.
+
+In the latter case `selfAscription` proves that the intersection of the response sets equals the set of givers to producer. Each response separately contains a non-giver. The stipulated `grasps` admits only those separate answers, even with both grounded. Extending it by the intersection preserves earlier grounded answers and gives a basis by membership at source. This tests an extensional reading of centered content. A structured presentation of “I give” or a judgment of assent would require more. The descriptive integration rule 67e8878d has different content and apprehension parameters. The application is outside the three registered results.
+
+The forwarding example explains agreement without final authority when the principal also switches. Holding the principal fixed would discriminate the cases. The analogy warrants trying that comparison where available. It gives no reason for a pure-act giver to entertain assignments, to receive wisdom by transfer or to make a first-person judgment. Requiring correction by the responsible party while holding shared reports and delivery fixed is a relevant reopening test. I consulted the existing build, preflight, search and frontier reports. This read-only challenge supplies no new certification, attribution or frontier establishment.
+
+## Repair review at ba08c732b5bd3512f82da44720c5498155505742 against accd2e234b34141a6410cdfaa472aa06550ceb0c
+
+**ACCEPT. P1 and P2 resolved.** I reviewed the changes to 07d2e7cf, `self-location.md`, `SelfLocation/Applications.lean` and the qualified synthesis. The opening now confines the ambiguity to shared uncentered descriptions and two centered yes/no verdicts. The blocker names 3a73b930 as the route taking actual grounded apprehension and distinguishes the exact classification question in f6f4bdd6.
+
+For a fixed giver g to a recipient in act at esse with ESSE_BY_PARTICIPATION_1, `ownSwitchers` takes the two full sets of candidates switching in the subject's own comparisons. Its classifier tests whether every member common to both is g. Protocol 253d59dc puts the subject itself in both sets. Thus success implies identity with g. Isolation 27459598 supplies the converse. Unlike `location` in f6f4bdd6, this proof uses no direction, passive descriptions or verdicts. It grants no ability to acquire the sets, recognize them as one's own or entertain an identity judgment.
+
+In `repeatedWithComparison` the negative result on the old data comes from 603c9040. Among subjects with both positive verdicts only the supporter has identical switcher sets. The supporter itself distinguishes source's first set from its second. The enriched classifier requires two positive answers and unequal sets. Neither the equality question alone nor the general adequacy of one extra answer is claimed. The last conjunct applies `ownSwitchers` on this same plan. Both applications remain outside separate Comparator registration. This read-only re-check adds no certification.
