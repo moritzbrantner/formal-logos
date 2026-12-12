@@ -147,9 +147,9 @@ limit what the decomposition buys. With even one permitted nonempty
 removal, the escaping path already supplies the ordinary mark
 (`nonemptyRemoval`). In the one-exception test, any individual can be
 the exception. Checking coverage of every possible exception is exactly
-as demanding as universal ancestry (`everyCandidate`). The weaker
-route instead requires that there be at most one regional exception
-and that two sources in the region reach a suitable target.
+as demanding as universal ancestry (`everyCandidate`). The alternative route
+weakens ancestry and strengthens transmission. It requires at most one
+regional exception and two regional sources reaching a suitable target.
 
 ## Next step
 
