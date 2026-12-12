@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Explanation.EpisodeCorrection.evidenceTest",
   "comparator_config": "results/dadc9cb5-1c88-47d4-81bb-6d8dff6017e2/comparator.json",
   "status": "solution-present",
-  "description": "An observed break suffices for separation and unbroken positive readings force continuity. With neither, the two fillings disagree. See docs/notes/episode-correction.md."
+  "description": "An observed break gives distinct episodes. Pain in every slot gives one episode. With neither, the two fillings give opposite answers. See docs/notes/episode-correction.md."
 }

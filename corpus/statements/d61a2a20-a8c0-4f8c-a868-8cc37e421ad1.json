@@ -1,7 +1,7 @@
 {
   "id": "d61a2a20-a8c0-4f8c-a868-8cc37e421ad1",
   "label": "When does withdrawing a report of pain give CORRECTION_3 about two episodes?",
-  "paraphrase": "Analyst test. Suppose a report of pain takes precedence at one intervening slot and the test then counts the two endpoint pains as one episode. On withdrawal the test distinguishes them for an older reading of relief, keeps them together for pain and suspends for a missing reading. If one subject endorses exactly the test answers on each occasion, revision from one to distinct episodes meets CORRECTION_3 exactly when the older reading there was relief and relief actually occurred somewhere in the interval.",
+  "paraphrase": "Analyst test. Suppose a report of pain takes precedence at one slot between the endpoints and the test then counts the two endpoint pains as one episode. On withdrawal the test distinguishes them for an older reading of no pain, keeps them together for pain and gives no answer for a missing reading. If one subject endorses exactly the test answers on each occasion, revision from one to distinct episodes meets CORRECTION_3 exactly when the older report there said no pain and there was a slot without pain somewhere in the interval.",
   "lean_declaration": "TruthCore.Explanation.EpisodeCorrection.Withdrawal",
   "definition_ids": [
     "0b5f78ee-7f72-4717-ada4-55d9dd87300c"

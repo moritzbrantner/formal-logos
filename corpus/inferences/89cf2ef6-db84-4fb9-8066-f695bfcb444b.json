@@ -4,7 +4,7 @@
   "input_statement_ids": [],
   "output_statement_id": "548241ee-5bd0-4913-aaf0-12b5a0644897",
   "rule": "Compare two traces that differ only at the selected slot.",
-  "meaning": "Evaluate the sample under each verdict. Full observations determine the separation of the episodes. Hiding one reading can erase the sole break. Compare the programs with the test of episode identity on all descriptions. See docs/notes/episode-correction.md.",
+  "meaning": "Evaluate the sample under each verdict. Full readings determine whether there are distinct episodes. A report of pain taking precedence can erase the sole break. Apply the test of episode identity on all descriptions. See docs/notes/episode-correction.md.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

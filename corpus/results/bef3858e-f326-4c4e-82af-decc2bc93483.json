@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Explanation.EpisodeCorrection.decisionTest",
   "comparator_config": "results/bef3858e-f326-4c4e-82af-decc2bc93483/comparator.json",
   "status": "solution-present",
-  "description": "Evaluate the sample under each verdict. Full observations determine the separation of the episodes. Hiding one reading can erase the sole break. Compare the programs with the test of episode identity on all descriptions. See docs/notes/episode-correction.md."
+  "description": "Evaluate the sample under each verdict. Full readings determine whether there are distinct episodes. A report of pain taking precedence can erase the sole break. Apply the test of episode identity on all descriptions. See docs/notes/episode-correction.md."
 }

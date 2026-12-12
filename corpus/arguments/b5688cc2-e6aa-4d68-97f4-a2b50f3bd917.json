@@ -6,7 +6,7 @@
   "inference_ids": [
     "89cf2ef6-db84-4fb9-8066-f695bfcb444b"
   ],
-  "meaning": "Evaluate the sample under each verdict. Full observations determine the separation of the episodes. Hiding one reading can erase the sole break. Compare the programs with the test of episode identity on all descriptions. See docs/notes/episode-correction.md.",
+  "meaning": "Evaluate the sample under each verdict. Full readings determine whether there are distinct episodes. A report of pain taking precedence can erase the sole break. Apply the test of episode identity on all descriptions. See docs/notes/episode-correction.md.",
   "definition_ids": [
     "19deb631-a8e0-48e1-ac5e-c755c94762b7",
     "a6e1ef95-8138-5cfc-8fe2-1202ba3b9a5c",

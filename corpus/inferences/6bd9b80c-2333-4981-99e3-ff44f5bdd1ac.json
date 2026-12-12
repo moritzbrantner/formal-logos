@@ -4,7 +4,7 @@
   "input_statement_ids": [],
   "output_statement_id": "659c24bd-123c-4e1e-a8fd-afe3c5b2b835",
   "rule": "Fill missing slots with pain or with relief.",
-  "meaning": "An observed break suffices for separation and unbroken positive readings force continuity. With neither, the two fillings disagree. See docs/notes/episode-correction.md.",
+  "meaning": "An observed break gives distinct episodes. Pain in every slot gives one episode. With neither, the two fillings give opposite answers. See docs/notes/episode-correction.md.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }
