@@ -24,8 +24,8 @@ variable {W B R : Type}
 def Inclusive (act : B → R → Prop) (F : ActFrame B R) : Prop :=
   ∀ x r, act x r ↔ F.InActFormallyOrVirtually x r
 
-/-- Each designated respect has a formal instance here. Only formal
-possession licenses the corresponding capacity. -/
+/-- Each designated respect has a formal instance here. Formal
+possession suffices for the corresponding capacity. -/
 def Examples (m : Profile W B) (w : W) (F : ActFrame B R) (i v : R)
     (HasIntellect HasWill : B → Prop) : Prop :=
   (∃ x, ActualConcrete m w x ∧ F.InActFormally x i) ∧
@@ -72,13 +72,19 @@ def act (x : Nat) (r : Kind) := x = 0 ∨ given r
 def cause (c x : Nat) (r : Kind) := c = 0 ∧ x ≠ 0 ∧ given r
 def capacity (k : Prop) (x : Nat) := x ≠ 0 ∨ k
 
-def modes (i v : Prop) : ActFrame Nat Kind where
-  InActFormally x r := match r with
+def formal (i v : Prop) (x : Nat) (r : Kind) : Prop :=
+  match r with
     | esse => True
     | source => x = 0
     | understanding => capacity i x
     | choice => capacity v x
-  InActVirtually x r := ∃ y, cause x y r
+
+/-- Stipulate a higher mode for the unique supplier marked by source
+when it produces the respect without having it in the same form.
+The cause relation alone entails no such interpretation. -/
+def modes (i v : Prop) : ActFrame Nat Kind where
+  InActFormally := formal i v
+  InActVirtually x r := formal i v x source ∧ (∃ y, cause x y r) ∧ ¬ formal i v x r
   InPotency := fun _ _ => False
   MovedIn := fun _ _ => False
   MovesIn := fun _ _ _ => False

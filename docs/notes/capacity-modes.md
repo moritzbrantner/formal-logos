@@ -30,10 +30,10 @@ to intellect and that from intellect to will. Its new inputs are
 
 * `9df31f3a` reads act throughout as formal or virtual possession
   (IN_ACT_3). Formal possession (IN_ACT_1) has the perfection in the
-  same form. Virtual possession (IN_ACT_2) here means productive
-  ability, allowing overlap. The proof makes no inference from the
-  disjunction to either disjunct alone. An exclusive higher-mode
-  reading needs a separate application.
+  same form. Virtual possession (IN_ACT_2) requires a higher
+  productive mode without possession in the same form. The primitive
+  fields of a general ActFrame do not enforce this exclusion. The
+  proof works without using it. The model enforces it (`exclusive`).
 * `126ca0f5` supplies actual concrete examples and the two recognition
   rules. Formal possession of the selected respects suffices for
   HAS_INTELLECT_1 and HAS_WILL_1 respectively. This needs a defensible
@@ -83,7 +83,9 @@ argument for that rule would be circular.
 
 In `5c7d409b` the source gives every other individual esse and both
 selected respects. The source alone has a further distinguishing
-respect. Its virtual profile is computed from what it causes. Varying
+respect. We stipulate a higher mode for this supplier where it gives
+a respect it lacks formally. Its virtual profile therefore varies.
+The metaphysical warrant for that higher mode stays open. Varying
 its formal capacities leaves that relation, the inclusive acts,
 preexistence and universal transfer fixed. With every profile allowed,
 both extensions are feasible and visibility holds exactly when both
@@ -98,8 +100,10 @@ in the one-world model. The bare existential is true throughout.
 The nine-attribute conclusion about the named root holds exactly
 when both capacities are present. The attribute field is interpreted
 by the nine predicates in each case. The positive case checks joint
-satisfiability, including the naming inputs. A label that always
-picks out zero cannot settle the issue.
+satisfiability, including the naming inputs. The assignment with
+will alone tests separate predicate slots. It cannot represent will
+as inclination of an intellectual nature (DEF `7c64b499`). The
+both-present and both-absent assignments suffice for the contrast. The fixed name settles neither capacity.
 
 ## Provisional judgment
 
@@ -109,7 +113,7 @@ directed at the content. The [supplied inference comparison](supplied-inference-
 explains the relevance of the distinction. Providing both the rules
 and the means of applying them can leave the operation in the
 recipient. An inclusive inventory records the same respect on both
-sides as soon as the source can produce it. It therefore cannot by
+sides given the higher mode in the absence of the same form. It therefore cannot by
 itself detect the precise improvement invoked by the positive
 argument. The impersonal account still owes an account of the
 recipient's genuine apprehension. The control grants that capacity

@@ -83,6 +83,9 @@ theorem comparison : Comparison := by
 open Control Control.Kind
 open TruthCore.Causality.SourceGrades.Control (world)
 
+theorem exclusive (i v : Prop) (x : Nat) (r : Kind)
+    (h : (modes i v).InActVirtually x r) : ¬ (modes i v).InActFormally x r := h.2.2
+
 theorem tests : Control.Tests := by
   have root : ActualRoot world () 0 := ⟨⟨trivial, trivial⟩, fun _ h => h.2.2.2.2 rfl⟩
   have only (x : Nat) (hx : ActualRoot world () x) : x = 0 :=
@@ -96,25 +99,29 @@ theorem tests : Control.Tests := by
     · exact ⟨rfl, ne, g⟩
   · exact fun _ _ _ hc _ => Or.inl hc.1
   · intro i v
+    have covers (r : Kind) (hr : given r) : (modes i v).InActFormallyOrVirtually 0 r := by
+      by_cases h : formal i v 0 r
+      · exact .inl h
+      · exact .inr ⟨rfl, allGiven r hr, h⟩
     refine ⟨?_, ?_, ?_, ?_⟩
     · intro x r
       constructor
       · rintro (rfl | g)
         · by_cases hr : given r
-          · exact .inr (allGiven r hr)
+          · exact covers r hr
           · have eq : r = source := Classical.byContradiction hr
             subst r
             exact .inl rfl
         · by_cases hx : x = 0
           · subst x
-            exact .inr (allGiven r g)
+            exact covers r g
           · left
             cases r
             · trivial
             · exact (g rfl).elim
             · exact Or.inl hx
             · exact Or.inl hx
-      · rintro (h | ⟨y, h⟩)
+      · rintro (h | ⟨_, ⟨y, h⟩, _⟩)
         · cases r
           · exact .inr (by unfold given; decide)
           · exact .inl h
@@ -146,7 +153,7 @@ theorem tests : Control.Tests := by
     · exact (ban.2 hr).elim
   · intro add
     obtain ⟨q, ⟨hq, _⟩, keep, hu⟩ := add 0 root understanding (.inl rfl)
-      (allGiven _ (by unfold given; decide))
+      ⟨rfl, allGiven _ (by unfold given; decide), fun h => h.elim (fun ne => ne rfl) id⟩
     exact (hq (keep (show (modes False False).InActFormally 0 source from rfl))).1 hu
 
 end TruthCore.Results.Causality.CapacityModes
