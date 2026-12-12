@@ -27,13 +27,15 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-Hold the outward powers fixed. Test whether a feature constitutive
-of a recipient's understanding must also belong to the giver's own
-operation. Would a difference in that operation distinguish two
-natures without using their numerical identity as the test? Check
-purity, compatibility and the sense of possession under transfer.
-For X1 compare corrections of a mistaken identification of two
-episodes using the same evidence. Keep #2145 lanes 2–5 deferred.
+Test whether understanding the giving of esse to another requires
+grounded apprehension of oneself as the agent. This could suffice
+for `NOESIS_2` even without knowledge of one's own independence.
+For will, test whether an intrinsic standard of successful understanding
+requires a difference in the subject's own response to its possession.
+For root identity, hold one bearer and its powers fixed across worlds
+and vary which objects a single operation concerns. For X1 distinguish
+owning an assessment from producing its verdict with complete
+information. Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -392,3 +394,57 @@ to the source's own understanding without an account of what counts
 as the same positive content. The impersonal alternative still owes
 an account of genuine apprehension in the recipient. See the
 [independent reviews](notes/foundation-comparison-review.md).
+
+## Self-knowledge and inclination at one necessary root
+
+[The worked argument](notes/self-question.md#from-grounding-to-the-same-bearer)
+gives an alternative to the formal extension route above.
+[Lean](../TruthCore/Results/Causality/SelfQuestion/FromGrounding.lean)
+starts with excluded middle, reflexivity, a surviving actual individual
+with well-founded ancestry at each accessible world, and retention
+of some actual ground for surviving dependents. It uses the existence
+and esse-to-ground bridges, connectivity, composition and convergence.
+The grade and structural premises yield a unique maximum to which
+the naming premise applies. Only then does the proof use the
+psychological premises. The resulting description includes the nine
+attributes and the same conditional exclusions as the preceding route.
+
+* [The question about the source](notes/self-question.md). One pure
+  determination present at a participant can supply the needed instance
+  at its efficient total source given `191395d0`. Knowing the recipient's
+  dependence can leave self-knowledge open. Considering both sides of
+  a question about oneself gives access to a correct answer under the
+  opposed truth conditions. It leaves the cognitive basis open.
+* [Inclination](notes/appraisal-inclination.md). With matched endpoints
+  and no reversal, a strict preference anywhere in the comparison is
+  equivalent to preference for rest. This route to will also assumes
+  intellect, appraisal at the designated form and recognition of the
+  inclination as will. The joint example realizes all inputs in one
+  world. A comparison retains the name, intellect, self-knowledge
+  and judgments of adequacy. With equal ranking, the example's will
+  predicate fails at the source, as does the full description.
+* [Root identity](notes/inner-individuation.md). With outward powers fixed in the alternating model, the stipulated natures differ in which objects a single actual operation concerns. This difference survives erasing bearer, operation and exercise names and repetitions from each world's collection of object sets. On that table no choice of exercise indices satisfies both shared exercise (487cca9b) and token individuation (256dda95). The boundaries of an exercise and the link from actual operations to nature still need justification.
+* [X1](notes/episode-correction.md). Withdrawing a report that supported
+  continuity can reveal a prior report of relief, another report of pain
+  or a blank. With the stipulated weights a person and a procedure can
+  agree on the recommendation. Actual correction under `CORRECTION_3`
+  needs one subject to replace its endorsements and a real break
+  somewhere in the interval. Apprehension by the source stays open.
+
+The placement check reports substantive conditional support from
+`1ef1cd13` for `d516423a`, `7baa9e86` for `d41af47e`, `9f67ce0b`
+for `00d02e10` and `38639f60` for `66aecdd7`. The projection
+`b9f5b28a` registers a strength relation (`registration_bare`)
+and carries no independent support. The remaining comparisons test
+the premises. The worked composition adds no establishment claim.
+
+I retain the conditional case for a common source. Self-directed
+questioning has force once the subject can take itself as an object.
+Evidence about an effect alone need not supply that access. Likewise
+the distinction between more and less fitting responses supports an
+appraisal without settling whether anything matters to the thinker.
+The impersonal proposal still owes an account of the recipient's
+understanding. The contemplative alternative grants understanding
+while denying an inclination. These are different challenges to the
+argument. [Independent reviews](notes/foundation-comparison-review.md)
+record the scope corrections and the conditions for revisiting them.
