@@ -1,0 +1,30 @@
+{
+  "id": "52a46c84-4412-454e-9668-3a48e73d5f4e",
+  "label": "Identify the subject by whose comparisons also switch the giver’s instruction",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "81780eaf-671b-48a2-88f9-199053209110",
+  "inference_ids": [
+    "85821f6e-1c88-451e-8806-cb30e26c9f0e"
+  ],
+  "meaning": "By direction, the end switches exactly when the selected bearer of the role of efficient total giving of esse switches. This holds in both comparisons of that bearer. Compare all the answers and then just those apprehended with a cognitive basis.",
+  "definition_ids": [
+    "07f3fb85-6036-4e42-8eb8-a18db846719f",
+    "2b24fc69-7a1e-4b7b-9aea-2624b3ca3f1d",
+    "33ebf451-eb02-48f5-b420-24a34da9b865",
+    "59848670-844f-45fe-8851-4c96e74c83a1",
+    "61425443-99f7-4ded-8d42-01797e50231a",
+    "8934912c-7997-4af7-9520-ec94ff221043",
+    "97f4fe1e-c5e2-4cac-ae50-2f21cf2a27d2",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "a6e1ef95-8138-5cfc-8fe2-1202ba3b9a5c",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "14d30c53-51c2-502d-b009-247dac0421e0",
+    "a2c88ad4-fb87-484b-97c7-b7e9ae635953",
+    "b9a7a730-c0fc-42bc-afdb-cf9d640af222",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5",
+    "fa0a9d82-1237-4a98-9247-76d2242ee4f1"
+  ],
+  "disambiguation_ids": [
+    "e3357539-06c0-4b22-a646-f9452848b6a9"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "c82ce5cf-b59e-4d4e-acf7-b7869187b9a9",
+  "label": "Compare the same descriptions under two plans for the supporter (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "8b7162f6-71e6-4660-86c1-deffb7f656a3",
+  "rule": "Change which comparisons include the source",
+  "meaning": "Check the two plans with identical descriptive information. Compare the available answers with those apprehended with a cognitive basis.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

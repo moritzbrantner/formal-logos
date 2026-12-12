@@ -1,0 +1,10 @@
+{
+  "id": "ec2441d3-3bc1-493b-a155-d38bc9c4c949",
+  "label": "Test whether NOESIS_2 gives identification of oneself as the giver of esse",
+  "subject_kind": "argument",
+  "subject_id": "83d25e26-7904-445d-9575-afe1a6fdc106",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "00d02e10-d650-4ef8-a061-1d4b25d15964",
+  "note": "Test whether identifying the giver of esse by description also identifies the subject as this giver."
+}

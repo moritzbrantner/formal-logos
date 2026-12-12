@@ -1,0 +1,12 @@
+{
+  "id": "61425443-99f7-4ded-8d42-01797e50231a",
+  "label": "Candidates switching to the first end",
+  "term": "Candidates switching to the first end",
+  "definition": "A comparison pairs two assignments of instructions. A candidate switches to the first end if assigned that end in the second assignment and the other end in the first. The comparison can be indexed by recipient, subject and one of two test numbers.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SelfLocation.changes",
+  "definition_ids": [
+    "fa0a9d82-1237-4a98-9247-76d2242ee4f1"
+  ],
+  "note": "Analyst formulation. See docs/notes/self-location.md."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "04e0107c-3de1-4eee-b506-212a49d731ca",
+  "label": "Grasp of a restriction on givers of esse when the governing end switches",
+  "term": "Grasp of a restriction on givers of esse when the governing end switches",
+  "definition": "Consider efficient total giving of esse to an actual recipient with ESSE_BY_PARTICIPATION_1. For each bearer of this role in PURE_ACT_1 with the selected determination, there is some candidate to carry out instructions for whom the following holds. In each comparison of this bearer where the governing end switches to the first end, this bearer apprehends with cognitive basis that the role has at least one bearer and all its bearers switch to the first end.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SelfLocation.Reading",
+  "definition_ids": [
+    "61425443-99f7-4ded-8d42-01797e50231a",
+    "2b24fc69-7a1e-4b7b-9aea-2624b3ca3f1d",
+    "fa0a9d82-1237-4a98-9247-76d2242ee4f1",
+    "a2c88ad4-fb87-484b-97c7-b7e9ae635953",
+    "8934912c-7997-4af7-9520-ec94ff221043",
+    "33ebf451-eb02-48f5-b420-24a34da9b865",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "07f3fb85-6036-4e42-8eb8-a18db846719f",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5",
+    "14d30c53-51c2-502d-b009-247dac0421e0",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "04d7652c-25df-46b0-8bef-2b619664855b",
+    "a49e4cf1-ca4f-5519-9724-892af257cedb",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6"
+  ],
+  "note": "Analyst formulation. See docs/notes/self-location.md."
+}

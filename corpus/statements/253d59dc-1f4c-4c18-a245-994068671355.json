@@ -1,0 +1,13 @@
+{
+  "id": "253d59dc-1f4c-4c18-a245-994068671355",
+  "label": "Two comparisons of each subject’s instructions",
+  "paraphrase": "Analyst formulation. For each actual recipient with ESSE_BY_PARTICIPATION_1 and each subject, both comparisons pair admitted assignments. The subject switches to the first end in each comparison.",
+  "lean_declaration": "TruthCore.Causality.SelfLocation.Protocol",
+  "definition_ids": [
+    "59848670-844f-45fe-8851-4c96e74c83a1",
+    "61425443-99f7-4ded-8d42-01797e50231a",
+    "fa0a9d82-1237-4a98-9247-76d2242ee4f1",
+    "14d30c53-51c2-502d-b009-247dac0421e0",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"
+  ]
+}
