@@ -173,6 +173,7 @@ public import TruthCore.Results.Causality.DirectEsseRootUniqueness.Solution
 public import TruthCore.Results.Causality.DirectEsseRootUniquenessAtBeing.Solution
 public import TruthCore.Results.Causality.DirectEsseRootUniquenessFromAsymmetry.Solution
 public import TruthCore.Results.Causality.DirectEsseRootUniquenessScopeControls.Solution
+public import TruthCore.Results.Causality.DirectRootSupply.Solution
 public import TruthCore.Results.Causality.DivineVeracity1410.Solution
 public import TruthCore.Results.Causality.DivineVeracityAssembly1732.Solution
 public import TruthCore.Results.Causality.DivineVeracityContent1410.Solution
@@ -204,6 +205,7 @@ public import TruthCore.Results.Causality.EternityDefinitions.PrimitiveCompositi
 public import TruthCore.Results.Causality.EternityDefinitions.RecognitionStrength.Solution
 public import TruthCore.Results.Causality.EventIdentityProfiles.AccessibleTransport.Solution
 public import TruthCore.Results.Causality.EventIdentityProfiles.Solution
+public import TruthCore.Results.Causality.ExerciseAlternatives.Solution
 public import TruthCore.Results.Causality.ExerciseBorrowing.Solution
 public import TruthCore.Results.Causality.ExerciseContribution.Solution
 public import TruthCore.Results.Causality.ExerciseContributionGround.Solution
@@ -506,6 +508,8 @@ public import TruthCore.Results.Causality.SelfQuestion.FromGrounding
 public import TruthCore.Results.Causality.SelfQuestion.Solution
 public import TruthCore.Results.Causality.SelfSupportDiagonal.Solution
 public import TruthCore.Results.Causality.SemanticGrounding.Solution
+public import TruthCore.Results.Causality.SharedOrigins.Applications
+public import TruthCore.Results.Causality.SharedOrigins.Solution
 public import TruthCore.Results.Causality.SimpleUnityCarriage.Solution
 public import TruthCore.Results.Causality.SoleEsseGiver.Solution
 public import TruthCore.Results.Causality.SourceForest.Solution

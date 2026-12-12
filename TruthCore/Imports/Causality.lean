@@ -119,6 +119,7 @@ public import TruthCore.Causality.DirectEsseRootGoodnessOmission
 public import TruthCore.Causality.DirectEsseRootPerfectionGoodness
 public import TruthCore.Causality.DirectEsseRootRoute
 public import TruthCore.Causality.DirectEsseRootUniquenessAtBeing
+public import TruthCore.Causality.DirectRootSupply
 public import TruthCore.Causality.DivineVeracity1410
 public import TruthCore.Causality.DivineVeracityAssembly1732
 public import TruthCore.Causality.DivineVeracityContent1410
@@ -138,6 +139,7 @@ public import TruthCore.Causality.EssentialPower
 public import TruthCore.Causality.EternityDefinitionFork
 public import TruthCore.Causality.EventIdentityProfiles
 public import TruthCore.Causality.EventStatePreservation
+public import TruthCore.Causality.ExerciseAlternatives
 public import TruthCore.Causality.ExerciseBorrowing
 public import TruthCore.Causality.ExerciseContribution
 public import TruthCore.Causality.ExerciseContributionGround
@@ -378,6 +380,7 @@ public import TruthCore.Causality.SelfMotionSeparation
 public import TruthCore.Causality.SelfOperationLife
 public import TruthCore.Causality.SelfQuestion
 public import TruthCore.Causality.SemanticGrounding
+public import TruthCore.Causality.SharedOrigins
 public import TruthCore.Causality.SimpleUnityCarriage
 public import TruthCore.Causality.SoleEsseGiver
 public import TruthCore.Causality.SourceForest

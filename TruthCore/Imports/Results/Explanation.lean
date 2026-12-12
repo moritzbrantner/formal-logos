@@ -102,6 +102,7 @@ public import TruthCore.Results.Explanation.TruthmakerTheories.TruthSets.Solutio
 public import TruthCore.Results.Explanation.UltimateAdequacy.Solution
 public import TruthCore.Results.Explanation.ValueCompanion.Solution
 public import TruthCore.Results.Explanation.ValueIndependence.Solution
+public import TruthCore.Results.Explanation.ValueOverlap.Solution
 public import TruthCore.Results.Explanation.ValueSelection.Inputs.Solution
 public import TruthCore.Results.Explanation.ValueSelection.Maxima.Solution
 public import TruthCore.Results.Explanation.ValueSelection.Signal.Solution
