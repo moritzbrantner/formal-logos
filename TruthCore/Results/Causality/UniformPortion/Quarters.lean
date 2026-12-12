@@ -23,6 +23,25 @@ def Study.observation (d : Study) : Prop :=
   (∃ x, d.part x d.F.whole ∧ d.bounds x = (0,1)) ∧
   (∃ x, d.part x d.F.whole ∧ d.bounds x = (1,2))
 
+/-- For any such study, the actual middle component already suffices
+for the local exclusion. No uniformity or coverage hypothesis. -/
+theorem excludeLeft (d : Study) (bg : d.background) (obs : d.observation)
+    (p : d.B) (hp : d.part p d.F.whole) (left : d.bounds p = (0,1)) :
+    ¬ ActualRoot d.m () p := by
+  obtain ⟨_, _, ground, unite, _, _, _, material, make, _⟩ := bg
+  obtain ⟨_, ⟨c, hc, middle⟩, _⟩ := obs
+  have shared : ∃ i, Within i (d.bounds p) ∧ Within i (d.bounds c) := by
+    refine ⟨(1/2,1), ?_⟩
+    rw [left,middle]
+    norm_num [Within]
+  obtain ⟨z, hz, _, _, inside⟩ := material p c _ hp hc shared
+  have ne : z ≠ p := by
+    intro eq
+    rw [eq,left,middle] at inside
+    norm_num [Within] at inside
+  obtain ⟨y, distinct, cause⟩ := unite p (make z p (hz.resolve_left ne) ne)
+  exact fun root => root.2 y (ground y p distinct root.1 cause)
+
 namespace Quarter
 
 def mark (v : ℝ) : Prop :=
