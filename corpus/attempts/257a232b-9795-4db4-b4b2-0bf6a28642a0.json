@@ -39,6 +39,14 @@
       "model": "claude-opus-5-5",
       "effort": "high",
       "date": "2026-12-12"
+    },
+    {
+      "role": "review",
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-12",
+      "pr": "PR-2457"
     }
   ],
   "current_assessment": {
@@ -52,10 +60,10 @@
     "assessment": "Given the common sum with another individual, strict parts as components and a numerically distinct cause for every whole with proper parts, prefer the source as component over the sum as source. Requiring a nonpart cause of the greatest whole excludes both cases on this domain. Withhold general exclusion on the evidence of universal supply. The split still needs a reason applicable to each quantitative part.",
     "next_test": "Test whether a real quantitative whole can change through its other parts alone while one part retains every intrinsic act. Require an independent criterion of unity.",
     "note": "docs/notes/component-dependence.md#investigators-decision",
-    "reviewed_revision": "9f36af0a47c15b8274a548631b9fe1e49ea538ef",
-    "review": "unreviewed",
-    "publication": "unpublished",
-    "evidence": "Formal revision 9f36af0a4. The component route and controls passed local Lean, binding, Comparator and NanoDa. Application to real quantitative wholes is open.",
+    "reviewed_revision": "b642b58976cf625cc5c339c814deca8a5d0f0128",
+    "review": "accepted_qualified",
+    "publication": "published",
+    "evidence": "PR-2457 and docs/reviews/pr-2457.md, qualified re-check of b642b5897. Lean unchanged since 9f36af0a4. The route and controls passed local Lean, binding, Comparator and NanoDa. The preference assumes a numerically distinct cause and the quantitative interpretation remains open.",
     "supersedes": "None. Separate comparison of component exclusion on one existence route. The modal spine assessments of the uniting cause retain their scope."
   }
 }
