@@ -2437,3 +2437,156 @@ The personal reading has the attraction of one bearer combining modal existence,
 # Re-check of 0fe9c5469 and 8afebdcb0
 
 ACCEPT. At 0fe9c5469 the handoff compares the capacity to understand on both sides. At 8afebdcb0 the Solution imports the governor module and supplies exactly the existing root and actuality projections and three rules to its identity helper. No governor hypothesis, new law, model or premise entered the proof. The reviewed Challenge and records are unchanged. Both findings are resolved at 8afebdcb0f707b48250683f5462f4d30fd55e850.
+
+---
+pr: pending
+title: Compact grades and the conditional classical source
+kind: full
+reviewed: challenge cf1a2b69141e4789e4d0dd5bdbbe9714c3d4be60 against 7497416f3c1f87dd3a39bf5dab795ea4fd20288c, integration delta fc90d960abb2bf8f7a9f4347177f4a7ff68fa7b3, re-check 9b2f1bdacfdd7ab50ec6edbcab0181b9c6c3c91b and 01247d2340c963748ee729991a1526ca443e9ee9
+reviewer: independent semantic challenger, Codex GPT-6
+verdict: ACCEPT after re-check at 01247d234
+repairs: Initial bearer, omission links and model designation repaired and re-checked. Local checkpoint, no merge reviewed.
+records: 0108a094, 1906a8d4, 215321f9, 30530a5b, 3c98ad98, 3d6d41cf, 4390e7fd, 47082626, 5a24d3ea, 5e22b975, 6adc5e96, 6b6ab9f2, 7b3f6698, 825f468a, 869993d1, 9eaeda33, 9f9a1da2, baa75abd, ea97afe9, fc7c6830
+---
+
+# Independent semantic challenge of cf1a2b691
+
+**REPAIR** for two record issues. No change to a theorem or premise requested.
+
+1. P2. The shared meaning of 215321f9 and 825f468a jumps from covering all bearers to a contradiction. An empty set of bearers admits the empty cover, whose indices supply no cycle. The antecedent in e4e6b0cd gives a comparison. The proof uses c11369aa on its higher member to start the finite argument. Include this step in both meanings and the spec.
+2. P2. The omission test 1906a8d4 and its argument 9eaeda33 link 2100cf9a, the definition of well-founded ascent. The statement `Failures` tests compactness, openness, acyclicity and possession, with no clause about well-founded ascent. Remove that definition from this test and its spec. Retain the link for 47082626, which actually negates the condition.
+3. Optional clarification. In 869993d1 the phrase “joint example” with empty causation could be mistaken for the combined application. Identify the example with the added point.
+
+## Exact inference and scope
+
+I compared the definitions, spec, typed records, Challenge and Solution in CompactGrades with the note and both application modules. The implication in e4e6b0cd retains the antecedent that some pair compares at esse. Its consequent requires a bearer with nobody strictly higher. Incomparability and ties remain possible. The earlier summary in docs/reviews/pr-2227.md names this target without a specific finding on it. The present argument keeps MORE_1, the existing MAXIMAL_IN_A_SELECTED_PERFECTION_GREATEST_6 reading and a single GradesFrame.InAct parameter (IN_ACT_4, mode open). The lexicon flag for “in act” in 5a24d3ea refers to this parameter. No formal-to-virtual inference occurs.
+
+The exact inputs to 5a24d3ea are 4390e7fd, baa75abd, 3c98ad98 and c11369aa. Compactness concerns the bearers. Openness concerns the whole lower set of each individual in that same topology. Acyclicity excludes every nonempty finite return. The possession premise covers every respect even though the proof only uses esse. No claim that all of this generality is indispensable follows. In `maximal`, compactness gives finitely many indices. Intersecting them with the bearers preserves each needed cover witness by possession. If there is no maximal bearer, every member of this inhabited finite set has a predecessor in it, contradicting well-foundedness of the strict transitive closure on the set. The proof is classical. Neither a real scale nor transitivity of the primitive comparison enters it.
+
+The recorded frontier comparison adds this support option for e4e6b0cd and leaves the new topological and cycle premises open. Result 40c055ca used 7dfa068a, c11369aa and explicit excluded middle. No strict ordering of those bundles follows from the present test. Other entries 106fce52 and 7f2d7852 use the rule for all respects or approach to a primary. Neither supplies the finite cover.
+
+## Reuse and controls
+
+CompactAncestry.access (247bdc55) uses closed ancestry cones on actual concreta and yields access from a grounding root for each. Here the open sets are strict lower sets at esse and only one maximal witness is sought. FiniteHitting (2cc72623) also uses compactness but concerns hitting sets of individuals across worlds. The new NoCycle specializes the same finite return condition as Logic.Regress.Graph.NoCycles to the grades field. It supplies no independent support for acyclicity. The helper `acyclic` uses Mathlib's transitive closure identity. The frame constructor is CartesianAdequacy.gradesOf. The two orders are ClosedGroundingRoots.Control.limitGrade and regressGrade (compare 66b54b88 and the different ancestry test 4ecf9f49). The proof invokes NecessarySupportCoverage.not_wf_of_pred directly.
+
+In 3d6d41cf all individuals possess esse, the added point dominates every natural number, and the natural numbers still ascend by successors. The comparison is nonempty. Every lower set omits the added point. The discrete natural part makes those sets open. CausesIn is empty by construction and the top has other bearers to which da09703b would apply. Restoring that causal premise therefore excludes this model. It witnesses no metaphysical verdict about an impersonal cause.
+
+In ea97afe9 the same successor chain defeats maximality under two topologies. Discreteness retains openness, while the indiscrete topology retains compactness. The two finite cases respectively permit mutual comparison and withhold esse from the sole superior. Each preserves the other three premises and the comparison antecedent. Restoring the omitted premise in any case would force e4e6b0cd by 5a24d3ea. This tests deletion from this bundle only.
+
+## Combined application and assessment
+
+ContributionDescent.actualRoot (b647e4b1) uses e3912d37, coherence, ancestry, a contingent existence fact and the support path rule. Determination includes truth of earlier existence facts at one selected start. RootDescription.ofRoot factors out the existing proof after obtaining d516423a. The old fromLocalDescent retains its original hypotheses. The new application composes 8e80f525, d8f8398f, fa9d868b, 77424256 and d04c0d70 through that factorization and identification. The same witness in da3facd6 has necessary existence relative to accessibility, uniqueness as an actual root here, eight described attributes, GOD_4 with uniqueness and the signature's attribute field. Roothood elsewhere and uniqueness among all necessary beings do not follow.
+
+The application keeps excluded middle, universal causation from maximality, existence to act, esse cause and simple priority to actual concrete ground, actuality in being, preexistence, goodness, transfer, composition and uniting cause, component exclusion, intellect, will, act priority and non-overlap, infinity, eternity, naming, its maximality converse and attribute sufficiency. It uses the world-independent fields of the grades frame and a separately supplied grounding profile. This is a worked composition. The three registered results concern the grade argument and tests.
+
+The positive instance uses ProducerTransfer.jointTest (b6870c22), the existing four-role assignments and determination via b512fc73. The recipient is absent at the other accessible world. Every role is concrete and transferAct always holds by assignment. The source causes each other role at esse. The discrete finite topology and strict ranks validate the grade hypotheses. This instance checks their compatibility with the downstream assumptions. It does not combine the two separate endless-chain tests.
+
+The strongest surviving grade rival preserves possession, acyclicity and openness while declining compactness. A bounded regrading can leave every successor comparison intact with no bearer at the bound. A strict comparison under a fixed standard motivates avoiding cycles. The transfer from greater proximity to actual possession remains disputable. The note fairly withholds a preference on comparison evidence alone and names instantiation and stability as reopening conditions. The independent burden for universal cause and the cognitive and naming bridges remains visible. These are analyst formulations with attribution deferred.
+
+I inspected the supplied successful application build, axiom reports and Comparator/NanoDa acceptance logs for 5a24d3ea, 3d6d41cf and ea97afe9. The reported axioms are propext, Classical.choice and Quot.sound. This review ran no build and makes no delivered-head CI claim.
+
+---
+
+# Integration delta at fc90d960a
+
+The imports at 7f3c82cf9 include the vocabulary, solution and worked application. The grades paragraph, shared conclusion and proposed causal test in docs/handoff.md preserve the conditional status of da3facd6 and distinguish the endless ascent model from the combined witness. No extra claim of necessity, historical identification or comparative victory is attached. The adjacent studies of joint derivation and favouring have separate reviews.
+
+---
+
+# Re-check of 9b2f1bdac and 01247d234
+
+The first revision restores the initial comparison and possession step in 215321f9, 825f468a and the spec. It removes 2100cf9a from 1906a8d4, 9eaeda33 and the corresponding spec entry while retaining the genuine use in 47082626. The second explicitly assigns empty CausesIn to the added-point example in 869993d1. Neither changes Lean or the input bundle. **ACCEPT** for the reviewed scope at 01247d2340c963748ee729991a1526ca443e9ee9.
+
+---
+pr: pending
+title: Trace contributions to existence and isolate the varying input in joint derivations
+kind: full
+reviewed: challenge 4c72734c22d62fd3762381d28d20290f59895d25 against 0fe9c5469a220a283f44c27aa71b26f6b4ed0784, re-check 13cff728bb5d2f7f500283e8dd4e54d5a4fe0970
+reviewer: independent semantic challenger, Codex GPT-6
+verdict: ACCEPT (re-check of 13cff728b)
+repairs: R1 and R2 re-checked at 13cff728b, 2026-12-12. No changes to Lean or premise lists.
+records: 5b3f21db,67b858a6,c8435a76,f7a8991b,acf344fc,0fae8c05,8a725a58,9fb7c460,b161ce36,69525fce,98c6e178,c96646f1,4db75e7e,a74388e4,b403a345,ef796578,15d6427f,2ce1f92e,4723f093,6a7cefe9,9ec0def4,b93609da
+---
+
+# Independent semantic challenge of 4c72734c2
+
+I compared the statements, argument and inference records, attempt acf344fc, spec and [note](../notes/joint-existence.md) with the actual [vocabulary](../../TruthCore/Explanation/JointExistence.lean), [Challenge](../../TruthCore/Results/Explanation/JointExistence/Challenge.lean), [Solution](../../TruthCore/Results/Explanation/JointExistence/Solution.lean) and cited earlier results. I accept the conditional consequences. Two terms in the record prose need precision.
+
+## Findings
+
+- **P2 R1**. Statement 4723f093 says “Enablers need no derivation.” The preceding sentence correctly demands every contributor. The two sets of JointGroups.Groups can overlap. A fact in both must still have a derivation when this record is used. Say that membership as an enabler alone imposes no requirement. Keep the spec synchronized.
+- **P2 R2**. The label of relation 98c6e178 names the contributor premise, which the note and 2ce1f92e use for 4723f093. The object of the test is 6a7cefe9. Keep that target and identify the additional demand to derive enablers in the label and spec.
+
+## Consequence and exact scope
+
+- **b403a345, ofJoint**. Under 6a7cefe9, keep the same selected contingent fact and all its earlier truths. Project the derivation to obtain 4723f093. Both statements are conditional on some contingent existence fact, with an existential selection inside the implication. Relation 69525fce has both the implication and a genuine separating model in 4db75e7e. This is a bare-premise strength registration. The weaker demand remains available directly.
+- **ef796578, ofContributors**. In addition to 4723f093, 9ec0def4 requires an eligible contributor for every admitted record whose effect is a designated existence fact. 15d6427f restricts each permitted existence input to a graph source. The projection retains a pair of record and effect bearer, handling even multiple assignments of one fact. Induction supplies each retained contributor. Nonemptiness gives a path to a permitted input, and the source restriction gives inclusion of the selected bearer in every solution. The path can have length zero. Earlier truth covers all earlier existence facts, including those outside eligibility. This is substantive conditional support for e3912d37.
+- **a74388e4, missingInput**. b93609da itself universally quantifies the profile data and states the hypotheses. ActualResources, RulesPreserveTruth, SourceStops, ancestry a96fb7a4, a true fact with FullSupply and one accessible failure yield a permitted input true here and absent there. Classical reasoning finds a failing member at each step. Induction preserves the failure world along the finite path. A designated existence input would be contingent and have an incoming eligible arrow. The path may be reflexive. No single varying input for all worlds follows. No contributor mapping, injectivity, global well-foundedness or general ban on primitive resources is presumed.
+- **4db75e7e, comparison**. 2ce1f92e is a closed test. In LocalDescent.Example.mixed, at false, E(0) contributes to E(1), which contributes to E(2). R(0) enables the last step. Each R(n) has a record with R(n+1). The account is Closed with E(0) alone as stop and a contributor derivation reaches E(2). The proof excludes full supply for *each* contingent existence fact by missingInput, so changing the selection cannot rescue JointAt. With R(0) also permitted, the same records yield full supply at E(2). This restores the stronger demand while retaining actual resources, preservation, ancestry and the source restriction.
+
+The route via 02ea5861 and b647e4b1 still assumes correspondence dfee0762, contingency ef6ba28b and ancestry a96fb7a4 for b19ffd92, with support paths 2aa97789 additionally needed on that route to d516423a. The support alternatives agree with the supplied frontier comparison. The diagnostics test the stronger premise. No open premise or divine identification is established.
+
+## Meanings and reuse
+
+I checked the linked definitions and disambiguations. The arena fe4b7da0 over beb654a7 distinguishes fact truth 070437c5 and FACT_VERSUS_BEARER_CONTINGENCY_1 (0671e02a) from world-relative existence f1457903, as in reviews #2428 and #2431. Bare reasons 179d4557 need no modal sufficiency. Earlier uses positive-length reason paths. The graph 1dff2d68 applies the concrete-or-contingent filter to the earlier endpoint, with concreteness supplied as a parameter under 623ddbf6. Membership in ff8bf1d7 gives no production. The note applies the structure to facts. Contributor supply c9d479bb, inductive closure aa8a8cd7 and accounted-set closure 23c2e2a9 stay separate under 79644a0a and a51b25cd. Actual truth 9cf0d91a and worldwise sufficiency 29aabc0d are stated separately. No new attribution.
+
+The closest declarations found in related records and Lean support genuine composition.
+
+- LocalDescentAt and ContributionDescent.DeterminationAt (b512fc73, 663d6bb6) supply the selection and earlier-truth pattern. JointAt and ContributorsAt instead ask for derivations over facts. ExplanatoryClosure.full_supply and full_joint in the f85ac952 module are used directly.
+- ConcreteExistentialSupply.ActualConcreteSupply (4bfd6980) takes the recorded graph of actual concrete grounds. Here projected, EligibleContributor and SourceStops connect alternative factual records and a separate stop predicate to eligible reason paths. The proof calls source_path_of_contributor_edges in the e0907d07 module and forced_iff_path from the 663d6bb6 module.
+- MissingInput differs from LinkCost (f85ac952), which assumes necessary stops, and contingentTerminus (a5046c7e), which uses global well-foundedness and yields an ungrounded fact. The new witness is tied to a specified failure world and a path to a permitted input. The contained resource model af8321b9 permits a primitive existence resource. The new control takes actual contingency and ancestry from LocalDescent.checks (cc4fc7f8), adding its own Row records and contrasting policies over the same mixed arena.
+
+## Warrant and verification boundary
+
+The regress supplies a reason for each R(n). The shared existence facts leave the whole series free to disappear at true. A primitive pattern therefore survives the local demand, though it does not account for the difference from those shared facts. The model fixes all right-hand facts to the same truth pattern as E(2). E(1) survives at true. Even with the stronger policy, sufficiency supplies no independent evidence that E(1) produces E(2). A productive reading or an explanation that allows failures despite all the inputs would need its own grounds. The provisional judgment makes this limitation symmetrical for personal and impersonal accounts and gives concrete revision conditions.
+
+I checked the matching Challenge types, comparator configurations and supplied verification logs. The logs show NanoDa acceptance for the four solutions. The axiom report lists none for ofJoint and the standard propext, Classical.choice and Quot.sound for the other three. This was a semantic review without a fresh build. Final integrated checks remain separate.
+
+---
+
+# Re-check of 13cff728b
+
+**ACCEPT**. I inspected the complete delta from 4c72734c2. The revised 4723f093 makes the exemption specific to membership as an enabler alone, preserving the requirement for overlapping contributors. Relation 98c6e178 now names the demand to derive both contributors and enablers, in agreement with target 6a7cefe9. Both changes match the spec. The Lean, premise lists, interpretation and provisional assessment are unchanged. No unresolved findings.
+
+---
+pr: pending
+title: Separate reasons for existence and favouring at one necessary concrete root (#2145)
+kind: full
+reviewed: 6f00c2ae7f0892cd0a9e3f427184e446e8f9bcc3 challenge against 0fe9c5469a220a283f44c27aa71b26f6b4ed0784, f0ae8c9b85e7b479d829af841bc1b59384d12ad5 re-check
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check)
+repairs: The assessment separates the law-explained and underived branches. Re-checked at f0ae8c9b8. Local work, no merge.
+records: 62664997, ee2384a9, 5e007fdc, d1ace087, f2d93138, a1467902, 1d4a98cf, fdae36ca, 4896e084, 91fec1d2, a89e177a, ae195465, ce0d4ffa
+---
+
+# Independent semantic challenge of value and favouring
+
+**REPAIR** at `6f00c2ae7f0892cd0a9e3f427184e446e8f9bcc3`. I reviewed both specs, the records, the note, the vocabulary, Challenges, Solutions, comparator configurations and the earlier declarations they use. I inspected the supplied frontier and verification outputs without running builds. These are analyst formulations with attribution deferred.
+
+## Finding
+
+**P1, revision condition.** In the last paragraph of “Can a law explain the bearer without guiding its favouring?” in `docs/notes/abstract-value-foundation.md`, the proposal to revise the judgment even if the law explains existence leaves out the effect of that very explanation. In row four with realm items, both bridges hold and 65805e5a fails. A distinct law explaining existence defeats 4896e084. Identity of the facts supplies transfer alone. State what further evidence about the locus would change the judgment in this branch. Reserve exclusion by the two bridges for the inclusively underived bearer.
+
+## Inference and scope
+
+I accept the proof of 1d4a98cf. Argument 62664997 and inference f2d93138 preserve the four hypotheses of `noIndependentStandInOfUnderived`. At any bearer of a favouring, ae195465 identifies that bearer with the selected individual. For any scenario and absent input, independence of its assigned item triggers ce0d4ffa. The resulting reason differs from the bearer's existence fact. By 91fec1d2 the same reason at the same world explains that existence fact, contrary to 4896e084 by law 7 of af35091a. The latter premise includes truth of the existence fact and permits a self-reason. Neither necessity nor uniqueness of a concrete root does this work. The supplied frontier comparison reflects precisely this conditional route to 65805e5a with all four inputs open. Removing the old connection plan is justified.
+
+The comparator also names `atSelectedBearer` and `transferOfIdentity`. Restricting possession in the conclusion leaves the other bearers free and drops ae195465. The independent item premise still ranges over all bearers. Rewriting the fact for each held profile justifies transfer under identity, with no inference of identity from shared truth. No claim of minimality for all four hypotheses follows. The reason is SUFFICIENT_REASON_3 (179d4557) in the arena fe4b7da0. The abstract fact map is supplied. Adequacy for a real favouring is explicitly open. No injectivity, factivity, causal action or necessitation of reasons enters this proof. The quantifiers permit no favourings, several profiles, or candidates outside comparisons. The stand-in reading uses abd8cfa4, 3aba5f19, fae7bbb8 and b28d7e04. Independence fcfb7a8b excludes generic containment c917dda9 and production b71adcba, preserving the distinction in 4c3751a6. Excluding independent items still permits merely produced ones.
+
+## Controls, rival and reuse
+
+I accept fdae36ca, the closed control a89e177a under ee2384a9 and d1ace087. The comparison with 72b709be tests 65805e5a as a1467902 says. The permissive law is compatible with either locus. It is not the negation of the exclusion.
+
+- The control reuses `ValueSelection.Example.changing` (bc9351ac), changing membership and the ontic frame. The actual order ties c and d above z and omission. At false, c includes true and false. At true, d retains true alone. Both worlds are accessible. `valueNecessitated` in af35091a uses REALIZATION_LAW_2, existence through realization and common membership. Actual grounding at false singles out true among two stipulated concreta. This use respects 52352824, 38b92bb6 and the concrete reading in 623ddbf6. It supplies no reason edge by itself, as required by finding 7 of the earlier foundation comparison review.
+- `OneFavouringRealization` in the family of 22ee1b3b constrains profiles per admissible set. The new ae195465 constrains bearers per domain. `ActualRootsHaveOwnFavouring` in the family of 30c6f4c5 runs from roothood to possession. Neither identifies all favouring bearers. `NoIndependentStandIn` in 1895c9f3 and the root-restricted application in 19d5872a do not connect items to an arena's reasons. The new bridges connect absence and independence to a profile fact and that fact's reasons to existence. They use `UnderivedInclusivelyAt` and compose the earlier law directly.
+- `axiarchicControls` (1895c9f3) and `ggBetter` from the joint foundation controls supply the two assignments and good-general profile. Variation scenarios differ from population worlds. Presence is always false and only true holds a favouring, namely better. The constant profile fact token works on that restricted application. Generic containment of each inner item and independence of each realm item follow from the concrete item constructors and the definitions of containment and production. Item realization and BECAUSE_OF_GOODNESS_2 sensitivity do not demonstrate awareness. I checked this against the declarations, independently of the summary in the review of #2175.
+- The new fact carrier separates the permissive law and the held profile from existence and realization of c. The rooted control of af35091a lacks these independently switchable edges. The rank places the law below the common member's existence and favouring, then the exercise and the companion's existence. Factivity holds everywhere, well-foundedness and the contingent PSR at false. For 769f6038 the exercise carries the companion's existence. For 9fbbce8d the common member's existence explains that exercise and the separate `rootCauses` assignment supplies the cause of esse, as in 4610af54. This structural exercise reading leaves its real application open.
+- In the realm assignment, admitting neither reason, the favouring reason alone, or both reasons defeats respectively ce0d4ffa, 91fec1d2 or 4896e084 while retaining the other premises and violating the conclusion. With inner items the guidance condition holds vacuously. The first row then satisfies the whole bundle with a genuine held profile. The omission tool's unsupported existence map in attempt 5e007fdc supplies no negative evidence. The specific Lean control supplies the tests.
+
+The strongest impersonal account here lets a law and common membership settle existence while an intrinsic capacity orders externally supplied terms. The model fixes the ranking and varies admitted reasons. That tests formal freedom. It gives no account of why a capacity tracks value, a question shared with a personal selector consulting an independent standard. The panel example distinguishes explanatory roles without imputing acquired training to a necessary individual. Location alone gives little support for guidance across candidates that never enter a comparison. No source attribution, independent warrant for the bridges, recognition of contents or establishment of a case premise follows.
+
+---
+
+# Re-check of f0ae8c9b85e7b479d829af841bc1b59384d12ad5
+
+**ACCEPT.** Only the closing assessment changed. It now retains row four as a counterexample to exclusion when the distinct law explains existence, asks for separate evidence of the locus there, and conditions exclusion at the selected bearer on 4896e084 and both bridges. Identity can supply transfer alone. The broader scope restriction remains explicit above. The finding is resolved. No proof, configuration or record changed. This acceptance concerns the reviewed semantic claims and leaves final verification and integration to their respective checks.
