@@ -1,6 +1,6 @@
 {
   "id": "5034ce1d-b02a-4c5e-a24d-ee52acb59f2f",
-  "label": "Compare a source with a boundary allowance and a permitted input at a recipient in the existence argument",
+  "label": "Test the restriction to sources at fixed output and allowance",
   "subject_kind": "argument",
   "subject_id": "ce94a2d2-63ec-41e8-885c-bee34c03665a",
   "predicate": "tests",
