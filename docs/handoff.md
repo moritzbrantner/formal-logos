@@ -21,10 +21,13 @@ output through population. For `b26c10a0` start at `b0e72763`.
 Check for independent evidence that the source supplies the operative
 power when a secondary specifies this effect.
 
-For local integration on `research/foundation-comparison`, import
-`TruthCore.Explanation.InquiryAccuracy` from `InquiryPresence` and
-remove the latter’s duplicate definitions of `accuracy`, `Permitted`
-and `AssentRequired`. The namespace stays the same.
+The [local assignment check](notes/root-judgment.md#local-assignment-check-on-transfer)
+at `5b5e80fc1` keeps the producer's skill rank. Adding source credit
+at both lower ranks still leaves the producer's own skill outside
+transfer. Check this case before assigning further work on the
+recipient. Local integration shares the three accuracy declarations
+through `InquiryAccuracy`. The assignment check is outside the PR
+and registered results.
 
 Two connections remain planned. For `ab5182f4` → `f56b2ee7`, show how
 a gain over suspension gives an applicable consideration without

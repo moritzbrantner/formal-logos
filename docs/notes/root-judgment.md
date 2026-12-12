@@ -185,3 +185,49 @@ the sustaining source supplies the power actually used in that
 exercise. A secondary could specify the effect even if the primary
 supplies that power. Check whether any proposed evidence already
 assumes the disputed causal credit before extending the graph.
+
+## Local assignment check on transfer
+
+This [worked application](../../TruthCore/Results/Causality/RootJudgment/Applications.lean)
+at `5b5e80fc1` on `research/foundation-comparison` is a local Lean check
+outside the registered results. Do not assign a worker merely to show
+that the source helped cause this recipient's skill and expect that to
+restore `0b0d4c5e`.
+
+Start from the [four-role rival](perfection-return.md) `b0e72763`.
+`PerfectionReturn.checks` supplies the old background, and
+`ProducerTransfer.namingScope` already gives the naming rule on that
+table for any predicate. The old positive table changes the skill
+ranking. Try a more favorable attribution **at the rival's ranking**.
+Use the same one-world population and grounds at being for both
+trials. The supporter is a component of the producer and has a distinct
+cause. Keep all earlier causal work, including the producer's skill
+contribution to the recipient. Give the source credit for skill at
+both the recipient and the supporter in the second trial.
+
+`application` checks all ten other inputs of `5cfae543` in both trials
+with excluded middle supplied. Each has an actual root. In the second,
+among the other individuals the only missing attribution to the source
+is the producer's skill. The source would have to outrank the producer
+in skill to cause it under `d5a94eb1`, contrary to the stipulated order
+(`producer`). This extra law is retained in the test. It is **not** a
+premise of `5cfae543`. Transfer fails, there is no full descriptor
+witness and the naming implication holds even for the empty predicate.
+Thus even ¬¬P fails for that predicate. No such interpretation gives a
+reason to think the intended predicate empty. The models test sufficiency
+and do not explain how the new contributions are made.
+
+**Decision for the next assignment.** Favor the narrower claim of a
+contribution where actual productive input is established. Suspend the
+step from one contribution to universal transfer. The [response
+test](response-variation.md#return-to-the-investigator-and-the-parent)
+already separates loss of a response from credit for its content. A
+useful test must also cover the producer. Seek a reason independent of
+transfer for the source to have causal responsibility for the producer's
+own skill. Distinguish giving a capacity from possessing greater
+proficiency, and ask whether `d5a94eb1` fits this very sense of cause.
+The [no-return comparison](perfection-return.md) already treats the
+opposing rankings. Repeating that implication supplies no new evidence.
+A reason to drop the comparative rule alone would remove this obstacle
+without establishing transfer. Neither the empty predicate nor this
+local test changes the reviewed conditional assessment above.
