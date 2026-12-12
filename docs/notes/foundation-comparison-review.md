@@ -3600,3 +3600,163 @@ The formal extension premises of `CapacityModes` drop out. Only simple priority 
 The strongest rival at this last step grants the source's cognition and the whole appraisal. Truth and adequacy can govern assent while the attitudes toward possessing that understanding tie in preference. An already informed source has no deficit to correct, so a learner's pursuit of an explanation supplies no discriminator here. This leaves an account of end-directed activity open. A useful next test would hold knowledge, successful production and possession fixed and ask whether an independently specified feature of the source's own operation distinguishes welcoming understanding from correctly judging its worth. Another description of the same strict preference adds no evidence. Upstream the distinction between supplying the means of understanding and exercising it still bears on transfer.
 
 I inspected the delta, imported declarations and proofs, the linked assessments, prior self-question review, retrieval and review evidence, and supplied logs. The direct check log was empty. The build log reports the module built successfully. The axiom report lists propext, Classical.choice and Quot.sound for the composition and positive application and no axioms for the contrast. Certification of registered components is separate. This read-only semantic review ran no build or certification and makes no attribution claim.
+
+---
+pr: pending
+title: Necessary existence of the actual root from subtraction at the base
+kind: full
+reviewed: challenge 932ace8de4dc59e511334242a1dc0492cdba0ce6 against 341cfd728e7f4c13cc734224657b51956d00dfe8
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (initial challenge 932ace8de)
+repairs: none required in the reviewed revision
+records: 05d9df21, 0a8717bd, 218f7a21, 7cb42280, 8fa45040, a5846e8d, 6f76ba3d, 3e18234a, 8ce9ceed, 935227a1, 97f4cd1b, cd28a512, dc35c796, f43fc8c7, 07a951ee, 0a63517d, 25b46386, b0084efa, b60c738a, df826e27, 5d0b5a12, a44c82d1, c4380dde, d917491e, 68b83e12, 7d139bae, a2d34789, add685e2, bee6a6e8, ff98100c, 022a9a8e, 676be138, 9aefcf52, a2f4b6f0, bba0b10d, c456e691, eb40e1f2, f3ad3a92
+---
+
+# Independent semantic challenge of 932ace8de
+
+**ACCEPT. No P1 or P2 findings.** I accept the conditional handoff, the assessment in `root-replacement.md` and attempt 6f76ba3d. The gain for d516423a is a sufficient route to the necessary existence of the very individual that is the unique root here. Its root status elsewhere and the independent warrant for unrestricted subtraction remain open. The application toward da3facd6 tests joint satisfiability in one assignment.
+
+## Scope of the modal conclusion
+
+`ActualRoot` requires an existing concretum with no existing concrete ground at the selected world. The carrier and classification as concrete are fixed. Existence and grounds vary. At 68b83e12 the inputs are excluded middle ee4ab504, unique actual root 7ab0ddcb, supply a2f4b6f0, reflection bba0b10d and subtraction here 022a9a8e. Excluded middle applies to existence of the selected root at an arbitrary successor. In the negative branch, subtraction gives a possibly different successor losing it. Every concretum there exists here. Supply provides a local root there, reflection brings its root status back here and uniqueness identifies it with the missing individual. This proof uses neither repeated accessibility nor global well-foundedness. The prohibition on loss without newcomers already follows from uniqueness, supply and reflection.
+
+The argument gives no persistence of a particular grounding relation. Consider `RootCoexistence.Model.demotion` from the false base in 2841d32b. The sole actual inhabitant survives at true and is then grounded by a newcomer. Only the base is subject to supply and reflection, and there is no possible absence of its sole inhabitant. Reversing the base as in a2d34789 makes the dependent survive alone, defeating reflection. These directions matter for the note's distinction between existence and role.
+
+The reuse is substantive. `SubtractionArgument.subtraction` (6aba0bb4) iterates subtraction toward possible emptiness given further premises. Here `necessary` uses its original `SubtractableAt` once. `RootCoexistence.necessary` (9cef874e) uses a meeting world. Its `Local` gives supply by add685e2 and its `Stable` yields the required backward implication in `fromLocal` with reflexivity. That application also uses excluded middle and takes subtraction throughout down to the base. The converse to the supply projection fails in `pair false` from a singleton base with the two-root world accessible. The failure concerns local uniqueness, even though every population there is inhabited.
+
+## Finite avoidance and the rival
+
+In c456e691 the quantifiers run over each actual concretum with an accessible absence and then each finite set of concrete candidates absent here. The selected world can depend on both. Subtraction gives this directly (ff98100c). The reverse argument (bee6a6e8) uses compactness of each accessible absence set f3ad3a92 and openness of each outsider's existence set in the same topology 676be138. The nearest prior compactness arguments, `CompactGrades.maximal` (5a24d3ea) and `CompactAncestry.access` (247bdc55), concern bearers and their grades or ancestry. The new `listOfCover` applies the finite subcover theorem on worlds, indexed by outsiders.
+
+In 7d139bae the hypotheses are inside `Cover`. Possible loss ensures a nonempty case. Uniqueness, supply and reflection force some newcomer in each loss world. The topology bounds the options by one finite list covering all such worlds. This step uses classical reasoning and assumes no avoidance. It does not select a common individual or say which, if any, newcomer is a root. `disjunction` realizes two mutually exclusive replacements, each avoidable singly. Each is a root where present in that particular assignment. The proof of the general cover uses only presence.
+
+The strongest rival grants a source in each world while allowing mutually exclusive populations. Even local uniqueness and stability survive in `exchange`. Any finite list can be evaded by taking a larger index, but removing all alternatives would violate the occupancy rule. The discrete topology loses compactness and the indiscrete topology loses open arrival. In `swap` both topological conditions hold and finite avoidance fails. Restoring both topological premises to finite avoidance gives subtraction, ruling out loss under the other assumptions. Restoring supply to an accessible empty world is impossible. In `omissions` the two-root case instead loses actual uniqueness. The spare assignment permits both a disappearing dependent and an arriving outsider while satisfying the positive package. The controls separate these conditions without adjudicating which populations are metaphysically possible.
+
+## Application and assessment
+
+In `Applications.lean` lines 38–52, reflexivity permits supply here. `SourceGrades.common` (b2110fd9) also uses existence in act, the esse cause to concrete ground bridge, composition, weak connection and local joining. `ActualCommonRoot.uniqueRoot` (1cc6015e) then yields uniqueness. Under the same common coverage, c464fee9 converts necessity into shared start and retention. Feeding these back through a5b6f609 in `SelfQuestion.fromGrounding` adds no independent support.
+
+In lines 127–217 every natural number exists at true and zero alone at false. Both worlds access each other. One is genuinely absent at false. There are no outsiders from true, so open arrival is vacuous and every possible loss already has no newcomer. Compactness follows from finite worlds. Zero grounds the positive numbers here. The act and grade data describe the base. A universal causation instance supplies connection and joining through `MaximumCausation.converse`. The two-world example does not test the independent motivation for those graph conditions or extend the recipient and cognitive requirements to a world with zero alone.
+
+The application calls the prior self-question proof, including the recipient at 1, transfer of wisdom, exercise and cognitive grounding, recognition of intellect, the responsive appraisal and recognition of will. Apprehension includes both signs, evidence is stipulated through correctness and uptake, and the same preference comparison is used throughout. Naming, maximality of named bearers and the attribution rule remain in force. Zero receives the name and the nine attributes in this assignment. Requiring a distinct actual recipient in the second world as well would exclude this example.
+
+Removal of optional additions has a positive rationale where an independently sufficient basis remains. That rationale does not cover removal of the basis itself. The rival owes an account of why habitation requires some source yet permits exchange. A discriminating next test is whether independently motivated restrictions on descriptions of admissible worlds preserve habitation under the joint limit of finite exclusions. If they force a finite cover, the further question is joint exclusion of that list. Separate exclusions fail to settle it, as `disjunction` shows. The assessment appropriately withholds independent warrant for the unrestricted principle.
+
+I inspected the revision delta, declarations, Challenge and Solution, applications, records, attempt and cited prior results directly in Git. This is a read-only semantic review. I ran no builds or certification and make no source attribution or closure claim.
+
+---
+pr: pending
+title: Test pair recording at a persisting root with fixed powers
+kind: full
+reviewed: challenge 7ce715fac6d11f051072c7f581d86eec62636420 against 341cfd728e7f4c13cc734224657b51956d00dfe8
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT
+repairs: none required in the reviewed revision
+records: 4302c131, 668676cd, e8d7ce4b, 0030b82f, 8c9f34ce, 948e0d34, b9df37bd, 11f26807, 1af040b2, 76f8eff8, 857c1ca3, 03f13922, 73d59a84, a5cb1f6c, f14662b9, f634bed5
+---
+
+# Independent semantic challenge of 7ce715fac
+
+**ACCEPT. No P1 or P2 findings.** I accept the conditional handoff, `stable-exercise.md` and attempt 0030b82f. One root can keep the selected powers and encounter every individual object while changing which pairs occur together in an operation. Different tokens occur. The objects of each token are fixed. The switching example fails shared exercise under every indexing compatible with the specified token identity. The separate equivalence in `criterion` assumes shared exercise.
+
+## The two routes to 2eee0ea0
+
+`Inventory` (73d59a84) reads the pair entries of a fixed nature as capacities. `Trials` (f634bed5) equates each such capacity where the individual is a root with a joint occurrence somewhere in the comparison where that very individual is a root. The range is the selected world and its successors. The ability is thus constant across that range of root occurrences, and each ability finds an opportunity somewhere. Neither follows from CAUSAL_CAPACITY_VERSUS_ACTUAL_EXERCISE_1 (8ce4f4d6). The closest earlier law, `InnerIndividuation.RecordsPairs`, concerns joint occurrence right there. It leaves the outward part of the list unrestricted.
+
+**857c1ca3** (e8d7ce4b, 948e0d34) uses recurrence of an occupied index (f14662b9). It need only recur where this bearer is already a root. For the new occurrence predicate in `byRecurrence`, each token comes from some such world. The bearer and index conditions in `OperationAt` (9f2678f7) can be carried back to that world. Intrinsic realization (9e93f3be) therefore puts each realizer among the very same bearer's world-independent constituents. Simplicity there (4c69080f) and injectivity on bearer, index and complete immediate realizer (256dda95) permit `IntentionalUnity.localOperationUnityLaws` (b1da92ca) to identify the two tokens. Applying this result to a union assumes no joint occurrence of all its members.
+
+**76f8eff8** (668676cd, 8c9f34ce) keeps inventory, trials, simplicity, realization and identity. In place of recurrence it uses `SinglesActive` (03f13922) and `SharedExercise` (487cca9b). A joint occurrence somewhere witnesses both diagonal capacities here. Each gets exercised here. A common index for this pair then lets b1da92ca identify the two tokens locally. In both routes a local joint occurrence supplies its own trial witness. The converse in `Applications.criterion` needs only inventory and pair recording to recover individual exercise. This is a conditional equivalence under the stated background. No global index for all objects follows from the pairwise premise.
+
+`InnerIndividuation.necessary` (1ef1cd13) still uses shared exercise even on the first route. Its other inputs include actual root existence dc397705, incommunicability 2344542e, agreement of basis with nature 48d5af1b, matching c85f8d26 on the reduced list and separation f7ba225e on the full one. Repeated inputs provide no independent support. The conclusion d516423a leaves uniqueness, grounds elsewhere and divine identification open.
+
+## Witness and strongest rival
+
+**1af040b2** (4302c131, b9df37bd, a5cb1f6c) tests 2eee0ea0 via 11f26807. Unlike the alternating bearers of 28ca9a01, the same ungrounded individual `false` alone exists in both worlds. The signal dispositions come from `PowerIndividuation.tests` (d846d2a4). These are separate trial roles. No receiver in the ontology or causal dependence of grouping on signal is inferred. The ability table uses shared row or column independently of the selection. The first row contains two objects that belong to different columns. A world-independent dictionary would have to include and omit that entry. Identifying indices by the second coordinate keeps them occupied but gives two tokens the same triple. With all operations active, recurrence and recording hold while opposite corners still defeat shared exercise.
+
+`Repeat.compare` restores shared exercise with one token per world. The index changes. Keeping the second object gives recording without recurrence. Omitting it loses recording at unchanged ability. `Repeat.application` with retention uses 1ef1cd13 in a table already guaranteeing persistence. These controls answer the earlier challenge about a single bearer without establishing the metaphysical completeness of the unit realizer.
+
+The strongest rival allows an invariant intrinsic activity with different external connections. A receiver can group the same signals in different ways. That explains a variation in relational descriptions while leaving the source's own comparison to be accounted for. `ObjectOf` (31afdf5a) supplies incidence alone. The table supports neither a verdict about apprehension nor a defeat of the proposal that fully internal exercise belongs to the bearer's standing actuality. I would test whether grasping which terms are related requires a difference in the source's own realization with external routing fixed. Until that is settled, counting constituents gives no independent reason to choose the exercise indices.
+
+I inspected the original delta, declarations, Challenge, Solution, applications, records, spec, comparator configurations and prior evidence. This is a fresh read-only semantic review. Attribution is deferred. I ran no builds or certification and make no claim of frontier establishment.
+
+---
+pr: pending
+title: Test whether sustained understanding reveals a preference at possession
+kind: full
+reviewed: challenge e0fe384b55764d57e777e8f48f42b6d750f2abdc against 341cfd728e7f4c13cc734224657b51956d00dfe8
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT
+repairs: none required in the reviewed revision
+records: 37045d9a, 5675d940, b1d035cb, 06b83b63, 0ad280b1, 1500b939, 8b1788fe, ac27db86, b95219cd, 01aa1a89, 34ff82af, 6c34bf2a, a4be59b3, a73bf821, 47fcd035, 56d23ba0, 591492fd, c93477ad
+---
+
+# Independent semantic challenge of e0fe384b5
+
+**ACCEPT. No P1 or P2 findings.** I accept `sustained-attention.md`, attempt 06b83b63 and the conditional handoff. The strict preference follows given fit to preference and the loss on other criteria. The same stipulated exercise table admits direct conformity as a different standard with flat preference. Fit alone gives no account of what moves the source.
+
+## What the proof uses
+
+**a4be59b3** (37045d9a, b95219cd) gives b4351980. At each GOD_4 bearer and its selected form, 56d23ba0 requires availability of the actual exercise and some admitted assessment under which no available exercise at that outcome strictly improves the pair of other criteria and preference. Under each admitted assessment 591492fd supplies an improvement on the other criteria alone. Use the assessment witnessing fit. An alternative at least as preferred would preserve that improvement in the product order, contradicting fit. The natural-number ordering of `pull` makes the actual attitude strictly preferred to this alternative. The conclusion retains an existential pair of attitudes at that form. It designates no preferred act across all assessments and asserts no existence of a bearer.
+
+The earlier `AppraisalInclination.Comparison` supplies judgments and preferences. `Exercise` adds actual and available operations, their outcomes and expressed attitudes, and the admitted assessments with scores. Availability of an operation and availability of retaining the good in `Matched` (99f1191f) are different facts. Equal outcomes as equal understanding, possession and relevant effects, and the mapping to attitudes, require interpretation. No sequence of attention over time is encoded.
+
+**6c34bf2a** (b1d035cb, 8b1788fe, c93477ad) tests b4351980 via 34ff82af. Given availability of the actual exercise, fit (1500b939) with zero preference is classically equivalent to failure of loss (0ad280b1). Any standard fixed by outcome also excludes loss when it fits. If the actual exercise alone is available at its outcome and an assessment is admitted, loss would require strict improvement over itself. With no admitted assessment loss is vacuous and fit fails. The nonemptiness condition matters.
+
+## Comparison and reuse
+
+**a73bf821** (5675d940, ac27db86, 47fcd035) tests the same premise via 01aa1a89. The proof uses `ParetoDominance.StrictlyDominates` (c5a0af88), `rotProf` and `assessmentControls` from the work behind c436bc35. Operation 1 improves on 0 under true, operation 2 under false. No single alternative does both. `CertifiedDominated` (4660e1f3) would supply a uniform witness. `WeakUniformSomeStrict` compares a fixed pair with strict improvement under some assessment. `CertifiedUndominated` forbids improvement under every assessment. Here fit needs one assessment and compares a product, while loss permits a different witness for each assessment.
+
+Both alternatives meet the second respect and lose the first. The responsive ranking rewards the first. The indifferent assignment flattens both rankings and preserves the judgment sets. Its preference fails fit with these alternatives. Direct comparison by inclusion still fits because neither alternative preserves the first respect. This standard varies at the same outcome. The common data are the exercise table and judgments, with no observation of motivation assumed. When only 0 is available the flat ranking fits too.
+
+`application` uses the named bearer `true` in b62483ef. `willFromResponse` (38639f60) needs intellect 29818edd, appraisal and matching 63d70dc0, no reversal 67be00b6 and recognition 6f3f1c14 alongside b4351980. Under matching and order, 1ffc8404 gives rest (6d10034e) from the strict pair. Recognition links appraisal and inclination at one form. Whether preference answers to the good because it is understood stays open. HAS_WILL_1 in 66aecdd7 concerns possession. The positive row assigns will by `goodOwn`, the negative rows by `noWill`. Failure of a strict pair does not entail absence of will.
+
+## Warrant and next test
+
+A task of checking a proof can require attention to the grounds of each step even after its conclusion is known. This makes direct conformity a serious competitor within the task and leaves undertaking the task unexplained. A fully informed source with a single necessary exercise lacks the finite thinker's interval to free for another project. The rival still owes necessity and accuracy. I accept withholding a preference between these accounts on continued exercise and correctness alone. Reopen on a feasible improvement for this source at fixed understanding and effects, with independent grounds for excluding direct conformity. Otherwise test for independent evidence of the source adopting an end toward another.
+
+I inspected the original delta, definitions, Challenge, Solution, applications, records, spec, comparator configurations and prior evidence. This is a fresh read-only semantic review. Attribution is deferred. I ran no builds or certification and make no claim of frontier establishment.
+
+---
+pr: pending
+title: When a giver’s own understanding of giving identifies the giver
+kind: full
+reviewed: challenge 821bc92cb9dae8825d88cc50c12c8e30c5762313 against 341cfd728e7f4c13cc734224657b51956d00dfe8, repaired at b7a0458d2a69123bf08c02997228dd2c4ed94300
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT after repair
+repairs: P1 on candidate sets and the content of fidelity resolved at b7a0458d2
+records: f4b8e934, 5599b191, 8ac360b6, 5ded0875, e4756cd5, 35410b7a, 2e5be333, fdea3050, 824b7d3d, 721c403d, c751f318, d3d9cd29, a5081e66, 67e8878d, 82959374, bbc437f6, 56070bb0, a2c88ad4, 00d02e10
+---
+
+# Independent semantic challenge of 821bc92cb and repair b7a0458d2
+
+**ACCEPT after repair. No outstanding P1 or P2 findings.** I accept the conditional handoff, `giver-access.md` and attempt f4b8e934. A wise pure-act giver can have a grounded true thought about itself through a description of who gives esse. Actual uniqueness of the giver leaves open whether the giver can distinguish that individual in thought. The conclusion requires neither a first-person presentation nor an answer about the thinker's own dependence.
+
+## P1 resolved in the records and spec
+
+At 821bc92cb, 721c403d and c751f318 allowed the reading that at most one **bearer** belongs to both sets. The wording of 5599b191 and 8ac360b6 repeated that restriction. In the coarse case there is just one bearer. Taking the left set twice would satisfy this test even though both source and supporter survive. Lean requires `(S ∩ T : Set B).Subsingleton` over the entire carrier. The repaired wording requires at most one member of the intersection, including candidates who do not give. The sets may coincide.
+
+The old description of fidelity at d3d9cd29 and a5081e66 could also make membership in the role itself a condition of admission to the set. The repair states the existential and universal parts of the content both as apprehended and as true. Membership of non-givers is unrestricted. I checked the corresponding spec changes. The proof, comparator inputs and comparison cases are unchanged.
+
+## Dependencies and scope
+
+For `roots` in `GiverAccess/Solution.lean` (5ded0875), fix an actual concrete root at w in PURE_ACT_1. As in 9f67ce0b, 8bc0c8d1 supplies a distinct actual concrete participant in act at esse with wisdom. The root gives it esse efficiently and totally. Preservation 191395d0 and purity 44e39691 give the root this determination. These premises do not transfer the recipient's thoughts. The efficient restriction of the grades frame and the additional totality predicate at esse define the givers (a2c88ad4). No equation with grounding at w enters the proof.
+
+Access 721c403d applies to each such wise pure-act giver for a recipient in act at esse with participated esse. It supplies actual grounded apprehension of both restrictions. Integration 67e8878d requires grounded uptake of the intersection by the same subject for the same recipient. Fidelity d3d9cd29 applies to this joint content. Its inclusion clause puts the original giver in the intersection. Reference bbc437f6 makes the content about and correct of that very giver. This last rule applies even apart from uptake. Its descriptive interpretation remains open. The function assigning contents to recipients and sets makes no distinction between presentations of equal sets and need not be injective.
+
+This supplies the witness for NOESIS_2 (e1c85e81, review #2422) in 00d02e10. The condition quantifies over actual roots and supplies no root. The proof avoids the opposed answers and exercise rule of the earlier route. It gives no ordering of the two bundles by strength. For 29818edd via 01a7d598 the necessary first pure-act witness 593d7307, reach 75974d26 and recognition 8ba44d60 remain essential inputs of that derivation. No naming or establishment follows here.
+
+## Two directions of the uniqueness test
+
+In `GiverAccess/Applications.lean`, `oneGiver` uses fidelity on each restriction separately. With the qualifying giver and recipient fixed, every efficient total giver belongs to both sets. This excludes a second one even before integration. Mere existential reports could have different witnesses. Totality alone says the giver needs no co-cause.
+
+For the converse, 2e5be333 tests 00d02e10 through fdea3050. The four roles are actual and concrete at the base. Source is the root, potency is empty and the totality predicate singles out its giving to producer. Grounded uptake of the left restriction is present throughout. In the coarse case every admissible restriction containing source includes supporter by `CorrectionCriterion.characterization`. Even with integration there can be no isolating pair. In the separate case the right observation groups source with recipient. The two restrictions isolate source together, but a grounded singleton cannot be expressed through either observation alone. Closing the range under tests of the pair restores joint uptake and the positive inference.
+
+These are structural witnesses. All subjects apprehend all permitted restrictions for producer and basis is assigned by uptake with source membership. The model stipulates cognitive grounding. It cannot explain how a subject acquires it. In `recipientOnly` the paired tests and basis remain available. Fixing reference exclusively to producer and restricting correctness accordingly defeats both reference to source and self-knowledge there. The single-referent principle works here because the referent is already fixed to the distinct recipient.
+
+## Warrant and next test
+
+Distinguishing an initiator's contribution from a relay's can require tracking whose contribution it is. This gives a reason for descriptive reference when identification is part of the task. The rival can explain what is received and by what operation even if exchanging suppliers would leave that account unchanged. This explains the failure to identify an agent without assuming any actual ultimate source is replaceable. Even a unique satisfier may occur only in a predication about the recipient. The controls grant cognition throughout and leave the impersonal alternative to subject-owned transfer open.
+
+Hold delivery and execution fixed and ask whether understanding who directs the operation requires tracking who sets its end. Check separately whether any distinction this requires identifies the bearer in the subject's own thought. A rule distinguishing roles alone leaves the substitution problem intact.
+
+I reused the supplied binding and Comparator/NanoDa evidence for 5ded0875 and 2e5be333 and the corpus and regeneration checks for the repair. The two applications are Lean lemmas outside those registered results. This review adds no certification or source attribution.

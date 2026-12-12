@@ -27,15 +27,10 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-Test whether understanding the giving of esse to another requires
-grounded apprehension of oneself as the agent. This could suffice
-for `NOESIS_2` even without knowledge of one's own independence.
-For will, test whether an intrinsic standard of successful understanding
-requires a difference in the subject's own response to its possession.
-For root identity, hold one bearer and its powers fixed across worlds
-and vary which objects a single operation concerns. For X1 distinguish
-owning an assessment from producing its verdict with complete
-information. Keep #2145 lanes 2–5 deferred.
+Test whether combining possible absences supplies subtraction and
+whether a finite set of alternative roots could suffice without
+uniqueness. For cognition, distinguish who sets an end from who
+executes it with the same effects. Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -448,3 +443,59 @@ understanding. The contemplative alternative grants understanding
 while denying an inclination. These are different challenges to the
 argument. [Independent reviews](notes/foundation-comparison-review.md)
 record the scope corrections and the conditions for revisiting them.
+
+## Replacement, exercise and self-knowledge
+
+On `research/foundation-comparison` through `4c7b05d00`, the
+[reviewed results](notes/foundation-comparison-review.md) extend the
+preceding comparison. The following support is conditional.
+
+* [Replacement](notes/root-replacement.md). With one actual root,
+  excluded middle, subtraction here (`022a9a8e`), supply (`a2f4b6f0`)
+  and reflection (`bba0b10d`) in accessible populations without
+  newcomers, that individual exists throughout (`68b83e12` for
+  `d516423a`). Its role elsewhere with newcomers remains open.
+  Compact sets of worlds of absence and open presence of outsiders
+  turn avoidance of each finite list into subtraction (`bee6a6e8`).
+  Under those topological conditions, uniqueness, supply and reflection,
+  a possible loss forces a finite disjunction of new occupants
+  (`7d139bae`). Neither particular replacement need be compulsory.
+  The [worked example](../TruthCore/Results/Causality/RootReplacement/Applications.lean)
+  carries one witness through shared start and retention to the
+  classical description using the earlier grounding and attribute
+  assumptions. It has no outsiders. Giving and cognition are local.
+* [Stable exercise](notes/stable-exercise.md). Fixed powers and trials
+  can coexist with different groupings by changing which tokens
+  occur, keeping each token's objects fixed. This violates shared
+  exercise. With inventory, trials, simplicity, intrinsic realization,
+  token identity and shared exercise, pair recording (`2eee0ea0`)
+  is equivalent to exercising every diagonal capacity. The alternative
+  route uses recurrence of occupied indices (`857c1ca3`, `76f8eff8`).
+* [Sustained attention](notes/sustained-attention.md). For the same
+  assigned outcome, undominated exercise including preference under
+  some admitted assessment and loss on other criteria under every
+  admitted assessment entail strict preference (`a4be59b3` for
+  `b4351980`). A sole available operation defeats loss if an assessment
+  is admitted. Observing only one operation does not suffice.
+  Direct conformity with indifferent preference fits the same exercise
+  table under a different standard. Fit leaves motivation open.
+* [Giver access](notes/giver-access.md). Result `5ded0875` for
+  `00d02e10` takes `8bc0c8d1`, `191395d0`, `44e39691` and grounded
+  access to restrictions that isolate at most one candidate across
+  the whole domain (`721c403d`), fidelity (`d3d9cd29`), integration
+  (`67e8878d`) and reference (`bbc437f6`). Uniqueness among actual
+  givers cannot supply this discrimination. Descriptive self-knowledge
+  leaves first-person recognition and knowledge of independence open.
+
+The positive routes above have substantive conditional support.
+`add685e2` registers a strength relation (`registration_bare`) and
+`ff98100c` returns to its input (`loop_back`). Neither adds warrant.
+The controls test scope. The argument still needs a reason to rule
+out a required role with substitutable occupants. The infinite
+exchange model shows how each finite exclusion can work while joint
+exclusion fails. A reason that admissible limits preserve habitation
+would change that assessment. I give more weight to an account on
+which a source identifies its own contribution when it must distinguish
+it from substitutes. Explaining receipt alone leaves that distinction
+open. Valuing the good possessed remains a further question even for
+a source that knows itself.
