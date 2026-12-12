@@ -3,8 +3,11 @@ module
 
 public import TruthCore.Results.Logic.ActualGroundingAcyclicity.Solution
 public import TruthCore.Results.Logic.AdaptivePrediction.Solution
+public import TruthCore.Results.Logic.AncestryTransfer.Solution
 public import TruthCore.Results.Logic.AssertionRetorsion.Solution
 public import TruthCore.Results.Logic.AtomismIndependence.Solution
+public import TruthCore.Results.Logic.BearerEvidence.Applications
+public import TruthCore.Results.Logic.BearerEvidence.Solution
 public import TruthCore.Results.Logic.BeliefReasonWitness.Solution
 public import TruthCore.Results.Logic.CaseNonContradiction.Solution
 public import TruthCore.Results.Logic.CertifiedCorrection.Solution
@@ -24,6 +27,7 @@ public import TruthCore.Results.Logic.CorrelatedTestimony1396.Solution
 public import TruthCore.Results.Logic.DarwinianEpistemicDebunking.BasisDefeat.Solution
 public import TruthCore.Results.Logic.DarwinianEpistemicDebunking.CrossHistory.Solution
 public import TruthCore.Results.Logic.DarwinianEpistemicDebunking.Solution
+public import TruthCore.Results.Logic.DetectorReturn.Solution
 public import TruthCore.Results.Logic.EpistemicAccuracy.BayesianRefinement.Solution
 public import TruthCore.Results.Logic.EpistemicAccuracy.Refinement.Solution
 public import TruthCore.Results.Logic.EpistemicAccuracy.Solution

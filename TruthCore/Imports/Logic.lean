@@ -4,8 +4,10 @@ module
 public import TruthCore.Logic.ActualInquiryControls
 public import TruthCore.Logic.ActualPhysicalCompleteness
 public import TruthCore.Logic.AdaptivePrediction
+public import TruthCore.Logic.AncestryTransfer
 public import TruthCore.Logic.AssertionRetorsion
 public import TruthCore.Logic.AtomismIndependence
+public import TruthCore.Logic.BearerEvidence
 public import TruthCore.Logic.BeliefReasonWitness
 public import TruthCore.Logic.CarrierProbability
 public import TruthCore.Logic.CaseNonContradiction
@@ -25,6 +27,7 @@ public import TruthCore.Logic.CorrectionCriterion
 public import TruthCore.Logic.CorrelatedTestimony1396
 public import TruthCore.Logic.DarwinianEpistemicDebunking
 public import TruthCore.Logic.DarwinianEpistemicDebunking.BasisDefeat
+public import TruthCore.Logic.DetectorReturn
 public import TruthCore.Logic.DistributedKnowledge
 public import TruthCore.Logic.Doxastic
 public import TruthCore.Logic.DoxasticThreshold

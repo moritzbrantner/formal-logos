@@ -11,6 +11,7 @@ public import TruthCore.Explanation.ActualWorldGap
 public import TruthCore.Explanation.AdequacyFiniteControls
 public import TruthCore.Explanation.AdjacentPairContainment
 public import TruthCore.Explanation.AncestryEvidence
+public import TruthCore.Explanation.AncestryExceptions
 public import TruthCore.Explanation.AnselmCommonSourceAudit
 public import TruthCore.Explanation.AnselmUltimateSource
 public import TruthCore.Explanation.AutonomousGroundConcrete
@@ -36,6 +37,7 @@ public import TruthCore.Explanation.EmptyHistoryCausalAvailability
 public import TruthCore.Explanation.EmptyHistoryCountControl
 public import TruthCore.Explanation.EmptyTruthmaker
 public import TruthCore.Explanation.EmptyTruthmakerReplies
+public import TruthCore.Explanation.EndpointLoss
 public import TruthCore.Explanation.EpisodeCorrection
 public import TruthCore.Explanation.EssenceReasonSeparation
 public import TruthCore.Explanation.ExistenceAncestry

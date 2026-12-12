@@ -10,6 +10,8 @@ public import TruthCore.Results.Explanation.ActualWorldGap.Solution
 public import TruthCore.Results.Explanation.AdjacentPairContainment.Solution
 public import TruthCore.Results.Explanation.AncestryEvidence.Applications
 public import TruthCore.Results.Explanation.AncestryEvidence.Solution
+public import TruthCore.Results.Explanation.AncestryExceptions.Applications
+public import TruthCore.Results.Explanation.AncestryExceptions.Solution
 public import TruthCore.Results.Explanation.AnselmCommonSourceAudit.Solution
 public import TruthCore.Results.Explanation.AnselmUltimateSource.Solution
 public import TruthCore.Results.Explanation.AutonomousGroundConcrete.Solution
@@ -33,6 +35,8 @@ public import TruthCore.Results.Explanation.EmptyHistoryCountControl.Solution
 public import TruthCore.Results.Explanation.EmptyTruthmaker.Concrete.Solution
 public import TruthCore.Results.Explanation.EmptyTruthmaker.Core.Solution
 public import TruthCore.Results.Explanation.EmptyTruthmaker.Replies.Solution
+public import TruthCore.Results.Explanation.EndpointLoss.Applications
+public import TruthCore.Results.Explanation.EndpointLoss.Solution
 public import TruthCore.Results.Explanation.EpisodeCorrection.Examples
 public import TruthCore.Results.Explanation.EpisodeCorrection.Solution
 public import TruthCore.Results.Explanation.EssenceReasonSeparation.Solution
