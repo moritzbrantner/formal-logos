@@ -1,0 +1,10 @@
+{
+  "id": "b9df37bd-b363-4980-a7ba-9eb477a98d85",
+  "label": "Test the recording of object pairs across two worlds (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "a5cb1f6c-fd1a-4e22-af63-8cc7ec0add52",
+  "rule": "Compare rows and columns of four objects",
+  "meaning": "Each object falls under exactly one active operation at each world of the selective table. The first row splits between columns. Merging the indices by channel keeps them occupied but loses token identity. Compare the case with all four operations everywhere.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

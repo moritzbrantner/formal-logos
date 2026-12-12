@@ -1,0 +1,11 @@
+{
+  "id": "1af040b2-84d0-4daa-86d4-e55261df8c74",
+  "label": "Test the recording of object pairs across two worlds",
+  "argument_id": "4302c131-4b0e-49c4-a7a6-7068bd9489b1",
+  "challenge_module": "TruthCore.Results.Causality.StableExercise.Challenge",
+  "solution_module": "TruthCore.Results.Causality.StableExercise.Solution",
+  "theorem": "TruthCore.Results.Causality.StableExercise.tests",
+  "comparator_config": "results/1af040b2-84d0-4daa-86d4-e55261df8c74/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/stable-exercise.md."
+}

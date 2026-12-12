@@ -1,0 +1,11 @@
+{
+  "id": "857c1ca3-e24c-4713-9a72-b395dd9fb9c7",
+  "label": "From recurring exercises to a record of actual object pairs",
+  "argument_id": "e8d7ce4b-38ed-43c1-9670-b3a3bfaf3222",
+  "challenge_module": "TruthCore.Results.Causality.StableExercise.Challenge",
+  "solution_module": "TruthCore.Results.Causality.StableExercise.Solution",
+  "theorem": "TruthCore.Results.Causality.StableExercise.byRecurrence",
+  "comparator_config": "results/857c1ca3-e24c-4713-9a72-b395dd9fb9c7/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/stable-exercise.md."
+}
