@@ -268,6 +268,95 @@ of two such sources. Ordinary losses leave open whether the individuals
 are sources at all, whether the comparisons are accessible and whether
 the lost candidates really explain the outputs.
 
+## Testing the remaining steps
+
+These comparisons use the [same argument](direct-root-supply.md).
+The first concerns input 7 (counting from zero), the next two its
+route to a root. The final two concern which alternatives to retain
+and what the evidence can tell us about the conclusion. Each test
+specifies its own interpretations. The numerical comparison uses one
+distribution across the whole argument.
+
+### Does an actuality require its bearer?
+
+[Bearer evidence](bearer-evidence.md) · `301437b2`, `bbcc5120`, `5fa943f8`
+
+For `7067553d` I favor attributing an actual contribution to a present
+bearer. If an occurrence changes when just that individual's input is
+withheld and only present individuals supply inputs, the individual exists.
+The existence contract then gives actuality at esse. A report about an
+absent person can instead depend on the person making the report. I would
+extend the inference to every bearer of a non-esse actuality only given
+independent evidence of a contribution of its own. An artificial test can
+encode exactly the attribution it was meant to check. Whether every such
+bearer in the argument has an independently identified contribution remains
+open.
+
+### Can we identify a reason for a particular individual's existence?
+
+[Loss of a candidate input](endpoint-loss.md) · `20d12ae7`, `2a40d548`
+
+In the controlled example a path of reasons to this individual’s existence
+is identifiable if each tested loss includes a lost candidate that actually
+explains the output. Holding the alternative condition fixed then singles
+out a path from the donor. I favor that inference where the direction of
+production, the roles of the contributors and the stability of enabling
+conditions have independent support. The observed losses by themselves also
+fit a brute exception or an appeal to realization under a value principle.
+Even success leaves the donor unexplained in the example. A necessary bearer
+cannot disappear in any accessible comparison. This test cannot trace a path
+back to that bearer by losing its existence.
+
+### Could the argument survive a gap in ancestry?
+
+[The one-exception comparison](ancestry-exceptions.md) · `cc16bc55`, `fed44164`, `6b1b9e0a`
+
+A necessary actual root can follow even if some contingent existence facts
+lack eligible explanations. In the selected region allow at most one
+individual whose contingent existence fact has no eligible ancestor. Gaps
+outside are unrestricted. Require two distinct regional sources with paths
+to the same contingent target. Equivalently, the target still receives a
+mark after withholding all starting marks outside the region and at most one
+inside it, in every such test. Positive existence reports must be sound here
+and at accessible worlds. Earlier existence facts of this target must hold
+here. If a necessary bearer has actual concrete grounds, require a path of
+reasons from some such ground. The same transmission pattern fits two brute
+starts, with neither individual necessary. I would suspend on that pattern
+alone. Evidence for common upstream origins of the contingent contributors
+could change this.
+
+### Can the detector's return establish persistence?
+
+[The modal test](detector-return.md) · `eb8dccb2`, `ff0e5705`, `c0d40983`
+
+At each selected world where this detector is absent but possible, require
+an initiator there who also exists in an accessible detector world.
+Extending the rule to an empty world excludes that world. In the fixed pair
+this selects persistence of the original bearer. If the rule applies only
+where someone exists, minimizing worst-case loss favors suspension instead.
+I see a reason why exercise of a power requires someone to exercise it. That
+gives no general reason to construe every possible return as such an
+exercise. Even if every world has someone, a different individual can supply
+the overlap in an expanded comparison. To infer persistence from this
+overlap alone one would need grounds for ruling out substitute holders.
+
+### What changes when a third interpretation is admitted?
+
+[Transfer of evidence](ancestry-transfer.md) · `d0fc0d2b`, `2dabeac8`, `bf264e9f`
+
+A report can warrant ancestry without warranting belief in God. In the
+worked comparison with three interpretations, ancestry has posterior weight
+19/20. Among interpretations accepting ancestry, vary the share assigned to
+the further causal role and the associated naming in this example. At a
+suspension cost of 1/10 the shares 99/100, 1/2 and 1/10 favor assent,
+suspension and denial respectively on GOD_4's existence. The numbers
+illustrate the rule. They are not estimates. More generally, if the shares
+of interpretations satisfying GOD_4 on each side stay fixed during an
+update, raising the probability of ancestry raises confidence in GOD_4
+exactly when the share on the ancestry side is higher. I would withhold on
+this evidence until there is independent support for that difference and
+enough total support to cross a justified threshold.
+
 ## What would justify assent
 
 Take an investigator trying both to get this question right and to

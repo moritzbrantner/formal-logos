@@ -4475,3 +4475,237 @@ With excluded middle and determination e3912d37 throughout H, `fromPresence` (67
 The proof obtains input 0 via `roots`, then requires inputs 1 through 10 throughout H, including the already supplied excluded middle and existence contract. The other inputs still include causal scope da09703b and the GOD_1 to GOD_4 naming premise 1ec205ed. Each residual failure inside H has mass zero, leaving only the cost of its complement. `assent` (92412215) applies `DirectRootSupply.godExists` in the exact premise order to the intersection. No probability is multiplied and no additional weight accrues from restating the same evidence. The worked search and assent controls are separate illustrations. Neither supplies a joint realization of the entire application or evidence that these other commitments hold throughout H. I accept suspension on this route pending such support.
 
 I checked the application, the relevant underlying definitions, proofs, controls, linked notes and proposed synthesis. The application is outside the frozen results. This read-only semantic review supplies no build, certification, source attribution or frontier establishment.
+
+---
+pr: pending
+title: Which answers survive every positive cost of suspension up to half an error?
+kind: full
+reviewed: challenge at 48dc86ec355eeae32b08e15d3a49cfa371a832ed against 5d6bd576813c4488d268d394e34d96aabdbd9344
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (challenge)
+repairs: None requested
+records:
+---
+
+# Independent semantic challenge of the comparison across suspension costs
+
+**ACCEPT. No P1 or P2 findings.** I reviewed the three new applications in `TruthCore/Results/Logic/InvestigatorAssent/Applications.lean` and “How much depends on the price of suspension?” in `docs/notes/investigator-assent.md`. This delta changes no corpus record. The comparison establishes when an answer wins under the stated standards. The investigator still needs grounds for treating these interpretations as live and for using the proposed evidence weights.
+
+## Which standard selects an answer?
+
+`InquiryPresence.accuracy` gives a correct answer both aims, suspension avoidance of error alone, and a wrong answer neither. `Permitted` excludes an answer when a fixed alternative strictly dominates it at every live point. By `InquiryPresence.inquiry` (f962ea85), on a nonempty domain only assent survives exactly when the proposition holds throughout. A mixed domain permits all three responses. The expected counts in `ParetoDominance.accept_incomparable` (c436bc35) provide a distinct rationale for declining a tradeoff on mixed evidence. Gaining expected successes also incurs expected failures. Neither comparison determines a unique price.
+
+For probability q the categorical losses are 1−q and q. `stableAnswer` connects the pointwise test to strict wins for every 0 < k ≤ 1/2 at one fixed finite probability measure with measurable singletons and full support. It uses `wins` from the proof of 92412215 and explicitly invokes `ThresholdBelief.coreMembership` from e11c8e74. A price strictly below a point's weight puts the point in the heavy core at threshold 1−k. A strict win clears this threshold and thus includes that point. The quantification over prices allows this choice separately for each point.
+
+If the sole falsifier has weight zero, probability one can coexist with pointwise disagreement. At zero cost even an error-free answer ties suspension. At any positive lower bound on prices, a smaller positive probability of error can evade the test. The qualifications in the note matter. The endorsement concerns answering a question now when no additional error is risked. A later decisive check and the authority of the standard remain separate questions. The two applications in `stages` retain the actual performance as an occurrence, representation and the existence contract for 56f68b40, and the explicit tags of f0766ee7 for dfee0762. A transcript or a table agreeing only here cannot claim those guarantees. Moving from `Wins` to a defeasible reason for belief still uses f756d4b6, eaee221f and 0c1a5185.
+
+## Denial, suspension and the naming condition
+
+`cheapSuspension` supplies a sufficient interval from two positive singleton masses. They bound the probability of the event and its complement from below. They need not equal those probabilities in a larger space. `AncestryEvidence.answerCosts` instead compares a specified posterior to a price. The earlier `InvestigatorAssent.tests` (c426cd19) used a particular skew distribution. `scopeTest` composes its event identities with both new applications for every positive distribution on the pair. Equality at the smaller mass gives a tie. With equal weights neither categorical answer ever wins strictly in the allowed range.
+
+I traced the inputs of 3072e9df through `controlEvents` and `DirectRootSupply.tests` (7479bde1). Both assignments retain the same root and immediate simple priority. Input 3 (da09703b) alone changes truth value. Its maximum and the other bearers are evaluated at esse, consistent with the distinction in the review of #2421. The source is the sole maximum. With immediate causation it fails to reach the recipient as a cause despite the grounding path. Hence nobody meets the complete antecedent of 1ec205ed. The proof of `other` uses that failure to sustain naming with an empty extension. In the mediated assignment the source reaches the recipient and is named.
+
+GOD_4's extension varies by stipulation along with causal scope. Holding the positive extension fixed would preserve naming even in the immediate assignment and remove the variation in the existence question. Thus the example tests these paired assignments and gives no general inference from failed causal reach to denial of God's existence. The surrounding assessment explicitly preserves this limitation and the independent burden on naming. I accept withholding on this route pending evidence about those commitments.
+
+This was a read-only semantic review of the specified delta and its dependencies. The applications are outside the frozen results. I ran no builds or certification checks and make no claim of frontier establishment.
+
+---
+pr: pending
+title: Test whether evidence of individual participation warrants assent to actuality implying being
+kind: full
+reviewed: challenge at 342f0bd2362ef8337c51c3f98f191a72a15b9cdb against 5d6bd576813c4488d268d394e34d96aabdbd9344
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (challenge)
+repairs: Reviewed the clarified handoff on one contribution per relevant bearer during the challenge
+records: 534cde99, 6171665c, beba3574, 3df75e2b, 485e0f57, 1762d619, bc7be33e, d8c5d2af, 44fdbca4, 4823bc6d, 301437b2, 5fa943f8, bbcc5120, 866fb2b8, 98ab4acd, c22cef71, db9b0a0a
+---
+
+# Independent semantic challenge of 342f0bd23
+
+**ACCEPT. No P1 or P2 findings.** I accept the conditional argument and the limited positive judgment in `bearer-evidence.md` and the revised handoff. The outstanding question is whether every bearer with a non-esse actuality has an independently identified contribution of its own.
+
+## The bearer and the test
+
+7067553d in 3072e9df is exactly input 7 of `InvestigatorAssent.inputs`. It takes any respect of the same bearer to esse on one grades relation (IN_ACT_4, 5cbd5a0a, dba7b1de, 5c308c8c). The selected world's existence predicate f1457903 enters through 0436de86 in the forward direction. Giving a bearer esse alone would satisfy the implication for that bearer even if its existence predicate were false.
+
+In 301437b2, `being` uses excluded middle on equality to esse and, through `present`, on existence. With absence, the two assignments in 485e0f57 agree on every present input. Mathlib's `DependsOn` in db9b0a0a then forces identical answers. The observed contrast rules that out. 98ab4acd needs only one such contrast for a given bearer, even if a different respect prompted the test. The masks change retained inputs within an interpretation. There is no claim of a possible world without that individual.
+
+The previous routes through perfection (4c1c8b86) and negating the existential rival (e0677f8f) require different premises. `ActualityImportControls.beingFromExistentialImport` requires existence even in the esse case. `CalibratedCoverage.being_of_actualCoverage` needs causal coverage by a source, the potential cycle of PR 2400. The sensor and replay of 94c1c39b distinguish two fixed devices without testing agreement on the selected world's inventory.
+
+## What counts as evidence
+
+I tried treating the mask as a list of mentions. In `Applications.labels` that gives coverage even for the absent candidate and breaks locality. Conversely, `synthetic` uses `existentialImportFromBeing` to build a table directly from existence given the reverse calibration and 7067553d. Under both calibrations and excluded middle, finding some suitable table would simply recover the target.
+
+In `performance`, a fixed episode is performed throughout a nonempty live set. Its representation may vary. Counting performance as occurrence and representing occurrences as existing already secures presence. Both the test and the assent conclusion rely on that fact. The current comparison supplies a good reason for retaining its occurrence even when the subject matter is fictional. It supplies no separate evidence of the inventory convention, an enduring thinker or all bearers of dispositions. The note respects the distinction between formal and eminent possession from PR 2421. The application specializes `InquiryPresence.inquiry` (f962ea85) to the represented episode's esse. Under that same dominance criterion `general` requires assent given universal coverage and the other conditions, while `bothReadings` permits all answers on the pair.
+
+## Denial, suspension and the conclusion
+
+In 5fa943f8 the characterized candidate has p without esse on the wider table, witnessing 630273f8. Its report tracks the existing effect in both rows. The source causes that effect's esse and q but lacks the p edge to the candidate. Restoring the demand that every actual attribution be traced to its own bearer breaks this wider row's coverage. Objective characterization remains a live explanation of the common reports. The row leaves open its adequacy as real possession.
+
+The other ten premise events hold throughout. The name assignment also varies. On the wider row full causal coverage fails and the naming conditional can hold vacuously. Keeping the narrow row's name fixed would preserve GodExists even there. The contrast proves failure of entailment from those other premises, with no entailment from denying input 7 to denying GOD_4.
+
+For bbcc5120 the margin outside S gives a strict loss advantage under the stated cap. With coverage, input 7 has zero residual error inside S. The argument calls `wins`, `reason` and `assent` (92412215), retaining the joint budget including the GOD_1 to GOD_4 bridge at input 10. Standard, ordinary role and goal-relative force remain assumptions. The result concerns one consideration and allows false belief.
+
+Using 2e5b3dae and c426cd19, assent costs 1/20 against 19/20 for denial and 1/10 for suspension, even with the wider row actual. Swapping the interpretations favors denial of input 7. Lowering the original suspension cost below 1/20 favors suspension. Neither those weights nor that cost follows from the shared reports. I accept the two tests links to 7067553d and the limits in 3df75e2b.
+
+I inspected the Lean declarations, Challenge, Solution, applications, spec, graph, Comparator configurations, note and handoff. The applications extend the analysis outside the three frozen results. This read-only semantic review supplies no new build, certification, attribution or frontier establishment.
+
+---
+pr: pending
+title: Test paths to individual existence with controlled losses and matched rivals
+kind: full
+reviewed: challenge at 2a4bd9663dc5dc7d6ad4941aa95fb0d9ef9028b8 against 5d6bd576813c4488d268d394e34d96aabdbd9344
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (challenge)
+repairs: Reviewed the revised handoff limiting identification to the controlled example and requiring independent support for direction and contributor roles
+records: 301c65e5, 7cd35001, 83f67277, 84d1b734, 8cd45f59, 8601e320, e97e0325, 2b27faf9, 946b1041, abf24092, dfe6a1d3, 50f54460, 91c544e0, c26ba83d, fdeebf35, 20d12ae7, 25813ab3, 2a40d548, dad6babb, 330b36bd, b4ebffdb, bd3110ca, e08c31c5
+---
+
+# Independent semantic challenge of 2a4bd9663
+
+I accept the stated conditional inference and the judgment to suspend on universal ancestry from this evidence. No P1 or P2 remains. A comparison can identify which existence fact starts a path even when another assignment fits all the very same truths. Which outputs have a reliable explanatory test is decisive.
+
+## What the proof needs
+
+For bd3110ca, `identification` (dad6babb) requires a nonempty candidate set on every admitted record for a fit to exist. An empty set would make every relation fail and an assertion about all fits vacuous. Given existence and distinct endpoints, induction selects a related contributor on each step. Conversely the relation from p to q whenever marking p implies marking q fits. An unmarked effect has an unmarked candidate on each of its lists. This relation can include loops. The converse concerns arbitrary relations, and the paths can differ across them. `Fits` (8601e320) imposes one hit per list. In contrast, `DerivativeJointPower.source_path_of_contributor_edges` takes an edge from every contributor. The use of `Groups` (ff8bf1d7) and `Supply` (c9d479bb) here is structural. All candidates must be marked to protect against any choice, without assigning joint productive power to them.
+
+For e08c31c5, `fromRecords` (25813ab3) uses actual resources 9cf0d91a and preservation 29aabc0d. At each tested accessible pair with actual output it needs a record with surviving enablers and contributors already credited as candidate reasons. A lost output forces a missing contributor. Neither truth preservation alone nor selecting a pair in `losses` (e97e0325) supplies explanatory direction. `JointExistence.missingInput` instead follows a full supply derivation through members to some absent stop under ancestry. The separate `isolated` application uses accessibility of the candidate relation at the target and a single comparison. It can mark an output with no candidates, so its independent need for fit is essential.
+
+For b4ebffdb, `endpoint` (20d12ae7) yields an actual EXPLAINS_1 path (179d4557) and separately tests the relation admitting every edge with contingent input. The latter fits since every lost candidate was true here and absent at an accessible world. Thus the same starting fact satisfies FACT_VERSUS_BEARER_CONTINGENCY_1 (0671e02a), enough for singleton coverage (151b2faf) for any concreteness assignment. Transport to the individual requires coherence e8523a80. `sourceLimit` applies `ContributionDescent.sourceOnPath` and `actualRoot` (b647e4b1) under the original hypotheses. The selected necessary individual's existence cannot be that starting fact. This leaves its actual path intact and does not exclude losses of exercises.
+
+## Rival challenge
+
+For 330b36bd, `controls` (2a40d548) uses `ExistenceDesignation.taggedCoherent`. Distinct tags coexist throughout, and the middle reports realization of the populated alternative. The empty strict ranking makes both candidates undominated. REALIZATION_LAW_2 (2dc3724c), exclusive realization and existence through realization hold across the assignments. No ordering selects the populated alternative or supplies its explanatory arrows. These are structural examples with empty grounds and causes, actual reasons assigned only here and no enablers in the positive records.
+
+With both inputs lost, the other condition can explain the middle in the selection assignment. When retained it cannot be a lost input. Only the donor remains on the middle list, and only the middle remains on the target list. Yet a permissive law allows realization to vary even then. Exempting realization in `unprotected` restores fit for selection while still testing the target. An analogous freedom for a primitive personal choice deserves the same treatment. The brute target (fad6a806) has no incoming reason and fails either test that includes its loss. `reversed` lets it explain the donor and middle with the same truth observations under an explicitly changed test and candidate list. This is stronger evidence of the direction problem than the vacuous fit with no outputs. Even the positive assignment leaves the donor uncovered.
+
+## Belief and placement
+
+`localAssent` uses `InvestigatorAssent.wins` and `reason`. The good set has mass greater than 1 − k and supplies distinct endpoints, actual fit and successful marking in every member. Hence error on the path and starting contingency together is below k and, with k at most one half, below the cost of denial. `Standard` supplies the link from winning to favoring. The ordinary and goal-relative rules give force for this consideration and exclude its force for the complement. This supplies no calibration, positive cost of withholding or resolution of competing considerations. The revised handoff correctly conditions the inference on independently warranted roles. I would revisit suspension given evidence fixing those roles and the error bound at the population boundary.
+
+The four `tests` links assess a96fb7a4. Attempt 8cd45f59 and the note connect the applications to this diagnostic and d516423a. The applications extend the Lean reasoning beyond the four frozen results. The local reason does not discharge universal ancestry or establish the root. I inspected the vocabulary, Challenge, Solution, Applications, spec, records and linked meanings, Comparator configurations, note and revised handoff. This was read-only semantic review without builds, independent certification or source attribution.
+
+---
+pr: pending
+title: Allow specified gaps in ancestry and test the bound by accessible losses
+kind: full
+reviewed: challenge at 9e93644646af5e65365d5302fd6206b711b2fac6 against e8cf4b01c5c9725ac4f0da6c1e5624b2ee278f47, scoped deltas at 1acef481f and 10d48f82f
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (challenge with scoped deltas)
+repairs: Reviewed the fixed category comment, the clarification about counting individuals and the revised handoff during the challenge
+records: 328f71fe, 8d9a5cba, 91c058a4, a012e397, b9407324, eb3c0762, f7e8c108, 4bdbd849, 24c285f3, 2a7e484b, 2c173e5c, 53942529, a008d980, bad7e212, d177e733, 274c50c6, 38bb8bf4, 73a60a11, 7b85c70f, 8fb9e54d, c66f5ebc, cef2b959, 2eeec085, 3b5b575e, 5fd9b8e5, 6b1b9e0a, 755e77f3, cc16bc55, fed44164, 336f7f4b, 38751201, 565d7e0f, 7c4ddcba, 9a6c5ae7
+---
+
+# Independent semantic challenge of the ancestry exception test
+
+**ACCEPT. No P1 or P2 findings.** The exchange of premises preserves two conditional routes. The observed fork alone leaves the exception bound and the root unsettled. The additional test can count against the bound. I accept those conclusions in the notes and the revised handoff.
+
+## What the exchange costs
+
+The joint inputs in 8d9a5cba and eb3c0762 refer to the same arena, world, concrete classification and family. In 336f7f4b a single allowed set suffices to cover all the gaps. In 38751201 the same contingent target must survive every allowed exclusion, including the empty one. Different sources can transmit the mark in different tests. If the family contains the entire domain, the empty marked set solves the all-withheld equation and no contingent target can pass. If the family adds nothing to the empty test, the original conditions return. With no contingent fact, survival holds vacuously. The root route explicitly rules out that case.
+
+The arrows retain EXPLAINS_1 and FACT_VERSUS_BEARER_CONTINGENCY_1. Truth here is required of every earlier existence fact of the target, including those outside the region. Intermediate facts of other kinds need no such guarantee. A gap can have reasons. A source lacks an eligible incoming path even from itself. The control with one brute fact and the earlier single-origin example in 5fd9b8e5 separate the respective converses to 2eeec085 and 755e77f3. Neither separation orders the combined burdens.
+
+In the auxiliary arena a path collapses to an original arrow or a loop at an exception. Original arrows compose because eligibility concerns the initial vertex. A loop at the target requires no new truth assumption since the target is contingent. A self-sustaining mark in some solution cannot substitute for inclusion in the least solution. Every auxiliary solution is closed under the old arrows and contains the old sources outside the chosen set. That is enough for the least solution argument. The auxiliary reasons have no evidential standing in the original arena.
+
+The proof of cc16bc55 calls `InquiryPresence.fromPresence` (67e29238) with presence, excluded middle and agreement. That result allows the actual individual to be necessary already. For fed44164, `ExistenceDesignation.actualRoot` (6c890575) needs sound positive reports here and at accessible worlds, some contingent existence fact and 2aa97789. If an actual necessary concretum has an actual concrete ground, some such ground must give a path of reasons. Its concreteness preserves eligibility in the auxiliary argument. The resulting d516423a excludes actual concrete grounds at the selected world. Roothood everywhere, uniqueness and divine identification do not follow.
+
+## Sources and counterexamples
+
+The closest path result is `ContributionDescent.forced_iff_path` in 663d6bb6. It starts every source. Here `trace` restricts the inputs while keeping all edges, using the same least fixed point and `finiteGroundingHasSource` (cf09d227). `AncestryEvidence.Covered` and `OneBrute` from the comparison in 0fa66168 supply the existing path test and restricted rival. The cone condition in ef1815c4 ranges over actual grounding ancestry and uses bearer contingency.
+
+In 3b5b575e the first test withholds everything outside the region. The next withholds the first source as well. This works even for an empty region, where the first test already fails. Two paths from one start fail the second test. `SourceForest.atMostOne_of_confluent` (f3e28be5) applies to the connected fragment of regional individuals with contingent facts. Each regional gap stays a source there. Restricting the graph can introduce additional sources. A path underlying one retained arrow may still use outside facts.
+
+The fork takes its sources from 7a1dcb73 and uses f532348a on the fragment with just b and c. Both assignments have the same actual reasons, universal access, exact designation by identity, fixed concreteness and singleton populations elsewhere. Grounds and causes are empty. The support premise is vacuous. Giving a an actual concrete ground without adding any incoming reason would break that premise in the assignment where a is necessary. Mere connectedness survives the change to two brute starts. Confluence on the contingent fragment does not. Choosing the first fragment on the basis of the observed fork would assume the disputed modal classification. The earlier single-origin control uses 7dbdabbe and b512fc73 for ordinary determination. The successor control in 663d6bb6 shows why a bound alone cannot provide transmission.
+
+## What the investigator may conclude
+
+In 6b1b9e0a, `InquiryPresence.inquiry` (f962ea85) makes required assent equivalent to truth throughout a nonempty live set under the two stated aims. All other root hypotheses must hold throughout for the general transfer. The two profiles together permit each answer on each question. Suspension on this evidence is a reasoned judgment. The rule does not uniquely prescribe it. Filtering by the bound warrants assent to the root under that rule but supplies no warrant for the filter itself. The diagnostic links c66f5ebc and 8fb9e54d preserve the distinction.
+
+The additional applications use `EndpointLoss.endpoint` (20d12ae7). Unlike `EndpointLoss.sourceLimit` for the route through b647e4b1, `missedStart` uses limited gaps and survival and stops at fact contingency. A survivor outside the covering set cannot be contingent, so its fact differs from the target and cannot be identified this way. In `againstLimit` the starting individuals must be distinct. Each designated input must differ from its own tested output. No injectivity of designation across the two inputs is assumed. The revised wording correctly counts individuals.
+
+In `forkTest` both trials lose c. Each list has a lost actual reason. When a always remains, no fitting loss derivation can identify it. With alternating occupants, one trial isolates a and the other b. The surviving set is nonempty and contains only the second profile. The two aims then require assent to the negated bound and to the absence of a necessary concrete individual within this pair. An additional necessary individual outside the tested region could leave both losses intact. The general conclusion concerns only the bound. Losses alone establish neither sourcehood nor explanatory fit nor access to the relevant worlds.
+
+I inspected the Lean vocabulary, Challenge, Solution, applications, batch, graph records, Comparator configurations, attempt 4bdbd849, both note changes and the revised handoff. The three combined applications are outside the registered Challenge. This read-only semantic review supplies no build or certification evidence, source attribution or new frontier establishment.
+
+---
+pr: pending
+title: Test whether a possible detector needs the same bearer throughout
+kind: full
+reviewed: challenge at 4e0b184a47306811369d1ef4b3e4a957150f898f against 5d6bd576813c4488d268d394e34d96aabdbd9344
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (challenge)
+repairs: Reviewed the revised handoff specifying the departure world and restricting the substitution burden to inference from overlap alone
+records: 3a2d1b0c, 930db51a, 9b5f7909, c40b0275, 7715e852, 8b7a7509, e1073f27, 1cbb6c2c, 581e19f5, 79ddad55, fbfc3b5c, 11575fb3, 3397dab1, 7a7b42ac, cf3592db, aad99fe8, c0d40983, eb8dccb2, ff0e5705, 26b62e87, 5011171e, 63ee0795, b20d6e99
+---
+
+# Independent semantic challenge of 4e0b184a4
+
+**ACCEPT. No P1 or P2 findings.** The same detector evidence leaves both accounts open. Requiring a local initiator even at an empty departure world selects persistence in this pair. The broader comparison defeats the inference from overlap alone to the persistence of this particular bearer. I accept suspension on the matched evidence for the reasons given in `detector-return.md` and the revised handoff.
+
+## What power compatibility buys
+
+In 8b7a7509 the target is fixed across all selected worlds. `AristotelianGroundingFor` requires a present holder when the target is absent but accessible. `InitiatorPresentFor` requires an accessible target world containing each individual assigned the power. The second clause ranges over every assignment at the departure world, even if the holder is absent there. The first clause supplies a present witness when needed. The reverse implication of aad99fe8 uses `SelectionScope.possibilityPower` to satisfy the second clause by construction. The test works even with no selected worlds. The verdict about productive capacities remains open in every positive case.
+
+This differs from 6eb4d324, which targets the actual world itself at worlds lacking all actual contingent concreta and assumes symmetry, concrete holders and further premises. In 44e8200e the issue is the scope of absence under a supplied power relation. Here b20d6e99 eliminates the relation for one outcome and ff0e5705 handles one assignment for every monotone roster condition. Testing inclusion of the entire accessible roster forces a suitable extension. Conversely the same possibility relation works for every such condition by monotonicity. The extension must be accessible from the departure point. It may add individuals who were missing from the first accessible roster.
+
+## Witnesses and scope
+
+In eb8dccb2 the scenes and tokens come from `FoundationPreference.Existence`. The proof calls 34ae8b91 for both token verdicts. The bearer is present at a and b. Its absence at c makes it contingent at a under MODAL_CONTINGENCY_1 and it has no token of any kind. The detector has a circumstance token in both accounts. This meets the concern about alternate tokens in the review of #2450 and avoids the overreach identified in #2331. The equivalence to 608a262d is restricted to that assignment and pair. Giving the bearer a token would remove the negative case. Relation cf3592db records a test.
+
+At b the bearer can overlap with a. At c in the negative account there is nobody, yet a is accessible. Removing that access could remove the demand there. Selecting only inhabited rosters also removes it. In the expansion c contains the newcomer alone. The fourth world containing all three is accessible from every point and can witness every required extension. Excluding the newcomer from the detector outcome blocks the witness, as does asking for a itself. The original bearer is still present in every detector world. The expansion uses `gFrame` with empty causes and giving. It tests overlap and preserves no claim about the prior explanatory edge, evidence or actual exercise of a power. It leaves the stronger productive interpretation unresolved.
+
+## Belief, denial and withholding
+
+In c0d40983 the account index agrees with the truth value of both questions by 26b62e87. The live set always contains the positive account. Including the empty roster gives maximum losses of 0, 2 and 1 for affirmation, denial and withholding respectively. Omitting it gives 2, 2 and 1. Thus e1073f27 strictly favors affirmation or withholding under the stated rule. The order of loss suffices here. `InvestigatorAssent.Wins` in 92412215 instead uses expected error and a supplied cost. Calibrated weights could favor a categorical answer even with both accounts live.
+
+The fixed belief frame of `Doxastic` takes exactly the surviving accounts as alternatives. Its `suspensionControl` uses a fixed unrestricted pair for a different content. Here the live set depends on the roster rule. DOXASTIC_BELIEF_2 and withholding agree with the winning responses for this construction. If the negative account is actual and excluded, the subject believes falsely. The proof imports the comparative verdict for the stipulated investigator from 8fca5db0. It does not derive adoption from that verdict or establish the equal support premise of 73d186cb. Relations 11575fb3, 3397dab1 and 7a7b42ac test 39a625e4. They confer no further warrant on the reason itself.
+
+The strongest surviving rival allows local powers to constrain achievable outcomes within admissible histories. Successful production already requires an occupied starting point. Its success cannot discriminate the two rules precisely where they differ. Equally, a description omitting the bearer supplies no basis for treating that roster as complete. Independent grounds for extending the local production requirement and excluding substitutes, or for admitting a complete history lacking this individual, would change the assessment.
+
+I inspected the Lean vocabulary, Challenge, Solution, spec, records, Comparator configurations, prior results, note, attempt 7715e852 and revised handoff. This was a read-only semantic review. It adds no build, certification, source attribution or frontier establishment.
+
+---
+pr: pending
+title: Test when evidence for ancestry warrants belief that GOD_4 exists
+kind: full
+reviewed: challenge at 09fa8aede5542bd6ff3ae3b129875cf57a04a386 against 5d6bd576813c4488d268d394e34d96aabdbd9344, re-check at 7f00809cd8751926f9fb88504ff36c0ea7633e22
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check)
+repairs: P2 on reporting chances clarified in the comment on update, re-checked at 7f00809cd
+records: 4598c959, aa8818ec, c24a0904, cb2dbcd2, 349d62d2, 7c604ff4, 9b147c44, 9ed54588, b108188e, 47842b3a, 627be538, 6d54a023, c70ef042, d4414da2, d649562a, ff715bb2, 2dabeac8, 52a8093d, bf264e9f, d0fc0d2b, 3198fca0, 3b9e0cd1, bdc54b16, e6afb670
+---
+
+# Independent semantic challenge of 09fa8aede
+
+**REPAIR. One P2, no P1.** I accept the conditional argument and the proposed #143 handoff. The one correction concerns the scope of a proof comment.
+
+## P2 on independence in the comment above `update`
+
+“No independence assumption” in `TruthCore/Results/Logic/AncestryTransfer/Solution.lean` is too broad. Given ancestry, the chance of success is the same in both causal accounts by construction. The panel asks about the same target, both cover it, and `report` supplies one rate for coverage. Thus the report cannot distinguish mediation from immediate causes within that stratum. Giving the two accounts different chances of finding the path could change that share even if the overall ancestry likelihood were preserved. Specify that ancestry and GOD_4 existence need no independence and that the ancestry rows share reporting chances. The note already does this. No theorem change needed.
+
+## What the tests discriminate
+
+The model uses `RetainedGround.Model.fork` (f7951d0f) and the two immediate-priority assignments of `DirectRootSupply.tests` (7479bde1). The source and recipient persist, the intermediaries can each be absent, and the same four are present at the selected world. The inquiry episode is represented by the second intermediary. The test targets the first. The model separately assigns grounds, transfers their arrows to the existence facts, and places causes at esse in the grades frame. Neither the empty ontic cause field nor the faithful tags establish these causal or explanatory assignments.
+
+The brute interpretation deletes the incoming links at the target. No reason path can end there. It preserves another intermediary with an explanation and retains a necessary source. The ancestry event is a96fb7a4, with a nonempty path from a qualifying existence fact. The two positive rows agree on those paths. The immediate account allows an intermediary to supply the recipient without extending credit to the source. It can therefore explain the target equally well while failing input 3 of 4fa57ac9. Determination holds on the ancestry side via the source and its edge to the target. The path from a support and the supply condition are also checked in the pair, the latter by 89605d34. Necessary concrete existence already holds throughout this example, so the report gives no evidence distinguishing it from its denial here.
+
+In 52a8093d the two-point model uses `AncestryEvidence.evidence` (e62cae52), the skew weights of 2e5b3dae and `InvestigatorAssent.stages`. The false positive with weight 1/20 is real in the assignment. In d0fc0d2b the earlier control c426cd19 supplies the input table on both ancestry rows. The added brute row and the pointwise update connect those earlier tests to the same distribution. The last sufficient condition in `stages` fails for the immediate account. Applying `InvestigatorAssent.assent` (92412215) charges the mass outside ancestry once and the immediate row once, giving 1 − q t. The full verdict 2b155dfb implies force for belief in the conclusion, which supplies the reverse bound. It would be a mistake to infer necessity of this joint bound for arbitrary arguments.
+
+The naming conditional from GOD_1 to GOD_4 holds on both ancestry rows. It is vacuous in the immediate row. The naming assignment itself makes only the mediated row satisfy 8626f8a5. This keeps the rival available and also limits what the test shows. It does not derive denial of GOD_4 from failure of universal causation. The use of 3198fca0 as premise in 2dabeac8 retains that interpretation. The graph uses `tests` links to the assent, ancestry and existence questions. It adds no ontic proof.
+
+## Transfer and the strongest alternatives
+
+For bf264e9f, the prior and posterior masses of ancestry are calibrated to the supplied comparison. The increase follows from `ContrastiveWorldview.updateConstraints` in the work behind 82e41e84. The new step splits the very same GOD_4 event by ancestry under both measures. Stable conditional shares are separate hypotheses. The difference (q − p)(t − u) gives equality for equal shares and reverses the direction when u exceeds t. This permits GOD_4 among denials of ancestry. The general result requires no pointwise Bayes calculation beyond its stated calibration and share assumptions. Only the three-row construction checks that update at every point.
+
+Under `Standard`, ordinary reasons and goal-relative force, the strict cutoffs apply equally to affirmation and denial. At the thresholds the relevant answers tie. With cost 1/10 and q = 19/20, the three choices of t give 1881/2000, 19/40 and 19/200. These favor assent, withholding and denial respectively. The middle result compares losses. It confers no separate force for a suspension attitude. A requirement to avoid every increase in expected errors would leave the tradeoff unresolved, as in c436bc35. The choice of loss and empirical calibration remain open.
+
+I accept withholding on this report alone. The inquiry stops at the intermediary's existence, before the exercise contributing to the recipient. Evidence on that exercise, the identification of the source under the full description, the distribution across rival accounts and a justified cost of waiting could change this judgment. The proposed handoff correctly distinguishes a gain in confidence from crossing the threshold for belief.
+
+I inspected the vocabulary, Challenge, Solution, spec, graph records, Comparator settings, prior declarations, note and handoff. This was a read-only semantic review. I ran no builds or certification checks.
+
+---
+
+# Re-check of 7f00809cd
+
+**ACCEPT. No outstanding P1 or P2.** The only change narrows the comment on `update` to independence of ancestry and GOD_4 existence. It explicitly states that the ancestry rows share reporting chances by construction. This matches `report`, `likelihoods` and the note. The reviewed conclusions and their limits are unchanged.

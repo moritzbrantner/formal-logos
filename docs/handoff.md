@@ -48,6 +48,45 @@ an alternative route masks an actual borrowing path.
 
 ## Current conclusion on rational assent
 
+On `research/foundation-comparison`, from `5d6bd5768` through `4ffefe04a`.
+[Independent reviews](notes/foundation-comparison-review.md) cover
+these [comparisons](notes/investigator-assent.md#testing-the-remaining-steps).
+
+* **Affirm the presence of the performed inquiry and use faithful
+  designations** under the [stated interpretations](notes/investigator-assent.md#three-premise-decisions).
+  The answers survive [every positive suspension cost up to half
+  an error](notes/investigator-assent.md#how-much-depends-on-the-price-of-suspension).
+  Counting actual performance as evidence while excluding mere
+  characterization also supports [being for that bearer](notes/bearer-evidence.md).
+  Extending `7067553d` to an entire grades table needs independent
+  coverage of the relevant bearers.
+* **One gap need not defeat the argument for a necessary individual.**
+  With at most one regional exception, [two sources for a single
+  target](notes/ancestry-exceptions.md) can suffice. [Losing both
+  inputs in separate trials](notes/investigator-assent.md#what-if-both-sources-can-be-traced-through-their-disappearance)
+  can instead count against the bound given genuine explanatory
+  roles and sourcehood. I would suspend on the common trace alone.
+  The [loss test](notes/endpoint-loss.md) cannot identify a necessary
+  source in this way. The [modal comparison](notes/detector-return.md)
+  leaves open whether every possibility requires a local producer
+  and whether another individual could take that role.
+* **Do not carry assent to ancestry directly over to belief in God.**
+  The [same report](notes/ancestry-transfer.md) can leave the relative
+  weight of two causal interpretations unchanged. Even with strong
+  support for ancestry, the answer about GOD_4 then depends on prior
+  support for the disputed causal role and associated naming in that
+  example. I would suspend on this evidence alone.
+
+## Next step
+
+Test the further causal role in `da09703b`. Keep the initial source
+and intermediary present and vary the contribution to the exercise
+at issue. Seek evidence distinguishing a contributor from an enabler
+on both the immediate and mediated interpretations. Explain when the
+test also bears on existence itself. Keep #2145 lanes 2–5 deferred.
+
+## Previous comparison of assent and suspension
+
 On `research/foundation-comparison`, from `78aa263f1` through `b4618f0d8`.
 [Independent reviews](notes/foundation-comparison-review.md) and
 [three premise decisions](notes/investigator-assent.md#three-premise-decisions)
@@ -109,15 +148,6 @@ support for F6. The controls are diagnostics. The assent theorem
 `2b155dfb` has a connection plan to `8626f8a5` because the investigator
 can have a reason to assent even when the belief is false.
 Neither the route's open premises nor classical theism are established.
-
-## Next step
-
-Test the ancestry report at a disputed endpoint. Can the investigator
-verify a reason involving the existence of the individual in question,
-as opposed to finding a correlated event or reassigning an existing
-explanation to a new tag? Compare the same observation under the
-restricted brute account and the bare value account. Keep the two
-regress cases distinct and #2145 lanes 2–5 deferred.
 
 ## Description and simplicity at the previous checkpoint
 
