@@ -47,7 +47,7 @@ other circumstances fixed. Each assignment must have a meaningful
 report. With excluded middle, apply three open assumptions.
 
 * **Token requirement** (`c4daa577`). Whenever the response occurs
-  in a test, its indexed token exists in that test.
+  in a test, the report for its indexed token at esse holds in that test.
 * **Individual loss** (`93971abf`). For every relevant distinct cause
   at esse, removing its input alone removes the token. Redundant
   production can defeat this. In the loose reading even removing the
@@ -58,12 +58,13 @@ report. With excluded middle, apply three open assumptions.
   respect. This is a strong constraint on a deterministic account of
   the particular response.
 
-Removing the input removes the token and therefore the response. If
+The report for the token fails on removal, so the response fails too. If
 the input were outside the list, the response would persist. The proof
 uses the existing mask lemma `BearerEvidence.present` from the module
 of `301437b2`, encoding set membership as the sole inventory field
 it queries. No metaphysical existence conclusion follows from that
-encoding. With coverage `ae24fe9a`, result `1a018c5c` now supplies the
+encoding. With those three open premises, excluded middle
+and coverage `ae24fe9a`, result `1a018c5c` conditionally supplies the
 transfer premise `b26c10a0` of the description argument.
 
 The stronger rival counts the source as an enabler and the stimulus
@@ -87,11 +88,14 @@ omitted.
 
 This test differs from [productive deletion](actuality-esse-research.md#what-selective-loss-establishes-2026-11-25-1934).
 Deleting records already classified as productive gives ancestry
-under its assumptions. Repeating that proof would leave the classification
+under its assumptions (`63dccec0`). Repeating that proof would leave the classification
 in dispute. Here both sides get the same input changes and reports.
 For the source and stimulus pair, `restriction` shows that assuming
 producer sufficiency with no extra inputs selects exactly the transfer
-cases. I give this selection no independent weight for transfer.
+cases. The [earlier selection test](../../TruthCore/Results/Causality/EpisodeGround/Applications.lean)
+did this by requiring source credit outright. This time the criterion
+is whether agreement on the producer inputs fixes the report. I give
+this selection no independent weight for transfer.
 
 ## When does a different response rule out a necessary act?
 
@@ -126,20 +130,26 @@ without inferring an accessible alternative from a symmetry.
 
 ## Return to the investigator and the parent
 
-The worked application `investigation` applies `f962ea85`. Avoid error
+The worked applications `investigation` and `sourceInBoth` use `f962ea85`. Avoid error
 and answer correctly. Reject a response strictly dominated across
 the admitted cases under those two aims.
 
 | Cases admitted | Only assent survives | Assent, denial and suspension each survive |
 | --- | --- | --- |
-| Stimulus credited, source credit allowed or denied, any additional inputs meeting the expanded condition for the specific report | The source is credited or listed as an additional input | Universal transfer and, separately, sufficiency of the full naming rule |
+| Stimulus credited, source credit allowed or denied, any additional inputs meeting the expanded condition for the content-specific report | The source is credited or listed as an additional input | Universal transfer and, separately, sufficiency of the full naming rule |
 | Both rosters with the stated accessible alternative | Full modal collapse fails | Some actual concrete individual is contingent and, separately, the strict guarantee is impossible |
 
+The requirement to include the source also survives the loose reading
+(`sourceInBoth`). The two reports of the non-esse response agree on
+every trial, so exactly the same input lists qualify. This leaves the
+failed individual loss test for the stimulus on that reading intact.
+
 `parentInBoth` applies `867097e2` with both sources credited in both
-rosters. The specific case uses the test for credit and the contingent
-token for population. The loose case takes the actual episode and
-the separately verified transfer assignment of `3e67ec08`. Its
-individual loss test fails. Both applications still require the
+rosters. The actual episode and the separately verified transfer
+assignment of `3e67ec08` suffice in both. The specific case illustrates
+alternative proofs using the test for credit and the contingent token.
+The loose case shows that even necessary existence of every actual
+individual is compatible with this parent application. Both applications still require the
 full naming rule for a given predicate. The question is whether
 every predicate satisfying it has a bearer. This does not decide
 rational assent to GOD_4.

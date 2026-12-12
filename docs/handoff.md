@@ -339,10 +339,13 @@ source has to enter the adequate input list under the specified
 conditions. The alternative with an enabling role survives. Retire
 the input comparison unless independent evidence can distinguish
 production from enabling. Both rosters still admit the parent
-argument. For a different use of this same root, check the component
-exclusion in `867097e2` against the existing ComponentFirstness work.
-Test whether the priority of every component is needed to exclude
-this root from the constitution of its effects.
+argument. A separate open input of `867097e2` is
+`NoComponentIsFirstBeingReading` (`09c6d5f0`). The argument uses it
+at one root, so test whether it needs the rule for all components.
+Compare `ComponentFirstness.noComponentFirst` (`7998634a`) and
+`noComponentFirstOfWeak` (`719915d2`). Keep `8361dfab` distinct. Its
+world-relative cause and parthood need bridges to CAUSE_2 and
+ComponentOf. This is a proposed investigation.
 This is local conditional work.
 Do not count the occurrence route again as an independent discovery.
 The particular brute foundation study stays paused. The programs

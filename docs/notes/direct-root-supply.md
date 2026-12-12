@@ -288,6 +288,9 @@ establish rational assent to God's existence. The tied maxima lie
 outside both sets. No decision test here justifies excluding them.
 
 The [response test](response-variation.md) now distinguishes a
-positive registration from registering some value. The comparison
-identifies a required input even when its productive role is disputed.
-Both sides already grant universal scope at esse.
+positive registration from registering some value. Both stipulated
+interpretations require accounting for the source under the expanded
+input condition. Only the content-specific one meets the full loss
+test `93971abf` in that comparison. Which individuation applies to
+the actual effect remains open. Proving `da09703b` again cannot
+decide between them. Both sides already grant universal scope at esse.
