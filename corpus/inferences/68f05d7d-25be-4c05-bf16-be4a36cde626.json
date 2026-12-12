@@ -1,0 +1,10 @@
+{
+  "id": "68f05d7d-25be-4c05-bf16-be4a36cde626",
+  "label": "Vary lending to a joint supplier while keeping the plural graph at esse (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "a6a0d571-7dd3-41a9-8574-f66152c3f825",
+  "rule": "Project lending scenarios to the joint exercise rows",
+  "meaning": "A separate exercise by the first supplier can be required for the second contribution without making the first a cause of the second supplier's esse. Compare withdrawal, persistent availability and retained power. The standing graph satisfies the route with the fixed lender exercise.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

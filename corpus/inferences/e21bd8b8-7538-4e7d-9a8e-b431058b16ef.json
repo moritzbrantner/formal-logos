@@ -1,0 +1,14 @@
+{
+  "id": "e21bd8b8-7538-4e7d-9a8e-b431058b16ef",
+  "label": "Joining at esse through supply of power for the shared recipient (inference)",
+  "input_statement_ids": [
+    "b18fb4e1-2546-4607-8fb8-bb8d3d5b0d45",
+    "a1d3729c-aa8a-414f-826c-7db0a7b23b8d",
+    "aa2b0cd6-5ad5-4eb4-8a0e-072b812346b4"
+  ],
+  "output_statement_id": "9cd1588d-4416-439e-ac0c-190d46e6b753",
+  "rule": "Follow one contributor per loan until a retained power is reached",
+  "meaning": "For each of two distinct suppliers follow the supply derivation of its exercise. Stop at a retained power. Otherwise some contributor to the lender record causes the holder's esse and has a smaller derivation. The two paths reach the same bearer by uniqueness for that recipient. An equal pair joins immediately.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

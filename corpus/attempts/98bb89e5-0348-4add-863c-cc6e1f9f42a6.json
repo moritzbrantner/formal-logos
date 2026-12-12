@@ -1,0 +1,33 @@
+{
+  "id": "98bb89e5-0348-4add-863c-cc6e1f9f42a6",
+  "label": "Lending to a supplier and causing that supplier's esse",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "9cd1588d-4416-439e-ac0c-190d46e6b753",
+    "30f355a4-f4c4-4972-a788-022278442d13",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "13fca7cd-7251-4657-ad4b-71ddfea23722",
+    "8ff01f13-8a74-4057-ab3f-eb8a8d54f2e8",
+    "a1d3729c-aa8a-414f-826c-7db0a7b23b8d",
+    "a6a0d571-7dd3-41a9-8574-f66152c3f825",
+    "aa2b0cd6-5ad5-4eb4-8a0e-072b812346b4",
+    "b18fb4e1-2546-4607-8fb8-bb8d3d5b0d45"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Inductive supply for each supplier at a shared recipient, at most one bearer exercising retained powers there and a cause of the holder's esse among the contributors to each actual lender record for borrowed power give local joining. Stable power and withdrawal give the last premise. See docs/notes/given-power.md.",
+  "evidence": [
+    "188e1fb8-5888-40d6-8a03-0ff7ca18e07e",
+    "2c13da52-d8c3-4c41-b2a2-71eb0e3f0217",
+    "7986b439-1733-48a8-b27d-2af65ded34bd"
+  ],
+  "blocker": "The plural graph permits both indispensable contributions and a required lender without a cause of the holder's esse among the contributors to the lender record. Test whether the holder can retain its esse without this power and what changes the allowed rows represent.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}
