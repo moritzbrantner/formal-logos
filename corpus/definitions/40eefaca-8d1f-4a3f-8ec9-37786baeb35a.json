@@ -1,0 +1,20 @@
+{
+  "id": "40eefaca-8d1f-4a3f-8ec9-37786baeb35a",
+  "label": "Actualities of a root and constitutive content of its nature agree",
+  "term": "Actualities of a root and constitutive content of its nature agree",
+  "definition": "For each root here or at an accessible world and each respect, the respect is part of the proposed constitutive content of its essence exactly when the root has that actuality at that world.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootRange.Reflects",
+  "definition_ids": [
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "183b48d2-1753-583d-aef9-4199cff86231",
+    "86b6b285-4fc6-530b-80e6-16e41aeaf4d6"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-range.md."
+}

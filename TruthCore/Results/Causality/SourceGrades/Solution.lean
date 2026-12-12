@@ -44,6 +44,26 @@ theorem supply {W B P R : Type} (m : Profile W B) (w : W)
   have path := (TruthCore.Causality.finiteCausalPath_iff_reflTransGen _ _ _).mp route
   exact (MaximumCausation.collapse p hCompose path (Ne.symm ne)).2.2.2
 
+/-- The selected source possesses every represented actuality, before
+any ranking is introduced. -/
+theorem perfectAt {W B P R : Type} (m : Profile W B) (w : W)
+    (p : PrimaPars.Question3.Article4.Profile B P R)
+    (s : B) (hs : ActualRoot m w s)
+    (hExisting : ExistingInActAt m.ontic p.InAct p.esse w)
+    (hEsse : EsseCauseIsActualConcreteGround m w p.CausesIn p.esse)
+    (hCompose : ActualEsseCauseComposes p)
+    (hConnect : WeaklyConnected (graph p))
+    (hFork : LocalForksJoin (graph p))
+    (hBeing : ActualityOnlyInsofarAsBeingReading p.InAct p.esse)
+    (hPreexist : PerfectionsOfEffectPreexistInCauseReading p.InAct p.CausesIn p.esse) :
+    IsPerfect p.InAct s := by
+  classical
+  have all := supply m w p s hs hExisting hEsse hCompose hConnect hFork
+  intro x r hx
+  by_cases eq : x = s
+  · exact eq ▸ hx
+  · exact hPreexist s x r (all x eq (hBeing x r hx)) hx
+
 theorem common {W B P R : Type} (m : Profile W B) (w : W)
     (p : PrimaPars.Question3.Article4.Profile B P R)
     (hRoot : ActualRootExistsAt m w)
@@ -83,14 +103,8 @@ theorem maximal {W B P R : Type} (m : Profile W B) (w : W)
     (hPreexist : PerfectionsOfEffectPreexistInCauseReading p.InAct p.CausesIn p.esse)
     (hExcess : ExcessInBeingIsExcessInAct p.InAct MoreIn p.esse) :
     GradesToMaximumAtBeing p.InAct MoreIn p.esse := by
-  classical
   obtain ⟨s, hs⟩ := hRoot
-  have all := supply m w p s hs hExisting hEsse hCompose hConnect hFork
-  have perfect : IsPerfect p.InAct s := by
-    intro x r hx
-    by_cases eq : x = s
-    · exact eq ▸ hx
-    · exact hPreexist s x r (all x eq (hBeing x r hx)) hx
+  have perfect := perfectAt m w p s hs hExisting hEsse hCompose hConnect hFork hBeing hPreexist
   exact fun _ => ⟨s, maximalOfPerfect hExcess (hExisting s hs.1.2) perfect⟩
 
 theorem criterion : Criterion := by

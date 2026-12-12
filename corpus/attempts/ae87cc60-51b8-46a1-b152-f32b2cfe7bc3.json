@@ -1,0 +1,32 @@
+{
+  "id": "ae87cc60-51b8-46a1-b152-f32b2cfe7bc3",
+  "label": "Test matching of roots by the respects actual at each world",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "c85f8d26-2eeb-4333-acc3-c119f2084e8b",
+    "7e88ac5b-bfd9-49f9-bebb-52c787400e84",
+    "2a0dcffd-475c-4979-8955-034ce9ef8dfd",
+    "d86cc834-c360-4583-8e7b-70fc1b474d46",
+    "8251a437-0c0b-4750-ae35-875402d40f34",
+    "ee70d22f-2bdc-4e89-b508-011a92cec4d7",
+    "f7ba225e-3f5c-47df-ab15-63daaf16438e",
+    "d516423a-662c-4d37-b3b6-92d4635b787c"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Local perfection and the agreement of acts with the content of essence let us compare two worlds by the respects actual in any individual. The same range gives matching roots. The converse assumes perfection at the roots compared. The disjoint models distinguish this from identity. See docs/notes/root-range.md.",
+  "evidence": [
+    "72f779fc-2e0a-4d8d-92f7-e50ae9bf6083",
+    "3f5b6c59-2daa-4401-8d30-21eeb2428e54",
+    "0b70f0e0-f1f7-4cbf-8a5c-929f53634d87"
+  ],
+  "blocker": "The automatic search could not represent a function from worlds to profiles. The explicit models leave open whether the same acts have to be present in different worlds and whether they determine the essence of the root. Test a power that is present with and without its exercise.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

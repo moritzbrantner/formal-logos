@@ -1,0 +1,11 @@
+{
+  "id": "3f5b6c59-2daa-4401-8d30-21eeb2428e54",
+  "label": "Test when equal content requires the same range of acts",
+  "argument_id": "8a8a8906-d8e9-4be4-b60e-1be40d47bc0d",
+  "challenge_module": "TruthCore.Results.Causality.RootRange.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootRange.Solution",
+  "theorem": "TruthCore.Results.Causality.RootRange.reverse",
+  "comparator_config": "results/3f5b6c59-2daa-4401-8d30-21eeb2428e54/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-range.md."
+}

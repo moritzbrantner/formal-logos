@@ -1,0 +1,10 @@
+{
+  "id": "13b148c8-daf5-432f-b13e-8dd722b39e5e",
+  "label": "Test changes in the acts of disjoint roots",
+  "subject_kind": "argument",
+  "subject_id": "11bf2dce-be91-48af-baaf-f37000e03a7f",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "c85f8d26-2eeb-4333-acc3-c119f2084e8b",
+  "note": "Test the conditions for matching across worlds."
+}

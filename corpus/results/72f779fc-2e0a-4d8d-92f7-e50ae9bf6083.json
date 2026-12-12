@@ -1,0 +1,11 @@
+{
+  "id": "72f779fc-2e0a-4d8d-92f7-e50ae9bf6083",
+  "label": "Matching roots through perfection and the same respects",
+  "argument_id": "5557b675-5c32-46ab-a06b-7e421787b4e2",
+  "challenge_module": "TruthCore.Results.Causality.RootRange.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootRange.Solution",
+  "theorem": "TruthCore.Results.Causality.RootRange.matching",
+  "comparator_config": "results/72f779fc-2e0a-4d8d-92f7-e50ae9bf6083/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-range.md."
+}

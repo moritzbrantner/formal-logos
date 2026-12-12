@@ -329,3 +329,11 @@ These are conditional findings. I find no overall priority for a
 personal source over the surviving alternatives on these tests alone.
 The [independent reviews](notes/foundation-comparison-review.md)
 include the exact revisions and objections.
+
+[Comparing actualities across worlds](notes/root-range.md) connects
+the supply and individuation arguments. With local perfection and
+agreement of the root's acts with the proposed content of its essence,
+the same range of realized respects gives matching roots (`72f779fc`).
+The reverse proof assumes perfection at the matched roots. The disjoint models
+separate matching from identity. Whether an unexercised power counts
+as possessing the relevant actuality matters for both arguments.
