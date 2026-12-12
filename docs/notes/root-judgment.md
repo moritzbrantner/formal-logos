@@ -168,11 +168,20 @@ reason (F6, `f56b2ee7`) back through the population argument. The graph
 flags `4991364a` as a loop back. Count the conditional incompatibility,
 with no independent warrant from the loop. Withholding `ee4ab504` or
 `cb140912`, singly or jointly, leaves P unreachable from the remaining
-selected inputs in the argument synthesis. The new options require
-additional inputs. That search supplies no necessity proof.
+inputs of `5cfae543` in the argument synthesis. Removing excluded
+middle leaves another option **with changed inputs**. Supply the local
+case splits and complete list in `b0c852b2` and grant stable identity
+`aede33f4` directly or via `16b097f4` and `abe615df`. Using `8ce9dedf`
+would bring excluded middle back. Neither substitution removes
+`cb140912`. The search supplies no necessity proof.
 
 Reopen for a reason to accept the actual survey `f3bcec37` independently
 of assuming a successful answer, or a change to the evidence standard.
-Next test whether a cause of being must also cause the particular
-perfections of the effect (`b26c10a0`). A rival allowing a distinct
-source of specification would bear directly on the same description.
+For `b26c10a0` start from the [existing secondary-only
+control](causal-perfection-transfer.md#shared-background-tests-and-surviving-rival)
+`b0e72763` and [the selective loss test](actuality-esse-research.md#what-selective-loss-establishes-2026-11-25-1934).
+Hold the recipient and exercise fixed. Seek independent evidence that
+the sustaining source supplies the power actually used in that
+exercise. A secondary could specify the effect even if the primary
+supplies that power. Check whether any proposed evidence already
+assumes the disputed causal credit before extending the graph.

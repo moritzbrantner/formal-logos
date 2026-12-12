@@ -17,8 +17,14 @@ formal revision `2680bb61e`. With a supplied root, stable identity and
 the seven conditions give the description before naming. Under the
 stated comparison, rejection of denial leaves a separate question of
 evidential access. Keep the survey open and avoid returning its F6
-output through population. Next test `b26c10a0` against a distinct
-source of specification of perfections on this same effect.
+output through population. For `b26c10a0` start at `b0e72763`.
+Check for independent evidence that the source supplies the operative
+power when a secondary specifies this effect.
+
+For local integration on `research/foundation-comparison`, import
+`TruthCore.Explanation.InquiryAccuracy` from `InquiryPresence` and
+remove the latter’s duplicate definitions of `accuracy`, `Permitted`
+and `AssentRequired`. The namespace stays the same.
 
 Two connections remain planned. For `ab5182f4` → `f56b2ee7`, show how
 a gain over suspension gives an applicable consideration without

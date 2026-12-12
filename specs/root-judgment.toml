@@ -77,7 +77,7 @@ premises = ["dc397705-d727-419e-92f9-65d44e1ff15d", "aede33f4-7c3e-4bd4-a0c9-87b
 conclusion = "0b0d4c5e-0a9e-5eab-9f7d-6f2d5c3cc82f"
 axioms = []
 rule = "Identify each maximum and exclude any strict advantage over the root"
-meaning = "A maximum distinct from the root would ground it. Stability gives identity. Any comparison placing another above the root would supply a maximum, now known to be that root. Apply the remaining premises for causation of every other bearer, transfer and exclusion from composition."
+meaning = "A maximum distinct from the root would ground it. Stability gives identity. Any comparison placing another above the root would supply a maximum, now known to be that root. The root must therefore cause the being of every other bearer in act in being. Apply transfer and exclusion from composition."
 description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
 strong_version_needed = { "cb1cdea9-eb6c-578c-8008-84e0d4107fd3" = "The proof excludes any distinct cause of the actual root without an antecedent supplying the actuality of that cause. The weaker rule needs that input." }
 
@@ -148,16 +148,6 @@ predicate = "refutes"
 object_kind = "statement"
 object_id = "68280fdc-c83c-441f-97da-2f7026132e02"
 note = "This exclusion relies on the stated metaphysical inputs, stable identity and naming. It does not itself produce a witness."
-
-[[relation]]
-id = "ef345a2c-1d12-4ee0-8f2d-9870d6986b0f"
-label = "A positive witness is inconsistent with denial"
-subject_kind = "argument"
-subject_id = "870d74e2-dc5f-4755-9edb-a313ca4752cd"
-predicate = "refutes"
-object_kind = "statement"
-object_id = "68280fdc-c83c-441f-97da-2f7026132e02"
-note = "Direct incompatibility. Using existence itself cannot independently defend it."
 
 [[statement]]
 id = "aba24471-3218-4f49-8f61-80d733083412"
