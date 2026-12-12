@@ -17,7 +17,7 @@ label = "The actual roster has a complete finite list with each internal ground 
 lean = "Inspected"
 definitions = ["a86f57ac-b363-48f3-b379-1d1f1efa095a", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
 disambiguations = ["6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "c529e8d3-43e3-53a8-a82f-3955e9815265"]
-paraphrase = "Open analyst premise. At the selected world a list contains just the actual concrete individuals and includes every such individual. Each ground edge within it holds or its negation holds."
+paraphrase = "Open analyst premise. At the selected world a list contains just the existing individuals satisfying the supplied classifier and includes every such individual. Each ground edge within it holds or its negation holds."
 
 [[statement]]
 id = "68280fdc-c83c-441f-97da-2f7026132e02"
@@ -66,7 +66,7 @@ premises = ["56f68b40-9737-59a0-8cac-5610980a1547", "5c898d24-d1f7-5087-b09e-328
 conclusion = "dc397705-d727-419e-92f9-65d44e1ff15d"
 axioms = []
 rule = "Search twice in the supplied finite list"
-meaning = "For each listed individual find an incoming ground or exclude every such ground. Search the same list for a root. Failure would contradict whole roster nontrapping with population."
+meaning = "For each listed individual find an incoming ground or exclude every such ground. Search the same list for a root. Failure would contradict the absence of a trap for the populated roster."
 description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
 
 [[argument]]
@@ -77,7 +77,7 @@ premises = ["dc397705-d727-419e-92f9-65d44e1ff15d", "aede33f4-7c3e-4bd4-a0c9-87b
 conclusion = "0b0d4c5e-0a9e-5eab-9f7d-6f2d5c3cc82f"
 axioms = []
 rule = "Identify each maximum and exclude any strict advantage over the root"
-meaning = "A maximum distinct from the root would ground it. Stability gives identity. Any strict advantage over the root would supply a maximum, now known to be that root. Apply the remaining premises for universal causation, transfer and exclusion from composition."
+meaning = "A maximum distinct from the root would ground it. Stability gives identity. Any comparison placing another above the root would supply a maximum, now known to be that root. Apply the remaining premises for causation of every other bearer, transfer and exclusion from composition."
 description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
 strong_version_needed = { "cb1cdea9-eb6c-578c-8008-84e0d4107fd3" = "The proof excludes any distinct cause of the actual root without an antecedent supplying the actuality of that cause. The weaker rule needs that input." }
 
@@ -114,7 +114,7 @@ premises = ["8626f8a5-9531-5da7-9ebd-f901e74b1129"]
 conclusion = "a78d12ca-b0d6-4cea-809e-7aaa748c6559"
 axioms = []
 rule = "Introduce double negation"
-meaning = "A positive existential witness contradicts its denial."
+meaning = "An existential witness contradicts its denial."
 description = "Analyst formulation for #143. Attribution deferred. See docs/notes/root-judgment.md."
 strong_version_needed = { "8626f8a5-9531-5da7-9ebd-f901e74b1129" = "This is the projection from a witness to the weaker conclusion. Assuming only the weaker version would restate the conclusion." }
 

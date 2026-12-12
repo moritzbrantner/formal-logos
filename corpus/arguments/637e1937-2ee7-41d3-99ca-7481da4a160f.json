@@ -10,7 +10,7 @@
   "inference_ids": [
     "9a9ec7e8-f5b5-4436-b268-11caef65c2a7"
   ],
-  "meaning": "For each listed individual find an incoming ground or exclude every such ground. Search the same list for a root. Failure would contradict whole roster nontrapping with population.",
+  "meaning": "For each listed individual find an incoming ground or exclude every such ground. Search the same list for a root. Failure would contradict the absence of a trap for the populated roster.",
   "definition_ids": [
     "f825624c-78af-5df8-ba76-c9ef691eb9af",
     "c57e2682-08e6-527e-950f-0fa0a7ff11ef",

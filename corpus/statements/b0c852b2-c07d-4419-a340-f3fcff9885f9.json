@@ -1,7 +1,7 @@
 {
   "id": "b0c852b2-c07d-4419-a340-f3fcff9885f9",
   "label": "The actual roster has a complete finite list with each internal ground edge settled",
-  "paraphrase": "Open analyst premise. At the selected world a list contains just the actual concrete individuals and includes every such individual. Each ground edge within it holds or its negation holds.",
+  "paraphrase": "Open analyst premise. At the selected world a list contains just the existing individuals satisfying the supplied classifier and includes every such individual. Each ground edge within it holds or its negation holds.",
   "lean_declaration": "TruthCore.Causality.RootJudgment.Inspected",
   "definition_ids": [
     "a86f57ac-b363-48f3-b379-1d1f1efa095a",

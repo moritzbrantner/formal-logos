@@ -6,7 +6,7 @@
   ],
   "output_statement_id": "a78d12ca-b0d6-4cea-809e-7aaa748c6559",
   "rule": "Introduce double negation",
-  "meaning": "A positive existential witness contradicts its denial.",
+  "meaning": "An existential witness contradicts its denial.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

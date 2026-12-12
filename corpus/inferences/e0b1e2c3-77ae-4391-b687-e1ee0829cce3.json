@@ -14,7 +14,7 @@
   ],
   "output_statement_id": "0b0d4c5e-0a9e-5eab-9f7d-6f2d5c3cc82f",
   "rule": "Identify each maximum and exclude any strict advantage over the root",
-  "meaning": "A maximum distinct from the root would ground it. Stability gives identity. Any strict advantage over the root would supply a maximum, now known to be that root. Apply the remaining premises for universal causation, transfer and exclusion from composition.",
+  "meaning": "A maximum distinct from the root would ground it. Stability gives identity. Any comparison placing another above the root would supply a maximum, now known to be that root. Apply the remaining premises for causation of every other bearer, transfer and exclusion from composition.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }
