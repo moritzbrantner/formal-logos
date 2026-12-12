@@ -1,0 +1,10 @@
+{
+  "id": "f8d015de-09b1-4cd7-8ddb-78f89ffde6c7",
+  "label": "Test transfer with the same changes to the inputs",
+  "subject_kind": "argument",
+  "subject_id": "a5ac821e-5c85-4b2a-a6e7-01578a654c76",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+  "note": "Test transfer with the same changes to the inputs."
+}

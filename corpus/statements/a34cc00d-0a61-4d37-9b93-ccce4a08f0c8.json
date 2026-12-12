@@ -1,0 +1,17 @@
+{
+  "id": "a34cc00d-0a61-4d37-9b93-ccce4a08f0c8",
+  "label": "An actual response can fail at an accessible world with its subject present",
+  "paraphrase": "Open analyst premise. The subject is concrete and exists at the selected world where the response holds. At some accessible world this subject exists but the response fails.",
+  "lean_declaration": "TruthCore.Causality.ResponseVariation.Varies",
+  "definition_ids": [
+    "7ecddce7-2657-452b-8322-d89dd3292cca",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "35fa7162-6cb3-52e1-ac5b-66afc318c74f",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

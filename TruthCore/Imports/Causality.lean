@@ -335,6 +335,7 @@ public import TruthCore.Causality.RelayBlockBound
 public import TruthCore.Causality.RelayCutSensitivity
 public import TruthCore.Causality.RelayFeedInventory
 public import TruthCore.Causality.RelaySourceRecognition
+public import TruthCore.Causality.ResponseVariation
 public import TruthCore.Causality.RestatedPremises
 public import TruthCore.Causality.RetainedGround
 public import TruthCore.Causality.RivalRefutationsRound2

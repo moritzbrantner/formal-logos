@@ -1,0 +1,15 @@
+{
+  "id": "7ecddce7-2657-452b-8322-d89dd3292cca",
+  "label": "An actual response can fail at an accessible world with its subject present",
+  "term": "Change in a response across accessible worlds",
+  "definition": "The subject is concrete and exists at the selected world where the response holds. At some accessible world this subject exists but the response fails.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ResponseVariation.Varies",
+  "definition_ids": [
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "note": "Analyst formulation. See docs/notes/response-variation.md for the open application and limits."
+}

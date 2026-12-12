@@ -1,0 +1,129 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Causality.ResponseVariation"
+results = "TruthCore.Results.Causality.ResponseVariation"
+
+[[statement]]
+id = "ae220eb1-b3f4-40ca-ad8b-39323c379784"
+label = "The exercises of the CAUSE_2 sources fix each actual response"
+lean = "ProducersFix"
+definitions = ["ac209caa-3a52-42f7-b805-7d921ea98ac1", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Open analyst premise. For every actual respect other than esse the response holds with all inputs present. Any two tests that agree on the inputs from its causes agree on the response."
+
+[[statement]]
+id = "c4daa577-bf11-4ff9-8347-3308f33803b7"
+label = "Every tested realization of the response requires the indexed token"
+lean = "RequiresToken"
+definitions = ["c3e60b68-8297-43f7-88a5-d31e4dd73299", "b6a80a5f-db61-4b95-a3e0-9d60e43cc666", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Open analyst premise. For each bearer and distinct cause with a token of an actual respect other than esse, every test with the response also has the token in being."
+
+[[statement]]
+id = "93971abf-ab83-495d-b29f-606f2992b59e"
+label = "Each distinct CAUSE_2 of the token passes the test of removal"
+lean = "TokenLoss"
+definitions = ["a33c401c-8e70-4ace-9b44-41be8a662815", "b6a80a5f-db61-4b95-a3e0-9d60e43cc666", "485e0f57-b72e-489b-8131-48a7b167630d", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Open analyst premise. For each indexed token of an actual respect other than esse and each cause in the test, if that cause gives the token being, the token is present with all inputs and absent when just the input of that cause is removed."
+
+[[statement]]
+id = "a34cc00d-0a61-4d37-9b93-ccce4a08f0c8"
+label = "An actual response can fail at an accessible world with its subject present"
+lean = "Varies"
+definitions = ["7ecddce7-2657-452b-8322-d89dd3292cca", "1b8baf77-84fa-5513-a138-7fa14840dd87", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["35fa7162-6cb3-52e1-ac5b-66afc318c74f", "7507d645-874d-5434-add8-2f49c2801d36"]
+paraphrase = "Open analyst premise. The subject is concrete and exists at the selected world where the response holds. At some accessible world this subject exists but the response fails."
+
+[[statement]]
+id = "1121aacf-a578-4bfd-8bf4-8ee817af3161"
+label = "Existence of this token at an accessible world implies the response there"
+lean = "ContentFixed"
+definitions = ["34bcedd0-2bb5-4997-8e8e-b1f8970223ab", "1b8baf77-84fa-5513-a138-7fa14840dd87", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["35fa7162-6cb3-52e1-ac5b-66afc318c74f", "7507d645-874d-5434-add8-2f49c2801d36"]
+paraphrase = "Open analyst premise. At every accessible world where this token exists the selected response holds."
+
+[[argument]]
+id = "8a638867-191f-4833-9075-677fa9c577cd"
+label = "Attribution to the CAUSE_2 of a token through loss of the response"
+theorem = "credit"
+premises = ["ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "ae220eb1-b3f4-40ca-ad8b-39323c379784", "c4daa577-bf11-4ff9-8347-3308f33803b7", "93971abf-ab83-495d-b29f-606f2992b59e"]
+conclusion = "879803d9-3f9b-4c14-a76c-2c3c82823a52"
+axioms = []
+rule = "Use dependence on the inputs of the causes"
+meaning = "Removal of this one input removes the token and thus the response. The input must belong to a cause of the response."
+description = "Analyst formulation. Attribution deferred. See docs/notes/response-variation.md."
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "Decide membership in the set of inputs." }
+comparator_theorems = ["causeOrBackground"]
+
+[[argument]]
+id = "ca4754b8-c3ce-45df-8706-b5b6eac3a37f"
+label = "Variation of the response excludes full modal collapse"
+theorem = "notCollapsed"
+premises = ["a34cc00d-0a61-4d37-9b93-ccce4a08f0c8"]
+conclusion = "185ce448-0297-51f9-95f6-e272dba93156"
+axioms = []
+rule = "Test collapse on the response itself"
+meaning = "The response holds here and fails at an accessible world."
+description = "Analyst formulation. Attribution deferred. See docs/notes/response-variation.md."
+
+[[argument]]
+id = "31c5a570-d6f2-478c-af5c-c70a1d7640c9"
+label = "A token with fixed content witnesses CONTINGENCY_1 under variation of the response"
+theorem = "contingent"
+premises = ["a34cc00d-0a61-4d37-9b93-ccce4a08f0c8", "adb5020c-f115-5a26-a736-343ec2fc9d68", "1121aacf-a578-4bfd-8bf4-8ee817af3161"]
+conclusion = "c94b5446-e7e7-5b36-9bed-288959725526"
+axioms = []
+rule = "Use the same world where the response fails"
+meaning = "The actual token cannot exist there, since it would require the response there."
+description = "Analyst formulation. Attribution deferred. See docs/notes/response-variation.md."
+
+[[statement]]
+id = "124f9e6d-3184-4d8e-a32e-df4337a406e5"
+label = "Test production and concrete contingency for one response"
+lean = "Control.Cases"
+definitions = ["485e0f57-b72e-489b-8131-48a7b167630d", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "01b44013-2db5-546c-a22e-06104e8e724c", "1b8baf77-84fa-5513-a138-7fa14840dd87", "2088950f-802c-4961-8891-969ad60855bf", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "b6a80a5f-db61-4b95-a3e0-9d60e43cc666", "b98fe1b9-c842-4808-9b96-703d2bfc1a32", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "e36a3cf1-be2c-51a0-bb55-f388c115e11d", "f1457903-8e70-48ec-8263-c5d36a0e740d", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "f9a77a01-4dcf-5a1d-9bf7-a45a466ce504", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "a33c401c-8e70-4ace-9b44-41be8a662815", "ac209caa-3a52-42f7-b805-7d921ea98ac1", "c3e60b68-8297-43f7-88a5-d31e4dd73299", "34bcedd0-2bb5-4997-8e8e-b1f8970223ab", "7ecddce7-2657-452b-8322-d89dd3292cca"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "2d935e8e-a7d0-50db-999d-a5271406a372", "303c2298-fd1b-55f3-9754-398816a78514", "35fa7162-6cb3-52e1-ac5b-66afc318c74f", "441c08cd-8b78-5ff6-82cf-18efad3d88f7", "7507d645-874d-5434-add8-2f49c2801d36", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Hold the actual response fixed and compare two ways to identify its token. The change in response rules out an act strictly giving all actual concrete beings at every accessible world only in the case with fixed content. The account with only a secondary cause must include the first source among the additional input conditions."
+
+[[argument]]
+id = "a5ac821e-5c85-4b2a-a6e7-01578a654c76"
+label = "Compare two accounts of the token and of the cause of the exercise"
+theorem = "comparison"
+premises = []
+conclusion = "124f9e6d-3184-4d8e-a32e-df4337a406e5"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare assignments with the same response"
+meaning = "Test loss of the token and the exercise when one input changes. Interpret a change with power retained at a second world. Apply the result about a necessary act to the case with fixed content."
+description = "Analyst formulation. Attribution deferred. See docs/notes/response-variation.md."
+sense_mixing_control = true
+
+[[relation]]
+id = "ee5f2028-0d75-4ea2-952e-ca1e820f0614"
+label = "Test which cause must enter the conditions for the exercise"
+subject_kind = "argument"
+subject_id = "a5ac821e-5c85-4b2a-a6e7-01578a654c76"
+predicate = "tests"
+object_kind = "statement"
+object_id = "879803d9-3f9b-4c14-a76c-2c3c82823a52"
+note = "Test which cause must enter the conditions for the exercise."
+
+[[relation]]
+id = "f8d015de-09b1-4cd7-8ddb-78f89ffde6c7"
+label = "Test transfer with the same changes to the inputs"
+subject_kind = "argument"
+subject_id = "a5ac821e-5c85-4b2a-a6e7-01578a654c76"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b26c10a0-983d-5a88-aa03-cc601bc1ddc6"
+note = "Test transfer with the same changes to the inputs."
+
+[[relation]]
+id = "90efd83b-ea30-44e0-b7ac-aa61db6ae3c2"
+label = "Test concrete contingency with the subject present throughout"
+subject_kind = "argument"
+subject_id = "a5ac821e-5c85-4b2a-a6e7-01578a654c76"
+predicate = "tests"
+object_kind = "statement"
+object_id = "c94b5446-e7e7-5b36-9bed-288959725526"
+note = "Test concrete contingency with the subject present throughout."
