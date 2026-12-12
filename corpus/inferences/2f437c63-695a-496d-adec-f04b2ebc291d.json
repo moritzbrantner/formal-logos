@@ -1,0 +1,16 @@
+{
+  "id": "2f437c63-695a-496d-adec-f04b2ebc291d",
+  "label": "A finite list of actual roots from one accessible bound (inference)",
+  "input_statement_ids": [
+    "2b20b5af-d653-56ba-8001-35903fb3d1ea",
+    "09e9333a-d596-5ee1-99ce-80f1bad4a0ba",
+    "a2f4b6f0-3d86-45f4-845d-1aa4b1808f7d",
+    "bba0b10d-2b87-40f5-94f4-2d02aa1f9a08",
+    "875f183b-fcbf-4df9-aaa4-ab266950f558"
+  ],
+  "output_statement_id": "3762c19d-8d24-4645-975b-814feacbcc20",
+  "rule": "Project to the actual roots",
+  "meaning": "Apply amalgamation to each accessible concrete population and the actual one. Supply and reflection give an actual root present in the original population. Apply `oneFinite_hitting` with the bound on actual roots in one accessible world.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

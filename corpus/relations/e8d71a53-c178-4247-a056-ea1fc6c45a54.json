@@ -1,0 +1,10 @@
+{
+  "id": "e8d71a53-c178-4247-a056-ea1fc6c45a54",
+  "label": "Test the converse and the cost of denying a necessary actual root",
+  "subject_kind": "argument",
+  "subject_id": "6703ec21-a2ff-46f7-bb6c-11c783630b71",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "note": "Test the inference to a necessary actual root by variation of accessible populations."
+}

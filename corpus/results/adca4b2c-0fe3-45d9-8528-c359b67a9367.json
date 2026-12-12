@@ -1,0 +1,11 @@
+{
+  "id": "adca4b2c-0fe3-45d9-8528-c359b67a9367",
+  "label": "A finite list of actual roots from one accessible bound",
+  "argument_id": "2a4ba830-8880-4a7b-922b-3650dff05981",
+  "challenge_module": "TruthCore.Results.Causality.RootPanel.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootPanel.Solution",
+  "theorem": "TruthCore.Results.Causality.RootPanel.panel",
+  "comparator_config": "results/adca4b2c-0fe3-45d9-8528-c359b67a9367/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-panel.md."
+}

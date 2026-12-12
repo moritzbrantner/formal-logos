@@ -1,0 +1,19 @@
+{
+  "id": "5722df5d-e9f6-439b-b89b-c0561a1d01c1",
+  "label": "Presence of an actual root at an accessible world",
+  "term": "Presence of an actual root at an accessible world",
+  "definition": "A candidate is an actual concrete root at the base. At an accessible world `present` means that the very same individual exists there. It may have a ground there.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootPanel.present",
+  "definition_ids": [
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-panel.md."
+}

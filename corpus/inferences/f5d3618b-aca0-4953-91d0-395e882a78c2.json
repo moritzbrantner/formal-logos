@@ -1,0 +1,13 @@
+{
+  "id": "f5d3618b-aca0-4953-91d0-395e882a78c2",
+  "label": "Subtraction by combining an absence with the actual world (inference)",
+  "input_statement_ids": [
+    "2b20b5af-d653-56ba-8001-35903fb3d1ea",
+    "09e9333a-d596-5ee1-99ce-80f1bad4a0ba"
+  ],
+  "output_statement_id": "022a9a8e-8ff9-49c1-9002-0b3f742dc31d",
+  "rule": "Restrict both populations",
+  "meaning": "Apply amalgamation to the concrete populations here and at a world of absence. The result satisfies `NoNewcomer` and still lacks the individual.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

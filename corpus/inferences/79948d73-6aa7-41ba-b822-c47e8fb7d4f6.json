@@ -1,0 +1,14 @@
+{
+  "id": "79948d73-6aa7-41ba-b822-c47e8fb7d4f6",
+  "label": "A necessary actual root from finite coverage and joint absence (inference)",
+  "input_statement_ids": [
+    "2b20b5af-d653-56ba-8001-35903fb3d1ea",
+    "09e9333a-d596-5ee1-99ce-80f1bad4a0ba",
+    "3762c19d-8d24-4645-975b-814feacbcc20"
+  ],
+  "output_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "rule": "Apply finite hitting to actual roots",
+  "meaning": "Apply amalgamation to each accessible concrete population and the actual one. The list therefore meets every accessible population. Restrict amalgamation to actual roots and obtain one present everywhere accessible.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}
