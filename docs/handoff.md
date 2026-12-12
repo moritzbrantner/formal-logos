@@ -10,15 +10,19 @@ If the date above is more than a few days behind `git log`, treat every item as 
 
 The existence of God and the explicit bridges to divine attributes ([AGENTS.md, Current research focus](../AGENTS.md#current-research-focus)). Lane B (history, New Testament) is paused.
 
-### What turns dependence for being into productive credit?
+### Paused at the owner's request after #2461
 
-[Decision and paired teaching histories](notes/learning-origin.md#decision)
-for transfer `b26c10a0` on `5cfae543`, formal revision `b1b20d5f4`.
-Trace the giver's operative input where possible. Dependence of every
-initial teacher for being remains compatible with a missed history.
-Reopen for evidence about actual transmission through native power.
-Next examine the one-way naming condition `1ec205ed` for the same
-bearer. Failure to supply the full description leaves the name open.
+[PR #2461](https://github.com/moritzbrantner/formal-logos/pull/2461)
+merged as `a75df30df` after the [checks](https://github.com/moritzbrantner/formal-logos/actions/runs/49019253359)
+and [independent review](reviews/pr-2461.md). No further research assigned.
+The [decision and paired histories](notes/learning-origin.md#decision)
+address the producer's skill on `5cfae543`. Tracing a contribution
+can warrant mediated credit. Requiring every productive start to be
+independent forces every such start to belong to the giver under the
+stated conditions. The rival survives. The alternative route shares
+the earlier evidence. The [local assignment](notes/root-judgment.md#local-assignment-check-on-transfer)
+and this comparison now use the same scene. Any future investigation
+of `1ec205ed` should begin with [naming assent](notes/naming-assent.md).
 
 ### When does ruling out denial give reason to believe?
 

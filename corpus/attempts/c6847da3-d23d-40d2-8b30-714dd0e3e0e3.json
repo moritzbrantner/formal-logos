@@ -57,8 +57,8 @@
     "note": "docs/notes/learning-origin.md#decision",
     "reviewed_revision": "9d14f5c2b02b03e523a3735fbb3f6e318bfb9a6e",
     "review": "accepted_qualified",
-    "publication": "published",
-    "evidence": "PR-2461 and docs/reviews/pr-2461.md, final check of 9d14f5c2b. Formal revision b1b20d5f4. General origin split and paired control. LearningPractice.Applications checks the parent, naming scope, one branch and required assent. The added startsAtSource equivalence is relative to each start under f936bf83 and excluded middle.",
+    "publication": "merged",
+    "evidence": "PR-2461 and docs/reviews/pr-2461.md, final check of 9d14f5c2b. Formal revision b1b20d5f4. General origin split and paired control. LearningPractice.Applications checks the parent, naming scope, one branch and required assent. The added startsAtSource equivalence is relative to each start under f936bf83 and excluded middle. Merged at a75df30df after GitHub run 49019253359.",
     "supersedes": "None. The ranked ancestry route remains available. This test preserves the distinction between an enabling condition and an exercised contribution. The new test diagnoses a failure and shares the productive provenance of the ranked route. It gives no independent warrant for transfer."
   }
 }
