@@ -296,6 +296,14 @@ Keep #2145 lanes 2–5 deferred.
 
 ### First trial of the revised method
 
+For the next trial use the [replay check](notes/reuse-audit-2026-12-10.md#a-check-before-another-assignment).
+Start from a proposition and its actual use in a parent argument.
+Check whether the suggested next test belongs to that use. Name
+the last obstacle and what this assignment changes before dispatch.
+At return, record whether it answered the promised question. Retry
+retrieval after updating the scoped decision. This was tested on
+`56f68b40` and `f56b2ee7` at `e49f0ee49`.
+
 On 2026-12-12 we [tested the first premise](notes/inquiry-presence.md#does-losing-belief-reasons-cost-the-argument-its-first-witness)
 of `fc46b7f9` locally on `research/foundation-comparison`.
 The [credential comparison](notes/credential-repair.md) shows

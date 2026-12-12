@@ -445,3 +445,136 @@ not establish transmission of being. A favorable instance cannot
 establish a universal. A supported obstacle to either direction
 would change what we should pursue next. This is a proposed test,
 not a new selection of a research lane.
+
+## 11. Why did we keep coming back?
+
+A proposition is a good starting address. The unit of investigation
+should be **a question about that proposition in a specific argument**.
+The same proposition can have a settled implication, an unsettled
+application and an objection that has already been answered. Choosing
+the proposition again should recover those distinctions.
+
+This audit combines a replay of one complete parent argument with
+selected historical contrasts. Two further independent Claude Opus 5.5
+readers at high effort examined the November calibration series and the
+December exercise comparison. The evidence below is the saved work and
+the replay. The sample cannot give a percentage of wasted research or
+show what every agent actually read.
+
+### A handoff failure we can reproduce
+
+I ran the same default `truth synthesis` query on every premise and
+the conclusion of [fc46b7f9](../../corpus/arguments/fc46b7f9-32d0-416d-8f72-5bc908992f30.json)
+at the main-line baseline and again after the local work. **Every first
+suggested test was unchanged**, including one absence. The rest of the
+output did change. In particular, historical attempts can be visible
+without becoming the current recommendation.
+
+| Where the query started | What happened |
+| --- | --- |
+| Excluded middle, simple priority, cause at being, grades, actuality, components and naming | The same suggestion about passive receptivity appeared for all seven. It comes from [one assessment](../../corpus/attempts/383d23ad-bec6-442c-9fec-0112df1e1c97.json) covering 49 statements. That question does not decide excluded middle. |
+| Maximum causation `d9fad785` | No directly indexed current assessment, despite the [route discussion](esse-root-leaves.md#g-overall-provisional-judgment-route-level-judgment-revision-conditions-and-next-test) identifying causal reach as decisive. |
+| Population `56f68b40` | The November test about first-person attribution and an impersonal event still led after the December example. It remains meaningful for attribution. It misses what was just answered about assent. |
+
+The local branch added 71 attempt files beyond the baseline. None of
+those additions contained a `current_assessment` at the time of this
+replay. That field is optional. Many attempts have a different purpose.
+I failed to use it for the two decisions in this trial. The CLI
+[orders the indexed assessments](../../truth/src/synthesis.rs)
+using review, scope and links to route results. It cannot infer a
+superseding judgment from the most recent proof. Simply sorting by
+date would also make an incidental mention look authoritative.
+
+**Intervention.** I added scoped assessments to
+[the witness comparison](../../corpus/attempts/f035ec0e-6947-4e27-ba25-6e91669235a0.json)
+and [the credential test](../../corpus/attempts/a5d617ae-efe5-4f50-8c8e-696f6b049e48.json).
+No Lean statement or proof changed. The new first suggestion for
+population asks whether the later universal premises still apply
+to episodes. The first suggestion for F6 changed from a test of a
+non-semantic account of abstract contents to access to an undefeated
+basis versus warrant from reliability alone. Both previous assessments
+remain available. Neither new recommendation governs unrelated uses
+of the same proposition.
+
+To reproduce, use the same release CLI throughout. Compare the corpus
+at `21faec30d` (unchanged in `009388448`) and `332e4f659`. For each UUID
+in `premise_statement_ids` and `conclusion_statement_id` run
+`truth synthesis UUID` and compare the first line beginning
+`Next test —`, retaining missing values. For the intervention compare
+`332e4f659` with `e49f0ee49` for `56f68b40` and `f56b2ee7` using their
+full UUIDs. I checked the scope, next test and note in `synthesis`,
+`brief` and `dossier` for both. The displayed argument before the
+assessment stayed unchanged. This establishes a retrieval effect.
+Whether it changes the next investigation still needs a prospective test.
+
+### Four different ways work can look repetitive
+
+1. **The same condition comes back disguised as an explanation.**
+   [Result 8352638b](../../corpus/results/8352638b-8792-4417-9c3d-2ebb932f11a0.json)
+   derives root simplicity from a presentation. Under the recorded
+   background and side conditions, the converse constructs such
+   a presentation from simplicity. The route gained a characterization.
+   To gain warrant it needs grounds for the presentation beyond that
+   construction. This goes deeper than duplicate notation.
+2. **Different approaches inherit the same disputed step.** The
+   [November 28 checkpoint](https://github.com/moritzbrantner/formal-logos/issues/2145#issuecomment-7229144907)
+   already recorded parity between a personal source and an impersonal
+   account allowing mind-independent distinctions. The
+   [December 10 review](https://github.com/moritzbrantner/formal-logos/issues/2145#issuecomment-7591682337)
+   identified about ten angles that failed to separate them on
+   cognition. The dispute concerns whether what guides a selection
+   must be apprehended. Deriving more structure in the selection can
+   leave that question untouched. The same review records a change
+   concerning wisdom, so this diagnosis is specific to cognition.
+3. **A tractable subquestion takes the place of the stated question.**
+   The [December 5 comparison](contractive-borrowed-power-1378.md#does-bearer-priority-give-the-weak-return-2316-2026-12-05)
+   already distinguished a bearer being required from its being a
+   constituent of the explanation. The December 11 test and the
+   [alternative records](exercise-alternatives.md#which-records-were-exercised)
+   clarified how to trace contributions. A backup can mask a real
+   contribution. Loss remains sufficient under its premises. It
+   fails as a necessary test. The less demanding condition yields the
+   same intermediate conclusion. The blocker survives because which
+   record was exercised is stipulated. Another deletion on those
+   very records cannot establish that fact.
+4. **Different unsuccessful tests can earn a change of direction.**
+   On November 17 the
+   [ascent](causal-perfection-transfer.md#recipient-relative-limitation-and-source-scoped-ascent-2026-11-17),
+   [candidate orders](causal-perfection-transfer.md#independent-fullness-candidates-and-rival-comparison-2026-11-17)
+   and [whole-power test](causal-perfection-transfer.md#whole-power-possession-on-the-same-source-2026-11-17)
+   each tried a different way to identify more and less being.
+   They located the same missing interpretation. A productive change
+   of question came in the [November 20 comparison](causal-perfection-transfer.md#god_4-maximal-cause-route-universal-transfer-sibling-2026-11-20).
+   What did a proof of God’s existence actually use? Result
+   `fd3330d0` retains the conclusion with transfer restricted to a
+   universal cause. The matched model `fcc91ba5` separates this from
+   requiring the same transfer of every cause of being. That is a
+   real reduction of the commitment needed by the proof. It provides
+   no second independent reason for the existence of a universal cause.
+
+### A check before another assignment
+
+Ask the worker to finish one sentence **before** building anything.
+
+> The last investigation could not decide ___ because ___. This time
+> we can test ___ using ___. On one outcome ___ changes in argument
+> ___. On the other outcome ___ survives or fails.
+
+Read the last test in its source. If it concerns another proposition
+in a shared review, recover the question from this argument's use of
+the premise. Reject a repeat with the same evidence, assumptions,
+rival and expected consequences. A change of words or a fresh agent
+does not change any of them. A new counterexample, weaker sufficient
+condition, genuinely different explanatory account, disputed bridge
+tested on shared evidence or cross-argument conflict can justify a
+return. When the evidence can only settle a structural question,
+name that limit and retain the original warrant question.
+
+At integration, compare the promised effect with the result. If the
+assignment answered a different question, say which and why. A proof
+check certifies the mathematics. A reviewer should also try to make
+the rival survive **while granting the new result**. Update the scoped
+assessment for a consequential reviewed decision, then retrieve the
+proposition as a fresh worker would. If that worker could still
+reasonably repeat the completed test, repair the handoff before
+dispatching another round.
