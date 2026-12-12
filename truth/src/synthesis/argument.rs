@@ -270,16 +270,68 @@ pub fn report(
     json["withheld_assessments"] = json!(reviewed_inputs);
     json["previous_investigations"] = json!(investigations);
     if compare {
+        // The first assessment for a statement may concern another use of
+        // it. Show every matching scope once, even under a small example
+        // limit. Keep the assessment's own IDs separate from attempt targets.
+        let ids = selected
+            .iter()
+            .copied()
+            .chain([target])
+            .map(str::to_owned)
+            .collect();
+        let assessments = crate::lifecycle::current(corpus, &ids);
+        let (refs, ids) = assessment_refs(&assessments, target);
+        output.push(format!("Conclusion {target} — {refs}"));
+        json["conclusion_assessment_ids"] = ids;
         let mut comparisons = Vec::new();
         for &sid in &selected {
             let s = replay(&rules, id, target, &selected, BTreeSet::from([sid]));
+            let (refs, ids) = assessment_refs(&assessments, sid);
             output.push(format!(
-                "Withhold {sid} — selected argument applicable: {}, conclusion reachable: {}.",
+                "Withhold {sid} — selected argument applicable: {}, conclusion reachable: {}.\n  {refs}",
                 s.selected_applicable, s.reachable
             ));
-            comparisons.push(s);
+            let mut row = serde_json::to_value(s).map_err(|e| e.to_string())?;
+            row["assessment_ids"] = ids;
+            comparisons.push(row);
         }
-        json["comparisons"] = json!(comparisons);
+        if !assessments.is_empty() {
+            output.push("Check the scope before choosing a test. One assessment can cover several statements. See --json for all judgments and revision tests.".into());
+            for (i, row) in assessments.iter().enumerate() {
+                let field = |key: &str| row[key].as_str().unwrap_or_default();
+                output.push(format!(
+                    "[{}] {} ({}, {}, {}) — {}\n  {}",
+                    i + 1,
+                    field("scope"),
+                    field("date"),
+                    field("review"),
+                    field("publication"),
+                    field("note"),
+                    field("path")
+                ));
+            }
+        }
+        json["comparison_assessments"] = Value::Array(assessments);
+        json["comparisons"] = Value::Array(comparisons);
     }
     Ok((json, output.join("\n\n")))
+}
+
+/// Numbers are local to the text index. JSON links by stable attempt ID.
+fn assessment_refs(rows: &[Value], statement: &str) -> (String, Value) {
+    let mut refs = Vec::new();
+    let mut ids = Vec::new();
+    for (i, row) in rows.iter().enumerate() {
+        if row["statement_ids"]
+            .as_array()
+            .is_some_and(|xs| xs.iter().any(|x| x == statement))
+        {
+            refs.push(format!("[{}]", i + 1));
+            ids.push(row["attempt_id"].clone());
+        }
+    }
+    if refs.is_empty() {
+        refs.push("no assessment indexed here".to_owned());
+    }
+    (refs.join(" "), Value::Array(ids))
 }

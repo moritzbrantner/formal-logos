@@ -25,21 +25,66 @@ flowchart TD
     C -->|Accepted or precisely limited| H[Update affected routes and handoff]
 ```
 
+### Check the assignment before starting
+
+Apply this check to a proposition or a group of propositions in a
+**particular parent inference**, even on a single route. Use the existing
+[brief](../AGENTS.md#worker-brief-and-handoff) in the issue or handoff.
+The coordinator tries the proposed result before assigning it. The
+worker checks that choice against the actual proof and reports a
+repeat as soon as it is recognized.
+
+1. **Recover the last answer.** Use [retrieval](agent-operations.md#retrieval-before-research),
+   including local findings with their revision and publication status.
+   Follow the [comparison commands](../truth/README.md#statement-synthesis)
+   from the statement to its exact consumer. Read the scopes indexed by
+   `truth synthesis ARGUMENT_ID --compare-premises --json`, including
+   shared and conflicting judgments. Check the original attempt, later
+   work and closest Lean proof or failure case. An example in the summary,
+   a date or a shared ID cannot select the applicable next test. If no
+   assessment fits, reconstruct the baseline from the evidence.
+2. **Try the proposed success now.** Keep the same senses, witnesses and
+   other inputs. Substitute it into the parent and work through the
+   consequence for the case for God. Use `--without ID` once per input
+   in **one command** to check joint withdrawal. Check the denial separately.
+   Read the actual proof of any alternative route. Graph reachability
+   alone cannot supply a matching witness. If the result already follows,
+   compose it and address the remaining question.
+3. **Let the rival grant it.** Try to preserve the strongest rival's
+   explanation with that very result. Can another candidate or a repaired
+   account fit the same observations? Which commitment would force the
+   difference? Check for a converse that obtains the proposed evidence
+   from the disputed conclusion itself. Seek a reason for the distinguishing
+   assumption available without that inference. Apply the same challenge
+   to the preferred view. Test coverage before extending a verdict about
+   one witness or pair of models to a whole family.
+
+Use this short instruction for the worker. Point to existing evidence
+instead of copying it.
+
+> At revision ___ the closest result ___ left ___ undecided in argument
+> ___ because ___. Even granting ___ the rival can still ___. Test ___
+> using ___ that was missing before. If it succeeds ___ changes for the
+> parent. Otherwise ___ survives or fails. Check this prediction first
+> and return any mistaken assignment with the evidence.
+
+**Decide whether to proceed.** Reuse a completed answer immediately.
+Reopen an investigation when a recorded condition is met or a materially
+different test is available. Say what changed in evidence, assumptions,
+rival, inference or application and why it matters. A fresh worker,
+renaming, or a finer partition with the same obstacle cannot justify
+repetition. A shared premise may still supply a missing witness, defeat
+an objection or yield a weaker sufficient bundle. Identify that benefit
+and its limits. If neither outcome would advance the comparison, take
+the next consequential difference, including another argument family.
+Keep necessary meaning repairs and explicit replication distinct from
+fresh support. No new form, score or proof quota is required.
+
 ### From a disputed premise to a conclusion
 
-Apply this even to a disputed premise used by a **single** route.
-Before assigning new work, draft the best current answer from
-[existing records](agent-operations.md#retrieval-before-research) and
-`truth synthesis PREMISE_ID`. Check the Lean types. If the pieces exist,
-**compose them first**. Resume an unfinished comparison at its missing
-test. Keep independent work running under the parallel policy.
-
-Use this brief in the existing issue or handoff. A worker can own one
-part of the comparison. The coordinator keeps the rest in view.
-
-> What is our current judgment about C, and why? What does the strongest
-> alternative keep, and what replaces P? Which other commitment will we
-> combine with it? How would each outcome affect C? Where will we use it?
+Use the [assignment check](#check-the-assignment-before-starting)
+before subdividing or resuming a comparison. The coordinator keeps
+the parent question active while workers investigate distinct parts.
 
 1. **Start at the conclusion.** Write the parent inference with all its
    jointly needed inputs and the strongest other route, if any.
@@ -181,12 +226,18 @@ leave the choice unsettled and what difference would matter. A technical
 blocker describes work status.
 Neither a failed search nor a surviving model supplies that assessment.
 
-Before opening a deeper branch, return the latest finding to this
-comparison. If the same choice survives unchanged, switch to a different
-source of warrant, a consequence in another argument, or a challenge to
-a shared assumption. If no materially different test is available, retain
-the strongest conclusion earned, record the reopening condition and move
-to the next consequential question. Keep the existing rules for
+**Compare the promised change with the actual one.** The coordinator
+replays the original inference with and without the finding. Name the
+gap closed, moved or left in place, the rival that still survives and
+the effect on the case for God. If the answer concerns a different
+question, preserve the original target. A narrower result needs its
+own scope and a check of whether it suffices. Distinguish a conditional
+gain from a new reason to believe a premise. Keep a useful negative
+finding and apply the [assignment check](#check-the-assignment-before-starting)
+to the next test. When none is available, state what evidence would
+justify reopening and move to another consequential question.
+
+Keep the existing rules for
 [continuation](../AGENTS.md#research-continuation-and-stopping),
 [review](#final-outcome-review-and-repair) and [integration](#pr-completion-contract).
 A partial checkpoint can merge with its unfinished parent clearly identified.
@@ -197,7 +248,7 @@ An attempt records work status. Add no separate register or score.
 
 Use `truth synthesis PREMISE_ID` to read the judgments about that premise and see which arguments use it. If you have the question but lack its statement ID, `truth synthesis --question "…"` retrieves prior findings and their associated statements.
 
-When distinct arguments have been decomposed and still depend on the same open premise, make its **negation** the next research question. Name the arguments and the exact premise each uses. Retrieve earlier work on both sides, including the strongest surviving objection and its recorded reopening condition. If the routes use different senses or witnesses, investigate the bridge between them first.
+When distinct arguments still depend on the same open premise, apply the [assignment check](#check-the-assignment-before-starting) to its **negation**. Resume at the unresolved difference if that denial has already been tested. Name the arguments and the exact premise each uses. Retrieve earlier work on both sides, including the strongest surviving objection and its recorded reopening condition. If the routes use different senses or witnesses, investigate the bridge between them first.
 
 Write the denial with its original scope. For example, a single exception would defeat the claim that the giver of a recipient’s existence contributes productively to each of its operations. A rival can grant the gift of existence and claim that a secondary cause supplies one operation without that further contribution. The issue is whether the giver also contributes to that very operation. Evidence that the secondary cause is active fits both accounts.
 
@@ -280,6 +331,12 @@ Before a consequential definition, bridge, claimed defeat or influential judgmen
 4. **Compare readings and warrant.** Preserve meaningful alternatives and compare their consequences under explicit assumptions without forcing a winner. Logical weakening can improve a sufficient premise set; it does not by itself establish equal or greater warrant or applicability. Check claimed novelty against the exact prior theorems and dependencies.
 
 An automated pass, such as an `@codex review` returning "no major issues", is a bug review. It does not replace this challenge for a research PR, and it does not make such a PR ready to merge.
+
+For a parent comparison, also challenge the [promised effect](#when-the-parent-question-has-been-answered).
+Grant the finding and try to restore the rival, including a different
+witness satisfying the same observations. Check the final recommendation
+against the closest completed test. Correct an overclaim even when the
+underlying theorem is valid.
 
 #### Recurring semantic defects (pre-push checklist)
 
@@ -745,7 +802,12 @@ This is a scoped author/reviewer requirement, not a new automatic proof gate.
    must not ask for the completed test again. Reconcile the linked subject note,
    issue's visible current status and designated handoff. Preserve historical
    findings, valid earlier proofs and assessments of other scopes, including
-   disagreements. A later note or GitHub comment alone does not replace this
+   disagreements. Replay the original statement lookup and the parent
+   comparison on the proposed head. Can a fresh worker recover the answer,
+   surviving rival and reopening condition from both ends? If a completed
+   test still looks actionable, repair the scoped record or add a precise
+   cross-reference to the existing handoff before redispatch. Give the
+   lookup and outcome in the PR. A later note or GitHub comment alone does not replace this
    scoped reconciliation. Declare `revisions` and assess affected downstream
    uses only for actual changes of meaning, warrant or influential judgment;
    ordinary completion/publication bookkeeping does not require them.
