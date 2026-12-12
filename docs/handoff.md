@@ -294,14 +294,31 @@ and [correction](notes/correction-subject.md) results are local on
 `research/foundation-comparison`. Do not repeat their tests as new work.
 Keep #2145 lanes 2–5 deferred.
 
-On resuming argument research, first [reconstruct one parent decision](systematic-corpus-loop.md#from-a-disputed-premise-to-a-conclusion)
-from existing records. Choose a consequential argument with available
-results on opposing sides. Try to write its [verdict](systematic-corpus-loop.md#when-the-parent-question-has-been-answered)
-before dispatch. Locate the first missing comparison, especially a
-combination of existing commitments that nobody has tested together.
-Record what each outcome would change. After the test, return to that
-same decision and challenge the strongest repair. Carry unfinished
-comparisons forward even when an individual proof has merged.
+### First trial of the revised method
+
+On 2026-12-12 we [tested the first premise](notes/inquiry-presence.md#does-losing-belief-reasons-cost-the-argument-its-first-witness)
+of `fc46b7f9` locally on `research/foundation-comparison`.
+The [credential comparison](notes/credential-repair.md) shows
+how a credential can have reasons with none prior to the instance it
+certifies. Under the six stated assumptions, denial of such a witness
+leads to contradiction. With excluded middle the witness follows.
+The [worked application](../TruthCore/Results/Explanation/InquiryPresence/Doubt.lean)
+at `39c2713c5` tests assent, denial and suspension with changing witnesses.
+No premise was established. The [reuse audit](notes/reuse-audit-2026-12-10.md#9-what-to-carry-into-the-parent-argument-trial-2026-12-12)
+explains which earlier work to retrieve first.
+
+If continuing this comparison, test whether the same domain can
+include episodes and still satisfy the later universal premises.
+Do not count the occurrence route again as an independent discovery.
+The particular brute foundation study stays paused. The programs
+and lane choices below remain in force.
+
+The [independent reviews](notes/foundation-comparison-review.md#credential-priority-and-assent-in-performed-doubt)
+cover the local outcome through `c3c961da9`. Lean checked the worked
+application. The two registered diagnostics and their companion
+proofs passed Comparator and NanoDa. The strategy alone went into
+[PR #2456](https://github.com/moritzbrantner/formal-logos/pull/2456).
+The trial findings have no hosted verification.
 
 ## Previous comparison of assent and suspension
 

@@ -4685,3 +4685,220 @@ reasons wherever a reason is requested. Only the end needs an empty
 list. The note and synthesis correctly distinguish the sufficient limit
 condition from a single-stage win with positive error. No further
 semantic findings. This re-check leaves certification to the usual gates.
+
+---
+pr: pending
+title: Warrant for the existence of something concrete with different witnesses
+kind: full
+reviewed: workflow trial drafts against 21faec30d, local outcome 39c2713c5, repairs c3c961da9
+reviewer: independent semantic challengers, Claude Opus 5.5, high effort
+verdict: ACCEPT with the qualifications of the final delta review
+repairs: Replaced the exploratory synthesis and tested the external comparison. Clarified the scope of priority failure, aggregate warrant and the limits of the inventory test.
+records: 0e962bb9, 5945b928, 647c4c0d, 7642a476, 8c150708, 8dd89d1e, 918ba1f9, a5d617ae, bc993aa3, cb9fe0e9, eddb255b, f035ec0e
+---
+
+# Credential priority and assent in performed doubt
+
+The first report concerns the two exploratory Lean drafts and a
+superseded synthesis. Its line references and theorem names refer to
+those drafts. The second report concerns the actual argument and worked
+application. The third checks repairs. The current assessment is in
+[credential repair](credential-repair.md) and [inquiry presence](inquiry-presence.md#does-losing-belief-reasons-cost-the-argument-its-first-witness).
+
+## Initial challenge
+
+**Verdict: REPAIR.** The synthesis needs small text repairs, and no new research. The main credential inference is correctly stated and worth keeping. The problems are an overstated claim of novelty, one wrongly worded inference about 0436de86, one claim that isn't encoded, and some missing links and limitations. Line numbers refer to `.cache/trial/verdict.md` unless another file is named. I made no edits and ran nothing, per the brief. I took the coordinator's word that both Lean files compile.
+
+## Worth keeping (new inference, checked against the Lean)
+
+1. **`reasonClauseFromCalibrations`** (`reasons.lean:44`). On the shared `joint` data, the two basis rules and presentation imply that every believed, warranted credential has an active reason. This separates the two halves of T (`EpistemicCredentialing.lean:51`) in Lean. Before, `actual-inquiry-presuppositions.md:457` only asked for that split in prose. The paraphrase at lines 15–21 is correct.
+2. **`transferFailureIsPriorityFailure`** (`reasons.lean:63`). Line 28's combination is valid. You get F6 from b3ddb7c4. Then 2efdb275 (`Solution.lean:38`, used in contrapositive) with C, W and presentation gives ¬T. This theorem then gives an active instance whose credential has reasons, none of them prior. Note this combination is not one compiled theorem.
+3. **`flatControlUncalibrated`** (`reasons.lean:135`). Lines 22–24 are accurate. With flatData's belief and warrant fixed, no basis data meets both rules, because rain is warranted but has no reason.
+4. **`directRepairModel`** (`reasons.lean:173`). This is the nonvacuity witness for item 2: a calibrated control where T is dropped and C, W, F6 and presentation hold. It formalizes the "simultaneous support" repair from note line 499 and the boundary stated in 2efdb275's own description. The caveats at lines 31–33 (all contents warranted, the credential certifies itself) are correct and enough.
+5. **`streamRepairModel`** (`reasons.lean:197`). This is a calibrated version of an existing control; line 33 states it correctly. Its marginal value is small, because the open basis is trivial.
+6. **Withdrawals (lines 70–75).** All five are correct. In particular, T asks for one prior support while `SupportIsPrior` asks for every one, and `realizerPresentOfRepresentation` proves only one direction, so strictness is unproved.
+
+## Mostly juxtaposition or re-packaging
+
+- **`reasonlessRivalModels`** (`reasons.lean:215`) restates the existing `WarrantControls` (`EpistemicReasonBearer.lean:36`, profiles 2 and 3). The credential fields C, T and W hold only vacuously, from the existing noReason control profile.
+- **`priorityRevisionForced` / `strictChallengeLosesWarrant`** combine 134bb9d9 and 25e0c5b2 through the stronger `SupportIsPrior`. The verdict rightly does not adopt them.
+- **`populationSurvivesPriorityRevision`** is a pure composition of b3ddb7c4 and b50727e1. No credential premise appears only because b50727e1 never had one.
+- **`populationOnEitherAccount`** (`performance.lean:33`):
+  - Its bearer branch is the existing `populationFromDoubt`.
+  - Its event branch is the existing bearer-free route: `existenceFromOccurrence` (46c875b1) → a4c8b0ce → `concretePopulation` (5a8cda5c), via 13b5b929, with the bridge restricted to episodes that realize a doubt.
+  - The new parts are only the local bridge `DoubtRealizerPresentAt`, the disjunction, and the third conjunct of `retainedDoubtDenialCost`. That conjunct follows trivially from classification plus denial.
+- **`existenceNeutralModel`** is the same model as the existing `presenceOmissionControl` (`FirstPersonWitness/Solution.lean:206`). It adds the failure of the event bridge and a restricted reason relation.
+- **`processOnlyNihilistModel`** only shows compatibility; line 60 says so.
+
+## Errors and smallest repairs
+
+1. **Novelty overstated (lines 46–53).** "The second worker identifies another route" ignores the registered bearer-free route 46c875b1 → 5a8cda5c.
+   - **Repair:** "The second worker restricts the existing bearer-free occurrence route (46c875b1, 5a8cda5c via 13b5b929) to a bridge local to the doubt and joins it to `populationFromDoubt`. Whether the restriction is strictly weaker is unproved."
+2. **Wrong inference about 0436de86 (lines 62–63).** "Rejecting that premise requires testing the classification of the relevant individual" is false. 0436de86 is universal, so one counterexample anywhere rejects it. The intended point is about defeating population, and that needs a classification premise local to the witness, which no trial theorem states. As written, every theorem takes the universal premise.
+   - **Repair:** "A counterexample elsewhere refutes 0436de86 as stated but not population: each proof applies classification only to its witness. Defeating population needs the relevant individual to fail classification." Optionally encode the local weakening in one line.
+3. **Unencoded claim (lines 58–59).** "Its selected reason holder is also absent there" is not a conjunct of `existenceNeutralModel`. It does follow from that model's conjuncts, and it repeats the existing `StandpointControl` (`EpistemicReasonBearer.lean:51`).
+   - **Repair:** cite `StandpointControl`, or add the conjunct `¬ ReasonBearerPresentAt performanceOnlyReason (fun _ => ()) (ontic true) false`.
+4. **The credential result is never tied to the parent premise.** The verdict never names b50727e1 or ada25623, so the step from the credential findings to 56f68b40 is left implicit.
+   - **Repair (one sentence):** "Under the two basis rules and some warranted acceptance, F6 holds whatever the credential policy (b3ddb7c4). Population then follows via b50727e1 with ada25623 and 0436de86. A strict C∧T∧W policy leaves no warranted acceptance (134bb9d9, 25e0c5b2) unless it rejects a basis rule (`WarrantControls`). So its blocking force comes from the warrant dispute, not the credential demand."
+5. **The assent condition is nearly the conclusion (lines 8–11).** Once someone "counts an actual instance … as an existent", population follows from classification alone (5a8cda5c), and the doubt only picks out the witness. The bridge that carries the weight is the localized 13b5b929, and the verdict states its positive warrant only for "realistic process accounts" (lines 51–52).
+   - **Repair:** state the warrant from note §4, lines 486–494: an actual presented instance distinguishes the existential claim from its denial.
+   - Name the rival, existence-neutral occurrence, and its price: nothing exists where its own doubt occurs.
+   - Record that the rival carries no substantive objection: it names no independent mechanism, so it is only an alternative witnessed by a model.
+6. **Suspension is left untested.** Line 70 correctly withdraws the claim about reasons to suspend, but the owner focus asks for suspension to be tested.
+   - **Repair:** list it as a limitation. A skeptic who has only a reason to suspend on the bridge falls outside both the predicate and 146b502b (note line 503), and is an open condition for revising the verdict.
+7. **Minor (P3):**
+   - Theorem names are missing for most claims. Cite those in the theorem list below.
+   - Line 17 narrows `SurvivingBasisGivesReason`, which counts every surviving basis, not only bases of warranted acceptances.
+   - Lines 15–16 list "some warranted acceptance" as a premise that `reasonClauseFromCalibrations` does not need.
+   - Line 30, "what breaks in this repair", is ambiguous.
+   - Line 45 restates note line 448 and line 35 restates the note §7 assessment (line 527); both should be cited as unchanged earlier judgments, not new preferences.
+   - The conditions for reopening (lines 66–67) should also cover the absence of the reason bearer (ada25623) and the relevant individual failing classification.
+
+## Theorem and result links
+
+- **Trial theorems:** `reasons.lean:44, 63, 135, 173, 197, 215` and `performance.lean:17, 24, 33, 55, 83, 101`.
+- **Existing results:**
+  - In `TruthCore/Results/Logic/EpistemicCredentialing/Solution.lean`: 134bb9d9 (`:19`), 2efdb275 (`:38`), 97736a08 (`:49`), 25e0c5b2 (`:55`), 1583ce3d (`:136`).
+  - In `TruthCore/Results/Logic/EpistemicReasonBearer/Solution.lean`: b3ddb7c4 (`:14`), b50727e1 (`:31`).
+  - 46c875b1: `AssertionRetorsion/Solution.lean:38`. 5a8cda5c: `RepresentedOccurrence/Solution.lean:35`.
+  - `populationFromDoubt`: `FirstPersonWitness/Solution.lean:90`.
+
+## Limitations
+
+- These are analyst formulations with no source claims.
+- All models are structural surrogates with trivial carriers. Reliability, suspension and the mapping from Basis to Consideration are not modelled, and no model is claimed to apply to reality.
+- No combination is registered as a result.
+- I did not assess the other inputs of fc46b7f9, persistence, PSR or brute foundations.
+
+## Replacement synthesis and argument records
+
+**Verdict: REPAIR.** All the repairs are wording or links. No new Lean is needed. Both proofs say what the main claims say. The problems are one ambiguous relation note, an unstated limit on the located witness, a missing link from the inquiry-presence section to the new results, and one tension inside the section's own argument. I worked from the delivered proofs at 39c2713c5, using only Read, Grep and Glob. I took the build, Comparator and NanoDa results from you.
+
+## CredentialPriority: what the proofs show
+
+**`irrefutable` (proved without excluded middle).** From six premises it derives ¬¬`CredentialWithoutPriorReason`:
+- some warranted belief;
+- every warranted acceptance needs a surviving basis (0e2bbd59);
+- every surviving basis gives a reason (6b4e3331), stated on `joint`;
+- presentation (1b74e22c);
+- universal credentialing, C;
+- well-founded priority, W.
+
+The proof is a well-founded induction on `Acc`. In each step the credential's content is believed and warranted. Through `joint`, the basis rule then gives it a reason, and presentation turns that reason into an active instance. The induction hypothesis rules out every earlier instance. b3ddb7c4 then supplies one active instance, which gives the contradiction. No classical step is used. With empty permitted axioms in Comparator, this holds for all three theorems.
+
+**Where the step from denial to existence is used.** Only in `located` (5945b928) and in the second conjunct of `withPopulation`. Both take excluded middle as an explicit hypothesis and use it once, as double-negation elimination at this one existential (e2d8d9a4). The note and `strong_version_needed` say exactly this. The parent fc46b7f9 already takes ee4ab504 as an input. No other claim depends on this step:
+- the population conjunct does not;
+- the `controls` theorem shows its witness directly;
+- Doubt.lean does not.
+
+**How it differs from 97736a08 and 2efdb275.** Those give only ¬(F6 ∧ presentation ∧ C ∧ T ∧ W), or ¬T. ¬¬CWPR is constructively stronger than ¬T, because CWPR directly contradicts T. The new part is the conjunct "the credential has some active reason". It needs the basis rules applied to the credential belief itself, which `joint` does. This is the inference the earlier review listed as useful but not yet compiled (item 2, `transferFailureIsPriorityFailure`).
+
+**`controls`.**
+- `flatControlUncalibrated` is correct: rain is warranted but `Reason` holds only for `even`.
+- The direct profile meets all six premises. It violates T, exhibits CWPR, and has the credential `true` certifying both ((),false) and its own reason ((),true), which I treat as one certifying content.
+- It is a nonvacuity witness for the premises of `irrefutable`, a calibrated replacement for the old flat omission model, and nothing more. The note says so.
+
+**`withPopulation`.** Its population conjunct is b3ddb7c4 followed by b50727e1. It uses only the three warrant premises, ada25623 and 0436de86, and none of C, W or presentation. The theorem is a conjunction over shared hypotheses and adds no inferential strength. `credential-repair.md:40-44` states this correctly.
+
+**Usefulness to the parent.** Real but modest, and diagnostic only. Suppose a credentialist keeps the warrant premises, C and W. They must give up T. The failure is then one of priority: the credential has reasons, but none prior. It is not a failure of having reasons. This is the right `tests` placement on 2c352e1f. It changes no premise or root status, and the note says so (line 81).
+
+**Definitions and reuse.** Links resolve, and the senses match `Active`, `Credential`, `prior` and the thin `Reason`. Making `joint` a definitional identification is a legitimate instantiation, not a hidden bridge. Both frames use the supplied warrant predicate (15160f9d), and the identification is stated in the module docstring and the argument's meaning. `BasisData` is the minimal addition; `ReliabilityFrame` itself could not carry the credential data.
+
+### Findings, with the smallest fix for each
+
+1. **P1 (record wording), relation 8dd89d1e.** The note "meets all three premises … together with the proposed credential conditions" can be read as claiming the profile meets T, which it violates. Fix: "…together with presentation, universal credentialing and well-founded priority; it violates prior transfer."
+2. **P2, the located witness is weaker than it may read.** CWPR allows a witness where the credential's reason is the very instance it certifies (x = (s,c)). Irreflexivity of a well-founded order then gives "none prior" automatically. Fix: add one clause to eddb255b or 5945b928 and `credential-repair.md`: "The credential's reason may be the certified instance itself; independence of that reason is not shown."
+3. **P2, missing definition link.** 26cbf25d (reliability frame, basis, support) is not linked from 8c150708 or 647c4c0d, although both Lean types use `joint` and `BasisData`. Report this as a single finding.
+4. **P3, wording.**
+   - cb9fe0e9, 918ba1f9 and 0e962bb9 say the warranted belief "has no support". It has no *reason*, so no surviving basis can support it.
+   - "`cb9fe0e9` tests survival" (`credential-repair.md:45`) should name what is tested: whether the omission model survives the basis rules.
+   - 647c4c0d says "support" where it means "reason".
+5. **P3, note hygiene.** `credential-repair.md:77-81` cites draft commits (16cd96dc8, 565e040bf) that will not reach main. Move that history to attempt a5d617ae.
+6. **Optional.** A one-line lemma `CredentialWithoutPriorReason f d → ¬ PriorCredentialReason f d` would make the word "Locate" in the label checked rather than obvious.
+
+## Inquiry-presence section, Doubt.lean, attempt f035ec0e, handoff
+
+**Checked against the code and correct:**
+- Every cell of the table.
+- The representation (`represented s ↔ s = some false`), reason and population columns.
+- No candidate exists in both live rows.
+- `AssentRequired` over the two live rows, via `criterion`.
+- Every answer is `Permitted` once the empty row is admitted, via `mixed`.
+- `existenceFromOccurrence` does suffice with a single episode.
+- Suspension is handled correctly. It is only *permitted* under an external dominance standard. No internal reason is attributed, and a reason to suspend is said to fall outside the predicate (lines 221-223, and the attempt's blocker).
+- The empty-inventory row is not claimed to support anything.
+- The point about a counterexample to classification elsewhere is logically right. Each proof applies classification only to its own witness.
+- The domain conditions (lines 174-176) are explicit.
+
+`criterion` uses `by_contra`, but only on equality in `Option Bool`, not at an existential.
+
+> **Correction from the final review below.** The first direction also
+> uses contradiction at an arbitrary proposition. The worked application
+> uses the converse. Its declaration depends on `propext`, `Classical.choice`
+> and `Quot.sound`. The two CredentialPriority results and their companions
+> were verified with empty axiom lists.
+
+7. **P2, missing link back to the new results.** The section never cites 5945b928 or cb9fe0e9, and never links `credential-repair.md`. As a result, "Universal credentialing alone cannot block this argument" (lines 189-190) has no support inside the section. Line 191 also says "prior supporting reason", which blurs a reason with a basis. Fix:
+   - Line 190: "(cb9fe0e9: C with W and presentation is consistent with the warrant premises; `withPopulation` shows population does not use them)".
+   - Line 191: "Adding presentation, a prior reason for every credential (T) and W to C…".
+   - Add one sentence: "Without T, the failure is priority only (5945b928, [credential repair](credential-repair.md))."
+8. **P2, internal tension in the discriminating test.** Line 228 grants that the rival, which indexes occurrences as primitive truths, also distinguishes successive performances. Line 230 then favors the episode as "the very episode that distinguishes performing from replaying". So that test does not separate the two readings. Fix: "Both readings distinguish performing from replaying. The rival's price is that nothing exists where its own doubt occurs. I see no independent reason to exclude the episode." The preference itself stays as unresolved philosophy, not an error.
+9. **P3, classification is not tested in the example.** Classification holds trivially in every row, because `act s b _ := s = some b`, and presence holds vacuously in rows 2 and 3. The table therefore varies only the inventory. Say so next to "The assignments are stipulated."
+10. **P3, attempt and handoff wording.**
+    - The attempt label says "justify". Use "Can different witnesses leave assent the only permitted answer…".
+    - The handoff pins Doubt.lean at `643f7ed03`. Confirm the file is unchanged at 39c2713c5, or pin that revision.
+    - "identifies which prior-support demand fails" should read: "shows that under the warrant premises T fails as priority, not as missing reasons."
+
+## Open philosophy (not errors)
+
+- The reliability objection to 0e2bbd59, including whether warrant for a credential differs from first-order warrant. This would escape `joint`.
+- Whether the actual domain admits episodes.
+- The rival that indexes occurrences, which is witnessed by a model and carries no substantive objection.
+- The other universal premises of fc46b7f9 in a domain that includes episodes.
+
+None of this establishes a premise or the root.
+
+## Check of the remaining changes
+
+**ACCEPT.** I checked revision c3c961da9 using Read, Grep and Glob only, and took the build, Comparator and NanoDa results from you.
+
+## Findings 1–5 and 7–10
+
+1. **Resolved.** Relation 8dd89d1e now names presentation, universal credentialing and well-founded priority, and says the second profile violates prior transfer. This matches the conjunct list of `CredentialPriorityControls` (`TruthCore/Logic/CredentialPriority.lean:110-117`).
+2. **Resolved.** eddb255b (in both the record and the spec) and `credential-repair.md:40-41` now say the credential's reason may be the instance it certifies, and that no independence is claimed. The Lean definition allows exactly this: `x` and `(s, c)` can coincide (`CredentialPriority.lean:57-59`).
+3. **Resolved.** 26cbf25d is now linked from 8c150708, 918ba1f9, 647c4c0d and the batch definitions. It is correctly absent from eddb255b, because `CredentialWithoutPriorReason` does not use `joint`.
+4. **Resolved.**
+   - "Has no attributed consideration for believing it" is true in the flat profile.
+   - Strictly, `flatControlUncalibrated` (`Solution.lean:76-82`) fails on `goalRelative.Reason`, not on `CountsAsReason`. In `goalRelative` the two coincide (both hold only for `even`, `EpistemicReasonDefinitionFork.lean:132-133`), so nothing is overstated. Writing "no reason" would track the proof more closely, but this is optional.
+   - Line 47 of `credential-repair.md` now names the test. 647c4c0d is fixed.
+5. **Resolved.** The draft-commit history has moved out of the note and into the summary of attempt a5d617ae.
+7. **Resolved.** At `inquiry-presence.md:189-199` the section now:
+   - links the credential note;
+   - cites cb9fe0e9 for the joint model;
+   - cites 5945b928 as conditional on excluded middle;
+   - says `withPopulation` needs no credential policy;
+   - replaces "prior supporting reason" with "a prior reason for every credential of an active instance".
+
+   The unsupported sentence "Universal credentialing alone cannot block this argument" is gone.
+8. **Resolved.** Lines 233-237 now grant that both readings distinguish performing from replaying, and that this cannot settle which inventory to use. What remains ("I count actual processes among the candidates; no independent ground for excluding them") is a provisional judgment. It has reopening conditions and rests on the stated domain condition (lines 174-176). It is not presented as proved, and no rival is said to be defeated. Lines 179-182 claim only that the episode is a *candidate*, so the earlier tension is gone.
+9. **Resolved.** Lines 215-216 match the code. Classification holds by construction (`act s b _ := s = some b`), and the reason holder's presence holds vacuously wherever `reason s` is false.
+10. **Resolved.**
+    - The attempt label now asks about "the only permitted answer".
+    - The handoff pins 39c2713c5. The delta does not touch Doubt.lean, so the file is the same at c3c961da9.
+    - The handoff now separates the denial being contradictory under six assumptions from the witness following only with excluded middle.
+
+**Constructive vs classical.** The qualification is preserved everywhere it appears: `credential-repair.md:35-39`, `inquiry-presence.md:193` and the handoff. `located` still uses excluded middle only through `e2d8d9a4` (`Solution.lean:57`). The constructive part, `irrefutable`, remains a ¬¬ claim.
+
+## The `criterion` remark
+
+You are right: the earlier reviewer's remark was incorrect.
+
+- **Line 80 (`Results/Explanation/InquiryPresence/Solution.lean`).** This `by_contra` has goal `p s`, an arbitrary `Prop` with no `Decidable` instance, so it is classical double-negation elimination at `p s`. It cannot be avoided: `Permitted` is a negation, so `AssentRequired` gives only ¬¬(p s).
+- **Line 86.** This `by_contra` is on `a = some true` in `Option Bool`, which has decidable equality. As far as I know, Batteries' `by_contra` tries `Decidable.byContradiction` first, so this step is constructive.
+- **What the application uses.** `Doubt.comparison` uses only `.mpr` (`Doubt.lean:84`, i.e. lines 83-91) together with `mixed`, which is constructive. It goes from population in both live rows to `AssentRequired`, and from mixed rows to `Permitted` for every answer. That is a test of external permission only. It never uses the `mp` direction back from permission to truth in every live row.
+
+**One caveat.** Axiom accounting works per declaration, not per direction. `comparison` depends on `inquiry`, and so on the whole of `criterion`, so `#print axioms` will report the classical step anyway. "Constructive" should be said only of the inference path the application uses, never of its axiom report. No record claims otherwise. The only incorrect statement is in `.cache/trial/recheck.md:59`, so correct it there if that review gets committed under `docs/reviews/`.
+
+## Remaining substantive problems
+
+None.
