@@ -1,0 +1,182 @@
+# Analyst formulations for #2315 and #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Logic.FoundationPreference"
+results = "TruthCore.Results.Logic.FoundationPreference"
+
+[[statement]]
+id = "When profile gains give an investigator a reason for belief"
+lean = "Licensed"
+definitions = ["6f51a154-a15e-44a1-88aa-ea19890fe219", "191a97d5-7d18-4a8c-b624-6cd386d3ecf9", "d13c0241-320a-5d56-8927-341e46063e05", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "4ec6dd89-d6a0-4464-876f-2c659ab2860f"]
+paraphrase = "For any finite partial order of profiles and any nonempty family of ranking maps into one preorder satisfying Survey, a strict gain between available profiles gives a comparative consideration for believing the better account and a thin `Frame.Reason` to believe its content. The reverse comparison supplies no such consideration. Equal profiles give no comparative consideration from this test."
+
+[[statement]]
+id = "The ordinary belief comparison on the original three proposals"
+lean = "Original"
+definitions = ["6f51a154-a15e-44a1-88aa-ea19890fe219", "191a97d5-7d18-4a8c-b624-6cd386d3ecf9", "d13c0241-320a-5d56-8927-341e46063e05", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "f0fb4822-e1a2-4ecb-9c85-29f4486f4492", "0d1a9e8f-9c28-4228-ac42-727c9e9251c3", "92bfafb7-b7c7-4998-8ec7-5eb397725b03", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "4669119e-8bb3-5586-8ecb-6b3eba599efe", "0c3c8234-269b-55f6-8c96-34522dda62bf", "fad6a806-713b-5318-8309-488af704d614", "0671e02a-85d8-4a82-b733-898e4addd3c7"]
+paraphrase = "For an investigator with all three singleton proposals available in the original interpretation, Survey under the contingent-only rule gives a comparative consideration and a thin `Frame.Reason` for each of the two proposals holding throughout against the unexplained contingent one. Neither of these two proposals gets this consideration against the other. Under Survey with each account judged by its own criterion, neither the proposal labelled `np` nor the unexplained contingent proposal gets this consideration against the other. The two applications are separate conditionals."
+
+[[statement]]
+id = "Ranking the original stopping options under two rules"
+lean = "OriginalRanks"
+definitions = ["c5a0af88-1c8f-4c65-9777-6740a1541e53", "f0fb4822-e1a2-4ecb-9c85-29f4486f4492", "0d1a9e8f-9c28-4228-ac42-727c9e9251c3", "92bfafb7-b7c7-4998-8ec7-5eb397725b03", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "4669119e-8bb3-5586-8ecb-6b3eba599efe", "0c3c8234-269b-55f6-8c96-34522dda62bf", "fad6a806-713b-5318-8309-488af704d614", "6c7d2b21-8446-5e8c-bb10-ef1a58a8d735", "0671e02a-85d8-4a82-b733-898e4addd3c7"]
+paraphrase = "Every strictly increasing ranking places the proposal labelled `np` above the unexplained contingent proposal under the contingent-only rule and ties `np` and `ni` under that rule. With each account judged by its own criterion it ties `np` with the unexplained contingent proposal."
+
+[[statement]]
+id = "Existence coverage with and without persistence of the same initial bearer"
+lean = "Existence.Comparison"
+definitions = ["c5a0af88-1c8f-4c65-9777-6740a1541e53", "f0fb4822-e1a2-4ecb-9c85-29f4486f4492", "0d1a9e8f-9c28-4228-ac42-727c9e9251c3", "92bfafb7-b7c7-4998-8ec7-5eb397725b03", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "4669119e-8bb3-5586-8ecb-6b3eba599efe", "0c3c8234-269b-55f6-8c96-34522dda62bf", "fad6a806-713b-5318-8309-488af704d614", "6e0ea660-b90e-5941-8854-9f3065da893d", "6c7d2b21-8446-5e8c-bb10-ef1a58a8d735", "c29db459-b22c-430c-9305-3a15cc44426a", "179d4557-bda1-59c4-938a-b91e9974a27f", "02c59c61-4cd1-5698-9338-e4a37ebf71f4", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1cd46e06-dbd0-4e84-9b69-a5f08dce62a2", "d513fb8a-64ee-5d49-ae56-4d695f93ca71", "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae", "e7302a28-f9fc-4961-811f-bf58bd86c28d", "e8523a80-d3e5-4c00-a168-63ad37471b27", "0671e02a-85d8-4a82-b733-898e4addd3c7"]
+disambiguations = ["7aba7955-aa37-5b08-a170-8420d6142d78", "a61d3807-50e9-595e-9011-9123fd606a4b", "aeac9815-e863-4c42-b7be-89602a40ef61"]
+paraphrase = "Two coherent interpretations preserve the initial bearer as an indispensable foundation of the contingent detector. The bearer has no explanation in either interpretation. Its existence holds throughout in one and is contingent in the other. Both retain the token projection, warranted coverage of the detector and detector evidence for the bearer with entailment across accessible worlds. Local token coverage for contingent bearers holds in the first interpretation and fails in the second. With full support and the contingent-only rule the first profile is strictly above the second. Judged by their own criteria they tie. With support withheld for persistence the profiles under the contingent-only rule are incomparable."
+
+[[statement]]
+id = "The gain in the matched profiles of the initial bearer"
+lean = "Existence.Advantage"
+definitions = ["c5a0af88-1c8f-4c65-9777-6740a1541e53", "f0fb4822-e1a2-4ecb-9c85-29f4486f4492", "0d1a9e8f-9c28-4228-ac42-727c9e9251c3", "92bfafb7-b7c7-4998-8ec7-5eb397725b03", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "4669119e-8bb3-5586-8ecb-6b3eba599efe", "0c3c8234-269b-55f6-8c96-34522dda62bf", "fad6a806-713b-5318-8309-488af704d614", "0671e02a-85d8-4a82-b733-898e4addd3c7"]
+paraphrase = "For the two accounts of the same bearer and detector under the contingent-only rule with both modal commitments supported, the profile of the account with persistence throughout is strictly above that of the contingent account."
+
+[[statement]]
+id = "The investigator applies the comparative standard to both accounts"
+lean = "Existence.Application"
+definitions = ["6f51a154-a15e-44a1-88aa-ea19890fe219", "191a97d5-7d18-4a8c-b624-6cd386d3ecf9", "d13c0241-320a-5d56-8927-341e46063e05", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "f0fb4822-e1a2-4ecb-9c85-29f4486f4492", "0d1a9e8f-9c28-4228-ac42-727c9e9251c3", "92bfafb7-b7c7-4998-8ec7-5eb397725b03", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "4669119e-8bb3-5586-8ecb-6b3eba599efe", "0c3c8234-269b-55f6-8c96-34522dda62bf", "fad6a806-713b-5318-8309-488af704d614", "0671e02a-85d8-4a82-b733-898e4addd3c7"]
+paraphrase = "Open application. Both accounts of the initial bearer are available. The supplied orders, meanings and epistemic bearing satisfy Survey with the contingent-only rule and support granted to both modal commitments. The stipulated detector evidence concerns the bearer at the selected world. It supplies no independent discrimination between those modal commitments."
+
+[[statement]]
+id = "A comparative reason to believe in a necessary foundation"
+lean = "Existence.Verdict"
+definitions = ["6f51a154-a15e-44a1-88aa-ea19890fe219", "191a97d5-7d18-4a8c-b624-6cd386d3ecf9", "d13c0241-320a-5d56-8927-341e46063e05", "0c3c8234-269b-55f6-8c96-34522dda62bf", "fad6a806-713b-5318-8309-488af704d614", "0671e02a-85d8-4a82-b733-898e4addd3c7"]
+paraphrase = "For this investigator the comparison against the unexplained contingent account counts for believing the account with persistence throughout. The investigator has a thin `Frame.Reason` to believe the content of the account with persistence throughout. Comparison against it does not count for believing the contingent account. Other grounds and assent remain open."
+
+[[statement]]
+id = "Changing support can reverse the reason for belief"
+lean = "Existence.Sensitivity"
+definitions = ["6f51a154-a15e-44a1-88aa-ea19890fe219", "191a97d5-7d18-4a8c-b624-6cd386d3ecf9", "d13c0241-320a-5d56-8927-341e46063e05", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "f0fb4822-e1a2-4ecb-9c85-29f4486f4492", "0d1a9e8f-9c28-4228-ac42-727c9e9251c3", "92bfafb7-b7c7-4998-8ec7-5eb397725b03", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "4669119e-8bb3-5586-8ecb-6b3eba599efe", "0c3c8234-269b-55f6-8c96-34522dda62bf", "fad6a806-713b-5318-8309-488af704d614", "02c59c61-4cd1-5698-9338-e4a37ebf71f4", "0671e02a-85d8-4a82-b733-898e4addd3c7"]
+paraphrase = "In a specified interpretation with both proposals supported, the two orders with support first and with settled questions first together meet Survey and the verdict holds. With support withheld for persistence the two orders give opposite answers. In a second interpretation admitting just the ranking with support first, comparison counts for believing the contingent account and there is no thin `Frame.Reason` for the account with persistence throughout. Both frames meet ordinary attribution and presentation with either content assigned as correct. The tables of attributed considerations are stipulated."
+
+[[argument]]
+id = "Derive the comparative bridge for belief from ordinary attribution and presentation"
+theorem = "license"
+premises = ["eaee221f-3b1c-57c6-8817-789c12e71867", "1b74e22c-3e2e-5328-b587-6dc2517f5e3f"]
+conclusion = "When profile gains give an investigator a reason for belief"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Extend each elementary increase to strict monotonicity and test maximality within the pair."
+meaning = "A gain leaves the rival below the winner under every ranking, while the winner stays maximal. Ordinary attribution gives the consideration. Presentation at the same belief supplies the thin `Frame.Reason`. A tie leaves both maximal. The normative force of this calibration is an open application question."
+
+[[argument]]
+id = "Check the ranking consequences in the original arena"
+theorem = "ranking"
+sense_mixing_control = true
+premises = []
+conclusion = "Ranking the original stopping options under two rules"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Apply the ranking theorem to the existing comparison and transport equalities."
+meaning = "Direct corollary of the original comparisons. This checks the ranking alone and adds no independent support for the criterion."
+
+[[argument]]
+id = "Apply the licensed comparison to the original three options"
+theorem = "original"
+premises = ["When profile gains give an investigator a reason for belief"]
+conclusion = "The ordinary belief comparison on the original three proposals"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Use the original strict gain and equalities with the licensed comparison."
+meaning = "The two labels have equal profiles under the contingent-only rule. Judged by their own criteria `np` and the contingent proposal have equal profiles. Each comparison assumes its own survey and supplies no agency inference."
+
+[[argument]]
+id = "Compare two interpretations of the detector and initial bearer"
+theorem = "comparison"
+premises = []
+conclusion = "Existence coverage with and without persistence of the same initial bearer"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Retain the detector evidence and token assignment and vary presence at the third world."
+meaning = "This control distinguishes admission of a fact as an explanation, evidence for the bearer and a token for the detector. It keeps the terminal condition distinct from contingency without explanation. The common token assignment leaves the initial bearer uncovered precisely where it is contingent. Application outside this interpretation remains open."
+sense_mixing_control = true
+
+[[argument]]
+id = "Read the strict gain in the matched detector case"
+theorem = "matched"
+premises = []
+conclusion = "The gain in the matched profiles of the initial bearer"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Project the strict comparison from the detector control."
+meaning = "Direct projection from the comparison proof. The modal assumption and the warrant and support assignments are inputs of the interpretation."
+
+[[argument]]
+id = "Derive the comparative belief reason for the initial bearer"
+theorem = "preference"
+premises = ["When profile gains give an investigator a reason for belief", "The gain in the matched profiles of the initial bearer", "The investigator applies the comparative standard to both accounts"]
+conclusion = "A comparative reason to believe in a necessary foundation"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Specialize the licensed bridge and extract the thin reason and absence of a reverse consideration."
+meaning = "The gain and the open application of Survey together yield a comparative consideration under the licensed bridge. The conclusion leaves accuracy, action, full belief and independent grounds for the rival open."
+
+[[argument]]
+id = "Test the comparative norm with two admissible priorities"
+theorem = "sensitivity"
+premises = []
+conclusion = "Changing support can reverse the reason for belief"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Check strict increase of lexicographic rankings and the independent attribution tables."
+meaning = "The two orders give opposite answers to a gain in settled questions with a loss of support. Both retain the entire profile for ties. The second application varies the support input, admitted orders and attribution table together. The representations demonstrate consistency and sensitivity, with no endorsement of either order."
+sense_mixing_control = true
+
+[[relation]]
+id = "Test how a comparison can supply a reason for a particular subject and content"
+subject_kind = "result"
+subject_id = "Derive the comparative bridge for belief from ordinary attribution and presentation"
+predicate = "tests"
+object_kind = "statement"
+object_id = "f56b2ee7-c69e-5e3b-85b0-e671d907ba58"
+note = "Test how a comparison can supply a reason for a particular subject and content."
+
+[[relation]]
+id = "Test the scope of the initial demand by analogy in the original arena with no bearers"
+subject_kind = "result"
+subject_id = "Apply the licensed comparison to the original three options"
+predicate = "tests"
+object_kind = "statement"
+object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+note = "Test the scope of the initial demand by analogy in the original arena with no bearers."
+
+[[relation]]
+id = "Test the dependence of the original ranking on a restriction to contingents"
+subject_kind = "result"
+subject_id = "Check the ranking consequences in the original arena"
+predicate = "tests"
+object_kind = "statement"
+object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+note = "Test the dependence of the original ranking on a restriction to contingents."
+
+[[relation]]
+id = "Test local token coverage with the same detector and initial bearer"
+subject_kind = "result"
+subject_id = "Compare two interpretations of the detector and initial bearer"
+predicate = "tests"
+object_kind = "statement"
+object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+note = "Test local token coverage with the same detector and initial bearer."
+
+[[relation]]
+id = "Isolate the profile difference between the two tested token coverage cases"
+subject_kind = "result"
+subject_id = "Read the strict gain in the matched detector case"
+predicate = "tests"
+object_kind = "statement"
+object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+note = "Isolate the profile difference between the two tested token coverage cases."
+
+[[relation]]
+id = "Test an epistemic reason to prefer the interpretation satisfying local token coverage"
+subject_kind = "result"
+subject_id = "Derive the comparative belief reason for the initial bearer"
+predicate = "tests"
+object_kind = "statement"
+object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+note = "Test an epistemic reason to prefer the interpretation satisfying local token coverage."
+
+[[relation]]
+id = "Test whether support for the interpretation satisfying token coverage survives unequal evidence"
+subject_kind = "result"
+subject_id = "Test the comparative norm with two admissible priorities"
+predicate = "tests"
+object_kind = "statement"
+object_id = "608a262d-08fe-4dfd-9413-67e2ecf35b84"
+note = "Test whether support for the interpretation satisfying token coverage survives unequal evidence."

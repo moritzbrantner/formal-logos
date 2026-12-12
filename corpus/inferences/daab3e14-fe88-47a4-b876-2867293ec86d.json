@@ -1,0 +1,12 @@
+{
+  "id": "daab3e14-fe88-47a4-b876-2867293ec86d",
+  "label": "Apply the licensed comparison to the original three options (inference)",
+  "input_statement_ids": [
+    "2c95ab60-8603-4fdf-81a9-618decb036bc"
+  ],
+  "output_statement_id": "0456f4d8-0aab-4dff-9dd3-50590f450785",
+  "rule": "Use the original strict gain and equalities with the licensed comparison.",
+  "meaning": "The two labels have equal profiles under the contingent-only rule. Judged by their own criteria `np` and the contingent proposal have equal profiles. Each comparison assumes its own survey and supplies no agency inference.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

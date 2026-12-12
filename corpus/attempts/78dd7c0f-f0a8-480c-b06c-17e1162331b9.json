@@ -1,0 +1,39 @@
+{
+  "id": "78dd7c0f-f0a8-480c-b06c-17e1162331b9",
+  "label": "Comparative belief reasons for a necessary foundation under a declared standard",
+  "statement_ids": [
+    "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+    "39a625e4-7838-485f-880d-1d7b4e93443f",
+    "73d186cb-cd35-429b-bef0-d837fbd96fa3",
+    "2c95ab60-8603-4fdf-81a9-618decb036bc",
+    "2710ab4c-43a4-42f9-899a-70c58ab06932",
+    "b0503268-1a2c-410e-a4fc-029530b39970",
+    "47b7f8a0-39b7-43fc-9357-faca1491f05b",
+    "d8516a89-c0e5-406d-851f-99e2eac385f4",
+    "ac426bfc-8e6d-47cd-a5ba-6524c4aca38a",
+    "eaee221f-3b1c-57c6-8817-789c12e71867",
+    "1b74e22c-3e2e-5328-b587-6dc2517f5e3f"
+  ],
+  "date": "2026-12-12",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "A ranking alone gives no attribution of a comparison as support for belief. The ordinary role and presentation yield a comparative consideration and a basis for belief under the stated test of maximality. With the same bearer and detector in both accounts, exempting what holds throughout separates the accounts under equal support. Judging each by its own criterion gives parity. Removing support for persistence gives opposite answers under the two orders. An investigator taking support first can then have comparative grounds for the contingent account. The detector supports the bearer at the selected world on both readings. See docs/notes/foundation-preference.md.",
+  "blocker": "The test leaves open why answering more contrasts should count for belief and what warrants either modal account of this bearer. Compare independent evidence for absence or persistence with the detector evidence fixed.",
+  "evidence": [
+    "0d5bd704-e229-45fa-92b5-260c2d000a6a",
+    "34ae8b91-abfa-40bd-8fe0-8ea097944e4e",
+    "8fca5db0-1a48-432b-9762-2a60022c5c0f",
+    "aa41ed35-6202-4806-b6d7-98a3dc116f0b",
+    "c3c4b45b-8367-4ab9-8f9f-9cb80d059b3c",
+    "cd3e56a1-9443-43c8-a528-e0d7969a9374",
+    "cea9f80e-fdb8-42ba-8e66-be77a3cfe936"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

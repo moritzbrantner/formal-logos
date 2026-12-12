@@ -1,0 +1,12 @@
+{
+  "id": "191a97d5-7d18-4a8c-b624-6cd386d3ecf9",
+  "label": "The comparison with a particular alternative counts for believing an account",
+  "term": "comparative consideration for belief",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.FoundationPreference.ForBelief",
+  "definition": "In the supplied frame different accounts have different contents and different considerations for comparison against them. ForBelief x y says the comparison against y counts for believing the content of x for this investigator. It uses CountsAsReason at the belief attitude. `Frame.Reason` for that same subject and content is a further attribution under ConsiderationPresentation. Neither relation entails assent or accuracy.",
+  "definition_ids": [
+    "d13c0241-320a-5d56-8927-341e46063e05"
+  ],
+  "note": "Analyst formulation for #2315. The criterion and the intended interpretation of the supplied maps are open. See docs/notes/foundation-preference.md."
+}
