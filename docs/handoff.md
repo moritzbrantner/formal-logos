@@ -27,12 +27,13 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ## Next step
 
-Test the move from one contribution to joint sufficiency. Compare the
-source path in [contribution descent](notes/contribution-descent.md)
-with the existing joint derivation results in ExplanatoryClosure.
-For X1, test whether an explanation of the existence
-of a necessary individual by a distinct value fact would also show
-dependence in favouring, keeping the bearer fixed. Keep #2145 lanes 2–5 deferred.
+Test whether the law and the common member of the
+[value comparison](notes/abstract-value-foundation.md#one-bearer-and-two-populations)
+can provide a joint derivation of the companion's existence. Identify
+the exact additional input when populations tie. Compare a decision and
+an impersonal selection on the same records. Check what warrants the
+move from a maximal bearer to a universal cause independently of the
+[compactness argument](notes/compact-grades.md). Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 
@@ -191,3 +192,44 @@ force from combining priority, necessity and cognitive capacities in
 one witness. Its decisive remaining burden here is why a source with
 that causal role should have the capacity to understand. The earlier
 capacity models keep this open even when the recipient has that capacity.
+
+## The classical conclusion and the source of variation
+
+Local analyst work on 2026-12-12 through `7f3c82cf9`, baseline `7497416f3`.
+
+- [The combined application](../TruthCore/Results/Causality/CompactGrades/Applications.lean)
+  proves `da3facd6` conditionally and checks the inputs together. The
+  existence step uses `e3912d37`, coherence, ancestry, a contingent
+  existence fact and the support path premise. [Compact grades](notes/compact-grades.md)
+  supplies `e4e6b0cd` using compact bearers of esse, open strict lower
+  sets, acyclicity and possession by the higher individual. An endless
+  ascent can coexist with these assumptions. The same test has no
+  causes. Universal causation by a maximum, the other causal and
+  attribute rules and the identification remain substantive inputs.
+- [Joint derivations](notes/joint-existence.md) supply `e3912d37` via
+  a derivation of contributors, a mapping to eligible earlier existence
+  facts and a restriction of existence inputs to graph sources. Requiring
+  enablers as well is stronger. In `a74388e4`, assume full derivation,
+  actual resources, preservation of truth across accessible worlds,
+  the input restriction and ancestry. Wherever the true effect fails
+  at an accessible world, some permitted input outside the designated
+  existence facts fails there. This need not be the same input everywhere.
+- [Reasons for favouring](notes/abstract-value-foundation.md#what-would-exclude-independent-items)
+  can differ from reasons for existence even with the same bearer and
+  truth pattern. A necessary bearer with no distinct reason for existence
+  in the inclusive sense of `4896e084` excludes independent stand-ins
+  for absent inputs under `ce0d4ffa` and `91fec1d2`. These require an
+  explanatory role and transfer to existence. Extending the exclusion
+  to every bearer adds `ae195465`. Containment still permits powers.
+
+I give the value account credit for explaining a member common to all
+maximal populations if the law explains realization and existence tracks
+membership. The law leaves the difference between tied populations
+unsettled. In a joint derivation, a necessary source can contribute
+without accounting for all the variation. A personal and an impersonal
+account face the same burden if both claim that the full explanation
+guarantees the outcome. An account allowing a primitive non-necessitating
+act or draw can reject that guarantee. Evidence that one account can
+explain the varying input under a shared standard would change this
+assessment. The combined application does not decide the truth of its
+metaphysical premises or identify a historical religion.
