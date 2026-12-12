@@ -1,12 +1,12 @@
 {
   "id": "9afb9864-6b75-4c71-a7e7-2eb60eb00b07",
-  "label": "Which reports suffice for the companion with and without the common member?",
+  "label": "Which inputs suffice with and without listing the common existence fact and law?",
   "premise_statement_ids": [],
   "conclusion_statement_id": "b627c74e-c043-4e68-89c5-35a9d28c8cc3",
   "inference_ids": [
     "9bf7a5de-61d7-4d5f-98f1-07f635626ad4"
   ],
-  "meaning": "Test the input (0,1) under both selectors and (1,0) under the coded selector. Construct full derivations at (0,0) from the permitted reports and compare the contributor assignments. See docs/notes/value-companion.md.",
+  "meaning": "Test the input (0,1) under both selectors and (1,0) under the coded selector. Construct full derivations at (0,0) from the permitted inputs and compare the contributor assignments. See docs/notes/value-companion.md.",
   "definition_ids": [
     "0671e02a-85d8-4a82-b733-898e4addd3c7",
     "070437c5-bd65-46e9-958a-c6a2be5c0a0d",

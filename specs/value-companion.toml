@@ -27,13 +27,13 @@ rule = "Test the actual record and trace failure at the other world."
 meaning = "Use the producer conditions in the two populations for ancestry. Project the contributor derivation and apply the result for a necessary actual root. Among facts outside the existence facts, only realization of c can fail at the other world. Add it and supply all members."
 
 [[argument]]
-id = "Which reports suffice for the companion with and without the common member?"
+id = "Which inputs suffice with and without listing the common existence fact and law?"
 theorem = "refinedInputs"
 premises = []
 conclusion = "Which inputs are required under two rules for selecting tied populations?"
 axioms = ["propext", "Classical.choice", "Quot.sound"]
 rule = "Trace separate failures after changing one coordinate at a time."
-meaning = "Test the input (0,1) under both selectors and (1,0) under the coded selector. Construct full derivations at (0,0) from the permitted reports and compare the contributor assignments. See docs/notes/value-companion.md."
+meaning = "Test the input (0,1) under both selectors and (1,0) under the coded selector. Construct full derivations at (0,0) from the permitted inputs and compare the contributor assignments. See docs/notes/value-companion.md."
 
 [[relation]]
 id = "Test the contribution of the common member under REALIZATION_LAW_2"
@@ -47,7 +47,7 @@ note = "Inclusion in every solution with earlier truths holds even when full sup
 [[relation]]
 id = "Test the demand for a full derivation under two rules for selecting tied populations"
 subject_kind = "argument"
-subject_id = "Which reports suffice for the companion with and without the common member?"
+subject_id = "Which inputs suffice with and without listing the common existence fact and law?"
 predicate = "tests"
 object_kind = "statement"
 object_id = "6a7cefe9-70b9-4022-b278-42da15ff82b0"
