@@ -1,0 +1,13 @@
+{
+  "id": "0ad280b1-1a7e-4ad8-b3f2-ecbc06785ecb",
+  "label": "Loss on other reasons at a fixed outcome of an intellectual exercise",
+  "term": "loss on other reasons",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SustainedAttention.Loss",
+  "definition_ids": [
+    "1500b939-272a-4c1b-9a6c-8ced4a1bc925",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53"
+  ],
+  "definition": "Under every admitted assessment, an available operation with the same outcome improves on the operation performed in the strict sense of `StrictlyDominates` on other criteria alone. The alternative can vary with the assessment.",
+  "note": "Analyst formulation. With no admitted assessment this holds vacuously and fit fails. The alternative must be available to this bearer. See docs/notes/sustained-attention.md."
+}

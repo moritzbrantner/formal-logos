@@ -1,0 +1,10 @@
+{
+  "id": "01aa1a89-3621-4c98-b506-90113cc1c632",
+  "label": "Test whether the appraisal itself can fit when preference fails",
+  "subject_kind": "result",
+  "subject_id": "a73bf821-ddb8-4e18-90ec-7b9c9552c076",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "b4351980-4d62-4fdb-bbc0-3f22a65049c2",
+  "note": "Does the evidence for a strict preference also admit a direct response to the standard?"
+}

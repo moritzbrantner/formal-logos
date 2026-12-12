@@ -1,0 +1,17 @@
+{
+  "id": "5675d940-497c-400b-aa58-fcbf784f2bd3",
+  "label": "Test direct appraisal and indifference with changing alternatives",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "47fcd035-6ce6-49da-baf6-69d8067c2281",
+  "inference_ids": [
+    "ac27db86-bb60-4395-8a65-0c00fc9136c7"
+  ],
+  "meaning": "The alternatives improve on different assessments. Both lose a respect met by the response given. That respect can enter the comparison directly or through preference. Restricting availability removes both alternatives.",
+  "definition_ids": [
+    "0ad280b1-1a7e-4ad8-b3f2-ecbc06785ecb",
+    "1500b939-272a-4c1b-9a6c-8ced4a1bc925",
+    "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f",
+    "6d10034e-73d2-44b8-85d9-d5f17cf0e5e8",
+    "99f1191f-fd40-4db2-98a5-b8b976dd2015"
+  ]
+}

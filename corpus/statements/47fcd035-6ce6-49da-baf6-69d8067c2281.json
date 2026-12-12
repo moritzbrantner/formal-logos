@@ -1,0 +1,13 @@
+{
+  "id": "47fcd035-6ce6-49da-baf6-69d8067c2281",
+  "label": "Preference and direct appraisal as standards for the same exercise",
+  "paraphrase": "Both assignments match the comparison and respect inclusion. In the example, `Loss` holds without one alternative that works under both assessments. Preference in the first assignment fits. The assignment with zero preference lacks rest and its preference fails to fit. Its appraisal fits directly and varies at a fixed outcome. With only the operation performed available, its preference fits.",
+  "lean_declaration": "TruthCore.Causality.SustainedAttention.Example.Tests",
+  "definition_ids": [
+    "1500b939-272a-4c1b-9a6c-8ced4a1bc925",
+    "0ad280b1-1a7e-4ad8-b3f2-ecbc06785ecb",
+    "99f1191f-fd40-4db2-98a5-b8b976dd2015",
+    "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f",
+    "6d10034e-73d2-44b8-85d9-d5f17cf0e5e8"
+  ]
+}
