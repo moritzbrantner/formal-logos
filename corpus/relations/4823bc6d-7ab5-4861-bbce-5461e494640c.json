@@ -1,0 +1,10 @@
+{
+  "id": "4823bc6d-7ab5-4861-bbce-5461e494640c",
+  "label": "Test the scope of actuality implying being",
+  "subject_kind": "argument",
+  "subject_id": "beba3574-a44a-4409-b0d0-e07ab26981e4",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "7067553d-cad9-5d79-b6b2-912e35051530",
+  "note": "The wider interpretation keeps all the other premises of 4fa57ac9 and denies this one."
+}

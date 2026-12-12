@@ -1,0 +1,11 @@
+{
+  "id": "bbcc5120-8a62-4309-9f51-ae889e684cb3",
+  "label": "Assess individual and general assent from evidence of participation",
+  "argument_id": "534cde99-fe43-4b5a-bba7-1e9c7dbc04b2",
+  "challenge_module": "TruthCore.Results.Logic.BearerEvidence.Challenge",
+  "solution_module": "TruthCore.Results.Logic.BearerEvidence.Solution",
+  "theorem": "TruthCore.Results.Logic.BearerEvidence.assessment",
+  "comparator_config": "results/bbcc5120-8a62-4309-9f51-ae889e684cb3/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/bearer-evidence.md."
+}

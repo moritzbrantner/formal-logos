@@ -1,0 +1,10 @@
+{
+  "id": "44fdbca4-73cb-497e-a198-fb245ff1bf98",
+  "label": "Test the reason for assent to actuality implying being",
+  "subject_kind": "argument",
+  "subject_id": "534cde99-fe43-4b5a-bba7-1e9c7dbc04b2",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "7067553d-cad9-5d79-b6b2-912e35051530",
+  "note": "The eighth premise of 4fa57ac9 is the event at index 7."
+}

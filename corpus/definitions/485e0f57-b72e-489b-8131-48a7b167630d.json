@@ -1,0 +1,9 @@
+{
+  "id": "485e0f57-b72e-489b-8131-48a7b167630d",
+  "label": "A particular realization fails on removal of the input from one bearer",
+  "term": "test of an individual contribution to a realization",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.BearerEvidence.Detected",
+  "definition": "The report about the selected individual holds with all inputs retained. It fails under some assignment that retains every other input and removes the input of this individual. The assignments are functions that give a yes or no answer for each individual.",
+  "note": "Analyst diagnostic. A report is an open predicate of the retained inputs for each individual. Test a particular realization with its description fixed. The inputs must distinguish a contribution from a mere mention. See docs/notes/bearer-evidence.md."
+}
