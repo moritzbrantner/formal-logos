@@ -33,6 +33,8 @@ route supplying the same exercise masks an actual borrowing path.
 
 ### Preference for a necessary foundation
 
+[Comparison #2453](https://github.com/moritzbrantner/formal-logos/pull/2453) · [Independent review](reviews/pr-2453.md)
+
 Under the [contrastive standard](notes/foundation-preference.md)
 `cea9f80e` and `cd3e56a1` connect a strict explanatory advantage
 to a defeasible reason to prefer belief in the better account.
