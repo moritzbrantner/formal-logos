@@ -33,7 +33,9 @@ an alternative route masks an actual borrowing path.
 
 ### Preference for a necessary foundation
 
-[Comparison #2453](https://github.com/moritzbrantner/formal-logos/pull/2453) · [Independent review](reviews/pr-2453.md)
+[Comparison #2453](https://github.com/moritzbrantner/formal-logos/pull/2453)
+merged at `fb713fe58` after [independent review](reviews/pr-2453.md).
+The [test of substitution](notes/detector-return.md) extends the comparison locally.
 
 Under the [contrastive standard](notes/foundation-preference.md)
 `cea9f80e` and `cd3e56a1` connect a strict explanatory advantage
