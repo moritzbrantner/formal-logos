@@ -431,4 +431,5 @@ warrant: build on it or say why you depart from it.
 | 2450 | full | ACCEPT (delta) | Test whether explaining contingent existence requires a concrete producer |
 | 2452 | full | ACCEPT (qualified, delta at 09686c9ea) | Test when an exercise depends on its bearer’s existence |
 | 2453 | full | ACCEPT (re-check and delta) | A comparative reason to believe in a necessary foundation under a declared standard |
+| 2454 | full | ACCEPT (re-check and consolidation review) | From the producer premises to a necessary actual root and GOD_4 |
 <!-- END GENERATED -->
