@@ -1,0 +1,26 @@
+{
+  "id": "80b96f8f-41bb-44c6-9768-9822bae9211e",
+  "label": "Intellect and will at the same root from formal extensions (inference)",
+  "input_statement_ids": [
+    "7abdee27-8abc-59d9-9b20-740616a1a8dd",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "00e962ae-f109-55f7-a7fd-f107ce0dea6b",
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "ca07cae9-6102-564e-a7fd-efb013744b3d",
+    "d7741cdc-881b-5bda-85ce-d70223162f78",
+    "86efed1a-f353-5b5d-9431-df7fc643ace1",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "9df31f3a-9ed4-435e-9380-668254d2de94",
+    "126ca0f5-131c-475d-92c5-4bfe67c81d70",
+    "cd05525e-4e26-48c9-a36b-1d3a61d3e54f",
+    "6dea36a9-0942-4b60-8afc-8f87429cb59d"
+  ],
+  "output_statement_id": "017befa2-6ac0-52d2-b49c-d1d10507c2cf",
+  "rule": "Recover formal possession at the perfect root",
+  "meaning": "The formal examples put both respects in the inclusive range of the perfect root. For any merely virtual case use an admissible extension. Perfection covers its bounded range and the visibility premise forces formal possession. Retain the structural and goodness conclusions of the earlier derivation.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "5a1ff18f-69cb-4348-bfd9-d5d615b62128",
+  "label": "Formal possession at fixed productive abilities",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "017befa2-6ac0-52d2-b49c-d1d10507c2cf",
+    "9df31f3a-9ed4-435e-9380-668254d2de94",
+    "126ca0f5-131c-475d-92c5-4bfe67c81d70",
+    "cd05525e-4e26-48c9-a36b-1d3a61d3e54f",
+    "6dea36a9-0942-4b60-8afc-8f87429cb59d",
+    "9281317d-1f0a-4522-b91c-58cc07652e92",
+    "4d2e4595-f8ba-4b44-88cd-3ef8a10d4be6",
+    "51ba54a2-fe6e-4545-a795-ff9abcc7f91e"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "A route to intellect and will uses actual examples, an inclusive reading, admissible extensions and the requirement that a strict extension add a respect. At a root with every represented act this last requirement amounts to exclusion of unexplained absences in the bounded family. The comparison holds production fixed. See docs/notes/capacity-modes.md.",
+  "evidence": [
+    "67763536-e648-4466-8f8b-10b4ab0d3a70",
+    "aa8b1e11-17c3-44f6-9108-9a8a89cb9788",
+    "5c7d409b-108b-43d9-bf24-1a7734b9c520"
+  ],
+  "blocker": "Automatic omission search could not represent p.essenceOf. The direct models test the two extension rules. Determine whether a difference of operation at fixed effects must add a respect under the same reading of act.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

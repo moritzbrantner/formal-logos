@@ -1,0 +1,128 @@
+# Can the source have what it gives?
+
+[Proofs](../../TruthCore/Results/Causality/CapacityModes/Solution.lean) ·
+[Application](../../TruthCore/Results/Causality/CapacityModes/Applications.lean) ·
+[Premises and senses](../../specs/capacity-modes.toml) ·
+[Attempt](../../corpus/attempts/5a1ff18f-69cb-4348-bfd9-d5d615b62128.json)
+
+## The positive route
+
+The target is the same necessary root with intellect and will
+(`017befa2`). In the [source argument](source-grades.md), possession
+of all the actualities represented in the argument leaves open *how*
+the source has them. Consider understanding a proof. Something that can
+produce a thinker capable of understanding it might also be able to
+understand it. What favors the second claim?
+
+One rationale is that understanding is an excellence of its subject.
+A subject that could retain every excellence and also understand
+would in that respect be better. If the source already lacks no
+excellence, where is the room for such an improvement? The same
+question arises separately for rational appetite. The proposal has
+force insofar as the added capacity is a positive determination,
+compatible with the other excellences, and the argument for fullness
+counts that improvement. The last condition is easy to overlook.
+
+`67763536` keeps the perfect root (`7abdee27`) and the structural and
+goodness inputs of `PerfectRootPositiveIntellectWill.derive`. It
+replaces both the general inference from immateriality and remoteness
+to intellect and that from intellect to will. Its new inputs are
+
+* `9df31f3a` reads act throughout as formal or virtual possession
+  (IN_ACT_3). Formal possession (IN_ACT_1) has the perfection in the
+  same form. Virtual possession (IN_ACT_2) here means productive
+  ability, allowing overlap. The proof makes no inference from the
+  disjunction to either disjunct alone. An exclusive higher-mode
+  reading needs a separate application.
+* `126ca0f5` supplies actual concrete examples and the two recognition
+  rules. Formal possession of the selected respects suffices for
+  HAS_INTELLECT_1 and HAS_WILL_1 respectively. This needs a defensible
+  identification of the positive capacities across subjects. Neither
+  performance on a test nor an isolated act of choice defines them.
+* `6dea36a9` admits a formal profile retaining all the root's
+  formal determinations and including the selected respect whenever
+  the root has it virtually. Each extension is tested separately.
+  Every member must occur somewhere in the inclusive dictionary.
+* `cd05525e` requires a strict admissible gain in formal possession
+  to add something the root does not already have inclusively.
+
+The comparison family A lists jointly admissible profiles of formal
+possession at fixed productive abilities. Fixing those abilities is
+its intended interpretation. A itself only takes sets of respects.
+Admissibility concerns alternative realizations of one role, without
+a temporal transition or the root being acted on. The theorem needs
+no global closure of A under unions. To apply it one should check
+that A admits the actual profile. The formula for visibility can
+hold vacuously if no admissible extension exists.
+
+The examples put both respects in the range of the perfect root. For
+each virtual case, perfection already covers the proposed extension.
+Visibility forces the formal instance. The two capacities follow
+for that very root. The proof specializes the older theorem to
+implications conditional on roothood to reuse its structural part.
+It discharges those implications by actual roothood. No general law
+about the mental life of every immaterial thing is recovered.
+
+`identify` carries the result through `RootDescription.describe` and
+`RootDescription.identify`. Purity, infinity and eternity still need
+their bridges. The name, maximality of those bearing it and the
+sufficiency of the nine attributes for the designated field remain
+explicit inputs. The result includes both `GodExists` and the much
+more informative `NecessaryClassicalGodRootAt`. Attribution deferred.
+
+## The pressure on the argument
+
+`aa8b1e11` pinpoints the cost. When every actual root is perfect,
+visibility is equivalent to the [no unexplained absence rule](../../corpus/statements/9281317d-1f0a-4522-b91c-58cc07652e92.json)
+on formal profiles restricted to represented respects. The perfect
+root in the derivation is unique among actual roots, so the proviso
+holds there. Comparing degrees of being by differences in inclusive
+act (`8d73ef90`) says nothing about which admissible formal profile
+must be realized at a given degree. Counting visibility as a second
+argument for that rule would be circular.
+
+In `5c7d409b` the source gives every other individual esse and both
+selected respects. The source alone has a further distinguishing
+respect. Its virtual profile is computed from what it causes. Varying
+its formal capacities leaves that relation, the inclusive acts,
+preexistence and universal transfer fixed. With every profile allowed,
+both extensions are feasible and visibility holds exactly when both
+capacities are present. A second family forbids combining the
+distinguishing respect with either formal capacity. It admits the
+source's actual profile when both are absent. Visibility then holds
+and feasibility fails. This prohibition tests the inference. It gives
+no evidence for an actual incompatibility.
+
+`Example.application` holds the extension of the name fixed at zero
+in the one-world model. The bare existential is true throughout.
+The nine-attribute conclusion about the named root holds exactly
+when both capacities are present. The attribute field is interpreted
+by the nine predicates in each case. The positive case checks joint
+satisfiability, including the naming inputs. A label that always
+picks out zero cannot settle the issue.
+
+## Provisional judgment
+
+The best surviving impersonal account here assigns production to
+the source and understanding to the recipient whose own acts are
+directed at the content. The [supplied inference comparison](supplied-inference-and-intellect.md)
+explains the relevance of the distinction. Providing both the rules
+and the means of applying them can leave the operation in the
+recipient. An inclusive inventory records the same respect on both
+sides as soon as the source can produce it. It therefore cannot by
+itself detect the precise improvement invoked by the positive
+argument. The impersonal account still owes an account of the
+recipient's genuine apprehension. The control grants that capacity
+by interpretation.
+
+I retain the formal route conditionally. I give direct weight to
+a subject's awareness of understanding and pursuing ends as grounds
+for examples. This does little to establish the common classification
+of formal capacities across subjects or the stronger fullness rule.
+I would revise the comparison if a constitutive feature of
+understanding could be shown to belong to the giver's own operation
+even at fixed effects, and the same feature could be traced through
+the argument for fullness. Simply adding a new respect meaning
+personal understanding to the dictionary makes its transfer under
+preexistence the very issue. A higher mode preserving the cognitive
+content without sameness of form also remains open.

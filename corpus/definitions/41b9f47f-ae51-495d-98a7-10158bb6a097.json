@@ -1,0 +1,23 @@
+{
+  "id": "41b9f47f-ae51-495d-98a7-10158bb6a097",
+  "label": "A strict gain in formal possession requires a new respect",
+  "term": "A strict gain in formal possession requires a new respect",
+  "definition": "At each actual root consider any admissible profile at fixed productive abilities that retains every respect the root has formally. If the root already covers each member under the act predicate then every member is already formally present in the root.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.CapacityModes.GainVisible",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "3f8e5e3c-e85a-4388-af9c-4da1c8a02069",
+    "a5452da9-32eb-47d4-98fb-0da507cf4ce5",
+    "c48266c2-ba78-41c2-8860-61273abf0ef8",
+    "a5bda545-3e76-5240-808d-25f897a07be5"
+  ],
+  "note": "Analyst formulation. See docs/notes/capacity-modes.md."
+}

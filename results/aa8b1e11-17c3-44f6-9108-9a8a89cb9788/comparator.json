@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.CapacityModes.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CapacityModes.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.CapacityModes.comparison"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

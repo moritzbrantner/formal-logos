@@ -1,0 +1,11 @@
+{
+  "id": "5c7d409b-108b-43d9-bf24-1a7734b9c520",
+  "label": "Test the two requirements at a productive source",
+  "argument_id": "34ed574a-054e-4142-8b7f-30fbd96dccff",
+  "challenge_module": "TruthCore.Results.Causality.CapacityModes.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CapacityModes.Solution",
+  "theorem": "TruthCore.Results.Causality.CapacityModes.tests",
+  "comparator_config": "results/5c7d409b-108b-43d9-bf24-1a7734b9c520/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/capacity-modes.md."
+}

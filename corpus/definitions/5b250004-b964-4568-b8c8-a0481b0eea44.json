@@ -1,0 +1,18 @@
+{
+  "id": "5b250004-b964-4568-b8c8-a0481b0eea44",
+  "label": "Admissible profiles within the represented respects",
+  "term": "Admissible profiles within the represented respects",
+  "definition": "A profile of respects had formally is admissible at fixed productive abilities of the source and each member is present in some individual under the supplied act predicate. Admissibility is the existing primitive restricted to the specified comparison.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.CapacityModes.Bounded",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "3f8e5e3c-e85a-4388-af9c-4da1c8a02069",
+    "a5452da9-32eb-47d4-98fb-0da507cf4ce5",
+    "c48266c2-ba78-41c2-8860-61273abf0ef8"
+  ],
+  "note": "Analyst formulation. See docs/notes/capacity-modes.md."
+}

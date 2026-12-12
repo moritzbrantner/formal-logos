@@ -1,0 +1,11 @@
+{
+  "id": "aa8b1e11-17c3-44f6-9108-9a8a89cb9788",
+  "label": "Compare formal gains with unexplained absences",
+  "argument_id": "8466f289-c262-4d3c-9d4a-78f20702c213",
+  "challenge_module": "TruthCore.Results.Causality.CapacityModes.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CapacityModes.Solution",
+  "theorem": "TruthCore.Results.Causality.CapacityModes.comparison",
+  "comparator_config": "results/aa8b1e11-17c3-44f6-9108-9a8a89cb9788/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/capacity-modes.md."
+}

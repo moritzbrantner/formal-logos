@@ -1,0 +1,10 @@
+{
+  "id": "90657de9-c68b-4247-a5a5-cf9e27421a9e",
+  "label": "Test the two requirements at a productive source (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "4d2e4595-f8ba-4b44-88cd-3ef8a10d4be6",
+  "rule": "Vary the admissible profiles and modes",
+  "meaning": "The productive abilities are given by the fixed causal outputs. The free family admits all formal gains. The restricted family separates the cause from all recipients using a respect only the cause has.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

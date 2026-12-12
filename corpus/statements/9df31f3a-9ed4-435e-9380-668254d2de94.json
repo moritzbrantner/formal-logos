@@ -1,0 +1,24 @@
+{
+  "id": "9df31f3a-9ed4-435e-9380-668254d2de94",
+  "label": "One inclusive reading of act",
+  "paraphrase": "Analyst formulation. The act predicate of the argument holds exactly for the disjunction of formal possession and virtual possession in the supplied frame. These may overlap.",
+  "lean_declaration": "TruthCore.Causality.CapacityModes.Inclusive",
+  "definition_ids": [
+    "aaef086f-422e-4925-8cbc-8066c120f8a5",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "a5bda545-3e76-5240-808d-25f897a07be5",
+    "f7833666-c764-5624-a766-708949d9feee",
+    "115f23e3-2a19-5dcb-bc7f-96408004f110"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "1aef8986-ed29-564f-9803-d812d2ff63e1",
+    "2eef7e66-376a-57e0-81de-9757a1ae1e14",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "bb604f7b-9e16-4168-b433-be76bd3995a9"
+  ]
+}
