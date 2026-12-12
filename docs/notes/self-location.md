@@ -6,16 +6,16 @@ Analyst formulation for #143, attribution deferred. Evidence at
 [specification](../../specs/self-location.toml) and
 [attempt](../../corpus/attempts/07d2e7cf-5eee-4932-a515-18c41e675940.json).
 
-The [end-setting comparison](end-setting.md) gives every subject the
-same grounded descriptions. Suppose I know which instructions change
-together when I vary mine. Two questions come apart even then.
+The joint case of the [end-setting comparison](end-setting.md) gives
+every subject the same grounded descriptions. Add two yes or no
+answers to “Does the governing end switch in my comparison?”
+These are the data in `603c9040`. The descriptions can pick out
+the giver even when those answers leave open “Am I that giver?”
 
-* **Whose instruction governs?** Look for someone who switches
-  alongside me in both of my comparisons.
-* **Am I that person?** Suppose the answer to the first question
-  picks out the giver. Look for another subject whose comparisons
-  both switch the giver's instruction. That subject could get the
-  same two positive answers I get.
+The schedule specifies which instructions switch together. A subject
+could have the whole schedule as common information without knowing
+which rows are its own. Giving the subject the sets of switchers
+**in its own comparisons** would change the result.
 
 ## Identifying the giver by description
 
@@ -116,12 +116,31 @@ Only the supporter's second comparison varies.
 The repeated pair models the delegate's request being accompanied by
 the principal's matching switch each time. The comparison records
 coordinated instructions. It leaves open who causes whose instruction.
-With repetition even both grounded answers leave supporter and
-source together. Without repetition an exact criterion exists, yet
-the first grounded answer alone still leaves both. Taking up the
-second answer excludes the supporter too. In either plan the
-descriptive source has `NOESIS_2`. No physical causation, success of
+With repetition even both grounded answers added to the shared
+descriptions leave supporter and source together. Without repetition
+an exact criterion exists, yet the first grounded answer alone still
+leaves both. Taking up the second answer excludes the supporter too.
+In either plan the source has `NOESIS_2`. No physical causation, success of
 execution or change of subject is inferred from the table.
+
+### What extra information suffices?
+
+In the [applications](../../TruthCore/Results/Causality/SelfLocation/Applications.lean),
+`repeatedWithComparison` adds just the answer to “Did the same set
+of candidates switch in my two comparisons?” Of the two subjects with
+both positive verdicts, that holds for the supporter alone. This extra
+distinction restores exact classification.
+
+More generally, `ownSwitchers` takes the sets of switchers in the
+subject's own two comparisons as data. For an actual participant and
+a fixed giver g, check whether every candidate who switches in both
+comparisons equals g. By the protocol the subject itself switches in
+both. By isolation the test succeeds when the subject is g. This gives
+an exact classifier without any assumption about direction, responses
+or actual uptake. To apply it in thought one still needs access to the
+relevant sets as one's own and the comparison with g.
+
+### Does the subject grasp the conclusion?
 
 The [self-ascription test](../../TruthCore/Results/Causality/SelfLocation/Applications.lean)
 takes the case without repetition further. At source both centered
@@ -133,7 +152,7 @@ conjunction in `combined` preserves every earlier grounded answer
 and supplies this very content with a stipulated basis at source.
 This is analogous to integration of descriptions in `67e8878d`.
 The latter would need a separate application to centered contents.
-The application lemma has no separate comparator entry.
+These application lemmas have no separate comparator entries.
 
 The automatic omission search stopped at `q.toProfile.essenceOf`.
 The comparisons are direct Lean constructions. The structural search
