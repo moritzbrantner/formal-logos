@@ -25,7 +25,7 @@ label = "Distinct tokens cover the actual respects of others for each universal 
 lean = "Covered"
 definitions = ["09f329d5-2553-4e90-a64b-aacdc1af2b62", "b6a80a5f-db61-4b95-a3e0-9d60e43cc666", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
 disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
-paraphrase = "Open analyst premise. For each cause of the esse of all others and every other bearer, each actual respect other than esse has at least one such token for that cause and bearer. This includes every standing feature in the stated scope."
+paraphrase = "Open analyst premise. For each cause of the esse of all others and every other bearer, each actual respect other than esse has at least one such token for that cause and bearer. This includes standing features."
 
 [[statement]]
 id = "879803d9-3f9b-4c14-a76c-2c3c82823a52"
