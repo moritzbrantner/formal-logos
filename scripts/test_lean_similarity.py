@@ -61,6 +61,32 @@ end Example
         self.assertEqual(rows["Example.bundle"]["component"], "R")
         self.assertAlmostEqual(rows["Example.bundle"]["score"], 1.0)
 
+    def test_prior_excludes_query_and_transitive_importers(self):
+        modules = {
+            "Base": "def priorLaw : Prop := True",
+            "Draft": "import Trial.Base\ndef goalLaw : Prop := True\ndef sibling : Prop := True",
+            "Separate": "def independentLaw : Prop := True",
+            "Later": "import Trial.Draft\ntheorem later : priorLaw := True.intro",
+            "Root": "import Trial.Later\nimport Trial.Separate\ndef indirect : Prop := True",
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp) / "Trial"
+            directory.mkdir()
+            env = dict(os.environ, LEAN_PATH=tmp + os.pathsep + os.environ.get("LEAN_PATH", ""))
+            for name, body in modules.items():
+                source = directory / (name + ".lean")
+                source.write_text(body + "\n")
+                subprocess.run([*RUN, f"--root={tmp}", "-o", str(source.with_suffix(".olean")),
+                                str(source)], cwd=ROOT, env=env, check=True)
+            regular = search("goalLaw", "10", "Trial.Root", env=env)
+            prior = search("goalLaw", "10", "Trial.Root", "--prior", env=env)
+        self.assertFalse(regular["prior"])
+        self.assertTrue(prior["prior"])
+        self.assertEqual({r["name"] for r in regular["matches"]},
+                         {"priorLaw", "sibling", "independentLaw", "later", "indirect"})
+        self.assertEqual({r["name"] for r in prior["matches"]}, {"priorLaw", "independentLaw"})
+        self.assertFalse(any(r["direct_theorems"] for r in prior["matches"]))
+
     @requires_built(PRIOR, DRAFT)
     def test_prior_laws_in_import_closure(self):
         report = search(DRAFT + ".UniformRoleLaw", "5", PRIOR, DRAFT)

@@ -9,6 +9,20 @@ lake env lean --run scripts/LeanSimilarity.lean \
   TruthCore.Causality.ActualizationConstituency.UniformRoleLaw
 ```
 
+To look for laws you could import without creating a cycle, add `--prior`.
+
+```sh
+lake env lean --run scripts/LeanSimilarity.lean \
+  TruthCore.Causality.ActualizationConstituency.UniformRoleLaw --prior
+```
+
+This excludes the module defining the input declaration and all modules
+that import it directly or transitively. They contribute neither hits,
+proof links nor reference weights. Other branches of the selected scope
+stay searchable, even if the query module has never imported them.
+The JSON field `prior` records this choice. This filter uses the built
+dependency graph. It gives no information about Git chronology.
+
 The optional positional arguments are a positive limit (default 5), a scope
 module (default `TruthCore`) and a separately built draft module. The scope
 includes the module and its transitive imports in the same package namespace.

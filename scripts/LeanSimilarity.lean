@@ -59,9 +59,19 @@ def expression (c : ConstantInfo) : Expr :=
   | .defnInfo d => if d.type.getForallBody.isProp then d.value else d.type
   | _ => c.type
 
+/-- Imports precede importers in Lean's module table. A forward pass
+finds every module whose use would introduce an import cycle. -/
+def dependents (env : Environment) (origin : Name) : NameSet := Id.run do
+  let mut excluded : NameSet := {origin}
+  for i in [:env.header.modules.size] do
+    if env.header.moduleData[i]!.imports.any (fun imp => excluded.contains imp.module) then
+      excluded := excluded.insert env.header.modules[i]!.module
+  return excluded
+
 /-- Only candidates in the scope module and its same-package imports.
 A separately imported draft contributes no candidates. -/
-def candidates (env : Environment) (scope query compared : Name) : Array ConstantInfo := Id.run do
+def candidates (env : Environment) (scope query compared : Name)
+    (excluded : NameSet) : Array ConstantInfo := Id.run do
   let mut needed : NameSet := {scope}
   let mut result := #[]
   for i in [:env.header.modules.size] do
@@ -71,7 +81,8 @@ def candidates (env : Environment) (scope query compared : Name) : Array Constan
     let data := env.header.moduleData[idx]!
     for imp in data.imports do
       needed := needed.insert imp.module
-    if mod.getRoot != scope.getRoot then continue
+    -- An excluded importer can still lead to eligible sibling modules.
+    if mod.getRoot != scope.getRoot || excluded.contains mod then continue
     for c in data.constants do
       if c.name == query || c.name == compared || c.name.isInternal || isPrivateName c.name then continue
       match c with
@@ -148,7 +159,7 @@ def describe (name : Name) : MetaM (List (String × Json)) := do
     fields := fields ++ [("predicate", toJson body.pretty)]
   return fields
 
-def search (scope query : Name) (limit : Nat) : MetaM Json := do
+def search (scope query : Name) (limit : Nat) (prior : Bool) : MetaM Json := do
   let env ← getEnv
   let some decl := env.find? query | throwError "unknown declaration {query} in imported modules"
   -- Search the statement behind a theorem declared as just a named proposition.
@@ -158,7 +169,9 @@ def search (scope query : Name) (limit : Nat) : MetaM Json := do
       | some (.defnInfo d) => if d.type.isProp then ConstantInfo.defnInfo d else decl
       | _ => decl
     | _, _ => decl
-  let cs := candidates env scope query statement.name
+  let some idx := env.getModuleIdxFor? query | throwError "missing module for {query}"
+  let excluded := if prior then dependents env env.header.modules[idx.toNat]!.module else {}
+  let cs := candidates env scope query statement.name excluded
   let e := expression statement
   let q := shape e
   let ws := weights e cs
@@ -178,17 +191,19 @@ def search (scope query : Name) (limit : Nat) : MetaM Json := do
       ("direct_theorems", Json.arr theorems), ("score", toJson hit.score),
       ("structure_score", toJson hit.structureScore), ("component", toJson hit.component),
       ("shared_constants", toJson (hit.shared.map toString))]))
-  return Json.mkObj [("advisory", toJson true), ("scope", toJson scope.toString),
+  return Json.mkObj [("advisory", toJson true), ("scope", toJson scope.toString), ("prior", toJson prior),
     ("compared", toJson statement.name.toString), ("query", Json.mkObj (← describe query)),
     ("candidates", toJson cs.size), ("matches", toJson rows)]
 
 end Similarity
 
 unsafe def main (args : List String) : IO UInt32 := do
-  let usage := "usage: lean --run scripts/LeanSimilarity.lean DECL [LIMIT [SCOPE_MODULE [DRAFT_MODULE]]]"
+  let usage := "usage: lean --run scripts/LeanSimilarity.lean [--prior] DECL [LIMIT [SCOPE_MODULE [DRAFT_MODULE]]]"
+  let prior := args.contains "--prior"
+  let args := args.erase "--prior"
   let some decl := args.head? | IO.eprintln usage; return 2
   let some limit := (args[1]?.getD "5").toNat? | IO.eprintln usage; return 2
-  if args.length > 4 || limit == 0 then IO.eprintln usage; return 2
+  if args.length > 4 || limit == 0 || args.contains "--prior" then IO.eprintln usage; return 2
   let scope := (args[2]?.getD "TruthCore").toName
   let mut imports : Array Import := #[{ module := scope }]
   if let some draft := args[3]? then imports := imports.push { module := draft.toName }
@@ -196,6 +211,6 @@ unsafe def main (args : List String) : IO UInt32 := do
   enableInitializersExecution
   let env ← importModules imports {} (trustLevel := 1024) (loadExts := true)
   let ctx : Core.Context := { fileName := "<similarity>", fileMap := default, maxHeartbeats := 0 }
-  let (out, _) ← (MetaM.run' (Similarity.search scope decl.toName limit)).toIO ctx { env }
+  let (out, _) ← (MetaM.run' (Similarity.search scope decl.toName limit prior)).toIO ctx { env }
   IO.println out.compress
   return 0
