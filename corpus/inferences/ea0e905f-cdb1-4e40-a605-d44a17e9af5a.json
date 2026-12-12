@@ -1,0 +1,10 @@
+{
+  "id": "ea0e905f-cdb1-4e40-a605-d44a17e9af5a",
+  "label": "Test selective absence of proof in the undecided stage reading (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "7de452c3-c3b4-4927-b2fe-d3c52e25dbea",
+  "rule": "Transport the proof predicate along equality of propositions",
+  "meaning": "If any proof were present, splitting on both contents in a proof of contradiction would give a proof of one side. Equal propositions cannot differ in proof status at the same stage.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

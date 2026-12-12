@@ -1,0 +1,18 @@
+{
+  "id": "c61e48a2-6960-4a19-9f31-85cd4ae801dd",
+  "label": "Test the two possible populations under the same belief relation",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "1e6cdd95-60a1-4d2f-bcaf-8422c2b1471a",
+  "inference_ids": [
+    "65d45478-212f-489c-ac33-40d327d0ff3e"
+  ],
+  "meaning": "Each alternative supplies a witness. Each candidate fails the description in one alternative and satisfies it in the other.",
+  "definition_ids": [
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "c5f9b291-d4a7-4dbf-92d7-23bef3c495c5",
+    "eb1125b6-816b-4e58-bc27-e810399be48d"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08"
+  ]
+}

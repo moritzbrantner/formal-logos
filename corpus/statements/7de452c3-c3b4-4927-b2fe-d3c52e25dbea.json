@@ -1,0 +1,6 @@
+{
+  "id": "7de452c3-c3b4-4927-b2fe-d3c52e25dbea",
+  "label": "An undecided question in the proof model requires an empty stage",
+  "paraphrase": "At a stage with neither a proof of a proposition nor a proof of its negation there is no proof of any proposition in this interpretation. Conversely an empty stage suffices. This concerns the proof predicate on Lean propositions.",
+  "lean_declaration": "TruthCore.Causality.RootStage.MarkerBoundary"
+}
