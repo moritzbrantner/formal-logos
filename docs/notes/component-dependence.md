@@ -137,3 +137,24 @@ parts alone. A loss of the whole's operation by itself need show no
 potency in this part. Evidence of a capacity in each such constituent
 or of a distinct giver of its being would support the split. Do not
 repeat the equivalence or count the priority variants as new evidence.
+
+## Replay before another assignment
+
+In the first lookup after recording this result (draft `edf24d04a`),
+`truth synthesis` on `09c6d5f0` led with a passive receptivity test
+from a different comparison. For `86f10ec3` it led with work on
+nature in another argument. Those questions retain their own scopes.
+For this use, start with the actual parent and the more specific
+premise.
+
+```sh
+truth context 3367bf93-3e4c-43c0-b31b-06375e7c4685
+truth synthesis cb140912-a6dc-4e7a-a21c-be1d5a6e5804
+```
+
+Try the proposed finding in the last row of the table before
+commissioning a proof. A successful proof that parts ground their
+sum would leave this rival intact. If a new test concerns a real
+quantitative whole, name what is added to the fusion model and why
+it applies to the disputed case. Then check whether the result
+changes the verdict at the parent.

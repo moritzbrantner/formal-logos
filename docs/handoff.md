@@ -17,7 +17,10 @@ The [parent comparison](notes/component-dependence.md) on
 to `3367bf93`. The dependence route reaches GOD_4 conditionally.
 Its key premise amounts to the desired exclusion under the source
 assumptions. The first-component rival survives even priority of all
-proper parts. The [next test](notes/component-dependence.md#investigators-decision)
+proper parts. Retrieve this use with
+`truth synthesis cb140912-a6dc-4e7a-a21c-be1d5a6e5804` and
+`truth context 3367bf93-3e4c-43c0-b31b-06375e7c4685`.
+The [next test](notes/component-dependence.md#investigators-decision)
 is whether real quantitative unity requires a capacity or received
 being in each part. Keep the particular brute foundation study paused.
 The program and lane choices below remain in force.
