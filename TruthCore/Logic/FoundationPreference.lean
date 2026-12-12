@@ -84,6 +84,15 @@ def Original (f : Frame) : Prop :=
       ¬ ForBelief f a content against {np} {b} ∧ ¬ ForBelief f a content against {b} {np})
 
 open Foundations Foundations.Item in
+/-- Actual application of the original conditional comparison requires
+availability and an epistemic interpretation of these particular options. -/
+def OriginalApplication {I R : Type} [Preorder R] (f : Frame) (a : f.Agent)
+    (content : Set Item ↪ f.Content) (against : Set Item ↪ f.Consideration)
+    (available : Set (Set Item)) (rank : I → Profile Item → R) : Prop :=
+  {np} ∈ available ∧ {ni} ∈ available ∧ {b} ∈ available ∧
+  Survey f a content against available (prof rule1) rank
+
+open Foundations Foundations.Item in
 def OriginalRanks : Prop :=
   ∀ (R : Type) [Preorder R] (rank : Profile Item → R), StrictRanking rank →
     rank (prof rule1 {b}) < rank (prof rule1 {np}) ∧

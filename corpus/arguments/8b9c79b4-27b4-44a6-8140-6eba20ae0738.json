@@ -6,7 +6,7 @@
   "inference_ids": [
     "fbcc84bd-0c39-4f34-8508-8dce90c8f502"
   ],
-  "meaning": "This control distinguishes admission of a fact as an explanation, evidence for the bearer and a token for the detector. It keeps the terminal condition distinct from contingency without explanation. The common token assignment leaves the initial bearer uncovered precisely where it is contingent. Application outside this interpretation remains open.",
+  "meaning": "This control distinguishes admission of a fact as an explanation, evidence for the bearer and a token for the detector. It keeps the terminal condition distinct from contingency without explanation. Neither interpretation supplies a token for the initial bearer. Only in the contingent interpretation does this violate local token coverage. Application outside this interpretation remains open.",
   "definition_ids": [
     "0671e02a-85d8-4a82-b733-898e4addd3c7",
     "070437c5-bd65-46e9-958a-c6a2be5c0a0d",

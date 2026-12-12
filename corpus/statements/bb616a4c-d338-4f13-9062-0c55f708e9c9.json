@@ -1,0 +1,21 @@
+{
+  "id": "bb616a4c-d338-4f13-9062-0c55f708e9c9",
+  "label": "The investigator assesses the original three stopping proposals",
+  "paraphrase": "Open input for the original example. The proposals `np`, `ni` and `b` are all available to the investigator. The account contents, comparisons and ranking maps meet Survey under the contingent-only rule.",
+  "lean_declaration": "TruthCore.Logic.FoundationPreference.OriginalApplication",
+  "definition_ids": [
+    "6f51a154-a15e-44a1-88aa-ea19890fe219",
+    "191a97d5-7d18-4a8c-b624-6cd386d3ecf9",
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "f0fb4822-e1a2-4ecb-9c85-29f4486f4492",
+    "0d1a9e8f-9c28-4228-ac42-727c9e9251c3",
+    "92bfafb7-b7c7-4998-8ec7-5eb397725b03",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "4669119e-8bb3-5586-8ecb-6b3eba599efe",
+    "0c3c8234-269b-55f6-8c96-34522dda62bf",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7"
+  ]
+}

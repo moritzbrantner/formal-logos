@@ -7,5 +7,5 @@
   "theorem": "TruthCore.Results.Logic.FoundationPreference.comparison",
   "comparator_config": "results/34ae8b91-abfa-40bd-8fe0-8ea097944e4e/comparator.json",
   "status": "solution-present",
-  "description": "This control distinguishes admission of a fact as an explanation, evidence for the bearer and a token for the detector. It keeps the terminal condition distinct from contingency without explanation. The common token assignment leaves the initial bearer uncovered precisely where it is contingent. Application outside this interpretation remains open."
+  "description": "This control distinguishes admission of a fact as an explanation, evidence for the bearer and a token for the detector. It keeps the terminal condition distinct from contingency without explanation. Neither interpretation supplies a token for the initial bearer. Only in the contingent interpretation does this violate local token coverage. Application outside this interpretation remains open."
 }

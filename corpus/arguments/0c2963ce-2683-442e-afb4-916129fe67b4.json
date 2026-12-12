@@ -1,0 +1,20 @@
+{
+  "id": "0c2963ce-2683-442e-afb4-916129fe67b4",
+  "label": "Extract a thin belief witness from the verdict on the initial bearer",
+  "premise_statement_ids": [
+    "39a625e4-7838-485f-880d-1d7b4e93443f"
+  ],
+  "conclusion_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+  "inference_ids": [
+    "24cf1080-7643-457f-93ae-b863bbc6bd1c"
+  ],
+  "meaning": "Transcription. The verdict includes a thin attribution to this subject. Its existential consequence adds no independent support and keeps the supplied interpretation.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "191a97d5-7d18-4a8c-b624-6cd386d3ecf9",
+    "6f51a154-a15e-44a1-88aa-ea19890fe219",
+    "0c3c8234-269b-55f6-8c96-34522dda62bf",
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "fad6a806-713b-5318-8309-488af704d614"
+  ]
+}
