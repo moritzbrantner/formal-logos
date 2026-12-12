@@ -17,8 +17,10 @@ the same reward to a correct denial as to a correct affirmation.
 
 On this standard an investigator can have a defeasible reason to believe
 that GOD_4 exists even when a premise could be wrong. Result `92412215`
-derives this verdict (`2b155dfb`) from four commitments.
+derives this verdict (`2b155dfb`) from the following commitments.
 
+* Each singleton in the finite space is measurable (`96b7a0aa`), so
+  the probability comparison can cover every event.
 * The probability of failure of a shared condition S plus the sum of
   individual premise failures **inside S** is below k (`f48fe996`).
   Use one probability measure over a finite set of interpretations.
