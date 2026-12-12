@@ -1,0 +1,67 @@
+{
+  "id": "1b4c3612-bffa-44b6-9ff6-93fae4b6593b",
+  "label": "What must an account include when the loss of one input removes the response?",
+  "date": "2026-12-12",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "statement_ids": [
+    "879803d9-3f9b-4c14-a76c-2c3c82823a52",
+    "ae220eb1-b3f4-40ca-ad8b-39323c379784",
+    "c4daa577-bf11-4ff9-8347-3308f33803b7",
+    "93971abf-ab83-495d-b29f-606f2992b59e",
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "ae24fe9a-123e-4b5c-8ae2-09b520a928e1",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "124f9e6d-3184-4d8e-a32e-df4337a406e5"
+  ],
+  "summary": "Result 67be9255 applies BearerEvidence.present to the set of inputs. If the response requires the token and the token is lost on removal of one input, that input must occur in every set that fixes the response. In a46ba0fd the source can occur among additional conditions even if only the other cause produces the response. Deletion of records already classified as productive would leave the classification open. Analyst comparison, attribution deferred.",
+  "blocker": "With the two accounts tested, restricting the inputs to causes selects exactly the cases with transfer. The test gives no further reason for that restriction. See ResponseVariation.restriction.",
+  "evidence": [
+    "67be9255-1070-41a9-9fb1-03dcc0c5b70b",
+    "a46ba0fd-2e3a-407e-87aa-7abba50b54c9",
+    "1a018c5c-52e9-426a-9ad4-427809740caf",
+    "3e67ec08-085f-4467-b36e-d99df41e28f1",
+    "f962ea85-a8a8-4e91-b36e-9a80164c7712",
+    "867097e2-d82f-4506-9faa-6fc684fbde53"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    },
+    {
+      "role": "review",
+      "provider": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "date": "2026-12-12"
+    }
+  ],
+  "current_assessment": {
+    "date": "2026-12-12",
+    "statement_ids": [
+      "879803d9-3f9b-4c14-a76c-2c3c82823a52",
+      "ae220eb1-b3f4-40ca-ad8b-39323c379784",
+      "c4daa577-bf11-4ff9-8347-3308f33803b7",
+      "93971abf-ab83-495d-b29f-606f2992b59e"
+    ],
+    "scope": "Producer or enabling input in trials of a particular registration",
+    "assessment": "Include the source in explaining whether a reading occurs given the controlled loss. The signal alone distinguishes values in the powered rows. Across all rows the source can remain a condition of production without being credited for the response. Under the two accuracy aims the source must be accounted for. Assent to transfer is optional across the compared assignments.",
+    "next_test": "Reopen with a criterion for distinguishing production from enabling independently of the observed loss, and grounds for applying it to existential supply. The same switch table cannot settle that distinction.",
+    "note": "docs/notes/response-variation.md",
+    "reviewed_revision": "d1e60b3d88ec2b510fb65a7969197d6285d62d55",
+    "review": "accepted_qualified",
+    "publication": "unpublished",
+    "evidence": "Local challenge in docs/notes/foundation-comparison-review.md#response-variation. Lean checked parentInBoth, device, investigation and restriction. The four registered results passed Comparator and NanoDa. The trials and the modal alternatives are stipulated separately.",
+    "supersedes": "Answers the proposed response test in ed91d91a. The earlier conditional assessment of transfer remains available."
+  }
+}
