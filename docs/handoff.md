@@ -12,9 +12,15 @@ The existence of God and the explicit bridges to divine attributes ([AGENTS.md, 
 
 ### Can a first source enter the composition of a whole?
 
-The [parent comparison](notes/component-dependence.md) on
-`research/part-and-principle` (formal revision `9f36af0a4`) returned
-to `3367bf93`. The dependence route reaches GOD_4 conditionally.
+The [parent comparison](notes/component-dependence.md) returned to
+`3367bf93`. [PR #2457](https://github.com/moritzbrantner/formal-logos/pull/2457)
+merged as `5d7bbb1a1` after the [checks](https://github.com/moritzbrantner/formal-logos/actions/runs/48986417651)
+and [qualified review](reviews/pr-2457.md). The [planning trial](notes/reuse-audit-2026-12-10.md#14-could-a-worker-use-a-single-proposition-without-repeating-the-work)
+and two-world exercise through `3d4773285` on
+`research/foundation-comparison` are local. Those examples passed
+Lean and [review](notes/foundation-comparison-review.md#component-planning-trial)
+with qualifications. They are outside the registered results.
+The dependence route reaches GOD_4 conditionally.
 Its key premise amounts to the desired exclusion under the source
 assumptions. In the two-atom fusion model the first-component rival and priority
 of all proper parts hold with every other input of `3367bf93`
@@ -23,7 +29,7 @@ distinct from it and a part of it. Retrieve this use with
 `truth synthesis cb140912-a6dc-4e7a-a21c-be1d5a6e5804` and
 `truth context 3367bf93-3e4c-43c0-b31b-06375e7c4685`.
 The [next test](notes/component-dependence.md#investigators-decision)
-is whether real quantitative unity requires a capacity or received
+is whether real quantitative unity requires real passive potency or received
 being in each part. Keep the particular brute foundation study paused.
 The program and lane choices below remain in force.
 
