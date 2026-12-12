@@ -25,8 +25,9 @@ private theorem here (b : Bool) (x : Item) : ActualConcrete (roster b) true x :=
   ⟨Or.inl rfl, Or.inr ⟨rfl, fun _ => rfl⟩⟩
 
 /-- In both interpretations the same argument applies to every eligible
-name. In the fixed-content case use the contingency result for population.
-In the flexible case use the actual episode directly. -/
+name. The new proofs of population and transfer illustrate alternative
+routes in the fixed-content case. The episode and the earlier transfer
+assignment already suffice in both cases. -/
 theorem parentInBoth (b : Bool) :
     let m := roster b
     let G := frame true true true
@@ -121,8 +122,9 @@ theorem device :
     (∀ k j, k source = true → j source = true →
       (reading k = reading j ↔ k stimulus = j stimulus)) ∧
     reading (keepPower true) = some true ∧ reading (keepPower false) = some false ∧
-    ¬ DependsOn reading {stimulus} := by
-  refine ⟨?_, ?_, rfl, rfl, ?_⟩
+    ¬ DependsOn reading {stimulus} ∧
+    ¬ DependsOn (fun k => reading k = some true) {stimulus} := by
+  refine ⟨?_, ?_, rfl, rfl, ?_, ?_⟩
   · intro k
     cases hp : k source <;> simp [trials, reading, hp]
   · intro k j hk hj
@@ -133,6 +135,30 @@ theorem device :
       fixed (by rintro x (rfl : x = stimulus); rfl)
     change some true = (none : Option Bool) at e
     cases e
+  · intro fixed
+    have e : (reading (keepPower true) = some true) =
+        (reading (fun x => if x = source then false else true) = some true) :=
+      fixed (by rintro x (rfl : x = stimulus); rfl)
+    have bad : (none : Option Bool) = some true := e.mp rfl
+    cases bad
+
+/-- The reports of the non-esse response coincide, so the obligation to
+account for power survives both interpretations. This does not extend
+the all-causes token loss test to the loose interpretation. -/
+theorem sourceInBoth (b : Bool) :
+    AssentRequired {s : Assignment | WithBackground (frame true s.1 true) (trials b) s.2}
+      (fun s => (frame true s.1 true).CausesIn source subject true ∨
+        source ∈ s.2 subject true) := by
+  have eq : {s : Assignment | WithBackground (frame true s.1 true) (trials b) s.2} =
+      live := by
+    ext s
+    constructor <;> intro cond x r hx nr <;> cases r
+    · exact (nr rfl).elim
+    · exact cond x true hx nr
+    · exact (nr rfl).elim
+    · exact cond x true hx nr
+  rw [eq]
+  exact investigation.1
 
 /-- Restricting the comparison to explanations with no additional
 variable conditions selects exactly the positive verdict on transfer

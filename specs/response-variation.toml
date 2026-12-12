@@ -129,7 +129,8 @@ object_id = "c94b5446-e7e7-5b36-9bed-288959725526"
 note = "Test concrete contingency with the subject present throughout."
 
 [[relation]]
-id = "A possible difference in the response rules out actual modal collapse"
+id = "860b680d-25a0-43e7-985e-e69376df4ea4"
+label = "A possible difference in the response rules out actual modal collapse"
 subject_kind = "argument"
 subject_id = "ca4754b8-c3ce-45df-8706-b5b6eac3a37f"
 predicate = "refutes"
