@@ -1,0 +1,35 @@
+{
+  "id": "da39dc47-428f-497d-b8a1-b231c6043686",
+  "label": "Derive one actual root present throughout by descent among shared individuals",
+  "premise_statement_ids": [
+    "7ab0ddcb-cf48-5457-bee7-b6ea9c13b6b1",
+    "25dc7fac-d98a-47b5-81b6-4b51977c4ba6",
+    "2c8359f1-85c0-42ab-8685-747bab24f0f0"
+  ],
+  "conclusion_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "inference_ids": [
+    "55418340-088f-49ee-b3f0-91e4dafeb2b3"
+  ],
+  "meaning": "In each accessible world use descent to reach a shared individual without any shared predecessor. If it had a ground here some ground would be present there. It is therefore an actual root and equals the unique actual root.",
+  "definition_ids": [
+    "29b4b04f-8051-42b2-b663-c07eb5cbba45",
+    "97307656-2977-42e1-9a41-d00307753c0d",
+    "1620ba7e-edb9-56c4-bd02-3ece55903b1c",
+    "58fee8ed-9b44-5399-95c8-5d239bea898d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "ab37eef3-2d52-4be1-b0dc-aa3540563903",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ]
+}

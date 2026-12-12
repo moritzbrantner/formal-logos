@@ -1,0 +1,10 @@
+{
+  "id": "5c08cc80-4d44-416b-b363-6c019bd32ed6",
+  "label": "Test four omissions from descent among shared individuals",
+  "subject_kind": "argument",
+  "subject_id": "9b00a95e-f06b-4f50-858d-f74c78a9e4ef",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "note": "Compare the conditions for the same actual root to exist at every accessible world."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "9b00a95e-f06b-4f50-858d-f74c78a9e4ef",
+  "label": "Test four omissions from descent among shared individuals",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "7e3d43f3-b99d-4a89-b51d-f8077004d824",
+  "inference_ids": [
+    "90b2b9c1-cf0a-47bb-8a4d-fe7ffe13cfef"
+  ],
+  "meaning": "Replace the population, vary which root is present, remove the only ground or leave a chain of grounds after loss of the root. Apply the descent inference to exclude the required start in the last case.",
+  "definition_ids": [
+    "29b4b04f-8051-42b2-b663-c07eb5cbba45",
+    "97307656-2977-42e1-9a41-d00307753c0d",
+    "1620ba7e-edb9-56c4-bd02-3ece55903b1c",
+    "58fee8ed-9b44-5399-95c8-5d239bea898d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "ab37eef3-2d52-4be1-b0dc-aa3540563903",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ],
+  "sense_mixing_control": true
+}

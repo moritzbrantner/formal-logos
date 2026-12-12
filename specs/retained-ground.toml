@@ -1,0 +1,157 @@
+[batch]
+vocab = "TruthCore.Causality.RetainedGround"
+results = "TruthCore.Results.Causality.RetainedGround"
+
+[[statement]]
+id = "0c641ea9-1513-49d3-92fa-d5a6ef198a35"
+label = "Each accessible world contains some actual concrete individual"
+lean = "Shared"
+definitions = ["97307656-2977-42e1-9a41-d00307753c0d", "e1ff44df-ed97-5990-8424-1abd720f23ea", "baddf770-36bf-542f-bb3c-2297342d5452", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "d4647944-8735-4bd7-bb7e-aa72ad018f25", "1620ba7e-edb9-56c4-bd02-3ece55903b1c", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "7507d645-874d-5434-add8-2f49c2801d36", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst premise. For every accessible world v some concrete individual present at the selected world w is present at v. The individual may vary with v."
+
+[[statement]]
+id = "25dc7fac-d98a-47b5-81b6-4b51977c4ba6"
+label = "A shared individual admitting descent at each accessible world"
+lean = "SharedStart"
+definitions = ["29b4b04f-8051-42b2-b663-c07eb5cbba45", "97307656-2977-42e1-9a41-d00307753c0d", "1620ba7e-edb9-56c4-bd02-3ece55903b1c", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "58fee8ed-9b44-5399-95c8-5d239bea898d"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst premise. For each accessible world v some actual concrete individual exists at v and satisfies Acc for the relation of actual concrete grounds at w. The individual may vary with v."
+
+[[statement]]
+id = "2c8359f1-85c0-42ab-8685-747bab24f0f0"
+label = "At least one actual concrete ground remains when the recipient remains"
+lean = "Retention"
+definitions = ["ab37eef3-2d52-4be1-b0dc-aa3540563903", "1620ba7e-edb9-56c4-bd02-3ece55903b1c", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst premise. For every actual concrete individual with an actual concrete ground at w and every accessible world v where that individual exists, at least one of its actual concrete grounds at w exists at v. The ground may vary and need not ground the recipient at v."
+
+[[statement]]
+id = "844b8d0b-2a9b-4d2c-9959-2c6b0b91410c"
+label = "One assignment of act in esse covers existence at every accessible world"
+lean = "Across"
+definitions = ["3591a7cf-6be5-4125-a52c-84459ad59a27", "fc6f0e12-470f-5717-8c5b-ece7a450fe59", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst premise. At each world accessible from w every individual present there has esse in the same assignment of act at the given respect."
+
+[[statement]]
+id = "3ea59d70-2232-4314-9329-9e05cb42180c"
+label = "Exact test of existence at all accessible worlds for a direct common root and two tests of act"
+lean = "Comparisons"
+definitions = ["29b4b04f-8051-42b2-b663-c07eb5cbba45", "ab37eef3-2d52-4be1-b0dc-aa3540563903", "3591a7cf-6be5-4125-a52c-84459ad59a27", "1620ba7e-edb9-56c4-bd02-3ece55903b1c", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "52352824-6be9-53c6-83d4-82fed9a08cbb", "fc6f0e12-470f-5717-8c5b-ece7a450fe59", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "58fee8ed-9b44-5399-95c8-5d239bea898d"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "623ddbf6-9683-5361-bae4-e348a00ec680", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "7507d645-874d-5434-add8-2f49c2801d36", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst comparison. Given a direct common actual root, existence at all accessible worlds of some actual root is equivalent to the two conditions of a shared start and a retained ground. If existence at every accessible world gives act and act gives existence here, every concrete individual there exists here. Reversing the two directions of passage makes each individual present here necessary."
+
+[[statement]]
+id = "c8359f92-e407-4db2-9325-2d126d51578f"
+label = "One recipient present throughout with two grounds each absent somewhere"
+lean = "Model.Alternation"
+definitions = ["97307656-2977-42e1-9a41-d00307753c0d", "ab37eef3-2d52-4be1-b0dc-aa3540563903", "1620ba7e-edb9-56c4-bd02-3ece55903b1c", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "52352824-6be9-53c6-83d4-82fed9a08cbb", "58fee8ed-9b44-5399-95c8-5d239bea898d", "9aa95dab-4e15-56e4-b9cf-8ad8aef87540", "e1ff44df-ed97-5990-8424-1abd720f23ea", "baddf770-36bf-542f-bb3c-2297342d5452", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "623ddbf6-9683-5361-bae4-e348a00ec680", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "7507d645-874d-5434-add8-2f49c2801d36", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst comparison. A necessary recipient has a ground in each world. Each of its two actual concrete grounds is absent somewhere. One necessary actual root, a shared individual at each accessible world, retention and well-founded grounding hold together."
+
+[[statement]]
+id = "7e3d43f3-b99d-4a89-b51d-f8077004d824"
+label = "Replacement, several roots, loss of a ground and a regress"
+lean = "Model.Omissions"
+definitions = ["97307656-2977-42e1-9a41-d00307753c0d", "29b4b04f-8051-42b2-b663-c07eb5cbba45", "ab37eef3-2d52-4be1-b0dc-aa3540563903", "1620ba7e-edb9-56c4-bd02-3ece55903b1c", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f1457903-8e70-48ec-8263-c5d36a0e740d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "52352824-6be9-53c6-83d4-82fed9a08cbb", "58fee8ed-9b44-5399-95c8-5d239bea898d", "9aa95dab-4e15-56e4-b9cf-8ad8aef87540", "e1ff44df-ed97-5990-8424-1abd720f23ea", "baddf770-36bf-542f-bb3c-2297342d5452", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "d4647944-8735-4bd7-bb7e-aa72ad018f25"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "623ddbf6-9683-5361-bae4-e348a00ec680", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "7507d645-874d-5434-add8-2f49c2801d36", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst comparison. Four models omit in turn the shared individual condition, uniqueness of the actual root, retention of a ground and well-founded grounding. Each keeps the other three and has no necessary actual root. The first has a concrete individual at every accessible world. The last has a direct common root but no shared start as required."
+
+[[argument]]
+id = "14c91430-b4f5-44ab-9113-0ed63ab35e10"
+label = "Derive concrete overlap through one assignment of act in esse"
+theorem = "shared"
+premises = ["7570cdf8-56b1-58dc-951d-e987959c2d29", "844b8d0b-2a9b-4d2c-9959-2c6b0b91410c", "546975ef-0614-5c0a-8f49-fab2cd2a2533"]
+conclusion = "0c641ea9-1513-49d3-92fa-d5a6ef198a35"
+axioms = []
+rule = "Apply both directions at their selected worlds"
+meaning = "Take a concrete individual present at the accessible world. Its act in esse implies its existence here."
+description = "The same comparison does not imply that every actual individual remains. See docs/notes/retained-ground.md."
+
+[[argument]]
+id = "4331ee9b-c45c-4a87-9479-ae27553f6717"
+label = "Get a shared start from well-founded grounding and concrete overlap"
+theorem = "start"
+premises = ["0c641ea9-1513-49d3-92fa-d5a6ef198a35", "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"]
+conclusion = "25dc7fac-d98a-47b5-81b6-4b51977c4ba6"
+axioms = []
+rule = "Apply well-foundedness at the shared individual"
+meaning = "The individual present at both worlds admits descent because all actual concrete individuals admit descent."
+description = "The selected start may differ across worlds. See docs/notes/retained-ground.md."
+
+[[argument]]
+id = "da39dc47-428f-497d-b8a1-b231c6043686"
+label = "Derive one actual root present throughout by descent among shared individuals"
+theorem = "necessary"
+premises = ["7ab0ddcb-cf48-5457-bee7-b6ea9c13b6b1", "25dc7fac-d98a-47b5-81b6-4b51977c4ba6", "2c8359f1-85c0-42ab-8685-747bab24f0f0"]
+conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Choose a minimal individual among those present at both worlds"
+meaning = "In each accessible world use descent to reach a shared individual without any shared predecessor. If it had a ground here some ground would be present there. It is therefore an actual root and equals the unique actual root."
+description = "All comparisons of grounds concern the selected world. See docs/notes/retained-ground.md."
+
+[[argument]]
+id = "0aebf118-5c76-43d2-8492-71cfe6c9aa12"
+label = "Compare retention with root existence and test both directions for act"
+theorem = "comparisons"
+premises = []
+conclusion = "3ea59d70-2232-4314-9329-9e05cb42180c"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Use direct common coverage and compare the two assignments of existence"
+meaning = "An actual root present throughout gives a shared start and is a ground of every other actual concrete individual under direct common coverage. Apply descent for the converse. Transfer existence through act in each direction separately."
+description = "A common root need not be supplied by a primitive premise. See docs/notes/retained-ground.md."
+
+[[relation]]
+id = "ee20d6fc-afe5-4462-a994-ec671596f8ce"
+label = "Compare retention with root existence and test both directions for act"
+subject_kind = "argument"
+subject_id = "0aebf118-5c76-43d2-8492-71cfe6c9aa12"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "Compare the conditions for the same actual root to exist at every accessible world."
+
+[[argument]]
+id = "65395d61-8b44-4bf3-b07c-cdc27e7527fb"
+label = "Check changing grounds of a recipient present throughout"
+theorem = "alternation"
+sense_mixing_control = true
+premises = []
+conclusion = "c8359f92-e407-4db2-9325-2d126d51578f"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Check the two alternatives and the common root"
+meaning = "Each ground of the recipient can be absent while the other is present. Both depend on the same actual root."
+description = "The selected grounding relation is given in the model. See docs/notes/retained-ground.md."
+
+[[relation]]
+id = "b1092fad-9dc1-43e0-9a0c-8c770f570638"
+label = "Check changing grounds of a recipient present throughout"
+subject_kind = "argument"
+subject_id = "65395d61-8b44-4bf3-b07c-cdc27e7527fb"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "Compare the conditions for the same actual root to exist at every accessible world."
+
+[[argument]]
+id = "9b00a95e-f06b-4f50-858d-f74c78a9e4ef"
+label = "Test four omissions from descent among shared individuals"
+theorem = "omissions"
+sense_mixing_control = true
+premises = []
+conclusion = "7e3d43f3-b99d-4a89-b51d-f8077004d824"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare finite models and an ascent without end"
+meaning = "Replace the population, vary which root is present, remove the only ground or leave a chain of grounds after loss of the root. Apply the descent inference to exclude the required start in the last case."
+description = "The example with a chain has a direct common actual root. See docs/notes/retained-ground.md."
+
+[[relation]]
+id = "5c08cc80-4d44-416b-b363-6c019bd32ed6"
+label = "Test four omissions from descent among shared individuals"
+subject_kind = "argument"
+subject_id = "9b00a95e-f06b-4f50-858d-f74c78a9e4ef"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "Compare the conditions for the same actual root to exist at every accessible world."

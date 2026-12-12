@@ -1,0 +1,16 @@
+{
+  "id": "3591a7cf-6be5-4125-a52c-84459ad59a27",
+  "label": "One assignment of act in esse covers existence at every accessible world",
+  "term": "One assignment of act in esse covers existence at every accessible world",
+  "definition": "At each world accessible from w every individual present there has esse in the same assignment of act at the given respect.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RetainedGround.Across",
+  "definition_ids": [
+    "fc6f0e12-470f-5717-8c5b-ece7a450fe59",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "note": "Analyst formulation. See docs/notes/retained-ground.md."
+}

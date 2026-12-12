@@ -1,0 +1,11 @@
+{
+  "id": "2ce46b30-60fa-49b3-b8eb-08faea91ba79",
+  "label": "Derive concrete overlap through one assignment of act in esse",
+  "argument_id": "14c91430-b4f5-44ab-9113-0ed63ab35e10",
+  "challenge_module": "TruthCore.Results.Causality.RetainedGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RetainedGround.Solution",
+  "theorem": "TruthCore.Results.Causality.RetainedGround.shared",
+  "comparator_config": "results/2ce46b30-60fa-49b3-b8eb-08faea91ba79/comparator.json",
+  "status": "solution-present",
+  "description": "The same comparison does not imply that every actual individual remains. See docs/notes/retained-ground.md."
+}

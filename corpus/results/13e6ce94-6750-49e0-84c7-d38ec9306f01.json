@@ -1,0 +1,11 @@
+{
+  "id": "13e6ce94-6750-49e0-84c7-d38ec9306f01",
+  "label": "Get a shared start from well-founded grounding and concrete overlap",
+  "argument_id": "4331ee9b-c45c-4a87-9479-ae27553f6717",
+  "challenge_module": "TruthCore.Results.Causality.RetainedGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RetainedGround.Solution",
+  "theorem": "TruthCore.Results.Causality.RetainedGround.start",
+  "comparator_config": "results/13e6ce94-6750-49e0-84c7-d38ec9306f01/comparator.json",
+  "status": "solution-present",
+  "description": "The selected start may differ across worlds. See docs/notes/retained-ground.md."
+}
