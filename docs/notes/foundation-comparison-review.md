@@ -4872,3 +4872,227 @@ The note has positive warrant for task competence from the contrast between the 
 # Re-check of the correction synthesis
 
 **ACCEPT.** At draft SHA-256 prefix dadad2f3052e, lines 15–17 explicitly select each bearer's whole program on that interface and distinguish a shared subroutine. This fixes the scope of the comparison through the application on lines 34–37 and the final requirement for evidence on lines 46–48. It matches the programs compared in d1aba851 under 73eb4475 and 33505359. The sole P1 is resolved. The original review stands for the unchanged evidence.
+
+---
+pr: pending
+title: What a search for earlier explanations can establish
+kind: full
+reviewed: c048851466037f0f0a527b4a282c10a5845b28a9 challenge against 3c56c6663, 310a9ab20fb47a7b6de7613b92c49a48b254baa5 re-check, investigator-assent synthesis dc00d4393e4f
+reviewer: independent semantic challenger, GPT-6
+verdict: ACCEPT (re-check)
+repairs: Re-checked both vocabulary comments, measurable consequences and item test links at 310a9ab20
+records: 20e2ffbd, 80352d04, a3e2a739, d233b798, ff4b1983, bd9c3769, e59028cf, ec032589, f7d841cf, 1c90cd54, 4465694c, 85fac924, cd33bd2a, f8104c3f, 0d82a879, 20392533, 531d3f42, 54abea70, 615d42eb, 6fdb750f, 7181358b, 731c2002, 7f06cb69, 807cb43b, 81533363, 8f2cfdeb, 9db77cd0, ba95d8f1, c06cb972, d10b284b, e58241c7, 1e2a03b3, 74e9dba7, 89c3f890, b3a3576e, cb661417, 3d7b0439, 815fdd79, 9b431b4e, c0430cd1, c81af26e
+---
+
+# Independent semantic challenge of AncestrySearch
+
+I reviewed the vocabulary, frozen Challenge, Solution, configurations, batch,
+records and linked definitions, attempt bd9c3769, ancestry-search note and
+proposed investigator-assent section “How far can following explanations
+settle the comparison?” I checked the synthesis through SHA-256 prefix
+`dc00d4393e4f`, including both clarifications made during the challenge.
+This was a read-only semantic review. I did not repeat builds, CLI checks
+or certification. Attribution is deferred. I accept the Lean consequences
+as written. The repairs concern their presentation and definition links.
+
+## Findings in one pass
+
+**P1. Qualify the joint probability claim in 3d7b0439.** The paraphrase,
+`specs/ancestry-search.toml`, the note at lines 121–144 and the doc comment
+on `LearningTest` describe the joint answer plus all measurable consequences.
+In 1e2a03b3 the quantifier over P requires measurability even when P is the
+preimage of `answers modal` itself. Nothing requires the map `read` to
+make that preimage measurable. Measurability of each matching prefix
+only guarantees measurability of their intersection, a subset of the answer.
+
+For example, take one atom for the endless chain and one two-point atom
+for each natural d. Give the first atom weight 1/2 and each pair weight
+2^(-d-2), with measurable sets the unions of atoms. Use empty K throughout.
+In each pair both points give exactly the successor below d. From d onward
+the first gives i+2 to every i, while the second gives nothing. Every prefix
+event includes the endless atom and exactly the pairs with d at least its
+length. On the first point of each pair every individual has an incoming
+reason, giving ancestry and excluding determination by `continued`. On the
+second, d is contingent and has no reason, defeating ancestry by `gap`.
+Thus the answer splits each pair, even within every finite prefix event.
+This counterexample to the prose inference requires no change to the proof.
+
+Use the revised synthesis qualification throughout, including bd9c3769
+when it speaks of individual losses, and describe the lower bound in
+20e2ffbd, 1c90cd54, 1e2a03b3 and their relation notes as a bound for
+each measurable consequence. Require measurable events of interest, a
+fixed 0 < k ≤ 1/2, measurable prefixes and positive limiting mass.
+The separate `ReportTest` already makes its joint C measurable by countable
+intersection.
+
+**P1. The test in 9b431b4e has the wrong search definitions.** Its links
+and those in 80352d04 include f7d841cf, 5b19527d and 7aefc429. These
+describe complete list agreement, with the first and last fixing singleton
+successors. In b3a3576e an incoming reason from i+2 everywhere passes the
+first condition without ever matching the first singleton. A second reason
+alongside i+1 below x passes the second condition if x has no input. Also
+the event of receiving a report may disagree with either condition. Remove
+those links for this result and link the actual `item` definition, retaining
+the shared existence, explanation and probability meanings. Keep the two
+branches and their difference from receiving E explicit. The worker note
+already states the intended weaker readings. This correction needs no
+new Lean law.
+
+**Synthesis qualification resolved.** The revised ending distinguishes
+failure of the sufficient limit hypothesis from a negative verdict at a
+particular stage. Positive mass of indefinitely passing readings with a hidden input
+at the proposed end prevents the item error there from becoming arbitrarily
+small. A hidden input on a null set does not do that. Even positive mass
+can still meet the single-stage test, for example F = 1/20 and J = 19/20
+at k = 1/10. I accept the synthesis in that scope.
+
+## Claim, witnesses and dependencies
+
+Each argument has an empty external premise list. The five propositions
+quantify over or construct their inputs internally. The Challenge heads,
+Solution theorems, inferences, results and named Comparator targets agree.
+The configurations permit the standard Mathlib trio. These `tests` edges
+are diagnostics on the existing routes. No route premise is discharged.
+
+* **74e9dba7, ff4b1983, cd33bd2a, 815fdd79.** `finiteEvidence` chooses
+  x above the finite set enlarged by 1. This works even for an empty or
+  scattered set. All individuals are present at a. At b exactly 0, 1
+  and K are present, at c precisely those at least 2. At b the sole
+  edge is 1 to 0. The explanation and ground inputs at a are independent,
+  although the three displayed witnesses align them. The two endings
+  agree on x, disagree on its presence at b and both transmit from x
+  to contingent 0. In the absent case x alone is brute. In the persistent
+  case x has no actual ground. The endless witness has no source and no
+  necessary individual. For each of the five questions both truth values
+  remain live. A fixed categorical answer can lose 2 against withholding's
+  constant 1, while no one answer strictly dominates in every live case.
+  The uniform power assignment is per reading across monotone properties.
+  The common accessible world a and nonempty rosters suffice. The auxiliary
+  causal and temporal slots supply no productive explanation.
+* **cb661417, d233b798, 4465694c, c0430cd1.** `terminal` takes x ≥ 2
+  and complete lists up to and including the empty end. In this restricted
+  family a source path reaches 0 and forces determination. Missing x at b
+  defeats ancestry even though another persistent root at x+1 is possible.
+  Retaining x gives necessity. A gap at x+1 with endless grounds preserves
+  that necessity while defeating ancestry and roothood. Excluding actual
+  grounds at x as well suffices for a root. Imposing equality of reasons
+  and grounds removes that last counterexample to roothood. No global
+  termination or uniqueness follows.
+* **1e2a03b3, 20e2ffbd, 1c90cd54, 3d7b0439.** `learning` uses continuity
+  from above. The mass of indefinite agreement divided by current mass
+  tends to one and bounds each eligible conditional share from below. The
+  same cutoff works for all measurable consequences at fixed prior and
+  cost. Universal incoming reasons give ancestry and preclude a source.
+  Testing absence for every individual rules out both existential modal
+  claims. Without it, retaining 2 with no ground but an incoming reason
+  leaves even a root possible. Equating the relations here would eliminate
+  that witness. `Force` requires the exact event preimage, equal conditional
+  weight for this event, a finite answer space with measurable singletons,
+  the accuracy standard, ordinary definition and goal-relative force.
+  It supplies no actual investigator or warranted probability assignment.
+* **89c3f890, a3e2a739, f8104c3f, c81af26e.** `weights` chooses a new pair
+  for each proposed cutoff and holds it fixed during updating. Both pass
+  through n. Determination and roothood coincide with the heavy point.
+  The modeled investigator can favor that point while the actual point
+  is false. Later the complementary events win under the stated loss.
+  The geometric example with parameter strictly between zero and one
+  has positive finite prefix masses yet no indefinite match. This defeats
+  a uniform cutoff and a guarantee without the mass hypothesis. It gives
+  no theorem that positive limiting mass is necessary in every model.
+* **b3a3576e, 80352d04, 85fac924, 9b431b4e.** `reports` separates E from C.
+  A cycle can satisfy the first test. The second requires the named path
+  and empty end, and x ≥ 2 for the stated determination and conditional
+  denial of ancestry. At positive report mass, splitting it into J and F
+  yields the strict test (1−k)F < kJ. Equality does not win. For nested
+  measurable reports of positive limiting mass, arbitrarily small joint
+  error for each fixed item makes indefinite passes correct almost surely
+  by countability. The same concentration argument then applies without
+  independence. Neither actual calibration nor reliable access to absent
+  links is shown.
+
+## Definitions, prior work and warrant
+
+I checked the linked records against the underlying readings. The ancestry
+and determination tests use a96fb7a4 and e3912d37 with the PSR arena
+fe4b7da0, reasons 179d4557, truth 070437c5, contingency 0671e02a, coherence
+e8523a80, brute facts fad6a806 and graph 1dff2d68. Earlier means linked
+upstream, with no temporal or acyclic assumption. Existence f1457903 on
+beb654a7 agrees with fact truth here by construction. The fixed roster
+e1ff44df and quantifier contrast baddf770, 7507d645 preserve de re
+NECESSARY_2 (38b92bb6) for b19ffd92. The supplied concrete field in
+1b8baf77 and 623ddbf6 receives the constant true interpretation, with no
+inference to CONCRETE_6. Ground a1b2e330 and root 52352824 preserve the
+actual-world scope of d516423a reviewed in PR #2454. The modal power test
+uses 8b7a7509 and bf7eddca only for compatibility.
+
+The nearest prior list laws are `SupplierAudit.sameFiniteLists`, `sameLists`
+and `oneRoot`, all used directly. `PrefixComparison` (584a9a5a) and
+`prefixConditioning` (9d4e261a) treat sourced depth priors. `compatible`
+adds optional contingency and permits arbitrary checked sets on the new
+three-coordinate reading. `TerminalMatches` (425ae4bc) is used directly.
+The reporting test differs from calibrated visibility 0f3206e3 and the
+finite panel comparison e62cae52 by allowing arbitrary nested events and
+checking errors per item. `AncestryEvidence.denial`, `OneBrute` and
+`ContributionDescent.forced_iff_path` and `sourceOnPath` do their earlier
+work directly (compare 0fa66168 and 663d6bb6). The new path and continuation
+lemmas specialize to the roster and its actual reasons.
+
+`Unsettled` ec032589 combines `InquiryPresence.inquiry` f962ea85
+(4585408e, c5a0af88, 4660e1f3) with the loss of `DetectorReturn`
+c0d40983 over arbitrary live sets. Permission excludes certified dominance.
+It does not assert certified undominance under every assessment.
+`DetectorReturn.extensions` ff0e5705 supplies the power test.
+`FoundationPreference.sensitivity` 8fca5db0 supplies the earlier investigator
+for 39a625e4 (6f51a154, 191a97d5, d13c0241). As in PR #2453 the normative
+ranking is supplied. The truth match on two endings does not derive that
+ranking from the observations or extend it to the regress.
+
+`InvestigatorAssent.wins` and `reason` are applied directly (compare
+92412215). The older `AncestryEvidence.answerCosts` uses a rational posterior
+with strictly positive likelihoods. Here real conditional shares can reach
+zero and one. The new `Force` transfers one event into a finite answer space,
+unlike a fixed finite comparison such as bf264e9f. The pair uses
+`ThresholdBelief.skewSurvivor` 2e5b3dae and `InvestigatorAssent.tests`
+c426cd19. The loss d7b307ff, c89d6b19, standard a949c202 and reason
+0223a25a preserve the role 58ca78b4 and norm e85e9d25. The mixed control
+uses the skew example of 50615194 alongside pro tanto support under
+a6f612f9 without inferring full belief. I found no unsupported reuse
+claim, new source attribution, lexicon expansion or other missing link.
+
+I accept the provisional decision to withhold on finite lists alone under
+the stated precautionary rule. Local success has the same explanation in
+the two endings. The regress answers each local demand while losing source
+transmission. A justified distribution could favor one answer, and a
+positive mass of missed inputs could invalidate the proposed reliability
+condition. Both mechanisms have specific mathematical support here.
+Neither supplies evidence that real searches have those weights or errors.
+An independent check on the coverage of negative findings, the modal
+status of the very bearer, or a warrant for source transmission would
+change the assessment. This leaves the philosophical rivals open.
+
+---
+
+# Re-check of 310a9ab20
+
+**ACCEPT. Both P1 findings are resolved.** I reviewed the delta from
+c04885146 and confirmed the investigator-assent synthesis still has
+SHA-256 prefix `dc00d4393e4f`. The two vocabulary comments changed as
+requested. The propositions, Challenge and Solution are unchanged.
+
+In 3d7b0439, the cost is fixed in (0, 1/2], the prefix events are
+measurable and their intersection has positive probability. The cutoff
+applies to every measurable event containing the joint answer, including
+the answer itself when measurable. The revised `LearningTest` comment,
+spec, 20e2ffbd, 1c90cd54, 1e2a03b3, relation notes, bd9c3769 and research
+note preserve this distinction. In the geometric example the answer
+event is empty, hence measurable.
+
+In 9b431b4e and 80352d04, e59028cf replaces the complete-list links.
+It binds `item` directly and distinguishes the two kinds of tests and
+their truth from receipt of a report. The definition's links 179d4557,
+fe4b7da0 and f1457903 fit the reasons and existence facts at a.
+The module comment, spec, 85fac924, b3a3576e and note allow extra
+reasons wherever a reason is requested. Only the end needs an empty
+list. The note and synthesis correctly distinguish the sufficient limit
+condition from a single-stage win with positive error. No further
+semantic findings. This re-check leaves certification to the usual gates.

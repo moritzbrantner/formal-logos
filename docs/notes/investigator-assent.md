@@ -623,6 +623,87 @@ contrary test needs a defense of the power requirement and the
 exclusion of the source from it. Neither conclusion follows from
 watching the producer revise its judgment.
 
+### How far can following explanations settle the comparison?
+
+In [one comparison](ancestry-search.md), use the same individuals, the
+same three mutually accessible worlds and the same questions about who
+explains whose presence. Here the only facts in the arena are existence
+facts. Take any finite set of individuals for which the complete list of
+immediate reasons contains just the next individual's existence. Even
+grant that each checked individual could be absent. All three of the
+following fit the report.
+
+* Stop beyond the checks at a particular individual who is present
+  throughout the accessible worlds.
+* Stop at that same individual and allow it to be absent in one
+  of those worlds, leaving its presence here unexplained.
+* Continue the succession indefinitely, with each individual absent
+  somewhere accessible.
+
+In these examples grounds and reasons agree here, though the test allows
+them to vary separately. The first example satisfies both ancestry and
+determination. The second loses ancestry. The third keeps ancestry and
+loses determination. Only the first has a necessary concrete individual.
+These examples do not exhaust the possibilities.
+
+The [equal-support comparison](foundation-preference.md) gives a reason
+to prefer necessity over the brute ending under its standard. The
+application retains its stipulated ranking and matches the truth of the
+root claim in each ending. It derives no such ranking from the list of
+reasons. On the evidence of the finite lists alone I would withhold.
+Both categorical answers about a necessary root can incur full error.
+Withholding has lower worst-case loss under the tested cost rule. The
+two aims of accuracy taken separately permit all three responses. A
+complete check finding an empty list after the succession does settle a
+question about termination. To use that very individual as a necessary
+root still requires evidence of persistence and absence of actual
+concrete grounds.
+
+There is also a positive result for learning. Fix a probability
+assignment giving positive weight to matching indefinitely. Condition on
+success at each successive depth. With the stated measurability
+conditions and any fixed allowed positive cost of withholding, each
+measurable consequence of the joint
+answer affirming ancestry and denying determination eventually wins.
+This includes the joint answer when it too is measurable. If
+the checks include possible absence for every individual in turn, that
+answer also denies necessary concrete existence and a necessary actual
+root on this roster. The lists of reasons alone leave these modal
+questions open even in the limit.
+
+No depth works independently of the starting weights. At any proposed
+finite cutoff we can place 19/20 of the weight on a persistent root
+further back and 1/20 on the endless chain with every individual
+contingent. At that cutoff both pass even with the modal checks. With
+withholding priced at 1/10 of an error, the test favors a necessary
+root. Continuing beyond that ending reverses the preference if the
+successor reports continue. A geometric distribution over finite endings
+with a persistent root gives each finite stretch of successes positive
+probability and gives indefinite matching none. This is a reason to
+require a defense of the probability assignment before treating a long
+search as evidence sufficient for assent to a regress. Giving all weight
+to finite endings would itself require a defense.
+
+Fallible reports can still count. At a given stage consider two events.
+In the first, the report occurs and the whole tested condition fails. In
+the second, the report occurs and the condition holds. At a withholding
+cost of k times the cost of error, assent to the condition wins exactly
+when the probability of the first event times 1 − k is less than that of
+the second times k. This needs a positive probability of the report, the
+stated loss assumptions and 0 < k ≤ 1/2.
+
+For successive reports, suppose passing all checks through a later stage
+includes passing the earlier ones. Give passing indefinitely positive
+probability. If, for each item tested, the probability of passing while
+that item is false can be made arbitrarily small, the joint test
+eventually favors assent. This can apply to the presence of some
+immediate reason for every individual, or to the specified path ending
+in an empty list. The former still allows cycles. The latter needs
+evidence of the negative finding at the end. If a fixed link remains
+hidden with positive probability among indefinite passes, the
+sufficient condition requiring its error to vanish fails. A single
+stage can still pass the loss test with some errors.
+
 ## What would justify assent
 
 Take an investigator trying both to get this question right and to
