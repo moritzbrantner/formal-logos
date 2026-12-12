@@ -1,0 +1,30 @@
+{
+  "id": "de80d91a-9a89-4c3b-a8ed-439759c66c44",
+  "label": "Derive the comparative belief reason for the initial bearer",
+  "premise_statement_ids": [
+    "2c95ab60-8603-4fdf-81a9-618decb036bc",
+    "2710ab4c-43a4-42f9-899a-70c58ab06932",
+    "73d186cb-cd35-429b-bef0-d837fbd96fa3"
+  ],
+  "conclusion_statement_id": "39a625e4-7838-485f-880d-1d7b4e93443f",
+  "inference_ids": [
+    "0528428e-733b-43c5-b35f-3cd49343fa07"
+  ],
+  "meaning": "The gain and the open application of Survey together yield a comparative consideration under the licensed bridge. The conclusion leaves accuracy, action, full belief and independent grounds for the rival open.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0d1a9e8f-9c28-4228-ac42-727c9e9251c3",
+    "191a97d5-7d18-4a8c-b624-6cd386d3ecf9",
+    "4ec6dd89-d6a0-4464-876f-2c659ab2860f",
+    "6f51a154-a15e-44a1-88aa-ea19890fe219",
+    "92bfafb7-b7c7-4998-8ec7-5eb397725b03",
+    "0c3c8234-269b-55f6-8c96-34522dda62bf",
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "4669119e-8bb3-5586-8ecb-6b3eba599efe",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "f0fb4822-e1a2-4ecb-9c85-29f4486f4492"
+  ]
+}

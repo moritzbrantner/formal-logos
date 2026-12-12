@@ -1,0 +1,13 @@
+{
+  "id": "6f51a154-a15e-44a1-88aa-ea19890fe219",
+  "label": "Admitted rankings and their bearing on a pair of accounts",
+  "term": "comparative epistemic standard",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.FoundationPreference.Survey",
+  "definition": "At least one ranking is admitted. Every ranking strictly improves on every step up in the profile order that has no intermediate profile. For every ordered pair of available accounts x and y the content of x admits assessment and the comparison against y applies to believing x. The comparison has favorable bearing on belief in x exactly when no admitted ranking leaves y maximal within this pair. Maximal means that nothing in the pair ranks strictly higher. Appraisals can be partial. For the stopping question, the order rewards more warranted coverage and fewer unresolved questions and unsupported commitments, by set inclusion. The calibration concerns favorable bearing and leaves the attribution of a consideration to a separate norm.",
+  "definition_ids": [
+    "191a97d5-7d18-4a8c-b624-6cd386d3ecf9",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53"
+  ],
+  "note": "Analyst formulation for #2315. The criterion and the intended interpretation of the supplied maps are open. See docs/notes/foundation-preference.md."
+}

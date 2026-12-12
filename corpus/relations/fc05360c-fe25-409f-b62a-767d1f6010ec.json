@@ -1,0 +1,10 @@
+{
+  "id": "fc05360c-fe25-409f-b62a-767d1f6010ec",
+  "label": "Test whether support for the interpretation satisfying token coverage survives unequal evidence",
+  "subject_kind": "result",
+  "subject_id": "8fca5db0-1a48-432b-9762-2a60022c5c0f",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+  "note": "Test whether support for the interpretation satisfying token coverage survives unequal evidence."
+}

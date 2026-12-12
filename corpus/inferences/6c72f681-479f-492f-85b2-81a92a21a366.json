@@ -1,0 +1,10 @@
+{
+  "id": "6c72f681-479f-492f-85b2-81a92a21a366",
+  "label": "Read the strict gain in the matched detector case (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "2710ab4c-43a4-42f9-899a-70c58ab06932",
+  "rule": "Project the strict comparison from the detector control.",
+  "meaning": "Direct projection from the comparison proof. The modal assumption and the warrant and support assignments are inputs of the interpretation.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

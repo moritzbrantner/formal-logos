@@ -1,0 +1,10 @@
+{
+  "id": "d6b192db-1080-4fbb-a7b7-18e601bf414c",
+  "label": "Test an epistemic reason to prefer the interpretation satisfying local token coverage",
+  "subject_kind": "result",
+  "subject_id": "cea9f80e-fdb8-42ba-8e66-be77a3cfe936",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+  "note": "Test an epistemic reason to prefer the interpretation satisfying local token coverage."
+}
