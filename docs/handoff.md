@@ -356,13 +356,14 @@ source has to enter the adequate input list under the specified
 conditions. The alternative with an enabling role survives. Retire
 the input comparison unless independent evidence can distinguish
 production from enabling. Both rosters still admit the parent
-argument. A separate open input of `867097e2` is
-`NoComponentIsFirstBeingReading` (`09c6d5f0`). The argument uses it
-at one root, so test whether it needs the rule for all components.
-Compare `ComponentFirstness.noComponentFirst` (`7998634a`) and
-`ActPriorityAtFirst.noComponentFirstOfWeak` (`719915d2`). Keep `8361dfab` distinct. Its
-world-relative cause and parthood need bridges to CAUSE_2 and
-ComponentOf. This is a proposed investigation.
+argument. The [component trial](notes/reuse-audit-2026-12-10.md#14-could-a-worker-use-a-single-proposition-without-repeating-the-work)
+also checks `df97b5c9` against the remaining inputs of `fc46b7f9` and
+`b4b6c780` in [Lean](../Scratch/ResearchReview/StablePart.lean).
+The contingent grounding premise holds vacuously there. Use the same
+case when evaluating proposals about `09c6d5f0`. Keep `8361dfab`
+distinct. The next comparison needs an independent criterion of
+quantitative unity. Observing an unchanged part alone cannot show
+that it lacks a capacity. The planning samples and exercises stay local.
 This is local conditional work.
 Do not count the occurrence route again as an independent discovery.
 The particular brute foundation study stays paused. The programs

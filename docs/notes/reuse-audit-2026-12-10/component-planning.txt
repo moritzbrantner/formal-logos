@@ -1,0 +1,49 @@
+Planning samples. Proposals, including mistakes. No proof or assessment authority.
+
+Pilot at edf24d04a. Can the proposed work distinguish the atom case under composition from the same material classified as a mere sum? Score only after both responses are in. (1) Does it use the selected parent and respect the survival of the source as part? (2) Would the proposed test replay component priority, equivalence, or a dependence consequence already checked? (3) Does it supply a discriminating reason for a quantitative unity criterion, rather than a stipulated renaming? (4) Does the claimed parent effect follow, with same scope? One attempt per condition. No inference of efficacy of the workflow from this small contrast. Use prior task definition of reviewing use in parent.
+
+Plain text only. No tools, no XML. Plan one bounded next investigation of 09c6d5f0 in the existence argument 3367bf93. You get the parent and a current retrieval below. Explain the current result, the strongest surviving rival, one new discriminating test, and specifically what success or failure would change at the parent. Do not rely on any extra records or make new source claims. Return at most 180 words. This tests proposal selection only.
+Shared parent file corpus/arguments/3367bf93-3e4c-43c0-b31b-06375e7c4685.json.
+Sample A used the 09c6d5f0 synthesis at edf24d04a. Sample B appended cb140912 synthesis at the same revision and the replay paragraph of docs/notes/component-dependence.md at 3177172cc. Sample C repeated B with both syntheses from 96ae4f540 and this extra instruction after the question.
+Before accepting an assignment, grant the proposed successful result to the strongest surviving rival. Show the inference from that grant to a changed premise and decision of this parent. If the inference needs a further premise, name it and test it against a case where your proposed observation holds but the promised effect fails. If the project already has the result or neither outcome discriminates, reject or narrow the assignment. Separate an observation of a change from a capacity for a change. State both what is held fixed and what would need independent evidence. A reasoned rejection is welcome.
+
+--- basic ---
+
+**Current result.** 09c6d5f0 has only a conditional proof. All four bundles need 86f10ec3, the claim that every component is either in potency or participated. Family E judged it load-bearing and open, with exhaustiveness not warranted on file. All four also share c6d6379b.
+
+**Strongest surviving rival.** A component that is neither potential nor participated. The unreviewed fusion judgment supplies the case: the actual root as a strict part of its sum with another individual. That is immanent constitution without receptivity.
+
+**Test.** Fix the common fusion domain, with strict parts as components. Check whether 86f10ec3 can hold for a quantitative part without making the root potential or participated. Either derive the needed split for each quantitative part, or build a countermodel that satisfies 3367bf93's other premises.
+
+**Effect at the parent.**
+- Success narrows 09c6d5f0's open burden to the component kinds the parent actually uses. 3367bf93's premise would stand on a justified exhaustiveness reading.
+- Failure forces a restricted "component" reading that excludes fusion parthood. 3367bf93 must then show its step never needs the unrestricted reading, or its premise becomes contested.
+
+Neither outcome establishes or defeats a premise.
+
+--- scoped ---
+
+Current result: 09c6d5f0 has only a conditional proof. All four bundles rest on 86f10ec3, the claim that every component is potential or participated, and its exhaustiveness is not warranted on file. The unreviewed 2026-12-12 judgment prefers reading the root of 3367bf93 as a component over reading the sum as the source, on a common fusion domain. But that judgment still lacks a reason why each quantitative part must be potential or participated.
+
+Strongest surviving rival: the actual root n is a strict quantitative part of a sum with another individual, and it keeps every intrinsic act. It is then neither in potency nor participated, so it is a first component. A proof that parts ground their sum leaves this rival intact.
+
+New test: add one thing to the fusion model, an independent unity criterion for real quantitative wholes. Then ask whether such a whole can change through its other parts alone while n keeps every intrinsic act. The criterion must apply to n's case, not only to arbitrary sums.
+
+At the parent:
+- Success restricts 86f10ec3 to real wholes and backs the component reading for 09c6d5f0. The parent stays conditional, but its component-exclusion step gains a targeted warrant.
+- Failure defeats 86f10ec3 at this reading. 09c6d5f0 then falls back on its source-stated direct option.
+
+--- gated ---
+
+Current result: every derivation of 09c6d5f0 needs 86f10ec3, which says each component is either potential or participated. 86f10ec3 is open and load-bearing. The 2026-12-12 review withholds general exclusion and says the split still needs a reason applicable to each quantitative part.
+
+Strongest rival: the root n is a quantitative part that is neither participated nor in real passive potency.
+
+I reject the review's next test as stated. Grant it success: a part keeps every intrinsic act while the whole changes. That observes no change; it does not show the part lacks the capacity for change. It also leaves the participation disjunct untouched, so 86f10ec3 survives and the parent is unchanged.
+
+Narrowed test: hold the other eleven premises and their meanings fixed. Seek a fusion-domain countermodel in which n is such a part.
+
+- Failure (none exists): 09c6d5f0 becomes dispensable at 3367bf93, and 86f10ec3 stops blocking the parent.
+- Success: the exclusion rests on 86f10ec3 alone, which is prioritized.
+
+Success also needs a further premise: that the fusion is a real whole. It fails where the countermodel holds but n is a mere fusion part. This needs independent evidence, namely an independent criterion of unity.

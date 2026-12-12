@@ -740,3 +740,99 @@ finding to the strongest surviving rival before starting. If the rival
 already grants it, name the additional consequence the work could
 decide. At return, repeat the original lookup and read the instruction
 a new worker will actually see. This is one trial of that procedure.
+
+## 14. Could a worker use a single proposition without repeating the work?
+
+**Pick the proposition together with its job in one argument.** On
+2026-12-12 we tested `09c6d5f0` in `3367bf93`. These [planning
+samples](reuse-audit-2026-12-10/component-planning.txt) are deliberately
+preserved with their errors. Each used a fresh Claude Opus 5.5 call,
+high effort, with no tools. The first pair received the same question
+and parent. I fixed evaluation questions before the pair. The later
+retry uses a prompt written after seeing both answers. These are
+examples of failure and repair. They cannot estimate a success rate.
+
+### One result, three different mistakes to guard against
+
+1. **Following the first instruction in a search result.** At the
+   draft `edf24d04a`, the next test displayed for `09c6d5f0` concerned
+   passive receptivity. The test for `86f10ec3` concerned nature on
+   another route. The more specific `cb140912` led to the relevant
+   question. I repeated all three lookups with the reviewed assessment
+   at `96ae4f540`. All three then led to the new question. Preserve
+   other uses and their judgments. Check the actual dispatch after
+   updating the reviewed scope.
+2. **Proposing a result already in hand.** The worker with the
+   original statement lookup asked for a countermodel with the other
+   inputs of the parent. [The repair](component-dependence.md#a-joint-test-of-the-rival)
+   already supplies it. The model also shows why failure would not
+   force a restriction of the word “component”. The rival can retain
+   broad parthood and reject the ban. A proof about quantitative parts
+   alone would not settle the premise for every component either.
+3. **Promising the wrong consequence.** The worker who also saw the
+   narrower lookup and replay instruction identified the useful
+   question about genuine unity. It went from retaining every
+   intrinsic act to having neither potency nor participation. An
+   observed history alone cannot do this. Even an instance in which
+   the whole changes without this part changing leaves open what
+   this part could do or how it got its being. Failure to find a unity
+   criterion would not refute the component disjunction.
+
+### Test the promised inference
+
+Run `lake env lean Scratch/ResearchReview/StablePart.lean`.
+The [exercises](../../Scratch/ResearchReview/StablePart.lean) separate
+the evidential question from the consequence of the full assumptions.
+
+* Two observations agree about every represented act of the first
+  atom. The second atom and sum change together. In one assignment the
+  first atom has a capacity never exercised in the observations. In
+  the other it lacks that capacity. Both use the same
+  capacity-under-privation rule. Covariation alone proves no production.
+* Now grant actuality in being, no distinct cause of the source,
+  mixed act and potency implying composition, a distinct cause for
+  every composite and the participation rule. They already exclude
+  both potency and participation in the source. Its history adds
+  nothing to that deduction. What remains disputed is whether this
+  source can be a component under an independently supported account
+  of unity.
+* The same model `df97b5c9` satisfies the other inputs of `fc46b7f9`
+  and `b4b6c780` jointly. Every individual exists at the only world,
+  so contingent grounding holds vacuously. Both grounding rules hold.
+  This checks the transfer of the counterexample to the two uses in
+  the local investigation. It gives no case of an actually contingent
+  member. These are review exercises outside the registered corpus.
+
+### What I would assign
+
+The retry used the reviewed lookups, the replay instruction and an
+explicit request to grant success to the rival. It correctly rejected
+the observation as a test of capacity. It then proposed a fusion-domain
+countermodel. On the existing fusion interpretation that repeats
+`df97b5c9`. On an interpretation requiring real unity, the retry
+identified the right missing evidence but supplied no criterion. It
+also overstated what a countermodel could show about the split as the
+sole basis for exclusion. A countermodel shows failure of the other
+parent inputs to entail the conclusion. Other reasons for ruling out
+the model may exist. I would decline all three assignments as drafted.
+
+Here is the shorter instruction I would try. It is a proposal for the
+next comparison.
+
+> Name the parent and the inference its strongest rival disputes.
+> Show the closest existing proof or model. Put the proposed successful
+> finding into that same case. If the rival still meets it, show what
+> further evidence would discriminate. Check the claimed consequence
+> against the actual parent inputs. Return a rejection if the existing
+> case already answers the question. On return, rerun the original
+> lookup and read what it tells the next investigator to do.
+
+For this comparison, start with the actual two atoms and sum in
+`df97b5c9`. Seek a criterion that distinguishes an ordinary unified
+quantitative whole from a mere aggregate without mentioning the source,
+firstness, potency or participation in the criterion. Give grounds for
+applying it in both cases. If it distinguishes them, check the separate
+claim that the structure of the unified whole requires each part to
+have an unexercised capacity or received being. Merely changing the
+extension of `ComponentOf` cannot answer that question. A finding only
+about fusion or the observed history should retire that proposal.
