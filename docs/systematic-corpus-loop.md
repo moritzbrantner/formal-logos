@@ -58,6 +58,17 @@ repeat as soon as it is recognized.
    assumption available without that inference. Apply the same challenge
    to the preferred view. Test coverage before extending a verdict about
    one witness or pair of models to a whole family.
+4. **Check the proposed assignment itself.** Work the decisive step on
+   the actual inputs before recommending more work. For a model, keep
+   the reported case intact and check every universal condition across
+   the domain, including new witnesses and other pairs. Give a general
+   reason or check the cases. For a substitution, produce the witness
+   and pass it to the consumer. Remove the proposed new evidence and
+   check whether the other inputs already suffice. A list of alternative
+   routes establishes no usable substitute without their inputs.
+   Use Lean when expressible. Label unchecked sketches and missing
+   premises precisely. Commission a missing check when it matters,
+   without treating its hoped-for outcome as a result.
 
 Use this short instruction for the worker. Point to existing evidence
 instead of copying it.
@@ -78,7 +89,8 @@ an objection or yield a weaker sufficient bundle. Identify that benefit
 and its limits. If neither outcome would advance the comparison, take
 the next consequential difference, including another argument family.
 Keep necessary meaning repairs and explicit replication distinct from
-fresh support. No new form, score or proof quota is required.
+fresh support. See the [failure cases and trial](notes/research-review-calibration.md#choosing-work-that-could-change-an-answer).
+No new form, score or proof quota is required.
 
 ### From a disputed premise to a conclusion
 

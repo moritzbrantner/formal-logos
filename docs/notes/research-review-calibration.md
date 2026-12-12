@@ -74,3 +74,85 @@ All references below use [PR #1367's evidence head](https://github.com/moritzbra
 [origin-statement]: https://github.com/moritzbrantner/truth-core/blob/8e63e617ae36021f981d65cd932442933c41b827/corpus/statements/745d0d4c-71f3-4593-83eb-a719eeaf8912.json
 [origin-access-statement]: https://github.com/moritzbrantner/truth-core/blob/8e63e617ae36021f981d65cd932442933c41b827/corpus/statements/5389a062-70dc-4802-a163-92faa1f1c915.json
 [necessary-if]: https://github.com/moritzbrantner/truth-core/blob/8e63e617ae36021f981d65cd932442933c41b827/corpus/definitions/necessary-if-existent-profile.json
+
+## Choosing work that could change an answer
+
+The [assignment check](../systematic-corpus-loop.md#check-the-assignment-before-starting)
+governs new investigations. This table explains the decisions behind it.
+The examples show mechanisms of repetition. They give no estimate of the
+share of past work that was wasted.
+
+| Problem seen in the repository | What to try | What it protects | What can still go wrong |
+| --- | --- | --- | --- |
+| The [component summary](uniform-portion.md#before-reopening) illustrates one proof while another assessment concerns a different test. | Look up the input and the actual parent, then compare the scopes, attempts and next tests. | A previously answered question can be skipped. | An assessment can cover several statements. A link alone cannot tell which question its author meant. |
+| A [law returns under different names](reuse-audit-2026-12-10.md#3-lean-level-duplication). | Compare [Lean types](../../scripts/lean-similarity.md), then apply the closest result. | Existing work is usable across vocabularies. | Matching forms may have different meanings or witnesses. |
+| [Dependence and source exclusion](component-dependence.md#where-the-case-turns) give each other under background assumptions. | Check the converse and ask what supports one side without assuming the other. | A useful characterization survives without counting the same reason twice. | Mutual support can still have external grounds. Check those separately. |
+| Several arguments add structure while [cognition remains disputed](reuse-audit-2026-12-10.md#2-blind-test-results). | Grant that structure to the impersonal account. Test the further need for apprehension. | Reveals the shared obstacle across routes. | A price for the rival has weight only with a reason to resist it. |
+| The [test for loss](contractive-borrowed-power-1378.md#does-loss-of-the-exercise-identify-the-role-of-existence-2316-2026-12-11) can miss a contribution when a backup exists. | Test both directions, then identify the exercised contribution in this case. | A sufficient test can survive a failed converse. | Stipulating which input was exercised leaves the application open. |
+| An [actual crossing](uniform-portion.md) rules out one source candidate. | Hold the observation fixed, move the source, and check every overlap. | Separates eliminating one candidate from eliminating the family. | A consistent model supplies no evidence that matter has that structure. |
+| A shorter [reason argument](../../TruthCore/Logic/EpistemicReasonBearer.lean) loses its witness. | Try deletion, substitution and removal of the new evidence in the actual consumer. | Exposes an empty rule and preserves a working replacement. | A rule about reason holders can still be disputed or fail to apply here. |
+| Requiring a change in belief from every proof would discard [a weaker sufficient premise](causal-perfection-transfer.md#god_4-maximal-cause-route-universal-transfer-sibling-2026-11-20). | Compare exact inputs before and after, then assess warrant separately. | Retains a real gain in what the argument needs. | Fewer inputs can still be harder to defend. |
+| A finished test can remain visible as a recommendation. | Repeat the starting lookups after review and check the next assignment against the answer. | Gives another worker a usable stopping point. | New evidence can justify reopening. An old stopping point can be mistaken. |
+
+### Assignment trial on 2026-12-12
+
+Six isolated Claude Opus 5.5 runs at high effort proposed work with
+no tools. Each pair of cases used the same evidence from `b3745f44c`
+and extracts from the new comparison index. Each version had one
+fresh planner per case. The first used the prior instructions starting
+at “From a disputed premise”, the second added the assignment check
+at `d936e1fa0`, and the third also required working the decisive step
+on the actual inputs. The last change responded to the first four
+answers. This tested instructions on two selected cases. It cannot
+isolate the effect of the lookup or establish a general improvement.
+
+**Try these before reading the outcomes.** For `cb140912` in
+`5cfae543`, grant the two halves and middle unit of the same whole
+as actual parts, common material for positive overlaps, composition
+from a distinct part and a distinct cause for every composite.
+Should documenting the three portions settle component dependence?
+For `2c352e1f`, try deleting the warrant-to-basis condition. Then
+start from a supported content without assuming actual warranted
+acceptance. What reaches `e29f44e9` and the population input of
+`5cfae543`? In both cases choose the next investigation.
+
+| Instructions | Parts | Reasons |
+| --- | --- | --- |
+| Earlier | Correct local exclusion. The proposed extra piece for the left overlap leaves the right overlap without a witness in the listed domain. | Correctly rejected deletion and found the replacement. The existence of other producers alone cannot show their premises hold. |
+| First change | Correct local exclusion. A sketch added a degenerate part in another composition without specifying all parts and causes in the reported case. It also took the report to presuppose uniformity. | Recovered the replacement and proposed comparing direct routes to presence. Supplying presence outright would already suffice. |
+| Revised | Supplied two common pieces and checked the overlapping pairs. A new minimal piece can be the source. The original two indivisible units cannot survive the report unchanged. | Distinguished the reason witness from presence in the selected world. The proposed world index still needs a reason why availability implies actual presence. |
+
+All six rejected the proposed shortcut. The clearest gain in the rerun
+was a checkable rival construction. There was no corresponding win on
+the decision about deletion. The last planner's suggestion to retire
+the reason route if one application fails goes too far. A conditional
+route can still be useful, and the same objection may affect other
+routes. A worker recommendation remains subject to coordinator review.
+
+Run the [Lean exercises](../../scripts/testdata/AssignmentCheck.lean)
+with `lake env lean scripts/testdata/AssignmentCheck.lean` after building
+the imports. The six-piece example fixes the three observed parts,
+sets every individual in act and gives the first overlap the role of
+cause of every other individual. The exercise also checks the failure
+of uniform placement. This tests the local package. It does not test
+every other assumption of the God-existence argument. The reason
+exercises use the existing control, pass an undefeated support witness
+through the attribution and presence rules under the specified
+classification, and apply the existing direct population route when
+presence is already supplied. No actual evidence of presence follows
+from the exercise. These are calibration cases outside the graph.
+
+To check the handoff, run both commands on the proposed head.
+
+```sh
+truth synthesis cb140912-a6dc-4e7a-a21c-be1d5a6e5804
+truth synthesis 5cfae543-2b48-4e22-b0e4-9bed38017a23 --compare-premises --json
+```
+
+At the trial revision the parent row pointed to both `2532c551` and
+`257a232b`. The two assessments distinguish the crossing test from
+the fusion comparison. Withholding this input blocked the selected
+argument from its remaining inputs. The next investigation would need
+a reason for general coverage or a different way to address the
+remaining components. Drawing another crossing alone repeats the
+problem.
