@@ -1,0 +1,34 @@
+{
+  "id": "e12e9635-7f12-4037-b003-abe6d5d8546a",
+  "label": "The signal can have a reason and full supply without a guarantee",
+  "paraphrase": "Analyst control. Under either rule the additional preference is admitted as a reason for signal 0 exactly at signal 0 with code 0 when coded, or at signal 0 regardless of code when direct. At (0,0) neither the original table nor the proposal with only the tied ranking assigns a reason for that report. In the proposal with the preference the report is contingent and the preference holds throughout. The records have actual resources and an eligible earlier contributor for existence. The permitted inputs respect the restriction to sources for existence facts. Full supply with earlier truths, inclusion in every solution with earlier truths and necessary actual roothood hold. The companion row preserves truth, the pair of rows fails to do so and no records with actual resources preserving truth throughout give full supply with earlier truths from those inputs.",
+  "lean_declaration": "TruthCore.Explanation.SignalReason.SupplyTest",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "aa8a8cd7-3ad0-5ddc-b8ff-6433bfcaa9c6",
+    "9cf0d91a-6cd2-41cf-900c-0b01a4307540",
+    "29aabc0d-9921-4105-9fa9-d0024b5e650a",
+    "abd8cfa4-1887-47d5-86cc-e0f6092e4ded",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "aaaad7b2-fd1c-49ad-ac0b-666763ef96df"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7",
+    "a51b25cd-9e92-5531-a7bc-94c6d5e4f6b9",
+    "b6a61884-3383-40e7-8d54-7dfabd680e2f",
+    "59b60fe6-1bfe-512f-a90c-17416218bba4"
+  ]
+}

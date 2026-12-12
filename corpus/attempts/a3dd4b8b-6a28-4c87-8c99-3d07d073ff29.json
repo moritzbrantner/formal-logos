@@ -1,0 +1,35 @@
+{
+  "id": "a3dd4b8b-6a28-4c87-8c99-3d07d073ff29",
+  "label": "Can a reason distinguish signals while leaving both available?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "51d4f95a-cb8f-4e15-9ea1-4339e61ec865",
+    "e12e9635-7f12-4037-b003-abe6d5d8546a",
+    "b627c74e-c043-4e68-89c5-35a9d28c8cc3",
+    "6a7cefe9-70b9-4022-b278-42da15ff82b0",
+    "e3912d37-19c6-435e-a352-c7c638da4168",
+    "d516423a-662c-4d37-b3b6-92d4635b787c"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "The strict ranking does not distinguish the signals under the test `FavouringSelects`. Add a preference for including the companion. Under the coded rule no fixed asymmetric comparison of the signals can give the same verdicts throughout. Under the direct rule one can. Admit that preference as a reason for signal 0 when the report holds and meets that test. At (0,0) the full derivation reaches the companion from the preference, common existence fact, law and, when coded, code 0. No records with actual resources and truth preservation throughout do so from those inputs. The earlier contribution and necessary actual root are retained in the table. See docs/notes/signal-reason.md.",
+  "evidence": [
+    "57691abb-7c53-4e77-ae34-08ed881cc94b",
+    "9a4fd4bc-5d91-49fa-9de0-874d61861166",
+    "652f9917-57ce-4eac-b5d0-1595fa8f6c90",
+    "c5bf903c-c48b-4454-b3d6-5215e8a4b319",
+    "a74388e4-f2c2-4f9b-864b-7cc425719034",
+    "b403a345-814b-46ec-b935-93d0a3eab21d",
+    "ef796578-ea22-4215-b619-43223a0bbd03",
+    "b647e4b1-d2a0-49b6-9870-5bffa16af839"
+  ],
+  "blocker": "Does the additional preference explain the production of a signal? A commitment and a process can agree on both codes. What evidence for the role of the preference is independent of the outcome?",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

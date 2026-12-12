@@ -1,0 +1,10 @@
+{
+  "id": "9df07d62-840a-4cfe-8cb8-6b9dc1f9dee1",
+  "label": "Test the input for the signal in a full derivation",
+  "subject_kind": "argument",
+  "subject_id": "595f9d75-bf29-4787-9b0a-d0dd862291c6",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "6a7cefe9-70b9-4022-b278-42da15ff82b0",
+  "note": "Whether a consideration favours the signal can vary with the code. Fixing the code leaves both signals available."
+}
