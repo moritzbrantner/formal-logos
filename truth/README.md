@@ -102,6 +102,16 @@ truth --json synthesis 3de4bd49-567b-44de-8472-88a24ea1311a --compare-premises
 
 The comparison starts with that argument’s retained premises and commitments. It follows rules backed by registered solutions, including zero-input results. It reports whether the selected argument still applies, other producers of the conclusion supported by those same inputs, and a dependency-ordered derivation when one exists. The target is excluded from the starting facts and from intermediate derivations. A withheld input can be derived through another route. The result concerns conditional reachability of statement IDs. Verifying that the witnesses and interpretations match across an inferred path requires a separate Lean composition.
 
+`--compare-premises` removes one input at a time. The text links each
+omission and the conclusion to a numbered index of assessment scopes.
+The numbers are local to the report. JSON gives the full records once in
+`comparison_assessments`. Each comparison's `assessment_ids` and the
+top-level `conclusion_assessment_ids` refer to their attempt IDs. Only
+the assessment's own statement IDs count. The index includes all matching
+scopes even with `--limit 1`. Check the scope and original evidence before
+acting on a test. An empty index leaves prior investigations possible.
+
+To withhold several inputs together, repeat `--without ID` in one command.
 `--without` also reads prior investigations and scoped assessments of the withheld
 inputs. JSON gives each matching attempt once in `previous_investigations`, even
 when it targets several withheld inputs. `withheld_assessments` uses each current
