@@ -346,27 +346,28 @@ and [correction](notes/correction-subject.md) results are local on
 `research/foundation-comparison`. Do not repeat their tests as new work.
 Keep #2145 lanes 2–5 deferred.
 
-### A proposed check for the next trial
+### Before sending another assignment
 
-The [planning trial](notes/reuse-audit-2026-12-10.md#12-would-a-fresh-worker-choose-better-work)
-found proposals that repeated the very tests they cited. I suggest
-checking what
-the proposed success would actually supply to the parent. Try the
-closest existing counterexample against that inference, then check
-the premise IDs of every route claimed to benefit. The
-[Lean exercises](../Scratch/ResearchReview/CheckProposals.lean) show
-two rejected reductions and a valid replacement. These are local
-review examples. This review changed no premise assessment.
+[PR #2459](https://github.com/moritzbrantner/formal-logos/pull/2459)
+landed the [assignment check](systematic-corpus-loop.md#check-the-assignment-before-starting).
+The [earlier proposals](notes/reuse-audit-2026-12-10.md#12-would-a-fresh-worker-choose-better-work)
+and [local exercises](../Scratch/ResearchReview/CheckProposals.lean)
+include two rejected reductions and a valid replacement. The
+[six new planning runs](notes/research-review-calibration.md#assignment-trial-on-2026-12-12)
+tested the instructions. The revised parts proposal supplied a checkable
+alternative. All versions rejected the invalid deletion. None of these
+training examples changes a premise assessment.
+
+With the local records, `truth synthesis 5cfae543-2b48-4e22-b0e4-9bed38017a23 --compare-premises --json`
+now links the `cb140912` input to the local observation test `95e1cce1`
+as well as the two published scopes. Reuse that test before claiming
+that a crossing settles the general question. For the reasons route,
+`truth synthesis e29f44e9-b32c-4816-8f47-ebe1a39ef6b2 --compare-premises --json`
+also retrieves `a5d617ae` on the credential challenge to `f56b2ee7`.
+The original [replay check](notes/reuse-audit-2026-12-10.md#a-check-before-another-assignment)
+was tried on `56f68b40` and `f56b2ee7` at `e49f0ee49`.
 
 ### First trial of the revised method
-
-For the next trial use the [replay check](notes/reuse-audit-2026-12-10.md#a-check-before-another-assignment).
-Start from a proposition and its actual use in a parent argument.
-Check whether the suggested next test belongs to that use. Name
-the last obstacle and what this assignment changes before dispatch.
-At return, record whether it answered the promised question. Retry
-retrieval after updating the scoped decision. This was tested on
-`56f68b40` and `f56b2ee7` at `e49f0ee49`.
 
 On 2026-12-12 we [tested the first premise](notes/inquiry-presence.md#does-losing-belief-reasons-cost-the-argument-its-first-witness)
 of `fc46b7f9` locally on `research/foundation-comparison`.
