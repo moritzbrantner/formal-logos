@@ -46,7 +46,8 @@ conclusion = "3fe4673c-73cc-42aa-9e6c-7c4075bee4ce"
 axioms = []
 rule = "Apply stability to each inclusion"
 meaning = "A concrete root at the first world exists at the second by the assumed inclusion."
-description = "Analyst formulation. Attribution deferred. See docs/notes/population-paths.md."
+transcription = "single_application"
+description = "Analyst transcription by a single application of `Stable` to a population inclusion. Attribution deferred. See docs/notes/population-paths.md."
 strong_version_needed = {"3325b2bb-5021-4bb1-8a8e-2bfb2acb75a3" = "This proves the implication to the weaker condition."}
 
 [[argument]]

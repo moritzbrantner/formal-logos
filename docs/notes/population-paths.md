@@ -43,7 +43,9 @@ controls use classical Lean.
 For this route take `10e44618` directly. Expanding it via `3e2fd212`
 would bring joint absence back into the argument. Likewise take
 `3fe4673c` directly. Deriving it from stability and then recovering
-stability adds no warrant. The earlier options stay available.
+stability adds no warrant. The restriction of stability to inclusions
+(`8f32831f`) is a single-application transcription. The earlier options
+stay available.
 
 ## What paths allow
 
@@ -65,6 +67,25 @@ One can add the successor and drop the earlier integer. The populations
 {0,1} and {0,3} have neither an accessible common subpopulation nor an
 accessible common extension. They are connected through {0,1,2},
 {0,2} and {0,2,3}.
+
+## A necessary root with changing suppliers
+
+[`alternatingPaths`](../../TruthCore/Results/Causality/PopulationPaths/Applications.lean)
+applies the path argument to the [fork](retained-ground.md) of
+`f7951d0f`. The source and recipient exist throughout. Both intermediaries
+exist here and each can be the sole intermediary elsewhere. The three
+populations are connected through the actual one. The recipient has a
+concrete ground at each world, yet neither of its actual grounds exists
+throughout. Thus `NecessarySupply` (`fd70e443`) fails even though
+`PopulationPaths.necessary` gives a necessary actual root.
+
+For these same populations the [rules for actual grounds](population-requirements.md)
+satisfy soundness and survival. Directedness, thinning and joint absence
+fail (`44435c11`). The path proof uses none of those three conditions.
+Checking local uniqueness and upward persistence in this table already
+identifies the same source at every world. This application illustrates
+the distinction between a root and an immediate supplier. It adds no
+independent evidence for the source's necessity.
 
 ## The disconnected rival
 

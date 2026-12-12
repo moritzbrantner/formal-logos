@@ -7,5 +7,6 @@
   "theorem": "TruthCore.Results.Causality.PopulationPaths.upward",
   "comparator_config": "results/8f32831f-70a9-4e8f-8d76-0237bbbf3339/comparator.json",
   "status": "solution-present",
-  "description": "Analyst formulation. Attribution deferred. See docs/notes/population-paths.md."
+  "description": "Analyst transcription by a single application of `Stable` to a population inclusion. Attribution deferred. See docs/notes/population-paths.md.",
+  "transcription": "single_application"
 }
