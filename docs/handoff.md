@@ -16,8 +16,10 @@ The [parent comparison](notes/component-dependence.md) on
 `research/part-and-principle` (formal revision `9f36af0a4`) returned
 to `3367bf93`. The dependence route reaches GOD_4 conditionally.
 Its key premise amounts to the desired exclusion under the source
-assumptions. The first-component rival survives even priority of all
-proper parts. Retrieve this use with
+assumptions. In the two-atom fusion model the first-component rival and priority
+of all proper parts hold with every other input of `3367bf93`
+(`repair`, result `df97b5c9`). The cause of the sum is numerically
+distinct from it and a part of it. Retrieve this use with
 `truth synthesis cb140912-a6dc-4e7a-a21c-be1d5a6e5804` and
 `truth context 3367bf93-3e4c-43c0-b31b-06375e7c4685`.
 The [next test](notes/component-dependence.md#investigators-decision)

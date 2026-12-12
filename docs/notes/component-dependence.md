@@ -1,8 +1,8 @@
 # Can the source of a whole be one of its parts?
 
-**Yes, under the other assumptions of this existence argument.** A first
-source can supply a whole and also help constitute it. Even requiring
-every proper part to ground the whole leaves this possibility open.
+**The other inputs of this existence argument leave it open.** In
+a model of two atoms and their sum, the first source supplies the sum
+and helps constitute it. Every proper part can also ground the sum.
 The result concerns the argument for GOD_4 in
 [3367bf93](../../corpus/arguments/3367bf93-3e4c-43c0-b31b-06375e7c4685.json).
 Whether anything in reality has this structure remains open.
@@ -32,7 +32,7 @@ give two different reasons to care about this change.
   cause of its being and supplies the being of all other actual bearers.
   If it enters no composition, every actual component differs from it,
   so the source supplies that component. **On this background the new
-  premise and the desired exclusion have exactly the same content.**
+  premise and the desired exclusion are equivalent.**
   Redeclaring one as evidence for the other would go in a circle.
 
 There is a separate argument worth testing. In `componentsAtBeing`
@@ -71,7 +71,11 @@ bound for a source outside its domain.
 sum. Every nonempty family has a fusion. All three are concrete and
 actual in both respects. The selected source outranks and supplies
 both others in each respect. `comparison` (143723f8, result 0f00c08d)
-uses empty simple priority. The final row gives priority positive work.
+uses empty simple priority. The final row uses `repair` with part
+priority. Its negative answer about causes of components is from the
+first row of `comparison`, with exactly the same grades and parts.
+Throughout the table, a distinct cause need only differ numerically
+from the effect.
 
 | Source and component reading | Distinct cause for every proper whole | Distinct cause for each actual component | Interpretation of the name GOD_4 |
 | --- | --- | --- | --- |
@@ -80,8 +84,9 @@ uses empty simple priority. The final row gives priority positive work.
 | Atom, no composition edges | Yes | Vacuous | The atom |
 | Atom, all strict parts with part priority | Yes | No | Empty |
 
-In the sum row the route works while a first component exists. No
-priority that entails actual grounding of distinct effects can put
+In the sum row every bearer is first because priority is empty.
+An atom violates the ban on first components. The source is the sum
+and enters no composition. No priority that entails actual grounding of distinct effects can put
 the parts before this ungrounded sum. The aggregate row only tests
 withholding the bridge. It gives no account of an intrinsically
 unified substance. The model varies the extension of the name
@@ -113,7 +118,12 @@ that sum. The latter conflicts with the distinct-cause rule. The
 former gives a working interpretation even with priority of parts.
 Its price is the first-component ban and, with the other three causal
 and composition premises retained, the proposed exhaustive split.
-This is a reason for relative preference on those commitments.
+The preference depends on numerical distinctness. If the cause
+must lie outside the whole as a nonpart, every row fails that
+requirement. The [Boundary certificate](../../TruthCore/Results/Mereology/UniversalFusionBoundary/Solution.lean)
+rules out any such cause of the greatest whole within this domain.
+That stronger rule challenges the shared domain or the application
+of the rule to the sum itself.
 
 For the wider case, withhold the inference from being the source of
 all others to entering no composition. The best positive case for
