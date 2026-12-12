@@ -28,8 +28,8 @@ each supplied contribution as a weak partial ground is an open premise.
 Removing every record mentioning the fact can also disable an exercise
 that merely requires an available bearer. The matched cases therefore
 leave the constitutive role undecided. The ban on self-support still
-needs consistency and strict contribution. Next, test whether another
-route supplying the same exercise masks an actual borrowing path.
+needs consistency and strict contribution. The [later comparison](notes/exercise-alternatives.md) tests whether
+an alternative route masks an actual borrowing path.
 
 ## Coherence and tooling
 
@@ -46,7 +46,74 @@ route supplying the same exercise masks an actual borrowing path.
 
 - Which #2145 lane follows lane 1.
 
-## Current conclusion on the existence argument
+## Current conclusion on rational assent
+
+On `research/foundation-comparison`, from `78aa263f1` through `b4618f0d8`.
+[Independent reviews](notes/foundation-comparison-review.md) and
+[three premise decisions](notes/investigator-assent.md#three-premise-decisions)
+trace the analyst arguments through the
+[combined Lean proof](../TruthCore/Results/Logic/InvestigatorAssent/Applications.lean).
+
+* **Affirm concrete presence** (`56f68b40`) in a performed inquiry
+  if the inventory includes the actual episode and real existence
+  counts as actuality at esse. A replay of the words is insufficient.
+* **Use faithful existence facts** (`dfee0762`) for questions about
+  the same individual across worlds. A report that agrees here can
+  be wrong elsewhere. Transferring explanatory links to the faithful
+  designations needs justification of its own.
+* **Withhold on universal ancestry** (`a96fb7a4`) from downstream
+  success alone. Only a test that can reach a disputed exception
+  discriminates in the matched reporting model. See
+  [the exact denial and decision thresholds](notes/ancestry-evidence.md).
+
+With excluded middle and [determination](notes/boundary-evidence.md),
+these premises lead to a necessary concrete individual by `67e29238`.
+A [necessary foundation](notes/foundation-preference.md) can have a
+comparative advantage over a brute contingent one under a contrastive
+standard. The common detector evidence does not settle their modal claims.
+The [supplier comparison](notes/supplier-evidence.md) tests the additional
+requirement that actual causes of the same being have a common ancestor.
+
+For a fallible investigator the [assent test](notes/investigator-assent.md)
+applies a single body of evidence to the exact premises of
+`3072e9df`, their conjunction and GOD_4's existence. Suppose an
+incorrect answer costs one, a correct answer zero and suspension
+a positive amount at most half. If a common source of failure plus
+the remaining premise error probabilities total less than the cost
+of suspension, assent beats denial and suspension on each question.
+Given the accuracy aim, standard and role and force rules, `92412215`
+derives a defeasible reason to believe each, with no contrary force
+from that consideration. No independence assumption enters the bound.
+
+These are sufficient conditions for rational preference under that
+rule. Their actual application is open. In `c426cd19` reversing the
+evidential weights favors denial. Cheap suspension can beat both.
+The example gives no evidence that one causal scope deserves higher
+weight. The naming premise also needs support. I would suspend on
+this route alone until there is an evidential case for the joint bound
+or another adequate justification for assent.
+
+**Graph standing.** In the placement comparison with `78aa263f1`,
+`67e29238`, `1777ea96`, `6c890575`, `9c702dab` and `8b048965` provide
+substantive conditional derivations. The weaker soundness registration
+`05fa2ed1` connects the alternatives. The applications of the foundation
+comparison connect through transcriptions to F6, adding no independent
+support for F6. The controls are diagnostics. The assent theorem
+`92412215` tests the same argument `4fa57ac9`. Its conclusion
+`2b155dfb` has a connection plan to `8626f8a5` because the investigator
+can have a reason to assent even when the belief is false.
+Neither the route's open premises nor classical theism are established.
+
+## Next step
+
+Test the ancestry report at a disputed endpoint. Can the investigator
+verify a reason involving the existence of the individual in question,
+as opposed to finding a correlated event or reassigning an existing
+explanation to a new tag? Compare the same observation under the
+restricted brute account and the bare value account. Keep the two
+regress cases distinct and #2145 lanes 2–5 deferred.
+
+## Description and simplicity at the previous checkpoint
 
 On `research/foundation-comparison` from `4175ae277` through `a3eff6ca1`.
 [Independent reviews](notes/foundation-comparison-review.md) cover
@@ -126,18 +193,6 @@ passed. The reaching results give substantive conditional support
 except `53cfa3ea`, which registers a strength comparison
 (`registration_bare`). The controls are diagnostics. No premise or whole worldview is
 established by these results.
-
-## Next step
-
-The owner asks why a rational investigator should accept the premises
-leading to God over the strongest rival accounts. Compare what can be
-learned from actual inquiry, successful searches for reasons and finite
-observations of dependence. Identify the positive case, concessions
-available to each rival and the assumptions needed to prefer one at
-the disputed step. Distinguish having reason to inquire from having
-reason to assent. Carry both answers through to the same existence
-argument. Revisit unity and X1 where these considerations discriminate.
-Keep #2145 lanes 2–5 deferred.
 
 ## Local investigations on 2026-12-11
 

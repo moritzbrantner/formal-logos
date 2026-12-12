@@ -6,6 +6,201 @@ Analyst formulation for #143, 2026-12-12. Attribution deferred.
 [Records](../../specs/investigator-assent.toml) ·
 [Attempt](../../corpus/attempts/a51a99f6-304e-42c6-ae52-a76b65221d91.json)
 
+## Three premise decisions
+
+The
+[worked proof](../../TruthCore/Results/Logic/InvestigatorAssent/Applications.lean)
+uses the same existence facts and individuals at each step of the argument.
+Read each assessment as an interpretation of the whole case. A world inside it
+represents a circumstance the investigator considers metaphysically possible
+in that interpretation. These two forms of uncertainty play different roles.
+
+### Is anything concrete present?
+
+Start with actually considering whether anything is being considered. On that
+first-person evidence, denial of an occurring thought loses a correct answer
+and introduces error. Suspension avoids error but forgoes an available correct
+answer. I endorse both aims in this setting because avoiding every commitment
+never resolves any question. Someone with only a transcript could face a
+replay. That evidence does not exclude the absence of a present performance.
+
+Represent the episode itself among what exists and use real existence in act
+as the criterion for concreteness. Under these interpretations the
+[performed inquiry](inquiry-presence.md) gives the investigator a reason to
+affirm concrete population `56f68b40` over its negation and suspension,
+without having to identify a persisting self. An inventory restricted to
+enduring substances needs a further reason to include a bearer. I favor the
+inclusive reading for the question whether there is any actuality, since an
+event can occur even if the investigator is mistaken about its objects and
+duration. Representation and the existence contract remain explicit. With
+occurrence fixed but representation allowed to fail, all three answers about
+population survive in `representationTest`.
+
+In `fromInquiry` this comparison extends to necessary concrete existence
+`b19ffd92` given excluded middle, agreement of existence facts, ancestry and
+determination in every live assessment. No separate argument that the episode
+could have been absent is needed. A concrete witness is already necessary or
+it gives a contingent starting point. With both the regress and the rooted
+case live in `sharedInquiry`, all three answers about `d516423a` survive.
+Existence in all accessible circumstances does not settle whether anything is
+ungrounded here.
+
+### Does the fact concern the same individual?
+
+For [agreement of existence facts](existence-designation.md) `dfee0762`, ask a
+fixed question at each world about the very same individual. A faithful
+designation must return the answer to that question. Otherwise a fact can be
+true in the absence of its designated bearer or fail when that bearer exists.
+I favor the explicit tags `f0766ee7` for this purpose. They preserve the old
+facts and old arrows under the retention convention without creating reasons
+for the existence facts. Transferring reasons is a further commitment. With
+transfer the worked example has both a source path and a regress.
+
+In `bb2e729e` two assignments agree on every answer here. One gives a false
+positive elsewhere, preserving the other root premises when there is no
+necessary concrete individual. That rules out using agreement here as a
+substitute for checking the designation across worlds. The route from a
+contingent existence fact can use a weaker condition `4db4ef5c`, truth of
+positive reports implying existence here and at all accessible worlds. It can
+tolerate omissions because it starts with the fact. The argument from an
+existing individual to the fact still needs a reason to exclude omissions at
+that step.
+
+### Does every contingent existence fact have an eligible ancestor?
+
+[Ancestry](ancestry-evidence.md) `a96fb7a4` demands a nonempty path of reasons
+to each contingent existence fact from an existence fact that is contingent or
+concerns a concrete individual. It allows cycles. Its exact negation supplies
+a contingent existence fact with no such path. Local explanations of other
+facts may all survive.
+
+Consider a successful report with a panel selected but its identity withheld.
+Under the matched reporting assumptions of `againstDenial`, confidence rises
+just when some denial scenario with positive weight has an exception that a
+positively sampled check can detect with a higher success rate for coverage
+than for a gap. The calculation permits a finite distribution over denial
+scenarios. It does not require independent searches within a sample. The
+[worked comparisons](../../TruthCore/Results/Explanation/AncestryEvidence/Applications.lean)
+include a success report four times as likely given ancestry. At equal prior
+odds and a cost of withholding of one third of an error, assent beats denial
+and withholding. With prior probability one tenth, the report raises
+confidence but denial still has lower expected cost. If the checks reach only
+the shared downstream cases, the report leaves the prior unchanged. With equal
+odds withholding then wins at that cost.
+
+I would update toward ancestry when the search has a genuine chance to expose
+an exception. Repeated successes limited to downstream cases give no such
+reason against a rival placing its exception at the foundation. I lack an
+independently justified sampling and detection account reaching that
+exception, and would withhold on this evidence alone. The weights and rates
+here illustrate the conditions for assent.
+
+### When do these reasons reach belief in God?
+
+The
+[combined application](../../TruthCore/Results/Logic/InvestigatorAssent/Applications.lean)
+`stages` keeps one interpretation of the episode and one set of individuals in
+each assessment. It first compares affirmation, denial and suspension on
+actual population and the accuracy of the designated existence facts. Both
+comparisons hold independently of the weights. The designation result applies
+to the explicit tagging policy. It does not certify a received table.
+
+Now let H be the set of assessments where ancestry holds. Every assessment
+retains a performance. Equating the weight of H with the posterior from a
+search is a further calibration premise about these same tagged assessments.
+The example calculations do not establish that premise. Under the loss and
+reason rules below, if the investigator's evidence assigns H the ancestry
+posterior and that exceeds one minus the cost of withholding, the investigator
+has a reason to assent to ancestry. With excluded middle and determination in
+the H cases, that same evidence favors necessary concrete existence. No extra
+evidence is counted for steps proved from earlier ones.
+
+For the next step require a path of reasons from an actual ground of each
+supported necessary concretum in those cases. Also require that if the actual
+concrete population is inhabited and entirely necessary, some actual concrete
+individual has inductive supply in the grounding graph. A source itself
+qualifies. Given presence and the other root premises, this conditional is
+equivalent to having a necessary actual root. It locates the gap without
+independently supporting that conclusion. The condition matters precisely
+where the all-necessary successor regress resists the step to a root despite
+satisfying determination vacuously. If all the other premises of `3072e9df`
+hold in the H cases, the resulting reason extends to GOD_4's existence. This
+last test puts the remaining causal, grade, transfer, component and naming
+commitments into the H cases as explicit hypotheses. It gives no evidence that
+ancestry alone guarantees those commitments. The general risk bound in the
+assent test allows further failures outside the common source of error.
+
+I would affirm that something actual exists in the first-person case, adopt
+the faithful designation as the meaning of the existence facts and decline to
+infer universal ancestry from successes remote from the disputed case. These
+are different conclusions in the same graph. The formal consequences of the
+evidence tests leave both the account with an exception and the contingent
+source-free regress in play for different reasons. The former disputes
+ancestry. The latter can grant it but reject determination.
+
+Two further controls concern designation and ancestry. `preferFaithful`
+compares the correct positive and negative answers retained by a designation
+across the entire roster of worlds and individuals. Every incoherent scheme
+loses at least one such answer and gains none over the faithful scheme, so any
+ranking strictly respecting inclusion favors the faithful one.
+`localAgreement` shows why present observations shared by two tables still
+allow all three answers about coherence. `threeAnswers` checks the three
+ancestry verdicts at a fixed suspension cost of one third.
+
+### Can a finite observation identify a source?
+
+[Transfer accounting](boundary-evidence.md) offers one way to support
+determination `e3912d37` via `9c702dab`. A finite panel can rule out pure
+relay when independently counted, non-reusable output exceeds a sound bound on
+outside receipts plus available stock. Moving from this result to existence
+needs the mapping to earlier reasons, the accounting assumptions, excess for
+the panel and the target conditions on every positive output, and the
+restriction `15d6427f` on inputs. Merely choosing a panel to fit the result is
+circular under the background in `c9b9b55b`. A fact can explain two outcomes
+without being used up. I see no reason from this test alone to prefer a source
+over an endless chain with a primitive boundary condition. Independent
+evidence of exclusive use, bounded receipts and the source restriction for
+existence would reopen the question.
+
+### Do two suppliers have a common ancestor?
+
+[Supplier evidence](supplier-evidence.md) tests whether two suppliers of the
+same being have a common ancestor, possibly one of the suppliers (`9cd1588d`).
+Given responses local to ancestry and the exact filtered range over all input
+assignments for the specified filter, suppliers with disjoint ancestry permit
+every recombination of observed marginal outputs that passes the filter. A
+missing such pair for each relevant comparison establishes joining
+(`8b048965`). Together with exclusion, composition and connectivity it gives
+universal causal scope through `58f4f6e0`. Success-only reporting can conceal
+all the missing combinations. A shared signal can also defeat the inference by
+violating locality. I see no basis here for claiming that the possible inputs
+to the giving of being are independently variable in this way or that we have
+observed their full range. An independently justified range and locality test
+would change that assessment.
+
+### Preference for a necessary foundation
+
+Under the [contrastive standard](foundation-preference.md) `cea9f80e` and
+`cd3e56a1` connect a strict explanatory advantage to a defeasible reason to
+prefer belief in the better account. Require comparable meanings, an available
+pair and at least one admitted ranking. Every admitted ranking must respect
+each elementary improvement in warranted coverage, unresolved questions and
+unsupported posits. Count the comparison as favoring belief when no admitted
+ranking leaves the rival maximal in that pair. The relevance of this rule to
+belief and the ordinary analysis and presentation of reasons are explicit
+commitments.
+
+In the existence comparison `34ae8b91`, the initial bearer explains the
+detector on both accounts. Holding support equal and asking for further
+explanations of contingent posits favors the necessary foundation. The
+detector itself cannot justify equal support for the two modal claims. Under
+their respective stopping rules the accounts can tie. The sensitivity test
+`8fca5db0` shows why a cost for the necessity claim matters. I see a reason to
+ask why a contingent bearer exists, while claiming necessity merely to remove
+the question provides no evidence. I would withhold an overall preference on
+the detector evidence alone. Independent evidence bearing on that very
+individual's possible absence could change the decision.
+
 ## What would justify assent
 
 Take an investigator trying both to get this question right and to
