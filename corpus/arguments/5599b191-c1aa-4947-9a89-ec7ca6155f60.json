@@ -1,0 +1,53 @@
+{
+  "id": "5599b191-c1aa-4947-9a89-ec7ca6155f60",
+  "label": "From joint grasp of who gives esse to NOESIS_2",
+  "premise_statement_ids": [
+    "8bc0c8d1-9fb3-4947-b066-1db84689c3b4",
+    "191395d0-e3ac-4aea-bff5-77dd437993b9",
+    "44e39691-9c30-4d4e-8a7d-254f18a3ec97",
+    "721c403d-0f4a-46c1-83da-6ce4c402127d",
+    "d3d9cd29-00ae-4c69-ae40-14b15d454bbf",
+    "67e8878d-5f00-4934-bb22-a013f709cb90",
+    "bbc437f6-e702-40f8-bf4a-9cbe8a43bd4e"
+  ],
+  "conclusion_statement_id": "00d02e10-d650-4ef8-a061-1d4b25d15964",
+  "inference_ids": [
+    "8ac360b6-941c-4226-85c0-c3d797d15b46"
+  ],
+  "meaning": "Transfer supplies the selected determination in the source. By fidelity the source meets both restrictions. Their intersection admits at most one bearer. Integration supplies grounded apprehension and reference identifies the object.",
+  "definition_ids": [
+    "04d7652c-25df-46b0-8bef-2b619664855b",
+    "07f3fb85-6036-4e42-8eb8-a18db846719f",
+    "33ebf451-eb02-48f5-b420-24a34da9b865",
+    "56070bb0-2553-4ceb-8cf0-5c5be4515d68",
+    "7959846d-3075-4383-bb31-de170956e7b3",
+    "82959374-647b-48e6-859e-12a8eae259b6",
+    "8934912c-7997-4af7-9520-ec94ff221043",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "3ea2762f-1a85-5059-b4e7-d29f192b16b6",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "14d30c53-51c2-502d-b009-247dac0421e0",
+    "a49e4cf1-ca4f-5519-9724-892af257cedb",
+    "65e38ffa-5a1c-55d0-935c-6538d843b780",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "a2c88ad4-fb87-484b-97c7-b7e9ae635953",
+    "a5081e66-7432-442f-9fb3-0bb4f67fadfa",
+    "c751f318-12df-4590-8aca-d5080b3e4cfc",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "7938ca3a-c43a-4d89-a1a9-b4f418cba327",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "1aef8986-ed29-564f-9803-d812d2ff63e1",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "2eef7e66-376a-57e0-81de-9757a1ae1e14",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "e3357539-06c0-4b22-a646-f9452848b6a9"
+  ]
+}

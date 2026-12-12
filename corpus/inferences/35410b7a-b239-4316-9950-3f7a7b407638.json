@@ -1,0 +1,10 @@
+{
+  "id": "35410b7a-b239-4316-9950-3f7a7b407638",
+  "label": "Compare separate and joint grasp of restrictions on the giver (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "824b7d3d-f57e-4021-9005-ca567935f002",
+  "rule": "Compare what the observations distinguish",
+  "meaning": "Use the criterion for equal evidence to exclude a unique candidate with either observation alone. Apply the result about joint apprehension to the pair.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

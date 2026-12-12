@@ -1,0 +1,17 @@
+{
+  "id": "82959374-647b-48e6-859e-12a8eae259b6",
+  "label": "Joint grasp of restrictions on the givers",
+  "term": "Joint grasp of restrictions on the givers",
+  "definition": "For the same recipient, a subject with grounded apprehension of two restrictions on all bearers of the role of efficient total giving of esse has grounded apprehension of the restriction to their intersection. Each content includes that the role has a bearer.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.GiverAccess.Integration",
+  "definition_ids": [
+    "a2c88ad4-fb87-484b-97c7-b7e9ae635953",
+    "8934912c-7997-4af7-9520-ec94ff221043",
+    "33ebf451-eb02-48f5-b420-24a34da9b865",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "07f3fb85-6036-4e42-8eb8-a18db846719f",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"
+  ],
+  "note": "Analyst formulation. See docs/notes/giver-access.md."
+}

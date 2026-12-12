@@ -1,0 +1,17 @@
+{
+  "id": "bbc437f6-e702-40f8-bf4a-9cbe8a43bd4e",
+  "label": "A true restriction to one candidate is about that giver",
+  "paraphrase": "Analyst formulation. Consider the role of efficient total giving of the esse of a recipient. If a set contains all bearers of the role and has at most one member, then for each such bearer the content is about and correct of that bearer. The content says the role has at least one bearer and all are in that set.",
+  "lean_declaration": "TruthCore.Causality.GiverAccess.Reference",
+  "definition_ids": [
+    "56070bb0-2553-4ceb-8cf0-5c5be4515d68",
+    "a2c88ad4-fb87-484b-97c7-b7e9ae635953",
+    "8934912c-7997-4af7-9520-ec94ff221043",
+    "33ebf451-eb02-48f5-b420-24a34da9b865",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"
+  ],
+  "disambiguation_ids": [
+    "e3357539-06c0-4b22-a646-f9452848b6a9"
+  ]
+}

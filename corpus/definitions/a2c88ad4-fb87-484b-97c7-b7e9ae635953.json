@@ -1,0 +1,14 @@
+{
+  "id": "a2c88ad4-fb87-484b-97c7-b7e9ae635953",
+  "label": "The efficient total givers of esse",
+  "term": "The efficient total givers of esse",
+  "definition": "For each recipient take the set of bearers of the role of efficient total giving of its esse. This requires efficiency and no need of another in that giving. The set may be empty or have several members.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.GiverAccess.givers",
+  "definition_ids": [
+    "8934912c-7997-4af7-9520-ec94ff221043",
+    "33ebf451-eb02-48f5-b420-24a34da9b865",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"
+  ],
+  "note": "Analyst formulation. See docs/notes/giver-access.md."
+}

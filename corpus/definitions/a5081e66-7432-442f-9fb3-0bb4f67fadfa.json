@@ -1,0 +1,17 @@
+{
+  "id": "a5081e66-7432-442f-9fb3-0bb4f67fadfa",
+  "label": "Truth of grounded restrictions on the givers",
+  "term": "Truth of grounded restrictions on the givers",
+  "definition": "Whenever a subject apprehends with a cognitive basis the restriction to a set of those in the role of efficient total giving of the esse of a recipient, the role has at least one bearer and all its bearers belong to that set.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.GiverAccess.Fidelity",
+  "definition_ids": [
+    "a2c88ad4-fb87-484b-97c7-b7e9ae635953",
+    "8934912c-7997-4af7-9520-ec94ff221043",
+    "33ebf451-eb02-48f5-b420-24a34da9b865",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "07f3fb85-6036-4e42-8eb8-a18db846719f",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"
+  ],
+  "note": "Analyst formulation. See docs/notes/giver-access.md."
+}
