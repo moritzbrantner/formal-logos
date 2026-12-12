@@ -7,6 +7,8 @@ The [contributor test](../reviews/pr-2452.md) is in
 [PR #2452](https://github.com/moritzbrantner/formal-logos/pull/2452).
 The [belief comparison](../reviews/pr-2453.md) is in
 [PR #2453](https://github.com/moritzbrantner/formal-logos/pull/2453).
+The [producer argument](../reviews/pr-2454.md) is in
+[PR #2454](https://github.com/moritzbrantner/formal-logos/pull/2454).
 Move each remaining report into the [committed review format](../reviews/README.md)
 when its PR number is assigned.
 
@@ -255,188 +257,6 @@ assert an incompatibility merely from the presence of a necessary
 individual or eliminate a permissive account that declines invariance.
 The note identifies this as a worked Lean application beyond the unchanged
 certificate statement. No unresolved consequential finding remains here.
-
----
-pr: pending
-title: From the producer premises to a necessary actual root and GOD_4
-kind: full
-reviewed: 903898a7c challenge against 25c54bbb5, f0f6ac082 re-check
-reviewer: independent semantic challenger, GPT-6
-verdict: ACCEPT (re-check at f0f6ac082)
-repairs: Scope of rootness, calibration, maximality, naming and prior helper clarified and re-checked at f0f6ac082
-records: 11ee2bdc, 123c8c5d, 3bc87b92, ce62fd68, eda1c6b5, a7fcbc49, 604cae1c, 6379eac7, 74755715, 769d36b7, ee6f542d, f2e216ed, 3b822b5a, 632bda00, 869d5a7a, 8e80f525, bf674f5f, 2aa97789, 8978549c, d516423a
----
-
-# Independent semantic challenge of ProducerRoot
-
-I reviewed `TruthCore/Explanation/ProducerRoot.lean`, the corresponding
-Challenge and Solution, the argument spec, changed records, linked
-definitions, attempt a7fcbc49 and `docs/notes/producer-root.md`. This was a
-read-only semantic review. I did not rebuild the proofs or certify the
-Comparator runs. Attribution is deferred.
-
-## Consequences I accept under the stated inputs
-
-1. **869d5a7a, actualRoot.** In 11ee2bdc, 74755715, d516423a the witness
-   belongs to a constant candidate domain (beb654a7). The proof selects a
-   minimal fact in a class of true existence facts, starting from ef6ba28b.
-   Eligibility requires contingency or a concrete bearer. Factivity in
-   b0a92232 is global. Well-foundedness there is local to w and is used
-   through the positive transitive closure. The reason chosen by 769f6038
-   for a contingent existence fact must itself be contingent by
-   `failure_transport`. If it is an existence fact, it is eligible. Otherwise
-   9fbbce8d and 82eeeb3c give an eligible fact two steps down. Either case
-   contradicts minimality. Coherence dfee0762 and classical reasoning turn
-   stability of this true fact into de re NECESSARY_2 (38b92bb6) for the
-   selected bearer. Its existence at w (f1457903) also follows. The
-   producer can enter this proof at an intermediate step. There is no
-   assertion that it produces every later individual.
-
-   The open bridge 2aa97789 quantifies over each necessary actual concrete
-   target with an actual concrete ground (a1b2e330). It requires a path of
-   reasons at w from the existence fact of *some* such ground to the target's
-   existence fact. It requires neither the same path for each ground nor
-   explanatory transitivity. Even one path would contradict minimality.
-   This yields actual rootness (52352824) at w alone. It leaves room for
-   explanations by facts outside the eligible class.
-
-2. **3b822b5a, pathControls.** I accept ce62fd68, ee6f542d and the test
-   f2e216ed of 2aa97789. Both rows of 8978549c have universal access, t0
-   and t2 everywhere, t1 only at false, and all candidates designated
-   concrete. The four facts in increasing reason rank at false are the
-   existence of t0, the extra fact, the existence of t1 and that of t2.
-   The middle two coincide extensionally across worlds, although only one
-   is an existence fact. This makes the extra fact a necessitating reason
-   for t1's existence and lets t0 supply the exercise condition. The
-   reasons at true and the Ontic cause relation throughout are empty.
-   The separate CAUSE_2 relation is t0 to t1 at esse. In each row t1
-   grounds t2 at false, so even the local contingent-support ban fails.
-   The stronger ban 47033c70 explicitly fails in the certificate. Actual
-   grounding remains well-founded (58fee8ed), and coverage 7266f604 holds
-   since all the ground edges are at false. Adding t1 to t0 as a second
-   ground edge removes the remaining necessary actual root. A path from
-   t1's existence back to t0's existence would close a cycle. Thus the
-   extra correspondence does work relative to the other producer inputs.
-
-   The two rows are structural surrogates. Neither includes t0 grounding t1,
-   as cb1cdea9 would require. Restoring that edge in the second row would
-   break actual grounding well-foundedness by a two-cycle. The comparison
-   therefore gives no nonvacuity certificate for the combined naming route,
-   and no reason on its own to discount the sustaining interpretation.
-
-3. **632bda00, underived.** In eda1c6b5 and 6379eac7, admit support
-   anywhere from an existing concrete supplier. Coverage df42581f gives
-   some actual concrete supplier here, impossible for the very witness
-   selected from d516423a. The supplier can change. Coverage includes
-   inaccessible worlds and does not require the target's existence there.
-   I accept 0bdcf366 (75c193e1). Nonconcrete support remains open.
-
-4. **8e80f525, uniqueRoot.** In 3bc87b92 and 769d36b7, ee4ab504 decides
-   existential and identity questions, 0436de86 places the root in act
-   at esse, and e4e6b0cd gives a maximal being if there is any comparison.
-   Without a comparison the root is itself maximal. By da09703b and
-   cb1cdea9 a different maximal being would ground the root. The root
-   then grounds every other actual concretum. This proves 91b085c4
-   (f1a17ff8) with uniqueness among actual roots. Other necessary
-   individuals can remain. The registered weaker b17a8954 asks for
-   actuality and concreteness of the cause which are unavailable at the
-   point of identification. LocalLogic does not decide the existential
-   cases in `actualFork`.
-
-5. **bf674f5f, godExists.** In 123c8c5d and 604cae1c, add 86efed1a to
-   the preceding bundle to exclude a distinct simply prior being
-   (1d9aa4d9, 25e19d5a). Together with identification of every maximum,
-   7067553d and b26c10a0 yield causation of the actual perfections of
-   distinct others. By 09c6d5f0 the root is no component of another
-   object or itself (53b02c11). These are the remaining conditions of
-   GOD_1 (18945900). The explicit premise 1ec205ed applies this description
-   to the case predicate GOD_4 (88f9f6e8, disambiguation 205a39c3). The
-   proof supplies this root as witness. I accept 8626f8a5, which retains
-   only existential predication. There is no converse, uniqueness of the
-   God predicate, independent vindication of the naming rule, agency or
-   historical identification here.
-
-## Requested clarifications
-
-No P1 proof or witness defect. The following qualifications matter when
-summarizing the route.
-
-- **P2, d516423a label.** “An actual concrete root exists at w and every
-  world accessible from w” can be read as rootness throughout. Put “at w”
-  with “root” and restrict “throughout” to existence. The paraphrase has
-  the correct scope. In the naming discussion mention that
-  `obtain ⟨n, hr, _⟩` drops necessity. The output of 11ee2bdc is a convenient
-  common input. The naming step itself only uses the actual-root part
-  already expressible as dc397705.
-- **Calibration and maximality.** In the note qualify 2d9807a5 as one
-  direction of the calibration in 623ddbf6. From `InAct x esse` it gives
-  the predicate m.concrete. This direction alone cannot read a concrete
-  predicate back into esse. The separate 0436de86 (fc6f0e12) supplies
-  actuality from existence at w. Spell out maximality here as being in
-  act with no greater individual (a2a8de58, ad844320, 5766de66). A
-  primitive `MoreIn` can leave pairs incomparable. It also helps to state
-  why the older naming helper needs a stronger genus premise.
-
-## Reuse and inherited boundaries
-
-I inspected the saved `truth related` outputs for 91b085c4 and 0bdcf366,
-the premise dossiers and semantics, and searched matching Lean declarations.
-
-- 4610af54 uses the same producer inputs but returns b19ffd92 without a
-  minimality property. Here `RootDescent.acc_exists_minimal` and
-  `failure_transport` are applied directly. Earlier grounding paths in
-  `NecessarySupportPathConnection` (a51362dc, d14cad49, 9d1d6f89)
-  relate concrete individuals by selected grounding. Here paths are of
-  facts joined by the separate reasons relation. The test reuses
-  `NecessarySupportCoverage.Control.Tri`, the X1 `arenaOn` and
-  `Control.wf_of_rank`. It changes contingent presence and supplies
-  actual reason chains absent in the earlier path controls.
-- 40905d28 and 1a2669d8 obtain rootness from stronger background bundles.
-  bb9fdc32 (36c6b111) requires actual well-founded grounding and no local
-  contingent support in addition to necessity, coverage and excluded
-  middle. The new coverage lemma isolates an already supplied root.
-- 91ca7230, 49414f25 start from roster conditions. The new uniqueness
-  proof calls `necessaryRootCommonGround` on the single esse respect.
-  The naming proofs 7dbb9a2b and 1684273d use the unregistered helper
-  `GradesAtBeingRoutes.godOfRootAtBeing`, which still assumes the genus
-  law for **all** respects. The new proof restricts that law to esse by
-  using `maximumEqualsRoot` on a one-point type, invokes
-  `maximumExistsOfExistingRootAtBeing`, and uses 15af2b49 on the original
-  full type of respects. This retains the general transfer and naming
-  conditions. The proof does not redefine the nominal description.
-- As in the X1 challenge accepted at 25c54bbb5, 5cf6b4b5 gives just an
-  existence reason and CAUSE_2 (211a6432). Ownership of the exercise
-  remains open. Being an enabling condition need not be explanatory
-  relevance. The note correctly concedes that insufficiency alone does
-  not defeat a reason in the bare sense (179d4557). As in reviews
-  pr-2399, pr-2428 and pr-2431 the arena (fe4b7da0), fact truth
-  (070437c5), fact contingency (0671e02a), candidate existence and cause
-  are separate. The profile's free predicate alone supplies neither a
-  capacity calibration nor a full esse calibration. Consistent with
-  pr-2430, excluded middle is used in Lean's propositional sense
-  (d8e2ed12). No claim against a rival assertion policy follows.
-
-The strongest dispute remains whether a supplier's existence contributes
-a reason, directly or mediately, for the supported existence. Neither the
-exercise premise nor the control establishes this correspondence in reality.
-I accept the note's provisional parity on this test. The next suggested
-application would need independent evidence identifying both explanatory
-roles. This comparison licenses no general defeat of an impersonal account.
-
----
-
-# Re-check of f0f6ac082 against 903898a7c
-
-**ACCEPT at the conditional scope.** The updated d516423a label places
-rootness at w and necessity on existence. Its spec agrees. The note
-separates the one-way calibration from 0436de86 and the weak maximal
-condition from a ranking above all others. It explicitly locates the
-actual-root part used by the naming calculation, the stronger common
-interface, and the difference from the earlier all-respects genus helper.
-These were the only affected assertions. No consequential finding
-remains. The five Lean results are unchanged. This review does not
-establish the premises, extend the controls to the full naming bundle
-or validate a later synthesis.
 
 ---
 pr: pending
@@ -4897,3 +4717,9 @@ The revised synthesis specifies other bearers **in act at esse**. I accept the s
 # Re-check of 98388dd06
 
 **ACCEPT.** The only changes from aabae9ac8 add a949c202 to both specification lists and to 0f003ce7, dbafc298, bc94a248 and 61bd681f. It is the exact definition of the event calibration in both Lean statements. These links resolve the P2. The proofs, control, hypotheses, scope of assent and diagnostic placement are unchanged. No outstanding findings.
+
+---
+
+# Delta review of the joint assent illustration at dc6d8caca
+
+**ACCEPT.** I ran `combinedRisk` in all three modes in `docs/visuals/investigator-assent.html` and matched all ten `steps.risk` excerpts to the cited Lean files and lines at accf70d79. The display agrees with 738792eb and 198fa23d. The squares represent probability mass. Inputs 3 and 10 fail on separate 5% portions because the full description requires the same unique maximum to have universal causal reach at esse. With the other nine inputs true throughout, the conjunction and the original conclusion each risk 10% error. Suspension wins at 7.5% and assent at 12.5%. Extending the name in the immediate case leaves every input unchanged and lowers only the conclusion's risk to 5%, so at 7.5% the two judgments diverge. The illustration identifies the weights as illustrative and the extension as a test of the naming predicate. No further findings.

@@ -62,7 +62,8 @@ individual's possible absence could change the decision.
 
 ### How can a necessary individual be an actual root?
 
-[Comparison #2454](https://github.com/moritzbrantner/formal-logos/pull/2454) · [Independent review](reviews/pr-2454.md)
+[Comparison #2454](https://github.com/moritzbrantner/formal-logos/pull/2454)
+merged at `50fa9d42c` after [independent review](reviews/pr-2454.md).
 
 The [producer argument](notes/producer-root.md) selects an existence
 fact minimal among true ones that are contingent or concern concrete
