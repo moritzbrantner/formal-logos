@@ -88,5 +88,34 @@ def Cases : Prop :=
   (Background a nonePart (· = a) ∧ unionLaw a ∧
     DependentComponents (grades a) nonePart ∧ GodExists (· = a))
 
+/-- Count both supply of being and proper parthood as grounds. The actual
+source is the same atom as in the first case above. -/
+def supports (x y : Body) : Prop := (profile (atom false)).grounds () x y ∨ x < y
+
+def withParts : Profile Unit Body :=
+  { profile (atom false) with grounds := fun _ => supports }
+
+/-- All the existence-only parent inputs except the component ban, together
+with part priority and a distinct cause for every composite. Participation
+off the source and absence of potency isolate the disputed disjunction. -/
+def Repair : Prop :=
+  let a := atom false
+  let G := grades a
+  let part : Body → Body → Prop := (· < ·)
+  let pot : Body → Bool → Prop := fun _ _ => False
+  let received : Body → Prop := (· ≠ a)
+  let empty : Body → Prop := fun _ => False
+  Background a part empty ∧ ActualRoot withParts () a ∧
+  InhabitedConcreteAt withParts.ontic withParts.concrete () ∧ WholeRosterNotTrapped withParts () ∧
+  ExistingInActAt withParts.ontic G.InAct G.esse () ∧
+  SimplyPriorIsActualConcreteGround withParts () supports ∧
+  EsseCauseIsActualConcreteGround withParts () G.CausesIn G.esse ∧
+  CompositePosteriorToComponentsReading part supports ∧
+  FirstBeingIsAComponentReading part supports ∧ ¬ NoComponentIsFirstBeingReading part supports ∧
+  ComponentFirstness.ParticipatedHasOtherCause received G.CausesIn G.esse ∧
+  ActPriorityAtFirst.ActAndPotencyMakeComposite G.InAct pot Composite ∧ unionLaw a ∧
+  ¬ ComponentFirstness.ComponentIsPotentialOrParticipated part pot received ∧
+  ¬ GodExists empty
+
 end Control
 end TruthCore.Causality.ComponentDependence

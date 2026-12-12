@@ -64,4 +64,7 @@ theorem cover {W B T R : Type} [PartialOrder B] (G : GradesFrame W B T R)
 theorem comparison : Control.Cases := by
   sorry
 
+theorem repair : Control.Repair := by
+  sorry
+
 end TruthCore.Results.Causality.ComponentDependence
