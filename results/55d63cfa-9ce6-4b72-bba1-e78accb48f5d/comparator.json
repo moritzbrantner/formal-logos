@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.ValueCompanion.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueCompanion.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.ValueCompanion.original"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

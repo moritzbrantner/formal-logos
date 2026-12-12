@@ -1,0 +1,10 @@
+{
+  "id": "f71cc406-f5cb-4cc1-b452-1aeaff40436e",
+  "label": "Trace the missing input for the companion through any full derivation (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "8627fe12-3031-4b1d-8712-68a69c645264",
+  "rule": "Test the actual record and trace failure at the other world.",
+  "meaning": "Use the producer conditions in the two populations for ancestry. Project the contributor derivation and apply the result for a necessary actual root. Among facts outside the existence facts, only realization of c can fail at the other world. Add it and supply all members.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

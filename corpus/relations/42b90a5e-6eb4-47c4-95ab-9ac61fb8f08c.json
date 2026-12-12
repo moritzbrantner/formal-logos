@@ -1,0 +1,10 @@
+{
+  "id": "42b90a5e-6eb4-47c4-95ab-9ac61fb8f08c",
+  "label": "Test the demand for a full derivation under two rules for selecting tied populations",
+  "subject_kind": "argument",
+  "subject_id": "9afb9864-6b75-4c71-a7e7-2eb60eb00b07",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "6a7cefe9-70b9-4022-b278-42da15ff82b0",
+  "note": "The two rules differ on whether the report of the code is required. The reports carry no attribution of agency."
+}
