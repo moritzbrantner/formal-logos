@@ -3635,7 +3635,7 @@ I inspected the Lean declarations, proofs, Challenge, comparator configurations 
 pr: pending
 title: When a compact set of actual grounds supplies a necessary individual
 kind: full
-reviewed: cd7cb78167cbf223dba22f55b7a3ee9c6274c855 against 39c1561fdddad71e272f71750cf8f9dfb6f6be56
+reviewed: cd7cb78167cbf223dba22f55b7a3ee9c6274c855 against 39c1561fdddad71e272f71750cf8f9dfb6f6be56, delta 6008f31cebc0a22002e569643e29c28f73323a8b
 reviewer: independent semantic challenger, GPT-6
 verdict: ACCEPT
 repairs: none
@@ -3673,3 +3673,17 @@ Switching the recipient to zero also makes zero persist. Now the extra point is 
 A service specification can leave its provider unspecified. This explains how continuity of supply can fail to identify a provider even when each alternative retains some actual supplier. An identity tied to a particular origin would limit the analogy if that origin is a direct existential ground. Neither assumption about identity follows from the model. I accept withholding a preference on those examples alone. Independent evidence that exclusions from direct supply persist in an open neighbourhood would give a concrete test. With compact actual population, `Applications.ofClosedSupplies` then yields c137c07b. The interpretation of the topology, overlap, joint loss, retention and restricted descent still need warrant.
 
 I inspected the vocabulary, Challenge, Solution, applications, spec, records and Comparator configurations. I consulted the existing build, axiom and binding reports. The applications are separate Lean examples outside the registered results. This read-only review adds no certification, attribution or frontier establishment.
+
+---
+
+## Joint naming example at 6008f31cebc0a22002e569643e29c28f73323a8b against cd7cb78167cbf223dba22f55b7a3ee9c6274c855
+
+**ACCEPT. No P1 or P2 findings.** I reviewed `CompactSuppliers/Joint.lean`, the changed passage in `compact-suppliers.md` and the proposed synthesis. No corpus records changed. The earlier conclusion about the two infinite controls stands. A separate finite interpretation now supplies all inputs to `named` together.
+
+In `Joint.application`, every role is concrete and exists at the base. Universal accessibility includes the other world, where exactly source and recipient exist. This smaller population lies inside both. The discrete topology makes each population and set of grounds closed. Finiteness and `ofClosedSupplies` give both compactness conditions. Source persists, securing overlap. Its actual edge to every other role secures retention since source itself has no incoming edge.
+
+The grounding table restricts the concurrent esse edges of 66aab41c to present endpoints. Supporter grounds recipient at the base and is absent at the other world. Producer contributes to recipient in the other respect. The recipient therefore has the necessary source and the contingent supporter as actual concrete grounds. This defeats 84751fc2. Restricted descent ranks source below recipient and omits the edge from supporter. The final call to `named` uses e874f6d2 internally to obtain fd70e443 for ab94af43. The example grants source persistence directly, so it tests compatibility without showing a need for the compactness proof.
+
+The proof takes the grade, causation, actuality, transfer and component clauses independent of the modal profile from 1e197d14. It checks priority, grounding and existence at the base in the new profile. Generic causes are empty. Act and cause by respect have no world index. No inference to presence of all four at the other world follows.
+
+On this table `ProducerTransfer.namingScope` requires exactly inclusion of source in GOD_4. The predicate `god` from the control behind c9a9a1fe assigns it to source alone. That assignment already gives an instance of the existential 8626f8a5. The proof also derives it through `named` and bf674f5f. The example supplies no independent warrant for the assignment, historical identification or metaphysical possibility. This is a read-only semantic review of a worked Lean example outside the registered results. I ran no builds or certification.

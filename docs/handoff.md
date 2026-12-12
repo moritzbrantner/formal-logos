@@ -586,9 +586,15 @@ The [worked application](../TruthCore/Results/Causality/CompactSuppliers/Applica
 additional premises of `123c8c5d` on act and existence, grades,
 priority, causation and grounding, transfer of perfections, exclusion
 of components and naming. The paired models test the reasoning to
-a root. They leave this further identification open.
+a root. A separate [joint interpretation](../TruthCore/Results/Causality/CompactSuppliers/Joint.lean)
+checks all the inputs to `named` together. Four roles exist at the
+base and only the source and recipient at the other world. The
+recipient has a necessary and a contingent actual supplier. The
+interpretation assigns the name to the source alone. This checks
+compatibility with the weaker supplier condition and gives no
+independent warrant for that assignment.
 
-On `research/foundation-comparison` through `2b3a31e0e`, these
+On `research/foundation-comparison` through `3ca737e94`, these
 [reviewed comparisons](notes/foundation-comparison-review.md) have
 passed binding, Comparator and NanoDa. The new reaching results
 provide substantive conditional support except `f9285315`, which
