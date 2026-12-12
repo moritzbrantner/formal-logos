@@ -1,0 +1,11 @@
+{
+  "id": "f9285315-a1f5-46ee-ba84-0e6b27bda839",
+  "label": "From every actual supplier being NECESSARY_2 to one such supplier",
+  "argument_id": "faa5dec2-00a3-45ba-bbfe-38ba1d703de1",
+  "challenge_module": "TruthCore.Results.Causality.CompactSuppliers.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactSuppliers.Solution",
+  "theorem": "TruthCore.Results.Causality.CompactSuppliers.fromAll",
+  "comparator_config": "results/f9285315-a1f5-46ee-ba84-0e6b27bda839/comparator.json",
+  "status": "solution-present",
+  "description": "An implication between two versions of the condition on actual suppliers. See docs/notes/compact-suppliers.md."
+}

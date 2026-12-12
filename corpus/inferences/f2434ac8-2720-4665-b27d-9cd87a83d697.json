@@ -1,0 +1,15 @@
+{
+  "id": "f2434ac8-2720-4665-b27d-9cd87a83d697",
+  "label": "Reach a NECESSARY_2 actual root by descent among NECESSARY_2 concrete individuals (inference)",
+  "input_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "fd70e443-69e0-4ee5-aa12-79c255ec2c23",
+    "4eac680c-3214-4f77-87c9-10150a4b9cff"
+  ],
+  "output_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "rule": "Descend on actual edges from necessary suppliers",
+  "meaning": "Keep edges with necessary suppliers. On the concrete candidates the actual descent result gives, with excluded middle, a necessary actual individual without such a ground. Any actual concrete ground of this individual would give a necessary one.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

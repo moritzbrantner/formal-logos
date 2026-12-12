@@ -1,0 +1,12 @@
+{
+  "id": "7ea3afa5-bac2-426b-8f50-393164357233",
+  "label": "From every actual supplier being NECESSARY_2 to one such supplier (inference)",
+  "input_statement_ids": [
+    "84751fc2-0179-49ce-b96a-04d95781d8bc"
+  ],
+  "output_statement_id": "fd70e443-69e0-4ee5-aa12-79c255ec2c23",
+  "rule": "Choose one of the actual suppliers",
+  "meaning": "The condition applies to every actual concrete ground of the given necessary concrete recipient. Take the ground supplied by the existence assumption.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

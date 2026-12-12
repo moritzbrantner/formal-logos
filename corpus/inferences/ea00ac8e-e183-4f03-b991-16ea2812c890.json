@@ -1,0 +1,10 @@
+{
+  "id": "ea00ac8e-e183-4f03-b991-16ea2812c890",
+  "label": "Separate the two conditions on actual suppliers (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "b9d111a7-2ae3-4f58-a945-6f61c3a6688d",
+  "rule": "Inspect index one in the model with recipient zero",
+  "meaning": "The extra point is a necessary supplier and necessary supply holds. Index one also supplies the necessary recipient here but is absent elsewhere.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

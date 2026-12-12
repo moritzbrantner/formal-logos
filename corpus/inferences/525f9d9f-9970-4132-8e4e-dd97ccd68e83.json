@@ -1,0 +1,14 @@
+{
+  "id": "525f9d9f-9970-4132-8e4e-dd97ccd68e83",
+  "label": "Find a NECESSARY_2 supplier by compactness (inference)",
+  "input_statement_ids": [
+    "d2c61b91-e521-46bd-afaa-cb5e54440862",
+    "c137c07b-0da4-4dda-af9d-97f50ce1ddca",
+    "2c8359f1-85c0-42ab-8685-747bab24f0f0"
+  ],
+  "output_statement_id": "fd70e443-69e0-4ee5-aa12-79c255ec2c23",
+  "rule": "Apply the compact set condition to the direct grounds of one recipient",
+  "meaning": "The recipient exists in every accessible world. Since it has a ground here, each such world retains some member of its set of actual concrete grounds. The bridge gives a member present throughout.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

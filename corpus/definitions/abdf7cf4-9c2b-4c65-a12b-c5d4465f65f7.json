@@ -1,0 +1,17 @@
+{
+  "id": "abdf7cf4-9c2b-4c65-a12b-c5d4465f65f7",
+  "label": "Each accessible concrete population is closed in the space of candidates",
+  "term": "Each accessible concrete population is closed in the space of candidates",
+  "definition": "For every accessible world each candidate outside its concrete population belongs to an open set disjoint from that population.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.CompactSuppliers.ClosedPresence",
+  "definition_ids": [
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd"
+  ],
+  "note": "Analyst formulation. The conditions apply to the supplied candidates and open sets. See docs/notes/compact-suppliers.md."
+}

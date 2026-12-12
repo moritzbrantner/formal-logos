@@ -1,0 +1,11 @@
+{
+  "id": "ab94af43-95a5-411a-a905-e23e30a6a080",
+  "label": "Reach a NECESSARY_2 actual root by descent among NECESSARY_2 concrete individuals",
+  "argument_id": "33c0f6a5-a9f4-4ec6-832a-add06bc7e282",
+  "challenge_module": "TruthCore.Results.Causality.CompactSuppliers.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactSuppliers.Solution",
+  "theorem": "TruthCore.Results.Causality.CompactSuppliers.root",
+  "comparator_config": "results/ab94af43-95a5-411a-a905-e23e30a6a080/comparator.json",
+  "status": "solution-present",
+  "description": "This conclusion concerns grounding here. The necessary individual may have grounds elsewhere. See docs/notes/compact-suppliers.md."
+}

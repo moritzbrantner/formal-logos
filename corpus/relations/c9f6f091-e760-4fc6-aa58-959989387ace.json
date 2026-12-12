@@ -1,0 +1,10 @@
+{
+  "id": "c9f6f091-e760-4fc6-aa58-959989387ace",
+  "label": "Test necessity of all actual suppliers alongside a NECESSARY_2 supplier",
+  "subject_kind": "argument",
+  "subject_id": "ae515bbc-d2ea-4da9-89d5-ae6c79ca59ad",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "fd70e443-69e0-4ee5-aa12-79c255ec2c23",
+  "note": "A changing supplier can coexist with a necessary supplier of the same recipient."
+}
