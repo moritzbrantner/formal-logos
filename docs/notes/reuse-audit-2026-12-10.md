@@ -200,3 +200,96 @@ The 8 most recent research PRs (#2389, #2390, #2392, #2393, #2394, #2396, #2399,
 - a diff that changes no Lean file is not checked at all, and neither is a note that names no Lean module or new record of its diff;
 - an audit or memo that names a module which the same diff changes is read as being about that diff, and its descriptions of earlier work can then fail. The replay has no such case;
 - a claim reworded into a verb the detector does not read passes. That is gate-passing, and the review rule (an unbacked claim is a P1) covers it.
+
+## 9. What to carry into the parent argument trial (2026-12-12)
+
+**Keep the library. Narrow the reading list.** This is a retrieval
+assessment at `21faec30d` on main and the additional local work at
+`53e65c0a4`. The strategy PR `672b0066e` changes no result or proof.
+Use the [parent argument comparison](../systematic-corpus-loop.md#from-a-disputed-premise-to-a-conclusion)
+to decide which evidence matters to an individual question.
+
+### What the graph can already supply
+
+The table partitions results by their relation to the God-existence
+target `8626f8a5`. It excludes the 22 historical results of superseded
+arguments. The last column is restricted to the results added locally,
+classified in the local graph. Some earlier results also acquire new
+uses in that graph.
+
+| Role in this comparison | Main | Added locally |
+| --- | ---: | ---: |
+| Conditional derivation on a route (`substantive`) | 577 | 83 |
+| Support for a refutation of a recorded rival (`refutation_support`) | 20 | 0 |
+| Tests and rival positions (`placed_diagnostic`, `placed_rival`) | 494 | 130 |
+| Other connections to the target, including transcriptions and loops | 444 | 27 |
+| Connection planned | 128 | 3 |
+| Unplaced relative to this target | 1,475 | 2 |
+| **Current results** | **3,138** | **245** |
+
+Begin with the relevant derivations, strongest opposition and controls
+for the particular premise. Read the actual hypotheses. Each of the
+other connections needs its [provenance](../corpus-model.md) checked
+before drawing conclusions. A transcription can propagate closure.
+Counting it again as independent evidence would inflate support.
+Several proofs can depend on one assumption. These categories say
+nothing about how close we are to proving the target.
+
+### What the graph alone misses
+
+The compiled proof terms of 104 of the 245 additions reference earlier
+registered theorems, directly or through local helpers. They draw on
+79 distinct earlier results. Of these, 20 were unplaced with respect
+to the God-existence target on main. For example, the
+[assent proof](../../TruthCore/Results/Logic/InvestigatorAssent/Solution.lean)
+uses `ThresholdBelief.support` (`2aab3e6d`) and
+`ThresholdBelief.uniformBoundary` (`20268de2`). The former helps control
+a joint risk. The latter supplies the lottery test against combining
+separately favorable decisions. Neither observation about proof use
+independently warrants the adopted loss rule.
+
+For a deliberately conservative reading list, take the results unplaced
+on main **both** for God-existence and for the wider project root, and
+remove those referenced by another current registered proof on main.
+This leaves 963 for targeted retrieval. Of those, eight already appear
+in the proof dependencies of the local additions, including the two
+examples above. A result can also be the final conclusion of a useful
+study, contribute an objection, or guide an interpretation without ever
+being cited by another proof. There is no basis here for deleting any
+of the 963 or estimating the share of philosophical work that is wasted.
+
+### Where the noise enters
+
+Of 74,482 candidate ordered pairs of current results in the main
+`lean-reuse` report, 72,209 were import-only contacts. Only 2,273
+had a reference in the proof-term traversal. Searching by imports
+alone would therefore return mostly irrelevant hits for the narrow
+question of theorem use. It can still locate shared definitions.
+Proof-term references measure syntactic dependence through project
+code. They do not measure logical necessity, how a new proof was
+discovered, or whether the earlier theorem has the intended meaning.
+
+The [earlier manual comparison](reuse-audit-2026-12-10/dup-check.md)
+exhibits duplication under different vocabulary. Use the
+[structural search](../../scripts/lean-similarity.md) now available on
+main to find candidates before opening a new module. Compare the
+meaning, scope and exact types before importing or adapting a theorem.
+Preserve failed attempts that identify which proposed step broke.
+
+### Reproducing the comparison
+
+At each revision after the corresponding Lean build, collect
+`truth --json orphans --frontier-root 8626f8a5-9531-5da7-9ebd-f901e74b1129`
+and, on main, `truth --json orphans` with the project root.
+Use the result IDs in `reaching_results` and `groups[].results`.
+Group the former by `provenance.category` and the latter by `state`.
+Take the local additions by ID difference.
+
+Run [LeanReuse](../../scripts/LeanReuse.lean) over module `TruthCore`
+with all registered theorem names in `theorems`. Join the output by
+theorem name to result ID. Intersect the earlier active IDs with each
+new theorem's `proof_theorems`. For the import comparison run
+`truth --json lean-reuse --review --usage-json FILE` with the main
+export. Keep rows whose `source_result_id` and `result_id` are both
+current. Count each ordered pair once. The wider library of unregistered
+lemmas, sources, research notes and attempts has no such denominator.
