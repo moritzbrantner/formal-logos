@@ -114,3 +114,102 @@ with the same ability to interpret instructions would require a
 stronger test. No such intervention, report or access to the source
 is established here. I find no advantage for either interpretation
 from this comparison alone.
+
+## What must a process retain to revise a recommendation?
+
+Analyst [comparison](../../corpus/attempts/f2d42b15-e126-40a5-a8d8-5197d37bd183.json)
+for #2145, X1. Attribution deferred.
+[Result 0a5ac515](../../TruthCore/Results/Explanation/SignalGuidance/Solution.lean)
+tests the profile condition in the [cognition criterion](../../corpus/statements/3b40009e-1c56-4cce-86ba-1980fd2cb9a7.json).
+The [two tasks](../../TruthCore/Explanation/SignalGuidance.lean) vary the
+code and the additional preference independently. Suppose the balance of a
+recipient's benefits and burdens changes sign. Take priority 0 to favour
+including that recipient and priority 1 to favour leaving them out. This
+reversal is a test input. The original tie is unchanged. The tables supply
+neither welfare facts nor the judgment that they count this way.
+
+Start at (code 0, priority 0). In either task compare the two signals by
+the populations they would select under the current code. Applying
+`response` (57691abb) to the two comparisons gives signal 1 exactly when
+code and priority differ.
+A recommendation is available before a report. A process could still
+miss it. Neither task changes the production record in `proposed`.
+
+| Current pair | Recommended signal | After setting priority to 0 | After setting code to 0 |
+| --- | --- | --- | --- |
+| 0, 0 | 0 | 0 | 0 |
+| 0, 1 | 1 | 0 | 1 |
+| 1, 0 | 1 | 1 | 0 |
+| 1, 1 | 0 | 1 | 1 |
+
+**Reversals.** Each instruction reverses either the code or the priority.
+A process can ignore which one it receives and flip a single bit each time.
+It recommends correctly after every finite sequence. Reversing both in
+sequence restores the bit while reversing the priority. No criterion on
+that state alone recovers the priority. Even independent variation and
+perfect tracking can therefore leave the process unable to tell whether
+the reason for inclusion still obtains.
+
+**Assignments.** Each instruction now specifies the new value of just one
+coordinate. From the same state try the last two columns separately.
+The first response gives the previous code, the second the previous
+priority. These readings hold at every reachable state of every deterministic
+program accepting the same strings as the register, with acceptance read
+as recommendation 1. Loading the four pairs reaches four distinct states.
+The register itself suffices. This forces a distinction available through
+future responses, with no requirement of two physical registers or of
+introspection. A stream of reversals can test every pair while missing
+this difference. In particular, setting a coordinate to its existing value
+requires the process to leave the recommendation alone.
+
+The proof takes transition tables from `ChineseRoom.Models.wholeManProgram`
+and `rulebookProgram` (b8b02b40). The earlier example read only the first
+coordinate of the former. Here the comparison uses both and the single bit
+flips on **either** input. `CorrectionCriterion.characterization` (0590fe21)
+tests recovery of priority. The [earlier task](noncognitive-semantic-grounding.md)
+(870e9a57) asked which content a pair of success conditions can determine.
+The [routing test](supplied-inference-and-intellect.md) (5ac90bb6) used an
+override of a specified internal port. The new lower bound concerns
+every implementation with the given behaviour, even without internal access.
+
+### How much does that tell us about a source?
+
+For both tasks the recommended signal is ranked over its alternative by
+construction. Holding the code fixes which population each signal delivers.
+At fixed code a change of priority reverses both the additional comparison
+and the recommendation. Thus the formal `GoodGeneral` test passes in either
+task precisely when at least one candidate signal is absent as an input at
+some transcript. The candidate signals differ from the instructions. If both
+candidates are always presented, neither task passes. Whether the comparison
+is a value judgment and whether the profile belongs to the source as its
+own favouring are open. Reading a signal from a program does not supply
+either premise. What grounds objective goodness remains open.
+
+I would give successful assignments more weight than reversals as evidence
+that a respondent retains the distinction between an end and its means.
+Someone committed to the recipient's good has a reason to preserve the code
+while reconsidering the end and vice versa. A simple impersonal alternative
+stores the last assignment of each kind and issues the recommendation by
+comparing them. It handles even previously unseen strings in this alphabet.
+Both proposals need a link from circumstances to the relevant priority.
+An impersonal value law could take the two coordinates as arguments together
+and dispense with storage. The bound concerns successive updates without
+fresh access to the unchanged coordinate. It gives no argument that a
+timeless source must change state or have parts. Bare X1 still lacks the
+extra comparison.
+
+My provisional judgment remains parity on personal guidance. Neither test
+establishes that a source accepts instructions or can be probed this way.
+Even a successful assignment test would leave open whether the respondent
+grasps the consideration or receives the result of its assessment elsewhere.
+Evidence that the source itself assesses the recipient's situation would
+matter here. For instance, holding a supplied priority fixed while varying
+independently established suffering could test a mechanism restricted to
+that priority. In the [earlier guidance test](causal-perfection-transfer.md#counterfactual-guidance-and-self-application-against-imitability-exemplars-2026-11-27-provisional-2145)
+(1587c760) raising an initially outweighed reason alone can distinguish a
+profile blind to it. A mechanism that also assesses suffering would require a
+further criterion for the same bearer's apprehension. The existing individuation
+argument (1895c9f3) needs recognition of the contained item. Distinct states
+for settings establish neither containment of a candidate nor recognition.
+This comparison supplies no additional warrant for the step to intellect
+through 30c6f4c5 and fad1a1ac.

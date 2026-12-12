@@ -1,0 +1,29 @@
+{
+  "id": "f2d42b15-e126-40a5-a8d8-5197d37bd183",
+  "label": "Can a program track the changing priority without retaining it?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "b68179ff-7040-48d2-9137-60c487a62f78",
+    "51d4f95a-cb8f-4e15-9ea1-4339e61ec865",
+    "3b40009e-1c56-4cce-86ba-1980fd2cb9a7"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Compare independent revisions of the code and the preference for inclusion. Toggling either lets a single bit give the correct recommendation without retaining the preference. Assigning the new value of either requires any matching `Program` to distinguish all four pairs. Both pass the formal profile test in the cognition criterion if some candidate signal is absent as an input somewhere. A register suffices for assignments. See docs/notes/signal-reason.md.",
+  "evidence": [
+    "0a5ac515-4005-410a-9cb1-3921d788b95c",
+    "57691abb-7c53-4e77-ae34-08ed881cc94b",
+    "0590fe21-edb9-5915-9837-62560c8f40e2",
+    "b8b02b40-11d9-45e5-a533-e9b31d428dd5",
+    "1895c9f3-8099-4117-aa9e-c1c7fd4b7f87"
+  ],
+  "blocker": "Does evidence of suffering in the recipient change the recommendation even with the supplied preference held fixed? Sensitivity to that evidence would still leave open whether the source itself apprehends the suffering.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}
