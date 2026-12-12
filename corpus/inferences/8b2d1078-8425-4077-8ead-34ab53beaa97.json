@@ -8,7 +8,7 @@
   ],
   "output_statement_id": "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
   "rule": "Apply universal causation at esse to the token",
-  "meaning": "For esse retain the given edge. For any other actual respect choose its token. The universal cause gives the token esse. Apply the credit rule for that cause and bearer.",
+  "meaning": "For esse retain the given edge. For any other actual respect choose its token. The cause of the esse of all others gives the token esse. Apply the attribution rule for that cause and bearer.",
   "assumption_statement_ids": [],
   "discharged_statement_ids": []
 }

@@ -2,7 +2,7 @@
   "id": "09f329d5-2553-4e90-a64b-aacdc1af2b62",
   "label": "Distinct tokens cover the actual respects of others for each universal CAUSE_2 at esse",
   "term": "Coverage of actual respects by tokens",
-  "definition": "For each universal cause of esse and every other bearer, each actual respect other than esse has at least one such token for that cause and bearer. This includes standing determinations.",
+  "definition": "For each cause of the esse of all others and every other bearer, each actual respect other than esse has at least one such token for that cause and bearer. The condition also applies to powers.",
   "basis": "stipulative",
   "lean_declaration": "TruthCore.Causality.EpisodeGround.Covered",
   "definition_ids": [

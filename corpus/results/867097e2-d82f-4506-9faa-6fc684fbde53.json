@@ -1,6 +1,6 @@
 {
   "id": "867097e2-d82f-4506-9faa-6fc684fbde53",
-  "label": "GOD_4 exists from concrete population with some ground of each caused concretum",
+  "label": "GOD_4 exists from the populated roster and grounding of effects at esse",
   "argument_id": "b4b6c780-302d-42d6-8de4-31451e253e77",
   "challenge_module": "TruthCore.Results.Causality.EpisodeGround.Challenge",
   "solution_module": "TruthCore.Results.Causality.EpisodeGround.Solution",

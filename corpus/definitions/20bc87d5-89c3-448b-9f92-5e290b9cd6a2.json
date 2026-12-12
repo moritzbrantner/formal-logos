@@ -1,6 +1,6 @@
 {
   "id": "20bc87d5-89c3-448b-9f92-5e290b9cd6a2",
-  "label": "An actual concrete effect of a distinct CAUSE_2 at esse has some actual concrete ground",
+  "label": "An actual effect of a distinct CAUSE_2 at esse has some ground among actual individuals",
   "term": "Grounding of an actual effect at esse",
   "definition": "At w, if a distinct c causes the esse of an actual concretum x, some concrete y present at w grounds x there. The rule leaves the identity of y open.",
   "basis": "stipulative",
@@ -13,5 +13,8 @@
     "beb654a7-e204-5f4c-a7b4-45e886ba7109",
     "f1457903-8e70-48ec-8263-c5d36a0e740d"
   ],
-  "note": "Analyst formulation. See docs/notes/direct-root-supply.md for the open application and limits."
+  "note": "Analyst formulation. See docs/notes/direct-root-supply.md for the open application and limits.",
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
 }

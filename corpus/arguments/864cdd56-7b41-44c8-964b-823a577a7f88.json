@@ -6,7 +6,7 @@
   "inference_ids": [
     "174f89f2-fc70-48ad-969d-a0ad612ceb14"
   ],
-  "meaning": "Only the subject grounds the episode. In the fuller order the source grounds each participant. In the sparse order the participants have no ground. The two credit switches control attribution to the source and stimulus.",
+  "meaning": "Only the subject grounds the episode. The source either grounds the subject and the other cause or neither has a ground. Vary attribution of the exercise to each of the two causes distinct from the subject.",
   "definition_ids": [
     "2088950f-802c-4961-8891-969ad60855bf",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",

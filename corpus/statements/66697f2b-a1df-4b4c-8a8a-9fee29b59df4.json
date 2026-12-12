@@ -1,6 +1,6 @@
 {
   "id": "66697f2b-a1df-4b4c-8a8a-9fee29b59df4",
-  "label": "An actual concrete effect of a distinct CAUSE_2 at esse has some actual concrete ground",
+  "label": "An actual effect of a distinct CAUSE_2 at esse has some ground among actual individuals",
   "paraphrase": "Open analyst premise. At w, if a distinct c causes the esse of an actual concretum x, some concrete y present at w grounds x there. The rule leaves the identity of y open.",
   "lean_declaration": "TruthCore.Causality.EpisodeGround.EffectGrounded",
   "definition_ids": [
