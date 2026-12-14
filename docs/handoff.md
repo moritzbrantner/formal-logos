@@ -59,9 +59,12 @@ Next, in order:
    every error in one run; a record names the spec that generates it;
    page-only changes skip the long verification.
 
-Owed from #2465: the thin sense of epistemic reason is not the sense
-the question about normative reasons asks about (finding 5); the bridge
-entries cite no derivation for the weaker form (finding 6);
+Owed from #2465 ([review and re-check](reviews/pr-2465.md)): the
+queued question on irreducibly normative reasons; "by tag" restricted
+to a tag on the statement's own declaration; registration and reuse
+notes for the test theorems; the check that reopened `variation`
+applied to `something-occurs` and `evidential-support`; a derivation
+cited for the weaker form of the bridge entries;
 `notes/edition-1-floor.md` is stale on McTaggart.
 
 ### Paused at the owner's request after #2461
