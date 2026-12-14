@@ -1,19 +1,19 @@
 # Roadmap
 
-Draft for owner review, 2026-12-13. It follows the [draft method](method.md). Phases are ordered by dependency, not by date; no durations are estimated. Each phase ends with an edition, and a phase is finished when its exit condition holds.
+Adopted with the [method](method.md) on 2026-12-14. Phases are ordered by dependency, not by date; no durations are estimated. Each phase ends with an edition, and a phase is finished when its exit condition holds.
 
 ## Where we are
 
-- The method is drafted and has been tried twice: on a [floor](notes/pilot-floor.md) and on the [first crux](notes/pilot-crux-1.md).
+- The method is binding. It was tried on a [floor](notes/pilot-floor.md), which became [edition 1](notes/edition-1-floor.md), and on the [first](notes/pilot-crux-1.md) and [second](notes/crux-2-first-pass.md) crux. Its verdict rules are checked in `TruthCore/Logic/MethodCoherence.lean`.
 - Four propositions are accepted at level 1. Four more are working assumptions.
 - The first crux is blocked at check 3, with five named tests.
-- Nothing is committed. The old method documents still govern.
+- Cruxes 1 and 2 are parked with conditional verdicts owed; work continues on other fronts.
 
 ## What to expect at the end
 
 A verified proof that God exists from a short list of premises, each with its verdict and level, and for each rival the checks it fails. Some premises will be accepted, some assumed, and some may stay tied. A refutation of every rival is not promised.
 
-## Phase 0: adopt the method
+## Phase 0: adopt the method (done, 2026-12-14)
 
 - The owner approves the method, or changes it.
 - The method replaces the systematic corpus loop, the configuration elimination loop and the research sections of `AGENTS.md`. Proof, binding and source rules stay.

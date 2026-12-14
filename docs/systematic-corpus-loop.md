@@ -1,5 +1,7 @@
 # Systematic corpus loop
 
+**Superseded in part (owner decision, 2026-12-14).** The [method of investigation](method.md) is now the research method. It governs how a question is selected, decided and reported. This document still binds for the procedures `AGENTS.md` cites from it: worker ownership, lanes, issues and PRs, the independent semantic challenge and committed reviews.
+
 This is the canonical research-loop policy. Investigate the owner-scoped question and its connection to the [root goal](https://github.com/moritzbrantner/truth-core/issues/143), without presuming a preferred answer. Build a graph of meaningful arguments, implications, incompatibilities and open dependencies, and issue reasoned **overall provisional judgments** as the evidence develops. `AGENTS.md` and [agent operations](agent-operations.md) govern repository operations, source fidelity and formal verification; the configuration and source workflows below are methods selected within this loop. A rule this document cites by link is governed by the linked text (#2335).
 
 ## Bounded investigations and integration

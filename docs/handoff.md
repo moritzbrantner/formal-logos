@@ -108,16 +108,16 @@ particular brute foundation study paused.
 The program and lane choices below remain in force.
 
 
-## New method (draft, 2026-12-13)
+## New method (binding since 2026-12-14)
 
-The owner asked for a short method that can reach verdicts, to replace the loop documents once adopted. Until the owner adopts it, the documents named in `AGENTS.md` still govern.
+The owner asked for a short method that can reach verdicts, to replace the loop documents once adopted. The owner made it binding on 2026-12-14 ([decision](decisions/2026-12-14-01-method-of-investigation-binding.md)).
 
-- [Method](method.md) and [roadmap](roadmap.md), both drafts.
+- [Method](method.md) and [roadmap](roadmap.md).
 - [Edition 1](notes/edition-1-floor.md): the floor of acceptance (four items) and the floor of meaning (13 terms, three sound). First attempt: [pilot](notes/pilot-floor.md).
 - [Crux 1 pilot](notes/pilot-crux-1.md): brute foundation against necessary foundation is blocked at check 3 after an independent challenge; five tests are named. [Crux 2 first pass](notes/crux-2-first-pass.md): tied or blocked on the same disagreement.
 - The method's rules about verdicts are checked in `TruthCore/Logic/MethodCoherence.lean`. Lean found two defects in the first draft, both repaired in the text: incomparable results at checks 5 and 6 allowed a cycle of preferences, and the rule on untested checks needed the proviso that the other answer passes the check.
 - Meaning repairs, batch 1: definitions for existence fact, explains and EXISTS_3, with links on ten statements. Not yet independently challenged: EXISTS_3 and the refreshed bundle-audit rows. Batch 2 and the owed lemmas are listed in edition 1.
-- Next: owner decision on adopting the method (roadmap phase 0); formalise the five check-3 tests; first passes on cruxes 3 and 4.
+- Next: write the conditional verdicts for cruxes 1 and 2 (one per result of each untested check); formalise the five check-3 tests; first passes on cruxes 3 and 4.
 
 ## Research programs
 
