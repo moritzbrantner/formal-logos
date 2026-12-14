@@ -17,8 +17,7 @@ The [method of investigation](method.md) is binding. Its pages are
 generated from [investigation.json](investigation.json).
 
 - [PR #2464](https://github.com/moritzbrantner/formal-logos/pull/2464)
-  (method, coherence proof, pages) has auto-merge enabled and waits for
-  the Comparator shards.
+  (method, coherence proof, pages) merged as `4c1c86f79`.
 - [PR #2465](https://github.com/moritzbrantner/formal-logos/pull/2465),
   stacked on it, repairs basic terms, computes each term's state from
   `corpus/sense-inclusions.json` and adds the five tests of whether a
@@ -26,14 +25,17 @@ generated from [investigation.json](investigation.json).
   (`TruthCore.Explanation.BruteFoundationTests`). Its
   [independent challenge](reviews/pr-2465.md) withdrew two repairs and
   one verdict; the corrections are not re-checked.
-- Branch `research/floor-vocabulary`, stacked on #2465:
+- [PR #2466](https://github.com/moritzbrantner/formal-logos/pull/2466),
+  stacked on #2465, [challenged and re-checked](reviews/pr-2466.md):
   `TruthCore/Floor/Vocabulary.lean` states each basic term as a field of
   one structure or a definition from its fields, with the floor's
   statements and their rivals. `Models.lean` shows that the floor's
   answers hold together and that each rival has a model. `Adapters.lean`
   proves the older statements, taken at a vocabulary, the same as the
-  new ones. The method now states the rule for rivals as translation
-  into the common vocabulary.
+  new ones. The rule from existence to truth is the premise
+  `ExistenceFactsTrue`, not a law. Epistemic reasons have three layers:
+  called a reason, favouring, irreducibly normative. The method now
+  states the rule for rivals as translation into the common vocabulary.
 
 The floor page counts a term as fixed only when the Lean type of each
 listed statement uses the sense's declaration. The open terms and their
@@ -45,7 +47,10 @@ Next, in order:
 1. Corpus records for the vocabulary: one definition and one sense per
    term, added beside the existing senses, and the floor statements
    restated with them. Older statements stay and are reached through the
-   adapters. No older record is relinked.
+   adapters. No older record is relinked. The record's meaning
+   sentence, examples and exclusions are then the content of the sense,
+   and each loss of a translation becomes a condition of the verdicts
+   that use it.
 2. Verdicts for the premises the five tests name, on the first and
    second target of the board.
 3. A fixed set of puzzles with known answers as a calibration of the
