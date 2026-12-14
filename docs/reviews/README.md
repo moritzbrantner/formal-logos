@@ -438,5 +438,5 @@ warrant: build on it or say why you depart from it.
 | 2460 | full | ACCEPT WITH QUALIFICATIONS (re-check) | When does excluding denial give reason to believe GOD_4 exists? (#143) |
 | 2461 | full | ACCEPT WITH QUALIFICATIONS (re-check), ACCEPT (final delta) | Does the source of a teacher's existence contribute to the pupil's skill? (#143) |
 | 2464 | summary | both pilots CORRECTED (challenge); meaning repairs and Lean module NOT CHALLENGED | Make the method of investigation binding, check it in Lean, and land the foundation-comparison branch |
-| 2465 | full | CORRECT BEFORE MERGE (challenge); the corrections in 873301dc5 are NOT RE-CHECKED | Repair the basic terms, compute their state from Lean, and write the five self-undermining tests |
+| 2465 | full | CORRECT BEFORE MERGE (challenge); CORRECT TWO WORDINGS BEFORE MERGE (re-check of 873301dc5); the wording corrections are NOT RE-CHECKED | Repair the basic terms, compute their state from Lean, and write the five self-undermining tests |
 <!-- END GENERATED -->

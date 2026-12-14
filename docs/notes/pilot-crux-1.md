@@ -121,7 +121,7 @@ What the evaluation got wrong:
 
 1. **It answered a weaker argument.** The published argument is mainly about knowledge and only partly about credence. Three parts were never evaluated:
    - *Applicability.* A restricted principle helps only if I can know, without relying on the evidence in question, that my present evidence falls under it. "Not a first event" is rejected on that ground. The repository already records this test and leaves it open ([contractive borrowed power](contractive-borrowed-power-1378.md), lines 606 to 619).
-   - *Likelihood.* A low prior for "this arose unexplained" does not bound its posterior, because the likelihood of the evidence given that hypothesis has no determinate value.
+   - *Likelihood.* A low prior for "this arose unexplained" bounds its posterior only as far as the evidence is probable under "explained": the posterior is at most δ/(δ+(1−δ)ε), and the likelihood of the evidence given "unexplained" has no determinate value (`TruthCore.Explanation.BruteFoundationTests.posterior_le_top`, `low_prior_gives_no_bound`).
    - *Brute totality.* If the foundation's existence and whole character are unexplained, a foundation that is orderly only so far is not excluded, so beliefs about the future are not safe.
 2. **"No independent reason is recorded" was true of the repository only.** The authors give three reasons for the step from no chance to no reasonable credence. None was evaluated.
 3. **The confining clause was never put through check 4.** "Whatever begins to exist depends on something" needs a stated reason why beginning is relevant to dependence. If "begins" covers a first state, the clause forces the foundation to be beginningless.

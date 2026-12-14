@@ -15,7 +15,7 @@
     {
       "id": "brute-foundation-undermines-itself",
       "question": "Does the brute-foundation answer undermine itself?",
-      "why": "Check 3 is untested on this answer, and both the first and the second target are blocked on it. The named tests are now Lean theorems. They do not decide the question; they reduce it to a short list of premises. Whether the theorems say what the tests ask has not had an independent challenge, and the verdicts for each premise are not yet recorded.",
+      "why": "Check 3 is untested on this answer, and both the first and the second target are blocked on it. The named tests are now Lean theorems. They do not decide the question; they name the premises it turns on. An independent reading of the theorems against the tests corrected the wording of four of them. The verdicts for each premise are not yet recorded.",
       "unblocks": [
         "explanation-or-brute",
         "necessary-or-contingent"
@@ -24,12 +24,12 @@
       "tests": [
         {
           "name": "Posterior bound",
-          "claim": "A low prior for \"unexplained\" does not bound its posterior when the likelihood under \"unexplained\" is unconstrained.",
+          "claim": "For a prior δ of \"unexplained\" and a likelihood ε of the evidence under \"explained\", the posterior of \"unexplained\" is at most δ/(δ+(1−δ)ε) whatever its own likelihood is. So a low prior does bound the posterior, unless the evidence is also improbable under \"explained\": for every δ there is an ε that puts the posterior above any target below 1. If the evidence is no more likely under \"unexplained\" than under \"explained\", the posterior does not exceed the prior.",
           "theorem": "TruthCore.Explanation.BruteFoundationTests.low_prior_gives_no_bound"
         },
         {
           "name": "Parity",
-          "claim": "The same holds for an explained hypothesis whose likelihood is unspecified, so the asymmetry is one premise: the explainer fixes a likelihood.",
+          "claim": "The formula is symmetric: the same holds for \"explained\" with the two hypotheses exchanged. That the asymmetry is the one premise that the explainer fixes a likelihood is a reading of this, not a Lean statement.",
           "theorem": "TruthCore.Explanation.BruteFoundationTests.explained_unspecified_no_bound"
         },
         {
@@ -39,12 +39,12 @@
         },
         {
           "name": "Safety",
-          "claim": "A brute foundation yields a nearby world that diverges in the future, and so does a necessary source with non-necessitated output, unless a premise about nearness is added.",
+          "claim": "That a divergent world is possible does not decide whether a belief about the future is safe; whether that world is near is a separate premise. The two kinds of foundation are not encoded: that each of them grants the divergent world is prose.",
           "theorem": "TruthCore.Explanation.BruteFoundationTests.possible_divergence_does_not_decide_safety"
         },
         {
           "name": "Defeat from symmetry",
-          "claim": "If my evidence is not provably outside the exempt feature, the dependence rule blocks the sceptical argument only with a premise about applicability.",
+          "claim": "Under the norm that a demand for reasons is applied uniformly, an exemption extends to any fact that agrees with the exempt one on the selecting feature. So a demand for the evidence needs the premise that the evidence differs on that feature, and that premise alone does not yield the demand.",
           "theorem": "TruthCore.Explanation.BruteFoundationTests.exemption_extends"
         }
       ]
@@ -87,6 +87,13 @@
         "necessary-or-contingent"
       ],
       "source": "docs/notes/crux-2-first-pass.md"
+    },
+    {
+      "id": "irreducibly-normative-reasons",
+      "question": "Is some epistemic reason irreducibly normative?",
+      "why": "The accepted verdict on epistemic reasons reaches the thin reading only: some agent has something called a reason. Whether anything counts in favour of a belief, and whether such favouring reduces to descriptive facts, has not been compared. The error theory denies the first; its denial is weaker than the one already rejected.",
+      "unblocks": [],
+      "source": "docs/reviews/pr-2465.md"
     },
     {
       "id": "non-contradiction",
@@ -214,12 +221,12 @@
     },
     {
       "id": "normative-reasons",
-      "group": "floor, stronger form",
-      "question": "Is some epistemic reason irreducibly normative?",
+      "group": "floor",
+      "question": "Does any agent have an epistemic reason, in the thin sense?",
       "status": "accepted",
       "answers": [
         {
-          "text": "Some epistemic reason is irreducibly normative.",
+          "text": "Some agent has some epistemic reason, in the thin sense: something that is called a reason to believe.",
           "records": [
             "f56b2ee7"
           ],
@@ -230,17 +237,17 @@
           "conditions": [
             "Nobody can believe p while believing there is no reason for p (disputed by Lillehammer and Möller)."
           ],
-          "note": "On a thin reading only. The records say that some agent has some reason, with nothing about normativity, so the verdict does not reach the irreducibly normative reading the question names."
+          "note": "The question was first worded as asking for an irreducibly normative reason. The records say only that some agent has some reason, so the question now asks what they say. The irreducibly normative reading is queued."
         },
         {
-          "text": "Streumer: there are no such reasons; the theory is true and cannot be believed.",
+          "text": "No agent has any epistemic reason in any sense.",
           "records": [
             "38f44eff"
           ],
           "verdict": "rejected",
           "decided": "check 2",
           "level": 2,
-          "note": "The answer cannot be held. That does not show it false. As recorded, the statement denies every relation called a reason, which is more than Streumer denies."
+          "note": "The answer cannot be held. That does not show it false. This is more than Streumer's error theory denies; his position belongs to the queued question."
         }
       ]
     },
@@ -761,7 +768,7 @@
       "used_by": "explanation-or-brute"
     },
     {
-      "text": "A demand for reasons that is applied uniformly excludes a brute contingent truth.",
+      "text": "If a stance requires a reason for some fact and applies its demand uniformly, it requires one for a brute contingent truth that shares the selecting feature with that fact.",
       "records": [
         "6e7f5afd",
         "8fba6dd2"
@@ -792,6 +799,7 @@
       "records": [],
       "theorems": [
         "TruthCore.Explanation.BruteFoundationTests.low_prior_gives_no_bound",
+        "TruthCore.Explanation.BruteFoundationTests.posterior_le_top",
         "TruthCore.Explanation.BruteFoundationTests.posterior_le_prior_of_likelihood_le",
         "TruthCore.Explanation.BruteFoundationTests.explained_unspecified_no_bound",
         "TruthCore.Explanation.BruteFoundationTests.clauses_exclude_first_foundation",
