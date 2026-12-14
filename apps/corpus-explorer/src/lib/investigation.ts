@@ -37,8 +37,11 @@ export type MeaningUse = { sense: string; statements: string[] };
  * `caveats` are judged reasons, from a review, why the term is not fixed even
  * where the records agree: what is written by hand can lower a state and never
  * raise it. `challenged` records an independent review of the row.
+ * `vocabulary` names the term's declarations in the floor vocabulary
+ * (`TruthCore.Floor`); it does not enter the state, which is about the recorded
+ * statements.
  */
-export type MeaningRow = { term: string; uses: MeaningUse[]; caveats?: string[]; challenged: boolean; note: string };
+export type MeaningRow = { term: string; uses: MeaningUse[]; vocabulary?: string[]; caveats?: string[]; challenged: boolean; note: string };
 /** A proof a verdict relies on: verified results by record, or Lean theorems by qualified name. */
 export type Proved = { text: string; records: string[]; theorems?: string[]; used_by: string };
 export type LandscapeEntry = { date: string; title: string; change: string; source: string };
@@ -173,6 +176,9 @@ export function problems(data: Investigation, index: RecordIndex, facts: Facts):
       if (typeof resolved !== "string" && resolved.kind !== "results") found.push(`${prefix} is cited as a proof and is not a result`);
     }
     for (const theorem of row.theorems ?? []) if (!facts.hasLean(theorem)) found.push(`Lean has no theorem ${theorem}`);
+  }
+  for (const row of data.meaning) {
+    for (const name of row.vocabulary ?? []) if (!facts.hasLean(name)) found.push(`${row.term}: Lean has no declaration ${name}`);
   }
   for (const question of data.questions) {
     const accepted = question.answers.filter((answer) => answer.verdict === "accepted");

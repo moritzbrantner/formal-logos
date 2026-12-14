@@ -439,4 +439,5 @@ warrant: build on it or say why you depart from it.
 | 2461 | full | ACCEPT WITH QUALIFICATIONS (re-check), ACCEPT (final delta) | Does the source of a teacher's existence contribute to the pupil's skill? (#143) |
 | 2464 | summary | both pilots CORRECTED (challenge); meaning repairs and Lean module NOT CHALLENGED | Make the method of investigation binding, check it in Lean, and land the foundation-comparison branch |
 | 2465 | full | CORRECT BEFORE MERGE (challenge); CORRECT TWO WORDINGS BEFORE MERGE (re-check of 873301dc5); the wording corrections are NOT RE-CHECKED | Repair the basic terms, compute their state from Lean, and write the five self-undermining tests |
+| 2466 | full | CORRECT BEFORE MERGE (challenge of the first draft); ACCEPT WITH P2 CORRECTIONS (re-check of f4c268cac); the corrections in f45a6a7bd are NOT RE-CHECKED | Add the floor vocabulary in Lean and the rule for translating rivals |
 <!-- END GENERATED -->

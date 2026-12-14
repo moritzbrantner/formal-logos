@@ -10,6 +10,63 @@ If the date above is more than a few days behind `git log`, treat every item as 
 
 The existence of God and the explicit bridges to divine attributes ([AGENTS.md, Current research focus](../AGENTS.md#current-research-focus)). Lane B (history, New Testament) is paused.
 
+### The floor of meaning and the floor vocabulary
+
+The [method of investigation](method.md) is binding. Its pages are
+`/investigation`, `/investigation/floor` and `/investigation/board`,
+generated from [investigation.json](investigation.json).
+
+- [PR #2464](https://github.com/moritzbrantner/formal-logos/pull/2464)
+  (method, coherence proof, pages) merged as `4c1c86f79`.
+- [PR #2465](https://github.com/moritzbrantner/formal-logos/pull/2465),
+  stacked on it, repairs basic terms, computes each term's state from
+  `corpus/sense-inclusions.json` and adds the five tests of whether a
+  brute foundation undermines itself
+  (`TruthCore.Explanation.BruteFoundationTests`). Its
+  [independent challenge](reviews/pr-2465.md) withdrew two repairs and
+  one verdict; the corrections are not re-checked.
+- [PR #2466](https://github.com/moritzbrantner/formal-logos/pull/2466),
+  stacked on #2465, [challenged and re-checked](reviews/pr-2466.md):
+  `TruthCore/Floor/Vocabulary.lean` states each basic term as a field of
+  one structure or a definition from its fields, with the floor's
+  statements and their rivals. `Models.lean` shows that the floor's
+  answers hold together and that each rival has a model. `Adapters.lean`
+  proves the older statements, taken at a vocabulary, the same as the
+  new ones. The rule from existence to truth is the premise
+  `ExistenceFactsTrue`, not a law. Epistemic reasons have three layers:
+  called a reason, favouring, irreducibly normative. The method now
+  states the rule for rivals as translation into the common vocabulary.
+
+The floor page counts a term as fixed only when the Lean type of each
+listed statement uses the sense's declaration. The open terms and their
+reasons are listed there. The vocabulary does not change those states:
+the recorded statements still take free predicates.
+
+Next, in order:
+
+1. Corpus records for the vocabulary: one definition and one sense per
+   term, added beside the existing senses, and the floor statements
+   restated with them. Older statements stay and are reached through the
+   adapters. No older record is relinked. The record's meaning
+   sentence, examples and exclusions are then the content of the sense,
+   and each loss of a translation becomes a condition of the verdicts
+   that use it.
+2. Verdicts for the premises the five tests name, on the first and
+   second target of the board.
+3. A fixed set of puzzles with known answers as a calibration of the
+   method, then wider floor work.
+4. Three small repairs to the tooling, in one PR: `truth check` reports
+   every error in one run; a record names the spec that generates it;
+   page-only changes skip the long verification.
+
+Owed from #2465 ([review and re-check](reviews/pr-2465.md)): the
+queued question on irreducibly normative reasons; "by tag" restricted
+to a tag on the statement's own declaration; registration and reuse
+notes for the test theorems; the check that reopened `variation`
+applied to `something-occurs` and `evidential-support`; a derivation
+cited for the weaker form of the bridge entries;
+`notes/edition-1-floor.md` is stale on McTaggart.
+
 ### Paused at the owner's request after #2461
 
 [PR #2461](https://github.com/moritzbrantner/formal-logos/pull/2461)

@@ -55,6 +55,7 @@ export default function FloorPage() {
           </td>
           <td className="border-b border-[var(--line)] py-2 pr-4 align-top">
             {row.note}
+            {row.vocabulary?.length ? <span className="mt-1 block text-xs text-[var(--muted)]">in the floor vocabulary: <span className="font-mono">{row.vocabulary.map((name) => name.replace("TruthCore.Floor.", "")).join(", ")}</span></span> : null}
             {missing.length ? <ul className="mt-1 list-disc pl-5">{missing.map((item) => <li key={item}>{item}</li>)}</ul> : null}
           </td>
           <td className="border-b border-[var(--line)] py-2 align-top">
