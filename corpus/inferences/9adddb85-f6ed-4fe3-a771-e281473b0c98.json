@@ -1,0 +1,10 @@
+{
+  "id": "9adddb85-f6ed-4fe3-a771-e281473b0c98",
+  "label": "Keep the actual ground and occupant fixed and vary who exists elsewhere (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "39d82128-3eeb-439c-80f1-60ae9803c7f3",
+  "rule": "Evaluate the restriction and root condition in both cases",
+  "meaning": "The sole occupant has a ground and the other individual has none. If the root is absent elsewhere it is contingent and fails the location requirement. If it remains, only the occupant is contingent.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

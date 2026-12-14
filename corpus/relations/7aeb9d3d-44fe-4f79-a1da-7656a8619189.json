@@ -1,0 +1,12 @@
+{
+  "id": "7aeb9d3d-44fe-4f79-a1da-7656a8619189",
+  "label": "Necessity of every actual supplier implies necessity of some supplier when supplied",
+  "subject_kind": "statement",
+  "subject_id": "84751fc2-0179-49ce-b96a-04d95781d8bc",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "fd70e443-69e0-4ee5-aa12-79c255ec2c23",
+  "verification_result_id": "f9285315-a1f5-46ee-ba84-0e6b27bda839",
+  "strictness_result_id": "4f082617-1a0c-459c-b114-3a61ec7bbf30",
+  "note": "The weaker version considers necessary recipients present here and asks for some necessary supplier if they have any actual concrete supplier. With index zero as recipient the extra point persists and index one does not."
+}

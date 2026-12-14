@@ -1,0 +1,11 @@
+{
+  "id": "1d4a98cf-c163-41e3-8a9d-ca6b41229636",
+  "label": "Exclude independent stand-ins from underived existence with transfer of reasons",
+  "argument_id": "62664997-aa67-4d0b-98b1-c34b57a7cd3c",
+  "challenge_module": "TruthCore.Results.Explanation.ValueIndependence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueIndependence.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueIndependence.noIndependentStandInOfUnderived",
+  "comparator_config": "results/1d4a98cf-c163-41e3-8a9d-ca6b41229636/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional exclusion of independent stand-ins for every bearer with a favouring, every scenario and every candidate that is no present input there. The premise restricting all such bearers to a remains open alongside underivedness and both bridges about reasons."
+}

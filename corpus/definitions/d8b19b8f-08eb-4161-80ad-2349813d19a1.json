@@ -1,0 +1,16 @@
+{
+  "id": "d8b19b8f-08eb-4161-80ad-2349813d19a1",
+  "label": "Exercise rows for one recipient at esse",
+  "term": "exercise rows for one recipient at esse",
+  "definition": "Fix a bearer x actual at esse. One record lists the exercises of all its distinct actual causes at esse as contributors, with no enablers listed. The record is admitted and exercised exactly when this list is nonempty. The event some y means that y is active in this test. The event none is delivery of x's esse. Each row s consists of its active members. A x s says the row is allowed and D x s records delivery in that row. Both assignments are primitive. Everyone is active in the designated row. Its admissibility and delivery require separate checks.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.JointSuppliers.trial",
+  "note": "Analyst interpretation, attribution deferred. A row varies exercise under a fixed background. It leaves open the causal law for producing the recipient. The assignments need justification for each application, including the identity of the target and the completeness of the contributor list. See docs/notes/joint-suppliers.md.",
+  "definition_ids": [
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"
+  ]
+}

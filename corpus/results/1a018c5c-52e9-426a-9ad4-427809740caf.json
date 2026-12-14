@@ -1,0 +1,11 @@
+{
+  "id": "1a018c5c-52e9-426a-9ad4-427809740caf",
+  "label": "Transfer from causal credit for distinct tokens of actual respects",
+  "argument_id": "d01c3c05-2a8f-43b2-adb8-7671d20063c4",
+  "challenge_module": "TruthCore.Results.Causality.EpisodeGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.EpisodeGround.Solution",
+  "theorem": "TruthCore.Results.Causality.EpisodeGround.transfer",
+  "comparator_config": "results/1a018c5c-52e9-426a-9ad4-427809740caf/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+}

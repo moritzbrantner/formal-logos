@@ -1,0 +1,11 @@
+{
+  "id": "b6870c22-a5a4-4332-9984-af11e3210db7",
+  "label": "Joint control for reasons, a necessary actual root and transfer of perfections",
+  "argument_id": "3175448a-2170-4178-bbe9-aff8b01ef45c",
+  "challenge_module": "TruthCore.Results.Explanation.ProducerTransfer.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ProducerTransfer.Solution",
+  "theorem": "TruthCore.Results.Explanation.ProducerTransfer.jointTest",
+  "comparator_config": "results/b6870c22-a5a4-4332-9984-af11e3210db7/comparator.json",
+  "status": "solution-present",
+  "description": "A test of the passage from reasons for existence to GOD_4. The concurrent table uses an assigned signature. The other table keeps the actual root but defeats the transfer of perfections and hence one condition of the full description. Its skill order and causes of skill differ. See docs/notes/producer-transfer.md."
+}

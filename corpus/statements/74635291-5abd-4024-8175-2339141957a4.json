@@ -1,0 +1,25 @@
+{
+  "id": "74635291-5abd-4024-8175-2339141957a4",
+  "label": "The same matches leave both tables or just the standing table according to the filter",
+  "paraphrase": "For the report consisting of the two equal Boolean pairs, both tables can fit if the filter keeps only equal pairs. Only the standing table can fit if the filter keeps every pair.",
+  "lean_declaration": "TruthCore.Causality.SupplierEvidence.Control.Shift",
+  "definition_ids": [
+    "6067f961-a2ad-4918-8ffa-feaddb829447",
+    "bf049b7c-fbc6-402a-9c97-26020282dea1",
+    "c90b1f43-e561-4ee7-9ae6-392bde9a162f",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "f64856c0-6d2c-5c5d-97ef-9895039d8c27",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "822c9912-2313-584b-b2b7-77031da20107",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"
+  ],
+  "disambiguation_ids": [
+    "1aef8986-ed29-564f-9803-d812d2ff63e1",
+    "54f33165-05df-5205-807a-04154b5fd6ad",
+    "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
+    "4b02d34a-9226-5009-9ac2-3b52f4222b21",
+    "a375e21b-420a-5ee5-9e64-c816eacd74d4"
+  ]
+}

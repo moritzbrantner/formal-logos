@@ -1,0 +1,12 @@
+{
+  "id": "c4380dde-6d12-4c24-8e17-2fcdfc577438",
+  "label": "Subtraction here gives finite avoidance",
+  "subject_kind": "statement",
+  "subject_id": "022a9a8e-8ff9-49c1-9002-0b3f742dc31d",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "c456e691-22ba-47ef-ab41-d4b70eebe761",
+  "verification_result_id": "ff98100c-17ff-487d-95ba-a86af6a5fda1",
+  "strictness_result_id": "a2d34789-3209-43f7-b08e-b7e5ac5f554c",
+  "note": "The stronger condition requires one absence without any outsider instead of one absence for each finite set."
+}

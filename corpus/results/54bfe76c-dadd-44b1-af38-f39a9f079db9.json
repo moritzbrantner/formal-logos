@@ -1,0 +1,11 @@
+{
+  "id": "54bfe76c-dadd-44b1-af38-f39a9f079db9",
+  "label": "A necessary concretum from coverage and shared presence at one signal",
+  "argument_id": "e1d93995-26e1-4c8a-a686-633b58949422",
+  "challenge_module": "TruthCore.Results.Explanation.ValueSelection.Signal.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueSelection.Signal.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueSelection.Signal.necessaryConcreteOfSignal",
+  "comparator_config": "results/54bfe76c-dadd-44b1-af38-f39a9f079db9/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional on coverage, `SharedPresenceAt` and existence through realization. The same concrete individual exists at w and at every accessible world. Its role in selection remains open."
+}

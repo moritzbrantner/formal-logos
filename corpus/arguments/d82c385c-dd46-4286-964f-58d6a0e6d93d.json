@@ -1,0 +1,14 @@
+{
+  "id": "d82c385c-dd46-4286-964f-58d6a0e6d93d",
+  "label": "Compare preference and judgment at fixed possession",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "79f4b1a8-d475-4f57-bacc-47140c9e77a8",
+  "inference_ids": [
+    "6d118e67-5d85-41bf-8d05-ab4ec555a4dc"
+  ],
+  "meaning": "The neutral attitude is below every attitude and the full response above every attitude in the weak order. A strict difference between any two puts the ends in strict order. Both leave possession unchanged. Giving all attitudes zero preserves the judgments.",
+  "definition_ids": [
+    "6d10034e-73d2-44b8-85d9-d5f17cf0e5e8",
+    "99f1191f-fd40-4db2-98a5-b8b976dd2015"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "087f5439-f0ab-466e-8511-4178dff3663b",
+  "label": "Closure of populations under definite Horn clauses",
+  "term": "Closure of populations under definite Horn clauses",
+  "definition": "Each stipulated clause has a set of roster members as its body and one member as its head. A population is closed under the clauses if it includes the head whenever it contains the whole body. The body can be empty and need not be finite.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Modal.PopulationRequirements.HornClosed",
+  "definition_ids": [
+    "e1ff44df-ed97-5990-8424-1abd720f23ea"
+  ],
+  "note": "Analyst formulation. See docs/notes/population-requirements.md."
+}

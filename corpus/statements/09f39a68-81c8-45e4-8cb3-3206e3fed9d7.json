@@ -1,0 +1,26 @@
+{
+  "id": "09f39a68-81c8-45e4-8cb3-3206e3fed9d7",
+  "label": "Paths with a shared concrete ground at each shared dependent",
+  "paraphrase": "Analyst formulation. Any two worlds accessible from the base can be joined by a finite sequence of accessible worlds. A step satisfies `Start` and `Keep` for the specified test in one direction. Steps can be traversed either way and the empty path is allowed. Some concrete individual at both worlds has a direct concrete ground in each and admits descent at the first. Descent means Lean `Acc` for existential grounding restricted to concrete individuals present there. Its two direct grounds may differ. For each concrete individual present at both worlds and grounded by a concrete individual at either, some direct concrete ground at the first passes the given test at the second for this recipient. The test in `Paths` is that the selected ground directly grounds the same recipient at the second world as well.",
+  "lean_declaration": "TruthCore.Causality.SharedOrigins.Active",
+  "definition_ids": [
+    "3fd8bc9e-cece-45f4-a2b6-9be1162de1ef",
+    "fb55099f-47dd-4d72-8925-698b38e41025",
+    "21a1d3bb-4802-45ec-a61f-ce6b67c27ee5",
+    "e4fb4838-c864-4a6a-8109-b6ac9a0602aa",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "58fee8ed-9b44-5399-95c8-5d239bea898d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e"
+  ]
+}

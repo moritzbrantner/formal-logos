@@ -1,0 +1,21 @@
+{
+  "id": "6e2fea27-2201-4601-8fa0-e279f9279414",
+  "label": "Formal instances of intellectual and volitional capacities",
+  "term": "Formal instances of intellectual and volitional capacities",
+  "definition": "Each of two selected respects is formally present in some actual individual satisfying the selected domain restriction. Formal possession of the first suffices for HAS_INTELLECT_1 and formal possession of the second for HAS_WILL_1. The individuals need not coincide.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.CapacityModes.Examples",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "88bc0655-9dd0-5879-ba1b-3fca9f86c1f4",
+    "7c64b499-6dba-5e03-bdf3-5acea95d8836",
+    "a5bda545-3e76-5240-808d-25f897a07be5"
+  ],
+  "note": "Analyst formulation. See docs/notes/capacity-modes.md."
+}

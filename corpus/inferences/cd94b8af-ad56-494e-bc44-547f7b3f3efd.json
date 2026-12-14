@@ -1,0 +1,15 @@
+{
+  "id": "cd94b8af-ad56-494e-bc44-547f7b3f3efd",
+  "label": "Attribution to the CAUSE_2 of a token through loss of the response (inference)",
+  "input_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "ae220eb1-b3f4-40ca-ad8b-39323c379784",
+    "c4daa577-bf11-4ff9-8347-3308f33803b7",
+    "93971abf-ab83-495d-b29f-606f2992b59e"
+  ],
+  "output_statement_id": "879803d9-3f9b-4c14-a76c-2c3c82823a52",
+  "rule": "Use dependence on the inputs of the causes",
+  "meaning": "Removal of this one input removes the token and thus the response. The input must belong to a cause of the response.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

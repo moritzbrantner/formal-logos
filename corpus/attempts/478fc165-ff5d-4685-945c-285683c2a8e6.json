@@ -1,0 +1,30 @@
+{
+  "id": "478fc165-ff5d-4685-945c-285683c2a8e6",
+  "label": "Can roots of different worlds exist together?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "26d6b671-9886-4dd8-8de2-8b88c0531828",
+    "3325b2bb-5021-4bb1-8a8e-2bfb2acb75a3",
+    "78da0e12-97ab-4965-b0e7-21a777fd2719",
+    "8eb9ca32-fccd-49fd-973c-73f8ccd00eb6",
+    "f829bfda-9f0e-4663-9d93-8a74cd8453a3"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "A root at each accessible world, unique there, must be the same as the actual root given possible joint existence and stability of root status. The omission search gave rejected terms. Checked direct models of replacement, loss of root status, several roots, an empty world and a chain of grounds. See docs/notes/root-coexistence.md.",
+  "evidence": [
+    "2841d32b-cd57-4692-b58f-523c9e62afb6",
+    "5106ed8f-f4f9-4d17-be39-666335028420",
+    "9cef874e-9536-499c-bf12-d4632be623e9"
+  ],
+  "blocker": "Two copies of any population with a unique root can preserve local uniqueness and stability without joint existence. An independent reason for the last condition remains open.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

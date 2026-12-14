@@ -1,0 +1,74 @@
+[batch]
+vocab = "TruthCore.Causality.SustainedAttention"
+results = "TruthCore.Results.Causality.SustainedAttention"
+
+[[statement]]
+id = "For each GOD_4 preference and other reasons fit the exercise at the selected form"
+lean = "ResponseFits"
+definitions = ["DEF-GOD-OF-CLASSICAL-THEISM", "1500b939-272a-4c1b-9a6c-8ced4a1bc925", "99f1191f-fd40-4db2-98a5-b8b976dd2015"]
+paraphrase = "Open analyst premise. For each GOD_4 at `primary g`, the operation performed fits the standard given by the bearer's preference for the attitude expressed. The test allows other criteria under some admitted assessment."
+
+[[statement]]
+id = "Each GOD_4 incurs a loss on other reasons at the selected form"
+lean = "OtherLoss"
+definitions = ["DEF-GOD-OF-CLASSICAL-THEISM", "0ad280b1-1a7e-4ad8-b3f2-ecbc06785ecb"]
+paraphrase = "Open analyst premise. For each GOD_4 at `primary g`, under each admitted assessment some available operation preserves the outcome while improving on the operation performed on at least one other criterion and losing on none."
+
+[[statement]]
+id = "When indifference fits an intellectual exercise"
+lean = "Limits"
+definitions = ["1500b939-272a-4c1b-9a6c-8ced4a1bc925", "0ad280b1-1a7e-4ad8-b3f2-ecbc06785ecb", "99f1191f-fd40-4db2-98a5-b8b976dd2015", "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f"]
+paraphrase = "Given availability of the operation performed, equal preference at zero fits exactly when `Loss` fails. Any standard fixed by outcome also excludes `Loss` if it fits. `Loss` fails when some assessment is admitted and only the operation performed is available at its outcome. One available alternative at that outcome with `StrictlyDominates` on the other criteria under every admitted assessment suffices for `Loss`."
+
+[[statement]]
+id = "Preference and direct appraisal as standards for the same exercise"
+lean = "Example.Tests"
+definitions = ["1500b939-272a-4c1b-9a6c-8ced4a1bc925", "0ad280b1-1a7e-4ad8-b3f2-ecbc06785ecb", "99f1191f-fd40-4db2-98a5-b8b976dd2015", "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f", "6d10034e-73d2-44b8-85d9-d5f17cf0e5e8"]
+paraphrase = "Both assignments match the comparison and respect inclusion. In the example, `Loss` holds without one alternative that works under both assessments. Preference in the first assignment fits. The assignment with zero preference lacks rest and its preference fails to fit. Its appraisal fits directly and varies at a fixed outcome. With only the operation performed available, its preference fits."
+
+[[argument]]
+id = "A loss on other reasons reveals a preference under the fit premise"
+theorem = "preference"
+premises = ["For each GOD_4 preference and other reasons fit the exercise at the selected form", "Each GOD_4 incurs a loss on other reasons at the selected form"]
+conclusion = "b4351980-4d62-4fdb-bbc0-3f22a65049c2"
+rule = "Apply the loss premise at the assessment witnessing fit"
+meaning = "The alternative improves on the other criteria. If its attitude were at least as preferred, the alternative would also improve on the pair, against fit. Thus the bearer prefers the attitude expressed in the operation performed."
+description = "Analyst derivation. See docs/notes/sustained-attention.md."
+
+[[argument]]
+id = "Test which standards can fit under a loss on other reasons"
+theorem = "limits"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+premises = []
+conclusion = "When indifference fits an intellectual exercise"
+rule = "Hold the standard fixed across exercises with equal outcome"
+meaning = "A strict gain on the other criteria then improves the pair. If `Loss` fails, some admitted assessment has no such gain, so a constant standard fits when the operation performed is available."
+description = "Analyst test. See docs/notes/sustained-attention.md."
+
+[[argument]]
+id = "Test direct appraisal and indifference with changing alternatives"
+theorem = "tests"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+premises = []
+conclusion = "Preference and direct appraisal as standards for the same exercise"
+rule = "Compare the two standards on the same exercises and assessments"
+meaning = "The alternatives improve on different assessments. Both lose a respect met by the response given. That respect can enter the comparison directly or through preference. Restricting availability removes both alternatives."
+description = "Analyst test. See docs/notes/sustained-attention.md."
+
+[[relation]]
+id = "Test the preference premise by fixing the outcome"
+subject_kind = "result"
+subject_id = "Test which standards can fit under a loss on other reasons"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b4351980-4d62-4fdb-bbc0-3f22a65049c2"
+note = "When does the exercise exclude indifference?"
+
+[[relation]]
+id = "Test whether the appraisal itself can fit when preference fails"
+subject_kind = "result"
+subject_id = "Test direct appraisal and indifference with changing alternatives"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b4351980-4d62-4fdb-bbc0-3f22a65049c2"
+note = "Does the evidence for a strict preference also admit a direct response to the standard?"

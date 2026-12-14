@@ -1,0 +1,33 @@
+{
+  "id": "248c4233-f694-41a1-97a5-f1dd4d3b7c72",
+  "label": "Can the value of populations force a common member without settling a tie?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "8828e960-a161-497d-b5ae-3e6d8608687e",
+    "72b709be-c320-4a86-8279-78b4b2235890",
+    "b29544e1-1e73-4830-990c-ff9c0b2a9145",
+    "f517b1b4-b385-45c7-a097-2a8675387d05",
+    "634a578f-e804-4cba-b3b4-0355f1cb2ac0",
+    "5669c89a-bd97-4d65-8ed5-d6831d7baab4",
+    "a8872155-3c1a-4713-800b-90d7834feedd",
+    "33995fe6-ad6e-4847-8748-c392c6f73303",
+    "c70fe867-a942-4492-9435-9bf8b2597c17"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "Analyst comparison for #2145 X1. With maximal candidates ranked above every candidate with a higher alternative, available intersections and `Gains`, intersections of maximal populations are maximal. If each has a concrete member and one has finitely many concrete members then they have a common concrete member. REALIZATION_LAW_2 and existence through realization give a necessary actual concrete individual. This admits a contingent companion. See docs/notes/value-overlap.md.",
+  "blocker": "On all subsets, suppose success is preserved by adding members, some finite set succeeds and the empty set fails. Then `Gains` already requires success to consist in including a fixed nonempty finite set. A rule rewarding any nonempty population allows complete substitution. Test why the second contribution should retain value when the first already supplies the good, and whether both populations can be combined.",
+  "evidence": [
+    "c6e6b789-ca22-49c9-b729-6c658f778992",
+    "08a7f9d8-2b58-498a-8925-6648eeedb4fb"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

@@ -437,4 +437,5 @@ warrant: build on it or say why you depart from it.
 | 2458 | full | ACCEPT WITH QUALIFICATIONS (re-check) | Test whether a gapless whole can include the first source (#143) |
 | 2460 | full | ACCEPT WITH QUALIFICATIONS (re-check) | When does excluding denial give reason to believe GOD_4 exists? (#143) |
 | 2461 | full | ACCEPT WITH QUALIFICATIONS (re-check), ACCEPT (final delta) | Does the source of a teacher's existence contribute to the pupil's skill? (#143) |
+| 2464 | summary | both pilots CORRECTED (challenge); meaning repairs and Lean module NOT CHALLENGED | Make the method of investigation binding, check it in Lean, and land the foundation-comparison branch |
 <!-- END GENERATED -->

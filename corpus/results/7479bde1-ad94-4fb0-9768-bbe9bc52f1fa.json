@@ -1,0 +1,11 @@
+{
+  "id": "7479bde1-ad94-4fb0-9768-bbe9bc52f1fa",
+  "label": "Test the path argument with two alternative intermediaries",
+  "argument_id": "0c644eee-64b3-45c7-bab0-65462da20a89",
+  "challenge_module": "TruthCore.Results.Causality.DirectRootSupply.Challenge",
+  "solution_module": "TruthCore.Results.Causality.DirectRootSupply.Solution",
+  "theorem": "TruthCore.Results.Causality.DirectRootSupply.tests",
+  "comparator_config": "results/7479bde1-ad94-4fb0-9768-bbe9bc52f1fa/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+}

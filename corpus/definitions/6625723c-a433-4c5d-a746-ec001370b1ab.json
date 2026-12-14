@@ -1,0 +1,12 @@
+{
+  "id": "6625723c-a433-4c5d-a746-ec001370b1ab",
+  "label": "A strict improvement over the intersection can be made over the other population",
+  "term": "a strict improvement over the intersection can be made over the other population (Gains)",
+  "basis": "stipulative",
+  "definition": "Take any candidates x and y and any candidate i whose members are exactly those common to x and y. If x ranks above i then some candidate with exactly the members of x or y or both ranks above y. This can fail if the combined population is unavailable or if one member is as good as both together.",
+  "note": "Analyst formulation for #2145. Application to the ranking of populations remains open. See docs/notes/value-overlap.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueOverlap.Gains",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

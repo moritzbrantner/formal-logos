@@ -1,0 +1,10 @@
+{
+  "id": "7a7b42ac-2a4e-455f-8e4e-ec38d4a9a8a4",
+  "label": "Test whether the favorable consideration alone settles belief in persistence",
+  "subject_kind": "argument",
+  "subject_id": "930db51a-a833-45d7-b7e4-9d4fcae65942",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "39a625e4-7838-485f-880d-1d7b4e93443f",
+  "note": "Test whether the favorable consideration alone settles belief in persistence."
+}

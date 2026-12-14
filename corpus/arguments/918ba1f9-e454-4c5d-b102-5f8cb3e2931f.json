@@ -1,0 +1,20 @@
+{
+  "id": "918ba1f9-e454-4c5d-b102-5f8cb3e2931f",
+  "label": "Compare two credential models with the same support requirements",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "647c4c0d-dbc7-4e79-8ff5-b17355190bdc",
+  "inference_ids": [
+    "0e962bb9-d52b-4cb1-8e83-968b799e9413"
+  ],
+  "meaning": "The first profile fails for any basis data since one warranted belief has no attributed consideration for believing it. The second has a single consideration and grants every content warrant. The certifying content itself certifies the attributed consideration for believing it. This supplies a formal example only.",
+  "definition_ids": [
+    "15160f9d-a231-4a9f-834f-cc78a7523dc3",
+    "26cbf25d-f3d5-46ea-91e8-e2140a57b04d",
+    "70ab36ea-a14c-413b-8f51-adfad1f01b3c",
+    "d13c0241-320a-5d56-8927-341e46063e05",
+    "dcbd9590-2c87-5550-a69c-b4af6e272fa4"
+  ],
+  "disambiguation_ids": [
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "512740e7-7b38-40eb-8224-c45817d00771",
+  "label": "GOD_4 exists from a NECESSARY_2 actual root without a distinct CAUSE_2 at esse (inference)",
+  "input_statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "86efed1a-f353-5b5d-9431-df7fc643ace1",
+    "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae",
+    "aeeacbf7-4059-4d0a-96e2-7a6cfd0c2ff9",
+    "e4e6b0cd-f61a-5605-a302-573c67cf063a",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "09c6d5f0-d412-5038-85f9-75fffb935727",
+    "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"
+  ],
+  "output_statement_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "rule": "Identify the maximum by excluding a cause of the necessary root",
+  "meaning": "Each distinct maximum would cause the esse of the root. The root is therefore the unique maximum. Use simple priority to exclude predecessors and apply the full description and naming rules.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

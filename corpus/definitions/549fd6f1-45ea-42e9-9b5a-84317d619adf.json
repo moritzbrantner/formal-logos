@@ -1,0 +1,13 @@
+{
+  "id": "549fd6f1-45ea-42e9-9b5a-84317d619adf",
+  "label": "The intersection of any two populations is available",
+  "term": "the intersection of any two populations is available (Intersections)",
+  "basis": "stipulative",
+  "definition": "For each pair of candidates some candidate has exactly the members common to both. This applies to every candidate, even one that is never realized. It permits an empty intersection.",
+  "note": "Analyst formulation for #2145. Application to the ranking of populations remains open. See docs/notes/value-overlap.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueOverlap.Intersections",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "96b756de-1ba1-594b-ba05-ac63da55f63f"
+  ]
+}

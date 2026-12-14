@@ -1,0 +1,12 @@
+{
+  "id": "bf049b7c-fbc6-402a-9c97-26020282dea1",
+  "label": "Range of paired outputs after selection",
+  "term": "report of paired outputs",
+  "definition": "Two functions give the outputs of two suppliers from the same assignment of inputs. Take their paired values over all assignments and retain those in a specified set F. The report lists each retained pair once.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SupplierEvidence.visible",
+  "note": "Analyst definition. The proposed filter F can keep all pairs or select successes. The test requires the whole range after selection. A sample need not give this range.",
+  "definition_ids": [
+    "6067f961-a2ad-4918-8ffa-feaddb829447"
+  ]
+}

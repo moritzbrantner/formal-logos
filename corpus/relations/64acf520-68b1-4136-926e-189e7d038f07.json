@@ -1,0 +1,10 @@
+{
+  "id": "64acf520-68b1-4136-926e-189e7d038f07",
+  "label": "The return and maximum controls test transfer from a universal source",
+  "subject_kind": "argument",
+  "subject_id": "107b41e6-e821-41ea-a228-6fa257e2c229",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+  "note": "Check how transfer and its rival behave when the prohibition on returns or one of the two rules about maxima is relaxed."
+}

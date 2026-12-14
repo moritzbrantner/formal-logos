@@ -1,0 +1,10 @@
+{
+  "id": "e1422a9c-af8e-40ce-b7a0-15249051367d",
+  "label": "Test identification by individual objects",
+  "subject_kind": "argument",
+  "subject_id": "3b66fb67-e0b7-497c-aaf7-bfee4961c6ec",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "f7ba225e-3f5c-47df-ab15-63daaf16438e",
+  "note": "The diagonal fails to distinguish the two profiles. The full relation on objects distinguishes them."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "603c9040-a841-4181-a40b-339c54f76729",
+  "label": "Compare the same descriptions under two plans for the supporter",
+  "argument_id": "83d25e26-7904-445d-9575-afe1a6fdc106",
+  "challenge_module": "TruthCore.Results.Causality.SelfLocation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SelfLocation.Solution",
+  "theorem": "TruthCore.Results.Causality.SelfLocation.tests",
+  "comparator_config": "results/603c9040-a841-4181-a40b-339c54f76729/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/self-location.md."
+}

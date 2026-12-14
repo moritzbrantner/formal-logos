@@ -1,0 +1,32 @@
+{
+  "id": "c2de1fe5-9380-4996-9f03-761e984987aa",
+  "label": "Keep the path to a root fixed while varying who exists elsewhere",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "6d526736-79b0-4331-b798-ee4d20b38325",
+    "39d82128-3eeb-439c-80f1-60ae9803c7f3",
+    "41ae1d27-391f-530e-a65c-4e2b2ef4b08e",
+    "d5770df2-5877-4d04-a3d9-faf0ae525649",
+    "b4f5403f-aaf8-4b9e-97fc-b32f7abac9ee",
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "c71c068c-bbae-5ed5-a99d-70b155c8d239"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "A path to a root that occupies no region does not ensure the root exists elsewhere. The search did not handle the region parameter. The Lean control varies which of two individuals exists at the other world. See docs/notes/compact-ancestry.md.",
+  "evidence": [
+    "0064b5fb-2ca1-47c6-b8b7-060f47b43dde",
+    "9d65331c-24fb-47e3-9478-6e486d56fbad",
+    "b8994f9e-4462-4a9a-9d60-c429629491c9",
+    "ec8bc28b-16c4-4363-b4c3-ea989368f5a4"
+  ],
+  "blocker": "The path by itself gives no reason for requiring each contingent individual to occupy a region. The same issue arises for the proposed root.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

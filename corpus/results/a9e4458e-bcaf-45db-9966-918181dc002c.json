@@ -1,0 +1,11 @@
+{
+  "id": "a9e4458e-bcaf-45db-9966-918181dc002c",
+  "label": "Test the converse given stability and uniqueness",
+  "argument_id": "aa65fa74-f3f2-4035-8af3-26e1de499be4",
+  "challenge_module": "TruthCore.Results.Causality.RootIndividuation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootIndividuation.Solution",
+  "theorem": "TruthCore.Results.Causality.RootIndividuation.cost",
+  "comparator_config": "results/a9e4458e-bcaf-45db-9966-918181dc002c/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-individuation.md."
+}

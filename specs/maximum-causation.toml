@@ -1,0 +1,80 @@
+[batch]
+vocab = "TruthCore.Causality.MaximumCausation"
+results = "TruthCore.Results.Causality.MaximumCausation"
+definitions = ["5766de66-8a37-5b04-aa65-9eec53319f50", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["896d4cb9-3c62-5230-a499-f23feae9d204"]
+
+[[statement]]
+id = "Five causal tables with a fixed maximum at esse"
+lean = "Control.Tests"
+definitions = ["a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "a0a9e610-979f-476d-834e-7616343d4863", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "6a2a5507-835e-455e-a239-bdc97de69f96", "5766de66-8a37-5b04-aa65-9eec53319f50", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21"]
+paraphrase = "Analyst models at esse. One table satisfies exclusion of distinct causes of a maximum, composition, connectivity and joining of pairs of causes of one recipient. Its highest bearer causes all the others. Each further table drops one condition, retains the rest and has a bearer whose esse a third individual causes and the maximum does not."
+
+[[argument]]
+id = "Causation by a maximum at esse from connected causes that join"
+theorem = "universal"
+premises = ["18561596-1269-53ff-8505-c56e4348e335", "b4987085-f7b0-4031-a795-364873d3c216", "eb88842a-1dc7-5632-a0e0-556eec39864a", "9cd1588d-4416-439e-ac0c-190d46e6b753"]
+conclusion = "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compose paths between distinct endpoints and join their suppliers"
+meaning = "The nodes are all bearers of esse. An edge runs from a distinct bearer causing the esse of another to that other bearer. Composition reduces each path between distinct endpoints to an edge. A pair of upstream paths from the same node can therefore be extended to meet by the joining rule. Every maximum lacks an incoming edge. Connectivity then gives a path from that maximum to each other bearer, hence causation by composition."
+description = "Conditional on the four premises for one profile, using classical logic for equality. See docs/notes/maximum-causation.md."
+[argument.strong_version_needed]
+"b4987085-f7b0-4031-a795-364873d3c216" = "The paths in the graph contain all actual causes of esse between distinct bearers. PerSeComposition requires a further classification of the downstream link. No such classification is supplied by connectivity or joining."
+
+[[argument]]
+id = "Compare joint supply and separate causes on the same grades"
+theorem = "tests"
+premises = []
+conclusion = "Five causal tables with a fixed maximum at esse"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Check the four roles and exhibit a missed bearer in each omission"
+meaning = "The same highest individual and the same grades allow a common cause, independent suppliers of a shared effect, separate pairs, a chain without the composed link and a cause above which the maximum is ranked. Each omission has another individual causing the esse of a bearer whose esse the maximum does not cause."
+description = "The tests concern the specified interpretations alone. See docs/notes/maximum-causation.md."
+
+[[relation]]
+id = "Test the four inputs for causation by a maximum at esse"
+subject_kind = "argument"
+subject_id = "Compare joint supply and separate causes on the same grades"
+predicate = "tests"
+object_kind = "statement"
+object_id = "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7"
+note = "Each omission permits the recorded rival in which another individual causes the esse of a bearer whose esse the maximum does not cause."
+
+[[statement]]
+id = "A maximum shares an effect with a supplier without common ancestry"
+lean = "SeparateSuppliers"
+definitions = ["a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "a0a9e610-979f-476d-834e-7616343d4863", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "6a2a5507-835e-455e-a239-bdc97de69f96", "5766de66-8a37-5b04-aa65-9eec53319f50", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21"]
+paraphrase = "Analyst diagnostic. Some maximum at esse and some second bearer each cause the esse of the same further bearer. There is no bearer reachable from both suppliers by following causes upstream, even allowing paths of length zero."
+
+[[argument]]
+id = "Independent suppliers of one effect under the connected rival"
+theorem = "sharedEffect"
+premises = ["18561596-1269-53ff-8505-c56e4348e335", "b4987085-f7b0-4031-a795-364873d3c216", "eb88842a-1dc7-5632-a0e0-556eec39864a", "2f9fb010-8ead-47fb-82d6-b5c36847193a"]
+conclusion = "A maximum shares an effect with a supplier without common ancestry"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Trace the boundary of the bearers supplied by the maximum"
+meaning = "The maximum is connected to a bearer whose esse it does not cause. Composition prevents a forward edge out of the set consisting of the maximum and those it supplies. Connectivity forces an edge into the set. Its target differs from the maximum by exclusion. The two suppliers cannot have a common ancestor because the maximum has no incoming edge and composition would put the other supplier in the set."
+description = "For the chosen maximum the proof finds a shared effect distinct from the bearer outside its set. The conclusion says only that some maximum shares an effect with a supplier with no common ancestor. See docs/notes/maximum-causation.md."
+[argument.strong_version_needed]
+"b4987085-f7b0-4031-a795-364873d3c216" = "The boundary argument uses arbitrary links between bearers. PerSeComposition requires a further classification of the downstream link."
+
+[[relation]]
+id = "Test the requirement of a shared ancestor for two suppliers at esse"
+subject_kind = "argument"
+subject_id = "Independent suppliers of one effect under the connected rival"
+predicate = "tests"
+object_kind = "statement"
+object_id = "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7"
+note = "The rival requires independent supply of one effect under the remaining conditions."
+
+[[relation]]
+id = "Separate suppliers of one effect conflict with joining at esse"
+subject_kind = "statement"
+subject_id = "30f355a4-f4c4-4972-a788-022278442d13"
+predicate = "attacks"
+object_kind = "statement"
+object_id = "9cd1588d-4416-439e-ac0c-190d46e6b753"
+note = "Apply LocalForksJoin only to MaximumCausation.graph p for the same profile p as SeparateSuppliers p MoreIn. The two edges into the same bearer require a common upstream node, which the conclusion of sharedEffect excludes for that pair under its premises. No other graph is at issue."

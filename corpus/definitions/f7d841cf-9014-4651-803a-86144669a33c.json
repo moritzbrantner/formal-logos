@@ -1,0 +1,18 @@
+{
+  "id": "f7d841cf-9014-4651-803a-86144669a33c",
+  "label": "What a search reports about each individual on its list",
+  "term": "compatibility with the search for earlier existence facts",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.AncestrySearch.compatible",
+  "definition": "In a reading on three mutually accessible worlds, the actual existence facts have a supplied relation of reasons. Each checked individual i has exactly one immediate reason for its existence fact, the existence fact of i + 1. The optional further report says that each checked existence fact is contingent. A report concerns the same individuals in every reading.",
+  "definition_ids": [
+    "5b19527d-9418-441e-820c-3c659ba7cb12",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87"
+  ],
+  "note": "Analyst test. A complete list includes negative information about every other candidate. Each natural number represents an individual with `(model s).concrete` and present at a. At b individuals 0 and 1 are present along with members of a supplied set. At c exactly the individuals at least 2 are present. Only existence facts occur. Actual grounds have a separate relation. Whether an inquiry can secure these reports is open. See docs/notes/ancestry-search.md."
+}

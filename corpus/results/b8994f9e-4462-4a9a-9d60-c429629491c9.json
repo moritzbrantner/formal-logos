@@ -1,0 +1,11 @@
+{
+  "id": "b8994f9e-4462-4a9a-9d60-c429629491c9",
+  "label": "Derive a necessary actual root by locating only contingent individuals",
+  "argument_id": "e3547694-4608-46f2-ae13-f5a19b4e9cd8",
+  "challenge_module": "TruthCore.Results.Causality.ContingentLocation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ContingentLocation.Solution",
+  "theorem": "TruthCore.Results.Causality.ContingentLocation.atRoot",
+  "comparator_config": "results/b8994f9e-4462-4a9a-9d60-c429629491c9/comparator.json",
+  "status": "solution-present",
+  "description": "The same frame is used in both premises. No further attributes follow here. See docs/notes/compact-ancestry.md."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "96b7a0aa-2fe2-445f-932f-f46ab922da3e",
+  "label": "Every singleton of the supplied space is measurable",
+  "lean_declaration": "MeasurableSingletonClass",
+  "paraphrase": "For every point in the supplied space, the singleton containing that point is measurable.",
+  "definition_ids": [
+    "b3435aeb-85f0-430d-b686-92cc404f2368"
+  ]
+}

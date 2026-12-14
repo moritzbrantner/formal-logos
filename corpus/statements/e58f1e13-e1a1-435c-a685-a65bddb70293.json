@@ -1,0 +1,38 @@
+{
+  "id": "e58f1e13-e1a1-435c-a685-a65bddb70293",
+  "label": "A NECESSARY_2 recipient with or without a NECESSARY_2 supplier",
+  "paraphrase": "Analyst formulation. In both models the actual concrete population is compact, each accessible population is closed, there is an accessible world and any two accessible populations contain a common accessible population. Actual grounding is well-founded. Each world retains an actual concrete individual and retention of a ground holds. A necessary recipient has a ground in every world. Each natural number greater than zero is an actual root and a ground of that recipient here but is absent somewhere. With the extra point as recipient there is no necessary actual root, necessary supply fails and no family of open sets gives both closed populations and compact sets of grounds as required. With index zero as recipient both conditions hold and so does necessary supply. The extra point is a necessary actual root.",
+  "lean_declaration": "TruthCore.Causality.CompactSuppliers.Model.Comparison",
+  "definition_ids": [
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd",
+    "96b756de-1ba1-594b-ba05-ac63da55f63f",
+    "5dcbf9ee-d1a6-5238-8941-9a116508f291",
+    "b1d43ba2-1cb5-42f3-bd9a-8bbabb2301ed",
+    "58fee8ed-9b44-5399-95c8-5d239bea898d",
+    "ab37eef3-2d52-4be1-b0dc-aa3540563903",
+    "97307656-2977-42e1-9a41-d00307753c0d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "abdf7cf4-9c2b-4c65-a12b-c5d4465f65f7",
+    "9d3fabb3-4909-4f8a-b0fe-34a157848290",
+    "db4dd05a-9190-485f-8691-43811e6eeddc"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ]
+}

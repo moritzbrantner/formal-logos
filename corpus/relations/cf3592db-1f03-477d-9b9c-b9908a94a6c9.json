@@ -1,0 +1,10 @@
+{
+  "id": "cf3592db-1f03-477d-9b9c-b9908a94a6c9",
+  "label": "Test the local token verdict by varying the scope of the power condition",
+  "subject_kind": "argument",
+  "subject_id": "9b5f7909-7d35-40a8-b0ec-6b38db377dba",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+  "note": "Test the local token verdict by varying the scope of the power condition."
+}

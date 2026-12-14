@@ -1,0 +1,10 @@
+{
+  "id": "83bed959-d2fb-453a-b492-33fa219cf5b2",
+  "label": "Compare preservation of wisdom with actual self knowledge (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "dd11f911-86cb-44c9-9b50-3f0bae2456b9",
+  "rule": "Vary which contents the giver grasps",
+  "meaning": "Compare the content about a recipient with the content about the source. Test each answer against grounding. Use the criterion for equal evidence to test the common range of answers.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

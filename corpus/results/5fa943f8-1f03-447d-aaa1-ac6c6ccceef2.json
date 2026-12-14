@@ -1,0 +1,11 @@
+{
+  "id": "5fa943f8-1f03-447d-aaa1-ac6c6ccceef2",
+  "label": "Check whether the remaining premises exclude actuality without being",
+  "argument_id": "beba3574-a44a-4409-b0d0-e07ab26981e4",
+  "challenge_module": "TruthCore.Results.Logic.BearerEvidence.Challenge",
+  "solution_module": "TruthCore.Results.Logic.BearerEvidence.Solution",
+  "theorem": "TruthCore.Results.Logic.BearerEvidence.tests",
+  "comparator_config": "results/5fa943f8-1f03-447d-aaa1-ac6c6ccceef2/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/bearer-evidence.md."
+}

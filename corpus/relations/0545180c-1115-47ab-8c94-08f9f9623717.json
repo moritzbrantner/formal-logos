@@ -1,0 +1,10 @@
+{
+  "id": "0545180c-1115-47ab-8c94-08f9f9623717",
+  "label": "Restrictions test transmission from bearer existence",
+  "subject_kind": "result",
+  "subject_id": "a61da81a-ce4a-4f0a-9e84-29702e1904f9",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "40a50663-b63b-4315-b282-c03d8168e874",
+  "note": "The label of existence is distinct from the label of the exercise. Exposure by a restriction requires a path whose effects are outside the stops."
+}

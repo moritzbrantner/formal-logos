@@ -1,0 +1,21 @@
+{
+  "id": "5f61cabc-96e5-40c4-898c-6facdca93845",
+  "label": "Neither condition on the topology alone excludes the located successor chain",
+  "paraphrase": "Analyst model. The same located chain satisfies the successor control with coverage, acyclicity and a regress through distinct members indexed by the natural numbers. Root access fails. Taking all sets as open gives closed ancestry. Taking only the empty and full sets as open gives a compact population. No single family of open sets gives both.",
+  "lean_declaration": "TruthCore.Causality.CompactAncestry.SuccessorTest",
+  "definition_ids": [
+    "b1d43ba2-1cb5-42f3-bd9a-8bbabb2301ed",
+    "65650aa3-608f-423f-a7ec-97958f557cd8",
+    "ea94e8dd-6f08-4099-9032-d302dd799a4e",
+    "38b9012a-472b-4544-a271-16d22b25c9ac",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "e9e031af-665e-5888-9328-f7637b5a2677",
+    "ddde7152-b698-5a85-8060-b8c6c9905758",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "1ea8b036-7a66-540a-be38-301a8db9077c"
+  ]
+}

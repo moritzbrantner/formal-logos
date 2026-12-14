@@ -1,0 +1,16 @@
+{
+  "id": "c3f0888d-807d-4351-ba51-bcadfb855f70",
+  "label": "Derive eight attributes of a unique necessary root before naming (inference)",
+  "input_statement_ids": [
+    "017befa2-6ac0-52d2-b49c-d1d10507c2cf",
+    "a4d3261a-3239-5b44-9953-64ab1b0ed762",
+    "c6d6379b-6a9b-55b5-a701-3df289dfcca4",
+    "75a37a91-732d-510c-9abc-b37c988c5c63",
+    "0659227c-0979-579c-910b-03a1967f49c5"
+  ],
+  "output_statement_id": "f70d202f-d440-4ac0-ad83-4fe475c419c0",
+  "rule": "Exclude potency at the first individual and compare actual roots",
+  "meaning": "Any potency at the first individual would require a prior actuality, hence actuality at that same individual in the same respect, against exclusion. Apply the rules for infinity and eternity. Every other witness would be a root and therefore identical to this one.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

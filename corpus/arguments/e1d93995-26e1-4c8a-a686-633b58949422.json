@@ -1,0 +1,31 @@
+{
+  "id": "e1d93995-26e1-4c8a-a686-633b58949422",
+  "label": "A necessary concretum from coverage and shared presence at one signal",
+  "premise_statement_ids": [
+    "b29544e1-1e73-4830-990c-ff9c0b2a9145",
+    "8ccc1d31-507c-4e99-8974-697f04efad49",
+    "edafca99-b82d-46f6-a1bb-129f8ab7ce9a"
+  ],
+  "conclusion_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "inference_ids": [
+    "0820d62b-d6ac-40dd-beb3-da0ff3d4bf2a"
+  ],
+  "meaning": "For each accessible world v choose the matching world u given by coverage. The same concrete individual exists at w and at u. It belongs to some candidate realized at u. This candidate is realized at v as well, so the individual exists there.",
+  "definition_ids": [
+    "07908337-d9a4-4176-82ee-71b09384d80e",
+    "1e92b56e-b136-4398-8df9-680cbe39460b",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

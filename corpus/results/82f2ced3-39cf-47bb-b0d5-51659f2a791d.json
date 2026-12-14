@@ -1,0 +1,11 @@
+{
+  "id": "82f2ced3-39cf-47bb-b0d5-51659f2a791d",
+  "label": "Subtraction by combining an absence with the actual world",
+  "argument_id": "ca0e2b9c-b535-4e54-acb7-c3aa36d67abe",
+  "challenge_module": "TruthCore.Results.Causality.RootPanel.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootPanel.Solution",
+  "theorem": "TruthCore.Results.Causality.RootPanel.subtract",
+  "comparator_config": "results/82f2ced3-39cf-47bb-b0d5-51659f2a791d/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-panel.md."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ad486861-5352-4b85-a775-61f34aa1a566",
+  "label": "When does the recommendation show that two descriptions concern the same episode?",
+  "paraphrase": "Analyst test. Two maps assign numbers to descriptions of episodes, one for pleasure and one for suffering. Two such pairs of maps give the same recommendations under `SameBehaviour` exactly when they agree on which descriptions of suffering concern the same episode and, if the first pair distinguishes at least two episodes of suffering, agree also for pleasure. Compare assigning each description of pleasure its own number with assigning 0 to all of them. These give the same recommendations when all descriptions of suffering receive 0 and different recommendations on some inputs when each receives its own number.",
+  "lean_declaration": "TruthCore.Explanation.RecipientReports.IdentityTest",
+  "definition_ids": [
+    "ec66dff1-81d6-4fbd-beaa-de1845a871ec",
+    "19deb631-a8e0-48e1-ac5e-c755c94762b7"
+  ],
+  "disambiguation_ids": [
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5"
+  ]
+}

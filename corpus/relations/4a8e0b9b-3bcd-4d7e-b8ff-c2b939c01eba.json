@@ -1,0 +1,12 @@
+{
+  "id": "4a8e0b9b-3bcd-4d7e-b8ff-c2b939c01eba",
+  "label": "Local descent strengthens the requirement on solutions and earlier truths",
+  "subject_kind": "statement",
+  "subject_id": "9429cd6e-f55c-4acf-98a7-b6606d3584cb",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "e3912d37-19c6-435e-a352-c7c638da4168",
+  "verification_result_id": "b512fc73-a31b-43ac-b0dc-95eea447f9f8",
+  "strictness_result_id": "663d6bb6-7950-4e35-aa74-4f0240483a5f",
+  "note": "For any concrete predicate, keeping the same reasons and existence facts. The first profile separates the converse."
+}

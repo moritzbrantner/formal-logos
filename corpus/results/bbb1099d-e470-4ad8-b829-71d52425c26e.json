@@ -1,0 +1,11 @@
+{
+  "id": "bbb1099d-e470-4ad8-b829-71d52425c26e",
+  "label": "Test the converse and the cost of denying a necessary actual root",
+  "argument_id": "6703ec21-a2ff-46f7-bb6c-11c783630b71",
+  "challenge_module": "TruthCore.Results.Causality.RootPanel.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootPanel.Solution",
+  "theorem": "TruthCore.Results.Causality.RootPanel.comparison",
+  "comparator_config": "results/bbb1099d-e470-4ad8-b829-71d52425c26e/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-panel.md."
+}

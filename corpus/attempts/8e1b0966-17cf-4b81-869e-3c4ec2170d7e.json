@@ -1,0 +1,36 @@
+{
+  "id": "8e1b0966-17cf-4b81-869e-3c4ec2170d7e",
+  "label": "Can a finite list of actual roots replace uniqueness?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "022a9a8e-8ff9-49c1-9002-0b3f742dc31d",
+    "2b20b5af-d653-56ba-8001-35903fb3d1ea",
+    "09e9333a-d596-5ee1-99ce-80f1bad4a0ba",
+    "a2f4b6f0-3d86-45f4-845d-1aa4b1808f7d",
+    "bba0b10d-2b87-40f5-94f4-2d02aa1f9a08",
+    "3762c19d-8d24-4645-975b-814feacbcc20",
+    "875f183b-fcbf-4df9-aaa4-ab266950f558",
+    "7f8e5816-682c-496b-9fdd-d8b9ea1eaeaf",
+    "e6d2a383-9820-4fc4-a1ae-0281f577acc4"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "With actual reflexivity and amalgamation of concrete populations, `SubtractableAt` follows. A necessary actual root is then equivalent to a finite list of actual roots meeting every accessible population satisfying `NoNewcomer`. Supply and reflection in those populations together with a bound on the actual roots present at one accessible world suffice for the list. See docs/notes/root-panel.md.",
+  "evidence": [
+    "82f2ced3-39cf-47bb-b0d5-51659f2a791d",
+    "8bb2e3f6-5f99-4ff4-bb5e-ac1a782e45a3",
+    "adca4b2c-0fe3-45d9-8528-c359b67a9367",
+    "bbb1099d-e470-4ad8-b829-71d52425c26e",
+    "18e7495b-ebf6-4df9-9b78-0f6b95f03dd3"
+  ],
+  "blocker": "`SubtractableAt` alone permits disjoint populations. Tails of the natural numbers preserve even amalgamation without a finite list. Test whether a sufficient set of sources bounds the actual roots that must remain together, and whether it can be realized without additional actual roots.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

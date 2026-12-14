@@ -1,0 +1,10 @@
+{
+  "id": "70e6745f-17e1-421f-a9f5-8534605bd8b6",
+  "label": "Check both answers about the episode against all ways to fill missing readings",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "659c24bd-123c-4e1e-a8fd-afe3c5b2b835",
+  "inference_ids": [
+    "6bd9b80c-2333-4981-99e3-ff44f5bdd1ac"
+  ],
+  "meaning": "An observed break gives distinct episodes. Pain in every slot gives one episode. With neither, the two fillings give opposite answers. See docs/notes/episode-correction.md."
+}

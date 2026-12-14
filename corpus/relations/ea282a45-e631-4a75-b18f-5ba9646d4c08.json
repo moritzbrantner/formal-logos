@@ -1,0 +1,10 @@
+{
+  "id": "ea282a45-e631-4a75-b18f-5ba9646d4c08",
+  "label": "Test whether unequal natures require different intrinsic capacities",
+  "subject_kind": "argument",
+  "subject_id": "43b075ca-1619-4947-8256-03f2719f1f97",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "f7ba225e-3f5c-47df-ab15-63daaf16438e",
+  "note": "Check how much agreement on the channel tests identifies."
+}

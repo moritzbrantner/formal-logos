@@ -1,0 +1,21 @@
+{
+  "id": "e97e0325-d2be-457a-b502-7361c0aa390e",
+  "label": "Candidate inputs lost with a selected output",
+  "term": "candidate inputs lost with a selected output",
+  "definition": "For a comparison world v and output t, admit the record if v is accessible, the test includes this pair and t is true here but false at v. Its contributors are the candidates for t true here and false at v. They are alternatives for the test. No enablers enter this record.",
+  "basis": "stipulative",
+  "note": "Analyst test for docs/notes/endpoint-loss.md, attribution deferred. The candidate list and the selection of comparisons are inputs. Agreement of actual reasons with the records needs separate support.",
+  "lean_declaration": "TruthCore.Explanation.EndpointLoss.losses",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

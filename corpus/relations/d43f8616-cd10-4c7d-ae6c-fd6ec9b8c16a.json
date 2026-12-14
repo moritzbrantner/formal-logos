@@ -1,0 +1,11 @@
+{
+  "id": "d43f8616-cd10-4c7d-ae6c-fd6ec9b8c16a",
+  "label": "Actual grounding descent implies descent between NECESSARY_2 concrete individuals",
+  "subject_kind": "statement",
+  "subject_id": "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "4eac680c-3214-4f77-87c9-10150a4b9cff",
+  "verification_result_id": "671f72c7-9bb3-49d9-94aa-3f9d99ff9f36",
+  "note": "The weaker version restricts the relation to concrete candidates with both ends necessary and the supplier present at the selected world."
+}

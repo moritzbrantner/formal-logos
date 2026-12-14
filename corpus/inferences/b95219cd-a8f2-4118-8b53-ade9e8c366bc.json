@@ -1,0 +1,13 @@
+{
+  "id": "b95219cd-a8f2-4118-8b53-ade9e8c366bc",
+  "label": "A loss on other reasons reveals a preference under the fit premise (inference)",
+  "input_statement_ids": [
+    "56d23ba0-b650-43be-9a1d-a524c3ca8cef",
+    "591492fd-0562-450b-8cd4-a6a3089e76ee"
+  ],
+  "output_statement_id": "b4351980-4d62-4fdb-bbc0-3f22a65049c2",
+  "rule": "Apply the loss premise at the assessment witnessing fit",
+  "meaning": "The alternative improves on the other criteria. If its attitude were at least as preferred, the alternative would also improve on the pair, against fit. Thus the bearer prefers the attitude expressed in the operation performed.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

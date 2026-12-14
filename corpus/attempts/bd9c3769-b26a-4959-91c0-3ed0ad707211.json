@@ -1,0 +1,36 @@
+{
+  "id": "bd9c3769-b26a-4959-91c0-3ed0ad707211",
+  "label": "Can repeated success distinguish a necessary actual root from a brute end and a regress?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "e3912d37-19c6-435e-a352-c7c638da4168",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "39a625e4-7838-485f-880d-1d7b4e93443f",
+    "815fdd79-9989-45aa-bc71-27382d005c24",
+    "c0430cd1-39f1-481e-b5d1-275b6a2f114a",
+    "3d7b0439-45fe-41f9-a6d9-96f503d42957",
+    "c81af26e-0f9a-4b83-b4b1-1353f3347898",
+    "9b431b4e-08ed-414e-b527-004ff06f2c1f"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Any finite set of successful searches in this test admits both accounts with an end and the endless chain on the same population. Compare assent, denial and giving no answer on each question. A confirmed end gives determination. The additional finding of possible absence at that end defeats ancestry. Fix the cost of giving no answer above zero and at most half an error. Given measurable reports and positive probability of matching at all lengths, beyond some stage continued success gives lower expected loss for assent than denial or giving no answer for each measurable consequence of the joint answer, including that answer if measurable. It affirms ancestry and denies determination. With contingency checks it also denies necessary concrete existence and a necessary actual root. Compare a distribution over accounts with a finite end only and derive the exact bound on errors for reports of an end or of continuing reasons. See docs/notes/ancestry-search.md.",
+  "blocker": "The examples supply no actual probabilities of finding a genuine earlier reason or missing one at depth. Check those probabilities against independently known cases. Extending them to existence facts and identifying the same individual across accessible worlds remain open.",
+  "evidence": [
+    "74e9dba7-f92d-4069-a6a2-aec59fcae80d",
+    "cb661417-25db-4b6b-90e4-bcc97a3d0d9c",
+    "1e2a03b3-dc50-419f-99db-21d5aed2ad6f",
+    "89c3f890-7730-45a3-960c-630b28054240",
+    "b3a3576e-8634-465c-ae7c-327888d3826d"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

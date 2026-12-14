@@ -1,0 +1,18 @@
+{
+  "id": "8c9f34ce-5685-4429-9a05-98f9ddd83106",
+  "label": "From active single objects and shared exercise to a record of actual pairs (inference)",
+  "input_statement_ids": [
+    "73d59a84-e657-477f-8410-5120ae75f4d7",
+    "f634bed5-74a1-4126-93e0-e6c3c1e2475a",
+    "03f13922-1dcb-4a58-a48a-3b1f7cd09ac3",
+    "487cca9b-700e-4f00-8cd0-e8964f6540a3",
+    "4c69080f-3f3d-4bac-8285-9c19bc85dec6",
+    "9e93f3be-e5f1-4821-b0a6-60d8a78019e1",
+    "256dda95-1ef7-4f86-9156-38c4898a3c78"
+  ],
+  "output_statement_id": "2eee0ea0-9ca9-4d1e-b968-8944ac519ed8",
+  "rule": "Apply local operation unity to the common exercise of both objects",
+  "meaning": "A joint operation somewhere witnesses the capacity for each object separately here at the same root. SinglesActive and SharedExercise give occurrences at a common index in OperationAt. The result localOperationUnityLaws supplies a single operation. Conversely a pair at this world already occurs in the range of tests.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

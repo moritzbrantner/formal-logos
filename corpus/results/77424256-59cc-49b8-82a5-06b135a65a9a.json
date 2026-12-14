@@ -1,0 +1,11 @@
+{
+  "id": "77424256-59cc-49b8-82a5-06b135a65a9a",
+  "label": "Derive eight attributes of a unique necessary root before naming",
+  "argument_id": "09e9ec1d-bf7a-4bde-8ada-98332cb35c44",
+  "challenge_module": "TruthCore.Results.Causality.RootDescription.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootDescription.Solution",
+  "theorem": "TruthCore.Results.Causality.RootDescription.describe",
+  "comparator_config": "results/77424256-59cc-49b8-82a5-06b135a65a9a/comparator.json",
+  "status": "solution-present",
+  "description": "No name or predicate for the complete set of attributes occurs in the inference. The conclusion retains intellect and will from the root premise. See docs/notes/root-description.md."
+}

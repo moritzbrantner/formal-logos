@@ -1,0 +1,24 @@
+{
+  "id": "9ef2d877-d020-4c2c-80ab-8de27c170991",
+  "label": "Determine the cost of preexistence for threshold acts",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "e6c33c8e-7766-476b-a268-2f28dcf87d97",
+  "inference_ids": [
+    "4c701554-bb3b-4e83-bc4d-9f3663d0f9f2"
+  ],
+  "meaning": "Preexistence transfers esse and each selected level to the giver. Their least upper bounds compare accordingly. Conversely the degree bound places each realized level within the actual giver's reach, and the threshold premise gives possession. Transfer outside that inventory is required separately.",
+  "definition_ids": [
+    "33ebf451-eb02-48f5-b420-24a34da9b865",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "8323604a-2e7a-554c-9b32-d82e5201271d",
+    "65e38ffa-5a1c-55d0-935c-6538d843b780",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ]
+}

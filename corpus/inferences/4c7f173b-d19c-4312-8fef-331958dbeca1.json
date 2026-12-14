@@ -1,0 +1,12 @@
+{
+  "id": "4c7f173b-d19c-4312-8fef-331958dbeca1",
+  "label": "A grounding path at esse supplies a ground of the effect (inference)",
+  "input_statement_ids": [
+    "ba3f021c-9089-4d2c-8d90-841fdf60b4d5"
+  ],
+  "output_statement_id": "66697f2b-a1df-4b4c-8a8a-9fee29b59df4",
+  "rule": "Take the last edge of the path",
+  "meaning": "The last edge supplies a concrete ground present at the selected world.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

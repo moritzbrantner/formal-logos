@@ -1,0 +1,14 @@
+{
+  "id": "0fae8c05-a633-4255-94a5-bb84dbe7a580",
+  "label": "Transmission from sources by tracing eligible contributors through a derivation (inference)",
+  "input_statement_ids": [
+    "4723f093-12a1-4df6-86da-592ab61644fa",
+    "9ec0def4-96d3-4d6a-ae56-78650f15008b",
+    "15d6427f-4db6-460d-852d-bc4e683cb17c"
+  ],
+  "output_statement_id": "e3912d37-19c6-435e-a352-c7c638da4168",
+  "rule": "Trace one contributor at each step from the same selected target.",
+  "meaning": "Keep the admitted records for existence and their eligible earlier contributors. The contributor derivation projects to these records. Each has a contributor, so a finite path leads back to an input. It is at a source and the path gives inclusion in every solution. Keep the truth of all earlier existence facts.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

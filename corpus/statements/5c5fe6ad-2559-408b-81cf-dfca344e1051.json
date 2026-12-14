@@ -1,0 +1,26 @@
+{
+  "id": "5c5fe6ad-2559-408b-81cf-dfca344e1051",
+  "label": "Success on arbitrarily many downstream searches and a test of the candidate exception",
+  "paraphrase": "In both profiles existence facts match existence everywhere, reasons are factive and at the selected world they are well-founded. A contingent existence fact holds there and the path requirement for supported necessary concrete individuals holds. The existence of 1 explains the existence of each individual above 1. In the first profile ancestry holds and there is a necessary actual root. In the second the existence of 1 is brute, the other contingent existence facts have ancestry and no necessary concrete individual is present. For every k, both designs test contingent targets 2 through k+2. The wider design also includes 1 with probability 3/4. Both report success exactly on covered panels. With equal initial probability, the posterior for the first profile is 1/2 in the narrow design and 4/5 in the wider design. Only in the wider design does it gain probability with lower expected squared error, and only there does its answer have lower expected error than the rival answer.",
+  "lean_declaration": "TruthCore.Explanation.AncestryEvidence.SearchControls",
+  "definition_ids": [
+    "151b2faf-3d2e-4127-a88b-d199756bfdb6",
+    "a251bc98-6ce9-5066-80c3-b32c3fdfe5c7",
+    "c89d6b19-0d84-5124-8289-99f130113c74",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "08d1b8b0-82ca-492a-9941-5fb494143706",
+  "label": "Does a named actual root with the assigned attributes have to exist elsewhere?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "6ff7aeda-82ad-4f80-958a-9f4400463f92",
+    "b622e7a3-935d-4fef-8414-da5cf1302e5e",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+    "75974d26-9483-4e1b-81a9-693a90ee9d0f",
+    "dc397705-d727-419e-92f9-65d44e1ff15d",
+    "c71c068c-bbae-5ed5-a99d-70b155c8d239",
+    "cdf897a8-5490-561a-b9d2-507486a3f192"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "Keep the source as the one God at the selected world and vary which individuals exist at the other world. The source can fail to exist there even with every other individual retained. The search did not handle the signature. The Lean proof treats every assignment directly. See docs/notes/named-necessity.md.",
+  "evidence": [
+    "42be3799-b94b-4b5b-9057-6c92e34de99f",
+    "fe070e2c-3c9e-42f8-b39b-06a9a3382f7e",
+    "e064e773-2670-4f8e-be9f-e019f5b9b5aa"
+  ],
+  "blocker": "The assigned predicates give no reason to carry existence to the other world. Test whether the explanation of contingent existence needs an earlier fact about the existence of a concrete individual.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

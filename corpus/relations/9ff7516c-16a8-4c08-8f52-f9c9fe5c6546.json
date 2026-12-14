@@ -1,0 +1,10 @@
+{
+  "id": "9ff7516c-16a8-4c08-8f52-f9c9fe5c6546",
+  "label": "Test the need for a common exercise",
+  "subject_kind": "argument",
+  "subject_id": "3b66fb67-e0b7-497c-aaf7-bfee4961c6ec",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "487cca9b-700e-4f00-8cd0-e8964f6540a3",
+  "note": "All other premises hold but the conclusion fails."
+}

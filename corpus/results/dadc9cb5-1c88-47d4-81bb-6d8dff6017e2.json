@@ -1,0 +1,11 @@
+{
+  "id": "dadc9cb5-1c88-47d4-81bb-6d8dff6017e2",
+  "label": "Check both answers about the episode against all ways to fill missing readings",
+  "argument_id": "70e6745f-17e1-421f-a9f5-8534605bd8b6",
+  "challenge_module": "TruthCore.Results.Explanation.EpisodeCorrection.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.EpisodeCorrection.Solution",
+  "theorem": "TruthCore.Results.Explanation.EpisodeCorrection.evidenceTest",
+  "comparator_config": "results/dadc9cb5-1c88-47d4-81bb-6d8dff6017e2/comparator.json",
+  "status": "solution-present",
+  "description": "An observed break gives distinct episodes. Pain in every slot gives one episode. With neither, the two fillings give opposite answers. See docs/notes/episode-correction.md."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "2a77b2d6-8d0a-438c-8ce7-803e667f1007",
+  "label": "Compare a shared member with changing populations at the same value (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "c70fe867-a942-4492-9435-9bf8b2597c17",
+  "rule": "Compare strict improvements with a score and with success on sets of individuals",
+  "meaning": "The inequality between sums of integer values gives a higher rank to the union when the first population ranks above the intersection. With success above failure, take a minimal successful subset of a finite successful population. Its intersection with any successful population must succeed under `Gains`. The minimal subset must therefore be contained in every successful population. Conversely success by inclusion of a fixed set gives `Gains`.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

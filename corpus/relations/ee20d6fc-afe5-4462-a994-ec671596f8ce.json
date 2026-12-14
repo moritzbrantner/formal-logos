@@ -1,0 +1,10 @@
+{
+  "id": "ee20d6fc-afe5-4462-a994-ec671596f8ce",
+  "label": "Compare retention with root existence and test both directions for act",
+  "subject_kind": "argument",
+  "subject_id": "0aebf118-5c76-43d2-8492-71cfe6c9aa12",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "note": "Compare the conditions for the same actual root to exist at every accessible world."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "b6dda308-9035-44fa-badf-60c7f259c367",
+  "label": "Joining of suppliers at esse from missing combinations",
+  "premise_statement_ids": [
+    "28e23375-ff79-4557-b90c-e9c934fd8678",
+    "62459bbe-fa9f-47c0-b504-a71d393e4316",
+    "1c40d1c2-6abd-4295-be75-73412b196a08"
+  ],
+  "conclusion_statement_id": "9cd1588d-4416-439e-ac0c-190d46e6b753",
+  "inference_ids": [
+    "32893122-a2e2-47b8-adae-7d98684ebe40"
+  ],
+  "meaning": "For a distinct pair supplying the same bearer, disjoint ancestry permits retaining the inputs of the first supplier and its ancestors from one assignment and the rest from another. Local outputs then realize the missing pair. The filter would retain it, contrary to the exact report. Equal suppliers already join.",
+  "definition_ids": [
+    "4758a11d-2daf-446e-89d5-cf2053928cbb",
+    "6067f961-a2ad-4918-8ffa-feaddb829447",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "822c9912-2313-584b-b2b7-77031da20107",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "f64856c0-6d2c-5c5d-97ef-9895039d8c27",
+    "bf049b7c-fbc6-402a-9c97-26020282dea1"
+  ],
+  "disambiguation_ids": [
+    "4b02d34a-9226-5009-9ac2-3b52f4222b21",
+    "1aef8986-ed29-564f-9803-d812d2ff63e1",
+    "a375e21b-420a-5ee5-9e64-c816eacd74d4",
+    "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
+    "54f33165-05df-5205-807a-04154b5fd6ad"
+  ]
+}

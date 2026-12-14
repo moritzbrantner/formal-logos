@@ -1,0 +1,11 @@
+{
+  "id": "4f787b12-2a13-4028-bb65-6c6067b76161",
+  "label": "Compare rising grades and a maximal source on the same causal structure",
+  "argument_id": "160f1970-ca36-4d7f-9bb5-1b09810a9f9c",
+  "challenge_module": "TruthCore.Results.Causality.SourceGrades.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SourceGrades.Solution",
+  "theorem": "TruthCore.Results.Causality.SourceGrades.tests",
+  "comparator_config": "results/4f787b12-2a13-4028-bb65-6c6067b76161/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/source-grades.md."
+}

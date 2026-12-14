@@ -129,12 +129,12 @@
       "path": "corpus/statements/excluded-middle.json",
       "status": "repaired",
       "classification": "intentional_abstraction",
-      "finding": "Reviewed scope metadata correction: object-level ExcludedMiddle declaration and legacy floor basis/justification remain unchanged. The serious withholding position targets universal assertion; exact analyst global negation remains an unrefuted logical rival. Disagreement metadata includes that complement. Focused actual-record regression prevents floor-removal from turning instance-denial refutation into proof of global EM. 2026-11-08 type audit: excluded-middle statement links the existing p ∨ ¬p definition instead of administrative self-evident marking; its proposition, binding and self_evident status are unchanged. 2026-12-10 definitional-refutations audit (attempt c2e36b6e, PR-2430 after its challenge): the floor note now also cites the gap thesis a8babb0f stated in NEGATION_2, its scope relative to excluded middle (primeness), and the open exhaustiveness bridge 7e5d2b9e; proposition, binding, basis, justification, disambiguation links and rival list unchanged.",
+      "finding": "Reviewed scope metadata correction: object-level ExcludedMiddle declaration and legacy floor basis/justification remain unchanged. The serious withholding position targets universal assertion; exact analyst global negation remains an unrefuted logical rival. Disagreement metadata includes that complement. Focused actual-record regression prevents floor-removal from turning instance-denial refutation into proof of global EM. 2026-11-08 type audit: excluded-middle statement links the existing p ∨ ¬p definition instead of administrative self-evident marking; its proposition, binding and self_evident status are unchanged. 2026-12-10 definitional-refutations audit (attempt c2e36b6e, PR-2430 after its challenge): the floor note now also cites the gap thesis a8babb0f stated in NEGATION_2, its scope relative to excluded middle (primeness), and the open exhaustiveness bridge 7e5d2b9e; proposition, binding, basis, justification, disambiguation links and rival list unchanged. 2026-12-14 meaning-floor link repair (worker edit authorised by the owner; no independent semantic review yet): definition_ids gains NEGATION_1 (13580a14) and disambiguation_ids gains 12425707 and f71f07d2; proposition, binding, basis, justification, note and rival list unchanged.",
       "before": {
         "sha256": "279edc03ac8141e2a580cefd9c9998f4dd260565e154c5856b4735abdda3eaa8",
         "lean_declaration": "TruthCore.Logic.ExcludedMiddle"
       },
-      "reviewed_sha256": "34fb0ae1925b9540b55e5afd2f45396664914d2afacf3902016463014974ab08"
+      "reviewed_sha256": "f0f55965701caaf35f146b572993a53817f07b6576e7aea6e8ba4332efc249e5"
     },
     {
       "kind": "statements",
@@ -945,6 +945,43 @@
         "lean_declaration": "TruthCore.Case.Catholicism.GodHasClassicalAttributes"
       },
       "reviewed_sha256": "c94acf50614f8c782feabe9b9c7d18d557ede40731e60eecf9add4b52983c96f"
+    },
+    {
+      "kind": "definitions",
+      "id": "13580a14-a567-446f-a3a9-989964217a1d",
+      "path": "corpus/definitions/13580a14-a567-446f-a3a9-989964217a1d.json",
+      "status": "inspected",
+      "classification": "bounded_inspection",
+      "finding": "2026-12-14 meaning-floor link repair: NEGATION_1, Lean's negation of a Lean proposition, now linked from the excluded-middle statement, whose formula p ∨ ¬p is written with it. Record read and left unchanged; its note already names that statement. No independent semantic review of this link yet.",
+      "before": {
+        "sha256": "eca625f87e64ef73b016bb398222242d063b9e34bdabf5ebad2e95776c15c01a",
+        "lean_declaration": "TruthCore.Logic.NegationGapGlut.LogicalNegation"
+      },
+      "reviewed_sha256": "eca625f87e64ef73b016bb398222242d063b9e34bdabf5ebad2e95776c15c01a"
+    },
+    {
+      "kind": "disambiguations",
+      "id": "12425707-e469-5574-b064-4f5e171cfb65",
+      "path": "corpus/disambiguations/excluded-middle-holding-and-assertion.json",
+      "status": "inspected",
+      "classification": "bounded_inspection",
+      "finding": "2026-12-14 meaning-floor link repair: now linked from the excluded-middle statement, which uses its first sense, logical holding (d8e2ed12, the same Lean declaration). Record read and left unchanged. No independent semantic review of this link yet.",
+      "before": {
+        "sha256": "c8a4b7affd6ac22b3ee421037f5d322421c51f105651e93b2b68c1fb548c2672"
+      },
+      "reviewed_sha256": "c8a4b7affd6ac22b3ee421037f5d322421c51f105651e93b2b68c1fb548c2672"
+    },
+    {
+      "kind": "disambiguations",
+      "id": "f71f07d2-95ba-4228-847b-ae0997e1c4bb",
+      "path": "corpus/disambiguations/f71f07d2-95ba-4228-847b-ae0997e1c4bb.json",
+      "status": "inspected",
+      "classification": "bounded_inspection",
+      "finding": "2026-12-14 meaning-floor link repair: now linked from the excluded-middle statement; its resolution already says that statement uses NEGATION_1. Record read and left unchanged. No independent semantic review of this link yet.",
+      "before": {
+        "sha256": "63f2bbe578d13b4aa0bf5b464e1b26e5756f625ccb9a9e43580b658fa1aec524"
+      },
+      "reviewed_sha256": "63f2bbe578d13b4aa0bf5b464e1b26e5756f625ccb9a9e43580b658fa1aec524"
     }
   ],
   "limits": [

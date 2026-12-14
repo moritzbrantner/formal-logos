@@ -145,7 +145,8 @@ export function indexLeanSource(relativeFile: string, text: string): LeanLocatio
 
 /** Source-location metadata only, not proof certification. Declarations and
  * lines were inspected in this exact installed Lean release (Init/WF.lean:60
- * and Init/Prelude.lean:839).
+ * and Init/Prelude.lean:839) and, for the one Mathlib class a statement names,
+ * in the Mathlib revision of lake-manifest.json.
  * An uninspected toolchain gets no guessed location. No library fetch is needed.
  */
 export function pinnedCoreLocations(toolchain: string): LeanLocation[] {
@@ -162,6 +163,13 @@ export function pinnedCoreLocations(toolchain: string): LeanLocation[] {
     line: 839,
     sourceUrl: "https://github.com/leanprover/lean4/blob/v4.35.0/src/Init/Prelude.lean#L839",
     snippet: "Lean core carrier inhabitation typeclass; see the pinned official declaration.",
+  }, {
+    // Mathlib at the revision in lake-manifest.json for this toolchain.
+    name: "MeasurableSingletonClass",
+    file: "Mathlib/MeasureTheory/MeasurableSpace/Defs.lean",
+    line: 240,
+    sourceUrl: "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/MeasureTheory/MeasurableSpace/Defs.lean#L240",
+    snippet: "Mathlib typeclass: every singleton of the space is measurable; see the pinned declaration.",
   }];
 }
 

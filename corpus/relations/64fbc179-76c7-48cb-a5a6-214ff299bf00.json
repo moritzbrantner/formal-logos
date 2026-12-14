@@ -1,0 +1,10 @@
+{
+  "id": "64fbc179-76c7-48cb-a5a6-214ff299bf00",
+  "label": "Feedback tests the limit of exposing the weak return",
+  "subject_kind": "result",
+  "subject_id": "e9cbd2e7-dfdc-46cb-8f7e-ab4073a72ed1",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "e25ee66e-7fe1-4b83-9add-8a2c7f8efe3e",
+  "note": "Even a direct supplied contribution can escape every such deletion test in a system with feedback."
+}

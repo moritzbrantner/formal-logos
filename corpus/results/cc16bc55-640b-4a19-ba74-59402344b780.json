@@ -1,0 +1,11 @@
+{
+  "id": "cc16bc55-640b-4a19-ba74-59402344b780",
+  "label": "A NECESSARY_2 CONCRETE_6 individual from presence with exceptions to ancestry",
+  "argument_id": "8d9a5cba-9069-4785-a9da-959e803a2a30",
+  "challenge_module": "TruthCore.Results.Explanation.AncestryExceptions.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestryExceptions.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestryExceptions.fromPresence",
+  "comparator_config": "results/cc16bc55-640b-4a19-ba74-59402344b780/comparator.json",
+  "status": "solution-present",
+  "description": "In the auxiliary graph add a loop at each exception to give ancestry there. A source outside the exception set stays a source. The target still belongs to every solution. Existence facts retain their truth at every world. Apply the argument from actual concrete existence. The loops have no explanatory role in the original profile."
+}

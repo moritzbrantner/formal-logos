@@ -1,0 +1,10 @@
+{
+  "id": "505fab23-570c-4e26-a190-3515fcfaafac",
+  "label": "Test the shared exercise requirement on alternating roots (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "29074f44-aade-4835-8676-4decc7b713e7",
+  "rule": "Compare the pairs with the same single objects and the same outward powers",
+  "meaning": "Give each bearer both separate operations and one bearer a further operation concerning both objects. Check identity, capacity and joint admissibility on this assignment.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

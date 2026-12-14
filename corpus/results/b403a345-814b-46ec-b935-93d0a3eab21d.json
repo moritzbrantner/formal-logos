@@ -1,0 +1,11 @@
+{
+  "id": "b403a345-814b-46ec-b935-93d0a3eab21d",
+  "label": "Keep only the contributors in a derivation for existence",
+  "argument_id": "c8435a76-668b-4ea5-ada5-fd5ab8b32be9",
+  "challenge_module": "TruthCore.Results.Explanation.JointExistence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.JointExistence.Solution",
+  "theorem": "TruthCore.Results.Explanation.JointExistence.ofJoint",
+  "comparator_config": "results/b403a345-814b-46ec-b935-93d0a3eab21d/comparator.json",
+  "status": "solution-present",
+  "description": "Apply full_supply to the derivation that includes enablers. Keep the truth of earlier existence facts."
+}

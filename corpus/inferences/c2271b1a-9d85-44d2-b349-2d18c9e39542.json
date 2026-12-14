@@ -1,0 +1,10 @@
+{
+  "id": "c2271b1a-9d85-44d2-b349-2d18c9e39542",
+  "label": "Test what the menus of actual grounds demand of roots (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "d404e9c3-6bc2-4c46-82ef-e846bc03f836",
+  "rule": "Check singleton paths and singleton populations",
+  "meaning": "A root triggers nothing. A chain from it must stop there. A singleton containing it is admissible and, under reflexivity and thinning, contains an accessible population. Apply overlap and amalgamation to this restriction.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

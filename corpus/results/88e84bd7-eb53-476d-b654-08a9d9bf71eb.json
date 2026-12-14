@@ -1,0 +1,11 @@
+{
+  "id": "88e84bd7-eb53-476d-b654-08a9d9bf71eb",
+  "label": "Invariant realization from selection at one fixed input",
+  "argument_id": "4ad7d53c-3b61-4e97-a418-30b342623ac7",
+  "challenge_module": "TruthCore.Results.Explanation.ValueSelection.Inputs.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueSelection.Inputs.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueSelection.Inputs.invariantOfFixedInput",
+  "comparator_config": "results/88e84bd7-eb53-476d-b654-08a9d9bf71eb/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional on equal lower sets, REALIZATION_LAW_2 and selection of a maximal candidate from a fixed input as in FixedInput. At each world every symmetry of the value order preserves realization."
+}

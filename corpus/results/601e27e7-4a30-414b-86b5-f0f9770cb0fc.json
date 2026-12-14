@@ -1,0 +1,11 @@
+{
+  "id": "601e27e7-4a30-414b-86b5-f0f9770cb0fc",
+  "label": "Derive possible coexistence of roots along population paths",
+  "argument_id": "93961028-9506-4857-bef9-60c4e480ab4c",
+  "challenge_module": "TruthCore.Results.Causality.PopulationPaths.Challenge",
+  "solution_module": "TruthCore.Results.Causality.PopulationPaths.Solution",
+  "theorem": "TruthCore.Results.Causality.PopulationPaths.together",
+  "comparator_config": "results/601e27e7-4a30-414b-86b5-f0f9770cb0fc/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/population-paths.md."
+}

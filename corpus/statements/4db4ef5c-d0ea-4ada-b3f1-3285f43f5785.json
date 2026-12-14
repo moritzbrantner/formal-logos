@@ -1,0 +1,12 @@
+{
+  "id": "4db4ef5c-d0ea-4ada-b3f1-3285f43f5785",
+  "label": "Here and at accessible worlds each true existence fact has its bearer",
+  "paraphrase": "OPEN analyst premise. At w and at every world accessible from w, for every individual x, if the designated existence fact of x is true there, x exists there. It allows omissions. No reflexivity is assumed.",
+  "lean_declaration": "TruthCore.Explanation.ExistenceDesignation.SoundAt",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ]
+}

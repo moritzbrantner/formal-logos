@@ -1,0 +1,13 @@
+{
+  "id": "94881356-a307-40e6-bafe-9789b43bf11c",
+  "label": "Obtain a ground for each contingent individual by the last edge (inference)",
+  "input_statement_ids": [
+    "6ff7aeda-82ad-4f80-958a-9f4400463f92",
+    "75974d26-9483-4e1b-81a9-693a90ee9d0f"
+  ],
+  "output_statement_id": "c71c068c-bbae-5ed5-a99d-70b155c8d239",
+  "rule": "Inspect the path to the contingent individual",
+  "meaning": "A path from a necessary God to an actual contingent concretum cannot have length zero. The same individual cannot both exist and fail to exist at the witness world. The last edge gives the required ground.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

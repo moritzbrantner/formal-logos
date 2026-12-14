@@ -1,0 +1,11 @@
+{
+  "id": "4f407f13-1e87-4ceb-bcb8-7454020ebe18",
+  "label": "Find a NECESSARY_2 actual individual by compactness",
+  "argument_id": "0c033301-e5d2-4753-a183-11b6203aaede",
+  "challenge_module": "TruthCore.Results.Causality.CompactSuppliers.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactSuppliers.Solution",
+  "theorem": "TruthCore.Results.Causality.CompactSuppliers.individual",
+  "comparator_config": "results/4f407f13-1e87-4ceb-bcb8-7454020ebe18/comparator.json",
+  "status": "solution-present",
+  "description": "The condition is applied to candidates present here. See docs/notes/compact-suppliers.md."
+}

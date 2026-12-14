@@ -1,0 +1,12 @@
+{
+  "id": "0abff48f-b3bd-462d-8318-dcaf8095bb90",
+  "label": "Loss of supply strengthens transmission of the mark of bearer existence",
+  "subject_kind": "statement",
+  "subject_id": "2799c3f0-7281-495b-8cda-1b59c313ae9d",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "40a50663-b63b-4315-b282-c03d8168e874",
+  "verification_result_id": "eb1bfb64-4edd-459e-81c1-cb0306a935ab",
+  "strictness_result_id": "84b8b55f-1102-4d97-9d8a-f9d9893b2187",
+  "note": "Same labels, records, stops, token occurrences and world assignment. Both exercise records active separate the converse."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8188f6f8-1291-4c9a-a2db-3d53d9889b87",
+  "label": "A maximal candidate has a finite set of concrete members",
+  "term": "a maximal candidate has a finite set of concrete members (FiniteTop)",
+  "basis": "stipulative",
+  "definition": "Some maximal candidate has a finite set of members satisfying the supplied concrete predicate. The set may be empty. There is no bound on the other candidates.",
+  "note": "Analyst formulation for #2145. Application to the ranking of populations remains open. See docs/notes/value-overlap.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueOverlap.FiniteTop",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "6f1b9a55-01d5-5894-95fc-f067077e2bda"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

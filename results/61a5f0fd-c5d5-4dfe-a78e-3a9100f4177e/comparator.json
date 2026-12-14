@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.SharedOrigins.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SharedOrigins.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.SharedOrigins.available"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

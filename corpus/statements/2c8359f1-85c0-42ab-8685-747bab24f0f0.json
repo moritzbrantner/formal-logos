@@ -1,0 +1,21 @@
+{
+  "id": "2c8359f1-85c0-42ab-8685-747bab24f0f0",
+  "label": "At least one actual concrete ground remains when the recipient remains",
+  "paraphrase": "Analyst premise. For every actual concrete individual with an actual concrete ground at w and every accessible world v where that individual exists, at least one of its actual concrete grounds at w exists at v. The ground may vary and need not ground the recipient at v.",
+  "lean_declaration": "TruthCore.Causality.RetainedGround.Retention",
+  "definition_ids": [
+    "ab37eef3-2d52-4be1-b0dc-aa3540563903",
+    "1620ba7e-edb9-56c4-bd02-3ece55903b1c",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ]
+}

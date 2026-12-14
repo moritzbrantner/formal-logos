@@ -1,0 +1,15 @@
+{
+  "id": "cc7b6f76-6540-4b13-a3a4-59c3aaf8c28b",
+  "label": "Inclusion in every solution by summing the accounts outside it (inference)",
+  "input_statement_ids": [
+    "6f9195ba-1798-414d-8700-341f8bb2b4ed",
+    "a737616c-7a55-4247-87d0-0fa7073def72",
+    "15d6427f-4db6-460d-852d-bc4e683cb17c",
+    "2d5ca1b3-4190-481c-9ff6-59eca75bf988"
+  ],
+  "output_statement_id": "e3912d37-19c6-435e-a352-c7c638da4168",
+  "rule": "Sum the bounds on accounts lacking inclusion in every solution.",
+  "meaning": "Consider those accounts whose bearers lack inclusion in every solution. They have no permitted inputs. They receive no units from an account whose bearer belongs to every solution. Internal transfers cancel. Total separate output there is bounded by the total for other receipts and stock. Hence some account with output above zero has a bearer included in every solution. Its existence fact meets the target conditions.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

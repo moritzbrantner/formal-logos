@@ -1,0 +1,10 @@
+{
+  "id": "673ad696-4d75-4d01-9200-2d657f87eae3",
+  "label": "Test the inference from sensitivity to corrected harms to apprehension",
+  "subject_kind": "argument",
+  "subject_id": "b5688cc2-e6aa-4d68-97f4-a2b50f3bd917",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+  "note": "A rule acting on the underlying readings can recommend inclusion or omission at fixed weights. A rule restricted to the visible priority reports loses that ability across the test cases. The difference concerns access to the grounds and leaves the cognition criterion open."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ee9e6a62-7c21-491e-804f-1db6a567b6a0",
+  "label": "Independent suppliers of one effect under the connected rival",
+  "premise_statement_ids": [
+    "18561596-1269-53ff-8505-c56e4348e335",
+    "b4987085-f7b0-4031-a795-364873d3c216",
+    "eb88842a-1dc7-5632-a0e0-556eec39864a",
+    "2f9fb010-8ead-47fb-82d6-b5c36847193a"
+  ],
+  "conclusion_statement_id": "30f355a4-f4c4-4972-a788-022278442d13",
+  "inference_ids": [
+    "ffdec661-cbdc-4a1f-967f-e6622b4020e5"
+  ],
+  "meaning": "The maximum is connected to a bearer whose esse it does not cause. Composition prevents a forward edge out of the set consisting of the maximum and those it supplies. Connectivity forces an edge into the set. Its target differs from the maximum by exclusion. The two suppliers cannot have a common ancestor because the maximum has no incoming edge and composition would put the other supplier in the set.",
+  "definition_ids": [
+    "6a2a5507-835e-455e-a239-bdc97de69f96",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "822c9912-2313-584b-b2b7-77031da20107",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "ad844320-77ce-5786-96d7-4b02f874269d",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "f64856c0-6d2c-5c5d-97ef-9895039d8c27",
+    "7439c292-82a4-530d-8144-a61a6c21f502",
+    "a0a9e610-979f-476d-834e-7616343d4863"
+  ],
+  "disambiguation_ids": [
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1",
+    "4b02d34a-9226-5009-9ac2-3b52f4222b21",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "1aef8986-ed29-564f-9803-d812d2ff63e1",
+    "4f1d0cf6-88ba-59e3-814d-01450c2bf282",
+    "34ddfede-ff4d-59ad-9882-4bcb490df9bb",
+    "54f33165-05df-5205-807a-04154b5fd6ad",
+    "896d4cb9-3c62-5230-a499-f23feae9d204"
+  ],
+  "strong_version_needed": {
+    "b4987085-f7b0-4031-a795-364873d3c216": "The boundary argument uses arbitrary links between bearers. PerSeComposition requires a further classification of the downstream link."
+  }
+}

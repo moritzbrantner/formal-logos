@@ -1,0 +1,11 @@
+{
+  "id": "2a40d548-9d80-4654-b0bf-7ad477b45f84",
+  "label": "Test the same lost outputs under a path, a brute target and a value explanation",
+  "argument_id": "84d1b734-2602-416f-98d5-3156d010eeb8",
+  "challenge_module": "TruthCore.Results.Explanation.EndpointLoss.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.EndpointLoss.Solution",
+  "theorem": "TruthCore.Results.Explanation.EndpointLoss.controls",
+  "comparator_config": "results/2a40d548-9d80-4654-b0bf-7ad477b45f84/comparator.json",
+  "status": "solution-present",
+  "description": "When the shared condition also fails it can stand in for the donor as a reason for realization. When it remains, only the donor is left among the lost candidates for realization. See docs/notes/endpoint-loss.md."
+}

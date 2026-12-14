@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.SignalGuidance.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.SignalGuidance.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.SignalGuidance.comparison"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": "9429cd6e-f55c-4acf-98a7-b6606d3584cb",
+  "label": "Local descent from one contingent existence fact when there is any",
+  "paraphrase": "OPEN analyst premise. The designated fact for an individual says that the individual exists at a world. Agreement with existence there is a separate premise. One such fact is earlier than a given one if a path of one or more reasons at w leads from the first to the second. If there is a contingent existence fact at w, some such fact admits well-founded descent among existence facts under this order and every existence fact earlier than it is true at w. The paths may include other facts. No truth requirement applies here to those other facts.",
+  "lean_declaration": "TruthCore.Explanation.LocalDescent.LocalDescentAt",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

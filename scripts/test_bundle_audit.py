@@ -12,14 +12,14 @@ from corpus_ids import legacy_uuid  # noqa: E402
 class BundleAuditTest(unittest.TestCase):
     def test_exact_live_record_coverage(self):
         audit = bundle_audit.check()
-        self.assertEqual(len(audit['records']), 71)
+        self.assertEqual(len(audit['records']), 74)  # excluded middle links NEGATION_1 and two disambiguations (2026-12-14)
         self.assertIn(legacy_uuid('definition', 'DEF-EXCLUDED-MIDDLE-LOGICAL-HOLDING'),
                       {row['id'] for row in audit['records'] if row['kind'] == 'definitions'})
         self.assertEqual(sum(row['kind'] == 'statements' for row in audit['records']), 21)
 
     def test_all_specialization_and_consumer_scope(self):
         audit = bundle_audit.check(audit=json.loads(bundle_audit.AUDITS[1].read_text()))
-        self.assertEqual(len(audit['records']), 153)  # DEF-POTENCY left the scope (#2350 re-links)
+        self.assertEqual(len(audit['records']), 156)  # DEF-POTENCY left the scope (#2350 re-links); excluded-middle links added three (2026-12-14)
         expected_records = {
             legacy_uuid('definition', 'DEF-INDEPENDENT-POTENCY'),
             legacy_uuid('disambiguation', 'DISAMB-POTENCY'),

@@ -1,0 +1,11 @@
+{
+  "id": "42be3799-b94b-4b5b-9057-6c92e34de99f",
+  "label": "Locate the named individual at a root and exclude its absence elsewhere",
+  "argument_id": "fc015918-5988-4c88-9666-28b0e07851fd",
+  "challenge_module": "TruthCore.Results.Causality.NamedNecessity.Challenge",
+  "solution_module": "TruthCore.Results.Causality.NamedNecessity.Solution",
+  "theorem": "TruthCore.Results.Causality.NamedNecessity.necessary",
+  "comparator_config": "results/42be3799-b94b-4b5b-9057-6c92e34de99f/comparator.json",
+  "status": "solution-present",
+  "description": "The premise of a named individual remains explicit. This result gives existence at accessible worlds of that same individual. See docs/notes/named-necessity.md."
+}

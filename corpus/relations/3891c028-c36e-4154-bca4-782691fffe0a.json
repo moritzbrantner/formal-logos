@@ -1,0 +1,10 @@
+{
+  "id": "3891c028-c36e-4154-bca4-782691fffe0a",
+  "label": "Test whether two signal items suffice for guidance with a fixed presumption for inclusion",
+  "subject_kind": "argument",
+  "subject_id": "584d4dbe-444c-47c9-a0a2-c06fe6a358cd",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+  "note": "The profile satisfies the condition on favouring in the cognition criterion under the stated interpretation. Two items suffice for formal realization. Apprehension and the value of the proposed order remain open."
+}

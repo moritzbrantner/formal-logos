@@ -1,0 +1,11 @@
+{
+  "id": "7baa9e86-5b05-421e-b081-85f271ba60f1",
+  "label": "From a self question to grasp of a true content",
+  "argument_id": "c8715bd7-e4b8-4eb4-8eaf-2302aaf62b5d",
+  "challenge_module": "TruthCore.Results.Causality.SelfQuestion.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SelfQuestion.Solution",
+  "theorem": "TruthCore.Results.Causality.SelfQuestion.capacity",
+  "comparator_config": "results/7baa9e86-5b05-421e-b081-85f271ba60f1/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/self-question.md."
+}

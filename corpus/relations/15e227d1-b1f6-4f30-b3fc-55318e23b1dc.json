@@ -1,0 +1,10 @@
+{
+  "id": "15e227d1-b1f6-4f30-b3fc-55318e23b1dc",
+  "label": "Exercise and finite coverage test compact sets of direct grounds",
+  "subject_kind": "argument",
+  "subject_id": "22666d30-6e08-4a16-919f-f1719a36f513",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "c137c07b-0da4-4dda-af9d-97f50ce1ddca",
+  "note": "The recipient stays fixed when the extra point stops supplying it."
+}

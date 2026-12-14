@@ -1,0 +1,33 @@
+{
+  "id": "82a49931-738e-443b-bfd9-1fc5811ec0e6",
+  "label": "Does positive individual worth require anyone when some combinations are unavailable?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "8828e960-a161-497d-b5ae-3e6d8608687e",
+    "72b709be-c320-4a86-8279-78b4b2235890",
+    "b29544e1-1e73-4830-990c-ff9c0b2a9145",
+    "5669c89a-bd97-4d65-8ed5-d6831d7baab4",
+    "83d86830-8af0-4208-9923-7ccf2f726c0b",
+    "3bb96ee8-9d38-4d7e-8b60-41429305a2c4",
+    "7bd74f56-0c3e-40df-9081-5b01e14cba6d",
+    "9f8b41e8-453d-4918-973b-eae372ebea77",
+    "998da545-2d61-401b-b711-6536b09f6651"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Analyst test for #2145 X1. With all populations of at most k members, accurate membership, `Positive` and `Priority`, an individual belongs to every maximum when at most k have an equal or higher rank. REALIZATION_LAW_2 and existence through realization then give presence everywhere. For the converse at a world, exclusive realization and accessible exchanges of equals suffice. Repeating the same tied pair throughout can leave a necessary member with no member shared by all maxima. See docs/notes/value-capacity.md.",
+  "blocker": "Positive contributions leave the bare account available with equal ranks. Even a higher individual rank can fail to secure priority when the other two achieve a further good together. Test whether any proposed bound applies to whole populations and whether the effect of replacing one member survives changes of companions.",
+  "evidence": [
+    "4fa72fe6-6dec-4337-9589-a2499fb72b6e",
+    "5b9b5a78-1af9-4cc9-ad3a-434fa9746210"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

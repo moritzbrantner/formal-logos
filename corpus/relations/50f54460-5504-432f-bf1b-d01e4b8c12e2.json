@@ -1,0 +1,10 @@
+{
+  "id": "50f54460-5504-432f-bf1b-d01e4b8c12e2",
+  "label": "Identify paths common in their endpoints across all fitting relations in ancestry",
+  "subject_kind": "argument",
+  "subject_id": "7cd35001-7815-43fb-a636-c9220a3ad6c3",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "note": "The test asks whether the records require a path from the same candidate fact under every resolution."
+}

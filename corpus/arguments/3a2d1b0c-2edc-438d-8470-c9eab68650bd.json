@@ -1,0 +1,16 @@
+{
+  "id": "3a2d1b0c-2edc-438d-8470-c9eab68650bd",
+  "label": "Test all roster conditions preserved by adding individuals",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "5011171e-dce3-4f77-8bf7-858dd3f372a1",
+  "inference_ids": [
+    "79ddad55-d395-44f5-ad7c-5465d7a4c4ef"
+  ],
+  "meaning": "An extension must include every member of the accessible roster and someone from the starting world. The fourth world meets this demand. It cannot witness the detector without the additional individual.",
+  "definition_ids": [
+    "8b7a7509-586a-4106-8d74-d01d3ba1519f",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

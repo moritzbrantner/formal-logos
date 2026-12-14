@@ -1,0 +1,10 @@
+{
+  "id": "b3fd4df2-11d5-41f4-b6dd-af20c4cd1b9f",
+  "label": "Test the discrimination required by responsiveness to the additional preference",
+  "subject_kind": "argument",
+  "subject_id": "7348e98c-113e-4857-8f44-633c7ca3c9bc",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+  "note": "The formal profile test in the cognition criterion allows both tasks. Reading the extra preference as value and the recommendation as the source's own favouring remains open. No apprehension is assigned."
+}

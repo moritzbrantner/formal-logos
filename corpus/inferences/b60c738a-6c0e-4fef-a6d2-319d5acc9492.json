@@ -1,0 +1,10 @@
+{
+  "id": "b60c738a-6c0e-4fef-a6d2-319d5acc9492",
+  "label": "Test joint absence and local supply (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "eb40e1f2-0bd7-43b3-88f5-dc3d767a5001",
+  "rule": "Compare the assignments",
+  "meaning": "Test each choice of open sets on the same family over the natural numbers and vary the available populations in the finite models.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

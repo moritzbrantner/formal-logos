@@ -1,0 +1,11 @@
+{
+  "id": "ef46e1a4-5a04-48ec-9ffa-d5c9c7206b11",
+  "label": "Find one member of a compact set in all accessible populations",
+  "argument_id": "739a757b-affa-4240-9bb9-279243346098",
+  "challenge_module": "TruthCore.Results.Causality.CompactSuppliers.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactSuppliers.Solution",
+  "theorem": "TruthCore.Results.Causality.CompactSuppliers.witness",
+  "comparator_config": "results/ef46e1a4-5a04-48ec-9ffa-d5c9c7206b11/comparator.json",
+  "status": "solution-present",
+  "description": "A classical bridge from NECESSARY_17 to NECESSARY_2 for compact sets of individuals. See docs/notes/compact-suppliers.md."
+}

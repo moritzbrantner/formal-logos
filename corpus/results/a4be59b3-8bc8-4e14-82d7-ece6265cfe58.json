@@ -1,0 +1,11 @@
+{
+  "id": "a4be59b3-8bc8-4e14-82d7-ece6265cfe58",
+  "label": "A loss on other reasons reveals a preference under the fit premise",
+  "argument_id": "37045d9a-9f6d-46ec-a097-727972de74fe",
+  "challenge_module": "TruthCore.Results.Causality.SustainedAttention.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SustainedAttention.Solution",
+  "theorem": "TruthCore.Results.Causality.SustainedAttention.preference",
+  "comparator_config": "results/a4be59b3-8bc8-4e14-82d7-ece6265cfe58/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst derivation. See docs/notes/sustained-attention.md."
+}

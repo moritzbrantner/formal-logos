@@ -1,0 +1,16 @@
+# Analyst formulation for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.RootAlternation"
+results = "TruthCore.Results.Explanation.RootAlternation.Coverage.Naming"
+
+[[argument]]
+id = "GOD_4 exists from an actual root and grounding paths at esse"
+theorem = "godExists"
+premises = ["dc397705-d727-419e-92f9-65d44e1ff15d", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "86efed1a-f353-5b5d-9431-df7fc643ace1", "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7", "0436de86-6579-53f2-9ff5-2111ba44ebae", "ba3f021c-9089-4d2c-8d90-841fdf60b4d5", "e4e6b0cd-f61a-5605-a302-573c67cf063a", "7067553d-cad9-5d79-b6b2-912e35051530", "b26c10a0-983d-5a88-aa03-cc601bc1ddc6", "09c6d5f0-d412-5038-85f9-75fffb935727", "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"]
+conclusion = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+axioms = []
+rule = "Identify each maximum at esse with the supplied actual root through paths of grounds."
+meaning = "An actual concrete root is first by the direct rule for simple priority. There is a maximum at esse and every such maximum equals the root, since otherwise a path of grounds would reach the root from a distinct cause. Transfer and the rule about components give the rest of the description. Apply the naming rule to that root."
+description = "Analyst formulation, attribution deferred. The conclusion asserts only that some individual satisfies the naming predicate. No necessity of the root is assumed. See docs/notes/root-alternation.md."
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The maximum argument decides the existence of a higher individual at esse. LocalLogic does not supply this." }
+sense_bridges = [{term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"}]

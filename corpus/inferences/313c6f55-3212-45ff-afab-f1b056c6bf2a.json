@@ -1,0 +1,10 @@
+{
+  "id": "313c6f55-3212-45ff-afab-f1b056c6bf2a",
+  "label": "Test the full nominal description with a composite whole prior to its parts (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "fdc6236c-74f1-407f-953c-98556b6fcae9",
+  "rule": "Transport actual proper parthood and check the description at each world",
+  "meaning": "The whole supports each present atom. Assign the whole higher grades than the atoms in the respects they have. Apply the description test. Every actual root is the whole, so requiring a root without composition blocks the longer description.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

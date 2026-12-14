@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.RootCoexistence.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootCoexistence.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.RootCoexistence.necessary"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

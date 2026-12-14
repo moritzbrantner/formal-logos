@@ -1,0 +1,10 @@
+{
+  "id": "85821f6e-1c88-451e-8806-cb30e26c9f0e",
+  "label": "Identify the subject by whose comparisons also switch the giver’s instruction (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "81780eaf-671b-48a2-88f9-199053209110",
+  "rule": "Compare the alternatives for each subject",
+  "meaning": "By direction, the end switches exactly when the selected bearer of the role of efficient total giving of esse switches. This holds in both comparisons of that bearer. Compare all the answers and then just those apprehended with a cognitive basis.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

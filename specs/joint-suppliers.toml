@@ -1,0 +1,105 @@
+[batch]
+vocab = "TruthCore.Causality.JointSuppliers"
+results = "TruthCore.Results.Causality.JointSuppliers"
+
+[[statement]]
+id = "Each supplier at esse can be active with only upstream bearers active"
+lean = "Isolation"
+definitions = ["d8b19b8f-08eb-4161-80ad-2349813d19a1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4"]
+paraphrase = "For each edge y to x of the actual graph at esse, some allowed row for x includes y and includes only members of the ancestor set of y. That set includes y by the empty path."
+
+[[statement]]
+id = "Each supplier's exercise suffices for the recipient's esse in every allowed row"
+lean = "Individual"
+definitions = ["d8b19b8f-08eb-4161-80ad-2349813d19a1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "800637b5-8f4b-54ea-865d-c4fd444d1632"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4"]
+paraphrase = "For each edge y to x of the actual graph at esse, every allowed row for x in which y is active delivers the esse of x. The test allows other inputs to be active."
+
+[[statement]]
+id = "Delivery at esse retains some actual supplier's exercise"
+lean = "RetainsInput"
+definitions = ["d8b19b8f-08eb-4161-80ad-2349813d19a1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4"]
+paraphrase = "For each bearer with an incoming edge at esse, at least one of its actual suppliers is active in each allowed row delivering its esse. The supplier can vary across rows."
+
+[[statement]]
+id = "Successful exercise rows at esse are closed under intersection"
+lean = "Intersection"
+definitions = ["d8b19b8f-08eb-4161-80ad-2349813d19a1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4"]
+paraphrase = "For each bearer with an incoming edge at esse, the intersection of two allowed rows that each deliver its esse gives an allowed row that also delivers it. Exactly the bearers active in both remain active."
+
+[[statement]]
+id = "With composition, joining at esse amounts to admitting a joint exercise model of the four rules"
+lean = "Realization"
+definitions = ["d8b19b8f-08eb-4161-80ad-2349813d19a1", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "800637b5-8f4b-54ea-865d-c4fd444d1632", "a0a9e610-979f-476d-834e-7616343d4863"]
+disambiguations = ["1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4"]
+paraphrase = "For every profile with composition of actual causes at esse, local joining in its graph holds exactly when some admissibility and delivery assignments allow each supplier to be active within its own ancestry alone and satisfy individual sufficiency, retention of an active supplier and closure of success under intersection. At each recipient with a supplier the record must also be coherent and jointly sufficient."
+
+[[statement]]
+id = "Joint and individual sufficiency on the same plural graph at esse"
+lean = "Control.Tests"
+definitions = ["d8b19b8f-08eb-4161-80ad-2349813d19a1", "800637b5-8f4b-54ea-865d-c4fd444d1632", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "8163859b-95b3-4dd2-8a69-541bd332f32f", "a0a9e610-979f-476d-834e-7616343d4863", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "822c9912-2313-584b-b2b7-77031da20107", "6a2a5507-835e-455e-a239-bdc97de69f96", "5766de66-8a37-5b04-aa65-9eec53319f50", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"]
+disambiguations = ["00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1aef8986-ed29-564f-9803-d812d2ff63e1", "54f33165-05df-5205-807a-04154b5fd6ad", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "a375e21b-420a-5ee5-9e64-c816eacd74d4"]
+paraphrase = "The standing profile realizes all four rules with joining. The plural profile keeps exclusion, composition and connectivity while a maximum shares an effect with a supplier without common ancestry and leaves a bearer to another supplier. Each of four tables of active inputs violates just one rule while retaining coherent, jointly sufficient records for recipients with suppliers. In the table requiring all inputs the two contributors to the recipient are each indispensable and neither suffices individually."
+
+[[argument]]
+id = "Local joining from exercise rows for the same recipient at esse"
+theorem = "joining"
+premises = ["Each supplier at esse can be active with only upstream bearers active", "Each supplier's exercise suffices for the recipient's esse in every allowed row", "Delivery at esse retains some actual supplier's exercise", "Successful exercise rows at esse are closed under intersection"]
+conclusion = "9cd1588d-4416-439e-ac0c-190d46e6b753"
+axioms = []
+rule = "Intersect two rows restricted to the respective upstream bearers"
+meaning = "Apply the four rules to the same actual graph at esse and the same assignments. Each supplier can be active within its own ancestry. Both such rows deliver the same target. Their intersection succeeds and retains a supplier, so that supplier belongs to both ancestries."
+description = "Apply the four rules to the same actual graph at esse and the same assignments. Each supplier can be active within its own ancestry. Both such rows deliver the same target. Their intersection succeeds and retains a supplier, so that supplier belongs to both ancestries. See docs/notes/joint-suppliers.md."
+
+[[argument]]
+id = "Realizing exercise rows from joining and composition at esse"
+theorem = "realization"
+premises = []
+conclusion = "With composition, joining at esse amounts to admitting a joint exercise model of the four rules"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Activate upstream sets and test whether a supplier is active"
+meaning = "Under composition, local joining permits a coherent jointly sufficient interpretation satisfying all four rules. Use rows closed under ancestry and let any active supplier suffice. The reverse implication uses the four rules alone."
+description = "Under composition, local joining permits a coherent jointly sufficient interpretation satisfying all four rules. Use rows closed under ancestry and let any active supplier suffice. The reverse implication uses the four rules alone. See docs/notes/joint-suppliers.md."
+
+[[relation]]
+id = "Test joining by Realizing exercise rows from joining and composition at esse"
+subject_kind = "argument"
+subject_id = "Realizing exercise rows from joining and composition at esse"
+predicate = "tests"
+object_kind = "statement"
+object_id = "9cd1588d-4416-439e-ac0c-190d46e6b753"
+note = "Choosing the rows from joining would return the same premise."
+
+[[argument]]
+id = "Omitting one rule at a time for two suppliers of one esse"
+theorem = "tests"
+premises = []
+conclusion = "Joint and individual sufficiency on the same plural graph at esse"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Check unrestricted rows and a restriction to the actual row"
+meaning = "The connected plural graph has disjoint ancestry and fails joining. Requiring all contributions permits indispensable suppliers. Either contribution can instead suffice. Restriction to one row and unconditional delivery test the remaining rules. The standing graph satisfies all four rules."
+description = "The connected plural graph has disjoint ancestry and fails joining. Requiring all contributions permits indispensable suppliers. Either contribution can instead suffice. Restriction to one row and unconditional delivery test the remaining rules. The standing graph satisfies all four rules. See docs/notes/joint-suppliers.md."
+
+[[argument.research_comparisons]]
+target_statement_id = "9cd1588d-4416-439e-ac0c-190d46e6b753"
+rival_statement_id = "30f355a4-f4c4-4972-a788-022278442d13"
+sense_definition_id = "8163859b-95b3-4dd2-8a69-541bd332f32f"
+outcome = "model-witnessed"
+conditions = "Exclusion of a distinct cause of a maximum, composition and connectivity. Each omission retains the other three exercise rules and joint sufficiency."
+scope = "One plural profile at esse with the same four actual bearers, edges and grades in all omissions."
+coverage = "The four specified tables only."
+exclusivity = "Each fails a different rule. No general partition of causal possibilities is assumed."
+witness = "Control.Tests on MaximumCausation.Control.plural with unrestricted rows requiring every input or one input or none, and the actual row alone requiring every input."
+next_step = "Find a reason specific to esse to require individual sufficiency and the intersection rule."
+
+[[relation]]
+id = "Test joining by Omitting one rule at a time for two suppliers of one esse"
+subject_kind = "argument"
+subject_id = "Omitting one rule at a time for two suppliers of one esse"
+predicate = "tests"
+object_kind = "statement"
+object_id = "9cd1588d-4416-439e-ac0c-190d46e6b753"
+note = "The four omissions keep the shared effect without common ancestry on the same graph."

@@ -1,0 +1,14 @@
+{
+  "id": "2ecad2dd-37b6-46b2-93d7-034d333a5865",
+  "label": "Find one member of a compact set in all accessible populations (inference)",
+  "input_statement_ids": [
+    "390ac3ab-48ec-596e-9890-4d2364e81cf9",
+    "09e9333a-d596-5ee1-99ce-80f1bad4a0ba",
+    "9cb198a1-5f9b-477f-bf32-b2946be5b777"
+  ],
+  "output_statement_id": "d2c61b91-e521-46bd-afaa-cb5e54440862",
+  "rule": "Intersect closed populations against a compact set",
+  "meaning": "If the compact set were disjoint from the intersection, it would be disjoint from one population. There is at least one accessible population and any two contain an accessible population. The common member is concrete because there is an accessible world.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

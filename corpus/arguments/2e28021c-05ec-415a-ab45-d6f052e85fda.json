@@ -12,6 +12,7 @@
   ],
   "meaning": "A distinct incoming edge already witnesses the consequent. If the selected witness is diagonal, the explicit bridge gives either another incoming cause or a CAUSE_4 diagonal. The origin exclusion removes the latter; the proof leaves the original efficient self-edge intact.",
   "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
     "05dc1385-d245-5137-bf8b-dbdb1d3d9a7a",
     "69c0b23e-54c7-57a1-871f-839c6e5514c6",
     "d8e2ed12-8089-5202-ae51-e807cf611c76"

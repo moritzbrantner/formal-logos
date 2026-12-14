@@ -1,0 +1,11 @@
+{
+  "id": "f24293d0-273c-43f4-993c-57fe6d19e42c",
+  "label": "Derive necessary immediate supply from the maximum and direct grounding at esse",
+  "argument_id": "5b11ca59-de9b-462b-918d-6f19b386b982",
+  "challenge_module": "TruthCore.Results.Causality.DirectRootSupply.Challenge",
+  "solution_module": "TruthCore.Results.Causality.DirectRootSupply.Solution",
+  "theorem": "TruthCore.Results.Causality.DirectRootSupply.supply",
+  "comparator_config": "results/f24293d0-273c-43f4-993c-57fe6d19e42c/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+}

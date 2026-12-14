@@ -1,0 +1,16 @@
+{
+  "id": "646af0ef-57a6-4d7f-a941-0c5f59711a3a",
+  "label": "Exclude the three represented limitations of a necessary actual root (inference)",
+  "input_statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "cb1cdea9-eb6c-578c-8008-84e0d4107fd3",
+    "ca07cae9-6102-564e-a7fd-efb013744b3d",
+    "d7741cdc-881b-5bda-85ce-d70223162f78",
+    "86efed1a-f353-5b5d-9431-df7fc643ace1"
+  ],
+  "output_statement_id": "6c37be2d-578b-5248-93b3-80fa32585e62",
+  "rule": "Exclude each limitation by actual roothood",
+  "meaning": "A composite would have a distinct cause of its esse, giving actual concrete support. Distinct represented esse and essence would imply composition. A distinct predecessor under simple priority would also supply actual concrete support. The same root and its accessible existence are retained.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

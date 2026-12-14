@@ -1,0 +1,10 @@
+{
+  "id": "e770c8f3-bb4d-4bec-82ae-0ce2117f9514",
+  "label": "Check the condition on nonempty removals where ordinary determination fails (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "7bf8443b-cd74-467e-8c09-ccbd156c05fd",
+  "rule": "Test the eligible targets of the successor chain.",
+  "meaning": "Every node has an incoming arrow. Thus even the singleton containing zero covers the empty set of sources reaching each target. With no permitted sets to check an eligible target suffices.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

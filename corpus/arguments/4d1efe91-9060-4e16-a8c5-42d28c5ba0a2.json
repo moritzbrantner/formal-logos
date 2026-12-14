@@ -15,6 +15,7 @@
   ],
   "meaning": "Sibling of GOD-MAXIMAL-FROM-CAUSING with the instance at esse of 'more such' (formal reading, same MoreIn) in place of the unrestricted premise, which that proof uses only at esse. Let g be GOD_4 and y another being. g causes y's being, so g is more in being than y and so has being. If some z were more in being than g, then z = g contradicts asymmetry, and z distinct from g is caused to be by g, so g is more in being than z, again against asymmetry. Each premise except excluded middle is needed in a checked interpretation (omission models); control 5 is a model with a God that causes another's being. Conditional consequence only; no premise is established.",
   "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
     "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
     "211a6432-8b8f-53ed-85e3-75173bb15b24",
     "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",

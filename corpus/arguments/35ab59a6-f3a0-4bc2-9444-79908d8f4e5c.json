@@ -1,0 +1,20 @@
+{
+  "id": "35ab59a6-f3a0-4bc2-9444-79908d8f4e5c",
+  "label": "Test finite sequences against bounds on the states of the whole program",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "081bdf00-2127-443d-a859-15f3a4f53881",
+  "inference_ids": [
+    "5b8cf6f2-0d7d-4ba9-98ba-e57644903a9c"
+  ],
+  "meaning": "Replace any history by a short one reaching the same states in both procedures. Without the bounds take the procedure of the language restricted to the tested lengths. A later withdrawal can give a different answer.",
+  "definition_ids": [
+    "19deb631-a8e0-48e1-ac5e-c755c94762b7",
+    "2d12e637-4a2b-44a9-8178-52272554eaf4",
+    "996a16e5-253c-4953-aa7b-0561fd71b707",
+    "ec66dff1-81d6-4fbd-beaa-de1845a871ec"
+  ],
+  "disambiguation_ids": [
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5"
+  ],
+  "sense_mixing_control": true
+}

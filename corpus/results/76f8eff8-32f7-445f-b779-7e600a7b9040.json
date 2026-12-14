@@ -1,0 +1,11 @@
+{
+  "id": "76f8eff8-32f7-445f-b779-7e600a7b9040",
+  "label": "From active single objects and shared exercise to a record of actual pairs",
+  "argument_id": "668676cd-ece0-40ab-bfe6-7183e0f3b2d9",
+  "challenge_module": "TruthCore.Results.Causality.StableExercise.Challenge",
+  "solution_module": "TruthCore.Results.Causality.StableExercise.Solution",
+  "theorem": "TruthCore.Results.Causality.StableExercise.bySingles",
+  "comparator_config": "results/76f8eff8-32f7-445f-b779-7e600a7b9040/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/stable-exercise.md."
+}

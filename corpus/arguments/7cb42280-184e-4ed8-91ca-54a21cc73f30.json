@@ -1,0 +1,38 @@
+{
+  "id": "7cb42280-184e-4ed8-91ca-54a21cc73f30",
+  "label": "Test joint absence and local supply",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "eb40e1f2-0bd7-43b3-88f5-dc3d767a5001",
+  "inference_ids": [
+    "b60c738a-6c0e-4fef-a6d2-319d5acc9492"
+  ],
+  "meaning": "Test each choice of open sets on the same family over the natural numbers and vary the available populations in the finite models.",
+  "definition_ids": [
+    "216b85b7-a406-48c4-93af-da75caa05421",
+    "3e18234a-b88c-41d1-b532-68f2448feabd",
+    "8ce9ceed-2bc5-4f56-b756-0e4ae75caf64",
+    "935227a1-cba2-4c65-95d1-f23f9d338289",
+    "97f4cd1b-254e-4592-9e25-cdbc2040fad4",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "cd28a512-8eb1-44c0-852d-8bf352ed73d7",
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd",
+    "dc35c796-3edb-49a4-b74d-d5b1f65dc419",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "f43fc8c7-d415-48e6-aca6-50936838528f"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ]
+}

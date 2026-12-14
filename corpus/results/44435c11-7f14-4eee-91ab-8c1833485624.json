@@ -1,0 +1,11 @@
+{
+  "id": "44435c11-7f14-4eee-91ab-8c1833485624",
+  "label": "Test the population rules with the two intermediaries of the fork",
+  "argument_id": "fd9f6886-f872-408b-9527-296234c9a0ef",
+  "challenge_module": "TruthCore.Results.Causality.RootRequirements.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootRequirements.Solution",
+  "theorem": "TruthCore.Results.Causality.RootRequirements.alternationTest",
+  "comparator_config": "results/44435c11-7f14-4eee-91ab-8c1833485624/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/population-requirements.md."
+}

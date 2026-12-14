@@ -1,0 +1,23 @@
+{
+  "id": "e08c31c5-f0fb-46d7-bd78-2b02ed698ac1",
+  "label": "How actual records can support a test by loss of an input",
+  "paraphrase": "Suppose each admitted record has true members and effect here and preserves truth from all members to effect at each accessible world. For each tested pair of accessible world and output true here, suppose some admitted record has this effect, keeps all its enablers there and has only candidate contributors that are actual reasons for this output. Then every tested loss of an output has some candidate reason lost at the same world.",
+  "lean_declaration": "TruthCore.Explanation.EndpointLoss.RecordTest",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "9cf0d91a-6cd2-41cf-900c-0b01a4307540",
+    "29aabc0d-9921-4105-9fa9-d0024b5e650a",
+    "e97e0325-d2be-457a-b502-7361c0aa390e",
+    "8601e320-77e3-4768-8e2b-c5a07133e285"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "f5949cc0-0e69-4037-9739-db7319d956b9",
+  "label": "Compare the material restriction with an intellectual source of the same producer",
+  "argument_id": "f9314037-8a88-45ca-bb2b-d323017e8fb6",
+  "challenge_module": "TruthCore.Results.Logic.NamingAssent.Challenge",
+  "solution_module": "TruthCore.Results.Logic.NamingAssent.Solution",
+  "theorem": "TruthCore.Results.Logic.NamingAssent.test",
+  "comparator_config": "results/f5949cc0-0e69-4037-9739-db7319d956b9/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst comparison, attribution deferred. See docs/notes/naming-assent.md.",
+  "research_comparisons": [
+    {
+      "target_statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+      "rival_statement_id": "5b8f638c-1c4d-4b71-98c5-2753836a82d7",
+      "sense_definition_id": "18945900-2de0-5040-bdab-26268f257684",
+      "outcome": "model-witnessed",
+      "conditions": "On the negative side the only thinker is the material producer. Impose recognition of Described and require maximality and intellect of any bearer of GOD_4.",
+      "scope": "One causal interpretation with four individuals and the same necessary root.",
+      "coverage": "The specified pair, with every predicate satisfying the stated conditions.",
+      "exclusivity": "The two accounts differ on intellect at the source. No claim to cover all accounts.",
+      "witness": "The cause of the thinker satisfies GOD_1 on both sides. The naming rule fails on the material restriction side.",
+      "next_step": "Determine whether producing the thinker requires intrinsic intellectual power in the source."
+    }
+  ]
+}

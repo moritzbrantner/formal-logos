@@ -1,0 +1,14 @@
+{
+  "id": "91fec1d2-0c7b-4ce6-932e-e1fe63875d29",
+  "label": "Reasons other than existence for a favouring at a also explain why a exists",
+  "paraphrase": "OPEN analyst bridge. Take any favouring profile φ held by the selected individual a. Every fact distinct from the existence fact of a that explains at w the fact that a has φ also explains at w the existence fact of a. The supplied fact map gives the fact that a has φ. Identity of that fact with the existence fact would suffice. Only the transfer of reasons is required.",
+  "lean_declaration": "TruthCore.Explanation.ValueIndependence.FavouringReasonsExplainExistence",
+  "definition_ids": [
+    "abd8cfa4-1887-47d5-86cc-e0f6092e4ded",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

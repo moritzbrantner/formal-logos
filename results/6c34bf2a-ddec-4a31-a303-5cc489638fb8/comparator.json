@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.SustainedAttention.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SustainedAttention.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.SustainedAttention.limits"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

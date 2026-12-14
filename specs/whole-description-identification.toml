@@ -1,0 +1,17 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Causality.WholeDescription"
+results = "TruthCore.Results.Causality.WholeDescription.Identification"
+
+[[argument]]
+id = "28cc75d3-5b16-4298-8c0f-b175b6ee68a5"
+label = "A concrete GOD_4 at every accessible world by naming the same necessary root"
+theorem = "necessary"
+premises = ["9939c857-1e7a-43bc-934d-434ad582d5ca", "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"]
+conclusion = "6ff7aeda-82ad-4f80-958a-9f4400463f92"
+axioms = []
+comparator_theorems = ["simple"]
+rule = "Identify the named witness with the root"
+meaning = "The naming rule includes the necessary actual root in GOD_4. Keep that individual, its concreteness and its existence here and at every accessible world."
+description = "Conditional on the description result and the open naming rule. See docs/notes/whole-description.md."
+sense_bridges = [{term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"}]

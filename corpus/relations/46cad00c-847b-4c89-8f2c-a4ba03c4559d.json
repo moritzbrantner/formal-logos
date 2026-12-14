@@ -1,0 +1,10 @@
+{
+  "id": "46cad00c-847b-4c89-8f2c-a4ba03c4559d",
+  "label": "Test the distinction between states for evidence and items for signals",
+  "subject_kind": "argument",
+  "subject_id": "b5435a45-bbf4-404f-ac2f-e42bfb596d90",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "3b40009e-1c56-4cce-86ba-1980fd2cb9a7",
+  "note": "The profile in the companion test meets the formal condition on favouring in the cognition criterion. Revising it requires distinguishing episodes even though two items suffice for the signals. No apprehension follows from the test."
+}

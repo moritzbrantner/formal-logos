@@ -1,0 +1,9 @@
+{
+  "id": "b3435aeb-85f0-430d-b686-92cc404f2368",
+  "label": "Each singleton is measurable",
+  "term": "measurable singletons",
+  "basis": "stipulative",
+  "lean_declaration": "MeasurableSingletonClass",
+  "definition": "For each point of the supplied space the set containing that point alone belongs to the measurable sets.",
+  "note": "Analyst use of the Mathlib class. On a finite space this allows a probability for every subset."
+}

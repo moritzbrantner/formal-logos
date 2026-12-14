@@ -1,0 +1,26 @@
+{
+  "id": "b244f17b-f2bf-43d9-ad73-ad2eebb837f3",
+  "label": "Can finite evidence distinguish an existence source from a positive boundary?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "e3912d37-19c6-435e-a352-c7c638da4168",
+    "15d6427f-4db6-460d-852d-bc4e683cb17c",
+    "6f9195ba-1798-414d-8700-341f8bb2b4ed",
+    "a737616c-7a55-4247-87d0-0fa7073def72",
+    "2d5ca1b3-4190-481c-9ff6-59eca75bf988",
+    "303110e3-6384-475e-92ce-5620aaa5efd8",
+    "ae3725a7-4adf-4f89-a7dc-4a47fbb720bc",
+    "d516423a-662c-4d37-b3b6-92d4635b787c"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Sum the accounts whose bearers lack inclusion in every solution. No units enter this set from other panel accounts. Under coverage and the restriction to sources, the total separate output there cannot exceed the bound on other receipts and stock. Output above the bound for the whole panel therefore gives a target with inclusion in every solution. At fixed internal transfers and output, an allowance for outside receipts or stock and a permitted input at a recipient each leave a rival when one of the additional tests is missing. See docs/notes/boundary-evidence.md.",
+  "evidence": [
+    "9c702dab-b99a-4a12-bd7e-703041678ee6",
+    "c9b9b55b-91e6-42d0-bab3-f7679394270a",
+    "34b44f73-e397-45fb-8159-8e12c1d2bf1e",
+    "b647e4b1-d2a0-49b6-9870-5bffa16af839"
+  ],
+  "blocker": "Choosing a panel after accepting a source provides no new evidence. The test needs a unit fixed independently of the conclusion for which an earlier reason for existence requires the bearer to cover all transfers from receipts and stock. Copying one item to several recipients does not have this property.",
+  "workers": [{"role": "author", "provider": "codex", "model": "gpt-6", "date": "2026-12-12"}]
+}

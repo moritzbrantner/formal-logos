@@ -1,0 +1,16 @@
+{
+  "id": "94797e40-627d-49ee-a9a0-1619bcd3f1fa",
+  "label": "A common root and an infinite chain with compact population and closed ancestry",
+  "paraphrase": "Analyst model. In the successor chain with one additional direct ground of every member, the open sets of the space with this extra point give a compact actual population and closed ancestry. Actual grounding is acyclic and every member has a finite path from a root. The full control for this model holds, including failure of well-foundedness.",
+  "lean_declaration": "TruthCore.Causality.CompactAncestry.LimitTest",
+  "definition_ids": [
+    "b1d43ba2-1cb5-42f3-bd9a-8bbabb2301ed",
+    "65650aa3-608f-423f-a7ec-97958f557cd8",
+    "ea94e8dd-6f08-4099-9032-d302dd799a4e",
+    "38b9012a-472b-4544-a271-16d22b25c9ac",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

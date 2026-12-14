@@ -1,0 +1,10 @@
+{
+  "id": "fe07f79f-5461-434f-bcb2-752edef7f94d",
+  "label": "Test the GOD_1 to GOD_4 naming rule with a material thinker",
+  "subject_kind": "argument",
+  "subject_id": "f9314037-8a88-45ca-bb2b-d323017e8fb6",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+  "note": "Keep the first ten inputs of 4fa57ac9 fixed including the causal rule."
+}

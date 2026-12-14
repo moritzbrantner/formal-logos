@@ -1,0 +1,10 @@
+{
+  "id": "90b2b9c1-cf0a-47bb-8a4d-fe7ffe13cfef",
+  "label": "Test four omissions from descent among shared individuals (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "7e3d43f3-b99d-4a89-b51d-f8077004d824",
+  "rule": "Compare finite models and an ascent without end",
+  "meaning": "Replace the population, vary which root is present, remove the only ground or leave a chain of grounds after loss of the root. Apply the descent inference to exclude the required start in the last case.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

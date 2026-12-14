@@ -1,0 +1,22 @@
+{
+  "id": "ce0d4ffa-5dd0-491b-9de6-b5dee72c4121",
+  "label": "An independent stand-in for an absent input requires a reason for the favouring",
+  "paraphrase": "OPEN analyst bridge. For every bearer b with a favouring profile φ, if at any scenario a candidate is no present input and b neither contains (CONTAINED_IN_1) nor produces its stand-in, then at w some fact distinct from the existence fact of b explains the fact that b has φ. The supplied fact map gives that latter fact. The reason need not be the item or name it. This includes even a candidate for which the profile makes no comparison.",
+  "lean_declaration": "TruthCore.Explanation.ValueIndependence.IndependentItemRequiresReason",
+  "definition_ids": [
+    "abd8cfa4-1887-47d5-86cc-e0f6092e4ded",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "fae7bbb8-931c-4a95-9f44-1d59921d1c83",
+    "b28d7e04-694b-442b-a42b-65f39190956f",
+    "c917dda9-f382-48fa-8cc1-a0b9e609c164",
+    "b71adcba-9430-4c3b-a87e-60471247d2dd",
+    "fcfb7a8b-1373-4437-89c3-b7893d850031",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "4c3751a6-6b32-47f2-89c4-d094dabe5613"
+  ]
+}

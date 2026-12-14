@@ -1,0 +1,11 @@
+{
+  "id": "e9467abd-28aa-436e-b3e6-176488f12f89",
+  "label": "Compare the instructions of the source and the supporter",
+  "argument_id": "132fbd1b-01d5-408c-8644-39fec49b8b34",
+  "challenge_module": "TruthCore.Results.Causality.EndSetting.Challenge",
+  "solution_module": "TruthCore.Results.Causality.EndSetting.Solution",
+  "theorem": "TruthCore.Results.Causality.EndSetting.tests",
+  "comparator_config": "results/e9467abd-28aa-436e-b3e6-176488f12f89/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/end-setting.md."
+}

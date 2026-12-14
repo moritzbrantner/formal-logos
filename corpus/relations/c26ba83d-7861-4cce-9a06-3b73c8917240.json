@@ -1,0 +1,10 @@
+{
+  "id": "c26ba83d-7861-4cce-9a06-3b73c8917240",
+  "label": "Find a missing contributor by testing the effect of an actual record in ancestry",
+  "subject_kind": "argument",
+  "subject_id": "83f67277-7101-480e-8b94-bb9add1c1189",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "note": "This supplies the local link from actual explanatory records to the use of loss as evidence."
+}

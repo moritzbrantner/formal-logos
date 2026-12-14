@@ -1,0 +1,24 @@
+{
+  "id": "c456e691-22ba-47ef-ab41-d4b70eebe761",
+  "label": "Possible absence without any given finite set of newcomers",
+  "paraphrase": "Analyst formulation. For each actual concrete individual that can be absent, and each finite set of concrete candidates absent here, some accessible world lacks both the individual and all members of that set. The world may vary with the set.",
+  "lean_declaration": "TruthCore.Causality.RootReplacement.Avoid",
+  "definition_ids": [
+    "cd28a512-8eb1-44c0-852d-8bf352ed73d7",
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "3e18234a-b88c-41d1-b532-68f2448feabd",
+    "935227a1-cba2-4c65-95d1-f23f9d338289"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e"
+  ]
+}

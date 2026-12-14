@@ -39,15 +39,17 @@ definitions = ["DEF-THOUGHT-OCCURRENCE", "Occurrence to existence through an epi
 paraphrase = "OPEN analyst representation bridge: for every occurring thought episode, the selected existence predicate holds of its representative. Applying this to the actual world requires its existence extension and a faithful representation of the episodes. Attribution deferred."
 
 [[statement]]
-id = "Some candidate exists in the supplied interpretation"
+id = "Some candidate EXISTS_3 in the supplied interpretation"
 lean = "SomeExistent"
-definitions = ["Occurrence to existence through an episode representative"]
+definitions = ["Occurrence to existence through an episode representative", "f3777d41-654c-4238-bead-19c84ae79465"]
+disambiguations = ["620f1cde-0f67-5ecd-a96c-2851588725d5"]
 paraphrase = "The supplied existence predicate has a member. No concreteness, causality, modal necessity or real-world applicability is asserted."
 
 [[statement]]
-id = "Nothing exists in the supplied interpretation"
+id = "Nothing EXISTS_3 in the supplied interpretation"
 lean = "NothingExistsIn"
-definitions = ["Occurrence to existence through an episode representative"]
+definitions = ["Occurrence to existence through an episode representative", "f3777d41-654c-4238-bead-19c84ae79465"]
+disambiguations = ["620f1cde-0f67-5ecd-a96c-2851588725d5"]
 paraphrase = "No candidate satisfies the supplied existence predicate. This allows an inhabited type of candidates with empty existence extension."
 
 [[statement]]
@@ -118,7 +120,7 @@ meaning = "Take an agent making the assertion, then an occurring thought realizi
 id = "Selected existence from thought occurrence and representation"
 theorem = "existenceFromOccurrence"
 premises = ["STMT-COGITO-THOUGHT-OCCURS", "Every occurring thought has an existing representative in the interpretation"]
-conclusion = "Some candidate exists in the supplied interpretation"
+conclusion = "Some candidate EXISTS_3 in the supplied interpretation"
 rule = "Existential witness transport"
 meaning = "Select an occurring thought, then its representative. The open episode-to-existence bridge supplies that same candidate's membership in the existence extension. Combined with the assertion route this defeats the scoped emptiness denial under all three premises. An actual-world application needs the intended existence extension and the same representation contract. Concrete population needs a further concreteness bridge."
 
@@ -158,10 +160,10 @@ note = "Exact negation on the same episode domain and the same occurrence and ph
 [[relation]]
 id = "Empty existence is the exact alternative to populated existence"
 subject_kind = "statement"
-subject_id = "Nothing exists in the supplied interpretation"
+subject_id = "Nothing EXISTS_3 in the supplied interpretation"
 predicate = "alternative_to"
 object_kind = "statement"
-object_id = "Some candidate exists in the supplied interpretation"
+object_id = "Some candidate EXISTS_3 in the supplied interpretation"
 note = "Exact negation for the same candidate domain and existence extension."
 
 [[relation]]
@@ -188,7 +190,7 @@ subject_kind = "argument"
 subject_id = "Selected existence from thought occurrence and representation"
 predicate = "refutes"
 object_kind = "statement"
-object_id = "Nothing exists in the supplied interpretation"
+object_id = "Nothing EXISTS_3 in the supplied interpretation"
 note = "Under the representation premise, the occurring episode's representative is in the same candidate domain and existence extension as the denial."
 
 [[relation]]

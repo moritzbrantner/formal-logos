@@ -1,0 +1,16 @@
+{
+  "id": "ab37eef3-2d52-4be1-b0dc-aa3540563903",
+  "label": "At least one actual concrete ground remains when the recipient remains",
+  "term": "At least one actual concrete ground remains when the recipient remains",
+  "definition": "For every individual satisfying ActualConcrete at w with at least one incoming edge in ActualConcreteGround at w and every accessible world v where that individual exists, at least one of its grounds in ActualConcreteGround at w exists at v. The ground may vary and need not ground the recipient at v.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RetainedGround.Retention",
+  "definition_ids": [
+    "1620ba7e-edb9-56c4-bd02-3ece55903b1c",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "note": "Analyst formulation. See docs/notes/retained-ground.md."
+}

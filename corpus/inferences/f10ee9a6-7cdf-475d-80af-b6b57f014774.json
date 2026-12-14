@@ -1,0 +1,12 @@
+{
+  "id": "f10ee9a6-7cdf-475d-80af-b6b57f014774",
+  "label": "Connect accessible populations by a common smaller population (inference)",
+  "input_statement_ids": [
+    "09e9333a-d596-5ee1-99ce-80f1bad4a0ba"
+  ],
+  "output_statement_id": "10e44618-b49c-4bcc-8f25-fa82d207eb88",
+  "rule": "Construct a path with two steps",
+  "meaning": "Pass through a population contained in both, traversing the first inclusion backwards.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

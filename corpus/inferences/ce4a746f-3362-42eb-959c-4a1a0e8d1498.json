@@ -1,0 +1,10 @@
+{
+  "id": "ce4a746f-3362-42eb-959c-4a1a0e8d1498",
+  "label": "Compare the independent inputs in the separate gift and joint rows (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "347c9db5-280a-417c-8bfa-8b829caf7209",
+  "rule": "Trace the productive paths to the power as well as the result",
+  "meaning": "The separate gift supplies an input outside esse by a productive path from the giver. In the joint row that input has supply on its own and the giver reaches the result without reaching the input.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

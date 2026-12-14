@@ -1,0 +1,20 @@
+{
+  "id": "ef53fb5e-5185-4a5f-a3a4-92cbe7b77bff",
+  "label": "No cycle between actual roots through grounds and reasons",
+  "paraphrase": "Open analyst premise. No sequence of one or more arrows between actual roots at w returns to its starting root. An arrow follows zero or more actual concrete grounds to an actual concretum and then one or more reasons from its existence fact to that of the next root.",
+  "lean_declaration": "TruthCore.Explanation.RootAlternation.NoReturn",
+  "definition_ids": [
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "2665e6cb-6cec-4185-a290-ee7f37f662b3",
+    "a9eed088-7f37-401f-8b50-44dc5315a554"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

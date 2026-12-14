@@ -1,0 +1,11 @@
+{
+  "id": "e1e06c36-b6e4-4348-a73c-b8eaed77af45",
+  "label": "Excluding distinct causes at a NECESSARY_2 actual root by grounding their effects",
+  "argument_id": "f7103184-5f4f-4738-9b1e-d4cbb94bccfe",
+  "challenge_module": "TruthCore.Results.Causality.EpisodeGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.EpisodeGround.Solution",
+  "theorem": "TruthCore.Results.Causality.EpisodeGround.protectedRoot",
+  "comparator_config": "results/e1e06c36-b6e4-4348-a73c-b8eaed77af45/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "5a8942cf-7d27-4a43-81ad-a3cc00bf8341",
+  "label": "When reported success favors ancestry over one brute existence fact",
+  "paraphrase": "Compare ancestry for every contingent existence fact against a rival with a brute existence fact for b and ancestry for all the other contingent existence facts. Take targets contingent in both, a common finite distribution of panels and the same conditional probability of a report of success on every target given a panel and its coverage. For each panel this probability with coverage is at least that without coverage. Suppose both likelihoods of the report exceed zero. Their difference d is the sum over panels reaching b of selection probability times the difference between the two conditional values. With initial probability p strictly between zero and one, the posterior equals p exactly when d is zero. It exceeds p with strictly lower expected squared error than retaining p exactly when a panel with selection probability above zero reaches b and has a strictly higher probability of the report with coverage. For a forced choice, the first answer has lower expected error exactly when p times its likelihood L exceeds (1-p) times (L - d). Errors are evaluated at the posterior.",
+  "lean_declaration": "TruthCore.Explanation.AncestryEvidence.EvidenceTest",
+  "definition_ids": [
+    "151b2faf-3d2e-4127-a88b-d199756bfdb6",
+    "a251bc98-6ce9-5066-80c3-b32c3fdfe5c7",
+    "c89d6b19-0d84-5124-8289-99f130113c74",
+    "fad6a806-713b-5318-8309-488af704d614",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

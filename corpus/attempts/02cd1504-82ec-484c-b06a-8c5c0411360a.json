@@ -1,0 +1,33 @@
+{
+  "id": "02cd1504-82ec-484c-b06a-8c5c0411360a",
+  "label": "Does a finite path from a root require an end to every regress?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "a9a13d38-2b4e-4a0b-9549-875e5af10e20",
+    "37553aef-0c29-47f0-869a-465fa90b9f71",
+    "e16b847f-53f0-4d78-a238-bdf631722584",
+    "5e002319-3828-4de8-96bc-98ebf34072d7",
+    "94797e40-627d-49ee-a9a0-1619bcd3f1fa",
+    "5f61cabc-96e5-40c4-898c-6facdca93845",
+    "b4f5403f-aaf8-4b9e-97fc-b32f7abac9ee",
+    "d5770df2-5877-4d04-a3d9-faf0ae525649"
+  ],
+  "kind": "countermodel",
+  "outcome": "succeeded",
+  "summary": "A common direct ground permits an infinite chain with closed ancestry on a compact population. Without that ground, the located successor chain meets either condition separately. The search could not handle a parameter for the family of open sets. The Lean proofs check the two models directly. See docs/notes/compact-ancestry.md.",
+  "evidence": [
+    "247bdc55-8aaa-4856-a69a-729ab271fa38",
+    "cdc0d29c-e7dd-4dda-8ab9-9719e25ed26a",
+    "4ecf9f49-e93a-462a-b669-4cfe5158bb31",
+    "9e91fcee-b9bc-4229-acb3-8b3fd3881ced"
+  ],
+  "blocker": "A limit of a chain in a larger space need not be an actual concrete ancestor. Identify open sets supported apart from root access and test whether its limits belong to the actual population.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

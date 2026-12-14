@@ -1,0 +1,14 @@
+{
+  "id": "ec032589-8b71-4e5d-93b9-19812dc8579d",
+  "label": "Suspension by worst loss with all three answers still permitted by dominance",
+  "term": "decisions when a search leaves both answers possible",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.AncestrySearch.Unsettled",
+  "definition": "For a fixed claim and set of admitted readings, all three answers survive the two aims of accuracy. For each categorical answer some admitted reading gives it a loss above the loss of giving no answer on every admitted reading. Correct answers cost zero, giving no answer one and errors two.",
+  "definition_ids": [
+    "4585408e-9bf5-4452-969d-ee9028ca9f90",
+    "c5a0af88-1c8f-4c65-9777-6740a1541e53",
+    "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f"
+  ],
+  "note": "Analyst comparison. The rule `DetectorReturn.loss` compares the answer to whether the claim holds in each reading. The detector comparison restricts the readings to a pair. This comparison permits arbitrary sets of readings. See docs/notes/ancestry-search.md."
+}

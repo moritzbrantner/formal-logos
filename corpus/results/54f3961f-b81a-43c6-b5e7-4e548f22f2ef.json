@@ -1,0 +1,11 @@
+{
+  "id": "54f3961f-b81a-43c6-b5e7-4e548f22f2ef",
+  "label": "Test omission at two maxima with mutual causation",
+  "argument_id": "14311046-188b-4038-9ca1-edb515d89dcd",
+  "challenge_module": "TruthCore.Results.Causality.EpisodeDecision.Challenge",
+  "solution_module": "TruthCore.Results.Causality.EpisodeDecision.Solution",
+  "theorem": "TruthCore.Results.Causality.EpisodeDecision.omission",
+  "comparator_config": "results/54f3961f-b81a-43c6-b5e7-4e548f22f2ef/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst diagnostic. Attribution deferred. See docs/notes/direct-root-supply.md."
+}

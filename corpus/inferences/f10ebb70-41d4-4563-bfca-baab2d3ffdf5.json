@@ -1,0 +1,16 @@
+{
+  "id": "f10ebb70-41d4-4563-bfca-baab2d3ffdf5",
+  "label": "Identify a root by the constitutive content of its nature (inference)",
+  "input_statement_ids": [
+    "dc397705-d727-419e-92f9-65d44e1ff15d",
+    "2344542e-8036-5cbe-9dfc-af5e7907cde5",
+    "48d5af1b-7c48-4b7c-89b0-5c5bca0f26ba",
+    "f7ba225e-3f5c-47df-ab15-63daaf16438e",
+    "c85f8d26-2eeb-4333-acc3-c119f2084e8b"
+  ],
+  "output_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "rule": "Recover the same individual from a matching root",
+  "meaning": "Choose a root here. At each accessible world its match has the same essence, hence the same basis of individual identity. Injectivity identifies the two individuals.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

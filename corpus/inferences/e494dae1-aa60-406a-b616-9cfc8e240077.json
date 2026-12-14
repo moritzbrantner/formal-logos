@@ -1,0 +1,10 @@
+{
+  "id": "e494dae1-aa60-406a-b616-9cfc8e240077",
+  "label": "Recover universal ancestry by checking the possible exceptions (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "ca38bdd3-500f-4569-8ce1-2e510ea7c8f5",
+  "rule": "Split on membership in the set witnessing limited ancestry.",
+  "meaning": "Any member of that set belongs to the union of permitted exceptions. At all other individuals the original coverage test suffices. This comparison uses the arena built from the given profile, facts and reasons.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

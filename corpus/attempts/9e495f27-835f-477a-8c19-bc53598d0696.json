@@ -72,12 +72,12 @@
     ],
     "scope": "Excluded middle, witness supply and the choice between assent, denial and suspension on the component route 5cfae543",
     "assessment": "Retain excluded middle for determinate truth conditions. Prefer assent to denial under the stated metaphysics and a calibrated accuracy comparison. Prefer assent to suspension on both aims when warranted inputs yield the positive answer. Withhold an unconditional recommendation. A policy requiring accessible evidence guards against a lucky guess. No support comes from returning the reason through the population argument.",
-    "next_test": "Reopen for evidence of calibration independent of assuming a successful answer, or a bridge from assertibility to truth. Test transfer to the perfections of the same effect next.",
+    "next_test": "Reopen for evidence of calibration independent of assuming a successful answer, or a bridge from assertibility to truth. For transfer start from docs/notes/root-judgment.md#local-assignment-check-on-transfer. Test source responsibility for the producer’s own skill and the applicability of d5a94eb1.",
     "note": "docs/notes/root-judgment.md#decision",
     "reviewed_revision": "c3fb5522ee7b63e1da76eabf97be0c9740530c6b",
     "review": "accepted_qualified",
-    "publication": "published",
-    "evidence": "PR-2460 and docs/reviews/pr-2460.md, qualified re-check of c3fb5522e. Formal revision 2680bb61e. Lean, Comparator, NanoDa, binding and unused-premise checks passed. The application of the comparison stays open.",
+    "publication": "merged",
+    "evidence": "PR-2460 and docs/reviews/pr-2460.md, qualified re-check of c3fb5522e. Formal revision 2680bb61e. Lean, Comparator, NanoDa, binding and unused-premise checks passed. The application of the comparison stays open. PR #2460 merged as d819f2de4 after CI run 49014151394 on 3f299522c. The merge tree matches that head. The follow-up assignment check 5b5e80fc1 remains local, reviewed through f66f82935.",
     "supersedes": "None. The earlier assessment of passive receptivity concerns a different use of excluded middle. The original assertion comparison survives with a limitation on selective proof markers."
   }
 }

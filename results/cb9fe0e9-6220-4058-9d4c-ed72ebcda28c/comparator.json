@@ -1,0 +1,9 @@
+{
+  "challenge_module": "TruthCore.Results.Logic.CredentialPriority.Challenge",
+  "solution_module": "TruthCore.Results.Logic.CredentialPriority.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Logic.CredentialPriority.controls"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}

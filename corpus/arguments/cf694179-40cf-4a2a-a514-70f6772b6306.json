@@ -1,0 +1,24 @@
+{
+  "id": "cf694179-40cf-4a2a-a514-70f6772b6306",
+  "label": "Local descent gives inclusion in every solution of the transmission rule",
+  "premise_statement_ids": [
+    "9429cd6e-f55c-4acf-98a7-b6606d3584cb"
+  ],
+  "conclusion_statement_id": "e3912d37-19c6-435e-a352-c7c638da4168",
+  "inference_ids": [
+    "a7f9dcc9-a228-43bd-ab07-a10b5705bc33"
+  ],
+  "meaning": "At the contingent starting fact of local descent, if any, the restricted order admits a path from a source. The transmission equation puts this source and each successive individual on the path into every solution. Keep the same truth requirement for all earlier existence facts.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

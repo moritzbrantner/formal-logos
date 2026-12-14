@@ -1,0 +1,12 @@
+{
+  "id": "df826e27-b1f9-4d0a-9a6f-a84c1015209b",
+  "label": "Subtraction here gives finite avoidance (inference)",
+  "input_statement_ids": [
+    "022a9a8e-8ff9-49c1-9002-0b3f742dc31d"
+  ],
+  "output_statement_id": "c456e691-22ba-47ef-ab41-d4b70eebe761",
+  "rule": "Keep the same accessible world",
+  "meaning": "Use the same world with no new individual for each finite set.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

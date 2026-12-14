@@ -1,0 +1,10 @@
+{
+  "id": "c0ca3f65-f45c-47f5-8c63-89c172a9ef66",
+  "label": "Assess the premises and conclusion of the mediated argument",
+  "subject_kind": "argument",
+  "subject_id": "12a71da8-3481-4421-83cb-7b0349576028",
+  "predicate": "tests",
+  "object_kind": "argument",
+  "object_id": "4fa57ac9-9bb8-4f3d-bad8-fa49d71e194a",
+  "note": "Each event is the corresponding premise of this argument, including excluded middle and the full naming bridge."
+}

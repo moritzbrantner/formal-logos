@@ -1,0 +1,38 @@
+{
+  "id": "30c97134-3338-4ea8-83b4-f21270e59ffd",
+  "label": "Test actual naming and classical attributes against variation in presence",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "b622e7a3-935d-4fef-8414-da5cf1302e5e",
+  "inference_ids": [
+    "fd81814a-af12-4774-b751-7366821e3c43"
+  ],
+  "meaning": "Check the naming argument at the selected world and identify every God with the source in the supplied signature. Whether that source exists at the other world decides the two modal claims. Apply both directions of the grounding comparison.",
+  "definition_ids": [
+    "2665e6cb-6cec-4185-a290-ee7f37f662b3",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "822c9912-2313-584b-b2b7-77031da20107",
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "f830795a-b5d8-5f9f-800d-2f3d1f443a0a",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "d980bbd2-1a96-564c-bc0d-4065d7786715",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "e86ef332-e32e-4714-b34e-2295d3cc4a21",
+    "eb96d3f9-3c9a-45b5-9fd3-62a5f5ccafbd",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "205a39c3-915d-5fe4-8076-a9ff91329e08",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ]
+}

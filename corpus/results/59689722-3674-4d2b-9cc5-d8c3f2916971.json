@@ -1,0 +1,11 @@
+{
+  "id": "59689722-3674-4d2b-9cc5-d8c3f2916971",
+  "label": "Compare preservation of wisdom with actual self knowledge",
+  "argument_id": "50bf4c0d-15b2-47d1-bb3f-fb64e8262093",
+  "challenge_module": "TruthCore.Results.Causality.SelfQuestion.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SelfQuestion.Solution",
+  "theorem": "TruthCore.Results.Causality.SelfQuestion.tests",
+  "comparator_config": "results/59689722-3674-4d2b-9cc5-d8c3f2916971/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/self-question.md."
+}

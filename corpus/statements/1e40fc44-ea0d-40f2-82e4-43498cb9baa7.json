@@ -1,0 +1,19 @@
+{
+  "id": "1e40fc44-ea0d-40f2-82e4-43498cb9baa7",
+  "label": "Grasp of both answers excludes a requirement of truth for each",
+  "paraphrase": "Analyst formulation. Given two opposed answers about the bearer, access to one and access to its opposite, a bearer that is its own esse and has the selected determination cannot be restricted to apprehending only correct contents about itself.",
+  "lean_declaration": "TruthCore.Causality.SelfQuestion.Cost",
+  "definition_ids": [
+    "6ac2a56c-3bdc-4060-bbe4-a81d8246ca95",
+    "0e16a4b7-aa3b-4884-81b4-b38cfb6316c2",
+    "af55c2fd-c7b6-49a7-988f-1b04bf06a974",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5",
+    "ee620fc3-118f-4279-89b8-c9bfa70cac34",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "04d7652c-25df-46b0-8bef-2b619664855b",
+    "5dc08b95-ca15-52ab-b8cd-2b558e9a13f7"
+  ],
+  "disambiguation_ids": [
+    "e3357539-06c0-4b22-a646-f9452848b6a9"
+  ]
+}

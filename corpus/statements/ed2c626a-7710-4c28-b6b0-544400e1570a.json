@@ -1,0 +1,12 @@
+{
+  "id": "ed2c626a-7710-4c28-b6b0-544400e1570a",
+  "label": "An equivariant selector gives a maximal candidate at some fixed input",
+  "paraphrase": "OPEN analyst premise. For every symmetry of the ranking, a one-to-one map of the inputs onto themselves is supplied. Selection after this map gives the image of the original selection under the symmetry. At least one input giving a maximal candidate is fixed by all these maps.",
+  "lean_declaration": "TruthCore.Explanation.ValueSelection.Inputs.FixedInput",
+  "definition_ids": [
+    "92659621-336e-4c5a-86f7-e79198a2dd06",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "af3c27e5-bc8d-4451-91ea-f38d3d55959b",
+    "578df098-de9e-4e44-86f9-0299825fa7c6"
+  ]
+}

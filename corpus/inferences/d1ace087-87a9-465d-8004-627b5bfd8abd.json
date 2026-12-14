@@ -1,0 +1,10 @@
+{
+  "id": "d1ace087-87a9-465d-8004-627b5bfd8abd",
+  "label": "Vary the reasons and the location of items at the same necessary concrete root (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "a89e177a-569f-4356-b5b2-9893279f4d59",
+  "rule": "Check the locus and the reasons on one ranking with two maximal populations",
+  "meaning": "The maximal populations share a member. Apply valueNecessitated and check actual grounding. Use the inner and realm rows of axiarchicControls with the same favouring. Rank the reason relation and inspect the reasons for the common member and for its favouring for every setting of the two switches.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

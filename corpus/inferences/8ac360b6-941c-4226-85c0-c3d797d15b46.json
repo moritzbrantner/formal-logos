@@ -1,0 +1,18 @@
+{
+  "id": "8ac360b6-941c-4226-85c0-c3d797d15b46",
+  "label": "From joint grasp of who gives esse to NOESIS_2 (inference)",
+  "input_statement_ids": [
+    "8bc0c8d1-9fb3-4947-b066-1db84689c3b4",
+    "191395d0-e3ac-4aea-bff5-77dd437993b9",
+    "44e39691-9c30-4d4e-8a7d-254f18a3ec97",
+    "721c403d-0f4a-46c1-83da-6ce4c402127d",
+    "d3d9cd29-00ae-4c69-ae40-14b15d454bbf",
+    "67e8878d-5f00-4934-bb22-a013f709cb90",
+    "bbc437f6-e702-40f8-bf4a-9cbe8a43bd4e"
+  ],
+  "output_statement_id": "00d02e10-d650-4ef8-a061-1d4b25d15964",
+  "rule": "Identify the giver by both restrictions",
+  "meaning": "Transfer supplies the selected determination in the source. By fidelity the source meets both restrictions. Their intersection admits at most one candidate. Integration supplies grounded apprehension and reference identifies the object.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

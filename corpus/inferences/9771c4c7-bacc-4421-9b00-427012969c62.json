@@ -1,0 +1,13 @@
+{
+  "id": "9771c4c7-bacc-4421-9b00-427012969c62",
+  "label": "Identify the GOD_1 maximum with the root meeting the proposed GOD_4 criterion (inference)",
+  "input_statement_ids": [
+    "f70d202f-d440-4ac0-ad83-4fe475c419c0",
+    "5d922417-d33e-4ba9-950f-46de55e9c8a3"
+  ],
+  "output_statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+  "rule": "Identify two witnesses by uniqueness of the maximum at esse",
+  "meaning": "The witness to Described is maximal at esse. Every candidate meeting the full nominal description is the only such maximum. Transport recognition of the witness along their equality.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

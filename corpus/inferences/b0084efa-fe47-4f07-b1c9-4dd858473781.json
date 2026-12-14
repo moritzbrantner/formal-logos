@@ -1,0 +1,16 @@
+{
+  "id": "b0084efa-fe47-4f07-b1c9-4dd858473781",
+  "label": "Necessity of the actual root from subtraction at the base (inference)",
+  "input_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "7ab0ddcb-cf48-5457-bee7-b6ea9c13b6b1",
+    "a2f4b6f0-3d86-45f4-845d-1aa4b1808f7d",
+    "bba0b10d-2b87-40f5-94f4-2d02aa1f9a08",
+    "022a9a8e-8ff9-49c1-9002-0b3f742dc31d"
+  ],
+  "output_statement_id": "d516423a-662c-4d37-b3b6-92d4635b787c",
+  "rule": "Take a world with no newcomer",
+  "meaning": "If the unique actual root could be absent then some world without it would contain only actual concrete individuals among its concrete population. Its local root would also be a root here, contrary to uniqueness.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

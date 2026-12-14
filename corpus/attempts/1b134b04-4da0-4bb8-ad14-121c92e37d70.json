@@ -1,0 +1,34 @@
+{
+  "id": "1b134b04-4da0-4bb8-ad14-121c92e37d70",
+  "label": "Can a stage supply its own contribution while receiving others?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "e3912d37-19c6-435e-a352-c7c638da4168",
+    "3e8f021c-f958-4658-b022-e9de0c759561",
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6",
+    "ef6ba28b-9f42-4798-b939-69429cb34216",
+    "9429cd6e-f55c-4acf-98a7-b6606d3584cb",
+    "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+    "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "2aa97789-8e53-4662-9e37-3690fbfe19db"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Local descent implies inclusion at one contingent existence fact in every solution of the transmission equation with inputs at the sources, given a contingent existence fact. Keep truth of earlier existence facts. This suffices in place of local descent in the ancestry route to necessary concrete existence and, with the support path premise, a necessary actual root. In one profile every contingent existence fact has a regress despite the path from a source to the selected fact. In the successor profile, giving each k a separate contribution determines that contribution at k and below while transmission from sources leaves every stage undecided. The omission search could not represent truth in the arena. See docs/notes/contribution-descent.md.",
+  "evidence": [
+    "b512fc73-a31b-43ac-b0dc-95eea447f9f8",
+    "02ea5861-a15a-4c7a-9d8c-ae7855623812",
+    "b647e4b1-d2a0-49b6-9870-5bffa16af839",
+    "663d6bb6-7950-4e35-aa74-4f0240483a5f"
+  ],
+  "blocker": "The equation tests whether the admitted paths trace some contribution to an input. An account can instead accept the whole assignment as primitive, or require jointly sufficient reasons. Test whether any proposed explanation of existence has to identify such a contribution and whether a recipient can provide an input of its own in that same respect.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "f7e8c108-ba5b-478b-aab9-a5dcb3a9f2e8",
+  "label": "Test the exception bound and the paths surviving each exclusion",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "7c4ddcba-e3ae-41d8-a210-f808122e4f95",
+  "inference_ids": [
+    "24c285f3-d43b-43e5-a201-99a3ea78d7fb"
+  ],
+  "meaning": "The least solutions yield distinct sources. Conversely at least one of the two sources remains an input and gives a path in each test. Each gap in the region is a source in the restricted graph. Apply the result on connected graphs with upstream confluence.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "822c9912-2313-584b-b2b7-77031da20107",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "f64856c0-6d2c-5c5d-97ef-9895039d8c27",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "7430abf2-542f-4dea-a3b8-5c276125c827",
+  "label": "Independent suppliers of one effect under the connected rival",
+  "argument_id": "ee9e6a62-7c21-491e-804f-1db6a567b6a0",
+  "challenge_module": "TruthCore.Results.Causality.MaximumCausation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.MaximumCausation.Solution",
+  "theorem": "TruthCore.Results.Causality.MaximumCausation.sharedEffect",
+  "comparator_config": "results/7430abf2-542f-4dea-a3b8-5c276125c827/comparator.json",
+  "status": "solution-present",
+  "description": "For the chosen maximum the proof finds a shared effect distinct from the bearer outside its set. The conclusion says only that some maximum shares an effect with a supplier with no common ancestor. See docs/notes/maximum-causation.md."
+}

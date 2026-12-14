@@ -1,0 +1,12 @@
+{
+  "id": "86bcfb93-03e2-4a8b-83da-9185c787bf56",
+  "label": "Grounding paths imply a ground at each actual concrete effect",
+  "subject_kind": "statement",
+  "subject_id": "ba3f021c-9089-4d2c-8d90-841fdf60b4d5",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "66697f2b-a1df-4b4c-8a8a-9fee29b59df4",
+  "verification_result_id": "58242285-add2-448f-af0f-7a2ad2928b30",
+  "strictness_result_id": "3e67ec08-085f-4467-b36e-d99df41e28f1",
+  "note": "The stimulus has no outgoing grounding edge. The subject grounds the episode."
+}

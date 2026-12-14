@@ -1,0 +1,11 @@
+{
+  "id": "616e08bb-27ef-482c-91de-e05219f7a278",
+  "label": "Exclusive realization from selection at one fixed input",
+  "argument_id": "74fc7340-2a2d-4a69-a1ff-3cef35d898ce",
+  "challenge_module": "TruthCore.Results.Explanation.ValueSelection.Inputs.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueSelection.Inputs.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueSelection.Inputs.exclusiveOfFixedInput",
+  "comparator_config": "results/616e08bb-27ef-482c-91de-e05219f7a278/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional on equal lower sets, REALIZATION_LAW_2 and selection of a maximal candidate from a fixed input as in FixedInput. At each world at most one candidate is realized."
+}

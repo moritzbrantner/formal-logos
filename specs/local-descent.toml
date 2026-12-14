@@ -1,0 +1,73 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.LocalDescent"
+results = "TruthCore.Results.Explanation.LocalDescent"
+
+[[statement]]
+id = "Local descent from one contingent existence fact when there is any"
+lean = "LocalDescentAt"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+paraphrase = "OPEN analyst premise. The designated fact for an individual says that the individual exists at a world. Agreement with existence there is a separate premise. One such fact is earlier than a given one if a path of one or more reasons at w leads from the first to the second. If there is a contingent existence fact at w, some such fact admits well-founded descent among existence facts under this order and every existence fact earlier than it is true at w. The paths may include other facts. No truth requirement applies here to those other facts."
+
+[[statement]]
+id = "Local descent with two infinite chains and its failure in two other profiles"
+lean = "DescentControls"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "e8523a80-d3e5-4c00-a168-63ad37471b27", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "1b8baf77-84fa-5513-a138-7fa14840dd87", "e1ff44df-ed97-5990-8424-1abd720f23ea", "baddf770-36bf-542f-bb3c-2297342d5452"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "7507d645-874d-5434-add8-2f49c2801d36"]
+paraphrase = "Analyst tests at world false. In each profile existence facts agree with existence everywhere, a contingent existence fact obtains and the ancestry and support path requirements hold. In the first profile reasons are factive and 0 grounds 1. Descent among existence facts holds at the contingent existence fact of 2 even though descent among all reasons fails there. Descent among existence facts fails at the contingent existence fact of 3. There is a necessary actual root. The other profiles lack local descent and a necessary concrete individual. One has a regress of factive reasons. In the other, reasons are well-founded but the existence fact of individual `true` is false and is a reason for the contingent existence fact of individual `false`."
+
+[[argument]]
+id = "Local descent from factivity and well-founded reasons"
+theorem = "ofGlobal"
+premises = ["b0a92232-c0e9-4436-a4ed-86b76b131f83"]
+conclusion = "Local descent from one contingent existence fact when there is any"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Restrict nonempty paths of reasons to existence facts."
+meaning = "Well-foundedness of reasons at w gives accessibility under nonempty paths between existence facts at each individual. Factivity on the first step of a path gives truth at w of its first fact."
+
+[[argument]]
+id = "Necessary concrete existence by local descent"
+theorem = "necessaryConcrete"
+premises = ["dfee0762-9fc0-401b-bdec-11e74a3763d6", "Local descent from one contingent existence fact when there is any", "a96fb7a4-e612-4e87-9df9-aee60b13bb3d", "ef6ba28b-9f42-4798-b939-69429cb34216"]
+conclusion = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Choose a minimal eligible existence fact at or earlier than the selected one."
+meaning = "Among the selected fact and earlier existence facts, take those that are contingent or concern concrete individuals. A minimal one is true here and cannot be contingent by the ancestry premise. Coherence and classical logic give the same concrete individual at w and all accessible worlds."
+
+[[argument]]
+id = "A necessary actual root by local descent"
+theorem = "actualRoot"
+premises = ["dfee0762-9fc0-401b-bdec-11e74a3763d6", "Local descent from one contingent existence fact when there is any", "a96fb7a4-e612-4e87-9df9-aee60b13bb3d", "ef6ba28b-9f42-4798-b939-69429cb34216", "2aa97789-8e53-4662-9e37-3690fbfe19db"]
+conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Apply the support path premise at the minimal eligible existence fact."
+meaning = "With coherence, a contingent existence fact, local descent and ancestry, some concrete individual x exists at w and every accessible world. No existence fact of a concrete individual is earlier than the existence fact of x. If x had any actual concrete ground, the support path premise would give just such an earlier fact from some such ground."
+
+[[argument]]
+id = "Test local descent against two regresses and a false earlier fact"
+theorem = "checks"
+premises = []
+conclusion = "Local descent with two infinite chains and its failure in two other profiles"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Check explicit paths and truth assignments in three profiles."
+meaning = "In the first profile bound descent among existence facts at 2 while tracing an endless chain of other reasons for the same fact and a separate regress of existence facts from 3. Compare a regress without a necessary concrete individual and a well-founded profile where the earlier existence fact is false. See docs/notes/local-descent.md."
+
+[[relation]]
+id = "Factivity and well-founded reasons strengthen local descent"
+subject_kind = "statement"
+subject_id = "b0a92232-c0e9-4436-a4ed-86b76b131f83"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "Local descent from one contingent existence fact when there is any"
+verification_result_id = "Local descent from factivity and well-founded reasons"
+strictness_result_id = "Test local descent against two regresses and a false earlier fact"
+note = "Restriction at the same world of the same arena. The first profile satisfies local descent despite infinite chains of reasons."
+
+[[relation]]
+id = "Test the two clauses of local descent"
+subject_kind = "argument"
+subject_id = "Test local descent against two regresses and a false earlier fact"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Local descent from one contingent existence fact when there is any"
+note = "Compare failure of accessibility with failure of truth of an earlier existence fact."

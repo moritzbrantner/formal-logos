@@ -1,0 +1,11 @@
+{
+  "id": "b3e2a09e-42e2-40a2-80ad-6587a6c0b884",
+  "label": "Reach the existence fact of an actual concretum by descent from a contingent root",
+  "argument_id": "c84a2597-3f3e-4ac2-ab3d-d7986ba8a648",
+  "challenge_module": "TruthCore.Results.Explanation.RootAlternation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RootAlternation.Solution",
+  "theorem": "TruthCore.Results.Explanation.RootAlternation.earlier",
+  "comparator_config": "results/b3e2a09e-42e2-40a2-80ad-6587a6c0b884/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation, attribution deferred. See docs/notes/root-alternation.md."
+}

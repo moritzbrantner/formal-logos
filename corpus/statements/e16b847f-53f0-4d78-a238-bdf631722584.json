@@ -1,0 +1,11 @@
+{
+  "id": "e16b847f-53f0-4d78-a238-bdf631722584",
+  "label": "The actual concrete ancestors of each actual concretum form a closed set",
+  "paraphrase": "Analyst premise. For each actual concrete recipient at this world every candidate outside its complete actual concrete ancestry belongs to an open set disjoint from that ancestry. The recipient belongs to its own ancestry.",
+  "lean_declaration": "TruthCore.Causality.CompactAncestry.ClosedCones",
+  "definition_ids": [
+    "65650aa3-608f-423f-a7ec-97958f557cd8",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

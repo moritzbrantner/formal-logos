@@ -1,0 +1,10 @@
+{
+  "id": "22bcefdc-7d4d-435b-bbdd-c2c7bfd8b858",
+  "label": "Test what the menus of actual grounds demand of roots",
+  "subject_kind": "argument",
+  "subject_id": "a4226356-69df-4461-9a99-605ca8c5c5ba",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "09e9333a-d596-5ee1-99ce-80f1bad4a0ba",
+  "note": "Test whether amalgamation already selects an actual root under overlap and thinning."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "6364165f-af57-4959-a226-569d3a40e358",
+  "label": "Test the finite list and the modal assumptions (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "e6d2a383-9820-4fc4-a1ae-0281f577acc4",
+  "rule": "Vary the accessible populations",
+  "meaning": "Check tails of the natural numbers, separate survival of two roots, failure of actual reflexivity and a family with dependents.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

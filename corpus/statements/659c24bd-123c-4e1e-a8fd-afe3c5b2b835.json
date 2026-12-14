@@ -1,0 +1,6 @@
+{
+  "id": "659c24bd-123c-4e1e-a8fd-afe3c5b2b835",
+  "label": "A verdict on the two pains agrees with every completion exactly when the test returns it",
+  "paraphrase": "Analyst test. The recipient is in pain at both endpoints. Count distinct episodes exactly when there is a slot without pain between them. For any finite number of slots with readings of pain, no pain or no observation, the test returns an answer exactly when every compatible trace gives that answer. It leaves the question open exactly when two compatible traces give opposite answers.",
+  "lean_declaration": "TruthCore.Explanation.EpisodeCorrection.EvidenceTest"
+}

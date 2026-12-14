@@ -1,0 +1,33 @@
+{
+  "id": "0efa24bb-2c39-4a72-a745-9a4a1f616740",
+  "label": "Can all initial suppliers be absent together while one root persists?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "2b20b5af-d653-56ba-8001-35903fb3d1ea",
+    "26d6b671-9886-4dd8-8de2-8b88c0531828",
+    "140d8257-3e16-4eae-8575-36e3e480f3c7",
+    "09f39a68-81c8-45e4-8cb3-3206e3fed9d7",
+    "0fef09d9-4a10-46e3-905b-ff4763b4f3f5",
+    "10e44618-b49c-4bcc-8f25-fa82d207eb88",
+    "2c8359f1-85c0-42ab-8685-747bab24f0f0"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Under reflexivity at the base and exactly one concrete root per accessible world, paths through shared recipients yield a necessary actual root. At each step a ground from the first side must survive for every shared concrete individual grounded at either side. It can cease to supply that recipient at the second. A sequence of steps permits replacement of all initial direct grounds together. Even a shared intermediary active at both worlds can have different roots. See docs/notes/shared-origins.md.",
+  "blocker": "Direct coverage and a shared recipient admitting descent make either pair test equivalent to sharing a root. An independent reason for the paths is open. Test whether identity of a particular recipient and a particular intermediary can persist through a change in what grounds the intermediary. A composite whole can satisfy even the active path premise while all its proper parts are replaced together at an accessible world.",
+  "evidence": [
+    "8b3de198-f258-4381-98db-ea31c9f17f5a",
+    "61a5f0fd-c5d5-4dfe-a78e-3a9100f4177e",
+    "28c4ca89-e7b9-49f6-a9ff-fabe846b010a",
+    "e167d4d4-2be0-5820-9cbc-8c6ccb2bf473"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "69525fce-40c0-432a-a7e8-d04f5d4d345a",
+  "label": "Requiring derivations of enablers strengthens the contributor premise",
+  "subject_kind": "statement",
+  "subject_id": "6a7cefe9-70b9-4022-b278-42da15ff82b0",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "4723f093-12a1-4df6-86da-592ab61644fa",
+  "verification_result_id": "b403a345-814b-46ec-b935-93d0a3eab21d",
+  "strictness_result_id": "4db75e7e-f4ae-4121-b892-919968301212",
+  "note": "The mixed profile with only left input 0 separates the converse on the same records."
+}

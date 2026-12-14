@@ -1,0 +1,10 @@
+{
+  "id": "7b85c70f-218d-45dc-a9e4-6b67f68f02e1",
+  "label": "Test how a region can limit the exceptions",
+  "subject_kind": "argument",
+  "subject_id": "f7e8c108-ba5b-478b-aab9-a5dcb3a9f2e8",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "336f7f4b-3bc0-4274-8288-b0995bd76b21",
+  "note": "Check the bound from paths through contingent facts."
+}

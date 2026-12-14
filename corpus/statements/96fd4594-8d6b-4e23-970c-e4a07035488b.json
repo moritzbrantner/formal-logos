@@ -1,0 +1,13 @@
+{
+  "id": "96fd4594-8d6b-4e23-970c-e4a07035488b",
+  "label": "A question about the bearer with two opposed answers",
+  "paraphrase": "Analyst formulation. Both contents are about the bearer. For either answer the opposite is correct of that bearer exactly when the first is not correct of that bearer.",
+  "lean_declaration": "TruthCore.Causality.SelfQuestion.Alternatives",
+  "definition_ids": [
+    "6ac2a56c-3bdc-4060-bbe4-a81d8246ca95",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"
+  ],
+  "disambiguation_ids": [
+    "e3357539-06c0-4b22-a646-f9452848b6a9"
+  ]
+}

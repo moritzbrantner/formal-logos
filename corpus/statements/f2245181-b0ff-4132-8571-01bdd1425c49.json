@@ -1,0 +1,17 @@
+{
+  "id": "f2245181-b0ff-4132-8571-01bdd1425c49",
+  "label": "The bearer can consider the opposite answer",
+  "paraphrase": "Analyst formulation. If a bearer that is its own esse can itself apprehend either answer it can also apprehend the opposite answer. This concerns apprehension of a content without requiring assent.",
+  "lean_declaration": "TruthCore.Causality.SelfQuestion.Reversal",
+  "definition_ids": [
+    "af55c2fd-c7b6-49a7-988f-1b04bf06a974",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5",
+    "ee620fc3-118f-4279-89b8-c9bfa70cac34",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "04d7652c-25df-46b0-8bef-2b619664855b",
+    "5dc08b95-ca15-52ab-b8cd-2b558e9a13f7"
+  ],
+  "disambiguation_ids": [
+    "e3357539-06c0-4b22-a646-f9452848b6a9"
+  ]
+}

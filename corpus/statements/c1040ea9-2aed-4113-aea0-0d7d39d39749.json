@@ -1,0 +1,17 @@
+{
+  "id": "c1040ea9-2aed-4113-aea0-0d7d39d39749",
+  "label": "Each giver reaches every actual event of the recipient at esse",
+  "paraphrase": "Open analyst premise. For each actual distinct cause of another bearer at esse and each occurring event of that recipient at esse in the selected scenario `m.actual`, some event of the cause has a nonempty productive path to that very event.",
+  "lean_declaration": "TruthCore.Causality.ExerciseComposition.UniformReceipt",
+  "definition_ids": [
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "7b20df90-a3d9-41c7-be8b-1d2beb5b995a"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b"
+  ]
+}

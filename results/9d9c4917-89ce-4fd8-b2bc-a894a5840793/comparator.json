@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.RootAlternation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RootAlternation.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.RootAlternation.finite"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,10 @@
+{
+  "id": "d306a164-ec4e-4103-b047-5bcb57008095",
+  "label": "Compare contributions from individual stages with transmission from sources (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "3e8f021c-f958-4658-b022-e9de0c759561",
+  "rule": "Check paths and compare solutions on the same graph with different inputs.",
+  "meaning": "Use the least fixed point and induction on paths for the equivalence. Give one profile where local descent fails despite a path from a source. In the other, vary the inputs on the same graph and test the solutions at each individual. See docs/notes/contribution-descent.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

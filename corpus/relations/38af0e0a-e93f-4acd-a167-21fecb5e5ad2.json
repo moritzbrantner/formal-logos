@@ -1,0 +1,10 @@
+{
+  "id": "38af0e0a-e93f-4acd-a167-21fecb5e5ad2",
+  "label": "Test preexistence by keeping degree adequacy and varying tasks",
+  "subject_kind": "argument",
+  "subject_id": "54c9095b-7457-41fa-a383-2ebb0b46c339",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "64498e7e-7f10-54a0-9ec0-c65e6076de1f",
+  "note": "Check whether a bound on represented degree alone can replace possession of each selected skill."
+}

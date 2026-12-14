@@ -1,0 +1,12 @@
+{
+  "id": "b05ef7e3-dca4-42a2-af96-afe287918f4b",
+  "label": "Loss of contributor supply gives transmission in every solution (inference)",
+  "input_statement_ids": [
+    "2799c3f0-7281-495b-8cda-1b59c313ae9d"
+  ],
+  "output_statement_id": "40a50663-b63b-4315-b282-c03d8168e874",
+  "rule": "Trace a lost derivation and transmit the input mark along the resulting path",
+  "meaning": "With the same bearer and exercise labels, a contributor cut that removes supply gives a nonempty path by pathOfLoss. Every solution marks the endpoint.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

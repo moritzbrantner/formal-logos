@@ -1,0 +1,11 @@
+{
+  "id": "2dabeac8-c352-4ac0-9510-5df3ae4f9e9e",
+  "label": "Vary the share of mediated interpretations with evidence for ancestry held fixed",
+  "argument_id": "aa8818ec-2334-46d6-acd7-9e6769eea774",
+  "challenge_module": "TruthCore.Results.Logic.AncestryTransfer.Challenge",
+  "solution_module": "TruthCore.Results.Logic.AncestryTransfer.Solution",
+  "theorem": "TruthCore.Results.Logic.AncestryTransfer.trialAnswers",
+  "comparator_config": "results/2dabeac8-c352-4ac0-9510-5df3ae4f9e9e/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst comparison for #143. Attribution deferred. See docs/notes/ancestry-transfer.md."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "357244ff-ce2e-43cd-91e4-e6cd8386a604",
+  "label": "Distinguish reported episodes by a common continuation",
+  "argument_id": "b5435a45-bbf4-404f-ac2f-e42bfb596d90",
+  "challenge_module": "TruthCore.Results.Explanation.RecipientReports.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RecipientReports.Solution",
+  "theorem": "TruthCore.Results.Explanation.RecipientReports.retention",
+  "comparator_config": "results/357244ff-ce2e-43cd-91e4-e6cd8386a604/comparator.json",
+  "status": "solution-present",
+  "description": "Choose a finite set covering all numbers in both histories and the number under test. Report an episode of each kind for every number in that set except the episode under test. When testing an episode of suffering also report one fresh episode of suffering. The resulting comparison shows whether the episode was already reported. See docs/notes/signal-reason.md."
+}

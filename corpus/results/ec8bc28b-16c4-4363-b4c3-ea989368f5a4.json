@@ -1,0 +1,11 @@
+{
+  "id": "ec8bc28b-16c4-4363-b4c3-ea989368f5a4",
+  "label": "Ground contingent individuals through coverage of occupants",
+  "argument_id": "20b5ba3f-3ded-44b6-9164-b226947a38ae",
+  "challenge_module": "TruthCore.Results.Causality.ContingentLocation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.ContingentLocation.Solution",
+  "theorem": "TruthCore.Results.Causality.ContingentLocation.grounded",
+  "comparator_config": "results/ec8bc28b-16c4-4363-b4c3-ea989368f5a4/comparator.json",
+  "status": "solution-present",
+  "description": "The two location premises together already give the grounding condition. They cannot count as a second independent argument for it when inferred from it. See docs/notes/compact-ancestry.md."
+}

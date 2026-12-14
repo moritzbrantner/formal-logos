@@ -1,0 +1,11 @@
+{
+  "id": "eee96668-5bb1-4f35-a8b1-4c95648a2e22",
+  "label": "Compare joint supply and separate causes on the same grades",
+  "argument_id": "d903d06b-858d-45ba-9e06-32d764683833",
+  "challenge_module": "TruthCore.Results.Causality.MaximumCausation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.MaximumCausation.Solution",
+  "theorem": "TruthCore.Results.Causality.MaximumCausation.tests",
+  "comparator_config": "results/eee96668-5bb1-4f35-a8b1-4c95648a2e22/comparator.json",
+  "status": "solution-present",
+  "description": "The tests concern the specified interpretations alone. See docs/notes/maximum-causation.md."
+}

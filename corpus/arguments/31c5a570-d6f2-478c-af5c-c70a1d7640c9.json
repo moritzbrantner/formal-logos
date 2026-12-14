@@ -1,0 +1,26 @@
+{
+  "id": "31c5a570-d6f2-478c-af5c-c70a1d7640c9",
+  "label": "A token with fixed content witnesses CONTINGENCY_1 under variation of the response",
+  "premise_statement_ids": [
+    "a34cc00d-0a61-4d37-9b93-ccce4a08f0c8",
+    "adb5020c-f115-5a26-a736-343ec2fc9d68",
+    "1121aacf-a578-4bfd-8bf4-8ee817af3161"
+  ],
+  "conclusion_statement_id": "c94b5446-e7e7-5b36-9bed-288959725526",
+  "inference_ids": [
+    "8942c06f-b733-426c-95b4-408e888f668f"
+  ],
+  "meaning": "The actual token cannot exist there, since it would require the response there.",
+  "definition_ids": [
+    "34bcedd0-2bb5-4997-8e8e-b1f8970223ab",
+    "7ecddce7-2657-452b-8322-d89dd3292cca",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "35fa7162-6cb3-52e1-ac5b-66afc318c74f",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ac27db86-bb60-4395-8a65-0c00fc9136c7",
+  "label": "Test direct appraisal and indifference with changing alternatives (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "47fcd035-6ce6-49da-baf6-69d8067c2281",
+  "rule": "Compare the two standards on the same exercises and assessments",
+  "meaning": "The alternatives improve on different assessments. Both lose a respect met by the response given. That respect can enter the comparison directly or through preference. Restricting availability removes both alternatives.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

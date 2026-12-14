@@ -1,0 +1,9 @@
+{
+  "id": "31e705db-81db-4ae3-b660-058f93c8d1af",
+  "term": "bound on joint failure from a common condition and individual errors",
+  "label": "Sum of the risk outside a common condition and the remaining risks inside it",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Logic.InvestigatorAssent.Budget",
+  "definition": "The measure is a probability measure. The cost k of giving no answer is above zero and at most one half. The probability of failure of S plus the sum over inputs of the probability of failure within S is below k. Each term in the sum is the probability of the intersection of S with one failure event.",
+  "note": "Analyst condition. The alternatives represent whole interpretations. The case for the measure and for treating the alternatives as adequate stays open. See docs/notes/investigator-assent.md."
+}

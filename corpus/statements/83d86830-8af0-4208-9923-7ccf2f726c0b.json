@@ -1,0 +1,11 @@
+{
+  "id": "83d86830-8af0-4208-9923-7ccf2f726c0b",
+  "label": "Each candidate has exactly the members indicated by its finite set",
+  "paraphrase": "OPEN analyst premise. Candidates are all populations of at most k individuals. For each candidate, membership in the value account agrees with membership in its finite set.",
+  "lean_declaration": "TruthCore.Explanation.ValueCapacity.Members",
+  "definition_ids": [
+    "bf4bfc58-ecd0-4131-a48e-b7894531159d",
+    "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

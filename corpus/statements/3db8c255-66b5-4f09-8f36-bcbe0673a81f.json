@@ -1,0 +1,21 @@
+{
+  "id": "3db8c255-66b5-4f09-8f36-bcbe0673a81f",
+  "label": "A symmetric distribution and the selection of one population",
+  "paraphrase": "Analyst certificate. Take a one-to-one map of inputs onto themselves preserving their probability mass and a one-to-one map of outputs onto themselves. If selection respects these maps, the distribution of outputs gives equal mass to an output and its image. Under equal lower sets and the bare value foundation, if selection respects every symmetry of the ranking, then for every input giving a maximal candidate some symmetry sends that candidate to a different candidate and the corresponding map sends the input to a different input. One model has a fixed input giving a maximal candidate. In a different model the distribution of outcomes is invariant and the realization is not. Each of two inputs alone leaves both maximal candidates open. Together they fix the outcome, and different pairs can give that same outcome.",
+  "lean_declaration": "TruthCore.Explanation.ValueSelection.Inputs.InputCertificate",
+  "definition_ids": [
+    "92659621-336e-4c5a-86f7-e79198a2dd06",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "af3c27e5-bc8d-4451-91ea-f38d3d55959b",
+    "ceda2436-55df-4e00-9cd2-2f1b19188c80",
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "49d330b6-ffef-4e18-b170-3eb1cb0a0191",
+    "20cb08ea-64f1-4536-b8d4-6df9fb131052",
+    "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c",
+    "5a818c39-1ba6-4cce-adf6-246d1d49fd1e",
+    "9e9af2c4-5938-4204-859b-fcf78d485e20",
+    "0a465487-4d9a-4b41-80d7-687e71ff9b31"
+  ]
+}

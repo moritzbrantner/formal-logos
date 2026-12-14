@@ -1,0 +1,37 @@
+{
+  "id": "590d9ede-04da-4173-9925-c0bf4de5030a",
+  "label": "What inputs settle the companion under two rules for tied populations?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "8627fe12-3031-4b1d-8712-68a69c645264",
+    "b627c74e-c043-4e68-89c5-35a9d28c8cc3",
+    "a89e177a-569f-4356-b5b2-9893279f4d59",
+    "b93609da-29c0-4091-906e-7b78b3dd2dd0",
+    "6a7cefe9-70b9-4022-b278-42da15ff82b0",
+    "4723f093-12a1-4df6-86da-592ab61644fa",
+    "9ec0def4-96d3-4d6a-ae56-78650f15008b",
+    "15d6427f-4db6-460d-852d-bc4e683cb17c",
+    "e3912d37-19c6-435e-a352-c7c638da4168",
+    "d516423a-662c-4d37-b3b6-92d4635b787c"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "The existence of the common member can be a contributor under the assigned reasons, reaching inclusion with earlier truths and the necessary actual root in this table. With actual resources, preservation across accessible worlds and existence inputs restricted to sources, every full derivation of the companion requires realization of c as input in the original vocabulary. This agrees with its existence at both worlds. In the refinement allow the common existence fact and law plus any subset of code 0 and signal 0. Under both selectors signal 0 is required and the coded selector also requires code 0. The displayed records achieve these bounds even without listing the common existence fact and law, in which case the eligible contributor premise fails. See docs/notes/value-companion.md.",
+  "evidence": [
+    "55d63cfa-9ce6-4b72-bba1-e78accb48f5d",
+    "c5bf903c-c48b-4454-b3d6-5215e8a4b319",
+    "fdae36ca-38b0-494a-9f5a-c4e72b266108",
+    "a74388e4-f2c2-4f9b-864b-7cc425719034",
+    "ef796578-ea22-4215-b619-43223a0bbd03",
+    "b647e4b1-d2a0-49b6-9870-5bffa16af839"
+  ],
+  "blocker": "The same reports allow selection with or without a decision. What ties their variation to the exercise of one bearer, or explains the variation without guaranteeing it?",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

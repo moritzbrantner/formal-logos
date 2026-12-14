@@ -1,0 +1,11 @@
+{
+  "id": "c9b9b55b-91e6-42d0-bab3-f7679394270a",
+  "label": "Test panel evidence against a free choice of the panel",
+  "argument_id": "c1c52ec2-5bb0-4856-8def-e2d5a0676b59",
+  "challenge_module": "TruthCore.Results.Explanation.BoundaryEvidence.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.BoundaryEvidence.Solution",
+  "theorem": "TruthCore.Results.Explanation.BoundaryEvidence.assessment",
+  "comparator_config": "results/c9b9b55b-91e6-42d0-bab3-f7679394270a/comparator.json",
+  "status": "solution-present",
+  "description": "Use the same argument at each alternative. Reflexivity gives the instance at the selected alternative. In the separate test, trace a source to a contingent existence fact under the stated assumptions. Assign one unit from this source to that target. The assignment meets the premises."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ffdec661-cbdc-4a1f-967f-e6622b4020e5",
+  "label": "Independent suppliers of one effect under the connected rival (inference)",
+  "input_statement_ids": [
+    "18561596-1269-53ff-8505-c56e4348e335",
+    "b4987085-f7b0-4031-a795-364873d3c216",
+    "eb88842a-1dc7-5632-a0e0-556eec39864a",
+    "2f9fb010-8ead-47fb-82d6-b5c36847193a"
+  ],
+  "output_statement_id": "30f355a4-f4c4-4972-a788-022278442d13",
+  "rule": "Trace the boundary of the bearers supplied by the maximum",
+  "meaning": "The maximum is connected to a bearer whose esse it does not cause. Composition prevents a forward edge out of the set consisting of the maximum and those it supplies. Connectivity forces an edge into the set. Its target differs from the maximum by exclusion. The two suppliers cannot have a common ancestor because the maximum has no incoming edge and composition would put the other supplier in the set.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "323d082f-65df-4307-8672-e99d5c1ad4a6",
+  "label": "Compare the reasons for both signals as reports of harm change",
+  "argument_id": "584d4dbe-444c-47c9-a0a2-c06fe6a358cd",
+  "challenge_module": "TruthCore.Results.Explanation.RecipientReports.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RecipientReports.Solution",
+  "theorem": "TruthCore.Results.Explanation.RecipientReports.assessment",
+  "comparator_config": "results/323d082f-65df-4307-8672-e99d5c1ad4a6/comparator.json",
+  "status": "solution-present",
+  "description": "At one episode of pleasure the second distinct episode of suffering reverses the order. Apply `guidanceOfTracking` and `favouredIndividuated`. To test incomplete evidence, fill both sets to equality and then add a fresh episode of suffering. See docs/notes/signal-reason.md."
+}

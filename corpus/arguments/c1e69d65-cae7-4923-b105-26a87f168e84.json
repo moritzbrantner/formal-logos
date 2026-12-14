@@ -1,0 +1,31 @@
+{
+  "id": "c1e69d65-cae7-4923-b105-26a87f168e84",
+  "label": "Compare two designations at the same population and test an omission",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "dc56aae5-072d-4881-9fd7-284e717e85d9",
+  "inference_ids": [
+    "0e6d3514-9be3-48e9-9ac6-b0f3b40d6e97"
+  ],
+  "meaning": "The original answers here survive the shift by two. With the new designation every existence fact has an eligible earlier fact, so the conditions for the root inference cannot all persist. In a second profile the omission still allows every true designation to have an existing bearer. Apply the weaker root theorem there. See docs/notes/existence-designation.md.",
+  "definition_ids": [
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "ea2b66f0-516d-53f5-99fa-098ee4a7138a",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "4fa72fe6-6dec-4337-9589-a2499fb72b6e",
+  "label": "A NECESSARY_2 actual concrete individual from population size and replacement",
+  "argument_id": "abd45553-717d-4f8d-a48d-929f0b8f514d",
+  "challenge_module": "TruthCore.Results.Explanation.ValueCapacity.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueCapacity.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueCapacity.necessary",
+  "comparator_config": "results/4fa72fe6-6dec-4337-9589-a2499fb72b6e/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional support by additions and replacements among all populations of at most k members. Ties are allowed. The grounding relation is arbitrary. See docs/notes/value-capacity.md."
+}

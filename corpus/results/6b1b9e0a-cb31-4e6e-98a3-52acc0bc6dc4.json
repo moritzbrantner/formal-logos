@@ -1,0 +1,11 @@
+{
+  "id": "6b1b9e0a-cb31-4e6e-98a3-52acc0bc6dc4",
+  "label": "Compare answers about the exception bound and the necessary root",
+  "argument_id": "b9407324-12b5-4fc5-8a42-abeba58ada82",
+  "challenge_module": "TruthCore.Results.Explanation.AncestryExceptions.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestryExceptions.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestryExceptions.assessment",
+  "comparator_config": "results/6b1b9e0a-cb31-4e6e-98a3-52acc0bc6dc4/comparator.json",
+  "status": "solution-present",
+  "description": "Use the root inference at each admitted assessment. Where both answers still occur the rule permits every answer. See docs/notes/ancestry-exceptions.md."
+}

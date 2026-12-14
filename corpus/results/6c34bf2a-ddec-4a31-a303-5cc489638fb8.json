@@ -1,0 +1,11 @@
+{
+  "id": "6c34bf2a-ddec-4a31-a303-5cc489638fb8",
+  "label": "Test which standards can fit under a loss on other reasons",
+  "argument_id": "b1d035cb-e95f-4bd9-aef0-89f3ed098f02",
+  "challenge_module": "TruthCore.Results.Causality.SustainedAttention.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SustainedAttention.Solution",
+  "theorem": "TruthCore.Results.Causality.SustainedAttention.limits",
+  "comparator_config": "results/6c34bf2a-ddec-4a31-a303-5cc489638fb8/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst test. See docs/notes/sustained-attention.md."
+}

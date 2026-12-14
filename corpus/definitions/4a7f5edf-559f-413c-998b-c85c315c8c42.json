@@ -1,0 +1,14 @@
+{
+  "id": "4a7f5edf-559f-413c-998b-c85c315c8c42",
+  "label": "Single exchanges of equals are realized somewhere accessible",
+  "term": "Single exchanges of equals are realized somewhere accessible (Exchanges)",
+  "basis": "stipulative",
+  "definition": "For each candidate realized at w and each replacement of a member by an individual of equal rank from outside the population, the resulting population is realized at some world accessible from w. The world may vary with the exchange.",
+  "note": "Analyst test for #2145 X1, attribution deferred. Its application to whole populations remains open. See docs/notes/value-capacity.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueCapacity.Exchanges",
+  "definition_ids": [
+    "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2"
+  ]
+}

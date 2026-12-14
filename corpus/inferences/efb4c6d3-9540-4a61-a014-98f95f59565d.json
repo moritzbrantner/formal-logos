@@ -1,0 +1,10 @@
+{
+  "id": "efb4c6d3-9540-4a61-a014-98f95f59565d",
+  "label": "Realizing exercise rows from joining and composition at esse (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "df214d3d-f73a-4c14-97d7-65212a72dedd",
+  "rule": "Activate upstream sets and test whether a supplier is active",
+  "meaning": "Under composition, local joining permits a coherent jointly sufficient interpretation satisfying all four rules. Use rows closed under ancestry and let any active supplier suffice. The reverse implication uses the four rules alone.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

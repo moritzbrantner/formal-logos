@@ -1,0 +1,11 @@
+{
+  "id": "3e67ec08-085f-4467-b36e-d99df41e28f1",
+  "label": "Vary grounds and credit for an episode while holding its causes at esse fixed",
+  "argument_id": "864cdd56-7b41-44c8-964b-823a577a7f88",
+  "challenge_module": "TruthCore.Results.Causality.EpisodeGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.EpisodeGround.Solution",
+  "theorem": "TruthCore.Results.Causality.EpisodeGround.tests",
+  "comparator_config": "results/3e67ec08-085f-4467-b36e-d99df41e28f1/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "34ff82af-ff1a-4d98-b6e3-d5ca6555c853",
+  "label": "Test the preference premise by fixing the outcome",
+  "subject_kind": "result",
+  "subject_id": "6c34bf2a-ddec-4a31-a303-5cc489638fb8",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "b4351980-4d62-4fdb-bbc0-3f22a65049c2",
+  "note": "When does the exercise exclude indifference?"
+}

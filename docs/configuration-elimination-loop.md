@@ -1,5 +1,7 @@
 # Configuration elimination and theorem composition
 
+**Note (owner decision, 2026-12-14).** The [method of investigation](method.md) is the research method. This document describes a tactic for use within it; verdicts follow the method.
+
 Selected research tactic for #477. Use configuration elimination and certified forks when they answer the current investigation's question. The [systematic corpus loop](systematic-corpus-loop.md) governs research selection, priorities and bounded completion; the proof boundaries in [AGENTS.md](../AGENTS.md) remain binding. This guide adds no ontology or status authority.
 
 ## Purpose

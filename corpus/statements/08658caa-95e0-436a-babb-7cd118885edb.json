@@ -1,0 +1,30 @@
+{
+  "id": "08658caa-95e0-436a-babb-7cd118885edb",
+  "label": "A cycle, a regress and a common root with no path of reasons from a ground",
+  "paraphrase": "Analyst controls. The second profile of the producer test has one actual root, coverage by paths of grounds and a cycle between roots, with no necessary actual root. In two further profiles at world false all six producer premises hold, every actual concretum has a path of grounds from an actual root, the arrows between roots have no cycle and the support path premise fails. In the first, actual grounding is well-founded but each root starts a regress of distinct roots and no actual root is necessary. In the second, actual grounding is not well-founded and a contingent individual grounds a necessary one. There is a unique actual root and it is necessary. No actual root has a path of one or more reasons from its existence fact to any contingent existence fact.",
+  "lean_declaration": "TruthCore.Explanation.RootAlternation.Controls",
+  "definition_ids": [
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "2665e6cb-6cec-4185-a290-ee7f37f662b3",
+    "a9eed088-7f37-401f-8b50-44dc5315a554",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "58fee8ed-9b44-5399-95c8-5d239bea898d",
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "ea94e8dd-6f08-4099-9032-d302dd799a4e"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

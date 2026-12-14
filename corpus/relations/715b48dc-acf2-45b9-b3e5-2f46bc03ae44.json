@@ -1,0 +1,10 @@
+{
+  "id": "715b48dc-acf2-45b9-b3e5-2f46bc03ae44",
+  "label": "Test the effect of replacing the root premise on assent to GOD_4 existence",
+  "subject_kind": "argument",
+  "subject_id": "8548214e-8df7-4292-925e-f37a366a98ff",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "note": "Count the interpretations in which the conclusion holds outside the conjunction."
+}

@@ -1,0 +1,183 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.AncestryExceptions"
+results = "TruthCore.Results.Explanation.AncestryExceptions"
+
+[[statement]]
+id = "Limited"
+label = "Ancestry outside one allowed set of exceptions"
+lean = "Limited"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "OPEN analyst premise. Choose a family of sets of individuals. The empty set is always allowed as well. For some allowed set, every individual outside it with a contingent existence fact at w has an earlier existence fact of a concrete individual or an earlier contingent existence fact. Earlier means linked to the target by a nonempty path of reasons at w."
+
+[[statement]]
+id = "Resilient"
+label = "One contingent target marked even after withholding each allowed set of starting marks"
+lean = "Resilient"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "OPEN analyst premise. An arrow from y to x means that a nonempty path of reasons at w links their existence facts and y is concrete or its fact is contingent. A source has no incoming arrow. If any existence fact is contingent at w, choose one such target with all earlier existence facts true there. For each set in the given family and also the empty set, start with the sources outside that set. A solution contains exactly these inputs and the individuals with an arrow from a member of the solution. The same chosen target must belong to every solution for every such set."
+
+[[statement]]
+id = "RegionalTest"
+label = "Two paths to the same target and an exception bound within a region"
+lean = "RegionalTest"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "f64856c0-6d2c-5c5d-97ef-9895039d8c27", "822c9912-2313-584b-b2b7-77031da20107"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "Allow any set with at most one member in the region. For any graph, the target belongs to every solution for every such test exactly when two distinct sources in the region each have a finite path to it. In the graph on existence facts the bound on exceptions follows if one contingent existence fact has no reason and every other contingent existence fact has ancestry. It also follows if the graph restricted to individuals in the region with contingent existence facts is connected by paths taking arrows in either direction and any two paths upstream from the same individual can be extended upstream to a common individual. Paths for these graph tests allow length zero."
+
+[[statement]]
+id = "Controls"
+label = "The same two contributions with one or two exceptions and the limits of a single origin"
+lean = "Controls"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "e8523a80-d3e5-4c00-a168-63ad37471b27", "7afa1576-0569-5a72-8567-b7c582f957ad", "f64856c0-6d2c-5c5d-97ef-9895039d8c27"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "In two profiles at the selected world, the existence of a and that of b each give a reason for the contingent existence of c. These are all the arrows. Each of the two other worlds has exactly one individual. The graph restricted to individuals with contingent existence facts is connected by paths taking arrows in either direction. Upstream confluence on it holds exactly when the bound holds. The facts agree with existence, reasons are factive and the support path premise holds. The target test allowing at most one exception in the whole domain holds and ancestry fails at some contingent existence fact. In the first profile the existence of b is the only contingent existence fact with no reason, the exception bound holds and there is a necessary actual root. In the second the bound fails and no necessary concrete individual exists here. In the earlier profile with one origin without a reason the bound and the test with no marks withheld hold but the target test fails. On the chain of successor reasons the bound holds and the target test fails for every family. Neither of the latter profiles has a necessary concrete individual here."
+
+[[statement]]
+id = "Assessment"
+label = "What the two aims of accuracy require after learning a bound on exceptions"
+lean = "Assessment"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "4585408e-9bf5-4452-969d-ee9028ca9f90", "c5a0af88-1c8f-4c65-9777-6740a1541e53", "4660e1f3-9ae8-4c25-8fa9-fd4624c2bb6f", "7afa1576-0569-5a72-8567-b7c582f957ad"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "On a nonempty set of assessments, suppose throughout that true existence facts have their bearers here and at accessible worlds, some existence fact is contingent here, the target test holds and the support path premise holds. If the two aims require assent to the bound on exceptions, they require assent to a necessary actual root. In the two profiles with the same arrows from a and b to c, allowing both permits assent, denial and withholding judgment on the bound and on the root. Keeping the cases meeting the bound requires assent to the root."
+
+[[argument]]
+id = "ofUniversal"
+label = "Universal ancestry allows any family of exception sets"
+theorem = "ofUniversal"
+premises = ["a96fb7a4-e612-4e87-9df9-aee60b13bb3d"]
+conclusion = "Limited"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Use the empty set of exceptions."
+meaning = "Apply ancestry on the whole domain."
+
+[[argument]]
+id = "ordinary"
+label = "The test with no marks withheld gives ordinary determination"
+theorem = "ordinary"
+premises = ["Resilient"]
+conclusion = "e3912d37-19c6-435e-a352-c7c638da4168"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Use the empty set."
+meaning = "Keep the same target and include every source as an input."
+
+[[argument]]
+id = "8d9a5cba-9069-4785-a9da-959e803a2a30"
+label = "A NECESSARY_2 CONCRETE_6 individual from presence with exceptions to ancestry"
+theorem = "fromPresence"
+premises = ["56f68b40-9737-59a0-8cac-5610980a1547", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "dfee0762-9fc0-401b-bdec-11e74a3763d6", "Limited", "Resilient"]
+conclusion = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Apply the presence argument to an auxiliary graph."
+meaning = "In the auxiliary graph add a loop at each exception to give ancestry there. A source outside the exception set stays a source. The target still belongs to every solution. Existence facts retain their truth at every world. Apply the argument from actual concrete existence. The loops have no explanatory role in the original profile."
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The modal split in the presence argument uses excluded middle beyond equality of individuals.", "dfee0762-9fc0-401b-bdec-11e74a3763d6" = "The split starts from actual existence. Soundness alone does not give truth of the designated fact here.", "Resilient" = "Ordinary determination admits a single brute origin as in the control." }
+
+[[argument]]
+id = "root"
+label = "A necessary actual root from transmission with exceptions to ancestry"
+theorem = "root"
+premises = ["4db4ef5c-d0ea-4ada-b3f1-3285f43f5785", "Limited", "Resilient", "ef6ba28b-9f42-4798-b939-69429cb34216", "2aa97789-8e53-4662-9e37-3690fbfe19db"]
+conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Carry the support path into the auxiliary graph."
+meaning = "Use an allowed set covering the exceptions. Every solution after adding loops there includes the target since it includes every input outside the set and respects the old arrows. Every concrete ground giving a path as in the support premise still gives a path. Apply the root result allowing omissions with the same existence and grounding relations."
+strong_version_needed = { "Resilient" = "Ordinary determination admits a single brute origin as in the control." }
+
+[[argument]]
+id = "regional"
+label = "Test the exception bound and the paths surviving each exclusion"
+theorem = "regional"
+premises = []
+conclusion = "RegionalTest"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare solutions after excluding all individuals outside the region and then one more."
+meaning = "The least solutions yield distinct sources. Conversely at least one of the two sources remains an input and gives a path in each test. Each gap in the region is a source in the restricted graph. Apply the result on connected graphs with upstream confluence."
+
+[[argument]]
+id = "controls"
+label = "Hold the fork fixed and test the single origin and successor profiles"
+theorem = "controls"
+premises = []
+conclusion = "Controls"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Vary existence at the other worlds."
+meaning = "All three individuals exist at the selected world. At the two other worlds only a exists in the first case. In the second case the individual varies between a and b. Test the bound separately from the paths. The earlier profiles with no necessary concrete individual fail the stronger transmission test."
+
+[[argument]]
+id = "assessment"
+label = "Compare answers about the exception bound and the necessary root"
+theorem = "assessment"
+premises = []
+conclusion = "Assessment"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Apply the two aims on the same live cases."
+meaning = "Use the root inference at each admitted assessment. Where both answers still occur the rule permits every answer. See docs/notes/ancestry-exceptions.md."
+
+[[relation]]
+id = "Allow exceptions to ancestry"
+subject_kind = "statement"
+subject_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "Limited"
+verification_result_id = "ofUniversal"
+strictness_result_id = "controls"
+note = "The fork with one brute fact separates the converse for the family allowing any single exception."
+
+[[relation]]
+id = "Transmission with and without withheld starting marks"
+subject_kind = "statement"
+subject_id = "Resilient"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "e3912d37-19c6-435e-a352-c7c638da4168"
+verification_result_id = "ordinary"
+strictness_result_id = "controls"
+note = "The profile with a single brute origin separates the converse for the family allowing any single exception."
+
+[[relation]]
+id = "Test how a region can limit the exceptions"
+subject_kind = "argument"
+subject_id = "regional"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Limited"
+note = "Check the bound from paths through contingent facts."
+
+[[relation]]
+id = "Test the evidence required with one exception"
+subject_kind = "argument"
+subject_id = "regional"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Resilient"
+note = "Identify distinct sources on paths to one target."
+
+[[relation]]
+id = "Compare one origin and two under the exception test"
+subject_kind = "argument"
+subject_id = "controls"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Resilient"
+note = "Test determination with and without withholding marks."
+
+[[relation]]
+id = "Test the judgment about the exception bound"
+subject_kind = "argument"
+subject_id = "assessment"
+predicate = "tests"
+object_kind = "statement"
+object_id = "Limited"
+note = "Keep the observed fork fixed."
+
+[[relation]]
+id = "Test assent to a root with exceptions to ancestry"
+subject_kind = "argument"
+subject_id = "assessment"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "Follow the same evidence to the root question."

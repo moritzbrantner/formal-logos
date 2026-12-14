@@ -1,0 +1,10 @@
+{
+  "id": "16a23d24-8be9-4cef-b6f5-064f5306f140",
+  "label": "Test the move from one named actual root to its necessary existence",
+  "subject_kind": "argument",
+  "subject_id": "30c97134-3338-4ea8-83b4-f21270e59ffd",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "note": "Hold the actual naming inference fixed and vary the existence of the individual at the other world."
+}

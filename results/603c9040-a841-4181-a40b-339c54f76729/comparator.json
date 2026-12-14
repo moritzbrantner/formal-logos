@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.SelfLocation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SelfLocation.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.SelfLocation.tests"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

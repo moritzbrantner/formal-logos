@@ -1,0 +1,12 @@
+{
+  "id": "b161ce36-c70f-4e23-be2a-5799c15eb723",
+  "label": "Keep only the contributors in a derivation for existence (inference)",
+  "input_statement_ids": [
+    "6a7cefe9-70b9-4022-b278-42da15ff82b0"
+  ],
+  "output_statement_id": "4723f093-12a1-4df6-86da-592ab61644fa",
+  "rule": "Use the same selected fact and inputs.",
+  "meaning": "Apply full_supply to the derivation that includes enablers. Keep the truth of earlier existence facts.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

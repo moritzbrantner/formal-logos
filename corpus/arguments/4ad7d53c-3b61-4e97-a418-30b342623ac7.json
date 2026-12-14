@@ -1,0 +1,23 @@
+{
+  "id": "4ad7d53c-3b61-4e97-a418-30b342623ac7",
+  "label": "Invariant realization from selection at one fixed input",
+  "premise_statement_ids": [
+    "c5c584d0-e312-45ec-82cc-c27121c92237",
+    "72b709be-c320-4a86-8279-78b4b2235890",
+    "ed2c626a-7710-4c28-b6b0-544400e1570a"
+  ],
+  "conclusion_statement_id": "ac744eb8-e561-4443-87aa-43435558a7af",
+  "inference_ids": [
+    "9aae2e9e-5e4e-46c4-b44e-35e7cbe98fd3"
+  ],
+  "meaning": "Selection at the fixed input gives a maximal candidate fixed by every symmetry. With equal lower sets, every maximal candidate is that candidate. By REALIZATION_LAW_2 each realized candidate is therefore fixed.",
+  "definition_ids": [
+    "2dc3724c-be79-4811-bd7a-3dd559ea4d44",
+    "49d330b6-ffef-4e18-b170-3eb1cb0a0191",
+    "578df098-de9e-4e44-86f9-0299825fa7c6",
+    "92659621-336e-4c5a-86f7-e79198a2dd06",
+    "af3c27e5-bc8d-4451-91ea-f38d3d55959b",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "ceda2436-55df-4e00-9cd2-2f1b19188c80"
+  ]
+}

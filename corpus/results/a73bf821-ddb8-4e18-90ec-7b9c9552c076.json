@@ -1,0 +1,11 @@
+{
+  "id": "a73bf821-ddb8-4e18-90ec-7b9c9552c076",
+  "label": "Test direct appraisal and indifference with changing alternatives",
+  "argument_id": "5675d940-497c-400b-aa58-fcbf784f2bd3",
+  "challenge_module": "TruthCore.Results.Causality.SustainedAttention.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SustainedAttention.Solution",
+  "theorem": "TruthCore.Results.Causality.SustainedAttention.tests",
+  "comparator_config": "results/a73bf821-ddb8-4e18-90ec-7b9c9552c076/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst test. See docs/notes/sustained-attention.md."
+}

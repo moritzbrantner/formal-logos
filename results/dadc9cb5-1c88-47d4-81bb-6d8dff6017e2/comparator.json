@@ -1,0 +1,13 @@
+{
+  "challenge_module": "TruthCore.Results.Explanation.EpisodeCorrection.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.EpisodeCorrection.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Explanation.EpisodeCorrection.evidenceTest"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

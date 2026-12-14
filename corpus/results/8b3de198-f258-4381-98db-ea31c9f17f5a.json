@@ -1,0 +1,11 @@
+{
+  "id": "8b3de198-f258-4381-98db-ea31c9f17f5a",
+  "label": "Identify a necessary actual root through shared recipients",
+  "argument_id": "5257253b-f14e-4a0b-84d1-650b276e15a1",
+  "challenge_module": "TruthCore.Results.Causality.SharedOrigins.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SharedOrigins.Solution",
+  "theorem": "TruthCore.Results.Causality.SharedOrigins.necessary",
+  "comparator_config": "results/8b3de198-f258-4381-98db-ea31c9f17f5a/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/shared-origins.md."
+}

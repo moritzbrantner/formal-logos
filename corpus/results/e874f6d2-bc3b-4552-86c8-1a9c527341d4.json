@@ -1,0 +1,11 @@
+{
+  "id": "e874f6d2-bc3b-4552-86c8-1a9c527341d4",
+  "label": "Find a NECESSARY_2 supplier by compactness",
+  "argument_id": "8e63dcef-f092-478d-a1f6-22594bbc1d3e",
+  "challenge_module": "TruthCore.Results.Causality.CompactSuppliers.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactSuppliers.Solution",
+  "theorem": "TruthCore.Results.Causality.CompactSuppliers.supply",
+  "comparator_config": "results/e874f6d2-bc3b-4552-86c8-1a9c527341d4/comparator.json",
+  "status": "solution-present",
+  "description": "A different ground may also be present. The selected ground need only exist there. See docs/notes/compact-suppliers.md."
+}

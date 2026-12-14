@@ -1,0 +1,20 @@
+{
+  "id": "6ff7aeda-82ad-4f80-958a-9f4400463f92",
+  "label": "One actual concrete GOD_4 exists at every accessible world",
+  "paraphrase": "Analyst formulation. One individual satisfies the supplied God predicate, is concrete in the profile and exists at this world and every world accessible from here. The same individual witnesses all these claims. The statement alone requires neither a root nor uniqueness.",
+  "lean_declaration": "TruthCore.Modal.ModalOntologicalCase.NecessaryGodConcreteAt",
+  "definition_ids": [
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "ba85645e-b933-5a7f-a648-b527dea115fa"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

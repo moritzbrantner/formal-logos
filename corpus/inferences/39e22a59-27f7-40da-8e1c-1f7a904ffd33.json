@@ -1,0 +1,12 @@
+{
+  "id": "39e22a59-27f7-40da-8e1c-1f7a904ffd33",
+  "label": "Excluding distinct causes at a NECESSARY_2 actual root by grounding their effects (inference)",
+  "input_statement_ids": [
+    "66697f2b-a1df-4b4c-8a8a-9fee29b59df4"
+  ],
+  "output_statement_id": "aeeacbf7-4059-4d0a-96e2-7a6cfd0c2ff9",
+  "rule": "Apply the condition at the root",
+  "meaning": "A distinct cause of the esse of this root would give it an actual concrete ground.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

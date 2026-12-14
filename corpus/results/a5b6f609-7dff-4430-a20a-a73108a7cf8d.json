@@ -1,0 +1,11 @@
+{
+  "id": "a5b6f609-7dff-4430-a20a-a73108a7cf8d",
+  "label": "Derive one actual root present throughout by descent among shared individuals",
+  "argument_id": "da39dc47-428f-497d-b8a1-b231c6043686",
+  "challenge_module": "TruthCore.Results.Causality.RetainedGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RetainedGround.Solution",
+  "theorem": "TruthCore.Results.Causality.RetainedGround.necessary",
+  "comparator_config": "results/a5b6f609-7dff-4430-a20a-a73108a7cf8d/comparator.json",
+  "status": "solution-present",
+  "description": "All comparisons of grounds concern the selected world. See docs/notes/retained-ground.md."
+}

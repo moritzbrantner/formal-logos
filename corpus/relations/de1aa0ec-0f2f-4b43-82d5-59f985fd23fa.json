@@ -1,0 +1,12 @@
+{
+  "id": "de1aa0ec-0f2f-4b43-82d5-59f985fd23fa",
+  "label": "A shared start for descent implies a shared individual",
+  "subject_kind": "statement",
+  "subject_id": "25dc7fac-d98a-47b5-81b6-4b51977c4ba6",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "0c641ea9-1513-49d3-92fa-d5a6ef198a35",
+  "verification_result_id": "3137c415-2690-4043-9506-e4ff22376849",
+  "strictness_result_id": "4174d592-ba5f-424e-8ee6-433d077f4b97",
+  "note": "The stronger version requires that at each accessible world some shared individual admit descent through actual concrete grounds. In the chain model all shared individuals at the other world have an infinite chain of grounds."
+}

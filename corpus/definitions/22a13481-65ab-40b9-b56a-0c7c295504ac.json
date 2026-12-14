@@ -1,0 +1,12 @@
+{
+  "id": "22a13481-65ab-40b9-b56a-0c7c295504ac",
+  "label": "Record of the ends and the effects for each test",
+  "term": "Record of the ends and the effects for each test",
+  "definition": "In this model a designated bearer supplies the governing end for the producer. For each admitted test and each bearer carrying out the instruction, record that end and the effect given by a fixed function of the latter bearer and that end.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.EndSetting.Control.record",
+  "definition_ids": [
+    "fa0a9d82-1237-4a98-9247-76d2242ee4f1"
+  ],
+  "note": "Analyst formulation. See docs/notes/end-setting.md."
+}

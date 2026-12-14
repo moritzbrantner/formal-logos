@@ -1,0 +1,11 @@
+{
+  "id": "78b6ba59-d06a-4a28-90a5-e99d1fe570aa",
+  "label": "Identify a root through shared nature when LIMITING_PRINCIPLE_2 is absent",
+  "argument_id": "35d06cac-aa6c-421a-9e86-7c653020f5cd",
+  "challenge_module": "TruthCore.Results.Causality.RootIndividuation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootIndividuation.Solution",
+  "theorem": "TruthCore.Results.Causality.RootIndividuation.fromUnlimited",
+  "comparator_config": "results/78b6ba59-d06a-4a28-90a5-e99d1fe570aa/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-individuation.md."
+}

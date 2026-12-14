@@ -1,0 +1,10 @@
+{
+  "id": "188182dc-1a09-43ca-8947-db42f9fa55d9",
+  "label": "Test a condition for applying the program criterion to the source",
+  "subject_kind": "argument",
+  "subject_id": "1335f191-f24a-4eeb-9e5e-ac4b50d5846d",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "f70d202f-d440-4ac0-ad83-4fe475c419c0",
+  "note": "The criterion concerns actual understanding. Its application to the source and the step to intellect remain open."
+}

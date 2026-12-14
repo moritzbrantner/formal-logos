@@ -1,0 +1,11 @@
+{
+  "id": "04f1fcc5-43ff-4066-b3b6-2d569704a01b",
+  "label": "A necessary actual root by local descent",
+  "argument_id": "d06d58c5-eddc-40cf-904f-99017221fa14",
+  "challenge_module": "TruthCore.Results.Explanation.LocalDescent.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.LocalDescent.Solution",
+  "theorem": "TruthCore.Results.Explanation.LocalDescent.actualRoot",
+  "comparator_config": "results/04f1fcc5-43ff-4066-b3b6-2d569704a01b/comparator.json",
+  "status": "solution-present",
+  "description": "With coherence, a contingent existence fact, local descent and ancestry, some concrete individual x exists at w and every accessible world. No existence fact of a concrete individual is earlier than the existence fact of x. If x had any actual concrete ground, the support path premise would give just such an earlier fact from some such ground."
+}

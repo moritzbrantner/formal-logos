@@ -1,0 +1,33 @@
+{
+  "id": "51ba54a2-fe6e-4545-a795-ff9abcc7f91e",
+  "label": "What the visibility requirement amounts to at roots with all represented acts",
+  "paraphrase": "Analyst formulation. If each actual root has every represented act then the requirement that a strict gain in formal possession require a new respect is equivalent to excluding unexplained absences of formal possession relative to bounded admissible profiles.",
+  "lean_declaration": "TruthCore.Causality.CapacityModes.Comparison",
+  "definition_ids": [
+    "41b9f47f-ae51-495d-98a7-10158bb6a097",
+    "5b250004-b964-4568-b8c8-a0481b0eea44",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "3f8e5e3c-e85a-4388-af9c-4da1c8a02069",
+    "a5452da9-32eb-47d4-98fb-0da507cf4ce5",
+    "c48266c2-ba78-41c2-8860-61273abf0ef8",
+    "5f851204-5991-5e16-87f1-e8b3ed729708",
+    "a5bda545-3e76-5240-808d-25f897a07be5"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "1aef8986-ed29-564f-9803-d812d2ff63e1",
+    "2eef7e66-376a-57e0-81de-9757a1ae1e14",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "bb604f7b-9e16-4168-b433-be76bd3995a9"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "e2ff6c87-b954-4d33-b832-c08c91fd9f5a",
+  "label": "Compare two recipients in the space of natural numbers with one extra point",
+  "argument_id": "e6da8dcd-b2c8-4904-bd58-c6bdd9920551",
+  "challenge_module": "TruthCore.Results.Causality.CompactSuppliers.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactSuppliers.Solution",
+  "theorem": "TruthCore.Results.Causality.CompactSuppliers.comparison",
+  "comparator_config": "results/e2ff6c87-b954-4d33-b832-c08c91fd9f5a/comparator.json",
+  "status": "solution-present",
+  "description": "Both models have varying populations and retain a ground for the same recipient within each model. See docs/notes/compact-suppliers.md."
+}

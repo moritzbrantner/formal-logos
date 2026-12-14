@@ -1,0 +1,21 @@
+{
+  "id": "b68179ff-7040-48d2-9137-60c487a62f78",
+  "label": "What must a program retain to revise a signal recommendation?",
+  "paraphrase": "Analyst comparison. Start with code 0 and a preference for inclusion. Either toggle one coordinate or, in a separate test, give its new value. Under toggles a single bit toggles each time. Under assignments the register gives recommendation 1 exactly when the two bits differ. In both tests, after each finite sequence, only the signal given by the recommendation passes `FavouringSelects` under the current comparison. With code held fixed, the recommendation profile satisfies `GoodGeneral` exactly when some candidate signal is absent as an input at some sequence. Under toggles the single bit admits no exact criterion for whether the preference is reversed. For any `Program` matching the register under `SameBehaviour`, subsequent acceptance after setting the preference to inclusion reads the previous code and acceptance after setting the code to 0 reads the previous preference bit. Loading code then preference gives distinct states for distinct pairs.",
+  "lean_declaration": "TruthCore.Explanation.SignalGuidance.Comparison",
+  "definition_ids": [
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "aaaad7b2-fd1c-49ad-ac0b-666763ef96df",
+    "45541b02-ec42-4bae-9d45-4c67d2902004",
+    "da7e9520-18d1-4514-8490-186e7b29a56d",
+    "071b24f0-ef72-4012-8c7d-ab3be3335961",
+    "b28d7e04-694b-442b-a42b-65f39190956f",
+    "ec66dff1-81d6-4fbd-beaa-de1845a871ec",
+    "19deb631-a8e0-48e1-ac5e-c755c94762b7",
+    "a6e1ef95-8138-5cfc-8fe2-1202ba3b9a5c"
+  ],
+  "disambiguation_ids": [
+    "8430c7dc-2972-4f47-87a9-ce4676533cdf",
+    "0dfbd449-6bba-4263-b6d4-3fd5891562a5"
+  ]
+}

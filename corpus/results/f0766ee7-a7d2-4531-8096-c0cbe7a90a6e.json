@@ -1,0 +1,11 @@
+{
+  "id": "f0766ee7-a7d2-4531-8096-c0cbe7a90a6e",
+  "label": "Test the identification of fresh tags with supplied existence facts",
+  "argument_id": "06fa2669-06eb-41f2-a92a-be88385ec41e",
+  "challenge_module": "TruthCore.Results.Explanation.ExistenceDesignation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ExistenceDesignation.Solution",
+  "theorem": "TruthCore.Results.Explanation.ExistenceDesignation.designation",
+  "comparator_config": "results/f0766ee7-a7d2-4531-8096-c0cbe7a90a6e/comparator.json",
+  "status": "solution-present",
+  "description": "Check old facts and new tags separately. Without new arrows no path can end at a tag. Under the separate convention of copying arrows along the identification, project a path or lift it through old intermediate facts. Test failure by classical cases. See docs/notes/existence-designation.md."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "4f082617-1a0c-459c-b114-3a61ec7bbf30",
+  "label": "Separate the two conditions on actual suppliers",
+  "argument_id": "ae515bbc-d2ea-4da9-89d5-ae6c79ca59ad",
+  "challenge_module": "TruthCore.Results.Causality.CompactSuppliers.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactSuppliers.Solution",
+  "theorem": "TruthCore.Results.Causality.CompactSuppliers.difference",
+  "comparator_config": "results/4f082617-1a0c-459c-b114-3a61ec7bbf30/comparator.json",
+  "status": "solution-present",
+  "description": "This tests the two conditions in the same model. See docs/notes/compact-suppliers.md."
+}

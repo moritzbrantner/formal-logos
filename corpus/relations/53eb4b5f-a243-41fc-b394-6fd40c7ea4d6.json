@@ -1,0 +1,12 @@
+{
+  "id": "53eb4b5f-a243-41fc-b394-6fd40c7ea4d6",
+  "label": "Factivity and well-founded reasons strengthen local descent",
+  "subject_kind": "statement",
+  "subject_id": "b0a92232-c0e9-4436-a4ed-86b76b131f83",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "9429cd6e-f55c-4acf-98a7-b6606d3584cb",
+  "verification_result_id": "7dbdabbe-f624-46a1-9694-8020ca44a9cb",
+  "strictness_result_id": "cc4fc7f8-6d1f-479c-b62e-51247f5f600b",
+  "note": "Restriction at the same world of the same arena. The first profile satisfies local descent despite infinite chains of reasons."
+}

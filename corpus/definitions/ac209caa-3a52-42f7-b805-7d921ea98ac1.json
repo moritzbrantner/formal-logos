@@ -1,0 +1,16 @@
+{
+  "id": "ac209caa-3a52-42f7-b805-7d921ea98ac1",
+  "label": "The exercises of the CAUSE_2 sources fix each actual response",
+  "term": "Agreement on the causes of a response",
+  "definition": "For every actual respect other than esse the response holds with all inputs present. Any two tests that agree on the inputs from its causes agree on the response.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.ResponseVariation.ProducersFix",
+  "definition_ids": [
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "c19faf56-0908-5e6e-8c39-ccba40dce5d1",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168"
+  ],
+  "note": "Analyst formulation. See docs/notes/response-variation.md for the open application and limits."
+}

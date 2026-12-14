@@ -1,0 +1,10 @@
+{
+  "id": "f74a76d8-a2dd-4968-8f7e-88f08ac0dc39",
+  "label": "Omitting one rule at a time for two suppliers of one esse (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "276bdeea-98a9-4c70-81a4-274fd2102435",
+  "rule": "Check unrestricted rows and a restriction to the actual row",
+  "meaning": "The connected plural graph has disjoint ancestry and fails joining. Requiring all contributions permits indispensable suppliers. Either contribution can instead suffice. Restriction to one row and unconditional delivery test the remaining rules. The standing graph satisfies all four rules.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

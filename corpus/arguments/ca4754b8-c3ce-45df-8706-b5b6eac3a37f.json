@@ -1,0 +1,28 @@
+{
+  "id": "ca4754b8-c3ce-45df-8706-b5b6eac3a37f",
+  "label": "Variation of the response excludes full modal collapse",
+  "premise_statement_ids": [
+    "a34cc00d-0a61-4d37-9b93-ccce4a08f0c8"
+  ],
+  "conclusion_statement_id": "185ce448-0297-51f9-95f6-e272dba93156",
+  "inference_ids": [
+    "60e60dd5-3e29-468c-bc2b-08344db82f20"
+  ],
+  "meaning": "The response holds here and fails at an accessible world.",
+  "definition_ids": [
+    "7ecddce7-2657-452b-8322-d89dd3292cca",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "f9a77a01-4dcf-5a1d-9bf7-a45a466ce504",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "35fa7162-6cb3-52e1-ac5b-66afc318c74f",
+    "2d935e8e-a7d0-50db-999d-a5271406a372",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

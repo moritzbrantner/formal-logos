@@ -1,0 +1,11 @@
+{
+  "id": "a244cec6-b1ec-4e24-91b4-7f654b423f45",
+  "label": "Check the condition on nonempty removals where ordinary determination fails",
+  "argument_id": "642db1d5-c3c5-41be-a191-73f748cc4083",
+  "challenge_module": "TruthCore.Results.Explanation.AncestryDifference.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestryDifference.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestryDifference.regressTest",
+  "comparator_config": "results/a244cec6-b1ec-4e24-91b4-7f654b423f45/comparator.json",
+  "status": "solution-present",
+  "description": "Every node has an incoming arrow. Thus even the singleton containing zero covers the empty set of sources reaching each target. With no permitted sets to check an eligible target suffices."
+}

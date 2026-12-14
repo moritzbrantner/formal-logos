@@ -1,0 +1,11 @@
+{
+  "id": "0ee750ef-ad1d-42c6-b210-1460dc852d01",
+  "label": "Identify the GOD_1 maximum with the root meeting the proposed GOD_4 criterion",
+  "argument_id": "09908895-db9a-4722-ae85-2ac60ae3d8b7",
+  "challenge_module": "TruthCore.Results.Logic.NamingAssent.Challenge",
+  "solution_module": "TruthCore.Results.Logic.NamingAssent.Solution",
+  "theorem": "TruthCore.Results.Logic.NamingAssent.naming",
+  "comparator_config": "results/0ee750ef-ad1d-42c6-b210-1460dc852d01/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional on the description and an open recognition rule. See docs/notes/naming-assent.md."
+}

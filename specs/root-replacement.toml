@@ -1,0 +1,180 @@
+[batch]
+vocab = "TruthCore.Causality.RootReplacement"
+results = "TruthCore.Results.Causality.RootReplacement"
+
+[[statement]]
+id = "0a2cbb10-9a57-4741-a88d-aae02a2c8864"
+label = "A local root in each population with no newcomer"
+lean = "Supplied"
+definitions = ["97f4cd1b-254e-4592-9e25-cdbc2040fad4", "cdbbae1a-5cce-4367-b6b4-d135135a2ecd", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "ba85645e-b933-5a7f-a648-b527dea115fa", "9aa95dab-4e15-56e4-b9cf-8ad8aef87540", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst formulation. At each accessible world where every concrete individual present exists here, there is some concrete root at that world."
+
+[[statement]]
+id = "a52b9d52-cf49-4aaa-b687-765b6debf748"
+label = "Roots in populations with no newcomer are roots here"
+lean = "Reflected"
+definitions = ["f43fc8c7-d415-48e6-aca6-50936838528f", "cdbbae1a-5cce-4367-b6b4-d135135a2ecd", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "ba85645e-b933-5a7f-a648-b527dea115fa", "9aa95dab-4e15-56e4-b9cf-8ad8aef87540", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst formulation. At each accessible world where every concrete individual present exists here, every concrete root at that world is a concrete root here."
+
+[[statement]]
+id = "f855241e-118d-4d69-aa47-1006632e8ea8"
+label = "Possible absence without any given finite set of newcomers"
+lean = "Avoid"
+definitions = ["cd28a512-8eb1-44c0-852d-8bf352ed73d7", "cdbbae1a-5cce-4367-b6b4-d135135a2ecd", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "ba85645e-b933-5a7f-a648-b527dea115fa", "3e18234a-b88c-41d1-b532-68f2448feabd", "935227a1-cba2-4c65-95d1-f23f9d338289"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst formulation. For each actual concrete individual that can be absent, and each finite set of concrete candidates absent here, some accessible world lacks both the individual and all members of that set. The world may vary with the set."
+
+[[statement]]
+id = "22ba770e-9058-4d0b-9297-7a1e30abdecd"
+label = "Compact sets of worlds of absence"
+lean = "CompactLoss"
+definitions = ["dc35c796-3edb-49a4-b74d-d5b1f65dc419", "cdbbae1a-5cce-4367-b6b4-d135135a2ecd", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "ba85645e-b933-5a7f-a648-b527dea115fa", "3e18234a-b88c-41d1-b532-68f2448feabd"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst formulation. For each actual concrete individual every open cover of the accessible worlds where it is absent contains a finite cover of the same worlds."
+
+[[statement]]
+id = "d5716307-1f6c-4939-956a-54762efcc36c"
+label = "The presence of each outsider is open"
+lean = "OpenArrival"
+definitions = ["8ce9ceed-2bc5-4f56-b756-0e4ae75caf64", "cdbbae1a-5cce-4367-b6b4-d135135a2ecd", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "ba85645e-b933-5a7f-a648-b527dea115fa", "935227a1-cba2-4c65-95d1-f23f9d338289"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst formulation. For each concrete candidate absent here the set of worlds where it exists is open for the given choice of open sets."
+
+[[statement]]
+id = "43e33b0a-e313-4e17-ab78-1847a49224f4"
+label = "Possible absence without any newcomer at the base"
+lean = "TruthCore.Causality.SubtractionArgument.SubtractableAt"
+definitions = ["cdbbae1a-5cce-4367-b6b4-d135135a2ecd", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "ba85645e-b933-5a7f-a648-b527dea115fa"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst formulation. If an actual concrete individual can be absent then there is an accessible world where it is absent and every concrete individual present there exists here."
+
+[[statement]]
+id = "f4ed876b-b7da-43de-828b-3024ceb42507"
+label = "A finite set of replacements if the unique root is absent"
+lean = "Cover"
+definitions = ["97f4cd1b-254e-4592-9e25-cdbc2040fad4", "f43fc8c7-d415-48e6-aca6-50936838528f", "3e18234a-b88c-41d1-b532-68f2448feabd", "935227a1-cba2-4c65-95d1-f23f9d338289", "cd28a512-8eb1-44c0-852d-8bf352ed73d7", "dc35c796-3edb-49a4-b74d-d5b1f65dc419", "8ce9ceed-2bc5-4f56-b756-0e4ae75caf64", "cdbbae1a-5cce-4367-b6b4-d135135a2ecd", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "ba85645e-b933-5a7f-a648-b527dea115fa", "9aa95dab-4e15-56e4-b9cf-8ad8aef87540", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst formulation. Given a unique actual root, local supply and reflection of roots for populations of actual individuals, compact absence and open sets of worlds of existence for candidates absent here, if the root can be absent then there is a finite set of concrete candidates absent here such that each accessible world without the root contains some member of the set."
+
+[[statement]]
+id = "ed251f48-1cd6-4d64-8228-2b876190a768"
+label = "Vary the possible replacements of the actual root"
+lean = "Control.Tests"
+definitions = ["97f4cd1b-254e-4592-9e25-cdbc2040fad4", "f43fc8c7-d415-48e6-aca6-50936838528f", "3e18234a-b88c-41d1-b532-68f2448feabd", "935227a1-cba2-4c65-95d1-f23f9d338289", "cd28a512-8eb1-44c0-852d-8bf352ed73d7", "dc35c796-3edb-49a4-b74d-d5b1f65dc419", "8ce9ceed-2bc5-4f56-b756-0e4ae75caf64", "cdbbae1a-5cce-4367-b6b4-d135135a2ecd", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "1b8baf77-84fa-5513-a138-7fa14840dd87", "f1457903-8e70-48ec-8263-c5d36a0e740d", "ba85645e-b933-5a7f-a648-b527dea115fa", "9aa95dab-4e15-56e4-b9cf-8ad8aef87540", "c57e2682-08e6-527e-950f-0fa0a7ff11ef", "a1b2e330-388f-4120-bc5c-969642317792", "52352824-6be9-53c6-83d4-82fed9a08cbb", "216b85b7-a406-48c4-93af-da75caa05421", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "c529e8d3-43e3-53a8-a82f-3955e9815265", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "83264cf5-01fe-52fc-9a00-eeb024f6496e"]
+paraphrase = "Analyst formulation. The model with one individual per natural number allows each finite set of candidates absent here to be absent with the root. When that root is absent someone new must exist. Two choices of open sets separate the conditions for the finite cover. Further models test local supply, reflection, finite avoidance and a case of joint satisfaction with possible absence of a dependent."
+
+[[argument]]
+id = "c1588156-43b4-4273-91c0-3afcbc26be76"
+label = "Necessity of the actual root from subtraction at the base"
+theorem = "necessary"
+premises = ["ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "7ab0ddcb-cf48-5457-bee7-b6ea9c13b6b1", "0a2cbb10-9a57-4741-a88d-aae02a2c8864", "a52b9d52-cf49-4aaa-b687-765b6debf748", "43e33b0a-e313-4e17-ab78-1847a49224f4"]
+conclusion = "d516423a-662c-4d37-b3b6-92d4635b787c"
+axioms = []
+rule = "Take a world with no newcomer"
+meaning = "If the unique actual root could be absent then some world without it would contain only actual concrete individuals among its concrete population. Its local root would also be a root here, contrary to uniqueness."
+description = "Analyst formulation. See docs/notes/root-replacement.md."
+strong_version_needed = {"43e33b0a-e313-4e17-ab78-1847a49224f4" = "In the infinite exchange model every finite set can be avoided but no actual root survives."}
+
+[[argument]]
+id = "481746c5-71f5-4a6c-af8f-bae89a60a3d5"
+label = "From finite avoidance to subtraction at the selected world"
+theorem = "subtract"
+premises = ["f855241e-118d-4d69-aa47-1006632e8ea8", "22ba770e-9058-4d0b-9297-7a1e30abdecd", "d5716307-1f6c-4939-956a-54762efcc36c"]
+conclusion = "43e33b0a-e313-4e17-ab78-1847a49224f4"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Take a finite subcover"
+meaning = "If every accessible absence of this individual requires some concrete individual absent here, the open sets for those individuals cover all those worlds. A finite cover contradicts avoidance of that finite set."
+description = "Analyst formulation. See docs/notes/root-replacement.md."
+
+[[argument]]
+id = "bf9fa2a5-0282-4920-bc47-b2a1b5e1da9d"
+label = "Subtraction here gives finite avoidance"
+theorem = "finite"
+premises = ["43e33b0a-e313-4e17-ab78-1847a49224f4"]
+conclusion = "f855241e-118d-4d69-aa47-1006632e8ea8"
+axioms = []
+rule = "Keep the same accessible world"
+meaning = "Use the same world with no new individual for each finite set."
+description = "Analyst formulation. See docs/notes/root-replacement.md."
+strong_version_needed = {"43e33b0a-e313-4e17-ab78-1847a49224f4" = "This is the implication from the strong version to the weak version."}
+
+[[relation]]
+id = "5be4c77f-1382-455c-bac4-2194858381f7"
+label = "Subtraction here gives finite avoidance"
+subject_kind = "statement"
+subject_id = "43e33b0a-e313-4e17-ab78-1847a49224f4"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "f855241e-118d-4d69-aa47-1006632e8ea8"
+verification_result_id = "bf9fa2a5-0282-4920-bc47-b2a1b5e1da9d"
+strictness_result_id = "493e8ff5-d5ca-4e35-a3de-29af2b5bc0f2"
+note = "The stronger condition requires one absence without any outsider instead of one absence for each finite set."
+
+[[argument]]
+id = "1dbd2fa6-f2c6-4171-942b-78f9e0ab64fa"
+label = "Local uniqueness with existence supplies a root in populations with no newcomer"
+theorem = "supply"
+premises = ["26d6b671-9886-4dd8-8de2-8b88c0531828"]
+conclusion = "0a2cbb10-9a57-4741-a88d-aae02a2c8864"
+axioms = []
+rule = "Use local existence"
+meaning = "Use the unique local root at each accessible world where no concrete individual is new."
+description = "Analyst formulation. See docs/notes/root-replacement.md."
+strong_version_needed = {"26d6b671-9886-4dd8-8de2-8b88c0531828" = "This is the implication from the strong version to the weak version."}
+
+[[relation]]
+id = "fa329a4b-6d3f-4b20-9da3-dca8c10f246f"
+label = "Local uniqueness with existence supplies a root in populations with no newcomer"
+subject_kind = "statement"
+subject_id = "26d6b671-9886-4dd8-8de2-8b88c0531828"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "0a2cbb10-9a57-4741-a88d-aae02a2c8864"
+verification_result_id = "1dbd2fa6-f2c6-4171-942b-78f9e0ab64fa"
+strictness_result_id = "493e8ff5-d5ca-4e35-a3de-29af2b5bc0f2"
+note = "The stronger condition also requires uniqueness and covers worlds with newcomers."
+
+[[argument]]
+id = "63703f47-f583-4a2d-b13a-fe39e1bc23e3"
+label = "A finite cost of losing the root"
+theorem = "cover"
+premises = []
+conclusion = "f4ed876b-b7da-43de-828b-3024ceb42507"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Cover by presence of outsiders"
+meaning = "Every accessible world without the unique actual root must contain a concrete individual absent here by local supply and reflection. Select a finite cover."
+description = "Analyst formulation. See docs/notes/root-replacement.md."
+
+[[relation]]
+id = "4069e0b2-51fb-430a-b79d-b788d3f35517"
+label = "A finite cost of losing the root"
+subject_kind = "argument"
+subject_id = "63703f47-f583-4a2d-b13a-fe39e1bc23e3"
+predicate = "tests"
+object_kind = "statement"
+object_id = "d516423a-662c-4d37-b3b6-92d4635b787c"
+note = "Test a requirement of the route from possible absence to a necessary actual root."
+
+[[argument]]
+id = "493e8ff5-d5ca-4e35-a3de-29af2b5bc0f2"
+label = "Test joint absence and local supply"
+theorem = "tests"
+premises = []
+conclusion = "ed251f48-1cd6-4d64-8228-2b876190a768"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare the assignments"
+meaning = "Test each choice of open sets on the same family over the natural numbers and vary the available populations in the finite models."
+description = "Analyst formulation. See docs/notes/root-replacement.md."
+
+[[relation]]
+id = "559c4db6-7d23-429d-8e30-c65c54780fff"
+label = "Test joint absence and local supply"
+subject_kind = "argument"
+subject_id = "493e8ff5-d5ca-4e35-a3de-29af2b5bc0f2"
+predicate = "tests"
+object_kind = "statement"
+object_id = "43e33b0a-e313-4e17-ab78-1847a49224f4"
+note = "Test a requirement of the route from possible absence to a necessary actual root."

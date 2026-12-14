@@ -1,0 +1,10 @@
+{
+  "id": "4465694c-abb8-42b5-b2dc-7a4da8f2922e",
+  "label": "Test the evidence at the end of one chain against all compatible readings (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "c0430cd1-39f1-481e-b5d1-275b6a2f114a",
+  "rule": "Use the final source and the path back to 0.",
+  "meaning": "In this family a terminal existence fact is contingent if its individual is missing at b. Otherwise that individual persists. Vary other sources and the actual grounds to test which answers still differ. See docs/notes/ancestry-search.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

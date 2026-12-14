@@ -1,0 +1,10 @@
+{
+  "id": "ec231264-4b1d-4823-884f-b26310d5643e",
+  "label": "Separate nonempty removals from the test with all starts present (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "d5f9c97a-850f-48b2-84f7-7c4e43a72196",
+  "rule": "Trace each surviving mark to a source outside the removal.",
+  "meaning": "If any permitted removal is nonempty, use the paths escaping it also for the empty test. Otherwise take the target supplied by the test with no marks withheld.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

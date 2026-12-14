@@ -1,0 +1,19 @@
+{
+  "id": "c23fc3f5-c327-4c68-9d64-f10bd096a412",
+  "label": "A contingent existence fact of an actual root has an earlier fact of an actual concretum",
+  "paraphrase": "Analyst premise. At w, for every actual concrete root whose existence fact is contingent at w, some actual concrete individual has a path of one or more reasons at w from its existence fact to the existence fact of that root.",
+  "lean_declaration": "TruthCore.Explanation.RootAlternation.EarlierForRoots",
+  "definition_ids": [
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

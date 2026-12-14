@@ -1,0 +1,11 @@
+{
+  "id": "9d9c4917-89ce-4fd8-b2bc-a894a5840793",
+  "label": "Uniqueness of the actual root bounds the distinct roots on paths to each root",
+  "argument_id": "78d03cfa-e434-4dad-b967-61eb2c9fb5d4",
+  "challenge_module": "TruthCore.Results.Explanation.RootAlternation.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RootAlternation.Solution",
+  "theorem": "TruthCore.Results.Explanation.RootAlternation.finite",
+  "comparator_config": "results/9d9c4917-89ce-4fd8-b2bc-a894a5840793/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation, attribution deferred. See docs/notes/root-alternation.md."
+}

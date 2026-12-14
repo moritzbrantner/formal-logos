@@ -1,0 +1,17 @@
+{
+  "id": "7c5aa4fc-818b-485c-a5e2-17dc81f2deb6",
+  "label": "A NECESSARY_2 actual concrete individual from population size and replacement (inference)",
+  "input_statement_ids": [
+    "72b709be-c320-4a86-8279-78b4b2235890",
+    "b29544e1-1e73-4830-990c-ff9c0b2a9145",
+    "83d86830-8af0-4208-9923-7ccf2f726c0b",
+    "3bb96ee8-9d38-4d7e-8b60-41429305a2c4",
+    "7bd74f56-0c3e-40df-9081-5b01e14cba6d",
+    "9f8b41e8-453d-4918-973b-eae372ebea77"
+  ],
+  "output_statement_id": "b19ffd92-01bd-5c0b-9643-e7407137ea5e",
+  "rule": "Compare a missing individual with the members of a full population",
+  "meaning": "Take the concrete individual in the bound. A maximal population missing that individual would have to be full and every member would have an equal or higher rank. Including the missing individual in the count would exceed the bound. By REALIZATION_LAW_2 and existence through realization the individual is present at every world.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

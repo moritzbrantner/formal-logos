@@ -1,0 +1,15 @@
+{
+  "id": "9f8b41e8-453d-4918-973b-eae372ebea77",
+  "label": "Some concrete individual has at most k at its rank or above, including itself",
+  "paraphrase": "OPEN analyst premise. Some concrete individual b satisfies the following bound. Every finite set of individuals with ranks equal to or above the rank of b has at most k members, counting b among those eligible.",
+  "lean_declaration": "TruthCore.Explanation.ValueCapacity.Room",
+  "definition_ids": [
+    "9b63ae81-c0e4-440f-bd35-146c86e6be54",
+    "ba251c8d-e67d-4b5c-af02-9a3e240a82c0",
+    "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "c3d51ebc-96a1-4550-b52e-cadf8bd96ab7",
+  "label": "Check changing grounds of a recipient present throughout (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "c8359f92-e407-4db2-9325-2d126d51578f",
+  "rule": "Check the two alternatives and the common root",
+  "meaning": "Each ground of the recipient can be absent while the other is present. Both depend on the same actual root.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

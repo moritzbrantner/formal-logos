@@ -1,0 +1,36 @@
+{
+  "id": "3df75e2b-9074-45f9-a741-eb873cefedc4",
+  "label": "Does participation by this individual support assent to actuality implying being?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "630273f8-b7f8-5b6a-895f-5d2ff23e84cc",
+    "0436de86-6579-53f2-9ff5-2111ba44ebae",
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "db9b0a0a-6fcd-4d78-9030-1aa3e6db6d36",
+    "98ab4acd-df93-4268-96ac-89e54eeffcee",
+    "866fb2b8-5936-4890-bff2-a2e9eb4a564d",
+    "c22cef71-e58b-4bd4-9d27-64f7727b707b",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "When realization reports depend only on present inputs, removing just one input and losing the realization identifies an existing bearer under excluded middle. With the step from existence to esse one such test per bearer of any other actuality suffices. The exact remaining premises of 4fa57ac9 still allow an absent candidate to have a characterization counted as actual. In that case the conclusion can fail. The same loss rule can select assent, denial or giving no answer. Without weights, actual performance supports local assent given representation of that episode as existing. See docs/notes/bearer-evidence.md.",
+  "evidence": [
+    "301437b2-eff3-4187-afc1-693af4868891",
+    "bbcc5120-8a62-4309-9f51-ae889e684cb3",
+    "5fa943f8-1f03-447d-aaa1-ac6c6ccceef2",
+    "3072e9df-6872-4cd0-ab4e-55f8f03043a0",
+    "92412215-98c9-4143-9015-285fb7bc597e",
+    "PR-2400"
+  ],
+  "blocker": "For each remaining bearer, especially one to which we attribute only eminent possession, identify a realization involving it and distinguish that input from a description. The existence of some report table is equivalent to the target given both directions between esse and existence and excluded middle. It supplies no independent support. The weights and cost of giving no answer remain open.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

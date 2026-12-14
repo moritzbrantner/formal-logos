@@ -1,0 +1,10 @@
+{
+  "id": "6b6ab9f2-98f9-46fb-a518-75a531f41e6e",
+  "label": "Test the maximum at esse alongside endless ascent",
+  "subject_kind": "argument",
+  "subject_id": "7b3f6698-aa53-4005-86fa-ce9abf9f08e6",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "e4e6b0cd-f61a-5605-a302-573c67cf063a",
+  "note": "A sequence of strict increases without end is compatible with this conclusion."
+}

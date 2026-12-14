@@ -1,0 +1,10 @@
+{
+  "id": "54abea70-92b4-4e7c-b7e9-faf5951d683c",
+  "label": "The final empty list and the case for ancestry",
+  "subject_kind": "argument",
+  "subject_id": "d233b798-cb86-4485-b930-e6344a88caf7",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "note": "In this family a terminal existence fact is contingent if its individual is missing at b. Otherwise that individual persists. Vary other sources and the actual grounds to test which answers still differ."
+}

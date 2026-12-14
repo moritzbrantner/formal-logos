@@ -1,0 +1,10 @@
+{
+  "id": "37caf32a-6575-4479-b842-132edbf9056f",
+  "label": "Test joining by Compare reporting all pairs with reporting matches alone",
+  "subject_kind": "argument",
+  "subject_id": "8523328b-2ea8-4425-901a-bf7512f51e75",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "9cd1588d-4416-439e-ac0c-190d46e6b753",
+  "note": "A filter keeping only matches removes the distinction between the tables on this report."
+}

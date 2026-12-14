@@ -1,0 +1,11 @@
+{
+  "id": "4ecf9f49-e93a-462a-b669-4cfe5158bb31",
+  "label": "Test compactness and closed ancestry alongside an infinite regress",
+  "argument_id": "4c65b009-ba4f-4d5e-8034-1640367bf638",
+  "challenge_module": "TruthCore.Results.Causality.CompactAncestry.Challenge",
+  "solution_module": "TruthCore.Results.Causality.CompactAncestry.Solution",
+  "theorem": "TruthCore.Results.Causality.CompactAncestry.limitTest",
+  "comparator_config": "results/4ecf9f49-e93a-462a-b669-4cfe5158bb31/comparator.json",
+  "status": "solution-present",
+  "description": "The interpretation explicitly adds a root. It tests compatibility only. See docs/notes/compact-ancestry.md."
+}

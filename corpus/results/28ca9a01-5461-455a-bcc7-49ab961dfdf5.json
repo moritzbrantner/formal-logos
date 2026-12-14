@@ -1,0 +1,11 @@
+{
+  "id": "28ca9a01-5461-455a-bcc7-49ab961dfdf5",
+  "label": "Test the shared exercise requirement on alternating roots",
+  "argument_id": "3b66fb67-e0b7-497c-aaf7-bfee4961c6ec",
+  "challenge_module": "TruthCore.Results.Causality.InnerIndividuation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.InnerIndividuation.Solution",
+  "theorem": "TruthCore.Results.Causality.InnerIndividuation.tests",
+  "comparator_config": "results/28ca9a01-5461-455a-bcc7-49ab961dfdf5/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/inner-individuation.md."
+}

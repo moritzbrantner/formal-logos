@@ -1,0 +1,14 @@
+{
+  "id": "e59028cf-6265-4a13-805f-ff49683ff319",
+  "label": "What the report claims about the immediate reasons at each individual",
+  "term": "individual test for reports of an end or of continuing reasons",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.AncestrySearch.item",
+  "definition": "At world a let i name an individual in the population of natural numbers. With no end specified the test asks whether the existence fact of i has some immediate reason among the existence facts. With an end specified at x the test asks for the existence fact of i + 1 as a reason if i is below x, for no immediate reason if i is x and for nothing if i is above x. Where either test requires a reason it allows further reasons.",
+  "definition_ids": [
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "note": "The claim in the report is that the test holds for every i. The event of getting the report is separate and can include errors. See docs/notes/ancestry-search.md."
+}

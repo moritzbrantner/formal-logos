@@ -1,0 +1,100 @@
+[batch]
+vocab = "TruthCore.Causality.AppraisalInclination"
+results = "TruthCore.Results.Causality.AppraisalInclination"
+
+[[statement]]
+id = "A selected form presents a possessed good for comparison in each GOD_4 with HAS_INTELLECT_1"
+lean = "PrincipalAppraisal"
+definitions = ["DEF-GOD-OF-CLASSICAL-THEISM", "DEF-HAS-INTELLECT", "DEF-APPETITIVE-OBJECT-ASPECT", "fb2759f7-aecb-4921-9f82-61de72a45245", "99f1191f-fd40-4db2-98a5-b8b976dd2015"]
+paraphrase = "Open analyst premise. For each GOD_4 with HAS_INTELLECT_1, the bearer's act of understanding is through the intelligible `primary g`. The bearer judges something good under it. The comparison for this bearer and `primary g` meets `Matched`."
+
+[[statement]]
+id = "Preference respects inclusion in the selected appraisal of each GOD_4"
+lean = "NoReversal"
+definitions = ["DEF-GOD-OF-CLASSICAL-THEISM", "99f1191f-fd40-4db2-98a5-b8b976dd2015"]
+paraphrase = "Open analyst premise. For each GOD_4 at `primary g`, if the bearer judges the second attitude to meet every respect the first meets, the number expressing preference for the second is at least that for the first."
+
+[[statement]]
+id = "Each GOD_4 prefers one attitude to another at the selected form"
+lean = "OwnDifference"
+definitions = ["DEF-GOD-OF-CLASSICAL-THEISM", "99f1191f-fd40-4db2-98a5-b8b976dd2015"]
+paraphrase = "Open analyst premise. For each GOD_4, some attitude has a strictly higher number than another in the preference of this very bearer at `primary g`."
+
+[[statement]]
+id = "The difference between judging and preferring a response to a possessed good"
+lean = "Boundary"
+definitions = ["99f1191f-fd40-4db2-98a5-b8b976dd2015", "6d10034e-73d2-44b8-85d9-d5f17cf0e5e8"]
+paraphrase = "In any matched comparison where preference respects inclusion, strict preference somewhere is equivalent to `Rest`. For any matched comparison, preference fixed by the resulting possession alone excludes `Rest`. Giving every response zero preserves the match and the judgments, respects inclusion and excludes `Rest`."
+
+[[statement]]
+id = "Two cases with NOESIS_2 and the same appraisal but different preferences"
+lean = "Control.Tests"
+definitions = ["DEF-GOD-OF-CLASSICAL-THEISM", "DEF-HAS-INTELLECT", "DEF-HAS-WILL", "DEF-APPETITIVE-OBJECT-ASPECT", "fb2759f7-aecb-4921-9f82-61de72a45245", "99f1191f-fd40-4db2-98a5-b8b976dd2015", "6d10034e-73d2-44b8-85d9-d5f17cf0e5e8", "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"]
+paraphrase = "Both assignments have NOESIS_2 at `true`, a strict difference in respects met, the same assessments, representation and available responses. Both meet the intellect, appraisal, inclusion and recognition conditions. In one, the preference premise fails and a GOD_4 with HAS_INTELLECT_1 lacks HAS_WILL_1. In the other, the premise and GOD_4 HAS_WILL_1 hold while `AppraisedFormInclines` fails."
+
+[[argument]]
+id = "Compare preference and judgment at fixed possession"
+theorem = "boundary"
+premises = []
+conclusion = "The difference between judging and preferring a response to a possessed good"
+rule = "Bound the two responses by the ends of the comparison"
+meaning = "The neutral attitude is below every attitude and the full response above every attitude in the weak order. A strict difference between any two puts the ends in strict order. Both leave possession unchanged. Giving all attitudes zero preserves the judgments."
+description = "Analyst formulation. See docs/notes/appraisal-inclination.md."
+
+[[argument]]
+id = "GOD_4 HAS_WILL_1 from preference at one selected form"
+theorem = "willFromResponse"
+definitions = ["DEF-GOD-OF-CLASSICAL-THEISM", "DEF-HAS-INTELLECT", "DEF-HAS-WILL", "DEF-APPETITIVE-OBJECT-ASPECT", "fb2759f7-aecb-4921-9f82-61de72a45245", "99f1191f-fd40-4db2-98a5-b8b976dd2015", "6d10034e-73d2-44b8-85d9-d5f17cf0e5e8"]
+premises = ["STMT-GOD-HAS-INTELLECT", "A selected form presents a possessed good for comparison in each GOD_4 with HAS_INTELLECT_1", "Preference respects inclusion in the selected appraisal of each GOD_4", "Each GOD_4 prefers one attitude to another at the selected form", "6f3f1c14-9d10-4bfa-bdc0-6dfae1d0554a"]
+conclusion = "STMT-GOD-HAS-WILL"
+strong_version_needed = { "A selected form presents a possessed good for comparison in each GOD_4 with HAS_INTELLECT_1" = "The weaker premise supplies some form. The proof uses the match at the very form where the bearer has a preference." }
+rule = "Apply the comparison at the selected form and recognize the resulting preference"
+meaning = "For each GOD_4 the intellect and appraisal premises supply the match at `primary g`. The inclusion and preference premises give `Rest` there. The recognition premise uses this preference for `InclinedTo` and gives HAS_WILL_1."
+description = "Analyst formulation. See docs/notes/appraisal-inclination.md."
+
+[[argument]]
+id = "Project the appraisal from the selected form"
+theorem = "appraisal"
+premises = ["A selected form presents a possessed good for comparison in each GOD_4 with HAS_INTELLECT_1"]
+conclusion = "700215cd-e9b9-465c-9075-fd6583f197eb"
+weakening = true
+transcription = "single_application"
+rule = "Supply the selected form as witness"
+meaning = "Keep the appraisal and drop the conditions on responses."
+
+[[argument]]
+id = "Test the rule for appraised forms at two forms"
+theorem = "tests"
+premises = []
+conclusion = "Two cases with NOESIS_2 and the same appraisal but different preferences"
+rule = "Compare the two assignments at the same bearer"
+meaning = "One assignment gives every attitude zero. The other gives higher preference for meeting one of the two respects at `primary g` alone. Both preserve the same appraisal and available responses."
+description = "Analyst formulation. See docs/notes/appraisal-inclination.md."
+
+[[relation]]
+id = "The selected appraisal adds a comparison of attitudes"
+subject_kind = "statement"
+subject_id = "A selected form presents a possessed good for comparison in each GOD_4 with HAS_INTELLECT_1"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "700215cd-e9b9-465c-9075-fd6583f197eb"
+verification_result_id = "Project the appraisal from the selected form"
+note = "The selected form witnesses the appraisal. The stronger premise also matches the comparison at that form."
+
+[[relation]]
+id = "Test whether the appraisal of a possessed good supplies a preference"
+subject_kind = "result"
+subject_id = "Compare preference and judgment at fixed possession"
+predicate = "tests"
+object_kind = "statement"
+object_id = "69bbed47-72f4-4ca0-a925-05f7969cfa03"
+note = "The comparison tests the move to preference for rest at a form presenting a possessed good."
+
+[[relation]]
+id = "Test whether an intellect that judges a response better must prefer it"
+subject_kind = "result"
+subject_id = "Test the rule for appraised forms at two forms"
+predicate = "tests"
+object_kind = "statement"
+object_id = "STMT-WILL-FOLLOWS-INTELLECT"
+note = "The assignment with equal preferences has an intellectual bearer without will even with a strict difference in its judgments."

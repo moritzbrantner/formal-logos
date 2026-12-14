@@ -1,0 +1,11 @@
+{
+  "id": "74e9dba7-f92d-4069-a6a2-aec59fcae80d",
+  "label": "Test three accounts on the same finite search for earlier existence facts",
+  "argument_id": "ff4b1983-18e2-4d96-a06b-5191534ce533",
+  "challenge_module": "TruthCore.Results.Explanation.AncestrySearch.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestrySearch.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestrySearch.finiteEvidence",
+  "comparator_config": "results/74e9dba7-f92d-4069-a6a2-aec59fcae80d/comparator.json",
+  "status": "solution-present",
+  "description": "The two accounts ending at x agree on every reported link with the endless account. In both, a source reaches individual 0. Only one ending keeps that source throughout. Apply the two aims of accuracy and compare losses on the same readings. See docs/notes/ancestry-search.md."
+}

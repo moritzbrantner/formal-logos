@@ -1,0 +1,10 @@
+{
+  "id": "90efd83b-ea30-44e0-b7ac-aa61db6ae3c2",
+  "label": "Test concrete contingency with the subject present throughout",
+  "subject_kind": "argument",
+  "subject_id": "a5ac821e-5c85-4b2a-a6e7-01578a654c76",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "c94b5446-e7e7-5b36-9bed-288959725526",
+  "note": "Test concrete contingency with the subject present throughout."
+}

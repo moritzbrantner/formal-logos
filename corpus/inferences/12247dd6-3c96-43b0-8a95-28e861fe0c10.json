@@ -1,0 +1,15 @@
+{
+  "id": "12247dd6-3c96-43b0-8a95-28e861fe0c10",
+  "label": "Derive possible coexistence of roots along population paths (inference)",
+  "input_statement_ids": [
+    "2b20b5af-d653-56ba-8001-35903fb3d1ea",
+    "26d6b671-9886-4dd8-8de2-8b88c0531828",
+    "10e44618-b49c-4bcc-8f25-fa82d207eb88",
+    "3fe4673c-73cc-42aa-9e6c-7c4075bee4ce"
+  ],
+  "output_statement_id": "78da0e12-97ab-4965-b0e7-21a777fd2719",
+  "rule": "Carry the root along a finite path",
+  "meaning": "Reflexivity puts the base on the graph. Along an inclusion a root passes to the larger population. Existence below and uniqueness above give the reverse step. The same root throughout gives possible coexistence.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

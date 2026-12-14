@@ -1,0 +1,10 @@
+{
+  "id": "3e30ef78-1f47-4f87-aada-5d6cba844fa3",
+  "label": "Test the two signature fields required for the classical root",
+  "subject_kind": "argument",
+  "subject_id": "3f7416fc-5954-4cb5-8eac-18cdee03ae30",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "da3facd6-008e-5e76-92fa-677350c2dfdb",
+  "note": "The general comparison is applied to an instance where the source has all eight attributes."
+}

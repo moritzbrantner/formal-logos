@@ -1,0 +1,14 @@
+{
+  "id": "97f4fe1e-c5e2-4cac-ae50-2f21cf2a27d2",
+  "label": "Identifying oneself among subjects from grounded answers",
+  "term": "Identifying oneself among subjects from grounded answers",
+  "definition": "Compare subjects with the same given information as a selected subject. Keep those satisfying every answer “the end switches in my comparison” that the selected subject apprehends with cognitive basis. Each remaining candidate must equal the selected subject. Applied where the selected subject satisfies both answers. This test of discrimination leaves open whether the subject reaches that conclusion.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SelfLocation.Locates",
+  "definition_ids": [
+    "2b24fc69-7a1e-4b7b-9aea-2624b3ca3f1d",
+    "07f3fb85-6036-4e42-8eb8-a18db846719f",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"
+  ],
+  "note": "Analyst formulation. See docs/notes/self-location.md."
+}

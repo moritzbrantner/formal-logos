@@ -1,0 +1,11 @@
+{
+  "id": "0a5ac515-4005-410a-9cb1-3921d788b95c",
+  "label": "Distinguish reversing a preference from specifying it anew",
+  "argument_id": "7348e98c-113e-4857-8f44-633c7ca3c9bc",
+  "challenge_module": "TruthCore.Results.Explanation.SignalGuidance.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.SignalGuidance.Solution",
+  "theorem": "TruthCore.Results.Explanation.SignalGuidance.comparison",
+  "comparator_config": "results/0a5ac515-4005-410a-9cb1-3921d788b95c/comparator.json",
+  "status": "solution-present",
+  "description": "The signal comparison yields the exclusive or of code and preference. Each toggle reverses that bit. A toggle of each kind restores the bit while reversing the preference. Assigning a value instead lets two separate continuations recover both coordinates from any `Program` with `SameBehaviour` as the register. See docs/notes/signal-reason.md."
+}

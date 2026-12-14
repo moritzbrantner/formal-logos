@@ -1,0 +1,10 @@
+{
+  "id": "abf24092-4c69-4b8e-bd9a-f51e96c12dcf",
+  "label": "Identify paths common in their endpoints across all fitting relations (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "bd3110ca-091e-4f60-9181-49ecb8f45e6c",
+  "rule": "Induct on the rule for the forward direction.",
+  "meaning": "For the converse use the relation under which inclusion of the first fact implies inclusion of the second. If a record lacks an included effect it has some contributor that is not included. See docs/notes/endpoint-loss.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

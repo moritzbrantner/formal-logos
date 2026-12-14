@@ -1,0 +1,24 @@
+{
+  "id": "7959846d-3075-4383-bb31-de170956e7b3",
+  "label": "Every actual root gives esse to a participant with wisdom",
+  "term": "Every actual root gives esse to a participant with wisdom",
+  "definition": "Each actual root gives esse efficiently to a distinct actual recipient with the selected determination. This giving is total. The recipient actually has ESSE_BY_PARTICIPATION_1. The witness may vary with the root.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.SelfQuestion.Recipient",
+  "definition_ids": [
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "14d30c53-51c2-502d-b009-247dac0421e0",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "8934912c-7997-4af7-9520-ec94ff221043",
+    "33ebf451-eb02-48f5-b420-24a34da9b865",
+    "65e38ffa-5a1c-55d0-935c-6538d843b780",
+    "3aba5f19-f48d-50db-bc57-93ba2e99f845",
+    "04d7652c-25df-46b0-8bef-2b619664855b"
+  ],
+  "note": "Analyst formulation. See docs/notes/self-question.md."
+}

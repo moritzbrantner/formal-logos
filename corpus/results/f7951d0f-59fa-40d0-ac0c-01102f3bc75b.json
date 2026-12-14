@@ -1,0 +1,11 @@
+{
+  "id": "f7951d0f-59fa-40d0-ac0c-01102f3bc75b",
+  "label": "Check changing grounds of a recipient present throughout",
+  "argument_id": "65395d61-8b44-4bf3-b07c-cdc27e7527fb",
+  "challenge_module": "TruthCore.Results.Causality.RetainedGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RetainedGround.Solution",
+  "theorem": "TruthCore.Results.Causality.RetainedGround.alternation",
+  "comparator_config": "results/f7951d0f-59fa-40d0-ac0c-01102f3bc75b/comparator.json",
+  "status": "solution-present",
+  "description": "The selected grounding relation is given in the model. See docs/notes/retained-ground.md."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "987cf86f-5cc1-4397-8d70-ed2695d3cce8",
+  "label": "The classical root conclusion strengthens the description without naming",
+  "subject_kind": "statement",
+  "subject_id": "da3facd6-008e-5e76-92fa-677350c2dfdb",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "f70d202f-d440-4ac0-ad83-4fe475c419c0",
+  "verification_result_id": "a9d5f7f0-d771-4c56-ab81-95d3959ae87f",
+  "strictness_result_id": "1230877b-e764-4cef-8e4a-f91a9b794354",
+  "note": "Keep the carrier and the description fixed. The empty extension of the name suffices to separate the two conclusions."
+}

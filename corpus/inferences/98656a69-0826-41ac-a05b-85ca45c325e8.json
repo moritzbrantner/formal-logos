@@ -1,0 +1,14 @@
+{
+  "id": "98656a69-0826-41ac-a05b-85ca45c325e8",
+  "label": "Matching roots through perfection and the same respects (inference)",
+  "input_statement_ids": [
+    "7e88ac5b-bfd9-49f9-bebb-52c787400e84",
+    "2a0dcffd-475c-4979-8955-034ce9ef8dfd",
+    "d86cc834-c360-4583-8e7b-70fc1b474d46"
+  ],
+  "output_statement_id": "c85f8d26-2eeb-4333-acc3-c119f2084e8b",
+  "rule": "Compare the acts of the two roots",
+  "meaning": "At a perfect root a respect is actual precisely when it is actual in some individual at that world. Apply the same range condition and then the agreement with the content of each essence.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

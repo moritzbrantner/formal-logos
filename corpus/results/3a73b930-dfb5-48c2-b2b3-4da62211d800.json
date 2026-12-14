@@ -1,0 +1,11 @@
+{
+  "id": "3a73b930-dfb5-48c2-b2b3-4da62211d800",
+  "label": "Access to who gives esse by comparing changes of instruction",
+  "argument_id": "f69cd4b1-a6e2-44c8-bd5e-07e7a17a431c",
+  "challenge_module": "TruthCore.Results.Causality.SelfLocation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SelfLocation.Solution",
+  "theorem": "TruthCore.Results.Causality.SelfLocation.accessByChanges",
+  "comparator_config": "results/3a73b930-dfb5-48c2-b2b3-4da62211d800/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/self-location.md."
+}

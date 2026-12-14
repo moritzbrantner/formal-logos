@@ -1,0 +1,10 @@
+{
+  "id": "4b94871f-21c2-4248-ba7d-4efb6fa6f366",
+  "label": "Test the identity of episodes by comparing one or two of each kind (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "ad486861-5352-4b85-a775-61f34aa1a566",
+  "rule": "Test pairs of descriptions and count distinct values in each image.",
+  "meaning": "With one episode of pleasure, two reports of suffering give omission exactly when they describe distinct episodes. With two distinct episodes of suffering, two reports of pleasure give omission exactly when they describe the same episode. When at most one episode of suffering is available, the test for pleasure only needs to know whether any is reported. See docs/notes/signal-reason.md.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

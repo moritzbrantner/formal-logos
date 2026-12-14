@@ -1,0 +1,25 @@
+{
+  "id": "26e31bb4-2ed7-4886-97db-8c6cf8194f94",
+  "label": "Local descent with two infinite chains and its failure in two other profiles",
+  "paraphrase": "Analyst tests at world false. In each profile existence facts agree with existence everywhere, a contingent existence fact obtains and the ancestry and support path requirements hold. In the first profile reasons are factive and 0 grounds 1. Descent among existence facts holds at the contingent existence fact of 2 even though descent among all reasons fails there. Descent among existence facts fails at the contingent existence fact of 3. There is a necessary actual root. The other profiles lack local descent and a necessary concrete individual. One has a regress of factive reasons. In the other, reasons are well-founded but the existence fact of individual `true` is false and is a reason for the contingent existence fact of individual `false`.",
+  "lean_declaration": "TruthCore.Explanation.LocalDescent.DescentControls",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

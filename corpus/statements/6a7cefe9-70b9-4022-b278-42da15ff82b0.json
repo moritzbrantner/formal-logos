@@ -1,0 +1,23 @@
+{
+  "id": "6a7cefe9-70b9-4022-b278-42da15ff82b0",
+  "label": "If any existence fact is contingent, one has true earlier facts and a derivation including enablers",
+  "paraphrase": "OPEN analyst premise. If any existence fact is contingent at w, some such fact has a derivation from permitted inputs using admitted records. Every contributor and enabler of each chosen record must itself have a derivation. Every existence fact earlier than the selected fact along a nonempty path of reasons at w is true there. The records concern facts. Whether the records preserve truth across worlds is a separate question.",
+  "lean_declaration": "TruthCore.Explanation.JointExistence.JointAt",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "aa8a8cd7-3ad0-5ddc-b8ff-6433bfcaa9c6"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "79644a0a-db5b-5497-bb47-9f96d14cdae7",
+    "a51b25cd-9e92-5531-a7bc-94c6d5e4f6b9"
+  ]
+}

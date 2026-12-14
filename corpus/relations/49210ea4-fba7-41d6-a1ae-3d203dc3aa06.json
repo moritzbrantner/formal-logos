@@ -1,0 +1,10 @@
+{
+  "id": "49210ea4-fba7-41d6-a1ae-3d203dc3aa06",
+  "label": "Check the extra path condition when ordinary determination fails",
+  "subject_kind": "argument",
+  "subject_id": "642db1d5-c3c5-41be-a191-73f748cc4083",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "38751201-1736-4861-9820-98fd937cd67f",
+  "note": "Vary the permitted removals in a profile where the stronger mark requirement also fails."
+}

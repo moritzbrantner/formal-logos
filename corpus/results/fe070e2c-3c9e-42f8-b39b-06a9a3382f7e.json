@@ -1,0 +1,11 @@
+{
+  "id": "fe070e2c-3c9e-42f8-b39b-06a9a3382f7e",
+  "label": "Obtain a ground for each contingent individual by the last edge",
+  "argument_id": "52c61e3e-a554-45ec-bef7-8e0ea3431038",
+  "challenge_module": "TruthCore.Results.Causality.NamedNecessity.Challenge",
+  "solution_module": "TruthCore.Results.Causality.NamedNecessity.Solution",
+  "theorem": "TruthCore.Results.Causality.NamedNecessity.dependence",
+  "comparator_config": "results/fe070e2c-3c9e-42f8-b39b-06a9a3382f7e/comparator.json",
+  "status": "solution-present",
+  "description": "This direction needs no assumption of a root. It cannot supply fresh support for its own premise through the converse. See docs/notes/named-necessity.md."
+}

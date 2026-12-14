@@ -1,0 +1,36 @@
+{
+  "id": "57e7a90d-a554-4db7-b5a8-97b61ccaba5f",
+  "label": "Composition from the consequence of a missing cause and the supply of other entries",
+  "premise_statement_ids": [
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "ea97ee75-4506-41ff-87f3-862c31a77c44",
+    "66233964-3bab-4b1d-92fc-eb8b98bdc92c"
+  ],
+  "conclusion_statement_id": "b4987085-f7b0-4031-a795-364873d3c216",
+  "inference_ids": [
+    "88c5235b-fafb-4b81-89d8-47deb1d94383"
+  ],
+  "meaning": "Split on the composed link. Its absence makes the first cause distinct from the intermediary and gives an entry outside esse with no productive path from the giver. The premise for those entries gives such a path to this very input.",
+  "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
+    "1e889025-e0d0-4ebc-9c3d-9aef371a0509",
+    "7b20df90-a3d9-41c7-be8b-1d2beb5b995a",
+    "8163859b-95b3-4dd2-8a69-541bd332f32f",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "c9d479bb-308a-5a2b-9755-ddc0170d4e35",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "d8e2ed12-8089-5202-ae51-e807cf611c76",
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "a0a9e610-979f-476d-834e-7616343d4863",
+    "d9aa3415-506e-40ef-bb8b-5e6d1c6ad892"
+  ],
+  "disambiguation_ids": [
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "1aef8986-ed29-564f-9803-d812d2ff63e1",
+    "54f33165-05df-5205-807a-04154b5fd6ad"
+  ],
+  "strong_version_needed": {
+    "ee4ab504-c8fe-59bc-bc96-7cbeefed6410": "The split concerns the causal relation at esse on arbitrary profiles and bearers. Only those instances of excluded middle enter."
+  }
+}

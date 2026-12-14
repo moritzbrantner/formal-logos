@@ -1,0 +1,10 @@
+{
+  "id": "07efce21-7de5-4ff4-ad9d-238b1247ca06",
+  "label": "Test the weaker entry condition on two exercises with composition",
+  "subject_kind": "argument",
+  "subject_id": "f3b09868-b61a-45ac-a3b4-f2190fbd647c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "66233964-3bab-4b1d-92fc-eb8b98bdc92c",
+  "note": "The separate gift supplies the input. The joint contribution supplies the result without a path to that input."
+}

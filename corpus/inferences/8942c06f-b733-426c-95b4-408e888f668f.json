@@ -1,0 +1,14 @@
+{
+  "id": "8942c06f-b733-426c-95b4-408e888f668f",
+  "label": "A token with fixed content witnesses CONTINGENCY_1 under variation of the response (inference)",
+  "input_statement_ids": [
+    "a34cc00d-0a61-4d37-9b93-ccce4a08f0c8",
+    "adb5020c-f115-5a26-a736-343ec2fc9d68",
+    "1121aacf-a578-4bfd-8bf4-8ee817af3161"
+  ],
+  "output_statement_id": "c94b5446-e7e7-5b36-9bed-288959725526",
+  "rule": "Use the same world where the response fails",
+  "meaning": "The actual token cannot exist there, since it would require the response there.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

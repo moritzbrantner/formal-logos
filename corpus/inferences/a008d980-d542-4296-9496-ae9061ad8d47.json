@@ -1,0 +1,10 @@
+{
+  "id": "a008d980-d542-4296-9496-ae9061ad8d47",
+  "label": "Hold the fork fixed and test the single origin and successor profiles (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "9a6c5ae7-d060-4edd-b49d-184bd227cf20",
+  "rule": "Vary existence at the other worlds.",
+  "meaning": "All three individuals exist at the selected world. At the two other worlds only a exists in the first case. In the second case the individual varies between a and b. Test the bound separately from the paths. The earlier profiles with no necessary concrete individual fail the stronger transmission test.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

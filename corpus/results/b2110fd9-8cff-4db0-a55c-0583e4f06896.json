@@ -1,0 +1,11 @@
+{
+  "id": "b2110fd9-8cff-4db0-a55c-0583e4f06896",
+  "label": "A common ground from a source among connected causes",
+  "argument_id": "b87f29b7-bf7a-4bcb-8225-a8d49e314c8a",
+  "challenge_module": "TruthCore.Results.Causality.SourceGrades.Challenge",
+  "solution_module": "TruthCore.Results.Causality.SourceGrades.Solution",
+  "theorem": "TruthCore.Results.Causality.SourceGrades.common",
+  "comparator_config": "results/b2110fd9-8cff-4db0-a55c-0583e4f06896/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/source-grades.md."
+}

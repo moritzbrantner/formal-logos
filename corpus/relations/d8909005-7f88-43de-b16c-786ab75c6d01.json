@@ -1,0 +1,12 @@
+{
+  "id": "d8909005-7f88-43de-b16c-786ab75c6d01",
+  "label": "Restriction to esse strengthens the demand on entries outside esse",
+  "subject_kind": "statement",
+  "subject_id": "eeee8e40-1cd6-4ac9-ba39-e6164215a78d",
+  "predicate": "strengthens",
+  "object_kind": "statement",
+  "object_id": "66233964-3bab-4b1d-92fc-eb8b98bdc92c",
+  "verification_result_id": "53cfa3ea-fcdf-47a5-906f-c3d3200a12cb",
+  "strictness_result_id": "b5933d24-dd31-4e84-b590-b5ffbf703a44",
+  "note": "The stronger condition excludes all such inputs. The separate gift row satisfies the weaker condition while violating the stronger one."
+}

@@ -1,0 +1,79 @@
+# #2145 X1, analyst formulations with attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.ValueIndependence"
+results = "TruthCore.Results.Explanation.ValueIndependence"
+
+[[statement]]
+id = "ae195465-fa18-4e47-9ab4-bdb91ca41bbb"
+label = "Every bearer of a favouring in the supplied domain is the selected individual"
+lean = "SoleFavouringBearer"
+definitions = ["abd8cfa4-1887-47d5-86cc-e0f6092e4ded", "3aba5f19-f48d-50db-bc57-93ba2e99f845"]
+paraphrase = "OPEN restriction to one bearer. Every individual with any favouring profile is the selected individual a. This permits several favourings or none. It is suitable for a comparison restricted to one source."
+
+[[statement]]
+id = "ce0d4ffa-5dd0-491b-9de6-b5dee72c4121"
+label = "An independent stand-in for an absent input requires a reason for the favouring"
+lean = "IndependentItemRequiresReason"
+definitions = ["abd8cfa4-1887-47d5-86cc-e0f6092e4ded", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "fae7bbb8-931c-4a95-9f44-1d59921d1c83", "b28d7e04-694b-442b-a42b-65f39190956f", "c917dda9-f382-48fa-8cc1-a0b9e609c164", "b71adcba-9430-4c3b-a87e-60471247d2dd", "fcfb7a8b-1373-4437-89c3-b7893d850031", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+disambiguations = ["4c3751a6-6b32-47f2-89c4-d094dabe5613"]
+paraphrase = "OPEN analyst bridge. For every bearer b with a favouring profile φ, if at any scenario a candidate is no present input and b neither contains (CONTAINED_IN_1) nor produces its stand-in, then at w some fact distinct from the existence fact of b explains the fact that b has φ. The supplied fact map gives that latter fact. The reason need not be the item or name it. This includes even a candidate for which the profile makes no comparison."
+
+[[statement]]
+id = "91fec1d2-0c7b-4ce6-932e-e1fe63875d29"
+label = "Reasons other than existence for a favouring at a also explain why a exists"
+lean = "FavouringReasonsExplainExistence"
+definitions = ["abd8cfa4-1887-47d5-86cc-e0f6092e4ded", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "f1457903-8e70-48ec-8263-c5d36a0e740d"]
+paraphrase = "OPEN analyst bridge. Take any favouring profile φ held by the selected individual a. Every fact distinct from the existence fact of a that explains at w the fact that a has φ also explains at w the existence fact of a. The supplied fact map gives the fact that a has φ. Identity of that fact with the existence fact would suffice. Only the transfer of reasons is required."
+
+[[statement]]
+id = "a89e177a-569f-4356-b5b2-9893279f4d59"
+label = "REALIZATION_LAW_2 as a reason for existence or for favouring at a concrete root"
+lean = "Control.ValueIndependenceControls"
+definitions = ["abd8cfa4-1887-47d5-86cc-e0f6092e4ded", "3aba5f19-f48d-50db-bc57-93ba2e99f845", "fae7bbb8-931c-4a95-9f44-1d59921d1c83", "b28d7e04-694b-442b-a42b-65f39190956f", "c917dda9-f382-48fa-8cc1-a0b9e609c164", "b71adcba-9430-4c3b-a87e-60471247d2dd", "fcfb7a8b-1373-4437-89c3-b7893d850031", "3f8a0007-dc0a-4d9f-af1b-1fd9d1d7a17a", "fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "e8523a80-d3e5-4c00-a168-63ad37471b27", "f1457903-8e70-48ec-8263-c5d36a0e740d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "2dc3724c-be79-4811-bd7a-3dd559ea4d44", "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c", "20cb08ea-64f1-4536-b8d4-6df9fb131052", "52352824-6be9-53c6-83d4-82fed9a08cbb", "071b24f0-ef72-4012-8c7d-ab3be3335961", "da7e9520-18d1-4514-8490-186e7b29a56d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "2c8a55b9-ba28-4c9b-9941-a2c26e9e91a3", "5cf6b4b5-5189-4ff2-9fcb-57d7a0414323", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72"]
+disambiguations = ["4c3751a6-6b32-47f2-89c4-d094dabe5613", "b6a61884-3383-40e7-8d54-7dfabd680e2f", "623ddbf6-9683-5361-bae4-e348a00ec680", "1da63c28-4572-5787-82a0-51425c0f4b6a", "8430c7dc-2972-4f47-87a9-ce4676533cdf"]
+paraphrase = "Analyst control. Two worlds each accessible from both, exclusive realization under REALIZATION_LAW_2 and existence through realization. The individual true belongs to each maximal candidate, exists necessarily, is the unique actual concrete root at false and is the only bearer of favouring. It has a good-general favouring. Favouring is irreflexive and realized on items for both assignments. Inner items satisfy the exclusion of independent stand-ins and realm items violate it. For each of four assignments of reasons, existence facts agree with existence everywhere, reasons are factive everywhere and well-founded at false. At false every contingent fact has a reason, some existence fact is contingent, and the conditions 769f6038 and 9fbbce8d of the producer argument hold. The favouring and existence facts of true agree in truth at each world. At false the only possible reason in the table for either is the permissive law, admitted for existence exactly when e is true and for favouring exactly when f is true. Inclusive underivedness holds exactly when e is false. Transfer holds exactly when f implies e. The independent item premise holds for inner items and holds for realm items exactly when f is true."
+
+[[argument]]
+id = "62664997-aa67-4d0b-98b1-c34b57a7cd3c"
+label = "Exclude independent stand-ins from underived existence with transfer of reasons"
+theorem = "noIndependentStandInOfUnderived"
+comparator_theorems = ["atSelectedBearer", "transferOfIdentity"]
+premises = ["4896e084-a966-41cb-8a5d-55fdd3c0135c", "ae195465-fa18-4e47-9ab4-bdb91ca41bbb", "ce0d4ffa-5dd0-491b-9de6-b5dee72c4121", "91fec1d2-0c7b-4ce6-932e-e1fe63875d29"]
+conclusion = "65805e5a-818a-49a0-ae3c-eba95724500f"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Apply law 7 to a reason transferred from the favouring of the selected bearer"
+meaning = "The restriction to one bearer identifies any bearer of a favouring with a. For an independent stand-in of a candidate that is no present input, take the distinct reason for the favouring and transfer it to existence at the same world. This contradicts inclusive underivedness."
+description = "Conditional exclusion of independent stand-ins for every bearer with a favouring, every scenario and every candidate that is no present input there. The premise restricting all such bearers to a remains open alongside underivedness and both bridges about reasons."
+
+[[argument]]
+id = "ee2384a9-7281-4bbe-9830-7b6747e778a7"
+label = "Vary the reasons and the location of items at the same necessary concrete root"
+theorem = "valueIndependenceControls"
+premises = []
+conclusion = "a89e177a-569f-4356-b5b2-9893279f4d59"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Check the locus and the reasons on one ranking with two maximal populations"
+meaning = "The maximal populations share a member. Apply valueNecessitated and check actual grounding. Use the inner and realm rows of axiarchicControls with the same favouring. Rank the reason relation and inspect the reasons for the common member and for its favouring for every setting of the two switches."
+description = "A distinct law can explain the existence of the necessary member while its favouring has no reason and the member contains every stand-in. Conversely its existence can be underived while the same law explains its favouring and the stand-ins are independent. These are formal assignments of reasons. Explanatory adequacy remains open."
+
+[[argument.research_comparisons]]
+target_statement_id = "65805e5a-818a-49a0-ae3c-eba95724500f"
+rival_statement_id = "72b709be-c320-4a86-8279-78b4b2235890"
+sense_definition_id = "2dc3724c-be79-4811-bd7a-3dd559ea4d44"
+outcome = "model-witnessed"
+conditions = "Exclusive realization through two maximal populations sharing a necessary individual. Its existence has the permissive law as a reason and its favouring has no reason."
+scope = "World false, actual concrete root true, with the same ranking for the value account and the actual scenario of the favouring."
+coverage = "The inner and realm assignments and the four settings for admission of the law as a reason. No exhaustive account of possible items or explanations."
+exclusivity = "The assigned items are internal in one interpretation and independent in the other. The laws of realization alone leave both interpretations open."
+witness = "In arena true false with inner items the sole favouring bearer satisfies the exclusion of independent stand-ins. With realm items the exclusion fails on the same arena."
+next_step = "Does the reason why that individual has its ranking also explain why the individual exists?"
+
+[[relation]]
+id = "a1467902-a514-4e45-a82f-eabce1a69ece"
+label = "Explanations of the existence of a necessary member test the own-favouring premise"
+subject_kind = "argument"
+subject_id = "ee2384a9-7281-4bbe-9830-7b6747e778a7"
+predicate = "tests"
+object_kind = "statement"
+object_id = "65805e5a-818a-49a0-ae3c-eba95724500f"
+note = "With the same bearer and ranking, the two assignments of items give different answers to the premise even when the law explains the existence of the bearer. Conversely, omitting the law as a reason for existence allows independent items even with that law as a reason for favouring."

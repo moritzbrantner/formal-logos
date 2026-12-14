@@ -1,0 +1,32 @@
+{
+  "id": "7715e852-b78b-48b8-bda6-a6ce8be1676f",
+  "label": "Does producing this detector require the initial bearer in every alternative?",
+  "statement_ids": [
+    "39a625e4-7838-485f-880d-1d7b4e93443f",
+    "608a262d-08fe-4dfd-9413-67e2ecf35b84",
+    "73d186cb-cd35-429b-bef0-d837fbd96fa3",
+    "b20d6e99-be59-4704-9f41-53aa4a7327da",
+    "26b62e87-9c25-4fb4-9b63-40dbfbe75c48",
+    "63ee0795-8871-4b48-971d-3cf622db482b",
+    "5011171e-dce3-4f77-8bf7-858dd3f372a1"
+  ],
+  "date": "2026-12-12",
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "The two conditions on PowerFor for the detector require overlap with some detector world. Applied even to the empty roster they select persistence and local token coverage in the matched comparison. Applied only to occupied rosters they leave both accounts available and giving no answer has lower maximum loss. Adding an occupant at c and a fourth world containing all three blocks the generalization from overlap to persistence even for all roster conditions preserved by additions. See docs/notes/detector-return.md.",
+  "blocker": "Successful production already requires an occupied world. What remains open is support for requiring a local holder even for alternatives to an empty world and for excluding substitute holders, or an independently warranted complete history excluding this individual.",
+  "evidence": [
+    "aad99fe8-8bb8-4e57-b9e4-b35662da6e29",
+    "eb8dccb2-53a9-4396-bf14-6a82f8bc7138",
+    "c0d40983-54a2-4a65-985d-0afded9b665a",
+    "ff0e5705-cba9-4dee-b8f4-e678d3b45d56"
+  ],
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

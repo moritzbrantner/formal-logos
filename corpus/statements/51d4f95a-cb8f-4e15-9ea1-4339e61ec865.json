@@ -1,0 +1,17 @@
+{
+  "id": "51d4f95a-cb8f-4e15-9ea1-4339e61ec865",
+  "label": "A reason to include the companion favours different signals when the code matters",
+  "paraphrase": "Analyst control. Under either rule the selected population is realized. For each comparison of populations, `FavouringSelects` holds for the signal exactly when the comparison gives a preference to the selected population over what the other signal would select under the same code. The code alone never determines the signal. The test fails for every comparison restricted to the given strict ranking. With a further preference for including the companion the test holds exactly where the companion exists. A fixed asymmetric comparison of the two signals can give the same verdicts throughout if and only if the rule is direct.",
+  "lean_declaration": "TruthCore.Explanation.SignalReason.Response",
+  "definition_ids": [
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a",
+    "aaaad7b2-fd1c-49ad-ac0b-666763ef96df",
+    "5a818c39-1ba6-4cce-adf6-246d1d49fd1e"
+  ],
+  "disambiguation_ids": [
+    "59b60fe6-1bfe-512f-a90c-17416218bba4"
+  ]
+}

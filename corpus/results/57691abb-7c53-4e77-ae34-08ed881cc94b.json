@@ -1,0 +1,11 @@
+{
+  "id": "57691abb-7c53-4e77-ae34-08ed881cc94b",
+  "label": "Test favouring of each signal by reversing the code",
+  "argument_id": "595f9d75-bf29-4787-9b0a-d0dd862291c6",
+  "challenge_module": "TruthCore.Results.Explanation.SignalReason.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.SignalReason.Solution",
+  "theorem": "TruthCore.Results.Explanation.SignalReason.response",
+  "comparator_config": "results/57691abb-7c53-4e77-ae34-08ed881cc94b/comparator.json",
+  "status": "solution-present",
+  "description": "The tied populations defeat the test restricted to the ranking. Compare membership across the two alternatives and test a preference on signals that ignores the code. See docs/notes/signal-reason.md."
+}

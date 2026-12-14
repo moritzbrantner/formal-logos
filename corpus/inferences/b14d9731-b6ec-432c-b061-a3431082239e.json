@@ -1,0 +1,10 @@
+{
+  "id": "b14d9731-b6ec-432c-b061-a3431082239e",
+  "label": "Hold population and recipient fixed while varying exercise and direct grounds (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "64a21961-086a-4462-a1f8-d2828a8dbe18",
+  "rule": "Compare two assignments of direct grounds on the same candidates",
+  "meaning": "Singleton records cover the indices above zero separately. The extra record includes the limit and all indices above one. With exercise of this record the limit supplies zero. Without it each supplier of zero is absent somewhere.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

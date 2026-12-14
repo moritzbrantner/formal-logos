@@ -1,0 +1,12 @@
+{
+  "id": "b20d6e99-be59-4704-9f41-53aa4a7327da",
+  "label": "Exactly when an assignment of PowerFor can accommodate a fixed outcome",
+  "paraphrase": "For any frame, selected domain of worlds and fixed outcome, an assignment of PowerFor meeting both conditions exists exactly when every selected world where the outcome is absent but accessible shares an individual with some accessible world where it obtains.",
+  "lean_declaration": "TruthCore.Logic.DetectorReturn.Criterion",
+  "definition_ids": [
+    "8b7a7509-586a-4106-8d74-d01d3ba1519f",
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

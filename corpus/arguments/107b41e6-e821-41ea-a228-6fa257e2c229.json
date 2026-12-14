@@ -1,0 +1,32 @@
+{
+  "id": "107b41e6-e821-41ea-a228-6fa257e2c229",
+  "label": "Secondary causes with and without a return to the source of esse",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "8b935c1d-9af6-453f-a9bf-e9134bdcb094",
+  "inference_ids": [
+    "eeb48ec6-02da-4b21-bd0a-1a2c18233696"
+  ],
+  "meaning": "Compare the concurrent and secondary-only tables. Extend the conservation model with three individuals with the same ranking in both respects. Then use zero as the source of esse and give each natural number above zero its skill through its successor. In all three cases of failed transfer there is a specific secondary cause.",
+  "definition_ids": [
+    "16f8a1e0-056e-4b3f-9915-931ea436323a",
+    "5cbd5a0a-9055-4b69-af39-bd0bff1279fd",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "486bb45e-c4a2-5ba5-8b12-498a24eb1678",
+    "365e2a20-269f-5f0b-ac67-913e8ff5662a",
+    "a2a8de58-42e0-5481-b7fb-848ae8602036",
+    "ad844320-77ce-5786-96d7-4b02f874269d",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "c19faf56-0908-5e6e-8c39-ccba40dce5d1"
+  ],
+  "disambiguation_ids": [
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1",
+    "d16b94fa-886f-54f3-85a3-7fc0c43d2b58",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "4822a4f5-a93b-52dc-855a-00b7d57928d5",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "1795a62e-f78b-5f5b-94e7-9e7490824811"
+  ]
+}

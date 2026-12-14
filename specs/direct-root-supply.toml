@@ -1,0 +1,91 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Causality.DirectRootSupply"
+results = "TruthCore.Results.Causality.DirectRootSupply"
+
+[[statement]]
+id = "ba3f021c-9089-4d2c-8d90-841fdf60b4d5"
+label = "A distinct CAUSE_2 at esse reaches the actual concretum by a path of actual concrete grounds"
+lean = "EsseCauseHasPath"
+definitions = ["bc19e81e-4434-4c86-8abd-dcb2e23c42ea", "a1b2e330-388f-4120-bc5c-969642317792", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "211a6432-8b8f-53ed-85e3-75173bb15b24", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1b8baf77-84fa-5513-a138-7fa14840dd87"]
+disambiguations = ["7507d645-874d-5434-add8-2f49c2801d36", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "b9adce48-6b86-5f58-b2ea-b25f51c70cbd", "c529e8d3-43e3-53a8-a82f-3955e9815265", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "9403807f-f7d4-5ce8-a8ba-ca53ed932959", "d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "be54be36-3ce8-53f9-8168-50d1114e6c76", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa", "1795a62e-f78b-5f5b-94e7-9e7490824811", "002f42cb-3015-5644-80b3-d408538394e6", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "92df85d7-aae7-57ac-b84e-3780ade842f1", "42948082-5c8f-5dfb-b762-5feb8e6a6fb4", "623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "Open analyst premise. At w, for every concrete x present there, any distinct c causing the esse of x reaches x by one or more steps of actual concrete grounding at w. Every source along the path, including c, is concrete and exists there."
+
+[[statement]]
+id = "5b33150c-c39a-4f7e-8e68-a0e52cb33c70"
+label = "Compare immediate and mediated causes of esse on the same fork"
+lean = "Control.Tests"
+definitions = ["bc19e81e-4434-4c86-8abd-dcb2e23c42ea", "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168", "52352824-6be9-53c6-83d4-82fed9a08cbb", "211a6432-8b8f-53ed-85e3-75173bb15b24", "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72", "9969dfc2-1f2e-50be-b5e6-1f9cd402c7a6", "d8e2ed12-8089-5202-ae51-e807cf611c76", "fc6f0e12-470f-5717-8c5b-ece7a450fe59", "25e19d5a-5cdf-5916-a888-f6a0ce970f11", "18945900-2de0-5040-bdab-26268f257684", "88f9f6e8-997b-5f7d-afa1-c501954c3807", "365e2a20-269f-5f0b-ac67-913e8ff5662a", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "a2a8de58-42e0-5481-b7fb-848ae8602036", "ad844320-77ce-5786-96d7-4b02f874269d", "5766de66-8a37-5b04-aa65-9eec53319f50", "16cf8319-84c7-5e24-9d18-5942b99c2e67", "53b02c11-a28b-57c2-8d2e-7e013893db7e", "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1", "85f7f569-ab4d-514b-aa2c-cf75171ad105", "1d9aa4d9-18cc-5930-95fb-5af65e32c0f8", "c19faf56-0908-5e6e-8c39-ccba40dce5d1", "a1b2e330-388f-4120-bc5c-969642317792", "f1457903-8e70-48ec-8263-c5d36a0e740d", "db4dd05a-9190-485f-8691-43811e6eeddc", "f8948e28-b13a-5244-95f1-41a05cd4fff2", "1b8baf77-84fa-5513-a138-7fa14840dd87"]
+disambiguations = ["002f42cb-3015-5644-80b3-d408538394e6", "00e0d443-eb39-56a3-9179-9c8852ca4a2b", "1795a62e-f78b-5f5b-94e7-9e7490824811", "205a39c3-915d-5fe4-8076-a9ff91329e08", "34ddfede-ff4d-59ad-9882-4bcb490df9bb", "3b0d67c5-59e4-5556-a728-26bd567f0fb1", "42948082-5c8f-5dfb-b762-5feb8e6a6fb4", "4b02d34a-9226-5009-9ac2-3b52f4222b21", "623ddbf6-9683-5361-bae4-e348a00ec680", "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768", "6f1d1395-7c1d-5bd5-a45d-03380857aed6", "7507d645-874d-5434-add8-2f49c2801d36", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "83264cf5-01fe-52fc-9a00-eeb024f6496e", "92df85d7-aae7-57ac-b84e-3780ade842f1", "9403807f-f7d4-5ce8-a8ba-ca53ed932959", "b9adce48-6b86-5f58-b2ea-b25f51c70cbd", "be54be36-3ce8-53f9-8168-50d1114e6c76", "c529e8d3-43e3-53a8-a82f-3955e9815265", "d16b94fa-886f-54f3-85a3-7fc0c43d2b58", "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"]
+paraphrase = "Analyst controls. The necessary root and the absence of necessary immediate supply coexist with the path argument for GOD_4. Letting simple priority follow paths also permits all distinct causes of esse of actual concrete individuals to be simply prior. Restricting causes to immediate grounds instead leaves the maximum without a causal role at esse for the recipient and permits an empty naming predicate."
+
+[[argument]]
+id = "96c5ac89-48ab-43a3-a99e-d1dd15b62688"
+label = "A single actual concrete ground gives a path at esse"
+theorem = "path"
+premises = ["cb1cdea9-eb6c-578c-8008-84e0d4107fd3"]
+conclusion = "ba3f021c-9089-4d2c-8d90-841fdf60b4d5"
+axioms = []
+rule = "Introduce a path of length one"
+meaning = "Apply the direct correspondence and take its one edge as the whole path."
+description = "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+strong_version_needed = { "cb1cdea9-eb6c-578c-8008-84e0d4107fd3" = "This checks the implication from the direct condition to its weaker version." }
+
+[[argument]]
+id = "5b11ca59-de9b-462b-918d-6f19b386b982"
+label = "Derive necessary immediate supply from the maximum and direct grounding at esse"
+theorem = "supply"
+premises = ["d516423a-662c-4d37-b3b6-92d4635b787c", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7", "0436de86-6579-53f2-9ff5-2111ba44ebae", "cb1cdea9-eb6c-578c-8008-84e0d4107fd3", "e4e6b0cd-f61a-5605-a302-573c67cf063a"]
+conclusion = "fd70e443-69e0-4ee5-aa12-79c255ec2c23"
+axioms = []
+rule = "Apply common grounding to each necessary actual concrete recipient with an actual concrete ground"
+meaning = "Use the grades and causal rules at esse to obtain direct coverage from the necessary root. Any actual concrete recipient with an actual concrete ground differs from that root, which supplies the required ground."
+description = "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The maximum argument decides the existence of a higher individual at esse. LocalLogic does not supply this.", "cb1cdea9-eb6c-578c-8008-84e0d4107fd3" = "The direct rule supplies an edge from the root to each other actual concretum. A path can end in a contingent intermediary. The weaker rule b17a8954 also assumes the cause is an actual concretum before the identification of the maximum." }
+
+[[argument]]
+id = "4fa57ac9-9bb8-4f3d-bad8-fa49d71e194a"
+label = "GOD_4 exists from a necessary actual root and grounding paths at esse"
+theorem = "godExists"
+premises = ["d516423a-662c-4d37-b3b6-92d4635b787c", "ee4ab504-c8fe-59bc-bc96-7cbeefed6410", "86efed1a-f353-5b5d-9431-df7fc643ace1", "da09703b-0b1e-5dca-9dd7-6c0c8d1610d7", "0436de86-6579-53f2-9ff5-2111ba44ebae", "ba3f021c-9089-4d2c-8d90-841fdf60b4d5", "e4e6b0cd-f61a-5605-a302-573c67cf063a", "7067553d-cad9-5d79-b6b2-912e35051530", "b26c10a0-983d-5a88-aa03-cc601bc1ddc6", "09c6d5f0-d412-5038-85f9-75fffb935727", "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"]
+conclusion = "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+axioms = []
+rule = "Apply the full description argument to the profile of positive paths"
+meaning = "A path into the root would end in a forbidden ground. The direct priority rule gives a path of one step and the cause rule gives a path of one or more steps. Apply the full description argument with the same grades, causes and naming premise."
+description = "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+strong_version_needed = { "ee4ab504-c8fe-59bc-bc96-7cbeefed6410" = "The maximum argument decides the existence of a higher individual at esse. LocalLogic does not supply this." }
+sense_bridges = [{term = "GOD", from = "GOD_1", to = "GOD_4", statement_id = "1ec205ed-b2a6-5384-bb5f-2565a9d325bf"}]
+
+[[argument]]
+id = "0c644eee-64b3-45c7-bab0-65462da20a89"
+label = "Test the path argument with two alternative intermediaries"
+theorem = "tests"
+premises = []
+conclusion = "5b33150c-c39a-4f7e-8e68-a0e52cb33c70"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Evaluate three assignments on the fork"
+meaning = "Keep the grounds, grades and perfections fixed. Vary whether the source causes the esse of the recipient, whether it is simply prior to the recipient and whether the name applies."
+description = "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+sense_mixing_control = true
+
+[[relation]]
+id = "9d8e8a35-5d50-4220-a8cc-3a7384ab4ee8"
+label = "Direct grounding at esse implies a positive path"
+subject_kind = "statement"
+subject_id = "cb1cdea9-eb6c-578c-8008-84e0d4107fd3"
+predicate = "strengthens"
+object_kind = "statement"
+object_id = "ba3f021c-9089-4d2c-8d90-841fdf60b4d5"
+verification_result_id = "96c5ac89-48ab-43a3-a99e-d1dd15b62688"
+strictness_result_id = "0c644eee-64b3-45c7-bab0-65462da20a89"
+note = "In the fork the source reaches the recipient through either intermediary without a direct edge."
+
+[[relation]]
+id = "371193e4-180c-4492-b64a-a66e0d29a160"
+label = "Test the description argument with mediated causes"
+subject_kind = "argument"
+subject_id = "0c644eee-64b3-45c7-bab0-65462da20a89"
+predicate = "tests"
+object_kind = "statement"
+object_id = "ba3f021c-9089-4d2c-8d90-841fdf60b4d5"
+note = "The fork separates the path bridge at esse from its direct version."

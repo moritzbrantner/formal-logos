@@ -1,0 +1,14 @@
+{
+  "id": "a552e666-f0cd-4749-83b1-6ff2fea6f3d4",
+  "label": "What a giver without credit leaves to the intermediary or others (inference)",
+  "input_statement_ids": [
+    "923d881e-a85c-4f50-a2ce-ffdbcee5933a",
+    "c1040ea9-2aed-4113-aea0-0d7d39d39749",
+    "4c32ba60-2d18-4b12-83d9-1e04a0b344c4"
+  ],
+  "output_statement_id": "ea97ee75-4506-41ff-87f3-862c31a77c44",
+  "rule": "Inspect the supply of an entry whose mark reaches the exercise",
+  "meaning": "Any path from the giver to this entry extends to the same result and would make the giver a cause of the result at esse. Uniform receipt therefore excludes an entry at esse. A record supplying it in the cut takes no contributor from the intermediary. Each contributor reaches the result and its bearer causes the esse of the recipient.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

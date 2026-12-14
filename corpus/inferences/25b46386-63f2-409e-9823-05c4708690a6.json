@@ -1,0 +1,10 @@
+{
+  "id": "25b46386-63f2-409e-9823-05c4708690a6",
+  "label": "A finite cost of losing the root (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "9aefcf52-18c7-4eab-a546-d3370d7abcab",
+  "rule": "Cover by presence of outsiders",
+  "meaning": "Every accessible world without the unique actual root must contain a concrete individual absent here by local supply and reflection. Select a finite cover.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

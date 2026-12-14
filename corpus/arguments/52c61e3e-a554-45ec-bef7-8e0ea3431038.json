@@ -1,0 +1,32 @@
+{
+  "id": "52c61e3e-a554-45ec-bef7-8e0ea3431038",
+  "label": "Obtain a ground for each contingent individual by the last edge",
+  "premise_statement_ids": [
+    "6ff7aeda-82ad-4f80-958a-9f4400463f92",
+    "75974d26-9483-4e1b-81a9-693a90ee9d0f"
+  ],
+  "conclusion_statement_id": "c71c068c-bbae-5ed5-a99d-70b155c8d239",
+  "inference_ids": [
+    "94881356-a307-40e6-bafe-9789b43bf11c"
+  ],
+  "meaning": "A path from a necessary God to an actual contingent concretum cannot have length zero. The same individual cannot both exist and fail to exist at the witness world. The last edge gives the required ground.",
+  "definition_ids": [
+    "2665e6cb-6cec-4185-a290-ee7f37f662b3",
+    "822c9912-2313-584b-b2b7-77031da20107",
+    "88f9f6e8-997b-5f7d-afa1-c501954c3807",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "97f37f5c-7f82-5077-9bb9-6cfc8673631d",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "205a39c3-915d-5fe4-8076-a9ff91329e08",
+    "7507d645-874d-5434-add8-2f49c2801d36"
+  ]
+}

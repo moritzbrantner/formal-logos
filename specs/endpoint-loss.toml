@@ -1,0 +1,106 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.EndpointLoss"
+results = "TruthCore.Results.Explanation.EndpointLoss"
+
+[[statement]]
+id = "When the records force a path between distinct facts"
+lean = "Identification"
+definitions = ["8601e320-77e3-4768-8e2b-c5a07133e285", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "c9d479bb-308a-5a2b-9755-ddc0170d4e35"]
+disambiguations = ["79644a0a-db5b-5497-bb47-9f96d14cdae7"]
+paraphrase = "A relation fits a table if each admitted record has some contributor related to its effect. Some relation fits exactly if every admitted record has a contributor. Assume some relation fits. For distinct facts u and t, start with u and add an effect by any admitted record once all its contributors are included. This inductive rule gives t exactly when every fitting relation has a nonempty path from u to t."
+
+[[statement]]
+id = "How actual records can support a test by loss of an input"
+lean = "RecordTest"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "9cf0d91a-6cd2-41cf-900c-0b01a4307540", "29aabc0d-9921-4105-9fa9-d0024b5e650a", "e97e0325-d2be-457a-b502-7361c0aa390e", "8601e320-77e3-4768-8e2b-c5a07133e285"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "79644a0a-db5b-5497-bb47-9f96d14cdae7"]
+paraphrase = "Suppose each admitted record has true members and effect here and preserves truth from all members to effect at each accessible world. For each tested pair of accessible world and output true here, suppose some admitted record has this effect, keeps all its enablers there and has only candidate contributors that are actual reasons for this output. Then every tested loss of an output has some candidate reason lost at the same world."
+
+[[statement]]
+id = "A path to this existence fact by tested losses requires a contingent starting fact"
+lean = "LocalTest"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "c9d479bb-308a-5a2b-9755-ddc0170d4e35", "e97e0325-d2be-457a-b502-7361c0aa390e", "8601e320-77e3-4768-8e2b-c5a07133e285", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "e8523a80-d3e5-4c00-a168-63ad37471b27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "151b2faf-3d2e-4127-a88b-d199756bfdb6"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "79644a0a-db5b-5497-bb47-9f96d14cdae7"]
+paraphrase = "Suppose the existence facts of y and x are distinct and the actual reason relation fits the loss records. Start with the existence fact of y. Include a lost output when every candidate lost with it in some admitted record is included. If this inductive rule gives the existence fact of x, a nonempty path of actual reasons leads to it from the existence fact of y. This starting fact is contingent. The singleton panel of x therefore has coverage regardless of which individuals are concrete. Given agreement with existence everywhere, y does not exist throughout the accessible worlds."
+
+[[statement]]
+id = "A shared loss and a controlled loss on the same population under three reason assignments"
+lean = "Example.Controls"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8", "c9d479bb-308a-5a2b-9755-ddc0170d4e35", "e97e0325-d2be-457a-b502-7361c0aa390e", "8601e320-77e3-4768-8e2b-c5a07133e285", "9cf0d91a-6cd2-41cf-900c-0b01a4307540", "29aabc0d-9921-4105-9fa9-d0024b5e650a", "e8523a80-d3e5-4c00-a168-63ad37471b27", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "151b2faf-3d2e-4127-a88b-d199756bfdb6", "fad6a806-713b-5318-8309-488af704d614", "fcb346d7-ddd2-50bb-a7c2-3d79d41b8eae", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "2dc3724c-be79-4811-bd7a-3dd559ea4d44", "20cb08ea-64f1-4536-b8d4-6df9fb131052", "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c", "97f37f5c-7f82-5077-9bb9-6cfc8673631d"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680", "79644a0a-db5b-5497-bb47-9f96d14cdae7", "b6a61884-3383-40e7-8d54-7dfabd680e2f"]
+paraphrase = "The bare value account satisfies REALIZATION_LAW_2 with exclusive realization. Every reason assignment in the table has agreement of existence tags, the same truths, the contingent target and the same loss records. The assignment through the donor has true records preserving truth, coverage for the target and none for the donor. The assignment with just the target existence fact brute among contingent existence facts fails both tests. The selection assignment lacks coverage for the target and fits exactly the test that loses the other condition. The assignment through the donor fits both tests. The inductive test from the donor gives the target exactly when the other condition remains."
+
+[[argument]]
+id = "Identify paths common in their endpoints across all fitting relations"
+theorem = "identification"
+premises = []
+conclusion = "When the records force a path between distinct facts"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Induct on the rule for the forward direction."
+meaning = "For the converse use the relation under which inclusion of the first fact implies inclusion of the second. If a record lacks an included effect it has some contributor that is not included. See docs/notes/endpoint-loss.md."
+
+[[argument]]
+id = "Find a missing contributor by testing the effect of an actual record"
+theorem = "fromRecords"
+premises = []
+conclusion = "How actual records can support a test by loss of an input"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Test the rule at the comparison world."
+meaning = "If all contributors were present there, all members would be present by the condition on enablers. The effect would then be true. See docs/notes/endpoint-loss.md."
+
+[[argument]]
+id = "Trace the same individual through the losses and test the modal limit"
+theorem = "endpoint"
+premises = []
+conclusion = "A path to this existence fact by tested losses requires a contingent starting fact"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Restrict reasons to inputs lost at some accessible world."
+meaning = "This restriction still fits the loss records. The path test therefore gives a first step from a contingent fact. The unrestricted path and this contingency give the required coverage. See docs/notes/endpoint-loss.md."
+
+[[argument]]
+id = "Test the same lost outputs under a path, a brute target and a value explanation"
+theorem = "controls"
+sense_mixing_control = true
+disambiguations = ["aeac9815-e863-4c42-b7be-89602a40ef61"]
+premises = []
+conclusion = "A shared loss and a controlled loss on the same population under three reason assignments"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare the reasons for each lost output."
+meaning = "When the shared condition also fails it can stand in for the donor as a reason for realization. When it remains, only the donor is left among the lost candidates for realization. See docs/notes/endpoint-loss.md."
+
+[[relation]]
+id = "Identify paths common in their endpoints across all fitting relations in ancestry"
+subject_kind = "argument"
+subject_id = "Identify paths common in their endpoints across all fitting relations"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+note = "The test asks whether the records require a path from the same candidate fact under every resolution."
+
+[[relation]]
+id = "Find a missing contributor by testing the effect of an actual record in ancestry"
+subject_kind = "argument"
+subject_id = "Find a missing contributor by testing the effect of an actual record"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+note = "This supplies the local link from actual explanatory records to the use of loss as evidence."
+
+[[relation]]
+id = "Trace the same individual through the losses and test the modal limit in ancestry"
+subject_kind = "argument"
+subject_id = "Trace the same individual through the losses and test the modal limit"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+note = "The same eligible earlier existence fact must stand at the start of a path to this individual."
+
+[[relation]]
+id = "Test the same lost outputs under a path, a brute target and a value explanation in ancestry"
+subject_kind = "argument"
+subject_id = "Test the same lost outputs under a path, a brute target and a value explanation"
+predicate = "tests"
+object_kind = "statement"
+object_id = "a96fb7a4-e612-4e87-9df9-aee60b13bb3d"
+note = "The two rival assignments with no coverage for the target can retain the same truths."

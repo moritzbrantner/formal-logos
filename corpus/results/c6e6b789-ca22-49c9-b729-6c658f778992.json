@@ -1,0 +1,11 @@
+{
+  "id": "c6e6b789-ca22-49c9-b729-6c658f778992",
+  "label": "A NECESSARY_2 actual concrete individual from strict improvements and tied populations",
+  "argument_id": "6c9a17a8-296c-4562-9514-d39c1664129e",
+  "challenge_module": "TruthCore.Results.Explanation.ValueOverlap.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.ValueOverlap.Solution",
+  "theorem": "TruthCore.Results.Explanation.ValueOverlap.necessary",
+  "comparator_config": "results/c6e6b789-ca22-49c9-b729-6c658f778992/comparator.json",
+  "status": "solution-present",
+  "description": "Conditional support for one actual concrete individual existing throughout the accessible worlds. The proof puts no further restriction on which maximal candidate is realized. See docs/notes/value-overlap.md."
+}

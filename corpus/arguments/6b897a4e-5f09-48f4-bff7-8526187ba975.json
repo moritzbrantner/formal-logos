@@ -1,0 +1,39 @@
+{
+  "id": "6b897a4e-5f09-48f4-bff7-8526187ba975",
+  "label": "Transfer from preexistence, the grade and GENUS_2 rules and no return",
+  "premise_statement_ids": [
+    "60176223-d091-4002-a09d-024677fc948c",
+    "7067553d-cad9-5d79-b6b2-912e35051530",
+    "6c27657f-a2bf-5c1d-963c-c154b66bfa85",
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497",
+    "8aa21d70-1e89-445e-b8c5-7ed093f7adf9"
+  ],
+  "conclusion_statement_id": "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+  "inference_ids": [
+    "bfbc9af0-3c5c-468b-99ea-940837370ab3"
+  ],
+  "meaning": "The source has the perfection of its distinct effect by preexistence at a cause of the esse of all others. If anything ranked above the source in that respect, attainment would give a maximal bearer distinct from the source. It would have esse by actuality, receive esse from the source and give the perfection to the source by the genus rule, violating no return. So the source is maximal and gives that perfection to the effect.",
+  "definition_ids": [
+    "5cbd5a0a-9055-4b69-af39-bd0bff1279fd",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "486bb45e-c4a2-5ba5-8b12-498a24eb1678",
+    "ad844320-77ce-5786-96d7-4b02f874269d",
+    "5766de66-8a37-5b04-aa65-9eec53319f50",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1",
+    "c19faf56-0908-5e6e-8c39-ccba40dce5d1"
+  ],
+  "disambiguation_ids": [
+    "3b0d67c5-59e4-5556-a728-26bd567f0fb1",
+    "d16b94fa-886f-54f3-85a3-7fc0c43d2b58",
+    "00e0d443-eb39-56a3-9179-9c8852ca4a2b",
+    "4822a4f5-a93b-52dc-855a-00b7d57928d5",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "1795a62e-f78b-5f5b-94e7-9e7490824811"
+  ],
+  "strong_version_needed": {
+    "6c27657f-a2bf-5c1d-963c-c154b66bfa85": "A comparison in an arbitrary perfection must yield a maximal bearer in that respect. Grades at esse alone leave the unbounded skill example in Control.Checks.",
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497": "The maximal bearer must give the relevant perfection to others. The rule at esse alone leaves the tier example in Control.Checks."
+  }
+}

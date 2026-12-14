@@ -1,0 +1,11 @@
+{
+  "id": "1ef1cd13-8fd5-4f6e-8287-6b72017e335b",
+  "label": "Identify a root by recovering pairs from single objects",
+  "argument_id": "9eb6a538-1b0e-4683-ae49-180e891e122d",
+  "challenge_module": "TruthCore.Results.Causality.InnerIndividuation.Challenge",
+  "solution_module": "TruthCore.Results.Causality.InnerIndividuation.Solution",
+  "theorem": "TruthCore.Results.Causality.InnerIndividuation.necessary",
+  "comparator_config": "results/1ef1cd13-8fd5-4f6e-8287-6b72017e335b/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/inner-individuation.md."
+}

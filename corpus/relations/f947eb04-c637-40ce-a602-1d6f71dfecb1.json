@@ -1,0 +1,10 @@
+{
+  "id": "f947eb04-c637-40ce-a602-1d6f71dfecb1",
+  "label": "Exchanging equally ranked individuals tests the bare value account",
+  "subject_kind": "argument",
+  "subject_id": "8a2e78ac-7fcf-4249-89b8-0bc39dfd9bce",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8828e960-a161-497d-b5ae-3e6d8608687e",
+  "note": "The varying pairs satisfy the bare account despite positive contributions."
+}

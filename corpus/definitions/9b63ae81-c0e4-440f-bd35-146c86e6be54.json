@@ -1,0 +1,16 @@
+{
+  "id": "9b63ae81-c0e4-440f-bd35-146c86e6be54",
+  "label": "Everyone ranked at least as high as some concrete individual fits together",
+  "term": "Everyone ranked at least as high as some concrete individual fits together (Room)",
+  "basis": "stipulative",
+  "definition": "Some individual b in the supplied concrete class satisfies `Fits` at k. Individuals outside the class count toward the bound too. This says nothing about who is realized.",
+  "note": "Analyst test for #2145 X1, attribution deferred. Its application to whole populations remains open. See docs/notes/value-capacity.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueCapacity.Room",
+  "definition_ids": [
+    "ba251c8d-e67d-4b5c-af02-9a3e240a82c0",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

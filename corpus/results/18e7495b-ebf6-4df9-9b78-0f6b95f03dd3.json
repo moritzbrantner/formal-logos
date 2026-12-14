@@ -1,0 +1,11 @@
+{
+  "id": "18e7495b-ebf6-4df9-9b78-0f6b95f03dd3",
+  "label": "Test the finite list and the modal assumptions",
+  "argument_id": "d4514a78-9add-4ddf-896f-cfeac0c50f0c",
+  "challenge_module": "TruthCore.Results.Causality.RootPanel.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootPanel.Solution",
+  "theorem": "TruthCore.Results.Causality.RootPanel.tests",
+  "comparator_config": "results/18e7495b-ebf6-4df9-9b78-0f6b95f03dd3/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-panel.md."
+}

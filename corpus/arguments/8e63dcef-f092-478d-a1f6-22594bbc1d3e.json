@@ -1,0 +1,50 @@
+{
+  "id": "8e63dcef-f092-478d-a1f6-22594bbc1d3e",
+  "label": "Find a NECESSARY_2 supplier by compactness",
+  "premise_statement_ids": [
+    "d2c61b91-e521-46bd-afaa-cb5e54440862",
+    "c137c07b-0da4-4dda-af9d-97f50ce1ddca",
+    "2c8359f1-85c0-42ab-8685-747bab24f0f0"
+  ],
+  "conclusion_statement_id": "fd70e443-69e0-4ee5-aa12-79c255ec2c23",
+  "inference_ids": [
+    "525f9d9f-9970-4132-8e4e-dd97ccd68e83"
+  ],
+  "meaning": "The recipient exists in every accessible world. Since it has a ground here, each such world retains some member of its set of actual concrete grounds. The bridge gives a member present throughout.",
+  "definition_ids": [
+    "98f76e6b-9fe1-47ae-acf5-3cf4ba9a33ad",
+    "9d3fabb3-4909-4f8a-b0fe-34a157848290",
+    "1620ba7e-edb9-56c4-bd02-3ece55903b1c",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "1b8baf77-84fa-5513-a138-7fa14840dd87",
+    "38b92bb6-33ae-5817-85c6-b5a1afa63bd1",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f8948e28-b13a-5244-95f1-41a05cd4fff2",
+    "ba85645e-b933-5a7f-a648-b527dea115fa",
+    "e1ff44df-ed97-5990-8424-1abd720f23ea",
+    "baddf770-36bf-542f-bb3c-2297342d5452",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "ab37eef3-2d52-4be1-b0dc-aa3540563903",
+    "cdbbae1a-5cce-4367-b6b4-d135135a2ecd",
+    "d4647944-8735-4bd7-bb7e-aa72ad018f25",
+    "db4dd05a-9190-485f-8691-43811e6eeddc",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa",
+    "83264cf5-01fe-52fc-9a00-eeb024f6496e",
+    "7507d645-874d-5434-add8-2f49c2801d36",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265"
+  ],
+  "sense_bridges": [
+    {
+      "term": "NECESSARY",
+      "from": "0387096e-30de-4315-be9f-dbf84b5ee879",
+      "to": "7af298fb-a2c4-4239-919b-7685f2e1f67a",
+      "statement_id": "d2c61b91-e521-46bd-afaa-cb5e54440862"
+    }
+  ]
+}

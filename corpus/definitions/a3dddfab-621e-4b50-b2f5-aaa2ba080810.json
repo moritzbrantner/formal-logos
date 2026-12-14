@@ -1,0 +1,12 @@
+{
+  "id": "a3dddfab-621e-4b50-b2f5-aaa2ba080810",
+  "label": "Joint observation of a code, a population and a report",
+  "term": "joint observation of selection (observe)",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Explanation.ValueSelection.Signal.observe",
+  "definition": "Each input is a pair of Boolean values called code and signal. Two functions on input pairs give a candidate population and an auxiliary report. The observation records the code, the selected population and the report. A probability distribution on input pairs gives one on observations by adding the masses of all pairs giving that observation.",
+  "note": "Analyst test for #2145. The report can record the signal or be reconstructed from code and outcome. Independent access to a signal remains open. See docs/notes/selection-signal.md.",
+  "definition_ids": [
+    "8507f07d-6f40-4614-bb26-66e7f912f5de"
+  ]
+}

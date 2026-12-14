@@ -1,0 +1,21 @@
+{
+  "id": "26d6b671-9886-4dd8-8de2-8b88c0531828",
+  "label": "Exactly one concrete root at each accessible world",
+  "paraphrase": "Analyst premise. For each world v accessible from w there is exactly one concrete individual at v with no concrete ground at v. Different worlds may have different roots.",
+  "lean_declaration": "TruthCore.Causality.RootCoexistence.Local",
+  "definition_ids": [
+    "216b85b7-a406-48c4-93af-da75caa05421",
+    "9aa95dab-4e15-56e4-b9cf-8ad8aef87540",
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6e92c6e3-edf0-5d7e-b2b3-788b24b8b768",
+    "c529e8d3-43e3-53a8-a82f-3955e9815265",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "9fac4d1b-3449-4d05-8baa-f7a1530d2844",
+  "label": "Test the identity of episodes by comparing one or two of each kind",
+  "argument_id": "dcb16206-9877-4289-a267-33b5d24e22d3",
+  "challenge_module": "TruthCore.Results.Explanation.RecipientReports.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.RecipientReports.Solution",
+  "theorem": "TruthCore.Results.Explanation.RecipientReports.identityTest",
+  "comparator_config": "results/9fac4d1b-3449-4d05-8baa-f7a1530d2844/comparator.json",
+  "status": "solution-present",
+  "description": "With one episode of pleasure, two reports of suffering give omission exactly when they describe distinct episodes. With two distinct episodes of suffering, two reports of pleasure give omission exactly when they describe the same episode. When at most one episode of suffering is available, the test for pleasure only needs to know whether any is reported. See docs/notes/signal-reason.md."
+}

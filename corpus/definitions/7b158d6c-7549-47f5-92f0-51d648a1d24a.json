@@ -1,0 +1,13 @@
+{
+  "id": "7b158d6c-7549-47f5-92f0-51d648a1d24a",
+  "label": "Exact attribution to the bearers contributing to one result",
+  "term": "fit of causal attribution to a selected terminal record",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.MatchedExercise.Test.Fits",
+  "definition": "In the given row of `trial`, the causes of the recipient in the selected respect are exactly the bearers of inputs reaching the result. The immediate policy uses one productive step. The policy allowing intermediaries uses a nonempty path of productive steps.",
+  "note": "Analyst restrictions on CAUSE_2 in one finite comparison. Attribution deferred. An exercised step requires occurrences and a productive input in a group with both `admitted` and `exercised`. Neither policy counts enabling as production. The completeness of `trial` for that respect, the respect of the result and the choice of policy stay open. See docs/notes/matched-exercise.md.",
+  "definition_ids": [
+    "ff8bf1d7-0bf9-5dda-8038-7127e3d46ec8",
+    "211a6432-8b8f-53ed-85e3-75173bb15b24"
+  ]
+}

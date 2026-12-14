@@ -1,0 +1,10 @@
+{
+  "id": "f974dd57-2b4c-4190-8d3f-fca76a39ba59",
+  "label": "Test what the population rules already imply (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "8861d474-3ae9-4b72-96af-e95ace7d6ca4",
+  "rule": "Project a witness and test the finite and Horn cases",
+  "meaning": "Use the common accessible population for each menu. Directedness gives a common endpoint for a finite unconditional menu. Without an empty body clause the empty population is Horn closed, contradicting `DeDicto` under thinning and access to a successor.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

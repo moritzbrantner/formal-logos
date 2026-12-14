@@ -1,0 +1,12 @@
+{
+  "id": "ba251c8d-e67d-4b5c-af02-9a3e240a82c0",
+  "label": "Everyone ranked at least as high as the specified individual fits together",
+  "term": "Everyone ranked at least as high as the specified individual fits together (Fits)",
+  "basis": "stipulative",
+  "definition": "Rank is a fixed assignment of natural numbers to individuals. Every finite set of individuals ranked with or above b has at most k members. This counts b itself and allows equal ranks.",
+  "note": "Analyst test for #2145 X1, attribution deferred. Its application to whole populations remains open. See docs/notes/value-capacity.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueCapacity.Fits",
+  "definition_ids": [
+    "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4"
+  ]
+}

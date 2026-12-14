@@ -14,6 +14,7 @@
   ],
   "meaning": "The coverage route from necessity (underivedFromNecessityOfCoverage) with J1 replaced by its selected-world instance. From a concretum existing at w and necessary from w, well-founded actual grounding at w (which makes support among actual necessary concreta at w well-founded, by the existing presentSupportWF) and no contingent concrete support at w, the existing actual_source_not_not gives, double-negated, an actual necessary concretum with no concrete supporter existing at w; excluded middle removes the double negation; coverage then excludes a concrete supporter existing at any admitted world, since such a supporter would yield one at w. The witness may differ from the given necessary concretum. Underived means no existing concrete supporter at any admitted world, not absence of every explanation. Conditional consequence only; no premise is established.",
   "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
     "7266f604-f0bc-4aac-89b9-0f4cc7be5f33",
     "58fee8ed-9b44-5399-95c8-5d239bea898d",
     "9146789d-5b36-572f-baa1-7eef28967793",

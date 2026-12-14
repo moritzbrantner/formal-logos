@@ -58,12 +58,12 @@
     ],
     "scope": "Component exclusion at the actual root of 3367bf93 on a common fusion domain",
     "assessment": "Given the common sum with another individual, strict parts as components and a numerically distinct cause for every whole with proper parts, prefer the source as component over the sum as source. Requiring a nonpart cause of the greatest whole excludes both cases on this domain. Withhold general exclusion on the evidence of universal supply. The split still needs a reason applicable to each quantitative part.",
-    "next_test": "Test whether a real quantitative whole can change through its other parts alone while one part retains every intrinsic act. Require an independent criterion of unity.",
+    "next_test": "Identify an independently supported criterion for real quantitative unity beyond fusion. Apply it to the rival in df97b5c9. Does this structure require each component to have real passive potency or received being? Changing the whole while a part remains unchanged does not settle capacity. See the local planning trial in docs/notes/reuse-audit-2026-12-10.md section 14.",
     "note": "docs/notes/component-dependence.md#investigators-decision",
     "reviewed_revision": "b642b58976cf625cc5c339c814deca8a5d0f0128",
     "review": "accepted_qualified",
-    "publication": "published",
-    "evidence": "PR-2457 and docs/reviews/pr-2457.md, qualified re-check of b642b5897. Lean unchanged since 9f36af0a4. The route and controls passed local Lean, binding, Comparator and NanoDa. The preference assumes a numerically distinct cause and the quantitative interpretation remains open.",
+    "publication": "merged",
+    "evidence": "PR-2457 and docs/reviews/pr-2457.md, qualified re-check of b642b5897. Lean unchanged since 9f36af0a4. The route and controls passed local Lean, binding, Comparator and NanoDa. The preference assumes a numerically distinct cause and the quantitative interpretation remains open. PR-2457 merged at 5d7bbb1a1. The merged tree matches the checked head 96ae4f540.",
     "supersedes": "None. Separate comparison of component exclusion on one existence route. The modal spine assessments of the uniting cause retain their scope."
   }
 }

@@ -1,0 +1,10 @@
+{
+  "id": "fdea3050-971e-49d1-9827-bd2ff26c89c4",
+  "label": "Compare separate and joint grasp of restrictions on the giver",
+  "subject_kind": "argument",
+  "subject_id": "e4756cd5-2add-468c-9ebb-4db422a564f7",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "00d02e10-d650-4ef8-a061-1d4b25d15964",
+  "note": "Test the step from knowledge of the giving of esse to NOESIS_2."
+}

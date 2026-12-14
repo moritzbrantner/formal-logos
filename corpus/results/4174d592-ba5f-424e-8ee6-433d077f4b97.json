@@ -1,0 +1,11 @@
+{
+  "id": "4174d592-ba5f-424e-8ee6-433d077f4b97",
+  "label": "Test four omissions from descent among shared individuals",
+  "argument_id": "9b00a95e-f06b-4f50-858d-f74c78a9e4ef",
+  "challenge_module": "TruthCore.Results.Causality.RetainedGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RetainedGround.Solution",
+  "theorem": "TruthCore.Results.Causality.RetainedGround.omissions",
+  "comparator_config": "results/4174d592-ba5f-424e-8ee6-433d077f4b97/comparator.json",
+  "status": "solution-present",
+  "description": "The example with a chain has a direct common actual root. See docs/notes/retained-ground.md."
+}

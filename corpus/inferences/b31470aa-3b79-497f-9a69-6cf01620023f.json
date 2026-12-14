@@ -1,0 +1,14 @@
+{
+  "id": "b31470aa-3b79-497f-9a69-6cf01620023f",
+  "label": "Exclusive realization from selection at one fixed input (inference)",
+  "input_statement_ids": [
+    "c5c584d0-e312-45ec-82cc-c27121c92237",
+    "72b709be-c320-4a86-8279-78b4b2235890",
+    "ed2c626a-7710-4c28-b6b0-544400e1570a"
+  ],
+  "output_statement_id": "ee77f0af-4426-4018-af11-3e3b1fca0901",
+  "rule": "Identify both realized candidates with the same fixed maximum",
+  "meaning": "Selection at the fixed input gives a maximal candidate fixed by every symmetry. Equal lower sets make it the only maximal candidate. Any two realized candidates at one world both equal it by REALIZATION_LAW_2.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

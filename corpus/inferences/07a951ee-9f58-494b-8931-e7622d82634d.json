@@ -1,0 +1,14 @@
+{
+  "id": "07a951ee-9f58-494b-8931-e7622d82634d",
+  "label": "From finite avoidance to subtraction at the selected world (inference)",
+  "input_statement_ids": [
+    "c456e691-22ba-47ef-ab41-d4b70eebe761",
+    "f3ad3a92-44d2-4f65-a75c-5e5bf3695a0a",
+    "676be138-7ef8-4850-a624-8fd6677fe835"
+  ],
+  "output_statement_id": "022a9a8e-8ff9-49c1-9002-0b3f742dc31d",
+  "rule": "Take a finite subcover",
+  "meaning": "If every accessible absence of this individual requires some concrete individual absent here, the open sets for those individuals cover all those worlds. A finite cover contradicts avoidance of that finite set.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

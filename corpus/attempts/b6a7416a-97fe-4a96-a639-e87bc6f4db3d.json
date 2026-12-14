@@ -1,0 +1,38 @@
+{
+  "id": "b6a7416a-97fe-4a96-a639-e87bc6f4db3d",
+  "label": "Can paths of comparable populations secure the same root?",
+  "date": "2026-12-12",
+  "statement_ids": [
+    "10e44618-b49c-4bcc-8f25-fa82d207eb88",
+    "3fe4673c-73cc-42aa-9e6c-7c4075bee4ce",
+    "4821b856-b820-42f4-b81e-308222755b23",
+    "d516423a-662c-4d37-b3b6-92d4635b787c",
+    "78da0e12-97ab-4965-b0e7-21a777fd2719",
+    "3325b2bb-5021-4bb1-8a8e-2bfb2acb75a3",
+    "26d6b671-9886-4dd8-8de2-8b88c0531828",
+    "2b20b5af-d653-56ba-8001-35903fb3d1ea",
+    "09e9333a-d596-5ee1-99ce-80f1bad4a0ba",
+    "022a9a8e-8ff9-49c1-9002-0b3f742dc31d",
+    "bba0b10d-2b87-40f5-94f4-2d02aa1f9a08"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "Reflexivity at the base, local existence and uniqueness of a concrete root, paths of comparable accessible concrete populations and upward persistence of roots yield stability, possible coexistence and a necessary actual root. The omission search could not handle the subtype of accessible worlds. Direct Lean examples separate paths from joint absence, reflection to the base from persistence under inclusion, and overlap from a common root. See docs/notes/population-paths.md.",
+  "evidence": [
+    "3e2fd212-c482-4324-99bc-e51449f6ea46",
+    "8f32831f-70a9-4e8f-8d76-0237bbbf3339",
+    "601e27e7-4a30-414b-86b5-f0f9770cb0fc",
+    "087af5bd-d231-48d0-80ea-3526140d3e04",
+    "d3654fe1-7d0f-4673-a425-1d41d08bd243",
+    "7b076d9f-7e09-4e39-b59f-1fde1f0cb033"
+  ],
+  "blocker": "The same recipient can have different roots in incomparable populations. Test whether a change of existential supplier preserves the recipient and whether intermediate populations can connect these alternatives while preserving root status under inclusion.",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-12"
+    }
+  ]
+}

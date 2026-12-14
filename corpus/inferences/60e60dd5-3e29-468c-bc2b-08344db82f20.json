@@ -1,0 +1,12 @@
+{
+  "id": "60e60dd5-3e29-468c-bc2b-08344db82f20",
+  "label": "Variation of the response excludes full modal collapse (inference)",
+  "input_statement_ids": [
+    "a34cc00d-0a61-4d37-9b93-ccce4a08f0c8"
+  ],
+  "output_statement_id": "185ce448-0297-51f9-95f6-e272dba93156",
+  "rule": "Test collapse on the response itself",
+  "meaning": "The response holds here and fails at an accessible world.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

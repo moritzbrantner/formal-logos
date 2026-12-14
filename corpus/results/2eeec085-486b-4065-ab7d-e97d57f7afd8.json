@@ -1,0 +1,11 @@
+{
+  "id": "2eeec085-486b-4065-ab7d-e97d57f7afd8",
+  "label": "Universal ancestry allows any family of exception sets",
+  "argument_id": "a012e397-50ce-47c6-99eb-6988b752c30d",
+  "challenge_module": "TruthCore.Results.Explanation.AncestryExceptions.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestryExceptions.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestryExceptions.ofUniversal",
+  "comparator_config": "results/2eeec085-486b-4065-ab7d-e97d57f7afd8/comparator.json",
+  "status": "solution-present",
+  "description": "Apply ancestry on the whole domain."
+}

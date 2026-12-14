@@ -1,0 +1,13 @@
+{
+  "id": "5b276f2c-1b16-4ef4-addd-b13aa50036be",
+  "label": "An exchange of equals preserves comparisons with challengers",
+  "term": "An exchange of equals preserves comparisons with challengers (Neutral)",
+  "basis": "stipulative",
+  "definition": "Replace a member by an individual of equal rank from outside the population. A candidate ranks above the resulting population exactly when it ranks above the original.",
+  "note": "Analyst test for #2145 X1, attribution deferred. Its application to whole populations remains open. See docs/notes/value-capacity.md.",
+  "lean_declaration": "TruthCore.Explanation.ValueCapacity.Neutral",
+  "definition_ids": [
+    "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4",
+    "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"
+  ]
+}

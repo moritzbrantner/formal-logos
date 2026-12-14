@@ -1,0 +1,33 @@
+{
+  "id": "df4cd282-db10-45e7-b690-c4a031acd289",
+  "label": "Do grades and the exclusion of returns require transfer to every perfection?",
+  "date": "2026-12-11",
+  "statement_ids": [
+    "b26c10a0-983d-5a88-aa03-cc601bc1ddc6",
+    "8aa21d70-1e89-445e-b8c5-7ed093f7adf9",
+    "8b935c1d-9af6-453f-a9bf-e9134bdcb094",
+    "e3da0672-6d7c-45ff-9f6d-a5be9ee482dd",
+    "60176223-d091-4002-a09d-024677fc948c",
+    "6c27657f-a2bf-5c1d-963c-c154b66bfa85",
+    "d9fad785-40ab-555a-a1c1-5e39c9d50497",
+    "8626f8a5-9531-5da7-9ebd-f901e74b1129"
+  ],
+  "kind": "derivation",
+  "outcome": "succeeded",
+  "summary": "The rule excluding a return from a recipient gives transfer under preexistence at the source of all others in esse, actuality implying being, attainment and the genus rule. Strict causal ascent and asymmetry give the converse under transfer. A bridge to efficient causes and the prohibition of mutual efficient causation give a separate route to the rule excluding a return. A secondary cause can still give a perfection alone if either rule about maxima applies only at esse. See docs/notes/perfection-return.md.",
+  "evidence": [
+    "b79fcf0f-8e8c-4766-b434-1ef6cec39274",
+    "3929651c-8047-4295-891f-9d21556b06d4",
+    "48574af3-2df1-4f1d-975f-3f41331ef553",
+    "3fcbe642-efa4-4649-88df-61196831d68e"
+  ],
+  "blocker": "Obtaining the rule excluding a return from transfer, or using transfer to establish preexistence, would provide no independent support for transfer. What makes a maximal bearer a cause of that perfection in every other bearer? Does independence in esse exclude receiving a perfection from an effect?",
+  "workers": [
+    {
+      "role": "author",
+      "provider": "codex",
+      "model": "gpt-6",
+      "date": "2026-12-11"
+    }
+  ]
+}

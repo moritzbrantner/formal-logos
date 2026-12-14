@@ -1,0 +1,12 @@
+{
+  "id": "6fd926b0-692a-4029-abfc-d467bc229182",
+  "label": "Restrict descent to NECESSARY_2 concrete individuals (inference)",
+  "input_statement_ids": [
+    "82cfaf26-fc86-54ab-8328-9a7b2bdbbe21"
+  ],
+  "output_statement_id": "4eac680c-3214-4f77-87c9-10150a4b9cff",
+  "rule": "Restrict a well-founded relation",
+  "meaning": "On concrete candidates the relation with a ground present here is well-founded by the earlier result. Keeping only edges between necessary individuals preserves this property.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

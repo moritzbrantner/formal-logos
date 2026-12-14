@@ -1,0 +1,18 @@
+{
+  "id": "8520c654-48f6-4a11-a48f-ccd058e19292",
+  "label": "No permitted nonempty removal covers the sources reaching one eligible target",
+  "paraphrase": "If there is any contingent existence fact here, choose one such target with all its earlier existence facts true here. Consider all sources with a finite path to that target in the graph of contributions, allowing a path of length zero. No nonempty member of the given family contains all those sources. A source has no incoming arrow. An arrow runs from an earlier existence fact of a concrete individual or an earlier contingent existence fact to the later fact along a nonempty path of reasons.",
+  "lean_declaration": "TruthCore.Explanation.AncestryDifference.SourcesOutside",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "0671e02a-85d8-4a82-b733-898e4addd3c7",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "1dff2d68-1348-5e7e-8ee7-248af63c8c53",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680"
+  ]
+}

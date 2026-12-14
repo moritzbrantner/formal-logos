@@ -1,0 +1,13 @@
+{
+  "id": "208d25d0-e75a-4794-93cc-cb949cf3688c",
+  "label": "Grounded descriptions available to a subject",
+  "term": "Grounded descriptions available to a subject",
+  "definition": "For each subject in the joint model take all contents the subject apprehends with a cognitive basis. The same description may be available to several subjects.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.EndSetting.Control.descriptions",
+  "definition_ids": [
+    "07f3fb85-6036-4e42-8eb8-a18db846719f",
+    "e1c85e81-7fb9-41c3-83c9-970ce40fa2d5"
+  ],
+  "note": "Analyst formulation. See docs/notes/end-setting.md."
+}

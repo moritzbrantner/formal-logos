@@ -1,0 +1,10 @@
+{
+  "id": "d3abcab1-750d-42d7-b9ab-5bbf48ec2d07",
+  "label": "Test pro tanto force for belief that GOD_4 exists",
+  "subject_kind": "argument",
+  "subject_id": "ad608fc6-a7d1-47ba-b407-e1201c9e64af",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "8626f8a5-9531-5da7-9ebd-f901e74b1129",
+  "note": "Interchange the assignments for the disputed maximum causal premise on the fork."
+}

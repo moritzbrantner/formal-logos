@@ -1,0 +1,11 @@
+{
+  "id": "0b70f0e0-f1f7-4cbf-8a5c-929f53634d87",
+  "label": "Test changes in the acts of disjoint roots",
+  "argument_id": "11bf2dce-be91-48af-baaf-f37000e03a7f",
+  "challenge_module": "TruthCore.Results.Causality.RootRange.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootRange.Solution",
+  "theorem": "TruthCore.Results.Causality.RootRange.tests",
+  "comparator_config": "results/0b70f0e0-f1f7-4cbf-8a5c-929f53634d87/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. See docs/notes/root-range.md."
+}

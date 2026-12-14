@@ -1,0 +1,11 @@
+{
+  "id": "d04c0d70-0bbc-4a20-89e3-e1ef98e455fd",
+  "label": "Identify the described root with the one GOD_4 under the naming premises",
+  "argument_id": "a44288b3-75ee-4313-8d9a-4d220f58ac3c",
+  "challenge_module": "TruthCore.Results.Causality.RootDescription.Challenge",
+  "solution_module": "TruthCore.Results.Causality.RootDescription.Solution",
+  "theorem": "TruthCore.Results.Causality.RootDescription.identify",
+  "comparator_config": "results/d04c0d70-0bbc-4a20-89e3-e1ef98e455fd/comparator.json",
+  "status": "solution-present",
+  "description": "The premise about the name is open. The proof of uniqueness among roots precedes the proof of uniqueness among those named God. See docs/notes/root-description.md."
+}

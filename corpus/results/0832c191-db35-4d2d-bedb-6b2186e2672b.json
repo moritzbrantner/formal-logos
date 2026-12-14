@@ -1,0 +1,11 @@
+{
+  "id": "0832c191-db35-4d2d-bedb-6b2186e2672b",
+  "label": "GOD_4 exists from a NECESSARY_2 actual root without a distinct CAUSE_2 at esse",
+  "argument_id": "b7e65afc-32d0-4222-a91b-be96068ee925",
+  "challenge_module": "TruthCore.Results.Causality.EpisodeGround.Challenge",
+  "solution_module": "TruthCore.Results.Causality.EpisodeGround.Solution",
+  "theorem": "TruthCore.Results.Causality.EpisodeGround.godExists",
+  "comparator_config": "results/0832c191-db35-4d2d-bedb-6b2186e2672b/comparator.json",
+  "status": "solution-present",
+  "description": "Analyst formulation. Attribution deferred. See docs/notes/direct-root-supply.md."
+}

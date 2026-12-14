@@ -1,0 +1,10 @@
+{
+  "id": "15910049-90e7-4f5d-9a7d-1bfb3fa6529d",
+  "label": "Test assent to concrete population with the selected existence contract",
+  "subject_kind": "argument",
+  "subject_id": "fd733e45-bddd-4fce-864d-fab73829df4c",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "56f68b40-9737-59a0-8cac-5610980a1547",
+  "note": "Test assent to concrete population with the selected existence contract."
+}

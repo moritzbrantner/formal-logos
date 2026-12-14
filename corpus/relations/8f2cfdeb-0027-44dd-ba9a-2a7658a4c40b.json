@@ -1,0 +1,10 @@
+{
+  "id": "8f2cfdeb-0027-44dd-ba9a-2a7658a4c40b",
+  "label": "Test the evidence for inclusion in every solution from a report of an empty list",
+  "subject_kind": "argument",
+  "subject_id": "80352d04-c04d-4330-8bc4-2d56ce544b79",
+  "predicate": "tests",
+  "object_kind": "statement",
+  "object_id": "e3912d37-19c6-435e-a352-c7c638da4168",
+  "note": "An earlier source reaches the first individual when the report of an end is correct and x is at least 2."
+}

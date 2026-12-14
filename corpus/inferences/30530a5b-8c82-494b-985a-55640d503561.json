@@ -1,0 +1,10 @@
+{
+  "id": "30530a5b-8c82-494b-985a-55640d503561",
+  "label": "Test four omissions from the compactness argument for a maximum (inference)",
+  "input_statement_ids": [],
+  "output_statement_id": "1906a8d4-c575-435f-be74-adb1998a74e8",
+  "rule": "Compare two topologies and two finite models",
+  "meaning": "The natural numbers with the usual strict order have no maximum. With all sets open the lower sets are open. With only the empty and full sets open the set of bearers is compact. In the finite models the comparison has a cycle or the higher individual lacks esse.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

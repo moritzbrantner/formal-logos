@@ -1,0 +1,16 @@
+{
+  "id": "c40b0275-3c05-49e1-8c00-d2984a0bfdbe",
+  "label": "Eliminate the power assignment by testing for a shared individual",
+  "premise_statement_ids": [],
+  "conclusion_statement_id": "b20d6e99-be59-4704-9f41-53aa4a7327da",
+  "inference_ids": [
+    "fbfc3b5c-6818-4bb8-b488-5ab04f4d32ae"
+  ],
+  "meaning": "The holder must exist in an accessible world with the outcome. The converse uses only co-occurrence and gives no evidence that the holder can produce the outcome.",
+  "definition_ids": [
+    "8b7a7509-586a-4106-8d74-d01d3ba1519f",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "bf7eddca-8291-4744-8470-379babcd7781",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

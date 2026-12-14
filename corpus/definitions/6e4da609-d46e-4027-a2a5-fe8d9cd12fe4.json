@@ -1,0 +1,18 @@
+{
+  "id": "6e4da609-d46e-4027-a2a5-fe8d9cd12fe4",
+  "label": "The same respects are actual in every accessible world as here",
+  "term": "The same respects are actual in every accessible world as here",
+  "definition": "For each accessible world and each respect some individual has that actuality at the world exactly when some individual has it here. The individuals can differ.",
+  "basis": "stipulative",
+  "lean_declaration": "TruthCore.Causality.RootRange.SameRange",
+  "definition_ids": [
+    "c57e2682-08e6-527e-950f-0fa0a7ff11ef",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "a1b2e330-388f-4120-bc5c-969642317792",
+    "52352824-6be9-53c6-83d4-82fed9a08cbb",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "00bd3c0c-010a-559c-a2a0-b4fbf49cbaf1"
+  ],
+  "note": "Analyst formulation. See docs/notes/root-range.md."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "844b8d0b-2a9b-4d2c-9959-2c6b0b91410c",
+  "label": "One assignment of act in esse covers existence at every accessible world",
+  "paraphrase": "Analyst premise. At each world accessible from w every individual present there has esse in the same assignment of act at the given respect.",
+  "lean_declaration": "TruthCore.Causality.RetainedGround.Across",
+  "definition_ids": [
+    "3591a7cf-6be5-4125-a52c-84459ad59a27",
+    "fc6f0e12-470f-5717-8c5b-ece7a450fe59",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "ff1ba8f4-ab6e-5bdd-9e17-02b08a025168",
+    "5c308c8c-34a4-525b-a2ca-6d0dbbd1bb72",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ],
+  "disambiguation_ids": [
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "6f1d1395-7c1d-5bd5-a45d-03380857aed6",
+    "dba7b1de-f3a0-57af-9af9-b2a4da3136fa"
+  ]
+}

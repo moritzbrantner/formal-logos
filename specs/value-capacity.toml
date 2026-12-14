@@ -1,0 +1,91 @@
+# Analyst formulations for #2145 X1, attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.ValueCapacity"
+results = "TruthCore.Results.Explanation.ValueCapacity"
+
+[[statement]]
+id = "83d86830-8af0-4208-9923-7ccf2f726c0b"
+label = "Each candidate has exactly the members indicated by its finite set"
+lean = "Members"
+definitions = ["bf4bfc58-ecd0-4131-a48e-b7894531159d", "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"]
+paraphrase = "OPEN analyst premise. Candidates are all populations of at most k individuals. For each candidate, membership in the value account agrees with membership in its finite set."
+
+[[statement]]
+id = "3bb96ee8-9d38-4d7e-8b60-41429305a2c4"
+label = "Adding an individual improves any population with room"
+lean = "Positive"
+definitions = ["ede1759e-06c4-40ef-8223-672f9bbf6ab1", "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"]
+paraphrase = "OPEN analyst premise. In a population of fewer than k members, adding any individual outside that population strictly improves the population."
+
+[[statement]]
+id = "7bd74f56-0c3e-40df-9081-5b01e14cba6d"
+label = "Replacing one member by a higher ranked individual from outside improves the population"
+lean = "Priority"
+definitions = ["69aee219-9fbc-41af-946d-ac182188c6d3", "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a"]
+paraphrase = "OPEN analyst premise. Each individual has a fixed natural number rank. Replacing one member of a population by an individual of strictly higher rank from outside the population strictly improves that population."
+
+[[statement]]
+id = "9f8b41e8-453d-4918-973b-eae372ebea77"
+label = "Some concrete individual has at most k at its rank or above, including itself"
+lean = "Room"
+definitions = ["9b63ae81-c0e4-440f-bd35-146c86e6be54", "ba251c8d-e67d-4b5c-af02-9a3e240a82c0", "f465dde2-6b6b-4cdd-bd2a-b664c321bbc4", "1b8baf77-84fa-5513-a138-7fa14840dd87"]
+paraphrase = "OPEN analyst premise. Some concrete individual b satisfies the following bound. Every finite set of individuals with ranks equal to or above the rank of b has at most k members, counting b among those eligible."
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+
+[[statement]]
+id = "998da545-2d61-401b-b711-6536b09f6651"
+label = "Which individuals belong to every maximal population under a size bound?"
+lean = "Certificate"
+definitions = ["f465dde2-6b6b-4cdd-bd2a-b664c321bbc4", "bf4bfc58-ecd0-4131-a48e-b7894531159d", "ede1759e-06c4-40ef-8223-672f9bbf6ab1", "69aee219-9fbc-41af-946d-ac182188c6d3", "ba251c8d-e67d-4b5c-af02-9a3e240a82c0", "9b63ae81-c0e4-440f-bd35-146c86e6be54", "5b276f2c-1b16-4ef4-addd-b13aa50036be", "4a7f5edf-559f-413c-998b-c85c315c8c42", "27c91ccd-ada8-4c42-b5be-66425aabe8ac", "af6cdca4-77a2-4e26-bc43-d6a47b12fc3a", "1b8baf77-84fa-5513-a138-7fa14840dd87", "6625723c-a433-4c5d-a746-ec001370b1ab", "20cb08ea-64f1-4536-b8d4-6df9fb131052", "2dc3724c-be79-4811-bd7a-3dd559ea4d44", "f1457903-8e70-48ec-8263-c5d36a0e740d", "97f37f5c-7f82-5077-9bb9-6cfc8673631d", "38b92bb6-33ae-5817-85c6-b5a1afa63bd1", "49d330b6-ffef-4e18-b170-3eb1cb0a0191", "fb2e89e1-96de-45f2-8e7b-0c5341f13e8c"]
+paraphrase = "At a designated world, under REALIZATION_LAW_2, accurate membership, `Positive` and `Priority`, the bound in `Fits` characterizes membership in every maximum if exchanging equals preserves which candidates rank above the population. It characterizes existence here and throughout the accessible worlds given exclusive realization, existence through realization and accessible exchanges of equals from here. The ranking by `total` gives both ranking rules and the condition on equals. With accurate membership, `Positive` and k above zero, `Gains` puts everyone in each maximum. The examples test substitutions and a joint contribution."
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+
+[[argument]]
+id = "A NECESSARY_2 actual concrete individual from population size and replacement"
+theorem = "necessary"
+premises = ["72b709be-c320-4a86-8279-78b4b2235890", "b29544e1-1e73-4830-990c-ff9c0b2a9145", "83d86830-8af0-4208-9923-7ccf2f726c0b", "3bb96ee8-9d38-4d7e-8b60-41429305a2c4", "7bd74f56-0c3e-40df-9081-5b01e14cba6d", "9f8b41e8-453d-4918-973b-eae372ebea77"]
+conclusion = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare a missing individual with the members of a full population"
+meaning = "Take the concrete individual in the bound. A maximal population missing that individual would have to be full and every member would have an equal or higher rank. Including the missing individual in the count would exceed the bound. By REALIZATION_LAW_2 and existence through realization the individual is present at every world."
+description = "Conditional support by additions and replacements among all populations of at most k members. Ties are allowed. The grounding relation is arbitrary. See docs/notes/value-capacity.md."
+
+[[argument]]
+id = "Compare positive contributions under substitutions and a joint benefit"
+theorem = "certificate"
+premises = []
+conclusion = "998da545-2d61-401b-b711-6536b09f6651"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Count equally ranked replacements and test whether their populations are realized"
+meaning = "If the bound fails for a member of a maximal population, some individual outside that population has an equal or higher rank. `Priority` rules out a higher rank. An exchange preserving comparisons gives a maximum without that member. Under exclusive realization and existence through realization, an accessible exchange of equals gives a world of absence."
+description = "At most two of three individuals can occur together. With each contribution above zero there can be one common member or none. Realizing the same tied pair throughout can leave a necessary member with no member shared by all maxima. A further good achieved together can defeat `Priority` even when every available addition improves the population. See docs/notes/value-capacity.md."
+
+[[argument.research_comparisons]]
+target_statement_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+rival_statement_id = "8828e960-a161-497d-b5ae-3e6d8608687e"
+sense_definition_id = "2dc3724c-be79-4811-bd7a-3dd559ea4d44"
+outcome = "model-witnessed"
+conditions = "REALIZATION_LAW_2 and existence through realization with equal positive contributions added over the population."
+scope = "All populations of at most two of three concrete individuals. Every world is accessible."
+coverage = "The three pairs occur. This tests the stated ranking."
+exclusivity = "A single population is realized at each world."
+witness = "In `varying` world i omits individual i. Every actual member can be absent."
+next_step = "Investigate any independent reason for the bound or for a difference between the contributions of the individuals."
+
+[[relation]]
+id = "Substitution under a population bound tests a necessary concrete individual"
+subject_kind = "argument"
+subject_id = "Compare positive contributions under substitutions and a joint benefit"
+predicate = "tests"
+object_kind = "statement"
+object_id = "b19ffd92-01bd-5c0b-9643-e7407137ea5e"
+note = "The examples separate common membership from presence in every realized population."
+
+[[relation]]
+id = "Exchanging equally ranked individuals tests the bare value account"
+subject_kind = "argument"
+subject_id = "Compare positive contributions under substitutions and a joint benefit"
+predicate = "tests"
+object_kind = "statement"
+object_id = "8828e960-a161-497d-b5ae-3e6d8608687e"
+note = "The varying pairs satisfy the bare account despite positive contributions."

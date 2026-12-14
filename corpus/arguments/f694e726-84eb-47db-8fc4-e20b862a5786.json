@@ -1,0 +1,20 @@
+{
+  "id": "f694e726-84eb-47db-8fc4-e20b862a5786",
+  "label": "Agreement gives correct positive answers here and at accessible worlds",
+  "premise_statement_ids": [
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6"
+  ],
+  "conclusion_statement_id": "4db4ef5c-d0ea-4ada-b3f1-3285f43f5785",
+  "inference_ids": [
+    "43235fbb-9a01-4249-b831-640650175616"
+  ],
+  "meaning": "Full agreement gives existence of the individual whenever its designated fact holds at the selected world or one accessible from it.",
+  "definition_ids": [
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "beb654a7-e204-5f4c-a7b4-45e886ba7109",
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d"
+  ]
+}

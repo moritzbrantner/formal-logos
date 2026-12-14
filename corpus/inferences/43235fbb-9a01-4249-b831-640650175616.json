@@ -1,0 +1,12 @@
+{
+  "id": "43235fbb-9a01-4249-b831-640650175616",
+  "label": "Agreement gives correct positive answers here and at accessible worlds (inference)",
+  "input_statement_ids": [
+    "dfee0762-9fc0-401b-bdec-11e74a3763d6"
+  ],
+  "output_statement_id": "4db4ef5c-d0ea-4ada-b3f1-3285f43f5785",
+  "rule": "Restrict the worlds and take the forward direction.",
+  "meaning": "Full agreement gives existence of the individual whenever its designated fact holds at the selected world or one accessible from it.",
+  "assumption_statement_ids": [],
+  "discharged_statement_ids": []
+}

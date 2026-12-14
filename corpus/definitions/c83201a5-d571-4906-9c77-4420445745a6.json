@@ -1,0 +1,32 @@
+{
+  "id": "c83201a5-d571-4906-9c77-4420445745a6",
+  "label": "Existence fact of an individual: the designated fact that x exists (Arena.exist)",
+  "term": "existence fact (Arena.exist)",
+  "definition": "`Arena.exist x` is the designated fact that the individual x exists. It is the map from individuals to facts of the PSR comparison arena (fe4b7da0). It is a fact, not the existence of x: whether the fact is true at a world w is `Arena.holds w (exist x)` (070437c5), and whether x exists at w is `ExistsAt w x` (f1457903). The two are related only by explicit premises such as `Coherent` (e8523a80), which says that the fact is true at exactly the worlds at which x exists, or the directional bridge of 1cd46e06. Lean fixes no law for the map: distinct individuals need not have distinct existence facts, and a fact need not be the existence fact of any individual.",
+  "basis": "stipulative",
+  "note": "Sense-level definition of the `exist` field of the PSR comparison arena (fe4b7da0), split off so that a record can link the existence fact without passing on `ExistsAt` (f1457903) or on the whole arena; precedents 070437c5 and 0671e02a, and follow-up F5 of the review of PR 2428. fe4b7da0 stays the model definition. It is registered as no sense of a disambiguation: it is not a sense of existence but the fact whose truth the arena relates to existence. Analyst formulation, attribution deferred.",
+  "lean_declaration": "TruthCore.Explanation.PSRStrength.Arena.exist",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d",
+    "f1457903-8e70-48ec-8263-c5d36a0e740d",
+    "e8523a80-d3e5-4c00-a168-63ad37471b27"
+  ],
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "Arena.exist x is the designated fact that the individual x exists. A model supplies the map; Lean fixes only its type B → F.",
+    "examples": [
+      "SomeContingentExistenceAt A w: for some x, the fact exist x is true at w and false at some world accessible from w (0671e02a).",
+      "Coherent A: the fact exist x is true at w exactly when x exists at w."
+    ],
+    "exclusions": [
+      "ExistsAt w x, the existence of x at w (f1457903), related to the truth of the fact only by Coherent or the bridge of 1cd46e06.",
+      "Arena.holds, the truth of a fact at a world (070437c5).",
+      "A fact of the arena that is the existence fact of no individual."
+    ],
+    "open_obligations": [
+      "Whether distinct individuals have distinct existence facts.",
+      "Whether the existence fact of x is true at exactly the worlds at which x exists: Coherent is a separate premise, not part of the map."
+    ]
+  }
+}

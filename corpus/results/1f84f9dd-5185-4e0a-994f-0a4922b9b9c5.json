@@ -1,0 +1,11 @@
+{
+  "id": "1f84f9dd-5185-4e0a-994f-0a4922b9b9c5",
+  "label": "Separate nonempty removals from the test with all starts present",
+  "argument_id": "103a7413-afde-46a6-bfe8-b29b2898af8d",
+  "challenge_module": "TruthCore.Results.Explanation.AncestryDifference.Challenge",
+  "solution_module": "TruthCore.Results.Explanation.AncestryDifference.Solution",
+  "theorem": "TruthCore.Results.Explanation.AncestryDifference.transmission",
+  "comparator_config": "results/1f84f9dd-5185-4e0a-994f-0a4922b9b9c5/comparator.json",
+  "status": "solution-present",
+  "description": "If any permitted removal is nonempty, use the paths escaping it also for the empty test. Otherwise take the target supplied by the test with no marks withheld."
+}

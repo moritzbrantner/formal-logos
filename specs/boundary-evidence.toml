@@ -1,0 +1,84 @@
+# Analyst formulations for #143. Attribution deferred.
+[batch]
+vocab = "TruthCore.Explanation.BoundaryEvidence"
+results = "TruthCore.Results.Explanation.BoundaryEvidence"
+
+[[statement]]
+id = "Internal transfers track eligible earlier existence facts"
+lean = "Mapped"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "9fa5bdc9-ca1b-4b4d-b5a6-96ad6df62802"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "OPEN analyst premise. For every transfer above zero in the finite panel from i to j, a nonempty path of reasons at w leads from the existence fact of the bearer of i to that of the bearer of j. The bearer of i is concrete or its existence fact is contingent at w."
+
+[[statement]]
+id = "Accounts without a permitted input keep within their receipts and stock"
+lean = "Covered"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "9fa5bdc9-ca1b-4b4d-b5a6-96ad6df62802"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "OPEN analyst premise. At each account where the existence fact of its bearer is not a permitted input, the lower bound on separate output plus all transfers sent is at most the upper bound on other receipts and available stock plus all transfers received in the panel."
+
+[[statement]]
+id = "Total output exceeds the bound on other receipts and stock at contingent targets"
+lean = "ExcessAt"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "9fa5bdc9-ca1b-4b4d-b5a6-96ad6df62802"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "OPEN analyst premise. The sum of the lower bounds on separate output exceeds the sum of the upper bounds on other receipts and stock in the finite panel. At each account with a lower bound above zero on output, the existence fact of its bearer is contingent at w and every existence fact earlier than it along a nonempty path of reasons is true there."
+
+[[statement]]
+id = "Knowledge from the panel premises and the risk of choosing the panel after the conclusion"
+lean = "Assessment"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "9fa5bdc9-ca1b-4b4d-b5a6-96ad6df62802", "05a2afda-c654-5f6b-a0f7-796c5dc1be2e"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "Analyst tests. On any reflexive epistemic frame, if the mapping of transfers, coverage, restriction of permitted existence inputs to sources and total output above the bound with the target conditions hold at every alternative, then inclusion in every solution with earlier truths as in e3912d37 holds here and at every alternative. The arena, chosen world, concrete predicate, inputs and panel can vary across alternatives. Separately assume agreement of existence facts with existence, some contingent existence fact, an eligible earlier existence fact for each contingent one and truth of all earlier existence facts at w. Then e3912d37 holds exactly when some policy for inputs and some panel with two accounts satisfy the four premises."
+
+[[statement]]
+id = "Knowing the boundary and the policy in three accounts of the same output"
+lean = "Model.Tests"
+definitions = ["fe4b7da0-cbd6-5d1f-b589-953f9def12b7", "179d4557-bda1-59c4-938a-b91e9974a27f", "070437c5-bd65-46e9-958a-c6a2be5c0a0d", "0671e02a-85d8-4a82-b733-898e4addd3c7", "f1457903-8e70-48ec-8263-c5d36a0e740d", "1dff2d68-1348-5e7e-8ee7-248af63c8c53", "beb654a7-e204-5f4c-a7b4-45e886ba7109", "9fa5bdc9-ca1b-4b4d-b5a6-96ad6df62802", "05a2afda-c654-5f6b-a0f7-796c5dc1be2e"]
+disambiguations = ["623ddbf6-9683-5361-bae4-e348a00ec680"]
+paraphrase = "Analyst comparison at false. A feed sends one unit to a second account with one unit of separate output. The cases have a source, an allowance of one unit for outside receipts or stock on an endless chain, or a permitted input at a recipient on that chain. Mapping and coverage hold throughout. The restriction on permitted inputs fails exactly in the third case. Only the second fails to show total output above the bound on other receipts and stock with the target conditions. Only the first satisfies e3912d37. The epistemic frame compares internal transfers and output by role. It can also compare the bounds on other receipts and stock and whether the restriction holds. Each frame is reflexive. In the first case e3912d37 holds at all alternatives exactly when both further comparisons are made."
+
+[[argument]]
+id = "Inclusion in every solution by summing the accounts outside it"
+theorem = "determination"
+premises = ["Internal transfers track eligible earlier existence facts", "Accounts without a permitted input keep within their receipts and stock", "15d6427f-4db6-460d-852d-bc4e683cb17c", "Total output exceeds the bound on other receipts and stock at contingent targets"]
+conclusion = "e3912d37-19c6-435e-a352-c7c638da4168"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Sum the bounds on accounts lacking inclusion in every solution."
+meaning = "Consider those accounts whose bearers lack inclusion in every solution. They have no permitted inputs. They receive no units from an account whose bearer belongs to every solution. Internal transfers cancel. Total separate output there is bounded by the total for other receipts and stock. Hence some account with output above zero has a bearer included in every solution. Its existence fact meets the target conditions."
+
+[[argument]]
+id = "Test panel evidence against a free choice of the panel"
+theorem = "assessment"
+premises = []
+conclusion = "Knowledge from the panel premises and the risk of choosing the panel after the conclusion"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Check the conclusion at each alternative and construct a panel in the reverse test."
+meaning = "Use the same argument at each alternative. Reflexivity gives the instance at the selected alternative. In the separate test, trace a source to a contingent existence fact under the stated assumptions. Assign one unit from this source to that target. The assignment meets the premises."
+
+[[argument]]
+id = "Compare a source with a boundary allowance and a permitted input at a recipient"
+theorem = "tests"
+premises = []
+conclusion = "Knowing the boundary and the policy in three accounts of the same output"
+axioms = ["propext", "Classical.choice", "Quot.sound"]
+rule = "Compare the alternatives left by each choice of observations."
+meaning = "Use the mixed profile and the chain of reasons in the test of contribution descent. Check the two accounts in each case. The chain with an allowance for outside receipts or stock matches the internal transfers and output. The chain with a permitted input at a recipient also matches the bound on other receipts and stock. See docs/notes/boundary-evidence.md."
+
+[[relation]]
+id = "Test panel evidence against a free choice of the panel in the existence argument"
+subject_kind = "argument"
+subject_id = "Test panel evidence against a free choice of the panel"
+predicate = "tests"
+object_kind = "statement"
+object_id = "e3912d37-19c6-435e-a352-c7c638da4168"
+note = "The test identifies the force of the panel premises for inclusion in every solution and the risk of choosing assignments after accepting that conclusion."
+
+[[relation]]
+id = "Test the restriction to sources at fixed output and allowance"
+subject_kind = "argument"
+subject_id = "Compare a source with a boundary allowance and a permitted input at a recipient"
+predicate = "tests"
+object_kind = "statement"
+object_id = "15d6427f-4db6-460d-852d-bc4e683cb17c"
+note = "The permitted input at the recipient tests the restriction to sources at the same observed output and bound on other receipts and stock."

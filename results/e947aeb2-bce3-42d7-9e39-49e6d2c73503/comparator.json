@@ -1,0 +1,10 @@
+{
+  "challenge_module": "TruthCore.Results.Causality.WholeDescription.Identification.Challenge",
+  "solution_module": "TruthCore.Results.Causality.WholeDescription.Identification.Solution",
+  "theorem_names": [
+    "TruthCore.Results.Causality.WholeDescription.Identification.necessary",
+    "TruthCore.Results.Causality.WholeDescription.Identification.simple"
+  ],
+  "permitted_axioms": [],
+  "enable_nanoda": true
+}
