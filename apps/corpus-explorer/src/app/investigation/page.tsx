@@ -47,7 +47,7 @@ export default function InvestigationPage() {
         <Tile label="parked: blocked or tied" value={String(counts.blocked + counts.tied)} />
         <Tile label="held as working assumptions" value={String(counts.assumed)} />
         <Tile label="not yet started" value={String(counts.queued)} />
-        <Tile label="basic terms with a fixed meaning" value={`${counts.meaningFixed} of ${counts.meaningTotal}`} />
+        <Tile label="basic terms fixed in Lean" value={`${counts.meaningInLean} of ${counts.meaningTotal}`} />
       </div>
       <p className="mt-4 max-w-3xl text-sm text-[var(--muted)]">Nothing here is claimed to be proved true. Accepted means: preferred over every other recorded answer, at the stated level, on the stated conditions.</p>
     </section>
@@ -57,7 +57,7 @@ export default function InvestigationPage() {
       <ol className="mt-4 max-w-3xl list-decimal pl-6">{nextQuestions(data).map((item) => <li className="mt-5" key={item.id}>
         <p className="font-serif text-xl">{byId.has(item.id) ? <Link className="link-quiet" href={`/investigation/board#${item.id}`}>{item.question}</Link> : item.question}</p>
         <p className="mt-1">{item.why}</p>
-        {item.tests?.length ? <p className="mt-1 text-sm">{testsProved(item)} of {item.tests.length} named tests are settled by a Lean theorem.</p> : null}
+        {item.tests?.length ? <p className="mt-1 text-sm">{testsProved(item)} of {item.tests.length} named tests are written as Lean theorems.</p> : null}
         {item.unblocks.length ? <p className="mt-1 text-sm text-[var(--muted)]">A verdict here reopens: {item.unblocks.map((id) => byId.get(id)?.question).join("; ")}</p> : null}
       </li>)}</ol>
       <p className="mt-5 text-sm"><Link className="link-quiet" href="/investigation/board">The whole queue, {data.queue.length} questions</Link></p>

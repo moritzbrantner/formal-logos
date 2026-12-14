@@ -7,7 +7,7 @@
 
 export type Verdict = "accepted" | "rejected" | "tied" | "blocked" | "assumed" | "not yet compared";
 export type QuestionStatus = "accepted" | "tied" | "blocked" | "assumed" | "queued";
-export type MeaningState = "fixed" | "open";
+export type MeaningState = "in Lean" | "by tag" | "open";
 
 export type Answer = {
   text: string;
@@ -33,11 +33,12 @@ export type QueueItem = { id: string; question: string; why: string; unblocks: s
 /** One sense of the term, by its definition record, and the statements on the floor that use it. */
 export type MeaningUse = { sense: string; statements: string[] };
 /**
- * A basic term. Whether its meaning is fixed is computed (`meaningProblems`),
- * never written here. `lemma` is the Lean theorem relating two declarations
- * that the records give for one sense; `challenged` records an independent review.
+ * A basic term. Its state is computed (`meaningReport`), never written here.
+ * `caveats` are judged reasons, from a review, why the term is not fixed even
+ * where the records agree: what is written by hand can lower a state and never
+ * raise it. `challenged` records an independent review of the row.
  */
-export type MeaningRow = { term: string; uses: MeaningUse[]; lemma?: string; challenged: boolean; note: string };
+export type MeaningRow = { term: string; uses: MeaningUse[]; caveats?: string[]; challenged: boolean; note: string };
 /** A proof a verdict relies on: verified results by record, or Lean theorems by qualified name. */
 export type Proved = { text: string; records: string[]; theorems?: string[]; used_by: string };
 export type LandscapeEntry = { date: string; title: string; change: string; source: string };
@@ -59,10 +60,12 @@ export type RecordIndex = Record<RecordKind, { id: string; label: string }[]>;
 /** What the corpus and the Lean source say, as far as the checks below read them. */
 export type Facts = {
   definitions: { id: string; lean_declaration?: string }[];
-  statements: { id: string; definition_ids: string[] }[];
-  /** Every active sense entry of every disambiguation. */
-  senses: { definition_id: string; label: string; lean_declaration?: string }[];
+  statements: { id: string; definition_ids: string[]; lean_declaration?: string }[];
+  /** Every active sense entry of every disambiguation, with the binders tagged as expressing it. */
+  senses: { definition_id: string; label: string; lean_declaration?: string; tagged: string[] }[];
   hasLean: (name: string) => boolean;
+  /** The declarations the type of a statement's declaration reaches or unfolds, as Lean reports them. */
+  uses: (declaration: string) => string[] | undefined;
 };
 
 export const LEVEL_NAMES = ["Assumed", "Checked", "Challenged", "Formal"] as const;
@@ -84,43 +87,60 @@ export function allRecordPrefixes(data: Investigation) {
 }
 
 /**
- * Why a term's meaning is not fixed; empty when it is. Fixed means: each sense
- * named is one definition record whose Lean declaration exists; every listed
- * statement links that definition; and where a sense record gives a different
- * Lean declaration for the same definition, a Lean theorem relates the two.
+ * The state of a term's meaning, with the reasons.
+ *
+ * - "in Lean": each sense named is one definition whose Lean declaration
+ *   exists, every sense record of that definition names the same declaration,
+ *   and the Lean type of every listed statement uses that declaration.
+ * - "by tag": the same, except that for some statements Lean leaves the
+ *   predicate open and only an authored tag on the statement's declaration says
+ *   which sense it has (`byTag`).
+ * - "open": anything else, including any judged caveat (`missing`).
+ *
+ * Lean can show that two statements use one declaration. It cannot show that
+ * the declaration means what the definition record says.
  */
-export function meaningProblems(row: MeaningRow, facts: Facts): string[] {
-  const found: string[] = [];
-  if (!row.uses.length) found.push("no sense is named");
-  if (row.lemma && !facts.hasLean(row.lemma)) found.push(`Lean has no theorem ${row.lemma}`);
+export function meaningReport(row: MeaningRow, facts: Facts): { state: MeaningState; missing: string[]; byTag: string[] } {
+  const missing: string[] = [...(row.caveats ?? [])];
+  const byTag: string[] = [];
+  if (!row.uses.length) missing.push("no sense is named");
   for (const use of row.uses) {
     const definitions = facts.definitions.filter((definition) => definition.id.startsWith(use.sense));
     if (definitions.length !== 1) {
-      found.push(`${use.sense} names ${definitions.length} definitions`);
+      missing.push(`${use.sense} names ${definitions.length} definitions`);
       continue;
     }
     const definition = definitions[0];
-    if (!definition.lean_declaration) found.push(`definition ${use.sense} names no Lean declaration`);
-    else if (!facts.hasLean(definition.lean_declaration)) found.push(`Lean has no declaration ${definition.lean_declaration}`);
-    for (const sense of facts.senses.filter((entry) => entry.definition_id === definition.id)) {
-      if (!sense.lean_declaration) found.push(`${sense.label} names no Lean declaration`);
-      else if (!facts.hasLean(sense.lean_declaration)) found.push(`Lean has no declaration ${sense.lean_declaration}`);
-      else if (sense.lean_declaration !== definition.lean_declaration && !row.lemma) {
-        found.push(`${sense.label} and its definition name different Lean declarations and no theorem relates them`);
-      }
+    const declaration = definition.lean_declaration;
+    if (!declaration) missing.push(`definition ${use.sense} names no Lean declaration`);
+    else if (!facts.hasLean(declaration)) missing.push(`Lean has no declaration ${declaration}`);
+    const senses = facts.senses.filter((entry) => entry.definition_id === definition.id);
+    for (const sense of senses) {
+      if (!sense.lean_declaration) missing.push(`${sense.label} names no Lean declaration`);
+      else if (sense.lean_declaration !== declaration) missing.push(`${sense.label} names ${sense.lean_declaration}, its definition names ${declaration ?? "none"}`);
     }
-    if (!use.statements.length) found.push(`no statement is listed for ${use.sense}`);
+    const tagged = new Set(senses.flatMap((sense) => sense.tagged));
+    if (!use.statements.length) missing.push(`no statement is listed for ${use.sense}`);
     for (const prefix of use.statements) {
       const statements = facts.statements.filter((statement) => statement.id.startsWith(prefix));
-      if (statements.length !== 1) found.push(`${prefix} names ${statements.length} statements`);
-      else if (!statements[0].definition_ids.includes(definition.id)) found.push(`statement ${prefix} does not link definition ${use.sense}`);
+      if (statements.length !== 1) {
+        missing.push(`${prefix} names ${statements.length} statements`);
+        continue;
+      }
+      const statement = statements[0];
+      if (!statement.definition_ids.includes(definition.id)) missing.push(`statement ${prefix} does not link definition ${use.sense}`);
+      if (!statement.lean_declaration) {
+        missing.push(`statement ${prefix} names no Lean declaration`);
+        continue;
+      }
+      const used = facts.uses(statement.lean_declaration);
+      if (!used) missing.push(`no Lean report on ${statement.lean_declaration}`);
+      else if (declaration && (statement.lean_declaration === declaration || used.includes(declaration))) continue;
+      else if ([statement.lean_declaration, ...used].some((name) => tagged.has(name))) byTag.push(prefix);
+      else missing.push(`the Lean type of statement ${prefix} does not use ${declaration ?? "the sense"}; only the record link says which sense is meant`);
     }
   }
-  return found;
-}
-
-export function meaningState(row: MeaningRow, facts: Facts): MeaningState {
-  return meaningProblems(row, facts).length ? "open" : "fixed";
+  return { state: missing.length ? "open" : byTag.length ? "by tag" : "in Lean", missing, byTag };
 }
 
 /** The tests of a queue item that a Lean theorem settles. */
@@ -189,7 +209,8 @@ export function tally(data: Investigation, facts: Facts) {
     queued: count("queued"),
     acceptedAtBar: answersWith(data, "accepted").filter(({ answer }) => answer.level >= data.edition.bar).length,
     challenged: answersWith(data, "accepted").filter(({ answer }) => answer.level >= 2).length,
-    meaningFixed: data.meaning.filter((row) => meaningState(row, facts) === "fixed").length,
+    meaningInLean: data.meaning.filter((row) => meaningReport(row, facts).state === "in Lean").length,
+    meaningByTag: data.meaning.filter((row) => meaningReport(row, facts).state === "by tag").length,
     meaningTotal: data.meaning.length,
   };
 }

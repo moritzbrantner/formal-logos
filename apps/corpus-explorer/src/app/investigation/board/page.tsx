@@ -26,7 +26,7 @@ export default function BoardPage() {
         <p className="font-medium">{byId.has(item.id) ? <a className="link-quiet" href={`#${item.id}`}>{item.question}</a> : item.question}</p>
         <p className="mt-1 text-sm">{item.why}</p>
         {item.tests?.length ? <>
-          <p className="mt-2 text-sm font-medium">{testsProved(item)} of {item.tests.length} tests settled by a Lean theorem</p>
+          <p className="mt-2 text-sm font-medium">{testsProved(item)} of {item.tests.length} tests written as Lean theorems</p>
           <ul className="mt-1 list-disc pl-5 text-sm">{item.tests.map((test) => <li className="mt-1" key={test.name}>
             <span className="font-medium">{test.name}.</span> {test.claim} {test.theorem ? <span className="font-mono text-xs">{test.theorem}</span> : <span className="text-[var(--muted)]">Not yet in Lean.</span>}
           </li>)}</ul>

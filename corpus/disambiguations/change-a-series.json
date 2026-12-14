@@ -36,14 +36,6 @@
           "parameter": "Changes"
         },
         {
-          "declaration": "TruthCore.Observation.ChangeRivalCoverage.ChangeFork",
-          "parameter": "Changes"
-        },
-        {
-          "declaration": "TruthCore.Observation.ChangeRivalCoverage.ChangeFails",
-          "parameter": "Changes"
-        },
-        {
           "declaration": "TruthCore.Alternatives.McTaggart.AllChangeIsASeriesChangeReading",
           "parameter": "Changes"
         },

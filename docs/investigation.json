@@ -15,7 +15,7 @@
     {
       "id": "brute-foundation-undermines-itself",
       "question": "Does the brute-foundation answer undermine itself?",
-      "why": "Check 3 is untested on this answer, and both the first and the second target are blocked on it. Each named test is to be settled by a Lean theorem; what remains is then a short list of premises, which become the conditions of the verdict.",
+      "why": "Check 3 is untested on this answer, and both the first and the second target are blocked on it. The named tests are now Lean theorems. They do not decide the question; they reduce it to a short list of premises. Whether the theorems say what the tests ask has not had an independent challenge, and the verdicts for each premise are not yet recorded.",
       "unblocks": [
         "explanation-or-brute",
         "necessary-or-contingent"
@@ -24,23 +24,28 @@
       "tests": [
         {
           "name": "Posterior bound",
-          "claim": "A low prior for \"unexplained\" does not bound its posterior when the likelihood under \"unexplained\" is unconstrained."
+          "claim": "A low prior for \"unexplained\" does not bound its posterior when the likelihood under \"unexplained\" is unconstrained.",
+          "theorem": "TruthCore.Explanation.BruteFoundationTests.low_prior_gives_no_bound"
         },
         {
           "name": "Parity",
-          "claim": "The same holds for an explained hypothesis whose likelihood is unspecified, so the asymmetry is one premise: the explainer fixes a likelihood."
+          "claim": "The same holds for an explained hypothesis whose likelihood is unspecified, so the asymmetry is one premise: the explainer fixes a likelihood.",
+          "theorem": "TruthCore.Explanation.BruteFoundationTests.explained_unspecified_no_bound"
         },
         {
           "name": "Clause consistency",
-          "claim": "\"The foundation is underived\", \"whatever begins depends on something\" and \"a first state begins\" contradict a temporally first foundation."
+          "claim": "\"The foundation is underived\", \"whatever begins depends on something\" and \"a first state begins\" contradict a temporally first foundation.",
+          "theorem": "TruthCore.Explanation.BruteFoundationTests.clauses_exclude_first_foundation"
         },
         {
           "name": "Safety",
-          "claim": "A brute foundation yields a nearby world that diverges in the future, and so does a necessary source with non-necessitated output, unless a premise about nearness is added."
+          "claim": "A brute foundation yields a nearby world that diverges in the future, and so does a necessary source with non-necessitated output, unless a premise about nearness is added.",
+          "theorem": "TruthCore.Explanation.BruteFoundationTests.possible_divergence_does_not_decide_safety"
         },
         {
           "name": "Defeat from symmetry",
-          "claim": "If my evidence is not provably outside the exempt feature, the dependence rule blocks the sceptical argument only with a premise about applicability."
+          "claim": "If my evidence is not provably outside the exempt feature, the dependence rule blocks the sceptical argument only with a premise about applicability.",
+          "theorem": "TruthCore.Explanation.BruteFoundationTests.exemption_extends"
         }
       ]
     },
@@ -86,7 +91,7 @@
     {
       "id": "non-contradiction",
       "question": "Can a contradiction be true?",
-      "why": "Non-contradiction is a working assumption and a condition on every verdict that uses check 1. The rival has first to be stated in its own sense of negation.",
+      "why": "The dialetheist's negation has to be represented before the answers can be compared: a negation under which a contradiction can hold without everything following.",
       "unblocks": [],
       "source": "docs/notes/edition-1-floor.md"
     },
@@ -100,7 +105,7 @@
     {
       "id": "change",
       "question": "Does anything change in the sense an argument from motion needs?",
-      "why": "Assumed for now. The predicate needs a definition before the rival can be compared in the same sense.",
+      "why": "McTaggart's theses deny change in the same general sense, and the corpus records him escaping the one argument tried against him. The comparison on the checks has not been run, and the bridge from change to motion is an open premise.",
       "unblocks": [],
       "source": "docs/notes/edition-1-floor.md"
     }
@@ -187,30 +192,25 @@
     },
     {
       "id": "variation",
-      "group": "floor",
+      "group": "working assumption",
       "question": "Does anything vary across times?",
-      "status": "accepted",
+      "status": "assumed",
       "answers": [
         {
           "text": "Something varies across times.",
           "records": [],
-          "verdict": "accepted",
-          "decided": "check 3, by failure",
-          "level": 1,
-          "price": "none",
-          "conditions": []
+          "verdict": "assumed",
+          "level": 0
         },
         {
           "text": "There is no variation of any kind.",
-          "records": [
-            "cc003313"
-          ],
-          "verdict": "rejected",
-          "decided": "check 3",
-          "level": 1,
-          "note": "Arguing to this answer is a process with stages. It has no defender; a tenseless theorist grants that something varies."
+          "records": [],
+          "verdict": "not yet compared",
+          "level": 0,
+          "note": "No statement in the corpus states this thin denial. The general denial of change is under the question about change."
         }
-      ]
+      ],
+      "parked": "Reopened on 2026-12-14 by an independent review. The rejected answer had been recorded with a statement that McTaggart's two theses entail, so \"it has no defender\" was wrong for that record, and the corpus records McTaggart escaping the argument used against it. A thinner statement of variation, one that a theorist who denies the reality of time still grants, does not exist yet."
     },
     {
       "id": "normative-reasons",
@@ -230,7 +230,7 @@
           "conditions": [
             "Nobody can believe p while believing there is no reason for p (disputed by Lillehammer and Möller)."
           ],
-          "note": "On a thin reading only."
+          "note": "On a thin reading only. The records say that some agent has some reason, with nothing about normativity, so the verdict does not reach the irreducibly normative reading the question names."
         },
         {
           "text": "Streumer: there are no such reasons; the theory is true and cannot be believed.",
@@ -240,7 +240,7 @@
           "verdict": "rejected",
           "decided": "check 2",
           "level": 2,
-          "note": "The answer cannot be held. That does not show it false."
+          "note": "The answer cannot be held. That does not show it false. As recorded, the statement denies every relation called a reason, which is more than Streumer denies."
         }
       ]
     },
@@ -332,26 +332,25 @@
       "group": "working assumption",
       "question": "Can a contradiction be true?",
       "status": "assumed",
-      "parked": "Both answers are now stated in the dialetheist's own negation. The comparison on the checks has not been run.",
+      "parked": "The rival is recorded with Lean's own negation, which excludes by its type. A second record (01608830) states it with an involutive expressed negation in classical Lean. Neither is the dialetheist's negation: a logic in which a contradiction can hold without everything following is not represented.",
       "answers": [
         {
-          "text": "No content and its negation both hold.",
+          "text": "No predicate both holds and fails of the same thing in the same respect.",
           "records": [
-            "ea573dda",
             "c425f0c5"
           ],
           "verdict": "assumed",
           "level": 0,
-          "note": "A condition on every verdict decided at check 1. The second record is the same principle in Lean's own negation, which excludes by its type."
+          "note": "A condition on every verdict decided at check 1."
         },
         {
-          "text": "Dialetheism: some content and its negation both hold.",
+          "text": "Dialetheism: some contradiction is true.",
           "records": [
-            "01608830"
+            "e5097538"
           ],
           "verdict": "not yet compared",
           "level": 0,
-          "note": "Stated with expressed negation, under which the position is consistent. The earlier record in Lean's negation is e5097538."
+          "note": "Recorded with the negation the dialetheist rejects."
         }
       ]
     },
@@ -556,8 +555,8 @@
           ]
         }
       ],
-      "challenged": false,
-      "note": "One sense, defined in Lean."
+      "challenged": true,
+      "note": "One sense. Its Lean declaration is the formula that some proposition holds, not a definition of holding."
     },
     {
       "term": "contingent",
@@ -569,8 +568,8 @@
           ]
         }
       ],
-      "challenged": false,
-      "note": "Defined in Lean. One sibling record still carries three labels."
+      "challenged": true,
+      "note": "Defined in Lean: true here and false at some accessible world. One sibling record still carries three labels."
     },
     {
       "term": "excluded middle",
@@ -582,84 +581,8 @@
           ]
         }
       ],
-      "challenged": false,
+      "challenged": true,
       "note": "The intuitionist rival links its own sense, an assertion policy, so the two are not yet answers to one question."
-    },
-    {
-      "term": "exists",
-      "uses": [
-        {
-          "sense": "f3777d41",
-          "statements": [
-            "43253cd8",
-            "82441670"
-          ]
-        }
-      ],
-      "challenged": false,
-      "note": "The third sense of the term. The predicate itself is supplied by the interpretation."
-    },
-    {
-      "term": "existence fact",
-      "uses": [
-        {
-          "sense": "c83201a5",
-          "statements": [
-            "ef6ba28b",
-            "a96fb7a4"
-          ]
-        }
-      ],
-      "challenged": false,
-      "note": "A declared primitive: the designated fact that an individual exists."
-    },
-    {
-      "term": "explains",
-      "uses": [
-        {
-          "sense": "f37cc983",
-          "statements": [
-            "a96fb7a4"
-          ]
-        }
-      ],
-      "challenged": false,
-      "note": "A declared primitive: admission as a reason. A lemma relating it to the earlier-existence-fact reading is still owed."
-    },
-    {
-      "term": "negation",
-      "uses": [
-        {
-          "sense": "13580a14",
-          "statements": [
-            "c425f0c5",
-            "e5097538"
-          ]
-        },
-        {
-          "sense": "01a0cb2a",
-          "statements": [
-            "ea573dda",
-            "01608830"
-          ]
-        }
-      ],
-      "challenged": false,
-      "note": "Two senses, each with its own pair of statements: Lean's negation, and the expressed negation in which the dialetheist states the position."
-    },
-    {
-      "term": "epistemic reason",
-      "uses": [
-        {
-          "sense": "dcbd9590",
-          "statements": [
-            "f56b2ee7",
-            "38f44eff"
-          ]
-        }
-      ],
-      "challenged": false,
-      "note": "The thin sense. Four arguments that pass from it to a richer sense now name the premise that carries the passage."
     },
     {
       "term": "true",
@@ -672,8 +595,52 @@
           ]
         }
       ],
-      "challenged": false,
-      "note": "The unindexed truth predicate, a declared primitive. No rule from a content to its truth is built in. Two other senses of the word, used only in the records on moral truth, have no Lean declaration."
+      "challenged": true,
+      "note": "The unindexed truth predicate, a declared primitive with no rule from a content to its truth built in. Two further senses, truth as a substantive property and minimal truth, have no Lean declaration, and the question whether anything has the property of being true may need the first."
+    },
+    {
+      "term": "exists",
+      "uses": [
+        {
+          "sense": "f3777d41",
+          "statements": [
+            "43253cd8",
+            "82441670"
+          ]
+        }
+      ],
+      "caveats": [
+        "The declaration says that the supplied existence predicate has a member. The predicate itself is left open in Lean, so only the record says what existing means here."
+      ],
+      "challenged": true,
+      "note": "The third sense of the term."
+    },
+    {
+      "term": "existence fact",
+      "uses": [
+        {
+          "sense": "c83201a5",
+          "statements": [
+            "ef6ba28b",
+            "a96fb7a4"
+          ]
+        }
+      ],
+      "challenged": true,
+      "note": "A declared primitive: the designated fact that an individual exists."
+    },
+    {
+      "term": "explains",
+      "uses": [
+        {
+          "sense": "f37cc983",
+          "statements": [
+            "a96fb7a4"
+          ]
+        }
+      ],
+      "challenged": true,
+      "note": "A declared primitive: admission as a reason."
     },
     {
       "term": "changes",
@@ -687,36 +654,8 @@
           ]
         }
       ],
-      "challenged": false,
-      "note": "The general sense, a declared primitive. McTaggart's two theses together deny it in this same sense."
-    },
-    {
-      "term": "concrete",
-      "uses": [
-        {
-          "sense": "008cb21a",
-          "statements": [
-            "56f68b40",
-            "041d5260"
-          ]
-        }
-      ],
-      "challenged": false,
-      "note": "Having its own act of existence. The statements leave the predicate open; a Lean lemma states what they say when it is filled with this sense. Statement labels write the sense as CONCRETE_6."
-    },
-    {
-      "term": "moved",
-      "uses": [
-        {
-          "sense": "a7904c82",
-          "statements": [
-            "fbc516c1"
-          ]
-        }
-      ],
-      "lemma": "TruthCore.Causality.MotionMoverFork.broadMotion_iff",
-      "challenged": false,
-      "note": "Being brought from potency to act, a declared primitive. The records give two Lean names for the sense; the lemma shows they hold of the same things."
+      "challenged": true,
+      "note": "The general sense. The statements take the predicate as an open parameter, which is tagged with this sense. McTaggart's two theses together deny it in this same sense; Lean proves that step."
     },
     {
       "term": "meaningful",
@@ -729,8 +668,81 @@
           ]
         }
       ],
-      "challenged": false,
-      "note": "The sense a criterion of meaning is offered as an account of, not a criterion's verdict."
+      "caveats": [
+        "The definition's Lean declaration is the verification principle, a thesis about the term and not the term.",
+        "Both statements also link a second sense of the term, having truth conditions."
+      ],
+      "challenged": true,
+      "note": "The sense a criterion of meaning is offered as an account of. The statements' open parameter is tagged with it."
+    },
+    {
+      "term": "epistemic reason",
+      "uses": [
+        {
+          "sense": "dcbd9590",
+          "statements": [
+            "f56b2ee7",
+            "38f44eff"
+          ]
+        }
+      ],
+      "caveats": [
+        "The linked sense is thin: any relation called a reason. Streumer denies normative reasons only, so his position is not yet stated in his own sense.",
+        "The definition's Lean declaration is the claim that reasons exist, a thesis about the term and not the term."
+      ],
+      "challenged": true,
+      "note": "The arguments that pass between the thin sense and a richer one now name the premises that carry the passage."
+    },
+    {
+      "term": "negation",
+      "uses": [
+        {
+          "sense": "13580a14",
+          "statements": [
+            "c425f0c5",
+            "e5097538"
+          ]
+        }
+      ],
+      "caveats": [
+        "The dialetheist's negation is not represented. The corpus has Lean's own negation, which excludes by its type, and an expressed negation that is a bare map in classical Lean. A negation under which a contradiction can hold without everything following is missing."
+      ],
+      "challenged": true,
+      "note": "Lean's own negation."
+    },
+    {
+      "term": "concrete",
+      "uses": [
+        {
+          "sense": "008cb21a",
+          "statements": [
+            "56f68b40",
+            "041d5260"
+          ]
+        }
+      ],
+      "caveats": [
+        "Two earlier reviews (issues 1524 and 2418) rejected tagging the open predicate with this sense, because whether the predicate has this reading is itself an open question.",
+        "Read in this sense, the recorded rival says that nothing existing has an act of existence, which no abstract-only ontologist holds."
+      ],
+      "challenged": true,
+      "note": "The adopted sense is having its own act of existence. Statement labels write it as CONCRETE_6."
+    },
+    {
+      "term": "moved",
+      "uses": [
+        {
+          "sense": "a7904c82",
+          "statements": [
+            "fbc516c1"
+          ]
+        }
+      ],
+      "caveats": [
+        "The statement holds on the broad and on the physical reading of motion; Lean does not fix which is meant."
+      ],
+      "challenged": true,
+      "note": "Being brought from potency to act, a declared primitive. The records give four Lean names for this one definition."
     }
   ],
   "proved": [
@@ -768,12 +780,28 @@
       ]
     },
     {
-      "text": "Under the earlier rule, with nothing on the floor, nothing could be established.",
+      "text": "Under the earlier rule, with nothing on the floor and every rule needing at least one premise, nothing could be established.",
       "records": [],
       "used_by": "the method",
       "theorems": [
         "TruthCore.Logic.MethodCoherence.Old.nothing_established"
       ]
+    },
+    {
+      "text": "The five tests of whether a brute foundation undermines itself, as derivations. They name the premises the question turns on and do not decide it.",
+      "records": [],
+      "theorems": [
+        "TruthCore.Explanation.BruteFoundationTests.low_prior_gives_no_bound",
+        "TruthCore.Explanation.BruteFoundationTests.posterior_le_prior_of_likelihood_le",
+        "TruthCore.Explanation.BruteFoundationTests.explained_unspecified_no_bound",
+        "TruthCore.Explanation.BruteFoundationTests.clauses_exclude_first_foundation",
+        "TruthCore.Explanation.BruteFoundationTests.safe_iff_no_near_divergence",
+        "TruthCore.Explanation.BruteFoundationTests.possible_divergence_does_not_decide_safety",
+        "TruthCore.Explanation.BruteFoundationTests.exemption_extends",
+        "TruthCore.Explanation.BruteFoundationTests.demand_needs_applicability",
+        "TruthCore.Explanation.BruteFoundationTests.applicability_does_not_yield_demand"
+      ],
+      "used_by": "explanation-or-brute"
     }
   ],
   "landscape": [
@@ -827,8 +855,8 @@
     },
     {
       "date": "2026-12-14",
-      "title": "Seven more terms repaired; the status is now computed",
-      "change": "Each term now names one definition whose Lean declaration exists, and every floor statement links it. The status is computed by a test from the records and the Lean source. None of the repairs made today has had an independent challenge yet.",
+      "title": "An independent review cut the count of fixed terms",
+      "change": "Seven terms were repaired and reported as fixed. The review showed that the check behind that report only tested whether records link each other. Two repairs were withdrawn, one accepted verdict was reopened, and the state of each term is now computed from what the Lean statements use. A hand-written note can lower a state and never raise it.",
       "source": "docs/investigation.json"
     }
   ]

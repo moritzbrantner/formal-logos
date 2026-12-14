@@ -8,11 +8,9 @@ open TruthCore.Latin.Aquinas.SummaTheologiae
 The wrapper does not assert independent applicability of that primitive. -/
 inductive BroadMotion {B R : Type} (moved : B → R → Prop) (x : B) (r : R) : Prop
   | intro : moved x r → BroadMotion moved x r
-/-- MOTION_1 says exactly what the supplied relation says: the wrapper
-`BroadMotion moved` and the relation `moved` (in a `MotionModel`, the field
-`MovedIn`) hold of the same subjects and respects. The definition record of
-MOTION_1 names the field and the sense record names the wrapper; this lemma is
-why they are one sense. -/
+/-- The wrapper adds nothing to the supplied relation: `BroadMotion moved`
+holds of a subject and a respect exactly when `moved` does. Lean does not fix
+which reading of motion `moved` has; the lemma holds for every relation. -/
 theorem broadMotion_iff {B R : Type} (moved : B → R → Prop) (x : B) (r : R) :
     BroadMotion moved x r ↔ moved x r :=
   ⟨fun ⟨h⟩ => h, BroadMotion.intro⟩

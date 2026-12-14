@@ -11,7 +11,7 @@
   "lean_declaration": "TruthCore.Observation.Change.ChangeFrame.Changes",
   "formal_gap": {
     "kind": "primitive",
-    "meaning": "ChangeFrame.Changes x says that x changes in the general sense: x varies in some characteristic, quality or relation, the thoughts of conscious beings included. A model supplies the predicate; Lean fixes only its type Being → Prop.",
+    "meaning": "ChangeFrame.Changes x says that x changes in the general sense: x varies in some characteristic, quality or relation, the thoughts of conscious beings included. A model supplies the predicate; Lean fixes only its type Being → Prop. No statement takes a ChangeFrame: the statements and readings take the same predicate as a free parameter Changes, and the parameter tags of CHANGE_2 list those uses.",
     "examples": [
       "A leaf that is green and later brown, read with x the leaf.",
       "A thinker who passes from one thought to another, read with x the thinker."

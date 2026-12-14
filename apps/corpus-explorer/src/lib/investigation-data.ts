@@ -25,17 +25,31 @@ export function getRecordIndex(): RecordIndex {
   };
 }
 
-/** The corpus links and Lean declarations the computed statuses are read from. */
+type Inclusions = { records: Record<string, { reached: string[]; unfolded: string[] }> };
+
+/** The corpus links, the Lean declarations and Lean's own report of what each statement's type uses. */
 export function getFacts(): Facts {
   const corpus = getCorpus();
   const lean = leanIndex();
+  const inclusions: Inclusions = JSON.parse(readFileSync(path.join(root, "corpus/sense-inclusions.json"), "utf8"));
   return {
     definitions: corpus.definitions.map((record) => ({ id: record.id, lean_declaration: record.lean_declaration })),
-    statements: corpus.statements.map((record) => ({ id: record.id, definition_ids: record.definition_ids ?? [] })),
+    statements: corpus.statements.map((record) => ({
+      id: record.id, definition_ids: record.definition_ids ?? [], lean_declaration: record.lean_declaration,
+    })),
     senses: corpus.disambiguations.flatMap((record) => (record.senses ?? [])
       .filter((sense) => !sense.retired)
-      .map((sense) => ({ definition_id: sense.definition_id, label: sense.label, lean_declaration: sense.lean_declaration }))),
+      .map((sense) => ({
+        definition_id: sense.definition_id,
+        label: sense.label,
+        lean_declaration: sense.lean_declaration,
+        tagged: (sense.lean_parameters ?? []).map((tag) => tag.declaration),
+      }))),
     hasLean: (name) => lean.has(name),
+    uses: (declaration) => {
+      const entry = inclusions.records[declaration];
+      return entry && [...entry.reached, ...entry.unfolded];
+    },
   };
 }
 
