@@ -10,7 +10,9 @@ Decide questions one at a time, so that verdicts accumulate and later questions 
 
 - **Question.** One point of disagreement with a recorded set of answers. The simplest is a proposition and its negation. A negation that covers several positions is split into one answer per position.
 - **Meaning first.** Every load-bearing term of every answer links one sense with a definition record. A question whose terms are not fixed is not ready for the checks.
-- **Rivals in their own words.** A rival is stated as its strongest defender states it, in the corpus's senses; a missing sense is added first. A rival that denies a different sense is not yet a rival.
+- **A sense is the term.** The Lean declaration of a sense is the term itself, a declared primitive or a definition, never a statement that uses the term. A primitive is given by a meaning sentence, examples, exclusions and what is not assumed.
+- **Senses are added, not changed.** A sense whose definition proves wrong keeps its content; the corrected meaning is a new sense beside it, and statements move to it one at a time.
+- **Rivals in the common vocabulary.** A rival is stated in the corpus's own terms and senses, as a translation of what its strongest defender holds; where no sense fits, a sense is added first. A translation is admissible when it does not refute the rival by itself, which Lean shows by a model in which the translated position holds, and when what it loses is named as a condition of every verdict that uses it. The rival's whole logic need not be reproduced. A rival that denies a different sense from the answer it opposes is not yet a rival.
 - **Coverage.** The answers jointly exhaust the question under stated assumptions, shown in Lean, or the missing case is named.
 - **Splitting.** If a check gives different results for parts of an answer, the answer is split and coverage rechecked.
 

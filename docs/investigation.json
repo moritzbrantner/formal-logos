@@ -230,7 +230,7 @@
           "conditions": [
             "Nobody can believe p while believing there is no reason for p (disputed by Lillehammer and Möller)."
           ],
-          "note": "On a thin reading only. The records say that some agent has some reason, with nothing about normativity, so the verdict does not reach the irreducibly normative reading the question names."
+          "note": "On a thin reading only. The records say that some agent has some reason, with nothing about normativity, so the verdict does not reach the irreducibly normative reading the question names. The floor vocabulary now keeps three senses apart: being called a reason, favouring belief, and favouring irreducibly. The comparison in the second and third sense has not been run."
         },
         {
           "text": "Streumer: there are no such reasons; the theory is true and cannot be believed.",
@@ -240,7 +240,7 @@
           "verdict": "rejected",
           "decided": "check 2",
           "level": 2,
-          "note": "The answer cannot be held. That does not show it false. As recorded, the statement denies every relation called a reason, which is more than Streumer denies."
+          "note": "The answer cannot be held. That does not show it false. As recorded, the statement denies every relation called a reason, which is more than Streumer denies. In the floor vocabulary the answer \"no reason is irreducibly normative\" covers two positions, proved in Lean: nothing favours belief, or favouring reduces to descriptive facts. They are not yet separate answers here."
         }
       ]
     },
@@ -568,6 +568,9 @@
           ]
         }
       ],
+      "vocabulary": [
+        "TruthCore.Floor.Contingent"
+      ],
       "challenged": true,
       "note": "Defined in Lean: true here and false at some accessible world. One sibling record still carries three labels."
     },
@@ -595,6 +598,10 @@
           ]
         }
       ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.trueAt",
+        "TruthCore.Floor.IsTrue"
+      ],
       "challenged": true,
       "note": "The unindexed truth predicate, a declared primitive with no rule from a content to its truth built in. Two further senses, truth as a substantive property and minimal truth, have no Lean declaration, and the question whether anything has the property of being true may need the first."
     },
@@ -608,6 +615,10 @@
             "82441670"
           ]
         }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.existsAt",
+        "TruthCore.Floor.ExistsActually"
       ],
       "caveats": [
         "The declaration says that the supplied existence predicate has a member. The predicate itself is left open in Lean, so only the record says what existing means here."
@@ -626,6 +637,10 @@
           ]
         }
       ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.existence",
+        "TruthCore.Floor.ExistenceFactsTrue"
+      ],
       "challenged": true,
       "note": "A declared primitive: the designated fact that an individual exists."
     },
@@ -638,6 +653,9 @@
             "a96fb7a4"
           ]
         }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.explains"
       ],
       "challenged": true,
       "note": "A declared primitive: admission as a reason."
@@ -654,6 +672,9 @@
           ]
         }
       ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.changes"
+      ],
       "challenged": true,
       "note": "The general sense. The statements take the predicate as an open parameter, which is tagged with this sense. McTaggart's two theses together deny it in this same sense; Lean proves that step."
     },
@@ -667,6 +688,9 @@
             "afa7a288"
           ]
         }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.meaningful"
       ],
       "caveats": [
         "The definition's Lean declaration is the verification principle, a thesis about the term and not the term.",
@@ -686,6 +710,11 @@
           ]
         }
       ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.reason",
+        "TruthCore.Floor.FavouringReason",
+        "TruthCore.Floor.NormativeReason"
+      ],
       "caveats": [
         "The linked sense is thin: any relation called a reason. Streumer denies normative reasons only, so his position is not yet stated in his own sense.",
         "The definition's Lean declaration is the claim that reasons exist, a thesis about the term and not the term."
@@ -704,6 +733,10 @@
           ]
         }
       ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.neg",
+        "TruthCore.Floor.FalseAt"
+      ],
       "caveats": [
         "The dialetheist's negation is not represented. The corpus has Lean's own negation, which excludes by its type, and an expressed negation that is a bare map in classical Lean. A negation under which a contradiction can hold without everything following is missing."
       ],
@@ -721,6 +754,9 @@
           ]
         }
       ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.concrete"
+      ],
       "caveats": [
         "Two earlier reviews (issues 1524 and 2418) rejected tagging the open predicate with this sense, because whether the predicate has this reading is itself an open question.",
         "Read in this sense, the recorded rival says that nothing existing has an act of existence, which no abstract-only ontologist holds."
@@ -737,6 +773,9 @@
             "fbc516c1"
           ]
         }
+      ],
+      "vocabulary": [
+        "TruthCore.Floor.Vocabulary.movedIn"
       ],
       "caveats": [
         "The statement holds on the broad and on the physical reading of motion; Lean does not fix which is meant."
@@ -802,6 +841,35 @@
         "TruthCore.Explanation.BruteFoundationTests.applicability_does_not_yield_demand"
       ],
       "used_by": "explanation-or-brute"
+    },
+    {
+      "text": "The floor vocabulary's statements can hold together, and each rival stated in it has a model. So the vocabulary's two laws decide against no rival; what decides must be a premise. A model shows consistency in one formal interpretation and is no evidence for or against a statement.",
+      "records": [],
+      "theorems": [
+        "TruthCore.Floor.Models.paired_statements_jointly_satisfiable",
+        "TruthCore.Floor.Models.nothingIsTrue_has_model",
+        "TruthCore.Floor.Models.dialetheism_has_nontrivial_model",
+        "TruthCore.Floor.Models.gap_has_model",
+        "TruthCore.Floor.Models.nothingExists_has_model",
+        "TruthCore.Floor.Models.noContingentExistence_has_model",
+        "TruthCore.Floor.Models.nothingChanges_has_model",
+        "TruthCore.Floor.Models.nothingIsMoved_has_model",
+        "TruthCore.Floor.Models.onlyNonConcreteExist_has_model",
+        "TruthCore.Floor.Models.noReasons_has_model",
+        "TruthCore.Floor.Models.noFavouringReasons_has_model",
+        "TruthCore.Floor.Models.reducibleFavouring_has_model",
+        "TruthCore.Floor.Models.meaning_not_closed_has_model",
+        "TruthCore.Floor.Models.bruteContingentExistence_has_model"
+      ],
+      "used_by": "the floor of meaning"
+    },
+    {
+      "text": "\"No reason is irreducibly normative\" covers exactly two positions: nothing favours belief, or favouring reduces.",
+      "records": [],
+      "theorems": [
+        "TruthCore.Floor.noNormativeReasons_iff"
+      ],
+      "used_by": "normative-reasons"
     }
   ],
   "landscape": [
@@ -858,6 +926,12 @@
       "title": "An independent review cut the count of fixed terms",
       "change": "Seven terms were repaired and reported as fixed. The review showed that the check behind that report only tested whether records link each other. Two repairs were withdrawn, one accepted verdict was reopened, and the state of each term is now computed from what the Lean statements use. A hand-written note can lower a state and never raise it.",
       "source": "docs/investigation.json"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "A floor vocabulary in Lean",
+      "change": "Each basic term is now a primitive of one Lean structure or a definition from its primitives, and the floor's statements and their rivals are written with them. Rivals are translated into this vocabulary; a translation is admitted when a model shows that it does not refute the rival and when what it loses is named. The recorded statements are unchanged, so the states of the terms above are unchanged; records for the vocabulary's senses are the next step.",
+      "source": "TruthCore/Floor/Vocabulary.lean"
     }
   ]
 }
