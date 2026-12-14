@@ -16,6 +16,7 @@
   ],
   "meaning": "Analyst reconstruction of Pruss's Aristotelian-modality argument. A concrete being is contingent at w, so the global possibility (no contingent concretum) fails at w, while it holds at some accessible world (P4). Aristotelian grounding (P1) gives a being y existing at w with a power for it; initiator presence (P2) gives an accessible world v where it obtains and y exists; y is concrete (P3), so y is not contingent at v. With excluded middle y exists at every world accessible from v, and Euclidean access makes every world accessible from w accessible from v.",
   "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
     "6ecf24d5-5001-4571-937c-2632ac8c2c66",
     "d8e2ed12-8089-5202-ae51-e807cf611c76",
     "1b8baf77-84fa-5513-a138-7fa14840dd87",

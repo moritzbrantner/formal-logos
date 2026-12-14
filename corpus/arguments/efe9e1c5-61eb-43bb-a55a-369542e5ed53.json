@@ -12,6 +12,7 @@
   ],
   "meaning": "Fix a bearer x whose real-determination profile is admissible, and a pure k that occurs in some admissible profile while no admissible profile contains x's determinations and k. By excluded middle x has a represented limiting principle or not. If not, the open RootPurity bridge makes every determination of x pure. Joint compossibility then makes x's profile with k added admissible. That profile contains x's determinations and k, contradicting the exclusion. So x has a represented limiting principle. The L bridge in the structural sense is thereby derived from two premises that mention no absence. The main theorem uses no axioms. In the Comparator companion structuralControls (three Mathlib axioms), the joint-conflict row keeps the RootPurity bridge and fails joint compossibility and the conclusion, and the finite-mode row with a noncomposite source keeps joint compossibility and fails the RootPurity bridge and the conclusion.",
   "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
     "3f8e5e3c-e85a-4388-af9c-4da1c8a02069",
     "d8e2ed12-8089-5202-ae51-e807cf611c76",
     "a919ce52-6c8b-5e0f-9aaa-5b570bded78b",

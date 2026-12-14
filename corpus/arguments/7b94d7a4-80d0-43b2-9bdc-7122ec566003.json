@@ -12,6 +12,7 @@
   ],
   "meaning": "In the absence of a nonempty path from the source take a minimal event in the history. No initial event can belong to the source since the last event has a distinct bearer. Each initial bearer has esse so the source causes its esse.",
   "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
     "661fd5c4-27ce-44ea-939f-685d9fffdb78",
     "6df295d5-42f8-4fbc-bb4a-c2a531381893",
     "7b20df90-a3d9-41c7-be8b-1d2beb5b995a",

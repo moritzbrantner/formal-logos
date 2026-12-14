@@ -84,6 +84,7 @@ public import TruthCore.Logic.MatchedRecommendation
 public import TruthCore.Logic.MaximumOrder
 public import TruthCore.Logic.MeaningDefinitionFork
 public import TruthCore.Logic.MetaethicsTruthAptRivalBoundary
+public import TruthCore.Logic.MethodCoherence
 public import TruthCore.Logic.MoralAttitudeCalibration
 public import TruthCore.Logic.MoralAttitudeProfiles
 public import TruthCore.Logic.NamingAssent

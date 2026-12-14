@@ -14,6 +14,7 @@
   ],
   "meaning": "An alternative to NecessaryConcreteUnderived.checks without J1 (no contingent concrete support), J2 (well-founded union) or reflexive access. The existing necessaryActualRootOfGrounded gives one concretum that is necessary from w and has no concrete ground existing at w. Coverage then excludes an existing concrete supporter of it at every admitted world. In the proof the witness is that actual necessary root; the Lean conclusion states only that some such concretum exists. Underived means no existing concrete supporter at any admitted world, not absence of every explanation. Conditional consequence only; no premise is established.",
   "definition_ids": [
+    "13580a14-a567-446f-a3a9-989964217a1d",
     "7266f604-f0bc-4aac-89b9-0f4cc7be5f33",
     "58fee8ed-9b44-5399-95c8-5d239bea898d",
     "008cb21a-256c-5a90-822c-acd4591d699a",

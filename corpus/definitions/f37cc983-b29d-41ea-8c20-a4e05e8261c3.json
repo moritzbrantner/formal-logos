@@ -1,0 +1,35 @@
+{
+  "id": "f37cc983-b29d-41ea-8c20-a4e05e8261c3",
+  "label": "Admitted reason relation: at w the fact r is admitted as a reason why f obtains (Arena.explains)",
+  "term": "admitted reason relation (Arena.explains)",
+  "definition": "`Arena.explains w r f` says that at the world w the fact r is admitted as a reason why the fact f obtains. It is the relation between two facts at a world that the PSR comparison arena (fe4b7da0) supplies. `Explained A w f` (179d4557) says that some fact is so admitted for f. This record defines the relation and that record adds the quantifier over r; both are the one sense EXPLAINS_1 and REASON_1, admission as a reason. Lean fixes no law for the relation. It is not assumed transitive, asymmetric, well-founded or contrastive, the reason need not modally suffice for its target, a fact may be admitted as a reason for itself, and the relation is not the `Causes` field of the `Ontic` profile. That the reason and its target are true at w (`Factive`) is a separate premise. It is distinct from strict sufficiency (EXPLAINS_2) and from a reason to accept a claim (REASON_2).",
+  "basis": "stipulative",
+  "note": "Sense-level definition of the `explains` field of the PSR comparison arena (fe4b7da0), written because the Lean declaration of 179d4557 is the derived `Explained`, while statements such as a96fb7a4 use the relation itself inside `Relation.TransGen`; precedents 070437c5 and 0671e02a. It adds no sense to the EXPLAINS or REASON disambiguations: the meaning is that of 179d4557. Analyst formulation, attribution deferred.",
+  "lean_declaration": "TruthCore.Explanation.PSRStrength.Arena.explains",
+  "definition_ids": [
+    "fe4b7da0-cbd6-5d1f-b589-953f9def12b7",
+    "179d4557-bda1-59c4-938a-b91e9974a27f",
+    "070437c5-bd65-46e9-958a-c6a2be5c0a0d"
+  ],
+  "disambiguation_ids": [
+    "463466e2-a5cc-556c-bbb0-025eb24e4cf1",
+    "a61d3807-50e9-595e-9011-9123fd606a4b"
+  ],
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "Arena.explains w r f says that at the world w the fact r is admitted as a reason why the fact f obtains. A model supplies the relation; Lean fixes only its type W → F → F → Prop.",
+    "examples": [
+      "Explained A w f: some fact r has explains w r f (179d4557).",
+      "Factive A: whenever explains w r f, both r and f are true at w."
+    ],
+    "exclusions": [
+      "Strict sufficiency of a reason for its target, EXPLAINS_2 (82ff401e).",
+      "A reason to accept a claim, REASON_2 (02c59c61).",
+      "The Causes field of the Ontic profile (56bb5286), a relation between candidates, not facts.",
+      "Arena.holds, the truth of a fact at a world (070437c5)."
+    ],
+    "open_obligations": [
+      "Which concrete relation of explanation a model supplies, and whether it is transitive, asymmetric, well-founded or factive: each is a separate premise where used."
+    ]
+  }
+}

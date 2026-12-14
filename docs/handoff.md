@@ -1,6 +1,6 @@
 # Current handoff
 
-Updated 2026-12-12. It includes local work relative to `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
+Updated 2026-12-14. It includes local work relative to `main` as of the commit that last changed this file (`git log -1 docs/handoff.md`); PRs it calls open may have merged since.
 
 This file is the one current handoff ([AGENTS.md](../AGENTS.md#concise-reporting-and-persistence)). The coordinator alone edits it: in the PR that changes the state it describes, or in a short PR of its own at the end of a session. Workers return a delta to the coordinator and do not edit it. It links to the evidence and does not copy it. For the state of one statement, run `truth synthesis`, `truth brief` and `truth reviews`; this file does not track statements. A worker's target comes from the coordinator's brief. Work on a statement outside the programs below is in scope when the brief assigns it or when it is chosen under [Selecting work](../AGENTS.md#selecting-work-and-source-ingestion).
 
@@ -106,6 +106,18 @@ to count parts at every relevant scale or an independent dependence
 argument for the remaining components. Otherwise move on. Keep the
 particular brute foundation study paused.
 The program and lane choices below remain in force.
+
+
+## New method (draft, 2026-12-13)
+
+The owner asked for a short method that can reach verdicts, to replace the loop documents once adopted. Until the owner adopts it, the documents named in `AGENTS.md` still govern.
+
+- [Method](method.md) and [roadmap](roadmap.md), both drafts.
+- [Edition 1](notes/edition-1-floor.md): the floor of acceptance (four items) and the floor of meaning (13 terms, three sound). First attempt: [pilot](notes/pilot-floor.md).
+- [Crux 1 pilot](notes/pilot-crux-1.md): brute foundation against necessary foundation is blocked at check 3 after an independent challenge; five tests are named. [Crux 2 first pass](notes/crux-2-first-pass.md): tied or blocked on the same disagreement.
+- The method's rules about verdicts are checked in `TruthCore/Logic/MethodCoherence.lean`. Lean found two defects in the first draft, both repaired in the text: incomparable results at checks 5 and 6 allowed a cycle of preferences, and the rule on untested checks needed the proviso that the other answer passes the check.
+- Meaning repairs, batch 1: definitions for existence fact, explains and EXISTS_3, with links on ten statements. Not yet independently challenged: EXISTS_3 and the refreshed bundle-audit rows. Batch 2 and the owed lemmas are listed in edition 1.
+- Next: owner decision on adopting the method (roadmap phase 0); formalise the five check-3 tests; first passes on cruxes 3 and 4.
 
 ## Research programs
 
