@@ -112,7 +112,7 @@ The program and lane choices below remain in force.
 
 The owner asked for a short method that can reach verdicts, to replace the loop documents once adopted. The owner made it binding on 2026-12-14 ([decision](decisions/2026-12-14-01-method-of-investigation-binding.md)).
 
-- [Method](method.md) and [roadmap](roadmap.md).
+- [Method](method.md) and [roadmap](roadmap.md). The queue, the verdicts of the current edition and the floor of meaning are in `docs/investigation.json`; the site shows them under `/investigation`. A session that changes a verdict or the queue changes that file.
 - [Edition 1](notes/edition-1-floor.md): the floor of acceptance (four items) and the floor of meaning (13 terms, three sound). First attempt: [pilot](notes/pilot-floor.md).
 - [Crux 1 pilot](notes/pilot-crux-1.md): brute foundation against necessary foundation is blocked at check 3 after an independent challenge; five tests are named. [Crux 2 first pass](notes/crux-2-first-pass.md): tied or blocked on the same disagreement.
 - The method's rules about verdicts are checked in `TruthCore/Logic/MethodCoherence.lean`. Lean found two defects in the first draft, both repaired in the text: incomparable results at checks 5 and 6 allowed a cycle of preferences, and the rule on untested checks needed the proviso that the other answer passes the check.

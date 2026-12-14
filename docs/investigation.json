@@ -1,0 +1,326 @@
+{
+  "edition": {
+    "number": 1,
+    "date": "2026-12-14",
+    "bar": 1,
+    "note": "It is set low so that work can start. A verdict on a target question is provisional until level 2."
+  },
+  "targets": [
+    "Does every contingent fact have an explanation, or are there brute facts?",
+    "Is the foundation necessary or contingent?",
+    "Does the foundation have intellect and will?",
+    "Is the foundation, so described, God?"
+  ],
+  "queue": [
+    {
+      "id": "brute-foundation-undermines-itself",
+      "question": "Does the brute-foundation answer undermine itself?",
+      "why": "Check 3 is untested on this answer, and both the first and the second target are blocked on it. Five tests are named; two of them can be written in Lean now.",
+      "unblocks": ["explanation-or-brute", "necessary-or-contingent"],
+      "source": "docs/notes/pilot-crux-1.md"
+    },
+    {
+      "id": "concrete-and-moved",
+      "question": "Does something concrete exist, and is something moved?",
+      "why": "Both are marked as floor in older records and have not been through checks 2 and 3. The cosmological arguments start from them.",
+      "unblocks": [],
+      "source": "docs/notes/edition-1-floor.md"
+    },
+    {
+      "id": "intellect-and-will",
+      "question": "Does the foundation have intellect and will?",
+      "why": "The third target has had no pass under the method. A first pass from the existing evidence shows where it depends on the first two.",
+      "unblocks": [],
+      "source": "docs/roadmap.md"
+    },
+    {
+      "id": "foundation-is-god",
+      "question": "Is the foundation, so described, God?",
+      "why": "First pass on the fourth target.",
+      "unblocks": [],
+      "source": "docs/roadmap.md"
+    },
+    {
+      "id": "what-knowing-requires",
+      "question": "What does knowing require?",
+      "why": "Upstream of check 3 on the brute foundation: the argument against it uses a norm of knowledge.",
+      "unblocks": ["explanation-or-brute"],
+      "source": "docs/notes/crux-2-first-pass.md"
+    },
+    {
+      "id": "what-makes-possible",
+      "question": "What makes something possible?",
+      "why": "Upstream of the comparison between a necessary and a contingent foundation.",
+      "unblocks": ["necessary-or-contingent"],
+      "source": "docs/notes/crux-2-first-pass.md"
+    },
+    {
+      "id": "non-contradiction",
+      "question": "Can a contradiction be true?",
+      "why": "Non-contradiction is a working assumption and a condition on every verdict that uses check 1. The rival has first to be stated in its own sense of negation.",
+      "unblocks": [],
+      "source": "docs/notes/edition-1-floor.md"
+    },
+    {
+      "id": "truth-property",
+      "question": "Does any truth-bearer have the property of being true?",
+      "why": "Parked: blocked at checks 5 and 6 on the paradoxes.",
+      "unblocks": [],
+      "source": "docs/notes/edition-1-floor.md"
+    },
+    {
+      "id": "change",
+      "question": "Does anything change in the sense an argument from motion needs?",
+      "why": "Assumed for now. The predicate needs a definition before the rival can be compared in the same sense.",
+      "unblocks": [],
+      "source": "docs/notes/edition-1-floor.md"
+    }
+  ],
+  "questions": [
+    {
+      "id": "something-is-the-case",
+      "group": "floor",
+      "question": "Is anything the case?",
+      "status": "accepted",
+      "answers": [
+        { "text": "Something is the case.", "records": ["15c9ec9b", "7bcb4ebe"], "verdict": "accepted", "decided": "check 1, by failure", "level": 2, "price": "none", "conditions": [], "note": "Proved in Lean." },
+        { "text": "Nothing is the case.", "records": [], "verdict": "rejected", "decided": "check 1", "level": 2, "note": "\"For every p, not p\" contradicts itself in one step. Gamester's truth nihilist accepts that something is the case." }
+      ]
+    },
+    {
+      "id": "something-occurs",
+      "group": "floor",
+      "question": "Does anything occur?",
+      "status": "accepted",
+      "answers": [
+        { "text": "Something occurs.", "records": [], "verdict": "accepted", "decided": "check 2, by failure", "level": 2, "price": "none", "conditions": [] },
+        { "text": "Blank void: nothing occurs at all.", "records": [], "verdict": "rejected", "decided": "check 2", "level": 2, "note": "If it were so, no holding or stating of it would occur. Turner's nihilist rejects the blank void too." }
+      ]
+    },
+    {
+      "id": "evidential-support",
+      "group": "floor",
+      "question": "Does any belief have evidential support?",
+      "status": "accepted",
+      "answers": [
+        { "text": "Some belief has evidential support.", "records": [], "verdict": "accepted", "decided": "check 3, by failure", "level": 2, "price": "none", "conditions": [] },
+        { "text": "No belief has any evidential support.", "records": [], "verdict": "rejected", "decided": "check 3", "level": 2, "note": "The answer leaves nothing in support of itself. No named defender holds it." }
+      ]
+    },
+    {
+      "id": "variation",
+      "group": "floor",
+      "question": "Does anything vary across times?",
+      "status": "accepted",
+      "answers": [
+        { "text": "Something varies across times.", "records": [], "verdict": "accepted", "decided": "check 3, by failure", "level": 1, "price": "none", "conditions": [] },
+        { "text": "There is no variation of any kind.", "records": ["cc003313"], "verdict": "rejected", "decided": "check 3", "level": 1, "note": "Arguing to this answer is a process with stages. It has no defender; a tenseless theorist grants that something varies." }
+      ]
+    },
+    {
+      "id": "normative-reasons",
+      "group": "floor, stronger form",
+      "question": "Is some epistemic reason irreducibly normative?",
+      "status": "accepted",
+      "answers": [
+        { "text": "Some epistemic reason is irreducibly normative.", "records": ["f56b2ee7"], "verdict": "accepted", "decided": "check 2, by failure", "level": 2, "price": "Check 6 favours the rival.", "conditions": ["Nobody can believe p while believing there is no reason for p (disputed by Lillehammer and Möller)."], "note": "On a thin reading only." },
+        { "text": "Streumer: there are no such reasons; the theory is true and cannot be believed.", "records": ["38f44eff"], "verdict": "rejected", "decided": "check 2", "level": 2, "note": "The answer cannot be held. That does not show it false." }
+      ]
+    },
+    {
+      "id": "some-thing-exists",
+      "group": "floor, stronger form",
+      "question": "Does some thing exist?",
+      "status": "accepted",
+      "answers": [
+        { "text": "Some thing exists.", "records": ["43253cd8"], "verdict": "accepted", "decided": "checks 5 and 6, by comparison", "level": 2, "price": "none recorded", "conditions": ["A bridge from \"a thought occurs\" to \"something exists\"."] },
+        { "text": "Turner: there is structure without things.", "records": ["82441670"], "verdict": "rejected", "decided": "checks 5 and 6", "level": 2 }
+      ]
+    },
+    {
+      "id": "truth-property",
+      "group": "floor, stronger form",
+      "question": "Does any truth-bearer have the property of being true?",
+      "status": "blocked",
+      "parked": "The argument against the rival uses the rule from p to \"p is true\", which the rival denies because of the Liar. On the paradoxes check 5 favours the rival. A comparison of both answers on the paradoxes would unblock it.",
+      "answers": [
+        { "text": "Some truth-bearer is true.", "records": ["f625ad83"], "verdict": "blocked", "decided": "checks 5 and 6", "level": 1 },
+        { "text": "Gamester, Liggins: nothing is true.", "records": ["bff72296"], "verdict": "blocked", "decided": "checks 5 and 6", "level": 1 }
+      ]
+    },
+    {
+      "id": "change",
+      "group": "working assumption",
+      "question": "Does anything change in the sense an argument from motion needs?",
+      "status": "assumed",
+      "parked": "\"Seeming to change is a change in what seems\" is invalid: one unchanging state can represent change. The bridge from change to motion is not recorded.",
+      "answers": [
+        { "text": "Something changes.", "records": ["bef22027"], "verdict": "assumed", "level": 0 },
+        { "text": "McTaggart: nothing changes.", "records": ["d908f7a8"], "verdict": "not yet compared", "level": 0, "note": "His denial is stated in another sense of change." }
+      ]
+    },
+    {
+      "id": "non-contradiction",
+      "group": "working assumption",
+      "question": "Can a contradiction be true?",
+      "status": "assumed",
+      "parked": "The rival is recorded with the negation it rejects. It has to be stated in its own sense first.",
+      "answers": [
+        { "text": "No predicate both holds and fails of the same thing in the same respect.", "records": ["c425f0c5"], "verdict": "assumed", "level": 0, "note": "A condition on every verdict decided at check 1." },
+        { "text": "Dialetheism: some contradiction is true.", "records": ["e5097538"], "verdict": "not yet compared", "level": 0 }
+      ]
+    },
+    {
+      "id": "contingency",
+      "group": "working assumption",
+      "question": "Is any existence fact contingent?",
+      "status": "assumed",
+      "answers": [
+        { "text": "The existence fact of some individual is a contingent truth.", "records": ["ef6ba28b"], "verdict": "assumed", "level": 0 }
+      ]
+    },
+    {
+      "id": "excluded-middle",
+      "group": "working assumption",
+      "question": "Does every proposition either hold or not hold?",
+      "status": "assumed",
+      "answers": [
+        { "text": "Excluded middle, listed as a premise where it is used.", "records": ["ee4ab504"], "verdict": "assumed", "level": 0 },
+        { "text": "Intuitionism: it may be asserted only where a proof is at hand.", "records": ["dd9921a6"], "verdict": "not yet compared", "level": 0, "note": "An assertion policy, which is a different sense from the logical principle." }
+      ]
+    },
+    {
+      "id": "concrete-and-moved",
+      "group": "floor, not yet evaluated",
+      "question": "Does something concrete exist, and is something moved?",
+      "status": "queued",
+      "answers": [
+        { "text": "Something concrete exists.", "records": ["56f68b40"], "verdict": "not yet compared", "level": 0 },
+        { "text": "Something is being moved.", "records": ["fbc516c1"], "verdict": "not yet compared", "level": 0 }
+      ]
+    },
+    {
+      "id": "explanation-or-brute",
+      "group": "target 1",
+      "question": "Does every contingent existence fact have an explanation, or are some brute?",
+      "status": "blocked",
+      "parked": "Check 3 is untested on the brute-foundation answer. An independent reviewer withdrew the first evaluation because it answered a weaker argument than Koons and Pruss give. Five tests are named: a bound on the posterior, a parity lemma, consistency of the clauses, safety, and defeat from symmetry.",
+      "answers": [
+        { "text": "Every contingent truth has an explanation that necessitates it.", "records": ["0f3d25c7"], "verdict": "rejected", "decided": "check 1, by failure", "level": 1, "price": "none recorded", "conditions": ["Some truth is contingent (a working assumption)."], "note": "The collapse is proved in Lean." },
+        { "text": "Every contingent existence fact has an explanation; explanations need not necessitate.", "records": ["a96fb7a4"], "verdict": "blocked", "decided": "check 3", "level": 1 },
+        { "text": "Some contingent existence fact has no explanation, under a stated rule for which facts are exempt.", "records": [], "verdict": "blocked", "decided": "check 3", "level": 1 },
+        { "text": "Explanations are demanded in ordinary cases and one case is exempted with no rule.", "records": ["6e7f5afd"], "verdict": "rejected", "decided": "check 4, by failure", "level": 1, "price": "Check 6 favours it over universal explanation.", "note": "The parity result is proved in Lean." },
+        { "text": "No explanation is ever demanded; explanations are accepted where found.", "records": [], "verdict": "blocked", "decided": "check 3", "level": 1 }
+      ]
+    },
+    {
+      "id": "underived-existent",
+      "group": "target 2",
+      "question": "Is there an underived existent?",
+      "status": "tied",
+      "parked": "Each recorded argument for a foundation needs a premise that the repository's own notes assess as unsupported. A new argument, or independent support for one of those premises, would reopen it.",
+      "answers": [
+        { "text": "There is an underived existent.", "records": [], "verdict": "tied", "decided": "all six checks", "level": 1 },
+        { "text": "Every existent derives from another, without end.", "records": [], "verdict": "tied", "decided": "all six checks", "level": 1 },
+        { "text": "Derivation runs in a circle.", "records": [], "verdict": "tied", "decided": "all six checks", "level": 1 }
+      ]
+    },
+    {
+      "id": "necessary-or-contingent",
+      "group": "target 2",
+      "question": "If there is an underived existent, does it exist necessarily?",
+      "status": "blocked",
+      "parked": "Blocked at check 3 for the same reason as target 1, and tied on checks 4 to 6. Targets 1 and 2 are one disagreement.",
+      "answers": [
+        { "text": "It exists necessarily.", "records": [], "verdict": "blocked", "decided": "check 3", "level": 1 },
+        { "text": "It exists contingently, and its existence has no explanation.", "records": [], "verdict": "blocked", "decided": "check 3", "level": 1 }
+      ]
+    },
+    {
+      "id": "intellect-and-will",
+      "group": "target 3",
+      "question": "Does the foundation have intellect and will?",
+      "status": "queued",
+      "answers": []
+    },
+    {
+      "id": "foundation-is-god",
+      "group": "target 4",
+      "question": "Is the foundation, so described, God?",
+      "status": "queued",
+      "answers": []
+    }
+  ],
+  "meaning": [
+    { "term": "is the case", "records": ["295c5c65"], "state": "sound", "note": "One sense, defined in Lean." },
+    { "term": "contingent", "records": ["0671e02a"], "state": "sound", "note": "One sibling record still carries three labels." },
+    { "term": "excluded middle", "records": ["d8e2ed12"], "state": "sound", "note": "The intuitionist rival now links its own sense, an assertion policy." },
+    { "term": "exists", "records": ["f3777d41"], "state": "repaired", "note": "A third sense was added and linked. It has had no independent challenge yet." },
+    { "term": "existence fact", "records": ["c83201a5"], "state": "repaired", "note": "Definition written for the Lean field it names." },
+    { "term": "explains", "records": ["f37cc983", "809ecdca"], "state": "repaired", "note": "Definitions written for the reason relation and for an earlier existence fact. One relating lemma is owed." },
+    { "term": "negation", "records": ["13580a14"], "state": "partly repaired", "note": "Lean's negation is linked. The dialetheist's own negation is not yet used to state the rival." },
+    { "term": "epistemic reason", "records": ["339c6bf8"], "state": "partly repaired", "note": "The senses are distinguished. Linking the definition waits on sense bridges in four arguments." },
+    { "term": "true", "records": ["cbb0ffe9"], "state": "open", "note": "The record names the structure and not the field. Seven senses; two have no Lean declaration." },
+    { "term": "changes", "records": ["9bd881c9"], "state": "open", "note": "The record points at McTaggart's thesis and not at the predicate." },
+    { "term": "concrete", "records": ["008cb21a"], "state": "open", "note": "The record names a Lean predicate that Lean never supplies. Two labels for one sense." },
+    { "term": "moved", "records": ["a7904c82"], "state": "open", "note": "The record and its disambiguation name different Lean declarations." },
+    { "term": "meaningful", "records": [], "state": "open", "note": "Two senses are linked at once; none is chosen." }
+  ],
+  "proved": [
+    { "text": "Something is the case.", "records": ["7bcb4ebe"], "used_by": "something-is-the-case" },
+    { "text": "If every contingent truth has an explanation that necessitates it, no truth is contingent.", "records": ["0f3d25c7"], "used_by": "explanation-or-brute" },
+    { "text": "A demand for reasons that is applied uniformly excludes a brute contingent truth.", "records": ["6e7f5afd", "8fba6dd2"], "used_by": "explanation-or-brute" },
+    { "text": "Stopping at the first difference never yields a cycle of verdicts, and some answer is always left that no other is preferred to.", "lean": "TruthCore/Logic/MethodCoherence.lean", "records": [], "used_by": "the method" },
+    { "text": "Under the earlier rule, with nothing on the floor, nothing could be established.", "lean": "TruthCore/Logic/MethodCoherence.lean", "records": [], "used_by": "the method" }
+  ],
+  "landscape": [
+    {
+      "date": "2026-12-11 to 13",
+      "title": "Three days without a verdict",
+      "change": "An investigation of God's existence produced many conditional theorems and no accepted premise. The cause was the rule for establishing a premise: it required an argument from established premises, so nothing could be the first.",
+      "source": "docs/decisions/2026-12-14-01-method-of-investigation-binding.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "First pass on explanation and brute facts",
+      "change": "Two of five answers were rejected: explanation that necessitates (it removes contingency) and an exemption with no rule (it is arbitrary). The contest narrowed to universal explanation against a brute foundation with a stated rule.",
+      "source": "docs/notes/pilot-crux-1.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "An independent challenge withdrew a result",
+      "change": "The result that the brute foundation does not undermine itself had answered a weaker argument than its defenders give. It became \"untested\", and the method gained the rule that a check is tested only against the strongest recorded argument.",
+      "source": "docs/notes/pilot-crux-1.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "The floor turned out thinner than claimed",
+      "change": "All four first floor verdicts were narrowed. Each had used a premise it did not list, and the recorded rivals were weaker than the defended ones. Four thin propositions remain accepted with no price and no conditions.",
+      "source": "docs/notes/edition-1-floor.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Meaning inventory",
+      "change": "Of thirteen load-bearing terms, three had a fixed meaning. Three rivals denied a different sense from the proposition they opposed, so they were not yet rivals of it.",
+      "source": "docs/notes/edition-1-floor.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Targets 1 and 2 are one disagreement",
+      "change": "The first pass on the second target showed that it is blocked on the same check as the first, and that two upstream questions carry both: what knowing requires and what makes something possible.",
+      "source": "docs/notes/crux-2-first-pass.md"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "The method was checked in Lean and made binding",
+      "change": "Lean found two defects in the draft (a cycle of preferences, and a missing proviso on untested checks). Both were repaired. A blocked question is now parked with a verdict for each possible result, and work proceeds on other questions.",
+      "source": "TruthCore/Logic/MethodCoherence.lean"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "First meaning repairs",
+      "change": "Three terms gained definitions and two more were partly repaired. Five remain open.",
+      "source": "docs/notes/edition-1-floor.md"
+    }
+  ]
+}

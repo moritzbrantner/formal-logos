@@ -73,7 +73,7 @@ A blocked or tied question is a temporary dead end. It does not stop the work.
 
 ## Queue
 
-One ordered list of questions, kept in the handoff. Priority goes to questions on the path to a current target where a verdict is reachable now, and among those to the one the most other verdicts wait on. The targets are named in the roadmap, not here.
+One ordered list of questions, kept in `docs/investigation.json` with the current edition and shown on the site. Priority goes to questions on the path to a current target where a verdict is reachable now, and among those to the one the most other verdicts wait on. The targets are named in the roadmap, not here.
 
 - A question leaves the queue only with a verdict from the table.
 - It re-enters only for a stated reason: a new failure that meets the standard above, a new answer, a new check, or a reopened proposition its verdict relied on. A tied question re-enters only with a proposed new check or new evidence.
