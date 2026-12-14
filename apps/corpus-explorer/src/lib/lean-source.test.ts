@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { describe, expect, test } from "bun:test";
 
 import { indexLeanSource, leanIndex, pinnedCoreLocations } from "./lean-source";
@@ -19,6 +21,14 @@ describe("Lean source locations", () => {
     expect(location?.line).toBe(60);
     expect(location?.sourceUrl).toBe("https://github.com/leanprover/lean4/blob/v4.35.0/src/Init/WF.lean#L60");
     expect(pinnedCoreLocations("leanprover/lean4:v0.0.0")).toEqual([]);
+  });
+
+  test("resolves Mathlib MeasurableSingletonClass to the revision the manifest pins", () => {
+    const location = leanIndex().get("MeasurableSingletonClass");
+    expect(location?.file).toBe("Mathlib/MeasureTheory/MeasurableSpace/Defs.lean");
+    const manifest = JSON.parse(readFileSync(path.resolve(process.cwd(), "../../lake-manifest.json"), "utf8"));
+    const mathlib = manifest.packages.find((entry: { name: string }) => entry.name === "mathlib");
+    expect(location?.sourceUrl).toContain(mathlib.rev);
   });
 
   test("indexes an indented theorem without including the next declaration", () => {
