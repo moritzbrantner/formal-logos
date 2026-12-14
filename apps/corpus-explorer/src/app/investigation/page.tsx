@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import { InvestigationNav, Mark } from "@/components/investigation";
 import Link from "@/components/link";
 import { Markdown } from "@/components/markdown";
-import { LEVEL_NAMES, nextQuestions, tally } from "@/lib/investigation";
-import { getInvestigation, getMethodText } from "@/lib/investigation-data";
+import { LEVEL_NAMES, nextQuestions, tally, testsProved } from "@/lib/investigation";
+import { getFacts, getInvestigation, getMethodText } from "@/lib/investigation-data";
 import { parseMarkdown, sectionOf } from "@/lib/markdown";
 import { sourceUrl } from "@/lib/site-state";
 
@@ -27,7 +27,7 @@ function Tile({ value, label }: { value: string; label: string }) {
 
 export default function InvestigationPage() {
   const data = getInvestigation();
-  const counts = tally(data);
+  const counts = tally(data, getFacts());
   const method = parseMarkdown(getMethodText());
   const checks = sectionOf(method, "checks").filter((block) => block.kind === "list" && block.ordered);
   const levels = sectionOf(method, "the-bar").filter((block) => block.kind === "table");
@@ -47,7 +47,7 @@ export default function InvestigationPage() {
         <Tile label="parked: blocked or tied" value={String(counts.blocked + counts.tied)} />
         <Tile label="held as working assumptions" value={String(counts.assumed)} />
         <Tile label="not yet started" value={String(counts.queued)} />
-        <Tile label="basic terms with a fixed meaning" value={`${counts.meaningSound} of ${counts.meaningTotal}`} />
+        <Tile label="basic terms fixed in Lean" value={`${counts.meaningInLean} of ${counts.meaningTotal}`} />
       </div>
       <p className="mt-4 max-w-3xl text-sm text-[var(--muted)]">Nothing here is claimed to be proved true. Accepted means: preferred over every other recorded answer, at the stated level, on the stated conditions.</p>
     </section>
@@ -57,6 +57,7 @@ export default function InvestigationPage() {
       <ol className="mt-4 max-w-3xl list-decimal pl-6">{nextQuestions(data).map((item) => <li className="mt-5" key={item.id}>
         <p className="font-serif text-xl">{byId.has(item.id) ? <Link className="link-quiet" href={`/investigation/board#${item.id}`}>{item.question}</Link> : item.question}</p>
         <p className="mt-1">{item.why}</p>
+        {item.tests?.length ? <p className="mt-1 text-sm">{testsProved(item)} of {item.tests.length} named tests are written as Lean theorems.</p> : null}
         {item.unblocks.length ? <p className="mt-1 text-sm text-[var(--muted)]">A verdict here reopens: {item.unblocks.map((id) => byId.get(id)?.question).join("; ")}</p> : null}
       </li>)}</ol>
       <p className="mt-5 text-sm"><Link className="link-quiet" href="/investigation/board">The whole queue, {data.queue.length} questions</Link></p>

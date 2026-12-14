@@ -12,9 +12,25 @@
   "meaning": "Instantiation transcription. For the subject a and content p of the concession, the attributed consideration targets believe p. The reverse presentation implication at a,p yields Reason a p. Actual force, aim satisfaction and preference independence do no work in this projection. A general attitude about p does not supply the belief witness. F6 leaves p existential and does not identify p with the denial.",
   "definition_ids": [
     "d13c0241-320a-5d56-8927-341e46063e05",
-    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a"
+    "58ca78b4-33a8-5c4f-a3ee-e206d193f52a",
+    "dcbd9590-2c87-5550-a69c-b4af6e272fa4"
   ],
   "disambiguation_ids": [
-    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc",
+    "a6f612f9-4953-5637-9597-315c19cbb07c"
+  ],
+  "sense_bridges": [
+    {
+      "term": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
+      "from": "eac235f4-b126-4e9d-92ea-90718277ce71",
+      "to": "b15c4790-031f-413e-935e-5d9e6a0acbfe",
+      "statement_id": "1b74e22c-3e2e-5328-b587-6dc2517f5e3f"
+    },
+    {
+      "term": "PRO_TANTO_SUPPORT_THRESHOLD_FULL_BELIEF",
+      "from": "8b4573f9-a8ea-4404-97b2-cde28d3540bc",
+      "to": "fc417db5-7f1d-4126-a049-34b28514cc19",
+      "statement_id": "1b74e22c-3e2e-5328-b587-6dc2517f5e3f"
+    }
   ]
 }

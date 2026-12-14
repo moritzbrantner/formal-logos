@@ -26,6 +26,7 @@ public import TruthCore.Explanation.BinaryLaw
 public import TruthCore.Explanation.BorrowedExercise
 public import TruthCore.Explanation.BoundaryEvidence
 public import TruthCore.Explanation.BruteContingencyParity
+public import TruthCore.Explanation.BruteFoundationTests
 public import TruthCore.Explanation.CompleteResponseParity
 public import TruthCore.Explanation.CondensationSufficiency
 public import TruthCore.Explanation.ConservativeReasonExpansion

@@ -5,6 +5,22 @@
   "term": "absolutely true",
   "definition": "`TruthSemantics.trueAbs p`: p is true in the unindexed sense, not relative to any agent. No link to relative truth is built in.",
   "basis": "stipulative",
-  "lean_declaration": "TruthCore.Logic.SelfApplication.TruthSemantics",
-  "note": "Test semantics for retorsion. It is the unindexed predicate of the all-opinions-true target (DEF-ALL-OPINIONS-TRUE-UNINDEXED), not DEF-OBJECTIVE-TRUTH (attitude-independence) and not the truth of things (DEF-ONTOLOGICAL-TRUTH)."
+  "lean_declaration": "TruthCore.Logic.SelfApplication.TruthSemantics.trueAbs",
+  "note": "Test semantics for retorsion. It is the unindexed predicate of the all-opinions-true target (DEF-ALL-OPINIONS-TRUE-UNINDEXED), not DEF-OBJECTIVE-TRUTH (attitude-independence) and not the truth of things (DEF-ONTOLOGICAL-TRUTH).",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "TruthSemantics.trueAbs p says that the content p is true in the unindexed sense, not relative to any agent. A model supplies the predicate; Lean fixes only its type Content → Prop.",
+    "examples": [
+      "SomeAbsoluteTruth T: some content p has T.trueAbs p.",
+      "GlobalNoAbsoluteTruth T: no content p has T.trueAbs p."
+    ],
+    "exclusions": [
+      "Truth for an agent, TruthSemantics.trueFor a p.",
+      "A proposition holding in Lean (DEF-LEAN-PROPOSITION-HOLDING): that p is true whenever what p says is the case is a separate premise, not a law of the field.",
+      "Independence of attitudes (DEF-OBJECTIVE-TRUTH) and the truth of things (DEF-ONTOLOGICAL-TRUTH)."
+    ],
+    "open_obligations": [
+      "No rule links the predicate to what a content says. The rule from a content to its truth and the rule from its truth to the content are separate premises wherever an argument uses them."
+    ]
+  }
 }

@@ -21,7 +21,37 @@
       "id": "1579ad0f-dd12-4e9e-9899-66b9df93c128",
       "label": "CHANGE_2",
       "definition_id": "9bd881c9-2227-5883-9595-96db5e630da3",
-      "lean_declaration": "TruthCore.Alternatives.McTaggart.AllChangeIsASeriesChangeReading"
+      "lean_declaration": "TruthCore.Observation.Change.ChangeFrame.Changes",
+      "lean_parameters": [
+        {
+          "declaration": "TruthCore.Observation.Change.ChangeFrame",
+          "parameter": "Changes"
+        },
+        {
+          "declaration": "TruthCore.Observation.Change.SomethingChangesReading",
+          "parameter": "Changes"
+        },
+        {
+          "declaration": "TruthCore.Observation.ChangeRivalCoverage.NoChange",
+          "parameter": "Changes"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.McTaggart.AllChangeIsASeriesChangeReading",
+          "parameter": "Changes"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.McTaggart.MotionIsChangeReading",
+          "parameter": "Changes"
+        },
+        {
+          "declaration": "TruthCore.Alternatives.McTaggart.AppearingsDoNotChangeReading",
+          "parameter": "Changes"
+        },
+        {
+          "declaration": "TruthCore.Comparison.McTaggart.UnrealityOfTime",
+          "parameter": "Changes"
+        }
+      ]
     },
     {
       "id": "b4c531fe-429a-4302-9747-7c46ef7bcd26",

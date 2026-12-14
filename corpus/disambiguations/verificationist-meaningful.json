@@ -21,7 +21,17 @@
       "id": "08620e59-62e1-4053-8dac-80ef6de99b19",
       "label": "MEANINGFUL_2",
       "definition_id": "d3d9f3a5-7791-552c-8271-5cb1aeccfb15",
-      "lean_declaration": "TruthCore.Logic.Verificationism.VerificationPrinciple"
+      "lean_declaration": "TruthCore.Logic.Verificationism.VerificationPrinciple",
+      "lean_parameters": [
+        {
+          "declaration": "TruthCore.Logic.Verificationism.MeaningClosedUnderNegation",
+          "parameter": "meaningful"
+        },
+        {
+          "declaration": "TruthCore.Logic.Verificationism.MeaningClosedUnderNegationOfNegations",
+          "parameter": "meaningful"
+        }
+      ]
     },
     {
       "id": "b0980176-195b-4d0d-9730-7843c8094381",
