@@ -26,5 +26,10 @@
     "bc22fb73-65d6-4489-a6f5-ff2c8042a7a0",
     "0dfbd449-6bba-4263-b6d4-3fd5891562a5",
     "ba252369-e99e-5c09-b776-5cbc5dd33147"
-  ]
+  ],
+  "connection_plan": {
+    "target_statement_id": "1ec205ed-b2a6-5384-bb5f-2565a9d325bf",
+    "missing_bridge": "A premise that selects one of the two criteria for the source: `ProgramFixesUnderstanding` or the rule that equal causal powers fix understanding. With it, UNDERSTANDING_1 in the producer of the correction would or would not carry over to the source that causes the producer. A further step from UNDERSTANDING_1 in the source to the intellectual capacity that the name requires is also needed.",
+    "blocker": "Both criteria fit the same pair. A static source without understanding satisfies the program criterion, and the criteria separate only once the procedure is attributed to the source as well. No independent support for either criterion or for that attribution is recorded."
+  }
 }
