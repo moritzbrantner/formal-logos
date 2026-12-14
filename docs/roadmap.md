@@ -9,6 +9,15 @@ Adopted with the [method](method.md) on 2026-12-14. Phases are ordered by depend
 - The first crux is blocked at check 3, with five named tests.
 - Cruxes 1 and 2 are parked with conditional verdicts owed; work continues on other fronts.
 
+## Current targets
+
+The four cruxes. They are the present targets of the queue and will change as they are decided.
+
+1. Does every contingent fact have an explanation, or are there brute facts?
+2. Is the foundation necessary or contingent?
+3. Does the foundation have intellect and will?
+4. Is the foundation, so described, God?
+
 ## What to expect at the end
 
 A verified proof that God exists from a short list of premises, each with its verdict and level, and for each rival the checks it fails. Some premises will be accepted, some assumed, and some may stay tied. A refutation of every rival is not promised.

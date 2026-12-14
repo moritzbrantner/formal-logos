@@ -73,7 +73,7 @@ A blocked or tied question is a temporary dead end. It does not stop the work.
 
 ## Queue
 
-One ordered list of questions, kept in the handoff. Priority goes to questions on the path to a crux where a verdict is reachable now, and among those to the one the most other verdicts wait on.
+One ordered list of questions, kept in the handoff. Priority goes to questions on the path to a current target where a verdict is reachable now, and among those to the one the most other verdicts wait on. The targets are named in the roadmap, not here.
 
 - A question leaves the queue only with a verdict from the table.
 - It re-enters only for a stated reason: a new failure that meets the standard above, a new answer, a new check, or a reopened proposition its verdict relied on. A tied question re-enters only with a proposed new check or new evidence.
@@ -87,7 +87,7 @@ One ordered list of questions, kept in the handoff. Priority goes to questions o
 | 2 | Challenged | An independent reviewer who read the primary source of the strongest opposing argument tried to break the verdict, and it stood or was corrected. |
 | 3 | Formal | In addition, every derivation relied on and the coverage of the answers are checked in Lean. |
 
-The level describes the comparison itself and is not lowered by its inputs; those are the conditions. Each edition states its **bar**, the lowest level that counts as accepted; rows below it are shown as provisional. The first editions set the bar at level 1. A verdict on a crux is provisional until level 2.
+The level describes the comparison itself and is not lowered by its inputs; those are the conditions. Each edition states its **bar**, the lowest level that counts as accepted; rows below it are shown as provisional. The first editions set the bar at level 1. A verdict on a target question is provisional until level 2.
 
 Tightening has three forms:
 
@@ -117,10 +117,3 @@ The verdict and tightening rules are checked in `TruthCore/Logic/MethodCoherence
 - Added checks only break ties. A verdict with no price holds under every order; one with a price can reverse.
 
 The two provisos in the verdict rule (stop at a check that favours neither; the other answer must pass the untested check) are there because Lean found counterexamples without them.
-
-## Cruxes
-
-1. Does every contingent fact have an explanation, or are there brute facts?
-2. Is the foundation necessary or contingent?
-3. Does the foundation have intellect and will?
-4. Is the foundation, so described, God?
