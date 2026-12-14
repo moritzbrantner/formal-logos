@@ -8,5 +8,21 @@
   "claim_ids": [
     "e7889a59-ba3b-5d08-86cf-b8e24c7cf17a"
   ],
-  "lean_declaration": "TruthCore.Alternatives.McTaggart.AllChangeIsASeriesChangeReading"
+  "lean_declaration": "TruthCore.Observation.Change.ChangeFrame.Changes",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "ChangeFrame.Changes x says that x changes in the general sense: x varies in some characteristic, quality or relation, the thoughts of conscious beings included. A model supplies the predicate; Lean fixes only its type Being → Prop.",
+    "examples": [
+      "A leaf that is green and later brown, read with x the leaf.",
+      "A thinker who passes from one thought to another, read with x the thinker."
+    ],
+    "exclusions": [
+      "A-series change, an event's passing from future to present to past (DEF-A-SERIES-CHANGE).",
+      "Reduction from potency to act (DEF-MOTION-AS-REDUCTION); that every such reduction is a change in this sense is the separate open bridge STMT-MOTION-IS-A-CHANGE."
+    ],
+    "open_obligations": [
+      "That something changes in this sense (SomethingChangesReading) is a premise, not a law of the field.",
+      "McTaggart's thesis that all change in this sense requires A-series change (AllChangeIsASeriesChangeReading) constrains the predicate and is a separate open premise."
+    ]
+  }
 }

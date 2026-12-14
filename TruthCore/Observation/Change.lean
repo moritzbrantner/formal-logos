@@ -25,4 +25,19 @@ A-series change nor reduction from potency to act. -/
 def SomethingChangesReading {Being : Sort u} (Changes : Being → Prop) : Prop :=
   ∃ x, Changes x
 
+/-- CHANGE_2 as a declared primitive (`DEF-CHANGE-GENERAL`): a domain together
+with the supplied predicate "x changes" in the general sense, that is, x varies
+in some characteristic, quality or relation. Lean fixes nothing about the
+predicate beyond its type. The readings in this module, in
+`TruthCore.Observation.ChangeRivalCoverage` and in
+`TruthCore.Alternatives.McTaggart` take the same predicate as a free parameter
+`Changes`; `somethingChanges_iff` states F3 over a frame. -/
+structure ChangeFrame where
+  Being : Type
+  Changes : Being → Prop
+
+/-- F3 over a frame is the existential over the frame's predicate. -/
+theorem somethingChanges_iff (F : ChangeFrame) :
+    SomethingChangesReading F.Changes ↔ ∃ x, F.Changes x := Iff.rfl
+
 end TruthCore.Observation.Change

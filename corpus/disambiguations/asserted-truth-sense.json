@@ -14,7 +14,7 @@
       "id": "d10848f7-38c8-4657-b9da-3f7a4427f8df",
       "label": "TRUE_1",
       "definition_id": "cbb0ffe9-46e6-5bc4-aa8b-e705635ce0e7",
-      "lean_declaration": "TruthCore.Logic.SelfApplication.TruthSemantics"
+      "lean_declaration": "TruthCore.Logic.SelfApplication.TruthSemantics.trueAbs"
     },
     {
       "id": "f64c7590-b520-445d-be90-dc043c77dcb5",

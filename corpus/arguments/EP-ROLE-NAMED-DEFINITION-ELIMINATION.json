@@ -18,9 +18,36 @@
     "d13c0241-320a-5d56-8927-341e46063e05"
   ],
   "disambiguation_ids": [
-    "339c6bf8-37f1-5d5e-9f26-3258957443cc"
+    "339c6bf8-37f1-5d5e-9f26-3258957443cc",
+    "a6f612f9-4953-5637-9597-315c19cbb07c"
   ],
   "strong_version_needed": {
     "f56b2ee7-c69e-5e3b-85b0-e671d907ba58": "The proof extracts a witness ⟨a, p, hReason⟩ of an epistemic reason, directly or through the lemma it passes the premise to. The weak version GlobalNormativeNihilismExcluded (b30a1925) only denies that there are no reasons of any kind, over a kind-indexed reason relation. It supplies no witness and is satisfied by reasons of a non-epistemic kind alone."
-  }
+  },
+  "sense_bridges": [
+    {
+      "term": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
+      "from": "b15c4790-031f-413e-935e-5d9e6a0acbfe",
+      "to": "eac235f4-b126-4e9d-92ea-90718277ce71",
+      "statement_id": "1b74e22c-3e2e-5328-b587-6dc2517f5e3f"
+    },
+    {
+      "term": "PRO_TANTO_SUPPORT_THRESHOLD_FULL_BELIEF",
+      "from": "fc417db5-7f1d-4126-a049-34b28514cc19",
+      "to": "8b4573f9-a8ea-4404-97b2-cde28d3540bc",
+      "statement_id": "1b74e22c-3e2e-5328-b587-6dc2517f5e3f"
+    },
+    {
+      "term": "EXISTENCE_OF_EPISTEMIC_REASONS_THIN_ENCODING",
+      "from": "b15c4790-031f-413e-935e-5d9e6a0acbfe",
+      "to": "eac235f4-b126-4e9d-92ea-90718277ce71",
+      "statement_id": "da3a45ec-f4c0-55dd-bc2a-e3a56a980b33"
+    },
+    {
+      "term": "PRO_TANTO_SUPPORT_THRESHOLD_FULL_BELIEF",
+      "from": "fc417db5-7f1d-4126-a049-34b28514cc19",
+      "to": "8b4573f9-a8ea-4404-97b2-cde28d3540bc",
+      "statement_id": "da3a45ec-f4c0-55dd-bc2a-e3a56a980b33"
+    }
+  ]
 }

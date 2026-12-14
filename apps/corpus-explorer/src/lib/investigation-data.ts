@@ -2,7 +2,8 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 
 import { getCorpus } from "./corpus";
-import { type Investigation, type RecordIndex, type RecordRef, resolveRecord } from "./investigation";
+import { type Facts, type Investigation, type RecordIndex, type RecordRef, resolveRecord } from "./investigation";
+import { leanIndex } from "./lean-source";
 
 const root = path.resolve(process.cwd(), "../..");
 
@@ -21,6 +22,20 @@ export function getRecordIndex(): RecordIndex {
     results: corpus.results.map((record) => ({ id: record.id, label: record.theorem ?? record.id })),
     definitions: corpus.definitions.map((record) => ({ id: record.id, label: record.label ?? record.term })),
     disambiguations: corpus.disambiguations.map((record) => ({ id: record.id, label: record.term })),
+  };
+}
+
+/** The corpus links and Lean declarations the computed statuses are read from. */
+export function getFacts(): Facts {
+  const corpus = getCorpus();
+  const lean = leanIndex();
+  return {
+    definitions: corpus.definitions.map((record) => ({ id: record.id, lean_declaration: record.lean_declaration })),
+    statements: corpus.statements.map((record) => ({ id: record.id, definition_ids: record.definition_ids ?? [] })),
+    senses: corpus.disambiguations.flatMap((record) => (record.senses ?? [])
+      .filter((sense) => !sense.retired)
+      .map((sense) => ({ definition_id: sense.definition_id, label: sense.label, lean_declaration: sense.lean_declaration }))),
+    hasLean: (name) => lean.has(name),
   };
 }
 

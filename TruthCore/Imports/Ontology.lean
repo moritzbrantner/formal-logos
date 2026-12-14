@@ -2,6 +2,7 @@
 module
 
 public import TruthCore.Ontology.ConcreteAbstract
+public import TruthCore.Ontology.ConcreteEsseInstances
 public import TruthCore.Ontology.EncodingAndRealPredicates
 public import TruthCore.Ontology.EssenceActFactInvariance
 public import TruthCore.Ontology.ExistenceInEssence

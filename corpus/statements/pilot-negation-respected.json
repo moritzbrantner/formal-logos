@@ -1,11 +1,12 @@
 {
   "id": "ea573dda-0023-5e8d-9c6f-e870704751a5",
-  "label": "If the expressed negation of a content is true, the content is not true, under one truth predicate",
+  "label": "If the NEGATION_2 of a content is true, the content is not true, under one truth predicate",
   "legacy_id": "STMT-PILOT-NEGATION-RESPECTED",
   "paraphrase": "If the expressed negation of a content is true, the content is not true, under one truth predicate. This is the explicit open logical bridge in the contradiction test.",
   "lean_declaration": "TruthCore.Logic.TruthPilot.NegationRespected",
   "definition_ids": [
-    "46f9ded9-24d0-50c7-99a2-bed6cfa29986"
+    "46f9ded9-24d0-50c7-99a2-bed6cfa29986",
+    "01a0cb2a-26ef-4510-a58a-69c03b887379"
   ],
   "disambiguation_ids": [
     "80b5fc49-ed55-5c61-b14b-3621d2aa1520",

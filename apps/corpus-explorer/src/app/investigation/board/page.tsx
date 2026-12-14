@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 
 import { InvestigationNav, Mark, QuestionCard, Records } from "@/components/investigation";
 import Link from "@/components/link";
+import { testsProved } from "@/lib/investigation";
 import { getInvestigation, getRecordIndex, resolveAll } from "@/lib/investigation-data";
-import { sourceUrl } from "@/lib/site-state";
 
 export const metadata: Metadata = { title: "The board — Formal Logos" };
 
@@ -25,6 +25,12 @@ export default function BoardPage() {
       <ol className="mt-4 max-w-3xl list-decimal pl-6">{data.queue.map((item) => <li className="mt-4" key={item.id}>
         <p className="font-medium">{byId.has(item.id) ? <a className="link-quiet" href={`#${item.id}`}>{item.question}</a> : item.question}</p>
         <p className="mt-1 text-sm">{item.why}</p>
+        {item.tests?.length ? <>
+          <p className="mt-2 text-sm font-medium">{testsProved(item)} of {item.tests.length} tests settled by a Lean theorem</p>
+          <ul className="mt-1 list-disc pl-5 text-sm">{item.tests.map((test) => <li className="mt-1" key={test.name}>
+            <span className="font-medium">{test.name}.</span> {test.claim} {test.theorem ? <span className="font-mono text-xs">{test.theorem}</span> : <span className="text-[var(--muted)]">Not yet in Lean.</span>}
+          </li>)}</ul>
+        </> : null}
         {item.unblocks.length ? <p className="mt-1 text-sm text-[var(--muted)]">A verdict here reopens: {item.unblocks.map((id, at) => <span key={id}>{at ? "; " : ""}<a className="link-quiet" href={`#${id}`}>{byId.get(id)?.question}</a></span>)}</p> : null}
       </li>)}</ol>
     </section>
@@ -48,7 +54,7 @@ export default function BoardPage() {
         <p>{row.text} <Records refs={resolve(row.records)} /></p>
         <p className="mt-1 text-sm text-[var(--muted)]">
           Used by: {byId.has(row.used_by) ? <a className="link-quiet" href={`#${row.used_by}`}>{byId.get(row.used_by)?.question}</a> : row.used_by}
-          {row.lean ? <> · <a className="link-quiet font-mono" href={sourceUrl(row.lean)}>{row.lean}</a></> : null}
+          {row.theorems?.map((theorem) => <span key={theorem}> · <span className="font-mono">{theorem}</span></span>)}
         </p>
       </li>)}</ul>
     </section>

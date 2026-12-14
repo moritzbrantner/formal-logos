@@ -7,7 +7,7 @@
 
 export type Verdict = "accepted" | "rejected" | "tied" | "blocked" | "assumed" | "not yet compared";
 export type QuestionStatus = "accepted" | "tied" | "blocked" | "assumed" | "queued";
-export type MeaningState = "sound" | "repaired" | "partly repaired" | "open";
+export type MeaningState = "fixed" | "open";
 
 export type Answer = {
   text: string;
@@ -27,9 +27,19 @@ export type Question = {
   parked?: string;
   answers: Answer[];
 };
-export type QueueItem = { id: string; question: string; why: string; unblocks: string[]; source: string };
-export type MeaningRow = { term: string; records: string[]; state: MeaningState; note: string };
-export type Proved = { text: string; records: string[]; lean?: string; used_by: string };
+/** A test a queue item names. `theorem` is the Lean theorem that settles it, once there is one. */
+export type QueueTest = { name: string; claim: string; theorem?: string };
+export type QueueItem = { id: string; question: string; why: string; unblocks: string[]; source: string; tests?: QueueTest[] };
+/** One sense of the term, by its definition record, and the statements on the floor that use it. */
+export type MeaningUse = { sense: string; statements: string[] };
+/**
+ * A basic term. Whether its meaning is fixed is computed (`meaningProblems`),
+ * never written here. `lemma` is the Lean theorem relating two declarations
+ * that the records give for one sense; `challenged` records an independent review.
+ */
+export type MeaningRow = { term: string; uses: MeaningUse[]; lemma?: string; challenged: boolean; note: string };
+/** A proof a verdict relies on: verified results by record, or Lean theorems by qualified name. */
+export type Proved = { text: string; records: string[]; theorems?: string[]; used_by: string };
 export type LandscapeEntry = { date: string; title: string; change: string; source: string };
 export type Investigation = {
   edition: { number: number; date: string; bar: number; note: string };
@@ -46,6 +56,15 @@ export type RecordRef = { prefix: string; kind: RecordKind; id: string; label: s
 /** Every corpus record the pages may cite, by kind. */
 export type RecordIndex = Record<RecordKind, { id: string; label: string }[]>;
 
+/** What the corpus and the Lean source say, as far as the checks below read them. */
+export type Facts = {
+  definitions: { id: string; lean_declaration?: string }[];
+  statements: { id: string; definition_ids: string[] }[];
+  /** Every active sense entry of every disambiguation. */
+  senses: { definition_id: string; label: string; lean_declaration?: string }[];
+  hasLean: (name: string) => boolean;
+};
+
 export const LEVEL_NAMES = ["Assumed", "Checked", "Challenged", "Formal"] as const;
 
 /** The record a short id names, or the reason it names none. */
@@ -59,13 +78,58 @@ export function resolveRecord(index: RecordIndex, prefix: string): RecordRef | s
 export function allRecordPrefixes(data: Investigation) {
   return [
     ...data.questions.flatMap((question) => question.answers.flatMap((answer) => answer.records)),
-    ...data.meaning.flatMap((row) => row.records),
+    ...data.meaning.flatMap((row) => row.uses.flatMap((use) => [use.sense, ...use.statements])),
     ...data.proved.flatMap((row) => row.records),
   ];
 }
 
+/**
+ * Why a term's meaning is not fixed; empty when it is. Fixed means: each sense
+ * named is one definition record whose Lean declaration exists; every listed
+ * statement links that definition; and where a sense record gives a different
+ * Lean declaration for the same definition, a Lean theorem relates the two.
+ */
+export function meaningProblems(row: MeaningRow, facts: Facts): string[] {
+  const found: string[] = [];
+  if (!row.uses.length) found.push("no sense is named");
+  if (row.lemma && !facts.hasLean(row.lemma)) found.push(`Lean has no theorem ${row.lemma}`);
+  for (const use of row.uses) {
+    const definitions = facts.definitions.filter((definition) => definition.id.startsWith(use.sense));
+    if (definitions.length !== 1) {
+      found.push(`${use.sense} names ${definitions.length} definitions`);
+      continue;
+    }
+    const definition = definitions[0];
+    if (!definition.lean_declaration) found.push(`definition ${use.sense} names no Lean declaration`);
+    else if (!facts.hasLean(definition.lean_declaration)) found.push(`Lean has no declaration ${definition.lean_declaration}`);
+    for (const sense of facts.senses.filter((entry) => entry.definition_id === definition.id)) {
+      if (!sense.lean_declaration) found.push(`${sense.label} names no Lean declaration`);
+      else if (!facts.hasLean(sense.lean_declaration)) found.push(`Lean has no declaration ${sense.lean_declaration}`);
+      else if (sense.lean_declaration !== definition.lean_declaration && !row.lemma) {
+        found.push(`${sense.label} and its definition name different Lean declarations and no theorem relates them`);
+      }
+    }
+    if (!use.statements.length) found.push(`no statement is listed for ${use.sense}`);
+    for (const prefix of use.statements) {
+      const statements = facts.statements.filter((statement) => statement.id.startsWith(prefix));
+      if (statements.length !== 1) found.push(`${prefix} names ${statements.length} statements`);
+      else if (!statements[0].definition_ids.includes(definition.id)) found.push(`statement ${prefix} does not link definition ${use.sense}`);
+    }
+  }
+  return found;
+}
+
+export function meaningState(row: MeaningRow, facts: Facts): MeaningState {
+  return meaningProblems(row, facts).length ? "open" : "fixed";
+}
+
+/** The tests of a queue item that a Lean theorem settles. */
+export function testsProved(item: QueueItem) {
+  return (item.tests ?? []).filter((test) => test.theorem).length;
+}
+
 /** Problems that would make a page wrong; empty when the data is coherent. */
-export function problems(data: Investigation, index: RecordIndex): string[] {
+export function problems(data: Investigation, index: RecordIndex, facts: Facts): string[] {
   const found: string[] = [];
   const questionIds = new Set(data.questions.map((question) => question.id));
   if (questionIds.size !== data.questions.length) found.push("two questions share an id");
@@ -76,6 +140,19 @@ export function problems(data: Investigation, index: RecordIndex): string[] {
   for (const prefix of allRecordPrefixes(data)) {
     const resolved = resolveRecord(index, prefix);
     if (typeof resolved === "string") found.push(resolved);
+  }
+  for (const item of data.queue) {
+    for (const test of item.tests ?? []) {
+      if (test.theorem && !facts.hasLean(test.theorem)) found.push(`queue item ${item.id}: Lean has no theorem ${test.theorem}`);
+    }
+  }
+  for (const row of data.proved) {
+    if (!row.records.length && !row.theorems?.length) found.push(`"${row.text}" cites neither a result nor a theorem`);
+    for (const prefix of row.records) {
+      const resolved = resolveRecord(index, prefix);
+      if (typeof resolved !== "string" && resolved.kind !== "results") found.push(`${prefix} is cited as a proof and is not a result`);
+    }
+    for (const theorem of row.theorems ?? []) if (!facts.hasLean(theorem)) found.push(`Lean has no theorem ${theorem}`);
   }
   for (const question of data.questions) {
     const accepted = question.answers.filter((answer) => answer.verdict === "accepted");
@@ -102,7 +179,7 @@ export function answersWith(data: Investigation, verdict: Verdict) {
     question.answers.filter((answer) => answer.verdict === verdict).map((answer) => ({ question, answer })));
 }
 
-export function tally(data: Investigation) {
+export function tally(data: Investigation, facts: Facts) {
   const count = (status: QuestionStatus) => data.questions.filter((question) => question.status === status).length;
   return {
     accepted: count("accepted"),
@@ -112,7 +189,7 @@ export function tally(data: Investigation) {
     queued: count("queued"),
     acceptedAtBar: answersWith(data, "accepted").filter(({ answer }) => answer.level >= data.edition.bar).length,
     challenged: answersWith(data, "accepted").filter(({ answer }) => answer.level >= 2).length,
-    meaningSound: data.meaning.filter((row) => row.state === "sound" || row.state === "repaired").length,
+    meaningFixed: data.meaning.filter((row) => meaningState(row, facts) === "fixed").length,
     meaningTotal: data.meaning.length,
   };
 }
