@@ -43,7 +43,11 @@ terms it relates, and each is a candidate for challenge:
 - `trueAt_neg_neg`: the double negation of a content is true exactly where the
   content is.
 - `existsAt_of_trueAt_existence`: where the existence fact of a thing is true,
-  the thing exists.
+  the thing exists. This is one half of the older premise
+  `TruthCore.Explanation.PSRStrength.Coherent` (record `dfee0762`), so an older
+  argument moved to a vocabulary gets this half without stating it. It is a
+  law here because no recorded rival denies it: whoever holds that nothing is
+  true satisfies it emptily.
 
 No other relation between fields is assumed. In particular nothing says that
 what changes is moved, that what is concrete exists, that what is true is
@@ -57,8 +61,8 @@ because a recorded rival denies that rule.
 A rival is stated in this same vocabulary. Two conditions make that a
 translation and not a strawman, and `TruthCore.Floor.Models` checks the first:
 
-1. The translation does not refute the rival: some model of the vocabulary
-   satisfies it.
+1. The translation does not refute the rival: there is a model of the
+   vocabulary in which the translated position holds.
 2. What the translation loses is named. The losses known today:
    - **Negation.** Falsity is truth of the negation, and the one law is that
      double negation preserves truth both ways. This is the expressed negation
@@ -68,13 +72,16 @@ translation and not a strawman, and `TruthCore.Floor.Models` checks the first:
      whether a content can be both true and false or neither. Four things are
      lost. The intuitionist's negation does not satisfy the law, and his
      position on excluded middle is not stated here. A negation that is true
-     exactly where its content is not true ("exclusion negation") breaks the
-     law where there are gaps. There is no conjunction and no relation of
+     exactly where its content is not true ("exclusion negation") satisfies
+     the law, but with falsity as truth of the negation it leaves no gap; the
+     gap theorist's "not true" beside his "false" is not represented. There is
+     no conjunction and no relation of
      consequence, so "everything follows from a contradiction" and "the law of
      non-contradiction is valid and also false" cannot be stated; that a
      contradiction does not make everything true is shown by a model. And the
-     law does not make `neg` a negation: where nothing is true the identity
-     satisfies it. The review `docs/reviews/pr-2465.md`, finding 2, asked for
+     law does not make `neg` a negation: the identity satisfies it in every
+     model, and with it dialetheism says only that something is true. The
+     review `docs/reviews/pr-2465.md`, finding 2, asked for
      the dialetheist's negation; this is its truth and falsity conditions
      without its logic.
    - **Metalanguage.** The statements are Lean propositions, so the
@@ -93,7 +100,10 @@ translation and not a strawman, and `TruthCore.Floor.Models` checks the first:
      is held only by one who denies that any paradigm exists.
    - **Reasons.** Three layers are kept apart: being called a reason,
      favouring belief, and favouring irreducibly. Whether a given author means
-     the second or the third by "normative" is a matter of attribution.
+     the second or the third by "normative" is a matter of attribution. A
+     favouring reason is here something called a reason that favours, so
+     favouring where nothing is called a reason, as with a reliable faculty
+     and no evidence the subject can point to, is not a favouring reason.
 
 ## Reuse
 
@@ -122,8 +132,9 @@ The closest existing declarations, none of which is imported here:
   moved.
 
 Each bundles one family's primitives, several with further fields the floor
-has no term for. This structure bundles one sense of each floor term, so that
-floor statements from different families share their terms.
+has no term for. This structure bundles one sense of each floor term, and
+three for epistemic reasons, so that floor statements from different families
+share their terms.
 `TruthCore.Floor.Adapters` instantiates the older statements at a vocabulary
 and proves each the same as its statement here.
 
@@ -147,11 +158,21 @@ The four types are the domains the terms range over:
 - `Respect`: a respect in which a thing can be moved, such as place or
   temperature. -/
 structure Vocabulary (World Thing Content Respect : Type) where
-  /-- **The actual world.** The way things are. -/
+  /-- **The actual world.** The way things are, complete in every respect.
+  Examples: the world in which the reader reads this.
+  Excludes: a way things might have been and are not; a part of how things
+  are, such as the present moment or one region.
+  Not assumed: that there is another world. -/
   actual : World
-  /-- **Possible relative to.** `access w v`: `v` is a way things could have
-  been, given `w`.
-  Not assumed: reflexivity, symmetry, transitivity. -/
+  /-- **Possible relative to.** `access w v`: `v` is a way things could really
+  have been, given `w`. Possibility in the broadest sense in which something
+  could have been otherwise, not relative to what anyone knows.
+  Examples: a world in which the reader was never born, relative to the actual
+  one, for whoever grants that the reader might not have existed.
+  Excludes: what is merely free of contradiction; what is possible for all we
+  know.
+  Not assumed: reflexivity, symmetry, transitivity; that more than one world
+  is possible. -/
   access : World → World → Prop
   /-- **Exists.** `existsAt w x`: `x` is among what there is at `w`.
   Examples: the reader, at the actual world.
@@ -169,6 +190,8 @@ structure Vocabulary (World Thing Content Respect : Type) where
   trueAt : World → Content → Prop
   /-- **Negation.** `neg p`: the content that denies `p`.
   Examples: "snow is not white" for "snow is white".
+  Excludes: a content that merely differs from `p`, such as "snow is cold";
+  the refusal to assert `p`, which is an act and no content.
   Not assumed: that `p` and `neg p` are never true together; that one of them
   is always true; that `neg (neg p)` is the same content as `p`. -/
   neg : Content → Content
@@ -177,7 +200,9 @@ structure Vocabulary (World Thing Content Respect : Type) where
   trueAt_neg_neg : ∀ w p, trueAt w (neg (neg p)) ↔ trueAt w p
   /-- **Existence fact.** `existence x`: the content that `x` exists.
   Examples: "the reader exists".
-  Excludes: a content about what `x` is like. -/
+  Excludes: a content about what `x` is like.
+  Not assumed: that it is true where `x` exists (the premise
+  `ExistenceFactsTrue`); that it is meaningful. -/
   existence : Thing → Content
   /-- Law: where the existence fact of a thing is true, the thing exists. -/
   existsAt_of_trueAt_existence : ∀ w x, trueAt w (existence x) → existsAt w x
@@ -213,8 +238,7 @@ structure Vocabulary (World Thing Content Respect : Type) where
   /-- **Concrete.** `concrete x`: `x` is a particular thing as opposed to an
   abstract object. Fixed by paradigms, not by a criterion.
   Examples: this stone, a living cat, an electron, a thinking mind.
-  Excludes: the number seven, the set of all cats, the colour red taken as a
-  universal.
+  Excludes: the number seven, the set of all cats.
   Not assumed: any criterion. That the concrete is what has causal power, what
   occupies a region, or what has its own act of existence is in each case a
   further claim, to be stated as a premise where it is used. -/
@@ -227,22 +251,23 @@ structure Vocabulary (World Thing Content Respect : Type) where
   Not assumed: any criterion of meaning; that a meaningful content is true or
   false. -/
   meaningful : Content → Prop
-  /-- **Epistemic reason, thin sense.** `reason a p`: `a` stands to `p` in a
-  relation that ordinary talk calls having a reason to believe: evidence, an
-  indication, an argument. Whether it counts in favour of believing is not
-  said.
+  /-- **Epistemic reason, thin sense.** `reason a p`: `a` is in a situation in
+  which ordinary talk says that `a` has a reason to believe `p`: `a` has
+  evidence, an indication or an argument. Whether that talk is correct, and
+  whether what `a` has counts in favour of believing, is not said.
   Examples: a person who sees a wet street, and the content that it rained.
   Excludes: a reason to want `p` to be true.
   Not assumed: that what is called a reason favours belief; that it is
   conclusive; that it is correct. -/
   reason : Thing → Content → Prop
   /-- **Favours.** `favours a p`: what `a` has counts in favour of `a`
-  believing `p`: it bears favourably on answering correctly, or on being
-  warranted in the answer.
-  Examples: seeing rain, for believing that it rains.
+  believing `p`.
+  Examples: seeing rain, for believing that it rains, on the view of whoever
+  grants that anything favours a belief.
   Excludes: merely causing the belief; a reward for holding it.
   Not assumed: that anything favours any belief; that favouring is conclusive;
-  that it can or cannot be reduced to descriptive facts. -/
+  that making a belief more likely true is counting in favour of it; that
+  favouring can or cannot be reduced to descriptive facts. -/
   favours : Thing → Content → Prop
   /-- **Irreducibly normative.** `irreducible a p`: the favouring of `a`
   believing `p` is not identical with and not made up of descriptive facts,
@@ -379,8 +404,15 @@ def NothingExists (V : Vocabulary World Thing Content Respect) : Prop :=
 def SomeContingentExistence (V : Vocabulary World Thing Content Respect) : Prop :=
   ∃ x, Contingent V V.actual (V.existence x)
 
-/-- Rival: whatever exists, exists at every world possible relative to the
-actual one. -/
+/-- Rival: no existence fact is contingent at the actual world. -/
+def NoContingentExistenceFact (V : Vocabulary World Thing Content Respect) : Prop :=
+  ∀ x, ¬ Contingent V V.actual (V.existence x)
+
+/-- The rival said of things: whatever exists, exists at every world possible
+relative to the actual one. It is the same as `NoContingentExistenceFact` only
+under the premise `ExistenceFactsTrue` (`noContingentExistence_iff`). Without
+the premise it can hold together with `SomeContingentExistence`
+(`TruthCore.Floor.Models.contingent_fact_without_contingent_thing`). -/
 def NoContingentExistence (V : Vocabulary World Thing Content Respect) : Prop :=
   ∀ x, ExistsActually V x → ∀ v, V.access V.actual v → V.existsAt v x
 
@@ -435,7 +467,9 @@ def ThereAreFavouringReasons (V : Vocabulary World Thing Content Respect) : Prop
   ∃ a p, FavouringReason V a p
 
 /-- Rival in the favouring sense: nothing that is called a reason counts in
-favour of any belief. The error theory about reasons says this. -/
+favour of any belief. The error theory about reasons says more, that nothing
+favours any belief at all; this is the part of it about what is called a
+reason. -/
 def NoFavouringReasons (V : Vocabulary World Thing Content Respect) : Prop :=
   ∀ a p, ¬ FavouringReason V a p
 
@@ -444,8 +478,8 @@ def ThereAreNormativeReasons (V : Vocabulary World Thing Content Respect) : Prop
   ∃ a p, NormativeReason V a p
 
 /-- No reason is irreducibly normative. Two different positions say this: the
-one that denies favouring (`NoFavouringReasons`) and the one that holds that
-favouring reduces (`ReducibleFavouring`). -/
+one that denies that what is called a reason favours (`NoFavouringReasons`)
+and the one that holds that favouring reduces (`ReducibleFavouring`). -/
 def NoNormativeReasons (V : Vocabulary World Thing Content Respect) : Prop :=
   ∀ a p, ¬ NormativeReason V a p
 
@@ -472,8 +506,8 @@ theorem noNormativeReasons_of_noFavouringReasons (V : Vocabulary World Thing Con
   fun a p hn => h a p hn.1
 
 /-- The answer "no reason is irreducibly normative" covers exactly two
-positions: nothing favours, or favouring reduces. Classical reasoning in one
-direction. -/
+positions: nothing called a reason favours, or some such thing favours and
+none does so irreducibly. Classical reasoning in one direction. -/
 theorem noNormativeReasons_iff (V : Vocabulary World Thing Content Respect) :
     NoNormativeReasons V ↔ NoFavouringReasons V ∨ ReducibleFavouring V := by
   constructor
@@ -513,8 +547,9 @@ def ContingentExistenceHasAncestor (V : Vocabulary World Thing Content Respect) 
 /-- Rival: some contingent existence fact has among its ancestors no existence
 fact of a concrete thing and no contingent existence fact. Reasons of other
 sorts, such as a law or a value, are left open. The older
-`TruthCore.Explanation.ExistenceAncestry.AncestryGap` says in addition that
-the remaining ancestors exist necessarily. -/
+`TruthCore.Explanation.ExistenceAncestry.AncestryGap` says of the remaining
+ancestors that they exist necessarily; it implies this statement only under
+the premise `ExistenceFactsTrue`. -/
 def AncestryGap (V : Vocabulary World Thing Content Respect) : Prop :=
   ∃ x, Contingent V V.actual (V.existence x) ∧
     ∀ y, Ancestor V (V.existence y) (V.existence x) →
@@ -536,9 +571,10 @@ theorem ancestryGap_of_brute (V : Vocabulary World Thing Content Respect)
 /-! ## How each rival stands to the statement it opposes
 
 Each rival is proved to be the denial of its statement, with three exceptions
-that are marked: contingent existence needs the premise `ExistenceFactsTrue`;
-`OnlyNonConcreteExist` adds that something exists; and brute contingent
-existence is stronger than the ancestry gap. Where the proof of a denial uses
+that are marked: the rival about contingent existence said of things is the
+denial only under the premise `ExistenceFactsTrue`; `OnlyNonConcreteExist` adds
+that something exists; and brute contingent existence is stronger than the
+ancestry gap. Where the proof of a denial uses
 classical reasoning, the pair is exhaustive only for one who grants that
 reasoning. -/
 
@@ -568,6 +604,10 @@ theorem someGap_iff_not_bivalence (V : Vocabulary World Thing Content Respect) :
 
 theorem nothingExists_iff (V : Vocabulary World Thing Content Respect) :
     NothingExists V ↔ ¬ SomethingExists V :=
+  not_exists.symm
+
+theorem noContingentExistenceFact_iff (V : Vocabulary World Thing Content Respect) :
+    NoContingentExistenceFact V ↔ ¬ SomeContingentExistence V :=
   not_exists.symm
 
 /-- Under the premise `ExistenceFactsTrue`; classical reasoning in one

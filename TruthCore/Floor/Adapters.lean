@@ -32,7 +32,9 @@ where the recorded sense is known to differ:
   older statements hold for every predicate, and they carry no claim that the
   two senses agree.
 - The older statements about epistemic reasons take an unconstrained relation.
-  The adapters put in the thin `reason`, not `favours`.
+  Adapters are given for two fillings, the thin `reason` and the
+  `FavouringReason`. The record that names the error theory (`38f44eff`) is
+  that theory's statement only with the second filling.
 
 The older structures carry fields the vocabulary has no term for: a causal
 relation in `Ontic`, a grounding relation in `Profile`, truth for a subject in
@@ -59,8 +61,8 @@ No adapter is given for these older statements:
   need a temporal series, for which the vocabulary has no term. Their
   consequence that nothing changes is adapted as `nothingChanges_iff`.
 - The older ancestry gap (`TruthCore.Explanation.ExistenceAncestry.AncestryGap`)
-  says more than the vocabulary's: that the remaining ancestors exist
-  necessarily.
+  says of the remaining ancestors that they exist necessarily. It implies the
+  vocabulary's only under the premise `ExistenceFactsTrue`.
 -/
 
 @[expose] public section
@@ -163,6 +165,20 @@ theorem thereAreReasons_iff (V : Vocabulary World Thing Content Respect) :
 
 theorem noReasons_iff (V : Vocabulary World Thing Content Respect) :
     TruthCore.Logic.EpistemicReasons.EpistemicNihilism V.reason ↔ NoReasons V :=
+  Iff.rfl
+
+/-! ## Epistemic reasons, favouring sense -/
+
+theorem thereAreFavouringReasons_iff (V : Vocabulary World Thing Content Respect) :
+    TruthCore.Logic.EpistemicReasons.ThereAreEpistemicReasons (FavouringReason V) ↔
+      ThereAreFavouringReasons V :=
+  Iff.rfl
+
+/-- The older statement of nihilism about epistemic reasons, filled with the
+favouring reason, is the vocabulary's denial of favouring reasons. -/
+theorem noFavouringReasons_iff (V : Vocabulary World Thing Content Respect) :
+    TruthCore.Logic.EpistemicReasons.EpistemicNihilism (FavouringReason V) ↔
+      NoFavouringReasons V :=
   Iff.rfl
 
 /-! ## Concrete existence -/

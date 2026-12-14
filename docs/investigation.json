@@ -569,7 +569,8 @@
         }
       ],
       "vocabulary": [
-        "TruthCore.Floor.Contingent"
+        "TruthCore.Floor.Contingent",
+        "TruthCore.Floor.Vocabulary.access"
       ],
       "challenged": true,
       "note": "Defined in Lean: true here and false at some accessible world. One sibling record still carries three labels."
@@ -638,8 +639,7 @@
         }
       ],
       "vocabulary": [
-        "TruthCore.Floor.Vocabulary.existence",
-        "TruthCore.Floor.ExistenceFactsTrue"
+        "TruthCore.Floor.Vocabulary.existence"
       ],
       "challenged": true,
       "note": "A declared primitive: the designated fact that an individual exists."
@@ -859,7 +859,9 @@
         "TruthCore.Floor.Models.noFavouringReasons_has_model",
         "TruthCore.Floor.Models.reducibleFavouring_has_model",
         "TruthCore.Floor.Models.meaning_not_closed_has_model",
-        "TruthCore.Floor.Models.bruteContingentExistence_has_model"
+        "TruthCore.Floor.Models.bruteContingentExistence_has_model",
+        "TruthCore.Floor.Models.bivalence_with_meaningless_content",
+        "TruthCore.Floor.Models.contingent_fact_without_contingent_thing"
       ],
       "used_by": "the floor of meaning"
     },

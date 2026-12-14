@@ -219,6 +219,35 @@ theorem gap_has_model :
     rw [ht'] at hf'
     cases hf'
 
+/-- The restriction of bivalence to meaningful contents does work: there is a
+model in which every meaningful content is true or false, meaning is closed
+under negation, no content is both, and a content that is not meaningful is
+neither true nor false. Whoever holds that some strings say nothing can hold
+bivalence in this sense. -/
+theorem bivalence_with_meaningless_content :
+    ∃ V : Vocabulary Unit Unit Tri Unit,
+      Bivalence V ∧ MeaningClosedUnderNegation V ∧ NonContradiction V ∧
+        ∃ p, ¬ V.meaningful p ∧ ¬ IsTrue V p ∧ ¬ IsFalse V p := by
+  refine ⟨{ gap with meaningful := fun p => p ≠ .other }, ?_, ?_, ?_,
+    .other, fun h => h rfl, fun h => ?_, fun h => ?_⟩
+  · intro p hp
+    cases p
+    · exact Or.inl rfl
+    · exact Or.inr rfl
+    · exact absurd rfl hp
+  · intro p hp h
+    cases p
+    · cases h
+    · cases h
+    · exact hp rfl
+  · rintro p ⟨ht, hf⟩
+    have ht' : p = Tri.yes := ht
+    have hf' : p.neg = Tri.yes := hf
+    rw [ht'] at hf'
+    cases hf'
+  · cases (h : Tri.other = Tri.yes)
+  · cases (h : Tri.other.neg = Tri.yes)
+
 /-- "Nothing exists" has a model in which some content is still true. -/
 theorem nothingExists_has_model :
     ∃ V : Vocabulary Bool Bool (Bool → Bool) Unit, NothingExists V ∧ SomethingIsTrue V :=
@@ -228,16 +257,31 @@ theorem nothingExists_has_model :
       existsAt_of_trueAt_existence := fun _ _ h => Bool.false_ne_true h },
     fun _ h => h, fun _ => true, rfl⟩
 
-/-- "Whatever exists, exists at every possible world" has a model in which
-something exists and the premise from existence to truth holds. -/
+/-- "No existence fact is contingent" has a model in which something exists,
+whatever exists does so at every possible world, and the premise from
+existence to truth holds. -/
 theorem noContingentExistence_has_model :
     ∃ V : Vocabulary Bool Bool (Bool → Bool) Unit,
-      NoContingentExistence V ∧ SomethingExists V ∧ ExistenceFactsTrue V :=
+      NoContingentExistenceFact V ∧ NoContingentExistence V ∧ SomethingExists V ∧
+        ExistenceFactsTrue V :=
   ⟨{ base with
       existsAt := fun _ _ => True
       existence := fun _ _ => true
       existsAt_of_trueAt_existence := fun _ _ _ => trivial },
-    fun _ _ _ _ => trivial, ⟨true, trivial⟩, fun _ _ _ => rfl⟩
+    fun _ ⟨_, _, _, hn⟩ => hn rfl, fun _ _ _ _ => trivial, ⟨true, trivial⟩, fun _ _ _ => rfl⟩
+
+/-- Without the premise from existence to truth, a contingent existence fact
+and "whatever exists, exists at every possible world" hold together: the thing
+exists at both worlds and its existence fact is true at one only. So for
+whoever denies the premise the two are not answers to one question. -/
+theorem contingent_fact_without_contingent_thing :
+    ∃ V : Vocabulary Bool Bool (Bool → Bool) Unit,
+      SomeContingentExistence V ∧ NoContingentExistence V ∧ ¬ ExistenceFactsTrue V :=
+  ⟨{ base with
+      existsAt := fun _ _ => True
+      existsAt_of_trueAt_existence := fun _ _ _ => trivial },
+    ⟨true, rfl, false, trivial, Bool.false_ne_true⟩, fun _ _ _ _ => trivial,
+    fun h => Bool.false_ne_true (h false true trivial)⟩
 
 /-- "Nothing changes" has a model in which something exists. -/
 theorem nothingChanges_has_model :
