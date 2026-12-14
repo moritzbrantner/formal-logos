@@ -1,0 +1,23 @@
+{
+  "id": "e8ef7ff4-95dd-479e-a21b-1da6673c1b62",
+  "label": "Every existence fact that could have failed has an ancestor of the two named kinds (floor)",
+  "paraphrase": "Every existence fact that is contingent at the actual world, in the sense of FACT_VERSUS_BEARER_CONTINGENCY_3, has among its ancestors by EXPLAINS_3 the existence fact of a thing that is CONCRETE_AND_ABSTRACT_10 or another contingent existence fact. Stated in the floor vocabulary. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.ContingentExistenceHasAncestor",
+  "definition_ids": [
+    "2cf2fe1c-6b6e-4f27-83ad-463b00c4cff9",
+    "c4da15f4-d46d-42e5-946d-3a212354888f",
+    "3ed3ddd8-4317-4181-bf4a-43aaddef3377",
+    "a7a55ac5-6f04-4528-972a-1bcba98207d3",
+    "4cb662c4-152e-4ca7-a64a-9b6e67c8fbe3",
+    "33ac209a-4c9a-41a8-b7fd-a5783c007f83",
+    "60d480ce-9ba5-4f0e-ac71-da30cacd58dd",
+    "b0899a74-8995-4714-82f8-ba87e2cb4157"
+  ],
+  "disambiguation_ids": [
+    "463466e2-a5cc-556c-bbb0-025eb24e4cf1",
+    "a61d3807-50e9-595e-9011-9123fd606a4b",
+    "aeac9815-e863-4c42-b7be-89602a40ef61",
+    "623ddbf6-9683-5361-bae4-e348a00ec680",
+    "d62cd674-9ae4-564a-8016-13d11ba0c407"
+  ]
+}

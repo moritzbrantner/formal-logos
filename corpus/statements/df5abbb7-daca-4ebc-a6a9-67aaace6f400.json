@@ -1,0 +1,19 @@
+{
+  "id": "df5abbb7-daca-4ebc-a6a9-67aaace6f400",
+  "label": "No content is TRUE_8 at the actual world of the floor vocabulary",
+  "paraphrase": "No content is true: no content is TRUE_8 at the actual world. The rival of the statement that some content is true. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "lean_declaration": "TruthCore.Floor.NothingIsTrue",
+  "definition_ids": [
+    "14151ca5-e5aa-496a-8dba-e80035549b80",
+    "33ac209a-4c9a-41a8-b7fd-a5783c007f83",
+    "b0899a74-8995-4714-82f8-ba87e2cb4157"
+  ],
+  "disambiguation_ids": [
+    "d62cd674-9ae4-564a-8016-13d11ba0c407"
+  ],
+  "connection_plan": {
+    "target_statement_id": "c425f0c5-6c3f-5115-ba04-3e61bd049e3b",
+    "missing_bridge": "A premise that carries a statement about the truth of contents to Lean's own propositions: for the contents concerned, the rule from 'p is TRUE_8' to p, and the reading of NEGATION_3 as NEGATION_1 on them. With it this statement bears on non-contradiction as c425f0c5 states it.",
+    "blocker": "No record states that rule for the floor vocabulary. Whoever holds that no content is TRUE_8 denies its converse, and the question of non-contradiction is queued on the board (docs/investigation.json)."
+  }
+}

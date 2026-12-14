@@ -1,6 +1,8 @@
 import { expect, test } from "bun:test";
+import { readdirSync, readFileSync } from "node:fs";
+import path from "node:path";
 import {
-  LEVEL_NAMES, meaningReport, nextQuestions, problems, resolveRecord, tally, testsProved,
+  LEVEL_NAMES, meaningReport, nextQuestions, problems, resolveRecord, restatedReport, tally, testsProved,
   type Facts, type Investigation, type RecordIndex,
 } from "./investigation";
 import { getFacts, getInvestigation, getMethodText, getRecordIndex } from "./investigation-data";
@@ -113,8 +115,39 @@ test("the recorded investigation is coherent with the corpus and the method", ()
   expect(counts.meaningInLean).toBe(states.filter((state) => state === "in Lean").length);
   expect(counts.meaningInLean + counts.meaningByTag).toBeLessThanOrEqual(counts.meaningTotal);
   expect(counts.accepted + counts.blocked + counts.tied + counts.assumed + counts.queued).toBe(data.questions.length);
+  // A term with declarations in the floor vocabulary is restated there, and Lean's
+  // report bears the restatement out: each listed statement uses the sense's declaration.
+  for (const row of data.meaning) {
+    if (row.vocabulary?.length) expect([row.term, restatedReport(row, corpusFacts)]).toEqual([row.term, { state: "in Lean", missing: [], byTag: [] }]);
+  }
   // The level names shown on the pages are the ones the binding method defines.
   const method = parseMarkdown(getMethodText());
   const levels = method.find((block) => block.kind === "table" && plainText(block.head[0]) === "Level");
   expect(levels?.kind === "table" && levels.rows.map((row) => plainText(row[1]))).toEqual([...LEVEL_NAMES]);
+});
+
+test("the record of each primitive of the floor vocabulary says what its Lean doc comment says", () => {
+  const root = path.resolve(import.meta.dir, "../../../..");
+  const lean = readFileSync(path.join(root, "TruthCore/Floor/Vocabulary.lean"), "utf8");
+  const flat = (text: string) => text.replaceAll("`", "").replace(/\s+/g, " ").trim();
+  const items = (text: string) => flat(text).split(";").map((item) => item.trim().replace(/\.$/, "")).filter(Boolean);
+  const records = new Map<string, { formal_gap?: { meaning: string; examples: string[]; exclusions: string[]; open_obligations: string[] } }>();
+  for (const file of readdirSync(path.join(root, "corpus/definitions")).filter((name) => name.endsWith(".json"))) {
+    const record = JSON.parse(readFileSync(path.join(root, "corpus/definitions", file), "utf8"));
+    if (record.lean_declaration?.startsWith("TruthCore.Floor.Vocabulary.")) records.set(record.lean_declaration.split(".").pop(), record);
+  }
+  const fields = [...lean.matchAll(/\/-- \*\*[^*]+\.\*\* ([^]*?)-\/\n  (\w+) :/g)];
+  expect(fields.length).toBeGreaterThan(10);
+  expect([...records.keys()].sort()).toEqual(fields.map((field) => field[2]).sort());
+  const lower = (list: string[]) => list.map((item) => flat(item).replace(/\.$/, "").toLowerCase());
+  for (const [, comment, name] of fields) {
+    const [meaning, afterMeaning] = comment.split("Examples:");
+    const [examples, afterExamples] = afterMeaning.split("Excludes:");
+    const [exclusions, notAssumed] = afterExamples.split("Not assumed:");
+    const gap = records.get(name)?.formal_gap;
+    expect([name, gap?.meaning]).toEqual([name, flat(meaning)]);
+    expect([name, lower(gap?.examples ?? [])]).toEqual([name, lower(items(examples))]);
+    expect([name, lower(gap?.exclusions ?? [])]).toEqual([name, lower(items(exclusions))]);
+    expect([name, lower(gap?.open_obligations ?? [])]).toEqual([name, lower(items(notAssumed).map((item) => `Not assumed: ${item}`))]);
+  }
 });

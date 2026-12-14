@@ -1,0 +1,19 @@
+{
+  "id": "6cb32aa4-ce24-4da9-a13c-33e9ddbbad89",
+  "label": "No agent has a REASON_5 to believe any content (floor vocabulary)",
+  "paraphrase": "No agent has a REASON_5 to believe any content: nothing that is called a reason counts in support of any belief. The error theory about reasons says more, that nothing counts in support of any belief at all; this is the part of it about what is called a reason. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "lean_declaration": "TruthCore.Floor.NoFavouringReasons",
+  "definition_ids": [
+    "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+    "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+    "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f"
+  ],
+  "disambiguation_ids": [
+    "a61d3807-50e9-595e-9011-9123fd606a4b"
+  ],
+  "connection_plan": {
+    "target_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+    "missing_bridge": "The implications from REASON_6 to REASON_5 and from REASON_5 to REASON_4 (`TruthCore.Floor.thereAreFavouringReasons_of_normative`, `thereAreReasons_of_favouring`, `noFavouringReasons_of_noReasons`, `noNormativeReasons_of_noFavouringReasons`), registered as arguments that relate this statement to the statements in the thin sense.",
+    "blocker": "The theorems are proved in TruthCore/Floor/Vocabulary.lean and are not yet registered as results with a frozen Challenge."
+  }
+}

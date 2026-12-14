@@ -1,0 +1,9 @@
+{
+  "id": "f2282d15-a171-41f1-91f3-5977567528e2",
+  "label": "REASON_6: NormativeReason V a p, in the floor vocabulary: a REASON_5 that favours irreducibly",
+  "term": "epistemic reason (floor vocabulary: irreducibly normative sense)",
+  "definition": "`NormativeReason V a p`: a has a REASON_5 to believe p, and that support is not reducible to descriptive facts. REASON_6 is defined in Lean as `FavouringReason V a p ∧ V.irreducible a p`.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). Defined in Lean from the primitives of TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.NormativeReason"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "75eb609f-7f4a-4d1d-aeef-269667b69187",
+  "label": "MEANINGFUL_4, in the floor vocabulary: the content p says something",
+  "term": "meaningful (floor vocabulary: says something)",
+  "definition": "`V.meaningful p`: the content p says something. MEANINGFUL_4 is a primitive of the floor vocabulary: the sense of which a criterion of meaning is offered as an account. It is a predicate, where the declaration of MEANINGFUL_2 is the verification principle, a thesis about that predicate. It is neither a verdict of a criterion (MEANINGFUL_1) nor MEANINGFUL_3.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). The meaning sentence, examples, exclusions and what is not assumed are those of the doc comment of the field in TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.Vocabulary.meaningful",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "meaningful p: the content p says something. The sense of which a criterion of meaning, such as the verification principle, is offered as an account.",
+    "examples": [
+      "\"snow is white\".",
+      "\"snow is green\"."
+    ],
+    "exclusions": [
+      "A string of words in no order, such as \"green the of quickly\"."
+    ],
+    "open_obligations": [
+      "Not assumed: any criterion of meaning.",
+      "Not assumed: that a meaningful content is true or false."
+    ]
+  }
+}

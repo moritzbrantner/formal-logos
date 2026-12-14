@@ -1,0 +1,9 @@
+{
+  "id": "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+  "label": "REASON_5: FavouringReason V a p, in the floor vocabulary: a REASON_4 that favours belief",
+  "term": "epistemic reason (floor vocabulary: favouring sense)",
+  "definition": "`FavouringReason V a p`: a has a REASON_4 to believe p, and what a has counts in support of a believing p (FAVOURS_1). REASON_5 is defined in Lean as `V.reason a p ∧ V.favours a p`. Support where nothing is called a reason is not a reason in this sense.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). Defined in Lean from the primitives of TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.FavouringReason"
+}

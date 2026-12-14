@@ -5,7 +5,11 @@
   "term": "reason",
   "sense_definition_ids": [
     "179d4557-bda1-59c4-938a-b91e9974a27f",
-    "02c59c61-4cd1-5698-9338-e4a37ebf71f4"
+    "02c59c61-4cd1-5698-9338-e4a37ebf71f4",
+    "c4da15f4-d46d-42e5-946d-3a212354888f",
+    "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+    "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+    "f2282d15-a171-41f1-91f3-5977567528e2"
   ],
   "resolution": "Reason is read ontically (DEF-PSR-STRENGTH-REASON, a reason why a fact obtains) in every PSR, brute-truth and explained clause, and epistemically (DEF-EPISTEMIC-SUPPORT, a reason to accept a claim) in every supported, honored and demanded clause. The results do not pass from one to the other: the consistent critic has a supported brute root and an explained unsupported event. A passage from one to the other occurs only through a bridge listed as an explicit hypothesis (DEF-EPISTEMIC-ONTIC-BRIDGES).",
   "term_label": "REASON",
@@ -21,6 +25,30 @@
       "label": "REASON_2",
       "definition_id": "02c59c61-4cd1-5698-9338-e4a37ebf71f4",
       "lean_declaration": "TruthCore.Explanation.PSRSelfApplication.Supported"
+    },
+    {
+      "id": "dcde80bd-aef8-4241-8da0-dcd93f32e0b3",
+      "label": "REASON_3",
+      "definition_id": "c4da15f4-d46d-42e5-946d-3a212354888f",
+      "lean_declaration": "TruthCore.Floor.Vocabulary.explains"
+    },
+    {
+      "id": "7b0d5ea5-bfae-4bce-b78c-12a1fef60113",
+      "label": "REASON_4",
+      "definition_id": "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+      "lean_declaration": "TruthCore.Floor.Vocabulary.reason"
+    },
+    {
+      "id": "90a6e0a9-6ee8-4bf8-82b4-1610868b1ead",
+      "label": "REASON_5",
+      "definition_id": "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+      "lean_declaration": "TruthCore.Floor.FavouringReason"
+    },
+    {
+      "id": "34bca527-c666-421c-ba65-6c46de354897",
+      "label": "REASON_6",
+      "definition_id": "f2282d15-a171-41f1-91f3-5977567528e2",
+      "lean_declaration": "TruthCore.Floor.NormativeReason"
     }
   ]
 }

@@ -5,7 +5,8 @@
   "term": "explains (admitted reason; strictly sufficing reason)",
   "sense_definition_ids": [
     "179d4557-bda1-59c4-938a-b91e9974a27f",
-    "82ff401e-5108-592e-925a-66f6833981d6"
+    "82ff401e-5108-592e-925a-66f6833981d6",
+    "c4da15f4-d46d-42e5-946d-3a212354888f"
   ],
   "resolution": "Every use of 'explains' in BranchCosts and the condition clauses of RootExposure is admission as a reason. Strict sufficiency is a separate named relation. The first clause of BranchCosts fires only on strict sufficiency; ground admits a necessary reason for a contingent target without it. So the collapse argument cannot pass from 'the necessary act explains the effect' to 'the act necessitates the effect' without a premise, and ground's admitted reason excludes no rival world, so a reply that drops strict sufficiency there has not supplied contrast by that reason. Which sense a source or worldview intends is not decided here.",
   "term_label": "EXPLAINS",
@@ -21,6 +22,12 @@
       "label": "EXPLAINS_2",
       "definition_id": "82ff401e-5108-592e-925a-66f6833981d6",
       "lean_declaration": "TruthCore.Modal.SimplicityCollapse.Necessitates"
+    },
+    {
+      "id": "bb2c774e-82e6-4fd4-9d27-8adac6ebddef",
+      "label": "EXPLAINS_3",
+      "definition_id": "c4da15f4-d46d-42e5-946d-3a212354888f",
+      "lean_declaration": "TruthCore.Floor.Vocabulary.explains"
     }
   ]
 }

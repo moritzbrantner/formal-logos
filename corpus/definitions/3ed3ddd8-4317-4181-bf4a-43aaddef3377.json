@@ -1,0 +1,9 @@
+{
+  "id": "3ed3ddd8-4317-4181-bf4a-43aaddef3377",
+  "label": "FACT_VERSUS_BEARER_CONTINGENCY_3: a content TRUE_8 at w and not at some world possible for w (floor)",
+  "term": "contingent (floor vocabulary: of a content at a world)",
+  "definition": "`Contingent V w p`: the content p is TRUE_8 at w and not TRUE_8 at some world possible relative to w. FACT_VERSUS_BEARER_CONTINGENCY_3 is contingency of a content, defined in Lean from the primitives of the floor vocabulary as `V.trueAt w p ∧ ∃ v, V.access w v ∧ ¬ V.trueAt v p`. It is FACT_VERSUS_BEARER_CONTINGENCY_1 stated with the primitives of the vocabulary, and `TruthCore.Floor.Adapters.contingent_iff` proves the two the same at the arena built from a vocabulary. It is not contingency of a bearer (FACT_VERSUS_BEARER_CONTINGENCY_2): `TruthCore.Floor.contingent_existence_iff` relates the two only under a further premise of the floor.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). Defined in Lean from the primitives of TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.Contingent"
+}

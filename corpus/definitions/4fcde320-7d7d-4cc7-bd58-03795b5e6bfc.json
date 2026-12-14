@@ -1,0 +1,9 @@
+{
+  "id": "4fcde320-7d7d-4cc7-bd58-03795b5e6bfc",
+  "label": "False at a world, in the floor vocabulary: FalseAt V w p, the NEGATION_3 of p is TRUE_8 at w",
+  "term": "false at a world (floor vocabulary)",
+  "definition": "`FalseAt V w p`: the NEGATION_3 of the content p is TRUE_8 at w. Defined in Lean as `V.trueAt w (V.neg p)`. Falsity is not defined as the absence of truth, so a content may be neither TRUE_8 nor false, or both.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). Defined in Lean from the primitives of TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.FalseAt"
+}

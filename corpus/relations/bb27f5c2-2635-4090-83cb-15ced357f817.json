@@ -1,0 +1,10 @@
+{
+  "id": "bb27f5c2-2635-4090-83cb-15ced357f817",
+  "label": "Floor: a brute contingent existence alternative to floor: contingent existence has an ancestor",
+  "subject_kind": "statement",
+  "subject_id": "a2da89b1-b958-461e-a2f3-c6fb9f28ef5d",
+  "predicate": "alternative_to",
+  "object_kind": "statement",
+  "object_id": "e8ef7ff4-95dd-479e-a21b-1da6673c1b62",
+  "note": "Stronger than the denial: `TruthCore.Floor.ancestryGap_of_brute`. `TruthCore.Floor.Models.bruteContingentExistence_has_model` shows that the vocabulary does not refute it."
+}

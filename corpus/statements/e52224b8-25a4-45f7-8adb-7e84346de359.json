@@ -1,0 +1,13 @@
+{
+  "id": "e52224b8-25a4-45f7-8adb-7e84346de359",
+  "label": "Nothing is MOTION_4 in any respect (floor vocabulary)",
+  "paraphrase": "Nothing is moved in the sense of MOTION_4: no thing is in the course of a reduction from potency to act in any respect. The rival of the statement that something is moved. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "lean_declaration": "TruthCore.Floor.NothingIsMoved",
+  "definition_ids": [
+    "580ff397-cb66-4f73-b57d-29151bb91047"
+  ],
+  "disambiguation_ids": [
+    "784f3293-6601-5730-a89a-c0b84d8d8b57",
+    "a59fd0ac-f276-528d-8dc3-c3eddd331ac7"
+  ]
+}

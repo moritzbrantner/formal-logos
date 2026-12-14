@@ -6,7 +6,8 @@
   "sense_definition_ids": [
     "7ed3d53e-7b11-4239-8f02-81a841020f89",
     "b3b4e279-e1cf-4e54-a999-80c5bb5a43cc",
-    "f3777d41-654c-4238-bead-19c84ae79465"
+    "f3777d41-654c-4238-bead-19c84ae79465",
+    "05c2f94c-8445-407b-908c-f38933ad3e6f"
   ],
   "resolution": "EXISTS_1 ranges over candidates satisfying P without an actuality guard; EXISTS_2 requires the same witness to satisfy ex at the selected world and P. Distinct inductive proposition types have witness-bearing constructors, not opaque flags or Box aliases. The world-indexed existence predicate remains primitive. The empty-extension control separates a candidate domain that has a member from actual existence. Existing modal embeddings inline these two formulas; their Box operator does not define either quantifier. RootFacts already supplies actual existence in ExistenceSenseRoute; that certified result is unchanged. No implication from ExistsAt to InAct at esse is supplied. Existing source-navigation context retained: Scott AFP GoedelGod.thy T3/C2 uses the domain reading (DEF-QML-KB-NECESSITY); GoedelVariantHOML1.thy Ax4, NecExist, Th2/Th3 uses the ex-guarded reading (DEF-HOML-ACTUALIST-NECESSITY). Property quantifiers carry no actuality guard in both. The new dedicated definitions are analyst interpretations, not new source attribution. EXISTS_3 (`SomeExistent`) says that the supplied predicate `ExistsIn`, which has no world index, has a member; statements 43253cd8 and 82441670 use it. Its formula is that of EXISTS_1 with `ExistsIn` as the condition, and with `ExistsIn` read as ex at one fixed world it says what EXISTS_2 says there with a trivial condition. No Lean lemma records either relation, so no argument passes between EXISTS_3 and the other two senses without a bridge premise.",
   "term_label": "EXISTS",
@@ -28,6 +29,12 @@
       "label": "EXISTS_3",
       "definition_id": "f3777d41-654c-4238-bead-19c84ae79465",
       "lean_declaration": "TruthCore.Logic.AssertionRetorsion.SomeExistent"
+    },
+    {
+      "id": "1c00cc68-dc4e-4d81-9bfd-b47dd8d9bbb4",
+      "label": "EXISTS_4",
+      "definition_id": "05c2f94c-8445-407b-908c-f38933ad3e6f",
+      "lean_declaration": "TruthCore.Floor.Vocabulary.existsAt"
     }
   ],
   "definition_ids": [

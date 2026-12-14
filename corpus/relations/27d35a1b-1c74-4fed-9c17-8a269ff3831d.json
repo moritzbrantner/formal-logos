@@ -1,0 +1,10 @@
+{
+  "id": "27d35a1b-1c74-4fed-9c17-8a269ff3831d",
+  "label": "Floor: some content is true logically equivalent to older some content is absolutely true",
+  "subject_kind": "statement",
+  "subject_id": "0bfa281e-c810-419a-8b2f-47e093680c3f",
+  "predicate": "logically_equivalent_to",
+  "object_kind": "statement",
+  "object_id": "f625ad83-909e-52e2-b74a-92b0725c1629",
+  "note": "Over a floor vocabulary V, with the older statement taken at a truth semantics whose unindexed truth is truth at V's actual world, whatever its truth for an agent: `TruthCore.Floor.Adapters.somethingIsTrue_iff`, by unfolding. Two presentations of one statement, not independent evidence."
+}

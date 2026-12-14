@@ -1,0 +1,24 @@
+{
+  "id": "66670a6a-4db6-447c-80b8-ed5a747303c2",
+  "label": "CHANGE_4: V.changes x, in the floor vocabulary: x varies in some characteristic, quality or relation",
+  "term": "change (floor vocabulary: any variation)",
+  "definition": "`V.changes x`: x varies in some characteristic, quality or relation. CHANGE_4 is the general sense of change as a primitive of the floor vocabulary. It has the meaning of CHANGE_2 and differs from it in what carries it: it is a field of the one structure the floor's statements take as their parameter, so two statements that use it use the same predicate. It is neither A-series change (CHANGE_1) nor reduction from potency to act (CHANGE_3, CHANGE_5). `TruthCore.Floor.Adapters.somethingChanges_iff` and `nothingChanges_iff` prove the CHANGE_2 statements, taken at this predicate, the same as the floor's statements.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). The meaning sentence, examples, exclusions and what is not assumed are those of the doc comment of the field in TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.Vocabulary.changes",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "changes x: at the actual world, x varies in some characteristic, quality or relation. The general sense.",
+    "examples": [
+      "A leaf turning yellow.",
+      "One thought following another in a mind."
+    ],
+    "exclusions": [
+      "A difference between two things, such as seven being less than eight."
+    ],
+    "open_obligations": [
+      "Not assumed: that change needs a real past, present and future.",
+      "Not assumed: that whatever changes is moved."
+    ]
+  }
+}

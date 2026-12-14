@@ -1,0 +1,10 @@
+{
+  "id": "591b4c92-7cb7-404c-9af4-25782cacaeda",
+  "label": "Floor: non-contradiction logically equivalent to older exclusion bridge for negation",
+  "subject_kind": "statement",
+  "subject_id": "be437d2f-7b9a-427a-a9b3-c6bbf769b470",
+  "predicate": "logically_equivalent_to",
+  "object_kind": "statement",
+  "object_id": "ea573dda-0023-5e8d-9c6f-e870704751a5",
+  "note": "Over a floor vocabulary V, with the older bridge taken at truth at V's actual world and V's negation: `TruthCore.Floor.Adapters.nonContradiction_iff`. Two presentations of one statement, not independent evidence."
+}

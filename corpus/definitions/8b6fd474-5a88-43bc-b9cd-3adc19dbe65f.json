@@ -1,0 +1,26 @@
+{
+  "id": "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f",
+  "label": "FAVOURS_1: V.favours a p, in the floor vocabulary: what a has counts in support of a believing p",
+  "term": "favours (floor vocabulary)",
+  "definition": "`V.favours a p`: what a has counts in support of a believing p. FAVOURS_1 is a primitive of the floor vocabulary. That anything stands in this relation to any belief, and whether the relation can be reduced to descriptive facts, is not assumed.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). The meaning sentence, examples, exclusions and what is not assumed are those of the doc comment of the field in TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.Vocabulary.favours",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "favours a p: what a has counts in favour of a believing p.",
+    "examples": [
+      "Seeing rain, for believing that it rains, on the view of whoever grants that anything favours a belief."
+    ],
+    "exclusions": [
+      "Merely causing the belief.",
+      "A reward for holding it."
+    ],
+    "open_obligations": [
+      "Not assumed: that anything favours any belief.",
+      "Not assumed: that favouring is conclusive.",
+      "Not assumed: that making a belief more likely true is counting in favour of it.",
+      "Not assumed: that favouring can or cannot be reduced to descriptive facts."
+    ]
+  }
+}

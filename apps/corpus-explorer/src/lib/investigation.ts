@@ -38,10 +38,16 @@ export type MeaningUse = { sense: string; statements: string[] };
  * where the records agree: what is written by hand can lower a state and never
  * raise it. `challenged` records an independent review of the row.
  * `vocabulary` names the term's declarations in the floor vocabulary
- * (`TruthCore.Floor`); it does not enter the state, which is about the recorded
- * statements.
+ * (`TruthCore.Floor`). `restated` lists the term's senses in that vocabulary
+ * with the floor statements restated in them. Neither enters the state, which
+ * is about the statements the verdicts rest on; the restatement has its own
+ * computed state (`restatedReport`), and `restated_challenged` says whether an
+ * independent review has read it.
  */
-export type MeaningRow = { term: string; uses: MeaningUse[]; vocabulary?: string[]; caveats?: string[]; challenged: boolean; note: string };
+export type MeaningRow = {
+  term: string; uses: MeaningUse[]; vocabulary?: string[]; restated?: MeaningUse[]; restated_challenged?: boolean;
+  caveats?: string[]; challenged: boolean; note: string;
+};
 /** A proof a verdict relies on: verified results by record, or Lean theorems by qualified name. */
 export type Proved = { text: string; records: string[]; theorems?: string[]; used_by: string };
 export type LandscapeEntry = { date: string; title: string; change: string; source: string };
@@ -84,7 +90,7 @@ export function resolveRecord(index: RecordIndex, prefix: string): RecordRef | s
 export function allRecordPrefixes(data: Investigation) {
   return [
     ...data.questions.flatMap((question) => question.answers.flatMap((answer) => answer.records)),
-    ...data.meaning.flatMap((row) => row.uses.flatMap((use) => [use.sense, ...use.statements])),
+    ...data.meaning.flatMap((row) => [...row.uses, ...(row.restated ?? [])].flatMap((use) => [use.sense, ...use.statements])),
     ...data.proved.flatMap((row) => row.records),
   ];
 }
@@ -144,6 +150,11 @@ export function meaningReport(row: MeaningRow, facts: Facts): { state: MeaningSt
     }
   }
   return { state: missing.length ? "open" : byTag.length ? "by tag" : "in Lean", missing, byTag };
+}
+
+/** The state of the term as restated in the floor vocabulary, by the same test; none when it is not restated. */
+export function restatedReport(row: MeaningRow, facts: Facts) {
+  return row.restated?.length ? meaningReport({ ...row, uses: row.restated, caveats: [] }, facts) : undefined;
 }
 
 /** The tests of a queue item that a Lean theorem settles. */
@@ -218,6 +229,8 @@ export function tally(data: Investigation, facts: Facts) {
     meaningInLean: data.meaning.filter((row) => meaningReport(row, facts).state === "in Lean").length,
     meaningByTag: data.meaning.filter((row) => meaningReport(row, facts).state === "by tag").length,
     meaningTotal: data.meaning.length,
+    restatedInLean: data.meaning.filter((row) => restatedReport(row, facts)?.state === "in Lean").length,
+    restatedChallenged: data.meaning.filter((row) => row.restated?.length && row.restated_challenged).length,
   };
 }
 

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 import { InvestigationNav, Mark, QuestionCard, Records } from "@/components/investigation";
 import Link from "@/components/link";
-import { meaningReport, type MeaningState } from "@/lib/investigation";
+import { meaningReport, restatedReport, type MeaningState } from "@/lib/investigation";
 import { getFacts, getInvestigation, getRecordIndex, resolveAll } from "@/lib/investigation-data";
 import { sourceUrl } from "@/lib/site-state";
 
@@ -21,7 +21,7 @@ export default function FloorPage() {
   const resolve = (prefixes: string[]) => resolveAll(index, prefixes);
   const inGroup = (prefix: string) => data.questions.filter((question) => question.group.startsWith(prefix));
   const facts = getFacts();
-  const terms = data.meaning.map((row) => ({ row, ...meaningReport(row, facts) }));
+  const terms = data.meaning.map((row) => ({ row, restated: restatedReport(row, facts), ...meaningReport(row, facts) }));
   const count = (state: MeaningState) => terms.filter((term) => term.state === state).length;
   return <article className="[overflow-wrap:anywhere]">
     <h1 className="font-serif text-4xl">The floor</h1>
@@ -45,7 +45,7 @@ export default function FloorPage() {
           <th className="border-b border-[var(--line-strong)] py-2 pr-4 font-medium">What holds or is missing</th>
           <th className="border-b border-[var(--line-strong)] py-2 font-medium">Definition</th>
         </tr></thead>
-        <tbody>{MEANING_ORDER.flatMap((state) => terms.filter((term) => term.state === state)).map(({ row, missing, state }) => <tr key={row.term}>
+        <tbody>{MEANING_ORDER.flatMap((state) => terms.filter((term) => term.state === state)).map(({ row, missing, state, restated }) => <tr key={row.term}>
           <td className="border-b border-[var(--line)] py-2 pr-4 align-top font-medium">{row.term}</td>
           <td className="border-b border-[var(--line)] py-2 pr-4 align-top">
             <span className="inline-flex items-center gap-2 whitespace-nowrap">
@@ -57,6 +57,10 @@ export default function FloorPage() {
             {row.note}
             {row.vocabulary?.length ? <span className="mt-1 block text-xs text-[var(--muted)]">in the floor vocabulary: <span className="font-mono">{row.vocabulary.map((name) => name.replace("TruthCore.Floor.", "")).join(", ")}</span></span> : null}
             {missing.length ? <ul className="mt-1 list-disc pl-5">{missing.map((item) => <li key={item}>{item}</li>)}</ul> : null}
+            {restated ? <span className="mt-1 block text-xs text-[var(--muted)]">
+              restated in the floor vocabulary: {restated.state}, {row.restated_challenged ? "challenged" : "not yet challenged"}
+              {restated.missing.length ? `; ${restated.missing.join("; ")}` : ""}
+            </span> : null}
           </td>
           <td className="border-b border-[var(--line)] py-2 align-top">
             <Records refs={resolve(row.uses.map((use) => use.sense))} />

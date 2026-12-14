@@ -1,0 +1,10 @@
+{
+  "id": "e5095225-4ee8-486b-bce9-3effa2b688cd",
+  "label": "Floor: no content is true alternative to floor: some content is true",
+  "subject_kind": "statement",
+  "subject_id": "df5abbb7-daca-4ebc-a6a9-67aaace6f400",
+  "predicate": "alternative_to",
+  "object_kind": "statement",
+  "object_id": "0bfa281e-c810-419a-8b2f-47e093680c3f",
+  "note": "The denial: `TruthCore.Floor.nothingIsTrue_iff`. `TruthCore.Floor.Models.nothingIsTrue_has_model` shows that the vocabulary does not refute it, in a model where something exists."
+}

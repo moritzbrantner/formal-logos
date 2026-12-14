@@ -1,0 +1,12 @@
+{
+  "id": "fb8104e1-cd52-4b3c-a474-00c8c19d5b06",
+  "label": "Some agent has a REASON_4 to believe some content (floor vocabulary)",
+  "paraphrase": "There are epistemic reasons in the thin sense: some agent has a REASON_4 to believe some content. Stated in the floor vocabulary. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.ThereAreReasons",
+  "definition_ids": [
+    "2cbd4deb-1c38-49db-8031-b07c33b4962a"
+  ],
+  "disambiguation_ids": [
+    "a61d3807-50e9-595e-9011-9123fd606a4b"
+  ]
+}

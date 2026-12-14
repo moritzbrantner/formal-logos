@@ -1,0 +1,10 @@
+{
+  "id": "fbf2ea88-f4c4-4bd3-8a4e-08bdc524c0f8",
+  "label": "Floor: something changes logically equivalent to older something changes",
+  "subject_kind": "statement",
+  "subject_id": "b551b3f5-b7ee-4164-9cfd-87380a79f53f",
+  "predicate": "logically_equivalent_to",
+  "object_kind": "statement",
+  "object_id": "bef22027-4f6d-5722-9597-e4dec273ebdd",
+  "note": "Over a floor vocabulary V, with the older statement's free predicate taken to be V.changes: `TruthCore.Floor.Adapters.somethingChanges_iff`, by unfolding. Two presentations of one statement, not independent evidence."
+}

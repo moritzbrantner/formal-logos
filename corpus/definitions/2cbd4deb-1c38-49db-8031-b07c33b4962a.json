@@ -1,0 +1,24 @@
+{
+  "id": "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+  "label": "REASON_4: V.reason a p, in the floor vocabulary: a is said to have a reason to believe p",
+  "term": "epistemic reason (floor vocabulary: thin sense)",
+  "definition": "`V.reason a p`: a is in a situation in which ordinary talk says that a has a reason to believe p. REASON_4 is the thin sense of an epistemic reason as a primitive of the floor vocabulary. Whether that talk is correct, and whether what a has counts in support of believing, is not said. It is a relation, where the older thin sense is declared by the claim that such a relation has an instance. It is not a reason why (REASON_1, REASON_3).",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). The meaning sentence, examples, exclusions and what is not assumed are those of the doc comment of the field in TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.Vocabulary.reason",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "reason a p: a is in a situation in which ordinary talk says that a has a reason to believe p: a has evidence, an indication or an argument. Whether that talk is correct, and whether what a has counts in favour of believing, is not said.",
+    "examples": [
+      "A person who sees a wet street, and the content that it rained."
+    ],
+    "exclusions": [
+      "A reason to want p to be true."
+    ],
+    "open_obligations": [
+      "Not assumed: that what is called a reason favours belief.",
+      "Not assumed: that it is conclusive.",
+      "Not assumed: that it is correct."
+    ]
+  }
+}

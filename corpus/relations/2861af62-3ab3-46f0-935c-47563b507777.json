@@ -1,0 +1,10 @@
+{
+  "id": "2861af62-3ab3-46f0-935c-47563b507777",
+  "label": "Floor: nothing changes logically equivalent to older no candidate changes",
+  "subject_kind": "statement",
+  "subject_id": "934e0fdc-35ef-4c42-81eb-f97092faf36c",
+  "predicate": "logically_equivalent_to",
+  "object_kind": "statement",
+  "object_id": "cc003313-0847-5a43-85d1-e025f909f48f",
+  "note": "Over a floor vocabulary V, with the older statement's free predicate taken to be V.changes: `TruthCore.Floor.Adapters.nothingChanges_iff`, by unfolding. Two presentations of one statement, not independent evidence."
+}

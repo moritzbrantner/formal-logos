@@ -1,0 +1,10 @@
+{
+  "id": "a62a9cbc-ba10-432a-997f-39f996bd05b9",
+  "label": "Floor: something exists logically equivalent to older some candidate exists",
+  "subject_kind": "statement",
+  "subject_id": "18b2e824-539a-42f5-a788-18ba2a53f2dd",
+  "predicate": "logically_equivalent_to",
+  "object_kind": "statement",
+  "object_id": "43253cd8-62be-4528-85e4-54806bd3fac0",
+  "note": "Over a floor vocabulary V, with the older statement's supplied predicate taken to be existence at V's actual world: `TruthCore.Floor.Adapters.somethingExists_iff`, by unfolding. Two presentations of one statement, not independent evidence."
+}

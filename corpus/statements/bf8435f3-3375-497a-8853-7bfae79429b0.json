@@ -1,0 +1,19 @@
+{
+  "id": "bf8435f3-3375-497a-8853-7bfae79429b0",
+  "label": "The NEGATION_3 of every MEANINGFUL_4 content is MEANINGFUL_4 (floor vocabulary)",
+  "paraphrase": "Meaning is closed under negation: the NEGATION_3 of every MEANINGFUL_4 content is MEANINGFUL_4. Stated in the floor vocabulary. Analyst formulation.",
+  "lean_declaration": "TruthCore.Floor.MeaningClosedUnderNegation",
+  "definition_ids": [
+    "75eb609f-7f4a-4d1d-aeef-269667b69187",
+    "2f754bd5-4f83-4933-92c0-e94419d9caea"
+  ],
+  "disambiguation_ids": [
+    "21cdb9e0-d4f0-5a57-8277-3345ec8c0fde",
+    "f71f07d2-95ba-4228-847b-ae0997e1c4bb"
+  ],
+  "connection_plan": {
+    "target_statement_id": "ee4ab504-c8fe-59bc-bc96-7cbeefed6410",
+    "missing_bridge": "Bivalence in the floor vocabulary covers only MEANINGFUL_4 contents, so it covers the NEGATION_3 of such a content only if meaning is closed under negation. With that and the rule between p and 'p is TRUE_8' for those contents, the question bears on excluded middle for the negated proposition. The older statements of closure are about a truth-conditional language (MEANINGFUL_3) with classical connectives; no adapter to them is proved.",
+    "blocker": "No record states the rule for the floor vocabulary, and the older statements of closure and the arguments on the verification principle that use them are themselves outside the root's typed component."
+  }
+}

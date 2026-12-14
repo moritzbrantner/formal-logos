@@ -1,0 +1,9 @@
+{
+  "id": "a89e8369-53bb-4bf2-b7f2-00c55e5ba232",
+  "label": "False simply, in the floor vocabulary: IsFalse V p, p is false at the actual world",
+  "term": "false simply (floor vocabulary)",
+  "definition": "`IsFalse V p`: the content p is false at the actual world (ACTUAL_WORLD_1): its NEGATION_3 is TRUE_8 there. Defined in Lean as `FalseAt V V.actual p`.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). Defined in Lean from the primitives of TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.IsFalse"
+}

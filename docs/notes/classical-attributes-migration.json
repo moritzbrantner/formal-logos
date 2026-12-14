@@ -977,11 +977,11 @@
       "path": "corpus/disambiguations/f71f07d2-95ba-4228-847b-ae0997e1c4bb.json",
       "status": "inspected",
       "classification": "bounded_inspection",
-      "finding": "2026-12-14 meaning-floor link repair: now linked from the excluded-middle statement; its resolution already says that statement uses NEGATION_1. Record read and left unchanged. No independent semantic review of this link yet.",
+      "finding": "Re-read 2026-12-14 (floor vocabulary records); prior reviewed digest 63f2bbe578d13b4aa0bf5b464e1b26e5756f625ccb9a9e43580b658fa1aec524. Appended only: sense NEGATION_3 (the floor vocabulary's negation of a content, TruthCore.Floor.Vocabulary.neg) with its sense_definition_ids entry. The resolution text and NEGATION_1 and NEGATION_2 are unchanged, and no scoped consumer links or uses NEGATION_3. 2026-12-14 meaning-floor link repair: now linked from the excluded-middle statement; its resolution already says that statement uses NEGATION_1. Record read and left unchanged. No independent semantic review of this link yet.",
       "before": {
         "sha256": "63f2bbe578d13b4aa0bf5b464e1b26e5756f625ccb9a9e43580b658fa1aec524"
       },
-      "reviewed_sha256": "63f2bbe578d13b4aa0bf5b464e1b26e5756f625ccb9a9e43580b658fa1aec524"
+      "reviewed_sha256": "cfee76263dd1acf1ecd0ac51b872b8deff800c28cbee5423b2b9c5995b995a44"
     }
   ],
   "limits": [

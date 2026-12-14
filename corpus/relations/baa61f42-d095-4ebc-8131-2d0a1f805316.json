@@ -1,0 +1,10 @@
+{
+  "id": "baa61f42-d095-4ebc-8131-2d0a1f805316",
+  "label": "Floor: contingent existence has an ancestor logically equivalent to older ancestry premise",
+  "subject_kind": "statement",
+  "subject_id": "e8ef7ff4-95dd-479e-a21b-1da6673c1b62",
+  "predicate": "logically_equivalent_to",
+  "object_kind": "statement",
+  "object_id": "a96fb7a4-e612-4e87-9df9-aee60b13bb3d",
+  "note": "Over a floor vocabulary V, with the older statement taken at the profile built from V, V's truth, existence facts and reasons, and V's actual world: `TruthCore.Floor.Adapters.contingentExistenceHasAncestor_iff`, by unfolding. Two presentations of one statement, not independent evidence."
+}

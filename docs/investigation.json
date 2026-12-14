@@ -579,6 +579,16 @@
         "TruthCore.Floor.Contingent",
         "TruthCore.Floor.Vocabulary.access"
       ],
+      "restated": [
+        {
+          "sense": "3ed3ddd8",
+          "statements": [
+            "f7ba231d",
+            "25d02b24"
+          ]
+        }
+      ],
+      "restated_challenged": false,
       "challenged": true,
       "note": "Defined in Lean: true here and false at some accessible world. One sibling record still carries three labels."
     },
@@ -610,6 +620,16 @@
         "TruthCore.Floor.Vocabulary.trueAt",
         "TruthCore.Floor.IsTrue"
       ],
+      "restated": [
+        {
+          "sense": "33ac209a",
+          "statements": [
+            "0bfa281e",
+            "df5abbb7"
+          ]
+        }
+      ],
+      "restated_challenged": false,
       "challenged": true,
       "note": "The unindexed truth predicate, a declared primitive with no rule from a content to its truth built in. Two further senses, truth as a substantive property and minimal truth, have no Lean declaration, and the question whether anything has the property of being true may need the first."
     },
@@ -628,6 +648,16 @@
         "TruthCore.Floor.Vocabulary.existsAt",
         "TruthCore.Floor.ExistsActually"
       ],
+      "restated": [
+        {
+          "sense": "05c2f94c",
+          "statements": [
+            "18b2e824",
+            "bf08ce3b"
+          ]
+        }
+      ],
+      "restated_challenged": false,
       "caveats": [
         "The declaration says that the supplied existence predicate has a member. The predicate itself is left open in Lean, so only the record says what existing means here."
       ],
@@ -648,6 +678,17 @@
       "vocabulary": [
         "TruthCore.Floor.Vocabulary.existence"
       ],
+      "restated": [
+        {
+          "sense": "a7a55ac5",
+          "statements": [
+            "f7ba231d",
+            "e8ef7ff4",
+            "288f9293"
+          ]
+        }
+      ],
+      "restated_challenged": false,
       "challenged": true,
       "note": "A declared primitive: the designated fact that an individual exists."
     },
@@ -664,6 +705,17 @@
       "vocabulary": [
         "TruthCore.Floor.Vocabulary.explains"
       ],
+      "restated": [
+        {
+          "sense": "c4da15f4",
+          "statements": [
+            "e8ef7ff4",
+            "af7ea293",
+            "a2da89b1"
+          ]
+        }
+      ],
+      "restated_challenged": false,
       "challenged": true,
       "note": "A declared primitive: admission as a reason."
     },
@@ -682,6 +734,16 @@
       "vocabulary": [
         "TruthCore.Floor.Vocabulary.changes"
       ],
+      "restated": [
+        {
+          "sense": "66670a6a",
+          "statements": [
+            "b551b3f5",
+            "934e0fdc"
+          ]
+        }
+      ],
+      "restated_challenged": false,
       "challenged": true,
       "note": "The general sense. The statements take the predicate as an open parameter, which is tagged with this sense. McTaggart's two theses together deny it in this same sense; Lean proves that step."
     },
@@ -699,6 +761,18 @@
       "vocabulary": [
         "TruthCore.Floor.Vocabulary.meaningful"
       ],
+      "restated": [
+        {
+          "sense": "75eb609f",
+          "statements": [
+            "bf8435f3",
+            "f9a61536",
+            "cd80b3b7",
+            "254aedfb"
+          ]
+        }
+      ],
+      "restated_challenged": false,
       "caveats": [
         "The definition's Lean declaration is the verification principle, a thesis about the term and not the term.",
         "Both statements also link a second sense of the term, having truth conditions."
@@ -722,6 +796,31 @@
         "TruthCore.Floor.FavouringReason",
         "TruthCore.Floor.NormativeReason"
       ],
+      "restated": [
+        {
+          "sense": "2cbd4deb",
+          "statements": [
+            "fb8104e1",
+            "84a42b9e"
+          ]
+        },
+        {
+          "sense": "115ca31b",
+          "statements": [
+            "74648dc0",
+            "6cb32aa4"
+          ]
+        },
+        {
+          "sense": "f2282d15",
+          "statements": [
+            "c5289e4a",
+            "ad5c865a",
+            "39510f84"
+          ]
+        }
+      ],
+      "restated_challenged": false,
       "caveats": [
         "The linked sense is thin: any relation called a reason. Streumer denies normative reasons only, so his position is not yet stated in his own sense.",
         "The definition's Lean declaration is the claim that reasons exist, a thesis about the term and not the term."
@@ -744,6 +843,18 @@
         "TruthCore.Floor.Vocabulary.neg",
         "TruthCore.Floor.FalseAt"
       ],
+      "restated": [
+        {
+          "sense": "2f754bd5",
+          "statements": [
+            "be437d2f",
+            "7ae576f6",
+            "cd80b3b7",
+            "254aedfb"
+          ]
+        }
+      ],
+      "restated_challenged": false,
       "caveats": [
         "The dialetheist's negation is not represented. The corpus has Lean's own negation, which excludes by its type, and an expressed negation that is a bare map in classical Lean. A negation under which a contradiction can hold without everything following is missing."
       ],
@@ -764,6 +875,16 @@
       "vocabulary": [
         "TruthCore.Floor.Vocabulary.concrete"
       ],
+      "restated": [
+        {
+          "sense": "4cb662c4",
+          "statements": [
+            "49086609",
+            "503f1663"
+          ]
+        }
+      ],
+      "restated_challenged": false,
       "caveats": [
         "Two earlier reviews (issues 1524 and 2418) rejected tagging the open predicate with this sense, because whether the predicate has this reading is itself an open question.",
         "Read in this sense, the recorded rival says that nothing existing has an act of existence, which no abstract-only ontologist holds."
@@ -784,6 +905,16 @@
       "vocabulary": [
         "TruthCore.Floor.Vocabulary.movedIn"
       ],
+      "restated": [
+        {
+          "sense": "580ff397",
+          "statements": [
+            "2c31486c",
+            "e52224b8"
+          ]
+        }
+      ],
+      "restated_challenged": false,
       "caveats": [
         "The statement holds on the broad and on the physical reading of motion; Lean does not fix which is meant."
       ],

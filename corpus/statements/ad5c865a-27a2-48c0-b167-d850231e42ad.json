@@ -1,0 +1,21 @@
+{
+  "id": "ad5c865a-27a2-48c0-b167-d850231e42ad",
+  "label": "No agent has a REASON_6 to believe any content (floor vocabulary)",
+  "paraphrase": "No agent has a REASON_6 to believe any content: no reason counts in support of belief in a way that is not reducible to descriptive facts. Two different positions say this: that nothing called a reason counts in support of belief, and that such support reduces to descriptive facts. Stated in the floor vocabulary. Analyst formulation, not attributed.",
+  "lean_declaration": "TruthCore.Floor.NoNormativeReasons",
+  "definition_ids": [
+    "f2282d15-a171-41f1-91f3-5977567528e2",
+    "115ca31b-be99-4fd3-a948-fdd89a2a6cdf",
+    "2cbd4deb-1c38-49db-8031-b07c33b4962a",
+    "8b6fd474-5a88-43bc-b9cd-3adc19dbe65f",
+    "570e376c-2d32-4c4c-ac87-e240c25357c3"
+  ],
+  "disambiguation_ids": [
+    "a61d3807-50e9-595e-9011-9123fd606a4b"
+  ],
+  "connection_plan": {
+    "target_statement_id": "f56b2ee7-c69e-5e3b-85b0-e671d907ba58",
+    "missing_bridge": "The implications from REASON_6 to REASON_5 and from REASON_5 to REASON_4 (`TruthCore.Floor.thereAreFavouringReasons_of_normative`, `thereAreReasons_of_favouring`, `noFavouringReasons_of_noReasons`, `noNormativeReasons_of_noFavouringReasons`), registered as arguments that relate this statement to the statements in the thin sense.",
+    "blocker": "The theorems are proved in TruthCore/Floor/Vocabulary.lean and are not yet registered as results with a frozen Challenge."
+  }
+}

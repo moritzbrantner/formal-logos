@@ -1,0 +1,25 @@
+{
+  "id": "580ff397-cb66-4f73-b57d-29151bb91047",
+  "label": "MOTION_4: V.movedIn x r, in the floor vocabulary: x is brought from potency to act in respect r",
+  "term": "moved (floor vocabulary: brought from potency to act in a respect)",
+  "definition": "`V.movedIn x r`: x is in the course of a reduction from potency to act in respect r. MOTION_4, also CHANGE_5, is the broad sense of MOTION_1 as a primitive of the floor vocabulary; it is not only change of place. It is not change in the general sense (CHANGE_4): no relation between the two is assumed. `TruthCore.Floor.Adapters.somethingIsMoved_iff` proves the observation premise, taken at this predicate, the same as the floor's statement.",
+  "basis": "stipulative",
+  "note": "Stipulated for the floor vocabulary (owner direction, 2026-12-14). The meaning sentence, examples, exclusions and what is not assumed are those of the doc comment of the field in TruthCore/Floor/Vocabulary.lean.",
+  "lean_declaration": "TruthCore.Floor.Vocabulary.movedIn",
+  "formal_gap": {
+    "kind": "primitive",
+    "meaning": "movedIn x r: at the actual world, x is being brought from potency to act in respect r. The broad sense of motion, not only change of place.",
+    "examples": [
+      "Water being heated, in respect of temperature."
+    ],
+    "exclusions": [
+      "Being hot, which is being in act and not being brought to it.",
+      "Becoming shorter than a growing child, which is no motion of the one who stays the same height."
+    ],
+    "open_obligations": [
+      "Not assumed: that whatever is moved is moved by another.",
+      "Not assumed: that whatever changes is moved. Since change includes change of relation and motion does not, a premise from change to motion can say at most that where something changes, something is moved.",
+      "Not assumed: it cannot say that each thing that changes is itself moved."
+    ]
+  }
+}
