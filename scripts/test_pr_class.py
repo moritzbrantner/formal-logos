@@ -43,6 +43,7 @@ class PrClassTest(unittest.TestCase):
             "TruthCore/Floor/Vocabulary.lean", "TruthCore/Floor/Deeper/New.lean",
             "docs/investigation.json", "docs/calibration.json", "docs/method.md", "docs/notes/n.md",
             "TruthCore/Logic/NewVocabulary.lean",
+            "corpus/configurations/c.json", "corpus/lexicon-config.json", "corpus/unknown-kind/x.json",
         ]:
             for status in ("A", "M", "D"):
                 kind, reasons = self.kind(RESULT + [(status, path)])

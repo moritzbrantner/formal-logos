@@ -8,7 +8,8 @@ Classes:
 
 - `meaning`: the diff touches what something means or how it is judged: a
   sense, definition, statement, relation, source claim, bridge, verdict, the
-  method, the floor vocabulary, a research note, an existing Lean file, a new
+  method, the floor vocabulary, a research note, any other corpus file that
+  is not generated, an existing Lean file, a new
   Lean file outside TruthCore/Results, a new Lean file under it that declares
   something other than a theorem, or an existing argument, result or
   Challenge. It needs the independent semantic challenge, committed as
@@ -108,6 +109,8 @@ def classify(changes: list[tuple[str, str]], read=lambda path: None) -> tuple[st
                     meaning.append(f"{path}: the new result file declares more than theorems ({', '.join(found)})")
         elif matches(FREE, path):
             continue
+        elif path.startswith("corpus/"):
+            meaning.append(f"{path}: a corpus file of a kind this check does not list")
         elif re.match(r"TruthCore/.*\.lean$", path):
             meaning.append(f"{path}: a Lean file outside TruthCore/Results is {'added' if status == 'A' else 'changed or removed'}")
         else:
