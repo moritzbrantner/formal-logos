@@ -50,8 +50,8 @@ test("an item that names a run as unscored is left out of that run's count", () 
 
 test("an incoherent set is reported", () => {
   const wrong: Calibration = {
-    note: "", runs: [{ id: "r", date: "d", worker: "w", sheet: "s", items: [{ id: "gone", verdict: 0, decided: 1, conditions: [] }, { id: "i", verdict: 2, decided: 1, conditions: [] }] }],
-    items: [{ ...item(1, [check(1, "pass")], [check(1, "fail")]), unscored: [{ run: "other", reason: "x" }, { reason: " " }], answers: [{ text: "a", theorems: [], checks: [check(1, "pass", ["b"])] }, { text: "b", theorems: ["T.gone"], checks: [check(1, "fail")] }] }],
+    note: "", runs: [{ id: "r", date: "d", worker: "w", sheet: "s", items: [{ id: "gone", verdict: 0, decided: 7, conditions: [] }, { id: "i", verdict: 2, decided: 1, conditions: [] }, { id: "i", verdict: 0, decided: 1, conditions: [] }] }],
+    items: [{ ...item(1, [check(1, "pass")], [check(1, "fail")]), unscored: [{ run: "other", reason: "x" }, { reason: " " }], answers: [{ text: "a", theorems: [], checks: [check(1, "pass", ["b"])] }, { text: "b", theorems: ["T.gone"], checks: [check(1, "fail"), check(3, "pass")] }] }],
   };
   expect(calibrationProblems(wrong, (name) => name !== "T.gone")).toEqual([
     "i: the recorded checks give 0 and the key is 1",
@@ -60,6 +60,9 @@ test("an incoherent set is reported", () => {
     'i: "a" cites no theorem',
     'i: check 1 of "a" lists bridges and is not a fail',
     "i: Lean has no theorem T.gone",
+    'i: the checks of "b" are not numbered from 1 in order',
+    "run r: 2 entries for i",
+    "run r: gone is decided at 7, which is no check",
     "run r: no item gone",
     "run r: i has no answer 2",
   ]);
@@ -69,6 +72,6 @@ test("the recorded calibration set is coherent: each key is what its checks give
   const lean = leanIndex();
   expect(calibrationProblems(data, (name) => lean.has(name))).toEqual([]);
   expect(data.items.length).toBeGreaterThan(0);
-  // Each run is scored against every item.
-  for (const run of data.runs) expect(runReport(data, run).rows.length).toBe(data.items.length);
+  // A run keeps what the worker was given and what the worker returned.
+  for (const run of data.runs) expect([run.id, Boolean(run.sheet_text?.trim()), run.raw !== undefined, Object.keys(run.order ?? {}).length]).toEqual([run.id, true, true, data.items.length]);
 });

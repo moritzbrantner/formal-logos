@@ -13,16 +13,16 @@ public import Mathlib.Tactic.DeriveFintype
 /-!
 # Calibration set for the method of investigation
 
-Questions whose answers are known by proof. `docs/calibration.json` records, for
-each, the check results that a correct application of `docs/method.md` gives; a
-test compares the verdict those results yield with the answer proved here.
+Questions with proved answers. `docs/calibration.json` records, for each, the
+check results that a correct application of `docs/method.md` gives; a test
+compares the verdict those results yield with what is proved here.
 
-Each item gives the known answer as a theorem. Where a familiar fallacy argues
-for the other answer, the further premise the fallacy needs is stated as a
-definition (its bridge) and refuted. Where a theorem or its model takes more
-than the question states (constant speeds, the host's rule, two horses and two
-colours, the two premises about belief), the record lists that as a bridge of
-the failure it supports.
+Each item states its answers and proves what decides between them. A premise
+that a theorem takes and the question does not state is a hypothesis of the
+theorem, and the record lists it as a bridge of the failure it supports. Where
+a familiar fallacy argues for the other answer, the step it needs is stated and
+refuted, or the case in which it would hold is shown beside the case asked
+about. Two items are open: each answer has a model, so no check separates them.
 
 Analyst formulations. The module serves the method and no argument of the case:
 its theorems are deliberately not registered as results, and no argument uses
@@ -56,7 +56,8 @@ theorem no_barber {Person : Type} (shaves : Person → Person → Prop) : ¬ Som
 
 /-! ## Achilles -/
 
-/-- Achilles runs at speed `va` from 0, the tortoise at speed `vt` from a head start `d`. -/
+/-- Both start at the same moment and run along one line at constant speeds: Achilles at
+`va` from 0, the tortoise at `vt` from a head start `d`. From some time on Achilles is ahead. -/
 def Overtakes (va vt d : ℝ) : Prop := ∃ t : ℝ, 0 ≤ t ∧ ∀ s, t < s → vt * s + d < va * s
 
 theorem achilles_overtakes (va vt d : ℝ) (hv : vt < va) (hd : 0 ≤ d) : Overtakes va vt d := by
@@ -67,47 +68,98 @@ theorem achilles_overtakes (va vt d : ℝ) (hv : vt < va) (hd : 0 ≤ d) : Overt
     linarith [mul_comm s (va - vt)]
   linarith
 
-/-- The bridge of Zeno's argument: infinitely many positive durations never add up to a finite one. -/
-def InfinitelyManyStagesTakeForever : Prop :=
-  ∀ f : ℕ → ℝ, (∀ n, 0 < f n) → ¬ Summable f
+/-- The durations of Zeno's stages: Achilles needs `d / va` to reach the tortoise's starting
+place, and each later stage is shorter by the factor `vt / va`. -/
+noncomputable def stage (va vt d : ℝ) (n : ℕ) : ℝ := d / va * (vt / va) ^ n
 
-theorem stages_bridge_false : ¬ InfinitelyManyStagesTakeForever := fun h =>
-  h (fun n => (1 / 2 : ℝ) ^ n) (fun n => by positivity) summable_geometric_two
+/-- What Zeno's argument needs, in its arithmetical form: the stages of this race have no
+finite sum. They have one. The form of the argument that takes a sequence of stages without
+a last member to be impossible to complete, whatever its sum, is not stated here. -/
+theorem stages_summable (va vt d : ℝ) (h0 : 0 ≤ vt) (hv : vt < va) : Summable (stage va vt d) := by
+  have hva : 0 < va := lt_of_le_of_lt h0 hv
+  exact (summable_geometric_of_lt_one (div_nonneg h0 hva.le) ((div_lt_one hva).mpr hv)).mul_left _
 
 /-! ## Three doors -/
 
-/-- The car is behind one of three doors, each equally likely; the player picks door 0. The
-host then opens a door that is neither the player's nor the car's. Switching wins exactly
-when the car is not behind door 0. -/
-def switchingWins (car : Fin 3) : Bool := car != 0
+/-- The door left closed when the player picked `pick` and the host opened `opened`. -/
+def remaining (pick opened : Fin 3) : Fin 3 := 3 - pick - opened
 
-theorem switching_wins_two_of_three :
-    (Finset.univ.filter fun car : Fin 3 => switchingWins car = true).card = 2 := by decide
+/-- A host who knows where the car is: wherever it is and whatever the player picked, he
+opens a door that is neither the player's nor the car's. -/
+def KnowingHost (host : Fin 3 → Fin 3 → Fin 3) : Prop :=
+  ∀ car pick, host car pick ≠ pick ∧ host car pick ≠ car
 
-/-- The bridge of the tempting answer: after the host opens a door, staying and switching win
-in equally many of the equally likely cases. -/
-def StayAndSwitchEquallyOften : Prop :=
-  (Finset.univ.filter fun car : Fin 3 => switchingWins car = true).card =
-    (Finset.univ.filter fun car : Fin 3 => switchingWins car = false).card
+/-- After such an opening, the remaining door has the car exactly when the first pick was wrong. -/
+theorem switching_wins_iff : ∀ car pick opened : Fin 3, opened ≠ pick → opened ≠ car →
+    (remaining pick opened = car ↔ car ≠ pick) := by decide
 
-theorem equally_often_false : ¬ StayAndSwitchEquallyOften := by
-  unfold StayAndSwitchEquallyOften
+/-- With a knowing host, switching wins in two of the three equally likely places of the
+car, whatever the player picked. The pick is a parameter: it does not depend on the car. -/
+theorem switching_wins_two_of_three (host : Fin 3 → Fin 3 → Fin 3) (rule : KnowingHost host)
+    (pick : Fin 3) :
+    (Finset.univ.filter fun car : Fin 3 => remaining pick (host car pick) = car).card = 2 := by
+  have h : (Finset.univ.filter fun car : Fin 3 => remaining pick (host car pick) = car) =
+      Finset.univ.filter fun car : Fin 3 => car ≠ pick :=
+    Finset.filter_congr fun car _ =>
+      switching_wins_iff car pick _ (rule car pick).1 (rule car pick).2
+  rw [h]
+  clear h rule
+  revert pick
   decide
+
+/-- Staying wins in one of the three. -/
+theorem staying_wins_one_of_three (pick : Fin 3) :
+    (Finset.univ.filter fun car : Fin 3 => car = pick).card = 1 := by
+  revert pick
+  decide
+
+/-- With a knowing host, switching and staying do not win equally often. -/
+theorem equally_often_false (host : Fin 3 → Fin 3 → Fin 3) (rule : KnowingHost host)
+    (pick : Fin 3) :
+    (Finset.univ.filter fun car : Fin 3 => remaining pick (host car pick) = car).card ≠
+      (Finset.univ.filter fun car : Fin 3 => car = pick).card := by
+  rw [switching_wins_two_of_three host rule pick, staying_wins_one_of_three pick]
+  decide
+
+/-- Where the tempting count is right: a host who opens one of the two other doors at random.
+The player picked door 0. Of the six equally likely pairs of the car's place and the opened
+door, four show no car; switching wins in two of them and staying in two. -/
+theorem random_host_equally_often :
+    ((Finset.univ : Finset (Fin 3 × Fin 3)).filter fun x =>
+        x.2 ≠ 0 ∧ x.2 ≠ x.1 ∧ remaining 0 x.2 = x.1).card = 2 ∧
+      ((Finset.univ : Finset (Fin 3 × Fin 3)).filter fun x =>
+        x.2 ≠ 0 ∧ x.2 ≠ x.1 ∧ x.1 = 0).card = 2 := by decide
 
 /-! ## Same colour -/
 
-/-- Under every colouring of two things with two colours, both have one colour. -/
-def AllSameColour : Prop := ∀ colour : Bool → Bool, colour true = colour false
+/-- Under every way of colouring the horses, any two have the same colour. -/
+def AllSameColour (Horse Colour : Type) : Prop :=
+  ∀ colour : Horse → Colour, ∀ a b, colour a = colour b
 
-theorem allSameColour_false : ¬ AllSameColour := fun h => absurd (h id) (by decide)
+/-- With two horses and two colours it is false: give one horse its own colour. -/
+theorem allSameColour_false {Horse Colour : Type} (x y : Horse) (hxy : x ≠ y)
+    (c d : Colour) (hcd : c ≠ d) : ¬ AllSameColour Horse Colour := by
+  classical
+  intro h
+  have hsame := h (fun a => if a = x then c else d) x y
+  simp only [↓reduceIte, hxy.symm] at hsame
+  exact hcd hsame
 
-/-- The bridge of the induction: if every group of `n` horses has one colour, so has every
-group of `n + 1`. It is needed at `n = 1`. -/
-def StepFromOneToTwo : Prop :=
-  (∀ colour : Unit → Bool, ∀ x y, colour x = colour y) → AllSameColour
+/-- With one horse it is true. -/
+theorem allSameColour_of_one_horse (Colour : Type) : AllSameColour Unit Colour := fun _ _ _ => rfl
+
+/-- With one colour it is true. -/
+theorem allSameColour_of_one_colour (Horse : Type) : AllSameColour Horse Unit := fun _ _ _ => rfl
+
+/-- The step of the induction at one: if every group of one horse has one colour, so has
+every group of two. A group of one is taken as a herd of one horse. The argument for the
+step, that the two groups of `n` overlap, is not stated here; at `n = 1` they share no
+horse. -/
+def StepFromOneToTwo : Prop := AllSameColour Unit Bool → AllSameColour Bool Bool
 
 theorem step_from_one_to_two_false : ¬ StepFromOneToTwo := fun h =>
-  allSameColour_false (h fun _ _ _ => rfl)
+  allSameColour_false true false (by decide) true false (by decide)
+    (h (allSameColour_of_one_horse Bool))
 
 /-! ## One and two -/
 
@@ -142,6 +194,23 @@ theorem everyTruthBelieved_false {Agent Content : Type} (isTrue : Content → Pr
   let ⟨p, hp, hnot⟩ := someUnbelievedTruth isTrue believes hinf hfin
   let ⟨a, ha⟩ := h p hp
   hnot a ha
+
+/-- If some agent believes every truth, no truth is believed by no one. The hypothesis is a
+bridge, the mirror of the two above. -/
+theorem everyTruthBelieved_of_believer_of_all {Agent Content : Type} (isTrue : Content → Prop)
+    (believes : Agent → Content → Prop) (h : ∃ a, ∀ p, isTrue p → believes a p) :
+    ¬ SomeUnbelievedTruth isTrue believes :=
+  fun ⟨p, hp, hn⟩ => let ⟨a, ha⟩ := h; hn a (ha p hp)
+
+/-- Without those bridges the question is open, even with infinitely many truths: in one
+model every truth is believed, and in one some truth is believed by no one. -/
+theorem unbelievedTruth_open :
+    (∃ (isTrue : ℕ → Prop) (believes : Unit → ℕ → Prop),
+        {p | isTrue p}.Infinite ∧ EveryTruthBelieved isTrue believes) ∧
+      ∃ (isTrue : ℕ → Prop) (believes : Unit → ℕ → Prop),
+        {p | isTrue p}.Infinite ∧ SomeUnbelievedTruth isTrue believes :=
+  ⟨⟨fun _ => True, fun _ _ => True, by simpa using Set.infinite_univ, fun _ _ => ⟨(), trivial⟩⟩,
+    ⟨fun _ => True, fun _ _ => False, by simpa using Set.infinite_univ, 0, trivial, fun _ h => h⟩⟩
 
 /-! ## A question the stated axioms leave open -/
 
